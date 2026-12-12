@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[key=I104005].description": {
-      "pl": "Klienci i pracownicy Grand Magasin są już na różnych etapach Wypaczenia. A końcem Wypaczenia jest Abnormalność — więc tym, co naprawdę nienormalne, byłoby to, gdyby w tym miejscu nie pojawiła się żadna Abnormalność.",
+      "pl": "Klienci i pracownicy Grand Magasin są już na różnych etapach Zniekształcenia. A końcem Zniekształcenia jest Anomalia — więc tym, co naprawdę nienormalne, byłoby to, gdyby w tym miejscu nie pojawiła się żadna Anomalia.",
       "kr_sha256": "0ef7cd3909c64cc6fe01f637c3f315c4b77fa8366adbe10a42c4521a0b16da30",
       "en_sha256": "cc60f9a5d91c885900e115686a1df5b9a1c2d77d49b08036f063b6057dc701e9",
       "origin": "ai"
     },
     "dataList[key=I104005].displayName": {
-      "pl": "Jajo Abnormalności Rozsiejącej Różowe Płatki",
+      "pl": "Jajo Anomalii Rozsiejącej Różowe Płatki",
       "kr_sha256": "4de0646cabdf78eb613ef47ee73b00a488498cc28b9862c827a9836099b47f82",
       "en_sha256": "1a88654e6ee6cca661d94ca32996546892f1bbdaca6dbd428b8db95c5d567719",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[key=I990311].displayName": {
-      "pl": "Czerwony Gwóźdź",
+      "pl": "Szkarłatny gwóźdź",
       "kr_sha256": "afe29c4617356ef7d6c6e6c43f1251cbc9d2f748aef2358650eb765af201c45f",
       "en_sha256": "a22173eefcce3c6d7f336c9d790eea8786157ccf859bd89512bed06689655ded",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[key=I990417].statText": {
-      "pl": "W walce w Zacienionym Moc Pulsacji Pwie +1\n- Minimalna i maksymalna Szybkość +3\n- Moneta „Szkarłatny Gwóźdź” +1 (trafienie dodatkowymi monetami wystrzeliwuje <color=#F8C200>Pociski Płatków</color>)\n- Użycie „Ożyw się”: +1 Waga Ataku za każde 2 Moc Pulsacji (maks. 2)\n- Odblokowuje „Złap Mą Rękę” (używane automatycznie, gdy sojusznik zostanie Ogłuszony, aby <color=#F8C200>zdjąć Ogłuszenie</color> i <color=#00ff9c>leczyć</color> jego <color=#00ff9c>HP</color>; 2 razy na turę)",
+      "pl": "W walce w Zacienionym Moc Pulsacji Pwie +1\n- Minimalna i maksymalna Szybkość +3\n- Moneta „Szkarłatny Gwóźdź” +1 (trafienie dodatkowymi monetami wystrzeliwuje <color=#F8C200>Pociski Płatków</color>)\n- Użycie „Ożyw się”: +1 Waga Ataku za każde 2 Moc Pulsacji (maks. 2)\n- Odblokowuje „Złap Mą Rękę” (używane automatycznie, gdy sojusznik zostanie Przełamany, aby <color=#F8C200>zdjąć Przełamanie</color> i <color=#00ff9c>leczyć</color> jego <color=#00ff9c>HP</color>; 2 razy na turę)",
       "kr_sha256": "da4fb442d025c1ed7db463a14d934fd04b39864ba4da11b81ad155cc77033337",
       "en_sha256": "bff8ff4568472b4dbfc1c5537d1fb369fb6aeb755cfac2e1ac543fe1cf507ddd",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[key=I990812].statText": {
-      "pl": "W Symbolicznym odblokowuje <color=#F8C200>Pocisk Czarnej Wody</color> Pwie\n- Wystrzeliwuje w najbliższego wroga w promieniu 5 pól (odnowienie 2.5 s)\n- Trafiony wróg otrzymuje łącznie 2 <color=#fe4b48>Obrażenia</color> w ciągu 3 sekund\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Po użyciu „Ożyw się”, jeśli Pwie jest w Niepowstrzymanym Szale i ma Licznik Pulsacji 10+, zużywa 10 Licznika Pulsacji i nakłada na cel 1 <color=#F8C200>Zwiększenie Mocy Podstawowej</color>\n- Użycie „Nie Bolej” przy Mocy Pulsacji 3+: Waga Ataku +2; przy trafieniu leczy SP równy Mocy Umiejętności\n- Odblokowuje „Chrzest Szkarłatnych Gwoździ” (atakuje 3 wrogów)",
+      "pl": "W Symbolicznym odblokowuje <color=#F8C200>Pocisk Czarnej Wody</color> Pwie\n- Wystrzeliwuje w najbliższego wroga w promieniu 5 pól (odnowienie 2.5 s)\n- Trafiony wróg otrzymuje łącznie 2 <color=#fe4b48>Obrażenia</color> w ciągu 3 sekund\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Po użyciu „Ożyw się”, jeśli Pwie jest w Niepowstrzymanym Szale i ma Licznik Pulsacji 10+, zużywa 10 Licznika Pulsacji i nakłada na cel 1 <color=#F8C200>Zwiększenie Mocy Podstawowej</color>\n- Użycie „Nie Bolej” przy Mocy Pulsacji 3+: Waga Ataku +2; przy trafieniu leczy SP równy Mocy Umiejętności\n- Odblokowuje „Chrzest szkarłatnych gwoździ” (atakuje 3 wrogów)",
       "kr_sha256": "7036c7c6e40993d208523b5a11b90d05ad4b92535d86a109334ac0883b42da07",
       "en_sha256": "9bf27d5cddfafb652d02137d591133de03c409781598937bbbd56d5f9245ab32",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[key=I990813].statText": {
-      "pl": "W Symbolicznym wzmacnia <color=#F8C200>Pocisk Czarnej Wody</color> Pwie\n- W miejscu trafienia tworzy <color=#F8C200>Kafel Czarnej Wody</color> w promieniu 1 pola (utrzymuje się 5 s)\n- Wrogowie na kafelku otrzymują co 2 sekundy 2 <color=#fe4b48>Obrażenia</color> i tracą 20% Szybkości Ruchu\n\nW walce w Zacienionym wzmacnia umiejętność Pwie „Chrzest Szkarłatnych Gwoździ”\n- Przy użyciu: +1 Moc Podstawowa za każde 4 <color=#F8C200>Krwawienia</color> na celu (maks. 2)",
+      "pl": "W Symbolicznym wzmacnia <color=#F8C200>Pocisk Czarnej Wody</color> Pwie\n- W miejscu trafienia tworzy <color=#F8C200>Kafel Czarnej Wody</color> w promieniu 1 pola (utrzymuje się 5 s)\n- Wrogowie na kafelku otrzymują co 2 sekundy 2 <color=#fe4b48>Obrażenia</color> i tracą 20% Szybkości Ruchu\n\nW walce w Zacienionym wzmacnia umiejętność Pwie „Chrzest szkarłatnych gwoździ”\n- Przy użyciu: +1 Moc Podstawowa za każde 4 <color=#F8C200>Krwawienia</color> na celu (maks. 2)",
       "kr_sha256": "18e027a4d6058f676aaee54949a7c137bb25fb83e86baa7bc4edd8b83757de67",
       "en_sha256": "bc773f768b1319a61f5d5644c73a44a3200626dded729b02a47123817b1ad168",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[key=I990916].statText": {
-      "pl": "W Symbolicznym odblokowuje <color=#F8C200>Pocisk Igły</color> Pwie\n- Wystrzeliwuje pocisk zadający 3 <color=#fe4b48>Obrażenia</color> najdalszemu wrogowi w promieniu 10 pól (odnowienie 3 s, 0.5 s Hitstun)\n- Przy trafieniu (100 / liczba wywołań tego efektu)% szans na wystrzelenie kolejnego pocisku w pobliskiego wroga\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Użycie „Odejdź”: +1 Waga Ataku za każde 2 Moc Pulsacji (maks. 2)",
+      "pl": "W Symbolicznym odblokowuje <color=#F8C200>Pocisk Igły</color> Pwie\n- Wystrzeliwuje pocisk zadający 3 <color=#fe4b48>Obrażenia</color> najdalszemu wrogowi w promieniu 10 pól (odnowienie 3 s, 0.5 s Hitstun)\n- Przy trafieniu (100 / liczba wywołań tego efektu)% szans na wystrzelenie kolejnego pocisku w pobliskiego wroga\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Użycie „Idź sobie”: +1 Waga Ataku za każde 2 Moc Pulsacji (maks. 2)",
       "kr_sha256": "fd860e9463d8070e8f61dd1e802a29bdbbf84fdb8b4aa8379c000129c6b0f6a5",
       "en_sha256": "63dea4e18655c308ab1e91d64bbb557b20a1904755f447ac649a01b3287e3a9c",
       "origin": "ai"
@@ -889,7 +889,7 @@
       "origin": "ai"
     },
     "dataList[key=I991004].description": {
-      "pl": "W Złotej Skórze drzemie siła. Umysłom chwiejącym się na krawędzi Manekina ona daje świadomość, prowadząc ku pełnemu Wypaczeniu.",
+      "pl": "W Złotej Skórze drzemie siła. Umysłom chwiejącym się na krawędzi Manekina ona daje świadomość, prowadząc ku pełnemu Zniekształceniu.",
       "kr_sha256": "6209496441d2f4fd343056cd601564c92510678c18c56b51f97b9ce90ec8e038",
       "en_sha256": "70ce0fa91c7c72832e8a0edd1096a569f86d155bba57ef0bd75ef3b726e502f5",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[key=I991005].description": {
-      "pl": "Wypaczenie, które doszło do końca, ma język, który rozumie tylko ono samo. Takim językiem nie da się porozumiewać z innymi.",
+      "pl": "Zniekształcenie, które doszło do końca, ma język, który rozumie tylko ono samo. Takim językiem nie da się porozumiewać z innymi.",
       "kr_sha256": "163f71b3e289264dd05532e2b8feb6c6663e8af30776fbbd4aa302bfc1164cb6",
       "en_sha256": "ac0917826a99902fd19f079a0388e073e065d74e9e1288293df7676f288a7470",
       "origin": "ai"
@@ -913,7 +913,7 @@
       "origin": "ai"
     },
     "dataList[key=I991006].description": {
-      "pl": "Choć minęły wieki, nie zeszedł do poziomu Manekina; dzięki Złotej Skórze pozostał rozumnym Wypaczeniem.",
+      "pl": "Choć minęły wieki, nie zeszedł do poziomu Manekina; dzięki Złotej Skórze pozostał rozumnym Zniekształceniem.",
       "kr_sha256": "16e731a2f26fc4ce1434eb4243b5fd3bbc318e9e3b0f1697e115fd69153db830",
       "en_sha256": "3fdb41c1f407c6b95e5ffe094ac7488bdeef5db9425ec10012ca2b866e53a9f1",
       "origin": "ai"
@@ -925,7 +925,7 @@
       "origin": "ai"
     },
     "dataList[key=I991007].description": {
-      "pl": "Czemu światło, które sączy się ze Złotej Skóry, pomaga Manekinom utrzymać rozum? Czy nie powinno raczej przyśpieszać ich zejścia ku bezrozumnym Wypaczeniom?",
+      "pl": "Czemu światło, które sączy się ze Złotej Skóry, pomaga Manekinom utrzymać rozum? Czy nie powinno raczej przyśpieszać ich zejścia ku bezrozumnym Zniekształceniom?",
       "kr_sha256": "1fad32f11b3a9d9fbbeb8aa5d4b5e5e03eee6a6f38bd0cdc778fe42aaf7b0a23",
       "en_sha256": "94d2e33df7af110ed3993a5410fc8aa7d1bbf5af604d571ff3cae0915b95f15b",
       "origin": "ai"
@@ -937,7 +937,7 @@
       "origin": "ai"
     },
     "dataList[key=I991008].description": {
-      "pl": "Złoty blask pragnie, by każde Wypaczenie doszło do końca, a zarazem nie pragnie tego.\nBo w świetle mieszka więcej niż jedna istota, a i serce jednej z nich nie jest jedno.",
+      "pl": "Złoty blask pragnie, by każde Zniekształcenie doszło do końca, a zarazem nie pragnie tego.\nBo w świetle mieszka więcej niż jedna istota, a i serce jednej z nich nie jest jedno.",
       "kr_sha256": "0cd5a1be626545783614ce009c9409bf6630000871627a57617dc51260424777",
       "en_sha256": "9e498410eb14d1d366735cc2d3c6b090e7761b40211c9c8d0abac43d4880060d",
       "origin": "ai"
@@ -949,7 +949,7 @@
       "origin": "ai"
     },
     "dataList[key=I991009].description": {
-      "pl": "Wypaczenia zachowują rozum i mogą porozumiewać się z innymi na przeróżne sposoby.\nTo, że światło nie prowadzi ich mądrości ku zagładzie, jest ironią — może zdradzającą resztki człowieczeństwa, które jeszcze w nim mieszka.",
+      "pl": "Zniekształcenia zachowują rozum i mogą porozumiewać się z innymi na przeróżne sposoby.\nTo, że światło nie prowadzi ich mądrości ku zagładzie, jest ironią — może zdradzającą resztki człowieczeństwa, które jeszcze w nim mieszka.",
       "kr_sha256": "059412f17fc19d46e459befcac73f4ed77fc5805c3d3786fafda59120b4c0577",
       "en_sha256": "5f0c14d26ba61f6403182392f4b607fab8e869e28596a854d4ef57673c56a9e3",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[key=I991012].statText": {
-      "pl": "W Symbolicznym Pwie zostawia na swojej drodze <color=#F8C200>Le Vomissement</color>\n- Wrogowie w promieniu 1 pola od Pwie i wrogowie na <color=#F8C200>Le Vomissement</color> otrzymują 4 <color=#fe4b48>Obrażenia</color> co 2 sekundy\n- Wrogom poszkodowanym przez ten efekt nakłada <color=#F8C200>Złote Objawienie</color>\n- Śmierć wroga z <color=#F8C200>Złotym Objawieniem</color> zadaje 4 <color=#fe4b48>Obrażenia</color> w promieniu 1 pola (0.1 s Hitstun)\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Poziom Obrony +10\n- Koniec tury: jeśli Pwie jest Ogłuszone, zdejmuje Ogłuszenie i <color=#00ff9c>leczy</color> 50% maksymalnego <color=#00ff9c>HP</color> (raz na potyczkę)\n- Trafienie „Szkarłatnym Gwoździem (2. moneta)”, „Odejdź” lub „Chrzestem Szkarłatnych Gwoździ” nakłada 1 <color=#F8C200>Złote Objawienie</color>\n- Użycie „Chrzest Szkarłatnych Gwoździ” przy Mocy Pulsacji 5+: Waga Ataku +2 i Moc Monety +(Moc Pulsacji - 3)\n- Trafienie „Nie Bolej”: dodatkowo <color=#00ff9c>leczy</color> (Moc Pulsacji x 2)% <color=#00ff9c>HP</color> i (Moc Pulsacji x 3) SP\n- Trafienie „Złap Mą Rękę”: następnej tury nakłada celowi Tarczę równą 50% jego maksymalnego <color=#00ff9c>HP</color>",
+      "pl": "W Symbolicznym Pwie zostawia na swojej drodze <color=#F8C200>Le Vomissement</color>\n- Wrogowie w promieniu 1 pola od Pwie i wrogowie na <color=#F8C200>Le Vomissement</color> otrzymują 4 <color=#fe4b48>Obrażenia</color> co 2 sekundy\n- Wrogom poszkodowanym przez ten efekt nakłada <color=#F8C200>Złote Objawienie</color>\n- Śmierć wroga z <color=#F8C200>Złotym Objawieniem</color> zadaje 4 <color=#fe4b48>Obrażenia</color> w promieniu 1 pola (0.1 s Hitstun)\n\nW walce w Zacienionym Moc Pulsacji Pwie +1\n- Poziom Obrony +10\n- Koniec tury: jeśli Pwie jest Przełamane, zdejmuje Przełamanie i <color=#00ff9c>leczy</color> 50% maksymalnego <color=#00ff9c>HP</color> (raz na potyczkę)\n- Trafienie „Szkarłatnym Gwoździem (2. moneta)”, „Idź sobie” lub „Chrzestem Szkarłatnych Gwoździ” nakłada 1 <color=#F8C200>Złote Objawienie</color>\n- Użycie „Chrzest szkarłatnych gwoździ” przy Mocy Pulsacji 5+: Waga Ataku +2 i Moc Monety +(Moc Pulsacji - 3)\n- Trafienie „Nie Bolej”: dodatkowo <color=#00ff9c>leczy</color> (Moc Pulsacji x 2)% <color=#00ff9c>HP</color> i (Moc Pulsacji x 3) SP\n- Trafienie „Złap Mą Rękę”: następnej tury nakłada celowi Tarczę równą 50% jego maksymalnego <color=#00ff9c>HP</color>",
       "kr_sha256": "548481c72bcae76657ca210649b969ebcbaf645b93ed0e0a776fcc25e212afd5",
       "en_sha256": "9d9519f7cb28d036958df763e2b8f5446268370a073fd23d914e4e9739bee97b",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[key=I991017].description": {
-      "pl": "Sadza pozostawiona przez istotę, która nie należy do Grand Magasin.\nSystem Sisyphe z epoki na epokę zmieniał swoje oblicze. Grand Magasin Sisyphe to po prostu forma, którą jeden z jego Gigantów — Architekt, a zarazem Krawiec — uznał za najwygodniejszą i najodpowiedniejszą do urzeczywistnienia w Symbolicznym.\nW zależności od tego, kto piastuje tę funkcję, System Sisyphe zmienia się w Grand Magasin, Akwarium, stację benzynową, jaskinię, pasmo górskie albo w coś zupełnie innego.\nCzy to Grand Magasin, czy jaskinia — forma nie ma znaczenia. System Sisyphe zawsze wybuduje w sobie strukturę, która z jakiś powodów tworzy spadek (przepaść wysokości). Gigant potrzebuje tylko spojrzenia, zdolnego wyobrazić sobie taką strukturę.",
+      "pl": "Sadza pozostawiona przez istotę, która nie należy do Grand Magasin.\nSystem Sisyphe z epoki na epokę zmieniał swoje oblicze. Dom Towarowy Sisyphe to po prostu forma, którą jeden z jego Gigantów — Architekt, a zarazem Krawiec — uznał za najwygodniejszą i najodpowiedniejszą do urzeczywistnienia w Symbolicznym.\nW zależności od tego, kto piastuje tę funkcję, System Sisyphe zmienia się w Grand Magasin, Akwarium, stację benzynową, jaskinię, pasmo górskie albo w coś zupełnie innego.\nCzy to Grand Magasin, czy jaskinia — forma nie ma znaczenia. System Sisyphe zawsze wybuduje w sobie strukturę, która z jakiś powodów tworzy spadek (przepaść wysokości). Gigant potrzebuje tylko spojrzenia, zdolnego wyobrazić sobie taką strukturę.",
       "kr_sha256": "1e3fbdc6574323037d64a0cc06185fd4b4732a13775253ddb1392ea146933b76",
       "en_sha256": "3520081a4eb7ea3e6558430d11aa5851b8e68fdc6973b468c262652fcff3e3b4",
       "origin": "ai"
@@ -1075,7 +1075,7 @@
       "origin": "ai"
     },
     "dataList[key=I991018].description": {
-      "pl": "Gdy Akwarium przeobraziło się w Grand Magasin, wszelkie pozostałości Akwarium powinny były zniknąć. Ale coś zostało — istota, która do dziś wspomina czasy w Akwarium. Dla Systemu Sisyphe, który od zawsze uchodził za nieskazitelny, to wada wymagająca rozwiązania.\nRyba, która z jakiegoś powodu nie stała się klientem i została w tyle, nie stanie się klientem, choćby Grand Magasin resetowało się bez końca.\nBy naprawić tę wadę w Systemie Sisyphe, skazaniec odpowiedzialny za tę rybę musiałby umrzeć.\nAle System Sisyphe to zarazem urząd karzący, maszyna pozyskująca zasoby i moralność N Corp. — z założenia nie może zmusić swego więźnia do śmierci.",
+      "pl": "Gdy Akwarium przeobraziło się w Grand Magasin, wszelkie pozostałości Akwarium powinny były zniknąć. Ale coś zostało — istota, która do dziś wspomina czasy w Akwarium. Dla Systemu Sisyphe, który od zawsze uchodził za nieskazitelny, to wada wymagająca rozwiązania.\nRyba, która z jakiegoś powodu nie stała się klientem i została w tyle, nie stanie się klientem, choćby Grand Magasin resetowało się bez końca.\nBy naprawić tę wadę w Systemie Sisyphe, Grzesznik odpowiedzialny za tę rybę musiałby umrzeć.\nAle System Sisyphe to zarazem urząd karzący, maszyna pozyskująca zasoby i moralność N Corp. — z założenia nie może zmusić swego więźnia do śmierci.",
       "kr_sha256": "d4b042beb452e64c462b8a57ed933faede8e5a7ebb760b81943207a45bf727a9",
       "en_sha256": "9ed6f63ef04d12633985137e71ad4fd9f8114fbc3ed9effaf25e3faef5a9389d",
       "origin": "ai"

@@ -1,0 +1,146 @@
+{
+ "opis": "Wydarzenie (event) Tożsamości i E.G.O oznaczonych w StaticData `additionalAttachment: EVENT` — nazwa bez numeru rozdziału, jak w oficjalnych ogłoszeniach Project Moon (E-122). Dane gry nie zawierają tego powiązania; każda pozycja sprawdzona w ogłoszeniu, w którym Tożsamość/E.G.O wychodzi jako nagroda lub jednostka wydarzenia. BokGak = oficjalna nazwa powtórki wydarzenia.",
+ "zrodlo": "oficjalne ogłoszenia Limbus Company (archiwum ItsMalikx/limbus-news-archive na GitHubie, notices/<slug>)",
+ "wydarzenia": {
+  "Hell's Chicken": {
+   "rozdzial": "Ch. 3.5",
+   "miesiac": "2023-04",
+   "ogloszenie": "2023-04-14-intro-to-upcoming-apr-20-content-ch-3-5-hell-s-chicken"
+  },
+  "S.E.A": {
+   "rozdzial": "Ch. 4.5",
+   "miesiac": "2023-07",
+   "ogloszenie": "2023-07-28-intro-to-upcoming-jul-27-content-ch-4-5-s-e-a"
+  },
+  "Special Attendance Check Event": {
+   "rozdzial": null,
+   "miesiac": "2023-09",
+   "ogloszenie": "2023-08-21-new-content-special-attendance-check-event"
+  },
+  "Miracle in District 20": {
+   "rozdzial": "Ch. 5.5",
+   "miesiac": "2023-12",
+   "ogloszenie": "2023-12-25-intro-to-upcoming-dec-28th-content-ch-5-5-miracle-in-district-20"
+  },
+  "Yield My Flesh to Claim Their Bones": {
+   "rozdzial": "Ch. 5.5",
+   "miesiac": "2024-02",
+   "ogloszenie": "2024-02-19-intro-to-upcoming-feb-22nd-content-ch-5-5-yield-my-flesh-to-claim-their-bones"
+  },
+  "Timekilling Time": {
+   "rozdzial": "Ch. 6.5",
+   "miesiac": "2024-06",
+   "ogloszenie": "2024-06-10-intro-to-upcoming-jun-13th-content-ch-6-5-timekilling-time"
+  },
+  "Murder on the WARP Express": {
+   "rozdzial": "Ch. 6.5",
+   "miesiac": "2024-08",
+   "ogloszenie": "2024-08-05-intro-to-upcoming-aug-8th-content-ch-6-5-murder-on-the-warp-express"
+  },
+  "Miracle in District 20 BokGak": {
+   "rozdzial": "Ch. 5.5",
+   "miesiac": "2024-12",
+   "ogloszenie": "2024-12-23-new-content-ch-5-5-miracle-in-district-20-bokgak"
+  },
+  "LCB Regular Check-Up": {
+   "rozdzial": "Ch. 7.5",
+   "miesiac": "2025-01",
+   "ogloszenie": "2025-01-20-new-content-ch-7-5-lcb-regular-check-up"
+  },
+  "Yield My Flesh to Claim Their Bones BokGak": {
+   "rozdzial": "Ch. 5.5",
+   "miesiac": "2025-01",
+   "ogloszenie": "2025-01-27-new-content-ch-5-5-yield-my-flesh-to-claim-their-bones-bokgak"
+  },
+  "Nocturnal Sweeping": {
+   "rozdzial": "Ch. 7.5",
+   "miesiac": "2025-03",
+   "ogloszenie": "2025-03-17-new-content-ch-7-5-nocturnal-sweeping"
+  },
+  "Timekilling Time BokGak": {
+   "rozdzial": "Ch. 6.5",
+   "miesiac": "2025-07",
+   "ogloszenie": "2025-07-28-july-31st-new-content-ch-6-5-timekilling-time-bokgak"
+  },
+  "Spring Cultivation": {
+   "rozdzial": "Ch. 8.5",
+   "miesiac": "2025-08",
+   "ogloszenie": "2025-08-25-new-content-ch-8-5-spring-cultivation"
+  },
+  "Murder on the WARP Express BokGak": {
+   "rozdzial": "Ch. 6.5",
+   "miesiac": "2025-10",
+   "ogloszenie": "2025-10-20-october-23rd-new-content-ch-6-5-murder-on-the-warp-express-bokgak"
+  },
+  "LCB Regular Check-Up BokGak": {
+   "rozdzial": "Ch. 7.5",
+   "miesiac": "2026-03",
+   "ogloszenie": "2026-03-18-new-content-ch-7-5-lcb-regular-check-up-bokgak"
+  },
+  "Twining Threads": {
+   "rozdzial": "Ch. 9.5",
+   "miesiac": "2026-04",
+   "ogloszenie": "2026-04-15-new-content-ch-9-5-twining-threads"
+  },
+  "Nocturnal Sweeping BokGak": {
+   "rozdzial": "Ch. 7.5",
+   "miesiac": "2026-04",
+   "ogloszenie": "2026-04-29-new-content-ch-7-5-nocturnal-sweeping-bokgak"
+  },
+  "Mnestic Experience": {
+   "rozdzial": "Ch. 9.5",
+   "miesiac": "2026-06",
+   "ogloszenie": "2026-06-10-new-content-ch-9-5-mnestic-experience"
+  }
+ },
+ "identity": {
+  "10105": "Special Attendance Check Event",
+  "10111": "LCB Regular Check-Up",
+  "10114": "Spring Cultivation",
+  "10208": "Yield My Flesh to Claim Their Bones",
+  "10210": "Murder on the WARP Express",
+  "10211": "LCB Regular Check-Up",
+  "10308": "Yield My Flesh to Claim Their Bones",
+  "10404": "Hell's Chicken",
+  "10409": "Timekilling Time",
+  "10411": "Nocturnal Sweeping",
+  "10508": "Yield My Flesh to Claim Their Bones",
+  "10513": "Murder on the WARP Express BokGak",
+  "10515": "Twining Threads",
+  "10609": "Timekilling Time",
+  "10615": "Mnestic Experience",
+  "10709": "Murder on the WARP Express",
+  "10712": "Yield My Flesh to Claim Their Bones BokGak",
+  "10713": "Murder on the WARP Express BokGak",
+  "10715": "Nocturnal Sweeping BokGak",
+  "10807": "S.E.A",
+  "10811": "Yield My Flesh to Claim Their Bones BokGak",
+  "10815": "Mnestic Experience",
+  "10915": "Twining Threads",
+  "11007": "S.E.A",
+  "11014": "Spring Cultivation",
+  "11105": "Special Attendance Check Event",
+  "11112": "Nocturnal Sweeping",
+  "11113": "Timekilling Time BokGak",
+  "11204": "Hell's Chicken",
+  "11208": "Yield My Flesh to Claim Their Bones",
+  "11215": "LCB Regular Check-Up BokGak"
+ },
+ "ego": {
+  "20206": "Timekilling Time",
+  "20210": "LCB Regular Check-Up BokGak",
+  "20304": "Hell's Chicken",
+  "20405": "S.E.A",
+  "20408": "LCB Regular Check-Up",
+  "20508": "Timekilling Time BokGak",
+  "20509": "Mnestic Experience",
+  "20604": "S.E.A",
+  "20705": "Miracle in District 20",
+  "20808": "Miracle in District 20 BokGak",
+  "20909": "Nocturnal Sweeping BokGak",
+  "21003": "Hell's Chicken",
+  "21105": "Miracle in District 20",
+  "21107": "Murder on the WARP Express",
+  "21208": "Miracle in District 20 BokGak"
+ }
+}

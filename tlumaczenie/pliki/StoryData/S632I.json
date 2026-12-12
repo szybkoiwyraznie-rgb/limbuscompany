@@ -1,0 +1,139 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Gdzie jest Heathcliff?",
+      "kr_sha256": "9518dc196a13266c85cd1a72ef9cd426d6607145eca822b29cd99a6d4417f3b9",
+      "en_sha256": "ea9191914c1fe49e5250fe0d6f04a905ed37592fcbb3c68ddf4fea38d4c07fc3"
+    },
+    "dataList[id=10].content": {
+      "pl": "To ty jesteś taki naburmuszony, chociaż tak dawno mnie nie widziałeś.",
+      "kr_sha256": "83bcda2e4fe2fc76125cecf8cf07c19f64e26023e16a551f63bc85f8de6ba0e9",
+      "en_sha256": "556d814dbf4171a2e22309f0389a7a7f2c520e46faed2dff6a85fda9a9035ca2"
+    },
+    "dataList[id=11].content": {
+      "pl": "I… czemu jesteś taki brudny?",
+      "kr_sha256": "af606e66610c3535cd8cb800c9c62cd2a0c08973f12e59e3fd0c5b2414efea18",
+      "en_sha256": "5a0c29fc446e5d662a6397aafb682b05d7d9334ecd67b949a9778dfc14fdb408"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Ha, brudny?",
+      "kr_sha256": "ce167583672e3b7c6e5ccdc41c5a3701ab283fc3f83532584972fafb35488a2c",
+      "en_sha256": "f32dc994ec1fe56019146dc4767ec2ee5360507cfb7f481d9cbe0a1da98b6277"
+    },
+    "dataList[id=13].content": {
+      "pl": "No tak, pewnie. Taki się urodziłem.",
+      "kr_sha256": "11150ddc85df735891e835919918cbcc3195a0aaa4970f1aec5f3726eef83872",
+      "en_sha256": "75e8458f7efe90c9aec6d48a2e95f17847ab4804ffa8ae38345c412a57dab56d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Lubię być brudny i dalej będę tak żył.",
+      "kr_sha256": "844d15d667681137f227522b69182dbdfefaae07812e4a868704dffa6c768dd4",
+      "en_sha256": "6631daf374221fefd249f6d8dafbfdc5c1fa96de0562da760f847d05c965d3ba"
+    },
+    "dataList[id=15].content": {
+      "pl": "Co ty… Heathcliff!",
+      "kr_sha256": "6ab15b359de01c599374e06032198476c5a40f81af3eae6869301841d079a4eb",
+      "en_sha256": "b0be853d05ef8769c3cef2be9ac8c92d45b786981c3cf66559f0683fbd671491"
+    },
+    "dataList[id=16].content": {
+      "pl": "Dzień, w którym Heathcliff pierwszy raz mnie odtrącił…",
+      "kr_sha256": "fcf0e3c9c09aa923421c0c06dde39e92dccdbb05e2db0ec7f55b984c78476929",
+      "en_sha256": "a22afcd1e85ec09b03792dbabe47cab14ff21506e389a6d99f02fc1db1d2268e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Brat patrzył na to wszystko z taką miną, jakby miał cały świat u stóp.",
+      "kr_sha256": "228c40419fd305051c947609be46383f2036f8992f28e0a06007e5723a3ec1d1",
+      "en_sha256": "14feb06bc6fedf2ab90b6dddd233b165ea6621d486e834bbecbc68959a402f63"
+    },
+    "dataList[id=18].content": {
+      "pl": "Czy Heathcliff, kiedy poszedł do stodoły…",
+      "kr_sha256": "3cbec44787eef2746a89375bf6fb00ccf1ef7999de921a090c412608da884651",
+      "en_sha256": "775b08258939f07bf656ec12b62ab7203f82aca4c8a2f7af5f31a568eab17e3f"
+    },
+    "dataList[id=19].content": {
+      "pl": "…płakał?",
+      "kr_sha256": "ec731850a8bc17b339f24c0feb6b21af08753024922006993c1056ad355a6962",
+      "en_sha256": "7d2d383c73dcd3152b34a2f84b04fd8ac48777f0152a6eb99a5ea2290695deef"
+    },
+    "dataList[id=1].content": {
+      "pl": "A bo ja wiem, pewnie gdzieś leniwie chrapie. Hej, Heathcliff! Gdzieś ty się zaszył? Panienka Catherine raczyła wreszcie zawitać do domu.",
+      "kr_sha256": "bf35b7bc9218f73453f44decac5197659380309f6cbea74ee94dddde2d6cc39e",
+      "en_sha256": "6acff6fe2700767ffa62d08233206fa929fd4e83c6175231be3a64d5390be35c"
+    },
+    "dataList[id=20].content": {
+      "pl": "Catherine… ty przebiegła żmijo… Zmówiłaś się z mężem, żeby odebrać mi dom?",
+      "kr_sha256": "352461c8cb12a592486177233f5b39363f40909281ff191e223d6f926b2e97f9",
+      "en_sha256": "ab1baf53f7b292e9751aaf99b4559bfb0cd6d12b5b65d3458de423e9b544345f"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nawet to jedno… jedyne, co zostawił mi ojciec…!",
+      "kr_sha256": "679e567e65966cc41e3a3deefe164aff955fc74f92a23238a167366f6ab27f40",
+      "en_sha256": "63e7a0690b3ccd1888a03ec61f4896047e4522f50a1c0233f35e180242701105"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nie chciałam, żebyś żył tak, jakby rany z dzieciństwa trzymały cię za nogi, bracie.",
+      "kr_sha256": "c57ec51765ccd6e7a7084a42f561b067a18769ce0d8485964e2ba5c98e48d696",
+      "en_sha256": "7643c17d51d68040559faeb8bf7399df4f3207ca295030f4ffacfd2dbb2573e8"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wymachiwałeś tymi ranami jak bronią: biłeś Heathcliffa i raniłeś mnie.",
+      "kr_sha256": "9762e66d907b9fdd99c76f56f50daad109999df6bd2479fa85a8e351667f5406",
+      "en_sha256": "6cbfd4f3a9e508c3aeb6663f88aeda935029c43b92dfa4d7d4691202199c125f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zrobię wszystko, co w mojej mocy, żebyś wrócił do zdrowia, bracie.",
+      "kr_sha256": "8d0245de1f28136cc986fc1c19602d37e9c3af95327d77c7fc55d07a5f29cae0",
+      "en_sha256": "1927f441490c68cae7072d07b451a3c85cb0b7e0561090ba02698bfb72825521"
+    },
+    "dataList[id=25].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ale jeśli odtrącisz każdą szansę i sam wybierzesz drogę w tę przepaść…",
+      "kr_sha256": "6432df210ead379e306107bb629435eed22be386c491f4897a68a8e2d78479bd",
+      "en_sha256": "1d8fbdd8b38496bd8d8b0744542a1520b66d5eca66d71a7008e28ac7750a93c5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Może byś tak wyskoczył migiem i się przywitał, jak reszta służby?",
+      "kr_sha256": "0da186d19b4f6d0836a819a2a2d9ba26e7876acd52c3a9c5fa745ecaa1ee9f87",
+      "en_sha256": "d6390dfe52d9edbc5ab0f0cd7fb85cc433287e47c149540c7971b21433c1ed4a"
+    },
+    "dataList[id=3].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=4].content": {
+      "pl": "Heathcliff! Czemu masz taką nadąsaną minę? Zapomniałeś o mnie?",
+      "kr_sha256": "9d3953fff357cf9c3ff05fba41e52883d387f582dfc3f0d1d34a4bd36550c989",
+      "en_sha256": "1910064555fc9d64d244b923ba5ba35ba9371642a6c427ecf6a5e600dd6a6eef"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=6].content": {
+      "pl": "Co za bezczelność, Heathcliff. Kto ci pozwolił być niegrzecznym wobec mojej siostry?",
+      "kr_sha256": "6526d86d2d094eb32f13f30fced6b9cb94a69dfa697ba07b1cfa96ebf26637b7",
+      "en_sha256": "29f09b7c8202f028f3b1f5a458a1cee10e137dcafc08ad7ccc3f5c3968db36a6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czemu… się ze mnie śmiejesz?",
+      "kr_sha256": "1b1ee85892bf120fe508217ac4aed64db610f69b5801383a06326628ec0ad470",
+      "en_sha256": "ac14b92ef5a37cae6c0f25e65c6b806b6e6e4e7a20dcbf14d704265da639abee"
+    },
+    "dataList[id=8].content": {
+      "pl": "Co?",
+      "kr_sha256": "7affd3b6a521cc5ce57bd385402b4df28939896e1d6d2036b000e5bde3b65790",
+      "en_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Czemu… tak mówisz? Ja… wcale nie chciałam się z ciebie śmiać.",
+      "kr_sha256": "302bec2d01dfd5f71b9bd09c0c32689cbf9f639de624efcdb2266cd559f6af0d",
+      "en_sha256": "3922fbf701bee6ebd8c89ae41e59b8771f9496b85b906b2770137c164fa31aa4"
+    }
+  }
+}

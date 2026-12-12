@@ -1,0 +1,204 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nelly…",
+      "kr_sha256": "32a15586a1ab6904ae5911712842aa5a6ba84d6dd38a1b256b2d5b781ac2a549",
+      "en_sha256": "6fcd91128fa8480ef5c34e6c136a644becf8165f9be60bd64092abf1e29b967d"
+    },
+    "dataList[id=10].content": {
+      "pl": "Pytam, bo to ty!",
+      "kr_sha256": "9cb18f94bfe2dd0f2a36c0507ffed56941e035ebf5618be3b95249051ba11c32",
+      "en_sha256": "f167bc40718f7a11d38284ac9e4ce0756a8709b8bb2523af9e6460cae794bc6e"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mam… własnymi rękami zniszczyć nawet nasze dzieciństwo?",
+      "kr_sha256": "ae95ae5de7f91ed345a9401e315d7003c5b636a522239fe669736672f68d76dd",
+      "en_sha256": "d77cb0f2d60cfe61f354bf8d510d2cc447473d9ca3ac4ba08cbc7124b90c5aca"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "Heathcliff… czego ty się boisz najbardziej?",
+      "kr_sha256": "af83af71e221ccf8594e594cb0d0572fa611c8e163244e7d992adce7f3dc5d1e",
+      "en_sha256": "926427e8de2ebbf7a00405d6265fa627d8a9878643348fd2028dbadc2a3b5548"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ja… nie bałam się ani ducha, którego podobno widziała panienka Catherine… ani burz, które czasem szalały nad tą rezydencją… ani pana Hindleya, który ledwie wypił, zaczynał się awanturować… Ha, niczego się nie bałam, ale…",
+      "kr_sha256": "2cdbc87eb233e6c06aae34a8984d929984d2f097f482ade98c08431e9606ad6d",
+      "en_sha256": "30f40a954ec40ff33862d94f31986081aa5430b266d75cef68b3d39cb507d360"
+    },
+    "dataList[id=15].content": {
+      "pl": "Aż pewnego dnia… jednak znalazło się coś, czego się bałam.",
+      "kr_sha256": "2b1900f125135ef667483dfeea8f69f4cded6cf0ca8493c9f7c3c06b6f920087",
+      "en_sha256": "420a0ebb3bee789b763f281702538857a281f7a829852349f30dd3de0cc598d6"
+    },
+    "dataList[id=16].content": {
+      "pl": "Pewna osoba… która starzała się, wyniszczona na ciele i duszy.",
+      "kr_sha256": "86457db0c3c799a590e357c6b9c6afb89232dc8245d726f3bcfa509dd198a579",
+      "en_sha256": "1ad92858f12ae5adf18c5bd25df7244d7e976ebf9b29f2259b5ae93c9460ed47"
+    },
+    "dataList[id=17].content": {
+      "pl": "To byłam ja. W każdym świecie cierpiałam przez ciebie, Heathcliff, i przez panienkę Catherine.",
+      "kr_sha256": "6bb64a4c778c9a3ec5a8273d50465df8384c8bbada1f2738100a22621f1e23c8",
+      "en_sha256": "6cb940f3f7f91e3ce7acc1a115d82feae8abead7b2fe6419137a659d7b0b2ddc"
+    },
+    "dataList[id=18].content": {
+      "pl": "Między tobą a panienką Catherine zawsze krążyła nienawiść, nieporozumienia i straszliwe obsesje…",
+      "kr_sha256": "d10e9f4b1b182b3bcfc99615b09c1dead47ab4537bb38cfdb6e972606acdf4ca",
+      "en_sha256": "134fd45fb7693a86488d21d7f498065da3c8a4b49fa7a74853d0951c7dfa4d9a"
+    },
+    "dataList[id=19].content": {
+      "pl": "A ja, wszędzie, wpadałam pod szprychy tego koła, wciągało mnie i toczyłam się z nim aż do śmierci ze starości. I tak w kółko… w kółko…",
+      "kr_sha256": "d5fb1a5159b0359f3d266f8dbe18837b9e3664c1d464535f020ebb56abab3620",
+      "en_sha256": "71fa56168b5373fff4b9687bac9b8ffe511cf7a2b4ea0621e33fe29562365a3b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ty… zdradziłaś?",
+      "kr_sha256": "f46e68725c07ad1931a0fe5bfb9caa78822de62ebb04b5fff35bd5fabd20ffeb",
+      "en_sha256": "35990cd20830ddb3aeaeab902baded413d9bf12ded1a6b7da2be3dc2c8a5f81a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Najstraszniejsze było to…",
+      "kr_sha256": "902b69bca8d8fc628111fe1e0c8c4665e846e2fa0fd2699ef2184ddb44adb058",
+      "en_sha256": "6427b4fed257be127268ff1a6d48536b1ead8b1566447d5b63ba2cb805c2a875"
+    },
+    "dataList[id=21].content": {
+      "pl": "…że w żadnym z tych światów aż do końca nie wiedziałam nawet, że przez całe życie kradliście mi je po kawałeczku.",
+      "kr_sha256": "f75d7317fd03571e1df4ed17bbf477cc461c899a1102e99d81490e1996df59f6",
+      "en_sha256": "f9ded68123c8ed111e80a270d7a01f4fd911eaa1313bc636b1f3c931aa167ff3"
+    },
+    "dataList[id=22].content": {
+      "pl": "Więc… pokazałam to i panience.",
+      "kr_sha256": "dfd58d42d2494e1ff82992c090b500e5c19b0e77cd82023531ca87858a3b59bb",
+      "en_sha256": "9a500f65970ce8c74881a1255eeb90ce75ed9af1f42b4828335b674da3217425"
+    },
+    "dataList[id=23].content": {
+      "pl": "Powiedziałam jej tylko… tylko tyle, że to odłamek lustra, w którym można zobaczyć to, co się pragnie zobaczyć.",
+      "kr_sha256": "99242c9734f62fe0479e0c62bad48d3d38612b68957fb2dab79e74f23775c435",
+      "en_sha256": "ca6f95cab6793b700bde5a548011e0f8a4d73bcf4f234cba8d0985ebb4c619a2"
+    },
+    "dataList[id=24].content": {
+      "pl": "Odłamek lustra wywołuje w ludzkim sercu niezliczone pęknięcia.",
+      "kr_sha256": "64b931bd937109ccab26b8e6120618053a46d6cd400d4bb69cc3345b71c438ba",
+      "en_sha256": "57738dd5d2cdc4f5f3bd1795a5b9b6f220817f34f585577f6e61d46e1c7e49b8"
+    },
+    "dataList[id=25].content": {
+      "pl": "Bo wstrząsa wszystkim, czym człowiek był przez całe życie.",
+      "kr_sha256": "fb31b3cb4899d5121b96715b8561d2ca4e5b542fc36c6dd1463bc97f68fb2962",
+      "en_sha256": "cc10671d65c265f6002994180fe97e0c71da88bb72b1de559c3bd61dc0514864"
+    },
+    "dataList[id=26].content": {
+      "pl": "Sprawia, że wszystkie dotychczasowe starania wydają się niczym…",
+      "kr_sha256": "86b2b1aeccba54eda1d630ee856449cf203b822001332bc13a3936d52ea80e08",
+      "en_sha256": "dc6b19f8741f558c14753892b222e84bed01a8aedb51d2d89754b0ff6997f678"
+    },
+    "dataList[id=27].content": {
+      "pl": "…a co więcej, zasiewa wątpliwość.",
+      "kr_sha256": "8d00e556ba40dbe4213b43b377a3815554cc200d755d061493e9ca6814afb59c",
+      "en_sha256": "edf0c6244715b1d292fe5acf24d7bb486afa409df245ecc1dffb87aa044d37d2"
+    },
+    "dataList[id=28].content": {
+      "pl": "Wątpliwość co do samego kierunku, w którym się zmierza, a jednocześnie…",
+      "kr_sha256": "321a09847b11cd33b712e2a06a0039d0b86d58ecc6d362239182bedf8fa5b3c9",
+      "en_sha256": "84ef327e0560611802be1d29d17f1ddbbf07c86c3d3f02d01e9c56137b25fe88"
+    },
+    "dataList[id=29].content": {
+      "pl": "…każe ingerować nawet w siebie z innych światów. W niezachwianym przekonaniu, że to słuszne wtrącanie się.",
+      "kr_sha256": "25a777b282ec537fb5118518871e45ab48f31acc6758dccc0f5416d0b6523227",
+      "en_sha256": "09e23944a342d4a695cbdfc5649a6aa194e9723d05182d68a1d2d6ec9db6ddfe"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ta rezydencja nigdy nie była po twojej stronie. Ani razu.",
+      "kr_sha256": "c6279b5d47c5982d6f72789b1dce1953e4f9f8e0ad7d179a0471991474682f36",
+      "en_sha256": "fe04786145ec02aaa9a5702e77ce9099d6c9603a76f66cb92b98715265ab2e8d"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jeżeli ktoś pokazał Nelly to lustro… to zapewne właśnie tego chciał.",
+      "kr_sha256": "c37b11d16db2cdbce62365a4c6a72984a763923eb35f2fb8599ccf548ea8fa37",
+      "en_sha256": "ad47a3eadbf7d85dc906115a1073c0a3ad1de44391d66510420ba3fe4afede7c"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ale technologia lustrzana, która pozwala na tak daleko idącą interakcję, to z pewnością…",
+      "kr_sha256": "2a9c426d27a696a5306937c6596d55f43c5e5ce2619e0977c43a23e4bacf4c8c",
+      "en_sha256": "065f2aa5c2d7a313f5f8ffe34d4cda1a39ff69e6ae6789dfeeedc6cb93c94fb9"
+    },
+    "dataList[id=32].content": {
+      "pl": "Potem… wszystko już poszło gładko.",
+      "kr_sha256": "d0ee09a8cdbd800421159fb90a857abd62fbc3df502ebd15a8233f83944b61a5",
+      "en_sha256": "7c4c35e7cbf3022ef051d2cdcde59835d18b8c17420d5c645f82bc488552a98a"
+    },
+    "dataList[id=33].content": {
+      "pl": "Całymi godzinami nie wychodziła z pokoju, rozmawiając z kimś po drugiej stronie lustra, kto cierpiał tak samo jak ona…",
+      "kr_sha256": "08779cf461f0f9352562725a479057f46a503e347ccdb51142bad7d62aa0484f",
+      "en_sha256": "13c1db6dbb2f1c2e569c71faca0d6dc70db89d260b9b23621b3e554725202ca4"
+    },
+    "dataList[id=34].content": {
+      "pl": "…i tak zaczęło powstawać to laboratorium.",
+      "kr_sha256": "f0e9d68c8ef12875c3b8da2ceab8f5d008447418082e97a18ec863c4a15f75c5",
+      "en_sha256": "e385bca806435106929c4e407b18d5ce1d6322d64147e7dccc3b719a75d58e3d"
+    },
+    "dataList[id=35].content": {
+      "pl": "Nawet jej się nie śniło. Aż do chwili, gdy zasnęła w trumnie, ufała mi bez cienia wątpliwości! Dziecko wychowane w klatce jest takie naiwne.",
+      "kr_sha256": "bce7c907cc86ac3c26ef5e547338e1e23dec1659327f5035be7d9f9ff78e261e",
+      "en_sha256": "aa43a77767cc9aee8ed3fb5c86618c2f215bb61552df6ae8e004e36af2f61d0a"
+    },
+    "dataList[id=36].content": {
+      "pl": "Albo nie, to nie naiwność, tylko rzecz oczywista? Panienka zawsze musiała mieć wszystko kręcące się wokół siebie, inaczej nie była zadowolona.",
+      "kr_sha256": "c9b7f61e27e0f1cd2691cd970a3bef878c9996dc46211f174082a7ce1d98b551",
+      "en_sha256": "94ed33f70d55e62045c5e613f0ffa161e3d80584fc8539db83443e176a41a6fb"
+    },
+    "dataList[id=37].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ale nie przekreślaj wszystkich naszych wspólnych lat.",
+      "kr_sha256": "66b074e77b72ee4f02b5119d630c60b046957aace5d1e3e9ed7ffbefda8ff268",
+      "en_sha256": "fce06908a4bc2d560996d469d41372e89825951263927a204e06d31e41ecb1d3"
+    },
+    "dataList[id=39].content": {
+      "pl": "Litość, którą czułam, kiedy się nad tobą znęcali, i to, że modliłam się, żeby kiedyś los obszedł się z tobą lepiej niż z kimkolwiek… to wszystko było szczere.",
+      "kr_sha256": "a8ba5575b32ef738145f1af9e2b977bb159fb4ef9b47844b7ec9acb5027f889a",
+      "en_sha256": "a5dfbd5bb8751a83ee87e3e0db9954c34de76c37d235091ece25775c722589d3"
+    },
+    "dataList[id=3].content": {
+      "pl": "A to słowo, “zdrada”, Heathcliff… trochę mi przykro, że go używasz.",
+      "kr_sha256": "aba88997702f8704968c9833de906ad1930e4ce6ce23388c44a009e4782c50f8",
+      "en_sha256": "6888517a04824ec9c2037d4c829c3ede332f1c103e24b6988a623594ab92cf63"
+    },
+    "dataList[id=4].content": {
+      "pl": "Heathcliff podchodzi do Nelly.",
+      "kr_sha256": "be9e44e46ea8bc6c4a7e2bc6f8b9a9d79239d67ef055b6f1f82a475b33e3d673",
+      "en_sha256": "765625a1134a4a8655145045e2cc8c2d3c769c9a4cc795d13da6695f7c66efd8"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nie potrafię sobie wyobrazić, jak bardzo czuje się zdradzony.",
+      "kr_sha256": "7561e97078c3a434888cee1ebe4e6d1aebf8cd3ef014292bf4e5836ebd216b0c",
+      "en_sha256": "e9eeb6373eabbf0fc8ad981c158965f571296ba87dc54493aa73b9aab3ffb861"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=7].content": {
+      "pl": "Powiedz… powiedz mi dlaczego.",
+      "kr_sha256": "1fee929cba6d8d6aa1a94a888ad726c9732e8a91015bbffe656d25043972f520",
+      "en_sha256": "74f5eea1b386a0299665760aaa6cba437f1ecd50281a6fa7f1a5eaa488407235"
+    },
+    "dataList[id=8].content": {
+      "pl": "Naprawdę się zmieniłeś, Heathcliff.",
+      "kr_sha256": "8e2460265ef6389a315049aa1328a019f57f2846278fa885aa04d3424cb0920d",
+      "en_sha256": "37a9aa88280a256918b58599ae92c3a131a696417ed56a7462a8cf24860a5f22"
+    },
+    "dataList[id=9].content": {
+      "pl": "Kiedyś nawet byś nie zapytał dlaczego.",
+      "kr_sha256": "e44f7a8e0dc73e81f971257f03a284ae2ca69430b5c2f63264ec2fc02ba1d9bf",
+      "en_sha256": "b055c33cdbb7ccc6191f859783fc956c1a560d0b16d0b6d61a1340c3f13869ca"
+    }
+  }
+}

@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=2030511].levelList[level=1].name": {
-      "pl": "Kopczyk Życzeń",
+      "pl": "Kamień Życzeń",
       "kr_sha256": "8d0da4c4cc6381c2e9ab3aeacc552194873e236b8de4c4ff9a30d11b0bc8b0dd",
-      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c",
-      "origin": "ai"
+      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c"
     },
     "dataList[id=2030511].levelList[level=3].abName": {
       "pl": "Układanie Pagodek",
@@ -49,10 +48,9 @@
       "origin": "ai"
     },
     "dataList[id=2030511].levelList[level=3].name": {
-      "pl": "Kopczyk Życzeń",
+      "pl": "Kamień Życzeń",
       "kr_sha256": "8d0da4c4cc6381c2e9ab3aeacc552194873e236b8de4c4ff9a30d11b0bc8b0dd",
-      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c",
-      "origin": "ai"
+      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c"
     },
     "dataList[id=2030511].levelList[level=4].abName": {
       "pl": "Układanie Pagodek",
@@ -79,10 +77,9 @@
       "origin": "ai"
     },
     "dataList[id=2030511].levelList[level=4].name": {
-      "pl": "Kopczyk Życzeń",
+      "pl": "Kamień Życzeń",
       "kr_sha256": "8d0da4c4cc6381c2e9ab3aeacc552194873e236b8de4c4ff9a30d11b0bc8b0dd",
-      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c",
-      "origin": "ai"
+      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c"
     },
     "dataList[id=2030521].levelList[level=1].abName": {
       "pl": "Układanie Pagodek",
@@ -121,10 +118,9 @@
       "origin": "ai"
     },
     "dataList[id=2030521].levelList[level=1].name": {
-      "pl": "Kopczyk Życzeń",
+      "pl": "Kamień Życzeń",
       "kr_sha256": "8d0da4c4cc6381c2e9ab3aeacc552194873e236b8de4c4ff9a30d11b0bc8b0dd",
-      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c",
-      "origin": "ai"
+      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c"
     },
     "dataList[id=2030521].levelList[level=3].abName": {
       "pl": "Układanie Pagodek",
@@ -163,10 +159,9 @@
       "origin": "ai"
     },
     "dataList[id=2030521].levelList[level=3].name": {
-      "pl": "Kopczyk Życzeń",
+      "pl": "Kamień Życzeń",
       "kr_sha256": "8d0da4c4cc6381c2e9ab3aeacc552194873e236b8de4c4ff9a30d11b0bc8b0dd",
-      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c",
-      "origin": "ai"
+      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c"
     },
     "dataList[id=2030521].levelList[level=4].abName": {
       "pl": "Układanie Pagodek",
@@ -205,10 +200,9 @@
       "origin": "ai"
     },
     "dataList[id=2030521].levelList[level=4].name": {
-      "pl": "Kopczyk Życzeń",
+      "pl": "Kamień Życzeń",
       "kr_sha256": "8d0da4c4cc6381c2e9ab3aeacc552194873e236b8de4c4ff9a30d11b0bc8b0dd",
-      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c",
-      "origin": "ai"
+      "en_sha256": "e78f93e25142c047496cf7b1fdfd4e05f61ae5cf570cd2a9a16b255360c6751c"
     },
     "dataList[id=2030611].levelList[level=1].abName": {
       "pl": "Śniąca Elektryczna Owca",
@@ -223,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=2030611].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 1)\n[BeforeAttack] jeżeli ta jednostka ma 20+ Licznika [Charge], zużywa 20 Liczników [Charge], zadając +30% obrażeń",
+      "pl": "[BeforeAttack] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 1)\n[BeforeAttack] jeżeli ta jednostka ma 20+ Licznika [Charge], zużywa 20 Liczników [Charge], zadając +30% obrażeń",
       "kr_sha256": "0a93c3133f9782477f8b04beabf60b8feef6a4cf0cd5910e53d11966753831d6",
       "en_sha256": "7d422fa08c00498626ad088d977843ce6717ed282fba8bcb70c4fcada620f250",
       "origin": "ai"
@@ -231,8 +225,7 @@
     "dataList[id=2030611].levelList[level=1].name": {
       "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
-      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
-      "origin": "ai"
+      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2030611].levelList[level=3].abName": {
       "pl": "Śniąca Elektryczna Owca",
@@ -247,7 +240,7 @@
       "origin": "ai"
     },
     "dataList[id=2030611].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 2)\n[BeforeAttack] zadaje +((Rezonans Zawiści - 3) x 5)% obrażeń (maks. 15)\n[BeforeAttack] przy 20+ Licznika [Charge] zużywa 20, zadając +35% obrażeń",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 2)\n[BeforeAttack] zadaje +((Rezonans Zazdrości - 3) x 5)% obrażeń (maks. 15)\n[BeforeAttack] przy 20+ Licznika [Charge] zużywa 20, zadając +35% obrażeń",
       "kr_sha256": "852cf26098994242d0b7f68d1ab420cbf0b78dc113d91a069beb5e558214cc1b",
       "en_sha256": "764cce4ffb97e4ae3be73a166c24a3ad3c3cc3f3a8b6b64bdc8bb9c57bb9cc68",
       "origin": "ai"
@@ -255,8 +248,7 @@
     "dataList[id=2030611].levelList[level=3].name": {
       "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
-      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
-      "origin": "ai"
+      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2030611].levelList[level=4].abName": {
       "pl": "Śniąca Elektryczna Owca",
@@ -271,7 +263,7 @@
       "origin": "ai"
     },
     "dataList[id=2030611].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 3)\n[BeforeAttack] zadaje +((Rezonans Zawiści - 3) x 10)% obrażeń (maks. 30)\n[BeforeAttack] przy 20+ Licznika [Charge] zużywa 20, zadając +40% obrażeń",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 3)\n[BeforeAttack] zadaje +((Rezonans Zazdrości - 3) x 10)% obrażeń (maks. 30)\n[BeforeAttack] przy 20+ Licznika [Charge] zużywa 20, zadając +40% obrażeń",
       "kr_sha256": "09c06b8913aa15a3a1532266a44096d6509897390b9cf7224addd69551828741",
       "en_sha256": "61bc08bf279c1b14f63455c5d0f759523a6a4b81a50e64244c982d1acd7212e2",
       "origin": "ai"
@@ -279,8 +271,7 @@
     "dataList[id=2030611].levelList[level=4].name": {
       "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
-      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
-      "origin": "ai"
+      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2030621].levelList[level=1].abName": {
       "pl": "Śniąca Elektryczna Owca",
@@ -295,7 +286,7 @@
       "origin": "ai"
     },
     "dataList[id=2030621].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. 1)\n[BeforeAttack] zadaje +((Rezonans Zawiści - 3) x 5)% obrażeń (maks. 15%)\n[BeforeAttack] przy Liczniku [Charge] niższym niż 20 zużywa 1,5% Maks. HP za każdy brakujący Licznik [Charge], podnosząc Licznik [Charge] do 20\n[BeforeAttack] zużywa do 20 Liczników [Charge], zadając +2,5% obrażeń za każdy zużyty Licznik [Charge] (maks. 50%)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. 1)\n[BeforeAttack] zadaje +((Rezonans Zazdrości - 3) x 5)% obrażeń (maks. 15%)\n[BeforeAttack] przy Liczniku [Charge] niższym niż 20 zużywa 1,5% Maks. HP za każdy brakujący Licznik [Charge], podnosząc Licznik [Charge] do 20\n[BeforeAttack] zużywa do 20 Liczników [Charge], zadając +2,5% obrażeń za każdy zużyty Licznik [Charge] (maks. 50%)",
       "kr_sha256": "0a9dde86a3b90428415fc4a0cc087acb29737054ec5af0e030951bb89a33836f",
       "en_sha256": "208abd30b49ca02537bb086670d5074d7ac5fe12a51720ff16b456b82d32b984",
       "origin": "ai"
@@ -303,8 +294,7 @@
     "dataList[id=2030621].levelList[level=1].name": {
       "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
-      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
-      "origin": "ai"
+      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2030621].levelList[level=3].abName": {
       "pl": "Śniąca Elektryczna Owca",
@@ -319,7 +309,7 @@
       "origin": "ai"
     },
     "dataList[id=2030621].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. <style=\"highlight\">2</style>)\n[BeforeAttack] zadaje +((Rezonans Zawiści - 3) x <style=\"highlight\">8</style>)% obrażeń (maks. <style=\"highlight\">24</style>%)\n[BeforeAttack] przy Liczniku [Charge] niższym niż 20 zużywa 1,5% Maks. HP za każdy brakujący Licznik [Charge], podnosząc Licznik [Charge] do 20\n[BeforeAttack] zużywa do 20 Liczników [Charge], zadając +<style=\"highlight\">3,5</style>% obrażeń za każdy zużyty Licznik [Charge] (maks. <style=\"highlight\">70</style>%)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. <style=\"highlight\">2</style>)\n[BeforeAttack] zadaje +((Rezonans Zazdrości - 3) x <style=\"highlight\">8</style>)% obrażeń (maks. <style=\"highlight\">24</style>%)\n[BeforeAttack] przy Liczniku [Charge] niższym niż 20 zużywa 1,5% Maks. HP za każdy brakujący Licznik [Charge], podnosząc Licznik [Charge] do 20\n[BeforeAttack] zużywa do 20 Liczników [Charge], zadając +<style=\"highlight\">3,5</style>% obrażeń za każdy zużyty Licznik [Charge] (maks. <style=\"highlight\">70</style>%)",
       "kr_sha256": "32cf77fcbe3526c7610016ef5c2111bd4de651a056d50457d5708bec9617209f",
       "en_sha256": "0a9243c4474ab4e6a787357d908692dfc3418b25baaa4fa4404ae8330f7d2112",
       "origin": "ai"
@@ -327,8 +317,7 @@
     "dataList[id=2030621].levelList[level=3].name": {
       "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
-      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
-      "origin": "ai"
+      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2030621].levelList[level=4].abName": {
       "pl": "Śniąca Elektryczna Owca",
@@ -343,7 +332,7 @@
       "origin": "ai"
     },
     "dataList[id=2030621].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zawiści - 2) Wagi Ataku (maks. <style=\"highlight\">3</style>)\n[BeforeAttack] zadaje +((Rezonans Zawiści - 3) x <style=\"highlight\">12</style>)% obrażeń (maks. <style=\"highlight\">36</style>%)\n[BeforeAttack] przy Liczniku [Charge] niższym niż 20 zużywa <style=\"highlight\">1</style>%% Maks. HP za każdy brakujący Licznik [Charge], podnosząc Licznik [Charge] do 20\n[BeforeAttack] zużywa do 20 Liczników [Charge], zadając +<style=\"highlight\">5</style>% obrażeń za każdy zużyty Licznik [Charge] (maks. <style=\"highlight\">100</style>%)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje (Rezonans Zazdrości - 2) Wagi Ataku (maks. <style=\"highlight\">3</style>)\n[BeforeAttack] zadaje +((Rezonans Zazdrości - 3) x <style=\"highlight\">12</style>)% obrażeń (maks. <style=\"highlight\">36</style>%)\n[BeforeAttack] przy Liczniku [Charge] niższym niż 20 zużywa <style=\"highlight\">1</style>%% Maks. HP za każdy brakujący Licznik [Charge], podnosząc Licznik [Charge] do 20\n[BeforeAttack] zużywa do 20 Liczników [Charge], zadając +<style=\"highlight\">5</style>% obrażeń za każdy zużyty Licznik [Charge] (maks. <style=\"highlight\">100</style>%)",
       "kr_sha256": "3e790cf62b5c48318f9e014c7179b10056f2dc89ae0eb369a54c8ec8e76da2e8",
       "en_sha256": "fa74d03d107e2608282d49c252dbb357c930253cf5c0c96a815237968dda7cb8",
       "origin": "ai"
@@ -351,8 +340,7 @@
     "dataList[id=2030621].levelList[level=4].name": {
       "pl": "Elektryczny Wrzask",
       "kr_sha256": "0b72193a6a0b3fb15e3ad2a3ca7d4af1c15cb4c2ac80f1f981cd0a511e0f340c",
-      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa",
-      "origin": "ai"
+      "en_sha256": "0259bf7b15783053b76157dc71eeb38b46f5f5719683022424b397de0e04e4fa"
     },
     "dataList[id=2030711].levelList[level=1].abName": {
       "pl": "Czterysta Róż",
@@ -421,10 +409,9 @@
       "origin": "ai"
     },
     "dataList[id=2030711].levelList[level=1].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
-      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
-      "origin": "ai"
+      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325"
     },
     "dataList[id=2030711].levelList[level=3].abName": {
       "pl": "Czterysta Róż",
@@ -493,10 +480,9 @@
       "origin": "ai"
     },
     "dataList[id=2030711].levelList[level=3].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
-      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
-      "origin": "ai"
+      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325"
     },
     "dataList[id=2030711].levelList[level=4].abName": {
       "pl": "Czterysta Róż",
@@ -565,10 +551,9 @@
       "origin": "ai"
     },
     "dataList[id=2030711].levelList[level=4].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
-      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
-      "origin": "ai"
+      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325"
     },
     "dataList[id=2030721].levelList[level=1].abName": {
       "pl": "Czterysta Róż",
@@ -613,10 +598,9 @@
       "origin": "ai"
     },
     "dataList[id=2030721].levelList[level=1].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
-      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
-      "origin": "ai"
+      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325"
     },
     "dataList[id=2030721].levelList[level=3].abName": {
       "pl": "Czterysta Róż",
@@ -661,10 +645,9 @@
       "origin": "ai"
     },
     "dataList[id=2030721].levelList[level=3].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
-      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
-      "origin": "ai"
+      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325"
     },
     "dataList[id=2030721].levelList[level=4].abName": {
       "pl": "Czterysta Róż",
@@ -709,13 +692,12 @@
       "origin": "ai"
     },
     "dataList[id=2030721].levelList[level=4].name": {
-      "pl": "Tęsknota - Mircalla",
+      "pl": "Pragnienie - Mircalla",
       "kr_sha256": "043b5316dfb7d545bd1b6a892d09565621a5fd0d61c4be24f9a536eeac57caa4",
-      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325",
-      "origin": "ai"
+      "en_sha256": "2ef9f6687727c07fcc968a94defac40863b0ccf31e8ca40dcf527a8d3aecc325"
     },
     "dataList[id=2030811].levelList[level=1].abName": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
       "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
       "origin": "ai"
@@ -741,11 +723,10 @@
     "dataList[id=2030811].levelList[level=1].name": {
       "pl": "Czerwony Arkusz",
       "kr_sha256": "47b4d82a978daa1c601d182a434b4e26fe3661f3959a261974ca989de7c5f93e",
-      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e",
-      "origin": "ai"
+      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e"
     },
     "dataList[id=2030811].levelList[level=3].abName": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
       "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
       "origin": "ai"
@@ -777,11 +758,10 @@
     "dataList[id=2030811].levelList[level=3].name": {
       "pl": "Czerwony Arkusz",
       "kr_sha256": "47b4d82a978daa1c601d182a434b4e26fe3661f3959a261974ca989de7c5f93e",
-      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e",
-      "origin": "ai"
+      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e"
     },
     "dataList[id=2030811].levelList[level=4].abName": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
       "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
       "origin": "ai"
@@ -813,11 +793,10 @@
     "dataList[id=2030811].levelList[level=4].name": {
       "pl": "Czerwony Arkusz",
       "kr_sha256": "47b4d82a978daa1c601d182a434b4e26fe3661f3959a261974ca989de7c5f93e",
-      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e",
-      "origin": "ai"
+      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e"
     },
     "dataList[id=2030821].levelList[level=1].abName": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
       "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
       "origin": "ai"
@@ -855,11 +834,10 @@
     "dataList[id=2030821].levelList[level=1].name": {
       "pl": "Czerwony Arkusz",
       "kr_sha256": "47b4d82a978daa1c601d182a434b4e26fe3661f3959a261974ca989de7c5f93e",
-      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e",
-      "origin": "ai"
+      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e"
     },
     "dataList[id=2030821].levelList[level=3].abName": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
       "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
       "origin": "ai"
@@ -897,11 +875,10 @@
     "dataList[id=2030821].levelList[level=3].name": {
       "pl": "Czerwony Arkusz",
       "kr_sha256": "47b4d82a978daa1c601d182a434b4e26fe3661f3959a261974ca989de7c5f93e",
-      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e",
-      "origin": "ai"
+      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e"
     },
     "dataList[id=2030821].levelList[level=4].abName": {
-      "pl": "By Nikt Nie Płakał",
+      "pl": "Aby Nikt Nie Płakał",
       "kr_sha256": "2c54ae6796f8f632ca927767e50556d5f7ea02e127cf782f8a6fc4423a34d8c6",
       "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e",
       "origin": "ai"
@@ -939,8 +916,7 @@
     "dataList[id=2030821].levelList[level=4].name": {
       "pl": "Czerwony Arkusz",
       "kr_sha256": "47b4d82a978daa1c601d182a434b4e26fe3661f3959a261974ca989de7c5f93e",
-      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e",
-      "origin": "ai"
+      "en_sha256": "0b74e331af0be5dc64566d6943a4778be1c2925250b1546bd06a6e5da610a16e"
     },
     "dataList[id=2030911].levelList[level=1].abName": {
       "pl": "Królowa Nienawiści",
@@ -979,7 +955,7 @@
       "origin": "ai"
     },
     "dataList[id=2030911].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] nakłada 1 [MagicalGirlResponse] na (1 + (Rezonans Zawiści / 3)) losowych innych sojuszników (maks. 3 sojuszników)\n\n[BeforeAttack] zyskuje +([Charge] - 1) Wagi Ataku (maks. 3)\n\n[EndSkill]  zużywa wszystkie Liczniki [Charge] tej jednostki, lecąc (2 + (Rezonans Zawiści / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Charge])% HP  (maks. 5 sojuszników, maks. 5%)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [ArcanaQueenOfHate]",
+      "pl": "[BeforeAttack] nakłada 1 [MagicalGirlResponse] na (1 + (Rezonans Zazdrości / 3)) losowych innych sojuszników (maks. 3 sojuszników)\n\n[BeforeAttack] zyskuje +([Charge] - 1) Wagi Ataku (maks. 3)\n\n[EndSkill]  zużywa wszystkie Liczniki [Charge] tej jednostki, lecąc (2 + (Rezonans Zazdrości / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Charge])% HP  (maks. 5 sojuszników, maks. 5%)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [ArcanaQueenOfHate]",
       "kr_sha256": "34b8a590ddc513e55c2ee13dc018c981afaa2ad42dd827330cddc2d5a6cb2959",
       "en_sha256": "6a5d02dc0dbc65a46ed100f7adb19a1063192f884e54d9b9b6cfa3ef3aab89ff",
       "origin": "ai"
@@ -987,8 +963,7 @@
     "dataList[id=2030911].levelList[level=1].name": {
       "pl": "W Imię Miłości i Nienawiści - Major Arcana Slave!!!",
       "kr_sha256": "822c8c0dd41686b1eb08848823bf1326da730403ff8fbddc31955c8bdeedf363",
-      "en_sha256": "f01d165cfea04ba079744ffafc90ee1809e182268551347f32f7c3127721e627",
-      "origin": "ai"
+      "en_sha256": "f01d165cfea04ba079744ffafc90ee1809e182268551347f32f7c3127721e627"
     },
     "dataList[id=2030911].levelList[level=3].abName": {
       "pl": "Królowa Nienawiści",
@@ -1027,7 +1002,7 @@
       "origin": "ai"
     },
     "dataList[id=2030911].levelList[level=3].desc": {
-      "pl": "[BeforeAttack] nakłada 1 [MagicalGirlResponse] na (1 + (Rezonans Zawiści / 3)) losowych innych sojuszników (maks. 3 sojuszników)\n<style=\"highlight\">- jeżeli ta jednostka ma [MagicalGirlAppear], zamiast tego nakłada 2 [MagicalGirlResponse] na (1 + (Rezonans Zawiści / 3)) losowych innych sojuszników (maks. 3 sojuszników)</style>\n\n[BeforeAttack] zyskuje +([Charge] - 1) Wagi Ataku (maks. <style=\"highlight\">5</style>)\n\n[EndSkill] zużywa wszystkie Liczniki [Charge] tej jednostki, lecąc (2 + (Rezonans Zawiści / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Charge])% HP (maks. 5 sojuszników, maks. <style=\"highlight\">8</style>%)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [ArcanaQueenOfHate]",
+      "pl": "[BeforeAttack] nakłada 1 [MagicalGirlResponse] na (1 + (Rezonans Zazdrości / 3)) losowych innych sojuszników (maks. 3 sojuszników)\n<style=\"highlight\">- jeżeli ta jednostka ma [MagicalGirlAppear], zamiast tego nakłada 2 [MagicalGirlResponse] na (1 + (Rezonans Zazdrości / 3)) losowych innych sojuszników (maks. 3 sojuszników)</style>\n\n[BeforeAttack] zyskuje +([Charge] - 1) Wagi Ataku (maks. <style=\"highlight\">5</style>)\n\n[EndSkill] zużywa wszystkie Liczniki [Charge] tej jednostki, lecąc (2 + (Rezonans Zazdrości / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Charge])% HP (maks. 5 sojuszników, maks. <style=\"highlight\">8</style>%)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [ArcanaQueenOfHate]",
       "kr_sha256": "90d2a04b6d6f9cfbf965d101c57bf379ecb71d9d2731e65211dde0d7639986c4",
       "en_sha256": "703066ab715de6194a1091da5335aa8261b2285b3ef2b9ce2ceff9cac5f27f26",
       "origin": "ai"
@@ -1035,8 +1010,7 @@
     "dataList[id=2030911].levelList[level=3].name": {
       "pl": "W Imię Miłości i Nienawiści - Major Arcana Slave!!!",
       "kr_sha256": "822c8c0dd41686b1eb08848823bf1326da730403ff8fbddc31955c8bdeedf363",
-      "en_sha256": "f01d165cfea04ba079744ffafc90ee1809e182268551347f32f7c3127721e627",
-      "origin": "ai"
+      "en_sha256": "f01d165cfea04ba079744ffafc90ee1809e182268551347f32f7c3127721e627"
     },
     "dataList[id=2030911].levelList[level=4].abName": {
       "pl": "Królowa Nienawiści",
@@ -1081,7 +1055,7 @@
       "origin": "ai"
     },
     "dataList[id=2030911].levelList[level=4].desc": {
-      "pl": "[BeforeAttack] nakłada 1 [MagicalGirlResponse] na (1 + (Rezonans Zawiści / <style=\"highlight\">2</style>)) losowych innych sojuszników (maks. <style=\"highlight\">4</style> sojuszników)\n- jeżeli ta jednostka ma [MagicalGirlAppear], zamiast tego nakłada 2 [MagicalGirlResponse] na (1 + (Rezonans Zawiści / <style=\"highlight\">2</style>)) losowych innych sojuszników (maks. <style=\"highlight\">4</style> sojuszników)\n\n[BeforeAttack] zyskuje +([Charge] - 1) Wagi Ataku (maks. 5)\n<style=\"highlight\">- jeżeli ta jednostka ma [MagicalGirlAppear], zamiast tego zyskuje +([Charge]) Wagi Ataku (maks. 5)</style>\n\n[EndSkill] zużywa wszystkie Liczniki [Charge] tej jednostki, lecąc (2 + (Rezonans Zawiści / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Charge])% HP (maks. 5 sojuszników, maks. <style=\"highlight\">10</style>%)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [ArcanaQueenOfHate]",
+      "pl": "[BeforeAttack] nakłada 1 [MagicalGirlResponse] na (1 + (Rezonans Zazdrości / <style=\"highlight\">2</style>)) losowych innych sojuszników (maks. <style=\"highlight\">4</style> sojuszników)\n- jeżeli ta jednostka ma [MagicalGirlAppear], zamiast tego nakłada 2 [MagicalGirlResponse] na (1 + (Rezonans Zazdrości / <style=\"highlight\">2</style>)) losowych innych sojuszników (maks. <style=\"highlight\">4</style> sojuszników)\n\n[BeforeAttack] zyskuje +([Charge] - 1) Wagi Ataku (maks. 5)\n<style=\"highlight\">- jeżeli ta jednostka ma [MagicalGirlAppear], zamiast tego zyskuje +([Charge]) Wagi Ataku (maks. 5)</style>\n\n[EndSkill] zużywa wszystkie Liczniki [Charge] tej jednostki, lecąc (2 + (Rezonans Zazdrości / 2)) sojuszników z najniższym procentem HP o (zużyte Liczniki [Charge])% HP (maks. 5 sojuszników, maks. <style=\"highlight\">10</style>%)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [ArcanaQueenOfHate]",
       "kr_sha256": "9f26b66107c2dd1b267bf6c0277c3aa2472ff33cf1fcae9da82580a4753703b9",
       "en_sha256": "c3d7df81e45b1186a23269ef0968cc9a6181c56e681ccdba99ee4162a5d9019d",
       "origin": "ai"
@@ -1089,8 +1063,7 @@
     "dataList[id=2030911].levelList[level=4].name": {
       "pl": "W Imię Miłości i Nienawiści - Major Arcana Slave!!!",
       "kr_sha256": "822c8c0dd41686b1eb08848823bf1326da730403ff8fbddc31955c8bdeedf363",
-      "en_sha256": "f01d165cfea04ba079744ffafc90ee1809e182268551347f32f7c3127721e627",
-      "origin": "ai"
+      "en_sha256": "f01d165cfea04ba079744ffafc90ee1809e182268551347f32f7c3127721e627"
     },
     "dataList[id=2030921].levelList[level=1].abName": {
       "pl": "Królowa Nienawiści",
@@ -1129,16 +1102,15 @@
       "origin": "ai"
     },
     "dataList[id=2030921].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje +([Charge]) Wagi Ataku (maks. 5)\n\n[BeforeAttack] zużywa wszystkie Liczniki [Charge], zadając +1% więcej obrażeń za każdy zużyty Licznik [Charge] (maks. 20%)\n\n[BeforeAttack] jeżeli cel główny ma [VillainMark], zadaje +3% obrażeń za każde [Charge] (maks. 15%)\n\n[BeforeAttack] +5% obrażeń za każde 3 Rezonansu Zawiści (maks. 10%, zaokrąglone w dół)\n\n[BeforeAttack] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [HystericGauge]",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje +([Charge]) Wagi Ataku (maks. 5)\n\n[BeforeAttack] zużywa wszystkie Liczniki [Charge], zadając +1% więcej obrażeń za każdy zużyty Licznik [Charge] (maks. 20%)\n\n[BeforeAttack] jeżeli cel główny ma [VillainMark], zadaje +3% obrażeń za każde [Charge] (maks. 15%)\n\n[BeforeAttack] +5% obrażeń za każde 3 Rezonansu Zazdrości (maks. 10%, zaokrąglone w dół)\n\n[BeforeAttack] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [HystericGauge]",
       "kr_sha256": "d58e34117f722537544dcf4f8bab1032069c2f718c9a692661fe89a4e20afb29",
       "en_sha256": "026ae164691803c24cfd88d8d96701513f40fdbcfc3705ff30000d34fca67794",
       "origin": "ai"
     },
     "dataList[id=2030921].levelList[level=1].name": {
-      "pl": "Zmaksymalizowane Odwrócone Arcana Slave - Zatarcie Nienawiści",
+      "pl": "Maximized Reversed Arcana Slave - Erasure of Hatred",
       "kr_sha256": "fcb5900a80f10fe1b700a604c8cd1035fa648704704d3050edcf75bd94c7a5df",
-      "en_sha256": "e34a81db5e6668af1a80577a512b44df1ae07eb651f338b978de536fb963b097",
-      "origin": "ai"
+      "en_sha256": "e34a81db5e6668af1a80577a512b44df1ae07eb651f338b978de536fb963b097"
     },
     "dataList[id=2030921].levelList[level=3].abName": {
       "pl": "Królowa Nienawiści",
@@ -1177,16 +1149,15 @@
       "origin": "ai"
     },
     "dataList[id=2030921].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje +([Charge]) Wagi Ataku (maks. 5)\n<style=\"highlight\">- jeżeli ta jednostka ma [NoVillain], zamiast tego zyskuje +([Charge] + 1) Wagi Ataku (maks. 5)</style>\n\n[BeforeAttack] zużywa wszystkie Liczniki [Charge], zadając +<style=\"highlight\">2</style>% więcej obrażeń za każdy zużyty Licznik [Charge] (maks. <style=\"highlight\">40</style>%)\n\n[BeforeAttack] jeżeli cel główny ma [VillainMark], zadaje +<style=\"highlight\">5</style>% obrażeń za każde [Charge] (maks. <style=\"highlight\">25</style>%)\n<style=\"highlight\">- jeżeli ta jednostka ma [HystericGauge], zamiast tego zadaje +7% obrażeń za każde [Charge] (maks. 35%)</style>\n\n[BeforeAttack] +<style=\"highlight\">7</style>% obrażeń za każde 2 Rezonansu Zawiści (maks. <style=\"highlight\">21</style>%, zaokrąglone w dół)\n\n[BeforeAttack] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [HystericGauge]",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje +([Charge]) Wagi Ataku (maks. 5)\n<style=\"highlight\">- jeżeli ta jednostka ma [NoVillain], zamiast tego zyskuje +([Charge] + 1) Wagi Ataku (maks. 5)</style>\n\n[BeforeAttack] zużywa wszystkie Liczniki [Charge], zadając +<style=\"highlight\">2</style>% więcej obrażeń za każdy zużyty Licznik [Charge] (maks. <style=\"highlight\">40</style>%)\n\n[BeforeAttack] jeżeli cel główny ma [VillainMark], zadaje +<style=\"highlight\">5</style>% obrażeń za każde [Charge] (maks. <style=\"highlight\">25</style>%)\n<style=\"highlight\">- jeżeli ta jednostka ma [HystericGauge], zamiast tego zadaje +7% obrażeń za każde [Charge] (maks. 35%)</style>\n\n[BeforeAttack] +<style=\"highlight\">7</style>% obrażeń za każde 2 Rezonansu Zazdrości (maks. <style=\"highlight\">21</style>%, zaokrąglone w dół)\n\n[BeforeAttack] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [HystericGauge]",
       "kr_sha256": "7cb3da4cc80f7beb932f0172881e55fc7051e77fea669f2e41527ff83b462a1a",
       "en_sha256": "3a90cf6e244cac9ade584a8c3e2811a594cfbfe2eebbf9474231fc69fd68d8a5",
       "origin": "ai"
     },
     "dataList[id=2030921].levelList[level=3].name": {
-      "pl": "Zmaksymalizowane Odwrócone Arcana Slave - Zatarcie Nienawiści",
+      "pl": "Maximized Reversed Arcana Slave - Erasure of Hatred",
       "kr_sha256": "fcb5900a80f10fe1b700a604c8cd1035fa648704704d3050edcf75bd94c7a5df",
-      "en_sha256": "e34a81db5e6668af1a80577a512b44df1ae07eb651f338b978de536fb963b097",
-      "origin": "ai"
+      "en_sha256": "e34a81db5e6668af1a80577a512b44df1ae07eb651f338b978de536fb963b097"
     },
     "dataList[id=2030921].levelList[level=4].abName": {
       "pl": "Królowa Nienawiści",
@@ -1231,19 +1202,18 @@
       "origin": "ai"
     },
     "dataList[id=2030921].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje +([Charge]) Wagi Ataku (maks. 5)\n- jeżeli ta jednostka ma [NoVillain], zamiast tego zyskuje +([Charge] + 1) Wagi Ataku (maks. 5)\n\n[BeforeAttack] zużywa wszystkie Liczniki [Charge], zadając +<style=\"highlight\">2,5</style>% więcej obrażeń za każdy zużyty Licznik [Charge] (maks. <style=\"highlight\">50</style>%)\n\n[BeforeAttack] jeżeli cel główny ma [VillainMark], zadaje +5% obrażeń za każde [Charge] (maks. 25%)\n- jeżeli ta jednostka ma [HystericGauge], zamiast tego zadaje +<style=\"highlight\">10</style>% obrażeń za każde [Charge] (maks. <style=\"highlight\">50</style>%)\n\n[BeforeAttack] +<style=\"highlight\">10%</style> obrażeń za każde 2 Rezonansu Zawiści (maks. <style=\"highlight\">30%</style>, zaokrąglone w dół)\n\n[BeforeAttack] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Kichote, zyskuje 1 [HystericGauge]",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje +([Charge]) Wagi Ataku (maks. 5)\n- jeżeli ta jednostka ma [NoVillain], zamiast tego zyskuje +([Charge] + 1) Wagi Ataku (maks. 5)\n\n[BeforeAttack] zużywa wszystkie Liczniki [Charge], zadając +<style=\"highlight\">2,5</style>% więcej obrażeń za każdy zużyty Licznik [Charge] (maks. <style=\"highlight\">50</style>%)\n\n[BeforeAttack] jeżeli cel główny ma [VillainMark], zadaje +5% obrażeń za każde [Charge] (maks. 25%)\n- jeżeli ta jednostka ma [HystericGauge], zamiast tego zadaje +<style=\"highlight\">10</style>% obrażeń za każde [Charge] (maks. <style=\"highlight\">50</style>%)\n\n[BeforeAttack] +<style=\"highlight\">10%</style> obrażeń za każde 2 Rezonansu Zazdrości (maks. <style=\"highlight\">30%</style>, zaokrąglone w dół)\n\n[BeforeAttack] -12 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -24)\n\n[EndSkill] jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 [HystericGauge]",
       "kr_sha256": "1badc3fa98ca3305d0163208a79d3fa541761e0db8b09bd92fc22b10ad97b783",
       "en_sha256": "098b287f3d57085c2b284cb0d8d84a07f16112124212dfac8148784a5c37ce71",
       "origin": "ai"
     },
     "dataList[id=2030921].levelList[level=4].name": {
-      "pl": "Zmaksymalizowane Odwrócone Arcana Slave - Zatarcie Nienawiści",
+      "pl": "Maximized Reversed Arcana Slave - Erasure of Hatred",
       "kr_sha256": "fcb5900a80f10fe1b700a604c8cd1035fa648704704d3050edcf75bd94c7a5df",
-      "en_sha256": "e34a81db5e6668af1a80577a512b44df1ae07eb651f338b978de536fb963b097",
-      "origin": "ai"
+      "en_sha256": "e34a81db5e6668af1a80577a512b44df1ae07eb651f338b978de536fb963b097"
     },
     "dataList[id=2031011].levelList[level=1].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1267,19 +1237,18 @@
       "origin": "ai"
     },
     "dataList[id=2031011].levelList[level=1].desc": {
-      "pl": "[WinDuelEndSkill] leczy (2 + Rezonans Zawiści / 2) sojuszników z najniższym aktualnym procentem HP po 2% HP i 5 SP każdego (maks. 3 jednostek)\n[DefeatDuel] zyskuje (Rezonans Zawiści x 5) Tarczy (maks. 20)\n[DefeatDuel] zadaje +100% obrażeń celowi głównemu",
+      "pl": "[WinDuelEndSkill] leczy (2 + Rezonans Zazdrości / 2) sojuszników z najniższym aktualnym procentem HP po 2% HP i 5 SP każdego (maks. 3 jednostek)\n[DefeatDuel] zyskuje (Rezonans Zazdrości x 5) Tarczy (maks. 20)\n[DefeatDuel] zadaje +100% obrażeń celowi głównemu",
       "kr_sha256": "e561700106fb82c0514154d35ede98ee3d282515d4b272ada5bef062ce75d60c",
       "en_sha256": "13fe784c600238660c3acba47352db5da7a61cb9db8c7c30ea006d75af63ccbb",
       "origin": "ai"
     },
     "dataList[id=2031011].levelList[level=1].name": {
-      "pl": "Idę w nożyce. A ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
-      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
-      "origin": "ai"
+      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2031011].levelList[level=3].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1303,19 +1272,18 @@
       "origin": "ai"
     },
     "dataList[id=2031011].levelList[level=3].desc": {
-      "pl": "[WinDuelEndSkill] leczy (2 + Rezonans Zawiści / 2) sojuszników z najniższym aktualnym procentem HP po <style=\"highlight\">4</style>% HP i 5 SP każdego (maks. <style=\"highlight\">4</style> jednostek)\n[DefeatDuel] zyskuje (Rezonans Zawiści x 5) Tarczy (maks. <style=\"highlight\">25</style>)\n[DefeatDuel] zadaje +<style=\"highlight\">150</style>% obrażeń celowi głównemu",
+      "pl": "[WinDuelEndSkill] leczy (2 + Rezonans Zazdrości / 2) sojuszników z najniższym aktualnym procentem HP po <style=\"highlight\">4</style>% HP i 5 SP każdego (maks. <style=\"highlight\">4</style> jednostek)\n[DefeatDuel] zyskuje (Rezonans Zazdrości x 5) Tarczy (maks. <style=\"highlight\">25</style>)\n[DefeatDuel] zadaje +<style=\"highlight\">150</style>% obrażeń celowi głównemu",
       "kr_sha256": "90b3f10e90ca8cc63bbf9f93ca267abf0c7515ae0a785b00d45ee5ba1853bef1",
       "en_sha256": "dd9d705e58c5395ac64857c82323c8b0be5742a936455d6b4a995c55475edbfc",
       "origin": "ai"
     },
     "dataList[id=2031011].levelList[level=3].name": {
-      "pl": "Idę w nożyce. A ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
-      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
-      "origin": "ai"
+      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2031011].levelList[level=4].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1339,19 +1307,18 @@
       "origin": "ai"
     },
     "dataList[id=2031011].levelList[level=4].desc": {
-      "pl": "[WinDuelEndSkill] leczy (2 + Rezonans Zawiści / 2) sojuszników z najniższym aktualnym procentem HP po <style=\"highlight\">6</style>% HP i 5 SP każdego (maks. 4 jednostek)\n[DefeatDuel] zyskuje (Rezonans Zawiści x 5) Tarczy (maks. <style=\"highlight\">30</style>)\n[DefeatDuel] zadaje +<style=\"highlight\">200</style>% obrażeń celowi głównemu",
+      "pl": "[WinDuelEndSkill] leczy (2 + Rezonans Zazdrości / 2) sojuszników z najniższym aktualnym procentem HP po <style=\"highlight\">6</style>% HP i 5 SP każdego (maks. 4 jednostek)\n[DefeatDuel] zyskuje (Rezonans Zazdrości x 5) Tarczy (maks. <style=\"highlight\">30</style>)\n[DefeatDuel] zadaje +<style=\"highlight\">200</style>% obrażeń celowi głównemu",
       "kr_sha256": "9573b3bbd60ea36adf96dc7111ee028fb155efe428414b3e07f2d314a0b3914d",
       "en_sha256": "806752d2026df6dfdbd297ae2f6cbc0704b2170243cb7ed26640f95612d478e1",
       "origin": "ai"
     },
     "dataList[id=2031011].levelList[level=4].name": {
-      "pl": "Idę w nożyce. A ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
-      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
-      "origin": "ai"
+      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2031021].levelList[level=1].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1387,19 +1354,18 @@
       "origin": "ai"
     },
     "dataList[id=2031021].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\nprzy Rezonansie Zawiści 2+ +1 do Mocy Końcowej\n[WinDuel] zadaje +60% obrażeń celowi głównemu\n[DefeatDuel] zyskuje Tarczę równą (Rezonans Zawiści x 5) (maks. 20)\n[DefeatDuel] ta Umiejętność nakłada +1 więcej [ResultReduction]",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\nprzy Rezonansie Zazdrości 2+ +1 do Mocy Końcowej\n[WinDuel] zadaje +60% obrażeń celowi głównemu\n[DefeatDuel] zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. 20)\n[DefeatDuel] ta Umiejętność nakłada +1 więcej [ResultReduction]",
       "kr_sha256": "eb29de7ceb9dab5aeb2893010dabc509223594da25cb4fc17e0d2f8d96aeaf89",
       "en_sha256": "2ba6111aca353a6d6ad1fc1c2e93d0c890a463e36529d88954b27600c9483611",
       "origin": "ai"
     },
     "dataList[id=2031021].levelList[level=1].name": {
-      "pl": "Idę w nożyce. A ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
-      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
-      "origin": "ai"
+      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2031021].levelList[level=3].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1435,19 +1401,18 @@
       "origin": "ai"
     },
     "dataList[id=2031021].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n+1 do Mocy Końcowej <style=\"highlight\">za każde 2 Rezonansu Zawiści</style> <style=\"highlight\">(maks. 2)</style>\n[WinDuel] zadaje +<style=\"highlight\">80</style>% obrażeń celowi głównemu\n[DefeatDuel] zyskuje Tarczę równą (Rezonans Zawiści x 5) (maks. <style=\"highlight\">25</style>)\n[DefeatDuel] ta Umiejętność nakłada +1 więcej [ResultReduction]",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n+1 do Mocy Końcowej <style=\"highlight\">za każde 2 Rezonansu Zazdrości</style> <style=\"highlight\">(maks. 2)</style>\n[WinDuel] zadaje +<style=\"highlight\">80</style>% obrażeń celowi głównemu\n[DefeatDuel] zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. <style=\"highlight\">25</style>)\n[DefeatDuel] ta Umiejętność nakłada +1 więcej [ResultReduction]",
       "kr_sha256": "6a3dd8d36cf25cc4ee7fa621f11e46ea43bb1ae27b7bf7af563fbdb3203a9d1e",
       "en_sha256": "fb8257cde55b8078a85a09622e4ce77e13b7d9d4a79344b377762126d2444360",
       "origin": "ai"
     },
     "dataList[id=2031021].levelList[level=3].name": {
-      "pl": "Idę w nożyce. A ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
-      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
-      "origin": "ai"
+      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=2031021].levelList[level=4].abName": {
-      "pl": "Pobawisz się?",
+      "pl": "Pobawisz się ze mną?",
       "kr_sha256": "f7f120a5f9f8a1644de0dc751e856c00747ec60b84e6185c7cb114ef6e8e84cf",
       "en_sha256": "647b8fad6b6c0da74fa6214e4da9ea087ff2ba06e58df6a32942fe927efa520a",
       "origin": "ai"
@@ -1483,16 +1448,15 @@
       "origin": "ai"
     },
     "dataList[id=2031021].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n+1 do Mocy Końcowej za każde 2 Rezonansu Zawiści (maks. <style=\"highlight\">3</style>)\n[WinDuel] zadaje +<style=\"highlight\">100</style>% obrażeń celowi głównemu\n[DefeatDuel] zyskuje Tarczę równą (Rezonans Zawiści x 5) (maks. <style=\"highlight\">30</style>)\n[DefeatDuel] ta Umiejętność nakłada +1 więcej [ResultReduction]",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n+1 do Mocy Końcowej za każde 2 Rezonansu Zazdrości (maks. <style=\"highlight\">3</style>)\n[WinDuel] zadaje +<style=\"highlight\">100</style>% obrażeń celowi głównemu\n[DefeatDuel] zyskuje Tarczę równą (Rezonans Zazdrości x 5) (maks. <style=\"highlight\">30</style>)\n[DefeatDuel] ta Umiejętność nakłada +1 więcej [ResultReduction]",
       "kr_sha256": "b688d5db1cda92294311c2ea461df39b183faf5fc9cd7f8e5b970ee9f671c9d8",
       "en_sha256": "c741c67273b93baab8123f295af873b708e87b9b2dd19eb0dc494ac48ff55e8c",
       "origin": "ai"
     },
     "dataList[id=2031021].levelList[level=4].name": {
-      "pl": "Idę w nożyce. A ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
-      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
-      "origin": "ai"
+      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=UnitKeyword_ATL].content": {
-      "pl": "Sojusz Wyzwolenia Technologii",
+      "pl": "Sojusz Wyzwolenia Techniki",
       "kr_sha256": "20ddb9575d8b60a5e4be885f764804c8442a26fede5b4290ddef055f786b6593",
       "en_sha256": "7c52e5c7e0cd56cd54c6a032749b4c1b6c18cb4ae3d5b2d44cb6ded7fd175747",
       "origin": "ai"
@@ -19,9 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BIG_SISTER_PAST].content": {
-      "pl": "<color=#d40000><s>Wielka Siostra</s></color>",
-      "kr_sha256": "f581449777109a19698fd98ad483ee0e751a0a8139da1ad7cbfff9d64e5d7bfe",
-      "en_sha256": "eb40ace68c4080a685e62ee12195dd45dbd55fac38048493f2a9539ae6eb1dae",
+      "pl": "<color=#7d7d7d><s>Wielka Siostra</s></color>",
+      "kr_sha256": "9c64ef040f8f318ba728cecbec748e53546a41123034c7422ce21ee8c1e5fd8c",
+      "en_sha256": "25d2b5ae0c75bcdac54c632bd96903a86a737736006e8082695f4b855303448f",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BLACK_BEAST].content": {
@@ -37,15 +37,15 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BLACK_BEAST_CHIEF].content": {
-      "pl": "Adept Watahy Heishou",
+      "pl": "Przodownik Watahy Heishou",
       "kr_sha256": "bfd3586318e28460823a723d3f46645f97af4731e9fddf782eb01c27aab83fb4",
       "en_sha256": "947186dc3b9d1c3952bc00e7006449c07e818f32fa02d85ab2f680c6af84db58",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BLACK_BEAST_CHIEF_FORMER].content": {
-      "pl": "<color=#d40000><s>Adept Watahy Heishou</s></color>",
-      "kr_sha256": "58310f22fb7a76261989cc45b5602812315f5c1d39862a7d0703531924bcc412",
-      "en_sha256": "cd5fdfe0e33fb75a033988548fba0d0f518e3912862e5d7d80cc07ad50212945",
+      "pl": "<color=#7d7d7d><s>Przodownik Watahy Heishou</s></color>",
+      "kr_sha256": "b09f0f2a284c7567269e792b3133986870ac4b1a72ee225cde69e803cbbe8ff0",
+      "en_sha256": "c7b686c5883bf5e0af5f367aabde23d79a60a474e093bba38256d9f6e4e32f1d",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BLACK_BEAST_HORSE].content": {
@@ -97,19 +97,19 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DAWN].content": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DEAD_RABBITS].content": {
-      "pl": "Martwe Króliki",
+      "pl": "Dead Rabbits",
       "kr_sha256": "da1f3b99894b83ff9582be8b9930c4b8472c4988fb87bfd4d0aa87f0ea0f1392",
       "en_sha256": "4246282a2768bf4b4c49cf10fef3cd4ed760aa6fb121c4f7faa661e227121bb3",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DEVYAT].content": {
-      "pl": "Stowarzyszenie Diewiat'",
+      "pl": "Stowarzyszenie Devyat'",
       "kr_sha256": "d30edc3768ba81749fe16f2b0a532e5ad0a19d61cfbe980e1f4889eb2e6b18c8",
       "en_sha256": "c3b5119c1234b6896e33264f4fe2910f2df07770e7ddb3269c57a8a559cb3ca8",
       "origin": "ai"
@@ -121,33 +121,39 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DIHUI_STAR].content": {
-      "pl": "Gwiazda Dihui",
+      "pl": "Gwiazda Mądrości Ziemi",
       "kr_sha256": "37621c37dd0f952100388d9f6203f6d4fe3ad7c7a7303cf40a98b3c1c0d554e3",
       "en_sha256": "97e43816d0ff435b031f9e5805f07f2f90d498c048f134e5cceda7c39952621d",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DIHUI_STAR_CANCELED].content": {
-      "pl": "<color=#d40000><s>Gwiazda Dihui</s></color>",
-      "kr_sha256": "6ee1e5d5b5ce7d740cdfd35fb7f3fd7d6ae9fee998bd414ed336c22ce30892cf",
-      "en_sha256": "97d77f1d9e8e87fba3805c78f2206e6d69b252c07e802f9e8d610dd1ad5ecd3c",
+      "pl": "<color=#7d7d7d><s>Gwiazda Mądrości Ziemi</s></color>",
+      "kr_sha256": "b8d35920d75bd0fc1fe2316c3f5c83518087e67961ef1a770335c2b07d6d949d",
+      "en_sha256": "074ea085954814b5b4c79ac39501194fb78e36471d39fa75cafd68feb1b80c9c",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DUAL_HOOK_PIRATE].content": {
-      "pl": "Piraci Podwójnego Haka",
+      "pl": "Piraci Dwóch Haków",
       "kr_sha256": "4164a3799971097098874f12ff8e60a4aa403147b6e788589fd26439ab916d13",
       "en_sha256": "7d60e38815b6a8c9505f10f2af3d3e4e03b8e02fb7fd50fd1da8b0f6ba855ba1",
       "origin": "ai"
     },
+    "dataList[id=UnitKeyword_EASTERN].content": {
+      "pl": "Wschód",
+      "kr_sha256": "102b4c343f8fe9f3193493081a4ad4479f143b5b052fcf7fff1ae843a37ebc7e",
+      "en_sha256": "4e2cd851cfdab8b554b71408d984989127f1db0430f647c711863c42d20f39e7",
+      "origin": "ai"
+    },
     "dataList[id=UnitKeyword_EGO_EQUIPMENT].content": {
-      "pl": "Rynsztunek E.G.O",
+      "pl": "Sprzęt E.G.O",
       "kr_sha256": "13e75100b98168e2aa809fb88c4bb7be2dd64dc4ce33f0363462522a3b52a8e4",
       "en_sha256": "75581a7d235cbd7e974bc7de85c3fd1f40b9cde9d6ee615d27f8942ea75c71f2",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_FAMILY_GA_CANCELED].content": {
-      "pl": "<color=#d40000><s>Ród Jia</s></color>",
-      "kr_sha256": "30f51f89eeea321f35cf600ad865dd615bebdde19ab08578e50868dc745a23b6",
-      "en_sha256": "27005c20a0f7fbef77238e07dab98624441f46d15a3335db6faae00bde9dcfb4",
+      "pl": "<color=#7d7d7d><s>Ród Jia</s></color>",
+      "kr_sha256": "76ba8c28d4aa2d0b2dbe85a5f6ea27bf4ddef954da9791113fcb14e1f52f8050",
+      "en_sha256": "07c68cf371f8256248b83adf1b7a40fb07836609a5cd26aa2ab87146052681dd",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_FAMILY_GA_HIERARCH].content": {
@@ -157,37 +163,37 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_FINGER_CANCELED].content": {
-      "pl": "<s>Palce</s>",
-      "kr_sha256": "1b64cc0b4c424804f16a362ad3f3896c85d22bab3f03989401705ed45be3e60c",
-      "en_sha256": "c415ac8ddeab79a5944f64492fc0cb00c786e4439ca3ea828e231af59f47724e",
+      "pl": "<color=#7d7d7d><s>Palce</s></color>",
+      "kr_sha256": "0a4c5742087ba07a6888649a77c424e3613c0d5fe158758ff28ba589aa9ea361",
+      "en_sha256": "3b33bb5229b9f21070bac8df2d13481daa92c7aa88f5683cb96dcf23f3f3cd3f",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_FIREPUNCH_OFFICE].content": {
-      "pl": "Biuro Ognistej Pięści",
+      "pl": "Biuro Ognista Pięść",
       "kr_sha256": "d7b80f6c4181e91f976bedd02fc069cee17617dea89572d0b51e5ba6a041b165",
       "en_sha256": "a2eaf69d6c9df1a20914a77c6d06dfcf9ed1e738dd80a54c68d085ef2d909cbe",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_FIXER].content": {
-      "pl": "Fikser",
+      "pl": "Fikserzy",
       "kr_sha256": "33bd340026548f3bc130a833485832a6a36d478fdff5d743e6499dcfb8d5b00b",
       "en_sha256": "3461c4f78c8ac0f15bcdadb4fba60a6ab5da6261bc4e0ad7aa5f443b899c0d98",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_G_CORP].content": {
-      "pl": "Korp. G",
+      "pl": "G Corp.",
       "kr_sha256": "450b69f03c396aa8fac9de7e49da2d6f3d1960a048e9b6824cf5d3aa6b99a74f",
       "en_sha256": "0bf41f4353e5011eb95053093374a61d8698c35a46e5d0532990777dc26bffa0",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_HOOK_OFFICE].content": {
-      "pl": "Biuro Haka",
+      "pl": "Biuro Hak",
       "kr_sha256": "a0d410433658a23f25425843f4529ff195be50d2bab19a3cdcb9114dcee22ebb",
       "en_sha256": "c8256a0167b36a77608d66faf239b187550ff0e8a5921a51bac8d978f7f58609",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_H_CORP].content": {
-      "pl": "Korp. H",
+      "pl": "H Corp.",
       "kr_sha256": "1958679657aecbb94b8fa51786c01741bff2628a92181664deb3c68665de63a1",
       "en_sha256": "bd76a3abbcb85aef4c47b885f3556d273fbb830b1cf59fe956fdce38765b713d",
       "origin": "ai"
@@ -205,7 +211,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_K_CORP].content": {
-      "pl": "Korp. K",
+      "pl": "K Corp.",
       "kr_sha256": "6d215f5c0b6e8f995afcc4be35293b387bb255075d078ef3b749db99add65f28",
       "en_sha256": "6a12232fe175cc577880aa55f899ed97c1285a75ee1c6f450ecb6da15030c8e6",
       "origin": "ai"
@@ -282,6 +288,18 @@
       "en_sha256": "7d40148593236661b01648409b4e3439c645e24b093f6ff1f95ca529c56a0385",
       "origin": "ai"
     },
+    "dataList[id=UnitKeyword_LORD].content": {
+      "pl": "Ci, Którzy Władają",
+      "kr_sha256": "1fd86238a31cb9fe649c0df3c9ac60e038b5ea9183cec7bb10238e588a283384",
+      "en_sha256": "1cf7c02bdaa1d0f2943be68ddb81b5c33f49bf27b5f7ef274453f396b914cbf9",
+      "origin": "ai"
+    },
+    "dataList[id=UnitKeyword_LORD_CANCELED].content": {
+      "pl": "<color=#7d7d7d><s>Ci, Którzy Władają</s></color>",
+      "kr_sha256": "60d0cc5f016160af7e4620eab2cd6c94a38b919f9e9db96b0a7436cd02f1ccb9",
+      "en_sha256": "ddbf8237c5e6aee02082171a04dd02a0d88ea92660300f9813deddbc5bbde747",
+      "origin": "ai"
+    },
     "dataList[id=UnitKeyword_MACHINE_BOUND_ORGANISM].content": {
       "pl": "Mechaniczny Amalgamat",
       "kr_sha256": "8e03c9205708c34c85203ce29f03318490ecd093933add456c7d1518e1b61e12",
@@ -294,20 +312,26 @@
       "en_sha256": "3be8aeb48723a409302366164e8f7dee2f45982ebc9bd78b7f3a04efcbe0b682",
       "origin": "ai"
     },
+    "dataList[id=UnitKeyword_MENTOR].content": {
+      "pl": "Mistrz",
+      "kr_sha256": "6609d9a72a83a9d33d918bd29e7101870f1b2feee18fb3955548646c3df4d43f",
+      "en_sha256": "5eeee52ec1e580989be944ee7cae917d7b8115a193759c60f246f8097a4a744c",
+      "origin": "ai"
+    },
     "dataList[id=UnitKeyword_MIDDLE_FINGER].content": {
-      "pl": "Środkowy",
+      "pl": "Środkowy Palec",
       "kr_sha256": "92cdef3c5bc09f842a88991dc306d5fdcc015dcbadb3b675c19f7a3f7f6ccee5",
       "en_sha256": "f26dd6afe3cfc0d5692438a915403e3cfad32a4c8405bc337611716949fa3281",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_MIDDLE_FINGER_CANCELED].content": {
-      "pl": "<s>Środkowy</s>",
-      "kr_sha256": "bb264b238a28ba4316fac56b1f0645c01b16e3489a4d130805055b4ab0f3abf3",
-      "en_sha256": "eff1e80774463cf4a34d1f7a0b66b85e24cf6ddc196d5adaf45a42b5efc69dd5",
+      "pl": "<color=#7d7d7d><s>Środkowy Palec</s></color>",
+      "kr_sha256": "6aa2c8707da2d094170f8b284b065ce4e6d9c4059de1b221d7a2c8bdbfe05d1d",
+      "en_sha256": "b14e621db546422e3c4153e6b67d934a6ade1c027260d922be3961038aba7ffe",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_MOLAR].content": {
-      "pl": "Biuro Trzonowca",
+      "pl": "Biuro Trzonowiec",
       "kr_sha256": "b19ac264bb14704fc198bca2d050e57f47bdb0a9e874a49ba2489f70930a7145",
       "en_sha256": "ce1b77c8deca421b64466666d8a478e846af8a6ab1af640b720f66628741de02",
       "origin": "ai"
@@ -319,19 +343,19 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_NIGHTSTILETTO].content": {
-      "pl": "Nocne Szydła",
+      "pl": "Nocne szydło",
       "kr_sha256": "d8f0098876edec88f3490857becd9ad373315a3cc0d0a3162285d805d5baacc1",
       "en_sha256": "ed9e9a094b0059315d18d8cf7bd7cbc4aa5beb33e7d79e143d10392457bab359",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_N_CORP].content": {
-      "pl": "Korp. N",
+      "pl": "N Corp.",
       "kr_sha256": "0150cd26029b29aa91ddb588c794725b1e7b090864777455374810a7f06101b4",
       "en_sha256": "e732e5e1c63c6107c2c36692a7cc4319f6d9821244bee533d33a41d3c7b9f8bb",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_N_CORP_FNATIC].content": {
-      "pl": "Fanatyk Korp. N",
+      "pl": "Fanatyk N Corp.",
       "kr_sha256": "fa446429ac2398f3c0657c944805d9870cee0a2cd75ac648bb0243d2290ef73b",
       "en_sha256": "a01b35c965ba58c5d9adba614ce2d998513cae890de8402acaaf2a4fd92b9f12",
       "origin": "ai"
@@ -355,13 +379,13 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_PEQUOD_CREW].content": {
-      "pl": "Załoga Pequoda",
+      "pl": "Pequod",
       "kr_sha256": "03fe5ef4b91a37f7372abe92556a5ec1d74cc0c4c9cc693ae2434c4ca28f9725",
       "en_sha256": "4f88d933e6b3b1e43c711ed8c7315c129814a6d36e0bea67288f2191c1ec665f",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_RING_FINGER].content": {
-      "pl": "Serdeczny",
+      "pl": "Serdeczny Palec",
       "kr_sha256": "d6048d1f5f3d6431def3ac8e4297de287e81e3d57350b827b211c40b11c5abe5",
       "en_sha256": "72cea89b509605b879a2f3d80837c59616467314fdfb113dcecb962e8d4f2ce2",
       "origin": "ai"
@@ -385,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_RING_FINGER_PHYSICAL].content": {
-      "pl": "Szkoła Korporyzmu",
+      "pl": "Korporyzm",
       "kr_sha256": "8778733118aee101f83c7e32c2cb43efca8b38ff79bea04a750ee74321f5242c",
       "en_sha256": "df975f85e890b8dc3922668e40e44ab7600a49101ca422966755cb058de5e14e",
       "origin": "ai"
@@ -403,9 +427,21 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_R_CORP].content": {
-      "pl": "Korp. R",
+      "pl": "R Corp.",
       "kr_sha256": "7a9faf4ee45c0c085613ac9c1627f09c56a833a2907b13554f0e7e8b2e6443b6",
       "en_sha256": "578558412493aca859fc180afeea30c174d10547fabd58da6bcf3578350d1261",
+      "origin": "ai"
+    },
+    "dataList[id=UnitKeyword_SERVANT].content": {
+      "pl": "Ci, Którzy Służą",
+      "kr_sha256": "0a0f12a3b7be970682429fa794dd0787a4b4cd9559079643ce1f41d0b0deb42a",
+      "en_sha256": "f00225cd7709333aae895b9135d08ff139d180c82e4c1964f5f617ea3fd03430",
+      "origin": "ai"
+    },
+    "dataList[id=UnitKeyword_SERVANT_CANCELED].content": {
+      "pl": "<color=#7d7d7d><s>Ci, Którzy Służą</s></color>",
+      "kr_sha256": "579c22998914e25d51b60f55c2866a3b4ee4c1c307732a77bdf0350d8cd7636e",
+      "en_sha256": "50262968d3d629620250df247545e7a305828a2ce77e98e18cec0e3a050e4208",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_SEVEN].content": {
@@ -421,9 +457,15 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_SPIDER_HOUSE_CANCELED].content": {
-      "pl": "<s>Dom Pająków</s>",
-      "kr_sha256": "68019b0e67d0b3d2a3523761e6cd3e38a023e9255779de0a79ea280f5955baa5",
-      "en_sha256": "dfcc6213fd61b10f95dd63b09b9877dda3e42b5a45d9dac7d0e295cd2aa71292",
+      "pl": "<color=#7d7d7d><s>Dom Pająków</s></color>",
+      "kr_sha256": "dbfd94fa35c4bfca075df30de4f8e1bf93d30cffc4d8017d5bb14a5307146dc3",
+      "en_sha256": "6ffd735d9cb6fc9a6b09a7c4a57fb51c6fca6752054e2de55fedd660540c71d9",
+      "origin": "ai"
+    },
+    "dataList[id=UnitKeyword_TEN_BLADES_EAST_CANCELED].content": {
+      "pl": "<color=#7d7d7d><s>Dziesięć Ostrzy Wschodu</s></color>",
+      "kr_sha256": "21265ba077d3a7219d81d59d3dcac263d2824eabe0624e267f2e889465054034",
+      "en_sha256": "83f3ded06bf4018f145ee98f9a1e880df7eaf2005967ec7233dad116ecccb0ac",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_THUMB_LEVEL_CAPO_FOUR].content": {
@@ -445,31 +487,31 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_TIEQIU].content": {
-      "pl": "Szajka Tieqiu",
+      "pl": "Ekipa Tieqiu",
       "kr_sha256": "e54f11db3c5ce4c99ffb789879d6c8287d1e752b63bae3a9eba5a7c6a6fca59f",
       "en_sha256": "f10f173d90c9451bafd3602194ce28e76f53e3273e9a49605173888dfab317ba",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_TROUBLE_SHOOTER].content": {
-      "pl": "Warsztat Różanego Klucza",
+      "pl": "Warsztat Różany Klucz",
       "kr_sha256": "664414a5300cc7d844a3d2e208fc1658d3e60521ce9f281685a23b2bdae9df41",
       "en_sha256": "c2df34c86f6885c968803f8ce76e9ed2ffaa83ac8e6c3c79ac85d47ab26aea9d",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_TRUST_AGENT].content": {
-      "pl": "Pełnomocnik Wyroczni",
+      "pl": "Pełnomocnik wyroczni",
       "kr_sha256": "e5260b191fe0064c5ca0806e283e22ad95657c04c14798812434f1bf140e9e5c",
       "en_sha256": "6d4f27a612db1a2464a8dbe918a779c94a95b136e04eb75b627b9ce247aeb11d",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_T_CORP].content": {
-      "pl": "Korp. T",
+      "pl": "T Corp.",
       "kr_sha256": "2f87c98303176207ed4fd32c45f931899895d5e59024f6df24c26b9cc1bfee19",
       "en_sha256": "9b007e81fe97f40a2be58256abca832e3c539b48245cb8da8a9dae89e20c1137",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_WEDGE].content": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
@@ -481,19 +523,19 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_WILD_HUNT].content": {
-      "pl": "Dziki Gon",
+      "pl": "Wild Hunt",
       "kr_sha256": "a28edcf0ecc0462f8780017ee7b17bfc2b3f79c7d66fe82275065b06c4aacc32",
       "en_sha256": "ba587d058d24553b04fd27c79527c52d573b9493e61766a6883e2568d2aeb7d4",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_WUTHERING_HEIGHTS].content": {
-      "pl": "Wichrowe Wzgórza",
+      "pl": "Wuthering Heights",
       "kr_sha256": "4597398437997bcde19b5a979b586f1d1580f1ffdb0bb588d8910d9bd897a97b",
       "en_sha256": "404fcf69f65aa086b9797b4b9794c128e8102b48b7ea4c5afba4a8363ecb63db",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_W_CORP].content": {
-      "pl": "Korp. W",
+      "pl": "W Corp.",
       "kr_sha256": "6de0755c0dedabd159df88879f7b6b6de8bab184fdc47917bd1b085aa501b3f6",
       "en_sha256": "837a8506767e9199657a0c3c0ac6bd4f705f51af6ca6f4a23260fa9c99d72a35",
       "origin": "ai"

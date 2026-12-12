@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=Crack].desc": {
-      "pl": "W stanie Oszołomienia, przy sumie Mocy i Licznika Wstrząsu wynoszącej 20 lub więcej, Poziom Oszołomienia rośnie o 1\nTen efekt nie może przekroczyć maksymalnego Poziomu Oszołomienia",
+      "pl": "W stanie Przełamania, przy sumie Mocy i Licznika Drżenia wynoszącej 20 lub więcej, Poziom Przełamania rośnie o 1\nTen efekt nie może przekroczyć maksymalnego Poziomu Przełamania",
       "kr_sha256": "8afed584c28e07bab44cbc7ccd2f4cbc44f2ce028f7c1417933c3924fc4df14b",
       "en_sha256": "5d4f2fc118b59db8c71d6c047956ee6ae5cebed905dd8f3c7e2de606794a2379",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=DefAdderByStackCeilToInt].desc": {
-      "pl": "Poziom Obrony maleje o 1 za każde 4 Mocy Wstrząsu",
+      "pl": "Poziom Obrony maleje o 1 za każde 4 Mocy Drżenia",
       "kr_sha256": "9e8b75c3fe2102c12c1c3a04324695d8f60a6638761d3e8da71f29b4bdb7201c",
       "en_sha256": "6af6b28cd67c40467974e2ce9bd8e64b9693ebaa167f01efdef046992958e99b",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=GiveRandomNegativeSinbuffOnRoundStart].desc": {
-      "pl": "Na początek tury zyskuje losowo {0} z: Podpalenia, Krwawienia, Wstrząsu, Rozdarcia, Zatonięcia",
+      "pl": "Na początek tury zyskuje losowo {0} z: Oparzenia, Krwawienia, Drżenia, Rozerwania, Zatonięcia",
       "kr_sha256": "be75eba21bfaca3e8ab79ddefbcb25d434e5b08a9c8b4cb79da7671c625d0c61",
       "en_sha256": "9780435d6cf432cf005109e2f5f9104045f58365831d0f9a8ae608824ec9924b",
       "origin": "ai"
@@ -205,19 +205,19 @@
       "origin": "ai"
     },
     "dataList[id=Heishou10114].desc": {
-      "pl": "Wataha Heishou - Gałąź Wu, Adept Yi Sang: przy trafieniu ostatnią monetą Umiejętności bazowej wywołuje Wybuch Wstrząsu (raz na turę)",
+      "pl": "Wataha Heishou - Przodownik Gałęzi Wu Yi Sang: przy trafieniu ostatnią monetą Umiejętności bazowej wywołuje Wybuch Drżenia (raz na turę)",
       "kr_sha256": "ae757e2c644517c1e334ba291e4f49750ab767394bffffe94cd32aabc548c2f2",
       "en_sha256": "f8925eaacf940284fd858564f32c8e544441fa6ce36a7d5ca96431c4560222c0",
       "origin": "ai"
     },
     "dataList[id=Heishou10212].desc": {
-      "pl": "Wataha Heishou - Gałąź Mao, Adept Faust: otrzymuje -5% obrażeń od Umiejętności",
+      "pl": "Wataha Heishou - Przodownik Gałęzi Mao Faust: otrzymuje -5% obrażeń od Umiejętności",
       "kr_sha256": "c2ada5a00c1f5523da54fec0927af2cdabc0b4d153388ce0283ee622b27a18b4",
       "en_sha256": "09befcdf4116a3ad16e623611221f36dfce751db5f23d07bf7f63bb6293c656c",
       "origin": "ai"
     },
     "dataList[id=Heishou10313].desc": {
-      "pl": "Wataha Heishou - Gałąź Wei, Don Quixote: nakładając Rozdarcie Umiejętnością, nadaje 1 Zatonięcia (3 razy na turę)",
+      "pl": "Wataha Heishou - Gałąź Wei, Don Quixote: nakładając Rozerwanie Umiejętnością, nadaje 1 Zatonięcia (3 razy na turę)",
       "kr_sha256": "3a8285e2875524d3820c1fa96702a24619914e79dfde2dfd69b51495e83b30ae",
       "en_sha256": "0d174d3ccbabb38106326dab0b5f5c03ab012fce4e31c64a7d0bfd7be86ccdb0",
       "origin": "ai"
@@ -228,32 +228,38 @@
       "en_sha256": "3c00c3befe86bf16c9e13f3854c621dc3dc19cdeb089ef5b060f7c24cf29c9a6",
       "origin": "ai"
     },
+    "dataList[id=Heishou10516].desc": {
+      "pl": "Wataha Heishou - Przodownik Gałęzi Si Meursault: Moc Końcowa Podstawowych Umiejętności +2; po wydaniu Czcigodnego Rozkazu sojuszniczej Tożsamości z <H Corp.> nakłada 2 Wzrostu Obrażeń; gdy sojusznicza Tożsamość z <H Corp.> wejdzie przez Wejście Rezerwy lub Powrót, nakłada 2 Wzrostu Obrażeń",
+      "kr_sha256": "8ee3ce0f81d5b828cce3b009434d56a3238ed708b47109df11a4ebcf6553f44c",
+      "en_sha256": "72d0181e24ff302e9f48993cf0e69e9121e862bdbcfff86308b997d174cb3740",
+      "origin": "ai"
+    },
     "dataList[id=Heishou10714].desc": {
-      "pl": "Wataha Heishou - Gałąź You, Adept Heathcliff: zadaje obrażenia Gniewu równe 5% obrażeń Obżarstwa zadanych Umiejętnościami bazowymi",
+      "pl": "Wataha Heishou - Przodownik Gałęzi You Heathcliff: zadaje obrażenia Gniewu równe 5% obrażeń Obżarstwa zadanych Umiejętnościami bazowymi",
       "kr_sha256": "7e0ba27b809abefe4ef21fb8ae95701a0c566a48c37a0f8f7e13591208c8560c",
       "en_sha256": "fe77d4f5398c8019361cc541856f4ed32efaf86768e535c727dda987ba164681",
       "origin": "ai"
     },
     "dataList[id=Heishou10912].desc": {
-      "pl": "Wataha Heishou - Gałąź Si, Rodion: przy trafieniu krytycznym nadaje 1 Rozdarcia (3 razy na turę)",
+      "pl": "Wataha Heishou - Gałąź Si, Rodion: przy trafieniu krytycznym nadaje 1 Rozerwania (3 razy na turę)",
       "kr_sha256": "ca4d05132e2d8d86b82dece8423d25bcf8ec1e287920eb39b2d4eea10a70c1c5",
       "en_sha256": "cff87aed4a52eee7407f83e6b4383dc53fdcde2951b3fb127ff4d8d9a1d2b2ea",
       "origin": "ai"
     },
     "dataList[id=Heishou11014].desc": {
-      "pl": "Wataha Heishou - Gałąź You, Sinclair: nakładając Rozdarcie Umiejętnością, nadaje 1 Podpalenia (3 razy na turę)",
+      "pl": "Wataha Heishou - Gałąź You, Sinclair: nakładając Rozerwanie Umiejętnością, nadaje 1 Oparzenia (3 razy na turę)",
       "kr_sha256": "3be4bcdbefd61fae34ac65b6ed9aedd1d030c43acaddcbccb5732ed61294b067",
       "en_sha256": "da2aac41793629c582f204622948ede5a9d72c9953f8a0c26260f698abfb399f",
       "origin": "ai"
     },
     "dataList[id=Heishou11112].desc": {
-      "pl": "Wataha Heishou - Gałąź Mao, Outis: przy trafieniu atakiem jednostronnym zwiększa Licznik Rozdarcia o 1 (raz na turę)",
+      "pl": "Wataha Heishou - Gałąź Mao, Outis: przy trafieniu atakiem jednostronnym zwiększa Licznik Rozerwania o 1 (raz na turę)",
       "kr_sha256": "5531cbf5845f08003d29ef29e0ef1d7b51220116f0fda42b424aff6c06cdb857",
       "en_sha256": "65848b0b1b3dbf64b51b94d8fe23b176783ca5ce12e883d627a0e002a428aead",
       "origin": "ai"
     },
     "dataList[id=Heishou11212].desc": {
-      "pl": "Wataha Heishou - Gałąź Si, Gregor: zadając obrażenia Rozdarcia, zyskuje 1 Licznika Oddechu (raz na turę)",
+      "pl": "Wataha Heishou - Gałąź Si, Gregor: zadając obrażenia Rozerwania, zyskuje 1 Licznika Oddechu (raz na turę)",
       "kr_sha256": "92b91bfaa8ef445d93937a528a1b499197506681ac330d3aebe609d7f154558a",
       "en_sha256": "4c946753f8c53c7269d042e71db9ff0cc4e8646376122f3b54bd6d87fdfb79a9",
       "origin": "ai"
@@ -331,13 +337,13 @@
       "origin": "ai"
     },
     "dataList[id=MD7LimitSinBuffGiveBooster].desc": {
-      "pl": "Umiejętności i monety nakładają x{0} więcej Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia",
+      "pl": "Umiejętności i monety nakładają x{0} więcej Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia",
       "kr_sha256": "c9bbf40ee762c1f60d043eeb86f3277153010bd51ea07157f2bb44dfc0ed552f",
       "en_sha256": "d589a4471569a358d3d4483ec9feaf4efcf9c9caf428e91884bed3ac4f8156e9",
       "origin": "ai"
     },
     "dataList[id=MRR501].desc": {
-      "pl": "Umiejętności i monety nakładają na wrogów +{0} Mocy Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia",
+      "pl": "Umiejętności i monety nakładają na wrogów +{0} Mocy Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia",
       "kr_sha256": "6ef62e13b5ca32e7e0df05875e57a30297d6931f2817e4ae621cff6288b67fe1",
       "en_sha256": "adb8cb775c9fc8ba49d389502f833ce1e7b5aea135fddb5019ab3068897fc640",
       "origin": "ai"
@@ -379,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR509P].desc": {
-      "pl": "Zadaje +{0}% obrażeń zniszczonym lub oszołomionym częściom",
+      "pl": "Zadaje +{0}% obrażeń zniszczonym lub przełamanym częściom",
       "kr_sha256": "dcfdfd45b6c7257ca82396ab0feb01e30e6441c6a6e34b3fb462ef23a2a66844",
       "en_sha256": "1552f218da47b8a929a333ad0ae11ddc417683ed9884d28d04befaf6fe0c91a3",
       "origin": "ai"
@@ -409,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR514].desc": {
-      "pl": "Gdy wzmocnienia wprowadzą nowych wrogów, na początku ich walki nakłada na nich 5 Krwawienia i 3 Licznika Krwawienia. Jeśli wśród sojuszników jest <Krwiożerca>, po spełnieniu powyższego warunku wywołuje Krwawienie wszystkich wrogów i maleje Licznik Krwawienia wszystkich wrogów o 1",
+      "pl": "Gdy wzmocnienia wprowadzą nowych wrogów, na początku ich walki nakłada na nich 5 Krwawienia i 3 Licznika Krwawienia. Jeśli wśród sojuszników jest <Krwiopijca>, po spełnieniu powyższego warunku wywołuje Krwawienie wszystkich wrogów i maleje Licznik Krwawienia wszystkich wrogów o 1",
       "kr_sha256": "7e1135f333bae3adca7c45deec0199e84bdebf4e8f355253c07a7dfbc95c39e9",
       "en_sha256": "d78732c6158416d9bbea63c28c5be30adf4cc1dae29de8727438b40ce72cacd9",
       "origin": "ai"
@@ -439,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR521].desc": {
-      "pl": "Usuwa pierwszy Próg Oszołomienia",
+      "pl": "Usuwa pierwszy Próg Przełamania",
       "kr_sha256": "fd0166afdf0b707f4d44f7a8befbd0edaa5525b5774715311e858c643697382b",
       "en_sha256": "4b12860926f237367be79fda19fdda88480089d0b6a744aae1da6345113ff216",
       "origin": "ai"
@@ -637,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=RemoveFirstBreakSection].desc": {
-      "pl": "Usuwa pierwszy Próg Oszołomienia",
+      "pl": "Usuwa pierwszy Próg Przełamania",
       "kr_sha256": "bc8d74bb4e02636b5701c4688665f195311cffc3fb083e83e5bb27ee7b208983",
       "en_sha256": "91e5f5d3557c0b9415e36219e1103fc548a45799906552c98f1d341ff119c4d8",
       "origin": "ai"
@@ -649,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=RougeFamily10717].desc": {
-      "pl": "Haute Couture::Le Rouge King of Needleworks Heathcliff\n- Przy trafieniu monetą Umiejętności „La Demande” zyskuje 1 Licznika Pulsacji i leczy HP równe 5% Maks. HP",
+      "pl": "Haute Couture::Król Szycia Le Rouge Heathcliff\n- Przy trafieniu monetą Umiejętności „La Demande” zyskuje 1 Licznika Pulsacji i leczy HP równe 5% Maks. HP",
       "kr_sha256": "219886596d2ecfc24249e29c2606f47020c671f30a84076b43b6a2ead9b34d4c",
       "en_sha256": "ede8f50875ddf60ac495939387de12f3643bbd37d61d8cee95724982b2150bd6",
       "origin": "ai"
@@ -691,61 +697,61 @@
       "origin": "ai"
     },
     "dataList[id=SojiRyoshuEntangle].desc": {
-      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną osobowość sojuszniczego Ojca Domu Pajęczyn\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza osobowość Domu Pajęczyn poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
+      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną Tożsamość sojuszniczego Ojca Domu Pająków\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza Tożsamość Domu Pająków poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
       "kr_sha256": "67bf6a346b090fafa7ec53acee0188a87d67b51be9a975729ef05816032755d5",
       "en_sha256": "d83156b110fbb492078d7319af583212859fe9a25a749eb832fba15165bd9da9",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10115].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Wskazującego Yi Sang\n- Przy użyciu Umiejętności ataku bazowej zamienia ostatnią monetę w Niezniszczalną Monetę. Niezniszczalne Monety Umiejętności ataku bazowej zadają +10% obrażeń",
+      "pl": "Dom Pająków: Piastun ze Wskaziciela Yi Sang\n- Przy użyciu Umiejętności ataku bazowej zamienia ostatnią monetę w Niezniszczalną Monetę. Niezniszczalne Monety Umiejętności ataku bazowej zadają +10% obrażeń",
       "kr_sha256": "a3dda90c8aa203b0a186fcb1ba6a2617059d586d220d8d4212c8172355f66095",
       "en_sha256": "98facce3f01cd2ef193189afaa49e729e7442033b8d84b57fa7573f2ad82750e",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10215].desc": {
-      "pl": "Dom Pajęczyn: Uczeń Serdecznego Faust\n- Na początek tury zyskuje Tarczę równą 10% HP",
+      "pl": "Dom Pająków: Uczeń z Serdecznego Palca Faust\n- Na początek tury zyskuje Tarczę równą 10% HP",
       "kr_sha256": "c8e63b6f37a637a1e9c43c0674ed41fb7e631acb55e77766eb0fca51a5163dcc",
       "en_sha256": "07d42afa738875fa69a8b1a9e5beffa00cb0daa7f1aaee56adac6aaf07cde394",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10314].desc": {
-      "pl": "Pełnomocnik Wskazującego - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote\n- Przy użyciu Umiejętności ataku bazowej zyskuje 2 Oddechu; przy trafieniu krytycznym nadaje 1 Zatonięcia",
+      "pl": "Pełnomocnik Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote\n- Przy użyciu Umiejętności ataku bazowej zyskuje 2 Oddechu; przy trafieniu krytycznym nadaje 1 Zatonięcia",
       "kr_sha256": "9ffedae76272aef05d906de9d9368214e3700b4906f3f54b5b2ad0bdecbd6436",
       "en_sha256": "a8cd1e58d686e6cdcf88e346054490593e1228273d4c24ec6e9f1a6b0a4d8cc4",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10614].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Serdecznego Hong Lu\n- Zyskuje Melodię Drgającego Ciała",
+      "pl": "Dom Pająków: Piastun z Serdecznego Palca Hong Lu\n- Zyskuje Melodię Drgającego Ciała",
       "kr_sha256": "1f56cdcee129a070633ebf962dfedc235a0763bdd462c7eb92b80f0a21ce0684",
       "en_sha256": "ba6a7b30f3eb8c81de2bf9870604887758dda555a2cbad32c07b616f0dce53d0",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10716].desc": {
-      "pl": "Dom Pajęczyn: Uczeń Kciuka Heathcliff: wygrywając Starcie Umiejętnością bazową, nadaje 2 Wstrząsu i wywołuje Wybuch Wstrząsu; Licznik Wstrząsu celu maleje o 1 (2 razy na turę)",
+      "pl": "Dom Pająków: Uczeń z Kciuka Heathcliff: wygrywając Starcie Umiejętnością bazową, nadaje 2 Drżenia i wywołuje Wybuch Drżenia; Licznik Drżenia celu maleje o 1 (2 razy na turę)",
       "kr_sha256": "e9995b76f47147eb5d35cf2d79158e62213e28c6c41c2608b173000fbc933a9e",
       "en_sha256": "91f91943f9cc3c6738623f74723b1249dbbc3f85e1df5338cf23bfe17742f196",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10814].desc": {
-      "pl": "Dom Pajęczyn: Uczeń Środkowego Ishmael\n- Poziom Obrony +2; Umiejętności bazowe nadają +1 Mocy Podpalenia",
+      "pl": "Dom Pająków: Uczeń ze Środkowego Palca Ishmael\n- Poziom Obrony +2; Umiejętności bazowe nadają +1 Mocy Oparzenia",
       "kr_sha256": "b4f44a4dc1798fd2af43cef56fa473ab8b2cf9ebf1df4e30f5456767da603718",
       "en_sha256": "0aedf9c6d37ea54a196a6efb866eeece70b0d8107a87309990a55c2854c7ae4d",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse10916].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Kciuka Rodion: Moc Monet Umiejętności obrony +1; Umiejętności ataku bazowe zadają +10% obrażeń celom z Tarczą",
+      "pl": "Dom Pająków: Piastun z Kciuka Rodion: Moc Monet Umiejętności obrony +1; Umiejętności ataku bazowe zadają +10% obrażeń celom z Tarczą",
       "kr_sha256": "b9f468ff73a6800ef3fbcddb8af6eac43b4de0be9fcabe3419369df4e7d3414d",
       "en_sha256": "a50e4811585b587401d439f7b898c65eafb657a7e9dd2ae1a87d96d4303606d3",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse11015].desc": {
-      "pl": "Dom Pajęczyn: Uczeń Małego Palca Sinclair\n- Na początek tury zyskuje 1 Licznika Oddechu i 1 Wzrostu Obrażeń Krytycznych",
+      "pl": "Dom Pająków: Uczeń z Małego Palca Sinclair\n- Na początek tury zyskuje 1 Licznika Oddechu i 1 Wzrostu Obrażeń Krytycznych",
       "kr_sha256": "f06e6b9b668c3305715f956d22bdeb45fa1ce199a21c161ac8482652f583a331",
       "en_sha256": "660ffddeb58e2782af0ed68220a65830b5780b5e6ae86da759de0349b128a4db",
       "origin": "ai"
     },
     "dataList[id=SpiderHouse11115].desc": {
-      "pl": "Dom Pajęczyn: Ojciec Środkowego Outis: otrzymuje -20% obrażeń; przy trafieniu zyskuje 1 Wzrost Poziomu Ataku (2 razy na turę)",
+      "pl": "Dom Pająków: Piastun ze Środkowego Palca Outis: otrzymuje -20% obrażeń; przy trafieniu zyskuje 1 Wzrost Poziomu Ataku (2 razy na turę)",
       "kr_sha256": "91ccdc1020872b24f8fad8354da52c861e0b5304220b52f561081bc571d280da",
       "en_sha256": "55e04903c54ac4d325d8cb1dfd2b4a0945275b9814e02ebbeb6ead81f08b770e",
       "origin": "ai"
@@ -775,73 +781,73 @@
       "origin": "ai"
     },
     "dataList[id=TimeRentalTwoPersonality].name": {
-      "pl": "Pożyczony Czas",
+      "pl": "Pożyczony czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
       "en_sha256": "a47c6ba0532a3c1f10432e94dbb8cd9629abbc74bd057b4af48be665af617038",
       "origin": "ai"
     },
     "dataList[id=TimeSuspend].desc": {
-      "pl": "Przy aktywacji efektu zadaje {3} obrażeń Lenistwem i wywołuje Wybuch Wstrząsu {0} razy",
+      "pl": "Przy aktywacji efektu zadaje {3} obrażeń Lenistwem i wywołuje Wybuch Drżenia {0} razy",
       "kr_sha256": "65f845d41fd97f6cd38ae08cd2023e15e925b410970d1279ab199fbf03384f17",
       "en_sha256": "87208249a0a76ba6fbeb2a6a5af10365435565b1d4321baa6e1fdea5c241cab2",
       "origin": "ai"
     },
     "dataList[id=VibrationBleeding].desc": {
-      "pl": "Przez {1} tur, przy Wybuchu Wstrząsu, otrzymuje ({0} + Moc Krwawienia) / 2 obrażeń atrybutu Żądzy, a Licznik Krwawienia maleje o 1",
+      "pl": "Przez {1} tur, przy Wybuchu Drżenia, otrzymuje ({0} + Moc Krwawienia) / 2 obrażeń atrybutu Żądzy, a Licznik Krwawienia maleje o 1",
       "kr_sha256": "351a3fb86c6239657900708a580aa270c8857dca19890696650ed8d06509cfae",
       "en_sha256": "f043641236c0857431a48f5c3af46603c27cee5d2d9da61e70770033e905444f",
       "origin": "ai"
     },
     "dataList[id=VibrationChainPersonality].desc": {
-      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu (maks. 3)",
+      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Drżenia (maks. 3)",
       "kr_sha256": "d5eca22f2a095be1bbc9905ddb2a1ea91284ed3c0628cd6c7bace316301313bc",
       "en_sha256": "603302dda99d9ccec3c81ac9f0800aaa22790f9687d6a347c4bd22037a53772b",
       "origin": "ai"
     },
     "dataList[id=VibrationChainPersonality].name": {
-      "pl": "Wstrząs - Łańcuch",
+      "pl": "Drżenie - Łańcuch",
       "kr_sha256": "9a87c3e0184be2b5a467f4bca5582f2e952e715c9689a83c29ba74b30995ad26",
       "en_sha256": "a9f02cd5bbb5d130cbc8d28e49dad668a8389605eb470667a72e4d040cef8aaa",
       "origin": "ai"
     },
     "dataList[id=VibrationChain].desc": {
-      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Wstrząsu celu (maks. 3)",
+      "pl": "Moc Starcia maleje o 1 za każde 10 Mocy Drżenia celu (maks. 3)",
       "kr_sha256": "4138e33dd08c3e38e52c4fe80711389fe16a90548aa6ab4e18387a3e39c858f4",
       "en_sha256": "f8a5d9e95ffedaafc6b086a2676fe92141b4352cd685a84169caf60a3b2946b5",
       "origin": "ai"
     },
     "dataList[id=VibrationContinue].desc": {
-      "pl": "- Przy wywołaniu Wybuchu Wstrząsu efektem Umiejętności lub Monety, {0}% szans na wywołanie dodatkowego Wybuchu Wstrząsu (maks. 50%)\n- Przy wywołaniu Wybuchu Wstrząsu efektem Umiejętności lub Monety, {1}% szans na wywołanie dodatkowego Wybuchu Wstrząsu (maks. 50%)",
+      "pl": "- Przy wywołaniu Wybuchu Drżenia efektem Umiejętności lub Monety, {0}% szans na wywołanie dodatkowego Wybuchu Drżenia (maks. 50%)\n- Przy wywołaniu Wybuchu Drżenia efektem Umiejętności lub Monety, {1}% szans na wywołanie dodatkowego Wybuchu Drżenia (maks. 50%)",
       "kr_sha256": "8e5cfca50c7e42044520145fa62212425df1e2daf39f88721f9a6c69c9e0351e",
       "en_sha256": "8c664c69d8e9bd3ce5e12383629f388b977adaa654afb442fa4e29fd2e11a0af",
       "origin": "ai"
     },
     "dataList[id=VibrationDistribution].desc": {
-      "pl": "Na koniec tury zyskuje Wzrost Poziomu Ataku w następnej turze równy (suma Liczników Wstrząsu - Rozdzielania sojuszników / liczba sojuszników z Wstrząsem - Rozdzielaniem) (maks. 5)",
+      "pl": "Na koniec tury zyskuje Wzrost Poziomu Ataku w następnej turze równy (suma Liczników Drżenia - Rozdzielania sojuszników / liczba sojuszników z Drżeniem - Rozdzielaniem) (maks. 5)",
       "kr_sha256": "963f3a2bc688cd1eb704658dd60366774c61c8c4e92e2be5872c3d9f6972735b",
       "en_sha256": "6c862ea11964b4d830c4be19d4e60e3416a3237d0868e520b096e808d67fc7f6",
       "origin": "ai"
     },
     "dataList[id=VibrationEcho].desc": {
-      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Wstrząsu otrzymuje {0} obrażeń Lenistwa",
+      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Drżenia otrzymuje {0} obrażeń Lenistwa",
       "kr_sha256": "20e018cd57a22da64fe4e739074379cdbc23cd4f8c0e28f6d38ff46680598407",
       "en_sha256": "e3038eec46af90646c1d6734acced76b2ff3bd7c9c1341e1ee49ddbe428672ef",
       "origin": "ai"
     },
     "dataList[id=VibrationFocusing].desc": {
-      "pl": "Przez {1} tur, przy Wybuchu Wstrząsu, otrzymuje obrażenia Lenistwa równe {0} x (60 + suma Mocy Ładowania lub Szczególnego Ładowania atakującego x 8)%, a Licznik maleje o 1\n· Przy Wybuchu Wstrząsu wywołanym Umiejętnościami i Pasywami postaci frakcji Le Noir Licznik nie maleje",
+      "pl": "Przez {1} tur, przy Wybuchu Drżenia, otrzymuje obrażenia Lenistwa równe {0} x (60 + suma Mocy Ładunku lub Szczególnego Ładunku atakującego x 8)%, a Licznik maleje o 1\n· Przy Wybuchu Drżenia wywołanym Umiejętnościami i Pasywami postaci frakcji Le Noir Licznik nie maleje",
       "kr_sha256": "e46491d478823f3fd871ca9add340160f09ba7f907ab7e2fed534b983629f942",
       "en_sha256": "8a7899b146c7a782c01f727979716a3b3b66e4695b49197393beb2d8c2d7cfad",
       "origin": "ai"
     },
     "dataList[id=VibrationIgnition].desc": {
-      "pl": "Przez {1} tur, przy Wybuchu Wstrząsu, otrzymuje ({0} + Moc Podpalenia) / 2 obrażeń Gniewu, a Licznik Wstrząsu maleje o 1",
+      "pl": "Przez {1} tur, przy Wybuchu Drżenia, otrzymuje ({0} + Moc Oparzenia) / 2 obrażeń Gniewu, a Licznik Drżenia maleje o 1",
       "kr_sha256": "0a55f5f8c296e6ae1cb3801b8018dd187a39bb250c59c9c39b97383fbf13aef9",
       "en_sha256": "82e2bb9c0a8555ce1b473d9d35db19b39665c2e2bb865e2e0450a0a24e960f73",
       "origin": "ai"
     },
     "dataList[id=Vibration].desc": {
-      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Wstrząsu Próg Oszołomienia rośnie o {0}",
+      "pl": "Przez {1} tur przy trafieniu atakami wywołującymi Wyładowanie Drżenia Próg Przełamania rośnie o {0}",
       "kr_sha256": "3c29307eb37321483e399173031aa7a2bdff7551e9d706a18de9aa1793921bab",
       "en_sha256": "02f3e2f972453bc5fb44e58f9adb1a00e10868ece3d2eadfc115d155a9f9460c",
       "origin": "ai"

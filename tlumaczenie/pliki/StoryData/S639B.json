@@ -1,0 +1,129 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Heathcliff, cały poharatany, nie był w stanie nawet porządnie utrzymać broni.",
+      "kr_sha256": "dbff33aaed4bf7cd1039203d957ac7883db6bfd0bceb71abad8193968fecf6f8",
+      "en_sha256": "b2566409c4e0b862105301aa2d1c8e878d515d1255448bf236c1a9aeff1b8bc6"
+    },
+    "dataList[id=10].content": {
+      "pl": "Powiedz mi, Zegarowy Łbie… Nie. Kierowniku.",
+      "kr_sha256": "3f677908a7d09bfa9931fa225cf714843a173dec273caf3ce16183c7d3d7302c",
+      "en_sha256": "1eab258746f250fb705705b370098374b204ca00f4dc09186b924bef127e153c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czy grzech zawsze tak przytłacza i spada na człowieka bez końca?",
+      "kr_sha256": "8ab9b4a5ac2b6b94953913c04a56e6c93f2054acd96fe1b5d3099cc5d9f8f968",
+      "en_sha256": "bb994e09262d1b590e5c202ed1074b0277f10a379732261efc1486a0e78185fb"
+    },
+    "dataList[id=12].content": {
+      "pl": "Aż tak źle żyłem, że choćbym się przebijał i przebijał, to i tak napiera dalej?",
+      "kr_sha256": "52af70e6d7d2655f5519447b8283832a1250891107d81a473110bf362f7bfa71",
+      "en_sha256": "63908341a87401e9af7b98d4f0888fd826439f77fe7568d17fcac161dcd211b6"
+    },
+    "dataList[id=13].content": {
+      "pl": "To niemożliwe.",
+      "kr_sha256": "bda130ffa8366ffc873881ad477e8addf440a7f31d64b4abdb64719350a1889d",
+      "en_sha256": "6a6a43c549092a6754737404a2b4cbd38961d5fa9b7bc18296ef61d63b39050b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tak chciałem wierzyć.",
+      "kr_sha256": "74fcd8fef01916532b12cd695bcac5446ff17551afeca118c2c8a5fd54433421",
+      "en_sha256": "543b84ad94d34bdc388355f91cb1d18ca65051b377cfd38b18e97c54eb0c5ea8"
+    },
+    "dataList[id=15].content": {
+      "pl": "Że jeśli ktoś chce iść dalej i naprawdę ma w sobie tę wolę…",
+      "kr_sha256": "09719e5de80f6d5c4b397389307c7259e8f9aff979ef54774fbf67031f76ac9d",
+      "en_sha256": "a820ea0ee8a625177d51dd5c31410eec44eae5428d5ff819a0e32f1ffedd273a"
+    },
+    "dataList[id=16].content": {
+      "pl": "…to kiedyś na pewno nieprzenikniona mgła się rozstąpi i ujrzy światło.",
+      "kr_sha256": "6bb6a74ed44cf894a69c5a94cec5601dd3f06a2e9e9961893b66b1ddb25ecf2d",
+      "en_sha256": "d4b0e12ca52b1d9e55089feb3da82d55f39987bcdf5be0dc259a0bc2e22480be"
+    },
+    "dataList[id=17].content": {
+      "pl": "Że cały jego dotychczasowy wysiłek i to, co zrozumiał, nie poszły na marne.",
+      "kr_sha256": "89e4430e921d16999179a716aca734990c8a231dd8f5fc6e25dbc044c464f874",
+      "en_sha256": "09f3d783700f31212d5dfccbc8092dd11a252e411c74d4442f8804c0b7b1e998"
+    },
+    "dataList[id=18].content": {
+      "pl": "I żeby nie zwątpił choć w drogę, którą mu wskazuję.",
+      "kr_sha256": "3026ad6b9836ea8407e48012104f1411becb0efde73fca312373c414974d1b0f",
+      "en_sha256": "e1c42d395252f594b068c48500d58d9e461bcd0876fa3197ea3514268e7a9642"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=1].content": {
+      "pl": "Cholera… cholera!",
+      "kr_sha256": "e94d27b5e390501ceff3618a8facca8d4fefe7b88d3643f28e3b0193cb08115c",
+      "en_sha256": "4aaad680432c92d86a374f800aa31a3d5004013cd6c234eaffea8715fbc1b245"
+    },
+    "dataList[id=20].content": {
+      "pl": "Znowu… nadciągają.",
+      "kr_sha256": "942238d2053138b5d310184ff5cfe712f048b3b1824d4ea750714fa5642ace60",
+      "en_sha256": "745587db2e92e780aff28293fb290610f10e63f41d2dfd575a59d7bb0742ab84"
+    },
+    "dataList[id=21].content": {
+      "pl": "Jest ich więcej niż poprzednio.",
+      "kr_sha256": "f4406e5f2846a9aff455b21fbe3111d7de7dccd97c7b1ff96747c1bd2de86441",
+      "en_sha256": "04119bdf2e28222d65f34bfe14d537350375a67fb8393cfb39d936c4f0a1b612"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ale jeśli na tej drodze nie ma nic prócz ciemności, nie widać nawet na krok…",
+      "kr_sha256": "136b7aa0d6b7d1a179b7b94a81abf9cf722a82609e8db9ce71d7293b9e95c78a",
+      "en_sha256": "d9f67d097a854dd00e70067b80f683b4cf88468a7748eb88c20a9a9b88ab835f"
+    },
+    "dataList[id=23].content": {
+      "pl": "<Co…>",
+      "kr_sha256": "d4944ec0d5549429ef0d236bdf6466e639cfb58caed99f31d083036b2c452b00",
+      "en_sha256": "07410c00d59262d3a2f718cacdc782375ea062693aa908ca446b956b75c5fcf5"
+    },
+    "dataList[id=24].content": {
+      "pl": "Kiedy nawet ja zaczynam błądzić… co mam zrobić…",
+      "kr_sha256": "b61a1903a5b65b84dae88f580c7e6174ef352200f942f318ded0439675df844c",
+      "en_sha256": "3264e46941110a2dd108d7e3059dc97594d96379944e22259084d80b80279c66"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jakby opuściły go resztki sił, pałka wysuwa mu się z ręki i toczy po podłodze.",
+      "kr_sha256": "f79e08b19762e51970bdb64ce0725d6e15b2244e3e11d87650f41e33d34dfcaf",
+      "en_sha256": "5fa75f52dc87ca42898a6191dba248965bdcf0ea2d1de9d060e351f6b819fab4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kiedy sam, z własnej woli, wywaliłem kopniakiem drzwi tej rezydencji i odszedłem…",
+      "kr_sha256": "a78de7391b8be65527de01cf20343ce6be5cd3eeb705cdd2caba177b1188f689",
+      "en_sha256": "781cea6d107c07661aa43a470b0a3dd511cfb2c24a432d74d138c71edbe97838"
+    },
+    "dataList[id=4].content": {
+      "pl": "…postanowiłem, że wrócę jako ktoś inny.",
+      "kr_sha256": "790a5bc48d4b2533cdb798c889dc217e8cd8197a9fdaa827f755d2907716150b",
+      "en_sha256": "9a0691b6027d94066c36ee26920c6463e51ae044dc0213117c19a370b7429899"
+    },
+    "dataList[id=5].content": {
+      "pl": "Żeby przynajmniej, kiedy stanę przed Catherine, nie musiała się mnie wstydzić…",
+      "kr_sha256": "6002d6e2e2f0a72cd2f4bd52f822c3312fea2c7dcc33cf58f76273c20d1b7036",
+      "en_sha256": "6793ac014d23b469a7ebffafba82865badeb76070dde8aef8028646af6797a10"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ale… sam zobacz. W końcu nie obroniłem Catherine, nie mogę się nawet do niej zbliżyć. Jak ostatni kretyn nie umiem nawet porządnie trzymać broni.",
+      "kr_sha256": "d822967ef62eca3838dfb9a6411c9aa76fb3fda20133ec1862fa0b49472c79bb",
+      "en_sha256": "b1d4d20bc9cb69f861940f1933da39f95bb6f975b4943ef9add8f23e5a63a1d2"
+    },
+    "dataList[id=7].content": {
+      "pl": "<Heathcliff…>",
+      "kr_sha256": "bb692e6a45a2dff08c360485a7b3c0d93dcea70ff9c24c1997f2e2fe39069ca4",
+      "en_sha256": "726ef626189bd611345d772b722502e4f6353795c193e7e8185a852f53b1a0a2"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wiem. Wiem, że… nie przeżyłem porządnego życia.",
+      "kr_sha256": "4ad072c6d3b079c72e8fa399a111fef5af881199ae4bd6c3de1e477963a0ceae",
+      "en_sha256": "b921b88e6d605d2a4706c65c9aa90d935d3f858895ad3ec05c5b2244203223cb"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nieuk ze mnie, do tego mam paskudny charakter i często mnie ponosi.",
+      "kr_sha256": "9d04d23c2fb9703ad0ead843353f52a9072d7999e5d820a281f50748a4172f6b",
+      "en_sha256": "03ff473dda0b17a400e0ae368f92987e6b58bebe3ba7d5972dd866a09e609719"
+    }
+  }
+}

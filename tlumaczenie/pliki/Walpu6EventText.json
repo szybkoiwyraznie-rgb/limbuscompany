@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10049].content": {
-      "pl": "W jednej walce ukończ walkę bez odrodzenia Ostrza Zapomnianego Rycerza po przywołaniu",
+      "pl": "W jednej walce ukończ walkę bez odrodzenia Miecza Zapomnianego Rycerza po przywołaniu",
       "kr_sha256": "68dbeca55077102b423a3ee90c446226009b99d6ec0f089d4fb4466a17b737af",
       "en_sha256": "aa1cbed8254326ab600f66a872e245009c05490bb54ef5f50f315e9e677ddb6d",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10053].content": {
-      "pl": "W jednej walce Wzorowy Pracownik Zespołu Dobrobytu nakłada Umiejętnościami określoną Siłę Zatonięcia albo Rozdarcia na wroga",
+      "pl": "W jednej walce Wzorowy Pracownik Zespołu Dobrobytu nakłada Umiejętnościami określoną Siłę Zatonięcia albo Rozerwania na wroga",
       "kr_sha256": "34fa9c54d4327af2a382b704957b86da0cb68aea41c638e192e458d81a0ab57b",
       "en_sha256": "e7c74ae0ee91cf659e28ec9f3695285fafc3bd5f0a7da2e5e84e41441a63abfb",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20058].content": {
-      "pl": "W jednej walce Wzorowy Pracownik Zespołu Dobrobytu nakłada Umiejętnościami określoną Siłę Zatonięcia albo Rozdarcia na wroga",
+      "pl": "W jednej walce Wzorowy Pracownik Zespołu Dobrobytu nakłada Umiejętnościami określoną Siłę Zatonięcia albo Rozerwania na wroga",
       "kr_sha256": "34fa9c54d4327af2a382b704957b86da0cb68aea41c638e192e458d81a0ab57b",
       "en_sha256": "e7c74ae0ee91cf659e28ec9f3695285fafc3bd5f0a7da2e5e84e41441a63abfb",
       "origin": "ai"
@@ -193,13 +193,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_walpu6_03_desc_01].content": {
-      "pl": "Dotknij drzwi, aby wejść do walki na poziomie Łatwym.\nW okresie 6. Nocy Walpurgii walka zużywa Moduł Enkefalinu przy wejściu.\nNa poziomie Łatwym Tożsamości na poziomie niższym niż 55 podnoszone są do poziomu 55.\nPonadto Stopień Synchronizacji Tożsamości i Stopień Splotu Nici E.G.O niższy niż 3 podnoszony jest do 3.",
+      "pl": "Dotknij drzwi, aby wejść do walki na poziomie Łatwym.\nW okresie 6. Nocy Walpurgii walka zużywa Moduł Enkefalinu przy wejściu.\nNa poziomie Łatwym Tożsamości na poziomie niższym niż 55 podnoszone są do poziomu 55.\nPonadto Stopień Synchronizacji Tożsamości i Stopień Interpretacji Anomalii E.G.O niższy niż 3 podnoszony jest do 3.",
       "kr_sha256": "9e21eb59d625f0a866f889cf68326bb7ac9f65cc0414452d66f33bdda59cd489",
       "en_sha256": "901330f1b9c98ed6e68f081c3b32dac2e9509276f6b127c16c8affb0813319f7",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_walpu6_03_desc_02].content": {
-      "pl": "Ukończenie walki na poziomie Łatwym odblokowuje walkę na poziomie Trudnym. Na poziomie Trudnym obowiązują obecne Poziomy Tożsamości, Stopnie Synchronizacji Tożsamości i Stopnie Splotu Nici E.G.O.",
+      "pl": "Ukończenie walki na poziomie Łatwym odblokowuje walkę na poziomie Trudnym. Na poziomie Trudnym obowiązują obecne Poziomy Tożsamości, Stopnie Synchronizacji Tożsamości i Stopnie Interpretacji Anomalii E.G.O.",
       "kr_sha256": "d8be413b31b42f908ba2bacfd5c6ecbb71d5c42c5adaaea8f53686c7e070fd10",
       "en_sha256": "f8561d1616f1cf97fa69d0f64ab58213e419ac56f297c8698789a9d207d5a9a8",
       "origin": "ai"

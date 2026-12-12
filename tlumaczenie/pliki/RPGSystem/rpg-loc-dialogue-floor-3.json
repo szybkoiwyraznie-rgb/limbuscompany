@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[key=D-PB-FLOOR3MASTER].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[key=D3007].texts[#16].text": {
-      "pl": "Wątpię, by goła prawda zdołała przeskoczyć mury rzeczywistości, które zbudowała jej adamancyjna wiara, Kierowniku Wykonawczy.",
+      "pl": "Wątpię, by goła prawda zdołała przeskoczyć mury rzeczywistości, które zbudowała jej adamancyjna wiara, Kierowniku.",
       "kr_sha256": "da26a9c40c1ee36dd1e4399c1547b6d138c6309b6eabc1f9ee94e673b15fb952",
       "en_sha256": "b42114222d2a6da1b7fb33ca51a66c59716f9b7f9110bb027a97c0313989d3fe",
       "origin": "ai"
@@ -865,7 +865,7 @@
       "origin": "ai"
     },
     "dataList[key=D3009].texts[#7].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[key=D3011R].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[key=D3011].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -943,7 +943,7 @@
       "origin": "ai"
     },
     "dataList[key=D3011].texts[#13].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1021,7 +1021,7 @@
       "origin": "ai"
     },
     "dataList[key=D3011].texts[#7].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[key=D3012].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[key=D3012].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[key=D3013].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[key=D3013].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[key=D3014].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1147,7 +1147,7 @@
       "origin": "ai"
     },
     "dataList[key=D3017].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[key=D3020].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1207,7 +1207,7 @@
       "origin": "ai"
     },
     "dataList[key=D3020].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -1651,7 +1651,7 @@
       "origin": "ai"
     },
     "dataList[key=D3084].texts[#24].text": {
-      "pl": "Udajmy do sklepu Alterationist, Kierowniku Wykonawczy.",
+      "pl": "Udajmy do sklepu Alterationist, Kierowniku.",
       "kr_sha256": "c72c7f0d05ae2ace4be8c7d5632c2150d2e93c242080bb3ee450cffaa760c95b",
       "en_sha256": "3e611d78df0dda22b81714c2c3b4cdbe40aebbbdb80ebcec9a56b8fe432f53c6",
       "origin": "ai"
@@ -2041,7 +2041,7 @@
       "origin": "ai"
     },
     "dataList[key=D3086].texts[#2].text": {
-      "pl": "Oh, co tu jest...? Starannie złożyłeś i schowałeś coś głębokiego i upartego w tym ciemnym kącie...\\nTak ciekawa jestem, by zajrzeć, że wbrew kodeksowi Alterationist byłoby grzebać w twoich szufladach bez zgody. Trzymam to porządnie zamknięte.",
+      "pl": "Oh, co tu jest...? Starannie złożyłeś i schowałeś coś głębokiego i upartego w tym ciemnym kącie...\nTak ciekawa jestem, by zajrzeć, że wbrew kodeksowi Alterationist byłoby grzebać w twoich szufladach bez zgody. Trzymam to porządnie zamknięte.",
       "kr_sha256": "731939fe6dea46f84492071794ac3466dea4754dfb69b4434bbf2666cc345936",
       "en_sha256": "9eb40221cc5bfc0e6740690b8e8c18ea519b5abd0b900d74e2e5d01969b1792e",
       "origin": "ai"
@@ -2119,7 +2119,7 @@
       "origin": "ai"
     },
     "dataList[key=D3087].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2143,7 +2143,7 @@
       "origin": "ai"
     },
     "dataList[key=D3087].texts[#2].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2167,7 +2167,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2215,7 +2215,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#13].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2251,7 +2251,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#16].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2299,7 +2299,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#1].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2341,7 +2341,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#23].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2461,7 +2461,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#32].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2485,7 +2485,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#34].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2509,7 +2509,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#36].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2545,7 +2545,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#4].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2569,7 +2569,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#6].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2605,7 +2605,7 @@
       "origin": "ai"
     },
     "dataList[key=D3088].texts[#9].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2653,7 +2653,7 @@
       "origin": "ai"
     },
     "dataList[key=D3089].texts[#3].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2689,7 +2689,7 @@
       "origin": "ai"
     },
     "dataList[key=D3090].texts[#11].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2701,7 +2701,7 @@
       "origin": "ai"
     },
     "dataList[key=D3090].texts[#12].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2713,7 +2713,7 @@
       "origin": "ai"
     },
     "dataList[key=D3090].texts[#13].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2785,7 +2785,7 @@
       "origin": "ai"
     },
     "dataList[key=D3090].texts[#4].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2821,7 +2821,7 @@
       "origin": "ai"
     },
     "dataList[key=D3090].texts[#7].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2833,7 +2833,7 @@
       "origin": "ai"
     },
     "dataList[key=D3090].texts[#8].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2845,7 +2845,7 @@
       "origin": "ai"
     },
     "dataList[key=D3090].texts[#9].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2917,7 +2917,7 @@
       "origin": "ai"
     },
     "dataList[key=D3092].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2971,7 +2971,7 @@
       "origin": "ai"
     },
     "dataList[key=D3092].texts[#13].text": {
-      "pl": "Tak, Kierowniku Wykonawczy. Jak rozkazujesz.",
+      "pl": "Tak, Kierowniku. Jak rozkazujesz.",
       "kr_sha256": "1d4248898fdb2408861e95fffe6a9a2ee7ccdc2c5239275faf3028b56f46c62f",
       "en_sha256": "7368da0212570a98ce3ee2e8d071086a020a576fe9d337420c5888debc6b20fa",
       "origin": "ai"
@@ -2989,7 +2989,7 @@
       "origin": "ai"
     },
     "dataList[key=D3092].texts[#15].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -3037,7 +3037,7 @@
       "origin": "ai"
     },
     "dataList[key=D3092].texts[#1].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -3049,7 +3049,7 @@
       "origin": "ai"
     },
     "dataList[key=D3092].texts[#2].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -3667,7 +3667,7 @@
       "origin": "ai"
     },
     "dataList[key=D3115].texts[#10].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"
@@ -3895,7 +3895,7 @@
       "origin": "ai"
     },
     "dataList[key=D3156].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -3931,7 +3931,7 @@
       "origin": "ai"
     },
     "dataList[key=D3156].texts[#3].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -3943,7 +3943,7 @@
       "origin": "ai"
     },
     "dataList[key=D3156].texts[#4].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -3955,7 +3955,7 @@
       "origin": "ai"
     },
     "dataList[key=D3156].texts[#5].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -3979,7 +3979,7 @@
       "origin": "ai"
     },
     "dataList[key=D3156].texts[#7].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -3991,7 +3991,7 @@
       "origin": "ai"
     },
     "dataList[key=D3156].texts[#8].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4003,7 +4003,7 @@
       "origin": "ai"
     },
     "dataList[key=D3156].texts[#9].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4207,7 +4207,7 @@
       "origin": "ai"
     },
     "dataList[key=D3603].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4219,7 +4219,7 @@
       "origin": "ai"
     },
     "dataList[key=D3604].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4243,7 +4243,7 @@
       "origin": "ai"
     },
     "dataList[key=D3606].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4303,7 +4303,7 @@
       "origin": "ai"
     },
     "dataList[key=D3807].texts[#0].text": {
-      "pl": "To urządzenie wygląda jak wentylator. \\nW środku tak zakurzone... Musiał być zepsuty od jakiegoś czasu.",
+      "pl": "To urządzenie wygląda jak wentylator. \nW środku tak zakurzone... Musiał być zepsuty od jakiegoś czasu.",
       "kr_sha256": "f55efa7274a306228963681910887147a72f3deb7ea2777788d8608f1c3e48b1",
       "en_sha256": "6480d2424ecc40491d56064932a24b20b11f302e2199a1b3b2a74624c5de5cfb",
       "origin": "ai"
@@ -4363,7 +4363,7 @@
       "origin": "ai"
     },
     "dataList[key=D3817].texts[#1].text": {
-      "pl": "To zdaje się być forma ręcznej centrali do łączności, Kierowniku Wykonawczym.",
+      "pl": "To zdaje się być forma ręcznej centrali do łączności, Kierowniku.",
       "kr_sha256": "be99c2804ac03793c753f9138a3cb964c2888fe2ce7a10fbe6f5eed5ed8b7e17",
       "en_sha256": "7d3198490426ca1190ac9fd2cb00ea41c1c5b37ac32a8d5d24d6d7e9dd5ec4b0",
       "origin": "ai"
@@ -4525,7 +4525,7 @@
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#10].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4537,7 +4537,7 @@
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#11].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4567,7 +4567,7 @@
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#2].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4591,7 +4591,7 @@
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#4].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4603,7 +4603,7 @@
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#5].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4639,7 +4639,7 @@
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#8].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -4669,7 +4669,7 @@
       "origin": "ai"
     },
     "dataList[key=D3832].texts[#0].text": {
-      "pl": "Napis: [Origami CollectioN° 92, 4 of 5.]\\nWłaściwie nie wygląda bardzo różnie od pierwszej.",
+      "pl": "Napis: [Origami CollectioN° 92, 4 of 5.]\nWłaściwie nie wygląda bardzo różnie od pierwszej.",
       "kr_sha256": "9e38abf85e7a3b391c6082afcf31ebf59b99904ed67d4f8a0d43a03f75a27242",
       "en_sha256": "373ef62b22bd40acaf3b302de5647a10275fae4beed2e28cfdd6a27162666735",
       "origin": "ai"
@@ -4735,7 +4735,7 @@
       "origin": "ai"
     },
     "dataList[key=D3833].texts[#5].text": {
-      "pl": "Spojrzenie, które przeszywa obiekt prosto w dół do jego esencji, niestrocone przez jego powierzchniową metkę... Żaden zwyczajny człowiek nie mógłby zauważyć tak subtelnej szczegóły. Mniej też nie oczekiwałem od naszego Kierownika Wykonawczego!",
+      "pl": "Spojrzenie, które przeszywa obiekt prosto w dół do jego esencji, niestrocone przez jego powierzchniową metkę... Żaden zwyczajny człowiek nie mógłby zauważyć tak subtelnej szczegóły. Mniej też nie oczekiwałem od naszego Kierownika!",
       "kr_sha256": "02f992465b55dc92ec81ca5db06f55a0056d08e841f718b49a55f1a942e090db",
       "en_sha256": "de791c721bb713e571cf39ba4a9b6a762f92ff1dc11b14db6b756a2b4d2aabca",
       "origin": "ai"
@@ -4759,7 +4759,7 @@
       "origin": "ai"
     },
     "dataList[key=D3835].texts[#0].text": {
-      "pl": "Napis: [Off-Season / Prêt-à-porter].\\nKilka metek cenowych zostało naklejonych na wierzch. Pewnie na wyprzedaży.",
+      "pl": "Napis: [Off-Season / Prêt-à-porter].\nKilka metek cenowych zostało naklejonych na wierzch. Pewnie na wyprzedaży.",
       "kr_sha256": "7441314315a97bb011e4c566a5101bf32ce6951fbdc7c2ec9046c572dae12fa2",
       "en_sha256": "91fff580e34a66bd4d57454e02d5b646fe21a366ac3f1695a0457b75a2dde0d9",
       "origin": "ai"
@@ -4909,7 +4909,7 @@
       "origin": "ai"
     },
     "dataList[key=D3848].texts[#0].text": {
-      "pl": "Ten strój zowie się [La Première Superposition].\\nW przeciwieństwie do innych sztuk odzieży tu, ta ma tylko jeden zwisający kawałek na rękawie. Jest też tańsza. Musi być bardziej „przystępną” wersją kolekcji Sygnaturowej na ekspozycji.",
+      "pl": "Ten strój zowie się [La Première Superposition].\nW przeciwieństwie do innych sztuk odzieży tu, ta ma tylko jeden zwisający kawałek na rękawie. Jest też tańsza. Musi być bardziej „przystępną” wersją kolekcji Sygnaturowej na ekspozycji.",
       "kr_sha256": "2d336e817bbc9ddd4d9cff71ad2694d7ae55ca265a6e72b176ee4bbad6cd071a",
       "en_sha256": "dd592da2c6ea6dc1baae3539f3cd5f10a5eb900e85ab66960b37881e4e0e47cf",
       "origin": "ai"
@@ -4927,7 +4927,7 @@
       "origin": "ai"
     },
     "dataList[key=D3850].texts[#1].text": {
-      "pl": "[La Troisieme Superposition. \\nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
+      "pl": "[La Troisieme Superposition. \nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
       "kr_sha256": "853d9c2ba905b4e4470e1fde6ba9eab6e5b95d2f65625d800fc06431cd0ef63e",
       "en_sha256": "a9fca555779efff31f058b311a0ea00c4bf77a91aa39a9246837a9bfd5e2cfc3",
       "origin": "ai"
@@ -4939,7 +4939,7 @@
       "origin": "ai"
     },
     "dataList[key=D3851].texts[#0].text": {
-      "pl": "[La Troisieme Superposition. \\nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
+      "pl": "[La Troisieme Superposition. \nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
       "kr_sha256": "853d9c2ba905b4e4470e1fde6ba9eab6e5b95d2f65625d800fc06431cd0ef63e",
       "en_sha256": "a9fca555779efff31f058b311a0ea00c4bf77a91aa39a9246837a9bfd5e2cfc3",
       "origin": "ai"
@@ -5077,7 +5077,7 @@
       "origin": "ai"
     },
     "dataList[key=D3908].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 2: „Siegel”\\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.]",
+      "pl": "[Differential of Falling Seria 2: „Siegel”\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.]",
       "kr_sha256": "e57a8f934593d496e32e1a3d72101ab63dac22520e5fba17bfa6daabedee7189",
       "en_sha256": "4bcfb5f14589ec14ad56494af8b13b1864849b7c8d108f588be91757f14e9882",
       "origin": "ai"
@@ -5089,7 +5089,7 @@
       "origin": "ai"
     },
     "dataList[key=D3909].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 3: „Stockmann”\\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.\\nWyrzeźbiona w mniejszym rozmiarze w stosunku do instalacji Serii 1.]",
+      "pl": "[Differential of Falling Seria 3: „Stockmann”\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.\nWyrzeźbiona w mniejszym rozmiarze w stosunku do instalacji Serii 1.]",
       "kr_sha256": "21a5b1d6717bd0896a2ad4ccb2a7e24ee9b80048ae7f2c43134938c4a25b1395",
       "en_sha256": "a4dd410b6507c8a12ba88397e5b7a53c5e3baa8e95a65951611418083b1839f0",
       "origin": "ai"
@@ -5209,7 +5209,7 @@
       "origin": "ai"
     },
     "dataList[key=D3914].texts[#0].text": {
-      "pl": "[Le Président 67' Signature Collection.\\nUcieleśnienie unikatowego wyboru materiału Le Rouge i minionych dziedzictw, to wyjatkowe zespolenie ustaliło sobie unikatową, a jednak pasującą tożsamość w epoce zmian. - Prosimy zasięgnąć przedstawiciela klienta po więcej informacji o jego cenie.]",
+      "pl": "[Le Président 67' Signature Collection.\nUcieleśnienie unikatowego wyboru materiału Le Rouge i minionych dziedzictw, to wyjatkowe zespolenie ustaliło sobie unikatową, a jednak pasującą tożsamość w epoce zmian. - Prosimy zasięgnąć przedstawiciela klienta po więcej informacji o jego cenie.]",
       "kr_sha256": "0fe84ece1b340152983aa560efada48261595e05ccd41b3081d17d3ffb6834fc",
       "en_sha256": "6d6c15558aec9e675c739c2715653661256b56d08cf0aebc01750a40f3a4bfe3",
       "origin": "ai"
@@ -5341,7 +5341,7 @@
       "origin": "ai"
     },
     "dataList[key=D3916].texts[#1].text": {
-      "pl": "Niezłe zdobycie, Kierowniku Wykonawczy. Weź—to powinno nam wyjść na dobre znaleźć i trzymać tyle z tych, ile zdołamy.",
+      "pl": "Niezłe zdobycie, Kierowniku. Weź—to powinno nam wyjść na dobre znaleźć i trzymać tyle z tych, ile zdołamy.",
       "kr_sha256": "8c8855dfc1d3b37c1c59561e9fefaed2ee48f15bae300e15b98471dddbd6540e",
       "en_sha256": "e25be8dba4577fcf18447389ae1e6bf86f2ed36979460de34f68f8e745566450",
       "origin": "ai"
@@ -5413,7 +5413,7 @@
       "origin": "ai"
     },
     "dataList[key=D3940].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 1: „Cynthia”\\nTa instalacja przedstawia upadek Cynthii, pierwszego Mannequina, który upadł w Grand Magasin. Jedyna wielkoskalowa instalacja w serii, wyróżnia się spośród reszty serii tym, że jest jedynym dziełem przedstawiającym dokładny moment, w którym jej upadek się zaczął, w bolesnej pieczołowitości.]",
+      "pl": "[Differential of Falling Seria 1: „Cynthia”\nTa instalacja przedstawia upadek Cynthii, pierwszego Mannequina, który upadł w Grand Magasin. Jedyna wielkoskalowa instalacja w serii, wyróżnia się spośród reszty serii tym, że jest jedynym dziełem przedstawiającym dokładny moment, w którym jej upadek się zaczął, w bolesnej pieczołowitości.]",
       "kr_sha256": "9ee379112b9145740aa6b4ceb51c71809d3fd70945f05c3945aabd128938b281",
       "en_sha256": "87407bdd5b7f6ee0a30f6e69c6d68b2d4f8d44cfedf8d21eaea40f6bd66955e0",
       "origin": "ai"
@@ -5437,7 +5437,7 @@
       "origin": "ai"
     },
     "dataList[key=D3940].texts[#2].text": {
-      "pl": "Przypomina mi rzeczy, które widzieliśmy kiedyś w galerii Nursefathera Ringu.",
+      "pl": "Przypomina mi rzeczy, które widzieliśmy kiedyś w galerii Ojca Serdecznego Palca.",
       "kr_sha256": "0af8675ebc11c2a21dd47fd8efe0c8eccc6effe63faf72bf835c08a16b5c1fd2",
       "en_sha256": "d0a7d367a97b70ae52e3cb914a037e9f1c516a55a7a8a552f3b9c9f54fb452c7",
       "origin": "ai"
@@ -5503,7 +5503,7 @@
       "origin": "ai"
     },
     "dataList[key=D3960].texts[#0].text": {
-      "pl": "[„Les Oiseaux” Kolekcja Eksperymentalna.]\\nPodpis pod nią głosi, że zainspirował ją ptak. Pokryta od góry do dołu grubą powłoką piór—skąd w ogóle wzięli pióra?",
+      "pl": "[„Les Oiseaux” Kolekcja Eksperymentalna.]\nPodpis pod nią głosi, że zainspirował ją ptak. Pokryta od góry do dołu grubą powłoką piór—skąd w ogóle wzięli pióra?",
       "kr_sha256": "81b3b2da57c7e40f4205665c1dda9c533860e0bd959047284bda26d313ef3c8e",
       "en_sha256": "0695cade0c8cc2966ca6c8e3b11445700513971283329afe83b38f2f33c4543d",
       "origin": "ai"
@@ -5923,7 +5923,7 @@
       "origin": "ai"
     },
     "dataList[key=D3985].texts[#1].text": {
-      "pl": "Nic ci nie jest, Kierowniku Wykonawczym?",
+      "pl": "Nic ci nie jest, Kierowniku?",
       "kr_sha256": "1a0cb65053548029b86a3f0b7fff8869afdc2f6c84e71c19012c405e2906fee1",
       "en_sha256": "6daf0dab04ab112533ef5dbf380b692bee11e3bb608d156dab5e446eb9f735e7",
       "origin": "ai"
@@ -6013,7 +6013,7 @@
       "origin": "ai"
     },
     "dataList[key=D3986].texts[#1].text": {
-      "pl": "Może trzeba będzie poczekać, aż ich „narada” zostanie odroczona, Kierowniku Wykonawczy.",
+      "pl": "Może trzeba będzie poczekać, aż ich „narada” zostanie odroczona, Kierowniku.",
       "kr_sha256": "01bdd4e8cb0dd64418a59caaab50c1b6112a7de832241f1a3d3fe06a457d2c55",
       "en_sha256": "e0b043f22429a1a1c11b9c1438c3a3a9388a16f0cc0a503f21629757becf9604",
       "origin": "ai"
@@ -6103,7 +6103,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6139,7 +6139,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#12].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6151,7 +6151,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#13].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6163,7 +6163,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#14].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6199,7 +6199,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#17].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6235,7 +6235,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#1].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6259,7 +6259,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#21].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6271,7 +6271,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#22].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6283,7 +6283,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#23].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6295,7 +6295,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#24].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6361,7 +6361,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#29].text": {
-      "pl": "Kierownik Wykonawczy chciałby was dwoje zapytać, czy ta współpraca zapewni nam dostęp na piąte piętro.",
+      "pl": "Kierownik chciałby was dwoje zapytać, czy ta współpraca zapewni nam dostęp na piąte piętro.",
       "kr_sha256": "6d7096f9e93b5ec99c2c07c7bb9734bee56b5e0883ca3751f4138b431f745c5b",
       "en_sha256": "1f9a9ff1b23f2634a11d3350bc23cc97dd7a68a455c3567fb8b255850e2d86bd",
       "origin": "ai"
@@ -6373,7 +6373,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#2].text": {
-      "pl": "Przekazaliśmy.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "4788bed68a0ac62e3e804b533da7d2724b84c44c9c486b155c06faff60fbd146",
       "origin": "ai"
@@ -6457,7 +6457,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#6].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6493,7 +6493,7 @@
       "origin": "ai"
     },
     "dataList[key=D41410].texts[#9].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -6559,7 +6559,7 @@
       "origin": "ai"
     },
     "dataList[key=D41510].texts[#0].text": {
-      "pl": "<... Chyba jej Wypaczenie pogarsza się...>",
+      "pl": "<... Chyba jej Zniekształcenie pogarsza się...>",
       "kr_sha256": "93e509269de601faca1db22981374bfdaf15662c7a74f692126d053091097732",
       "en_sha256": "266def8d837e6bace0f5c5d5ea9b95e1f2ae90a13d2febc0bd9095113f856d6d",
       "origin": "ai"

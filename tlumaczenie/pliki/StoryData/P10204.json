@@ -1,12 +1,12 @@
 {
   "entries": {
     "dataList[id=0].content": {
-      "pl": "Dziecko już trzeci dzień nie ruszało się z miejsca.",
+      "pl": "Faust już trzeci dzień nie ruszała się z miejsca.",
       "kr_sha256": "ddd4db720ec65b90fea683fa8184f05715945f49e84c2f3a5f0d74a8509eedbc",
       "en_sha256": "0433ee2227831727aec8cd989625cbae1e1f63e8064890aa2059fd35f8d53aad"
     },
     "dataList[id=10].content": {
-      "pl": "W głowie dziecka myśli wirują jak szalone.",
+      "pl": "W jej głowie myśli wirują jak szalone.",
       "kr_sha256": "548b588a462392764fca834d136b6565bb0caa4eb401406709750b1e7d31b070",
       "en_sha256": "315c6f71f2f01869845487f3ac3306486782906e11110f6f1d8c221aaea39017"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "44649586f8f7d4f1fd4523b9c13220c42cd0e6809bb29782b480dcac5efb4878"
     },
     "dataList[id=21].content": {
-      "pl": "Skończywszy wreszcie rozmyślać, dziecko wstało z krzesła i chwyciło wielki gwóźdź.",
+      "pl": "Skończywszy wreszcie rozmyślać, Faust wstała z krzesła i chwyciła wielki gwóźdź.",
       "kr_sha256": "f78160b7b0fc29a92c7b782cae58a12e625276eda025704b8380c02bc2044b42",
       "en_sha256": "1a7893fe747cec5916533e5003ee9265cd4a64bff0376197649fa07e9a8ca7a8"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "b1b5815806866526431c77e0ce48800bd5ac28324a166e1793cc8cd45672b04a"
     },
     "dataList[id=23].content": {
-      "pl": "Drugą ręką rozkładało przy tym mapę poplamioną krwią i smarem.",
+      "pl": "Drugą ręką rozkładała przy tym mapę poplamioną krwią i smarem.",
       "kr_sha256": "a835edad4f049a34395a45c1be030bb8bd226748e337c73147b04ef46d01b1dd",
       "en_sha256": "50f979848b17d1b60d703209ebe303954dbee8bc070d116f0d4475e940f05bfa"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "427cbb993d64c3c13b9d90b4062d951f6dcf36d672dd7b8007b1fad3be357f52"
     },
     "dataList[id=2].content": {
-      "pl": "Dziecko zdaje się nie czuć zupełnie nic.",
+      "pl": "Zdaje się nie czuć zupełnie nic.",
       "kr_sha256": "76f8d3004b1b4b7df60ccee9d81464d6530dc5aa289c5e47280b303a37304f3c",
       "en_sha256": "ea6f6cbd89cfbbbc6d9711117d86cd29ae696a4a9c3d6fd452eebad35272335b"
     },
@@ -121,12 +121,12 @@
       "en_sha256": "1a18ac0970ddbba4d84399e4f8bb3de5d43d7fedb869970177add4eb3dbe91fc"
     },
     "dataList[id=31].content": {
-      "pl": "Dziecko zanosiło się śmiechem…",
+      "pl": "Faust zanosiła się śmiechem…",
       "kr_sha256": "66daa4f3e68e131704dc8d53fc56045c2e2964a629cc59bcf8117a37ca78999e",
       "en_sha256": "830913008c0fa6a2733306cef97f5a6f7345c681a174f5a2c737cc23b3e3e597"
     },
     "dataList[id=32].content": {
-      "pl": "…i w kółko obrysowywało na mapie miejsce podpisane ‘Miasteczko Calw’.",
+      "pl": "…i w kółko obrysowywała na mapie miejsce podpisane ‘Miasteczko Calw’.",
       "kr_sha256": "cdb41d5bba89046c20675ab8714e1348fc2a3217ec338702c5eea7cec08b3d11",
       "en_sha256": "30b4eb5d07c64b29c2ebc6d363f3c1027a96e6f0cbd54e8c04f69dcddf86e070"
     },
@@ -161,7 +161,7 @@
       "en_sha256": "a7ed383b8bd9f6074b867e21089acc6c9a59d9595cc533fb7176bb8309de03c1"
     },
     "dataList[id=6].content": {
-      "pl": "W komputerze przed dzieckiem tkwił nośnik danych, zdobyty nie wiadomo skąd.",
+      "pl": "W komputerze przed nią tkwił nośnik danych, zdobyty nie wiadomo skąd.",
       "kr_sha256": "9465f9a77036d02fe0d764dc37da3d1246ae4691637bfca377bd41a6d29446af",
       "en_sha256": "a271f87fdd0c94f0364c05142ad09729496880c5feb941fb97a4e3aaad08ce03"
     },

@@ -1,0 +1,334 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Stuk, stuk.",
+      "kr_sha256": "7fda13b439b838509d72b520a72ce260b770ce0d80548512346e4841c9f46ff6",
+      "en_sha256": "36da662f0b20d5b29f01eb8e98e5d334dd2b4652e8ec0df36099d099340232ce"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ryōshū nie zaszczyca spojrzeniem tych głosów drżących przed nią ze strachu.",
+      "kr_sha256": "6ce15376228fffe4630df198e3270d2de222e0022577493f7e60bf57d7c34f07",
+      "en_sha256": "36ca06b26256ee5575fdf99b6ef8b9308792ce76418ba3cd4d481e097b6dda5a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Idzie tylko przed siebie, a za nią zostaje jedynie stuk, stuk niskich obcasów uderzających o parkiet.",
+      "kr_sha256": "ebe5e50fe2242fa5106956df5373cc267423b6ff5d856ddbfd4b0e06ab2525fd",
+      "en_sha256": "b572b4d54a9ff63a2610654219a44d8894c1b3b9c9b8ee9c23a9369e55d3ebef"
+    },
+    "dataList[id=12].content": {
+      "pl": "Do polowania na wilka nie zostało nawet pół dnia.",
+      "kr_sha256": "4baf49bf2202c2915c85461beb9ff968929cd8d54f0be0df3321e02d55cad3bd",
+      "en_sha256": "68613b0c7ddd26e3beaae0a3d7d3b935462cd578796d7555614ff00bf14e511b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tak właśnie zaczynał się poranek Chief Butler Ryōshū.",
+      "kr_sha256": "662b68d5b08a794d7d4d6bd972d1bee38987cc5d1a8a3b4b16818e21990b6f80",
+      "en_sha256": "afdcfad6c4bc83d8e7022bd6558797c45ad8b3bb21d48fa3203a91076f55535c"
+    },
+    "dataList[id=14].content": {
+      "pl": "Co prawda nigdy nie była dla podwładnych serdeczna…",
+      "kr_sha256": "ff4f3d5540d74cd98d28cd7204d1656e83552cd29f17df818e78b7509bc928b4",
+      "en_sha256": "64e1cb644fed1acd99de79eae2fb363112ddf227aefc7b6f25043e664e1525fb"
+    },
+    "dataList[id=15].content": {
+      "pl": "ale nie byłoby przesadą powiedzieć, że teraz była zimniejsza i ostrzejsza niż zwykle.",
+      "kr_sha256": "eb2d7d49c662729628908f3cfef21bb6369a7314c715d0e6f5c6a7baa9bcbd4a",
+      "en_sha256": "d32a1f3a26371ac9c7f4dbba34080ea541cdc6065d9e42c658d62ffb7351a9be"
+    },
+    "dataList[id=16].content": {
+      "pl": "Pani Ryōshū.",
+      "kr_sha256": "abd90009bc6760a1b20d76e43502ae3a58d4aeef322e8eea450fbcf61f09231c",
+      "en_sha256": "9aea5c4d1f569f5703b4b03bae796f16d2c2751c67a7fb2272082973a4fcbc1d"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Czego.",
+      "kr_sha256": "76e6533d08e4733c0ff77a8e820465166d39b64b90b0c511270d1fb3994bec24",
+      "en_sha256": "305a9cf074e092da7eaf1704776c9220822e441fa89ff7ff3a6a924c1bd79bff"
+    },
+    "dataList[id=18].content": {
+      "pl": "Za plecami Chief Butler nie wiadomo kiedy wyrosła kolejna podwładna.",
+      "kr_sha256": "08ec9d8054058be3a9161c377f4a81117b43e3851171cfc26b5bcbf3a922cc32",
+      "en_sha256": "95f8462b5d3cb23de5f3dcaebf68c5a49dea0078005b091314c0af0149dd2c40"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ishmael miała ponurą minę; najwyraźniej chciała poruszyć coś ważnego.",
+      "kr_sha256": "9d036bf237b04f6de533efc13f3351df6e760629585391627002a2698873ca69",
+      "en_sha256": "c258a96a9de6e52b8e3c30b953c3c2995ca212e7d522fa29c630ed1704bca875"
+    },
+    "dataList[id=1].content": {
+      "pl": "Trzeci z prawej. Ty, co przed chwilą przecierałeś parapet.",
+      "kr_sha256": "a91c47fd84c12dd38ea8cfbfe2e56ab78a06331604b1f32b27e9a9fc2dc138bd",
+      "en_sha256": "9dca0e8b0ad50ee09905626855c8dfa853df442457389aea2350e6ff40b9cb09"
+    },
+    "dataList[id=20].content": {
+      "pl": "Pozostali Butlerzy się niepokoją… Mówią, że pani nie jest sobą, że zbliżające się…",
+      "kr_sha256": "dbaf4028866553b607ffb4ca481904451d3bd075aee11b31aff6dd6657bf05b1",
+      "en_sha256": "228e41338c92881c0634567d02e9f2145588198cb9696589eb283e85d96e4029"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nie jestem sobą? Ja?",
+      "kr_sha256": "009b6d37a4f2ff3083b3f7a8c15cfe76303a1c89a94898d469f110494626a58b",
+      "en_sha256": "20c0d40fc5f3d55f50903e401c7fe1504bdd1635b6dfb4a536d1c8b1b36602ef"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Nie twierdzę, że pani niedokładnie dogląda domu, ale zwykle trzymała nas pani na luźniejszej smyczy.",
+      "kr_sha256": "edeabf2d8c891bae6e04affd11e3d2fa4c33f974c55e5f61003856a357d329b7",
+      "en_sha256": "c8bd2d688c316c21881901673dd7e9a65e811c04a2bb14a9f33ad01ddf301b0c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ha. B.Z.D.U.R.Y. Żadna skaza nie umknęłaby mojemu oku.",
+      "kr_sha256": "b4e6b447bccc79c8b5fcdd97a664092017c5bd808107df01aa391695df618051",
+      "en_sha256": "ecc0f05a3f25f87c61e01e92e8cc1a04e04060cd9196389b504392792de22b55"
+    },
+    "dataList[id=24].content": {
+      "pl": "Owszem. Tyle że jeśli jakąś pani zauważyła, załatwiała ją pani w mgnieniu oka sama. Bo pouczanie podwładnych było pani zwyczajnie nie w smak.",
+      "kr_sha256": "d613ab662d9e2bf2c90199db300a138b5a95fec34a9fbb68485dc61a65fb073f",
+      "en_sha256": "c1283958cc73fd93e08d40ffb690013165bb08a651e9e13c1de4f147d60f9fd3"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Tsk.",
+      "kr_sha256": "7494c9e088279246c10b50af1f3a17801ea21f19bedbaa3b1ad3e3ac8941aafb",
+      "en_sha256": "ba20253a77ee0c067e9caa80c76b6764841e8c01659fa16de58c2da4f0f5dbc4"
+    },
+    "dataList[id=26].content": {
+      "pl": "Prawdę mówiąc, Ryōshū sama o tym wiedziała.",
+      "kr_sha256": "8f92f819e327446a9cee51a138c067d82d3977a16cde1bde187809117582a526",
+      "en_sha256": "0bdb33bce0c80ae1d25c6f118434fa70ac85f6b1b2002fcf860912922e005b98"
+    },
+    "dataList[id=27].content": {
+      "pl": "Zachowywała się tak całkiem celowo.",
+      "kr_sha256": "b7968e81967d118883aacba118359620120c3fe536bbc957a08f6a22ab8f531a",
+      "en_sha256": "43cd811f862b826f3e3a7e4f43674436a51d03e06f2fecac2a73cb91dca83081"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Będę bardziej czujna, żeby nie przysporzyć kłopotów, kiedy zacznie się polowanie.",
+      "kr_sha256": "aaada496b47280c118a00b7d1647fd45c9dc0130796a0228fd61a9e6ca4925e9",
+      "en_sha256": "a8ed2167289f4c45c656145b70e770f6570788e49f63bb812922d4efc4694bec"
+    },
+    "dataList[id=29].content": {
+      "pl": "Domyślasz się rzeczy, których nie powiedziałam. Wkurzające.",
+      "kr_sha256": "724c65cb681727cb5768050414c6b0989270967b4d6964c742d804700f5ec939",
+      "en_sha256": "050d5cd9f67cd4bfaf66665eed8bb0565d9e7ce71708892c2d43785fcecbeba6"
+    },
+    "dataList[id=2].content": {
+      "pl": "T-tak?!",
+      "kr_sha256": "3b9319b90ca6e7b15789740dd8b8976f574bd197d2a6974fd8fce7767f577324",
+      "en_sha256": "3ddd976c8b6acfc652dab0ee2850d0d611f2431b4510469dc931478d6a429ff0"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ryōshū westchnęła ciężko, jakby coś nie poszło po jej myśli, i ruszyła dalej korytarzem.",
+      "kr_sha256": "9218e66bbcc46558b9d4a48bf6e459f320cb74f9f490616aaef3a18a369b856b",
+      "en_sha256": "32a17ae1f077ad3186c91f5f4f47fcc4f8bdd597810446bbeb846731169b827c"
+    },
+    "dataList[id=31].content": {
+      "pl": "Chciała, żeby wszyscy byli czujniejsi niż zwykle, żeby…",
+      "kr_sha256": "0be71447285c792f5aee891f008b08465fe7e0e32c9507860ad10940024d0d4c",
+      "en_sha256": "b6ef4604beb62dca0d8a1fc0a0b4cadb78c0dbd959cceafd5478bb1f5d5991dc"
+    },
+    "dataList[id=32].content": {
+      "pl": "żeby dzięki temu choć trochę osłonić życie domowników przed tym wilkiem.",
+      "kr_sha256": "09254b6c12f3b62a3912a9321758d0221f7ba08f47abeaac0487e1a5beb41a06",
+      "en_sha256": "0cddcf920f802de69498658e6ef728f2bb7e1ba8feafe5966fbce27020bccbb9"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ale kiedy ktoś zachowuje się nie po swojemu, od razu to widać.",
+      "kr_sha256": "a8aba27029c95d06102237ea79ebf3bae29a4b6023e75d413ae177d24c81f238",
+      "en_sha256": "6876ec31187ab6ae7f2c9bf9bddff6ba68d87e51aa5cbfdaea5290405a0027d6"
+    },
+    "dataList[id=34].content": {
+      "pl": "Dobra… Lepiej robić, jak zawsze.",
+      "kr_sha256": "188b11c82cd711d595b803389414a79b7cb6cae35dcf7535082d0e608245aa12",
+      "en_sha256": "f6646d64ce62a2415a3134bd2250802c4b351c0d6ad64f3ecb59cff96384a43a"
+    },
+    "dataList[id=35].content": {
+      "pl": "I tak…",
+      "kr_sha256": "bc161f5e59a5c4bfc89e8e6e1657cc36af39e8b87efe7c44b434425925768edd",
+      "en_sha256": "8e087e364d3d92000a6994d2145570a08b32c89ce6c0a67e818c5215e86f0017"
+    },
+    "dataList[id=36].content": {
+      "pl": "w domowych obowiązkach nikt tu mi nie dorówna.",
+      "kr_sha256": "28c952e76c925c81e945326b171320facccbf006cb2600a609ef18b1acd69002",
+      "en_sha256": "a61357edcc35dec527c5c7d0966fd0d96c59e7ff37998018296b2d8357ef8599"
+    },
+    "dataList[id=37].content": {
+      "pl": "Noc czarna jak smoła.",
+      "kr_sha256": "04d76efdf9f65a1e8023ce1276ce04d9891a661b0cd9e3f095716f1b36987c0b",
+      "en_sha256": "2a21d7c93cd6a453eee0f100d8764b9e24b54764ad19790d4437da6a133762b5"
+    },
+    "dataList[id=38].content": {
+      "pl": "W samym środku polowania ukazał się wreszcie jego cel… “wilk”…",
+      "kr_sha256": "033c7cd0ef335af497f1924558fb864f18e2e9614675ebc4f04a0bfc1232e406",
+      "en_sha256": "f4bf4cb5ce210f1fed993a67569671cd6f559e54a635d7c88506968ce7bbd546"
+    },
+    "dataList[id=39].content": {
+      "pl": "który stanął przed Ryōshū i jej podwładnymi, uzbrojony w siłę daleko przekraczającą wszelkie przewidywania.",
+      "kr_sha256": "56db5e17ef566bd346b38c47f474f2cf94d38db8876a76ab709d7dd43b461f2b",
+      "en_sha256": "28679e5a9fbee49a3f1ae0c83ecd1c7b90e7d369e6c3aea9779f0208f8924533"
+    },
+    "dataList[id=3].content": {
+      "pl": "Na samej górze, tam, gdzie stykają się ramy. Ślad pleśni.",
+      "kr_sha256": "45e75772130f56873b7668bd1bb4bb19813ccb260c464d2f348e38516212848e",
+      "en_sha256": "7b45a2575df414909b3831d47c5b9234dbf69a1ad6debf7b2971950b5ae795f3"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ryōshū wyczuła to instynktownie.",
+      "kr_sha256": "30b50f91627ae36247310957c97e016d10e8fe355075eb2528fd36f96350200d",
+      "en_sha256": "4f3fe6b3be717ff10d0f98708467367a7870b0ef0b8a5b9d5223cc2c7d0509e6"
+    },
+    "dataList[id=41].content": {
+      "pl": "Choćby podwładni nie wiem jak się przygotowali, nie istniała przyszłość, w której wyszliby z tego z życiem.",
+      "kr_sha256": "391194b3b3167d6b512492a9571f24baa316604e4273c5f58e4c01522c8debb6",
+      "en_sha256": "6691495a1eefa9c7074d5708e9c418bbf9c62aecc77e3137c34e3c375ce96e5d"
+    },
+    "dataList[id=42].content": {
+      "pl": "Od samego początku miała więc tylko jedno wyjście.",
+      "kr_sha256": "f19d3058c16d08f3cb52caf3546c35716475fa5293412edc68f31bea7a21de7e",
+      "en_sha256": "08cfe4e354c22316bba0bd24248acd4d66df6d922d0eb821b5703f186a029579"
+    },
+    "dataList[id=43].content": {
+      "pl": "Wycofać się.",
+      "kr_sha256": "483053d40631d0b401c6c1b64f120685f063dffa32eecdd06f4f437bb7586a64",
+      "en_sha256": "f3d28acf4e0685b5af1b83d46bd394a0f20b2dd78149b55def9d9fce538790ab"
+    },
+    "dataList[id=44].content": {
+      "pl": "Pani Ryōshū…?",
+      "kr_sha256": "d5ed2f9edb145abe80dd0e7da5dc12e9d2217f9fb97426d91de33742b611f0f5",
+      "en_sha256": "543b932fd6ed24c957d1ba5d2d662b1eabd14217ab8438422a7ad5fa9c9d5268"
+    },
+    "dataList[id=45].content": {
+      "pl": "Myślicie, że z tymi umiejętnościami, marniejszymi od robactwa, sobie z tym poradzicie?",
+      "kr_sha256": "687588ac06f4902507daeaa807f096e1d96e060195ff7d0a28b9a8a9e837e3c5",
+      "en_sha256": "2943d1f98c475110a5197851355a40090c604d1992e264c23528d1e7ad26728c"
+    },
+    "dataList[id=46].content": {
+      "pl": "W rezydencji zostało mnóstwo roboty. Nawet porannych obowiązków jeszcze nie ruszyliście. Idźcie i róbcie swoje.",
+      "kr_sha256": "e64ad08515dc5a57041ec0550d2d25e8658eecb50596c35028740a2bd7ecf42f",
+      "en_sha256": "aa73fbab42b431700cfacba47f0ebe28b6fa81084361fb6a7eca781cb2523027"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ryōshū wyjęła długi nóż i w milczeniu wbiła wzrok w ogromnego wilka.",
+      "kr_sha256": "556da355a1663556b11fa1b42aa85d637ab3b9bfe5ddacdd3de5d46a2b1e890d",
+      "en_sha256": "9c6ce1695537ce96c2c16abffd5a499dbc262d9d93854698ad2aa37f9f4f89ba"
+    },
+    "dataList[id=48].content": {
+      "pl": "Na tym rozmowa się skończyła.",
+      "kr_sha256": "9e33652ef8bf6c4801f96e5bf1a7cfb6375ee8bbec3aee3aeb38763baf8206ff",
+      "en_sha256": "6b8cb06528d7413f0930f05114f4b09081aa0d7410c1cad422da52c0cbab1539"
+    },
+    "dataList[id=49].content": {
+      "pl": "Nie miała już nic do powiedzenia podwładnym, a każdą resztkę sił należało zachować…",
+      "kr_sha256": "3ac57fa016d60551acb51f48acc26201d98b7370b4ddff6a960339a9ccd8f568",
+      "en_sha256": "537dc0be5399a70f9a73871a20dbcd7ee759d2718644f69a2a040e89df12898e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Szansa. Drugiej nie ma.",
+      "kr_sha256": "57cd5409e95edcb87c3819734892074d6cd1c3f60c355356764ec9640da86cd6",
+      "en_sha256": "82d08c0b50728db09c86eaec505acd10484b56334dfd6eb7330dd4bd21c800a2"
+    },
+    "dataList[id=50].content": {
+      "pl": "bo tylko tak mogła choć odrobinę zwiększyć znikome szanse w tej walce.",
+      "kr_sha256": "abd31f9d0c43bbc509cf531e18b834104386612a610a7744272f4aac653d6a70",
+      "en_sha256": "81436c8e281db45545e11f88194cce49236ac54adbe5bd902a23fa6038a6a7bb"
+    },
+    "dataList[id=51].content": {
+      "pl": "K. L.",
+      "kr_sha256": "7949b719b4217ca2090ee7c4b340bed4aad37195b6de0799128355511ad6ff76",
+      "en_sha256": "8194b217ef4ce0ad8011cc69f40197468cb19bcb1437f619bb11cc6a435e7296"
+    },
+    "dataList[id=52].content": {
+      "pl": "Tak, kopę lat.",
+      "kr_sha256": "8ab850d5db83de6059b36e47528d094894f189f54e082ab75bd35bce01f976f2",
+      "en_sha256": "adb1fedd86699b8d1470262716e8a6611a175437a52d4e6e215c007612788a8b"
+    },
+    "dataList[id=53].content": {
+      "pl": "Jej głos był niski i równy jak zawsze.",
+      "kr_sha256": "a3c66507d15ffe36935b6c39e15d29e7f03d7b7b90f77f8a5e10b8cf7b53ba65",
+      "en_sha256": "e596642b9e79b1524e78968bdb6dd77cf4366fa8efc0db99c71c35984f144849"
+    },
+    "dataList[id=54].content": {
+      "pl": "Kiedy robiłam za twoją niańkę, nie wyobrażałam sobie takiej przyszłości.",
+      "kr_sha256": "5c571aca1ddb256a2f10d27479127a0be3ea93959ea158aad364dd0de73deb90",
+      "en_sha256": "c3ae4f3b5cce63b37fd33e5d7fab899f39cd2a33f8a022e6e965a019a92af1c5"
+    },
+    "dataList[id=55].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=56].content": {
+      "pl": "Lecz na czubku ostrza, które trzymała podchwytem, widać było ledwie dostrzegalne, dziwne drżenie: może strach, może żal.",
+      "kr_sha256": "72388a8b92acc7c8e5bb61ee3a03957739963811a13d1dc3c536e3b4781572b6",
+      "en_sha256": "2e4568ee2e37f6c5bd85bc3d5c4f0060dc6f8c0e905cb9848c72d07b46de715e"
+    },
+    "dataList[id=57].content": {
+      "pl": "Widzę, że masz teraz wiele do ochrony, Ryōshū.",
+      "kr_sha256": "71a3652bca522e7f420641a37f7378b33a4f3f9be8e325e94d7bab263f9eff8f",
+      "en_sha256": "15c18878216506e25660929e86b611331a63366b9fdd88a51f0c8639d2316581"
+    },
+    "dataList[id=58].content": {
+      "pl": "A ja, tak jak wtedy, tak i teraz… mam tylko to, co trzeba rozbić i rozszarpać.",
+      "kr_sha256": "73761bb553e27a30c7f9695aedcf75d5a18999cd4b5fd7a344e0685e7e0015eb",
+      "en_sha256": "0f9259f831e9c79286e473c6a0a006a92477c76aca51d46688dca77be7cf9370"
+    },
+    "dataList[id=59].content": {
+      "pl": "…Hmf.",
+      "kr_sha256": "df7fbe7bf5a2e8daa7b9198aa7b7646724cf189a072e043fe17dad63e913df2f",
+      "en_sha256": "a89fee2042340f11731835fc3ae494d9dd069c076b471245901889e3e6a9c1bf"
+    },
+    "dataList[id=5].content": {
+      "pl": "P-p-przepraszam!!!",
+      "kr_sha256": "e21f7966d29e974e017da220a297e35a2ae5044e71c3d1fa6df8b301d8d13f60",
+      "en_sha256": "64ea44ea4ce3bb8220fe9c85a29ba0ec63bb71f6e4c16c50224bdf08784d5b1a"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ryōshū nic więcej nie powiedziała.",
+      "kr_sha256": "df3e72270c19d5a1625e4ec389268e20a4974cfe0e309c84bcdb211929e6183d",
+      "en_sha256": "b85423bf0f5e1bbd31dfb707454e6223bea05757ce5068ffd06fec78d1e2174d"
+    },
+    "dataList[id=61].content": {
+      "pl": "Przez głowę przemknęło jej, co by było, gdyby kiedyś, w którymś momencie przeszłości, postąpiła tak jak dziś.",
+      "kr_sha256": "8ae7fdb66d2ff228a9b1c844ccbd8b56bf8e09bc3b130cec0f5bd539d3acb75e",
+      "en_sha256": "714364a8ed7e09c730d8e601fdbd36069dee0958c1c4dc4b5227d4e6050182ab"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ale stojący naprzeciw siebie zbyt dobrze wiedzieli, że takie rozważania są na nic.",
+      "kr_sha256": "4db86de77c9e0579347677244ebf13d440f010111ed93b3b978fc572f2ac0130",
+      "en_sha256": "f859b5e7f5008f3db01e8db8845a366aa7966c5a5aac90898fe1052768bd4dce"
+    },
+    "dataList[id=63].content": {
+      "pl": "W tej chwili, której nic już nie zmieni, mogła zrobić tylko jedno…",
+      "kr_sha256": "bd2a65e1436e0ec4cf2f6b9c5c56c6a1af5346959480aaa353c3b37d16feaea8",
+      "en_sha256": "49e68ff6b2be5eb28b3b2d472cfddf8a88293958aca3bdca9359cd37ee175772"
+    },
+    "dataList[id=64].content": {
+      "pl": "Hmf. Dokończę po prostu niezałatwione domowe obowiązki.",
+      "kr_sha256": "0e9955561afc84a7fa74cfb50998037d15bda0bf17f61be97f2f548b084283f1",
+      "en_sha256": "c49436843d7f4911eddc43d9a934148600904a721c4ecea4c08326eb7f4cc22f"
+    },
+    "dataList[id=65].content": {
+      "pl": "Zapolować na wilka, którego wychowała własnymi rękami, a który teraz szczerzy kły na swoją panią.",
+      "kr_sha256": "458175fc98b85c683d96cd2ce6f0ebcb520a354360ca8ab5eb8b1164ba2b88eb",
+      "en_sha256": "ec6898ebd56e0534e93ec7dccc2601dd54f8934dc91723e9a177913269b6c044"
+    },
+    "dataList[id=6].content": {
+      "pl": "I znowu: stuk, stuk.",
+      "kr_sha256": "452903e1478c5acbd42ad17917fc9cead448ac211014d645f22bdd1a505e2108",
+      "en_sha256": "1aad8580c31e5b84609d524861548314c00769241daa667315409063eea5803a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ty. Ten, co jest tu od dwudziestu trzech dni. Tak się przypina broszkę?",
+      "kr_sha256": "70a06571ea61f6cb5980859e498ca898f82fb3aae19f038a172e2b96ea1714d7",
+      "en_sha256": "2f56a89a6878ac4f7bacdf03b190b6d99eb56387011c58459b8c2c64c02f7298"
+    },
+    "dataList[id=8].content": {
+      "pl": "Po U.K. szyja się skróci i broszka trafi na miejsce. Chcesz?",
+      "kr_sha256": "ab5d64ab42a9d571203e2a57779c7d006f2fc2463a738474473829b10be841cb",
+      "en_sha256": "696729c6950e246fffba4680a25111aad3391e8e386118ecab058dd5d9d8d571"
+    },
+    "dataList[id=9].content": {
+      "pl": "P-p-p-p-przypnę jeszcze raz…",
+      "kr_sha256": "9c00ceb97514546e7b9d068edf2deca9d909a6dc17cea4a297e13ec15221f7d9",
+      "en_sha256": "99c654d6b1ace7469d084d06bb90eeac9dd49c26a7e08a56baf8c4f55fde3c9d"
+    }
+  }
+}

@@ -2,990 +2,993 @@
 
 *rok 984-08 · U Corp. · Dystrykt 21*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 13 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
 ### Etap 1 · Nuda
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Oczekiwanie na Jeziorze dłuży się bez końca, a Grzesznicy niemal padają z nudów.
-> Wtem zniecierpliwiony Heathcliff zagaduje Vergiliusa…
+> Czekanie na jeziorze coraz bardziej się przeciąga, a Grzesznicy lada chwila padną z nudów.
+> Wtedy Heathcliff, wyraźnie podenerwowany, zagaduje Vergiliusa…
 
 *— Przed walką —*
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-As our voyage on the Great Lake extends, the list of things to keep the Sinners entertained grows ever-smaller.
-In a way, it sounds like a serious problem, but...
-**Rodion:** Guys~ Anybody got any fun—
-**Outis:** —stories to tell? No, for the thirtieth time. I suppose repeating the exact same phrase that many times is a talent, if it could even be called that. If you're having trouble recalling what you said moments ago...
-**Meursault:** She has repeated that phrase twenty-eight times, to be precise. At thirty, I was planning to verify if she had suffered any damages to her occipital region.
-**Rodion:** I get it, I get it. I'm just that bored, 'kay?
-**Rodion:** There's nothing to do anymore~ I'm tired of playing the same game of Backgammon again and again.
-**Gregor:** Good. I've got a job for you, then. How about you start feeding the seagull on time for once? Somehow it became my responsibility after all of you got tired of taking care of it.
-**Ishmael:** Yeah... We're going to have to let the seagull go once we're out of the Great Lake anyway. Why'd you even let yourself get attached to it?
-**Gregor:** Just... look at her. The way she looks at you... Those woeful eyes...
-**Ishmael:** What, your average seagull eyes?
-**Dante:** ......
-It was abundantly clear that the Sinners were starting to slowly expire from sheer boredom.
-Well... it's not really a problem that has a solution. And I had zero interesting stories to tell, considering that I'm an amnesiac. So...
-All I could do was sit here and watch the Sinners suffer.
-Putting them through the daily trials of the Mirror Dungeons wasn't the most exciting activity, either...
-**Heathcliff:** …….
-Speaking of which... Heathcliff appears to be the one least affected by this mess.
-Well, not that he was all calm and aloof, that is.
-**Heathcliff:** ... Khm. Hmm.
-I'd say he's anxious.
-**Heathcliff:** ... Uh, ahem. Oi, Ver—
+Im dłużej dryfujemy po jeziorze, tym mniej zostaje rzeczy, którymi Grzesznicy mogą się zająć.
+W pewnym sensie brzmi to jak coś bardzo poważnego, ale…
+**Rodion:** Ach~ Nie ma tu nic ciekaw…
+**Outis:** …ego. I nie będzie. Powtarzać po raz trzydziesty to samo zdanie to też swego rodzaju talent. Chyba że zapominasz, co powiedziałaś, zaraz po tym, jak to powiesz…
+**Meursault:** Ściśle biorąc, po raz dwudziesty ósmy. Przy trzydziestym zamierzałem sprawdzić, czy nie ma uszkodzeń w okolicy potylicy.
+**Rodion:** Wiem, wiem. Widzicie, jak bardzo się nudzę, skoro tak gadam.
+**Rodion:** Nie ma co robić, to gadam~ Nawet tryktrak już mi zbrzydł.
+**Gregor:** No to świetnie. Możesz wreszcie regularnie karmić tę mewę. Wszystkim się znudziło, więc całe karmienie spadło na mnie.
+**Ishmael:** No właśnie… I tak wypuścimy ją tam, skąd przyleciała, jak tylko wydostaniemy się z jeziora. Po co się tak do niej przywiązałeś?
+**Gregor:** Żal mi jej… Jak ona patrzy…
+**Ishmael:** Patrzy jak zwykła mewa, nie?
+**Dante:** …
+Jak widać, coraz więcej Grzeszników po prostu usycha z nudów.
+No cóż… Żaden sprytny sposób na to nie przychodzi mi do głowy, a ja, z wymazaną pamięcią, ciekawej historii na pewno nie opowiem…
+Pozostaje mi tylko patrzeć na Grzeszników.
+Ciąganie ich codziennie do Lochów Lustra i męczenie też nie jest rozwiązaniem…
+**Heathcliff:** …
+Skoro o tym mowa, z całego tego zamieszania najspokojniejszy był Heathcliff.
+Choć… to raczej nie spokój.
+**Heathcliff:** …Khm. Hm.
+Wygląda raczej na niespokojnego.
+**Heathcliff:** …Eee, ekhm. Słuchaj. Wer…
 **Heathcliff:** Vergilius.
 **Rodion:** .
 **Gregor:** ..
-**Meursault:** ...
-**Ishmael:** ...?
-A frosty silence descended upon the Sinners.
-And the source of that frost... was the inexplicable event that played out before their eyes.
-**Vergilius:** ... Huh.
-**Ishmael:** Oh... Heathcliff! Have you gone insane? Did you finally snap?
-**Rodion:** This must be the side effect of the 'consultations'! Maybe we can call this 'Sense of Self-Preservation Loss Syndrome' or something like that.
-**Dante:** H-Heathcliff...
-**Heathcliff:** Shut your traps! I ain't mad. And my sense of self-preservation is just fine.
-**Vergilius:** ... Impressive, Heathcliff.
-**Vergilius:** I rarely found myself surprised in this series of misadventures so far. ... But this is one of those rare occasions.
-**Vergilius:** Speak. What is your business?
-**Heathcliff:** It's the, uh.
-**Heathcliff:** Our next destination is T Corp., innit?
-**Vergilius:** ... Do you really need me to answer that?
-**Heathcliff:** You... know. You know what I'm talking about.
-**Vergilius:** ... Hm.
-**Vergilius:** Patience, Heathcliff. Though that seems to be a virtue that most of you lack...
-**Vergilius:** If everything goes according to the flow, you'll make it to your 'appointment' on time.
-Since I had no context for any of that, all I could do was sit here and watch as Heathcliff scratched the back of his head.
-I'm still out of the loop, but... Heathcliff must be really anxious about something if he's willing to talk to Vergilius first. And after all that...
-**Heathcliff:** That's not... What else could possibly be more important than the appoin— wait.
-Heathcliff turned around to face us.
-**Heathcliff:** Oi. Any of you...
-**Heathcliff:** ... got any history with T Corp.? Show of hands, now.
-**Sinners** (*LCB*): .......
-**Yi Sang:** Mm... I have, in a way. I resided in that place once.
-**Heathcliff:** Right. But we already did you, didn't we?
-**Yi Sang:** Mmm.
-**Heathcliff:** ... Then... Yeah, soon it'll be...
-**Heathcliff:** But we're still in the middle of this mad Lake...
-**Heathcliff:** Oi, Clockhead! What's today's date?
-**Dante:** How would I know...?
-**Heathcliff:** Huh? Can't you tell the date?! You've a clock for a head! Haah...
-**Dante:** But Clocks and calendars are completely different things...
-**Heathcliff:** Haah...
-**Rodion:** Eugh, Heath! That was your thirtieth sigh today! Keep doing that, and you just might huff and puff our boat to pieces.
-**Ishmael:** ... Tell us, Heathcliff. Your turn's coming up, isn't it?
-**Ishmael:** And whatever it is that awaits you there... you're going to have to prepare yourself for it.
-**Heathcliff:** .......
-**Heathcliff:** Haah... Yeah, I suppose... there's no use hiding it anymore.
-After some time...
-**Gregor:** Right, so to summarize...
-**Gregor:** Heathcliff's starting to feel like his turn's coming up, now that Ishmael's had her time in the wringer.
-**Gregor:** And he's got good reason to believe that, because Vergilius handed him 'something' in their last consultation that affirmed his suspicions.
-**Gregor:** And according to that 'something', he'll need some fancy clothes and whatnot to refine his looks before we get to T Corp...
-**Hong Lu:** ... But since we're still so far from escaping the Lake, you're starting to feel restless. Is that right?
-**Heathcliff:** Right on! So...
-**Gregor:** Yeah, so... there's not much you can do about that before we hit solid ground, is there?
-**Heathcliff:** Uh...
-**Rodion:** Aw, come on, Heath! That's it? Don'tcha worry, I can definitely help ya with that as soon as we find land. 'Kay~?
-**Heathcliff:** We don't even know how far away from land we are...!
-**Faust:** Dante, we have reached the end of the scheduled work period for the Sinners.
-**Dante:** Huh? O-oh, yeah...
-I reflexively said my usual, routine piece as the light alarm played...
-**Gregor:** Man, that wasn't even a big deal, then~ Yawn.
-**Ryōshū:** I was hoping to see an act of dramatic bloodshed for once. Tsk.
-**Ishmael:** Well, at least he wasn't trying to stir up trouble for once.
-The Sinners each got up from their seats, yawned and stretched, and one by one disappeared into the Backdoor.
-**Dante:** ......
-**Heathcliff:** Oi, Clockhead... didn't know they knocked your wits off along with your head...
-**Dante:** S-sorry...
-**Dante:** But Gregor isn't completely wrong, is he...?
-**Heathcliff:** Can't you even mince words at this point?! Augh...
-Vergilius and Charon also walked into the Backdoor, mocking grins on their faces...
-... and I was left alone in the ship's cabin, standing awkwardly next to a severely crestfallen Heathcliff.
-**Don Quixote:** Keh-hem!
-Wait.
-There was another.
-**Don Quixote:** Sir Heathcliff!
-**Heathcliff:** Huh? What are you doing out here, girl? Run along, you. Go gush about the high-and-mighty Fixers of T Corp. or something.
-**Don Quixote:** Ahm, ahm. I shall have plenty of time for that later. Yet... thou shall do well to treat me well, Sir Heathcliff!
-**Heathcliff:** What, you little—
-**Don Quixote:** HOOOOOOLD! Allow me to finish! Manager Esquire. Sir Heathcliff. Come hither. Hush, hush!
-Don Quixote wore a confident smile. She slowly, gingerly walked over to presently-and-temporarily-vacant Charon's seat...
-... and whispered ever-so-silently to us.
-**Don Quixote:** Forsooth, I have devised a splendid plan for thee.
+**Meursault:** …
+**Ishmael:** …?
+W autobusie w jednej chwili zrobiło się lodowato.
+Powód był jasny jak słońce… zjawisko, którego nikt nie mógł przewidzieć, działo się na naszych oczach.
+**Vergilius:** …Hm.
+**Ishmael:** Och… Heathcliff? Oszalałeś? W końcu?
+**Rodion:** Skutek uboczny “rozmowy”? Zanik instynktu samozachowawczego… czy coś w tym stylu?
+**Dante:** H-Heathcliff…
+**Heathcliff:** Zamknijcie się wszyscy! Nie oszalałem i instynkt mam w porządku!
+**Vergilius:** …Nieźle, Heathcliff.
+**Vergilius:** W trakcie tej wyprawy… rzadko coś mnie zaskoczyło tak jak ta chwila.
+**Vergilius:** Mów. Czemu mnie wołasz?
+**Heathcliff:** No bo, ten tego.
+**Heathcliff:** Następne jest… T Corp., nie?
+**Vergilius:** …Muszę na to odpowiadać?
+**Heathcliff:** Ty… przecież wiesz. Wiesz, czemu tak się zachowuję.
+**Vergilius:** …Hmm.
+**Vergilius:** Cóż, nie musisz się niecierpliwić. Choć cierpliwość to chyba nie jest mocna strona żadnego z was…
+**Vergilius:** Jeśli wszystko potoczy się swoim torem, na swoje “spotkanie” na pewno się nie spóźnisz.
+Padają słowa, których kontekstu nie znam, a ja patrzę, jak Heathcliff drapie się energicznie po karku.
+Nie wiem dokładnie, o co chodzi… ale skoro ktoś, kto tyle oberwał od Vergiliusa, tak nerwowo sam do niego zagaduje, to musi chodzić o coś naprawdę pilnego.
+**Heathcliff:** Nie, ważniejsze od spotkania jest… Aha.
+Wtedy Heathcliff nagle odwrócił się do nas.
+**Heathcliff:** Ej, czy ktoś z was…
+**Heathcliff:** Ktoś ma coś wspólnego z T Corp.? Ręka w górę.
+**Grzesznicy** (*LCB*): …
+**Yi Sang:** Hmm… Podnoszę rękę. Jak wiadomo, w przeszłości przez pewien czas mieszkałem w T Corp.
+**Heathcliff:** Nie, przecież ciebie już mieliśmy, nie?
+**Yi Sang:** Hmm.
+**Heathcliff:** …No to jednak… niedługo…
+**Heathcliff:** Ale dalej jesteśmy na środku tego zwariowanego jeziora…
+**Heathcliff:** Zegarowy Łbie! Którego dzisiaj mamy?
+**Dante:** Ja… nie wiem.
+**Heathcliff:** Co? Masz zegar na łbie i nie wiesz, jaka data?! Ha…
+**Dante:** Ale to przecież zupełnie co innego…
+**Heathcliff:** Ha…
+**Rodion:** Ech, Heath! To już trzydzieste westchnienie! Sprawdźcie podłogę w autobusie, pewnie już się przez niego wgniotła.
+**Ishmael:** …Mów, Heathcliff. Zbliża się twoja kolej, prawda?
+**Ishmael:** Cokolwiek to jest, musisz się przygotować.
+**Heathcliff:** …
+**Heathcliff:** Ha, no to… chyba nie ma już czego ukrywać.
+Po jakimś czasie…
+**Gregor:** No to, podsumowując…
+**Gregor:** Wygląda na to, że po Ishmael kolej na Heathcliffa.
+**Gregor:** Dowód na to dostał od Vergiliusa przy ostatniej “rozmowie”.
+**Gregor:** Według tego czegoś na wyjazd do T Corp. potrzebuje porządnych ciuchów i musi się trochę odpicować…
+**Hong Lu:** A że ciągle dryfujemy po jeziorze, zaczął się denerwować i nie wie, co z tym zrobić. Tak?
+**Heathcliff:** Tak! No więc…
+**Gregor:** Tylko że… z tym chyba nic się nie da zrobić, dopóki nie zejdziemy na ląd?
+**Heathcliff:** Eee…
+**Rodion:** Ech, i o to się tak zamartwiasz? Heath, jak tylko zejdziemy na ląd, pomogę ci, nie bój nic~
+**Heathcliff:** Jakbyśmy w ogóle wiedzieli, kiedy zejdziemy na ląd…
+**Faust:** Dante, osiągnęliśmy przewidziany koniec czasu pracy Grzeszników.
+**Dante:** Co? Aha…
+**Dante:** Zatwierdzam zakończenie pracy Grzeszników…
+Rozległ się cichy alarm, a ja odruchowo wypowiedziałem swoją stałą formułkę…
+**Gregor:** Eee, nic wielkiego, jak się okazuje~ Uaaa.
+**Ryōshū:** Liczyłam, że zobaczę jakąś krwawą jednoaktówkę. Tsk.
+**Ishmael:** No, dobrze chociaż, że nie zamierzał się stawiać.
+Grzesznicy przeciągali się i jeden po drugim znikali za Tylnymi Drzwiami.
+**Dante:** …
+**Heathcliff:** Zegarowy Łbie… Nie dość, że łba nie masz, to i wyczucia za grosz…
+**Dante:** P-przepraszam…
+**Dante:** Ale Gregor nie mówił przecież głupot…?
+**Heathcliff:** Mógłbyś chociaż udawać! Ech…
+Vergilius i Charon też zniknęli za Tylnymi Drzwiami, kpiąco się uśmiechając.
+W kabinie zostaliśmy już tylko zrezygnowany Heathcliff i ja, w dość niezręcznej sytuacji.
+**Don Quixote:** Ekhm!
+Nie.
+Ktoś jeszcze został.
+**Don Quixote:** Mości Heathcliffie!
+**Heathcliff:** A ty czemu tu siedzisz? Idź sobie gadać o tych jaśnie państwu Fikserach, których można spotkać tylko w T Corp.
+**Don Quixote:** Ekhm, ekhm, na to przyjdzie jeszcze czas. Ważniejsze, mości Heathcliffie, byś zabiegał o moje względy!
+**Heathcliff:** Co ty znowu…
+**Don Quixote:** Czeeeekaj! Jam jeszcze nie skończyła! Mości Kierowniku, tutaj, razem z nim. Cichutko! Cichutko tu chodźcie!
+Don Quixote z triumfalną miną powoli podeszła do pustego miejsca Charon…
+…i ledwie słyszalnym szeptem powiedziała do nas:
+**Don Quixote:** Mam ja dla was przedni fortel.
 
-### Etap 2 · Kusząca Propozycja
+### Etap 2 · Kusząca propozycja
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
 > Don Quixote z tajemniczą miną zaprowadziła nas do sterówki.
-> Widniał tam monitor, w który Faust wpatrywała się przy każdym wahaniu Tylnych Drzwi… a na ekranie ciągnęły się nieznane znaki.
+> Stał tam monitor, w który wpatrywała się Faust, gdy coś się działo z Tylnymi Drzwiami… a na nim widniał rząd niezrozumiałych znaków.
 
 *— Przed walką —*
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Heathcliff:** So... What is this splendid plan of yours?
-I don't think there were words in this world expressive enough to describe that look on Heathcliff's face.
-It was certain that he had very scant expectations for Don Quixote and her plans. But... there was this sliver of hope in his face that, maybe, just maybe... Don Quixote might rise to the occasion for once.
-**Don Quixote:** Mmh hm hm...!
-It was unclear whether Heathcliff's internal struggle mattered much to Don Quixote, however. She began excitedly describing her plan.
-**Don Quixote:** Didst thou, Sir Heathcliff, ever hear tale of the ancient and legendary Fixer of Devyat' Association... The Red Sack?
-**Heathcliff:** The Red— what? Like Vergilius?
-**Don Quixote:** It is said that the legendary Red Sack carried out his deliveries no matter how terrible the terrain or how arduous the journey to all corners of the City! And with him was his sidekick, Reindeer-Man!
-**Don Quixote:** Forsooth! His magnificence hath given away gratuitous gifts for children of the City that he deemed to be 'kind'.
-**Don Quixote:** 'Tis but common knowledge, Sir Heathcliff. He appeareth on the front cover of the Fixers Monthly every winter!
-Don Quixote asked, sounding genuinely shocked to learn that Heathcliff did not know of this 'Red Sack'.
-**Heathcliff:** What makes you think I'd ever read rags like that...?
-**Don Quixote:** Fie to thee! 'Rags' thou sayeth? Manager Esquire! Surely thou hast heard of this magnificent publication?
-**Dante:** ......
-I knocked on my ticking clock head. I didn't really feel the need to spell it out for her.
-**Don Quixote:** So none of thee has subscribed to it, then... Mine words fell on deaf ears...
-**Don Quixote:** A-anyhow! What matters to thee, Sir Heathcliff, is that thou endeavoureth to make thyself more presentable than anyone else for this occasion, is it not?!
-**Heathcliff:** Finally getting to the point, eh? Go on.
-**Don Quixote:** Marry, good Sir, a costume most befitting that occasion would be those of the Red Sack and his sidekick, Reindeer-Man!!!
-**Heathcliff:** Haah... This isn't going to end well, is it?
-**Heathcliff:** What, like those ridiculous Fixers del Atardecer Ardi-whatever?
-**Don Quixote:** 'Tis not ridiculous! Fie, thou hast not even deigned to indulge mine only wish that we would cosplay Fixers del Atardecer Ardiente together! Thou hast not even given it a chance, indeed! Speak not on a matter thou knowest naught about!
-**Heathcliff:** With all that talk of a 'splendid plan', I thought you were actually going somewhere... But it all comes around to that Fixer nonsense again, eh?
-**Heathcliff:** Haah... Don't even have the energy to beat the sense into you. I'll get to it later. Five honest hits to the noggin should do it...
-When the sliver of hope on Heathcliff's face was beginning to rapidly fade...
-**Don Quixote:** ... Prithee, share thy thoughts of the Fixers that we have laid our eyes upon thus far.
-**Heathcliff:** What?
-**Don Quixote:** Embarrassing, were they? Remember! Were they not fancy and impeccably dressed? Close not thy eyes and heart. Speak!
-**Heathcliff:** Absolutely embarrassing sods, yeah. That spandex bloke from K Corp.? Looked like he leaped right out of a circus.
-**Don Quixote:** NAAAYYY! Lord Siegfried was not embarrassing! I say that his outfit was rather dashing, wouldst thou not agree?! Allow me to regale thee with information concerning the materials of its fabric, so that thy understanding—
-**Dante:** …….
-**Don Quixote:** ... Ahm. Excuse me. Huh?! Hie thee hither, Sir Heathcliff! I am yet unfinished!
-**Heathcliff:** Haah... Why's the girl so hyper today...?
-**Don Quixote:** W-well. Lord Siegfried is... a special outlier, mayhaps. But dost thou not agree that most Fixers are all rather well-dressed and wore honour upon their sleeves?
-**Heathcliff:** Honour upon their what? I don't know about that, but I suppose they were quite posh...
-**Don Quixote:** Verily! Follow thee I, and thou shalt see thyself dressed as impeccably and impressively as the Fixers are!
-**Heathcliff:** I-is that right? Sod it, I know shite-all about clothes or making myself look fancy...
-**Heathcliff:** Right, so let's say I go along with your plan. Where are we going to get them clothes? Honestly, everyone was right. Where are we even going to pick up clothes in the middle of a Lake?
-**Don Quixote:** Aha! Yet I have thought of that as well!
-**Don Quixote:** Recall the events of yesterday. The sirens that echoed across this bus. Dost thou remember?
-Now that I think about it, there was a siren yesterday. It went off not long before I announced the close of business for the day.
-**Dante:** But Faust said that that Backdoor volatility wasn't anything for us to worry about.
-**Don Quixote:** Yet I was curious. How, indeed, doth Faust determine which volatility is useful and which is not?! Thus, as all were crowded by the Backdoor, preoccupied with returning to their respective quarters...
-**Don Quixote:** I have, secretly and stealthily, availed myself the chance to take a glance at the screen!
-**Dante:** So you took a peep at the screen.
-**Heathcliff:** You know how to read those complex symbols?
-**Don Quixote:** Nay, I myself had little hope of recognizing them. Yet, when I looked into them...
-**Don Quixote:** ... amongst the symbols on that device were a pair of rather particular symbols I could very easily tell apart from the others!
-**Don Quixote:** Forsooth, 'twere symbols of the Red Sack and the Reindeer-Man! And next to them was a symbol indicating posh outfits!
-**Heathcliff:** ... No. It can't be that simple.
-Yeah, no. It can't be that simple.
-I agreed with Heathcliff. However, Don Quixote remained enthusiastic as ever, as though she was already expecting him to say that.
-**Don Quixote:** Dost thou know?
-**Don Quixote:** Every so often, certain symbols appear on the numerous doors past the Backdoor.
-**Heathcliff:** ... Huh?
-**Don Quixote:** Every respite, every passing glance... I made sure to watch them carefully!
-**Don Quixote:** And 'twas yesterday! When! In the corridor! I spied myself the exact door with the exact same symbol that I witnessed on the screen!
-**Dante:** ... Don Quixote, you didn't...!
-**Don Quixote:** 'Tis my nature as an adventurer, Manager Esquire! Mine inability to quell the burning adventurous spirit. I prostrate before thee!
-**Don Quixote:** Know that I have taken the sneakiest of peeks. Marry, twas naught too foolhardy! I have only taken a small peek!
-**Don Quixote:** And if I were to regale thee that what I witnessed from within, that all my deductions and predictions have been proven true...
-**Don Quixote:** ... could thee find within thyself compassion to spare mine soul?
-**Heathcliff:** You absolute muppet, why in the bloody hell do you keep doing what everyone tells you not to?
-**Dante:** Right, Heathcliff. I just don't understand why some people keep doing things that everyone tells them not to.
-**Heathcliff:** ... Ahem.
-I remember when Heathcliff ignored all warnings and went into the restricted areas past the area of the corridor that we're allowed to use.
-... We almost lost Heathcliff that day.
-It was a tad different this time, however. Back then, Heathcliff had no idea what was beyond that door.
-And this time, we do.
-**Dante:** Are you... suggesting that we call everyone over to explore that place?
-**Don Quixote:** Nay! The three of us will be more than sufficient to handle this task. All tales begin with a party of three, indeed.
-**Dante:** ... You're just scared of the 'consultation', aren't you?
-**Don Quixote:** I-I have nary a clue as to what thou mayest be referring to~!
-The answer to this predicament was right there. Tell them that it's too dangerous and shove them back into their respective rooms to rest up for tomorrow.
-**Don Quixote:** Manager Esquire... that zone... indeed, it appeared to be a place most peaceful to mine eyes...!
-**Don Quixote:** 'Tis a simple task, is it not? All that we seek to do is to enter there and avail ourselves a few sets of clothes for Heathcliff...
-It was obvious that Don Quixote wasn't helping Heathcliff out of the pure kindness of her heart.
-Maybe she hungered for an adventure. Or maybe she thought she might be able to do that 'cosplay' of the Fixers she so admired.
-But if we can find Heathcliff some nice clothes to put his heart at ease, then...
-**Ishmael:** .......
-... maybe I can do something about this before things get out of control. Like it did last time when I just let a Sinner's anxiety stew and exacerbate...
-**Dante:** ... Fine. But we're turning around at the first sign of danger.
-**Heathcliff:** Seriously...?
-**Dante:** Come on. You were willing to do it if it meant that you could pick up some clothes.
-**Heathcliff:** ... Well, I suppose we'll be okay as long as Clockhead's with us.
-**Don Quixote:** Heh heh... Well said. Then, let us reconvene tonight before Manager Esquire's quarters. We shall knock in the following rhythm: Knock, knock-knock, knock. Then, thou shalt whisper a secret code, to which then I—
-**Heathcliff:** Just go get some sleep.
-... I really hope this won't be a waste of time.
-We agreed on a precise time before returning to our respective rooms.
+**Heathcliff:** No to… co to za przedni fortel?
+Wyrazu twarzy Heathcliffa nie dało się łatwo opisać.
+Niby niewiele sobie obiecywał po Don Quixote, a jednak na jego twarzy malowała się skryta myśl: “a może jednak”.
+**Don Quixote:** Hm, hm, hm…
+Don Quixote, nie wiem, czy świadoma tego, co działo się w sercu Heathcliffa, czy nie, zaczęła mówić z wyraźnym, radosnym przejęciem.
+**Don Quixote:** Mości Heathcliffie, czy słyszałeś kiedy o legendarnym Fikserze ze Stowarzyszenia Devyat’, co żył dawno, dawno temu… o Czerwonym Worku?
+**Heathcliff:** Czerwonym… co? Coś jak Vergilius?
+**Don Quixote:** Czerwony Worek… wraz ze swym pomocnikiem, Renifer-Manem, przemierzał Miasto wzdłuż i wszerz! Powiadają, że zawsze dostarczał przesyłki, choćby w miejsca najsroższe!
+**Don Quixote:** A zwłaszcza! W Święta rozdawał prezenty grzecznym dzieciom Miasta, nie biorąc za to żadnej zapłaty.
+**Don Quixote:** Hm, wszak co zimę gości na okładce magazynu dla Fikserów. Jakże możesz go nie znać?
+Don Quixote mówiła tonem kogoś, kto szczerze nie może w to uwierzyć.
+**Heathcliff:** A po co ja bym czytał takie rzeczy…
+**Don Quixote:** Ejże, “takie rzeczy”?! Mości Kierowniku! Ty z pewnością o nim słyszałeś?
+**Dante:** …
+Uznałem, że lepiej nic nie mówić, i tylko postukałem palcem w tykający zegar na głowie.
+**Don Quixote:** Zatem… nikt go nie prenumeruje… Ileż razy wam go zachwalałam, co sił w płucach…
+**Don Quixote:** W każdym razie! Ważne jest wszak to, że nasz mości Heathcliff musi się wystroić znakomicie! Wytwornie! Tak, by nikomu nie ustępować!
+**Heathcliff:** No, wreszcie przechodzisz do rzeczy. Gadaj dalej.
+**Don Quixote:** A ja dobrze wiem, że najlepszym wzorem takiego wystrojenia są stroje Czerwonego Worka i jego pomocnika, Renifer-Mana!
+**Heathcliff:** Ha… Coś mi tu śmierdzi.
+**Heathcliff:** To nie będą jakieś durne ciuchy jak u tych od zachodu słońca czy jak im tam?
+**Don Quixote:** Wcale nie durne! I jakże możesz tak mówić, skoro nawet nie zgodziłeś się na cosplay Fikserów Płonącego Zachodu! Nie godzi się tak mówić, nie przymierzywszy ich porządnie!!
+**Heathcliff:** Tak się puszyłaś, że myślałem, a nuż coś z tego będzie… A tu znowu te bzdury o Fikserach.
+**Heathcliff:** Ha… Teraz nie mam siły, więc na razie pięć w łeb masz u mnie na krechę…
+Wtedy, gdy z twarzy Heathcliffa ulatywały resztki zaufania…
+**Don Quixote:** …Jacy byli Fikserzy, których dotąd widzieliśmy?
+**Heathcliff:** Co?
+**Don Quixote:** Czy Fikserzy wyglądali śmiesznie? Przypomnij sobie. Czyż nie byli raczej odziani elegancko i schludnie? Otwórz oczy i serce, a potem powiedz stanowczo!
+**Heathcliff:** No. Ten w obcisłym trykocie z K Corp. dalej mnie śmieszy, jak sobie przypomnę.
+**Don Quixote:** Nieeeee!!! Pan Siegfried wcale nie jest śmieszny! Jego kostium jest wspaniały!!!! Gdy idzie o samą tkaninę…
+**Dante:** …
+**Don Quixote:** Ekhm, wybaczcie. Ojej! Wracaj, mości Heathcliffie! Jam jeszcze nie skończyła!
+**Heathcliff:** Ha… Co ją dzisiaj tak nosi…
+**Don Quixote:** Są, rzecz jasna, i takie spe-cjal-ne persony jak pan Siegfried, lecz większość Fikserów nosi się wytwornie… a nade wszystko, czyż nie są szlachetni?
+**Heathcliff:** Szlachetni…? Tego to nie wiem… Ale paru chyba nosiło niezłe ciuchy…
+**Don Quixote:** Otóż to! Jeśli tylko pójdziesz za mną, odtworzysz ich wspaniałe stroje co do joty!
+**Heathcliff:** T-tak? Cholera, nawet jakbym chciał się kłócić, to co ja niby wiem o ciuchach i strojeniu się…
+**Heathcliff:** No i? Skąd weźmiemy takie ciuchy? Szczerze, jak mówili tamci, zanim nie zejdziemy na ląd, ciężko będzie cokolwiek załatwić.
+**Don Quixote:** Jam to wszystko przemyślała, nim przemówiła!
+**Don Quixote:** Czy pamiętasz… jak wczoraj w autobusie zawył alarm?
+Rzeczywiście, wczoraj, niedługo przed końcem pracy, rozległ się alarm.
+**Dante:** Faust mówiła, że to zwykłe wahanie Tylnych Drzwi i nie ma się czym przejmować.
+**Don Quixote:** Mnie zaś ciekawiło, na jakiejż to podstawie Faust tak osądza! Toteż gdy wszyscy tłoczyli się przy Tylnych Drzwiach…
+**Don Quixote:** …ostrożnie i skrycie, ta oto rycerka wysunęła się sama naprzód i zajrzała w ów ekran!
+**Dante:** Czyli po prostu ukradkiem podejrzałaś ekran.
+**Heathcliff:** Ty niby rozumiesz te wszystkie zawiłe znaczki?
+**Don Quixote:** Nie zaglądałam tam w przekonaniu, że cokolwiek pojmę, ale…
+**Don Quixote:** …znaki, które tam były, okazały się nad podziw łatwe do odgadnięcia!
+**Don Quixote:** Był tam symbol Czerwonego Worka i Renifer-Mana! A także znak, co oznaczał wytworne stroje!
+**Heathcliff:** Nie może być, żeby to było takie proste…
+No właśnie, to nie może być takie proste.
+Pomyślałem to samo, ale Don Quixote, jakby spodziewała się tych słów, wciąż była pełna triumfu.
+**Don Quixote:** Czy wiecie…
+**Don Quixote:** …że na niezliczonych drzwiach za Tylnymi Drzwiami czasem pojawiają się znaki?
+**Heathcliff:** …Co?
+**Don Quixote:** Ilekroć szłam odpocząć, ilekroć tamtędy przechodziłam… ilekroć mi się przypomniało, przyglądałam się im uważnie…
+**Don Quixote:** I właśnie wczoraj! Znalazłam w korytarzu drzwi z dokładnie takim samym znakiem jak ten na ekranie!
+**Dante:** …Don Quixote, chyba nie…!
+**Don Quixote:** Wybacz, Mości Kierowniku! Jeśli w czymś zawiniłam, to w tym, że nie zdołałam stłumić kipiącego we mnie ducha przygody.
+**Don Quixote:** Lecz gdy te drzwi uchyliłam… ledwie na chwilkę… odrobinkę… i zajrzałam do środka!
+**Don Quixote:** Gdybyście usłyszeli, że wszystkie moje wnioski i domysły okazały się trafne!
+**Don Quixote:** …czyż nie mogłabym liczyć na okoliczności łagodzące?
+**Heathcliff:** Do cholery, czemu ta wariatka ciągle robi to, czego jej zabraniają?
+**Dante:** No właśnie, Heathcliff. Czemu niektórzy tak robią?
+**Heathcliff:** …Khm.
+Pamiętam, jak Heathcliff na własną rękę wyszedł za dozwolony odcinek korytarza za Tylnymi Drzwiami, do strefy zakazanej.
+Niewiele brakowało… a stracilibyśmy Heathcliffa.
+Różnica była taka, że wtedy Heathcliff ruszył, nie wiedząc, co jest za drzwiami.
+A teraz wiemy, co tam jest.
+**Dante:** No i… chcesz teraz zwołać wszystkich i tam iść na zwiady?
+**Don Quixote:** Nie! Nam trojgu wystarczy. Trójka to w sam raz. Każda opowieść zaczyna się od trojga.
+**Dante:** …A może po prostu boisz się “rozmowy”?
+**Don Quixote:** N-nie wiem, o czym mówisz~
+Na zdrowy rozum należałoby powiedzieć, że to zbyt ryzykowne, i wepchnąć oboje z powrotem do ich pokoi.
+**Don Quixote:** Mości Kierowniku… tam w środku wydawało się naprawdę spokojnie…!
+**Don Quixote:** Wystarczy wszak, że wyniesiemy stamtąd parę strojów dla mości Heathcliffa…
+Wiem, że Don Quixote nie robi tego wyłącznie z dobroci serca, żeby pomóc Heathcliffowi.
+Może zatęskniła za przygodą… a może przy okazji chce sobie zrobić ten cosplay ukochanych Fikserów.
+Ale jeśli uda się tam zdobyć trochę ubrań, przy których Heathcliff się uspokoi…
+**Ishmael:** …
+…może uda się zawczasu zapobiec przerażającym skutkom, jakie miał wcześniej niepokój doprowadzony do ostateczności.
+**Dante:** …Jak tylko zrobi się niebezpiecznie, od razu wracamy.
+**Heathcliff:** Serio mówisz…
+**Dante:** Ty też uznałeś, że warto spróbować, jeśli można zdobyć ubrania.
+**Heathcliff:** …No, jak Zegarowy Łeb idzie z nami, to chyba będzie dobrze.
+**Don Quixote:** He, he… Słuszna decyzja. Zatem dziś w nocy, pod drzwiami Mości Kierownika. Zapukamy tak: puk. Puk-puk. Puk. A wtedy ty, Mości Kierowniku, odpowiesz hasłem…
+**Heathcliff:** Idź spać.
+…Oby to nie poszło na marne.
+Umówiliśmy się na spotkanie w korytarzu i każde wróciło do swojego pokoju.
 
-### Etap 3 · Nieoczekiwana Wyprawa
+### Etap 3 · Nieoczekiwana podróż
 
-*Miejsce: Tylne Drzwi Autobusu*
+*Miejsce: Tylne Drzwi autobusu*
 
-> Gdy otworzyliśmy wypatrzone przez Don Quixote Tylne Drzwi i weszliśmy do środka, naszym oczom ukazało się wnętrze przypominające fabrykę.
-> Don Quixote, najwyraźniej nie będąc tu po raz pierwszy, swobodnie kogoś woła…
+> Gdy weszliśmy przez Tylne Drzwi, które widziała Don Quixote, ukazało się nam miejsce przypominające fabrykę.
+> Don Quixote, jakby była tu już wcześniej, swobodnie kogoś woła…
 
 *— Przed walką —*
 
-#### Bus’s Backdoor
+#### Tylne drzwi autobusu
 
-A dark, silent night. All are sound asleep.
-**Don Quixote:** Thus we assemble...
-**Heathcliff:** This better be worth the trouble...
-**Don Quixote:** It shall be worth every trouble, of course! Now, come hither...
-We quietly and sneakily followed Don Quixote, taking care to not make a noise.
-**Dante:** Are we really crossing this line...?
-**Heathcliff:** Bloody hell, lass! Don't you know what happened the last time I crossed it?
-**Don Quixote:** Alas, it will be different this time! All we must do is... follow the corridor immediately to the right of this delineation and open the door here...
-**Dante:** So these're the symbols she was talking about.
-Past the door, through the window, the symbols Don Quixote mentioned shimmered. Symbols that seemed to indicate a sack, a wrapped present, and what appeared to represent... fancy clothes.
-**Dante:** So... they're the Red Sack and the Reindeer-Man's symbols?
-**Don Quixote:** Precisely!
-**Heathcliff:** Right. I suppose you're the expert with these things. I'm going in!
-**Dante:** Huh? H-hold on!
-Before I even had the chance to stop him, Heathcliff barged into the door...
+Późna noc, wszyscy śpią…
+**Don Quixote:** Wszyscy zebrani…
+**Heathcliff:** Lepiej, żeby to było coś warte…
+**Don Quixote:** Ani słowa kłamstwa! No, tędy…
+Na palcach, tłumiąc odgłos kroków, ruszyliśmy za Don Quixote.
+**Dante:** Mamy przekroczyć tę linię…?
+**Heathcliff:** Szlag, a ty nie wiesz, co się ze mną stało, jak ją przekroczyłem?
+**Don Quixote:** Ze mną będzie inaczej! Wystarczy pójść kawałeczek prawym korytarzem za tą linią… i otworzyć te drzwi tuż przed nami…
+**Dante:** To chyba o tych znakach mówiła.
+Znaki, o których mówiła Don Quixote, przypominające worek, zapakowany prezent i eleganckie ubranie, zdawały się falować za szybką w drzwiach.
+**Dante:** To ma oznaczać Czerwonego Worka i… Renifer-Mana?
+**Don Quixote:** Właśnie tak!
+**Heathcliff:** Jak na czymś się znasz, to na tym, nie pomylisz się… Otwieram?
+**Dante:** Co? Cz-czekaj!
+Nim zdążyłem go powstrzymać, Heathcliff z rozmachem otworzył drzwi…
 
 #### ???
 
-And we found ourselves almost getting dragged in by his sheer fervor.
-**Heathcliff:** Oho...
-We found ourselves in a rather sizable room.
-This place was decorated with numerous Christmas-themed ornaments. Warm, cozy lighting reflected off the wooden flooring, and a maze of conveyor belts were installed all over the place. This place is...
+…a my, porwani tym impetem, wpadliśmy do środka.
+**Heathcliff:** Oho…
+W środku była dość obszerna przestrzeń.
+Wszędzie wisiały świąteczne ozdoby, drewno i ciepłe światło tworzyły przytulny wystrój, a pośród tego plątały się taśmociągi. To miejsce to…
 
-#### Gift Factory
+#### Fabryka prezentów
 
-**Dante:** ... a factory?
-**Don Quixote:** Quite!
-**Heathcliff:** And what are those things? Those little children-like...
-**Don Quixote:** Ahm! Ahm!
-**Don Quixote:** Hark!!! 'Tis I, Don Quixote!!!
-**Heathcliff:** What the hell is she doing?!
-The little figures Heathcliff indicated didn't exactly look like children. They all froze for a moment before turning around in our direction.
-... They weren't humans, that's for sure.
-**Don Quixote:** Give me but a moment. I have already parlayed with these fellows!
-**Dante:** What happened to the 'sneakiest of peeks'?!!
-**Heathcliff:** ... Oi, Clockhead. Something's coming this way.
-A small(but larger than others around it) figure scurried over and stood before us.
-**???:** Ahh~ Lady Don Quixote! You finally grace us with your presence once again-ome!!!
-**???:** And just as you did before... poof!! Appearing from the most unexpected places again-ome!!
-**Dante:** Who's this, Don Quixote?
-**Don Quixote:** Hm! The one who shall grant us the wonderful gifts indeed!
-He rubbed his hands(or what I assumed to be hands) together, looked up at us, and started.
-**???:** Pleased to make your acquaintance-ome! You must be Lady Don Quixote's friend-omes!
-**Dodoru:** My g'name is Dodoru. A gnome who works at this gift factory-ome. And why, of course, I make gifts here-ome.
-**Dante:** A gnome...?
-**Don Quixote:** Indeed, a gnome!
-... Was that supposed to be obvious?
-What are gnomes, anyway...?
-**Dante:** So they're not humans, right...?
-**Don Quixote:** Yes! These fellows are not humans, they're gnomes!
-**Dodoru:** Yes, g'of course. Not... human-omes. Hoom hoom.
-**Heathcliff:** Didn't think non-humans were allowed in the City...
-**Dante:** ... They're not Abnormalities or Distortions, either. They're something else.
-**Dodoru:** The C-City... I knew it...
-**Don Quixote:** Welllll, why does it matter if they are not humans! What truly matters is the heart with which they commit themselves to work, that is!
-**Dodoru:** G'of course, of course~ You are absolutely right, m'lady-ome!
-**Dante:** Didn't that Dodoru gnome say something weird about the City just now?
-**Heathcliff:** So that wasn't just me, huh?
-**Dodoru:** WELL-OME!
-This 'Dodoru' cut in on our conversation.
-**Dodoru:** Do the friends of Lady Don Quixote wish for any present-omes?
-**Dodoru:** Say, we have fancy clothes and powerful weapon-omes! Or delicious cookie-omes.
-**Heathcliff:** Fancy... clothes? So you really have 'em?
-**Dodoru:** Looks like we've got a winner-ome!
-**Dodoru:** Well, well. Then please, this way...
-The gnome said something about introducing us to the reception hall and led us to a certain room in his scurrying gait.
-**Dante:** This...
+**Dante:** …fabryka?
+**Don Quixote:** W rzeczy samej!
+**Heathcliff:** A to znowu co? Takie małe, jak dzieciaki…
+**Don Quixote:** Ekhm! Ekhm!
+**Don Quixote:** Hejże!!! Oto przybyła Don Quixote!!!
+**Heathcliff:** Co ta wariatka wyprawia?!
+Drobne postacie, chyba jednak nie dzieci, jednocześnie zamarły i odwróciły się w naszą stronę.
+…Nie wyglądały na ludzi.
+**Don Quixote:** Czekajcie spokojnie, wszystko już z nimi uzgodniłam!
+**Dante:** Przecież miałaś tylko zajrzeć!!
+**Heathcliff:** …Ej, Zegarowy Łbie. Coś tu idzie.
+Tak jak mówił Heathcliff, z oddali przydreptał ktoś niewysoki (choć wyższy od reszty) i stanął przed nami.
+**???:** Jaśnie pani Don Quixote przyszła-um!!!
+**???:** I znowu… znienacka, z najmniej spodziewanego miejsca! Pyk!! Wyskoczyła-um!!
+**Dante:** Don Quixote… kto to?
+**Don Quixote:** Hm! Ktoś, kto obdaruje nas wspaniałymi prezentami!
+Zatarł ręce (a przynajmniej coś, co wyglądało na ręce), spojrzał na nas z dołu i zagadnął z uśmiechem.
+**???:** Miło mi-um! To pewnie przyjaciele jaśnie pani Don Quixote-um!
+**Dodoru:** Nazywam się Dodoru. Robię prezenty w tej fabryce prezentów… jestem gnomem-um!
+**Dante:** Gnomem…?
+**Don Quixote:** W rzeczy samej! Gnomem!
+Mówi to tak, jakby to było oczywiste.
+Co to w ogóle jest gnom…?
+**Dante:** Czyli… to nie są ludzie?
+**Don Quixote:** Tak jest! Bo to nie ludzie, tylko gnomy!
+**Dodoru:** …Tak jest-um. Nie… ludzie-um. Hi-um, hi-um.
+**Heathcliff:** Słyszałem chyba, że w Mieście mogą być tylko ludzie…
+**Dante:** …To też chyba nie Anomalie ani Zniekształcenia. Nie mam takiego wrażenia.
+**Dodoru:** M-Miasto… jednak…
+**Don Quixote:** Ech, cóż to za różnica, czy człowiek, czy nie! Ważne, z jakim sercem i co się czyni!
+**Dodoru:** Ano, ano~ Święta racja-um, jaśnie pani!
+**Dante:** Ten gnom, Dodoru, powiedział przed chwilą coś podejrzanego.
+**Heathcliff:** Nie tylko mnie się tak wydaje, nie?
+**Dodoru:** A tak w ogóle-um!
+Wtedy ów Dodoru wcisnął się między nas, jakby chciał uciąć rozmowę.
+**Dodoru:** Czy przyjaciele jaśnie pani życzą sobie jakiegoś prezentu-um?
+**Dodoru:** Na przykład eleganckich ubrań. Albo potężnej broni! Mamy też pyszne ciasteczka-um!
+**Heathcliff:** Eleganckie… ubrania? Macie?
+**Dodoru:** Coś wpadło w oko-um!
+**Dodoru:** No, no. To proszę na chwilkę tędy…
+Gnom przydreptał przez sam środek fabryki i zaprowadził nas do jakiegoś pomieszczenia, które nazwał salonem.
+**Dante:** Tu jest…
 
-#### Gift Factory Reception Hall
+#### Fabryka prezentów - salon
 
-**Dante:** ... seems more like a storage space than a reception hall.
-**Don Quixote:** Oho! Behold, there is a warm fireplace and a table in this cozy place. What more could thee possibly ask for?!!!
-**Dodoru:** And we have some delicious refreshments ready for you as well-ome.
-**Dodoru:** Please wait a moment, and I'll be right back with the gifts you want-ome.
-The gnome bowed, opened the door, and scuttled out of the room.
-**Dante:** Are reception halls usually this... barren?
-I've never been in one before, so I had no idea if this was what they were supposed to look like. I had to ask.
-Especially because it was starting to get pretty obvious, even with my rather limited experience, that there was something off about this whole situation.
-**Don Quixote:** I have once heard the rumor that this kind of decor has been catching on in recent years!
-**Heathcliff:** Yeah. I've heard that too. Apparently it's popular for some blokes to just deliberately leave their stuff lying around in some half-finished-looking buildings.
-**Dante:** Is that what this is...? Hm.
-**Don Quixote:** Still thy heart, Manager Esquire! I shall personally be responsible for this expedition and claim ourselves shiny gifts!
-**Heathcliff:** Hm... If push comes to shove, I could nab some of these... I saw them packing some shiny, expensive-lookin' stuff over there.
-**Don Quixote:** No thievery this time, Heathcliff! Has the incident with the hair coupons already left thy mind?!
-**Heathcliff:** Ah, blimey... Tsk, fine.
-Heathcliff was as foul-mouthed as always, but it was evident from his relaxing expression that his anxiety was starting to ease.
-Maybe the fact that we're here, about to find what we're looking for... was a comforting thought.
-**Dante:** Heathcliff, is it that important that you dress well for this... occasion?
-**Heathcliff:** ... Huh? Oh, yeah...
-A rather delicate but gently smoldering hearth. Calm, silent air. A perfect atmosphere to bring up uncomfortable subjects for some honest heart-to-heart.
-**Dante:** Or is someone waiting for you there... Someone who you'd like to dress up for?
-**Heathcliff:** Well... I suppose you're not completely wrong...
-**Don Quixote:** Oho, oho! A secret, is it?!
-Don Quixote excitedly and loudly dragged her chair up close to Heathcliff.
-**Heathcliff:** I... have to go back as... a successful man. As someone of great worth.
-**Heathcliff:** So that they'll know that I've changed. That I'm no longer 'that witless brigand' Heathcliff...
-**Heathcliff:** That's why I have to dress posh when I return. To appear like... a man of quality.
-**Don Quixote:** Hooh... Hath someone stoked the fire of envy in thy stomach?
-**Dante:** ... Is this about revenge? Like Ishmael?
-**Heathcliff:** Revenge...
-Heathcliff leaned back in his chair. It creaked as he rocked gently back and forth.
-There was a look of deep introspection on his face. Which was, if my memory serves me right, a first.
-**Heathcliff:** Well, I suppose you could call it revenge. But... what I really want to do, is...
-**Heathcliff:** ... make her regret. Yeah. That's what this is.
-**Heathcliff:** I'll show them. I'll trample over those bastards who thought I wasn't worth shite.
-**Heathcliff:** ... So that she'll regret not choosing me. So that she will feel that regret down to the deepest reaches of her heart.
-**Heathcliff:** I'll prove to Cathy that there was no better man for her than I.
+**Dante:** Na salon to nie wygląda… raczej na ogromny magazyn.
+**Don Quixote:** Oho!!! Jest i ciepły kominek, i stół, iście ciepłe i przytulne miejsce!!!
+**Dodoru:** Do tego przygotowaliśmy pyszny poczęstunek-um.
+**Dodoru:** Proszę chwilkę zaczekać, zaraz przyniosę wymarzone prezenty-um.
+Po tych słowach gnom ukłonił się kilka razy, otworzył drzwi i znów wydreptał na zewnątrz.
+**Dante:** Czy salony zwykle są… takie puste?
+Nie pamiętam, żebym kiedykolwiek był w salonie, więc nie pozostaje mi nic innego, jak zapytać.
+Bo przynajmniej doświadczenie, jakie zdobyłem, odkąd noszę tę głowę, mówiło mi, że to nie jest normalna sytuacja.
+**Don Quixote:** Słyszałam, że ponoć taki styl jest teraz w modzie!
+**Heathcliff:** No. Też słyszałem. Że niby teraz bardziej się podoba, jak się rzuci parę gratów byle jak w czymś, co wygląda na niedokończoną budowę.
+**Dante:** Tak…? Hm.
+**Don Quixote:** Bądź spokojny, Mości Kierowniku! Biorę na siebie, że wyproszę wspaniałe prezenty!
+**Heathcliff:** W razie czego można by coś wynieść… Kątem oka widziałem, że pakują jakieś błyszczące, drogie rzeczy.
+**Don Quixote:** Żadnych kradzieży! Czyżbyś już zapomniał o kuponach do fryzjera?!
+**Heathcliff:** Ach, kh… Tsk. Dobra.
+Choć tak mówił, Heathcliff wyglądał, jakby mu ulżyło: twarz mu się rozluźniła.
+Może odpuściło mu napięcie, kiedy trafił tam, gdzie znajdzie to, czego szukał.
+**Dante:** Heathcliff, to naprawdę aż tak ważne, żebyś pojechał elegancko ubrany?
+**Heathcliff:** …Hę? A…
+Słaby, ale dający ciepło ogień w kominku i cisza dookoła. Lepszej atmosfery do ostrożnej rozmowy trudno sobie wyobrazić.
+**Dante:** A może niedługo spotkasz kogoś… przed kim chcesz się pokazać w dobrym stroju?
+**Heathcliff:** No… Nie jest to całkiem nieprawda…
+**Don Quixote:** Oho, oho! Sekretna opowieść!
+Don Quixote z wyraźnym przejęciem przysunęła się z krzesłem, szurając nim po podłodze, i usiadła tuż obok.
+**Heathcliff:** Ja… muszę wrócić tam jako ktoś, komu się powiodło. Żeby wszyscy widzieli.
+**Heathcliff:** Żeby przynajmniej nikt nie mógł pomyśleć, że to ten sam łobuz Heathcliff, co się kiedyś szwendał…
+**Heathcliff:** Więc wyglądać jak ktoś, w drogich i eleganckich ciuchach, to dla mnie cholernie ważne.
+**Don Quixote:** Hoho… Czyżby ktoś wzbudził w tobie zawiść?
+**Dante:** Ty też… chcesz się zemścić, jak Ishmael?
+**Heathcliff:** Zemścić… się.
+Heathcliff zaczął się kiwać na krześle, a krzesło skrzypiało.
+Tak poważnie zamyślonej miny, jeśli pamięć mnie nie myli, jeszcze u niego nie widziałem.
+**Heathcliff:** No, jak chcesz, to możesz to nazwać zemstą. Ale… to, czego teraz chcę…
+**Heathcliff:** To raczej… żeby pożałowała. Tak, to chyba bardziej pasuje.
+**Heathcliff:** Zdepczę tam wszystkich, co mnie mieli za nic.
+**Heathcliff:** …Żeby rwała sobie włosy z głowy, że mnie nie wybrała.
+**Heathcliff:** Udowodnię Cathy… że tak naprawdę to ja pasowałem do niej najbardziej.
 Cathy.
-Heathcliff's eyes tremble a little as he speaks her name.
-He's mentioned that name before.
-His eyes trembled then, too.
-**Dante:** This Cathy... must be someone pretty important to you.
-**Heathcliff:** Of course. Bloody important.
-**Dante:** So... what happened between the two of you? Between you and Cathy?
-**Heathcliff:** Catherine, to be exact. And I call her Cathy.
-**Heathcliff:** It's a long and complicated story.
-**Don Quixote:** Aha! Allow mine intuition to speak for thee! This 'Cathy' must be thy lover, is she not?!
-**Dante:** W-wait, is that what she is to you?!
-**Heathcliff:** Huh?! N-no! I-it's nothing like that...!
-**Heathcliff:** O-okay. Maybe a little... bit... Hm.
-He's stuttering like Sinclair on a bad day.
-While his disposition was as brusque as always, I could clearly see that he couldn't stop himself from smiling from a mere mention of her name. And that gave me more than enough answers.
-Every Sinner had a reason for joining Limbus Company, so...
-... maybe Heathcliff joined Limbus Company for this 'Cathy' person.
-**Dante:** Makes me wonder what kind of a person she might be, though. Someone that special, that precious to Heathcliff...
-**Heathcliff:** Don't be so overdramatic. That ain't me.
-**Dante:** Now, I do this not out of my obligations as the Manager. But I'm starting to think that I want to help you out. So that you could be the best man you can be for her.
-**Don Quixote:** Indeed! We! Shall all! Be!
-**Don Quixote:** People of quali—
-Ka-thunk.
-I heard a door open in that very moment.
-It wasn't the reception hall door. That one was made of wood, and wouldn't make the sound that I just heard.
-This sound came from over there, away from us, from a dark corner of the room.
-Then, we heard sounds of metal scraping against wood. It was accompanied by a howling blizzard.
-**Dante:** So those were sleigh marks, huh...
-The huge sleigh made its way across the wooden floor, on the marks that were already on the floorboards. It was flanked by several gnomes.
-The sleigh was red, and the sacks on it were either black or red.
-But they were all...
-... littered with flesh and blood.
-**Cherry Gnome** (*Gift Factory*): Dodoru! We've got your next batch of ingredients right 'ere-ome!
-**Leafy Gnome** (*Gift Factory*): Phew... my back-ome...
-**Shadowy Gnome** (*Gift Factory*): C'mon, friend-ome~ Just think about the looks on our friends' faces when they open their present-omes! All is g'worth it, of course. Well g'worth it.
-**Leafy Gnome:** Hear-ome, hear-ome!
-The gaggle of gnomes, who were walking in our direction as they chattered and gossiped, froze in place upon noticing us.
-**Cherry Gnome:** Quit lollygaggin'-ome!
-**Leafy Gnome:** Quit chit-chatting and help us out-ome! We've got a lot to process-ome... Besides, we've brought some live ones this time-ome!
-I think I saw some sacks on the sleigh move.
-No, they were thrashing. Like... something was trying to escape...
-**Dante:** ... Is that...?
-**Heathcliff:** Grab your weapon, girl...
-**Don Quixote:** What is the matter with thee? These fellows are but hardworking—
-**???:** H-hello?! Is there someone out there? Please, help! Get me out of here!!!
-**Cherry Gnome:** Ome!!! What a joyous day-ome! This one's fresh-ome!
-**Don Quixote:** N-no...
-**Shadowy Gnome:** But they... they're human-omes!
-**Leafy Gnome:** Did manager Dodoru bring 'em in-ome...? How'd he manage to bring in humans so fresh-ome?
-**Don Quixote:** So... all along... thy factory has been...
-**Dodoru:** Oh boy…!
-I could hear a familiar voice coming from the other door in the room as Don Quixote stood there flabbergasted.
-**Dodoru:** Dodoru's done a blunder-ome... That sleigh wasn't supposed to be coming here-ome!
-**Dodoru:** Don'tcha worry-ome. Just a little game between us gnomes!
-**Dante:** That's your excuse...?
-**Don Quixote:** Master Dodoru.
-**Dodoru:** Dodoru's listening-ome.
-**Don Quixote:** Tell me the contents of those sacks.
-**Dodoru:** R-raw material for presents, of course-ome!! Besides, Lady Don Quixote-ome? Dodoru's prepared those fancy clothes for you and your friends to wear-ome! Why don't we head right out to wear—
-**Don Quixote:** What! Raw! Materials! Are they?!
-**Dodoru:** Ome!!! Dodoru's tired of lie-omes! Human-omes! Humans! Like you!
-**Dodoru:** You lot! What'd I say about using this storage space-ome?! I told you this one was off limit-omes!
-**Dodoru:** What, are ya gonna deliver nothing but disappointment to our neighbor-omes?! Even now, they await gifts from our factory-ome!
-**Leafy Gnome:** Oh... my bad-ome...
-**Dodoru:** Unnggh-ome…! And I already told the factory director to look forward to this batch-ome!
-**Dante:** Haah...
-What was I thinking?
-This was absolutely not worth it.
-**Heathcliff:** I know what you're thinking, Clockhead...
-**Heathcliff:** So quit sighin' and start strategizin'. We've got to get out of here, yeah?
-... Yeah. Sitting here and feeling sorry for myself won't do anything. It never did.
-**Dante:** ... Got it.
-**Dodoru:** Grab your tool-omes! Fresh, locally produced materials coming up-ome!!!
-**Heathcliff:** Right then! Let's crack on, you little shitbags!
+Gdy Heathcliff wypowiada to imię, jego oczy drżą.
+Pamiętam, że kilka razy już je wymówił.
+Wtedy też jego źrenice drżały w podobny sposób.
+**Dante:** Ta Cathy… to chyba ktoś ważny.
+**Heathcliff:** Pewnie. Diabelnie ważny.
+**Dante:** Coś się stało? Między tobą a tą Cathy?
+**Heathcliff:** Ściśle mówiąc, Catherine. Cathy to tak zdrobniale.
+**Heathcliff:** To długa i zawiła historia.
+**Don Quixote:** Ehe! Przeczucie tej oto Don Quixote krzyczy, że to ukochana mości Heathcliffa!
+**Dante:** C-co, naprawdę?!
+**Heathcliff:** N-nie! Aż tak to nie…!
+**Heathcliff:** C-choć w sumie może… tak by można… powiedzieć… Hm.
+Jąka się jak Sinclair, przemknęło mi przez myśl.
+Ton ma szorstki jak zawsze, ale kąciki ust, które same uciekają mu w górę, mówią więcej niż niejedna odpowiedź.
+Mówiono przecież, że każdy Grzesznik miał powód, by trafić do Limbus Company…
+Może Heathcliff zatrudnił się tu właśnie dla tej Cathy.
+**Dante:** Ciekaw jestem, kto to taki. Ktoś tak ważny i drogi dla Heathcliffa…
+**Heathcliff:** Czego tak rzewnie gadasz. Aż ciarki przechodzą.
+**Dante:** Nawet pomijając to, że jestem Kierownikiem, naprawdę chcę ci pomóc zostać elegantem.
+**Don Quixote:** Tak jest! Wszyscy razem!
+**Don Quixote:** Zostaniemy elegan…
+Szczęk.
+W tej chwili gdzieś rozległ się odgłos otwieranych drzwi.
+Nie drzwi salonu. Te były drewniane.
+Dźwięk dochodził z drugiego końca pomieszczenia… z ciemnego kąta.
+Do tego jakby szur, szur, skrzyp, metal trący o drewno i wycie zamieci…
+**Dante:** A więc to były ślady płóz…
+Wielkie sanie, które najwyraźniej kursowały tędy już wiele razy, wjechały prosto na nas po śladach na podłodze, a obok nich szło kilka gnomów.
+Sanie były czerwone, a worki w nich czarne albo czerwone.
+Ale na wszystkich…
+…była krew i strzępy ciała.
+**Czerwony Gnom** (*Fabryka prezentów*): Dodoru! Przywieźliśmy materiał na następne prezenty-um!
+**Zielony Gnom** (*Fabryka prezentów*): Uff… Aż krzyż boli-um.
+**Czarny Gnom** (*Fabryka prezentów*): Wytrzymaj jeszcze trochę-um~ Jak pomyślisz o przyjaciołach, co dostaną prezenty, to z dumy od razu zapomnisz o trudach-um!
+**Zielony Gnom:** Racja-um, racja-um!
+Gnomy szły ku nam, przekrzykując się nawzajem, aż spotkały się z nami wzrokiem i stanęły jak wryte.
+**Czerwony Gnom:** Czego się obijacie-um!
+**Zielony Gnom:** Zamiast tam plotkować, pomóżcie-um! Tym razem jest dużo… a paru przywieźliśmy żywcem-um!
+Wydawało mi się, że worki na saniach się poruszają.
+Jakby coś… próbowało się wyrwać na zewnątrz…
+**Dante:** To chyba nie…
+**Heathcliff:** Ej, łap za broń…
+**Don Quixote:** Czemu masz taką poważną minę? Oni jeno pilnie pracu…
+**???:** J-jest tam ktoś?! Ratunku! Wyciągnijcie mnie stąd!!!
+**Czerwony Gnom:** Um!!! Radosny i wesoły dzień-um! Ten tu chyba świeżutki-um!
+**Don Quixote:** T-to niemożliwe…
+**Czarny Gnom:** Ale tamci… to chyba ludzie-um!
+**Zielony Gnom:** Brygadzista Dodoru ich złapał-um…? Skąd wytrzasnął ludzi w tak dobrym stanie-um?
+**Don Quixote:** Wy… czyżby…
+**Dodoru:** Ojej~
+Gdy Don Quixote stała osłupiała, od innych drzwi dobiegł znajomy głos.
+**Dodoru:** Dodoru dał plamę-um. To miało iść do innego magazynu-um!
+**Dodoru:** Proszę się nie przejmować-um. To tylko taka zabawa nas, gnomów-um. Nic nie znaczy-um!
+**Don Quixote:** Szanowny Dodoru.
+**Dodoru:** Dodoru słucha-um.
+**Don Quixote:** Co jest w tych workach?
+**Dodoru:** Ot, materiał na prezenty-um!! A tak w ogóle, jaśnie pani Don Quixote. Przygotowałem te eleganckie stroje, o które pani prosiła-um! Może od razu pójdziemy przymierzyć…
+**Don Quixote:** Ten materiał! Co to jest?!
+**Dodoru:** Um!!! Dodoru ma dość kłamania-um! To ludzie, ludzie-um! Tacy sami ludzie jak wy!
+**Dodoru:** Wy tam! Mówiłem, wychodząc, żeby to wstawić do innego magazynu-um, czy nie mówiłem-um?!!!
+**Dodoru:** Chcecie, żeby sąsiedzi, co tak czekają na zabawki z naszej fabryki, dostali w paczce same rozczarowania-um?!
+**Zielony Gnom:** Ach… przepraszam-um…
+**Dodoru:** Kheeum~! A tak obiecywałem dyrektorowi fabryki, że będzie zachwycony-um!
+**Dante:** Haa…
+Chyba mi odbiło.
+Trzeba było nie kombinować. I patrz, co z tego wyszło.
+**Heathcliff:** Myślę dokładnie to samo co ty, więc…
+**Heathcliff:** Zamiast tak wzdychać, pomyśl lepiej jeszcze raz, jak się bić. Jasne?
+…No tak. Wzdychaniem i siedzeniem z założonymi rękami rzadko kiedy cokolwiek się załatwiało.
+**Dante:** …Jasne.
+**Dodoru:** Wszyscy wyciągać narzędzia-um! Świeżutki towar prosto od rolnika-um!!!
+**Heathcliff:** No dalej! Chodźcie tu, wy kurduplowate potwory!
 
 *— Po walce —*
 
-**Heathcliff:** Tsk... These were some fierce sods...
-**Don Quixote:** The fault lies with me…
-The light of confidence had completely faded from Don Quixote's face. So did her enthusiastic voice.
-**Dante:** No... I should've thought this plan through.
-Well… if we were to find someone to blame, the biggest fault would lie with me, the Manager. Maybe I should've turned around the moment I sensed that something was off.
-**Don Quixote:** …Ah! Alas!
-With that, Don Quixote marched toward the now abandoned sleigh.
-**Don Quixote:** T-this is...
-Several mutilated bodies tumbled to the ground as soon as Don Quixote undid the knot tying the sack.
-**Heathcliff:** Damnit... I was afraid that this was what we'd find inside the sack.
-There were a total of seven or so people in the sack, but they were all missing a few limbs. They were barely breathing… and some of them had already perished.
-**Dante:** I've never seen their style of clothing before. Looks like we're pretty far from where we were.
-I've seen similarly worn and torn clothing in the Backstreets, but the clothing they wore was of materials and styles that I'd not seen before. The Backdoor must've sent us pretty far.
-Faust did tell me that each district within the City had different cultures and such, so...
-**Heathcliff:** Doesn't really matter, does it? They'll all die soon, and it's not like you can turn the clock for them… Let's just get back to the Bus.
-**Don Quixote:** Nay! Here! This person here is intact!
-**Don Quixote:** Hark! Get a hold of thyself! Art thou the one who requested our help earlier?!
-**???:** Cough! Gah, haah…
-**???:** W-who are you?
+**Heathcliff:** Tsk… Te gnoje naprawdę rzucały się, jakby chciały zabić…
+**Don Quixote:** To moja wina…
+Don Quixote mówiła cicho, z twarzą zupełnie zgaszoną, jakby chciała zapaść się pod ziemię.
+**Dante:** Nie… To ja powinienem był lepiej to przemyśleć.
+Cóż… jeśli szukać winnych, to największa wina leży chyba po mojej stronie, Kierownika. Może trzeba było zawrócić, gdy tylko coś wydało mi się podejrzane.
+**Don Quixote:** Ach… Ale przecież!
+Ledwie to wykrzyknęła, Don Quixote żwawo pobiegła do sań.
+**Don Quixote:** C-cóż to…
+Gdy rozwiązała sznur wielkiego worka i rozchyliła go, wysypali się z niego zmasakrowani ludzie.
+**Heathcliff:** Cholera… Spodziewałem się tego, ale wolałbym tego nie oglądać.
+Było ich dobrych siedmioro, ale tylko nieliczni mieli wszystkie kończyny. Jedni ledwie oddychali… inni już nie.
+**Dante:** Pierwszy raz widzę ludzi tak ubranych. Chyba jesteśmy dalej niż tam, skąd przyszliśmy.
+Wytarte, brudne ubrania widywałem i w Zaułkach, ale te wyglądały obco, z innego materiału i w innym kroju. Chyba Tylne Drzwi zaprowadziły nas bardzo daleko.
+Faust mówiła mi przecież, że nawet w obrębie Miasta każdy dystrykt ma trochę inną kulturę…
+**Heathcliff:** Co mnie to… Oni też zaraz wykitują. Przecież nie cofniesz im czasu… Wracajmy już.
+**Don Quixote:** Nie! Tu! Ta osoba wydaje się cała!
+**Don Quixote:** Hejże! Ocknij się! Czy to twój głos wzywał pomocy?!
+**???:** Khe, khe, ach, haa…
+**???:** K-kim… państwo są?
 
-### Etap 4 · Prezenty Potworów
+### Etap 4 · Prezenty potworów
 
-*Miejsce: Salon Fabryki Prezentów*
+*Miejsce: Fabryka prezentów - salon*
 
-> Z worka spoczywającego na saniach wypadło małe dziecko oraz kilkoro okaleczonych ludzi.
-> Wygląda na to, że zostali tu uprowadzeni… Co tu się właściwie dzieje?
-
-*— Przed walką —*
-
-#### Gift Factory Reception Hall
-
-**???:** Your clothes are all weird-looking... I guess you're not from the village...?
-The child was dressed in torn and faded clothing. From the way she looked at us, I could tell that she found us rather fascinating. She soon woke up from her momentary shock.
-**???:** A-anyways, thank you for saving me…
-**Crayon** (*???*): My name's Crayon. And… huhh?!
-**Crayon:** C-Clockwork Teeth?!
-The kid pointed at me and backed away in terror.
-**Heathcliff:** The hell are you talking about? That's Clockhead.
-**Dante:** My name's Dante...
-**Crayon:** Clock…head? But I-I heard that the Clockwork Teeth look like… Clocks…
-**Crayon:** I guess I also heard that they don't show up this high…
-**Crayon:** I've never seen a monster like that before, though…
-**Don Quixote:** Aha! But they are not a monster! This is none other than our very own Manager Esquire!
-**Dante:** Thanks for the intro, I guess...
-**Crayon:** But I can't hear anything but the tick-tocking of the clock…
-**Don Quixote:** Well, Manager Esquire has their reasons. … Art thou unharmed?
-**Crayon:** Yeah...
-**Crayon:** Looks like the other people who were dragged here with me weren't so lucky, though...
-The child looks at the mutilated corpses with a despondent look on her face. Don Quixote casts a sympathetic gaze.
-**Don Quixote:** So they were all… neighbors from thy village.
-**Crayon:** Yeah… B-but! Our village will soon send the Hunters to save us!
-**Crayon:** As long as they can get here, they can…
-**Dante:** Hunters?
-I wasn't sure what exactly she was talking about, so I was about to ask her what she meant…
-Tssssssssss!
-… but this reception hall—storage room—suddenly began to fill with gas of unknown origin.
-**Heathcliff:** What's this now?!
-**Don Quixote:** Hup… Quick, hold thy breathing!
-An odd plume of gas, its hue red and green… begins to fill the room.
-**Crayon:** T-this gas… it's the same gas from when… I was… kidna…
-The three of them, including Crayon, passed out and slumped to the floor.
-Yeah, something like this has happened before. When we walked right into a room full of toxic gas… which killed everyone…
-**Don Quixote:** Mmmh… mm…
-Looks like this gas only knocked them out, though. That's a relief, at least.
-Guess I should consider myself lucky… that my clock head isn't affected by these things.
-Crreeeak…
-**Dante:** I-I gotta hide.
-As soon as I hid myself in a corner, a crowd of gnomes rushed through the same door Dodoru came in from.
-**Dante:** Gas masks… So they used sleeping gas on us.
-**Leafy Gnome** (*Gift Factory*): Ome!!! Is that all that's left of manager Dodoru-ome?
-**Cherry Gnome** (*Gift Factory*): Ome!! All that talk of snaggin' three top-notch raw materials… and now look at him-ome! A pile of meat-ome!
-**Cherry Gnome:** Omme!! One-ome, two-ome, three-ome... All accounted for, I suppose-ome!
-**Leafy Gnome:** They're all fast asleep with the sleepy powder, so don't you all worry yourselves about harming the good-omes.
-**Cherry Gnome:** Well, well! Let's move the good-omes!
-They picked up Don Quixote, Heathcliff, and Crayon one by one and loaded them onto the sleigh.
-With that, they left... closing the door behind them.
-And through it all... I couldn't do anything but watch.
-**Dante:** Right... Looks like this is my time to shine. I'll rescue the three of them.
-... No way. I should've listened when Ishmael offered to teach me self-defense...
-**Dante:** Haah... What do I do?
-This harsh truth dawns on me every time we face total annihilation. The truth that, on my own, I am completely useless.
-If they were with us, I could at least bring them back... But none of the Sinners are here with me. What good am I without them?
-**Dante:** ... It's a miracle that I managed to survive this far...
-**Ishmael:** Miracle? What miracle? Come on, get a hold of yourself.
-**Dante:** Great. Now I'm hearing things...
-**Sinclair:** You're not hearing things, Manager! We're really here!
-**Rodion:** Do you even know what a mess it was up there when we realized that the three of you just vanished into thin air?!
-I bolted up and looked toward the voice. There, I saw another door...
-... and from it, the rest of the Sinners appeared one by one.
-**Dante:** Guys...
-**Leafy Gnome:** Oh boy, looks like I forgot about that slightly spoiled ingredi...ent...ome...?
-**Faust:** I will inquire about this incident later, Dante.
-**Faust:** For now, command us in this battle.
-
-### Etap 5 · Wzruszające Spotkanie
-
-*Miejsce: Sortownia Prezentów*
-
-> Gdy Heathcliff i Don Quixote padli nieprzytomni, a moje życie zawisło na włosku, ocalili mnie nadbiegający Grzesznicy.
-> Nigdzie jednak… nie widać dwójki uśpionej gazem.
+> Z worka na saniach wypadła mała dziewczynka i wielu okaleczonych ludzi.
+> Chyba ich tu porwano, ale co się właściwie stało?
 
 *— Przed walką —*
 
-#### Gift Factory Reception Hall
+#### Fabryka prezentów - salon
 
-**Dante:** Thanks, everyone... How did you find me?
-**Yi Sang:** We entered via the Backdoor.
-**Faust:** Your signals were no longer detected from within the bus's premises.
-**Yi Sang:** Then, every Sinner was immediately summoned from their respective rooms for the search.
-**Rodion:** And so soon after our break started... Dante, let's try to not do anything like this again, hmm~?
-**Outis:** Even if you are the Executive Manager... rogue behavior such as this poses too great a risk. Please be wary of that.
-**Dante:** I'm sorry... S-so how did you guys find us?
-**Yi Sang:** ... I have deduced it.
-**Yi Sang:** As of late, Heathcliff was in a constant state of uneasiness. Considering the nature of our circumstances, I conjectured that there was aught that he had to do before our arrival at T Corp.
-**Yi Sang:** On the day in which the Backdoor volatility siren echoed, Don Quixote made a relatively delayed return to the Backdoor.
-**Yi Sang:** And, come the next day, she requested from me and Miss Faust an encyclopedia of common symbols used in the City.
-**Faust:** Yes. So Faust lent her a few volumes.
-**Yi Sang:** Ever since receiving the volumes, Miss Don Quixote sat next to me and perused the pages with a rather enthusiastic expression on her countenance. Although I could not converse with her on account of my... conditions...
-**Yi Sang:** ... I do recollect that the following words were repeatedly uttered. Cosplay, costumes, sack...
-**Yi Sang:** In summation, I surmised that Miss Don Quixote witnessed a series of symbols that caught her attention when the siren blared...
-**Faust:** ... and Faust was aware of the door on which those symbols were drawn. Based on that information, the Sinners were able to find their way here.
-**Meursault:** We engaged several entities of the corridor on our path to this door.
-**Rodion:** Good thing we only ran into weaklings, though~
-**Faust:** An irreversible death of a Sinner could have occurred in the process.
-**Dante:** Um...
-**Faust:** Do you understand? Engaging hostile forces in your absence carries an exceedingly high level of risk.
-**Meursault:** We could have been lost forever in some corner of the corridors as bodies, never to be revived nor retrieved.
-**Outis:** Please comprehend the weight of your responsibilities and the risks your independent action carries.
-**Outis:** You must survive, Executive Manager. No matter what.
-**Outis:** ... Do I make myself clear?
-I've never seen Outis look at me like that. Her gaze was cold and ruthless.
-**Faust:** Your survival was a lucky coincidence, Dante. The sequence of those symbols... are not supposed to be interpreted in such a haphazard manner.
-**Dante:** I'm really sorry... I don't know what else to say.
-**Faust:** ... I believe that is enough. But...
-**Ryōshū:** N.D.Q.
-**Ishmael:** Yeah. Don Quixote, Heathcliff... where'd the pair run off to?
-**Dante:** Oh, that's...
-I told them exactly how the events transpired.
-**Gregor:** Seriously, how'd ya three even manage to survive this far?
-**Gregor:** All right, Manager Bud. I'm sure you've heard enough from the others, so I won't say more. But where exactly are we?
-**Outis:** Hey, which district is this? This cold... we must be somewhere in one of the northern districts of the City. Or...
-**Faust:** We are not in the City.
-**Gregor:** ... What do you mean?
-**Faust:** I mean that we are not in the City. Those intelligent organisms, called gnomes, are part of a species surviving in the Outskirts.
-**Faust:** Commonly known as monsters of the Outskirts.
-**Rodion:** Eugh... Monsters again? After all that we faced at the Lake?
-**Dante:** They weren't exactly like the Whales, though. We could communicate with the gnomes. They were just like people... except smaller.
-**Ishmael:** So we're in a completely different region of the Outskirts... I would have liked to explore the area if the circumstances permitted. Look, this structure seems to have been custom-built for the gnomes, considering how small everything is here.
-**Hong Lu:** If this is the Outskirts... We can go back, right?
-**Faust:** As long as the door we entered through remains open, yes.
-**Meursault:** It is open. For now.
-**Sinclair:** What if it... closes?
-**Faust:** Then, an unexpected journey begins. We will have to trek the distance from the Outskirts back to the City, which will be a significant endeavor in both time and effort.
-**Dante:** Isn't that a bit dangerou—
-**Shadowy Gnome** (*Gift Factory*): Where's this sound coming from-ome... Eh?
-**Cherry Gnome** (*Gift Factory*): 'Ome!! I struck gold-ome! Get your tool-omes!!!
-**Yi Sang:** Dante, come hither to the back of the line.
-The door slammed open, and gnomes began flooding into the room. We prepared ourselves for battle.
+**???:** Państwo dziwnie się ubierają… To chyba nie państwo z wioski…
+Dziewczynka w obszarpanym ubraniu przyglądała nam się po kolei, jakby zobaczyła coś niezwykłego, a potem nagle się otrząsnęła i mówiła dalej.
+**???:** W-w każdym razie dziękuję za ratunek…
+**Kredka** (*???*): Mam na imię Crayon. A… ach?!
+**Kredka:** N-Nakręcane Zęby?!
+Mała wskazała mnie palcem i cofnęła się przerażona.
+**Heathcliff:** Co ty bredzisz? To jest Zegarowy Łeb.
+**Dante:** Mam na imię Dante…
+**Kredka:** Ach… Zegarowy… Łeb? A-ale słyszałam, że Nakręcane Zęby wyglądają jak zegar…
+**Kredka:** W sumie… mówili, że Nakręcane Zęby żyją dużo niżej niż tutaj…
+**Kredka:** To w takim razie… jakiś potwór, którego jeszcze nie widziałam…
+**Don Quixote:** To nie żaden potwór! To nasz wspaniały Mości Kierownik!
+**Dante:** Dzięki, że chociaż tak mówisz…
+**Kredka:** Ale… słychać tylko takie tykanie…
+**Don Quixote:** Ma ku temu swoje powody… W każdym razie, czyś cała?
+**Kredka:** Tak…
+**Kredka:** Ale ci, których ze mną przywlekli… chyba nie…
+Don Quixote ze współczuciem patrzy na dziewczynkę, która blada jak ściana wpatruje się w rozrzucone wokół zwłoki.
+**Don Quixote:** Ci tutaj… to wszystko twoi sąsiedzi z wioski?
+**Kredka:** Tak… A-ale! Nasza wioska zaraz przyśle Łowców!
+**Kredka:** Jak tylko przyjdą, jakoś stąd…
+**Dante:** Łowców?
+Usłyszałem nieznane słowo i już miałem dopytać…
+Pssssssss!
+W tej samej chwili gdzieś w tym pomieszczeniu, ni to salonie, ni to magazynie, zaczął się gwałtownie rozchodzić gaz.
+**Heathcliff:** A to znowu co?!
+**Don Quixote:** Ugh… Z-zakryjcie nos i usta!
+Dziwny gaz, mieszanina czerwieni i zieleni, wypełnia pomieszczenie.
+**Kredka:** Ten dym… jest taki sam… jak wtedy, gdy mnie… porwa…
+Wkrótce cała trójka, łącznie z Crayon, straciła przytomność i osunęła się na ziemię.
+Tak, już kiedyś coś takiego się zdarzyło. Wypłynął gaz… i wszyscy padli martwi…
+**Don Quixote:** Mmm… mm…
+Na szczęście tym razem to chyba nie zabójczy gaz, tylko usypiający.
+Czy mam się cieszyć, że dzięki zegarowej głowie takie rzeczy na mnie nie działają?
+Skrzyyyp…
+**Dante:** M-muszę się na razie schować…
+Ledwie w pośpiechu ukryłem się gdzieś w kącie, przez drzwi, którymi wcześniej wszedł Dodoru, wsypała się gromada gnomów.
+**Dante:** Maski gazowe… To one wypuściły ten gaz.
+**Zielony Gnom** (*Fabryka prezentów*): Um!!! To przecież był brygadzista Dodoru-um?
+**Czerwony Gnom** (*Fabryka prezentów*): Uum!! Chwalił się na prawo i lewo, że przywiózł towar w dobrym stanie, a skończył tak marnie-um?
+**Czerwony Gnom:** Uuum!! Jeden, dwa… trzy. Liczba się zgadza-um!
+**Zielony Gnom:** Uśpiliśmy ich proszkiem nasennym, więc jakości nic nie grozi-um.
+**Czerwony Gnom:** No, no. Szybko przenosić-um!
+Kiedy ładowały Don Quixote, Heathcliffa i Crayon na sanie i wywoziły…
+…aż do chwili, gdy drzwi zamknęły się ze szczękiem…
+…nie zrobiłem absolutnie nic.
+**Dante:** Dobra, może teraz ja sam ruszę im na ratunek.
+Bzdura. Gdybym wiedział, że tak będzie, uczyłbym się chętniej, kiedy Ishmael proponowała mi lekcje samoobrony.
+**Dante:** Ha… Co ja mam zrobić.
+Ilekroć tracę wszystkich Grzeszników, dręczy mnie świadomość, że sam nie jestem w stanie nic zrobić.
+Ale wtedy przynajmniej mogłem ich wskrzesić… A teraz, gdy reszta Grzeszników została w autobusie, co ja właściwie mogę?
+**Dante:** Może to i tak cud, że udało mi się przeżyć aż dotąd…
+**Ishmael:** Jaki znowu cud? Niech się pan weźmie w garść.
+**Dante:** Teraz jeszcze słyszę głosy…
+**Sinclair:** To nie żadne głosy! Kierowniku! Przyszliśmy!
+**Rodion:** Ale była afera, jak się okazało, że wasza trójka nagle zniknęła! Pierwszy raz od dawna się nie nudziłam, ale…
+Poderwałem głowę i odwróciłem się w stronę miłych memu sercu głosów. Były tam inne drzwi…
+…a z nich jeden po drugim wychodzili Grzesznicy, których potajemnie zostawiliśmy.
+**Dante:** Ludzie…
+**Zielony Gnom:** Ojej~ Ten mniej świeży towar zostawiłem… tu… um?
+**Faust:** Pytania o to zamieszanie odłóżmy na później, Dante.
+**Faust:** Na razie proszę o rozkazy bojowe.
+
+### Etap 5 · Wzruszające spotkanie
+
+*Miejsce: Sortownia prezentów*
+
+> Heathcliff i Don Quixote padli, sytuacja była beznadziejna, ale uszedłem z życiem dzięki Grzesznikom, którzy po mnie przyszli.
+> Tylko że… nigdzie nie widać dwójki, którą powalił gaz.
+
+*— Przed walką —*
+
+#### Fabryka prezentów - salon
+
+**Dante:** Dzięki… wam wszystkim… Ale jak wy się tu dostaliście?
+**Yi Sang:** Przez Tylne Drzwi.
+**Faust:** W autobusie przestaliśmy wykrywać sygnały trzech osób, w tym Kierownika.
+**Yi Sang:** Natychmiast wszczęto poszukiwania z udziałem wszystkich Grzeszników.
+**Rodion:** Ledwie parę minut temu kazałeś nam iść odpocząć… Tak nie można, Dante~
+**Outis:** Nawet w przypadku Kierownika takie samowolne działanie niesie ogromne ryzyko… Proszę na to uważać.
+**Dante:** Przepraszam… A s-skąd wiedzieliście, że tu jesteśmy?
+**Yi Sang:** …Domyśliłem się.
+**Yi Sang:** Pan Heathcliff przez cały czas był niespokojny. Biorąc pod uwagę okoliczności, zdało mi się, że musi coś przygotować, nim dotrzemy do T Corp.
+**Yi Sang:** Panna Don Quixote w dniu, gdy w autobusie zawył alarm, wróciła za Tylne Drzwi nieco później.
+**Yi Sang:** A nazajutrz poprosiła mnie i pannę Faust o książkę objaśniającą znaki powszechnie używane w Mieście.
+**Faust:** Tak, Faust wypożyczyła jej kilka tomów.
+**Yi Sang:** Panna Don Quixote cały czas czytała ją przy mnie, przerzucając kartki z przejętą miną. Nie czułem się najlepiej, więc nie zagadnąłem jej, ale…
+**Yi Sang:** Wciąż mruczała pod nosem słowa: cosplay, strój, worek…
+**Yi Sang:** Zebrawszy to wszystko, wywnioskowałem, że panna Don Quixote znalazła w alarmie autobusu jakiś kuszący ją znak…
+**Faust:** Faust wiedziała, gdzie są drzwi, więc w rezultacie zdołaliśmy dotrzeć do tego miejsca.
+**Meursault:** Po drodze do drzwi stoczyliśmy walkę z istotami z korytarza.
+**Rodion:** Całe szczęście, że to były same płotki~
+**Faust:** Gdyby w takiej sytuacji któryś z Grzeszników zginął, moglibyśmy stracić go bezpowrotnie.
+**Dante:** Hm…
+**Faust:** Czy pan rozumie? Walka bez Kierownika jest dla nas skrajnie niebezpieczna.
+**Meursault:** Moglibyśmy zostać w jakimś zakątku korytarza jako zwłoki i nigdy nie powrócić do życia.
+**Outis:** Chciałabym, by Kierownik dobrze zapamiętał, jak wielkie ryzyko niesie jego samowolne działanie i jak wielka spoczywa na nim odpowiedzialność.
+**Outis:** Kierownik musi przeżyć. Za wszelką cenę.
+**Outis:** …Czy to jasne?
+Outis patrzyła na mnie tak lodowato, jak jeszcze nigdy.
+**Faust:** Tym razem miał pan szczęście, Dante. Poza tym takiego ciągu znaków w ogóle nie da się odczytać, zgadując na chybił trafił.
+**Dante:** Nie wiem, co powiedzieć… Naprawdę przepraszam.
+**Faust:** …Na tym poprzestańmy. Ważniejsze, że…
+**Ryōshū:** B. D. Q.
+**Ishmael:** No właśnie. Don Quixote, Heathcliff… gdzie się podziała ta dwójka?
+**Dante:** Ach, bo…
+…Opowiedziałem zgodnie z prawdą, co się działo.
+**Gregor:** Cud, że w ogóle żyjecie…
+**Gregor:** Szefie, pewnie już się nasłuchałeś, więc nie będę dokładał. Gdzie my w ogóle jesteśmy?
+**Outis:** Hej, w którym dystrykcie Miasta jesteśmy? Sądząc po tym chłodzie, gdzieś na północy? Albo…
+**Faust:** To nie jest Miasto.
+**Gregor:** …Że jak?
+**Faust:** Dokładnie tak, jak brzmi. Te leżące tam istoty rozumne zwane “gnomami” żyją na Peryferiach.
+**Faust:** To tak zwane potwory z Peryferii.
+**Rodion:** Ech… Na jeziorze się do znudzenia nawalczyliśmy, a tu znowu potwory…?
+**Dante:** Ale to nie było to samo co z wielorybami. Dało się z nimi rozmawiać… Wyglądały po prostu jak mali ludzie.
+**Ishmael:** Inne rejony Peryferii i inne istoty… Gdyby nie te okoliczności, chętnie bym to zbadała. Ale wygląda na to, że całą tę budowlę zaprojektowano na wzrost gnomów.
+**Hong Lu:** Skoro to Peryferie… to możemy wrócić tą samą drogą, prawda?
+**Faust:** Jeśli tylko drzwi, którymi weszliśmy, się nie zamkną.
+**Meursault:** Na razie są otwarte.
+**Sinclair:** A jeśli… jeśli się zamkną?
+**Faust:** Wtedy zacznie się nieoczekiwana podróż. Trzeba będzie samemu wracać z Peryferii do Miasta, więc będzie to bardzo długa wędrówka.
+**Dante:** To byłoby dość niebezpie…
+**Czarny Gnom** (*Fabryka prezentów*): Coś tu ciągle hałasuje-um… Ojej?
+**Czerwony Gnom** (*Fabryka prezentów*): Um!! Tu chodzi żyła złota-um! Wszyscy brać narzędzia i biegiem tutaj-um!!!
+**Yi Sang:** Dante, proszę stanąć tutaj, z tyłu.
+…Przez szeroko otwarte drzwi wlała się gromada gnomów, a my znów chwyciliśmy za broń.
 
 *— Po walce —*
 
-**Ishmael:** I can see their similarities with humans... but they certainly aren't humans.
-**Ishmael:** Except for their odd verbal quirk, these monsters are impressively communicative—I don't even know if they should be categorized as 'monsters'.
-**Faust:** The definition is often arbitrary. Some may call them monsters, yet others may call them members of a different, sentient, race.
-**Ishmael:** Hmm...
-**Outis:** You always say the right things at the right time, Executive Manager.
-**Meursault:** Exploring the Outskirts area will carry higher risks than our usual operation grounds. To ensure the Manager's safety, we must first establish a more structured plan—
-Boom!
+**Ishmael:** Mają w sobie coś ludzkiego… ale jednak to nie ludzie, te całe gnomy.
+**Ishmael:** Poza tym dziwnym sposobem mówienia… potwór, z którym tak dobrze się rozmawia… Czy w ogóle można to nazwać potworem?
+**Faust:** To kwestia definicji. Jedni powiedzą “potwór”, inni “odrębny gatunek”.
+**Ishmael:** Hmm…
+**Dante:** Takie analizy są ciekawe, ale najpierw chyba trzeba znaleźć Heathcliffa i Don Quixote.
+**Outis:** I dziś, jak zawsze, Kierownik raczy mówić same słuszne rzeczy.
+**Meursault:** Peryferie są bardziej niebezpieczne niż miejsca naszych zwykłych operacji. Aby zapewnić Kierownikowi bezpieczeństwo, potrzeba bardziej systematycznego planu…
+Łup!
 
-#### Gift Factory Packaging Line
+#### Fabryka prezentów - linia pakowania
 
-**Ishmael:** Well, I'd say the easiest answer would be to leave the two of them. But the easiest path isn't always the right one.
-Ishmael kicked open the door the gnomes rushed in from.
-**Ishmael:** Come on, let's go. We'll protect the Manager and save Heathcliff and Don Quixote.
+**Ishmael:** Cóż, najprościej byłoby zostawić tę dwójkę i iść, ale to nie jest najlepsze wyjście.
+Ishmael powiedziała to, wykopując drzwi, którymi weszły gnomy.
+**Ishmael:** Idziemy. Ochronimy Kierownika i uratujemy tamtych dwoje, i po sprawie.
 
-### Etap 8 · Komu Pakują Prezenty
+### Etap 8 · Komu gnomy pakują prezenty
 
-*Miejsce: Hala Zbiorcza Prezentów*
+*Miejsce: Hala zbiorcza prezentów*
 
-> Fabryka okazała się znacznie większa i bardziej zawiła, niż przypuszczaliśmy. Dla kogo i po co właściwie powstają te prezenty?
-
-*— Przed walką —*
-
-#### Gift Factory Collection Line
-
-**Rodion:** So now that I've had some time to look around out here...
-**Yi Sang:** This facility appears to be... a gift factory.
-**Hong Lu:** I see... so there are factories like these that produce gifts.
-**Sinclair:** ... Christmas decorations everywhere...
-**Sinclair:** ... There's still some time until Christmas, though.
-Sinclair looked to the ground with a somber expression.
-... I didn't need to ask to know how he was feeling.
-**Hong Lu:** I wonder if monsters exchange gifts with each other?
-**Gregor:** They didn't seem like the most hospitable sort.
-**Meursault:** There is a possibility that they may be contractors to one of the Wings in the City.
-**Dante:** ......
-I wanted to say 'no chance', but... the City and the Wings that we've experienced so far were...
-**Dante:** Yeah, I can see that.
-... Yeah. There was a non-zero chance of that being the case.
-
-*— Po walce —*
-
-After spending some time battling gnomes and trashing the gift factory...
-... we soon realized that the 'gifts' the conveyor belts were moving weren't your average gifts.
-**Rodion:** Is that... a foot? Is that a sign with the drawing of a foot? What's that doing there?
-**Yi Sang:** This one... is adorned with a depiction of an eyeball.
-**Faust:** These gifts appear to be made from materials that do not normally go into building these items.
-**Faust:** Their shapes are of teddy bears. Crayon boxes. Toy trains...
-**Faust:** But they have an abnormally high concentration of protein and phosphorous.
-**Faust:** However, the decorations and the lights are made of proper materials. They must have salvaged the wastes expelled from the City.
-**Ryōshū:** It's obvious. G.M.F.H.
-**Sinclair:** Gifts made from humans...
-**Rodion:** Haah... more stuff made from human sacrifice? I guess the Outskirts isn't so different from the City, huh?
-**Ishmael:** What's really concerning is... who are these gifts for?
-**Sinclair:** Who... in their right mind would want anything like these?
-**Rodion:** Who knows. Rich folks with screwed-up perversions? Maybe that's who they're for.
-**Hong Lu:** Uh... so...
-**Hong Lu:** If they're making gifts out of people... Heathcliff and Don Quixote... will the gnomes turn them into gifts, too?
-**Dante:** ... I do recall them saying something about... locally produced materials...?!
-**Yi Sang:** Then we must move with haste.
-**Meursault:** I have discovered a location with a high probability of their presence. Presuming that they haven't been turned into gifts yet.
-After a long silence, Meursault spoke up. He pointed in a direction.
-**Meursault:** There. The placard says 'Gift Assembly'.
-
-### Etap 10 · Prezent Wykuty z Nienawiści
-
-*Miejsce: Wytwórnia Prezentów*
-
-> Wskazane przez Meursaulta miejsce okazało się linią produkcyjną prezentów. Widok podarków tłoczonych z porwanych „surowców” był wstrząsający.
-> Co gorsza, odnaleziona wreszcie dwójka Grzeszników lada chwila sama miała stać się prezentami…
+> Fabryka okazała się większa i bardziej zawiła, niż myślałem. Dla kogo i po co oni właściwie robią te prezenty?
 
 *— Przed walką —*
 
-#### Gift Factory Collection Line
+#### Fabryka prezentów - linia zbiorcza
 
-**Ryōshū:** Heh. A rather high-pitched S.O.S. It's always a good indicator of wonderful happenings.
-**Sinclair:** Can you not giggle about sounds of screaming, please...?!
-**Meursault:** I am familiar with this tone. The decibel range of this screaming is an exact match with Don Quixote's.
-**Outis:** Wait. We have yet to conduct a threat assessment of the combat area. That area appears to be a closed-off space, which means—
-**Yi Sang:** Outis. Were Heathcliff with us, he would have said as such.
-**Outis:** Said what?
-**Dante:** How bloody frustrating. Quit whinging, pick up your tools, and get crackin'!
-**Ishmael:** Heh, that was pretty close.
-Ishmael soon blasted the door open with a powerful kick.
-Meanwhile...
-
-#### Gift Assembly
-
-**Heathcliff:** AAAHHH! Where the bloody hell are we?! Why am I tied up?!
-**Don Quixote:** I regretfully say unto thee, that we are... quite screwed...
-**Don Quixote:** Forsooth, we are fated to become toys in that hydraulic press...
-**Don Quixote:** It appears that, when the time cometh, I shall be turned into a roly-poly toy myself... That riseth with every fall... Agh...
-**Heathcliff:** Oi! Shut your trap and do something! We've got to get out of these binds!
-**Don Quixote:** Sir Heathcliff, I apologize profusely...! 'Tis true that there was the tiniest bit of selfishness within me that I wished to procure the Red Sack cosplay set for myself... However...
-**Don Quixote:** ... 'twas no lie that I wished to find thee an impeccable outfit!
-**Heathcliff:** You little shite, I knew that this was going to happen. Once I'm out these binds, I'll...
-**Don Quixote:** Sob... at least thou shall become an elaborate pocket watch...
-**Heathcliff:** Augh...! Damn clocks, again...?!
-**Crayon** (*???*): I-I think they're going to turn me into a box of color pencils... Sob... twenty-four vibrant natural colors, or so it says...
-**Cherry Gnome** (*Gift Factory*): We've not seen living raw materials in a while-ome!
-**Shadowy Gnome** (*Gift Factory*): But they're a bit loud-ome. Can you see if my ears are bleeding-ome?
-**Leafy Gnome** (*Gift Factory*): Ome! The more they scream, the happier our recipients will be-ome!
-**Cherry Gnome:** Ome, ome! Then let's get cutting-ome!
-Boom!
-**Sinclair:** Heathcliff! Don Quixote! Ah, what a relief...! They've not been turned into gifts yet!
-**Ryōshū:** *Whistle* Quite cozy in here.
-**Don Quixote:** Everyone...!
-**Heathcliff:** H-how...
-**Dante:** We're here for you, Heathcliff.
-**Heathcliff:** Clockhead...!
-**Heathcliff:** Damnit, didn't think I'd ever be this glad to see your mug...
-Looks like we got here in the nick of time. Heathcliff was about to be shoved into the gift-making hydraulic machine press.
-**Yi Sang:** I have hewn your straps. Descend!
-**Heathcliff:** Look. I'm not the type to wear my heart on my sleeve. But after you lot saved me from getting turned into a pocket watch, I have to say it. Tha—
-**Outis:** You absolute idiots! You two had ONE job, to remain by the Executive Manager's side! Yet you let yourselves be captured like this?!
-**Heathcliff:** ... You know what? Forget it.
-**Ishmael:** Right. Get a hold of yourself, you two.
-**Ishmael:** Manager... what now?
-**Dante:** Well... we've got to trash this place. Come on. Get ready to wear your Identities.
+**Rodion:** Jak się tak rozejrzeć… to coś mi tu…
+**Yi Sang:** Fabryka… zda się. Czyżby wyrabiano tu prezenty?
+**Hong Lu:** No proszę, czyli są też fabryki, które robią prezenty od podstaw.
+**Sinclair:** …I wszędzie pełno świątecznych ozdób.
+**Sinclair:** A przecież do Świąt zostało jeszcze… trochę czasu.
+Sinclair wpatrywał się w podłogę z bardzo posępną miną.
+…Nie musiałem pytać, by się domyślić, o czym myśli.
+**Hong Lu:** Może potwory też dają sobie nawzajem prezenty na Święta?
+**Gregor:** Jakoś nie wyglądały mi na takie miłe.
+**Meursault:** Istnieje też możliwość, że któreś ze Skrzydeł w Mieście zleciło produkcję podwykonawcy z Peryferii.
+**Dante:** …
+Chciałem powiedzieć, że to absurd, ale kiedy pomyślałem, jakie było Miasto, przez które przejechaliśmy, i jakie były Skrzydła…
+**Dante:** Kto wie, może i tak.
+Naszła mnie myśl, że to wcale niewykluczone.
 
 *— Po walce —*
 
-**Outis:** …….
-After we defeated the horde of gnomes...
-Don Quixote and Heathcliff fell to their knees before everyone.
-I also knelt down, feeling like I should be down there with them... but Outis tightly pulled me to the side.
-**Dante:** Mm... I feel bad for those two.
-**Don Quixote:** ... I am ready... Commence, Lady Outis...
-**Outis:** You absolute buffoons... How did you ever think that this was going to turn out okay?
-**Outis:** Are you even aware of the risks Executive Manager took to get here? How worried they were about you two?!
-**Heathcliff:** Well, actually, Clockhead was in on it from the sta—
-**Outis:** Silence!
-**Outis:** Do not refer to the Executive Manager with such derogatory language! Insolent fool!
-**Don Quixote:** Heeaugh! 'Twas mine fault! 'Twas mine fault!
-**Meursault:** My mother used to scold me like this in my youth.
-Outis did not seem to slow down at all with her stern scoldings...
-And the pair fell completely silent, their heads hung low.
-... I decided to wander away from this scene. This guilty conscience was too much for me to bear.
-**Dante:** ... Is Crayon doing okay...?
-**Faust:** Yes. She merely lost her consciousness from exposure to excessive degree of psychological shock.
-**Yi Sang:** How did you find yourself at a place such as this?
-**Ishmael:** You are... a human, right? And we're really in the Outskirts?
-Crayon initially appeared somewhat taken back from the deluge of questions. But she soon began to open up.
-**Crayon** (*???*): So... you're really from the City.
-**Crayon:** I'm from Cloud Town. It's a village on the north side of the Outskirts.
-**Gregor:** Are there a lot of... monsters like those gnomes out here? That can speak?
-**Crayon:** Yeah. There are many more monsters out here other than the gnomes. I've seen a few of them myself, but... the village elders told me about the rest.
-**Crayon:** Our village was built to keep the monsters out. To keep us safe.
-**Crayon:** If this didn't happen... we'd all be preparing dinner back at the village by now...
-**Gregor:** So they raided your village.
-**Crayon:** Yeah... and they attacked us when the Hunters were gone. So...
-**Crayon:** We normally don't get raided by them around this time of year, so I thought we were safe... But they suddenly attacked us, rushing in on their sleighs...
-**Crayon:** Some of us tried to fight, but we didn't stand a chance. And... everyone that they killed... got shoved into the sacks on that sleigh.
-**Crayon:** I passed out from fright... and they thought I was dead, too. I got shoved into the sacks like the rest of the villagers.
-**Gregor:** Oh... We forced you to talk about something that couldn't have been easy to go through. I'm sorry.
-**Crayon:** N-no, it's okay... Can I... ask things, too?
-**Gregor:** Anything.
-**Crayon:** Is it right that crayon boxes in the City have 48 different colors? And they have gold and silver colored crayons, too?
-**Gregor:** Um... Probably...
-**Crayon:** And...
-**Crayon:** ... there's just people in the City, right? No... monsters like the gnomes that try to kill us, right?
-**Rodion:** Hmm... It's kinda hard to answer that, actually.
-**Crayon:** Sometimes, I'd climb a high hill to look at the City. I always saw pretty, colorful lights from up there... So colorful that I don't have enough colors in my crayon box to draw them all.
-**Crayon:** I wish I could live in the City. If I lived there, I'd never have to worry about getting attacked by monsters. I could live happily with all my neighbors...
-**Rodion:** ... You've really never been to the City, huh.
-**Ryōshū:** S.S.E.
-**Crayon:** I'm sorry...?
-**Ryōshū:** Same story everywhere. Doesn't matter where you are. Death always stalks us.
-**Crayon:** Woah... that was so cool! Can you say that again?
-**Dante:** Huh? That was cool...?
-**Crayon:** ... Oh! Uh, did you guys see anyone else nearby, by any chance?
-**Ishmael:** I don't think we ran into any other humans out here.
-**Crayon:** No... But he has to be here to save us...
-**Hong Lu:** Who do you mean?
-**Crayon:** The best Hunter of Cloud Town... If he was at the village, the gnomes wouldn't have...
-**Yi Sang:** It appears that, in the Outskirts, there are 'Hunters' who specialize in hunting monsters. Akin to Whalers of the Great Lake, that is.
-**Rodion:** But... Wait.
-**Rodion:** So if they're kidnapping and killing humans for these gifts...
-**Rodion:** ... Who are these gifts for?
-**???:** HO! HO! HO!
-**???:** Of course, the gifts are for our poor and kind neighbors who do not cry!
-**Outis:** Executive Manager! Retreat!
-I don't know when it happened... but a large shadow was looming over us.
-**Rodion:** Augh! What is that thing?!
-**Santata:** I am Santata, bringer of gifts to our neighbors! HO! HO! HO!
-The guffawing giant, garbed in red, carried a massive gift sack on his shoulder.
-It was definitely not a human.
-**Heathcliff:** Yeah! It's that git! That one's the boss!
-**Don Quixote:** Lo! The crimson garb! That is the crimson garb that I spoke of!
-The pair immediately jumped up from their knees and began shouting in unison.
-**Heathcliff:** That's the Red Sack's outfit? Oi, then he's already...
-**Don Quixote:** N-no! Not the Reindeer-man, too!
-**Outis:** Shut it! Cut the useless chatter, for once...
-After silencing the pair with a short, stern command, Outis approached me and spoke in a low voice.
-**Outis:** Executive Manager. Since he appears to be of an intelligent species, I will attempt to parlay with it. ... But we best prepare for battle in case the talks fall through.
-**Dante:** ... Yeah, that's a good idea.
-**Ishmael:** What do you mean by neighbors...? Wings? Clients from the City?
-**Santata:** HO! HO! HO! But we are denied entry to the City, are we not?
-**Rodion:** Is that big lump of meat a gnome, too...?
-**Don Quixote:** I happened to overhear the gnomes during our time in captivity... They call their master 'Beard Giant', which I believe is not a gnome.
-**Gregor:** A giant...? There really are all kinds of monsters out here, huh.
-**Rodion:** Dante, that's not an Abnormality, is it?
-**Dante:** No. That's not an Abnormality or a Distortion. I'd say it's closer to the Whales...
-**Santata:** HO! HO! Do you yearn for gifts, too? Yet your kind already owns all there is to own!
-**Santata:** We and our neighbors in the Outskirts wish so dearly for that very day. The only day we are allowed joy and comfort in human gifts.
-**Meursault:** I see. You produce toys out of humans and gift them to those who harbor hatred for humans.
-**Meursault:** Out of the pure goodness of your heart.
-**Santata:** Here, where all those who have been marginalized and exiled by humans gather and wallow...
-**Santata:** ... we pour our infinite hatred and care into packaging these gifts. HO! HO! HO!
-**Outis:** Quite the verbose way of saying 'I refuse to negotiate'.
-**Santata:** HO! HO! HO! Why don't you come here and join us, become joy to those who need it?
+Walcząc dalej z gnomami, przetrząsaliśmy fabrykę, aż w końcu…
+…stało się jasne, że to, co jechało po taśmociągach, nie było zwykłymi prezentami.
+**Rodion:** To… stopa? Po co tam wisi tabliczka z narysowaną stopą?
+**Yi Sang:** Na tej zaś narysowano gałkę oczną…
+**Faust:** Należy przypuszczać, że te prezenty nie są wykonane z materiałów, z jakich zwykle wyrabia się takie przedmioty.
+**Faust:** Kształtem przypominają pluszowe misie, kredki, zabawkowe pociągi…
+**Faust:** Ale zawartość białka i fosforu jest w nich wyjątkowo wysoka.
+**Faust:** Żaróweczki i ozdoby już nie… Te zapewne pozbierano spośród śmieci z Miasta i porozwieszano.
+**Ryōshū:** Oczywiste. P. Z. L.
+**Sinclair:** Prezenty z ludzi…
+**Rodion:** Haa… Czy Peryferie, czy Miasto, wszędzie wszystko robi się z ludzi.
+**Ishmael:** Tyle że najważniejsze jest chyba… dla kogo są te prezenty.
+**Sinclair:** Kto… chciałby dostać coś takiego?
+**Rodion:** Kto wie. Wśród bogaczy zawsze trafiają się tacy z dość zboczonymi gustami.
+**Hong Lu:** Eee… ale wiecie co…
+**Hong Lu:** Jeśli robią prezenty z ludzi, to Heathcliff i Don Quixote też… zostaną… prezentami?
+**Dante:** …Właśnie, gnomy gadały coś o jakimś materiale…?
+**Yi Sang:** Każda chwila zatem na wagę złota.
+**Meursault:** Przy założeniu, że jeszcze nie stali się prezentami, potrafię wskazać miejsce, gdzie najprawdopodobniej się znajdują.
+Meursault, który dotąd w milczeniu przysłuchiwał się rozmowie, wskazał coś ręką.
+**Meursault:** Tam. Wisi szyld z napisem “Montownia prezentów”.
 
-### Etap 11 · Olbrzym Rozwożący Prezenty
+### Etap 10 · Prezenty wytłoczone z nienawiści
 
-*Miejsce: Wytwórnia Prezentów*
+*Miejsce: Montownia prezentów*
 
-> Na negocjacje z brodatym olbrzymem Santatą nie było co liczyć. Musimy pokonać go tutaj.
-
-*— Po walce —*
-
-#### Gift Assembly
-
-**Santata:** Humans... I'll separate the flesh from your bones...!
-Santata's gut suddenly began to expand.
-**???:** All of you! Hold your breaths!
-Suddenly, a large figure leaped out of the dark and slammed what looked like a stake into Santata's gut.
-**Don Quixote:** Woaah?! 'T-tis a smell most foul...!
-**Sinclair:** I-I think I'm about to pass out...
-**Yi Sang:** A scent of potently fetid refuse lingers...
-Some Sinners drop to the floor, while the others gag profusely. Clearly, this was a rather painful experience for all.
-**Faust:** This gas does not appear to be toxic. However, its scent seems to evoke... a rather extreme level of discomfort.
-**???:** So you've defeated a northern giant... yet you don't seem to know the proper procedure for what to do afterward. Are you Hunters from the City?
-**Ishmael:** Proper procedure?
-**???:** Immediately before death, a northern giant's body fills with noxious gas before exploding in a rain of acid.
-The man who staked Santata's gut explained as he approached us.
-**???:** You have to puncture a hole in its gut to let out the gas before its internal organs condense it into acidic fluid. Allowing it to cause a chain reaction could... complicate things.
-
-### Etap 12 · Kres Wyprawy
-
-*Miejsce: Wytwórnia Prezentów*
-
-> Santata padł, lecz jego ciało zaczęło pęcznieć, jakby szykował się do samozniszczenia. W tej samej chwili skądś dobiegł nieznajomy głos…
+> Meursault wskazał miejsce, gdzie powstawały prezenty. Widok prezentów wytłaczanych ze schwytanego “materiału” nie mógł mną nie wstrząsnąć.
+> A dwójka Grzeszników, których w końcu znaleźliśmy, była o krok od zamienienia w prezenty…
 
 *— Przed walką —*
 
-#### Gift Assembly
+#### Fabryka prezentów - linia zbiorcza
 
-**Heathcliff:** Ack... the stench won't come off. Who's that now?
-**Crayon:** M-mister Domino!!!
-Crayon, who'd been holding her breath with her fingers over her nostrils, ran up to the large man and hugged him.
-**Domino:** At least you're safe, Crayon... That's good.
-**Outis:** Cough...
-After stumbling for a moment(due to the stench, most likely), Outis briefly gasped for air before approaching Domino.
-**Outis:** Hey, you... Identify... yourself.
-**Domino:** Name's Domino. I'm a monster Hunter from Cloud Town.
-**Domino:** ... I don't suppose I can call it a town anymore now that it's just me and Crayon that's left.
-**Domino:** Relax. I wouldn't even think of hurting any of you.
-**Outis:** Haah... So you're the Hunter that the girl mentioned.
-Outis relaxed upon Domino's confirmation. She leaned on a wall and looked to the floor in relief.
-**Domino:** Normally, around this time of year, these monsters would've gone further north to a different village...
-**Domino:** So I was on an expedition to help them out. ... Looks like they decided to switch things up this time around.
-**Domino:** When I returned, they'd already finished their raid on our village and left... Damn it, they used to be predictable, attacking only right before Christmas.
-**Yi Sang:** ... Do these tragedies happen often?
-**Domino:** Though I can't speak for the City, I can say that this is a common occurrence in the Outskirts. It's a hellish place to live, if you can even call this living. Survival alone is a miracle out here.
-**Sinclair:** Are there a lot more places out here like this... like this mockery of a gift factory?
-**Domino:** No, can't say I've seen a factory like this anywhere else. But I can tell you one thing.
-**Domino:** Compared to some worse things that could've happened... this tragedy was nothing. That's the natural order of things in the Outskirts.
-**Domino:** I do wonder, sometimes. If we were in the City, no matter how bad it gets in there... it must be better than this living hell.
-**Dante:** …….
-It was no easy contemplation to answer. The Outskirts must be a hellish place to live, if what he's told me is anything to go by. But...
-... the City they admire so much... isn't such a warm place itself. ... From what I've seen in my journey so far, at least.
-**Don Quixote:** Aha! Then accompany us back to the City! We were on our—
-Don Quixote stopped herself, realizing that every other Sinner was giving her a look of disapproval.
-**Domino:** ... Thank you for your kind words, at least.
-**Domino:** I wish it were that easy. If I could at least let this child enter the City somehow, just like that...
-**Domino:** But the City... has no place to spare for this child. Not even a small corner of it.
-**Faust:** Even if you were to somehow make it past the City's walls, there are countless variations of paperwork and procedure you must overcome before you can live the kind of life you desire.
-**Domino:** Ha ha... And what would people like us even do with such paperwork? And where would we find them out here? We've not studied or worked to find a job in the City as some youths of other villages do.
-**Crayon:** Mister...
-**Don Quixote:** …….
-There was an uncomfortable silence. Domino cleared his throat and continued.
-**Domino:** I must still extend my gratitude for keeping the girl safe until my arrival.
-**Rodion:** I know a good way to, cough, extend your gratitude. Maybe you can extend us a nice pouch of shiny and jangling bag of...
-Rodion's eyes were twinkling. The lingering stench made it difficult for her to speak, but she was determined to make her point.
-**Domino:** Hmm... Something shiny and jangling? Sure, maybe I can give you a tour of some antique items I keep at home...
-**Domino:** Precious items salvaged from the locomotive tracks of the Outskirts. Not something you'll see every day in the City, I'm sure.
-**Ishmael:** Items from the Outskirts... that tour alone could be worth much more than just pure cash.
-**Dante:** Faust... there's still a decent chance that the door we entered through might just shut behind us, right?
-**Faust:** Indeed. In fact, it is unclear whether the door is still open. I recommend a quick return to the bus, now that our two primary objectives have been secured.
-**Dante:** ... So she says.
-**Outis:** If you would permit me to speak my mind, Executive Manager. Even if this is not the Great Lake... the Outskirts is an extremely perilous place. This curiosity cannot be a reason for us to risk getting stranded in this environment.
-**Domino:** Looks like you've got to hurry back... Well, then! Catch!
-Domino tossed a carved wooden doll in my direction.
-**Outis:** It does not appear to be anything dangerous. Let us inspect it further after we return. We mustn't dally any longer than we have to.
-**Dante:** Yeah, g-good idea!
-Some Sinners had passed out and had to be carried by others. Most could not stop gagging at the stench. But we still made our way back to the door...
-**Yi Sang:** The door has remained open...!
-We made it back to the safety of Mephistopheles.
-Some time later...
+**Dante:** Chyba coś słychać w środku?
+**Ryōshū:** Hm, hm. W. B., co? Całkiem wysoka nuta. Znak, że dzieje się coś przyjemnego.
+**Sinclair:** Ktoś wrzeszczy z bólu, a pani się śmieje…!
+**Meursault:** Znajoma wysokość tonu. Ta liczba decybeli odpowiada okrzykom Don Quixote.
+**Outis:** Chwila. Nie rozpoznaliśmy jeszcze stopnia zagrożenia w strefie walki. To chyba pomieszczenie zamknięte, więc…
+**Yi Sang:** Panno Outis, gdyby był z nami pan Heathcliff, rzekłby zapewne coś w tym rodzaju.
+**Outis:** Czyli co?
+**Dante:** Chyba wiem.
+**Dante:** Szlag mnie z wami trafi! Łapcie, co macie pod ręką, i jazda do środka!
+**Ishmael:** Hm, całkiem zabawne.
+Ishmael zaraz potem kopnęła drzwi z taką siłą, że stanęły otworem.
+Tymczasem…
 
-#### Cabins of Mephistopheles
+#### Montownia prezentów
 
-**Charon:** Boo. Stinky. Charon, evacuate. Evacuate.
-Charon quickly made her escape to the decks...
-**Vergilius:** ... Huh.
-... And Vergilius greeted us in the cabins with a terrifying gaze.
-**Vergilius:** Looks like everyone's had quite the adventure.
-**Vergilius:** Covered in blood and guts... and with a disgusting stench to boot.
-**Dante:** Oh, this is...
-**Vergilius:** ... Manager. I can't hear you anyway.
-**Vergilius:** So just reply to my query with a nod or a shake.
-**Vergilius:** Your replies better match up with my expectations, of course.
-**Dante:** …….
-**Vergilius:** I have but one question.
-**Vergilius:** ... Was it you who made the call?
-I hesitated for a moment before nodding affirmatively.
-I might get reprimanded. Or maybe he has worse things in mind for me. But...
-... it was I who decided to go along with their plan. This would not have happened without my authorization.
-**Vergilius:** ... Good. Then my questioning is over.
-Huh?
-**Vergilius:** I will leave it to you to deal with this mess. You may rest afterward. And please, do something about this foul stench.
-**Vergilius:** Well, then.
-With that, Vergilius disappeared into the Backdoor once again.
-**Dante:** Huh. That's unexpected. I thought my time had finally come.
-**Don Quixote:** Be glad! The best consultation is a consultation not had, indeed...
-**Don Quixote:** Alas! Behold, one and all!
-I don't know when she had the time to pick it up in all that chaos, but Don Quixote managed to haul a huge sack of gifts back to Mephistopheles.
-**Rodion:** You picked that up from all that mess?
-**Don Quixote:** I have laid claim upon the evil gnomes' trinkets!
-**Gregor:** Now that's some real commitment...
-**Dante:** What's all that for?
-**Don Quixote:** Ah, art thou truly unaware of mine intentions?! 'Tis for adorning our ship with Christmas decorations!
-**Sinclair:** Wait, now? But we're still, like, three months away from Christmas...
-**Outis:** Agreed. Let us not risk peeling old wounds. To lower the morale of our company is...
-**Sinclair:** Oh, it's... okay. It's been getting better with time. Little by little.
-**Ishmael:** Yeah. We can all grow beyond it. Eventually.
-**Don Quixote:** Mmhm~ Marvelous!
-**Don Quixote:** Then this appears to be an occasion most fit for a PAR-TAY then! What say you?!
-**Ishmael:** Don't tell me you went through all that trouble for some party decorations...?
-**Faust:** According to Dante's explanations, this incident was spurred on by Heathcliff's need for an outfit.
-**Heathcliff:** …….
-Heathcliff has been silently brooding in his seat with his face buried in his palms. Out of shame, most likely.
-**Don Quixote:** A-ahem. Verily, verily. Yet... that very costume we had sought was worn by none other than that monstrous giant...
-**Don Quixote:** I-I don't suppose it would fit Sir Heathcliff, anyhow...
-**Heathcliff:** Forget it... It wasn't the kind of look I was going for, anyway.
-**Rodion:** What did I say, Heath...? We'll help ya out as soon as we land, 'kay...?
-**Heathcliff:** The outfit's one thing, yeah. But the... uh...
-**Meursault:** You are speaking of the portship we sailed past. The portship on which the hair salon that printed those hair coupons conducts their business.
-**Meursault:** The coupons could not be used, as the portship was not on our charted route.
-**Hong Lu:** Leave it to me to style your hair. I've done my sisters' and younger siblings' hair pretty often.
-**Heathcliff:** We don't know how long we'll be floating on this damn lake, anyway! B-besides...
-**Heathcliff:** ... I don't even know how to dress myself proper. I was going to attempt the trial-and-error method.
-**Gregor:** Okay, but can you at least tell us what it is that Vergilius gave you? Just so that we know what exactly you're so anxious about.
-**Heathcliff:** ... Hah. Sod it.
-After a deep, heavy sigh, Heathcliff produced...
-**Dante:** ... A letter?
-**Gregor:** So that's the... 'something' Vergilius gave you?
-**Hong Lu:** Ohh~ I remember! My family's used this envelope before. It's made from really expensive paper, made only in limited quantities at a time. It's quite a luxurious envelope.
-**Rodion:** Can we read it? Heath?
-**Heathcliff:** Sure. It's nothing impressive.
-**Rodion:** Then Dante, why don't you read it out loud for the rest of us~?
-**Dante:** S-sure.
-Rodya handed me the letter. It was written in a beautiful series of cursive handwriting, drawn to an almost calligraphic perfection.
-I began reading.
-From Wuthering Heights.
-We cordially extend you, honoured guest, an invitation to the ***.
-**Dante:** Uh... What's this here? Somebody colored over this part of the letter.
-**Dante:** ... Well, I'll keep reading.
-Venue: Wuthering Heights, T Corp. Nest.
-Should you accept our invitation, please convene at the designated location by four in the afternoon on the 24th with this letter on your person.
-Please, honour this occasion with your presence.
-With great respect,
+**Heathcliff:** Aaaaa! Co to, do cholery, za miejsce?! Czemu jestem związany?!
+**Don Quixote:** Wybacz… Zdaje się, żeśmy przepadli…
+**Don Quixote:** Niechybnie pisane nam stać się zabawkami w tamtej oto prasie…
+**Don Quixote:** Mnie zaś, jak widać, przerobią na wańkę-wstańkę… co choć upadnie, zawsze się podnosi… chlip…
+**Heathcliff:** Ej! Przestań gadać od rzeczy i zrób coś z tymi więzami!
+**Don Quixote:** Mości Heathcliffie, wybaczże mi…! Wyznaję, iż w sercu mym tliła się odrobinka chęci, by zdobyć strój do cosplayu Czerwonego Worka… wszelako…
+**Don Quixote:** …zdobyć dla ciebie wspaniały strój także pragnęłam szczerze!
+**Heathcliff:** Ty wariatko, wiedziałem, że tak się skończy. Tylko poczekaj…
+**Don Quixote:** Chlip, chlip… Ale ciebie, zdaje się, przerobią na wytworny zegarek kieszonkowy…
+**Heathcliff:** Ugh…! Nawet tutaj znowu zegary…!
+**Kredka** (*???*): A ze mnie… chyba zrobią kredki… chlip… Podobno aż w dwudziestu czterech kolorach…
+**Czerwony Gnom** (*Fabryka prezentów*): Dawno nie było żywego materiału-um!
+**Czarny Gnom** (*Fabryka prezentów*): Tylko trochę bolą od tego uszy-um. Zobaczysz, czy nie leci mi krew z uszu-um?
+**Zielony Gnom** (*Fabryka prezentów*): Um! Z takich wrzeszczących ludzi będą prezenty, że obdarowani pomrą z radości-um!
+**Czerwony Gnom:** Um, um! No to bierzemy się do obróbki-um!
+Łup!
+**Sinclair:** Panie Heathcliffie, pani Don Quixote! Jak dobrze, jeszcze nie zrobili z państwa prezentów!
+**Ryōshū:** Fiu. Całkiem przytulnie.
+**Don Quixote:** Druhowie…!
+**Heathcliff:** J-jak…
+**Dante:** Przyszliśmy cię uratować, Heathcliff.
+**Heathcliff:** Zegarowy Łbie…!
+**Heathcliff:** Cholera, kto by pomyślał, że tak się ucieszę na twój widok…
+Wyglądało na to, że Heathcliff był o krok od wylądowania w prasie, która z łoskotem wybijała prezenty.
+**Yi Sang:** Ot, przeciąłem panu więzy. Proszę zejść!
+**Heathcliff:** Słuchaj… nie mam w zwyczaju gadać takich rzeczy, ale… za to, że nie zrobili ze mnie zegarka, to dzię…
+**Outis:** Wy kretyni! Nie umieliście nawet upilnować Kierownika, a na koniec daliście się wziąć do niewoli!
+**Heathcliff:** …Dobra, odwołuję.
+**Ishmael:** No już, weźcie się w garść.
+**Ishmael:** Kierowniku… co pan teraz zrobi?
+**Dante:** Wszystko… rozwalamy. Szykujcie Tożsamości.
+
+*— Po walce —*
+
+**Outis:** …
+Walka dobiegła końca.
+Don Quixote i Heathcliff klęczeli przed wszystkimi.
+Pomyślałem, że może i ja powinienem się po cichu do nich dołączyć, i już się schyliłem, ale Outis stanowczo odciągnęła mnie na bok…
+**Dante:** Hm… jakoś głupio mi wobec nich.
+**Don Quixote:** …Gotowam… Zaczynaj… mościa pani Outis…
+**Outis:** Wy… Skąd się, do licha, bierze w was taka bezmyślność?
+**Outis:** Czy wy w ogóle wiecie, ile Kierownik się przez was namartwił i na jakie ryzyko się narażał?!
+**Heathcliff:** Tak właściwie to Zegarowy Łeb też chciał, żeby…
+**Outis:** Milczeć!
+**Outis:** Nie waż się tak mówić o Kierowniku! Bezczelny typ!
+**Don Quixote:** Iiik! Zawiniłam, zawiniłam!
+**Meursault:** Scena bardzo podobna do tych, gdy w dzieciństwie beształa mnie matka.
+Bura Outis ani myślała zmierzać ku końcowi…
+…a tamtych dwoje, najwyraźniej przytłoczonych, już od dłuższej chwili milczało ze zwieszonymi głowami.
+Mnie… zaczęło gryźć sumienie, więc postanowiłem na chwilę zajrzeć gdzie indziej.
+**Dante:** Z Crayon wszystko w porządku…?
+**Faust:** Tak. Po prostu na chwilę zemdlała z powodu nadmiernego wstrząsu psychicznego.
+**Yi Sang:** Jakim sposobem trafiła panienka w takie miejsce?
+**Ishmael:** Jesteś… człowiekiem, tak? I to naprawdę Peryferie?
+Crayon, zasypana gradem pytań, wyglądała na nieco zagubioną, ale wkrótce zaczęła powoli mówić.
+**Kredka** (*???*): Czyli… państwo naprawdę są z Miasta.
+**Kredka:** Ja jestem z wioski na północy Peryferii… z Chmurnej Wioski.
+**Gregor:** Czy na Peryferiach jest dużo takich… potworów jak te gnomy? Które jeszcze gadają ludzkim głosem?
+**Kredka:** Tak. Nie tylko gnomy… jest dużo różnych potworów. Niektóre widziałam sama, a w opowieściach starszych z wioski jest ich jeszcze mnóstwo.
+**Kredka:** Nasza wioska to jedno z miejsc zbudowanych po to, żeby się przed nimi chować.
+**Kredka:** Dzisiaj też… normalnie o tej porze szykowalibyśmy wszyscy razem kolację w wiosce.
+**Gregor:** A tu nagle na was napadli.
+**Kredka:** Tak… Akurat kiedy Łowców nie było…
+**Kredka:** Przecież to nie była pora, kiedy przychodzą potwory… dlatego myśleliśmy, że jest bezpiecznie… a one nagle wpadły na saniach i…
+**Kredka:** Próbowaliśmy walczyć, ale prawie nikt nie dał im rady… Dużo osób zginęło. A wszystkie ciała powrzucali do worków na tych saniach.
+**Kredka:** Tak strasznie się bałam, że zemdlałam… Chyba myśleli, że nie żyję, i wrzucili mnie razem z innymi do worka.
+**Gregor:** Ech… Musiałaś nam opowiadać o czymś takim. Przepraszam.
+**Kredka:** N-nie, nic nie szkodzi… A czy… ja też mogę o coś zapytać?
+**Gregor:** Pytaj, o co chcesz.
+**Kredka:** Czy to prawda, że w Mieście są kredki w 48 kolorach? I że jest wśród nich złota i srebrna?
+**Gregor:** Hm… pewnie tak…
+**Kredka:** I jeszcze…
+**Kredka:** W Mieście… mieszkają tylko ludzie, prawda? Bez takich… potworów, które chcą nas zabić!
+**Rodion:** Hmm… To dość skomplikowane pytanie.
+**Kredka:** Czasem wchodziłam wysoko i stamtąd patrzyłam. I myślałam: w Mieście jest pełno pięknych świateł~ Tak strasznie błyszczących, że nie dałoby się ich narysować kolorami, które mam.
+**Kredka:** Zazdrościłam. Wszyscy mogą tam szczęśliwie żyć z sąsiadami i nie martwić się, kiedy napadną ich potwory…
+**Rodion:** Naprawdę nigdy nie byłaś w Mieście, co?
+**Ryōshū:** W. T. S.
+**Kredka:** Słucham…?
+**Ryōshū:** Wszędzie to samo. Czy tu, czy tam, śmierć zawsze jest blisko.
+**Kredka:** Ojej… ale super… Proszę, jeszcze raz!
+**Dante:** Hę? Super…?
+**Kredka:** …Ach! I jeszcze… nie widzieli państwo w pobliżu nikogo innego?
+**Ishmael:** Chyba nie widzieliśmy tu żadnych ludzi.
+**Kredka:** Niemożliwe… Przecież na pewno przyszedł nas ratować…
+**Hong Lu:** A kto taki?
+**Kredka:** Najlepszy Łowca z naszej Chmurnej Wioski… Gdyby on był na miejscu, ten napad…
+**Yi Sang:** Wnosząc z tych słów, na Peryferiach, podobnie jak wielorybnicy na Jeziorze, żyją Łowcy, którzy zawodowo polują na potwory.
+**Rodion:** Ale… chwileczkę.
+**Rodion:** Przecież wyszło na to, że łapią ludzi i robią z nich takie… prezenty.
+**Rodion:** …To dla kogo są te prezenty?
+**???:** Ho! Ho! Ho!
+**???:** Ależ oczywiście dla naszych biednych, grzecznych sąsiadów, którzy nigdy nie płaczą!
+**Outis:** Kierowniku! Proszę się cofnąć!
+Zanim się zorientowaliśmy, za naszymi plecami wyrósł ogromny cień.
+**Rodion:** Aaa, ale mnie wystraszył! A to co znowu?!
+**Santata:** Jestem Santata i rozdaję sąsiadom prezenty! Ho! Ho! Ho!
+Olbrzymia postać w czerwonym stroju, z przerzuconym przez ramię workiem na prezenty, wielkim jak ona sama, śmiała się tubalnie.
+To na pewno nie był człowiek.
+**Heathcliff:** Tak! To ten! Gnomy mówiły, że to on tu rządzi!
+**Don Quixote:** Ten strój! To ten strój! Ta czerwień, której szukaliśmy…
+Klęczący dotąd Grzesznicy poderwali się jednocześnie, jakby się zmówili, i zaczęli wykrzykiwać.
+**Heathcliff:** To jest strój tego Fiksera, Czerwonego Worka…? Ej, to znaczy, że…
+**Don Quixote:** N-niemożliwe… Nawet Renifer-Man!
+**Outis:** Zamknąć się! Znowu te bzdury…
+Outis jednym cięciem ucięła ich gadaninę, po czym zwróciła się do mnie półgłosem.
+**Outis:** Kierowniku, wygląda na istotę rozumną, więc najpierw spróbuję rozmów… ale gdyby coś poszło nie tak, lepiej być gotowym do natychmiastowego starcia.
+**Dante:** …Tak, zróbmy tak.
+**Ishmael:** Sąsiedzi… czyli kto? Skrzydła z Miasta albo jacyś klienci?
+**Santata:** Ho! Ho! Ho! A czy nas w ogóle wpuszczają do Miasta?
+**Rodion:** To cielsko to też gnom…?
+**Don Quixote:** Podsłuchałam gnomy… Mówiły, że tutejszy wódz to nie gnom, jeno tak zwany brodaty olbrzym.
+**Gregor:** Jeszcze olbrzymy… Naprawdę, czego tu nie ma.
+**Rodion:** Dante, to nie jest Anomalia?
+**Dante:** Nie, to nie przypomina Anomalii… ani Zniekształcenia. Prędzej to, co czułem przy wielorybach…
+**Santata:** Ho! Ho! Wy też chcecie dostać prezent? Choć macie już wszystko?
+**Santata:** Nasi sąsiedzi z Peryferii odliczają dni do tego dnia. To jedyny dzień, kiedy mogą zaznać radości i pociechy, dostając prezenty zrobione z ludzi.
+**Meursault:** Robicie zatem zabawki z ludzi i dajecie je w prezencie tym, którzy ludzi nienawidzą.
+**Meursault:** Z czystej dobroci serca.
+**Santata:** Tutaj, gdzie wszystko, co ludzie strącili w dół i wygnali, żyje stłoczone, tuląc się do siebie…
+**Santata:** …pakujemy je zawsze z największą starannością, wkładając w to bezgraniczną nienawiść. Ho! Ho! Ho!
+**Outis:** Rozwlekły sposób, by powiedzieć: rozmowy zerwane.
+**Santata:** Ho! Ho! Ho! A może wolelibyście sami zostać prezentami, które komuś sprawią radość?
+
+### Etap 11 · Olbrzym roznoszący prezenty
+
+*Miejsce: Montownia prezentów*
+
+> Z brodatym olbrzymem, Santatą, nie było chyba o czym negocjować. Trzeba go tu pokonać.
+
+*— Po walce —*
+
+#### Montownia prezentów
+
+**Santata:** Ludzie… Ludzi ja na pewno… razem z kośćmi…!
+Myśleliśmy, że Santata już padł, ale jego brzuch nagle zaczął puchnąć.
+**???:** Wy tam! Wszyscy zatkać nosy!
+I w tej samej chwili z ciemności wypadł ktoś potężnie zbudowany i wbił mu w brzuch coś na kształt pala.
+**Don Quixote:** Uaaa?! Ugh… Takiego smrodu jeszczem nie wąchała!
+**Sinclair:** Z-zaraz zemdleję…
+**Yi Sang:** Woń… jakby ze śmietniska…
+Część Grzeszników padła, reszta krztusiła się, walcząc z torsjami.
+**Faust:** To raczej nie jest gaz toksyczny. Jedynie… jego zapach wywołuje skrajny dyskomfort.
+**???:** Pokonaliście olbrzyma z północy, ale nie wiecie nawet, co z nim potem zrobić… Jesteście Łowcami z Miasta?
+**Ishmael:** Co z nim zrobić?
+**???:** Olbrzym z północy tuż przed śmiercią wypełnia ciało gazem, a potem pęka, wywołując kwasowy wybuch.
+Ten, który wbił pal w Santatę, powoli podszedł do nas, nie przestając mówić.
+**???:** Zanim gaz zamieni się w kwaśne soki, trzeba przebić brzuch i go wypuścić. Jakby doszło do reakcji łańcuchowej, sprzątanie byłoby kłopotliwe.
+
+### Etap 12 · Koniec podróży
+
+*Miejsce: Montownia prezentów*
+
+> Santata padł, ale jego ciało zaczyna puchnąć, jakby szykował się do samobójczego ataku. Wtem skądś dobiega obcy głos…
+
+*— Przed walką —*
+
+#### Montownia prezentów
+
+**Heathcliff:** Kech… Ten smród cholernie nie chce zejść. A to znowu kto?
+**Kredka:** W… wujku Domino!!!
+Crayon, która dotąd zatykała nos i wstrzymywała oddech, podbiegła do potężnego mężczyzny i rzuciła mu się w ramiona.
+**Domino:** Chociaż ty jesteś cała, Crayon… Całe szczęście.
+**Outis:** Khe, khe…
+Outis, która lekko się zataczała, chyba od smrodu, z trudem złapała oddech i podeszła do mężczyzny imieniem Domino.
+**Outis:** Ej, ty… przedstaw… się.
+**Domino:** Domino, Łowca potworów z Chmurnej Wioski.
+**Domino:** …Teraz z Chmurnej Wioski zostaliśmy tylko ja i Crayon, więc chyba nie można już jej nazywać wioską…
+**Domino:** Bądźcie spokojni, nie mam najmniejszego zamiaru was krzywdzić.
+**Outis:** Haa… To ten Łowca, o którym mówiła mała…
+Outis dopiero wtedy jakby się odprężyła, oparła się o coś obok i zwiesiła głowę.
+**Domino:** Zwykle o tej porze te bestie nie przychodzą do naszej wioski, tylko idą do innej, dalej na północ…
+**Domino:** Dlatego poszedłem tamtym pomóc… ale tym razem, jak widać, zmieniły zwyczaje.
+**Domino:** Kiedy wróciłem, wioska była już napadnięta… Cholera, zawsze przychodziły tuż przed Świętami, więc łatwiej było ich uniknąć niż innych potworów.
+**Yi Sang:** …Czy takie rzeczy zdarzają się często?
+**Domino:** Jak jest w Mieście, nie wiem, ale na Peryferiach zawsze tak… Piekło. Już to, że człowiek w ogóle żyje w tej krainie potworów, to chyba cud.
+**Sinclair:** Czy jest więcej takich miejsc… gdzie robi się te… prezenty, które wcale nie są prezentami?
+**Domino:** Czegoś podobnego nie widziałem… ale jedno mogę powiedzieć na pewno.
+**Domino:** W porównaniu z innymi rzeczami na Peryferiach to tutaj to jeszcze niewinne igraszki.
+**Domino:** Często się zastanawiam… czy w Mieście nie dałoby się żyć lepiej niż w tym piekle.
+**Dante:** …
+Trudno było cokolwiek do tego dodać. Peryferie mają z pewnością własne piekła, jakich nie potrafimy sobie wyobrazić, ale…
+…Miasto nie wydawało mi się wcale tak ciepłym miejscem, jak im się marzyło… przynajmniej sądząc po tych zakątkach, które przemierzyłem.
+**Don Quixote:** Skoro tak! Może pójdziecie z nami do Miasta! My i tak…
+Don Quixote chciała mówić dalej, ale chyba poczuła na sobie karcące spojrzenia Grzeszników, bo zamknęła usta.
+**Domino:** …Dziękuję za dobre słowo. Ale…
+**Domino:** Gdyby jedno takie proste zdanie wystarczyło, żeby zabrać do Miasta choćby tę małą… byłoby pięknie.
+**Domino:** Miasto nigdy… nie da jej nawet najmniejszego kąta.
+**Faust:** Nawet gdyby udało się państwu przekroczyć mury Miasta, to do życia, o jakim państwo marzą, potrzeba by dziesiątek dokumentów i procedur.
+**Domino:** Dokumentów… Ha, ha. A skąd my teraz weźmiemy jakiekolwiek dokumenty? Nie uczyliśmy się przecież, jak młodzi z innych wiosek, żeby dostać pracę w Mieście…
+**Kredka:** Wujku…
+**Don Quixote:** …
+Zapadła niezręczna cisza, więc Domino odchrząknął parę razy i mówił dalej.
+**Domino:** Tak czy inaczej, dziękuję. Dzięki wam udało się ocalić chociaż ją.
+**Rodion:** Najlepszy sposób, żeby podziękować, to… khe, khe… coś błyszczącego… khe… co ładnie brzęczy…
+Rodion wyraźnie się męczyła, ale z błyskiem w oku mówiła dalej, jakby koniecznie musiała to z siebie wydusić.
+**Domino:** Hm… Błyszczące i brzęczące? Mogę wam pokazać antyki, które zbieram w domu…
+**Domino:** To rarytasy zebrane przy torach kolejowych na Peryferiach, więc nawet w Mieście nie zobaczycie takich na co dzień.
+**Ishmael:** Skarby z Peryferii… Taki pokaz mógłby być wart więcej niż pieniądze.
+**Dante:** Faust… szansa, że drzwi, którymi weszliśmy, się zamkną, wciąż jest duża?
+**Faust:** Tak. Nawet w tej chwili nie ma pewności, czy wciąż są otwarte. Odzyskaliśmy dwójkę Grzeszników, co było naszym głównym celem, zalecałabym więc szybki powrót.
+**Dante:** …No to słyszeliście, ludzie.
+**Outis:** Kierowniku, jeśli wolno mi śmiało wyrazić opinię: Wielkie Jezioro czy nie, Peryferie to Peryferie. To zbyt niebezpieczne miejsce, by tkwić tu dla zaspokojenia ciekawości.
+**Domino:** Musicie się śpieszyć, jak widzę… No to łap! Weź chociaż to!
+Domino rzucił w moją stronę coś, co wyglądało na rzeźbioną drewnianą figurkę.
+**Outis:** Wygląda na to, że nie jest niebezpieczne… Odwrót jest pilny, więc obejrzymy to dokładnie na miejscu.
+**Dante:** A, d-dobra!
+Grzesznicy, jedni dźwigając innych na plecach, inni powstrzymując niekończące się torsje, wrócili tą samą drogą…
+**Yi Sang:** Wciąż otwarte…!
+Bezpiecznie wróciliśmy na Mephistophelesa.
+Chwilę później…
+
+#### Kajuta Mephistophelesa
+
+**Charon:** Fuj. Śmierdzi. Charon ewakuacja, ewakuacja.
+Charon czym prędzej uciekła na pokład…
+**Vergilius:** …Ha.
+W kabinie, do której wróciliśmy, został tylko Vergilius, mierzący nas morderczym wzrokiem.
+**Vergilius:** Widzę, że wszyscy przeżyli nie lada przygodę.
+**Vergilius:** Unurzani we krwi i strzępach mięsa… i jeszcze przynieśli ze sobą ten potworny smród.
+**Dante:** A, to jest…
+**Vergilius:** …Kierowniku. I tak pana nie słyszę…
+**Vergilius:** Proszę po prostu odpowiadać na moje pytania. Skinieniem głowy albo jej pokręceniem.
+**Vergilius:** Rzecz jasna, zgodnie z moimi oczekiwaniami.
+**Dante:** …
+**Vergilius:** Chcę zapytać tylko o jedno.
+**Vergilius:** …To była pańska decyzja?
+…Zawahałem się chwilę, ale w końcu skinąłem głową.
+Może czekała mnie za to nagana, a może coś jeszcze gorszego, ale…
+Przecież mogłem ich powstrzymać, a to ja się zgodziłem.
+**Vergilius:** …Dobrze. W takim razie koniec przesłuchania.
+Hę?
+**Vergilius:** Z tym zamieszaniem proszę uporać się samemu, a potem odpocząć. I przewietrzyć ten smród, od którego zaraz zgnije i odpadnie nos.
+**Vergilius:** To tyle.
+Rzuciwszy tylko tyle, Vergilius znów zniknął za Tylnymi Drzwiami.
+**Dante:** Dziwne… Byłem pewny, że i mnie czeka “rozmowa”.
+**Don Quixote:** Czyż to nie szczęście! Ro-rozmowy zawsze lepiej uniknąć…
+**Don Quixote:** Ale mniejsza z tym! Spójrzcie wszyscy!
+Don Quixote rozwiązywała wielki tobół z prezentami; nie wiem, kiedy zdążyła go zabrać w całym tym zamieszaniu.
+**Rodion:** Coś ty znowu zgarnęła w tym bajzlu?
+**Don Quixote:** Ozdoby, którymi te niegodziwe gnomy przystroiły kable. Zerwałam je wszystkie co do jednej!
+**Gregor:** Ale zawziętość… no, no…
+**Don Quixote:** Czyż nie wiesz?! Świą-tecz-ne de-ko-ra-cje!
+**Sinclair:** Już…? Przecież do Świąt zostały jeszcze ponad trzy miesiące…
+**Outis:** …Rozdrapywanie bez potrzeby czyichś ran i podkopywanie morale to…
+**Sinclair:** Ach, nic mi nie jest… Coraz lepiej, powoli.
+**Ishmael:** Wszyscy jakoś dorastamy.
+**Don Quixote:** Mmm~ Wybornie!
+**Don Quixote:** Przeto! Może urządzimy sobie dziś zawczasu wielką im-pre-zę?
+**Ishmael:** Chyba nie poszłaś aż tam po to…?
+**Faust:** Z wyjaśnień Dantego wynika, że sednem tego zamieszania było… zdobycie stroju dla pana Heathcliffa.
+**Heathcliff:** …
+Heathcliff od dłuższego czasu siedział na krześle i trzymał się za głowę, jakby gryzło go poczucie własnej żałosności.
+**Don Quixote:** E-ekhm. Prawda to, ale… strój, któregośmy szukali, miał na sobie ten potworny olbrzym…
+**Don Quixote:** R-rozmiar też! Pewnie by nie pasował…
+**Heathcliff:** Daj spokój… To i tak nie były takie ciuchy, o jakie mi chodziło.
+**Rodion:** Heath… no przecież mówię, że jak dobijemy do lądu, to wszystko ci razem wybierzemy…
+**Heathcliff:** Ciuchy ciuchami… ale jeszcze to, no…
+**Meursault:** Masz na myśli statek-port, który wydał kupony do fryzjera i który minęliśmy.
+**Meursault:** Leżał poza naszą trasą, więc nie dało się spełnić warunków ich wykorzystania.
+**Hong Lu:** Włosami ja się zajmę. Często czesałem siostry i młodsze rodzeństwo.
+**Heathcliff:** Kto wie, ile jeszcze będziemy tu dryfować! A p-poza tym…
+**Heathcliff:** …Ja w ogóle nie wiem, co jest dobre, a co złe. Chciałem najpierw popróbować na ślepo, a jak coś nie wyjdzie, poszukać choć trochę lepszego sposobu.
+**Gregor:** Właściwie co ty takiego dostałeś, że tak się denerwujesz?
+**Heathcliff:** …Ha, niech będzie, co ma być.
+Westchnąwszy ciężko, Heathcliff wyciągnął zza pazuchy…
+**Dante:** List?
+**Gregor:** To jest ta rzecz, którą ci przekazano?
+**Hong Lu:** Och~ Takich kopert też u nas używaliśmy. Robi się je z bardzo luksusowego papieru i jest ich niewiele w obiegu.
+**Rodion:** Możemy przeczytać? Heath…
+**Heathcliff:** Jasne, nic tam wielkiego nie ma.
+**Rodion:** To… niech Dante przeczyta~ W końcu jest naszym szefem!
+**Dante:** N-no dobra.
+List, który podała mi Rodion, był zapisany pięknym, pochyłym pismem, równym jak haft…
+Przeczytałem, co w nim było.
+Z Wuthering Heights.
+Mamy zaszczyt zaprosić Szanownego Pana na ***.
+**Dante:** Eee… Co tu było napisane? Ktoś to zamazał, nie da się odczytać…
+**Dante:** …No to czytam dalej.
+Miejsce: Wuthering Heights w Gnieździe T Corp.
+Osoby przyjmujące zaproszenie prosimy o przybycie z niniejszym zaproszeniem do godziny 16 dnia 24.
+Będziemy wdzięczni, jeśli zechce Pan zaszczycić nas swoją obecnością.
+Z wyrazami szacunku,
 Nelly.
-**Dante:** Oh, and down here's a... postscript. It's written in a different handwriting from the rest of the letter...
-P.S. You have to be here, Heath. I'll be waiting. - Cathy.
-We had no way to tell what kind of 'occasion' it was on account of it being colored over, but...
-**Heathcliff:** …….
-... clearly, the rest of the letter's contents had stoked the fire of passion in Heathcliff's heart once again.
-**Rodion:** So...
-**Gregor:** You gotta look fashionable and classy for this Cathy person... right?
-**Heathcliff:** Well, yeah. But there's more to it than—
-**Rodion:** Shh. Quiet now.
-**Rodion:** Now I can clearly see why you were so impatient, 'Heath'.
-**Heathcliff:** Huh?! Why are you lookin' at me like that? Oi?!
-**Rodion:** I'll leave it up to you to style his hair, master hairdresser Hong Lu.
-**Hong Lu:** Huhu, I wouldn't call myself a master.
-**Heathcliff:** Oi, wait! W-where are you taking me? Guh, what in the bloody hell is this grip—
-**Ishmael:** Mmhm, yeah. Rodya's got quite the grip strength... You won't free yourself from her anytime soon.
-The two Sinners, practically hauling Heathcliff by his arms, disappeared into the Backdoor.
-Now, Heathcliff's fate was sealed. To be a mannequin to a now motivated(and unbearably bored) Rodya's various experimentations...
-**Don Quixote:** Ah, I can hang this trinket here, and... hmm hmm~
-Don Quixote began humming a song—a carol, perhaps—as she placed the various trinkets around the bus.
-**Dante:** …….
-I decided to go out to the deck for some air...
+**Dante:** A, i jeszcze… jest dopisek, innym charakterem pisma…
+P.S. Musisz przyjść, Heath. Będę czekać. Cathy.
+Co to za wydarzenie, nie dało się odczytać, bo ktoś to zamalował, ale…
+**Heathcliff:** …
+…nie ulegało wątpliwości, że ten list znów przyprawił serce Heathcliffa o szybsze bicie.
+**Rodion:** Czyli…
+**Gregor:** Musisz dobrze wypaść przed tą całą Cathy… więc trzeba się wystroić, tak?
+**Heathcliff:** To też, ale nie o to głównie…
+**Rodion:** Ciii, cisza.
+**Rodion:** Już dobrze rozumiem, czemu tak trudno ci czekać… ‘Heath’.
+**Heathcliff:** Co jest? Czemu tak na mnie patrzysz, jak podchodzisz? Ej?!
+**Rodion:** Mistrzu Hong Lu, fryzurę zostawiam w twoich rękach.
+**Hong Lu:** Hi, hi, żaden ze mnie mistrz.
+**Heathcliff:** Ej, czekaj! G-gdzie mnie ciągniecie?! A niech to, co za siła…
+**Ishmael:** Hm. Rodion ma naprawdę mocny chwyt… Nie wyrwiesz się.
+Dwójka Grzeszników, trzymając Heathcliffa pod ręce, zniknęła z nim za Tylnymi Drzwiami.
+Pewnie Rodion, natchniona listem (i, jak sama mówiła, umierająca z nudów), zrobi z niego manekin do ćwiczeń w strojeniu…
+**Don Quixote:** Tę ozdobę zawieszę tutaj… hm, hm~
+Don Quixote samowolnie i z zapałem dekorowała autobus, nucąc coś, co mogło być kolędą, a może i nie.
+**Dante:** …
+Wyszedłem na chwilę na pokład…
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-I leaned on the railing and dug through my pockets.
-... The wooden doll Domino the Hunter gave me just as we hurriedly left.
-I held it and felt its texture under my fingers. My eyes looked into the distance, toward where the Outskirts lie.
-I thought for a moment about the gnomes, the giant, and the things Domino told me.
-**Dante:** Stories, different from those of the City...
-Faust approached from behind and stood next to me. I wasn't sure how much of what I said she heard.
-**Faust:** Follow the stars, Dante. Star by star. Then... you will one day learn.
-**Faust:** So for now, follow the closest star that shines before your eyes.
-Yeah.
-I have to focus on the stories of the City for now.
-I don't even know who I really am, after all.
-**Sinners** (*LCB*): !()#&)(&*!@($%!!!!
-Joyous laughter and frustrated howls echoed out of the cabins. They must've finished dressing up Heathcliff.
-**Dante:** ... Why don't we go take a look at how Heathcliff is doing, Faust?
-**Faust:** You make a rather tempting offer, Dante.
-The added color to the Bus's interior warmed my heart a little.
+…oparłem się lekko o reling i pogrzebałem w kieszeni.
+Wyjąłem z niej drewnianą figurkę, którą w pośpiechu rzucił mi Łowca imieniem Domino.
+Obracając ją w palcach, patrzyłem w dal, tam, gdzie zapewne leżały Peryferie.
+Przez chwilę krążyły mi po głowie gnomy, olbrzym i słowa Domino.
+**Dante:** Na Peryferiach też każdy ma swoje życie.
+**Dante:** Inne niż w Mieście…
+Faust, która nie wiem od kiedy się przysłuchiwała, podeszła miarowym krokiem i stanęła obok mnie.
+**Faust:** Jeśli będzie pan szedł za gwiazdami, jedną po drugiej, kiedyś się pan dowie, Dante.
+**Faust:** Na razie wystarczy więc gonić tę gwiazdę, która świeci tuż przed panem.
+Tak.
+Teraz pilniejsze jest skupienie się na tym, co dzieje się w Mieście.
+W końcu nawet nie pamiętam porządnie, kim jestem.
+**Grzesznicy** (*LCB*): !()#&)(&*!@($%!!!!
+Z głębi kabiny dochodziły nerwowe wrzaski i gromki śmiech; widać skończyli stroić Heathcliffa.
+**Dante:** …Może pójdziemy zobaczyć, co tam zrobili z Heathcliffem, Faust?
+**Faust:** Trudno odmówić takiej propozycji.
+Wnętrze autobusu, już trochę bardziej kolorowe niż przedtem, nagle wydało mi się ciepłe.

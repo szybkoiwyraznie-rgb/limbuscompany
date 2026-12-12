@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=14].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 2 z liczbą Cykli 5 lub więcej i limitem 150 tur łącznych przed końcem Sezonu 2: Reminiscence (dotyczy rekordów rozpoczętych po 23/09/15 20:15 (KST))",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 2 z liczbą Cykli 5 lub więcej i limitem 150 tur łącznych przed końcem Sezonu 2: Reminiscence (dotyczy rekordów rozpoczętych po 23/09/15 20:15 (KST))",
       "kr_sha256": "f041bf31c92b8445c6e0286f1c1c25487aa4a2a6bcbbb7f4d7641da0a5db3dec",
       "en_sha256": "877ec0835431e6de0ef27d87ea78e92da82a9a9f996c43d4929aeec535e2449c",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=21].desc": {
-      "pl": "Zdobyto za ukończenie stacji końcowej Kolei Załamania — Linia 3",
+      "pl": "Zdobyto za ukończenie stacji końcowej Lustrzanej Kolei Refrakcyjnej — Linia 3",
       "kr_sha256": "333e756123f6f7234720488abd30cec7ae0de0e3693eaf0af23fd4db9bcb6946",
       "en_sha256": "4d8154c6c31da32d46b2f56b230fa781fba07ce6deefac1a806ea7041a96eb31",
       "origin": "ai"
@@ -181,25 +181,25 @@
       "origin": "ai"
     },
     "dataList[id=23].desc": {
-      "pl": "Zdobyto z wydarzenia „Oddam Ciało, by Złamać Ich Kości”",
+      "pl": "Zdobyto z wydarzenia „Poświęcić ciało, by zmiażdżyć kości”",
       "kr_sha256": "602069e079d813e3aaf730b9c9db6bd58631482f342b7285dea9a0a9b8f48c06",
       "en_sha256": "a9159748acd8c345ad9955b90560f3d74b411e015e3a9507e6ffd09e1ba6db57",
       "origin": "ai"
     },
     "dataList[id=23].name": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości",
       "kr_sha256": "9509ec09eb2b43783f11239f2ca90599d3658ab19069fb09a3ca4b93231cb723",
       "en_sha256": "c720dfea4335cbf0876933d387d947209aeb83862fd66e0f451e965431a88374",
       "origin": "ai"
     },
     "dataList[id=24].desc": {
-      "pl": "Zdobyto z wydarzenia „Oddam Ciało, by Złamać Ich Kości”",
+      "pl": "Zdobyto z wydarzenia „Poświęcić ciało, by zmiażdżyć kości”",
       "kr_sha256": "602069e079d813e3aaf730b9c9db6bd58631482f342b7285dea9a0a9b8f48c06",
       "en_sha256": "a9159748acd8c345ad9955b90560f3d74b411e015e3a9507e6ffd09e1ba6db57",
       "origin": "ai"
     },
     "dataList[id=24].name": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości — Specjalny Bilet",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości — Specjalny Bilet",
       "kr_sha256": "5b4902bc378912e04025235fd6f9a001c6c96c7f9dd04fddb1f758ba8fb87623",
       "en_sha256": "567bf74cde57018f010a5d344ce55c70d917e4dfde07cacea31d50eb28402a94",
       "origin": "ai"
@@ -283,37 +283,37 @@
       "origin": "ai"
     },
     "dataList[id=30].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
     },
     "dataList[id=31].desc": {
-      "pl": "Zdobyto z wydarzenia Czas Zabijania Czasu",
+      "pl": "Zdobyto z wydarzenia Czas zabijania czasu",
       "kr_sha256": "d1e30ba194078e40b5b5692cd77f097e792d7e8ef36102f8865c29de8f9a7126",
       "en_sha256": "75d6b4936612f2a63ff6ecf16f0ee19f7a089986274704fc8629a59f76e83c8f",
       "origin": "ai"
     },
     "dataList[id=31].name": {
-      "pl": "Czas Zabijania Czasu",
+      "pl": "Czas zabijania czasu",
       "kr_sha256": "c69542103a65b1ae48bbc11729f9d1fe743394e73df134c756cca95aeb4e4ed0",
       "en_sha256": "4f6bb38b5d15b5696ef94bc157228a44c4e1f9b13f394949b1eeab46e961ae3a",
       "origin": "ai"
     },
     "dataList[id=32].desc": {
-      "pl": "Zdobyto z wydarzenia Czas Zabijania Czasu",
+      "pl": "Zdobyto z wydarzenia Czas zabijania czasu",
       "kr_sha256": "d1e30ba194078e40b5b5692cd77f097e792d7e8ef36102f8865c29de8f9a7126",
       "en_sha256": "75d6b4936612f2a63ff6ecf16f0ee19f7a089986274704fc8629a59f76e83c8f",
       "origin": "ai"
     },
     "dataList[id=32].name": {
-      "pl": "Czas Zabijania Czasu — Specjalny Bilet",
+      "pl": "Czas zabijania czasu — Specjalny Bilet",
       "kr_sha256": "177dade842697aeb84e1ef5d3ef9a964893090028fdb13d0ca37f94aadffa6a7",
       "en_sha256": "026a1dc6cb03354b320b1421a3e5f6bd36f3e03bbd90420f3b37511c88e7e8a1",
       "origin": "ai"
     },
     "dataList[id=33].desc": {
-      "pl": "Zdobyto za ukończenie Odcinka 4 Kolei Załamania — Linia 4",
+      "pl": "Zdobyto za ukończenie Odcinka 4 Lustrzanej Kolei Refrakcyjnej — Linia 4",
       "kr_sha256": "010e5b713fa5dfe5bd0385f690bfc4d7f511ec14c717132843a992fa2bb07fc9",
       "en_sha256": "8de7a703687fa9bc769d0564bce9bb0f751b0962edd6dd94823580a3a3a63038",
       "origin": "ai"
@@ -337,25 +337,25 @@
       "origin": "ai"
     },
     "dataList[id=35].desc": {
-      "pl": "Zdobyto z wydarzenia Morderstwo w Ekspresie WARP",
+      "pl": "Zdobyto z wydarzenia Morderstwo w Warp Expressie",
       "kr_sha256": "5270e569935df54494d3f58b8e06a6246c7c9d6f3a376b0f5ca2f27ad4503f4a",
       "en_sha256": "22deb80cc5f9ca461050c1c762e361bc8acfd96e2035ba7f4b57668f2b3d44e7",
       "origin": "ai"
     },
     "dataList[id=35].name": {
-      "pl": "Morderstwo w Ekspresie WARP",
+      "pl": "Morderstwo w Warp Expressie",
       "kr_sha256": "318990182fc982c44a6bba37ac09862e88c03d83d0e7cbf3fcc7c238e20814ca",
       "en_sha256": "3b0ffebe3a4479ed6d080e22cfdd588937949981eebddfef7079bf342adf51a4",
       "origin": "ai"
     },
     "dataList[id=36].desc": {
-      "pl": "Zdobyto z wydarzenia Morderstwo w Ekspresie WARP",
+      "pl": "Zdobyto z wydarzenia Morderstwo w Warp Expressie",
       "kr_sha256": "5270e569935df54494d3f58b8e06a6246c7c9d6f3a376b0f5ca2f27ad4503f4a",
       "en_sha256": "22deb80cc5f9ca461050c1c762e361bc8acfd96e2035ba7f4b57668f2b3d44e7",
       "origin": "ai"
     },
     "dataList[id=36].name": {
-      "pl": "Morderstwo w Ekspresie WARP — Specjalny Bilet",
+      "pl": "Morderstwo w Warp Expressie — Specjalny Bilet",
       "kr_sha256": "38f86cf8442e4bd485385ad63b952650300d95c4da49332a535c9b98386d58b6",
       "en_sha256": "b109e68af61270fff127fb319c886cedb1477ac2b54294d4033ef7c519c5cba5",
       "origin": "ai"
@@ -427,37 +427,37 @@
       "origin": "ai"
     },
     "dataList[id=41].name": {
-      "pl": "Biuro Kropki",
+      "pl": "Biuro Kropka",
       "kr_sha256": "5050ca5ee8c12ed176ec53af225a67bb9d19191622b48deedb910818c7190b41",
       "en_sha256": "a214a1f3b673875e22bec77b00f3642b48a2be4249a1d1525231491968cb358c",
       "origin": "ai"
     },
     "dataList[id=42].desc": {
-      "pl": "Zdobyto z wydarzenia Okresowe Badania LCB",
+      "pl": "Zdobyto z wydarzenia Okresowe badania LCB",
       "kr_sha256": "b98fe7c9ebbd7d1a9c7d5b8595942e56e90036790f8695dd642d8e00d24c4536",
       "en_sha256": "86eefe91d24d2145aead122effc7ca4d287e8ce3452fbfa074381f9e877a0599",
       "origin": "ai"
     },
     "dataList[id=42].name": {
-      "pl": "Okresowe Badania LCB",
+      "pl": "Okresowe badania LCB",
       "kr_sha256": "65c5e58a8bd7a86fe398040bee99a7add09898b4b1b363a24746832ccc2c98d6",
       "en_sha256": "5a1f00b1efc7ac94c8e8c40a3ba4610ee90675355389d7025457fdcaf18b741a",
       "origin": "ai"
     },
     "dataList[id=43].desc": {
-      "pl": "Zdobyto z wydarzenia Okresowe Badania LCB",
+      "pl": "Zdobyto z wydarzenia Okresowe badania LCB",
       "kr_sha256": "b98fe7c9ebbd7d1a9c7d5b8595942e56e90036790f8695dd642d8e00d24c4536",
       "en_sha256": "86eefe91d24d2145aead122effc7ca4d287e8ce3452fbfa074381f9e877a0599",
       "origin": "ai"
     },
     "dataList[id=43].name": {
-      "pl": "Okresowe Badania LCB — Specjalny Bilet",
+      "pl": "Okresowe badania LCB — Specjalny Bilet",
       "kr_sha256": "95e58ae21b2820005f8699852089d0657dfa59672216eaf46b99c67e65b582dc",
       "en_sha256": "a39725694375a26f5b8ae67abc0f4817e497f5842f14debe4df2f87e0296e181",
       "origin": "ai"
     },
     "dataList[id=44].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 5",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 5",
       "kr_sha256": "44f35a380ed49b5dc974d18fb85e0290c785c0f957e3345bfd148b3065e15f99",
       "en_sha256": "47e7c2ed6e525e806819cf637745a4fa99055a7cd226936f00dc3754b6a79ed0",
       "origin": "ai"
@@ -541,25 +541,25 @@
       "origin": "ai"
     },
     "dataList[id=50].desc": {
-      "pl": "Zdobyto z wydarzenia Nocne Sprzątanie",
+      "pl": "Zdobyto z wydarzenia Nocne zamiatanie",
       "kr_sha256": "9dba66ee5eb4e65e86b0155d05cf53e78a1555a3a84d75d0fb0fa5bb0c16b684",
       "en_sha256": "0eba506c0b3dcf955299938c3c3604a803ab1ff37947485891d5759eb10cd5b0",
       "origin": "ai"
     },
     "dataList[id=50].name": {
-      "pl": "Nocne Sprzątanie",
+      "pl": "Nocne zamiatanie",
       "kr_sha256": "0e5d3b316cc6023f3e65d07f618dd0b16950d03736e7c5c88382863bde671114",
       "en_sha256": "0f36a2f9ac9610687d75510e61862a902fab0ae6e8260394e567b107a7d7b9d9",
       "origin": "ai"
     },
     "dataList[id=51].desc": {
-      "pl": "Zdobyto z wydarzenia Nocne Sprzątanie",
+      "pl": "Zdobyto z wydarzenia Nocne zamiatanie",
       "kr_sha256": "9dba66ee5eb4e65e86b0155d05cf53e78a1555a3a84d75d0fb0fa5bb0c16b684",
       "en_sha256": "0eba506c0b3dcf955299938c3c3604a803ab1ff37947485891d5759eb10cd5b0",
       "origin": "ai"
     },
     "dataList[id=51].name": {
-      "pl": "Nocne Sprzątanie — Specjalny Bilet",
+      "pl": "Nocne zamiatanie — Specjalny Bilet",
       "kr_sha256": "b89d6cb4ed457a897ab5d46d86f79d9f2370d3c0c2db16b925aa3ba277fba2ca",
       "en_sha256": "74ef2fe497855c8347343a9833610fe9f4a5dd830f54e32c658939f8e4944d64",
       "origin": "ai"
@@ -613,25 +613,25 @@
       "origin": "ai"
     },
     "dataList[id=56].desc": {
-      "pl": "Zdobyto z wydarzenia Wiosenny Szlif",
+      "pl": "Zdobyto z wydarzenia Wiosenne szlify",
       "kr_sha256": "470bbd429f0efd1e0d6ceb727136f3f17f2d47c0bbd80c08fee5d8f15a4cd0d2",
       "en_sha256": "4d3014405be9b549be200c657543a6e078d7a9ed99775d0f27bf119d90f2e37b",
       "origin": "ai"
     },
     "dataList[id=56].name": {
-      "pl": "Wiosenny Szlif",
+      "pl": "Wiosenne szlify",
       "kr_sha256": "6752961b28158e5ae4597a751f56155788f1bbb4bbc35d15401c371d23dd20f0",
       "en_sha256": "f67d2577b913960a2f6a63f1557db66fc048cea270a266f4d964a9f0c39cb129",
       "origin": "ai"
     },
     "dataList[id=57].desc": {
-      "pl": "Zdobyto z wydarzenia Wiosenny Szlif",
+      "pl": "Zdobyto z wydarzenia Wiosenne szlify",
       "kr_sha256": "470bbd429f0efd1e0d6ceb727136f3f17f2d47c0bbd80c08fee5d8f15a4cd0d2",
       "en_sha256": "4d3014405be9b549be200c657543a6e078d7a9ed99775d0f27bf119d90f2e37b",
       "origin": "ai"
     },
     "dataList[id=57].name": {
-      "pl": "Wiosenny Szlif — Specjalny Bilet",
+      "pl": "Wiosenne szlify — Specjalny Bilet",
       "kr_sha256": "f024895a636b817cc708b0dcd2a15f87fbd71f0f68bd3b16e757ca53414ad16b",
       "en_sha256": "f83ff87799f77d44170ae2922d56b4937cb053b508e0d1be8a81216105f7164f",
       "origin": "ai"
@@ -667,31 +667,31 @@
       "origin": "ai"
     },
     "dataList[id=5].name": {
-      "pl": "Grzech: Smutek",
+      "pl": "Grzech: Przygnębienie",
       "kr_sha256": "7008c05dd58972ec1000cf7a2cedb420e8974187620e1cc9eef1cbf3620239ed",
       "en_sha256": "41c060325587c04ae26032457c07cdd76ccf28b314f6c4d479e59e6a15c9bb91",
       "origin": "ai"
     },
     "dataList[id=60].desc": {
-      "pl": "Zdobyto z wydarzenia Pielgrzymka Współczucia",
+      "pl": "Zdobyto z wydarzenia Pielgrzymka dobrej woli",
       "kr_sha256": "96cb24610f6375c5b9322d50606d1084fa2b80b2f0e9b34797a6229f3e691cf8",
       "en_sha256": "626b9d57ab9a9084df72befbc97532ea0ccb70e941d1d8656f04f8af13850fba",
       "origin": "ai"
     },
     "dataList[id=60].name": {
-      "pl": "Pielgrzymka Współczucia",
+      "pl": "Pielgrzymka dobrej woli",
       "kr_sha256": "263eaa64c692918a03c19ea0e799baa8140fc83a9cc391374af2db249f56dd05",
       "en_sha256": "50f5016d85c6ff8d894bd5a6f1c6cc72c3b8a6d9fa36df52b16f97745eedbadd",
       "origin": "ai"
     },
     "dataList[id=61].desc": {
-      "pl": "Zdobyto z wydarzenia Pielgrzymka Współczucia",
+      "pl": "Zdobyto z wydarzenia Pielgrzymka dobrej woli",
       "kr_sha256": "96cb24610f6375c5b9322d50606d1084fa2b80b2f0e9b34797a6229f3e691cf8",
       "en_sha256": "626b9d57ab9a9084df72befbc97532ea0ccb70e941d1d8656f04f8af13850fba",
       "origin": "ai"
     },
     "dataList[id=61].name": {
-      "pl": "Pielgrzymka Współczucia — Specjalny Bilet",
+      "pl": "Pielgrzymka dobrej woli — Specjalny Bilet",
       "kr_sha256": "7ebcf43543eabaf33b394ac3e0e00a7863af0a9ff16fc5bdc9dc547f1ba10ccd",
       "en_sha256": "2061cc4e9758e73178bd31344d4772adb31550408199c25d01ac571293977d9d",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[id=63].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 1 BokGak",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 1 BokGak",
       "kr_sha256": "857f6a63e345b3a5bfe4e35d748a1ba1137f4b5f801f2911c281c1c785392549",
       "en_sha256": "03720342e59bab190bca0b1309faf0b598e6997f625e027a658fcfb28732b1e7",
       "origin": "ai"
@@ -793,31 +793,31 @@
       "origin": "ai"
     },
     "dataList[id=72].desc": {
-      "pl": "Zdobyto z wydarzenia Splatanie Pasm",
+      "pl": "Zdobyto z wydarzenia Splatanie nici",
       "kr_sha256": "e1cf3fa61b0312fe58441d90acb27b1bde7c38f773376212a71ea73e233d25a9",
       "en_sha256": "c359d5da040f8b35be765962b4a519d69ec8886bd484a9615bea41872b0a862f",
       "origin": "ai"
     },
     "dataList[id=72].name": {
-      "pl": "Splatanie Pasm",
+      "pl": "Splatanie nici",
       "kr_sha256": "3833f728fb44196fc3a13162c0d6fd08614bf7c7a193876fad0340a66795992b",
       "en_sha256": "262b8fedec51286669b3f159f0ca7f508059b66280e63eb1a496384f38050b36",
       "origin": "ai"
     },
     "dataList[id=73].desc": {
-      "pl": "Zdobyto z wydarzenia Splatanie Pasm",
+      "pl": "Zdobyto z wydarzenia Splatanie nici",
       "kr_sha256": "e1cf3fa61b0312fe58441d90acb27b1bde7c38f773376212a71ea73e233d25a9",
       "en_sha256": "c359d5da040f8b35be765962b4a519d69ec8886bd484a9615bea41872b0a862f",
       "origin": "ai"
     },
     "dataList[id=73].name": {
-      "pl": "Splatanie Pasm — Specjalny Bilet",
+      "pl": "Splatanie nici — Specjalny Bilet",
       "kr_sha256": "aa4a7c1c21055f44f12822c9c5a67ec8247ab4ca2e44326e828384b13d9f8e62",
       "en_sha256": "8a8b55555bfe3e3faec0fa155163337587395a88dc64356da0b7feea5f407360",
       "origin": "ai"
     },
     "dataList[id=74].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 6",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 6",
       "kr_sha256": "764871a68edfc18d0354d59c2b66c76b948fa326c10a60efc1525cdbbe1e0178",
       "en_sha256": "3e887f60bcea473b2e0b9829cfa4152da41c1c44c97f131101caecb9352c9523",
       "origin": "ai"
@@ -841,25 +841,25 @@
       "origin": "ai"
     },
     "dataList[id=76].desc": {
-      "pl": "Zdobyto z wydarzenia Pamięć Doświadczenia",
+      "pl": "Zdobyto z wydarzenia Pamięć doświadczeń",
       "kr_sha256": "e69988285f4cb230e46f43010d5faa4929f34a9a92c08d7edba4f75c22d8a5a4",
       "en_sha256": "0b0017748fd00e5c7e40eba25275431ebfcecf04050d2f65d3b588d6a5c87015",
       "origin": "ai"
     },
     "dataList[id=76].name": {
-      "pl": "Pamięć Doświadczenia",
+      "pl": "Pamięć doświadczeń",
       "kr_sha256": "f9eb86699cc3a3ef89e3845d4f72b1be96dcd5b68ad7cad3f55e08ab7a938439",
       "en_sha256": "9c7cf3d4194cada8e7293e15fea03daca222d9e843c9e158aaf19e1e0dd44db4",
       "origin": "ai"
     },
     "dataList[id=77].desc": {
-      "pl": "Zdobyto z wydarzenia Pamięć Doświadczenia",
+      "pl": "Zdobyto z wydarzenia Pamięć doświadczeń",
       "kr_sha256": "e69988285f4cb230e46f43010d5faa4929f34a9a92c08d7edba4f75c22d8a5a4",
       "en_sha256": "0b0017748fd00e5c7e40eba25275431ebfcecf04050d2f65d3b588d6a5c87015",
       "origin": "ai"
     },
     "dataList[id=77].name": {
-      "pl": "Pamięć Doświadczenia — Specjalny Bilet",
+      "pl": "Pamięć doświadczeń — Specjalny Bilet",
       "kr_sha256": "5684ae0d5e3ee15fe58842c9294d273e453b548b2581e2162a6d350cce8ca25a",
       "en_sha256": "5a58651ecfddfcf65655dd5cca2c966980a75ca5ba02455de027849bec4baa47",
       "origin": "ai"
@@ -871,13 +871,13 @@
       "origin": "ai"
     },
     "dataList[id=78].name": {
-      "pl": "Fikser o Świcie",
+      "pl": "Fikser o brzasku",
       "kr_sha256": "9acb7d0c46c0560bab54a7544efd0d6f870ca5edca2be5ccc8d90d5e130394c9",
       "en_sha256": "50adf92df3203e210a5c6202c62388d87aaf102c72d03c8ce0b850196f54a965",
       "origin": "ai"
     },
     "dataList[id=79].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 2 BokGak",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 2 BokGak",
       "kr_sha256": "608e508d053a366c53583593037146c3cf598e65908e103eeffa4cba319e5a6a",
       "en_sha256": "d85952a65d98c6db370969af2b791ea0cc291601cf88e29fea55cc380ae7f2d8",
       "origin": "ai"
@@ -943,7 +943,7 @@
       "origin": "ai"
     },
     "dataList[id=86].name": {
-      "pl": "Biuro Klinów",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"

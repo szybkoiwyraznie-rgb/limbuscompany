@@ -43,19 +43,19 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10159].content": {
-      "pl": "Ukończ Przyjęcie, pokonawszy wszystkich Fikserów Biura Świtu w jednej walce",
+      "pl": "Ukończ Przyjęcie, pokonawszy wszystkich Fikserów Biura Jutrzenka w jednej walce",
       "kr_sha256": "1e5af03ee111420731269570d1621ab52cfdec50d602051fcbf7dbd103c7ef07",
       "en_sha256": "0e2053ca65b8f48d49ef07976651ce509ea81d833468a93fbb804414f8acef8f",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10160].content": {
-      "pl": "Ukończ Przyjęcie, pokonawszy wszystkich Fikserów Biura Klina w jednej walce",
+      "pl": "Ukończ Przyjęcie, pokonawszy wszystkich Fikserów Biura Klin w jednej walce",
       "kr_sha256": "07b0138b39f45df6f31393ec675d61f8f437046376492cba5f10fd870752408b",
       "en_sha256": "737172a600f6e4f7fdaca86e94239215c505f055a275e7c33e202bd8c9b23274",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10161].content": {
-      "pl": "Ukończ Przyjęcie Biura Świtu / Biura Klina",
+      "pl": "Ukończ Przyjęcie Biura Jutrzenka / Biura Klin",
       "kr_sha256": "5a390ed3c9809ac915390c5ed3f31b8ced6aabbc267316a282b2986d45a99555",
       "en_sha256": "7006e4bf22df84347071225325e9261e9ab64d721ee01f6b1a93e9d5ff14e89d",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10166].content": {
-      "pl": "Ukończ Przyjęcie z mniej niż 5 aktywacjami Umiejętności łączonych Fikserów Biura Klina",
+      "pl": "Ukończ Przyjęcie z mniej niż 5 aktywacjami Umiejętności łączonych Fikserów Biura Klin",
       "kr_sha256": "235e7f0cc51947be964e897257648f6a472fc4c51293c1a7843dbfee1e8b8f96",
       "en_sha256": "aaaf4f6373b4b093979b513ccc4f96b56a1f701e7200eecb731f790241219fff",
       "origin": "ai"
@@ -109,25 +109,25 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10170].content": {
-      "pl": "Ukończ Przyjęcie, nie dopuszczając do Oszołomienia sojuszników 5 razy lub więcej",
+      "pl": "Ukończ Przyjęcie, nie dopuszczając do Przełamania sojuszników 5 razy lub więcej",
       "kr_sha256": "a53c24aacba7ae9c02d7af337296695b44cbdd1fb6aca80797dad311a64f1493",
       "en_sha256": "e5e24f42f45f24480368bbd2c1780550ab759829144b032cfa2981f83088df47",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20080].content": {
-      "pl": "Ukończ Przyjęcie, pokonawszy wszystkich Fikserów Biura Świtu w jednej walce",
+      "pl": "Ukończ Przyjęcie, pokonawszy wszystkich Fikserów Biura Jutrzenka w jednej walce",
       "kr_sha256": "1e5af03ee111420731269570d1621ab52cfdec50d602051fcbf7dbd103c7ef07",
       "en_sha256": "0e2053ca65b8f48d49ef07976651ce509ea81d833468a93fbb804414f8acef8f",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20081].content": {
-      "pl": "Ukończ Przyjęcie, pokonawszy wszystkich Fikserów Biura Klina w jednej walce",
+      "pl": "Ukończ Przyjęcie, pokonawszy wszystkich Fikserów Biura Klin w jednej walce",
       "kr_sha256": "07b0138b39f45df6f31393ec675d61f8f437046376492cba5f10fd870752408b",
       "en_sha256": "737172a600f6e4f7fdaca86e94239215c505f055a275e7c33e202bd8c9b23274",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20082].content": {
-      "pl": "Ukończ Przyjęcie Biura Świtu / Biura Klina",
+      "pl": "Ukończ Przyjęcie Biura Jutrzenka / Biura Klin",
       "kr_sha256": "5a390ed3c9809ac915390c5ed3f31b8ced6aabbc267316a282b2986d45a99555",
       "en_sha256": "7006e4bf22df84347071225325e9261e9ab64d721ee01f6b1a93e9d5ff14e89d",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20086].content": {
-      "pl": "Ukończ Przyjęcie, gdy sojusznik wygra co najmniej 1 Starcie z Umiejętnością „Płonący Cios” Philipa w jednej walce",
+      "pl": "Ukończ Przyjęcie, gdy sojusznik wygra co najmniej 1 Starcie z Umiejętnością „Płonący cios” Philipa w jednej walce",
       "kr_sha256": "11b4362b82f3aca360dd1f541b2a45d74345712fbdf52ee11e600f62f5507553",
       "en_sha256": "0232308a5bb97c39f494715ab064d349c0993f75392f74560e0697c3457dcfbb",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20089].content": {
-      "pl": "Ukończ Przyjęcie z mniej niż 3 aktywacjami Umiejętności łączonych Fikserów Biura Klina",
+      "pl": "Ukończ Przyjęcie z mniej niż 3 aktywacjami Umiejętności łączonych Fikserów Biura Klin",
       "kr_sha256": "5fcc2872f37fc26f07e408176cf23a8a7ec4c216ba8cee5004f4cf35d4f445d0",
       "en_sha256": "0bca54e677ddbfc67f7db47cc5aa04b9aae5c4947c30babe219688de5770bee0",
       "origin": "ai"
@@ -301,13 +301,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_walpu10_03_desc_01].content": {
-      "pl": "Dotknij drzwi, aby wejść do walki na poziomie Łatwym. Walka zużywa Moduł Enkefalinu przy wejściu. Na poziomie Łatwym Tożsamości na poziomie niższym niż 65 podnoszone są do poziomu 65. Ponadto Stopień Synchronizacji Tożsamości i Stopień Splotu Nici E.G.O niższy niż 3 podnoszony jest do 3.",
+      "pl": "Dotknij drzwi, aby wejść do walki na poziomie Łatwym. Walka zużywa Moduł Enkefalinu przy wejściu. Na poziomie Łatwym Tożsamości na poziomie niższym niż 65 podnoszone są do poziomu 65. Ponadto Stopień Synchronizacji Tożsamości i Stopień Interpretacji Anomalii E.G.O niższy niż 3 podnoszony jest do 3.",
       "kr_sha256": "e18004a3b327f08e2c8da8520d43e29a508afa554cb129f448795fbdcfc94393",
       "en_sha256": "afdee1eab0f609faad615defea7b96c598ebdef14c1d83fb3375e2eae5b5301b",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_walpu10_03_desc_02].content": {
-      "pl": "Ukończenie walki na poziomie Łatwym odblokowuje walkę na poziomie Trudnym. Na poziomie Trudnym obowiązują obecne Poziomy Tożsamości, Stopnie Synchronizacji Tożsamości i Stopnie Splotu Nici E.G.O.",
+      "pl": "Ukończenie walki na poziomie Łatwym odblokowuje walkę na poziomie Trudnym. Na poziomie Trudnym obowiązują obecne Poziomy Tożsamości, Stopnie Synchronizacji Tożsamości i Stopnie Interpretacji Anomalii E.G.O.",
       "kr_sha256": "d8be413b31b42f908ba2bacfd5c6ecbb71d5c42c5adaaea8f53686c7e070fd10",
       "en_sha256": "f8561d1616f1cf97fa69d0f64ab58213e419ac56f297c8698789a9d207d5a9a8",
       "origin": "ai"
@@ -379,25 +379,25 @@
       "origin": "ai"
     },
     "dataList[id=walpu_battle_name_10574].content": {
-      "pl": "Biuro Świtu / Biuro Klina",
+      "pl": "Biuro Jutrzenka / Biuro Klin",
       "kr_sha256": "6b4aa84edc9fa2a7a55c612abdf3c55d630d155fdbd74b7bf3eaec9a6a83bd8e",
       "en_sha256": "908a6efc83de01384ad30560bab41a52444d1953aa9317b7602cb3d3dab434a2",
       "origin": "ai"
     },
     "dataList[id=walpu_battle_name_10575].content": {
-      "pl": "Biuro Świtu / Biuro Klina",
+      "pl": "Biuro Jutrzenka / Biuro Klin",
       "kr_sha256": "6b4aa84edc9fa2a7a55c612abdf3c55d630d155fdbd74b7bf3eaec9a6a83bd8e",
       "en_sha256": "908a6efc83de01384ad30560bab41a52444d1953aa9317b7602cb3d3dab434a2",
       "origin": "ai"
     },
     "dataList[id=walpu_battle_name_10576].content": {
-      "pl": "Biuro Świtu / Biuro Klina",
+      "pl": "Biuro Jutrzenka / Biuro Klin",
       "kr_sha256": "6b4aa84edc9fa2a7a55c612abdf3c55d630d155fdbd74b7bf3eaec9a6a83bd8e",
       "en_sha256": "908a6efc83de01384ad30560bab41a52444d1953aa9317b7602cb3d3dab434a2",
       "origin": "ai"
     },
     "dataList[id=walpu_battle_name_10577].content": {
-      "pl": "Biuro Świtu / Biuro Klina",
+      "pl": "Biuro Jutrzenka / Biuro Klin",
       "kr_sha256": "6b4aa84edc9fa2a7a55c612abdf3c55d630d155fdbd74b7bf3eaec9a6a83bd8e",
       "en_sha256": "908a6efc83de01384ad30560bab41a52444d1953aa9317b7602cb3d3dab434a2",
       "origin": "ai"

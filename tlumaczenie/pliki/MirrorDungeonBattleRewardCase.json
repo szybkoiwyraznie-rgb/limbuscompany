@@ -13,25 +13,25 @@
       "origin": "ai"
     },
     "dataList[id=dungeon_battle_reward_case_format_cost_and_all_tier_gift_acquisition].content": {
-      "pl": "Zyskaj {0} Kosztu\n{1}% szansy na losowy Dar E.G.O",
+      "pl": "Zyskaj {0} Kosztu\n{1}% szansy na losowy E.G.O Gift",
       "kr_sha256": "1a1493be873b3cb7b10f5e8d736b7b397eb92753de6fc182a47a72f87b1ee718",
       "en_sha256": "ab34923dbb5efdc7731cd057fec3623e659ac718b85882c782a527d90a97c4e6",
       "origin": "ai"
     },
     "dataList[id=dungeon_battle_reward_case_format_cost_and_gift_acquisition].content": {
-      "pl": "Zyskaj {0} Kosztu\n{1}% szansy na losowy Dar E.G.O rangi {2} lub niższej (z kategorii słowa kluczowego wybranego na starcie)",
+      "pl": "Zyskaj {0} Kosztu\n{1}% szansy na losowy E.G.O Gift rangi {2} lub niższej (z kategorii słowa kluczowego wybranego na starcie)",
       "kr_sha256": "f5ed629a6165d7b14ff66b3cdaf96dc64c1104a4aafaf239dd44d62decdc48fe",
       "en_sha256": "ee9a0f1ec391c8aadbf2944bece0bbc73c7cdaf6f1ac665a551b0a99adff6a7d",
       "origin": "ai"
     },
     "dataList[id=dungeon_battle_reward_case_format_cost_and_gift_acquisition_from_start_keyword].content": {
-      "pl": "Zyskaj {0} Kosztu\n{1}% szansy na losowy Dar E.G.O ({3}) rangi {2}",
+      "pl": "Zyskaj {0} Kosztu\n{1}% szansy na losowy E.G.O Gift ({3}) rangi {2}",
       "kr_sha256": "533273e36409f08429183a9f546fb89c1be8209f77444be20c632e5fba9c7c7a",
       "en_sha256": "d2e8b24dfa60d3704ae9a5cbb197cd2893cac30b67f9e4fb71d336aaf5a9cc90",
       "origin": "ai"
     },
     "dataList[id=dungeon_battle_reward_case_format_cost_and_gift_acquisition_from_start_keyword_none_or_random].content": {
-      "pl": "Zyskaj {0} Kosztu\n{1}% szansy na losowy Dar E.G.O rangi {2}",
+      "pl": "Zyskaj {0} Kosztu\n{1}% szansy na losowy E.G.O Gift rangi {2}",
       "kr_sha256": "a5e275b1d0c1b1b64c888c75bf1ec2b7d3c074499e08525dc16aad7c5b485216",
       "en_sha256": "e97550d20eda90b7ee9ab830d58e08cecbd29db2088a8f5f9cf59eb424adc0de",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=dungeon_battle_reward_case_format_random_gift_acquisition].content": {
-      "pl": "Zyskaj losowy Dar E.G.O rangi {0}",
+      "pl": "Zyskaj losowy E.G.O Gift rangi {0}",
       "kr_sha256": "d3bf4737fa8dc9214506b9da6f76f350e438503d6feb082ee27441c02422d088",
       "en_sha256": "fb486a9fbfeb09d007292630c614aefe0de7a9c4136309303679cdd5c8a2d585",
       "origin": "ai"

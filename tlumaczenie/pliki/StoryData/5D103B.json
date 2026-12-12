@@ -1,0 +1,344 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Uciekaliśmy przed kwasem żołądkowym, który lał się na oślep.",
+      "kr_sha256": "96fc940623046dcc7aaa4efb6725b51bbb996a55405026eed21b6a8462cf598f",
+      "en_sha256": "51f9727caf1f754b769c714da15a7757bc222a03eb5c6585fde493d0f26bed4b"
+    },
+    "dataList[id=10].content": {
+      "pl": "To kto to niby? Pół człowiek, pół ryba?",
+      "kr_sha256": "3aab83dbb385499bccc2a4c26638747f23cec50f1630254de8b2446217d4ea8c",
+      "en_sha256": "876a8b6c3a6a554a0d20f9547316b27d1dce8296f9c9f82fe1ced33ff94bf6a6"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie ma czasu, więc powiem krótko.",
+      "kr_sha256": "c00d04602152ff9308f28769c8d19d35eae32276f63a86d4661c34b3640f5c39",
+      "en_sha256": "ecefaa6a3cc06dabe44d74bae4995ac401e3ccdeb17116cc86a5041d553c5ce1"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tutaj co dziesięć minut leje się obficie kwas.",
+      "kr_sha256": "8a69d9ba48ea42eaead9215f3e5eca4a91635f72d9e115ab6f9e0ff61e713fef",
+      "en_sha256": "f8cd2fc679df4c3478a88db3bbfe1164cba6cb834480e4d5e3bbd3f24043ed0d"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jeśli jesteście ze stali, nie będę was zatrzymywać…",
+      "kr_sha256": "9957890e05d6d94477a0dd8b89eff028659cc52d0caec1a9d24c2d34b03b72e5",
+      "en_sha256": "0bf60a18cdcff2c1db5d7ea20324ba9d41fe9563a1afc90fb6f9527b32d1d1ad"
+    },
+    "dataList[id=14].content": {
+      "pl": "…ale lepiej wybierzcie. Albo złapiecie linę, którą wam spuścimy, i się stąd wydostaniecie,",
+      "kr_sha256": "bfc42954a78996a5537296bfc77db8240efe5d8720a7e96b120e601b35852f7a",
+      "en_sha256": "8940e0fc52866be44781ba78dce5abe1893842dabb3b073d7c5c1c981f3b0b5d"
+    },
+    "dataList[id=15].content": {
+      "pl": "albo zostaniecie tu rozmiękłą pożywką i staniecie się jednym ciałem z tym bydlakiem.",
+      "kr_sha256": "cc1d248ee982d4841eb6327f02cccb35a8c58b68e392728db8da1755d5ba6d4e",
+      "en_sha256": "8bcf21628fda8458727f9c4d6f40001e4910e9e8cac544df6bfb598275abf1d8"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zresztą jak się roztopicie, to my wyłowimy chociaż broń!",
+      "kr_sha256": "0278d137f5e021559915988b36a194a9a7d0c9d562055b1a0a3984df717d8017",
+      "en_sha256": "deaa7d89cf821ee9cd5154c0d9ecb3729284490f898a848bfdbaaa232b360bc7"
+    },
+    "dataList[id=17].content": {
+      "pl": "Paru już się trochę roztopiło.",
+      "kr_sha256": "53771e3305ad1fdbb21734d2790ed87438ad7b069e2fa788b8173671f758c895",
+      "en_sha256": "c5c5964f569c113e708c3dc31fa860963690ad4d12ea451e9bba1754206555f6"
+    },
+    "dataList[id=18].content": {
+      "pl": "<A mamy jakiś wybór?>",
+      "kr_sha256": "413c8c41dad8f1b23f640199f0ac61b8ccb2603a490d5697b1c9c4871ef6ad57",
+      "en_sha256": "596d1cda38afe604f26c22f360a47be37bfa6424e37ec90e60a0f2e9c33d9a43"
+    },
+    "dataList[id=19].content": {
+      "pl": "Dawać linę! Już!",
+      "kr_sha256": "c30ffd2f710645cc2323df5d0e9c6c8a07d897742ce981489f92fd5bf7afd7ff",
+      "en_sha256": "da1e651e45266094c8d9d390374d99ec7183a359c039d2bae5b51cba745be70e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie wiedząc nawet, dokąd właściwie biec.",
+      "kr_sha256": "68bfd57e88a606e79574740b83a2a8e2adb3d15561e3f20e10856e2c05b61863",
+      "en_sha256": "0716513148bba7bd60054d815397727733f6f484babb8e8bc001c8c101c5fc9a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wymienili między sobą kilka niewyraźnych słów, jakby coś ich bawiło, i rzucili w naszą stronę dziwnie wyglądającą linę.",
+      "kr_sha256": "0b1cba5eee351070980a81db5572b230861be3177cd9109d9e3808bd91a7b3ba",
+      "en_sha256": "d2ba35195b7e90bd4087cce1a78315d10ef8052ee7e8de0f9a4f70e61b16944e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Coś ta lina jest dziwna w dotyku.",
+      "kr_sha256": "f9f5b865967fb3f1c347da3cfc27f7ca370cb6ad806945612ddf0894cd2942c9",
+      "en_sha256": "e9144f4c2ad743b21f54181f40ace172e7acc181c271cb4fed6acfe2e80846a1"
+    },
+    "dataList[id=22].content": {
+      "pl": "To pęk naczyń włosowatych wyrwanych z płuc. W kwasie wytrzyma ponad godzinę.",
+      "kr_sha256": "6e41742de314a405b2756b1c77248a9e7ce2a015d89f229b06039683f90ffc3e",
+      "en_sha256": "fa673939f420e7d463905998eddf21c73aaafa5929dc899c067cf897ddd61699"
+    },
+    "dataList[id=23].content": {
+      "pl": "Greg… po co pytałeś… Fuj, ohyda…",
+      "kr_sha256": "df9aeb2aff8ce6a7148f8c563bba8ebab17b5c23315616db39784a7565db99a6",
+      "en_sha256": "d920bd6bf3d9ddda3c78cee9b2f6d920bd3fca9e1d069828cffc1ae52bf20cdd"
+    },
+    "dataList[id=24].content": {
+      "pl": "Przy wtórze narzekań Rodion wspinaliśmy się z całych sił po pęku naczyń włosowatych.",
+      "kr_sha256": "f6f252dc3703dafd764702336b7e7d8a8419f2638be6c963ebef65624f14a234",
+      "en_sha256": "c09ecbb7e07c82ccc82011f05e9cacfaef9da0c4eb447570d51aeb166e991a5a"
+    },
+    "dataList[id=25].content": {
+      "pl": "<…Uff. Nie wiem, kim jesteście, ale… dzięki.>",
+      "kr_sha256": "ce2419492efea3763c72f5baa27be22d2a34d9a37df5e5a1d45b801548316586",
+      "en_sha256": "bd527875a6e33afece66e24a001f3adbf7619a4db864cb9ce1c3c69bffffb16e"
+    },
+    "dataList[id=26].content": {
+      "pl": "No, ten połów to pełen sukces. Jak wrócimy, dostaniemy w nagrodę ze trzy złote monety.",
+      "kr_sha256": "36c8975934dea686fef57efab9fccf3b5f877436626df9ca69acc07f6600a088",
+      "en_sha256": "ff7c1c7014b8044dbcbeb73586a3e1e6708e92d23148658b6267626a1617e125"
+    },
+    "dataList[id=27].content": {
+      "pl": "Za tego tykającego chyba dadzą więcej.",
+      "kr_sha256": "4bf5ed6351689a4b87357c4adc55b486a56e4ffaf1ec9a480434152e90e26405",
+      "en_sha256": "8bd62b506ac6755048573211b42aaa66c5b363d5aabd7468a05c769bdb60e6b8"
+    },
+    "dataList[id=28].content": {
+      "pl": "Połów? Chcesz powiedzieć, że nas złowiliście?",
+      "kr_sha256": "55cd80b4a40fd9e7f9ec773eaafd8aa949f46809224b1435fd31dcd7ba10b3ed",
+      "en_sha256": "12a9dbfb97f10275938386e97e92cffc62c865df3abe97767aa823f0a207ba8c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Regularnie tu zaglądamy.",
+      "kr_sha256": "12b9b366817eab256b676af9504b3ca2c6911e3f11b75cd66f9890463ebb7d37",
+      "en_sha256": "7213042cd42d1064e0787a99b8dbcc1a0d01807143b9b956163f476624efbb0e"
+    },
+    "dataList[id=2].content": {
+      "pl": "No proszę… Ale ciekawy widok.",
+      "kr_sha256": "fb5638d320cb48f84f3f209de3e44d891cef6efab3864a3eeab238fa8bfbe8e1",
+      "en_sha256": "c9798a1a20cbb68bcc219a027e9f650048e4aee1755d4a7745a56adf772a746e"
+    },
+    "dataList[id=30].content": {
+      "pl": "Tyle że połowa to biedni rozbitkowie tuż przed przemianą w syreny. Po paru minutach próbowali nas zabić. A druga połowa to po prostu syreny.",
+      "kr_sha256": "35838e57763b7ae754c39764a86bcadefa2ce41a444930bebab9c15a98186acf",
+      "en_sha256": "b67eaf0a30a63ee66e2e723d1069981513ae6dc5094519089909dfedf0a93373"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ha, ha, czyli jesteśmy szczególnym przypadkiem.",
+      "kr_sha256": "59c18b643504bb0eccdd95f0b49fa8cca85cf100b8fe970caed936c983491cba",
+      "en_sha256": "2b533e9abebe042bc76c3a77be26720a6118429ce5b653542c867c8de39ac697"
+    },
+    "dataList[id=32].content": {
+      "pl": "Chyba pierwszy raz spotykamy marynarzy, którzy mówią i nie zamieniają się w syreny.",
+      "kr_sha256": "7461c320ea3b45c120e1e80648d5916a02e76af00e691bc9e2fb05b4183c22db",
+      "en_sha256": "c13b2fbc52829280e5593944e9360d82f81defb181e077568c02803d5fe9d2a2"
+    },
+    "dataList[id=33].content": {
+      "pl": "<A po co tu regularnie zaglądacie?>",
+      "kr_sha256": "421c468b8265d53e4527c9558f0b299f75c150924d80e239877582ceb4ba0ee0",
+      "en_sha256": "becebaeeda4f628b11cb8b4b37e486e061a3371c3b63b845e83116b447071b3f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ten marynarz z zegarem zamiast głowy ciągle tylko tyka. Mówi coś w ogóle? Maszyną to chyba nie jest.",
+      "kr_sha256": "2f84b3ba5718004cde00fd67a32fad156f17124081824496aa1ebb0f13b86875",
+      "en_sha256": "434b78f60a225c82cc82badd5651ca13dce3439ab84ea2fa7fd42f3e8b7a4797"
+    },
+    "dataList[id=35].content": {
+      "pl": "Chyba moda się mocno zmieniła, odkąd tu siedzimy. Nawet jak się wymienia głowę na protezę, to zwykle da się mówić, nie?",
+      "kr_sha256": "ec6434b40ef2fd90de2d55ac724a1804630148072dd1c376db9c77d6542b28fc",
+      "en_sha256": "9047eab6e70a782f1baf0ad6e1dff12af1d08cd7dfbf0bb8fbdc11c86f4a4f85"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ee, bo widzisz, on… ma swoje powody i nie może się normalnie porozumiewać.",
+      "kr_sha256": "2c76e4baf2667937be9a7f955d3f18740c12bef3cd0c252b8f407d270f69b153",
+      "en_sha256": "8e5d2a5a5aaa6f22500f5bdf5b952477f535ea3d9a60fe697ccc05b9cca66cd9"
+    },
+    "dataList[id=37].content": {
+      "pl": "Hm, jasne. Każdy ma swoje powody.",
+      "kr_sha256": "0cf5066db5736c0ced08a47dc1ef0f52d16077a69c74a3a142c779bccacee633",
+      "en_sha256": "2cbbbe92d72c71df7483f785411faba540f13bda7721551973b4115390609dce"
+    },
+    "dataList[id=38].content": {
+      "pl": "Nasi marynarze też. Mówienie zawsze przychodzi z trudem.",
+      "kr_sha256": "b1f1e4c75f8dbc1f4450bb79b9cb358d5c18c54ef150f9a6ddc986e21cc82ea6",
+      "en_sha256": "454f7c1e7fafad914eea6e360c765d4fcca6d0655615c6cde8754a0817113c4a"
+    },
+    "dataList[id=39].content": {
+      "pl": "Lepiej się cieszcie, że na nas trafiliście, chłopaki!",
+      "kr_sha256": "76ca3a240704ad11d02a7434f380d5f8e9a2e0ca99a614cf73020d53af41af7b",
+      "en_sha256": "d3692d754b8955dd2375f5a2bfad159f786cc6214323ba77b0b40375d4dad61e"
+    },
+    "dataList[id=3].content": {
+      "pl": "Raczej podejrzany niż ciekawy.",
+      "kr_sha256": "571d89ec20a2d5d41e7c3b8aed25f387855b5c24fc70ec98d3cb340dcb997d7c",
+      "en_sha256": "60a27cd4d712c1286b34471d0a9284b1bd3a69c29a7fc188d95703894d1616ec"
+    },
+    "dataList[id=40].content": {
+      "pl": "Bo niedługo się stąd wydostaniemy!",
+      "kr_sha256": "c5262fdd493eb475f8f5ff6ebf5dfa2efe73cd91b76da741d7bcdcce05c9c675",
+      "en_sha256": "c34eb1b3c923e094767de8eef1a95613d51387dc4dc779ed7ce96d4882fe09af"
+    },
+    "dataList[id=41].content": {
+      "pl": "Szliśmy za nimi, a oni pewnie prowadzili, ale nie mogliśmy patrzeć na nich bez podejrzliwości.",
+      "kr_sha256": "18ed81290bfa36cd9603f10a85f75ef255de0963886096fdfc30a6618c128e35",
+      "en_sha256": "761aee2b16e5ff5070a2aa4d5bafc81929b1126fbe9392592fad563618c578a7"
+    },
+    "dataList[id=42].content": {
+      "pl": "<Dokąd nas prowadzą?>",
+      "kr_sha256": "d344e822bdeab2a056a142e94c16afe1ccfae8d54e9b80367342f8a8a67a3187",
+      "en_sha256": "595f39c3327423f01df1a04f5aec70fb98dc82964a7779a5d34f4ea74952ffd7"
+    },
+    "dataList[id=43].content": {
+      "pl": "<Jeśli chcą nas wszystkich wykończyć…>",
+      "kr_sha256": "a46337d53d0027a05dfd2c0f113b54695698ec05ef6703b92039ff697f991f33",
+      "en_sha256": "d9d63bb9990633392221d33be653548d4f3973137032ec9ff63ce9a4d853a9cb"
+    },
+    "dataList[id=44].content": {
+      "pl": "Gdyby chcieli zaatakować, zrobiliby to, kiedy wspinaliśmy się na urwisko. Wtedy najłatwiej było nas zaskoczyć.",
+      "kr_sha256": "b7f6284b0f09ad3a292764a69b9db6d77453be47acddf0de965c94aa5352abed",
+      "en_sha256": "c67ea970e2b7486cb0eb6e7557448313f87bf77b1228e284a676303c55a3f172"
+    },
+    "dataList[id=45].content": {
+      "pl": "A poza tym…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ishmael jakby chciała powiedzieć coś jeszcze, ale najwyraźniej wciąż się nad czymś zastanawiała, bo odwróciła głowę i mruknęła:",
+      "kr_sha256": "7ebd10463672ba7c32a9bee8daed1f511e83f6e0d3be9d6b0f5b446e8084d0e7",
+      "en_sha256": "6eb14a717aff90a479c8838e246b1e2b32d48edc083c3da9f3c97136f9672524"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ten harpun… na pewno już go widziałam…",
+      "kr_sha256": "cbc93c46c137a2199861862c5011995abf97d2efccd573d822fc5dd8bd608364",
+      "en_sha256": "8126f9ea45c10045093efbdf6e5955101ab4c9314c1e8b535afe8c93134cb452"
+    },
+    "dataList[id=48].content": {
+      "pl": "A z jakiego statku jesteście, mówiliście?",
+      "kr_sha256": "e64c72680c07bc1fa809efee4909f21449bcba886ceab5f3324720e08b257b11",
+      "en_sha256": "5daf10ee089b5c2453bbf35cbef81795d3e7ec434c434c6f228f18881d904913"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ee… z Limbusa… tak się nazywa… Pewnie nie słyszałeś. No…",
+      "kr_sha256": "ab3d85263c071e055ab92bef53f90cf106a892cb77c2a23949f35e20774a1d3b",
+      "en_sha256": "134027d05a55527e718ac1be08c8a21c94189f7e9878b91b859d2184516765d3"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tak się pan głośno zachwycał, że wszyscy na nas patrzą.",
+      "kr_sha256": "3414d9f52b3382940629a39842dc9ab7be0d6426d7238a78272b1cb66c56992a",
+      "en_sha256": "b4c75a246766223e8fb93df28001077c32fe029f8a2c85d8546b4fd348d47891"
+    },
+    "dataList[id=50].content": {
+      "pl": "Czemu tak kręcisz, przecież nie jesteś syreną? Podaj imię kapitana. Jak jest z U Corp., może coś mi zaświta.",
+      "kr_sha256": "8192ea24a2006adc498034217a8ee338bd9e7734f7d2201a59df7c1c06c646ed",
+      "en_sha256": "c56afc34f43342b8cfebd86784396e9257bbec439ed52571e2187e2992365183"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ee… nasz kapitan to… kto?",
+      "kr_sha256": "4a513ea3b5a80dc8d3a95163fcff1aa751da1f56ef9c6888fe4b4749a362deeb",
+      "en_sha256": "bbf4f1e6d56de2ab26d0f1ae3689483d9386ab7d29688da008e26131aec53ef0"
+    },
+    "dataList[id=52].content": {
+      "pl": "<Nigdy nie stałem za sterem. Mogę być kapitanem?>",
+      "kr_sha256": "78c150262bb0c1bb52eca8f214f853c0e7f071d2c608c36712b6dad0712572bd",
+      "en_sha256": "9259d0ddb05ca3b8fb33034d6c99b13350992df3bf4f30bbd4462b930efd2e8b"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ster… hmm… jeśli chodzi o tego, kto dzierży kierownicę…",
+      "kr_sha256": "d41635256e8c64aa6e5a41027ffef05ebe06445614c6c9f238b9193cb50c97c7",
+      "en_sha256": "f073deb2c677efbbc908a9c2e97452678583c9737b529e180ff247fe6d5651c9"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ja wiem!!! Kapitanem jest waćpanna Charon!",
+      "kr_sha256": "fc098189bdc305a95f197e8c183f39fef868310e962e1f058fa64e4af813b92c",
+      "en_sha256": "fc44a9374003b24beb0d84a176802d3a88f7070d1709fc560204feeb05834251"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ach… nie, nie słyszałem. Chyba sporo czasu upłynęło.",
+      "kr_sha256": "e0a97d65e286059206bcb17de0c4e199bbdcd560b8264b4aaa0e41c949244df2",
+      "en_sha256": "011f4364c48749096b7977ccd27c62934c7e3f815d416b4e375017eb1ca82901"
+    },
+    "dataList[id=56].content": {
+      "pl": "Tamten podrapał się po głowie, słysząc o Charon, która ni stąd, ni zowąd została kapitanem.",
+      "kr_sha256": "81546b51b9f1eefa32b0f55ad9aaa95be591a56a578a9dc3ae553f288a1c3d57",
+      "en_sha256": "0b74d4b3c274fafb772761ab80e02561315acdccd8577bfe8f32b5cc49a0f7c9"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jak długo… jesteście tu uwięzieni?",
+      "kr_sha256": "934c7bffab1acc00a77019873349951dabc389deead41098adedf85b0a740732",
+      "en_sha256": "0606a68601064165a0de767bd682ceff8fc9cdab36f3a6b10abf0b0efd77cf6e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Osiem miesięcy.",
+      "kr_sha256": "497817d86325d53ba8f4b1e8a6333524d5dd76862df98dfa7af7f938cbcbafe2",
+      "en_sha256": "6500728904e760f819080ce7e03653513c095aa06287077824bbac00e4c4b761"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nie, głąbie, trzy lata! Ostatnio naliczyliśmy 644 dni, więc…",
+      "kr_sha256": "db9bbff2565ad34c3e83bc1133ce4b752eb30994d62194233c3648f7fd1e1411",
+      "en_sha256": "d88308d141686355845166a24a0e3bf9c329d4adfeaab68751ba401add778838"
+    },
+    "dataList[id=5].content": {
+      "pl": "<…? Kto to?>",
+      "kr_sha256": "df227fc67b0bfcea535e76712036034a62ee74faabd25171aedda69f1ef95d1c",
+      "en_sha256": "74e12559074ea57e083b86429de75337b746f29291967aa42d2f73b96e433113"
+    },
+    "dataList[id=60].content": {
+      "pl": "Nie wiem. Przestałem liczyć dni. Słońce tu nie dochodzi, więc straciłem poczucie czasu.",
+      "kr_sha256": "94a7875807cc5212db9144726d7dfa29c08e123febe86e5a5988b241d1927939",
+      "en_sha256": "9076abbc01bbf9a775318fb5afa11c0dff6fccc9b148dbf51c0d964c45726c05"
+    },
+    "dataList[id=61].content": {
+      "pl": "…Rozumiem.",
+      "kr_sha256": "8a8ab3e67575afc5e8c806d7c07e67b44489be4a8a95382e5608ceb9292d610b",
+      "en_sha256": "168ce2e17ce799638e9c2a5c996c7e4c8041e7c07fa31750f4d4bb21b8727749"
+    },
+    "dataList[id=62].content": {
+      "pl": "O ile wiem, tylko jedna osoba wiąże węzeł na harpunie w ten sposób…",
+      "kr_sha256": "172efccdd0d7f3f2d300321a06067bb8f98b07027d8d8aa939cde5f4c180b1d6",
+      "en_sha256": "7eaa7a40e84c77bd57d137ca2d66c9532cff63225cb7392844df952ef2d5e1e9"
+    },
+    "dataList[id=63].content": {
+      "pl": "To? To się nazywa Węzeł Rozpaczy. Nawet u nas w miasteczku zawiązać go umie tylko paru wprawnych.",
+      "kr_sha256": "eb2d5716f9996367e170dbd75ab6d144498a029db06f080cee93827e576215c8",
+      "en_sha256": "53732bdb467a3a2516799e09a1d920eadf287ff0d8e2e1e9cf7ac6e09ed6f018"
+    },
+    "dataList[id=64].content": {
+      "pl": "Czyli… jest tutaj…",
+      "kr_sha256": "097b70453231169118c20c3510d779be2004c7d5b3021522f5eaf7ad4e37d73a",
+      "en_sha256": "eb5ecaf14fe2016f57cafab3dbdf0be1f00f936245cec27d5cbe0595d6197796"
+    },
+    "dataList[id=65].content": {
+      "pl": "Ja… chyba znam twoje imię.",
+      "kr_sha256": "096b8d7f1671d63233cb305836c47085e915551068f05268a47b4b44108b6be9",
+      "en_sha256": "11c9223600f33bc572c6c46b9fe397705a32bcc759ff5b07b510d5c40846c92c"
+    },
+    "dataList[id=66].content": {
+      "pl": "Ishmael staje jak wryta. W tej samej chwili oni też się zatrzymują.",
+      "kr_sha256": "d3fe70cb18cca6f2532e7b73ec046bfb9bcd7a950ab45e9760546ed74b7c84dd",
+      "en_sha256": "f46ce062ab52af549c48a173d5aaeae952f3d4bcb21a979baff2e4d9952fbe30"
+    },
+    "dataList[id=67].content": {
+      "pl": "…Ale nie dlatego, że powiedziała, że zna imię.",
+      "kr_sha256": "d6b7d667c66295f96f7bcc80cf44439236f751b1091a0c8616e5c4687f48787a",
+      "en_sha256": "d88e1c01767f7262aebb6581bb2635189b87f3b90dc187d21765a48065a11401"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wy tam, przecież wy mówicie.",
+      "kr_sha256": "7cdca3961e23c5e0e739394c87bbc302286d8d9d920c14479eb6a1a1b8c9bc5b",
+      "en_sha256": "8da5a3957fa5a3ecdd1db48d1c94ab67a9afd00440d226d814b7ebb298bc2dc3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Syreny… mówią…",
+      "kr_sha256": "9fbfc943279f301f9eb20ea58f9d09c4f299ddab639457eaec0bd5b885beaeab",
+      "en_sha256": "13d8e017ad89802366ac6fd98e2e8192a6271c3bce12897b2a75fa556c646f09"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie jesteśmy syrenami. Widzieliście kiedy syrenę, która tak ładnie gada?",
+      "kr_sha256": "b1c5e3999ffece3f1cb0465829a02d9b2d028ee61eec0d52e7cf7d599d5083a7",
+      "en_sha256": "31665fb7dcb4da8a889de8ec5187e58ba29d28b769315bf7a5b85d9c72b527ed"
+    },
+    "dataList[id=9].content": {
+      "pl": "Zblaknięcie objęło ich tylko częściowo.",
+      "kr_sha256": "bbac139dfd44cb32ce7f2bd33f6f3c42f266ae07e01389e617b91dcffa8cc813",
+      "en_sha256": "9dd7bd7e16fcbb5f3253a1dcf75999fa8326b3442a32b602ffd26c7bba9cfa76"
+    }
+  }
+}

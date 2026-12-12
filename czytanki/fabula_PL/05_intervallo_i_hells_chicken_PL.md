@@ -6,7 +6,7 @@
 
 ## Sceny fabularne
 
-### Etap 1 · Atak kurczaków
+### Etap 1 · Chicken Attack
 
 *Miejsce: Zaułek w śródmieściu Gniazda K Corp.*
 
@@ -23,11 +23,11 @@
 **Heathcliff:** Też coś. Teraz jeszcze bierzemy zlecenia jak jacyś chłopcy na posyłki?
 **Gregor:** Hm? A tam co jest? Strasznie długa kolejka.
 **Rodion:** Ach~ Nie czujesz tego cudownego zapachu? Kurczak smażony, Greg!! I to chrupiący, na drogim oleju!
-**???:** Kto nie zna Bodhisattva Chicken, najmodniejszego lokalu w K Corp., ten widać jeszcze niewiele po K Corp. pochodził.
+**???:** Kto nie zna Bodhisattwa Chicken, najmodniejszego lokalu w K Corp., ten widać jeszcze niewiele po K Corp. pochodził.
 Jakiś człowiek o pedantycznym wyglądzie znienacka, a zarazem całkiem naturalnie, wtrącił się między Grzeszników.
-**Hong Lu:** Ho, ho… Bodhisattva Chicken? A cóż to takiego?
+**Hong Lu:** Ho, ho… Bodhisattwa Chicken? A cóż to takiego?
 **???:** Pozwolę sobie… odpowiedzieć.
-**???:** Bodhisattva Chicken to sieć smażalni słynąca z kurczaków o sześciu udkach i ośmiu skrzydełkach, a smak i porcje ma miłosierne jak sam bodhisattwa.
+**???:** Bodhisattwa Chicken to sieć smażalni słynąca z kurczaków o sześciu udkach i ośmiu skrzydełkach, a smak i porcje ma miłosierne jak sam bodhisattwa.
 **???:** Co więcej, dogodzi każdemu gustowi. Mięsiak o wybornej strukturze mięsa, Grubasek, na którym mięsa jest wyjątkowo dużo, i Żujek o sprężystym mięsie. Proszę, na co macie ochotę?
 **Yi Sang:** …Zda się, żem już o tym słyszał.
 **Rodion:** No proszę~ Nasz Yi Sang, który chyba najbardziej ze wszystkich nie nadąża za nowinkami?
@@ -67,7 +67,7 @@ Zanim zdążyłem cokolwiek powiedzieć, kurogłowi rzucili się na nas.
 
 *— Po walce —*
 
-#### Przed Bodhisattva Chicken
+#### Przed Bodhisattwa Chicken
 
 **Gregor:** No, pilne sprawy załatwione, to przejdźmy do rzeczy. Co ty na to, niezidentyfikowany jegomościu w okularach?
 **???:** Sprzeciw. Takie określenie z ust kolegi okularnika sprawia mi przykrość.
@@ -88,9 +88,9 @@ Choć to w ogóle nie brzmiało jak pochwała, Outis odpowiedziała z dumą, kt�
 **Samjo:** Pan właściciel też dopiero co wstał z łóżka.
 Najwyraźniej nie było to kłamstwo, bo zbliżał się do nas ktoś z wymizerowaną twarzą, powłócząc nogami.
 **Samjo:** Proszę mówić.
-**Właściciel Bodhisattva Chicken** (*Bodhisattva Chicken*): Ee… n-no więc… nasza smażalnia została otwarta kilka miesięcy temu naprzeciwko kurczakowni “Bar u Eunbong”.
-**Właściciel Bodhisattva Chicken:** Dzięki smakowi kurczaków z doskonałym rodowodem, jakie hoduje nasza sieć, i obfitym porcjom wszyscy klienci “Baru u Eunbong” rzecz jasna przeszli do nas.
-**Właściciel Bodhisattva Chicken:** Tymczasem właściciel “Baru u Eunbong”, może z szoku, a może z chęci, żebyśmy wszyscy razem poszli na dno… nagle zaczął wyczyniać dziwne rzeczy, wyobrażają sobie państwo?
+**Właściciel Bodhisattwa Chicken** (*Bodhisattwa Chicken*): Ee… n-no więc… nasza smażalnia została otwarta kilka miesięcy temu naprzeciwko kurczakowni “Bar u Eunbong”.
+**Właściciel Bodhisattwa Chicken:** Dzięki smakowi kurczaków z doskonałym rodowodem, jakie hoduje nasza sieć, i obfitym porcjom wszyscy klienci “Baru u Eunbong” rzecz jasna przeszli do nas.
+**Właściciel Bodhisattwa Chicken:** Tymczasem właściciel “Baru u Eunbong”, może z szoku, a może z chęci, żebyśmy wszyscy razem poszli na dno… nagle zaczął wyczyniać dziwne rzeczy, wyobrażają sobie państwo?
 **Gregor:** No, konkurencja czasem może trochę podgryzać, nie…
 Jakby na potwierdzenie żalów właściciela z drugiej strony ulicy dobiegły krzyki ludzi.
 **Mieszkaniec Gniazda** (*K Corp.*): Aaaaaa!!! Co to jest?!!!
@@ -99,11 +99,11 @@ Właściciel “Baru u Eunbong” coś wymamrotał i machnął ręką, a wtedy, 
 …surowe kury… rzuciły się na ludzi.
 **Ishmael:** …Co jest? On dowodzi kurami?
 **Gregor:** Dziwne rzeczy to mało powiedziane. Jaką trzeba mieć urazę, żeby tak skończyć…?
-**Właściciel Bodhisattva Chicken:** Surowe kury, jakby po jakiejś bioprzeróbce, wdzierają się do lokalu i niszczą sprzęty…
+**Właściciel Bodhisattwa Chicken:** Surowe kury, jakby po jakiejś bioprzeróbce, wdzierają się do lokalu i niszczą sprzęty…
 
 #### Przed Barem u Eunbong
 
-**Właściciel Bodhisattva Chicken:** A teraz, jak państwo widzieli, pojawili się nawet ludzie, którzy mają te kury na głowach… Jeśli tak dalej pójdzie, lokal poniesie ogromne straty finansowe…
+**Właściciel Bodhisattwa Chicken:** A teraz, jak państwo widzieli, pojawili się nawet ludzie, którzy mają te kury na głowach… Jeśli tak dalej pójdzie, lokal poniesie ogromne straty finansowe…
 **Samjo:** Dalekie od ideału.
 **Yi Sang:** Hm…
 **Samjo:** Wzruszająca historia. Czy podejmą się państwo rozwiązania tej sprawy?
@@ -112,9 +112,9 @@ Właściciel “Baru u Eunbong” coś wymamrotał i machnął ręką, a wtedy, 
 **Heathcliff:** Tak czy siak, my nie bierzemy zleceń od jakichś smażal…
 **Samjo:** Dożywotni karnet.
 **Samjo:** Jeśli wykonają państwo zlecenie, otrzymają państwo wyjątkowy przywilej: dożywotnie korzystanie z tego lokalu.
-**Właściciel Bodhisattva Chicken:** Dożywotni karnet?! W naszej sieci nie ma czegoś…
+**Właściciel Bodhisattwa Chicken:** Dożywotni karnet?! W naszej sieci nie ma czegoś…
 **Samjo:** Przyniosłem też kilka kurczaków do degustacji.
-**Właściciel Bodhisattva Chicken:** Słucham?!
+**Właściciel Bodhisattwa Chicken:** Słucham?!
 Nie wiadomo kiedy ten cały Samjo przygotował poczęstunek, ale własnoręcznie rozdawał już kurczaka.
 **Samjo:** Proszę, proszę, w kolejce, po kolei. Są różne rodzaje według słynnych rodowodów, proszę wybierać do woli. Każdy rodowód słynie z innej części, ma inny smak i podobno bogaty aromat.
 **Don Quixote:** Mmmmm… Muszęż wybrać jeno jeden smak? Wszystkie wyglądają smakowicie…
@@ -464,7 +464,7 @@ Wszyscy razem podziwialiśmy, jak rzucona przez Heathcliffa patelnia uderza o ś
 **Dante:** Tak mi się wydaje, że to powiedziały…
 **Gregor:** …No, głowa do góry, Gregor.
 
-### Etap 7 · Kurczakowy MasterChef
+### Etap 7 · Master Chicken Chef
 
 *Miejsce: Kuchnia Baru u Eunbong*
 
@@ -647,16 +647,16 @@ Ja…
 **Dante:** Przepływają przeze mnie obrazy, których nigdy nie widziałem!
 **Dante:** To chyba wspomnienia właściciela.
 **Faust:** Możliwe, że to sceny, których częściowo nie pamięta po wstrząsie.
-**Właściciel Bodhisattva Chicken** (*Bodhisattva Chicken*): Uff… ciężko było go znaleźć. Myślałem, że ściśle tajny przepis będzie bardzo starannie ukryty, a tu służył za podkładkę pod ramen…!
+**Właściciel Bodhisattwa Chicken** (*Bodhisattwa Chicken*): Uff… ciężko było go znaleźć. Myślałem, że ściśle tajny przepis będzie bardzo starannie ukryty, a tu służył za podkładkę pod ramen…!
 **Właściciel Baru u Eunbong** (*Bar u Eunbong*): T-to przepis naszego lokalu? Jak go znalazłeś?
-**Właściciel Bodhisattva Chicken:** Wysłałem szpiega. Naprawdę myślałeś, że istnieje dorywczy pracownik, który za minimalną stawkę przyjdzie godzinę wcześniej szykować otwarcie?
+**Właściciel Bodhisattwa Chicken:** Wysłałem szpiega. Naprawdę myślałeś, że istnieje dorywczy pracownik, który za minimalną stawkę przyjdzie godzinę wcześniej szykować otwarcie?
 **Właściciel Baru u Eunbong:** C-czemu to zrobiłeś…!
-**Właściciel Bodhisattva Chicken:** Nie miałem wyjścia! Jeśli nie wyrobię wyników, jakich żąda centrala, mój lokal zamkną!
+**Właściciel Bodhisattwa Chicken:** Nie miałem wyjścia! Jeśli nie wyrobię wyników, jakich żąda centrala, mój lokal zamkną!
 **Właściciel Baru u Eunbong:** A… ale cały przepis mam w głowie! Dwie łyżki cukru! Półtorej łyżki sosu sojowego, do tego siekany czosnek…
-**Właściciel Bodhisattva Chicken:** Nic ci to nie da, bo wrzucę go do spalarki pojęć. Zniknie na zawsze, nawet z twojej pamięci.
+**Właściciel Bodhisattwa Chicken:** Nic ci to nie da, bo wrzucę go do spalarki pojęć. Zniknie na zawsze, nawet z twojej pamięci.
 **Właściciel Baru u Eunbong:** Nieeeeeeee!!
 **Właściciel Baru u Eunbong:** Dwie łyżki cukru! Półtorej łyżki sosu sojowego…
-**Właściciel Bodhisattva Chicken:** Mówiłem… Trzeba było zamknąć lokal, kiedy cię ostrzegałem!
+**Właściciel Bodhisattwa Chicken:** Mówiłem… Trzeba było zamknąć lokal, kiedy cię ostrzegałem!
 **Właściciel Baru u Eunbong:** Cu… cukru… nie, to był cukier? Nic nie pamiętam…
 
 #### Bar u Eunbong
@@ -748,15 +748,15 @@ Ktoś cicho złapał maskotkę, którą Heathcliff ściskał, jakby zaraz miał 
 I tak oto zamiast dożywotniego karnetu na kurczaki w autobusie zawisła kurza maskotka…
 **Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.?*): Tak, dyrektorze Dongrang. Zniekształcenie zostało pomyślnie rozwiązane. Sprawdziłem to osobiście.
 
-#### Bodhisattva Chicken
+#### Bodhisattwa Chicken
 
 **Samjo:** Z początku nie budzili zaufania… ale myślę, że może pan z nimi porozmawiać. Tak, zaraz ich przyprowadzę.
-**Właściciel Bodhisattva Chicken** (*Bodhisattva Chicken*): C… co teraz robić?
+**Właściciel Bodhisattwa Chicken** (*Bodhisattwa Chicken*): C… co teraz robić?
 **Samjo:** Nie lubię… zdań bez podmiotu.
-**Właściciel Bodhisattva Chicken:** Kiedy tamten lokal znów się otworzy, klienci od nas odejdą… Wtedy nie wyrobię normy…
+**Właściciel Bodhisattwa Chicken:** Kiedy tamten lokal znów się otworzy, klienci od nas odejdą… Wtedy nie wyrobię normy…
 **Samjo:** O tym, jak przetrwać, trzeba było pomyśleć wtedy, gdy wrzucił pan skradziony przepis do spalarki pojęć.
 **Samjo:** Jak kraść, to tak, żeby gospodarz się nie połapał. Nie zna pan tego przysłowia?
-**Właściciel Bodhisattva Chicken:** N… nie znam… nie zna…
+**Właściciel Bodhisattwa Chicken:** N… nie znam… nie zna…
 **Samjo:** No tak, bo właśnie je wymyśliłem. Proszę zapamiętać na przyszłość.
 **Samjo:** To tyle.
 **Samjo:** Muszę się przygotować na przyjęcie gości.

@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=formation_name_filter_contents_mirrordungeon].content": {
-      "pl": "Lustrzane Lochy",
+      "pl": "Lochy Lustra",
       "kr_sha256": "2317f4133280cdc740348b484a5e263c6c1757d20935498dd9fa7d6a05f418b5",
       "en_sha256": "ebc92da1e44bbb8daac1a063cb5ef965d4adbe1c23c5b249ce1e0e6851ab2577",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=formation_name_filter_contents_raid].content": {
-      "pl": "Walka Projekcyjna",
+      "pl": "Bój odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447",
       "origin": "ai"
     },
     "dataList[id=formation_name_filter_contents_railwaydungeon].content": {
-      "pl": "Kolej Załamania",
+      "pl": "Lustrzana Kolej Refrakcyjna",
       "kr_sha256": "7d4c2cf4fdf075a881dea9e887bbdf49b2d60b48fb8af5161116666de78acf57",
       "en_sha256": "3e12c46fd5da496aecf67f22d3c525b984ebb6362cb0e108dc24193cc0e4bfba",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=formation_name_filter_contents_thread_mining].content": {
-      "pl": "Kopalnia Nici",
+      "pl": "Loch Wydobywczy nici",
       "kr_sha256": "37ab84558f4a35c5487accaeb18d363ffa0eb329f51ea0636345980d7e9c1f63",
       "en_sha256": "bfdb1263dfb9a0fafa0c570cd31694d183dbcb0f9b1d33f206b30ea794b5290e",
       "origin": "ai"

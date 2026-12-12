@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=BurningWoundRien].desc": {
-      "pl": "- Poziom Ataku -5, Poziom Obrony -5\n- Na początku tury zyskuje +1 Licznika Podpalenia i +1 Licznika Krwawienia za każdy stos\n- Za każdy stos otrzymuje +10% obrażeń od Umiejętności nakładających Podpalenie lub Krwawienie (z Siłą, Licznikiem i wariantami Specjalnymi)\n· Jeżeli Umiejętność nakłada oba, zamiast tego +15% za stos\n- Maks. 5",
+      "pl": "- Poziom Ataku -5, Poziom Obrony -5\n- Na początku tury zyskuje +1 Licznika Oparzenia i +1 Licznika Krwawienia za każdy stos\n- Za każdy stos otrzymuje +10% obrażeń od Umiejętności nakładających Oparzenie lub Krwawienie (z Siłą, Licznikiem i wariantami Specjalnymi)\n· Jeżeli Umiejętność nakłada oba, zamiast tego +15% za stos\n- Maks. 5",
       "kr_sha256": "747d784a3950b789475944e96e16cd1f374d1b67c77e676647c02006a5de4ab3",
       "en_sha256": "e6b4fea7836107e7998a08c3c0741d4a1ebd308a86ac95a234848b705bbfe810",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=BurningWoundRien_Mask].desc": {
-      "pl": "- Poziom Ataku -5, Poziom Obrony -5\n- Za każdy stos otrzymuje +5% obrażeń od Umiejętności nakładających Podpalenie lub Krwawienie (z Siłą, Licznikiem i wariantami Specjalnymi)\n· Jeżeli Umiejętność nakłada oba, zamiast tego +7,5% za stos\n- Maks. 1",
+      "pl": "- Poziom Ataku -5, Poziom Obrony -5\n- Za każdy stos otrzymuje +5% obrażeń od Umiejętności nakładających Oparzenie lub Krwawienie (z Siłą, Licznikiem i wariantami Specjalnymi)\n· Jeżeli Umiejętność nakłada oba, zamiast tego +7,5% za stos\n- Maks. 1",
       "kr_sha256": "2c01f8e4ae25641a8c07423a581d6666e61cf41f17252684e50c11039720c849",
       "en_sha256": "278542d758ef908867ac8f949f04b3cc1c27af3e0fbaead1c64650df4e6d8404",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=CutbondRyoshu].flavor": {
-      "pl": "„Dlatego muszę oszczędzać ostrze. A gdy będę gotowa, wrócę do Domu Pajęczyn.”",
+      "pl": "„Dlatego muszę oszczędzać ostrze. A gdy będę gotowa, wrócę do Domu Pająków.”",
       "kr_sha256": "e49fa0dc3a40178c83d7546fd707298892d56cfe9c7a526de6397c0c2613d2bb",
       "en_sha256": "5256acd9ef292062bbc48164d1cbffee98c6716326d5e6076b37d1d4543500ba",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=DaughterEducationSpider].desc": {
-      "pl": "- Maks. stosów: 10\n- Maleje o 1 przy trafieniu 2 Umiejętnościami\n- Moc Bazowa +1 za każde 2 stosy\n- Umiejętności Cięcia i Obuchu zadają +5% obrażeń za każdy stos",
+      "pl": "- Maks. stosów: 10\n- Maleje o 1 przy trafieniu 2 Umiejętnościami\n- Moc Bazowa +1 za każde 2 stosy\n- Umiejętności Cięcia i Uderzenia zadają +5% obrażeń za każdy stos",
       "kr_sha256": "35c9b37a249b8c6f6235d8ca759b9febdbcc9dff941d148ee1c116421f9af87d",
       "en_sha256": "ecf19179692708980c560efbe4e78352c966106cc6283e3b938b70036550fbac",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=DefenseBug].desc": {
-      "pl": "- Maks. stosów: 50\n- Gdy zostają nałożone Siła lub Licznik (Podpalenia, Krwawienia, Wstrząsu, Rozdarcia, Zatonięcia), zamiast zdobywania efektu traci równą liczbę stosów tego efektu\n- Znika na koniec tury",
+      "pl": "- Maks. stosów: 50\n- Gdy zostają nałożone Siła lub Licznik (Oparzenia, Krwawienia, Drżenia, Rozerwania, Zatonięcia), zamiast zdobywania efektu traci równą liczbę stosów tego efektu\n- Znika na koniec tury",
       "kr_sha256": "077e5363bbf275931e0144702d021b680415027b1ba6d93ef4177d306c98d419",
       "en_sha256": "36b8f30f9fa29f4a5e1f77aa4a662540a4e4de24297cd24115df87463dfe1cf9",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=DelusionHohenheimBigBird].desc": {
-      "pl": "- Na początku tury, jeżeli nie jest oszołomiona, Umiejętność ataku w ostatnim slocie celuje priorytetowo w Hohenheima i nie może zmienić celu\n- Efekt znika na koniec tury, w której zadziałał",
+      "pl": "- Na początku tury, jeżeli nie jest przełamana, Umiejętność ataku w ostatnim slocie celuje priorytetowo w Hohenheima i nie może zmienić celu\n- Efekt znika na koniec tury, w której zadziałał",
       "kr_sha256": "a7e141f9e435d55e57981dcc89c7032e507b17104d27b7050b5e5610810b8e43",
       "en_sha256": "eb2bf6cef052df174304bd3652f6b697c5810f48252c20098017c226572245d1",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=DimensionalBagEzraD].flavor": {
-      "pl": "„Ten ma w sobie osobliwość Korporacji G — Kulę! Działa tak: wzlatujesz, wciskasz przełącznik w powietrzu i dociskasz ciężarem grawitacji. Jak trafi porządnie, to boli... brutalnie.”",
+      "pl": "„Ten ma w sobie osobliwość G Corp. — Kulę! Działa tak: wzlatujesz, wciskasz przełącznik w powietrzu i dociskasz ciężarem grawitacji. Jak trafi porządnie, to boli... brutalnie.”",
       "kr_sha256": "59fd2c267571f422f157c4491722a8e0643b7107a9553e84656eedf8a705d992",
       "en_sha256": "b925cab4622ba4b2c65494b2e54672653f446e02ea9cd50e000baab78da7180d",
       "origin": "ai"
@@ -385,13 +385,13 @@
       "origin": "ai"
     },
     "dataList[id=FutureEyeOff].desc": {
-      "pl": "- Maks. stosów: 30\n- Umiejętności ataku zadają -20% obrażeń\n- Wszystkie Monety Umiejętności zużywających Pocisk Przyspieszenia stają się Niezniszczalnymi Monetami\n- Na początku tury rośnie o 10\n- Przy 30 stosach zamienia się w „Oko Prekognicji”",
+      "pl": "- Maks. stosów: 30\n- Umiejętności ataku zadają -20% obrażeń\n- Wszystkie Monety Umiejętności zużywających Pocisk Przyspieszenia stają się Niezniszczalnymi Monetami\n- Na początku tury rośnie o 10\n- Przy 30 stosach zamienia się w „Oko przewidywania”",
       "kr_sha256": "9bdc5aa8ff858d111a26f76cfa6199b891a82a61b41ab7ba9ea4d554b6c2040d",
       "en_sha256": "10c3f89938ef56a079160ba4aab81fb1bcf88f1bb580aaba7f74c90dc36bc0a5",
       "origin": "ai"
     },
     "dataList[id=FutureEyeOff].name": {
-      "pl": "Oko Prekognicji - Przegrzanie",
+      "pl": "Oko przewidywania - Przegrzanie",
       "kr_sha256": "c09ead32f25b688fda591925676aaabdbd6c3bedc413770cb81d3a857f47c6b8",
       "en_sha256": "c4e196eda44ba1a4e99e825ddcb4997bc2d1489b8a9eea2344dff6b045e0ba23",
       "origin": "ai"
@@ -409,13 +409,13 @@
       "origin": "ai"
     },
     "dataList[id=FutureEyeOn].name": {
-      "pl": "Oko Prekognicji",
+      "pl": "Oko przewidywania",
       "kr_sha256": "d12dd170addfc19bb7d7c5a860d16054c495e1c67b16439c51da54ada7a4ae71",
       "en_sha256": "8f945d161c1ac8fd71f0709f48d5ea22dd68c46423bf8f42ec400ed656e64aa8",
       "origin": "ai"
     },
     "dataList[id=Gebura_Reinforcement].desc": {
-      "pl": "- Wszystkie Monety Umiejętności stają się Niezniszczalnymi Monetami\n- Zadaje +100% obrażeń\n- Umiejętności z Monetami Plus zyskują Moc Monety +1; Umiejętności z Monetami Minus zyskują Moc Końcowa +1\n- W tej turze nie przechodzi w Oszołomienie od żadnych obrażeń\n- Przy HP poniżej 10 leczy do 10 HP\n- W tej turze HP nie spada poniżej 10\n- W tej turze każde trafienie Monetą podstawowej Umiejętności ataku i Kontrą leczy 10% zadanych obrażeń (maks. leczenia na Umiejętność: 100)\n- Znika na koniec tury",
+      "pl": "- Wszystkie Monety Umiejętności stają się Niezniszczalnymi Monetami\n- Zadaje +100% obrażeń\n- Umiejętności z Monetami Plus zyskują Moc Monety +1; Umiejętności z Monetami Minus zyskują Moc Końcowa +1\n- W tej turze nie przechodzi w Przełamanie od żadnych obrażeń\n- Przy HP poniżej 10 leczy do 10 HP\n- W tej turze HP nie spada poniżej 10\n- W tej turze każde trafienie Monetą podstawowej Umiejętności ataku i Kontrą leczy 10% zadanych obrażeń (maks. leczenia na Umiejętność: 100)\n- Znika na koniec tury",
       "kr_sha256": "343f5dcec0c4e9ebf84df6768cc60951e9aae20da463d906ed3c7b55afc46b9e",
       "en_sha256": "60a175515a718738b488c87e482c7859bf078c401f84723e4baa43632d342226",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=GotACompliment].desc": {
-      "pl": "- Maks. stosów: 10\n- Maleje o 1 przy trafieniu 2 Umiejętnościami\n- Moc Bazowa +1 za każde 2 stosy\n- Umiejętności Cięcia i Obuchu zadają +8% obrażeń za każdy stos",
+      "pl": "- Maks. stosów: 10\n- Maleje o 1 przy trafieniu 2 Umiejętnościami\n- Moc Bazowa +1 za każde 2 stosy\n- Umiejętności Cięcia i Uderzenia zadają +8% obrażeń za każdy stos",
       "kr_sha256": "302327f3e0734104e848b3dec55c163d76be42a8b4abd4fa231ce499042a7180",
       "en_sha256": "52c00d87a9614bc316cc4892527b42add5ee6520b08b1f8066b66b3850cd6dc1",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatingWireOnSpider].desc": {
-      "pl": "Przy trafieniu Monet Umiejętności Rozgrzanych Ostrz nakłada dodatkowo Siłę i Licznik Podpalenia równe nakładanym Siłe i Licznikowi Krwawienia",
+      "pl": "Przy trafieniu Monet Umiejętności Rozgrzanych Ostrz nakłada dodatkowo Siłę i Licznik Oparzenia równe nakładanym Siłe i Licznikowi Krwawienia",
       "kr_sha256": "66bcd7f8e5f495281232c9374c51849a4cc122847ec13ae21db0e3535b57ed74",
       "en_sha256": "c8253ea88bb5b60b487e27e6c11855254e91489c32c9419ac14e316eed40597b",
       "origin": "ai"
@@ -613,25 +613,25 @@
       "origin": "ai"
     },
     "dataList[id=KAA1C9ActivateEffect].desc": {
-      "pl": "Użyta Ampułka Korporacji K",
+      "pl": "Użyta Ampułka K Corp.",
       "kr_sha256": "ec3b320e935a9f3d357f0e02eb296edf313fb3d50f241607b8cd89055c87eb4c",
       "en_sha256": "c41c6cfd10926a7b2ae83fd68a5d57424c074c2fc89550081566394f3ab0794d",
       "origin": "ai"
     },
     "dataList[id=KAA1C9ActivateEffect].name": {
-      "pl": "Użyta Ampułka Korporacji K",
+      "pl": "Użyta Ampułka K Corp.",
       "kr_sha256": "798b01da97666890ed279b78225ceb6c3a98526369ef90bf8268bc74308d7fc1",
       "en_sha256": "f256e2d19eeacc2d629c1bab550bc4fea42d3f16c803570267ebb86cc8bbebc4",
       "origin": "ai"
     },
     "dataList[id=KAmpouleA1C94TH].desc": {
-      "pl": "Gdy co najmniej 1 sojusznik poza tą jednostką żyje, a otrzymane obrażenia obniżyłyby jej HP do 0, działają następujące efekty\n- Jeżeli jest oszołomiona, wychodzi z Oszołomienia\n- Pełne leczenie HP\n- Wszyscy sojusznicy tracą 1 Ampułki Awaryjnej Korporacji K\n- Ten efekt działa przed efektami „X nie obniża HP poniżej 1” z Tożsamości i pasywnych E.G.O",
+      "pl": "Gdy co najmniej 1 sojusznik poza tą jednostką żyje, a otrzymane obrażenia obniżyłyby jej HP do 0, działają następujące efekty\n- Jeżeli jest przełamana, wychodzi z Przełamania\n- Pełne leczenie HP\n- Wszyscy sojusznicy tracą 1 Ampułki Awaryjnej K Corp.\n- Ten efekt działa przed efektami „X nie obniża HP poniżej 1” z Tożsamości i pasywnych E.G.O",
       "kr_sha256": "8f890ae589ebf18c4b73ca108164859f27270081a4142bcd5d3b6837ad1dbaab",
       "en_sha256": "800eccbd896db687f5b5754a5b6c3dfaf65d716d8295019880a1ddc77cf78549",
       "origin": "ai"
     },
     "dataList[id=KAmpouleA1C94TH].name": {
-      "pl": "Ampułka Awaryjna Korporacji K",
+      "pl": "Ampułka Awaryjna K Corp.",
       "kr_sha256": "933ad471911447cdc3246aa3077bff0fa558740e5e1a6c74740802b8e4f306c7",
       "en_sha256": "27970b7170cad95293136859ad9eb64625c8837f98ec6c8cd1e44d3d255c1210",
       "origin": "ai"
@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=LCEFireFly_Panic].desc": {
-      "pl": "- Panika\n- Na początku tury zyskuje 1 Wrażliwości i 5 Podpalenia",
+      "pl": "- Panika\n- Na początku tury zyskuje 1 Wrażliwości i 5 Oparzenia",
       "kr_sha256": "da0175ceb7149924de675e21d06fc27c74c4346b7d791c8896c8e341a199f24d",
       "en_sha256": "ce4ce1f0ceb9e69e0a89631ff28dd9960b23e97835b5686d51304d00117c014b",
       "origin": "ai"
@@ -715,13 +715,13 @@
       "origin": "ai"
     },
     "dataList[id=LivingSpecimenTheRings].desc": {
-      "pl": "- Przechodzi w stan „Unieruchomienia”, w którym buffy, HP i Poczytalność nie mogą się zmieniać. Tworzy Teatr Ciała połączony z tą postacią",
+      "pl": "- Przechodzi w stan „Unieruchomienia”, w którym buffy, HP i Poczytalność nie mogą się zmieniać. Tworzy Teatr Ciał połączony z tą postacią",
       "kr_sha256": "4e52102dcee47f37efc125e7a0d360042fbb3631a834e75e9e6a22e68b258025",
       "en_sha256": "cc151c5f9a5f5f36c8995a2483644d0e2ba6f4eb16f35d4bfe9aebddfb901154",
       "origin": "ai"
     },
     "dataList[id=LivingSpecimenTheRings].name": {
-      "pl": "Teatr Ciała",
+      "pl": "Teatr Ciał",
       "kr_sha256": "ac8b6041dda54d4d0468b4656a60cc7e8820b907cc52d8781b690617c9473231",
       "en_sha256": "ce3ab2a81920d0c8f2c427d7cfa3fe5e294a0b6d5e175787a24f11984f13d1eb",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=LookingFuture].name": {
-      "pl": "Przyspieszająca Przyszłość",
+      "pl": "Przyspieszająca przyszłość",
       "kr_sha256": "e9e1aefe3c5c0eb6ecf389f849004dc58b324d3ebdef9fe80132573f352ca4db",
       "en_sha256": "4631a3a8bab65cdc8ee21e01c4a40ea90b46cd486611d8ce2bae2f0864544952",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=LvDownLittleFingerBossTwo].name": {
-      "pl": "Rana Ostrza Gwiazdy Tiansha [天殺星傷]",
+      "pl": "Rana gwiazdy niebobójczej",
       "kr_sha256": "c0e65f504277092120ddfb387a92696d42d32f309819ed24400c982b5ce0c69c",
       "en_sha256": "ed15ed3ec4c7bff25fb2413aeb2f59c0837ea2c6d16446568ab58978dbb4169b",
       "origin": "ai"
@@ -775,13 +775,13 @@
       "origin": "ai"
     },
     "dataList[id=LvUpFireFly].name": {
-      "pl": "Wzrost Dostrojenia E.G.O",
+      "pl": "Wzrost dostrojenia E.G.O",
       "kr_sha256": "87ec11f3632539837fa512f9d6ba96def7f38df6037d1c6339ea0e318d471c18",
       "en_sha256": "0a87812802173559dc36159fd9ba9b7af832501ba7e6a20233d4ac82d8095402",
       "origin": "ai"
     },
     "dataList[id=LvUpFireFly_Over].desc": {
-      "pl": "- Podstawowy Poziom Ataku +10\n- Podstawowy Poziom Obrony +10\n- Koniec tury: zyskuje 4 Podpalenia i traci 5 Poczytalności",
+      "pl": "- Podstawowy Poziom Ataku +10\n- Podstawowy Poziom Obrony +10\n- Koniec tury: zyskuje 4 Oparzenia i traci 5 Poczytalności",
       "kr_sha256": "bcbbe92123760243a34d16c4d2c7a8c8f6b4aaeae09ba8803b804a03963c8b5d",
       "en_sha256": "16fd6fe8201b3455ed1f7bee18249cfb57f0bb405bfaa9ba64bd98de44885b73",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[id=LvUpHohenheimBigBird].name": {
-      "pl": "Wzrost Dostrojenia E.G.O",
+      "pl": "Wzrost dostrojenia E.G.O",
       "kr_sha256": "87ec11f3632539837fa512f9d6ba96def7f38df6037d1c6339ea0e318d471c18",
       "en_sha256": "0a87812802173559dc36159fd9ba9b7af832501ba7e6a20233d4ac82d8095402",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFatherSwordFour].desc": {
-      "pl": "Otwiera dostęp do określonych Umiejętności zależnie od stanu miecza.\nNa początku tury nakłada 5 Podpalenia i +2 Licznika Podpalenia na wszystkie postacie",
+      "pl": "Otwiera dostęp do określonych Umiejętności zależnie od stanu miecza.\nNa początku tury nakłada 5 Oparzenia i +2 Licznika Oparzenia na wszystkie postacie",
       "kr_sha256": "b8071fc232477a99d6240dc7baa01e1f6acd20e79305033f2fa48b49073a8ea0",
       "en_sha256": "0e607c74514702dbc37605e9dcb15f0755ed5ac9fe27294ba4e5ea8ac62a5169",
       "origin": "ai"
@@ -1117,7 +1117,7 @@
       "origin": "ai"
     },
     "dataList[id=ObservationTheRings].desc": {
-      "pl": "- Podstawowy Poziom Ataku -20\n- Podstawowy Poziom Obrony -20\n- Funkcje wycofania Grzeszników i jednostek wsparcia nie działają\n- Jeżeli Uczeń Serdecznego jest gotów do walki, na początku tury zyskuje 7 Ochrony",
+      "pl": "- Podstawowy Poziom Ataku -20\n- Podstawowy Poziom Obrony -20\n- Funkcje wycofania Grzeszników i jednostek wsparcia nie działają\n- Jeżeli Uczennica Serdecznego Palca jest gotów do walki, na początku tury zyskuje 7 Ochrony",
       "kr_sha256": "a47604acc4bbfda9374a996c1b2e1a707c2618e5a96b152ea50c2e0fce48106d",
       "en_sha256": "8acbdf181ec8877e034ec4a1c5dea4d931b74ee5483fc46ce376eddfc61ed2f3",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=ObsessionAndGreed].name": {
-      "pl": "Shin (心) - Valencina",
+      "pl": "Shin - Valencina",
       "kr_sha256": "cfbbb8c149a75140dbd1af4a5379863a1beef2076197cb2905e107752e810f23",
       "en_sha256": "dfb51ba97442b5203ef6e5fca94d9250176c8d3e2359db308f9169b2fa95c5d1",
       "origin": "ai"
@@ -1189,7 +1189,7 @@
       "origin": "ai"
     },
     "dataList[id=PainfulScar_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Na początku tury zyskuje 5 Podpalenia i 5 Krwawienia\n- Otrzymuje +10% obrażeń od Grzesznika Ryōshū",
+      "pl": "- Niskie Morale\n- Na początku tury zyskuje 5 Oparzenia i 5 Krwawienia\n- Otrzymuje +10% obrażeń od Grzesznika Ryōshū",
       "kr_sha256": "8569cfad90ea62dca4ab7763484a88f608517bd0ec22703066e98d35eaa81251",
       "en_sha256": "df4848b2a9ff72d4c8e0f77dee6722391285bf1b922f8f1d9a24f138d9618e13",
       "origin": "ai"
@@ -1201,7 +1201,7 @@
       "origin": "ai"
     },
     "dataList[id=PainfulScar_Panic].desc": {
-      "pl": "- Panika\n- Na początku tury: 5 Podpalenia, 3 Licznika Podpalenia, 5 Krwawienia i 3 Licznika Krwawienia\n- Otrzymuje +20% obrażeń od Grzesznika Ryōshū",
+      "pl": "- Panika\n- Na początku tury: 5 Oparzenia, 3 Licznika Oparzenia, 5 Krwawienia i 3 Licznika Krwawienia\n- Otrzymuje +20% obrażeń od Grzesznika Ryōshū",
       "kr_sha256": "6a6d5ae6492d63c3c6b5ad9dcb25b4c7ab50602cca16c1e53985f88a4cc1e968",
       "en_sha256": "dd44820265ef53e6f6ed9f205be8b8082398dce25e41bd46aaf522e50e8ecfcd",
       "origin": "ai"
@@ -1225,7 +1225,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedTattooSpiderDaughter].desc": {
-      "pl": "- Maks. stosów: 3\n- Znika na koniec tury\n- Zadaje +10% obrażeń Obuchu i Zawiści",
+      "pl": "- Maks. stosów: 3\n- Znika na koniec tury\n- Zadaje +10% obrażeń Uderzenia i Zazdrości",
       "kr_sha256": "58e080328e6a18f9ee039db4cd5df2e2cfe5ed2cd91cbbe2ee3f28110a1535b6",
       "en_sha256": "104749dde7e6270bd9be550367525541901984ca2ae215486de80cf41fea26d3",
       "origin": "ai"
@@ -1237,7 +1237,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedTattooSpider].desc": {
-      "pl": "- Maks. stosów: 2\n- Znika na koniec tury\n- Zadaje +10% obrażeń Obuchu i Zawiści",
+      "pl": "- Maks. stosów: 2\n- Znika na koniec tury\n- Zadaje +10% obrażeń Uderzenia i Zazdrości",
       "kr_sha256": "2ae47929f372adf4d178f0dbd88b9941d6246daae7bd97c66e63c86d08b7a7bc",
       "en_sha256": "77bc86cd06eca9023fb3b64c78298437c6bdb12e25c99a751adf161209a2e70a",
       "origin": "ai"
@@ -1249,7 +1249,7 @@
       "origin": "ai"
     },
     "dataList[id=ReinforcedTattooSpider].name": {
-      "pl": "Środkowy - Tatuaż Zemsty [<s>Wielki Brat</s>]",
+      "pl": "Środkowy - Tatuaż urazy [<s>Wielki brat</s>]",
       "kr_sha256": "cf454dfb7359c96848a45f8c72e3148bff554739564c37e854bcdae6bc7a681b",
       "en_sha256": "9f8f64d91565a1a70f99c99524b2b94d89de89da8221d9e24a22cb153444c4af",
       "origin": "ai"
@@ -1285,7 +1285,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon01Hatchet2phase].desc": {
-      "pl": "- Zadaje obrażenia Obuchu\n- Przy trafieniu bez Roztrzaskania zyskuje 2 Oddechu i +2 Licznika Oddechu",
+      "pl": "- Zadaje obrażenia Uderzenia\n- Przy trafieniu bez Roztrzaskania zyskuje 2 Oddechu i +2 Licznika Oddechu",
       "kr_sha256": "4b8ccfa6a9301c1031ec90eebb597a702c4ce2fc761db0b45075c785de292a37",
       "en_sha256": "15ebd8dea3f1660db0e2f15ce2a1c302fa30409940ae506516055b9132b24c51",
       "origin": "ai"
@@ -1303,7 +1303,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon01Hatchet].desc": {
-      "pl": "- Zadaje obrażenia Obuchu\n- Przy trafieniu bez Roztrzaskania zyskuje 2 Oddechu",
+      "pl": "- Zadaje obrażenia Uderzenia\n- Przy trafieniu bez Roztrzaskania zyskuje 2 Oddechu",
       "kr_sha256": "d51758405920a7c5b51811da93dae3b12d985cf882c135f8347d71482d9471d1",
       "en_sha256": "9b1b0a797c7f6d7cd6a1f732dc255e2bbfaf20975e9e773311b9303fe2d42981",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon02Stiletto2phase].desc": {
-      "pl": "- Zadaje obrażenia Kłucia\n- Przy trafieniu bez Roztrzaskania nakłada 2 Zatonięcia i +2 Licznika Zatonięcia",
+      "pl": "- Zadaje obrażenia Przebicia\n- Przy trafieniu bez Roztrzaskania nakłada 2 Zatonięcia i +2 Licznika Zatonięcia",
       "kr_sha256": "f4141055997aae03570a6bfccefbf782c34da4ef978b5c563f437bfac0cdbc32",
       "en_sha256": "7eab68f57c5383afe2e1d752202cd52ebc6d3c256c0aa0c905b2281bc8d924dd",
       "origin": "ai"
@@ -1333,7 +1333,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon02Stiletto].desc": {
-      "pl": "- Zadaje obrażenia Kłucia\n- Przy trafieniu bez Roztrzaskania nakłada 2 Zatonięcia",
+      "pl": "- Zadaje obrażenia Przebicia\n- Przy trafieniu bez Roztrzaskania nakłada 2 Zatonięcia",
       "kr_sha256": "f4b094671753df0f44b93d995f5a4fa1888ee5980c752c64a563fd709bebbb7c",
       "en_sha256": "6ac8211205d41dd8092e303792f8cd7d1cbb6e7e95114a9d25e4ea0474539663",
       "origin": "ai"
@@ -1375,7 +1375,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon04Rapier2phase].desc": {
-      "pl": "- Zadaje obrażenia Kłucia\n- Ta Moneta zadaje +7,5% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Spadek Poziomu Obrony do następnej tury (2 razy na turę)",
+      "pl": "- Zadaje obrażenia Przebicia\n- Ta Moneta zadaje +7,5% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Spadek Poziomu Obrony do następnej tury (2 razy na turę)",
       "kr_sha256": "dd4348162f39223c51e1d751ff0f437ab4b63facd7c17cc7c6dd108d1d64d959",
       "en_sha256": "6d665c7816ac28e235d1021ed99b7e429608d7308540ed8afb8059fcea677164",
       "origin": "ai"
@@ -1393,7 +1393,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon04Rapier].desc": {
-      "pl": "- Zadaje obrażenia Kłucia\n- Ta Moneta zadaje +5% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Spadek Poziomu Obrony w następnej turze (2 razy na turę)",
+      "pl": "- Zadaje obrażenia Przebicia\n- Ta Moneta zadaje +5% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Spadek Poziomu Obrony w następnej turze (2 razy na turę)",
       "kr_sha256": "ca4967c9462c1f5a8f3ba4a01d8a0d1bc8ad53bb3143e85303f19de321b815aa",
       "en_sha256": "c9704c1213ce5078e9c1421a9bff343895ba195bda5c708a19bd35341953d07b",
       "origin": "ai"
@@ -1405,7 +1405,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon05Sledgehammer2phase].desc": {
-      "pl": "- Zadaje obrażenia Obuchu\n- Ta Moneta zadaje +7,5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Oszołomienia celu o 5",
+      "pl": "- Zadaje obrażenia Uderzenia\n- Ta Moneta zadaje +7,5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Przełamania celu o 5",
       "kr_sha256": "4100480c172455bcffe38da43a86909c50b787fb2cc23718dcabc8000a32496a",
       "en_sha256": "0ba4982df375b7a9d073b77eff3ff0c4c08a927bdc618d230b5b9257bacd800a",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon05Sledgehammer].desc": {
-      "pl": "- Zadaje obrażenia Obuchu\n- Ta Moneta zadaje +5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Oszołomienia celu o 3",
+      "pl": "- Zadaje obrażenia Uderzenia\n- Ta Moneta zadaje +5% obrażeń\n- Przy trafieniu bez Roztrzaskania podnosi Próg Przełamania celu o 3",
       "kr_sha256": "d66efadc71bf6cd0807869f05784ee3459f9d2c968f34fb786f900aa9823c4ed",
       "en_sha256": "f0f04534b6b97e46af5340541139a0f25e1680f2f12f14994eab016bdc939931",
       "origin": "ai"
@@ -1441,7 +1441,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon06Ultragreatsword2phase].flavor": {
-      "pl": "„Przy tak wielkiej i ciężkiej broni najważniejszy jest środek ciężkości.”\n„I wykorzystuj jej masę.”\n„Przypominam sobie, jak, spadając z dachu pięciopiętrowego budynku, udało mi się jednym ciosem zabić tą bronią Fixera I klasy.”",
+      "pl": "„Przy tak wielkiej i ciężkiej broni najważniejszy jest środek ciężkości.”\n„I wykorzystuj jej masę.”\n„Przypominam sobie, jak, spadając z dachu pięciopiętrowego budynku, udało mi się jednym ciosem zabić tą bronią Fiksera I klasy.”",
       "kr_sha256": "7447a70eb5c26298a7b48d08922ca130fcb97f5a6768671344361f54364d3012",
       "en_sha256": "2e71bcf6750e8104c9a18c273b16866d04220e681857863c5662dd36b2e53db1",
       "origin": "ai"
@@ -1465,7 +1465,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon07Lance2phase].desc": {
-      "pl": "- Zadaje obrażenia Kłucia\n- Ta Moneta zadaje +15% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Wrażliwość na Kłucie do następnej tury (2 razy na turę)",
+      "pl": "- Zadaje obrażenia Przebicia\n- Ta Moneta zadaje +15% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Wrażliwość na Przebicie do następnej tury (2 razy na turę)",
       "kr_sha256": "bc08bb285a8b6c4bcc448ee821c2d4a8e35e78d469a3aceb746078b8e02b74df",
       "en_sha256": "8ce3acbd6c8f5d179eed56b0a17f6fd16a65e2d158995822c73cc818d3b3454b",
       "origin": "ai"
@@ -1483,7 +1483,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon07Lance].desc": {
-      "pl": "- Zadaje obrażenia Kłucia\n- Ta Moneta zadaje +10% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Wrażliwość na Kłucie (2 razy na turę)",
+      "pl": "- Zadaje obrażenia Przebicia\n- Ta Moneta zadaje +10% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Wrażliwość na Przebicie (2 razy na turę)",
       "kr_sha256": "fd9a1ae08e859792db8e4db3e99e3d267e955b9a54fa019802dad31fdb56ad21",
       "en_sha256": "b07bc1d2c33cd1922fad35d516f4178d9541fec2152fbc1175734ca4664aa104",
       "origin": "ai"
@@ -1495,7 +1495,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon08Chain2phase].desc": {
-      "pl": "- Zadaje obrażenia Obuchu\n- Ta Moneta zadaje +15% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Wrażliwość na Obuch do następnej tury (2 razy na turę)",
+      "pl": "- Zadaje obrażenia Uderzenia\n- Ta Moneta zadaje +15% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Wrażliwość na Uderzenie do następnej tury (2 razy na turę)",
       "kr_sha256": "444ef8bf981b5f3cc96aa9f4189d2c7888a63b9192576535edc85bac2ee36711",
       "en_sha256": "2ff59b700ba9e66a114d0b451c9cdc84a8ce8c6338fb00b3b21c38c340a6e2fe",
       "origin": "ai"
@@ -1513,7 +1513,7 @@
       "origin": "ai"
     },
     "dataList[id=RienWeapon08Chain].desc": {
-      "pl": "- Zadaje obrażenia Obuchu\n- Ta Moneta zadaje +10% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Wrażliwość na Obuch (2 razy na turę)",
+      "pl": "- Zadaje obrażenia Uderzenia\n- Ta Moneta zadaje +10% obrażeń\n- Przy trafieniu bez Roztrzaskania nakłada 1 Wrażliwość na Uderzenie (2 razy na turę)",
       "kr_sha256": "89ca56caeaee91ff8e5ef31cff8f94672c069654ec52d7cff8c939a7f62d192e",
       "en_sha256": "2426b76b0b574aea690ad18032a5dba9a3e7701d659ee827f0a0c71838cc0088",
       "origin": "ai"
@@ -1603,7 +1603,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiThree].desc": {
-      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe (w tym sojuszników)",
+      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe (w tym sojuszników)",
       "kr_sha256": "c583b067e7251a39eba200f3851b77ef0579f4aacb7038005d6035defe0d9a96",
       "en_sha256": "2a6eff7c68e5672b34a28f9a6e463990052efc9765c3da4294db1fae11c5d067",
       "origin": "ai"
@@ -1621,7 +1621,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySojiTwo].desc": {
-      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- Wycofanie niemożliwe",
+      "pl": "- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku\n- Wycofanie niemożliwe",
       "kr_sha256": "61b8e104a154620d551d8482bb60c4f41da5b611f8b6eeff2455d1231c1c53f6",
       "en_sha256": "4aec49553bb537bf65ff03504a0ea5dde97e6fa3ab631bcab96f14aa44a0bf5a",
       "origin": "ai"
@@ -1657,7 +1657,7 @@
       "origin": "ai"
     },
     "dataList[id=Ryoshu_RienBattle_1Phase].desc": {
-      "pl": "- Dopóki w tej walce żyje co najmniej 1 inny sojusznik, HP Ryōshū nie spada poniżej 1\n- Moc Starcia +1; przy trafieniu zadaje +10% obrażeń\n- Po wygranym Starciu zyskuje 1 Zasób E.G.O z każdego z 3 najmniej posiadanych Grzechów\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu)\n- Wycofanie niemożliwe",
+      "pl": "- Dopóki w tej walce żyje co najmniej 1 inny sojusznik, HP Ryōshū nie spada poniżej 1\n- Moc Starcia +1; przy trafieniu zadaje +10% obrażeń\n- Po wygranym Starciu zyskuje 1 Zasób E.G.O z każdego z 3 najmniej posiadanych Grzechów\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu)\n- Wycofanie niemożliwe",
       "kr_sha256": "019e29c60efdbb3cb6f337349d7bec3bb1df8b0603e8b8d817e357e72afe882f",
       "en_sha256": "659e467418b17f989d7bfa162cf56b80682f21e2f78fb7155b8d0544128066a4",
       "origin": "ai"
@@ -1675,7 +1675,7 @@
       "origin": "ai"
     },
     "dataList[id=Ryoshu_RienBattle_2Phase].desc": {
-      "pl": "- Dopóki w tej walce żyje co najmniej 1 inny sojusznik, HP Ryōshū nie spada poniżej 1\n- Moc Starcia +2; przy trafieniu zadaje +25% obrażeń\n- Za każdy stos Kipiącej Rany celu:\n· Poziom Ataku +1, Poziom Obrony +1\n· Przy trafieniu zadaje +5% obrażeń (maks. 25%); jeżeli użyła podstawowej Umiejętności E.G.O, zamiast tego +50% za stos (maks. 250%)\n- Po wygranym Starciu zyskuje 1 Zasób E.G.O z każdego z 3 najmniej posiadanych Grzechów\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu)\n- Wycofanie niemożliwe",
+      "pl": "- Dopóki w tej walce żyje co najmniej 1 inny sojusznik, HP Ryōshū nie spada poniżej 1\n- Moc Starcia +2; przy trafieniu zadaje +25% obrażeń\n- Za każdy stos Kipiącej Rany celu:\n· Poziom Ataku +1, Poziom Obrony +1\n· Przy trafieniu zadaje +5% obrażeń (maks. 25%); jeżeli użyła podstawowej Umiejętności E.G.O, zamiast tego +50% za stos (maks. 250%)\n- Po wygranym Starciu zyskuje 1 Zasób E.G.O z każdego z 3 najmniej posiadanych Grzechów\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu)\n- Wycofanie niemożliwe",
       "kr_sha256": "af6e9870728a1087899e2dfc93bc5999ec2133113c4d741d30fa474203cbe9b2",
       "en_sha256": "b074162d301064329ff914f0881925d6367b172f4c4f634cd0c3b2fcc108ad4d",
       "origin": "ai"
@@ -1705,7 +1705,7 @@
       "origin": "ai"
     },
     "dataList[id=SignAwakenSinclair].desc": {
-      "pl": "- W Starciu z celami o wyższym poziomie Moc Starcia +2\n- Na koniec tury, jeżeli jest oszołomiony, w następnej turze wychodzi z Oszołomienia",
+      "pl": "- W Starciu z celami o wyższym poziomie Moc Starcia +2\n- Na koniec tury, jeżeli jest przełamany, w następnej turze wychodzi z Przełamania",
       "kr_sha256": "b5bbe5005b6f7fabddf1b13887f343730cb9eea71187ad500b6392825c225706",
       "en_sha256": "bdbd30079b84eee55d2177890e8bc59d76e1afa93f35f00cbc49b39aa79876df",
       "origin": "ai"
@@ -1717,7 +1717,7 @@
       "origin": "ai"
     },
     "dataList[id=SignAwakenSinclair].name": {
-      "pl": "Znak - Manifestacja Przyszłości",
+      "pl": "Znak - Objawienie Przyszłości",
       "kr_sha256": "c88ab6607d3e939ae5d9e24ea884ce13d53138a5816b13754d193fb2db6c91f8",
       "en_sha256": "4d2c888184098e01471e433a312bee98af1d21d5f11d7c9cd9a0301a9974fee4",
       "origin": "ai"
@@ -1807,7 +1807,7 @@
       "origin": "ai"
     },
     "dataList[id=SpecimenTheRings].desc": {
-      "pl": "Walka kończy się porażką, gdy wszyscy Grzesznicy i jednostki wsparcia przechodzą w Teatr Ciała",
+      "pl": "Walka kończy się porażką, gdy wszyscy Grzesznicy i jednostki wsparcia przechodzą w Teatr Ciał",
       "kr_sha256": "b5c19cf5c8319db74e8fb2283023a98e61ef14d9c263760e06e1230290a56ed3",
       "en_sha256": "de179b718e20d532d3e62e733c5be9cf50026cb799263a9bc9400b9dcca9c93b",
       "origin": "ai"
@@ -1861,7 +1861,7 @@
       "origin": "ai"
     },
     "dataList[id=ThreeMirrorpartYiSang].desc": {
-      "pl": "- Maks. stosów: 1\n- Znika na koniec tury\n- Otrzymuje x1,2 obrażeń od Podpalenia (zaokrąglone w dół; poza Specjalnym Podpaleniem)\n- Otrzymuje +10% obrażeń od podstawowych ataków Yisanga z Gniewu i Posępności",
+      "pl": "- Maks. stosów: 1\n- Znika na koniec tury\n- Otrzymuje x1,2 obrażeń od Oparzenia (zaokrąglone w dół; poza Specjalnym Oparzeniem)\n- Otrzymuje +10% obrażeń od podstawowych ataków Yisanga z Gniewu i Przygnębienia",
       "kr_sha256": "131a8a9483b92eef3d7e12688f459cff30871d30a1b6e0bec3a0b083546a5bc5",
       "en_sha256": "4edf4a172fad9a8ed93e0c39d925ffa1e1c63dde3298afa1f9cd34d5331de6d2",
       "origin": "ai"
@@ -1873,7 +1873,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleUnstable].desc": {
-      "pl": "- Maks. stosów: 10\n- Przy trafieniu działają następujące efekty zależnie od stosów:\n  · Zadaje obrażenia Cięcia równe (ostateczne obrażenia Monety / 10) (działa tyle razy, ile stosów)\n  · 2+: nakłada 1 Podpalenie\n  · 3+: nakłada 1 Krwawienie\n  · 4+: nakłada 1 Spętanie w następnej turze\n  · 5+: nakłada 1 Zatrucia",
+      "pl": "- Maks. stosów: 10\n- Przy trafieniu działają następujące efekty zależnie od stosów:\n  · Zadaje obrażenia Cięcia równe (ostateczne obrażenia Monety / 10) (działa tyle razy, ile stosów)\n  · 2+: nakłada 1 Oparzenie\n  · 3+: nakłada 1 Krwawienie\n  · 4+: nakłada 1 Spętanie w następnej turze\n  · 5+: nakłada 1 Zatrucia",
       "kr_sha256": "37eeb2a9eae2a50727a4e14f5cb94c4335847336b74d9229397aef07c4cb4420",
       "en_sha256": "dcd9715ca4bf810ef565a319407ea8e17fe3f7b34f93473f04adbc907882502c",
       "origin": "ai"
@@ -1927,7 +1927,7 @@
       "origin": "ai"
     },
     "dataList[id=VengeanceBookSpider].desc": {
-      "pl": "Gdy Ojciec Środkowego - Matthias albo Uczeń Środkowego - Kira trafi Umiejętnością cel z tym efektem, odzyskuje 7 Poczytalności (1 raz na Umiejętność)",
+      "pl": "Gdy Ojciec Środkowego Palca - Matthias albo Uczeń Środkowego Palca - Kira trafi Umiejętnością cel z tym efektem, odzyskuje 7 Poczytalności (1 raz na Umiejętność)",
       "kr_sha256": "7be330a43d5f0a5ca0f1ec8a602c2d8740d87ca44c02c2c19725a64960572dde",
       "en_sha256": "8065c2fa30b6f177fed7195a0b3afea010520e8873787234d2686a49267558c7",
       "origin": "ai"
@@ -1939,7 +1939,7 @@
       "origin": "ai"
     },
     "dataList[id=VengeanceBookSpider].name": {
-      "pl": "Księga Zemsty",
+      "pl": "Księga zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
       "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8",
       "origin": "ai"
@@ -1951,7 +1951,7 @@
       "origin": "ai"
     },
     "dataList[id=VergiliusSin].name": {
-      "pl": "Shin (心) - Czerwone Spojrzenie",
+      "pl": "Shin - Szkarłatne Spojrzenie",
       "kr_sha256": "c8f003a4bbfe85fcda17db16905bdb1999b78c88a08f1cc740ded363a9603fea",
       "en_sha256": "69ccbfb60720c5a19fbc9e49801740b8ac2655df580228c0e8dd273933d08433",
       "origin": "ai"
@@ -1993,7 +1993,7 @@
       "origin": "ai"
     },
     "dataList[id=WillAwakenSinclair].name": {
-      "pl": "Shin (心) - Pewien Sinclair",
+      "pl": "Shin - Pewien Sinclair",
       "kr_sha256": "63403dfaccb0db0f81dfc7932dd3e44cbe118a7c202f0f7f21f8d3c12de54f86",
       "en_sha256": "f3910a1a52a39937dbb918a84ae679b654ca723001b2e8cdbaab992a6d2f0d95",
       "origin": "ai"

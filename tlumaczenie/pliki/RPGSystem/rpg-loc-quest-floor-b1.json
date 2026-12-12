@@ -49,19 +49,19 @@
       "origin": "ai"
     },
     "dataList[key=Q-1003].description": {
-      "pl": "Zeszliśmy na poziom -1. Podziemia wyglądają zupełnie inaczej niż sklepy na wyższych piętrach. Żeby znaleźć kokon, dobrze będzie udać się do miejsca zwanego Strefą Gastronomiczną. Poszukajmy miejsca z narysowaną muszlą ślimaka na podłodze.",
+      "pl": "Zeszliśmy na poziom -1. Podziemia wyglądają zupełnie inaczej niż sklepy na wyższych piętrach. Żeby znaleźć kokon, dobrze będzie udać się do miejsca zwanego Strefą gastronomiczną. Poszukajmy miejsca z narysowaną muszlą ślimaka na podłodze.",
       "kr_sha256": "816ba32867b33c2fd815a5449c8cb1617170039a7e4b4e88de04d9bf76b91aa9",
       "en_sha256": "b7d3a99cc83cc20eb837dde7f0c0f098bc324eec9233847e732b69c351c20de5",
       "origin": "ai"
     },
     "dataList[key=Q-1003].steps[#0].goalDescription1": {
-      "pl": "Udaj się do Strefy Gastronomicznej",
+      "pl": "Udaj się do Strefy gastronomicznej",
       "kr_sha256": "96c6f0955ae544b62d73676e1a156e29ffb75d140a590abad0bf4e063acc44ff",
       "en_sha256": "2b148ca6d6ce1fa96718d57f5189f45f04eaaed958da99ad2d5974a7bb3be0a6",
       "origin": "ai"
     },
     "dataList[key=Q-1003].title": {
-      "pl": "Udaj się do Strefy Gastronomicznej",
+      "pl": "Udaj się do Strefy gastronomicznej",
       "kr_sha256": "96c6f0955ae544b62d73676e1a156e29ffb75d140a590abad0bf4e063acc44ff",
       "en_sha256": "2b148ca6d6ce1fa96718d57f5189f45f04eaaed958da99ad2d5974a7bb3be0a6",
       "origin": "ai"

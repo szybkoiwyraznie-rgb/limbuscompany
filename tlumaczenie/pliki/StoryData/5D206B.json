@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wiedzeni rozkazami Ahab, skupiliśmy się na jednym celu: dotrzeć do serca.",
+      "kr_sha256": "a53f72d8597ffb7c909a37eb22821ffe620432daef06a06c5af9d3f6cf6f31b0",
+      "en_sha256": "561155cfa8f55d4b8680e782663df3672d5c4b513cc810c2bc207152dbeee62a"
+    },
+    "dataList[id=10].content": {
+      "pl": "Złamałam. Rozkaz Kapitan.",
+      "kr_sha256": "f45a3636d7e2ed76cf2abb89f07f13691f53ae0f156fe3935d34be0d662a1787",
+      "en_sha256": "c5eb603415fe4c35cfbc667a6ac3be1e6b1fa6ca372879819aa5a9cb7a1d21ac"
+    },
+    "dataList[id=11].content": {
+      "pl": "Zachodu słońca. Nie zobaczę. Jak złamię rozkaz.",
+      "kr_sha256": "1b0fa3cca3debcfedc00309f2a2ccd903a465bbd0b805a1a783b69121e5bec80",
+      "en_sha256": "236de255a7f3c102aba042ea94322d2a48587f8d69a7fcf4a263386f051f171a"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie, zobaczysz. Jeśli tylko popłyniesz tam, dokąd chcesz…",
+      "kr_sha256": "0248d10429f43524d82b897ea48fae2b9312a8d8d8eaa0b97a937c9e5a28a161",
+      "en_sha256": "2a04facbdef5b689d24c00da35f2c6bea98cf4af577620606c4277bbfd0fd878"
+    },
+    "dataList[id=13].content": {
+      "pl": "Bo cokolwiek się stanie, dotrzemy do serca.",
+      "kr_sha256": "2ad673d007194dc0d2fccaf946bff3b8557023d725397b8104a36544dfc6a78f",
+      "en_sha256": "133c156b500c5403e095af16b087993332a420b8e7f2ea4acf9152b6e7139b0a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ach…!",
+      "kr_sha256": "99a78e10c7f40095ed15da9089ae1116fa46502125528590411d86a847f9af75",
+      "en_sha256": "95d25562dc2ee0139c03b1f6e1f329f0e18a6db105c4d7a58726f5fbbc951290"
+    },
+    "dataList[id=15].content": {
+      "pl": "Słyszycie? Gdzieś niedaleko dudni bicie serca.",
+      "kr_sha256": "676c0b5842e7bf024badd0462555b6c249c00669a23a15f629ba5fb9ee5e3932",
+      "en_sha256": "ce46db9cb526745e0154cad8cc44ddc7fb46cdc54d6ed81af3b0fd1c63dc777f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Bicie serca…",
+      "kr_sha256": "303683ea03082573f59fe90d2acc42ad81af31862b2e3ed2cc133b0af3df1eb7",
+      "en_sha256": "04eb26b5a0654fecb26b7ee8734d5f7a2f9ab96891472445c9090725d1cfbfb3"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Trochę to potrwa… ale trzeba szukać drogi, kierując się biciem serca.>",
+      "kr_sha256": "49d7b70f3b691e337fd9ee37cb7c4c6ab5b59c9cedc04be29c5d10a4ccbaacdd",
+      "en_sha256": "b89e3e8bd1ddd815ec568544a74d9569385551ca246e208db78dcb4c73d978bc"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Od samego początku wszyscy byliśmy w garści kapitan…>",
+      "kr_sha256": "459cc3de61f4bb1c8cb87d2e8a25b3aac57a6fc8a7c25b12894aca82b734d279",
+      "en_sha256": "f737c2f8c38da3ccb4c71d123ce4d0b307fa0c4835c7246aeac1f667a24b585c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wcieleni w załogę Pequoda…",
+      "kr_sha256": "6a83a2becf9c7f86da0214046080fd0600baa159b194aa9819e157d4f3672a5e",
+      "en_sha256": "13ae464a4037599e81549167f15b6641be24e23447b2e5870eaa91802c7b8b96"
+    },
+    "dataList[id=3].content": {
+      "pl": "…płynęliśmy w rejsie wyłącznie dla Ahab.",
+      "kr_sha256": "cfb0b463aa103a58575a976d15e59c5dfcd0f59bc7a156b83b2d164d8c5652cc",
+      "en_sha256": "01d7e67b9c8db127d3c4e0cd451821e4d98f883c7aba896847d47e8d1e8d3181"
+    },
+    "dataList[id=4].content": {
+      "pl": "Zegar. Ty też to widzisz?",
+      "kr_sha256": "1c4863908c5f2539b68a93bab12e2c7a2309a330a04ecce6a652b871132db7fe",
+      "en_sha256": "857660ecbf27c80765cccd3cda8118ccfa62ff4628c43a7a7302e9989d4c108b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kapitan Ahab szybciej niż ktokolwiek dostrzega to, co drugi człowiek skrywa najgłębiej.",
+      "kr_sha256": "e142735843a1f180faa203c3cc4aa7383b48d882be11a924ff1783f845400f94",
+      "en_sha256": "85a738a0f58a07c26bf479abb3982a792c857d7f4a9ef2652ae21b5c104a7748"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kształt pragnień ukrytych, a przecież żarliwych.",
+      "kr_sha256": "4e243c997eb57d57969d383df4e842ecca3e4cf2f418815f7e5c097bc3357b8d",
+      "en_sha256": "f793e80ecb9ee58dea4880e5653da8d481e1035266f9297d28e30b16184fcd03"
+    },
+    "dataList[id=7].content": {
+      "pl": "Każdy chwyta tę lśniącą, pachnącą przynętę i leci na łeb na szyję pod wodę.",
+      "kr_sha256": "00abdfca906d6231c6f18ac4d1e919f1a13d59d037288f20368a4d1eb43d375d",
+      "en_sha256": "461408e5c7290dbb4baf065aa0c650b5d44c79c14b2c25fd238a09ee0030e9a6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Idzie na dno i zdycha. Dusi się słodkimi słówkami i nadzieją, nawet nie wiedząc, że zdycha. Powoli.",
+      "kr_sha256": "469af416fc1d913663a83c8257c4cff56ace7a119d9cb75521bd1b07ca529721",
+      "en_sha256": "5ea9ac09692cba12ea7b12c2a6e163f765cd65f6336cdefa852e2059d8649918"
+    },
+    "dataList[id=9].content": {
+      "pl": "Zegarowy Łbie. Twoja robota: wyłowić ją, zanim pójdzie na dno.",
+      "kr_sha256": "63ba7e87286999d214566264ce1a6b1986bd06057afa9f9e58315018d8b4c47d",
+      "en_sha256": "3970b32f04e093a8b42ed30c21d231bb6c6e58858971209d00ad9f81b9945f6a"
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Moi kumple nie żyją.",
+      "kr_sha256": "a3c0c9f487ba02f38d6eda20a702247bac331592da6015b97134ced32fead3db",
+      "en_sha256": "3606517576138020d12c6304dff3bb56f6cd1af7a8843fb5846ee5ba3ccedd38"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ale chyba jednak nie zasługiwałem na takich ludzi.",
+      "kr_sha256": "7c1ed4ae94156cd496bcba75dd34b1afdc14e31e4297a376eb64d3ca08c813af",
+      "en_sha256": "7759a6d9309a35b6ac5ce33b1dbb4eddb36d6ec81e374f301472d5b77bb0f81a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Koniec końców wszyscy zniknęli, jak mokry papier, co się drze na strzępy.",
+      "kr_sha256": "09acf37734de3b54e64355face4501de62d55b1548c9c28bb634d2b58edf3aa6",
+      "en_sha256": "25db038e863f50ca4065c89e1c837ff403c0943cab3e3ed8f64c02e479dcce3b"
+    },
+    "dataList[id=12].content": {
+      "pl": "A na myśl, że tylko na to patrzyłem, żal i upokorzenie paliły mnie tak, że szlag mnie trafiał.",
+      "kr_sha256": "6e67a44d1431c0267d16c8b8c3ff129359ec29e1b407c44cf0b37bdd1f68f0da",
+      "en_sha256": "cb8722f86764811aca808b40b7d14de0d3a984d4e44056b25b1b122307fe5d12"
+    },
+    "dataList[id=13].content": {
+      "pl": "Może naprawdę, tak jak tamci gadają, gdyby nie było całej tej technologii…",
+      "kr_sha256": "791c36759dc22b70208c0ab93fa7dd6a36420d29359542f0e10b9cf7db7d5e8f",
+      "en_sha256": "52637da058fd72c1e24100f689b3cf97725a207e0c889249de9ca49bc54e39bc"
+    },
+    "dataList[id=14].content": {
+      "pl": "…siedziałbym teraz w jakiejś knajpie w Zaułkach i rechotał z chłopakami, którzy wcale nie musieliby umierać.",
+      "kr_sha256": "c7701841d9716ce3f327ac57252a84dd0d09942a14e7a76f715143df9e36580a",
+      "en_sha256": "ef0ababfeba21ffa65338392ee9b79decc923dad6ca7c77f5e5595470b48be1e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Dlatego postanowiłem, że tym razem na pewno, z całego serca, wszystko rozwalę i dopiero wtedy wrócę.",
+      "kr_sha256": "3cfb795be84af15b3aa89e6f7762c3e06c2c146a5f9c6f6dab5b132f63cae13c",
+      "en_sha256": "3669491a0a6cdaf5671cd3a5bd4e611d934da30536eec4b60c8ce7b906f27593"
+    },
+    "dataList[id=16].content": {
+      "pl": "Technologia, nauka, niby wszystko po to, żeby ludziom żyło się wygodniej, a w końcu zabija ludzi. Pomyślałem, że coś takiego w ogóle nie powinno było istnieć.",
+      "kr_sha256": "453b15783cfe24439300c804534ae63494ed3c49b72c7672b6f6ad37d9f5769e",
+      "en_sha256": "08d7b45c29fbb13d4889944262c3d0c2ad3723c3430e7cb87b35e52db24c3f4d"
+    },
+    "dataList[id=17].content": {
+      "pl": "My, co zostaliśmy, rozkopaliśmy zgniłego trupa upadłego Skrzydła, które kiedyś stało na czele technologii, i wdzialiśmy owoc tej przeklętej technologii, coś, co nazywają E.G.O.",
+      "kr_sha256": "0093e3beb5a09b036e1d724d5eea2adfa8b996daabba381bb135355f92999573",
+      "en_sha256": "5278b56b3d853d98ffecce291ef33cb26e41174a1bfe7ff2994de22bb7f4b9cb"
+    },
+    "dataList[id=18].content": {
+      "pl": "Śmiechu warte, ale może i technologia ma coś jak serce. Ledwie to włożyłem, a zalało mnie coś zimnego i mrocznego.",
+      "kr_sha256": "546e2af3171180ab49b0bebb92541ca96a34909982aca40c21331d99495bc3f5",
+      "en_sha256": "d9459929f9136eb6c7f97188a53b25e1a6aa8c6148a872907321dd6484b901a1"
+    },
+    "dataList[id=19].content": {
+      "pl": "Krążył wokół mnie smutek, który nie chciał odejść. A przy tym, psiakrew, przyszło mi do głowy, że to coś jest podobne do mnie.",
+      "kr_sha256": "39ceeaa192ed20ad5e822d7376fe4a5bf437ecb2735ac9d160c24d03ba0984bd",
+      "en_sha256": "edd9e42e3f0854045a99975e9c6894c2bf5343afae5ea9179601f8283c6d4d13"
+    },
+    "dataList[id=1].content": {
+      "pl": "Trzech, pięciu? Może i sześciu.",
+      "kr_sha256": "f2357cb50f37a0af3fd4e2c77009ba51d943d26dc9faedb9a0a1cf6fd5150ddd",
+      "en_sha256": "4f08b22847fde95f6342a76cb12e8568fd61048dd0a553afcf590db2124b95d2"
+    },
+    "dataList[id=20].content": {
+      "pl": "Może to też, jak ja kiedyś… było czyimś przyjacielem, którego wygnano i porzucono.",
+      "kr_sha256": "e33eab4bc3d36e534dc4be47221963eb80ae5a3cc13c75af16976b033db7ef79",
+      "en_sha256": "d04df8a4fa6d3e57e0f584a1ae7b307a698146ed177c8a558e38f9d4e46cfb35"
+    },
+    "dataList[id=21].content": {
+      "pl": "Jak tak pomyślałem, to, ha. Od razu lepiej się walczyło.",
+      "kr_sha256": "62c971724c564b2bc46b98101b94a2eda735cfa3b2080dc69959a7cab6479e01",
+      "en_sha256": "01e9db619b79d7f0c0106fbde9461b37a096d507d5666653b67bf15008010683"
+    },
+    "dataList[id=22].content": {
+      "pl": "Mogłem rozwalić gnojów, którzy bronią tej cholernej technologii, i zatopić wszystko, żeby już nigdy nie wypłynęło na świat.",
+      "kr_sha256": "aa2999a9aee7ced9920ad46ab73ec3150d11e3f5cfc2280a3677fdca3d1d1e72",
+      "en_sha256": "5f64306e23cdff121bfb850838c3f12e5e7c2a94e96f59d3ccd515d27068e2fe"
+    },
+    "dataList[id=23].content": {
+      "pl": "Kumple od tego nie wrócą, wiadomo.",
+      "kr_sha256": "42d664c3c7ad3fc06e2c4f8de1889463a5a49cc22ba3533a2dfdd738b4d8425e",
+      "en_sha256": "905402443bda73416ae459eb643109ded162bffc1a3b56dc70b82d778e5698c7"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ale przynajmniej mniej będzie ludzi, którzy przejdą to samo co my.",
+      "kr_sha256": "f3f366a0c39d3809bf43d9a7551cc07d3831752f2e79ed3d9345e9ecc72fc101",
+      "en_sha256": "f8d89930972252cdd88acd4ba3cf15d9ae36750216f506a6b820e2ac6422feba"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=26].content": {
+      "pl": "Jak robota się kończy, aż do kości przenika mnie to, że koniec końców jestem sam.",
+      "kr_sha256": "5a32a789b9ce9f7f40925817e9298f935638ad60f74d5e94bb7a1c40700878f0",
+      "en_sha256": "0a180eaa7b83ef467ea4c82145f74b3b7d1bed38c2596b15b3879543a1ff935f"
+    },
+    "dataList[id=27].content": {
+      "pl": "Snuję się wtedy gdzieś po wilgotnych, ciemnych zaułkach…",
+      "kr_sha256": "4cfc747d99e70238a2585312f3210fa2f1f58e76bff1fcb958fa6a6b548ac521",
+      "en_sha256": "e0231e5a6b795d1f7f9392f6ae9dc0536cd6e2a26e67b4b708f4d07dce22c02e"
+    },
+    "dataList[id=28].content": {
+      "pl": "…i doszło do tego, że gdzie indziej ledwo mogę zasnąć.",
+      "kr_sha256": "698c345042fb4367e12035366b52eac1839a1e0f60ed1e2bdf2e35b4c7e4c798",
+      "en_sha256": "69d19624ac934435b3ac3949198a7eaea8c23939cfae8d95e757c8b518f167c0"
+    },
+    "dataList[id=29].content": {
+      "pl": "Cholera, może i mnie w końcu wykończy ta technologia, to całe E.G.O.",
+      "kr_sha256": "882e7c9a160764cfa17298ed9899506a4b38a941df22e4a73060fc3e856194e1",
+      "en_sha256": "5ce6209edfd46f76eea6cf9bc10cfb9b683735ded7c9554f281caf2030f41580"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ilu by nie było, teraz to już bez znaczenia.",
+      "kr_sha256": "be1d622f5a20442fd33152dc86a73df7e8a43a6da63d2a6acd2a14f2407cb9eb",
+      "en_sha256": "5f2dab360a82f9df0e79856b462b217370a38a5d25cc4600a46bf41badb9b995"
+    },
+    "dataList[id=30].content": {
+      "pl": "Nawet śmieszne to nie jest.",
+      "kr_sha256": "c5dff2982c84bf884ae6425c1f096737ddfd1aafee91c37267a82fd084048ff0",
+      "en_sha256": "99272e896247c7b66f550b14e72fbc0054e267091cc2ee5758b6fcf55c779361"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Dość. Od myślenia i tak odpowiedź się nie znajdzie.",
+      "kr_sha256": "5f598a688e8a957edc605f8b7482d3b1da1822bc9e363ed869ae485ba32992fc",
+      "en_sha256": "75e4b877d990274d83a32235ba36b1160a0bca41f7f05963dd8565fd2564899a"
+    },
+    "dataList[id=32].content": {
+      "pl": "Tak czy siak, jak tylko skończę tu robotę, wrócę z podniesioną głową…",
+      "kr_sha256": "7332e5dcdf170498e57e7122aa2f72e2da5e847376a04f2e1d451bd92bba73d6",
+      "en_sha256": "9083392c7d7f4d20f28804cf818768334db969784195cad419d3a45ec9b1ab53"
+    },
+    "dataList[id=33].content": {
+      "pl": "Jak tylko zbudujemy nowy świat… znów…",
+      "kr_sha256": "14b387d2b67c1cb41ad1f6031451a63662378309e1776083242d15445e4ba046",
+      "en_sha256": "a702739c31894de87ef738841333909b6356bce4a391481d4e69ba707af63b06"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ty też już spadaj. Nawet nie myśl, żeby się mną przejmować.",
+      "kr_sha256": "daa867af6456c0dad7a189cb9570086d362543aefd7c607717df534039950a0d",
+      "en_sha256": "316e69d97600faac0224e45ce711680181290c491642b1b54a3eae729f1b49ae"
+    },
+    "dataList[id=35].content": {
+      "pl": "Bo przyjaciół to ja już nie mam.",
+      "kr_sha256": "ef5178c8077987f2b9df07974705c714bbc61c43717794f01ccee026402f7b67",
+      "en_sha256": "c835c0ed0ef46a4a4cdc833c99f80fdd69edbcc7afa3ce6fedaecee2b6a1f289"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wszyscy pozdychali przez te całe nowe technologie, co bez przerwy wyrastają w Mieście jak grzyby po deszczu.",
+      "kr_sha256": "0bcd9bece3aa60bfaad1841955d4d0c427ff125025bce0e6f0b9f9cb0211b314",
+      "en_sha256": "f744a87cef155e22c77c1ddfe80ecee69fa7803fc46a7a583a7fb3840657dfc4"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jeden stracił robotę i zagłodził się, drugiego rozłożyło na kawałki. A jak nie to, to stawali się trybikami w maszynie i nikt już nie traktował ich jak ludzi.",
+      "kr_sha256": "550dc054852a85f702d85d48b6fd09c49b5109a2e6be6d1da6845c1346e8d86d",
+      "en_sha256": "d3c2fcdbbfb39e4cce79e408f8c54e536213e01bddb60bee52f6e84df6da9932"
+    },
+    "dataList[id=5].content": {
+      "pl": "Porządne chłopaki, co do jednego. Aż w duchu byłem im wdzięczny, że kumplują się z kimś takim jak ja.",
+      "kr_sha256": "afce975e8d4ce5b0efe1f9630ece62bbcc52fe578c35ea2c700ffd7881d16c6b",
+      "en_sha256": "4b90fd8a2bd513d3b1d6371d415dd996c56584ed410fb85820c293dad1932370"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Choć nigdy tego nie pokazałem.",
+      "kr_sha256": "69d090394adc0cca95a3984c5fe1b40ba2b1862a0139ac958c85d6b8512b4020",
+      "en_sha256": "0b345c15b7e92e3899952bf04343de4bc7c8f45d861dbf822ca42b2628f06491"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ja to miałem szczęście.",
+      "kr_sha256": "4b854ee2b3686e48ec4ddf125842b3181ea08a7d6790cbc9e489e2943086437a",
+      "en_sha256": "3a593cd31b21deb7bd7bbd6c3527b45079c2f1dceec8416f14785f69e44d1990"
+    },
+    "dataList[id=8].content": {
+      "pl": "Przynajmniej nie zdechłem, gapiąc się jak cielę na falę technologii, co mnie zalewała.",
+      "kr_sha256": "0fb7c41bbeff7f0000caeb0417336813df8717a5dad8b07e0d80dc69b9725b89",
+      "en_sha256": "2de1f4dbbd6f07cdce33bbbe4fb625d2c2dfdcc10eb2dbe4388a424189c1ce3a"
+    },
+    "dataList[id=9].content": {
+      "pl": "Uciekłem jak niepyszny i poniewierałem się po Zaułkach jak porzucony parasol, a oni mnie przygarnęli…",
+      "kr_sha256": "fd4fa0f22cdf37b166f6baab6db3c825982e9b776a88399f74073fdb34980af1",
+      "en_sha256": "cc74075deac8da1a2b7c2157763ca7139d9ebe090245b962650154f57c2658d7"
+    }
+  }
+}

@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=112601].name": {
-      "pl": "Bestowed Mission",
+      "pl": "Powierzona misja",
       "kr_sha256": "a1265fec26a56b487afc27ce087d652ffa4442c4c79ce5170eb1a166fa87aaf1",
-      "en_sha256": "978f2591f830d32f3cd0c14a9fa7dc0637088a4a3d4d4c7a83225dbac905dff8",
-      "origin": "ai"
+      "en_sha256": "978f2591f830d32f3cd0c14a9fa7dc0637088a4a3d4d4c7a83225dbac905dff8"
     },
     "dataList[id=112602].desc": {
       "pl": "przy trafieniu wroga z [BurstAgility]: nakłada 2 Licznika [Burst] celowi (do 6 razy na turę)",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=112602].name": {
-      "pl": "Vigor [Mao]",
+      "pl": "Impet [Mao]",
       "kr_sha256": "d0ffa0f4af211b598949c6b57e7ded36cd82829522ca9998d71b96cc0ef71d2d",
-      "en_sha256": "496adc19e1d092b4fff49b283c4d5504c52ac6311a6266bea150add8e27c2ccc",
-      "origin": "ai"
+      "en_sha256": "496adc19e1d092b4fff49b283c4d5504c52ac6311a6266bea150add8e27c2ccc"
     },
     "dataList[id=112603].desc": {
       "pl": "przy atakowaniu celów z niższą Szybkością, nakłada o 2 więcej [Burst] lub Licznika [Burst] i zadaje +10% obrażeń",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=112603].name": {
-      "pl": "Strider [Mao]",
+      "pl": "Siła nóg [Mao]",
       "kr_sha256": "c225a4eefa73e9a96bd2bd69a7b59947b87591d1cd0430a4b907fe91889ea59f",
-      "en_sha256": "a71a3376f4f4bdbd7df54b7871ace2d2930301dba46ab8a86ae37f1c6c2c3a5b",
-      "origin": "ai"
+      "en_sha256": "a71a3376f4f4bdbd7df54b7871ace2d2930301dba46ab8a86ae37f1c6c2c3a5b"
     },
     "dataList[id=112604].desc": {
       "pl": "przy użyciu Umiejętności, jeżeli Szybkość jednostki jest o 2 lub więcej wyższa niż Szybkość celu, Moc Monety +1",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=112604].name": {
-      "pl": "Dominator [Mao]",
+      "pl": "Przytłoczenie [Mao]",
       "kr_sha256": "f90a9f0356d7f846632966c86f56f872bc9d0d59e0a1d84d627c49b18646c70c",
-      "en_sha256": "0873df7a0eeb5bb0137b3450450fc8ade5f09bfd9746544bce532b4ca91d8da6",
-      "origin": "ai"
+      "en_sha256": "0873df7a0eeb5bb0137b3450450fc8ade5f09bfd9746544bce532b4ca91d8da6"
     },
     "dataList[id=112701].desc": {
       "pl": "na Początku tury wszyscy sojusznicy, wliczając tę jednostkę, przywracają 10 SP\notrzymuje o 20% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=112701].name": {
-      "pl": "The Big Brother",
+      "pl": "Starszy Brat",
       "kr_sha256": "ad9e1976f9faa93c80873d3ef710642b40235d7e2d4a6751f9969f6c5487acc8",
-      "en_sha256": "7de59d22c9a12fa3a9361b572571bccfea142dce72b20a8179b5a37c73ca28a3",
-      "origin": "ai"
+      "en_sha256": "7de59d22c9a12fa3a9361b572571bccfea142dce72b20a8179b5a37c73ca28a3"
     },
     "dataList[id=112702].desc": {
       "pl": "za każdym razem, gdy w tej walce ginie sojusznik z The Middle, zyskuje 1 [AttackUp] (maks. 5)",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=112702].name": {
-      "pl": "Vengeance Tattoo",
+      "pl": "Tatuaż urazy",
       "kr_sha256": "a86de75e65c09cf73584bfdaa0dfe4e3c41f30723938005bd9727618c768b733",
-      "en_sha256": "bad13faac5d5aa3789b60b854659b1b6f7b4256bf2df7ceaa2b03dbe92f8863e",
-      "origin": "ai"
+      "en_sha256": "bad13faac5d5aa3789b60b854659b1b6f7b4256bf2df7ceaa2b03dbe92f8863e"
     },
     "dataList[id=112703].desc": {
       "pl": "po 2 przegranych Starciach zyskuje 6 [DefenseDown] w następnej turze",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[id=112703].name": {
-      "pl": "Deeper in the World of Bristly",
+      "pl": "Jeszcze bardziej spierzchnięta czupryna",
       "kr_sha256": "5faa39c2daa140c13935428222bb778a34ee0b546ee6fa7d2d7bebe591ac56ec",
-      "en_sha256": "89a7365d7464db2a080a4c944e0b8e3a6fd6e38e1e804998e7f617176f91fd86",
-      "origin": "ai"
+      "en_sha256": "89a7365d7464db2a080a4c944e0b8e3a6fd6e38e1e804998e7f617176f91fd86"
     },
     "dataList[id=112704].desc": {
       "pl": "gdy ta jednostka lub sojuszniczy członek The Middle otrzymuje trafienie, nakłada 1 [MiddleFingerBook] atakującemu, a następnie zyskuje 1 [AttackUp] w następnej turze (do 5 razy na turę)\n- gdy sojuszniczy członek The Middle ginie od Umiejętności, nakłada dodatkowe 2 [MiddleFingerBook] atakującemu",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[id=112704].name": {
-      "pl": "The Book of Vengeance",
+      "pl": "Księga zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
-      "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8",
-      "origin": "ai"
+      "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8"
     },
     "dataList[id=112705].desc": {
       "pl": "rozpoczyna walkę z HP mniejszym o 40% Maks. HP (włącznie z Częściami)",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[id=112705].name": {
-      "pl": "Wounded in Battle",
+      "pl": "Rany odniesione w walce",
       "kr_sha256": "f6d933c7f1fc9d375610d67fab9d3db376ab242d3654fb60a58dc23b905159e9",
-      "en_sha256": "226b1b8457410579e01724ba89998c3885019e0eadd023c0a200e8abe45bc3c7",
-      "origin": "ai"
+      "en_sha256": "226b1b8457410579e01724ba89998c3885019e0eadd023c0a200e8abe45bc3c7"
     },
     "dataList[id=112707].desc": {
       "pl": "gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=112707].name": {
-      "pl": "Brush it Off",
+      "pl": "Otrząsnąć się",
       "kr_sha256": "13eaa7de590c0218865dccc682c730d66b874a80117b92ac27e9e3203160f445",
-      "en_sha256": "a01864539f7d592f43e9b68cd658beeed8cf22aa790695a3b4398d1274476c44",
-      "origin": "ai"
+      "en_sha256": "a01864539f7d592f43e9b68cd658beeed8cf22aa790695a3b4398d1274476c44"
     }
   }
 }

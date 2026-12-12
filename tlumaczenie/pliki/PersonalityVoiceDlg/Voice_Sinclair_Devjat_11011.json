@@ -22,13 +22,13 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_dead_11011_1].desc": {
-      "pl": "Śmierć #1",
+      "pl": "Własna śmierć 1",
       "kr_sha256": "900b084d943932394ffb40a197a4097e2ec6cb7b6ac8a2f12caa5ea4c461295d",
       "en_sha256": "83ba77aefcfa73a4cb707d9a49eb80a8374d63b04dd30855ce50b0fb4c7ca95d",
       "origin": "ai"
     },
     "dataList[id=battle_dead_11011_2].desc": {
-      "pl": "Śmierć #2",
+      "pl": "Własna śmierć 2",
       "kr_sha256": "b6e4612c3acabe3902104b898b56671d7c88616ab241de895d146a199c351c46",
       "en_sha256": "55b105956d7b94a2321f042c7c1e2b8fa0b2715140f58614f97f4d5f19e65542",
       "origin": "ai"

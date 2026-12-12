@@ -1,0 +1,59 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tu, gdzie rozkwitają uśmiechy szczęścia~ gdzie można swobodnie marzyć razem z Krwiopijcami. Witamy w La Manchalandzie~",
+      "kr_sha256": "10f5d56edc458c065e9edde70a34ca20c7b6275f29593f22471b2327a4af76eb",
+      "en_sha256": "a9a3694d6abb2a4500bdb8d5ab0da7f62dbbdb0926e6f4ac95662476231c2101"
+    },
+    "dataList[id=10].content": {
+      "pl": "…pełne zachwytu spojrzenia wszystkich pracowników P Corp.",
+      "kr_sha256": "b3c102e630e9255c7fa6020e110cc93225f608fe449b88dc1f2b0d0d9f6fe212",
+      "en_sha256": "c6c48314fb1497df33e2180e2d36e4867e6990b53e5772c9ed4b7bcd2da22898"
+    },
+    "dataList[id=1].content": {
+      "pl": "Za pięć minut wejście zostanie zamknięte, więc prosimy drogich gości o zachowanie porządku i wchodzenie po kolei. Wejście jest z tyłu po lewej. Wyjście też z tyłu po lewej~",
+      "kr_sha256": "9a89b2599b432ff5a9246c67593d6789296c43006466f7537ef39bb56f4c47f8",
+      "en_sha256": "b2cd185ccd6bb4405d9c8763359519b56afa8b05f11dcccd5050c2dd32ee54c4"
+    },
+    "dataList[id=2].content": {
+      "pl": "Po zamknięciu wejście może być utrudnione, więc pamiętajcie, proszę, o workach z krwią i czekajcie przy wejściu na czas~",
+      "kr_sha256": "52bbfbc6534ed06ffeec2db0dd0e0bd486f56707871d48b091a0f11876b7d883",
+      "en_sha256": "a927913b9c102d60d0b3cecee6afbee4d21e725b4c2e9928bd4ae3eec26c86fe"
+    },
+    "dataList[id=3].content": {
+      "pl": "Oby niektórych z was dało się jeszcze zobaczyć za kilka godzin.",
+      "kr_sha256": "3fcc08590951308ca31088112722143d1a03b678a92e957af9c83c5b44766665",
+      "en_sha256": "aeb23c25679f0fbce785c4cfc169698234ba5db632148a95cf0121ac223567ea"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wbrew spokojnemu komunikatowi głos Fikserki był przeraźliwie zimny.",
+      "kr_sha256": "6acf28c63ac641215957de6894694c2e162fa10643f58bb7f53c0ba2f5bdffba",
+      "en_sha256": "627ad0ee2904fb46cee24a367e09b602de434cc04ab00a94c01693aa233c49c1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nie skąpi złowróżbnych słów, co…",
+      "kr_sha256": "12654ea05aeb715896d9a06feda8d66081a82d9d16efb215c7ac12f3840b0b20",
+      "en_sha256": "602a69f166dda6934c82d1aaeba150f1702a2134681752887b14de6b63d3afe8"
+    },
+    "dataList[id=6].content": {
+      "pl": "Vergilius tylko kiwnął głową na pożegnanie.",
+      "kr_sha256": "096f3da4fd2d71aac7490e684a0825c7331398223c6b66bf9c920d2b40c3a8e7",
+      "en_sha256": "f0b173d6aab642630ffc84168e4581b537054fd2d84767c07a7c42e64433a158"
+    },
+    "dataList[id=7].content": {
+      "pl": "Dziwnym trafem właśnie ta obojętność chyba… dodawała mi otuchy.",
+      "kr_sha256": "15e301a3d1af8485dee5b6050f46ebf4736f36e2f929affc5196abd2ba4a1735",
+      "en_sha256": "c6149549a188df0707dbfe148ed3af9adc78af50882b29a3a06646a09a19dd60"
+    },
+    "dataList[id=8].content": {
+      "pl": "A tuż przed zamknięciem bramy ostatnie, co dostrzegłem, to…",
+      "kr_sha256": "56039c290a2691ac20646c4940b0eeae84defa9b8295a945ceb3cf31d613dacd",
+      "en_sha256": "37e5e3cc5ba03de3ba77f2aa9b768aedc542407d746cba7ee4e1d3df057b80d7"
+    },
+    "dataList[id=9].content": {
+      "pl": "…niespuszczające ani na chwilę wzroku z zamykającego się La Manchalandu, jakby nie chciały przegapić najmniejszego szczegółu…",
+      "kr_sha256": "6a08a1138575d3e07f1159d6e081005518070fc1b6d4e4de37ad32159f04c094",
+      "en_sha256": "4839cbd5bf4c96452a97d1f1e4031ad3f90faa464f22005a4281a505e1513dbb"
+    }
+  }
+}

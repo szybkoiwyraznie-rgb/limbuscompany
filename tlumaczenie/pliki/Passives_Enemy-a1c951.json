@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9010101].name": {
-      "pl": "Fresh Human-omes!",
+      "pl": "Świeży człowiek-um",
       "kr_sha256": "7b5f392d99a4c77ef824f5ae49b41be2c568d6456a6fc59264ab149f47e0d7a4",
-      "en_sha256": "f4f650e235fbde808002804ea3d13de82b2caca2857caab15d07e1239c536dbc",
-      "origin": "ai"
+      "en_sha256": "f4f650e235fbde808002804ea3d13de82b2caca2857caab15d07e1239c536dbc"
     },
     "dataList[id=9010102].desc": {
       "pl": "Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Agility] i 1 [Enhancement] w następnej turze.",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9010102].name": {
-      "pl": "Mine-omes",
+      "pl": "Moje-um",
       "kr_sha256": "761ece95c109cdec9a02181ea523f9bb02b277bec99b43792760cb9b8c5de27b",
-      "en_sha256": "01305ab4db00ddfc9876082875411d62ff5ab1dd6c3367dbe3cd8642f4b8c494",
-      "origin": "ai"
+      "en_sha256": "01305ab4db00ddfc9876082875411d62ff5ab1dd6c3367dbe3cd8642f4b8c494"
     }
   }
 }

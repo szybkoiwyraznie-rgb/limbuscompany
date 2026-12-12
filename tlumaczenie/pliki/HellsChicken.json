@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=earned_doll_count].content": {
-      "pl": "Zdobyte Pluszaki Bongy",
+      "pl": "Zdobyte Pluszaki Bongi",
       "kr_sha256": "dbb76cd0be01491e17ce0a36a86909241971114845d71ea081e2e645b9f41b54",
       "en_sha256": "e47044ce59a1e38f5db3e1a6703a0e9202181e1d8075f77665752b8801cbd3ba",
       "origin": "ai"
@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=hells_chicken_additional_effect_desc].content": {
-      "pl": "Mając w składzie Tożsamości i E.G.O wydarzenia,\nzwiększasz zdobywanie [Pluszaków Bongy]",
+      "pl": "Mając w składzie Tożsamości i E.G.O wydarzenia,\nzwiększasz zdobywanie [Pluszaków Bongi]",
       "kr_sha256": "5099b103253621f809b1bcb89069576163d322edab08032d2b16a05429051c81",
       "en_sha256": "74339fed2b366c3ef53b5d78e34938515f3853e56646c7202359262aa5f2be60",
       "origin": "ai"
     },
     "dataList[id=hells_chicken_bonus_description].content": {
-      "pl": "W okresie wydarzenia, mając w składzie wskazane Tożsamości i E.G.O, <color=#f8c200>zwiększasz zdobywanie [Pluszaków Bongy]</color>.",
+      "pl": "W okresie wydarzenia, mając w składzie wskazane Tożsamości i E.G.O, <color=#f8c200>zwiększasz zdobywanie [Pluszaków Bongi]</color>.",
       "kr_sha256": "e9adc2ff75860e21e507ad5188a040e6769cd763b13649901402872040e20206",
       "en_sha256": "38cb5a2dd57f1c9f158e34476467c53e7d58c1af56e0f9e121dd8423153d0a3a",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=hells_chicken_doll_name].content": {
-      "pl": "Pluszak Bongy",
+      "pl": "Pluszak Bongi",
       "kr_sha256": "5dd547e1b1708112c07d9c80d2035338b07d0f774d952e21057c51ae202d0f4c",
       "en_sha256": "1a16ebd09bd0038b21cff23649188beb7ff7560da3e0e73581f4c2dbb4520ebc",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=hells_chicken_reward_event_description].content": {
-      "pl": "Ukończywszy etapy i lochy Piekielnego Kurczaka lub Głównej Fabuły, zdobędziesz <color=#990000>[Pluszaki Bongy]</color>.\n\nProporcjonalnie do liczby zdobytych <color=#990000>[Pluszaków Bongy]</color> możesz odbierać różne nagrody w <color=#990000>[Wymianie Kuponów]</color>.",
+      "pl": "Ukończywszy etapy i lochy Hell’s Chicken lub Głównej Fabuły, zdobędziesz <color=#990000>[Pluszaki Bongi]</color>.\n\nProporcjonalnie do liczby zdobytych <color=#990000>[Pluszaków Bongi]</color> możesz odbierać różne nagrody w <color=#990000>[Wymianie Kuponów]</color>.",
       "kr_sha256": "70f502e57aec9d5ef827da85e72bc7e97caea869edd4d24e87ad1939973c2b85",
       "en_sha256": "4db4b59f87145e1cb53d6994c32098d8edc632a74caa7f4341351f0f42fb954d",
       "origin": "ai"

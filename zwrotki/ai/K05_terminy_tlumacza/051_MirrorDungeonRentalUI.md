@@ -1,0 +1,10 @@
+# Zwrotka AI K05 — terminologia i nazwy według Tłumacza (glossary_pl.tsv, R1)
+
+Korekta: wpisy AI ujednolicone z nomenklaturą Tłumacza (`stan_pracy.zip`: `glossary_pl.tsv`, seria R1) — nazwy o identycznym KR, tytuły wiążące, terminy (Przełamanie, Zniekształcenie, Przygnębienie, Zazdrość, Wskaziciel, Mephistopheles, Kierownik, Lochy Lustra, Lustrzana Kolej Refrakcyjna, Interpretacja Anomalii, Hell’s Chicken, imiona nieodmienne…). Wygenerowano `tools/korekta_ai.py terminy`; import wyłącznie przez `tools/import_zwrotki.py --ai`.
+
+Rodzina plików: `MirrorDungeonRentalUI` · elementów: 1
+
+1. [AI · content] • 대여 기간 중 1회 한정으로 편성을 대여하여 거울 던전을 플레이할 수 있습니다.\n\n • 대여 편성 사용시 상점에서 인격 및 E.G.O 스킬 교체를 할 수 없으며, 평행 중첩 모드에 진입할 수 없습니다.\n\n • 대여 편성으로 거울 던전 클리어 시에도 거울 던전 클리어 보상과 이벤트 재화를 획득할 수 있습니다. \n\n• 주간 추가 보상 기회는 3회 중 1회만 소모할 수 있습니다.\n\n• 거울 던전 클리어 보상 수령 시 대여 횟수가 차감됩니다.
+   źródło: MirrorDungeonRentalUI.json :: dataList[id=mirror_rental_warnings].content
+   EN: <font="EN/Pretendard/Pretendard-Regular SDF">• Players have one Rental chance to rent the Team over the rental period to play through the Mirror Dungeon.\n\n• When using a rental Team, the Mirror Dungeon Identity & E.G.O swap function and the Parallel Superposition Mode(Infinity Mode) will not be accessible.\n\n• You can obtain Mirror Dungeon clear rewards and Event currencies by clearing the Mirror Dungeon using the Rental team.\n\n• Only one out of three Weekly Bonuses can be consumed when clearing a Mirror Dungeon with a Rental Team.\n\n• Claiming the Mirror Dungeon Clear Reward will consume your Rental chance.\n\n\n\n\n</font>
+   PL: • W okresie wypożyczenia można jednorazowo wypożyczyć skład, aby rozegrać Loch Lustra.\n\n• Podczas gry wypożyczonym składem nie można wymieniać Tożsamości ani umiejętności E.G.O w Sklepie oraz nie można wejść w Tryb Superpozycji Równoległej.\n\n• Ukończenie Lochu Lustra wypożyczonym składem również zapewnia nagrody za ukończenie oraz walutę wydarzenia.\n\n• Można przy tym zużyć maksymalnie 1 z 3 szans na Cotygodniową Premię.\n\n• Odebranie nagrody za ukończenie Lochu Lustra zużywa limit wypożyczenia.

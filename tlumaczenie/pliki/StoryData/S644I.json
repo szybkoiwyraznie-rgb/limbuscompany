@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Oddaj… Catherine.",
+      "kr_sha256": "cb2b6a5386c3d689623fd82fd48425531273adcca792e70eb63a56a4238782a1",
+      "en_sha256": "99a96f2147dacecafa59be0d87dd8a51789a6da1c0650cd7904001169cced82c"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Catherine się nie obudzi. Jej świadomość rozprysła się już na wszystkie strony!",
+      "kr_sha256": "6761df47da0970df43c36f3e91fa7420ac3bffe48a3186aea8166fd927603756",
+      "en_sha256": "2581640af01d049a2e8833b15ff8f8f78cbb6a171a6bcb296f3173fc7eac5170"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zamknij się! Myślisz, że takim gadaniem zmusisz mnie, żebym odpuścił?",
+      "kr_sha256": "7dbedfd4e59f1e12fcb90aed90c3cb70acefc883cde7d19e3a031ec2f80c3dbd",
+      "en_sha256": "cba819570b1390c86efca9407bb9a0bf9de81e7100951aeaf30927f499a4001d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Khh…",
+      "kr_sha256": "fa6dfbfab24b1bf2fb0a3df82374200d805cb40a442c44b743019cf46fcb139d",
+      "en_sha256": "d55060cf27a79b762d8b3a9f1c49ae3c478005924e0c7018af95e16f4a21380a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Król Olch Heathcliff z bolesnym jękiem pada na kolana.",
+      "kr_sha256": "eb52e687fb6211ffe3d577c3c821da5d8192d5dd92f3f7c2e8e11f6019827af8",
+      "en_sha256": "31b50ca64f73b7e32b99796b852617c7a53a53388bc752d1fd4448c16b426b84"
+    },
+    "dataList[id=5].content": {
+      "pl": "Do dachu zostało nam niespełna dziesięć kroków, a my musieliśmy go zatrzymać za wszelką cenę.",
+      "kr_sha256": "9b069ac1efcb94a6cfd4f641261d69d18d673fe9b9b8dd3346fab7ad4623c28e",
+      "en_sha256": "9c5563a42235fbf7ccb0d16712c7a85955ce355b81403ebe269f28a573c5ad0a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Unieruchomiłem go. Dłużej tych łańcuchów nie utrzymam, cel należy szybko obezwładnić.",
+      "kr_sha256": "e224aa9d06fc36ecdf1af4cfdd739ed3b5df39379a7a6604c59246ac9221167b",
+      "en_sha256": "85bc7f04ff600a4aa324944c31ec9a3fcbca55d709de38db780a6d1f028ff1e1"
+    }
+  }
+}

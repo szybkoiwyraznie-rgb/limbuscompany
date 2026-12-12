@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "… … … …",
+      "kr_sha256": "cbf309469a24f71d1ddec4753364e7cdbc3197e9d4f2cc91f0aa729af36a8bf1",
+      "en_sha256": "cbf309469a24f71d1ddec4753364e7cdbc3197e9d4f2cc91f0aa729af36a8bf1"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tam, gdzie przed chwilą stał Rim, znów zaczęły się zbierać białe dwunogie istoty.",
+      "kr_sha256": "2290741a24e03c82790897c62f26e22942934f685ea868165ca156d16dab43b3",
+      "en_sha256": "7d49cfee189697708c52cd6d800b88ed2838e1a5d5a7e08cd3450a649f17a4fc"
+    },
+    "dataList[id=2].content": {
+      "pl": "Można przypuszczać, że syreny nie atakowały z powodu jego wpływu.",
+      "kr_sha256": "5be7b87cd2e0df54654e14e5065ef4354cc7aa8a6fe51106a0d8ecaa834b6db0",
+      "en_sha256": "8c032c91841638a4dcf15e577d8332b169c054c70a2c3cfe36cd5ac4a3fbe305"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ciekawe dlaczego…?",
+      "kr_sha256": "6c5113e4be96ea42fa4a3ba78785b1c6e1ea504f8277d34d28d30bec9b20afd0",
+      "en_sha256": "34925d8ea90e90b97ed91b735987fe8c125e43265502b31056ec72c5bfb60393"
+    },
+    "dataList[id=4].content": {
+      "pl": "Można jedynie przypuszczać, że nawet gdy rozum wyparuje, zostaje instynkt wyczuwający pewne przepływy energii.",
+      "kr_sha256": "4696ec1ee669ddb4f20439c2c21a82a823ec7e744ff5b1661d0c7c45c5412869",
+      "en_sha256": "ff0ab27586eb6fcefe54c3b38a591b7a3fcaf4f340a34d7d4021cac111b76e76"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czyli co, wystraszyły się go…?",
+      "kr_sha256": "dd4db9dd96e0b520cb2fc6dcf7ef61a82b20ac43aab08332654bdb03119ab543",
+      "en_sha256": "8a4b0de26287ea4ea73ebc82609da74d3cc2122272c5837e2d683ddb453d205a"
+    },
+    "dataList[id=6].content": {
+      "pl": "<Sinclair, na jego czole też…>",
+      "kr_sha256": "7e71250a844c5e0c39d18eaf09bcf1de7da56a6ac5f9d4711e68155511d9c2cd",
+      "en_sha256": "bc313efda178659c5d6504e799e7df398f69484260a7974eaf6da3a332699cae"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "f6d7ce3b9d88cdc6f9dc336ac821aea94886282176aeb5b17de11461d4ca684e",
+      "en_sha256": "755563e38d9c33c1c896446fd1180ad0c574d7dc00b65b0ff282c57e8d93a0db"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ten, który jednym ruchem ręki rozpłatał Kromer, który bezszelestnie podszedł do mnie i zagadał…",
+      "kr_sha256": "5c934933bdcd58d44780c466ee1a0b1ac39f4ee5bf380788368fd4da1d6a5aa6",
+      "en_sha256": "b3d3252973608df184982c0b8b8d1de004e33a7e571a0453ac354e061fc2e163"
+    },
+    "dataList[id=9].content": {
+      "pl": "Pamiętam go, z czerwonym znakiem jaśniejącym na czole.",
+      "kr_sha256": "1a9bf74ec6868df195ccb8d69db03ba169e4c238679a968a9335c9dfd8c9af21",
+      "en_sha256": "1ca7e33a153a7bf3389e5f6af8bf2b15de61ac1fccc9e28db2a1d4f37c55824d"
+    }
+  }
+}

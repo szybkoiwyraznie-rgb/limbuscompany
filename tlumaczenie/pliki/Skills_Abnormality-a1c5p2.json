@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=809901].levelList[level=1].name": {
-      "pl": "Uderzenia Pięścią",
+      "pl": "Okładanie pięściami",
       "kr_sha256": "57992fc3e44c762d91dd8b2186a5de0b4deb8b8d1621e6065551dceb898e7802",
-      "en_sha256": "122224098ac978ae16bf5a4224fc0221d6e05be1ca7d4416a697af6745cee37b",
-      "origin": "ai"
+      "en_sha256": "122224098ac978ae16bf5a4224fc0221d6e05be1ca7d4416a697af6745cee37b"
     },
     "dataList[id=809902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje 5 dodatkowych obrażeń Uderzeniem",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=809902].levelList[level=1].name": {
-      "pl": "Kopniak",
+      "pl": "Kopniaki",
       "kr_sha256": "4c25db1ce7c09dd5dc15c846102aeeb788af33cb84035a699202e42e34c89979",
-      "en_sha256": "1479215c83d910453c77b6ca61247a90339d553f03076298ebc988efc4dc4f6e",
-      "origin": "ai"
+      "en_sha256": "1479215c83d910453c77b6ca61247a90339d553f03076298ebc988efc4dc4f6e"
     },
     "dataList[id=809903].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] cel traci 5 SP",
@@ -55,10 +53,9 @@
       "origin": "ai"
     },
     "dataList[id=809903].levelList[level=1].name": {
-      "pl": "Odwet",
+      "pl": "Odpłata",
       "kr_sha256": "85daf541fa07a3bb4a30419144bdca0e511091bd1944ed28748afe3a1bd726a4",
-      "en_sha256": "debb0b1b8f38af9cc24bd716b46de16bb10ef8b07d196b28c894e0f5327ed986",
-      "origin": "ai"
+      "en_sha256": "debb0b1b8f38af9cc24bd716b46de16bb10ef8b07d196b28c894e0f5327ed986"
     },
     "dataList[id=809904].levelList[level=1].desc": {
       "pl": "[StartBattle] nakłada 1 Wzrost Mocy Ataku wszystkim sojusznikom\n[StartBattle] nakłada 2 Spadek Mocy Ataku 2 wrogom z najniższym SP",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=809904].levelList[level=1].name": {
-      "pl": "Przytłaczanie",
+      "pl": "Zastraszenie",
       "kr_sha256": "87f9986f3c491022ccd643fdd2cd2179303643f554464813876ec0f91f49fced",
-      "en_sha256": "2e1dce001f2501ca7f3460c1f3566e8506bd1a29522fc7d3d9c0269de5d1aa7b",
-      "origin": "ai"
+      "en_sha256": "2e1dce001f2501ca7f3460c1f3566e8506bd1a29522fc7d3d9c0269de5d1aa7b"
     },
     "dataList[id=809905].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje 2 [AaCePbBi]. Zyskuje 5 Wiązania w następnej turze.",
@@ -79,10 +75,9 @@
       "origin": "ai"
     },
     "dataList[id=809905].levelList[level=1].name": {
-      "pl": "Wyryj To w Pamięci",
+      "pl": "Spróbuj coś na mnie wyryć",
       "kr_sha256": "fa6c85ff04b301ed194ecd8d2a463c917c9512800f28ee08124e5f446ca0d6b4",
-      "en_sha256": "df1fcc867d864368011dbdb92dd7857f5895c0787e6ba99ebce85b8ec3abe62c",
-      "origin": "ai"
+      "en_sha256": "df1fcc867d864368011dbdb92dd7857f5895c0787e6ba99ebce85b8ec3abe62c"
     },
     "dataList[id=809906].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przywraca 10 SP sobie",
@@ -109,10 +104,9 @@
       "origin": "ai"
     },
     "dataList[id=809906].levelList[level=1].name": {
-      "pl": "Uważaj na Kark!",
+      "pl": "Uważaj na plecy!",
       "kr_sha256": "c5bd9e28ee54691dd3ea9ef67b12d09be8a1f4c3689f691757ef05f0942eea19",
-      "en_sha256": "2ad4831aee9851b6b5e8708a9fbef6dbd1411f00fb352fe632605f72b0b7ce0c",
-      "origin": "ai"
+      "en_sha256": "2ad4831aee9851b6b5e8708a9fbef6dbd1411f00fb352fe632605f72b0b7ce0c"
     },
     "dataList[id=809907].levelList[level=1].desc": {
       "pl": "[StartBattle] przywołuje 2 sojuszników w następnej turze",
@@ -121,10 +115,9 @@
       "origin": "ai"
     },
     "dataList[id=809907].levelList[level=1].name": {
-      "pl": "Zbiórka",
+      "pl": "Wszyscy na zbiórkę",
       "kr_sha256": "7bcf832aeaf41d3cc77a404f686983b0165f72eeb18034865ad2a5c0c5fae740",
-      "en_sha256": "cfc3f8e950bb812b948d85c1d4e52c27c29f6b8faa0b7215577b675f4225aba4",
-      "origin": "ai"
+      "en_sha256": "cfc3f8e950bb812b948d85c1d4e52c27c29f6b8faa0b7215577b675f4225aba4"
     },
     "dataList[id=809908].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje 2 [AaCePbBi]. Zyskuje 5 Wiązania i 5 Wzrost Obrażeń w następnej turze.",
@@ -133,13 +126,12 @@
       "origin": "ai"
     },
     "dataList[id=809908].levelList[level=1].name": {
-      "pl": "Przeżuwanie Zemsty",
+      "pl": "Przeżuwanie urazy",
       "kr_sha256": "5af562bab168cec35ecadfa50d8eeb5efc9e3d1013999bbc7c510d9630cf706d",
-      "en_sha256": "04810092f6d3ba01513ed850f8ac3768ecb7c3d000d0f6cd6ee76cdf92f1590e",
-      "origin": "ai"
+      "en_sha256": "04810092f6d3ba01513ed850f8ac3768ecb7c3d000d0f6cd6ee76cdf92f1590e"
     },
     "dataList[id=809909].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 30",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 30",
       "kr_sha256": "c6725239b9f4eda38ba787ae1ae639b89222a3c88f76e6cb071ad4473846c223",
       "en_sha256": "f5f51e61f73b8ab005884a4846c435c368cf5f39e7a773b77aeb2c6cbb7b3f4b",
       "origin": "ai"
@@ -157,10 +149,9 @@
       "origin": "ai"
     },
     "dataList[id=809909].levelList[level=1].name": {
-      "pl": "MOJE KUPONY NA WŁOSYYYYY!!!",
+      "pl": "MOJE KUPONY DO FRYZJEEERA!!!",
       "kr_sha256": "aefe725317a52c7c10e4ae6c4bed8e470acd2cca80a2e4342acaab5b1c424340",
-      "en_sha256": "e9467c97206f87236a2b88e3bf2d9a3224a7e2afe4c9bd9acdc12037b213b83b",
-      "origin": "ai"
+      "en_sha256": "e9467c97206f87236a2b88e3bf2d9a3224a7e2afe4c9bd9acdc12037b213b83b"
     }
   }
 }

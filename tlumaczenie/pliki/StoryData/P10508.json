@@ -1,0 +1,434 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Postawiłem.",
+      "kr_sha256": "063bba2fda66b2c9eaeb7e791457301a566d1cde935f891c424580e9acbc567c",
+      "en_sha256": "6bccd54f2a885bb75a7a54753c90a2cca4a13e0b85b8b1ba348f7bf7c17d14c1"
+    },
+    "dataList[id=10].content": {
+      "pl": "Starzec uśmiechnął się dobrotliwie.",
+      "kr_sha256": "401c50ff1598b107411fc03641d29573d22eb5d1f3ef56810f808343011e1d70",
+      "en_sha256": "bb466d3fa8ec3c0d62fba7aa171448689278ab8b17df404e06e6728dfcddd552"
+    },
+    "dataList[id=11].content": {
+      "pl": "Potem długo, bez słowa, przesypywał w palcach czarne kamienie w miseczce.",
+      "kr_sha256": "e323cc7b3ccfc901be8fca05239f36c9fe09e34becd41c185e7af4f832fb580b",
+      "en_sha256": "c191fab9b618da8f27973aa65fc2adef7a27ee3a3eeda6bc83bde4c03fa6e9e9"
+    },
+    "dataList[id=12].content": {
+      "pl": "Proszę się nie przejmować. Jako uczeń nie zamierzam ponaglać.",
+      "kr_sha256": "09060386e07701746fc339bf9955d95bdc7cc55492899e1320090c74df471e12",
+      "en_sha256": "e6254ad02789250b2e49b30cdc6cae8e595525207b57a6b1d9e4bb1c57c49529"
+    },
+    "dataList[id=13].content": {
+      "pl": "A jednak wyraźnie się niecierpliwisz, nieprawdaż?",
+      "kr_sha256": "8b95a8bbc67de3debb6dd4c65b9b676b9b05de6eb1a955a0b708e4636f37ad01",
+      "en_sha256": "e85cbd5b224844102dfdd080480a7c5bc223035a3a200da5658faeac21c768a2"
+    },
+    "dataList[id=14].content": {
+      "pl": "Stuk.",
+      "kr_sha256": "d5c34a393a9fa3361926d759aed894bdcccbecfcbf24aef37274a05697dc0653",
+      "en_sha256": "49b7d908bffe0a327616c26386e76153c2b1fd9ecafcf2c9b1f256ade6696bea"
+    },
+    "dataList[id=15].content": {
+      "pl": "W końcu grzechot kamieni ucichł.",
+      "kr_sha256": "4ef324f764b9ca9ae7283a3ee79db8659b2f2690ff161747bcfcb27431a7a370",
+      "en_sha256": "4572af01daa24fa4f285dd3a1fe7ae0a8f8b7560b97237fe6713d5d11fe9fca1"
+    },
+    "dataList[id=16].content": {
+      "pl": "To już ponad siedem lat, czy tak?",
+      "kr_sha256": "bb2e1a350416536546e5d5fb84c393566474430a06f9d20f515281f582e334f7",
+      "en_sha256": "4728655f844cb785652d684d75dd6170578261bba8c5b69246374b2a523d6cb4"
+    },
+    "dataList[id=17].content": {
+      "pl": "Tak.",
+      "kr_sha256": "7dc9e6ad383d96cb3709c9ecf8f311deaae55e8ae2405cffa47977447d8e4a0d",
+      "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da"
+    },
+    "dataList[id=18].content": {
+      "pl": "Siedem lat i cztery miesiące, odkąd jestem przybocznym Waszej Ekscelencji.",
+      "kr_sha256": "c1a2c1a73d7f2a69e36914af13ff84bb2bed7adc7d3d505190e41709b46aa28a",
+      "en_sha256": "02584c854a8cad50ebbfc873481be8e61747b36f618fbf5ff725e50b619d0a44"
+    },
+    "dataList[id=19].content": {
+      "pl": "Hmm.",
+      "kr_sha256": "eefe3a196beb3a3a28ded80c8d6412ebb5730075c8320238133517ab4c77dac3",
+      "en_sha256": "62f8a7d3b26f163c7cc51e2885d0647e87b4025b8c2e3c4de027ecf2c3289145"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Och. Rzeczywiście.",
+      "kr_sha256": "06697769e878cd70a691ec4936d900c238dc2eb8dc59dbdd43d22fa1a2d79a59",
+      "en_sha256": "39d6d1740b0025da61c39f4d90051f11046b94c2d3ecfb2e37e1873300130501"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jak to wygląda z bliska, po tym, co widziałeś? Ty wspiąłeś się z samego dna, więc musiałeś dostrzec rzeczy, których ja, wychuchany od dziecka, nie widzę.",
+      "kr_sha256": "7ea814af7f1f2497ddb3dd4f1f335a9165523e2241b5200d2ced138d5f85cec4",
+      "en_sha256": "ce223e8d004e4247a6eca781f969182e2bb4c518c040825d0d055e3ff85c674a"
+    },
+    "dataList[id=21].content": {
+      "pl": "Meursault przez chwilę stukał kamieniami, zamyślony, po czym odpowiedział łagodnie.",
+      "kr_sha256": "840d8f222770999948ef182ff951191de45f2a044bae99982ed2a93c266ccb01",
+      "en_sha256": "69e0be66bacec9e4d179d0729cc4800f86bbab3fdc80f8d2b03f4c0349534021"
+    },
+    "dataList[id=22].content": {
+      "pl": "Droga, którą Wasza Ekscelencja chce pójść, jest mroczna i trudna.",
+      "kr_sha256": "25731005c49cdcad62921ca8a29c5d24ba4a7805118f6cfec264c0f32ad9167d",
+      "en_sha256": "18bc8f9d9c80bf7c7191cdd297ae73964d2ca5491bb5c103110abbb3e79d101a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Uważam jednak, że Wasza Ekscelencja podejmuje niezachwiane decyzje dla dobra tego Gniazda i jego Piór.",
+      "kr_sha256": "09ff646bdeb6cccca8781c22777db885d4a3e5d80107137cface5f9b63580150",
+      "en_sha256": "ddb33e972c7e59041c36f4f56444664df04807d44d3c07243d4677e9a8a1d75e"
+    },
+    "dataList[id=24].content": {
+      "pl": "Brwi starca opadły powoli. Może odpowiedź go nie zadowoliła.",
+      "kr_sha256": "f5f571bbee8a6d8984c21eab913819e52195c6a7a156f6456eb203c75dbe8105",
+      "en_sha256": "98df5516782b64b5c5e4aa9bdab31b3134cd2eb4698146d5c6edb85854c7d912"
+    },
+    "dataList[id=25].content": {
+      "pl": "Dawniej czy dziś, nigdy do końca nie mówisz, co myślisz.",
+      "kr_sha256": "39d1ec4b0334ee9610580a6e4d7be4d0372f94780c145b82770aa7ea7cb780a6",
+      "en_sha256": "1a38fa0a0aa703b2855a47676dc99dc5e889abac039901a93a5467b48c3f8be7"
+    },
+    "dataList[id=26].content": {
+      "pl": "Choć pewnie właśnie dlatego mogłem cię trzymać u swego boku.",
+      "kr_sha256": "922f393333392443fc9802e64a573526f98e45f1c113da0277fad41a1d9f7669",
+      "en_sha256": "e5c4183098c317b3a37b443be729857f0c8c86169c37a1446e19fc4d2fcfa2ee"
+    },
+    "dataList[id=27].content": {
+      "pl": "Przepraszam. Odpowiedź była niewystarczająca.",
+      "kr_sha256": "f3462400a369150c06ff1cae84c07714a04b07adc40719d775e02a25f5480ba3",
+      "en_sha256": "c302eba55fc1460168d2dbf902b5d56bf659a55e4a5567a2d498f174cb53ae31"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ha, ha, dajże spokój. Za co tu przepraszać.",
+      "kr_sha256": "7d2f8c8fa7537ab7f59a63237bee730a24a0f906ebf69c78542d38384b2a8259",
+      "en_sha256": "8479846d1c86e6bd75691ae947ab15ddbb172014b33a7ce76631c7f07146e4ba"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Gdybyś zamiast mnie wybrał Prawego Kanclerza, miałbyś talent, by sięgnąć po godność Obłocznego Miecza.",
+      "kr_sha256": "dcbc3359cf4c2c1033b96f7108eb2829fa3152bc44225b939b7a1ed8b95f2dba",
+      "en_sha256": "240704f380663ef69a5fb9b4fa42c42d20e3af6dbdff076ddef5c720e96a97e5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Naprzeciw Meursaulta w kapeluszu z końskiego włosia siedział starzec w białej, lśniącej szacie.",
+      "kr_sha256": "47e543b4bf1f1134b4488b107013cca6fac232e070a6bec75aecf35be3438517",
+      "en_sha256": "e46713892dcffd142a4d761b575bde5ac3fe4b92d6f4d6a06de37d7777e06b42"
+    },
+    "dataList[id=30].content": {
+      "pl": "Czyż nie o tym marzy każdy, kto w S Corp. obrał drogę walki? O tytule Pierwszego Miecza Ojczyzny?",
+      "kr_sha256": "5e53568f0baf26d191048eac4885944e74e151a05a5de7b73c37ab1046b14ee8",
+      "en_sha256": "8673a709be0d002573d96f715e72853e30fae7c4810b46fdb29ab90df20cbc43"
+    },
+    "dataList[id=31].content": {
+      "pl": "Chyba nie zażartujesz, że nigdy ci się to nie marzyło.",
+      "kr_sha256": "63251a9cdf91c0979369b481ef113eb079f4a63d3043a2e2af0b81e9695cba23",
+      "en_sha256": "ed973560b0ee26bf1fa549024311126674464a56d286d1d4f1f322892af9d2a1"
+    },
+    "dataList[id=32].content": {
+      "pl": "To Wasza Ekscelencja przyjął mnie jako swój miecz.",
+      "kr_sha256": "67c7f7f87c8d1151dcad2a758ba89f62c5c95ae53c1cb7e71207b6644938dc40",
+      "en_sha256": "37b81304b827b77995cb3beeb33391787d53e2cbf8b3e9e49c4a473b2f50240a"
+    },
+    "dataList[id=33].content": {
+      "pl": "Meursault odpowiedział spokojnie, bez chwili namysłu.",
+      "kr_sha256": "3bea05ff0683af1783a01d226a33b99d4410e4bfb8eb34728b427985f18910f2",
+      "en_sha256": "eb087aa6a50c3eaad29ba97a145feaed351e89cfebaa056dd214ebcca5d1494c"
+    },
+    "dataList[id=34].content": {
+      "pl": "A zatem i o losie przyjętego miecza decyduje wyłącznie wola Waszej Ekscelencji.",
+      "kr_sha256": "1c462b3a1870fbd30cc3618eac45ef8348c854721206d235035f7c25486b1d69",
+      "en_sha256": "c4c0b384cdf33ea33fd3b5d3713a6c5b139d974d3eb5deb97a6261c64075a851"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ha, ty człowieku. Jak można zrobić taki ruch i ani razu się nie zastanowić?",
+      "kr_sha256": "727e26e7753fc130b95a4d14fc0d0a2c6a9feceba446f10f280e6d8dcb3d2958",
+      "en_sha256": "85f5a39b152f109fdd9ce91d84fa233d8192dac9d2aa1767df5ea6b7c71be54f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Nie widziałem sensu w namyśle.",
+      "kr_sha256": "86d04de9c5e4e94dae5940e18f1aa5f0a971d211202010b0ea7314f3c0ebedcb",
+      "en_sha256": "e9b27264efa25045a0676c2d26688d6ecd2eff6020aaf0df5d8beee90b944390"
+    },
+    "dataList[id=37].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=38].content": {
+      "pl": "Starzec, Lewy Kanclerz, uniósł z zadowoleniem kąciki ust, ale w jego oczach pozostało coś smutnego.",
+      "kr_sha256": "06f4ca7252058355fb21311439a52ad996ede364fcc325d971ee2da9db4689f2",
+      "en_sha256": "7b176ca000b132aa68e8a5918cd54365ba96f2269381efee2dc5a7bb17e22ad3"
+    },
+    "dataList[id=39].content": {
+      "pl": "Skoro tak mówisz, wstyd nie wstyd, poproszę cię o coś.",
+      "kr_sha256": "c2b2f00694c0ab71ec323b37893931f224d8ffba75523920951207d9fd713019",
+      "en_sha256": "ecf964507d36d5d93b4b0a8519b4b68ae1e816605bd38880c889e94972b2d593"
+    },
+    "dataList[id=3].content": {
+      "pl": "W izbie było zimno, bo nie napalono w palenisku, nie zapalono też kaganka; jedynie rozsunięto papierowe drzwi.",
+      "kr_sha256": "4b0971d4ea5c5dd66cecd6a6e1ae82af254692fc7c8218eceeb1dadc5fa6d8ca",
+      "en_sha256": "9b82f142ceebcab288c8150fbe6219a6a44865e7beb784a77409f0ec765f2833"
+    },
+    "dataList[id=40].content": {
+      "pl": "Proszę rozkazywać.",
+      "kr_sha256": "712739e443c557dcf91678ac2101741cce59f9e7c66245a2de5f4e8c8810ab6b",
+      "en_sha256": "9469cd59864be8182043982a105bb822af5de4e6d0cf5e62333ce397bac17522"
+    },
+    "dataList[id=41].content": {
+      "pl": "W przyszłym tygodniu zamierzam złożyć ten memoriał. Do tego czasu… chroń mnie.",
+      "kr_sha256": "7884b71069f52454205f4d6b91d9cf47a97635b204287df86b4675f95319e859",
+      "en_sha256": "eb5a2e66d6b0da02d58084f4d4d477dddd32577b105fb8505c06ae5c2284dacb"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nie rozumiem, czemu Wasza Ekscelencja prosi o rzecz oczywistą.",
+      "kr_sha256": "e7352ab44574d23a18f7a2108ac075b1a1951078f2469df14e4014c622757a37",
+      "en_sha256": "53591888f897dc5405e82a8eda836140a6381555f46d19924a2e9af18aa9e160"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Ach. Czyżby Wasza Ekscelencja zamierzał mnie po tym odprawić.",
+      "kr_sha256": "e5a3882d97c677975517dc319ab62109aa18fa5d7dd82943b471da63fc6427e8",
+      "en_sha256": "61daceb29646a8fc245c0eb620337b255160859d1b22d6b86d12d4207c6eb952"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ależ ci się żarty wyostrzyły! Ha, ha!",
+      "kr_sha256": "844f211cdbdd59ad00e1fc1e4441da5ba993c9c901187a54ba0990bd6764d443",
+      "en_sha256": "25986623c6e1f4140d0f47c9dbdb9d0c86aef8dd47a21546b9498657961ee70a"
+    },
+    "dataList[id=45].content": {
+      "pl": "…Opisałem tu plugawe sekrety i zbrodnie, które się tutaj dzieją, a także badania.",
+      "kr_sha256": "d6eb7429c188e9f290965a5668e239f4eb5cde4d38c91762dd2d6e56749f7621",
+      "en_sha256": "31f22c42b28026bab7531972c57c08a4e2b7665e700b1426b7a937b833ccd864"
+    },
+    "dataList[id=46].content": {
+      "pl": "Jeśli to trafi tam, gdzie trzeba, może odmienić całe S Corp.",
+      "kr_sha256": "a10d952a9c9249c9a475d0f7a64b062db54312caa3a41b7131f9d45082d10f0d",
+      "en_sha256": "4ade2ede6d12fba5e89a9eb1cc4f0bb6a486690321066255ee3e5b427fc238d0"
+    },
+    "dataList[id=47].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=48].content": {
+      "pl": "Pismo o takiej mocy z pewnością sprawi, że więcej niż zwykle ludzi będzie czyhać na moje życie.",
+      "kr_sha256": "39368afc5995af866e3d9b0858348186c0cf0b1b309d26a6277b77f34748e41b",
+      "en_sha256": "5a6424f10bed99181a6ad71501bda2b7c4bb35b28e4ddd9af5c3324f6ac7e96b"
+    },
+    "dataList[id=49].content": {
+      "pl": "…Bądź do końca mieczem na drodze, którą chcę przejść. O to cię proszę.",
+      "kr_sha256": "8cc62e978bdaf88feb54eaf566cab84970dd3ab8de7a72c214ffa2dfcd0503ee",
+      "en_sha256": "2d4da7c20482670b5cde7d7f2c92150b9b4a07133962d8af9cd7518898376b0a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ale światło pełnego księżyca, który wzeszedł wysoko, było tak jasne, że aż kłuło w oczy…",
+      "kr_sha256": "afcaff751a95aff91fce655bee57a204f9284767d73c5591c857bc3b8dfa94a6",
+      "en_sha256": "9673456fa9ae302365c4f03f9cc050762987958587bea7a8d67cc6689042724a"
+    },
+    "dataList[id=50].content": {
+      "pl": "Wedle rozkazu.",
+      "kr_sha256": "0b7cb2c5ae7f1451f2a9d5182ebe373dd6094dac0f2bedf350e3ccabd6432b37",
+      "en_sha256": "8373008c961ca9118d4715515ef504af86bcb9399f553ec44cf8b7ecfd060e51"
+    },
+    "dataList[id=51].content": {
+      "pl": "Meursault odpowiedział starcowi natychmiast. Nie było się nad czym zastanawiać.",
+      "kr_sha256": "39ee7733d6bf1f9d27230757a358667c0719c114388d7f77220ffc9f456d30f3",
+      "en_sha256": "fb8f9df8cd50074f58fd11b5eafd8ebfa06f2ceeb754bd9f5be3fbccd1163ddf"
+    },
+    "dataList[id=52].content": {
+      "pl": "Chronić Lewego Kanclerza było dla niego czymś równie oczywistym jak oddychanie.",
+      "kr_sha256": "bb3c085cc0f25b1fdc65c58e924b5e3ab31f90181e8e890390a0f79806f2c8f5",
+      "en_sha256": "352e55f1314c993c0a242f912d03676adc877e7f2543f5b7697e410a0e80e1e5"
+    },
+    "dataList[id=53].content": {
+      "pl": "…Nawet sobie nie wyobrażał, że coś mogłoby pójść nie tak.",
+      "kr_sha256": "b4c6f983819f1c8e23cbec3834b521dcc94ea749ccde0c4de7f4afa092f830a8",
+      "en_sha256": "356be907b15644527efee328152370991dbe1e76bcacacf5b636e6e5723a7532"
+    },
+    "dataList[id=54].content": {
+      "pl": "Wbrew jego przysiędze starzec w końcu stracił życie.",
+      "kr_sha256": "df45825eedced7551dfee28415691c00fabced29903ba5fc577867702d32d87f",
+      "en_sha256": "6f3203e639450d5e5e62dc1377ebd5592f838e75b44835dea6dfa904d76af03a"
+    },
+    "dataList[id=55].content": {
+      "pl": "Meursault był mistrzem, którego nikt nie mógłby zastąpić, ale sam jeden nie zdołał odeprzeć intryg i podstępów wszystkich możnych S Corp.",
+      "kr_sha256": "f96bbd67e88ec293146596dc5f4b2ad0006521e1bec0a4bc20e0370a6951a445",
+      "en_sha256": "1eb75d8d154e7e1dc147514decd9e50d509c25b2c18fd215d4b9b9f994d5fca7"
+    },
+    "dataList[id=56].content": {
+      "pl": "Kto i w jaki sposób zabił starca… tego ludzie z S Corp. nie wiedzieli.",
+      "kr_sha256": "5b3f500787144f1f925343dc39a34a60a4e059eec716d40e84a384766b9e9989",
+      "en_sha256": "6a3a08c04b832e9f33a71baf5895f5ff96736e4de1c6827ed42d83f25d3911f9"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ale Meursault wiedział.",
+      "kr_sha256": "6bbc74edbe7a49b722d64b3fe37e1c35884be33890fdc00cea3a1c9b988429fe",
+      "en_sha256": "7b664f672f01199af7866c1ed6736a4c97ddd13e6eb07509a3a26687a0da1a69"
+    },
+    "dataList[id=58].content": {
+      "pl": "Wiedział, że to sprawka Prawego Kanclerza, politycznego wroga starca.",
+      "kr_sha256": "164a7e1a5b4a907dfef759e938874948eb47f1623f3d5fa151d5dc038b17f420",
+      "en_sha256": "b8eb465ba5ed227f9f7d86323a14d91f8689d7deb9d5a38ace56386fb9153dae"
+    },
+    "dataList[id=59].content": {
+      "pl": "Świtało, wszyscy jeszcze spali.",
+      "kr_sha256": "06b2a8cbd0d260aa08674c1a37c80934b757162d3b22b7cc4d63478f7c598f93",
+      "en_sha256": "b78d55b6e8148eeea9a8abbb3a9c72a040cdcfb021881173777dc3ec9e667ac2"
+    },
+    "dataList[id=5].content": {
+      "pl": "że wyraźnie widać było miejsca obu mężczyzn i planszę, na której leżały białe i czarne kamienie.",
+      "kr_sha256": "9a25bb225bec3aded481ae2c6d399da39f29c39c3ca8c7a334d84bf8d65b38cf",
+      "en_sha256": "c9205f5a7f24bc960fa87ded16c5db575393db060de67393f1feda2388cfc304"
+    },
+    "dataList[id=60].content": {
+      "pl": "Obcy szmer obudził innego starca.",
+      "kr_sha256": "38027040f9daf69346a8fbb7792a6204aec28683fd9eaa298030c877327778c8",
+      "en_sha256": "ee4237aecb8a11f0983f608db0ae3ffb71e5bb4b746639db6d98864c22d18eb0"
+    },
+    "dataList[id=61].content": {
+      "pl": "Co… Jest tam kto?!",
+      "kr_sha256": "089bc020fc270d53f2d8687deb9e597231536a69b945848e52bfa5a485479c46",
+      "en_sha256": "0295802ed9b2ae9da31f24bd635a7da3cb3531a7255f1e0dd439e78472b8fb17"
+    },
+    "dataList[id=62].content": {
+      "pl": "Starzec uchylił papierowe drzwi, zza których dobiegł dźwięk…",
+      "kr_sha256": "1011ad12a62132eb51d9d7839db31d9b15c94a215e102d605732962a77ef88f9",
+      "en_sha256": "bb8863f5da0068844cc7e92928d99c8374566402a49307baa3b493a66ebd5c49"
+    },
+    "dataList[id=63].content": {
+      "pl": "Co…?!",
+      "kr_sha256": "4054d067df80ddc9f321e55d458925d06f0c3f290ee8267597587deec115799b",
+      "en_sha256": "ae4c09cc147bbada4316a9f9b9f9117e1dfe90149a2de75d0efb55c1c25c372f"
+    },
+    "dataList[id=64].content": {
+      "pl": "I spojrzał Meursaultowi prosto w oczy.",
+      "kr_sha256": "5abdb7a71b5efee8374ce7383e0cf1bf0bf678bdcb0962e8682fbe45625db338",
+      "en_sha256": "b58c44abeb34374f7efaaaa590aceb26d496e3d84b25a276b83ea29822b1544f"
+    },
+    "dataList[id=65].content": {
+      "pl": "A więc jednak pan.",
+      "kr_sha256": "b0baeae03296579cfeb00c8a1bef01e0343ce47fe5996a8db176ef24f7c3c6c6",
+      "en_sha256": "9d13e8978cac0076365224f905d0756a5abc6f6a81ac091c225dab72e0aa5289"
+    },
+    "dataList[id=66].content": {
+      "pl": "J-jakim cudem ty żyjesz?! Jak się tu dostałeś…",
+      "kr_sha256": "10dc7f26bcd93ec4e1a7c6c4ac3520d0aadb9c9ce858a4f280cabd37f1a08da8",
+      "en_sha256": "c137d0e5a35786b529928fb34ab13226a80e9ed86e89cc92a852dbb607945a19"
+    },
+    "dataList[id=67].content": {
+      "pl": "Wokół Meursaulta leżeli już tylko ludzie bez głów.",
+      "kr_sha256": "12bee7e22d5de6509573ad4b592e207b23e596e48fd8769f1c5f3753e7e175f4",
+      "en_sha256": "0575cf52c1e86cf2e72b81eebd473a7e043052cadca2484eecf2444ff4ed377d"
+    },
+    "dataList[id=68].content": {
+      "pl": "Był tam jedynie on, wpatrzony w Prawego Kanclerza upiornym wzrokiem, jak opętany, i to, co zostało z przybocznych Prawego Kanclerza, pocięte na kawałki.",
+      "kr_sha256": "43138e094db4500924a0e69853f24f8d81ec8e1954deaa7808c14136a6208872",
+      "en_sha256": "8af47698ba8c79b00f3f207e2e21858217e103cadab7dffb47ee1cbf5effbce6"
+    },
+    "dataList[id=69].content": {
+      "pl": "J-jeśli mnie tu zetniesz, wytępią nie tylko ciebie, ale cały twój ród!",
+      "kr_sha256": "ad16edb0c5382e6e5d450279e1e976616cefab4d5239f33d9213f103b62e6b52",
+      "en_sha256": "2453fb4f2450d7dfd020c3992a75f7011809264773d32ca6a8d6769d7f11b99f"
+    },
+    "dataList[id=6].content": {
+      "pl": "Lewy Kanclerz i jego przyboczny prowadzili nad ciężką partią go cichą, poufną rozmowę.",
+      "kr_sha256": "2d7a6828ffcd3b3bfa43f0235acb190232c81f09d73a6ff72e4285620bbae955",
+      "en_sha256": "fe86d58d18a7262f703241ce12c11d3f999d3494be53eaac4e732658c254c859"
+    },
+    "dataList[id=70].content": {
+      "pl": "Dwór naśle na ciebie łowców zbiegów!! Ty wiesz najlepiej, że ł-łowcy zbiegów to zawzięte bestie, które ścigają aż za granice S Corp.!",
+      "kr_sha256": "c75f1fbdf058f424af86a2705928ad6e05ee706cb5e444151ac8716b6622f678",
+      "en_sha256": "600e488f9812c6123bb0ca7cdfe99c7254154593dcc1d31a1ae2f65481ada3cf"
+    },
+    "dataList[id=71].content": {
+      "pl": "W S Corp., gdzie tradycja i hierarchia są surowe, za zbiegłymi najemnikami i łamiącymi Tabu wysyła się łowców zbiegów.",
+      "kr_sha256": "0960d9c3f846b8dcdbc1281eebfc27e8033669d0c7f15a8a444efd18e8ff1a6c",
+      "en_sha256": "c72e8c5fcb3b912c4165ad0dd91a2859f6c087ceb02f478e7361dcffca00873f"
+    },
+    "dataList[id=72].content": {
+      "pl": "Można wręcz powiedzieć, że w S Corp. Fikserów nazywa się łowcami zbiegów.",
+      "kr_sha256": "ef2953639f556bb324bc81046d8d21f2148be6b939704e85688e3b9e3afe8d4b",
+      "en_sha256": "b0c58fbe51170c29309eff70bbb9563a95cd38ded7acaf64b26fae747d696bf2"
+    },
+    "dataList[id=73].content": {
+      "pl": "A Meursault dobrze wiedział, że łowcy zbiegów z dworu nie różnią się od łowców Tabu z innych Skrzydeł: są bardziej zabójczy i nieustępliwi niż ktokolwiek.",
+      "kr_sha256": "aa9dbb6d59e435b8dcf1826a1512c33fff669f2bf99baa89334a84d9dba321d3",
+      "en_sha256": "40c7be55d4853c8b0ffcaef285b75a4a21ed65a3408ede2c84515d60959c4e8d"
+    },
+    "dataList[id=74].content": {
+      "pl": "Nie zetnę. To niczego nie zmieni.",
+      "kr_sha256": "758c848e0b37daa65f226c2dd0732c71e4e45f6422c83613f708503ec3031adb",
+      "en_sha256": "52a6a5ef6c018b5891a1c42a74d414610bb808f6e0867bddcbf81be3f34f4d9d"
+    },
+    "dataList[id=75].content": {
+      "pl": "Meursault chowa miecz do pochwy i mówi zimnym, przyciszonym głosem.",
+      "kr_sha256": "129fd63725e7c09e0edc9aa1a758102725dd7cf6a4f7fa65f1d7ed804fc21fdc",
+      "en_sha256": "a4376703fc11e6404b7fd7c852bba55233c5f265458eb1695c8a02c6807563a9"
+    },
+    "dataList[id=76].content": {
+      "pl": "To jednak ostrzeżenie.",
+      "kr_sha256": "f5cab2fe13ea6d132bb35bb93f68f23a08a506e1931c8aff71e10ecb0f5bdfbb",
+      "en_sha256": "511be255b462a2177244527135c762ef0d7596556f8d4d3b135643abd83fb320"
+    },
+    "dataList[id=77].content": {
+      "pl": "Ostrzeżenie, że jeśli tylko spotkam kogoś, kto wyrwie te zgniłe korzenie, wrócę w każdej chwili.",
+      "kr_sha256": "e0fdc941513a1a4758461e0d1a9741e42ac7d4d7f2098e290945319f56c876f1",
+      "en_sha256": "3a8d17c29afe62d1cc41950aa4a6c2e39b48e0cf81092415d4e36af5540e67ec"
+    },
+    "dataList[id=78].content": {
+      "pl": "Ostrzeżenie, że pańską głowę zetnę bez trudu.",
+      "kr_sha256": "cbeca6936ee9f050ff11d59bbb4d28bb8b8d26e72dca4e6656b257151eb74b66",
+      "en_sha256": "9d099f9fd69552924efb0f669a100221b1141380fe028b7cabbd5cd09150611f"
+    },
+    "dataList[id=79].content": {
+      "pl": "Co takiego…!",
+      "kr_sha256": "7222b26613436c5ec784ec3bc05e4aea274b922b20d9796f52d5cf1adbaed521",
+      "en_sha256": "6bbb2bc39df63297a2b2aaa6236bc9c8d7ce52d728b9175f76acfaeb238d063a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wybacz. Zamyśliłem się.",
+      "kr_sha256": "8b4515e0d75c0d142697045a75f8662b147eb52a43bc26a2ea054ffd1abca167",
+      "en_sha256": "7dd8631694ddac0ee5b4be70cd25e7ea71fcb13cf489e6838eb880c34d2af57a"
+    },
+    "dataList[id=80].content": {
+      "pl": "Na tym skończył i rozpłynął się gdzieś w porannym powietrzu.",
+      "kr_sha256": "937ca02b57f13b0eda7ba7a7e9e3cfdd5000010c334e9d450777daad61e935f1",
+      "en_sha256": "0b670dea62c310dfbd48edf54e9d33ac516bef5c8a2b660a3836c86b6008321b"
+    },
+    "dataList[id=81].content": {
+      "pl": "Straże!!! Natychmiast wynająć najsławniejszych łowców zbiegów i pochwytać wszystkich, którzy mają z nim cokolwiek wspólnego!",
+      "kr_sha256": "e8669a6b8f647541ff715c95eee05ff5934bd88cf5b8cbe73d4649c408d8a41b",
+      "en_sha256": "874b18f487046f2fcc864000ed778b208db9b2b250d03e41ec80dc15ea1a3112"
+    },
+    "dataList[id=82].content": {
+      "pl": "Macie ich złapać i powiesić tu, przed moimi oczami!!!",
+      "kr_sha256": "ee5fe570fce2a6ededc460523c5070e54a909345823442beac393b266691ff7a",
+      "en_sha256": "61d7385961d207a72ad8c96517f6c70504b3a6b243e0839c56f2b6c74042d77c"
+    },
+    "dataList[id=83].content": {
+      "pl": "Zostawiwszy za sobą ten grzmiący wrzask, Meursault szedł dalej, ku granicom S Corp.",
+      "kr_sha256": "d9539e3cdac76877945472401aa0be05933c5c20126bf8625938fce1fe95d9bc",
+      "en_sha256": "84f5a6204c2cf0ea896dc3fbccb1daccfdde52a3a4610a3e7753ad61402aa179"
+    },
+    "dataList[id=84].content": {
+      "pl": "Zabrał ze sobą druhów, gnębionych w S Corp., którzy ledwie utrzymali swoje urzędy.",
+      "kr_sha256": "9d54ae838f5a8d8bd5481ec7deb3f6be466b408c9e3dd63caa947478b193cfce",
+      "en_sha256": "b9ad541ea8ad858179fbddf83bc492a2b52395538c7fe712864b8d3a4a8a925c"
+    },
+    "dataList[id=85].content": {
+      "pl": "I tych, którzy w S Corp. władali mieczem jako Ród Ostrza. Wyczekując dnia, w którym kiedyś wróci tu razem z nimi.",
+      "kr_sha256": "295170b614e4498b182918f443f96db905f6358d85369cd5da6e124989cd6cee",
+      "en_sha256": "0780076a2d6a2a92183a79d7d1e1358b55f224d70c512fac58388277cba29e41"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nic nie szkodzi. W tej partii nie liczymy czasu.",
+      "kr_sha256": "670857a230f1d74fcddafe7e996d4673a47453826dadb7ff25ed88b8b5f69136",
+      "en_sha256": "230ea5cf576d992382624d77946f135680694dbe5a8183e96fc49bb0e2030970"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ha, ha, ha.",
+      "kr_sha256": "be3ec67d0f8531e9f0650aeb94fbf55f21fa78ad646e262cebffc9b8e09692c8",
+      "en_sha256": "082839660e118e83417fd134d0f56c09e5e27795c1a4da81309af5b4016af82e"
+    }
+  }
+}

@@ -1,57 +1,173 @@
 # Słownik terminów i konwencji dla tymczasowego przekładu UI/meta (`AI-tymczasowe`, `D-11`)
 
 Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład interfejsu, opisów technicznych oraz kart meta/statystyk (`"origin": "ai"`).
-**Zasada nadrzędna (`D-11`):** przekład ludzkiego Tłumacza ma zawsze bezwzględny priorytet — każda forma ustalona przez Tłumacza w `tlumaczenie/` (obecnie `LC_PL1.zip`) jest wiążąca i nie wolno jej zmieniać.
+**Zasada nadrzędna (`D-11`):** przekład ludzkiego Tłumacza ma zawsze bezwzględny priorytet — każda forma ustalona przez Tłumacza w `tlumaczenie/` (`LC_PL1`–`LC_PL4`) oraz w jego archiwum roboczym (`stan_pracy.zip`: `work/glossary_pl.tsv`, `work/research/terminologia.md`, stan na 30.11.2026) jest wiążąca i nie wolno jej zmieniać.
+
+> **Aktualizacja 30.11.2026 (E-090):** §1–§3 przepisano według glosariusza Tłumacza. Wpisy dziennika paczek (od §4 w dół) są historyczne — jeżeli podają formę z tabeli „Formy wycofane” poniżej, obowiązuje forma Tłumacza. Magazyn AI poprawiono zwrotkami `K03` (nazwy R1), `K04` (przecieki etykiet) i `K05` (terminy) — `tools/korekta_ai.py`. **E-091:** nazwy i opisy pasywek przeciwników (dotąd po angielsku) — zwrotka `B01`, tabela `paczki_ai/B01_nazwy_pasywek.tsv` (KR, EN, PL); przy nowych nazwach pasywek sprawdzać ją jako źródło form (np. Salsu, Krwawa Uczta, Pobladnienie, Krwiożerca, Piastun z Serdecznego Palca, Rozkwitłe E.G.O::). **E-092:** nazwy i opisy przeciwników oraz umiejętności (dotąd po angielsku) — zwrotka `B02`, tabela `paczki_ai/B02_przeciwnicy_umiejetnosci.tsv`. **E-093:** formy Tłumacza z `K03` przeniesione do pozostałych tekstów AI — zwrotka `K06`, tabela reguł `paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv` (tryb `tools/korekta_ai.py podmiany`); warunki zdobycia Tożsamości: „Zdobądź Tożsamość {tytuł} {imię}” / „Doprowadź Tożsamość {tytuł} {imię} do 3. stopnia Synchronizacji”.
+
+> **Zasady Właściciela dla nazw (E-098, wiążące):** (a) tłumaczymy **z koreańskiego**, nie z angielskiego — EN służy tylko do kontroli; (b) jeżeli słowo KR jest **zapisem fonetycznym** słowa angielskiego lub z innego języka (시테러, 시본, 하모니, 헬스 치킨, 쿠모기리), zostaje ta obca forma (Sea Terror, Seaborn, Harmony, Hell’s Chicken, Kumogiri); zwykłe zapożyczenia pospolite tłumaczy się jak u Tłumacza (던전 → loch, 유닛 → jednostka, 기타 → gitara, 세트 → zestaw); (c) jeżeli słowo KR jest użyte **znaczeniowo**, tłumaczymy je na polski (명흔 → Piętno Morza Otchłani, 겁화 → Ogień Kalpy, 발도 자세 → Postawa Dobycia). Formę zawsze ustalać z kolumny KR, nie z EN. Korekta: `K11` (`paczki_ai/K11_zasady_kr_nazwy.tsv`).
+
+> **Aktualizacja 30.11.2026 (E-107, zwrotka Tłumacza `LC_PL5`):** decyzja Właściciela „Tłumacz decyduje — zmień wszystko na terminy Tłumacza” (interpunkcja AI bez zmian). Zwrotki `K15` (nazwy: ten sam KR co wpis Tłumacza → jego przekład; dawne nazwy AI w tekstach → nazwy Tłumacza z odmianą; `tools/spojnosc_tlumacza.py`) i `K16` (terminy statusów, E.G.O Gift, X Corp., opisy wyborów według wzoru Tłumacza; `tools/terminy_tlumacza.py`). Wiersze tabeli poniżej i §1–§3 uwzględniają `LC_PL5`; przy rozbieżności z dziennikiem paczek obowiązuje ta tabela.
+
+> **Aktualizacja 5.12.2026 (E-113, po zwrotce Tłumacza `LC_PL7`):** polecenie Właściciela „tak, ujednolić co trzeba z wersją tłumacza”. Zwrotka `K18` (`paczki_ai/K18_spojnosc_reczne.tsv`) dostosowała teksty AI do tytułów Tożsamości Tłumacza (`Personalities *.title`) i terminów z `LC_PL7` — tabela niżej (wiersze „K18”). Bez zmian: interpunkcja i styl, formy „Ojciec X” / „Uczeń X”, żeńskie formy tego samego słowa (Fikserka, Szefowa, Dowódczyni, Docentka, Zarządczyni), wielkość liter tam, gdzie była jedyną różnicą. „Kompendium Anomalii” (환상체 도감, UI) zostaje — Tłumacz użył „katalog Anomalii” tylko raz w opowiadaniu i „dziennik obserwacji” w notatkach Dantego.
+
+### Formy wycofane → forma Tłumacza
+
+| Dawna forma AI | Forma Tłumacza (`LC_PL5`, E-107) | Źródło |
+|---|---|---|
+| Podpalenie (화상) | **Oparzenie** | LC_PL5: „E.G.O Gift (Oparzenie)”, „Załamane Oparzenie i Rozerwanie” (K16) |
+| Wstrząs (진동) | **Drżenie** (r. nijaki: Szczególne Drżenie, Licznik Drżenia) | LC_PL5: „E.G.O Gift (Drżenie)”, „Nałożenie załamanego Drżenia” (K16) |
+| Rozdarcie (파열) | **Rozerwanie** | LC_PL5 (K16) |
+| Ładowanie (충전, status) | **Ładunek** (r. męski: Szczególny Ładunek, Licznik Ładunku); „ładowanie” zostaje w nazwach Umiejętności | LC_PL5: „Załamany Ładunek”, „E.G.O Gift (Ładunek)” (K16) |
+| Kłucie (관통) | **Przebicie** (Umiejętności Przebicia, obrażenia Przebicia) | LC_PL5: „E.G.O Gift (Przebicie)” (K16) |
+| Obuch (타격) | **Uderzenie** (Umiejętności Uderzenia); przymiotnik **obuchowy** małą literą | LC_PL5: „E.G.O Gift (Uderzenie)”, „Klątwa obuchowa” (K16) |
+| Dar E.G.O, podarunek E.G.O | **E.G.O Gift** — nieodmienne, r. męski („2 różne E.G.O Gift”, „E.G.O Gift (uniwersalny)”, „E.G.O Gift (Krwawienie)”) | LC_PL5 (K16) |
+| Korp. X, Korporacja X | **X Corp.** (nieodmienne: „strażnicy K Corp.”) | LC_PL5 (K16) |
+| Test z Przewagą X i Y. Sukces daje podarunek E.G.O Z | **Test z ułatwieniem (X · Y). Sukces: otrzymujesz E.G.O Gift (Z)**; „Po wyborze otrzymujesz E.G.O Gift (Z)”; „Po wygranej walce otrzymujesz …” | LC_PL5, opisy wyborów (K16) |
+| Duma / Smutek / Pożądanie / Ochłota (grzechy) | **Pycha** / **Przygnębienie** / **Żądza** / **Obżarstwo** | LC_PL5, §3 (K16) |
+| Morski Postrach (시테러) | **Sea Terror** (l.mn. **Sea Terrory**, D. l.mn. **Sea Terrorów**, N. l.mn. **Sea Terrorami**; D. l.poj. nieodmienne: „Próbka Sea Terror”, „Asymilacja Sea Terror”) — Tłumacz w LC_PL6 wrócił do zasady (b) z K11 | LC_PL6 ScenarioModelCodes, StoryData (K17) |
+| Piastun z Kciuka…, Uczeń z Kciuka… (아비, 제자) | **Ojciec Kciuka / Wskaziciela / Środkowego Palca / Serdecznego Palca / Małego Palca**, **Uczeń Kciuka / Środkowego Palca / Małego Palca**, **Uczennica Wskaziciela / Serdecznego Palca**; tytuły Tożsamości jak u Tłumacza: **Dom Pająków: Piastun z …** / **Uczeń z …** | LC_PL5 Enemies, Personalities (K15) |
+| Sous-chef (수셰프) | **Zastępca szefa kuchni** | LC_PL5 Enemies (K15) |
+| Różowe Buciki, Czerwone Trzewiki (분홍신) | **Różowe Trzewiki** („Czarujące Różowe Trzewiki”) | LC_PL6 (K17; w K15 według LC_PL5: Czerwone Trzewiki) |
+| Sojusz Wyzwolenia Technologii (기술해방연합) | **Sojusz Wyzwolenia Techniki** | LC_PL6 (K17) |
+| „Oddam Ciało” (육참, Umiejętność) | **„Poświęcić ciało”** | LC_PL6 (K17) |
+| Ampułka Rozpadu / Ampułki Rozkładu (붕괴 앰플) | **Ampułka rozpadu** (l.mn. **Ampułki rozpadu**) | LC_PL6 (K17) |
+| Impreza z piniatą (Umiejętność Tożsamości 1100403) | **Pañata Party** — tylko ta Umiejętność; Anomalia/wróg zostaje „Impreza z piniatą~!” jak u Tłumacza | LC_PL6 (bez wpisów AI do zmiany) |
+| Farbiarnia w statusie 염색실 (ThreadDye, EN Dyed Thread) | **Barwiona Nić**; „Farbiarnia” tylko lokacja RPG (Piętro -2) | homonim (K17, poprawka K15) |
+| Grand Magasin Sisyphe; Biuro Świtu; Biuro Klina; Szkoła Korporyzmu | **Dom Towarowy Sisyphe** (D. Domu Towarowego Sisyphe, Ms. Domu Towarowym Sisyphe — K17); **Biuro Jutrzenka**; **Biuro Klin**; **Korporyzm** | LC_PL5 (K15) |
+| Sekcja N Południowego / Wschodniego / Zachodniego / Północnego Stowarzyszenia X (협회 N과) | **Południowa / Wschodnia / Zachodnia / Północna Sekcja N Stowarzyszenia X**; dyrektor: **Dyrektor(ka) Południowej Sekcji N Stowarzyszenia X** (skróty „Stow.”, „Zach.” zostają tam, gdzie były) | tytuły Tożsamości Tłumacza (K18) |
+| Kamerdyner(ka), Główny kamerdyner / Główna Kamerdynerka (버틀러, 치프 버틀러) | **Butler**, **Chief Butler** (także dla kobiet: „Butler Wuthering Heights Faust”; Butlera, Butlerzy) | tytuły Tożsamości, LC_PL7 (K18) |
+| Wichrowe Wzgórza (워더링하이츠); Martwe Króliki (데드레빗츠) | **Wuthering Heights**; **Dead Rabbits** (nieodmienne) | Tłumacz (K18) |
+| Piraci Podwójnego Haka; Pierwszy oficer (쌍갈고리 해적단 부선장) | **Piraci Dwóch Haków**; **Zastępca kapitana** (także Smee) | Tłumacz (K18) |
+| Salsu Rodu Ostrza (검계 살수); Mentor Rodu Ostrza (검계 우두머리) | **Zabójca Rodu Ostrza** (살수 = zabójca); **Przywódca Rodu Ostrza** | tytuły Tożsamości (K18) |
+| Rep X (대표) | **Szef / Szefowa X** („Szef Biura Kropka Hong Lu”, „Szefowa Outis”) | Tłumacz (K18) |
+| Kapitan Klanu Kurokumo (흑운회 부조장) | **Wicedowódca Klanu Kurokumo** (także Jun) | tytuł Tożsamości (K18) |
+| Adept(ka) Watahy Heishou - Gałąź X, Sfora Heishou (흑수 - X 필두) | **Wataha Heishou - Przodownik Gałęzi X**; **Wataha Heishou - Gałąź X** (필두 = Przodownik) | tytuły Tożsamości (K18) |
+| Biuro Kropki, Biuro Trzonowca, Biuro Ognistej Pięści, Warsztat Różanego Klucza, Stocznia Trzonowca | nazwa nieodmienna jak u Tłumacza: **Biuro/Biura Kropka**, **Trzonowiec**, **Ognista Pięść**, **Warsztat/Warsztatu Różany Klucz**, **Stoczni Trzonowiec** | tytuły Tożsamości (K18) |
+| Diewiat'; La Manchalandy | **Devyat'**; **La Manchalandu** (D.) | Tłumacz (K18) |
+| Cyruliczka / Fryzjer, Kapelan / Ksiądz La Manchalandu (이발사, 신부) | **Balwierz**, **Proboszcz La Manchalandu** | tytuły Tożsamości (K18) |
+| Student / Docent Fowizmu Serdecznego, Młodszy Brat Środkowego | **… Serdecznego Palca**, **… Środkowego Palca** (tytuł pełny) | tytuły Tożsamości (K18) |
+| The Ring Nursefather, Apprentice, Ringu, Fauvist Student of the Ring (약지 아비/제자/스튜던트) | **Ojciec Serdecznego Palca**, **Uczeń / Uczennica …**, **Serdeczny Palec**, **Student fowizmu Serdecznego Palca** (decyzja Właściciela: „Ojciec X” / „Uczeń X”) | Tłumacz (K18) |
+| Kapitan Zespołu Dowodzenia (지휘팀 팀장) | **Szef Zespołu Kontroli** (지휘팀 = Zespół Kontroli) | LC_PL7 P10207 (K18) |
+| Singularność (특이점) | **Osobliwość** | Tłumacz (K18) |
+| pociąg WARP (워프 열차) | **pociąg Warp** | Tłumacz (K18) |
+| osobowość (인격, w opisach mechaniki) | **Tożsamość** | glossary 인격 (K18) |
+| Ryośu | **Ryōshū** | kanon (K18) |
+| Świt Zieleni (녹빛 여명); Próba Bursztynowego Zmierzchu dla 호박색 여명 | **Zielony Świt**; **Próba Bursztynowego Świtu** (여명 = Świt, 어스름 = Zmierzch) | Tłumacz (K18) |
+| Krzew Korzenny (개화 E.G.O:: 동백); Sous-chef R.P.M. (조수); Ch'unokkun; Pracownik wycinania; Egzekutorka T Corp.; Zespół Śledczy LCD; Zespół Szpicy Udjat; Agent Oczyszczania L3; Szef Wydziału G Corp. | **Kamelia**; **Pomoc kuchenna R.P.M.**; **Łowca zbiegów**; **Pracownik ekscyzji**; **Poborca siłowy**; **Zespół Dedukcji Terenowej LCD**; **Zespół N Awangardy Udjat LCA**; **Agent porządkowy N. poziomu W Corp.** / **Szef porządkowych** (przy kobiecie: Agentka porządkowa, Szefowa porządkowych, Poborczyni siłowa); **Dyrektor G Corp.** | tytuły Tożsamości (K18) |
+| inne nazwy jednostek, Umiejętności, Anomalii i efektów | forma Tłumacza z `LC_PL5`/`LC_PL6` (pełna lista: `paczki_ai/K15_spojnosc_z_tlumaczem.tsv`, część B; zmiany LC_PL6: `paczki_ai/K17_spojnosc_z_tlumaczem.tsv`) | K15, K17 |
+
+#### Wcześniejsze formy wycofane (E-090…E-104)
+
+| Dawna forma AI | Forma Tłumacza | Źródło |
+|---|---|---|
+| Wypaczenie / Wypaczony | **Zniekształcenie** / **zniekształcony** | glossary 뒤틀림 |
+| Oszołomienie, Ogłuszenie, Próg Oszołomienia | **Przełamanie**, **Próg Przełamania** (`przełamany`, `przełamuje`) | glossary 흐트러지다 |
+| Posępność (grzech) | **Przygnębienie** (wyjątki: nazwy własne „Posępny Jęk”, „Posępna Chmura”) | glossary 우울 |
+| Zawiść (grzech) | **Zazdrość** | glossary 질투 |
+| Wskazujący (Palec) | **Wskaziciel** | glossary 검지 |
+| Mefistofeles / Mephi | **Mephistopheles** / **Mefi** (rodzaj męski: „Mefi był głodny”) | glossary 메피스토펠레스, 메피 |
+| Kierownik Wykonawczy, Menedżer (o Dantem) | **Kierownik** (wołacz „Kierowniku”; Dante — r. męski) | glossary 관리자 |
+| Skazaniec | **Grzesznik** | glossary 수감자 |
+| Fixer, Fikser Koloru / Kolorowy Fikser | **Fikser**, **Barwny Fikser** | glossary 해결사, 색 해결사 |
+| Abnormality / Abnormalność | **Anomalia** | glossary 환상체 |
+| Osobowość (인격) | **Tożsamość** | glossary 인격 |
+| Lustrzane Lochy / Lustrzany Loch | **Lochy Lustra** / **Loch Lustra** (propozycja Tłumacza) | glossary 거울 던전 |
+| Świat Lustrzany / Światy Lustrzane | **lustrzane światy** (małą literą) | glossary 거울 |
+| Kolej Załamania | **Lustrzana Kolej Refrakcyjna** (`…, linia N`) | glossary 거울굴절철도 |
+| Splot Nici (환상 해체) | **Interpretacja Anomalii** (`E.G.O 해석` → **Interpretacja E.G.O**) | glossary R1 |
+| Kopalnia Nici | **Loch Wydobywczy nici** | glossary 채광 던전 |
+| Don Kichot(a) | **Don Quixote** (nieodmienne, r. żeński) | terminologia.md |
+| Ishmaela, Charonowi, Hong Lua… | **Ishmael**, **Charon**, **Hong Lu** — nieodmienne | terminologia.md |
+| Piekielny Kurczak | **Hell’s Chicken** (bez tłumaczenia, WIĄŻĄCE) | glossary 헬스 치킨 |
+| Mżawka (여우비) | **Ślepy Deszcz** | glossary 여우비 (K08, K10) |
+| Morski Koszmar, Morski Terror, Postrach Mórz, Morski Postrach | **Sea Terror** (K11 zasada b → K15 Morski Postrach według LC_PL5 → K17 Sea Terror według LC_PL6) | LC_PL6 (K17) |
+| Zrodzony z Morza | **Seaborn** (l.mn. **Seaborni**) | zasada (b): 시본 (K11) |
+| Harmonia (하모니), Harmoniki (하모닉스), Gitara Harmonia | **Harmony**, **Harmonics**, **Gitara Harmony** | zasada (b) (K11) |
+| Afiniczność (속성) | **Atrybut** („Umiejętność ataku o Atrybucie X”, „Wszystkie Atrybuty”, „Odporność na wszystkie Atrybuty”, 참격 속성 → „Atrybut Cięcia”) | decyzja Właściciela (K11, E-098); „Grzech X” dla grzechów zostaje |
+| Piętno Głębin, Nethersea Brand | **Piętno Morza Otchłani** (명흔; „Utopia Piętna Morza Otchłani” = 명흔 낙원) | zasada (c) (K11) |
+| Profound Silence, Głęboka Cisza | **Wielka Cisza** (고요함/대침묵) | zasada (c) (K11) |
+| Little Handy | **Pomocnik** (조력자); moduły: **Jednostka Przetrwania w Terenie**, **Moduł Pomocy Domowej**, **Firmware Zwiększania Ruchu**, **Zestaw do Usuwania Plam**, **Zewnętrzne Urządzenie Wzmacniające** | zasada (c) (K11) |
+| Ręka Świętego, Hand of the Saint | **Dłoń Świętego** (성도의 손) | Enemies-pilgrimage (K11) |
+| Dungeon Głębin; Mirror Dungeon, Dungeon Zwierciadlany; Workshop | **Loch Umysłu** (심상 던전); **Lochy Lustra**; **Warsztat** (공방) | Tłumacz: 던전 = loch, 공방 = Warsztat (K11) |
+| Kalpāgni; Zgniot Złych; Anitya; Robienie Zamieszania (낙뢰) | **Ogień Kalpy** (겁화); **Odparcie Zła** (파사); **Nietrwałość** (무상); **Uderzenie Pioruna [落雷]** | zasada (c), Refraction6 (K11) |
+| Battō Shisei; Battōjutsu [Kurokumo]; Rend Space | **Postawa Dobycia** (발도 자세); **Sztuka Dobycia [Kurokumo]** (발도술); **Cięcie Przestrzeni** (공간참); **Kumogiri** zostaje (zasada b) | zasada (c) (K11) |
+| Abikyōkan, Jak Naraka z Avīci i Rauravy | **Piekło na Ziemi** (아비규환; Tłumacz: „piekło na ziemi”) | zasada (c) (K11) |
+| Motyl Splątanych Żywotów::Imago / ::Poczwarka | **::Motyl** (나비) / **::Kokon** (고치) | zasada (c) (K11) |
+| Granulat Wytrwałości | **Bolus Wytrwałości** (강인환) | ujednolicenie (K11) |
+| Wykrzywiony / Distorted Hohenheim | **Zniekształcony Hohenheim** (D. Zniekształconego Hohenheima) | glossary 뒤틀림 (K10) |
+| Motyl Splątanego Żywotu / Splątanych Życiów / Splecionych Żywotów | **Motyl Splątanych Żywotów** | P22 (K10) |
+| Gang/Szajka Tieqiu, 콩콩이파 | **Ekipa Tieqiu**, **Gang Tingtang** | glossary R1 |
+| Naznaczające Zło, Rozdzierające Serca, Koniec Snu, Nierozerwalne, Pod Spojrzeniem | **Uznana za zło**, **Rozdarty**, **Przebudzona**, **Nierozerwana**, **Obserwowany**; także **Niezmienny**, **Skazany na patrzenie** | terminologia.md (tytuły Canto IV–X) |
+| Oddam Ciało; Oddam Ciało, by Złamać Ich Kości; Czas Zabijania Czasu; Okresowe Badania LCB; Nocne Sprzątanie; Wiosenny Szlif; Pielgrzymka Współczucia; Splatanie Pasm; Pamięć Doświadczenia | **Poświęcić ciało** (Umiejętność 육참, K17); **Poświęcić ciało, by zmiażdżyć kości**; **Czas zabijania czasu**; **Okresowe badania LCB**; **Nocne zamiatanie**; **Wiosenne szlify**; **Pielgrzymka dobrej woli**; **Splatanie nici**; **Pamięć doświadczeń** | glossary (tytuły Intervallo) |
+| Dom Pajęczyn; Ojciec (Zastępczy) / Uczeń Kciuka, Wskazującego, Środkowego, Serdecznego, Małego Palca, The Index… | **Dom Pająków**; od E-107 (LC_PL5): **Ojciec Kciuka…**, **Uczeń / Uczennica Kciuka…** (bez „z”); „Piastun z …” tylko w tytułach Tożsamości Tłumacza | glossary 거미집, 아비, 제자 (E-093 `K06`, E-107 `K15`) |
+| Walka Projekcyjna][anjyckejorP aklaW | **Bój odbić][ćibdo jóB** (D. **Boju odbić**) | K03 사영전투 (E-093) |
+| Lasso / Kolczaste Lasso; Magiczna Amunicja / Magiczny Pocisk; Mroczny Pocisk; Czerwone Oko, Pokuta (적안・참회) | **Pętla** / **Kolczasta Pętla**; **Zaczarowana Kula**; **Złowieszcza Kula**; **Czerwone Oczy**, **Skrucha** | glossary 올가미, 마탄, 흉탄, 적안 (E-093) |
+| Telepole, Torakalgia, Lisi Deszcz, Skrucha (후회), Rozpruwacz Wymiarów, Uroczysty Lament, Gwiazda Żarzącego Kwiatu, Nieoślepiająca Chwała - Żar, 4. Płomyk Zapałki, Łzy Splamionej Krwi, Dni Przeszłe, Tatuaż Zemsty, Ta, Która Ściska, Pogarda, Trwoga | **Słup Telegraficzny**, **Ból w Piersi**, **Ślepy Deszcz**, **Żal**, **Rozdzieracz Wymiarów**, **Uroczysta Żałoba**, **Gwiazda Płomiennego Kwiatu**, **Nieolśniewająca Chwała - Blask**, **Płomień Czwartej Zapałki**, **Łzy Skażonej Krwi** (오혈 = **Skażona Krew**), **Minione Dni**, **Tatuaż urazy**, **Dzierżąca**, **Pogarda, Bojaźń** | glossary R1 (E.G.O, E-093) |
+| Bongy | **Bongi** (봉이) | glossary 봉이 (E-092/E-093) |
+
 
 ---
 
-## 1. Terminy kanoniczne ustalone przez Tłumacza (`LC_PL1.zip`)
+## 1. Terminy kanoniczne ustalone przez Tłumacza (`LC_PL1`–`4`, `glossary_pl.tsv` 30.11)
 
 | KR | EN | Kanoniczny przekład PL (Tłumacz) | Uwagi |
 |---|---|---|---|
 | 수감자 | Sinner / Sinners | **Grzesznik** / **Grzesznicy** | `LCB Sinner` → **Grzesznik LCB** |
 | 인격 | Identity / Identities | **Tożsamość** / **Tożsamości** | `Identity Story` → **Historia Tożsamości** |
 | 환상체 | Abnormality / Abnormalities | **Anomalia** / **Anomalie** | |
-| 뒤틀림 | Distortion | **Wypaczenie** / **Wypaczenia** | |
+| 뒤틀림 | Distortion | **Zniekształcenie** / **Zniekształcenia** | o osobie: „zniekształcony”; `E.G.O Corrosion` (침식) → **Korozja E.G.O** |
 | E.G.O | E.G.O | **E.G.O** | bez kropki na końcu (`E.G.O`, nie `E.G.O.`) |
 | 엔케팔린 | Enkephalin | **Enkefalina** | `Enkephalin Module` → **Moduł Enkefaliny**, `Enkephalin Box` → **Skrzynka Enkefaliny** |
-| 끈 | Thread | **Nić** | |
-| 황금가지 | The Golden Boughs | **Złote Gałęzie** (l.poj. **Złota Gałąź**) | |
-| 메피스토펠레스 | Mephistopheles | **Mefistofeles** | autobus LCB |
-| 관리자 | Manager / Executive Manager | **Kierownik** / **Kierownik Wykonawczy** | zwracanie się do Dantego |
+| 끈 | Thread | **nić** (hasło: **Nić**) | |
+| 황금가지 | The Golden Boughs | **Złota Gałąź** (l.mn. **Złote Gałęzie**) | |
+| 메피스토펠레스 | Mephistopheles | **Mephistopheles** (D. Mephistophelesa); zdrobnienie 메피 → **Mefi** (r. męski: D. Mefiego, N. z Mefim) | autobus LCB |
+| 관리자 | Manager / Executive Manager | **Kierownik** (wołacz **Kierowniku**) | Dante — rodzaj męski; 과장 = kierownik działu, 부장 = dyrektor |
 | 도시 | The City | **Miasto** | wielką literą w znaczeniu świata gry |
 | 날개 | The Wings | **Skrzydła** (l.poj. **Skrzydło**) | Korporacje A–Z |
 | 둥지 | The Nests | **Gniazda** (l.poj. **Gniazdo**) | |
 | 뒷골목 | The Backstreets | **Zaułki** | |
 | 특이점 | Singularity / Singularities | **Osobliwość** / **Osobliwości** | |
 | 해결사 | Fixer / Fixers | **Fikser** / **Fikserzy** | pisownia przez `ks`! |
-| 사무소 | Office / Offices | **Biuro** / **Biura** | |
+| 사무소 | Office / Offices | **biuro** (małą literą w tekście ciągłym) | 사무소 대표 → **Szef biura**; 공방 → **Warsztat** |
 | 조직 | Syndicate / Syndicates | **Syndykat** / **Syndykaty** | |
 | 협회 | Association | **Stowarzyszenie** | np. `Seven Association South Section 6` → **Południowa Sekcja 6 Stowarzyszenia Seven** |
+| 색 해결사 | Color Fixer | **Barwny Fikser** | |
+| 구 / 외곽 | District / Outskirts | **Dystrykt** / **Peryferia** | `4구 뒷골목` → **Zaułki Dystryktu 4** |
+| 다섯 손가락 / 검지 | The Five Fingers / The Index | **Pięć Palców** / **Wskaziciel** | 약지 **Serdeczny Palec**, 소지 **Mały Palec**, 엄지 **Kciuk**, 중지 **Środkowy Palec** |
+| 이단심문관 | Inquisitor | **Inkwizytor** | |
 | 검계 | The Blade Lineage | **Ród Ostrza** | np. `Blade Lineage Salsu` → **Salsu z Rodu Ostrza** |
 | 흑운회 | The Kurokumo Clan | **Klan Kurokumo** | np. `Kurokumo Wakashu` → **Wakashu z Klanu Kurokumo** |
 | 료.고.파 | R.B. | **R.P.M.** | ustalone w `LC_PL1.zip` |
-| 거울 세계 | Mirror World | **Świat Lustrzany** / **Światy Lustrzane** | `Mirror Dungeon` → **Lustrzany Loch** / **Lustrzane Lochy** |
+| 거울 세계 | Mirror World | **lustrzane światy** (małą literą) | |
+| 거울 던전 | Mirror Dungeon | **Lochy Lustra** / **Loch Lustra** | propozycja Tłumacza |
+| 거울굴절철도 | Refraction Railway | **Lustrzana Kolej Refrakcyjna** | `N호선` → „…, linia N” |
+| 채광 던전 | Luxcavation | **Lochy Wydobywcze** / **Loch Wydobywczy** | |
+| 환상체 도감 | Observation Log | **dziennik obserwacji** | |
 | 단테의 노트 | Dante's Notes | **Notatki Dantego** | |
 
 ---
 
-## 2. Odmiana imion 12 Grzeszników (ustalona w `StoryTheaterMirrorWorldStoryTitle.json`)
+## 2. Odmiana imion Grzeszników i postaci LCB (`terminologia.md` Tłumacza)
 
 | Nr | Imię (M.) | Dopełniacz (D. — *czyja?*) | Celownik (C.) | Narzędnik (N.) | Uwagi |
 |---|---|---|---|---|---|
 | 01 | **Yi Sang** | **Yi Sanga** | Yi Sangowi | Yi Sangiem | odmienne |
 | 02 | **Faust** | **Faust** | Faust | Faust | nieodmienne (r. żeński) |
-| 03 | **Don Quixote** | **Don Quixote** | Don Quixote | Don Quixote | nieodmienne (r. żeński w LCB!) |
+| 03 | **Don Quixote** | **Don Quixote** | Don Quixote | Don Quixote | nieodmienne (r. żeński); nigdy „Don Kichot” |
 | 04 | **Ryōshū** | **Ryōshū** | Ryōshū | Ryōshū | nieodmienne, zachowaj makrony `ō`/`ū` |
 | 05 | **Meursault** | **Meursaulta** | Meursaultowi | Meursaultem | odmienne |
 | 06 | **Hong Lu** | **Hong Lu** | Hong Lu | Hong Lu | nieodmienne |
 | 07 | **Heathcliff** | **Heathcliffa** | Heathcliffowi | Heathcliffem | odmienne |
 | 08 | **Ishmael** | **Ishmael** | Ishmael | Ishmael | nieodmienne (r. żeński) |
-| 09 | **Rodion** | **Rodion** | Rodion | Rodion | nieodmienne (`Rodia` → D. `Rodii`) |
+| 09 | **Rodion** | **Rodion** | Rodion | Rodion | nieodmienne (r. żeński; `Rodia` → D. `Rodii`) |
 | 10 | **Sinclair** | **Sinclaira** | Sinclairowi | Sinclairem | odmienne |
 | 11 | **Outis** | **Outis** | Outis | Outis | nieodmienne (r. żeński) |
 | 12 | **Gregor** | **Gregora** | Gregorowi | Gregorem | odmienne |
+| — | **Dante** | **Dantego** | Dantemu | z Dantem | r. męski (decyzja właściciela 25.11) |
+| — | **Charon**, **Yuri**, **Kromer**, **Hermann** | bez zmian | bez zmian | bez zmian | kobiety — nieodmienne |
+| — | **Sonya**, **Effie** | wg wzorca męskiego | | | mężczyźni |
+| — | **Mephistopheles** / **Mefi** | **Mephistophelesa** / **Mefiego** | Mefiemu | z Mefim | autobus — r. męski |
 
 ---
 
@@ -64,14 +180,14 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - `Lust` (색욕) → **Żądza**
 - `Sloth` (나태) → **Lenistwo**
 - `Gluttony` (탐식) → **Obżarstwo**
-- `Gloom` (우울) → **Posępność**
+- `Gloom` (우울) → **Przygnębienie**
 - `Pride` (오만) → **Pycha**
-- `Envy` (질투) → **Zawiść**
+- `Envy` (질투) → **Zazdrość**
 
 ### Typy ataku i odporności (`ResistText.json`)
 - `Slash` (참격) → **Cięcie** (obrażenia **cięte**)
-- `Pierce` (관통) → **Kłucie** (obrażenia **kłute**)
-- `Blunt` (타격) → **Obuch** (obrażenia **obuchowe**)
+- `Pierce` (관통) → **Przebicie** (E-107, LC_PL5; dawniej Kłucie)
+- `Blunt` (타격) → **Uderzenie** (E-107, LC_PL5; dawniej Obuch; przymiotnik **obuchowy**)
 - Odporności: `Fatal` → **Zabójcza**, `Weak` → **Słaba**, `Normal` → **Zwykła**, `Endured` → **Odporna**, `Ineff.` → **Nieskut.**
 
 ### Mechanika walki i rozwoju
@@ -80,21 +196,21 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - `Base Power` / `Final Power` → **Moc Bazowa** / **Moc Końcowa**
 - `Offense Level` / `Defense Level` → **Poziom Ataku** / **Poziom Obrony**
 - `Sanity (SP)` (정신력) → **Poczytalność (SP)** (`Panic` → **Panika**, `Low Morale` → **Niskie Morale**)
-- `Stagger` (흐트러짐) → **Oszołomienie** (`Stagger Threshold` → **Próg Oszołomienia**)
+- `Stagger` (흐트러짐) → **Przełamanie** (`Stagger Threshold` → **Próg Przełamania**, `Staggered` → **przełamany**)
 - `Resonance` / `Absolute Resonance` → **Rezonans** / **Rezonans Absolutny**
 - `Uptie` (동기화) → **Synchronizacja** (`Uptie Tier` → **Poziom Synchronizacji**)
-- `Threadspin` (환상해체 / 끈 엮기) → **Splot Nici**
-- `E.G.O Gift` → **Dar E.G.O**, `E.G.O Corrosion` → **Korozja E.G.O**, `Awakening` → **Przebudzenie**
+- `Threadspin` (환상해체 / 끈 엮기) → **Interpretacja Anomalii** (`E.G.O 해석` → **Interpretacja E.G.O**)
+- `E.G.O Gift` → **E.G.O Gift** (E-107, LC_PL5; nieodmienne, dawniej Dar E.G.O), `E.G.O Corrosion` → **Korozja E.G.O**, `Awakening` → **Przebudzenie**
 - `Lunacy` (광기) → **Szaleństwo** (`Paid Lunacy` → **Płatne Szaleństwo**, `Free Lunacy` → **Darmowe Szaleństwo**), `Egoshard` → **Odłamek E.G.O**
 
 ### 7 głównych archetypów statusów (`Potency` → **Siła**, `Count` → **Licznik**)
-- `Burn` (화상) → **Podpalenie**
+- `Burn` (화상) → **Oparzenie** (E-107, LC_PL5; dawniej Podpalenie)
 - `Bleed` (출혈) → **Krwawienie** (`Bleed Deluge` → **Potop Krwawienia**)
-- `Tremor` (진동) → **Wstrząs** (`Tremor Burst` → **Wyładowanie Wstrząsu**, `Amplitude Entanglement` → **Splątanie Amplitudy**)
-- `Rupture` (파열) → **Rozdarcie**
+- `Tremor` (진동) → **Drżenie** (E-107, LC_PL5; dawniej Wstrząs; `Tremor Burst` → **Wyładowanie Drżenia**, `Amplitude Entanglement` → **Splątanie Amplitudy**)
+- `Rupture` (파열) → **Rozerwanie** (E-107, LC_PL5; dawniej Rozdarcie)
 - `Sinking` (침잠) → **Zatonięcie** (`Sinking Deluge` → **Potop Zatonięcia**)
 - `Poise` (호흡) → **Oddech**
-- `Charge` (충전) → **Ładunek**
+- `Charge` (충전) → **Ładunek** (E-107: także w tekstach AI, dawniej Ładowanie)
 
 ### Podstawowe wzmocnienia, osłabienia i pojęcia frakcyjne (`P01–P02`)
 - `Haste` / `Bind` → **Pośpiech** / **Spętanie**
@@ -106,18 +222,18 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - `Defense Level Up` / `Defense Level Down` → **Wzrost Poziomu Obrony** / **Spadek Poziomu Obrony**
 - `Unopposed Attack` → **Atak Jednostronny**, `Atk Weight` → **Waga Ataku**, `Guard` / `Evade` / `Counter` → **Garda** / **Unik** / **Kontra**
 - `Bloodfiend` / `Bloodbag` / `Kindred` → **Krwiożerca** / **Worek Krwi** / **Pokrewny** (`First/Second/Third Kindred` → **Pierwszy/Drugi/Trzeci Pokrewny**)
-- Palce: `The Thumb` → **Kciuk**, `The Index` → **Wskazujący**, `The Middle` → **Środkowy**, `The Ring` → **Serdeczny**, `The Pinky` → **Mały Palec** (`Prescript` → **Nakaz**)
+- Palce: `The Thumb` → **Kciuk**, `The Index` → **Wskaziciel**, `The Middle` → **Środkowy**, `The Ring` → **Serdeczny**, `The Pinky` → **Mały Palec** (`The Middle` → **Środkowy Palec**, `The Ring` → **Serdeczny Palec**) (`Prescript` → **Nakaz**)
 
-### Tryby gry, Lustrzane Lochy i wydarzenia (`Fala 1: P03–P14`)
+### Tryby gry, Lochy Lustra i wydarzenia (`Fala 1: P03–P14`)
 - Menu główne i rozwój: `Window` → **Okno**, `Drive` → **Jazda** (`Intervallo` → **Intervallo**, `Deviazione` → **Deviazione**), `Theater` → **Teatr** (`Main Story` → **Główna Opowieść**, `Detour Tales` → **Opowieści Poboczne**), `Extract` → **Ekstrakcja** (`Ideality` → **Wymiana Yisanga**), `Dispenser` → **Automat**, `Jukebox` → **Szafa grająca**, `Announcer` → **Komentator**, `Dashboard` → **Panel dowodzenia**, `Skin Projection` → **Projekcja Wyglądu** (`Create Projection` → **Tworzenie Projekcji**), `Sapling of Light` → **Sadzonka Światła**
 - Walka zaawansowana: `Focused Encounter` → **starcie skupione**, `Chain Battle` → **Walka Seryjna** (`Backup` / `Sub-in` → **Rezerwa** / **Wejście Rezerwy**), `E.G.O Overclock` → **Przeciążenie E.G.O** (`Stable` / `Unstable Overclock` → **Stabilne** / **Niestabilne Przeciążenie**), `Abnormality Guide` → **Kompendium Anomalii** (`Observation Level` → **Poziom Obserwacji**, `Part Break` → **Zniszczenie części**, `Sever` → **Odcięcie**), bazowe E.G.O Heathcliffa `Bodysack` (`시체자루`) → **Worek na Zwłoki**
 - `Luxcavation` (채광) → **Lochy Wydobywcze** (`EXP Luxcavation` → **Lochy Wydobywcze PD**, `Thread Luxcavation` → **Lochy Wydobywcze Nici**, `Training Ticket` → **Bilet Treningowy** / **Bilet szkoleniowy**)
-- `Refraction Railway` (거울굴절철도) → **Kolej Załamania** (`Line 1..6` → **Linia 1..6**, `BokGak` → **BokGak**, `First/Terminus/Way Station` → **Stacja początkowa/końcowa/postojowa**, `Section` → **Odcinek**, `Cycle` → **Cykl**, `Lost & Found` → **Biuro Rzeczy Znalezionych**)
-- `Mirror Dungeon` (거울 던전) → **Lustrzane Lochy**:
+- `Refraction Railway` (거울굴절철도) → **Lustrzana Kolej Refrakcyjna** (`Line 1..6` → **Linia 1..6**, `BokGak` → **BokGak**, `First/Terminus/Way Station` → **Stacja początkowa/końcowa/postojowa**, `Section` → **Odcinek**, `Cycle` → **Cykl**, `Lost & Found` → **Biuro Rzeczy Znalezionych**)
+- `Mirror Dungeon` (거울 던전) → **Lochy Lustra**:
   - Edycje: `Mirror of the Beginning` → **Lustro Początku**, `Mirror of Mirrors` → **Lustro Luster**, `Mirror of the Lake` → **Lustro Jeziora**, `Mirror of the Wuthering` → **Lustro Wichury** (`Simulation` / `Ritornello` → **Symulacja** / **Ritornello**), `Mirror of the Dreaming` → **Lustro Snu**, `Mirror of the Immortality` → **Lustro Nieśmiertelności**, `Mirror of Names and Spiders` → **Lustro Imion i Pająków**, `Mirror of Sisyphe` → **Lustro Sisyphe**
   - Mechaniki: `Starlight` → **Gwiezdny Blask** (`Starlight Bonus` → **Premia Gwiezdnego Blasku**), `Engrave Stars` → **Wyryj gwiazdy**, `Wish of Stars` → **Życzenie Gwiazd**, `Grace of Stars` → **Błogosławieństwo Gwiazd** (`Śniącej Gwiazdy` / `Nieśmiertelnej Gwiazdy` / `Gwiazdy Imion i Pająków` / `Gwiazdy Sisyphe`), `Star Cluster's Grace` → **Łaska Gromady Gwiazd**, `Theme Pack` → **Pakiet Tematyczny** (`Pack Observation` → **Obserwacja Pakietów Tematycznych**, `Gift Observation` → **Obserwacja Darów E.G.O**), `Squad Rental` → **Wypożyczenie składu**, `Cost` → **Koszt**, `Rest Stop` → **Przystanek Odpoczynku**, `Rest Bonus` → **Premia Odpoczynku**, `Weekly Bonus` → **Cotygodniowa Premia**, `Super Shop` → **Wzmocniony Sklep**, `Enhance` / `Fuse` (`Fusion`) / `Sell` → **Ulepsz** / **Syntezuj** (**Synteza**) / **Sprzedaj**, `Parallel Superposition Mode` → **Tryb Superpozycji Równoległej** (`EXTREME`), `Projection Rate` → **Stopień Projekcji**, `Adversities` → **Utrudnienia**, `Mounting Trials` → **Próby**
-- Inne tryby z `P12–P13`: `Projection Battle][elttaB noitcejorP` → **Walka Projekcyjna][anjyckejorP aklaW** (`Reflection Effects` → **Efekty Odbicia**, `Scorched Lens` → **Wypalona Soczewka**, `Developed Film` → **Rozwinięta Klisza**), `Diagram Construction` → **Konstrukcja Schematów** (`Diagram` → **Schemat**, `Representation` → **Reprezentacja**, `Diagram Distortion` → **Wypaczenie Schematu**, `Construction Power` → **Siła Konstrukcji**, `Shard` / `Universal Shard` → **Okruch** / **Okruch Uniwersalny**, `Defense Policy` → **Polityka obrony**)
-- Wydarzenia (`Intervallo` / sezonowe): `Hell's Chicken` → **Piekielny Kurczak** (`Bongy Plushie` → **Pluszak Bongy**), `S.E.A.` → **M.O.R.Z.E.**, `Miracle in District 20` → **Cud w Dystrykcie 20**, `Walpurgis Night` → **Noc Walpurgii**, `Yield My Flesh to Claim Their Bones` → **Oddam Ciało, by Złamać Ich Kości**, `Timekilling Time` → **Czas Zabijania Czasu**, `Murder on the WARP Express` → **Morderstwo w Ekspresie WARP**, `LCB Regular Check-up` → **Okresowe Badania LCB**, `Nocturnal Sweeping` → **Nocne Sprzątanie**, `Spring Cultivation` → **Wiosenny Szlif** (`Jia Xichun`), `Pilgrimage of Compassion` → **Pielgrzymka Współczucia**, `Strands Caught, Woven` → **Splatanie Pasm**, `Memory of Experience` → **Pamięć Doświadczenia**
+- Inne tryby z `P12–P13`: `Projection Battle][elttaB noitcejorP` → **Walka Projekcyjna][anjyckejorP aklaW** (`Reflection Effects` → **Efekty Odbicia**, `Scorched Lens` → **Wypalona Soczewka**, `Developed Film` → **Rozwinięta Klisza**), `Diagram Construction` → **Konstrukcja Schematów** (`Diagram` → **Schemat**, `Representation` → **Reprezentacja**, `Diagram Distortion` → **Zniekształcenie Schematu**, `Construction Power` → **Siła Konstrukcji**, `Shard` / `Universal Shard` → **Okruch** / **Okruch Uniwersalny**, `Defense Policy` → **Polityka obrony**)
+- Wydarzenia (`Intervallo` / sezonowe): `Hell's Chicken` → **Hell’s Chicken** (`Bongy Plushie` → **Pluszak Bongy**), `S.E.A.` → **M.O.R.Z.E.**, `Miracle in District 20` → **Cud w Dystrykcie 20**, `Walpurgis Night` → **Noc Walpurgii**, `Yield My Flesh to Claim Their Bones` → **Poświęcić ciało, by zmiażdżyć kości**, `Timekilling Time` → **Czas zabijania czasu**, `Murder on the WARP Express` → **Morderstwo w Warp Expressie**, `LCB Regular Check-up` → **Okresowe badania LCB**, `Nocturnal Sweeping` → **Nocne zamiatanie**, `Spring Cultivation` → **Wiosenne szlify** (`Jia Xichun`), `Pilgrimage of Compassion` → **Pielgrzymka dobrej woli**, `Strands Caught, Woven` → **Splatanie nici**, `Memory of Experience` → **Pamięć doświadczeń**
 
 ### Słowa kluczowe walki — BossRaid / Le Noir / Pequod (`Fala 2: P15`)
 - Nowe pojęcia statusów: `Tętnienie` (맥동) / `Bezruch` (박동), `Poczucie Winy` (죄악감), `Igłogwóźdź` (바늘못), `Dowód Spowiedzi` (고백의 증거), `Maks. HP` (최대 체력), `Wstrząs - Zachowanie` (방해 - 보존), `Błąd Synchronizacji` (동기화 오류), `Zataksydermizowany` (박제 상태), `Cień Projekcji […]` (사영 […])
@@ -141,8 +257,9 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - Bieg Jia Xichun (cultivation): `Siła Nóg 【Wu】` (각력【오】), `Wstrząśnienie Mózgu` (뇌진탕), `Porwanie Wichrem` (휩쓸림), `Odbicie` (반동), `Łyczek (眞)` (한 모금), `Rzut Krwi (血注)` (혈주), `Przebudzenie Umysłu` (정신 각성), `Rozpędzony Koń` (고삐 풀린 말), `Pijanica Nocny Wędrowiec` (취수야객), `Ciemna Wąż-Ręka` (암완), `Słabe Poczucie Winy` (미약한 죄책감)
 - Konwój Ezry i Dokkaebi (exme): `Rozdarta Rana` (찢긴 상처), `Skuty` (포박), `Przygotowania Konwoju` (압송 채비), `Rozkaz Konwoju` (압송 명령), `Kolące w Skroniach Wspomnienie` (지끈거리는 기억), `Zbieranie Informacji`/`Obsesja Informacyjna` (정보 취득/집착), `Przypinający Gwóźdź` (고정 못), `Przełączanie Wspomnień` (기억 전환), `Ramiona Dokkaebi` (도깨비팔), `Warsztat Mook` (묵 공방; seria `Ye [銳]` dosłowne), `Naznaczenie - No [奴]` (낙인), `Rodzima Szermierka [Sal]` (본국검술[살]), `Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia/Tygrysa` (본국태세 - 곰/범 사냥), `Kolczuga Dujeong [Sal]` (두정갑[살]), `Rodzimego Łuku [Sal] - Wypuszczenia Strzały` (본국궁[살] - 살 날리기), `Głęboko Zakorzeniony Żal` (가라앉은 회한), `Rozwinięte Wspomnienia` (현상된 기억), `Rozkaz Śledztwa` (조사 명령); `Im Gyeong-eop` (임경업), `Sangun` (산군) i `Heishou` (흑수) dosłowne
 - Charon i WARP (fools/mowe): `Cukierek?`/`Cukierek` (사탕?), `Tik-Tak?!` (째깍째깍?!), `Zmiana Mocy Starcia zależnie od warunków` (조건에 따라 합위력 증감), `Zmagazynowana Krew` (머금은 피), `Krwawa Żądza` (핏빛 갈구), `Krwiożerczość` (흡혈 갈망), `Skrzepnięta Krew` (경화 혈액), `Stłumiona`/`Rozgnieciona Krwiożerczość` (억눌린/짓눌린 살기)
-- Pielgrzymka Współczucia (pilgrimage): `Piętno Głębin` (명흔, EN `Nethersea Brand`), `Uszkodzenie Nerwów` (신경 손상), `Sea Terror` (시테러) i `Little Handy` (조력자) bez tłumaczenia, `Ręka Świętego` (성도의 손), `Asymilacja Sea Terror` (시테러 동화), `Stan Oczekiwania`/`Stan Bojowy` (명령 대기/참전), `Witalność Otchłani` (깊은 바다의 생명력), `Niewymazywalne Współczucie` (지워지지 않을 선의), `Chłód`/`Zamarznięcie` (냉기/빙결), `Ciało Rycerza` (기사의 피와 뼈, EN `The Knight's Corpus`), `Nędza i Klęska` (재난과 시련), `Świadomość Roju` (군체 의식), `Wołanie Pokrewnych` (동족의 부름), `Więź Emocjonalna` (감정 공유), `Serce Współczucia` (선의의 마음), `Ostatni Rycerz` (마지막 기사); moduły Little Handy: `Moduł Przetrwania w Terenie` (야외 생존 유닛), `Moduł Pomocy Gospodarczej` (가사 보조 모듈), `Firmware Przyrostowego Ruchu` (운동 증량 펌웨어), `Mini Zestaw Odkażający` (얼룩 제거 세트), `Moduł Zewnętrznych Ulepszeń` (외장 강화 장치); cytowane umiejętności E.G.O (formy robocze dla spójności z `Fala 3`): `Pozostać Sobą Hong Lu` (영작오 홍루), `Rozkaz : Roztopienie Faust` (명령 : 용해 파우스트), `Nieolśniewająca Chwała Gregor` (눈부시지 않은 영광 그레고르), `Elegia Fal Ishmael` (파도의 만가 이스마엘)
-- Schema i T Corp. (schema/tkt-re/tkt): `Klinga Czarnego Obłoku` (흑운도), `Gotowość Bojowa` (임전), `Rozkosz Rzeźbienia Ostrzem` (칼질의 재미), `Battō Shisei` (발도 자세) dosłowne (jak w EN), `Bezczelna Pycha` (안하무인), `Wysokonapięciowe Wyładowanie` (고압 방전), `Czas na Sprzątanie` (청소 시간), `Skumulowana Przeszłość` (축적된 과거), `Gwałtowne Windykacje` (강력 징수 집행), `Splątanie Amplitudy` (진폭 얽힘), `Wstrząs - Superpozycja`/`Wstrząs - Dystrybucja`/`Wstrząs - Łańcuch` (진동 - 중첩/분배/사슬), `Odznaka Specjalnego Śledczego Korporacji T` (T사 특별 수사관 배지), `Pożyczony Czas Korporacji T` (T사의 시간 대여), `Opóźnienie Czasu` (시간 누진), `Skradziony Czas` (빼앗은 시간), `Współdzielony Czas` (분담 시간), `Wspólny Wydatek Czasu` (시간 공동 분담 지출), `Konflikt Wewnętrzny` (내부 분열), `Przyspieszenie Czasu` (시간 가속), `Rozbita Jedność` (어긋난 단결), `Cel Ratowania Czasu` (시간 구제 대상), `Zabójca Czasu` (시간 살인마, EN `Time Ripper`), `Mikroprecyzyjne Przyspieszenie Czasu` (초정밀 시간 가속)
+- Pielgrzymka Współczucia (pilgrimage): `Piętno Morza Otchłani` (명흔; *K11: dawniej Piętno Głębin*), `Uszkodzenie Nerwów` (신경 손상), `Sea Terror` (시테러, zasada b) i `Pomocnik` (조력자; *K11: dawniej Little Handy*), `Dłoń Świętego` (성도의 손), `Asymilacja Sea Terror` (시테러 동화), `Stan Oczekiwania`/`Stan Bojowy` (명령 대기/참전), `Witalność Otchłani` (깊은 바다의 생명력), `Niewymazywalne Współczucie` (지워지지 않을 선의), `Chłód`/`Zamarznięcie` (냉기/빙결), `Ciało Rycerza` (기사의 피와 뼈, EN `The Knight's Corpus`), `Nędza i Klęska` (재난과 시련), `Świadomość Roju` (군체 의식), `Wołanie Pokrewnych` (동족의 부름), `Więź Emocjonalna` (감정 공유), `Serce Współczucia` (선의의 마음), `Ostatni Rycerz` (마지막 기사); moduły Pomocnika (K11, z KR): `Jednostka Przetrwania w Terenie` (야외 생존 유닛), `Moduł Pomocy Domowej` (가사 보조 모듈), `Firmware Zwiększania Ruchu` (운동 증량 펌웨어), `Zestaw do Usuwania Plam` (얼룩 제거 세트), `Zewnętrzne Urządzenie Wzmacniające` (외장 강화 장치); cytowane umiejętności E.G.O (formy robocze dla spójności z `Fala 3`): `Pozostać Sobą Hong Lu` (영작오 홍루), `Rozkaz : Roztopienie Faust` (명령 : 용해 파우스트), `Nieolśniewająca Chwała Gregor` (눈부시지 않은 영광 그레고르), `Elegia Fal Ishmael` (파도의 만가 이스마엘)
+- Schema i T Corp. (schema/tkt-re/tkt): `Klinga Czarnego Obłoku` (흑운도), `Gotowość Bojowa` (임전), `Rozkosz Rzeźbienia Ostrzem` (칼질의 재미), `Postawa Dobycia` (발도 자세; *K11: dawniej Battō Shisei z EN*), `Bezczelna Pycha` (안하무인), `Wysokonapięciowe Wyładowanie` (고압 방전), `Czas na Sprzątanie` (청소 시간), `Skumulowana Przeszłość` (축적된 과거), `Gwałtowne Windykacje` (강력 징수 집행), `Splątanie Amplitudy` (진폭 얽힘), `Wstrząs - Superpozycja`/`Wstrząs - Dystrybucja`/`Wstrząs - Łańcuch` (진동 - 중첩/분배/사슬), `Odznaka Specjalnego Śledczego Korporacji T` (T사 특별 수사관 배지), `Pożyczony Czas Korporacji T` (T사의 시간 대여), `Opóźnienie Czasu` (시간 누진), `Skradziony Czas` (빼앗은 시간), `Współdzielony Czas` (분담 시간), `Wspólny Wydatek Czasu` (시간 공동 분담 지출), `Konflikt Wewnętrzny` (내부 분열), `Przyspieszenie Czasu` (시간 가속), `Rozbita Jedność` (어긋난 단결), `Cel Ratowania Czasu` (시간 구제 대상), `Zabójca Czasu` (시간 살인마, EN `Time Ripper`), `Mikroprecyzyjne Przyspieszenie Czasu` (초정밀 시간 가속)
+- Aktualizacja `27030324` (`B04`, E-111): `Dyrektorka Marki Le Rouge` (르루주 브랜드 디렉터; kobieta), `Starszy personel Le Rouge` (르루주 고위 스태프 — Tłumacz; „3 członków Starszego personelu”), `Sprzedawca Le Rouge` (르루주 점원 — Tłumacz), `Rąbek Rękawa` / `Firmowy Rąbek Rękawa Le Rouge` (소맷자락 / 르루주 시그니처 소맷자락; „Części Rąbka Rękawa”), `Szkarłatny Bóg` (붉은 신 — Tłumacz), `Powitanie Szkarłatnego Boga`, `Dłoń, Która Podtrzymuje Kołyskę` (요람을 떠받치는 손), `Ogłoszenie o zmianie sezonu`, sezon `Rough-out` (러프아웃), Umiejętności `Directing` / `Feedback` / `Mocny Feedback` / `Rebranding` / `A Necessary Touch` (zapis fonetyczny — D-14 b), `Nie o to chodzi` (이게 아닙니다), `Wszyscy na zbiórkę` (다들 집합 — Tłumacz); Limtochess: `Dodano Schemat {0}`, `Okruchy +{0}`, `Szanse odświeżenia`, `Ponowienia`, `Rzuty kością`, `Skórka UI` (UI 스킨), tryb `Domyślny` / `Ciemny`; osiągnięcia „Ukończ walkę z bossem Schematu N …”, przynależności wg Tłumacza (Ród Ostrza, Dom Pająków, Wskaziciel, Środkowy / Serdeczny Palec, Biuro Jutrzenka / Klin)
 - Ring / Le Fauvisme (twth): `Rwana Barwa [Rouge]`/`Rwana Barwa [Bleu]` (찢긴 색채 [루주/블뢰]), nazwy francuskie dosłowne jak w EN: `Touche Hardie` (과감한 터치), `Palette Vibrante` (강렬한 색채), `Le Fauvisme - Masque de Loup (Ensanglanté)` (야수파 - 마스크 드 루( 앙상글랑테)), `Coloriage Impulsif` (충동적인 채색), `Stronnictwo Serdecznego` (약지 소속, EN `The Ring-faction`), `Szkoła Fowizmu` (야수파, EN `School of Fauvism`/`les Fauves`), `Wygasająca Inspiracja` (떨어지는 영감), `Zablokowana Panika` (패닉 변경 불가); tagi KR `<color=#ff6000><mark color=#ff000040><b><u>…` w PL zamykane poprawnie LIFO (`</u></b></mark></color>`)
 
 ### Słowa kluczowe walki — Nakazy cd., Walpurgis 10/4/5/6/8, Hell's Chicken cd., ycgd, generyczne BattleKeywords (`Fala 2: P18`)
@@ -305,7 +422,7 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - krmatch 38: 1/223 Yi Sang, 3 Faust, 5 Don Quixote, 7 Ryōshū, 9 Meursault, 11 Hong Lu, 13 Heathcliff, 15 Ishmael, 17 Rodion, 19 Sinclair, 21 Outis, 23 Gregor, 26 Yuri, 31 Vergilius (**override krmap „Wergiliusz”** — lock P36: Vergilius 60×+ vs Wergiliusz 4×), 39 Charon, 41 Dante, 156 Samjo, 324/983 Aeng-du, 327 Jun, 351 Nelly, 441/442/443 Malkuth/Netzach/Hod, 466 Sakiewka Krwi, 530 Sancho, 574 Hohenheim, 605 Ricardo, 615 Jia Qiu, 666 Lei Heng, 690 Pijanica Nocny Wędrowiec, 872 Tiphereth, 911 Amiya, 955 Kira, 1037 Araya, 1205 Jeanne, 1253 Pwie
 - Konwencje: `N번 수감자` = `Grzesznik nr N` (2..24); `N번 수감생` (EN Sinnerling) = `Grzeszniczek nr N` (1098..1120, -반장 = `— Przewodniczący`); 뒤틀림 = `Wypaczenie` (413), 뒤틀린 X = `Wypaczony X` (161/163/165/167/169/207/1171); 환상체 = `Abnormalność` (1016/1028); 혈귀 = `Krwiołak` (450 `Łowca Krwiołaków`); 검계 = `Ród Ostrza` (lock; 323 `Członek Ródu Ostrza 1`, 1156 `Salsu Ródu Ostrza`); 철공회 = `Związek Ślusarski`; 콩콩이파 = `Gang Kongkongi` vs 콩콩파 = `Gang Kongkong` (dwa zapisy gangu); N급 해결사 = `Fikser N. Klasy` (62/112); 해결사 = Fikser
 - Imiona NPC 1:1 z EN: Ahab/Queequeg/Starbuck/Stubb/Pip, 피쿼드호 = `Pequod`, 피쿼드타운 = `Pequod Town`, 일등 항해사 = `Pierwszy Oficer` (konwencja GachaTitle), 작살잡이 = `Harpuonista`; Hindley/Linton/Catherine/Josephine/Rodzina Earnshaw/Edgar, 마왕(히)스클리프 = `Erlking Heathcliff`, Demian/Hermann/Gubo/Jia Huan/Jia Xichun/Wei/Han-ul/Hugo, Yurodiviye Captain/The Time Ripper/Wuthering Heights; Arknights: Amiya/Rhodes Island/Skadi/Kal'tsit/Doktor/Irene, 재판소 = `Inkwizycja`, Ægir/Seaborn/Faro Muerto; C7: Cesara/Alessio/Romero/Camille/Paula, 서부 섕크/츠바이 협회 = `Cinq/Zwei Assoc. West`, 북부 하나 협회 = `Hana Assoc. North` (1:1 EN), 송곳니 사냥 사무소 = `Biuro Fanghunt`, 불주먹 사무소 = `Biuro Firefist`, 이발사 = `Goliciarz`, 라만차랜드 = `La Manchaland` (lock)
-- K Corp./C4: 기술해방연합 = `Sojusz Wyzwolenia Technologii` (konwencja tlumaczenia), 기억 속 X = `Wspomniany/a X` (200/201/202/1155), 적출직 = `Ekstrakcja` (191/212), 침식직원 = `Pracownik w Erozji` (115/117) vs 침식된 혈귀 = `Skaziony Krwiołak` (550, kontekst krwiołaczy), T사 기술청 = `Biuro Techniczne T Corp.`, K사 임원진 = `Kadra Zarządzająca K Corp.`, 동백 = `Dongbaek`/동랑 = `Dongrang`/영지 = `Young-ji` (1:1 latin), 흐드러진 = `Zwiędła`/흐드러지고 있는 = `Wiądząca`
+- K Corp./C4: 기술해방연합 = `Sojusz Wyzwolenia Techniki` (LC_PL6, K17; dawniej Technologii), 기억 속 X = `Wspomniany/a X` (200/201/202/1155), 적출직 = `Ekstrakcja` (191/212), 침식직원 = `Pracownik w Erozji` (115/117) vs 침식된 혈귀 = `Skaziony Krwiołak` (550, kontekst krwiołaczy), T사 기술청 = `Biuro Techniczne T Corp.`, K사 임원진 = `Kadra Zarządzająca K Corp.`, 동백 = `Dongbaek`/동랑 = `Dongrang`/영지 = `Young-ji` (1:1 latin), 흐드러진 = `Zwiędła`/흐드러지고 있는 = `Wiądząca`
 - Miejsca/organizacje: 홍원 = `Hongyuan`, 홍원의 가주 = `Hierarcha Hongyuan`, 대관원 = `Daguanyuan` (lock), 가씨 가문 = `Rodzina Jia` (analog. Kong/Xue/Wang/Shi), 보차 세가 = `Klan Baochai`, LCE 연구팀 = `Zespół Badawczy LCE` (krmap), LCCB 과장 = `Kierownik LCCB`, 중지 작은 형님 = `Starszy Brat z The Middle`, 흑수-(P)acks = `Heishou (P)acks - Gałąź Mao/Si` (EN Branch), 엄지/중지/약지/검지 = `The Thumb/The Middle/The Ring/The Index`, 소지 = `Mały Palec` (lock krmap), 아비 = `Ojciec Zastępczy` (Nursefather), 제자 = `Uczeń` (Apprentice)
 - Niepewne (EN brak, translit/wniosek kontekstowy): 카운트(1/2/3, id 뒤틀린주인카운트N) = `Lada N` (kontekst restauracji), 세보이고싶었던 = `Chcący Być Seboyem` (68), 노움 = `Nome` (311/313/315), 외우피협회 = `Stowarzyszenie Weupi` (361..363), 보살치킨 = `Kurczak Bosala` (157) vs 은봉치킨 = `Kurczak Eunbonga` (konwencja tlumaczenia), 슈렌느 = `Szurenne` (190), 애프터팀상사 = `Firma Afterteam` (144), 감속더미 = `Manekin Spowalniający` (421), 쌍갈고리파 = `Gang Podwójnych Haków`
 - 1:1 / mirror: 381/389/391 przydomek „— tylko EN w danych gry” = `A Distant World`; 1238 EN `???` = 1:1; 1095 `!@#*%$`; 1143/1144 `■■■` (PL liczbę bloków bierze z KR, EN różna); 364/365 `Hong Lu SD`/`Rodion SD` (SD bez przekładu); 422 `Don Quixote T3`; 837/839 `SoldatoⅠⅠ/ⅠⅠⅠ` (roman unicode z KR); 667 `CapoⅠⅠⅠⅠ The Thumb`
@@ -441,7 +558,7 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 ### P56 — Dary E.G.O cz. 1 (zwrotka `P56_3b_dary_ego_cz01.md`, 560 wpisów)
 
 - Struktura wpisu: `— nazwa]`, `— opis]`, `— opis skrócony]` (KR prefix zachowany 1:1); `[X] 위력`=`Moc [X]`, `[X] 횟수`=`Licznik [X]` (dot. [Laceration]/[Vibration]/[Burst]/[Combustion]/[Sinking]/[Charge]/[Breath]); naturalne statusy wg BattleKeywords: 진동=Wstrząs, 출혈=Krwawienie, 침잠=Zatonięcie, 호흡=Oddech, 파열=Rozdarcie, 신속=Pośpiech, 속박=Spętanie, 보호=Ochrona, 오만 피해=obrażenia Pychy, 우울 피해=obrażenia Posępności, 광신=Fanatyzm, 혈찬=Krwawa Uczta, 부하=Obciążenie; '특수 출혈/진동/화상/충전/침잠'='Szczególne Krwawienie/Wstrząs/Podpalenie/Ładowanie/Zatonięcie'; konwencje: 고정 피해=obrażenia stałe, 물리 내성=Odporność na Typy Ataku, 합/최종/기본/코인 위력=Moc Starcia/Końcowa/Bazowa/Monet, 더하기/빼기 코인=moneta Plus/Minus, 보호막=Tarcza, 잃은 체력=brakujące HP, 받는 피해량=Otrzymuje/Otrzymywane Obrażenia, 흐트러짐 구간=Próg Oszołomienia, 흐트러짐 상태에서 풀려날 때=dochodzi do siebie z Oszołomienia, 강제 흐트러짐=wymuszone Oszołomienie, 환상체=Anomalie, 부위=Partia, 웨이브 첫 턴 시작 시=Na pierwszym początku tury fali, 스테이지 시작 시=Na początku spotkania, 집중 전투=walkach/potyczkach skupionych, 전투당=potyczka, 출격 인원 기준=(liczone na polu), 대기 인원=(łącznie z rezerwą), 등장 턴 제외=z pominięciem tury wejścia, 타겟팅=namierzanie, 증원=posiłki, 스킬 위력=Moc Umiejętności, 도발치=Wartość Prowokacji, [Aggro] N 증가=[Aggro] rosnące o N.
-- Frakcje w darach: Rodu Ostrza/Klanu Kurokumo/Środkowego (The Middle)/Pequodu/Yurodivy/Sojuszu Wyzwolenia Technologii (krmap 기술해방연합)/Biura MultiCrack/Korp. W (Agent 2. Klasy Korp. W)/Fanatyka Korporacji N/Krwiożerców (혈귀인)/Wuthering Heights i Rodziny Edgar/Sfory Heishou - Odgałęzienie Mao; Mentor Rodu Ostrza Meursault `[Wyłącznie dla Mentor Rodu Ostrza Meursault]`; umiejętności „Oddam Ciało” (육참)/„Łamanie Kości” (골단) z krmap; `<Krwiożerca>` = `<혈귀>`; wrogowie <Mechaniczny Amalgamat> = 기계 융화 생명체 (krmap, precedens P29).
+- Frakcje w darach: Rodu Ostrza/Klanu Kurokumo/Środkowego (The Middle)/Pequodu/Yurodivy/Sojuszu Wyzwolenia Techniki (기술해방연합, LC_PL6)/Biura MultiCrack/Korp. W (Agent 2. Klasy Korp. W)/Fanatyka Korporacji N/Krwiożerców (혈귀인)/Wuthering Heights i Rodziny Edgar/Sfory Heishou - Odgałęzienie Mao; Mentor Rodu Ostrza Meursault `[Wyłącznie dla Mentor Rodu Ostrza Meursault]`; umiejętności „Poświęcić ciało” (육참, LC_PL6)/„Łamanie Kości” (골단) z krmap; `<Krwiożerca>` = `<혈귀>`; wrogowie <Mechaniczny Amalgamat> = 기계 융화 생명체 (krmap, precedens P29).
 - Tagi 1:1 (m.in.): [Conbustion] — KR typo zachowane 2× (246/247); [SuperCoin] z infleksją „[SuperCoin]em” (302); [VibrationExplosion]/[Switch_Vibration]/[FusionVibration]/[Muckworm]/[NailPersonality]/[BloodDinner]/[EmergencyChargeForceField]/[ChargeForceField]/[ChargeLoad]/[DimensionRift]/[BurstAgility]/[VioletTakeDamageUp]/[VioletResistDown]/[AzureResistDown]/[TakeHpHealIncrease]/[TakeHpHealReduce]/[PenetrateResultUp]/[ScarletResultUp]/[SlashResultUp]/[SlashDamageUp]/[AttackDmgUp]/[AttackUp]/[DefenseUp]/[DefenseDown]/[AttackDown]/[Paralysis]/[Binding]/[Aggro]/[RequestedTarget]/[Zazen]/[Enhancement]/[Endurance]/[Agility]/[ResultReduction]/[ResultEnhancement]/[SkillPowerUp]/[PlusCoinValueUp]/[Protection]/[Bullet]; `<style="upgradeHighlight">` liczby/fragmenty 1:1, `<noparse>Zatonięciem</noparse>` (478 — KR noparse wokół naturalnego 침잠); „≥ 10” (485 — liczba z KR); ※ nota 1:1 (566/592).
 - Nazwy darów (wybór): Gorący i Soczysty Udek/Sucha Do Kości Pierś/Marynata Tango (kuchenne); Wino z Mózgu Śmietnikokraba (krmap, skrócone pod LEN 40); Zegarek Kieszonkowy : Typ L/E/Y/P (spacja wokół dwukropka per KR); Kielich Kapnących Kropli (낙수의 잔) i Drewniany Kielich (원목 술잔) z krmap P29; Rachunek za Przedpłacony Czas; Metronom/Równość/Olśnienie/Doszlifowanie/Rój Chmur/Pełnia/Plugawość/Wzniosłość/Nieugięty; Uzda+/++; Niewyklułe Żar; Wtyczka Uziem. Przeciw Owcom+; Resztki Króla; Zgaszona Lampa/Świecznik; Potwór Cieni; Kartonowe Opakowanie/Wstążka Opakowaniowa; Czarna Księga; Smutna/Wesoła Pluszowa Zabawka; Wielki Worek Prezentów/Czapka z Pomponem; Zardzewiała/Zużyta Rękojeść; Pęknięte/Połamane Ostrze/Czerwona Kita; Postrzępiony/Cienisty Kapelusz Bambusowy; Stara Szata Dopo; Srebrne/Wyblakłe Etui na Zegarek; Grawerowane/Zardzewiałe Wskazówki Zegara; Ostrzeżenie; Kalejdoskop/Zbite Okulary/Niewysłany List; Harpunowa Proteza Nogi/Lampa Gazowa Wskazująca Drogę; Sekrety Kwatermistrza (치프 버틀러의 비급서 — LEN); Lusterko Kieszonkowe; Harpun Chroniący Miasto+/++; Serce Wieloryba; Zniszczone Skrzypce+/++; Organka w Kształcie Rezydencji; Sztuka Wiązania Kamerdynera+/++; Refrakcyjna Rura Szklana; Bilet Całodniowy La Manchaland; Znak Zwycięstwa; Żarłoczny Sześcian; Maska Parady+/++; Czapka Wyposażenia Korp. W; Zestaw Agenta Porządkowego C; Krwawa Miazga, Mięsista Krew; Glaiva z Twardej Krwi; Kolba Pełnej Krwi; Zstępuje Krwisty Zapach; Odrzucona Wymiarowa Rękawica+/++; Niebieski Odłamek Gwiazdy+/++; Kupon Rabatowy na Klasę Ekonomiczną; Lody w Puszce; Wymiarowy Sztylet Typu E; Przenośna Bateria Bariery; Bateria Biogeneracyjna; Nadładowana Bateria (과충전=Nadładowanie lock); Moduł Reaktywny Serca; Serwomotory Stawów Protezy/Silnika Wieczystego; Skrystalizowana Krew; Automatyczne Stawy; Klejnot Napędzany Sercami; Sen Piekielnego Motyla+/++; Z Popiołu w Popiół+/++; Wtapiacz Ran+/++; Glif Szklanych Odłamków; Talizman Dziwnych Glifów/Wyryte Dziwne Glify; Zajączy Krok; Nieskończony Łańcuch Więzi; Sprzęt Operacji Standardowych/Ryzykownych; Karta Autoryzacji Operacji; Fałszywa Aureola+/++; Zrzuta Węża/+/++; Wzmocnione Tatuaże - Środkowy; Chlupoczący Zbiornik Paliwa; Uwięzione Czerwie; Na Zamówienie; Nawiedzone Buty; Zamrożone Krzyki; Ślad Szronu; Pisma Gwóźdź i Młot; Krwistoczerwona Grzywa; Gałązka Krzewu Pieprzowego.
 - Markup/LEN/NUM: LEN 30+1 pozycji (skróty: „przy każdym trafieniu”, „w turze trafiona”, „Każdy zyskuje”, „1 HP podczas ataku, a po jego zakończeniu”, „HP ≤ połowy”, „≥ 10”, „Wino z Mózgu Śmietnikokraba”, „Wtyczka Uziem. Przeciw Owcom+”, „Sekrety Kwatermistrza”, „Zestaw Agenta Porządkowego C”, „Sprzęt Operacji Ryzykownych”, „Efekt wyłącznie na Przydziale #6”, „Na koniec tury przy oszołomionym sojuszniku zyskuje w następnej turze [Aggro] +6 i 4 [DefenseUp]”, „Anomalie — wszystkie Partie”, „Moc 1 dla 2 losowych efektów”); NUM 209 (무작위 2개 → „dla 2 losowych efektów” — 3 wystąpienia); TAG 302 („[SuperCoinem]”→„[SuperCoin]em”); NL: KR `\n\n`/`\n` mirror 1:1, wcięcie „  - „ z KR 196; KR typo 츨혈 (623) → Krwawienia; import: przetłumaczono 560, odziedziczono powtórzeń 114, zaktualizowano adresów 674, ostrzeżeń 0.
@@ -462,7 +579,7 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 ### P59 — Dary E.G.O cz. 4 (zwrotka `P59_3b_dary_ego_cz04.md`, 455 fresh + 105 krmatch = 560 wpisów)
 
 - Kontynuacja konwencji P56–P58: KR literal tagi EN 1:1, KR naturalne statusy naturalnie; 관통=Kłucie (krmap „Umiejętności Przebicia" to odchyłka — NIE powielać); 특수 화상/출혈/진동/침잠/충전=Szczególne Podpalenie/Krwawienie/Wstrząs/Zatonięcie/Ładowanie; 진동 - 중첩=Wstrząs - Superpozycja (krmap); 중지 소속=frakcji Środkowego (NIE „Środek"), 검지 소속=Wskazującego, 약지 소속=Serdecznego, 거미집 소속=Domu Pajęczyn, 엄지 소속=Kciuka, 새벽 사무소=Biuro Świtu (Fikser Sinclair/Faust), 거미집의 검 료슈=Ostrze Domu Pajęczyn Ryōshū, 거미집 엄지 제자 히스클리프=Dom Pajęczyn: Uczeń Kciuka Heathcliff, 거미집 엄지 아비 로쟈=Dom Pajęczyn: Ojciec Kciuka Rodion; 혈귀/혈귀인=Krwiożerca/Krwiożerców, 피쿼드호 소속=załogi Pequod; 라만차랜드 실장 돈키호테=Zarządczyni La Manchalandu Don Quixote, 공주 로쟈=Księżniczka La Manchalandu Rodion, 신부 그레고르=Kapelan La Manchalandu Gregor, 이발사 오티스=Cyruliczka La Manchalandu Outis, 왕자 뫼르소=Książę La Manchalandu Meursault; 워더링하이츠=Wichrowe Wzgórza, 에드가 가문=Rodu Edgarów, 와일드헌트=Dziki Gon, „비탄하고, 애탄하며, 파탄하라"=„Zalujcie, Opłakujcie, Rozpaczajcie" (krmap); 유로지비=Jurodiwi, 시지프 소속=Sisyphe, N사 광신도=Fanatyk Korporacji N, 오트쿠튀르::르루주=Haute Couture::Le Rouge, 탈의실=Przymierzalnia; 돈키호테=Don Kichota (krmap; NIE „Don Quixote" w nowych seqach).
-- Frazy: 버림 스킬=Umiejętność Odrzucenia, 버린 스킬의 등급=Ranga odrzuconej Umiejętności, odrzuca/odrzucona Umiejętność; 기술해방연합=Sojusz Wyzwolenia Technologii; 디에치 협회=Stowarzyszenie Dieci, 섕크 협회=Stowarzyszenie Cinq; 결투 선포=Wyzwanie na Pojedynek, 점혈=Punkt Witalny, 집중 공격=Atak Skupiony; 회피 스킬 위력=Moc Umiejętności Uniku, 회피 성공=udany Unik, 교본=Podręcznik; 강제 흐트러짐=wymuszone Oszołomienie; 속박=Spętanie, 취약=Wrażliwości, 보호=Ochrona, 시술=Zabieg, 거미줄=Pajęcza Nić, 앙갚음 장부=Księga Zemsty, 탐식극(貪食棘)=Kolec Obżarstwa (貪食棘); 앞면/뒷면=Awers/Rewers; 편성 순서 N번 인격=Tożsamość przydzielona na N. pozycji; 선택지 보정=korekty wyborów; „X을 1회 발동"→„wywołuje X 1 raz" / „X을 N회 발동시키고"→„wywołuje X N razy" (krmap 27/210).
+- Frazy: 버림 스킬=Umiejętność Odrzucenia, 버린 스킬의 등급=Ranga odrzuconej Umiejętności, odrzuca/odrzucona Umiejętność; 기술해방연합=Sojusz Wyzwolenia Techniki (LC_PL6); 디에치 협회=Stowarzyszenie Dieci, 섕크 협회=Stowarzyszenie Cinq; 결투 선포=Wyzwanie na Pojedynek, 점혈=Punkt Witalny, 집중 공격=Atak Skupiony; 회피 스킬 위력=Moc Umiejętności Uniku, 회피 성공=udany Unik, 교본=Podręcznik; 강제 흐트러짐=wymuszone Oszołomienie; 속박=Spętanie, 취약=Wrażliwości, 보호=Ochrona, 시술=Zabieg, 거미줄=Pajęcza Nić, 앙갚음 장부=Księga Zemsty, 탐식극(貪食棘)=Kolec Obżarstwa (貪食棘); 앞면/뒷면=Awers/Rewers; 편성 순서 N번 인격=Tożsamość przydzielona na N. pozycji; 선택지 보정=korekty wyborów; „X을 1회 발동"→„wywołuje X 1 raz" / „X을 N회 발동시키고"→„wywołuje X N razy" (krmap 27/210).
 - `[편성 N번 인격 전용 효과]` jak P58 („[Efekt wyłącznie dla Tożsamości na Przydziale #N]"); upgradeHighlight przy `(버린 스킬의 등급 + 1)` → „(Ranga odrzuconej Umiejętności<style="upgradeHighlight"> + 1</style>)" (spacja wewnątrz, 28) vs `(버린 스킬의 등급+2)` → `<style="upgradeHighlight">+2</style>` (bez spacji, 32); `<noparse>` wokół naturalnych statusów (Szczególny Wstrząs/Zatonięcie, wzrost Obrażeń) przy tabelicach; KR „ (efekty/적전)" zachowane 1:1.
 - Konwencje opisów: „Epicentrum" (진원점, nazwa własna bez tłumaczenia), „Topfhelm" (투구 1:1), „Ognisko 10 000 Lat" (만년 화롯불 — cyfry), „Klask-Klask!" (박수 짝짝!), „Jeszcze Jedno!" (한 잔 더!), „Wiązadła Ohra" (오랏줄), „Bolus Wytrwałości" (강인환 — family X Boluses), „Miara Mrozu" (서리 온도), „Roztopiona Karta LCCB" (melted LCCB badge), „Przepustek La Manchalandu" (일반이용권, skrót LEN 40), „Zagniły Odłamek" (짓물린 파편), „Zielony Zrzut" (초록빛 허물, od „Zrzuta Węża"), „Kpiący Język" (혓바닥=Język), „Trunek z Beczki" (캐스크 스피리츠 Cask Spirits), „Dla miłujących Miasto" (도시를 사랑하는 당신을 위한), „Pierścień Maestra Zamieniony w Dzieło" (작품이 된 마에스트로 링), „Ampułka Seryjna Korporacji K" (보급형 K사 앰플), „Walizka Pinframing Korporacji N" (고정팀 가방, krmap „Pinframing"), „Porcelanowa Pluwka" (백자연적 Baekja Water Dropper), „Miecz-Laska z Tataraku" (창포검 Flagroot Cane Sword), „Niezdobiony Jelec" (민무늬 코등이 Unadorned Sword-guard), „Zgniecione Drewniane Kajdanki" (바스라진 목제 형구), „Krwawiąca Dłoń" (피 흘리는 손).
 - Markup/LEN/NUM: 2 rundy patchy per-seq (line-rewrite F(seq,"...")); LEN 29 pozycji + kontekstowe (38/70/101/137/138/153/178/187/193/196/203/213/217/220/224/272/281/312/330/349/353/393/394/415/416/417/421/439/442/446/448/490/570/598); NUM 8 (196 dokończenia uciętego KR „…wliczając Szczególne Zatonięcie… · Umiejętności monety Minus…"; 312 „2 razy więcej" za „2배"; 330/349/353 „1 wywołanie"; 490/495 dokończenie uciętego KR; 598 „1 sojusznika"; 552 krmatch „trzy" → NUM_WORDS); NL mirror 1:1; import: przetłumaczono 560, odziedziczono powtórzeń 52, zaktualizowano adresów 612, ostrzeżeń 0 (adresy w `tlumaczenie/pliki/EGOgift_MirrorDungeon.json`).
@@ -727,6 +844,41 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - **Kluczowe kanony (KR → PL):** 굴절 출혈 부과 = Nakłada Załamane Krwawienie (wzorzec „Nakłada X" dla „Apply X"); statusy załamane = Załamane Krwawienie/Podpalenie/Rozdarcie/Zatonięcie/Wstrząs/Ładowanie; „It Shall …" (옥죄이니, 쥘지어다, 꿰뚫을지니, 지나칠지니, 천천히 스며들지니, 모든 것을 경멸할지어다) = Skuje / Uściska / Przebijie / Ominie / Powoli Wsiąknie / I Wszystkim Pogardzi; 목화 = Bawełna (Zalewająca/Pokrywająca/Rozkwitająca/Rozsypująca Się/Nasiąknięta/Czerwono Ubarwiona — krmap); 주인님 = Pan (Portret Pana, Mój Pan, Panie...?, Ach, Panie…); 잔상 = Powidło (Dostrzeżenie Powidła Portretu); 나생 = Splątany Żywot (krmap skill '나생 - 회귀') → Butterfly of Entangled Lives = Motyl Splątanego Żywotu; ::Imago zostaje (polskie „imago" = entomologia), ::고치 = ::Poczwarka, ::과거/현재/미래 = ::Przeszłość/Teraźniejszość/Przyszłość; 인어 = Syrena (krmap proza); 피주머니 = Worek Krwi; 혈귀 = Krwiożerca; 행렬 = Parada (Bolesna/Szczęśliwa/Wesoła/Tylna); 쌍갈고리 해적단 = Piraci Podwójnego Haka, 부선장 = Pierwszy Oficer (krmap); 피쿼드타운 = Miasteczko Pequod (krmap); 흑운회 = Klan Kurokumo, 조직원 = Członek/Członkini; 버틀러 = Kamerdyner (Ród Edgarów / Wichrowe Wzgórza — krmap); 해결사 = Fikser; 송곳니 사냥 사무소 = Biuro Łowców Kłów (⚠ krmap karta ID ma 'Biuro Fanghunt' — ujednolicić); 약지 = Serdeczny, 검지 = Wskazujący, 소지 = Mały Palec, 아비 = Ojciec (Ojciec Wskazującego / Ojciec Małego Palca — krmap); 약지 제자 = Uczennica Serdecznego; 심연 = Otchłań (Odsłonięta); 창백한 = Blada (krmap 'Blady Szum'); 굴레 = Uzda (krmap exact); 불씨 = Ognik; 죄악 = Grzech (Rozkwitłe Grzechy, Załamany Grzech); 홍염나방 = Ćma Szkarłatnego Płomienia (ThreadDungeon), 홍염 = Szkarłatny Płomień; 매화침 = Klin Pogrzebania Kwiatów (krmap 매화첨[埋花櫼]); 꿈꾸는 전기양 = Śniąca Elektryczna Owca (krmap exact; ⚠ base Enemies miał 'Marząca' — przy redo canto-5 ujednolicić do 'Śniąca'); 이발사 = Fryzjer (krmap karta); 응룡 = Yinglong (krmap); T Corp. Class 3 Collector = Zbieracz 3. Klasy T Corp. (base kanon 'Wyobrażony Zbieracz 3. Klasy'); Old G Corp. Head Manager = Były Szef Wydziału G Corp. (base kanon); Der Fluchschütze = Strzelec Przeklętej Kuli (base kanon).
 - **Wyjątki celowe:** NOTHING TO SEE HERE / LOOK AWAY! = dev-placeholder (KR '나오면 안되는 텍스트' = „tekst, który nie powinien się pojawić") — zostaje EN; Generator (발전기) = PL identyczne — zostaje stub (bez origin-ai); 'Refracted Distorted Hohenheim' — 왜곡/Distorted kanon EN-literal; 'Refracted Clover' — 클로버 fonetyka → Latin; 'Refracted Hongyu, the Crimson Jade [紅玉]' — 홍옥 fonetyka chiń. 紅玉 → „Załamany Hongyu, Szkarłatny Jadeit [紅玉]"; Dulcinea → Dulcynea wg krmap (⚠ base 'Dulcinea' w Enemies-a1c7p2/3 nadal EN — ujednolicić przy redo tamtych partii); Peccatulum = marka łac. + gatunek PL (Załamane Peccatulum Zazdrości/Gniewu/Posępności/Lenistwa; z '?'/'??' zachowane).
 - **Do ujednolicenia w przyszłych przebiegach:** 'Marząca'→'Śniąca Elektryczna Owca'; 'Biuro Fanghunt'→'Biuro Łowców Kłów'; 'Sakiewka Krwi' (krmap exact) vs 'Worek Krwi' (desc) — przyjęto Worek Krwi; base 'Dulcinea', 'Peccatulum Invidiae' (Enemies-a1c971) i inne base-1:1 poza kategoriami P84 — kolejne redo wg zasady.
+
+### K21–K23 (2026-12-10) — formy Tłumacza z LC_PL7–LC_PL9 (obowiązują w tekstach AI, z odmianą)
+
+| KR | EN | PL (Tłumacz) | Uwagi |
+|---|---|---|---|
+| 혈귀 | Bloodfiend | Krwiopijca (Krwiopijcy, Krwiopijców) | wielką literą; nie „Krwiożerca” (K21, K23) |
+| 권속 | Kindred | krewniak / krewniaczka | „wyższy krewniak”, „Siódmy krewniak”, 제N권속 = „N-ty krewniak” (K21, K23) |
+| 피주머니 | Bloodbag | Bukłak Krwi / Bukłak | nie „Bloodbag”, nie „Wornik Krwi” (K23) |
+| 피바구니 | Bloodbaskets | Koszyki Krwi | brak formy Tłumacza — gra słów z „Bukłaki Krwi” (K23) |
+| 혈족 | — | Ród Krwi | „Opiekunka Rodu Krwi” |
+| 중지 / 약지 | Middle / Ring | Środkowy / Serdeczny Palec | tagi Tożsamości (K21) |
+| 에이해브 / 퀴케그 | Ahab / Queequeg | Ahab / Queequeg | nieodmienne (K22) |
+| 라만차랜드 | La Manchaland | La Manchaland | rodzaj męski, odmiana („La Manchalandu”) |
+
+### B05 / K24 (2026-12-10) — aktualizacja 27283367: formy Tłumacza i nowe wybory AI
+
+Formy Tłumacza (sprawdzone po KR w magazynie, obowiązują z odmianą): 사화정 Shi Huazhen, 사사정 Shi Sijing, 왕청산 Wang Qingshan, 설반 Xue Pan, 자공 Zigong, 웨이 씨 pan Wei, 취수야객 Nocny Wędrowiec Pijanej Dłoni, 홍원 군주 Władca Hongyuan, 흑수군주 Władca Heishou, 가씨 가문 Ród Jia, 가주 후보 Kandydat na głowę rodu, 질투 죄종 Peccatulum Invidiae, 세븐 협회 Stowarzyszenie Seven, 흑수 - 오 필두 Wataha Heishou - Przodownik Gałęzi Wu (w tytułach Tożsamości z `\n` po „-”), 취기 Upojenie, 무음/무형/무념 Bez dźwięku / bez formy / bez myśli, 적춘 Szkarłatna wiosna, 절차탁춘 Wiosenne szlify, 역린 Odwrócona Łuska, 매화첨 Klin Grzebiący Kwiaty (nie „Klin Pogrzebania Kwiatów”), 진노 Grzmiący gniew, 신체관극 Teatr Ciał, 신구인회 Nowe Koło Dziewięciu, 시지프 백화점 Dom Towarowy Sisyphe, 경험 통조림 konserwy z doświadczeniem, 뒤틀림 Zniekształcenie, 미아 보호실 Punkt Zagubionych Dzieci, 동부십검 Dziesięć Ostrzy Wschodu, 큰 형님 Wielki brat, 집사 kamerdyner.
+
+| KR | EN | PL (AI, B05/K24) | Uwagi |
+|---|---|---|---|
+| 흑수 - 사 필두 | Heishou Pack - Si Branch Adept | Wataha Heishou - Przodownik Gałęzi Si | wzorem tytułów Tłumacza |
+| 사모[巳募] | — | Wężowy Zaciąg [巳募] | umiejętność Meursaulta |
+| 절사교살 / 패사절명사난 | Garroting Serpentcoil / Headserpent's Mortal Flurry | Duszący splot węża / Śmiertelna nawała Głowy Węży | |
+| 패사암야 | — | Głowa Węży w Mroku Nocy | |
+| 취영보 / 진 - 진진종참 | Drunken Shadowwalking / Ultimate True Decapitation Deathblow | Pijany Krok Cienia / Prawdziwe - Ostateczne ścięcie | 진진종참 = „Ostateczne ścięcie” (Tłumacz) |
+| 취수낭랑 | Plastered Sleep, Unrestrained Ripples | Pijacki sen, rozkołysane fale | forma Tłumacza |
+| 오혈루 | Tarnished Bloodtears | Skażone Krwawe Łzy | status; E.G.O 오혈읍루 = „Łzy Skażonej Krwi” (Tłumacz) |
+| 주살 / 파주 / 용취 | — | Obrzęd Śmierci / Zgubny Toast / Smocze Zawłaszczenie | |
+| <동부> / <보필하는 자> / <통치하는 자> | East / Those Who Attend / Those Who Govern | Wschód / Ci, Którzy Służą / Ci, Którzy Władają | tagi Tożsamości |
+| 놀이패 | tile | żeton | |
+| 경멸하고, 경외하라 | — | Gardź i czcij | skórka; [외형 투영] = [Fasadowe] |
+| 자살 자판기 / 시지프형 | Suicide Vending Machine / Sisyphe Penalty | Samobójczy Automat / Kara Sisyphe | jak we wcześniejszych tekstach AI |
+| 지·용·인 기초 입문서 | Intro to Zhi, Yong, Ren | Wstęp do Zhi, Yong, Ren | nazwa przedmiotu z magazynu (nie „Wprowadzenie…”) |
+| 늙은 집사 / 사대정 / 가람대 (대원) | Old Steward / Shi Dazhen / Jialan Guard(s) | Stary kamerdyner / Shi Dazhen / Straż Jialan (Strażnik Jialan) | mówcy K24 |
+| 쓰안커 / 후 / 펑 | — | Si An Ke / Hu / Peng | ProjectGSSpeech |
 
 ## 4. Twarde reguły techniczne walidatora (`tools/import_zwrotki.py --ai`)
 

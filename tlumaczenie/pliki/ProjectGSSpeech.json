@@ -1,0 +1,946 @@
+{
+  "entries": {
+    "dataList[id=project_gs_speech_chat_1].content": {
+      "pl": "Kiedy byłam mała, jednym z moich nauczycieli był starzec z siwą brodą. Czasem, kiedy rozwiązałam wszystko dobrze, dawał mi cukierek cynamonowy, ale nie chciało mi się go jeść, więc chowałam go pod poduszkę. Był strasznie rozmiękły i niedobry. Ale ostatnio… czasem przypomina mi się ten smak.",
+      "kr_sha256": "7dd93ae2ceade520fb2178ba3ffc0c6505b86a192f15b5aae99fdddd0621b580",
+      "en_sha256": "7ff70789d8653554e107ac2e76698e7c8e2b1aa80d080a7a45c58b5a8a8d3f3f",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_chat_2].content": {
+      "pl": "Ciekawe, jak to jest w prawdziwej szkole? …A, nie mówię, że teraz jest źle.",
+      "kr_sha256": "be70feaff54edff450ebde431e50f8e90162dc5a5a0d67d660411e7b45267477",
+      "en_sha256": "a4bad60c5c673e07a5452edeffd715ec7eb084165a2db8aa1140fa22489de89c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_chat_3].content": {
+      "pl": "Jak zajęcia się skończą, ruszacie do następnego celu, nie? A… Jakie znowu „szkoda”?! Pytam tylko, kiedy wreszcie wyniosą się te pluskwy! Nic więcej!",
+      "kr_sha256": "82a10fc7955ff38436f5cfe24031c7d4b70f9237b5d5b2950c890630afe8f7e4",
+      "en_sha256": "04140256eebb511eb7990bfdfeeb120d9e642c7a8cbc5f7b1a5ce14c03d5ae7b",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_condition_forced_lowest].content": {
+      "pl": "…Nie mam nastroju na zajęcia.",
+      "kr_sha256": "bde2737790f8353ec508dd610241634c6ef0551c66128786000f48a52b1b0180",
+      "en_sha256": "f099492a594765746e644f20e40a997df29ae0992422262f8839cfcd801c2b5c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_condition_highest].content": {
+      "pl": "W głowie mam jasno…! Chyba dobrze mi się będzie skupiać.",
+      "kr_sha256": "e6b06c53716d374fab78c44d71b795bf66511d5a43e540697c2c469675e5c9d4",
+      "en_sha256": "3b51584876933ea86d886b3d0b2472a7c44cc7558d0c2fb1ad9c84db73d12ab7",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_condition_low].content": {
+      "pl": "Trochę jestem zmęczona… Szybciutko to zróbmy.",
+      "kr_sha256": "aa001f92235e9def85b72022f034aa5c4753b791fa212505aa0e12562270579e",
+      "en_sha256": "6c435b951b07348533f452268613278da76051a536782a784aaae0cbe87b61b5",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_condition_lowest].content": {
+      "pl": "…Muszę?",
+      "kr_sha256": "681b29292f84c986c26d8d8e84f70be8a180405c04e68c1d9359f37b5cfcb0b0",
+      "en_sha256": "5fd392ef4e6de3f1dc23f60d0601156c201e1311e64856ed2f7005d9c5fb51b0",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_condition_medium].content": {
+      "pl": "Co dziś na zajęciach?",
+      "kr_sha256": "57ac6c1af9a66eeab5a473894749aff0fb83d4a464c47710e3d283bb35273a2f",
+      "en_sha256": "bf33f6c37aa9c6091bcb7e996c7c9a2e98c527cd1ddc293e1e6e87f214a5c7e6",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_continuous_click].content": {
+      "pl": "Ej! Przestań mi się naprzykrzać! Nauczyciel nie powinien zachowywać się jak nauczyciel?!",
+      "kr_sha256": "5186aec5f5b8ae90bd003671a5baeca9331ed32d98ce1e03b3991155ecea77a7",
+      "en_sha256": "43fd4a6438f58457cec3c29846ae7bcbfe0e6d071af8f65c8491b78359662e2d",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_10_critical_failure].content": {
+      "pl": "Wydało się… Ech.",
+      "kr_sha256": "1516d9ae3a027c6bbecd01814716ee87a032467d86106ee26c577805a8a3b379",
+      "en_sha256": "d62869144cf54662babf492b5c5c86352be83794e301a67b40e94183cd71258f",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_10_critical_success].content": {
+      "pl": "To… Hu, Hu!",
+      "kr_sha256": "02ec37c20d2662f3e599c09d42b4f87bd1980d1513b1e79a22edeb5475a4aa6c",
+      "en_sha256": "e7881c1729cc9924cf119e8b7fe0639f78ce4611da264f99ac713b196acad183",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_10_failure].content": {
+      "pl": "Hu, hu… Hę?! To jest Peng?!",
+      "kr_sha256": "f2d6e01a6c1bab636a5a3b64caf6bca50ef5aff9808112ae7a21a2d81bef60f9",
+      "en_sha256": "4b18602a8d426c67bc167941936b741bce12822f82bc74232650f10d5464cda9",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_10_normal].content": {
+      "pl": "Jak odrzucę za trzy kolejki…!",
+      "kr_sha256": "5a2a97941839da02dffd3791a921cbc5e4db461adfa35a24dd8e8bdc8a873081",
+      "en_sha256": "a91c75ba2f7e30df29a602ec53fe9371c496c64086c0dd7750c53944591443a4",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_10_success].content": {
+      "pl": "…Dobra, udało się uniknąć!",
+      "kr_sha256": "bd918125342f934be3038209e1ab9cb756e08a0652ee633056a06fd0c40fb712",
+      "en_sha256": "dc1746bc48ef60de04aca077bbd6484891e0f3ca4769061b8654b9c4c720842a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_11_critical_failure].content": {
+      "pl": "O?! P-przepraszam…!",
+      "kr_sha256": "cbbb03102756a6ed51244da87eeef9ee60b429fc861072b1bb8b37e9d7fadd6c",
+      "en_sha256": "83f176f190b3f0c25c8a37f861d5a68945a2d2432648f41b19238d9b15048ca5",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_11_critical_success].content": {
+      "pl": "Hmf, spróbujemy?",
+      "kr_sha256": "c15da43bbdc1ff572dc77ca20e384295ca7cdf7aa57494ce6f147c7dbc3d9cc6",
+      "en_sha256": "0a9add2583a1d0613fa75069efa8a46274c96691cab624ed7ac95649e9ae1e40",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_11_failure].content": {
+      "pl": "R-ręce zaraz mi odpadną.",
+      "kr_sha256": "c6877943bb7c0871c5263cfdfa5a32b8653e92a78f5e80de339bef6e61829267",
+      "en_sha256": "2e55d1edcc644f26b25f4fae058e2de2345ea989439976935e18dfe7237500f4",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_11_normal].content": {
+      "pl": "Nieźle.",
+      "kr_sha256": "f6728381fd758d1e9a77a0b5ab058b45a9b963ad3ea5c3a40a1ca1eae90be3d7",
+      "en_sha256": "60ada5c8bf80085a5b02f3fd319c9b4041af67294878f788bca2a02656eb5041",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_11_success].content": {
+      "pl": "Ha!",
+      "kr_sha256": "1650cd1ed3aea88bd95c5695b51ee44f22aeab3700623e48aa66cb96f3d1d400",
+      "en_sha256": "10124a1801c039aab8e1f940ac8582d56bb31c7d8dcfd5fdebf37395057ab32f",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_12_critical_failure].content": {
+      "pl": "Nie ma zakąshki~?",
+      "kr_sha256": "1bdb8d2c383dbc4deaffada597da7091aaf43dc1eae5d711c63ba920ef45cf58",
+      "en_sha256": "08d468f9581ecb2e0d84dffd91a6e8652bb7e5da79dcc1df0b13582a40a643c9",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_12_critical_success].content": {
+      "pl": "…Fuu.",
+      "kr_sha256": "9ff1d5865f4b5b3b0af706defc804944b198078d715df649528394da7b383cd0",
+      "en_sha256": "6d25fbe12e073e0c9df75f10796eacda131bd67f376f9a70898979fe8feeae00",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_12_failure].content": {
+      "pl": "Ech… kha, kha!",
+      "kr_sha256": "066009f6ed1cbaee21ae80693318eadd7a795f77529822cece07f0b9612dae8f",
+      "en_sha256": "95a42305ca9eee456a82d016d58e5e60caa7e0627b7bd1f22282eae21ee7fe16",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_12_normal].content": {
+      "pl": "Chyba łapię…",
+      "kr_sha256": "2727f38e0d815e094748529aa9011ec4141e2f499bec410b682e73d6ed8bd649",
+      "en_sha256": "c5fd55298d84eee6429f99d83ea0350cb78591284925e533553d87db02be9bed",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_12_success].content": {
+      "pl": "…Bez formy.",
+      "kr_sha256": "b23f8ffeed93f7a1524b81b2e4719c9750d33bf41fc7ec6eec55ab784092251c",
+      "en_sha256": "058fd55c7c7c54262385c99737ab8838fc6224b2f630f4cb409fde4be854c16b",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_1_critical_failure].content": {
+      "pl": "Kto to… jest…",
+      "kr_sha256": "dd315aaa8fada130b29f29705783dc6c4a5b0e91a7d2338655c90d414e936410",
+      "en_sha256": "e6da7e6bf6ccb846f1f0dbd0e890f61ebf645385280d9b944191e9ef35774ade",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_1_critical_success].content": {
+      "pl": "Już nie będę odwracać wzroku.",
+      "kr_sha256": "77fa12660c87346cbc3e27e661fccce5fcf9a5ba786796e2e8bc927415b02188",
+      "en_sha256": "fb36672506d661d27d7c354b62b1a685f9b84b4484a9b17a3a82a992eb017b07",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_1_failure].content": {
+      "pl": "…Tak niby wyglądam?",
+      "kr_sha256": "33e9d26c782f9a832749a69fa7a48eba47378a979e6367b9b5a720f268c95ebb",
+      "en_sha256": "00919aaec2af6cd5a0f9186f47faa88adf06cf2e2ca5c1fec52894dcba938176",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_1_normal].content": {
+      "pl": "Kiedyś tak było…",
+      "kr_sha256": "2895b622f235ea8b38d79deb2d10d2f7c57ed229ff44c4c06eb7b08c4ad361f1",
+      "en_sha256": "71ac55bb17548fecb7ff4061a10f46bdef7d79ca89b30a90e2b4c3bf3b6f15b1",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_1_success].content": {
+      "pl": "Tak, trzeba mówić, co się myśli.",
+      "kr_sha256": "e681fab355723448746a8320b42ee80b37ddf3670606d8f289e40cc6414d16e6",
+      "en_sha256": "9726eba4aff2d73a9acfbb23ecd1f5e17c16be59736b86ea95ddd25ccab0f714",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_2_critical_failure].content": {
+      "pl": "Co to ma znaczyć…",
+      "kr_sha256": "f59c4a8fec04eaf5dcf6454496f10f03790085b884c0805d592e43d74f574fe1",
+      "en_sha256": "3cb58bb2e2044deccbec9a73aebad6071b5f6d994d07f914338398b763de03e5",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_2_critical_success].content": {
+      "pl": "To naprawdę działa?!",
+      "kr_sha256": "88d8d6b0a80cbb781bc86556887bc4894784324a2311557ab16f955f153812e2",
+      "en_sha256": "346af75952afabd776bd1bd1728be303ecd314b3a7ee13c438fb2d8c3da6c44a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_2_failure].content": {
+      "pl": "Muszę jeszcze raz popatrzeć.",
+      "kr_sha256": "d4eea70647c7ef8030c06b19bdeaeea8e8e17a12bcb9dd9b90dde895ae06f09f",
+      "en_sha256": "88285484e99078f700cd42d665bb710381340d9479f10c0779df3080af16f352",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_2_normal].content": {
+      "pl": "Hmm, chyba rozumiem.",
+      "kr_sha256": "1983ad2c518222b16fef76b27f88e82c014629e865bcdbe3c3201679c6b9ccf8",
+      "en_sha256": "9082d4ce3b5af53f5c335ab60549596bd11c0383e9fdc90f730f68b84375803e",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_2_success].content": {
+      "pl": "A więc to tak działa.",
+      "kr_sha256": "b29d48a9c1c1920d2f6fd6f1d981ba9949040945999f5daddd18f9081ee16ec2",
+      "en_sha256": "af7ba44ebbebdaee1cc65cd002df1445a89fc57146ff305d54112e0de73f0415",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_3_critical_failure].content": {
+      "pl": "Co to, bajeczka dla dzieci?",
+      "kr_sha256": "86846a102553c5395428582e1bb2e0a6fcf7df8ffc157f4da21595d9e7ae9d39",
+      "en_sha256": "9068b1465b7c0453045cd08a85f6f1d9bb89cc4fa8940b6ba21eae53bd856aad",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_3_critical_success].content": {
+      "pl": "Fantazja!",
+      "kr_sha256": "1dff452872dc238420dfccfd2373232a2f6fc07a23e014c0dc429e41979381c2",
+      "en_sha256": "38d7de2f8b6dec2301eba9a9823f9a3bc0603612829fc4edb54faed413c77773",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_3_failure].content": {
+      "pl": "No, nie wszystko może być ciekawe.",
+      "kr_sha256": "1391b8484d8b8b60e2a16419545fd9de8f04bb36ccdd73d0dcaf887fe7df12e4",
+      "en_sha256": "867d1b74c1db5978f891ead56fb59b033ea80904b9ac603e2e8d2b9ade758eba",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_3_normal].content": {
+      "pl": "A więc dlatego…",
+      "kr_sha256": "25c81c9cd816033ed1269964e3ff6f893fcf401f810ac2446d2dec91309b514a",
+      "en_sha256": "30035dc96436d66f12d30785a9fef4658962a6922f40a8212d864c9b16a9d635",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_3_success].content": {
+      "pl": "Kto przerywa w takim momencie!",
+      "kr_sha256": "91e41ea762e292ae38d5e484d1e46af9ac7b0885deb134ba5407996204418e45",
+      "en_sha256": "9fb34b0c7e0981bdf46b3f66bef95700ef1a35f9c1e333e1293e2be3669dea58",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_4_critical_failure].content": {
+      "pl": "Lepiej było iść na spacer.",
+      "kr_sha256": "8a649c79603addc4e1140e0b8a4348d7a34ed914e7bda3e428db7292256b8481",
+      "en_sha256": "396bebeb2af7fd728ce871f8d41a93e4ca3191c5ec4b64c4e3151df131b73b2a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_4_critical_success].content": {
+      "pl": "Tak, to była niezapomniana przygoda.",
+      "kr_sha256": "c4debd4932c5002c58bcc53b30e8168f5973993b6e520b2b6d59402c86d5b6d5",
+      "en_sha256": "132224d627e279146590cc13620c837e58b1658d95b74b8a52df3876000492df",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_4_failure].content": {
+      "pl": "Co jest! Czemu to tu wyskakuje!",
+      "kr_sha256": "4570b0d3c844288f2cdbdc78efe36c9acbc932728edd5d7d2067081af123d2d6",
+      "en_sha256": "94949f2ff8163677188e57366a129fe9a61d16099d98fde1ed6e46e90c2d7da2",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_4_normal].content": {
+      "pl": "Ekhm… Nieźle.",
+      "kr_sha256": "0245c9d9e21653ef6199eebf00e8e2c78f91867e7542d9f64f98c61afa38d46a",
+      "en_sha256": "54353d6d9db32991649e55f29d56180a7c354370006158b812ec8738216d392c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_4_success].content": {
+      "pl": "…! Jest! Test zaliczony!",
+      "kr_sha256": "1ee55ca5b0756ec46e040f85a96341b101e0c8513e9a67f2c256ff0339c77f0a",
+      "en_sha256": "216eeb7dd4ac7a939e9abe56a63f42c4e63af1ac42384f43d968656c1b19d5bc",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_5_critical_failure].content": {
+      "pl": "…Wcale nie płaczę.",
+      "kr_sha256": "08869d44c7e45662c8a5e340c89d56e0a4cb5024119c385a852db47c9515f3f8",
+      "en_sha256": "ceac6dd50aadea7a217b51626a5b194afc63996c6869a3a15b0568f8ff84c770",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_5_critical_success].content": {
+      "pl": "Teraz rozumiem.",
+      "kr_sha256": "825a6858c67d89a5209d3f47788e8d8e9a66dfa9b21d1bbe14c6960efe680f91",
+      "en_sha256": "dba103c8e8bb0706b5532f26bbff25e27848c56452426e6c860abee26d2799e5",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_5_failure].content": {
+      "pl": "Co? Jak można jeść coś takiego?",
+      "kr_sha256": "3e1aa714f987f832dce1d1305ee01c683504edb423536408a8b3bbb6b4a5a5e7",
+      "en_sha256": "9320b0e23bfcabce54e06dab40dd5e5ac8b4a8f6c84c0adbfcc27e20225c1932",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_5_normal].content": {
+      "pl": "Co należało zrobić…",
+      "kr_sha256": "4c4fe07c7e537a5ed2d5b4465f09fa2bd393dd0bddce847b52d1159a524effd8",
+      "en_sha256": "03c539eae0b23f221ba7063dfa9764fd1c7612a2ba38a0f1a49360a53e040f97",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_5_success].content": {
+      "pl": "Muszę dobrze to rozważyć.",
+      "kr_sha256": "185c9eb72e725f75928e525d439e50b96ac30c449e06c39283af561c7cd2e845",
+      "en_sha256": "46811846c9bffcfc8c7a45f55ef886abaf1a231c9abe41a93c6fc5a7fd404b3c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_6_critical_failure].content": {
+      "pl": "Jak to niby odgadnąć…",
+      "kr_sha256": "cffeabc6da15c29d11dc55a94f1d48abe324f605b73ba54094d5962a688ed72b",
+      "en_sha256": "5cd3d118ffbf39fc619ba303127ff6b401655776b3bf48c943fdc8f15d5a8099",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_6_critical_success].content": {
+      "pl": "To akurat oczywiste.",
+      "kr_sha256": "a9517e8eb9290f5ec26df915bd3710b9161ca19bd19d56b5132378a31681d549",
+      "en_sha256": "a0d7f1515539fba7cdba89d2c4e457b916d3491f31be275d4417dc73e77e62e9",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_6_failure].content": {
+      "pl": "Niby wiem, a nie wiem…",
+      "kr_sha256": "65c18d236e3bc9d1e58d9b186e190a41a5c2eacaeb1d9694bc5e6bfe1a43b580",
+      "en_sha256": "5164df6066559779859d86b098aa60f0db117c94b57fc08106413f4e728173cc",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_6_normal].content": {
+      "pl": "Dwa… nie, trzy zmieszane?",
+      "kr_sha256": "c7b9d2f1bea680fadc4398ecc72810cdef35d3d78d3db040dee819a5c2462d8d",
+      "en_sha256": "87a753493a82ead2a6362c96ee440dbd09aa0aaca737ef6feaa053e941fadf25",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_6_success].content": {
+      "pl": "Było dość trudne.",
+      "kr_sha256": "13e5ff0b34d178250ba6aefecb4458b746f8282c03b8a498658f1c861865377b",
+      "en_sha256": "f8a3871f751a930800601680d87e96adf76f8f065d22cf9391ce79f6a5a6c2fa",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_7_critical_failure].content": {
+      "pl": "Ej!!! Po co ty takie rzeczy pamiętasz!",
+      "kr_sha256": "b317ad985ced513feada53411c0c8ca9aed3a8ba9dfc86e305791ad0d7751a23",
+      "en_sha256": "e7685a8d6b0ed2992005b9c1e103f1f2759b19803b39bf54949443adb7a4a6ea",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_7_critical_success].content": {
+      "pl": "…Mhm.",
+      "kr_sha256": "bb8142f2ae6f18e9bbd957bdc5f323254e55f35cd3ec0aa275e3b2e61831fcea",
+      "en_sha256": "cd5e900cf3cd3fdd6d14c3cc19aec444dac675033d3fbef679e78b8e504ea71a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_7_failure].content": {
+      "pl": "Co? Naprawdę?",
+      "kr_sha256": "55c00ab66340aea4ca930836f1883ca1297bd52939d05fbd90e04dc4521e3b12",
+      "en_sha256": "32116ef145505d207b86b53447c835439e5cb0c594a126f7404a98e73bd04904",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_7_normal].content": {
+      "pl": "Teraz już jakoś idzie.",
+      "kr_sha256": "40e267ec11576fe94874e8d21595ff81fee516d498ac00e5edd6a79487b782f3",
+      "en_sha256": "33cfdb82d033ca089c285ee6e8b31c6aa7d62920ae3818d397b91841ca7fb146",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_7_success].content": {
+      "pl": "…Fuu, udało się.",
+      "kr_sha256": "081e026d524618b81021c46f0cc7e5e0ea262ec27511be024dbfdd1fa373e668",
+      "en_sha256": "4739b6e796f40f255f78b0019ec10ed83d76e7042a0df7d177b5dc262aba51c5",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_8_critical_failure].content": {
+      "pl": "…To było głupie.",
+      "kr_sha256": "d66d1fa7dc07c9a47a015e2fc2fbcb34590d1dd3fce40788a7b0c33d750a7388",
+      "en_sha256": "f009a2ec9f18bb0c5c01dd3ba44735b0c054c396c8043be74fd01377c2f8a5bf",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_8_critical_success].content": {
+      "pl": "He, he. Widziałeś tę minę?",
+      "kr_sha256": "5e3eb2fa6883f307b5840df04644f62ea88508f80905b7d48ce10f83f67c5706",
+      "en_sha256": "4d7906abba25af7e6ae479cfe03a85e01140c53fb27fb980cb6e8e0462852e9f",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_8_failure].content": {
+      "pl": "…Aż tak?",
+      "kr_sha256": "d851ff850c165013ed2a4328660871ca790316c6e10ce8eaad4a150b1ca293ac",
+      "en_sha256": "7fd7806b054b5a78eddfbd343f552adcc1e4f1bc6d5579832cace9a03a248281",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_8_normal].content": {
+      "pl": "Ale co mieliśmy zdobyć, to zdobyliśmy.",
+      "kr_sha256": "238bd9584e65046cde02bc4f9c0dcc0ca1b170b35ac88b143fbe9c55147d19fd",
+      "en_sha256": "c3397bed69147549412b258a37714cf9d2dba8f7a29a5eb42c51b4fe11122d46",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_8_success].content": {
+      "pl": "Tyle chyba wystarczy.",
+      "kr_sha256": "d252098886cadee116f036f9bff6eaf6e930aa60f0059f01da1ba07ad039457f",
+      "en_sha256": "15175e8b0dd2cc85885c6af5427196e53a08773a41e85c904d19c74e28e078ad",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_9_critical_failure].content": {
+      "pl": "C-co jest złego w dżdżownicy!",
+      "kr_sha256": "007d5af47e1a76633b35c7e29962b842a878f503f3c68ce9855baa1cb2698a20",
+      "en_sha256": "f45e3183c0752a2300972efc6b77cceba24479c56b9e5c282912286cb6c61c0d",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_9_critical_success].content": {
+      "pl": "Tak, zajęcia zaliczone!",
+      "kr_sha256": "26ccbb1ba2cd5d6af4de25060bdf0c415f0ab015f6122907a656be713ef9f084",
+      "en_sha256": "a90add8049caefbf9aa452c0780cd65842b03a486d17f0ceef59050fb29257a2",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_9_failure].content": {
+      "pl": "Ty… się nie męczysz…?",
+      "kr_sha256": "59df58d652f3d2d900a79747c55966595e8650e6731334684a725c7f2f65b6df",
+      "en_sha256": "486d2e199ddfac58458a29b1154372e4d8596526975413196150375f82254254",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_9_normal].content": {
+      "pl": "Tym się zajmie głowa ro… znaczy, starsza siostra…",
+      "kr_sha256": "80b00d797d937784dba4e9817b6e9785d13abe0ec42955aea0703b1731a79dcb",
+      "en_sha256": "f947bc39e5274b987509898c6a4b9be10448b3bdd6297e064afce2a586737936",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_result_9_success].content": {
+      "pl": "Też kiedyś taka byłam.",
+      "kr_sha256": "e3772da81e0bde133c6cbb56ba3b93f0978dd52440f4aad40df5320c8d9a794b",
+      "en_sha256": "0546be0f07946bc06f88282f7465123d7df5f3f4d8d9f6b9a67b30398c71ef6a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_start_1].content": {
+      "pl": "Zaczynajmy.",
+      "kr_sha256": "95539cab44bde5b3b0d97d93a7cd03cc39b155702c6db0334ef82ad1c7017252",
+      "en_sha256": "ae4d1030ef2fa1d68ab168a4119f030bd2cc86063f605e671844623608aa43b0",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_start_2].content": {
+      "pl": "Co robisz? Idę pierwsza, tak?",
+      "kr_sha256": "f9ff6c0b6d7afba96d04323116dd73252922ef705b38321f4855b7029f67d4a7",
+      "en_sha256": "b48f09cf4dae65f2c319d149a297aa43a761e282b2bc8ae7dba9405d968c7ba2",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_lesson_start_3].content": {
+      "pl": "…Gotowa.",
+      "kr_sha256": "66be19e4b04cae60c949bafc08e32d36c2a4b646309f3aa2d41aafc2eab7c494",
+      "en_sha256": "382875ea785e07bf6e52515a2f63829b6fa073cd78253baab5c95ecd20f0a81c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_middle_test_start].content": {
+      "pl": "…Teraz czas to udowodnić.",
+      "kr_sha256": "87e76031700cbc058c8fcb6ad37108c142e32516c013066c32be370583526501",
+      "en_sha256": "c2f887ac4973eecb524f5d6986e2155447a661c16ff23014a48e12aafec970c5",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_neglect].content": {
+      "pl": "…Powiedz mi później. Piję herbatę.",
+      "kr_sha256": "0d3ea39935ae74426ae4a386ac115bd5dea1e43729136ed60330c3fbe1a7edd6",
+      "en_sha256": "6c4d3cba8f5e1b525f2f15f8d36c4a069f6edfebaa73f7129bc193c7e90ed0c5",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_chat_1].content": {
+      "pl": "Czasem spotykam na korytarzu pana Weia i Zigonga, ale to… nie były twarze żywych ludzi… Co takiego się stało, że mają takie miny…?",
+      "kr_sha256": "0bb07bc243d05f442c249f67b9e863f67e3337a8612e2983f22a93de33d58459",
+      "en_sha256": "6ac5bffead63f0bd8c0ecaf99a1f4e68ed8e2c68e2d66b3bea3a0614f5d8e863",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_chat_2].content": {
+      "pl": "Kiedy chodziłem do szkoły, nigdy nie myślałem, że nauka może być ciekawa… ale tym razem chyba jest całkiem ciekawie.",
+      "kr_sha256": "e313a69cd17b9b04957cdabe3e6f30418fe0378a337648bf4a8253a3c6e53bf1",
+      "en_sha256": "b9a6a58097f1684f52e9daf53b338b7facf7bbbb65d8fb5ffa287a326d54db6a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_chat_3].content": {
+      "pl": "Właśnie, według czego ustala się kolejność zajęć? …Kierowniku, może pan wie?",
+      "kr_sha256": "8a0ab44306bf85621129f736b245a0d6f80dee1e5785e804a60affc008617dee",
+      "en_sha256": "c2745acd1dd731ff475999417292968d31ebe1af28c44e9e8febe2614149a97b",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_condition_highest].content": {
+      "pl": "Dziś czuję się wyjątkowo lekko.",
+      "kr_sha256": "7375eaf743f46aeb8c7e3ee8412081f31cae9548a7bb562f04dd794b116cfa02",
+      "en_sha256": "44602cee0352ef2c1d719a72800168a6bb61f5de2fee480ecb8ce6ff03ce0eb1",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_condition_low].content": {
+      "pl": "Chyba trochę się zmęczyłem… ha, ha…",
+      "kr_sha256": "14acaf28f757932754f846233eea2fe8994222c96bda84cbfd3f43102ff9eb53",
+      "en_sha256": "6f80525c971a87f1c8ec715a0b0f1629aa6f7f21a96b2df061747494ee225e78",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_condition_lowest].content": {
+      "pl": "Może dzisiaj… odpoczniemy…?",
+      "kr_sha256": "c7132a6069b377356b1e3f15a461ff92bf53549d6ae081ae5d1f367596842c45",
+      "en_sha256": "851fabf48cee516aeb380093dad40fc27ccfb871c89cadad9d3d0adfd556d9e8",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_condition_medium].content": {
+      "pl": "Jakie dziś mamy zajęcia?",
+      "kr_sha256": "d7f837f93b97f6a1d6d6e7323b418d301f222ffc50cb794e81dbcf757aad9543",
+      "en_sha256": "234c959c26275ed76ae159f6e81606a3aa8317a15cf4168763e8d96c295f5d09",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_continuous_click].content": {
+      "pl": "T-to też jest przemoc w szkole…! Ee… choć jak się zastanowić, to ściśle biorąc jesteśmy w firmie… więc to raczej przemoc w miejscu pracy…?",
+      "kr_sha256": "f99cd1c500fde3d36f3548eae46ac711d53ba4ade652e33e6424de47a8b9c51a",
+      "en_sha256": "2d367ad51ce3b1a40a52aa3cd677c6ed1844b1868b294bc74f2ac0f7218d807a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_10_critical_failure].content": {
+      "pl": "Ostatnie… miejsce…",
+      "kr_sha256": "033828a1cf73ef39c886a6b2d08d64e5feb159571bc916d38526a5fd6114f254",
+      "en_sha256": "34e98711a1dae33488b1bc86efce63b1dec2ffdd6d5c8de37b5dfe7b4c845efa",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_10_critical_success].content": {
+      "pl": "…Hu! Si An Ke…!",
+      "kr_sha256": "854b984575836a49e7e09b88e2dcfd758a01b80cd2d5f355176e85e4d61d797a",
+      "en_sha256": "3ef0fa8bf23d58af340e9c1f3d281053be4fcd56037bf16a526a17bb6029960d",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_10_failure].content": {
+      "pl": "He… O, a to co?!",
+      "kr_sha256": "778a7537fcde88680478ceef51049837eeca2ddaa48b06b90a38a2f9c7e11104",
+      "en_sha256": "c055b73a226a6e5378661bd2605c09778662ec20f37c93d4b56664c7f597dfe9",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_10_normal].content": {
+      "pl": "Nie wydało się…?",
+      "kr_sha256": "1a8da32b9c5d4e489900c325448f6cc2cc5c285c7132047a5405ce6a46848f8f",
+      "en_sha256": "2f465a014ff260708040b84c4b62b4df31ff2cfee91e84848af5fd1116893f30",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_10_success].content": {
+      "pl": "Fuu… Na to właśnie czekałem!",
+      "kr_sha256": "c9958e5b2dd6eca425a54705f691e125523ce8e03e9d2af78215ee645644a978",
+      "en_sha256": "bcc7f740a6d7d94aef5f496859e5bec85778c87fdc61abfa5a9379844bd85721",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_11_critical_failure].content": {
+      "pl": "P-przepraszam…!",
+      "kr_sha256": "a4fabc948f7d46eac6fb11eceeff8f43ebb6f70b5e89d1f69a7e6aec533e6f95",
+      "en_sha256": "a091038ff8ed32fa0ab7069fe3159320814e386cefb602e7e26be460ca90b783",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_11_critical_success].content": {
+      "pl": "…Dawaj!",
+      "kr_sha256": "d372e77449d67d65d2eb35e77b1c3a0af7a11c238b365a7bcb9b55ad36fe4855",
+      "en_sha256": "5b52b2686d92381be5da70fc84a54855113a4a355a6e19d0c0f962f735eb837b",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_11_failure].content": {
+      "pl": "Ugh… zakwasy…",
+      "kr_sha256": "09e87b158bb5f3cff0d038d8953d1ab2e94bfc30a005c1359ab66f71bc6e4bf3",
+      "en_sha256": "058e99672d8d0b51f577c843be247823e46caa141d3c03af6905a8df37419c6c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_11_normal].content": {
+      "pl": "Fuu… Koniec?",
+      "kr_sha256": "93b217745a6237d6f14a22ac327fc34f08892995f5b10526de5cf8e9c9f70625",
+      "en_sha256": "9ef5d623543efde0ef068f80b01a5e82fea5726f8e50638c1abf882c8707113e",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_11_success].content": {
+      "pl": "Ha!",
+      "kr_sha256": "aa7fde42791237954e3ad89cf65979aaab819f09c6c9cebf41690eced48ed13f",
+      "en_sha256": "819ba3877579434fd4d8c5dfa7f5f2cefd50f529697e5c3474488feafdd82d11",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_12_critical_failure].content": {
+      "pl": "Ugh… kręci mi shię…",
+      "kr_sha256": "6f47c2832a4bf71265ee5111af6c485e6c919cf015a6e6cc7f9f30683c7bf653",
+      "en_sha256": "ea1ade3c9ef49b525149381ad69a45adfdae3b4f926f811770e8d4b3ecc7a37e",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_12_critical_success].content": {
+      "pl": "…Mhm!",
+      "kr_sha256": "c00f50e74a42136734490e086f1659f019b45d1d4c13384ca83ec49585a3a3f7",
+      "en_sha256": "1311bae90dea9122adf8e2d845d959d2860b9e4b53b67bc481512fd315f9e88e",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_12_failure].content": {
+      "pl": "Uuu…",
+      "kr_sha256": "e176f2f29e4e57950de395a644127dad7d5075e4b55136ebab5403177c6fa946",
+      "en_sha256": "bb6c91a65fb6e777984439474dcb0436cfadcfb746eeb584baa09bc48bb2700d",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_12_normal].content": {
+      "pl": "A… ha?",
+      "kr_sha256": "c714809909a4693e0ebba3ce33fa68f9a1699f0e9933500e043a058aac768434",
+      "en_sha256": "40b94add0a047624fb2ca8e8a483c91fe5e95e5d0096d20b150c9135ae78c9ad",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_12_success].content": {
+      "pl": "…Bez formy.",
+      "kr_sha256": "b23f8ffeed93f7a1524b81b2e4719c9750d33bf41fc7ec6eec55ab784092251c",
+      "en_sha256": "058fd55c7c7c54262385c99737ab8838fc6224b2f630f4cb409fde4be854c16b",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_1_critical_failure].content": {
+      "pl": "J-ja… ja jestem…?",
+      "kr_sha256": "31c5d0ebf519a26649fa10f39fd4ebd4bfc4212680c1d961e80c592d48f39523",
+      "en_sha256": "778f1161a99d8c6d72e036de6415ee22a4c75ef581a3fe99fa2756f5cb2c12ad",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_1_critical_success].content": {
+      "pl": "Tak, to, czego chciałem…",
+      "kr_sha256": "6d479f989d330f3a290e64c0444a78a25d89424adb6c60ecdff28657cd9c92ea",
+      "en_sha256": "fbc947d6289a4021424b599a16c4a88a025b6fac73a6105337537ef47065b3a4",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_1_failure].content": {
+      "pl": "Trudno spojrzeć temu w oczy.",
+      "kr_sha256": "2f56c85bcf1645811c229cd52c1b378b23f3967239dbcfeffc9b5b69d0cb3588",
+      "en_sha256": "cb68d2b2854e1c4906bfd8d26b1584410f0d7443a36f1e94dc56c6bf5bb5fd8d",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_1_normal].content": {
+      "pl": "Trochę… wstyd.",
+      "kr_sha256": "4f88482ee72776fedb3c901c97e67bb72b94e046ecdd03acc808b1ec1b5db463",
+      "en_sha256": "65730690be97d66bb24632aa91a5fdfe849c983c1b88a3a203a04f38ca1f184f",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_1_success].content": {
+      "pl": "Od razu… lżej.",
+      "kr_sha256": "6c92acf2b9c017a08d6c4f4ddca3020e6560a784e9bb8a5b18dbce33584fb4f4",
+      "en_sha256": "4d99b17df984d4c6da1139b22de841359d32479e4c16035d9eab4deaa9f4edef",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_2_critical_failure].content": {
+      "pl": "Eee…",
+      "kr_sha256": "6b46290f852a89ef1b8d7aa3779133ff1a778d283b009046af2a1e48d54ab3be",
+      "en_sha256": "14986ded68093bf9f58df04143630cfb7a19221bd22c41cbb92fb763d1447098",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_2_critical_success].content": {
+      "pl": "…O! Rusza się!",
+      "kr_sha256": "ac7062f90be5d9d4162a10aca84a1755b4862cd11b6a597dc2761ae458fc1c07",
+      "en_sha256": "8b8d09838e2f4d19ddfb750480c0cb0714838cbef9eac232baf6e08ce57348ce",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_2_failure].content": {
+      "pl": "Jednak… trudne. Ha, ha…",
+      "kr_sha256": "15c755f26cb26d575fa233bd2ab05c82b37a478dbcab0dab71488ed21a8fbcb4",
+      "en_sha256": "2d6668f724bda4e2e6559360943d2431b0decc56a3b70aa58b4f46792cff942c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_2_normal].content": {
+      "pl": "Aha…",
+      "kr_sha256": "d5dd0d30a1ccc6ca92c0a75bcf2fd72e414ca3622c1038b746673f1005c2b96b",
+      "en_sha256": "1a433e41a0fb24e84400796ff215bba1dc6bf125f6f5c4820056643b8b23cbee",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_2_success].content": {
+      "pl": "A więc na tym to polega.",
+      "kr_sha256": "e1ad16ba7393d6be5bb6b8813647588dd46344d5d170ab5cf4e4b835f91dbcbd",
+      "en_sha256": "09dd8532dd5dd397774e4f1fcc41151118ef5b5a60d7d61f4d41dd02d4d95b4d",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_3_critical_failure].content": {
+      "pl": "Eee… nie ma innej historii?",
+      "kr_sha256": "384a6b51a1f4c1856c8574705a13add880b78b4570b1524ba6e7984761957abe",
+      "en_sha256": "a2deedf81908352e622a0a4450100a9e171aac9d0d455da5541de60ca4ba3e76",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_3_critical_success].content": {
+      "pl": "Summer, night~",
+      "kr_sha256": "f1927327cac981d72ce0996391ce03925db787fc209de2e8b517f50595150993",
+      "en_sha256": "7c3bde9182290389ee89a76513020ed8e90f6319be19384f30ecb19de8a454f5",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_3_failure].content": {
+      "pl": "Trochę nudne…",
+      "kr_sha256": "02c5b9b5d97c5de2c053d75504e9f3f718eb724e2858a9597cbabe1474663816",
+      "en_sha256": "af20aceb942c7a9ef39dc416a4f53c8cfe8b6eda215010fd8ac73ce7c2b9d1b9",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_3_normal].content": {
+      "pl": "Więc to tak było…!",
+      "kr_sha256": "f790e2a4727b31fb8e0ea17bbb81877442753d68f2c6b6b8ddca72c2de00032b",
+      "en_sha256": "2d600adafb3075fcaa5196b486d945413694b3715497df2b9509a80d735c92ad",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_3_success].content": {
+      "pl": "C-chwileczkę! A zakończenie?!",
+      "kr_sha256": "e9815df6832c94454740de4fa8733ba1806bc9f3a652daaaf170c5315ffaeaa6",
+      "en_sha256": "00b15d55d2acddd283302d87090c2821986de3b5dffac6909962304a3bb3157a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_4_critical_failure].content": {
+      "pl": "…Nawet nie zdążyłem nic zrobić.",
+      "kr_sha256": "e7b5d46ea7f343ef89cae021deef08fcbff66c022f027186bcda2091472aa687",
+      "en_sha256": "424200a6fb2190ed9f23d8974b53f5a619d0dc8b2b21aef94308a643dde4c840",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_4_critical_success].content": {
+      "pl": "…Wzruszające zakończenie.",
+      "kr_sha256": "1c1a2eb053b093c53ef4c2d868fac56c90faff05865560d5124b32735609e54c",
+      "en_sha256": "62fce1abe81acf40fbf7adce502404e9499babbac8de2d14c48414e9a72809a4",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_4_failure].content": {
+      "pl": "Eee… gdzie się podziała jedna kość?",
+      "kr_sha256": "1f1c182af5d39e0fdf8b997f253647a5351b017346b50ae9a57f0acac339176c",
+      "en_sha256": "91ba72757ce3e1111706eec264d6e0e64384f691e5eae959c9e6ccc54985267f",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_4_normal].content": {
+      "pl": "Na swój sposób było fajnie.",
+      "kr_sha256": "2aa68a736e99355f4592cbb850a37889d36ed09738a848bc46884d91f769ca82",
+      "en_sha256": "958b41fcab1995dda8cd58b9f67b7d80d2d5ea94f48b3ec4b6f9975b70ba512b",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_4_success].content": {
+      "pl": "A! Tutaj…!",
+      "kr_sha256": "a76d2e8d628dc6a89ebc735b1052230151130b391da41cb1b82a3019da7b48e1",
+      "en_sha256": "798d8e3e2544ab0bc1802502c948d77abfdb2c66c812868448b6fd1227c6a092",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_5_critical_failure].content": {
+      "pl": "Przepraszam… muszę na chwilę do toalety…",
+      "kr_sha256": "528a728273c7eeb949de10b7952e3bd4ce27457463403998d465b80a7df9734d",
+      "en_sha256": "254c59a8755a255d441b33d43006481f374133ce5c6943920561a3b5a0334cbe",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_5_critical_success].content": {
+      "pl": "To musiało być ciężkie…",
+      "kr_sha256": "c4b0ab364984f336f8eb2ba5e0bfaf32e8cc9a5071b8369d8baac9040522c30d",
+      "en_sha256": "c3b61a9ff0ef75c03dcf56c81306ca5be2c3bf404675256201e7cd12bc0b08f6",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_5_failure].content": {
+      "pl": "Ach… to od tamtej pory papierosy…",
+      "kr_sha256": "df28ac3799e9767322b3d71f04087e9f9a79890e4784febf5c0d11257a7cfb13",
+      "en_sha256": "ed7bafb73e6750c2e7ac1e7f5c4870de6cf0a94d3488a77c859956a4445d6951",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_5_normal].content": {
+      "pl": "Nie sądziłem, że to z tego powodu…",
+      "kr_sha256": "5d99395f2c4c6589c1d8aa7527973e52094bba135e5f295f2b2b09dea28affbe",
+      "en_sha256": "1f437d20326ffd6cd9c337a6ac34a1551bcd755753b0bf35c927c1a4cef9b793",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_5_success].content": {
+      "pl": "A! Chyba rozumiem.",
+      "kr_sha256": "b9e48d7918870d26aaf14486f974d65d29ad33d8f7ccc840dba98aef67e1784d",
+      "en_sha256": "2d32335522b600de04ff0cdc710c6096a26a29bded22e2356008881043c95e1c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_6_critical_failure].content": {
+      "pl": "Ugh… ugh…!",
+      "kr_sha256": "c0bd03e2dcdfb46bb13d0782299662c74a026df913b386e7db27404dfe425362",
+      "en_sha256": "448a7d2aa24965e783c0e427e456709e399a5bf8a54e389fdcdc277436cab971",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_6_critical_success].content": {
+      "pl": "Wszystko znalezione!",
+      "kr_sha256": "378dd3b087c61c0b47a5c10d59ced1e0c3054250c18165ae90d857fd49bbd9cc",
+      "en_sha256": "464db37ce23b599ae429693e085ac9ef4d423bc7d4b5b0a3a404fd740e67efe6",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_6_failure].content": {
+      "pl": "T-to? Czy może… to…?",
+      "kr_sha256": "2db341b2b253de1c333eb9ab749058398db1ab1a9e9589d6dd811dce5c280581",
+      "en_sha256": "eef1207ca0cca7dbc187056e79670f812aa718876e81fd18c7441d37ce051f28",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_6_normal].content": {
+      "pl": "Dwa na pewno się zgadzają…",
+      "kr_sha256": "e6af27bea63810eadcb9914ddf447d3421ac9ce1fab82525a577e35e7a1034d0",
+      "en_sha256": "eb4e40c8220563b93e3785a4b185a7d1df4f47cc1168a102dbb56e4acc4702b9",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_6_success].content": {
+      "pl": "Uff… było o włos.",
+      "kr_sha256": "395402b7e3cfbe43799fe144b89158a09c9c02da6e6266fd62b4896775363d93",
+      "en_sha256": "480126271f8ae6271134bc630d97daf409c3e948f40b92d59687fdb28c40a2c3",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_7_critical_failure].content": {
+      "pl": "P-panie Meursault! To było dawno temu!",
+      "kr_sha256": "246ea4840a8ac3567f62174a3f4abd9862cb8b04091b14b3cb7bd9f31bc933d1",
+      "en_sha256": "87a44325a02daa9ec88165e2650e5cb816d6811e43402d7a15496cc456a712af",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_7_critical_success].content": {
+      "pl": "…Mhm.",
+      "kr_sha256": "bb8142f2ae6f18e9bbd957bdc5f323254e55f35cd3ec0aa275e3b2e61831fcea",
+      "en_sha256": "cd5e900cf3cd3fdd6d14c3cc19aec444dac675033d3fbef679e78b8e504ea71a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_7_failure].content": {
+      "pl": "Naprawdę?",
+      "kr_sha256": "a245b6ff2a46c660132b8201e1312f6be53dcd5193c24aaecdd310a50d9e4034",
+      "en_sha256": "856267291c897f593b151b5cf1bdd64de7f2f05878660a2a64ed3785afc05978",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_7_normal].content": {
+      "pl": "Wytrzymałem dłużej niż wcześniej.",
+      "kr_sha256": "b7b9b4abc9ada72ad298d58af14a00d436bde1828e1f66895c1267e56bd2c0b5",
+      "en_sha256": "27cfb69b4d8a91f11a2e0331b23915eabf530a8390eec336d69e74729ed47926",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_7_success].content": {
+      "pl": "…Pfuu, gotowe!",
+      "kr_sha256": "d711ab37889c2be5f64a6f9a3d3434bd99c07563aa126e689461fdb2b5c6b18e",
+      "en_sha256": "277f25c43a392eb94736076975f6bca6deaa3f183001d53f1754e3f886c55789",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_8_critical_failure].content": {
+      "pl": "…Przepraszam.",
+      "kr_sha256": "a865bc95f66f9bc2c6434215dd98f9518b1d107cc02837d8294573264a93dd91",
+      "en_sha256": "2b504c90ba6fda8d26ed24915e3487f22ddc1a12483dc148270869d9d3710b53",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_8_critical_success].content": {
+      "pl": "Teraz już chyba trochę lepiej mi idzie?",
+      "kr_sha256": "fcfb3d0f776206a6ee43c4f8fd1ea28278b2d192959c31f0b6484232af210d88",
+      "en_sha256": "62af26ff8407114612657971a54ccb7e7e3e4a32cabaa0b8d1bd371f30bc6b67",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_8_failure].content": {
+      "pl": "M-może dałoby się ich przekonać…?",
+      "kr_sha256": "17282663280d42fd1ac4bdc82f44fd42b69d40aaa3cdaabad0fed78419f7847a",
+      "en_sha256": "301ac6fc4e274bfd18419d9732b3eee31a00d955c2715d6a8032a90b21230c30",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_8_normal].content": {
+      "pl": "To wcale nie jest takie łatwe…",
+      "kr_sha256": "ce5ec937427958ab6460ff6f0541519a7e9dc1bc0aab6f7226c71169047f9dd0",
+      "en_sha256": "9de2f7dcf74d46f260adcdf1d9d88aa7da3cdfb9c7946941f5cf0e50685ca520",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_8_success].content": {
+      "pl": "A…! S-spróbuję.",
+      "kr_sha256": "3b581fe9475b7dd3fa8c34def110fcd4c919b8549949e172c3188e1edfd335af",
+      "en_sha256": "591abec91a690c1f4c48ed981d7a302e955a742f860576c86442e0260738d6e1",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_9_critical_failure].content": {
+      "pl": "Eee… o nie…! Nie płacz!",
+      "kr_sha256": "719fef583089bb8de5f1f114ee110ec5af6f11ac26d51176ca20eb5a1bd5aef8",
+      "en_sha256": "5b2243c98677d400f39505c20879d2057366b24c425541ecaf9f6e8a0383faeb",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_9_critical_success].content": {
+      "pl": "Wzorowe zajęcia…!",
+      "kr_sha256": "631a75bcf1470d3bf5a0204f7aace193374ba07aa28a7c89c9dcdf8b68a307a3",
+      "en_sha256": "5147b80c3bac143cc584c60429fa84f0a68b4d608adeb852fc73c2ba83cbde6f",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_9_failure].content": {
+      "pl": "Z-znowu biegasz…?",
+      "kr_sha256": "b57f9da2393c868334253c7fe59f53535e670672d45531d8566d55e13aa05a44",
+      "en_sha256": "aa03fee766f59e4db1bab7e878742faf16583f07544addeeb48afdde86fdacff",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_9_normal].content": {
+      "pl": "Widziałeś? Starszy brat to…",
+      "kr_sha256": "469763ca4a7bcf064c040822896ef33367ecb852ed92e166cd8f515d51d4e37f",
+      "en_sha256": "04e99bcf995dec4526de6d5190e1574532ea3adfa1c889ee5f2045d4bed7f85a",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_result_9_success].content": {
+      "pl": "Przypominają mi się dawne czasy.",
+      "kr_sha256": "022e9b7199ad24ee8ccfcb1064ae7acfe9a98eff4c76bfa2cea3f7ed759ccc63",
+      "en_sha256": "30ae79f1575758774ec54c3f5a5560f1aba224d6a1ccae12aa0ecdbfba43261e",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_start_1].content": {
+      "pl": "G-gotowy!",
+      "kr_sha256": "56db298eeab7b69a8f16e300f2b819d1fb1194467d865d46fadb349cf713e85c",
+      "en_sha256": "26535c717e2c78a5e4e752f5297a37b396ab9e803a0dc00adfbed940fda8b966",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_start_2].content": {
+      "pl": "C-chwileczkę! Idę z wami!",
+      "kr_sha256": "15991154bb7aed4c5c3060c46d53b7626f50fa96bf4317ebc646784e06451c31",
+      "en_sha256": "d88c1fab75e14cbe0fc827757b4b6d29c676a6890ba26a9bb8391de686355862",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_lesson_start_3].content": {
+      "pl": "Fuu. Spróbuję…!",
+      "kr_sha256": "54047d19f440a4a6c24b301cba1bb345d2229bf22f1c5b00b12b0f68a9101ed0",
+      "en_sha256": "47f53cf918ae8f01e26352a2850116ac292078db60106328761245d7a5c5d6d8",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_middle_test_start].content": {
+      "pl": "Nie mogę iść z wami… ale będę kibicować.",
+      "kr_sha256": "3cce39f85c00adbefa13cc4fc0caa2debd09b4f950c047c3c28f6be48e12e27e",
+      "en_sha256": "8e17dd0b5b80416ce525b80612cf90db3f399c4b27f6c15bbf258152561c0067",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_neglect].content": {
+      "pl": "…! N-nie przysypiałem! Po prostu miałem… coś do przemyślenia.",
+      "kr_sha256": "7b3b51ef3a099bb0ff1ac2ea6f473edee1ab4f9fbe852e98a85acf72755bdfb3",
+      "en_sha256": "e1dd5e705f811d05a10659e8972d8a0846f94d7b4905667a696854eaf3347681",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_stats_all_800].content": {
+      "pl": "Chyba naprawdę… zmieniłem się w porównaniu z tym, co było.",
+      "kr_sha256": "45142701c42f96fe43a4a6a5190c71bb388391eb931e9b8d610edde16f9ec576",
+      "en_sha256": "60c1e7a9e00ede913a90d9a26f6c0c3a6daf3a794af4d431c4e032cef4a1ddb0",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_stats_all_850].content": {
+      "pl": "Że doszedłem tak daleko… to na pewno dzięki wam wszystkim… Dziękuję.",
+      "kr_sha256": "4c21d43fab424948309165ace9e465fb39951243ff55ab2c55c334b42c9f1f37",
+      "en_sha256": "656f354921ac4964f420e6461e513d4ab51ebe2aead8966a3da6ef1fd0237b00",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_stats_benevolence_800].content": {
+      "pl": "Wiedza i dobroć to nie to samo…",
+      "kr_sha256": "540639f402080e0225d3f6f0542e3b23a3b452b333f0fb10435a37992e4a5b40",
+      "en_sha256": "e8d65201bc2be2e2668b13313dcb15379743a146db5e4f418de6080d948234cf",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_stats_courage_800].content": {
+      "pl": "Teraz, nawet gdy się boję… potrafię zrobić krok naprzód.",
+      "kr_sha256": "d320c46fd24958377ae03771d5066ab7bf0183c1c8bec15875758ea4634cdd54",
+      "en_sha256": "5f386b9542ed2041f40cb54bdde5f501b4866a4a65aa423e25f29b4872480cd2",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_sinclair_stats_wisdom_800].content": {
+      "pl": "Jeśli się wie, nie będzie się chwiać.",
+      "kr_sha256": "4a2f78b6a8652267f01115a3acd6187fca0bbe2d6d0306bcb6627ba5bc723d8a",
+      "en_sha256": "cae6f84187259d8c230a0a234196d129f2bb198c87ae87a3ebe52fe2bbee7f07",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_stats_all_800].content": {
+      "pl": "…Niezłych mam nauczycieli.",
+      "kr_sha256": "77017d94a4771d97c938b56a3cc721e86108a691b57778d1af72f02ba5b69bfb",
+      "en_sha256": "a97425de9106e6d9b149c5e0d0f4feaa920d1388d910cc803dbd101655690980",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_stats_all_850].content": {
+      "pl": "Niczego się nie spodziewałam, a dzięki wam wiele się nauczyłam. …Dziękuję.",
+      "kr_sha256": "9180ccaf16ce1568464ae52655fb5c3b7a953b9f554ff785ba882cc8d8ea0a00",
+      "en_sha256": "5e17ec0bd8f008d0be697a9ed4ddc2cd18fb91c320db4110a30643b28f6fa528",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_stats_benevolence_800].content": {
+      "pl": "Człowiek dobry nie zna trosk.",
+      "kr_sha256": "45505dde1fd1869185212fd80cc3501dd330fcee04a22d8d941e4b175571d520",
+      "en_sha256": "3eaaebd2271dd01fd2fe80f9b1888965d804a5493e7b2f499ae5a92e524e3c88",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_stats_courage_800].content": {
+      "pl": "Mężny nie zna lęku.",
+      "kr_sha256": "7ccdc8f189b94585b3affe4ecffd4175576c5eb4b214c0020ee6f9ee4df95c60",
+      "en_sha256": "4b05879cc8ef43111d8e31fa4a5053221d6c22b2e4f5db83babfff9997389f7c",
+      "origin": "ai"
+    },
+    "dataList[id=project_gs_speech_stats_wisdom_800].content": {
+      "pl": "Mądry się nie chwieje.",
+      "kr_sha256": "cff196180d287c94d3d530aaa87cccba2f84971af3abcd000f619144a9ad8ea2",
+      "en_sha256": "664463e504fe2c459b286ef93eebd6c54c94b0d56f67be86fbacebd6240faf1a",
+      "origin": "ai"
+    }
+  }
+}

@@ -1,95 +1,96 @@
-# Limbus Company — Opowiadanie: Znacząca Zmiana
+# Limbus Company — Opowiadanie: Znacząca zmiana
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 1 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
-### Etap 1 · Znacząca Zmiana
+### Etap 1 · Znacząca zmiana
 
-#### Dante's Room
+#### Pokój Dantego
 
-It's been a long while since I was able to relax like this, all alone in my room with not a concern in my mind.
-Maybe it's because a heavy burden had been lifted from my heart.
-I told the Sinners that we should take a day off or so in our respective rooms. After what happened... we deserved a good rest.
-... A big part of that decision was also to relieve Yi Sang of his seasickness at least for a day. (I don't think the Sinners' rooms sway with the waves.)
-We're still a ways away from getting out of the Great Lake. I thought it would be a good idea to have a day like this where we could just sit and relax.
-Of course, this wasn't like a real vacation or anything. If anything were to happen, this little time off would be over just like that.
-... Like that eardrum-tearing siren of Mephistopheles that always finds the worst times to go off, for example.
-**Dante:** ... Oh.
-... Yeah.
-I had a feeling that something like this was going to happen.
-I'm not even upset at this point.
+Może dlatego, że rozwiązało się coś, co ciążyło mi na sercu.
+Po raz pierwszy od dawna czułem błogi spokój i delektowałem się odpoczynkiem we własnym pokoju.
+Grzesznikom też zaproponowałem, żebyśmy pod pretekstem uczczenia zakończonej wielkiej sprawy odpoczęli sobie z dzień w swoich pokojach.
+…Oczywiście jednym z ważniejszych powodów był Yi Sang, który wciąż nie mógł dojść do siebie po chorobie morskiej. (Kołysanie statku najwyraźniej nie dociera do prywatnych pokoi.)
+Do wyjścia z Wielkiego Jeziora zostało jeszcze sporo czasu, więc pomyślałem, że dobrze będzie spędzić tak spokojnie choć jeden dzień.
+Jasne, nie dostaliśmy prawdziwego urlopu, więc gdyby coś się wydarzyło, z odpoczynku byłyby nici…
+Na przykład gdyby w najmniej odpowiednim momencie rozległ się alarm Mephistophelesa.
+**Dante:** …Ach.
+…No tak.
+Wiedziałem, że tak to się skończy.
+Nawet mnie to już nie dziwi.
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Heathcliff:** This siren better be worth getting off our bums for...
-**Don Quixote:** There was naught to do in our respective chambers anyway, Heathcliff! I imagine that the time spent alone in thy room must have been quite dreary, indeed!
-**Heathcliff:** Tsk, I can be a contemplative man from time to time, alright?
-**Don Quixote:** GASP! For truth?!
-**Heathcliff:** ... Oi, Clockhead. One clock-turnin' coming right up. This'll be the last one in a while, so just take one for the team, alright?
-**Dante:** ... Aren't you going to ask Vergilius for permission, too?
-**Heathcliff:** ... Agh, bollocks.
-... I think I'm starting to get a handle on how to manage Heathcliff.
-**Faust:** Good news, Heathcliff.
-**Faust:** This volatility alarm seems to be something we can make use of.
-**Dante:** Then...
-**Faust:** Indeed. A notable change has occurred in one of the Mirror Dungeon doors.
-**Faust:** Dante, the short downtime you suggested...
-**Dante:** Yeah, I know... I knew something like this was going to happen anyway.
-**Vergilius:** ......
-**Faust:** ... I see. Then, let us investigate the area where the volatility was detected.
-There was something odd about the way Faust and Vergilius were looking at me, but...
-... I was too busy to worry about the two of them. I had to somehow convince the Sinners, who had their long-awaited proper break taken away from them as soon as it started, to get to work.
+**Heathcliff:** Tym razem… lepiej, żeby to był naprawdę przydatny alarm…
+**Don Quixote:** Wszak i tak nie było w komnacie co robić! I tobie, mości Heathcliffie, nudno musiało być tak jeno siedzieć w zamknięciu!
+**Heathcliff:** Tsk, ja też lubię sobie… porozmyślać…
+**Don Quixote:** Ach! Doprawdy?
+**Heathcliff:** …Zegarowy Łbie. I tak przez jakiś czas nie będzie kogo wskrzeszać, to dziś pokręć zegarem za jednego. Może być?
+**Dante:** …A Vergiliusa nie musisz zapytać?
+**Heathcliff:** …Kh! Szlag by to!
+…Chyba wreszcie nabrałem trochę wprawy w obchodzeniu się z Heathcliffem.
+**Faust:** Ma pan szczęście, Heathcliff.
+**Faust:** Tym razem alarm okazał się, jak się zdaje, przydatny.
+**Dante:** To znaczy…
+**Faust:** Tak, w Lochach Lustra zaszła, jak się zdaje, znacząca zmiana w drzwiach.
+**Faust:** Dante, zaproponowany przez pana odpoczynek…
+**Dante:** Wiem… Jakoś tak czułem, że tak będzie.
+**Vergilius:** …
+**Faust:** …Rozumiem. W takim razie udajmy się tam, gdzie wykryto zmianę.
+Spojrzenia Faust i Vergiliusa niosły w sobie coś dziwnego i zagadkowego, ale…
+…w tej chwili bardziej zaprzątało mi głowę uciszanie protestów Grzeszników, którym odebrano długo wyczekiwany odpoczynek, i doprowadzenie ich do Lochów Lustra.
 
-#### Bus’s Backdoor
+#### Tylne drzwi autobusu
 
-**Outis:** Hm. Another locked door has opened... The 'Keep Out' tapes have also disappeared.
-**Ishmael:** The door looks a bit... blueish this time, doesn't it?
-**Sinclair:** Where did the other doors go...? I don't think they were blue like this.
-The door did look a bit blue this time. Looks like every new Mirror Dungeon door will have a different design.
-... And disappear from time to time, I guess...
-**Faust:** According to the information relayed to us via the device, it appears that the official designation for this new area summoned by the Backdoor volatility will be 'Mirror of the Lake'.
-**Ishmael:** ... Hm.
-Ishmael's eyebrows twitched.
-**Ishmael:** This is exactly what happened after we wrapped up Yi Sang's business...
-**Ishmael:** ... It seems too convenient to call it a coincidence, doesn't it? It's like these areas are tailor-made for each Sinners. Faust?
-**Faust:** ... Mephistopheles' engine is designed to change and adapt every time a Golden Bough is retrieved.
-**Faust:** And the Backdoor is also a product of the engine.
-**Faust:** It would not be a reach to theorize that the 'incidents' with each Sinner would affect the engine, which in turn influences the contents of the Backdoor.
-**Ishmael:** In other words, it's pretty much a guarantee that with each Golden Bough retrieval, we'll be getting a new 'zone', from now on.
-**Faust:** Quite likely, yes.
-**Ishmael:** Okay... Yeah, thanks for the explanation.
-Ishmael's willingness to sharply and boldly question all things suspicious did not change at all, but... (Or maybe she just didn't like the fact that the word 'lake' was even brought up.)
-... after the events at the Great Lake, maybe she was starting to take care not to be as blunt and scathing toward her fellow Sinners. Not more than necessary, anyway.
-... That's good. I'm relieved.
-**Outis:** Wait. That raises another question.
-**Faust:** Do ask.
-**Outis:** Are the Golden Boughs not immediately shipped to the headquarters by the After Team as soon as we retrieve them? How can they affect the engines if they're not here?
-**Faust:** ... The answer to that question requires a rather lengthy explanation.
-**Outis:** I care not.
-**Dante:** W-wait. Outis. How about we try to wrap this up as quickly as we can?
-**Yi Sang:** ... Hurk.
-**Dante:** We better get to someplace that's not constantly swaying. Yi Sang's really not having a good time out here...
-**Yi Sang:** I did not take my medicine... for I assumed that we would be having a brief respite... I beg your forgiveness...
-**Outis:** ... I'll hear just the summary, then.
-**Faust:** In summary... once the Golden Bough is retrieved, and when Limbus Company headquarters goes through a certain tuning process...
-**Faust:** ... Mephistopheles' Engine and the Golden Bough's wavelengths will overlap, causing a resonance effect.
-**Faust:** ... Which is a process that involves resonating with the Golden Bough in your head as well, Manager.
-**Dante:** T-that's how it works?
-**Outis:** Does that process not harm the Executive Manager?
-**Faust:** No. As you have witnessed it yourself.
-**Outis:** Hm. So once it is retrieved... the Golden Bough continues to affect those it resonated with. I see.
-**Rodion:** Guys~ Are we done with the boring lectures?
-**Ryōshū:** E.W.T.L.
-**Sinclair:** 'Enough with the lecture'...
-**Dante:** …….
-**Dante:** Faust, this Dungeon... we have to enter it now, don't we?
-It felt like I was going back on my promise, after telling everyone that we could relax. I didn't like this one bit.
-But... I think I already knew what Faust was going to say.
-**Faust:** Faust suggests that we explore the new zone as soon as we are able.
-**Faust:** Mephistopheles is still at a significant distance from the shores, and there are not many activities to do before reaching our next destination. This will be an appropriate exercise for us during this empty period.
-**Dante:** Ugh...
-**Outis:** Executive Manager. I understand that you may feel uncomfortable going against your earlier orders.
-**Outis:** But consider the fact that this journey will continue on for quite some time. I believe that the resources and the combat experience that can be gained from this new area would be quite considerable.
-I nodded affirmatively. The Sinners each began grumbling and aired their woes... but they still prepared to head into the Dungeons once again.
-Thus we entered the newly formed door.
+**Outis:** Znowu tam, gdzie było zamknięte, pojawiły się nowe drzwi…
+**Ishmael:** Tym razem drzwi są jakieś niebieskawe…?
+**Sinclair:** Gdzie się podziały poprzednie drzwi…? Chyba nie miały takiego koloru.
+Tak jak mówiła Ishmael, drzwi w Lochach Lustra najwyraźniej za każdym razem pojawiały się w nowej postaci.
+I chyba czasem też znikały…
+**Dante:** Zza drzwi chyba słychać plusk fal.
+**Faust:** Według informacji przesłanych na terminal nową przestrzeń, która powstała w wyniku tej zmiany Tylnych Drzwi, postanowiono nazwać “Lustrem Jeziora”.
+**Ishmael:** …Hmm.
+Brwi Ishmael lekko drgnęły.
+**Ishmael:** Ostatnio, przy Yi Sangu, było tak samo…
+**Ishmael:** Jak na przestrzeń, która powstaje losowo, to bardzo przyjazna Grzesznikom zmiana, nie sądzisz, Faust?
+**Faust:** …Silnik Mephistophelesa zaprojektowano tak, by reagował za każdym razem, gdy odzyskujemy Złotą Gałąź.
+**Faust:** Tylne Drzwi również powstały dzięki mocy silnika.
+**Faust:** Nic więc dziwnego, że wpływają na nie “zdarzenia” Grzeszników bezpośrednio powiązane ze Złotymi Gałęziami.
+**Ishmael:** Czyli właściwie pewne jest, że odtąd przy każdym odzyskaniu Złotej Gałęzi będzie powstawać nowa przestrzeń.
+**Faust:** Prawdopodobieństwo jest wysokie.
+**Ishmael:** Rozumiem… Tak, dzięki za wyjaśnienie.
+Ishmael nie przestała ostro dociekać wszystkiego, co budzi wątpliwości, ale… (Może po prostu słowo “jezioro” stało się dla niej trochę drażliwe.)
+…odniosłem wrażenie, że po wydarzeniach na Wielkim Jeziorze na swój sposób uważa, żeby nie mówić do Grzeszników ostrzej, niż trzeba.
+…Dobrze, że to zmiana na lepsze.
+**Outis:** Chwila. Jest jeszcze jeden problem.
+**Faust:** Słucham.
+**Outis:** Słyszałam, że Złote Gałęzie po odzyskaniu są przesyłane przez LCCA do centrali. Jak coś, czego tu nawet nie ma, może wywierać taki wpływ?
+**Faust:** …Odpowiedź na to pytanie zajęłaby chyba sporo czasu.
+**Outis:** Nie szkodzi.
+**Dante:** Eee, nie… Outis. Jeśli się da, skróćmy na razie rozmowy.
+**Yi Sang:** …Hyp.
+**Dante:** Bo chyba im szybciej przejdziemy w inne miejsce, tym lżej będzie Yi Sangowi…
+**Yi Sang:** Jako że miał nas czekać niemały odpoczynek, nie zażyłem leku… Wybaczcie mi…
+**Outis:** …Wysłucham tylko wniosków.
+**Faust:** W skrócie: po odzyskaniu Złota Gałąź trafia do centrali, gdzie przechodzi określoną procedurę strojenia.
+**Faust:** Po zakończeniu strojenia fale emitowane przez silnik Mephistophelesa i Złotą Gałąź nakładają się i wywołują rezonans.
+**Faust:** …Również ze Złotą Gałęzią w głowie Kierownika.
+**Dante:** C-coś takiego?
+**Outis:** Czy ten proces nie szkodzi Kierownikowi?
+**Faust:** Nie, cóż. Jak pani sama widziała.
+**Outis:** Hm. Czyli reaguje, gdy tylko zostanie odzyskana. Zrozumiałam.
+**Rodion:** Eej~ To już koniec tych nudnych wykładów?
+**Ryōshū:** K. W.
+**Sinclair:** “Kończcie wykład”…
+**Dante:** …
+**Dante:** Faust, ten loch trzeba sprawdzić już teraz, tak?
+Nie bardzo mi się to podobało, bo wyglądało, jakbym cofał słowo, skoro sam namówiłem Grzeszników na odpoczynek…
+Ale z jakiegoś powodu miałem wrażenie, że wiem, co odpowie Faust.
+**Faust:** Faust zaleca jak najszybciej zbadać nową przestrzeń.
+**Faust:** Do powrotu z Wielkiego Jeziora na ląd zostało trochę czasu, a skoro nie mamy nic szczególnego do roboty, gromadzenie zasobów i rozwój w Lochach Lustra będą stosownym zajęciem.
+**Dante:** Ech…
+**Outis:** Kierowniku, cofanie własnych słów może się panu nie podobać.
+**Outis:** Jednak zważywszy na resztę naszej podróży, nie należy, jak sądzę, lekceważyć zasobów i doświadczenia bojowego, jakie można zdobyć w tej nowej przestrzeni.
+Kiedy skinąłem głową, Grzesznicy, choć każdy dawał upust swojemu niezadowoleniu, zaczęli szykować się do wyprawy do lochu i…
+…tak oto weszliśmy w nowo powstałe drzwi.

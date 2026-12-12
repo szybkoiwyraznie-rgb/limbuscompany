@@ -1,334 +1,279 @@
 {
   "entries": {
     "dataList[id=10511].desc": {
-      "pl": "Kolejny ruchliwy, ruchliwy zakład zegarkowy.\\n\\n„!@#$!#$#!$@#$!$#@$.”\\n\\nMężczyzna w błyszczących sznurowych butach i schludnym garniturze, widać właściciel fabryki, wrzeszczy na pracowników w poplamionych, zaolejonych kombinezonach.\\n\\nCoś przyciąga jego wzrok, przez co mruży oczy na jednego z pracowników i krzyczy z gniewu.\\n\\nPracownik, zajęty już swoją robotą, gubi się i próbuje coś powiedzieć, lecz jest tak spowolniony, że i na otwarcie ust potrzebuje mu wieków.\\n\\nWłaściciel, umierający z frustracji, wyciąga magnetofon, by odtworzyć własny głos, lecz porozumiewać się nie udaje.\\n\\n„Sprawdziłem właśnie kamerę. Spałeś przez dwie pełne godziny! Masz coś na swoją obronę?”\\n\\n„F… … … a… … …”\\n\\n„… … b… … … r… … …”\\n\\n„No mów szybciej, człowieku!”\\n\\nMoże gdzieś obok jest coś, co rozplącze tę sytuację?",
+      "pl": "Pewna fabryka zegarów pracuje pełną parą.\n\n“!@#$!#$#!$@#$!$#@$.”\n\nWłaściciel fabryki w lśniących butach i sztywnym garniturze wrzeszczy na pracowników w umorusanych smarem kombinezonach.\n\nNagle coś zauważa, podchodzi do jednego z pracowników i wpada w szał.\n\nPracownik, i tak oszołomiony robotą, próbuje coś powiedzieć, ale jest tak powolny, że samo otwarcie ust zajmuje mu wieki.\n\nWłaściciel, jakby zaraz miał umrzeć z irytacji, wyjmuje nawet dyktafon i puszcza mu własny głos, ale porozumieć się nie sposób.\n\n“Właśnie sprawdziłem kamery. Przespałeś dwie godziny. Masz coś do powiedzenia?”\n\n“Pro… … … … … …”\n\n“… … szę… … … …”\n\n“Mówże szybciej!”\n\nMoże gdzieś w pobliżu są informacje, które pomogą rozwiązać tę sytuację?",
       "kr_sha256": "af87746317285bbe0e6b94120b166b18020e84c9bfbf435ed9404642f7ad0905",
-      "en_sha256": "7999fce93fe35acd2c380d89a232e6a673a120cf900722287633bb0a748c0f2c",
-      "origin": "ai"
+      "en_sha256": "7999fce93fe35acd2c380d89a232e6a673a120cf900722287633bb0a748c0f2c"
     },
     "dataList[id=10511].name": {
-      "pl": "Robotnik Fabryki",
+      "pl": "Robotnik fabryczny",
       "kr_sha256": "67aaa5a40fef339ca3794784acd765a2a6502266d413df17cef142223f18e9ae",
-      "en_sha256": "bd1550c850cfa1024ac9b66fd1b2c81cd856ebf2884e3002b7d52fa7c239735b",
-      "origin": "ai"
+      "en_sha256": "bd1550c850cfa1024ac9b66fd1b2c81cd856ebf2884e3002b7d52fa7c239735b"
     },
     "dataList[id=10511].options[#0].message": {
-      "pl": "Rozejrzyj się ogólnie po całej fabryce.",
+      "pl": "Rozejrzeć się po całej fabryce.",
       "kr_sha256": "3f557ad6246d2f5abd7edda28077072ea6a82edc102dd62e54d6d325161c22c8",
-      "en_sha256": "c68d173ae975206a47f5b73bdb95a23d50ebf7a43b1eed1e5973377238c46945",
-      "origin": "ai"
+      "en_sha256": "c68d173ae975206a47f5b73bdb95a23d50ebf7a43b1eed1e5973377238c46945"
     },
     "dataList[id=10511].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "b4da15fc02fbdd39cc4fa445ba526d5003af66d344b7a4ace3981f073d028b43",
-      "en_sha256": "3db1c27762855d618c62fe6e32fe0ca402235eac97f7d85be9656a4d0999152c",
-      "origin": "ai"
+      "en_sha256": "3db1c27762855d618c62fe6e32fe0ca402235eac97f7d85be9656a4d0999152c"
     },
     "dataList[id=10511].options[#1].message": {
-      "pl": "Przyjrzyj się bliżej właścicielowi fabryki i pracownikowi.",
+      "pl": "Dokładnie przyjrzeć się właścicielowi i pracownikowi.",
       "kr_sha256": "5a8f952b2996ab7e0910c07118139d8a042405498dc043279de5c248fb3aa2b1",
-      "en_sha256": "f8360ceac0dc4fa34de9d99d76453a23cb8f746814757585091af0bb99cb5db9",
-      "origin": "ai"
+      "en_sha256": "f8360ceac0dc4fa34de9d99d76453a23cb8f746814757585091af0bb99cb5db9"
     },
     "dataList[id=10511].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Lenistwa. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "df710bf8055a42da3d060926c18fac27f38a6eea90c790d40c0de6216e5597c8",
-      "en_sha256": "7b4332a8ef264091ace49398c866fcfaa7c5266781b584deb46488960b2664cc",
-      "origin": "ai"
+      "en_sha256": "7b4332a8ef264091ace49398c866fcfaa7c5266781b584deb46488960b2664cc"
     },
     "dataList[id=10512].desc": {
-      "pl": "Znajdujemy się na przypadkowej ulicy T Corp. Pracownik Poboru zbiera podatki od obywatela.\\n\\n„Będziecie płacić w czasie, czy w gotówce?”\\n\\n„Jak już powiedzieliśmy, nasz Podatek Czasu już w całości zapłacony! Poza tym trzysta milionów Ahn? To absurd...!”\\n\\n„Zapisy stwierdzają, że nabraliście dodatkowych zobowiązań Podatku Czasu z tytułu podatku od darowizny.”\\n\\n„Nie wierzę. Czy to przez to, że rozdałem swój czas dzieciom z Zaułków?”\\n\\n„Podarowałem im tylko trzysta godzin, więc jak to nagle turli się w trzysta milionów Ahn podatku?! To nie ma żadnego sensu!”\\n\\n„Obliczenia podatkowe T Corp. są zawsze wyjątkowo dokładne.”\\n\\nPoborca Czasu kroczy ku obywatelowi, by go zneutralizować.",
+      "pl": "Na ulicy T Corp. poborca czasu zatrzymał pewnego człowieka i ściąga od niego podatek.\n\n“Płaci pan czasem czy pieniędzmi?”\n\n“Mówię przecież… zapłaciliśmy cały podatek od czasu! A do tego trzysta milionów ahn…”\n\n“To podatek od czasu naliczony z tytułu podatku od darowizny.”\n\n“Chyba nie chodzi o ten czas, który niedawno rozdałem dzieciom z Zaułków?”\n\n“Podarowałem raptem trzysta godzin, a mam zapłacić trzysta milionów ahn podatku od czasu? To chore!”\n\n“Wyliczenia podatkowe T Corp. są zawsze dokładne.”\n\nPoborca czasu wielkimi krokami podchodzi do obywatela, żeby go obezwładnić.",
       "kr_sha256": "0b09d1da275d22d1e63b37d1425c97537c6b184921702d6fc93fcc92d1b49639",
-      "en_sha256": "e147a933b5867c2945fdc5ba9cf924e99b0044cda309a57640a2683103aef651",
-      "origin": "ai"
+      "en_sha256": "e147a933b5867c2945fdc5ba9cf924e99b0044cda309a57640a2683103aef651"
     },
     "dataList[id=10512].name": {
-      "pl": "Pobór Podatków T Corp.",
+      "pl": "Pobór podatków T Corp.",
       "kr_sha256": "d14b257d6787c2cf3ae8beefc178f06617a863f23bc281ed5eb53e6201aa2c15",
-      "en_sha256": "5d4003d0fb72a5bc96c86a689f2f2da4686ab13c71a0a4fff59637c8d03e7359",
-      "origin": "ai"
+      "en_sha256": "5d4003d0fb72a5bc96c86a689f2f2da4686ab13c71a0a4fff59637c8d03e7359"
     },
     "dataList[id=10512].options[#0].message": {
-      "pl": "Zagadujemy.",
+      "pl": "Zagadnąć.",
       "kr_sha256": "2f0e7acd40093b23c372c297604ef05bf508e6afc6f8e6d29eeafadbcb0c1101",
-      "en_sha256": "a37b050de90dbe7dfe82dd7c330af97b50fe10068906ba819cccaa68a39f9a01",
-      "origin": "ai"
+      "en_sha256": "a37b050de90dbe7dfe82dd7c330af97b50fe10068906ba819cccaa68a39f9a01"
     },
     "dataList[id=10512].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Smutku i Lenistwa. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Przygnębienie · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "122ea8cc8366bc110f7ac392f4aa132db767ea227d4537c94982899284a50319",
-      "en_sha256": "5002b2726f6c392d0884fbcb8886dbe266e018146741b8e3619d3f4bf8e2e7c6",
-      "origin": "ai"
+      "en_sha256": "5002b2726f6c392d0884fbcb8886dbe266e018146741b8e3619d3f4bf8e2e7c6"
     },
     "dataList[id=10512].options[#1].message": {
-      "pl": "Omijamy.",
+      "pl": "Przejść obok.",
       "kr_sha256": "2a37ff8b65f5006b1deb3be506677177a1c113fc68ae975065061af7539aaed7",
-      "en_sha256": "5bd87b0e14d9eebf01f6882ec3cfab0cc1aa6704944aee691abfda059fe97526",
-      "origin": "ai"
+      "en_sha256": "5bd87b0e14d9eebf01f6882ec3cfab0cc1aa6704944aee691abfda059fe97526"
     },
     "dataList[id=10512].options[#1].result[#0]": {
-      "pl": "Wygląda na to, że będzie się musiał jakoś bronić w Biurze Poboru.\\n\\nNie tak, by twoja interwencja cokolwiek zmieniła.\\n\\n... Nagle zdajesz sobie sprawę, że to właśnie takie myśli uczyniły z T Corp. to miejsce. Odwracasz się gwałtownie i próbujesz interweniować...\\n\\n... Lecz Poborca Czasu zdążył już wydrzeć czas obywatelowi, spowalniając go do pełzania.",
+      "pl": "Wygląda na to, że zostaje mu tylko dogadać się w urzędzie poboru.\n\nNasze wtrącanie się niczego nie zmieni.\n\nNagle dotarło do mnie, że to właśnie takie myślenie uczyniło T Corp. tym, czym jest, więc chciałem go zagadnąć, ale…\n\nobywatelowi już odebrano cały czas, jaki miał, i stał się bezgranicznie powolny.",
       "kr_sha256": "3879ed25604cab094d7df371c4489c5fb557b0d8ae30e90998a4c06e9a8cd00a",
-      "en_sha256": "e8a1922b527212c0b924baf859b52be01721a4446c33ac0f331b3caa30cbddb4",
-      "origin": "ai"
+      "en_sha256": "e8a1922b527212c0b924baf859b52be01721a4446c33ac0f331b3caa30cbddb4"
     },
     "dataList[id=10513].desc": {
-      "pl": "Ludzie każdego stanu, z różną liczbą godzin do dyspozycji w ciągu dnia, mówią i poruszają się w różnym tempie.\\n\\nDźwięk tej dziwnej nierówności napełnia ulicę niespójnością.\\n\\nW tym chaosie dwoje ludzi przykuwa twoją uwagę.\\n\\nBogato wyglądający młodzieniec, mimo oczywistego dostatku czasu, szybko rusza w stronę ulic...\\n\\n... a biednie wyglądający starzec, mimo oczywistego niedostatku czasu, powoli wchodzi do zaułka z pogodną miną.\\n\\nKogo śledzić?",
+      "pl": "Ludzie, z których każdy ma inny czas, mówią i poruszają się to wolno, to szybko.\n\nDziwaczne dźwięki biorące się z tego rozjechania wypełniają ulicę nierównowagą.\n\nWtedy przed oczami przemykają mi dwie osoby wpatrzone w zegarki.\n\nZamożnie wyglądający młodzieniec, choć zdaje się mieć mnóstwo czasu, śpieszy w stronę ulicy,\n\na ktoś, kto wygląda na starca, choć czasu ma chyba niewiele, ze spokojną miną skręca w zaułek.\n\nZa kim pójść?",
       "kr_sha256": "8d7417b81a51d734e732c07c0be4e150df332226ac458a4299804426428ffdc8",
-      "en_sha256": "0c934c4a164cfcfa686834ae2cf2014b051fafc565aed0a4140d5cabbb4b86b6",
-      "origin": "ai"
+      "en_sha256": "0c934c4a164cfcfa686834ae2cf2014b051fafc565aed0a4140d5cabbb4b86b6"
     },
     "dataList[id=10513].name": {
-      "pl": "Ulice T Corp.",
+      "pl": "Ulica T Corp.",
       "kr_sha256": "af7017f865ccfaeeb5d94f2318f5fef29efa69d19edd1c83c25074d7025bcdab",
-      "en_sha256": "69503b53f140784e28cec3b22d75823f71d61e1ab04bddcc33638fd4b271f44c",
-      "origin": "ai"
+      "en_sha256": "69503b53f140784e28cec3b22d75823f71d61e1ab04bddcc33638fd4b271f44c"
     },
     "dataList[id=10513].options[#0].message": {
-      "pl": "Śledzimy młodzieńca.",
+      "pl": "Pójść za młodzieńcem.",
       "kr_sha256": "9b638544416a15871e52e8f74a59aa0372a86a7f94af9113e6af93b9af89f128",
-      "en_sha256": "e590eb96270d8e7d5610949ceb7b59a03a8d7405f5fbdf41db4e62918867cdf7",
-      "origin": "ai"
+      "en_sha256": "e590eb96270d8e7d5610949ceb7b59a03a8d7405f5fbdf41db4e62918867cdf7"
     },
     "dataList[id=10513].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Ochłoty. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Pycha · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "944c17c350332253db767bda0bd26afd2ce02440907e6171ba3aa2d7d9d4137f",
-      "en_sha256": "684c758764d56262753c09b150772513a2de3d20561dd007d8b22df23d23e0ee",
-      "origin": "ai"
+      "en_sha256": "684c758764d56262753c09b150772513a2de3d20561dd007d8b22df23d23e0ee"
     },
     "dataList[id=10513].options[#1].message": {
-      "pl": "Śledzimy starca.",
+      "pl": "Pójść za starcem.",
       "kr_sha256": "94cdb3603a2aa797815a91136a208013991885a5bb50bc0565b8a0f13137c052",
-      "en_sha256": "7242797ab060b75496cb530ef70567bfbda3fbafe64998b531d15a12210c2a6c",
-      "origin": "ai"
+      "en_sha256": "7242797ab060b75496cb530ef70567bfbda3fbafe64998b531d15a12210c2a6c"
     },
     "dataList[id=10513].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Żądzy. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Lenistwo · Żądza). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "27afa40c566eb0f9953bb0ed23dc82d0d3937cc52d6eefad2f12945b1f4bd208",
-      "en_sha256": "2594b2cf5d84ead6e4d35b09b329f8947f3fc32948e4fdb68c53472fb1fef01d",
-      "origin": "ai"
+      "en_sha256": "2594b2cf5d84ead6e4d35b09b329f8947f3fc32948e4fdb68c53472fb1fef01d"
     },
     "dataList[id=10513].options[#2].message": {
-      "pl": "Nie śledzimy nikogo.",
+      "pl": "Nie iść za nikim.",
       "kr_sha256": "7b987063dd181378a11f191400373a0c545184e0af247df67e4122d41a1a760b",
-      "en_sha256": "ecde4b8840fd104defb1e4d123cdf2bfdb76644eec26619005f2a6ac49c2e27f",
-      "origin": "ai"
+      "en_sha256": "ecde4b8840fd104defb1e4d123cdf2bfdb76644eec26619005f2a6ac49c2e27f"
     },
     "dataList[id=10513].options[#2].result[#0]": {
-      "pl": "Oni po prostu zajmują się swoimi sprawami, spędzając swój czas po swojemu.\\n\\nCzemu ich ścigać? My też wydamy nasz czas po swojemu.\\n\\nRozmyślając o nierówności czasu, szliście dalej ulicą.",
+      "pl": "Oni po prostu spędzają swój czas.\n\nTo i my nie będziemy za nimi chodzić, tylko spędzimy swój.\n\nSzedłem ulicą, myśląc o niesprawiedliwym czasie.",
       "kr_sha256": "52fe5ad7d8e72b14098539da16e93e0ec8c00d6b88442fd0b0d73b1f95874837",
-      "en_sha256": "60a3b43c53a28820c25fea84285c548a9a7dc82c3487f33052981f721573c96c",
-      "origin": "ai"
+      "en_sha256": "60a3b43c53a28820c25fea84285c548a9a7dc82c3487f33052981f721573c96c"
     },
     "dataList[id=10514].desc": {
-      "pl": "Tajna kryjówka Yurodiviye. Yurodivy z zapałem recytuje teksty, które przekazał im Święty.\\n\\n„Staliśmy się niczym więcej niż trybikami w maszynie, która istnieje wyłącznie dla przemysłowców, burżuazji i Skrzydeł.”\\n\\n„Cóż innego, jakie inne ludzkie więzi pozostały między Obywatelami poza wąskim własnym interesem i bezdusznymi więzami tworzonymi przez kapitał?\\n\\n„Wobec tego odrzucimy zimny, pozbawiony uczuć metal, który nazywamy monetą; zamiast tego wymieniać się będziemy ciepłem, którego wzajemnie potrzebujemy!”\\n\\n„Dla mających prawa Gniazd są tarczami chroniącymi ich przywileje; dla nieposiadających są natomiast łańcuchami, które nas kują!”\\n\\n„Więc wzniecimy się przeciw prawom Gniazda! Pokażemy im gniew nieposiadających!”\\n\\n„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów; a do zdobycia — świat, w którym nikt nie zna głodu!”\\n\\nYurodivy nagle wskazuje w naszą stronę.\\n\\nWygląda na to, że będziemy musieli coś odpowiedzieć.",
+      "pl": "Tajna kryjówka Jurodiwych. Jeden z aktywistów żarliwie odczytuje tam tekst przekazany przez świętego.\n\n“Staliśmy się trybikami fabrykantów, klas posiadających i Skrzydeł.”\n\n“Jakaż inna więź została między ludźmi Miasta prócz nagiego interesu i bezdusznej gotówki?”\n\n“Dlatego zamiast zimnych monet będziemy wymieniać ciepło, którego sobie nawzajem potrzebujemy, by się rozumieć i dzielić się bez końca!”\n\n“Czyż prawo Gniazda nie jest jedynie produktem ubocznym bezpieczeństwa posiadaczy i kajdanami, którymi mają władać nad tymi, którzy nie mają nic?”\n\n“A zatem sprzeciwimy się prawu Gniazda i pokażemy gniew tych, którzy nie mają nic!”\n\n“Jurodiwi nie mają nic do stracenia prócz swych kajdan, a do zdobycia mają świat, w którym nikt nie chodzi głodny!”\n\nW tej chwili czytający aktywista wskazał na nas.\n\nChyba trzeba jakoś zareagować.",
       "kr_sha256": "e09cd9ba3c198f887dad7498f6fdcc78778c7d9c89117b8f61a9eae71af062c1",
-      "en_sha256": "99a57e2dea8e249e9b7c14772b89ce9bdee5e039ca471623dcfbe87bed68fd0c",
-      "origin": "ai"
+      "en_sha256": "99a57e2dea8e249e9b7c14772b89ce9bdee5e039ca471623dcfbe87bed68fd0c"
     },
     "dataList[id=10514].name": {
-      "pl": "Tajna kryjówka Jurodiwych",
+      "pl": "Kryjówka Jurodiwych",
       "kr_sha256": "cbbd5c1ab235cb72e490d696f173d1baee8cb4ffe936027dc4d7bf6de197f6b9",
-      "en_sha256": "5301c1405bc833be78f546853a33dfd2922031ddb3807193c19424bfab6123fd",
-      "origin": "ai"
+      "en_sha256": "5301c1405bc833be78f546853a33dfd2922031ddb3807193c19424bfab6123fd"
     },
     "dataList[id=10514].options[#0].message": {
-      "pl": "Y-Yurodiviye Miasta, zjednoczcie się!",
+      "pl": "J-Jurodiwi Miasta, łączcie się!",
       "kr_sha256": "3f7876fcbe089875d39a841a3facd1d645199b35f2f2c146a763a49334ee0bdd",
-      "en_sha256": "6bc8f60039e76ac14420d932b8f8f10839b820c924a74c2994834e77ecf5429e",
-      "origin": "ai"
+      "en_sha256": "6bc8f60039e76ac14420d932b8f8f10839b820c924a74c2994834e77ecf5429e"
     },
     "dataList[id=10514].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu, Zazdrości i Ochłoty. Sukces daje podarunek E.G.O Drgania.",
+      "pl": "Test z ułatwieniem (Gniew · Zazdrość · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "af8709f76ef13420432f7b587d961591292326f2829232090ae8ecd9ffd71309",
-      "en_sha256": "302b4527a987a74872b38ae23e2b621a184b0d742ce6d0556b91f3e286caafdf",
-      "origin": "ai"
+      "en_sha256": "302b4527a987a74872b38ae23e2b621a184b0d742ce6d0556b91f3e286caafdf"
     },
     "dataList[id=10514].options[#1].message": {
-      "pl": "Ładna myśl, ale nie ma szans, by zadziałała.",
+      "pl": "Dobry pomysł, ale nie ma szans, żeby się udał.",
       "kr_sha256": "d7ebe4c8c0e98df7ada6d9f4cea589506374669219489acdcb09244d16455816",
-      "en_sha256": "b5f9c4ae29820549ca86c7e06e04849a7cb5dd94d8289f5bb56bc2b1c980c70b",
-      "origin": "ai"
+      "en_sha256": "b5f9c4ae29820549ca86c7e06e04849a7cb5dd94d8289f5bb56bc2b1c980c70b"
     },
     "dataList[id=10514].options[#1].result[#0]": {
-      "pl": "Ledwie Grzesznik kończy, w pokoju natychmiast robi się zimno i cicho.\\n\\nYurodivy wyglądający na przywódcę wskazuje na drzwi i daje znak, byście wyszli.\\n\\nOpuszczacie miejsce, zanim coś się stanie.",
+      "pl": "Po słowach Grzesznika atmosfera dookoła lodowacieje.\n\nAktywista, który wygląda na przywódcę, wskazuje drzwi i daje znak, żebyśmy wyszli.\n\nZanim spotkało nas coś złego, szybko wynieśliśmy się z kryjówki.",
       "kr_sha256": "0e494c4806c3a1d542e2658549a5be0f5c136926c3c5c912686b0d04a71fe4db",
-      "en_sha256": "21ace796d7bab845acb27970028b11118c20fc6562e8a1a7783c999091a25b4f",
-      "origin": "ai"
+      "en_sha256": "21ace796d7bab845acb27970028b11118c20fc6562e8a1a7783c999091a25b4f"
     },
     "dataList[id=10515].desc": {
-      "pl": "Widzisz ofiarę Time Rippera.\\n\\nNie sposób jej nawet dotknąć przez zjawisko superpozycji przemieszczenia czasoprzestrzennego.\\n\\nCzy da się jakoś pomóc?",
+      "pl": "Jest tu ofiara, która zastygła w bezruchu po ataku Rozpruwacza Czasu.\n\nZ powodu nakładania się przesunięć czasoprzestrzennych nie da się jej nawet dotknąć.\n\nCzy da się jakoś pomóc temu człowiekowi?",
       "kr_sha256": "141d8f13b10d46b8d5a17db5cf347389efa6e2fa04990250137c75767778d7d6",
-      "en_sha256": "99a9e4f7068b4f02d0e7c41d00629201f23eacea04c3920a0b71de86b953e049",
-      "origin": "ai"
+      "en_sha256": "99a9e4f7068b4f02d0e7c41d00629201f23eacea04c3920a0b71de86b953e049"
     },
     "dataList[id=10515].name": {
-      "pl": "Scena Zabójstwa Czasu",
+      "pl": "Miejsce zabójstwa czasu",
       "kr_sha256": "566219a2cb051e12a799879f800e38daf2b4231f4f5f843435378a8125b40b19",
-      "en_sha256": "d71c533f1b014d8cda04adbc3221497ce928aad8b529bb655a0bc031e952643f",
-      "origin": "ai"
+      "en_sha256": "d71c533f1b014d8cda04adbc3221497ce928aad8b529bb655a0bc031e952643f"
     },
     "dataList[id=10515].options[#0].message": {
-      "pl": "Próbujemy pomóc.",
+      "pl": "Pomóc.",
       "kr_sha256": "8105e00e3fef76818ab6a0df35f4c9939ad0677a941ec5974dee63c366f4cbdc",
-      "en_sha256": "4c46c271dc9e0795e18be0473ec14eea2d19f06a2d94192f5f145825f59e06d0",
-      "origin": "ai"
+      "en_sha256": "4c46c271dc9e0795e18be0473ec14eea2d19f06a2d94192f5f145825f59e06d0"
     },
     "dataList[id=10515].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa, Ochłoty i Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo · Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "8f3bc708529efe2941c5e4a60292a2dd0be8586fe1fe8fbd99d706f875a9db60",
-      "en_sha256": "2b56b7b2c0e50202612035eb430587447234cadb3622d6238c5446ac7aa8a8d1",
-      "origin": "ai"
+      "en_sha256": "2b56b7b2c0e50202612035eb430587447234cadb3622d6238c5446ac7aa8a8d1"
     },
     "dataList[id=10515].options[#1].message": {
-      "pl": "Ignorujemy i ruszamy dalej.",
+      "pl": "Zignorować.",
       "kr_sha256": "910496dc298a31f95eba1ae6239ce9e375b13a79d7a664c166daed21f89f397a",
-      "en_sha256": "a62c54612b9ce51bffac10a9c43fd49fee3c3de2c5be64cf4fc6514d8e1e6f62",
-      "origin": "ai"
+      "en_sha256": "a62c54612b9ce51bffac10a9c43fd49fee3c3de2c5be64cf4fc6514d8e1e6f62"
     },
     "dataList[id=10515].options[#1].result[#0]": {
-      "pl": "Trzeba ruszyć w pogoń za Time Ripperem.\\n\\nNie ma czasu do stracenia.",
+      "pl": "Musimy ścigać Rozpruwacza Czasu.\n\nNie ma czasu do stracenia.",
       "kr_sha256": "21ec9e96338b6dae890d20a9facbb7c5d941df18d304646386496cd0d769d372",
-      "en_sha256": "e0836b7ef93354a7ff7f3b88175d82c82c4f79f141d968e4d6c88f042f4d4bb2",
-      "origin": "ai"
+      "en_sha256": "e0836b7ef93354a7ff7f3b88175d82c82c4f79f141d968e4d6c88f042f4d4bb2"
     },
     "dataList[id=910901].desc": {
-      "pl": "Wkraczamy do Dungeonu Głębin. Przypomina ulicę T Corp.\\n\\nPośród tłumów zapracowanych przechodniów spostrzegamy świecącą maszynę sprzedającą nieopodal.\\n\\nZ ulicami całkowicie pozbawionymi barwy...\\n\\n... świat maszyny zdaje się rezonować o wiele żywiej z naszym sercem.\\n\\nRozglądając się, inni przechodnie zdają się niczego niezwykłego nie zauważać.\\n\\nNa automacie widnieją rzędy przycisków.\\n\\nCo robimy?",
+      "pl": "Weszliśmy do lochu wyobrażeń przypominającego zaułek T Corp.\n\nNiedaleko, wśród przechodzących ludzi, widać automat z napojami, który zachował swoje światło.\n\nMoże dlatego, że ulicy odebrano kolory?\n\nŚwiatło bijące z automatu wdziera się w serce jeszcze mocniej.\n\nIdąc za światłem, dotarliśmy do automatu.\n\nZnów rozglądam się dookoła, ale inni przechodnie wciąż chyba nie czują nic dziwnego.\n\nNa automacie ciągnie się rząd przycisków.\n\nCo robimy?",
       "kr_sha256": "f16943791e6ef1baba3c899763f3077a2e5ab826341e897c75d994b84da4ec67",
-      "en_sha256": "9e6de7420f2991549548d9cbae1bd2a0f9260add6d3493286e76adfc72aef136",
-      "origin": "ai"
+      "en_sha256": "9e6de7420f2991549548d9cbae1bd2a0f9260add6d3493286e76adfc72aef136"
     },
     "dataList[id=910901].name": {
-      "pl": "Punkt Startowy Odnowienia Dungeonu „Czas Zabijania Czasu”",
+      "pl": "Czas zabijania czasu: odnowiony loch, punkt startowy",
       "kr_sha256": "fcbde925b9aadad3ef1da104cdbc769d607c7d2e475f574c68072f9be7abb66d",
-      "en_sha256": "2d3cdc376adfbb5a9d6713c6105925e4ff932945d58656bab0b575cc5af2eb93",
-      "origin": "ai"
+      "en_sha256": "2d3cdc376adfbb5a9d6713c6105925e4ff932945d58656bab0b575cc5af2eb93"
     },
     "dataList[id=910901].options[#0].message": {
-      "pl": "Przyciskamy jeden z przycisków w górnym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w najwyższym rzędzie.",
       "kr_sha256": "7ed6fa22a733f18f1146e38b9b959a28c741f96bc571d57a9cae8004f62d13d2",
-      "en_sha256": "a5801470f3f5f97e3a3851adcb438e07717a3eda56cb8c743f9c00c9b98620e6",
-      "origin": "ai"
+      "en_sha256": "a5801470f3f5f97e3a3851adcb438e07717a3eda56cb8c743f9c00c9b98620e6"
     },
     "dataList[id=910901].options[#0].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Drgania",
+      "pl": "Otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "6dcad4951d81c13ca1fdf1d5acab46b614f9f4daefafb538229afcf824624a89",
-      "en_sha256": "6a4f7eec51c77152a04b9d98af63fea4ed7b98f2b7ddd3ab09126925913c5659",
-      "origin": "ai"
+      "en_sha256": "6a4f7eec51c77152a04b9d98af63fea4ed7b98f2b7ddd3ab09126925913c5659"
     },
     "dataList[id=910901].options[#0].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\\n\\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\\n\\nDokładnie nie wiemy, jak ta sprawa się zakończy...\\n\\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.\n\nDo prawdy o Czasie zabijania czasu zostało już niewiele.\n\nNie wiemy jeszcze, jak skończy się ta sprawa,\n\nale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
-      "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
-      "origin": "ai"
+      "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b"
     },
     "dataList[id=910901].options[#1].message": {
-      "pl": "Przyciskamy jeden z przycisków w środkowym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w środkowym rzędzie.",
       "kr_sha256": "d5ad0463497a22ef9d043b3d0d399d707d8ecb286e7a84a944f7538bbafe3c46",
-      "en_sha256": "bce7f3b33073348f8640179eb8b230b5323656af0482bfdfdd56c6f1067a39e4",
-      "origin": "ai"
+      "en_sha256": "bce7f3b33073348f8640179eb8b230b5323656af0482bfdfdd56c6f1067a39e4"
     },
     "dataList[id=910901].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Drgania",
+      "pl": "Otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "6dcad4951d81c13ca1fdf1d5acab46b614f9f4daefafb538229afcf824624a89",
-      "en_sha256": "6a4f7eec51c77152a04b9d98af63fea4ed7b98f2b7ddd3ab09126925913c5659",
-      "origin": "ai"
+      "en_sha256": "6a4f7eec51c77152a04b9d98af63fea4ed7b98f2b7ddd3ab09126925913c5659"
     },
     "dataList[id=910901].options[#1].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\\n\\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\\n\\nDokładnie nie wiemy, jak ta sprawa się zakończy...\\n\\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.\n\nDo prawdy o Czasie zabijania czasu zostało już niewiele.\n\nNie wiemy jeszcze, jak skończy się ta sprawa,\n\nale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
-      "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
-      "origin": "ai"
+      "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b"
     },
     "dataList[id=910901].options[#2].message": {
-      "pl": "Przyciskamy jeden z przycisków w dolnym rzędzie.",
+      "pl": "Nacisnąć jeden z przycisków w najniższym rzędzie.",
       "kr_sha256": "9515c8809500e5701062717c60429d6cc7807a70cf5ceab187496948081aafe9",
-      "en_sha256": "2c8e6a1a367db56f7a830733d06369a94c1a83c39dbdca5acace40d0531f6ec6",
-      "origin": "ai"
+      "en_sha256": "2c8e6a1a367db56f7a830733d06369a94c1a83c39dbdca5acace40d0531f6ec6"
     },
     "dataList[id=910901].options[#2].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O bez atrybutu",
+      "pl": "Otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "627390042f01189e5490f2ac76d61614ff3fc97a52e3eb871e19c4e3a97dae8e",
-      "en_sha256": "caf802972f5c60a8b4015a8a90fc255f5f427b4346e945575c97348f2055834d",
-      "origin": "ai"
+      "en_sha256": "caf802972f5c60a8b4015a8a90fc255f5f427b4346e945575c97348f2055834d"
     },
     "dataList[id=910901].options[#2].result[#0]": {
-      "pl": "Podnosimy podarunek E.G.O, który z głuchym stuknięciem wypadł z automatu.\\n\\nJesteśmy <i>tak</i> blisko odsłonięcia prawdy Czasu Zabijania Czasu.\\n\\nDokładnie nie wiemy, jak ta sprawa się zakończy...\\n\\n... ale postanawiamy ruszać naprzód, mając ten blask za przewodnika.",
+      "pl": "Automat z łoskotem wypluł E.G.O Gift, a ja go podniosłem.\n\nDo prawdy o Czasie zabijania czasu zostało już niewiele.\n\nNie wiemy jeszcze, jak skończy się ta sprawa,\n\nale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.",
       "kr_sha256": "d900de00f8b0ecd85429195f8ee2e10656aa5b1826ae10c8015a9b3426c899ca",
-      "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b",
-      "origin": "ai"
+      "en_sha256": "fca7eae11277d7ccf1a137c1719129b9e81d9b6a1206f9ff818fa0805e0a9f8b"
     },
     "dataList[id=910902].desc": {
-      "pl": "Zastajemy znajome miejsce odpoczynku.\\n\\nWejście jest zamknięte, a na szklanych drzwiach przylepiona jest nota.\\n\\n„Przepraszamy. Z powodów osobistych właściciela nie jesteśmy dziś otwarci.”\\n\\n„W zamian urządzenie Syntezy pozostaje dostępne; klienci pragnący skorzystać z Syntezy uprzejmie proszeni są o użycie urządzenia obok wejścia!”\\n\\nCo robimy?",
+      "pl": "Znajomo wyglądające miejsce odpoczynku.\n\nWejście jest zamknięte, a na szklanych drzwiach coś przyklejono.\n\n‘Przepraszamy. Z przyczyn osobistych właściciela dziś nieczynne.’\n\n‘Urządzenie do fuzji jest jednak dostępne. Klientów, którzy chcą skorzystać z fuzji, uprzejmie prosimy o użycie urządzenia obok wejścia. Serdecznie dziękujemy!’\n\nCo robimy?",
       "kr_sha256": "46ab25be2c2ef0613488e21fcf7117a388bb2e70dbfd7f82acad89a2e8f0466f",
-      "en_sha256": "ff1062b18f1dc44180c6be6d7e85e4db16432b2e372614f84275763ff9b8ccaa",
-      "origin": "ai"
+      "en_sha256": "ff1062b18f1dc44180c6be6d7e85e4db16432b2e372614f84275763ff9b8ccaa"
     },
     "dataList[id=910902].name": {
-      "pl": "Odnowienie Dungeonu „Czas Zabijania Czasu” — Synteza",
+      "pl": "Czas zabijania czasu: odnowiony loch, fuzja",
       "kr_sha256": "0a1f540823920546046397cc17fdccba8d825cd854fd98549da91d09ef9e949a",
-      "en_sha256": "7a2ef063baf2c1293cacdb821fc3f1206cf7b12d6eac111762a82a631682242f",
-      "origin": "ai"
+      "en_sha256": "7a2ef063baf2c1293cacdb821fc3f1206cf7b12d6eac111762a82a631682242f"
     },
     "dataList[id=910902].options[#0].message": {
-      "pl": "Spróbujemy włożyć Srebrną Kopertę Zegara i Grawerowane Wskazówki Zegara.",
+      "pl": "Włożyć Srebrną Kopertę Zegarka i Grawerowaną Wskazówkę.",
       "kr_sha256": "f7547bc0774c3f571bff3c839c0e7366d71e31072c33d272469338c8db7b0529",
-      "en_sha256": "302b423d03e4e8cde6657b54887c5e971156cb0c470b277165a8abf08f2da143",
-      "origin": "ai"
+      "en_sha256": "302b423d03e4e8cde6657b54887c5e971156cb0c470b277165a8abf08f2da143"
     },
     "dataList[id=910902].options[#0].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=910902].options[#1].message": {
-      "pl": "Spróbujemy włożyć Srebrną Kopertę Zegara i Zardzewiałe Wskazówki Zegara.",
+      "pl": "Włożyć Srebrną Kopertę Zegarka i Zardzewiałą Wskazówkę.",
       "kr_sha256": "8d1a65971484d535a063a23f624ef9d207cd7037dc1ae6fb5312ac6f98b09f05",
-      "en_sha256": "fa4b2a55792d36eedcc6c659325026feb3201b77291038389a57f220ee7aa224",
-      "origin": "ai"
+      "en_sha256": "fa4b2a55792d36eedcc6c659325026feb3201b77291038389a57f220ee7aa224"
     },
     "dataList[id=910902].options[#1].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=910902].options[#2].message": {
-      "pl": "Spróbujemy włożyć Zblakłą Kopertę Zegara i Grawerowane Wskazówki Zegara.",
+      "pl": "Włożyć Wyblakłą Kopertę Zegarka i Grawerowaną Wskazówkę.",
       "kr_sha256": "ae0c783c331b77160199fa63a9e57e3108e3946976d447bad03d0e726dcf4601",
-      "en_sha256": "384d0d0b50aafcbc3fbeb7b4de0fa2a858416a84a867ac7463b4fcc2389cf07e",
-      "origin": "ai"
+      "en_sha256": "384d0d0b50aafcbc3fbeb7b4de0fa2a858416a84a867ac7463b4fcc2389cf07e"
     },
     "dataList[id=910902].options[#2].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=910902].options[#3].message": {
-      "pl": "Spróbujemy włożyć Zblakłą Kopertę Zegara i Zardzewiałe Wskazówki Zegara.",
+      "pl": "Włożyć Wyblakłą Kopertę Zegarka i Zardzewiałą Wskazówkę.",
       "kr_sha256": "df835cbe2a5e82e774501a6e3f6594b80612502980fcdbc6953ba834a1168025",
-      "en_sha256": "743ff5a166ff664a263ad4b2faf15cc6be1e89406996050dbdf2042f15531d98",
-      "origin": "ai"
+      "en_sha256": "743ff5a166ff664a263ad4b2faf15cc6be1e89406996050dbdf2042f15531d98"
     },
     "dataList[id=910902].options[#3].result[#0]": {
-      "pl": "Po długiej serii chrzęstów, po chwili z urządzenia wypada podarunek E.G.O.",
+      "pl": "Po dłuższym klekotaniu z urządzenia wypadł E.G.O Gift.",
       "kr_sha256": "0765c7c9088d0c86068d6601755575e1cc2cec1d2c2122fdbec3ba5f13e5ffe3",
-      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415",
-      "origin": "ai"
+      "en_sha256": "7bceccd495a8f42d8064bac340383ca57b9b89cf72a03054e926b4a50e0ac415"
     },
     "dataList[id=910902].options[#4].message": {
-      "pl": "Nie ma niczego, co wydawałoby się właściwe do włożenia w to urządzenie.",
+      "pl": "Nie ma nic, co warto by włożyć.",
       "kr_sha256": "edce9566bac3b35521182a98e04e6bef4715a46b1cf29c24b2712bba6a14a919",
-      "en_sha256": "aba43be6194e523b1ef5d75f8116dc2c1982b0f70d364df55bb602a1da90da9c",
-      "origin": "ai"
+      "en_sha256": "aba43be6194e523b1ef5d75f8116dc2c1982b0f70d364df55bb602a1da90da9c"
     },
     "dataList[id=910902].options[#4].result[#0]": {
-      "pl": "Nie posiadamy niczego szczególnie nadającego się do włożenia w urządzenie.\\n\\nNie pozostaje nic innego, jak zawrócić na drogę.",
+      "pl": "Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.\n\nZ żalem ruszyliśmy dalej.",
       "kr_sha256": "92f82ce4d1df27f2734441afd9f9fb1df78ff56f6d1d5325ad9d52c3f464cca2",
-      "en_sha256": "08cf13cbefebccaab66e0d1c41aa96ae62ee6c2bcd396b5c0aa679573f35c584",
-      "origin": "ai"
+      "en_sha256": "08cf13cbefebccaab66e0d1c41aa96ae62ee6c2bcd396b5c0aa679573f35c584"
     }
   }
 }

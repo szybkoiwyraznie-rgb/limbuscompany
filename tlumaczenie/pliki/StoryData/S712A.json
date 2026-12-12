@@ -1,0 +1,84 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Swoją drogą…>",
+      "kr_sha256": "b7577d51d6be2cf61be6da69b3a8dc0e7e3d66f2f535ff88f1260771cefc05cf",
+      "en_sha256": "e119db5c109e37df71407735609a3b014c0ecc145c46c3f4c99ec5172a0d8524"
+    },
+    "dataList[id=10].content": {
+      "pl": "Zakrzepła krew. Można uznać, że ma tę samą naturę.",
+      "kr_sha256": "644d67f7ef2d4a431db2c019d9275489546c0be4e9a4dc55038b67a04289019b",
+      "en_sha256": "8c02524ba2f267b79b82dd25ec918b6b11697f7c875fcb3eeb90f6dad74e882a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czy Krwiopijcy wszyscy… walczą w ten sposób?",
+      "kr_sha256": "90280ed9c05b30ac6add22ab275811123b0ff7de17e581c979fcd50f4a0d46c2",
+      "en_sha256": "45bcdfd229c27c03ed14995aa63e702ec836a10f85c3642e8014f141949a3bda"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jeśli przypomnieć sobie słowa pani Moses, to może być coś jak bliski krewny.",
+      "kr_sha256": "1ca34c9100075127cc64eaf2fe7ce3b5fc93e2c0ac96eccb50215b760138efd3",
+      "en_sha256": "0f061dd5d304d5097cac7d8a6da93bf69035b61a651e74fa965e10940f4b373f"
+    },
+    "dataList[id=13].content": {
+      "pl": "Więc to tę atrakcję wskazywali tamci Krwiopijcy.",
+      "kr_sha256": "d5557026a962c7d71c6974d5db55990d1e68cd7ab57d849de76df3110cd99c04",
+      "en_sha256": "d9f1ccc949758a0629de9dea6d187550ef2af2fba13cb4d48d5ec1dd99687792"
+    },
+    "dataList[id=14].content": {
+      "pl": "To urządzenie… chyba najsłynniejsze w tej strefie.",
+      "kr_sha256": "4dc8e2451ebd15af9db75168f00c44e5c44e6cfb4b3d9d2b0efbc7537aafd973",
+      "en_sha256": "7a37dfc67f1f3a3622a5933d46dfe3a25cc4d1d974c419ce4774ff54b99befb3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie pozostaje nic innego, jak wejść do środka…",
+      "kr_sha256": "73fa407527a32eb0693c376cf0b3ff347398339ad1863bd13efe338448b64dc5",
+      "en_sha256": "f56f9a9ba4e8fac84c053ca4a10b7fff1701101f5c8bc19f3200f9cb801c1332"
+    },
+    "dataList[id=1].content": {
+      "pl": "Bukłaki Krwi stąd, w przeciwieństwie do tych z pociągu, nie mogą wrócić do życia.",
+      "kr_sha256": "d2a49ffdce233f98fb57f3453550bf0a24540e65cf8fe560dccbd56466ee656e",
+      "en_sha256": "bc3797128f6d876ad6432afc94e4e095ecf4ab3d0f7e446a1f88410edc2afc8d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Fikserzy, którzy przyszli tu po nagrodę za obławę. Goście, którzy weszli, słysząc muzykę z parku rozrywki. Ludzie, którzy przyszli tu, każdy z własnym marzeniem.",
+      "kr_sha256": "93658fd8bd91ed333792355ea545634d658078a5482f37e4cbc1505e8c91c6c2",
+      "en_sha256": "a098a603a1561807c94dc3807034f210cacb424ec2842a0caf470a33171f47ea"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Od jakiegoś czasu zabijanie takich… przestało mnie w ogóle ruszać…>",
+      "kr_sha256": "377e0be415a44aa546ddd198aca3dd164c3a5186cae5c251c82fba8db8e99299",
+      "en_sha256": "e1ecd66495827610a8b71c2316cb90d11c8f5aca2e453e46d2fc2c7c5848580c"
+    },
+    "dataList[id=4].content": {
+      "pl": "…No właśnie.",
+      "kr_sha256": "b29b9d442048cc7f8aa3772ba2d4ec6352c23432d579cd1228b4a94b7f17e724",
+      "en_sha256": "755563e38d9c33c1c896446fd1180ad0c574d7dc00b65b0ff282c57e8d93a0db"
+    },
+    "dataList[id=5].content": {
+      "pl": "Sinclair powiedział to, wbijając broń w głowę konającego Bukłaka Krwi.",
+      "kr_sha256": "4bfd4e12f60a71024795c45c2713e173ea232e1f95f79d527e604e06f861ecbc",
+      "en_sha256": "698c9ec43ef01a6a46e9de62c0cc56b6ceb153ebf7cdfd2868495f533cd422b6"
+    },
+    "dataList[id=6].content": {
+      "pl": "Broń tych Bukłaków… przypomina tę z pociągu, tego Casse…",
+      "kr_sha256": "df8156780163eb36693dc556cb5dc9f5cc1836a8df15fa613ed524509aee1ef4",
+      "en_sha256": "630c29461d739380712f1500308026211f5da91369bd7853d3dc58c5549230a3"
+    },
+    "dataList[id=7].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "…ttiego, Krwiopijcy. Podobna, nie?",
+      "kr_sha256": "20050f8f818c95ca16cb0bcea0b825f616ee9491d2a68660a793082a2f00f85d",
+      "en_sha256": "14fe61fa3652985d15698bf733cea0fab347a40711290441ff8d87f00ac44cfc"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wystrojona w krew.",
+      "kr_sha256": "ad66070abc0fd959c2c1ecf9d714204aa9bf7d14cded379b044cc459a6da11da",
+      "en_sha256": "7b00bc923bb8eca5d9c6a1a19483679f405b61711d62fe6bde32693963f57895"
+    }
+  }
+}

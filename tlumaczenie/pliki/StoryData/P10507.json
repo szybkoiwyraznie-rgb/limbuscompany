@@ -1,0 +1,284 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "To wystarczy.",
+      "kr_sha256": "a42ca3f9b0b14f96eadc4c9f9aaec8e425a776cdcfa123639c645f59e3f4830a",
+      "en_sha256": "d147a0a54fb628a815205e6ad18f5f9aa8fa59068a98fa3640d30919776d0a03"
+    },
+    "dataList[id=10].content": {
+      "pl": "Według tego, co mi przekazano, tak.",
+      "kr_sha256": "b6379d9475ccc06a6997f574434a73fd54654a23ef93de07cd29dff4e5a42552",
+      "en_sha256": "8a1fcde4ff417664c34efacb757f89d0b805672724ab4acb7d091710c9b9ee1c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ugh… Mówiłem, że przepraszam… Czemu robicie mi coś takiego przez jedną głupią wpadkę w klubie…?!",
+      "kr_sha256": "5a147658a1f01eac9af5e425cbbf4fa40416468f9d08b425995050ac938a5275",
+      "en_sha256": "d8b1d3e5388945aab0462bfb71628ba55dd2525d61632c0bd5a3d38f78a946c9"
+    },
+    "dataList[id=12].content": {
+      "pl": "Mężczyzna krzyczał rozpaczliwie. W gardle bulgotała mu chyba flegma zmieszana z krwią, bo co chwila wydobywał się z niego obrzydliwy, chlupoczący dźwięk.",
+      "kr_sha256": "cf37bdf1a0162747055d1aa90e0f67de3aed1e47242dbab41138574fe4b6cf5d",
+      "en_sha256": "8b488ccf1285a6d673741956690006304be2853ef9d8b8da672e70daa9705938"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ponieważ tym klubem zarządza Środkowy Palec. Wszyscy i wszystko pod opieką Środkowego Palca to jego rodzina i jego własność.",
+      "kr_sha256": "0af55a12aacb84d1f42110214098be51181cb7318989ce99db73686a7eb3a791",
+      "en_sha256": "8831ccc762b5a6bfd08b1ed230d5d0d71d2ed706500277be014b02e13dffc7ac"
+    },
+    "dataList[id=14].content": {
+      "pl": "Cholera… A skąd ja miałem to wiedzieć…",
+      "kr_sha256": "60b6e253fc74bd98a1a4fa8794a3b894731607082e192f453c2576420435aadb",
+      "en_sha256": "b949a76c942bfd56fcff8a4af392f64b5e156be4a346c08fe606fdb710e5041c"
+    },
+    "dataList[id=15].content": {
+      "pl": "Że też akurat Środkowy Palec… Szlag…",
+      "kr_sha256": "3327b35a4949e9003194bbc9529be5c487a5c68692b6cf04d9c905a6ee14bf14",
+      "en_sha256": "3a533bfcb9686e3282dd990c9319dfade66996920a545c1d1450a495b6b04f34"
+    },
+    "dataList[id=16].content": {
+      "pl": "Mężczyzna, który z grymasem bólu ściskał kikut barku, sam miał groźną gębę i potężną posturę, więc pewnie niejedno w brutalnej robocie przeszedł, ale…",
+      "kr_sha256": "e939984322522914f202111b62381c803f9df89faae9c472c67445ba951ac044",
+      "en_sha256": "bea260987290e3afe465c2876beb9f65bb36ee44382e1a0727a82db9df8df04b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Może i on wiedział, że ze Środkowym Palcem nic się nie wskóra, bo tylko siedział cicho i łapał oddech.",
+      "kr_sha256": "3ad18029d10b320191450f130b6b420cc62f4c68ade1c86ea31c4c31a7d9d198",
+      "en_sha256": "26908c265092b3d5d9d635cf3706bf19fed8c0e876c2655f47c01e00870fc6cc"
+    },
+    "dataList[id=18].content": {
+      "pl": "Cholera… Jak ja teraz tę rękę przyszyję…",
+      "kr_sha256": "66b167f696ab42df47bc572c7883ea698fb58477b7fed5c40df97a08a77a2e70",
+      "en_sha256": "400c2f8114ec95aad3dd9dd0ca56c69be66b2774f85610dd3499d253487ae6bc"
+    },
+    "dataList[id=19].content": {
+      "pl": "… To teraz wykreślisz mnie z tej księgi?",
+      "kr_sha256": "f15546e9faca95708505dca886aef8fcbb963a34cbf52a8fe3836a4a25aac3b0",
+      "en_sha256": "422599e0d0ae37b340a9748313ef5cd05d330e0e931ccfd02e18e64c3ad0ccfe"
+    },
+    "dataList[id=1].content": {
+      "pl": "… Khhh!",
+      "kr_sha256": "06441e74142c58443957e6167fe30c54e87d87ce83984a4adb99915dde2e4c6f",
+      "en_sha256": "c33f717c3951431c4ae65d0d9e3a756870284acd8826028ab9a8390014a98cd4"
+    },
+    "dataList[id=20].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=21].content": {
+      "pl": "Meursault nie odpowiada.",
+      "kr_sha256": "8e02b6cd76375e7d02fb7b78ad9ad888fbf4f3a91f6fc2df8381a80f2fc87073",
+      "en_sha256": "532f1265b0d649ef771eb0e59f51a1f4d909b8593881fb21081bcb98b2a77e12"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tylko szeleści kartkami małej księgi, czegoś w niej szukając.",
+      "kr_sha256": "fe7cbfd02fcf9f06b0872406fec05f072d8a6a6984a115592c14fe7606e011a9",
+      "en_sha256": "4c56972c4ae5231cd15ae2e2fe9a045fc3e7e61855b0657fba096b110307814d"
+    },
+    "dataList[id=23].content": {
+      "pl": "… Zanim przystąpiłem do zemsty, obserwowałem cię przez mniej więcej godzinę.",
+      "kr_sha256": "8ae7ad04148dd85074217072cfc2271b6433ba5bafcb2aff5b50def55f65297d",
+      "en_sha256": "16183772c334d4a75025c136e0af768af0f3ba97ff2bb4c9516bb78428614448"
+    },
+    "dataList[id=24].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=25].content": {
+      "pl": "Przed przybyciem tutaj przekazano mi, że ciążą na tobie mniej więcej trzy winy.",
+      "kr_sha256": "2e07baca6d445353b8899c3cbf68353f7d17ce89cd4002945c5b44d6ba793cbf",
+      "en_sha256": "c3a345879d3ea4bc9d9b6668d78ca8c3084b471e7d56148d91031b4069202dc8"
+    },
+    "dataList[id=26].content": {
+      "pl": "Okazało się, że jest ich znacznie więcej.",
+      "kr_sha256": "71a7c04b2500684871d1f6f58e1967f51f552f3349f5948948609eb9e96c2d01",
+      "en_sha256": "64f6255becf9e89aa7251df6ca9eff6d83a4de2b7e943d85aac254118053b44c"
+    },
+    "dataList[id=27].content": {
+      "pl": "T-to dlatego… że nie wiedziałem, że za tym lokalem stoi Środkowy Palec!",
+      "kr_sha256": "7229ec7059041e3e229dade480fb3f3a8eff4f08657e96f2a1a0b0c752ec4fa0",
+      "en_sha256": "8b833b702c09bdf2c27f56ba36f447b51ea8409be72f926ef452257eae6d6a5e"
+    },
+    "dataList[id=28].content": {
+      "pl": "Twoja niewiedza nie usprawiedliwia szkód, jakie wyrządziłeś Środkowemu Palcowi.",
+      "kr_sha256": "cd7fd1d088068aefa67456ff77f434a441b8c7c4237c3cf0c38bcc259f712709",
+      "en_sha256": "6c69d1bc429b340769137a6b969949f0dc226b76de736ad613c1cc48da131b7c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Najwyraźniej znalazł już wszystko, bo zamknął księgę z cichym plaśnięciem.",
+      "kr_sha256": "88435cebf9c686979e8d1505976b02b53bbf21fd3d2c2f390cbd5cc266d4a273",
+      "en_sha256": "787c73bc124c558b227251a596878561cec4ff88425309d08d3d85206045af39"
+    },
+    "dataList[id=2].content": {
+      "pl": "Meursault trzymał zakrwawionego mężczyznę za kołnierz, potrząsał nim to w jedną, to w drugą stronę i wodził po nim wzrokiem.",
+      "kr_sha256": "fa86c17de97dff593564c3671377628fe2837df80d3e2873073411bb9513d770",
+      "en_sha256": "630f067d45776ff755b7a839fec15c0dab7d9d695a86d312e3efe747df61eb51"
+    },
+    "dataList[id=30].content": {
+      "pl": "Potem złapał mężczyznę za włosy i zaczął go gdzieś wlec po podłodze.",
+      "kr_sha256": "6a2539989a50723103d88ac6997ba6c055d7433c0dc026c0f413fd3c265bafbd",
+      "en_sha256": "1c23f1b7017b53580f14d0e736e5908d601ce242ef169639ee6d6a0b11f70101"
+    },
+    "dataList[id=31].content": {
+      "pl": "Aaa, aaaaa!!!",
+      "kr_sha256": "31ccf0ead528bcb0d850e04649635ef95d4015ebe38772d08329dc4ec70b50b5",
+      "en_sha256": "a2264b636e69b648633568e3b2c357bdb4cd552b3103424c1ca71b4c39138fc7"
+    },
+    "dataList[id=32].content": {
+      "pl": "Sektor stojący, rząd B, miejsce czwarte. Wina obrażenia Starszego Brata, kierownika tego klubu.",
+      "kr_sha256": "5dbcf3ac046fd001427903c683977e3b35dd1fb517b5f602af82b93522624db0",
+      "en_sha256": "dbcd3ee2cbcbca33d6cdee367471e1b99b08d893990c3a13dc9a2bab8717305b"
+    },
+    "dataList[id=33].content": {
+      "pl": "Mówiłem, że nie wiedziałem, że kierownik jest od Środkowego Palca!!",
+      "kr_sha256": "5f38a7bb67fe099cd4925ed4f7a7b674a568fc35d79d04e626ed8857a2fdc3e8",
+      "en_sha256": "3dff9aa49eb2032a09094cbc5fba691f00f7cfdddce27f9bf754f41c738478f5"
+    },
+    "dataList[id=34].content": {
+      "pl": "Złapać za włosy, zaprowadzić do stołu i dwukrotnie uderzyć czołem.",
+      "kr_sha256": "f5e677bf557103a0f1b19d3ac161246ca13530499160353ce019ea4103d9750f",
+      "en_sha256": "446907ec2d2a4b0d940e7ee74a365e5cef1f83401072b06d824e89bc5157405b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Kha, aaa!!!",
+      "kr_sha256": "d1116754ece33faeb2bed03072d45d375c98587e039cd801a04ecdb7835dceb3",
+      "en_sha256": "5d1058b3cd8718f5006eaec47e1c47278faf2802ebc20d6db4de5ff9f649ae84"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wykonane.",
+      "kr_sha256": "82433ab078f40c8eb3a01ef9b39edba74c98ab33a03ac1389bc75788d4161a8d",
+      "en_sha256": "cf3c58257d90bd037f6585885ff8a13c1c569b3d6f4ed81445af67930d532af7"
+    },
+    "dataList[id=37].content": {
+      "pl": "Co, to, że powiedziałem, że ma trochę potargane włosy, to ma być obraza?!",
+      "kr_sha256": "541daee68c51abc6e44adf3113cf7ab093c6961bf528175340e0b3e8c29cfd3a",
+      "en_sha256": "f97b9d2ca81d1f37a0c73b387892ea3368f71cc29ab619836f08313568457fc6"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ponadto: treść obrazy dotyczyła sprawy, na którą Starszy Brat jest szczególnie wrażliwy.",
+      "kr_sha256": "e2c41fcebf5e923596321ffc069eb4a784204e6e669b18ce93a4b6e6bce44550",
+      "en_sha256": "af14f7a7035a432ab1a8c9e0cdf34204019b9b8dcdcf7954ebb18032c822128a"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ponadto: Starszy Brat aż dwukrotnie westchnął z niezadowoleniem.",
+      "kr_sha256": "7add7f3ee24d75394465943d5046a2665bcaaf07590620329f08601c128c9cf4",
+      "en_sha256": "782b5b93b779585bcec442158a465355282c899a5baaf2bb4b3b88b2ab24a84d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Każdy by widział, że tamten nie jest już w stanie się bronić, ale Meursault, jakby bał się coś przeoczyć, oglądał go skrupulatnie ze wszystkich stron, niczym w zagadce “znajdź różnice”.",
+      "kr_sha256": "907f184e12353bad25d7091ff8bde94ba3d8ca0f1c43e8b5edaa9c5f57b92e2f",
+      "en_sha256": "eb2155d960871eae0cd8e590610bdeda1b0df5661a51292809948ed624488b64"
+    },
+    "dataList[id=40].content": {
+      "pl": "… Łącznie zemsta zostanie dopełniona wyłącznie przez odebranie życia.",
+      "kr_sha256": "fe453175f5c3a4c328c83cf2bbf559df05f2dfc0b53471ffbf4ed2386813ed4a",
+      "en_sha256": "5da5c8785d76154203ec81f12e9917c5d718aabc6cd6d0b570b0c9a2526cc935"
+    },
+    "dataList[id=41].content": {
+      "pl": "C-co? N-nie…",
+      "kr_sha256": "02c29d04457ddeb34d3650a1870d2a279d3257b02f3ed7227d601028800fb00e",
+      "en_sha256": "8938e5f09b7cff5d3fc0c3ca0996c1b8cc4a705040bfee5903d212cb92a94e47"
+    },
+    "dataList[id=42].content": {
+      "pl": "Zapewne dobrze wiesz, co dalej. Nie będę się powtarzał.",
+      "kr_sha256": "a32c2198804a36ee7c82637c7d6f88bf02907719fa8c7f76a0d6fae300836b92",
+      "en_sha256": "16a74f2861d198d8419acba3ce70da1efdfcb3208ec166d1a1d26a04fa82fc68"
+    },
+    "dataList[id=43].content": {
+      "pl": "Umieraj, żałując, że obraziłeś Środkowy Palec.",
+      "kr_sha256": "6ad203b2a92a381ac5d18ab306e49f688733453cf3d90ee6bb6af0766cb33d34",
+      "en_sha256": "eeadbb9b80d60b5f16bb48d493ca31f8980647330333159896e55085ed59c181"
+    },
+    "dataList[id=44].content": {
+      "pl": "… Rozległ się brzęk łańcuchów, a zaraz po nim już tylko plaśnięcie czegoś, co niedawno było człowiekiem, o podłogę.",
+      "kr_sha256": "ea9f7d2115d09d59693f02113b323406390041a066c1781081ebffab7b2bd848",
+      "en_sha256": "aafdd2fdac3bf3f3e1f26a95c03e8cbd1a59b4c67ecbba8ac4cda05d17464038"
+    },
+    "dataList[id=45].content": {
+      "pl": "Znaczyło to, że Meursault wykonał kolejne zlecenie.",
+      "kr_sha256": "003eb859c33a4890b94a9acd5c3b0a443f099a30076226b5defb3494d8b1e8ed",
+      "en_sha256": "3f55b10fc1d88c520da7835ea9ae17dbc26a49be8a150d9a652ce1ea28378dc0"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ej, Meursault, znowu kogoś sprzątnąłeś?",
+      "kr_sha256": "6f52a92b68ff9e9d9025df551e0794d54b9cc0f731a711b9350289bcbdd7ff79",
+      "en_sha256": "cf7e2913b8b0e46911ae1721756f9735e3bf1c1e150d9d7e5dfaa8acd05b18ac"
+    },
+    "dataList[id=47].content": {
+      "pl": "Tak.",
+      "kr_sha256": "7dc9e6ad383d96cb3709c9ecf8f311deaae55e8ae2405cffa47977447d8e4a0d",
+      "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da"
+    },
+    "dataList[id=48].content": {
+      "pl": "No proszę, ten gość miał skończyć tylko z urwaną ręką, a ty skąd znowu wytrzasnąłeś te dodatkowe paragrafy?",
+      "kr_sha256": "f7929039d3422a07747e902a1663cdad2a04a44d49bfd6ab83af0af576aa9add",
+      "en_sha256": "7c529c9d49db0b336c60bd816108dc9f312a1a36b3742cc5455aaee2efe3b4f0"
+    },
+    "dataList[id=49].content": {
+      "pl": "Jedynie obserwowałem.",
+      "kr_sha256": "f55e0703d3003b8223cceaaa0d6e11f1d6740d6e6f7aed3cb1e942ef12c631f0",
+      "en_sha256": "beea8cf2ada10f5a5be1520a285cf1835e49616de56d5db829baf63ad74bab1a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Artykuł 3, ustęp 4… kolumna G. Trzy ciosy w brzuch zadane częścią ciała. Wykonane.",
+      "kr_sha256": "44670e74bc653a16d987e0ddaed087ac90d3985f176ceb9d6d1b52913c54b8ec",
+      "en_sha256": "605a2e988cbcb0f6e21697742b3135d1823014c42c5e8dcc7d6828d9cbfbf204"
+    },
+    "dataList[id=50].content": {
+      "pl": "No i znowu ta skromność! Starszy Brat będzie zachwycony, nie?",
+      "kr_sha256": "60c889d0f7c3e71fc6691cdf1cbf27cc94ec6469873fe70679d48689015047f4",
+      "en_sha256": "4fd019069f687ab1aea6c785153628978730eda8b3574544865437beeeb532c5"
+    },
+    "dataList[id=51].content": {
+      "pl": "Jeśli tak się stanie, będzie mi bardzo miło.",
+      "kr_sha256": "2f91ee45050984509b2bbb9bd44d4e8e51ac38de222e21df1658645364a7d28f",
+      "en_sha256": "604b6d473a3b433eac2674f11a29dfaf5f2a4e1dfeffc707e0967ee8cf9e1714"
+    },
+    "dataList[id=52].content": {
+      "pl": "Meursault mówił niezręcznie, z nijaką miną, a wokół niego kłębili się rozgadani towarzysze.",
+      "kr_sha256": "ec1c202f66021af16fab88cb4a4518d961164f3bb67c3ee729a3063dd2166ed6",
+      "en_sha256": "b5ebbbaa30a21ed7f0e8352f63d3d5437cd5a0080893a4c550be8d880d2f833e"
+    },
+    "dataList[id=53].content": {
+      "pl": "Zupełnie do nich nie pasował, ale…",
+      "kr_sha256": "bee37d18660782cea0f25aef38e3f7bd14a72a6682930b42babc1d93e698a6b9",
+      "en_sha256": "caba1f1cfa0e55902ccb2db9fb5c73709ca04ca59704bad15bda9e8836e97e5f"
+    },
+    "dataList[id=54].content": {
+      "pl": "Dla niego nie miało to najmniejszego znaczenia.",
+      "kr_sha256": "da35ff34f990b771354fe38b3f22a9d49c2b3e5e7d9ffe36ecd1765cbad0149e",
+      "en_sha256": "c176e2afc9a81a728f8f41a1f471c9fc77e04a0b27e86126b0eafd2351aa88d1"
+    },
+    "dataList[id=55].content": {
+      "pl": "Pasował czy nie, po prostu wykonywał zadania tak, jak zapisano je w księdze.",
+      "kr_sha256": "bbf833e080e744926488d66ee2ece83a914be30c84a4609fb49f4e5ef7795bad",
+      "en_sha256": "44d987dee112ee85900598fa4b97e51bd00ad42f55e4fb2091dde83f4ca8666b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Artykuł 11, ustęp 1, kolumna A. Jeden cios w dolną część twarzy, siła dowolna… Wykonane.",
+      "kr_sha256": "af56163c008bff2a4667849033bf7530bc2eee768364ef86525d7ba27c037574",
+      "en_sha256": "2e39f99385a72555e4a38144c4799caa59bac1feda73a738a1b78b41a824942e"
+    },
+    "dataList[id=6].content": {
+      "pl": "Artykuł 7, ustęp 157, kolumna C… wariant piąty. Prawą rękę pozostawić do wysokości barku…",
+      "kr_sha256": "546de7ecf167627c39b8cc64a6185ebf4b2b552001d7d26c02f691ee8b285f7e",
+      "en_sha256": "c0b16d29fdcb1358b3b2baee836b345c0dd189a6dee4a7387cc0b01e8f635166"
+    },
+    "dataList[id=7].content": {
+      "pl": "Aaaaaaargh!!!",
+      "kr_sha256": "72ba4f125983e60ccddfa3c94c4ba2338ef90af3c03befdbec92d0eae0ba60d5",
+      "en_sha256": "4dc188411419fc4d0fe1df3813aea7630d77d38c2bd2d8045df56420935ea03f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Oddzielić od reszty ciała. Wykonane.",
+      "kr_sha256": "b6cd07304c5e51a5711bac03552499dca661006e2237ee48f40b66df88b2a0f6",
+      "en_sha256": "2759f7bd80a82d2874fd0981205627358df108ae4e4fd2933ff77337b720b467"
+    },
+    "dataList[id=9].content": {
+      "pl": "Hhh, hhh… hhh… Już… koniec…?",
+      "kr_sha256": "28e6d86a519e2a2c34b0468bb470163b1a29c6ace2007ec73a13223c009b3923",
+      "en_sha256": "303d099e40a82506c034151ebd44a0109d2cfa288e229fb441b64abc3d149b4e"
+    }
+  }
+}

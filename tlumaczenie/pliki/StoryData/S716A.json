@@ -1,0 +1,209 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Swoją drogą…",
+      "kr_sha256": "f211c502ac8eeda6f19413e72957de508cce49a270e89f329fda3c3afc5ad68c",
+      "en_sha256": "b0c7eedb92afa8dbcd23e9f535d55ba4b678cf5d2aa25abc3e34060c65993eea"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak już masz mnie zabić, to włóż mi maskę i dopiero wtedy zabij! Chyba tyle możesz dla mnie zrobić, w końcu coś nas łączy!",
+      "kr_sha256": "72bb3d90ac7bc93368962045ddc82503c6b274ee430f3330f00aaf85349764ae",
+      "en_sha256": "d15f1fa2c9513a8e4061757ed64f52fbd45dc06ad6654ee0aa8af91b5bc6b99d"
+    },
+    "dataList[id=11].content": {
+      "pl": "Krwiopijca bez maski wbijał w Don Quixote złowrogi wzrok.",
+      "kr_sha256": "b9bf6269605993167330f00da0ec4cd1497e015e59e37cb2c1c3e06e5b1f2a17",
+      "en_sha256": "1996b13e712e733c18796c6742b4e7554710dfe15e520c184a42ae2a9ccbb2f3"
+    },
+    "dataList[id=12].content": {
+      "pl": "Gdy Don Quixote zawahała się, słysząc ten rozpaczliwy wrzask, z pustej przestrzeni dobiegł powolny głos.",
+      "kr_sha256": "c381038a21c3fbe5b18cff2be1c506f7f7f0c50eea433fd395cafb18fd752730",
+      "en_sha256": "be2089305979eee5fa037f3f87611c12a7b76d0e5fe9bae66aa1c3a6acf03f20"
+    },
+    "dataList[id=13].content": {
+      "pl": "Dawniej Balwierz lubiła ładniejsze, bardziej strojne maski.",
+      "kr_sha256": "cd23e240ce83a63ee07475bdc728b49dd433ca7c43ede58ce00a8ddb1b73f3c7",
+      "en_sha256": "f029452583ae4cb4dd875890d55da57894e2fe758b6a737ca3abdf0bc8447aa4"
+    },
+    "dataList[id=14].content": {
+      "pl": "Mawiała, że takie toporne, straszne maski tylko płoszą innych.",
+      "kr_sha256": "79f8de73a04e08fb0050fdf51e37fae641e83cc6f45b62a7c49fd6e1141ecbbe",
+      "en_sha256": "bb6490586e83427061166591c84ed408cabb3b7489369e2e129fc3475c11b3db"
+    },
+    "dataList[id=15].content": {
+      "pl": "Może sądziła, że skoro zasłania twarz, to dla równowagi powinna wyglądać tym piękniej?",
+      "kr_sha256": "cff0003c67a029cb60b3cf39cb218bf1ed5c61902ae68978144f017aa09ec80f",
+      "en_sha256": "c7f494aca47ae3eb1f880b224bab961999578a81064eeeca2a7553ae8fe54835"
+    },
+    "dataList[id=16].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Tamten też nosi maskę, Kierowniku. Trzeba zachować ostrożność.",
+      "kr_sha256": "f88aec36e5122a0d4d41fa401cd29967195addab6305098eee4402663b42b929",
+      "en_sha256": "463d4cd2ebe67c5fe1901b14e26f72551bc5a42149ed7db48a51b293d13ce26a"
+    },
+    "dataList[id=18].content": {
+      "pl": "Przecież miał być jeden Krwiopijca-zarządca na strefę…?",
+      "kr_sha256": "eedc35a3903c91eceb7fb62cbf882484ac7c6152bed93d04f028eb946d06440c",
+      "en_sha256": "1a669452ddfbab2a07c6e64e75fa8a1559a56b5f65be55ca5da4a23697a20e10"
+    },
+    "dataList[id=19].content": {
+      "pl": "Może to Krwiopijca z innej strefy? Ale czemu akurat teraz…",
+      "kr_sha256": "13e35bf706806e51c8ece3db01d807fca4bb41683f1b54419373737e278dc7bb",
+      "en_sha256": "ab356ccde24f17fcc7509ab0185b26e3de8545c7045b955b6f360c45fd21766d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przyszli goście… a ja się porządnie nie przywitałam… prawda…?",
+      "kr_sha256": "60ca5d6d12104be451f4fd2c2ae84aadbfe7a27e2f8827543e9b8b18a750bfa2",
+      "en_sha256": "0cacf369ecc7070346de5333fd0421b55b6ef5df7c766a08f70a9abd98dabc48"
+    },
+    "dataList[id=20].content": {
+      "pl": "Tsk, trzeba było wycisnąć z tego zdrajcy wszystkie przydatne informacje, zanim nas zdradził…",
+      "kr_sha256": "2ccdfd76943e3a08208bc9ae801d4f40449a375652dc28b10b647933deaf46a0",
+      "en_sha256": "9b6e330b19c658cfa851dffab1a1730a89dc67c2a9d7a28c139e5cafb8dba6cb"
+    },
+    "dataList[id=21].content": {
+      "pl": "Cholera… Dwóch Krwiopijców-szefów już w pierwszej strefie, to chyba lekka przesada, nie?",
+      "kr_sha256": "90de9d2a336a60dea7e689938622a5791f81f6416da8dbbca25782a349a0b58a",
+      "en_sha256": "467518a277cde148854d1637b070d80a60b484ffa293a5a6220e1d4286ac3191"
+    },
+    "dataList[id=22].content": {
+      "pl": "Hm, w rzeczy samej. Do tego państwo są już osłabieni walką z naszą Balwierz.",
+      "kr_sha256": "0921e505d5b0969aa6c8ccdec9f17e91033c31a173fe2950f77fa498a91e57bc",
+      "en_sha256": "4544d3bc7977aba9461e4d9f571f6155cfdd293ff8aa1284edd556bca42ab6b5"
+    },
+    "dataList[id=23].content": {
+      "pl": "To może zrobimy tak?",
+      "kr_sha256": "a0b7207bd06d7fcba8054fd40440a815c01a8942151f49bd5193e0e19ce4be15",
+      "en_sha256": "2b028be9c8073608f1f870971c8ece59e9f85f7f03b7b2f53db96ff01acef45b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Pani powróciła z niezliczonych przygód, ja zaś, jak pani widzi, jestem jedynie przewodnikiem, który wita gości tutaj, w La Manchalandzie, świecie pełnym uśmiechów szczęścia i marzeń.",
+      "kr_sha256": "f9774409f7faedba24d7ebde3faf00cbd4fee59b227d694e9ee90e99e9fb2412",
+      "en_sha256": "9860f60706e6d8d31d1c6e08ab6748d2ec92bdc77024af7c6d7037ed63e6f4b2"
+    },
+    "dataList[id=25].content": {
+      "pl": "Gdy opowie mi pani o swoich wspaniałych przygodach…",
+      "kr_sha256": "7737c14610c6ea3e16231b63e8209f2406fd01e79a5d09a4d28115a1f872ad4e",
+      "en_sha256": "555cc4c3a2b77d2e3c023a78c1ee7f68b0e826a796b62ae251890ddf60950bc7"
+    },
+    "dataList[id=26].content": {
+      "pl": "…bez oporu otworzę państwu drogę. Tam, gdzie jest skarb, którego państwo szukają.",
+      "kr_sha256": "b685b3eaba050eed22824bbb1a127b23db10da3e3e9f9c9dfa203a546cfa3734",
+      "en_sha256": "080ef7c53cdf29f59a8fa85c47c8b4656e7728212e13602d39a1f1e5860ff700"
+    },
+    "dataList[id=27].content": {
+      "pl": "Żeby tym razem pani nie zabłądziła.",
+      "kr_sha256": "214aca3a1caeba3b24cb53c31f50875be6bb3a45440fa0e4e2c527129d94e0ac",
+      "en_sha256": "bdeedc5658fb2061b4db789b22b32f8f4c930e29e78650cdb2a78e726df115f9"
+    },
+    "dataList[id=28].content": {
+      "pl": "<Co…>",
+      "kr_sha256": "9469481ba0593548e8532610706f5bfd01324fabf19f9f32c55ef27cb9f559a3",
+      "en_sha256": "757695630d95907d58435a22a7b739e39b5f98c49be6fbc721121a3a59465097"
+    },
+    "dataList[id=29].content": {
+      "pl": "Bo inaczej nie zabijałaby tu pani dziesiątek Krwiopijców. Czyż nie?",
+      "kr_sha256": "e2ee24e2a1af9e6370ab6bcf95034582196e2244937d37649849dd5f9c744756",
+      "en_sha256": "a171c8269a29854377ae227a59e4b5f0687efaf1b375d5f4f1ddfb32264f63f3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ugh…",
+      "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
+      "en_sha256": "c9596e7d3f6dda6016d216e6d02180269f1b8fdb871557ae7423801b1e203a8d"
+    },
+    "dataList[id=30].content": {
+      "pl": "Słowa zamaskowanego, błękitnego Krwiopijcy, który nagle się pojawił…",
+      "kr_sha256": "1ca72f4570b6b3f0ab7178d3f55a0e0e0f43147661f94ff0a97466d14ffa063e",
+      "en_sha256": "06c43edf41471d908f59d388f5a2b80302ebdc845db437637a05b7fba2404da5"
+    },
+    "dataList[id=31].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=32].content": {
+      "pl": "…aż nazbyt wyraźnie skierowane były tylko do Don Quixote.",
+      "kr_sha256": "90ccb425236802fdfc447ef45c6f8583bb061b4068bc143d0bfc17c04a69630d",
+      "en_sha256": "217ddb356a4844123c798971e9526f495ac0f3c017db41092b530a630b390ecf"
+    },
+    "dataList[id=33].content": {
+      "pl": "Zaiste, odbyłam przygody tak wielkie, że język by mi skołowaciał, nim bym wszystkie opowiedziała. Lecz…",
+      "kr_sha256": "fdcbe6d59b54f7dd462adf6c4a0c8d1e79656061301f9205be011456eab14865",
+      "en_sha256": "1043f68d42463d21fc1e5fff21cbfc6e59a98ab3de6890634e5d4cac91323e24"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie próbuj tych sztuczek! Odnalezienie skarbu rzecz ważna, lecz przybyłam tu, by pokonać tak niegodziwych Krwiopijców jak ty!",
+      "kr_sha256": "6424011aac98aa1a30d0fdef5d9dcdf3c34c11977bf519d8f9c802109a34043b",
+      "en_sha256": "dd5037029df3080d52881be2e4143a75379f55a749f2472ac4bd5cc3d2a797e9"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ja, Don Quixote! Nie pójdę na układy ze złoczyńcą!",
+      "kr_sha256": "a971a39a331dfc67b61535c1cf2c972b2041c68f5538e401c4855b225933b06e",
+      "en_sha256": "14bbdd72c74c01f2887369b51bc2e2ff8d670c3621d5460b22d5e22866aef8e5"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ha, ha… Tak myślałem. Ale tak nie można.",
+      "kr_sha256": "4d5216913b437f8ad5bf6c95788ce8fe0163ae6ddbe72d2a1a5f5a44c26588f5",
+      "en_sha256": "dd7f50ae16e42d8514990f9db813401dbdee9e503775938473b9736613e0e1f9"
+    },
+    "dataList[id=37].content": {
+      "pl": "Musi pani bowiem opowiedzieć wszystkim o swoich przygodach, wspanialszych niż czyjekolwiek.",
+      "kr_sha256": "5b47a05371da168079c96aeaf036282ef4e357fe3dbdf04bf60e9bc887df817f",
+      "en_sha256": "743cf6151984b8751d3f1a98c3754cc2036744b69a3ccd9c9dcc247808ea39fd"
+    },
+    "dataList[id=38].content": {
+      "pl": "Cóż to ma…",
+      "kr_sha256": "90a554ae755f1fc67daa0e1dd0b3544bc31a3f79d89ad628bf89cdd6e5f5c44f",
+      "en_sha256": "172f189e6c474fbf27583f0e3301ecfc93b002630d86885edd19535f5ac19313"
+    },
+    "dataList[id=39].content": {
+      "pl": "Gdy zamaskowany Krwiopijca unosi laskę, Don Quixote, jakby coś ją opętało, zamyka usta.",
+      "kr_sha256": "9c88c2750e0986a30c11238d96c4acd82c6c4fb10868bfeba7b9b2f189993ad2",
+      "en_sha256": "a075a4fc6f4535b7a7837f7cbe97cacd5b71a1630b5add9b158fa24f28195884"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Maska…>",
+      "kr_sha256": "837da1c41c4b8189a39ba6fbb66b01938dd6340ecf2ea72bd7d6b449eedde602",
+      "en_sha256": "52233fab99288d701367a59529aa38bd72536c4e07f078edb75caf4bb1fa3d69"
+    },
+    "dataList[id=40].content": {
+      "pl": "W tej osobliwej atmosferze oczy Don Quixote cicho migoczą.",
+      "kr_sha256": "c62609a33d5860469f40f32cc43081c1f2ea11de67a2cbb21ae50d69723c0e97",
+      "en_sha256": "c9cb33e0c875c44cbb1090d8738f6f54637c48a9e4108edb02c3181f144fda8e"
+    },
+    "dataList[id=4].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=5].content": {
+      "pl": "Trzeba być uprzejmym… a przy gościach uprzejmie jest zdjąć maskę…",
+      "kr_sha256": "59b42510a97f053ef4f4a53c8395ff6c6a23fd6412f9770e1af81a8d314df35e",
+      "en_sha256": "7816f8da24f2b2018a8df5e941650e0f44fa198bc65b9fe0897453a6817ca3dc"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=7].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=8].content": {
+      "pl": "Twarz, którą zasłaniała maska… była tak rozszarpana, że samo patrzenie budziło żałość.",
+      "kr_sha256": "28bdb9183bd947a0e038393c3f4db1cff2767eb95386949c917ea6d91512a248",
+      "en_sha256": "263a75a7a4366c35f1b11eea25aa972ade675586d8c4330bb2eb4a0c69ea2597"
+    },
+    "dataList[id=9].content": {
+      "pl": "A… nie, nie patrz! Mówię, nie patrz tak na mnie!",
+      "kr_sha256": "1c68ad9fde9b01e8be7996d8315e82e421f7f516fcd5a4fa38d164f137daaed6",
+      "en_sha256": "0f94e7233a6143ba2f44abd18c9695e6cd331845a6fc64029bb423fc8cba47ce"
+    }
+  }
+}

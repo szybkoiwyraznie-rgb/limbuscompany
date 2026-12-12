@@ -1,0 +1,399 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Mógłby mistrz czasem napić się czegoś innego. Aż tak smakuje mistrzowi ziołowa herbata, którą parzę…?",
+      "kr_sha256": "3022e15d6ddedbee547a03723685fd09db7027fe64ffb8791c9d0aaff2c8269f",
+      "en_sha256": "20cb386d5bbedd4b16623d5ac54db54742fb83a02f0510285ee5be3f4edfde09"
+    },
+    "dataList[id=10].content": {
+      "pl": "To był… także dowód, że staję się lepszym człowiekiem.",
+      "kr_sha256": "3cc136d577ad94591790734214357a3b722e64107daae8f56c870069f7b9ea85",
+      "en_sha256": "12594cbc8f0e1a175d57412df04107259804467300a71dbb8d75cd42b94fefeb"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ale.",
+      "kr_sha256": "08383eab4b26596774de467fbe4a0a433313d70ad2adfca9e72814b4278ebf46",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=12].content": {
+      "pl": "I tym razem właściwie nic się nie przydałem…",
+      "kr_sha256": "fb152c78548072c5362a95a54a3456f9447ad8a2c1aa754ff907f76582c01a82",
+      "en_sha256": "c11c1e3cd94b1312697c055db883ce9487518f96266158f33906150e0b29d36a"
+    },
+    "dataList[id=13].content": {
+      "pl": "Mistrz, w czasach Wojny Dymnej sławny Fikser, i koleżanka, która w pojedynkę uporała się ze zleceniem na miejską legendę.",
+      "kr_sha256": "dd13f1a766cb0a0aa6cadfd7d255bc57ee31b669cab41b17026c81cf922fb4fd",
+      "en_sha256": "bd2c5ab2e668b95f9d57ad942bd665b62c618beeda8ce2de12682ea999f04e5f"
+    },
+    "dataList[id=14].content": {
+      "pl": "W nielicznym gronie Biura Jutrzenka mój nieustanny wysiłek był tylko rozpaczliwą szamotaniną, by nie zostać w tyle.",
+      "kr_sha256": "0b65e048692ccdc33f16e800ee48de096a0fd1edda85155609b299c24a1e60d6",
+      "en_sha256": "c0a329a60ab86c670b07b38b6468b7bdcb2c3981971699486fc2e852cbc14528"
+    },
+    "dataList[id=15].content": {
+      "pl": "Oboje zawsze mówili, że jestem pomocny… ale te słowa otuchy brzmiały pusto.",
+      "kr_sha256": "eef39485be8b84f97ea7e5433e57bb6feec92434448b3471145e6a7a34afe4a1",
+      "en_sha256": "d55b7e9af9cc74b38751a220caf4c7c97d14e1620e2ca95904bc4b0cfad63d9c"
+    },
+    "dataList[id=16].content": {
+      "pl": "Słynne zaproszenie… Chodzi o Bibliotekę, którą uznano za plagę Miasta, prawda…?",
+      "kr_sha256": "d8b6d28e7a0acace75cbf938fbf4f0df3f1626bf8d77c08aa0ba12881db2136f",
+      "en_sha256": "f2c0f97f5071f7a24c7c29b0d6fcf19650c29ca21c0b5648a28f8245ae94219b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ja też idę?",
+      "kr_sha256": "9abf21548ec43baf284c3cd1e49324eb1a4c2d070a02356be157afa913c4e1d4",
+      "en_sha256": "c3a4bf74b949362ce34610349ad8caa602888d69800f065c61f592090904bbff"
+    },
+    "dataList[id=18].content": {
+      "pl": "Czy ja… w ogóle wam się na coś przydam…?",
+      "kr_sha256": "9509a7acfcf7d324ba472c74ff55861231fea9da463deb85c9353ae229a4b810",
+      "en_sha256": "2323b62cd05d81a15af643f27f0145dc99eebf7590db8925169f2a6e7dc0077a"
+    },
+    "dataList[id=19].content": {
+      "pl": "Zwątpienie w siebie nie znało granic i rosło bez końca.",
+      "kr_sha256": "8f692abc93b12f91444348250e913efa2781d5d2b63222fca1e221ae07248483",
+      "en_sha256": "e0c53f3ceaa6546b1a60d56b6b5a14b560c9fad8247ea14b652afd87f77b8f47"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zawstydzony przytykiem mistrza, który zdawał się mówić “a jak myślisz?”, otworzyłem szeroko okno dla starszej koleżanki, która lada chwila miała wrócić ze zlecenia.",
+      "kr_sha256": "57790d3729197e22583d6e85d17cc60620791669e054c0c1b023b3e8c99066ca",
+      "en_sha256": "801e3366408cfac22d69ed65f12de447829a98234e0e75cef5a3e42bcee67727"
+    },
+    "dataList[id=20].content": {
+      "pl": "A wraz z nim rozdęła się moja wiara w nich dwoje.",
+      "kr_sha256": "28f216d9af27f2cb0a3ff0d3381b1ef06dd1436df8496bde0f7f4977181f8695",
+      "en_sha256": "da15ac3627bcc3094abdaf015ca55590c5ae96d4e56d29199b512256c8217da7"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tym razem też wystarczy, że będę dobrze ich wspierał…",
+      "kr_sha256": "6cc5b3113803ed46d8d5828e32231b3627a929bb9736bad705cdd762aa41ce59",
+      "en_sha256": "bd04be39c3faec0d6c22f2ced5b723b4810c2f78f278767287f5ebbef30ac748"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wiara, że nawet jeśli niewiele pomogę… oni dwoje sami poradzą sobie ze zleceniem.",
+      "kr_sha256": "9188d392256ffb23d20983ae41fc3c2e5a874e611bd236ea57e60e6ca8e1622c",
+      "en_sha256": "859a8a5df207e66ae5bd74de9da0fd036b0e70fe78ab850f125723bebe648e15"
+    },
+    "dataList[id=23].content": {
+      "pl": "Z tą płytką, samolubną wiarą, beztrosko…",
+      "kr_sha256": "d4e09b4ec9a911961e3a12b5ac9d797dbc8411b38ab3912d2aafbbaa51b981eb",
+      "en_sha256": "0b82fb43328a004d6a5d4af82998161d5437bc511a0c4e06f05a7ebd40ab6e10"
+    },
+    "dataList[id=24].content": {
+      "pl": "…przekroczyłem próg Biblioteki.",
+      "kr_sha256": "400c2713c76f624ad365c5029bd51931fcd26220fb21915aa9c67b66eee25d0b",
+      "en_sha256": "11995a0f5b337c937dce048730995088662aeaab616bebf50181c9473de09f9b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Mistrz, który do końca się o mnie martwił.",
+      "kr_sha256": "2b141425bb4ff2d59803663c95e42c43b0b763bf0a20bcd6e485b37a5bcb24cc",
+      "en_sha256": "ff10ecf97303ac3f627ce519a4b6d82c114018c424e953957604f7fb1179d781"
+    },
+    "dataList[id=26].content": {
+      "pl": "Koleżanka, która kazała mi nie martwić się o tyły i do końca mnie nie obwiniała.",
+      "kr_sha256": "303b723d6e2e20b659c15b8a3cfda3147ca708e15ee77b89586bf1e12642a6f8",
+      "en_sha256": "9a5bfb04ff913b05f777cc66948659c7178280e4dc2b93c4c6888a6db502274f"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nawet Fikserzy z biura współpracującego, którzy wyciągnęli do mnie pomocną dłoń.",
+      "kr_sha256": "9b7f167cfd53e6d9758d1dcdbb9aa123f4af5856b76f209b8642d5da8b541f2e",
+      "en_sha256": "2fea2d933ee8ad283256042e0b8975c9f235643ea7e38150b9449fc459bbfde5"
+    },
+    "dataList[id=28].content": {
+      "pl": "Nikt nie pokonał Biblioteki. Wszyscy stali się księgami.",
+      "kr_sha256": "d6003d14371c1c46d94185f47ca902c1d26b87c885470a1d8db1b03b6e9cffe0",
+      "en_sha256": "66be3ba38fc754568957e127a610cddd3ab6e3827bbf205aa771c3bf6a8f6a01"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ludzi, którzy zawsze stali przede mną, nie było już nigdzie. Przeżyłem tylko ja.",
+      "kr_sha256": "3ffee22afa1b2ec9e64c44f5e24a51a72b5cdfa55140987cb897a67e24ae46a0",
+      "en_sha256": "1da57b65ef65edc1cb83ef8d2b40b977b8fb2d16e5f82f36711033412681f19e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Koleżanka mówiła, że tylko wpadnie do Warsztatu, więc zaraz powinna być.",
+      "kr_sha256": "230a2d6a9502e93d5ce62e3338a5c5234aa8ec90440b6827abd2cca24b17d33d",
+      "en_sha256": "ff80bad08397b2499fce4eb84f49b1630b35e609c6eb1ce3b429e13bc7d8235d"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hhh… Hhhh…",
+      "kr_sha256": "b35f635c6402ffa3cccb955ea80b87f57a1474e33a4e0fdda7ec8c359731c0d6",
+      "en_sha256": "d806d66c91dd8b6692e70a4f1680969b56c4b89e61aad0cf3ac96a1530ca3c01"
+    },
+    "dataList[id=31].content": {
+      "pl": "Zastanawiam się, czy powrót na pole bitwy ma jakikolwiek sens.",
+      "kr_sha256": "a6bdc9bf4124d7cf6ec191d8d6a12c39fc6adec61fe1f33c67be15d316de33f9",
+      "en_sha256": "7f24aa5ab70fc826980749418c0d55573f778709d97ae3039242bd6e5fe2b538"
+    },
+    "dataList[id=32].content": {
+      "pl": "Że zmyślone uczucia nie są takie złe… To niemożliwe.",
+      "kr_sha256": "2e7eac95517a0996f559a684719883bad471f5df17711e5e0f301c2087bfc8f7",
+      "en_sha256": "c93bec4b976d1df72f7ceb30adc0e24c166270d8ebb8dba709ef6d91fbe4cc46"
+    },
+    "dataList[id=33].content": {
+      "pl": "Zastanawiam się, czy nie byłoby rozsądniej wyjść stąd, złożyć raport w Stowarzyszeniu i znów poprosić o pomoc.",
+      "kr_sha256": "b9e5572d8a707f1d69bccae807b0965bfe1e361833c80f47e580838a1db5d28c",
+      "en_sha256": "ea000f58ea50222396108f82b51e5532657769e0aff38c77d6037558559f3f60"
+    },
+    "dataList[id=34].content": {
+      "pl": "T-to prawda. Nikt nigdy nie rozumiał, co naprawdę czuję.",
+      "kr_sha256": "67de8441f263a2a7c5ea46a777770072a92a8b35bda0e5a9bf6de3bf2067d7bf",
+      "en_sha256": "81f953ed939714c8fc4c7a5201fa88c56fbf095c3a6d5f8756fcd087a50e2e4b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ze strachu nie potrafię iść dalej i powoli się cofam.",
+      "kr_sha256": "0bd9e2c176444257f99fb34596060d1a6bf34568762a0b087d7f453ac98dffb9",
+      "en_sha256": "a8c08be0e0100b63e709f3d1939a5f4213cba9878c19495289f3263025cee6e1"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jeśli pójdę tą drogą… czy naprawdę będę cierpieć?",
+      "kr_sha256": "a16f6d5b01f18f26fe5cf39c8e0125c7979df8be521094498ed3729d54e9c96a",
+      "en_sha256": "9e536607e89211791acd63d2b4ff5bb751f57a207971dcda5ba661569b6e6d5e"
+    },
+    "dataList[id=37].content": {
+      "pl": "Z każdym krokiem w tył piękny głos szepcze mi o spokoju.",
+      "kr_sha256": "bccf8c3c5a62faab62312e68ca390d443269547377280859c0133978812a9f32",
+      "en_sha256": "905ee81988f4fb66b392f8471d7db1647aa6ccef1ba454cdedda2d162d847dbb"
+    },
+    "dataList[id=38].content": {
+      "pl": "Nagle.",
+      "kr_sha256": "c391c09f0f65949493d24bcb9ace2c1002c52a337ec20a879b73d1094db21b6d",
+      "en_sha256": "d15c3ba4a6dbcfca679f555f58c9f6376aaedf4e5a1ffb534e8b6f8ca117c274"
+    },
+    "dataList[id=39].content": {
+      "pl": "Zacząłem się zastanawiać, czy wszystko, co dotąd robiłem, nie było jedynie wymówką, by chronić samego siebie.",
+      "kr_sha256": "38d0e0c85488104136ac76ab9d318d674e32bee49d0b284ae3bee2a8c878167d",
+      "en_sha256": "3842316eb9b263497ea42529347a007e259a9fa8a3880f13717ed8bb20f3a20d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dni bez zleceń zawsze były tak spokojne.",
+      "kr_sha256": "50adbfc056d12eb3aeedb3831b184d323759036d1c8342d2135151d914ab9ec7",
+      "en_sha256": "ef2a7266a4cb85087740f0979da83c6e1bdcea99586c271f6a8d4b5526855ebf"
+    },
+    "dataList[id=40].content": {
+      "pl": "Powoli kiełkowała we mnie myśl, że jeśli nie przestanę zasłaniać się innymi jak tarczą i stroić się w nich, nigdy nie ruszę naprzód.",
+      "kr_sha256": "4f540455d759967a3fd6810963219b59324b745bf20852b7010c5d86e44d2703",
+      "en_sha256": "d0a3a40ab63b7b2e8b68263749b98d15295a0a43cb51afe6281804e6f3122663"
+    },
+    "dataList[id=41].content": {
+      "pl": "Choć właściwą drogą było rzetelnie iść naprzód, ciągle się cofałem, mówiąc, że robię to dla innych.",
+      "kr_sha256": "9d8dcfd9b5af47b765f44a89c2f1e92c0b27628dacdf9e95e8aa5221d0947dbb",
+      "en_sha256": "927ad819eb22a06a18ebd644683fc2edad5d238e75227aefb509b45de88b690b"
+    },
+    "dataList[id=42].content": {
+      "pl": "Przyznaję, że nie stanąłem nawet na początku właściwej drogi.",
+      "kr_sha256": "43af44feab79b3e71361685dfd0bd821653f73807b44be6ee61842837e7f42d6",
+      "en_sha256": "f4bedcfccf88a12c883648ed5e2a0071cc2803aab93d2b132f6d114e7a334ad0"
+    },
+    "dataList[id=43].content": {
+      "pl": "Że jestem plugawym, odrażającym człowiekiem.",
+      "kr_sha256": "f31d3867423f82129aa0eb6e9c255028546a5b1e61ae8e617b34bf5e81527583",
+      "en_sha256": "40795cf5acc93a9d44b786752800b12a9fd88fd971089589717f89bbe3fca3ec"
+    },
+    "dataList[id=44].content": {
+      "pl": "Że jestem samolubny i niczym nie różnię się od kogokolwiek w Mieście…",
+      "kr_sha256": "6e1a09adebde85020341e104c4a25450e41e36f48006258137d6f66248b7658d",
+      "en_sha256": "bb50a4b1daeabeaa1b7d1cfeecb0a125195b034b81574d2e4f2575d1f3091138"
+    },
+    "dataList[id=45].content": {
+      "pl": "Przestaję się cofać.",
+      "kr_sha256": "33b74798f97ab2f3f6480e38f7de3782eb0d9369458bd287d44b1aa4c8f677aa",
+      "en_sha256": "c52c76e117f9506c113c10508959050316feafa12a358366d5367ad4e74802e1"
+    },
+    "dataList[id=46].content": {
+      "pl": "Jeśli odwrócę się od innych… czy zdołam bardziej pokochać samego siebie?",
+      "kr_sha256": "de59a795f54fed303d63d57047c0486a7f74115dc962c70672fa080a55c07f8a",
+      "en_sha256": "ea5e55a36cb0d0ee43b92f34edd9dd47e85b941f9e5ebb30bb8d6d4bf104ffa0"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nie wiem. Nawet tego nie jestem pewien.",
+      "kr_sha256": "24dbcedc3638d50d28843171ae216b201d8246e5d3aa202dddafb1b160b9af13",
+      "en_sha256": "20e56dac0b9c1a3f52d78e088eaa7222915bf082f9a989d05ff4b304c850022b"
+    },
+    "dataList[id=48].content": {
+      "pl": "Zasłaniam oczy przed niepokojem…",
+      "kr_sha256": "12382926fd4e373fd9d61e415ded1f680a04c264cc65f773713dc6cedda25c58",
+      "en_sha256": "92ab73b0dbad6a058284a6339209fcb62d605156e0e21e5d892e14ded8f5f339"
+    },
+    "dataList[id=49].content": {
+      "pl": "Zatykam uszy przed pięknym głosem…",
+      "kr_sha256": "cb0dcf9d294180eb6d9dd5f444cca23d0b1ebe6c28d385b880fa95d9718d556c",
+      "en_sha256": "6bceb1e4316f04cec20354fb7d1169426cf2b6db79d3c5458e90578636e1b932"
+    },
+    "dataList[id=4].content": {
+      "pl": "Skromny, ciepły dzień: ziołowa herbata i codzienne rozmowy z mistrzem, a potem wspólne zamartwianie się następnym czynszem z koleżanką, gdy tylko wróci.",
+      "kr_sha256": "59a256b93cae6596dc8da63cc1fdc8e7bd463976c36a7fbb46ced9f1e31ac5aa",
+      "en_sha256": "89b1e93719db050c5abf0d959fabd1c6a79098b548f5c3b347dc534be2c93987"
+    },
+    "dataList[id=50].content": {
+      "pl": "Zamykam usta, żeby nie wygłaszać obłudnych słów o tym, że robię to dla kogoś.",
+      "kr_sha256": "1d2f983da476c31c950b7fcaf51ea6c644c81b4d8e79c86b7d811235f64113fa",
+      "en_sha256": "5b8b7864486a34da6b5f92079eef78a0468e48550d99bddebc63d0340baa4db8"
+    },
+    "dataList[id=51].content": {
+      "pl": "Wierzę, że nieupiększona rzeczywistość nie będzie zimniejsza od moich samolubnych wyobrażeń.",
+      "kr_sha256": "f544e23da36629acbe771f690e76073e42c3108e57ae82258cc6b7af29377f6c",
+      "en_sha256": "94224dcd921361da9c8741f2c455b1c27da8ffe12459ae98ca65e3218f027bb8"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ruszyłem z powrotem na pole bitwy, z którego uciekłem.",
+      "kr_sha256": "797f605d2dce04c965b34d283240cf2c83245a7356793c9412a07baa52f3a5a6",
+      "en_sha256": "cb42b405f7b2e01b2e4eda20e3c5c5e4c6ee34d48e7c341497d020c865b9de81"
+    },
+    "dataList[id=53].content": {
+      "pl": "Szkoda…",
+      "kr_sha256": "8df772c07ceae02a13b446cb15e05a7cebdef0113baeff8546278e4a4310b160",
+      "en_sha256": "79213d82292d71b615b357f177d0d7837bc5e57a9857d41ea9c8a6b199e5fc1f"
+    },
+    "dataList[id=54].content": {
+      "pl": "Sinclair nie zdołał w pełni ukazać swojego prawdziwego ja, a powściągnął się ledwie połowicznie.",
+      "kr_sha256": "65bb9fe10d5939d6abad8f85af84005f137159c12fc4ca3bf54007211224f1ea",
+      "en_sha256": "4769a29df89f08986f28dfbdaadeb5b441117971c74a1a45272c0cc6d01ef790"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Nikt nie zapłacze za mnie, gdy jest mi smutno.",
+      "kr_sha256": "b682447fbf52c71d8a1ab3bfca082c55f79af84b31a02d9381e8fb2300d1fa73",
+      "en_sha256": "7120ab845111ad017bbdd3c6f161fa6c2f2ef3db16d9fe75c7b01c9fc01e570f"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ostatecznie ten ból to odpowiedzialność, którą muszę dźwigać sam.",
+      "kr_sha256": "20360f9571d86a18e3c58217951a6837108540004825e1aa6010831d9a9d028d",
+      "en_sha256": "5c794caa593f70cd5d8585c382b6b2fe9ff368b1670ba7d98b038cd698cc39d6"
+    },
+    "dataList[id=57].content": {
+      "pl": "Odpowiedzialność niczym niezmywalne piętno.",
+      "kr_sha256": "8200a9dcf379ce61b6f19bea44902462e446bc23000e45ae5fdfd7299e37240f",
+      "en_sha256": "2f1d1db62bc322049523db389e306e3e4c13186879b0223829c39b9414cbeedc"
+    },
+    "dataList[id=58].content": {
+      "pl": "Szkoda, że nie potraktował własnych uczuć z większą troską.",
+      "kr_sha256": "836320d7d1d7ab29acb27dee663b3ca88202fa9d7e4ce27d14dc83452985cb8a",
+      "en_sha256": "91a40ebf00b5aeca190ac520bd986b5b1f511c415ccd4961f7ec9f8fec1c7cb2"
+    },
+    "dataList[id=59].content": {
+      "pl": "Spojrzał w twarz uczuciom wzbierającym jak pożoga i wykuł z nich narzędzie.",
+      "kr_sha256": "bd287b067347e97a11390eea72067cadf11d744ffd00c24fe9ba21224ee0cd8e",
+      "en_sha256": "bff8862a1cbc50479b11f5a92018571b3766982bc33e0d35e43bd0a8e508187e"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ten łagodny, ciepły czas, który nijak nie pasował do nazwy “Jutrzenka”.",
+      "kr_sha256": "1e26d6ca1b8ed36cfd7d3550d14c60cf5cffa05f2faf3984294ac106c402e89d",
+      "en_sha256": "2e53fc3c7c96d08db93bf135e37eef3878237a3c2eaa402e6c6f614e05c06714"
+    },
+    "dataList[id=60].content": {
+      "pl": "Koniec końców nie sięgnął swojej czystej istoty i w ludzkiej postaci wymierzył ostrze we wroga.",
+      "kr_sha256": "677ef4ff1ff2e0b154e3f1d418b8ec7035666f7f14616e6c7842ced95ad83205",
+      "en_sha256": "ec6e27c6cbcab07a21b3c8c6621f50d01c6869db117045d1174d315874f8f129"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ale nic nie szkodzi.",
+      "kr_sha256": "7f6f53c49933c0643b5f4520af92df3cdb57f42c2d9181ba4b0413f8cedc9e96",
+      "en_sha256": "06c643a3b21becf52a9493286d4fd6bf202974bbe12374920f45a9c1d685a0c2"
+    },
+    "dataList[id=62].content": {
+      "pl": "Znałam kogoś bardzo do niego podobnego, kto na mgnienie oka sięgnął szczytu.",
+      "kr_sha256": "bbab98f1f305c219972f333d572033479f23da54b98099f71febbc279c83f783",
+      "en_sha256": "3f13e365d88e456bf8540331363287aeb516942ce3cc22cf8f833bd65fd28891"
+    },
+    "dataList[id=63].content": {
+      "pl": "On też z początku nie chciał mnie słuchać… ale potem znów nadstawił ucha.",
+      "kr_sha256": "1d161052306ff56e73b0c93800bedbf195b5aa65bccf6b020e94c72e24a99388",
+      "en_sha256": "ebb977dc630d8924ad6b008826bfcabb6db78fdf095169275f0e9939f6873e55"
+    },
+    "dataList[id=64].content": {
+      "pl": "Są do siebie podobni, więc i koniec zapewne czeka ich podobny.",
+      "kr_sha256": "8efd9cd220a490261f9c56f8165eaea2d579644ec600f0937abe7f69024ea51a",
+      "en_sha256": "c97eee09e437cb7a14f8e7d3d6b628a26af5d192236b3d1882e4221e38a074cd"
+    },
+    "dataList[id=65].content": {
+      "pl": "On na pewno przestanie iść naprzód i znowu zawróci.",
+      "kr_sha256": "4b045a450bf076486ec407329b13c6c1db20a70f0b19b6e8279fd7775a4933f9",
+      "en_sha256": "d66bb1169766b6509d12dd38f1806223c9b6ae7d079f0aac8e1391242b64fe5b"
+    },
+    "dataList[id=66].content": {
+      "pl": "Nieprawda, pani Carmen.",
+      "kr_sha256": "d5f17958ce3d8413d2e60747b3b24565cbdb40e7e7456454467f7a8d6e26380c",
+      "en_sha256": "4415922aa5749adc65b35cbb0223d0b7b519ce8d867b8690baf47241031acf6b"
+    },
+    "dataList[id=67].content": {
+      "pl": "Boję się i najchętniej od razu wypuściłbym ten miecz z rąk, ale…",
+      "kr_sha256": "e61459725d328479d213e109f09758b85e5080c1279a7363df4a16d40867ec1c",
+      "en_sha256": "af13312d4617d9803a38f4e06ea68792f506d71e44d3f0d0a9cc5ef3c30ee82f"
+    },
+    "dataList[id=68].content": {
+      "pl": "Nie chcę tu zostać.",
+      "kr_sha256": "2796224afdadad0c92ae5b2291839ab245eaa87b7d10905bb990938c0c96458e",
+      "en_sha256": "104a62ae3507a38c1f977adca4ac54408d74d1e3c4a0ef787b6bed243a980979"
+    },
+    "dataList[id=69].content": {
+      "pl": "Lepiej, żeby nie szedł tak bolesną drogą.",
+      "kr_sha256": "2fb2d1b406996015e676ee867ef8341468516c016364ca0ce1c579f1d01970c3",
+      "en_sha256": "2d69a576a7d3c503b9782b05d975e3da270f7aa2fce2e3afe73c9d55af36e39f"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kochałem go bezgranicznie.",
+      "kr_sha256": "e42be99db807888615a51b4ab0eb036e48e5682a7ab121dfdd2f8a1ea9b7b9a5",
+      "en_sha256": "99bcc02fbd0bb097c1234dddfb0cd05e81378540f4af3140b4c5ef516c8c4455"
+    },
+    "dataList[id=70].content": {
+      "pl": "Wykluty z jaja, na połowie skrzydeł próbuje na siłę wzlecieć wysoko.",
+      "kr_sha256": "7520c8071f1e6e42e4bc13e8f90c2bdc7b065b430ab27ef355fd3d6d77caaa2a",
+      "en_sha256": "9a44aec5f0430ffa1dc48ffae44fb4e813d256b0a5ef5908ef07683741e6b7ae"
+    },
+    "dataList[id=71].content": {
+      "pl": "Nie wie nawet, że w ogniu, który płonie podsycany uczuciami, tylko chwiejny rozum ledwie utrzymuje jego skrzydła.",
+      "kr_sha256": "eb2bd3e9e54ea8cb8d4071e39982e3650e878b1a7d6243d21690b6b1f8c10de0",
+      "en_sha256": "24e49fc568650665436cac0464f5cfeacc82a14fa2adcad2f9a5bbfb03fa7dff"
+    },
+    "dataList[id=72].content": {
+      "pl": "Śmiało wyciągnął miecz przeciw domownikom Biblioteki, gotowym już na przyjęcie gościa.",
+      "kr_sha256": "248857c685cf7b4a2419a646e9c32256153efa38ca6adbb5347b0a5a69b4a484",
+      "en_sha256": "49e3e2258d207fd9e7d33048af23cc5488f5b9cf435d4004f5975605cfea14c0"
+    },
+    "dataList[id=73].content": {
+      "pl": "To uczucie z pewnością jest przeznaczonym mi losem.",
+      "kr_sha256": "81490d2d5e06500808aabcf89de16a4301adf1e8fd58c379703ea1adfa5d8d23",
+      "en_sha256": "8ffe038e2895d10c9fb72d305b0ad349e34a7f32fbddbcbe65fa521e6823a4b0"
+    },
+    "dataList[id=74].content": {
+      "pl": "…Muszę wzlecieć.",
+      "kr_sha256": "222e8a7f0aae9e04e63568b89b98f1c1e7b638bcd465ed1e5b2b8996d86f9f46",
+      "en_sha256": "426575c4eaf73bf089e3bba0407f277c7cc8338c05e3a7e252dc49dc6b533480"
+    },
+    "dataList[id=75].content": {
+      "pl": "Rozbić skorupę, która zagradza mi drogę, i wznieść się wyżej.",
+      "kr_sha256": "fe8300d11f8ff0420c7d12b2f882041118f0f90f4fbde4457c6ba24fb3a46318",
+      "en_sha256": "1396503e5b968f482ad5075443ba29e9ad3f83041ed9b522cdc1bc0061d39a76"
+    },
+    "dataList[id=76].content": {
+      "pl": "Ile czasu minie, nim ulotne skrzydła roztopią się w zalewie uczuć?",
+      "kr_sha256": "3226ab9ead313cb865b294beffa9afc999a0675f54b00e77fb36ee1c46dc7de6",
+      "en_sha256": "b5d86a83e0e7bc95c8b55df513568317dcb00bfaeec986aa1c1d8507c59b80c7"
+    },
+    "dataList[id=77].content": {
+      "pl": "Teraz nie sposób tego wiedzieć, ale jeśli roztopią się i nadejdzie dzień upadku…",
+      "kr_sha256": "38c7dc624acff1510a1118e8ad15eab1f729367dc538790d1d0d4f98fa6ed1dd",
+      "en_sha256": "b20496e9b73bfc98f2830cc842b62fcc2561ff5e5624b04ca8250d00d229bbfd"
+    },
+    "dataList[id=78].content": {
+      "pl": "…wtedy posłuchaj mnie znowu, mój drogi.",
+      "kr_sha256": "a408f5d3aae6b0514c0dc34f2444304527308bd9c3771af6d60f1d2b6adf2922",
+      "en_sha256": "c45e86f1db69b6802b353323c36f097c595c127f917567735397b3a8b152dc0a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jako Fikser też radziłem sobie nieźle.",
+      "kr_sha256": "3eb44ba51cc999e7b71dabc1833b3ef65c1e910510ab9bb848321a9055075fd3",
+      "en_sha256": "b1ca4bda2f3eb1a5e46d11aee094b2a5ec789515aeb61e963fc403473220ffc5"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pod znakomitym okiem mistrza bez trudu opanowałem obsługę broni z Warsztatu Stigma i całą masę rzeczy, które Fikser powinien wiedzieć.",
+      "kr_sha256": "8c3dff63eaa493d16a925f4b9c5b19f6160b2ae8f00a1ea8a97d64cb1ea10134",
+      "en_sha256": "c9750ca2520dede3ac5fb010e85a96a3b5e94ebfa723290cddcc1c9c4750e4b3"
+    },
+    "dataList[id=9].content": {
+      "pl": "Dzięki umiejętnościom mistrza i koleżanki bez trudu wykonywaliśmy kolejne zlecenia, wyniki same się zbierały, a mój stopień Fiksera rósł miarowo.",
+      "kr_sha256": "348b1dd6604b52b1394ea1b5d681aea6ece28fe5af61e8a9cfac58d3fea99424",
+      "en_sha256": "ceaf55ad78d50c83b2f0f15a23a95df475886a5e8ca4feb5ca647cd0ffa4ea49"
+    }
+  }
+}

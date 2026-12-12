@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=DerivativeHugeIrritation].desc": {
-      "pl": "- Na początek tury: zyskuje 1 Wzrostu Obrażeń i 1 Wzrostu Mocy za każde 15% brakującego HP (każde maks. 5)\n- Wartość Siły Wstrząsu nadawanej Umiejętnościami wrogom +3, wartość nadawanego Licznika Wstrząsu +1\n- Jeśli Szybkość tej jednostki przewyższa Szybkość celu o 3 lub więcej, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 40%)\n- Ostatnie monety umiejętności 'Podwójne Cięcie - Wybuch' i 'Potrójne Cięcie - Seria' zmieniają się w Niezniszczalne Monety",
+      "pl": "- Na początek tury: zyskuje 1 Wzrostu Obrażeń i 1 Wzrostu Mocy za każde 15% brakującego HP (każde maks. 5)\n- Wartość Siły Drżenia nadawanej Umiejętnościami wrogom +3, wartość nadawanego Licznika Drżenia +1\n- Jeśli Szybkość tej jednostki przewyższa Szybkość celu o 3 lub więcej, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 40%)\n- Ostatnie monety umiejętności 'Podwójne cięcie - Wybuch' i 'Potrójny cios - Seria' zmieniają się w Niezniszczalne Monety",
       "kr_sha256": "41590d545f67ef8ea4c7e4c62f4a27e01e3e050be3408b5604ccdb522fb0fc48",
       "en_sha256": "b395df445a42649d338ce34af243d0924050afba498e02208c3f7745ff0340b1",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=MD6Limit104].desc": {
-      "pl": "Podwaja koszt wszystkich funkcji sklepu z wyjątkiem sprzedawania Darów E.G.O",
+      "pl": "Podwaja koszt wszystkich funkcji sklepu z wyjątkiem sprzedawania E.G.O Gift",
       "kr_sha256": "d2051c1f8aeda9da53dc556afe6d3a2476e7639657d7ae696d874c514f65edff",
       "en_sha256": "bbc81dedce86435624f88dd4eadf5332e9001284d0e46837f843ac13cf218fda",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=MD6Limit105].desc": {
-      "pl": "Zużycie zasobów przy użyciu E.G.O rośnie dwukrotnie\n(To Ograniczenie nie wpływa na efekty Darów E.G.O)",
+      "pl": "Zużycie zasobów przy użyciu E.G.O rośnie dwukrotnie\n(To Ograniczenie nie wpływa na efekty E.G.O Gift)",
       "kr_sha256": "30deb2e162fcca99db9488d0392928033fc7d54f23cc726152e23fb12aaedb40",
       "en_sha256": "a7836c3138d06b9fe19366e05924548c75d86d57c9be476ee86b129bd6d0cb2e",
       "origin": "ai"
@@ -673,19 +673,19 @@
       "origin": "ai"
     },
     "dataList[id=MD6Limit123].desc": {
-      "pl": "Usuwa pierwszy Próg Oszołomienia u wszystkich przeciwników",
+      "pl": "Usuwa pierwszy Próg Przełamania u wszystkich przeciwników",
       "kr_sha256": "8b6564968fddc506330d778adc152aeff603dc4c1818e258ec18e3242aa04900",
       "en_sha256": "763a2d6821522e17f3d2d30ffa6073f335f985ab88e37164d10b6e8b30c780db",
       "origin": "ai"
     },
     "dataList[id=MD6Limit123].name": {
-      "pl": "Bariera Wstrząsu",
+      "pl": "Bariera Drżenia",
       "kr_sha256": "31910c666668e450eb1eaf582770e87a853e2e3df27a17cce03e677eac45e35c",
       "en_sha256": "5bbcff6e13a323c487512d4bbac19554d4af3bef93f10c742237ff60d1cecba5",
       "origin": "ai"
     },
     "dataList[id=MD6Limit124].desc": {
-      "pl": "Potroja koszt wszystkich funkcji sklepu z wyjątkiem sprzedawania Darów E.G.O\n\n※ Niższe Ograniczenie tego samego efektu nadpisuje poprzedni efekt",
+      "pl": "Potroja koszt wszystkich funkcji sklepu z wyjątkiem sprzedawania E.G.O Gift\n\n※ Niższe Ograniczenie tego samego efektu nadpisuje poprzedni efekt",
       "kr_sha256": "e737c00446b4f08ae2028f6f56e8e44731ec40514a9f57979fea4f4facfda225",
       "en_sha256": "420ec9185715c70d6354fc42bbd5bfcb3b6b726d74260379dab18f5c5623c604",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=MD6Limit125].desc": {
-      "pl": "Zużycie zasobów przy użyciu E.G.O rośnie trzykrotnie\n(To Ograniczenie nie wpływa na efekty Darów E.G.O)\n\n※ Niższe Ograniczenie tego samego efektu nadpisuje poprzedni efekt",
+      "pl": "Zużycie zasobów przy użyciu E.G.O rośnie trzykrotnie\n(To Ograniczenie nie wpływa na efekty E.G.O Gift)\n\n※ Niższe Ograniczenie tego samego efektu nadpisuje poprzedni efekt",
       "kr_sha256": "e7ace9a20c8ed085a8cf3bdb0d644e3707cab42b8a372b0ffcbf1bac89bc041e",
       "en_sha256": "96ee80b56e1f0b5c852fd329db0ff14cca70da52b22647b73b931edf0b2f400c",
       "origin": "ai"

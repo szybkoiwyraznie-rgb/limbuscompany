@@ -1,0 +1,469 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "… … … …",
+      "kr_sha256": "484644efc79f0ca23d6785c604cfc236e99b70b8aaa017444729bf4da4a43707",
+      "en_sha256": "484644efc79f0ca23d6785c604cfc236e99b70b8aaa017444729bf4da4a43707"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Nie, to… Zniekształcenie…?>",
+      "kr_sha256": "3d56fc40ec13ba0ee00564b29407891c7a96a193965c18e569fc32c65e2ef738",
+      "en_sha256": "5f930a4fe48abadb1c7fcddd899e86166b3e043c32c5842b1032bfcd038de863"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ej, Zegarowy Łbie! To twój kumpel?",
+      "kr_sha256": "d9309cb26dd851d7c27b1103e5841392374b213f32d75f454614997059480c06",
+      "en_sha256": "8dab32046ce793838eebf877a9dbc8d0ff25e56912348ea8f013ed5af20f42a3"
+    },
+    "dataList[id=12].content": {
+      "pl": "Zniekształcenie, czyli coś jak ten… szef tej kurczakarni, co się zwała jakoś tak?",
+      "kr_sha256": "528662dc9994792b9df8cbb91289085712a269a9d10de55d83eac37367136de5",
+      "en_sha256": "92b0aa1b9d24da83313283cc6fb9d1169c056010bdd8954f09f7868f8e6d4802"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wieleż w was zdumienia.",
+      "kr_sha256": "a047417467430f7f92c9e25ff762bdb0a4a46d0bcdf9edefd95fbe36dff0fa69",
+      "en_sha256": "5d5bd8d86a5dff49a897720ebb207031af83e411fc558798fb0e23ee5bf3ca60"
+    },
+    "dataList[id=14].content": {
+      "pl": "To jedynie jeden ze sposobów przyjmowania świata.",
+      "kr_sha256": "c79d09431a10b31e051d67d0d813b4dc7ebfe63a709e3e34e6a2031374bb1b4b",
+      "en_sha256": "5a5885674a34b4a405f9ac516a77e8a65cbe3f77da67e4e74dc9883aeacb9484"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie ma powodu, by tak się wzdrygać.",
+      "kr_sha256": "129eb96040fa06dfa1ff5191437145197c7b590f9aa22df6fcf3636cd03e97fd",
+      "en_sha256": "59414771923860278419419eb24720b7a26a25957d5c07a466328ee8f75821af"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ooo… Głowa mu… chlupocze…",
+      "kr_sha256": "d46a88bbd092f93abddc8cc9ec4744cdd5b903704cb7dd5f1e4aee9989344299",
+      "en_sha256": "bc91ab42cb48617a66bd1f82c00ee95623e742fb0171d492b9a408365e049a73"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ja, który pod niebem o zgasłych gwiazdach czekam na dzień, co kiedyś nadejdzie…",
+      "kr_sha256": "75455681d6881d3f7dd6c3b4960c3e10b91337a77f416a3a97582ca7875d99c8",
+      "en_sha256": "77e67a7c76856041fa0bf2ddb191064a351e3e9f0792c9c1d16c7b998acf5f9a"
+    },
+    "dataList[id=18].content": {
+      "pl": "…zwę się Rim.",
+      "kr_sha256": "a7b567779dd8022f43947b5b7501746c47b8b156bc3e5ec99e1ac47725e55d4b",
+      "en_sha256": "481348dead7f27856a07d3e1c7beafaaa50eb6643bdb65dd73599539fa594dd5"
+    },
+    "dataList[id=19].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=1].content": {
+      "pl": "Syren… jest coraz mniej…",
+      "kr_sha256": "6aad91066f070e4519f29c062fed94ca4d76c9e808ec576303eb852c43fcffef",
+      "en_sha256": "748875e825a842058ff806d14bf367a58f221701f91d56a0e4ed0cabde16b220"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie zamierzamy się sobie przedstawiać, więc będę tylko zadawać pytania.",
+      "kr_sha256": "9c4b213e7dcbbb5a6dd593c362565eae927dd814a9867ed75ae08af54e0ea6ad",
+      "en_sha256": "f05ef4519172d8880ce0bd4a94b4ee853b3ec508e91dd9452bad20ae5e20e102"
+    },
+    "dataList[id=21].content": {
+      "pl": "Mów, po co tu przyszedłeś. Chyba nie zjawiłeś się bez wyraźnego powodu w miejscu, gdzie są tylko oszalałe syreny.",
+      "kr_sha256": "8273c9cd14ec12ceeb7856a482c3c92cdf0618abc068d2c4b6458dc5d599a3de",
+      "en_sha256": "2cfc0d17437fbfb53675e1617c2ab746cb7e56b892319c0874d02a81bb87fc77"
+    },
+    "dataList[id=22].content": {
+      "pl": "Przy statku wiertniczym cumowała tylko jedna łódź, ta, którą przypłynęliśmy. Więc jak ty…",
+      "kr_sha256": "d99379a2691b77ff7da353427ef7ae13e444b0580e736f5223036fa470f72dc3",
+      "en_sha256": "75e547f5de662d620e1bd315d4ae7e613264898fad7d33edbaea081c2c5383f3"
+    },
+    "dataList[id=23].content": {
+      "pl": "Gdy zechcę przebyć morze, łodzi mi nie trzeba.",
+      "kr_sha256": "42b8cd574093eb0fa2a25872e0325f4fbf1351ce6e097c967acb832404248d0a",
+      "en_sha256": "04f9f7501ad0475246de8a1852670477a8f2e0ba9b0d410ea4fa00b1f0ca17c4"
+    },
+    "dataList[id=24].content": {
+      "pl": "Przybyłem tu jedynie po to, by was ujrzeć.",
+      "kr_sha256": "0083c767329763f9cc3872377140082ed59666b280b5e1c6c0a0a38d6749380f",
+      "en_sha256": "f2a00ee74d4d09b1d92b6770c2522cba8310fcf3f2af7fa613a768cd0d5da45f"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ojej~ Mam wrażenie, że robimy się sławni!",
+      "kr_sha256": "3dba90a60def8940d1216cc1ff68183101778021a5147cdd386fe48e1cc7c312",
+      "en_sha256": "6e808ff05dc2fb210a2f8285d049e819661ed96801abac958217bbb4b862ef9f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Jesteście tymi, którzy podążają tam, gdzie świeci złoty blask gałęzi.",
+      "kr_sha256": "c0ce4c8e0408a9e31c32f93945fe3eb1b0ed29de1c35eb2eaa1a8366d27ac954",
+      "en_sha256": "f9e8fe04eeacef55240968637e3b69299b26c796f0af60f6e2902b1c9a6016d0"
+    },
+    "dataList[id=27].content": {
+      "pl": "Skoro o tym wie i przyszedł nas zobaczyć…",
+      "kr_sha256": "b3c3263b754336fcc5857b820bf13f175f3b840f52a37bdba20251b38a3a7592",
+      "en_sha256": "a2d38f0e7cc3489e19d36fb9bf8413f5924552cfec6d4ebc819401aed38ca82c"
+    },
+    "dataList[id=28].content": {
+      "pl": "To co, może chce nam powiedzieć, gdzie jest Złota Gałąź?",
+      "kr_sha256": "8e3bc5a494659f321bf75e4cdef108fe7b2325c035fbb33bba7866f7903ca458",
+      "en_sha256": "8c83000385b06bd60a743705519d0d4cfce6226849db5084c056335862920b68"
+    },
+    "dataList[id=29].content": {
+      "pl": "Hę, na pierwszy rzut oka to raczej przyszedł nam w tym przeszkodzić…",
+      "kr_sha256": "f6127ba4025878d7596e45e846e57a79e41b265e1737384327f542b03cace1fa",
+      "en_sha256": "88ef803deaf34f5f4d9706115701a286ca3fffd81ce70dda49f145385ae9cf3b"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ktoś tam był, jakby czekał na nas od dawna.",
+      "kr_sha256": "1c8edc0dc43b9fc3f4ef4e645c3e90db85a0ca00b72df5cb3d1e7c102e25f239",
+      "en_sha256": "496fc0824fd6204f16156f24eebf5e355c5687d1c94336d7bce5e1b473838796"
+    },
+    "dataList[id=30].content": {
+      "pl": "Owszem.",
+      "kr_sha256": "b2384798a74b2c992bbf47971192147be37be00db3de49644e1a83ce6c80672d",
+      "en_sha256": "d3e9e3ea665349b464e7f6ca1c4205656ecfea103181d77188baeaaa1a91ee30"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Co się ze mną ostatnio dzieje? No nie.",
+      "kr_sha256": "d3f07962c0944c561dcbc5f0d9ad8d30e97a44bfdd221a37539c0036d3b23dbc",
+      "en_sha256": "95691ff007048222b07ddd25ad871cc0b2ac8671e5ae2d030e581f1d5e692571"
+    },
+    "dataList[id=32].content": {
+      "pl": "Kto szuka gałęzi w tym budynku, ten pojmie jedynie daremność czasu.",
+      "kr_sha256": "e8b8ed56fb59bd974e138b080cf71709fa2e76c3962b31b4a63f1907e0134399",
+      "en_sha256": "6325de062fa3da097fe9820db6cd1f25f3203227efaf6eba418be02fe40cfea2"
+    },
+    "dataList[id=33].content": {
+      "pl": "To, że wciąż nie czuję Złotej Gałęzi, znaczy, że jak powiedział, w tej filii jej nie ma.",
+      "kr_sha256": "79115a6d4aac4d158b574451987ec50efd6a1e54e5cfebc2c563957155539053",
+      "en_sha256": "c48661b8745d2afd42363a010ee0ce5e2f4a040952cc59d0119b9b0f21563fce"
+    },
+    "dataList[id=34].content": {
+      "pl": "Dokądże zatem mamy się udać?!",
+      "kr_sha256": "b6653122b030ffdac108b454f39afafa3f85ce006a3a699375f4539fe257cef4",
+      "en_sha256": "74daec1f13168e48258d09cc1f0921d24f8d0fc0ac3fdcc484b4f8edd58257aa"
+    },
+    "dataList[id=35].content": {
+      "pl": "Zaznaliście już zapewne tego, że gałęzie wabią nie tylko was.",
+      "kr_sha256": "0a7375575e98ed25d8c3036e771ec00b2f9f92641c1616e3cb7052a83f8bcf3f",
+      "en_sha256": "b39aac90535eb8990e2ce48d65e69000774d3a1b228a3e86758e02d8d29ffe46"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ba, odebrano wam nawet jedną, zdobytą z takim trudem.",
+      "kr_sha256": "a75afaf3b6bb4788fddbaba8c3141c8f9b7162defe57434e8a613ff4c289d85e",
+      "en_sha256": "fea589fa05f7b181d7b7ca6c09ca7b3dba44abdd143361efa9efa4a3ff6c4b26"
+    },
+    "dataList[id=37].content": {
+      "pl": "Tsk…",
+      "kr_sha256": "c7769a87ab42092b4ecac4a2407ad83e5eca849c21cfcd3cee1c8be852618c06",
+      "en_sha256": "22948745b01d635f11443cfd8cc072c910f2c88047092d5b0b0d510cafd81b5b"
+    },
+    "dataList[id=38].content": {
+      "pl": "S-skąd pan o tym wie?",
+      "kr_sha256": "a07af1a282ea7b5df10d01d89a1335dd58438add50578a62ec2dc5fc80faef26",
+      "en_sha256": "554bd74276c5a681913b8562295a2f76e07dda5cf1f8984c24985f67594bae0a"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Nawet wieloryb, któremu pisane było błąkać się po Peryferiach, czuje w pełni ów olśniewający blask.",
+      "kr_sha256": "6e4039bd1d829db874e97be7721afeed6bd48269afd4db1af274c508c567b9d1",
+      "en_sha256": "b93bab0197deb95bb69fc45b10ddc004247cbc6dd5a8325fb6271a7c18553116"
+    },
+    "dataList[id=3].content": {
+      "pl": "Niełatwą zapewne mieliście drogę.",
+      "kr_sha256": "205d7d13498d03175904691012b264058333b2ba6bbeafa5f91bf03f781ec128",
+      "en_sha256": "92e8f683013b35522c1ea78b5ad15e93862859163c4d0db8d04b5e614c378feb"
+    },
+    "dataList[id=40].content": {
+      "pl": "Chcesz powiedzieć, że przez Złotą Gałąź ten wieloryb, który powinien siedzieć na Peryferiach, przypłynął aż tutaj, na jezioro U Corp. w Gnieździe?",
+      "kr_sha256": "a32cd66e14b6af08ec857a0d049badf3de6d632437d14686968946d6e83ab1d5",
+      "en_sha256": "d48d6f79491f36e380a02fa7baff730b714f628ba296833756b15570f4988fc9"
+    },
+    "dataList[id=41].content": {
+      "pl": "Bez wątpienia. A krucha gałąź z tego budynku została przezeń połknięta w całości.",
+      "kr_sha256": "1babbc8a1f5635d083f28669519d4d4f40372a1f87d8c0ac17ededcbaa84da6b",
+      "en_sha256": "7dc1dac9facf51b4a771f819b2b1fda9d8bce25009fe4dc92322a191b72bd2e4"
+    },
+    "dataList[id=42].content": {
+      "pl": "Anomalie, które tu były, także poddały się temu wabieniu i odpłynęły z wielorybem, potężnym, a zarazem wiotkim.",
+      "kr_sha256": "187e567e90aa5373c0c0f654f05ee72a64cf916cb7128faf47c0db1075a3bc79",
+      "en_sha256": "25dae25b8b9558ce803e5c824bbc8590caff172c7229fcc382cf1a8959591c55"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tego, za czym gonicie, już tu nie ma.",
+      "kr_sha256": "6eadd45e7afcea56d117a82fd60f5c50b4c7073d28f193b3201e482251673f96",
+      "en_sha256": "d02bdc7509781153e8325f861b0d6a7de8416586659cd82511d51ebc9d2b94e1"
+    },
+    "dataList[id=44].content": {
+      "pl": "Czemu pan nam o tym mówi?",
+      "kr_sha256": "b26b6115547338f25ac53ffbfc9ad184085f4a2a84777bb808f20fb82d81fafc",
+      "en_sha256": "8ea72faeb4f9df60fab055dde3eae32dbfb1c8135b3979b1759f9aa22f13faaf"
+    },
+    "dataList[id=45].content": {
+      "pl": "W czyje ręce trafi Złota Gałąź i do czego zostanie użyta, to tylko drobny trzepot skrzydeł.",
+      "kr_sha256": "9bf42ce6e8e5af7d46539c750699e4201040a73d871cb8acaa900bf2ec0667ca",
+      "en_sha256": "5b5d472c6a4fd998c5e8dad376d02c856d498960564c1fa16d283bb683a00c24"
+    },
+    "dataList[id=46].content": {
+      "pl": "My zaś… kierujemy jedynie echo tego trzepotu na lepszy tor.",
+      "kr_sha256": "ab6a48d2f37924542f21a5e5e690b539dedceba48eeb4aa4b9aee00a1da308b6",
+      "en_sha256": "79845241f961b4f473a41b861f90dfbeb44c50828f286a8c6d3206263d0cdf83"
+    },
+    "dataList[id=47].content": {
+      "pl": "My? Kto to taki?",
+      "kr_sha256": "cf3b7197f6d10a9505c7cdc04a2a660ab5d36fa9ba7ea49c2f7d3b248acf7c88",
+      "en_sha256": "e8d2af1e08e98f13f42e4f9e8934f9ba32b50539abd221984ae9b504325b594e"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ci, którzy patrzą na wszystko i czekają swej pory: przyszli panowie Gwiazdy.",
+      "kr_sha256": "ab2a5abbfc4d9d522956d7768d102d23e33c096df23606bf9b9bce4c9df8c48d",
+      "en_sha256": "76dd22c4331d26019bb5128a59d4f2658b98ddf78eeb3c29fcf0d0dabb9e050f"
+    },
+    "dataList[id=49].content": {
+      "pl": "I zarazem my, z których nie każdy może stać się tą samą Gwiazdą.",
+      "kr_sha256": "ba6f9e1d89f9e329b9f0c964e7d100cbae59afaf41a046394abd82534ab67a10",
+      "en_sha256": "924a041fc73adae9fef0ae39b80f1c18e4bb21a9e50e282a8b5050efccce9faf"
+    },
+    "dataList[id=4].content": {
+      "pl": "Motyl, za którym szliśmy… powoli złożył skrzydła i przysiadł…",
+      "kr_sha256": "3d912301249e5daad28b771a4be0a32638bac430f20775374e975c82f2d0103f",
+      "en_sha256": "86be01205bf583f20cb73cbac412e1c139fda774b83db475ee5b8d1b8bc2d3b7"
+    },
+    "dataList[id=50].content": {
+      "pl": "Na jego głowie błysnął czerwony znak i znowu zniknął.",
+      "kr_sha256": "085a85a1fd4c6f56e30fd1f88cf1429154c7920f5c01aebd72b8da10864d5245",
+      "en_sha256": "c0f18509f1d834415edcd35f8d60de89a0329e3b8f3a9391e38095f2a7db5862"
+    },
+    "dataList[id=51].content": {
+      "pl": "Znajomy znak.",
+      "kr_sha256": "45810f70af9feee74d4cbbf09403b5cd9d1ef253c69dd124e8d6a6600ed66665",
+      "en_sha256": "e140d74cbe851c2eb87466ee4a262cfafcd63988249c6462749837f184e9898c"
+    },
+    "dataList[id=52].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=53].content": {
+      "pl": "Patrzą, powiadasz…",
+      "kr_sha256": "8828ffc6c7a0898630c76b3e688893b9816d8facf1bbf5168f08524f69e5c72c",
+      "en_sha256": "8a8b2494ac9d46ed47ebce7ff120b9a1ec1e7b1eaa13b9364050a3dae9ae3bea"
+    },
+    "dataList[id=54].content": {
+      "pl": "Yi Sang w milczeniu przyglądał się temu, który nazwał się Rim.",
+      "kr_sha256": "8923e67a833751f9883718a4034e0046be2a16e8d702d637ca64f45c856ccc50",
+      "en_sha256": "8e12cbe88ec4adc672837c0f53a4c1e1ac35687d067149d26c249f7bcc86ed2c"
+    },
+    "dataList[id=55].content": {
+      "pl": "Rimie.",
+      "kr_sha256": "ce0aaca1381e10f94def7a2c013ea607bb6d605203b401333e56932ac2267d08",
+      "en_sha256": "df3d47bdf726b47e6f8571208dd45d3f9f807f50ed2ae74d6953f96ab6433e72"
+    },
+    "dataList[id=56].content": {
+      "pl": "Czy zatem wiesz także o kresie Koła Dziewięciu? Czy wiesz, jak runęli nasi dawni przyjaciele?",
+      "kr_sha256": "a374621897ba093b772692fad79cb2884684b1e91931c02cd337968a8dca0249",
+      "en_sha256": "86c65fabc8b83fed4231b6198581f74ae26b2f970cd2b7feb763c42da5781ff8"
+    },
+    "dataList[id=57].content": {
+      "pl": "Wiem.",
+      "kr_sha256": "1e2c04f48de9e64e20d21a95e4e4ed6b0dcc113a6bc7b7ef27a534061a6a642c",
+      "en_sha256": "7837be81885c529b9713bfada41f55ee5343357f6aae1e37d6ff592068aa122b"
+    },
+    "dataList[id=58].content": {
+      "pl": "I na to także… jedynie patrzyłeś?",
+      "kr_sha256": "efcea2503cd4e550b3831b102a70d6e69907ab5117a3de0ed0d410d74f000fcc",
+      "en_sha256": "681d2692870cdf9e2134534b96554622fb1325f5add676838bdfcd7e151f5313"
+    },
+    "dataList[id=59].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=5].content": {
+      "pl": "…wewnątrz jego chlupoczącej głowy.",
+      "kr_sha256": "12a0cf596d2e53e64a9193003e1a697058f857ca7807742d4423b0ffe56fce60",
+      "en_sha256": "73e373ebc85b0513f57dad48f59265f022fc6ad370c2e6db6127cc50993cc818"
+    },
+    "dataList[id=60].content": {
+      "pl": "Yi Sang, czy to może… jeden z twoich dawnych przyjaciół?",
+      "kr_sha256": "0c36f250207cfb29952c28f2be4e1b32e891f7f9b50bed1d78793938553a6752",
+      "en_sha256": "c25643a20a516121c685f695b01adc9c393ecfcee13c04460e38ea730697236a"
+    },
+    "dataList[id=61].content": {
+      "pl": "To cząstka mego życia, którą i wy przez chwilę oglądaliście.",
+      "kr_sha256": "525f99e096029199431127843a410a133a7c8d455f34f798069a41c5c0b8f8bf",
+      "en_sha256": "040ede8cb6cfcd271c04914062e34886d3d598a3869ba7202da85c0b1efeee45"
+    },
+    "dataList[id=62].content": {
+      "pl": "Jeden z tych, którzy rozpierzchli się, gdy Koło Dziewięciu… się rozpadło.",
+      "kr_sha256": "d3b239e520ed39e378ebdf323c2c373be59889f9fa76e00d53b88a7ac3e992ec",
+      "en_sha256": "af1bb2401d2d81ef19dec1f0da66a5af1181df95103ce5917db39e1b9079c755"
+    },
+    "dataList[id=63].content": {
+      "pl": "Mnie mówiłeś, że idziesz nad morze, a…",
+      "kr_sha256": "a56702c9706b65783b35b08ceb5c5cf9c414f85008d4a4086ee92340f7ce9550",
+      "en_sha256": "2efaed6fc6cad4ce4e5925e6b61b643242d8139b10d76ef98329762d7a41df29"
+    },
+    "dataList[id=64].content": {
+      "pl": "Tak, byłem niegdyś jednym z nich.",
+      "kr_sha256": "c65ce3a7c2f8a339db7e82f534d34c731e274790ee35ea13cf993549d3d2a12a",
+      "en_sha256": "294a3a6a6fbd8975af7bd530ed213ed46c3112dc632389f9f0a65b76c78a176b"
+    },
+    "dataList[id=65].content": {
+      "pl": "Odpowiem ci, Yi Sangu. Pytasz, czy jedynie patrzyłem.",
+      "kr_sha256": "63c9b2123251b262fa7981792bd1ea85eaeece245614a5ac9433b111169a6b84",
+      "en_sha256": "ad91d17ad0e37952da63f80bbfbcf1c9ba899c81bd5aa17eb9a6f446f65963f2"
+    },
+    "dataList[id=66].content": {
+      "pl": "Jest to pytanie z próżni zrodzone.",
+      "kr_sha256": "aaa0e016981485de5ce740d4b911031c9b3407967b86e8c173197157e9083de2",
+      "en_sha256": "b698591d227b7db34d501fa523a772b26ae04da5e68e2bc666a141c1acc724f9"
+    },
+    "dataList[id=67].content": {
+      "pl": "Mówisz, że Koło Dziewięciu dobiegło kresu, lecz dla kogoś był to zarazem początek.",
+      "kr_sha256": "316149a572958a51ba0d6ac23f272e1d9ec58a883b26fa6ca85e80c026424257",
+      "en_sha256": "9628648dbd2b4971cdda211889e5517c85fe0614df7e750ee8279faa5c9654ac"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ty wiesz to… najlepiej, czyż nie?",
+      "kr_sha256": "b60c66956828263120cd593f65d820f25c53294a9c04f4c9b2966622c3f3068d",
+      "en_sha256": "27340a4277df2631984c2f6a89258665a081d758c910449a58431ecc9e8c943e"
+    },
+    "dataList[id=69].content": {
+      "pl": "Czy to stan końca, czy początku. Nadawać temu obiektywną definicję jest doprawdy bez sensu.",
+      "kr_sha256": "bb0eabc0be21912a6fbb738f7a92c2d5795863b34b3287a18cacc9007a4b4fe2",
+      "en_sha256": "c16a42711e1043b1dd2d748f4275e1a3725e83cec86686f4cdd59cf6265b461b"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wyraźne, staranne słowa nie przypominały mowy syren, które tu spotykaliśmy.",
+      "kr_sha256": "97ae1aa527eb4df69eef5d65c2faabcff764ce71550b33023bcc843f8cc2db44",
+      "en_sha256": "662f20c92f89221e322e19ef46b4d18573a241ea07f212d638c05253d02aec46"
+    },
+    "dataList[id=70].content": {
+      "pl": "Rozbicie było początkiem i dla brata Young-jiego.",
+      "kr_sha256": "03855e95dc8ff193d4e6091e13dbff4d3a03faafc8c4803a2a5de3154f732dd0",
+      "en_sha256": "a773d2616ace89de9508a3eceee5c33ae4db3b00dea15014bb6a9af25a8a795c"
+    },
+    "dataList[id=71].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=72].content": {
+      "pl": "Tak… Czyli ty porzuciłeś to już dawno.",
+      "kr_sha256": "20e7232db8206494c23ad796c2dfa86856c2026c24213119c386d075456897b2",
+      "en_sha256": "47fc28c5a442b362b83e4e98d07afc3f7acee58f6fd188ede4fcadaec0b6df05"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ujrzałem nurt świata.",
+      "kr_sha256": "999de55812c859944bd00827b77849a59e9a576908f4cc2dc0216fe224c78e88",
+      "en_sha256": "1b779c2dcdb7c31f638f1cb5a572bcd5ba7d45ef8d3c8ac074171940b77fcc47"
+    },
+    "dataList[id=74].content": {
+      "pl": "Jeden jedyny, prosty i ważny nurt.",
+      "kr_sha256": "ddf205031219a295fb032f8546b70421021bc17f9166518bc5fc546487dc196d",
+      "en_sha256": "e0069fcc7a58743ac45a25a7d1b764d44f7a9162a914212bdfe028a9cf15f977"
+    },
+    "dataList[id=75].content": {
+      "pl": "Kto zdoła go poczuć, dla tego wszystko inne… jest zaledwie…",
+      "kr_sha256": "6f904896e46643ddaab8c5e212593ca4472947087067ccd5bc4a324fb8401613",
+      "en_sha256": "a2e4817a38be5dd3af7b0d89913d94d7378cb94a8a1390827f36c2369f021329"
+    },
+    "dataList[id=76].content": {
+      "pl": "…ulotne jak opadłe płatki.",
+      "kr_sha256": "4bf01c68d82b5fddba40be03833d12824439dc37fbefdc0529ad39455fac0e18",
+      "en_sha256": "5283b9844c31d761120543b3c911314195554dae21667b65715592846c930c1d"
+    },
+    "dataList[id=77].content": {
+      "pl": "Proszę mi odpowiedzieć tylko na jedno.",
+      "kr_sha256": "74c69fdd1d5bb07e21feb719dc4a4798d9462172aaf04d931c0579af6bf1f164",
+      "en_sha256": "9e5633cfa9f909cc5f9c5080f5f0a970d07a78f00da34a59f97e82d2fb657d34"
+    },
+    "dataList[id=78].content": {
+      "pl": "Jeśli wieloryb, który połknął to miejsce, rzeczywiście zjadł Złotą Gałąź… i jeśli ta gałąź naprawdę…",
+      "kr_sha256": "8fd227325522f825ec6c491b07af3e324ca3787f846fd88a263c4d82b346d216",
+      "en_sha256": "cc34bc8c77b2f51eab0de164131fb3c2728338aaf90db516c9ef30ab4af3b4ba"
+    },
+    "dataList[id=79].content": {
+      "pl": "…łagodzi to zjawisko zblaknięcia…",
+      "kr_sha256": "882948060335e8e092be3ff115350ab0b615372b2029ad88c03436d285645ff9",
+      "en_sha256": "0466959741145d319ea128cb451f692a7c4de19047697e77c38ce1bf42390901"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ani Anomalii.",
+      "kr_sha256": "5af0914f95faeb876cf1a9fd56cb92d9bc8bfa89c1dd8929138244df7d140a7d",
+      "en_sha256": "fb9a5a56c7823f68d14d633ee1dbea32fbde56e3a4381f63438a37222f16351c"
+    },
+    "dataList[id=80].content": {
+      "pl": "Ishmael nie zdołała dokończyć, tylko oddychała szybko i cicho.",
+      "kr_sha256": "d2b2a43808d40d60ba9d30278cfe5275b6f96347fa14e2b1f09d298632b113ad",
+      "en_sha256": "4d9e1ed7b6225b143b62bf093250c92ca93682bcde36f4396fa18cfb66548207"
+    },
+    "dataList[id=81].content": {
+      "pl": "Rzec można, że to, co myślisz i czego pragniesz, jest słuszne.",
+      "kr_sha256": "26f95d70c11e2480490fcf75df8647401f66d8e5711783273e24c243e8af6bce",
+      "en_sha256": "e69b158108785a6b23e3262a374839fa2986037c0da1a5f4514b8f241ef386ab"
+    },
+    "dataList[id=82].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=83].content": {
+      "pl": "Rozumiem.",
+      "kr_sha256": "82d66d1a00ed68e70f726dcfe88c7d0cfd5e76185e42030f6aa3efc718ce77d7",
+      "en_sha256": "420c703b11610f7b7a8e910dc406505b7bda360bb628955d4625a5a8d7c3005c"
+    },
+    "dataList[id=84].content": {
+      "pl": "Tyle drogowskazu chyba wam wystarczy.",
+      "kr_sha256": "893dbd3f954374d8798ec9f9fb975f789dbdb0cdbbd89664f6325e2942d8b681",
+      "en_sha256": "78ffb7925bd866df47185af189186deac219fe44af391fb6e9ab90c04cccfede"
+    },
+    "dataList[id=85].content": {
+      "pl": "Znów gdzieś pędzisz?",
+      "kr_sha256": "eafd086e7b2383003600d83dc9fe32396472b640eb50b751ece384da1d869ef4",
+      "en_sha256": "27068ccaf0913a3c6917310efefea9c163c9bc016d576c977cc7647549df9fc8"
+    },
+    "dataList[id=86].content": {
+      "pl": "Wówczas byłem stawem: znałem tylko miejsca, gdzie leżą morze, rzeki i Miasto, i trwałem w bezruchu…",
+      "kr_sha256": "8727f27c520e6dac0edf1af168dc4d124d4d5138dcaef73ab67564cec09baa72",
+      "en_sha256": "6ab2ef3461e5ac54d7323f05e2aaf5a25e87288117fec0970e812d5f8c69eec9"
+    },
+    "dataList[id=87].content": {
+      "pl": "Teraz pragnę dosięgnąć ich własnymi skrzydłami.",
+      "kr_sha256": "1a59ed8e6e4270156f36b504a06d2878a67f332b6a8d1ed4c20d115171a40557",
+      "en_sha256": "f56bd003f949af4b1e16af144eeea398d0f2e48979228bd355c9292ae066c720"
+    },
+    "dataList[id=88].content": {
+      "pl": "Tylko tyle.",
+      "kr_sha256": "6ae19b70c39ec59948ff1cae98cf9e93db084a17281756f8c10d3d908dc3e181",
+      "en_sha256": "5c7367ee369043f31ab02fb8e0367275cd2a566f7c61324737a830a2478744ee"
+    },
+    "dataList[id=89].content": {
+      "pl": "Stój… Myślisz, że tak łatwo puścimy kogoś, kto tyle wie?!",
+      "kr_sha256": "ece21b9f9ad74e8b23cab95c39ca6bf1e1a6464c8aed92bff493ac3c392111ac",
+      "en_sha256": "1d176a6ff98fa96b1c574410fc6f927046140536a7845734db7d594c330c1162"
+    },
+    "dataList[id=8].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=90].content": {
+      "pl": "Żałuję, lecz choćbyście mnie teraz pochwycili w garść, przecieknę wam przez palce.",
+      "kr_sha256": "a6d78ee504447c94038f57c0459dbce7ebc06c1d4c01dc68dd61814f8a6b5659",
+      "en_sha256": "46a21f647c15414cfdb63ef8ba02a3579ead4be181c530ef0acffa409170a7d3"
+    },
+    "dataList[id=91].content": {
+      "pl": "A zatem, żegnajcie.",
+      "kr_sha256": "55a59a78c2034d26fd56806266989f45ae3b7a13c0d7ad808e2e68424928b70f",
+      "en_sha256": "b1bfdc5c947582658736c2640e75819ee5c3d7aead352db5b7404fdf08c7feb3"
+    },
+    "dataList[id=92].content": {
+      "pl": "Rzekłszy to, przeszedł przez kałużę na posadzce i zniknął.",
+      "kr_sha256": "721d7ca2d8772cc1d5124219cfb0be436be24267eca107faf8ad7147fcbda295",
+      "en_sha256": "015d5f5b860850500c306a3a79addf19c08b64d4d69f2971e3dc82c1debc062d"
+    },
+    "dataList[id=9].content": {
+      "pl": "A podobno nie miało tu być nikogo, kto by ocalał nietknięty…",
+      "kr_sha256": "a2f6ad9e1d4a52239c23c310206e8bf3c3f01d3891fbd135ee41cbcafb19cf5c",
+      "en_sha256": "4f2620c66b94bc21c52f25c8e96d080ba8f9550f9672cd3690d8ff996193d29d"
+    }
+  }
+}

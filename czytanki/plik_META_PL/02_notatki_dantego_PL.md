@@ -83,29 +83,29 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 - **LCA**
 - **LCD**
 - **Lustrzana Kolej Refrakcyjna, linia 3**
-- **Monolit**
+- **Monolith**
 - **S Corp.**
 - **Peccatula**
 - **Peccatula 2. stadium**
 
 ### Hasła — zestaw 7
 
-- **Kamerdynerzy**
+- **Butlerzy**
 - **Cechy regionów**
 - **Lustrzana Kolej Refrakcyjna, linia 4**
 - **Terminal PDA**
 
 ### Hasła — zestaw 8
 
-- **Torba Wymiarowa**
-- **Światy Lustrzane**
+- **Teczki wymiarowe**
+- **Lustrzane światy**
 - **P Corp.**
 - **Jurodiwi**
 - **Stowarzyszenie Zwei**
 
 ### Hasła — zestaw 9
 
-- **Krwiożercy**
+- **Krwiopijcy**
 - **LCE**
 - **M Corp.**
 - **X Corp.**
@@ -114,36 +114,42 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 ### Hasła — zestaw 10
 
 - **Palce**
-- **Watahy Heishou**
-- **Kolej Załamania — Linia 5**
+- **Heishou**
+- **Lustrzana Kolej Refrakcyjna, linia 5**
 - **H Corp.**
 - **Noc w Zaułkach**
 - **Zamiatacze**
-- **Środkowy**
-- **Serdeczny**
+- **Środkowy Palec**
+- **Serdeczny Palec**
 
 ### Hasła — zestaw 11
 
-- **Anamnoczerw**
-- **Kolorowi Fikserzy**
-- **Spopielacz Pojęć**
+- **Robak**
+- **Barwni Fikserzy**
+- **Spalarka pojęć**
 - **Dom Pająków**
 - **A Corp.**
 - **Wojna Dymna**
-- **Wskazujący**
+- **Wskaziciel**
 - **Mały Palec**
 - **Kciuk**
 
 ### Hasła — zestaw 12
 
-- **Wędrowiec**
-- **Shin (心)**
+- **Wayfarer**
+- **Shin**
 - **Znak**
 
 ### Hasła — zestaw 13
 
 - **Rozkwitłe E.G.O**
-- **Konserwowe Doświadczenie**
+- **Konserwy z doświadczeniem**
+
+### Hasła — zestaw 14
+
+- **Nowe Koło Dziewięciu**
+- **Dom Towarowy Sisyphe**
+- **Samobójczy Automat**
 
 ## Cechy regionów
 
@@ -155,9 +161,9 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 
 ### Zapiski #2 - 984.12.29
 
-- Podobno Stowarzyszenia w różnych regionach świata — Zachodzie, Wschodzie, Południu i Północy — mają różne mundury. Zdawało się też, że Fikserzy Stowarzyszeń pracujący w tym samym regionie co ich centrala są uważani za silniejszych albo wyżej stojących niż Fikserzy Stowarzyszeń w innych regionach. I czasem transfery między regionami zdarzały się jako forma awansu.
+- Podobno stroje Stowarzyszeń różnią się nieco w zależności od tego, czy chodzi o Zachód, Wschód, Południe czy Północ. W niektórych Stowarzyszeniach określony region uchodzi za siedzibę główną: tam trafiają silniejsi Fikserzy, a przeniesienie do innego regionu bywa czymś w rodzaju awansu.
 
-- Na drugim końcu spektrum leżą największe Syndykaty, Palce. W przeciwieństwie jednak do Stowarzyszeń ich stroje nie różniły się zbytnio w zależności od regionu. Czasem nosili różne ubrania, ale bardziej wynika to z tego, że nie mają ścisłego kodeksu stroju.
+- Za to w przypadku Palców, tych ogromnych Syndykatów… stroje, w porównaniu ze Stowarzyszeniami, chyba niewiele się różnią. Owszem, zdarzają się różnice, ale pewnie dlatego, że nie mają ustalonego munduru i każdy nosi, co chce.
 
 ## Limbus Company
 
@@ -383,17 +389,17 @@ Może pociąg dojechał do jednego z tych światów.
 
 - A właśnie, dokąd podziały się Peccatula Zazdrości, które jako pierwsze wsiadły do pociągu? Zginęły na uczcie Spętanego Króla czy nadal są gdzieś na stacjach? Na razie same niewiadome.
 
-## Kolej Załamania — Linia 5
+## Lustrzana Kolej Refrakcyjna, linia 5
 
 ### Zapiski #1 - 984.12.28
 
-- Kolejka światła fioletowego. Była opisana jako „Linia 5”.
+- Kolej z fioletowego światła. Napisano na niej “linia 5”.
 
-- Podobnie jak na naszej ostatniej kolejce, łańcuchy bitew ciągnęły się przez kolejne stacje, a nawet zmierzyliśmy się z większą liczbą Peccatulum Invidiae. Niektóre zdawały się odbijać też stosunkowo nowe możliwości… Zastanawiam się, jak działają?
+- Tak jak na poprzedniej linii, na kolejnych stacjach walka goniła walkę, a do tego musieliśmy się zmierzyć z Peccatula Zazdrości. W tych Peccatula odbijały się nawet możliwości, które wyłowiliśmy całkiem niedawno… Jak to właściwie działa?
 
-- Ta kolej zaczynała się od dwóch sekcji, spotykała się w połowie i zlewała w jedną. Dość irytujące było to, że byłem zablokowany względem Kart Tożsamości, których użyłem już w drugiej Sekcji.
+- Trasa składała się z dwóch odcinków, które potem łączyły się w jeden. Kart Tożsamości użytych na jednym odcinku nie można było użyć na drugim, co mocno utrudniało sprawę.
 
-- Między sekcjami było to dziwne… coś, co wzmacniało Grzeszników. Musieliśmy ostrożnie wybierać, które z nich wybrać, bo zdawało się to wpływać nie tylko na Grzeszników, ale i na naszych przeciwników.
+- Między odcinkami czekało coś dziwnego, co dodawało Grzesznikom sił. Tyle że działało to chyba nie tylko na Grzeszników, ale i na wrogów, więc trzeba było wybierać ostrożnie.
 
 ## LCC
 
@@ -497,11 +503,11 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 ### Zapiski #4 - 985.2.22
 
-- W tamtej rezydencji Faust kazała mi „po prostu robić, co chcesz — jak ten, kto wypatruje gwiazd na nocnym niebie”. Wciąż w pełni nie rozumiem co-i-jak, ale przez rezonans ze Złotą Gałęzią zyskałem dostęp do kilku niezwykłych zdolności.
+- Faust powiedziała, żebym działał, jak chcę, tak jak szuka się gwiazd na nocnym niebie. Nadal nie wiem, jak to działa, ale dzięki rezonansowi ze Złotymi Gałęziami mogę teraz korzystać z różnych mocy.
 
-- Mogę zwalniać czas, wspierać Grzeszników, gdy używają E.G.O, i tłumić siłę naszych przeciwników. A teraz mogę nawet przyzywać Tożsamości Grzeszników z daleka. Faust nalega, że to nie „magia przywoływania”, ale…
+- Potrafię nie tylko spowalniać czas, wspierać Grzeszników przy używaniu E.G.O i tłumić siłę przeciwników, ale teraz także zdalnie przywoływać Tożsamości Grzeszników. Oczywiście Faust twierdzi, że to nie żadna magiczna moc w rodzaju przywołania, ale…
 
-- Hohenheim mówi, że Złote Gałęzie, które zebraliśmy, są wszczepiane razem w pojedynczą siewkę. Pojedyncza Gałąź sama może sprawować ogromną moc — co by było, gdyby wszystkie połączyć? I co dokładnie planują zrobić z tym najwyżsi?
+- Hohenheim mówił, że szczepi zebrane przez nas Złote Gałęzie, żeby wyhodować z nich jedno drzewko. Już każda Gałąź z osobna miała niesamowitą moc, więc co się stanie, kiedy wszystkie się połączą? I co firma zamierza z tym zrobić?
 
 ## LCA
 
@@ -511,7 +517,7 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 - Nie wiem jeszcze, co oznacza ten skrót.
 
-- Może przy ważnych zadaniach, takich jak odzyskiwanie Zniekształceń czy Monolitów, współpracuje z LCD?
+- Może przy ważnych zadaniach, takich jak odzyskiwanie Zniekształceń czy Monolithów, współpracuje z LCD?
 
 - Podobno do LCA należy zespół operacji specjalnych złożony z rosłych postaci w czarnych strojach.
 
@@ -525,27 +531,27 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 - Powstał po to, by rozszerzyć działalność Limbus Company w Mieście.
 
-- Członkini LCD imieniem Ezra pomogła nam, kiedy aktywnie odzyskiwaliśmy Monolit.
+- Członkini LCD imieniem Ezra pomogła nam, kiedy aktywnie odzyskiwaliśmy Monolith.
 
 - …Była jak Don Quixote, która trochę dorosła.
 
 ### Zapiski #2 - 985.2.24
 
-- Poznałem Moses, Liderki Zespołu Śledczych Rozumowań Na Miejscu LCD.
+- Poznałem Moses, kierowniczkę Zespołu Dedukcji Terenowej z działu LCD.
 
-- W przeciwieństwie do mnie, który może powiedzieć tylko, czy istota jest Wypaczeniem czy nie, przez mglisty odczut fal częstotliwości, tak to ująć… Ona zdaje się mieć zdolność jakiegoś bezpośredniego dostrzegania i bycia świadkiem potencjalnych Wypaczeń w innych ludziach. Naprawdę tajemnicza moc, przyznaję jej to.
+- W przeciwieństwie do mnie, bo ja wyczuwam tylko coś w rodzaju częstotliwości i odróżniam jedynie, czy coś jest Zniekształceniem, czy nie, ona ma chyba niezwykłą zdolność dokładnego widzenia Zniekształcenia w człowieku.
 
-- Aeng-du i Kim w Bambusowym Kapeluszu też dołączyli do LCD. Znaczy to, że będziemy się krzyżować z nimi częściej, niż myślimy.
+- Podobno Aeng-du i Kim w Kapeluszu dołączyli do LCD. Może będziemy się czasem widywać.
 
 ### Zapiski #3 - 985.3.5
 
-- Zespół Śledczych Rozumowań Na Miejscu LCD rozwiązuje zjawisko Wypaczenia przez wyszukiwanie tego, co nazywają „Punktami Przegięcia” — w trakcie czego rozumują i śledzą przyczynę Wypaczenia, sytuację wokół niego i naturę mocy, jaką mogło zyskać wskutek tych okoliczności.
+- Zespół Dedukcji Terenowej z działu LCD rozwiązuje zlecenia dotyczące Zniekształceń, szukając tak zwanych “punktów przegięcia”: na ich podstawie wnioskuje i bada, co wywołało Zniekształcenie, w jakich okolicznościach do niego doszło i jakie zdolności dało Zniekształcenie.
 
-- Metoda Zespołu Autobusu to z kolei otwarcie Lochu Głębi Jaźni, by bezpośrednio zajrzeć w przeszłość Wypaczenia, albo po prostu stłumienie go siłą, aż odwróci się z powrotem. A skoro nie da się nawet spróbować bez mnie, zdaje się, że nie da się pomóc temu, że zespół Moses musi pracować na swój własny sposób.
+- Nasz sposób, czyli otwieranie lochu wyobrażeń, żeby zajrzeć wprost w przeszłość Zniekształcenia, albo zwykłe obezwładnienie go fizycznie, które samo przywraca mu dawną postać… beze mnie nie da się go zastosować, więc może nie ma innego wyjścia.
 
-- To powiedziawszy, znalezienie tych „Punktów Przegięcia” to, podobno, zadanie wymagające ogromnej ilości czasu bez Moses, która może obserwować postęp i znaki ostrzegawcze zjawisk Wypaczenia gołym okiem. Powiedziałbym, że to inny rodzaj mocy niepodrabialnej dla ich zespołu, choć w zupełnie innym kierunku niż moja.
+- Tyle że bez kierowniczki zespołu, Moses, szukanie takich “punktów przegięcia” zajmuje chyba sporo czasu. Moses mówiła, że widzi gołym okiem przebieg i zwiastuny Zniekształcenia… to chyba moc równie niezastąpiona jak moja, tylko w innym kierunku.
 
-- Hmm… Teraz gdy o tym myślę, jak bym wyglądał przez oczy Moses? Powiedziała, że widziała „szklany miecz o wielu krawędziach” w przypadku Ryōshū. Biorąc pod uwagę wydarzenia, które nastąpiły po obserwacji Moses… może mogłaby dać mi jakąś wskazówkę, kim byłem, zanim straciłem wspomnienia.
+- Hm… a właśnie, jak ja wyglądam w oczach Moses? W Ryōshū zobaczyła podobno miecz jak ze szkła. Biorąc pod uwagę, co działo się potem… może dowiedziałbym się czegoś o tym, kim byłem przed utratą pamięci?
 
 ## LCE
 
@@ -553,15 +559,15 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 - Limbus Company Enkephalin
 
-- To departament badań i wytwarzania energii Limbus Company.
+- Dział badawczy i energetyczny Limbus Company.
 
-- Pod kierownictwem Głównego Badacza Hohenheim departament ten prowadzi rozmaite studia i badania.
+- Pod kierunkiem głównego badacza, Hohenheima, prowadzi się tu chyba najróżniejsze badania.
 
-- Badają Anomalie, Wypaczenia, a nawet Peccatula — izolując i studiując je. Ich wnętrza zaprojektowano trochę podobnie do wnętrz dawnej L Corp., Lobotomy Corporation.
+- Izolują i badają nie tylko Anomalie, ale też Zniekształcenia i Peccatula. Wnętrze bardzo przypominało dawne L Corp., czyli Lobotomy Corporation, które widziałem podczas Nocy Walpurgii.
 
-- Pracownicy wszyscy nosili osprzęt E.G.O wydobyty z Anomalii. Według nich ich osprzęt różni się od osprzętu E.G.O Lobotomy Corporation tym, że przejawia więcej idiosynkrazji każdej źródłowej Anomalii.
+- Wszyscy nosili sprzęt E.G.O pozyskany z Anomalii. W przeciwieństwie do sprzętu E.G.O z Lobotomy Corporation podobno bardziej ujawnia cechy Anomalii. Im mocniej noszący dostroi się do sprzętu, tym wyraźniej te cechy się ujawniają…
 
-- Z tego, co mogłem usłyszeć od Tożsamości ze Światów Lustrzanych o tym osprzęcie LCE, nie zdaje się to być do końca rzecz pozytywna. Podobno ich umysły mogą łatwo ulec skorodowaniu przez noszony osprzęt… Czuję, że ta technologia ma jeszcze sporo do wzrostu.
+- Kiedy słucham, co Tożsamości z lustrzanych światów mówią o sprzęcie LCE, chyba nie jest on wyłącznie dobrodziejstwem. Często umysł ulega korozji od sprzętu… więc pomyślałem, że to może wciąż niedopracowana technologia.
 
 ## Terminal PDA
 
@@ -601,21 +607,21 @@ Niby nazywa się to firmą, ale im więcej słyszę, tym bardziej przypomina mi 
 
 ### Zapiski #1 - 985.2.20
 
-- Wojna Dymna, w której jedną z głównych stron była stara L Corp. — przed wzrostem Lobotomy Corporation.
+- Wojna Skrzydeł, która toczyła się wokół L Corp., jeszcze sprzed Lobotomy Corporation.
 
-- Grozy, których doświadczyliśmy przez Głębię Jaźni Gregora, są podobno tylko drobnym ujrzeniem nieopisywalnych rzeczy, które faktycznie działy się podczas Wojny. Zarówno Gregor, jak i Outis zdają się straszliwie niechętnie mówić o tym, czego dokładnie byli wtedy świadkami.
+- Okropności, które przeżyliśmy w Głębi Jaźni Gregora, to podobno tylko drobny ułamek wydarzeń z prawdziwej wojny. Ani Gregor, ani Outis nie mają chyba ochoty opowiadać, co widzieli.
 
-- Słyszałem, że sam zapis walki w Wojnie może prowadzić do wykluczenia z wielu świadczeń w Mieście — prawa pobytu w Gnieździe, na przykład. I dotyczy to nie tylko strony przegranej, ale też tych, którzy dołączyli do zwycięzców… ale z jakiego powodu?
+- Sam udział w Wojnie Dymnej potrafi podobno wykluczyć człowieka z wielu przywilejów w Mieście, choćby z prawa do zamieszkania w Gnieździe. I to nie tylko po stronie przegranych, ale i zwycięzców… Dlaczego?
 
-- Stara G Corp., która rozpadła się po Wojnie, podobno posiadała trzy bronie rozstrzygające walczące na pierwszych liniach — Maggot Prince'a, Moth Princess i Lord of Flies. Sama nazwa każe mi… no, nie chcieć spotkać czegokolwiek takiego.
+- Dawne G Corp., które upadło po wojnie, miało podobno trzy rodzaje broni ostatecznej, walczącej na pierwszej linii frontu. Książę Czerwi, Księżniczka Ciem, Władca Much… Już same nazwy sprawiają, że wolałbym nigdy ich nie spotkać.
 
-- Gregor metamorfozował się w Roach Emperor, broń rozstrzygającą Skrzydła, o której plotki opowiadane są tylko w legendach miejskich. Nawet Vergilius uznał go za trudnego przeciwnika. Zastanawiam się, czy tamte inne istoty — „bronie rozstrzygające” — były też tak silne. I oczywiście, jaki szalony typ siły miały zwycięskie Skrzydła do dyspozycji, żeby wyniknąć jako zwycięzcy?
+- Broń ostateczna z miejskich legend. Gregor przemieniony w Karaluchowego Cesarza był trudnym przeciwnikiem nawet dla Vergiliusa. Czy pozostałe szczególne osobniki… te rodzaje broni ostatecznej, były równie silne? A jeśli tak, to jakie potwory musiały być w szeregach zwycięskich Skrzydeł?
 
 ### Zapiski #2 - 985.2.21
 
-- Według Sinclaira z przyszłości — a może według jednej z przyszłych możliwości Sinclaira — z tamtąd, skąd pochodzi, podobno wybuchła inna wojna.
+- Sinclair z przyszłości. Nie, raczej: w świecie Sinclaira, który może być jedną z możliwych przyszłości, znowu wybuchła chyba wojna.
 
-- Druga Wojna Dymna. Jeśli taka przyszłość kiedyś stanie się rzeczywistością, co by to oznaczało dla nas wszystkich?
+- Druga Wojna Dymna… Jeśli ta przyszłość naprawdę nadejdzie, co się z nami stanie?
 
 ## L Corp.
 
@@ -661,7 +667,7 @@ Mówią, że tam, gdzie stała, pojawiło się coś jakby… wieża, która pote
 
 - Sądząc po strażnikach z punktu kontrolnego, którzy w tamtej bitwie (wolałbym jej nie pamiętać) bez końca odnosili rany i dochodzili do siebie… Osobliwością K Corp. jest chyba zdolność ciągłego leczenia, nie, raczej regeneracji ran.
 
-Faust nazwała tę technologię helapoezą, ale w Mieście mówi się podobno po prostu o pociskach HP albo ampułkach HP.
+Faust nazwała tę technologię Helapoiesis, ale w Mieście mówi się podobno po prostu o pociskach HP albo ampułkach HP.
 
 Przez to wszyscy Grzesznicy wyginęli, a ja omal nie zemdlałem, przyjmując naraz ból ich wszystkich…
 
@@ -737,13 +743,13 @@ Ci pobrzękujący płytowymi zbrojami “Inkwizytorzy”, z którymi się zetkn�
 
 ### Zapiski #3 - 985.3.4
 
-- Przybyliśmy do N Corp. z wieloma zmartwieniami na umyśle… Ale Butter Street, nasz punkt przybycia, nie była szczególnie odmienna od innych Zaułków, w których byśmy byli.
+- Do N Corp. przyjechaliśmy pełni obaw… ale Ulica Maślana, na którą trafiliśmy, niewiele się różniła od innych Zaułków, które odwiedzaliśmy.
 
-- Przygotowałem się na to, że ci fanatyczni Inquisitors nadlecą na nas i wyrwą mi głowę… albo przynajmniej na spotkanie kogoś z Nowej Ligi Dziewięciu Literatów N Corp., ale nic takiego się nie zdarzyło.
+- Byłem przygotowany na to, że zbiegną się Inkwizytorzy i rzucą się, żeby oderwać mi głowę… albo że przynajmniej natkniemy się na kogoś z Nowego Koła Dziewięciu…
 
-- Z tego, co pamiętam, Meursault powiedział jednak, że Inquisitors nie są główną frakcją N Corp., a i nie zetknęliśmy się z Literatami, gdy przybyliśmy do tego Dystryktu… więc to to wyjaśnia.
+- Kiedy się nad tym zastanowić, Meursault mówił, że Inkwizytorzy to nie główny nurt N Corp. Poza tym do tej pory nigdy nie wpadaliśmy na Nowe Koło Dziewięciu zaraz po przybyciu do nowego obszaru… więc może to całkiem naturalne.
 
-- Mieszkańcy Butter Street nie zdają się specjalnie przejmować tym, co robimy. Jestem prawie pewien, że dopóki to nie dotyczy bezpośrednio ich codziennego życia, nie rzucą nam nawet drugiego spojrzenia.
+- Większość mieszkańców Ulicy Maślanej chyba nie interesuje się tym, co robimy. Dopóki nie szkodzi to bezpośrednio ich życiu… cokolwiek wydarzy się na tej ulicy, raczej ich to nie obejdzie.
 
 ## R Corp.
 
@@ -911,133 +917,133 @@ I za każdym razem trzeba to wszystko fizycznie uprzątnąć.
 
 ### Zapiski #3 - 985.3.5
 
-- Dowiedziałem się trochę więcej o S Corp. przez wspomnienia Kim w Bambusowym Kapeluszu i Aeng-du.
+- Ze wspomnień Kima w Kapeluszu i Aeng-du dowiedziałem się trochę więcej o S Corp.
 
-- S Corp. podobno jest Skrzydłem zarządzanym przez trzy Koła Dworskie: Sal, Pi i Ppyeo. Koło „Pi”, frakcja, do której należał Kim, zdaje się stracić niemałe wpływy, a Koła „Sal” i „Ppyeo” zmawiają się.
+- S Corp. to podobno Skrzydło kierowane przez trzy stronnictwa: Ciało, Krew i Kość. Stronnictwo Krwi, do którego należał Kim w Kapeluszu, bardzo chyba osłabło, bo Ciało i Kość zawarły sojusz.
 
-- Yi Sang mówi, że większość naukowców i techników S Corp. należała do Koła „Pi”. Pewnie dlatego stara Liga Dziewięciu Literatów musiała uciec do T Corp. — z powodu wewnętrznej walki o władzę.
+- Yi Sang mówi, że do stronnictwa Krwi należała większość techników, więc ucieczka Koła Dziewięciu do T Corp. miała pewnie coś wspólnego… z walką o władzę wewnątrz S Corp.
 
-- Zbiegłych mieszkańców poluje i przyprowadza z powrotem do S Corp. Fikserzy zwani „Ch'unokkun”. Ci uchodźcy zdają się być określani czasem jako „Nobi”…
+- Zbiegłych mieszkańców chwytają Fikserzy zwani łowcami zbiegów i odstawiają z powrotem do S Corp. Takich mieszkańców nazywa się wtedy często… niewolnymi sługami.
 
-- Nie sądzę, by ten termin niósł ten sam kontekst co górniccy „niewolnicy”, których widzieliśmy w podziemiach kasyna J Corp… ale wciąż nie zdołałem spiąć, co ich różni.
+- To chyba co innego niż niewolnicy, których widzieliśmy pod kasynem J Corp.… ale na razie nie wiem, na czym polega różnica.
 
 ## P Corp.
 
 ### Zapiski #1 - 984.12.20
 
-- Ich Gniazdo leży w Dystrykcie 16.
+- Gniazdo w Dystrykcie 16.
 
-- Jest przepełnione straszliwie wysokimi wieżowcami i iglicami, dla których muszę wyginać kark, żeby zobaczyć, jak naprawdę są wysokie.
+- Jest tu mnóstwo wieżowców, których szczyty widać dopiero, gdy zadrze się głowę do oporu.
 
-- Ich specjalizacją są… puszkowane rzeczy rozmaitego rodzaju. Meursault wyliczył wszelakie puszki, i dowiedziałem się, że jest ich mnóstwo.
+- Specjalnością są podobno różne konserwy. Z tego, co mówił Meursault, są tu konserwy wszelkiego możliwego rodzaju.
 
-- Rozmaite ulotki pokrywały ściany i filary dworca kolejowego od góry do dołu. Zastanawiam się, czy dzieje się tu coś okropnego?
+- Na stacji było mnóstwo ulotek. Czy dzieje się tu coś złego?
 
 ### Zapiski #2 - 984.12.25
 
-- Ich hasłem jest tworzenie bardzo bezpiecznego domu, a ich Osobliwość potrafi rozszerzać albo wypaczać samą przestrzeń.
+- Mają Osobliwość, która rozszerza albo zakrzywia przestrzeń, pod hasłem “bezpieczne gniazdko”.
 
-- Powiedziano mi, że konstrukcje zbudowane z użyciem Osobliwości P Corp. są wszystkie bardzo… elastyczne. Okazało się to zaskakująco dosłowne, bo gdy La Manchaland zaczęło się manifestować, widziałem, jak budynki stykające się z La Manchaland wyginały się na zewnątrz jak guma. Mówili, że w środku jest całkowicie bezpiecznie, nawet jeśli zewnętrze budynku wygina i skręca się w ten sposób, ale… nie umiem sobie wyobrazić, jak to mogłoby być prawdą.
+- Budynki wykorzystujące Osobliwość P Corp. są podobno wszystkie bardzo elastyczne. Rzeczywiście, kiedy pojawił się La Manchaland, widziałem, jak budynki na peryferiach wyginają się jak z gumy. Z zewnątrz budynek wygląda na zgnieciony, ale w środku jest podobno bezpiecznie… Na pewno bezpiecznie?
 
-- Wiele technologii rozszerzania przestrzeni w Mieście pozwala, by rzeczy były większe w środku, ale wersja P Corp. skupia się konkretnie na bezpieczeństwie.
+- Technologii rozszerzania przestrzeni, dzięki którym w środku jest więcej miejsca, niż się wydaje, jest wiele, ale Osobliwość P Corp. skupia się chyba szczególnie na bezpieczeństwie.
 
-- To tylko mój domysł, ale… wspominając naszą rozmowę z Cesarą, zdaje się, że La Manchaland silnie wpłynęło na Osobliwość P Corp. Zastanawiam się, czy możliwe jest rozwinięcie Osobliwości inspirowanej czymś innym?
+- To tylko domysł… ale kiedy przypominam sobie rozmowę z Cesarą, wydaje mi się, że na Osobliwość P Corp. mocno wpłynął La Manchaland. Czy da się opracować Osobliwość, biorąc coś za motyw przewodni?
 
 ## X Corp.
 
 ### Zapiski #1 - 984.12.23
 
-- Ich Gniazdo leży w Dystrykcie 24… tak mi przynajmniej powiedziano.
+- Gniazdo w Dystrykcie 24… tak słyszałem.
 
-- Nie byłem tam, nie wiem, czy mamy plany, by tam iść, ale pamiętam, że słyszałem, jak łódka Starca Indygo była wykonana ze stopu X Corp.
+- Jeszcze tam nie byłem i nie wiem, czy kiedyś pojedziemy, ale łódź Indygowego Starca była chyba zrobiona ze stopu X Corp.
 
-- Według Tożsamości można wykopywać z ich wykopisk wszelakie rzeczy, jak mikrofalówki czy opony samochodowe. Czyżby więc po prostu odkopywali te gotowe produkty i… natychmiast ich używali? Jak to w ogóle możliwe?
+- Według Tożsamości… w tak zwanych strefach wydobycia wykopuje się wszystko, od kuchenek mikrofalowych po opony samochodowe. Wykopują zakopane gotowe produkty i potem je uruchamiają? Jak to w ogóle możliwe?
 
 ## M Corp.
 
 ### Zapiski #1 - 984.12.24
 
-- Ich Gniazdo leży w Dystrykcie 13.
+- Gniazdo w Dystrykcie 13.
 
-- Zdaje się, mają kontrolę nad Osobliwością zwaną „Kamieniami Księżycowymi”. Podobno pozwalają ludziom skupić się wyłącznie na jednym temacie albo wyeliminować wszelkie rozpraszające myśli… A skoro mają tę instytucję zwaną „Zakładem Korekcyjnym Traum Otchłani”, może wyspecjalizowują się w opiece psychologicznej albo biznesie relaksu.
+- Ich Osobliwość to chyba Kamienie Księżycowe. Podobno pozwalają skupić umysł na jednym temacie albo nie dopuszczają żadnych innych myśli… Skoro mają też miejsca w rodzaju Gabinetu Korekcji Traumy Abyss, to chyba Skrzydło, które zna się na leczeniu i uspokajaniu umysłu.
 
-- Hej, może powinniśmy kupić te Kamienie Księżycowe dla Grzeszników, żeby zapobiegać Korozjom E.G.O albo pomagać im się uspokoić i zrelaksować, gdy przyjdzie ich „kolej”?
+- To może gdyby kupić Grzesznikom te Kamienie Księżycowe… nie ulegaliby korozji przy używaniu E.G.O albo czuliby się spokojniej, kiedy denerwują się, że zbliża się ich kolej?
 
-- Przekazałem ten pozornie dobry pomysł Faust, ale został on jednoznacznie odrzucony. Nie dała mi nawet wyjaśnienia dlaczego — po prostu powiedziała, że to jeszcze nie czas, by o nich rozmawiać. Skoro praktycznie każda technologia Miasta ma te różne oblicza… może i te rzeczy mają jakiś rodzaj skutków ubocznych.
+- Uznałem to za dobry pomysł i zaproponowałem Faust, ale odrzuciła go, mówiąc tylko, że to jeszcze nie czas na takie rozmowy, i nawet nie podała powodu. Podobno technologie Miasta zawsze mają drugie dno… może to ma jakieś skutki uboczne.
 
 ## H Corp.
 
 ### Zapiski #1 - 985.1.01
 
-- Hongyuan Bioengineering Group. Ich Gniazdo leży w Dystrykcie 8.
+- Grupa Biotechnologiczna Hongyuan. Gniazdo w Dystrykcie 8.
 
-- Wszystko jest upchane w jednej wielkiej… Właściwie słowo „wielka” nie oddaje czci ogromności tej megastruktury, która stanowi całość Dystryktu H Corp. Dystrykt 8 jako całość zwany jest „Hongyuan”.
+- Cały ogromny… nie, nawet “ogromny” to za mało, tak przytłaczająco wielki jest ten budynek, w całości stanowi obszar H Corp. Cały Dystrykt 8 nazywa się “Hongyuan”.
 
-- Ich Osobliwością jest tworzenie „Bolusów”, rodzaju lekarstwa. Powiedziano mi, że te rzeczy można używać nie tylko do gojenia ran, ale też do procedur modyfikacji ciała. Ale coś w sposobie, w jaki te lekarstwa zmieniają twoje ciało, przeraża mnie.
+- Ich Osobliwość to wytwarzanie leków zwanych pigułkami. Podobno nadają się nie tylko do zwykłego leczenia, ale też do zabiegów modyfikacji ciała. Lek, który wsiąka w ciało i je przekształca… Coś mi się w tym nie podoba.
 
-- Ci, którzy przyjęli te Bolusy albo poddali się nim w procedurach, zyskiwali części ciała konkretnych stworzeń — albo mieli własne części ciała wymienione na nie.
+- U ludzi, którzy łykali pigułki albo przeszli zabiegi, zwykle gdzieś na ciele wyrastała charakterystyczna część jakiegoś stworzenia albo zastępowała ich własną.
 
-- W Dystrykcie 8, w zależności od kwoty twojego majątku netto, rozmiar przydzielonego ci pokoju mógł rosnąć albo maleć, a same budynki przesuwały się, żeby to odzwierciedlić. Czyli tu chodzi o „przestrzeń”, co? Mierzenie majątku czasem w T Corp. było już wystarczająco dziwne.
+- Co jakiś czas powierzchnia pokoju zmienia się zależnie od majątku, a budynki się przesuwają. W T Corp. od majątku zależał czas życia, a tu przestrzeń…
 
 ### Zapiski #2 - 985.2.6
 
-- Jia Xichun ostatecznie wygrała Wojnę o Hierarchę Rodu i stała się Hierarchą H Corp., ale miała drobne potknięcie na początku swoich rządów z powodu intryg Jia Yuanchun.
+- Po Wojnie o schedę rodu głową rodu została Jia Xichun, ale przez knowania Jia Yuanchun jej pozycja mocno się zachwiała.
 
-- Na szczęście, skoro Jia Xichun zdołała zdobyć wiarę Czterech Rodów i rady dyrektorów, wniosek o wotum nieufności złożony przez Jia Yuanchun nie zebrał dość głosów. Jia Xichun powiedziała, że chce uczynić z Hongyuan miejsce, w którym nikt nie musi żyć w strachu, miejsce, w którym nie trzeba strachu wyświetlać na zewnątrz… Może H Corp. w końcu zdoła zostawić za sobą swój straszliwy okres i zmienić się na lepsze?
+- Na szczęście przez miesiąc zdołała zdobyć zaufanie czterech wielkich rodów i zarządu, więc głosowanie nad wotum nieufności zakończyło się porażką. Jia Xichun powiedziała, że chce zbudować Hongyuan, w którym nikt nie musi się nikogo bać i niczego nie trzeba się lękać. Może nawet H Corp., pełne potworności, zdoła się teraz zmienić?
 
-- …Mówiąc o tym, czy mamy kiedykolwiek opuścić to miejsce? Odprawili już dwa osobne bankiety pożegnalne dla nas, a po kilku kolejnych wycieczkach może potrzebować trzeciej ręki, żeby policzyć, ile razy żegnaliśmy się finalnie z tamtymi strażnikami przy bramie. Nie… nie zamierzamy się tu osiedlać ani nic, prawda?
+- Tylko kiedy my właściwie wyjedziemy z Hongyuan? Ucztę pożegnalną dostaliśmy już dwa razy, a pożegnań z odźwiernymi powoli nie da się zliczyć na palcach. Chyba nie… zostaniemy tu na stałe?
 
-## Watahy Heishou
+## Heishou
 
 ### Zapiski #1 - 985.1.02
 
-- Są czymś w rodzaju prywatnej armii rozmaitych sił Hongyuan.
+- To chyba specjalne oddziały zbrojne, którymi dysponują siły Hongyuan.
 
-- Jedynym Branchem, jaki spotkaliśmy do tej pory, jest Branch Mao, ale są też inne Watahy Heishou o cechach różnych zwierząt.
+- Spotkaliśmy tylko Gałąź Mao, ale podobno są też Heishou o cechach innych zwierząt.
 
-- Jia Xichun powiedziała mi, że władają mocami dwunastu zwierząt z listy zwanej „Dwunastoma Ziemskimi Gałęziami”, co najpewniej niesie jakiś rytualistyczny sens.
+- Jia Xichun powiedziała mi, że posługują się cechami dwunastu zwierząt zwanych Dwunastoma Gałęziami Ziemskimi i że ma to pewnie jakieś znaczenie rytualne.
 
-- Zastanawiam się, czy ich przynależność da się handlować? Rozmowy z Tożsamościami ujawniły, że często zmieniają swoich panów — a według Heishou, swoich „lordów”.
+- Czy własnością Heishou da się handlować? Z rozmów z Tożsamościami wynika, że rzeczywiście często zmieniają panów.
 
-- Skoro R Corp. też ma „Watahy” tematycznie oparte na zwierzętach, mogłem wydobyć pewne podobieństwa między nimi a Heishou.
+- R Corp. też składa się z oddziałów opartych na motywach zwierzęcych, może dlatego wydało mi się to w jakiś sposób podobne.
 
 ### Zapiski #2 - 985.2.3
 
-- Zdaje się, że są te tajemnicze postaci znane tylko jako Heishou-Xianren, każdy zarządzający Watahą i odpowiednim Bolusem Heishou. Zastanawiam się, jak odróżniają się od Xianren Świątyni Tiekan?
+- Pigułkami Heishou zarządzają chyba istoty zwane Niebiańskimi Starszymi Heishou. Czym różnią się od Niebiańskich Starszych ze świątyni Tiekan?
 
-- Prawo do „posiadania” Watah Heishou zwane jest „smyczą” i myślę, że to rodzaj towaru, który da się handlować między ludźmi. Nie miałem jednak okazji zobaczyć na własne oczy, jak te „smycze” wyglądają.
+- Prawo własności Heishou nazywa się “cuglami” i chyba można nim handlować. Jak takie “cugle” wyglądają, jeszcze nie sprawdziłem.
 
-- Zdaje się, że jest sposób, by „odczepić” Heishou i uwolnić ich ze służby. Ale z informacji, które zdołałem zebrać od Tożsamości Watah Heishou, taka hojność rzadko kiedy się zdarza, bo cena uwolnienia choćby jednego Heishou jest strasznie kosztowna.
+- Za określoną cenę, według jakichś kryteriów, można chyba Heishou uwolnić. Tylko że z tego, co usłyszałem od Tożsamości Heishou, cena za uwolnienie jednej osoby jest tak wysoka, że mało kto kiedykolwiek popuścił cugli.
 
 ## A Corp.
 
 ### Zapiski #1 - 985.2.4
 
-- Oni to „The Head”. Leżą w… No, przypuszczam, że leżą w Dystrykcie 1.
+- Głowa. Gniazdo… pewnie w Dystrykcie 1?
 
-- Jeśli ktokolwiek złamie Tabu Miasta — kiedykolwiek, gdziekolwiek — The Head nadciągnie, by ukarać sprawcę.
+- Jeśli ktoś w Mieście złamie Tabu, Głowa zjawia się w każdych okolicznościach i wymierza karę.
 
-- Normalnie takie wykroczenia przywabiają tylko Claws, coś jak egzekutorzy z C Corp., ale naruszenie Tabu wystarczającej skali może skończyć się przywołaniem tych istot zwanych „Arbiters”.
+- Zwykle przychodzą tylko Szpony, siła zbrojna C Corp., ale przy Tabu odpowiednio dużej skali zjawia się osobiście ktoś, kogo nazywają Arbitrem.
 
-- Widziałem ich we wspomnieniach Hong Lua o masakrze Rodu Kong. W momencie, gdy Rod Kong „naruszył” Tabu, The Head nadciągnął i zniszczył wszystkie dowody, że wykroczenie kiedykolwiek miało miejsce.
+- Dzień Zagłady, który widziałem we wspomnieniach Hong Lu. Zaraz po tym, jak ród Kong złamał Tabu, Głowa unicestwiła wszystko, co miało z tym Tabu związek.
 
-## Wędrowiec
+## Wayfarer
 
 ### Zapiski #1 - 985.3.1
 
 - Wayfarer Company.
 
-- Z niedawną serią incydentów z udziałem Warp Corporation, ten nowy podmiot gospodarczy wynikł, by zająć jego miejsce jako nowe W Corp… Innymi słowy, kandydat na Skrzydło.
+- Firma, która chce zastąpić obecną Warp Corp., mającą ostatnio przez różne przykre incydenty kiepską sytuację, i zająć miejsce W Corp…. czyli miejsce Skrzydła.
 
-- Faust wyjaśniła, że ich technologia rdzeniowa, zwana „Portalami”, przypomina właściwości Tylnej Drzwi. Z mojego niedawnego, niezamierzonego używania ich (które było dość częste, jak na prawdę), uważam je za strasznie wygodne. Sposób działania Portali: jedne drzwi prowadzą do drugich, bez wymagania połączenia z Korytarzami, jak w Tylnej Drzwiach.
+- Faust wyjaśniła mi, że zajmują się technologią zwaną “portalami”: to coś podobnego do Tylnych Drzwi, tyle że łączy drzwi z drzwiami bezpośrednio, bez pośredniego etapu w postaci Korytarza… Ostatnio wbrew woli często z nich korzystam i powiem tak… to strasznie wygodne.
 
-- Słyszałem, że Portale wciąż mają niestabilności, które mogą powodować skutki uboczne, ale nie sądzę, żebym do tej pory doświadczył albo był świadkiem jakichkolwiek. Biorąc pod uwagę, co Faust i Outis wspomniały wcześniej, może to po prostu dlatego, że używałem tylko drogich portali… ale może być też inny powód.
+- Podobno wciąż są w nich niestabilne elementy i mogą się pojawić skutki uboczne, ale chyba jeszcze żadnych nie doświadczyłem ani nie widziałem. Jeśli przypomnieć sobie, co mówiły Faust i Outis, może po prostu korzystamy z drogich portali… ale może jest jakiś inny powód…
 
-- Obecnie zdaje się, że współpracują z Limbus Company, by ustanowić przednie bazy wzdłuż Korytarzów przy Domu Pająków i prześledzić Tylne Drzwi w ich środku.
+- Obecnie razem z Limbus Company urządzają chyba bazy w Korytarzach Domu Pająków i badają Tylne Drzwi w wewnętrznych Korytarzach.
 
-- Mieliśmy okazję współpracować z Team Leaderem Alanem stąd. Ma trochę tej korporacyjnej postawy, ale jest ogólnie uprzejmy i zdaje się życzliwie nastawiony do nas. Choć… po zobaczeniu, jak wprost uderzył Kirę znienacka, a już nie wspominając o tym niepokojącym, subtelnym zimnie ukrytym między jego słowami… Nie mogę się obwiniać za niechcenie widzenia go jako porządnej osoby na koniec dnia.
+- Alan, kierownik zespołu z Wayfarer Company, z którym współpracowaliśmy, był wprawdzie służbowy, ale we wszystkim uprzejmy i zdawał się mieć o nas dobre zdanie… tylko że to, jak nagle uderzył Kirę, i te jego subtelnie chłodne uwagi… trudno było mi o nim myśleć dobrze.
 
-- Alan powiedział, że głównymi usługami Wayfarera są wyszukiwanie tras, bezpieczeństwo tras i utrzymywanie tras. Nie zdaje się, by „trasy”, o których wspomniał, odnosiły się do Korytarzów, ale wątpię, żebym mógł uzyskać bardziej szczegółowe wyjaśnienie, biorąc pod uwagę, że to ściśle strzeżona korporacyjna technologia.
+- Alan mówi, że usługi Wayfarer Company to szukanie dróg, wytyczanie dróg, ochrona dróg i ich utrzymanie. Nie wydaje mi się, żeby te drogi oznaczały Korytarze… ale to kluczowa technologia firmy, więc nawet gdybym dalej wypytywał, pewnie nie usłyszałbym nic więcej…
 
 ## Fikserzy
 
@@ -1121,13 +1127,13 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 ### Zapiski #2 - 984.12.30
 
-- Ogłaszając pojedynki, wschodni Branch Stowarzyszenia Cinq, zamiast czynić to przez rzucenie rękawicy, czyni to przez ogłoszenie swojej przynależności i imienia.
+- Podobno wschodnie Stowarzyszenie Cinq zamiast rzucać rękawicę, wyzywa na pojedynek, podając swoją przynależność i nazwisko.
 
-- Największą różnicą muszą być ich kodeks stroju i uzbrojenie. W przeciwieństwie do dość ikonicznych peleryn i dużych kapeluszy noszonych przez zachodnich Fikserów, wschodni Branch Stowarzyszenia Cinq nosi zwinny strój, który lepiej zlewa się z ogólnym ubiorem regionu wschodniego. I jeszcze… w przeciwieństwie do innych Fikserów Cinq lub Tożsamości, które spotkaliśmy do tej pory, Grzesznik z Tożsamością wschodniego Stowarzyszenia Cinq używał głównie walki wręcz jako swojego głównego środka walki.
+- Największa różnica to stroje i broń. W przeciwieństwie do zachodnich strojów, w których rzucały się w oczy peleryny i wielkie kapelusze, tu mundur zmienia się chyba na zgrabny, wschodni krój… Wszyscy Fikserzy Cinq i Tożsamości, jakie dotąd widziałem, walczyli wyłącznie rapierami, ale Grzesznik z Tożsamością wschodniego Stowarzyszenia Cinq jako głównej broni używał chyba walki wręcz.
 
-- Noszą ten bransolet… albo naramiennik zwany „Virescent Pyrojade” na nadgarstku. Wygląda na to, że można ich użyć do stopnienia czegokolwiek, czego dotknie użytkownik, przykładając wysokie ciepło.
+- Na nadgarstku noszą bransoletę zwaną Zielonopłomiennym nefrytem. Dzięki niej można podobno stopić w wysokiej temperaturze wszystko, czego dotknie dłoń.
 
-- Podobno zielony płomień Virescent Pyrojade ma moc palenia tylko tego przedmiotu, który użytkownik chce spalić. …Szczerze? To brzmi dla mnie jak technologia klasy Osobliwości.
+- Zielony ogień Zielonopłomiennego nefrytu potrafi ponoć spalić wyłącznie to, co wskaże użytkownik. Czy to nie jest już Osobliwość?
 
 ## Stowarzyszenie Dieci
 
@@ -1165,23 +1171,23 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 ### Zapiski #2 - 984.12.19
 
-- Podobno dokonują doręczeń za pomocą torb wymiarowych wyposażonych w AI o imieniu „Poludnitsa”, zwanych „Kuframi Kurierskimi”. Mówiąc dokładniej, zdaje się, że Stowarzyszenie przypisuje typ Poludnitsy najbardziej odpowiedni dla kontraktu oraz trasę każdemu Fikserowi Diewiat'.
+- Podobno dostarczają przesyłki w teczkach wymiarowych z wbudowaną SI o nazwie Południca, czyli w Delivery Carrierach. Ściślej mówiąc, Fikserowi przydziela się Południcę dobraną do zlecenia i trasy.
 
-- Faust wyjaśniła, że wbudowują rdzeń, czyli moduł, z zainstalowanym AI do każdego Kufra Kurierskiego z osobna i… W skrócie: instalują AI w torbie i używają go do doręczania rzeczy.
+- Z wyjaśnień Faust zrozumiałem tyle, że rdzeń albo moduł z SI osadza się w kufrze kurierskim… w każdym razie montuje się w teczce SI o nazwie Południca i wykonuje zlecenie dostawy.
 
-- Rzeczy w każdym kufrze są zwykle dobrze zachowane, a ich doręczenia rzadko się spóźniają, co czyni je kluczowym Stowarzyszeniem w Mieście. Może pewnego dnia będziemy mogli skorzystać z ich usług? Brzmi całkiem wygodnie.
+- Przedmioty w kufrze są świetnie zachowane, a terminy dostaw prawie nigdy nie przepadają, więc to podobno Stowarzyszenie niezbędne dla Miasta. Czy w razie potrzeby my też moglibyśmy z niego skorzystać? Byłoby wygodnie.
 
-- Po krótkiej rozmowie z Tożsamością dowiedziałem się, że Poludnitsa, AI, potężnie wzmacnia swoich użytkowników, jeśli uzna, że doręczenie na czas może być trudne. Niezdolność do punktualnych doręczeń może kończyć się śmiercią… nie dziwi, że prawie nigdy nie przekraczają terminu.
+- Z rozmowy z Tożsamością dowiedziałem się, że gdy SI, czyli Południca, uzna, że dotrzymanie terminu będzie trudne, potężnie wzmacnia nosiciela. A jeśli i tak nie dostarczy przesyłki, może podobno zginąć… Nic dziwnego, że terminy prawie nigdy nie przepadają.
 
 ## Stowarzyszenie Zwei
 
 ### Zapiski #1 - 984.12.18
 
-- Chyba wyspecjalizowali się w chronieniu i utrzymywaniu publicznego spokoju strefy wskazanej przez klientów.
+- Stowarzyszenie specjalizujące się w zleceniach ochrony wskazanego przez zleceniodawcę obszaru i utrzymania tam porządku.
 
-- Często nazywają siebie twoją (to znaczy, klienta) tarczą.
+- Podobno działają pod hasłem “Twoja tarcza”.
 
-- Z rozmów z Tożsamościami Zwei dowiedziałem się, że wyspecjalizowują się w chronieniu rzeczy. Ale tylko wtedy, gdy mają do tego kontrakt, rzecz jasna.
+- Z rozmów z Tożsamościami Zwei wynika, że to rzeczywiście Stowarzyszenie wyspecjalizowane w ochronie. Tyle że chronią wyłącznie wtedy, gdy ktoś złoży zlecenie.
 
 ## Biura
 
@@ -1215,7 +1221,7 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - Skoro tworzą je Fikserzy, w razie potrzeby biorą też zlecenia bojowe, jak Warsztat Różany Klucz.
 
-## Kamerdynerzy
+## Butlerzy
 
 ### Zapiski #1 - 984.12.07
 
@@ -1225,19 +1231,19 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - …Hm, czyli kończą karierę Fiksera, żeby znów zostać Fikserami?
 
-- Kamerdynerzy związani z rodem czy posiadłością często podobno pracują, nie wiedząc nawet, jaki kontrakt zawarli. A jeśli rzucą pracę ot tak, mogą ich odwiedzić łowcy Tabu albo biura kontraktowe…
+- Butlerzy związani z rodem czy posiadłością często podobno pracują, nie wiedząc nawet, jaki kontrakt zawarli. A jeśli rzucą pracę ot tak, mogą ich odwiedzić łowcy Tabu albo biura kontraktowe…
 
 - Uważam, że to niesprawiedliwe, ale chyba nie ma na to rady. Mimo to to jedna z niewielu posad na całe życie, przy których w Mieście mniej trzeba martwić się o chleb, więc mało kto chce odejść.
 
-## Kolorowi Fikserzy
+## Barwni Fikserzy
 
 ### Zapiski #1 - 985.2.23
 
-- To „marzenie każdego Fiksera” i powód, dla którego żyją, mówi Don Quixote. „Jednostki, które osiągnęły kompletną doskonałość wolności i swobody jako Fikserzy”… tak z entuzjazmem ogłosiła o tych ludziach. Choć, zastanawiając się nad Fikserami, których poznaliśmy, i Tożsamościami Fikserów, których używaliśmy do tej pory… Nie mogę oprzeć się wrażeniu, że stwierdzenie Don Quixote zawiera odrobinę jej zwykłej hiperboli.
+- Marzenie wszystkich Fikserów, cel ich życia. Ci, którzy osiągnęli pełnię wolności Fiksera… tak mi to z zapałem tłumaczyła Don Quixote. Tylko że kiedy przypominam sobie Fikserów i Tożsamości Fikserów, których dotąd spotkałem, to “marzenie wszystkich Fikserów” i “cel życia” brzmią raczej jak typowa dla Don Quixote przesada.
 
-- Nawet Don Quixote nie zdaje się być zbyt pewna, czemu w ogóle używa się kolorów do ich nazywania. Niektóre z przypisywanych spekulacji mówią, że kolory łatwo zapamiętać i że kolory reprezentują unikatowy sposób życia, którego każdy Kolorowy Fikser się trzyma.
+- Dlaczego akurat barwy, tego nawet Don Quixote dokładnie nie wie. Że przypięto im je byle jak, bo łatwo zapamiętać, albo że to metafora życia z własną barwą… krąży chyba sporo domysłów.
 
-- Czerwone Spojrzenie. Starzec Indygo. Żółty Harpun… To już trzech Kolorowych Fikserów, z którymi walczyliśmy ramię w ramię. Może w przyszłości zetkną nas z innymi, ale na pewno wolalbym nie spotkać ich jako przeciwników.
+- Szkarłatne Spojrzenie, Indygowy Starzec, Żółty Harpun… walczyliśmy już u boku trojga Barwnych Fikserów. Nie wiem, czy kiedyś spotkamy kolejnych, ale błagam, oby nie jako wrogów…
 
 ## Syndykaty
 
@@ -1261,17 +1267,17 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 ### Zapiski #2 - 985.3.4
 
-- Kiedy był uwikłany w zwaśnieniu syndykatów przeciwko Klanowi Kurokumo, Ród Ostrza podobno rozpadł się na dwie grupy.
+- Kiedy Ród Ostrza toczył wojnę z Klanem Kurokumo, dzielił się podobno na dwa obozy.
 
-- Jedną grupą byli ci, którzy marzyli o pewnego dnia powrocie do S Corp. — ludzie, którzy byli z Kim w Bambusowym Kapeluszu od czasów w S Corp.
+- Jeden to ci, którzy marzyli o powrocie do S Corp. Słyszałem, że byli to głównie ludzie, którzy trzymali się Kima w Kapeluszu jeszcze z czasów S Corp.
 
-- Druga grupa była złożona z ludzi, którzy szukali wyłącznie wolności życia swoim mieczem. Kim powiedział, że powrót do S Corp. nie był wielkim priorytetem dla Salsusów, którzy zarabiali na życie wyznaczaniem miecza.
+- Drugi to ci, którzy po prostu żyli z wymachiwania mieczem. Kim w Kapeluszu mówił, że dla zabójców, którzy zarabiali mieczem na dzień powszedni, powrót do S Corp. nie był aż tak ważnym celem.
 
-- I Kim przeszedł Wypaczenie… w środku wszystkiego, tracąc obie strony. Ci, którzy wybrali pozostanie przy nim, zostali zabici przez własnego lidera, a gdy Ród Ostrza tak się przerzedził, Salsusi, którzy nie mieli jasnego celu, opuścili go i rozeszli się po świecie.
+- W takiej sytuacji… przez Zniekształcenie Kim w Kapeluszu stracił chyba jednych i drugich. Tych, którzy przy nim zostali, pociął, a kiedy siły tak osłabły, zabójcy bez jasnego celu się rozproszyli…
 
-- Aeng-du jest jedyną, która pozostała przy nim do końca. A teraz stała się oficjalną członkinią LCD.
+- A w tej sytuacji… Aeng-du, która została przy nim do końca, została pełnoprawną członkinią LCD.
 
-- Mentor wciąż żyje, ale nazywanie Ródu Ostrza zorganizowanym Syndykatem może być teraz odrobiną na wyrost.
+- Przywódca, Kim w Kapeluszu, wciąż jest, ale trudno to już chyba nazwać organizacją.
 
 ## Klan Kurokumo
 
@@ -1293,125 +1299,125 @@ Z tego, co usłyszałem od Grzeszników w Tożsamościach, Klan jest w jakimś k
 
 ### Zapiski #1 - 984.12.20
 
-- Syndykat założony przez Sonyę. Rodya kiedyś opowiedziała mi, że kiedyś pomagali pokrzywdzonym z Zaułków, ale w końcu zeszli na fotelowich rewolucjonistów, którzy nie robili nic poza siedzeniem i gadaniem o tym, jak zamierzają zmienić miasto.
+- Organizacja założona przez Sonyę. Rodia mówiła, że na początku pomagali ubogim w Zaułkach, ale później zmienili się w grupę, która w kółko tylko teoretyzuje, jak zmienić Miasto.
 
-- Powoli rozprzestrzeniają swoje wpływy przez Gniazda. Zetknęliśmy się nawet z terrorystami Jurodiwymi, którzy używali rozmaitych wynalazków, by siać spustoszenie w Gnieździe T Corp.
+- Podobno rozszerzają wpływy po różnych Gniazdach. W T Corp. też bez trudu natknęliśmy się na Jurodiwych, którzy przeprowadzali zamachy przy użyciu różnych wynalazków.
 
-- Jurodiwi, którzy czczą Sonyę jako swojego „Świętego”, powiedzieli, że czekają na „właściwy moment”. Nie wiem, czemu nazywają Sonyę Świętym ani o jaki moment im chodzi… ale coś mnie w tym uwiera.
+- Nazywają Sonyę świętym i podobno czekają na swój czas. Dlaczego nazywają go świętym i jaki czas mają na myśli, tego nie wiem… ale coś mi się w tym nie podoba.
 
-- Z tego, co zebrałem ze słuchania Tożsamości Dieci, Sonya nie jest tym samym rodzajem „Świętego” co Stowarzyszenia Dieci.
+- Sądząc po tym, co mówią Tożsamości ze Stowarzyszenia Dieci, to wyraźnie coś innego niż święty, o którym mówi się w Stowarzyszeniu Dieci.
 
 ## Palce
 
 ### Zapiski #1 - 984.12.31
 
-- To musi odnosić się do pięciu szczególnie znaczących Syndykatów Zaułków.
+- Chodzi chyba o pięć szczególnie potężnych Syndykatów spośród wielu, które działają w Zaułkach.
 
-- Mówi się, że są tak potężne i wpływowe, że nawet Skrzydła czy Stowarzyszenia nie mogą z nimi łatwo zadzierać. Rodya i Heathcliff powiedzieli mi, że ludzie w Zaułkach muszą poznać i przestrzegać ich zasad, jeśli chcą przeżyć.
+- Są tak silni, że nawet Skrzydła i Stowarzyszenia niechętnie z nimi zadzierają. Rodia i Heathcliff powiedzieli mi, że jeśli chce się przeżyć w Zaułkach, trzeba dobrze znać ich zasady i ich przestrzegać.
 
-- Dziwnie zresztą, Ryōshū zdaje się wiedzieć o nich sporo. Ostrzeżono mnie o tło Ryōshū, gdy pierwszy raz wsiadłem do autobusu… może to ma z tym coś wspólnego.
+- Ryōshū jest w ich sprawach dziwnie dobrze zorientowana. Kiedy pierwszy raz wsiadłem do autobusu, ostrzegano mnie przed tym, kto za nią stoi… Może to ma jakiś związek.
 
-## Serdeczny
+## Serdeczny Palec
 
 ### Zapiski #1 - 984.12.31
 
-- Serdeczny, jeden z pięciu Palców, ceni sztukę i wiedzę.
+- Palec, który ceni sztukę i wiedzę.
 
-- Pojawia się i pojawia w dyskusjach na temat Korytarza.
+- Ta organizacja pojawia się za każdym razem, gdy mowa o Korytarzu.
 
-- Nie miałem jeszcze okazji poznać nikogo z Serdecznego, ale zetknęliśmy się z ludźmi, którzy kiedyś byli jego częścią. Naprawdę lubili sztukę.
+- Samego Serdecznego Palca nie widziałem, ale w Wuthering Heights spotkaliśmy ludzi, którzy kiedyś do niego należeli. Odniosłem wrażenie, że strasznie kochają sztukę.
 
-- I gdy mówię „sztuka”, mam na myśli ten straszliwie makabryczny rodzaj. Z tego, co zebrałem od Tożsamości i od Ryōshū, ich sztuka często składa się z rzeźb zszytych z odciętych części ciał… obrazów malowanych krwią… rzeczy takich.
+- Jeśli zestawić to, czego dowiedziałem się z Tożsamości, z wyjaśnieniami Ryōshū, sztuka, o której mówią, jest okrutna w niezwykły sposób. Ćwiartowanie ludzkich ciał i zszywanie ich z powrotem… malowanie obrazów krwią…
 
-- Zdaje się, że wewnętrznie dzielą się na rozmaite „frakcje”. Wyłapałem wśród nich nazwy takie jak „puentyliści” czy „fowiści” — może dzielą się wzdłuż linii filozofii artystycznej.
+- W środku jest chyba wiele frakcji. Słyszałem nazwy w rodzaju pointylizm, fowizm… pewnie dzielą się według poglądów na sztukę.
 
 ### Zapiski #2 - 985.2.28
 
-- Podczas gdy pomagaliśmy Hohenheimowi z dochodzeniem Tylnej Drzwi, przypadkowo natknęliśmy się na jedną z galerii Serdecznego — konkretnie Fowistów. Jeśli liczyć Korytarz Callisto, Nursefathera Serdecznego, za „galerię”, to chyba jest to druga galeria Serdecznego, którą widzieliśmy.
+- Kiedy pomagaliśmy Hohenheimowi badać Tylne Drzwi, trafiliśmy do galerii fowistów z Serdecznego Palca. Jeśli Korytarz Ojca Serdecznego Palca, Callisto, też liczyć za galerię, to była nasza druga wizyta…
 
-- Kira wydawała się strasznie pod wrażeniem niektórych wypchanych zwierząt tam, a… muszę przyznać, niektóre z nich były dość zjarane, nawet jak na mnie. Co do reszty… Cóż. Nie czuję, żeby musiały być tu opisywane.
+- Wypchane zwierzęta wprawiły Kirę w zachwyt (“Ale super!”). No… kilka nawet mnie się spodobało. Co do reszty… hm. Nie będę się o tym rozpisywał.
 
-- Każda szkoła Serdecznego zdaje się mieć dość odmienne poglądy na piękno albo filozofię artystyczną. Ryōshū wyjaśniła, że były drobne schizmy nawet wśród zwolenników Fowizmu.
+- Nawet w obrębie Serdecznego Palca piękno? poglądy na sztukę? czy jak to nazwać, chyba mocno się różnią w zależności od frakcji. Ryōshū mówi, że nawet wśród fowistów gusta trochę się rozchodzą.
 
-- Rufo, ten Fowistowski Docent, twierdził, że Ryōshū robi kroki ku założeniu własnego ruchu.
+- Według Rufo, przewodnika po fowizmie, Ryōshū tworzy właśnie własny nurt.
 
-- Więc… sądząc po tym, jak nazywane są inne Szkoły, będzie to coś jak Abrewiacjoniści? SANGRIA-ści? Skrócimenci…? Ooo, może Ryōshū połączy to wszystko i skróci w akronim: A.S.S.-iści? …Czekaj, to jakoś nie gra…
+- To co… będzie się nazywał “skrótyzm”? Albo “akronimizm”…? Ryōshū pewnie skróciłaby to jeszcze bardziej, do “Sk.” albo “Akr.”… Nie, to brzmi raczej słabo…
 
 ### Zapiski #3 - 985.2.28
 
-- Przeklęta moja ciekawość, bo faktycznie popędziła mnie do odwiedzenia Ryōshū i zapytania jej, czy planuje nazwać swoją szkołę, jak będzie się nazywać i rozmaitych innych pytań, które zdawały ją irytować. Nie trzeba dodawać, że wyleciałem dość bezceremonialnie w pół pytania.
+- …Nie wytrzymałem z ciekawości, poszedłem do Ryōshū i wypytywałem o nazwę nurtu i o różne inne rzeczy, ale chyba zirytowały ją kolejne pytania, bo w połowie mnie wyrzuciła.
 
-- Nie wiem, ile jest w Serdecznym szkół sztuki i sekt, ale… Po wysłuchaniu filozofii Ryōshū na temat estetyki i sztuki, Rufo, Docent Fowistów, twierdził, że będą ją hodować, dopóki nie zdoła ustanowić własnego ruchu.
+- Nie wiem, ile w Serdecznym Palcu jest nurtów i frakcji… ale Rufo, przewodnik po fowizmie, wysłuchał, do jakiej estetyki i sztuki dąży Ryōshū, i obiecał ją wspierać, dopóki jej nurt nie dojrzeje.
 
-- Jeśli pewnego dnia Ryōshū ostatecznie skompletuje własny ruch… czy Serdeczny uzna ją za Maestro? Hmm. Zastanawiam się, czy to znaczy, że członkowie Szkoły Ryōshū będą mówić w akronimach, tak jak ona…
+- A gdyby… gdyby kiedyś Ryōshū dopracowała własny nurt… czy Serdeczny Palec uznałby ją za Maestro? Wtedy wszyscy członkowie frakcji Ryōshū mówiliby pewnie skrótami, tak jak ona…
 
-## Środkowy
+## Środkowy Palec
 
 ### Zapiski #1 - 985.1.02
 
-- Jako jeden z pięciu Palców stawiają lojalność na pierwszym miejscu.
+- Palec, który ceni lojalność.
 
-- Pierwszy raz zetknęliśmy się z nimi podczas naszej podróży po Wielkim Jeziorze U Corp. Zwracają się do siebie terminami rodzeństwa, jak „Starszy Brat”, „Starsza Siostra”, „Młodszy Brat” i tak dalej, i naprawdę czuć, że łączy ich ta więź rodzinna.
+- Pierwszy raz spotkaliśmy ich na Wielkim Jeziorze U Corp. Mówią do siebie “starszy bracie”, “starsza siostro”, “młodszy bracie”, a atmosfera też przypomina prawdziwą rodzinę.
 
-- Noszą te książki zwane „Księgą Zemsty”, do których spisują swoje urazy i idą za każdym, kto miał pecha trafić do zapisu… Mówiąc o tym, jak długo ten gość jeszcze będzie nas gonił? Zaczynam się martwić, że pewnego dnia wgrami się do Mefistofelesa.
+- Noszą przy sobie coś, co nazywają Księgą zemsty: zapisują w niej urazy, a potem ścigają tych, których dotyczą… Jak daleko oni właściwie zamierzają za nami iść? Aż się boję, że któregoś dnia wpadną za nami do samego Mephistophelesa.
 
-- Wspominając wydarzenia w J Corp., myślę, że Rodya też ucierpiała przez spotkanie ze Środkowym. Czy ich „uraza” wobec Rodyi została rozwiązana? To wciąż dość drażliwy temat, więc nie mogłem go jej jeszcze poruszyć. Gromadzę coraz więcej pytań do Rodyi z każdym dniem.
+- Kiedy przypominam sobie, co działo się w J Corp., wydaje mi się, że Rodia też miała kiedyś ze Środkowym Palcem nieprzyjemne zatargi. Czy jej rachunki zostały wyrównane? To delikatna sprawa, więc jeszcze jej nie zapytałem. Mam wrażenie, że z każdym dniem rośnie lista rzeczy, o których chciałbym od Rodii usłyszeć.
 
 ## Kciuk
 
 ### Zapiski #1 - 985.1.31
 
-- Kciuk, jeden z pięciu Palców, jest straszliwie opętany pojęciem przyzwoitości.
+- Palec, który ma obsesję na punkcie etykiety.
 
-Widziałem ich wyłamujących ludziom ramiona i wysadzających im szczęki tylko za zakwestionowanie zwierzchnika. Choć spotkałem tylko członków Kciuka z Brancha wschodniego, Grzesznicy mówią mi, że generalnie grają według podobnych zasad niezależnie od tego, gdzie są ulokowani.
+- Za pyskowanie przełożonemu wyrywali ręce i odstrzeliwali szczęki. Na razie spotkałem tylko wschodni Kciuk, ale z opowieści Grzeszników wynika, że niezależnie od regionu trzymają się podobnych zasad.
 
-- „Ranga”, czyli „Klasa”, to rzecz, o którą są naprawdę nadwrażliwi, co chyba wyjaśnia te wszystkie absurdalnie szczegółowe zasady wokół definicji, okoliczności, typów i tak dalej, i tak dalej, które je otaczają.
+- Ogromną wagę przywiązują do rang. Może dlatego kryteriów i sytuacji, według których dzieli się rangi, a także samych rodzajów rang, jest strasznie dużo.
 
-- Według tamtych Soldato… Secando? Terzo? W każdym razie według tamtych Soldato Kciuka, których napotkaliśmy w Daguanyuan, podobno zasługujemy na utratę szczęk już za samo przywołanie imienia Capo Quarto — Lei Henga — bez okazywania czci.
+- Według członków Kciuka, na których trafiliśmy w Daguanyuan, tych Soldato… Secondo? Terzo?… my, Grzesznicy z Działu Autobusowego Limbus Company, powinniśmy stracić szczęki choćby za to, że wymieniamy bez należytego szacunku imię Lei Henga, Capo Quarto.
 
-- Hmm, ja jestem Menedżerem LCB… Zastanawiam się, gdzie jestem na ich skali? Psia korwa, powinienem był zapytać ich, gdy miałem okazję…
+- Jak wysoko w hierarchii Kciuka plasowałbym się ja, Kierownik LCB? Trzeba było zapytać, póki była okazja…
 
 ## Mały Palec
 
 ### Zapiski #1 - 985.2.1
 
-- Mały Palec, jeden z pięciu Palców, stroi w cnocie Ludzkości (仁), która wciąż jest dla mnie trochę niejasna. Sedno jest takie, że są trochę bardziej tajemnicze niż inne Palce, jeśli chodzi o to, czego się wyznają.
+- Palec, który ceni “ren”, człowieczeństwo. Wciąż nie bardzo wiem, czym jest to “ren”. W porównaniu z tym, do czego dążą inne Palce, brzmi to dość mgliście.
 
-- Zamiast przechadzać się w swoich mundurach i reklamować swoje prawdziwe sztandary jak inne Palce, zakradają się anonimowo w inne organizacje.
+- W przeciwieństwie do innych Palców podobno ukrywają, kim są, i działają w innych organizacjach.
 
-- Zdaje się, że jest jakiś warunek i środek przywołania Małych Palców razem, ale gdy nie zostają przywołani, po prostu wiedzą własnym życiem, jakby nawet nie byli częścią tego Palca. Nie wiem, czy możemy w ogóle nazwać ich prawdziwym zorganizowanym Syndykatem przestępczym.
+- Członków Małego Palca zwołuje się podobno według określonych kryteriów i w określony sposób. Dopóki nie ma zwołania, żyją, nie wiedząc nawet, kim są pozostali. Czy coś takiego można w ogóle nazwać organizacją?
 
-## Wskazujący
+## Wskaziciel
 
 ### Zapiski #1 - 985.2.19
 
-- Palec znany z niechwiejnej wiary w Z-zlecenia.
+- Palec, który ceni wiarę w Nakazy.
 
-- Ich członkowie wykonują te tak zwane „Z-zlecenia” bez pytania. Zastanawiam się, kto wysyła te wiadomości…
+- Podobno ślepo wykonują coś, co nazywają Nakazami, ale kto je właściwie wydaje?
 
-- Nursefather Wskazującego i jego Apprentice, których spotkaliśmy, otrzymali swoje Z-zlecenia na urządzeniu, ale zdaje się, że inni członkowie Wskazującego otrzymują swoje na papierowych karteczkach dostarczanych przez Messengersów — co rodzi pytanie: czy Z-zlecenia da się doręczać także innymi metodami? Maile… albo telefon, może?
+- Ojciec i Uczeń Wskaziciela dostawali Nakazy przez terminal, ale inne Tożsamości ze Wskaziciela dostają je chyba na karteczkach, które przynosi posłaniec. To może Nakazy przychodzą też w innej postaci? Mailem… albo telefonicznie…
 
-- Z tego, co widziałem i słyszałem do tej pory, zdaje się, że w Wskazującym są stanowiska zwane „Proselytes”, „Proxies” i „Messengers”… ale informacje o ich hierarchii i dokładnych rolach wciąż są nieznane.
+- Jeśli zebrać to, co dotąd słyszałem i widziałem, we Wskazicielu są chyba stanowiska Prozelity, Pełnomocnika i Posłańca. Jaka jest między nimi hierarchia i czym dokładnie się zajmują, jeszcze nie wiem.
 
 ## Dom Pająków
 
 ### Zapiski #1 - 985.2.18
 
-- Dom Pająków podobno powstał przez pięć Palców ze wspólnym celem. Palce — przynajmniej te, które miałem okazję poznać — wcale nie wydają się tym typem, który mógłby kiedykolwiek zgodzić się co do czegoś… Dowiedzenie się, że faktycznie mogli się zebrać i współpracować, było trochę zaskakujące. Zastanawiam się, czy wspólnie działały już przy czymś innym za kulisami.
+- Podobno to organizacja, którą Pięć Palców stworzyło we wspólnym celu. Wszystkie Palce, jakie dotąd spotkałem, wyglądały, jakby w ogóle nie potrafiły się ze sobą dogadać… więc trochę mnie zaskoczyło, że czasem jednak współpracują. Czy istnieje coś jeszcze, co Palce stworzyły razem?
 
-- Organizacja składa się z pięciu „Nursefatherów”, wybranych po jednym z każdego Palca, i pięciu „Apprentice”, wciągniętych, by wypełnić lukę po odejściu Ryōshū.
+- Składał się z pięciu Piastunów oddelegowanych z każdego z Palców i pięciorga Uczniów wybranych na zastępstwo po odejściu Ryōshū.
 
-- Wymyślili grandilokwentne terminy dla tego, co zebrali się stworzyć — „najpotężniejszego zabójcę”, „ostrze tnące wszystko”… ale to były naprawdę tylko inne sposoby na przyodzianie prawdziwego celu ich organizacji: wychowanie i wytrenowanie kogoś z uzdolnieniem do władania Arayashiki i obróceniem go w coś w rodzaju żywego Spopielacza Pojęć. Tym kimś okazała się Ryōshū, nasza Grzesznica #4… i choć większość jej członków nie przeżyła, by tego zobaczyć, Dom i tak osiągnął swój cel — ostatecznie.
+- Najlepszy zabójca, miecz, który przetnie wszystko… tak to ładnie opakowywali, ale w rzeczywistości była to grupa, która miała wychować osobę predysponowaną do Arayashiki i zrobić z niej coś w rodzaju spalarki pojęć, przecinającej wszystko. Tą osobą okazała się Ryōshū, Grzesznica nr 4… i rzeczywiście im się to udało.
 
 ### Zapiski #2 - 985.2.25
 
-- Outis zasugerowała, że „Muga”, w które Dom próbował obrócić Ryōshū, też może być jakimś rodzajem Spopielacza Pojęć… ale Faust wprost odrzuciła ten pomysł. Zasada i natura Mugi są całkowicie różne od tego, jak Spopielacz Pojęć mógłby działać, powiedziała.
+- Outis przypuszczała, że Nie-ja, które Dom Pająków próbował stworzyć z Ryōshū, też jest jakimś rodzajem spalarki pojęć, ale Faust ucięła, że zasada działania i natura są zupełnie inne niż w spalarce pojęć.
 
-- Według Hohenheim technologia zdolna wypalić samo pojęcie przedmiotu albo istoty przez po prostu wrzucenie do niej rzeczy, którą chcesz wymazać — samo to równałoby się Osobliwości.
+- Hohenheim powiedział mi, że gdyby istniała technologia, która spala pojęcie, kiedy wrzuci się do niej nie oryginał, a po prostu to, co chce się wymazać, już samo to zasługiwałoby na miano Osobliwości.
 
-- Yi Sang dodał, że to właśnie dlatego wszystko, co jest przywiązane do tego, co umieszczono w Muzdze, jest odcinane, a to, co odcięte od wszystkiego, staje się tym, co istnieje, a jednak zostało odłączone od świata, przez co jego stan przyjmuje niebyt dla wszechświata… Może nie zrozumiałem tego wyjaśnienia wcześniej, ale teraz, myślę… Przynajmniej mogę złożyć z tego trochę.
+- Według dodatkowych wyjaśnień Yi Sanga wszystko, co łączy się z tym, co wrzucono, zostaje odcięte, a to, co odcięto od wszystkiego, choć tam jest, zostaje odłączone od świata i przestaje w świecie istnieć… Dawniej nic bym z tego nie zrozumiał, ale teraz chyba trochę rozumiem, o co chodzi.
 
-- Rien, Nursefather Wskazującego, zostawiła ostrzeżenie, że Ryōshū będzie najważniejszym tematem dyskusji na następnym Finger Bow-Bell. Nie mam pojęcia, jak dokładnie przebiega Finger Bow-Bell ani jak niebezpieczny może być… ale jedno jest pewne: nadchodzi, i będę musiał przygotować się na kłopoty, jakie przyniesie.
+- Rien ostrzegł, że przy następnym Splataniu Palców Ryōshū będzie miała duże znaczenie. Nie wiem, jak takie Splatanie Palców wygląda i jak bardzo jest niebezpieczne, ale chyba muszę się już teraz przygotować na wydarzenia, w które zostaniemy wciągnięci.
 
 ## Zaułki
 
@@ -1431,25 +1437,25 @@ Ciekawe, że w jakich Zaułkach bym nie był (a byłem raptem w trzech), granica
 
 ### Zapiski #1 - 985.1.03
 
-- Oni to… ludzie, może? W każdym razie pojawiają się podczas Nocy w Zaułkach.
+- Niezidentyfikowani ludzie, którzy pojawiają się podczas Nocy w Zaułkach?
 
-- Z pokładu autobusu widziałem ich tylko jako mglisty tłum przemykający obok nas, ale… kiedy stanęliśmy z nimi twarzą w twarz poza autobusem, byli naprawdę bezlitośni i liczni.
+- Z autobusu wyglądało to tylko tak, jakby coś przetoczyło się obok tłumnie… ale Zamiatacze, z którymi zetknęliśmy się na zewnątrz, byli przerażająco zawzięci i kłębili się wszędzie.
 
-- Podczas zamiatania ulic przetapiają wszystko, co wymaga oczyszczenia — zwłoki w Zaułkach, nieautoryzowane konstrukcje, rzeczy takie. Myślę, że to trochę konieczne, ale… straciłem słowa, gdy dowiedziałem się, że przetapiają też przypadkowych, pechowych ludzi, których złapano na zewnątrz podczas Nocy w Zaułkach.
+- Podobno przetapiają na paliwo wszystko w Zaułkach, co wymaga posprzątania: porzucone na ulicach zwłoki, nielegalne budowle i tym podobne. Niby to konieczna robota… ale kiedy usłyszałem, że przetapiają też najzwyklejszych przechodniów, zabrakło mi słów.
 
-- Potrafią nawet przetopić i zjeść swoich, lecząc się od tego, co dało nam niezły kłopot. Naprawdę, naprawdę mam nadzieję, że nie będziemy musieli z nimi walczyć ponownie.
+- Przetapiają i zjadają nawet poległych towarzyszy, a za każdym razem się przy tym regenerują, więc mieliśmy z nimi spory kłopot. Wolałbym… w miarę możliwości więcej z nimi nie walczyć.
 
 ## Noc w Zaułkach
 
 ### Zapiski #1 - 985.1.03
 
-- Każdej nocy o 3:13 Sprzątacze wynurzają się na osiemdziesiąt minut, by posprzątać Zaułki Miasta.
+- Codziennie o 3:13 nad ranem. Osiemdziesiąt minut, podczas których Zamiatacze sprzątają Zaułki Miasta.
 
-- Startując od granic każdego Gniazda, wynurzają się jednocześnie z ziemi, maszerują przez Zaułki i zamiatają wszystko na swojej drodze. Ich marsz składa się z trzech fal z około dziesięcioma minutami wytchnienia między nimi. Nie chcę wyobrażać sobie, co mogłoby się stać, gdybyśmy nawet tego nie mieli.
+- Zamiatacze wyłaniają się spod ziemi jednocześnie w wielu miejscach, zaczynając od granic każdego Gniazda, i posuwają się przez Zaułki, zmiatając wszystko na swojej drodze. Ich pochód składa się z trzech fal, a między nimi jest mniej więcej dziesięć minut przerwy. Gdyby nie te przerwy… nawet nie chcę sobie tego wyobrażać.
 
-- Wiele rzeczy jest zakazanych, gdy Noc w Zaułkach się zaczyna. Nie możemy nagrywać wideo ani audio, nie możemy włamywać się do cudzych domostw ani ich niszczyć…
+- Podczas Nocy w Zaułkach wiele rzeczy jest zakazanych. Z tego, co mówią Grzesznicy, nie wolno nagrywać obrazu ani dźwięku, nie wolno też wdzierać się bez pozwolenia do cudzych mieszkań ani ich niszczyć…
 
-- To mi przypomina — Faust powiedziała mi, że to The Head włada Sprzątaczami. Nie umiem nawet zacząć wyobrażać sobie, jak oni w ogóle ze sobą współpracują. Może ma to coś wspólnego z Tabu? Kto wie. Ja na pewno nie.
+- A, Faust mówiła, że Zamiataczami dysponuje Głowa. Nie mam pojęcia, jak wygląda ta współpraca. Czy to ma coś wspólnego z Tabu? Na razie nie wiem.
 
 ## Technologia Miasta
 
@@ -1659,9 +1665,9 @@ A mnie bolało jak cholera.
 
 ### Zapiski #4 - 985.2.5
 
-- Osprzęty E.G.O wydobywane przez LCE lub N Corp. mają obie cechy odróżniające je od E.G.O Lobotomy Corporation.
+- Sprzęt E.G.O pozyskiwany przez LCE i N Corp. różni się od E.G.O Lobotomy Corporation, zależnie od wyników badań każdej z nich.
 
-- Osprzęty E.G.O LCE używają „Wzmocnienia Dostrojenia”, żeby wystrzelić na czoło cechy źródłowej Anomalii, a osprzęt E.G.O N Corp. używany przez Jia Huana miał dodatkową funkcję generującą jakby mur tarczy, by chronić użytkownika w chwili nagłego wypadku.
+- E.G.O z działu LCE dzięki wzmocnieniu dostrojenia mocno uwydatniało cechy Anomalii, a E.G.O N Corp., którego używał Jia Huan, w krytycznej sytuacji tworzyło osłonę chroniącą noszącego.
 
 ## Nić
 
@@ -1697,121 +1703,121 @@ Czuję przy tym chyba coś podobnego do tego, co czuję, patrząc na gwiazdę i 
 
 - Zostaje mnóstwo pytań: dlaczego tylko mnie nie wymazano pamięci i dlaczego w takim razie nie pamiętam samej procedury?
 
-## Monolit
+## Monolith
 
 ### Zapiski #1 - 984.11.10
 
-- Czarna stela, która wymusza Zniekształcenie. W Limbus Company nazywa się ją chyba Monolitem.
+- Czarna stela, która wymusza Zniekształcenie. W Limbus Company nazywa się ją chyba Monolithem.
 
 - Podobnie jak Złota Gałąź wywołuje lub wzmacnia Zniekształcenia. Ale w przeciwieństwie do Złotej Gałęzi to przedmiot, który służy chyba wyłącznie wywoływaniu i wzmacnianiu Zniekształceń.
 
-- Sądząc po tym, jak kilka razy zetknąłem się ze Złotymi Gałęziami, Monolit i Złota Gałąź mają podobne, a jednak różne właściwości.
+- Sądząc po tym, jak kilka razy zetknąłem się ze Złotymi Gałęziami, Monolith i Złota Gałąź mają podobne, a jednak różne właściwości.
 
 ### Zapiski #2 - 984.11.11
 
-- Jeśli Złota Gałąź wzmacnia i uwalnia uczucia, od gorących po ciepłe, to Monolit zmusza do zmierzenia się z tym, co wrze w otchłani, aż to coś się przeleje i w końcu wybuchnie.
+- Jeśli Złota Gałąź wzmacnia i uwalnia uczucia, od gorących po ciepłe, to Monolith zmusza do zmierzenia się z tym, co wrze w otchłani, aż to coś się przeleje i w końcu wybuchnie.
 
 - W przeciwieństwie do Złotej Gałęzi to chyba jakieś urządzenie, bo da się go włączać i wyłączać. Obsługa przypominała łamigłówkę z labiryntem, więc była bardzo trudna.
 
 ### Zapiski #3 - 984.12.15
 
-- Dyrektor Generalny T Corp. zaproponował odkupienie Monolitu od Limbus Company. Sprzedajemy teraz artefakty zdolne wywoływać Wypaczenia? To nie ma sensu — naszym głównym interesem, przynajmniej na pozór, jest Zarządzanie Wypaczeniami… a sprzedajemy przedmioty, które mogą wywoływać Wypaczenia? … Może po prostu budujemy reputację ekspertów od Wypaczeń, żeby zagwarantować bezpieczeństwo nawet przy takich artefaktach. No cóż… jeśli sprzedajemy artefakty, które tworzą Wypaczenia, i zajmujemy się Wypaczeniami, kiedy nieuchronnie kogoś wypaczą… Chyba tworzy to model biznesowy z cyklem zysku.
+- Prezes T Corp. chciał kupić od Limbus Company Monolith. Limbus Company sprzedaje teraz nawet coś, co napędza Zniekształcenia. Mówią, że celem jest biznes rozwiązywania Zniekształceń, a sprzedają coś, co je wywołuje… Może chodzi o to, że skoro firma dobrze radzi sobie ze Zniekształceniami, to można jej zaufać i kupować? Jeśli za usuwanie Zniekształceń wywołanych przez Monolith też płaci się Limbus Company, to rzeczywiście wychodzi z tego model biznesowy, w którym pieniądze same się mnożą.
 
-## Torba Wymiarowa
-
-### Zapiski #1 - 984.12.14
-
-- Torby, które noszą Kamerdynerzy, zwą się „torbami wymiarowymi”, czyli dimension case. Wygląda to całkiem wygodnie — można przechowywać rzeczy większe, niż sugeruje ich zewnętrzny wygląd. Może to trochę jak Tylne Drzwi Mefistofelesa.
-
-- Rozmiar i pojemność każdej torby wymiarowej zależą od wykonania. Im droższa, tym większa pojemność i mniejszy zewnętrzny rozmiar.
-
-- W tych torbach wymiarowych podobno nie da się upchnąć człowieka. Może to jak pociągi WARP — muszą odróżniać ludzi od przedmiotów.
-
-## Światy Lustrzane
+## Teczki wymiarowe
 
 ### Zapiski #1 - 984.12.14
 
-- Lustro ukazuje możliwości, które mogły albo i nie mogły zaistnieć. Kiedy Catherine, Nelly i Heathcliff ze Świata Lustrzanego wpatrywali się w Lustro, widzieli w swoich przyszłościach tylko wszelakie tragedie. Jeśli naprawdę istnieją światy nieskończonych możliwości, to… musi istnieć nieskończoność czasu, którą muszą obserwować, prawda? Czy więc naprawdę możemy powiedzieć, że widzieli każdą możliwą przyszłość? Innymi słowy, czy w ogóle da się coś takiego zrobić? Zastanawiam się, czy możemy aktywnie wchodzić w interakcje ze Światami Lustrzanymi albo coś w tym rodzaju.
+- Teczki, które noszą Butlerzy, nazywają się teczkami wymiarowymi. W środku mieszczą więcej, niż wskazywałby wygląd, więc to chyba wygodna technologia. Coś jak Tylne Drzwi Mephistophelesa?
 
-- Korzystamy z tych technologii Lustra niemal codziennie, ale wiemy o nich tak mało. Yi Sang też mówi, że Światy Lustrzane są jak strasznie poplątany węzeł zagadek, który musimy ostrożnie rozplątywać.
+- Rozmiar i pojemność zależą podobno od modelu. Im droższa teczka, tym więcej mieści, choć z zewnątrz wygląda na mniejszą.
 
-## Spopielacz Pojęć
+- Do teczki wymiarowej nie można podobno włożyć człowieka. Czy to taka sama różnica między człowiekiem a przedmiotem jak w pociągu Warp?
+
+## Lustrzane światy
+
+### Zapiski #1 - 984.12.14
+
+- Lustro ukazuje możliwości, które mogły się ziścić. Catherine, Nelly i Heathcliff z lustrzanego świata widzieli w Lustrze podobno same nieszczęśliwe przyszłości. Jeśli luster naprawdę jest nieskończenie wiele, to i oglądanie ich trwałoby w nieskończoność, więc czy naprawdę zobaczyli wszystkie możliwości? Czy w ogóle da się obejrzeć wszystkie lustra? A może my też moglibyśmy czynnie oddziaływać na lustrzane światy albo robić coś podobnego?
+
+- Choć często korzystamy z technologii Lustra, wciąż prawie nic o niej nie wiem. Nawet Yi Sang mówi, że w samych lustrzanych światach jest jeszcze wiele do rozwikłania.
+
+## Spalarka pojęć
 
 ### Zapiski #1 - 985.1.30
 
-- Osobliwość Skrzydła zdolna do trwałego wymazania albo zniszczenia technologii.
+- Osobliwość pewnego Skrzydła, która potrafi na zawsze unicestwić określoną technologię.
 
-- Jego potęga i zakres działania zależą od zapłaconej ceny, ale rozsądnie potężny Spopielacz Pojęć może wymazać każdy dokument powiązany ze spopieloną technologią, fotografie, a nawet wspomnienia — nie zostawiając nic albo, jeśli coś jakimś cudem przeżyje, tylko plamę. Czy Spopielacz Pojęć wymazuje pojęcie tak, jakby nigdy nie istniało, czy po prostu „plami” nasze postrzeganie go?
+- Siła i zasięg działania zależą od ceny, ale jeśli użyje się porządnej spalarki pojęć, to wszystko, co wiąże się ze spaloną technologią, od dokumentów i zdjęć po ludzką pamięć, w większości się rozmywa albo znika. Czy znika samo pojęcie, czy po prostu człowiek widzi je rozmyte?
 
-- Faust zilustrowała przykładem — wymazanie ogólnego pojęcia, powiedzmy, „zegara”, wymaga wrzucenia do Spopielacza Pojęć dosłownie wszystkiego, co choćby stycznie związane z zegarami, ale wymazanie tylko konkretnego modelu zegara jest tak proste jak wrzucenie jego planu. Innymi słowy, mniejszy zakres = łatwiejsze spopielanie = tańsze wymazanie.
+- Faust wyjaśniła mi, że aby usunąć tak szerokie pojęcie jak “zegar”, trzeba by wrzucić do środka wszystko, co dotyczy zegarów, ale jeśli chce się spalić tylko pojęcie konkretnego modelu zegara, wystarczy wrzucić do spalarki jego plany. Im węższy zakres, tym łatwiej spalić i tym taniej to wychodzi.
 
-## Anamnoczerw
+## Robak
 
 ### Zapiski #1 - 985.2.2
 
-- Robak, który po włożeniu do ludzkiego ciała podzieli się z nosicielem wspomnieniami osoby, która stała się jego rdzeniem.
+- Robak, który po umieszczeniu w ciele daje wspomnienia człowieka, z którego go zrobiono.
 
-- Natychmiast po włożeniu przez ucho Anamnoczerw szybko przyswaja się z nosicielem, dając mu wszystkie wspomnienia i wiedzę jednostki źródłowej użytej do jego stworzenia. Wygodne, ale każdy Anamnoczerw przychodzi z zastrzeżeniem, że nie da się go usunąć żadnym innym środkiem niż warunki przepisane przy jego stworzeniu.
+- Gdy włoży się Robaka do ucha, błyskawicznie się asymiluje, a nosiciel zyskuje wszystkie wspomnienia i wiedzę osoby, która posłużyła za materiał. W zamian raz zasymilowanego Robaka nie da się żadnym sposobem wydobyć, dopóki nie spełni się warunek wpisany w niego przy tworzeniu.
 
-- Tradycyjnie wszyscy Hierarchowie H Corp. mieli przyjąć do swoich ciał „Robaka Xianhuang”, Anamnoczerwa stworzonego z pierwotnego Hierarchy, ale zdołaliśmy dotrzeć do Świątyni Tiekan na czas, by przeszkodzić w jego przyswojeniu przez Jia Xichun.
+- Głowa rodu H Corp. musiała obowiązkowo przyjąć Nieśmiertelnego Robaka, zrobionego z pierwszej głowy rodu… ale na szczęście zdążyliśmy dotrzeć do świątyni Tiekan i nie dopuścić, by zasymilował się z Jia Xichun.
 
-- W chaotycznym następstwie, które po tym nastąpiło, Nowa Liga Dziewięciu Literatów porwała Robaka Xianhuang. Wei powiedział mi, że choć wiedza, która kiedyś zamieszkiwała w robaku, może być znacząca, czysty czas, jaki upłynął od jego wydobycia z ciała poprzedniego nosiciela, musiał przerzedzić wiele z niej.
+- Nowe Koło Dziewięciu wykorzystało zamieszanie i zabrało Nieśmiertelnego Robaka. Informacje w nim są pewnie cenne, ale Wei powiedział mi, że Robak zbyt długo przebywał poza ciałem, więc spora część wiedzy mogła już ulecieć.
 
-## Shin (心)
+## Shin
 
 ### Zapiski #1 - 985.3.2
 
-- Moc, która wzmacnia ciało, przejawiana przez emocje i umysł.
+- Moc wzmacniająca ciało, która przejawia się poprzez uczucia i serce.
 
-- …tak powiedzieli Vespa i Vergilius, ale mam trochę kłopot ze zrozumieniem, czym to jest, z samego tego wyjaśnienia. To powiedziawszy, nie sądzę, żebym sam umiał opisać to lepiej. Widzę tylko, jak użytkownicy Shin (心) otaczają się jakby złotą aurą, a następną rzeczą, którą wiem, nagle stali się silniejsi.
+- …tak mi to przynajmniej powiedziano, ale z samych wyjaśnień Vespy i Vergiliusa trudno to zrozumieć. Z mojej perspektywy ktoś otacza się czymś w rodzaju złotej aury i nagle robi się silniejszy, i tyle z tego rozumiem…
 
-- Podsumowując to, co rozumiem, Shin (心) zdaje się być niesamowitą techniką, która pozwala ludziom wzmacniać siłę i wytrzymałość swoich ciał bez wydawania ani jednej monety — a wszystko, czego potrzebuje, to jakiś trening i medytacja.
+- Ale jeśli spisać jak najwięcej z tego, co zrozumiałem, to chyba niesamowita technika, dzięki której bez wydania grosza, samym treningiem czy medytacją, można wzmocnić ciało.
 
-- Vergilius wspomniał, że jego wydajność różni się w zależności od stanu emocjonalnego czy mentalnego… ale, no cóż… jakie by nie były jego ograniczenia, nie widzę, czemu ktokolwiek nie miałby użyć tej mocy… Prawda?
+- Za to moc zależy podobno od uczuć i stanu umysłu, tak mówił Vergilius… Eee… ale tak czy inaczej, uczenie się Shin i używanie go to chyba same korzyści?
 
-- Zapytałem Liderkę Zespołu Moses z LCD, która podobno bada tę moc, i powiedziała, że uczenie się i używanie Shin (心) nie zawsze jest najlepszym wyborem. Moses odmówiła elaboracji dalej — powiedziała, że może wyjaśnić dopiero, gdy właściwie uformuje sprawdzalną hipotezę.
+- Później zapytałem Moses, kierowniczkę z LCD, która bada Shin, i powiedziała, że niekoniecznie. Ale wyjaśnienie odłożyła na później: powie mi, kiedy na tyle uporządkuje swoje wnioski.
 
 ### Zapiski #2 - 985.3.2
 
-- Podobno Grzesznicy nie mogą używać Shin (心) bez nałożenia na siebie Tożsamości — nie dopóki trwa ich pakt ze mną.
+- Grzesznicy bez nałożonej Tożsamości nie mogą podobno używać Shin, dopóki trwa ich kontrakt ze mną.
 
-- Chciałem zapytać, czy mógłbym się też nauczyć jej używać, ale przegapiłem okazję, bo Kira zapytała pierwsza… Ale skoro Grzesznicy nie mogą używać, zdaje się, że dotyczyłoby to również mnie.
+- Ciekawiło mnie, czy ja też bym mógł, ale ubiegło mnie pytanie Kiry i straciłem okazję… Skoro nawet Grzesznicy nie mogą, to mnie też pewnie byłoby trudno.
 
-- Zastanawiam się, czy mógłbym używać Shin (心) zanim straciłem wspomnienia. Vespa powiedziała, że ktoś, kto nigdy ani razu nie rozważał swoich grzechów — jak Nursefather Środkowego — byłby niezdolny nawet do pojęcia i użycia takiej mocy w pierwszej kolejności. Każe mi się zastanawiać, jakim człowiekiem byłem, zanim moja głowa została zamieniona na zegar.
+- To może… ja sprzed utraty pamięci potrafiłem używać Shin? Według Vespy Ojciec Środkowego Palca, który nigdy nie spojrzał wstecz na własne grzechy, nie mógłby używać Shin… Jakim człowiekiem byłem, kiedy moja głowa nie była jeszcze zegarem…?
 
 ### Zapiski #3 - 985.3.4
 
-- Pamiętam, jak Lei Heng powiedział, że „Mang (望)” to gromadzenie Shin (心) i przekształcanie go w pierścień światła wokół części ciał albo broni użytkownika… Ale skoro nie wiem, jak dokładnie się to robi, mogę tylko zgadywać, że liczba pierścieni służy za miarę tego, o ile silniejszy staje się użytkownik dzięki niemu.
+- Słyszałem, jak Lei Heng mówił, że kiedy umiejętnie zbierze się Shin i zamieni je w siłę, powstaje świetlisty pierścień zwany Mang… Ale skoro nie wiedziałem, na czym ta umiejętność polega, mogłem tylko zgadywać: im więcej pierścieni, tym większa siła?
 
-- Według doświadczeń Grzeszników z Mang i Shin wielderami, wykonywanie ataków z owiniętym Mang czyni ten sam ruch czy technikę straszliwie szybszą i silniejszą niż przedtem. Ishmael spekulowała z pewną niepewnością, że sam pierścień światła pewnie nie zawiera jakiejś supermocy, ale raczej działa jak rodzaj bramy, przez którą kanałuje się moc.
+- Z doświadczeń Grzeszników wynika, że jeśli zadać cios w oplocie Mang, ten sam ruch, ta sama technika staje się dużo szybszym i silniejszym atakiem. Ishmael nie była pewna, ale wydawało jej się, że w świetlistym pierścieniu nie tkwi jakaś ogromna siła… że to raczej coś w rodzaju bramy, przez którą siła przechodzi.
 
-- Outis dodała, że pierścienie mogą działać podobnie do szyn railguna…
+- Outis dodała, że pierścień może działać jak szyny w działku elektromagnetycznym…
 
-- Skoro sam nie wiem zbyt wiele nawet o Shin, nie zdołałem zadać szczegółowych pytań o Mang. Najwięcej, co dostałem, to Vespa narzekająca, że każdy dodatkowy pierścień prawie podwaja obciążenie mentalne…
+- Skoro nie mogę używać nawet Shin, o Mang za dużo się nie wypytałem. Najwyżej tyle, że Vespa z zespołu LCD poskarżyła się, że z każdym kolejnym pierścieniem Mang obciążenie psychiczne niemal się podwaja…
 
-- Zastanawiając się nad tym, czemu Mang zawiera emocje jak uraza, przygnębienie i tęsknota? Czemu Shin, moc serca, zastyga w Mang?
+- A właściwie dlaczego Mang to Mang, czyli “pragnienie”? Dlaczego zebrane serce staje się pragnieniem?
 
-- Yi Sang powiedział, że może ma to coś wspólnego z nadziejami i pragnieniami będącymi niewidzialnymi rękami, które poruszają sercem, ale nie sądzę, żeby to mogło dostatecznie wyjaśnić to zjawisko…
+- Yi Sang powiedział, że serce porusza się przecież dlatego, że czegoś pragnie… ale nie wydaje mi się, żeby to była pełna odpowiedź…
 
-## Konserwowe Doświadczenie
+## Konserwy z doświadczeniem
 
 ### Zapiski #1 - 985.3.5
 
-- Puszkowany produkt, który daje użytkownikowi doświadczenie, którego nigdy wcześniej nie miał, po prostu przez zjedzenie zawartości.
+- Konserwy, które samym zjedzeniem dają doświadczenie, jakiego człowiek nigdy wcześniej nie przeżył.
 
-- Z tego, co widzę, surowy składnik jest produkowany w miejscu zwanym „Grand Magasin Sisyphe” i powiązanych z nim Konserwach.
+- Surowiec wytwarza się chyba w miejscu zwanym Domem Towarowym Sisyphe, a w połączonej z nim fabryce przerabia się go na konserwy.
 
-- Podobno istnieje wersja masowa tego produktu, stworzona przez zmieszanie wszelakich informacji z bazowym składnikiem. Dają intensywne i stymulujące doświadczenie po skonsumowaniu, a w N Corp. jedzenie tych masowych Konserwowych Doświadczeń uważane jest za formę rozrywki jak wyjście na miasto czy kolacja w restauracji.
+- Masowe konserwy z doświadczeniem mieszają ten surowiec z różnymi informacjami i dają mocne, intensywne przeżycia. Słyszałem, że w Zaułkach N Corp. je się je tak, jak gdzie indziej chodzi się na rozrywkę, na spacer albo do restauracji.
 
-- Uh… Ale czy niektóre Tożsamości, których używamy, nie wbijają Gwoździ w ludzi, by zebrać z nich coś i zrobić z tego Konserwowe Doświadczenia? A jeśli to miejsce Sisyphe „produkuje” surowy składnik, to…
+- Eee… ale czy niektóre Tożsamości nie wyciągały z ludzi czegoś gwoździami i nie robiły z tego konserw? Chyba to nie znaczy, że surowiec w Domu Towarowym Sisyphe…
 
-- Ta myśl naprawdę mnie wzdryga. Zapytałem Meursaulta, ale powiedział, że Kromer i jej Inquisitors mieli przestarzały sposób robienia rzeczy… który podobno jest dziś prawie nigdy opcją.
+- Miałem złe przeczucia, więc zapytałem Meursaulta. Na szczęście metoda Kromer i Inkwizytorów jest przestarzała… teraz prawie się jej nie stosuje.
 
-- Meursault przeczytał mój zapis. Sposób, w jaki mówił, był dość stanowczy — faktycznie podkreślił, że puszki nie dostarczają żadnych snów ani doświadczeń. To co naprawdę dają? Wspomnienia? Co oddziela wspomnienie od doświadczenia?
+- Meursault, kiedy zobaczył moje notatki, jeszcze raz z naciskiem podkreślił, że konserwy nie dają snów ani doświadczeń. To w takim razie dają wspomnienia? Czym różni się doświadczenie od wspomnienia?
 
-- Są czasy, gdy podglądam we wspomnienia Grzesznika, ale te wspomnienia nie pochodzą z mojego własnego doświadczenia. Mimo to, w tym dokładnym momencie, gdy uświadamiam sobie wspomnienie, czy nie mogę powiedzieć, że też je przeżywam? Albo… nie?
+- Czasem zaglądam we wspomnienia Grzeszników, ale to nie są moje doświadczenia. Choć w chwili, gdy w nie zaglądam, może mógłbym powiedzieć, że też to przeżyłem. A może nie…?
 
-- …Może to pytanie, na które nie mogę odpowiedzieć teraz.
+- …To chyba nie jest temat, który da się od ręki rozstrzygnąć.
 
 ## Peryferia
 
@@ -1887,55 +1893,55 @@ Tak jak mówiła Ishmael… zastanawiam się, czy nie za wcześnie na Wielkie Je
 
 - Czyli potwory są i w Mieście, i poza nim; nie wiem, jak to sklasyfikować.
 
-## Krwiożercy
+## Krwiopijcy
 
 ### Zapiski #1 - 984.12.27
 
-- To nie Anomalie ani potwory. Gdybym miał ich opisać etykietą, powiedziałbym, że są najbliższe Wypaczeniom, ale to ledwie naciągane skojarzenie. Liderka Zespołu LCD Moses też powiedziała, że to fundamentalnie różne istoty, więc… no, chyba raczej nie.
+- Istoty, które nie są ani Anomaliami, ani potworami. Jeśli już, to przypominają Zniekształcenia, ale i od nich wydawały się inne. Moses, kierowniczka zespołu z działu LCD, też mówiła, że to istoty z gruntu odmienne… więc pewnie nie.
 
-- Wszyscy Krwiożercy mają czerwone oczy. Ale to nie najłatwiejsza metoda odróżnienia ich od ludzi, bo to też najczęstszy kolor bojowych wszczepień ocznych. I byłoby to całkowicie bezużyteczne, gdyby wymienili całą głowę na protezę, jak ja.
+- Wszystkie mają czerwone oczy. To najpowszechniejszy kolor bojowych protez oczu, więc po samych czerwonych oczach podobno niełatwo je rozpoznać. A już jeśli ktoś wymienił całą głowę na protezę, tak jak ja, to nie da się tego rozpoznać wcale.
 
-- Mają silne zdolności regeneracyjne, więc zabicie ich jest strasznie trudne, jeśli mają dość krwi do skonsumowania. Jednym ze sposobów, by powstrzymać ich regenerację, jest jednak zmiażdżenie im głowy… Mieliśmy z tego piekło na pokładzie pociągu WARP, dzięki unikatowości środowiska pociągu, która czyniła to opcję nieosiągalną dla nas.
+- Mają niezwykłą zdolność regeneracji. Jeśli tylko mają dość krwi do picia, większość sposobów chyba ich nie zabije. Podobno jedyne wyjście to zmiażdżyć głowę, wtedy nie mogą się zregenerować. Oczywiście w pociągu Warp było to niemożliwe, więc strasznie się namęczyliśmy…
 
-- Głowa naprawdę zdaje się być kluczowym elementem sprawności tych metod „regeneracji”. Głowa musiała być nienaruszona, żeby Ubezpieczenie Na Życie działało, żeby ampułki K Corp. działały, i tak dalej. …No, konkretnie mózg.
+- Tak jak przy ampułkach K Corp. czy ubezpieczeniu na życie, przy regeneracji głowa jest chyba kluczową częścią ciała. A ściślej pewnie nie głowa, tylko mózg.
 
-- Wszyscy mają przytłaczające pragnienie krwi. Krwiożercy z La Manchaland podobno próbowali konsumować Hemobary ze sztucznymi albo zwierzęcymi dodatkami krwi jako substytut, ale… wygląda na to, że tylko płynąca krew potrafi naprawdę zaspokoić ich głód i wyrzenie.
+- Mają silne pragnienie krwi. Krwiopijcy z La Manchalandu próbowali to przezwyciężyć, jedząc batoniki z krwi zrobione ze sztucznej albo zwierzęcej krwi… ale to też nie jest płynąca krew, więc nie dawało prawdziwego nasycenia ani satysfakcji.
 
-- Mogliby to przezwyciężyć, gdyby samo pragnienie zostało zapomniane, ale… znalezienie wód rzeki Lethe, która służy dokładnie tej funkcji, nie zdaje się być najłatwiejszym zadaniem. Gdzie na świecie fikserka ze wspomnień Don Quixote, Bari, znalazła taką rzecz?
+- Gdyby zapomnieć o samym popędzie, podobno byłoby dobrze… ale wody z rzeki Lete, która pozwala o wszystkim zapomnieć, chyba niełatwo zdobyć. Jak, u licha, zdobyła ją Bari, Fikserka, którą ciągle widywałem we wspomnieniach Don Quixote?
 
-- Obok tego pragnienia krwi zdają się mieć też silne pragnienie rozmnóżki swojej „Rodziny”. Zdaje się… „Sancho” była nietypowa tym, że nie stworzyła własnej Rodziny. Generacje Kindred różnicuje oddzielenie od First Kindred, a po przyjęciu w poczet Rodziny zaczynają naprawdę o siebie dbać i traktować się nawzajem jak… no, rodzina.
+- Oprócz pragnienia krwi silne jest chyba też pragnienie rodziny. Sancho, która nie stworzyła rodziny, była chyba wyjątkiem. Dzielą się na krewniaków według pokoleń, z którymi łączy ich krew, i podobno naprawdę uważają się za rodzinę i o siebie dbają.
 
-- Rocinante maskuje bardziej oczywiste rysy Krwiożerczej Don Quixote i częściowo tłumi jej pragnienie krwi. Ale o Rocinante wciąż dużo nie wiemy — jak działa albo czy ma coś wspólnego z ciałem „Don Quixote”, które wciąż jest w P Corp…
+- Rosynant chyba ukrywa wygląd Don Quixote zdradzający Krwiopijcę i do pewnego stopnia tłumi jej głód krwi. Jak to działa i czy ma to związek ze szczątkami… Don Quixote, które zostały w P Corp., na razie nic nie wiadomo na pewno.
 
-- Ale i tak nie może w pełni stłumić jej naturalnych instynktów, jak pragnienia krwi i rozmnóżki Rodziny, więc Don Quixote znosi to wszystko czystą siłą woli. Zastanawia mnie jednak… co takiego różni naszą Don Quixote od First Kindred Don Quixote, że mają tak silną odporność na pragnienie krwi w porównaniu z innymi Krwiożerczymi?
+- Mimo to nie potrafi całkiem powstrzymać głodu krwi ani natury Krwiopijcy, który chce pomnażać krewniaków, więc Don Quixote podobno trzyma się siłą woli. Tylko… dlaczego nasza Don Quixote i Don Quixote, Pierwsza krewniaczka, tak dobrze znosiły głód krwi, w przeciwieństwie do innych Krwiopijców?
 
-- Centrala Limbus Company wysyła Don Quixote stałe dostawy wysokiej jakości torebek z krwią. Kiedy zapytałem, czemu nie zrobili tego samego w La Manchaland, odpowiedziała, że to po prostu kwestia popytu ogromnie przewyższającego podaż — było po prostu za dużo Krwiożerczych do nakarmienia w porównaniu z ilością krwi, jaką mogli pobrać od chętnych odwiedzających. I właśnie dlatego musieli rozwinąć Hemobary, by zaspokoić popyt przy jak najmniejszej ilości krwi. Poza tym… mam przeczucie, że i tak pewnie by się nie udało… nawet gdyby mieli dość torebek z krwią…
+- Don Quixote regularnie dostaje z centrali Limbus Company dobrej jakości worki z krwią. Zapytałem Faust, dlaczego w La Manchalandzie nie zaopatrywano się w krew bezpośrednio, tak jak w workach… Odpowiedziała, że Krwiopijców w La Manchalandzie było tak wielu, że sama krew oddawana dobrowolnie nie pokryłaby zapotrzebowania. Dlatego robiono batoniki z krwi, żeby jak najmniejszą ilością krwi nasycić jak najwięcej Krwiopijców. A przede wszystkim… worki z krwią też chyba nie były pełnym rozwiązaniem…
 
 ## Znak
 
 ### Zapiski #1 - 985.2.26
 
-- Szkarłatny znak albo znacznik, które widziałem u kilku ludzi, jednym z nich Sinclair.
+- Czerwony znak widoczny u kilku osób, między innymi u Sinclaira.
 
-- Zdaje się, że Znak Sinclaira ma moc przyzywania wersji niego samego z okresu dalej w czasie. Faust powiedziała, że to możliwość pewnej przyszłości, albo coś jak odgałęzienie wydarzenia odgałęzionego świata. Na pewno czuło się to odmiennie niż zakładanie mu Tożsamości ze Świata Lustrzanego.
+- Znak Sinclaira ma chyba moc przywoływania jego przyszłego “ja”. Faust nazwała to pewną możliwością przyszłości albo światem bocznej gałęzi, ale to zdecydowanie było co innego niż nakładanie Tożsamości z lustrzanego świata.
 
-- Tajemnicze słowa Demiana były pierwszą rzeczą, która przyszła mi do głowy, gdy Sinclair pierwszy raz obudził moc swojego Znaku — że powróci, gdy Sinclair stanie jednym z pięknych gwiazd.
+- Kiedy Sinclair uwolnił moc Znaku, pierwsze, co przyszło mi do głowy… to zagadkowe słowa Demiana, że wróci w dniu, w którym Sinclair stanie się jednym z piękną gwiazdą.
 
-- Czy narysowanie wszystkich trzech kresek jego Znaku… to nie to, co Demian miał na myśli mówiąc „wznieść się w niebo, mając niechwiejną wiarę w moc serca”? Cóż, cóż innego to mogłoby być…? Boli mnie od tego głowa.
+- Czy wypełnienie wszystkich kresek Znaku to co innego niż to, o czym mówił: wzlecieć, mocno wierząc w siłę serca? A jeśli nie… im dłużej o tym myślę, tym większy mam mętlik w głowie.
 
-- Gdyby tylko inni też mogli widzieć Znaki… Zapytałbym ich o zdanie. Hmm, to mi przypomina. Czy Sonya nie powiedziała Rodyi czegoś o tym, że nie ma Znaku albo nie może ich widzieć?
+- Gdyby inni też widzieli Znak, mógłbym zasięgnąć więcej rad… Hm… a właśnie, czy Sonya nie wytknął czegoś Rodii, bo nie widzi Znaku i go nie ma?
 
-- Poza mną Grzesznicy to jedyne inne osoby na świecie, które były przy tamtej rozmowie, a wyraźnie nie jest dobrym pomysłem poruszanie tego przy Rodyi, więc… Hmm, o kogo zapytać?
+- Poza mną tę rozmowę pamiętają tylko Grzesznicy, ale pytanie o to Rodii raczej nie byłoby dobrym pomysłem. Kogo by tu zapytać?
 
 ### Zapiski #2 - 985.2.27
 
-- Meursault pamiętał tamtą rozmowę. No cóż, oczywiście, że pamiętał.
+- Tak jak się spodziewałem, Meursault pamiętał całą tamtą rozmowę.
 
-- W każdym razie w końcu znalazłem informację, której potrzebowałem. To, co Sonya powiedziała Rodyi tamtego dnia, brzmiało: że nie ma w sobie tego, czego trzeba, by dowodzić.
+- Sonya powiedział wtedy Rodii, że nie ma w sobie siły, by kogoś prowadzić…
 
-- Zastanawiam się, czy ten warunek działa w obie strony — czy posiadanie „tego, czego trzeba, by dowodzić” pozwala widzieć Znak? …No, postanowiłem odłożyć to pytanie, dopóki badania LCE nie poczynią postępu, bo zdawali się mieć kłopot z poczynieniem jakichkolwiek znaczących odkryć dotyczących Znaku.
+- Odwracając to, wychodziłoby, że wystarczy mieć siłę, by kogoś prowadzić, i wtedy widzi się Znak. Ale w badaniach nad Znakiem nawet dział LCE wciąż nie ma żadnych wyraźnych wyników, więc postanowiłem zapytać, kiedy w badaniach będzie jakiś postęp.
 
-- Mamy w tym momencie jakąś tam roboczą teorię, że Znak może być tego samego albo podobnego pochodzenia co Osobliwości i Relikwie, ale… biorąc pod uwagę, że wiem o tych dwóch tematach jedyne co nieco, to zdaje się być przypadkiem pytań rodzących pytania.
+- Pojawiła się przynajmniej hipoteza, że Znak może mieć to samo albo podobne źródło co Osobliwości i artefakty… ale o Osobliwościach i artefaktach też nie wiem zbyt wiele, więc mam wrażenie, że tylko przybywa mi pytań…
 
 ## Anomalie
 
@@ -1989,11 +1995,11 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #3 - 984.12.22
 
-- Dowiedzieliśmy się więcej o nowych kodach Klasyfikacji i Poziomach Ryzyka.
+- W LCE usłyszeliśmy o nowych numerach seryjnych i klasach zagrożenia.
 
-- Do teraz było nam dość trudno od razu wiedzieć, czy to WAW czy HE miał być bardziej niebezpieczny, i… była też istota dziwnie potężna jak na istotę poziomu TETH… Cóż, teraz, gdy mamy „skalę oczekiwanych obrażeń” obok skali opartej na poziomach produkcji energii, powinniśmy być w stanie powiedzieć, że HE-5 zwiastuje więcej potencjalnych niebezpieczeństw w walce niż WAW-4.
+- Do tej pory trudno było powiedzieć, co jest dla nas groźniejsze, WAW czy HE… zdarzały się też osobniki nienormalnie silne, mimo że miały oznaczenie TETH… Ale teraz poza ilością pozyskiwanej energii jest też przewidywany poziom szkód, więc wiemy, że HE-5 może być groźniejsze niż WAW-4.
 
-- Hohenheim kazał nam nie myśleć o tym jako o pojedynczej numerycznej skali mocy, ale… czuje się to bardziej intuicyjnie obok systemu Poziomów Ryzyka używanego wcześniej przez Lobotomy Corporation. W każdym razie technicznie znaczy to, że mogłyby też istnieć istoty ZAYIN-10… Zastanawiam się, jak by to wyglądało.
+- Hohenheim mówił, że to nie to samo co zwykła siła bojowa, ale i tak chyba łatwiej intuicyjnie ocenić zagrożenie niż przy dawnych klasach zagrożenia z Lobotomy Corporation. Czyli teoretycznie może istnieć osobnik w rodzaju ZAYIN-10… Na razie nie potrafię sobie nawet wyobrazić, czym mógłby być.
 
 ## Zniekształcenia
 
@@ -2017,19 +2023,19 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #3 - 984.12.16
 
-- Unikatowe moce każdego Wypaczenia są trochę jak Osobliwości… a czasem nawet je przerastają. Nawet Dyrektor Generalny T Corp. powiedział, że ujrzał nową możliwość przez Wypaczenie zwane Time Ripperem. Ciekawe, jaki jest ich prawdziwy potencjał.
+- Szczególne zdolności każdego Zniekształcenia są chyba podobne do Osobliwości albo nawet je przewyższają. Skoro nawet prezes T Corp. dostrzegł nowe możliwości dzięki Zniekształceniu zwanemu Rozpruwaczem Czasu. Gdzie leży granica?
 
 ### Zapiski #4 - 985.3.5
 
-- Moses, Liderka Zespołu Śledczych Rozumowań Na Miejscu (OSIR) LCD, przeprowadziła badania sugerujące, że zjawisko Wypaczenia przechodzi przez trzy stadia: Wczesne, Środkowe i Późne, jak choroba. Hohenheim też kiedyś powiedział, że na końcu zjawiska Wypaczenia czeka los Anomalii. Czy to znaczy, że gdy objawy pogorszą się poza późne stadium, Wypaczenie zamienia się w Anomalię?
+- Według badań Moses, kierowniczki Zespołu Dedukcji Terenowej, Zniekształcenie, podobnie jak choroba, ma stadium wczesne, średnie i późne. Jeśli przypomnieć sobie słowa Hohenheima, że kresem Zniekształcenia jest Anomalia, to może kiedy w późnym stadium… objawy? się pogarszają, człowiek staje się Anomalią.
 
-- Ezra wspomniała przy okazji, że jest też coś zwanego stadium „Inkubacji” — ale nie sądzę, żeby to rozróżnienie robiło wielką różnicę, jeśli nie można bezpośrednio zobaczyć albo poczuć znaków ostrzegawczych zjawiska Wypaczenia.
+- Ezra wspomniała mimochodem, że jest też coś takiego jak okres utajenia… ale jeśli nie da się zobaczyć ani wyczuć zwiastunów Zniekształcenia, to takie rozróżnienie chyba niewiele daje.
 
-- Wypaczenia, które spotkaliśmy do tej pory, były wszelako ludźmi obróconymi w potworne istoty… Ale zjawisko Wypaczenia, do którego obsługi nas zlecono tym razem, wyglądało bardziej jak jego nazwa — „zjawisko”, które pokryło całą ulicę. Ezra mówi, że zwie się ono „Wypaczeniem typu miejsca”.
+- Zniekształcenia, które dotąd widzieliśmy, to ludzie zmienieni w potworne postaci… ale Zniekształcenie, którym mieliśmy się zająć tym razem, wyglądało jak jedno zjawisko pokrywające całą ulicę. Ezra wyjaśniła, że to “Zniekształcenie miejsca”…
 
-- Po skończeniu kontraktu zdołałem usłyszeć więcej o tym, jak Wypaczenie może wdzierać się w jego otoczenie. Myślę, że Grzesznicy i ja widzieliśmy to już wcześniej. Bywały czasy, gdy sceneria wokół nas zmieniała się, choć nie weszliśmy do Głębi Jaźni czyjegoś E.G.O ani do Lochu Głębi Jaźni.
+- O zjawisku korozji wywołanym przez Zniekształcenie usłyszałem dopiero po zleceniu, ale chyba razem z Grzesznikami widzieliśmy je już kilka razy. Chodzi chyba o to, że czasem otoczenie się zmienia, choć nie weszliśmy ani do Głębi Jaźni, ani do lochu wyobrażeń.
 
-- Właściwie, czy to samo nie działo się z ludźmi, którzy Rozkwitli swoje E.G.O…? Zastanawiam się, jaka jest różnica.
+- Tylko że to samo widziałem też u ludzi, którzy uwolnili E.G.O, a nie byli Zniekształceniami… Czy jest między tym jakaś różnica?
 
 ## Peccatula
 
@@ -2055,9 +2061,9 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #3 - 984.12.17
 
-- Zetknęliśmy się z Peccatula, które potrafi naśladować nie tylko wygląd Grzeszników, ale też ich tożsamości i E.G.O. Zapytałem Faust, jak Peccatula — istoty, które nie zdołały nawet przejść Wypaczenia — zdołały używać E.G.O… ale Faust zdławiła całą dyskusję, mówiąc, że to nadal informacje niejawne.
+- Pojawiły się Peccatula, które naśladują wygląd Grzeszników, a nawet ich Tożsamości i E.G.O. Zapytałem, jak Peccatula, które nie zdołały nawet stać się Zniekształceniem, mogą używać E.G.O, ale Faust ucięła temat, mówiąc, że to informacja, której jeszcze nie może zdradzić.
 
-- Jak w ogóle zdołały naśladować Grzeszników ze Światów Lustrzanych, jeśli nie mają Kart Tożsamości przeciągniętych przez technologię Lustra?
+- Jak naśladują Grzeszników z lustrzanych światów bez kart Tożsamości wyłowionych za pomocą Lustra?
 
 ## Peccatula 2. stadium
 
@@ -2083,24 +2089,24 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #1 - 984.12.26
 
-- Po raz pierwszy napotkane w rezydencji Wuthering Heights, są to istoty, które przeszły dalej niż 2. stadium wzrostu.
+- Osobniki, które rozwinęły się ponad Peccatula 2. stadium; pierwszy raz spotkane w Wuthering Heights.
 
-- LCE skategoryzowało je w „Klasy” — odpowiednio Klasa 1, 2 i 3 — i zdaje się, że te Peccatula 3. stadium są ostatnim etapem ich ewolucji. Ale Hohenheim powiedział nam, że jeszcze nie jest tego całkiem pewien.
+- W LCE podzielono te stadia rozwoju na typ 1, typ 2 i typ 3. Według dotychczasowych badań Peccatula 3. stadium to chyba ostatni etap rozwoju… ale Hohenheim mówi, że nie może być tego pewien.
 
-- Hohenheim nazwał Peccatula „przeciętnymi powłokami”. Jeśli Peccatula to nic prócz pustych powłok, to… co odróżnia ich stadia?
+- Hohenheim nazwał Peccatula skorupami, które nie są ani tym, ani tamtym. Skoro Peccatula to same skorupy… to czym różnią się ich stadia rozwoju?
 
 ## Rozkwitłe E.G.O
 
 ### Zapiski #1 - 985.3.5
 
-- E.G.O przejawione przez samego siebie, a nie wydobyte z Anomalii.
+- E.G.O, które nie zostało pozyskane z Anomalii, tylko przejawia się z własnego “ja”.
 
-- Rura Moses może łagodzić obciążenie mentalne przez biały dym, a pochwa, w którą obróciło się Araya, może wybierać, które wspomnienia Ryōshū są odcinane przez Arayashiki, gdy używa ostrza. To każe mi wierzyć, że E.G.O nie są zawsze bojowo zorientowane.
+- Jeśli spojrzeć na fajkę Moses albo na Arayę, która stała się pochwą miecza, E.G.O wcale nie musi być zdolnością bojową: biały dym zmniejsza obciążenie psychiczne, pochwa wybiera, które wspomnienia Ryōshū zostaną odcięte…
 
-- Jeśli coś dzielą między sobą wydobyte E.G.O i Rozkwitłe E.G.O, to to, że zdają się przyjmować formę broni, pancerzy albo narzędzi, bez wyjątku. To zdaje się być miejsce, gdzie różnią się najbardziej od Wypaczeń, które transformuje i wypacza ludzkie ciało.
+- Jeśli coś je łączy, to chyba tylko to, że wszystkie mają postać oręża albo narzędzia… i to chyba największa różnica w porównaniu ze Zniekształceniem, w którym przemienia się ciało.
 
-- Sora, Apprentice Wskazującego z Domu Pająków, powiedziała, że potrzeba „niechwiejnego przekonania o tym, co dobre i co złe”, żeby Rozkwitnąć swoim E.G.O. Kiedy jednak myślę o Ahab i Dongrangu… to przekonanie nie musi koniecznie być „właściwe”, przypuszczam.
+- Sora, była Uczennica z Domu Pająków, mówiła, że żeby uwolnić E.G.O, potrzeba niezachwianego przekonania co do dobra i zła. Oczywiście jeśli przypomnieć sobie Ahab albo Dongranga, to przekonanie wcale nie musi być słuszne.
 
-- E.G.O, które Kim w Bambusowym Kapeluszu Rozkwitł na końcu, zdawało się być trochę niestabilne. Czy to znaczy, że wciąż brakuje mu przekonania? To jak mógł w ogóle przejawić jedno?
+- E.G.O, które Kim w Kapeluszu uwolnił na końcu, wyglądało jakoś niestabilnie. Czy on wciąż nie jest pewien? A jeśli tak, to jak mógł uwolnić E.G.O bez przekonania?
 
-- Ishmael przypuszczała, że choć Kim może wciąż nie mieć przekonania swojego i tonąć w strachu i niepokoju… powoli robi kroki w kierunku, który wybrał, i to mogło pomóc przejawieniu jego E.G.O. Jeśli tak… może człowiek, którego Rozkwit jest niestabilny, pewnego dnia znów przejdzie Wypaczenie, gdy zostanie pożarty przez przekonanie i niepokój zamiast je opanować.
+- Ishmael przypuszcza, że może nie otrząsnął się z niepokoju i nie ma przekonania… ale mimo to idzie w kierunku, którego pragnie. Jeśli tak jest… to ktoś, kto uwolnił E.G.O w niestabilny sposób, w dniu, w którym pożre go to przekonanie i niepokój… może znów ulec Zniekształceniu.

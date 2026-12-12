@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_adding_slot_1].content": {
-      "pl": "Liczba slotów akcji wynosi maksymalnie 12; w każdej turze uczestnicy otrzymują dodatkowy slot zgodnie z kolejnością rozstawienia — niezależnie od „Oszołomienia”, „Paniki” czy „Korozji E.G.O”.\nPomijani są ci, którzy zyskali już slot w poprzednich turach, dopóki każdy uczestnik nie otrzyma po jednym.\nGdy wszyscy zyskają po slocie, cykl naliczania zaczyna się od nowa.\nW miarę trwania walki rośnie również liczba slotów wrogów.",
+      "pl": "Liczba slotów akcji wynosi maksymalnie 12; w każdej turze uczestnicy otrzymują dodatkowy slot zgodnie z kolejnością rozstawienia — niezależnie od „Przełamania”, „Paniki” czy „Korozji E.G.O”.\nPomijani są ci, którzy zyskali już slot w poprzednich turach, dopóki każdy uczestnik nie otrzyma po jednym.\nGdy wszyscy zyskają po slocie, cykl naliczania zaczyna się od nowa.\nW miarę trwania walki rośnie również liczba slotów wrogów.",
       "kr_sha256": "f60f8f5c312deb5143cab947fa7a3c068e17b34808b88c468f18c22cc75685d2",
       "en_sha256": "d736a378afec5d80e23770a846ee881de568d2b9637f4a6bdf59fbcc88dd8e04",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_dungeon_ab_destroypart_1].content": {
-      "pl": "Gdy PŻ części Anomalii spadną do 0, następuje „Zniszczenie części”.\nWszystkie odporności fizyczne zniszczonej części zmieniają się na Podatność (Fatal).\nZależnie od części jej zniszczenie może zablokować niektóre umiejętności lub usunąć pasywki.\nNiektóre Anomalie po utracie części wpadają w szał albo regenerują zniszczoną część.",
+      "pl": "Gdy PŻ części Anomalii spadną do 0, następuje „Zniszczenie części”.\nWszystkie odporności fizyczne zniszczonej części zmieniają się na „Zabójczą”.\nZależnie od części jej zniszczenie może zablokować niektóre umiejętności lub usunąć pasywki.\nNiektóre Anomalie po utracie części wpadają w szał albo regenerują zniszczoną część.",
       "kr_sha256": "864c51f344ffe9df99b70d2d1e59615aff86e23ae7276c512bde55ab472fab23",
       "en_sha256": "6e5fb88eb6c2e88cb13bb5d701dbe7ce7b5185e1fdd8c632132357b7b10f1555",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=ui_tutorial_4_1].content": {
-      "pl": "Mefistofeles dysponuje funkcją zwaną Ekstrakcją.\nDzięki Ekstrakcji możesz zdobywać rozmaite Tożsamości oraz E.G.O.",
+      "pl": "Mephistopheles dysponuje funkcją zwaną Ekstrakcją.\nDzięki Ekstrakcji możesz zdobywać rozmaite Tożsamości oraz E.G.O.",
       "kr_sha256": "4a5b1fce80d9cfcc15827d7fc353e7f6f4ce82acb3a63c29b2715acdc8f0805c",
       "en_sha256": "44b9ff6cf1c16a8b6ff80a38d91565e315662719e3089f1a7116bf8e0893fc57",
       "origin": "ai"

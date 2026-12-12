@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[key=N105101].displayName": {
-      "pl": "Pracownik Le Noir",
+      "pl": "Sprzedawca Le Noir",
       "kr_sha256": "9c276a618eca19b6e8cf4a9edb70a13fde7830bac1a4d245f456a53b789feec5",
       "en_sha256": "b65be5f49f08d9b287aae5587aca25daa5447dca4039ab44335896edad325c76",
       "origin": "ai"
     },
     "dataList[key=N105102].displayName": {
-      "pl": "Pracownik Le Rouge [Napromieniony]",
+      "pl": "Sprzedawca Le Rouge [Nasłoneczniony]",
       "kr_sha256": "47700443d32cb17e94e9d86dc52a5d6a7d080cb2fe3f83fd75e2c8892007a1b3",
       "en_sha256": "3c448a7900901ddb9947c97f0f07419ad80e66268d079ec303b4d4687ed019a8",
       "origin": "ai"
@@ -19,13 +19,13 @@
       "origin": "ai"
     },
     "dataList[key=N105104].displayName": {
-      "pl": "Pracownik Le Noir",
+      "pl": "Sprzedawca Le Noir",
       "kr_sha256": "9c276a618eca19b6e8cf4a9edb70a13fde7830bac1a4d245f456a53b789feec5",
       "en_sha256": "b65be5f49f08d9b287aae5587aca25daa5447dca4039ab44335896edad325c76",
       "origin": "ai"
     },
     "dataList[key=N105105].displayName": {
-      "pl": "Pracownik Le Noir",
+      "pl": "Sprzedawca Le Noir",
       "kr_sha256": "9c276a618eca19b6e8cf4a9edb70a13fde7830bac1a4d245f456a53b789feec5",
       "en_sha256": "b65be5f49f08d9b287aae5587aca25daa5447dca4039ab44335896edad325c76",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[key=N105111].displayName": {
-      "pl": "Pracownik Le Noir",
+      "pl": "Sprzedawca Le Noir",
       "kr_sha256": "9c276a618eca19b6e8cf4a9edb70a13fde7830bac1a4d245f456a53b789feec5",
       "en_sha256": "b65be5f49f08d9b287aae5587aca25daa5447dca4039ab44335896edad325c76",
       "origin": "ai"
@@ -79,13 +79,13 @@
       "origin": "ai"
     },
     "dataList[key=N105114].displayName": {
-      "pl": "Pracownik Le Noir",
+      "pl": "Sprzedawca Le Noir",
       "kr_sha256": "9c276a618eca19b6e8cf4a9edb70a13fde7830bac1a4d245f456a53b789feec5",
       "en_sha256": "b65be5f49f08d9b287aae5587aca25daa5447dca4039ab44335896edad325c76",
       "origin": "ai"
     },
     "dataList[key=N105115].displayName": {
-      "pl": "Pracownik Le Rouge [Napromieniony]",
+      "pl": "Sprzedawca Le Rouge [Nasłoneczniony]",
       "kr_sha256": "47700443d32cb17e94e9d86dc52a5d6a7d080cb2fe3f83fd75e2c8892007a1b3",
       "en_sha256": "3c448a7900901ddb9947c97f0f07419ad80e66268d079ec303b4d4687ed019a8",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[key=N105118].displayName": {
-      "pl": "Pracownik Le Noir",
+      "pl": "Sprzedawca Le Noir",
       "kr_sha256": "9c276a618eca19b6e8cf4a9edb70a13fde7830bac1a4d245f456a53b789feec5",
       "en_sha256": "b65be5f49f08d9b287aae5587aca25daa5447dca4039ab44335896edad325c76",
       "origin": "ai"

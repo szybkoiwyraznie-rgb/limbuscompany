@@ -1,0 +1,174 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pętla bólu, która zdawała się nie mieć końca, w końcu jednak minęła…",
+      "kr_sha256": "8fdb0b10c10f3013a5e1280160b7e24bea885e0377f84b427fbbfc62b79a7d55",
+      "en_sha256": "c02a829c84deed1f5285b5e70e645c48994593f1148b2fbf7ccc02a9d11973ee"
+    },
+    "dataList[id=10].content": {
+      "pl": "Takie rzeczy… może z czasem wyjaśni do końca pani Faust razem z innymi działami naszej wspaniałej Limbus Company. Pozwólmy sobie na tę nadzieję.",
+      "kr_sha256": "35a65f32d68a0f4969247a2e48c782f686e5cff84dee3cc935ebfd923f14d2e7",
+      "en_sha256": "afb3b54a330ae2a5104eda9d6e165b87b3b51f88953f9d960c0d996a565e1c96"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Owszem.",
+      "kr_sha256": "f6500b38b0a7399bf3d70c5abcabedcfbbe588260b8411ef202e1f443ad7399c",
+      "en_sha256": "ee3895b0d9acb964a42e665d1d8e5b3552586813dfb7d9b71bdd0caaa052b8c5"
+    },
+    "dataList[id=12].content": {
+      "pl": "Czy Faust w ogóle ma tu czas na jakiekolwiek badania?",
+      "kr_sha256": "4684202483d4b212a5be57d72be446b93cc8151f318966c428bb9f7c492a21ac",
+      "en_sha256": "1035becde4fb72e8fb27e8b8a5cd002b04298fa7e1d5ae5bd76849f7bcfdacda"
+    },
+    "dataList[id=13].content": {
+      "pl": "Zagadki ostatecznie nie zostały rozwiązane… ale skoro Faust tak chętnie się zgodziła, to pewnie wpadła na jakiś pomysł.",
+      "kr_sha256": "73c3c54c97d0763062c71847b714da1b66d09bdb490498a159943859452f3138",
+      "en_sha256": "e9b87fa88f0476d2bdcd157a94d992caee907e9050da42729ed512d31423a1c1"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ty tam, czemu od dłuższego czasu chodzisz tak zgarbiona?",
+      "kr_sha256": "37282d359d394c0744a74f95e10b8d6c60300afd31a9a06eaffb0dc6f827b9f1",
+      "en_sha256": "8ffa73ea268709cc46d338384b140f69c452a9028d0e7a7f3adb521d6709466a"
+    },
+    "dataList[id=15].content": {
+      "pl": "I tak jesteś mała, a jak jeszcze kulisz ramiona, to w ogóle cię nie widać.",
+      "kr_sha256": "1dc4cc7eda289148fe056dd625e61b42cc57b89c4efeffee522e08938defe45f",
+      "en_sha256": "1ef00ad9721e63bbb8ee292850e26a684201116ed66877ab950ebded81eedc03"
+    },
+    "dataList[id=16].content": {
+      "pl": "…Myślałam, że znowu spotkam pana Siegfrieda…",
+      "kr_sha256": "882ca75aefb91ee2762b94b97c1621cbc6a6e1f9bf1ad812bb5b6aded6a5aa61",
+      "en_sha256": "b563100b6093776f16b2b0e5826165f7e659a2da04f9cb2fe6780348e26bcb55"
+    },
+    "dataList[id=17].content": {
+      "pl": "(Pan Zyg… fried, a kto to był?)",
+      "kr_sha256": "6c87d600083f64daeb1b04d5d41f4d23a83b877f550304d51f378e97b2d4b02e",
+      "en_sha256": "a3f70ab9c972c82842dbd778cbbbd96775490474eeec65da97e8499f13b49d9a"
+    },
+    "dataList[id=18].content": {
+      "pl": "A to nie ten typ, który jedną ręką nas ciął, a drugą robił sobie pamiątkowe zdjęcia?",
+      "kr_sha256": "53710f98b9fcebbe4c256804d9675ae916adfac2ed9fba53030b5d9931c4f470",
+      "en_sha256": "df1d8dd30a26200671e10341ead5bc50dddd3bdc8a3f0e378fcbfa4ca5907c23"
+    },
+    "dataList[id=19].content": {
+      "pl": "(Ach… Zyg… Frytek…?)",
+      "kr_sha256": "15d1cb8671b473e77d089bb1f197c912ffcbd791ee80448639f6055280e51366",
+      "en_sha256": "b51987ca4fdcf1fa11cf5e9e5cc02bc832f81c9d81e03a191c317ec382d1c625"
+    },
+    "dataList[id=1].content": {
+      "pl": "Anomalia została szczęśliwie poskromiona. Możemy wracać do autobusu.",
+      "kr_sha256": "00137646973c000e22ad7f07a0f50dc73428a2d769a562039098ce75e7cc66eb",
+      "en_sha256": "85b714ac7242b0fb922269390344054b7dc7ca64035262b10631721db0b32af8"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ishmael wciąż chyba miała tamto zdarzenie żywo w pamięci, bo słyszałem, jak gniewnie sapie przez nos.",
+      "kr_sha256": "f1a6d15b7900e58ebbce0ba9785888232551883c7c57e47a2a967a340deb0473",
+      "en_sha256": "f33118d4214346fb82cef2e83e6f8aaf18395845a91bf01df69fa0719488ae23"
+    },
+    "dataList[id=21].content": {
+      "pl": "Chciałam… pokazać panu Siegfriedowi, jak ratuję ludzi…",
+      "kr_sha256": "afa53cb4c078796d12bd928d815a0da8ab759b01b594be80668970579ccdc179",
+      "en_sha256": "4f4918e102d6920630ad12157fa8dc9a677e3f666ffe6fd577d90ca8459d0f1b"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wszak przyrzekliśmy sobie, że spotkamy się, gdy zostanę wspaniałą Fikserką…",
+      "kr_sha256": "fa440da85b43cfde465b644ce67a09ffe52ac912644a4e6701910aa640abb5e5",
+      "en_sha256": "203bb55139d29c44b6c615acacb5103f4e4ea15cbbda22f54ec57b80c5e87981"
+    },
+    "dataList[id=23].content": {
+      "pl": "Takie spotkania najbardziej wzruszają po długim czasie, Don Quixote. Pomyśl, że to nawet lepiej.",
+      "kr_sha256": "83736921def7df51d95164cd31036065d291e1f8dae9d1719b7ed2f2c43f8075",
+      "en_sha256": "cb2abc541609d19e518df52997f5dd3408f406aa981574eb896794c838b432ad"
+    },
+    "dataList[id=24].content": {
+      "pl": "Rzeczywiście, to dziwne.",
+      "kr_sha256": "11059c81e1fff5dbd05c281458f841f2162172906b38c557dc3be5c641b9f6d7",
+      "en_sha256": "71ba7ea3edd30b584a331e4655e25fb4201b4de5f09803784c6c1ab313fb707b"
+    },
+    "dataList[id=25].content": {
+      "pl": "On nie przepuściłby zdarzenia, przy którym jest tylu gapiów.",
+      "kr_sha256": "dab2b3c6f0df874565b4b716433226b295775aff293ac3caea79c2d27120fd37",
+      "en_sha256": "350319441e442a4f7097ab012bb6e4efd8452a648a213cf94cac375b0f1a55af"
+    },
+    "dataList[id=26].content": {
+      "pl": "Oho… Czyli to ktoś w rodzaju gwiazdy?",
+      "kr_sha256": "267b8d55221c4a4dad0ed497c05576f48906a651824439553a817a67a91be1ca",
+      "en_sha256": "bbbf09c64cc6ccf4316161c9389b380bb4cd707d7baa8456c1f5490b6c9dd696"
+    },
+    "dataList[id=27].content": {
+      "pl": "Coś w tym stylu. Ma talent do widowiskowości, więc K Corp. zwykle wysyła go w takich sytuacjach.",
+      "kr_sha256": "16ca309086288dba155d606b56d0efe09f7778e81aa8eefd44eff8cdc08a0cb5",
+      "en_sha256": "234b12c715826a5c76278ca595871678dc0fee39f9c6a56cc3c41507d751ee7a"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ale… skoro nie pojawił się przy zdarzeniu, które mogło przyciągnąć wszystkie spojrzenia…",
+      "kr_sha256": "b16dfbd1a1800ecf26f6b2b47a1f2887b34cb5d5d1102ffcccbf776133f1b989",
+      "en_sha256": "3aa1f87d02465cc54ac4ff6f7b417e7bd7ae37230817c918400a5c657bc41de1"
+    },
+    "dataList[id=29].content": {
+      "pl": "<To znaczy, że nikt nie miał tego zauważyć…>",
+      "kr_sha256": "4b98134bab974b8c4520b1a6a7a2f1732851c4a1e5f37d1ad9cdf0def12759e0",
+      "en_sha256": "359ca432ff9b0d832bba046359878ea37c5dcb2331f614284d98b4ad02f06559"
+    },
+    "dataList[id=2].content": {
+      "pl": "Słowo “szczęśliwie” pomijało chyba sporo śmierci i wskrzeszeń, ale na razie skinąłem głową.",
+      "kr_sha256": "975e1bc4445242595d90149ff39f0e8e68256be644007e1eca4e95019d5c451e",
+      "en_sha256": "6183a51cb501d168c08d861b12c4139dc2eb120d0836a2d1073e489a1bc42412"
+    },
+    "dataList[id=30].content": {
+      "pl": "Nie waż się… tak oczerniać pana Siegfrieda!",
+      "kr_sha256": "18aa9bc592c2c14857d6d297223d7b38b884f3a77e5a604f595af77141d80d97",
+      "en_sha256": "31dd3dc7a2e8f3d8be6e7fd07a1cd4fffb13a5f8bb7a93a9b1a7c4d093948f80"
+    },
+    "dataList[id=31].content": {
+      "pl": "W jego autobiografii, “Bohater winien śmiać się do końca”, na stronie 42, w wierszu piątym, stoi czarno na białym, że pospieszy na ratunek słabym zawsze i wszędzie!",
+      "kr_sha256": "5c8b3910f9d02f61b0142a7cd5e3a95271de28426f5924e3f3afdaad66d455d4",
+      "en_sha256": "d537c767845aa04958775595bb812db54141e2b6e5bab68a8c63124b24ff3acd"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Ha. No to pielęgnuj to przekonanie.",
+      "kr_sha256": "6f4477468fa92f80aac962ebd5f1623f77eaece1b15348df760d32d365e542a0",
+      "en_sha256": "1911d8491885ccd531c90a81bc18d43cfb350d4be371b9029cbab86d90ab616f"
+    },
+    "dataList[id=33].content": {
+      "pl": "Przyda się w coś wierzyć, kiedy kiedyś przyjdzie ci przetrwać najgorsze.",
+      "kr_sha256": "9b1b13fab014ee8159bb650960d282f782396e7c15b15438ec407249188a5ff0",
+      "en_sha256": "35a370e10586fcf8308a861ab704ce24aa31b773183954c51c53123abe4fa098"
+    },
+    "dataList[id=3].content": {
+      "pl": "Z kilkoma niewygodnymi pytaniami w zanadrzu wróciliśmy do autobusu.",
+      "kr_sha256": "891cd531b4ea4336477e223973038c57758a5be09dc4027fae230ef17eb146df",
+      "en_sha256": "3a5614803082a60e1266e6c5587b36f6a4d0bd29120dd74fd5eb02f21eae6701"
+    },
+    "dataList[id=4].content": {
+      "pl": "Później, niż się spodziewałem. Już myślałem, czy nie uciąć sobie po raz pierwszy od dawna drzemki.",
+      "kr_sha256": "b048ad39c775f70cbb4716999ed2a59b9ffd172c8f225f6a1e3fc7b9a39d1a62",
+      "en_sha256": "c07cba60e505e89e41a9d0e8bbc29eb8cdda7f3f7c7d3184bed3ce3e429bdfa6"
+    },
+    "dataList[id=5].content": {
+      "pl": "Opowiedziałem Vergiliusowi o dziwnych rzeczach, które nas spotkały. (Ściśle mówiąc, przekazała to Faust).",
+      "kr_sha256": "e312392825c793796059ad922074de82df05177da18d819c4a1e45e26e91524b",
+      "en_sha256": "83e999524df92171d2742324b97db01899122a4a02bd5d7e5b1e3741e8d2deb3"
+    },
+    "dataList[id=6].content": {
+      "pl": "Spodziewałem się chłodnej odpowiedzi w rodzaju “Proszę po prostu robić, co panu każą, Kierowniku Dante”, ale ku mojemu zdziwieniu z jego ust padła rzeczowa odpowiedź.",
+      "kr_sha256": "768834f2896b97b82a2b670ca326e10a74f486f5f0ee8d8bf72a02fa8fff5dca",
+      "en_sha256": "4764b12c48ec14223047ffac6e5d4d99f80343886d13698cfcbc273e71d31d0c"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Skoro o istnieniu Anomalii niemal nikt w Mieście nie wiedział, to i my nie mamy o nich szczegółowych informacji, Dante.",
+      "kr_sha256": "e194190388242da2841a7925b1c378d8cab8a8b954a2d926432721f8d2b73772",
+      "en_sha256": "7a244c72632fda301635ecf9412795697b2f5557fe0f25e4153078d2731687f1"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Proszę, przyznajesz to bez oporów?>",
+      "kr_sha256": "8ed72a14da72510bf2b9634c0538532aca0cb5758fe8de59eca2b75143224347",
+      "en_sha256": "79993f7d9b4d494e14346f8bacf9d8e240e10a61714ed9d1ea6943604021dc85"
+    },
+    "dataList[id=9].content": {
+      "pl": "Faust drgnęła, ale tych słów już nie przekazała.",
+      "kr_sha256": "bc5d4da7369a25e7bcf6a353b6dc9c17c158293c015faa781caadd6d45eaf46e",
+      "en_sha256": "7814569fe5f742f8df5fc29d3095c8a8dc402288a38d8e89e0578707b23e7a49"
+    }
+  }
+}

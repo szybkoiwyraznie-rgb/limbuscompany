@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9012801].name": {
-      "pl": "Lenient Rule Fulfillment",
+      "pl": "Niedbałe wypełnianie przepisów",
       "kr_sha256": "6eb9f38f3026820e6538922ed1ecf379ea2e57bda611a8f03ff1b537ff5ebd61",
-      "en_sha256": "09e03d8571c50117a03ff4c6a6a15b1192d61fe19d4fe1079aa0a7b27941ef5b",
-      "origin": "ai"
+      "en_sha256": "09e03d8571c50117a03ff4c6a6a15b1192d61fe19d4fe1079aa0a7b27941ef5b"
     },
     "dataList[id=9012801].summary": {
       "pl": "Moc Starcia -1",
@@ -25,10 +24,9 @@
       "origin": "ai"
     },
     "dataList[id=9012802].name": {
-      "pl": "Bloody Point",
+      "pl": "Krwawy punkt",
       "kr_sha256": "2a521c629807accb6f99af7147a27ca73318e212c3d36030a2b8b16802e53a9e",
-      "en_sha256": "4f69935217f6dded462dc132927b0449e22132ef7ac64d3646708fbc51c79c92",
-      "origin": "ai"
+      "en_sha256": "4f69935217f6dded462dc132927b0449e22132ef7ac64d3646708fbc51c79c92"
     },
     "dataList[id=9012802].summary": {
       "pl": "przywraca 2 SP",
@@ -43,10 +41,9 @@
       "origin": "ai"
     },
     "dataList[id=9013001].name": {
-      "pl": "Reinforcements",
+      "pl": "Posiłki",
       "kr_sha256": "7cf75b31228f60d47f54a45f088e958c20e05c71c863bb70aa85666501d00c4a",
-      "en_sha256": "66c6d3c2c45da50c302889a232ff86ff1a16f49c6b9f07f10dbc21fee5d493f4",
-      "origin": "ai"
+      "en_sha256": "66c6d3c2c45da50c302889a232ff86ff1a16f49c6b9f07f10dbc21fee5d493f4"
     },
     "dataList[id=9013101].desc": {
       "pl": "podczas Starcia, Moc Starcia +1",
@@ -55,10 +52,9 @@
       "origin": "ai"
     },
     "dataList[id=9013101].name": {
-      "pl": "Natural Style",
+      "pl": "Naturalny styl",
       "kr_sha256": "d90154e7c77c1ead23fce36969f11d9871f8f0bd3ee0a78ad73f34a5f9fcce54",
-      "en_sha256": "76c64189512469b1e448d6dfa805964b231fe00828b5784b844115d61187798e",
-      "origin": "ai"
+      "en_sha256": "76c64189512469b1e448d6dfa805964b231fe00828b5784b844115d61187798e"
     },
     "dataList[id=9013101].summary": {
       "pl": "Moc Starcia +1",
@@ -73,10 +69,9 @@
       "origin": "ai"
     },
     "dataList[id=9013102].name": {
-      "pl": "Sanguine Pointillism",
+      "pl": "Krwawy pointylizm",
       "kr_sha256": "81ad6f93af4a54819afa59a0f23814384a9506883f82d17f2ec14d475c9b267e",
-      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18",
-      "origin": "ai"
+      "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18"
     },
     "dataList[id=9013301].desc": {
       "pl": "gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)",
@@ -85,10 +80,9 @@
       "origin": "ai"
     },
     "dataList[id=9013301].name": {
-      "pl": "Reinforcements",
+      "pl": "Posiłki",
       "kr_sha256": "7cf75b31228f60d47f54a45f088e958c20e05c71c863bb70aa85666501d00c4a",
-      "en_sha256": "66c6d3c2c45da50c302889a232ff86ff1a16f49c6b9f07f10dbc21fee5d493f4",
-      "origin": "ai"
+      "en_sha256": "66c6d3c2c45da50c302889a232ff86ff1a16f49c6b9f07f10dbc21fee5d493f4"
     },
     "dataList[id=9013302].desc": {
       "pl": "wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP",
@@ -97,10 +91,9 @@
       "origin": "ai"
     },
     "dataList[id=9013302].name": {
-      "pl": "A Single Point of Art",
+      "pl": "Jeden punkt sztuki",
       "kr_sha256": "63a5d153f001543c9607fa0bd6993dcb505bd2e8d4a3af3f626c0874885162fe",
-      "en_sha256": "eb3ba59e85415169bce65ba925b730292baa1df15838cdd6000d6b131c7b1000",
-      "origin": "ai"
+      "en_sha256": "eb3ba59e85415169bce65ba925b730292baa1df15838cdd6000d6b131c7b1000"
     },
     "dataList[id=9101501].desc": {
       "pl": "Koniec tury: jeżeli SP tej jednostki wynosi -10 lub mniej, zyskuje 3 [AttackUp] w następnej turze.",
@@ -109,10 +102,9 @@
       "origin": "ai"
     },
     "dataList[id=9101501].name": {
-      "pl": "Body Augment - Phys. Boost",
+      "pl": "Augmentacja ciała - Wzmocnienie fizyczne",
       "kr_sha256": "0f3a8e7d773abfbd2ecd9aa46d457e5e897b25b89c76653ca0ca479e419b0a0c",
-      "en_sha256": "3d9938adc5e0405db411bc55aa55bcfa3d07e2cf081a743730ce98b70038ee59",
-      "origin": "ai"
+      "en_sha256": "3d9938adc5e0405db411bc55aa55bcfa3d07e2cf081a743730ce98b70038ee59"
     },
     "dataList[id=9101502].desc": {
       "pl": "gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 3)",
@@ -121,10 +113,9 @@
       "origin": "ai"
     },
     "dataList[id=9101502].name": {
-      "pl": "Reinforcements",
+      "pl": "Posiłki",
       "kr_sha256": "7cf75b31228f60d47f54a45f088e958c20e05c71c863bb70aa85666501d00c4a",
-      "en_sha256": "66c6d3c2c45da50c302889a232ff86ff1a16f49c6b9f07f10dbc21fee5d493f4",
-      "origin": "ai"
+      "en_sha256": "66c6d3c2c45da50c302889a232ff86ff1a16f49c6b9f07f10dbc21fee5d493f4"
     },
     "dataList[id=9101503].desc": {
       "pl": "jeżeli jest w Panice, na koniec tury SP wraca do 0.",
@@ -133,10 +124,9 @@
       "origin": "ai"
     },
     "dataList[id=9101503].name": {
-      "pl": "Body Augment - Cooldown",
+      "pl": "Augmentacja ciała - Cooldown",
       "kr_sha256": "a6c0e3cab3ec32052e78c58f225dc97ab323e1ad665e920c56680f1ac86ae381",
-      "en_sha256": "2258e112ac1359ed031ad66238447d4db848701fd10cd43bdf4ee7e5c6515943",
-      "origin": "ai"
+      "en_sha256": "2258e112ac1359ed031ad66238447d4db848701fd10cd43bdf4ee7e5c6515943"
     },
     "dataList[id=9101504].desc": {
       "pl": "za każdego pokonanego sojusznika zyskuje 2 [AttackDown] od następnej tury.",
@@ -145,10 +135,9 @@
       "origin": "ai"
     },
     "dataList[id=9101504].name": {
-      "pl": "This Can't Be",
+      "pl": "To niemożliwe",
       "kr_sha256": "32b789a5348b37f5887ba4d01baa3bb2c758d4f19682812be08f46aff9b2666c",
-      "en_sha256": "7dcb68ef212c6289050eb702866df8a803fae560271ce5bb74960d81a07d4c16",
-      "origin": "ai"
+      "en_sha256": "7dcb68ef212c6289050eb702866df8a803fae560271ce5bb74960d81a07d4c16"
     },
     "dataList[id=9101505].desc": {
       "pl": "jeżeli wygrywa w 5. Starciu lub późniejszym, zadaje +50% obrażeń",
@@ -157,10 +146,9 @@
       "origin": "ai"
     },
     "dataList[id=9101505].name": {
-      "pl": "This Time, I Win...!",
+      "pl": "Tym razem wygrałem…!",
       "kr_sha256": "1fda15b608b45dea835e785562c7c3e1c985c6a97bbef56889943b0077f87c92",
-      "en_sha256": "b2220b948ed3ce4ac315c60c53d95d81583c3643101946796fb7cba4428dbe92",
-      "origin": "ai"
+      "en_sha256": "b2220b948ed3ce4ac315c60c53d95d81583c3643101946796fb7cba4428dbe92"
     },
     "dataList[id=9101601].desc": {
       "pl": "Początek tury: nakłada 1 [Enhancement] na 2 innych sojuszników z najmniejszym SP\nna czas tej walki zyskuje 1 Slot za każdym razem, gdy sojusznik zostaje pokonany",
@@ -169,10 +157,9 @@
       "origin": "ai"
     },
     "dataList[id=9101601].name": {
-      "pl": "Dead Rabbits Boss?",
+      "pl": "Szef Dead Rabbits?",
       "kr_sha256": "13d47563af1f5367314cd66eb9eab2fcd4f09c84f40070ea76dcb5efb2afebca",
-      "en_sha256": "a8267518da3ea86f89eb981f1fd09dce71a6b4cbd156cc293ee870491c58e239",
-      "origin": "ai"
+      "en_sha256": "a8267518da3ea86f89eb981f1fd09dce71a6b4cbd156cc293ee870491c58e239"
     },
     "dataList[id=9101604].desc": {
       "pl": "gdy wróg pokonuje sojusznika, zyskuje 1 [Enhancement] i 1 [Agility] w następnej turze (do 3 razy na turę)",
@@ -181,10 +168,9 @@
       "origin": "ai"
     },
     "dataList[id=9101604].name": {
-      "pl": "Useless Fools...",
+      "pl": "Bezużyteczni…",
       "kr_sha256": "6e605ea3f9f4f1a159830ea97f7b7cb6c97c087250149ba015a29043ead364e3",
-      "en_sha256": "72a3a2156d749208be061589a7476d5cbffa23e1a545dd7d77ae17fae6ca40b7",
-      "origin": "ai"
+      "en_sha256": "72a3a2156d749208be061589a7476d5cbffa23e1a545dd7d77ae17fae6ca40b7"
     },
     "dataList[id=9101605].desc": {
       "pl": "przy trafieniu zadaje dodatkowe obrażenia Przebijające równe 50% zadanych obrażeń",
@@ -193,10 +179,9 @@
       "origin": "ai"
     },
     "dataList[id=9101605].name": {
-      "pl": "Spiked Bat",
+      "pl": "Kolczasty kij",
       "kr_sha256": "7d6aa76bb7108698211e34a7aa81d1815dc6c531634bfe388c6a1ad9ae5dbaff",
-      "en_sha256": "3c0b0f0245bd60224b7462caebf669bed83524c87a633fb8da540aff4ad9c40b",
-      "origin": "ai"
+      "en_sha256": "3c0b0f0245bd60224b7462caebf669bed83524c87a633fb8da540aff4ad9c40b"
     }
   }
 }

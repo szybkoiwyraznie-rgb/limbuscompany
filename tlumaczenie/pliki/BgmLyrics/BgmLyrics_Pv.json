@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=10].content": {
-      "pl": "Połknęliśmy czas\\nCofajmy",
+      "pl": "Połknęliśmy czas\nCofajmy",
       "kr_sha256": "8f039212a0b1fe9aef3d95d1e94d8a5112b02b0ede5695df073c12d4692319b8",
       "en_sha256": "1e89158b4fdd05f06c43a6939bb9c834db0d9f0520fb6e5d878c319f7c42dbc8",
       "origin": "ai"
     },
     "dataList[id=11].content": {
-      "pl": "Zawodźcie\\nJeśli chciałeś, żebym żył",
+      "pl": "Zawodźcie\nJeśli chciałeś, żebym żył",
       "kr_sha256": "d298fc3374d420edfd1173fdc16c6efeb156e47991f90b86b0aaf4d5f9869230",
       "en_sha256": "7c6baf561e8a97620be4f2fcf75f4194ad20cd591966bb98a8d126dced635c9d",
       "origin": "ai"
@@ -25,25 +25,25 @@
       "origin": "ai"
     },
     "dataList[id=13].content": {
-      "pl": "Jeśli chciałeś, byśmy udawali\\nludzi cywilizowanego społeczeństwa",
+      "pl": "Jeśli chciałeś, byśmy udawali\nludzi cywilizowanego społeczeństwa",
       "kr_sha256": "9426ba1acabec7bdc3d053c753b13c6a7ad1724828819fa4b3f034cb490f4b71",
       "en_sha256": "6d5942eb7ae7d4c459dd9844e4b5bc82bac50c432c23108d2105d3599a925cc2",
       "origin": "ai"
     },
     "dataList[id=14].content": {
-      "pl": "W każdej pętli, w której umieramy\\n(w każdej pętli, w której umieramy)",
+      "pl": "W każdej pętli, w której umieramy\n(w każdej pętli, w której umieramy)",
       "kr_sha256": "060473b7333c63c223d814f46da55d3f13d54e3a67c1d9af9c90d1d1960a5351",
       "en_sha256": "bba7ca75fcf4cd0d3d8f168f56724e8b3944b647f69b8b55b2c38dbbda7609bc",
       "origin": "ai"
     },
     "dataList[id=15].content": {
-      "pl": "Sprawiedliwość w moim wnętrzu,\\nhonor, który mnie broni,\\nusprawiedliwia mój grzech",
+      "pl": "Sprawiedliwość w moim wnętrzu,\nhonor, który mnie broni,\nusprawiedliwia mój grzech",
       "kr_sha256": "f74581f8afc3c1c0c4fd0b0b09c76552443c825425e9a36b093cb9cf432a5428",
       "en_sha256": "4ca093e9d24c7f7542d1c1d8faa5c260f5ba3135ac3e98ba0d296043a58db949",
       "origin": "ai"
     },
     "dataList[id=16].content": {
-      "pl": "Zawodźcie\\nCzemu śmierć przerywa mą torturę?",
+      "pl": "Zawodźcie\nCzemu śmierć przerywa mą torturę?",
       "kr_sha256": "f857adccd00c8d22648280809814f3bd3026e4625839aef9945e79cc9f72d5ff",
       "en_sha256": "db39a930d5a063065ec92214563ac6b09a9428a021839c8826d4349fb55e3a39",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=18].content": {
-      "pl": "Czemu korona chwały\\nspada na najokrutniejszych?",
+      "pl": "Czemu korona chwały\nspada na najokrutniejszych?",
       "kr_sha256": "6807e9145af2081fba15e7727211901d5a55ecdcaddd17bac1eb860e04e66727",
       "en_sha256": "9b46dd5c29b4b053bc2a98f32fc907465929b4f0991dad1687443f8672ac567a",
       "origin": "ai"
     },
     "dataList[id=19].content": {
-      "pl": "W tym piekle\\n(w piekle)",
+      "pl": "W tym piekle\n(w piekle)",
       "kr_sha256": "bf7ba01ce542dfb215b98f469e26e5370b7ce12b3398625b30b4df956f6dec10",
       "en_sha256": "cc5b8def3d0758075d57f24df95d7597c50834f6b0205668ade51ca653618c57",
       "origin": "ai"
@@ -109,13 +109,13 @@
       "origin": "ai"
     },
     "dataList[id=6].content": {
-      "pl": "Przyjaciela żałujących\\n— zakazany owoc",
+      "pl": "Przyjaciela żałujących\n— zakazany owoc",
       "kr_sha256": "2c7a06e125bd95ca3cffaa58710c9079e6bd9cbecdfdd7381cc2c65fe5cfc5ae",
       "en_sha256": "0eca07af5bfa39d1c3d509d701a0eb580616e18e0af9f57cf90ee94372ba80e4",
       "origin": "ai"
     },
     "dataList[id=7].content": {
-      "pl": "Odgryzam skórkę\\nŻując jego czuły miąższ",
+      "pl": "Odgryzam skórkę\nŻując jego czuły miąższ",
       "kr_sha256": "94bda0dda9f900d2fd2dc56843ec0b2a2372a490077ddef671364bd4391c161d",
       "en_sha256": "53de17aff7409414b8797028ca2e165da2f21ebd47d8d6586a01a2238efc5e75",
       "origin": "ai"

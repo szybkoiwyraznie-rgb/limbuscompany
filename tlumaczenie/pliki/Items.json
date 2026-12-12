@@ -847,13 +847,13 @@
       "origin": "ai"
     },
     "dataList[id=12004].flavor": {
-      "pl": "Uniwersalny odłamek, służący do Synchronizacji Tożsamości i Splotu Nici E.G.O niezależnie od Grzesznika.\nNie da się nim jednak wydobyć Tożsamości ani E.G.O, choćby zgromadzić ich całe stosy.\n„Odłamki te są owocem badań nad wszechprzemiennością Złotych Gałęzi; można nimi napełnić każde wyobrażenie czy świat lustra. Co? Ekstrakcja? Oczywiście, że nie. Skoro nadaje się do napełnienia każdego świata, to znaczy, że nie mógł powstać *dla* żadnego konkretnego świata, prawda? - Naczelny Badacz, Obserwatorium Światów Lustra, Dział LCA”",
+      "pl": "Uniwersalny odłamek, służący do Synchronizacji Tożsamości i Interpretacji Anomalii E.G.O niezależnie od Grzesznika.\nNie da się nim jednak wydobyć Tożsamości ani E.G.O, choćby zgromadzić ich całe stosy.\n„Odłamki te są owocem badań nad wszechprzemiennością Złotych Gałęzi; można nimi napełnić każde wyobrażenie czy świat lustra. Co? Ekstrakcja? Oczywiście, że nie. Skoro nadaje się do napełnienia każdego świata, to znaczy, że nie mógł powstać *dla* żadnego konkretnego świata, prawda? - Naczelny Badacz, Obserwatorium Światów Lustra, Dział LCA”",
       "kr_sha256": "8d501c0b265d2ca20120caffce69353c304dc7d55d72e8738d846f264d398e27",
       "en_sha256": "3ff8e4f5186d61a56537db9e5ea07a32ed82247cabd98b91730f25a9e87d82a7",
       "origin": "ai"
     },
     "dataList[id=12004].name": {
-      "pl": "Odłamek Sezonu 4 wyłącznie do Synchronizacji i Splotu Nici (Uniwersalny)",
+      "pl": "Odłamek Sezonu 4 wyłącznie do Synchronizacji i Interpretacji Anomalii (Uniwersalny)",
       "kr_sha256": "994360cec6f11cf5293bd3c4a4b5471bb830923b373ce933a378ea503b5d7632",
       "en_sha256": "b636f76633e29cc333f636c040c3ccbf00665e1774cd9528810f4c67192aca25",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "origin": "ai"
     },
     "dataList[id=20013].name": {
-      "pl": "Przepełniona Żalem Pochwa",
+      "pl": "Pochwa przesiąknięta żalem",
       "kr_sha256": "a30d9388099df92d4edaa2460724f923de5b1dd44d8a82e7dda0a004e90cfadb",
       "en_sha256": "23ad219109ccf471ef97c8241cbe58354feae94d67c883f8f3e428fe2eed68cc",
       "origin": "ai"
@@ -1051,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[id=20024].desc": {
-      "pl": "Służy do zakupu różnorodnych nagród w oknie wymiany.\n\n<color=#a16a3b>Rozmaite drobne, poukładane byle jak dokumenty o LCB, Wypaczeniach i Peccatula — spisane pod nadzorem LCE. Notatki z testów, eksperymentów i badań, gdzie się da.\n\n„Porządkowanie danych to nie zadanie badacza. To obowiązki asystenta.”</color>",
+      "pl": "Służy do zakupu różnorodnych nagród w oknie wymiany.\n\n<color=#a16a3b>Rozmaite drobne, poukładane byle jak dokumenty o LCB, Zniekształceniach i Peccatula — spisane pod nadzorem LCE. Notatki z testów, eksperymentów i badań, gdzie się da.\n\n„Porządkowanie danych to nie zadanie badacza. To obowiązki asystenta.”</color>",
       "kr_sha256": "4d488da027fd69f51e73b16effc8870f2b3bd4b530034cef6103fdaf32266afa",
       "en_sha256": "7b0c81a7b66687cc793fed21d1e4f1378a4ed72d98a2f236f3874a85cdbc9a24",
       "origin": "ai"
@@ -1063,7 +1063,7 @@
       "origin": "ai"
     },
     "dataList[id=20025].desc": {
-      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Zgromadzonych Danych.\n\n<color=#a16a3b>Poufne dane zebrane osobiście przez Hohenheima, dostępne do wglądu wyłącznie dla asystentów badawczych LCE. Od osobistych informacji Grzeszników Limbus Company (urodziny, pochodzenie i inne) po pogłębione analizy Abnormalności i Wypaczeń przechowywanych w LCE — zapisane niczego nie pomijając.\n\n„Dane same w sobie nic nie znaczą. Ważne jest to, co się z czym łączy, kiedy się to ujawni i jak się tego użyje. Dopiero wtedy dane stają się informacją o wartości.” - Któryś z oficerów LCA</color>",
+      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Zgromadzonych Danych.\n\n<color=#a16a3b>Poufne dane zebrane osobiście przez Hohenheima, dostępne do wglądu wyłącznie dla asystentów badawczych LCE. Od osobistych informacji Grzeszników Limbus Company (urodziny, pochodzenie i inne) po pogłębione analizy Anomalii i Zniekształceń przechowywanych w LCE — zapisane niczego nie pomijając.\n\n„Dane same w sobie nic nie znaczą. Ważne jest to, co się z czym łączy, kiedy się to ujawni i jak się tego użyje. Dopiero wtedy dane stają się informacją o wartości.” - Któryś z oficerów LCA</color>",
       "kr_sha256": "517611953716b4b88948e0f77f34269190b9283bec949ada3d59efd3f1fa7867",
       "en_sha256": "c78d1410fe50c4dd32c29d896c26a853a8b7fe09b9b3f15dce0bd6f898549e0b",
       "origin": "ai"
@@ -1111,8 +1111,8 @@
       "origin": "ai"
     },
     "dataList[id=20035].desc": {
-      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Wstępów do Zhi, Yong, Ren.\n\n<color=#a16a3b>Zwój napełniony ezoteryczną wiedzą. Pozwala czytelnikom błyskawicznie wchłaniać treść, mądrość czy techniki, ignorując podstawy, które powinny wyprzedzać naukę. Nikt jeszcze nie wie, czy punktem osobliwym jest sam papier, czy litery, czy tusz, który je tworzy. Tym, co pożądają Tajnego Zwoju, mało obchodzi jego zasada czy metoda. Lecz pamiętaj: jedzenie połknięte w pośpiechu odbija się i wywraca. Strzeż się zawsze własnych możliwości. - Pewien Mistrz</color>",
-      "kr_sha256": "d654429a21415feedc71fe7e3b434734935902240e19e096a3acbee30a3ce70e",
+      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Wstępów do Zhi, Yong, Ren.\n\n<color=#a16a3b>Zwój napełniony wiedzą przekazywaną w sekrecie. Pozwala czytelnikowi, z pominięciem podstaw, błyskawicznie przyswoić pożądaną wiedzę i umiejętności. Nikt jeszcze nie wie, czy osobliwość tkwi w samym zwoju, w tych znakach, czy w tuszu, którym je zapisano. Dla tych, co pożądają Tajnego Zwoju, zasada i metoda nie mają znaczenia. Lecz jedzenie połknięte w pośpiechu staje w gardle i wraca — taki porządek rzeczy. Zawsze strzeż się tego, co ponad twoją miarę. - Pewien Mistrz</color>",
+      "kr_sha256": "55edbaa3bdc4496a71b5495f02aa14c3962a271af0f5d60f7868f0ad8f4712ca",
       "en_sha256": "522a6dcb94a4db1f0d6f10947dcbdd8d4b32820e5155a4d8cc37230f7f542de6",
       "origin": "ai"
     },
@@ -1123,25 +1123,25 @@
       "origin": "ai"
     },
     "dataList[id=20036].desc": {
-      "pl": "Służy do zakupu różnorodnych nagród w oknie wymiany.\n\n<color=#a16a3b>Odrywki ciała Morskiego Koszmaru, pobrane do badań. Przez złowieszcze, rozlewające się błękitne światło ledwo dochodzi szum spokojnych fal.</color>",
+      "pl": "Służy do zakupu różnorodnych nagród w oknie wymiany.\n\n<color=#a16a3b>Odrywki ciała Sea Terror, pobrane do badań. Przez złowieszcze, rozlewające się błękitne światło ledwo dochodzi szum spokojnych fal.</color>",
       "kr_sha256": "304d49376690146bfe86689846e9555d6e1d05bf8bfa3f24f738c27b239291b2",
       "en_sha256": "79bfdb2fb1f858ea0e641fb528378a2ae3166f8583fbc1d0fe330cfc04ccf64d",
       "origin": "ai"
     },
     "dataList[id=20036].name": {
-      "pl": "Próbka Morskiego Koszmaru",
+      "pl": "Próbka Sea Terror",
       "kr_sha256": "896df209071bceeab6447ee62c6af8ad194a6cedf6cce1d33a04b6ebcec85996",
       "en_sha256": "87aaa8fb54636b3fbac9a96428c02e7a51d98937bdc36c5573ceacaaf8fe4906",
       "origin": "ai"
     },
     "dataList[id=20037].desc": {
-      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Próbek Morskiego Koszmaru.\n\n<color=#a16a3b>Okaz Morskiego Koszmaru, pobrany do badań. W dłoni, co rozcięła życie, na które jej właściciel kiedyś patrzył z bojaźnią, nie było zawahania. Głębić niegasnące światło trzeba, by ewoluować. To nieunikniony krok.</color>",
+      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Próbek Sea Terror.\n\n<color=#a16a3b>Okaz Sea Terror, pobrany do badań. W dłoni, co rozcięła życie, na które jej właściciel kiedyś patrzył z bojaźnią, nie było zawahania. Głębić niegasnące światło trzeba, by ewoluować. To nieunikniony krok.</color>",
       "kr_sha256": "b8556e30f388ed10b40a8ddf53f4fbb5c8431e9d05ea4828a052b3bea359ad15",
       "en_sha256": "f6e587ed6a0b76248723866172279319ab1dc4ff57e2a84d5e0411393106132e",
       "origin": "ai"
     },
     "dataList[id=20037].name": {
-      "pl": "Świecąca Próbka Morskiego Koszmaru",
+      "pl": "Lśniąca Próbka Sea Terror",
       "kr_sha256": "3feb1627d669d12ed1e6c1f0c1caf8b80f5f071490cec19639ab95f8c7b94609",
       "en_sha256": "3f076d93cf98674f6a7ce11690889d72485a2ec735b265199ac1b7a4efbd628d",
       "origin": "ai"
@@ -1195,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=20047].desc": {
-      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Zdjęć.\n\n<color=#a16a3b>„Niesłychanie dużo zdjęć odzyskano. A, wiecie? Te zdjęcia, choć powstały z materii stworzonej przez Wypaczenie, wciąż istnieją. Niektóre produkty uboczne Wypaczenia znikają, gdy przypadek rozwiązano; inne — nie, nawet gdy wszystko się skończyło. Czy to z natury Wypaczenia wynika? To Wypaczenie chciało coś zapisywać i pamiętać… stąd zdjęcia… więc i ten produkt uboczny pozostał jak zapis, zgodnie z jego naturą? Co powoduje różnicę w takich cechach między Wypaczeniami — trzeba to zbadać. Pracując w LCD, pewnie się wkrótce dowiem. Współpracować z LCE nie chcę.”</color>",
+      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Zdjęć.\n\n<color=#a16a3b>„Niesłychanie dużo zdjęć odzyskano. A, wiecie? Te zdjęcia, choć powstały z materii stworzonej przez Zniekształcenie, wciąż istnieją. Niektóre produkty uboczne Zniekształcenia znikają, gdy przypadek rozwiązano; inne — nie, nawet gdy wszystko się skończyło. Czy to z natury Zniekształcenia wynika? To Zniekształcenie chciało coś zapisywać i pamiętać… stąd zdjęcia… więc i ten produkt uboczny pozostał jak zapis, zgodnie z jego naturą? Co powoduje różnicę w takich cechach między Zniekształceniami — trzeba to zbadać. Pracując w LCD, pewnie się wkrótce dowiem. Współpracować z LCE nie chcę.”</color>",
       "kr_sha256": "5ea4b59bef6636cef39a80970fd976ae82291b6265952fac0a75b5dd7e7d8d82",
       "en_sha256": "9aff98189e952843665fd144d7e3aebc37bf1b302e12099a917142a720184625",
       "origin": "ai"
@@ -1219,13 +1219,13 @@
       "origin": "ai"
     },
     "dataList[id=201].desc": {
-      "pl": "Służy do Synchronizacji Tożsamości oraz Splotu Nici E.G.O.",
+      "pl": "Służy do Synchronizacji Tożsamości oraz Interpretacji Anomalii E.G.O.",
       "kr_sha256": "1e8e287bb325fae7af3b6f40126a3da53cd97c94d4c4c81a8827b31507ae4e49",
       "en_sha256": "56c5cf7dd0f9751d364fd7c1dd6f2842b30958bbe85eca284dacc6ab96464014",
       "origin": "ai"
     },
     "dataList[id=201].flavor": {
-      "pl": "Nić — coś w rodzaju sznura, stworzonego, by spleść wszystkie możliwości w jedno.\nNasza firma wykorzystuje Nić na różne sposoby — do Synchronizacji Tożsamości czy Splotu Nici E.G.O — by lepiej ją zgłębić.",
+      "pl": "Nić — coś w rodzaju sznura, stworzonego, by spleść wszystkie możliwości w jedno.\nNasza firma wykorzystuje Nić na różne sposoby — do Synchronizacji Tożsamości czy Interpretacji Anomalii E.G.O — by lepiej ją zgłębić.",
       "kr_sha256": "d236f61d6b739f5d858f821f0ca14057b97e44ec33fc033131defa3b49a7b8f6",
       "en_sha256": "ea8b2b8367577d0eccd47b38717ebae4f31a79a34d5844718663c97bc41b3df4",
       "origin": "ai"
@@ -1417,37 +1417,37 @@
       "origin": "ai"
     },
     "dataList[id=233].desc": {
-      "pl": "Po użyciu podnosi Stopień Splotu Nici E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
+      "pl": "Po użyciu podnosi Stopień Interpretacji Anomalii E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi WAW lub niższej)",
       "kr_sha256": "238ed9330230b4fb38630385f8a251a245f77818b976c9a5da3ed1886a656edb",
       "en_sha256": "3b4ea9bd72c887bc92dd645bbfd8d6d89dd7b5e2ac80c5cfe51860e730113637",
       "origin": "ai"
     },
     "dataList[id=233].flavor": {
-      "pl": "Pierwszy moduł Splotu Nici E.G.O opracowany przez zespół badawczo-rozwojowy LCA.\nSplata drżące, lśniące nici z masą odłamków, przyspieszając Splot wybranego E.G.O do ustalonego poziomu.\nJeszcze nie wiadomo, ile tego nacisku serce zwane E.G.O znieść może, gdy tak lekkomyślnie Splata się te E.G.O zbudowane z Nienormalnych Psychomentów.",
+      "pl": "Pierwszy moduł Interpretacji Anomalii E.G.O opracowany przez zespół badawczo-rozwojowy LCA.\nSplata drżące, lśniące nici z masą odłamków, przyspieszając Splot wybranego E.G.O do ustalonego poziomu.\nJeszcze nie wiadomo, ile tego nacisku serce zwane E.G.O znieść może, gdy tak lekkomyślnie Splata się te E.G.O zbudowane z Nienormalnych Psychomentów.",
       "kr_sha256": "55012d59e493ca88f91cb3d00e3456de14294dc16a3fdbbfe424ebee56f9a144",
       "en_sha256": "e90c878fb5acb0c8c1e5a22cf4cff8fce8742cc2e5e5c8bfaaec1e67e25a6120",
       "origin": "ai"
     },
     "dataList[id=233].name": {
-      "pl": "Moduł Skoku — Splot Nici E.G.O [WAW]",
+      "pl": "Moduł Skoku — Interpretacja E.G.O [WAW]",
       "kr_sha256": "ae525314dd5d02ce24aa583cacd63efb59089beee386b1cf09a8e9778dcbbdd2",
       "en_sha256": "d42648611fa94dd000fc4f38bff347a8a972f730093960c7347ba6ca64b69e1d",
       "origin": "ai"
     },
     "dataList[id=234].desc": {
-      "pl": "Po użyciu podnosi Stopień Splotu Nici E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi HE lub niższej)",
+      "pl": "Po użyciu podnosi Stopień Interpretacji Anomalii E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi HE lub niższej)",
       "kr_sha256": "a9cda0e7518ea51a9bd660c716e6b5d8f51da900a202b7b769e3af6302b056b6",
       "en_sha256": "4c826d6eec7245c9bd7f2690d32064b24c14375390a2945ad5bc491f153b6b25",
       "origin": "ai"
     },
     "dataList[id=234].flavor": {
-      "pl": "Drugi moduł Splotu Nici E.G.O opracowany przez zespół badawczo-rozwojowy LCA.\nSplata drżące, lśniące nici z masą odłamków, przyspieszając Splot E.G.O rangi [HE] lub niższej do ustalonego poziomu.\nSplot nici z odłamkami daje formę. Ciepłe światło nici przypomina to, które kiedyś przez długi czas zalewało Miasto.",
+      "pl": "Drugi moduł Interpretacji Anomalii E.G.O opracowany przez zespół badawczo-rozwojowy LCA.\nSplata drżące, lśniące nici z masą odłamków, przyspieszając Splot E.G.O rangi [HE] lub niższej do ustalonego poziomu.\nSplot nici z odłamkami daje formę. Ciepłe światło nici przypomina to, które kiedyś przez długi czas zalewało Miasto.",
       "kr_sha256": "da826135225510451dd61c58bda29a4185a9b17693b8a297818c1c7ba7730ebf",
       "en_sha256": "f6fe25225ea047a781cbe356f98c2eb7b25e304ceea5468f152791723ce355fe",
       "origin": "ai"
     },
     "dataList[id=234].name": {
-      "pl": "Moduł Skoku — Splot Nici E.G.O [HE]",
+      "pl": "Moduł Skoku — Interpretacja E.G.O [HE]",
       "kr_sha256": "7c257fb2579306e0178c115cb67423ea4f84c0b4227651e4dcf689b7c924681a",
       "en_sha256": "9afc7ce7d0a72e942241b4035d93dc502719c6afabf66fc64b09c5267fd0587d",
       "origin": "ai"
@@ -1471,31 +1471,31 @@
       "origin": "ai"
     },
     "dataList[id=237].desc": {
-      "pl": "Po użyciu podnosi Stopień Splotu Nici E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi TETH lub niższej)",
+      "pl": "Po użyciu podnosi Stopień Interpretacji Anomalii E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi TETH lub niższej)",
       "kr_sha256": "eb507efa305910f8eb079d9046ad2bbbc1f90a7031ce9210b777ebdbbc82d57e",
       "en_sha256": "0a68ca2d16e68169fe8dc3699b217743e9e165bd5ebcb196e8285930fd6f2847",
       "origin": "ai"
     },
     "dataList[id=237].flavor": {
-      "pl": "Czwarty moduł Splotu Nici E.G.O opracowany przez zespół badawczo-rozwojowy LCA.\nSplata drżące, lśniące nici z masą odłamków, przyspieszając Splot E.G.O rangi [TETH] lub niższej do ustalonego poziomu.\nUbrania składają się z materiału, materiał jest tkany z nici. Te nici z kolei zwite są z jeszcze cieńszych włókien. Fraktal, czy jak to mówili? Czasem te powtarzające się wzory budzą we mnie dziwne déjà vu.\n\nCoś się powtarza.",
+      "pl": "Czwarty moduł Interpretacji Anomalii E.G.O opracowany przez zespół badawczo-rozwojowy LCA.\nSplata drżące, lśniące nici z masą odłamków, przyspieszając Splot E.G.O rangi [TETH] lub niższej do ustalonego poziomu.\nUbrania składają się z materiału, materiał jest tkany z nici. Te nici z kolei zwite są z jeszcze cieńszych włókien. Fraktal, czy jak to mówili? Czasem te powtarzające się wzory budzą we mnie dziwne déjà vu.\n\nCoś się powtarza.",
       "kr_sha256": "39c6bee7e5ad73bbe7e60ffa78becc99c835113ac23b76450025fb4e677223e2",
       "en_sha256": "df714f756f07f64682094b3ae1b4decace221e664ced81ea03b23fdc36190029",
       "origin": "ai"
     },
     "dataList[id=237].name": {
-      "pl": "Moduł Skoku — Splot Nici E.G.O [TETH]",
+      "pl": "Moduł Skoku — Interpretacja E.G.O [TETH]",
       "kr_sha256": "37be57bc379557d890040e4baae52aa38745339a23eeab310caad0065e5a7e53",
       "en_sha256": "ba07a2c6c6ac200c16264e2334cb58237ec0938f979247e8cc843d69ee356ce1",
       "origin": "ai"
     },
     "dataList[id=238].desc": {
-      "pl": "Po użyciu podnosi Stopień Splotu Nici E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi ZAYIN)\n\n<color=#a16a3b>Gwałtownie przyspiesza Splot E.G.O rangi [ZAYIN], splatając go z masą odłamków w krótkim czasie. „Skądinąd: gdy drgnie tutaj nić, kiedyś drgnie tamta… jak tu mówią, wszystko splecione jest nićmi, to czy rozszyfrowywanie czegoś nie jest rozplątywaniem nici. Co się stanie, gdy wszystkie nici, które mnie owijają, się rozplączą?”</color>",
+      "pl": "Po użyciu podnosi Stopień Interpretacji Anomalii E.G.O do 4. (Można stosować wyłącznie do E.G.O rangi ZAYIN)\n\n<color=#a16a3b>Gwałtownie przyspiesza Splot E.G.O rangi [ZAYIN], splatając go z masą odłamków w krótkim czasie. „Skądinąd: gdy drgnie tutaj nić, kiedyś drgnie tamta… jak tu mówią, wszystko splecione jest nićmi, to czy rozszyfrowywanie czegoś nie jest rozplątywaniem nici. Co się stanie, gdy wszystkie nici, które mnie owijają, się rozplączą?”</color>",
       "kr_sha256": "f7d53b9519a230ec43f02e33918cf8e29bc8cc2b9740357615a68cd775493e14",
       "en_sha256": "fd06410ac623e45edd19fcc4c80f36f3dbf89422dc9c99655d26b59b2d2716bf",
       "origin": "ai"
     },
     "dataList[id=238].name": {
-      "pl": "Moduł Skoku — Splot Nici E.G.O [ZAYIN]",
+      "pl": "Moduł Skoku — Interpretacja E.G.O [ZAYIN]",
       "kr_sha256": "9b25bb3747d57fa90f158a06411b5be47bf4d65479fec780ef1cb09e6687b206",
       "en_sha256": "f21f555053a9ddc80e21e2709011dcc6a29a8e66fd76548dc36eaf5934c379bc",
       "origin": "ai"
@@ -1519,7 +1519,7 @@
       "origin": "ai"
     },
     "dataList[id=30006].desc": {
-      "pl": "Służy w Lustrzanych Lochach.\n\n<color=#a16a3b>Blask gwiazd, który można zbierać dopóty, dopóki Lustro Nieśmiertelności pozostaje otwarte. Ludzie, choćby chcieli utkać nowe opowieści z Gwiezdnego Blasku, muszą zgarniać ten, który został na ziemi — gwiazd na niebie już nie ma.</color>",
+      "pl": "Służy w Lochach Lustra.\n\n<color=#a16a3b>Blask gwiazd, który można zbierać dopóty, dopóki Lustro Nieśmiertelności pozostaje otwarte. Ludzie, choćby chcieli utkać nowe opowieści z Gwiezdnego Blasku, muszą zgarniać ten, który został na ziemi — gwiazd na niebie już nie ma.</color>",
       "kr_sha256": "b420f5167d5b19b25fee628dbb8ba3d383a9b852d5ff2d6cacb6864b2a54405e",
       "en_sha256": "cfa546b0db107d5c7341b8fd46f4182a63a1eb1035189b4389af21ee8d604ca7",
       "origin": "ai"
@@ -1531,7 +1531,7 @@
       "origin": "ai"
     },
     "dataList[id=30007].desc": {
-      "pl": "Służy w Lustrzanych Lochach.\n\n<color=#a16a3b>Gwiezdny Blask, który można zbierać tylko przez ulotny czas. Wzrok uniesiony ku gwiazdom. Gwiazdy, które patrzyły, spadają, czekając na żniwiarza. Zebrane gwiazdy łączone są siłą — muszą lśnić, by rodziły nowe opowieści.</color>",
+      "pl": "Służy w Lochach Lustra.\n\n<color=#a16a3b>Gwiezdny Blask, który można zbierać tylko przez ulotny czas. Wzrok uniesiony ku gwiazdom. Gwiazdy, które patrzyły, spadają, czekając na żniwiarza. Zebrane gwiazdy łączone są siłą — muszą lśnić, by rodziły nowe opowieści.</color>",
       "kr_sha256": "06383d0cce3fd6d6aae1fa3f5af1b627b890cb0ed6b44fbe2a9920273570311d",
       "en_sha256": "93f054bcc2b58c9c1c0b440e4c33e1c5e9fa3d3098080e16deb20df5e3fbb3c4",
       "origin": "ai"
@@ -1543,7 +1543,7 @@
       "origin": "ai"
     },
     "dataList[id=30008].desc": {
-      "pl": "Służy w Lustrzanych Lochach.\n\n<color=#a16a3b>Gwiezdny Blask, który można zbierać tylko przez ulotny czas. Zebrany odłamka po odłamku, w końcu znów się rozprasza. Nikt nie wie, jak długo będzie się powtarzać ten cykl migotania i znikania. Mimo to znów gromadzimy Gwiezdny Blask, jakby układać go w stos. I tak samo dobrze wiesz, że i ten Blask, który doszedł na szczyt, wkrótce zniknie — jak głaz toczący się za horyzont, staczający się ze wzgórza.</color>",
+      "pl": "Służy w Lochach Lustra.\n\n<color=#a16a3b>Gwiezdny Blask, który można zbierać tylko przez ulotny czas. Zebrany odłamka po odłamku, w końcu znów się rozprasza. Nikt nie wie, jak długo będzie się powtarzać ten cykl migotania i znikania. Mimo to znów gromadzimy Gwiezdny Blask, jakby układać go w stos. I tak samo dobrze wiesz, że i ten Blask, który doszedł na szczyt, wkrótce zniknie — jak głaz toczący się za horyzont, staczający się ze wzgórza.</color>",
       "kr_sha256": "13dce2e3a0c8cfdd28415c4dee0fdb074dfdd3fa6c7197c71a3c89959464b9f2",
       "en_sha256": "145a8dc584514337c5c2e44021c39a46cbdbe32b705206a68dbc205fab6890da",
       "origin": "ai"

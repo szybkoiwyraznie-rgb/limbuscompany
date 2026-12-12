@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoiSword_LowMorale].name": {
-      "pl": "Rozwinięte Wspomnienia",
+      "pl": "Wywołane wspomnienia",
       "kr_sha256": "8480cf96fd019c784520535cd67ac94e2c378eaef17568843a3e2a84ba8ffe8e",
       "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoiSword_Panic].name": {
-      "pl": "Rozwinięte Wspomnienia",
+      "pl": "Wywołane wspomnienia",
       "kr_sha256": "8480cf96fd019c784520535cd67ac94e2c378eaef17568843a3e2a84ba8ffe8e",
       "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoiSwordsmanshipMany].name": {
-      "pl": "Rodzima Postawa Bojowa - Polowanie na Tygrysa",
+      "pl": "Rodzima Postawa Bojowa - Polowanie na tygrysa",
       "kr_sha256": "27ba5f9146ff0d2a04b63787f59e0a2b27e5e5997e65c1aeece629820a24f383",
       "en_sha256": "88a5a4dbfeb86e63eb08e15de485f3b264c634a0c3ff42c26cfd154f9493eb7f",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoiSwordsmanshipOne].flavor": {
-      "pl": "W górach Dystryktu 19 Korporacji S żyją rozmaite bestie.\nSpośród nich niedźwiedź ma siłę i potęgę skał toczących się z urwiska — nie wolno dać się odepchnąć w pierwszym Starciu; trzeba ściąć go jednym ciosem.",
+      "pl": "W górach Dystryktu 19 S Corp. żyją rozmaite bestie.\nSpośród nich niedźwiedź ma siłę i potęgę skał toczących się z urwiska — nie wolno dać się odepchnąć w pierwszym Starciu; trzeba ściąć go jednym ciosem.",
       "kr_sha256": "402da2dad40d5417662a0c6951ca3048554c9b8178aafc42b164803d89baac22",
       "en_sha256": "9230276a01725fef6f4a3db88f3eece68ec5b1c8124aad0f1dcd09c0158b97d3",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=DimensionalBagEzraDTwo].flavor": {
-      "pl": "„Ten ma w sobie osobliwość Korporacji G — Kulę! Działa tak: wzlatujesz, wciskasz przełącznik w powietrzu i dociskasz ciężarem grawitacji. Jak trafi porządnie, to boli... brutalnie.”",
+      "pl": "„Ten ma w sobie osobliwość G Corp. — Kulę! Działa tak: wzlatujesz, wciskasz przełącznik w powietrzu i dociskasz ciężarem grawitacji. Jak trafi porządnie, to boli... brutalnie.”",
       "kr_sha256": "59fd2c267571f422f157c4491722a8e0643b7107a9553e84656eedf8a705d992",
       "en_sha256": "b925cab4622ba4b2c65494b2e54672653f446e02ea9cd50e000baab78da7180d",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=LensmanNail].desc": {
-      "pl": "- Maks. stosów: 10\n- Na początku tury zyskuje 1 Spadek Poziomu Ataku za każde 2 Spętań (maks. 3)\n- Na początku tury zyskuje Krwawienie równe stosom\n- Przy Wyładowaniu Wstrząsu zyskuje Licznik Krwawienia równy stosom (1 raz na turę)\n- Na koniec tury zyskuje Spętań równych stosom w następnej turze (maks. 6), a wartość maleje o 1",
+      "pl": "- Maks. stosów: 10\n- Na początku tury zyskuje 1 Spadek Poziomu Ataku za każde 2 Spętań (maks. 3)\n- Na początku tury zyskuje Krwawienie równe stosom\n- Przy Wyładowaniu Drżenia zyskuje Licznik Krwawienia równy stosom (1 raz na turę)\n- Na koniec tury zyskuje Spętań równych stosom w następnej turze (maks. 6), a wartość maleje o 1",
       "kr_sha256": "1874cb3185c9261d244436e98e3b9e08956a07e240f21eacd0871a0bece11d9a",
       "en_sha256": "9eed03f2078d59584a1e00c1172b1888e19c9e006670664ff79d594ea26760c0",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=PhotoTransitionChoiCamera].desc": {
-      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1\n- <color=#ff6000><mark color=#ff000040><b><u>Na początku tury przy 0 stosów znika, a mapa się zmienia</u></b></mark></color>\n- Przy powrocie Im Gyeong-eopa, zależnie od jego aktualnej Rodzimej Postawy Bojowej, zyskuje lub traci Rodzimą Szermierkę [Sal] w liczbie tur spędzonych w odwrocie\n· Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia: zyskuje\n· Rodzima Postawa Bojowa - Polowanie na Tygrysa: traci",
+      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1\n- <color=#ff6000><mark color=#ff000040><b><u>Na początku tury przy 0 stosów znika, a mapa się zmienia</u></b></mark></color>\n- Przy powrocie Im Gyeong-eopa, zależnie od jego aktualnej Rodzimej Postawy Bojowej, zyskuje lub traci Rodzimą Szermierkę [Sal] w liczbie tur spędzonych w odwrocie\n· Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia: zyskuje\n· Rodzima Postawa Bojowa - Polowanie na tygrysa: traci",
       "kr_sha256": "8255ac41087f68776cc1206256edc78a48fdfd7373194eff6eb76c9ed9097a5c",
       "en_sha256": "f5749a17846e6b8bb471eff867d48a61afe5cba26ca1d3302c6fe823405fd497",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=PhotoTransitionChoi].desc": {
-      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1\n- <color=#ff6000><mark color=#ff000040><b><u>Na początku tury przy 0 stosów wycofuje się, a mapa się zmienia</u></b></mark></color>\n- Przy powrocie na pole, zależnie od aktualnej Rodzimej Postawy Bojowej, zyskuje lub traci Rodzimą Szermierkę [Sal] w liczbie tur spędzonych w odwrocie\n· Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia: zyskuje\n· Rodzima Postawa Bojowa - Polowanie na Tygrysa: traci",
+      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1\n- <color=#ff6000><mark color=#ff000040><b><u>Na początku tury przy 0 stosów wycofuje się, a mapa się zmienia</u></b></mark></color>\n- Przy powrocie na pole, zależnie od aktualnej Rodzimej Postawy Bojowej, zyskuje lub traci Rodzimą Szermierkę [Sal] w liczbie tur spędzonych w odwrocie\n· Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia: zyskuje\n· Rodzima Postawa Bojowa - Polowanie na tygrysa: traci",
       "kr_sha256": "6961ae66ff4a46f8502331936fb6b9c3a36e08c39c57d69dc9aa0c01c420f560",
       "en_sha256": "bf5cb47582f8b6d86cfb25cd0e0c5f38c7905cf2a6650837a63df6b123be68db",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=PhotoTransition].desc": {
-      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1. Jeżeli na początku tury wartość wynosi 0, określone jednostki i buffy się zmieniają\n(przy Oszołomieniu wychodzi z Oszołomienia)\n\n- Po wywołaniu powyższego efektu stosy Przełączania Wspomnień wracają do wartości bazowej",
+      "pl": "- Wartość bazowa: 3\n- Na koniec tury maleje o 1. Jeżeli na początku tury wartość wynosi 0, określone jednostki i buffy się zmieniają\n(przy Przełamaniu wychodzi z Przełamania)\n\n- Po wywołaniu powyższego efektu stosy Przełączania Wspomnień wracają do wartości bazowej",
       "kr_sha256": "b2e6e44fcd399bfc0de4377948a17bd3fff1ae9b16f5e1ea88e8f5f21075c625",
       "en_sha256": "cd28719bf3bbcb447ae38ecb1271c7ee314313a96c7b4731d8f16b1cdf9e7024",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=RegretSCorp].name": {
-      "pl": "Kolące w Skroniach Wspomnienie",
+      "pl": "Rozsadzające głowę wspomnienie",
       "kr_sha256": "a67f56db35c211bd29b4e1a6526398671738f7b9b6c1d83216377e5fc0f8c2cf",
       "en_sha256": "97903d57dc6ac6fd13a0c710ca5663cf3784556258c43d09d8f17d83f303cf03",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=TiedWithRope].desc": {
-      "pl": "- Wartość bazowa: 1\n- Szybkość zostaje zablokowana na 1\n- Gdy nałożone przez tę jednostkę Skucie wygaśnie lub gdy nałożyciel (łowca) ginie albo zostaje oszołomiony, buff znika\n- Jeżeli cel ze Skuciem ginie w tej turze, buff „Przygotowania Konwoju” znika",
+      "pl": "- Wartość bazowa: 1\n- Szybkość zostaje zablokowana na 1\n- Gdy nałożone przez tę jednostkę Skucie wygaśnie lub gdy nałożyciel (łowca) ginie albo zostaje przełamany, buff znika\n- Jeżeli cel ze Skuciem ginie w tej turze, buff „Przygotowania Konwoju” znika",
       "kr_sha256": "78dbbe4025b38669abc67b987074f5f9772cab4fb517066e1d48e5903649d8e0",
       "en_sha256": "b817c0b0ff84f7ae45c013e76349ed44d413a73816dde33d25d8f1f9279e8881",
       "origin": "ai"

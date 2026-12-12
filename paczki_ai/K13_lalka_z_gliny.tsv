@@ -1,0 +1,5 @@
+# K13 — 종말 토우 = Lalka z Gliny Zagłady, 종말의 달력 = Kalendarz Zagłady (jak nazwy jednostek w Enemies/AbnormalityGuides). Zastępuje angielskie Clay Doll / Doomsday Calendar w opisach pasywek i umiejętności (E-103).
+# Kolumny: zakres (* / =KR / fragment KR / @plik) / wzorzec regex / zamiana / uwaga.
+*	po pokonaniu wszystkich Clay Dollów	po pokonaniu wszystkich Lalek z Gliny Zagłady	종말 토우를 전부 잡으면
+*	za każdego innego żywego Doomsday Clay Doll	za każdą inną żywą Lalkę z Gliny Zagłady	자신을 제외한 살아있는 종말 토우 1명당
+*	razem z Doomsday Calendar	razem z Kalendarzem Zagłady	종말 달력

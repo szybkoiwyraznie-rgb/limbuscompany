@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "files_read": 78,
+  "items_seen": 71361,
+  "translated_items": 16306,
+  "inherited_repeats": 6756,
+  "untranslated_items": 35680,
+  "addresses_updated": 24534,
+  "story_glossary_updated": 197,
+  "view_glossary_updated": 0,
+  "skipped_human_existing": 0,
+  "replaced_ai": 12770,
+  "error_count": 0,
+  "warning_count": 2,
+  "errors": [],
+  "warnings": [
+    {
+      "file": "PL/widoki/02_tozsamosc_12_Gregor_a.md",
+      "item": 153,
+      "detail": "przekroczono limit 40 znaków (43)"
+    },
+    {
+      "file": "PL/widoki/07_rozdzialy_etapy_i_zdolnosci_dantego_a.md",
+      "item": 1110,
+      "detail": "StageChapterText.json: zmienił się tekst źródłowy w nowszym buildzie — element pominięty, użyj pakietu przyrostowego"
+    }
+  ]
+}

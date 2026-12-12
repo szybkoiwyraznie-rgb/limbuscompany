@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2211].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -1489,7 +1489,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2224].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -1753,7 +1753,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2224].texts[#2].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -2101,7 +2101,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2228].texts[#4].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -2173,7 +2173,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2230].texts[#0].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2185,7 +2185,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2230].texts[#1].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2839,7 +2839,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2244].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -2893,7 +2893,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2246].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -2905,7 +2905,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2247].texts[#0].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2917,7 +2917,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2247].texts[#1].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2929,7 +2929,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2247].texts[#2].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2995,7 +2995,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2248].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3031,7 +3031,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2249].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3067,7 +3067,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2250].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3097,7 +3097,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2251].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3133,7 +3133,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2252].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3181,7 +3181,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2253].texts[#2].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3295,7 +3295,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2254].texts[#4].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3367,7 +3367,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2256].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3379,7 +3379,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2260].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3607,7 +3607,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2850].texts[#4].text": {
-      "pl": "Nie zdołają, ponieważ każdy w kolejce pragnie wejść jako pierwszy.\\nW związku z tym wspólnie umawiają się stworzyć regułę zwaną „kto pierwszy, ten lepszy”, i obdarzyć wynikającą kolejkę legitymizacją.",
+      "pl": "Nie zdołają, ponieważ każdy w kolejce pragnie wejść jako pierwszy.\nW związku z tym wspólnie umawiają się stworzyć regułę zwaną „kto pierwszy, ten lepszy”, i obdarzyć wynikającą kolejkę legitymizacją.",
       "kr_sha256": "3b565fabeb4432df82228c612821807f3ebe42acf7c418155000b37b8f59710b",
       "en_sha256": "5f801aba621e713f93d7ff0b5d54989985715f3f4a5ff6ea819643a4c4111e2a",
       "origin": "ai"
@@ -3661,7 +3661,7 @@
       "origin": "ai"
     },
     "dataList[key=D-PB-PALETTE].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3679,7 +3679,7 @@
       "origin": "ai"
     },
     "dataList[key=D-PB-PINKING].texts[#0].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -3691,7 +3691,7 @@
       "origin": "ai"
     },
     "dataList[key=D-PB-PINKING].texts[#1].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -4393,7 +4393,7 @@
       "origin": "ai"
     },
     "dataList[key=D20221803].texts[#0].text": {
-      "pl": "Niebieska farba. Ryōshū odwraca głowę, wyglądając niezadowolona. Może lazurowy odcień przypomniał jej błękitną poświatę Korytarza Pinky Nursefather.",
+      "pl": "Niebieska farba. Ryōshū odwraca głowę, wyglądając niezadowolona. Może lazurowy odcień przypomniał jej błękitną poświatę Korytarza Ojca Małego Palca.",
       "kr_sha256": "0db7dbf610e63cf320a3247470b46845f0e084ee1f40abf72d8f4f95def3a0f1",
       "en_sha256": "8b4dd0d8a0a93e11b2ed9a457e7884afcbfb50574be818b0a95a8b757a7710df",
       "origin": "ai"
@@ -4489,7 +4489,7 @@
       "origin": "ai"
     },
     "dataList[key=D20221806].texts[#0].text": {
-      "pl": "Niebieska farba. Ryōshū odwraca głowę, wyglądając niezadowolona. Może lazurowy odcień przypomniał jej błękitną poświatę Korytarza Pinky Nursefather.\\nAraya, z drugiej strony, dudni radośnie, gdy podchodzimy do niebieskiej farby. Może niebieski to jej ulubiony kolor.",
+      "pl": "Niebieska farba. Ryōshū odwraca głowę, wyglądając niezadowolona. Może lazurowy odcień przypomniał jej błękitną poświatę Korytarza Ojca Małego Palca.\nAraya, z drugiej strony, dudni radośnie, gdy podchodzimy do niebieskiej farby. Może niebieski to jej ulubiony kolor.",
       "kr_sha256": "d5425e67bb1bfe3450093d474a08e1abff4e8e74fdd4bc182e26db10f6168f0b",
       "en_sha256": "a519aaf94a961b7e37d5ae9b3da441f1fd46ba1a3f7f637a51cda7922865e60c",
       "origin": "ai"
@@ -4741,7 +4741,7 @@
       "origin": "ai"
     },
     "dataList[key=D20221901].texts[#4].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -4861,7 +4861,7 @@
       "origin": "ai"
     },
     "dataList[key=DDS701].texts[#3].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "7f2302c86d005fed4397eef4134c2c03eb6324268449f5cf97595e6307942c31",
       "origin": "ai"

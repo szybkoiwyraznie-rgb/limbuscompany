@@ -1,0 +1,118 @@
+# K11 — nazwy według zasad Właściciela (E-098): (a) tłumaczymy z KR, nie z EN; (b) KR fonetyczny zapis obcego słowa → zostaje obca forma; (c) KR znaczeniowy → polski.
+# Poprawia formy K10 i starsze formy AI (wpisy zostają origin: ai; korekta_ai.py nie czyta wpisów Tłumacza). 속성 = Atrybut (decyzja Właściciela).
+# Kolumny: zakres (* / =KR / fragment KR / @plik) / wzorzec regex / zamiana / uwaga.
+시테러	Morskiego Koszmaru	Sea Terror	(b) 시테러 fonetyczne; dopełniacz l.poj. nieodmienny
+시테러	Morskich Koszmarach	Sea Terrorach	(b)
+시테러	Morskimi Koszmarami	Sea Terrorami	(b)
+시테러	Morskich Koszmarów	Sea Terrorów	(b)
+시테러	Morskie Koszmary	Sea Terrory	(b)
+시테러	Morski Koszmar	Sea Terror	(b)
+빛나는 시테러	Świecąca Próbka	Lśniąca Próbka	빛나는 — jak UI/samouczek
+명흔	Piętn(o|a|ie|em) Głębin	Piętn\1 Morza Otchłani	(c) 명흔 = Piętno Morza Otchłani (jak 명흔 낙원)
+명흔	niweczący wpływ Nethersea Brand	niweczący wpływ Piętna Morza Otchłani	(c)
+명흔	toksyczność Nethersea Brand	toksyczność Piętna Morza Otchłani	(c)
+명흔	Seabornami i nethersea brand	Seabornami i Piętnem Morza Otchłani	(c)
+고요함	Od czasów Profound Silence	Od czasów Wielkiej Ciszy	(c) 고요함(대침묵)
+고요함	wywołał Profound Silence	wywołał Wielką Ciszę	(c)
+고요함	Gdy Profound Silence przyszedł i minął	Gdy Wielka Cisza przyszła i minęła	(c)
+대침묵	^Opowieść o latarnikach i The Profound Silence	Opowieść o latarnikach i Wielkiej Ciszy	(c)
+대침묵	^Opowieść o Stróżach Latarni i Głębokiej Ciszy - #3$	Opowieść o latarnikach i Wielkiej Ciszy — #3	(c) ujednolicenie tytułów 1–3
+조력자	Little Handy - Moduł Zewnętrznych Ulepszeń	Pomocnik - Zewnętrzne Urządzenie Wzmacniające	(c) 조력자 - 외장 강화 장치
+조력자	Little Handy - Moduł Pomocy Gospodarczej	Pomocnik - Moduł Pomocy Domowej	(c) 가사 보조 모듈
+조력자	Little Handy - Firmware Przyrostowego Ruchu	Pomocnik - Firmware Zwiększania Ruchu	(c)/(b) 운동 증량 펌웨어
+조력자	Little Handy - Mini Zestaw Odkażający	Pomocnik - Zestaw do Usuwania Plam	(c) 얼룩 제거 세트
+조력자	Little Handy - Moduł Przetrwania w Terenie	Pomocnik - Jednostka Przetrwania w Terenie	(c) 야외 생존 유닛 (유닛 = jednostka jak w całej grze)
+조력자	^Bierzemy tę z "Wilderness Survival Module"$	Bierzemy Pomocnika z Jednostką Przetrwania w Terenie.	ActionEvents-pilgrimage 129702
+조력자	^Bierzemy tę z "Housekeeping Assistant Module"$	Bierzemy Pomocnika z Modułem Pomocy Domowej.	
+조력자	^Bierzemy tę z "Incremental Motion Firmware"$	Bierzemy Pomocnika z Firmware Zwiększania Ruchu.	
+조력자	^Bierzemy tę z "Mini Decontamination Kit"$	Bierzemy Pomocnika z Zestawem do Usuwania Plam.	
+조력자	^Bierzemy tę z "External Upgrade Module"$	Bierzemy Pomocnika z Zewnętrznym Urządzeniem Wzmacniającym.	
+@ActionEvents-pilgrimage.json	Wykryto Wilderness Survival Module\.	Wykryto Jednostkę Przetrwania w Terenie.	
+@ActionEvents-pilgrimage.json	Wykryto Housekeeping Assistant Module\.	Wykryto Moduł Pomocy Domowej.	
+@ActionEvents-pilgrimage.json	Wykryto Incremental Motion Firmware\.	Wykryto Firmware Zwiększania Ruchu.	
+@ActionEvents-pilgrimage.json	Wykryto Mini Decontamination Kit\.	Wykryto Zestaw do Usuwania Plam.	
+@ActionEvents-pilgrimage.json	Wykryto External Upgrade Module\.	Wykryto Zewnętrzne Urządzenie Wzmacniające.	
+@ActionEvents-pilgrimage.json	jakby Mayors i dungeon głębin	jakby Mayors i Loch Umysłu	(c) 심상 던전 = Loch Umysłu
+@ActionEvents-pilgrimage.json	prosto z Workshop\.	prosto z Warsztatu.	(c) 공방 = Warsztat (Tłumacz)
+@ActionEvents-pilgrimage.json	tu jest napisane\.\.\. "Little Handy"\.	pod maszyną jest napisane... Pomocnik.	(c) 조력자
+*	podobna do "Hand of the Saint", którą przyniósł	podobna do Dłoni Świętego, którą przyniósł	(c) 성도의 손 = Dłoń Świętego (Enemies)
+*	efekty Hand of the Saint	efekty Dłoni Świętego	
+*	(uruchamia|Przełączam) Hand of the Saint	\1 Dłoń Świętego	
+*	Hand of the Saint jest	Dłoń Świętego jest	
+성도의 손	Ręki Świętego	Dłoni Świętego	ujednolicenie z Enemies
+성도의 손	Rękę Świętego	Dłoń Świętego	
+*	Mayors, the Yearning Flotsam	Mayors, Tęskniący Dryf	Enemies-pilgrimage
+@ActionEvents-pilgrimage.json	^Ostatni węzeł przed walką z bossem: Distorted Mayors\. 	Ostatni węzeł przed walką z Mayors, Tęskniącym Dryfem. 	KR 선망하여 표류하는 메이어스
+@Passives_Abnormality-pilgrimage.json	dezaktywuje passivkę Phototaxic Procession	dezaktywuje Pasywkę „Fototaktyczny Pochód”	주광성 행렬 = nazwa 129701
+@Passives_Abnormality-pilgrimage.json	tej passivki	tej Pasywki	
+@Passives_Abnormality-pilgrimage.json	\(„Before the compassion they believe in loses its worth\.”\)	„Zanim dobroć, w którą wierzą, straci wartość.”	nazwa skilla 129709
+@Passives_Abnormality-pilgrimage.json	2 jednostki „Shell Sea Runner”	2 jednostki „Biegacz Wybrzeża”	Enemies-pilgrimage
+@Passives_Abnormality-pilgrimage.json	mniej niż 3 jednostek Shell Sea Runner albo Deep Sea Slider	mniej niż 3 Biegaczy Wybrzeża albo Ślizgaczy Morskiej Niziny	
+@Passives_Abnormality-pilgrimage.json	jeżeli Nethersea Founder nie ma	jeżeli Założyciela Głębin nie ma	
+@Passives_Abnormality-pilgrimage.json	jeżeli Nethersea Spewer nie ma	jeżeli Wydzielacza Głębin nie ma	
+@Passives_Abnormality-pilgrimage.json	jeżeli Basin Sea Reaper nie ma	jeżeli Żniwiarza Morskiej Niecki nie ma	
+@Passives_Abnormality-pilgrimage.json	trafi Basin Sea Reaper, zmienia go	trafi Żniwiarza Morskiej Niecki, zmienia go	
+@Skills_Abnormality-pilgrimage.json	sojuszniczego Cultist of the Deep	sojuszniczego Wyznawcę Głębin	심해 신도
+=시본	^Zrodzony z Morza$	Seaborn	(b) 시본 fonetyczne
+*	Seaborns to istoty	Seaborni to istoty	(b) l.mn. jak „Seaborni”
+@ActionEvents-pilgrimage.json	Z ust Amiyi i Ireny — chyba to, co nazywają "finbeasts"\.	Według Amiyi i Ireny to chyba jedzenie nazywane łuskozwierzem.	(c) 린수 (鱗獸)
+@ActionEvents-walpu10.json	Dobry Workshop zapłaci	Dobry Warsztat zapłaci	(c) 공방
+@Passives_Assist	- Allas Workshop Gloves	- Rękawice Warsztatu Allas	알라스 공방 장갑
+@Passives_Assist	- Nester Workshop Hammer	- Młot Warsztatu Nester	네스터 공방 망치
+@Passives_Assist	- Screw Atelier Drill Hammer	- Młot Wiertniczy z Atelier Screw	스크류 아틀리에제 드릴 망치 (아틀리에 fonetyczne)
+@Passives_Assist	- Namir Workshop Gauntlets	- Rękawice Bojowe Warsztatu Namir	나미르 공방 건틀릿 (건틀릿 = rękawice bojowe, Tłumacz)
+@Passives_Assist	- YuRia Atelier Axe	- Topór Warsztatu YuRia	유리아 공방 도끼
+@ActionEvents.json	^Hell's Chicken Dungeon Renewal - Starting Point Choice$	Odnowienie Lochu Hell's Chicken — wybór punktu startowego	헬스치킨 fonetyczne (b); 던전 = loch (Tłumacz)
+던전 리뉴얼	Odnowienia Dungeonu	Odnowienia Lochu	던전 = loch (Tłumacz)
+던전 리뉴얼	Odnowienie Dungeonu	Odnowienie Lochu	
+스토리 던전	Start Dungeonu Fabularnego	Start Lochu Fabularnego	
+심상 던전	Dungeonu Głębin	Lochu Umysłu	(c) 심상 던전; 던전 = loch (Tłumacz)
+심상 던전	To Dungeon Głębin\.	To Loch Umysłu.	
+*	zwyczajnych Dungeonów Zwierciadlanych	zwyczajnych Lochów Lustra	거울 던전 = Lochy Lustra (Tłumacz)
+*	w Dungeonie Zwierciadlanym	w Lochach Lustra	
+*	«Dungeonami Zwierciadlanymi»	«Lochami Lustra»	
+*	w Mirror Dungeonach i Kolejach	w Lochach i na Kolejach	KR 던전과 철도
+*	w Mirror Dungeon(?:ach)?	w Lochach Lustra	
+=하모니	^Harmonia$	Harmony	(b) 하모니 fonetyczne
+@Passive_Ego.json	E\.G\.O „Harmonia"	E.G.O „Harmony”	(b)
+하모니 기타	Gitara Harmonia	Gitara Harmony	(b) 하모니 = nazwa; 기타 = zwykłe zapożyczenie → „gitara” (jak 던전 → loch u Tłumacza)
+하모닉스	^Harmoniki(\+*)$	Harmonics\1	(b) 하모닉스 fonetyczne
+겁화	»Kalpāgni«	»Ogień Kalpy«	(c) 겁화 (劫火)
+겁화	„Kalpāgni"	„Ogień Kalpy”	(c)
+=겁화	^Kalpāgni$	Ogień Kalpy	(c)
+파사	Zgniot Złych	Odparcie Zła	(c) 파사 (破邪), jak 파사현정 „Odeprzeć Zło”
+=무상	^Anitya$	Nietrwałość	(c) 무상 (無常)
+=낙뢰[落雷]	^Robienie Zamieszania$	Uderzenie Pioruna [落雷]	(c) 낙뢰 — błędne tłumaczenie
+*	„Battō Shisei” zostaje anulowane	„Postawa Dobycia” zostaje anulowana	(c) 발도 자세
+*	„Battō Shisei” jest wyposażone	„Postawa Dobycia” jest wyposażona	
+*	miała wyposażone „Battō Shisei”	miała wyposażoną „Postawę Dobycia”	
+*	wyposaża „Battō Shisei” w slotach Umiejętności i używa go	wyposaża „Postawę Dobycia” w slotach Umiejętności i używa jej	
+*	wyposaża „Battō Shisei”	wyposaża „Postawę Dobycia”	
+*	(używa|anulowania) „Battō Shisei”	\1 „Postawy Dobycia”	
+=발도 자세	^Battō Shisei$	Postawa Dobycia	
+*	^Battōjutsu \[Kurokumo\]$	Sztuka Dobycia [Kurokumo]	(c) 발도술[쿠로쿠모]
+*	i „Rend Space” -5	i „Cięcia Przestrzeni” -5	(c) 공간참 = Cięcie Przestrzeni (Skills_Enemy-schema 600207)
+*	w „Rend Space”	w „Cięcie Przestrzeni”	
+*	Technika przecinająca samoł przestrzeń\. Rend Space\.	Technika przecinająca przestrzeń. Cięcie Przestrzeni.	literówka „samoł”
+아비규환	Abikyōkan	Piekło na Ziemi	(c) 아비규환 (Tłumacz: „piekło na ziemi”)
+=아비규환.	^Jak Naraka z Avīci i Rauravy\. \(阿鼻叫喚\)$	Piekło na Ziemi.	
+=아비규환 [阿鼻叫喚]	^Jak Piekła Avīci i Raurava \[阿鼻叫喚\]$	Piekło na Ziemi [阿鼻叫喚]	
+*	::Imago	::Motyl	(c) 나생접::나비
+*	::Poczwarki	::Kokonu	(c) 나생접::고치
+*	::Poczwarka	::Kokon	
+=강인환	^Granulat Wytrwałości$	Bolus Wytrwałości	ujednolicenie 강인환
+*	o Afiniczności	o Atrybucie	속성 = Atrybut (decyzja Właściciela)
+*	odpowiadając(ego|ej) tej Afiniczności	odpowiadając\1 temu Atrybutowi	
+*	odpowiadając(ego|ej) (tej )?Afiniczności	odpowiadając\1 \2Atrybutowi	
+*	każdej z najmniej posiadanych Afiniczności	każdego z najmniej posiadanych Atrybutów	
+*	każdej Afiniczności	każdego Atrybutu	
+*	Wszystkie Afiniczności	Wszystkie Atrybuty	
+*	1 losowej innej Afiniczności	1 losowego innego Atrybutu	
+*	najmniej posiadanej Afiniczności E\.G\.O	najmniej posiadanego Atrybutu E.G.O	
+*	najmniej posiadanych Afiniczności E\.G\.O	najmniej posiadanych Atrybutów E.G.O	
+*	Afiniczność Cięcia	Atrybut Cięcia	참격 속성
+*	do wszystkich Odporności Afiniczności	do Odporności na wszystkie Atrybuty	모든 속성 내성
+@Passives_Abnormality-mr7.json	uruchamia się passivka „Time to Hunt[”"]	uruchamia się Pasywka „Czas na Łowy”	사냥 시간 = nazwa 137910
+@Passives_Abnormality-pilgrimage.json	uruchamia się passivka „Fate's Favored Child[”"]	uruchamia się Pasywka „Ulubione Dziecko Losu”	운명의 총아 = nazwa 128805
+*	Adept Kurokumo Henchwoman i Tired Kurokumo Henchwoman	Wprawna Członkini Klanu Kurokumo i Zmęczona Członkini Klanu Kurokumo	Enemies-ycgd 능숙한/나른한 흑운회 조직원
+*	\(łącznie <noparse>Determined</noparse> Kurokumo Henchmen i Tense Kurokumo Henchmen;	(łącznie Zdeterminowanych Członków Klanu Kurokumo i Spiętych Członków Klanu Kurokumo;	Enemies-ycgd 결연한/긴장한 흑운회 조직원

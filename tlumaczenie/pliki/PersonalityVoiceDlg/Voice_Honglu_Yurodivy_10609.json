@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10609_1].dlg": {
+      "pl": "Ugh… ojej.",
+      "kr_sha256": "31e6e17c8c3b1fe5ce8839b6b0a061a72363a4a1a0f24d9eecbd898979f795bd",
+      "en_sha256": "d5f3157c9f61195f4a70287dc8798ccf94231c0d539676092db7c3f9fda23b27"
+    },
     "dataList[id=battle_clear_10609_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10609_1].dlg": {
+      "pl": "Satysfakcjonująca robota. Hm~ To tutaj… jeśli tak zostawimy, potem ktoś złoży niekorzystne dla nas zeznania. Posprzątamy?",
+      "kr_sha256": "7e5f5cd6c5616c5c88148e621feb80923d37af791d43f2df8e7226212bd5ee0b",
+      "en_sha256": "d9f78f41efae6577f8fa8aa3dfb4d9a6d15af4c6bbb93779a01cab5a69ece260"
     },
     "dataList[id=battle_clear_ex_10609_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10609_1].dlg": {
+      "pl": "Ci, którzy sprzeciwiają się wielkiej sprawie, zostali skutecznie poskromieni! Hm… to może wyznaczymy następny cel.",
+      "kr_sha256": "2b3dc91c1d344ac6c4940567e705e2aeea0426adaed7846f5ddcb9ac1d775068",
+      "en_sha256": "a7ecb69690f080a60f0797969fe260165d7ddaf010b175f772b18c9cff9ef87c"
+    },
     "dataList[id=battle_dead_10609_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10609_1].dlg": {
+      "pl": "Ach… więc w końcu… i ja tak umilknę…",
+      "kr_sha256": "a8dec211a39667b70e554de70d083896cefffd17ac45c2828bafc0356f0e5b90",
+      "en_sha256": "bd22ecb5237d0c7534ab2b1caccbbeec37e3faea09071e845288cd0fcd6218fd"
     },
     "dataList[id=battle_defeat_10609_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10609_1].dlg": {
+      "pl": "No cóż… Nic się nie stało. Jurodiwi lepiej znają porażki niż zwycięstwa. Za to, by odnieść wielkie zwycięstwo, próbujemy uparcie, raz za razem!",
+      "kr_sha256": "bcd15475bcbc5fd5675fd2b08a0ba5551d704c3beaec8ca9f8059e03fb5574c0",
+      "en_sha256": "582e49ee601cba54426dfbd58d65ba51c62a4fe54d9856ec587b2fa04e7f98f9"
+    },
     "dataList[id=battle_endcommand_10609_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10609_1].dlg": {
+      "pl": "Obalmy ich własnoręcznie!",
+      "kr_sha256": "dfca55a70ac34af4fd91355dc09bdf094de96aaff72e1fba1b3cb7e809626292",
+      "en_sha256": "7143ca525e384741805bf09042a100bce57be44e5cce2399b0da9a4cb4ba610d"
     },
     "dataList[id=battle_enemy_break_10609_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10609_1].dlg": {
+      "pl": "Nie stawaj na drodze wielkiej sprawie~",
+      "kr_sha256": "d61ba538430910f8bd98be17ebaffba3d0f41d33ecc747bd56f5062e7e056021",
+      "en_sha256": "8940f88abe1eafef672813c27681adefab1fcca11e678e11c64ceee9db23c08c"
+    },
     "dataList[id=battle_kill_10609_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10609_1].dlg": {
+      "pl": "Odejdź spokojnie, dobrze?",
+      "kr_sha256": "b6b8560558efd4c36bcb31ec82171f4f75c840e6c9f74b870b4845eb5d99e729",
+      "en_sha256": "713637cf379c625604e036a26a3a9a1811a728dce02031a63b930f666ac9b3b0"
     },
     "dataList[id=battle_select_10609_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10609_1].dlg": {
+      "pl": "Coś pana zaciekawiło w tej sprawie?",
+      "kr_sha256": "98ce4ab543aad5d4126bbb9af49d7168796b0e2a15f0cbd2d86b8b0465eeeeac",
+      "en_sha256": "008048a34eda76af981c0b42d775f9aa23f83318c017c5f55cbff3e826c7fd2f"
+    },
     "dataList[id=battleentry_10609_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10609_1].dlg": {
+      "pl": "W sam środek sprawy.",
+      "kr_sha256": "82ab7dbd24c7b1036e6552688b3577163368541b15e81b68745e97084203ef0e",
+      "en_sha256": "3fb4686a62bf83c21b27c32c0620ec31ddf7b2a08f14ad3c2e7709bacb313846"
     },
     "dataList[id=choice_fail_n_10609_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10609_1].dlg": {
+      "pl": "Ojojoj… To nie to?",
+      "kr_sha256": "77c9c61fc2b989caf455e7891f2d3fbeadf7e148266790582b83f7d102dc3129",
+      "en_sha256": "25f499430f376014a8aaa6cf3dd206de9c2f51ef82b223f2bf418ac100b602c5"
+    },
     "dataList[id=choice_success_p_10609_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10609_2].dlg": {
+      "pl": "Przez tę soczewkę zawsze widać właściwą odpowiedź~",
+      "kr_sha256": "c7d1706d8f0ae52f2cd1722e4ff911f7f38185ab981c3e8a8c43c059017fa709",
+      "en_sha256": "a2e61f3f815be75c911c71d3493549b072e457fe04c70ca1e32cefdbb66d2217"
     },
     "dataList[id=formation_10609_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10609_1].dlg": {
+      "pl": "Hmm, idziemy?",
+      "kr_sha256": "23d42a041c63f3a8933941411338a4035a4bdefcb019fcbcab833f59e677f567",
+      "en_sha256": "c4eb5e06d7c86a06fefb3fad488942e3875298489b7caa524d270bc90a779f08"
+    },
     "dataList[id=gacksung_10609_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10609_1].dlg": {
+      "pl": "No to… uznajmy, że to ja jestem sprawcą… i powoli wyobraźmy sobie, co się tu wydarzyło…\nHi, hi, w końcu dojdziemy do prawdy, prawda?",
+      "kr_sha256": "be48fcdf6a45f6e5a19b42946aa8efcc84a45ac4df5859bcf556e1fdb4f748b7",
+      "en_sha256": "06267fd466350f2af858089053c72af80be27f7df9824ac1b211fca943f174a2"
     },
     "dataList[id=get_10609_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10609_1].dlg": {
+      "pl": "To tu doszło do morderstwa?\nHm~ Zostawić po sobie taką amatorszczyznę… Musiał się strasznie spieszyć, prawda?",
+      "kr_sha256": "972f4019d45c270a089f98e193df5e2aa5e6e652a8d0735fb7beb740a7569a76",
+      "en_sha256": "d7da772ff58f04acd9297bfc78ddb2ba50807409bcf8f72d05256746b525940a"
+    },
     "dataList[id=lobby_morning_10609_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10609_1].dlg": {
+      "pl": "Dzień dobry~ Powietrze na zewnątrz aż gryzie, prawda? W tej okolicy tak już chyba jest.",
+      "kr_sha256": "6de86f4e591cc5021ed12730ee6f0c333835b1e63307da82d7859207782c954c",
+      "en_sha256": "1d8793dd4e7f57c0bc89cfa7e8414a697fa1eb6f0d57789cf9aa33836ecb8bed"
     },
     "dataList[id=lobby_night_10609_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10609_1].dlg": {
+      "pl": "…Ach! To pan? Nocą trzeba chodzić tak, żeby było widać twarz~ Jeszcze by mi się pomyliło i wziąłbym pana za kogoś do redystrybucji. Ha, ha.",
+      "kr_sha256": "6bd8b2444758dd32f87faf5f358183d0afcf91695e84be1d3da2e8e87f9097ad",
+      "en_sha256": "9d4481110508958fdf40f2f2bb15f0a47da6ba6c32df2ffcc5c241540e5f50d2"
+    },
     "dataList[id=lobby_noon_10609_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10609_1].dlg": {
+      "pl": "To pora, kiedy słońce grzeje najcieplej. Świat jest skręcony śrubami nierówności, ale przynajmniej słońce świeci dla wszystkich po równo, nie uważa pan?",
+      "kr_sha256": "9211ff81a9a143d0c78ae1b579764ea56db238cb2f4c2b254b59d3c25e48e4f3",
+      "en_sha256": "ef701da021fba01baa0b000889075cca075c98d33c2be5a25ea6203b94298589"
     },
     "dataList[id=neglect_10609_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10609_1].dlg": {
+      "pl": "Mm~ Hm~ Ach, lizak się cały rozpuścił…",
+      "kr_sha256": "296e3d7af84f5ce76bb61f501c0ba97a491441146b6cd0a7dbd31608effec982",
+      "en_sha256": "72029277b050984eaa6a948f7a8df2606379678838cc7c07439c77c2be9d4554"
+    },
     "dataList[id=smalltalk_10609_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10609_1].dlg": {
+      "pl": "Jurodiwi rozeszli się już tak szeroko… Hm~ Gdyby nie ten szalik na szyi, chyba trudno byłoby się nawzajem rozpoznać.",
+      "kr_sha256": "313e356bb80522af13bd477d2de60c00dabe6c61a19df769c313a18268edd334",
+      "en_sha256": "dc2147d72bf6329bbebec97adf05771095f1b8571a77dcf615a1d7a0f5ff1097"
     },
     "dataList[id=smalltalk_10609_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10609_2].dlg": {
+      "pl": "Hm… Nie trzeba nas traktować jak czegoś skomplikowanego. Ludzi niezadowolonych z Gniazd i Skrzydeł jest w Mieście pełno, a spośród nich~ ci odrobinę bardziej skorzy do działania po prostu trafiają do Jurodiwych.",
+      "kr_sha256": "e245387ae41c02c662ce1592a5a8344f953d12823e3eb75b318ff5938239d2d6",
+      "en_sha256": "3446355e9353c30c13bc025bedac3c0f3d3b2e309425d3a0c22e847a8363b259"
+    },
     "dataList[id=smalltalk_10609_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10609_3].dlg": {
+      "pl": "Ten monokl wymyślił jeden z naszych, który dawniej pracował w Warsztacie. Wystarczy przekręcić dźwigienkę… i można dokładniej przyjrzeć się temu, co ciekawi!",
+      "kr_sha256": "746933258a8d9141686ce2cc32055c08fbc759bbf4f928c4e0c07f6f83005f85",
+      "en_sha256": "0dca6d95941d7373b14601d3e4b69b313e917c1e782126ffa215a61160261c49"
     },
     "dataList[id=smalltalk_10609_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10609_4].dlg": {
+      "pl": "No to… zrekonstruujmy przebieg zdarzeń. Ślady ostrza w tej okolicy i kąt plam krwi. A jeśli zaschnięte błoto obejrzeć przez monokl~\nTo tutaj musiało się urwać czyjeś życie.",
+      "kr_sha256": "003c0484d0642a284316844613295b341be606f82c157db95daf823263b31aa6",
+      "en_sha256": "60cb2e4d050b305f55578d89db64b3dec06d3f7151bf812133d4e4d0cdfceb5d"
+    },
     "dataList[id=smalltalk_10609_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10609_5].dlg": {
+      "pl": "Przy wyjaśnianiu takich spraw trzeba koniecznie nie dopuścić do wtrącania się Gniazd i Skrzydeł. Sprawy Jurodiwych zostają wśród Jurodiwych.\nMy też czasem się nie zgadzamy~ więc takie sprawy zdarzają się dość często~",
+      "kr_sha256": "d1464cc5b4db7e8d7da7f11076aaa9097ca3aeb435069542c3e042f8d144bc0d",
+      "en_sha256": "651c14caa6352bad0ad50afa4210ee7adb2eb0dfd0d0e1052abf911cbfa17e4e"
     }
   }
 }

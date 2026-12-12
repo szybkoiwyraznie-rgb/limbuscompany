@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No, witajcie w Pequod Town.",
+      "kr_sha256": "dfdb3db6069f8b99964e11ca486a470a29cd8a0c93daf1cbae71cc6f4e414339",
+      "en_sha256": "edba010c6a85c97342a39e71273f3ba76a7740f6570b804ed7c62acd7101d4fb"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak myślałam…",
+      "kr_sha256": "719db776106f6cb72dc113142e3d60fbb1291582685c44b19de42f31089f2d21",
+      "en_sha256": "ab03190859e712264ec5b295bb065406acceac9f82c7f0e72055399862bfa949"
+    },
+    "dataList[id=11].content": {
+      "pl": "Opiekuję się tymi nieszczęsnymi marynarzami, zbudowałam dla nich to miasteczko, a niebawem poprowadzę ich w ostatni rejs.",
+      "kr_sha256": "76a1c045cf450cccd4f371aab6443be6854c4ea341e25814266ba9f140c7b850",
+      "en_sha256": "964ab63a71b04a30ab19dda89196983e0839c86f1c35a7a8169b4371277d0beb"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jestem kapitan Ahab.",
+      "kr_sha256": "881b154a7f45cf3c39569f2b087a1d2bf8807d231ce06f97258e84d8e258e7b6",
+      "en_sha256": "450582ec1cfca8030d4508e8f0e091b84fba95e273dfc056e62eb331f2e278db"
+    },
+    "dataList[id=13].content": {
+      "pl": "<…Ach, Ishmael…!>",
+      "kr_sha256": "f5b144dd0680b0c559fe1c7f1cabb7c52503f2674d99fc537d18d6bd85ab8f52",
+      "en_sha256": "dda616f74189f82f8c1a1066982cc89a4a6a018d3b7cb0541225ccac8f251177"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jak bardzo… jak strasznie pragnęłam tej chwili… Nie miałaś pojęcia i nigdy się nie dowiesz.",
+      "kr_sha256": "cdbb5e198d13781a072c4e564a687508993771d57111187c618b831a2ecabc7d",
+      "en_sha256": "caee007523cc65f5c57064988d23c3c96dad12c580f2fb21598bbe9d2d43649e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Bo zdechniesz, zanim zdążysz.",
+      "kr_sha256": "0499f0911351a73c0b2a743828fb5d58ffa02a488fa58297e12d7dea1ec82c13",
+      "en_sha256": "19dca57624a1900d676e32c72b615e2da46fa3cfb462958bfe0fcbacf4c91e31"
+    },
+    "dataList[id=16].content": {
+      "pl": "Mrucząc to, Ishmael rzuciła się na Ahab.",
+      "kr_sha256": "57a9d4f9aaf1e3ffa9ff27d2ab719ea5fc49bcbb2e84963c860ad6512f67d4db",
+      "en_sha256": "abc0671f9e496382112fa31f6061b59123f7eec28808439b636fe729b913c6e3"
+    },
+    "dataList[id=17].content": {
+      "pl": "Cóż za gorące powitanie, Ishmael.",
+      "kr_sha256": "28ddd811938bc9b77cec62a657aa79cb4c06356f468fb96c2776c229a120b274",
+      "en_sha256": "d7b3aa22066583012b14c056a8b8681c330b81f77fbbd9faa5bce6f708c4bdfb"
+    },
+    "dataList[id=18].content": {
+      "pl": "I ani trochę nie straciła spokoju, choć Ishmael zaatakowała ją znienacka.",
+      "kr_sha256": "99d255cd0cb5a4657a8defa12151033b0bded8c605cc5afa08ec13930afe5b21",
+      "en_sha256": "e5ec07a3785d7595597814c150e30ad5e231ea4af19d43d0638ae34cdfd131f5"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ee… Ishmael…? Zaraz, przecież…?",
+      "kr_sha256": "41826fd9712d0b447bc1aa44864215165cb3b0ca1227cf593ecf6ab2e664537c",
+      "en_sha256": "28f1ab0e3438b7edb38afa3f3d2fe4efbf8d91e342c878dc0ce0c3f33f0b05c5"
+    },
+    "dataList[id=1].content": {
+      "pl": "Pani kapitan! Wróciliśmy! Niech pani zobaczy, cośmy wyłowili!",
+      "kr_sha256": "e92040872af3f1782f78ad0e989f24547a8eb24b7213b4c7f8c9c6edbd294cc1",
+      "en_sha256": "856723c64977b569ed272aef586120b8222e5f880c03ec1b592c56d1d0660834"
+    },
+    "dataList[id=20].content": {
+      "pl": "Niewdzięczne kanalie. Rzucać się na panią kapitan!",
+      "kr_sha256": "30d9117d8c4a364e842db74f3a07a8e7e5e1a437537ff114f340311545609d6e",
+      "en_sha256": "55703f1b92b26b92e1b19cd795855fe6a1c187ca8de2f675a8a5eab0dcb463fb"
+    },
+    "dataList[id=21].content": {
+      "pl": "Damy wam nauczkę!",
+      "kr_sha256": "822f346564dc130b567c92543fe8d7278ac193ddab73a6cc3042d697642c5539",
+      "en_sha256": "b6584d179580ba020d5cd7689e89c418987f2125ba56c191697f7c9d5094b9da"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wrzucimy was z powrotem do tego kwasu!",
+      "kr_sha256": "5f3f95160946aa50e9739f34458072c10d8eab7ce5accf8a68c9dcdfcd850356",
+      "en_sha256": "e25204a9a6a5c8c84f14870ca7cf6e33d051e9a2ba558786c630fd8bdf900a9a"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Kapitan?>",
+      "kr_sha256": "b385b53b755747a7be6340eec35584f63ddeda361a3fb2518fc8075161195909",
+      "en_sha256": "a57822b5221274a3e9f72b4aa83ade79aa3ed38316df72c942b6cba644109a18"
+    },
+    "dataList[id=3].content": {
+      "pl": "A jakże! Jeśli chodzi o zwiad, nie ma ci równych, Starbuck!",
+      "kr_sha256": "849d01c3f884e03605349b293d8640577c5c3789872abf17419fe1fc79f9f64b",
+      "en_sha256": "50489d3f31f77409967974d59f18df0b72e40a1a75719dc31ea49e2c697ab932"
+    },
+    "dataList[id=4].content": {
+      "pl": "Podchodziła do nas jakaś stara kobieta. Głos miała schrypnięty.",
+      "kr_sha256": "c2dd45105397bf005265da43c30bb97741b83183576fe22dced3f38b69a1f877",
+      "en_sha256": "5dff219ee6065300b08bb5ec5bf3d81acaa9460e912ad2af79765c2bf7e5e547"
+    },
+    "dataList[id=5].content": {
+      "pl": "Dwie złote monety są twoje. Jedną oddajmy naszym bliźniakom.",
+      "kr_sha256": "b181e9b51a1650f50cf5c989bfe3ee03d5836bc3304ddec95ff354bbd9d8454e",
+      "en_sha256": "44034e52664dd48d4769e8959f73e0d2e29a7d2cf6860660230e10c26acf44ec"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dziękujemy, pani kapitan.",
+      "kr_sha256": "5ae35182a21eb9c257e303b9991ae8b6fbb07f674d7af79d487869c0cd147c91",
+      "en_sha256": "2b2c7d87f5d1983cf3577a867095157c7cf596a6801ac82e91acf40079b0c425"
+    },
+    "dataList[id=7].content": {
+      "pl": "Dawno, oj dawno nie przybyli do Pequod Town nowi mieszkańcy.",
+      "kr_sha256": "923118e49789ca2a876849bad06d3044b335d113d56d588d75320e15880fb662",
+      "en_sha256": "4c415a9c21daec64f17da28072b37d9b484e9769449926b2fdf7a382aa1391d9"
+    },
+    "dataList[id=8].content": {
+      "pl": "Mieszkańcy…? Nie goście?",
+      "kr_sha256": "755d60253fe516327099df976b16288b1e75cf35a9e4d1bdeae4f4903608332d",
+      "en_sha256": "a5fba9fa8b402eecc69049e1bc7e8623684ef6e6a6a732af2535c26fa2c52197"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tak mówi ktoś, kto za oczywiste uważa, że kto tu postawi stopę, ten od razu staje się jej poddanym.",
+      "kr_sha256": "bc30f74cde1b174d632972c15c44868179c355535ddacba8dab12cf19a0c86bd",
+      "en_sha256": "7af642dcfa9933d857ca2d71699dc36f2f416ad29cf9fef446ff808843ef5498"
+    }
+  }
+}

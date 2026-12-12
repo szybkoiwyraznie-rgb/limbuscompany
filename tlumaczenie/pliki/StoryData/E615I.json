@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tsk, ciągle te sztuczki…",
+      "kr_sha256": "26ae41f60fd1155c8038a4b80d7ecf79afe64c0315e6cbf869a278d00878b548",
+      "en_sha256": "b74c1fb137cadcb947088e66357f8e3f9bde973623fd3a86d96b3c60cacb8b1f"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ej, to, o czym wtedy mówiłeś… czy to nie jest dobry moment?",
+      "kr_sha256": "9bf842a8b2454e303a9c0238441234f43dc59417846a9ad8ada9c27fdda334c3",
+      "en_sha256": "0e60712b649151d180ca4bc4fa12111cdd278ac1fcb65b3a020523c1613c0276"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ale przecież to… pochłania strasznie dużo czasu?",
+      "kr_sha256": "0fa40052c1e11528744bb625b1b26c4b457ffff551cb999ad277ec01ae8bd55c",
+      "en_sha256": "6629cfe4e13916b11947195cfcf1855ff9ddff16d24c7b1aa9d78a18b67e17a5"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wspólne wydatki czasu wyjdą za wysokie!",
+      "kr_sha256": "acb9f77a94375c97e6964cfdfe8076aafa59dbe59bc917c0b190a363b5b564c9",
+      "en_sha256": "c7c24e77459ebb38987ac8a1e93f8ff9c449604239f3f0e1305d2de91482a997"
+    },
+    "dataList[id=4].content": {
+      "pl": "Cisza, wszyscy…",
+      "kr_sha256": "ebfcfd36ce726f7be7391e8c3bf642a5a20bd6b4e3180d7f8f4997c72dd5699c",
+      "en_sha256": "d058ca20787120d5357a5947532da8cb30bcd1fa1e4c7689c5a48b87fc110dae"
+    },
+    "dataList[id=5].content": {
+      "pl": "Samo przeciąganie tego tutaj to już strata.",
+      "kr_sha256": "fbafa779662adb74a4ee0f5d72a1030dbd527b1f159bb2dc8538380018e54736",
+      "en_sha256": "8a02778cb9be43a142db7ad2837b7d5b2db327700a732df7c96634725b814841"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jeśli przeprowadzimy ten atak, oni na pewno zginą…",
+      "kr_sha256": "237c811b1f2583594572176bb247294c7fe96653c16007ea719e867015a5e83e",
+      "en_sha256": "68832d4b3f3c08270303eaed26d577d0ee61e5bbcb994ff33affbd13ed4b7454"
+    },
+    "dataList[id=7].content": {
+      "pl": "…więc czas, który wspólnie zużyjemy, jest wart o wiele więcej niż czas, który stracimy w przyszłości.",
+      "kr_sha256": "80d0924552d5f6e5f3576d4b74f16ed1ba64ddc6cdc06d005b75747caa17f184",
+      "en_sha256": "6b1b8e97367a427661deba2af607d4049d17fdc4441826956d23e188dda75332"
+    }
+  }
+}

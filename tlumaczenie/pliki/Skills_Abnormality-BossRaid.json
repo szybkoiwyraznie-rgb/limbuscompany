@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=500101].levelList[level=1].name": {
-      "pl": "Uderzenia Pięścią",
+      "pl": "Okładanie pięściami",
       "kr_sha256": "57992fc3e44c762d91dd8b2186a5de0b4deb8b8d1621e6065551dceb898e7802",
-      "en_sha256": "122224098ac978ae16bf5a4224fc0221d6e05be1ca7d4416a697af6745cee37b",
-      "origin": "ai"
+      "en_sha256": "122224098ac978ae16bf5a4224fc0221d6e05be1ca7d4416a697af6745cee37b"
     },
     "dataList[id=500102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje 5 dodatkowych obrażeń Uderzeniem",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=500102].levelList[level=1].name": {
-      "pl": "Kopniak",
+      "pl": "Kopniaki",
       "kr_sha256": "4c25db1ce7c09dd5dc15c846102aeeb788af33cb84035a699202e42e34c89979",
-      "en_sha256": "1479215c83d910453c77b6ca61247a90339d553f03076298ebc988efc4dc4f6e",
-      "origin": "ai"
+      "en_sha256": "1479215c83d910453c77b6ca61247a90339d553f03076298ebc988efc4dc4f6e"
     },
     "dataList[id=500103].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] cel traci 5 SP",
@@ -55,10 +53,9 @@
       "origin": "ai"
     },
     "dataList[id=500103].levelList[level=1].name": {
-      "pl": "Odwet",
+      "pl": "Odpłata",
       "kr_sha256": "85daf541fa07a3bb4a30419144bdca0e511091bd1944ed28748afe3a1bd726a4",
-      "en_sha256": "debb0b1b8f38af9cc24bd716b46de16bb10ef8b07d196b28c894e0f5327ed986",
-      "origin": "ai"
+      "en_sha256": "debb0b1b8f38af9cc24bd716b46de16bb10ef8b07d196b28c894e0f5327ed986"
     },
     "dataList[id=500104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przywraca 10 SP jednostki",
@@ -85,10 +82,9 @@
       "origin": "ai"
     },
     "dataList[id=500104].levelList[level=1].name": {
-      "pl": "Uważaj na Kark!",
+      "pl": "Uważaj na plecy!",
       "kr_sha256": "c5bd9e28ee54691dd3ea9ef67b12d09be8a1f4c3689f691757ef05f0942eea19",
-      "en_sha256": "2ad4831aee9851b6b5e8708a9fbef6dbd1411f00fb352fe632605f72b0b7ce0c",
-      "origin": "ai"
+      "en_sha256": "2ad4831aee9851b6b5e8708a9fbef6dbd1411f00fb352fe632605f72b0b7ce0c"
     },
     "dataList[id=500105].levelList[level=1].desc": {
       "pl": "[StartBattle] przywołuje 2 sojuszników w następnej turze",
@@ -97,19 +93,17 @@
       "origin": "ai"
     },
     "dataList[id=500105].levelList[level=1].name": {
-      "pl": "Zbiórka",
+      "pl": "Wszyscy na zbiórkę",
       "kr_sha256": "7bcf832aeaf41d3cc77a404f686983b0165f72eeb18034865ad2a5c0c5fae740",
-      "en_sha256": "cfc3f8e950bb812b948d85c1d4e52c27c29f6b8faa0b7215577b675f4225aba4",
-      "origin": "ai"
+      "en_sha256": "cfc3f8e950bb812b948d85c1d4e52c27c29f6b8faa0b7215577b675f4225aba4"
     },
     "dataList[id=500106].levelList[level=1].name": {
-      "pl": "Wyryj To w Pamięci",
+      "pl": "Spróbuj coś na mnie wyryć",
       "kr_sha256": "fa6c85ff04b301ed194ecd8d2a463c917c9512800f28ee08124e5f446ca0d6b4",
-      "en_sha256": "df1fcc867d864368011dbdb92dd7857f5895c0787e6ba99ebce85b8ec3abe62c",
-      "origin": "ai"
+      "en_sha256": "df1fcc867d864368011dbdb92dd7857f5895c0787e6ba99ebce85b8ec3abe62c"
     },
     "dataList[id=500107].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Oszołomienia o 30",
+      "pl": "[UnBrokenCoinOnSucceedAttack] podnosi Próg Przełamania o 30",
       "kr_sha256": "48da49feb6dfb283001d741c6b3848b5cb75f5f6713c62330077a48d9f1ab6d7",
       "en_sha256": "3a957d7500891234232fd500d39fb217513d90ce9a75ef9c23d700dd154e9d7c",
       "origin": "ai"
@@ -127,16 +121,15 @@
       "origin": "ai"
     },
     "dataList[id=500107].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 30% mniej końcowych obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 30% mniej końcowych obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "75cf2daa528366133642363ac0dad72758b6c7b63586b504db7115beec90c8db",
       "en_sha256": "d5defb94fe61d604be7a9238783c40cc0efd9b4a98ea44372c2872e9adb301fd",
       "origin": "ai"
     },
     "dataList[id=500107].levelList[level=1].name": {
-      "pl": "MOJE KUPONY NA WŁOSYYYYY!!!",
+      "pl": "MOJE KUPONY DO FRYZJEEERA!!!",
       "kr_sha256": "aefe725317a52c7c10e4ae6c4bed8e470acd2cca80a2e4342acaab5b1c424340",
-      "en_sha256": "e9467c97206f87236a2b88e3bf2d9a3224a7e2afe4c9bd9acdc12037b213b83b",
-      "origin": "ai"
+      "en_sha256": "e9467c97206f87236a2b88e3bf2d9a3224a7e2afe4c9bd9acdc12037b213b83b"
     },
     "dataList[id=500108].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable] w tej i następnej turze",
@@ -169,10 +162,9 @@
       "origin": "ai"
     },
     "dataList[id=500108].levelList[level=1].name": {
-      "pl": "Obiecane Cierpienie",
+      "pl": "Wyryte cierpienie",
       "kr_sha256": "0b51554170e237d72d47ce275e16b35c5a635af38321ea52ec385f6a3b67ad84",
-      "en_sha256": "18f761b8cb50b282a2c7aa13ea2dba36628f08813a59aab697e4b19daa5a2264",
-      "origin": "ai"
+      "en_sha256": "18f761b8cb50b282a2c7aa13ea2dba36628f08813a59aab697e4b19daa5a2264"
     },
     "dataList[id=500109].levelList[level=1].desc": {
       "pl": "[StartBattle] przywraca 20 SP\n[EndBattle] zyskuje 5 [Enhancement] w następnej turze",
@@ -181,10 +173,9 @@
       "origin": "ai"
     },
     "dataList[id=500109].levelList[level=1].name": {
-      "pl": "Zabawa się Skończyła",
+      "pl": "Dość tych zabaw",
       "kr_sha256": "0516751cf716cf2ed8134682f8c114f09536db9eb44b1a2260905925aec7089b",
-      "en_sha256": "a4692fae59dfda7124c3b53ad828de772524f23ef8a8c21e80e6c0e45acaf782",
-      "origin": "ai"
+      "en_sha256": "a4692fae59dfda7124c3b53ad828de772524f23ef8a8c21e80e6c0e45acaf782"
     },
     "dataList[id=500110].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -205,16 +196,15 @@
       "origin": "ai"
     },
     "dataList[id=500110].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zadaje o 30% mniej końcowych obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[DefeatDuel] zadaje o 30% mniej końcowych obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "75cf2daa528366133642363ac0dad72758b6c7b63586b504db7115beec90c8db",
       "en_sha256": "d5defb94fe61d604be7a9238783c40cc0efd9b4a98ea44372c2872e9adb301fd",
       "origin": "ai"
     },
     "dataList[id=500110].levelList[level=1].name": {
-      "pl": "WSZYSCY — DO EKSTERMINACJI!!!",
+      "pl": "WSZYSCY ZOSTANIECIE STRACENI!!!",
       "kr_sha256": "4003c8619c1d657283cc99b455afbbcdc03ef44fe178aa24e4f1e504a80070a9",
-      "en_sha256": "8e1de781c004c73b55b72c8005bdb5f4962f2fd582fd99d3da477351850e1778",
-      "origin": "ai"
+      "en_sha256": "8e1de781c004c73b55b72c8005bdb5f4962f2fd582fd99d3da477351850e1778"
     },
     "dataList[id=500111].levelList[level=1].desc": {
       "pl": "[StartBattle] wszystkie jednostki frakcji Środkowego przywracają 10 SP",
@@ -223,10 +213,9 @@
       "origin": "ai"
     },
     "dataList[id=500111].levelList[level=1].name": {
-      "pl": "A, Nasz Człowiek",
+      "pl": "A, to ktoś z rodziny",
       "kr_sha256": "6ddd9887fcabd11c34bf66a9cadc70c388c431528f549f58ac1ab08d1363f9fe",
-      "en_sha256": "cc05e6fbeba70259636c9c3f5c0beb5c4ef07a214cfd5bb7d2a63e5db13de423",
-      "origin": "ai"
+      "en_sha256": "cc05e6fbeba70259636c9c3f5c0beb5c4ef07a214cfd5bb7d2a63e5db13de423"
     },
     "dataList[id=500112].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -241,10 +230,9 @@
       "origin": "ai"
     },
     "dataList[id=500112].levelList[level=1].name": {
-      "pl": "Oszukałeś Mnie, Co??!!",
+      "pl": "Oszukałeś mnie?!!!",
       "kr_sha256": "82fa05eb93a24579e2d4a9bd5ace00bb2a0876e186241b7a47355b4780e3f4fb",
-      "en_sha256": "e5fd726fd322c6bd60948efacbfd6dac4dde2f55dadd56a57ca454cd91b2ed4f",
-      "origin": "ai"
+      "en_sha256": "e5fd726fd322c6bd60948efacbfd6dac4dde2f55dadd56a57ca454cd91b2ed4f"
     },
     "dataList[id=500113].levelList[level=1].desc": {
       "pl": "[EndBattle] zyskuje 3 [AttackUp] w następnej turze\n- jeżeli Slot używający tej Umiejętności <color=#ff6000><mark=#ff000040><b><u>jest głównym celem Umiejętności ataku</u></b></mark></color>, zyskuje o 1 mniej Licznika [AttackUp] z tego efektu",
@@ -253,10 +241,9 @@
       "origin": "ai"
     },
     "dataList[id=500113].levelList[level=1].name": {
-      "pl": "Przeżuwanie Zemsty",
+      "pl": "Przeżuwanie urazy",
       "kr_sha256": "5af562bab168cec35ecadfa50d8eeb5efc9e3d1013999bbc7c510d9630cf706d",
-      "en_sha256": "04810092f6d3ba01513ed850f8ac3768ecb7c3d000d0f6cd6ee76cdf92f1590e",
-      "origin": "ai"
+      "en_sha256": "04810092f6d3ba01513ed850f8ac3768ecb7c3d000d0f6cd6ee76cdf92f1590e"
     },
     "dataList[id=500114].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje obrażenia równe 1% Maks. HP celu za każde [RicardoBookRaid] celu",
@@ -277,10 +264,9 @@
       "origin": "ai"
     },
     "dataList[id=500114].levelList[level=1].name": {
-      "pl": "NATYCHMIASTOWA, PEŁNA I TOTALNA EKSTERMINACJA!",
+      "pl": "Doraźna egzekucja!",
       "kr_sha256": "25aecd0d266cd578fa00f6c268d3585d2c110a8e36b93d0cf479ecebd1f70124",
-      "en_sha256": "67e46028fc5fdf368b783dca1611d8b00e5be88ff5357e1e25f656f261a66ac8",
-      "origin": "ai"
+      "en_sha256": "67e46028fc5fdf368b783dca1611d8b00e5be88ff5357e1e25f656f261a66ac8"
     },
     "dataList[id=500115].levelList[level=1].desc": {
       "pl": "[WhenUse] zyskuje 3 [HitDamageUp] w następnej turze\n[WhenUse] jeżeli główny cel ma <color=#ff6000><mark=#ff000040><b><u>5+ [RicardoBookRaid]</u></b></mark></color>, wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y",
@@ -289,10 +275,9 @@
       "origin": "ai"
     },
     "dataList[id=500115].levelList[level=1].name": {
-      "pl": "Testy Zakończone",
+      "pl": "Koniec testów",
       "kr_sha256": "2c56eb8c9494f9755010b249ca97962c960480456e16ff6db12ed23bfb418815",
-      "en_sha256": "0437fe9ac5e72590a7b54f2adfff1dd883f212b0d6d2c4bbb07f18f4695898d6",
-      "origin": "ai"
+      "en_sha256": "0437fe9ac5e72590a7b54f2adfff1dd883f212b0d6d2c4bbb07f18f4695898d6"
     },
     "dataList[id=500116].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -307,16 +292,15 @@
       "origin": "ai"
     },
     "dataList[id=500116].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Oszołomi cel</u></b></mark></color>",
+      "pl": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Przełamie cel</u></b></mark></color>",
       "kr_sha256": "9e15870c90b1eff424a35964442ded42c06d0035dda614947d5dedc19668c60c",
       "en_sha256": "e963fa46de553336851250c157e8f4ce00a1014af87b2209648c29d2ce8ecb7e",
       "origin": "ai"
     },
     "dataList[id=500116].levelList[level=1].name": {
-      "pl": "Łaska Brata",
+      "pl": "Łaska Starszego Brata",
       "kr_sha256": "ff5ecd4832aea71ce034d5290da04ded914d8ef7d8098e54a9b1f0d3c759222d",
-      "en_sha256": "34e2df47f5ced4087f968d8552829b0095e8f8ba01d2ef12e8c13c36ef1e9610",
-      "origin": "ai"
+      "en_sha256": "34e2df47f5ced4087f968d8552829b0095e8f8ba01d2ef12e8c13c36ef1e9610"
     },
     "dataList[id=500301].levelList[level=1].desc": {
       "pl": "[BeforeHit] zyskuje 5 Tarczy za każdy [MiddleFingerBook] celu (1 raz na turę; maks. 50)\n[WhenUse] jeżeli cel ma 5+ [MiddleFingerBook], Moc Bazowa +3; nakłada 4 [DefenseDown]",
@@ -325,16 +309,14 @@
       "origin": "ai"
     },
     "dataList[id=500301].levelList[level=1].name": {
-      "pl": "Łap Szansę",
+      "pl": "Łap okazję",
       "kr_sha256": "2cad27303c63c7ee710a558518dbacb1a289b0dc8bee7feec7c6b92713e3f039",
-      "en_sha256": "0d51cd56b105ff509f39c7a62a4678029cab9620ba121cc3ad93fcd9014d2b66",
-      "origin": "ai"
+      "en_sha256": "0d51cd56b105ff509f39c7a62a4678029cab9620ba121cc3ad93fcd9014d2b66"
     },
     "dataList[id=500401].levelList[level=1].name": {
-      "pl": "Wielokrotna Zemsta",
+      "pl": "Oddać z nawiązką",
       "kr_sha256": "7403d4a9fc1db23096cf3091775d3c8e9c32f22decc803933cc8bae01c1ddcb6",
-      "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de",
-      "origin": "ai"
+      "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de"
     },
     "dataList[id=501203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [SlashResistDown] w tej i następnej turze",
@@ -349,16 +331,15 @@
       "origin": "ai"
     },
     "dataList[id=501203].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 7+ [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +100% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 7+ [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +100% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "8ce7d9322c97a34f29d37e418771402e99877e89367cb01a7a63cda5a13b1457",
       "en_sha256": "b1c1f795a68d078bc8bf6792224e1fac5693eeada251f1922dd70540b53fa37a",
       "origin": "ai"
     },
     "dataList[id=501203].levelList[level=1].name": {
-      "pl": "Łamanie Kręgosłupa Niedźwiedzia",
+      "pl": "Łamanie niedźwiedziego grzbietu",
       "kr_sha256": "c620cabc345a7eacee8f9576b7839fc6a28f7c3edda1ddea6d184d1ebfd6fd72",
-      "en_sha256": "b446b0d3b23e193144598d4f3c80138d26f22a3a37ea24d353dca55a07ba9735",
-      "origin": "ai"
+      "en_sha256": "b446b0d3b23e193144598d4f3c80138d26f22a3a37ea24d353dca55a07ba9735"
     },
     "dataList[id=501207].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i zwiększa Licznik [Laceration] o 2",
@@ -385,16 +366,15 @@
       "origin": "ai"
     },
     "dataList[id=501207].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 3 lub mniej [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +100% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 3 lub mniej [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +100% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "527a7d3f0424f512d0ed8663b18e2e6165f938ed4915b3f4d67a6dd82cec936c",
       "en_sha256": "1727d738ca0675185c6728ce34de04681b77f7fa20adee8a3573de726fb94e0a",
       "origin": "ai"
     },
     "dataList[id=501207].levelList[level=1].name": {
-      "pl": "Przecięcie Tygrysa",
+      "pl": "Rozpłatanie tygrysa",
       "kr_sha256": "c7b53d45fe8b29b26310aaadaab870bda19d46b0015bcc8c21ade53b340d4246",
-      "en_sha256": "f0cdbca20fe7db461748577658873b190f98bb43423dd48fdabfe3035a9c1dc4",
-      "origin": "ai"
+      "en_sha256": "f0cdbca20fe7db461748577658873b190f98bb43423dd48fdabfe3035a9c1dc4"
     },
     "dataList[id=501209].levelList[level=1].desc": {
       "pl": "nie podlega wpływowi [ChoiSwordsmanship]\njeżeli Umiejętność celu jest Umiejętnością wyłącznie dla [SupportProtect], zmienia się w [SuperCoin]\n[StartDuel] <color=#ff6000><mark color=#ff000040><b><u>traci 3 [ChoiSwordsmanship]</u></b></mark></color>\n- jeżeli Umiejętność celu jest Umiejętnością wyłącznie dla [SupportProtect], ten efekt nie uruchamia się\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>przy trafieniu jako Atak Jednostronny albo przy trafieniu celu, który użył Umiejętności wyłącznie dla [SupportProtect], zyskuje 2 [ChoiSwordsmanship]</u></b></mark></color>",
@@ -403,10 +383,9 @@
       "origin": "ai"
     },
     "dataList[id=501209].levelList[level=1].name": {
-      "pl": "Miecz Ojczyzny [Sal] - Powrót do Postawy",
+      "pl": "Ojczysty miecz [Sal] - Powrót do postawy",
       "kr_sha256": "296b19be66db0faf91a3e9e0e3b7efc00f82376b388b1cb4b96eeb4cc01dc6d4",
-      "en_sha256": "0f485567964c7aefb2abe20fa6ee39d7383bbca50ca96d53a341161fb80f697c",
-      "origin": "ai"
+      "en_sha256": "0f485567964c7aefb2abe20fa6ee39d7383bbca50ca96d53a341161fb80f697c"
     },
     "dataList[id=501210].levelList[level=1].desc": {
       "pl": "nie podlega wpływowi [ChoiSwordsmanship]\njeżeli Umiejętność celu jest Umiejętnością wyłącznie dla [SupportProtect], zmienia się w [SuperCoin]\n[StartDuel] <color=#ff6000><mark color=#ff000040><b><u>zyskuje 3 [ChoiSwordsmanship]</u></b></mark></color>\n- jeżeli Umiejętność celu jest Umiejętnością wyłącznie dla [SupportProtect], ten efekt nie uruchamia się\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>przy trafieniu jako Atak Jednostronny albo przy trafieniu celu, który użył Umiejętności wyłącznie dla [SupportProtect], traci 2 [ChoiSwordsmanship]</u></b></mark></color>",
@@ -415,10 +394,9 @@
       "origin": "ai"
     },
     "dataList[id=501210].levelList[level=1].name": {
-      "pl": "Miecz Ojczyzny [Sal] - Naostrzenie",
+      "pl": "Ojczysty miecz [Sal] - Hartowanie",
       "kr_sha256": "5e22fc0bb2aabf897a95ecadf2646f4191ee089475e4a234322f328968bc8a23",
-      "en_sha256": "92ea900b31978336f1123ead8400e59978e2c3d175ff01deb8d33d44c683c066",
-      "origin": "ai"
+      "en_sha256": "92ea900b31978336f1123ead8400e59978e2c3d175ff01deb8d33d44c683c066"
     },
     "dataList[id=501303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [SlashResistDown] w tej i następnej turze",
@@ -433,16 +411,15 @@
       "origin": "ai"
     },
     "dataList[id=501303].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy więcej niż 6 [ChoiSwordsmanship] zyskuje Końcową Moc za każdy nadmiarowy Licznik [ChoiSwordsmanship] (maks. 3)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 7+ [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +100% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] przy więcej niż 6 [ChoiSwordsmanship] zyskuje Końcową Moc za każdy nadmiarowy Licznik [ChoiSwordsmanship] (maks. 3)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 7+ [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +100% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "cb852f04f68ec22583046f603714843ca93d8f239989802bb80a97d93c3383c2",
       "en_sha256": "b62431cee58c6cbb28d4c2db03d9a9b09ca9fce0310ee50cc854ef211cf8032f",
       "origin": "ai"
     },
     "dataList[id=501303].levelList[level=1].name": {
-      "pl": "Łamanie Kręgosłupa Niedźwiedzia",
+      "pl": "Łamanie niedźwiedziego grzbietu",
       "kr_sha256": "c620cabc345a7eacee8f9576b7839fc6a28f7c3edda1ddea6d184d1ebfd6fd72",
-      "en_sha256": "b446b0d3b23e193144598d4f3c80138d26f22a3a37ea24d353dca55a07ba9735",
-      "origin": "ai"
+      "en_sha256": "b446b0d3b23e193144598d4f3c80138d26f22a3a37ea24d353dca55a07ba9735"
     },
     "dataList[id=501304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -469,16 +446,15 @@
       "origin": "ai"
     },
     "dataList[id=501304].levelList[level=1].desc": {
-      "pl": "cel: wróg z największą liczbą [Laceration]\n[WhenUse] nie przechodzi w Oszołamienie od otrzymanych obrażeń do zakończenia tej Umiejętności\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 3)\n[WhenUse] przy więcej niż 6 [ChoiSwordsmanship] zyskuje Końcową Moc +2 za każdy nadmiarowy Licznik [ChoiSwordsmanship] (maks. 6)\n[WinDuel] <color=#ff6000><mark color=#ff000040><b><u>ta Umiejętność zawsze wyrzuca Awers, trafia krytycznie i nie zużywa Licznika [Breath]</u></b></mark></color>\n[BeforeAttack] zadaje +30% obrażeń przy trafieniu krytycznym za każde 2 [ChoiSwordsmanship] tej jednostki (maks. 120%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "cel: wróg z największą liczbą [Laceration]\n[WhenUse] nie przechodzi w Przełamanie od otrzymanych obrażeń do zakończenia tej Umiejętności\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 3)\n[WhenUse] przy więcej niż 6 [ChoiSwordsmanship] zyskuje Końcową Moc +2 za każdy nadmiarowy Licznik [ChoiSwordsmanship] (maks. 6)\n[WinDuel] <color=#ff6000><mark color=#ff000040><b><u>ta Umiejętność zawsze wyrzuca Awers, trafia krytycznie i nie zużywa Licznika [Breath]</u></b></mark></color>\n[BeforeAttack] zadaje +30% obrażeń przy trafieniu krytycznym za każde 2 [ChoiSwordsmanship] tej jednostki (maks. 120%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "cdf739bf4203a6680561e757f0b1864e1b1d85600b9d604f38c51c470843137f",
       "en_sha256": "8b3b1a72f19a5fa5d5fe2d017805823c7f0739d9e80c7cdb1397102f475e68df",
       "origin": "ai"
     },
     "dataList[id=501304].levelList[level=1].name": {
-      "pl": "Nawet Sangun Rozszczepi się pod Tym Ostrzem",
+      "pl": "Nawet Pan Gór padnie rozpłatany pod tym ostrzem",
       "kr_sha256": "bf21b0b066b17026c1d48d9834d21501275a3d79093c7270f8889e4e2355237f",
-      "en_sha256": "6f18c375167c3a9969a9736596cc1d4999a5df022b5d9d81670bf7ea8f0ba75a",
-      "origin": "ai"
+      "en_sha256": "6f18c375167c3a9969a9736596cc1d4999a5df022b5d9d81670bf7ea8f0ba75a"
     },
     "dataList[id=501307].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i zwiększa Licznik [Laceration] o 2",
@@ -505,16 +481,15 @@
       "origin": "ai"
     },
     "dataList[id=501307].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 3 lub mniej [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +100% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] przy 8+ [Breath] zadaje +40% obrażeń przy trafieniu krytycznym\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>przy 3 lub mniej [ChoiSwordsmanship] wszystkie Monety zmieniają się w [SuperCoin]y i zadaje +100% obrażeń przy trafieniu krytycznym</u></b></mark></color>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "527a7d3f0424f512d0ed8663b18e2e6165f938ed4915b3f4d67a6dd82cec936c",
       "en_sha256": "1727d738ca0675185c6728ce34de04681b77f7fa20adee8a3573de726fb94e0a",
       "origin": "ai"
     },
     "dataList[id=501307].levelList[level=1].name": {
-      "pl": "Przecięcie Tygrysa",
+      "pl": "Rozpłatanie tygrysa",
       "kr_sha256": "c7b53d45fe8b29b26310aaadaab870bda19d46b0015bcc8c21ade53b340d4246",
-      "en_sha256": "f0cdbca20fe7db461748577658873b190f98bb43423dd48fdabfe3035a9c1dc4",
-      "origin": "ai"
+      "en_sha256": "f0cdbca20fe7db461748577658873b190f98bb43423dd48fdabfe3035a9c1dc4"
     },
     "dataList[id=501308].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -589,16 +564,15 @@
       "origin": "ai"
     },
     "dataList[id=501308].levelList[level=1].desc": {
-      "pl": "cel: wróg z największą liczbą [Laceration]\n<color=#ff6000><mark color=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse] nie przechodzi w Oszołamienie od otrzymanych obrażeń do zakończenia tej Umiejętności\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 3)\n[WinDuel] <color=#ff6000><mark color=#ff000040><b><u>ta Umiejętność zawsze wyrzuca Awers, trafia krytycznie i nie zużywa Licznika [Breath]</u></b></mark></color>\n[BeforeAttack] zadaje +30% obrażeń przy trafieniu krytycznym za każde 2 [Breath] tej jednostki (maks. 120%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "cel: wróg z największą liczbą [Laceration]\n<color=#ff6000><mark color=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości</u></b></mark></color>\n[WhenUse] nie przechodzi w Przełamanie od otrzymanych obrażeń do zakończenia tej Umiejętności\n[WhenUse] Końcowa Moc +1 za każde 4 [Laceration] celu (maks. 3)\n[WinDuel] <color=#ff6000><mark color=#ff000040><b><u>ta Umiejętność zawsze wyrzuca Awers, trafia krytycznie i nie zużywa Licznika [Breath]</u></b></mark></color>\n[BeforeAttack] zadaje +30% obrażeń przy trafieniu krytycznym za każde 2 [Breath] tej jednostki (maks. 120%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- nie trafia krytycznie\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "65dfcb040f2613316b6e522cdee32eeab714e71e96a839b3243e165bc81033d5",
       "en_sha256": "f2059d6904fa6c174e8ac7797f72a8806a63ad460673e79848d38fc4349eeedc",
       "origin": "ai"
     },
     "dataList[id=501308].levelList[level=1].name": {
-      "pl": "Żaden Tygrys nie zostanie Nierozcięty pod tym Ostrzem",
+      "pl": "Rozetnę ciało każdego górskiego tygrysa",
       "kr_sha256": "da8700e5f3b30abeab68e7806a44fa91320cc30c80b9f7840eb43244e4407892",
-      "en_sha256": "cf4b2f20b8e8688ff0ff71923876e201921da88d24fa2ff7ea0ec99f372888a7",
-      "origin": "ai"
+      "en_sha256": "cf4b2f20b8e8688ff0ff71923876e201921da88d24fa2ff7ea0ec99f372888a7"
     },
     "dataList[id=501309].levelList[level=1].desc": {
       "pl": "nie podlega wpływowi [ChoiSwordsmanship]\njeżeli Umiejętność celu jest Umiejętnością wyłącznie dla [SupportProtect], zmienia się w [SuperCoin]\n[StartDuel] <color=#ff6000><mark color=#ff000040><b><u>traci 3 [ChoiSwordsmanship]</u></b></mark></color>\n- jeżeli Umiejętność celu jest Umiejętnością wyłącznie dla [SupportProtect], ten efekt nie uruchamia się\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>przy trafieniu jako Atak Jednostronny albo przy trafieniu celu, który użył Umiejętności wyłącznie dla [SupportProtect], zyskuje 2 [ChoiSwordsmanship]</u></b></mark></color>",
@@ -607,10 +581,9 @@
       "origin": "ai"
     },
     "dataList[id=501309].levelList[level=1].name": {
-      "pl": "Miecz Ojczyzny [Sal] - Powrót do Postawy",
+      "pl": "Ojczysty miecz [Sal] - Powrót do postawy",
       "kr_sha256": "296b19be66db0faf91a3e9e0e3b7efc00f82376b388b1cb4b96eeb4cc01dc6d4",
-      "en_sha256": "0f485567964c7aefb2abe20fa6ee39d7383bbca50ca96d53a341161fb80f697c",
-      "origin": "ai"
+      "en_sha256": "0f485567964c7aefb2abe20fa6ee39d7383bbca50ca96d53a341161fb80f697c"
     },
     "dataList[id=501310].levelList[level=1].desc": {
       "pl": "nie podlega wpływowi [ChoiSwordsmanship]\njeżeli Umiejętność celu jest Umiejętnością wyłącznie dla [SupportProtect], zmienia się w [SuperCoin]\n[StartDuel] <color=#ff6000><mark color=#ff000040><b><u>zyskuje 3 [ChoiSwordsmanship]</u></b></mark></color>\n- jeżeli Umiejętność celu jest Umiejętnością wyłącznie dla [SupportProtect], ten efekt nie uruchamia się\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>przy trafieniu jako Atak Jednostronny albo przy trafieniu celu, który użył Umiejętności wyłącznie dla [SupportProtect], traci 2 [ChoiSwordsmanship]</u></b></mark></color>",
@@ -619,10 +592,9 @@
       "origin": "ai"
     },
     "dataList[id=501310].levelList[level=1].name": {
-      "pl": "Miecz Ojczyzny [Sal] - Naostrzenie",
+      "pl": "Ojczysty miecz [Sal] - Hartowanie",
       "kr_sha256": "5e22fc0bb2aabf897a95ecadf2646f4191ee089475e4a234322f328968bc8a23",
-      "en_sha256": "92ea900b31978336f1123ead8400e59978e2c3d175ff01deb8d33d44c683c066",
-      "origin": "ai"
+      "en_sha256": "92ea900b31978336f1123ead8400e59978e2c3d175ff01deb8d33d44c683c066"
     },
     "dataList[id=501901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Vibration]",
@@ -643,10 +615,9 @@
       "origin": "ai"
     },
     "dataList[id=501901].levelList[level=1].name": {
-      "pl": "Podwójne Cięcie",
+      "pl": "Podwójne cięcie",
       "kr_sha256": "23bb91a7402a321d91f86791e16f76ee18e6c85a7afe7ff7c5beec56913ea35e",
-      "en_sha256": "ce199070357cdffa27f61bffab84ae43d9d8dc87a9838a653623022ee11260d3",
-      "origin": "ai"
+      "en_sha256": "ce199070357cdffa27f61bffab84ae43d9d8dc87a9838a653623022ee11260d3"
     },
     "dataList[id=501902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +2 Licznika [Vibration]",
@@ -673,10 +644,9 @@
       "origin": "ai"
     },
     "dataList[id=501902].levelList[level=1].name": {
-      "pl": "Potrójne Cięcie",
+      "pl": "Potrójny cios",
       "kr_sha256": "56bfd02a17d775bd534eafc278a2574bf828c4c457d7130b244a793c1c737318",
-      "en_sha256": "bd3a1b77a794ec128ef38ee456454095b99054efa8718693ee51ed61b2cdf530",
-      "origin": "ai"
+      "en_sha256": "bd3a1b77a794ec128ef38ee456454095b99054efa8718693ee51ed61b2cdf530"
     },
     "dataList[id=501903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Vibration]",
@@ -709,10 +679,9 @@
       "origin": "ai"
     },
     "dataList[id=501903].levelList[level=1].name": {
-      "pl": "Podwójne Cięcie - Wybuch [爆]",
+      "pl": "Podwójne cięcie - Wybuch",
       "kr_sha256": "4febe75e4d8c35314bff29ccf5385efc8735fefa8633801aa1a8fd5f10690d34",
-      "en_sha256": "3c100cf1935db05dfc3980addca98f747e2a01afc2f3bb538da395d4c93aecf1",
-      "origin": "ai"
+      "en_sha256": "3c100cf1935db05dfc3980addca98f747e2a01afc2f3bb538da395d4c93aecf1"
     },
     "dataList[id=501904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +2 Licznika [Vibration]",
@@ -763,10 +732,9 @@
       "origin": "ai"
     },
     "dataList[id=501904].levelList[level=1].name": {
-      "pl": "Potrójne Cięcie - Wybuch [爆]",
+      "pl": "Potrójny cios - Wybuch",
       "kr_sha256": "bcda15d4ca6be907f083ebd084d8584a2ddee459046e84b5873823869c1b4de7",
-      "en_sha256": "c0b931a5cb2574e6deaf76a677f27a73087afcaaf6c8d50ddc453b98f639ec58",
-      "origin": "ai"
+      "en_sha256": "c0b931a5cb2574e6deaf76a677f27a73087afcaaf6c8d50ddc453b98f639ec58"
     },
     "dataList[id=501905].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -865,10 +833,9 @@
       "origin": "ai"
     },
     "dataList[id=501905].levelList[level=1].name": {
-      "pl": "Wybuchowe Cięcie Roztrzaskujące [爆碎斬]",
+      "pl": "Wybuchowe cięcie kruszące",
       "kr_sha256": "1251ce910eb228964fe6c71bd4054d6f453318565f6fdcfeac17a0029110639c",
-      "en_sha256": "5f00573a709e15de561dc9aaf754ead3275e00eee4f0ffc83a909087aa13f05c",
-      "origin": "ai"
+      "en_sha256": "5f00573a709e15de561dc9aaf754ead3275e00eee4f0ffc83a909087aa13f05c"
     },
     "dataList[id=501906].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -901,16 +868,15 @@
       "origin": "ai"
     },
     "dataList[id=501906].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [Prey_leiheng]\n<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie przed użyciem tej Umiejętności</u></b></mark></color>\n[WhenUse] zużywa wszystkie Liczniki [BattleSense] jednostki. jeżeli zużyto...\n- ...10+ Liczników, Waga Ataku +1 za każde 10 zużytych Liczników (maks. 2)\n- ...25 Liczników, Końcowa Moc +1 za każde 4 (suma [Combustion] i [Vibration] głównego celu) (maks. 5)\n[DefeatDuel] zyskuje 1 [Paralysis]\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu; <color=#ff6000><mark=#ff000040><b><u>nakłada tylko połowę Siły i Liczników [Combustion] oraz [Vibration] nakładanych tą Umiejętnością</u></b></mark></color> (poza wartościami zwiększonymi przez inne efekty)\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)\n[EndSkill] kończy tę turę",
+      "pl": "priorytet: cele z [Prey_leiheng]\n<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie przed użyciem tej Umiejętności</u></b></mark></color>\n[WhenUse] zużywa wszystkie Liczniki [BattleSense] jednostki. jeżeli zużyto...\n- ...10+ Liczników, Waga Ataku +1 za każde 10 zużytych Liczników (maks. 2)\n- ...25 Liczników, Końcowa Moc +1 za każde 4 (suma [Combustion] i [Vibration] głównego celu) (maks. 5)\n[DefeatDuel] zyskuje 1 [Paralysis]\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu; <color=#ff6000><mark=#ff000040><b><u>nakłada tylko połowę Siły i Liczników [Combustion] oraz [Vibration] nakładanych tą Umiejętnością</u></b></mark></color> (poza wartościami zwiększonymi przez inne efekty)\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)\n[EndSkill] kończy tę turę",
       "kr_sha256": "202ca15225d325dfd3f892eddd7ec298728d04e06251c1b627f3a3f37eed12b5",
       "en_sha256": "b2ce05048c08b5a8399a4dea98f7e34cc293633ff85a6d7f0c1376a462ad3464",
       "origin": "ai"
     },
     "dataList[id=501906].levelList[level=1].name": {
-      "pl": "Tanglecleaver [快刀亂麻]",
+      "pl": "Przecięcie węzła gordyjskiego",
       "kr_sha256": "97aec544f191ea3f9a75bc6b312ce81b668d03cbbe305920aba6cdfb41418218",
-      "en_sha256": "08c8321429f59020ababe542b67c56347e6486fda3a7c98ab44048a43cc54741",
-      "origin": "ai"
+      "en_sha256": "08c8321429f59020ababe542b67c56347e6486fda3a7c98ab44048a43cc54741"
     },
     "dataList[id=501907].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1021,16 +987,15 @@
       "origin": "ai"
     },
     "dataList[id=501907].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [Prey_leiheng]\n<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Oszołamienie przed użyciem tej Umiejętności</u></b></mark></color>\n[WhenUse] zużywa wszystkie Liczniki [BattleSense] jednostki. jeżeli zużyto...\n- ...10+ Liczników, Waga Ataku +1 za każde 10 zużytych Liczników (maks. 4)\n- ...25+ Liczników, Końcowa Moc +1 za każde 4 (suma [Combustion] i [Vibration] głównego celu) (maks. 6)\n- ...50 Liczników, Moc Monety +1 i zadaje +50% obrażeń\n[DefeatDuel] zyskuje 6 [Paralysis]\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu; <color=#ff6000><mark=#ff000040><b><u>nakłada tylko połowę Siły i Liczników [Combustion] oraz [Vibration] nakładanych tą Umiejętnością</u></b></mark></color> (poza wartościami zwiększonymi przez inne efekty)\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)\n[EndSkill] kończy tę turę",
+      "pl": "priorytet: cele z [Prey_leiheng]\n<color=#ff6000><mark=#ff000040><b><u>może stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości; nie przechodzi w Przełamanie przed użyciem tej Umiejętności</u></b></mark></color>\n[WhenUse] zużywa wszystkie Liczniki [BattleSense] jednostki. jeżeli zużyto...\n- ...10+ Liczników, Waga Ataku +1 za każde 10 zużytych Liczników (maks. 4)\n- ...25+ Liczników, Końcowa Moc +1 za każde 4 (suma [Combustion] i [Vibration] głównego celu) (maks. 6)\n- ...50 Liczników, Moc Monety +1 i zadaje +50% obrażeń\n[DefeatDuel] zyskuje 6 [Paralysis]\n[DefeatDuel] zadaje o 80% mniej obrażeń; obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu; <color=#ff6000><mark=#ff000040><b><u>nakłada tylko połowę Siły i Liczników [Combustion] oraz [Vibration] nakładanych tą Umiejętnością</u></b></mark></color> (poza wartościami zwiększonymi przez inne efekty)\n[EndSkill] [FullReload] (1 raz na turę)\n- jeżeli jednostka ma [BulletPropellantSpecial], zamiast tego [ReloadKeepAmmo] (1 raz na turę)\n[EndSkill] kończy tę turę",
       "kr_sha256": "18efc10ff9e55ffc69aaed6e316b1a5ac16a5b7294dd35b5fdf6ec56a97adcd6",
       "en_sha256": "3eecf37451492cd8417a2c6ab9c9d1c2ff17d59c1583e20b590c8f0ea47661de",
       "origin": "ai"
     },
     "dataList[id=501907].levelList[level=1].name": {
-      "pl": "Najdziksze Wybuchowe Szaleństwo Rzeźnika Tygrysów [超絕猛虎殺擊亂斬]",
+      "pl": "Doskonała nawała ostrzy Pogromcy Tygrysów",
       "kr_sha256": "5320e364e320a5633dd1f78d3128e41fab87b859925829c2ceea08c8f362e59a",
-      "en_sha256": "0058a092edee0577598924bad76537f1473659268f8ddb9fbc1858977e0a07e2",
-      "origin": "ai"
+      "en_sha256": "0058a092edee0577598924bad76537f1473659268f8ddb9fbc1858977e0a07e2"
     },
     "dataList[id=501908].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Vibration]",
@@ -1063,10 +1028,9 @@
       "origin": "ai"
     },
     "dataList[id=501908].levelList[level=1].name": {
-      "pl": "Przeładowanie Ostrza Gwiazdy Tianhui",
+      "pl": "Przeładowanie Ostrza Gwiazdy Odwrotu Niebios",
       "kr_sha256": "d32ca4eca2deb40919002f0705e74287c989df67e6da35f37d4d14bca551454a",
-      "en_sha256": "e1cba4de1ee9ba50deed4d5cabb954ea260b8ad628839edb2ee74f6d7238c658",
-      "origin": "ai"
+      "en_sha256": "e1cba4de1ee9ba50deed4d5cabb954ea260b8ad628839edb2ee74f6d7238c658"
     },
     "dataList[id=502001].levelList[level=1].desc": {
       "pl": "[EndBattle] nakłada 6 [BulletPropellantSpecial] na Lei Heng\n[EndBattle] [DisengageCombat]",
@@ -1075,10 +1039,9 @@
       "origin": "ai"
     },
     "dataList[id=502001].levelList[level=1].name": {
-      "pl": "Wsparcie Znaku Wściekłego Tygrysa",
+      "pl": "Wsparcie dzikim tygrysim pociskiem",
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
-      "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a",
-      "origin": "ai"
+      "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a"
     }
   }
 }

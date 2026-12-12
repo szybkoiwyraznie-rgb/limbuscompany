@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<To była cięższa walka, niż myślałem…>",
+      "kr_sha256": "96cf05249b27d237f419e0f717831b9b381f45197565cbd783fac8e934b1302c",
+      "en_sha256": "bda2fd329bff45d959d77dd0a64258c338282bf49554e672d7d0dd4bde758094"
+    },
+    "dataList[id=10].content": {
+      "pl": "A ja chyba zaczynam mgliście rozumieć dlaczego.",
+      "kr_sha256": "988343143501f423b0fa335bf2e23e4ddb8a4732645b975d2115747fa46d1564",
+      "en_sha256": "8c7225cf02e35b2a9fa50c09dd2b5b57e0eae61a1886f6b5d01133eebe36de4c"
+    },
+    "dataList[id=11].content": {
+      "pl": "<Ty jeszcze… tego nie wiesz?>",
+      "kr_sha256": "14fe5c9cc0d87924fa2d61eae9efb18155527e93f4f24192a37d0fa89c2fe54b",
+      "en_sha256": "45bff673c44fea7453995f8b08349e75e40e2dc4b7a224102362b695c8adc238"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Wygląda na to, że do pewnego stopnia już pan to przejrzał, Dante. Nie ma więc potrzeby tego ukrywać.",
+      "kr_sha256": "2cc866a4d4ffe3e435959cf4ffc92bb237349333478c33adc5cbf6816fc1b588",
+      "en_sha256": "9f8bb7fb78b5c7d160f16010f1f27930823752a7ec45e6fa43beb704a0eebe35"
+    },
+    "dataList[id=13].content": {
+      "pl": "Faust na moment wstrzymała oddech, jakby zaskoczona, ale zaraz odzyskała spokój.",
+      "kr_sha256": "3e957197826b719b989123c09fb74439efcd04a15f992bc0d447e9ef92655f1a",
+      "en_sha256": "b12c92d8389d29244204725d9873c72b504c506a2f59c8818d5a0b90fb3b6f78"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tak. Nie stałam się jeszcze Faust, która ma dostęp do tej wiedzy.",
+      "kr_sha256": "ff720c059caf4f311ff0e23cba8a2e5afbc195fed35b240ce2a6988862e1613a",
+      "en_sha256": "5855850826226886977f18e36fc735ab0402e3b255749e424b3f537a308c7ea1"
+    },
+    "dataList[id=15].content": {
+      "pl": "<Nie stałaś się…?>",
+      "kr_sha256": "f9dc6e1682dcf37b096186b0179ff435b40df0901aac8e5bed1b02c07e040c70",
+      "en_sha256": "fb99e75a307b1176197040969562544b17ce882a9c9b042de6b25b6e6c063713"
+    },
+    "dataList[id=16].content": {
+      "pl": "…Jeśli pańska podróż posunie się dalej, być może i ja zostanę uznana, otrzymam uprawnienia i zdobędę kolejną wiedzę.",
+      "kr_sha256": "5f8f712d899a2c8087c3f409e9b7ada5b4dbae6e5dc3047ddc7eef6c17f82c84",
+      "en_sha256": "9438cb0c751375670349afba348c49647a7ceea616dac4990a361d4c63e1913d"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jedno jest pewne: Faust uznaje za pozytywne to, że Dante wciąż się rozwija.",
+      "kr_sha256": "4e3336b9d27e573b1e2948ca418d1cc0473a6b5396e2251f8c87d45d841f719f",
+      "en_sha256": "39388ded4d1ce6fce1439ebd319462866948f81719147ab2a9b11cd6168f3ea7"
+    },
+    "dataList[id=18].content": {
+      "pl": "<…No tak.>",
+      "kr_sha256": "2db2cdc08611db8616e9b1b5ec262bded1460a24f156d0084180f40546abc2c7",
+      "en_sha256": "3abedd07ed07d56b7ccae563dba849dc585ab85dde02c596b778657ec2ec2d6b"
+    },
+    "dataList[id=19].content": {
+      "pl": "Wiedza przybywa w miarę podróży… czyli.",
+      "kr_sha256": "21e3d0c0ac55950dfaed4fca240edc926819259219d9c9742865fe04699bdb35",
+      "en_sha256": "b91ca3a79bd1caa1a39c32fdf30ebf401b580e53b70eff1e5d59333306f5a0a4"
+    },
+    "dataList[id=1].content": {
+      "pl": "Według ustaleń Faust obecna sytuacja jest powtórzeniem jednej z bitew z pewnej przeszłości Biblioteki… stoczonej o pełne otwarcie miejsca zwanego Piętrem Historii.",
+      "kr_sha256": "61bb52d420134437b16895b31249af7978ec53c7c677a6a497cb0dcf8efd4e7d",
+      "en_sha256": "0ccb060e7891d91302d6f6d1a0924bb054847a1d71a6e14ce2749099fbd01b65"
+    },
+    "dataList[id=20].content": {
+      "pl": "Przyszło mi do głowy, że może właśnie dlatego Faust tak często milkła w połowie wyjaśnień.",
+      "kr_sha256": "dd61649d62aada85459f07727ab6b09b5a9ea76c9808b7f7a93058e0f53d98a1",
+      "en_sha256": "6e9d087f59fe74417de43b5b4338600ebcbf92e15558f0ef1b36a8a34402fc02"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nie wiem jeszcze, jak długo potrwa ta podróż, ale…",
+      "kr_sha256": "bc6594da079eb04b4d3f86b66b209e179ca38bffce16e3ef5d24e5694b2c1b4c",
+      "en_sha256": "bbe61c3918f80f0bcb67e5e6c15fdea09957ae7696e0e1fc5258eda166d8b623"
+    },
+    "dataList[id=22].content": {
+      "pl": "<…Może kiedyś dotrzemy nawet do tej całej Biblioteki.>",
+      "kr_sha256": "a9b9ee09435d0cce7f213a1c4dbf652def62ab342baaf49d9ec43c8a733c26eb",
+      "en_sha256": "b11ee96368730aa047ba01923411445b02123613d8c4d60b958f5abc3ca09367"
+    },
+    "dataList[id=23].content": {
+      "pl": "Z tą myślą wróciłem do Grzeszników, którzy kręcili się wokół Anomalii rozsypanej na kartki.",
+      "kr_sha256": "027362e963ae4255e792879ab15c2d2c45b36556bbe2a1cf9f7de2c74afd212e",
+      "en_sha256": "58d3e01deb88fb0b490856b0bedbb128b6a4efafc9dfac1a9dbe1bf66ca5e207"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Ee… wybacz, większości nie rozumiem.>",
+      "kr_sha256": "c056a4b3b523696097d25f5d33765283f7e9e23fdc381cae16d192c06c187a7a",
+      "en_sha256": "5dcd500b576ad3257ad8e26fd8cfe5f66dbdcdfc806ec4c39b9e602b821a667a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Skoro jest Piętro Historii, to znaczy, że są też inne piętra?",
+      "kr_sha256": "d1cc4a0cc4d45c442528a033a47dd1723cb8233e7d1f09135e2c13cefe6adddc",
+      "en_sha256": "b6f7604dc1086216b0d1f4c1b93e77ed72fdeff0f9750ff30268d31e4f27bb74"
+    },
+    "dataList[id=4].content": {
+      "pl": "Na to wygląda. Z zebranych informacji wynika, że jak w zwykłych bibliotekach istnieją piętra poświęcone na przykład literaturze albo religii.",
+      "kr_sha256": "99129ab112bc36dc41261bfc526c41a9378ee0d5d7d4f2fe0c99128c81f571ff",
+      "en_sha256": "cf7a9bd76a756cad29c2b8753c140f543ccb812c80fefae2200962188cb5a432"
+    },
+    "dataList[id=6].content": {
+      "pl": "Brzmi to jak opowieść o najzwyklejszej bibliotece, ale… na pewno chodzi o coś zupełnie innego.",
+      "kr_sha256": "a983602cc1ed8610af2cf3f5ce68d2758dbbf43b880e6bc1654d3b5f64cd1c98",
+      "en_sha256": "225181047fbacaa981357476050ef2265119b57c39f4489654202a0a61f19b7b"
+    },
+    "dataList[id=7].content": {
+      "pl": "<Faust, możesz mi powiedzieć o tej Bibliotece coś więcej?>",
+      "kr_sha256": "36613f913ae5c33b1a6db8ddb141bd2a7d25c8f9d7b264792242722aa227060b",
+      "en_sha256": "46bbaae96142d2afc72a16f1a86eb91ab1c21528f709c34899c1008a955273ff"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "cb76fc640d2ede2be006cc18dcd3c1f22febc0b826ff06a55bee9f7ad73ee5d2"
+    },
+    "dataList[id=9].content": {
+      "pl": "W głosie Faust zdaje się pobrzmiewać lekkie zakłopotanie.",
+      "kr_sha256": "cbb36a7dbe449c03518c0f9bcbd6b0e883b93f30207c979c7a3d1ba3f6fa2ae5",
+      "en_sha256": "7c640c3978542b4f50dc79dde6b26d555c7b3464abcbbf1ab50209696a7ca902"
+    }
+  }
+}

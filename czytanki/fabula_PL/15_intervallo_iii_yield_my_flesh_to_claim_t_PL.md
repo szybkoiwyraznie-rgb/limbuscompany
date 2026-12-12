@@ -2,1014 +2,1017 @@
 
 *rok 984-10 · T Corp. · Dystrykt 20*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 9 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
 ### Etap 1 · Zaułki Dystryktu 20
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Na pokładzie Mephistophelesa*
 
-> Ile minęło, odkąd wjechaliśmy w Zaułki T Corp.?
-> Świat za oknami autobusu jeszcze bardziej wyblakł z barw, zamieniając się w mętną, szarą przestrzeń.
-> Wpatrujący się w szybę Heathcliff nagle marszczy brwi.
+> Ile to już czasu minęło, odkąd minęliśmy wjazd do Zaułków T Corp.?
+> Za oknem barw jest jeszcze mniej niż przedtem; wszystko zdaje się zamieniać w mętną, szarą przestrzeń.
+> Heathcliff, który wyglądał przez okno razem ze mną, marszczy brwi.
 
 *— Przed walką —*
 
 #### Na pokładzie Mephistophelesa
 
-**Heathcliff:** So we're finally here, eh...
-Heathcliff looked out the rattling bus window with a dour expression.
-Though it wasn't raining, the world outside was grey and opaque like an overcast sky. Black, pungent clouds of smoke had long devoured the atmosphere.
-So this is the kind of place Heathcliff used to roam...
-**Yi Sang:** The color remains grey this deep into the heart of the Backstreets. I recall with quite the certitude that the T Corp. I arrived at after my departure from S Corp. was sepia-hued.
-**Faust:** This phenomenon can be explained by the fact that the technology used to drain our saturation is situated at the center of T Corp. It has been reported that such variations in hue may occur in areas further away from its sphere of influence.
-**Yi Sang:** Ah, I understand. Then...
-Two other Sinners immediately jumped in on the conversation to direct it away from whichever obscure subject Yi Sang and Faust were about to steer it into.
-**Rodion:** OH! Right, I had something to ask you guys!
-**Gregor:** Ohh, yeah! Uh, m-me too.
-**Rodion:** What? I-I mean yeah! That's, uh... oh, yeah. The buildings here look a little different from where Yi Sang used to live... so I'm just wondering if there's anything up with that.
-**Gregor:** Exactly! That's exactly what I was about to ask.
-**Dante:** ......
-It's been a while since we started on this journey together. I was starting to grow more comfortable with the Sinners.
-Maybe that's why I found Gregor and Rodya's valiant effort to keep this conversation remotely comprehensible to most occupants of the bus... pretty amusing.
-**Yi Sang:** Ah, allow me to elaborate, then. To discuss this subject, we must first—
-And Yi Sang, unknowingly shooting down their effort by jumping into another complicated discussion, was another sight I'd become familiar with.
-While I was curious about the technology T Corp. uses to drain our color, and about the behind-the-scenes of T Corp.'s operations...
-... it wasn't something that could be answered now. I decided to table that discussion for later.
-Instead, I approached Heathcliff. He was sitting all by his lonesome, clearly in deep thought.
-**Heathcliff:** ... Hm? Ah, Clockhead.
-**Dante:** Still wracking your head about what to wear to Wuthering Heights?
-**Heathcliff:** What?! N-no. It's nothing like that.
-Heathcliff protested, jumping up from his seat. Looks like I hit the nail right on the head.
-**Heathcliff:** Fine, I was. A little bit. But... I was mostly reminiscing.
-Mm, I do remember hearing that Heathcliff used to live in the Backstreets.
-A part of some... Syndicate, if I recall correctly.
-Vergilius did say that we were going through the Backstreets instead of going straight to the T Corp. Nest for a reason. And that it was because of the company's orders.
-**Dante:** ... Maybe there's something for us to do here? Heathcliff did spend some time in the T Corp. Backstreets, after all.
-**Dante:** Maybe we'll run into a Golden Bough here...?
-**Ishmael:** No chance. If the Golden Bough was as common as any other twig in some Backstreets, why'd we be doing any of this globetrotting waste of time?
-**Dante:** T-true, I guess...
-**Heathcliff:** ... Besides, Wuthering Heights is... quite the manor in more ways than one. You won't find it anywhere near some run-down Backstreets like this.
-**Heathcliff:** There's a chasm of wealth between these poor alleyway sods and... them.
-**Heathcliff:** After all, they've sent me an invitation. Quite obvious that we'll find our Golden Bough in that manor, innit? Or at least somewhere in the same Nest?
-**Faust:** ... Correct. We will eventually travel to T Corp.'s Nest.
-Heathcliff continued to speak in a low voice. The hubbub from outside the bus seemed to blend with his words, turning into a mass of murmurs. There was a sort of commotion outside...
-**Heathcliff:** Before we talk about wherever our eventual destination is, we'll have to clear the road of some blockage.
-**Vergilius:** Your intuition is half-right, Heathcliff.
-**Heathcliff:** Hmpfh?!
-Heathcliff, who was muttering to himself in an uncharacteristic daze, jolted awake.
-**Heathcliff:** Bloody hell... what's wrong with you and the vroom-vroom lass? Neither of you ever do anything with a proper forewarning.
-**Vergilius:** I simply did not see the necessity in warning you.
-**Vergilius:** Anyway, those outside the bus are our 'targets'.
-**Dante:** Targets...?
-**Meursault:** I believe that he means to say that they must be eliminated.
-**Vergilius:** I feel compelled to let you know that that is not the only implication of the word 'target'. Though I am yet to be informed of the precise details of this mission, that is...
-**Vergilius:** Regardless, you are to make contact with a 'target' among them.
-**Vergilius:** Find the target, then extract the necessary intel. Is this clear enough for you, manager?
-**Dante:** How are we supposed to find this 'target' if you're not even going to tell us who it is...?
-**Faust:** Dante asks if there are any identifying characteristics to this 'target'.
-**Vergilius:** I'm sure you'll find out when you get there... You are asking me questions I have no answers to, Dante. Don't waste your time.
-**Vergilius:** Well... Off the bus, all.
-I was somewhat wary of the way Vergilius answered me, but... even in murky situations like these, we've always managed to pull through anyway.
-I'm sure things'll get a little clearer once we get there. I slowly disembarked the bus with the rest of the Sinners.
+**Heathcliff:** No to jednak przyjechaliśmy…
+Heathcliff, z twarzą skrzywioną w ponurym grymasie, patrzył przez telepiącą się szybę.
+Za oknem świat mętny i szary, choć wcale nie pada, a czarny, gryzący dym zasnuwa całe niebo.
+Czy to po takich miejscach Heathcliff kiedyś się włóczył?
+**Yi Sang:** Wciąż blaknie w popielatą szarość, zda się. A przecież osada, do której zbiegłem z S Corp., była, o ile pamiętam, malowana w sepii.
+**Faust:** Bo urządzenie T Corp., które zbiera barwy, znajduje się w centrum. Odnotowano już, że z dala od strefy jego działania może występować takie zjawisko.
+**Yi Sang:** Ach, więc to tak. Zatem…
+Gdy tylko wygląda na to, że Yi Sang i Faust znów zaczną jakąś zawiłą rozmowę, część Grzeszników w popłochu zmienia temat.
+**Rodion:** Aaa! Właśnie, skoro o tym mowa~
+**Gregor:** A, no tak, o tym?
+**Rodion:** Hm? No! No… Tam, gdzie mieszkał Yi Sang, budynki chyba wyglądały jakoś inaczej niż tu, tak sobie pomyślałam~
+**Gregor:** No właśnie! O tym chciałem pogadać.
+**Dante:** …
+Może to dlatego, że spędziłem z nimi już niemało czasu…
+…że to, jak Rodion i Gregor podają sobie piłeczkę, byle tylko nie dopuścić do kolejnej trudnej rozmowy, wydaje mi się całkiem zabawne.
+**Yi Sang:** O, rzecz ma się tak…
+A Yi Sang, który z pełną powagą zabiera się do wyjaśnień, też jest dokładnie taki, jakiego można się było spodziewać.
+Chętnie posłuchałbym więcej o tym, czym jest urządzenie zbierające barwy i jak T Corp. wygląda od kuchni, ale…
+…to nie informacje, które da się zdobyć tylko teraz. Odłożę to na później.
+Z tą myślą podszedłem do Heathcliffa, który siedział sam, pogrążony w rozmyślaniach.
+**Heathcliff:** …Hę? A. Zegarowy Łeb.
+**Dante:** Wciąż się zastanawiasz, w co się ubrać do Wuthering Heights?
+**Heathcliff:** Co?! T-to nie tak.
+Heathcliff aż podskoczył, jakbym przejrzał go na wylot.
+**Heathcliff:** Znaczy, nie że w ogóle o tym nie myślałem… Ale bardziej mi się przypominają stare czasy i takie tam.
+Hm, skoro o tym mowa, Heathcliff wspominał chyba, że przez jakiś czas działał w Zaułkach.
+Słyszałem też chyba, że należał do jakiegoś Syndykatu.
+A ostatnio Vergilius mówił… że nie jedziemy prosto do T Corp., tylko przez Zaułki, bo takie są polecenia firmy.
+**Dante:** …To znaczy, że tym razem mamy coś do załatwienia w samych Zaułkach, w których działał Heathcliff?
+**Dante:** Może jest tam Złota Gałąź…
+**Ishmael:** Jakim cudem? Gdyby to było coś w rodzaju zgniłego patyka, który wala się po Zaułkach, czy użeralibyśmy się z tym wszystkim jak głupi?
+**Dante:** N-no, w sumie racja…
+**Heathcliff:** …Zresztą taka rezydencja, wielka pod tyloma względami, nie może przecież stać gdzieś przy takich Zaułkach, nie?
+**Heathcliff:** Między ludźmi, co się włóczą po zaułkach jak żebracy, a… nimi jest przepaść, i to nie byle jaka.
+**Heathcliff:** Skoro mnie zaprosili, to jasne jak słońce, że tym razem Złota Gałąź będzie w Gnieździe, w którym stoi ta rezydencja. Zgadza się?
+**Faust:** …Zgadza się. Ostatecznie udamy się do Gniazda T Corp.
+Heathcliff mówi to cicho, pod nosem, a do jego głosu zdaje się mieszać jeszcze jakiś gwar.
+**Heathcliff:** A zresztą… ostatecznie czy na początek, żeby cokolwiek zrobić, trzeba najpierw sprzątnąć tych, co się tam pętają pod nogami.
+**Vergilius:** W połowie masz rację.
+**Heathcliff:** Uch?!
+Heathcliff, który mamrotał jak ktoś zupełnie inny, w jednej chwili wytrzeszczył oczy i podniósł głos.
+**Heathcliff:** A, szlag… Ty i Brum-brum jesteście siebie warci. Nigdy niczego nie zapowiecie, co?
+**Vergilius:** Nie widzę potrzeby, by cokolwiek zapowiadać.
+**Vergilius:** Tak czy owak, ci na zewnątrz to “cel”.
+**Dante:** Cel…?
+**Meursault:** Rozumiem przez to obiekt do eliminacji.
+**Vergilius:** Nie tylko to oznacza. Dokładnych informacji nie było, ale…
+**Vergilius:** W każdym razie w tej zgrai jest podobno ktoś, z kim należy nawiązać kontakt.
+**Vergilius:** Wystarczy go znaleźć i wydobyć informacje. Kierowniku, czy to jasne?
+**Dante:** Jak mamy znaleźć cel, o którym nic nie wiemy…?
+**Faust:** Dante pyta, czy nie ma sposobu, by ustalić, kto jest celem.
+**Vergilius:** Na miejscu się okaże… Nie ma sensu pytać mnie o informacje, których sam nie mam, Dante.
+**Vergilius:** A zatem… wszyscy wysiadać.
+Odpowiedź Vergiliusa nie dawała mi spokoju, ale… w takich sytuacjach zawsze jakoś sobie radziliśmy.
+Na pewno znajdzie się jakiś sposób. Z tą myślą powoli wysiadłem z autobusu razem z Grzesznikami.
 
 ### Etap 2 · Starcie
 
-*Miejsce: Zaułki T Corp.*
+*Miejsce: Gdzieś w Zaułkach T Corp.*
 
-> Gdy tylko wysiedliśmy z autobusu, ujrzeliśmy dwie grupy szermierzy w powiewających czarnych szatach, ścierające się ze sobą na miecze.
-> Jedna strona walczyła głośno i z rozmachem, druga zaś — może zepchnięta do obrony — zdawała się ciężka i posępna.
-> Co właściwie mamy tu zdobyć?
+> Ledwie wysiedliśmy z autobusu, ujrzeliśmy walczące grupy ludzi w powiewających czarnych strojach, z dłońmi na rękojeściach.
+> Jedni byli dość hałaśliwi, drudzy, może dlatego, że przegrywali, wyglądali posępnie i ponuro.
+> Co właściwie mamy od nich uzyskać?
 
 *— Przed walką —*
 
-#### Backstreets of T Corp.
+#### Gdzieś w Zaułkach T Corp.
 
-**???:** That one's headed your way, aniki!
-**???:** Don't worry about me, I'll handle him! Try not to get yourself killed, ya got that?!
-**Dante:** What a mess...
-We walked out of the bus and right into what appeared to be a battlefield of a violent gang war.
-Black cloaks flutter under the grey sky, and bloodthirsty blades clash violently. The bus had stopped not even 30 paces away from the thick of the battle.
-**Ishmael:** They're... the Kurokumo Clan?
-Kurokumo Clan. I've heard of them before.
-I'm sure we had some Identities from that Syndicate. Some Identity Cards said 'Wakashu' too.
-They're a pretty large subsidiary of an even larger Syndicate called 'The Thumb'. I think the Identities wore outfits similar to the ones they're wearing here.
-**Heathcliff:** It's gotta be a strife.
-Heathcliff replied in a monotone voice like he was reading from an encyclopedia.
-**Heathcliff:** It ain't a rare sight to see Syndicates fighting one another in the Backstreets.
-**Heathcliff:** Must be somethin' about street tax or some other trivial turf dispute.
-**Don Quixote:** Leeches...! Bloodsucking curs seeking to oppress and exploit the weak with violence! Fie, there is nary a place these scum do not infest...
-**Heathcliff:** It ain't anything new, lass... Most Syndicates are like that. The only difference between 'em is how far they're willing to go.
-**Heathcliff:** Like... right, there he is. Blokes like that one over there. The one walking right at us.
-Heathcliff raised his bat and pointed it at the approaching man.
-He wore the same outfit as the other Kurokumo Clan members.
-**???** (*Kurokumo Clan*): The hell are you lookin' at? Crowdin' like you're here to start shit...
-**???:** Gonna keep pointing that bat at me? You wanna go? Is that it?
-**Outis:** Hey, lower your weapon. Let's not do anything rash—no need to escalate this further, is there?
-Outis stepped in to warn Heathcliff, but he did not budge. He remained motionless, the bat still raised and pointing threateningly at the approaching man.
-**Heathcliff:** Won't matter what we do here. It's a foregone conclusion.
-**Sinclair:** ... That we're going to have to fight him?
-**Heathcliff:** Right on, lad.
-**Heathcliff:** They're in the middle of a strife. They'll be real sensitive about making it clear that this is their turf.
-**Heathcliff:** What better way to do it than forcing some unwitting travelers to pay the toll for the road?
-**???:** Heh, looks like we've got a smart one 'ere.
-The Kurokumo Clan henchman strutted before us like he owned the place.
-**Ishmael:** Just as I begin to wonder about how dumb you could possibly be... you show your shrewd detective side. Gotta say, it's a real mystery.
-Ishmael muttered at Heathcliff, who was shrugging at us with an expression that clearly read 'I told you so'.
-**???:** Well, since it looks like you clowns already know how this works... lemme get straight to the point.
-**???:** The toll is five-hundred-thousand Ahn. Per person.
-**Don Quixote:** F-f-f-fffive-hundred-thousand Ahn?!?!
-**???:** Lessee 'ere... One, two... right, I count thirteen of you here. And since you guys all rode in on a bus, I'm sure there's a driver in there, too.
-**???:** Don't ya skimp out on us, now. I'd like it if we didn't have to make this business... messy by going through the bus ourselves.
-**Rodion:** Didya hear that, Dante? This is totally a highway robbery.
-**Dante:** It kind of is, isn't it?
-Well, it didn't really matter how much they were asking for. I wasn't going to negotiate with them anyway.
-**Ishmael:** …….
-Ishmael turned and looked quietly in my direction. I nodded back.
-**Don Quixote:** Halt! There, in that field of battle...!
-Don Quixote pointed at... something.
-**Don Quixote:** There lies a wounded dame... We must make haste and rescue her! ... Thou wouldst agree, no?
-Just as Don Quixote said, I could catch a glimpse of someone bleeding out on the ground through the chaos of clashing blades and black cloaks.
-**Heathcliff:** Oi, what'd I say about this 'justice' rubbish? This is a Syndicate turf war, yeah? No one's more or less honourable than the other.
-**Meursault:** Agreed. It is no complicated mathematics to expect unnecessary allied casualties in this effort should we involve ourselves in this conflict.
-**Don Quixote:** Alas, I do not wish to leave her behind so undefended...
-I guess it's an improvement... In the early days of our adventures, we would've been dragged into this conflict five minutes ago thanks to Don Quixote's recklessly valiant rescue attempt.
-**Don Quixote:** Mmmhh...
-I suppose she's learned her lessons by trials of fire. She was starting to show restraint for once.
-... But it's a bit different this time.
-**Dante:** Okay, so I do think that we have to help that woman. But—
-**Don Quixote:** OOOOOOOOO?!
-**Heathcliff:** What?!
-**Ishmael:** Manager...? I didn't think that this was what that nod was about...?
-**Dante:** No, no. I'm not saying that we should get involved because 'it's the right thing to do' or anything like that.
-If Vergilius was telling us the truth earlier, there is a chance that we were purposefully made to drive right through this strife. Which means that there must be something here they're expecting us to find...
-They always put us in harm's way for a reason, after all.
-**Dante:** ... I just have a feeling that the wounded woman might have something to tell us. Maybe... an intel of some kind.
-**Dante:** And... if it turns out that we were supposed to get that intel from the Kurokumo Clan and not that woman, then I suppose we'll have to beat it out of them.
-**Outis:** ... Oho.
-**Outis:** Marvelous, Executive Manager! I, Outis, am actually awestruck by your genius!
-... 'Actually'? What, is she implying that her usual flattery is phony?
-**???:** I don't like the way you're treating the Kurokumo Clan like we're some pack of stray dogs...
-**???:** And don't think I missed that sympathetic look you gave her. Which could only mean...
-**???:** ... that you clowns are chummy with the Blade Lineage.
-I could practically hear our negotiations(not that I was going to negotiate) falling apart as the man drew his blade.
-**Outis:** A rational deliberation followed by a sensible decision. I will return my appreciation for your magnificent leadership with a flawless victory.
-**Outis:** All units! Prepare for battle!
+**???:** Szefie! Leci na szefa!
+**???:** Sam go dorwę! Ty lepiej pilnuj własnej skóry!
+**Dante:** Ale rozróba…
+Ledwie wysiedliśmy z autobusu, ujrzeliśmy brutalną bijatykę dwóch band.
+Łopoczą czarne poły, zderzają się ostrza: krwawa scena rozgrywa się na żywo zaledwie jakieś trzydzieści kroków od nas.
+**Ishmael:** To… Klan Kurokumo?
+Klan Kurokumo. Coś mi to mówi.
+Na pewno był wśród Tożsamości. Widziałem też kiedyś na karcie Tożsamości napis “wakashu”.
+Liczna organizacja podrzędna, działająca pod wielkim Syndykatem zwanym Kciukiem. Tożsamości chyba też nosiły podobne stroje.
+**Dante:** Chyba tak… Ale z kim oni się biją?
+**Heathcliff:** No… pewnie wojna o wpływy.
+Heathcliff powiedział to spokojnym głosem, jakby to była najoczywistsza rzecz pod słońcem.
+**Heathcliff:** Syndykaty prują się między sobą w Zaułkach na okrągło, nie?
+**Heathcliff:** Pewnie znowu kłócą się o haracz albo o to, czyj to teren.
+**Don Quixote:** Wszędzie ich pełno, zaiste… tych, co siłą wynoszą się ponad innych i wysysają krew ze słabszych!
+**Heathcliff:** Nic nowego… Różnica jest tylko w tym, jak daleko się posuną. Syndykaty są przeważnie podobne.
+**Heathcliff:** Na przykład… o, właśnie. Taki typ zawsze w końcu przylezie.
+Heathcliff wskazał gdzieś kijem, który trzymał w ręku…
+…a stamtąd ciężkim krokiem zmierzał ku nam ktoś w takim samym stroju jak członkowie Klanu Kurokumo.
+**???** (*Klan Kurokumo*): Co jest? Wy. Zleciało się was ponad dziesięciu…
+**???:** Opuścisz ten kij czy nie? Szukasz zadymy?
+**Outis:** Hej, na razie unikajmy gwałtownych ruchów. Drażnienie go nic dobrego nie da, nie sądzisz?
+Outis upomniała Heathcliffa, który uniósł kij, ale on najwyraźniej nie zamierzał jej słuchać.
+**Heathcliff:** Skoro wiadomo, jak to się skończy, to po co?
+**Sinclair:** …Czyli koniec końców musimy z nim walczyć?
+**Heathcliff:** Jasna sprawa.
+**Heathcliff:** Toczyli wojnę o wpływy, więc na pewno będą się upierać, że to ich teren.
+**Heathcliff:** A tu akurat przejeżdżają jacyś obcy… to zażądają myta.
+**???:** Heh, kumaty jesteś.
+Członek Klanu Kurokumo, bo na to wyglądał, stanął przed nami, jakby to była najzwyczajniejsza rzecz pod słońcem.
+**Ishmael:** Ilekroć zaczynam się zastanawiać, jaki z niego głupek, w takich sprawach nagle gada gładko jak detektyw. Zdumiewające.
+Ishmael mruknęła to do Heathcliffa, który obejrzał się na nas i wzruszył ramionami, jakby mówił: “A nie mówiłem?”
+**???:** Skoro wszystko kumacie, to krótko i na temat.
+**???:** Myto: pięćset tysięcy ahn od łebka.
+**Don Quixote:** P-p-p-pięćset tysięcy ahn?!
+**???:** Zobaczmy… jeden, dwa… trzynaście łbów. Ten autobus z tyłu to pewnie wasz, nie? To i kierowca się znajdzie.
+**???:** Jego też liczcie. Nie komplikujcie sprawy, żebyśmy nie musieli grzebać w środku. Ilu was tam jeszcze siedzi, za tylu płaćcie, uczciwie.
+**Rodion:** Dante, słyszałeś? Woła jakąś kosmiczną sumę, nie?
+**Dante:** Trochę tak, co?
+Cóż… bez względu na kwotę i tak nie zamierzałem negocjować o pieniądze.
+**Ishmael:** …
+Widząc, że Ishmael uważnie mi się przygląda, kiwnąłem jej głową.
+**Don Quixote:** Stójcie! Tam, za nimi…
+Wtem Don Quixote wskazała gdzieś palcem.
+**Don Quixote:** Leży tam ranna osoba… Czyż nie winniśmy jej pomóc?
+Rzeczywiście, wśród chaosu walki co rusz miga ktoś, kto leży i broczy krwią.
+**Heathcliff:** Ej, mówiłem ci, żebyś nie przesadzała z tą zabawą w sprawiedliwość. Syndykat bije się z Syndykatem, to po czyjej stronie chcesz stanąć?
+**Meursault:** Zgadzam się. Ponadto nie ma ani uzasadnienia, ani polecenia, by ratować tę osobę za cenę strat w chaotycznej walce.
+**Don Quixote:** Ależ zostawić ją tak bezbronną…
+Może to i powód do ulgi… Dawna Don Quixote, cokolwiek by kto mówił, rzuciłaby się tam pierwsza, zanim ktoś zdążyłby otworzyć usta.
+**Don Quixote:** Hmmm…
+Narobiła już tylu widowiskowych kłopotów, że teraz chyba zaczyna się hamować.
+Tyle że tym razem sytuacja jest trochę inna.
+**Dante:** Nie, ja akurat uważam, że trzeba jej pomóc, tylko że…
+**Don Quixote:** Ooo?!
+**Heathcliff:** Co?!
+**Ishmael:** Kierowniku…? Kiwa pan głową, jakby wszystko było jasne, a potem coś takiego? Kłopot z panem…
+**Dante:** Nie, nie. Nie chodzi mi o moralność.
+Jeśli, jak mówił Vergilius, firmie zależało na tym, żebyśmy wmieszali się w tę rozróbę, to pewnie musimy tu zdobyć jakieś informacje.
+Dotąd zawsze tak było, kiedy rzucano nas w sam środek walki.
+**Dante:** Pomyślałem, że ta osoba może mieć jakieś informacje.
+**Dante:** No… a jeśli to Klan Kurokumo ma informacje, to i tak wyciągniemy je przy okazji, kiedy będziemy się z nimi rozprawiać.
+**Outis:** …Oho.
+**Outis:** Znakomicie, Kierowniku. Ja, Outis, jestem pod szczerym wrażeniem!
+Brzmi to trochę tak, jakby zwykle wcale nie mówiła szczerze…
+**???:** Słucham i słucham… i widzę, że traktujecie Klan Kurokumo jak przybłąkane kundle…
+**???:** A te gadki, czy ją ratować, czy nie… Tak. Wy.
+**???:** Macie coś wspólnego z Rodem Ostrza.
+Odgłos zrywanych negocjacji (których i tak nie zamierzałem prowadzić) wysunął się z pochwy u pasa przeciwnika.
+**Outis:** Racjonalny namysł i trafny wybór. Odpłacę się za nie zwycięstwem, bez dwóch zdań.
+**Outis:** Wszyscy! Gotowi do walki!
 
 *— Po walce —*
 
-**Ryōshū:** S.A.D. All bark, no bite. Truly a disappointment.
-While the rest of the Sinners were slowly recovering from the excitement of battle, Don Quixote did not waste a second before bolting forth to the woman's side.
-**Don Quixote:** Hark! Art thou— Ah, I must check thy pulse...
-**Hong Lu:** Ooh~ You can check her pulse through her forehead? Didn't know that was possible~
-**Don Quixote:** Mhm! The lady lives!
-**Heathcliff:** Haah... so this lass has the intel we need?
-The Sinners one by one began to gather around the woman.
-She was dressed in an all-black garb like the Kurokumo Clan members, but her weapon and her outfit were unmistakably distinct.
-**Dante:** Blade Lineage, huh...
-I looked around at the defeated Kurokumo Clan members, then back at her. The difference became even more apparent.
-**Don Quixote:** …….
-Don Quixote slowly and tragically shook her head after checking the pulse on others.
-**Outis:** Executive Manager. I have questioned some Kurokumo Clan members during the battle, but no notable intelligence has been gained.
-**Dante:** So it's just her, then... I hope my gut feelings prove me right.
-**Don Quixote:** The lady doth appear to be the sole survivor... We must move her to the bus and administer first aid posthaste. What dost thou say to that?
-**Dante:** ... Yeah. Don't see any other way.
-We don't carry a first aid kit with us and I can't turn the clock to heal her, so...
-**Dante:** Meursault? Do you mind carrying her back to the bus?
-**Meursault:** I do not.
-Thus we made our way back to the bus, Meursault carrying the dying Blade Lineage member.
+**Ryōshū:** S. Ł. A. B. O. Nic sobą nie reprezentowali, tylko tupetu mieli w bród.
+Grzesznicy po walce zbierali się w sobie, a Don Quixote jak pocisk wystrzeliła w stronę leżącej osoby.
+**Don Quixote:** Hejże! Ach, trzeba zbadać puls…
+**Hong Lu:** Och~ Puls bada się na czole? Tak też można?
+**Don Quixote:** Hm! Żywa!
+**Heathcliff:** Ech… Czyli ta tu niby ma jakieś informacje?
+Grzesznicy jeden po drugim gromadzą się przy leżącej.
+Czarny strój od stóp do głów niczym nie różnił się od strojów Klanu Kurokumo… ale broń i krój ubrania były subtelnie inne.
+**Dante:** Ród Ostrza, tak mówili…
+Kiedy rozejrzałem się wokół, różnice stały się jeszcze wyraźniejsze.
+**Don Quixote:** …
+Widać było nawet to, jak Don Quixote, badając puls kolejnych leżących, ze smutkiem kręci głową.
+**Outis:** Kierowniku. Podczas walki przesłuchałam kilku członków Klanu Kurokumo, ale nie uzyskałam żadnych godnych uwagi informacji.
+**Dante:** Zostaje tylko ona… Oby przeczucie mnie nie myliło.
+**Don Quixote:** Zda się, że żywa jest jeno ona… Może przeniesiemy ją wpierw do autobusu i udzielimy jej pierwszej pomocy?
+**Dante:** …Tak. To chyba najlepsze wyjście.
+Nikt nie ma przy sobie apteczki, a ja nie mogę dla niej cofnąć zegara.
+**Dante:** Meursault, zanieś ją do autobusu. Proszę.
+**Meursault:** Tak jest.
+I tak wróciliśmy do autobusu, zabierając ze sobą konającą członkinię Rodu Ostrza.
 
 #### Na pokładzie Mephistophelesa
 
-**Vergilius:** I see that you've hauled in another baggage.
-... Vergilius didn't seem very happy about this.
-**Vergilius:** Manager... since when did bringing in unauthorized, unverified 'guests' into our bus become such an... acceptable practice?
-**Dante:** We had no choice... We have to save her first if we're going to get any answers out of her.
-**Faust:** Dante explains that this individual will be of no use to us deceased. If she carries the intel we need, then we must first ensure that she survives.
-**Faust:** On that, Faust agrees with Dante's decision.
-**Vergilius:** Hm...
-**Vergilius:** Hah, what's done is done. However, do be mindful of bringing in strangers onto this bus from now on, Dante.
-I had a feeling that Vergilius had much more to say than that, but he simply sighed and dropped the subject.
-**Dante:** ... Welp.
-**Don Quixote:** I-I believe that Manager Esquire hath made a decision most just.
-**Dante:** Mmh, thanks...
-Just as I was starting to dread that this bus was doomed to be eternally uncomfortable, Yi Sang emerged from the Backdoor with good news.
-**Yi Sang:** I have done what I can. Now—
-And before he even finished his sentence...
-**???** (*Blade Lineage*): Mmh...
-... the woman was awake.
+**Vergilius:** Znów przywlekliście jakiś bagaż.
+…powiedział Vergilius z wyraźnym niezadowoleniem.
+**Vergilius:** Kierowniku… czy wpuszczanie nieuprawnionych gości stało się już czymś oczywistym?
+**Dante:** Nie było wyjścia… Pomyślałem, że najpierw trzeba ją uratować, bo inaczej nic z tego nie będzie.
+**Faust:** Mówi, że uznał za konieczne najpierw ocalić osobę, która prawdopodobnie ma informacje.
+**Faust:** Faust również się z tym zgadza.
+**Vergilius:** Hm…
+**Vergilius:** Ha, co się stało, to się nie odstanie. Ale proszę nadal zachować ostrożność, Dante.
+Wyglądał, jakby chciał powiedzieć coś jeszcze, ale tylko raz westchnął i nie ciągnął tematu.
+**Dante:** …No cóż.
+**Don Quixote:** J-jam zdania, że Mości Kierownik postąpił słusznie.
+**Dante:** Tak, dzięki…
+Kiedy już myślałem, że niezręczna atmosfera nigdy nie opuści autobusu, od strony Tylnych Drzwi powoli nadszedł Yi Sang.
+**Yi Sang:** Wszystkie zabiegi ukończone. Teraz…
+I zanim zdążył dokończyć…
+**???** (*Ród Ostrza*): Mmm…
+…nasza ranna się ocknęła.
 
-### Etap 3 · Ród Władający Ostrzem
+### Etap 3 · Ród, który włada ostrzem
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Na pokładzie Mephistophelesa*
 
-> Zabraliśmy ranną, nieprzytomną kobietę do autobusu.
-> Nasłuchałem się wprawdzie od Vergiliusa, ale… czułem, że tak należy postąpić, więc zamierzam doprowadzić sprawę do końca.
-> …Właśnie odzyskuje przytomność.
+> Wnieśliśmy do autobusu rannego, nieprzytomnego człowieka.
+> Vergilius mnie zbeształ, ale… uznałem, że tak będzie słusznie, więc zamierzam doprowadzić to do końca.
+> …Akurat, zdaje się, odzyskuje przytomność.
 
 *— Przed walką —*
 
 #### Na pokładzie Mephistophelesa
 
-**???** (*Blade Lineage*): Where...?
-**Ryōshū:** T.B.
-**Hong Lu:** Welcome to the bus~ And oh, we are—
-**???:** An Odachi...?! Hah!
-The Blade Lineage woman sprang from her prone position, grabbing the sword next to her. She held the grip of her blade, ready to draw it at any moment.
-**???:** Identify yourselves! Are you with the Kurokumo Clan?!
-**Ryōshū:** No.
-**Sinclair:** Uh, so, we're—
-**???:** Then why does that woman wield an Odachi?!
-**Ryōshū:** Tsk. She will not listen. We should kill her.
+**???** (*Ród Ostrza*): Gdzie ja…
+**Ryōshū:** W. A.
+**Hong Lu:** Jest pani w autobusie~ A my jesteśmy…
+**???:** Odachi…? Ach!
+Członkini Rodu Ostrza, ledwie otworzyła oczy, poderwała się jak na sprężynie, chwyciła leżący obok miecz i była gotowa w każdej chwili go dobyć.
+**???:** Kim jesteście, łotry?! Klan Kurokumo?!
+**Ryōshū:** Mówię, że nie.
+**Sinclair:** To znaczy, my jesteśmy…
+**???:** Więc czemu! Czemu macie broń podobną do tej, której oni używają!
+**Ryōshū:** Tsk, nie dociera do niej. Może ją po prostu zabić.
 **Dante:** Ryōshū!
-**Ryōshū:** She pisses me off for two reasons.
-**Ryōshū:** One. She refused to listen, making this conversation longer than it needed to be.
-**Ryōshū:** Two. She dared to compare their... scrap metals to my blade.
-**Ryōshū:** Is there any reason for me *not* to proceed with her O.O.F, Clock?
-**Dante:** Yeah, there is! She can't tell us anything if she's dead.
-**Ryōshū:** ...Tsk.
-Ryōshū often shows bursts of emotion in the most unexpected times... but at least she listens when I ask her to. Which is a relief.
-**???:** I-I suppose your blade is not exactly like theirs... Your uniform is certainly different.
-**???:** And you... who might you be? You certainly wear a rather loud timepiece... Are you unable to communicate otherwise?
-**Yi Sang:** They are our manager. Their vocalizations will not reach your ears.
-**???:** ... Hm.
-**???:** ... I recognize the scent your voice carries. It's... familiar.
-**Yi Sang:** Even in the Districts that I have resided in have I not met fellows who speak as I do...
-**???:** Speak as you do, indeed. Yet I sense familiarity in your choice of verbiage.
-**???:** You must be from District 19... S Corp., are you?
-**Yi Sang:** ... Though I have fled, that is where I hail from.
-**???:** I see... so you have also left your home behind.
-**???:** My compatriots oft share the same fate as we do.
-Perhaps meeting someone from the same home District helped; the woman visibly relaxed before slumping down on a nearby chair. Her breathing was labored.
-**Yi Sang:** My name is Yi Sang. I have operated on the wounds you have suffered.
-**???:** Ah... So I have acted with such brutishness despite your kindness—please, accept my apologies.
-**Aeng-du** (*Blade Lineage*): Call me Aeng-du. I am a Salsu from the Lineage that deals in Blades.
-**Rodion:** Ooh... Dante, maybe we can leave the talking to Yi Sang this time?
-**Dante:** Mhm, looks like we can sit back and let him handle this.
-I nodded, replying quickly to Rodya's whispers.
-**Aeng-du:** If you are from District 19, S Corp. territory... then you must be aware of who we are.
-**Yi Sang:** I am somewhat aware, though I am far from acquainted with tales from the streets.
-**Yi Sang:** I have heard that the Blade Lineage is bound to no master, no land; yet whence do you flee?
-**Aeng-du:** It is a tale far too long to be shared in full. All I may divulge is that we had no choice but to seek a territory for us to thrive in.
-**Yi Sang:** Perhaps there is aught that we could do to assist, should you deign to impart us the particulars of your pursuers.
-**Aeng-du:** …….
-Aeng-du shot a sweeping glance at all of us. Her eyes appeared heavy with crushing exhaustion.
-**Aeng-du:** Mm, if you and your fellows were skilled enough to defeat this group of foes... then all of you must be quite capable.
-**Aeng-du:** Kurokumo Clan has put a bounty on our heads. Our mentor, my fellows... all of us.
-**Heathcliff:** Hold on, this ain't just any other strife, then...? That sounds more personal than your usual turf war.
-**Aeng-du:** ... As it has always been, District 19 is fraught with corruption and disturbance to the lives of the public.
-**Aeng-du:** There is very little that us men and women of the blade, who seek naught else but to train and walk the path of martial arts, can do to change the Wing now known as 'Salpippyeo Agroindustries'... or S Corp.
-**Aeng-du:** As the old saying goes... what other choice does a monk who abhors his temple have but to leave it behind? Thus we have departed from our home.
-**Yi Sang:** So the people of S Corp. suffer still.
-**Aeng-du:** We had departed in search of a new home... yet it was no easy journey.
-**Aeng-du:** Most territories have already been made home by others; in order for us to settle, conflict was unavoidable.
-**Aeng-du:** In the midst of those conflicts, I have the memory of our mentor bringing us an... 'invitation'. An invitation to enter a 'Library' of sorts.
-**Vergilius:** …….
-Vergilius, who had been sitting quietly with one leg over the other on a chair far from the rest of us, visibly reacted.
-I think I remember that the word 'Library' always got a genuine reaction out of Vergilius.
-**Yi Sang:** You 'have the memory'... Quite an odd way to phrase your own recollections.
-**Aeng-du:** Mm. We arrived at the Library, hoping to escape the Kurokumo Clan's clutches...
-**Aeng-du:** ... but all we had done was to lead ourselves into just another field of battle. We were handily defeated.
-**Aeng-du:** Then, all of a sudden, we found ourselves stranded in the Backstreets of T Corp. upon our waking. The bizarreness of such an experience can only be described by an expression just as odd.
-**Aeng-du:** ... Ah! Mentor Bamboo-hatted Kim!
-Her eyes suddenly widened mid-sentence. Aeng-du leaped from her seat.
-**Aeng-du:** I believe that our mentor remains there still...! We must make haste to Yong-jin Building!
-**Yi Sang:** Be not so hasty! Such wild movements may tear the wounds that I have—
-**Aeng-du:** Kagh...
-**Rodion:** Huhh?! W-what the heck! Is she dead?
-**Faust:** It is no surprise that a sudden rise in blood pressure in lieu of blood supply would cause one to faint. She has merely lost her consciousness.
-**Rodion:** Phew...
-**Ishmael:** You were right, manager. She did have some useful intel for us.
-**Outis:** Yong-jin Building... I suppose we have some business there, then.
-**Dante:** Mmm... Maybe, but I'm not sure. I don't know what this has to do with our mission, if any.
-Or maybe it's that 'Library' that we should—
-**Charon:** Danger, danger.
-**Charon:** Bunch of people in Mephi's way. Swinging swords around. Black clothes.
-**Charon:** Passengers, move out. Protect Mephi.
-**Outis:** Hm... Executive Manager, they appear to be Kurokumo Clan's reinforcements.
-**Dante:** Well, what can we do...
-We'll have to think about this later. For now, let's take care of the reinforcements.
+**Ryōshū:** Wkurza mnie z dwóch powodów.
+**Ryōshū:** Po pierwsze: nie słucha, tylko niepotrzebnie przeciąga rozmowę.
+**Ryōshū:** Po drugie: stawia na jednej linii śmieciowe żelastwo tych darmozjadów i mój miecz.
+**Ryōshū:** Jest jakiś powód, żeby wstrzymać się z U. K., Zegarze?
+**Dante:** Tak, trzeba się wstrzymać. Bo inaczej wszystko się pokomplikuje.
+**Ryōshū:** …Tsk.
+Ryōshū bywa nieprzewidywalna w okazywaniu emocji… ale przynajmniej słucha, kiedy się ją prosi, i dobre i to.
+**???:** T-teraz, gdy przyjrzeć się bliżej, jest różnica… I stroje macie jednolite, zupełnie innego kroju…
+**???:** A zwłaszcza… waść, kim jest? Nosi krzykliwy zegar… Tylko tykać umie?
+**Yi Sang:** To nasz Kierownik. Jego głosu pani nie usłyszy.
+**???:** …Hm.
+**???:** …W tym sposobie mówienia czuć znajomą woń.
+**Yi Sang:** Nawet w dzielnicach, po których się tułałem, niewielu spotkałem druhów mówiących podobnie jak ja…
+**???:** Sposób mówienia, owszem. Lecz w doborze słów jest coś znajomego.
+**???:** Dystrykt 19… Z S Corp. waść pochodzi?
+**Yi Sang:** …Zbiegłem, lecz pochodzę stamtąd, owszem.
+**???:** Ach tak… Zbiegł waść.
+**???:** Ludzie z ojczystych stron zawsze dzielą ten sam los.
+Może poczuła jakąś wspólnotę, bo porzuciła czujność, przysiadła na pobliskim krześle i ciężko łapała oddech.
+**Yi Sang:** Nazywam się Yi Sang. Opatrzyłem pani rany.
+**???:** Ach… Waść okazał mi łaskę, a ja zachowałam się tak niegodnie… Wybacz.
+**Aeng-du** (*Ród Ostrza*): Mówcie mi Aeng-du. Jestem zabójczynią Rodu, który włada ostrzem.
+**Rodion:** O… Dante. Chyba tym razem Yi Sang ładnie poprowadzi rozmowę, co?
+**Dante:** Tak, chyba wystarczy, że będziemy się przyglądać.
+Skinąłem głową na szept Rodion i odpowiedziałem krótko.
+**Aeng-du:** Dystrykt 19… Kto zbiegł z S Corp., ten zapewne nas zna.
+**Yi Sang:** Plotek z targowisk nie znam dobrze, lecz w ogólnych zarysach…
+**Yi Sang:** Słyszałem, że wasz Ród wędruje swobodnie, nie wiążąc się z żadnym miejscem. Czemuż więc mówi pani o sobie jak o zbiegu?
+**Aeng-du:** Długo by o tym mówić… Rzec mogę jeno tyle, żeśmy musieli znaleźć nowe miejsce do życia.
+**Yi Sang:** Gdyby pani wyłożyła szczegóły, może znalazłoby się coś, w czym moglibyśmy pomóc, czyż nie?
+**Aeng-du:** …
+Aeng-du, bo tak się nazywała, zmierzyła nas zmęczonym wzrokiem.
+**Aeng-du:** Ano, skoro waszmościowie rozprawili się z nimi wszystkimi, to musicie być nie byle kim.
+**Aeng-du:** Klan Kurokumo… wyznaczył nagrodę za głowy naszego Przywódcy i druhów.
+**Heathcliff:** To już nie żadna wojna o wpływy…? Nie chodzi tylko o kawałek terenu… Jakaś zadawniona uraza?
+**Aeng-du:** …Sprzedajni urzędnicy na każdym kroku i niedola ludu: oto największa bolączka Dystryktu 19, dawniej i dziś.
+**Aeng-du:** Lecz wobec poczynań S Corp.… tego Skrzydła, które zwie się teraz Kombinatem Rolnym Mięso-Krew-Kość, tacy jak my, co jeno ćwiczą się w sztuce walki i kroczą drogą wojownika, nic nie wskórają. Taka jest prawda.
+**Aeng-du:** Toteż… nam, mnichom, którym obrzydł klasztor, pozostało jeno odejść.
+**Yi Sang:** …Lud S Corp. wciąż cierpi, zda się.
+**Aeng-du:** Wyruszyliśmy szukać nowej siedziby… lecz znaleźć miejsce, by osiąść, nie było łatwo.
+**Aeng-du:** Gdy próbowaliśmy postawić stopę tam, gdzie już ktoś panował, rzecz jasna stawaliśmy się celem waśni.
+**Aeng-du:** I wśród tego wszystkiego mam wspomnienie, że dzięki “zaproszeniu”, które przyniósł Przywódca, weszliśmy do “Biblioteki”.
+**Vergilius:** …
+Vergilius, który siedział z boku z nogą założoną na nogę i tylko słuchał, zareagował.
+Teraz, gdy o tym myślę, Vergilius chyba zawsze mocno reagował, ilekroć padało słowo “Biblioteka”.
+**Yi Sang:** “Mam wspomnienie”… To brzmi dość osobliwie.
+**Aeng-du:** Hm. Dotarliśmy tam, bo usłyszeliśmy, że ręce Klanu Kurokumo z pewnością tam nie sięgną.
+**Aeng-du:** Lecz i tam było pole bitwy, ot co. Przegraliśmy, nie ma co…
+**Aeng-du:** A w którymś momencie znaleźliśmy się tutaj, w Zaułkach T Corp., ot co. Wszystko stało się tak dziwacznie, że mogę jeno rzec: “mam wspomnienie”.
+**Aeng-du:** …Ach! Przywódca, Kim w Kapeluszu!
+W pół słowa nagle szeroko otworzyła oczy i zerwała się z krzesła.
+**Aeng-du:** Przywódca wciąż jest w budynku… Yong-jin, muszę iść do budynku Yong-jin!
+**Yi Sang:** Ostrożnie! Jeśli będzie się pani tak gwałtownie ruszać, zaszyte rany…
+**Aeng-du:** Kh…
+**Rodion:** Ee?! C-co jest? Umarła?
+**Faust:** …Krwi jest za mało, a ciśnienie wzrosło, więc nic dziwnego, że doszło do wstrząsu. Tylko zemdlała.
+**Rodion:** Uff…
+**Ishmael:** Ale tak, jak Kierownik przewidział, ma jakieś informacje.
+**Outis:** Budynek Yong-jin… Czyli mamy powód, by się tam udać.
+**Dante:** Hm… Z tego, co słyszałem, nie wygląda, żeby miało to z nami wiele wspólnego.
+A może… to, czym jest ta Biblioteka…
+**Charon:** Alarm, alarm.
+**Charon:** Z przodu czarni ludzie wymachują nożami. Bardzo dużo.
+**Charon:** Mefi się skaleczy. Pasażerowie, do akcji.
+**Outis:** Hm… To chyba posiłki Klanu Kurokumo, Kierowniku.
+**Dante:** Nie ma wyjścia…
+Rozmyślania trzeba na chwilę odłożyć i zająć się resztą.
 
-### Etap 4 · Nieproszony Gość
+### Etap 4 · Nieproszony gość
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Na pokładzie Mephistophelesa*
 
-> Po powrocie zastaliśmy w autobusie osobę, której nigdy wcześniej nie widzieliśmy, a która mimo to wydała nam się dziwnie znajoma.
-> Gdyby miała na sobie błękitny mundur i nieco inną kamizelkę… przypominałaby kilkoro dawnych znajomych.
-> Dlaczego Vergilius wpuścił ją na pokład?
+> Po powrocie do autobusu zastaliśmy w nim kogoś, kogo nigdy wcześniej nie widziałem, a kto jednak wydawał mi się w jakiś sposób znajomy.
+> Gdyby ubranie było niebieskie, a kamizelka trochę inna… przyszłoby mi na myśl kilka osób.
+> Czemu Vergilius wpuścił tę osobę do autobusu?
 
 *— Po walce —*
 
 #### Na pokładzie Mephistophelesa
 
-We returned to the bus after dispatching the Kurokumo Clan members that attacked the bus...
-**???:** …….
-Only to be greeted by an unfamiliar face. There was a woman sitting in the frontmost seat of our bus.
-**Outis:** Interesting, guide.
-**Outis:** I believe that we've both made it quite clear that no guests are to board the bus without prior consultation. That discussion was not even an hour ago, in fact.
-**Vergilius:** Yes, we did. No 'outsiders', to be exact.
-**Vergilius:** Isn't it clear as day as to who she is?
-I noticed that she was wearing a familiar uniform with the logo 'CLEAR' emblazoned on her chest.
-**Dante:** Are you from the LCCB...?
-**???** (*LCCA*): LCCA. The After Team, manager Clock.
-Right... I could see that she was wearing a red emblem on her shoulder.
-**Ishmael:** Huh? Wait, can she hear what you're saying?
-**???:** No. Don't have any talent in tick-tock interpretation, either. But it was pretty easy to tell with that blank, stupid look they were giving me.
-**Ishmael:** Don't you even have the common decency to mince your—
-Ishmael scowled, about to tell the woman off... until she coughed and collected herself. Maybe she suddenly recalled her old attitude.
-**Caiman** (*LCCA Team Leader*): I am Team Leader Caiman. Limbus Company Clearance After Team, Normal Operations Unit 2.
-**Heathcliff:** Hah, of course not. All that them blokes do is sweeping in to pick up the spoils after we've done all the hard work.
-**Caiman:** Let me set some things straight, Backstreets mutt.
-**Heathcliff:** What...?
-**Caiman:** The After Team is charged with cleaning up the mess you ungrateful wastes of lives leave behind. Sweeping in to pick up the spoils? No, we do the very difficult work of sweeping your stinking shit under the rug.
-**Ishmael:** Wastes of lives...? Is that how you guys see us?
-**Caiman:** Oh, that's not all. Wastes of lives, bumper cars, the most expensive bus in the world, meat shields, maniacs with more luck than they deserve, and then some. Doesn't seem like the most relevant conversation topic for now, though.
-**Heathcliff:** You little... You better change your tone. Now.
-**Caiman:** If you give me one reason to, then I will. Unfortunately, it is my personal philosophy to be stubbornly set in my ways unless I'm given a good reason to change.
-**Caiman:** Sure, it's your job to collect the Golden Boughs no matter what. But I'm having a lot of trouble scrounging up even an ounce of respect for a group of halfwit idiots who don't give a damn about people who have to clean up after them.
-**Vergilius:** That's enough, Team Leader Caiman.
-**Caiman:** Hm, very well. I wasn't sent here to reprimand them.
-**Caiman:** I'm here to relay the orders from the head office.
-Caiman produced an envelope, opened it, and pulled out a paper from within. She began to read it out loud.
-**Caiman:** 'LCB: Additional mission assignment prior to T Corp. Golden Bough retrieval operation.'
-**Caiman:** '1. Eliminate and/or secure the Distortion in the area.'
-**Caiman:** '2. Recover the 'Monolith', an artifact in the shape of a black stele, from the same site.'
-**Dante:** A 'Monolith'? What's this now...?
-**Sinclair:** Distortion...? Are you saying that they've already Distorted?
-**Caiman:** I don't know. Limbus Company Clearance is not a part of this extra operation. I was merely ordered to relay this information to you as I happened to be taking care of some other job at T Corp.
-**Outis:** I believe that our one and only mission was to recover the Golden Boughs. Since when did it become our job to play errand boy Fixers?
-**Caiman:** Since now. Besides, I don't see what the difference is between an average errand boy and your team. All you ever do is pick up and deliver the Golden Boughs, no?
-**Rodion:** ... Riiight, I guess the After Team is full of grouches like you, huh~?
-Rodion grumbled like she was imagining a department full of Caimans.
-Caiman quietly took a sweeping look at the complaining Sinners, then approached me.
-**Caiman:** ... Manager Clock.
-**Dante:** ... Yes?
-**Caiman:** Can't hear what you're saying anyway, so just listen.
-**Caiman:** Allow me to kindly explain some things for you and your minions, since all of you appear to be so out of the loop.
-Caiman crossed her arms and leaned against the bus seat as though she was about to start a lecture.
-**Caiman:** LCB's primary objective is to retrieve the Golden Boughs, yes. Can't deny that.
-**Caiman:** But parading around, telling everyone that Limbus Company specializes in 'retrieving the Golden Boughs' would be... stupid, don't you agree?
-**Caiman:** And it's not exactly the most lucrative business. If at all.
-**Ishmael:** I suppose so. I've been wondering about the company's finances for a while. Where do we even get our funding from?
-**Caiman:** Well, there is no need for you to concern yourself with the company's finances. We have much more than enough capital to do what we want. What the company really lacks, however...
-**Caiman:** ... is public standing and a 'cause'.
-**Dante:** A cause...
-**Caiman:** Limbus Company decided to find our cause in 'Distortions'. No significant organization has yet taken charge of managing instances of the Distortion phenomenon.
-Faust told me some time ago that it hasn't been long since the Distortions began appearing in the City...
-**Caiman:** Limbus Company is building our reputation as a professional Distortion prevention & control company that doubles as a research center for the Distortion phenomena. Which means that we need to produce real results. In more ways than one, that is.
-**Hong Lu:** I did hear that this epidemic of Distortion phenomena can be pretty annoying to deal with~
-**Caiman:** No one has properly defined what these 'Distortions' truly are. This means that not many are willing to jump into dealing with this new phenomenon blind.
-**Caiman:** We did hear that some are preparing to launch an Association primarily dealing with Distortions, but that's all it is: an Association. We intend to deal with it on a corporate level.
-**Heathcliff:** Right, but how's any of that our business? What reason do we have to go out of our way to tussle with those Distortions?
-**Caiman:** Here's how it's your business: the order came all the way from the top. The highest authority of our company. Don't they teach you how to follow orders in the slums?
-**Heathcliff:** ... Hah, that does it. You're not leaving this bus alive.
-**Caiman:** Manager.
-Caiman ignored Heathcliff, who was visibly fuming, and turned to face me.
-**Caiman:** My attitude toward your minions... and the company's attitude toward them...
-**Caiman:** It all depends on the choices you make. And your leadership.
-With that, she produced an envelope from under her arm and handed it over.
-**Caiman:** At the end of the day, though, the choice is yours.
-**Caiman:** Your men aren't completely wrong; if you would like to focus solely on your primary mission, the Golden Boughs, then fine. It's not like the company is going to kick you and your meat shields out.
-**Caiman:** ... But do understand that the Company's treatment of the Sinners may change depending on what you decide to do here.
-**Dante:** …….
-Vergilius listens quietly, his eyes shut.
-**Caiman:** Now, then. Red Gaze, I'll be taking my leave now. Until next time.
-**Vergilius:** Fine. But next time... I'd prefer it if you would watch your language.
-**Vergilius:** These 'meat shields' are still under my guidance. So try not to... disturb me as well, hmm?
-**Caiman:** Well... that depends on what the manager does, doesn't it?
-**Caiman:** Excuse me.
-She left, leaving nothing but the awkward silence behind.
-**Heathcliff:** ... Is she gone? Bloody prick...
-After that brief moment of quiet, everyone began sighing and complaining as though they'd just been ungagged.
-**Gregor:** ... Almost burst a blood vessel listening to all that. Haah~ I thought I'd softened my temper with age.
-**Dante:** Still... good work keeping things nonviolent, guys.
-**Hong Lu:** Mm~ I don't think she said anything wrong, though.
-**Meursault:** I found her manner of speech quite convenient. There was no need to unnecessarily read between the lines. I had little trouble understanding her and organizing my thoughts accordingly.
-**Ishmael:** ... Huh, I guess that's one way of looking at things.
-**Ishmael:** Anyway, she's right that we really don't have much say in the matter. If the company asks us to do our jobs, we do our jobs.
-**Outis:** I don't have anything to add myself; I have no issues with following orders.
-**Dante:** Yeah, I agree with you guys...
-I tried my best to cheer up the Sinners as I opened the envelope she left behind.
-Not much of note was in there. One old-fashioned walkie-talkie, a bunch of signed and stamped paperwork...
-And...
-**Dante:** Huh?
-Mission location...
-... Yong-jin Building.
-**Vergilius:** Hm... Let's go, Charon.
-**Charon:** Yong... Jin? Right, Verg? Got it. I'm feeling it. Bzzt bzzt.
-**Charon:** Here we go. Vroom-vroom.
-Judging by their lack of surprise, both Charon and Vergilius already knew where to go...
-And the bus took off.
+Rozprawiliśmy się z członkami Klanu Kurokumo, którzy rzucili się na autobus, a gdy wróciliśmy…
+**???:** …
+…na przednim siedzeniu siedział ktoś, kogo widzieliśmy pierwszy raz.
+**Outis:** Ciekawe, przewodniku.
+**Outis:** Nie minęła nawet godzina, odkąd usłyszałam, że nie wolno wpuszczać gości bez uzgodnienia, prawda?
+**Vergilius:** Mowa była o “osobach z zewnątrz”.
+**Vergilius:** Przecież widać czarno na białym, kim jest.
+W oczy rzuca się znajomy krój ubrania, jakbym gdzieś już go widział, i napis “CLEAR” na piersi.
+**Dante:** LCCB…?
+**???** (*LCCA*): LCCA. Zegarowy Kierowniku.
+Rzeczywiście, gdy przyjrzałem się uważniej, zobaczyłem na prawym ramieniu czerwone logo.
+**Ishmael:** Hę? Ta osoba słyszy, co mówi Kierownik?
+**???:** Nie słyszę. Nie mam też talentu do tłumaczenia tykania sprężyny. Ale trudniej byłoby nie zrozumieć, kiedy kiwa łbem z taką tępą miną.
+**Ishmael:** Co pani w ogóle…
+Ishmael skrzywiła się z irytacją, ale nagle odchrząknęła, jakby przypomniała sobie własną przeszłość.
+**Caiman** (*Szefowa zespołu LCCA*): Jestem Caiman, Dział Sprzątania, zespół After, Sekcja Operacji Zwykłych 2, szefowa zespołu Alfa.
+**Dante:** Pierwszy raz widzę kogoś z zespołu After.
+**Heathcliff:** Ha. No pewnie, przecież to typki, co połykają wszystko, przy czym myśmy się nacierpieli. Gdzie by się tam pokazywali.
+**Caiman:** Mówmy, jak jest, uliczniku.
+**Heathcliff:** Co…?
+**Caiman:** Zespół After przywraca do normy miejsca, które takie jednorazówki jak wy rozwalają w drobny mak, i sprząta wszystko tak, jakby nic się nie stało. Bardzo żmudna robota.
+**Ishmael:** Tak nas nazywają… jednorazówkami?
+**Caiman:** Żeby tylko. Jednorazówki, autka z autodromu, autobus, co żre pieniądze, mięsne tarcze, wariaci, którym się poszczęściło. No… jest tego więcej, ale chyba nie o tym teraz trzeba rozmawiać.
+**Heathcliff:** Ty gnido… Będziesz tak pyskować do końca?
+**Caiman:** Nie zmieniam niczego bez szczególnego powodu. Taka moja zasada.
+**Caiman:** Owszem, waszą robotą jest zdobywać Złote Gałęzie bez oglądania się na nic, ale półgłówkom, którzy nie myślą o ludziach tyrających za nimi jak psy, tym bardziej nie ma po co niczego poprawiać.
+**Vergilius:** Dość tego, szefowo Caiman.
+**Caiman:** Hm. No cóż, nie przyszłam tu kląć.
+**Caiman:** Przekazuję rozkaz operacyjny zarządu.
+Caiman otworzyła kopertę z dokumentami, którą trzymała, wyjęła kartkę i zaczęła czytać.
+**Caiman:** “Przed operacją odzyskania Złotej Gałęzi T Corp. przez LCB zleca się dodatkowe zadanie.”
+**Caiman:** “1. Wyeliminować lub zabezpieczyć Zniekształcenie, które pojawiło się w pobliżu wskazanego obszaru.”
+**Caiman:** “2. Zabezpieczyć czarną stelę, Monolith, znajdującą się we wskazanym miejscu.”
+**Dante:** Co to znowu jest ten Monolith…
+**Sinclair:** Zniekształcenie…? To znaczy, że ktoś już uległ Zniekształceniu?
+**Caiman:** Nie wiem. LCC nie bierze udziału w tej dodatkowej operacji. Załatwiałam po prostu sprawy w T Corp. i dostałam zadanie, żeby to przekazać.
+**Outis:** Naszym jedynym zadaniem jest odzyskiwanie Złotych Gałęzi. Od kiedy to zamawia się nas jako Fikserów na posyłki?
+**Caiman:** Od teraz. A zresztą czym się różnicie od chłopców na posyłki? Dowozicie Złote Gałęzie.
+**Rodion:** …No, teraz to już wiem na pewno. Do tego całego zespołu After przyjmują chyba samych ludzi z paskudnym charakterem~
+Rodion burczała pod nosem, jakby od początku było to oczywiste.
+Caiman powoli powiodła wzrokiem po Grzesznikach i ruszyła w moją stronę.
+**Caiman:** …Zegarowy Kierowniku.
+**Dante:** …Tak?
+**Caiman:** I tak nie słyszę, co mówisz.
+**Caiman:** Ty i twoi pachołkowie wciąż chyba niczego nie rozumiecie, więc łaskawie wyjaśnię kilka rzeczy.
+Caiman, jakby zamierzała wygłosić kazanie, położyła jedną rękę na oparciu siedzenia, oparła się o nie i skrzyżowała ręce.
+**Caiman:** Zadaniem LCB jest przynosić Złote Gałęzie. To prawda, nie da się zaprzeczyć.
+**Caiman:** Ale chyba byłby problem, gdyby firma o nazwie Limbus Company rozpowiadała wszędzie, że jej celem jest “odzyskiwanie Złotych Gałęzi”, nie?
+**Caiman:** Na bieżąco to nie przynosi zarobku.
+**Ishmael:** To akurat prawda. Właściwie zawsze się zastanawiałam, z jakich pieniędzy ta firma się w ogóle utrzymuje…
+**Caiman:** Cóż, pieniędzmi nie musicie się martwić. Mamy ich aż nadto. Tym, czego tej firmie teraz brakuje…
+**Caiman:** …jest pozycja w świecie i racja bytu.
+**Dante:** Racja bytu…
+**Caiman:** Limbus Company postanowiła znaleźć tę rację bytu w “Zniekształceniach”. Zjawiskiem Zniekształceń nikt jeszcze w Mieście nie zarządza systematycznie.
+Przypomina mi się, co kiedyś wyjaśniała Faust. Mówiła chyba, że Zniekształcenia pojawiły się naprawdę niedawno…
+**Caiman:** Limbus Company wyrabia sobie w Mieście markę jako firma zajmująca się “profesjonalną obsługą i prewencją zjawiska Zniekształceń oraz jego badaniem”. Potrzebne są więc działania w tym zakresie na wielu frontach.
+**Hong Lu:** Słyszałem chyba, że to zjawisko Zniekształceń to całkiem spory ból głowy~
+**Caiman:** Nikt jeszcze jasno nie zdefiniował tego zjawiska. Dlatego nikt nie chce się nim zajmować na wyłączność.
+**Caiman:** Słyszałam, że szykuje się powołanie Stowarzyszenia zajmującego się wyłącznie Zniekształceniami, ale to tylko Stowarzyszenie. Limbus Company chce się tym zająć na poziomie korporacji.
+**Heathcliff:** I to ma być powód, żebyśmy rozwalali Zniekształcenia?
+**Caiman:** Ma. Bo to rozkaz z samej góry firmy. W rynsztoku takich rzeczy nie znaliście?
+**Heathcliff:** …Ha, dość tego. Dziś rozwalę ci łeb i będzie po sprawie.
+**Caiman:** Kierowniku.
+Nie zważając na Heathcliffa, Caiman patrzyła prosto na mnie.
+**Caiman:** To, jak ich teraz traktuję… a dalej nawet to, jak będzie ich traktować firma.
+**Caiman:** Wszystko to w końcu zależy od wyborów i przywództwa Kierownika.
+Mówiąc to, podała mi kopertę z dokumentami, którą trzymała pod pachą.
+**Caiman:** Ale cóż. Wybór należy do ciebie.
+**Caiman:** Możesz, jak oni mówią, trzymać się tylko Złotych Gałęzi, pierwotnego zadania LCB. Nie wyrzucą przez to z firmy waszych mięsnych tarcz.
+**Caiman:** Oczywiście… ten wybór zdecyduje o tym, jak będzie się traktować Grzeszników.
+**Dante:** …
+Vergilius tylko słucha w milczeniu, z zamkniętymi oczami.
+**Caiman:** Zatem będę się zbierać, Szkarłatne Spojrzenie. Do następnego razu.
+**Vergilius:** Proszę bardzo. Ale jeśli się jeszcze spotkamy, wolałbym, żeby pani nieco ważyła słowa.
+**Vergilius:** Choć może tak nie wyglądam, jestem przewodnikiem tych, jak to pani ujęła, mięsnych tarcz. Proszę więc mówić tak, żeby i moim uszom nie zgrzytało.
+**Caiman:** Cóż… to już zależy od Kierownika.
+**Caiman:** No to nie przeszkadzam.
+Zostawiając w autobusie tylko głuchą ciszę, powoli zniknęła za drzwiami…
+**Heathcliff:** …Poszła? Ta wredna gnida?
+Dopiero wtedy ze wszystkich stron gwarnie posypały się westchnienia.
+**Gregor:** Nawet samo słuchanie to ciężka robota… Ech~ A myślałem, że na stare lata całkiem wyzbyłem się nerwów.
+**Dante:** Ale dobrze się trzymaliście…
+**Hong Lu:** Hmm~ Ale przecież nie mówiła nic nieprawdziwego, prawda?
+**Meursault:** Nie trzeba było odgadywać ukrytych intencji, toteż porządkowanie myśli przebiegało wygodnie. To również fakt.
+**Ishmael:** …Hm, no cóż, można i tak na to patrzeć.
+**Ishmael:** Tak czy owak, jak to tamta ujęła, i tak musimy robić, co każe firma.
+**Outis:** Do wykonania rozkazu nie mam nic szczególnego do dodania.
+**Dante:** Tak, ja też tak uważam…
+Dodając Grzesznikom otuchy, z szelestem otworzyłem kopertę, którą mi zostawiła.
+W środku była toporna krótkofalówka i stos dokumentów, na których nabazgrano mnóstwo pieczątek i podpisów…
+I jeszcze.
+**Dante:** Co?
+Tam, gdzie wpisano miejsce zadania…
+…widniał napis: budynek Yong-jin.
+**Vergilius:** Hm… Ruszajmy, Charon.
+**Charon:** Yong, jin? Tak, Werg? Dobra. Czuję to. Bip-bip.
+**Charon:** Odjazd, brum-brum.
+I razem z Charon i Vergiliusem, którzy wymieniali uwagi tak, jakby od dawna wszystko wiedzieli…
+…autobus ruszył naprzód.
 
-### Etap 6 · W Stronę Budynku Yong-jin 2
+### Etap 6 · Do budynku Yong-jin 2
 
-*Miejsce: Zaułki T Corp.*
+*Miejsce: Gdzieś w Zaułkach T Corp.*
 
-> Góra Limbus Company zażądała odzyskania z „Budynku Yong-jin” obiektu powiązanego z Wypaczeniem.
-> Nie widzę w tym żadnego związku ze Złotymi Gałęziami, lecz zaczynam rozumieć, że polecenia firmy nie podlegają dyskusji.
-> Tylko…
-> Vergilius zdawał się od początku wiedzieć, dokąd zmierzamy. Po co więc kazał nam nadkładać drogi?
+> Zarząd Limbus Company zażądał, żebyśmy w miejscu zwanym “budynkiem Yong-jin” zabezpieczyli coś związanego ze Zniekształceniem.
+> Nie widzę związku z odzyskiwaniem Złotych Gałęzi, ale chyba zaczynam mgliście rozumieć, że polecenia firmy są w pewnym stopniu przymusowe.
+> Tylko że…
+> Vergilius chyba od początku wiedział, że właśnie tam jest nasz cel. Po co kazał nam iść tak okrężną drogą?
 
 *— Przed walką —*
 
 #### Na pokładzie Mephistophelesa
 
-Something continued to nag at the back of my mind during the frequent stops and combat encounters. There was this one thing I just could not understand.
-This is pretty much expected from Vergilius at this point, but...
-**Dante:** ... If he already knew where we were going, and why... would it hurt to tell us for once?
-I muttered to myself while looking toward the back of the bus where Aeng-du slept. She was still out cold.
-**Dante:** Come on, Faust. I legitimately think that this is something we have to talk about. Can you please relay my question to Vergilius...?
-**Faust:** ... Mm.
-**Outis:** Hah, if you won't do it, then I will. A journey can't always be sunshine and rainbows—some friction is necessary. You there, guide!
-Outis relayed my question, then began to share some of her own grievances with Vergilius.
-... A LOT of her own grievances.
-**Vergilius:** ... Haah, are you finished?
-**Vergilius:** Well, you're not wrong. I did hear most of the details through the radio.
-**Vergilius:** And here's why I didn't tell you in advance.
-**Vergilius:** It's because you're the kind of people who never learn until the 'problem' comes crashing through your front door. Would you have done anything differently if you knew in advance? It'll only serve to give you an excuse to whine about it.
-**Vergilius:** So there it is. What now, manager? Will you refuse this mission?
-**Dante:** ... How could I? They're already treating us like dirt. If I refuse this, I can't imagine how much worse it'll get.
-**Vergilius:** I'm sure you're thinking 'How could I?'. And you'd be right.
-I can tell from the way he's looking at me that he already knew what I was going to say.
-I'm starting to wonder if he really can't hear me.
-**Vergilius:** Ah, our guest is awake.
-**Vergilius:** You should go and ask her for directions, manager. Charon's intuition can only take us so far.
-Again, this would have gone much smoother if we had been told where we were going from the start. But like always, Vergilius felt the need to add comments like that before shutting me down and turning away. He'd already closed his eyes.
-**Yi Sang:** Hm, ahm. Allow me to explicate our present circumstances to her.
-Yi Sang got up with an awkward smile in an attempt to clear the air.
-After some time...
-Yi Sang seemed to have successfully explained our circumstance to Aeng-du; she was standing next to Charon, trying to give her proper directions.
-She had also told us that, as long as we assisted her with her mission, she wouldn't mind us taking the black stele for ourselves.
-**Aeng-du** (*Blade Lineage*): Ah, turn to the right there— Ah...!
-**Aeng-du:** They've already set up camp there...!
-People dressed in Kurokumo Clan's garbs were wandering around the building, standing guard before its entrance.
-**Aeng-du:** I have to...! Agh, mentor Bamboo-hatted Kim...!
-**Faust:** Delaying further will only allow the Distortion to grow more powerful. We must enter the building as soon as possible.
-Aeng-du had already leaped out of the bus and was rushing in with her weapon drawn. We quickly followed suit.
+Autobus raz po raz staje i rusza, bo co chwilę musimy staczać walki z tymi, którzy zagradzają nam drogę, a ja nie potrafię ukryć irytacji z powodu czegoś, czego za nic nie mogę zrozumieć.
+Vergilius nie pierwszy i nie drugi raz tak postępuje, ale…
+**Dante:** Skoro już wiedział, mógł nam chyba powiedzieć…
+Mruknąłem to, patrząc na Aeng-du, która wciąż cicho oddychała na tylnym siedzeniu.
+**Dante:** Faust, to przecież uzasadniona uwaga. Mogłabyś mu ją wreszcie przekazać…
+**Faust:** …Hm.
+**Outis:** Ha, to ja to powiem. Konflikt bywa czasem potrzebny. Hej, przewodniku!
+…Outis razem z moim pytaniem wyrecytowała jednym tchem wszystko, co jej się nie podobało.
+Proporcje były chyba nieco zachwiane, ale…
+**Vergilius:** …Haa, skończyłaś?
+**Vergilius:** Cóż, to prawda. Szczegóły dostałem już przez radio.
+**Vergilius:** A oto powód, dla którego nie powiedziałem wcześniej.
+**Vergilius:** Należycie do talentów, które uczą się dopiero wtedy, gdy wrzuci się je w sam środek sytuacji, więc nie widziałem potrzeby mówić zawczasu. Gdybym to zrobił, wywołałbym jedynie sprzeciw.
+**Vergilius:** A zatem, Kierowniku. Zamierza pan odmówić tego zadania?
+**Dante:** …Nie mogę. Jeśli tak wybiorę, to nasze traktowanie, które już teraz leży na podłodze, chyba zjedzie do piwnicy.
+**Vergilius:** Pewnie myśli pan, że nie może.
+Spojrzenie i słowa kogoś, kto wszystko już przesądził i uważa to za oczywistość.
+Aż zaczynam wątpić, czy on naprawdę mnie nie słyszy.
+**Vergilius:** Nasz gość chyba się akurat obudził.
+**Vergilius:** Wyczucie Charon nie wskaże dokładnego miejsca, więc dobrze byłoby, gdyby pan poszedł się dowiedzieć, Kierowniku.
+Byłoby zgrabniej, gdyby od razu przyniesiono informacje z zewnątrz - Vergilius musiał jeszcze dorzucić takie mruknięcie, po czym znów zamknął oczy i odwrócił głowę.
+**Yi Sang:** …Ekhm. Pójdę i wyjaśnię jej sytuację.
+Jakby chciał rozładować niezręczną atmosferę, Yi Sang z zakłopotanym uśmiechem podniósł się z miejsca.
+Po jakimś czasie…
+Aeng-du, najwyraźniej przekonana wyjaśnieniami Yi Sanga, stała przy kierownicy i podawała Charon dokładne położenie.
+Zapowiedziała przy tym, że jeśli jej pomożemy, odda nam tę czarną stelę, bo im do niczego nie jest potrzebna.
+**Aeng-du** (*Ród Ostrza*): Ach, tu w prawo… Ach!
+**Aeng-du:** Te psy… już rozbiły tam obóz…!
+Rzeczywiście, wokół wejścia do budynku kręcili się ludzie, którzy wyglądali na członków Klanu Kurokumo, i pilnowali okolicy.
+**Aeng-du:** Muszę wysiąść…! Kh, panie Kimie w Kapeluszu…!
+**Faust:** Im dłużej to potrwa, tym trudniej będzie obezwładnić Zniekształcenie. My też szybko wejdźmy do budynku.
+Pobiegliśmy wszyscy w stronę budynku za Aeng-du, która już wypadła z autobusu.
 
 *— Po walce —*
 
-#### Yong-jin Building Entrance
+#### Budynek Yong-jin - wejście
 
-**Defeated Henchman** (*Kurokumo Clan*): Ach... Damn it!
-**Aeng-du** (*Blade Lineage*): Looks like this was the last one of them.
-**Ryōshū:** Ah, the aroma of blood... Some splattered fresh, some old and growing viscous...
-**Ryōshū:** Heh, I can already tell that there will be a collage of different blood splatters waiting for me in there. I am excited to see this collection for myself.
-**Aeng-du:** ... This one expresses brutal thoughts with such nonchalance as one muses about their next meal.
-**Aeng-du:** Ahm, whichever may be the case... The way is open! We must move with haste!
-Aeng-du did not hesitate for a second before disappearing into the building's entrance.
-**Gregor:** Man, I'm impressed by her energy. Wasn't she knocked out cold just a few minutes ago?
-**Outis:** It is sheer willpower that moves her. What other choice does she have when her superior is captured?
-**Hong Lu:** Huh... from the name alone I expected Yong-jin Building to be much taller than just 6 floors. 'Building' and all.
-**Faust:** It is a common naming convention in the Backstreets.
-I looked up toward the rooftop of the building Hong Lu was looking at... and suddenly grew curious.
-**Dante:** Uh... What time is it right now?
-**Rodion:** Need a mirror?
-**Dante:** ... My head doesn't actually tell time, you know.
-**Faust:** It is 2:10 in the afternoon.
-2 in the afternoon... It's not midday, but it's not supposed to be this dark, is it?
-**Dante:** How is it this gloomy and dark at 2 in the afternoon? I'm starting to lose my sense of time in here.
-**Gregor:** Seems particularly darker around this area we're in. ... Well, compared to the Smoke War days, it's still bright as a sunny day.
-**Outis:** Hm... I suppose that's true.
-**Faust:** The Backstreets of T Corp. are known to be in a perpetual state of murkiness.
-**Faust:** Their machines ceaselessly discharge heavy plumes of smoke which cloud the skies. That, and the constant color drainage keeps the Backstreets of T Corp. dark and dreary.
-**Faust:** Of course, I must also inform you that the conditions have improved somewhat after the Smoke War due to the various extenuating, prohibitive conditions introduced by the outcome of that war that limits the production of smoke. Before the war—
-**Aeng-du:** We have no time for idle chatter! Come now!
-We hurried toward Aeng-du's urgent cries.
+**Pokonany zbir** (*Klan Kurokumo*): Kh… Cholera!
+**Aeng-du** (*Ród Ostrza*): To był chyba ostatni…
+**Ryōshū:** Zapach krwi… od tej, co dopiero trysnęła, po tę, co dawno zaschła skorupą…
+**Ryōshū:** Hm, nie muszę patrzeć, żeby wiedzieć, że czeka tam kolaż najróżniejszych plam krwi.
+**Aeng-du:** …Ta tu snuje okrutne myśli, jakby nigdy nic.
+**Aeng-du:** Ekhm, mniejsza z tym! Teraz możemy wejść do środka! Prędko!
+Aeng-du krzyknęła do nas i w mgnieniu oka zniknęła w wejściu.
+**Gregor:** Dopiero co zemdlała i się ocknęła, a tu taka werwa…
+**Outis:** Siła ducha. Skoro ich przywódcę pojmano, inaczej nie może.
+**Hong Lu:** Eee… Taki budynek, z własną nazwą na szyldzie, a ma raptem sześć pięter?
+**Faust:** Tak, w Zaułkach to stosunkowo częste.
+Wchodząc, spojrzałem na sam szczyt budynku, w który wpatrywał się Hong Lu, i nagle coś mnie zaciekawiło.
+**Dante:** Eee… Która właściwie jest godzina?
+**Rodion:** Dać ci lusterko?
+**Dante:** …Moja głowa nie ma funkcji pokazywania godziny.
+**Faust:** Obecnie jest godzina 14:10.
+Druga po południu to nie samo południe, ale wciąż środek dnia…
+**Dante:** O tej porze tak mętnie i ciemno… Można stracić poczucie czasu.
+**Gregor:** Tu jest chyba wyjątkowo kiepsko… No, w porównaniu z czasami Wojny Dymnej to jeszcze pikuś.
+**Outis:** Hm… To prawda.
+**Faust:** Wiadomo, że w Zaułkach T Corp. stale panują takie warunki.
+**Faust:** Maszyny pracują bez ustanku i bez ustanku wyrzucają dym, a do tego wydobywa się tu barwy, więc wszystko wydaje się jeszcze bardziej zadymione.
+**Faust:** Oczywiście, wskutek Wojny Dymnej nałożono ograniczenia, dzięki którym stan ten znacznie się poprawił, a wcześniej…
+**Aeng-du:** Czyż nie szkoda czasu na pogaduszki? Wchodźcie prędko!
+Przyspieszyliśmy kroku w stronę, z której dobiegał gromki okrzyk Aeng-du.
 
-#### Yong-jin Building 1F
+#### Budynek Yong-jin - 1. piętro
 
-**Defeated Henchman:** Agh... There were more Blade Lineage bastards left...?
-**Heathcliff:** What the... The lass took 'em all out already.
-**Aeng-du:** They were nothing but mewling minions.
-**Aeng-du:** The size of their bravado ill-matched their immature skills. They foolishly decided to stand their ground instead of retreating upstairs.
-Tzzt.
-An electric buzz of sorts played from the radio I had stashed in my clothes.
-**Dante:** Is someone calling this radio...?
-The sound became much clearer when I unfolded the antenna from the radio.
-**Radio** (*LCD?*): LCD here, LCD here! Can you hear me? Acknowledge! C'mon~
-The voice coming from the other end of the radio was... upbeat, to put it mildly. And very chaotic.
-O-okay, I just have to press this button, right...?
-**Dante:** W-well, I'll talk. But it's not like you can hear—
-**Radio:** Ahahaha! They actually tick-tock!
-**Radio:** Oh right, I called you for a reason. I'm just calling to relay a message, so don't bother responding! Yeah?
-**Dante:** O-okay...
-**Radio:** We don't have much time, so lemme keep it short!
-**Radio:** Remember that black stele you guys were sent to retrieve? The Monolith?
-**Radio:** I'm picking up a super huge bump in the Monolith signal in the area near you! That signal can force people to Distort, for your information!
-**Ishmael:** Force people to Distort...?
-**Radio:** We HAVE to contain it before that seeping signal goes completely out of control, okay?!
-**Radio:** Agh, what the heck is this?!
-**Radio:** Oh, my bad! I've got some stuff going on over here too, y'know? Anyway, I gotta keep this short, so lemme just emphasize that time is of the essence here! Over and out!
-**Dante:** …….
-The call dropped before any of us even had the chance to say anything.
-**Dante:** ... She's uh, pretty lively, huh.
-**Heathcliff:** We don't have time to sit around dumbfounded, Clockhead. Let's crack on.
-**Sinclair:** Um, everyone... I think the elevator's broken.
-**Aeng-du:** I see that you and your fellows now also have a reason to hurry.
-**Aeng-du:** I say that we break through their lines and rise through the stairwell. What say you?
-**Dante:** We don't have a choice... Come on, let's go!
-I put the radio back in my pocket and began running up the stairs.
+**Pokonany zbir:** Kh… Że też z Rodu Ostrza ktoś jeszcze się ostał…
+**Heathcliff:** Co jest…? Już wszystkich załatwiła?
+**Aeng-du:** Płotki.
+**Aeng-du:** Żadnemu nie przyszło do głowy, by umknąć na górę; jeden w drugiego bez umiejętności, a rzucali się na mnie z samą zawziętością.
+Szszt.
+Wtedy usłyszałem za pazuchą coś jakby elektroniczny dźwięk.
+**Dante:** Wywołanie przez radio…?
+Kiedy wyjąłem krótkofalówkę i rozłożyłem antenę, dźwięk stał się wyraźny.
+**Krótkofalówka** (*LCD?*): Tu LCD! LCD! Słychać? Słyszycie? Odpowiadać! Szybciutko~
+Głos po drugiej stronie był bardzo żywiołowy i… roztrzepany.
+N-najpierw wcisnąć guzik…
+**Dante:** M-mogę mówić, ale i tak mnie nie słychać…
+**Krótkofalówka:** Ha, ha, ha! Naprawdę tyka!
+**Krótkofalówka:** A, nie czas na to. I tak tylko przekazuję wiadomość, więc nie musisz odpowiadać!
+**Dante:** A, t-tak…
+**Krótkofalówka:** Pilne, więc powiem tylko raz!
+**Krótkofalówka:** Monolith, który macie odzyskać, ta czarna stela!
+**Krótkofalówka:** Z waszego miejsca bije teraz strasznie silny sygnał aktywności Monolitha, wiesz? Sygnał, który siłą zmusza ludzi do Zniekształcenia!
+**Ishmael:** Siłą zmusza do Zniekształcenia…?
+**Krótkofalówka:** Trzeba go szybko odzyskać, zanim wszystko się wyleje! Jasne?
+**Krótkofalówka:** Ojej, a to znowu co?!
+**Krótkofalówka:** A, przepraszam! Tu też jest robota, więc mam urwanie głowy! Dłużej nie pogadam! W każdym razie powiedziałam jasno, że to pilne! Koniec przekazu, bez odbioru!
+**Dante:** …
+I tak połączenie zostało jednostronnie przerwane.
+**Dante:** Strasznie energiczna…
+**Heathcliff:** Czas teraz na zachwyty?
+**Sinclair:** Eee… tutaj winda chyba jest zepsuta.
+**Aeng-du:** Zda się, że i waszmościowie mają już dość powodów, by się spieszyć.
+**Aeng-du:** Czyż nie lepiej przedrzeć się tak przez klatkę schodową, podest po podeście?
+**Dante:** Nie ma wyjścia… Pospieszmy się!
+Schowałem krótkofalówkę z powrotem za pazuchę i pobiegłem w stronę schodów.
 
-### Etap 7 · Kim w Słomkowym Kapeluszu i Towarzysze
+### Etap 7 · Kim w Kapeluszu i druhowie
 
 *Miejsce: Budynek Yong-jin*
 
-> Aeng-du bez wytchnienia wycina kolejnych wrogów w budynku, rozpaczliwie szukając swojego mentora — Kima w Słomkowym Kapeluszu.
-> Jej rany z pewnością jeszcze się nie zagoiły… To musi być czysta determinacja.
-> Jakim człowiekiem był właściwie Kim w Słomkowym Kapeluszu?
+> Aeng-du wciąż w pośpiechu usuwa wrogów w budynku, by odnaleźć swojego Przywódcę… człowieka zwanego Kimem w Kapeluszu.
+> Jej rany pewnie jeszcze się nie zagoiły… To chyba właśnie nazywa się zawziętością.
+> Jakim człowiekiem był ten cały Kim w Kapeluszu?
 
 *— Przed walką —*
 
-#### Yong-jin Building 2F
+#### Budynek Yong-jin - 2. piętro
 
-**Gregor:** Gah, haah, oh man...
-**Rodion:** Whew... seriously, the stairwell is the real challenge, isn't it? Not the Kurokumo Clan guys.
-**Aeng-du** (*Blade Lineage*): Curious... is it not?
-**Heathcliff:** Huh? What is?
-**Aeng-du:** That they filled the stairwell full of weaklings who clearly don't know what they're doing.
-**Aeng-du:** Perhaps they weren't trying to stop us from going upstairs. Perhaps they were afraid of retreating upstairs...
-**Aeng-du:** ... No, it can't be.
-Aeng-du's expression darkened.
-Maybe she had an inkling of a bad omen...
-**Don Quixote:** Dost thou... worry for thy mentor?
-Don Quixote carefully sidled to Aeng-du's side with a sympathetic expression.
-**Aeng-du:** ... How could I not?
-**Sinclair:** What kind of person was Mr... Uh, Bamboo-hatted Kim?
-Aeng-du appeared conflicted, as though she was having trouble organizing her own thoughts. She shook her head and sighed.
-**Aeng-du:** He was... a steadfast man.
-**Aeng-du:** Protected what needed protecting, killed what needed killing.
-**Aeng-du:** He was always one of the Blade Lineage's finest. I daresay that he was one of the most skilled swordsmen within the Lineage.
-**Aeng-du:** A man of few words who always sought to take good care of those under his wings.
-**Aeng-du:** ... If only he hadn't made that decision...
-**Aeng-du:** ... my fellows would not have met such a terrible fate...
-**Sinclair:** Oh...
-Sinclair half-opened his mouth, apparently curious about what that 'decision' might have been,
-but he soon realized that this was probably not the time to pry and quietly closed his mouth.
-**Aeng-du:** Whichever may be the case, I have no choice but to make haste...
-Then... we have no choice but to make haste with her.
+**Gregor:** Uff, uff… Ojojoj.
+**Rodion:** Serio… ci tu to mięczaki, a te schody dają w kość bardziej niż oni!
+**Aeng-du** (*Ród Ostrza*): Dziwne… czyż nie?
+**Heathcliff:** Hę? Co?
+**Aeng-du:** Same tu niezguły, czyż nie?
+**Aeng-du:** Jakby stali tu nie po to, by nas zatrzymać, lecz dlatego, że nie chcieli dać się zepchnąć wyżej…
+**Aeng-du:** …Czyżby.
+Twarz Aeng-du jeszcze bardziej spochmurniała.
+Czyżby przeczuwała coś złego?
+**Don Quixote:** Lękasz się o tego, którego zwiesz Przywódcą?
+Don Quixote ze współczuciem opuściła brwi i ostrożnie zagadnęła Aeng-du.
+**Aeng-du:** …Jakżeby inaczej.
+**Sinclair:** Ten pan Kim w Kapeluszu… jakim był człowiekiem?
+Aeng-du, jakby nie umiała zebrać myśli, szybko pokręciła głową, westchnęła i powiedziała:
+**Aeng-du:** Był to mąż nieugięty.
+**Aeng-du:** Bronił, czego bronić należało, i zabijał, kogo zabić należało.
+**Aeng-du:** Gdyby w Rodzie Ostrza ustawić wszystkich według umiejętności, z pewnością byłby w pierwszej piątce.
+**Aeng-du:** I choć był małomówny, o ludzi ze swojego oddziału troszczył się bez granic.
+**Aeng-du:** …Gdyby nie tamta decyzja.
+**Aeng-du:** Nasi druhowie nie zostaliby zapędzeni w taki kozi róg, ale…
+**Sinclair:** Ach…
+Na twarzy Sinclaira malowała się ciekawość, cóż to była za decyzja…
+…ale chyba szybko pojął, że to nie pora na pytania, bo cicho zamknął usta i skulił się w sobie.
+**Aeng-du:** Jakkolwiek by było, nie pozostaje nic innego, jak szybko wejść na górę…
+Zatem… nam też nie pozostaje nic innego, jak pójść za nią.
 
-### Etap 9 · Źródło Grzechu
+### Etap 9 · Źródło grzechu
 
 *Miejsce: Budynek Yong-jin*
 
-> Gęsta, lepka posępność i palący gniew przyprawiają mnie o zawrót głowy.
-> Skąd tutaj odczucie obecności Peccatulów…?
-> Co więcej…
-> jest nieporównanie silniejsze niż wszystko, co czułem dotąd!
+> Lepkie, przygnębiające doznanie i doznanie gniewu, jakby płonącego, sprawiają, że kręci mi się w głowie.
+> Dlaczego w takim miejscu wyczuwam Peccatula…?
+> A do tego…
+> To coś innego niż… to, co zawsze czułem.
 
 *— Po walce —*
 
-#### Yong-jin Building 4F
+#### Budynek Yong-jin - 4. piętro
 
-**Dante:** ... Did we just fight the Peccatula?
-**Faust:** Yes.
-**Yi Sang:** Their appearances are rather dissimilar from what we have encountered afore. They appear to have grown more... acute...
-**Faust:** They are evolutions of each Peccatula.
-**Faust:** The kind of Peccatula one transforms into depends on the types of Sin that one has embodied in life, so it is no surprise that there may be variations to them.
-**Sinclair:** But... we've never encountered anything like them before.
-**Faust:** Collecting the Golden Boughs could have expedited the Peccatula growth process.
-**Rodion:** Those boughs... they really have something to do with everything, huh? Our job is starting to look a lot more serious...
-**Gregor:** Right, that reminds me. These 'Peccatula' are each supposed to represent some kinda 'Sin', right?
-**Dante:** Sin...
-My thoughts grow distant all of a sudden.
-... No. The Sinners grow distant while my thoughts draw nearer. Their voices grow muffled.
-The word 'Sin' feels oddly unfamiliar today.
-**Yi Sang:** It appears that they have lost their sense of self; their original forms now forgotten to oblivion.
-Self...
-**Gregor:** Aren't Distortions kinda similar to that?
-**Sinclair:** Hmm... some people become Distortions, and some people become Peccatula... I wonder what the difference is?
-I think... I think I know...
-**Dante:** ... Planted in the hearts of all are seeds with ever-present potential to bloom.
-**Outis:** Executive Manager?
-**Rodion:** What'dya say? Fau talked over ya, so I couldn't hear...
-**Faust:** ... If you would allow me to continue... Maintaining the self even at times of extreme stress could cause one to evolve into a Distortion, and—
-**Dante:** When the light of that day descends upon the hearts of every human, blooming the seeds buried deep within...
-**Ishmael:** ... Manager?
-**Dante:** If one's *** *** ***, devoured by their sins, they are reborn in the form of the ***, their image reflecting the *** *** *** *** *** dreamt by those who are nothing.
+**Dante:** …Peccatula? To przed chwilą to były Peccatula?
+**Faust:** Owszem.
+**Yi Sang:** Ich oblicza różnią się od tych, któreśmy dotąd widzieli. Zda się, jakby się… pogłębiły.
+**Faust:** To następne stadium Peccatula.
+**Faust:** Jakość Peccatula zależy od grzechu, który ktoś w sobie nosił, toteż ich postaci mogą być rozmaite.
+**Sinclair:** Ale… jeszcze nigdy nie spotkaliśmy takiej postaci.
+**Faust:** Odzyskiwanie Złotych Gałęzi może też przyspieszać rozwój Peccatula.
+**Rodion:** Te Gałęzie… szybciej byłoby znaleźć coś, co nie ma z nimi związku. To jakaś grubsza sprawa, niż myślałam…
+**Gregor:** Skoro już o tym mowa, te całe Peccatula… one miały symbolizować jakiś “grzech”, nie?
+**Dante:** Grzech…
+Nagle myśli odpływają mi gdzieś daleko.
+Nie… ściślej mówiąc, to moje myśli się przybliżają, a głosy Grzeszników oddalają.
+Słowo “grzech” wydaje mi się nagle dziwnie obce.
+**Yi Sang:** Zda się, że zatraciły siebie i utraciły swój pierwotny kształt.
+Siebie…
+**Gregor:** A te całe Zniekształcenia to nie jest coś podobnego?
+**Sinclair:** Jedni stają się Zniekształceniami, inni Peccatula… Ciekawe, od czego to zależy.
+To… chyba wiem…
+**Dante:** …Każdy nosi w sercu ziarno, które w każdej chwili może zakwitnąć.
+**Outis:** Kierowniku?
+**Rodion:** Co mówiłeś? Fau akurat tłumaczyła i cię zagłuszyła…
+**Faust:** …Kontynuując: jeśli ktoś w skrajnym stresie zdoła zachować siebie, rozwinie się w Zniekształcenie, a…
+**Dante:** Gdy światło tamtego dnia padnie na ludzkie serca i każde z nich wyda zakopane w sobie ziarno…
+**Ishmael:** …Kierowniku?
+**Dante:** Kto zostanie pochłonięty przez grzech, *** ***, ten narodzi się jako ***, przyjmując postać *** *** ***, które śnią ludzie, co są niczym.
 **Faust:** Dante.
-**Yi Sang:** Dante! What is—
-**Dante:** If one withstands *** *** *** *** ***, yet *** *** *** *** their sins, the heart ***...
-**Heathcliff:** W-what the hell... Clockhead, what in the bloody hell are you talking about?
-**Aeng-du** (*Blade Lineage*): I ill like the sound of that... Has something gone awry with their prosthetic head...?
-**Dante:** Yet if one seeks to bear the *** *** *** *** ***, the *** shall *** *** *** of their original hearts...
-**Yi Sang:** E.G.O? Is that what you are speaking of?
-**Dante:** And in a world perceived through their own *** *** *** *** *** *** ***, the *** shall be unveiled: to *** their egos *** ***... *** *** melt into *** *** by *** *** *** *** *** *** of sin...
-**Hong Lu:** Huh, they're starting to talk a bit like my grandfa— Huh?! M-manager! Your head!
-**Outis:** Executive Manager! Y-your head is on fire!
-**Ryōshū:** Ooh~ what a blaze.
-**Sinclair:** I-I think they're about to explode!
-**Dante:** Only those who can define their own ***...
-**Heathcliff:** Oi! We've got to do something before Clockhead bites it! Got any bright ideas, lass?!
-**Don Quixote:** I-I know not what to do...!
-**Dante:** Only those who are awakened to their own ***...
-**Don Quixote:** Gaaah! 'T-tis scorching! I had thought that Manager Esquire's flaming head was merely for style, for I had not once felt such heat from it...!
-**Ishmael:** Faust! What if they accidentally activated the self-destruct sequence?! Agh, this heat... if we don't douse it now, it's going to melt everything around them...!
-**Faust:** ... Yes, the operating principles are the same. Dante is, via the Golden Boughs, connected to the root of the sapling planted in the subterranean area of the headquarters. Which is to say that—
-**Heathcliff:** Who gives a shite about the Boughs?! We've got to douse the flames on their head!
-**Don Quixote:** Water! Doest nay one have water? We must make haste and douse the flames!
-Some time later...
-**Dante:** ... Ugh.
-**Don Quixote:** Pray tell, art thou recover'd?!
-My eyes—if I had eyes, that is—opened slowly. I was lying on the ground, surrounded by the Sinners.
-**Dante:** What... happened?
-**Yi Sang:** Do you not recall what had transpired?
-**Dante:** Uh... I guess I don't?
-I do remember walking up the stairs... and suddenly feeling really dizzy.
-**Outis:** Executive Manager. You must visit a workshop to get that looked at as soon as we return...
-**Dante:** Huh? A workshop? Did I malfunction or something?
-**Ishmael:** Don't talk about them like you're talking about some machine... Haah, either way, there isn't anything we can do about what just happened. Not here.
-**Faust:** We can discuss this later once we return. What just transpired does not seem to pose any hindrance to our mission.
-**Dante:** Aeng-du, where is...
-**Yi Sang:** She has advanced without us. While I remain curious yet concerned about your condition, we must reconvene with her. The situation calls for urgency.
-**Dante:** Yeah... okay.
-There was a lot I didn't understand, but since we're in the middle of an operation...
-... let's deal with this first.
+**Yi Sang:** Dante! Czy wszystko…
+**Dante:** Kto *** *** wytrzymał, lecz serce *** swojego grzechu, ***…
+**Heathcliff:** C-co jest… Zegarowy Łbie… Co tak nagle zrobiłeś się poważny i coś mamroczesz?
+**Aeng-du** (*Ród Ostrza*): Złowrogo to brzmi… Czyżby z głową-protezą waszmości działo się coś niedobrego…
+**Dante:** A kto *** *** *** przyjmie i zechce dźwigać, ten *** *** jak serce, którym był pierwotnie…
+**Yi Sang:** E.G.O? Czy o tym chce pan mówić?
+**Dante:** W świecie, na który patrzy własnymi ***… swoje ja *** ***, w *** *** *** własnego grzechu wtopić się *** stanie się możliwe…
+**Hong Lu:** Mówi pan zupełnie jak mój dziadek… Co?! Kierowniku! Pana głowa!
+**Outis:** Kierowniku! P-pańska głowa płonie!
+**Ryōshū:** O~ Ogień.
+**Sinclair:** T-to chyba zaraz naprawdę wybuchnie?!
+**Dante:** Tylko ten, kto sam potrafi rozróżnić ***…
+**Heathcliff:** Ej! On zaraz od tego zdechnie! Nie ma na to jakiegoś sposobu?
+**Don Quixote:** S-sama nie wiem…!
+**Dante:** Tylko ten, kto potrafi sobie uświadomić ***…
+**Don Quixote:** Aaa! P-parzy! Ogień na głowie Mości Kierownika nigdy nie parzył, przeto mniemałam, że to jeno ozdoba…
+**Ishmael:** Faust! Czy to nie ten mechanizm samozniszczenia, o którym wtedy mówiłaś?! Przy takim żarze to naprawdę wszystko się stopi…
+**Faust:** …Zasada jest ta sama. Dante jest za pośrednictwem Złotych Gałęzi połączony z korzeniem sadzonki zasadzonej pod siedzibą firmy…
+**Heathcliff:** Gałęzie srałęzie! Trzeba zgasić ten ogień na gnoju!
+**Don Quixote:** Wody! Ma kto wodę?! Niechże coś na niego wylejemy, by ostygł…
+Chwilę później…
+**Dante:** …Ech.
+**Don Quixote:** Ocknąłeś się?!
+Wzrok otworzył mi się jak oczy po przebudzeniu: nade mną pochylali się Grzesznicy.
+**Dante:** Co się stało…?
+**Yi Sang:** Nie pamięta pan?
+**Dante:** Eee… chyba… nie.
+Pamiętam tylko, że na pewno wchodziłem po schodach, a w pewnej chwili zakręciło mi się w głowie.
+**Outis:** …Kierowniku, po powrocie proszę koniecznie oddać się do naprawy…
+**Dante:** Co? Do naprawy? Zepsułem się?
+**Ishmael:** Mówisz o nim jak o jakiejś maszynie… Haa, zresztą teraz i tak chyba nic na to nie poradzimy.
+**Faust:** Porozmawiajmy po powrocie. Na razie nic nie wskazuje, by miało to przeszkodzić w działaniu.
+**Dante:** A Aeng-du…
+**Yi Sang:** Już weszła na górę… Wiele mnie ciekawi i wiele niepokoi, lecz sytuacja jest nagląca, toteż i nam wypada do niej dołączyć.
+**Dante:** Tak… chodźmy.
+Wielu rzeczy nie rozumiałem, ale byliśmy w trakcie operacji…
+…więc skupmy się najpierw na niej.
 
-### Etap 10 · Czarna Chmura
+### Etap 10 · Czarna chmura
 
 *Miejsce: Budynek Yong-jin*
 
-> Na najwyższym, szóstym piętrze budynku zastaliśmy mężczyznę nerwowo zerkającego na zegarek kieszonkowy.
-> Wspierał ramię na wielkim mieczu, a jego twarz wykrzywiał groźny grymas.
-> Bez pytania widać, że przewodzi ludziom z Klanu Kurokumo, których pokonaliśmy po drodze.
+> Kiedy dotarliśmy na szczyt budynku, na szóste piętro, ktoś nerwowo spoglądał na zegarek kieszonkowy.
+> Opierał rękę na wielkim mieczu i krzywił się niemiłosiernie.
+> Nie trzeba pytać: to zapewne dowódca ludzi z Klanu Kurokumo, przez których się tu przebiliśmy.
 
 *— Przed walką —*
 
-#### Yong-jin Building 6F
+#### Budynek Yong-jin - 6. piętro
 
-**???:** Haah... tsk. Why'd this have to break? Why now...?
-There was a nervous-looking man on top of the stairs, on the uppermost floor of the building.
-I could immediately tell that this man was unlike any other foe we faced in this building.
-**???:** It better be quiet in there... I hope that thing at least stays put...
-He kept looking into his pocket watch as though he was expecting something awful to come out of that door.
-**Aeng-du** (*Blade Lineage*): He is...
-**Meursault:** His garb, which highly resembles the Kurokumo Clan's standard outfits, suggests that he is a relevant individual in this case. It is possible to extrapolate from his outfit that he is of higher rank than any foe we have defeated on the course to this location.
-**Aeng-du:** Then...!
-Before I even had the chance to suggest waiting for a bit to come up with a strategy, Aeng-du was already charging at the man.
-**Aeng-du:** You must be a Captain of the Kurokumo Clan!
-**???:** What the—?!
-**Aeng-du:** You wish to hunt the Blade Lineage? Very well, here I stand before you! Face my blade!
-**???:** Tsk, I suppose this means that my men are all dead, huh?
-**???:** I'd toss you into that office if I could, but...
-**???:** ... the 'merchandise' is still in there... Gah, come on...
-**???:** 'Spose I've got no choice but to fight. At least allow me to introduce myself. Then you can tell me who you are.
-**Jun** (*Kurokumo Clan Captain*): Name's Jun. Captain of the boys you killed.
-**Aeng-du:** ... Aeng-du. Salsu from the Lineage of Blades. A follower of mentor Bamboo-hatted Kim.
-The hallway before the door falls silent. It is as calm as a winter dawn.
-The two warriors, blades drawn, begin to take cautious steps. It's as though they are attempting to gauge the distance between each other...
+**???:** Ech… tsk. Czemu to znowu się zepsuło…
+Gdy dotarliśmy na koniec schodów, na szóste, najwyższe piętro budynku…
+…pod jednymi z drzwi stał z nerwową miną ktoś, kto wyglądał zupełnie inaczej niż wszyscy dotąd.
+**???:** Czy tam w środku… cicho? Żeby to chociaż siedziało spokojnie…
+Jakby za drzwiami było coś, czego się bał, nie mógł sobie znaleźć miejsca i co chwila zerkał na zegarek kieszonkowy.
+**Aeng-du** (*Ród Ostrza*): Ten tam…
+**Meursault:** Strój w wysokim stopniu podobny do stroju Klanu Kurokumo. Najpewniej osoba powiązana, prawdopodobnie wyższa rangą niż poprzedni.
+**Aeng-du:** Skoro tak…!
+Zanim zdążyliśmy choćby omówić, co robić, Aeng-du rzuciła się na niego z szybkością błyskawicy.
+**Aeng-du:** Ty, łotrze, jesteś zapewne wicedowódcą Klanu Kurokumo!
+**???:** Co jest?!
+**Aeng-du:** Głowa Rodu Ostrza, której tak żeście pożądali, stoi przed tobą! Broń się!
+**???:** Tsk… Czyli wszystkich chłopaków załatwiliście, zanim tu weszliście.
+**???:** …Najchętniej po prostu wrzuciłbym was do biura.
+**???:** Ale w środku jest “towar”, więc nie bardzo mogę… Ach, ale to wkurza… serio.
+**???:** Nic, tylko się z wami bić… Wypadałoby chociaż zapytać o imię.
+**Jun** (*Wicedowódca Klanu Kurokumo*): Jestem Jun. Wicedowódca tych, których wyrżnęliście po drodze.
+**Aeng-du:** …Aeng-du. Zabójczyni Rodu, który włada ostrzem, podwładna Przywódcy, Kima w Kapeluszu.
+Korytarz przed biurem pogrąża się w ciszy.
+Dwoje ludzi z dobytymi mieczami powoli mierzy dzielącą ich odległość, jakby się badali…
 **Aeng-du:** Hah!
-There was a sudden flash. When I came to my senses, the pair had suddenly switched sides, facing away from each other.
-The outcome of this clash...
-**Aeng-du:** ... Agh.
-**Jun:** C'mon, that's it?! Huh?!
-**Sinclair:** M-miss Aeng-du!
-... appears to have been Aeng-du's defeat. She fell to her knees.
-**Jun:** I mean... I was just getting started.
-**Jun:** I'm surprised you even had any energy left for that attack...
-**Aeng-du:** Gah...
-**Dante:** ... She's been fighting the Kurokumo Clan henchmen on the front lines before we even had the chance to catch up. No wonder she's exhausted.
-**Outis:** I must also remind you that she was on the verge of death not so long ago. She has overexerted herself.
-**Jun:** ... What, are the rest of you gonna fight me too? This hardly seems fair, me against all of you...
-This 'Jun' rested his blade on his shoulder with an annoyed scowl. I could tell from his single clash against Aeng-du that he wasn't going to go down easily.
-**Dante:** Well, I don't like that we're all ganging up against this one guy, but...
-**Jun:** You've got one loud-ass clock for a head. What even is that? Is this some local T Corp. clock-shaped prosthetic fashion or something?
-**Jun:** ... It is a clock, right? You there. Is that clock head on time?
-**Heathcliff:** Mate, what do you think? That clock ain't for telling time.
-**Jun:** Huh? Then what'd ya decapitate yourself for? What a useless clock...
-**Dante:** …….
-**Jun:** Okay, then. Any of you got a timepiece? A clock... a watch... anyone? My stupid watch broke again.
-The Sinners wordlessly begin to surround Jun.
-**Jun:** I guess not. Are any of you even wearing a watch?
-**Jun:** You must all be insane. Sauntering about without a timepiece...
-**Don Quixote:** Even if I did, I would hardly find it within myself to show it to thee!
-**Jun:** You're all really getting on my nerves...!
-**Jun:** You know what? That's it. I'll be in deep shit if I let anyone in there anyway.
-**Jun:** So come and get me! I'll cut you down if it's the last thing I do!
+Wymiana ciosów musiała trwać mgnienie oka, bo gdy się otrząsnąłem, oboje stali już na swoich miejscach, tylko na odwrót.
+Wynik…
+**Aeng-du:** …Ugh.
+**Jun:** Ej, co to ma być? Hę?
+**Sinclair:** Aeng-du!
+Aeng-du najwidoczniej przegrała to starcie, bo nagle osunęła się na kolana.
+**Jun:** No nie… przecież nawet porządnie nie zaczęliśmy.
+**Jun:** Ledwo dyszy, a mimo to rzuca się na mnie…
+**Aeng-du:** Khh…
+**Dante:** …Cały czas walczyła z ludźmi Kurokumo przed nami, więc może opadła z sił.
+**Outis:** Ledwie co doszła do siebie po ciężkich ranach. Przeforsowała się.
+**Jun:** …Wy też się na mnie rzucicie? Na tylu to nawet ja mogę się nie wyrobić…
+Ten cały Jun oparł niedbale miecz na ramieniu i krzywił się z irytacją, ale po tym, jak przed chwilą obracał ostrzem, wiedziałem, że łatwo z nim nie będzie.
+**Dante:** Trochę to nieuczciwe, ale…
+**Jun:** Ale tyka. To w T Corp. łażą już nawet z takimi protezami-zegarami?
+**Jun:** …A, zegar? Ej. Ten zegar dobrze chodzi?
+**Heathcliff:** A skąd. To nie jest zegar od pokazywania godziny.
+**Jun:** Hę? To po co sobie łeb wymieniać? Bez sensu…
+**Dante:** …
+**Jun:** No to ma któryś z was zegarek? Ten złom znowu się zepsuł.
+Grzesznicy bez słowa tylko otaczają Juna.
+**Jun:** Nikt…? Same gołe nadgarstki.
+**Jun:** Pogięło was? Łazić bez zegarka…
+**Don Quixote:** Nawet gdybym go miała, nie jestem ci winna odpowiedzi!
+**Jun:** …Ale mnie wkurzacie, wy…!
+**Jun:** I tak nie mam odwrotu. Jak kogoś tam wpuszczę, to sam będę miał przechlapane.
+**Jun:** No dalej, ruchy! Zanim do reszty opadnę z sił, potnę choć jednego więcej!
 
 *— Po walce —*
 
-**Aeng-du** (*Blade Lineage*): Haah... now let us converse for a moment.
-Aeng-du seemed to have recovered somewhat as we fought. She bound Jun with a rope before throwing him to the ground.
-**Jun** (*Kurokumo Clan Captain*): Agh...
-**Aeng-du:** I do not expect a mere Captain to know why your organization has put a bounty on our heads.
-**Aeng-du:** But... I cannot quite place the reason you were standing guard before this room. It was as though you were protecting our mentor from us, of all people.
-**Aeng-du:** Wait, it wasn't just you, was it? Every Kurokumo Clan filth we killed on our way up to this floor stood in our path like they were protecting something with their lives.
-**Jun:** Fine. Here's the truth, then.
-**Jun:** ... We're the victims here.
-**Aeng-du:** ...? Whatever do you mean?
-**Jun:** You guys really have a way of pushing my buttons, huh...
-**Jun:** Haah... we weren't part of the party pursuing you or cutting you down. That was none of my business.
-**Jun:** You're just one of many, many Syndicates or organizations that were unlucky enough to be on the Thumb's shit list. Our run-in was just a coincidence.
-**Jun:** We were ordered by the Thumb to stand guard next to a black stele here, that's all.
-**Jun:** Everyone was on edge because we were supposed to transport it elsewhere pretty soon...
-**Jun:** ... and that's when you Blade Lineage bastards appeared out of nowhere.
-**Aeng-du:** ... Out of nowhere?
-**Aeng-du:** I see... So this is where our mentor has awakened.
-**Jun:** You... Sounds like you know something that I don't...
-**Jun:** Can't say I've ever heard of a tech that could blip people into existence, just like that. Thought they were using a Singularity or something, tsk.
-**Jun:** Besides... the Blade Lineage never had a chance.
-**Jun:** Our numerical advantage was insurmountable.
-**Aeng-du:** ... Of course.
-**Jun:** We had your friends cornered. We had no trouble cutting them down until there were but three of you left standing.
-**Jun:** Then, all of a sudden, your boss' eye suddenly began to glow, and...
-**Jun:** Haah, he cut down everyone around him. It was a one-sided slaughter.
-**Aeng-du:** What...? Then...
-**Jun:** You got that right. Blade Lineage, Kurokumo Clan, it didn't matter. He cut through *everyone*.
-**Jun:** So what the hell was I supposed to do? What were we supposed to do? I'm their Captain—the lives of my men are my responsibility. I had to save them somehow.
-**Jun:** So I stayed behind to guard the door while my men guarded the entrance to this building. What other choice did I have?
-**Jun:** Haah... shit. Delivery deadline's coming up... I'm finished.
-**Jun:** This won't end with me having to cut off a finger or two... Dammit.
-**Aeng-du:** ...
-**Jun:** Guh?!
-Aeng-du struck the back of Jun's neck with a swift precision and dropped him to the floor.
-**Don Quixote:** Aeng-du?! That man had already been subdued! Wherefore didst thou—
-**Aeng-du:** I have merely put him to sleep. He would have caused us trouble had we attempted to enter that room while he was conscious.
-**Aeng-du:** I... must talk to the mentor. See him with my own eyes.
-**Heathcliff:** Have you gone deaf, lass? Your boss'll cut down anyone who gets too close.
-**Aeng-du:** No. That... cannot be.
-**Faust:** Dante. We can infer from what information we have gathered that...
-**Dante:** Yeah, I agree... There's a powerful aura coming from behind that door. I can sense it.
-**Aeng-du:** Our mentor...
-Aeng-du's hands tremble as they wrap around the doorknob.
-**Outis:** ... We must prepare for battle.
-**Aeng-du:** I know that mentor Bamboo-hatted Kim will do no such thing!
+**Aeng-du** (*Ród Ostrza*): Uff… A teraz pogawędźmy.
+Najwyraźniej trochę doszła do siebie, gdy myśmy walczyli, bo rzuciła na ziemię skrępowanego wicedowódcę i to właśnie powiedziała.
+**Jun** (*Wicedowódca Klanu Kurokumo*): Kh…
+**Aeng-du:** Nie sądzę, by zwykły wicedowódca znał powód, dla którego wyznaczono nagrodę za nasze głowy.
+**Aeng-du:** Ale… nie pojmuję, czemu strzegłeś drzwi tam, gdzie jest Przywódca, jakbyś go ochraniał.
+**Aeng-du:** I nie tylko ty. Wszystkie psy z Kurokumo w tym budynku… rozpaczliwie broniły nam wejścia na górę i wcale im się to nie podobało.
+**Jun:** No bo, widzisz…
+**Jun:** To my tu jesteśmy ofiarami.
+**Aeng-du:** …? Cóż to ma znaczyć?
+**Jun:** Ale to wkurzające…
+**Jun:** Ech… W ogóle nie mieliśmy nic wspólnego z tropieniem was ani z siekaniem.
+**Jun:** Organizacji i grup, za które Kciuk wyznaczył nagrodę, jest od groma, więc trafiło się przy okazji, tyle.
+**Jun:** My tu po prostu… pilnowaliśmy czarnej steli na rozkaz z góry, od Kciuka.
+**Jun:** Niedługo trzeba ją było dostarczyć gdzie indziej, i akurat w takim drażliwym momencie…
+**Jun:** …pojawiliście się wy, gnoje z Rodu Ostrza. Ni stąd, ni zowąd.
+**Aeng-du:** …Pojawiliśmy się?
+**Aeng-du:** Więc tak… Przywódca ocknął się właśnie tutaj.
+**Jun:** Ty… coś wiesz, co?
+**Jun:** Bo jak człowiek może tak sobie wyskoczyć znikąd? Myślałem, że użyliście jakiejś Osobliwości. Tsk, a poza tym…
+**Jun:** I tak nie mieliście szans wygrać tej walki…
+**Jun:** Mieliśmy dużą przewagę liczebną.
+**Aeng-du:** …Zapewne.
+**Jun:** Wszystko szło gładko, dopóki z waszych nie zostało ze trzech zdolnych do walki.
+**Jun:** Ale nagle temu waszemu szefowi zaświeciły się dziko ślepia…
+**Jun:** Tsk, wkurza mnie to, ale… pociął wszystko dookoła. Właściwie trzeba by to nazwać rzezią.
+**Aeng-du:** Co…? Zatem…
+**Jun:** No właśnie. Czy Ród Ostrza, czy my, każdego, kto był w pobliżu, zabił.
+**Jun:** To co niby mieliśmy zrobić? Jako wicedowódca musiałem pilnować, żeby mi chłopaki nie poginęli.
+**Jun:** Więc w końcu sam stanąłem pod drzwiami… a chłopaków rozstawiłem na dole. Nic innego nie zostało.
+**Jun:** Ech… Szlag. Co to w ogóle jest. Zaraz mija umówiona godzina dostawy…
+**Jun:** Na palcu czy dwóch się nie skończy… Cholera.
+**Aeng-du:** …Przywódco.
+**Jun:** Ugh?!
+Aeng-du błyskawicznym ruchem uderzyła Juna w kark i powaliła go na ziemię.
+**Don Quixote:** Waćpanno Aeng-du?! Wszak to jeniec…
+**Aeng-du:** Uśpiłam go jeno, bo zda się, że by nam przeszkadzał, gdybyśmy chcieli tam wejść…
+**Aeng-du:** Ja… muszę zobaczyć się z Przywódcą.
+**Heathcliff:** Nie słyszałaś, co gadał? Ponoć siecze wszystko, co ma przed oczami.
+**Aeng-du:** To… niemożliwe.
+**Faust:** Dante, jeśli zebrać to, co usłyszeliśmy…
+**Dante:** Tak, chyba rozumiem… Czuję stamtąd strasznie silną energię.
+**Aeng-du:** Nasz Przywódca…
+Drżąca dłoń Aeng-du zaciska się na klamce.
+**Outis:** …Przygotować się do walki.
+**Aeng-du:** …Pan Kim w Kapeluszu nie zrobiłby czegoś takiego!
 
-#### Yong-jin Building 6F Office
+#### Budynek Yong-jin - biuro na 6. piętrze
 
-She slammed the door open...
-... only to come face-to-face with a Distortion.
+Z tymi słowami szarpnęła drzwi…
+…a w środku stało coś, co niewątpliwie było Zniekształcone.
 
-### Etap 11 · Kim w Słomkowym Kapeluszu
+### Etap 11 · Kim w Kapeluszu
 
 *Miejsce: Budynek Yong-jin*
 
-> Stanęliśmy wreszcie twarzą w twarz z mentorem Aeng-du.
-> Spod przekrzywionego, pękniętego słomkowego kapelusza sączy się lodowaty, błękitny blask jego oczu.
-> …Nie obejdzie się bez walki.
+> Wreszcie stanęliśmy twarzą w twarz z tym, którego Aeng-du nazywała Przywódcą.
+> Przez pęknięcie w krzywo nasadzonym kapeluszu sączy się lodowaty, niebieski blask oczu.
+> …Walki chyba nie da się uniknąć.
 
 *— Przed walką —*
 
-#### Yong-jin Building 6F Office
+#### Budynek Yong-jin - biuro na 6. piętrze
 
-**Bamboo-hatted Kim?** (*Blade Lineage?*): …….
-**Aeng-du** (*Blade Lineage*): ... Mentor. What is this?
-**Bamboo-hatted Kim?:** …….
-**Aeng-du:** I recognize these wounds. These are your techniques...!
-**Aeng-du:** You... how could you put your blade to our fellows!!
-**Bamboo-hatted Kim?:** …….
-**Outis:** Attempting to communicate seems futile.
-Pitch-black flames lingered behind this man she called 'Bamboo-hatted Kim'. Her mentor...
-Something had devoured him. There was something in his eyes...
-Fiendish Malevolence.
-I could definitely sense it. This was a Distortion.
-**Aeng-du:** Cease your beastly howls and talk to me, please! Say someth—
-**Heathcliff:** Oi! Don't get too close...!
-**Bamboo-hatted Kim?:** ...!
-The Distortion unsheathed its blade in the blink of an eye. It sensed that something had entered its range.
-**Aeng-du:** That stance...! You're really going to kill—
-**Sinclair:** G-get out of the way!
-As Aeng-du stood there confused, Sinclair urgently hurled himself in her direction. And in that brief moment, the Distortion's blade descended upon them as though it bisected the very space they inhabited.
-**Yi Sang:** I surmise that Sinclair has entered the Distortion's range as well.
-**Dante:** We have no choice but to suppress it.
-We tensed up, sensing the changing atmosphere. We slowly raised our weapons.
+**Kim w Kapeluszu?** (*Ród Ostrza?*): …
+**Aeng-du** (*Ród Ostrza*): …Co się stało, Przywódco?
+**Kim w Kapeluszu?:** …
+**Aeng-du:** To… przecież szermierka Przywódcy. I te rany…
+**Aeng-du:** Przywódca ich… naszych druhów skrzywdził?!
+**Kim w Kapeluszu?:** …
+**Outis:** Rozmowa chyba nic tu nie da.
+Za Kimem w Kapeluszu, tym, którego nazywała Przywódcą, falował jakby czarny żar.
+Wyglądał, jakby coś go pochłonęło, a w jego oczach coś się czaiło.
+Upiorna aura.
+Wyraźnie czułem… to, co nazywają Zniekształceniem.
+**Aeng-du:** Niechże Przywódca nie wyje jak zwierzę, tylko przemówi! Niech powie…
+**Heathcliff:** Ej! Jak podejdziesz…
+**Kim w Kapeluszu?:** …!
+Jakby wyczuło, że ktoś wszedł w jego zasięg, Zniekształcenie z niewidoczną dla oka szybkością dobyło miecza i przyjęło postawę bojową.
+**Aeng-du:** Ta postawa… Zabić chcesz…
+**Sinclair:** P-proszę uciekać!
+Sinclair w okamgnieniu rzucił się ku zdezorientowanej Aeng-du, a w ułamku chwili spadło ostrze, jakby przecinało samą przestrzeń na dwoje.
+**Yi Sang:** Pan Sinclair również znalazł się już w zasięgu, zda się.
+**Dante:** Nie ma wyjścia, musimy go obezwładnić.
+Napięci tą odmienioną atmosferą, powoli unieśliśmy broń…
 
-### Etap 12 · Głębia Demona Miecza
+### Etap 12 · Wyobrażenia upiora ostrza
 
-*Miejsce: Lustrzany Loch Głębi*
-
-*— Po walce —*
-
-#### Yong-jin Building 6F Office
-
-**Bamboo-hatted Kim?** (*Blade Lineage?*): ... Haah. Hah.
-Bamboo-hatted Kim kneeled and caught his breath. Something began to shimmer behind him.
-**Faust:** This is a dungeon—A Mirror Dungeon of the Fathoms.
-**Gregor:** This is just like the Dingdong's Bar & Fryers, huh?
-**Sinclair:** It's 'Eunbong's', Gregor. 'Eunbong's'...
-**Bamboo-hatted Kim?:** …….
-**Meursault:** He has already entered the dungeon.
-**Heathcliff:** Haah... so we've got to follow the bloke, eh?
-**Dante:** Yeah... we were ordered to secure the Distortion as well. So...
-... An immense, heavy sensation emanates from within that space.
-**Dante:** That 'Monolith' has to be somewhere in there, too.
-**Aeng-du** (*Blade Lineage*): ... Let us follow.
-While she was clearly dumbfounded by the turn of events, I could tell that she was determined to see this to the end. We had nothing more to add.
-**Outis:** Advancing.
-
-#### Mirror Dungeon of the Fathoms
-
-**Aeng-du:** This is...
-**Yi Sang:** This place has taken the likeness of S Corp...
-**Aeng-du:** Not just anywhere in S Corp.
-**Aeng-du:** You call this place the 'fathoms of ego'...? It appears that mentor Bamboo-hatted Kim's memories are... affecting this place.
-**Yi Sang:** Is there aught from his past that you are aware of?
-**Aeng-du:** No... nothing in detail. I don't believe I have the right to divulge a depiction of his past based on hearsay, either.
-**Yi Sang:** ... Mm.
-Aeng-du continued in a morose tone.
-**Aeng-du:** When he appeared so suddenly at this building...
-**Aeng-du:** ... I don't suppose he had much trouble cutting down the Kurokumo Clan henchmen.
-**Aeng-du:** I am certain he was flanked by competent men and women. It would not have mattered how many henchmen they threw against the mentor; nothing short of a Kurokumo Clan officer could have given him any trouble. In fact, I surmise that he would have been able to cut down a hundred of their men on his own.
-**Aeng-du:** But...
-**Aeng-du:** Not all those who accompanied master Bamboo-hatted Kim were as powerful as he. His capabilities lie far beyond our own.
-**Aeng-du:** His fellows must have fallen one by one before the endless onslaught of the Kurokumo Clan henchmen.
-**Aeng-du:** And... I cannot help but imagine that the sight must have reminded him of a rather tragic event in his past.
-**Aeng-du:** An unpleasant event that likely shook mentor Bamboo-hatted Kim to the core.
-**Faust:** That alone fits numerous criteria that make it ripe for a manifestation of a Distortion. He was in a very receptive state to the Monolith's influences as well.
-**Aeng-du:** So that is how... the mentor became beholden to his blade. Like a fiend...
-**Aeng-du:** Yet... still... how could he...
-We remained wordless and advanced as Aeng-du despondently muttered to herself.
-It was all silent, save for the sound of our shoes lightly pressing into the soft soil beneath our feet.
+*Miejsce: Loch Lustra wyobrażeń*
 
 *— Po walce —*
 
-**Dante:** So that thing behind him is...
-**Faust:** Indeed, that is the Monolith. The artifact must have entered his fathoms of ego the moment it imbued Bamboo-hatted Kim with strength.
-**Aeng-du** (*Blade Lineage*): This manor must be... where the mentor's last protectee resided before we departed S Corp.
-**Aeng-du:** Ah... such massacre...
-**Aeng-du:** Mentor, was this carnage the memory that has haunted your dreams and your waking hours for so long...?
-**Aeng-du:** Yet... the deaths of our dear fellows...
-Tears begin to well in Aeng-du's eyes.
-**Dante:** ...Ah.
-Again, something murmurs in my head.
-Is this... Bamboo-hatted Kim's past?
-A somber voice, drenched with woe, echoes in my head.
-**Bamboo-hatted Kim** (*Blade Lineage Mentor*): ... For a fleeting moment, I once had this thing people call 'honor'.
-**Bamboo-hatted Kim:** Vile men, whose hearts are consumed by evil, oft approach virtuous officials to seek harm.
-**Bamboo-hatted Kim:** And I considered it an honorable deed to be a protector of the virtuous, to hew those that sought harm against them.
-**Bamboo-hatted Kim:** Yet, to be virtuous in a world of the vicious was to be prey to this merciless world.
-**Bamboo-hatted Kim:** And before such overwhelming might of the vicious, the irrevocably corrupt officials... my strength was inconsequential.
-**Bamboo-hatted Kim:** I had little choice but to leave S Corp. cradling my broken spirit alongside my fellows.
-**Bamboo-hatted Kim:** I have left my scarred honor behind at the land of my failure.
-**Bamboo-hatted Kim:** We became vagabonds. Lost, wandering, and weary; aimless drifters without a place to call their home.
-**Bamboo-hatted Kim:** Even their faith in my decision to leave began to crumble piece by piece. So did my faith in myself.
-**Bamboo-hatted Kim:** I began to... fall apart.
-**Bamboo-hatted Kim:** I have already failed once. What's there to say that I am not failing my dear fellows once again...?
-**Bamboo-hatted Kim:** The least I could do is to help them lead a stable life...
-**Bamboo-hatted Kim:** Yet that 'invitation' I received... only led them to their demise.
-**Bamboo-hatted Kim:** In the end... I failed my mission. I failed my honor. I failed my dear fellows.
-**Bamboo-hatted Kim?** (*Blade Lineage?*): Again, I am returned to the land of my failure...
-The voice continued to murmur. But... it had devolved into nothing but a low growl, a quiet and incoherent rumbling.
-I can't help but feel a bit of sympathy at his suffocatingly painful past...
-... but that's exactly why we have to face him. To free him from this Distortion.
-**Dante:** Guys. We're putting an end to this. Right here, right now.
-**Outis:** Yes. It appears that we have no choice.
-Aeng-du's grown far too agitated to function properly in this battle.
-It's... all up to us now.
+#### Budynek Yong-jin - biuro na 6. piętrze
+
+**Kim w Kapeluszu?** (*Ród Ostrza?*): …Fuu. Fu.
+Na chwilę opadł na kolano i łapał oddech, ale zaraz za nim zaczęło coś falować.
+**Faust:** To Loch Lustra wyobrażeń.
+**Gregor:** Takie samo miejsce jak wtedy w tym barze u Dongbong, nie?
+**Sinclair:** U Eunbong, panie Gregorze, u Eunbong…
+**Kim w Kapeluszu?:** …
+**Meursault:** Już wszedł.
+**Heathcliff:** Ech… Za tym trzeba iść, nie?
+**Dante:** Tak… zadanie obejmuje też zabezpieczenie go.
+A poza tym… czuję stamtąd przeraźliwie ciężkie wrażenie, którego wcześniej nie było.
+**Dante:** Chyba… ten Monolith też jest gdzieś w środku.
+**Aeng-du** (*Ród Ostrza*): …Idźmy za nim.
+Twarz miała taką, jakby nie mogła się pogodzić z tym, co się stało, i błądziła myślami gdzieś daleko, ale jej ruchy były tak stanowcze, że nie umieliśmy nic dodać.
+**Outis:** Wkraczamy.
+
+#### Loch Lustra wyobrażeń
+
+**Aeng-du:** To jest…
+**Yi Sang:** To S Corp., zda się…
+**Aeng-du:** Nie po prostu S Corp.
+**Aeng-du:** Wyobrażenia… tak to zwaliście? Zda się, że wspomnienia pana Kima w Kapeluszu… tu wpływają.
+**Yi Sang:** Czy coś pani o nich wiadomo?
+**Aeng-du:** Nie… nic dokładnego. Zresztą nie mnie streszczać jego przeszłość z zasłyszanych opowieści.
+**Yi Sang:** …Hm.
+Aeng-du mówiła dalej przygnębionym głosem.
+**Aeng-du:** Kiedy Przywódca nagle zjawił się w tym budynku…
+**Aeng-du:** …zapewne bez większego trudu siekł ludzi Kurokumo.
+**Aeng-du:** Wszyscy, którzy z nim chodzili, byli przedni, a i choćby Kurokumo było tak wielkie, poza starszyzną ich ludzi, ilu by ich nie było, z setką Przywódca sam by się rozprawił.
+**Aeng-du:** Wszelako…
+**Aeng-du:** Nie każdy u jego boku dorównywał siłą panu Kimowi w Kapeluszu. Między nim a nami jest różnica jak między niebem a ziemią.
+**Aeng-du:** Pod naporem psów z Kurokumo, co ciągle nadciągały… druhowie padali jeden po drugim.
+**Aeng-du:** Ten widok… zda mi się, był dość podobny do czegoś z przeszłości.
+**Aeng-du:** Pana Kima w Kapeluszu… musiało to mocno wzburzyć.
+**Faust:** Doskonałe warunki, by doszło do Zniekształcenia. I doskonałe środowisko, by wsączył się wpływ Monolitha.
+**Aeng-du:** Tak więc… stał się upiorem ostrza.
+**Aeng-du:** Lecz nawet jeśli… jak mógł się dopuścić czegoś takiego…
+Przy żałosnych słowach Aeng-du przez jakiś czas szliśmy naprzód w milczeniu…
+…i tylko kroki skrzypiały cicho na ziemi.
 
 *— Po walce —*
 
-**Dante:** Ah, the dungeon...
-After a grueling battle, and as we finally managed to drag Bamboo-hatted Kim to his knees...
+**Dante:** To coś za nim to…
+**Faust:** Monolith. Wniknął do jego wyobrażeń już wtedy, gdy obdarzył Kima w Kapeluszu siłą.
+**Aeng-du** (*Ród Ostrza*): Ta rezydencja… to z pewnością dom człowieka, którego ochraniał w ostatnim zadaniu przed opuszczeniem S Corp.
+**Aeng-du:** Ach… cóż za pogrom…
+**Aeng-du:** Czyżby przez cały ten czas… wspomnienie tego pogromu pętało Przywódcy nogi…
+**Aeng-du:** Lecz… nawet jeśli… niezasłużona śmierć naszych druhów…
+W oczach Aeng-du zaczynają zbierać się łzy.
+**Dante:** …Ach.
+W głowie znów słyszę jakieś mamrotanie.
+Czy to… przeszłość Kima w Kapeluszu?
+Ciężki, ponury głos zdaje się rozbrzmiewać prosto w mojej głowie.
+**Kim w Kapeluszu** (*Przywódca Rodu Ostrza*): Był czas, krótki, gdy miałem coś, co zwie się honorem.
+**Kim w Kapeluszu:** Do każdego uczciwego urzędnika ktoś podchodził ze złym zamiarem.
+**Kim w Kapeluszu:** Odpierać ów szpon mym mieczem, być przybocznym strażnikiem - takie zajęcie miałem za całkiem honorowe.
+**Kim w Kapeluszu:** …Lecz ktoś, kto jest tylko uczciwy, zawsze staje się łupem świata.
+**Kim w Kapeluszu:** Na szpony skorumpowanych do szpiku zdzierców nie starczało mi sił.
+**Kim w Kapeluszu:** Nie pozostało mi nic innego, jak z połamanym sercem opuścić S Corp. wraz z towarzyszami.
+**Kim w Kapeluszu:** Mój honor, honor tego, kto nie wypełnił zadania, zostawiłem tam.
+**Kim w Kapeluszu:** Bez miejsca na ziemi błąkaliśmy się tu i tam, moi towarzysze i ja, coraz bardziej znużeni.
+**Kim w Kapeluszu:** Ci, którzy zaufali mi i ruszyli za mną, z wolna tracili wiarę, a i ja traciłem wiarę w siebie.
+**Kim w Kapeluszu:** Ścierałem się… coraz bardziej.
+**Kim w Kapeluszu:** Czy ja, który już raz nie wypełniłem zadania, naprawdę mogę ich prowadzić?
+**Kim w Kapeluszu:** Żebym chociaż pomógł im żyć w spokoju…
+**Kim w Kapeluszu:** Lecz “zaproszenie”, które zdobyłem z taką myślą, zawiodło wszystkich na śmierć.
+**Kim w Kapeluszu:** W końcu straciłem wszystko: zadanie, honor i druhów…
+**Kim w Kapeluszu?** (*Ród Ostrza?*): I znów odtwarzam tamten widok…
+Zdawało się, że potem mówił coś jeszcze… ale słyszałem już tylko mamrotanie podobne do niskiego szlochu.
+Ta wyliczanka przeszłości, tak duszna, że aż zatyka dech, budzi we mnie litość, ale…
+…właśnie dlatego trzeba szybko stawić mu czoło i uwolnić go z tego Zniekształcenia.
+**Dante:** Słuchajcie, tu to rozstrzygniemy.
+**Outis:** Tak. Mam silne przeczucie, że drugiej szansy nie będzie.
+Aeng-du w takim wzburzeniu nie zdoła sprawnie walczyć.
+To my… musimy to zrobić.
 
-#### Yong-jin Building 6F Office
+*— Po walce —*
 
-Like a mirage, the fathoms of ego began to fall apart.
-The Monolith had already left the Fathoms of Ego and was back at the center of the office.
-Just as the office began to resemble the one we had walked into, the radio I carried began to buzz again.
-**Radio** (*LCD?*): Hiya! Can you hear me? If you do, gimme a 'tick-tock'!
-**Dante:** Tick-tock.
-**Ishmael:** Very funny, Dante. You know we just barely survived a deadly encounter, right?
-Well, she asked me to...
-**Radio:** Perfect! We really don't have much time left. Since it looks like the Monolith's briefly stabilized, lemme teach you how to lock it down.
-**Radio:** Don't take too long, or that Distortion's gonna turn into an Abnormality! Follow my instructions to a T, and don't lag behind! It's all about precision and speed!
-**Gregor:** She seems awfully cheerful for how, uh, dire the situation is...
-I followed the radio's instructions and reached out to the Monolith with my palms.
-**Dante:** Ooh... some light came out of it when I reached out with my fingers.
-The voice coming from the radio was pretty nonchalant about all this, but it almost sounded like she could see exactly what I was looking at.
-**Radio:** Right, straight down from there. Yep, you're doing good. Now move left... take it slow, now.
-I couldn't help but wonder if I was doing this right... but I still followed her directions and drew a trail of light with my hand over the Monolith.
-**Bamboo-hatted Kim** (*Blade Lineage Mentor*): Aagh...
-**Aeng-du** (*Blade Lineage*): Mentor!
-The shimmering black tendrils began to withdraw from Bamboo-hatted Kim's body. Maybe the Distortion is withdrawing, too...?
-**Radio:** Good work! Detective, the levels are stabilizing!
-**Radio:** Ah, I can't seem to stop calling you Detective, huh. Sorry, old habits die hard, y'know...
-Sounds like she's reporting to someone else on the other side of this communication.
-**Radio:** Good work, bus dudes! LCA'll be there in a min, so just sit tight!
-**Dante:** Huh? LCA? Not that rude After Team lady from earlier...?
-**Ezra** (*LCD*): Well, anyways! Thanks for the assist, everyone! LCD Distortion Task Force Ezra, over and out!
-The radio shut off before any of us had the chance to say anything. Again.
-And not 5 seconds later...
-**Rodion:** My, my! They're really piling in, huh?
-**Faust:** LCA... the special operations unit.
-**Reticent Employee** (*LCA*): Orders. Commencing secured item retrieval.
-**Dante:** Uh, right. The item is—
-**Brisk Employee** (*LCA*): Custody Target T-276 confirmed and secured.
-**Dante:** Well, looks like our job here is done.
-I didn't even have to say anything (not that they could hear me, anyway) before the uniformed troops marched in and started attaching various tools to the Monolith.
-**Reticent Employee:** Trouble. T-276-01 unconfirmed. Requesting location.
-**Heathcliff:** What are you blathering about?
-**Reticent Employee:** ... Rewording. Where is the Distorted individual?
-**Yi Sang:** Ah, I am aware of whom you seek. He sits next to the Monolith—
-**Don Quixote:** Huh? W-where hast he gone?
-**Meursault:** The individual by the name Aeng-du dragged him behind that sofa. Approximate time of event: three minutes ago.
-**Dante:** ... Didn't I ask you to tell us if you notice something important going on in the background...?
-**Meursault:** ... I will make an immediate report should an identical incident occur.
-That's when I noticed that the LCA agents were growing visibly uneasy.
-**Reticent Employee:** Alert. Abnormal reaction detected from an entity in T-276-01's proximity.
-And when that agent ran over and kicked over the sofa...
-**Aeng-du:** Ah... Ahh...!
-**Yi Sang:** Miss Aeng-du!
-... There was Aeng-du, her arms tightly wrapped around Bamboo-hatted Kim.
-Her hand, holding a blade that dug deep into her mentor's flesh.
-**Aeng-du:** I... know not of your painful past. I cannot possibly know in detail what you have gone through.
-**Aeng-du:** But... But...! That cannot be a just reason, an excuse for cutting down your very own fellows...!
-**Yi Sang:** Miss Aeng-du! That man was not himself!
-**Aeng-du:** If the blade has consumed my mentor, turned him into a fiend... then I will end him myself... it has to be me...
-**Aeng-du:** ... No. Not at all.
-**Aeng-du:** It's all... excuses. That's all it is.
-**Aeng-du:** If mentor didn't bring some odd 'invitation' to us...
-**Aeng-du:** If he hadn't caused us to flee S Corp., our home, to begin with...!
-**Aeng-du:** Oh... Yes. I hear you. Your voice is finally... growing clearer...
-**Reticent Employee:** Mutation. Distortion of the subject entity confirmed.
-**Reticent Employee:** Suspicion. Phase 1 of the Monolith reactivation process may have been engaged.
-We can't just let her be! She's going to Distort...!
-**Dante:** Meursault! Knock miss Aeng-du out!
-**Meursault:** ... Hmph!
-**Aeng-du:** Ah...
-Meursault struck Aeng-du hard before the LCA agents even had the chance to do anything.
-**Reticent Employee:** ... Stabilized. Distortion nullified by the Subject's loss of consciousness.
-**Reticent Employee:** Stab wound confirmed on subject T-276-01. Wound not critical. Will not pose challenge to retrieval and recovery.
-**Meursault:** I have carried out the task as you have ordered.
-**Dante:** Haah... Thank you.
-**Rodion:** Woah... What just happened...?
-**Dante:** Was that caused by the Monolith's influence, too?
-**Faust:** A plausible explanation. The Monolith was properly sealed, but its lingering influence seems to have seeped into her.
-**Ezra:** Oh! OH! Hey! The levels went bonkers over there just now!
-The radio began buzzing all on its own again.
-**Reticent Employee:** Requesting radio. I will receive LCD's message.
-**Dante:** Uh, okay.
-**Reticent Employee:** Acknowledged. Please speak.
-**Ezra:** Huh? Oh! You're LCA, aren't you? I'm Ezra from LCD, nice to—
-**Reticent Employee:** Acknowledged. Commencing sitrep.
-**Ezra:** You know what? You're not the only one who knows how to cut people off. I already got your 'sitrep', okay? I don't need it.
-**Ezra:** There are two people there, right? Just bring them both over here.
-**Reticent Employee:** Negative. Exact orders state that retrieval targets are to be—
-**Ezra:** C'mon, loosen up some, huh~?
-**Reticent Employee:** Concern. The Monolith alone will be a difficult subject to contain.
-**Ezra:** Aw~ That's okay. Our very own detecti— I mean, our very own LCD Team Leader said she'll take care of it.
-**Ezra:** Besides, that Monolith? Detective and I have successfully retrieved that before.
-**Ezra:** AND, considering that the two of them are both returnees from the Library... considering that the two of them have both been pulled from the edge of Distortion... it'll definitely help us with our records, don't you think?
-**Reticent Employee:** Understood. However—
-**Heathcliff:** What the hell? Are we kidnapping them for some dodgy human experiments or something?
-**Ezra:** Ookay, so I know that there's been scary rumors of kidnappings in T Corp., but... what we're doing here is completely unrelated, alright? I'd appreciate it if you didn't compare us to the likes of those Backstreets rumors.
-**Ezra:** Sure, you guys can leave them there. But if we don't take them in, they'll Distort and get killed. And who knows? The Kurokumo Clan or even the Thumb could catch wind of this and pick them up instead.
-**Heathcliff:** I suppose you're right...
-**Ezra:** Anyways... Make sure to bring them in! Both. Of. Them. Okay~?
-**Reticent Employee:** ... Acknowledged. Retrieving now.
-The call dropped. The agents swarmed around the pair, bound them, and disappeared out the door. All of it was done in one, fluid, practiced motion.
-I don't know when it happened, but they'd already retrieved the Monolith when that LCA agent picked up LCD's call.
-**Rodion:** Right, so... mission accomplished, huh?
-**Reticent Employee:** Warning. Recommended action for the manager: immediate extraction from the scene. Imminent arrival of the Thumb: highly likely.
-**Ryōshū:** So, after the Middle is the Thumb. Heh, what I wouldn't give to see the look on their stuck-up faces.
-**Ishmael:** I think he's telling us to get out of here before the Thumb catches us red-handed...
-**Reticent Employee:** Correction. Limbus Company was already on a crash course against the Thumb the moment we commenced this mission.
-**Ishmael:** ... That makes sense. It'll only be a matter of time before they put the pieces together and realize that we're involved in what happened.
-**Ishmael:** Are you sure that we can handle not only the Middle... but also the Thumb?
-**Reticent Employee:** ... Irrelevant.
-**Reticent Employee:** A foe is a friend, and a friend is a foe for Limbus Company.
-**Reticent Employee:** Delayed. Extracting scene first.
-With that cryptic message, the LCA agent quickly withdrew from the scene.
-He knows something, but won't tell us what it is. At least that was the impression I got from the way he spoke.
-I came to meet so many departments of the company in such quick succession—the LCA, the LCD, and the LCCA...
-An old question arose once again. Something I'd forgotten as we kept ourselves busy with the missions we've carried out so far.
-I really don't know much about this company I'm working for.
-And there's this mysterious 'Hermann', and the equally puzzling 'Demian'.
-Maybe, in the grand scheme of things, I really don't know anything. Maybe what I know amounts to nothing more than a pinch of knowledge available to the powers that be.
-I thought we were pretty deep into our journey, but...
-I was starting to feel that, in the far future, if I were to look back on the records of this journey... we wouldn't even be ten pages into the book.
-I began walking back to the bus with the Sinners, my head further mired in confusion.
+**Dante:** Ach, loch…
+Kiedy zażarta walka wreszcie się skończyła, a Kim w Kapeluszu padł na kolana…
+
+#### Budynek Yong-jin - biuro na 6. piętrze
+
+…kształt wyobrażeń zaczął się powoli rozpadać, jak drgające nad ziemią powietrze.
+Monolith, który widzieliśmy w środku, też zdążył wydostać się z wyobrażeń i stał teraz na środku biura.
+Kiedy biuro, w którym byliśmy na początku, niemal całkiem wróciło do dawnego kształtu, za pazuchą znów coś zatrzeszczało.
+**Krótkofalówka** (*LCD?*): Ach! Słychać mnie? Jak słychać, to zrób tik-tak!
+**Dante:** …Tik-tak.
+**Ishmael:** Ledwie skończyła się ciężka walka, a panu już się żartów zachciewa, Dante.
+Przecież tylko zrobiłem tik-tak, bo prosiła…
+**Krótkofalówka:** Dobra! Teraz naprawdę zostało niewiele czasu. Monolith chyba na chwilę się ustabilizował, więc powiem wam, jak go zablokować!
+**Krótkofalówka:** Jak się spóźnicie, to Zniekształcenie zmieni się w Anomalię, więc dokładnie i szybko. Jasne?
+**Gregor:** Sytuacja chyba straszna, a ta jejmość gada jak o pogodzie…
+Zgodnie z poleceniami z krótkofalówki zbliżyłem dłoń do Monolitha.
+**Dante:** O… Jak przysuwam palce, pojawia się jakieś światło…
+Głos z krótkofalówki brzmiał dość niefrasobliwie, ale zdawało się, że dokładnie widzi, czego właśnie dotykam.
+**Krótkofalówka:** Stamtąd prosto w dół… Tak, a teraz powoli w lewo.
+Zastanawiałem się, czy naprawdę robię to dobrze, a po Monolicie zaczęło się rysować coś na kształt lśniącej ścieżki światła, kiedy nagle…
+**Kim w Kapeluszu** (*Przywódca Rodu Ostrza*): Khhe…
+**Aeng-du** (*Ród Ostrza*): Panie Kimie w Kapeluszu!
+Najwidoczniej Zniekształcenie ustąpiło, bo czarne coś, co falowało wokół ciała Kima, zaczęło znikać.
+**Krótkofalówka:** Dobra, odczyty… wróciły do bezpiecznego zakresu, Detektywie!
+**Krótkofalówka:** Ach, ciągle mówię “Detektywie”… Stary tytuł tak mi się przyczepił.
+Wygląda na to, że osoba po drugiej stronie krótkofalówki składa meldunek komuś innemu, nie mnie.
+**Krótkofalówka:** Dobra robota, kumple z autobusu! Zaraz przyjedzie do was LCA, więc chwilkę poczekajcie!
+**Dante:** Hę? LCA? Czy to nie ten zespół After z tą opryskliwą…
+**Ezra** (*LCD*): No, w każdym razie! Mówiła Ezra z grupy do spraw Zniekształceń LCD! Bez odbioru!
+Krótkofalówka znów samowolnie piknęła i zamilkła.
+A nie minęło nawet pięć sekund…
+**Rodion:** Ojej, co tu się tak nagle zwaliło?!
+**Faust:** LCA… Zespół operacji specjalnych.
+**Małomówny pracownik** (*LCA*): Rozkaz. Przejmujemy zabezpieczony obiekt.
+**Dante:** Eee, obiekt jest…
+**Żwawy pracownik** (*LCA*): Obiekt nadzoru T-276 potwierdzony. Zabezpieczyć natychmiast.
+**Dante:** Sami sobie radzą.
+Choć nic nie mówiłem (i tak by mnie nie usłyszeli), przerażająco jednakowi pracownicy zaczęli sprawnie, z głośnym stukiem przyczepiać do Monolitha najróżniejszy sprzęt.
+**Małomówny pracownik:** Problem. Gdzie jest T-276-01?
+**Heathcliff:** Co on gada?
+**Małomówny pracownik:** …Korekta pytania. Gdzie jest osoba objęta Zniekształceniem?
+**Yi Sang:** Ach, jeśli o niego chodzi, jest obok Monolitha…
+**Don Quixote:** Hę? G-gdzie się podział?
+**Meursault:** Około 3 minut temu zaobserwowałem, jak osoba zwana Aeng-du ciągnie go za sofę.
+**Dante:** Mówiłem, żebyś mówił, jak coś takiego widzisz…
+**Meursault:** …Przy powtórzeniu się identycznej sytuacji złożę meldunek.
+Wtedy dostrzegłem, że pracownicy LCA przy sofie wzdrygają się i zaczynają się niepokoić.
+**Małomówny pracownik:** Alarm. Anomalna reakcja osobnika w pobliżu T-276-01.
+Pracownik, który to powiedział, podbiegł i kopnięciem odsunął sofę…
+**Aeng-du:** Hyk… hyyk!
+**Yi Sang:** Panno Aeng-du!
+Za nią siedziała Aeng-du, tuląca Kima w Kapeluszu.
+Z wbitym głęboko w jego pierś sztyletem, który trzymała w dłoni.
+**Aeng-du:** Nie mogę dokładnie wiedzieć, jak bolesną przeszłość nosiłeś.
+**Aeng-du:** Ale, ale! To przecież nie może być słusznym powodem, by wyrżnąć druhów…!
+**Yi Sang:** Panno Aeng-du! Przecież on nie był sobą!
+**Aeng-du:** Jeśli stał się upiorem i zatracił siebie, to i jego muszę własną ręką…
+**Aeng-du:** Nie, nie tak.
+**Aeng-du:** Tak naprawdę to wszystko wymówki.
+**Aeng-du:** Gdyby Przywódca w ogóle nie przyniósł tego dziwnego zaproszenia czy czegoś tam…
+**Aeng-du:** Gdyby to w ogóle nie przez niego musieliśmy uciekać z S Corp…!
+**Aeng-du:** Ach… tak. Twój głos jest teraz wyraźniejszy…
+**Małomówny pracownik:** Mutacja. Potwierdzono Zniekształcenie osobnika, który się zbliżył.
+**Małomówny pracownik:** Hipoteza. Monolith wchodzi w pierwszą fazę ponownej aktywacji.
+Jeśli ją tak zostawimy, znów dojdzie do Zniekształcenia…!
+**Dante:** Meursault, ogłusz Aeng-du!
+**Meursault:** …Hm!
+**Aeng-du:** Ach…
+Zanim pracownicy LCA zdążyli cokolwiek przedsięwziąć, Meursault błyskawicznie dopadł Aeng-du i pozbawił ją przytomności.
+**Małomówny pracownik:** …Stabilizacja. Zniekształcenie ustąpiło wskutek utraty przytomności osobnika.
+**Małomówny pracownik:** T-276-01: rana kłuta potwierdzona. Umiejscowienie niegroźne, przejęcie i rekonwalescencja bez przeszkód.
+**Meursault:** Wykonałem rozkaz.
+**Dante:** Haa… Dzięki.
+**Rodion:** Oooo… Co ja właśnie widziałam…?
+**Dante:** To też przez Monolith?
+**Faust:** Można tak przyjąć. Monolith został należycie zablokowany, ale jego resztkowy wpływ najwyraźniej w nią wniknął.
+**Ezra:** A, a! Hej! Tam przed chwilą odczyty skoczyły w górę, co?
+Przerwane połączenie znów samowolnie się odezwało.
+**Małomówny pracownik:** Przejmuję. Odbiorę wywołanie od LCD.
+**Dante:** A, jasne.
+**Małomówny pracownik:** Zmiana. Proszę mówić.
+**Ezra:** Hę? A! To LCA? Mówi Ezra z LCD…
+**Małomówny pracownik:** Przyjąłem. Przedstawiam sytuację.
+**Ezra:** A, to ja też wejdę w słowo. Ja już wszystko zrozumiałam, jasne?
+**Ezra:** Są tam oboje, tak? Proszę po prostu przywieźć ich oboje do nas.
+**Małomówny pracownik:** Odmowa. Zgodnie z planem operacji obiektem przejęcia jest…
+**Ezra:** Nie bądźcie tacy sztywni~
+**Małomówny pracownik:** Obawa. Już sam Monolith jest obiektem trudnym do kontrolowania.
+**Ezra:** Oj tam~ Nasza pani detektyw… e, znaczy szefowa zespołu LCD powiedziała, że bierze wszystko na siebie.
+**Ezra:** Zresztą ten Monolith to taki sam obiekt, jaki ja i pani detektyw już kiedyś przywiozłyśmy.
+**Ezra:** A poza tym~ oboje wrócili z Biblioteki~ i oboje zaczęli się zniekształcać, a potem z tego wyszli, to na pewno podbije nam statystyki Zniekształceń.
+**Małomówny pracownik:** Zrozumiałem. Jednakże…
+**Heathcliff:** Co jest, czyli ich gdzieś zawleką i… eksperymenty na ludziach? Coś w tym stylu?
+**Ezra:** Wiem, że w T Corp. krąży teraz mnóstwo upiornych plotek o tym, że ludzi porywają… ale wolałabym, żebyście nie łączyli takich zaginięć z tym, co my robimy, co?
+**Ezra:** A zresztą… jak Zniekształcenie postępuje, to człowiek po prostu umiera, a jak ich tak zostawicie, to kto wie, czy nie wpadnie po nich Kurokumo albo Kciuk?
+**Heathcliff:** No, w sumie racja…
+**Ezra:** W każdym razie: o-bo-je. Przywieźć~
+**Małomówny pracownik:** …Przyjęto. Przystępujemy do przejęcia.
+Połączenie się urwało; pracownik wskazał coś brodą, a pozostali płynnym ruchem skrępowali tamtych dwoje i w okamgnieniu zniknęli za drzwiami.
+Nawet nie zauważyłem kiedy, ale Monolith wynieśli chyba już w trakcie rozmowy przez krótkofalówkę.
+**Rodion:** No to… koniec akcji?
+**Dante:** Chyba tak.
+**Małomówny pracownik:** Ostrzeżenie. Zaleca się Kierownikowi szybki odwrót. Kciuk wkrótce rozezna się w sytuacji i ruszy w to miejsce.
+**Ryōshū:** Po Środkowym Palcu Kciuk. Hm. Ciekawe, jakie miny zrobią te zgredy.
+**Ishmael:** Czy on właśnie nie ostrzega, żebyśmy do tego nie dopuścili…
+**Małomówny pracownik:** Korekta. Z chwilą wykonania operacji Limbus Company nie może uniknąć wrogości Kciuka.
+**Ishmael:** …No tak. To tylko kwestia czasu, aż poznają prawdę.
+**Ishmael:** Nic nie szkodzi? Że zadzieramy nawet z Kciukiem?
+**Małomówny pracownik:** …Bez znaczenia.
+**Małomówny pracownik:** Limbus Company i tak ma wrogów za przyjaciół, a przyjaciół za wrogów.
+**Małomówny pracownik:** Zwłoka. Wycofuję się pierwszy.
+Pracownik LCA zostawił nas z tymi zagadkowymi słowami i zniknął, jakby rozpłynął się w powietrzu.
+…Mówił tak, jakby coś wiedział, ale nie chciał tego powiedzieć.
+A kiedy w tak krótkim czasie poznałem tyle innych działów firmy - LCA, LCD, LCCA…
+…nagle wypłynęła na powierzchnię myśl, która kiedyś już przyszła mi do głowy.
+Że wciąż znam tylko maleńki wycinek tej firmy.
+Do tego nadal niepojęta postać imieniem Hermann i ktoś imieniem Demian.
+Może w tej ogromnej, niepojętej historii trzymam w dłoni ledwie pyłek informacji?
+Myślałem, że podróżuję z Grzesznikami już niemało czasu, ale…
+…nie wiedzieć czemu przyszło mi do głowy, że gdybym w dalekiej przyszłości przekartkował zapis tej podróży, nie przekroczyłbym nawet dziesiątej strony.
+Z głową jeszcze bardziej zamąconą powoli szedłem z Grzesznikami do autobusu.
 
 #### Na pokładzie Mephistophelesa
 
-**Rodion:** Whewie, we really ran into a lot of people in such a short time, huh?
-**Ishmael:** Well, I'm pretty happy that I got to know more about the workings of this company.
-Once we returned to the bus, the Sinners each began chattering away about what had just happened.
-**Sinclair:** ... I wonder what's going to happen to Aeng-du or Bamboo-hatted Kim?
-**Outis:** That does not appear to be information we are privy to. Though we all work under the same company, all that the LCD shared with us was the name of our contact: 'Ezra'.
-**Don Quixote:** T-then, is Limbus Company truly kidnapping people for human experi—
-**Gregor:** ... You don't just start experimenting on humans like that. It's not something that just happens. Remember what that LCD woman said? Rumors are just that: rumors.
-Gregor furrowed his brows as though some unpleasant memories of the past began flooding in. He dug into his pockets for a cigarette.
-**Dante:** ... There's LCD, but LCA just seems... really out of place. Even when compared to other departments... It's like they're from a completely different company.
-As we made our way back to the bus, I slowly began to organize my thoughts on everything that's happened.
-I did know that it wasn't the most productive thing for me to do.
-**Dante:** ... Faust, you're not gonna answer any of my questions, are you?
-**Faust:** I apologize. At the present moment, it is difficult for me to disclose any information that does not concern the LCB department.
-**Dante:** Haah...
-**Vergilius:** It's like impatience is a prerequisite for boarding this bus, manager or Sinner.
-Vergilius sighed as he muttered. He must've seen me burying my (clock)head in my palms.
-**Vergilius:** Your journey will inevitably lead to the answers to all of your questions, Dante.
-**Vergilius:** Just follow the path, and it shall all be revealed. You have no reason to rush.
-**Vergilius:** Besides...
-Vergilius' gaze fixed, for a brief moment, slightly above my head.
-... I wonder if he's looking at my flame.
-**Vergilius:** ... It's nothing.
-**Vergilius:** Hah, perhaps your impatience is rubbing off on me. I suppose I shall find out along the way as well.
-Vergilius scoffed, muttered something incomprehensible to himself, then turned away from me. It was clear that he had no intention of continuing this exchange.
-**Vergilius:** Let's go, Charon.
-**Charon:** Been waiting for vroom-vroom time.
-**Charon:** Driving to the famous heights of T Corp.
-**Heathcliff:** …….
-So...
-... the bus took off once again, sometimes bustling, sometimes dead silent.
+**Rodion:** Uff, mam wrażenie, że w tak krótkim czasie poznałam ludzi wszelkiej maści.
+**Ishmael:** A ja się chyba cieszę, że zobaczyłam z grubsza, jak działa ta firma.
+Po powrocie do autobusu Grzesznicy zaczęli się wygadywać, każdy o tym, co właśnie przeżył.
+**Sinclair:** …Ciekawe, co teraz będzie z Aeng-du i z panem Kimem w Kapeluszu?
+**Outis:** Tego nie możemy wiedzieć. Niby to działy tej samej firmy, ale czy w praktyce znamy cokolwiek poza głosem niejakiej “Ezry”?
+**Don Quixote:** Z-zatem czyżby naprawdę eksperymenty na ży…
+**Gregor:** …Takie rzeczy nie zaczynają się tak łatwo. Sama mówiła, że plotki to tylko plotki.
+Gregor zmarszczył brwi, jakby coś mu się przypomniało z dawnych czasów, i sięgnął po papierosa.
+**Dante:** …LCD też, ale ten dział LCA wydawał się z zupełnie innej półki. Jakby jako jedyny przyszedł z innej firmy…
+Idąc, powoli rozplątywałem myśli, które mi się po drodze poplątały.
+Ale wiedziałem… że niewiele mi to da.
+**Dante:** Nie odpowiesz mi, co, Faust?
+**Faust:** …Przykro mi. Obecnie trudno byłoby mi mówić o czymkolwiek, co nie dotyczy działu LCB.
+**Dante:** Haa…
+**Vergilius:** Czy to Kierownik, czy Grzesznik, zdaje się, że bez niecierpliwości nie ma prawa wsiąść do tego autobusu.
+Vergilius chyba zobaczył, jak łapię się za głowę, bo westchnął i to powiedział.
+**Vergilius:** W pańskiej podróży z pewnością czekają odpowiedzi na wszystkie pytania, Dante.
+**Vergilius:** Po co zaglądać zawczasu pod to, co i tak napotka pan po drodze?
+**Vergilius:** …A poza tym.
+Wzrok Vergiliusa zdawał się mierzyć odrobinę ponad moją głowę.
+Może patrzył na chwiejny płomień?
+**Vergilius:** …Nic.
+**Vergilius:** Ha, może i mnie z wolna udziela się ta niecierpliwość. A przecież dowiem się, idąc dalej.
+Vergilius parsknął krótkim śmiechem, rzucił te niezrozumiałe słowa i odwrócił się w stronę siedzeń, jakby rozmowa była skończona.
+**Vergilius:** Ruszaj, Charon.
+**Charon:** Czekałam. Czas na brum-brum.
+**Charon:** Cel: słynne wzgórza T Corp.
+**Heathcliff:** …
+Tak oto…
+…wioząc gwar i drobne milczenia, autobus znów potoczył się naprzód.

@@ -1,0 +1,479 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Zatwierdzam zakończenie pracy Grzeszników.>",
+      "kr_sha256": "95da00960ed7393fd5fa3b38faeab7cbc739dd117e6e7c55499beda7205f7295",
+      "en_sha256": "b1653018045034d648971ade452a1c9788ae5e32e0fbe368c6b7888cbb36faea"
+    },
+    "dataList[id=10].content": {
+      "pl": "Bo dotąd wciąż brnęliśmy przez sprawy, które wyczerpywały ciało i duszę, i dobrze wiedzieliśmy, że taki spokój nie zdarza się często.",
+      "kr_sha256": "4ac6876c02dbd3744ae2cf04ba7f83a46d88338c8dc3576017fe646190d7948c",
+      "en_sha256": "45d95d9ab659a128ec82112ec71b00d70bc132a712e504f46a5a28085aaf87e1"
+    },
+    "dataList[id=11].content": {
+      "pl": "Dlatego wszyscy na swój sposób łapali oddech i rozkoszowali się tym rejsem wzdłuż brzegu.",
+      "kr_sha256": "302a987b42edeff58c0dfe4d966c170c76f07b70984920d330c8a5f5c4d4d9c8",
+      "en_sha256": "19f964448bf361a6d8a492a7314cf09ddcb23d7763ffdfd70aa70f1713393f19"
+    },
+    "dataList[id=12].content": {
+      "pl": "Uch, uuch…",
+      "kr_sha256": "ae3440e7e0eb881b7559647fe717eb5dc02f9751d64ae351c4b8953b674ebce5",
+      "en_sha256": "b69a52e1d38e35eab0fca5f383e79d15e74dfa60af5e1d364bdd03d2a483672c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Na pewno nic ci nie jest?",
+      "kr_sha256": "0939a8adecb0859adb1a2efacd62b1965f13a55ca7989e47cdb3f3ea84e639b4",
+      "en_sha256": "08023e76bbc8eeacdb45848e53fd3a7c331f196cadfe428c73bdac1ad21bec9b"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Mówiłem to już niezliczone razy, lecz odpowiem raz jeszcze…",
+      "kr_sha256": "136bba0b151f5fd37e25463881ca070c69b62cbac011a0c382ec0142b624646c",
+      "en_sha256": "26bd64ab19ebcf03a07cbc2472521f583e3fb48c055ac8a8f5b9ed58bfd3145d"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nic mi… nie jest…",
+      "kr_sha256": "202803567a182cd931ba3cfcf84393dcb6d33badd0d81fa5dec160b783ecda2e",
+      "en_sha256": "6438cf1f6ad0ef6e75ab3550b5674e10804db1c554e86e025b4866d8affa25cb"
+    },
+    "dataList[id=16].content": {
+      "pl": "Raz po raz oddajesz jezioru, coś miał w żołądku, i to ma być “nic”…?",
+      "kr_sha256": "b35284a6509032245d4dd5636498f6e9da79c3d1d4efb0aef6ebf0ca15504bdd",
+      "en_sha256": "84f4e5cc97c648469c965c194dfafd697d8e3f131836a2250d6e155623c4445a"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Wszyscy, z wyjątkiem Yi Sanga, który okazał się zdumiewająco podatny na chorobę morską.",
+      "kr_sha256": "8abd271c4e08c64ea2c8ff23405747b106a71509e66c8b9824d768cc86bc32f2",
+      "en_sha256": "c678605b157a66340894dcc25ff96304320b15b2aaf4a0aef2da09e5388d34ad"
+    },
+    "dataList[id=18].content": {
+      "pl": "Poza tym rejs był całkiem spokojny.",
+      "kr_sha256": "208028bd90299e3205cfca31d8d315a6fb3d486624288d137fe9fc8fd3951541",
+      "en_sha256": "496dd8fbb745f25f72a04fd6af2141a20fdfb9d23c082d8e12366b26c2e6d869"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Yi Sang, pora już wracać do pokojów, więc…>",
+      "kr_sha256": "dda5a25ac03fa583ee1c46c7262f7625a90d40de256cbc0ab08440cacc498ca9",
+      "en_sha256": "45152055b1cca711bf6f60d8975b0c99b13c7bcad23f6868053f9709d7c20e7a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nawet gdy dryfujemy pośrodku rozległego jeziora, rozkład dnia pozostaje bez zmian.",
+      "kr_sha256": "d75b2e91617641954f324c6fdfaad3536989add118ff8f8db2dfadcf6cecc275",
+      "en_sha256": "9f4dede60aaad5befdaaaeb0188e07b941303939eb083ceb4a6adf206a68993c"
+    },
+    "dataList[id=20].content": {
+      "pl": "Och… Czyżbym wreszcie mógł się od tego uwolnić…",
+      "kr_sha256": "ffe977e4931bc9e1b355debfbcc3baaf166c3eadd3c60d61bb262a2d63d68090",
+      "en_sha256": "e006f7a9708d087b231d8d5a6e30d1e1e2e98d92053af3edfccf03f55d0030a9"
+    },
+    "dataList[id=21].content": {
+      "pl": "<No właśnie, przecież mówiłem, żebyś posiedział u siebie.>",
+      "kr_sha256": "6847a44b3a702c3c1639175d4524d2e53118021065d01cda3c49c6b682d9e71f",
+      "en_sha256": "b86b16de2b432d1cf6c7bfda63fea39369bd800280d4395caf7ce7d0e331ca47"
+    },
+    "dataList[id=22].content": {
+      "pl": "Druhowie także mają swoje… utrapienia. Jakże mógłbym sam jeden się od nich uchylać.",
+      "kr_sha256": "b4b4ec0cd45a4e1416ba5345074fee77615562560c1b69cc55784715c54e052a",
+      "en_sha256": "b73daeaf00a5f5ae9e12a9d88368d13b770ac9aad85c499c86b6cd85ca8e111a"
+    },
+    "dataList[id=23].content": {
+      "pl": "<Nikt tu się nie męczy tak jak ty…>",
+      "kr_sha256": "d8dc7e60d5c650ffef5109b1f64b643c5fe3a1c890f02307e546b68a1c4dee98",
+      "en_sha256": "12ac43dd070df981d9593e9efa9d6dabc7ca89eb054ab10e5494223f5bb275d6"
+    },
+    "dataList[id=24].content": {
+      "pl": "Szkoda tylko, że brak mu trochę elastyczności, ale rozumiem też, co nim kieruje…",
+      "kr_sha256": "9f1da342b167ed279c347a4197751f1ee26ceb268b60399486021e0f0e7bb3e2",
+      "en_sha256": "cd75addd829abef75d0680e4060bc5c9ebaae27bbc7a21138133638bb28b472b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Zamiast dalej go przekonywać, podtrzymałem go i odprowadziłem pod same drzwi prowadzące do jego pokoju.",
+      "kr_sha256": "08ae5aa3f038a1081e816fdc811e7e6b45fa898fc862149ce0f545c46f040742",
+      "en_sha256": "064855118de53929fc81681418d7fcc897d9dcfdaee38584ec41d7bc2519ec7f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Dziękuję, Dante. Zatem… do zobaczenia niebawem.",
+      "kr_sha256": "b6898ed43abd785c16c051731f417713933fb3031270d351f2607eba82601a05",
+      "en_sha256": "1e1599b816fdadc08cf2d493124eb4761ead20a1f28a20f3205a8ec70745c2b3"
+    },
+    "dataList[id=27].content": {
+      "pl": "Pomachałem mu, kiedy chwiejnym krokiem wchodził do środka, i patrzyłem, jak drzwi się zamykają.",
+      "kr_sha256": "194a1516dae0bb6e4726d36f7386ca24943cbb94f6abfffb2f67129e89323cea",
+      "en_sha256": "e0dbe3347d98a8fa9000eacb519f50317f3d97b46f16baa7d513266b248b4c35"
+    },
+    "dataList[id=28].content": {
+      "pl": "Mości Kierowniku! Tedy i ja udam się na spoczynek!",
+      "kr_sha256": "1c201dfec3405fad0b54d4cc23d262616bd3bf7caf288bc036a2f07c9f0b7368",
+      "en_sha256": "438001aa884146be06e0f85d8c11c0b2d9a1ad6b63cba1858ed127a9ddb38dc1"
+    },
+    "dataList[id=29].content": {
+      "pl": "<Jasne, idź.>",
+      "kr_sha256": "fa741397089862674b9c5a58e48187cccce95060d5984bfe4b070a26115ebea5",
+      "en_sha256": "a7bd369fca4a85c44be8d680ed32eb0a097522fd4ea4749377ac73e975b23202"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dziękuję. Od tej chwili rozpoczyna się sen i odpoczynek, maksymalnie 12 godzin, z zastrzeżeniem możliwych zmian. Dobrej nocy.",
+      "kr_sha256": "aa53c14566f058c2b0bcb64b03ccd1897f9d9d0e9a094a0705e192c017267f31",
+      "en_sha256": "31d3857522dc07fcd7bbce173d1263b5de2e920acbad34347d92e7041ebfd557"
+    },
+    "dataList[id=30].content": {
+      "pl": "Don Quixote otworzyła te same drzwi, przez które wszedł Yi Sang, i weszła do pokoju, którego wnętrze majaczyło niewyraźnie.",
+      "kr_sha256": "56ac108a100882b08909a2ac1246f3a6222f5b00c21021531d19c011a783b46d",
+      "en_sha256": "354246a6b4b35c37166eb0741b505df8ad8ea03d0412463ba2aabafb70e09d97"
+    },
+    "dataList[id=31].content": {
+      "pl": "Choć widziałem je tylko mgliście, był to z całą pewnością zupełnie inny pokój niż ten, do którego wszedł Yi Sang.",
+      "kr_sha256": "4483d2893e06ad5841cb3108a856ca6ed728af6d0c6366c28697886a9fcb2658",
+      "en_sha256": "835006c22e9d3116ec9ada99ae53fe0fca28bd1a53b52999e85982b0824a34c5"
+    },
+    "dataList[id=32].content": {
+      "pl": "<Za każdym razem mnie to zadziwia…>",
+      "kr_sha256": "7ff2e1ae07ef70b38db04763f7cbea8c50281af75dc3cdbc6bbf9dbe1f07aa2f",
+      "en_sha256": "42d80683beac6a5d61a1d398d807ff4bb7d5ead0b8c1ab416ee9ae5d8c1cbf51"
+    },
+    "dataList[id=33].content": {
+      "pl": "Powinienem już przywyknąć, ale to, że pokój zmienia się zależnie od tego, kto otwiera drzwi, wciąż wydaje mi się niezwykłe.",
+      "kr_sha256": "acfeff5834f64db9eb04e0d23081b1f34f927081a6234e9a0ea77dbfb8a85402",
+      "en_sha256": "147ef377e77a8341c2be5db3e0391853c6822961e456ef9435a93d7f5980bde1"
+    },
+    "dataList[id=34].content": {
+      "pl": "Zostawiłem za sobą ich szczelnie zamknięte drzwi i ruszyłem w stronę swojego pokoju.",
+      "kr_sha256": "564d1e99bfae26de9114ecd7ef7af00eb219d1c11ad6600ffa45c581584f54fa",
+      "en_sha256": "2ea40a1c1ef0bd4d603ec6b8c17b065f1863a5aebfc8d0ece728ca371f7ce91d"
+    },
+    "dataList[id=35].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "56d6f745e008c0e3b5a72e6a9fca9cbc4a7fecc66c1677a2eb2f902e7d38604f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Tuż przed miejscem, którego nie wolno nam przekraczać, po prawej stronie są drzwi.",
+      "kr_sha256": "e29372e86e1da99847afc7b305e51c4977433e11e33f797632ed0200ed5419e6",
+      "en_sha256": "b2d58288e91c0cbae8171e600a76d27d1fab5652704d91d5725b91572eb05f43"
+    },
+    "dataList[id=37].content": {
+      "pl": "Za nimi kryje się przestrzeń trochę inna niż u Grzeszników.",
+      "kr_sha256": "ed7f98cc10da9707a1f51a407aeec18eb915f25132e3f835d8aad253b3bc4ac1",
+      "en_sha256": "d137fed7b87aaaf1f49175884c2f5d50ca1ef97ee893b9a7f1c7bf8ea0d55904"
+    },
+    "dataList[id=38].content": {
+      "pl": "Drewniane drzwi do mojego pokoju i metalowe drzwi do Lochów Lustra.",
+      "kr_sha256": "89fd2471e3973bce829ea6910890513cf15fd372cb4e4a26c48c8f57e03402eb",
+      "en_sha256": "2091003e3651b99b96c09299c8642859f1ffa3e07f9c2ddbbf46e765ff188e18"
+    },
+    "dataList[id=39].content": {
+      "pl": "A do tego drzwi do Lochów Wydobywczych i do niedawno otwartej Lustrzanej Kolei Refrakcyjnej.",
+      "kr_sha256": "da225d7f8a9ac00d27397c02e7d92a52f80c4706244d9719cfcd22ee33c61419",
+      "en_sha256": "8ef5ee82af86b40d91270db353d2eed9b726f0fca2e46ee9cc56953fa3ab9b6c"
+    },
+    "dataList[id=3].content": {
+      "pl": "Zwykły gwar, zwykła leniwa, rozciągnięta w czasie atmosfera.",
+      "kr_sha256": "65e59051a5264f5513e857ecf1acd4f9ff28afce302c24e51763653538b8ad03",
+      "en_sha256": "d3d30c537617729b6edd23c44b85a801f20d26207c6435345fa3a47e6682bec0"
+    },
+    "dataList[id=40].content": {
+      "pl": "<Na razie… nowych drzwi nie przybyło.>",
+      "kr_sha256": "307b2753e00528e1187f8bb3923ca6683ec59d7e4636f41107d7eee443a2462b",
+      "en_sha256": "80d4e030177c10c74e7a85fc287cd5cf2338a26f54125a11b8069023fbb99860"
+    },
+    "dataList[id=41].content": {
+      "pl": "Bez szczególnego powodu uchylam po cichu te drzwi i sprawdzam, czy coś się w środku nie zmieniło.",
+      "kr_sha256": "63512fc125a07b46b36ce0c282c35d64f8d76d9a61c09a01070a0229972b16ab",
+      "en_sha256": "aa79e8c3e258fcdd35d38e777b13a1beb29e3878fb4057c3e7082cb25142c2a3"
+    },
+    "dataList[id=42].content": {
+      "pl": "Oczywiście ani razu nie przyłapałem żadnej zmiany na własne oczy… ale nigdy nic nie wiadomo.",
+      "kr_sha256": "f60a4ffe9dab797a171f9d170d97d128d999d4299bedd8d094956b3320f1a706",
+      "en_sha256": "04bf4ddb736c229cef97d7742a8af44d6e95665d4fe19ac5da0dfebeda6487f9"
+    },
+    "dataList[id=43].content": {
+      "pl": "Może pojawi się coś, o czym będę wiedział tylko ja.",
+      "kr_sha256": "6776070f39c59888ba727f61903da2995e0d3c9beea12b99ede474ce96f82a56",
+      "en_sha256": "c4596c421d71b8dfabf2cabe4184afc690cd38ae380c7b6907525d0db3b47098"
+    },
+    "dataList[id=44].content": {
+      "pl": "…Ale wtedy chyba i tak musiałbym zameldować o tym Faust?",
+      "kr_sha256": "4320ae2ff6925bf5e578197d38683c375a0b6787b29028e74858bf90263b41f5",
+      "en_sha256": "8e2dcdd517c07d850c7ca6756d755aa0a2a6e1f2583fa686d7b83638d17675eb"
+    },
+    "dataList[id=45].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "50d9c269d17eca6cc4e46cf661e5b54d675ec367bc978692835fa6c239722432"
+    },
+    "dataList[id=46].content": {
+      "pl": "Może to kara za takie niecne myśli.",
+      "kr_sha256": "9bc3be4c9ef8199dc8ff1c21995b8c4fcb7d9691f99564b96327e8b7508768f3",
+      "en_sha256": "78b5981d165083f2c78749cc20f6a87d9cd15264100d6e857d5a55508dbf4511"
+    },
+    "dataList[id=47].content": {
+      "pl": "Od strony autobusu rozległ się alarm tak głośny, że aż łupało w głowie.",
+      "kr_sha256": "37f72796d32ecabc6325f5ea850f515ea4fbb9063843574f83f52ab684da4816",
+      "en_sha256": "5caf27fb2f1fc3a79214dd518cf7c74922a9d92f0f1a1867e7a3792a114d5cb8"
+    },
+    "dataList[id=48].content": {
+      "pl": "A niech to, co znowu…",
+      "kr_sha256": "43c6bf48cbfed61db27f35535374865620fd127d1b29d4f3cad2d227ccedbaae",
+      "en_sha256": "65bb499a64ad60742a131458eae14a341a541a1f41719046dc6d21d03c7c999d"
+    },
+    "dataList[id=49].content": {
+      "pl": "To jest to samo co wtedy, nie?",
+      "kr_sha256": "7904c8d2518ca0875bdd4488b9a81f3872156bb07062c0a334c0f69e46a2bba7",
+      "en_sha256": "96c5f2ad554a8c70d8b09e8259447347379ad9be8a5d0e011e44b4251b834d17"
+    },
+    "dataList[id=4].content": {
+      "pl": "Chyba nie tylko ja zacząłem dochodzić do wniosku, że takie zwyczajne chwile wcale nie są złe.",
+      "kr_sha256": "5ee466652b49b69985f2a0b4adeda758ccefae0a8ee00953fb55529304afbf5c",
+      "en_sha256": "0a6721258d31e6c83b4c3f42cfadc61de4191bd28722c5e55308174bc2bc8cde"
+    },
+    "dataList[id=50].content": {
+      "pl": "P.B. Niech ktoś to ściszy…",
+      "kr_sha256": "f21a11ce1a6848b7a4fb6aa04883d138466c3878c2ff56c49762c255687c6b43",
+      "en_sha256": "ff4951b3459c623203f138c8cd3421dbb2003afa196e85fb49e316e0c6033598"
+    },
+    "dataList[id=51].content": {
+      "pl": "Kiedy pospiesznie wróciłem na korytarz z drzwiami, Grzesznicy, poruszeni hałasem, już jeden po drugim otwierali drzwi i wyglądali na zewnątrz.",
+      "kr_sha256": "5adea425dac1f4273492fc893b7981bdbcc4db615f9d0946e1d9b70d9acd7683",
+      "en_sha256": "4587a1935b687e6faabc7853d7435a9f8fc3a05363525641e4dfda3cfad15fb8"
+    },
+    "dataList[id=52].content": {
+      "pl": "Zdarzyło się to już kilka razy, więc przywykli, ale przerwany słodki odpoczynek w samotności na pewno nie poprawia nastroju…",
+      "kr_sha256": "1f7a502adaad1c4591762cd286e1aa47e20c74e9e5fc12110a1fd935af0524f1",
+      "en_sha256": "33a1f1d03f1cd50ebb43ec0bfa0f01d836e33fa2f2475f081405af6fae418c6a"
+    },
+    "dataList[id=53].content": {
+      "pl": "Dante, w samą porę. Chodźmy razem sprawdzić, co się dzieje.",
+      "kr_sha256": "49133a1c462af6315aff9a147c13ec81ba9cb0d96bd0e536c6c3e4e0f335558a",
+      "en_sha256": "c891b2785e79faa96884443f2723428d6a994ad80dad625a0edeae052a6b3261"
+    },
+    "dataList[id=54].content": {
+      "pl": "<D-dobra.>",
+      "kr_sha256": "56be549faf5ca6c9d26abcf843423552f3bc137852898741eab9335a93cedc46",
+      "en_sha256": "031177784db0628e2f275deb7c0dbef0b11e318e7293e08d9a87838fbce55974"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Razem z Faust wróciłem aż do miejsca kierowcy.",
+      "kr_sha256": "75891404b75b081099035c3430a72e62e58232fcd0447c82ad4bb29451a3a1e1",
+      "en_sha256": "a50f4ebee123c0d3e71c0297bd8251dd5f915e2b567e066cb05d441c8ea151da"
+    },
+    "dataList[id=56].content": {
+      "pl": "Kiedy Faust wcisnęła kilka przycisków i wyłączyła alarm, okrągły ekran zaczął się zapełniać gęstwiną jakichś zawiłych znaków.",
+      "kr_sha256": "826ed2654e57d0b02a66acd625c481f083c0bb3b5cb64cba1fd57a531c8db547",
+      "en_sha256": "a2ab6c36798e1a82732ec4af60ac36ddb0ab0f12e6d5c73d50c0950b7c03feb1"
+    },
+    "dataList[id=57].content": {
+      "pl": "<…Pojawiło się nowe miejsce?>",
+      "kr_sha256": "f5cef17e4003c345b8b991c5357d37f048b474a97b040672fcf0e03dbbb5fdd5",
+      "en_sha256": "2ceaccafbe52efe5d49b00aa74ce18cb61af9a67ccf31abc2c97dbb0db2426ac"
+    },
+    "dataList[id=58].content": {
+      "pl": "Nawet Faust potrzebuje nieco czasu, by to odszyfrować.",
+      "kr_sha256": "86e8732ed119fd3adc081e6d6299cb4450523a5d8c54a57ca5cb5afaf3e06996",
+      "en_sha256": "714477c6786994b1305eb96bc99c4a36a6a25d4080b8a3b60e1648b7cbe06221"
+    },
+    "dataList[id=59].content": {
+      "pl": "<No tak…>",
+      "kr_sha256": "8e01ef1250b8e5f7927c00c68f7887d56f01c30e51663c80b3468c8f55b3a835",
+      "en_sha256": "d33f120835bf598840eb4423e88734e25f1e8cdf8c03da333ca2710da243bd8c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tyle że to rozleniwienie nie było naszym wyborem. Według moich wyobrażeń powinniśmy żwawo płynąć do filii L Corp., która znajduje się gdzieś w U Corp., ale…",
+      "kr_sha256": "544c29d722a60c3f19cc73669f6e38cc098a875157c5aa7628f8d9c14b7d0d07",
+      "en_sha256": "4d8c23a715647630b0301d08b16dd326389825d4a6c172eb283cdf32f4d81ae8"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ten ogłuszający alarm zawsze zjawia się bez zapowiedzi.",
+      "kr_sha256": "6a45f109d095d5421cd02f5e841dfb0de0dff2aba5baeadd974c785aa4b42bd9",
+      "en_sha256": "1c317397ca7df278e519c189784305f1c99d4ed53ec677be8df3fe9fb3d96c64"
+    },
+    "dataList[id=61].content": {
+      "pl": "I to razem z nim zjawiły się Lochy Lustra, Lochy Wydobywcze i Lustrzana Kolej Refrakcyjna.",
+      "kr_sha256": "b505a0ca6d75745f267a732df1662ce7bf4211a10d2087c494e4f64434502a33",
+      "en_sha256": "713cf46d73c9564cf5b072ad51016743a734503e0d8d3d729e624af939fb8427"
+    },
+    "dataList[id=62].content": {
+      "pl": "<Nie wiem, czy to ma coś do rzeczy, ale… wcześniej przypadkiem zajrzałem za drzwi do kolei i nie wyglądało na to, żeby miało się tam pojawić coś nowego.>",
+      "kr_sha256": "955cf5d46d35505bb44ac7eff5ce53858aa3661ac9460fdab14a29d2db42a345",
+      "en_sha256": "4143492d2af8df8e37694babc6eae1cd4b0e1657f7444cc1d13ec073f2615ff6"
+    },
+    "dataList[id=63].content": {
+      "pl": "Z tamtej strony najmniej prawdopodobne.",
+      "kr_sha256": "b0a0adc52c4c67eb3fd4332077dd40b6f8a993415f98358cb538321023f69096",
+      "en_sha256": "81ce7b7b199fa06ac64847c4fbafd3ed2510c77c4da7079acdfbc9cc0ee540ab"
+    },
+    "dataList[id=64].content": {
+      "pl": "Drzwi do linii 2 wciąż się świecą, trudno więc uwierzyć, by następna pojawiła się tak szybko.",
+      "kr_sha256": "663f0794c97ecb2ddff08ea76a23f31bcc74ca16251a55fbf6cdb2be81c0ca73",
+      "en_sha256": "d9e348437167942341a456be35f7461b419ba20939d7bda09b93b7154fc045dd"
+    },
+    "dataList[id=65].content": {
+      "pl": "<Też racja.>",
+      "kr_sha256": "9a475022325a66de0f44786c5bbff27b4ce27bd13f8b16b147b62610380ff942",
+      "en_sha256": "a9e25f8ff01128fc7913cc62d52bf5b12fa383fae4006129477e350a3e120305"
+    },
+    "dataList[id=66].content": {
+      "pl": "Kiedy kolej pojawiła się po raz pierwszy, nieźle mnie to zbiło z tropu.",
+      "kr_sha256": "f154ebfd1d0f577d115f9934cf40ab831f811321caea09f22d1d6c65ce42120f",
+      "en_sha256": "d5db7c0403e6090e4b5da988af4392c1331e74f022a9cb784c37ddbef2aed71b"
+    },
+    "dataList[id=67].content": {
+      "pl": "Za nowymi drzwiami stały sobie najzwyczajniej w świecie kolejne drzwi o krawędziach świecących na niebiesko, a kiedy je otworzyłem…",
+      "kr_sha256": "be5e3f53696958584d19e939d736458a512c5d621f18dc09132455e50e9e1b97",
+      "en_sha256": "7820bd7eeae904e17bb6c347f11cf0de56b9bcd70ed432f674d6c1b8d2808f4a"
+    },
+    "dataList[id=68].content": {
+      "pl": "Stał tam sobie, jak gdyby nigdy nic, jakiś pojazd, którego nigdy wcześniej nie widziałem.",
+      "kr_sha256": "6c0d08028d71896f594c041dc5b7fa82d5354d2ece97a03415b8524b9c74ffc2",
+      "en_sha256": "3b5080a3e7b435387440f5f1237c59722cb0aafd4d1cac526138311f09523828"
+    },
+    "dataList[id=69].content": {
+      "pl": "Dziwne uczucie: niby czymś przypominał Mephistophelesa… a jednak czułem wyraźnie, że to pojazd, którego nie znam.",
+      "kr_sha256": "cd6c5d89df274a97be48a07855061233d1a8b1d5f235e0a80ceb795470089675",
+      "en_sha256": "54328e31e9a8d630b0dad250c6e4bf0baf6ef8a250588d130faed6ef9b88bd72"
+    },
+    "dataList[id=6].content": {
+      "pl": "Tymczasem nie potrafimy nawet porządnie ruszyć z miejsca: łódź stoi przy brzegu, a my nudzimy się jak mopsy.",
+      "kr_sha256": "28aaa024981d9a647a5098cff12c71e6ea61c0e0a2d54fc2c422393b11c941c3",
+      "en_sha256": "75e6e7b7c20d83bc78f38ac53976986b162f6d156c67731254865c55c7a2090f"
+    },
+    "dataList[id=70].content": {
+      "pl": "Widzę, że pierwsze spotkanie z koleją zrobiło na panu duże wrażenie, Dante.",
+      "kr_sha256": "025d4b2146086b4a3349f71dc95fa69b9aa2a65849aadad3d33da7f7fd74544b",
+      "en_sha256": "2c7de9a496e7ef203a3de54ad0d58984faaaa7386642ec1c2267433488059b54"
+    },
+    "dataList[id=71].content": {
+      "pl": "Zresztą zareagował pan dość gwałtownie, kiedy Faust weszła do środka, żeby obejrzeć wnętrze.",
+      "kr_sha256": "3159415261cc49d700aaa5f3e249fb5cf9ab1411c0ae4b595f85d5211358c57c",
+      "en_sha256": "a9d821f4a25091d472aa04edcdfd25e11336207456f969c4862df03415ea65a7"
+    },
+    "dataList[id=72].content": {
+      "pl": "<Grzesznicy za mną też wszyscy się wtedy wystraszyli…>",
+      "kr_sha256": "da2aa7a6bee837b051b947499fb723f6c56ebfd901e00438ed3ca3688d31713f",
+      "en_sha256": "f71f974ef4ecc2b142408f70805094d619a836e276aba30d3b2c18dc9af22336"
+    },
+    "dataList[id=73].content": {
+      "pl": "Całe szczęście, że ten pojazd nie odjeżdżał, dopóki nie wsiedliśmy wszyscy, ja i Grzesznicy.",
+      "kr_sha256": "9242c75d885bcfea45e1f124db9e41b4909337d351d93ca333f49b849f11fb9e",
+      "en_sha256": "eebe58dae2934a886ebf60ce5900535daef9ff8e07ee74776bfccdd19284b4cd"
+    },
+    "dataList[id=74].content": {
+      "pl": "Tak zamierzałem dodać, ale Faust odwróciła się od monitora, w który przed chwilą wpatrywała się jak sroka w gnat, i cofnęła się o krok.",
+      "kr_sha256": "0c88667782bde562b2c8daf1a599695f24b8aa107c416a0dfd1d649dd05f1f89",
+      "en_sha256": "efeaa7706350f3ba140c16cd48e6709754e537c0faf51765f3b1f17d0202c6e0"
+    },
+    "dataList[id=75].content": {
+      "pl": "<…Pudło?>",
+      "kr_sha256": "5425e3bc41440a6683a9aa39180c7946626964080158deec9795440bb1d1710b",
+      "en_sha256": "d05a8cd6ab639294e4c51cdbc02a8459f31b465f7d493589799c987a69886067"
+    },
+    "dataList[id=76].content": {
+      "pl": "Tak. Ta fluktuacja nie jest nam do niczego przydatna.",
+      "kr_sha256": "02e29e811dd6e9cb832872a95f16f5a8f7683974bfbbc67fa1414a07fbf427d1",
+      "en_sha256": "4bd54f5c55d94cf802c3d69077dc1b197a1374b49e5b22f3bc01c373f968e022"
+    },
+    "dataList[id=77].content": {
+      "pl": "<Pomyślałem sobie, że to dziwny moment… jak na nowe drzwi trochę za szybko.>",
+      "kr_sha256": "d18fc5d4387b8d87b6ca140d0563efdeb57866f6b8670454205190934c8013a4",
+      "en_sha256": "98de3977922c5b9fef6e3aaf14669f138d7901ec1573d1b633878e4a349ac764"
+    },
+    "dataList[id=78].content": {
+      "pl": "Lochy i kolej również pojawiły się w dziwnych momentach, Dante. Nie wiadomo, kiedy da się zaobserwować nowy element, dlatego radzę unikać pochopnych założeń.",
+      "kr_sha256": "d1aea2dafc4e6f2bd2fc055d2407dcba3def4a097904c287ad786893945e470e",
+      "en_sha256": "32e64a495834b464a629024815ce96a1206f0020c3b7418426a5e2b841229ad0"
+    },
+    "dataList[id=79].content": {
+      "pl": "…I jeszcze jedno.",
+      "kr_sha256": "d0a7e0460c4e45321ab48f85a44494e17e2afc85e5b97ce33bb732e6a4f9a7c4",
+      "en_sha256": "5e1834346f357a368100c799fa44165c02cea2f0ac3cc99ae2f26b6d0ff883fe"
+    },
+    "dataList[id=7].content": {
+      "pl": "No, nie żeby zdarzył się jakiś wypadek… Faust wyjaśniła tylko, że na razie musimy czekać.",
+      "kr_sha256": "4706b18d4facb46eeca8866bf538efe30c2226b57125fc276257f02198bab6e8",
+      "en_sha256": "ac81127358191d3959daa3cb91a12e5c3125363136ffa3881416c2caa52ca499"
+    },
+    "dataList[id=80].content": {
+      "pl": "Alarm, który silnik Mephistophelesa włącza po wykryciu fluktuacji, oznacza zarazem, że gdzieś w korytarzu pojawiły się nowe drzwi.",
+      "kr_sha256": "ecf4e20e3bd27a36bed4822935d0f64da41b8d975eba49f4d3688afb52e7aef4",
+      "en_sha256": "aac50d90d75c662c1432de634af149850838a39042b6ad8d1b01be74b01fdb0f"
+    },
+    "dataList[id=81].content": {
+      "pl": "Mogłyby się za nimi otworzyć miejsca, z których naprawdę nie ma powrotu, należy więc mieć nad tym pełne rozeznanie.",
+      "kr_sha256": "5cbe7c763d4f24ec96cdc01bcd8c30934fa17c0eaa639cfa3b95f0af1317f9dd",
+      "en_sha256": "db772465f37bf7882654559eb3a54b694769ec8e488d4a02b031e7460598621e"
+    },
+    "dataList[id=82].content": {
+      "pl": "<Heathcliff chyba drugi raz tego nie zrobi… chyba.>",
+      "kr_sha256": "0a54ce3e994b91827892295424b948871a76364bf195ddc64c2e870911a635c2",
+      "en_sha256": "6f25c1c9a7935c3c0d12a833974c713e53d2a8b99497d8f75f1432c8673f178a"
+    },
+    "dataList[id=83].content": {
+      "pl": "…Pochopne założenia.",
+      "kr_sha256": "e1e1213781fa0471b5d38d30f32cb1513bf2aecce7f56474903bd8cdea055e37",
+      "en_sha256": "3d2e16ddcb1e2e5e3f227640df22505794e5efc9a69e7177130a44d350ed3147"
+    },
+    "dataList[id=84].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "56d6f745e008c0e3b5a72e6a9fca9cbc4a7fecc66c1677a2eb2f902e7d38604f"
+    },
+    "dataList[id=85].content": {
+      "pl": "W każdym razie na razie nie ma poważnego problemu… Uważam więc, że rozsądniej będzie nacieszyć się resztą przerwy.",
+      "kr_sha256": "b55071989c093cdd99a9dbbaa6ef3d2ac83f64d37e2af0af6579eea3f2837b06",
+      "en_sha256": "04364a5315f23f1faf7bfb7be04ae108095e8d75d3218b74d241989e64fc85f2"
+    },
+    "dataList[id=86].content": {
+      "pl": "Wracam pierwsza. Proszę dobrze wypocząć, Dante.",
+      "kr_sha256": "f5ae41911b472800cdbfceeb9abe2f2e3fd418d00ea7b45c7e7debd1194fd99d",
+      "en_sha256": "9e34ba12cffb9c086bf69ea1e5fdc7f34fae7ed2bf0c659bc48f007244ab7266"
+    },
+    "dataList[id=87].content": {
+      "pl": "Rzuciwszy tylko tyle, Faust jak zwykle zniknęła za drzwiami.",
+      "kr_sha256": "8a01be62591eae63b91a0a88345bcc7e9ddf330c017dc475d79b0bb6b788689f",
+      "en_sha256": "ad0f9bb8d1cec5b237c65ea550579375fc128dea5bd1b8cf5dbbefca2f8ebfca"
+    },
+    "dataList[id=88].content": {
+      "pl": "I znów zostałem sam w autobusie… to znaczy w łodzi.",
+      "kr_sha256": "295cc9b68d3acfb57130bc6099c1143cc87318cfc2b1d84594f0c53fd1a1e1e0",
+      "en_sha256": "56ff288352b736fdc7036508aa5de38c45a300667e21a536da37646fe360096c"
+    },
+    "dataList[id=89].content": {
+      "pl": "Popatrzyłem na mnóstwo znaków na monitorze, który jeszcze nie zgasł.",
+      "kr_sha256": "f740272cc953636fa076ca5e26ab8eccfaea6f2668ec95ce57e94eb4fe5ab1c7",
+      "en_sha256": "b6e9e0f68da9c5de9b86f899829c753de4f189a065e0cff283c03e0bcc94e564"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pewnie, jak w K Corp., trzeba przygotować jakąś procedurę wjazdu albo czekamy, aż ktoś się z nami skontaktuje (może zespół Before?).",
+      "kr_sha256": "3b01feedc0aafbafa40fbe930a56e07fd1092df142983c0c1befae4c010086c5",
+      "en_sha256": "537b5ba7a24ad18ef4e69cc5f417845e99773f1e8ad53debd418959779dc6670"
+    },
+    "dataList[id=90].content": {
+      "pl": "Cyfry, litery o niepojętych kształtach, rysunki i symbole, które zdawały się coś przedstawiać.",
+      "kr_sha256": "5f6b65b90ff609a1a43c181fb0a63a239943a6d6620349065f1a94bb8aeed8f7",
+      "en_sha256": "8c3cdf4cbc0cdf86ef0504e5976ba4f2fa8e46a3dbd91427242e031552d0cbd1"
+    },
+    "dataList[id=91].content": {
+      "pl": "Wpatrywałem się chwilę w tę bezładną plątaninę, aż w końcu potrząsnąłem głową.",
+      "kr_sha256": "76b42033727ba288cceb7f258e477b0b5b2f318d5dbad03646b4843768fcdcd2",
+      "en_sha256": "49c863270f8b29e2f9f3cad528cf5e793db23aca544f2d58e3645efe7b434244"
+    },
+    "dataList[id=92].content": {
+      "pl": "<Czy Yi Sang tak się właśnie czuje z tą chorobą morską… Aż mi się zrobiło niedobrze.>",
+      "kr_sha256": "048541a6e28cb8801a096eccd36963ca31377c452129a9d9aaa74350dafb4130",
+      "en_sha256": "c0c094d60f9116bdf08aaa7bea73f9d0ac8da3ccbe9f641d65f8b77e25922a94"
+    },
+    "dataList[id=93].content": {
+      "pl": "Z trudem tłumiąc nadciągające zawroty głowy, postanowiłem powoli wrócić do pokoju.",
+      "kr_sha256": "1eb6885a4b5905afb41e399f7bb409aa8ef27699c92a2b37414a37a1f344d912",
+      "en_sha256": "a05681b37ec548e29904290d567ea8ccacd73de2f2a32066c778e645e70628dd"
+    },
+    "dataList[id=94].content": {
+      "pl": "Dziś… położę się wcześnie.",
+      "kr_sha256": "ede5822f4e388831b706817347d6a407a980dcf79c993106036e8c58832c32d2",
+      "en_sha256": "3ed22ee1be288f220b8543a763f9f29e290844d48891f3b97bd9740079ccc0db"
+    },
+    "dataList[id=9].content": {
+      "pl": "W efekcie tkwimy na bezkresnych wodach i całymi dniami gapimy się na jezioro… Grzesznicy, mieląc jęzorami o byle czym, narzekali wprawdzie na nudę, ale…",
+      "kr_sha256": "58a9343259ae87fc1035df32e33a75e3daaa16fa08b43942c885a7c53f0e9913",
+      "en_sha256": "a49b5a8e488f35b8706af3371d69c65f3e0cce774e8eaa16afbbcdc34398c027"
+    }
+  }
+}

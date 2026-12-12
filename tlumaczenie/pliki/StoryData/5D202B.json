@@ -1,0 +1,104 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "To. Nie syrena, nie wieloryb. Potwór z innych Peryferii?",
+      "kr_sha256": "94b9318a61fc0830b7b805d7163632b579151a61ba0269196030ffc06e7a569f",
+      "en_sha256": "57f4f74cb7319c100a7155d025103941ce7c2760bb66aa6b23df7e7d77e1a7cf"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=11].content": {
+      "pl": "Zazdroszczę.",
+      "kr_sha256": "7cf9c781df48590a3340bdadd8bc64299f91774f5f1f34d24ae949be2fc856b7",
+      "en_sha256": "8e5c124396d263d47e0d99635995d5c3a26f11eddd31a5bfba40907a0e967be5"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wiedzieć dobrze. Czego się chce…",
+      "kr_sha256": "6a6afe9bda668deb69c2ee7ede9fcd7be3ac6afd390ad7b2c83b3301d69bdde8",
+      "en_sha256": "4e90faa9e164dd96aaf63846cf83cd99a9cfd17ac6cdffa51dc8317380ccbb2f"
+    },
+    "dataList[id=13].content": {
+      "pl": "Queequeg, patrząc na Anomalie, bez przerwy drapała się po ramieniu.",
+      "kr_sha256": "bf39209cd21066543689754b68e59aca6dfe723f8fa6205b6e144cfe3bb30e2d",
+      "en_sha256": "98c0b0f2b47e77f02e3b100bb3851475af86e75a53a2f4ca77c78cd11dd5be35"
+    },
+    "dataList[id=14].content": {
+      "pl": "Drapała tak mocno, że spływała z niego biała, lepka maź zmieszana z krwią.",
+      "kr_sha256": "ed3d362796aaa3ef8155cf0f3853b634cd276f8fddefdc221e6b22cedc65c84b",
+      "en_sha256": "aa821393a2d1901167ebc43fe0399db6cd925391c166e494c83f9de9b799c61d"
+    },
+    "dataList[id=15].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=16].content": {
+      "pl": "Queequeg, przestań. Ranisz się…",
+      "kr_sha256": "328570ccaf3f681df136cb66357c74fec0def0547dc3e0a9f396afb4fb394266",
+      "en_sha256": "d7da562fcc27e89e500de8e2580602988a537f1499ae384dc7c0b4d816f8d7a2"
+    },
+    "dataList[id=17].content": {
+      "pl": "Wciąż… masz ten nawyk?",
+      "kr_sha256": "05ff7bb517124f2f5a1c08be1654fe86db7eb33fcbfab8619fd0073bca57cb75",
+      "en_sha256": "dd8dcbaaa52af7010d10fd7657cec30598f5e3b0438aa986350d183ce7a22349"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Wyjść z kokonu.",
+      "kr_sha256": "9965b38775faf11e410e84a288dc0ceb8f174cddef1fba8089436cb0e4a3e6db",
+      "en_sha256": "294c8a4b43e425bc4ce80751add3ec5f87cb43301c4f6fc63a1a23df47197f27"
+    },
+    "dataList[id=19].content": {
+      "pl": "Poczwarką. Nie zostałam.",
+      "kr_sha256": "9c4e878676bb2ee5bd06ce4da5a0d0403b179615cddd32af23c13506fee3b527",
+      "en_sha256": "d11d7d881ffa8595e87de5a99a148ce9af5a3df60f48226cd41b07e00728c830"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nazywa się je Anomaliami. Kiedyś trzymano je w izolacji w filii Lobotomy, ale połknął je ten wieloryb.",
+      "kr_sha256": "06e135899b7bedd3e999b242e139db1af20455f0e1f84d976843a9573518597e",
+      "en_sha256": "6185bdbb060f656fa7a20ec7ce2623b04d590834b6b25db0e8166de100e7d9d5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Inne, ale widziałam. Nie były. Anomaliami.",
+      "kr_sha256": "dc715da7ae8604667e9edd92719cfe9645586d55cc19cf040cc345b059475783",
+      "en_sha256": "20aca605c775949c266b16098ae8dae8052d215fb821a9e749ed390a41aea774"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak, na Peryferiach można spotkać wszystko, więc mogła pani widzieć byty podobne do Anomalii.",
+      "kr_sha256": "973322e340727404c4b05e616cf1c5ca6a1cb9f97fa1e56172597d0e4632cb02",
+      "en_sha256": "28a40470383363bf21ba38d47723d81eafb6ba051b55a4c3f7743b2d26bb4c68"
+    },
+    "dataList[id=4].content": {
+      "pl": "Anomalie. Jak się rodzą?",
+      "kr_sha256": "2995664c7313ef518107b3e04e88bc7f9bb1a954556acd5abbb274516a585627",
+      "en_sha256": "5c2c1620d4d0699a26d876524574a83ed136a71df419e0157d86461e7968fe51"
+    },
+    "dataList[id=5].content": {
+      "pl": "To byty, które kiedyś były ludźmi. Wytworzono je sztucznie, by produkować nową energię.",
+      "kr_sha256": "c74d2acc6aac2c05dccc4c3241886c59a7ac9ebbf3847d6f1c1fc99bafc1545a",
+      "en_sha256": "71601c59a718b3575b2026be2556b493fe24058c762bda0d1ef718fd464147b4"
+    },
+    "dataList[id=6].content": {
+      "pl": "Chyba mają. Czego chcą.",
+      "kr_sha256": "1a80cc277625551ac6d1ed8a11aebfc3dc69a42a2bb1b4da5f35331a5dd99491",
+      "en_sha256": "f5b6638f6c67f80712a6b0383c4da88667939f9c72dc8553835c5d433aba9df2"
+    },
+    "dataList[id=7].content": {
+      "pl": "Pyta pani, czy Anomalie… mają konkretne pragnienia.",
+      "kr_sha256": "d21e3f65f61063342919f7b243a65f067f7e8f58f77d66699d146b8a567d4b9e",
+      "en_sha256": "71737153cc46cf27a87e77b136a7dc637b6f4a146c1b61ee299c8158791bb9c4"
+    },
+    "dataList[id=8].content": {
+      "pl": "Czy wiedzą? Same. Czego chcą. Czego pragną.",
+      "kr_sha256": "d6beabce02d21eaf36dd08968f45f03a604676c3e23f0273a498430885c33435",
+      "en_sha256": "840d6545b5de8c08dd240f32561e4b90125fb917853eb085599cb6bc301f3947"
+    },
+    "dataList[id=9].content": {
+      "pl": "No, wygląda na to, że nic innego im nie zostało.",
+      "kr_sha256": "65a422e734c32bea24c42649496ce222c1a8af2550c3cd62c011b619fba066dc",
+      "en_sha256": "ea8e4fcbda4e529f43c127aed22c5209d95bf0788f0e8c1e0732534c90e21fff"
+    }
+  }
+}

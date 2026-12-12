@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wybuch Koła Dziewięciu rozbił wszystko w drobny mak i sprawił, że i we mnie wszystko stanęło.",
+      "kr_sha256": "e22f562fd636dc6ee527f106eda4a6be8b94fed23818d49d33f72685d45e8e4d",
+      "en_sha256": "791a8be9f6c620d9c2fa24027710bd83ed001ef639ec06e25b5fac15d6d8c7ab"
+    },
+    "dataList[id=10].content": {
+      "pl": "Gdyby kazał mi ukryć się w miejscu i udawać, że o niczym nie wiem, postąpiłbym wedle jego woli.",
+      "kr_sha256": "6ff899d4847f25d9fa3479e029e6f99c10ce61ee762b709b4a2b8e71bfcde7ba",
+      "en_sha256": "d3e4e4192edfc9eee895fce3b3d6ed18efffec20b63b35d91e23f1f79383a7cc"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ilu z dziewięciorga przeżyło i zbiegło…",
+      "kr_sha256": "996d1732e72b72226a5208e91253715446b65c3a216072d910375dd151dee647",
+      "en_sha256": "9cf8208073eb2abceca78f930bf54305ad1875cb149eb50fdb38f9f1d0f923dc"
+    },
+    "dataList[id=12].content": {
+      "pl": "nie wiem.",
+      "kr_sha256": "b27fbae1eb1cff0062b42ea6916b60d6119fb826eb9e253edb269f6b36494ae5",
+      "en_sha256": "1bc2c6cbb5721d856ddef6cd0d1d2d0d336c0042dfb94ac8f8cf1c6f1fb9ff0a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Stanąć znaczy przestać się czymkolwiek przejmować… znaczy obojętność.",
+      "kr_sha256": "5f39bae0acdc0572425933bc580572accf9126383c4033cf4156fc71d8ea26ca",
+      "en_sha256": "430ec2d127a550f001feaf2bffc4de3cbdedc39b6906cc2b903f545f51336220"
+    },
+    "dataList[id=2].content": {
+      "pl": "Czyli…",
+      "kr_sha256": "56260f92d336a278cf2ca725b5616941949bb187203f3800cf9b6938be20debf",
+      "en_sha256": "06628c806dcef83ab61719d8402a431581790f2b5f0ead3363fa7ce0b6a6fa0a"
+    },
+    "dataList[id=3].content": {
+      "pl": "że było mi już wszystko jedno, czy zwietrzeję i zostanę zdeptany.",
+      "kr_sha256": "c290ff11075ff45888c5cfd57d83f284776e466ebb90b32706389deb61510111",
+      "en_sha256": "cee7e996195ad26f967fa32b38f9c489985251c6927e1a47f8a995cf25e9f673"
+    },
+    "dataList[id=4].content": {
+      "pl": "Lecz wtedy ktoś chwycił mnie za ramię.",
+      "kr_sha256": "3a6edb41976b72a11d1513b20002dd54861bc51b556998e815d7fb1e76cbed1e",
+      "en_sha256": "ec9fce573e552b55756adcb3cf9589706c1785d4633d2ee1400d5e7216e9d87c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Chcesz tak stać i dać się zabrać ludziom z Agencji Techniki T Corp.? Taki ktoś jak ty? Wreszcie postradałeś zmysły, Yi Sang?",
+      "kr_sha256": "74b531c1152dd4f8c2cab6d0097d68efe227677abe9ea0f1e9e14429ff7b2a50",
+      "en_sha256": "2bfb6db608107fa890b2c1f9a15a83413e2dad3b1e7eeb2e7d5a24bd559d8f1a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Pójdziesz ze mną.",
+      "kr_sha256": "a4b17e365427591eabc6fd3d3c3b582501ef441dca4a0a30232f78377125340a",
+      "en_sha256": "c150422e885aad8358f3f6addbb155d21efc58f8bda1cbe560f9c9a1fe0e79da"
+    },
+    "dataList[id=7].content": {
+      "pl": "Cóż innego mogłem uczynić, prócz skinięcia głową?",
+      "kr_sha256": "5fb6797516f46edd86bd2455acaf2a9dc6c66aa22a23b138312ccec8d4820436",
+      "en_sha256": "cba1056d0bc67344845c72fde227a4fe888ac5ea3968fcbc4ee3d8fb81eb7546"
+    },
+    "dataList[id=8].content": {
+      "pl": "Gdyby kazał mi dać się pojmać ludziom z Agencji Techniki T Corp., też bym skinął.",
+      "kr_sha256": "bc9057f33f6aa9e57496a2d036974cc3698a48198e3d5d8a2cc05c823b0a8ab0",
+      "en_sha256": "06f212cf87c059cdad86f5ded937b602b47a4831df86f9820e6271be403bf438"
+    },
+    "dataList[id=9].content": {
+      "pl": "Gdyby kazał wrzucić całą technikę Lustra do spalarki pojęć, uczyniłbym i to.",
+      "kr_sha256": "a2944649165334c1dd3d4cf23f24c879f5b8a9197ba02cd30b8a209220014e6b",
+      "en_sha256": "f7088765c93ea85e0695e2a73853b0278277261c2edbb23f3989385be9a06e03"
+    }
+  }
+}

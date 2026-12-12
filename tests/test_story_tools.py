@@ -73,7 +73,7 @@ class StoryToolsTests(unittest.TestCase):
              "breakSection": {"sectionList": [60, 30]},
              "resistInfo": {"atkResistList": [{"type": "SLASH", "value": 0.5}, {"type": "HIT", "value": 2}]},
              "attributeList": [{"skillId": 1000101, "number": 3}], "skillKeywordList": ["Burn"],
-             "associationList": ["SYNTH"]}]})
+             "unitKeywordList": ["FINGER", "SMALL"], "associationList": ["SYNTH", "Q_CORP"]}]})
         _write(sd / "personality-passive" / "pp.json", {"list": [
             {"personalityID": 10001, "battlePassiveList": [{"level": 2, "passiveIDList": [1000101]}]}]})
         _write(sd / "passive" / "passive.json", {"list": [
@@ -100,6 +100,8 @@ class StoryToolsTests(unittest.TestCase):
             _write(base / f"{p}Personalities.json", {"dataList": [
                 {"id": 10001, "title": f"Synthetic\\nOffice {lang}", "name": f"Hero {lang}", "desc": "Invented"}]})
             _write(base / f"{p}Characters.json", {"dataList": [{"id": 1, "name": f"Hero {lang}"}]})
+            _write(base / f"{p}UnitKeyword.json", {"dataList": [{"id": "UnitKeyword_SYNTH", "content": "Synth Office"}]})
+            _write(base / f"{p}UnitKeyword-a1c9p1.json", {"dataList": [{"id": "UnitKeyword_FINGER", "content": "The Fingers"}]})
             _write(base / f"{p}Skills_personality-01.json", {"dataList": [{"id": 1000101, "levelList": [
                 {"level": 1, "name": f"Cut {lang}", "desc": "[WhenUse] Inflict 1 [Burn]",
                  "coinlist": [{}, {"coindescs": [{"desc": "[OnSucceedAttack] Gain 1 [Burn]"}]}]}]}]})
@@ -162,6 +164,40 @@ class StoryToolsTests(unittest.TestCase):
         self.assertIn("*— W trakcie walki —*", text)
         self.assertEqual(stats["sceny"], 5)
 
+    def test_season_label(self) -> None:
+        titles = {"season_title_1": "ORIENTATION", "season_title_7": "Kumo no ito · oti on akA",
+                  "season_8000_collaboration": "COLLABORATION - LIMITED"}
+        label = build_profiles.season_label
+        self.assertEqual(label({"season": 0}, titles), "Standard")
+        self.assertEqual(label({}, titles), "Standard")  # brak pola = 0 w kliencie gry
+        self.assertEqual(label({"season": 1}, titles), "Season 1: Orientation")
+        self.assertEqual(label({"season": 1, "additionalAttachment": "EVENT"}, titles), "Season 1: Orientation [Event]")
+        self.assertEqual(label({"season": 7}, titles), "Season 7: Kumo no ito · oti on akA")
+        self.assertEqual(label({"season": 9}, titles), "Season 9")
+        self.assertEqual(label({"season": 9101}, titles), "Walpurgisnacht - I")
+        self.assertEqual(label({"season": 9109, "walpurgisType": "LOR"}, titles), "Walpurgisnacht - IX")
+        self.assertEqual(label({"season": 9110}, titles), "Walpurgisnacht - X")
+        self.assertEqual(label({"season": 8000, "additionalAttachment": "LIMITED"}, titles), "Collaboration - Limited")
+        # nazwa wydarzenia zamiast [Event] (E-122); nieznane wydarzenie → [Event]
+        events = {10404: "Hell's Chicken"}
+        self.assertEqual(label({"id": 10404, "season": 1, "additionalAttachment": "EVENT"}, titles, events),
+                         "Season 1: Orientation [Hell's Chicken]")
+        self.assertEqual(label({"id": 10405, "season": 1, "additionalAttachment": "EVENT"}, titles, events),
+                         "Season 1: Orientation [Event]")
+        self.assertEqual(label({"id": 10404, "season": 1}, titles, events), "Season 1: Orientation")
+
+    def test_event_names_cover_repository_data(self) -> None:
+        """wiedza/wydarzenia_event.json ↔ StaticData: każda jednostka [Event] (poza Walpurgisnacht) ma wydarzenie."""
+        index = build_profiles.ROOT / "index" / "static-data"
+        static = StaticData(index)
+        known = json.loads(build_profiles.EVENTS_FILE.read_text(encoding="utf-8"))["wydarzenia"]
+        for kind, table in (("identity", "personality"), ("ego", "ego")):
+            events = build_profiles.event_names(kind)
+            flagged = {row["id"] for row in static.rows(table)
+                       if row.get("additionalAttachment") == "EVENT" and 0 < (row.get("season") or 0) < 1000}
+            self.assertEqual(set(events), flagged, kind)
+            self.assertTrue(set(events.values()) <= set(known), kind)
+
     def test_profile(self) -> None:
         with Snapshot.open(self.snap) as snapshot:
             library = build_profiles.Library(self.static, Texts(snapshot, "en"))
@@ -170,7 +206,13 @@ class StoryToolsTests(unittest.TestCase):
         self.assertIn("### 00 Synthetic Office en — Hero en", text)
         self.assertIn("| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 |", text)
         self.assertIn("Slash ×0,5 (Endured)", text)
-        self.assertIn("| Sezon | wydarzenie 9104 |", text)
+        # przydział w grze bezpośrednio pod tytułem profilu (E-121)
+        self.assertIn("### 00 Synthetic Office en — Hero en\nWalpurgisnacht - IV\n", text)
+        self.assertIn("| Sezon | Walpurgisnacht - IV |", text)
+        # tagi jak w grze: unitKeywordList + associationList; SMALL (bez nazwy) pomijany (E-117)
+        self.assertIn("| Tagi | The Fingers, Synth Office, Q Corp. |", text)
+        self.assertNotIn("Small", text)
+        self.assertIn("| Wrath | The Fingers, Synth Office, Q Corp. | Burn |", text)
         self.assertIn("| 1 | Wrath | Slash | 4 | +2 | 2 | +0 | 1 |", text)
         self.assertIn("| 3 | Wrath | Slash | 5 | +2 | 2 | +0 | 1 |", text)
         self.assertIn("[On Use] Inflict 1 [Burn]", text)

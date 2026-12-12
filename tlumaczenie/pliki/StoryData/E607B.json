@@ -1,0 +1,494 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tsk, odwrót!",
+      "kr_sha256": "64dc8b8d89f75f2e7c9c4e17d7dd03cb9ca99bdb3fd170ac0cbe10a8db2da4e3",
+      "en_sha256": "f19f8e1e1487920965cb9a64e47132e04e3425dd3fcd32637c9c96fc657383f4"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak w Protokole TT2… nie, raczej nie. Tamto działa tylko w izolowanej przestrzeni, tej technologii nie da się zastosować indywidualnie.",
+      "kr_sha256": "4bffa4451172e97bd909184c9d635ff6d8b5edd3efefe5b95345f1dcaff1454b",
+      "en_sha256": "208119c0117e4a353457d970e5f2eedac39925fcd0186eac98b3e8f8c2feac37"
+    },
+    "dataList[id=11].content": {
+      "pl": "To może wstrzykujesz czas skądś pobrany? Hm… no, to już brzmi prawdopodobnie. Gdyby to było cofanie, powrót do życia nie wyglądałby w ten sposób. Czyli ty też nie umiesz cofać ani przeskakiwać czasu. Zgadza się?",
+      "kr_sha256": "3d8da0908170fcf694cd138f1fbede7697449e24bc635be680401e170845638c",
+      "en_sha256": "26f3f0aff76b4b9332027b322ff27dab0e44b24fcc8904e77efc7deed9004d97"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Wyrzucasz z siebie serię niezrozumiałych słów i pytasz, czy się zgadza…>",
+      "kr_sha256": "57750983d0c2c3f31ec6a7a48292905aeb3a1f41b4798e93095254586ef853ec",
+      "en_sha256": "f78abbcac18c51562f05d2e527b15ddc97c2a8c133970a21b2ec805250b5916a"
+    },
+    "dataList[id=13].content": {
+      "pl": "I wyglądałeś, jakby cię to sporo bolało… Hm, głupio mówić, że to szczęście, ale mam dla ciebie dobrą wiadomość. Chciałem wam to wyjaśnić, dopiero jak pójdziemy w jakieś niebezpieczne miejsce, na przykład do Zaułków… Trochę późno, ale może przekręcisz mały mechanizm z tyłu odznaki?",
+      "kr_sha256": "22f09ca457ba3b7dec59a977deb1962c5458cf21b5a930c272f6c856aa55d2c3",
+      "en_sha256": "1a7e3066dd69ca2466a19d70c631607362fc9cc97c00db257081472322789160"
+    },
+    "dataList[id=14].content": {
+      "pl": "Pracownik, który bez przerwy gadał bez względu na to, czy jakoś reaguję, wskazał na przypięte nam odznaki.",
+      "kr_sha256": "a040293415688639877b592f8820efd3d549ef797a0d61f9a33415fdb339be6d",
+      "en_sha256": "913b657a1cae8cc216ff282e84b480636847a318569c6a04558c9d20981797b0"
+    },
+    "dataList[id=15].content": {
+      "pl": "Fikserzy, którzy biorą zlecenia detektywistyczne, nie zawsze są na tyle silni, żeby się obronić. Dlatego odznaka specjalnego śledczego ma funkcję podobną do tej w kombinezonach pracowników T Corp. wyższych klas.",
+      "kr_sha256": "fe84160c39f801c69895ee3ed2f1c0b2e1127cd319bb39c7a850d84d9860a51a",
+      "en_sha256": "bad57b24dee35919461d7c2a74b9be433b103e91d512f533be321aa427666f19"
+    },
+    "dataList[id=16].content": {
+      "pl": "Funkcja nazywa się Golden Time. Jeśli nakręcisz mechanizm, a nosiciel znajdzie się w śmiertelnym niebezpieczeństwie, maksymalnie przyspiesza regenerację ciała. Marne to przy tym, co ty zrobiłeś, ale i tak robi wrażenie, co?",
+      "kr_sha256": "3c19c5aa2f17690e89e3f1e4a4507619d6cafaf176bf627d939b6bc77b0a321f",
+      "en_sha256": "7aabc543e5139e3e167221c962222fdff0f46dd7b0beee9fb628973ab4341003"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Czyli… nie muszę sam nakręcać zegara?>",
+      "kr_sha256": "0e3e0fc3d392071ac7435b8bba200eb7805a0cb19acca7950e049d80edb4288a",
+      "en_sha256": "1bc6bb0b8a8fe0f190ccddad1ab9d9f776fadb3efcdb0da31b6110f8030463d7"
+    },
+    "dataList[id=18].content": {
+      "pl": "Oczywiście po jednym użyciu trzeba trochę poczekać na następne, więc wtedy ty, Dyplomie za Udział, zaciśniesz zęby i ich wskrzesisz.",
+      "kr_sha256": "6990c7412aee73bc02489ede883dfecc87958555be3c8bb1b05f9ee29436eee6",
+      "en_sha256": "143923240483750db5433bd0aee0195efe3866e8d0787bbc882f3beac64129ff"
+    },
+    "dataList[id=19].content": {
+      "pl": "Czyli nie zamierzasz nic zrobić, zanim oberwiemy i będziemy się wykrwawiać… tak? Ha.",
+      "kr_sha256": "544458012c2248a507ac04d1b0ec9ae04014b080d70271bc8f750cf94955c9d0",
+      "en_sha256": "7d4635ae56882e036e28d54ea9dfcaa779aea2466e15a3c448ee65537ecec757"
+    },
+    "dataList[id=1].content": {
+      "pl": "Hej, Dyplomie za Udział.",
+      "kr_sha256": "8ea278a4a0bd54548a7ae6ef2e22dca21df26e7882bef02b706e0eff29d488ed",
+      "en_sha256": "3a84ae046b2437b84064b6ed8adeffb1ae9dfca61bbcd65137963538c996829f"
+    },
+    "dataList[id=20].content": {
+      "pl": "Tym lepiej. Hm.",
+      "kr_sha256": "844e72841a3821877bcaf1876e759be1dedff6a1cc0bb37b24428ff492572f61",
+      "en_sha256": "0d805c52069c15a6303c23cb96aa9a73725dc1b9e75cf78a5ebee4137dd1dcba"
+    },
+    "dataList[id=21].content": {
+      "pl": "No to co, gonimy ich?",
+      "kr_sha256": "e51fada7fd0069d6da9b5abd0c36dac0e507003508994d240daf9da01a0d74e2",
+      "en_sha256": "d790871fc8db55a450e98ce3fae10f83c5372d3d463bda740fa7ca227a3f31eb"
+    },
+    "dataList[id=22].content": {
+      "pl": "Chwilę później…",
+      "kr_sha256": "9c5caca6999d000a734583f6e8b327450b41bf8d7a71aeaa872eeed7bbcc665c",
+      "en_sha256": "ae27ee04a99fc656ab53d37a2a0df26c82df65ad11983755c728e560060b6f61"
+    },
+    "dataList[id=23].content": {
+      "pl": "<Uff, uff… Gdzie oni się podziali…?>",
+      "kr_sha256": "977a25d331083a07cdfce9fbcbe0c5d7d0d22f88a9df9383aa3f3e8327fe40c9",
+      "en_sha256": "d0471543aac9bedd8a380fe17794dafd8a16f5b3d5aa38d216807b3ce6932c35"
+    },
+    "dataList[id=24].content": {
+      "pl": "Na pewno pobiegli w tę stronę…",
+      "kr_sha256": "c0b64db2e82e6d8521bd8ebb97262df11adf23c1968a2566460dc29928afca11",
+      "en_sha256": "f6efcef1bb018392b9d7d60157511ba2b49af69bce7a380b40db063a6b87e805"
+    },
+    "dataList[id=25].content": {
+      "pl": "Tsk, ślady się urywają. Za długo słuchaliśmy tych nudnych wywodów.",
+      "kr_sha256": "ba3cedcbb13c2714c0db9f6767ee3114393eb1f375b76fd19556f65a23f71b3b",
+      "en_sha256": "247b4e7bd689068e43db79896b97a7a5c3d050242df4e714f55bde92a4ed55a0"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ej, Pomocniku, ty tak możesz sobie spacerkiem za nami iść?",
+      "kr_sha256": "5cc1d1dedecd900300bb1ff1b9c1988140cd63ec4caee9be99412098531b7624",
+      "en_sha256": "a2996b2110dcc7d809227960b5043f8a75f77bc7a8f90bdc5982a402adb1c4ef"
+    },
+    "dataList[id=27].content": {
+      "pl": "Czemu nie? Nie lubię biegać.",
+      "kr_sha256": "f45e04c9f5a26bac789ddc6b43adc572705034eace374fd9c258af9043baa4c0",
+      "en_sha256": "125e776f74ca3457d13b91167268dc7a03ca90a9a825a7593a3463866f85404d"
+    },
+    "dataList[id=28].content": {
+      "pl": "Czy to nie twoja robota, aresztować Jurodiwych?",
+      "kr_sha256": "c97bfa14a40e487865580e6f63aae34d45167c44d68132a5b3b8d4065043ae1c",
+      "en_sha256": "d8be2f44bd2aba336d86c03665d4275593cd63d8d56b76b851a6be15c6e7d77d"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tak? Moja robota polega teraz na pilnowaniu, czy dobrze łapiecie Rozpruwacza Czasu, a nie na aresztowaniu Jurodiwych.",
+      "kr_sha256": "8ce5e8038afcf245980d6715ef946b1d38d1f5a125902e31744706bcb859f4b8",
+      "en_sha256": "5596569b37022aff67665e3fdf95e2509ee52011574993c443f03a211d619842"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Dyplomie za Udział…? Chyba nie mówi do mnie?>",
+      "kr_sha256": "8d86bfb99f0d459f1b130c1ae0147f4daa67a0f6663484eea23406a8e3a29c7e",
+      "en_sha256": "7a2b16d08092a06e1322a5e614c2c7ba4310961eb8c893e9331516466228c078"
+    },
+    "dataList[id=30].content": {
+      "pl": "Przecież jesteś pracownikiem T Corp.!",
+      "kr_sha256": "92bca443da7c8c0b045ef5d4dfb65d511ac878392f9736c29d164bc32139c11d",
+      "en_sha256": "a097855fed8718b805ed889e4208d59738a8180db1ca02288e95e05d4b039246"
+    },
+    "dataList[id=31].content": {
+      "pl": "No dobrze, załóżmy, że się nabiegam i pomogę państwu detektywom złapać Jurodiwych. To co, wszystkie problemy T Corp. się rozwiążą i będzie się tu cudownie żyło? Dopóki nie znajdzie się przywódcy, i tak znowu się rozplenią.",
+      "kr_sha256": "f7975c8e6c0f4dd133fe09de3b4c0c3df9e17f12967e068fc1d9169f3c4e9781",
+      "en_sha256": "7799bbe9e4f995c1cbedba3c63d3be05ed1197b47c49ec182d381af54863787c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Wykręty. W.W. i po sprawie.",
+      "kr_sha256": "73bfac29138910b8bb3b9560d07b374b0124e9abd72ec584868c91f6bd9facb7",
+      "en_sha256": "7d2d7c479aa6115a47ea73e20db121432e73ffbe348c72253398c97fcf7e0576"
+    },
+    "dataList[id=33].content": {
+      "pl": "Jak się ich wytępi, ich miejsce może zająć jeszcze groźniejsza organizacja. Wtedy ta poborczyni, która tam ciągle stoi, mogłaby przeżywać rzeczy bardziej bolesne niż nudna kontrola. Ja, który się nabiegałem, zresztą też.",
+      "kr_sha256": "7742037ae8123f8d81a3f540d88844548cae3af14510c2ff28bb275ae87e42f2",
+      "en_sha256": "6d553b4baed34a51e85d2c1ab45d695082a1c696bc2592641b3afb506ee0388f"
+    },
+    "dataList[id=34].content": {
+      "pl": "To…",
+      "kr_sha256": "ab3619f7b32828e19372da69f8d58b897f263d4f55c3be69f201185726d9a0c3",
+      "en_sha256": "0121447464d95fa3f587660a14e57dbf9984c04036266df8282d551c72b78c45"
+    },
+    "dataList[id=35].content": {
+      "pl": "A poza tym mówiłaś, że jest tam twój przyjaciel. Nie powinnaś raczej chcieć, żebym ich nie aresztował?",
+      "kr_sha256": "f643fe04d6e7213d6846585a87aadfa77c4370b6c4dc0a07288bd91dc713f1d9",
+      "en_sha256": "214baa5bb586016eff5052e011abbfe55d3ced3d160733be87f06022037d55b6"
+    },
+    "dataList[id=36].content": {
+      "pl": "No właśnie. Ja też myślałem, że Rodion bardziej się ucieszy z Jurodiwych.",
+      "kr_sha256": "8d0b43ce7d5206fd13916a1c3b8565efcd03aa76580bd0d858459b2ae7258d2c",
+      "en_sha256": "b920e68ab4f649ce8ab0708abeb2b28c08c8ea02624ee9247779a8e06c2cc7ed"
+    },
+    "dataList[id=37].content": {
+      "pl": "<N-na razie ślady się urwały, więc może wróćmy do tej pracownicy od kontroli i zapytajmy, czy nie widziała kogoś podejrzanego.>",
+      "kr_sha256": "712dd0a01ccff6a86c1e114ef387096050d6b932ed1660e837305c8c6cb848d8",
+      "en_sha256": "254e4087009e8a20c4a728b5379f72d5b600d86dc75ded67d5daa390e1720d0b"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Dobra.",
+      "kr_sha256": "bf95067d41a3bf9bcfa7375816ef3b0b91fb0bb46cf8696e23866f0e96b33e71",
+      "en_sha256": "247376dd4ea6466948c6d59e8f007d608000f739e8ff48f4cc8266333ed84861"
+    },
+    "dataList[id=39].content": {
+      "pl": "Przed nami stała pracownica T Corp., którą widzieliśmy wcześniej, zastygła bez najmniejszego ruchu.",
+      "kr_sha256": "7c2e53d5986018d363c9096600cd99bb0e428dea5b2c4921fc032148e903aaae",
+      "en_sha256": "c22c41a877ec93cb4fa341bfffd8d9b57d8e75ee689068f4b1fb7a6114f32a57"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jak ty to przed chwilą zrobiłeś? Tik-tak, tik-tak, i cofnąłeś czas rannych przyjaciół. Nigdy w życiu nie widziałem technologii, która w ten sposób cofa czas.",
+      "kr_sha256": "ded31107f884d6ac0f48564e4d82b084e5e2db8395a18770b242724ac2dfa915",
+      "en_sha256": "e20dcbae58c79afd02131d8e1e7266511c1683f5a46c97d8dfbf7f6d0fd11fa4"
+    },
+    "dataList[id=40].content": {
+      "pl": "Biedaczka, jeszcze o tak późnej porze ma dyżur.",
+      "kr_sha256": "c3673bee402a474a93159d0c0a627e527f071fda6234a6ae326b0eb1de9a5b5f",
+      "en_sha256": "026c8f0d36fb430dbf26fcaab6c9b3b5edf059c29ffdeae2c1a86e238df980da"
+    },
+    "dataList[id=41].content": {
+      "pl": "Takie jest życie pracownika.",
+      "kr_sha256": "acb36cbeff091dd62f316a06bec4d921394d2187c0195d363b744ecdfcf5ff66",
+      "en_sha256": "005de3e80f4f9d7e8c456fb0018ec7c659a0f3f5d6f8df97df9b772fd0bba0ee"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Nie.",
+      "kr_sha256": "607dd0b12068c856c9c90afc7fa986310f6d6348dc5cc12887ad2cc77ab48770",
+      "en_sha256": "6ab5696281fbb3c372ffe992a648424284e45d4a3b393f3065ce530fffe9294f"
+    },
+    "dataList[id=43].content": {
+      "pl": "Dopadli ją. Nawet nie słychać oddechu.",
+      "kr_sha256": "8c7ceb4faa706f188601ae1f666b0b67f1eedf1b4406b96073b1a0b8ef8c78b8",
+      "en_sha256": "0e4d111bfb77f09fde8af4f080761d3ae1bca9c93939b797b0ccc9fc90eea221"
+    },
+    "dataList[id=44].content": {
+      "pl": "Metoda Rozpruwacza Czasu!",
+      "kr_sha256": "0ed71791944f508a2c07574de0de56cb47ad63b0f319aa7cd9fdbfa942e580f8",
+      "en_sha256": "7927212df348a45aebe0eaf2557020b489a38f6d1265cc3562191015a895d078"
+    },
+    "dataList[id=45].content": {
+      "pl": "<Rozpruwacz Czasu zdążył tu być w międzyczasie?>",
+      "kr_sha256": "231ec14aab6da0e668dfd98b5b9bee3c15e48c59d8a2e7cccbb135512d7addc0",
+      "en_sha256": "e38bc8f0ab058773af4d54e98b0dfcff191ab216d5656471a8e33ecbb89ddbf5"
+    },
+    "dataList[id=46].content": {
+      "pl": "Stan zatrzymania. W czystej postaci.",
+      "kr_sha256": "1b9f34d47d107ba7e71d7b62cd29ffefde02d00742812e189422e9757a6b9e8b",
+      "en_sha256": "c3288b1bab4aec6dfd58e2847e78109f279215bfa482cbd393b3b5c9d21f28da"
+    },
+    "dataList[id=47].content": {
+      "pl": "Doprowadza do stanu śmierci, nie brudząc sobie rąk krwią.",
+      "kr_sha256": "b9fad5fbbf1b471c6783f22e25d8cb51b0d8b06d15f6e96dc75078205e501586",
+      "en_sha256": "9b0188838fa357f78a1648818b1c00339d48552e026befde301c74ea6c506ef4"
+    },
+    "dataList[id=48].content": {
+      "pl": "Aseptyczna sztuka…",
+      "kr_sha256": "45be77a290c09425d743aa5dd31916fb6eb548b8dee3b26c92bf243b76d10a9f",
+      "en_sha256": "881de8f6b89772c12e484336b522496c6f73a7b60bb99502f18c8a05bfad80c7"
+    },
+    "dataList[id=49].content": {
+      "pl": "Nam wydaje się, że stoi w miejscu,",
+      "kr_sha256": "f1440aff5acd9a8b3e4774720aca50a366e6898f2218f36d6cc04de8d9e030e6",
+      "en_sha256": "1c0d0fbd85f289a8a0eb105efa114fe7280f18e27b7e960ceab1e0a85d7b08e4"
+    },
+    "dataList[id=4].content": {
+      "pl": "<To…>",
+      "kr_sha256": "850ad13bc06926e91b3499e0e5060381ad43c65b2d3c81250809db12ef91f915",
+      "en_sha256": "15339c1ad8b24fb18ca257bcdd69264860e30ea57f6de4444428112d7f6077c9"
+    },
+    "dataList[id=50].content": {
+      "pl": "ale dla niej to pewnie ułamek sekundy, mgnienie oka.",
+      "kr_sha256": "cc6f0b660a5d007c47da7d037cc70a9d53e44e5a6cd5bf02777bd8851b562d71",
+      "en_sha256": "a7c1c6475940badb34845c9596358f7433f1be8c39a29b034220fc73b0a2396c"
+    },
+    "dataList[id=51].content": {
+      "pl": "Na co sprawca chce wydać cały ten czas?",
+      "kr_sha256": "d9039d0c172cf0f3887c5b0735d409851989d962f2dc29e9b3479c5573ff571b",
+      "en_sha256": "612f1275668a3118558d8fd08c3827ff6b56efc87749b90e3883e3e8667d80f2"
+    },
+    "dataList[id=52].content": {
+      "pl": "<To miejsce zbrodni, więc nie dotykajcie zwłok… znaczy, ofiary…>",
+      "kr_sha256": "afb19216db1b7e1b43275094f6ff107da8f1609dfd8c5e65755e24c3fe0d0cf6",
+      "en_sha256": "22639cb2f428ce43030e31930858e224aefcc52dbf4e8db302b6a980022aa765"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ooo, patrzcie. Chyba zachodzi tu zjawisko superpozycji przesunięć czasoprzestrzennych. Nie da się jej dotknąć.",
+      "kr_sha256": "1633995274b61a118fcaf332fc194efde672eff7819e479e6940a82b3d251f1d",
+      "en_sha256": "37861e2932db30808e2e45f3c8073bb477c490f9d0bda78ddb9906f0fdfaa8bb"
+    },
+    "dataList[id=54].content": {
+      "pl": "Serio, w takiej chwili wygłaszasz recenzje…",
+      "kr_sha256": "99d1171e803fe1fb564666a5e9718ca58984b6e31ee63eb7cd430d08baefd2ad",
+      "en_sha256": "a517439c8360b0648be2c926b85270ef65c10c74eb940955fdea0ea16d2f5e9a"
+    },
+    "dataList[id=55].content": {
+      "pl": "<Rodia, tam z przodu!>",
+      "kr_sha256": "9dd396b7ea3f20adff197997917a4b1f1cb47a949715011cd70974655a40c1c3",
+      "en_sha256": "0fa8f601fe644f505d5816879b62bce216d05885e1e4a94ae321cf93bef7e981"
+    },
+    "dataList[id=56].content": {
+      "pl": "Gdy odwróciłem głowę, idąc za znajomą już obecnością Zniekształcenia, mignęła mi we mgle rozpływająca się sylwetka kogoś podejrzanego.",
+      "kr_sha256": "6bf8c1a959cb0023f60f6b69f48ea8070ada0e083575107c4cac4a3b755b5109",
+      "en_sha256": "897846e50cacdef845528ffef246100b6271b941e84e22ade03e870a48c4b6ec"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ty tam, stój!!",
+      "kr_sha256": "1aa45696245bb22d53a78f7bc0ba5bd9210e33bc0300469c8fd0932e5e54e1ef",
+      "en_sha256": "dbbce53612dfab4568ba89fd7a406e621e4756d1f55788589063c6fe1e4aaf94"
+    },
+    "dataList[id=58].content": {
+      "pl": "<Dogonisz go, Ryōshū?>",
+      "kr_sha256": "432557eec49329a05daee91f5b0501aabada1856168b1ba4cad78594fc34da16",
+      "en_sha256": "98baf55b25f26aa532ea72482d7e141df70184c2fabe699d20e5fc0566df65b9"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nie jestem od robienia za psa gończego. Ale ten jeden raz się dostosuję.",
+      "kr_sha256": "7337acd3eeaacdf587f8baed18013d27241fc6f429bc7fefde976dd3fb95c2db",
+      "en_sha256": "f91dd2a0d77794a5896e98e2b157d797feb04ec0fc9e65d437d469247d161d90"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tajemnica firmy. Kto wie, ten oberwie.",
+      "kr_sha256": "170986647a2e34761064626d8fe02303cc82ac03ae1a040ae82993996dddc20c",
+      "en_sha256": "e068067f73199ec13bb3b070f3526a027527200115c1d5a80d38010f879f62af"
+    },
+    "dataList[id=60].content": {
+      "pl": "Oho, całkiem szybko goni.",
+      "kr_sha256": "202d5419b4c585673f09db66f1d0bdeff46c3276cd0976395bb669638d6e2ea7",
+      "en_sha256": "76005be3d82c0abc326f8325452f7b91123d413cf4d60f8c3de074e7d6f477e1"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ach~ Ryōshū szybciej biega, kiedy trafi się coś ciekawego.",
+      "kr_sha256": "3a470eed04000f812e76b6a705155926adf25b39305a6621f697ca02f86d56a1",
+      "en_sha256": "56e0a7f5e625152935b091d79f0d72316492a7601de872e87ce4fcee35920f74"
+    },
+    "dataList[id=62].content": {
+      "pl": "Dawno nie widziałem ludzi, którzy tak jak wy biegną przed siebie, patrząc tylko do przodu.",
+      "kr_sha256": "acb3908b6f3a38bfdb0e493b395b82c7998bfe5d970e8c957ec813cdf3ffa991",
+      "en_sha256": "2ceb69b076a04145304f40fe09df5243f499f98160205e62406cbb6cb2f17fad"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ludzie tutaj chodzą, patrząc tylko pod nogi. Zgarbieni.",
+      "kr_sha256": "50126b4ffbf944b8ab41236282b50b8ba0929e6e7671bcbea005da3fb87bd0fc",
+      "en_sha256": "e66384ec3c131afa59a7095cc98e8493bc4e4179b5ec5b9e66aa5ad70a1d80c6"
+    },
+    "dataList[id=64].content": {
+      "pl": "Głowę podnoszą chyba tylko wtedy, kiedy patrzą na wieżę zegarową.",
+      "kr_sha256": "b6c82e2d281e895cdafd361ce9a60dda82b944721fc2afa43677408920eeed71",
+      "en_sha256": "c2f159253e16c6b3e4f520906ceefe27198c473846c6e8d2b41ed8f108af3cbf"
+    },
+    "dataList[id=65].content": {
+      "pl": "A przecież musiały być kiedyś czasy, kiedy wszyscy chodzili wyprostowani…",
+      "kr_sha256": "63b60a7e466d02d97e46420058e3d54e4d57e6ed1c2f4e45238d53b20043bdda",
+      "en_sha256": "74bea33b5d989b1d27b93b7ac44d1df026dcce901d9eb69347bc563657f70a14"
+    },
+    "dataList[id=66].content": {
+      "pl": "Chyba wiem, czemu tak jest.",
+      "kr_sha256": "c9d3a3e1c7c373030a6f5772518caa20a1bb9314d1a6db74dbf389904a6aecf0",
+      "en_sha256": "e6217f1cdceb34b90a9e516e8d9aebf43c73f5cb350e65c04d33aac939efdf4b"
+    },
+    "dataList[id=67].content": {
+      "pl": "Bo nauczyli się bezradności.",
+      "kr_sha256": "3208aa5029ac772e410388cfdf1585022e5d900868dd41a2e77db0950c514e24",
+      "en_sha256": "07f11b8b1cd8551a38f739c309be3ef2eb0d0cb39f9bde59f1933806e0013855"
+    },
+    "dataList[id=68].content": {
+      "pl": "Bo zrozumieli, że choćby biegli, aż im tchu zabraknie, nic się nie zmieni…",
+      "kr_sha256": "66aad6ec0dcf391058e67e43cae13e8829977df2aed212694e66b293356f3a51",
+      "en_sha256": "531c928fe4933f7c072e13d4ce75e857457f930875e147683b77fb32fb4e02b1"
+    },
+    "dataList[id=69].content": {
+      "pl": "Pewnie trudno się nauczyć równego oddechu jak Meursault.",
+      "kr_sha256": "ee4ddfff8d5c0a2ccf1d1d4303f98c1ff5f102a77d98028487f6e3b2700695b5",
+      "en_sha256": "2fd81bc5ba8d66d4965685305153c76830003cba28db5655b243489781b73fe4"
+    },
+    "dataList[id=6].content": {
+      "pl": "Fascynujące… Nie boicie się czasu?",
+      "kr_sha256": "93b25742ba6d6dff78077bb19045010c9ddc26979c58e5a371ff08375b57a551",
+      "en_sha256": "8c0da4c09a95a9bc1316b208f024a5c57438f2720c1a2f6fff8fa86cb253818a"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ha, ha… Nie o to mi chodziło.",
+      "kr_sha256": "f8972441173d13a210c2400b8c8500ae74a2dca3f571516b4313a822a7766003",
+      "en_sha256": "45b145fa7c2a72135487422b8fd1bcadff8b57bdfc40945da6960ffa8bc8a31d"
+    },
+    "dataList[id=71].content": {
+      "pl": "<Ale słuchajcie… spójrzcie na jej twarz.>",
+      "kr_sha256": "9a49db961462a1d34f63a3f17107093150aaed8c9fcd2d17536bab2fe39f36ed",
+      "en_sha256": "ba072cf9084e60324e9380fc9150697c3182b9d3497098403940de8e3598b9b8"
+    },
+    "dataList[id=72].content": {
+      "pl": "<Pamiętacie? To ta sama mina, z jaką wcześniej krzyknęła do przechodnia ‘To kontrola!’.>",
+      "kr_sha256": "f4ab3c2384762e28620ec5f86c1bbfbf5b444a1e52ee35fb6d009afb67ecfeb1",
+      "en_sha256": "9e47cda8ae97251c8a26353241c1d32be47803d361711cb099c8d052cf14d805"
+    },
+    "dataList[id=73].content": {
+      "pl": "No właśnie, może zobaczyła kogoś podejrzanego, chciała go skontrolować i wtedy oberwała… Zapytamy ją, jak wróci do siebie.",
+      "kr_sha256": "6324808aa4f431a6a1b4f6468d68e6121175e9675f643d0336f8e4d944feaebe",
+      "en_sha256": "4cf0be63dd5d23f8bee9997af551054b134aeef84cf611d2c2412ae4c91a1092"
+    },
+    "dataList[id=74].content": {
+      "pl": "Tylko nie wiadomo… kiedy wróci.",
+      "kr_sha256": "b42999df5763efadc8e35026da34f6086cc5fe71ece17ab8a7168acc201db7ce",
+      "en_sha256": "3842fae09c1e39ef23c31ad7e2037202391b0bee99e36779d66501cc4ca18e8f"
+    },
+    "dataList[id=75].content": {
+      "pl": "Chwilę później…",
+      "kr_sha256": "9c5caca6999d000a734583f6e8b327450b41bf8d7a71aeaa872eeed7bbcc665c",
+      "en_sha256": "ae27ee04a99fc656ab53d37a2a0df26c82df65ad11983755c728e560060b6f61"
+    },
+    "dataList[id=76].content": {
+      "pl": "Łap.",
+      "kr_sha256": "0308d2cee9c92ebca6ce25c5aa31ffa94fd0216bf38a9d58ea287de2e0825331",
+      "en_sha256": "65562886241ac38833feff55a38602824ebe9a87e555b8559985c40360c53c62"
+    },
+    "dataList[id=77].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=78].content": {
+      "pl": "<…Na pewno przyprowadziłaś go żywego?>",
+      "kr_sha256": "4deda4a179378c98129d18a2222c94b25a18a6a27abdff774b76009fc69404c9",
+      "en_sha256": "b6eea16c80c58e2834791538e88fd7ada3ccdd339eb0dc91f4f59785b59749de"
+    },
+    "dataList[id=79].content": {
+      "pl": "Słuchaj, Ryōshū, ale jak by na to nie patrzeć…",
+      "kr_sha256": "ea7df6514d1efca69ab5397b213d12a2f1edf213560c52b16a47b93259d8557c",
+      "en_sha256": "d62921df085453958de520ac804caaa9eddbd3153454509ccad37f86e8b4e6d2"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie ma sposobu, żeby w nieizolowanej przestrzeni cofnąć osobno czas jednego obiektu. Chyba że moje badania utknęły. Nie, to byłby naprawdę poważny problem, bo należałem do tych, którym bardzo zależało.",
+      "kr_sha256": "2fc6f48768434fe8c650b0ee37cc4edae6d9f90a0abc176bb8009b9989106f00",
+      "en_sha256": "8c9c2b47d38d07b35355c4ba6d0a3b3f3041a39cd7196bea9e4df3eace8be4f5"
+    },
+    "dataList[id=80].content": {
+      "pl": "…czy on nie jest inaczej ubrany niż ten, co nam przed chwilą uciekł?",
+      "kr_sha256": "628df420e3086d94c4b207a83c5ba4668c040be03c544388c2e140ff656345ad",
+      "en_sha256": "ae70ab784980cad0dec42e979967e6868d339d563f756e20a145125bfba9a24c"
+    },
+    "dataList[id=81].content": {
+      "pl": "I to jest jeden z tych Jurodiwych, których już widzieliśmy…",
+      "kr_sha256": "5bb6fe8775f601d5d733d75d870a0d618b27bfab2e97066f3fc3b600d7e8f9d0",
+      "en_sha256": "530cac234c26ab06e220835cd0ec88adf89846cb702b327ea97a058a23448f64"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ubranie to tylko skorupa.",
+      "kr_sha256": "79b38c12312647b21214d18a733468487f8019afcf636d9c765bad2d5d12ad83",
+      "en_sha256": "c112bc4656a4de127b13503505d06a847ca9c6ea3a214c6f51e161148ceada3b"
+    },
+    "dataList[id=83].content": {
+      "pl": "Ten typ na mój widok dał drapaka.",
+      "kr_sha256": "5e72b9fb2c89453f128ac47523430a74ef558f6a026323f28aec64607230c766",
+      "en_sha256": "1949e6a59c27700a4814c6ae69a08e5949bff0c490b54dcbbf721a97705f2234"
+    },
+    "dataList[id=84].content": {
+      "pl": "Hej, otwieraj oczy.",
+      "kr_sha256": "32e6b3f8fb91e5c068353342371b12229e209de15566051e3d33c45002953e4f",
+      "en_sha256": "5b7a995d9ca0012a85136bc4955efc43a418ae711e6d266d9fe3b5ccbf917c4f"
+    },
+    "dataList[id=85].content": {
+      "pl": "Uch… ugh… T-to ty… jesteś podejrzana… Jak ktoś tak strasznie goni z mieczem w ręku… to każdy by uciekał…",
+      "kr_sha256": "cdb99c36bf8054f5c8ab7e5cbc27a9ab78c86499f881a7acc7dfdb8d88acab70",
+      "en_sha256": "a382bbf1dc81b0faedeb5e8d8f697d60282400a2dfbbdc786ab52327de145f76"
+    },
+    "dataList[id=86].content": {
+      "pl": "Hm. Jest wiele sposobów, żeby kogoś zmusić do wyplucia prawdy.",
+      "kr_sha256": "42272f0ee67a4976830d4664748b13d334ed407a3ea3808b565ddd69d3407f8a",
+      "en_sha256": "b6298f601dce857c7709e4739569ad0c6348c3722a655b35337af3998c3c7a09"
+    },
+    "dataList[id=87].content": {
+      "pl": "Po pierwsze…",
+      "kr_sha256": "211362eefb7f346ff2fcaf521c7efd4c7c82fb7fa826c5356dee13626f0b9ab1",
+      "en_sha256": "6ccbae3c549451073bfcd5d56254fc65cba81b7c44192ef9fb4e68b91872d342"
+    },
+    "dataList[id=88].content": {
+      "pl": "<Żadnego obcinania kończyn.>",
+      "kr_sha256": "1524d4d21828f13f8ea81f01d1b12cf62b141ba010b2fc559b25efd73a02b44e",
+      "en_sha256": "a0e360d06150b69a50998f4088b4b2156cb081869a9dcc740357827630b807b9"
+    },
+    "dataList[id=89].content": {
+      "pl": "…Hm.",
+      "kr_sha256": "4a84c9fe2e40f71e6cad578d0e0bfb127bef481867f801c53e9207e784a3a314",
+      "en_sha256": "05281b9ae0681ea0f776cc3c8db50c3a4221adaefef956cb385440cad8dcf657"
+    },
+    "dataList[id=8].content": {
+      "pl": "Poważniejszym problemem jest to, że w takiej chwili ucinamy sobie pogawędkę! Szybko, gonimy ich, Dante!",
+      "kr_sha256": "6c32f6367aac102a09a0d5cc910290e569ee02eee42976c45806a704cbd62155",
+      "en_sha256": "f06cf6a9045aa6ebd0c82a3a274987f52ad0f7f9e801fa3e2b9cb7ddd396d7f7"
+    },
+    "dataList[id=90].content": {
+      "pl": "To teren nas, Jurodiwych. Pożałujecie, że mnie tu przywlekliście.",
+      "kr_sha256": "8348b748976e55b8f1c9898279fe8aee4cdf5990f910388fad82893d9592493c",
+      "en_sha256": "c2c71f84cd08a8198d54b02fbf4d88bbf27420327ad0f951546d600012b369e2"
+    },
+    "dataList[id=91].content": {
+      "pl": "He, he… Tajna broń, którą przyniosłem na taką okazję…",
+      "kr_sha256": "3930c321a66f2511d6010cf1794514e27ce267e36b648af04d0635b01dd40c72",
+      "en_sha256": "569c57b99ae8dee7a4674eab42da52129169dfbd238b621ed5dfe23f6b4365e7"
+    },
+    "dataList[id=92].content": {
+      "pl": "<U-uważajcie!>",
+      "kr_sha256": "325476d03dc2dcd248abfe4fb560806642948a6310cf675304b846481afbce0a",
+      "en_sha256": "fb119a253014d10659914544ef20c0d97389c29caa72f43ba2c5d67ec9da1a27"
+    },
+    "dataList[id=93].content": {
+      "pl": "…Ale nic się nie stało.",
+      "kr_sha256": "225834f46d2767ef87a441183188bc500e068663ee27f3891b642a00557c33ac",
+      "en_sha256": "0458769f138862b0f1683e800d0a913505fbd9ed167723115d5f145873711e54"
+    },
+    "dataList[id=94].content": {
+      "pl": "<…Co to było?>",
+      "kr_sha256": "0b2aed61e3e636b8d8e1958cdb9d326fe8e782358c008cfce74183e791646577",
+      "en_sha256": "94c362c86f5af7d4676b495b624ba44edef50a749db1a0fb6cff80e55f378ddf"
+    },
+    "dataList[id=95].content": {
+      "pl": "Jedno z pięciu arcydzieł oddziału Jurodiwych w T Corp., które wzywa towarzyszy z okolicy. PrzenośnyWibracyjnoRegulowanySygnalizacyjnoŚwietlnyGeneratorFalDźwiękowych!",
+      "kr_sha256": "13140e262b87ae0cc4e09e6b3c3095782d4d6caa30f5ff75ec35c04cab108691",
+      "en_sha256": "47234137ec0af8acca622669a521a44dd0834964fb409d9096cad8d1bb6ac9f7"
+    },
+    "dataList[id=96].content": {
+      "pl": "To jest typowy problem wynalazców. Dają wynalazkom za długie nazwy.",
+      "kr_sha256": "74249488cabf5aa7954198d6f2f17ab820a82a0f74bdb260713b7f5c3ad1dfcc",
+      "en_sha256": "45763f2b26cd7edeb5d9d3a34cc309723c968633a5f5744d985e433dc4b4b329"
+    },
+    "dataList[id=97].content": {
+      "pl": "Przekonacie się, że za walenie mnie w potylicę słono zapłacicie!",
+      "kr_sha256": "b9c63f14a1368526dd738934c3be8ea53b69d0f043c74fb98280dca436a837f7",
+      "en_sha256": "17b17da720e830d3240434731221c0b1fb309b9a03634b7840040de7fa94fa3d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Zaraz, jaką pogawędkę! To naprawdę poważna sprawa… Złapanie paru wywrotowców to przy tym nic. Hm, skoro Głowa jeszcze po ciebie nie przyszła, to nie może być wskrzeszanie, więc musi chodzić o ingerencję w czas…",
+      "kr_sha256": "5eded5e98e04915ac9386fcd2afafde82c7b298a1b2b9dc31012a1e415bf15a6",
+      "en_sha256": "bf2a5224d309f123706d17093bad8eb686ce72e93f91448810fbe0881fb108b5"
+    }
+  }
+}

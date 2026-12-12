@@ -1,0 +1,19 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie rozumiesz? Oni już są Ahab.",
+      "kr_sha256": "ba61b6a984fe3a6732a29df13129da3742024de82b10073be1eb28767bddf282",
+      "en_sha256": "c024b37cc02f2ce04d63537fdbbae20e8442d3d55b00c304562674673a881331"
+    },
+    "dataList[id=2].content": {
+      "pl": "Moja nienawiść jest ich nienawiścią, mój wróg ich wrogiem! Oto mój harpun, któremu nic się nie oprze!",
+      "kr_sha256": "27bd0654ead9a75c805d1da9312b17ae6f5daac8c79ec2a3c0b97ddb10669d09",
+      "en_sha256": "78f66be7b96f5885a892141663c9bd46c7562393efee56aec272f15282645bd0"
+    }
+  }
+}

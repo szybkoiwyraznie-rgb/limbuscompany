@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=battle_break_10312_1].desc": {
-      "pl": "Pochwianie 1",
+      "pl": "Przełamanie 1",
       "kr_sha256": "5ac266f0eccae58cf664353ec1a6fc8e32f3c558f6ae04ec34f18708acb5c711",
       "en_sha256": "89b289d5130262f05a669979173d8738011baf677e79faf834f9cd880274794a",
       "origin": "ai"
     },
     "dataList[id=battle_break_hysteric_10312_1].desc": {
-      "pl": "Pochwianie 2",
+      "pl": "Przełamanie 2",
       "kr_sha256": "1bae6570fca25e215061f802146b2cdd5c3488e27e81379f2f6d518e578fc6de",
       "en_sha256": "606e30db0b21ddcbf09dc389a5c0faed281c6dec0873b67a088b49f080cdf040",
       "origin": "ai"
@@ -23,13 +23,13 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_dead_10312_1].desc": {
-      "pl": "Śmierć #1",
+      "pl": "Własna śmierć 1",
       "kr_sha256": "900b084d943932394ffb40a197a4097e2ec6cb7b6ac8a2f12caa5ea4c461295d",
       "en_sha256": "83ba77aefcfa73a4cb707d9a49eb80a8374d63b04dd30855ce50b0fb4c7ca95d",
       "origin": "ai"
     },
     "dataList[id=battle_dead_hysteric_10312_1].desc": {
-      "pl": "Śmierć #2",
+      "pl": "Własna śmierć 2",
       "kr_sha256": "b6e4612c3acabe3902104b898b56671d7c88616ab241de895d146a199c351c46",
       "en_sha256": "55b105956d7b94a2321f042c7c1e2b8fa0b2715140f58614f97f4d5f19e65542",
       "origin": "ai"
@@ -52,37 +52,37 @@
       "origin": "ai"
     },
     "dataList[id=battle_enemy_break_10312_1].desc": {
-      "pl": "Pochwianie wroga 1",
+      "pl": "Przełamanie wroga 1",
       "kr_sha256": "969765eb040e581ebd4285696d972e39777a19950700e36e57756cbbbb94cb6c",
       "en_sha256": "64467c73e3039b0c3c8a4199313745904ae586096c703168cdc3ad4e42909777",
       "origin": "ai"
     },
     "dataList[id=battle_enemy_break_hysteric_10312_1].desc": {
-      "pl": "Pochwianie wroga 2",
+      "pl": "Przełamanie wroga 2",
       "kr_sha256": "8a1f236176e2dd0abb3d1a806fd9acb089325efa0a97b127f9827489433e10ff",
       "en_sha256": "210bf3cb2767fa9773a9867d97bad7912db1f18e7624fc71e675424fe0f002b7",
       "origin": "ai"
     },
     "dataList[id=battle_kill_10312_1].desc": {
-      "pl": "Po zabójstwie 1",
+      "pl": "Pokonanie wroga 1",
       "kr_sha256": "3694a1a4b4faade13ee76c2aa44645c54903b1b0200552f6ff26e8be3efc083e",
       "en_sha256": "0b9a55e1f8ed3e5b267861b06bc4cca9889d2984d07fb5c2064d31df61c658ef",
       "origin": "ai"
     },
     "dataList[id=battle_kill_hysteric_10312_1].desc": {
-      "pl": "Po zabójstwie 2",
+      "pl": "Pokonanie wroga 2",
       "kr_sha256": "77c89ffb3bfa1e52912326c0ce551d318d89c22dec4dbf5a61237f13276db054",
       "en_sha256": "ef769c0cec173b8ea17d17d12ba3a6d00581f30d02d1e1159cc177b7014fec91",
       "origin": "ai"
     },
     "dataList[id=battle_select_10312_1].desc": {
-      "pl": "Podgląd w bitwie 1",
+      "pl": "Wybór w walce 1",
       "kr_sha256": "a5dd5e408559892e8eb804ea2ac27b363b59985bc7405fc2afb4bc5bb4efcfd8",
       "en_sha256": "6cc2a277cff8d5c29f227773858b3d564c2f1fd8e1a17aa463332e103f3b28e5",
       "origin": "ai"
     },
     "dataList[id=battle_select_hysteric_10312_1].desc": {
-      "pl": "Podgląd w bitwie 2",
+      "pl": "Wybór w walce 2",
       "kr_sha256": "86d4eaf1708d98e8a7630399243c087827a9f7a985b3aca1ab7295a44d323f4f",
       "en_sha256": "f4764ddff3a7762681488ffd6650754484ee8c11d61e08e693321e892ea24150",
       "origin": "ai"
@@ -99,7 +99,7 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10312_1].dlg": {
-      "pl": "In the name of Love and Justice~ Here comes Magical Girl!",
+      "pl": "W imię miłości i sprawiedliwości~ zjawiam się tu i teraz!",
       "kr_sha256": "b20991a9464f9aaa88639017eee340cab3aacea3692e6689ef475870b127a603",
       "en_sha256": "a571232d8db77f6dea93f74911e8f156c0aff568b830b1aab32ecebba03dc882",
       "origin": "ai"

@@ -1,0 +1,464 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Tu jest…>",
+      "kr_sha256": "597f8178f4769d295b68425995ea0cde3b2e1af4e1b1a658b943d997eb2b51cf",
+      "en_sha256": "6bd7b634fa2772df5ce805e8ee68d284cbc2d2782d0a4558601f272247225f3e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak widzicie, ten pociąg to sala biesiadna na wspaniałą ucztę.",
+      "kr_sha256": "15602afdee6f842f1db0bd83e5a1374bccd6de8d6b88fb3e1e281976a972d0a7",
+      "en_sha256": "82dd122703e9e989770e206eb3ae4f946ac391ab054270ea24dc24a2b7c60ed6"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mogę do woli robić i jeść Bukłaki Krwi… a ludzie i tak przychodzą bez końca. A ja za każdym razem po prostu raczę się wieczerzą!",
+      "kr_sha256": "de683cad1f13c5c524c9b50e5f3a7a3066b1d1934894a5a7714cbbfff9e0570b",
+      "en_sha256": "4bba4d160a0b476baf73e1f97467a8c73ad7bc8a5e8b62fab8ea109c97ee7376"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Ma na twarzy maskę jak do zabawy.",
+      "kr_sha256": "9c56f6da0c2b0463b9485c44d5a3f5057c385ca5b772f4570e53df4619cab10e",
+      "en_sha256": "a9298094d1c820d4611fdbaf40187dc26d2c7796aa23efb811a7bc14df291d33"
+    },
+    "dataList[id=13].content": {
+      "pl": "Skoro chcesz się z nami witać, czyż podstawą dobrych manier nie jest pokazać przynajmniej twarz?",
+      "kr_sha256": "e9462d7930a5faa9f089c95140e0640049fbed6bc48185b0ee9a49aad3be6897",
+      "en_sha256": "b80959712f9aca21af86dd3b0ff3e7463d58c07a7f3288727f504f9622ca84d5"
+    },
+    "dataList[id=14].content": {
+      "pl": "T-ta… ta maska!",
+      "kr_sha256": "1d9b595a4a204de965f76785703bb46b39ad7070fa24ac12c36ee1f35517d866",
+      "en_sha256": "dec2aa7d3f393d82b5dd707b160cfaf089907362f817ad6d6197bbd020c2a005"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie schodzi. Nie da się jej zdjąć. Nie wolno jej zdjąć! Bez niej nie byłbym księciem!",
+      "kr_sha256": "bd27c2b90300d63bbc0cbc95e1f56826c8e3910121ae4ddb113b216fa3b853f3",
+      "en_sha256": "a4d37325837f56891338083b0ac43790b022f5624327e02c4e1ac5296002f4f3"
+    },
+    "dataList[id=16].content": {
+      "pl": "Pod maską jesteśmy szpetni. Dlatego wszyscy postanowiliśmy ukryć twarze. Ale kiedy wypiję całą waszą krew, wszystko wróci do dawnego stanu. Wtedy będę mógł zdjąć maskę…",
+      "kr_sha256": "01625c3c1d50ddd3d519b970e55b02b76dcc2ddaa3cf46a76b8af211c62f5768",
+      "en_sha256": "19ec9c285a8ed4833cd00c1c84bb991c2d31270b21eb0cf3085ac1348dfa3a25"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ty. Kto ci przyszył tę maskę do gęby? Niezła robota.",
+      "kr_sha256": "d527e278133028d536000adf4044c03b0d54ea81af030fdb5951481e8436dab9",
+      "en_sha256": "4032cb0886f3c9224688a838b25fc5827576e27800d413e67046f7ec057d7045"
+    },
+    "dataList[id=18].content": {
+      "pl": "Oczywiście, ha, ha! Bo tę maskę wykonał własnoręcznie Balwierz, którego imienia nie godzi się wymawiać! Ale… ale to tak boli…",
+      "kr_sha256": "d97ac884b4c4debd880ee0b9adb67564b740c92343674bf994368ad23fad09a7",
+      "en_sha256": "7ca3de2736e88cee589801629de5350f15402873b2f4ac0884acd06973125831"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nie! Uśmiecham się! Naprawdę się uśmiecham, przecież widać! Ha, ha, ha! Ha! Ha… Jestem księciem!",
+      "kr_sha256": "a1de0a1b200925e5a1dfff58fff3977474fdc48d6b761fe241d6c55f618fe638",
+      "en_sha256": "38f3930976fa7a7eb2e59c9a500e91fc8fd054d1f9ee78213a91f95bfbe94fb6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Czemuż to… macie takie miny?",
+      "kr_sha256": "1f0c6eadbf93699a2a36cd0a32236fa96d0084a2c8085321930a681d169b6cd7",
+      "en_sha256": "3315e042d0970706d7e00630c3a47ca0d743f03de8df94c8db93327f9bdfcb30"
+    },
+    "dataList[id=20].content": {
+      "pl": "Temu to kompletnie odbiło.",
+      "kr_sha256": "5377227b1c855dbe58de410aad40ff2158845669fa8c045b58ebad00ae25121d",
+      "en_sha256": "2f2491c15feae1869490d27fb02a722a7e31cebef00e9f8d814443f1cf3d3b67"
+    },
+    "dataList[id=21].content": {
+      "pl": "Naśmiałeś się? To teraz dostaniesz parę razy po łbie.",
+      "kr_sha256": "1850c09dafb1807a0772b2f5713e80ad062394e3ce0d1f24b65d7833bbcab576",
+      "en_sha256": "e15e11fe78c10023e059923bdd303b71860a8ccc295a30a56eb98a5f7b6dc95f"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ja… ja lubię takich jak wy.",
+      "kr_sha256": "048a7604bb04bb21be353339113fda10c49bb3bde99dd85f79c26b9243065e63",
+      "en_sha256": "23c51a39927d2ecfc60bd5bf020415df603ae31c467f825b85330dc91577c829"
+    },
+    "dataList[id=23].content": {
+      "pl": "Zamiast płakać! Szlochać! Płaszczyć się na podłodze i błagać…",
+      "kr_sha256": "3f6e012dbd524ad7a24e7f23f3d436c550da37929e36036c8c4ccc71680e7bf1",
+      "en_sha256": "a892922d87c2a51d5b2f6824dff02d0f30a4210e8c2ca4171e87d2b8c97a0b3a"
+    },
+    "dataList[id=24].content": {
+      "pl": "Rzucają się na mnie, co? Z krwią, która aż kipi! Tacy!",
+      "kr_sha256": "24f96036603517fec3785b459fec76bf0764e471260174b5a52f5e342cebf1a3",
+      "en_sha256": "de13d235905173f133f5620566a2b6a80560bd193e0dc9bcd4b8b049ce5b3175"
+    },
+    "dataList[id=25].content": {
+      "pl": "Rozejrzyj się. Jesteś sam. Myślisz, że dasz nam radę?",
+      "kr_sha256": "f8702bb630587a04c03ac83cf9d2759814e9ccd17a14889ed128a17f9cf73b05",
+      "en_sha256": "a4dd0333406d0f6e9b598978748efa8f4eb84ff2175685c980af4a90d9310ab4"
+    },
+    "dataList[id=26].content": {
+      "pl": "Panie Heathcliff, proszę nie lekceważyć przeciwnika. To ktoś, kto zamienił w Bukłaki Krwi mnóstwo pasażerów tego pociągu.",
+      "kr_sha256": "c168249817030efa5a13cb4d9978fef9723c3e9af8ae1370eae979021a338bf2",
+      "en_sha256": "b514f48fa767e319914fda89f6baf45ddbff68ab1054b3364fa721a43136c7af"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie lekceważę, ale… od tylnych wagonów siekliśmy te Bukłaki Krwi, jak tylko się pokazały, nie?",
+      "kr_sha256": "ec9d2314b13fdd8ea409eec569883fa1e402b9c67a670360d17246e7980eadc3",
+      "en_sha256": "ad95485224b6dea0d58bc3bc2cd615c29ea2e2e2be7481fa099c567f695d3f24"
+    },
+    "dataList[id=28].content": {
+      "pl": "Liczba… Tak, liczba jest ważna. Ważne, ilu gości nas odwiedziło! Ja pamiętam!",
+      "kr_sha256": "a83846cce3dac087bd4ec73c157e8d5643942eca2f948dc853915eefecd635d6",
+      "en_sha256": "c8ed05c361583a73afaabf85f6d1ba8d67ef0aa092163dc9d8974e747c4d8657"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ja jestem bardzo silny. I wcale nie zamierzam ustąpić z tego nowego królestwa!",
+      "kr_sha256": "522bf08678a3cc23a3bb131775e29c7a68036bfd2c8744404b8a5ce913daf644",
+      "en_sha256": "1216ff8019acc634114bbfcf618d89a3f4b3314cf1968dadf08b16c2641d24b3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Kto przychodzi złożyć pokłon księciu, ten ma się uśmiechać z całych sił.",
+      "kr_sha256": "3ca664f321a49d9ab78e7dd7c341e95e9840d579595ba7432e79e4aa5541b6c8",
+      "en_sha256": "0240c60096fb238732b34f6049421eec2acd67fa406147c8d6b26d6ef32e3d01"
+    },
+    "dataList[id=30].content": {
+      "pl": "Wystarczy, że siedzę spokojnie na tym tronie, a Bukłaki Krwi same mi się stawiają. Myślicie, że gdzieś jest drugi taki raj? Wiecie, ile mnie kosztowało stworzenie go?!",
+      "kr_sha256": "5e2e7b279e12c85caac6e2412c32c963c7f8407ff4a69ab303813fafed298599",
+      "en_sha256": "8ab9f61ace8e496cb269c9f9a2c32b2962796b3870c56410e7037743d46bdafc"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ach, gdyby to widzieli moi przodkowie, jakże by się radowali, ten dostatek… tę rozkosz… tę wolność…",
+      "kr_sha256": "25cd91aa5795c2c7db78ac77ca26a4aa2a657a211d4284d9ab284f89b59f2b93",
+      "en_sha256": "dceb102c09ba57eebc8ee8f0e4ecf193e0fec5eb2c9f7b0e12b3d2443b3670e1"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ale to jest moje królestwo, ja je zrobiłem! Nikomu go nie oddam!",
+      "kr_sha256": "0b41559d62caedc8a85bb69f679c7322b3ae0f20d461c753f8f3829f20108104",
+      "en_sha256": "a41e586261a7a823f8648f41c57a550211cecf2aa4430e8488b08f224edfd254"
+    },
+    "dataList[id=33].content": {
+      "pl": "To dość zastanawiające.",
+      "kr_sha256": "7444fe70ca42933e107a1ac648766568a97a1e059032b5d66d5d84e4b2912119",
+      "en_sha256": "0f1925ac9cd8a0e805d15a14d475a66561ad2c29d72c3fb7717946ab5d7d5388"
+    },
+    "dataList[id=34].content": {
+      "pl": "Przypuszczam, że ten Krwiopijca prawie nie opuszcza tego wagonu…",
+      "kr_sha256": "e1ba57573e84478a1888b9d320ec58c1e12ae54b5fc73d1cc1703212f6bb8baa",
+      "en_sha256": "e076f0e78f95fa510941ba321efeeb49bad2bbbca8a91f6b3437103bfb521038"
+    },
+    "dataList[id=35].content": {
+      "pl": "A jednak jego wpływ jest tak silny, że sięga wszystkich wagonów pociągu…",
+      "kr_sha256": "32c823ade5fb3ed2d65505ae10ff358cf197871bc3b3dcffd1824e3e84ecd36d",
+      "en_sha256": "f8eba8b2ba8afa4921c31a4be22629d38fcb04e594bee2955bd08cd7311e09c6"
+    },
+    "dataList[id=36].content": {
+      "pl": "Skoro mówi, że Bukłaki Krwi same mu się stawiają, choć on tylko siedzi…",
+      "kr_sha256": "e819697debb9969318e20a3d5ad460dbac6c25bc45039c9993ce243da8b9f48f",
+      "en_sha256": "7c03d995c15a44b42ae5c46b12529a43eb31c7ecc0dfbbc11a8aeac0cb1cf303"
+    },
+    "dataList[id=37].content": {
+      "pl": "Stój!",
+      "kr_sha256": "5831539d94d132ce7b3bfc039aed748935fb7597539cb2b6e78726b6423b1f84",
+      "en_sha256": "c72a359a5b4813f47e144b0a88f170cec927b6a7c1cc4840c332dee77e2b191e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Iiik!!!",
+      "kr_sha256": "31bab37e0a17e14c0a35c89912e0d4506045591bc6c38bd751136efe2999516b",
+      "en_sha256": "a91abf0abfa1aa52dc8adb22fe97cb9dcecad99f69b8478ee006e2e925ea03b0"
+    },
+    "dataList[id=39].content": {
+      "pl": "Osobą, która w kompletnym rozgardiaszu wpadła do naszego wagonu, była…",
+      "kr_sha256": "7cabf6e29b5d61e36acf57011d588ba89ef9dbeb07edd79f40e317013c8dc493",
+      "en_sha256": "7b340b3280f23e9707df5b73eb409623096dbee2c597b01260f9fc2e17dea283"
+    },
+    "dataList[id=3].content": {
+      "pl": "Zdaje się, że to on… jest sprawcą tego wszystkiego i Krwiopijcą, z którym mamy się rozprawić.",
+      "kr_sha256": "2908e795e60c699a52c29140745bff16b3f71415b73dff7762c3863b9b358f1f",
+      "en_sha256": "6ef5abe3c647ffe9adb85f20c301ccc621c96d4cf09576823423050dff48b608"
+    },
+    "dataList[id=40].content": {
+      "pl": "Sasha, Fikserka, którą spotkaliśmy w jednym z mijanych wagonów.",
+      "kr_sha256": "6c30a1841ca4c583e7d0f2d5da5ce7c67b6227f2d48ed13242e0bf77b50398a8",
+      "en_sha256": "29e620e094cd0ae75d95d7345700c5917832d529d091424dbd5c6b7f749aa0b6"
+    },
+    "dataList[id=41].content": {
+      "pl": "Na widok nagle wpadającej Sashy Cassetti kuli się przerażony na tronie.",
+      "kr_sha256": "f63e79bf2ee6d1f8fad0f0827a96ab0f9aac5679eef7765ba93dff1f5c93d46e",
+      "en_sha256": "1db68c881369a4db189571a54f917424d6d6c2870e32374afe4ebe901ad83870"
+    },
+    "dataList[id=42].content": {
+      "pl": "To ty! Czyżbyś przybyła tu aż, by nam pomóc?!",
+      "kr_sha256": "e83384c0603da2de48dfefbe5a79a9df647c0bc6258c6e8fd89def5faabd7a34",
+      "en_sha256": "3c20f360d447e5964bcf31fd54cf1f0ec61d2bcfdb5eab4b36972ef6ea2c1431"
+    },
+    "dataList[id=43].content": {
+      "pl": "Patrz! Oto Krwiopijca, sprawca całego tego nieszczęścia.",
+      "kr_sha256": "f412a77687c2ce8b9d71994508bb99bb93dce1b792b2996666b800628657509e",
+      "en_sha256": "9fa8077ea0f50fb31821de2625832a3d4c65c92008ea53832b35dacb5e183eed"
+    },
+    "dataList[id=44].content": {
+      "pl": "Jeśli tylko go pokonamy, wszyscy pasażerowie, których strzegłaś, cało opuszczą ten pociąg!",
+      "kr_sha256": "2a5ca0d8314b3acaa513bae2c2ce81a7ae9a6cd530660c11774b89728dd490f3",
+      "en_sha256": "b167ee35ca8ac0f7b21aa90fad40aa678c15ac72419eb8004faf660a571aed54"
+    },
+    "dataList[id=45].content": {
+      "pl": "Krwiopijca…",
+      "kr_sha256": "4288803cd66968e4e5c6df8e3603f407d6cbc11c11a812093dc717b5ce5d9783",
+      "en_sha256": "bdbcca373121e34ec30f060ad06230e77edb645151756310e18d1b81756e5270"
+    },
+    "dataList[id=46].content": {
+      "pl": "Gdyby było więcej Krwiopijców… takich, którzy nie stali się Bukłakami Krwi i zachowali rozum…",
+      "kr_sha256": "2b7ade7639a7d1425eaa3c0069eb3f8d192c1762b529a86b0c3e564bf75f340d",
+      "en_sha256": "7d619a979a13dfb8210e793e841aaa1cea4d3039b7bf6fba493fa30f8467150c"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ooo… Naprawdę tu doszliście? Fikserzy, którym zlecenie dało Skrzydło, jednak są inni, co?",
+      "kr_sha256": "f48093fa1ed544a3507de5e0bfbd7d24948ed3a272567e46390304b83a61083d",
+      "en_sha256": "7562e2c844904dc85d70585fc8dda699680dedede0009e637bdbcb60eaa7ca86"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ja… ja też kiedyś walczyłam z całych sił. Do samego końca…",
+      "kr_sha256": "90056767951374bf75bfe9ae3b74a60005f612e48dd56bb1e7c1718890a091a2",
+      "en_sha256": "2f9ecf96a862d148d2f437d1e2e4dc37de32cac160feb0fb508143d5cf06b16f"
+    },
+    "dataList[id=49].content": {
+      "pl": "O czym ona mówi?",
+      "kr_sha256": "1ef871defc705516c5b2dccd4cb4ad0afae56c906039eab5b7c47c2e5dd25a90",
+      "en_sha256": "7927131687f0488ba1c70e821fe12e98fa2f9215b505859c2c3eba549569de43"
+    },
+    "dataList[id=4].content": {
+      "pl": "Padnijcie na kolana i bijcie czołem, jak nakazuje etykieta!",
+      "kr_sha256": "358bc0fbd37b14cfd6b5b1b9481dc76e7772abf2bdab41454a6cc6415ca7b509",
+      "en_sha256": "1fdcc26d080971eb224c853d92d07bf4e14ca39d2d6eff3605d3780d75c740d9"
+    },
+    "dataList[id=50].content": {
+      "pl": "A potem okazało się, że z tych czterech rąk trzy mi wyrwali.",
+      "kr_sha256": "ee6cfb76f1ae553c785a769cc8a3bb2988b7c8d50e6ce85197f9eb5bcd273f4c",
+      "en_sha256": "921ac61fbefb1c4b74668bcc23561b227e6f3e7e74d7cf00b35d75763ad3c977"
+    },
+    "dataList[id=51].content": {
+      "pl": "I wiecie, co dziwne? Dopiero kiedy została mi jedna ręka, przyszło mi do głowy…",
+      "kr_sha256": "7cdfbfbdbdf950ce61ac3384c7c003f3d5bc35613aa4acab616c0cef3f5a1a35",
+      "en_sha256": "76901a07f4c93b052ed2b7c3e1da6f6ac5aafa4db4c8fcb9fd12890bd070a6cb"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ach… nie chcę umierać…",
+      "kr_sha256": "54f7ff78908afdd458afa3170c7af9166dccbb5a446946a399f4d4bc3162766b",
+      "en_sha256": "1b7fca8fdb12c399cefd9b782b80c5cfdb7e2bd07465e31a5bfffd37d568bb1a"
+    },
+    "dataList[id=53].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=54].content": {
+      "pl": "Więc błagałam. Że jeśli daruje mi życie…",
+      "kr_sha256": "51e62b0a86eecf4023059a8e8b654fc22a1ff09e09c6b46ad118d27fcea6cf29",
+      "en_sha256": "3184e80bccf72a5709a1dad02377acd78bedaf4d1d25a07bff2e15942d59b408"
+    },
+    "dataList[id=55].content": {
+      "pl": "Uwaga, Don Quixote!",
+      "kr_sha256": "d8f42ce1b4e13cf571f8f329c03d68057be44e27cf62f871fe0132b94e9a660b",
+      "en_sha256": "51d4792667ff14e727cb53736e8a0ef9deef7331e456a907ca61c62151d207c3"
+    },
+    "dataList[id=56].content": {
+      "pl": "…zrobię wszystko!",
+      "kr_sha256": "81c8463a5a45f568ecfa97a4edc62161987a0ed2e9d04291ddbe02a25524ff19",
+      "en_sha256": "62c55fffe78c1264110d4e878842ed2fe89c13dd02432a1f39cb50ff1205858e"
+    },
+    "dataList[id=57].content": {
+      "pl": "Zanim Faust zdążyła dokończyć okrzyk, Sasha okryła się cała czerwonymi kryształami i zamachnęła się na Grzeszników ogromnym mieczem dwuręcznym.",
+      "kr_sha256": "f2aaa201fab624c92a066244264d2e70494e73f3f073f8e615ef8c921db8fa73",
+      "en_sha256": "cb097b3a6637e4da43421a6db9e48643c6b42b562e30395619e2608ed1301143"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Agh!",
+      "kr_sha256": "b36cadc35d35e20fea8467a70854f75a415cd8b0237a8b09ed813da7790c5e5c",
+      "en_sha256": "003e49438981a7adbcf36a3ae7e9ae475194e32f88e634b68ec18145e3e5e929"
+    },
+    "dataList[id=59].content": {
+      "pl": "Mówiłem…",
+      "kr_sha256": "e9085f60d1fff771fd8cc58f5ec21de25b20422c478c69b1f7a6df98fa2d2a9f",
+      "en_sha256": "91db904fba0bee42792cc9e3863f28a398ac05e0dc6fbc72c393daf81e8240cb"
+    },
+    "dataList[id=5].content": {
+      "pl": "…A kim ty niby jesteś, żebyśmy mieli to robić?",
+      "kr_sha256": "ce336ba48931d45695f65a92a25e17e053448e24ff6687bbd6d9b6d1bdc13aa0",
+      "en_sha256": "7fa96431aadda0de4d6e616f9289ee4f63b3a31fddba3182b6e0099c0c6447b2"
+    },
+    "dataList[id=60].content": {
+      "pl": "Mówiłem ci przecież! Żebyś nie wyskakiwała nagle bez uprzedzenia!",
+      "kr_sha256": "7fdb012de2eca8909801f274a88e8def261e9cd694cd839c079c3916dda9c406",
+      "en_sha256": "0fedcbeeb26b09dd1983b30133a8d8491f488a859845154a4ca548f5d672685a"
+    },
+    "dataList[id=61].content": {
+      "pl": "Nie wiesz, jak hałasują te twoje cholerne ręce? Myślałem, że to Rodzina przyszła mnie szukać!",
+      "kr_sha256": "81a3a021ec86810d6e31e18569ce7ea4111358c1e23ce21a5e841157d4fc8edf",
+      "en_sha256": "c50e6e0dcb98ee38bbbb9483b3f75c5a5eeab3c04f05efcbc207584a40c1de91"
+    },
+    "dataList[id=62].content": {
+      "pl": "Przepraszam, panie Cassetti.",
+      "kr_sha256": "7de1e6a4f9e92f9d94ef548f00d60af0d92d7d58cef78f67a573f57e2329cf9b",
+      "en_sha256": "34ec83c3be3c5c84b6bc8fb744ff68970b74b8fe0a0d9d296a0421851cab82ec"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ach… przedstawiam. Oto pierwsza krewniaczka, jaką stworzyłem, odkąd się wydostałem, dla przyszłego królestwa…",
+      "kr_sha256": "6656dec231ef6aad8c71d789b89d40bdc4902ebfbf43f0696247ca376ce2d749",
+      "en_sha256": "ba8a26ef761699351bc570d101a4aebbd52e420bc08088d9769407ef232984f3"
+    },
+    "dataList[id=64].content": {
+      "pl": "Mój wierny giermek… który razem ze mną buduje moje królestwo… moją Rodzinę…",
+      "kr_sha256": "76db0c2232553828a282867fba10e9842fe0daf2fd6469bdf44f0f21914f62de",
+      "en_sha256": "e205863882fd784f10fe7cb47f96325454884303fe270931ade144286cade768"
+    },
+    "dataList[id=65].content": {
+      "pl": "Zgodnie z rozkazem chciałam wybierać silnych i przysyłać ich tutaj… ale w moim wagonie byli sami nędzni ludzie… więc posłałam do pana tych z pierwszej klasy, panie Cassetti.",
+      "kr_sha256": "b401fcb6aba747275de79bbe75f8d175b0eb6d7bdb122ae60ab9aaccb9558c4a",
+      "en_sha256": "52300420dad53384cbfe4bb99154a0bbd2e91e7691bf69d088176da9ac9880db"
+    },
+    "dataList[id=66].content": {
+      "pl": "Krewniaczka…",
+      "kr_sha256": "6de99e1179f23786269b8dae1b7a52ef75a8c2ccb83bb6b1ef44ad35c38ce265",
+      "en_sha256": "10f15bc0a644c429fe85d26e7cedba6443a9e5886652e14915231bf016cc5724"
+    },
+    "dataList[id=67].content": {
+      "pl": "Czy pani dokładnie wie, czym jest krewniak?",
+      "kr_sha256": "c7df77178ff3b59cc352e3a272d2c0bdfef0f9e6de74619111922672966d964b",
+      "en_sha256": "13c303f765956c551ede5c6124a1ad318780329c65dc7cf3be45f5a3a54a8383"
+    },
+    "dataList[id=68].content": {
+      "pl": "Nie, ale jedno mogę powiedzieć.",
+      "kr_sha256": "0583ae777d1c1b8aa1a02fc9dde1864859fb8079e9ca1b6bbbbb2c85471e8f78",
+      "en_sha256": "e141a400ca89b5f442a468251b1f28c6d4972948b80163f6e41e4c223de0b303"
+    },
+    "dataList[id=69].content": {
+      "pl": "Kiedy jego krew weszła w moje ciało… poczułam się, jakbym narodziła się na nowo.",
+      "kr_sha256": "7fcf758416dbdebd26546abf143866ece46687711a9b8587c98a5fc55bc76a4e",
+      "en_sha256": "a3fd3a5caa375f9579c065b36efda0209a013959382ee422eeedb67bfc0af25a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Powiem to tylko raz, więc słuchajcie uważnie.",
+      "kr_sha256": "82b994a20ccce98ab1bcc0eef6c766e854f524764fd0a41577eab1a18a1f5a61",
+      "en_sha256": "c85df9eae7f88c81b5f6dcf722dcc4dd3c1763381a67f44979552d96f7df9d1a"
+    },
+    "dataList[id=70].content": {
+      "pl": "Krewniak… to pojęcie podobne do pomniejszych istot, które tworzą Zniekształcenia albo Anomalie.",
+      "kr_sha256": "ce461e000522484150de923a4a438ad2e21596af626d12041ba3ad1c80aec30a",
+      "en_sha256": "6bfa29e8828b667ed3e3f5f607209cb8ae5933e4e7ec55cf57b0659f0a97bcca"
+    },
+    "dataList[id=71].content": {
+      "pl": "Przyjęła to pani na ślepo, bez rzetelnych informacji, zapewne dlatego, że była pani aż tak zdesperowana.",
+      "kr_sha256": "25311b4108a10e659f2d67f9490f4689a1dff168d8d8859d913f5aadba64c71a",
+      "en_sha256": "da9149b3917593c69039ea23560273a3a468a4364ded86eb6818f4f2289040ca"
+    },
+    "dataList[id=72].content": {
+      "pl": "Może. Taka, jaka byłam, zanim zostałam krewniaczką… pewnie tak.",
+      "kr_sha256": "9fd444b7e949ee2ed79c3e3fb8c4334e39ab36b5ce33275b45bbbb893534520e",
+      "en_sha256": "2df7d40615fe6761cce9f30e2259506ccb4ffc3aaa0fb0ca956887caafa56098"
+    },
+    "dataList[id=73].content": {
+      "pl": "Toś ty… sługą tego Krwiopijcy?",
+      "kr_sha256": "ab98695fc3d7c31851a0c2bd28004ec6df488aca86a568ca65bae6ca7d29f2ee",
+      "en_sha256": "bcc0bbbf7b2172530da8f35b2064e09d9fb77c84cb8c0d670f293624e95459ae"
+    },
+    "dataList[id=74].content": {
+      "pl": "Od samej chwili, gdyśmy cię ujrzeli…?",
+      "kr_sha256": "3b85df3b880023728062f617fbf1fee0a883cdf7d9925b795cdbb62729c429ea",
+      "en_sha256": "de49b537e1a14f8bb254661464571512283935d4c77a2672157a115c7952c5c5"
+    },
+    "dataList[id=75].content": {
+      "pl": "Ależ się przestraszyłam, kiedy pytaliście o czerwone oczy. Choć nawet gdybyście mnie podejrzewali, nic by to nie dało, bo moje oko to tylko sztuczne oko, które świeci na czerwono.",
+      "kr_sha256": "3aceb74e3ebdca418e64e83a632e785f6d08668c42706b198ba50086379267ce",
+      "en_sha256": "ab8bce057c2e208880826d0469f8a4b9dff738a21f7107ed30d5859afcd0cef1"
+    },
+    "dataList[id=76].content": {
+      "pl": "T-to… pasażerowie, których strzegłaś…",
+      "kr_sha256": "ccfad8100b3aa3e7a60b5bf523eec9b4899376b8748cb2bad817d25eec1d343e",
+      "en_sha256": "542c1af51eb2cdbc537a4fdcfbb2c29aa66e30c307f68c079b2876f2c07016b1"
+    },
+    "dataList[id=77].content": {
+      "pl": "Mówiłem przecież. Liczba… liczba jest ważna.",
+      "kr_sha256": "913e41b276dc04dbb4b4bd6ce4fa08bc58718e01f2bbbc1bb9c2f11e82c06249",
+      "en_sha256": "45a6be512bacd799566a81bc31909a54481f0b5cf36d7fdbb199a8323a5934fa"
+    },
+    "dataList[id=78].content": {
+      "pl": "Im dłuższa procesja… tym lepiej.",
+      "kr_sha256": "774bc2f24f1773e811950392872a7c0d95ad5c3c0bb6cba67c5e002b0c3333f9",
+      "en_sha256": "ac2e3901125652c3d72cd84cf5955e2580b8699aed3925be016155d703e3534c"
+    },
+    "dataList[id=79].content": {
+      "pl": "Kssshhh…",
+      "kr_sha256": "8ede8dd5fabbbbbcc3a807729df30b1a8eb89604bb1aef4ccd89c1cb821ff7b4",
+      "en_sha256": "75f4c35878ebb44fbcca38ebcb49dd12c7cf011e7a6082d0034df480c2b2dced"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nazywam się Cassetti. Szósty krewniak, który zbiegł od Rodziny, i prawowity książę, co zapanuje nad wami!",
+      "kr_sha256": "ec8aa632a59b79eca3624a031ce558e524d3cbadfe719bcd0958bf93999b5110",
+      "en_sha256": "cf5f456e0fd4c7bbc04ba25a7ce64632115e6c5168ab9635fd3110c57c3486d1"
+    },
+    "dataList[id=80].content": {
+      "pl": "Zza pleców Sashy nadchodziły dziesiątki Bukłaków Krwi. …A wśród nich był też jeden bardzo niski.",
+      "kr_sha256": "82cbfedc359c9e7fab8c2226add2a58a941bba168603b2049a39b2df54133d56",
+      "en_sha256": "cae48f468f088918cef49dd08dd452dcbf56d743b3e5b3e5fdf55907a9da5a4f"
+    },
+    "dataList[id=81].content": {
+      "pl": "Nagle przypomniała mi się dziewczynka, która wyciągnęła rękę do Don Quixote.",
+      "kr_sha256": "b35e82468980d429a6cd960e7d8dde3755607533cb49dd0302b98ace5c20d9eb",
+      "en_sha256": "6e1d2985c8c60d91dc63163c564c09bd0ddaaf746a24acec4a94fe274cfdad8b"
+    },
+    "dataList[id=82].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=83].content": {
+      "pl": "Kiedy wyszło na jaw, że Sasha jest Krwiopijcą, pomyślałem, że pasażerom nie mogło się upiec… ale nie chciałem spotkać ich w ten sposób.",
+      "kr_sha256": "3d3ada85d69560c5dd31738cfff1c0779aef32725a5dc796d761f70ed14bf778",
+      "en_sha256": "0d9e1e84005e741855a93cb81170498e4371c34209435bffa5c8e7aada21b233"
+    },
+    "dataList[id=84].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=85].content": {
+      "pl": "Było tam… dziecię…",
+      "kr_sha256": "359c6bdfd828cf4fbe81c8619c46ce3da16f0b03533a1415f061da0ecd28f472",
+      "en_sha256": "6ba4b46526c481d06928886fd48faae734abf5b341c4dbbd49e06479073b8e89"
+    },
+    "dataList[id=86].content": {
+      "pl": "Wiem. Chciała zostać Fikserką, jak kiedyś dorośnie.",
+      "kr_sha256": "39242e87101c698695ff3bd29513e12e5477d394a0748ff5c49fecb01585ceda",
+      "en_sha256": "e022049afaef5eeff8e8e3be58a906eb87195cd71dfee412db489f9c571ce4fa"
+    },
+    "dataList[id=87].content": {
+      "pl": "Ale zamiast zostać Fikserem, lepiej żyć jako Bukłak Krwi. Ja tak żyłam jako Fikserka, więc mogę za to ręczyć.",
+      "kr_sha256": "d3d0be9d46cb52720caaf56b8ce3508c00d0c12dd6b824a2a95210d4818d2d48",
+      "en_sha256": "a2f48cf480b735fc68162c6c702b0f7cdc00364d688d33732e834f8f633bb22e"
+    },
+    "dataList[id=88].content": {
+      "pl": "…Zamilcz.",
+      "kr_sha256": "fd8b538909b2ec9cac2a2abc5607e328b431002af1e74b9e30b5954827c1412f",
+      "en_sha256": "183e9f40e9af765e2b278260349047909f09326802317611f94f448995eb2340"
+    },
+    "dataList[id=89].content": {
+      "pl": "Jak się marzy o byciu sprawiedliwym, sławnym Fikserem, to w końcu przychodzi rozczarowanie. Albo wczesna śmierć.",
+      "kr_sha256": "a41f5c4fd35a3157249b63d54037220e343e4b44b5750780ebdf4057facc3511",
+      "en_sha256": "806b9a2dc15e114176c45365f49ceaaa3fedc11b82e3522bafe0eb1810484638"
+    },
+    "dataList[id=8].content": {
+      "pl": "Cała ta rzeź w pociągu… to twoje dzieło?",
+      "kr_sha256": "48719c793e624aef37f748479b73f25a0f47b9e459e1178081a94438a6211c11",
+      "en_sha256": "7d3394862927acf342025f7f7d341451b032195b0a0e3901c36651c9735faa92"
+    },
+    "dataList[id=90].content": {
+      "pl": "Zamilcz, rzekłam!",
+      "kr_sha256": "7e71ae8010a86df155bd70e8fb63677f1e009969c065fd0aaa61a12f3b4c0350",
+      "en_sha256": "ccb680217ad4e494754b850800276700bfc77d943fb49538f9e59a6031eba45b"
+    },
+    "dataList[id=91].content": {
+      "pl": "Zanim Sasha skończyła mówić, Don Quixote rzuciła się na nią z kopią.",
+      "kr_sha256": "2287b356f8eca2915e20007ea78e1fdc1097c2cde196d23cab58f19f85791962",
+      "en_sha256": "9019c4525b7aa9753a7903bfb5c8b2d89db2d1cc1153dba58af92346ea0a192b"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wielu masz pytań jak na kogoś, kto stoi przed księciem, ty nieokrzesańcze. Ale że wyjątkowo jestem syty, puszczę to płazem.",
+      "kr_sha256": "7d27476ad07c0a610de2b87ece8900fd6226fa78209184fb00353873f50a31e8",
+      "en_sha256": "f241ae59be6bbe1adfe443396f013f939e08d5856c1bac0409eb29a1dda35062"
+    }
+  }
+}

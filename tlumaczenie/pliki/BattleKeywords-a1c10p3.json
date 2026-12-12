@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[id=ExecutionNailSecondPhase].desc": {
-      "pl": "- Maks. ładunków: 9\n- Gdy ten efekt zostaje wywołany przez „Sąd...! Wyrok...! Potępienie...!”, <color=#ff6000><mark=#ff000040><b><u>otrzymuje obrażenia stałe równe (ładunki x 5)% Maks. HP</u></b></mark></color> (min. 10)\n· Na początku walki, jeżeli wyposażono Umiejętności obrony, otrzymywane obrażenia maleją o połowę i ten efekt nie pozbawia życia ani nie oszołamia",
+      "pl": "- Maks. ładunków: 9\n- Gdy ten efekt zostaje wywołany przez „Sąd...! Wyrok...! Potępienie...!”, <color=#ff6000><mark=#ff000040><b><u>otrzymuje obrażenia stałe równe (ładunki x 5)% Maks. HP</u></b></mark></color> (min. 10)\n· Na początku walki, jeżeli wyposażono Umiejętności obrony, otrzymywane obrażenia maleją o połowę i ten efekt nie pozbawia życia ani nie przełamuje",
       "kr_sha256": "d7443b00187cb1b8afd702d26df0dd3ccec5f96728280b63bc9ca2d5fda7d48c",
       "en_sha256": "d748eee79c9caa1b93fb8c485c6a53d5ac39536d9f333734a101974dec5c4e46",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=ExecutionNailThirdPhase].desc": {
-      "pl": "- Maks. ładunków: 9\n- Gdy ten efekt zostaje wywołany przez „Czy naprawdę próbujesz zepsuć System Sisyphe?”, <color=#ff6000><mark=#ff000040><b><u>otrzymuje obrażenia stałe równe (ładunki x 10)% Maks. HP</u></b></mark></color> (min. 10)\n· Na początku walki, jeżeli wyposażono Umiejętności obrony, otrzymywane obrażenia maleją o połowę i ten efekt nie pozbawia życia ani nie oszołamia",
+      "pl": "- Maks. ładunków: 9\n- Gdy ten efekt zostaje wywołany przez „Czy naprawdę próbujesz zepsuć System Sisyphe?”, <color=#ff6000><mark=#ff000040><b><u>otrzymuje obrażenia stałe równe (ładunki x 10)% Maks. HP</u></b></mark></color> (min. 10)\n· Na początku walki, jeżeli wyposażono Umiejętności obrony, otrzymywane obrażenia maleją o połowę i ten efekt nie pozbawia życia ani nie przełamuje",
       "kr_sha256": "3ead0e39ab0421814b64809108ff6210666da4f298c8ce8040c69aaac7b69634",
       "en_sha256": "0d0a128aa3251b794ce15dd8998424f42de8101c3e54c6126f7f5ff5e2732f6e",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenFabricWarderFirstPhase].name": {
-      "pl": "Bezruch",
+      "pl": "Zatrzymanie",
       "kr_sha256": "7a39039ca2ca3a324765ceafc87cdc087aba05c3724c48a07e90b47ea094512c",
       "en_sha256": "88939fa793a3e79692da14bb58d45ae01993bc394d1fccca1c97efe017cbec96",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenFabricWarderSecondPhase].name": {
-      "pl": "Bezruch",
+      "pl": "Zatrzymanie",
       "kr_sha256": "7a39039ca2ca3a324765ceafc87cdc087aba05c3724c48a07e90b47ea094512c",
       "en_sha256": "88939fa793a3e79692da14bb58d45ae01993bc394d1fccca1c97efe017cbec96",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenFabricWarderThirdPhase].name": {
-      "pl": "Bezruch",
+      "pl": "Zatrzymanie",
       "kr_sha256": "7a39039ca2ca3a324765ceafc87cdc087aba05c3724c48a07e90b47ea094512c",
       "en_sha256": "88939fa793a3e79692da14bb58d45ae01993bc394d1fccca1c97efe017cbec96",
       "origin": "ai"
@@ -703,7 +703,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenNail].desc": {
-      "pl": "- Maks. ładunków: 9\n- Na początku walki przy <color=#ff6000><mark=#ff000040><b><u>9 ładunkach</u></b></mark></color> Grzesznik posiadający ten efekt w tej turze <color=#ff6000><mark=#ff000040><b><u>otrzymuje przy trafieniu atakiem w Kapłana obrażenia HP stałe równe 2% Maks. HP</u></b></mark></color> (ten efekt nie oszołamia)\n- Gdy ten efekt zostaje wywołany przez „Czy naprawdę próbujesz zepsuć System Sisyphe?”, zyskuje Zatonięcie równe liczbie ładunków i podnosi Próg Oszołomienia o (ładunki x 2)",
+      "pl": "- Maks. ładunków: 9\n- Na początku walki przy <color=#ff6000><mark=#ff000040><b><u>9 ładunkach</u></b></mark></color> Grzesznik posiadający ten efekt w tej turze <color=#ff6000><mark=#ff000040><b><u>otrzymuje przy trafieniu atakiem w Kapłana obrażenia HP stałe równe 2% Maks. HP</u></b></mark></color> (ten efekt nie przełamuje)\n- Gdy ten efekt zostaje wywołany przez „Czy naprawdę próbujesz zepsuć System Sisyphe?”, zyskuje Zatonięcie równe liczbie ładunków i podnosi Próg Przełamania o (ładunki x 2)",
       "kr_sha256": "587a844df3e87a11780c8fbed167ea5fafea7e79d98a581ba78ce5c322f6b4dc",
       "en_sha256": "976713e34b14725431ae48f3a9ece595a655c01815947c1bf5dc46bf5301264c",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=GoldenNail].summary": {
-      "pl": "Po wywołaniu zyskuje Zatonięcie i podnosi Próg Oszołomienia\nPrzy Maks. ładunków otrzymuje obrażenia stałe przy trafieniu",
+      "pl": "Po wywołaniu zyskuje Zatonięcie i podnosi Próg Przełamania\nPrzy Maks. ładunków otrzymuje obrażenia stałe przy trafieniu",
       "kr_sha256": "fd50c2eb4e79c75710634a7afc22e1020159d97b41baf39bf63cafb0a25d288a",
       "en_sha256": "b2065a8fcad9810693b64332635cd76f733ee516b09dc208f03bc1f2197f8c53",
       "origin": "ai"
@@ -751,13 +751,13 @@
       "origin": "ai"
     },
     "dataList[id=JeanneBlueprint].desc": {
-      "pl": "- Maks. ładunków: 5\n- Moc Starcia +1 za każdy ładunek\n- Otrzymuje obrażenia +10% od Umiejętności za każdy ładunek\n- Na początku tury przy 4 lub więcej ładunkach stosowane są następujące efekty:\n· Usunięcie wszystkich Progów Oszołomienia\n· Po Oszołomieniu wychodzi z Oszołomienia\n· Waga Slotu +1",
+      "pl": "- Maks. ładunków: 5\n- Moc Starcia +1 za każdy ładunek\n- Otrzymuje obrażenia +10% od Umiejętności za każdy ładunek\n- Na początku tury przy 4 lub więcej ładunkach stosowane są następujące efekty:\n· Usunięcie wszystkich Progów Przełamania\n· Po Przełamaniu wychodzi z Przełamania\n· Waga Slotu +1",
       "kr_sha256": "9188af7617942beed142459a15a38e2a5e8c16fd9dba8db627ef83fe7a277780",
       "en_sha256": "0909eeae8e77f01a73f78d5a8a9c3d72890d90d446ff28c580077134de4aa001",
       "origin": "ai"
     },
     "dataList[id=JeanneBlueprint].flavor": {
-      "pl": "Nawet w rozpaczliwej wolności, która niczego nie gwarantuje, wewnątrz Grand Magasin Sisyphe można cieszyć się błogosławieństwem bycia skrojonym wedle projektu i spojrzenia — i utrwalonym.",
+      "pl": "Nawet w rozpaczliwej wolności, która niczego nie gwarantuje, wewnątrz Domu Towarowego Sisyphe można cieszyć się błogosławieństwem bycia skrojonym wedle projektu i spojrzenia — i utrwalonym.",
       "kr_sha256": "53d8b589a9a14fbd595ac333bfd0ce7f721a364b86f42c6453103d4ebf2e658e",
       "en_sha256": "d28c2fee0d51a4325f79ae65ddee9e68bcf7712efc56274bf105be400d27fea2",
       "origin": "ai"
@@ -823,7 +823,7 @@
       "origin": "ai"
     },
     "dataList[id=JeanneManager].desc": {
-      "pl": "- <color=#ff6000><mark color=#ff000040><b><u>Szanse na Awers własnych Monet zamrożone na 100%</u></b></mark></color>\n- Cele prowadzące z nim Starcie lub atakujące go mają <color=#ff6000><mark color=#ff000040><b><u>Monety Plus o zamrożonych szansach na Rewers wynoszących 100%</u></b></mark></color>\n· Monety Minus tych jednostek mają 100% szans na Awers\n- Efekt znika po wyposażeniu Umiejętności „Skupienie” lub gdy jednostka zostanie oszołomiona",
+      "pl": "- <color=#ff6000><mark color=#ff000040><b><u>Szanse na Awers własnych Monet zamrożone na 100%</u></b></mark></color>\n- Cele prowadzące z nim Starcie lub atakujące go mają <color=#ff6000><mark color=#ff000040><b><u>Monety Plus o zamrożonych szansach na Rewers wynoszących 100%</u></b></mark></color>\n· Monety Minus tych jednostek mają 100% szans na Awers\n- Efekt znika po wyposażeniu Umiejętności „Skupienie” lub gdy jednostka zostanie przełamana",
       "kr_sha256": "831ca65bf8da9df58de156f8d6e1721873492bc627fc82e3d494f4da87a2f074",
       "en_sha256": "c5e4ad325351afe6cdc8f3672675390a391250751cc2e4ab671191b9f5d90fa4",
       "origin": "ai"
@@ -859,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=JeannePartner].desc": {
-      "pl": "- Przy zdobyciu tego efektu cel traci wszystkie negatywne efekty\n- Zamraża Poczytalność na 45\n· Dla Tożsamości używających Monet Minus zamraża Poczytalność na -30\n- Nie może ulec Oszołomieniu\n- Znika, gdy Jeanne zmienia fazę",
+      "pl": "- Przy zdobyciu tego efektu cel traci wszystkie negatywne efekty\n- Zamraża Poczytalność na 45\n· Dla Tożsamości używających Monet Minus zamraża Poczytalność na -30\n- Nie może ulec Przełamaniu\n- Znika, gdy Jeanne zmienia fazę",
       "kr_sha256": "d2b49c7d638d835c9008987b2afe410fed6eda92badc071131ed36530a2ac4aa",
       "en_sha256": "50fc1a9abdfb88ada347f6da33d6e5644a0a8d166fe86743ba7126fbd3aa8c3d",
       "origin": "ai"
@@ -991,7 +991,7 @@
       "origin": "ai"
     },
     "dataList[id=MarkingNail].desc": {
-      "pl": "- Maks. ładunków: 9\n- Gdy ten efekt zostaje wywołany przez „Sąd...! Wyrok...! Potępienie...!”, podnosi Próg Oszołomienia o (ładunki x 2)",
+      "pl": "- Maks. ładunków: 9\n- Gdy ten efekt zostaje wywołany przez „Sąd...! Wyrok...! Potępienie...!”, podnosi Próg Przełamania o (ładunki x 2)",
       "kr_sha256": "f75ea2448d401aa49418ef4a4207582d9eb74f344fbbc84fd5c0a76e8e85d2d5",
       "en_sha256": "98b6c9f2383e2f0c653c8551c893efadbc25ddfaf87220a047379760a9ae5fd7",
       "origin": "ai"
@@ -1009,13 +1009,13 @@
       "origin": "ai"
     },
     "dataList[id=MarkingNail].summary": {
-      "pl": "Po wywołaniu podnosi Próg Oszołomienia",
+      "pl": "Po wywołaniu podnosi Próg Przełamania",
       "kr_sha256": "99da12bfa2d93db8a370b27fb9baaca773f8786dfcc38cf1c2eea159d847a85f",
       "en_sha256": "1eaa3135063c86dc388d7dcd4c6a85c651a04ece6bf7aab8715e5ef2460092ef",
       "origin": "ai"
     },
     "dataList[id=MeursaultBuffWarderFirstPhase].desc": {
-      "pl": "- Jeżeli w tej walce przeżywa co najmniej 1 inny sojusznik, HP Meursaulta nie spada poniżej 1\n- Podczas Starcia ze Strażnikiem:\n· Moc Starcia +1\n· Zadaje obrażenia +(procent utraconego HP na sobie / 2)% (maks. 20%)\n· Po wygranym Starciu zyskuje w sumie 2 Zasoby E.G.O — po 1 Zasobie losowego Grzechu spośród najmniej posiadanych\n- Przy otrzymaniu obrażeń, które oszołomiłyby go, nie zostaje oszołomiony i usuwa dany Próg Oszołomienia; następnie w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu na walkę)\n- Nie może się wycofać",
+      "pl": "- Jeżeli w tej walce przeżywa co najmniej 1 inny sojusznik, HP Meursaulta nie spada poniżej 1\n- Podczas Starcia ze Strażnikiem:\n· Moc Starcia +1\n· Zadaje obrażenia +(procent utraconego HP na sobie / 2)% (maks. 20%)\n· Po wygranym Starciu zyskuje w sumie 2 Zasoby E.G.O — po 1 Zasobie losowego Grzechu spośród najmniej posiadanych\n- Przy otrzymaniu obrażeń, które przełamałyby go, nie zostaje przełamany i usuwa dany Próg Przełamania; następnie w następnej turze zyskuje 1 Wzrost Mocy Ataku (bez limitu na walkę)\n- Nie może się wycofać",
       "kr_sha256": "16996a9e8d14e8838470603dd821923b003d450976d006f6d583f1d6aec05d1f",
       "en_sha256": "1e3eec8705ee9e95647f0d89b65bc7ddecbb105e80ba1449906c73526f2e8060",
       "origin": "ai"
@@ -1033,13 +1033,13 @@
       "origin": "ai"
     },
     "dataList[id=MeursaultBuffWarderFirstPhase].summary": {
-      "pl": "- Podczas Starcia ze Strażnikiem Moc Starcia i obrażenia rosną\n- Nie zostaje oszołomiony; gdy żyją inni sojusznicy, nie ginie",
+      "pl": "- Podczas Starcia ze Strażnikiem Moc Starcia i obrażenia rosną\n- Nie zostaje przełamany; gdy żyją inni sojusznicy, nie ginie",
       "kr_sha256": "d013611fdc8c43b9f0c5ddfce34456ba2f0b6d6eaa70684b2d0d918d0371bbc7",
       "en_sha256": "eabe6f471a0c54ecb275775b4de778ef1a843b5429d03a660ae2ed6901de9038",
       "origin": "ai"
     },
     "dataList[id=MeursaultBuffWarderSecondPhase].desc": {
-      "pl": "- Jeżeli w tej walce przeżywa co najmniej 1 inny sojusznik, HP Meursaulta nie spada poniżej 1\n- Min. i Maks. Szybkość +1\n- Podczas Starcia ze Strażnikiem:\n· Moc Starcia +2\n· Zadaje obrażenia +(procent utraconego HP na sobie / 2)% (maks. 40%)\n· Po wygranym Starciu zyskuje w sumie 3 Zasoby E.G.O — po 1 Zasobie losowego Grzechu spośród najmniej posiadanych\n- Przy otrzymaniu obrażeń, które oszołomiłyby go, nie zostaje oszołomiony i usuwa dany Próg Oszołomienia; następnie w następnej turze zyskuje 2 Wzrostu Mocy Ataku (bez limitu na walkę)\n- Nie może się wycofać",
+      "pl": "- Jeżeli w tej walce przeżywa co najmniej 1 inny sojusznik, HP Meursaulta nie spada poniżej 1\n- Min. i Maks. Szybkość +1\n- Podczas Starcia ze Strażnikiem:\n· Moc Starcia +2\n· Zadaje obrażenia +(procent utraconego HP na sobie / 2)% (maks. 40%)\n· Po wygranym Starciu zyskuje w sumie 3 Zasoby E.G.O — po 1 Zasobie losowego Grzechu spośród najmniej posiadanych\n- Przy otrzymaniu obrażeń, które przełamałyby go, nie zostaje przełamany i usuwa dany Próg Przełamania; następnie w następnej turze zyskuje 2 Wzrostu Mocy Ataku (bez limitu na walkę)\n- Nie może się wycofać",
       "kr_sha256": "55d7afefe436903478204d0f039dda3000b7f9c28ea6afbc85881accd5eed9ad",
       "en_sha256": "859d76be6348e3f49f6054e32a4d1715be535aa73637eca0551083291173353d",
       "origin": "ai"
@@ -1057,13 +1057,13 @@
       "origin": "ai"
     },
     "dataList[id=MeursaultBuffWarderSecondPhase].summary": {
-      "pl": "- Podczas Starcia ze Strażnikiem Moc Starcia i obrażenia rosną\n- Nie zostaje oszołomiony; gdy żyją inni sojusznicy, nie ginie",
+      "pl": "- Podczas Starcia ze Strażnikiem Moc Starcia i obrażenia rosną\n- Nie zostaje przełamany; gdy żyją inni sojusznicy, nie ginie",
       "kr_sha256": "d013611fdc8c43b9f0c5ddfce34456ba2f0b6d6eaa70684b2d0d918d0371bbc7",
       "en_sha256": "eabe6f471a0c54ecb275775b4de778ef1a843b5429d03a660ae2ed6901de9038",
       "origin": "ai"
     },
     "dataList[id=MeursaultBuffWarderThirdPhase].desc": {
-      "pl": "- Jeżeli w tej walce przeżywa co najmniej 1 inny sojusznik, HP Meursaulta nie spada poniżej 1\n- Min. i Maks. Szybkość +3\n- Moc Końcowa +3, zadaje obrażenia +30%\n- Podczas Starcia z Kapłanem:\n· Zadaje obrażenia +(procent utraconego HP na sobie)% (maks. 90%)\n· Po wygranym Starciu odzyskuje 8 Poczytalności\n· Po wygranym Starciu zyskuje w sumie 5 Zasobów E.G.O — po 1 Zasobie losowego Grzechu spośród najmniej posiadanych\n- Przy otrzymaniu obrażeń, które oszołomiłyby go, nie zostaje oszołomiony i usuwa dany Próg Oszołomienia; następnie w następnej turze zyskuje 3 Wzrostu Mocy Ataku (bez limitu na walkę)\n- Nie może się wycofać",
+      "pl": "- Jeżeli w tej walce przeżywa co najmniej 1 inny sojusznik, HP Meursaulta nie spada poniżej 1\n- Min. i Maks. Szybkość +3\n- Moc Końcowa +3, zadaje obrażenia +30%\n- Podczas Starcia z Kapłanem:\n· Zadaje obrażenia +(procent utraconego HP na sobie)% (maks. 90%)\n· Po wygranym Starciu odzyskuje 8 Poczytalności\n· Po wygranym Starciu zyskuje w sumie 5 Zasobów E.G.O — po 1 Zasobie losowego Grzechu spośród najmniej posiadanych\n- Przy otrzymaniu obrażeń, które przełamałyby go, nie zostaje przełamany i usuwa dany Próg Przełamania; następnie w następnej turze zyskuje 3 Wzrostu Mocy Ataku (bez limitu na walkę)\n- Nie może się wycofać",
       "kr_sha256": "6c95a75a0a64482e5758e52b7c463435f5e570a506361ab91e90f23aa020aa1b",
       "en_sha256": "bba23dc5daced7e4042bc15b9fa9a821cdbdd1ac29d3edafc9f9122f09ef8a7d",
       "origin": "ai"
@@ -1081,7 +1081,7 @@
       "origin": "ai"
     },
     "dataList[id=MeursaultBuffWarderThirdPhase].summary": {
-      "pl": "- Podczas Starcia z Kapłanem Moc Starcia i obrażenia rosną\n- Nie zostaje oszołomiony; gdy żyją inni sojusznicy, nie ginie",
+      "pl": "- Podczas Starcia z Kapłanem Moc Starcia i obrażenia rosną\n- Nie zostaje przełamany; gdy żyją inni sojusznicy, nie ginie",
       "kr_sha256": "8257ba516b0504234b24a79b96045421b105b9a7892f762e6fa524f440c0717f",
       "en_sha256": "92308a1cd054100a4bb6864d1989d9ebec3a540d6444f617492627d6bb79f781",
       "origin": "ai"
@@ -1099,7 +1099,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrainingNailSecondPhase].desc": {
-      "pl": "- Maks. ładunków: 9\n- Na początku tury, jeżeli jednostka posiada ten efekt, zmienia się w stan <color=#ff6000><mark=#ff000040><b><u>Oszołomienia</u></b></mark></color>\n· Po wywołaniu tego efektu znika na koniec tury\n· Jeżeli posiada Tętnienie, nie zostaje nim oszołomiony i znika na koniec tej tury",
+      "pl": "- Maks. ładunków: 9\n- Na początku tury, jeżeli jednostka posiada ten efekt, zmienia się w stan <color=#ff6000><mark=#ff000040><b><u>Przełamania</u></b></mark></color>\n· Po wywołaniu tego efektu znika na koniec tury\n· Jeżeli posiada Tętnienie, nie zostaje nim przełamany i znika na koniec tej tury",
       "kr_sha256": "0b141a47a90354f438fcf34a76c3b907809ed5fc4a3761283edb533bbcd90f9f",
       "en_sha256": "cca40aa95a977bf823e6024bc13defb010a01d56cd8b740de3cc29069412973e",
       "origin": "ai"
@@ -1117,13 +1117,13 @@
       "origin": "ai"
     },
     "dataList[id=RestrainingNailSecondPhase].summary": {
-      "pl": "Na początku tury zmienia się w stan Oszołomienia\nPosiadając Tętnienie, nie zostaje oszołomiony",
+      "pl": "Na początku tury zmienia się w stan Przełamania\nPosiadając Tętnienie, nie zostaje przełamany",
       "kr_sha256": "ef530053574c4a4f7eb20096ee39fea872e20bb4f21b221640b8942c4271d439",
       "en_sha256": "ff6a01925aee9262c245fb755a7597214e37c9edb75814546ec0bd436459c533",
       "origin": "ai"
     },
     "dataList[id=RestrainingNailThirdPhase].desc": {
-      "pl": "- Maks. ładunków: 9\n- Na początku tury, jeżeli jednostka posiada ten efekt, <color=#ff6000><mark=#ff000040><b><u>otrzymuje obrażenia stałe równe 50% obecnego HP</u></b></mark></color> i zmienia się w stan <color=#ff6000><mark=#ff000040><b><u>Oszołomienia</u></b></mark></color>\n· Po wywołaniu tego efektu znika na koniec tury\n· Jeżeli posiada Tętnienie, nie zostaje nim oszołomiony, otrzymywane obrażenia maleją o połowę, a efekt znika na koniec tej tury",
+      "pl": "- Maks. ładunków: 9\n- Na początku tury, jeżeli jednostka posiada ten efekt, <color=#ff6000><mark=#ff000040><b><u>otrzymuje obrażenia stałe równe 50% obecnego HP</u></b></mark></color> i zmienia się w stan <color=#ff6000><mark=#ff000040><b><u>Przełamania</u></b></mark></color>\n· Po wywołaniu tego efektu znika na koniec tury\n· Jeżeli posiada Tętnienie, nie zostaje nim przełamany, otrzymywane obrażenia maleją o połowę, a efekt znika na koniec tej tury",
       "kr_sha256": "e632cc0ee8640950fe58fca2f913810c58ee812b969490a834b4be20ef57b171",
       "en_sha256": "3ae69a5e6766ad740dd5e9301da1b51b67b8965f7a8f58329694b37165c8ac5e",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrainingNailThirdPhase].summary": {
-      "pl": "Na początku tury otrzymuje obrażenia stałe i zmienia się w stan Oszołomienia\nPosiadając Tętnienie, nie zostaje oszołomiony i otrzymuje tylko połowę obrażeń",
+      "pl": "Na początku tury otrzymuje obrażenia stałe i zmienia się w stan Przełamania\nPosiadając Tętnienie, nie zostaje przełamany i otrzymuje tylko połowę obrażeń",
       "kr_sha256": "08add6892e211e4f46fdb1f6dce4712b4832e8a662587d379f33d30fad1253a2",
       "en_sha256": "1e568df15196810edbf2a0fc626d7295a27aaaa8843b227d46a11e22ffadb56a",
       "origin": "ai"
@@ -1219,19 +1219,19 @@
       "origin": "ai"
     },
     "dataList[id=VibrationFocusing].desc": {
-      "pl": "- Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Lenistwa równe (60 + suma Siły Ładunku lub Specjalnego Ładunku atakującego x 8)% Siły Wstrząsu\ni traci 1 Licznika (maks. 120%)\n· Gdy Wyładowanie Wstrząsu wywołują Umiejętności lub umiejętności pasywne jednostek z Le Noir, ten efekt nie zmniejsza Licznika\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Oszołomienia o Siłę tego efektu\n- Na koniec tury traci 1 Licznika\n(Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Siłę i Licznik Wstrząsu)",
+      "pl": "- Przy Wyładowaniu Drżenia otrzymuje obrażenia Lenistwa równe (60 + suma Siły Ładunku lub Specjalnego Ładunku atakującego x 8)% Siły Drżenia\ni traci 1 Licznika (maks. 120%)\n· Gdy Wyładowanie Drżenia wywołują Umiejętności lub umiejętności pasywne jednostek z Le Noir, ten efekt nie zmniejsza Licznika\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Drżenia podnosi Próg Przełamania o Siłę tego efektu\n- Na koniec tury traci 1 Licznika\n(Podlega w ten sam sposób efektom zwiększającym lub zmniejszającym Siłę i Licznik Drżenia)",
       "kr_sha256": "405b8030d0b4055842953f1fa9e2aaab3822426b65b122e84586835acee13626",
       "en_sha256": "79a0a0d8d9b013271a353f5f977de99be535a8505453201739780fbc50c64313",
       "origin": "ai"
     },
     "dataList[id=VibrationFocusing].name": {
-      "pl": "Wstrząs - Zachowanie",
+      "pl": "Drżenie - Zachowanie",
       "kr_sha256": "de71d5b5021fa81816e62a680be8ec607b251205ca1d92c9d7e25f5bf7eed68e",
       "en_sha256": "efe31d2668631cdeb8e774c155e5da71d59253e65b3b2439caa067c60525df9c",
       "origin": "ai"
     },
     "dataList[id=VibrationFocusing].summary": {
-      "pl": "Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Lenistwa\nPrzy trafieniu Umiejętnościami z Wyładowaniem Wstrząsu podnosi Próg Oszołomienia",
+      "pl": "Przy Wyładowaniu Drżenia otrzymuje obrażenia Lenistwa\nPrzy trafieniu Umiejętnościami z Wyładowaniem Drżenia podnosi Próg Przełamania",
       "kr_sha256": "5df5760279fbafc4689085a49b7716bec0aa074a87c91220c3eaa7e9b500486f",
       "en_sha256": "3605c18c8f3d3a5f1be520a208ea2633c0e0a50c556487247262483573f0fc3b",
       "origin": "ai"

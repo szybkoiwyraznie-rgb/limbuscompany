@@ -1,0 +1,224 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Według Vergiliusa…",
+      "kr_sha256": "80f23167e92a8f8922146c3c3503c121778bc02645022fbbaeb23bdc0f4127b3",
+      "en_sha256": "7fe860714ca3eaffed2d085c516d96e9b39bbea136822bff423e81237241677c"
+    },
+    "dataList[id=10].content": {
+      "pl": "No to… przełączam na tryb łodzi!",
+      "kr_sha256": "2ae84f315d84c342c11b87256aaf3fb7ed239cec17de6dd7ee4fa63cfc2c0eaa",
+      "en_sha256": "a5917f7880a850eafba27acf46b2001d3ce4a7668a3a61e79d348dd194b1c5f3"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ooooch?! Tak oto się przemienia!",
+      "kr_sha256": "fd7d5e2bea8f23447301806053c3502261bbe3fffbef9f9048babe557f0c41c2",
+      "en_sha256": "e3cf4ef0dfffdf79658ace2d8f6c418a65ceaacefe35e91bc82993805e056902"
+    },
+    "dataList[id=12].content": {
+      "pl": "Podziwiam tego, kto zaprojektował ten pojazd. Prawdę mówiąc, tylko o tym słyszałam, ale pierwszy raz widzę, jak to naprawdę działa…",
+      "kr_sha256": "11d7d202386b2f6c4f86a93bc59de9d1bc414ca97c1591ec66fd7e807041d0a6",
+      "en_sha256": "11f5988ebb766564fc60b5dbbebc05ccf2da97ea0542c723393f4bb18f42a6e7"
+    },
+    "dataList[id=13].content": {
+      "pl": "Pewnie jeśli tylko rdzeń pojazdu jest cały, można go przemienić także w inne formy.",
+      "kr_sha256": "5c9b63ac48bf5fbefac41dd972ce5876aa8aa07de3a1e1a5d75f613acb9f9eae",
+      "en_sha256": "867904932a614392cec04b2fd37c7fec3e55f3ff653f2adb3fce5a202c7d8fa5"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jak taki rdzeń w ogóle może istnieć? Naprawdę… brak mi słów, to po prostu niesamowite.",
+      "kr_sha256": "a8e24c8b3ad9ecd7a82e24790d46e05988492c9e3a472c6126da8f11c7644649",
+      "en_sha256": "c6da6f522501775e9f825ef3adfaa2a52c7113f8952caec9994869df785ef322"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tak, Faust jest niesamowita.",
+      "kr_sha256": "d92d99a702d6e01293f445f69c6932f752f63f4dc2aa34ee54bf78c23ea35c55",
+      "en_sha256": "c01a8ac291aec65725eb287b877399159d6f0843104ccd1591742f9ceddf428a"
+    },
+    "dataList[id=16].content": {
+      "pl": "No to… proszę wsiadać. Nad wodą wystarczy znowu przełączyć na łódź.",
+      "kr_sha256": "c766743b2fa7cc4b33a15549da7ce52fc5e10f864e4f346b0eb179b324ce557a",
+      "en_sha256": "e89c0a008e291fc4d1a4c00743fe0ef2c2e8a6e57db1c658a0c2028a1d8bf514"
+    },
+    "dataList[id=17].content": {
+      "pl": "I tak, w Mephistophelesie przemienionym w łódź, zaczęliśmy powoli posuwać się naprzód w rytm podnoszącej się wody.",
+      "kr_sha256": "00cb8e261f479f55a0cf1d72ce37ecf44d508832297dc3a2d52987a07f6a6652",
+      "en_sha256": "8ae58ab83a6da0691a387138ffb2bcb34aacbb215b48c1d9cf95c53ef760078d"
+    },
+    "dataList[id=18].content": {
+      "pl": "Sprawa z Ishmael wciąż nie była rozwiązana i nie wiedziałem, co z tym dalej zrobić…",
+      "kr_sha256": "f4337b757468113ae74bb6a0e02ac102f90cff914064092d293b45ca65763a2f",
+      "en_sha256": "645abb5d270975d54d34f287a5bab4788ad9b28261517b0182e14ec4d0b06665"
+    },
+    "dataList[id=19].content": {
+      "pl": "…ale na razie paru Grzeszników próbuje się nią zajmować, więc w tym czasie muszę wymyślić coś więcej.",
+      "kr_sha256": "3ba77770d6ecbbc98f2b492ef890c1b88655ff70bcba5b979c8cbfca5056a73b",
+      "en_sha256": "38483e1fa44484a4a06283a796a782eb348a7574edb55f0344bb58503f80adb1"
+    },
+    "dataList[id=1].content": {
+      "pl": "…ludzie ze stoczni zbierają pieniądze, żeby wrócić do Zaułków V Corp., gdzie kiedyś założyli swoje biuro Fikserów.",
+      "kr_sha256": "af04254adaff8f4e78892b092875580a0b7e2f91f6e715b24e7ba1b011816589",
+      "en_sha256": "b53c66b6cce324378eb23d457b47dac08aae52bcb89dc5fa6a2bfd5dbbdad668"
+    },
+    "dataList[id=20].content": {
+      "pl": "Bo może, kiedy wypłyniemy na Wielkie Jezioro, dowiem się czegoś nowego.",
+      "kr_sha256": "b8aa3814f083469dedaa3062ddd83c3123f49b0f059ebb21bc8448c780138ef7",
+      "en_sha256": "7e47574cd70522ed0b075a584a97a148ff73e0f1813f44e4760402aefdf8e4e9"
+    },
+    "dataList[id=21].content": {
+      "pl": "Hm, nieźle płynie.",
+      "kr_sha256": "cb29801e7dfdc3337c62c3ee1ea1e66c47ab5d60cc2dd5ba5ecb5e6833e74216",
+      "en_sha256": "81eba18315d21e3e9ff805037542822a0534e458b0e914b3ebf7560db92e55b8"
+    },
+    "dataList[id=22].content": {
+      "pl": "To co, możemy już brać kasę i iść coś zjeść na mieście?",
+      "kr_sha256": "3dd5bffb7cad1a9a6092042a240a8518b5cfd9f4acd291e134c7f997e697aa47",
+      "en_sha256": "95b6da5b1cc923228dc4d061f067c083e7d7ff0ef813841c3eac4147fa3c9d0c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Pieniądze już dostaliśmy. Jak tylko wykonaliśmy umowę, przyszedł Fikser-kurier ze Stowarzyszenia Devyat’ i od razu zapłacił resztę.",
+      "kr_sha256": "ab420844963aa9c62566b410aa58e0f2777787a3d72fd276bc4e2f16ccc2b52f",
+      "en_sha256": "543c540ff600a9e77ccc9e193b6b26750cadd2166e3ce8b0684d62a799d64471"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ooo~ To jednak niezła firma była z tych klientów, co?",
+      "kr_sha256": "75f37e34cca77dc4b90a0a8bad295e7ed438f2370234d9c25e4a9e994d132974",
+      "en_sha256": "a53044322b9dac1f022b3b8d69704b71deb022fef457181e50bfe01c88e9d667"
+    },
+    "dataList[id=25].content": {
+      "pl": "Khaa~ Pięknie! Zarobiliśmy kupę forsy, to może dziś dla odmiany zamiast <size=110%>śmiecio</size>krabów wieprzowinka? Boczek z grilla?",
+      "kr_sha256": "32e0b400349893b957e59c2c136037ccc14b131865b9d2f8d926ffd06f085f52",
+      "en_sha256": "237d2cf3dc5bcbb2cec1d780aec2aae59396a0ce522aeaeee86a2cb053b455c9"
+    },
+    "dataList[id=26].content": {
+      "pl": "Jasne, szefowo.",
+      "kr_sha256": "53b1bbf80093b55820dc3a29b84675fa4c83c09a6d08093c30ac08f976daceef",
+      "en_sha256": "3219426658b33cbed1da4dd9b75541c3e519f8a7b631f9ef37f731e68b1f0508"
+    },
+    "dataList[id=27].content": {
+      "pl": "Hahaha! …Ale, ale, Mika.",
+      "kr_sha256": "a3984677d6d1b958e8590de7796f434b696b9d919cef1c0b2c1789d983fff870",
+      "en_sha256": "00d62e967e9f43b0380114bcbf541407d5668b38b6320cfaed6c9e192633e3c5"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tak?",
+      "kr_sha256": "e90774397330b356f02b6151396edc31d5a7be718de0c4a01f9a2248aa98da3f",
+      "en_sha256": "b8b7cfdf4758ef90476310dd4bffc7be69cdefdf57c1b98935a2fdc474fab753"
+    },
+    "dataList[id=29].content": {
+      "pl": "Czy na liście przeróbek… był też tryb zanurzenia?",
+      "kr_sha256": "e1ed9ce80b45c71e60a9978b7e81c3b0411d7bd747990fbb7c7de5c5a7667c3e",
+      "en_sha256": "ccfac0930a6ca1b8fb62ba907db6e3c91fb5fa1c520b5169e079f20e5625d1a3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Najwyraźniej po tym, jak raz przeżyli awarię pociągu Warp W Corp., uznali, że lepiej już podróżować samochodem.",
+      "kr_sha256": "2c8b1dd3320838a475c2bb1f95d67b682e8881f36ab77645de6f95d2fb952aa7",
+      "en_sha256": "e1984a26c528f55b5ea359e35b800339ebc4374383150a5ab66457c1f11fbde5"
+    },
+    "dataList[id=30].content": {
+      "pl": "Skąd… niby?",
+      "kr_sha256": "8ca769d5dfaf57cefb39f3fd07ee9c287d287cb936be07d19f5f0944c944b46d",
+      "en_sha256": "6d43e74b8719c1f6d0815178efb582c20886ef36429d4e87293f6015fd8938fc"
+    },
+    "dataList[id=31].content": {
+      "pl": "Chyba się przechyla…",
+      "kr_sha256": "8c80ee8a239b959f6e8aaaaf42d9413168420134c2787c0b33118d2b6569aa27",
+      "en_sha256": "047d10bd0db9be6f3d7821b5b9452ce4efb823711509e1247fecc1ca8e2bb07c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ej! Wylewać wodę, szybko!",
+      "kr_sha256": "23d6a933b612b723606d210c657f97079003cd376c04ca546b2cac9bfe7b7066",
+      "en_sha256": "5454aedb2b65fd5531be7a0ef533e8e01d0d477bcdfce68137dfd3d4f4dad34d"
+    },
+    "dataList[id=33].content": {
+      "pl": "Wiadra! Gdzie są wiadra?!",
+      "kr_sha256": "db2405222e10837c85c332c1cbb7e0c14a4879c9adfe4e3f0f5b09f96d9c77c7",
+      "en_sha256": "7f54edcad4517bc07dac786311a9dfb752eed136e45aa600b0b62a205acf18af"
+    },
+    "dataList[id=34].content": {
+      "pl": "Znalazłem dziurę! Tutaj…",
+      "kr_sha256": "02263ca18d1a77c60d4b8066dfa4a6bf130a9ec998265fa3e2ff8dd36b56ccad",
+      "en_sha256": "5221b457d432051109658f96ccc5939e844f79aeab0da60dbc12c6d2a8ff07b8"
+    },
+    "dataList[id=35].content": {
+      "pl": "C.Y.R.K.",
+      "kr_sha256": "87f8b72949a503cec300c400e5f08d54e0d230c791687e899381e1fbc6ea5115",
+      "en_sha256": "80d06dc16bad6ead0526504d7440e6cde073d2d0821533cfaeea5ead302f168f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ruszamy. Bul-bul.",
+      "kr_sha256": "81237cc920a8401ca0ad6bb72bd13efb37929da4a5220770dd6edc6b5a050bff",
+      "en_sha256": "7ed54c65948db5f16212834a624a504ecd645af2509d469b5e6bb01cc616d355"
+    },
+    "dataList[id=37].content": {
+      "pl": "Haa…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "39a8bc2215c28e4d3b1a8fe31b2633fa5083b00e498a8649b24d097629bacd77"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Przyniosę szalupę ratunkową.",
+      "kr_sha256": "ba7840c859e0267b0eef7f08518b19b3e25bbc81998be3db154db798f53b4957",
+      "en_sha256": "f425cf89943be6d98a80ae17217123b03ef3d847d9c6cc5c84f03be7ae4d1f1f"
+    },
+    "dataList[id=39].content": {
+      "pl": "Trzeba się będzie szykować do płacenia kary umownej…",
+      "kr_sha256": "6652be71d28cd220b2a6494592a4357d60215c70cd929dc096b21fb7ac8bb41b",
+      "en_sha256": "509f3c61670d97c9d5df92da7de5d222c2e3f658e0e1b51837a7c483915cfa73"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Zastanawiałem się, czy nie powinienem im powiedzieć tego, czego dowiedziałem się z Tożsamości, ale uznałem, że może lepiej, żeby nie wiedzieli, i postanowiłem siedzieć cicho.",
+      "kr_sha256": "94d0f5c725705e158383c26389b032de0ab0548e14d4aa3f4b560381c5d0eadd",
+      "en_sha256": "23a653a862b523ee0fe8a029e29061de9150cd8768dd37fa84e9be56fac957fc"
+    },
+    "dataList[id=40].content": {
+      "pl": "Haha… No to dupa blada.",
+      "kr_sha256": "cc573bd8685addaaaf06f288a03f4f01bdeff0456d7531736b16e7042fbbaaf3",
+      "en_sha256": "ff6bce3e8c2032d1a5937d1fe889bf28f9f8edbfc19e5fc0cb8f2f225a6f9216"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Jakoś wylaliśmy wodę, a dzięki temu, że Charon wiosłowała…",
+      "kr_sha256": "979746536447a9f4bd8c0aa18a4be8e449ceb6648baef8650a8cd390256db9f5",
+      "en_sha256": "aadc4173f8d0f83126c7bc533fc25724f2392e6d7b4e89e30b72d02ba18503c1"
+    },
+    "dataList[id=44].content": {
+      "pl": "…szczęśliwie wróciliśmy do stoczni, gdzie jeszcze raz nas naprawiono, i mogliśmy wypłynąć…",
+      "kr_sha256": "8e6266550808c8bc5ad0254d15c80f2ea804ab058847364dffa6371455898e5f",
+      "en_sha256": "83d917080240a21e03a41a7b1bdec1074f0b20f838a2b0dc120dcf708a080f16"
+    },
+    "dataList[id=45].content": {
+      "pl": "…i tak, jakoś tam, wyruszyliśmy wreszcie na prawdziwy rejs ku Wielkiemu Jezioru…",
+      "kr_sha256": "c9607789375df76d3662eb56dcd7d35b1a868a2396e25545cae6b5d77cdbf683",
+      "en_sha256": "1737718e0e406275952aac1a2b291e63a35b26ae5240d2489b9bc07e0f386726"
+    },
+    "dataList[id=4].content": {
+      "pl": "…A może po prostu bałem się, że moje słowa znów przyniosą coś złego.",
+      "kr_sha256": "0ba40fc73175a1dd89fe9a6ce5796b11b70be2d5b32a30eddb828826f04240b0",
+      "en_sha256": "ca7c7eeae4acf3f6d9d472860e4a1df2e5469193899fe8dcec96d71e6773335a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tak jak z Ishmael.",
+      "kr_sha256": "9cbbf7899202ca235916db1a8503d8be97dc916b870a7ae9ab88e8bc4fc40537",
+      "en_sha256": "c90d5b6c114c6c27692f5e3ed43629b9a5482b0cb458a1fb0875ced6a2297cf7"
+    },
+    "dataList[id=6].content": {
+      "pl": "No… odpalaj…",
+      "kr_sha256": "4e6ee31cf3ee92405dbd15564c80ee9a03df79e42bb4c1b554ad9d1f12138e0b",
+      "en_sha256": "056782bd2f3d8e9d8fd5e123cf81b20303f6f52493e6e450550e3a33252c66b7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ooo~! Odpalił, odpalił!",
+      "kr_sha256": "578b8d0717f2b500db6900770d10c6cfc10904ae40bd14c27a5dc259699fef1e",
+      "en_sha256": "c1050bcbb3320fefe7f3754f4305699029d5a42d196bc25deb777ecc8816bbed"
+    },
+    "dataList[id=8].content": {
+      "pl": "Uff… No i gotowe.",
+      "kr_sha256": "5145b65949ac1dfc961ab55305e0239411abc365e8f1318da8847a6f2c5b8dc7",
+      "en_sha256": "b51e604ec6e70ac1b2d070d77f5ca767bcec7b221b24efbae963cd62c9fd8ea7"
+    },
+    "dataList[id=9].content": {
+      "pl": "W samą porę… przypływ. Mogą państwo ruszać.",
+      "kr_sha256": "1cb88d0d396771e1d3f8acbb747cda0dc47a7cbc8377cc303d0cd4a768a8a9db",
+      "en_sha256": "085d15273a7b73c2b9f51f0adb03ecfd10e67f9ff743de6a74f90fe654209d09"
+    }
+  }
+}

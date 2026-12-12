@@ -1,0 +1,144 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kłopot. Inne miejsca mniejsza z tym, ale jeśli zaatakują tamto, będziemy mieli spore problemy…",
+      "kr_sha256": "9d1ae6b695623cb19a204d574e6afb384f52d510194aaf28dc27c6ee09e3beb5",
+      "en_sha256": "5d0174971fac9722dba8c9d486d814ede60012c566691b64c3f6499e06ac32a4"
+    },
+    "dataList[id=10].content": {
+      "pl": "Zostawiła nawet włączony komputer… Gdzie ona poszła…",
+      "kr_sha256": "60e9cc2a6c42cb7a59cf40551e6f0b87a921dd0e9af5a725648a24ba7cda36e1",
+      "en_sha256": "3116094b9d5c8333c5fc2d9172b052658cdcb5935f61798b166df97e970a4722"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ach… właściwie pani Shrenne…",
+      "kr_sha256": "03e5fb74397636e6249b41a01a1b3be93a4dc0c1f7b5fd973da804c7416d8447",
+      "en_sha256": "c91b6d6cba9c30a4774e02fe173431cc3aa41f422de73cc2583c9e42969e04db"
+    },
+    "dataList[id=12].content": {
+      "pl": "Dobrze, poszukamy jej. A ty się ewakuuj.",
+      "kr_sha256": "2ca54ab6d7fa44305a4b494b464845af116afaa7e252801608e156be7241f9c1",
+      "en_sha256": "80fac9ede0a190ec3d7395d81f366a99fc7461f93abb03395a396e515f12ebc2"
+    },
+    "dataList[id=13].content": {
+      "pl": "Dziękuję.",
+      "kr_sha256": "e951aae21fa2384a611eed2a1d42748cae6cf497908e3b499a14eab036f868d5",
+      "en_sha256": "8569efc4ed5a6273140c2b6ec0ab8d99f4398210808fbb7c0cbbae4fbcc21350"
+    },
+    "dataList[id=14].content": {
+      "pl": "No więc. Wtyczka terrorystów, ta cała Shrenne, została wyeliminowana, ale w środku panuje zamęt, a jej komputer jest włączony.",
+      "kr_sha256": "e0dc22f99e0337084b1b5365ed6e887fd687a93e8a27c901af759213e7a7a8a5",
+      "en_sha256": "d847d605f3c28e8fc6146a304d7f3404e4b5927ea7c7e2afce4bfe776ca04d76"
+    },
+    "dataList[id=15].content": {
+      "pl": "Pełna przewaga taktyczna. I to bez żadnych strat sił.",
+      "kr_sha256": "acee5f20e1108ebe16de1920de797fddca6990a19e5affacd6dbb7a96d8d62ba",
+      "en_sha256": "4826832e8daea0c34822d4f6da121a4edd74ad8ec51bb68668b7cbfbda472d4d"
+    },
+    "dataList[id=16].content": {
+      "pl": "Może z dumy Outis mówiła z dużo większym niż zwykle przejęciem… ale chyba nikt nie zwrócił na to uwagi.",
+      "kr_sha256": "5d48b98c4de7c35bee49de5f24a9179ebd9c615d7e6aa5e4c0fcc772a6f3988a",
+      "en_sha256": "7786a763bf07f6165402b8b064795a5888fc2ff2d6a0e78aa264c18a4ea5cf45"
+    },
+    "dataList[id=17].content": {
+      "pl": "Komputer tej Shrenne… hasło brzmiało “tesknieZaPaniaRan”, tak?",
+      "kr_sha256": "775f21b9fefbcd36cc190fb7d081a9b157e20a09778925f570fc89fe9c019174",
+      "en_sha256": "48234cc78476255f5c035d94e6fe7b273e48d13b0bf74302f0ee7b9b49276b67"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Mówili też, że zażyle korespondowała z tą Ran…>",
+      "kr_sha256": "2d62f4c4903682dde254c9155675a11603437dc4acc5392b72a9afd0e20dcce3",
+      "en_sha256": "4eeac3c4f26c1e36d48d9f8080c996b277161e1b8696a27269e0b6a02549ddc2"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Jak dobrze pójdzie, znajdziemy w komputerze choćby jakiś niewysłany mail.>",
+      "kr_sha256": "2d5f50e112cd3532ebdc85805335d952587e07814632108a22e5e297e76625bb",
+      "en_sha256": "c14074c9d580325671d80fb2993b1cddcec461cefa76ea5b99c1f93456678f88"
+    },
+    "dataList[id=1].content": {
+      "pl": "Panie dyrektorze, pilne wezwanie od członka zarządu, pana Alfonsa.",
+      "kr_sha256": "eb9e168befd22f71587c5b00ca573e0508488fdd95623da482fd87a189b3f3a8",
+      "en_sha256": "3e100ca7b73f20cdf4f06a250eb412bf8f1ad522daee80130013764763c081de"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Może dowiemy się, do czego dąży ten cały Sojusz Wyzwolenia Techniki.>",
+      "kr_sha256": "f9deee1116b10be2214864f44db1005ff53388b224b02faa5ed2e1d0e1d83434",
+      "en_sha256": "1b72c18a5df309f3b0214da47a2a6c66287a9de17eb51652317bcb5a855e624d"
+    },
+    "dataList[id=21].content": {
+      "pl": "W lot pan pojmuje. Zaskakująco… nie, jak zawsze… oto mój Kierownik.",
+      "kr_sha256": "7d27d1862da8fbfb0d9a920fb6b6b4a15e5510b4ce53001c5c33aaba379f3119",
+      "en_sha256": "901dfba0e10c36583e08096eb5aa5a254a45686456ca20f837aec2166fecc8db"
+    },
+    "dataList[id=22].content": {
+      "pl": "Dobra, dobra, problem w tym, jak się tam po cichu wśliznąć i wrócić… Kto z nas zrobi to z kamienną twarzą, nie budząc podejrzeń…",
+      "kr_sha256": "18b4bc7d5932b6ecd6407353f52b790c6fe439cf95f36f7f61fd90c4985d8eb8",
+      "en_sha256": "0b5d5acee301d6f5e7331690f7f4bdeb308660b6451abf708df59afc6f6864c9"
+    },
+    "dataList[id=23].content": {
+      "pl": "<Grzesznik, który nie budzi podejrzeń i zawsze ma pokerową twarz…>",
+      "kr_sha256": "bb80a9405ffbbd757148f5579e3396de4722ca0abb70dec67278cc46fc7d1b4c",
+      "en_sha256": "fea159da13d9f90404aecea7edd0d4a3ea88997912d21b89a1bf4d60d91247fb"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jeśli powierzysz to mojej skromnej osobie, tym razem z pewnością…!",
+      "kr_sha256": "67de98be56af0d7a3a70a752b8c5182fa8ef42178c901c7c175ffce8e89f71fb",
+      "en_sha256": "fd970fc9e61a1351aec3ece10a6b0c3f570b11d78b4977fa8909b99d220821c9"
+    },
+    "dataList[id=25].content": {
+      "pl": "<Meursault! Dasz radę?>",
+      "kr_sha256": "3b247310175d13417dcd80d15361c8b4a22a2e0e6591fa5feb0520599a1f917e",
+      "en_sha256": "6e1eb2917c37396fd45677031e1aed7c6b79f937bc6a879810108b6d68cc7567"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Jeśli jest takie polecenie.",
+      "kr_sha256": "56b34f5e802f76f12d0ce8c9b0124209c20d0f4f9f01237cec7e6dccfa4f8f3e",
+      "en_sha256": "656334d8a45c53d68af1d8d61d863808a8d21ef9820104d39efd0c2e0b95aa3d"
+    },
+    "dataList[id=27].content": {
+      "pl": "<Tak, proszę cię.>",
+      "kr_sha256": "beedf6cfc2b16abf9a7b10c717900819a78502aa043a083084271ab5febaf69a",
+      "en_sha256": "3e18525944d48aec0e1e1759166dc01b879717deda688e430646673d0137b113"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ach… oberwie mi się. Samjo, nie mógłbyś odebrać za mnie?",
+      "kr_sha256": "18e5af9c7af35859518f035bf0adc8d3c2e589a161b2db175153e89ef24078dd",
+      "en_sha256": "65d873c524688bf56f9c1e7f976e3df79ea18de33d31dc0f427ba75e99325021"
+    },
+    "dataList[id=3].content": {
+      "pl": "Już to robię, ale cierpliwość pana Alfonsa wisi na włosku.",
+      "kr_sha256": "f8bfc86a40ddf7f2ed506562f543d2fa3cd6a12a6ace1461ee2387fe4d5720b7",
+      "en_sha256": "e8ffeaca9c8c5308afc7f4cc39508a74cbad43489c4713e81318e1b77b6933b3"
+    },
+    "dataList[id=4].content": {
+      "pl": "Uff… nie ma rady. Przepraszam państwa na moment.",
+      "kr_sha256": "be61426dd4828cb49952220659a0c8169ef7b92f51c9432341884c98c46b4802",
+      "en_sha256": "5ff1ab0985de90c2404e8073d650b18576852dfa27c21b9b03d83c3828381e7f"
+    },
+    "dataList[id=5].content": {
+      "pl": "Gdy Dongrang się oddalił, po drugiej stronie korytarza dostrzegliśmy pracownika, który zamiast się ewakuować, kręcił się nerwowo w miejscu.",
+      "kr_sha256": "a9f85684386fb870ede7b49d5f0cbb11c2b7569dad5a7767e8c978f87376d9e4",
+      "en_sha256": "8c8aa581e9dc9f53496e6ff501e1c8d76e09e26fcbde89eee5e62b362f4c5fbd"
+    },
+    "dataList[id=6].content": {
+      "pl": "Proszę się dobrze przyjrzeć, Kierowniku. Jeśli w kryzysowej sytuacji widzi pan płotkę, która tak węszy dookoła…",
+      "kr_sha256": "d2939210a95ec9e76c882e137497c3c2d2a54670917e55db17aa074168d9f625",
+      "en_sha256": "90953aec5a96d9b6fdbad517eac38775fae58b3cd6d83e4588a9e8756d0d05f8"
+    },
+    "dataList[id=7].content": {
+      "pl": "to z dużym prawdopodobieństwem jest to ktoś, kto dostarczy przydatnych informacji. Mądrze jest to wykorzystać.",
+      "kr_sha256": "44bf312c045e79219573ce08d0adfaa94a3e69a7f1fa044d26899e69d486cc2f",
+      "en_sha256": "02797fd22c1244d84884f89f48f04bba4a7efa02e748f59e1fb781f0cb5204c9"
+    },
+    "dataList[id=8].content": {
+      "pl": "Hej, jesteśmy z firmy zewnętrznej, która przyszła opanować zamieszanie. Co się dzieje?",
+      "kr_sha256": "00ccaf21958dadae4ea7eddeceebfc97876d56cfa219c1bd55ef4ca3493f73fa",
+      "en_sha256": "0a239293df44751fbb2012666b8799b7c4cf3290e42da81d7db5d79b3ebf4a5f"
+    },
+    "dataList[id=9].content": {
+      "pl": "T-tylko że od dłuższego czasu nie widzę pani kierowniczki zespołu Shrenne. Muszę jej powiedzieć, żeby się szybko ewakuowała…",
+      "kr_sha256": "5e245cde7c94ba96ffe15eb8e6f5aa2f79a677fe1b9048e2c8f68c293e8d3878",
+      "en_sha256": "ea7d2d10bede1ab4793b196f4cbfa1f50b77a1b51f0f716538c38f029f2f922b"
+    }
+  }
+}

@@ -1,268 +1,224 @@
 {
   "entries": {
     "dataList[id=1050601].behaveDesc": {
-      "pl": "Kto wyjdzie na przód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "dce66c067ae9647c140df5365d51812dbaedb276bd646a5a7e7d075aa886b76f",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=1050601].failureDesc[#0]": {
-      "pl": "\"Cholera...\"\\n\\n\"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!\"\\n\\nPo morderczej walce {0} i Aeng-du zdołali powalić lub przegonić ludzi Kurokumo Clan. Lecz...\\n\\n\"... Ach.\"\\n\\nByć może Aeng-du nie wyzdrowiała jeszcze do końca. W wyniku starcia poniosła pewne obrażenia.\\n\\n{0} również zdaje się dostał kilka ciosów, osłaniając ranną Aeng-du.\\n\\n\"Przepraszam...\"\\n\\nAeng-du wymamrotała przez zaciśnięte zęby. W jej głosie brzmiała szczypta wstydu.",
+      "pl": "“Cholera…”\n\n“Co jest grane? Podobno wszyscy dali nogę!”\n\nPo zaciętej walce Grzesznikowi {0} i Aeng-du udało się powalić członków Klanu Kurokumo, ale…\n\n“…Kh.”\n\nMoże Aeng-du nie doszła jeszcze do siebie, bo nie zdołała uniknąć ran.\n\nOsłaniając ją, Grzesznik {0} też musiał przyjąć kilka ciosów.\n\n“Przepraszam…”\n\nPowiedziała Aeng-du, przygryzając wargę, jakby się wstydziła.",
       "kr_sha256": "8d98337a5bb2ce9c6a8d5002e3e6d769fbb4babe533dc09b8deba68b3eddf80f",
-      "en_sha256": "b2fae333b55434377468b1470a1f0cd41f3a591a4c54abd31cebd7330931ff73",
-      "origin": "ai"
+      "en_sha256": "b2fae333b55434377468b1470a1f0cd41f3a591a4c54abd31cebd7330931ff73"
     },
     "dataList[id=1050601].successDesc[#0]": {
-      "pl": "\"Cholera...\"\\n\\n\"Co się, u licha, stało?! Myślałem, że przegoniliśmy ich wszystkich!\"\\n\\nPo morderczej walce {0} i Aeng-du zdołali powalić lub przegonić ludzi Kurokumo Clan.\\n\\n\"... Dziękuję. Cieszę się, że mogliśmy im trochę pomóc.\"",
+      "pl": "“Cholera…”\n\n“Co jest grane? Podobno wszyscy dali nogę!”\n\nPo zaciętej walce Grzesznika {0} i Aeng-du członkowie Klanu Kurokumo padli albo uciekli.\n\n“…Dziękuję. Że pozwoliliście mi pomóc prostym ludziom.”\n\nAeng-du skłoniła się w podzięce.",
       "kr_sha256": "7b5d69efcbf0183e9d5b38ca4d2d97f349939f22ee977fa49072061906c8496f",
-      "en_sha256": "346125679eebfb3e5815309a90a903a2364be3d0a929330642ac5a4ba258f335",
-      "origin": "ai"
+      "en_sha256": "346125679eebfb3e5815309a90a903a2364be3d0a929330642ac5a4ba258f335"
     },
     "dataList[id=1050601].title": {
-      "pl": "Czarna Księga Wybór - Uratuj mieszkańców.",
+      "pl": "Czarna Księga: wybór - Uratować mieszkańców.",
       "kr_sha256": "f6aa86a33b89f28791896297c9b9543ad1da1111f31dd1f14fab57b1e1a80841",
-      "en_sha256": "f3ddde5e1d4391fd4490d614ecaa05122f64d14c44346ee24859638f7660fdf1",
-      "origin": "ai"
+      "en_sha256": "f3ddde5e1d4391fd4490d614ecaa05122f64d14c44346ee24859638f7660fdf1"
     },
     "dataList[id=1050603].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód i przemówi?",
+      "pl": "Kogo wysłać, żeby to powiedział?",
       "kr_sha256": "54e2e1af3a8a44ff83eab0aed9389b97da12a5d950c1f5bc836da2df8f00f6ca",
-      "en_sha256": "d60a97d92f83178bf67feb5aee8e08b645a801928058df9e118ae9a4d964b275",
-      "origin": "ai"
+      "en_sha256": "d60a97d92f83178bf67feb5aee8e08b645a801928058df9e118ae9a4d964b275"
     },
     "dataList[id=1050603].failureDesc[#0]": {
-      "pl": "\"... Ale psota z was, drodzy~\"\\n\\nMoże {0} zabrzmiał niezgrabnie, gdy wykręcił się, że pochodzi z Blade Lineage. Łuk brewy cywila drgnął przez ułamek sekundy, po czym wybuchnął śmiechem.\\n\\n\"Czemu mieliby kręcić się tu, na tej ulicy?\"\\n\\n\"Dokładnie, dokładnie. Poza tym po co mieliby pomagać nam, którzy przymykaliśmy na nich oko, gdy—\"\\n\\n\"No już! Ciii, pilnuj języka!\"\\n\\n\"Ach!\"\\n\\nPo tej wymianie, której kontekstu nikt z nas nie pojął, nagle otrząsnęli się, jakby spostrzegli, że wciąż stoimy tuż obok.\\n\\n\"N-no... Mimo wszystko dziękujemy za pomoc!\"\\n\\n\"Ale nawet w żartach takich rzeczy nie mówcie! Nigdy nie wiadomo, co może się stać...\"\\n\\nPo tych słowach mieszkańcy pośpiesznie oddalili się.\\n\\nNic z tego nie wyszło, poza gorszym nastrojem, co nie...",
+      "pl": "“…Żarty się was trzymają~”\n\nMoże Grzesznik {0} nie zabrzmiał zbyt przekonująco, bo słuchającemu mieszkańcowi drgnęła powieka, po czym wybuchnął śmiechem.\n\n“Przecież oni nie chodziliby teraz po takich ulicach.”\n\n“Racja, racja. A poza tym po co mieliby pomagać nam, co tylko udawaliśmy, że nic nie…”\n\n“Ej, język za zębami!”\n\n“Ojej!”\n\nPowiedzieli coś niezrozumiałego, po czym nagle, jakby się opamiętali, zakryli usta i spojrzeli na nas.\n\n“T-to… dziękujemy za pomoc!”\n\n“Za takie żarty można oberwać! Uważajcie…”\n\nZ tymi słowami mieszkańcy pospiesznie się oddalili.\n\nZepsuło nam to tylko humor…",
       "kr_sha256": "66a08f82c7df3958c520586fa594f8331d3113361e4b12fa01613a148a54a893",
-      "en_sha256": "ef78b65ded487d0d5fd51377fdc0e14b79bb5c5c484f1abff06f27a7c118c122",
-      "origin": "ai"
+      "en_sha256": "ef78b65ded487d0d5fd51377fdc0e14b79bb5c5c484f1abff06f27a7c118c122"
     },
     "dataList[id=1050603].successDesc[#0]": {
-      "pl": "\"Z-zasta— to znaczy—\"\\n\\nMieszkańcy w oka mgnieniu uklękli przed nami i kładli czoła ze stosowną czcią. Głosy drżą im, gdy błagają.\\n\\n\"Przepraszamy, bardzo przepraszamy!\"\\n\\n\"Zlitujcie się... Nie zabijajcie nas...!\"\\n\\n{0} w zamieszaniu próbuje przekonać ich, że nie mamy powodu ani zamiaru ich skrzywdzić; lecz nie chcą słuchać.\\n\\n\"Z-zabierzcie to, przynajmniej...\"\\n\\nPodnieśli dłonie z najgłębszą uszanowaniem. W dłoniach trzymali coś, co wyglądało jak księga.\\n\\nPrzyjrziawszy się jej bliżej, pojęliśmy, że wręczyli nam zapełnioną księgę rachunkową w czarnych okładkach.\\n\\n\"Przebaczcie nam! To wszystko, co mamy przy sobie...\"\\n\\nChoć próbowaliśmy postawić ich na nogi, strach zapuścił już korzenie w ziemi. Nie śmią nawet podnieść głów.\\n\\n...Nie pozostawało nam nic innego, niż zostawić ich, jak byli.",
+      "pl": "“R-R-Ro…”\n\nMieszkańcy w okamgnieniu padli plackiem na ziemię i drżąc, mówią:\n\n“Przepraszamy, przepraszamy!”\n\n“Błagam, darujcie mi życie…”\n\nGrzesznik {0} w zakłopotaniu zapewnia, że nie mamy złych zamiarów, ale oni nawet nie słuchają.\n\n“P-proszę, to…”\n\nZ uniżeniem złożyli dłonie i podsunęli nam coś do góry.\n\nGdy wzięliśmy tę książeczkę w czarnej oprawie i ją otworzyliśmy, okazała się czymś w rodzaju księgi z długimi zapiskami.\n\n“Przepraszamy! Nic więcej nie mamy do dania…”\n\nPróbujemy ich podnieść, ale chyba przesiąkli już strachem, bo za nic nie chcą unieść głów.\n\n…Nie pozostało nic innego, jak zostawić ich i iść dalej.",
       "kr_sha256": "a8c7544861319a82aca985570da8eba77f7694290876e5725573b3df3de9086b",
-      "en_sha256": "aeadae46ee36842bf3b0d0c0f5d1e7fd30b2af0c3b396ead5e1ab0596a3da1d8",
-      "origin": "ai"
+      "en_sha256": "aeadae46ee36842bf3b0d0c0f5d1e7fd30b2af0c3b396ead5e1ab0596a3da1d8"
     },
     "dataList[id=1050603].title": {
-      "pl": "Czarna Księga Wybór - Powiedz, że jesteście z Blade Lineage.",
+      "pl": "Czarna Księga: wybór - Powiedzieć, że jesteśmy z Rodu Ostrza.",
       "kr_sha256": "6d16c83c691398b3baed52bd96c31b79ee82df16122ee19f4aafa5e7da8a9578",
-      "en_sha256": "eb378f254a2725aeaab7e3d4852593d2c56a42621f99d88d861fad4c00a3e16c",
-      "origin": "ai"
+      "en_sha256": "eb378f254a2725aeaab7e3d4852593d2c56a42621f99d88d861fad4c00a3e16c"
     },
     "dataList[id=1050701].behaveDesc": {
-      "pl": "Kto podzieli się swoim zdaniem?",
+      "pl": "Kto wyrazi swoje zdanie?",
       "kr_sha256": "3389e7eb0ab11a4e84b230ad7385bf8f161e2927ff80e24f5201f65c55f87d66",
-      "en_sha256": "83b9fdcdce2b08bb6666518f2ade6e8fb6c71edc22fd668695b5f333ef817ac5",
-      "origin": "ai"
+      "en_sha256": "83b9fdcdce2b08bb6666518f2ade6e8fb6c71edc22fd668695b5f333ef817ac5"
     },
     "dataList[id=1050701].failureDesc[#0]": {
-      "pl": "\"Słusznie, słusznie!\"\\n\\nTen najgłośniejszy rechocze, unosząc kielich pełen alkoholu.\\n\\n\"Ale...\"\\n\\nNagle przestaje się śmiać. Potem, z przerażającą miną, mierzy wzrokiem {0}.\\n\\n\"Jakże to, samemu będąc wyznawcą sztuki wojennej, możesz oszukiwać samego siebie i odmawiać wyznania swoich prawdziwych przekonań? Czy cię nie hańbi?\"\\n\\n\"Daj spokój, stary! Znów chcesz przestraszyć przechodniów?\"\\n\\nDwaj kompanowie do picia wleką {0} do swojej stolika z rozbawioną miną.\\n\\n\"Pewnie urok potężnego, pojedynczego ciosu Kłucia był zbyt kuszący, by go odrzucić! Rozumiem, rozumiem!\"\\n\\n\"To czucie, gdy tępy przedmiot rozbija czaszkę... nie sposób się nim nasycić, co?\"\\n\\nDwaj dopingują {0} i nalewają mu pełne kielichy.",
+      "pl": "“Mądrze prawisz!”\n\nTen, który na samym przedzie wznosił kielich i podnosił głos, śmieje się rubasznie.\n\n“Jednak…”\n\nNagle urywa śmiech i mierzy Grzesznika {0} groźnym spojrzeniem.\n\n“Mówić coś, w co się nie wierzy - czyż to nie hańba dla wojownika?”\n\n“Ej, znowu ty swoje! Czemu straszysz przechodniów?”\n\nPozostali dwaj, w świetnym humorze, prowadzą Grzesznika {0} do stołu.\n\n“Ty też uważasz, że pchnięcie jest lepsze, co? Rozumiem!”\n\n“Frajdy z rozbijania czaszek tak łatwo się nie odpuszcza, nie?”\n\nObaj nalewali mu ze swojego dzbana i dodawali Grzesznikowi {0} otuchy.",
       "kr_sha256": "eed1c77fc9dc52011c9f3a544071c5775c3c38dc9ec6f9e466c15abb18e19baf",
-      "en_sha256": "70f27f3d27d8aea29d5af2d90d7e98227e3f487bd349506e0d3ad4e16ce2d5f9",
-      "origin": "ai"
+      "en_sha256": "70f27f3d27d8aea29d5af2d90d7e98227e3f487bd349506e0d3ad4e16ce2d5f9"
     },
     "dataList[id=1050701].successDesc[#0]": {
-      "pl": "\"Słusznie, słusznie!\"\\n\\nTen najgłośniejszy rechocze, unosząc kielich pełen alkoholu.\\n\\n\"Nie twierdzę, że inne metody są gorsze! Twierdzę jedynie, że miecz, broń z ostrzem, stworzony jest po to, by ciąć!\"\\n\\nPozostali dwaj skinęli głowami w niechętnej zgodzie.\\n\\n\"N-no, jeśli mówimy wyłącznie o ostrzu i samym ostrzu, to raczej...\"\\n\\n\"Chyba że odcięcie głowy niewiele różni się od rozbicia czaszki.\"\\n\\n\"Ha! Uratowałeś mi dzień, przyjacielu. Trzymaj, to dla ciebie!\"\\n\\nTen, kto głosił wyższość Cięcia, poklepuje cię po plecach i wsuwa ci coś w dłonie.",
+      "pl": "“Mądrze prawisz!”\n\nTen, który na samym przedzie wznosił kielich i podnosił głos, śmieje się rubasznie.\n\n“Nie gardzę innymi sposobami! Ale ostrze nosi się po to, żeby coś nim przeciąć!”\n\nPozostali dwaj kiwają głowami, jakby nie mieli wyjścia.\n\n“No, jak mówić tylko o samym ostrzu, to trudno…”\n\n“W sumie jak się utnie łeb, wyjdzie na to samo, co rozbicie czaszki.”\n\n“No! Humor mi dopisuje. Weź to!”\n\nTen, który wychwalał cięcie, poklepał nas po plecach i coś nam wręczył.",
       "kr_sha256": "9de09748392d8e058622b1932f447db0d5958d945926ceb27299a6422a399cbb",
-      "en_sha256": "595962e5c3f3f75f45107b99f651bdeaf6a10bcbda6514829f877b05ef8171f4",
-      "origin": "ai"
+      "en_sha256": "595962e5c3f3f75f45107b99f651bdeaf6a10bcbda6514829f877b05ef8171f4"
     },
     "dataList[id=1050701].title": {
-      "pl": "Zardzewiały Jelec - Posługiwać się mieczem to Ciąć nim",
+      "pl": "Zardzewiała Rękojeść: wybór - Sztuka miecza to cięcie",
       "kr_sha256": "1aff9f21a56923b9ec3844a0edab89d97ae7729749f65e51eed4f4cfb78981a6",
-      "en_sha256": "be314f55ba4ff8d1607eaa8a59a08914b7023175229cd1a1d355e72032d9fe7d",
-      "origin": "ai"
+      "en_sha256": "be314f55ba4ff8d1607eaa8a59a08914b7023175229cd1a1d355e72032d9fe7d"
     },
     "dataList[id=1050801].behaveDesc": {
-      "pl": "Kto dobywa miecza?",
+      "pl": "Kogo o to poprosić?",
       "kr_sha256": "57cca9fbf3dbcfcfc2208f7d1a02b344d3637c582418754913d6c66d16dc83e7",
-      "en_sha256": "0789b8a5f5086cdf523fbc2360b9613c4e62f9f8467568d7593f6a4adda1bb8a",
-      "origin": "ai"
+      "en_sha256": "0789b8a5f5086cdf523fbc2360b9613c4e62f9f8467568d7593f6a4adda1bb8a"
     },
     "dataList[id=1050801].failureDesc[#0]": {
-      "pl": "{0} dobył miecza.\\n\\n\"...!\"\\n\\nPo chwili łapania oddechu {0} wycią—\\n\\n—Nieważne. Nie zdołał dobyć ostrza, a zamiast tego upuścił je na podłogę.\\n\\n...Chyba trzymali miecz odwrotnie, rozcinając przy tym własną dłoń.\\n\\nRzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni {0}.",
+      "pl": "Grzesznik {0} wziął podany miecz.\n\n“…!”\n\nPo chwili, gdy uspokoił oddech, Grzesznik {0} w mgnieniu oka dobył miecza…\n\nto znaczy nie dobył, tylko upuścił go na ziemię.\n\n…Chyba trzymał pochwę odwrotnie i przyłożył dłoń do ostrza.\n\nGdy Grzesznik {0} tamował krwawienie, to coś gdzieś przepadło.",
       "kr_sha256": "368a40ea5ec55d4b4172a44132f687a4e10553ef172e3603ce9c1aeb3d97fb38",
-      "en_sha256": "84220e1b7fbba162de6c75898d4cd629ae83a407df16bb09d3ff3aeeeb1fa359",
-      "origin": "ai"
+      "en_sha256": "84220e1b7fbba162de6c75898d4cd629ae83a407df16bb09d3ff3aeeeb1fa359"
     },
     "dataList[id=1050801].successDesc[#0]": {
-      "pl": "{0} dobył miecza.\\n\\n\"...!\"\\n\\nPo chwili łapania oddechu {0} wyciągnął ostrze i w oka mgnieniu pociął rzecz przed nami.\\n\\nTa rzecz chichotała, znikając, jakby ta sytuacja jakoś ją rozbawiała...\\n\\nA po niej zostały jedynie odłamki ostrza.",
+      "pl": "Grzesznik {0} wziął podany miecz.\n\n“…!”\n\nPo chwili, gdy uspokoił oddech, Grzesznik {0} w mgnieniu oka dobył miecza i przeciął to, co miał przed sobą.\n\nTo coś zaśmiewało się w głos, jakby nie wiadomo co je bawiło, i zniknęło…\n\na na jego miejscu zostało tylko pokruszone ostrze.",
       "kr_sha256": "3bd45926660a499e9d44af29ed78b3ec4fe37a520a6e474c4cb4a2495a43b810",
-      "en_sha256": "00a78845b4b28338f65bdc277a1059dff3dad0457d3aae08c6f64b589ff228dd",
-      "origin": "ai"
+      "en_sha256": "00a78845b4b28338f65bdc277a1059dff3dad0457d3aae08c6f64b589ff228dd"
     },
     "dataList[id=1050801].title": {
-      "pl": "Połamane Ostrze Wybór - Wyciągnięcie miecza",
+      "pl": "Pokruszone Ostrze: wybór - postawa do dobycia miecza",
       "kr_sha256": "9bb03c1fbe2b708d2bc4e882cbf6caa701ff5a57406e8d2fe2ec77b373f36e1e",
-      "en_sha256": "ad3598a57929709c5ee1e506ce9c2b8ab32e7d531859fa4feea8a1b6a4f29b24",
-      "origin": "ai"
+      "en_sha256": "ad3598a57929709c5ee1e506ce9c2b8ab32e7d531859fa4feea8a1b6a4f29b24"
     },
     "dataList[id=1050802].behaveDesc": {
-      "pl": "Kto dobywa miecza?",
+      "pl": "Kogo o to poprosić?",
       "kr_sha256": "57cca9fbf3dbcfcfc2208f7d1a02b344d3637c582418754913d6c66d16dc83e7",
-      "en_sha256": "0789b8a5f5086cdf523fbc2360b9613c4e62f9f8467568d7593f6a4adda1bb8a",
-      "origin": "ai"
+      "en_sha256": "0789b8a5f5086cdf523fbc2360b9613c4e62f9f8467568d7593f6a4adda1bb8a"
     },
     "dataList[id=1050802].failureDesc[#0]": {
-      "pl": "{0} dobył miecza.\\n\\n\".......\"\\n\\n{0} ostrożnie i z gracją wycią—\\n\\n—Nieważne. Nie zdołał dobyć ostrza, a zamiast tego upuścił je na podłogę.\\n\\n...Chyba trzymali miecz odwrotnie, rozcinając przy tym własną dłoń.\\n\\nRzecz zniknęła, podczas gdy zajęci byliśmy tamowaniem krwi z dłoni {0}.",
+      "pl": "Grzesznik {0} wziął podany miecz.\n\n“…”\n\nGrzesznik {0} ostrożnie, płynnym ruchem dobył miecza…\n\nto znaczy nie dobył, tylko upuścił go na ziemię.\n\n…Chyba trzymał pochwę odwrotnie i przyłożył dłoń do ostrza.\n\nGdy Grzesznik {0} tamował krwawienie, to coś gdzieś przepadło.",
       "kr_sha256": "cc3510360f126a92e0851c40968e48674e09baa5636515fed127e3df9272ec6b",
-      "en_sha256": "c8461e5044d6e3a6bc6f21b5e94a1e409e872371a3f3cd89a0e6ed175c64e331",
-      "origin": "ai"
+      "en_sha256": "c8461e5044d6e3a6bc6f21b5e94a1e409e872371a3f3cd89a0e6ed175c64e331"
     },
     "dataList[id=1050802].successDesc[#0]": {
-      "pl": "{0} dobył miecza.\\n\\n\".......\"\\n\\n{0} z gracją dobył miecza, cisnął pochwą gdzie indziej, po czym delikatnie opuścił ostrze w dół, czubkiem ku ziemi.\\n\\nTa rzecz chichotała, znikając, jakby ta sytuacja jakoś ją rozbawiała...\\n\\nA po niej zostało jedynie złamane ostrze.",
+      "pl": "Grzesznik {0} wziął podany miecz.\n\n“…”\n\nGrzesznik {0} powoli dobył miecza, odrzucił pochwę na bok i opuścił ostrze ku ziemi.\n\nTo coś zaśmiewało się w głos, jakby nie wiadomo co je bawiło, i zniknęło…\n\na na jego miejscu zostało tylko złamane ostrze.",
       "kr_sha256": "6d99504c6525bc48658fad56880f0623d359547f4cbb8e4d52f2106ccf79b874",
-      "en_sha256": "fa7ff05703d429fdf32003a55b5c35fc5ffd8cbc3821e2bd6e37ed9a042dd4a7",
-      "origin": "ai"
+      "en_sha256": "fa7ff05703d429fdf32003a55b5c35fc5ffd8cbc3821e2bd6e37ed9a042dd4a7"
     },
     "dataList[id=1050802].title": {
-      "pl": "Złamane Ostrze Wybór - Opuszczenie miecza w dół",
+      "pl": "Złamane Ostrze: wybór - dobyć miecza i swobodnie go opuścić",
       "kr_sha256": "909e69dd6143ac39249dae30a8634619bc83291ce6094e796006c703d6ce4273",
-      "en_sha256": "7652cc0471e9f5f22ee0b9e93566168027e9f40fb2426eb8c159c909af4cb9c3",
-      "origin": "ai"
+      "en_sha256": "7652cc0471e9f5f22ee0b9e93566168027e9f40fb2426eb8c159c909af4cb9c3"
     },
     "dataList[id=1050901].behaveDesc": {
-      "pl": "Kto im odpowie?",
+      "pl": "Który Grzesznik im to powie?",
       "kr_sha256": "80acb28be010cc30b1cdb950cfa609f2f057a6cc832a8e126a80d02ffe4b64d7",
-      "en_sha256": "8962a7a0c993234d00b2374195fe72819f0ef5d812b5997e6ffe49330f6c1d16",
-      "origin": "ai"
+      "en_sha256": "8962a7a0c993234d00b2374195fe72819f0ef5d812b5997e6ffe49330f6c1d16"
     },
     "dataList[id=1050901].failureDesc[#0]": {
-      "pl": "\"Prawdziwe słowa.\"\\n\\nObaj kiwają głowami.\\n\\n\"Lecz nie przypuszczam, byś był mądry i zdatny na tyle, by wypowiadać taką mądrość z serca.\"\\n\\nObaj z niezręcznym uśmiechem odwrócili się i odeszli w swą stronę.\\n\\nPozostawiony sam, {0} opuścił lekko głowę ze zgaszoną miną.",
+      "pl": "“Słusznie prawisz.”\n\nObaj kiwają głowami.\n\n“Ale nie wyglądasz na kogoś, kogo stać na taką mędrczą obojętność.”\n\nUśmiechnęli się niezręcznie, odwrócili się i gdzieś odeszli.\n\nGrzesznik {0}, który został sam, lekko zwiesił głowę, jakby go to zabolało.",
       "kr_sha256": "b68337532ad835ae13688219d4f5d950cb09d0aae7a9953c8862e935ab5685eb",
-      "en_sha256": "d38de9c8e22355883a87435defb279e98733c75cbf36cd063e9f5b4e9b5e24d4",
-      "origin": "ai"
+      "en_sha256": "d38de9c8e22355883a87435defb279e98733c75cbf36cd063e9f5b4e9b5e24d4"
     },
     "dataList[id=1050901].successDesc[#0]": {
-      "pl": "\"Ha!\"\\n\\nMężczyzna z mieczem przy boku chichocze.\\n\\n\"Odpowiadasz mądrością na głupie pytanie. Takie rozważania mają niewielkie znaczenie w Mieście, to prawda.\"\\n\\nŚmieje się nieco głośniej, tym razem z zapałem, po czym odrywa z broni czerwoną kitę i wręcza ją.\\n\\n\"Podobała mi się twoja odpowiedź. Gdybyś miał się nieprzyjemnie zderzyć z ludźmi Blade Lineage, pokaż im tę kitę.\"\\n\\n\"Przyda ci się, ręczę.\"\\n\\nPo tych słowach pomachali dłońmi i oddalili się w inną stronę.",
+      "pl": "“Ha!”\n\nTen z mieczem parska śmiechem.\n\n“Mądra odpowiedź na głupie pytanie. W Mieście takie roztrząsania nie mogą mieć sensu.”\n\nZaśmiał się jeszcze, tym razem serdeczniej, po czym jednym szarpnięciem oderwał chwost od swojego miecza i nam go podał.\n\n“Spodobała mi się twoja odpowiedź. To prezent. Jeśli przyjdzie ci się zetrzeć z kimś z Rodu Ostrza, pokaż mu to.”\n\n“Tak czy inaczej, przyda się.”\n\nPo tych słowach pomachali nam i odeszli w inną stronę.",
       "kr_sha256": "94ae917924e658929fa92489514c22b4929218de30aef4039cb9df0b7fafa35c",
-      "en_sha256": "af974e36564095f17bd6335ae813842716499fcbdba677c696e0391b67ecc31d",
-      "origin": "ai"
+      "en_sha256": "af974e36564095f17bd6335ae813842716499fcbdba677c696e0391b67ecc31d"
     },
     "dataList[id=1050901].title": {
-      "pl": "Czerwona Kita Wybór - Drobna zdobycz",
+      "pl": "Czerwony Chwost: wybór - Gdzie drwa rąbią",
       "kr_sha256": "3de676dd3debce1b14682acd54cd9ea0fec1d8ca450b7397982d45900c4297e4",
-      "en_sha256": "914f24df7af612c44a82c84d10b7f0d1e09877f531d9029478f4f053612f3d36",
-      "origin": "ai"
+      "en_sha256": "914f24df7af612c44a82c84d10b7f0d1e09877f531d9029478f4f053612f3d36"
     },
     "dataList[id=1051001].behaveDesc": {
-      "pl": "Kto przemówi?",
+      "pl": "Który Grzesznik się wypowie?",
       "kr_sha256": "75aa4866488077fd7ee4c8c691ffdedbee46c18b6f4db54dc940a879edb8e05b",
-      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
-      "origin": "ai"
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280"
     },
     "dataList[id=1051001].failureDesc[#0]": {
-      "pl": "Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.\\n\\n'Gniew.'\\n\\nSłowo wisi chwilę, po czym bucha ogniem i gaśnie.\\n\\n...Może nie spodobała się nasza odpowiedź?",
+      "pl": "Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.\n\n‘Gniew’\n\nSłowo unosiło się przez chwilę, po czym buchnęło płomieniem i zniknęło.\n\n…Czyżby coś mu się nie spodobało?",
       "kr_sha256": "bf278c3ae4213782a281372a1c0ca909133422376ee82f39704c9d5e0c481d5a",
-      "en_sha256": "5d65d2a115c5b4984c72afba1c3207a762ec30e61da39ea33278ff86819b8e33",
-      "origin": "ai"
+      "en_sha256": "5d65d2a115c5b4984c72afba1c3207a762ec30e61da39ea33278ff86819b8e33"
     },
     "dataList[id=1051001].successDesc[#0]": {
-      "pl": "Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.\\n\\n'Radość.'\\n\\nSłowo wisi chwilę, po czym przybiera jakąś postać i spada na podłogę.\\n\\nZamieniło się w stary i wyświechtany bambusowy kapelusz.",
+      "pl": "Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.\n\n‘Radość’\n\nSłowo unosiło się przez chwilę, po czym przybrało jakiś kształt i z cichym stuknięciem spadło na ziemię.\n\nNa ziemi leżał stary, wytarty bambusowy kapelusz.",
       "kr_sha256": "54ffd8b981ebe88fe83113e5b2c57f2006d8c94e2310833f88ec0e94cd07fc8a",
-      "en_sha256": "8769144a731e024ce2060d58e95a16fc62a52a66c0e9230c02845a1f27d9c6d0",
-      "origin": "ai"
+      "en_sha256": "8769144a731e024ce2060d58e95a16fc62a52a66c0e9230c02845a1f27d9c6d0"
     },
     "dataList[id=1051001].title": {
-      "pl": "Wytarty Kapelusz Wybór - Ważne jest coś innego",
+      "pl": "Wytarty Kapelusz: wybór - Ważne jest coś innego",
       "kr_sha256": "3badcbd7affc78d9bb15b26e1c051aec9533737ab1a94f463bbc88a4f66598b6",
-      "en_sha256": "c079900af6d004f5e66f4b5bdc2ecff063f4038f3a170406253c6f609b1b1169",
-      "origin": "ai"
+      "en_sha256": "c079900af6d004f5e66f4b5bdc2ecff063f4038f3a170406253c6f609b1b1169"
     },
     "dataList[id=1051002].behaveDesc": {
-      "pl": "Kto przemówi?",
+      "pl": "Który Grzesznik się wypowie?",
       "kr_sha256": "75aa4866488077fd7ee4c8c691ffdedbee46c18b6f4db54dc940a879edb8e05b",
-      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
-      "origin": "ai"
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280"
     },
     "dataList[id=1051002].failureDesc[#0]": {
-      "pl": "Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.\\n\\n'Smutek.'\\n\\nSłowo wisi chwilę, po czym bucha ogniem i gaśnie.\\n\\n...Może nie spodobała się nasza odpowiedź?",
+      "pl": "Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.\n\n‘Smutek’\n\nSłowo unosiło się przez chwilę, po czym buchnęło płomieniem i zniknęło.\n\n…Czyżby coś mu się nie spodobało?",
       "kr_sha256": "e15327d190eb6afd0e710137806768de6fb8086da32848cb7e22176c4fedff1d",
-      "en_sha256": "385cae926cc7c857de663f29beb4e3afe51e746dab6b54d588cd0d9926b4bd94",
-      "origin": "ai"
+      "en_sha256": "385cae926cc7c857de663f29beb4e3afe51e746dab6b54d588cd0d9926b4bd94"
     },
     "dataList[id=1051002].successDesc[#0]": {
-      "pl": "Niebieskie litery powoli znikają, a na ich miejscu pojawia się nowe słowo.\\n\\n'Rozkosz.'\\n\\nSłowo wisi chwilę, po czym przybiera jakąś postać i spada na podłogę.\\n\\nZamieniło się w starą, wyświechtaną szatę dopo.",
+      "pl": "Niebieskie litery z wolna znikły, a w ich miejscu pojawiło się nowe słowo.\n\n‘Uciecha’\n\nSłowo unosiło się przez chwilę, po czym przybrało jakiś kształt i z cichym stuknięciem spadło na ziemię.\n\nNa ziemi leżała szata, która musiała przetrwać wiele lat.",
       "kr_sha256": "b8a4b61282554d5dc369c477b07c5fe2b0fc43fb5c65ab854c89b410a0e1da49",
-      "en_sha256": "55b5fe512f0560b23d1b63e60c71c2be38c8315634cad6728bfc26f6733dabcd",
-      "origin": "ai"
+      "en_sha256": "55b5fe512f0560b23d1b63e60c71c2be38c8315634cad6728bfc26f6733dabcd"
     },
     "dataList[id=1051002].title": {
-      "pl": "Stara Szata Dopo - Słuszne jest słuszne",
+      "pl": "Stara Szata: wybór - Słuszne jest słuszne",
       "kr_sha256": "3e98c98945b2f54db3663a175f33736567f06ea19a06ea9187643be6ba36f6a8",
-      "en_sha256": "407bffe28c8e52e078e27ba35ebaf8ae0d7d2d61bdd2945837c64daab8017462",
-      "origin": "ai"
+      "en_sha256": "407bffe28c8e52e078e27ba35ebaf8ae0d7d2d61bdd2945837c64daab8017462"
     },
     "dataList[id=91150201].behaveDesc": {
-      "pl": "Kto przemówi?",
+      "pl": "Który Grzesznik się wypowie?",
       "kr_sha256": "75aa4866488077fd7ee4c8c691ffdedbee46c18b6f4db54dc940a879edb8e05b",
-      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
-      "origin": "ai"
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280"
     },
     "dataList[id=91150201].failureDesc[#0]": {
-      "pl": "\"Król broni, co? Brzmi super, ale... chyba przesadziłeś z komplementami.\"\\n\\nTak... Prawie jakby twoje serce w tym nie uczestniczyło.\\n\\n\"No tak, czy naprawdę musiałeś też okrzykiwać go królem?\"\\n\\nMoże {0} przesadził z komplementami.\\n\\nKilka osób patrzy na nas z zakłopotaniem.\\n\\n\"Cóż... dobrze. Rozumiem, co masz na myśli. Miecze są rzeczywiście najlepsze, hm?\"\\n\\nIch wódz nalewa {0} drinka.\\n\\nMusiał być nieoczekiwanie pyszny; {0} błyskawicznie opróżnił kielich.",
+      "pl": "“Król, mówisz? Brzmi dumnie, ale… czy to nie przesada?”\n\n“W tych słowach… nie czuć szczerości.”\n\n“No właśnie, z tym królem to już przegięcie.”\n\nMoże słowa Grzesznika {0} były trochę przesadzone.\n\nKilka osób spogląda w naszą stronę z zakłopotaniem.\n\n“No… dobra. Rozumiem, że chodzi o to, że miecz jest najlepszy.”\n\nTa, która wyglądała na przywódczynię, nalała Grzesznikowi {0} kieliszek.\n\nTrunek musiał być niezły, bo Grzesznik {0} ze zdumioną miną opróżnił kieliszek.",
       "kr_sha256": "7c62280d8f1eed955c33aabe0d960baf4d1e9d83babb2f445506784f07611dfb",
-      "en_sha256": "e8e8af3b8f7a4e3dbed741dfbe796035c5671019d642df8c0e2c8562739ab297",
-      "origin": "ai"
+      "en_sha256": "e8e8af3b8f7a4e3dbed741dfbe796035c5671019d642df8c0e2c8562739ab297"
     },
     "dataList[id=91150201].successDesc[#0]": {
-      "pl": "\"No właśnie tak jest!\"\\n\\n\"Ha ha! Tak, nie mówimy, że inne bronie są słabe. Po prostu miecze mają w sobie coś naprawdę świetnego, prawda?\"\\n\\n\"Ostrza rzeczywiście robią wrażenie. Prawda, chłopaki?\"\\n\\nBar wypełnia się wiwatami i wrzaskami gości po decyzji {0}.\\n\\nWłaśnie gdy mieliśmy się pożegnać, po podzieleniu się namiętnymi przemyśleniami o tej gałęzi broni siecznej...\\n\\n...kobieta, która wyglądała na ich liderkę, zostawiła coś na stole.\\n\\n\"Dziękuję, że ich wysłuchaliście. Weźcie to ze sobą, za wasz trud.\"",
+      "pl": "“Ten gość. Zna się na rzeczy, co?”\n\n“Ha, ha! No, nie że inna broń jest do niczego, ale romantyzm to miecz.”\n\n“Miecz faktycznie robi wrażenie. Prawda, chłopaki?”\n\nNa słowa Grzesznika {0} cała knajpa wiwatuje.\n\nGdy po wesołej pogawędce o mieczach już mieliśmy wstać…\n\nta, która wyglądała na przywódczynię, położyła coś na stole.\n\n“Dzięki, że zajęliście się chłopakami. Weźcie chociaż to.”",
       "kr_sha256": "36b9a0b92883b6d5d3d50e3b8dfb00f2da50c3a255ee5be84821138f06f00673",
-      "en_sha256": "dfc0d64c2d766dab0fb9f0d37301011401c4b00d08dd07be58577d005982325e",
-      "origin": "ai"
+      "en_sha256": "dfc0d64c2d766dab0fb9f0d37301011401c4b00d08dd07be58577d005982325e"
     },
     "dataList[id=91150201].title": {
-      "pl": "Znacie się na rzeczy",
+      "pl": "Znasz się na rzeczy",
       "kr_sha256": "bfcd8eddfe1e550b060913dee8e8bba6b5290f6cda775995b5258f144e46892d",
-      "en_sha256": "0825fa8a2b807941c5898e3ec834462b27a24a271fa1d0d1f9e4524b2fc0a918",
-      "origin": "ai"
+      "en_sha256": "0825fa8a2b807941c5898e3ec834462b27a24a271fa1d0d1f9e4524b2fc0a918"
     },
     "dataList[id=97104901].behaveDesc": {
-      "pl": "Kto przemówi?",
+      "pl": "Który Grzesznik się wypowie?",
       "kr_sha256": "75aa4866488077fd7ee4c8c691ffdedbee46c18b6f4db54dc940a879edb8e05b",
-      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
-      "origin": "ai"
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280"
     },
     "dataList[id=97104901].failureDesc[#0]": {
-      "pl": "\"Król broni, co? Brzmi super, ale... chyba przesadziłeś z komplementami.\"\\n\\nTak... Prawie jakby twoje serce w tym nie uczestniczyło.\\n\\n\"No tak, czy naprawdę musiałeś też okrzykiwać go królem?\"\\n\\nMoże {0} przesadził z komplementami.\\n\\nKilka osób patrzy na nas z zakłopotaniem.\\n\\n\"Cóż... dobrze. Rozumiem, co masz na myśli. Miecze są rzeczywiście najlepsze, hm?\"\\n\\nIch wódz nalewa {0} drinka.\\n\\nMusiał być nieoczekiwanie pyszny; {0} błyskawicznie opróżnił kielich.",
+      "pl": "“Król, mówisz? Brzmi dumnie, ale… czy to nie przesada?”\n\n“W tych słowach… nie czuć szczerości.”\n\n“No właśnie, z tym królem to już przegięcie.”\n\nMoże słowa Grzesznika {0} były trochę przesadzone.\n\nKilka osób spogląda w naszą stronę z zakłopotaniem.\n\n“No… dobra. Rozumiem, że chodzi o to, że miecz jest najlepszy.”\n\nTa, która wyglądała na przywódczynię, nalała Grzesznikowi {0} kieliszek.\n\nTrunek musiał być niezły, bo Grzesznik {0} ze zdumioną miną opróżnił kieliszek.",
       "kr_sha256": "7c62280d8f1eed955c33aabe0d960baf4d1e9d83babb2f445506784f07611dfb",
-      "en_sha256": "e8e8af3b8f7a4e3dbed741dfbe796035c5671019d642df8c0e2c8562739ab297",
-      "origin": "ai"
+      "en_sha256": "e8e8af3b8f7a4e3dbed741dfbe796035c5671019d642df8c0e2c8562739ab297"
     },
     "dataList[id=97104901].successDesc[#0]": {
-      "pl": "\"No właśnie tak jest!\"\\n\\n\"Ha ha! Tak, nie mówimy, że inne bronie są słabe. Po prostu miecze mają w sobie coś naprawdę świetnego, prawda?\"\\n\\n\"Ostrza rzeczywiście robią wrażenie. Prawda, chłopaki?\"\\n\\nBar wypełnia się wiwatami i wrzaskami gości po decyzji {0}.\\n\\nWłaśnie gdy mieliśmy się pożegnać, po podzieleniu się namiętnymi przemyśleniami o tej gałęzi broni siecznej...\\n\\n...kobieta, która wyglądała na ich liderkę, zostawiła coś na stole.\\n\\n\"Dziękuję, że ich wysłuchaliście. Weźcie to ze sobą, za wasz trud.\"",
+      "pl": "“Ten gość. Zna się na rzeczy, co?”\n\n“Ha, ha! No, nie że inna broń jest do niczego, ale romantyzm to miecz.”\n\n“Miecz faktycznie robi wrażenie. Prawda, chłopaki?”\n\nNa słowa Grzesznika {0} cała knajpa wiwatuje.\n\nGdy po wesołej pogawędce o mieczach już mieliśmy wstać…\n\nta, która wyglądała na przywódczynię, położyła coś na stole.\n\n“Dzięki, że zajęliście się chłopakami. Weźcie chociaż to.”",
       "kr_sha256": "36b9a0b92883b6d5d3d50e3b8dfb00f2da50c3a255ee5be84821138f06f00673",
-      "en_sha256": "dfc0d64c2d766dab0fb9f0d37301011401c4b00d08dd07be58577d005982325e",
-      "origin": "ai"
+      "en_sha256": "dfc0d64c2d766dab0fb9f0d37301011401c4b00d08dd07be58577d005982325e"
     },
     "dataList[id=97104901].title": {
-      "pl": "Znacie się na rzeczy",
+      "pl": "Znasz się na rzeczy",
       "kr_sha256": "bfcd8eddfe1e550b060913dee8e8bba6b5290f6cda775995b5258f144e46892d",
-      "en_sha256": "0825fa8a2b807941c5898e3ec834462b27a24a271fa1d0d1f9e4524b2fc0a918",
-      "origin": "ai"
+      "en_sha256": "0825fa8a2b807941c5898e3ec834462b27a24a271fa1d0d1f9e4524b2fc0a918"
     },
     "dataList[id=97105001].behaveDesc": {
-      "pl": "Kto przemówi?",
+      "pl": "Który Grzesznik się wypowie?",
       "kr_sha256": "75aa4866488077fd7ee4c8c691ffdedbee46c18b6f4db54dc940a879edb8e05b",
-      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280",
-      "origin": "ai"
+      "en_sha256": "20dbf2b478624a8c40903c21ad27c89b8842ec107778c8b2293d82f71a01d280"
     },
     "dataList[id=97105001].failureDesc[#0]": {
-      "pl": "\"Oh...\"\\n\\n\"Świetnie i owszem, ale co to za ton, co?\"\\n\\n\"Myślisz, że jesteśmy głupi? Myślisz, że jesteśmy głupi, cwaniaku? Chodź tu.\"\\n\\nDwaj zaczęli bić {0}.\\n\\nBłyskawicznie wyrwaliśmy {0} z tego nagłego wybuchu przemocy i umknęliśmy.",
+      "pl": "“Och…”\n\n“A co ty tak na ty?”\n\n“Myślisz, że sami tego nie wiemy? Ej, ty, chodź no tu.”\n\nCi dwaj rzucili się na Grzesznika {0} z pięściami.\n\nZaskoczeni, chwyciliśmy Grzesznika {0} i szybko uciekliśmy.",
       "kr_sha256": "0a45ed09d22e42628195874945d2455c7b706224e0aa4db818114662eb7ff1c7",
-      "en_sha256": "e890f13d4096909909a986b28dd711f3d67d8dc1da39974bd24c37e7d9fccab7",
-      "origin": "ai"
+      "en_sha256": "e890f13d4096909909a986b28dd711f3d67d8dc1da39974bd24c37e7d9fccab7"
     },
     "dataList[id=97105001].successDesc[#0]": {
-      "pl": "\"Oh...\"\\n\\n\"Chyba jednak tak. Jedyną opcją jest wojna, co? Widzę, że masz teatralną żyłę.\"\\n\\n\"Jesteś zabawny. Masz trochę czasu?\"\\n\\nDwaj wlekli {0} do baru i wypuścili go dopiero po kilku drinkach.\\n\\n{0} wrócił z kielichem w dłoni.",
+      "pl": "“Och…”\n\n“W sumie to chyba najlepsze wyjście. Tylko walka - to ma swój urok.”\n\n“Ciekawy z ciebie typ. Masz chwilę?”\n\nCi dwaj zabrali Grzesznika {0} ze sobą i puścili dopiero po kilku kolejkach.\n\nGrzesznik {0} wrócił z kieliszkiem w dłoni.",
       "kr_sha256": "9d473c1b417f7c4bf554526e8e5ca5a7b0c97228b37a10f1227aef3f4e04d6ee",
-      "en_sha256": "1864c9f4a6c51036ff73ae1741555de34e6603085c14cc97fbcc19bc9a7d4999",
-      "origin": "ai"
+      "en_sha256": "1864c9f4a6c51036ff73ae1741555de34e6603085c14cc97fbcc19bc9a7d4999"
     },
     "dataList[id=97105001].title": {
-      "pl": "Chyba tak",
+      "pl": "Ano, chyba tak",
       "kr_sha256": "0903645f4ed8c13142abe86d15bf77b6de18b28df176e6e87e4beb0a8b1c3a5c",
-      "en_sha256": "01c714896b4d77069058f6c3da7e32bec49cdc2806a6850c37cc78d56ed1fd23",
-      "origin": "ai"
+      "en_sha256": "01c714896b4d77069058f6c3da7e32bec49cdc2806a6850c37cc78d56ed1fd23"
     }
   }
 }

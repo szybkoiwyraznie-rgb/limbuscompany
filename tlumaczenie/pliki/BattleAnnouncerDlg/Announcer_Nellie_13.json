@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_13_1].dlg": {
-      "pl": "Bardzo dobrze! Teraz wiemy, jakiej potrawy nasi wrogowie naprawdę nienawidzą.",
+      "pl": "Dobrze, trafnie rozpoznaliście, jakiego jedzenia wrogowie nie znoszą.",
       "kr_sha256": "fbe208e485bb886eef4e3bfef20a92443bf332ccea64fa7cc676f9b84eaf3ceb",
-      "en_sha256": "847507f92dcaf74e1355417086dc4e7966ae9ae842f9885e7947223e15e07b48",
-      "origin": "ai"
+      "en_sha256": "847507f92dcaf74e1355417086dc4e7966ae9ae842f9885e7947223e15e07b48"
     },
     "dataList[id=announcer_advatk_physical_13_1].dlg": {
-      "pl": "Dobrze, porządnie ich wyczyściliśmy. Teraz czas, by ich wypolerować do blasku.",
+      "pl": "Dobrze, kurz porządnie wytrzepany. Teraz pora na polerowanie, prawda?",
       "kr_sha256": "b21c17becd4adf447be9a59c9d5f068f76ff7e8beae3ec63171013a530857332",
-      "en_sha256": "6911c327eb97f2bea2c7114d1f48af6617e59dd0caddb3d662cca2b06b6d8763",
-      "origin": "ai"
+      "en_sha256": "6911c327eb97f2bea2c7114d1f48af6617e59dd0caddb3d662cca2b06b6d8763"
     },
     "dataList[id=announcer_ally_adv_13_1].dlg": {
-      "pl": "Jesteśmy po zwycięskiej stronie. Uh, nie miałem na myśli, że wolno wam chrupać biszkopty w środku walki!",
+      "pl": "Mamy przewagę. Ojej, ale to nie znaczy, że wolno walczyć, chrupiąc herbatniki…",
       "kr_sha256": "dc9fff24648d9ee970a506f7889ed2b39ac06a6f46c47248aa6ecf0a935cdc07",
-      "en_sha256": "318f542e64ee4a7366e3c68b19713c10fcf5046ec315afd4fa6be0752e0ca2a0",
-      "origin": "ai"
+      "en_sha256": "318f542e64ee4a7366e3c68b19713c10fcf5046ec315afd4fa6be0752e0ca2a0"
     },
     "dataList[id=announcer_ally_break_13_1].dlg": {
-      "pl": "Nie, jeszcze nie czas na sen. Właściwie jest, byśmy czuwali przytomni, dopóki Pan nie uda się na spoczynek, nieprawdaż?",
+      "pl": "Nie, to jeszcze nie wasza pora na sen. Pan domu jeszcze nie zasnął, nie możemy zamknąć oczu przed nim.",
       "kr_sha256": "fc9d23719c276c195a1ba7409b1d3f1fe54affe643ed3abc2d6eca0891b2f8ea",
-      "en_sha256": "d274dfe59c9c0a621b5d9e432f738b00607fc210202492b570ffbccc4f7c125e",
-      "origin": "ai"
+      "en_sha256": "d274dfe59c9c0a621b5d9e432f738b00607fc210202492b570ffbccc4f7c125e"
     },
     "dataList[id=announcer_ally_dead_13_1].dlg": {
-      "pl": "Kontrakt jednego z Butlerów został rozwiązany. Wiele się napracowałeś. Pan nie dowie się o twojej ofierze... ale ja zapamiętam cię.",
+      "pl": "Widzę Butlera, któremu skończył się kontrakt. Dziękuję za twój trud… Choć pan domu się nie dowie… ja zapamiętam twoje poświęcenie.",
       "kr_sha256": "b83e5200129f9f5c93c94e44e7481b9e55270c6abc9b277d0716dfc21d2b007b",
-      "en_sha256": "d465b473e92107c290b94d27bf5d9b9e92b736de6d11dd018cd04d4ce494f83d",
-      "origin": "ai"
+      "en_sha256": "d465b473e92107c290b94d27bf5d9b9e92b736de6d11dd018cd04d4ce494f83d"
     },
     "dataList[id=announcer_ally_specialbuff_13_1].dlg": {
-      "pl": "Och! Możemy dobrze wykorzystać ten efekt, nie sądzicie?",
+      "pl": "Och, jeśli dobrze to wykorzystamy, może wyjść nam na korzyść.",
       "kr_sha256": "6ff3c9e9699510773ae3a88f182cf780fe502d1d6bb3e444fc388d301da60e5e",
-      "en_sha256": "c0d81d174e18d78b9e0b559cfd15a5302bf47c7ae729de49038dfeeb1d5332cd",
-      "origin": "ai"
+      "en_sha256": "c0d81d174e18d78b9e0b559cfd15a5302bf47c7ae729de49038dfeeb1d5332cd"
     },
     "dataList[id=announcer_ally_specialdebuff_13_1].dlg": {
-      "pl": "Wytrzymaliśmy wichurę Wuthering Heights, prawda? To z pewnością nas nie złamie.",
+      "pl": "Coś takiego to dla nas, którzy przetrwali burze Wuthering Heights, nic takiego.",
       "kr_sha256": "4201e0548c1df4d5ec48acc395edd316b7cbc13576eea8bae07fef461ce41624",
-      "en_sha256": "caf5f19213c752430408a74810b132f452e2b09907edeb34da4d1166c556ddd4",
-      "origin": "ai"
+      "en_sha256": "caf5f19213c752430408a74810b132f452e2b09907edeb34da4d1166c556ddd4"
     },
     "dataList[id=announcer_cheer_13_1].dlg": {
-      "pl": "No, więc. Ustawmy się w szyki! Upewnijcie się, że wasze przybory są dobrze wypolerowane, sprawdźcie zagniecenia w strojach... Gotowi? Wtedy niech zacznie się wielkie sprzątanie domu!",
+      "pl": "No już, ustawić się w szyku, sprawdzić, czy sztućce wypolerowane do połysku, czy na liberii ani jednego zagniecenia. To co, zaczynamy wielkie sprzątanie?",
       "kr_sha256": "82f95fead2227a44f44caca025d4e9bd7dcf642cfb73a89d4d121692b6b34bbb",
-      "en_sha256": "703bcc2bd5cd6b71400fad2241113964caa05996353e9ed99467c2bc16e81e1b",
-      "origin": "ai"
+      "en_sha256": "703bcc2bd5cd6b71400fad2241113964caa05996353e9ed99467c2bc16e81e1b"
     },
     "dataList[id=announcer_cheer_13_2].dlg": {
-      "pl": "Skończmy to zadanie, zanim Pan tu przybędzie. Tyle jest do zrobienia! Musimy rozpalić kominek, przygotować jedzenie i zadbać, by dom był przychylny, nieprawdaż?",
+      "pl": "Skończmy, zanim przyjedzie pan domu. Trzeba napalić w kominku, przygotować jedzenie i wszystko do powitania.",
       "kr_sha256": "2bfb8e9921eab938b3b44e0aa9b4f22e892353d2fcaf3113cb78314db8240d04",
-      "en_sha256": "36ed316301b4627445da24db38371bf6235e0139d8129f32ea8573b2decec694",
-      "origin": "ai"
+      "en_sha256": "36ed316301b4627445da24db38371bf6235e0139d8129f32ea8573b2decec694"
     },
     "dataList[id=announcer_danger_13_1].dlg": {
-      "pl": "Jeden z Butlerów zachwiał się niemiłosiernie. Czy ktoś nie pójdzie i nie zafunduje im porządnego masażu barków, by ich rozbudzić?",
+      "pl": "Jeden Butler się zatacza. Niech ktoś rozmasuje mu ramiona, żeby się ocknął.",
       "kr_sha256": "fb65204242ce6fc8907043916a4a7ed46477fb35b892afec16e8d4f03616f7bf",
-      "en_sha256": "e1930c6ae6a0c40a349994f145e062a117f1f8b0dba42e853043b3ae11931ec2",
-      "origin": "ai"
+      "en_sha256": "e1930c6ae6a0c40a349994f145e062a117f1f8b0dba42e853043b3ae11931ec2"
     },
     "dataList[id=announcer_disadvatk_attr_13_1].dlg": {
-      "pl": "To nie wydawało się zbyt skuteczne, prawda? Pamiętajcie, co mówiłem: Butlerzy muszą zawsze uważnie obserwować swoich wrogów.",
+      "pl": "Ten atak chyba nie był zbyt skuteczny. Ileż razy mówiłam, że Butler zawsze musi uważnie obserwować przeciwnika.",
       "kr_sha256": "ddae8527b8d3a202709240785c95e3b7e9802b83a98fbfebb2441be5822bb507",
-      "en_sha256": "ecd258c50ebc08dd4b9c4e553b42e7b7cb921884b08b1eccf89a2213f069e938",
-      "origin": "ai"
+      "en_sha256": "ecd258c50ebc08dd4b9c4e553b42e7b7cb921884b08b1eccf89a2213f069e938"
     },
     "dataList[id=announcer_disadvatk_physical_13_1].dlg": {
-      "pl": "Niebiosy, chyba sprzątaliśmy złe pomieszczenie. Zwróćcie uwagę jak trzeba, i spróbujmy jeszcze raz.",
+      "pl": "Ojej, chyba posprzątaliśmy nie ten pokój. Skupcie się i spróbujmy jeszcze raz.",
       "kr_sha256": "b10b1425cc46caec95c15745d5df883992f4603d4be85e9d93815851ef056018",
-      "en_sha256": "59cc06098983c499e8e54a2c482dcd8a0ed517164d040f65c47e3b68b05f85ff",
-      "origin": "ai"
+      "en_sha256": "59cc06098983c499e8e54a2c482dcd8a0ed517164d040f65c47e3b68b05f85ff"
     },
     "dataList[id=announcer_enemy_adv_13_1].dlg": {
-      "pl": "Wrogowie nieco pobudzili swoją pewność siebie... Nie okazujcie im słabości; patrzcie im prosto w oczy. Z gracją, lecz z przekonaniem.",
+      "pl": "Wrogowie chyba nabrali pewności siebie, a wtedy nie wolno się kulić, tylko patrzeć im prosto w oczy. Z godnością i dumą.",
       "kr_sha256": "d6ca1a7165a1bd271e6f1471cca88073ca0fb93ac6b5787b5cd1a87b7f8b5434",
-      "en_sha256": "7804a101dbadc44cb61a902d6db134a871a1685b94b9aebd525f46a558050342",
-      "origin": "ai"
+      "en_sha256": "7804a101dbadc44cb61a902d6db134a871a1685b94b9aebd525f46a558050342"
     },
     "dataList[id=announcer_enemy_break_13_1].dlg": {
-      "pl": "To naprawdę pora na senne smaczki, nieprawdaż! Zafundujmy im najlepszy i ostatni sen, jaki kiedykolwiek zaznają. Musimy wypaść lepiej niż ostatnim razem.",
+      "pl": "Teraz pora pokazać im senny kuksaniec. Nie może być jak ostatnio, żeby nie mogli porządnie zasnąć. Niech śpią głęboko.",
       "kr_sha256": "336c8decf43f275aa3b71ee5a16929fa08293ac8241b9ffcb4680aaabaaa7910",
-      "en_sha256": "32b67b33ef8af97e5e8c9d9a080acebf9f5590067293ac80a0fc193913914870",
-      "origin": "ai"
+      "en_sha256": "32b67b33ef8af97e5e8c9d9a080acebf9f5590067293ac80a0fc193913914870"
     },
     "dataList[id=announcer_enemy_destroy_13_1].dlg": {
-      "pl": "Bardzo dobrze! To było czyste cięcie części. Wymieciemy resztę, dobrze?",
+      "pl": "Dobrze, jedna część gładko odcięta. Dokończymy zamiatanie?",
       "kr_sha256": "769b9c7363b79fa6e6e9ee24eca1de51ae39d1d268cea892d74f185ce7c9c8fd",
-      "en_sha256": "a3c6acc3592579bf5e1e31a9c148d7c1e398436937449aac0fc511ab43d91e76",
-      "origin": "ai"
+      "en_sha256": "a3c6acc3592579bf5e1e31a9c148d7c1e398436937449aac0fc511ab43d91e76"
     },
     "dataList[id=announcer_enemy_destroy_13_2].dlg": {
-      "pl": "Wróg ma rozbite części. Uporządkujmy resztę, tak? Będzie to czuć ulgą, obiecuję.",
+      "pl": "Część wroga zniszczona. Uprzątnijmy wszystko do czysta, dobrze?",
       "kr_sha256": "e64d9213d456b204ce10f82b44ca59ba74d9085eba070a8b57ed5fba7f3c0eed",
-      "en_sha256": "eada2825578756b57ed30df73ce36a5ad55f9dd1e77c1e11acc9098a342e3c4e",
-      "origin": "ai"
+      "en_sha256": "eada2825578756b57ed30df73ce36a5ad55f9dd1e77c1e11acc9098a342e3c4e"
     },
     "dataList[id=announcer_enemy_specialbuff_13_1].dlg": {
-      "pl": "Hm? Wyglądają osobliwie ożywieni. Czyż zaparli sobie herbatkę, gdy nie patrzyliśmy?",
+      "pl": "Hm? Wrogowie nagle nabrali sił? Czyżby zaparzyli sobie za naszymi plecami jakąś porządną herbatkę?",
       "kr_sha256": "e29ec947dedde805482f0e49a8ef77fedc69ffebeee5b40cef9c138910929b4c",
-      "en_sha256": "d9bd0295a80de1ca0fee93af5ae1b12ce354a6f385766033b6f982f9189451ef",
-      "origin": "ai"
+      "en_sha256": "d9bd0295a80de1ca0fee93af5ae1b12ce354a6f385766033b6f982f9189451ef"
     },
     "dataList[id=announcer_enemy_specialdebuff_13_1].dlg": {
-      "pl": "Hm. Wszyscy są obsypani jakimś dziwnym pyłem... Wrzućmy ich wszystkich więc do kosza, hm?",
+      "pl": "Hm, wrogowie obsypali się jakimś dziwnym kurzem. Wytrzepmy ich porządnie.",
       "kr_sha256": "3088d5d94c7d71d672233d350ace2b9013d55b1ddad68b61624c993027019c81",
-      "en_sha256": "b5a23f11b65914418ca281b6d89c01b2298885d5c9e3414eb9a4c238b533ec97",
-      "origin": "ai"
+      "en_sha256": "b5a23f11b65914418ca281b6d89c01b2298885d5c9e3414eb9a4c238b533ec97"
     },
     "dataList[id=announcer_enemy_specialgimmick_13_1].dlg": {
-      "pl": "Wrogowie próbują coś osobliwego po tamtej stronie... Ale widzieliśmy już wszystko, prawda? Będziemy gotowi.",
+      "pl": "Wróg szykuje chyba dziwaczny atak, ale dla nas, co już wszystko widzieli, to chyba jedno i to samo, prawda?",
       "kr_sha256": "64c27f59b51c436bcdb510e951d627e698f5073ab3b6b060a100798acd0b1649",
-      "en_sha256": "b138923c02d756e9ba69113aaa23b9ca0b88332dfe931d34499032f7cd60bb3f",
-      "origin": "ai"
+      "en_sha256": "b138923c02d756e9ba69113aaa23b9ca0b88332dfe931d34499032f7cd60bb3f"
     },
     "dataList[id=announcer_enemy_specialskill_13_1].dlg": {
-      "pl": "Przygotujcie się otworzyć swoje wymiarowe aktówki, wszyscy. Nasi wrogowie szykują coś niepokojącego.",
+      "pl": "Wróg szykuje jakiś niezwykły atak, więc wszyscy przygotować teczki wymiarowe i w gotowości.",
       "kr_sha256": "be0218043c22ec10731a9845574c9ac4cd4742e7824cd0c0b1574763af948c10",
-      "en_sha256": "a79f236b20915909dba821c92c1c2d54443f96582707514342b51a902162a982",
-      "origin": "ai"
+      "en_sha256": "a79f236b20915909dba821c92c1c2d54443f96582707514342b51a902162a982"
     },
     "dataList[id=announcer_equip_13_1].dlg": {
-      "pl": "Jak wszyscy wiecie, jestem Nelly, Głównym Butlerem Wuthering Heights. Każdy, rozciągnijcie porządnie kończyny... ruszamy?",
+      "pl": "Jak wszyscy wiecie, jestem Nelly, Chief Butler Wuthering Heights. No, każdy się przeciągnie… i ruszamy?",
       "kr_sha256": "3a909deb95f34c5eea2ebfe8a998465056beb3065d83ad282b549616e38517fc",
-      "en_sha256": "2f9064b31f0caf5f7aef96536a25453e069aa01c86d971d9b7fba11f7f5f1b86",
-      "origin": "ai"
+      "en_sha256": "2f9064b31f0caf5f7aef96536a25453e069aa01c86d971d9b7fba11f7f5f1b86"
     },
     "dataList[id=announcer_killenemy_13_1].dlg": {
-      "pl": "Dobrze. Zafundowaliście im przyjemny wieczny sen? Dobra robota. Wszyscy śpią jak baranki.",
+      "pl": "Dobrze. Ułożyliście ich do snu, z którego się nie zbudzą? Jaką mają spokojną twarz.",
       "kr_sha256": "b13976350e836f9e2c071087432ffcf51294f5041d9d48557f15d24d82c7699d",
-      "en_sha256": "8870f2b8678c0e10a85717cbdfec2e8286c3ac31806f2212c5efb61ba18f5eed",
-      "origin": "ai"
+      "en_sha256": "8870f2b8678c0e10a85717cbdfec2e8286c3ac31806f2212c5efb61ba18f5eed"
     },
     "dataList[id=announcer_multikillenemy_13_1].dlg": {
-      "pl": "Co za nienaganny Butler z ciebie. Skuteczny multitasking i przygotowanie nadchodzącej pory herbaty? Perfekcja.",
+      "pl": "Oto postawa wzorowego Butlera. Kończyć kilka zadań jednocześnie i od razu planować następną herbatkę.",
       "kr_sha256": "682515bc23748484d98a4239781809f076e24e8dc1a36a1eed574983797cef03",
-      "en_sha256": "7155edfa31682efeeec74a6c19c486a16af5ffdaf729fd2da5be1335f98ce5f0",
-      "origin": "ai"
+      "en_sha256": "7155edfa31682efeeec74a6c19c486a16af5ffdaf729fd2da5be1335f98ce5f0"
     },
     "dataList[id=announcer_round_givebigdmg_13_1].dlg": {
-      "pl": "Wszyscy chwieją się jak głodni goście gotowi na kolację. Może nakarmimy ich daniem?",
+      "pl": "Wrogowie zataczają się jak goście, którzy poczuli zapach kolacji. Może podamy im porządne danie?",
       "kr_sha256": "5c931065d66d7200c21b0c0907e069d3a1696b15c04badb119367afa19ee49bd",
-      "en_sha256": "674936f51f1ee3cd3a1850233cd3dacdf89e682061f37f873fc2196f3a5737e5",
-      "origin": "ai"
+      "en_sha256": "674936f51f1ee3cd3a1850233cd3dacdf89e682061f37f873fc2196f3a5737e5"
     },
     "dataList[id=announcer_round_givebigdmg_13_2].dlg": {
-      "pl": "Niektórzy wrogowie są mocno poszkodowani. No, wszyscy! Podwińcie rękawy i przygotujcie pościel, by mogli na niej odpocząć!",
+      "pl": "Wrogowie mają śmiertelne rany. No już, rękawy w górę! Rozścielmy im pościel, żeby wygodnie zasnęli.",
       "kr_sha256": "00c6bfaeff3492d3f7f1fe01153dd75dd1e2bc1be0e0ecf975d66f2943b43e5e",
-      "en_sha256": "7544aa4257009368397e33cfc4e69b0225a296c5cc4357e22ce869689bec84db",
-      "origin": "ai"
+      "en_sha256": "7544aa4257009368397e33cfc4e69b0225a296c5cc4357e22ce869689bec84db"
     },
     "dataList[id=announcer_round_takebigdmg_13_1].dlg": {
-      "pl": "Jest tam ciężko ranny Butler. Wytrzymaj jeszcze chwilę, a zwolnię cię z przygotowań do kolacji!",
+      "pl": "Jeden Butler odniósł śmiertelne rany. Zwolnię cię dziś z przygotowań do kolacji, tylko wytrzymaj jeszcze chwilę, dobrze?",
       "kr_sha256": "04edb625fcf59b4cd10a1d0df4a61277f229aae4207a25558f36bf0b1a9eddfb",
-      "en_sha256": "88528631ed93ac8115cbd502eac017d8988222049bbe6f0c23f865b9793ad483",
-      "origin": "ai"
+      "en_sha256": "88528631ed93ac8115cbd502eac017d8988222049bbe6f0c23f865b9793ad483"
     },
     "dataList[id=announcer_round_takebigdmg_13_2].dlg": {
-      "pl": "Jak słabo! I nazywacie siebie Butlerami? Chyba będę musiał pokazać wam po bitwie kilka kolejnych demonstracji.",
+      "pl": "Tacy słabi, a śmiecie nazywać się Butlerami? Po tej walce będę musiała pokazać wam jeszcze parę rzeczy.",
       "kr_sha256": "2e48e44137a588b26d7b07e6f50dcf2e04424d075c64f0c7289b226e3c22d0f3",
-      "en_sha256": "ae553fedac4a37233ef7f931192b6da8ce210e91475b48fdd5f5767bd6aaf296",
-      "origin": "ai"
+      "en_sha256": "ae553fedac4a37233ef7f931192b6da8ce210e91475b48fdd5f5767bd6aaf296"
     },
     "dataList[id=announcer_specialcheer_13_1].dlg": {
-      "pl": "Pamiętajcie! Butlerzy nigdy nie mogą okazywać słabości ani zmęczenia! Brody do góry, plecy prosto, i krok pewny!",
+      "pl": "Wiecie przecież: Butler może być zmęczony, ale nie wolno tego po nim poznać. Zawsze głowa w górze i postawa pełna godności.",
       "kr_sha256": "42c19783cccb53818685653ae01b0b4be829b8628e0b0eee1ee60ce787a38e75",
-      "en_sha256": "87b01b957e45f2077fdfd9c886c26f4cc5d0f55117f3964df99a2bb7c252c566",
-      "origin": "ai"
+      "en_sha256": "87b01b957e45f2077fdfd9c886c26f4cc5d0f55117f3964df99a2bb7c252c566"
     },
     "dataList[id=announcer_specialcheer_13_2].dlg": {
-      "pl": "Wszyscy jesteśmy dziś trochę zmęczeni, prawda? Pamiętajcie, że później musimy przygotować posiłek popołudniowy. Oszczędzajcie siły, ok?",
+      "pl": "Wszyscy już opadli z sił. Nie zapomnieliście chyba, że potem trzeba przygotować popołudniowy obiad? Pamiętajcie, oszczędzajcie siły.",
       "kr_sha256": "36a1cded01d412c8a4a7568415c7d3265277bf51695608098dab8f71bfa08ab6",
-      "en_sha256": "6d594e9e023760c836ba5d6e354bef737e940b06213abe9e7c4b49defdb4626e",
-      "origin": "ai"
+      "en_sha256": "6d594e9e023760c836ba5d6e354bef737e940b06213abe9e7c4b49defdb4626e"
     }
   }
 }

@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_5_1].dlg": {
-      "pl": "Oh~ Zmyślne, Dante! Naprawdę dobre!",
+      "pl": "Oo~ Bystrzak z ciebie, Dante! To było super!",
       "kr_sha256": "05cca108ad59c3c8f78cbb05567984e06949c12c98de9cfcb575537f9791f170",
-      "en_sha256": "dc276c50eac621fcd58f6495dfabc7d711279cde55e52d39f5c92d133b4f47dd",
-      "origin": "ai"
+      "en_sha256": "dc276c50eac621fcd58f6495dfabc7d711279cde55e52d39f5c92d133b4f47dd"
     },
     "dataList[id=announcer_advatk_physical_5_1].dlg": {
-      "pl": "Perfekcyjne trafienie! Dobre się to oglądało~",
+      "pl": "Idealny cios! Aż miło~",
       "kr_sha256": "29a8bf9c1799e61e7f404e07ec06de1ddc9599bfba649fdae217ee1f3517de89",
-      "en_sha256": "f9c4c32e7749978f11f49a892d4b2fde8c55e58c5b7d7556fdab898bc68d4129",
-      "origin": "ai"
+      "en_sha256": "f9c4c32e7749978f11f49a892d4b2fde8c55e58c5b7d7556fdab898bc68d4129"
     },
     "dataList[id=announcer_ally_adv_5_1].dlg": {
-      "pl": "Mmm~ Możemy to ogarnąć i wrócić do busa w mig, co?",
+      "pl": "Hmm~ Zaraz skończymy i wrócimy do autobusu, co nie?",
       "kr_sha256": "2b402ead8f1cadaf7add4b0fead806accbf788ec08a3b92121f48501e79e4102",
-      "en_sha256": "c4f0febe73dbd15a11403dfab24a7a903ac3d703a2a2874a86e48fb5b09de45a",
-      "origin": "ai"
+      "en_sha256": "c4f0febe73dbd15a11403dfab24a7a903ac3d703a2a2874a86e48fb5b09de45a"
     },
     "dataList[id=announcer_ally_break_5_1].dlg": {
-      "pl": "Eegh... Mogliście spróbować uniknąć tego jakby, tak!",
+      "pl": "Ech… No przecież wystarczyło tak! Zrobić unik, nie?",
       "kr_sha256": "97f0e00d7e8360fb40672335fba42c7001242e60ee8d1a9adcc1ecba93ccdf6d",
-      "en_sha256": "b31b282f8216838ee7342e3c3fe7dda82bad5b2df0229418cf1d39790292c380",
-      "origin": "ai"
+      "en_sha256": "b31b282f8216838ee7342e3c3fe7dda82bad5b2df0229418cf1d39790292c380"
     },
     "dataList[id=announcer_ally_dead_5_1].dlg": {
-      "pl": "No proszę... Dante... Chyba macie robotę do zrobienia, co...?",
+      "pl": "Ojej… Dante… powodzenia…?",
       "kr_sha256": "dcab7e6b1174ad5bf69a1253627a1d5903d6ad6085ad9124f92c6d1911aeeda2",
-      "en_sha256": "a29811210f1ed15332045147b4f2094dcf2e6d5b082e8ab6bf2046bc406aa727",
-      "origin": "ai"
+      "en_sha256": "a29811210f1ed15332045147b4f2094dcf2e6d5b082e8ab6bf2046bc406aa727"
     },
     "dataList[id=announcer_ally_specialbuff_5_1].dlg": {
-      "pl": "Ohh... Jestem pełna energii! Dante! Ruszajmy i połóżmy ich!",
+      "pl": "Ooo… Siły mnie rozpierają! Dante! Chodźmy ich szybko powalić!",
       "kr_sha256": "b2750b1b5a4b880da84acef148e23ad6b2ece07022ec680f495668ae2e072aa9",
-      "en_sha256": "90f56e46e285a8065526c81fd08e813dcce525b1c077a71318d74a4c60fa7c13",
-      "origin": "ai"
+      "en_sha256": "90f56e46e285a8065526c81fd08e813dcce525b1c077a71318d74a4c60fa7c13"
     },
     "dataList[id=announcer_ally_specialdebuff_5_1].dlg": {
-      "pl": "Mm... Moi kumple nie mają się najlepiej...",
+      "pl": "Hmm… Z nimi jest naprawdę kiepsko…",
       "kr_sha256": "c3d1a01002768e4a289107389b9761d2f6b3c2368cd8862ba6dfd31f61e3a449",
-      "en_sha256": "b6257aa7cb4eaa2e59b0815c7ba8ffd923d6d6bc4460120aedfdecc96caa4b7f",
-      "origin": "ai"
+      "en_sha256": "b6257aa7cb4eaa2e59b0815c7ba8ffd923d6d6bc4460120aedfdecc96caa4b7f"
     },
     "dataList[id=announcer_cheer_5_1].dlg": {
-      "pl": "Aight~ Zrobimy to prędko i pójdziemy się najeść, ok~?",
+      "pl": "Dobra~ Kończymy szybko i idziemy coś zjeść, co~?",
       "kr_sha256": "2410a5afb670bb5396825b5ca2c871db1c39dbf67f6ac5127bcf04eeddd2e09b",
-      "en_sha256": "01326355de223e5ef815b17e74871c2b926f1282a8fa46ae906db49f0177594e",
-      "origin": "ai"
+      "en_sha256": "01326355de223e5ef815b17e74871c2b926f1282a8fa46ae906db49f0177594e"
     },
     "dataList[id=announcer_cheer_5_2].dlg": {
-      "pl": "Kto pierwszy skończy, dostaje coś pysznego! Oczywiście~ rachunek pokrywa firma!",
+      "pl": "Kto pierwszy skończy i wróci, temu postawię coś pysznego! Oczywiście~ z firmowej karty!",
       "kr_sha256": "5cceedbe17448c73b4e364bdbe099d6172dbf5ee6e634758ecf5311a3988cedb",
-      "en_sha256": "5bf98b35221921e31611166cd1ae80ba47103997fd8a930af86ca78f61c10867",
-      "origin": "ai"
+      "en_sha256": "5bf98b35221921e31611166cd1ae80ba47103997fd8a930af86ca78f61c10867"
     },
     "dataList[id=announcer_danger_5_1].dlg": {
-      "pl": "Mam złe przeczucie... Haah, to może być mój ostatni oddech dla tego życia...",
+      "pl": "Coś tu śmierdzi… Haa, to chyba ostatni oddech, jaki weźmie to ciało…",
       "kr_sha256": "7e23f6d565496aea0c842cbc818216f1b1f47a0ea732cd9bd84e67e74c39bc3a",
-      "en_sha256": "1a14ffb9fd7dd9e800fc5c22634cd0ad0626cf1d72daed1cc64d2427cb6883ab",
-      "origin": "ai"
+      "en_sha256": "1a14ffb9fd7dd9e800fc5c22634cd0ad0626cf1d72daed1cc64d2427cb6883ab"
     },
     "dataList[id=announcer_disadvatk_attr_5_1].dlg": {
-      "pl": "Mmh... Chyba nawet ja bym tego nie zrobiła... Zmęczony, Dante?",
+      "pl": "Hmm… Nawet ja bym tak nie zrobiła… Dante, bardzo jesteś zmęczony?",
       "kr_sha256": "6b86a163c59d6f01e7fa287e144149590c8db3501fde83cacdf5430d14696edd",
-      "en_sha256": "54e92c2d058c3f969794db0d72ce81227600e9214fe1ab715848f02093139851",
-      "origin": "ai"
+      "en_sha256": "54e92c2d058c3f969794db0d72ce81227600e9214fe1ab715848f02093139851"
     },
     "dataList[id=announcer_disadvatk_physical_5_1].dlg": {
-      "pl": "Jesteście pewni, że tak się to robi...? Nie wyglądało to, by w ogóle bolało?",
+      "pl": "Tak się to robi…? Jak z waty cios.",
       "kr_sha256": "71816ceac63b791e1d1b399f0601c2d87ba1e8c77ee15a468b6899db840218fa",
-      "en_sha256": "8dc906120ff5955ab553f82ea37218a878800f6fa381b61038eeb5487942867b",
-      "origin": "ai"
+      "en_sha256": "8dc906120ff5955ab553f82ea37218a878800f6fa381b61038eeb5487942867b"
     },
     "dataList[id=announcer_enemy_adv_5_1].dlg": {
-      "pl": "Huuh, możemy przegrać, jeśli się nie położymy... Dante, masz jakieś dobre pomysły?",
+      "pl": "Uff, jeszcze chwila i przegramy… Dante, masz jakiś dobry pomysł?",
       "kr_sha256": "ab8d3e53f51ce4ca176191cbdc5101d8879d0222acf0419a15e1842eceb8b52d",
-      "en_sha256": "0fd22338f20e57ce399ea581242c40e387fbabae428ced429bc6781cd3be75c9",
-      "origin": "ai"
+      "en_sha256": "0fd22338f20e57ce399ea581242c40e387fbabae428ced429bc6781cd3be75c9"
     },
     "dataList[id=announcer_enemy_break_5_1].dlg": {
-      "pl": "Tam! Tamten się przewraca!",
+      "pl": "Patrz! Ten tam się chwieje!",
       "kr_sha256": "1b94d83783374f02666549d14f774004294bd7f3674410fc2842c0aff6c6421a",
-      "en_sha256": "d09e5dd118e0708482d53f745a7904bae17ca2be352230714595876c38437f6e",
-      "origin": "ai"
+      "en_sha256": "d09e5dd118e0708482d53f745a7904bae17ca2be352230714595876c38437f6e"
     },
     "dataList[id=announcer_enemy_destroy_5_1].dlg": {
-      "pl": "Yeah! Rozbita część!",
+      "pl": "Jest! Rozwaliłam jedną część!",
       "kr_sha256": "aeda2a741ebb35b27a409452a8c8ac4cf8c4d7e75d0911e58c7f72fb4ab4f591",
-      "en_sha256": "2b9bf6ed5a2e585ff571c4a8ad898911e2d37b271e126aeddce3e35c625347b3",
-      "origin": "ai"
+      "en_sha256": "2b9bf6ed5a2e585ff571c4a8ad898911e2d37b271e126aeddce3e35c625347b3"
     },
     "dataList[id=announcer_enemy_destroy_5_2].dlg": {
-      "pl": "Fuhu, popatrzcie na to, całe poszarpane! To mu dokuczyło, co?",
+      "pl": "Hehe, patrz, jak to się rozłazi! Porządnie weszło, nie?",
       "kr_sha256": "493ede003cfcbf0163e3d18c0fa7512313004f7753d724f8b860d5e087cbf126",
-      "en_sha256": "cdc043eccdc50c53867b531ef461902402b7c6b1609994ab4906d82e69bf4495",
-      "origin": "ai"
+      "en_sha256": "cdc043eccdc50c53867b531ef461902402b7c6b1609994ab4906d82e69bf4495"
     },
     "dataList[id=announcer_enemy_specialbuff_5_1].dlg": {
-      "pl": "Ngh... Robią się wszyscy rozpędzeni, chyba jedli mięso...?",
+      "pl": "Ech… Rozpiera ich, jakby się mięsa najedli…?",
       "kr_sha256": "b5d072178d69f4f8c613b8ec49194bd2aa39125dca5079ba63840c9ac940eade",
-      "en_sha256": "d842eced2d7be5481e9137caa8992b7f1398cb6a2a8c7fdfebea178ade9a2a37",
-      "origin": "ai"
+      "en_sha256": "d842eced2d7be5481e9137caa8992b7f1398cb6a2a8c7fdfebea178ade9a2a37"
     },
     "dataList[id=announcer_enemy_specialdebuff_5_1].dlg": {
-      "pl": "Popatrzcie na nich, wszyscy wywiani i pomieszani. Żołądek przewrócony?",
+      "pl": "Hehe, coś nie mogą się pozbierać. Zaszkodziło im coś?",
       "kr_sha256": "8c8dd02b7c68a3d723f18fe195bba9123dd5245544995f6e8551dd823c2ad056",
-      "en_sha256": "c6e7a764c628947cd8e6a886b457514a181fa931b4c4a637220fd59cd2df7212",
-      "origin": "ai"
+      "en_sha256": "c6e7a764c628947cd8e6a886b457514a181fa931b4c4a637220fd59cd2df7212"
     },
     "dataList[id=announcer_enemy_specialgimmick_5_1].dlg": {
-      "pl": "Hej, tamten... coś szykuje, prawda?",
+      "pl": "Co to… chce zrobić?",
       "kr_sha256": "9358a19df9c3a31e3c417d21992f63f86a50b8b4c997d5f7286b3d523a16daa6",
-      "en_sha256": "a7b2eb509d5e4a9142cd5852982ea4c2d63a8c4a2a71969d24fd24db1bfa0bb3",
-      "origin": "ai"
+      "en_sha256": "a7b2eb509d5e4a9142cd5852982ea4c2d63a8c4a2a71969d24fd24db1bfa0bb3"
     },
     "dataList[id=announcer_enemy_specialskill_5_1].dlg": {
-      "pl": "P-Podchodzi wielki... Dante! Musisz powiedzieć pozostałym!",
+      "pl": "C-coś dużego nadchodzi… Dante! Szybko, ostrzeż ich!",
       "kr_sha256": "0c7e5fc39727b83a927ac0b5244185c02d7ea0f9048651011458b436d4ff5a06",
-      "en_sha256": "55b132eaafbe6a492c55dd96f0cb7cb030b2a5530830498b74dcf0d2751f1fff",
-      "origin": "ai"
+      "en_sha256": "55b132eaafbe6a492c55dd96f0cb7cb030b2a5530830498b74dcf0d2751f1fff"
     },
     "dataList[id=announcer_equip_5_1].dlg": {
-      "pl": "Ah, ah. Gadam do tego? Cześć~ Jestem Rodya~",
+      "pl": "Ee. Halo, do tego się mówi? Cześć~ tu Rodia~",
       "kr_sha256": "23136dc226c2c957737f84048a1248d5da771b744ea167388b5c640baf7282a3",
-      "en_sha256": "3e84bc391c0d6ca99e879bcc91a2567b91c76993497fd6f8fc0587d6c16f8b3c",
-      "origin": "ai"
+      "en_sha256": "3e84bc391c0d6ca99e879bcc91a2567b91c76993497fd6f8fc0587d6c16f8b3c"
     },
     "dataList[id=announcer_killenemy_5_1].dlg": {
-      "pl": "Nice! Jeden mniej!",
+      "pl": "Nice! Jeden z głowy!",
       "kr_sha256": "7aafb9010ac94035ea8f661b776164888ce7d55d0dea52812b4e5a23f31b5bc5",
-      "en_sha256": "e6f342d661ad2c98b5453532c7f7eea8fa583942d25337fa49c35abb6b49d53e",
-      "origin": "ai"
+      "en_sha256": "e6f342d661ad2c98b5453532c7f7eea8fa583942d25337fa49c35abb6b49d53e"
     },
     "dataList[id=announcer_multikillenemy_5_1].dlg": {
-      "pl": "To wszystko jednym wymachem~! Całkiem cool, co?",
+      "pl": "Tyle jednym zamachem~! Ale czad, co?",
       "kr_sha256": "521aaa99bfb42bdffabbca1ff712669b36adc61f0c81f8d28b050f1664f8bc75",
-      "en_sha256": "ceb9e85d58d567e9935a78b73dac7b93f591720a1a6eac19c1bb31dc53b300b9",
-      "origin": "ai"
+      "en_sha256": "ceb9e85d58d567e9935a78b73dac7b93f591720a1a6eac19c1bb31dc53b300b9"
     },
     "dataList[id=announcer_round_givebigdmg_5_1].dlg": {
-      "pl": "Wow~ To był jeden diabelski atak. Godny uczczenia, nie uważacie~?",
+      "pl": "Łał~ To był niesamowity atak. Trzeba by to uczcić, co~?",
       "kr_sha256": "adf5e1a3bf7b218b7db7764b3bcda8eb531cfd6b392025a9f6ca63bedb5b3f10",
-      "en_sha256": "d3a7a38e4e95b2b49e29e5e66480f36d16e02d0833ac38fe333421c2b89cd948",
-      "origin": "ai"
+      "en_sha256": "d3a7a38e4e95b2b49e29e5e66480f36d16e02d0833ac38fe333421c2b89cd948"
     },
     "dataList[id=announcer_round_givebigdmg_5_2].dlg": {
-      "pl": "Byliście niesamowici przed chwilą~ Założę się, że nawet ten nadęty Vergil będzie musiał was docenić.",
+      "pl": "Przed chwilą było super~ Nawet ten zrzęda Werg by to przyznał, no nie?",
       "kr_sha256": "b1e0be5a5630614be3b60aeac7e02efe85c8ab97ff8cd71b38eb0e3e96aafd90",
-      "en_sha256": "35bb816862e0071c7a5c852c1cc040b3eeaa80ea9ce1b0ec1a44237568f91cdb",
-      "origin": "ai"
+      "en_sha256": "35bb816862e0071c7a5c852c1cc040b3eeaa80ea9ce1b0ec1a44237568f91cdb"
     },
     "dataList[id=announcer_round_takebigdmg_5_1].dlg": {
-      "pl": "O Boże! Nie bolało...?",
+      "pl": "Ojej! Ale mocno oberwał…?",
       "kr_sha256": "26f3269514d7bfad2fb2e13ed41b8f08473ac176f4b357387b5b5ffd361a3d26",
-      "en_sha256": "fe9e786c6aff0a5ad53c5ee6e1ef0b45397bcb5b0dd0efd71d44cd792c36f693",
-      "origin": "ai"
+      "en_sha256": "fe9e786c6aff0a5ad53c5ee6e1ef0b45397bcb5b0dd0efd71d44cd792c36f693"
     },
     "dataList[id=announcer_round_takebigdmg_5_2].dlg": {
-      "pl": "Tamten kolega wygląda, jakby miał jedną nogę w grobie... Będzie okej?",
+      "pl": "Ten tam zaraz zostanie mielonką… Da radę?",
       "kr_sha256": "6ef11647a071d931b5ede11be29f3497abe0aa8bfc3ff78836b15f859858058c",
-      "en_sha256": "7355e6c61a8ed3d68437b4fe660284b2d0bbbf9187677b2a44f8a4febb1c05c9",
-      "origin": "ai"
+      "en_sha256": "7355e6c61a8ed3d68437b4fe660284b2d0bbbf9187677b2a44f8a4febb1c05c9"
     },
     "dataList[id=announcer_specialcheer_5_1].dlg": {
-      "pl": "Wszyscy oni będą mielonym mięsem na końcu... Nie ma lepszego sposobu?",
+      "pl": "Jak tak dalej pójdzie, wszyscy skończą jako mielonka… Nie ma lepszego sposobu?",
       "kr_sha256": "dd799649efe5163010c405dbc14df8e1ed41f73606d5d2902308828f3e3988ee",
-      "en_sha256": "b3ac384861d00d14e9ff2a1f9d23d0e1fbe5d5b72539d6f6eae34e4862ef7567",
-      "origin": "ai"
+      "en_sha256": "b3ac384861d00d14e9ff2a1f9d23d0e1fbe5d5b72539d6f6eae34e4862ef7567"
     },
     "dataList[id=announcer_specialcheer_5_2].dlg": {
-      "pl": "Yikes... Wszystko okej? Tracicie dużo krwi.",
+      "pl": "Ojej… Nic wam nie jest? Krew się z was leje!",
       "kr_sha256": "42ab8bb932948711f0662e1b0caaa6ff95c35eb03d77dbebd70a046c3e4aa0bc",
-      "en_sha256": "a3f7e15c2c9e294224d5d9b34c99aa408a0d7f74f47e43089cd4b6daef28d280",
-      "origin": "ai"
+      "en_sha256": "a3f7e15c2c9e294224d5d9b34c99aa408a0d7f74f47e43089cd4b6daef28d280"
     }
   }
 }

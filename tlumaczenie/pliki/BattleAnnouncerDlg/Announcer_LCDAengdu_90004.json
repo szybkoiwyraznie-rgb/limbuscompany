@@ -1,70 +1,59 @@
 {
   "entries": {
     "dataList[id=announcer_9SV-SA2_90004_10].dlg": {
-      "pl": "Fioletowy puls... Oni staną się tym bardziej zuchwali.",
+      "pl": "Fioletowy blask… Natrą jeszcze mocniej.",
       "kr_sha256": "6da362f52f3f036d12069a74501b311204e406ad5b4ce247c1df29566c47c240",
-      "en_sha256": "3d31865f7a60c0b625d05f6329b0a95b8996de04ea852d45a6a0bab97a7ef9e2",
-      "origin": "ai"
+      "en_sha256": "3d31865f7a60c0b625d05f6329b0a95b8996de04ea852d45a6a0bab97a7ef9e2"
     },
     "dataList[id=announcer_9SV-SA2_90004_11].dlg": {
-      "pl": "Blask wzmacniającego tuszu, malowanego pod ich skórą, jaśnieje z każdego uderzenia, które zadacie...",
+      "pl": "Im więcej ciosów trafia, tym jaśniej lśnią tatuaże wyryte na ich skórze…",
       "kr_sha256": "91d96a401287b43d27e582bd852e8543011c5a6ff2490fda1d2763c9c1eece7e",
-      "en_sha256": "e80944e60cd69705fa500e71716d8ad7e91dd541f46efd63c257445e7659775e",
-      "origin": "ai"
+      "en_sha256": "e80944e60cd69705fa500e71716d8ad7e91dd541f46efd63c257445e7659775e"
     },
     "dataList[id=announcer_9SV-SA2_90004_1].dlg": {
-      "pl": "Moi seonbae doznali ich już przedtem; w momentach wielkiej wagi powierzcie im straż nad waszymi ślepymi stronami.",
+      "pl": "Moi starsi druhowie już ich zaznali… w ważnej chwili śmiało można powierzyć im swe tyły.",
       "kr_sha256": "7044180bff7c372f29b817bd6b9379d5d7ca1e1fe19e4fb137efec09ac07e94e",
-      "en_sha256": "6bc4da400a6be9921298914e5018b528b27912efaa745d9d15b14f17bef5a6bb",
-      "origin": "ai"
+      "en_sha256": "6bc4da400a6be9921298914e5018b528b27912efaa745d9d15b14f17bef5a6bb"
     },
     "dataList[id=announcer_9SV-SA2_90004_2].dlg": {
-      "pl": "Oddech Pani Moses będzie kluczem, którym przemóc tę próbę... Ona musi być chroniona za wszelką cenę!",
+      "pl": "Panna Moses zbiera dech… Ten cios będzie rozwiązaniem, osłaniajcie ją!",
       "kr_sha256": "cbc25b990c94a3a90ea09347cbcda5ab47c9eeafaa7518f35ad42e826352ad3c",
-      "en_sha256": "ebeb44ef480928971a2f74fb11099a712f189ea430435f177be756d240ed2477",
-      "origin": "ai"
+      "en_sha256": "ebeb44ef480928971a2f74fb11099a712f189ea430435f177be756d240ed2477"
     },
     "dataList[id=announcer_9SV-SA2_90004_3].dlg": {
-      "pl": "„Warstwa została zdjęta... Być może to uczyni klingę śmiertelniejszą.”",
+      "pl": "“Zdzierają jedną warstwę… Czyżby dotąd hamowali swą zabójczą moc?”",
       "kr_sha256": "6542b7a5ec1a3a0e0694283e97e4cfcdba634813c605b32fd31a15357ad16567",
-      "en_sha256": "6bfdc50c74011a750dd888da07e4303bff33f7cf2ff76c344ef5d384925ae0d5",
-      "origin": "ai"
+      "en_sha256": "6bfdc50c74011a750dd888da07e4303bff33f7cf2ff76c344ef5d384925ae0d5"
     },
     "dataList[id=announcer_9SV-SA2_90004_4].dlg": {
-      "pl": "Drgający zawieruch ognia wzdłuż broni... Strzeżcie się jej żarzącego gorąca!",
+      "pl": "Faluje rozgrzane powietrze… Trzeba strzec się żaru.",
       "kr_sha256": "0664c2e9cf4b2e2f9905dce7bc0d9b8d9a7e2618b583ba187671f8090a2de7e8",
-      "en_sha256": "be20b119974a3ab92964fef47e5d8e9e6e3683cd0cde19fbc574b85c196b7ea7",
-      "origin": "ai"
+      "en_sha256": "be20b119974a3ab92964fef47e5d8e9e6e3683cd0cde19fbc574b85c196b7ea7"
     },
     "dataList[id=announcer_9SV-SA2_90004_5].dlg": {
-      "pl": "... Istotnie — była to żadna tęga broń, lecz ostra. Świadkami jesteśmy prawdziwej formy... miecza.",
+      "pl": "…Zaiste, nie było to narzędzie tępe, lecz ostre. Oto… prawdziwe oblicze miecza.",
       "kr_sha256": "34547419289ba5650a237fae16c104b2b125460bee8e6e68ad5ac2acf0c10df6",
-      "en_sha256": "f685e2453e11daf96ed835ef9dba9c11939184204b45dfb8ef4d050afcf98a06",
-      "origin": "ai"
+      "en_sha256": "f685e2453e11daf96ed835ef9dba9c11939184204b45dfb8ef4d050afcf98a06"
     },
     "dataList[id=announcer_9SV-SA2_90004_6].dlg": {
-      "pl": "Wasze ofiary chwieją się od harpuna! Teraz jest wasz moment...!",
+      "pl": "Póki chwieją się od harpuna, teraz…!",
       "kr_sha256": "6c8f78431c64c573f5a7e8a0a6ff443f4867fbbbda9d2279f564afcb8e22dda1",
-      "en_sha256": "5f8e551c5aa60679d257a3e3c1ef0e92aec5d20359db04344b68b444d541baaa",
-      "origin": "ai"
+      "en_sha256": "5f8e551c5aa60679d257a3e3c1ef0e92aec5d20359db04344b68b444d541baaa"
     },
     "dataList[id=announcer_9SV-SA2_90004_7].dlg": {
-      "pl": "Tym samym nastał moment rozstrzygający. W przepaści zaprzątniętych umysłów uderzy ich nieustający szturm...",
+      "pl": "Chwila rozstrzygnięcia. Kto się rozproszy, tego zmiotą…",
       "kr_sha256": "c3515db50ce87fc597334c93c9118994f772a5396ff18ff1764a20adc8318551",
-      "en_sha256": "8aac7626b21bb73ef5ec1d344db9d5123dae69ef81a940d0585470f0b7c8277c",
-      "origin": "ai"
+      "en_sha256": "8aac7626b21bb73ef5ec1d344db9d5123dae69ef81a940d0585470f0b7c8277c"
     },
     "dataList[id=announcer_9SV-SA2_90004_8].dlg": {
-      "pl": "Córka tamtego człowieka także przygotowuje coś... Niech czujność prowadzi wasze zmysły, i rozważajcie starannie.",
+      "pl": "Córka tamtego też roztacza niezwykłą aurę… Wyostrzcie zmysły.",
       "kr_sha256": "6d3f6107da12c147029e2258aebd0cbfbcdfadb4e8521baab7cb9f60a9bcafb7",
-      "en_sha256": "1201db3d31b109cc0f02b3ad3cd5edeb22a5af67e2ef96f13385403a42cfd789",
-      "origin": "ai"
+      "en_sha256": "1201db3d31b109cc0f02b3ad3cd5edeb22a5af67e2ef96f13385403a42cfd789"
     },
     "dataList[id=announcer_9SV-SA2_90004_9].dlg": {
-      "pl": "Klinga córki także czerwienieje...!",
+      "pl": "Miecz córki też rozżarzył się do czerwoności…!",
       "kr_sha256": "2cebd6e4dfc3406b7d6af74e8d4f08dbf8a109b282f4c1a3c3750fd8bb3f7601",
-      "en_sha256": "e104763b176257cd3f27e95e2a36aa0154e279a00c0ac8b5bcd74494d9081107",
-      "origin": "ai"
+      "en_sha256": "e104763b176257cd3f27e95e2a36aa0154e279a00c0ac8b5bcd74494d9081107"
     }
   }
 }

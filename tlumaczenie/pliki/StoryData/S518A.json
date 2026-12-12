@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nie pojmuję nawet, jakim mianem należałoby owo coś nazwać.",
+      "kr_sha256": "06f31ed78cae045e7b7baaf9499f0af2b9c5c4389233f4e5525b80ba9e31a037",
+      "en_sha256": "5e71c43a9843112d7777676ad4153737a0ab27b2105acafc7d044aa8ca808509"
+    },
+    "dataList[id=10].content": {
+      "pl": "Rzecz jasna, nie będę też siedział z założonymi rękami, aż Mephistopheles pójdzie na dno. Ale…",
+      "kr_sha256": "e52f13b1c13cbd4daf0f6f174da6cb07d8ac5ca9a757289bd27e5a2cc9a57233",
+      "en_sha256": "ff50dc2d1ce35b48ccd7c7d686fa85abc6f2e776d0f2e9ae8348195549173735"
+    },
+    "dataList[id=11].content": {
+      "pl": "Wkroczę tylko w jednym momencie.",
+      "kr_sha256": "c15c90ee3994ef1885ec2a4d6c323a43ec94e59c334c27462208ad6b3cc46e79",
+      "en_sha256": "cae244c081b89804b91224dcc081aa9d4d55b3d9ccf9c7988d355a7f100a39ee"
+    },
+    "dataList[id=12].content": {
+      "pl": "Kiedy wszyscy zginiecie, a wrogowie rozbiją Kierownikowi głowę i będą już chcieli wyrwać z niej wskazówki.",
+      "kr_sha256": "f6d2d66b766fedbd4b3beba2f6e202be4b0399422c95d83809406271e090397e",
+      "en_sha256": "55b971645438a160349c79f5a06c937ae33add247bf1e2114db787d1962823a1"
+    },
+    "dataList[id=13].content": {
+      "pl": "<I ty to… mówisz poważnie…>",
+      "kr_sha256": "04654296b58f41dde05407c193b585e77fcbddbd7a408c1481c6789a9013cf5c",
+      "en_sha256": "d92b2eaba20dc8526f25abdaa02e83aa29eec7a9aa3e7372fa0f49ebc6ef52dd"
+    },
+    "dataList[id=14].content": {
+      "pl": "Przecież nie mogę pozwolić, żeby na moich oczach zabrano cenne zasoby firmy, prawda, Dante?",
+      "kr_sha256": "7769de9444f6864583b5ffca895f81e68bcd998c6a745e28d82743d41258ab1a",
+      "en_sha256": "8ebf0581919bfc620741ec2b61c69a152258a26292e960790c7caaf8572000ca"
+    },
+    "dataList[id=15].content": {
+      "pl": "Także, niestety, mojego wejścia na scenę doczekacie się dopiero po własnej śmierci.",
+      "kr_sha256": "3f076b262dd57d5927c2f53c61f2127ef63c3593e63e5ffdc1afda2ad8177888",
+      "en_sha256": "7d3a9ae71bcb08256d513ee53f1562310bc44b9f1a60e800836aa55fc608c7e2"
+    },
+    "dataList[id=16].content": {
+      "pl": "Panie przewodniku… a może to gadanie, jaki z ciebie mistrz, jest trochę na wyrost…",
+      "kr_sha256": "30f07291748807f26ede1a1ea738976dc2ff87dfc478a7925ba703415036b069",
+      "en_sha256": "935093dda87b8e4abecf44d7526ca2fbd3fa709a1c02825da85ac8bfa9132d4f"
+    },
+    "dataList[id=17].content": {
+      "pl": "Tego… lepiej nie mów.",
+      "kr_sha256": "18c5752665c531ac78ab4851f5600a1642783d98e6bfcbc8144e97e12124bd20",
+      "en_sha256": "089eaf5fc9ad43b6821484cb583cd2b4594d7e6c9c2ed9deba147bbd91670932"
+    },
+    "dataList[id=18].content": {
+      "pl": "Eee, to… nie…",
+      "kr_sha256": "3170a046aa89625ebccb7afb65993ae10467403c9686c133cd36498e97c0c01a",
+      "en_sha256": "108d5cbc86f3dbe8bd58c0eaee9ed771536f1194cc2922e024f04d4a09688286"
+    },
+    "dataList[id=19].content": {
+      "pl": "Dawne ofiary Vergiliusa zaprotestowały, na moment z pustym wzrokiem.",
+      "kr_sha256": "39089411f4a208afb3d1645d3c6787b773b4f0367469d0ce76ec6bcea2cfaaea",
+      "en_sha256": "c4f4a54bf82a7d3cf6d51a1fda29d5da7ef60a8c723a2dad64035756cdc206b6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nieznane istoty, które żyją pod jeziorem… nazywa się “wielorybami”. A to, co z nich wychodzi, zalicza się do “syren”.",
+      "kr_sha256": "218a069745a610d87d83f6c8301a653015300163c1163b9ec54b81ccc60502cf",
+      "en_sha256": "2188113aad433f1a71126fc93e4f481aec59e2eaea398671ba0f9e67dae86e63"
+    },
+    "dataList[id=20].content": {
+      "pl": "Tak więc, czy zmieciecie ich do końca, czy przyjmiecie na pokład jako towarzyszy podróży - decydujcie sami.",
+      "kr_sha256": "1aa22efe12f6cb3c62ddb020f14fa4807c334eda8e22aab06712f61567e0e216",
+      "en_sha256": "0a2d980dca77c6fa1dfc76c4f7b18323b46de48b8bbea6971b50b95f3e4eba9a"
+    },
+    "dataList[id=2].content": {
+      "pl": "“Wieloryb Dziurawej Dłoni”… Naprawdę… nie chciałam na niego trafić…",
+      "kr_sha256": "07d8a1782e6df2b37eddc4c954a32536c72028120f426ec1981d2a0f25e5c733",
+      "en_sha256": "526014dcde570260094504739a7f9e1808be08dc0ec35fc1d60b542be5b07679"
+    },
+    "dataList[id=3].content": {
+      "pl": "<To… jest wieloryb, o którym mówili w U Corp.?>",
+      "kr_sha256": "93955edcee5896272825b82bbf989e13a70ceb2cb3aa2fc8fb0ccb50afc72474",
+      "en_sha256": "145860c053134fff8edbbacbcc53bfdea6b7a783215d9520625ed6e2c8102915"
+    },
+    "dataList[id=4].content": {
+      "pl": "Syreny też… tak napadają na statki? I wyglądają zupełnie inaczej niż w książce, którą czytałem jako dziecko…",
+      "kr_sha256": "d07d19e91873b4a2303359f598c279a61693fdd56fc2c1bd0d49c1ff2a6dfbdf",
+      "en_sha256": "be54e115a61423affb4ee51049b93629cfa5a0ed254788eb04ed17b0304b3a20"
+    },
+    "dataList[id=5].content": {
+      "pl": "Syreny… Jak byłem mały, brat straszył mnie przed snem, że syreny są okropnie straszne…",
+      "kr_sha256": "de6591a1b2ec2d04ea105bc9b85a21385e0ff32fafcc66083037c3bc720e820b",
+      "en_sha256": "6ec3735213908dca047e21fc9badaaa7f50b14764d9331b1425d54aa3bc4f0ef"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czyli… z czegoś takiego robią te perfumy czy co tam…?",
+      "kr_sha256": "3281bab92c96cafbfc01b62acb4957b67a42785406064159bbb77c93629d86f8",
+      "en_sha256": "d8e08d5000aaf6fd90eeb080d3cd92c019f6176f875bfe86b8f8d74268492dd8"
+    },
+    "dataList[id=7].content": {
+      "pl": "Werg… tym razem może byś pomógł, co?",
+      "kr_sha256": "5020b469bb7998937e37e7bb17bd806835e2101561aa2d9968081c3a3a00ed0d",
+      "en_sha256": "a1f107083c083a1444d7772fc2fbbc45a4abc7789a27526853dd8c29b5f8d327"
+    },
+    "dataList[id=8].content": {
+      "pl": "Zapomniałaś? W K Corp., jak nas rozgniatali na miazgę, nasz jegomość patrzył i nawet nie mrugnął.",
+      "kr_sha256": "854a6029ba2f4ebf86235f30c1db01e5a8b3d91a1aa4ec5995cc16d5e54b4b07",
+      "en_sha256": "8d6a3f2519c45596a33b1481279b9094af35352b101296600270c603733f37b6"
+    },
+    "dataList[id=9].content": {
+      "pl": "A, czasem nawet nam machał z daleka. Tylko ja nie mogłem mu odmachać, bo akurat łamano mi nadgarstek.",
+      "kr_sha256": "a039a9baf75ddd75a1689ba2c4cda9dc023f9c755d33b01a01996eb945a0f124",
+      "en_sha256": "7b889f386b65e7465255d1dc0b87762aa168d05c5312885d5fb070129eead353"
+    }
+  }
+}

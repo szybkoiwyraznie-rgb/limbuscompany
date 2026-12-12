@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1006].texts[#0].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1007].texts[#0].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1008].texts[#0].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#11].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#13].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#16].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#19].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#1].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#20].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#22].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#23].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#25].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#27].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -679,13 +679,13 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#28].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#29].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#2].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#33].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#35].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -805,7 +805,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#39].text": {
-      "pl": "Odcięcie ramienia Gregora? Czy to w ogóle możliwe tutaj...?\\n",
+      "pl": "Odcięcie ramienia Gregora? Czy to w ogóle możliwe tutaj...?\n",
       "kr_sha256": "461e0d1b368993de1a44b3ea6998afd41c45556c32a7c1718bc4de6a9fcc36b1",
       "en_sha256": "97c19c8b537c2668d82510260804c2d46cf5df4c0ff9dd3285722127ef824502",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#49].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -937,7 +937,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#51].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -949,7 +949,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#52].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -973,7 +973,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1009].texts[#5].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1027,7 +1027,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1010].texts[#0].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1051,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1010].texts[#2].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1075,7 +1075,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1010].texts[#4].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1135,7 +1135,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#10].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1147,7 +1147,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#11].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1171,7 +1171,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#13].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1183,7 +1183,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#14].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#17].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1255,7 +1255,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#1].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#25].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1363,7 +1363,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#3].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1387,7 +1387,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1011].texts[#5].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#11].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1483,7 +1483,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#12].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1519,7 +1519,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#15].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1543,7 +1543,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#17].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1567,7 +1567,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#19].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1579,7 +1579,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#1].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1651,7 +1651,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#3].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1675,7 +1675,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#5].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1699,7 +1699,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#7].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1723,7 +1723,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1012].texts[#9].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1849,7 +1849,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1018].texts[#2].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1018].texts[#5].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2143,7 +2143,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#14].text": {
-      "pl": "<Pamiętasz, co Bamboo-hatted Kim zrobił mi tamtego dnia? Wierz mi, wiem, jakie to jest, ale to nic, czego nie zdołasz znieść.>",
+      "pl": "<Pamiętasz, co Kim w Bambusowym Kapeluszu zrobił mi tamtego dnia? Wierz mi, wiem, jakie to jest, ale to nic, czego nie zdołasz znieść.>",
       "kr_sha256": "950e0d3b52e47f22a5c9a790e4ea45c2335aa5a0f8f492484b86619cbee59e67",
       "en_sha256": "c1e9d825d596f27354e307a17027b0375d10b627b765e78d6d45e0c2e3d8f3f3",
       "origin": "ai"
@@ -2173,7 +2173,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#17].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2209,7 +2209,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#1].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2227,7 +2227,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#21].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2275,7 +2275,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#25].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2299,7 +2299,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#27].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2311,7 +2311,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#28].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2323,7 +2323,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#29].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2347,7 +2347,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#3].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2359,7 +2359,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#4].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2383,7 +2383,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#6].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2407,7 +2407,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1028].texts[#8].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2461,7 +2461,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1033].texts[#0].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -2473,7 +2473,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1034].texts[#0].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -3061,7 +3061,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1071].texts[#1].text": {
-      "pl": "Zapukano w drzwi.\\nPośpieszne kroki uciekają na dźwięk, a wtedy obecność znika.",
+      "pl": "Zapukano w drzwi.\nPośpieszne kroki uciekają na dźwięk, a wtedy obecność znika.",
       "kr_sha256": "3cc356c73254ce5d347c78e5b1466a3affe7739677f57ca3351849eb52ac3f6a",
       "en_sha256": "10da556b52ce89bd7f5039fefb5312569ef41bcad61cf32928d48216f2e73281",
       "origin": "ai"
@@ -3151,7 +3151,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1075].texts[#0].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "7f2302c86d005fed4397eef4134c2c03eb6324268449f5cf97595e6307942c31",
       "origin": "ai"
@@ -3433,7 +3433,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1089].texts[#0].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -3505,7 +3505,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#0].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3517,7 +3517,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#1].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3529,7 +3529,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#2].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3541,7 +3541,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#3].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3553,7 +3553,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#4].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3601,7 +3601,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1102].texts[#8].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3619,7 +3619,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#10].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3631,7 +3631,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#11].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3643,7 +3643,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#12].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3679,7 +3679,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#15].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3703,7 +3703,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#17].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3751,7 +3751,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#20].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3793,7 +3793,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#2].speaker": {
-      "pl": "Hungry Kaki",
+      "pl": "Głodny Kaki",
       "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
       "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1",
       "origin": "ai"
@@ -3805,7 +3805,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#3].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3871,7 +3871,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1103].texts[#9].speaker": {
-      "pl": "Thirsty Kaki",
+      "pl": "Spragniony Kaki",
       "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
       "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee",
       "origin": "ai"
@@ -3895,7 +3895,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1104].texts[#10].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -3907,7 +3907,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1104].texts[#11].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -3931,7 +3931,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1104].texts[#13].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"
@@ -4021,7 +4021,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1104].texts[#1].text": {
-      "pl": "Zgadza się.",
+      "pl": "Tak.",
       "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
       "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1",
       "origin": "ai"
@@ -4663,7 +4663,7 @@
       "origin": "ai"
     },
     "dataList[key=D-1901].texts[#0].speaker": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
       "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
       "origin": "ai"

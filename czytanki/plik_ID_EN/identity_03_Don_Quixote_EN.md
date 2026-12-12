@@ -7,7 +7,9 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -22,44 +24,49 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                          |           Sezon | Grzech wyróżniony | Słowa kluczowe           |
-| -------: | ------------------------------------------------- | --------------: | ----------------- | ------------------------ |
-|        0 | LCB Sinner                                        |               0 | Lust              | Bleed                    |
-|      000 | W Corp. L3 Cleanup Agent                          |               0 | Sloth             | Charge, Rupture          |
-|       00 | Shi Assoc. South Section 5 Director               |               0 | Wrath             | Poise                    |
-|       00 | N Corp. Mittelhammer                              |               1 | Wrath             | Tremor, Bleed            |
-|      000 | Cinq Assoc. South Section 5 Director              |               0 | Pride             | —                        |
-|      000 | The Middle Little Sister                          |               3 | Envy              | Bleed                    |
-|       00 | Lobotomy E.G.O::Lantern                           | wydarzenie 9102 | Envy              | Rupture                  |
-|       00 | Blade Lineage Salsu                               |               3 | Sloth             | Poise                    |
-|      000 | T Corp. Class 3 Collection Staff                  |               0 | Glut.             | Tremor                   |
-|      000 | The Manager of La Manchaland                      |               5 | Wrath             | Bleed                    |
-|      000 | Cinq Assoc. East Section 3                        |               — | Glut.             | Poise, Burn              |
-|      000 | Lobotomy E.G.O:: In the Name of Love and Hate     | wydarzenie 9106 | Envy              | Charge, Rupture, Sinking |
-|      000 | Heishou Pack - Wei Branch                         |               6 | Lust              | Rupture, Sinking         |
-|      000 | The Index Proxy - Effloresced E.G.O:: Procuration |               7 | Lust              | Poise, Sinking           |
-|      000 | Haute Couture:: Le Noir Brand Manager             |               8 | Pride             | Charge, Tremor           |
-|      000 | Wedge Office Fixer                                | wydarzenie 9110 | Sloth             | Poise, Tremor            |
+| Rzadkość | Identity                                 | Sezon                                   | Grzech wyróżniony | Tagi                                     | Słowa kluczowe           |
+| -------: | ---------------------------------------- | --------------------------------------- | ----------------- | ---------------------------------------- | ------------------------ |
+|        0 | LCB Sinner                               | Standard                                | Lust              | Limbus Company, LCB                      | Bleed                    |
+|      000 | W Corp. L3 Cleanup Agent                 | Standard                                | Sloth             | W Corp.                                  | Charge, Rupture          |
+|       00 | Shi Assoc. South Section 5 Director      | Standard                                | Wrath             | Fixer, Shi Association                   | Poise                    |
+|       00 | N Corp. Mittelhammer                     | Season 1: Orientation                   | Wrath             | N Corp., N Corp. Fanatic                 | Tremor, Bleed            |
+|      000 | Cinq Assoc. South Section 5 Director     | Standard                                | Pride             | Fixer, Cinq Association                  | —                        |
+|      000 | The Middle Little Sister                 | Season 3: Bon Voyage                    | Envy              | The Fingers, The Middle                  | Bleed                    |
+|       00 | Lobotomy E.G.O::Lantern                  | Walpurgisnacht - II                     | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, | Rupture                  |
+|          |                                          |                                         |                   |   L Corp.                                |                          |
+|       00 | Blade Lineage Salsu                      | Season 3: Bon Voyage [Yield My Flesh to | Sloth             | Syndicate, Blade Lineage                 | Poise                    |
+|          |                                          |   Claim Their Bones]                    |                   |                                          |                          |
+|      000 | T Corp. Class 3 Collection Staff         | Standard                                | Glut.             | T Corp.                                  | Tremor                   |
+|      000 | The Manager of La Manchaland             | Season 5: Oblivion                      | Wrath             | Bloodfiend, Second Kindred, La           | Bleed                    |
+|          |                                          |                                         |                   |   Manchaland                             |                          |
+|      000 | Cinq Assoc. East Section 3               | Standard                                | Glut.             | Fixer, Cinq Association                  | Poise, Burn              |
+|      000 | Lobotomy E.G.O:: In the Name of Love and | Walpurgisnacht - VI                     | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, | Charge, Rupture, Sinking |
+|          |   Hate                                   |                                         |                   |   L Corp.                                |                          |
+|      000 | Heishou Pack - Wei Branch                | Season 6: Zàng Huā Yín                  | Lust              | Heishou Pack, Heishou Pack - Wei Branch, | Rupture, Sinking         |
+|          |                                          |                                         |                   |   H Corp.                                |                          |
+|      000 | The Index Proxy - Effloresced E.G.O::    | Season 7: Kumo no ito · oti on akA      | Lust              | The Fingers, The Index, The House of     | Poise, Sinking           |
+|          |   Procuration                            |                                         |                   |   Spiders                                |                          |
+|      000 | Haute Couture:: Le Noir Brand Manager    | Season 8: Punctum                       | Pride             | Le Noir, Sisyphe                         | Charge, Tremor           |
+|      000 | Wedge Office Fixer                       | Walpurgisnacht - X                      | Sloth             | Fixer, Wedge Office                      | Poise, Tremor            |
 
 ## Profile
 
 ### 0 LCB Sinner — Don Quixote
+Standard
 
-> Don Quixote’s 1st Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | Standard                                                  |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | Limbus Company, LCB                                       |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Joust
 
@@ -145,22 +152,21 @@ Skills deal +10% damage in a won clash.
 - **Defeat Wail:** Keugh… They shall… pay… for this…
 
 ### 000 W Corp. L3 Cleanup Agent — Don Quixote
+Standard
 
-> Don Quixote’s 2nd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 73 (+2,51 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | W_Corp                                                     |
-| Słowa kluczowe            | Charge, Rupture                                            |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 73 (+2,51 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Tagi                      | W Corp.                                                   |
+| Słowa kluczowe            | Charge, Rupture                                           |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Rip
 
@@ -253,22 +259,21 @@ At the start of the combat phase, gain Charge Count by (Gloom Reson. / 3).
 - **Defeat Wail:** I… shan’t ever give up…
 
 ### 00 Shi Assoc. South Section 5 Director — Don Quixote
+Standard
 
-> Don Quixote’s 3rd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Shi                                                        |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Standard                                                  |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 80% / 60%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Tagi                      | Fixer, Shi Association                                    |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Catch Breath
 
@@ -360,22 +365,21 @@ Gain [Haste] by (Wrath Reson. / 3) next turn.
 - **Defeat Wail:** I am certain no longer. The moon wanes. Is there hope of justice’s fulfillment?
 
 ### 00 N Corp. Mittelhammer — Don Quixote
+Season 1: Orientation
 
-> Don Quixote’s 4th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                      |
-| Słowa kluczowe            | Tremor, Bleed                                              |
-| Data aktualizacji         | 20230504                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 1: Orientation                                     |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Tagi                      | N Corp., N Corp. Fanatic                                  |
+| Słowa kluczowe            | Tremor, Bleed                                             |
+| Data aktualizacji         | 20230504                                                  |
 
 #### Umiejętność 1 (×3): Rightful Purge
 
@@ -480,22 +484,21 @@ If this unit is Fanatic, inflict +1 Nails.
 - **Defeat Wail:** Eheeheehee… Perchance… I was powerless… to purge evil.
 
 ### 000 Cinq Assoc. South Section 5 Director — Don Quixote
+Standard
 
-> Don Quixote’s 5th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 72 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Cinq                                                       |
-| Słowa kluczowe            | —                                                          |
-| Data aktualizacji         | 20230720                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 72 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Fixer, Cinq Association                                   |
+| Słowa kluczowe            | —                                                         |
+| Data aktualizacji         | 20230720                                                  |
 
 #### Umiejętność 1 (×3): Remise
 
@@ -598,22 +601,21 @@ If the Speed of all allies is faster than the Speed of all enemies, the fastest 
 - **Defeat Wail:** Ugh... How disgraceful...!
 
 ### 000 The Middle Little Sister — Don Quixote
+Season 3: Bon Voyage
 
-> Don Quixote’s 6th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 3                                                          |
-| HP                        | 86 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Middle_Finger                                              |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20231123                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 3: Bon Voyage                                      |
+| HP                        | 86 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Tagi                      | The Fingers, The Middle                                   |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20231123                                                  |
 
 #### Umiejętność 1 (×3): Checking the Book
 
@@ -763,22 +765,21 @@ Moneta 4: [Attack End] If target is defeated, 1 ally with the least SP heals 6 S
 - **Defeat Wail:** Lest you forget... The Middle remembers... The Middle records... And Vengeance shall rain down upon thee tenfold.
 
 ### 00 Lobotomy E.G.O::Lantern — Don Quixote
+Walpurgisnacht - II
 
-> Don Quixote’s 7th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | wydarzenie 9102                                            |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 50% / 20%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | L_Corp                                                     |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20240111                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Walpurgisnacht - II                                       |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20240111                                                  |
 
 #### Umiejętność 1 (×3): I Shall Nibble Thee!
 
@@ -905,20 +906,19 @@ The ally with the highest [Aggro] Skill Slot heals 4 HP every time they hit an e
 - **Defeat Wail:** Fie, I was the one to be gobbled up by these very fangs...
 
 ### 00 Blade Lineage Salsu — Don Quixote
-
-> Don Quixote’s 8th Identity
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
 | Parametr                  | Wartość bazowa                                             |
 | ------------------------- | ---------------------------------------------------------- |
 | Rzadkość                  | 00                                                         |
-| Sezon                     | 3                                                          |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] |
 | HP                        | 73 (+2,4 za poziom)                                        |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                      |
 | Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                            |
 | Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Blade_Lineage                                              |
+| Tagi                      | Syndicate, Blade Lineage                                   |
 | Słowa kluczowe            | Poise                                                      |
 | Data aktualizacji         | 20240222                                                   |
 
@@ -1043,22 +1043,21 @@ When this unit gains [Poise] Potency using its own Skill or Coin effects: Give 1
 - **Defeat Wail:** A flaw in my techniques... I must have grown complacent. I shall persevere...
 
 ### 000 T Corp. Class 3 Collection Staff — Don Quixote
+Standard
 
-> Don Quixote’s 9th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 95 (+3,26 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | T_Corp                                                     |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20240627                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 95 (+3,26 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | T Corp.                                                   |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20240627                                                  |
 
 #### Umiejętność 1 (×3): Let Us Prepare To Collect
 
@@ -1184,22 +1183,21 @@ When 1 ally with the slowest Speed takes damage from enemies that have [Tremor],
 - **Defeat Wail:** My time collections rate is beneath the baseline...? Ah, thus I am become failure, a fool who knows not how to make the best of her time...
 
 ### 000 The Manager of La Manchaland — Don Quixote
+Season 5: Oblivion
 
-> Don Quixote’s 10th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 63 (+2,17 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 40% / 20%                                            |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | La_Mancha_Land                                             |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20241212                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 5: Oblivion                                        |
+| HP                        | 63 (+2,17 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 40% / 20%                                           |
+| Grzech wyróżniony         | Wrath                                                     |
+| Tagi                      | Bloodfiend, Second Kindred, La Manchaland                 |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20241212                                                  |
 
 #### Umiejętność 1 (×3): Enough is Enough
 
@@ -1535,22 +1533,21 @@ Combat Start: 1 ally with the least HP gains 1 [Damage Up] for every 20% missing
 - **Defeat Wail:** This was to be expected, for we do not possess the strength that our Father wields. Thus we retreat for now, but should more blood spill...
 
 ### 000 Cinq Assoc. East Section 3 — Don Quixote
+Standard
 
-> Don Quixote's 11th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | —                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Cinq                                                       |
-| Słowa kluczowe            | Poise, Burn                                                |
-| Data aktualizacji         | 20250306                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Fixer, Cinq Association                                   |
+| Słowa kluczowe            | Poise, Burn                                               |
+| Data aktualizacji         | 20250306                                                  |
 
 #### Umiejętność 1 (×3): Fa Jin
 
@@ -1714,22 +1711,21 @@ Deal +([Burn] Potency on the target)% damage on Critical Hit (max 15%)
 - **Defeat Wail:** Ne'er did I once imagine that I would be defeated, despite the complicatedness of this contract... F-fie... they are to discover that I have absconded from training in favor of roaming the streets...! Agh, what must I do...?!
 
 ### 000 Lobotomy E.G.O:: In the Name of Love and Hate — Don Quixote
+Walpurgisnacht - VI
 
-> Don Quixote's 12th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9106                                            |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 15%                                            |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | L_Corp                                                     |
-| Słowa kluczowe            | Charge, Rupture, Sinking                                   |
-| Data aktualizacji         | 20250717                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Walpurgisnacht - VI                                       |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 40% / 15%                                           |
+| Grzech wyróżniony         | Envy                                                      |
+| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
+| Słowa kluczowe            | Charge, Rupture, Sinking                                  |
+| Data aktualizacji         | 20250717                                                  |
 
 #### Umiejętność 1 (×3): By Manager Esquire's Orders, I Am Here!
 
@@ -2032,24 +2028,23 @@ If, among allies that gain [Charge] Count using their Base Attack Skills, 1 ally
 - **Defeat Wail:** So... this is what it hath all come to. I'm just like them. I failed the suppression, I'm a useless— Nngh, get out of my head... The voices, make it stop...!
 
 ### 000 Heishou Pack - Wei Branch — Don Quixote
+Season 6: Zàng Huā Yín
 
-> Don Quixote's 13th Identity
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | Heishou Pack, Heishou Pack - Wei Branch, H Corp.          |
+| Słowa kluczowe            | Rupture, Sinking                                          |
+| Data aktualizacji         | 20251120                                                  |
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Black_Beast_Sheep, H_Corp                                  |
-| Słowa kluczowe            | Rupture, Sinking                                           |
-| Data aktualizacji         | 20251120                                                   |
-
-#### Umiejętność 1 (×3): Breakthrough
+#### Umiejętność 1 (×3): Breakthrough [突破]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2074,7 +2069,7 @@ Moneta 1: [On Hit] Inflict +1 [Sinking] Count
 Moneta 2: [On Hit] Inflict 1 [Rupture]  
 Moneta 2: [On Hit] Inflict 1 [Sinking]
 
-#### Umiejętność 2 (×2): Seize the Momentum, Shatter the Wall
+#### Umiejętność 2 (×2): Seize the Momentum, Shatter the Wall [破竹之勢]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2169,7 +2164,7 @@ When activating [Exalted Command], The Lord of Hongyuan Hong Lu gains the follow
   
 On the turn this unit Substituted or Returned to the field, gain 3 [Burgeoning of Horns [發角]]
 
-#### Pasywka bojowa: Explosive Battering Ram
+#### Pasywka bojowa: Explosive Battering Ram [發破角碎]
 
 *od ulepszenia 2; posiadane 3× Glut., posiadane 3× Gloom*
 
@@ -2189,7 +2184,7 @@ When activating [Exalted Command], The Lord of Hongyuan Hong Lu gains the follow
   
 On the turn this unit Substituted or Returned to the field, gain 3 [Burgeoning of Horns [發角]]
 
-#### Pasywka bojowa: Explosive Battering Ram
+#### Pasywka bojowa: Explosive Battering Ram [發破角碎]
 
 *od ulepszenia 4; posiadane 3× Glut., posiadane 3× Gloom*
 
@@ -2236,22 +2231,21 @@ Ally with the fastest Speed: On Hit using a Base Attack Skill against enemies th
 - **Defeat Wail:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
 
 ### 000 The Index Proxy - Effloresced E.G.O:: Procuration — Don Quixote
+Season 7: Kumo no ito · oti on akA
 
-> Don Quixote's 14th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 76 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Index_Finger, Spider_House                                 |
-| Słowa kluczowe            | Poise, Sinking                                             |
-| Data aktualizacji         | 20260108                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
+| HP                        | 76 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | The Fingers, The Index, The House of Spiders              |
+| Słowa kluczowe            | Poise, Sinking                                            |
+| Data aktualizacji         | 20260108                                                  |
 
 #### Umiejętność 1 (×3): Skull Crushing
 
@@ -2606,22 +2600,21 @@ Combat Start: Heal 15 SP for the ally that has the lowest SP
 - **Defeat Wail:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
 
 ### 000 Haute Couture:: Le Noir Brand Manager — Don Quixote
+Season 8: Punctum
 
-> Don Quixote’s 15th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 8                                                          |
-| HP                        | 88 (+3,05 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 40%                                                        |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Le_Noir, Sisyphe                                           |
-| Słowa kluczowe            | Charge, Tremor                                             |
-| Data aktualizacji         | 20261001                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 8: Punctum                                         |
+| HP                        | 88 (+3,05 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 40%                                                       |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Le Noir, Sisyphe                                          |
+| Słowa kluczowe            | Charge, Tremor                                            |
+| Data aktualizacji         | 20261001                                                  |
 
 #### Umiejętność 1 (×3): Cometh the Nail
 
@@ -2986,22 +2979,21 @@ All allied [Charge ID]s take -2% damage this turn for every allied [Charge ID] o
 - **Defeat Wail:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
 
 ### 000 Wedge Office Fixer — Don Quixote
+Walpurgisnacht - X
 
-> Don Quixote’s 16th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9110                                            |
-| HP                        | 72 (+2,52 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Wedge                                                      |
-| Słowa kluczowe            | Poise, Tremor                                              |
-| Data aktualizacji         | 20261112                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Walpurgisnacht - X                                        |
+| HP                        | 72 (+2,52 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Sloth                                                     |
+| Tagi                      | Fixer, Wedge Office                                       |
+| Słowa kluczowe            | Poise, Tremor                                             |
+| Data aktualizacji         | 20261112                                                  |
 
 #### Umiejętność 1 (×3): Collision
 

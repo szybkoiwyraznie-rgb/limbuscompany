@@ -1,268 +1,224 @@
 {
   "entries": {
     "dataList[id=971042].desc": {
-      "pl": "Jesteśmy na punkcie startowym Dungeonu Głębin.\\n\\nZnaleźliśmy się w pokoju, który wygląda na warsztat sprzętów E.G.O.\\n\\n„Jeżeli w teście zdolności uzyskano poniżej 100% wskaźnika synchronizacji, weźcie stąd tylko jedno E.G.O.”\\n\\nGroźny znak ostrzegawczy wita nas wszystkich, a te same słowa powtarzają się bez końca z głośnika.\\n\\nGrzesznicy wszyscy ruszają, by się przyjrzeć, kuszeni znakiem, że możemy tu zabrać sprzęty E.G.O... lecz to, co tam znajdujemy, to podarunki E.G.O.\\n\\n„Co? To nie są sprzęty E.G.O. To są... te podarunki albo coś, prawda?”\\n\\n„Wygląda na to, że E.G.O manifestują się tu w kształcie podarunków E.G.O.”\\n\\n„Hm. Nie możemy zabrać ich wszystkich?”\\n\\n„To Dungeon Głębin. Ponieważ różni się od zwyczajnych Dungeonów Zwierciadlanych, wysoce zalecane jest, by trzymać się jego praw.\\n\\nCo robimy?",
+      "pl": "Punkt startowy lochu wyobrażeń.\n\nWeszliśmy do pomieszczenia przypominającego warsztat, w którym można dostać ekwipunek E.G.O.\n\n‘Jeśli w teście predyspozycji stopień synchronizacji wyniósł poniżej 100%, zabierz tylko jedno E.G.O.’\n\nObok groźnej tablicy ostrzegawczej z głośnika bez końca płynie nagrane ostrzeżenie przed niebezpieczeństwem.\n\nNa słowo “E.G.O” wszyscy Grzesznicy podeszli się przyjrzeć, ale leżą tam… E.G.O Gift.\n\n“Co jest? To nie E.G.O, tylko te prezenty czy coś?”\n\n“Najwyraźniej E.G.O przybiera tu postać E.G.O Gift.”\n\n“Hm. Nie możemy zabrać wszystkich?”\n\n“To loch wyobrażeń. W odróżnieniu od zwykłych Lochów Lustra lepiej przestrzegać praw tego wyobrażenia.”\n\nCo robimy?",
       "kr_sha256": "b512d94263a8d54df0f72f7a38a27f245607dcb0a995c5c2e51f23e1a817f827",
-      "en_sha256": "c2476b3d0fc8d07e29bd16b1a5399498898cfb7fda109628ed624574dcc9bd09",
-      "origin": "ai"
+      "en_sha256": "c2476b3d0fc8d07e29bd16b1a5399498898cfb7fda109628ed624574dcc9bd09"
     },
     "dataList[id=971042].options[#0].message": {
-      "pl": "Bierzemy płonącą rękawicę.",
+      "pl": "Zabrać rozżarzoną rękawicę.",
       "kr_sha256": "aaf6876d9fd3d6bd0826c03680f0bf8dd11e0735c39a80eb75b4dd31f4155442",
-      "en_sha256": "643225b63d103558de93d765ddf7f6eaad6120b8f66e04be814b9b57ee072f70",
-      "origin": "ai"
+      "en_sha256": "643225b63d103558de93d765ddf7f6eaad6120b8f66e04be814b9b57ee072f70"
     },
     "dataList[id=971042].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Poparzenia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "eada4a008aca084de3d0f6e4c7bae91dc4ce12730bbd9cb4bdb8f7b92de23ef8",
-      "en_sha256": "67944ba04fed3a4be0f7137ebb302e5d831c7dd035f156eee84936279be7c33e",
-      "origin": "ai"
+      "en_sha256": "67944ba04fed3a4be0f7137ebb302e5d831c7dd035f156eee84936279be7c33e"
     },
     "dataList[id=971042].options[#0].result[#0]": {
-      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\\n\\nBierzemy podarunek E.G.O „Zapalające Rękawice”.",
+      "pl": "Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?\n\nWzięliśmy E.G.O Gift o nazwie Rękawica Zapłonowa.",
       "kr_sha256": "bc011cbab6ea6e249d534226957017f92f59d12a7cf7be3209019eac3aa653e3",
-      "en_sha256": "e1a71d6b060b57262b471128f3cb838bfcfa5535d4b11477d4875ab5c760b199",
-      "origin": "ai"
+      "en_sha256": "e1a71d6b060b57262b471128f3cb838bfcfa5535d4b11477d4875ab5c760b199"
     },
     "dataList[id=971042].options[#1].message": {
-      "pl": "Bierzemy buty bojowe z kolczastymi dodatkami.",
+      "pl": "Zabrać buty bojowe z kolczastymi ozdobami.",
       "kr_sha256": "bfc4a73f5d55ed0c768b12d20168cec1f51853ad68b8c8e36f25501516467c91",
-      "en_sha256": "9836b4f2de9104cdcb41fcc1a179b9adf370e170151e79d948e27b6281d3a482",
-      "origin": "ai"
+      "en_sha256": "9836b4f2de9104cdcb41fcc1a179b9adf370e170151e79d948e27b6281d3a482"
     },
     "dataList[id=971042].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Rupture",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "f5c59265df5dc26a4fdd08bfd075b1fc966aa83364d38535fe7d33f4d4fb032c",
-      "en_sha256": "6c87a01caa273e0217f0f7aeeaff3bb784e12ce5b845027d2f4adf1d0852cabc",
-      "origin": "ai"
+      "en_sha256": "6c87a01caa273e0217f0f7aeeaff3bb784e12ce5b845027d2f4adf1d0852cabc"
     },
     "dataList[id=971042].options[#1].result[#0]": {
-      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\\n\\nBierzemy podarunek E.G.O „Kolczaste Buty Bojowe”.",
+      "pl": "Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?\n\nWzięliśmy E.G.O Gift o nazwie Kolczaste Buty Bojowe.",
       "kr_sha256": "37cdac267c3703015f7d2ad450ae76f2d764e946e5d5399ec7c540bee99cf8fb",
-      "en_sha256": "0acba0c8e28e82f54c75aa4022d5c1766cb1ce885d31218bce3e1301882d9323",
-      "origin": "ai"
+      "en_sha256": "0acba0c8e28e82f54c75aa4022d5c1766cb1ce885d31218bce3e1301882d9323"
     },
     "dataList[id=971042].options[#2].message": {
-      "pl": "Bierzemy spray czyszczący.",
+      "pl": "Zabrać spray czyszczący.",
       "kr_sha256": "c2f13c9065e674b40020b11c2df695897bcee2f3e3af63625a6a40a8c1485315",
-      "en_sha256": "d957a06209bae476e1566aa34e1b97b18e76536c17dee01dead05f411bc4aca1",
-      "origin": "ai"
+      "en_sha256": "d957a06209bae476e1566aa34e1b97b18e76536c17dee01dead05f411bc4aca1"
     },
     "dataList[id=971042].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
-      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
-      "origin": "ai"
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802"
     },
     "dataList[id=971042].options[#2].result[#0]": {
-      "pl": "To wydaje się najlepiej pasować do sytuacji, w której się znajdujemy.\\n\\nBierzemy podarunek E.G.O „Iluzoryczne Polowanie”.",
+      "pl": "Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?\n\nWzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.",
       "kr_sha256": "f4a224634d741bbf021e65164ea3d4c970751703569d3fba2a44d30f04c66bb0",
-      "en_sha256": "8e2dde5ad5f09bbb11a5cee98f6c00d67a29c2f961bcd77cf0b8fbd5e5323178",
-      "origin": "ai"
+      "en_sha256": "8e2dde5ad5f09bbb11a5cee98f6c00d67a29c2f961bcd77cf0b8fbd5e5323178"
     },
     "dataList[id=971043].desc": {
-      "pl": "Napotykamy grupę badaczy gorliwie przeglądających różne dokumenty.\\n\\nToczą debatę o dwa tematy: emocjach i płomieniu.\\n\\n„Zwykłe płomienie nie zdają się bardzo krzywdzić Anomalii. Czemu więc to działa, dziwna sprawa...?”\\n\\n„Być może większy stopień gniewliwych emocji otwiera przestrzeń, by żar ognia dosięgnął Anomalii i Zniekształconych, obu bytów nieznajomych.”\\n\\nMuseli spostrzec nas uważnie nasłuchujących ich rozmowy—jeden z nich podchodzi do nas z błyskiem w oczach.\\n\\n„Czy ty jesteś „próbką”, która zgodziła się na ten eksperyment?”\\n\\n„Jeśli tak, przymierz to.”\\n\\nW dłoniach badacza było coś, co wyglądało jak zapałka zapłonowa... albo maszyna testująca jakiegoś rodzaju.",
+      "pl": "Miejsce, gdzie zebrało się mnóstwo badaczy żarliwie przeglądających materiały.\n\nToczą dyskusję na temat emocji i ognia.\n\n“Zwykły ogień nie wyrządza Anomaliom większych szkód. To czemu ten…”\n\n“Może im silniejszy gniew, tym bardziej jego żar sięga nieznanych bytów, czyli Anomalii i Zniekształceń.”\n\nMoże dlatego, że przysłuchiwaliśmy się z zaciekawieniem, jeden z badaczy podchodzi do nas z błyskiem w oku.\n\n“To ty jesteś tą próbką, która zgodziła się na eksperyment?”\n\n“Jeśli tak, załóż to.”\n\nBadacz podał nam coś, co przypominało świecę zapłonową, a może jakiś tester.",
       "kr_sha256": "3660066b6152cd4b606471f15c8b3bdfeb3c9bf03fefd26e1396b87b79c0f652",
-      "en_sha256": "0a5e5a4c8420291f330f039162eff58228a76d84144718e381f2a0ffe5a4e582",
-      "origin": "ai"
+      "en_sha256": "0a5e5a4c8420291f330f039162eff58228a76d84144718e381f2a0ffe5a4e582"
     },
     "dataList[id=971043].options[#0].message": {
-      "pl": "Pomyliliście mnie z kimś innym.",
+      "pl": "Chyba nas z kimś pomylono.",
       "kr_sha256": "34029c0a2667a6b7073c2f283466490c055da1b682637fdb839d59dfcbf50a95",
-      "en_sha256": "ef3c953225c01c59f3326d1788accbdfbba3b4a4c537d33194dbf654810006a7",
-      "origin": "ai"
+      "en_sha256": "ef3c953225c01c59f3326d1788accbdfbba3b4a4c537d33194dbf654810006a7"
     },
     "dataList[id=971043].options[#0].result[#0]": {
-      "pl": "„Co? Nie jesteś próbką?”\\n\\n„To czego diabła robisz tutaj? Wynoś się, natychmiast!”\\n\\nWyrzucono nas.",
+      "pl": "“Co, to nie wy?”\n\n“To czemu tu weszliście? Nie przeszkadzajcie i wynocha!”\n\nWyrzucono nas.",
       "kr_sha256": "a4a8d2ab12fd6085be965344b31aa4d4beaf14f477e795290a976e15fbb1f37f",
-      "en_sha256": "eb9740665aedd60bb9eb604213623ced593c9bbe8bd2b7992b3e6165e34f4aba",
-      "origin": "ai"
+      "en_sha256": "eb9740665aedd60bb9eb604213623ced593c9bbe8bd2b7992b3e6165e34f4aba"
     },
     "dataList[id=971043].options[#1].message": {
-      "pl": "To my jesteśmy 'próbkami'.",
+      "pl": "To my jesteśmy próbkami.",
       "kr_sha256": "ae842849f33db17a5bf34ecbac176a31d5084b17ab00b74a26787623377ddd84",
-      "en_sha256": "7a987d78fe0dcc6f619f839bca69ce0c3c6017d049b3b63869f8d289b350d386",
-      "origin": "ai"
+      "en_sha256": "7a987d78fe0dcc6f619f839bca69ce0c3c6017d049b3b63869f8d289b350d386"
     },
     "dataList[id=971043].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Żądzy — podarunek E.G.O Poparzenia.",
+      "pl": "Test z ułatwieniem (Gniew · Żądza): otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "d9511e887525ac79a06765e4b1e4c1f0d499147bfef16385946336fee554db8c",
-      "en_sha256": "154382762b0c4bf303c402d784fbd97bf7df780340881b79c95fea29101593dd",
-      "origin": "ai"
+      "en_sha256": "154382762b0c4bf303c402d784fbd97bf7df780340881b79c95fea29101593dd"
     },
     "dataList[id=971044].desc": {
-      "pl": "Kilku badaczy porusza się zajętym ruchem w gorączkowo wyglądającym laboratorium.\\n\\nCzy coś uciekło, czy coś?\\n\\nGdy staliśmy tam osłupiając nad bałaganem, ktoś podszedł do Grzeszników.\\n\\n„Odsuńcie się z drogi!”\\n\\n„A-a właściwie, wiecie co? Idealny moment.”\\n\\n„Zjedzcie to. No, nie mamy wiele czasu do terminu raportu badania klinicznego!”",
+      "pl": "W gorączkowo zabieganym laboratorium badacze uwijają się jak w ukropie.\n\nCzyżby coś uciekło?\n\nGdy staliśmy bezradnie, zastanawiając się, co się dzieje, ktoś podszedł do Grzeszników.\n\n“Nie tarasujcie przejścia, z drogi!”\n\n“A, nie, czekajcie. Wy możecie spróbować.”\n\n“Szybko, jedzcie. Do oddania wyników badania klinicznego zostało już tylko parę minut!”",
       "kr_sha256": "b5ffe6d48a387f7e5d1fa84cad523c1e0e6c52bb4cb6114fc6039ae33dca29f7",
-      "en_sha256": "d3f1238846d3b1881c8f1d4800943d2cf02388f702046ec3212f59b30971654a",
-      "origin": "ai"
+      "en_sha256": "d3f1238846d3b1881c8f1d4800943d2cf02388f702046ec3212f59b30971654a"
     },
     "dataList[id=971044].options[#0].message": {
-      "pl": "Zjedz to.",
+      "pl": "Skosztować.",
       "kr_sha256": "03de2db63d782e91a905d518380a8096d6a342c7315788dc5411a946931997d8",
-      "en_sha256": "b88b907063b6332a658349c619bf94577bf255bd55a4a8331af32aa59167683a",
-      "origin": "ai"
+      "en_sha256": "b88b907063b6332a658349c619bf94577bf255bd55a4a8331af32aa59167683a"
     },
     "dataList[id=971044].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Smutku. Sukces daje podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "6d83d539c6bd5b16bbe3b0169a055d73ba9f91e5db213ad4a601fc472111efac",
-      "en_sha256": "0893b716218cf1a9e70368502bd56c90ab67c51609fa5a08ff30279f9b553ba7",
-      "origin": "ai"
+      "en_sha256": "0893b716218cf1a9e70368502bd56c90ab67c51609fa5a08ff30279f9b553ba7"
     },
     "dataList[id=971044].options[#1].message": {
-      "pl": "Nie zjemy tego, nie wiedząc nawet, co to jest.",
+      "pl": "Nie możemy jeść czegoś, nie wiedząc, co to jest.",
       "kr_sha256": "2b9b54ab4b4b657c3e72e0798a667e8ba7805c7ff3802b5adee347cde38254f9",
-      "en_sha256": "aad9cf6156b7697ee7db7053a6e1c40e751f552b64437aef3db5db9b54875ac0",
-      "origin": "ai"
+      "en_sha256": "aad9cf6156b7697ee7db7053a6e1c40e751f552b64437aef3db5db9b54875ac0"
     },
     "dataList[id=971044].options[#1].result[#0]": {
-      "pl": "„No to wynoście się z drogi!”\\n\\nBadacz odepchnął nas na bok.",
+      "pl": "“To z drogi!”\n\nBadacz nas odepchnął.",
       "kr_sha256": "09f8b1104b6a080efeb969c077ca6f4c7160b1282f94aa34602237ccdf2a6812",
-      "en_sha256": "fb59274a324167209224c5e12a553c2a08bcd2ff33e03cf4454c0af733dfc334",
-      "origin": "ai"
+      "en_sha256": "fb59274a324167209224c5e12a553c2a08bcd2ff33e03cf4454c0af733dfc334"
     },
     "dataList[id=971045].desc": {
-      "pl": "Wewnątrz jednostki izolacyjnej widzimy Ardor Blossom Moth.\\n\\nMałe, karmazynowe cząstki płomienia otaczają ją jak aura.\\n\\nPłonące skrzydła gasną na jedną chwilę, by w następnej wrzać z pełną siłą...\\n\\nNieustająca próba podpalenia wszystkiego wokół niej.\\n\\n„Cóż za piękny okaz, ten Ardor Blossom Moth. Skończyliście obserwacje?”\\n\\n„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”\\n\\n„Wciąż jest wiele nieznajomych, lecz i tak.”\\n\\n„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Ardor Blossom Moth?”",
+      "pl": "W izolatce widać Ćmę Płomiennego Kwiatu.\n\nWokół niej, niczym pył, rozsypane są czerwone iskry.\n\nSkrzydła nagle gasną, by zaraz znów zapłonąć…\n\nBez ustanku próbuje podpalić wszystko, czego dotknie.\n\n“Ćma Płomiennego Kwiatu to wspaniała Anomalia. Skończyli państwo obserwację?”\n\n“Dowiedzieliśmy się tu o niej bardzo wiele.”\n\n“Choć oczywiście wielu rzeczy wciąż nie wiemy.”\n\n“Skoro już o tym mowa, czy znają państwo nazwę E.G.O Gift, który można otrzymać od Ćmy Płomiennego Kwiatu?”",
       "kr_sha256": "0eef1e56fe4e768bc5990003ee86daf244ab42b50bc9c884fec6d7e9f83cd6ce",
-      "en_sha256": "5f9be3fc801e98cce8e14c069fc542055f45992dc172638a43e476ce102eca41",
-      "origin": "ai"
+      "en_sha256": "5f9be3fc801e98cce8e14c069fc542055f45992dc172638a43e476ce102eca41"
     },
     "dataList[id=971045].options[#0].message": {
       "pl": "Podwodny Kwiat",
       "kr_sha256": "9daa2979a23e356883d6b0af2d6104021fa6317a550ea269a26013fc3b2fe87d",
-      "en_sha256": "9c9f166dd90fc07251193e26cc5b85f89c32f78f376bd74e9db1b149c786e3b5",
-      "origin": "ai"
+      "en_sha256": "9c9f166dd90fc07251193e26cc5b85f89c32f78f376bd74e9db1b149c786e3b5"
     },
     "dataList[id=971045].options[#0].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Poparzenia",
+      "pl": "Za poprawną odpowiedź otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "5c66cb5f012c57f93eee0614fbfceced0a6f517c745f047045a7ea8793326b96",
-      "en_sha256": "7588875b06c7912b2357b3425b8848a8c3034f8b15eecb8bb30fcf21585f3c99",
-      "origin": "ai"
+      "en_sha256": "7588875b06c7912b2357b3425b8848a8c3034f8b15eecb8bb30fcf21585f3c99"
     },
     "dataList[id=971045].options[#0].result[#0]": {
-      "pl": "„.......”\\n\\n„Przypatrujcie się uważniej następnym razem.”\\n\\nBadacz przeczkał obok nas.",
+      "pl": "“…”\n\n“Chyba powinni państwo jeszcze trochę poobserwować.”\n\nBadacz odwrócił wzrok i nas minął.",
       "kr_sha256": "ce0d5fde66bd061dd2bdfbe3c27e95bff900d3255f4779c11eede193b9794abf",
-      "en_sha256": "f23cc0f1e1f760593150ce387764375cb8e8846720a86473879450794eafa508",
-      "origin": "ai"
+      "en_sha256": "f23cc0f1e1f760593150ce387764375cb8e8846720a86473879450794eafa508"
     },
     "dataList[id=971045].options[#1].message": {
       "pl": "Sen Piekielnego Motyla",
       "kr_sha256": "465e96c0c8bb4bb58860792032605b6cb344fe0b5a3473cf7cdbeaa807e87f33",
-      "en_sha256": "5a68f122da0fdc685f3d194ab320303a860d57a37e67bf002d4ce3380d327b7f",
-      "origin": "ai"
+      "en_sha256": "5a68f122da0fdc685f3d194ab320303a860d57a37e67bf002d4ce3380d327b7f"
     },
     "dataList[id=971045].options[#1].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Poparzenia",
+      "pl": "Za poprawną odpowiedź otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "5c66cb5f012c57f93eee0614fbfceced0a6f517c745f047045a7ea8793326b96",
-      "en_sha256": "7588875b06c7912b2357b3425b8848a8c3034f8b15eecb8bb30fcf21585f3c99",
-      "origin": "ai"
+      "en_sha256": "7588875b06c7912b2357b3425b8848a8c3034f8b15eecb8bb30fcf21585f3c99"
     },
     "dataList[id=971045].options[#1].result[#0]": {
-      "pl": "„To była właśnie ta nazwa. Znacie Ardor Blossom Moth bardzo dobrze.”\\n\\n„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”\\n\\n„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”\\n\\nOtrzymujecie płonący, migoczący płomień. Zdaje się pochodzić bezpośrednio od samej Ardor Blossom Moth.",
+      "pl": "“Tak, właśnie tak się nazywał. Widzę, że dobrze znają państwo Ćmę Płomiennego Kwiatu.”\n\n“Ale to nie wszystko. Ostatnio zaczęła dawać też coś takiego.”\n\n“Proszę. Na pamiątkę spotkania bratnich dusz.”\n\nDostaliśmy płonący płomyk, jakby prosto od Ćmy Płomiennego Kwiatu.",
       "kr_sha256": "1093d0ae5b7fa38b9a2bd576a69afe8b2f270fbf0cf1913b5673e67dd8884c71",
-      "en_sha256": "6d83495948ce418dff0d7d79847a92373cd4021c8745d3fb1fa932ddfb266170",
-      "origin": "ai"
+      "en_sha256": "6d83495948ce418dff0d7d79847a92373cd4021c8745d3fb1fa932ddfb266170"
     },
     "dataList[id=971046].desc": {
-      "pl": "Wewnątrz jednostki izolacyjnej widzimy Faelantern.\\n\\nWróżka o cyjanowym odcieniu leci ku powykręcanym, starożytnym gałęziom drzewa i mięko siada na jednej z nich.\\n\\nGałąź, na której siedzi wróżka, kołysze się, jakby kusiła nas, byśmy podeszli bliżej...\\n\\nJasne, niezliczone żółte oczy lśnią z cieni pod jej korzeniami.\\n\\n„Cóż za piękny okaz, ten Faelantern. Skończyliście obserwacje?”\\n\\n„Niedawno nauczyliśmy się bardzo dużo o tej Anomalii.”\\n\\n„Wciąż jest wiele nieznajomych, lecz i tak.”\\n\\n„Nawiasem mówiąc, pytanie na gorąco. Jaki podarunek E.G.O można zdobyć z Faelantern?”",
+      "pl": "W izolatce widać Wróżkową Latarnię.\n\nNa gałąź, jakby splecioną ze starych drzew, sfruwa wróżka spowita błękitnym światłem.\n\nGałąź, na której przysiadła, kołysze się, jakby nas przywoływała…\n\na tam, gdzie styka się z korzeniami, wpatrują się w nas niezliczone jaskrawożółte oczy.\n\n“Wróżkowa Latarnia to wspaniała Anomalia. Skończyli państwo obserwację?”\n\n“Dowiedzieliśmy się tu o niej bardzo wiele.”\n\n“Choć oczywiście wielu rzeczy wciąż nie wiemy.”\n\n“Skoro już o tym mowa, czy znają państwo nazwę E.G.O Gift, który można otrzymać od Wróżkowej Latarni?”",
       "kr_sha256": "1d2bddf376274e9f2a47e5ce7c9bb65c603c4187828c47e13a85f81905818dad",
-      "en_sha256": "7cd482cfea162e64dd61884dce4063c57067117a903c945d7e7ce766bf172f23",
-      "origin": "ai"
+      "en_sha256": "7cd482cfea162e64dd61884dce4063c57067117a903c945d7e7ce766bf172f23"
     },
     "dataList[id=971046].options[#0].message": {
-      "pl": "— nazwa] Koszmara Środka Zimy",
+      "pl": "Koszmar Nocy Zimowej",
       "kr_sha256": "70cb6c0be404bf42a6de37693d5d8a24200d9a59692bff1e470d9aac2106903c",
-      "en_sha256": "b88a9a7bcaa8d5577c12788c59c310155b051aa88ed81edb69d446d5be2265a9",
-      "origin": "ai"
+      "en_sha256": "b88a9a7bcaa8d5577c12788c59c310155b051aa88ed81edb69d446d5be2265a9"
     },
     "dataList[id=971046].options[#0].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Rupture",
+      "pl": "Za poprawną odpowiedź otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "89958bc2245896ea0cee38b18dcb2f669c5c89ac2ecf08e0e5cdc20ea7770d9a",
-      "en_sha256": "5adc1f7fd7433c000634cf520aa72c9ee45ee55655840a8d9eb44b25c357d4f8",
-      "origin": "ai"
+      "en_sha256": "5adc1f7fd7433c000634cf520aa72c9ee45ee55655840a8d9eb44b25c357d4f8"
     },
     "dataList[id=971046].options[#0].result[#0]": {
-      "pl": "„To była właśnie ta nazwa. Znacie Faelantern bardzo dobrze.”\\n\\n„Lecz to nie wszystko. Niedawno zaczęła też wydawać te rzeczy.”\\n\\n„Weźcie to ze sobą. Po prostu cieszę się, że spotkałem pokrewną duszę.”\\n\\nOtrzymujecie kostną gałązkę. Zdaje się pochodzić bezpośrednio od samego Faelantern.",
+      "pl": "“Tak, właśnie tak się nazywał. Widzę, że dobrze znają państwo Wróżkową Latarnię.”\n\n“Ale to nie wszystko. Ostatnio zaczęła dawać też coś takiego.”\n\n“Proszę. Na pamiątkę spotkania bratnich dusz.”\n\nDostaliśmy wychudłą gałązkę, jakby prosto od Wróżkowej Latarni.",
       "kr_sha256": "3e4dc39e3cd8ac83edd3e4de50ce49156a333ae79e6a7a23c282866e050fe52e",
-      "en_sha256": "9877987663f2ad8adef58c821b0d5b01cbad20e919c21e32099d1cf5be129f5c",
-      "origin": "ai"
+      "en_sha256": "9877987663f2ad8adef58c821b0d5b01cbad20e919c21e32099d1cf5be129f5c"
     },
     "dataList[id=971046].options[#1].message": {
-      "pl": "Wklęśnięcie",
+      "pl": "Wklęsłość",
       "kr_sha256": "d873b9365ee3d3e59f5064cc2f5c2f04f4a6775215e63d0b60606ceb1bb02419",
-      "en_sha256": "43fdf1c168491848f80054d5c4f504130742c3b18a277da237de4903d97f22ae",
-      "origin": "ai"
+      "en_sha256": "43fdf1c168491848f80054d5c4f504130742c3b18a277da237de4903d97f22ae"
     },
     "dataList[id=971046].options[#1].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Rupture",
+      "pl": "Za poprawną odpowiedź otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "89958bc2245896ea0cee38b18dcb2f669c5c89ac2ecf08e0e5cdc20ea7770d9a",
-      "en_sha256": "5adc1f7fd7433c000634cf520aa72c9ee45ee55655840a8d9eb44b25c357d4f8",
-      "origin": "ai"
+      "en_sha256": "5adc1f7fd7433c000634cf520aa72c9ee45ee55655840a8d9eb44b25c357d4f8"
     },
     "dataList[id=971046].options[#1].result[#0]": {
-      "pl": "„.......”\\n\\n„Przypatrujcie się uważniej następnym razem.”\\n\\nBadacz przeczkał obok nas.",
+      "pl": "“…”\n\n“Chyba powinni państwo jeszcze trochę poobserwować.”\n\nBadacz odwrócił wzrok i nas minął.",
       "kr_sha256": "ce0d5fde66bd061dd2bdfbe3c27e95bff900d3255f4779c11eede193b9794abf",
-      "en_sha256": "f23cc0f1e1f760593150ce387764375cb8e8846720a86473879450794eafa508",
-      "origin": "ai"
+      "en_sha256": "f23cc0f1e1f760593150ce387764375cb8e8846720a86473879450794eafa508"
     },
     "dataList[id=971047].desc": {
-      "pl": "Na końcu tego korytarza grupa badaczy prowadzi dyskusję przed nienaturalnie ciemnym miejscem.\\n\\nSpostrzegłszy naszą obecność, ich twarze jaśnieją, gdy podchodzą do nas.\\n\\n„Bądźcie łaskawi, zbadacie dla nas ten teren przed nami?”\\n\\n„Pomożemy z najlepszych naszych zdolności, jeżeli zaakceptujecie.”",
+      "pl": "W długim korytarzu, przed pogrążonym w ciemności miejscem, rozmawiają badacze.\n\nNa nasz widok podchodzą, wyraźnie ucieszeni.\n\n“Hej, wy. Moglibyście zbadać, co jest dalej?”\n\n“Jeśli się zgodzicie… pomożemy wam, jak tylko zdołamy.”",
       "kr_sha256": "d12691ebe3c5f2235f4b7f210514289b324ee52aca6303f279f495bda80f68e5",
-      "en_sha256": "1c58145ae82df01355b10a9ff9f1373fed3830312ae91ebaa729f35157ff1c24",
-      "origin": "ai"
+      "en_sha256": "1c58145ae82df01355b10a9ff9f1373fed3830312ae91ebaa729f35157ff1c24"
     },
     "dataList[id=971047].options[#0].message": {
-      "pl": "Przyjmij i prowadź badania.",
+      "pl": "Zgodzić się na badanie.",
       "kr_sha256": "9006052f729352ba118a2aebd0b4b18ea3f58d2d703e4a3315c33a5adae45d12",
-      "en_sha256": "e58fc4a758b9474a85dd3445d3b4971220d87ab19ac5c0ae11735557ee9c45ed",
-      "origin": "ai"
+      "en_sha256": "e58fc4a758b9474a85dd3445d3b4971220d87ab19ac5c0ae11735557ee9c45ed"
     },
     "dataList[id=971047].options[#0].messageDesc": {
-      "pl": "Uzdrawia wszystkich sojuszników\\nTest z Przewagą Dumy i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Wszyscy sojusznicy odzyskują HP\nTest z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "4c03c14655b2e99cd36efcf76c50da4f51a8aa299f0451bb2c0a9946750db4be",
-      "en_sha256": "062383cd71bd045542e567aa1779f1abfc040f2b6520fe32a44a0ac2cea75418",
-      "origin": "ai"
+      "en_sha256": "062383cd71bd045542e567aa1779f1abfc040f2b6520fe32a44a0ac2cea75418"
     },
     "dataList[id=971047].options[#1].message": {
-      "pl": "Odmawiamy.",
+      "pl": "Odmówić.",
       "kr_sha256": "74e57466045f2325801170746f05561e43ba78de7ae78c02e9cdb4e66bc55918",
-      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b",
-      "origin": "ai"
+      "en_sha256": "f78d9bb769de02f1c309398d6ed3b061d7859760f168244c7a9b9e0d19d82e0b"
     },
     "dataList[id=971047].options[#1].result[#0]": {
-      "pl": "„Dobrze, jeśli nie chcecie, to nic.”\\n\\n„To my nie jesteśmy tymi, którzy tracą okazję do dobrego interesu.”\\n\\nBadacze wszyscy odwrócili się bez chwili wahania.",
+      "pl": "“No cóż, jak nie, to nie.”\n\n“Skoro chcecie przepuścić dobrą okazję, nie ma powodu was zatrzymywać.”\n\nBadacze bez żalu odwrócili się plecami.",
       "kr_sha256": "ed47c8b162d08b276f43c34ebae35ef10363e824cfaea37e7986e804db08b224",
-      "en_sha256": "b95b78b8dcb278c9aaeeb5e6cb4f0ea1576081345bc4bf72e09e1a92f27ce0be",
-      "origin": "ai"
+      "en_sha256": "b95b78b8dcb278c9aaeeb5e6cb4f0ea1576081345bc4bf72e09e1a92f27ce0be"
     },
     "dataList[id=971048].desc": {
-      "pl": "Kilka nieuporządkowanych, rozpaczliwych liter wykrojonych jest w ścianie nożami.\\n\\nPraktycznie czuję czyste przerażenie i desperację ich autorów z dzikich liter.\\n\\nPrzy bliższym przypatrzeniu głębokie znaki opowiadają opowieść napisaną w przerażeniu.\\n\\n'Szturmuja nas potwory slysze ich oddech zblizaja sie i zaraz nas wszystkich zabija'\\n\\n'Ratujcie prosze kogokolwiek cokolwiek ratujcie nie chce umrzec'\\n\\n'Strach pędzi ludzi do szaleństwa. Potwory są blisko, czuję dudnienie ich kroków. Właśnie nadchodzą…'\\n\\nPośrodku widać niedokończone zdania.\\n\\nŚmierć wykroiła głębokie znaki pomiędzy nimi.",
+      "pl": "Na ścianie kłębią się napisy wyryte nożem.\n\nNabazgrane, pogmatwane litery bez reszty zdradzają desperację tego, kto je wyrył.\n\nGdy przyglądam się z bliska, widzę, że w głębokie rysy wsiąkły słowa drżące ze strachu.\n\n‘Nadchodzą słychać potwory ich oddech jest coraz bliżej zaraz nas zabiją’\n\n‘Ratunku ratunku błagam niech ktoś mnie ratuje nie chcę umierać’\n\n‘Ludzie wariują ze strachu. Potwory są tuż-tuż. Pewnie zaraz…’\n\nTu i ówdzie widać niedokończone napisy.\n\nŚlady kogoś, kto uciekł, nie zdążywszy dopisać, przesiąkły śmiercią.",
       "kr_sha256": "b5b3a547afaa4571c2b9469c570da07c382c909cbca35aa95aff4ec960041115",
-      "en_sha256": "faa9c840fbf8853f7828cf45b2a4697c338828ad0892a52bd17a60203611a167",
-      "origin": "ai"
+      "en_sha256": "faa9c840fbf8853f7828cf45b2a4697c338828ad0892a52bd17a60203611a167"
     },
     "dataList[id=971048].options[#0].message": {
-      "pl": "Ignorujemy i ruszamy dalej.",
+      "pl": "Zignorować.",
       "kr_sha256": "910496dc298a31f95eba1ae6239ce9e375b13a79d7a664c166daed21f89f397a",
-      "en_sha256": "a62c54612b9ce51bffac10a9c43fd49fee3c3de2c5be64cf4fc6514d8e1e6f62",
-      "origin": "ai"
+      "en_sha256": "a62c54612b9ce51bffac10a9c43fd49fee3c3de2c5be64cf4fc6514d8e1e6f62"
     },
     "dataList[id=971048].options[#0].result[#0]": {
-      "pl": "Z rozglądania się w tym miejscu nic dobrego nie może wyniknąć. To nie będzie dobre dla Grzeszników.\\n\\nPostanowiliśmy szybko oddalić się od tego miejsca.",
+      "pl": "Dłuższy pobyt w takim miejscu źle wpłynie na Grzeszników.\n\nPostanowiliśmy nie przyglądać się i szybko przejść dalej.",
       "kr_sha256": "46f49a0e645651279c953010c5c97dac7ee7ea7bdb9b79521dab8dfb5125506d",
-      "en_sha256": "048b68dd8126c5d5e0badda9ea64eedd413aef04d1119d5d462bd06cabe31593",
-      "origin": "ai"
+      "en_sha256": "048b68dd8126c5d5e0badda9ea64eedd413aef04d1119d5d462bd06cabe31593"
     },
     "dataList[id=971048].options[#1].message": {
-      "pl": "Rozglądamy się trochę dłużej.",
+      "pl": "Rozejrzeć się jeszcze trochę.",
       "kr_sha256": "595b297f0320ee4cd6a456cc129016d3cd6a17a2fbe30873270bc807582ce728",
-      "en_sha256": "cadf613ad1d7353b7a3bdb289b9c4100749979eba0ada2ba197d3b482ef2be6c",
-      "origin": "ai"
+      "en_sha256": "cadf613ad1d7353b7a3bdb289b9c4100749979eba0ada2ba197d3b482ef2be6c"
     },
     "dataList[id=971048].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Smutku. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "564ab61291107ee86fdd7374b59843bdbf596847bedae5d011144858220614ca",
-      "en_sha256": "5ec88311640abb094e376c582fd94ce4840133f2ce199357edb7e8203e373a90",
-      "origin": "ai"
+      "en_sha256": "5ec88311640abb094e376c582fd94ce4840133f2ce199357edb7e8203e373a90"
     }
   }
 }

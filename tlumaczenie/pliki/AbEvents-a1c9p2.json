@@ -1,172 +1,144 @@
 {
   "entries": {
     "dataList[id=132001].behaveDesc": {
-      "pl": "Który Grzesznik sięgnie po tamten cień?",
+      "pl": "Który Grzesznik zdoła tego dosięgnąć?",
       "kr_sha256": "01742a7d60933140e5d8869480b828a46c01566c8d947b06d23f147aeba42b1f",
-      "en_sha256": "9612f61ac8859a589d22ce99a867fb88e916f03f90919993a0efa50b1f77f0e3",
-      "origin": "ai"
+      "en_sha256": "9612f61ac8859a589d22ce99a867fb88e916f03f90919993a0efa50b1f77f0e3"
     },
     "dataList[id=132001].eventDesc": {
-      "pl": "W środku płonącego motyla zalega ciemny cień.\\n\\nJego kształt był niewyraźny i zmienny, a jednak... jakoś wiadomo, że ów cień jest samym rdzeniem motyla.\\n\\nGdyby dało się go oddzielić od płomieni, może żar by na chwilę osłabł.",
+      "pl": "Pośrodku ćmy o kształcie płomienia tkwi ciemny cień.\n\nNie widać dokładnie jego kształtu… a jednak jakoś wiadomo, że ten cień to rdzeń ćmy.\n\nGdyby udało się go wyrwać, może choć na chwilę ogień by przygasł.",
       "kr_sha256": "fd87424303d915c2782bcf00bc5dd1f349bb580c2a7dd47223b37b262ef251e8",
-      "en_sha256": "f588f8b38350645bb5f01c12838f1b0608d8b2c9e7a176586ec4315564120ea7",
-      "origin": "ai"
+      "en_sha256": "f588f8b38350645bb5f01c12838f1b0608d8b2c9e7a176586ec4315564120ea7"
     },
     "dataList[id=132001].failureDesc[#0]": {
-      "pl": "[{0}] sięga ku płomieniom, znosząc piekący żar.\\n\\nLecz ból skóry, która od żaru pęcherzy i parzy, przerasta jego wytrzymałość. [{0}] cofnął rękę, zanim dosięgnął cienia.\\n\\nCena za zmarnowaną sposobność okazała się dotkliwa.\\n\\nMotyl zaczął wibrować skrzydłami coraz szybciej i z niespodziewaną mocą; płomienie w odpowiedzi biły coraz wyżej.\\n\\nNie trzeba mówić, że wnet świat ognia spadł na Grzeszników.",
+      "pl": "Grzesznik {0}, znosząc palący ból, wyciąga rękę w głąb płomieni.\n\nAle długo znosić bólu łuszczącej się skóry nie sposób i w końcu, nie sięgnąwszy cienia, trzeba cofnąć rękę.\n\nZaprzepaszczona szansa zawsze kosztuje drogo.\n\nSkrzydła ćmy zaczynają bić coraz mocniej, a ogień, jakby w odpowiedzi, wybucha wysoko i potężnie.\n\nNic dziwnego, że ten ogień spada na Grzeszników.",
       "kr_sha256": "f59fe0e043262a04659cb38feb89888b1b0fea192e987cfa009ac176b761490c",
-      "en_sha256": "cbb3a465a28f7653ea699a046295ef6769725b31817e2e1f32d533570a7a11c3",
-      "origin": "ai"
+      "en_sha256": "cbb3a465a28f7653ea699a046295ef6769725b31817e2e1f32d533570a7a11c3"
     },
     "dataList[id=132001].prevDesc": {
-      "pl": "W połyskujących językach szkarłatnego płomienia zalega ciemny cień.",
+      "pl": "W tym czerwono płonącym ogniu kryje się ciemny cień.",
       "kr_sha256": "c3999d54e344f4d3c1b3eb62f73787a87476756da9e8a5363cb43698acce6867",
-      "en_sha256": "93a0963815f164b32a89f85a215658fa59a42c4d505b5b81ee93abd9214c3890",
-      "origin": "ai"
+      "en_sha256": "93a0963815f164b32a89f85a215658fa59a42c4d505b5b81ee93abd9214c3890"
     },
     "dataList[id=132001].successDesc[#0]": {
-      "pl": "[{0}] sięga ku płomieniom, znosząc piekący żar.\\n\\nKoniuszki palców zaczynają się pęcherzyć, lecz może żar pasji [{0}] płonął goręcej od samych płomieni.\\n\\nZanim motyl zdążył cokolwiek zrobić, [{0}] wyrwał ciemną rzecz z ognia i cisnął ją od płomieni.\\n\\nOgień i żar na motylu i Grzesznikach natychmiast przygasły.\\n\\nJakby płomienie nigdy nie płonęły.",
+      "pl": "Grzesznik {0}, znosząc palący ból, wyciąga rękę w głąb płomieni.\n\nSkóra łuszczy się już od koniuszków palców, ale może Poczytalność Grzesznika {0} płonie jeszcze goręcej?\n\nZanim ćma zdąży cokolwiek zrobić, Grzesznik {0} chwyta tkwiącą w środku czerń i ciska ją precz.\n\nW tej samej chwili ogień i iskry, które oblepiały ćmę i Grzeszników, gasną.\n\nJakby tego ognia nigdy tam nie było.",
       "kr_sha256": "5aab85bcdbafef057cc8ae3fa100858a7f0a1d58e065588b0b64e6f85e3333c3",
-      "en_sha256": "7394277c1c846c50e879034cf8865a63549ea458a8ae506b9e515c30e65e4dae",
-      "origin": "ai"
+      "en_sha256": "7394277c1c846c50e879034cf8865a63549ea458a8ae506b9e515c30e65e4dae"
     },
     "dataList[id=132001].title": {
-      "pl": "Ardor Blossom Moth",
+      "pl": "Ćma Szkarłatnego Płomienia",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
-      "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
-      "origin": "ai"
+      "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f"
     },
     "dataList[id=876301].behaveDesc": {
-      "pl": "Kto wysunie się naprzód?",
+      "pl": "Kto wystąpi naprzód?",
       "kr_sha256": "b9bc0d659cba95befb2e1a807b8cd3514b91ee17aec6038c4ad09b6935334e41",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=876301].eventDesc": {
-      "pl": "Lasso celuje prosto w nas...\\n\\nLasso, napędzane ruchami łowcy, pędzi prosto na nas.",
+      "pl": "Pętla mierzy prosto w nas.\n\nI nagle, ciśnięta z całej siły, mknie w stronę Grzeszników.",
       "kr_sha256": "01eb21d77f75a7f27ecc402b47debc027e5a3ead8f6241dd4097c962372c28ea",
-      "en_sha256": "ed5f525a3181bbe5e80bd4bc8cb5ff484a48a8dc3af5b7ac8c5877840eb2a251",
-      "origin": "ai"
+      "en_sha256": "ed5f525a3181bbe5e80bd4bc8cb5ff484a48a8dc3af5b7ac8c5877840eb2a251"
     },
     "dataList[id=876301].failureDesc[#0]": {
-      "pl": "Kolczaste lasso trafiło Grzesznika {0} z całej siły.\\n\\nWidok wijącego się w bólu Grzesznika zdaje się rozpędzać Łowcę Róż.",
+      "pl": "Kolczasta pętla smaga Grzesznika {0} z całej siły.\n\nNa widok Grzesznika jęczącego z bólu Łowczyni Róż nabiera jeszcze większego animuszu.",
       "kr_sha256": "c879f858f112eef0c05238d8ca102a0d1f0ad9bb633833124dc6e42abdaa1dc4",
-      "en_sha256": "4421a6884d7d2ba626066cd35c2d59718a4ba74899d4d3947b41b8d43fce5b4e",
-      "origin": "ai"
+      "en_sha256": "4421a6884d7d2ba626066cd35c2d59718a4ba74899d4d3947b41b8d43fce5b4e"
     },
     "dataList[id=876301].prevDesc": {
-      "pl": "Łowca Róż mistrzowsko kręci Kolczastym Lasso nad własną głową.",
+      "pl": "Łowczyni Róż wprawnie kręci młynka kolczastą pętlą.",
       "kr_sha256": "4f65c4d50937a648ec6321897581d15bfde0f43e4c360267d4ad97bb3fc37359",
-      "en_sha256": "a4bda87b1e24af9ae2f87932ef05dd179a583526ac659563507ceb601e9dae5a",
-      "origin": "ai"
+      "en_sha256": "a4bda87b1e24af9ae2f87932ef05dd179a583526ac659563507ceb601e9dae5a"
     },
     "dataList[id=876301].successDesc[#0]": {
-      "pl": "Grzesznik {0}, z odruchem szybkim jak błyskawica, odbija kolczaste lasso w bok.\\n\\nOdbite lasso pędzi w przeciwnym kierunku.\\n\\nŁowca Róż na moment przystaje, zaskoczony obrotem spraw.",
+      "pl": "Grzesznik {0} celnie odbija kolczastą pętlę.\n\nPętla z impetem odlatuje w przeciwną stronę.\n\nŁowczyni Róż waha się, jakby zbita z tropu.",
       "kr_sha256": "ea4795ba4533007b13ed0c42cf4453da9309c3e2f1768e642c3d15ce2153c845",
-      "en_sha256": "ad619c1e817d643928a7a97d36b63e35263d638c82a8470f3c565c611a05c964",
-      "origin": "ai"
+      "en_sha256": "ad619c1e817d643928a7a97d36b63e35263d638c82a8470f3c565c611a05c964"
     },
     "dataList[id=876301].title": {
-      "pl": "Rose Hunter",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
-      "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
-      "origin": "ai"
+      "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644"
     },
     "dataList[id=876501].behaveDesc": {
-      "pl": "Który Grzesznik sam złapie się na przynętę?",
+      "pl": "Który Grzesznik sam da się złapać na przynętę?",
       "kr_sha256": "edcc324a5f0c06fcd6473c6a094edcea41049a6661396b5a8bc8ffc1e85e2db2",
-      "en_sha256": "af1c21ed646df53e8ad20d2a96c45bd264d691fbaaa2287183cd62573db12af6",
-      "origin": "ai"
+      "en_sha256": "af1c21ed646df53e8ad20d2a96c45bd264d691fbaaa2287183cd62573db12af6"
     },
     "dataList[id=876501].eventDesc": {
-      "pl": "Atakując tę wróżkę ponownie, zmusimy ją do pokazania swej prawdziwej postaci.\\n\\nTo nie pierwsze spotkanie z tą istotą. Nie będzie tak trudno, jak za pierwszym razem.\\n\\nGrzesznicy zdają się zgadzać.\\n\\nWróżka siedziała niemal nieruchomo, jedynie od czasu do czasu drgały jej skrzydła. Jakby wiedziała, że nadejdziecie.",
+      "pl": "Jeśli znów zaatakujemy tę wróżkę, odsłoni się prawdziwa postać tego czegoś.\n\nRaz już się z tym zmierzyliśmy, więc walka pójdzie łatwiej niż za pierwszym razem.\n\nGrzesznicy chyba myślą tak samo.\n\nJakby wiedziała, że idą w jej stronę, wróżka siedzi nieruchomo, zda się, że im się przygląda, i tylko co jakiś czas drżą jej skrzydełka.",
       "kr_sha256": "2cad848fd9d7d9c97c169bf921e3f5c2143cbbf3a5dc9fd6fd18c27e95bd4244",
-      "en_sha256": "ba32339f004b0b476c91d50ba6aedc70c97f7de2d0e2b6f58e07ff91da4dd022",
-      "origin": "ai"
+      "en_sha256": "ba32339f004b0b476c91d50ba6aedc70c97f7de2d0e2b6f58e07ff91da4dd022"
     },
     "dataList[id=876501].failureDesc[#0]": {
-      "pl": "[{0}] rzucił się w stronę wróżki.\\n\\nLekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.\\n\\nAle…\\n\\n\"Że co... ona unika...?!\"\\n\\nNo jasne, że nie miało być tak łatwo. Zakładać, że przynęta stoi w miejscu, to myślenie zbyt wygodne.\\n\\nWróżka też lekko wzbiła się w powietrze i wpatruje się w Grzesznika, który śmiał ją zaatakować.\\n\\n\"W-wycofaj się! Znowu się rusza!\"\\n\\n[{0}] próbował uciec, lecz jej właściwe ciało już oplatało mu nogi.\\n\\nI... co dalej?",
+      "pl": "Grzesznik {0} rzuca się biegiem w stronę wróżki.\n\nOdbija się lekko od ziemi i z rozmachem zamierza się na nią bronią.\n\nAle…\n\n“To… to potrafi robić uniki?”\n\nMoże myśl, że przynęta nie będzie się ruszać, była zbyt naiwna?\n\nGdy Grzesznik oderwał się od ziemi, wróżka też lekko sfrunęła z gałęzi i teraz mierzy wzrokiem tego, kto ją zaatakował.\n\n“N-na razie wyłaź stamtąd! Znowu się zaczyna!”\n\nGrzesznik {0} ze wszystkich sił próbuje się stamtąd wyrwać, ale odsłaniające się już cielsko owija się wokół nóg.\n\nNo i… co teraz?",
       "kr_sha256": "21b06107ddea262841cf4a94cd12f0f405c6e11e08ae6b38d7c4c26b0fc52c12",
-      "en_sha256": "52fef094a76f062594e4beb4222a2703514cab9814e7d1d8e35fa1e36cecc839",
-      "origin": "ai"
+      "en_sha256": "52fef094a76f062594e4beb4222a2703514cab9814e7d1d8e35fa1e36cecc839"
     },
     "dataList[id=876501].prevDesc": {
-      "pl": "Turkusowa wróżka znów pojawiła się na końcu gałęzi.",
+      "pl": "Na końcu gałęzi znów pojawia się turkusowa wróżka.",
       "kr_sha256": "3fe247440a37e7c829b9d2aa2cf77ad18a9bc5b65f5c20c63b39880617e201da",
-      "en_sha256": "b4c277ae9732cbb690686efe6dc45a0d3ea74835f4f36ae1a62fec3e88f939fc",
-      "origin": "ai"
+      "en_sha256": "b4c277ae9732cbb690686efe6dc45a0d3ea74835f4f36ae1a62fec3e88f939fc"
     },
     "dataList[id=876501].successDesc[#0]": {
-      "pl": "[{0}] rzucił się w stronę wróżki.\\n\\nLekko odbiwszy się w górę, Grzesznik wymachnął bronią ku wróżce.\\n\\n\"!!!\"\\n\\nWróżka jakby krzyczała, lecz z jej ust nie dobiegał żaden dźwięk.\\n\\nMoże wcale nie krzyczała. Może to tylko kołysały się gałęzie.\\n\\n\"Oczy się wyłaniają...\"\\n\\n\"Uciekaj stamtąd! No, zaczyna się od nowa.\"\\n\\nZ mroku jedno za drugim otwierają się liczne oczy, lśniące.\\n\\nDrgają, jakby miały na nas wyskoczyć lada moment.\\n\\nI... co dalej?",
+      "pl": "Grzesznik {0} rzuca się biegiem w stronę wróżki.\n\nOdbija się lekko od ziemi i z rozmachem zamierza się na nią bronią.\n\n“!!!”\n\nWróżka chyba coś krzyczy, ale ten krzyk nie porusza powietrza i nie staje się dźwiękiem.\n\nWięc może to chwianie się wcale nie jest jej agonią, tylko po prostu kołysze się gałąź.\n\n“Oczy wyszły na wierzch…”\n\n“Wynoś się stamtąd! Znowu się zaczyna.”\n\nW czarnym cieniu na ziemi jedno po drugim otwierają się niezliczone oczy.\n\nKołyszą się, jakby lada chwila miały wyskoczyć.\n\nNo i co teraz?",
       "kr_sha256": "0667a365196ee817d5fa3912b44296cc5d41230672aac0f2b0c1eea4796a91d1",
-      "en_sha256": "8f89db814e8995ea966458eff6e50aeba197c95ab01e65b1fe4639a02618ac01",
-      "origin": "ai"
+      "en_sha256": "8f89db814e8995ea966458eff6e50aeba197c95ab01e65b1fe4639a02618ac01"
     },
     "dataList[id=876501].title": {
-      "pl": "Faelantern",
+      "pl": "Wróżkowa Latarnia",
       "kr_sha256": "06be27870d47d95c115f66485cc10961834acb2e93bc75c4adc69bca0faeb1e3",
-      "en_sha256": "81a7f1cbc4c3618bfc4bc0b0955b6365bf1509103602564677f99064602fdc09",
-      "origin": "ai"
+      "en_sha256": "81a7f1cbc4c3618bfc4bc0b0955b6365bf1509103602564677f99064602fdc09"
     },
     "dataList[id=876701].behaveDesc": {
-      "pl": "Kto wyczuje, skąd następnym razem się wynurzy?",
+      "pl": "Kto zdoła wyczuć jego obecność?",
       "kr_sha256": "2ca9892266f134f42e4d3b936aaabf57ec4f7f8e9133485764e2276d79565287",
-      "en_sha256": "4ce3528fce596a1539bd3325cebb14dabca14f534f04b4a40f275114c5f34a8e",
-      "origin": "ai"
+      "en_sha256": "4ce3528fce596a1539bd3325cebb14dabca14f534f04b4a40f275114c5f34a8e"
     },
     "dataList[id=876701].eventDesc": {
-      "pl": "Sądząc po tym, jak potoczyła się ta walka, lada chwila wynurzy się z jednej ze szczelin wymiarów.\\n\\nGdybyśmy wyczuli, gdzie wyjdzie następny raz, może zdołalibyśmy zadać mu śmiertelny cios, zanim w pełni wydostanie się ze szczeliny.",
+      "pl": "Jeśli wszystko będzie jak przedtem, za chwilę to coś wyskoczy z rozdartej szczeliny wymiaru.\n\nGdyby wyczuć, skąd się wynurzy, może udałoby się dopaść je i zadać mu śmiertelny cios, zanim całkiem wydostanie się ze szczeliny.",
       "kr_sha256": "c94b3f1bf4bf515dd706c2a726a096e5e23c353205f3313726097815fd9f7863",
-      "en_sha256": "dbb858ea7cf039934d729635ca69be7d3e324e36752a3966cc41e9b2d4dd2104",
-      "origin": "ai"
+      "en_sha256": "dbb858ea7cf039934d729635ca69be7d3e324e36752a3966cc41e9b2d4dd2104"
     },
     "dataList[id=876701].failureDesc[#0]": {
-      "pl": "Wnet istota zaczęła wynurzać się ze szczeliny wymiarów.\\n\\n… Niestety, ze szczeliny naprzeciwko tej, którą wybrał [{0}].\\n\\n[{0}] błyskawicznie się odwrócił, dobywając broń... lecz istota była szybsza.\\n\\nNie trzeba mówić, że potężny atak wnet dosięgnął Grzesznika.",
+      "pl": "Niedługo potem to coś zaczyna wyskakiwać ze szczeliny wymiaru.\n\nNiestety… po przeciwnej stronie niż szczelina, którą wybrał Grzesznik {0}.\n\nGrzesznik {0} w pośpiechu odwraca się i mierzy bronią, ale to coś atakuje szybciej.\n\nNie trzeba mówić, że potężny cios wbija się w Grzesznika.",
       "kr_sha256": "6ff5d5c1d4dce7f62e49baa671fe673cc92d0135cf1cc5c148ebe1c993135577",
-      "en_sha256": "e425c57062762085df16e68eefe97d7ac63a125d4cc597aa90157a9587b8aa99",
-      "origin": "ai"
+      "en_sha256": "e425c57062762085df16e68eefe97d7ac63a125d4cc597aa90157a9587b8aa99"
     },
     "dataList[id=876701].prevDesc": {
-      "pl": "Znów ukryła się w innym wymiarze?",
+      "pl": "Czy znowu schowało się w innym wymiarze?",
       "kr_sha256": "1155bc668ada6926fd111da1da3ad1570350526e62b50e0c1c1809a2c8e59613",
-      "en_sha256": "b1a2b1796b1d8621b2f6ded43215454541bd078af490f593e8acaae283bd0e80",
-      "origin": "ai"
+      "en_sha256": "b1a2b1796b1d8621b2f6ded43215454541bd078af490f593e8acaae283bd0e80"
     },
     "dataList[id=876701].successDesc[#0]": {
-      "pl": "Wnet istota zaczęła wynurzać się ze szczeliny wymiarów wybranej przez [{0}].\\n\\n\"!\"\\n\\nChoć wyczuła obecność Grzesznika, zanim się wynurzyła,\\n\\nnie zdążyła zareagować, [{0}] już posłał w nią swą broń.\\n\\nIstota pośpiesznie zamknęła szczelinę wymiarów, uciekając w swoje bezpieczne schronienie. Szczelina zdaje się przez to niestabilna.\\n\\nSposobność.",
+      "pl": "Niedługo potem to coś zaczyna wyskakiwać ze szczeliny wymiaru, którą wybrał Grzesznik {0}.\n\n“!”\n\nZanim zdążyło się całkiem wydostać, wyczuło obecność Grzesznika,\n\nale broń Grzesznika {0} była szybsza.\n\nMoże od tego wstrząsu szczelina wymiaru gwałtownie się zamyka, a to coś też wydaje się przez to niestabilne.\n\nTo z pewnością okazja.",
       "kr_sha256": "688577dd13bc12d1137996d74765c1d2ea20b1e78cc45c9da600049aabe0109f",
-      "en_sha256": "4a8cd216b71c1a23bbec6ff349ecb97e2b186ed95e3cab1918e2698c5067419b",
-      "origin": "ai"
+      "en_sha256": "4a8cd216b71c1a23bbec6ff349ecb97e2b186ed95e3cab1918e2698c5067419b"
     },
     "dataList[id=876701].title": {
-      "pl": "Wayward Passenger",
+      "pl": "Zabłąkany Pasażer",
       "kr_sha256": "edb4b8f792c8eba62c0da0130aa3dbf634e04a3d4144ddd52b287ebdeb1644d1",
-      "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8",
-      "origin": "ai"
+      "en_sha256": "903e6d3cb38d6c3f7e8272fb62661b21bf3b0371965db4f80d81b76fbbcac5a8"
     },
     "dataList[id=877401].prevDesc": {
-      "pl": "Miś z pluszu spogląda na nas smutnym spojrzeniem. Kilka ostrych gwoździ przebija jego ciało.",
+      "pl": "Pluszowy miś, cały najeżony ostrymi gwoździami, patrzy na nas tęsknie.",
       "kr_sha256": "37000355421871a5ed19679b3af8be0ef554cee26ff8597b9f9adefedb9cd951",
-      "en_sha256": "7ae3a24e6eb85b22a9d3dcb66e4d9b8e5c44967f62c7677b362eb7e17f76abc8",
-      "origin": "ai"
+      "en_sha256": "7ae3a24e6eb85b22a9d3dcb66e4d9b8e5c44967f62c7677b362eb7e17f76abc8"
     },
     "dataList[id=877402].behaveDesc": {
       "pl": "Co robimy?",
       "kr_sha256": "2fc6e6148383eaf57988512f4625639716f0f9a71cf314351b5aae5976d0abc8",
-      "en_sha256": "e570aa3a6406876d00f5e115f0d2f377df79cf4f13e4cb538fb582137fc80548",
-      "origin": "ai"
+      "en_sha256": "e570aa3a6406876d00f5e115f0d2f377df79cf4f13e4cb538fb582137fc80548"
     },
     "dataList[id=877402].failureDesc[#0]": {
-      "pl": "Grzesznik {0} przytulił pluszowego misia.\\n\\nSzczególnie tępy gwóźdź wbija się w skórę {0}...\\n\\n... ale wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.",
+      "pl": "Grzesznik {0} przytulił pluszowego misia.\n\nWyjątkowo tępy, sterczący gwóźdź wbił się Grzesznikowi {0} w ramię.\n\nA jednak szczęśliwe podrygi misia chyba wyraźnie poprawiły Grzesznikowi {0} nastrój.",
       "kr_sha256": "a43793486a21f80330523373beb401c44743129b5b5b3e350162c8ea873576d6",
-      "en_sha256": "eaf95599722f1fac7b8539f40b2ce11f2cd7af799b2155962c2c78cd99f75c3f",
-      "origin": "ai"
+      "en_sha256": "eaf95599722f1fac7b8539f40b2ce11f2cd7af799b2155962c2c78cd99f75c3f"
     },
     "dataList[id=877402].successDesc[#0]": {
-      "pl": "Grzesznik {0} przytulił pluszowego misia.\\n\\nMimo że jego gwoździe wbijają się w skórę {0}...\\n\\n... wesoło podskakujący miś zdaje się ukajać uczucia Grzesznika.",
+      "pl": "Grzesznik {0} przytulił pluszowego misia.\n\nOstre gwoździe kłują całe ciało, a jednak…\n\nszczęśliwe podrygi misia chyba wyraźnie poprawiły Grzesznikowi {0} nastrój.",
       "kr_sha256": "2a6158b98179a9a6c5e3c8cb94e2997a0b7dfc8a007c9a44a0c4f3ce31427368",
-      "en_sha256": "399cfbe83a34adf0e1e3cb36ed13a419e09dc27c8b42e6adfbedbd107694f721",
-      "origin": "ai"
+      "en_sha256": "399cfbe83a34adf0e1e3cb36ed13a419e09dc27c8b42e6adfbedbd107694f721"
     }
   }
 }

@@ -51,7 +51,7 @@
     "dataList[id=schemacraft_choice_201_option_b_desc].content": {
       "pl": "Szczękanie łańcuchów. Gromki śmiech. No tak — Środkowy nie zapomina. Raz zyskawszy jego niechęć, jesteś uciekinierem do końca życia… i w końcu spotkasz go przy uchu jakiegoś zaułku.",
       "kr_sha256": "dd7a9fc06456af9fbaff847918b26a88a1ab3869b244b020369fd87550f1ae88",
-      "en_sha256": "d0dc7ecb1260754c86d757872fdd8b5776835bc40c2839d32b03732cf9aa0d3e",
+      "en_sha256": "5ad1069a29e6585e39f55a1c61b125efb0d375e688a955f8a5bb9df31bafc380",
       "origin": "ai"
     },
     "dataList[id=schemacraft_choice_201_option_c].content": {
@@ -114,6 +114,18 @@
       "en_sha256": "e993032b2a0aba5eed894400c8ad864f4a5b99475cb2191a224328e278c65b14",
       "origin": "ai"
     },
+    "dataList[id=schemacraft_choice_202_option_b].content": {
+      "pl": "Rozpraszam chmurę.",
+      "kr_sha256": "2bf2d1a482375bd4b854a535ab8135393c6bdc07f688c23cb34f44742f673bb3",
+      "en_sha256": "6288a586d202c5cee4eff3d76e3311c42f7845fb7a51e789a8a1b65598b1c0dd",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_202_option_b_desc].content": {
+      "pl": "Jeśli to, co sobie wyobraziłem, mi się nie podoba, wystarczy zacząć wyobrażać sobie coś nowego.",
+      "kr_sha256": "b5ac91c756159e0ef3c0f95ff04f817e83985a0c17f46bace62cfe1e412a4b0e",
+      "en_sha256": "c55f8a57822e835c9575e3417422260193152d6a4368dcfb92aaf3602dd54c36",
+      "origin": "ai"
+    },
     "dataList[id=schemacraft_choice_202_option_c].content": {
       "pl": "Uciekam przed chmurą.",
       "kr_sha256": "d436386372491a3c383677004d0437b7e65e5acc3bc8adba0ad0c431a451ca83",
@@ -136,6 +148,36 @@
       "pl": "Czarna Chmura",
       "kr_sha256": "a78d90dd37259bc3499aefdb0b70ca700cac68f47f61182b677c6167c0c05a0a",
       "en_sha256": "7ac9278d906d3a24f0fda320e63ee212ff99925c3d1e98cfe520a6844d9c9f34",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_203_option_a].content": {
+      "pl": "Podążam za kołysanką.",
+      "kr_sha256": "1ff40eb56a0039869fa6062c76f5640356b1bb92d54dcfab46f8693f8ccf6fb2",
+      "en_sha256": "a283b7d0781276fca77425cba357f877915eee589fa35cece085335fa7e73852",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_203_option_a_desc].content": {
+      "pl": "„Ach, przybyliście. Proszę uważać pod nogi — właśnie zaczynamy budowę. Niedługo musimy być gotowi na spotkanie z naszym utraconym Głosem.” Słychać czyjś podekscytowany szept. Wkrótce cała okolica może przybrać wygląd Salonu Luksusu, którego tak bardzo pragnęli.",
+      "kr_sha256": "2c464d39013c22ec62739ca71004482db26292d3cdbaf329d251508e7e23c82a",
+      "en_sha256": "4a71028812bbf2e1eaf9d2b56b75ad486a514112d12e821631b0bbe663b949a4",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_203_option_b].content": {
+      "pl": "Nie podążam za nią.",
+      "kr_sha256": "742d20928e052b076ecd3f5327d120941365da4b1ca00fe266206b7d9903b31d",
+      "en_sha256": "a7614e8dd9ea79707e5ffc4dd87b47019fae012b4168f5bf68a66586169923bf",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_203_option_b_desc].content": {
+      "pl": "„Skoro nie chcesz się z tym zmierzyć, nie musisz jeszcze docierać do końca.” To i tak nie mnie wzywa ta pieśń, więc nie muszę za nią iść.",
+      "kr_sha256": "0c42792bcf033d2b55d00f0acf8ec23b755645bb2183373bc76c14c19ea36360",
+      "en_sha256": "5a4d0b800771853a892dbeba9f2bf9e599d04cf70966ddf85bf3f7d8b1e50e18",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_203_text].content": {
+      "pl": "Dotarłeś do ślepego końca zaułka. Czyli i ten trening dobiega już końca. Pomyśl, co czeka na ciebie na końcu tego zaułka. …Słyszysz? Ktoś nuci kołysankę. Tak nuci ktoś, kto wyczekuje czegoś przyjemnego. I ty znasz tę melodię. No więc, co chcesz zrobić?",
+      "kr_sha256": "bc93d2080fc1fa2437f83749bd12226a203295cea2195babfa992dab8a47ccd0",
+      "en_sha256": "01de6b6d0f8c42e5d601e14df7666a51469f9238e62a66283348c6754d75f34a",
       "origin": "ai"
     },
     "dataList[id=schemacraft_choice_2_option_a].content": {
@@ -217,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=schemacraft_choice_4_text].content": {
-      "pl": "„Możesz być kimkolwiek. Nawet kimś, o kim nie śniłeś.” Właściciel kręci sprzedaż z lekkością człowieka, który słyszał już tyle złych historii.\nMimo wszystkich wielkich obietnic trzyma w dłoni ledwie kilka wizytówek.\n\n„Na tym papierku, przynajmniej, jesteś szefem zespołu w Korp. K. Albo dyrektorem Fikserów 5. Klasy, jeśli wolisz. Ale gdy przyjadą kontrole, to tu jest sklep owocowy, a dziś kupiłeś tylko jedno ładne, dojrzałe jabłko.”\nZ taką artystycznie podrobioną wizytówką w ręku… możesz być kimkolwiek.",
+      "pl": "„Możesz być kimkolwiek. Nawet kimś, o kim nie śniłeś.” Właściciel kręci sprzedaż z lekkością człowieka, który słyszał już tyle złych historii.\nMimo wszystkich wielkich obietnic trzyma w dłoni ledwie kilka wizytówek.\n\n„Na tym papierku, przynajmniej, jesteś szefem zespołu w K Corp. Albo dyrektorem Fikserów 5. Klasy, jeśli wolisz. Ale gdy przyjadą kontrole, to tu jest sklep owocowy, a dziś kupiłeś tylko jedno ładne, dojrzałe jabłko.”\nZ taką artystycznie podrobioną wizytówką w ręku… możesz być kimkolwiek.",
       "kr_sha256": "7bdb3cba26c2e4d0dd4a3ca0cb1f2aeb014e848b477c0cd8d90ced49aff8a560",
       "en_sha256": "f94542165c16646ee9df16ca208a2021010441834313055f660af885cafba1a7",
       "origin": "ai"
@@ -238,6 +280,12 @@
       "pl": "Zabieram skórę… czegoś. Krążąc po tych ulicach, czasem lepiej nie wyglądać jak człowiek.",
       "kr_sha256": "c4cb3fd4d3358f1097842ebcecd41dbad87b87f9950f1d4cfa15d4e3549b099d",
       "en_sha256": "182e9b83711b67bf6a93deaa9889adf37dc0c0fa1ea27842d8b9c8fff17316f8",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_5_option_c].content": {
+      "pl": "Jak dobrze poszukać, może znajdzie się ubranie w sam raz dla kogoś. Przekopujemy górę ubrań, wybierając coś.",
+      "kr_sha256": "eb70b45fca83deb38670ce9c873d04cef0fe79c6ac925793f49e7e3c064dea9a",
+      "en_sha256": "e7449e3713f1cfa7ab97184f4c581c0b8394a4e9738b81add2d5c9a0ccbed3f6",
       "origin": "ai"
     },
     "dataList[id=schemacraft_choice_5_skip].content": {
@@ -279,7 +327,7 @@
     "dataList[id=schemacraft_choice_6_text].content": {
       "pl": "Przystanek bez duszy. Autobus znikąd staje przed tobą; nie wiesz, dokąd zmierza.\nJakby w podzięce za cały ten czas oczekiwania, czeka cierpliwie, ani razu nie zasygnalizując.\nAle czekać będzie krótko.\nPo zapadnięciu nocy zaułki czekają jeszcze jedna noc…\nMusisz szybko zdecydować, jak wrócisz do domu.",
       "kr_sha256": "74efdea42a29093c510d2b0c9229d0265aaeca14f0cbfdba1c2febaee12e1c84",
-      "en_sha256": "82493ee6168c1ac6ae93fc3ca174fbffc773277b1c853538fa85c9bc50e8330c",
+      "en_sha256": "98bdccbd1fedba1f637296bca02b73c87c2b3ccecfa25ac1ddc4c649602bdbc8",
       "origin": "ai"
     },
     "dataList[id=schemacraft_choice_6_title].content": {
@@ -298,6 +346,12 @@
       "pl": "Patrzę w dół, na światło rozsypujące się po nierównym bruku.",
       "kr_sha256": "0101587f83ec72750bae381df1c62897e8e0df2f58c52642bfdc1ee29e29e531",
       "en_sha256": "a57c6fb2fd416400577bcf74606615e8271f96dca201015b634d993afb362969",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_7_option_c].content": {
+      "pl": "Patrzymy na czyjś cień widoczny za światłem.",
+      "kr_sha256": "02318d8020d99837b1b8a77430b903bcc3f5db2460e64fa5d1961cd454323380",
+      "en_sha256": "ff0f059fd5b0401fbc4d680dfb9640272d888d7dee0be2aa5051ed0b16a8c0ae",
       "origin": "ai"
     },
     "dataList[id=schemacraft_choice_7_skip].content": {
@@ -352,6 +406,48 @@
       "pl": "Ściana Pełna Plotek",
       "kr_sha256": "c035b4c348e83e8764e628abad303d2158d14b2e42ba0fe3c1b72c18bfe0c12f",
       "en_sha256": "ffda93006f55f8d1a5fafdeac53c48e9d3a378cafd87bd141e04fbd268376029",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_ending_leruse_1].content": {
+      "pl": "„Obcy, nawet jeśli połamiecie mi nogi i rzucicie mnie na ziemię… nie odetniecie naszego oczekiwania na Szkarłatnego Boga.”\n„Gdy ta kołyska zostanie ukończona… wreszcie…”",
+      "kr_sha256": "b51aa690c9e9418a857e646e8dd802fd1f9b6cdabcf11e9b3292fa81bee34116",
+      "en_sha256": "b58d04afaeb3d36e0bc773f1aeb84f7bbaf55bc63eb934d9018447d2d52a3f41",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_ending_leruse_2].content": {
+      "pl": "Choć jej oddech gaśnie, łagodny uśmiech pozostaje na jej twarzy niewzruszony.",
+      "kr_sha256": "a4615908c7d0a1b1cd23fa51facf71f2a0350cd39da67b3dfc852b1327c514bd",
+      "en_sha256": "8e01ca4615069bfc0b7dd37d0023b84144e53e7998b897bed1ba8e8b2f4a77ef",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_ending_leruse_3].content": {
+      "pl": "„No to co, na dziś kończymy ten trening?”",
+      "kr_sha256": "1a6ef6978d6be108b4642e7304b06c5efb058a91c35a0f4e2c0a1d8be42583c5",
+      "en_sha256": "449e88f780b24a8a0ca948ee29dab1d933d71ca229c00081c2a9417d4a4fc151",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_ending_leruse_4].content": {
+      "pl": "Wkrótce Zaułki zaczynają falować, a widok przed oczami się rozmywa. Zaraz potem ogarnia mnie zmęczenie.\nRozrysowanie wnętrza własnej głowy, którego w pełni nie znałem nawet ja sam, nie było łatwe.\nChyba wyczytała zmęczenie z mojego tykania, bo odezwała się słowami, w których kryła się otucha.",
+      "kr_sha256": "97fc4a18ad006c1caba4f0c315e336c14b7c72e622ee6c7a179eabc658b50da1",
+      "en_sha256": "1c28c4745d404dd56eceb98736ccced6ed25fd885836a129ad793ae02a39efaa",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_ending_leruse_5].content": {
+      "pl": "„Na początku mi też nie było łatwo. Raz, wiesz, tak się zamyśliłam o czymś innym, że stworzyłam szlak górski. W domu towarowym, wyobrażasz sobie? Fufu. Od razu przykryłam go innym piętrem, ale…”",
+      "kr_sha256": "d5e7bdeede135ed44e5746b890d542d795762e6705a349c057c12b3e01faaf8a",
+      "en_sha256": "dd7b475e1aed31d921558af77547e9ace932818f32434fa124366d13bc72199d",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_ending_leruse_6].content": {
+      "pl": "„Ty też już wiesz, że to… nie powstaje wyłącznie z wyobraźni. Prowadzą nas niepokój o świat, poczucie straty i wyobcowania. Ale jak na ten raz to całkiem przyzwoity wynik. Odpocznij już.”",
+      "kr_sha256": "70707e6282671206986b1e6fc3b9f24c812800b7c114861bb26acc0b953f65a7",
+      "en_sha256": "10a778ba1d2cf33003be90bce33252a8aea7bc2694be39c95e797c838f12c1f1",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_ending_leruse_7].content": {
+      "pl": "Grzebanie w mojej głowie nie było szczególnie przyjemnym doświadczeniem. Ale to zapewne trening na przyszłość — na kiedyś.\nTak zakończył się trening Konstrukcji Schematów, który być może jeszcze się powtórzy.",
+      "kr_sha256": "57ad85d0b24abd855d3c852c61f23c7e40b82b9dab4387cd91803ba2d678c987",
+      "en_sha256": "ac994fe40e329c0fec9b70be319a62e7b29ac8a23a49180cb24b599e28723366",
       "origin": "ai"
     }
   }

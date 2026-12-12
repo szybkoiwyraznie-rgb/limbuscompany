@@ -2,4396 +2,4407 @@
 
 *rok 984-07 · U Corp. · Dystrykt 21*
 
-> Pośród sporu bez końca
-> wypłynęliśmy łodzią na Wielkie Jezioro.
-> W sam środek niepojętych Fal,
-> tam, dokąd wiódł płomień czyjegoś gniewu.
+> Pośród konfliktu, którego nie dało się załagodzić,
+> wypłynęliśmy na jezioro.
+> W fale o nieznanej naturze,
+> tam, dokąd zmierzał czyjś gniew.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 69 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
-### Etap 5-1 · Rejs
+### Etap 5-1 · Wypłynięcie
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Gdy zamieszanie z zielonym światłem dobiegło końca, nasz autobus-łódź płynie dalej. Faust rusza w stronę steru, jakby coś dostrzegła.
+> Zamieszanie z zielonymi światłami ucichło, autobusołódź płynie dalej. Faust idzie w stronę steru, jakby coś zauważyła.
 
 *— Przed walką —*
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-It hasn't been so long since this bus... I mean, busboat was hounded by the sirens and the flashing green lights.
-The Sinners were sitting uncomfortably, trying to get some shut-eye in the ship cabins(formerly known as the bus cabins). The thought of returning to their rooms didn't even seem to occur to them.
-**Faust:** ......
-After gazing out the window for a while, Faust came to her feet and approached the helm(formerly known as the wheel).
-**Vergilius:** Ms. Faust.
-**Faust:** Yes. We have received a signal.
+Niedługo po tym, jak ucichł raban, kiedy autobus… nie, autobusołódź szalała w powodzi zielonych świateł…
+nikt nawet nie pomyślał o powrocie do swojego pokoju; wszyscy drzemali, przycupnięci byle jak w kajucie (dawniej: we wnętrzu autobusu).
+**Faust:** …
+Faust, która dotąd patrzyła przez okno, nagle wstała i ruszyła w stronę steru (dawniej: kierownicy).
+**Vergilius:** Pani Faust.
+**Faust:** Tak, nadszedł sygnał.
 **Dante:** Faust?
-**Yi Sang:** Hurk... Haah... The long-awaited signal has arrived, then...?
-**Don Quixote:** Oooh! Then shall our adventure in the Great Lake finally commence?!
-**Sinclair:** What signal? I don't hear or see anything... Not even an alarm.
-**Faust:** A smoke signal outside our visual range has been picked up by Mephistopheles.
-**Gregor:** A smoke signal... the beacons are lit, then. I guess that's what we've been sitting on our butts for.
-**Charon:** Sailing is a go. Splish splash.
-**Faust:** Soon... we will be moving away from the coastal area and draw closer to what one could call the Great Lake approach.
-**Faust:** Activating automatic navigation system now.
-**Don Quixote:** How, how! Thou meanest to say that what we have experienced so far... was not the Great Lake?
-**Faust:** By strict definition... Yes, it was. We have been inside the Great Lake's borders for a while. Yet I make the distinction based on the information available to you, as our path has so far lacked any real threats.
-**Don Quixote:** No real... threats, thou sayeth. After all that...
-**Don Quixote:** Lo! Yi Sang there has hitherto been burying his face in that very bucket, I shall have thee know...!
-**Yi Sang:** I... mind me not, plea— hurk...
-**Don Quixote:** I had thought the bucket's purpose was to remove water from the ship in case of a flooding... yet all it hath heretofore removed were contents of Yi Sang's stomach...
-**Don Quixote:** And! That uh, Wal-puree-gisoonaught? That incident is still quite fresh in my mind!
-**Faust:** Walpurgis Night.
-**Faust:** And... not many of those 'threats' could be attributed to the dangers of the Great Lake.
-**Meursault:** False Cause Fallacy.
-**Don Quixote:** ... Quite the rush of daunting ideas thou hast thrown in mine direction. I shall henceforth continue to slumber, then...
-**Outis:** NO! We have just entered a hostile environment. We must rouse ourselves from sleep and ready ourselves for what dangers there may be.
+**Yi Sang:** Uup… Fuu. Czyżby nadeszła wieść, na którą czekaliśmy tak długo?
+**Don Quixote:** Ooo! Azaliż wreszcie zaczyna się nasza przygoda na Wielkim Jeziorze?!
+**Sinclair:** Jaki sygnał? Nie słychać żadnego alarmu, nic się też nie pojawiło…
+**Faust:** Gołym okiem go nie widać, ale Mephistopheles wykrył daleki sygnał dymny.
+**Gregor:** Dym… Czyli ktoś rozpalił ogień sygnałowy. Na to czekaliśmy, co?
+**Charon:** Rejs start. Chlup, chlup.
+**Faust:** Wkrótce… opuścimy strefę przybrzeżną i wpłyniemy w coś, co można by nazwać przedsionkiem Wielkiego Jeziora.
+**Faust:** Od tej chwili włączam funkcję automatycznej nawigacji.
+**Don Quixote:** Cóż?! Toż to, co było dotąd, nie było Wielkim Jeziorem?
+**Faust:** Ściśle rzecz biorąc, przebywamy na Wielkim Jeziorze już od pewnego czasu, ale ponieważ nie było tu szczególnych zagrożeń, przeprowadziłam rozróżnienie stosowne do informacji, jakimi dysponuje pani Don Quixote.
+**Don Quixote:** Po tym… wszystkim, co zaszło, nie było zagrożeń…
+**Don Quixote:** Wszak mości Yi Sang cały rejs przesiedział z głową w wiadrze…!
+**Yi Sang:** Nic mi… nie jest… Proszę się nie… uup…
+**Don Quixote:** Zrazu myślałam, że wodę z łodzi wylewa, a on wylewa coś zgoła innego, i to z samego wnętrza… nic się na to nie poradzi…
+**Don Quixote:** A do tego! Ta… Noc Walpureegii? Toż ledwie co minęła!
+**Faust:** Noc Walpurgii.
+**Faust:** Poza tym… nie wszystkie te wydarzenia były przecież sprawką Wielkiego Jeziora.
+**Meursault:** Błąd fałszywej przyczyny.
+**Don Quixote:** …Zbyt wiele tu uczonych słów, przeto dośpię swój sen…
+**Outis:** Nie! Skoro weszliśmy w strefę zagrożenia, trzeba się zebrać do kupy i przejść w stan gotowości.
 **Dante:** Outis?
-**Outis:** All hands, to defensive stations!
-Outis suddenly leaped to her feet and began barking orders at the Sinners.
-**Gregor:** Guh?!
-**Heathcliff:** ... What in the bloody...
-**Gregor:** ... Augh, my heart dropped for a sec there.
-**Faust:** Outis, this ship is currently steered by an automated navigation system. As its name suggests, it will automatically avoid any threats the Great Lake may pose. Should a threat prove to be unavoidable, it will sound an alarm.
-**Outis:** Bah... Do you really expect me to trust that incomprehensible contraption?
-**Outis:** Besides, this 'automated navigation system' is nothing but some slapdash, last-minute installation by the Boatworks Fixers!
-**Faust:** ... Indeed, Faust was not the one who installed this system. So, no. Its reliability is not absolute.
-**Outis:** Well said. It is well-known wisdom that the path of a sailor is fraught with dangers unknown, which is to say that a human must handle it!
-**Don Quixote:** Then shalt thou be the one to lead this vessel to victory?!
-**Outis:** I must rise to the occasion, as Executive Manager unfortunately lacks any memories pertinent to sailing. Luckily, I am quite experienced with a leadership position.
-**Don Quixote:** Ooho... Commander!
-**Outis:** I am no commander! I am... your Captain!
-**Outis:** Executive Manager! Allow me to briefly assume your authority so that I may lead this vessel as its temporary Captain.
-She continued before I even had the chance to reply.
-**Outis:** Atten-tion! Sailing, that is to say, the act of traveling across bodies of water...
-After an indeterminate amount of time...
-**Outis:** ... And that concludes the fundamentals of sailing! Have you been taking your notes, men?
-**Charon:** Snore, snore.
-**Don Quixote:** Oho, marvelous! Quite a considerable amount of new knowledge I have acquired! 'Tis akin to an adventure, is it not?!
-**Don Quixote:** 'Twas one of mine humble eight-hundred-and-sixty-three old dreams to sail the Great Lake as an adventurer, like a challenger of storms, a queller of rogue waves!
-**Yi Sang:** Such an exact number of aspirations you have.
-**Sinclair:** Outis, Ma'am? I have a q-question!
-**Outis:** Yes, you are recognized.
-**Sinclair:** Uh... What's that complicated looking lever over there?
-**Outis:** ... Um.
-**Don Quixote:** Ah, It has been a riddle in mine head as well! What may be the function of that peculiar device?
-**Don Quixote:** Ooh, perchance it shall load and fire a volley of cannonballs at the press of a button? Kacha-chaw! Puh-puh-puh-pow!
-**Yi Sang:** A lever of transformative variety. It shall be an auspicious day in which we are availed sight of this contraption in action.
-**Outis:** ......
-**Outis:** ... Hm...
-**Sinclair:** Uh, Outis...?
-**Outis:** Hmph. I've been seeing more and more of these as of late. These so-called 'bleeding-edge' technologies are hollow inventions that have nothing to show for it aside from their pretty exteriors.
-**Outis:** A blind pursuit of convenience breeds increased risk. There's nothing but ruin at the end of the road paved with overreliance on these bleeding-edge technologies!
-**Outis:** Fervor fueled in the furnace of bolts and engine oil, the ship's blood and sweat...
-**Outis:** A combined force of the commanding officer's decisive leadership and their subordinates' firm loyalty.
-**Dante:** Blood? What?
-**Outis:** That is how proper workshops of tradition and history are supposed to be run! Now THAT is how true comrades are born!
-**Sinclair:** I don't know what she's talking about... but that was kind of cool...! I can feel something rising from deep within my chest...!
-**Don Quixote:** Commander! Ah, I mean, Captain! This 'bleeding edge' technology is bleating like a mule! Whatever shall we do?
-**Outis:** ......
-**Outis:** I, Outis... Shall prove it to the world.
-**Outis:** That I don't need this high-tech junk to sail!
-**Outis:** Now, seawoman Don Quixote, set the power lever to the maximum output!
-**Don Quixote:** Power lever to the maximum output! Aye aye, Captain!
-**Outis:** Seaman Sinclair! Set the helm to the neutral position and hit the switch!
-**Sinclair:** Set the helm to the neutral position, s-set the helm to the neutral position, and... h-hit the switch!
-**Outis:** LET'S GOOOOO!!!!!
-**Yi Sang:** The engine... has fallen silent.
-**Faust:** The automatic navigation system has failed. It is an old model; rebooting will be complete in approximately five hours.
-**Charon:** That's what you get for abandoning your bus driver.
-**Dante:** Wait, wait. So we're just stuck here?
-**Faust:** Of course not. While Mephistopheles' engine may be inoperable as it has melded with the automatic navigation system, the ship itself can still move.
-**Faust:** We still have a manually activated backup power system on standby.
+**Outis:** Cała załoga, na stanowiska! Pełna gotowość!
+Outis zerwała się nagle z miejsca i zaczęła wykrzykiwać rozkazy.
+**Gregor:** Uaa!
+**Heathcliff:** …Co jest?
+**Gregor:** …A niech to, myślałem, że mi serce stanie.
+**Faust:** Outis, ten statek płynie na automatycznej nawigacji. Omija niebezpieczeństwa, a jeśli jakiegoś nie da się uniknąć, włączy się alarm.
+**Outis:** Ha, ha… No proszę. I na ile mam ufać temu niepojętemu wynalazkowi?
+**Outis:** Na dodatek całe to urządzenie przykręcili na łapu-capu, w ostatniej chwili, ci Fikserzy ze stoczni!
+**Faust:** …Istotnie, nie zamontowała go Faust osobiście. Jego niezawodność nie jest stuprocentowa.
+**Outis:** Dobrze powiedziane. Od dawien dawna wiadomo, że w żegludze czyha to, czego nie da się przewidzieć. Koniec końców musi wkroczyć człowiek!
+**Don Quixote:** A zatem to ty poprowadzisz ten okręt?!
+**Outis:** Kierownik nie ma wszak wspomnień związanych z żeglugą, więc tak będzie słusznie. Tak się składa, że mam doświadczenie w dowodzeniu licznym oddziałem.
+**Don Quixote:** Ooho… Dowódco!
+**Outis:** Nie dowódca! Kapitan!
+**Outis:** Kierowniku! Tym razem na krótko obejmę funkcję kapitana jako pański zastępca.
+Outis ciągnęła dalej, zanim zdążyłem odpowiedzieć.
+**Outis:** Baczność, słuchać! Żegluga, jako taka, jest…
+Jakiś czas później…
+**Outis:** …i takie są podstawy żeglugi! Wszystko zanotowane, marynarze?
+**Charon:** Dłub, dłub.
+**Don Quixote:** Ooho! Im dłużej słucham, tym więcej dziwów! Zupełnie jak na przygodzie, czyż nie?!
+**Don Quixote:** Przygoda wśród burz i spienionych fal… toż to jedno z ośmiuset sześćdziesięciu trzech marzeń tej oto rycerki!
+**Yi Sang:** Cóż za skrupulatna liczba.
+**Sinclair:** Pani Outis, m-mam pytanie!
+**Outis:** Dobrze, zezwalam.
+**Sinclair:** Co to za… ta skomplikowana dźwignia?
+**Outis:** …Hm.
+**Don Quixote:** I mnie to ciekawiło! Do czegóż ona służy?!
+**Don Quixote:** C-czyżby po jej naciśnięciu z okrętu wysuwały się armaty, szczęk-szczęk! I waliły, bum-bum-bach?!
+**Yi Sang:** Czyżby dźwignia trans-formacji? Ujrzeć ją w działaniu byłoby, zda się, całkiem efektowne.
+**Outis:** …
+**Outis:** …Hmm…
+**Sinclair:** P-pani Outis…?
+**Outis:** Hm. Ostatnimi czasy mnożą się rzeczy, które tylko błyszczą z wierzchu, a w środku są nic niewarte… pod szumnym mianem tak zwanej “najnowszej technologii”.
+**Outis:** Pogoń za wygodą tylko mnoży ryzyko. Kto się zda na najnowszą technologię, w pewnej chwili patrzy, jak wszystko się wali!
+**Outis:** Żar rodzący się wśród śrub i smaru, które są dla maszyny jak krew i pot…
+**Outis:** a w nim zespolone: chłodne przywództwo dowódcy i niezłomna lojalność podwładnych.
+**Dante:** Krew…?
+**Outis:** Tak właśnie musi działać porządna maszyneria z warsztatu z tradycją i historią! To w takiej chwili rodzi się braterstwo broni!
+**Sinclair:** Nic z tego nie rozumiem, ale to brzmi wspaniale… Aż mi coś zadudniło w piersi…!
+**Don Quixote:** Dowódco! Nie, nie, mościa pani kapitan! Ta najnowsza technologia wciąż wydaje jakieś niecne dźwięki! Cóż mamy czynić?
+**Outis:** …
+**Outis:** Ja, Outis… dowiodę tego.
+**Outis:** Że żegluga bez tej całej najnowszej technologii idzie bez naj-mniej-sze-go problemu!
+**Outis:** Marynarko Don Quixote! Dźwignia mocy na maksimum!
+**Don Quixote:** Dźwignia mocy na maksimum! Rozkaz!
+**Outis:** Marynarzu Sinclairze! Ster na środek i przełącznik!
+**Sinclair:** Ster na środek i przełącznik, ster na środek i… p-przełącznik!
+**Outis:** Naprzóóód!!!!!
+**Yi Sang:** Silnik… zamilkł… całkowicie.
+**Faust:** Funkcja automatycznej nawigacji przestała działać, jak widzę. To stary moduł; ponowne uruchomienie potrwa około 5 godzin.
+**Charon:** Kara za porzucenie kierowcy.
+**Dante:** Chwila, to statek już nie popłynie?
+**Faust:** Ależ skąd. Funkcja automatycznej nawigacji stopiła się z silnikiem Mephistophelesa, więc uruchomić go będzie trudno, ale sam statek może płynąć.
+**Faust:** Wystarczy przełączyć go na tryb ręczny.
 
-### Etap 5-2 · Prawa Jeziora
+### Etap 5-2 · Zasady
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Gdy wykład Outis o żegludze sięgał zenitu, silnik zgasł z kaszlem. A przed nami wciąż szmat drogi…
+> Kiedy wykład Outis o żegludze sięgał zenitu, stanął silnik. A przed nami jeszcze szmat drogi…
 
 *— Przed walką —*
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Outis:** Now, men! Clear orders and solidarity are of paramount importance in times like these!
-**Outis:** Right leg on 'HEAVE', left leg on 'HO'! Let's go!
-**Outis:** HEAVE!
-**Don Quixote:** HO!
-**Outis:** HEAVE!
-**Heathcliff:** ... HEAVE HO HOW is it fair that you get to stand there barkin' orders at us while we're pedaling our bums off?
-**Outis:** A most dimwitted question. A Captain must preserve her strength, or risk putting her subordinates in danger.
-**Outis:** That is precisely why I am refraining from partaking in this collaborative effort myself!
-**Dante:** …….
-**Heathcliff:** ... Since when were you our Commander?
-**Dante:** Well, she did say she's the Captain, not the Commander...
-**Ryōshū:** …….
-**Ryōshū:** Those damn seagulls can flock off already.
-**Heathcliff:** How 'bout we kidnap them seagulls and train them to pedal the generator?
-**Heathcliff:** Oi, Faust! Smartarse! I thought you were a genius; make it so! That should be easy-peasy for your brilliant intellect, no?
-**Faust:** I can make it happen, indeed. Yet I do not, as it is inefficient. Rudimentary toilet training will be the first step in making them viable as a consistent source of labor.
-**Charon:** Charon's bored. Charon wants to vroom-vroom.
-**Ryōshū:** I'm tagging out. You're the driver, so do your job. That should keep you occupied for a while.
-**Rodion:** Oho, ya sure about that? Vergie's not gonna let that slide~ That's how ya get yourself a 'consultation', y'know?
-**Gregor:** Haah... Wait...! Let's think about this for a hot minute.
-**Gregor:** Let's think about the actual reason we're sweating, pedaling the crap out of the generator, huh?
-**Outis:** ... To nitpick and seek someone to take the fall for every little thing is... a stinking thought. All that happens on the road to success is merely a part of the process.
-**Gregor:** Look, I'm not saying that we should play the blame game. I'm just wondering why we're pedaling so darn hard to begin with. It's not like there's something coming after us.
-**Gregor:** We're headed toward one of the largest ports of U Corp., and we know exactly where that is and how to get there.
-**Gregor:** It's not like the port's gonna sail away, right? Why all this urgency?
-**Faust:** …….
-**Gregor:** I mean, am I wrong? The Great Lake has been very tranquil so far. It's not like some monster's going to suddenly appear out of nowhere and attack us, right?
-**Faust:** It appears that your consolidated field experience has evolved into a form of intuition. Fascinating, Gregor.
-**Gregor:** What...?
-**Faust:** Faust finds this development optimistic.
-**Faust:** We must exit this area within the next 10 minutes. We are... falling somewhat behind the forecast of my predictions.
-**Gregor:** Okay... that was ominous. Why precisely 10 minutes?
-**Faust:** The 'laws of the Great Lake'.
-**Rodion:** Ohh... I knew it! It's that darn law of the Great Lake again, huh?!
-**Faust:** ...?
-**Faust:** Your foreknowledge of the laws of the Great Lake is an unexpected development, Rodion. Quite difficult to believe that, even with the consolidated experience, your intuition would—
-**Rodion:** Sorry, sorry~ I just wanted to look like I was in on it for once. Girl gets tired of asking every time, ya know.
-**Faust:** The Great Lake of U Corp. has laws that... must never be broken.
-**Faust:** And yes. The port can and will sail away, Gregor.
-**Heathcliff:** It's a bloody lake... What laws could it possibly have?
-**Heathcliff:** What, are the Lake coppers going to come spank the bad boys with a stick for breaking class rules?
-**Ryōshū:** There better be a law that lets me SYNC, whiny brat. My ears are starting to bleed.
-'Haah... Guys, knock it off.'
-I could almost hear a well-timed sigh followed by honest but brutal, piercing words. It was like someone recorded her sigh and played it in my head.
-But Ishmael was nowhere to be seen on the deck.
-**Ishmael:** So, if there's anything you want from me from now on, state it. Clearly.
-She wasn't kidding. Ishmael remained in her room, not a peep to be seen nor heard despite the commotion.
-Not appearing once through all that's happened since... the incident.
-**Faust:** As much as I would like to provide you with an explanation, leaving this zone takes precedence.
-**Faust:** According to my calculations, our last conversation left us with 7 minutes.
-**Meursault:** We are approximately 15km away from the edge of this zone as the crow flies.
-**Meursault:** Each person must pedal to generate enough energy to travel at least 10km per hour if we are to escape in time.
-**Vergilius:** Wonderful. I love to see some proper teamwork for once.
-**Don Quixote:** Hyaah! Rocinante! Our destination is nigh! Gallop on!
-**Rodion:** Where does... that girl... get her energy from... Ugh, augh...
-**Gregor:** Cough, cough... I think I'm done for... Just go on ahead without me...
-**Sinclair:** And leave you where... We're on... a ship... agh.
+**Outis:** Uwaga, żołnierze! W tak kryzysowej sytuacji najważniejsze jest jasne dowodzenie i płynąca z niego jedność!
+**Outis:** Na “Hej!” kręcicie prawą nogą, na “Hop!” lewą.
+**Outis:** Hej!
+**Don Quixote:** Hop!
+**Outis:** Hej!
+**Heathcliff:** …Hop czy nie hop, czemu ty stoisz jak słup i nie uronisz ani kropli potu?
+**Outis:** Głupie pytanie. Utrata sił przez kapitana naraża na niebezpieczeństwo wszystkich podwładnych.
+**Outis:** Właśnie dlatego, by zachować siły, nie używam własnego ciała!
+**Dante:** …
+**Heathcliff:** …A od kiedy ty jesteś dowódcą?
+**Dante:** Mówi, że nie dowódcą, tylko kapitanem…
+**Ryōshū:** …
+**Ryōshū:** Ptasie ścierwa. Od dawna mnie wkurzają.
+**Heathcliff:** …To może po prostu porwiemy te zasrane mewy i wytresujemy je, żeby kręciły prądnicę?
+**Heathcliff:** Ej, jaśnie pani Faust. Podobno taka z ciebie mądralińska? Taki wynalazek wystrugasz tą swoją główką w mig, nie?!
+**Faust:** To nie jest niemożliwe, ale mało opłacalne. Trzeba by zacząć od podstawowego treningu czystości.
+**Charon:** Charon się nudzi. Charon chce prowadzić.
+**Ryōshū:** Zmiana. Ty jesteś kierowcą, to ty kręć prądnicę. Skoro się nudzisz, w sam raz.
+**Rodion:** Ojej, dasz radę? Werg ci tego nie daruje~ Masz ochotę na rozmowę?
+**Gregor:** Haa… Zaraz…! Przemyślmy to sobie powoli. Powolutku.
+**Gregor:** Czemu musimy się tak pocić przy tej prądnicy… Dojdźmy do samej przyczyny, co?
+**Outis:** …Doszukiwanie się przyczyny i winnego przy każdym wyniku to śmierdzący pomysł. Jeśli ostateczny rezultat okaże się sukcesem, wszystko, co go poprzedza, jest jedynie procesem.
+**Gregor:** Nie, nie chodzi mi o szukanie winnych, tylko o to, czemu w ogóle tak gnamy, jakby nas ktoś gonił.
+**Gregor:** Płyniemy przecież do jednego z wielkich portów U Corp., nie? Znamy i cel, i kierunek.
+**Gregor:** Port nie odpłynie, to czemu tak się spieszyć?
+**Faust:** …
+**Gregor:** No bo tak jest. Przecież na środku tego spokojnego Wielkiego Jeziora nie wyskoczy nagle jakiś potwór, który przysłał nam list z zapowiedzią, że nas wszystkich pozabija.
+**Faust:** Wygląda na to, że dzięki nagromadzonym doświadczeniom rozwinął pan pewną intuicję, Gregor. Interesujące.
+**Gregor:** Hę…?
+**Faust:** Faust uważa to za pozytywną zmianę.
+**Faust:** Musimy opuścić tę strefę w ciągu najbliższych 10 minut. A zatem… jesteśmy nieco opóźnieni względem prognozy moich prognoz.
+**Gregor:** Hmm… Złowieszczo to brzmi, ale czemu akurat tyle minut?
+**Faust:** Z powodu “zasad Wielkiego Jeziora”.
+**Rodion:** Ooo… No tak… To przez te zasady?!
+**Faust:** …?
+**Faust:** Rodion, nie przewidywałam, że zna pani zasady Wielkiego Jeziora. Trudno uwierzyć, by intuicja mogła się rozwinąć w takim kierunku…
+**Rodion:** Wybacz~ Chciałam tym razem poudawać, że wiem. Ciągłe dopytywanie robi się już nudne, nie?
+**Faust:** …Na Wielkim Jeziorze U Corp. obowiązują zasady, których bezwzględnie trzeba przestrzegać.
+**Faust:** I wbrew temu, co mówi pan Gregor, porty jak najbardziej się przemieszczają.
+**Heathcliff:** Co… Nawet jezioro ma jakieś zasady?
+**Heathcliff:** Co, jak ktoś je złamie, to jezioro przyjdzie z rózgą i spuści lanie jak niegrzecznemu uczniakowi?
+**Ryōshū:** Nie ma tam zasady, żeby beksie U.K.? Uszy mi więdną.
+“Haa, dajcie już spokój, wszyscy.”
+Niemal słyszałem idealnie wymierzone westchnienie i jad, który wwierca się aż w płuca. Nie, w mojej głowie brzmiało to tak wyraźnie, jakby ktoś włączył nagranie.
+Ale na całym pokładzie nie było ani śladu Ishmael.
+**Ishmael:** Więc jeśli będzie pan czegoś ode mnie chciał, proszę mówić jasno. Wyraźnie.
+Zgodnie ze słowami, które mi zostawiła, Ishmael ignorowała całe zamieszanie i po prostu nie wychodziła ze swojego pokoju.
+Przez cały ten czas, przy wszystkim, co się działo, ani razu się nie pokazała.
+**Faust:** Chętnie bym wyjaśniła, ale muszę zaznaczyć, że ważniejsze jest opuszczenie tej strefy.
+**Faust:** Biorąc pod uwagę czas zużyty na tę rozmowę, zostało nam około 7 minut.
+**Meursault:** Do granicy strefy zostało w linii prostej około 15 km.
+**Meursault:** Żeby przekroczyć ją bezpiecznie, każdy musi zapewnić napęd co najmniej 10 km na godzinę.
+**Vergilius:** Dziś wyjątkowo zgrany z was zespół. Przyjemny widok.
+**Don Quixote:** Naprzód, Rosynancie! Cel tuż-tuż przed nami! Galopem!
+**Rodion:** Skąd ona… ma tyle siły… Uch, uch…
+**Gregor:** Khe, khe… Ja… już po mnie… Zostawcie mnie…
+**Sinclair:** A gdzie… niby mamy pana zostawić… Uch.
 **Meursault:** Hup. Hup. Hup. Hup.
-**Meursault:** Diaphragmatic breathing is conducive to maintaining consistent speed in an exercise of this intensity.
-**Faust:** Especially more so when each Sinner is responsible for about 10km per hour of energy output. Any higher and it would have required hyperpnea to maintain that speed.
-**Rodion:** Do you ever get tired, girl?!
-**Faust:** No. 3 minutes remaining, now.
-**Rodion:** Aough... We don't even know what happens in 3 minutes! Why are we doing this?!
-**Dante:** She said there's no time! Just step on it with your life!
-**Charon:** Charon wanted to vroom-vroom. This is squeak-squeak.
-**Charon:** Squeak-squeak. That's no fun.
-**Hong Lu:** Hm hm hm~ I didn't know how energizing work songs could be.
-**Rodion:** Huuh?! How do you guys have so much energy left?
-**Hong Lu:** This is not even a warm-up compared to the training my family forced me to do~
-**Heathcliff:** Ach, you lot! Shut your gobs and pedal!
-**Faust:** 30 seconds remaining.
-**Sinclair:** 30... 30 seconds...!
-**Don Quixote:** Khaaaa! Quite the thrill this is!!! Now this! Is true adventure!!!
-**Don Quixote:** 'Tis like charging an overwhelmingly colossal enemy, is it no— Ach?! Cough! Ack!
-**Meursault:** Save your words. Your breathing. Remain. In the flow. Breathe in. Out. Breathe in. Out. Breathe in. Out. Breathe in. Out. Breathe in. Out.
-**Gregor:** Huff... Huff... How... much... time...
-**Faust:** 10 seconds remaining.
-**Faust:** 4 seconds.
-**Sinclair:** 4? Why are you not... doing this by multiples of 5...?!
-**Outis:** Look alive, deckhands! Put your back into it! Toil, men! Toil!
-Somehow, we managed to escape the zone before Faust counted down to zero.
-Some Sinners immediately threw themselves to the deck of the ship like limp puppets, while some looked like they'd just taken a quick rest at a park bench.
-**Dante:** So... we made it somehow, but...
-**Gregor:** I don't see any signs of those 'laws'... Am I missing something... Frau Faust?
-**Heathcliff:** Agh... I swear, if all this 'law of the Great Lake' drivel was some hogwash you made up...
-**Heathcliff:** ... just to make this journey go just a tad faster, I'm going to seriously...
-The tranquil Lake surface we just pedaled through... was gone, as though it was never even there.
-In its place was an immense... something. Its innumerable legs—or tentacles—writhed, rising above the Lake's surface. I couldn't even tell where the thing ended and where the Lake began.
-Did it burst from the Lake? Or...
-Were we traveling unawares on its body this whole time?
-**Don Quixote:** PHWAAAH?!
-I couldn't even find the right word to describe the magnitude of that thing. Its appearance sent waves across the waters all the way to the zone we were in...
-Mephistopheles shook violently as though it was about to capsize. It need not be said that the Sinners on the deck were given an untimely shower.
-**Rodion:** Woah... That was too close! We were almost pancaked...
-**Don Quixote:** W-well! No a-adventure is complete with uh, cough, cough... nar-nary a peril, of course...
-**Ryōshū:** N.B. Now this is more like it.
-**Meursault:** We have no chance of weathering a single strike from one of its limbs.
-**Vergilius:** No. But 'it' will leave us alone as long as we are 'here'.
-**Vergilius:** That is the law of the Great Lake.
-**Faust:** Now we have time for my explanations.
-**Faust:** Though the laws of the Great Lake are numerous, I will relay only the pertinent information for now.
-**Faust:** Lingering longer than a predetermined amount of time in a single Lake will cause one to be struck by the 'Waves' of each Lake.
-**Gregor:** 'Waves'...? That didn't look like any waves I've seen before.
-**Faust:** There are also laws governing the time and direction in which ships are permitted to cross the borders between the Lakes.
-**Gregor:** Wait up. So... if we ever just come to a stop for a bit, that... octopus tentacle-like thing'll whack us?
-**Faust:** Precisely. Thus, it naturally follows that everything on the Great Lake is in a constant state of motion to position itself according to the laws.
-**Faust:** And the route toward our destination will also change accordingly.
-**Hong Lu:** Hmm... Can I get, like, a written list of these laws? My nanny used to stick a piece of paper with our family rules in my room. Not that I could follow them all, but…
-That's when...
-... I heard a door open. Whoever opened it did so with obvious irritation.
-**Ishmael:** ... The Waves finally hit, huh?
-**Dante:** Ish... mael?
-After such a long period of isolation, Ishmael staggered out of her room at last.
-**Ishmael:** You can't just scribble the laws of the Great Lake down on a notepad and call it a day. Each Lake has wildly different sets of laws, even though the overarching laws governing the Great Lake are pretty straightforward.
-**Ishmael:** More importantly, you should know that unauthorized recording of their laws is one of U Corp's better-known Taboos.
-**Ryōshū:** Then my body will remember it.
-**Faust:** ... Tattooing them on your body, if that is what you are referring to, is also prohibited.
-**Faust:** Taboo Hunters of U Corp. have been sent in pursuit of individuals who have attempted precisely that. It is best that we do not produce any written records of their laws.
-**Dante:** … What have you been doing all this time, Ishmael?
-**Ishmael:** Whetting my harpoon.
-**Dante:** Your harpoon? Why?
-**Ishmael:** Because I need it to be sharper.
-**Ishmael:** Because I'll give her the kind of pain that makes her wish she was dead. She'll feel it, even from the smallest cuts.
-**Heathcliff:** … Then why don't you spare us from your misery and crawl back into your hole.
-**Ishmael:** I'm afraid that if I did, I'd later emerge to a deck littered with your melted, unrecognizable flesh.
-**Ishmael:** And I'm not rearing to see a sight like that again.
-**Ishmael:** Besides...
-**Ishmael:** Watching you landsmen waste time tinkering with a ship you don't even understand, wasting precious time... has been unbearable.
-Even though it's been a long time since the incident at the Boatworks, her biting yet anxious lectures have not dulled at all.
-I was afraid that she might stir up trouble among the Sinners again...
-**Dante:** ... Okay, fine.
-But she was out here with the rest of us, and I wanted to believe that that was more than enough. I decided not to question her further.
-**Ishmael:** ... Hm. I had a feeling this would happen.
-Ishmael walked up to the helm.
-**Outis:** What are you doing? We are smooth sailing at the moment. A northbound breeze is pushing us along.
-**Ishmael:** I guess it could look that way for some people. Simple, one-dimensional, predictable ground pounders like you.
-**Outis:** You little... How dare you insult my—
-**Dante:** Outis, let's hear her out.
-**Outis:** ... You got lucky, swabbie.
-**Dante:** Okay, Ishmael. Tell us... How are we not smooth-sailing? We've got the wind at our backs.
-**Ishmael:** That's no wind.
-**Ishmael:** We're getting dragged.
-**Dante:** Dragged? By what?
-**Ishmael:** Those ships.
+**Meursault:** Przy pedałowaniu o tej intensywności najskuteczniejsze jest oddychanie przeponowe.
+**Faust:** Przy napędzie rzędu 10 km na godzinę owszem. Gdyby obciążenie było większe, trzeba by oddychać jednocześnie nosem i ustami.
+**Rodion:** Złotko, ty się w ogóle nie męczysz?!
+**Faust:** Cóż, nie. Zostały 3 minuty.
+**Rodion:** Aaach… Nawet nie wiemy, co się stanie, to po co się tak wypruwamy?!
+**Dante:** Mówi, że nie ma czasu tłumaczyć! Na razie pedałujcie, ile sił w nogach!
+**Charon:** Charon chciała brum-brum… A to jest dzyń-dzyń.
+**Charon:** Dzyń-dzyń, nuda.
+**Hong Lu:** Hm, hm~ Nucenie przy pracy też całkiem dodaje wigoru.
+**Rodion:** Co?! Czemu tyle osób w ogóle się nie męczy?
+**Hong Lu:** W porównaniu z treningami, do których zmuszała mnie rodzina, to nawet nie jest wysiłek~
+**Heathcliff:** Kh, zamknijcie się wszyscy i pedałujcie!
+**Faust:** Zostało 30 sekund.
+**Sinclair:** 30… 30 sekund…!
+**Don Quixote:** Khaaa! Cóż za emocje!!! Czyż to nie jest właśnie przygoda!!!
+**Don Quixote:** Jako i szarża na olbrzymiego wroga… Ehek?! Khe! Kha!
+**Meursault:** Oszczędzać słowa i oddech. Rytm się psuje. Wdech, wydech, wdech, wydech, wdech, wydech, wdech, wydech, wdech, wydech…
+**Gregor:** Ha… ha… Ile… jeszcze zostało…
+**Faust:** Zostało 10 sekund.
+**Faust:** 4 sekundy.
+**Sinclair:** Zwykle… w tym momencie mówi się pięć sekund…?
+**Outis:** Gęby na kłódkę i dawać wszystko, aż do sił wyssanych z mlekiem matki!
+Ledwo, ledwo zdążyliśmy opuścić strefę, zanim Faust skończyła odliczanie.
+Grzesznicy, którzy pedałowali na śmierć i życie, rzucili się na pokład i padli jak długie, a kilkoro zeszło stamtąd jak gdyby nigdy nic, niczym ludzie, którzy dopiero wstali z ławki.
+**Dante:** Jakoś… się udało, ale…
+**Gregor:** Nie widzę żadnych oznak tych zasad… Coś mi umknęło… Faust?
+**Heathcliff:** Kch… Jeśli te całe zasady to jedna wielka psia ściema…
+**Heathcliff:** i chciałaś nas tylko zaganiać do roboty jak psy, to słowo daję, nie daru…
+Kto by pomyślał, że jeszcze kilka sekund temu miejsce, które przebyliśmy, było spokojną taflą jeziora.
+Teraz było już nogą czegoś ogromnego… albo mackami, albo istotą tak niepojętą, że nie dało się jej nazwać.
+Czy wystrzeliło spod tafli jeziora, czy może…
+płynęliśmy po nim od samego początku, niczego nieświadomi?
+**Don Quixote:** Puchaaa?!
+Pojawienie się tego czegoś, czego nie dało się opisać samym słowem “ogromne”, posłało ogromną falę aż do strefy, do której przeszliśmy…
+i Mephistopheles zakołysał się tak, jakby miał się wywrócić, więc chyba nic dziwnego, że leżący i stojący na pokładzie Grzesznicy znienacka wzięli prysznic.
+**Rodion:** O rany… Jeszcze chwila i zostałyby z nas same okruszki…
+**Don Quixote:** P… Przygoda… khe, khe… musi być… pełna niebezpieczeństw…
+**Ryōshū:** B.O.M.B.A. Dopiero przy czymś takim chce się szaleć.
+**Meursault:** Jeśli to coś zaatakuje nas jeszcze raz, nie mamy szans.
+**Vergilius:** Nie. “To” zostawi nas w spokoju, póki jesteśmy “tutaj”.
+**Vergilius:** Bo taka jest zasada Wielkiego Jeziora.
+**Faust:** Teraz mogę udzielić odłożonych wyjaśnień.
+**Faust:** Zasad Wielkiego Jeziora U Corp. jest wiele, ale na razie wyjaśnię krótko tylko to, co niezbędne.
+**Faust:** Jeśli zostanie się w jednym jeziorze dłużej niż przez określony czas, nadchodzą fale właściwe dla danego jeziora.
+**Gregor:** Na takie coś… zwykle mówi się “fale”…?
+**Faust:** Przechodzenie z jeziora do jeziora również ma ściśle określone pory i warunki.
+**Gregor:** Co… to jak gdzieś po prostu staniemy, to na pewno oberwiemy od takiej… ośmiorniczej nogi?
+**Faust:** Dlatego, rzecz jasna… wszystko na tym jeziorze zmienia położenie zgodnie z zasadami.
+**Faust:** I zgodnie z nimi wyznaczana jest też nasza droga do celu.
+**Hong Lu:** Hmm… Czy nie ma gdzieś spisu tych zasad? Niania przyklejała mi w pokoju kartkę z zasadami naszego rodu. Wprawdzie trudno było przestrzegać wszystkich…
+Wtedy.
+Usłyszałem, jak otwierają się drzwi, wyjątkowo nerwowo.
+**Ishmael:** …A jednak przyszły fale, co? Mam rację?
+**Dante:** Ish… mael?
+Ishmael, która dotąd ani razu się nie pokazała, wyszła chwiejnym krokiem.
+**Ishmael:** Zasady Wielkiego Jeziora to nie są drobne, proste sprawy, które da się załatwić, spisując parę linijek w notesie. Zasady samego Wielkiego Jeziora są proste, ale zasady poszczególnych jezior różnią się jak dzień i noc.
+**Ishmael:** Zresztą samo zapisywanie zasad Wielkiego Jeziora bez zezwolenia to jedno z najlepiej znanych Tabu U Corp.
+**Ryōshū:** To wyryję je w sobie.
+**Faust:** …Jeśli przez “wyryć” rozumie pani tatuaż, a nie doświadczenie, to również stanowi problem.
+**Faust:** Bywało, że z tego powodu wysyłano łowców Tabu U Corp. Najbezpieczniej przekazywać wszystkie zasady wyłącznie ustnie.
+**Dante:** …Co ty robiłaś przez cały ten czas, Ishmael?
+**Ishmael:** Ostrzyłam harpun.
+**Dante:** Harpun? Po co?
+**Ishmael:** Bo musi być ostrzejszy.
+**Ishmael:** Bo sprawię jej taki ból, że od samego draśnięcia pożałuje, że żyje.
+**Heathcliff:** …To czemu nie siedzisz zaszyta w swojej norze, tylko wyłazisz?
+**Ishmael:** Bo gdybym tam siedziała dalej, pewnie przyszłoby mi oglądać, jak się rozpuszczacie bez śladu.
+**Ishmael:** Nie jest to szczególnie przyjemne. Oglądać coś takiego znowu.
+**Ishmael:** A poza tym…
+**Ishmael:** nie mogę już patrzeć, jak banda ludzi bez krzty pojęcia o jeziorze obmacuje statek i tylko marnuje czas.
+Jad Ishmael, która pokazała się po tak długim czasie, leciał we mnie zajadle jak wtedy w stoczni, jakby coś ją goniło.
+Przez chwilę bałem się, że znowu wywoła zamęt wśród Grzeszników, ale…
+**Dante:** …Dobrze, rozumiem.
+Z jakiegokolwiek powodu, wyszła do nas i chciałem wierzyć, że to wystarczy. Dlatego postanowiłem nie dopowiadać niczego ani o nic nie pytać.
+**Ishmael:** …Hm. Tak myślałam.
+Ishmael podeszła ciężkim krokiem i chwyciła ster.
+**Outis:** Co ty robisz? Statek płynie bez przeszkód. Wręcz przeciwnie, dzięki pomyślnemu wiatrowi z południa nawet przyspieszył.
+**Ishmael:** Może się tak wydawać. Szczury lądowe myślą zwykle tak jednowymiarowo i przewidywalnie.
+**Outis:** Ty gnido… Śmiesz mnie, Outis…
+**Dante:** Outis, posłuchajmy.
+**Outis:** …Masz szczęście. Foko jedna.
+**Dante:** Ishmael, mów. To znaczy… że ten statek nie płynie gładko z wiatrem?
+**Ishmael:** To nie przez wiatr.
+**Ishmael:** Ktoś nas ciągnie.
+**Dante:** Ciągnie? Co?
+**Ishmael:** …Tamte statki.
 
-### Etap 5-3 · Kamerton Rezonansowy
+### Etap 5-3 · Kamerton rezonansowy
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> W rytm komend Outis nasz autobus-łódź z martwym silnikiem wciąż posuwał się naprzód dzięki jedności serc i rąk… no, może nie wszystkich, ale większości Grzeszników. Przy okazji poznaliśmy bezcenną lekcję przetrwania na Wielkim Jeziorze: złamanie jego praw grozi marnym końcem.
-> …I właśnie wtedy zauważyliśmy, że coś ściąga nas z kursu.
+> Autobusołódź ze zgaszonym silnikiem płynęła dalej dzięki Grzesznikom, którzy na komendy Outis działali jak jeden mąż… no, może nie wszyscy. Tymczasem poznaliśmy kilka rzeczy, które trzeba wiedzieć, żeby przetrwać na tym jeziorze. Na przykład że kto łamie zasady, zostaje z niego kupka okruszków…
+> A naszą autobusołódź coś ciągnęło, zupełnie nie tam, dokąd wiódł nasz kurs.
 
 *— Przed walką —*
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-Just like Ishmael said, two massive vessels were approaching us not far from where we were.
-**Dante:** We're not exactly on a collision course with them, though...?
-Ishmael didn't entertain me with an answer. Instead, she took the helm and threw it wildly in one direction.
-**Dante:** Woaah!
-**Charon:** This skill... Splashy drift...?
-**Gregor:** Huh, didn't know ships could drift like a bus...
-**Charon:** Charon, impressed. Redhead... not bad.
-**Vergilius:** You have competition, Charon.
-**Gregor:** ...! Hold up.
-**Gregor:** That's weird. She turned the helm all the way... Why are we still headed between those two ships?
-**Sinclair:** I-it's like we're stuck on rails...
-Though Ishmael turned the Mephistopheles' helm around to the opposite direction of the two ships...
-... We were getting dragged even faster by them.
-And there was nothing we could do about it.
-**Rodion:** Ishy?! Don't tell me you hit the reverse gear?!
-**Ishmael:** I turned the engine off.
-**Rodion:** What...
-**Hong Lu:** Woah... are those ships melding into one another?
-**Heathcliff:** You bloody loon!! That's what you've got to say?! We're about to get squashed like bugs!
-**Outis:** You, swabbie! What happened to all of that bravado from earl—
-**Ishmael:** Shut up.
-**Outis:** ...!
-**Ishmael:** I'm going to use the momentum of the pull when it's the strongest to get us out of here. And...
-**Sinclair:** W-we're going to crash!!!
-**Ishmael:** Now.
-Immediately before the crash, Ishmael deftly revved the engine and adjusted several levers in a series of decisive motions before speeding us between and past the two vessels.
-**Sinclair:** The back of our ship...
-The ship's stern was crushed... but it was better than getting completely sandwiched between those two ships.
-**Faust:** Mephistopheles' engine can reconstruct damage of this severity within the next few days.
-**Gregor:** Wait, this is more than just some damage... It's like they deleted a part of our ship.
-**Yi Sang:** Gone, as though it had never even been a part of the ship's blueprint.
-I took another look at where the stern used to be. It was as the Sinners said; the stern wasn't crushed. It was effectively deleted as though it had never been there.
-It left a bizarre looking cross-section behind.
+Tak jak mówiła Ishmael, nieopodal płynęły w naszą stronę dwa olbrzymie statki.
+**Dante:** Przecież raczej się z nimi nie zderzymy…? Płyną w zupełnie innym kierunku.
+Zamiast odpowiedzieć, Ishmael chwyciła ster i bez wahania zakręciła nim w jedną stronę, jakby chciała go cisnąć w kąt.
+**Dante:** Aaaa!
+**Charon:** Ta technika… chlup-drift…?
+**Gregor:** Ha, statkiem też się da driftować…?
+**Charon:** Charon zaskoczona. Ruda… fajna.
+**Vergilius:** Masz konkurencję, Charon.
+**Gregor:** …! Zaraz, chwila.
+**Gregor:** Dziwne. Przecież skręciła… to czemu płyniemy prosto między te statki?
+**Sinclair:** D-dziób nawet nie drgnie…
+Chociaż Ishmael obróciła statek w dokładnie przeciwną stronę,
+Mephistopheles, płynąc jeszcze szybciej niż przedtem, dawał się przyciągać ku tamtym dwóm statkom.
+To była siła wyższa.
+**Rodion:** Isia?! Tylko mi nie mów, że pomyliłaś bieg naprzód ze wstecznym?!
+**Ishmael:** Wyłączyłam silnik.
+**Rodion:** Że co…
+**Hong Lu:** Te statki… łączą się ze sobą?
+**Heathcliff:** Ty pomylony gnoju!! Zaraz nas zgniecie, a ty podziwiasz widoczki?!
+**Outis:** Ej, foko! Tak się przechwalałaś, a teraz co…
+**Ishmael:** Zamknij się wreszcie.
+**Outis:** …!
+**Ishmael:** Wykorzystam ciąg do maksimum, póki nas przyciągają. A potem…
+**Sinclair:** Z-zderzymy się!!!
+**Ishmael:** Teraz.
+W ostatniej chwili Ishmael zwinnie uruchomiła silnik, szarpnęła kilkoma dźwigniami tak, że omal się nie połamały, i z pełną prędkością przemknęła między statkami.
+**Sinclair:** Tył statku…
+Rufa trochę się zgniotła… ale gdyby Ishmael nic nie zrobiła, zostałby z nas płaski placek jak z suszonej ryby, to pewne.
+**Faust:** Przy takim stopniu uszkodzeń naprawa jest możliwa w ciągu kilku dni. Silnik Mephistophelesa sam się zregeneruje.
+**Gregor:** E, teraz jak patrzę… to nie jest zniszczone, tylko wyrwane w całości.
+**Yi Sang:** Jakby nigdy go tu nie było.
+Kiedy na te słowa Grzeszników przyjrzałem się uważniej, zobaczyłem, że rufa nie była zgnieciona, tylko po prostu zniknęła, jakby jej w ogóle nie było.
+Choć przekrój w miejscu cięcia przybrał dziwaczny kształt.
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Ishmael:** It's U Corp.'s Singularity, the resonance tuning fork.
-**Ishmael:** Ships operating in the Great Lake can merge and separate when needed. As though they’ve always been a single vessel or as though they’ve never been parts of the same ship.
-**Ishmael:** Resonance tuning forks used by vessels of that size are strong enough to pull in smaller boats without tuning forks like ours, or even ones with tuning forks with mismatching wavelengths.
-**Ishmael:** ... Oh, right. Apologies for taking the helm without your orders, Manager.
-**Dante:** No, don't. You just saved all of our lives...
-**Ishmael:** I wasn't trying to. But thank you for understanding anyway.
-**Ishmael:** Oh, and please accept my apology for giving unsolicited advice. A certain somebody won't stop flapping her gums at me, so I had to. It's not like I can plug my ears in the middle of a voyage, right?
-**Outis:** ......
-**Outis:** Tsk. I've heard my share of blunt, foul-mouthed talk during the war. She's not the first to do so.
-**Outis:** Doesn't matter. As long as she can live up to her words... No need to get in the way, I suppose.
-**Outis:** I'm sorry, Executive Manager. I must... take a short break.
-**Don Quixote:** Be not so crestfallen, Commander... I mean... Captain...!
-**Outis:** Silence. Executive Manager is our commanding officer. Always been.
-Downcast and shoulders slumped, Outis made her way into the ship cabins(formerly the bus cabins).
-**Faust:** Our destination is near. Welcome to one of the Five Great Ports of U Corp., the Marlin Port.
-Faust's voice was dry and emotionless, as though what had just happened didn't affect her one bit.
-**Hong Lu:** Wow... That's so big.
-**Hong Lu:** That has to be one of the biggest ships I'd ever seen.
-Hong Lu was right. We were approaching a massive ship, so large that it could almost be mistaken for an island.
-Whichever was the case, it was clear that the port was a mega-structure built from countless metal shipping containers.
-**Yi Sang:** Mist fades, and what was unseen before unveils itself. I scarcely did expect the pall to shroud a structure such as this.
-**Gregor:** Ship...? I don't know, can we really call that a ship at this point?
-**Dante:** Can't help but agree there. Ishmael, does that count as a ship in the Great Lake?
-**Ishmael:** Your landsman common sense is useless at the Great Lake.
-**Ishmael:** Ships that use resonance tuning forks like those are as common as crimes are in the backstreets. Or, I guess, as common as the Whales are in the Great Lake.
+**Ishmael:** To Osobliwość U Corp., tak działa kamerton rezonansowy.
+**Ishmael:** Tutejsze statki przyciągają się i zlewają w jeden, jakby od zawsze były całością, a zależnie od potrzeby rozdzielają się tak, jakby nigdy nie były jednym.
+**Ishmael:** Kamerton rezonansowy, jakiego używają statki tych rozmiarów… często połyka w całości statki takie jak nasz, bez kamertonu albo z niedopasowaną częstotliwością.
+**Ishmael:** …A, proszę. Chwyciłam ster, choć nie było rozkazu, panie Kierowniku.
+**Dante:** N-nie, co ty. Przecież właśnie nas wszystkich uratowałaś…
+**Ishmael:** Cóż, nie taki miałam zamiar. Ale dziękuję za wyrozumiałość.
+**Ishmael:** Ach. Proszę też wybaczyć wyjaśnienia, o które nikt nie prosił. Ktoś tu tak skrzeczy, że uszy puchną. Nie zatkam ich sobie przecież na środku rejsu, prawda?
+**Outis:** …
+**Outis:** …Tsk. Na polu bitwy ludzi o niewyparzonych gębach było tyle co kamieni przy drodze.
+**Outis:** Byle tylko umiejętności miała wybitne… nie ma potrzeby… jej powstrzymywać.
+**Outis:** Przepraszam, Kierowniku. Ja… na chwilę… tylko na chwilę udam się na spoczynek.
+**Don Quixote:** Czemuż taka strapiona… dowódco… nie, kapitanie…!
+**Outis:** Cisza. Dowódcą od początku był tu obecny Kierownik.
+Outis jakby straciła ducha; ze zwieszonymi ramionami weszła do kajuty (dawniej: wnętrza autobusu).
+**Faust:** Prawie jesteśmy u celu. Oto jeden z Pięciu Wielkich Portów U Corp., Port Marlina.
+Faust, nic sobie z tego nie robiąc, suchym tonem wskazała gdzieś palcem…
+**Hong Lu:** Och… Ależ wielki.
+**Hong Lu:** To jeden z największych statków, jakie w życiu widziałem.
+Tak jak mówił Hong Lu, zbliżaliśmy się do olbrzymiego statku… a może wyspy.
+Była to gigantyczna budowla złożona z niezliczonych stalowych kontenerów.
+**Yi Sang:** Gdy mgła się rozwiała, ujrzeliśmy wreszcie to, czego nie było widać. Że też potrafiła skryć coś tak wielkiego.
+**Gregor:** Statek…? Przy takiej skali to już chyba wychodzi poza pojęcie statku.
+**Dante:** Mnie też tak to wygląda… Ishmael, tutaj takie coś też się nazywa statkiem?
+**Ishmael:** Na Wielkim Jeziorze nie ma sensu wyciągać lądowego zdrowego rozsądku.
+**Ishmael:** Przy kamertonach rezonansowych takie statki widuje się codziennie, jak obiad na stole. A raczej jak wielorybie mięso na obiad?
 
 ### Etap 5-4 · Porywacze
 
-*Miejsce: Portowiec Marlin U Corp.*
+*Miejsce: Port Marlina, U Corp.*
 
-> Po wielu niebezpieczeństwach dotarliśmy do celu — olbrzymiego statku-portu Marlin należącego do U Corp., złożonego z niezliczonych kontenerów.
+> Po kilku niebezpieczeństwach i kilku jeziorach dotarliśmy do celu. Tym razem to miejsce zwane Portem Marlina, U Corp. Okazało się olbrzymim statkiem złożonym z niezliczonych kontenerów.
 
 *— Przed walką —*
 
-#### U Corp.'s Marlin Portship
+#### Port Marlina, U Corp.
 
-**Vergilius:** Well, then. This is where we will go our separate ways... for a short while.
-**Vergilius:** Charon and I have business to attend to here.
-**Rodion:** Business? Why? What is it this time~?
-**Vergilius:** ......
-**Vergilius:** ... I'm looking to buy some Mermaid perfume. Let's leave it at that.
-Vergilius said, looking straight at an advertisement before us.
-'Bottles of Mermaid Perfume, extracted straight from their left fins! Special discount!'
-**Don Quixote:** Oho! Art thou planning to procure some for us as well? Quite curious I am, of that 'Mermaid Perfume'. What other curiosities of the Great Lake await us, I wonder?
-**Faust:** A significant source of income for the people of U Corp. comes from selling Whale and Mermaid products. Whale oil, Mermaid tears, Mermaid perfumes, Whale cuisine, and more, to list a few examples.
-**Don Quixote:** Ooo! Lo! I spy a purveyor of iced creams over yonder!
-**Gregor:** … Sardine Whale flavored ice cream…? How is that appetizing to you?
-**Heathcliff:** … Sardines are quite the savoury nosh, even if they do have a funny look to them.
-**Don Quixote:** Alas, I am more keen to learn the flavors of the Marlin Whale ice cream...
-**Yi Sang:** Will you not accompany us to our destination, dear guide?
-**Vergilius:** ... I've done my job as your guide.
-**Vergilius:** I point you in the right direction, and that's where my responsibilities end. It's not my job to accompany you all the way there.
-**Yi Sang:** While you may be correct... your words also come across as rather impersonal.
-**Vergilius:** Then you heard me right, Yi Sang. I don't intend to make friends with any of you. Nor do I want to.
-**Vergilius:** Hah. Don't let these small talks give you the wrong impression.
-**Vergilius:** Now, Ms. Faust.
-**Faust:** Our allies are expecting us.
-**Faust:** The Before Team on the ground will relay us the location of the Lobotomy Corp. Branch housing the Golden Bough.
-**Faust:** According to our last communication, they should be waiting for us... there.
+**Vergilius:** No cóż, w takim razie czas się na chwilę rozstać.
+**Vergilius:** Ja i Charon mamy tu w pobliżu pewną sprawę.
+**Rodion:** Sprawę? Czemu? Co znowu~
+**Vergilius:** …
+**Vergilius:** Zamierzam kupić perfumy z syren… Powiedzmy.
+Vergilius powiedział to, patrząc na szyld tuż przed nami.
+“Perfumy z syren, z lewej płetwy, rewelacyjna wyprzedaż”
+**Don Quixote:** Oho? Przyniesiesz i nam? Perfumy z syren, cóż za dziwy na tym jeziorze!
+**Faust:** W U Corp. głównym źródłem dochodu są towary z wielorybów i syren. Tran, łzy syren, perfumy z syren, potrawy z wieloryba i wiele innych.
+**Don Quixote:** Ooo! Tam zda się być lodziarnia!
+**Gregor:** Lody o smaku wieloryba-sardynki…? Naprawdę masz na to ochotę?
+**Heathcliff:** …Dziwnie wyglądają, ale sardynki są całkiem niezłe do jedzenia…
+**Don Quixote:** Mnie bardziej ciekawi smak wieloryba-marlina niźli sardynki…
+**Yi Sang:** Czy przewodnik i tym razem nie zechce nam towarzyszyć?
+**Vergilius:** …Czy nie na tym polega rola przewodnika?
+**Vergilius:** Wskazuje właściwy kierunek, ale iść w tym kierunku to już nie jego sprawa.
+**Yi Sang:** …Słusznie pan prawi, lecz brzmi to nader chłodno.
+**Vergilius:** Dobrze słyszysz, Yi Sang. Nic nas nie łączy i nic łączyć nie musi.
+**Vergilius:** Ha, no proszę. Ledwie człowiek trochę pogawędzi, a już słyszy coś o więziach.
+**Vergilius:** Pani Faust.
+**Faust:** Czekają na nas pewne osoby.
+**Faust:** Pracownicy LCCB, wysłani tu przed nami, mają nam przekazać położenie filii Lobotomy w U Corp., w której znajduje się Złota Gałąź.
+**Faust:** Według ostatniego przekazanego miejsca spotkania… to tutaj.
 
-#### Dark Corners of U Corp.
+#### Gdzieś w zakamarkach U Corp.
 
-**Sinclair:** This place is a bit spooky...
-**Rodion:** I don't see anyone here. What's up with that, Fau?
-**Faust:** ... I can tell from your tone that you doubt me. This is the location I was relayed.
-**Heathcliff:** Huh, so we got here first? Bloody Brilliant. Before team? More like Belated team, innit?
-**Faust:** Allow me to make a minor correction. We arrived about 1 hour and 30 minutes behind schedule.
-**Outis:** Hm, odd. LCCB Agents we met back at J Corp were already on the scene and...
-**Sinners:** ......
-I'm sure that comment reminded everyone of the same duo.
-It did for me, too.
-Thinking about them even for a brief moment is...
-**???:** Snrk! Snore...
-**Meursault:** It appears that they have elected to sleep in lieu of our appearance.
-…….
-Effie, Saude... We didn't deserve you two.
-**???:** Ungh... Ain't none of ye got a watch, eh?! What the hell's wrong with ye lot?!
-**Yi Sang:** Ah... Apologies... In our hurry, we happened upon an unforeseen mishap on our journey here...
-**???:** Gah, then why didn'tcha take that into account before ye left? Yawn~
-Someone, from the corner of the shipping container, rises from their nap and stretches.
-**Dante:** They sound... oddly aggressive...
-**Hong Lu:** ...!
-**Hong Lu:** My, my!
-**Dante:** Hong Lu, wait—
-**Hong Lu:** Your badge is upside-down. Remember to always keep your appearance tidy!
-**???:** …….
-**Hong Lu:** Huh? What's this sticky red thing on your...
-On his chest hung an upside-down LCCB Agent badge.
-It was soaked in blood.
-**???:** ... Yawn. I hoped that this badge would have a more dramatic effect.
-**???:** Let's see 'ere~ Limbus Company... Before Team... Team Leader.
-**???:** The fool was loitering around in our territory. I've gots to say, that was bravely stupid.
-**Ryōshū:** Hmph. That sorry production was an insult to art. Get to the point before I SYNC.
-**???:** Phew, lads! So tardy, yet so impatient. Why don't ye first give us a listen?
-**???:** Yer lookin' fer... the Golden... whatchamacallit, aren't ye?
-**Outis:** ...!
-**Outis:** What have you done to the Team Leader?
-**???:** Hold your horses now. Lad's alive and well.
-**Outis:** This is a hostage negotiation, then.
-**Kidnapper** (*???*): This ain't me first ransom rodeo, if ye know what I mean.
-**Kidnapper:** 'Tis simple. Give us the cash, and we return yer friend.
-**Kidnapper:** We don't get the cash, and we give yer friend an impromptu burial in a shipping container, right 'ere.
-**Heathcliff:** Kidnappers, eh... Pieces of shite...
-**Kidnapper:** Woah, woah! I wouldn't do that if I were ye, laddie. Think before ye act, eh?
-**Kidnapper:** Anything goes wrong, and yer friend bites it.
-**Kidnapper:** It's very straightforward if I do say so meself. Just do as we say, and ye and that friend of yours continue on yer merry adventure. Get back to findin' yer Golden... whatchamacallit.
-**Kidnapper:** Hells, we'll even throw in a full-on gourmet tour guide for ye. Just to sweeten the deal.
-**Heathcliff:** ... You bloody maggot...
-**Gregor:** Okay, okay... Gotcha. I see what's going on here. Give us some time to discuss this, why don't you?
-**Gregor:** Look, there's no point in escalating this. It'll do nothing but draw unnecessary attention to us.
-**Gregor:** And if our impulsive actions get that LCCB Agent killed...
-**Outis:** True. They hold the upper hand in this negotiation.
-**Outis:** But I don't believe these fools know much about the Golden Bough. They likely kidnapped him by chance, thinking they could get a hefty ransom out of him.
-**Don Quixote:** Though we have come across many men and women of evil nature in our adventure, Such brazen villainy has heretofore not been encountered...
-**Ryōshū:** How classless. It is grotesquery without a cause.
-**Outis:** Charging them head-on will only sic their friends after us. Friends who may be involved with a powerful local Syndicate.
-**Meursault:** Our chance of victory is slim, should such an event come to pass. We do not possess enough intel on U Corp. to effectively maneuver that situation.
-**Rodion:** Yeah... We don't even know how big the Syndicate behind this guy is. But from the way he said his lines... this probably isn't his first time doing this, right?
-**Hong Lu:** Um... then there's also a chance that they're just small fries, isn't there?
-**Heathcliff:** If they're small fries, let's crush 'em all. We'll hit them before they even have the chance to lay a finger on the hostage!
-**Outis:** ... No. It could mean that their Syndicate may be so small and scattered that it is impossible to be traced.
-**Heathcliff:** Ugh...
-**Dante:** So we don't know anything... Great.
-**Sinclair:** Are they really going to... If we don't pay up...
-**Heathcliff:** Blast it. I know their kind. Scum like them are around every corner of the City. If this goes cock-up, they'll kill the hostage and won't even leave a body for us to find.
-All kinds of awful images and ominous speculation begin to overwhelm us.
-The so-called kidnappers were crowding amongst themselves, giggling and chattering. They knew that our options were limited.
-**Dante:** Okay... Then I'm going to start off by asking how much they want.
-We're out of our element here... The best I can do is to try to gather some information, at least.
-**Ishmael:** Huh.
-A short, exasperated sigh escaped Ishmael's lips. She had been standing here this whole time, arms crossed over the harpoon that rested upon her chest.
-**Ishmael:** You're going to pay them? Those bastards? Are you crazy?
-**Dante:** What else can we do? Even now, the hostage...
-**Ishmael:** I don't care about your excuses.
-**Ishmael:** I only care to know if this really is the best course of action you could come up with.
-**Meursault:** Any doubts about the manager's decisions—
-**Ishmael:** '—are unnecessary'. Yeah. You're as predictable as always.
-**Outis:** Executive Manager's decisions are orders. To doubt them is insubordination. Ishmael, it doesn't matter how competent of a seadog you are—
-**Ishmael:** Hah, okay. If you say so. But who cares? They've not given me an order. They didn't forbid me from doing anything. So what's your problem here?
-**Ishmael:** ... I just can't sit here and watch this play out.
-Ishmael strode toward the Kidnappers. It was plain from her tone and expression that she did not care one bit about what the other Sinners said.
-**Ishmael:** I'll gladly accept the consequences...
-She shot me a fleeting glance before raising her harpoon.
-**Ishmael:** ... for insubordination, manager.
-Then thrust her well-sharpened harpoon right into one of the kidnappers' forehead.
-**Dante:** ...?!
-The entire course of her action, from start to finish, was so full of absolute confidence, that...
-... no one even thought to stop her.
-I couldn't, either.
-**Ryōshū:** O.O.F.
-Ryōshū was right. The kidnapper... suffered a total obliteration of forehead.
-**Sinclair:** Ishmael...? What did you just...
-**Sinclair:** W-what did you just do?!
-Sinclair was the first to snap out of this stupefied silence.
-**Sinclair:** The LCCB Agent they took hostage... We just put him at risk...! Because of us, h-he could...!
-Sinclair was trembling hard. I couldn't tell if it was the welling tears he was holding back... or an uncontrollable fury.
-**Sinclair:** Just like then...! Just like back then with... Effie, with Saude...!
-**Sinclair:** It was only few months ago when...! Don't tell me you've moved on already!
-**Dante:** ...!
-Sinclair's... memories?
-I saw an image of Saude and Effie—both smiling. Both were excellent field Agents.
-And because they were both excellent Agents, they suffered to their last moments before our eyes.
-Helplessly watching as they slowly expired in front of him, at his old home at that...
-That day must have been scorched into his memories.
-I recalled Ishmael's vision that I witnessed back at the Boatworks.
-... Was that also a moment that was burned into her memories, I wonder...
-**Ishmael:** ......
-Ishmael didn't seem to find Sinclair's questions worth answering. She strode toward one of the closed shipping containers and kicked it open.
-A body, that had been dead for so long that its complexion and consistency barely resembled that of a living human, slumped to the floor.
-**Dante:** ...!
-**Ishmael:** This one's been dead for at least a week. And of course, isn't our LCCB Agent.
-Ishmael kicks the body, tossing it on its back.
-**Ishmael:** From the looks of it, this one was a tourist visiting Marlin Port. Probably loaded too, if they could afford to travel to the Great Lake just for its sights. They would've been able to afford whatever ransom the pirates demanded.
-**Ishmael:** Kidnap. Extort. Execute. These Syndicates have been repeating these three steps for a good while at U Corp., even as their names and organizations changed with time. They're everywhere, like vermin.
-**Ishmael:** It would be more accurate to call them 'pirates' here.
-**Ishmael:** They never return the hostages. They'll keep asking for more and more ransom until the money well dries up...
-Ishmael poked the body with her foot.
-**Ishmael:** Then they kill the hostages. Like they did this one in.
-**Don Quixote:** ... Quite numerous, the prevalence of such tragedies must be... How can this be? Wherefore doth no hero rise to the occasion and put a stop to these villains?
-**Don Quixote:** I-I believed this to be a place of tourism, is it not?
-**Rodion:** Well... That usually means that there's a bigger fish looking out for these small fries.
-**Don Quixote:** Nay! That matters not! To let such villains run rampant in the City is...!
-**Don Quixote:** Ah, it must be the case that the Fixers of the City are yet unaware of this travesty. Mayhaps they were preoccupied tending to others in need, indeed! Naught else but that explains this!
-**Don Quixote:** Were we to send a missive to one of the just and honorable Associations of the—
-**Ishmael:** Don Quixote... Please.
-**Ishmael:** Isn't it about time you woke up from your delusions? I've had enough of your ramblings about 'justice'. Your 'villains'.
-**Don Quixote:** I...!
-**Ishmael:** Y-you know what? Nevermind. It's like I'm talking to a brick wall. You're not going to listen to me anyway. It's so frustrating to have to sit here and just...
-**Ishmael:** This shabbiness is... why we can't get anything done in time...
-**Ishmael:** By now, we should've been talking to the LCCB Agent, getting the intel we need...!
-Ishmael's eyes darted around with wrath, impatience, and anxiety.
-A metaphorical storm, an amalgamation of senses.
-**Ishmael:** ......
-She was billowing wildly and helplessly in the tempest. I could not even hope to hold her steady.
-**Kidnapper 2** (*???*): Y-ye have brought this on yerself...!
-**Kidnapper 2:** This is our waters! Do ye even know what Syndicate ye dogs just...!
-**Ishmael:** Yeah. If we're doing this... Then let's get it over with.
+**Sinclair:** Trochę tu upiornie…
+**Rodion:** Nikogo nie widać. Co jest grane, Fau?
+**Faust:** …Ton pani głosu sugeruje, że mnie pani podejrzewa. Otrzymane miejsce to właśnie to.
+**Heathcliff:** Ha, to tym razem my byliśmy pierwsi? Zespół Before, a zachowują się wbrew nazwie, co?
+**Faust:** Ściśle rzecz biorąc, to my spóźniliśmy się o około 1 godzinę i 30 minut.
+**Outis:** Hm, dziwne. Członkowie LCCB, których spotkaliśmy ostatnio w J Corp., czekali już długo przed…
+**Grzesznicy:** …
+Pewnie każdemu przemknęły wtedy przed oczami te same tęskne twarze.
+Bo mnie przemknęły.
+Wspomnieć ich choć na moment…
+**???:** Chrrr! Hmm…
+**Meursault:** Wygląda na to, że w oczekiwaniu na nas postanowił się porządnie wyspać.
+…
+Effie, Saude. Jakoś mam ochotę was przeprosić.
+**???:** Mmm… Która to godzina, co? Nie za późno, do cholery?! Hę?!
+**Yi Sang:** Ach… Proszę wybaczyć… W pośpiechu wplątaliśmy się w niespodziewany wypadek…
+**???:** Kch, to trzeba było przewidzieć i taki wypadek, i wyruszyć wcześniej~ Aaach~
+W kącie kontenera ktoś, kto dotąd drzemał, podnosi się i przeciąga.
+**Dante:** Coś zbyt groźnie on mówi…
+**Hong Lu:** …!
+**Hong Lu:** Ojej, no proszę.
+**Dante:** Hong Lu, czekaj…!
+**Hong Lu:** Krzywo ma pan przypiętą plakietkę. Schludny wygląd jest zawsze ważny.
+**???:** …
+**Hong Lu:** Ojej, na plakietce coś się lepi…
+Na piersi tego typa wisiała do góry nogami plakietka członka LCCB.
+Cała we krwi.
+**???:** …Aaach. Plakietka to taka inscenizacja. Dla efektu.
+**???:** No, to zobaczmy~ Co tu było. Limbus… Company… zespół Before… szef zespołu…
+**???:** Bez strachu się pałętał po naszym terenie.
+**Ryōshū:** Hm. Nędzna inscenizacja, aż mnie mierzi. Zanim cię U.K., przejdź do rzeczy.
+**???:** Uch, spóźnialscy, a jacy niecierpliwi. Słuchajcie.
+**???:** Szukacie… tej złotej… jak jej tam, nie?
+**Outis:** …!
+**Outis:** Co z nim zrobiliście?
+**???:** A, żyje i ma się dobrze, więc bez obaw.
+**Outis:** Czyli chcecie negocjować w sprawie zakładnika.
+**Porywacz** (*???*): Hehe, nie pierwszy raz handlujemy ludźmi, rozumiecie.
+**Porywacz:** Proste. Dacie kasę, wypuścimy kolegę.
+**Porywacz:** A jak nie dacie? To kolega dostanie tu trumnę na miarę.
+**Heathcliff:** Porywacze, co… Parszywe gnoje…
+**Porywacz:** Ooo~ spokojnie, spokojnie. Ciągle takie nerwy. Jeden tu chyba najpierw rusza pięścią, a dopiero potem myśli.
+**Porywacz:** Jak negocjacje pójdą nie tak, kolega też ląduje w trumnie.
+**Porywacz:** Dacie ładnie kasę i idziecie sobie z wypuszczonym kolegą szukać tej złotej… czegoś tam. Proste, nie?
+**Porywacz:** A w gratisie pokażemy wam najlepsze knajpy. Pełna trasa.
+**Heathcliff:** …Ty robaku…
+**Gregor:** No dobra… rozumiem. Wiemy już, o co wam chodzi, to pogadamy chwilę między sobą, co?
+**Gregor:** Co nam przyjdzie z tego, że będziemy się tu rzucać w oczy…
+**Gregor:** Jak się pochopnie ruszymy i ten porwany z LCCB naprawdę zginie…
+**Outis:** To prawda, że sytuacja jest dla nas niekorzystna.
+**Outis:** Zdaje się, że te typy niewiele wiedzą o Złotej Gałęzi, tylko na oślep porwały kogoś, na kim da się zarobić.
+**Don Quixote:** Wielu już złoczyńców chciało nam wydrzeć Złotą Gałąź, lecz takiego, co by na ślepo rabował, widzę pierwszy raz…
+**Ryōshū:** Płytka zabawa bez żadnej treści.
+**Outis:** Jeśli pochopnie sięgniemy po broń, ruszą za nami nierozpoznani jeszcze kompani tego typa… a szerzej patrząc, Syndykat, który może trząść całą okolicą.
+**Meursault:** Nam, którzy nie mamy niemal żadnych informacji o U Corp., sytuacja wybitnie nie sprzyja.
+**Rodion:** No właśnie, nie wiadomo nawet, jak duży jest ten Syndykat… A z tego, jak gadał, to chyba nie robi tego pierwszy raz…?
+**Hong Lu:** Hm… A czy to nie znaczy, że może to być mały Syndykat?
+**Heathcliff:** Jak mały, to ich wszystkich rozwalimy i po sprawie, nie? Zanim zdążą cokolwiek zrobić zakładnikowi!
+**Outis:** …Nie. Nawet jeśli nie jest duży, to może być inny kłopot. Rozproszone komórki… tak drobne, że trudno je wytropić.
+**Heathcliff:** Kch…
+**Dante:** Czyli w sumie nic nie wiemy…
+**Sinclair:** Naprawdę… jeśli nie zapłacimy…
+**Heathcliff:** Cholera… Takie typy, jak coś im nie pasuje, zabijają, a potem nikt nigdy nie znajdzie nawet ciała. Parszywe robactwo, wszędzie takie samo.
+Wszelkie okropne wizje i domysły zasnuwają wszystko i ciągną tylko w czarną stronę.
+Tymczasem ci, którzy wyglądają na porywaczy, rechoczą sobie i plotkują w najlepsze. Jakby chcieli powiedzieć, że i tak nie mamy wyboru.
+**Dante:** Na początek… trzeba chociaż zapytać, ile chcą.
+Skoro nic nie jest pewne… trzeba przynajmniej zdobyć informacje.
+**Ishmael:** Ha.
+Z ust Ishmael, która dotąd tylko stała z rękami skrzyżowanymi na przytulonym harpunie, uszło powietrze.
+**Ishmael:** Zapłacić? Tym tam? Do reszty pan oszalał?
+**Dante:** Nie mamy wyjścia. Nawet teraz, kiedy zwlekamy…
+**Ishmael:** Wymówki mnie nie interesują.
+**Ishmael:** To najlepsza decyzja, na jaką pana stać, Kierowniku? Tak?
+**Meursault:** Wątpienie w decyzję jest…
+**Ishmael:** “…zbędne”. Tak, ty pewnie byś to tak ujął.
+**Outis:** Decyzja to rozkaz. Wątpienie to niesubordynacja. Ishmael, choćbyś była nie wiem jak zdolną foką…
+**Ishmael:** Ha, no. Może i tak. Ale nikt mi wprost niczego nie kazał ani nie zabronił, więc chyba nie ma problemu.
+**Ishmael:** …Po prostu nie mogę tego dłużej znieść.
+Ishmael z miną i głosem kogoś, kogo nie obchodzi, co powiedzą inni, ruszyła długim krokiem prosto na porywaczy.
+**Ishmael:** Karę za niesubordynację…
+Potem, poprawiając chwyt na harpunie, na moment odwróciła się do mnie…
+**Ishmael:** proszę mi wymierzyć, kiedy panu wygodnie, Kierowniku.
+…i starannie wyostrzony harpun wbiła jednemu z nich w sam środek czoła.
+**Dante:** …?!
+Zrobiła to tak naturalnie i z taką oczywistością…
+że nikt nie śmiał nawet pomyśleć, żeby ją powstrzymać.
+Ja też nie.
+**Ryōshū:** R.Ł.
+Jak to ujęła Ryōshū: rozwalony łeb. Paskudnemu porywaczowi rozpękła się czaszka.
+**Sinclair:** Pani Ishmael…? Co pani…
+**Sinclair:** C-co pani zrobiła?!
+Pierwszy przerwał tę ciszę i wystąpił naprzód nie kto inny jak Sinclair.
+**Sinclair:** Przecież przez to porwanemu z LCCB może się stać krzywda… P-przez nas!
+Sinclair drżał tak, że nie sposób było orzec, czy zaraz się rozpłacze, czy kipi z wściekłości.
+**Sinclair:** Tak jak wtedy… Jak pan Effie… i pani Saude!
+**Sinclair:** To było… zaledwie… kilka miesięcy temu. Chyba pani nie zapomniała!
+**Dante:** …!
+Czy to… wspomnienie Sinclaira?
+Uśmiechnięci Saude i Effie. Byli najlepszymi wykonawcami misji, jakich znałem, ale…
+właśnie dlatego, że byli tak dobrzy, umierali przed nami w męczarniach.
+Sinclair, który musiał na to patrzeć na własne oczy, przed swoim rodzinnym domem…
+pewnie nigdy nie zapomni tamtego dnia.
+Nagle przypomniała mi się przeszłość Ishmael, którą zobaczyłem w stoczni.
+…Czy wtedy ujrzałem chwilę, której Ishmael nie zdoła zapomnieć?
+**Ishmael:** …
+Ishmael chyba nie zamierza odpowiadać; idzie dalej długim krokiem i z hukiem kopie jeden z zamkniętych kontenerów.
+Ze środka bezwładnie wypada wyblakłe, zmaltretowane ciało, martwe od dawna.
+**Dante:** …!
+**Ishmael:** Ten leży tu z tydzień. Oczywiście to nikt z LCCB.
+Ishmael przewraca trupa na plecy, jakby odsuwała go butem.
+**Ishmael:** Sądząc po ubraniu… turysta, który przyjechał zwiedzać Port Marlina. Skoro stać go było na wycieczki po jeziorze, pewnie uchodził za bogacza, więc raczej nie miałby kłopotu z zapłatą.
+**Ishmael:** Porwanie. Szantaż. Morderstwo. Takie bandy zmieniają tylko trochę oblicze, ale od dawna zapuszczają korzenie po całym U Corp. Jak chwasty. Wszędzie.
+**Ishmael:** Tutaj trafniej byłoby nazywać ich piratami.
+**Ishmael:** Udają, że oddadzą zakładnika, i żądają coraz więcej, a kiedy nie da się już nic wydusić…
+Ishmael trąciła trupa czubkiem buta.
+**Ishmael:** zabijają. O tak.
+**Don Quixote:** …Zda się, że nie dzieje się to pierwszy raz… Czemuż takie rzeczy dzieją się, jakby to było najzwyczajniejsze w świecie?
+**Don Quixote:** C-czyż to nie miało być miejsce dla turystów?
+**Rodion:** W takich przypadkach… zwykle stoi za nimi ktoś bardzo mocny.
+**Don Quixote:** Cóż to ma do rzeczy! Gdy tacy złoczyńcy panoszą się po Mieście…!
+**Don Quixote:** Z-zapewne Fikserzy Miasta jeszcze o tym nie wiedzą. Albo ubodzy nie mieli czym zapłacić za zlecenie!
+**Don Quixote:** Gdybyśmy choć teraz posłali list do sprawiedliwego Stowarzyszenia…
+**Ishmael:** Na litość, Don Quixote…
+**Ishmael:** Ciągle to samo gadanie o sprawiedliwości i złoczyńcach? Naprawdę nie widzisz, jak wygląda rzeczywistość?
+**Don Quixote:** Ja…!
+**Ishmael:** A, nie… Nie, po prostu nic nie mów. I tak nic do ciebie nie trafi. Złość mnie bierze, to ciągle gadam…
+**Ishmael:** Zawsze jest tak samo… i wszystko tylko się przeciąga…
+**Ishmael:** Teraz… powinniśmy już wyciągać informacje od tego z LCCB, z którym mieliśmy się spotkać…
+Oczy Ishmael, pełne gniewu, pośpiechu i niepokoju, zdawały się błądzić bez celu.
+Wszystko to mieszało się ze sobą, jakby wciągał ją wir, jakby zrywał się szkwał.
+**Ishmael:** …
+A ten nadciągający szkwał zdawał się miotać Ishmael jak szalony. Tak, że nawet ja nie mogłem jej przytrzymać.
+**Porywacz 2** (*???*): S-sami się o to prosiliście…!
+**Porywacz 2:** Cała okolica to nasz teren! Jak wam powiem, z jakiego jesteśmy Syndykatu…!
+**Ishmael:** Jak już macie przyjść… to chodźcie szybciej.
 
 ### Etap 5-5 · Niesubordynacja
 
-*Miejsce: Portowiec Marlin U Corp.*
+*Miejsce: Port Marlina, U Corp.*
 
-> Zamiast łącznika LCCB powitała nas zgraja porywaczy żądających okupu. Gdy naradzaliśmy się, co począć, Ishmael bez ostrzeżenia ruszyła do ataku; w jej oczach kłębił się istny zamęt uczuć. Nie wiedząc nawet, czy porwany agent LCCB żyje, musimy rozprawić się z porywaczami.
+> Zamiast członka LCCB, z którym mieliśmy się spotkać, powitali nas podli porywacze. Kiedy naradzaliśmy się, jak odpowiedzieć na ich żądanie okupu… Ishmael, nie zważając na nic, zrobiła coś zupełnie nieoczekiwanego. W jej oczach kłębiło się tyle uczuć, że zdawała się sama nie wiedzieć, dokąd zmierza. Musimy pokonać porywaczy, choć nawet nie wiemy, czy porwany członek LCCB żyje.
 
 *— Po walce —*
 
-#### Dark Corners of U Corp.
+#### Gdzieś w zakamarkach U Corp.
 
-**Kidnapper 2** (*???*): Ye bastards... When our boss hears of this, yer all finished...!
-**Kidnapper 2:** So if ye... uh, bow down and... beg fer...
-**Kidnapper 2:** W-wait! I'm not finished! Get away! Git!
-**Ishmael:** Oh, that's convenient.
-**Dante:** ......
-**Ishmael:** Nice. Now we know we can go up the chain and talk to their 'boss' in charge. Let's stop wasting our time here.
-**Ishmael:** I don't want to have to crack open these shipping containers one by one and go through mountains of rotting corpses.
-**Ishmael:** You can still point, right?
-**Kidnapper 2:** ......
-**Kidnapper 2:** P... please...
-**Ishmael:** The location of your boss. Mark it on this map with your finger.
-I wasn't sure when she picked it up, but Ishmael was carrying a travel brochure of Marlin Port. She shoved it in the pirate's face, who struggled for a moment before pointing to a location on the map.
-As soon as her trembling finger reached the paper...
-**Dante:** Ishmael, Wait—
-**Ishmael:** Well, we have our next stop. What are we waiting for?
-Ishmael walked out, leaving nothing but shipping containers full of both old and fresh bodies behind.
-**Gregor:** What are the odds that the LCCB Agent we were supposed to meet is still alive...?
-**Ishmael:** Depends on how rich they think we are.
-**Gregor:** ... He could already be dead, then.
-**Ishmael:** Even if the worst comes to pass, we should still find his body. That'll at least give us something.
-**Sinclair:** ... If that's all we find at the end of this, his corpse... Ishmael...
-**Sinclair:** I... don't think I could forgive...
-**Ishmael:** Ha... who, me?
-**Sinclair:** No. Us. We who... didn't even try to save them.
+**Porywacz 2** (*???*): Jak nasz szef się o tym dowie… nie daruje wam…
+**Porywacz 2:** Więc może jeszcze teraz… jak ładnie… poprosicie o wybaczenie…
+**Porywacz 2:** Chwila, c-czemu ciągle mi przerywasz! Nie podchodź!
+**Ishmael:** A, to świetnie.
+**Dante:** …
+**Ishmael:** Skoro jest szef, nie musimy tu marnować czasu.
+**Ishmael:** Kontenerów jest bez liku, a nie mam ochoty otwierać ich po kolei i wąchać gnijących trupów.
+**Ishmael:** Jedną rękę ma pan jeszcze sprawną, prawda?
+**Porywacz 2:** …
+**Porywacz 2:** Li… litości…
+**Ishmael:** Gdzie jest szef. Proszę wskazać palcem na tej mapie.
+Ishmael podsunęła mu broszurę turystyczną Portu Marlina (nie wiem, kiedy zdążyła ją zabrać), a porywacz, posłuszny jej słowom, z trudem wskazał zakrwawionym palcem jedno miejsce na planie.
+A gdy tylko ten drżący palec dotknął papieru…
+**Dante:** Ishmael, czekaj…
+**Ishmael:** No, mamy dokąd iść. Idziemy?
+Ishmael wyszła jak gdyby nigdy nic, zostawiając za sobą kontenery, w których nie zostało już nic prócz trupów.
+**Gregor:** …Jakie są szanse, że ten z LCCB, z którym mieliśmy się tu spotkać, jeszcze żyje…?
+**Ishmael:** To zależy od tego, ile spodziewają się na nas zarobić.
+**Gregor:** …Czyli może już nie żyć.
+**Ishmael:** W najgorszym razie trzeba znaleźć chociaż ciało. Coś się przy nim znajdzie.
+**Sinclair:** …Jeśli koniec końców zobaczymy tylko jego zimne zwłoki…
+**Sinclair:** to ja… chyba nie wybaczę, pani Ishmael…
+**Ishmael:** Ha, mnie?
+**Sinclair:** Nie. Nam, którzy nawet nie spróbowali go ratować…
 **Dante:** Faust.
-**Faust:** I am listening.
-**Dante:** Should we do something? Is she going to be okay? I mean, Ishmael...
-**Faust:** I can give you answers regarding her insubordination and her emotional state.
-**Faust:** But this is not a matter in which Faust's answers can be of much assistance.
-**Outis:** Executive Manager, such insubordination and nigh rogue behavior would have resulted in an on-the-spot execution in any other organization.
-**Outis:** I am aware that punishing the Sinners is not a part of the authority given to you, but there must be penalties befitting her actions for proper management.
-**Dante:** Outis, you're always on my side.
-**Dante:** Pretty much always, now that I think about it...
-**Outis:** I have been... a leader of men once, as you are now. I can sympathize with your troubles.
-**Dante:** Though it looked like she was acting rash, maybe it was... maybe she knew the right thing to do in this scenario.
-**Dante:** If Ishmael suddenly decides to quit, or something...
-Faust will doubtless proceed to educate me on the various clauses that prevent Ishmael from quitting...
-But it's not like I could force her to come along should this hostility escalate. Besides, she'd already acted without my orders earlier.
-She did say that she'd follow my orders. But I wasn't sure how long that would last.
-**Outis:** Executive Manager. That doesn't matter.
-**Outis:** We don't need there to be 12 Sinners.
-**Dante:** ... Are you saying that we leave Ishmael?
-**Outis:** Executive Manager. I have wandered for many years in far, far lands before making my journey here. And I have done so with steadfast determination—for a single clause on my contract with the company.
-**Outis:** I came ready to face all the hardships that the journey entails. Adversity, conflict, and loss of comrades are simply facts of this quest that I must weather. Truth be told, I expect all of them to happen at some point in our journey.
-**Outis:** Oh, I will always remain by your side, of course.
-She smoothly added the last part, but...
-But there was a growing suspicion at the back of my mind that, maybe, not everyone felt a sense of belonging from this group.
-Maybe I was the only one who sought a sense of belonging from them. That we'd fight as one no matter what ordeal this journey threw in our way.
+**Faust:** Słucham.
+**Dante:** A Ishmael… Można ją tak zostawić samą sobie?
+**Faust:** Czy chodzi o niesubordynację, czy o stan emocjonalny Grzesznicy… na każde z tych pytań mogę udzielić odpowiedzi.
+**Faust:** Ale w takiej sytuacji rozumowanie Faust na niewiele się zda.
+**Outis:** Taka niesubordynacja i samowola od zawsze i wszędzie karane były na miejscu. Kierowniku.
+**Outis:** Wiem, że Kierownik nie ma prawa wymierzać kar Grzesznikom, ale pozwolę sobie doradzić, że dla dalszego kierowania zespołem potrzebna jest kara choćby porównywalna.
+**Dante:** Outis, ty zawsze stajesz po mojej stronie.
+**Dante:** No, prawie zawsze…
+**Outis:** Sama niegdyś dowodziłam kilkoma… podwładnymi, więc doskonale rozumiem, co Kierownik czuje.
+**Dante:** Nie wiem… czy naprawdę zdołam zapanować nad Ishmael.
+**Dante:** Może i działa gwałtownie, ale w tej akcji… może to ona wybrała właściwy kierunek.
+**Dante:** A jeśli Ishmael nagle powie, że odchodzi…
+Faust oczywiście zapewniłaby mnie, że przez tę czy inną umowę odejście z firmy jest niemożliwe…
+ale jeśli zepsuje się między nami do reszty, siłą jej do niczego nie zmuszę. Przecież przed chwilą zrobiła, co chciała.
+Powiedziała, że będzie wykonywać rozkazy… ale nie wiadomo już, jak długo.
+**Outis:** Cóż to ma za znaczenie, Kierowniku.
+**Outis:** To, że liczba dwanaście przestanie się zgadzać, to sprawa drugorzędna.
+**Dante:** …Chcesz, żebyśmy całkiem odsunęli Ishmael?
+**Outis:** Przybyłam tutaj z bardzo daleka, Kierowniku, po długiej tułaczce. Tylko dla jednego warunku z umowy o pracę. Jednej linijki.
+**Outis:** Trudy i konflikty w drodze do tego celu, a nawet odejście towarzyszy broni, to sprawy drugorzędne, na które byłam w pełni przygotowana. Ba, rzeczy oczywiste.
+**Outis:** Ach, oczywiście przy Kierowniku zostanę zawsze.
+Outis dodała to gładko, jakby od niechcenia, ale…
+przyszło mi do głowy, że nie wszyscy muszą czuć, że jesteśmy jednym zespołem, że coś nas łączy.
+Że może tylko ja myślałem, że więzi będą się zacieśniać i razem przebrniemy przez każdą przeciwność.
 
 ### Etap 5-6 · Klub
 
-*Miejsce: Portowiec Marlin U Corp.*
+*Miejsce: Port Marlina, U Corp.*
 
-> Wygląda na to, że nie wszyscy czuli się częścią jednej drużyny. Ruszyliśmy pod adres szefa wydobyty groźbami przez Ishmael.
+> Chyba nie wszyscy wykonujemy to zadanie jako zgrana drużyna. Ruszyliśmy tam, gdzie miał siedzieć szef porywaczy; Ishmael z trudem wydobyła z nich to groźbami.
 
 *— Przed walką —*
 
-The location, as marked by the pirate's blood, led us to...
+Kierując się miejscem wskazanym na zakrwawionej mapie…
 
-#### Marlin Port Club Entrance
+#### Przed klubem w Porcie Marlina
 
-... The entrance of a club. Faint music could be heard echoing out from behind the doors.
-**Dante:** So... this is the place?
-**Rodion:** ... Any of us been to a loud, flamboyant, deluxe dance club like this before?
-**Gregor:** Well, if I had to guess... My bet would be on you.
-**Rodion:** Oh, come on~ A flashy bar like this? At my Backstreets?
-**Rodion:** I doubt it would've had much business back there, hmm?
-**Rodion:** People would sometimes host secret Backstreets parties, but Sonya somehow always caught on~
-**Dante:** So, why are we talking about this?
-**Rodion:** Don't you see, Dante? Bouncers, at the gate.
-**Bouncer** (*???*): Welcome; how many do you have with you today?
-**Guest** (*U Corp.*): Two. Come on, man. Don'tcha remember me? I'm on the list.
-**Bouncer:** Ah... my apologies. Please, enter.
-**Rodion:** Look, look! They're checking something with the guests before letting them in. We gotta squeeze in there all smooth somehow...
-**Gregor:** Welp, since Rodya's out... Next in the line is...
-**Heathcliff:** Huh? What, me?
-**Heathcliff:** The hell are you blathering about? I'll smash your skull in!
-**Rodion:** Mm~ I'd take that as a compliment if I were you, Heath~
-**Heathcliff:** Ahem... S-should I?
-**Heathcliff:** Khm. Sorry to disappoint, but my Syndicate was less about music and dance and more about... blood, loyalty, things like that.
-**Heathcliff:** I'm more of a small watering hole or an old pub bloke than a fancy clubber. Gettin' sloshed, drinkin' from old rickety tables... Yeah, that's more like it.
-**Ryōshū:** Me.
-**Ryōshū:** Music: Screams of fear and pain. Deluxe: Walls painted red with blood. Dance: People with crushed joints, forced to dance...
-**Gregor:** Yeah, that's... not a club.
-**Gregor:** Well, I can't think of anyone else, then...
-**Meursault:** I have been to such a club.
-**Meursault:** Quite often.
-**Dante:** ......
-**Gregor:** ... Y-you're joking.
-**Meursault:** I am not. I fail to see why that is difficult for you to accept.
-**Meursault:** It was merely one of the places I visited when I used to wander in search of life's joys.
-**Meursault:** A cursory observation of their procedures reveals that it is, in fact, a private club. As a general rule, visitors must receive the bouncers' permission prior to entry.
-**Meursault:** Most bouncers are of above-average mass and are likely to be armed.
-**Meursault:** Key elements to getting past the bouncers are...
-**Ishmael:** You'd be right... if this was just any other club.
-**Rodion:** Ishy...?
-Ishmael walked past us and up to the club entrance.
-**Ishmael:** This is a home to a leader of a Syndicate. The question you should be asking is... what are the *other* ways of entering this establishment?
-**Ishmael:** And I'm sure the answer lies with a Syndicate member.
-**Ishmael:** Easy enough, right?
-**Bouncer:** What brings you here, if I may ask?
-**Ishmael:** I...
-**Bouncer:** ...?
-**Ishmael:** I'm... Queequeg's... friend.
-**Bouncer:** You're... whose friend?
+nim się obejrzeliśmy, stanęliśmy przed klubem, z którego wylewała się głośna muzyka.
+**Dante:** To… tutaj?
+**Rodion:** …Był ktoś z nas kiedyś w takim krzykliwym klubie?
+**Gregor:** Jakby wybierać spośród nas… to poza tobą nikt tu chyba nie pasuje.
+**Rodion:** To uprzedzenie~ W naszych Zaułkach prawie nie było takich wystrzałowych lokali.
+**Rodion:** Przecież by nie wyszły na swoje, nie?
+**Rodion:** No… zdarzały się potajemne imprezy w Zaułkach, ale Sonya zawsze to wyczuwał jak duch i nas zgarniał~
+**Dante:** No i po co o to pytasz?
+**Rodion:** Nie łapiesz, Dante? Przy wejściu stoją ochroniarze.
+**Bramkarz** (*???*): Ile osób?
+**Gość** (*U Corp.*): Dwie. Przykro mi, nie pamiętasz mnie? Jestem na liście.
+**Bramkarz:** Ach… przepraszam. Sprawdzone. Zapraszam.
+**Rodion:** Patrz, patrz. Coś tam szepczą i dopytują. Trzeba się przez to prześlizgnąć tak naturalnie…
+**Gregor:** Hmm… No to następny, kto najpewniej bywa w takich miejscach…
+**Heathcliff:** Hę? Co, ja?
+**Heathcliff:** Co ty pleciesz! Chcesz zginąć?
+**Rodion:** Mm~ Ja bym to wzięła trochę za komplement. Co, Heath?
+**Heathcliff:** Ehem… T-tak myślisz?
+**Heathcliff:** Kchm. No, szkoda, że zawiodę wasze oczekiwania, ale jestem z takiego Syndykatu, gdzie liczyła się krew, pot i lojalność.
+**Heathcliff:** Niestety bliższa mi jest stara knajpa z obdrapanymi stołami niż takie błyszczące lokale.
+**Ryōshū:** Ja.
+**Ryōshū:** Krzyki niosące się z muzyką. Tapety we krwi. Taniec na połamanych stawach…
+**Gregor:** To… nie jest klub.
+**Gregor:** No i… czyli nikogo nie ma?
+**Meursault:** Bywałem.
+**Meursault:** Dość często.
+**Dante:** …
+**Gregor:** …Ż-żartujesz?
+**Meursault:** Nie żartuję. Nie rozumiem, czemu tak sądzisz.
+**Meursault:** To tylko jedno z miejsc, które odwiedzałem, kiedy szukałem w życiu rozrywek.
+**Meursault:** Z obserwacji procedur wynika, że to klub prywatny. Do klubu prywatnego można wejść wyłącznie za zgodą bramkarzy stojących przy wejściu.
+**Meursault:** Bramkarze mają z reguły posturę powyżej przeciętnej i są uzbrojeni.
+**Meursault:** Aby bezpiecznie przejść między nimi…
+**Ishmael:** Gdyby to był zwykły klub… miałbyś rację.
+**Rodion:** Isia…?
+Ishmael minęła nas i ruszyła prosto do wejścia.
+**Ishmael:** Tu siedzi szef bandy. Siłą rzeczy da się tu wejść i niezwyczajną drogą.
+**Ishmael:** A odpowiedź też zna ktoś z bandy.
+**Ishmael:** Proste, nie?
+**Bramkarz:** W jakiej sprawie?
+**Ishmael:** Ja…
+**Bramkarz:** …?
+**Ishmael:** Jestem… przyjaciółką… Queequeg.
+**Bramkarz:** Ty… czyją?
 **Ishmael:** Queequeg.
-**Ishmael:** You recognized that name, didn't you?
-At the mere mention of that name, the bouncer's expression changed from that of indifference to disbelief.
-**Bouncer:** Wait...
-**Bouncer:** $@$#@$@#….
-The bouncer whispers something into the radio.
-**Dante:** Is he really going to let us in?
-**Bouncer:** Are you truly a friend of this Queequeg?
-**Ishmael:** ... What if I am?
-**Bouncer:** Where is Queequeg?
-**Ishmael:** …….
-**Bouncer:** It's the Boss askin'.
-**Ishmael:** Right... so your Boss is in the club, huh.
-**Bouncer:** I ask again. Where is Queeq...
-**The Twinhooks?** (*???*): The Twinhooks are on our way. I repeat. We are...
-**Ishmael:** No.
-**Ishmael:** I just wanted to know if their Boss was home. We should be able to get all the intel we want from them.
+**Ishmael:** To imię chyba coś panu mówi?
+Ledwie usłyszał imię, które rzuciła Ishmael, bramkarz spojrzał na nią z miną, która mówiła: “To niemożliwe”.
+**Bramkarz:** Chwila…
+**Bramkarz:** $@$#@$@#…
+Bramkarz ścisza głos i ukradkiem coś przekazuje przez krótkofalówkę.
+**Dante:** Naprawdę nas wpuści?
+**Bramkarz:** Naprawdę jesteś przyjaciółką Queequeg?
+**Ishmael:** …A jeśli tak?
+**Bramkarz:** Gdzie ona teraz jest?
+**Ishmael:** …
+**Bramkarz:** Szef pyta.
+**Ishmael:** Czyli… wasz szef jest teraz w środku.
+**Bramkarz:** Pytam jeszcze raz. Queequeg jest…
+**Dwa Haki?** (*???*): Dwa Haki w drodze… Powtarzam. Dwa Haki…
+**Dante:** Nie mieliśmy wejść po cichu?!
+**Ishmael:** Nie.
+**Ishmael:** Chciałam tylko sprawdzić, czy szef bandy jest w środku. Najwięcej wie łeb, więc tak jest najszybciej i najpewniej.
 
 ### Etap 5-7 · Klub 2
 
-*Miejsce: Portowiec Marlin U Corp.*
+*Miejsce: Port Marlina, U Corp.*
 
-> Siedzibą szefa porywaczy okazał się tętniący głośną muzyką klub. Chciałem załatwić sprawę po cichu… lecz już od progu wywiązała się bójka z bramkarzami, których ledwie zmusiliśmy do ustąpienia.
-
-*— Przed walką —*
-
-#### Marlin Port Club Entrance
-
-**Hong Lu:** Woah, I can't believe they're letting us in like this!
-**Dante:** ... Let's go.
-I wanted to correct him that the bouncers weren't letting us in, that they were either face-down in some ditch or fleeing, and we were just letting ourselves in...
-But I guess I wasn't in the mood.
-**Guest** (*U Corp.*): Heyy... you here with anyone?
-**Faust:** Yes. I have twelve companions with me.
-**Guest:** T-twelve...?
-**Twinhook Pirates?** (*???*): There! Get 'em!
-**Guest:** Aaah! S-sorry for disturbing you!
-**Club DJ** (*U Corp.*): Okay everyone~ Let's do the famous 'Marlin Dance' of our beloved Marlin port!
-**Club DJ:** Arms out~ Like this! Swing~ and lock! Swing~ and lock!
-**Heathcliff:** Ngh... what's with all the booming bass?
-**Yi Sang:** It feels as though the sound waves are vibrating my entire brain matter...
-**Ishmael:** Get out of my way or you'll all be sorry.
-Ishmael swung her mace, shattering a nearby table to pieces...
-And that was more than enough for the clubbers to realize the seriousness of the situation. They quickly ran to the exit and vacated the club.
-
-### Etap 5-9 · Pierwsza Oficer
-
-*Miejsce: Portowiec Marlin U Corp.*
-
-> Przeczesując klub, rozbiliśmy członków syndykatu stojącego za porwaniem. Pora dowiedzieć się, w którym pokoju kryje się ich przywódca…
-
-*— Po walce —*
-
-#### Marlin Port Club
-
-**Sinclair:** Y-you better tell us where your boss is before t-things turn ugly...
-**Twinhook Pirates?** (*???*): Hmph... Go drink some more milk before ye start tossin' around threats like that, laddie.
-**Sinclair:** I-I'm serious! Talk, or the next thing getting s-smashed is your h-h-...
-**Sinclair:** ... Your skull.
-**Twinhook Pirates?:** Ha... ha ha... O-okay. Let's calm down.
-**Twinhook Pirates?:** Captain ain't 'ere. If it's hostages yer lookin' for... the first mate should know.
-**Sinclair:** Directions.
-**Twinhook Pirates?:** The last room... at the end of that... uh, corridor...
-**Sinclair:** ... Go.
-**Twinhook Pirates?:** Aaah...
-**Sinclair:** Not that way...! Get out of this club.
-**Twinhook Pirates?:** Huhh?! A-aye! I'm sorry!!
-**Heathcliff:** ... Oi, kid... You're getting better at this, aren't you?
-**Sinclair:** I don't want to get complimented for doing something like this...
-**Sinclair:** I just... I just think we have to get to the hostage as soon as possible.
-
-### Etap 5-10 · Pierwsza Oficer 2
-
-*Miejsce: Portowiec Marlin U Corp.*
-
-> Dzięki Sinclairowi odnaleźliśmy właściwe drzwi. Czekająca w środku kobieta przedstawiła się jako pierwsza oficer Piratów Podwójnego Haka…
+> Szef porywaczy siedział w klubie, z którego dudniła głośna muzyka. Chcieliśmy wejść po cichu… ale już przy wejściu wdaliśmy się w bójkę i ledwo przegoniliśmy bramkarzy.
 
 *— Przed walką —*
 
-#### Marlin Port Club VIP Room
+#### Przed klubem w Porcie Marlina
 
-**???:** Whew~ You’ve certainly made a mess out there. Tell me. Who sent ya? A rival Captain? Or are you looking to collect my head for the bounty?
-**Gregor:** Haah… So you’re the boss here?
-**Smee** (*Twinhook Pirates*): Yeah. I’m Smee, first mate of the Twinhook Pirates.
-**Smee:** Heard ya wanted to see me. What, want an autograph?
-**Meursault:** We were last informed that you were the second-in-command.
-**Meursault:** We seek your superior. Tell us of their whereabouts.
-**Smee:** Hook? ... That asshat has to be drowning in bottles of Fairy Wine somewhere, three sheets to the wind.
-**Smee:** So I pretty much run this joint. De facto and all, you know?
-**Smee:** And ya gotta understand our predicament. The perfume business has never been the most lucrative venture at this port, so we're just looking to branch out... A purely business decision, devised by none other than yours truly.
-**Meursault:** Understood. So you must have the information we seek.
-**Meursault:** We are in search of a certain individual held hostage by this establishment. Hand over the information regarding his whereabouts.
-**Smee:** Hostage? Oh, what a crude choice of words. We prefer to call him our guest.
-**Sinclair:** ... Guest?
-**Smee:** Yep. Well, then... how about a deal?
-**Smee:** Tell me everything you know about Queequeg. And I'll see to it that the guest you're looking for is safely returned.
-**Smee:** Besides, that guest of ours... He's a big shot, ain't he? LC... something's Team Leader?
-**Smee:** Oh, and one of you's a... friend of Queequeg, right?
-**Ishmael:** ......
-**Smee:** Tell me everything you know about Queequeg.
-**Smee:** What she's up to, who she's with, the last thing she said to you... I want to hear all of it.
-**Smee:** I'm sure there's no need to remind you who's got the upper hand here.
-**Ishmael:** Ha... I wish I could tell you. I really do.
+**Hong Lu:** Ojej, panowie bramkarze ani się obejrzeliśmy, a już zrobili nam przejście.
+**Dante:** …Schodzimy.
+Chciałem powiedzieć, że nie zrobili przejścia, tylko leżą gdzieś pokotem albo uciekli, ale…
+chyba nie byłem w nastroju.
+**Gość** (*U Corp.*): Hej, ile was jest?
+**Faust:** Trzynaścioro.
+**Gość:** E, trzyna…?
+**Piraci Dwóch Haków?** (*???*): Tam są!
+**Gość:** Ijej… P-przepraszam!
+**DJ klubowy** (*U Corp.*): No to~ zatańczmy taniec, który króluje w naszym porcie! Przed wami… Taniec Marlina!
+**DJ klubowy:** Ręce przed siebie~ O tak! Fiuuu~ stuk! Fiuuu~ stuk!
+**Heathcliff:** Cholera… czemu tak tu dudni?
+**Yi Sang:** Zda się, że mózg dudni mi jak bęben…
+**Ishmael:** Z drogi, wszyscy. Jeśli nie chcecie oberwać.
+Buzdygan Ishmael z trzaskiem roztrzaskał pobliski stolik…
+a goście, którzy na pierwszy rzut oka pojęli, że dzieje się coś niedobrego, na wyścigi rzucili się do wyjścia.
+
+### Etap 5-9 · Zastępca kapitana
+
+*Miejsce: Port Marlina, U Corp.*
+
+> Przemierzając klub, pokonaliśmy członków organizacji, do której należą porywacze. Pora się dowiedzieć, w którym pokoju siedzi ich szef…
 
 *— Po walce —*
 
-**Smee** (*Twinhook Pirates*): W-wait! You better stay away! Lay a finger on me, and you'll regret it!
-**Smee:** You have no idea who's looking out for me.
-**Gregor:** What?
-**Smee:** It's... don't freak out now... a Big Brother. From 'the Middle'.
-**Ryōshū:** ... Oho. a B.B?
-**Smee:** And this Queequeg? The Middle put a pretty hefty bounty on her pretty head, in case you didn't know.
-**Smee:** She not only dared to quit the Middle, but also decided to fall off the face off the earth. Now that's what you call prime stupidity.
-**Smee:** Given that the Middle... never forgets.
-**Ishmael:** ... Okay. Are you finished?
-**Smee:** Wait, really...? You're still going to kill me?
-**Ishmael:** It's our mess. I'm not about to leave any loose threads behind.
-**Smee:** It's the Middle we're talking about! The Middle! Don't you know who they are?!
-**Ishmael:** ......
-**Smee:** Wait! Fine, fine! I'll tell you where your friend is!
-**Smee:** The shipping container you're looking for... We keep our living hostages in shipping containers marked with a green triangle. And since he's a recent catch, you can go find him on the East side, probably...
-**Ishmael:** Green triangle, huh? What if there's more than one of those? What if it's in a different shade of green? What if you’re just lying to get out of a pinch?
-**Smee:** You should be able to tell! You should be able to tell right away! I'm serious... Please!
-**Ishmael:** ... There you have it. I'd say that's more than enough confirmation. Happy now, Sinclair?
-**Sinclair:** ......
-Sinclair was frowning, but Ishmael didn't seem to care.
-She stood there, rubbing the wrist of her weapon arm. It almost appeared as though she was measuring the amount of strength needed to turn Smee's head into pulp in one fell swoop.
-**Dante:** ... Wait. Killing her could cause us a lot of trouble.
-**Dante:** We know where the hostage is, and I think that's good enough. Let's head back.
-**Ishmael:** ... I don't feel the need to convince you, manager. Kindly get out of my way.
-**Ishmael:** I don't want to waste any more time on this.
-**Smee:** Y-you know what else is a waste of time? Killing me. How 'bout we just go on our merry ways, huh?
-**Ishmael:** I disagree.
+#### Klub w Porcie Marlina
+
+**Sinclair:** D-dopóki… proszę po dobroci… lepiej powiedzcie, w którym pokoju jest wasz szef.
+**Piraci Dwóch Haków?** (*???*): Hmf… Nie pasują ci takie teksty, smarkaczu.
+**Sinclair:** T-to nie są żarty! Jak znowu się nie dogadamy, to następny pęknie wasz ł… ł…
+**Sinclair:** Łeb.
+**Piraci Dwóch Haków?:** Ahaha… D-dobra, dobra. Spokojnie.
+**Piraci Dwóch Haków?:** Kapitana tu nie ma… Ale jest pani zastępczyni kapitana, ona będzie wiedzieć.
+**Sinclair:** Gdzie.
+**Piraci Dwóch Haków?:** Tamtym korytarzem… ostatni pokój…
+**Sinclair:** …Proszę iść.
+**Piraci Dwóch Haków?:** Ijeee…
+**Sinclair:** Nie tam…! Do wyjścia, proszę.
+**Piraci Dwóch Haków?:** Uaaa?! D-dobra! Przepraszam!!
+**Heathcliff:** …Ej, ty, coś ci się… poprawiło, co?
+**Sinclair:** Nie chcę, żeby mnie za coś takiego chwalono…
+**Sinclair:** Po prostu… pomyślałem, że trzeba go uratować jak najszybciej.
+
+### Etap 5-10 · Zastępca kapitana 2
+
+*Miejsce: Port Marlina, U Corp.*
+
+> Dzięki Sinclairowi ustaliliśmy, gdzie jest pokój ich szefa. Przedstawia się jako zastępczyni kapitana Piratów Dwóch Haków…
+
+*— Przed walką —*
+
+#### Sala VIP klubu w Porcie Marlina
+
+**???:** Ale raban. Który kapitan was przysłał? A może ktoś znowu wyznaczył nagrodę za moją głowę?
+**Gregor:** Uff, to ty tu jesteś szefem?
+**Smee** (*Piraci Dwóch Haków*): No, jestem… zastępczynią kapitana Piratów Dwóch Haków. Smee.
+**Smee:** Podobno chcieliście mnie widzieć. Co, mam wam dać autograf?
+**Meursault:** Słyszałem, że jesteś tu numerem dwa.
+**Meursault:** Chcemy szefa. Gdzie on jest.
+**Smee:** …Ten gamoń Hook pewnie znowu gdzieś chla nalewkę z wróżek.
+**Smee:** Więc w praktyce śmiało można uznać, że to ja tu rządzę.
+**Smee:** Poza tym w tym porcie z samych perfum kasy jest za mało. Więc kręci się parę interesów na boku. I to ja je zleciłam.
+**Meursault:** Zrozumiałem. Zatem masz informacje, których szukamy.
+**Meursault:** Szukamy zakładnika, którego najwyraźniej przetrzymuje wasza organizacja. Wydaj te informacje.
+**Smee:** Zaraz tam zakładnika, ale ostre słowa. My na to mówimy: gość.
+**Sinclair:** G-gość…?
+**Smee:** No. To co… zróbmy wymianę.
+**Smee:** Dacie mi informacje o Queequeg. A ja bezpiecznie wypuszczę waszego gościa.
+**Smee:** W dodatku… gruba ryba z tego gościa. LC… coś tam, szef zespołu, tak mówił.
+**Smee:** A ktoś z was jest podobno… przyjaciółką Queequeg?
+**Ishmael:** …
+**Smee:** Mów wszystko, co wiesz o Queequeg.
+**Smee:** Gdzie jest i co robi, z kim się spotyka, co ostatnio powiedziała. Wszystko.
+**Smee:** Kto ma przewagę w tej wymianie, chyba nie muszę mówić?
+**Ishmael:** Ha… Naprawdę, gdybym mogła cokolwiek powiedzieć, sama byłabym szczerze rada.
+
+*— Po walce —*
+
+**Smee** (*Piraci Dwóch Haków*): Cz-czekaj! Mnie nie wolno tknąć… Naprawdę… pożałujecie!
+**Smee:** Mam plecy.
+**Gregor:** Plecy?
+**Smee:** I to jakie… tylko się nie posikajcie. Starszego Brata ze “Środkowego Palca”.
+**Ryōshū:** …Oho. S.B., powiadasz.
+**Smee:** A ta cała Queequeg? Chyba nie wiesz, ale wyznaczono za nią niezłą nagrodę.
+**Smee:** Mało, że śmiała ogłosić, że odchodzi ze Środkowego Palca, to jeszcze zapadła się pod ziemię. Głupota też ma swoje granice.
+**Smee:** A Środkowy Palec… nigdy nie zapomina.
+**Ishmael:** …Skończyła pani?
+**Smee:** Zaraz, naprawdę…? Naprawdę mnie zabijesz?
+**Ishmael:** Sami narobiliśmy bałaganu, to trzeba po sobie posprzątać.
+**Smee:** Środkowy Palec, mówię przecież! Nie wiesz, co to Środkowy Palec?
+**Ishmael:** …
+**Smee:** Czekaj! Dobra, powiem, gdzie on jest!
+**Smee:** Ten… kontener, w którym siedzi wasz kolega. Na kontenerach, gdzie są jeszcze żywi ludzie, jest namalowany zielony trójkąt! Jak złapali go niedawno, to będzie we wschodnim sektorze…
+**Ishmael:** Zielony trójkąt? Takich może być więcej niż jeden. Albo w podobnym kolorze. Żeby oszukać, człowiek zrobi wszystko.
+**Smee:** Poznacie! Na pewno poznacie! Naprawdę nie kłamię… dobra?
+**Ishmael:** …Słyszeliście? Z takimi wskazówkami spokojnie go wyciągniemy. Ulżyło ci, Sinclair?
+**Sinclair:** …
+Ishmael zdawała się zupełnie nie przejmować tym, z jaką miną patrzył na nią Sinclair, któremu wyraźnie coś nie dawało spokoju.
+Z niezmienionym wyrazem twarzy tylko rozcierała nadgarstek ręki, w której trzymała broń. Jakby oceniała, ile siły trzeba włożyć w zamach, żeby jednym ciosem zmiażdżyć głowę…
+**Dante:** …Zaczekaj. Jeśli zabijemy i ją, naprawdę wpadniemy w kłopoty.
+**Dante:** Wiemy już, gdzie jest zakładnik. Więc na tym poprzestańmy i wracajmy.
+**Ishmael:** …Nie widzę potrzeby, żeby pana przekonywać, panie Kierowniku. Zechce się pan odsunąć?
+**Ishmael:** Nie chcę na to tracić czasu.
+**Smee:** N-no właśnie… szkoda czasu na kogoś takiego jak ja. Każdy pójdzie w swoją stronę, co?
+**Ishmael:** Strata czasu? Raczej nie.
 **Dante:** Ishmael!
-**Ishmael:** I can be pretty fast.
-Ishmael's eyes were still lost and wandering. She swung back her harpoon arm, ready to strike, and...
-Before I even realized what I was doing... I was leaping in the way.
-**Ishmael:** ...!
-**Outis:** Executive Manager!
-**Ishmael:** Dante... are you insane?
-**Outis:** You, you're the one who's insane!!! You dare lay your hands on our Executive Manager? Was insubordination not enough?!
-**Smee:** S... Smart choice.
-**Smee:** If you killed me... a Big Brother or even a Big Sister would've gone after you.
-I recalled the time when... the exact opposite happened.
-When Ishmael leaped in front of me, taking the malfunctioning machine's bullets in my place...
-And called my name as her body liquefied.
-As though she had faith that my name alone could make everything right again.
-**Ishmael:** Did you just... Did you just take a harpoon for that bitch?
-**Ishmael:** If I aimed a bit to the side, I would've hit you in the face! Your stupid clock face!! Do you understand?!
-**Dante:** Yeah, I do... Boy, you really did whet the heck outta that harpoon... This really hurts.
-**Ishmael:** Wha... Can you please stop it! With your stupid goddamn quips!
-**Outis:** Executive Manager.
-**Outis:** Her words and actions just now are more than enough to constitute a full-on mutiny. She made an attempt on the life of her direct superior!
-**Outis:** I can no longer sit idly by and watch. Though you may not have the punitive authority...
-**Outis:** We must make a detailed report of these incidents and relay it to the higher-ups of the company to discuss our future actions.
-**Dante:** It's okay, Outis. I chose to get in her way.
-**Outis:** This is NOT okay!!
-**Outis:** That individual has consistently and repeatedly caused serious setbacks to our mission!
-**Outis:** And that, Executive Manager, is crossing the line!
-**Dante:** Outis. I said it's okay.
-**Ishmael:** Haah?
-**Ishmael:** What, did you flip a switch and decide to become a humanitarian all of a sudden?
-**Ishmael:** You never had to dirty your hands with a drop of blood. Not even once...
-**Ishmael:** You just sat back and ordered us to bloody ours in your stead.
-**Ishmael:** And now you're telling us to, what, 'ease up on the murders'? What are you even trying to say? That you don't want us to get traumatized anymore? Some touchy-feely shit like that?
-**Dante:** No, it's just my intuition.
-**Dante:** ... That probably wasn't very convincing, was it?
-**Ishmael:** No. Of course not... Intuition comes from experience. From memories.
-**Ishmael:** You remember jack all before the clock, Dante. How can I trust your intuition?
-**Dante:** That woman... I think she's in a pretty important position of power, at least in this District. Killing her before thinking things through could complicate things.
-**Ishmael:** Did it not occur to you that NOT killing her could also complicate things?
-**Dante:** ... I just think killing everyone in our way left and right like this...
-**Dante:** ... Won't help us in the future.
-**Ishmael:** ... In the future, huh.
-**Dante:** Sorry... I can't... I don't have any better explanation for what I just did.
-**Ishmael:** I don't know how far in the future you're talking about, but...
-**Ishmael:** ... I'm sure we have different things in store for us there, Dante.
-**Dante:** Ah...
-**Yi Sang:** Dante...
-**Yi Sang:** Do not ever put yourself at risk in such a manner again.
-**Dante:** Come on... That advice coming from one of you guys? Not very convincing.
-**Yi Sang:** Responsibility of twelve lives weigh upon your shoulders, Dante. Thus you must watch yourself twelvefold.
-**Yi Sang:** Doubly so, in that... should you perish... we do not possess the means to bring you back.
-**Yi Sang:** And...
-**Yi Sang:** Ones that cannot be brought back... leave behind an unbearably painful void.
-Yi Sang was right. My shoulder was in an unbearable amount of pain.
-**Heathcliff:** Oi... You uh, all right, clockhead?
-**Dante:** Yeah, I'm good. The clock still works.
-**Heathcliff:** What? That's not what I... Hah, Looney bugger. You're not all there either. Or maybe it just took you a while to lose it, eh?
-**Heathcliff:** And here I thought we at least had one sane person on the bus. But you're no different.
-Heathcliff shook his head and walked away.
+**Ishmael:** Szybko mi to pójdzie.
+Ishmael, wciąż z błądzącym, zagubionym spojrzeniem, zamachnęła się harpunem…
+i dopiero potem dotarło do mnie, że skoczyłem naprzód, zanim zdążyłem pomyśleć.
+**Ishmael:** …!
+**Outis:** Kierowniku!
+**Ishmael:** Dante… oszalał pan?
+**Outis:** To kto tu oszalał?!!! Mało ci niesubordynacji… Jeszcze śmiesz podnieść rękę na Kierownika!
+**Smee:** N-no… dobry… dobry wybór.
+**Smee:** Gdybyście mnie zabili, ruszyłby Starszy Brat albo i Starsza Siostra.
+Pomyślałem, że kiedyś… przeżyłem już coś dokładnie odwrotnego.
+Wtedy to Ishmael rzuciła się, żeby przyjąć za mnie atak oszalałej maszyny…
+i rozpuszczając się w męczarniach, wołała moje imię.
+Jakby moje imię było zaklęciem, które wszystko naprawi.
+**Ishmael:** Pan właśnie… zasłonił tę gnidę?
+**Ishmael:** Kawałek dalej w bok i rozwaliłoby panu głowę! Ten zegarowy łeb!! Rozumie pan?!
+**Dante:** Rozumiem… W końcu ciągle go ostrzyłaś w pokoju. Tak jak mówiłaś… naprawdę boli.
+**Ishmael:** Co… Niech pan wreszcie przestanie z tymi bzdurami! Do diabła z nimi!
+**Outis:** Kierowniku.
+**Outis:** To, co ta osoba przed chwilą zrobiła, to szczyt niesubordynacji. Krok od zabójstwa przełożonego!
+**Outis:** Nie mogę dłużej stać z boku. Skoro Kierownik nie może tego załatwić sam…
+**Outis:** musimy natychmiast złożyć szczegółowy raport wyżej i omówić, co z nią zrobić.
+**Dante:** W porządku, Outis. Przecież sam się wtrąciłem.
+**Outis:** Nie jest w porządku!!
+**Outis:** Ta osoba nieustannie i poważnie zakłóca naszą misję!
+**Outis:** Przekroczyła granicę, mówię!
+**Dante:** Mówiłem. Wszystko w porządku.
+**Ishmael:** Hę?
+**Ishmael:** Postanowił pan teraz zgrywać świętego?
+**Ishmael:** Pan, który ani razu nie ubrudził sobie rąk ani kroplą krwi…
+**Ishmael:** a za to kazał nam brudzić je za siebie.
+**Ishmael:** A teraz chce pan powiedzieć coś ciepłego, prosto z serca? W stylu: nie zabijajmy już ludzi, nie chcę, żebyście się psychicznie wykończyli… tak?
+**Dante:** To moje przeczucie.
+**Dante:** …Tym cię nie przekonam, co?
+**Ishmael:** Oczywiście, że nie… Przeczucie bierze się z doświadczeń i wspomnień, prawda?
+**Ishmael:** Nic pan nie pamięta sprzed zegara, a ja mam wierzyć pańskiemu przeczuciu?
+**Dante:** Ona… chyba ma dość wysoką pozycję, przynajmniej w tej okolicy. Jeśli zabijemy ją pochopnie, wszystko może się jeszcze bardziej skomplikować.
+**Ishmael:** A nie pomyślał pan, że zostawienie jej przy życiu może skończyć się tak samo?
+**Dante:** …I jeśli będziemy wszystko załatwiać, zabijając ludzi bez żadnej dyskusji…
+**Dante:** to w przyszłości nic się nie poprawi.
+**Ishmael:** …W przyszłości.
+**Dante:** Przepraszam, na razie nie umiem… lepiej wytłumaczyć tego, co zrobiłem.
+**Ishmael:** Nie wiem, jak daleką przyszłość ma pan na myśli.
+**Ishmael:** Ale z pewnością moja przyszłość i pańska to dwie różne rzeczy, Kierowniku.
+**Dante:** Ach…
+**Yi Sang:** Dante…
+**Yi Sang:** Proszę nigdy więcej nie rzucać się tak lekkomyślnie.
+**Dante:** Hm… To chyba nie wy, ciągle umierający, powinniście mi to mówić.
+**Yi Sang:** Pan odpowiada za dwunastu, toteż powinien pan być dwanaście razy ostrożniejszy od nas.
+**Yi Sang:** Tym bardziej że pańskiej śmierci nie da się już cofnąć.
+**Yi Sang:** A poza tym…
+**Yi Sang:** to, czego nie da się cofnąć, boli nie do zniesienia.
+Tak jak mówił Yi Sang… zraniony bark bolał.
+**Heathcliff:** Ej… Zegarowy Łbie… tego… nic ci nie jest?
+**Dante:** Nic… Zegar mogę kręcić bez problemu.
+**Heathcliff:** Co? Nie, mnie chodziło… Ha, teraz widzę, że ty też jesteś szurnięty. Czy może dopiero teraz ci odbiło?
+**Heathcliff:** Myślałem, że tylko z nami jest coś nie tak, a ty masz tak samo nie po kolei…
+Heathcliff, kręcąc głową, poszedł przodem.
 
 ### Etap 5-11 · Kontenery
 
-*Miejsce: Portowiec Marlin U Corp.*
+*Miejsce: Port Marlina, U Corp.*
 
-> Smee, pierwsza oficer Piratów Podwójnego Haka, zdradziła nam miejsce przetrzymywania kierownika zespołu LCCB. Ishmael chciała wybić piratów co do nogi, lecz własnym ciałem zastąpiłem jej drogę. Nie potrafiłem jej tego logicznie wytłumaczyć, ale nie żałuję swojej decyzji.
+> Od zastępczyni kapitana Piratów Dwóch Haków, Smee, dowiedzieliśmy się, gdzie trzymają porwanego szefa zespołu z działu LCCB. Ishmael chyba chciała ich wyrżnąć do nogi… ale powstrzymałem ją, choć musiałem nadstawić własną głowę. Nie umiałem tego logicznie wyjaśnić ani jej przekonać, ale nie żałuję.
 
 *— Przed walką —*
 
-#### Twinhook Pirates' Hideout
+#### Kryjówka Piratów Dwóch Haków
 
-**Dante:** You think all of these shipping containers are full of...
-**Gregor:** Right... Let's try to not linger on that thought.
-I tried my best to not speculate about what terrible things the pirates might be hiding in that mountain of shipping containers.
-**Shouting Thug** (*Twinhook Pirates?*): Hey! Who's there? How'd ya find this place?!
-**Rodion:** Ah, hey, we're just here to check out that shipping container with a green triangle over here~ And we'll be right outta your hair, 'kay?
-**Dante:** Let's take them out before anything worse happens to our Agent...
+**Dante:** Czy te wszystkie kontenery…
+**Gregor:** Lepiej nie wyobrażajmy sobie, co w nich siedzi…
+Co piraci mogą trzymać w tych olbrzymich żelaznych skrzyniach, spiętrzonych w górę… o tym postanowiłem usilnie nie myśleć.
+**Wrzeszczący pirat** (*Piraci Dwóch Haków?*): Hej, wy tam! Kto idzie? Skąd wiecie o tym miejscu?
+**Rodion:** Ach, my tylko otworzymy ten kontener z zielonym trójkątem i już nas nie ma~ Przymkniesz oko, co?
+**Dante:** Załatwmy ich szybko, zanim naszemu człowiekowi stanie się coś gorszego…
 
 ### Etap 5-13 · Pilot
 
-*Miejsce: Portowiec Marlin U Corp.*
+*Miejsce: Port Marlina, U Corp.*
 
-> Gdy otworzyliśmy wskazany przez Smee kontener, ujrzeliśmy zalaną łzami, młodzieńczą twarz agenta LCCB. Na szczęście nie wyglądał na ciężko rannego, ale… to naprawdę ma być kierownik zespołu?
+> Kiedy otworzyliśmy kontener wskazany przez Smee, zobaczyliśmy młodziutkiego członka LCCB z twarzą zalaną łzami. Dobrze, że chyba nie jest ciężko ranny, ale to ma być szef zespołu…?
 
 *— Przed walką —*
 
-**Ishmael:** This one... It's gotta be this shipping container. And in here should be the LCCB Team Captain...
+**Ishmael:** To… chyba ten kontener. Wystarczy… otworzyć… i szef zespołu z LCCB…
 
-#### Twinhook Pirates' Hideout
+#### Kryjówka Piratów Dwóch Haków
 
-**???:** Pshaw...! I... I really thought I was done for. Sniff, sniff...
-**Ishmael:** ……
-**Pilot** (*LCCB P-Obs. Unit 3*): Name's Pilot. LCCB Preliminary Observation Unit 3 Assistant Manager.
-**Ishmael:** Wait, you're not the Team Leader? But the pirates said they captured the LCCB Team Leader...?
-**Pilot:** Hey... I'm standing right here... What's up with the obvious disappointment...?
-**Pilot:** Anyways— thank you for savin' my life! I heard so many stories about y'all. The LCB, huh?
-**Dante:** What kind of stories, I wonder...
-**Pilot:** Happy to make your acquaintance, sirs and ladies! I've been a huge fan ever since I joined the company!
-**Pilot:** ... Uhh, why are y'all looking at me like that...?
-**Gregor:** Long story short, there was a whole mess with this other guy who claimed to be a fan. So... yeah. You gotta understand.
-**Yi Sang:** Khm, ahm...
-**Pilot:** Ohh, and I've a message to deliver to you guys.
-**Pilot:** Ahem, ahem...
-**Pilot:** "Hey. I bet you guys are chaotically running around somewhere in U Corp. like headless chickens and messing everything up."
-**Ryōshū:** ... Time for O.O.F.
-**Pilot:** W-wait! I'm just delivering the message exactly as she said it, intonations and all!
-**Rodion:** Watch out~ Don't cha think it might've been better to start with "and I quote"~? And tell us who this 'she' is, too.
-**Ryōshū:** Abbreviations and omissions are two completely different things. I'll let this slide, fledgling. Just this once.
-**Pilot:** Who 'she' is? Well, of course! It's none other than...
-**Pilot:** Manager Miss Saude herself!
-**Dante:** ...!
-**Ishmael:** Saude... is alive?
-**Gregor:** M-manager...? Did she get promoted?
-**Pilot:** She's still in recovery, but After Team arrived just in the nick of time and treated her wounds, saving her life.
-**Outis:** ... I'm glad it wasn't a posthumous promotion.
-**Pilot:** Manager Saude wanted to meet all of y'all too, but couldn't make it on account of her bein' on a different mission.
-**Dante:** I'm glad she's okay...
-**Ishmael:** Is Saude... okay?
-**Pilot:** 'Course! It wasn't the smoothest recovery, but she's now healthy enough to eat some grub and hold a lengthy conversation.
-**Ishmael:** That's great, but I was asking, because...
-**Ishmael:** She lost her partner. Right before her eyes.
-**Sinclair:** ......
-**Pilot:** Oh...
-Pilot produced a piece of old, folded paper and began reading from it.
-**Pilot:** 'This is a reminder to all LCCB employees. We, the Before Team, are assigned the paramount task of clearing the path before anyone else does. Every bloodied step, every flesh given becomes another stepping stone for your fellow Limbus Company employees to follow into the future.'
-**Pilot:** That’s the very first line from the new hire training guide we were issued.
-**Pilot:** And I'm proud of it! I'm proud of the sacrifices we make. Most of my coworkers at LCCB just want to make a quick buck before quitting and say I'm the odd one, though.
-**Ishmael:** You're... proud of sacrifice?
-**Ishmael:** Seriously?
-**Rodion:** Now now, Ishy~ Whaaat? You want Sardine Whale flavored ice cream? No way, me too! Why don't we head out and get some together~?
-**Ishmael:** Hey, let me go. Let me g— Gah, how are you so strong—
-Rodya grabbed Ishmael's arm and began practically dragging her outside.
-**Dante:** Well... just in case she gets into another fight...
-**Faust:** ......
-I decided to sneakily follow them from a distance.
-**Rodion:** Ishy, ya gotta stop bringing down the mood like that~ We saved his life, didn't we?
-**Rodion:** I understand that things are a bit rough right now, but let's be a bit more patient, 'kay~?
-**Ishmael:** Rodion, that back there... that's just indoctrination. They're brainwashing them.
-**Ishmael:** No one wants to admit that they're just throwing themselves into a meat grinder. So they wrap that neatly in the name of self-sacrifice...
-**Rodion:** I know.
-**Ishmael:** Then why...
-**Rodion:** People need a way to endure that reality and go on living somehow. Some people live from paycheck to paycheck. Sometimes... they just don't have a choice.
-**Ishmael:** ......
-**Rodion:** Let's hear out our overzealous friend, how 'bout that?
-**Ishmael:** ... Don't talk down to me like you're coddling some baby.
-**Ishmael:** We're not that close, Rodion.
-**Ishmael:** But I'll listen, just this once.
-**Rodion:** ... Fine, fine~
-Rodya seemed to have noticed that I was following them all along. She signaled me with a quick wink...
-... And I was able to return to where the other Sinners were before they did.
+**???:** Puha…! Słowo daję… myślałem, że już po mnie. Uuu-hu-hu…
+**Ishmael:** …
+**Pilot** (*LCCB, Sekcja Obserwacji Wstępnej 3*): Melduję się: zastępca kierownika Pilot, LCCB, Sekcja Obserwacji Wstępnej 3, przydzielony do tej operacji.
+**Ishmael:** Nie jest pan szefem zespołu? Tamci mówili, że złapali szefa zespołu z LCCB…
+**Pilot:** Oj… A co to za ton… Takie jawne rozczarowanie…
+**Pilot:** Dzięki, żeście mnie państwo uratowali! Tyle się o was nasłuchałem, o LCB!
+**Dante:** Ciekawe, czy dobrego…
+**Pilot:** Zaszczyt was poznać na żywo. Jestem fanem od pierwszego dnia w firmie!
+**Pilot:** …A czemu państwo wszyscy macie takie miny…
+**Gregor:** Nie miej nam za złe. Na ostatniej akcji pewien typ, co się podawał za fana… trochę nam dał w kość.
+**Yi Sang:** Khm, hm…
+**Pilot:** A, i mam dla państwa wiadomość.
+**Pilot:** Ehem… ehem…
+**Pilot:** “Pewnie znowu miotacie się bez ładu i składu i przewracacie do góry nogami jakiś kąt U Corp.”
+**Ryōshū:** …Czas na R.Ł.
+**Pilot:** N-nie, nie! To nie tak! Ja tylko przekazuję wiadomość od tej pani, żeby było bardziej obrazowo!
+**Rodion:** Uważaj~ Jak z nami gadasz, to najpierw mów, kto to powiedział.
+**Ryōshū:** Skrót a przemilczenie to dwie zupełnie różne rzeczy. Widać, że nowicjusz, więc raz daruję.
+**Pilot:** Kto powiedział? No przecież…
+**Pilot:** pani kierownik Saude, a jakże!
+**Dante:** …!
+**Ishmael:** Saude… żyje?
+**Gregor:** K-kierownik…? Awansowała?
+**Pilot:** Wciąż jest na rehabilitacji… ale na szczęście zespół LCCA zjawił się błyskawicznie i w ostatniej chwili uratował jej życie.
+**Outis:** Wygląda na to, że to nie awans pośmiertny… Chyba dobrze.
+**Pilot:** Pani kierownik Saude też chciała się z państwem zobaczyć… ale przydzielili ją do innej misji i nie mogła tu przyjechać.
+**Dante:** Dobrze, że żyje…
+**Ishmael:** A Saude… jak się trzyma?
+**Pilot:** A jakże! Parę razy było krucho, ale teraz je, aż miło, i gada jak dawniej.
+**Ishmael:** Nie, to dobrze, ale. Nie o to pytam…
+**Ishmael:** Straciła partnera. Na własnych oczach.
+**Sinclair:** …
+**Pilot:** Aha…
+Pilot wyjął na chwilę zza pazuchy wymiętą kartkę i zaczął czytać.
+**Pilot:** “Raz jeszcze przypominamy wszystkim pracownikom LCCB: my, zespół Before, mamy powierzone ważne zadanie przecierania szlaku za wszystkich. Każdy krok, który stawiacie, brocząc krwią, staje się drogą ku przyszłości. Tą drogą będą mogli kroczyć wszyscy pracownicy naszej Limbus Company…”
+**Pilot:** To pierwsze, co jest w podręczniku szkoleniowym, który dostaje się zaraz po przyjęciu do firmy.
+**Pilot:** Ja tam, proszę państwa, jestem dumny z poświęcenia. Chociaż koledzy z mojego naboru w LCCB mówią, że trzeba szybko zarobić i się zwinąć, a to ja jestem jakiś dziwny.
+**Ishmael:** Dumny… z poświęcenia…?
+**Ishmael:** Mówi pan serio?
+**Rodion:** No już, już~ Isiu~ Mówisz, że masz ochotę na lody o smaku wieloryba-sardynki? Ja też, co za zbieg okoliczności~
+**Ishmael:** Nie, puść mnie. Co ty… ach, skąd ty masz tyle siły…
+Rodion złapała Ishmael pod ramię i niemal wywlekła ją na zewnątrz.
+**Dante:** Jakby ją tak zostawić, mogłaby znowu wszcząć bójkę…
+**Faust:** …
+Postanowiłem dyskretnie pójść za nimi.
+**Rodion:** Isiu~ Jak tak będziesz robić, to wszystkim zrobi się ponuro. Uratowałyśmy człowieka, naprawdę musisz?
+**Rodion:** Wiem, że ci ciężko… ale wytrzymaj jeszcze troszkę, no~
+**Ishmael:** To zwykłe pranie mózgu.
+**Ishmael:** Nikt nie chce przyznać, że to może być psia śmierć, więc pakują ją w ładny papierek z napisem “poświęcenie”…
+**Rodion:** Wiem.
+**Ishmael:** To czemu…
+**Rodion:** Ale pewnie są tacy, którzy tylko tak potrafią to wytrzymać, nie? I tacy, co muszą zarabiać tu i teraz, żeby w ogóle przeżyć.
+**Ishmael:** …
+**Rodion:** Musimy szybko wyciągnąć informacje od tego zapaleńca. Dobra?
+**Ishmael:** …Nie mów do mnie, jakbyś uspokajała rozkapryszonego bachora.
+**Ishmael:** Nie jesteśmy aż tak blisko, Rodion.
+**Ishmael:** I daję się tak prowadzić tylko ten jeden raz.
+**Rodion:** …Dobra, dobra~
+Rodion chyba zauważyła, że za nimi idę, bo z daleka mrugnęła do mnie porozumiewawczo…
+i zdążyłem wrócić do pozostałych Grzeszników, zanim obie weszły z powrotem przez drzwi.
 
 ### Etap 5-14 · Pilot 2
 
-*Miejsce: Portowiec Marlin U Corp.*
+*Miejsce: Port Marlina, U Corp.*
 
-> Spotkaliśmy ocalałego agenta LCCB o pseudonimie Pilot, który przekazał nam radosną wieść: Saude żyje! Pora wysłuchać jego relacji.
+> Poznaliśmy ocalałego członka LCCB, Pilota. Przekazał nam też radosną wieść, że Saude żyje. Pora wysłuchać, co przeszedł.
 
 *— Przed walką —*
 
-#### Twinhook Pirates' Hideout
+#### Kryjówka Piratów Dwóch Haków
 
-**Don Quixote:** 'Tis injustice that thou hast left me out of thine iced-crrream jaunt...
-**Rodion:** It tasted like fish! Not worth the walk~ Maybe they put ground Mermaid in there.
-**Don Quixote:** Ground Mermaid... in ice cream...?
-**Pilot** (*LCCB P-Obs. Unit 3*): Boy, I'm nervous. What an audience, huh...?
-**Ryōshū:** T.O.S.T.O.O.F.
-**Pilot:** ...? I'm sorry?
-**Sinclair:** ... Talk...
-**Ryōshū:** S... F.S.
-**Sinclair:** Haah... Or Suffer The Obliteration Of Forehead...
-**Pilot:** ...!
-**Pilot:** I appreciate you translatin' it... I... I feel a bit better...
-**Pilot:** She reminded me a lot of our LCC Before Team Director just now.
-**Gregor:** Must be a helluva boss, huh...
-**Ryōshū:** Heh...
-**Pilot:** Where do I begin...
-**Pilot:** It took us a hot minute to pinpoint the location of the Lobotomy Corp. Branch housing the Golden Bough, actually...
-**Pilot:** Me and my teammates, we ran a pretty tight ship...
-**Pilot:** But the Twinhook Pirates of U Corp. Backstreets caught wind of us sniffin' around!
-**Kidnapper** (*Twinhook Pirates*): Listen 'ere lad! This be the cheapest bottle of oil in all the Great Lake, I tell ye!
-**Pilot:** What? How? That's ridiculous! Y'all are tellin' me that this Whale oil of dubious origin is worth HOW much?!
-**Rodion:** Wait...! Yeah, no wonder! You pretty much antagonized them to their faces!
-**Pilot:** Okay, in my defense, those fellers was about to rob us blind!
-**Gregor:** I mean... Couldn't you have just paid a bit of money for some intel, though...?
-**Pilot:** W-well, anyway...
-**Pilot:** After a thorough search, we identified the exact location of the Lobotomy Corp. Branch with the Golden Bough.
-**Faust:** Did you find the Golden Bough?
-**Pilot:** Yup. Saw that fabled golden light, too. "Too bright yet not too bright", was it?
-**Pilot:** I had to see it with my own two eyes to understand what that meant.
-**Pilot:** Boy, what an incredibly incandescent glow that was, even from deep within the Lobotomy Corp. Branch Ship.
-**Pilot:** Observation: check! Confirmation: check! All we had left to do on the docket was the report.
-**Pilot:** Oh! Our job, by the way, was advance reconnaissance to confirm the presence of a Golden Bough.
-**Pilot:** They say that plenty of advance reconnaissance teams encounter Abnormalities or get wiped out in the process.
-**Pilot:** We were about to make our return journey, considering the mission a resounding success, when...
-**Gregor:** So those pirates followed you guys there, huh...
-**Pilot:** Team Leader Haru assured us that nothing was out of the ordinary and that these uh, interruptions by opposin' parties happened all the time.
-**Pilot:** But...
-**Smee** (*Twinhook Pirates*): So... I don't really care what you're doing all the way out here on this creepy ship, but...
-**Smee:** This gentleman here was rather curious about what business you guys were up to. So I tagged along. No objections, hmm?
-Pilot's face turned pale with fear for the first time since he started recounting this story.
-**Pilot:** ... That's when I heard the weapon slip outta our Team Leader's hand and onto the ground.
-**Pilot:** Our Team Leader's an experienced field agent with a decorated track record...
-**Pilot:** She... I've never seen her just give up like that. She ain't the kind to be so easily rattled...
-**Pilot:** So I turned to look at her, and the look on her face was...
-**Pilot:** I say, that was a look of resignation.
-**Faust:** Would I be correct in assuming that she had something to say at that moment?
-**Pilot:** ... "Mission failed". Verbatim.
-**Rodion:** ... Who'd she see? To immediately give up like that...
-**Pilot:** ... "An officer from the Middle shouldn't be here..." Again, verbatim.
-**Faust:** ... Hm.
-**Ryōshū:** ...!
-**Rodion:** I'm guessing the guy had like... a huge fancy tattoo? That glowed purple?
-**Pilot:** H-huh, how'd you know? That was the very first thing I noticed about him, actually. That... weird-lookin', purple-glowin' tattoo.
-**Pilot:** Still, I thought that maybe, just maybe, we had a shot...
-**Pilot:** We're Unit 3, after all... We weren't no slouches, and we had some impressive names with us...
-**Ryōshū:** You didn't.
-**Pilot:** ... And I do not recall much more after that...
-**Pilot:** When I came to, I was on the floor, face down...
-**Pilot:** At first, I thought I'd gone deaf and couldn't hear a thing. Y'know, when a bomb goes off right next to you, your ear starts ringin' and all. Thought I'd burst my eardrums.
-**Pilot:** ... But that wasn't it, no. It was my team... shoutin' and screamin', shoutin' and screamin'... And all of it combined into some kind of a incomprehensible cacophony. I just couldn't register that at first.
-**Sinclair:** Ah...
-**Pilot:** Once I recognized that, I also noticed... a deep rumbling, echoing underneath all that.
-**Pilot:** A bizarre, terrible rumbling... that sounded like it was echoing from a place far away from the Branch.
-**Ishmael:** ... Bizarre rumbling?
-**Pilot:** Yes ma'am. It was almost like a distant explosion. And it seemed like others were picking up on that odd noise too.
-**Pilot:** The pirates... suddenly started actin' all nervous.
-**Pilot:** And even the 'Big Brother' from 'the Middle' was rattled.
-**Rodion:** ... They all called him 'the Big Brother'? Did you hear that right? I guess there really was a big fish looking out for the pirates...
-**Pilot:** Yes ma'am. Loud and clear. They called him 'Big Brother'.
-**Ryōshū:** Keh... Kehehe... Hah! I wonder how those fools are doing nowadays.
-**Big Brother** (*The Middle*): Take only the high-value hostages. We're leaving. Now.
-**Big Brother:** That right there is one of the Five Calamities. We have to book it before that thing gets here. We're all dead meat if we don't.
-**Pilot:** One last thing I remember... is our Team Leader.
-**Pilot:** Right before I lost consciousness... The Team Leader, she...
-**Pilot:** Stuck her employee card badge to my chest when the pirates weren't looking...
-**Pilot:** Back then, I didn't understand what she was doin'. But now that I had some time to think about it...
-**Pilot:** She did that so I'll look more valuable... so they'll take me hostage instead of leavin' me to die... Me, who's just a rookie...
-**Gregor:** To summarize... Every LCCB Agent was either injured or unconscious...
-**Heathcliff:** The Middle got involved out of nowhere... And there was this 'Calamity' that even the Middle bloke was scared of...
-**Faust:** Can you give us the coordinates to the Lobotomy Corp. Branch, Mr. Pilot?
-**Pilot:** O-of course.
-Pilot produced a piece of paper that had been folded over many times and handed it over to Faust.
-**Pilot:** It's all right there, ma'am. Down to every last bit of detail you'll need. I hid it from them to the best of my abilities. I'm glad that I was able to complete my mission, at least.
-**Faust:** ......
-**Ishmael:** Wait.
-**Ishmael:** That 'Calamity'. Was there anything else about it that stood out?
-**Ishmael:** There's got to be more.
-**Pilot:** ... Pale...
-**Pilot:** It was... white. An off-white color unlike anythin' I'd ever laid my eyes on before. It was, ah... towerin' and pallid. And that... rumbling... I'm sure I've heard of it before...
-**Pilot:** Ah! Right, It reminded me of U Corp's Singularity! That rumbling... sounded a lot like them tuning forks when they combined stuff together.
-**Ishmael:** ... Yeah... Almost there...
-**Pilot:** Let me tag along with y'all!
-**Pilot:** I could be your guide in the Lobotomy Corp. Branch!
-**Faust:** Indeed, this was to be a joint operation with the LCCB where they were supposed to accompany us to the Lobotomy Corp. Branch.
-**Faust:** What is your decision, Dante?
-**Dante:** ......
-**Dante:** Tell him that while I appreciate his offer, I decline.
-**Dante:** People that get involved with us... often don't make it out in one piece.
-**Ryōshū:** ... I.A.
-**Heathcliff:** We just saved your life! Mate, show some gratitude!
-**Pilot:** Uh... Thank you...?
-**Faust:** Mr. Pilot, remain on standby until the After Team arrives. Then, return to base and report your findings.
-**Pilot:** Ah... so they declined, huh?
-**Pilot:** The stories were true, I don't hear nothin' but the ticking of their clock...
-**Outis:** Executive Manager, in their endless generosity, has also deigned to thank you for your offer. Remember that as you return.
-**Pilot:** Alright...
-**Pilot:** W-well then, best of luck to y'all.
-**Ishmael:** That's all I needed. Bye.
-**Rodion:** ... Sigh.
-Ishmael was the first to leave the room.
-**Gregor:** Uh... Umm... Well, this meeting was pretty short-lived.
-**Gregor:** But say hello to Saude for us, will ya?
-**Sinclair:** And... please tell her that I'm thankful for what she did for us.
-**Sinclair:** Back then... I couldn't bring myself to tell her even that.
-**Pilot:** I'll be... sure to tell her that.
-**Yi Sang:** You have endured well despite the tribulations, Pilot.
-**Rodion:** Aww, Yi Sang! How kind of ya~
-**Yi Sang:** It appeared to me that he deserved such words.
-**Pilot:** .......
-**Pilot:** Kh... Agh...
-**Pilot:** I wanna see my team again...
-**Pilot:** They were all so kind to me, me bein' the rookie of the team and all...
-**Sinclair:** ......
-**Pilot:** Maybe... maybe there are survivors at the Lobotomy Corp. Branch...
-Pilot's eyes, which had been welling up for a while, eventually broke like a dam. Tears flowed down his cheeks to the ground.
-**Yi Sang:** ... We shall bring them home. You have my word.
-**Sinclair:** And mine, too.
-**Sinclair:** ... We won't fail again.
-**Ishmael:** …….
-**Faust:** I have examined the variable coordinates Mr. Pilot provided us.
-**Dante:** What exactly are variable coordinates?
-**Faust:** Ships beyond a certain magnitude, like our Lobotomy Corp. Branch or the Marlin Port, receive partial laws of the Great Lake in an encrypted form from U Corp.
-**Faust:** U Corp. holds a strict monopoly on the intel regarding the laws of the Great Lake within the Nest. Of course, the vessels that receive that intel pay various prices for that privilege.
-**Faust:** They use that partial information to calculate at which location their vessels must be during which specific period to ensure a safe voyage, and finalize it into a standardized form known as 'variable coordinates'.
-**Faust:** Portships often send out their coordinates to other vessels, as they want to host as many guests as possible. But vessels that prioritize privacy and secrecy, like the former L Corp. Branch in question, will never do so.
-**Rodion:** So... the Lobotomy Corp. Branch we're looking for... is kinda like a treasure ship, huh? Then there's gotta be a black market out there for people willing to pay big money for its coordinates...
-**Faust:** Impressive deduction.
-**Faust:** Also, unlike normal coordinates, variable coordinates are composed of lengthy and encrypted codes.
-**Faust:** Therefore, vessels sailing across the Great Lake start by entering the variable coordinates of their destination. Based on that information, said vessels will follow a certain route charted via the automated navigation system that periodically confirms the current location of their destination.
-**Hong Lu:** Wow~ That's a lot of big words! So basically, if we enter the information we got from Mr. Pilot here, we can somehow find our way to the Lobotomy Corp. Branch?
-**Ishmael:** ... It's useless in the waters of the Outskirts, beyond the borders of U Corp.
-**Faust:** Indeed. But the Lobotomy Corp. Branch is within U Corp.'s borders. We will have no trouble analyzing the vessel's travel patterns as long as we have its variable coordinates.
-**Dante:** Gotcha. Then let's get a move on.
-Yi Sang and Sinclair nodded with determination, while the other Sinners followed suit and hurried on.
-**Ishmael:** …….
-Though I didn't catch a clear view...
-I think Ishmael nodded, too.
+**Don Quixote:** Lodziska wielorybie… Same je jadłyście, we dwie?
+**Rodion:** Tu są kiepskie, czuć je rybą~ Może dosypali mielonej syreny?
+**Don Quixote:** Do… lodów…?
+**Pilot** (*LCCB, Sekcja Obserwacji Wstępnej 3*): Uch… Jak tylu ludzi patrzy, to się człowiek denerwuje…
+**Ryōshū:** M. S. A. R. Ł.
+**Pilot:** …? Słucham?
+**Sinclair:** …Mówi, żeby pan mówił szybko…
+**Ryōshū:** Sin… R. W.
+**Sinclair:** Haa… Albo… że rozwali panu łeb…
+**Pilot:** …!
+**Pilot:** Dzięki za objaśnienie… Jakoś… od razu mi lżej…
+**Pilot:** Bo przed chwilą zupełnie jakbym słyszał panią dyrektor działu LCCB.
+**Gregor:** Musieli cię tam nieźle musztrować…
+**Ryōshū:** Hm…
+**Pilot:** No więc…
+**Pilot:** Sporo czasu zajęło nam ustalenie, gdzie dokładnie jest filia Lobotomy ze Złotą Gałęzią…
+**Pilot:** Ja i moi koledzy byliśmy z tych skrupulatnych, ale…
+**Pilot:** i tak w końcu wpadliśmy w łapy tym zbójom z Piratów Dwóch Haków, co trzęsą Zaułkami U Corp.! Proszę sobie wyobrazić!
+**Porywacz** (*Piraci Dwóch Haków*): Mówię ci, za taką cenę to prawie za darmo!
+**Pilot:** Co? Przecież to się w głowie nie mieści! Jak tran nie wiadomo nawet z jakiego wieloryba może tyle kosztować?!
+**Rodion:** Chwila…! To wyście ich otwarcie wkurzyli?
+**Pilot:** No bo oni nas otwarcie próbowali orżnąć, proszę pani!
+**Gregor:** No… jak na cenę informacji, to chyba drobiazg…
+**Pilot:** N-no, w każdym razie…
+**Pilot:** Po gruntownych poszukiwaniach nasz zespół Before ustalił, gdzie na Wielkim Jeziorze jest filia Lobotomy ze Złotą Gałęzią.
+**Faust:** Czy Złota Gałąź była na miejscu, cała?
+**Pilot:** Tak jest. Widziałem nawet to słynne światło… co to niby oślepia, a jednak nie aż tak bardzo.
+**Pilot:** Dopiero jak zobaczyłem na własne oczy, zrozumiałem, o co w tym chodzi.
+**Pilot:** Z głębi statku-filii Lobotomy sączył się taki piękny, mieniący się blask Złotej Gałęzi.
+**Pilot:** Skończyliśmy obserwację, przetarliśmy przejście, zostało tylko spisać raport i wracać.
+**Pilot:** A! Zadaniem naszego zespołu Before jest rozpoznanie wstępne: sprawdzić, czy Złota Gałąź naprawdę jest tam, gdzie ma być.
+**Pilot:** Przy okazji można trafić na Anomalie, które zostały w filii, i podobno sporo zespołów poszło do piachu w komplecie.
+**Pilot:** Uznaliśmy, że operacja zakończyła się sukcesem, i już mieliśmy wracać, kiedy…
+**Gregor:** Dopadli was ci piraci…
+**Pilot:** Szefowa Haru, która dowodziła na miejscu, mówiła, że w terenie takie napady wrogich ugrupowań to chleb powszedni.
+**Pilot:** Ale…
+**Smee** (*Piraci Dwóch Haków*): Mnie tam… mało obchodzi, co porabiacie w tym upiornym miejscu…
+**Smee:** Ale ten pan był bardzo ciekaw… więc przyszliśmy razem. Nie macie nic przeciwko?
+Na twarzy opowiadającego Pilota po raz pierwszy dostrzegłem strach.
+**Pilot:** Wtedy usłyszałem, jak szefowej broń wypada z ręki…
+**Pilot:** Nasza szefowa… w terenie to naprawdę szanowana osoba…
+**Pilot:** Nie zna słowa “poddać się”… twarda kobieta… a jednak…
+**Pilot:** Odwróciłem się, spojrzałem jej w twarz… a tam…
+**Pilot:** Była… sama bezsilność.
+**Faust:** I zapewne coś wtedy powiedziała?
+**Pilot:** …“Misja nieudana”. Tak powiedziała, słowo w słowo.
+**Rodion:** …Kogo ona tam zobaczyła, że tak zareagowała?
+**Pilot:** …“Tu nie powinno być nikogo z kadry Środkowego Palca”. Tak powiedziała.
+**Faust:** …Hm.
+**Ryōshū:** …!
+**Rodion:** Pewnie miał wielki, zamaszyście wymalowany tatuaż? I ten tatuaż świecił na fioletowo?
+**Pilot:** S-skąd pani wie? Pierwsze, co rzuciło mi się w oczy, to ten… tatuaż w jakiś niepojęty wzór… świecący na fioletowo.
+**Pilot:** A jednak… a jednak myślałem, że może mamy jakieś szanse…
+**Pilot:** Nasza Trójka ma dobre wyniki i sporo ludzi z najwyższej półki…
+**Ryōshū:** Akurat.
+**Pilot:** …Dalej pamiętam jak przez mgłę…
+**Pilot:** Jak się ocknąłem, leżałem policzkiem na podłodze…
+**Pilot:** Najpierw myślałem, że nic nie słyszę… Jak blisko wybuchnie bomba, to w uszach dzwoni, nie? Myślałem, że mi pękły bębenki.
+**Pilot:** …Ale szybko zrozumiałem, że to wrzaski i krzyki moich kolegów z zespołu, zlane w jeden nieprzerwany dźwięk.
+**Sinclair:** Ugh…
+**Pilot:** Jak już zacząłem je rozróżniać, zorientowałem się, że na samym dnie tych dźwięków jest jakiś… pogłos.
+**Pilot:** Jakby dudnił gdzieś z daleka od filii… dziwaczny, upiorny pogłos…
+**Ishmael:** …Upiorny pogłos?
+**Pilot:** Tak, proszę pani. Jak odgłos wybuchu. Aha, i chyba nie tylko ja go wychwyciłem.
+**Pilot:** Ci piraci też… nagle się zaniepokoili, jakby coś było nie tak.
+**Pilot:** Nawet ten, na którego mówili Starszy Brat ze “Środkowego Palca”, chyba się zmieszał.
+**Rodion:** …Starszy Brat? Na pewno dobrze słyszałeś? Czyli ta zastępczyni kapitana piratów jednak nie przechwalała się na pusto.
+**Pilot:** Tak jest, na pewno tak mówili. Starszy Brat.
+**Ryōshū:** Khe… khe-khe… Ha! Ciekawe, czy te mordy dalej takie same.
+**Starszy Brat** (*Środkowy Palec*): Bierzemy tylko tych, za których coś dostaniemy, i wracamy.
+**Starszy Brat:** To jedna z Pięciu Klęsk. Musimy się stąd zabrać, zanim tu dotrze, jeśli chcemy żyć.
+**Pilot:** I jeszcze jedno… pamiętam szefową.
+**Pilot:** Tuż zanim straciłem przytomność… szefowa…
+**Pilot:** przypięła mi na piersi swoją plakietkę… kiedy piraci nie patrzyli…
+**Pilot:** Wtedy nie rozumiałem, po co. Ale teraz, jak o tym myślę…
+**Pilot:** Chciała podbić cenę za mnie, najmłodszego… żeby, jak mnie znajdą, było choć trochę większe szanse, że zostawią mnie przy życiu…
+**Gregor:** Podsumujmy… Wszyscy z LCCB byli ranni albo nieprzytomni…
+**Heathcliff:** Do tego wtrącił się Środkowy Palec, którego nie było w planach… a na dokładkę zwaliło się jeszcze nie wiadomo co, czego nawet tamci się bali…
+**Faust:** Panie Pilocie, czy mógłby pan przekazać nam współrzędne filii?
+**Pilot:** O-oczywiście.
+Pilot wyciągnął kartkę złożoną w maleńką, wymiętą kostkę.
+**Pilot:** Spisałem wszystko co do joty. Schowałem ją dość sprytnie, żeby tamci nie znaleźli, i naprawdę się cieszę, że mogę ją państwu oddać choćby tak.
+**Faust:** …
+**Ishmael:** Chwileczkę.
+**Ishmael:** Ta “Klęska”. Nie miała jakichś innych cech szczególnych?
+**Ishmael:** Na pewno miała.
+**Pilot:** …Biała…
+**Pilot:** Na pewno biała… Ale taka biel, jakiej w życiu nie widziałem, niby biała, a niby nie… Pamiętam tylko, że było ogromne i blade… I ten… drżący dźwięk… Na pewno gdzieś go już słyszałem…
+**Pilot:** A! Jest przecież ta Osobliwość U Corp.! Brzmiało podobnie jak kamertony, kiedy się zlewają.
+**Ishmael:** …Tak… już blisko…
+**Pilot:** Ja też płynę z państwem!
+**Pilot:** Może się przydam jako przewodnik po filii!
+**Faust:** Wspólna operacja z LCCB była istotnie w planach.
+**Faust:** Dante, co pan postanowi?
+**Dante:** …
+**Dante:** Podziękuj mu, ale powiedz, że odmawiam.
+**Dante:** Ludzie, którzy z nami jeżdżą… jakoś zawsze źle kończą.
+**Ryōshū:** …P. Z.
+**Heathcliff:** To my ci uratowaliśmy życie, młody! Dziękuj, migiem.
+**Pilot:** Eee… dziękuję…?
+**Faust:** Panie Pilocie, proszę zaczekać na przybycie zespołu LCCA, a potem wrócić do centrali i złożyć raport.
+**Pilot:** Ach… czyli zdecydowali, że nie idziemy razem…
+**Pilot:** Faktycznie, jak mówili, słychać tylko tykanie zegara…
+**Outis:** Wielkoduszny Kierownik raczył osobiście podziękować ci za dobre chęci. Zapamiętaj sobie tę łaskę na drogę powrotną.
+**Pilot:** Rozumiem…
+**Pilot:** T-to… niech państwo na siebie uważają.
+**Ishmael:** No to mam, co chciałam.
+**Rodion:** …Ech.
+Pierwsza za drzwi wyszła Ishmael.
+**Gregor:** Eee… no… dopiero co się poznaliśmy, a już się rozstajemy.
+**Gregor:** Pozdrów od nas Saude.
+**Sinclair:** …I proszę jej powiedzieć, że jestem jej bardzo wdzięczny za tamto…
+**Sinclair:** Bo wtedy… nie zdołałem jej nawet tego powiedzieć.
+**Pilot:** Na pewno… powiem.
+**Yi Sang:** Panie Pilocie. Mimo wszystko wytrwał pan dzielnie.
+**Rodion:** Och… Yi Sang~ Jakie miłe zakończenie~
+**Yi Sang:** Zdało mi się, że ktoś winien był te słowa wypowiedzieć.
+**Pilot:** …
+**Pilot:** Khh… khhyp…
+**Pilot:** Tęsknię za moimi z zespołu…
+**Pilot:** Wszyscy tak o mnie dbali, bo byłem najmłodszy…
+**Sinclair:** …
+**Pilot:** Może… w filii przeżył ktoś z naszych…
+Łzy, które od dłuższej chwili wzbierały w oczach pana Pilota, w końcu się przelały i zaczęły kapać na podłogę.
+**Yi Sang:** …Uratujemy ich, przyrzekam.
+**Sinclair:** Tak, na pewno.
+**Sinclair:** …Tym razem na pewno.
+**Ishmael:** …
+**Faust:** Sprawdziłam zmienne współrzędne filii Lobotomy, które przekazał nam pan Pilot.
+**Dante:** Co to właściwie są te zmienne współrzędne?
+**Faust:** Duże statki, takie jak filia Lobotomy, której szukamy, czy Port Marlina, dostają od U Corp. w postaci zaszyfrowanej część zasad Wielkiego Jeziora.
+**Faust:** Ponieważ U Corp. gromadzi wszystkie informacje o zasadach Wielkiego Jeziora w obrębie Gniazda i ściśle je kontroluje, za każdą trzeba płacić w taki czy inny sposób.
+**Faust:** Na podstawie tych cząstkowych informacji statki wyliczają, gdzie i kiedy muszą się znajdować, żeby zasady jeziora im nie zagrażały, i zapisują to w ustandaryzowanej postaci jako zmienne współrzędne.
+**Faust:** Statki-porty, które muszą ściągać jak najwięcej klientów, rozsyłają takie współrzędne innym jednostkom na bieżąco… ale jednostki zamknięte, którym to niepotrzebne, jak dawne filie L Corp., trzymają je w tajemnicy.
+**Rodion:** Czyli… filia Lobotomy to taki statek ze skarbem, więc jej współrzędne na pewno chodzą pod stołem za grube pieniądze?
+**Faust:** Celne przypuszczenie.
+**Faust:** Co więcej, zmienne współrzędne w odróżnieniu od zwykłych to bardzo długi zaszyfrowany kod.
+**Faust:** Dlatego statki pływające po jeziorze, żeby dotrzeć do obiektów na jego wodach, zwykle wprowadzają ich zmienne współrzędne. Mają też funkcję automatycznego wyznaczania kursu, która co jakiś czas sprawdza aktualne położenie celu.
+**Hong Lu:** Ojej~ Trudne to słowa, ale chodzi o to, że jak wpiszemy tu informacje od pana Pilota, to jakoś dopłyniemy do filii Lobotomy?
+**Ishmael:** …Tyle że za Wielkim Jeziorem U Corp., na Peryferiach, na nic się to nie zda.
+**Faust:** Właśnie. Ale filia Lobotomy jest na terenie U Corp., więc mając te zmienne współrzędne, odczytamy wzorzec jej kursu i dopłyniemy.
+**Dante:** Dobra. To ruszajmy, i to szybko.
+Yi Sang i Sinclair kiwnęli głowami z determinacją, a pozostali Grzesznicy przytaknęli i przyspieszyli kroku.
+**Ishmael:** …
+Nie widziałem tego wyraźnie…
+ale chyba Ishmael też kiwnęła głową.
 
 ### Etap 5-15 · Lody
 
-*Miejsce: Portowiec Marlin U Corp.*
+*Miejsce: Port Marlina, U Corp.*
 
-> Pilot przekazał nam zmienne współrzędne filii Lobotomy Corp., w której po raz ostatni widziano Złotą Gałąź. Choć próbował nadrabiać miną, w końcu zalał się łzami. Z całego serca chciałem wierzyć, że na miejscu zastaniemy jeszcze żywych ocalałych.
+> Pilot przekazał nam zmienne współrzędne filii Lobotomy, gdzie ostatnio widziano Złotą Gałąź. Mówił jak gdyby nigdy nic, aż w końcu się rozpłakał. Z całego serca chciałem wierzyć, że w filii Lobotomy, do której płyniemy, ktoś jeszcze przeżył.
 
 *— Przed walką —*
 
-We made our way past the mountains of shipping containers and back to where we first docked...
+Minęliśmy sterty kontenerów i wróciliśmy tam, gdzie zeszliśmy na ląd…
 
-#### U Corp.'s Marlin Portship
+#### Port Marlina, U Corp.
 
-I saw Vergilius and Charon on a bench, watching us approach. The latter of the two was clearly suffering from crushing boredom.
-**Charon:** Charon ate ice cream. It was cold but disappeared fast.
-**Don Quixote:** D-did it not have the putrid scent of the sea?
-**Charon:** Putrid? Charon doesn't know what that means.
-**Don Quixote:** 'Tis... a flavor not unlike licking a fish...
-**Charon:** Blonde girl licks fish? Funny tastes. Charon, shudder shudder.
-**Vergilius:** Something's happened, by the looks on your faces.
-**Vergilius:** Explain.
-**Don Quixote:** Allow me to explain...! Upon our arrival at the promised location—
-**Vergilius:** ... That is none of my concern. I only want to know what intel you have learned. And make it short.
-**Ishmael:** We know where the Golden Bough is. It's in a Lobotomy Corp. Branch in the middle of the Great Lake.
-**Vergilius:** ... Of course it's in a Lobotomy Corp. Branch. Did you learn anything else?
-**Faust:** We obtained its variable coordinates.
-**Rodion:** I know what you're about to say... "That's it? That's all you got?" or something... But just listen to the trouble we went through to...
-**Vergilius:** No, that's good enough. Almost makes me want to applaud you all.
-**Rodion:** Oh my?
-**Outis:** Vergilius, there was...
-**Vergilius:** Ah, I know exactly what you're about to tell me.
-**Vergilius:** I will deal with it. Stay out of this.
-**Ishmael:** …….
-**Vergilius:** You look impatient, Ishmael.
-**Vergilius:** I see that our earlier... 'consultation' did not ease your anxiety.
-**Ishmael:** Of course not. I don't even know what's happening with my mission. We're wading blindly through a misty sea...
-**Ishmael:** Yet here we are, shoving our noses in everything, everywhere. It's driving me up the wall.
-**Vergilius:** Hah, relax. You must know that no path is ever direct in the Great Lake. I did not expect this much lack of patience from someone who spent most of her life here.
-**Vergilius:** Can I assume the mess you've left the manager's shoulder in... is also a consequence of your impatience?
-**Ishmael:** That’s…
-**Vergilius:** Well... Clearly, an unintentional mistake. If it wasn't, you wouldn't be sitting before me with your throat intact.
-**Faust:** …….
-**Vergilius:** Why do you fail to look further, Ishmael? By now, you must have realized what awaits you at the end of this journey.
-**Vergilius:** That 'contract clause' you're so impatient about... is bound to make an appearance as long as you follow the manager's peculiar misadventures.
-**Vergilius:** Your combative attitude against the manager will only delay that inevitability.
-**Ishmael:** It happened four times. That's not a very big sample.
-**Vergilius:** Well... I'm good at reading how these things usually flow.
-**Ishmael:** ...!
-**Ishmael:** ... If you're so sure about it... then fine. I won't let frustration get the better of me. I won't step out of line... not any more than necessary.
-**Faust:** Ishmael, what happened... happened. You will still have to write up a form explaining your actions and the circumstances surrounding them.
-**Ishmael:** Gladly.
-**Ishmael:** As long as the guide is right.
-**Yi Sang:** H-have you brought us any ice cream, by any...
-**Vergilius:** …….
-**Yi Sang:** Bother not... I was merely curious of the famed ice cream of Marlin port... I shall board the busboat posthaste...
-**Rodion:** I appreciate the effort, Yi Sang~
-**Yi Sang:** Your appreciation is more than enough...
-**Dante:** He's not going to answer me anyway, but... What were you two up to?
-**Faust:** Dante is asking a meaningless question.
-**Vergilius:** Don't let them rub off on you, Dante. What, was I actually supposed to bring a tub of Whale ice cream for everyone?
+Z daleka zobaczyłem Vergiliusa i Charon na ławce; Charon czekała na nas z miną kogoś, kto umiera z nudów.
+**Charon:** Charon zjadła lody. Zimne, ale szybko znikły.
+**Don Quixote:** N-nie były zalatujące rybą?
+**Charon:** Zalatujące? Charon nie zna takiego słowa.
+**Don Quixote:** No… jakbyś, rzekłabym, lizała rybę…
+**Charon:** Żółta liże ryby? Taki gust? Charon, brrr.
+**Vergilius:** Wszyscy macie miny jak na pogrzebie.
+**Vergilius:** Co się stało?
+**Don Quixote:** Ano, rzecz miała się tak…! Przybyliśmy na umówione miejsce, a tam…!
+**Vergilius:** …Takie rzeczy mnie nie interesują. Streść, jakie informacje zdobyliście. Od najważniejszego.
+**Ishmael:** Wiemy, gdzie jest Złota Gałąź. W filii Lobotomy na samym środku Wielkiego Jeziora.
+**Vergilius:** …Oczywiście, że tkwi w filii. To wszystko?
+**Faust:** Zdobyliśmy zmienne współrzędne.
+**Rodion:** No, ty pewnie powiesz, że to tylko jakieś współrzędne… ale gdybyś posłuchał, ile się nacierpieliśmy…
+**Vergilius:** Nie, to w zupełności wystarczy. Mam nawet ochotę was pochwalić.
+**Rodion:** Ojejku?
+**Outis:** A poza tym…
+**Vergilius:** Ach, doskonale widzę, co chcesz powiedzieć.
+**Vergilius:** Sam się tym zajmę. Nie mieszaj się.
+**Ishmael:** …
+**Vergilius:** Wyglądasz na mocno zniecierpliwioną, Ishmael.
+**Vergilius:** Najwyraźniej… nasza ówczesna “rozmowa” nie pozwoliła ci się uspokoić?
+**Ishmael:** Oczywiście, że nie. Nie mam pojęcia, co z chwili na chwilę dzieje się z moim celem, z moją misją…
+**Ishmael:** a mam tylko patrzeć, jak zajmujemy się po drodze tym i tamtym? Można oszaleć.
+**Vergilius:** Ha, spokojnie. To Wielkie Jezioro, z którym spędziłaś życie, jest tak urządzone, że do każdego celu trzeba płynąć okrężną drogą. Jak na kogoś, kto to przeżył, brak ci cierpliwości.
+**Vergilius:** Czy to, w jakim stanie jest bark Kierownika, to także dzieło twojego nerwowego charakteru?
+**Ishmael:** To…
+**Vergilius:** No… widzę, że nie było to zamierzone. Gdyby było, nie siedziałabyś przede mną w postaci, która oddycha.
+**Faust:** …
+**Vergilius:** Czemu nie potrafisz pomyśleć dalej, Ishmael? Po wynikach dotychczasowych wypraw mogłabyś się już tego domyślić.
+**Vergilius:** Ten “warunek umowy”, przez który nie możesz usiedzieć w miejscu. Że prędzej czy później musi się pojawić, jeśli będziesz podążać za tą wyprawą, którą prowadzi Kierownik.
+**Vergilius:** Ciągłe stawanie okoniem wobec Kierownika tylko spowalnia tę wyprawę.
+**Ishmael:** Mam być pewna na podstawie raptem czterech razy?
+**Vergilius:** Cóż… ja dobrze widzę, w którą stronę płyną takie rzeczy.
+**Ishmael:** …!
+**Ishmael:** …Skoro pan tak mówi, dobrze. Nie będę się wyrywać przed szereg bardziej, niż trzeba, tylko dlatego, że mnie to frustruje.
+**Faust:** Dodam, że skoro zdarzenie bądź co bądź miało miejsce… należałoby przynajmniej sporządzić notatkę wyjaśniającą okoliczności.
+**Ishmael:** Proszę bardzo, ile tylko trzeba.
+**Ishmael:** O ile przewodnik ma rację.
+**Yi Sang:** C-czy aby… lody…
+**Vergilius:** …
+**Yi Sang:** Nie… ponoć to specjał tego portu, więc byłem ciekaw… Pokornie wsiądę…
+**Rodion:** Yi Sang, ciężko ci pod każdym względem, co?~
+**Yi Sang:** Wystarczy, że ktoś to dostrzega…
+**Dante:** Jak zapytam, co tu robili, to i tak… nie odpowie, co?
+**Faust:** Dante pyta o coś, o co pytać nie ma sensu.
+**Vergilius:** Udzieliło się to panu od nich? No proszę, może rzeczywiście trzeba było przynieść wszystkim lody z wieloryba.
 
 ### Etap 5-16 · Piraci
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Kierując się zmiennymi współrzędnymi od Pilota, płyniemy ku filii Lobotomy Corp. gdzieś na wodach Jeziora. Ishmael z napięciem na twarzy co chwilę spogląda przez lunetę.
+> Kierując się zmiennymi współrzędnymi od Pilota, musimy dotrzeć do filii Lobotomy, która jest gdzieś na jeziorze. Ishmael z niepokojem raz po raz zerka przez lunetę.
 
 *— Przed walką —*
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Gregor:** So uh, Ishmael... This Lobotomy Corp. Branch is still a ways away. Why don't you rest up for a bit while you can? That's what we always do, anyway.
-**Gregor:** Or at least let me take the next shift. I've done my fair share of night... yawn... watches.
-Gregor's yawn betrayed his confidence. Ishmael didn't care—she wasn't going to move from her station anyway.
-**Ishmael:** ......
-Ishmael looked like she was waiting for something to happen. Or maybe she was deathly afraid of something...
-She did not, not even for a second, leave the telescope(courtesy of Rain, most likely) installed on the modified Mephistopheles.
-**Outis:** That's a good attitude, swabbie. It has been my long-held belief that letting your guard down is to let your comrades down.
-I asked Outis her thoughts out of curiosity, but she simply replied that Vergilius had already acted upon the matter. If the Executive Manager would not take action, then that was that.
-She also explained that while she would not hesitate to clash with Ishmael again should the need arise, she would not continue this pointless tussle that only lowered the team's morale.
-**Gregor:** Hmm... But we're in the middle of a Lake...
-**Gregor:** And as long as we stick to the, uh, the laws of the Great Lake, I don't see us getting—
-**Ishmael:** ...!
-**Ishmael:** There, ahead...
+**Gregor:** Słuchaj, Ishmael… do filii Lobotomy jeszcze kawał drogi, może lepiej się zdrzemnij, jak zwykle?
+**Gregor:** Albo ja cię zmienię. Do nocnej warty mam, uaaa… smykałkę.
+Jak na tak pewną siebie deklarację, ziewnięcie trochę psuło efekt, ale Ishmael nie zwróciła na to uwagi i nie ruszyła się z miejsca.
+**Ishmael:** …
+Jak ktoś, kto bez przerwy czegoś się boi albo na coś czeka…
+nie odchodziła ani na chwilę od lunety zamontowanej na przerobionym Mephistophelesie (zapewne pomysł Rain).
+**Outis:** Dobra postawa, foko. Zawiedziona czujność to upadek oddziału. Nigdy nie zaniedbywać czujności - to od dawna moja dewiza.
+Rozmawiałem z Outis, ciekaw, co myśli, ale odparła, że Vergilius już się tym zajął, a skoro Kierownik nie zamierza nic więcej robić, ona po prostu to przyjmuje.
+Dodała, że jeśli znów dojdzie do starcia, nie będzie się hamować, ale gdy nie ma potrzeby, nie zamierza toczyć przepychanek, które tylko psują wszystkim morale.
+**Dante:** Z Outis… chyba mogę odetchnąć.
+**Gregor:** Hmm… ale jesteśmy na statku…
+**Gregor:** Jak tylko się trzymamy, no, tych zasad Wielkiego Jeziora, jak wcześniej, to nikt nas tu nagle nie napadnie…
+**Ishmael:** …!
+**Ishmael:** Przed nami…
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-Ishmael suddenly got up and hurried into the cabins as though she noticed something through the telescope.
-**Gregor:** —attacked by anything. My bad.
-**Charon:** Time to drift again, redhead?
-**Ishmael:** It's too late to change course. That trick won't help us here.
-**Ishmael:** They went through the trouble of hiding themselves in an artificial fog of war... We're obviously their target.
-**Vergilius:** It's a matter of time before they catch up with this ship, now that they know our location.
-**Vergilius:** Deal with them as you will.
-**Ishmael:** Manager, permit us to board their ship.
-**Dante:** Are you sure that boarding their ship is the best course of action if we want to save our ship?
-**Ishmael:** According to my experience, yes.
-**Dante:** ... Okay. I'll leave it to you, then.
-**Ishmael:** ... I hope you'll continue to make wise choices like that.
-I sighed with relief, as she seemed to be going along with me for now...
-With that, I took a few steps behind the other Sinners and watched her.
-**Ishmael:** We'll hook their ship with harpoons, force them into a melee range! Somebody grab the helm and turn it on my signal!
-**Outis:** Hm. Then someone should be on standby, ready to shut the engine off at the right moment.
-**Outis:** Hey, you! Bring some extra rope. You! Wait for her signal inside the wheelhouse!
-Ishmael's explanations were rapid and confident. Outis nodded along affirmatively. The other Sinners were quick to follow their instructions.
-Watching Ishmael throw her razor-sharp harpoon toward the pirate ship... I started to feel... that something was off.
-There they were, the Sinners... working so well together like clockwork. But underneath all that, maybe all that mattered to them was... their own goals.
-I was wondering if all the times I've spent thinking, hoping, and contemplating about our futures together were... pointless. ... This thought lingered for a while in my head.
+Ishmael, jakby coś wyczuła z pokładu, z naglącą miną otworzyła z rozmachem drzwi kajuty i wpadła do środka.
+**Gregor:** …A jednak napadnie. No, wybaczcie, wykrakałem.
+**Charon:** Ruda, znowu pokażesz drift?
+**Ishmael:** Za późno na zmianę kursu. Tamten numer tu nie przejdzie.
+**Ishmael:** Ukrywali się celowo w mgle z generatora i nagle wyskoczyli… Czyli na pewno polują na nas.
+**Vergilius:** Skoro znają nasze położenie, dogonienie nas to kwestia czasu.
+**Vergilius:** Jak się z nimi rozprawić, zdecydujcie sami.
+**Ishmael:** Proszę pozwolić nam przejść na ich statek, Kierowniku.
+**Dante:** Twierdzisz, że to najlepszy sposób, żeby ocalić statek?
+**Ishmael:** Przynajmniej z mojego doświadczenia.
+**Dante:** …Dobra. Liczę na ciebie.
+**Ishmael:** …Oby pan dalej był taki rozsądny.
+Widząc, że wysłuchała mnie i zrobiła, jak mówię, odetchnąłem z ulgą…
+i cofnąłem się dwa, trzy kroki za plecy Grzeszników, patrząc w zamyśleniu na Ishmael.
+**Ishmael:** Wbijemy harpuny i przyciągniemy ich statek na siłę! Ktoś musi złapać ster i skręcić na mój znak!
+**Outis:** Hm. Silnik też trzeba będzie wyłączyć w odpowiednim momencie.
+**Outis:** Hej, ty tam! Przynieś zapasową linę! A ty idź do sterówki i czekaj!
+Patrzyłem na szybkie i pewne objaśnienia, na przytakującą Outis, na uwijających się Grzeszników.
+I patrząc, jak Ishmael ciska w stronę pirackiego statku harpun, który tak starannie naostrzyła, uświadomiłem sobie, że nie mogę pozbyć się wrażenia rozdźwięku.
+Wrażenia, że Grzesznicy, którzy wyglądają na tak zgranych, może tak naprawdę dbają tylko każde o swój cel.
+Po głowie bez przerwy krążyła mi myśl, czy te chwile, w których martwię się o naszą wspólną przyszłość i coś proponuję, nie idą na marne.
 
 ### Etap 5-17 · Piraci 2
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Na ogonie siedzieli nam Piraci Podwójnego Haka. Za radą Ishmael postanowiliśmy pierwsi wedrzeć się na ich pokład.
+> Ścigali nas Piraci Dwóch Haków. Za radą Ishmael postanowiliśmy pierwsi wejść na ich statek.
 
 *— Po walce —*
 
-#### The Twinhook Pirate Ship
+#### Statek Piratów Dwóch Haków
 
-**Panicked Pirate** (*Twinhook Pirates*): Ye crafty bastards, we were going to board yer ship first...!
-**Rodion:** We've got places to be, things to do~ Okay~?
-**Heathcliff:** Now, answer my question. Lie or flap your gums meaninglessly, and I'll tear the lips off your mugs.
-**Heathcliff:** Speak. Who sent you plonkers after us?
-**Panicked Pirate:** We can't let someone who dared to lay a finger on our first mate leave in one piece.
-**Panicked Pirate:** Yer very breath brings shame to our Syndicate! By Captain Hook's orders, ye won't leave here alive!
-**Heathcliff:** Heh, ain't that bloody marvelous. I like seeing a good camaraderie.
-**Heathcliff:** ... So what'd I say about flapping your gums meaninglessly?
-**Panicked Pirate:** Khaha! Think yer threats'll rattle us? We're no tenderfoots, ye stupid sons of bachelors!
-**Rodion:** What a clingy bunch... We spared their first mate's life, and this is the thanks we get?
-**Sinclair:** You think this is what Smee meant? That we'll regret it if we...
-**Ishmael:** No.
-**Ishmael:** Your juvenile whining... That's not from shame.
-**Panicked Pirate:** Huh?
-**Ishmael:** When all of your mates lay dead, consumed, manipulated and led into a meat grinder by a collective insanity of a madwoman... when you are left in that endless void where the only sound is the beating of your heart...
-**Panicked Pirate:** W-wait...
-**Ishmael:** And when you realize that... your heart continues to beat because it's still desperately, pathetically clinging onto life, despite all that...
-**Ishmael:** That's... When you'll feel true shame.
-**Panicked Pirate:** Wait, wait. Looking at the sorry state of yer boat, I can hazard ye have no clue what yer doin' out here...
-**Panicked Pirate:** Spare me and I'll tell ye what ye need to know. I'll even put in a good word to the bossman for ye.
-**Panicked Pirate:** Nothing to lose here eh, lass? You won't have anyone to put in a good... word!... If you kill me.
-**Ishmael:** ......
-**Panicked Pirate:** Haha...! Am I getting through to ye? Spare me, and ye just might sail out of this Lake with yer—
-**Ishmael:** ... Haah. I'm tired of listening to these inane, meaningless pleas.
-**Ishmael:** That was the last one, right? Let's go back to our ship.
-The ship was still as death. Its sails fluttered a forlorn dance in the winds.
+**Spanikowany pirat** (*Piraci Dwóch Haków*): M-my mieliśmy wejść na wasz statek! Wy podłe gnoje…
+**Rodion:** Trochę nam się śpieszy~
+**Heathcliff:** Zamiast mielić ozorem, lepiej gadaj prawdę, dla własnego zdrowia.
+**Heathcliff:** Wyśpiewaj. Skąd jesteście?
+**Spanikowany pirat:** Nikt, kto tknął naszą zastępczynię kapitana, nie odpłynie stąd w jednym kawałku.
+**Spanikowany pirat:** To wstyd dla naszej bandy! Kapitan Hook kazał was nie oszczędzać!
+**Heathcliff:** Heh, piękna lojalność, nie ma co. Nawet mi się podoba.
+**Heathcliff:** …Ale kto ci kazał mielić ozorem?
+**Spanikowany pirat:** Cha! Myślisz, że takie groźby na nas podziałają? Wyglądamy ci na jakieś ciepłe kluchy?
+**Rodion:** Uparte są te typy… Darowaliśmy życie ich zastępczyni kapitana, a ci nawet nie podziękują…
+**Sinclair:** Smee… o to jej chodziło? Że jak ją tkniemy, to będzie źle…
+**Ishmael:** Nie.
+**Ishmael:** Wstyd… to nie jest coś, co się czuje… przy takich drobiazgach.
+**Spanikowany pirat:** Co?
+**Ishmael:** Kiedy wszyscy, z którymi płynęłaś, giną psią śmiercią, porwani obłąkańczym podżeganiem… a jedyny dźwięk, jaki słyszysz… to bicie twojego serca, które jedno zostało.
+**Spanikowany pirat:** Za… zaczekaj.
+**Ishmael:** I kiedy pojmujesz, że nawet w tym całym nędznym położeniu… to serce bije, bo chce przeżyć…
+**Ishmael:** Wtedy się go czuje. Wstyd.
+**Spanikowany pirat:** Czekaj no. Jak patrzę na wasz statek, to chyba naprawdę nic nie wiecie…
+**Spanikowany pirat:** Jak mnie oszczędzisz, wszystko wam powiem. I wstawię się za wami u szefa.
+**Spanikowany pirat:** Nie wyjdziecie na tym stratnie, nie? Jak i mnie zabijecie, to szef może… opacznie! to zrozumieć.
+**Ishmael:** …
+**Spanikowany pirat:** Ha, ha…! No nie? Kusi, co? Jak tak zrobicie, to może cudem wydostaniecie się z jeziora…
+**Ishmael:** …Haa, aż żałosne jest wysłuchiwać po kolei tych pustych, oczywistych gadek.
+**Ishmael:** To był ostatni, tak? Możemy wracać na statek.
+…Na statku, na którym nie został nikt, łopotały już tylko żagle.
 
 ### Etap 5-18 · Fale
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Odparliśmy piratów, lecz niepokój nie ustępuje. Pozostaje nam płynąć dalej, bacznie przestrzegając praw Wielkiego Jeziora…
+> Pokonaliśmy piratów, ale niesmak nie mija. Nie pozostaje nic innego, jak płynąć dalej, pamiętając o zasadach jeziora…
 
 *— Przed walką —*
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Dante:** So something's been bothering me...
-**Dante:** Wasn't it weird how they all seemed so... certain?
-**Dante:** That if we kept going this way, we'd run into some other huge disaster?
-**Meursault:** It is nothing of note, manager. It is but a byproduct of their firm belief in their advantage over us.
-**Meursault:** I have observed an oddity, however. They had installed numerous spikes on the lower side of their ship's hull.
-**Outis:** Are they not for ramming into other vessels? I have heard that such tactics were occasionally used in naval combat.
-**Meursault:** They were installed far too low in the water to be useful as a means of ramming another ship. It can be extrapolated from the metal's level of corrosion that the spikes, concentrated on the keel of the boat, have been installed recently.
-**Outis:** How did you see the keel of the boat...?
-**Meursault:** The water was clearer up close than it appeared from a distance.
-**Hong Lu:** Mm~ Maybe they were trying to stop something from climbing up to the ship?
-**Gregor:** Can't imagine that any fish would swim blindly into the keel of a boat. They're not birds crashing into windows.
-**Rodion:** Maybe it was nothing~ Y'know how superstitious pirates can be. What if it's like a good luck charm?
-**Gregor:** Mmh... Maybe we should've let Assistant Manager Pilot tag along.
-**Gregor:** Know anything about this, Frau Faust?
-**Faust:** No pertinent information has been updated.
-**Faust:** The most we could do is to ensure that we do not violate any laws of the Great Lake.
-Thus continued our journey to the Lobotomy Corp. Branch with the variable coordinates Pilot gave us...
-... Paranoia of the unknown weighing heavily on our shoulders.
-After an indeterminate amount of time...
+**Dante:** Coś mi nie daje spokoju…
+**Dante:** Ci piraci… nie byli jacyś dziwnie pewni swego?
+**Dante:** Że jak tak dalej popłyniemy, to na pewno wpakujemy się w niebezpieczeństwo…
+**Meursault:** Nic godnego uwagi, Kierowniku. Byli głęboko przekonani o własnej przewadze.
+**Meursault:** Bardziej osobliwe było to, że w spód ich kadłuba wbito mnóstwo ostrych przedmiotów.
+**Outis:** Czy to nie na wypadek zderzenia statków? Słyszałam, że w bliskim boju na wodzie zdarza się to nierzadko.
+**Meursault:** Jak na taran, były zbyt skupione na samym dnie. Sądząc po stopniu korozji, zamontowano je niedawno.
+**Outis:** Widziałeś dno statku…?
+**Meursault:** Z bliska woda była przejrzysta. Było widać.
+**Hong Lu:** Hmm~ Może chcieli powstrzymać coś, co próbuje wejść od spodu?
+**Gregor:** Jakoś nie wyobrażam sobie ryby, co szarżuje na dno statku. To nie wróbel, co się rozbija o szybę.
+**Rodion:** Może to nic takiego~ Podobno piraci są strasznie przesądni. Może to taka ozdoba?
+**Gregor:** Hmm… może jednak trzeba było zabrać tego Pilota, zastępcę kierownika?
+**Gregor:** Faust, wiesz coś o tym?
+**Faust:** Informacje na ten temat nie zostały jeszcze zaktualizowane.
+**Faust:** Najlepiej chyba płynąć dalej, pilnie przestrzegając zasad jeziora.
+I tak, zabierając ze sobą na pokład niepokój, którego nie umieliśmy się pozbyć…
+wyruszyliśmy w rejs według zmiennych współrzędnych od Pilota, które miały nas doprowadzić do filii Lobotomy.
+Jakiś czas później…
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Faust:** ... Outis, we will have to steer the ship portside.
-**Outis:** ... What?
-Outis, who was looking out ahead from the bow of the ship, whipped around. Whatever Faust said seemed to have hit her unexpectedly.
-**Outis:** Hey. It hasn't been an hour since you told us that we'll have to cross this zone in a straight line.
-**Faust:** We are falling short of our target speed. At our current rate, we will be struck by the next zone's Waves as soon as we exit here.
-**Outis:** Is that the damned law of this zone?
-**Faust:** Indeed.
-**Faust:** Though our encounter with the pirates was rapidly resolved, we still fell behind schedule. The variable coordinates now points to a different route.
-**Outis:** ... How much time are we going to have to waste here?
-**Faust:** According to the variable coordinates... the necessary roundabout path will cost us three more days.
-**Outis:** ... Huh.
-Outis bit her lip with discontent before suddenly turning in my direction.
-**Outis:** Executive Manager, I have a genius plan. A plan that will not only accelerate this operation but also increase the chances of securing and rescuing the lives of the LCCB Agents.
-**Outis:** If we were to waste three more days at sea, there is very little guarantee for their well-being.
-**Dante:** Well... What's the plan?
-**Outis:** ... We keep going forward.
-With that, Outis slowly raised the acceleration lever.
+**Faust:** …Outis, chyba trzeba będzie odbić sterem na lewą burtę.
+**Outis:** …Co?
+Outis, która stała na dziobie i patrzyła przed siebie, odwróciła się gwałtownie, jakby usłyszała coś nie do wiary.
+**Outis:** Ej, czy kilkadziesiąt minut temu nie mówiłaś, że tę strefę trzeba przebyć szybko i w linii prostej?
+**Faust:** Nie osiągnęliśmy przewidywanej prędkości. Jeśli w tym tempie opuścimy tę strefę, trafimy na fale następnej.
+**Outis:** Taka jest cholerna zasada tej strefy?
+**Faust:** Owszem.
+**Faust:** Starcie z piratami skończyło się szybko, ale i tak straciliśmy czas. Wskazania zmiennych współrzędnych się zmieniły.
+**Outis:** …Ile jeszcze mamy tu gnić?
+**Faust:** Według wskazań… trzeba będzie płynąć okrężną trasą przez mniej więcej 3 dni.
+**Outis:** …Ha.
+Outis z niezadowoloną miną przygryzała wargi, aż nagle odwróciła się do mnie.
+**Outis:** Kierowniku, pozwolę sobie zaproponować znakomity plan, który nie tylko przyspieszy tę operację, ale też zwiększy szanse na ratunek i odzyskanie członków LCCB, na których tak panu zależało.
+**Outis:** Nie ma bowiem żadnej gwarancji, że po trzech dniach zwłoki będą jeszcze w dobrym zdrowiu.
+**Dante:** …Co zamierzasz?
+**Outis:** …Nie zawracać.
+To mówiąc, Outis powoli pchnęła w górę dźwignię przyspieszenia.
 **Faust:** …!
-**Ishmael:** What?
-**Vergilius:** ... Hm.
-**Ishmael:** Are you nuts? We'd be sailing right into the Waves, you know that?
-**Outis:** I know what the Waves are, swabbie. I'm not as ignorant of the Great Lake as you might think. You've had plenty of experience weathering and conquering Waves as well, haven't you?
-**Ishmael:** Yeah! But that's because they were unavoidable! Because we lacked enough information to take the roundabout path! I've never sailed knowingly into the Waves before.
-**Outis:** But you still prevailed, didn't you?
-**Ishmael:** .......
-**Outis:** And that was when you didn't have someone to bring you back. I say that this is well within our capabilities.
-**Outis:** Besides, there is the added benefit of accelerating our mission, and the higher possibility of rescue that the Executive Manager and a few underlings wanted.
-**Outis:** It was clear to me that you, Ishmael, weren't so happy with how slow our progress has been. What is it? Did you suddenly gain a yearning for a three-day sunbathing break?
-Instead of responding to Outis's sarcastic remark, Ishmael squinted in the direction the boat was speeding in.
-**Ishmael:** The tides… the odor… the speed… the color… that Lake over there is… the Blue Whirling Lake of Murk and Fish-Reek. I haven't suffered its Waves before, but I know many ships that have. Many of which are now lying at the bottom of that Lake.
-**Outis:** Fine. As long as we don't join them.
-**Sinclair:** W-what if we just went to take a quick look… And if we feel like it's too much for us, we can just go back the way we came from… Right?
-**Ishmael:** Go back the— There is no such thing… as going back in this Lake!
-**Faust:** Your decision, Dante?
-**Dante:** ... Let's try following Outis' plan.
-**Faust:** Understood. Crossing the zone's borders to the target Lake.
-**Ishmael:** You've got to be kidding me... Haah. Outis, you better be right...
-As soon as those words left Ishmael's mouth, there was a flash in the sky.
+**Ishmael:** Słucham?
+**Vergilius:** …Hm.
+**Ishmael:** Zwariowałaś? Wiesz, że idą fale, i chcesz w nie wpłynąć?
+**Outis:** Coś niecoś o falach słyszałam, foko. Myślałaś, że nie wiem? Ty też pewnie nieraz przeszłaś przez fale i wyszłaś z tego cało.
+**Ishmael:** No pewnie! Ale na tamte fale trafialiśmy, bo nie było wyjścia, bo brakowało nam informacji. Nigdy nie wpłynęłam w nie świadomie!
+**Outis:** Ale wyszłaś cało, prawda?
+**Ishmael:** …
+**Outis:** I to w czasach, kiedy nie miałaś tylu żyć co teraz. To znaczy, że spokojnie damy radę.
+**Outis:** W dodatku zyskujemy szybszą operację i większe szanse na ratunek, czego chcieli Kierownik i paru szeregowców.
+**Outis:** Ishmael, chyba nie bardzo ci się podobało, że się wleczemy. A może nagle zachciało ci się trzy dni schnąć na słońcu?
+Ishmael zamiast odpowiedzieć na tę kpinę, patrzyła, mrużąc oczy, w stronę, w którą pędził statek.
+**Ishmael:** Prąd… zapach… prędkość… barwa… “Wirujące, Mętne, Cuchnące Rybą Modre Jezioro”… Sama nie przeżyłam jego fal, ale wiem, że roztrzaskały wiele statków.
+**Outis:** Wystarczy, że my nie będziemy jednym z nich.
+**Sinclair:** Eee… a jakby co… jak się okaże, że to nie to, możemy przecież zawrócić. Prawda?
+**Ishmael:** Zawrócić…? Na tym jeziorze… nie ma czegoś takiego jak powrót tą samą drogą!
+**Faust:** Co robimy, Dante?
+**Dante:** …Spróbujmy tak, jak mówi Outis.
+**Faust:** Tak jest. Przekraczamy granicę strefy i płyniemy do wyznaczonego jeziora.
+**Ishmael:** Boże drogi… Haa, Outis. Lepiej, żebyś miała rację…
+Ledwie Ishmael to wymamrotała, niebo nagle rozbłysło.
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Dante:** Thunder...?
-**Hong Lu:** ... It's really starting to pour.
-**Ryōshū:** We're in the eye of the storm.
-**Dante:** Wait... But the sky was clear just moments ago! How could this...?
-**Ishmael:** The Waves are already here, manager.
+**Dante:** Grzmot…?
+**Hong Lu:** …Leje jak z cebra.
+**Ryōshū:** W samym ślepiu tajfunu jesteśmy.
+**Dante:** Tak… bez żadnej zapowiedzi wpłynęliśmy w tajfun…?
+**Ishmael:** Fale już nadeszły, Kierowniku.
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Vergilius:** ... Hm. That was an entertaining display.
-**Vergilius:** Charon, this seems like a good opportunity to test that function.
-**Charon:** Ok. Switching to Endure mode.
-That's when reality began to sink in.
-What had happened to, what happens to, and what will happen to everyone and everything that entered this Lake without preparation for what's to come.
+**Vergilius:** …Hm. Ciekawe widowisko.
+**Vergilius:** Charon, może pora wypróbować tę funkcję.
+**Charon:** Mhm, tryb przetrwania. Przełączam.
+Dopiero wtedy to do mnie dotarło.
+Jaki koniec spotkał, spotyka i spotka wszystko, co kiedykolwiek wpłynęło na to jezioro bez żadnego przygotowania.
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Dante:** What should… What do we do now, Ishmael?
-**Ishmael:** … There's this adage that every greenhorn sailor of the Great Lake hears before they set their first sail.
-**Ishmael:** 'There is but one thing you can count on if you find yourself in an unfamiliar Lake whose Waves are alien to you.'
-A colossal wave rises to its crest before us.
-**Ryōshū:** ... S.I.C. Ready your weapons if you want to delay the inevitable.
-**Ishmael:** 'It's not your sailing prowess, your far-seeing eyes of a pathfinder, or the unbreakable bond between you and your mates.'
-**Ishmael:** 'Many sailors fail to endure this trial and instead choose to become sacrifices to the depths of the Lake.'
-**Sinclair:** Huh? S-something's climbing onto our ship?!
-**Ishmael & Outis** (*Grzesznicy*): 'Trust nothing but your own resolve to hold steadfast in the face of terror, in the face of calamity.'
-**Ishmael:** 'Though the raging Lake may remain indifferent to the will of your meager existence.'
+**Dante:** Co my mamy… teraz zrobić, Ishmael?
+**Ishmael:** …Każdy żółtodziób, który pierwszy raz wypływa na Wielkie Jezioro, choć raz słyszał takie słowa.
+**Ishmael:** “Jeśli utkniesz na jeziorze, którego fal nie znasz, ufać możesz tylko jednemu.”
+A potem przed nami wyrasta olbrzymia fala.
+**Ryōshū:** C. N. Jak chcecie zdechnąć choć trochę później, lepiej wyjmijcie broń.
+**Ishmael:** “Nie twojej żeglarskiej wprawie… nie oku przewodnika, co widzi na tysiąc mil… nie lepkiej więzi między towarzyszami.”
+**Ishmael:** “Wielu tego nie wytrzymuje i wybiera złożenie samych siebie w ofierze dnu jeziora.”
+**Sinclair:** Co to? Co tu się wspina?
+**Ishmael & Outis** (*Grzesznicy*): “Ufaj tylko swojej woli, która pozwoli ci nie postradać zmysłów w żadnym chaosie i żadnej trwodze.”
+**Ishmael:** “Choć jezioro raczej nie ucichnie dla kogoś takiego jak ty.”
 
 *— Po walce —*
 
-**Yi Sang:** No words come to mind to rightly describe that... creature.
-**Ishmael:** The unfathomable entities inhabiting the depths of the Lakes are called 'Whales'. And those that emerge from them are called 'Mermaids'.
-**Ishmael:** That's the 'Whale of the Porous Hand'... I was... really hoping to avoid that one...
-**Dante:** Is that... one of the Whales they were talking about at U Corp.?
-**Sinclair:** Do Mermaids raid ships, too...? I read about them once as a child, but these don't look anything like how they did in the books...
-**Hong Lu:** Mermaids... I still remember the horrible bedtime stories my brother used to tell me about them…
-**Gregor:** So... they make perfumes outta these... things...?
-**Rodion:** Vergie... isn't this a good time for you to lend us a hand for once?
-**Gregor:** Really? That's the guy who practically spectated like a bystander when we got slaughtered back at K Corp. He didn't even blink.
-**Hong Lu:** Ah, he did wave at us, though! But I couldn't wave back because my wrists were getting snapped in half!
-**Vergilius:** Of course, I won't sit idly by as Mephistopheles sinks, if it ever comes to that. But...
-**Vergilius:** Know that I will take action only under a very particular set of circumstances.
-**Vergilius:** In which all of you are slaughtered, the enemies have crushed the manager's head and are about to tear the hands off that clock.
-**Dante:** Are... Are you serious right now...?
-**Vergilius:** Dante, I can't allow them to take the company's precious assets right before my eyes now, can I?
-**Vergilius:** So I'm afraid that you won't see me step in before every single one of you are dead.
-**Rodion:** Mr. Guide... Are you really as good as they say? Maybe the stories about you were just tall tales, y'know...
-**Don Quixote:** That's... no. Do not.
-**Heathcliff:** Uh, yeah. That's just— Not...
-Two previous victims of Vergilius interjected, albeit in hollow voices, to rebut Rodya's rather dangerous remark.
-**Vergilius:** So either take them out, welcome them aboard with open arms, or whatever. I'm leaving it up to all of you.
+**Yi Sang:** Nie pojmuję nawet, jakim mianem należałoby owo coś nazwać.
+**Ishmael:** Nieznane istoty, które żyją pod jeziorem… nazywa się “wielorybami”. A to, co z nich wychodzi, zalicza się do “syren”.
+**Ishmael:** “Wieloryb Dziurawej Dłoni”… Naprawdę… nie chciałam na niego trafić…
+**Dante:** To… jest wieloryb, o którym mówili w U Corp.?
+**Sinclair:** Syreny też… tak napadają na statki? I wyglądają zupełnie inaczej niż w książce, którą czytałem jako dziecko…
+**Hong Lu:** Syreny… Jak byłem mały, brat straszył mnie przed snem, że syreny są okropnie straszne…
+**Gregor:** Czyli… z czegoś takiego robią te perfumy czy co tam…?
+**Rodion:** Werg… tym razem może byś pomógł, co?
+**Gregor:** Zapomniałaś? W K Corp., jak nas rozgniatali na miazgę, nasz jegomość patrzył i nawet nie mrugnął.
+**Hong Lu:** A, czasem nawet nam machał z daleka. Tylko ja nie mogłem mu odmachać, bo akurat łamano mi nadgarstek.
+**Vergilius:** Rzecz jasna, nie będę też siedział z założonymi rękami, aż Mephistopheles pójdzie na dno. Ale…
+**Vergilius:** Wkroczę tylko w jednym momencie.
+**Vergilius:** Kiedy wszyscy zginiecie, a wrogowie rozbiją Kierownikowi głowę i będą już chcieli wyrwać z niej wskazówki.
+**Vergilius:** Przecież nie mogę pozwolić, żeby na moich oczach zabrano cenne zasoby firmy, prawda, Dante?
+**Vergilius:** Także, niestety, mojego wejścia na scenę doczekacie się dopiero po własnej śmierci.
+**Rodion:** Panie przewodniku… a może to gadanie, jaki z ciebie mistrz, jest trochę na wyrost…
+**Don Quixote:** Tego… lepiej nie mów.
+**Heathcliff:** Eee, to… nie…
+Dawne ofiary Vergiliusa zaprotestowały, na moment z pustym wzrokiem.
+**Vergilius:** Tak więc, czy zmieciecie ich do końca, czy przyjmiecie na pokład jako towarzyszy podróży - decydujcie sami.
 
 ### Etap 5-19 · Fale 2
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Aby zyskać na czasie, Outis zaproponowała złamanie praw Jeziora i przebicie się prosto przez Fale. Niebo natychmiast pociemniało, a naprzeciw ruszył ku nam nieznany żywioł.
+> Outis zaproponowała, żeby dla oszczędności czasu złamać zasady i przebić się przez fale. Pogoda natychmiast się popsuła, a na nas sunie fala, nie wiadomo jaka.
 
 *— Po walce —*
 
-**Whale of the Porous Hand Mermaid** (*The Great Lake of U Corp.*): … Screech!
-**Ishmael:** Huff... Huff...
-**Ishmael:** How... many... left...?
-**Outis:** None.
-**Ishmael:** Then this is the last one.
-**Ishmael:** …….
-There was something off about those... 'Mermaids' that crawled out of that Whale.
-A feeling not so different from looking at an Abnormality or a Distortion.
-**Dante:** Mermaids... were they human, once?
-**Ishmael:** I guess I should've explained better...
-**Ishmael:** Not every creature that lives in the depths of the Great Lake are called 'Whales'. Whales specifically refer to...
-**Ishmael:** ... everything in the Great Lake that can parasitize humans.
-**Ishmael:** And Whales give birth to 'Mermaids'.
-**Dante:** … And where do the Mermaids come from?
-**Ishmael:** They're people devoured by Whales that came with the Waves. There's no guarantee that we won't meet the same fate.
-**Ishmael:** See? Now you know why you could turn the clock all day and fail to bring us back.
-I see now.
-The Waves will be unrelenting, unabating...
-And Ishmael, who'd already weathered and braved these endless, crashing Waves…
-... Was starting to snap, strand by strand.
-**Ishmael:** I have... a mission that I can't fail...
-**Ishmael:** And I'll kill everything that stands in my way...
-**Ishmael:** Even if I were to stumble, even if every part of me were to fall apart... I'll see it through to the end.
-**Outis:** Determined and ferocious. Both good attitudes to have when setting sail on an adventure.
-**Outis:** Because our voyage is just getting started.
+**Syrena Wieloryba Dziurawej Dłoni** (*Wielkie Jezioro U Corp.*): …Kiiieek!
+**Ishmael:** Hhh… hhh…
+**Ishmael:** Ile… jeszcze… zostało…
+**Outis:** Wszystkie załatwione.
+**Ishmael:** To ta będzie ostatnia.
+**Ishmael:** …
+Od dłuższej chwili coś mi nie pasuje w tych… nazywanych “syrenami” stworach, które wyszły z wieloryba.
+Podobne uczucie jak przy spotkaniu z Anomalią albo Zniekształceniem.
+**Dante:** Czy syreny… były kiedyś ludźmi?
+**Ishmael:** Chyba za słabo to wyjaśniłam…
+**Ishmael:** Nie wszystko, co żyje na dnie, nazywa się wielorybem. Wieloryby to…
+**Ishmael:** słowo na wszystko, co na jeziorze bierze sobie ludzi za żywicieli.
+**Ishmael:** To wieloryby rodzą “syreny”.
+**Dante:** …A jak one stały się syrenami?
+**Ishmael:** Pożarły je wieloryby, które przyniosły fale. Nas może spotkać to samo.
+**Ishmael:** Rozumie pan, Kierowniku? Może się okazać, że pańskie cofanie czasu na nic się tu nie zda.
+Zrozumiałem.
+Że fale będą odtąd nadciągać bez wytchnienia…
+a Ishmael, która już nieraz przyjęła na siebie te postrzępione fale i przeżyła…
+powoli się strzępi jak lina, włókno po włóknie.
+**Ishmael:** Ja mam… cel, który muszę osiągnąć…
+**Ishmael:** a wszystko, co mi w tym przeszkadza… zniszczę… do cna…
+**Ishmael:** Choćbym miała runąć na łeb i roztrzaskać się w kawałki… dotrę do niego.
+**Outis:** Zawziętość i wola walki. Niezły ekwipunek na początek przygody.
+**Outis:** Bo prawdziwy rejs dopiero się zaczyna.
 
-### Etap 5-20 · Przyjęcie na Wycieczkowcu
+### Etap 5-20 · Rejs wycieczkowy
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Przedarliśmy się przez Fale na spokojniejsze wody.
-> Przez chwilę łudziłem się, że dalej pożeglujemy już bez przeszkód…
-> …gdy na środku Jeziora dostrzegłem dryfujący nieruchomo wycieczkowiec.
+> Przebiliśmy się przez fale i zaczęliśmy nieco spokojniejszy rejs.
+> Może teraz popłyniemy gładko do współrzędnych? Ta myśl nie trwała długo.
+> Pośrodku jeziora rzuca się w oczy samotny statek wycieczkowy.
 
 *— Przed walką —*
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Ishmael:** The Lake...
-**Ishmael:** When I look into its waters... I see my shimmering reflection.
-**Ishmael:** Maybe I'm just as refracted and twisted like my reflection in the water. It doesn't matter which Lake we're on... I always look so warped, so unstable...
-**Dante:** …….
-I happened upon Ishmael's musings around the time we were on our way to the elusive Lobotomy Corp. Branch of the Great Lake. It had been a while since our last disastrous incident.
-**Ishmael:** Maybe my distorted reflections were just... me.
-Even from a distance, it was evident that Ishmael was gazing down at her own reflection in the water.
-I rested my wandering feet and decided to watch her for a moment.
-I... wanted to see what Ishmael was looking at. Together.
-**Ishmael:** My hands were... peeling... bleeding...
-**Ishmael:** Saltwater seeped into my gaping wounds. It hurt so much. So, so much that I thought I might faint if I didn't let go...
-**Ishmael:** But I couldn't.
-**Ishmael:** I...
-**Ishmael:** What was I holding on to?
+**Ishmael:** Woda w jeziorze…
+**Ishmael:** Za każdym razem, kiedy patrzę w jezioro, widzę siebie, rozkołysaną.
+**Ishmael:** Jakie by nie było jezioro, moje odbicie w wodzie jest zawsze wykrzywione… Może właśnie ta pognieciona, rozkołysana to ja naprawdę…
+**Dante:** …
+Jej mamrotanie usłyszałem przypadkiem, kiedy od dłuższego czasu, bez większych przygód, płynęliśmy ku filii Lobotomy, która miała być gdzieś na Wielkim Jeziorze.
+**Ishmael:** Może te wykrzywione odbicia w jeziorze… tak naprawdę miały rację.
+Nawet z daleka wyraźnie widziałem, w którą stronę patrzy Ishmael. Widziałem nawet jej odbicie w wodzie.
+Zatrzymałem swoje błądzące kroki i postanowiłem się temu przyjrzeć.
+Chciałem… zobaczyć razem z nią to, na co patrzy Ishmael.
+**Ishmael:** Dłonie… miałam we krwi…
+**Ishmael:** Słona woda szczypała w rany i bolało tak, że oszalałabym, gdybym zaraz tego nie puściła…
+**Ishmael:** Ale nie mogłam puścić.
+**Ishmael:** Ja…
+**Ishmael:** Czego tak bardzo nie chciałam puścić?
 **Dante:** …!
-**Outis:** Executive Manager, there is a matter that requires your attention! We are approaching our next coordinates.
-**Dante:** O-okay!
-**Ishmael:** I'll go see, too.
-Ishmael woke from her introspection and straightened herself. She strode toward us.
+**Outis:** Kierowniku! Musi pan to zobaczyć. Chyba zbliżamy się do kolejnych współrzędnych.
+**Dante:** D-dobra!
+**Ishmael:** Ja też zobaczę.
+Ishmael, dotąd pogrążona w myślach, jakby się ocknęła, poderwała się i podeszła dużymi krokami.
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Ishmael:** What's up ahead?
-**Outis:** The radar's caught something. We have visual on...
-**Outis:** ... A solitary ship.
-**Outis:** And it looks like we have 3 hours to kill before we're allowed to move on to the next Lake. Unless...
-**Outis:** ... the Executive Manager would authorize us to weather the Waves once more...
-**Dante:** No, Outis.
-**Dante:** The losses were worse than I anticipated... And remember what Ishmael said. We were extremely lucky the Waves that came for us was a relatively manageable one.
-**Outis:** Yes, Executive Manager.
-Thanks to Outis, who quickly abandoned the idea, the Sinners and I could observe this new vessel with somewhat lighter hearts.
+**Ishmael:** Co jest przed nami?
+**Outis:** To, co widać gołym okiem i co łapie radar…
+**Outis:** …to tylko jeden statek.
+**Outis:** A do tego… postój na tym jeziorze wynosi chyba 3 godziny. Do przejścia na następne jezioro trzeba czekać 3 godziny…
+**Outis:** …chyba że Kierownik, jak ostatnio, pozwoli nam stawić czoło falom, wtedy nie byłoby takiej potrzeby…
+**Dante:** Nie, Outis.
+**Dante:** Straty były o wiele większe, niż myślałem… A Ishmael mówiła, że mieliśmy szczęście, bo przez te fale akurat dało się przebić.
+**Outis:** …Wedle rozkazu.
+Dzięki temu, że Outis szybko odpuściła, mogłem spokojnie pójść z Grzesznikami przyjrzeć się statkowi, który się przed nami pojawił.
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Sinclair:** Ah, what a relief. That doesn't look like a pirate ship. That's...
-**Don Quixote:** OOOOOOOOOOOHHH!
-**Don Quixote:** LO! That is a Mini-Cruuuiise ship over yonder!
-**Don Quixote:** A veritable par-tay ship! A vessel of par-taying!
-Even from this distance, I could see the colorful balloons and banners decorating the ship.
-**Don Quixote:** I! LOVE! TO! PARRR-TAY!
-**Don Quixote:** None shall be vexed, no matter how I frolic at a party! Naught will pay mind to how I leap and run and shout in there! What joy, is it not?!
-**Rodion:** Vergie... Go easy on the girl, why don'tcha...?
-**Vergilius:** …….
-**Rodion:** But... mmm. I'm sure they sell local delicacies there, too... Liquor... Treats not found anywhere else in the City...
-Rodya and Don Quixote both shot twinkling glances in my direction, then at Vergilius. Then back at me.
-Vergilius shrugged. Whatever we decided to do here was none of his business.
-**Dante:** ... Well... Maybe they can tell us something about the nearby Lobotomy Corp. Branch. Or maybe they know something about the LCCB Agents...?
-**Don Quixote:** Hmm, hmhm~ Hm hm~
-Don Quixote was rhythmically swaying her shoulders... Maybe she's trying to imitate the Marlin Dance she glimpsed back at the Club.
-**Don Quixote:** Heigh-ho!!! Allow me to ask thee and thy fine company a few questions!!
-The faintly blaring music was the only response from the ship.
-**Gregor:** Maybe they can't hear us over the music. Boy, music these days... they're just too loud for me...
-**Gregor:** It'll be faster if we just head over there and ask them in person.
-**Dante:** ......
-We had three hours to kill anyway. Might as well make ourselves useful and collect some intel.
-Ishmael shot a glance at Vergilius before staring at the floor wordlessly.
-**Ishmael:** ... I'd say it's a reckless idea to just row up to a random vessel we don't know anything about, like its owner or its history, but if the Executive Manager insists...
-**Ishmael:** Sure. Let's 'stop by'.
-**Heathcliff:** Now that was a very Outis thing to say, innit?
-**Ishmael:** ... It's just the attitude I decided to adopt.
+**Sinclair:** Ach, na szczęście to chyba nie piracki statek. To…
+**Don Quixote:** Ooooooo!
+**Don Quixote:** Czyż to nie mini-wycieczkowieeec?!
+**Don Quixote:** Statek balowy, statek baaalowy!!
+Statek, widoczny już z daleka, obwieszony był kolorowymi balonami i flagami.
+**Don Quixote:** Jam! Bale! Miłuję nade wszystko!
+**Don Quixote:** Tam wszak nikt nie zgani, choćby kto krzyczał i biegał jak ja, co tchu w piersi! Cóż to za uciecha!
+**Rodion:** Werg… coś ty z tym dzieckiem wyprawiał, że ona tak…
+**Vergilius:** …
+**Rodion:** Ach… w takich miejscach zwykle podają miejscowe specjały… i trunki… rarytasy, których nigdzie indziej nie skosztujesz…
+Rodion i Don Quixote z jakiegoś powodu zerkały to na mnie, to na Vergiliusa oczami pełnymi łez.
+Vergilius tylko wzruszył ramionami, jakby nie zamierzał się wtrącać.
+**Dante:** Może od tamtych ludzi dowiemy się czegoś o filii Lobotomy, która powinna być gdzieś w pobliżu… albo o członkach LCCB?
+**Don Quixote:** Hm, hm-hm~ hm, hm~
+Don Quixote kołysała się już w rytm, jakby próbowała zatańczyć Taniec Marlina, podpatrzony ukradkiem w klubie.
+**Don Quixote:** Hejże, waćpaństwo!!! Pozwólcie, że o coś zapytam!!
+Ze statku nie dobiegała żadna odpowiedź, tylko przytłumiona muzyka.
+**Gregor:** Pewnie nie słyszą przez tę muzykę. Ech… ta dzisiejsza muzyka jest stanowczo za głośna…
+**Gregor:** Szybciej będzie się przeprawić i zapytać.
+**Dante:** …
+**Dante:** To może przeprawimy się na chwilę, zapytamy i wrócimy.
+Skoro i tak mieliśmy utknąć tu na 3 godziny, lepiej było coś robić i zbierać informacje.
+Ishmael rzuca okiem na Vergiliusa, a potem bez słowa spuszcza wzrok na pokład.
+**Ishmael:** …Płynąć tam, nie wiedząc dokładnie, czyj to statek i co przeszedł, to moim zdaniem lekkomyślność, ale skoro Kierownik tak uważa.
+**Ishmael:** Dobrze, przeprawmy się.
+**Heathcliff:** A to co, nagle gadasz jak Outis?
+**Ishmael:** …Po prostu tak postanowiłam.
 
-#### Mephistopheles' Skiff
+#### Szalupa Mephistophelesa
 
-**Faust:** Now, this boat will come in useful.
-**Yi Sang:** Will this boat... not capsize?
-**Sinclair:** Should I pack some life vests or a buoy?
-By the time all 13 of us squeezed our way in, the skiff was absolutely packed and precariously swaying. Some Sinners' faces darkened with concern.
-**Dante:** Don't worry, guys. Even if you all drown, I'll bring you guys right back. All right as rain.
-**Sinclair:** …….
-**Dante:** J-just kidding...
+**Faust:** Teraz wreszcie przyda się ta szalupa.
+**Yi Sang:** Czy owa łódź… aby się nie wywróci?
+**Sinclair:** Może trzeba zabrać kamizelki ratunkowe albo koła?
+Gdy weszła cała trzynastka, szalupa zrobiła się ciasna i niebezpiecznie się chybotała; kilku Grzesznikom zrzedły miny.
+**Dante:** Ale przecież macie mnie, więc chyba nic się nie stanie?
+**Sinclair:** …
+**Dante:** Ż-żartuję…
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Vergilius:** Right, then. Drink responsibly, everyone.
-In a manner that was extremely out of character, Vergilius waved at us. ... Does he know something that we don't?
+**Vergilius:** No, tylko nie dajcie się tak porwać zabawie, żeby wrócić za późno.
+Vergilius pomachał nam, co zupełnie do niego nie pasowało. Czyżby coś wiedział?
 
-### Etap 5-21 · Przyjęcie na Wycieczkowcu 2
+### Etap 5-21 · Rejs wycieczkowy 2
 
-*Miejsce: Statek Wycieczkowy*
+*Miejsce: Statek wycieczkowy*
 
-> Weszliśmy na pokład wycieczkowca w poszukiwaniu informacji. Wśród wystawnych potraw i dekoracji nie widać żywej duszy, od czego po plecach przebiega chłodny dreszcz.
-
-*— Przed walką —*
-
-#### Mephistopheles' Skiff
-
-**Don Quixote:** Wait but a moment. I shall make use of mine lungs to howl a bellow so powerful that they have no recourse but to heed us!
-**Don Quixote:** HAAARK!!!!!
-**Heathcliff:** Shut it! You'll burst my eardrums.
-**Gregor:** By the way... is it okay for us to just barge into a... yacht party like this?
-**Gregor:** We don't have the, uh... an invitation or anything like it, either.
-**Rodion:** Puff out your chest, Greg~ The more the merrier, right? They'll understand~
-**Ishmael:** I couldn't care less about a party. We're here to gather intel. Waste any more time, and I'm leaving you behind.
-**Sinclair:** Wow... This... this place really is fancy...!
-
-#### Cruise Ship
-
-Numerous liquor bottles and half-eaten food were strewn about haphazardly all over the deck.
-**Meursault:** It appears that this party must have ended very recently and abruptly.
-**Don Quixote:** Ah! I spy light shining from the ship's interiors! I shall go swiftly like the wind and verify its sources!!!
-Don Quixote, running on sheer excitement for a party, scuttled to the cabins.
-**Heathcliff:** Well, that's one loudmouth gone... Then...!
-Heathcliff slammed his fist into the loudspeaker that's been blaring music this entire time.
-**Heathcliff:** Blimey... Now that's a relief. Thought my eardrums were about to burst.
-**Dante:** …….
-I decided to remain silent. The music *was* pretty loud.
-**Gregor:** Well, it's awful quiet up here now that the music's gone.
-**Hong Lu:** Oh, this reminds me of a similar story my nanny used to tell me. It's an old story, but...
-Don Quixote returns with a dumbfounded expression on her face.
-**Don Quixote:** There was... naught...
-**Rodion:** What? What was naught? Food? Drinks? Both?
-**Don Quixote:** There was... no one.
-**Don Quixote:** Yet... the lights were left on... With nary a soul to be seen inside...
-**Outis:** Ridiculous. It is clear that, mere moments ago, a large group of people were having a party on the deck. How could there be no one aboard?
-**Don Quixote:** F-for truth! Mayhaps... they are busying themselves with a game of hide-and-seek...?
-**Gregor:** Can't imagine that the crowd that left all these liquor bottles behind would be the kind that enjoys playing hide-and-seek like kids at a party...
-**Ishmael:** So what, they just vanished into thin air? Like they were— Wait, did the Waves already...?
-**Meursault:** There is one remaining possibility: the ship's storage space.
-**Rodion:** Are ya saying that these party people... left all this uneaten food and liquor behind just to huddle in a cramped storage room...?
-**Hong Lu:** Ohh~ I remember now! Yes! The story went just like this!
-**Hong Lu:** Once, a huge manor sent out invitations for a grand party. But when the guests arrived, they found the manor vacant and engulfed in deathly silence...
-**Sinclair:** H-how about we get the music going again?
-**Heathcliff:** I smashed the radio, lad.
-**Ishmael:** If this ship was struck by the Waves, we have to get out of here, now...
-**Hong Lu:** Then... Boom! Boom! Banging noises, coming from behind a door slightly ajar...! So, of course, they went in there to investigate, and...
-**Don Quixote:** And...?! And?!
-**Sinclair:** …….
-**Hong Lu:** ... And there they were! Bodies as stiff as corpses in rigor mortis, arms stretched forward, hopping, up and down...!
-**Sinclair:** OH! That's... I-I...!!! I think I'll go check out the storage space!!
-**Don Quixote:** Sinclair, wherefore art thy palms so sodden?
-**Sinclair:** It's genetics...!
-Sinclair hurriedly left the room in search of the ship's storage.
-**Hong Lu:** ... Which was the dance that was all the rage back then, apparently~
-**Don Quixote:** ... The art of dancing... must truly be an art of great profundity...
-**Heathcliff:** Well, that was some damp squib. I thought it was actually going somewhere.
-**Yi Sang:** I had thought with quite the confidence that this would be a tale of the living dead.
-**Rodion:** Now what'd ya do that for? You scared the kid off... Where'd he go?
-**Dante:** ... I'll go find Sinclair.
-
-### Etap 5-22 · Przyjęcie na Wycieczkowcu 3
-
-*Miejsce: Statek Wycieczkowy*
-
-> Wszedłem pod pokład w poszukiwaniu Sinclaira, który uciekł przed strasznymi opowieściami Hong Lu. Odnalezienie go nie sprawiło trudności.
-> Jednakże…
+> Weszliśmy na statek wycieczkowy, żeby zdobyć informacje. Wystawne jedzenie i ozdoby, a ani żywej duszy. Jakoś przechodzi mnie od tego chłód.
 
 *— Przed walką —*
 
-#### Cruise Ship
+#### Szalupa Mephistophelesa
 
-**Dante:** It's pretty dark in here...
-The hallway to the storage was significantly narrower than the party deck.
-I had nothing but faint, occasionally flashing lights to guide me through this dark hallway. I decided to proceed carefully.
-**Dante:** Seriously, this place is way creepier than wherever Hong Lu was going with his story...
-**Dante:** Sinclair...?
-**Dante:** You there?
-I wasn't sure where these water droplets were falling from, but they were really getting on my nerves.
-I don't see anything here. Not that I could in this dark, even if there were...
-All I see is a very faint ray of light, and...
-**Sinclair:** …….
+**Dante:** Dalej nikogo nie widać…
+**Don Quixote:** Zaczekajcie, nabiorę w płuca powietrza, ile wlezie, i krzyknę!
+**Don Quixote:** Hej!!!!
+**Heathcliff:** Uszy mi pękają, kobieto!
+**Gregor:** A tak w ogóle… na takie… imprezy na statku… można tak po prostu wchodzić?
+**Gregor:** No… zaproszenia to my raczej nie mamy.
+**Rodion:** Głowa do góry, Greg~ Na takich imprezach im nas więcej, tym weselej~
+**Ishmael:** Impreza nie impreza, przyszliśmy po informacje. Kto będzie się wygłupiał, tego tu zostawię.
+**Sinclair:** Ojej… tu… naprawdę wygląda wspaniale…!
+
+#### Statek wycieczkowy
+
+Na pokładzie i stołach poniewierały się butelki po trunkach i resztki jedzenia.
+**Meursault:** Wygląda na to, że jeszcze przed chwilą trwała tu impreza.
+**Don Quixote:** Ach, w środku pali się światło!! Skoczę tam w mig!!!
+Don Quixote, która najwyraźniej bardzo się cieszyła na zabawę, niemal pobiegła w stronę kajut.
+**Heathcliff:** Jedna jazgotliwa z głowy… to teraz…!
+Tymczasem Heathcliff z hukiem walnął pięścią w głośnik, z którego leciała muzyka.
+**Heathcliff:** Ech… od razu lepiej. Myślałem, że mi bębenki pękną.
+**Dante:** …
+Mnie też ta muzyka przeszkadzała, więc postanowiłem nic nie mówić.
+**Gregor:** Bez muzyki zrobiło się jakoś pusto.
+**Hong Lu:** Wiecie, przypomina mi się podobna historia. Niania opowiadała mi kiedyś taką dawną opowieść…
+Don Quixote wraca, wlokąc się, z ogłupiałą miną.
+**Don Quixote:** Nie ma…
+**Rodion:** Czego? Jedzenia? Trunków? A może jednego i drugiego?
+**Don Quixote:** Nikogo… nie było.
+**Don Quixote:** Jeno… jeno światło się paliło…
+**Outis:** Ewidentnie przed chwilą trwała tu impreza, a nie ma żywej duszy. Uważasz, że to ma sens?
+**Don Quixote:** N-naprawdę!! Może… bawią się w chowanego…
+**Gregor:** Jakoś trudno mi sobie wyobrazić, żeby tacy imprezowicze bawili się w chowanego, nie…?
+**Ishmael:** To co, zniknęli? Wszyscy, co tu byli… Czyli to statek, który już dopadły fale…?
+**Meursault:** Biorąc pod uwagę inne możliwości, pozostaje ładownia statku.
+**Rodion:** Ale że imprezowicze… zostawili całe to jedzenie i trunki i stłoczyli się w ciasnej ładowni?
+**Hong Lu:** Ach~ Tak, właśnie taka była ta historia!
+**Hong Lu:** Ktoś dostał zaproszenie na huczną ucztę, przybył do pewnej rezydencji, a tam nie było nikogo.
+**Sinclair:** M-może… puścimy z powrotem muzykę?!
+**Heathcliff:** Radio rozwaliłem, zapomniałeś?
+**Ishmael:** Jeśli fale już dopadły ten statek, musimy się stąd natychmiast zabierać…
+**Hong Lu:** A wtedy… z jednego otwartego pokoju wciąż dochodziło: łup! łup!… Weszli więc tam, a tam…
+**Don Quixote:** A tam?! A tam?!
+**Sinclair:** …
+**Hong Lu:** ludzie z rękami wyciągniętymi przed siebie, sztywni jak trupy, skakali… hop, hop… w górę i w dół…!
+**Sinclair:** A! Ja… ja!!! Pójdę sprawdzić ładownię!!
+**Don Quixote:** Mości Sinclairze, czemuż masz tak mokre dłonie?
+**Sinclair:** Taka już moja natura…!
+Sinclair, jakby uciekał, popędził szukać drzwi do ładowni.
+**Hong Lu:** …i był to taniec, który swego czasu był bardzo modny~
+**Don Quixote:** …Widać taniec to rzecz… zaiste głęboka…
+**Heathcliff:** Też mi historia… a tylko człowieka nakręciłeś.
+**Yi Sang:** Byłem przekonany, że to opowieść o trupach, które wstają i chodzą.
+**Rodion:** Niepotrzebnie straszysz dzieciaka… Gdzie młody uciekł?
+**Dante:** …Pójdę za Sinclairem.
+
+### Etap 5-22 · Rejs wycieczkowy 3
+
+*Miejsce: Statek wycieczkowy*
+
+> Poszedłem do kajut szukać Sinclaira, który uciekł przed strasznymi historiami. Znalazłem go bez trudu.
+> Tylko że…
+
+*— Przed walką —*
+
+#### Statek wycieczkowy
+
+**Dante:** Ciemno tu…
+Do ładowni prowadził korytarz o wiele węższy niż sala, w której trwała zabawa.
+Szedłem ostrożnie, kierując się nikłym światłem, które z rzadka rozjaśniało mrok.
+**Dante:** Jeśli chodzi o strach, to tutaj jest dużo straszniej niż w tamtej historii…
+**Dante:** Sinclair…
+**Dante:** Jesteś tu?
+Krople wody, które spadały nie wiadomo skąd, coraz bardziej działały mi na nerwy.
+Wokół nic nie widać. Zresztą nawet gdyby coś tu było, i tak bym tego nie zobaczył…
+Widzę tylko sączące się blade światło i…
+**Sinclair:** …
 **Dante:** Sinclair?
-... and Sinclair. It seemed to me that he'd been standing here for a good while. Exactly how long... I wasn't sure.
-**Sinclair:** ... Uh.
-Sinclair stood there, still like death. He looked up.
-**Dante:** ... What are you looking at?
-Now that I'm in here... I noticed that there was something funny about the ray of light.
-I assumed that the light I saw was from a lamp or something, but... no. It was just there, surrounding the general area where Sinclair stood.
-There was no light source.
-So the light's shining in from the outside, maybe...?
-No, that doesn't make sense either. We're deep in the ship's storage, a big metal box with no opening for even a single strand of natural light.
-Besides, it's nighttime. This is getting more and more bizarre by the second. Where is this light coming from...?
+…stojącego tam Sinclaira. Nie wiem, od jak dawna.
+**Sinclair:** …Ach.
+Sinclair stał w miejscu jak wryty. Z głową zadartą do góry.
+**Dante:** …Na co ty patrzysz?
+Teraz, kiedy się przyglądam, światło pada tu jakoś dziwnie.
+To, co wziąłem za sztuczne oświetlenie, po prostu jaśniało w miejscu, w którym stał Sinclair.
+Bez żadnej lampy.
+Może więc to światło wpada z zewnątrz?
+Niemożliwe. To wnętrze statku. Ma sufit. Zamknięte stalowymi płytami pomieszczenie, do którego nie wpadnie ani jeden promień.
+Na domiar złego na zewnątrz jest ciemna noc. Coraz dziwniej. Co, u licha, wpuszcza tu to światło?
 **Dante:** …!
-**Dante:** Sinclair, we gotta get out of here!
-**Sinclair:** …….
-**Dante:** Run, NOW!
-**Dante:** Come on!
-Fear of the unknown intensifies. What I saw defied every bit of common sense I had accumulated over the journey, and I had to get Sinclair out of there—I snatched and tugged his limp wrist.
-**Dante:** Come on, wake up!!!
-That seemed to have done the trick. Sinclair suddenly snapped back to reality and began screaming. He bolted out of the room.
-**Sinclair:** AAAAAAAAAAAAAAAAAAA!!!
-**Heathcliff:** Huh?! The lad's lost the plot! What in the bloody—
-**Sinclair:** THEREWASAPERSONFLOATINGINTHEAIRAPERSONINTHEAIRFLOATINGSOMEONEWASUPTHEREJUSTSUSPENDEDINTHEAIR!!!
-**Rodion:** ... Okay, now I'm actually creeped out.
-**Ishmael:** That can't be... a person.
-**Rodion:** Then that was...
-**Ishmael:** What, you think we have enough time for a lecture? Prepare for battle.
+**Dante:** Musimy stąd natychmiast uciekać, Sinclair!
+**Sinclair:** …
+**Dante:** Biegnij, no już!
+**Dante:** Szybko!
+Ta scena urągała wszelkiemu zdrowemu rozsądkowi. W strachu, że muszę go stamtąd jak najszybciej wyciągnąć, złapałem Sinclaira za bezwładne przedramię.
+**Dante:** Ocknij się!!!
+Dopiero wtedy Sinclair jakby oprzytomniał i z wrzaskiem rzucił się do ucieczki.
+**Sinclair:** Aaaaaaaaaaaaaaaa!!!
+**Heathcliff:** Co jest?! Czego ty znowu tak wrzeszczysz…
+**Sinclair:** Wpowietrzuczłowiekwpowietrzuczłowiekwpowietrzuczłowiekwpowietrzuczłowiek!!!
+**Rodion:** …No, teraz to się naprawdę boję…
+**Ishmael:** To nie może być… człowiek.
+**Rodion:** To w takim razie…
+**Ishmael:** Tak, myślisz, że mamy czas na wyjaśnienia? Broń do ręki, natychmiast.
 
-### Etap 5-23 · Przyjęcie na Wycieczkowcu 4
+### Etap 5-23 · Rejs wycieczkowy 4
 
-*Miejsce: Statek Wycieczkowy*
+*Miejsce: Statek wycieczkowy*
 
-> Wycieczkowiec okazał się pomnikiem rzezi. Cena zlekceważenia praw Wielkiego Jeziora była przerażająca.
-> …Następnym razem muszę podejmować rozważniejsze decyzje.
+> Ten statek był owocem ofiary. Tak ciężka jest kara za lekceważenie zasad jeziora.
+> …Następnym razem chyba muszę decydować rozważniej.
 
 *— Po walce —*
 
-#### Cruise Ship
+#### Statek wycieczkowy
 
-**Dante:** So they were... Mermaids...
-**Ishmael:** Yeah. Whoever sailed on this ship... they were probably too distracted by the party to realize that they broke a law of the Lake. So...
-**Dante:** So they ended up getting devoured by a Whale.
-**Dante:** And this deserted ship... is the aftermath.
-**Ishmael:** Even if we stick to every single law of the Lake, depending on the type of its Waves, getting too close to a ship that broke the law could get us swept up in the aftermath.
-Their single lapse of judgment led to this chilling catastrophe.
-I remembered Ishmael looking into the Lake, muttering to herself. I also remembered the rough, biting words she threw at us.
-This was the reality of the Great Lake that Ishmael survived before joining us.
-A place where even the smallest mistake could mean total annihilation.
-A place where one must struggle endlessly to survive the terrible unknown.
-**Dante:** So this was the kind of path Ishmael sailed before joining us...
-If only... If only I'd known... Then maybe I could've been more understanding of her.
-I keep going back to my quarrel with Ishmael back at the Boatworks. I can't stop thinking about it.
-**Outis:** We have dispatched the Mermaids that descended onto the deck, but lingering any longer may draw the rest of them to us.
-**Outis:** This party is over. Let's return to our ship.
-We left the cruise ship as fast as we could.
-After an indeterminate amount of time...
+**Dante:** Więc to… były syreny.
+**Ishmael:** Pewnie tak się zatracili w zabawie, że… zapomnieli przestrzegać zasad. I dlatego…
+**Dante:** Pożarł ich jakiś wieloryb.
+**Dante:** A skutek to statek, na którym nikt nie został… Tak?
+**Ishmael:** Nawet jeśli nasz statek nie złamie zasad, to gdy zaplączemy się z innym, który je złamał i został zalany falami, to zależnie od rodzaju fal możemy oberwać rykoszetem.
+Tak straszne były skutki chwilowego błędu.
+Nagle przypomniała mi się Ishmael, która mamrotała coś, wpatrując się w jezioro. I Ishmael, która ostrym, szorstkim tonem prawiła nam gorzkie słowa.
+Takie właśnie było jezioro, które Ishmael przepłynęła w minionych dniach.
+Miejsce, w którym najmniejsze potknięcie sprawia, że wszystko przestaje istnieć, jakby nigdy nie było.
+Miejsce, w którym trzeba walczyć ze wszystkich sił, by przetrwać nieznane.
+**Dante:** Więc taką drogę przeszła…
+Gdybym wiedział o tym wcześniej, czy potrafiłbym ją lepiej zrozumieć?
+Wciąż nie daje mi spokoju tamta kłótnia z Ishmael w Stoczni.
+**Outis:** Syreny, które zeszły na pokład, załatwiliśmy, ale jeśli będziemy zwlekać, to coś zacznie polować na nas.
+**Outis:** Zabawa skończona. Wracamy.
+Szybko opuściliśmy statek wycieczkowy.
+Jakiś czas później…
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Dante:** So we didn't find anything...
-**Ishmael:** …….
-**Ishmael:** It's okay. At least we're still alive.
-And that was that. Ishmael didn't say more.
-**Yi Sang:** It is fortunate, however, that we procured ourselves some ration for the journey ahead.
-**Outis:** Hey, the radar's caught something. It's... large.
-**Faust:** ... That is very close to the center of the coordinates.
-**Outis:** Then that dot on the radar has to be...
-**Gregor:** ... The Lobotomy Corp. Branch of District 21.
-**Ishmael:** ... I'm going out for some air.
-Ishmael slowly returned to the spot by the ship's railings where she stood muttering to herself.
-For a moment, I wondered if I should follow her like I did earlier, but...
-**Dante:** …….
-... But maybe she wanted some time alone to think about things. I decided to leave her be.
+**Dante:** Koniec końców nie znaleźliśmy nic konkretnego.
+**Dante:** Źle oceniłem sytuację. Może powinienem był to lepiej przemyśleć.
+**Ishmael:** …
+**Ishmael:** Dajmy spokój. Grunt, że przeżyliśmy.
+Ishmael nic więcej nie dodała.
+**Yi Sang:** Za to udało nam się uzupełnić zapasy.
+**Outis:** Hej, radar wyłapał coś dużego, czego przedtem nie było.
+**Faust:** …To bardzo blisko środka obszaru wyznaczonego przez współrzędne.
+**Outis:** W takim razie ten punkt…
+**Gregor:** …to pewnie filia Lobotomy z Dystryktu 21.
+**Ishmael:** …Wyjdę na chwilę zaczerpnąć powietrza.
+Ishmael powoli wróciła w miejsce, gdzie przedtem mamrotała, wpatrzona w jezioro.
+Przez moment pomyślałem, czy nie pójść za nią jak wcześniej.
+**Dante:** …
+Ale uznałem, że pewnie chce to przetrawić w samotności, i dałem spokój.
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Ishmael:** ... Get your shit together.
-**Ishmael:** Bury your feelings from them.
-**Ishmael:** I have a mission I must see through to the end—my one and only mission. I've sharpened my harpoon for that singular moment.
-**Ishmael:** I... have to be colder. Harsher.
-**Ishmael:** I have... a mission that I can't fail...
-**Ishmael:** And if anything even dares to stand in my way, I'll...
+**Ishmael:** …Weź się w garść.
+**Ishmael:** Nie wolno ci ciągle okazywać uczuć.
+**Ishmael:** Postanowiłaś osiągnąć swój jedyny cel. Tyle się naostrzyłaś tego harpuna.
+**Ishmael:** Musisz być… zimniejsza. Ostrzejsza.
+**Ishmael:** Mam… cel, który muszę osiągnąć…
+**Ishmael:** A wszystko, co mi w tym przeszkadza, wszystko, co mogłoby przeszkodzić…
 
-### Etap 5-24 · Kataklizm
+### Etap 5-24 · Klęska
 
-*Miejsce: Opuszczony Statek Wiertniczy Lobotomy Corp.*
+*Miejsce: Gdzieś na statku wiertniczym filii Lobotomy Corp.*
 
-> Zza zasłony mgły wyłoniła się wreszcie poszukiwana filia Lobotomy Corp. w U Corp. Gdyby nie dziwaczna biała błona pokrywająca całą konstrukcję, mógłbym uznać, że wszystko idzie zgodnie z planem…
+> Za mgłą ukazała się filia Lobotomy U Corp., której tak długo szukaliśmy. Gdyby nie to, że całą pokrywała groteskowa biała błona, tak że aż trudno uwierzyć, że to filia… można by uznać, że idzie nam całkiem nieźle.
 
 *— Przed walką —*
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-**Vergilius:** Ah... There it is.
-**Vergilius:** Our destination, the Lobotomy Corp. Branch of U Corp.
-**Sinclair:** You think they're still there...? The survivors Pilot mentioned?
-**Yi Sang:** ... Unless aught has transpired since then, we still have time aplenty.
-As Sinclair and Yi Sang shared their thoughts, the large structure loomed ever closer, out of the mist and into our line of sight.
+**Vergilius:** Ach… To pewnie to.
+**Vergilius:** Nasz cel: filia Lobotomy w U Corp.
+**Sinclair:** Ci ocalali… o których mówił pan Pilot… czy są bezpieczni?
+**Yi Sang:** …Czasu na przeżycie mieli dość. O ile nic się nie wydarzyło.
+Kiedy Sinclair i Yi Sang rozmawiali, zasłonięta mgłą olbrzymia budowla coraz wyraźniej wyłaniała się przed nami…
 **Ryōshū:** Ho. Creepy.
-Every Sinner, save for Ryōshū, froze.
-**Gregor:** That's... the Lobotomy Corp. Branch...?
-**Faust:** We are as close as it is physically possible to be to the center of the area delineated by the coordinates. The structure's size and appearance match the intel we received as well.
-**Ishmael:** Ah... Ahh...
-The sight was enough to shut everyone up.
-To hope that there may be any survivors in this structure was far too optimistic a notion for what appeared before us.
-**Meursault:** I observe the Lobotomy Corp. logo between the white materials.
-**Rodion:** So that's... really...
-Only the smeared logo of the Lobotomy Corp. Branch glistened amidst mounds of pallid, blasphemous white. This was the undeniable reality we found ourselves in.
-**Gregor:** What the hell happened here...?
-**Hong Lu:** Pilot said that the last thing that the Twinhook Pirates said before leaving this place was...
-**Hong Lu:** 'The Calamity is coming', wasn't it?
-**Yi Sang:** This sight summons to my mind memories from the earlier days of this company. The manner in which the organic tissues are... plastered over the walls is quite reminiscent of that experience.
-**Rodion:** Eugh... Back at the D Corp. Branch, right? I hope there's no poison gas trap or anything like that in here...
-**Meursault:** At D Corp., there was a traitor in our midst. Thus, it would be false equivalency to use that experience to gauge the intensity of this mission.
-**Gregor:** Yeah, I... don't think it'll be much better here... if not worse.
-**Sinclair:** Then... Pilot's team is already...
-**Outis:** We should consider them lucky if they haven't been turned into Mermaids...
-**Dante:** So the Calamity was...
-The Calamity that Pilot mentioned didn't destroy the Lobotomy Corp. Branch.
-It transformed this place into something uncanny. Something so grotesque that total obliteration would've been preferable to whatever happened here.
-**Vergilius:** Well, destruction isn't the only kind of calamity in this world.
-**Vergilius:** The Great Lake is home to five Calamities. Well... four now, I suppose.
-**Yi Sang:** Whatever do you mean?
-**Vergilius:** I meant that... Hm. You'll find out soon enough.
-**Ishmael:** It won't matter how careful you are. At the Great Lake, the Calamities will always find you. The laws of the Great Lake don't apply to them... making it impossible to predict their patterns.
-**Vergilius:** And now's the time to row your way into the ruins the Calamity left behind.
-**Vergilius:** Take the skiff to the Lobotomy Corp. Branch. It's on the Lake adjacent to this one.
-**Vergilius:** I'll be keeping my distance and watching from this Lake, just in case of an emergency.
-**Dante:** Isn't that exactly why you should be coming with us?
-**Gregor:** Who knows what the guide bud's thinking, eh?
-After a quick tinkering from Faust, the skiff tied to the side of Mephistopheles began its slow descent.
-It's the same skiff we used to get to the cruise ship.
+Twarze wszystkich Grzeszników poza Ryōshū w jednej chwili stężały.
+**Gregor:** Czyli… to ma być ta filia Lobotomy?
+**Faust:** Sądząc po tym, że jesteśmy niemal w samym środku obszaru współrzędnych, a rozmiar zgadza się z przekazanymi informacjami, owszem.
+**Ishmael:** Ach… Aaa…
+Na ten widok nikt…
+…nie odważył się nawet wypowiedzieć litościwego słowa “ocalali”.
+**Meursault:** Między białymi tworami widać znak Lobotomy Corporation.
+**Rodion:** Czyli… to naprawdę…
+Tylko ten znak, połyskujący pośród bluźnierczo mętnej bieli, przypominał nam, że to rzeczywistość, której nie sposób zaprzeczyć.
+**Gregor:** Co tu się musiało stać, żeby tak to wyglądało…?
+**Hong Lu:** Według pana Pilota ostatnie, co Piraci Dwóch Haków powiedzieli, zanim stąd odpłynęli…
+**Hong Lu:** …to było “Nadciąga Klęska”, prawda?
+**Yi Sang:** Przypominają mi się czasy, gdy dopiero zaczynaliśmy tę pracę. Ta atmosfera… tkanki przywartej do ścian, jest uderzająco podobna.
+**Rodion:** Uch… Jak w filii D Corp.? Oby tylko w środku nie było trującego gazu jak wtedy…
+**Meursault:** Wtedy był wśród nas zdrajca, nic więcej. To nie jest właściwy punkt odniesienia dla obecnej sytuacji.
+**Gregor:** Sytuacja… raczej będzie gorsza niż lepsza, tak mi się wydaje…
+**Sinclair:** To znaczy… towarzysze pana Pilota…
+**Outis:** Można mówić o szczęściu… jeśli nie zmienili się w syreny.
+**Dante:** Więc ta Klęska…
+Klęska, o której mówił Pilot, najwyraźniej nie polegała na zniszczeniu filii.
+Chodziło raczej… o przemianę w coś innego, tak odrażającego i upiornego, że zniszczenie byłoby lepsze?
+**Vergilius:** Cóż, na świecie bywają różne klęski.
+**Vergilius:** Na Wielkim Jeziorze jest pięć Klęsk. Ach, teraz może już cztery.
+**Yi Sang:** Co pan przez to rozumie?
+**Vergilius:** Co rozumiem… Hm. Z czasem się dowiecie.
+**Ishmael:** Klęska przychodzi, choćby nie wiem jak uważać i jej unikać… One mają moc, która pozwala im nie trzymać się zasad, więc pojawiają się znienacka.
+**Vergilius:** A teraz… pora wiosłować prosto do piekła, które ta Klęska po sobie zostawiła.
+**Vergilius:** Filia Lobotomy jest na sąsiednim jeziorze. Płyńcie szalupą.
+**Vergilius:** Na wypadek kłopotów zaczekam w odległości, na tym jeziorze.
+**Dante:** Właśnie na wypadek kłopotów powinieneś płynąć z nami, nie?
+**Gregor:** Kto tam wie, co się temu jegomościowi w głowie roi.
+Faust coś krótko przestawiła i mała łódka przywiązana do Mephistophelesa powoli opadła na wodę.
+Ta sama, którą płynęliśmy na statek, gdzie odbywał się bal.
 
-#### Mephistopheles' Skiff
+#### Szalupa Mephistophelesa
 
-**Hong Lu:** We're getting a lot of use out of this boat.
-**Rodion:** Mm, I still don't trust this dinghy... It's too small.
-The small engine on the skiff revved gently, and our short, sputtering journey to the Lobotomy Corp. Branch began.
-**Sinclair:** Are Lakes usually this foggy? The Lake earlier was pretty misty, too...
-**Don Quixote:** Mm, we must remain vigilant! Fogged up horizons are climate quite ripe for an ambush! Forsooth, 'tis the number one rule of adventuring tales!
+**Hong Lu:** Ta łódka bardzo nam się przydaje.
+**Rodion:** Malutka taka… Już wcześniej mówiłam, jakoś nie budzi zaufania.
+Przy terkotaniu małego silnika łódka pruła wodę w stronę filii Lobotomy.
+**Sinclair:** Na jeziorach zawsze jest tyle mgły? Na tamtym też było…
+**Don Quixote:** Hm, lepiej mieć się na baczności! Wszak nagłe zjawienie się z mgły to podstawowa reguła przygody!
 
-#### Abandoned Lobotomy Corp. Drilling Ship
+#### Gdzieś na statku wiertniczym filii Lobotomy Corp.
 
-There was a growing sense of trepidation among the Sinners...
-... as we climbed the pale membrane-enveloped stairs leading up to the Lobotomy Corp. Branch.
-**Rodion:** Hey, Dante? Can you... sense it? The Golden Bough?
-**Dante:** Not yet...
-**Rodion:** Hmm... You sure about that?
-Rodya was visibly disappointed. Maybe she was half-hoping that I'd tell her that the Golden Bough wasn't here, so we should turn around and head right back to Mephistopheles.
-**Rodion:** Ugh, I know I'm the worry wart of the team whenever we gotta check out places like this, but... I have a real bad feeling about this, guys...
-The closer we got to the entrance, the more reluctant the Sinners's gaits became.
-As though they were growing increasingly wary that some unseen enemy could ambush them at any second.
-**Ishmael:** What's the holdup? Aren't you coming?
-**Gregor:** Don't you feel it? This dread... I thought it would affect you most. You're the one who spent years on the Lake, after all.
-**Ishmael:** So? That's what's stopping you?
-**Gregor:** It's... Haah...
-**Ishmael:** Wait by the entrance if you're not going.
-**Heathcliff:** What did you expect, mate? I've given up talking sense into her a while ago.
-**Gregor:** I thought she'd gotten a bit more cooperative as of late. ... Guess I was wrong.
-**Rodion:** Well... We do have to go.
-Ishmael appeared to be the only Sinner uninterested in the Golden Bough.
-The Golden Bough, the unfathomable, bone-chilling horrors of the Lake...
-I was starting to believe that she considered all of that nothing but obstacles between her and her mission.
-**Yi Sang:** What may be this pale, mucous membrane covering the entirety of this structure?
-**Sinclair:** Some kind of mold... Maybe?
-**Ryōshū:** I.F.
-**Yi Sang:** To identify it as fungi would require it to exhibit characteristics unlike the ones we can observe here...
-**Outis:** Hm. I agree. They don't appear to be fungi. In fact...
-**Outis:** They appear to be made of organic, living flesh tissue. See the blood vessels here. They've grown into random shapes without purpose or intent.
-**Ryōshū:** Ridiculous. I am surrounded by I.F.
-**Outis:** What do you mean?
-**Ryōshū:** Art reliant on the chaos of existence cannot create patterns such as these.
-**Ryōshū:** Look at the big picture, fool.
-**Yi Sang:** Gazing upon the big picture, I only see a pointless disputation that does naught but wastes our vigor.
-**Outis:** ... Tsk.
-**Yi Sang:** You do not intend to stall, no? See thither. Ishmael already walks at a fair distance away from us.
-**Ishmael:** …….
+Kiedy wspinaliśmy się do filii po schodach okrytych bielą…
+…czułem wśród Grzeszników niespokojne oddechy i nerwowe rozglądanie się.
+**Rodion:** I jak, Dante? Złota Gałąź… czujesz ją?
+**Dante:** Jeszcze nie…
+**Rodion:** Hmm… Na pewno?
+Rodion nie kryła rozczarowania, jakby liczyła, że powiem, że Złotej Gałęzi tu nie ma.
+**Rodion:** Uch… Wiem, że zawsze robię cyrk, kiedy trafiamy w takie miejsca… ale tym razem mam naprawdę złe przeczucia…
+Gdy stanęliśmy przed wejściem do filii, Grzesznicy wyraźnie zwolnili kroku.
+Jakby wypatrywali czegoś niewidzialnego.
+**Ishmael:** O co wam chodzi? Nie idziecie?
+**Gregor:** A ty… nic nie czujesz? To, co czujemy… Ktoś tak obeznany z jeziorem jak ty powinien chyba czuć to jeszcze mocniej, nie?
+**Ishmael:** No i? Nie idziecie?
+**Gregor:** No, ech…
+**Ishmael:** Kto nie idzie, niech poczeka tutaj.
+**Heathcliff:** Wujku, z nią od dawna nie da się gadać. Czego się spodziewałeś?
+**Gregor:** Myślałem, że zrobiła się trochę bardziej skłonna do współpracy… Widać się pomyliłem.
+**Rodion:** Iść… trzeba.
+Ishmael wydawała się jedyną Grzesznicą, której Złota Gałąź w ogóle nie obchodziła.
+Czy ona tam jest, czy nie. Czy dalej czeka nieznana groza, od której wszystkich przechodzą dreszcze.
+Pomyślałem, że dla Ishmael to wszystko są tylko rzeczy napotkane po drodze do celu.
+**Yi Sang:** Cóż to za biała błona okrywa całą budowlę?
+**Sinclair:** Może… jakaś pleśń?
+**Ryōshū:** B. P.
+**Yi Sang:** Gdyby to były grzyby, musiałyby mieć inne cechy…
+**Outis:** Hm. Ja również nie widzę tu postaci grzyba. Prędzej…
+**Outis:** …wygląda to na żywą tkankę. Jakby naczynia krwionośne wyrosły na chybił trafił.
+**Ryōshū:** Śmiechu warte. Ilu tu tych B. P.?
+**Outis:** Co to ma znaczyć?
+**Ryōshū:** Myślisz, że dzieło zrodzone z chaosu miałoby wzór?
+**Ryōshū:** Spójrz na całość, idiotko.
+**Yi Sang:** Jeśli spojrzeć na całość, to strata sił na tak zbędne dysputy wydaje się jeszcze zbędniejsza.
+**Outis:** …Tsk.
+**Yi Sang:** Nie zamierzacie chyba stać w miejscu. Spójrzcie, panna Ishmael uszła już spory kawał.
+**Ishmael:** …
 
 ### Etap 5-25 · Wielorybnik
 
-*Miejsce: Opuszczony Statek Wiertniczy Lobotomy Corp.*
+*Miejsce: Gdzieś na statku wiertniczym filii Lobotomy Corp.*
 
-> Makabryczny widok nie kończył się na poszyciu. Biała, blada błona wyścielała każdy zakamarek wnętrza.
-> Co gorsza… natknęliśmy się na postacie snujące się pod warstwą tej samej tkanki.
+> Groteskowe było nie tylko to, co na zewnątrz. Biała, blada błona pokrywała całe wnętrze.
+> A także… kogoś, kto chodził, okryty tą błoną.
 
 *— Przed walką —*
 
-#### Abandoned Lobotomy Corp. Drilling Ship
+#### Gdzieś na statku wiertniczym filii Lobotomy Corp.
 
-**Don Quixote:** ......
-Don Quixote had stopped dead in her tracks. She was looking blankly at a section of the wall.
-**Rodion:** See anything interesting, kiddo?
-**Don Quixote:** Here. In the wall.
-**Rodion:** Huh...?
-**Don Quixote:** There is... a person in this wall.
-**Rodion:** ... M-maybe it's a sculpture?
-**Ryōshū:** ... If there is anyone capable of sculpting something so true to life as this, I'll drop everything and plead the artist to take me in as their student.
-**Rodion:** Ahh...
-**Sinclair:** Hurk... No... Are they the people Pilot was looking for...?
-**Don Quixote:** Hark! Heed mine words!
-**Rodion:** Why the heck would ya talk to it?!
-**Embedded... Agent** (*???*): … … ….
-**Don Quixote:** Behold! This man is alive!
-**Rodion:** Oh, this is the worst. This is the absolute worst. It's making me real queasy...
-**Faust:** ... Hm.
-**Yi Sang:** …….
-**Don Quixote:** Hark, mine friends! This man is alive! We must free him from this bond posthaste!
-**Hong Lu:** Mm... Even if we wanted to, looks like it's a bit late for him.
-**Ryōshū:** Total disassembly is the only way I see it ever getting out of there. Heh.
-**Don Quixote:** Wha...
-**Gregor:** Well, by now we should be getting used to these failures...
-**Meursault:** The body is firmly lodged in the walls. No ordinary human strength could separate his body from it.
-**Meursault:** With superhuman strength, you risk tearing the body to several parts.
-**Don Quixote:** Fie, this is an evil that... cannot go unanswered...
-**Ryōshū:** Impressive... There's no sign of anyone forcing it into the walls.
-**Ryōshū:** This is quite a natural exhibition. As though this was how it was conceived from the very beginning.
-**Sinclair:** We thought... I thought it would be different this time. We made a promise, gave our word...
-**Yi Sang:** …….
-Unlike the other Sinners, Ishmael didn't even spare a glance to those that were trapped within the walls.
-**Ishmael:** Manager, staring at them won't magically summon the Golden Bough to your palms. Say something so we can get a move on.
-**Ishmael:** And I've said repeatedly that I don't want to waste time.
-**Hong Lu:** We don't have to worry about the laws of the Lake here, so why don't we make this a more leisurely—
-**Ishmael:** Sure, look around all you want. But you won't find any survivors here.
-**Don Quixote:** A testament against thy claim is right here!
-**Ishmael:** Those things aren't really alive. They're only pretending to be.
-**Don Quixote:** Yet...
-**Ishmael:** I recognize these. They're ruin left behind by... the thing. The thing that leaves nothing unchanged in its wake.
-**Ishmael:** It could swallow the world in the blink of an eye. But it also spews it back out just as quickly.
-**Ishmael:** And what it spews out... never comes back right...
-**Ishmael:** Isn't it funny? If it's going to spew it out anyway, what's the point of devouring it in the first place?
-**Ishmael:** I don't understand... Why does it try to devour everything it comes across?
-**Dante:** Are you... talking about that same Whale you mentioned before...?
-**Ishmael:** …….
-**Don Quixote:** In no tales of adventure have I heard one mention of such a terrifying Whale! Is it truly a Whale?!
-**Ishmael:** Then why didn't you listen when I told all of you that we weren't ready? If you did, at least we could've been in the right headspace for the Lake. But no.
-**Dante:** So you're saying that... that Whale you met devoured this building?
-**Ishmael:** Yes.
-**Dante:** How can you be sure of that?
-**Ishmael:** Because... this pale ruin is what that Whale leaves behind. Everything turns pallid... like this building.
+**Don Quixote:** …
+Don Quixote przystanęła i w zamyśleniu wpatrywała się w ścianę.
+**Rodion:** Znalazłaś coś ciekawego, młoda?
+**Don Quixote:** Tutaj, w ścianie.
+**Rodion:** Hę?
+**Don Quixote:** Jest w niej człowiek…
+**Rodion:** …T-to chyba jakaś rzeźba?
+**Ryōshū:** …Gdyby rzeźba mogła być aż tak żywa, padłabym przed jej twórcą na kolana i błagała, żeby wziął mnie na uczennicę.
+**Rodion:** Uaaa…
+**Sinclair:** Ugh… Chwileczkę, czy to nie są… ci ludzie, których szukał pan Pilot…
+**Don Quixote:** Hej, ty tam! Czyś cały?!
+**Rodion:** Po co ty w ogóle do tego gadasz?!
+**Wbity w ścianę… pracownik** (*???*): … … …
+**Don Quixote:** Patrzcie! Ten człowiek żyje!
+**Rodion:** Ach, naprawdę. Dawno mnie tak nie mdliło…
+**Faust:** …Hm.
+**Yi Sang:** …
+**Don Quixote:** Hej, wy! Trzeba go wydobyć, nieprawdaż?! Wszak on żyje!
+**Hong Lu:** Hmm… Nawet gdybyśmy chcieli, chyba już za późno.
+**Ryōshū:** Nie widzę sposobu, żeby go wyjąć bez cięcia. Hm.
+**Don Quixote:** Co…
+**Gregor:** No cóż, nie pierwszy raz to widzimy. Już…
+**Meursault:** Jest mocno osadzony w ścianie. Zwykłą siłą nie da się go nawet oddzielić.
+**Meursault:** Natomiast siła niezwykła z pewnością rozerwie ich ciała.
+**Don Quixote:** Niewybaczalny… to występek zła…
+**Ryōshū:** Nie widać śladów, żeby ktoś go tam wpychał na siłę… Zdumiewające.
+**Ryōshū:** Bardzo naturalna ekspozycja. Jakby tak się urodził.
+**Sinclair:** Myślałem, że tym razem na pewno ich uratujemy… Nawet obiecałem…
+**Yi Sang:** …
+W przeciwieństwie do reszty Grzeszników Ishmael nawet porządnie nie spojrzała na tych uwięzionych w ścianach.
+**Ishmael:** Kierowniku, od gapienia się na nich Złota Gałąź się nie pojawi. Niech pan łaskawie każe nam iść dalej.
+**Dante:** Chyba rzeczywiście nic nie możemy dla nich zrobić, ale…
+**Ishmael:** Mówiłam już nie raz. Nie chcę tracić czasu na próżno.
+**Hong Lu:** Tutaj chyba nie musimy pilnować zasad jeziora, więc można by trochę spokojniej…
+**Ishmael:** Rozglądajcie się, ile chcecie, i tak nikogo tu nie ma. To pewne.
+**Don Quixote:** Jak to? A ten tutaj?
+**Ishmael:** To coś tylko udaje, że żyje.
+**Don Quixote:** Wszelako…
+**Ishmael:** Jak by nie patrzeć, to ono. A tam, gdzie ono przeszło, nie może zostać nikt nietknięty.
+**Ishmael:** Ono potrafi w jednej chwili połknąć wszystko, ale potrafi też to z powrotem wypluć.
+**Ishmael:** A to, co zwróci… nigdy nie jest już w całości…
+**Ishmael:** Zabawne, nie? Skoro i tak wypluje, to po co w ogóle połyka?
+**Ishmael:** Nie rozumiem nawet, czemu chce połknąć wszystko, co napotka…
+**Dante:** To “ono”… to ten wieloryb, o którym wtedy mówiłaś?
+**Ishmael:** …
+**Don Quixote:** W żadnej opowieści o przygodach nie było mowy o tak straszliwym wielorybie! Czy to aby na pewno wieloryb?!
+**Ishmael:** No właśnie, trzeba było słuchać, kiedy mówiłam, że potrzeba więcej przygotowań. Przynajmniej nastawilibyście się inaczej.
+**Dante:** Czyli ten budynek… połknął wieloryb, którego spotkałaś?
+**Ishmael:** Tak.
+**Dante:** Skąd ta pewność?
+**Ishmael:** Bo wszystko, którędy przepłynął ten wieloryb… pokrywa się bielą. Tak jak teraz.
 **Ishmael:** …!
-**LCCB Agent?** (*???*): W... It... me... div...
-**Outis:** I have visual on a suspicious individual.
-**Sinclair:** Maybe it's an Abnormality? We're in a Lobotomy Corp. Branch, after all...
-**Rodion:** Y-yeah. Let's just say that that's what it is and chop it down.
-**Ishmael:** ... Wait, wait a minute! That might be a survivor!
-**Outis:** Well, didn't you say there won't be any survivors left here? Which is it?
-**Ishmael:** I did. And that's why it's... so... incredible...
-**Outis:** Hey!
-**Dante:** I-Ishmael! You shouldn't get so close to...!
-Ishmael strides toward the figure.
-**Sinclair:** Maybe she's being mind-controlled by an Abnormality?!
-**Meursault:** No such signs have been detected. There is nothing out of the ordinary in her eyes.
-**LCCB Agent?:** He... Iah.
-The closer Ishmael gets, the more of the figure's body is taken over by the pallid, off-white membrane. The voice grows increasingly incoherent.
-**LCCB Agent?:** …. … …… … ……. …
-**Ishmael:** That's impossible.
-**Ishmael:** Just now... It was... talking. Like a human.
-**Dante:** ... Ishmael...
-**Ishmael:** You saw it too! Just now, it...!
-**Dante:** Ishmael! You have to get away from—
-**Ishmael:** No, no. This can't be real. I-if what I've known my whole life about this place is... About the Great Lake...
-**Meursault:** She is experiencing heightened emotions.
-**Dante:** Damnit, Ishmael!!
-I could've asked one of the Sinners to stop her, but... Before I even realized what I was doing... I was running toward Ishmael.
-I think it was guilt that pushed me to act. Guilt that I may have played a part in driving Ishmael to this point.
-**Yi Sang:** Dante! You mustn't—
-**Ishmael:** Oh.
-But guilt can sometimes help.
-The figure's face shifted again when I approached Ishmael.
-The white membrane covering their face begins to withdraw, as though an unseen force is peeling it off the skin.
-The mouth didn't come back... but the eyes that looked at us were unmistakably human-shaped.
-They were blinking. With effort.
-**LCCB Agent?:** … … ……. … ……
-**Ishmael:** The membrane... is gone...?
-**Ishmael:** This... When you approached it, this damn white membrane... it... faded.
-**Faust:** It appears that the Golden Bough is counteracting its effects.
-Faust approached us.
-**Faust:** Dante, it appears that the shard of the Golden Bough lodged into your clock is counteracting the infection of this... Pallidification effect to a degree.
-The figure, whose mouth was still wrapped under a pallid membrane, blinks wearily. As though they could understand what we were saying.
-**Ishmael:** ... Counter... acting?
-**Ishmael:** Wait, so with a Golden Bough...
-**Ishmael:** A Mermaid can... Ha ha. A Mermaid can turn back into a human? Is that what you're saying? Did I get that right? Faust?
-**Faust:** ... While that theory has not been properly cross-examined...
-**Ishmael:** Just! ... Just tell me if it's possible.
-Though it was curt... I've never heard such intense desperation in her voice before.
-**Faust:** ... Yes. Although it may be limited to... Mermaids of the Whale that presumably devoured this structure.
-**Ishmael:** Ha... Ha ha...
-**Ishmael:** Manager... Dante... Just what are you...?
-**Ishmael:** Realizing that there was something that I could've done... The memories of that day... the nightmare that I tried so hard to lock away...
-**Ishmael:** They're coming back right before my eyes.
-**Ishmael:** I can see them, vomited from that Whale, sinking, floating in the briny sea... All of them...
-Ishmael looked at me with a vacant expression.
-**Ishmael:** You hear it too, don't you...?
-**Ishmael:** You hear how the waves roared that day...
-Ishmael was right... Emotions of the past begin flooding, roaring before me.
-Ishmael...
-She stands alone in a sea of tall, rolling waves.
-**Dante:** …….
-I nodded, carefully.
-**Ishmael:** ... Once, I was a seafarer.
-**Ishmael:** A Fixer. A sailor.
-**Ishmael:** I was something in that awkward middle ground... which we called Whalers.
-**Ishmael:** Do you understand? No... Do you see them?
-**Ishmael:** Do you see the looks on the faces of those who dared to wager everything... and those who had nothing left to wager?
-**Ishmael:** Whaling ships carry people like them across the waves.
-**Dante:** So... You've seen it yourself? The Whale that devoured this place?
-**Ishmael:** The Whales we've met so far... transform those they devour into something completely different. Into something utterly unrecognizable from who they were before by rearranging and replacing their whole body.
-**Ishmael:** But that Whale... is different.
-**Ishmael:** Those devoured by the Pallid Whale aren't transformed. They're still themselves... just wrapped in a pale membrane.
-**Ishmael:** Hah. I guess it's a stretch to say that they're still themselves.
-**Ishmael:** Sometimes, we'd sail our ship toward the Outskirts.
-**Ishmael:** There, we'd see those ships. Those... false ships.
-**Ishmael:** The ships that have turned completely pallid.
-**Ishmael:** It's an old wisdom among Whalers that those ships must be avoided at all costs, even if it meant going all the way around the Lake they're in.
-**Ishmael:** Because the sailors consumed by that Whale retain everything, their habits, their skills...
-**Ishmael:** Except they wander the Lake only to attack everything they come across.
-**Ishmael:** The Captain of 'the Pequod', our ship...
-**Ishmael:** She had a mission. To hunt that Pallid Whale with her own two hands.
-**Ishmael:** The entire time we sailed on the Pequod... she sermonized our ears off about what a worthy, honorable mission it was to hunt that Whale.
-**Ishmael:** It was annoying, and we knew that she wasn't exactly all there, but...
-**Ishmael:** ... No. Maybe she just knew how to sink the rest of us to the depths of her insanity.
-**Ishmael:** Her mission soon became our very own. To hunt that Pallid Whale became our salvation. Our destiny.
-**Ishmael:** That Captain drove everyone on that ship mad.
-**Ishmael:** When the time finally came to face that Whale, the Whale from which all hatred, all evils of the world spout...
-**Ishmael:** We were promptly crushed. Devoured. Reduced to a scattered pile of driftwood.
-**Ishmael:** When I came to, floating in the vast coldness of the sea, holding onto my dear life to a piece of driftwood... there was nothing left. Nothing.
-**Ishmael:** And when I realized what I was holding onto wasn't a piece of driftwood, but the...
-**Ishmael:** That's why I can never forgive her...
-At a certain point, this stopped being a conversation.
-Ishmael's words grew increasingly aimless like a vortex of the sea, endlessly whirling in place...
-Now, it was clear what Ishmael's mission was. Where the tip of her razor-sharp harpoon aimed.
-It was aimed at the Captain that drove them all to damnation—an overwhelming tide of hatred and obsession burned fiercely in her direction.
-**Ishmael:** I'm going to kill her... with my own two hands...
-There was no room for reason or rationality to convince her otherwise.
-**Dante:** …….
-I suppose bringing up that I saw from Ishmael's obsession...
-... a glimpse of her old Captain... won't do anything to help right now.
-**Dante:** Ishmael... We don't even know if that Captain is still alive.
-**Ishmael:** I was... desperately hanging onto my best mate's coffin. The coffin of someone with whom I'd shared everything. That's when I, through the tempest, saw the Captain.
-**Ishmael:** I saw that fucker standing alone, facing down that Whale as it devoured her ship. Laughing mad.
-**Ishmael:** Her fiercely loyal crew were floating on the surface of the Outskirts sea, powerless to do anything but wait until they too were devoured. But none of that mattered to her.
-**Ishmael:** That bastard is alive.
-**Ishmael:** She has to be alive still. She has to be.
-**Ishmael:** So... I have to find her...
-**Ishmael:** We have to... not before... we kill the Captain...
-**Dante:** Ishmael...
-I wanted to ask her which "we" she was referring to,
-But...
-I was starting to think that nothing I say would improve anything, if it didn't outright bring everything crashing down.
-... That was when an imperceptibly light breeze broke through the silence.
-A solitary butterfly.
-It moved with grace tinged with fragility, as though it did not fear the weight of this heavy silence.
-It took a moment to gently flutter onto a puddle.
-**Ishmael:** …….
-**Faust:** ... That is a butterfly.
-**Ryōshū:** Hmph, you think any ordinary butterfly would wander into a place like this?
-After a quick respite, the butterfly fluttered its wings and took off once again.
-**Sinclair:** It's like... the butterfly is asking us to follow.
-**Heathcliff:** Is it an Abnormality? Finally. I was wondering when they'd show their ugly mugs.
-**Yi Sang:** …….
-**Dante:** It might be a trap... But we're lost. It's the only thing with any sense of direction we have at the moment.
-**Yi Sang:** I am in agreement.
-**Yi Sang:** I am... also quite intrigued by the butterfly.
-**LCCB Agent?:** … … …. …
-**Sinclair:** What do you think they are... saying?
-**Yi Sang:** I have been lending them my ear, yet none has yet to reach me.
-**Faust:** They are speaking in a certain pattern, though I am unable to decipher it.
-**Faust:** It is a code, of sorts. A mix of sound frequencies and encryption patterns.
-**Don Quixote:** Ah...
-Don Quixote was at the far back end of the line, looking back at the figure.
-**Don Quixote:** I suppose... it is true that without Manager Esquire, there could be no resolution to thy predicament...
-When I walked away, the pallid membrane grew over the face again, burying it.
-And... it began to shamble.
-Is it as Ishmael said...? Will they now roam the Great Lake, attacking everyone and everything they come across?
-Not only their physical senses but also their sense of self... forgotten deep under the pallid membrane.
+**Pracownik LCCB?** (*???*): …my… je…ste…dzie…
+**Outis:** Podejrzany osobnik w polu widzenia.
+**Sinclair:** Może to Anomalia? W końcu to filia Lobotomy…
+**Rodion:** T-tak. Lepiej uznajmy, że to Anomalia, i posiekajmy wszystko.
+**Ishmael:** …Chwila, zaczekajcie. To może być ocalały!
+**Outis:** Co? Nie mówiłaś, że nie może tu zostać żaden człowiek?
+**Ishmael:** Właśnie dlatego tak mnie to zdumiewa…
+**Outis:** Hej!
+**Dante:** I-Ishmael! Nie podchodź tak…!
+Ishmael zdecydowanym krokiem podchodzi do tej postaci.
+**Sinclair:** Czy pani Ishmael nie uległa przypadkiem wpływowi jakiejś Anomalii?!
+**Meursault:** Brak takich oznak. Jej wzrok jest zupełnie normalny.
+**Pracownik LCCB?:** Hy… ija.
+Postać, która wydawała z siebie niewyraźne dźwięki, im bliżej podchodzi Ishmael, tym bardziej bieleje.
+**Pracownik LCCB?:** … … … … … …
+**Ishmael:** To niemożliwe.
+**Ishmael:** Przed chwilą mówił jak człowiek. Jestem pewna.
+**Dante:** …Ishmael…
+**Ishmael:** Przecież pan widział…!
+**Dante:** Ishmael! Lepiej się odsuń…
+**Ishmael:** To nie może być… J-jeśli to, co wiem, okaże się nieprawdą, to na tym jeziorze…
+**Meursault:** W tej chwili wystąpiło wzburzenie emocjonalne.
+**Dante:** Kh, Ishmael!!
+Mogłem poprosić któregoś z Grzeszników, a jednak w pewnej chwili sam już biegłem do Ishmael.
+Pewnie pchało mnie poczucie winy, że i ja przyłożyłem rękę do tego, jaka się stała.
+**Yi Sang:** Dante! Nie wolno panu…!
+**Ishmael:** Och.
+Ale może to poczucie winy na coś się przydało.
+Kiedy znalazłem się tuż przy znieruchomiałej Ishmael, twarz tamtej postaci znów się zmieniła.
+Biała zasłona, która ją okrywała, zaczyna znikać, jakby ktoś ją zdzierał.
+Usta nie wróciły… ale patrzyły na nas oczy o ludzkim kształcie.
+Mrugały z ogromnym wysiłkiem.
+**Pracownik LCCB?:** … … … … …
+**Ishmael:** Wróciło…?
+**Ishmael:** Kiedy Kierownik podszedł bliżej… zniknęła. Ta… przeklęta biała skorupa…
+**Faust:** Wygląda to na zneutralizowanie przez Złotą Gałąź.
+Po chwili podeszła do nas Faust.
+**Faust:** Odłamek Złotej Gałęzi w pańskiej głowie, Dante… choć w niewielkim stopniu, zdaje się neutralizować to zjawisko zblaknięcia.
+Istota, której usta wciąż spowijała biała błona, bezsilnie mruga powiekami, jakby rozumiała, co mówimy.
+**Ishmael:** Neutralizować?
+**Ishmael:** Zaraz, czyli… jeśli jest Złota Gałąź…
+**Ishmael:** To syrena, ha, ha… może teraz z powrotem stać się człowiekiem. To pani chce powiedzieć? Dobrze rozumiem? Pani… Faust?
+**Faust:** …Nie zostało to dostatecznie zweryfikowane, ale…
+**Ishmael:** Czy to możliwe! …Proszę mi tylko powiedzieć, czy to możliwe.
+Nie dodała wprawdzie “proszę cię”, ale jej głos brzmiał błagalniej niż kiedykolwiek.
+**Faust:** …Tak. Należy przypuszczać, że przynajmniej syreny wieloryba, który zapewne połknął to miejsce… mogą wrócić.
+**Ishmael:** Ha… Ha, ha…
+**Ishmael:** Kierowniku… Dante… Kim pan, do diabła, jest…
+**Ishmael:** Te wspomnienia z tamtego dnia, które z takim trudem upychałam na dno… Na myśl, że może było jakieś wyjście…
+**Ishmael:** …znów stają mi przed oczami.
+**Ishmael:** Oni wszyscy, wyplute przez tego wieloryba, toną albo dryfują…
+Ishmael popatrzyła na mnie nieruchomym wzrokiem.
+**Ishmael:** Pan to słyszy, prawda…?
+**Ishmael:** Szum fal z tamtego dnia…
+Tak jak mówiła Ishmael… przede mną nie wiadomo kiedy zaczęły się przelewać fale dawnych uczuć.
+Ishmael…
+…stoi pośród wzburzonych fal.
+**Dante:** …
+Ostrożnie skinąłem głową.
+**Ishmael:** …Byłam nawigatorką.
+**Ishmael:** I Fikserką, i marynarzem.
+**Ishmael:** Takie coś pośredniego nazywaliśmy wielorybnikami.
+**Ishmael:** Wie pan? Nie… Widzi pan?
+**Ishmael:** Twarze ludzi, którzy stawiają wszystko na jedną kartę… albo nie mają już nic do postawienia.
+**Ishmael:** Statek wielorybniczy to taki, który wiezie ich przez fale.
+**Dante:** Czyli… widziałaś go na własne oczy? Wieloryba, który połknął to miejsce?
+**Ishmael:** Wieloryby, które dotąd spotkaliśmy… połykają ludzi i przebudowują ich w coś zupełnie innego, na własną modłę.
+**Ishmael:** Ale tamten wieloryb… jest inny.
+**Ishmael:** Ci, których połknął Blady Wieloryb, zachowywali swój kształt w całości, tylko spowici białą błoną.
+**Ishmael:** Ha, choć mówić o “całości” to chyba przesada.
+**Ishmael:** Czasem braliśmy kurs na Peryferia.
+**Ishmael:** I tam po wodzie pływały te… statki, które udają, że są w całości.
+**Ishmael:** Statki, których cały kadłub zbielał.
+**Ishmael:** Wśród wielorybników krąży jak legenda przestroga: takie statki trzeba omijać za wszelką cenę, choćby i nadkładając drogi przez całe jezioro.
+**Ishmael:** Bo taki statek zachowuje przyzwyczajenia i umiejętności swojej dawnej załogi…
+**Ishmael:** …tylko że krąży po jeziorze wyłącznie po to, by napadać na wszystko, co napotka.
+**Ishmael:** Nasz statek… “Pequod” miał pewną kapitan.
+**Ishmael:** Jej celem było właśnie to. Upolować Bladego Wieloryba własnymi rękami.
+**Ishmael:** Przez cały rejs wygłaszała kazania o tym, jaka to cenna i wspaniała rzecz, upolować tego wieloryba.
+**Ishmael:** Uszy nam od tego puchły i wiedzieliśmy, że jest niespełna rozumu, ale…
+**Ishmael:** Nie. Może po prostu doskonale wiedziała, jak doprowadzić nas do obłędu.
+**Ishmael:** Nim się obejrzeliśmy, upolowanie Bladego Wieloryba stało się i dla nas jedynym zbawieniem i przeznaczeniem.
+**Ishmael:** Doprowadziła do szaleństwa wszystkich na pokładzie. Ta kapitan.
+**Ishmael:** W końcu stanęliśmy oko w oko z wielorybem, z którego podobno bucha wszelka nienawiść i całe zło…
+**Ishmael:** …i wszystko zostało straszliwie zmiażdżone i połknięte.
+**Ishmael:** Kiedy doszłam do siebie w lodowatej wodzie, uczepiona kawałka drewna, przed oczami nie zostało nic… Nic.
+**Ishmael:** Dopiero wtedy zrozumiałam, że to, czego się trzymam… to nie był zwykły kawałek drewna.
+**Ishmael:** Dlatego nie mogę jej wybaczyć…
+W pewnej chwili słowa Ishmael przestały być rozmową.
+Bezcelowy monolog krążył wokół siebie samego jak wir mącący morską toń.
+Teraz już aż nazbyt wyraźnie było widać, ku czemu zmierza Ishmael, w co celuje ostro wyostrzony harpun.
+W kapitan, która zaprowadziła wszystkich do zguby. Płonęła ku niej palącą nienawiścią i obsesją.
+**Ishmael:** Muszę… ją zabić… własnymi rękami.
+Nie było tu żadnej szczeliny, przez którą mógłby się wcisnąć rozsądek czy chłodna myśl.
+**Dante:** …
+Że kiedy przyjrzałem się tej obsesji, mignął mi w niej obraz kapitan, o której mówiła Ishmael…
+…to teraz nic by nie pomogło.
+**Dante:** Ale Ishmael… nie wiadomo nawet, czy ta kapitan wciąż żyje.
+**Ishmael:** Kiedy… przeżyłam, uczepiona trumny przyjaciółki, z którą dzieliłam wszystko…
+**Ishmael:** …ta jędza do samego końca walczyła z nim sama na pożeranym statku… i się śmiała.
+**Ishmael:** Załoga, która oddała za nią życie, dryfowała po morzu i Peryferiach i szła na pożarcie, a ona nawet o nich nie myślała.
+**Ishmael:** Ta gnida żyje.
+**Ishmael:** Musi żyć. Ona musi żyć.
+**Ishmael:** Więc… muszę ją znaleźć…
+**Ishmael:** Dopóki nie zabijemy… tej kapitan… nigdy…
+**Dante:** Ishmael…
+“Kogo masz na myśli, mówiąc ‘my’?”
+…chciałem zapytać, ale…
+…właśnie wtedy, gdy uznałem, że i to przyniosłoby raczej rozpad niż pomoc…
+…w nasze milczenie wcisnął się lekki powiew.
+Był to tylko jeden motyl.
+Szlachetny i kruchy, jakby ta ciężka cisza nie budziła w nim najmniejszego lęku.
+Motyl przysiadł na chwilę na kałuży.
+**Ishmael:** …
+**Faust:** …Motyl.
+**Ryōshū:** Phi, myślisz, że zwykły motyl latałby w takim miejscu?
+Motyl na kałuży znów zatrzepotał skrzydłami i z wolna odleciał.
+**Sinclair:** Jakby chciał, żebyśmy szli za nim.
+**Heathcliff:** Anomalii ani widu, ani słychu, aż tu w końcu jakaś się pokazała?
+**Yi Sang:** …
+**Dante:** To może być pułapka… ale skoro zgubiliśmy kierunek, może nie mamy za czym innym iść.
+**Yi Sang:** Jestem za.
+**Yi Sang:** I mnie samego… to zaciekawiło.
+**Pracownik LCCB?:** … … … …
+**Sinclair:** Co oni… cały czas mówią?
+**Yi Sang:** Niczego nie mówili. Przysłuchiwałem się.
+**Faust:** Jest w tym pewna regularność… ale nie da się tego odczytać.
+**Faust:** Przypomina to rodzaj szyfru. Wykorzystuje system fal dźwiękowych i wzorów kodowania.
+**Don Quixote:** Ach…
+Na samym końcu szeregu Grzeszników Don Quixote oglądała się za siebie.
+**Don Quixote:** Zaiste… bez Mości Kierownika tuż obok nic się tu wskórać nie da…
+Kiedy się oddaliłem, biel znów przykryła tamtą twarz.
+A potem… powoli ruszyło z miejsca.
+Czy tak jak mówiła Ishmael… zmienią się teraz w istoty, które rzucają się na wszystko, co napotkają?
+A całe ich “ja” i wszystkie zmysły znikną pod białą błoną.
 
-### Etap 5-26 · Jezioro i Motyl
+### Etap 5-26 · Jezioro i motyl
 
-*Miejsce: Opuszczony Statek Wiertniczy Lobotomy Corp.*
+*Miejsce: Gdzieś na statku wiertniczym filii Lobotomy Corp.*
 
-> Podążając za tajemniczym motylem, zapuściliśmy się w głąb filii. W środku czekał na nas człowiek o falującej jak woda głowie.
+> Idąc za tajemniczym motylem, zagłębiliśmy się w filię. W środku czekał ktoś o chlupoczącej głowie.
 
 *— Po walce —*
 
-#### Abandoned Lobotomy Corp. Drilling Ship
+#### Gdzieś na statku wiertniczym filii Lobotomy Corp.
 
-**LCCB Agent?** (*Mermaid*): … … …. …
-**Sinclair:** The Mermaids... I think there's less of them now...
-Someone stood there, waiting for us. He must have arrived here much earlier than we have.
-**???:** Quite the arduous journey you've endured.
-The butterfly we were following folded its wings and settled gently...
-... into his sloshing head.
-The figure's voice was clear and precise unlike that of the Mermaids.
-And not like an Abnormality.
+**Pracownik LCCB?** (*Syrena*): … … … …
+**Sinclair:** Syren… jest coraz mniej…
+Ktoś tam był, jakby czekał na nas od dawna.
+**???:** Niełatwą zapewne mieliście drogę.
+Motyl, za którym szliśmy… powoli złożył skrzydła i przysiadł…
+…wewnątrz jego chlupoczącej głowy.
+Wyraźne, staranne słowa nie przypominały mowy syren, które tu spotykaliśmy.
+Ani Anomalii.
 **Outis:** …!
-**Sinclair:** I didn't expect to find any unharmed survivors...
-**Dante:** No, wait. Is he... a Distortion...?
-**Heathcliff:** Oi, clockhead. You friends with that bowlhead?
-**Gregor:** A Distortion? Like... that Bingbong's Bar & Fryers owner from earlier?
-**???:** I see that many of you are rather flummoxed by my appearance.
-**???:** This is but one of the many ways one may choose to understand the journey that is the world.
-**???:** So, please do not be so wary.
-**Don Quixote:** Oooh... Thy head... splishes and sploshes so.
-**???:** Under the night sky where the stars have gone out, I await the coming dawn.
-**Rim** (*???*): Call me Rim.
-**Yi Sang:** …….
-**Outis:** We're not here to introduce ourselves. So why don't we cut to the chase.
-**Outis:** Explain yourself. You must have some reason for coming to this mad Mermaid-infested place.
-**Outis:** And we didn't see any other boat than our own by the docks of this structure. So explain how you—
-**Rim:** I have no need of ships should I wish to cross the ocean.
-**Rim:** I am simply here to have a look at all of you.
-**Hong Lu:** Wow~ We're really starting to put our name out there!
-**Rim:** You are those who follow the bough's golden ray.
-**Rodion:** Okay, if you're here to see us, knowing what we're looking for...
-**Rodion:** ... No way, are you about to tell us where the Golden Bough is?
-**Gregor:** Huh, isn't it obvious that he's here to stop us from—
-**Rim:** Yes, indeed I am.
-**Gregor:** ... Man, I'm really off my game.
-**Rim:** To seek the bough within this structure is to understand the futility of time.
-I still can't sense the Golden Bough this deep into the Branch; there was truth to what he said. The Bough was no longer here.
-**Don Quixote:** Then to where must we journey?!
-**Rim:** I am certain that you are already aware that there are parties other than your own that are interested in the Boughs.
-**Rim:** You have surrendered one to them after toiling for it, in fact.
-**Gregor:** Tsk...
-**Sinclair:** H-how do you know that?
-**Rim:** The Whale, once fated to roam the Outskirts for all eternity... is now drawn by that same incandescent, gilded calling.
-**Outis:** You're saying that the Whale came from the Outskirts all the way to the Great Lake of U Corp. for the Golden Bough?
-**Rim:** Quite. And swallowed this structure whole with that delicate Bough.
-**Rim:** The Abnormalities here have also left with that magnificent yet fragile Whale, drawn by that selfsame calling.
-**Rim:** What you seek is no longer to be found here.
-**Hong Lu:** Excuse me, why are you sharing this information with us?
-**Rim:** It matters not who lays claim upon the Golden Bough, or to what end they use it. It is no more than a mere fluttering of wings.
-**Rim:** We simply seek to steer the echoes of that fluttering toward a better direction.
-**Ryōshū:** We? Who are you talking about?
-**Rim:** We are those who watch all, those who bide the time. Those who will be sovereigns of a Star.
-**Rim:** Yet, we are those who cannot all embody the same Star.
-A red mark briefly flashed on his head.
-I've seen that mark before.
+**Sinclair:** A podobno nie miało tu być nikogo, kto by ocalał nietknięty…
+**Dante:** Nie, to… Zniekształcenie…?
+**Heathcliff:** Ej, Zegarowy Łbie! To twój kumpel?
+**Gregor:** Zniekształcenie, czyli coś jak ten… szef tej kurczakarni, co się zwała jakoś tak?
+**???:** Wieleż w was zdumienia.
+**???:** To jedynie jeden ze sposobów przyjmowania świata.
+**???:** Nie ma powodu, by tak się wzdrygać.
+**Don Quixote:** Ooo… Głowa mu… chlupocze…
+**???:** Ja, który pod niebem o zgasłych gwiazdach czekam na dzień, co kiedyś nadejdzie…
+**Rim** (*???*): …zwę się Rim.
+**Yi Sang:** …
+**Outis:** Nie zamierzamy się sobie przedstawiać, więc będę tylko zadawać pytania.
+**Outis:** Mów, po co tu przyszedłeś. Chyba nie zjawiłeś się bez wyraźnego powodu w miejscu, gdzie są tylko oszalałe syreny.
+**Outis:** Przy statku wiertniczym cumowała tylko jedna łódź, ta, którą przypłynęliśmy. Więc jak ty…
+**Rim:** Gdy zechcę przebyć morze, łodzi mi nie trzeba.
+**Rim:** Przybyłem tu jedynie po to, by was ujrzeć.
+**Hong Lu:** Ojej~ Mam wrażenie, że robimy się sławni!
+**Rim:** Jesteście tymi, którzy podążają tam, gdzie świeci złoty blask gałęzi.
+**Rodion:** Skoro o tym wie i przyszedł nas zobaczyć…
+**Rodion:** To co, może chce nam powiedzieć, gdzie jest Złota Gałąź?
+**Gregor:** Hę, na pierwszy rzut oka to raczej przyszedł nam w tym przeszkodzić…
+**Rim:** Owszem.
+**Gregor:** …Co się ze mną ostatnio dzieje? No nie.
+**Rim:** Kto szuka gałęzi w tym budynku, ten pojmie jedynie daremność czasu.
+To, że wciąż nie czuję Złotej Gałęzi, znaczy, że jak powiedział, w tej filii jej nie ma.
+**Don Quixote:** Dokądże zatem mamy się udać?!
+**Rim:** Zaznaliście już zapewne tego, że gałęzie wabią nie tylko was.
+**Rim:** Ba, odebrano wam nawet jedną, zdobytą z takim trudem.
+**Gregor:** Tsk…
+**Sinclair:** S-skąd pan o tym wie?
+**Rim:** …Nawet wieloryb, któremu pisane było błąkać się po Peryferiach, czuje w pełni ów olśniewający blask.
+**Outis:** Chcesz powiedzieć, że przez Złotą Gałąź ten wieloryb, który powinien siedzieć na Peryferiach, przypłynął aż tutaj, na jezioro U Corp. w Gnieździe?
+**Rim:** Bez wątpienia. A krucha gałąź z tego budynku została przezeń połknięta w całości.
+**Rim:** Anomalie, które tu były, także poddały się temu wabieniu i odpłynęły z wielorybem, potężnym, a zarazem wiotkim.
+**Rim:** Tego, za czym gonicie, już tu nie ma.
+**Hong Lu:** Czemu pan nam o tym mówi?
+**Rim:** W czyje ręce trafi Złota Gałąź i do czego zostanie użyta, to tylko drobny trzepot skrzydeł.
+**Rim:** My zaś… kierujemy jedynie echo tego trzepotu na lepszy tor.
+**Ryōshū:** My? Kto to taki?
+**Rim:** Ci, którzy patrzą na wszystko i czekają swej pory: przyszli panowie Gwiazdy.
+**Rim:** I zarazem my, z których nie każdy może stać się tą samą Gwiazdą.
+Na jego głowie błysnął czerwony znak i znowu zniknął.
+Znajomy znak.
 **Sinclair:** …!
-**Yi Sang:** Those who watch, you say...
-Yi Sang shot a silent gaze in Rim's direction.
-**Yi Sang:** Rim.
-**Yi Sang:** Have you also watched the breaking of the League, then? Have you any idea of what fate has befallen our old fellows?
-**Rim:** I do.
-**Yi Sang:** Yet you have done... naught but observe?
-**Rim:** …….
-**Hong Lu:** Is he one of your old... friends, Yi Sang?
-**Yi Sang:** A part of my life that you have witnessed afore.
-**Yi Sang:** One of those who left when the League of Nine scattered into the winds.
-**Yi Sang:** You have last uttered to me that you would journey to the ocean, yet...
-**Rim:** Indeed, I was one of them. Once.
-**Rim:** I shall answer your question, Yi Sang. You ask whether I have done naught but watch?
-**Rim:** That is a question born of vacuity.
-**Rim:** For you, the League is dead. Yet, for some, its death was but a beginning.
-**Rim:** I am certain that you are... well aware of that yourself.
-**Rim:** When does something end? When does something begin? The distinction is arbitrary and signifies naught.
-**Rim:** The shattering of the League was a beginning for Brother Young-ji as well.
-**Yi Sang:** …….
-**Yi Sang:** I see... You have cast it aside long, long time ago.
-**Rim:** My eyes were simply opened to the stem of this world.
-**Rim:** The singular, yet all-important stem.
-**Rim:** Once your eyes are opened to it... everything else becomes...
-**Rim:** ... As hollow as the fall of wilted petals.
-**Ishmael:** I just need to know one thing.
-**Ishmael:** If... the Golden Bough is inside the Whale that devoured this place... And if the Golden Boughs can really...
-**Ishmael:** Somehow... counteract the Pallidification effects...
-Ishmael's breathing was quick and light. She couldn't finish her sentence.
-**Rim:** It can be said that, indeed, what you believe, what you wish to be true, is correct.
-**Ishmael:** …….
-**Ishmael:** I see.
-**Rim:** I hope I have been a useful signpost to you all.
-**Yi Sang:** To where do you seek to depart again?
-**Rim:** I was once a mere pond who only knew where the sea, the rivers, and the City were.
-**Rim:** Now I seek to reach there with my wings.
-**Rim:** That is all.
-**Outis:** Stop right there... You know too much! Think we're about to let you leave, just like that?
-**Rim:** Pity. Try as you might to hold me now, I flow betwixt your fingers.
-**Rim:** Well, then.
-With that, he stepped into the puddle... and disappeared into its depths.
+**Yi Sang:** Patrzą, powiadasz…
+Yi Sang w milczeniu przyglądał się temu, który nazwał się Rim.
+**Yi Sang:** Rimie.
+**Yi Sang:** Czy zatem wiesz także o kresie Koła Dziewięciu? Czy wiesz, jak runęli nasi dawni przyjaciele?
+**Rim:** Wiem.
+**Yi Sang:** I na to także… jedynie patrzyłeś?
+**Rim:** …
+**Hong Lu:** Yi Sang, czy to może… jeden z twoich dawnych przyjaciół?
+**Yi Sang:** To cząstka mego życia, którą i wy przez chwilę oglądaliście.
+**Yi Sang:** Jeden z tych, którzy rozpierzchli się, gdy Koło Dziewięciu… się rozpadło.
+**Yi Sang:** Mnie mówiłeś, że idziesz nad morze, a…
+**Rim:** Tak, byłem niegdyś jednym z nich.
+**Rim:** Odpowiem ci, Yi Sangu. Pytasz, czy jedynie patrzyłem.
+**Rim:** Jest to pytanie z próżni zrodzone.
+**Rim:** Mówisz, że Koło Dziewięciu dobiegło kresu, lecz dla kogoś był to zarazem początek.
+**Rim:** Ty wiesz to… najlepiej, czyż nie?
+**Rim:** Czy to stan końca, czy początku. Nadawać temu obiektywną definicję jest doprawdy bez sensu.
+**Rim:** Rozbicie było początkiem i dla brata Young-jiego.
+**Yi Sang:** …
+**Yi Sang:** Tak… Czyli ty porzuciłeś to już dawno.
+**Rim:** Ujrzałem nurt świata.
+**Rim:** Jeden jedyny, prosty i ważny nurt.
+**Rim:** Kto zdoła go poczuć, dla tego wszystko inne… jest zaledwie…
+**Rim:** …ulotne jak opadłe płatki.
+**Ishmael:** Proszę mi odpowiedzieć tylko na jedno.
+**Ishmael:** Jeśli wieloryb, który połknął to miejsce, rzeczywiście zjadł Złotą Gałąź… i jeśli ta gałąź naprawdę…
+**Ishmael:** …łagodzi to zjawisko zblaknięcia…
+Ishmael nie zdołała dokończyć, tylko oddychała szybko i cicho.
+**Rim:** Rzec można, że to, co myślisz i czego pragniesz, jest słuszne.
+**Ishmael:** …
+**Ishmael:** Rozumiem.
+**Rim:** Tyle drogowskazu chyba wam wystarczy.
+**Yi Sang:** Znów gdzieś pędzisz?
+**Rim:** Wówczas byłem stawem: znałem tylko miejsca, gdzie leżą morze, rzeki i Miasto, i trwałem w bezruchu…
+**Rim:** Teraz pragnę dosięgnąć ich własnymi skrzydłami.
+**Rim:** Tylko tyle.
+**Outis:** Stój… Myślisz, że tak łatwo puścimy kogoś, kto tyle wie?!
+**Rim:** Żałuję, lecz choćbyście mnie teraz pochwycili w garść, przecieknę wam przez palce.
+**Rim:** A zatem, żegnajcie.
+Rzekłszy to, przeszedł przez kałużę na posadzce i zniknął.
 
-### Etap 5-27 · Jezioro i Motyl 2
+### Etap 5-27 · Jezioro i motyl 2
 
-*Miejsce: Opuszczony Statek Wiertniczy Lobotomy Corp.*
+*Miejsce: Gdzieś na statku wiertniczym filii Lobotomy Corp.*
 
-> Człowiek imieniem Rim zniknął jak ze snu — niczym motyl wzbijający się znad tafli wody. Pozostawił nam w pamięci znajomy czerwony znak.
-> …Syreny znów nadciągają.
+> Jak motyl, który na chwilę przysiadł na wodzie i odfrunął, ten cały Rim zniknął niczym sen. A nam przypomniał się znajomy czerwony znak, który kiedyś widzieliśmy.
+> …Znów nadciągają syreny.
 
 *— Przed walką —*
 
-#### Abandoned Lobotomy Corp. Drilling Ship
+#### Gdzieś na statku wiertniczym filii Lobotomy Corp.
 
-**LCCB Agent?** (*Mermaid*): …. … …. …
-Pallid bipedals began to fill the void Rim left behind.
-**Meursault:** It can be deduced that it was his influence that kept the Mermaids at bay.
-**Rodion:** But why...?
-**Faust:** I can only theorize that their primal sense of certain ebbs and flows of energy remained even as their reason eroded.
-**Gregor:** You're saying that he scared 'em off or something...?
-**Dante:** Sinclair, on his forehead, there was...
-**Sinclair:** ... Yeah.
-The one who bisected Kromer with a flick of his wrist. The one who silently approached me to talk.
-I remember the one marked with the bright red sign.
+**Pracownik LCCB?** (*Syrena*): … … … …
+Tam, gdzie przed chwilą stał Rim, znów zaczęły się zbierać białe dwunogie istoty.
+**Meursault:** Można przypuszczać, że syreny nie atakowały z powodu jego wpływu.
+**Rodion:** Ciekawe dlaczego…?
+**Faust:** Można jedynie przypuszczać, że nawet gdy rozum wyparuje, zostaje instynkt wyczuwający pewne przepływy energii.
+**Gregor:** Czyli co, wystraszyły się go…?
+**Dante:** Sinclair, na jego czole też…
+**Sinclair:** …Tak.
+Ten, który jednym ruchem ręki rozpłatał Kromer, który bezszelestnie podszedł do mnie i zagadał…
+Pamiętam go, z czerwonym znakiem jaśniejącym na czole.
 
-### Etap 5-29 · Jezioro i Motyl 3
+### Etap 5-29 · Jezioro i motyl 3
 
-*Miejsce: Opuszczony Statek Wiertniczy Lobotomy Corp.*
+*Miejsce: Gdzieś na statku wiertniczym filii Lobotomy Corp.*
 
-> Zgodnie ze słowami Rima wewnątrz filii nie zostało ani śladu po Złotej Gałęzi.
-> …Pozostaje nam odszukać Wieloryba, o którym mówił.
+> Tak jak mówił Rim, w filii nie było śladu Złotej Gałęzi.
+> …Trzeba będzie, jak radził, odszukać ten cały wieloryb.
 
 *— Po walce —*
 
-#### Abandoned Lobotomy Corp. Drilling Ship
+#### Gdzieś na statku wiertniczym filii Lobotomy Corp.
 
-**Ishmael:** Looks like Rim wasn't lying. I don't think there's a Golden Bough here.
-**Ishmael:** I don't feel the bough, either.
-**Ishmael:** Now... what will you do?
-**Meursault:** All organic matter other than us in this Lobotomy Corp. Branch have doubtless been infected.
-**Rodion:** That Rim guy... If he's got that mark...
-**Rodion:** You think he's in cahoots with the flying blue kid from before? ... Are we gonna be okay?
-**Hong Lu:** Well, he did help us at the end of the day. Even if he approached us very quietly.
-**Ryōshū:** N.W.C.D. What were we supposed to do?
-**Sinclair:** I guess so. There was nothing we could've done.
-**Sinclair:** Still... I don't think Demian held any animosity against us.
-**Ryōshū:** Not against you, maybe.
-**Outis:** Executive Manager. I still remain doubtful of that man's intentions.
-**Outis:** He didn't even share with us what their goals were before fleeing the scene.
-**Heathcliff:** Oi, you must know something about the bowlhead. You knew that bloke, didn't you?
-**Yi Sang:** Rim has changed too much... I cannot even begin to fathom his intentions.
-**Dante:** Let's... get out of here first.
-**Dante:** It's pretty clear that the Golden Bough isn't here anymore...
-**Don Quixote:** ... What fate befalls those who remain?
-**Meursault:** A fate we can do nothing about.
-**Don Quixote:** I am well aware, yet...
-**Heathcliff:** I think I understand how you're feeling. But sometimes, you just gotta learn to let go.
-**Heathcliff:** If there's anything I've learned from my life... it's that some things are too far gone to be helped.
-**Don Quixote:** ... Very well, Sir Heathcliff.
-**Rodion:** What's gotten into you, Heath? Didn't know you knew how to comfort someone like that~
-**Heathcliff:** ... Ugh. I wasn't going to suffer that lass's gloom.
-With the Pallid Mermaids' unintelligible signals echoing behind us futilely... we decided to leave the Lobotomy Corp. Branch.
-We will likely never understand them.
+**Ishmael:** Tak jak mówił ten Rim, Złotej Gałęzi tu chyba nie ma.
+**Ishmael:** Ja też niczego nie wyczułam.
+**Ishmael:** I co teraz… pan zrobi?
+**Meursault:** Wszyscy w filii poza nami wydają się skażeni.
+**Rodion:** Ten cały Rim… skoro ma ten znak…
+**Rodion:** …to jest kimś podobnym do tego latającego niebieskiego smyka, którego spotkaliśmy ostatnio… Czy to aby dobrze?
+**Hong Lu:** Faktycznie… jak spojrzeć na skutki, to nam pomógł. Choć podszedł bardzo cicho.
+**Ryōshū:** N. D. Z. Co niby mogliśmy zrobić?
+**Sinclair:** Racja. Pewnie i tak nic byśmy nie poradzili.
+**Sinclair:** Ale… Demian chyba nie miał wobec nas złych zamiarów.
+**Ryōshū:** No, może do ciebie jednego nie miał.
+**Outis:** Kierowniku, nie ma żadnego dowodu, że temu człowiekowi można ufać.
+**Outis:** Ostatecznie umknął, nie mówiąc jasno, jaki jest ich cel.
+**Heathcliff:** Ej, przecież się znacie, coś tam musisz wiedzieć. Nic?
+**Yi Sang:** Tak bardzo się zmienił od czasu, gdy go znałem… że nie umiem się w tym połapać.
+**Dante:** Na razie… wynośmy się stąd.
+**Dante:** Wygląda na to, że Złotej Gałęzi tu nie ma, to pewne…
+**Don Quixote:** …A co się stanie z tymi, którzy tu zostaną?
+**Meursault:** Nic na to nie poradzimy.
+**Don Quixote:** Wiem o tym, ale…
+**Heathcliff:** …Mniej więcej wiem, co myślisz, ale z czego trzeba zrezygnować, z tego się rezygnuje.
+**Heathcliff:** Na niektóre rzeczy jest już za późno. Tego mnie nauczyło życie.
+**Don Quixote:** …Pojmuję.
+**Rodion:** A to dopiero! Kto by pomyślał, że umiesz kogoś pocieszyć?
+**Heathcliff:** …Kh. Lepsze to, niż patrzeć na tę jej minę.
+Nie zważając na ich sygnały, których pewnie nigdy nie zrozumiemy…
+…wyszliśmy przez wejście z filii.
 
 ### Etap 5-30 · Harpuny
 
-*Miejsce: Wejście na Statek Wiertniczy Lobotomy Corp.*
+*Miejsce: Wejście na statek wiertniczy filii Lobotomy Corp.*
 
-> Czekaliśmy na dołączenie Wergiliusza, gdy całą placówką wstrząsnęło uderzenie. Wybiegliśmy na zewnątrz i ujrzeliśmy groźnie wyglądające jednostki wyłaniające się z mgły.
+> Czekaliśmy na Vergiliusa, gdy filią wstrząsnął nagły cios. Wybiegliśmy w pośpiechu i zapatrzyliśmy się w mgłę… a z niej zaczął się wyłaniać groźnie wyglądający statek.
 
 *— Przed walką —*
 
-#### Abandoned Lobotomy Corp. Drilling Ship
+#### Gdzieś na statku wiertniczym filii Lobotomy Corp.
 
-**Dante:** No Golden Bough, no survivors...
-**Ryōshū:** A.T.F.N.
-**Ryōshū:** No. It was a good chance to observe art crafted from a different perspective. I suppose all that wasn't for nothing. Heh.
-**Rodion:** Well~ We're going to be a-okay. A big win always follows a big loss like this~
-**Gregor:** We're going to have to scour the middle of the Great Lake to find that Bough... Mm. Maybe I should've learned how to swim...
-**Ishmael:** If we are to believe Rim, that Golden Bough... is inside the Pallid Whale.
-**Don Quixote:** Are we truly journeying in search of the Pallid Whale...
-**Don Quixote:** A Whale as big as a windmi— I mean, as large as a mansion? Nay, as grand as a castillo?
-**Rodion:** Can... we even catch something like that?
-**Rodion:** Even if we catch up to it, what then? Ask it nicely to please puke the Bough back into our palms?
-**Rodion:** Guys, maybe we should just go back...
-**Ishmael:** Go back?
-**Rodion:** Oh, I-I mean~
-**Ishmael:** And then what? What are you going to do after we 'go back'? What, give up the Golden Bough, just like that?
-**Ishmael:** Pretend like nothing happened and just move on to our next mission?
-**Faust:** …….
-**Ishmael:** I don't know how or when it's become acceptable in this group to throw away a Golden Bough just like that, but...
-**Ishmael:** ... not me. I'm not going back. I've endured too much to go back now...
-**Ishmael:** There was just ONE thing that kept me going in this shitty company. One thing.
-**Ishmael:** And you know what that is, Faust.
-**Faust:** …….
-**Faust:** It is as Ishmael said. Abandoning the Golden Bough retrieval in the present situation is not permitted. Success is still within reach.
-**Faust:** But... we cannot move at this moment.
-**Faust:** It would be best that we rendezvous with Vergilius before discussing our next course of action.
-**Heathcliff:** Hah, I see. It's that stupid law of the Great Lake again, huh?
-**Faust:** Yes, it is. We have 2 hours remaining.
-**Hong Lu:** Wow! Good work, Heathcliff! You're so smart.
-**Heathcliff:** You little...
-**Sinners:** Woah!
-A sudden shock shook everyone.
-**Dante:** Let’s get outta here first!
+**Dante:** Koniec końców ani Złotej Gałęzi, ani ocalałych…
+**Ryōshū:** Z. P. R.
+**Ryōshū:** Nie. Mogłam obejrzeć dzieło z zupełnie nowej perspektywy, więc nie było źle. Hm.
+**Rodion:** E tam~ Będzie dobrze! Jak cię tak oskubią do czysta, to zwykle znak, że zaraz przyjdzie wielka wygrana~
+**Gregor:** Coś mi się widzi, że żeby znaleźć tę gałąź, trzeba będzie brodzić po samym środku jeziora… Ech. Trzeba się było nauczyć pływać…
+**Ishmael:** Jeśli wierzyć temu człowiekowi, Złotą Gałąź połknął Blady Wieloryb.
+**Don Quixote:** Naprawdę ruszamy? Wielkiego jak wiatrak… nie, jak dom… nie…? Jak zamczysko?
+**Don Quixote:** Szukać Bladego Wieloryba?
+**Rodion:** Damy radę złapać… coś takiego?
+**Rodion:** A nawet jak złapiemy… to jak dostaniemy Złotą Gałąź? Każemy mu ją wypluć?
+**Rodion:** Może lepiej zawrócić…
+**Ishmael:** Zawrócić?
+**Rodion:** Ach… n-no bo~
+**Ishmael:** A po powrocie co pan zrobi? Ach, no tak, zrezygnuje ze Złotej Gałęzi?
+**Ishmael:** Ot tak, uzna, że nic się nie stało, i przejdzie do następnej operacji?
+**Faust:** …
+**Ishmael:** Może w tym towarzystwie przyjęło się tak rezygnować ze Złotej Gałęzi, nie wiem…
+**Ishmael:** Ale tak czy inaczej, ja nie wracam. Wie pan, ile mnie kosztowało, żeby wytrwać aż dotąd…
+**Ishmael:** Odkąd wstąpiłam do tej przeklętej firmy, wytrzymywałam z jednego jedynego powodu.
+**Ishmael:** Faust, ty wiesz, prawda?
+**Faust:** …
+**Faust:** Tak jak mówi pani Ishmael, w obecnej sytuacji rezygnacja z odzyskania Złotej Gałęzi jest niedopuszczalna.
+**Faust:** Jednak… w tej chwili nigdzie nie popłyniemy.
+**Faust:** Najwłaściwiej będzie dołączyć do pana Vergiliusa i z nim omówić dalsze kroki.
+**Heathcliff:** Ha, to znowu to? Znowu przez te parszywe zasady jeziora, tak?
+**Faust:** Tak, właśnie tak. Zostały jeszcze około dwie godziny.
+**Hong Lu:** Brawo, Heathcliff. Bardzo bystrze.
+**Heathcliff:** Ty…
+**Grzesznicy:** Aaa!
+Nagły, potężny wstrząs zachwiał wszystkimi.
+**Dante:** N-najpierw wyjdźmy na zewnątrz!
 
-#### Lobotomy Corp. Drilling Ship Entrance
+#### Wejście na statek wiertniczy filii Lobotomy Corp.
 
-**Don Quixote:** W-what madness is this?!
-**Meursault:** I observe multiple ships on the horizon, beyond the wall of mist. None of their silhouettes resemble Mephistopheles.
-**Gregor:** W-what the... Misfire, maybe?
-**Heathcliff:** W-wait! Look around!
-**Heathcliff:** The water level... it'll be up to our britches any minute!
-It was as Heathcliff said. When we first got to this branch, the water level was down there... But now, it had risen high enough that the waves were lapping at the platform we were standing on.
-**Faust:** It's high tide. It appears that this Lake's water levels rise and fall depending on the time of day.
-**Meursault:** They have launched something in our direction.
-**Outis:** Brace for impact! Here comes another!
-**Gregor:** So... not a misfire, then...
-Numerous harpoons suddenly riddled the ground we were on.
-We were being bombarded with harpoon shots—flung with nary a care whether it hit someone or not.
-**Ryōshū:** Agh...
-Ryoshu parried a few harpoons away with the back of her sword, but there were simply too many.
-**Gregor:** It's those Twithook Pirates again, huh... Gotta say, I can respect their tenacity.
-**Ishmael:** Those trash are here only thanks to your very stubborn mercy, Dante.
-**Dante:** …….
-**Don Quixote:** Say not such things... What Manager Esquire did that day was a judgment most noble. 'Twas not an easy decision, forsooth...
-**Heathcliff:** Wait! Just use your noggins for once.
-**Heathcliff:** They're bound to that Lake, just as we are to this one.
-**Heathcliff:** Harpoon us all they want, it's not like them sods can drag their ships toward us. So, in the meanwhile... whassit...
-**Ishmael:** No.
-**Ishmael:** That's... not what the Pirates use harpoons for.
-**Dante:** …….
-**Dante:** So that's how...
-**Jolly Pirate** (*Twinhook Pirates*): Ha ha, now ye know why they call us the Twinhooks!
-**Jolly Pirate:** Are ye ready, kids? Who wants to ride the harpoon?!
+**Don Quixote:** C… co… co to było?!
+**Meursault:** Za mgłą widzę kilka statków. Żaden nie ma sylwetki Mephistophelesa.
+**Gregor:** C-co jest… Ktoś przypadkiem wystrzelił?
+**Heathcliff:** Z-zaraz, chwila! To was teraz obchodzi?
+**Heathcliff:** Przecież wcześniej woda nie sięgała aż tutaj!!
+Tak jak krzyczał Heathcliff, lustro wody, które, kiedy wchodziliśmy, było daleko w dole, podniosło się niepostrzeżenie prawie do poziomu platformy filii, na której staliśmy, i chlupotało u naszych stóp.
+**Faust:** Przypływ. Wygląda na to, że na tym jeziorze z upływem czasu poziom wody znacznie się podnosi i opada.
+**Meursault:** Coś wystrzelono.
+**Outis:** Przygotować się na uderzenie! Następne leci!
+**Gregor:** Czyli jednak… nie przypadkiem…
+W posadzkę jeden po drugim wbijały się harpuny.
+Leciały bezlitośnie, jakby nikogo nie obchodziło, czy trafią w człowieka, a my tylko w popłochu robiliśmy uniki.
+**Ryōshū:** Agh…
+Ryōshū zdołała odbić grzbietem miecza kilka lecących harpunów… ale wszystkich nie dało się odeprzeć.
+**Gregor:** To te… Dwa Hamaki… Za tę upierdliwość to ich naprawdę podziwiam.
+**Ishmael:** Kierowniku, to pewnie męty, które zwołała ta, którą pan koniecznie musiał oszczędzić.
+**Dante:** …
+**Don Quixote:** Nie mów tak… Mości Kierownik powziął wówczas wzniosłą decyzję, na jaką mało kogo stać…
+**Heathcliff:** Chwila! Wystarczy trochę ruszyć głową.
+**Heathcliff:** Skoro my jesteśmy uwiązani do jeziora, to oni też, nie?
+**Heathcliff:** No to niech sobie walą tymi harpunami do woli, statku tu i tak nie przyprowadzą… więc w międzyczasie… no, ten.
+**Ishmael:** Nie.
+**Ishmael:** Zwykle… piraci strzelają harpunami w zupełnie innym celu.
+**Dante:** …
+**Dante:** Więc można i tak…
+**Wesoły pirat** (*Piraci Dwóch Haków*): Ha, ha, po to właśnie mamy haki, żeby tak się podciągnąć!
+**Wesoły pirat:** Kto chce się przejechać na harpunie? Ja! Ja!
 
 ### Etap 5-32 · Starszy Brat
 
-*Miejsce: Wejście na Statek Wiertniczy Lobotomy Corp.*
+*Miejsce: Wejście na statek wiertniczy filii Lobotomy Corp.*
 
-> Sprawnie odpierałem nacierających piratów, lecz przemknęło mi przez myśl, że to zaledwie zwiad. Największy i najbardziej okazały okręt ich floty wciąż nie zarzucił na nas haków…
+> Rozprawialiśmy się z piratami, którzy nas napadli, ale nagle przemknęło mi przez myśl, że to tylko przygrywka. Skoro już o tym mowa, największy i najbardziej wystawny z ich statków nie zarzucił na nas jeszcze haka…
 
 *— Przed walką —*
 
-#### Lobotomy Corp. Drilling Ship Entrance
+#### Wejście na statek wiertniczy filii Lobotomy Corp.
 
-**Dante:** We're fending them off somehow, but...
-**Hong Lu:** That ship in the middle sure is eye-catching.
-**Hong Lu:** Things are usually that gaudy for a reason, you know?
-**Rodion:** ...! Uh... oh...
-**Rodion:** T-that guy, standing there at the center...
-Rodya rarely ever showed this much fear and anxiety.
-**Dante:** That weird guy up there? He's been posing like that over there ever since this whole mess started.
-**Rodion:** Posing? That's not what I'm talking about, Dante...
-**Rodion:** Don't you recognize his tattoos? He's...
-**Ryōshū:** Hmph. A B.B. of the Middle.
-**Sinclair:** What's... a B**ch Brother...?
-**Rodion:** ... I think she meant 'Big Brother'...?
+**Dante:** Jakoś odpieramy tych z Dwóch Haków, ale…
+**Hong Lu:** Wzrok mi ciągle ucieka do tego statku pośrodku.
+**Hong Lu:** Jeśli coś jest tak wyjątkowo strojne, to pewnie nie bez powodu, prawda?
+**Rodion:** …! Eee… ojej…
+**Rodion:** S-słuchajcie… ten człowiek tam, pośrodku…
+Rodion była zdenerwowana, zupełnie nie w swoim stylu.
+**Dante:** Ten, co od dłuższej chwili tylko stoi i pozuje?
+**Rodion:** Pozuje? Nie o to chodzi, Dante…
+**Rodion:** Nie poznajesz po tych tatuażach? To jest…
+**Ryōshū:** Hmf. M. B. ze Środkowego Palca.
+**Sinclair:** Mały Brat… co to znaczy?
+**Rodion:** …Chyba Starszy Brat?
 **Heathcliff:** …!
-**Ishmael:** …….
-**Dante:** …….
-**Dante:** Sorry about bringing this up now, but...
-**Dante:** What's... the Middle?
-**Dante:** Just a mere mention, or a mere sight of them alone seems to... shock and intimidate a lot of people. Remember how they pretty much traumatized Pilot?...
-**Sinclair:** I heard that, the Fingers, which the Middle is a part of...
-**Sinclair:** ... are... on a completely different level from your average Syndicates. I've never met any of them face-to-face before, but...
-**Rodion:** No. People like us... We're never supposed to meet them like this.
-**Ryōshū:** We're all going to be F.U.B.A.R.
-**Ryōshū:** Time for my one last cig. This is a good day to die, isn't it?
-**Dante:** ... Ryōshū, even you...?
-**Yi Sang:** ... If a trial must be weathered, we will weather it with dignity and tenacity, Dante.
-**Big Brother** (*The Middle*): All right. How was the warmup?
-**Little Brother** (*The Middle*): Big Bro's givin' y'all time for a warmup! Appreciate it!
-**Dante:** He's wearing Sunglasses? In this gloomy weather...?
-**Outis:** All hands. Prepare for battle.
-**Outis:** Executive Manager, this battle... this foe... will not be like any other we have encountered before. Under such dire circumstances, ensuring the safety of the commanding officer has to be our primary objective.
-**Outis:** Please, find a safe place to hide. Make sure to stay out of his sight...
-**Big Brother:** Boring. Didn't think you would take this long for a warm-up.
-**Outis:** Let us negotiate! If you're seeking to negotiate... we're more than ready to listen.
-**Don Quixote:** Negotiate with a villain such as he...? How...
-**Gregor:** Well, looks like we're the ones begging for our lives now...
-**Rodion:** I-I didn't think that a Big Brother of the Middle would be here, in person...
-**Big Brother:** Yeah. But I am.
-**Big Brother:** So... In all those years I've spent as a part of the Middle...
-**Big Brother:** I had this ONE iron rule that I never broke.
-**Big Brother:** ... Until today, that is.
-**Big Brother:** Your raid of my personal safe has forced my hand!
-**Little Brother:** Hot damn... Unbelievable! What awful mind thinks of doin' something so heinous...?
-**Heathcliff:** ... What? Ain't this about what happened back at the Twinhooks' club?
-A bulky, ancient book hung from his waist, secured in place by thick chains. He lifted it with his hand.
-**Big Brother:** So here on this day, I declare your sins, o guilty ones.
-**Big Brother:** Your unforgivable sins...!
-**Rodion:** Look, we had a little kerfuffle with Ms. Smee, but...
-**Yi Sang:** ... Your subordinate, she... remains safe and unharmed.
-**Gregor:** W-wait, no! Stop—
-**Big Brother:** ......
-**Big Brother:** Smee? Who's that?
-**Little Brother:** Oh, uh... whisper, whisper...
-**Dante:** ... No way. He didn't know...?
-**Yi Sang:** ... My interjection may have been unnecessary.
-**Big Brother:** Well then... uh, okay. Let's see... With that sin piled on top...
-The Big Brother began flipping through the pages, taking time to wet his fingers...
-**Ryōshū:** That's 'The Book of Vengeance'. Once your name's written on that book... F.U.B.A.R is also written into your fate. Hilarious. So hilarious that I might go mad... Ha ha.
-**Big Brother:** Listen. We live in a binary world. The world that is luscious... and the world that is bristly. Are you aware of their differences?
-Silence.
-The urge to blurt out "what the hell are you talking about?" was palpable, yet it was suppressed by an unknown, incredibly patient, force.
-**Big Brother:** The luscious...
-**Big Brother:** Is what flows and wraps gently around your hand when your fingers comb through it...
-**Big Brother:** And the bristly... is what roughly stabs and pokes out between your fingers.
-**Big Brother:** Patience, perseverance, and a delicate pair of talented hands are crucial to becoming the most luscious that one can be.
-**Dante:** …….
-**Big Brother:** Do you understand?
-**Big Brother:** Do you understand now, the incredible amount of effort that goes into maintaining this hair in the right shape and the perfect lusciousness?
-**Big Brother:** There once was a coupon. A coupon to get the coveted personal hands-on hair care...
-**Big Brother:** ... from the director of a top-level luxury hair salon on one of the richest ports of U Corp., the Stingray Portship! Continuously, for FIVE HOURS!
-**Big Brother:** It is said that, with that coupon, anyone could enter the world of the luscious! And anyone with a coupon had the privilege of an appointment-free visit!
-**Dante:** …….
-**Heathcliff:** Oh.
-**Dante:** So... we're being accused of taking his... coupons for a hair salon?
-**Sinclair:** So when you called him a B**ch Brother...
-**Ryōshū:** I meant that he can be a real Bitch to get rid of once you piss him off.
-**Ryōshū:** Damnit... We should've steered clear of these bastards...
-**Big Brother:** They were to be my first steps into the world of the luscious.
-**Big Brother:** Yet, the coupon thief...
-**Big Brother:** ... has left me stranded indefinitely in the world of the bristly...
-**Big Brother:** Behold. Behold the testament to your heinous sins.
-The Big Brother tossed a piece of paper before us.
-On it was... a picture.
-**Dante:** ... Heathcliff?
-**Heathcliff:** I-I didn't know the safe was his! Look! It's got colorful kitty stickers on it! You've got to be absolutely barmy to assume that it's the safe of the Middle's Big Brother, right?!
-**Big Brother:** Everyone has... different tastes, just like the numerous, colorful Lakes of the Great Lake.
-**Big Brother:** Your blatant lack of respect for diverse, differing tastes will have to be added to the Book of Vengeance as well.
-**Rodion:** Someone, please shut Heath up before he adds anything more to that book...
-**Heathcliff:** Hup...
-**Dante:** Heathcliff... Did you even know who, what, or where these coupons were for?
-**Heathcliff:** Of course not... Bloody hell...
-**Don Quixote:** Sob... We are the villains in this tale, then? Have we become naught but little thieving rascals? Wherefore hast thou committed such villainy, Heathcliff...
-**Don Quixote:** Thou hast not once given a second look at a hair salon, yet why...
-**Heathcliff:** I-I've got my reasons...
-**Meursault:** There is one good news, however...
-**Meursault:** The chance of your absolution, even if you were to return the coupons, is infinitesimal. Infinitely close to nil, in fact.
-**Meursault:** Thus, keeping the coupons will make no difference to the outcome of this encounter, Heathcliff. They are now yours.
-**Meursault:** The bad news...
-**Sinclair:** ... is that we'll all be O.O.F.-ed before Heathcliff even gets the chance to use them...
-With his extended, passionate speech coming to an end, the Big Brother of the Middle and Don Quixote both wiped the tears from their eyes.
-**Big Brother:** And the price of your sins...
-**Big Brother:** Uh... Let's see. Title 8, Section 20 says...
-**Big Brother:** On row A... Line 6... Hair Salon Coupons...
-**Dante:** That book has instructions in case someone steals their hair salon coupons?!
-**Big Brother:** Aha! I've found it.
-**Big Brother:** Complete and total extermination of all involved parties; execute the coupon thief and any and all of their affiliates. Effective immediately.
-**Ryōshū:** Hmph. Truly, a B.B.
-**Ricardo** (*The Middle's Big Brother*): My name's Ricardo, a Big Brother of the Middle. Let my name be the last thing you remember before you perish. Memories are important, after all.
-Ryōshū threw her one last cig to the ground, smoked down to the butt...
-**Ryōshū:** Unsatisfying... I'll get a proper luxury cig next time. ... If there is a next time.
-And the Big Brother quite literally soared into the air.
+**Ishmael:** …
+**Dante:** …
+**Dante:** Przepraszam, że pytam, kiedy wszyscy są tacy poważni, ale…
+**Dante:** Czym właściwie… jest ten Środkowy Palec?
+**Dante:** Pan Pilot też… Mam wrażenie, że dla niektórych spotkanie ze Środkowym Palcem to straszny szok…
+**Sinclair:** Ja… słyszałem… że ludzie z organizacji zwanych Palcami…
+**Sinclair:** …łącznie ze Środkowym… to zupełnie inna liga… Sam nigdy żadnego nie spotkałem, ale…
+**Rodion:** Nie, w ogóle nie powinno dojść do tego, żeby ich spotkać…
+**Ryōshū:** Trzeba przyjąć, że to K. W.
+**Ryōshū:** Pora wypalić ostatniego. Dobra pogoda na śmierć, nie sądzicie?
+**Dante:** …Nawet Ryōshū tak mówi…?
+**Yi Sang:** …Jeśli coś trzeba stawić czoła, przyjmijmy to spokojnie i mężnie, Dante.
+**Starszy Brat** (*Środkowy Palec*): Rozgrzewka skończona?
+**Młodszy Brat** (*Środkowy Palec*): Jak Starszy Brat raczy dawać wam czas, to się sprężać!
+**Dante:** Taka ponura pogoda, a on w okularach przeciwsłonecznych…
+**Outis:** Wszyscy, szyk bojowy.
+**Outis:** Kierowniku, ta walka będzie, jak sądzę, inna niż dotychczasowe… W takiej sytuacji priorytetem jest bezpieczeństwo dowódcy.
+**Outis:** Proszę się schronić w bezpieczniejszym miejscu, tak żeby nie rzucać się w oczy…
+**Starszy Brat:** Aż zesztywniałem. Nie sądziłem, że to tyle potrwa.
+**Outis:** Negocjacje! Jeśli chcecie… negocjacji, jesteśmy gotowi wysłuchać.
+**Don Quixote:** Negocjować ze złoczyńcą… jakże to…
+**Gregor:** Teraz to my jesteśmy w skórze tamtego kolesia…
+**Rodion:** N-nie myślałam, że Starszy Brat naprawdę się pofatyguje…
+**Starszy Brat:** Owszem, przybyłem.
+**Starszy Brat:** Ja… przez większość życia oddanego Środkowemu Palcowi…
+**Starszy Brat:** …miałem jedną, jedyną żelazną zasadę, której nigdy nie łamałem.
+**Starszy Brat:** Lecz z dniem dzisiejszym ta zasada legła w gruzach.
+**Starszy Brat:** Bo okradliście mój osobisty sejf!
+**Młodszy Brat:** Ło… Aż mną trzęsie. Jak można w ogóle wpaść na taki pomysł…?
+**Heathcliff:** …Hę? Nie chodzi o to, że oskubaliśmy tych z Dwóch Haków?
+Uniósł w dłoni wiszącą u pasa na grubym łańcuchu niezwykle opasłą, wystrzępioną księgę.
+**Starszy Brat:** Przeto ogłaszam tu i teraz…
+**Starszy Brat:** …wasze niewybaczalne grzechy!
+**Rodion:** Słuchaj, może i mieliśmy… małą sprzeczkę z tą panią Smee, ale…
+**Yi Sang:** Twoją podwładną… odesłaliśmy całą i zdrową.
+**Gregor:** N-nie, czekajcie…
+**Starszy Brat:** …
+**Starszy Brat:** Smee? Kto to?
+**Młodszy Brat:** Ach, szu-szu… szu-szu…
+**Dante:** Czyżby… nie wiedział…
+**Yi Sang:** …Zbędne były moje słowa?
+**Starszy Brat:** Eee… zaraz… to jeśli dopisać jeszcze ten grzech…
+Starszy Brat zaczął pilnie przewracać strony, śliniąc środkowy palec.
+**Ryōshū:** To ‘Księga zemsty’. Kto do niej trafi, temu K. W. Tak śmieszne, że można zwariować… Ha, ha.
+**Starszy Brat:** Świat… dzieli się na puch i siano. Znacie tę różnicę?
+Wśród Grzeszników zawisła cisza.
+Każdy miał ochotę zapytać: “Co to za brednie?”, ale nikt nie śmiał się odezwać, i cisza była pełna cierpliwości.
+**Starszy Brat:** Gdy się je chwyci w dłoń…
+**Starszy Brat:** …to, co układa się pewnie i miękko, jest puchem…
+**Starszy Brat:** …zaś kłujące kosmyki, które sterczą między palcami, są sianem.
+**Starszy Brat:** A żeby stać się najwyższej próby puchem, trzeba co dnia znoju, ćwiczeń i delikatnej ręki.
+**Dante:** …
+**Starszy Brat:** Rozumiecie?
+**Starszy Brat:** By utrwalić te włosy w należytym kształcie, w należytym pu-uchu, potrzeba niezliczonych starań.
+**Starszy Brat:** W Porcie Manty, najwykwintniejszym porcie U Corp…
+**Starszy Brat:** …kupon na całe pięć godzin stylizacji włosów u właściciela prywatnego salonu fryzjerskiego!
+**Starszy Brat:** Do tego napisano na nim, że z tym kuponem każdy może zostać elegantem i przyjść bez wcześniejszej rezerwacji.
+**Dante:** …
+**Heathcliff:** Och.
+**Dante:** Czyli… zabraliśmy mu… kupony do fryzjera?
+**Sinclair:** Czyli kiedy pani wcześniej powiedziała “M. B.”…
+**Ryōshū:** Chodziło o małostkowość. Małostkowy Brat.
+**Ryōshū:** Cholera… Najlepiej było się z nimi nie zadawać.
+**Starszy Brat:** To był wielki krok ku puchowi.
+**Starszy Brat:** Lecz przez to, że ukradziono te kupony…
+**Starszy Brat:** …będę musiał bez końca żyć jako siano…
+**Starszy Brat:** Ot, patrzcie: oto dowód potwornej zbrodni, której dopuścił się jeden z was.
+Starszy Brat rzucił przed nas jakąś kartkę.
+Było to zdjęcie.
+**Dante:** …Heathcliff?
+**Heathcliff:** N-nie wiedziałem… że to jego… Ej, no weźcie! Na tym sejfie były same kolorowe naklejki z kotkami! Kto by pomyślał, że to sejf takiej grubej ryby?
+**Starszy Brat:** Gusta… są różne. Jak te jeziora.
+**Starszy Brat:** Lekceważenie różnorodności i gustów także trzeba wpisać do księgi.
+**Rodion:** Niech ktoś zatka Heathowi gębę. Zanim jeszcze coś do tej księgi dopiszą…
+**Heathcliff:** Mmf…
+**Dante:** Heathcliff… ty w ogóle wiedziałeś, do czego i gdzie są te kupony, jak je brałeś?
+**Heathcliff:** Skąd miałem wiedzieć… Cholera…
+**Don Quixote:** Chlip, chlip… Czyżbyśmy to my stali się złoczyńcami, co kradną cudze dobra? Czemuż to uczyniłeś, Heathcliffie…
+**Don Quixote:** Czemuż sięgnąłeś po salon fryzjerski, któryś nigdy nie zaszczycił spojrzeniem…
+**Heathcliff:** B-bo tak…
+**Meursault:** Jedyna dobra wiadomość…
+**Meursault:** …jest taka, że nawet jeśli oddamy kupony, szansa na przebaczenie jest znikoma. Należy przyjąć, że zerowa.
+**Meursault:** Zatem te kupony mogą zostać twoje, Heathcliff.
+**Meursault:** Zła wiadomość…
+**Sinclair:** …to pewnie taka, że zanim zdąży ich użyć, wszyscy skończymy z R. Ł.…
+Gdy rozwlekła przemowa dobiegła końca, Don Quixote i Starszy Brat otarli łzy.
+**Starszy Brat:** A karą za ten grzech…
+**Starszy Brat:** Hmm… Artykuł 8, ustęp 20…
+**Starszy Brat:** …tam wiersz A, pozycja szósta… kupony do fryzjera…
+**Dante:** Chwila, w tej księdze jest nawet napisane, co robić, jak się zgubi kupony do fryzjera?
+**Starszy Brat:** Tak! Mam.
+**Starszy Brat:** Doraźna egzekucja wszystkich zamieszanych, to jest złodzieja kuponów oraz wszystkich, którzy byli z nim w zażyłości.
+**Ryōshū:** Hmf. A nie mówiłam. M. B.
+**Ricardo** (*Starszy Brat Środkowego Palca*): Jestem Ricardo, Starszy Brat Środkowego Palca. Zapamiętajcie to, umierając. Pamięć jest bardzo ważna.
+Ostatni papieros Ryōshū, wypalony do samego filtra, spadł na ziemię…
+**Ryōshū:** Nie był zbyt smaczny… Jeśli będzie następny raz, to coś lepszego.
+W tej samej chwili Starszy Brat wzbił się w powietrze.
 
 *— Po walce —*
 
-**Ricardo** (*The Middle's Big Brother*): You regenerate... Like nothing happened.
-**Ricardo:** Unlike my hairdo... Which should have received its rightful care that day... and will never recover...
-Can my clock even make a difference against someone so overwhelmingly powerful?
-My legs began to shake. Strategy, resurrections... it all seemed completely meaningless against this onslaught.
-**Faust:** Dan... te.
-Faust's voice calling my name has never sounded more hollow.
-**Dante:** ... Speak, Faust.
-**Faust:** You must come up with a new plan...
-**Faust:** My bodily functions will cease again in a matter of moments. This may be my last meaningful advice to you.
-**Faust:** And sooner or later, that man from the Middle will come for you.
-**Dante:** What...
-**Faust:** The involvement of an individual affiliated with the Middle... should not have happened.
-**Faust:** It will not matter how many times you turn the clock... That man will crush your clock as soon as he tires of inventing different ways of killing Heathcliff.
-**Faust:** There is a button on the back of your head. Tap it ... times... Hold it ... times...
-I'd grown accustomed to total annihilation.
-We've had plenty on our journey here.
-The Sinners always gave their lives to learn our enemies' weaknesses or patterns, while I worked out a strategy from the rear.
-And the answer would always be somewhere within our reach.
-Slowly but surely, we'd figure out the answer. And for that promise of an answer, the Sinners rose again.
-But...
-This time was...
-**Faust:** Once you have completed the sequence, you have 30 seconds before the charge in your head explodes.
-**Faust:** In other words, you can self-detonate.
-**Dante:** …….
-**Faust:** That is our last resort—an emergency preventative measure to stop our enemies from getting their hands on the Golden Boughs.
-**Faust:** While the explosion radius may be small, the heat and the force it generates are powerful enough to melt even the Stars of the City. It should be effective enough to cremate the Golden Boughs as well...
-**Dante:** What about Vergilius? He said he'd come help before... my... head...
-**Faust:** ... I see that you now have the full understanding of our predicament. We have no way of relaying our present situation to him. Even if he did learn of our troubles, he has no means to reach us within the next two hours.
-**Dante:** What about the Sinners? When I'm gone, you guys are...
-**Faust:** I am well aware of the consequences. My world will meet its end here. That is why this is your last resort.
-**Dante:** I-I could keep running away. I'll take the boat and try to stay alive until the laws of the Lake lets Vergilius cross the borders, and...
-**Faust:** ... There is a chance, yes. But it is incredibly slim.
-**Dante:** ……
-This was the second time after Siegfried.
-The overwhelming sense of dread. So overwhelming that it breaks even our fighting spirits.
-The incident with Siegfried was humiliating, but he wasn't there to obliterate us. He was just there to teach us a lesson...
-But this man... He's not going to stop until he's completely broken every Sinner's will. Until he's satisfied. Until the 'humiliation' the Middle faced is recuperated... He will kill.
-**Faust:** ... Even though this may be the end of LCB, the world... no. Limbus Company must continue to exist... Dante, you must make a judgment call.
-**Ricardo:** Look what we have here.
-**Ricardo:** I've torn you to pieces, yet with burning eyes, you still attempt to rise.
-**Ishmael:** Agh... We can't... not here... Not like this...
-**Ricardo:** Haha! Tick-tock and bring back the dead, huh?!
-**Ricardo:** What a world we live in. Is that kinda tech even allowed in the City, though? Guess I'll go ask the Great Sister once I get back.
-**Dante:** Ishmael, we...
-... Can't win.
-I'm sure Ishmael knew that better than anyone. I couldn't bring myself to tell her the same thing.
-**Ishmael:** Shut up.
-**Ishmael:** Stop fucking around and do your job.
-**Ricardo:** Give it another try, why don'tcha?
-**Ishmael:** Kach...
-**Ishmael:** Bring me... back... Again...
-Ishmael and I were nothing more than entertainment to him.
-With every turn of the clock, with every revival, he howled with laughter and clapped with joy.
+**Ricardo** (*Starszy Brat Środkowego Palca*): Znowu się regenerujesz. Cały i zdrowy.
+**Ricardo:** A moja fryzura, która pewnego dnia miała trafić w ręce fachowca… już nigdy się tego nie doczeka…
+Czy cofanie czasu ma w ogóle sens wobec kogoś tak silnego?
+Patrzyłem na tę rzeź, przy której dowodzenie i wskrzeszanie traciły wszelki sens, i czułem, jak uginają się pode mną nogi.
+**Faust:** Dan… te.
+Czy głos Faust, kiedy wołała mnie po imieniu, zawsze był taki pusty?
+**Dante:** …Mów, Faust.
+**Faust:** Trzeba będzie wymyślić coś innego…
+**Faust:** Moje ciało zaraz znów przestanie funkcjonować, więc trudno mi będzie udzielić panu skutecznej rady…
+**Faust:** A ten człowiek ze Środkowego Palca niedługo zechce rozprawić się także z panem.
+**Dante:** Co…
+**Faust:** Starcie ze Środkowym Palcem nie miało prawa się wydarzyć. Nie przewidywał go żaden plan.
+**Faust:** Ile razy by pan nie nakręcał zegara, wynik będzie ten sam… Kiedy znudzi mu się zabijanie Heathcliffa na wszelkie możliwe sposoby, przyjdzie roztrzaskać pańską głowę.
+**Faust:** Dante, z tyłu głowy ma pan mały przycisk. Proszę nacisnąć go krótko… razy, długo… razy, a potem…
+Widok całkowitej zagłady nie był mi obcy.
+W drodze tutaj oglądałem go więcej razy, niż umiałbym zliczyć.
+Grzesznicy, umierając, poznawali słabości i nawyki wrogów, a ja w tym czasie jakoś układałem strategię.
+Powtarzaliśmy to w kółko i krok po kroku wyłaniała się właściwa odpowiedź.
+Grzesznicy podnosili się raz za razem, patrząc, jak mglista odpowiedź nabiera wyrazistości.
+Ale…
+Tym razem…
+**Faust:** Jeśli zrobi pan tak, jak mówiłam, po trzydziestu sekundach w pańskiej głowie nastąpi reakcja wybuchowa.
+**Faust:** Mówiąc prościej… samozniszczenie.
+**Dante:** …
+**Faust:** To ostateczny środek, przygotowany na wypadek, gdyby Złota Gałąź miała wpaść w ręce wroga.
+**Faust:** Zasięg wybuchu nie jest duży, ale żar i siła są tak potężne, że stopiłyby nawet to, co w Mieście uchodzi za Gwiazdy. W końcu ma też spopielić samą Złotą Gałąź…
+**Dante:** A Vergilius? Mówił, że wkroczy, zanim pęknie mi głowa… że…
+**Faust:** …Widzę, że zrozumiał pan to w trakcie mówienia. Nie mamy jak dać mu znać, a nawet gdyby wiedział, przez najbliższe dwie godziny nie zdoła do nas dotrzeć.
+**Dante:** A Grzesznicy…? Jak mnie zabraknie, to wy…
+**Faust:** Wiem. Mój świat skończy się tutaj. Dlatego mówię panu o tym sposobie dopiero na samym końcu.
+**Dante:** A gdybym… gdybym uciekał łodzią, dopóki nie przestaną obowiązywać zasady Jeziora.
+**Faust:** …Nie można powiedzieć, że szansa wynosi dokładnie zero. Ale wartość oczekiwana jest niska.
+**Dante:** …
+Po Siegfriedzie to był już drugi raz.
+Bezsilność, przy której odchodzi nawet chęć do walki.
+Siegfried walczył z nami tylko po to, żeby dać nam nauczkę, więc choć było to upokarzające, skończyło się na krótkiej awanturze…
+Ten tutaj nie przestanie zabijać, dopóki nie złamie w nas tchu i woli. Dopóki nie ugasi własnego gniewu i nie zmyje hańby swojej organizacji.
+**Faust:** …Nawet jeśli dla LCB to koniec, świat… nie, Limbus Company musi przetrwać… Dante, proszę podjąć decyzję.
+**Ricardo:** No proszę, co za ciekawostki.
+**Ricardo:** Ciało rozerwane na strzępy, a w oczach wciąż życie i wciąż próbujesz wstać.
+**Ishmael:** Kh… przez takich… śmieci…
+**Ricardo:** Ha, ha! Czyli wystarczy zrobić tik-tak i trup wstaje!
+**Ricardo:** Ależ ten świat poszedł do przodu. Tylko czy taka technologia w ogóle może istnieć w Mieście? Jak wrócę, muszę zapytać Wielką Siostrę.
+**Dante:** Ishmael, my…
+Nie pokonamy go.
+Nie potrafiłem wypowiedzieć na głos czegoś, co Ishmael wiedziała lepiej niż ktokolwiek.
+**Ishmael:** Niech pan się zamknie.
+**Ishmael:** Niech pan nie pieprzy, tylko dalej mnie wskrzesza.
+**Ricardo:** Spróbujesz następnym razem.
+**Ishmael:** Kch…
+**Ishmael:** Niech pan… wskrzesza… jeszcze raz…
+Ja i Ishmael staliśmy się dla niego pośmiewiskiem.
+Ilekroć zegar się obracał i Ishmael wracała do życia, on tylko klaskał i zanosił się śmiechem.
 
 ### Etap 5-33 · Starszy Brat 2
 
-*Miejsce: Wejście na Statek Wiertniczy Lobotomy Corp.*
+*Miejsce: Wejście na statek wiertniczy filii Lobotomy Corp.*
 
-> To nie walka, lecz rzeź i upokorzenie. Ishmael ginie raz po raz, a ja dzielę ból każdej jej śmierci, przywracając ją do życia.
-> …Nie mamy szans na zwycięstwo. Czy tak, jak mówiła Faust, tutaj kończy się nasza podróż?
+> To już niemal pastwienie się nad nami, kpina. Ishmael ginie raz za razem, a ja, dzieląc ból jej śmierci, bez końca ją wskrzeszam.
+> …Zwycięstwo jest daleko. Czy naprawdę, jak mówiła Faust… tu wszystko się skończy?
 
 *— Przed walką —*
 
-#### Lobotomy Corp. Drilling Ship Entrance
+#### Wejście na statek wiertniczy filii Lobotomy Corp.
 
-**Ricardo** (*The Middle's Big Brother*): Good, good! You nicked my sunglasses!
-**Ricardo:** Too bad~ You'll have to try again!
-**Ishmael:** ... Damn it...!
-**Ishmael:** I... didn't face... all those Waves just to...!
-**Ishmael:** As long as I can keep trying, I can...!
-The mist thickens.
-It expands, devouring everything—our futures, our hopes, and any slim chance of victory we had.
-And so does the fog of my sight, of my mind.
-Will this continue until... either Ishmael gives up...
-Or until he gets tired of this little game?
-Until he simply walks over and crushes my clock?
-Could Vergilius piece my shattered clock back?
-Is that even possible?
-If... I did as Faust told me to and blew up my head...
-Not even a shred of me would be...
-**Ricardo:** ... Your repertoire's starting to get old.
-**Ricardo:** How about we just zoom right past that and to the main event? I call this clock bashing~!
+**Ricardo** (*Starszy Brat Środkowego Palca*): Dobrze, tym razem drasnęłaś okulary!
+**Ricardo:** Ale~ spróbujesz następnym razem!
+**Ishmael:** …Kh…
+**Ishmael:** Ile ja… fal… musiałam pokonać…
+**Ishmael:** Gdybym tylko miała nieskończenie wiele żyć… doszłabym choćby na koniec świata…!
+Mgła gęstnieje.
+Przyszłość i nadzieja, i inne mgliste rzeczy w rodzaju szans na zwycięstwo, toną w gęstej mgle.
+A za nimi rozmywa się wzrok i świadomość.
+Czy mamy… czekać, aż Ishmael wreszcie się podda.
+Aż on wreszcie znudzi się tą zabawą.
+Aż roztrzaska także moją głowę?
+Czy Vergilius poskłada moją głowę, kiedy rozpryśnie się na kawałki?
+Czy to w ogóle możliwe?
+A jeśli wysadzę głowę tak, jak pokazała mi Faust…
+Nie zostanie po mnie nawet ślad…
+**Ricardo:** …Robi się nudno, ciągle to samo gadanie.
+**Ricardo:** To może przejdziemy do gwoździa programu~ Rozbijanie zegara?
 **Dante:** …!
-**Ishmael:** No...! Dante! Run! Get out of here!
-**Ricardo:** That clock fella's gotta be someone so very precious to you, hmm? Just look at her, hanging onto my leg... after all that beating.
-**Ishmael:** Not the manager... No...! Not Dante...! Not Dante...!
-Should I... press the button?
-Is that really going to be my last ever thought?
-There was a distant sound. Like an answer to my question.
-That solemn sound tolled clearly through the blinding fog.
-**Ricardo:** …….
-It was a skiff. One much smaller, much more modest than ours.
-From beyond the misty veil, the skiff slowly glided across the water in our direction. On it was a solitary figure holding an oar. A giant harpoon was attached to the bow of the ship.
-**Ricardo:** But why...?
-The Big Brother of the Middle...
-Who could probably break that puny skiff in half with his bare hands...
-... stares at it in stunned silence.
-**???:** …….
-It became clear that the skiff didn't float here by accident...
-... when the figure on the boat began gently rowing in our direction.
-Through the mist, we saw something flash atop the skiff.
-The figure hurled something in our general direction. It flew so fast that no human eye could catch it.
-I didn't even have the time to register that something was thrown... before I noticed that something was piercing the Big Brother's left shoulder.
-Then, a powerful shockwave, far mightier than anything the pirates had fired earlier struck us. The air itself quaked.
-It was not a distance that most people would even think about jumping across, but...
-... the figure leaped over from the skiff to the Lobotomy Corp. Branch gracefully and with agility.
-The man from the Middle, who so far had appeared unassailable... stumbled, and fell to his knees. His shoulder was skewered.
-**Ricardo:** Haah... You...!
-That's when I finally noticed that what the figure had thrown... was a harpoon.
-A harpoon too immense to be thrown by a mere person, let alone at such a blinding speed.
-The hooded figure's arm was wreathed in a familiar light.
-**Ricardo:** You old geezer...
-**Ricardo:** Thought you were out there, fishing... What, you think you're some hot shit now that they made you a Color? Just because you hunted the Marlin Whale? Are you challenging the Middle to a hunt like we're some Whale? That it?
-**Ricardo:** You're not the kind of idiot that would attack me without knowing the consequences.
-**???:** The Middle is no different from a Whale, hm. But that's not why I am here.
-**???:** I'm just after a fish that got away.
-**Ricardo:** Ha... ha ha... 'Course you are... I'm sure there's no need for me to remind you that the Middle never forgets.
-**???:** Feel free to write me down in the remaining margins of that nasty little book, if you wish.
-The old man tugs the harpoon lodged in the Big Brother's shoulder.
-**Ricardo:** Hngh...
-The 'Big Brother' tried to hold his ground against the harpoon's pull... Until there was a crunch.
-**???:** Those that do not bend... break.
-The harpoon tore off his entire shoulder with it.
-... It was a force that would have turned most people into tattered meat.
-**???:** Not bad.
-**???:** Would you like to give it another try?
-**Ricardo:** ... Fine, fine! I'll leave for now. But... don't you forget.
-**Ricardo:** The Middle remembers. It doesn't matter what I did here; the Middle will remember everyone and everything that dared to turn their back on it.
-**Ricardo:** And the Middle always pays its debts. In whichever form…
-**Ishmael:** …….
-Ishmael and I had no choice but to watch in silent awe as the old man approached us.
-The harpoon was still in his hand, and if he wished to strike us with it... we could never hope to get out of its way.
-**???:** I'm looking for the fish that consumed this structure.
-**???:** Are you two also here to fish?
+**Ishmael:** Nie…! Dante! Niech pan zwiewa! Uciekaj, jak się da!
+**Ricardo:** Skoro po tym wszystkim dalej wisisz mi u nogi, ten gość musi być dla ciebie strasznie cenny.
+**Ishmael:** Nie Kierownika… Dantego… Dantego nie ruszaj…!
+Nacisnąć przycisk?
+Kiedy zadawałem sobie to pytanie, być może ostatnie w życiu,
+z oddali dobiegł dźwięk, który zabrzmiał jak odpowiedź.
+We mgle, w której nie było widać nic na krok, tylko ten dźwięk rozbrzmiewał wyraźnie.
+**Ricardo:** …
+To była łódeczka. Dużo mniejsza i skromniejsza od tej, którą przypłynęliśmy.
+Zza mgły z wolna zbliża się mała łupinka, na której wisi tylko wielki harpun, a w niej samotna postać.
+**Ricardo:** Czemu…?
+Ale…
+On, który jak sądziłem bez trudu porąbałby taką łupinkę na drzazgi…
+…wpatruje się w nią, jakby zapomniał języka w gębie.
+**???:** …
+Jakby chciał pokazać, że to nie przypadkowy dryf…
+…ktoś powoli wiosłował ku nam w tej małej łódce.
+Coś na niej zalśniło, przebijając się przez mgłę,
+i już po chwili pomknęło w naszą stronę tak szybko, że oko nie mogło tego uchwycić.
+W tej samej chwili, w której to do mnie dotarło, w lewym barku Starszego Brata, stojącego tuż przede mną, tkwiło już coś ogromnego.
+A potem huk i fala uderzeniowa, gwałtowniejsze niż świst harpunów, którymi wcześniej strzelali piraci.
+Odległość, której zwykły człowiek nawet nie próbowałby przeskoczyć, on pokonał jednym susem…
+…i lekko, ani się obejrzeliśmy, wylądował na pokładzie filii Lobotomy.
+Oficer Środkowego Palca, który nie dał nam ani cienia szansy, chwieje się z przebitym na wylot barkiem i osuwa na kolana.
+**Ricardo:** Ha… ty…
+Dopiero wtedy zobaczyłem, co tamten wbił Ricardowi w bark. Harpun.
+Czy samą siłą ludzkiego ramienia można cisnąć tak ogromnym harpunem z tak niewyobrażalną prędkością?
+Jego ramię spowijało znajome światło, jakbym już je gdzieś widział.
+**Ricardo:** Ty stary pierniku…
+**Ricardo:** Myślałem, że… łowisz sobie rybki w jeziorze… Słyszałem, że jak cię zrobili Barwnym, to w końcu upolowałeś wieloryba-marlina… Co, tak ci odbiło, że i Środkowy Palec bierzesz za wieloryba?
+**Ricardo:** A przecież akurat ty powinieneś wiedzieć, co znaczy podnieść na mnie rękę.
+**???:** Środkowy Palec niczym się nie różni od wieloryba. Ale nie po to tu przybyłem.
+**???:** Chcę tylko złowić rybę, która mi się wymknęła.
+**Ricardo:** Ha… ha, ha… No jasne, jakżeby inaczej… Wiesz chyba, że Środkowy Palec nigdy nie zapomina?
+**???:** Cóż, jeśli w tej małostkowej księdze zostało jeszcze miejsce, to zapisz mnie sobie.
+Starzec ciągnie za harpun.
+**Ricardo:** Hmpf…
+Kiedy ‘Starszy Brat’ zaparł się, żeby harpun go nie pociągnął, rozległ się na chwilę paskudny chrzęst i…
+**???:** Kto się nie ugnie, ten pęka.
+…wyrwało mu cały bark.
+Zwykłego człowieka pewnie rozerwałoby to na strzępy w całości.
+**???:** Nie byle płotka z ciebie.
+**???:** A spróbujesz następnym razem?
+**Ricardo:** …Dobra, dobra, niech będzie! Wycofuję się. Ale lepiej to zapamiętaj.
+**Ricardo:** Środkowy Palec zawsze pamięta. Nieważne, co ja zrobiłem: tych, którzy odwrócili się od Środkowego Palca, Palec zapamięta na pewno i nigdy nie zapomni.
+**Ricardo:** I zawsze się odpłaci. W takiej czy innej formie…
+**Ishmael:** …
+Ishmael i ja mogliśmy tylko w milczeniu, oniemiali, patrzeć na zbliżającego się starca.
+Starca z harpunem, przed którym nie zdołalibyśmy uskoczyć, gdyby poleciał w naszą stronę.
+**???:** Szukam mojej ryby, która połknęła tę budowlę.
+**???:** Wy też łowicie ryby?
 
-### Etap 5-34 · Starzec Indygo
+### Etap 5-34 · Indygowy Starzec
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Starzec z cygarem tlącym się błękitnym płomieniem emanował potęgą niewymagającą żadnych słów. Faust, wyraźnie wiedząc, kim jest nieznajomy, po krótkim powitaniu zaprowadziła go do Wergiliusza.
+> Starzec z papierosem, nad którym unosił się niebieski płomień, był potężny i nikt nie musiał nam tego tłumaczyć. Faust, jakby już wiedziała, kim on jest, przywitała się z nim zdawkowo i zaprowadziła go do Vergiliusa.
 
 *— Przed walką —*
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Vergilius:** This was unexpected of you, Faust.
-**Vergilius:** For you of all Sinners to be the one to bring aboard a 'big shot' to our humble abode.
-**Heathcliff:** Tsk, do you have any idea how many times that prick killed us? The least you could do is—
-**Vergilius:** Yes... that reminds me. I'll have to re-open my personal consultation hours for a certain kleptomaniac among us.
-**Heathcliff:** ……..
-Vergilius' obvious discontent at the involvement of an outsider didn't seem to bother Faust.
-**Faust:** I considered him indispensable to the completion of this mission.
-**Vergilius:** And why is that?
-**???:** Because I am the only one who can hunt that Pallid Whale.
-**Vergilius:** ... Of course you are.
-**Vergilius:** The Indigo Elder.
-**Don Quixote:** Indigo? He is a Color?! Thou meanest to say that I at this very moment am sharing a space with not one but TWO COLOR FIXERS...?
-**Vergilius:** I heard that you were wandering the Great Lake to hunt its Whales.
-**Vergilius:** And last I heard, you hunted one of the five Calamities, the All-impaling Marlin Whale.
-**The Indigo Elder** (*???*): ... Hrm.
-The old man grunted. It was neither a confirmation nor a denial, but that was the way the old man was. Everyone understood that.
-**Faust:** All circumstantial evidence suggests that the Golden Bough was devoured by the Whale stranded at the Great Lake.
-**Faust:** Yes, that very same Pallid Whale of the Five Calamities, normally observed in the Outskirts.
-**Vergilius:** ... Hm. Of course. That's how these things always tend to flow.
-**The Indigo Elder:** We've wasted much time, so I'll be blunt. I wish to hunt the Pallid Whale.
-**Vergilius:** Yes. And time's all we have.
-**Faust:** Moreover, we know where the Whale is headed.
-**Faust:** And I am certain that you have spent a significant amount of time observing and learning that Whale to hunt it.
-**The Indigo Elder:** …….
-**Ishmael:** I've got a plan.
-**Ishmael:** And I'll do anything to make it work. Even if you want me there only as bait.
-**Ishmael:** And this is how we'll do it.
-**Ishmael:** … …… … …….
-The crowd fell silent when Ishmael finished explaining her plan.
-**Heathcliff:** ... You're mad. All that thrashing's finally sent you off the deep end.
-**Ishmael:** I'm just going there for my mission. And the Golden Bough just happens to be in the same direction.
-**Ishmael:** I'll leave it up to you. Well, to the manager, since their decision matters the most.
-**Ishmael:** This Company, me... We're both just trying to find a way to reach our goals. That's all this is.
-**The Indigo Elder:** …….
-**Ishmael:** Besides, does anyone have a better idea?
-**Heathcliff:** No. Can't agree to that. We're making a mistake by even entertaining that barmy idea.
-**The Indigo Elder:** ……
-**The Indigo Elder:** I must ask you one last thing.
-**The Indigo Elder:** Will you join us to fish, Red?
-The Indigo Elder suddenly broke his silence with a question.
-**Vergilius:** …….
-**Vergilius:** I'm not experienced or particularly skilled at hunting marine life, but...
-**Vergilius:** ... I have other, more important concerns that prevent me from joining.
-**Vergilius:** So, no. Unless the worst comes to pass, I will not take part.
-**The Indigo Elder:** …….
-The old man rose from his seat and walked off as though he was about to leave.
-**Outis:** Wait... Wait a moment.
-**Outis:** We don't need the guide. With a proper plan, we are more than capable of completing this mission.
-**Outis:** To give up so quickly is—
-**The Indigo Elder:** I never said I am.
-**The Indigo Elder:** This loud, screaming ship won't do in our hunt for the Pallid Whale.
-**Dante:** Screaming? I didn't think Mephistopheles was that loud.
-**The Indigo Elder:** To hunt it, the boat must remain near and covert. A narrow and sturdy boat is what we need.
-**Gregor:** ... Huh? So all you needed to hear was that Vergilius wasn't going to help out? Why?
-**Rodion:** Right? This could go much smoother if Vergie was with us.
-**Faust:** We can prepare a boat that fits your specifications, should you request it.
-**The Indigo Elder:** That's all right. I'll sail on my own skiff.
-**Heathcliff:** That old dinghy? That Whale could split it in two with a light wag of its tail.
-**Outis:** ... No. That skiff... It may not look like much, but it is extremely durable.
-**Yi Sang:** I see that X Corp.'s alloys have been used in its construction. That could not have been an easy ingredient to come by.
-**Don Quixote:** Ooh... another benefit of having a Color bestowed upon thee, then?! I have heard tale of—
-**The Indigo Elder:** Hrm...
-Instead of entertaining that bombardment of questions...
-... he approached me.
+**Vergilius:** Niespodziewane, pani Faust.
+**Vergilius:** Że akurat pani, a nie któryś z pozostałych Grzeszników, sprowadzi do tej skromnej nory taką ‘grubą rybę’.
+**Heathcliff:** Tsk, wróciliśmy z tamtego świata, na ciepłe powitanie nie liczę, ale…
+**Vergilius:** Tak… Dla kogoś, kto ma lepkie ręce, chyba jednak będę musiał znów otworzyć indywidualne konsultacje.
+**Heathcliff:** …
+Vergilius najwyraźniej nie był zadowolony, że sprowadzono kogoś z zewnątrz, ale Faust nic sobie z tego nie robiła.
+**Faust:** Uznałam, że to osoba, którą należy włączyć do operacji.
+**Vergilius:** Powód?
+**???:** Bo pewnie tylko ja mogę złowić tego Bladego Wieloryba.
+**Vergilius:** …Pewnie tak.
+**Vergilius:** Indygowy Starzec.
+**Don Quixote:** Indygowy? Barwny Fikser, chcesz rzec? Toż ja w tej chwili przebywam w jednej izbie z dwoma Barwnymi…?
+**Vergilius:** Słyszałem, że krąży pan gdzieś po Jeziorze i poluje na wieloryby.
+**Vergilius:** Według ostatnich plotek złowił pan jedną z Pięciu Klęsk, Wszystkoprzebijającego Wieloryba-Marlina.
+**Indygowy Starzec** (*???*): …Hm.
+Było to tylko chrząknięcie, ani tak, ani nie, ale wszyscy wyczuli, że i to jest odpowiedź, na sposób starca.
+**Faust:** Wszystko wskazuje na to, że Złotą Gałąź… połknął wieloryb dryfujący po Jeziorze.
+**Faust:** Ten sam Blady Wieloryb, jedna z Pięciu Klęsk, którego dotąd widywano tylko na Peryferiach.
+**Vergilius:** …No tak. Tak musiało być. W końcu wszystko płynie właśnie w tę stronę.
+**Indygowy Starzec:** Dość czasu zmitrężyliśmy, przejdźmy do rzeczy. Chcę złowić Bladego Wieloryba.
+**Vergilius:** A nam akurat nie zostało nic poza czasem.
+**Faust:** Co więcej, wiemy, dokąd zmierza ten wieloryb.
+**Faust:** Pan zaś zapewne długo go obserwował, czekając na sposobność, i wypracował własne metody połowu.
+**Indygowy Starzec:** …
+**Ishmael:** A może tak?
+**Ishmael:** Jeśli pan chce, zostanę przynętą albo czymkolwiek trzeba.
+**Ishmael:** Sposób jest taki…
+**Ishmael:** … … … …
+Kiedy Ishmael ściszonym głosem wyłożyła plan, wszyscy zamilkli.
+**Heathcliff:** …Odbiło ci. Najwięcej z nas oberwałaś i do reszty ci się w głowie poprzestawiało.
+**Ishmael:** To po prostu mój cel. A Złota Gałąź akurat leży po drodze.
+**Ishmael:** Decydujcie sami. A, najważniejsza będzie pewnie decyzja Kierownika.
+**Ishmael:** Tak czy inaczej, i ta firma, i ja szukamy tylko sposobu, żeby osiągnąć swoje cele.
+**Indygowy Starzec:** …
+**Ishmael:** Poza tym nikt nie ma lepszego pomysłu, prawda?
+**Heathcliff:** Ja jestem przeciw. Już samo to, że słuchamy tego, jakby to był normalny pomysł, to błąd.
+**Indygowy Starzec:** …
+**Indygowy Starzec:** Zostało jedno pytanie.
+**Indygowy Starzec:** Czerwony, ty też weźmiesz udział w tym połowie?
+Indygowy Starzec, który długo milczał, nagle zadał pytanie.
+**Vergilius:** …
+**Vergilius:** Nie mam ani zamiłowania, ani wprawy w polowaniu na cuchnące rybą stwory spod wody, ale…
+**Vergilius:** …są sprawy, które mają pierwszeństwo.
+**Vergilius:** Dopóki nie dojdzie do najgorszego, nie wkroczę.
+**Indygowy Starzec:** …
+Gdy tylko to usłyszał, starzec wstał i ruszył, jakby zamierzał wyjść.
+**Outis:** Chwileczkę… Zechce pan zaczekać?
+**Outis:** Nawet bez udziału przewodnika mamy szanse. Jeśli starannie ułożymy plan, zdołamy przeprowadzić to sami…
+**Outis:** Tak pochopnie rezygnować to…
+**Indygowy Starzec:** Nie mówiłem, że odmawiam.
+**Indygowy Starzec:** Na Bladego Wieloryba trudno będzie wypłynąć tym wrzeszczącym statkiem.
+**Dante:** Wrzeszczącym? Nie wydawało mi się, żeby Mephistopheles był aż taki głośny.
+**Indygowy Starzec:** Trzeba podpłynąć blisko i po cichu, więc potrzebna jest wąska, ale mocna łódź.
+**Gregor:** …Hę? Czekaj, to czemu zgodziłeś się od razu, jak tylko usłyszałeś, że Vergilius nie pomoże?
+**Rodion:** No właśnie… Myślałam, że odmówi, bo będzie mniej rąk do roboty…
+**Faust:** Łódź, o której pan mówi, mamy na wyposażeniu. Jeśli trzeba, użyczymy panu jeszcze jednej.
+**Indygowy Starzec:** Nie, mnie wystarczy moja łódź.
+**Heathcliff:** Ta rybacka łajba? Wygląda, jakby miała się rozlecieć, jak tylko wieloryb machnie ogonem.
+**Outis:** Nie, ta łódź… Choć wygląda nędznie, niełatwo ją rozbić.
+**Yi Sang:** Użyto stopu X Corp., jak widzę. Musiał to być trudno dostępny materiał.
+**Don Quixote:** Czyżby… i to był jeden z przywilejów Barwnych?! Słyszałam pogłoski…
+**Indygowy Starzec:** Hm…
+Starzec zdawał się mieć nawet dar uciszania całej nawałnicy pytań za jednym zamachem.
+Zamiast odpowiedzieć, podszedł do mnie.
 **Dante:** …?
-**The Indigo Elder:** I noticed it in the earlier scuffle. That clock seems to have been you and your crew's lifeline.
-**The Indigo Elder:** I know not how it works, but I presume it is a Singularity of sorts.
-**The Indigo Elder:** It will not work against the Whale.
-**The Indigo Elder:** So start now. Get used to the idea that not everything can be brought back.
-**Dante:** Why...
-**Dante:** Why did you accept? Even after Vergilius opted out?
-It was a question I've been unable to let go.
-**Faust:** Dante asks why you accepted our request, even after Vergilius opted out of it.
-**The Indigo Elder:** You ask me the wrong question. I would have denied your request, had Red agreed to take part.
-**The Indigo Elder:** Let's say that Red joined us. We would together battle the Whale in a long and arduous struggle. In the end, the Whale would surely go down—taking one of us with it.
-**The Indigo Elder:** That is why I would have opted out if Red chose to join us.
+**Indygowy Starzec:** Widzę, że twoi marynarze uchodzili dotąd na Jeziorze z życiem dzięki twojemu zegarowi.
+**Indygowy Starzec:** Nie wiem, na jakiej zasadzie działa, ale to pewnie jakaś Osobliwość.
+**Indygowy Starzec:** Tyle że na tego wieloryba ta zdolność nie podziała.
+**Indygowy Starzec:** Więc już teraz przestań ślepo wierzyć, że wszystko da się cofnąć.
+**Dante:** Dlaczego…
+**Dante:** Dlaczego się zgodziłeś, choć usłyszałeś, że Vergilius nie pomoże?
+Wyrwało mi się pytanie, które mnie nurtowało.
+**Faust:** Dante pyta, czemu zgodził się pan na operację, choć pan Vergilius nie pomoże.
+**Indygowy Starzec:** Źle postawione pytanie. Gdyby Czerwony się zgłosił, właśnie wtedy bym odmówił.
+**Indygowy Starzec:** Gdybyśmy ruszyli we dwóch, Czerwony i ja, prędzej czy później złowilibyśmy tego wieloryba. Choć jeden z nas by zginął.
+**Indygowy Starzec:** Dlatego zamierzałem odmówić, gdyby Czerwony się zgłosił.
 **Dante:** …?
-**The Indigo Elder:** Because the hunt would no longer be mine.
-**Don Quixote:** Whatever doth thou mean? Thy intentions elude me...
-**The Indigo Elder:** I mean that I would not be able to test the limits.
-**Ishmael:** …….
-**Ishmael:** The limits? What are you even talking about?
-**Ishmael:** Look, to hunt that Whale, we have to prepare with everything we have. And...
-**The Indigo Elder:** Out of fear, humans drew borders even to the Outskirts that lie beyond the City limits.
-**The Indigo Elder:** Beyond it are stars that lie beyond the edge of understanding, beyond even the concept of fear itself.
-**The Indigo Elder:** I am but a fisherman seeking to cross the borders and challenge that very understanding.
-**Outis:** ... Are you talking about what lies beyond the Outskirts? Its outreaches?
-**Ishmael:** That Whale... devours everything. It brings nothing but calamity... How could you..
-**The Indigo Elder:** Ah, so you have been a prey once, sailor.
-**The Indigo Elder:** Countless Lakes here also devour. Summon calamities.
-**The Indigo Elder:** If you find yourself at a crossroads, if you find that your life is worth nothing in the face of what lies before you...
-**The Indigo Elder:** Recall this conversation.
-**Ishmael:** …….
-**The Indigo Elder:** I'm no good with advice. Never was.
-**The Indigo Elder:** Still, I thought I'd part a few words...
-**The Indigo Elder:** ... as a fellow seafarer. Suppose I felt a bit of kinship.
-As per the old man's directions, we rode on the skiff prepared on Mephistopheles.
+**Indygowy Starzec:** Bo wtedy nie byłby to mój połów.
+**Don Quixote:** Cóż to znaczy? Nie pojmuję…
+**Indygowy Starzec:** To znaczy, że nie mógłbym zmierzyć się z granicą.
+**Ishmael:** …
+**Ishmael:** Z granicą? Co pan w ogóle mówi?
+**Ishmael:** Trzeba użyć wszystkich możliwych środków, a i tak…
+**Indygowy Starzec:** Jeśli Miasto na mapie i Peryferie za jego krawędzią to granica, którą ludzie wykreślili ze strachu,
+**Indygowy Starzec:** to za nią leży miejsce, gdzie są gwiazdy, których nie da się nawet pojąć, bo są już poza strachem.
+**Indygowy Starzec:** Jestem rybakiem, który chce przekroczyć tę linię i zmierzyć się z tym, czego nie pojmuje.
+**Outis:** Czyżby pan mówił o Zaperyferiach?
+**Ishmael:** Ten wieloryb… pożera wszystko i sprowadza klęski… Jak można…
+**Indygowy Starzec:** Ach, jesteś marynarzem, który już raz był zdobyczą.
+**Indygowy Starzec:** Niezliczone jeziora w tych stronach też pożerają wszystko i sprowadzają klęski.
+**Indygowy Starzec:** Jeśli kiedyś staniesz na ważnym rozstaju i poczujesz, że wcale nie żal ci własnego życia…
+**Indygowy Starzec:** …przypomnij sobie tę rozmowę.
+**Ishmael:** …
+**Indygowy Starzec:** Nie nawykłem do dawania rad.
+**Indygowy Starzec:** A jeśli mimo to rzucam parę słów…
+**Indygowy Starzec:** …to powiedzmy, że z poczucia, iż płyniemy w tej samej łodzi.
+Zgodnie z poleceniem starca wsiedliśmy do szalupy, którą wiózł Mephistopheles.
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-I saw Ishmael, moments before boarding the skiff on Mephistopheles.
-This was Ishmael's plan, but... I had no way of knowing what she was really thinking.
-I had an inkling, yes. And so far, I've been going along with those vague guesses. Vague guesses that led to disasters.
-So I had to ask her myself.
-**Dante:** Ishmael. What do you really want?
-**Ishmael:** What I really want...
+Zanim wsiadłem do szalupy przy burcie Mephistophelesa, zobaczyłem plecy Ishmael.
+Choć ten plan zaproponowała sama Ishmael, nie wiedziałem, czego tak naprawdę chce.
+Mgliście się domyślałem, ale przypomniały mi się wszystkie te razy, kiedy właśnie takie zgadywanie wszystko psuło.
+Musiałem zapytać ją wprost.
+**Dante:** Ishmael, czego ty tak naprawdę chcesz?
+**Ishmael:** Czego chcę…
 **Dante:** …!
-I see another vision of Ishmael.
-She was hiding it well from the other Sinners and Vergilius. But I could clearly see what she really wanted. Her true desire.
-**Dante:** Ishmael, you...!
-She was lifting a body from the waters.
-A body that was torn asunder. Shattered bones, strips of muscle tissue, flesh... Ishmael trembled with elation before what looked like the Captain's mutilated corpse.
-**Ishmael:** What?
-**Ishmael:** Come on, let's get going.
+Na moment ujrzałem skrawek wizji Ishmael.
+Zręcznie ją ukrywała, pewnie z myślą o Grzesznikach i Vergiliusie, ale ja widziałem ją wyraźnie.
+**Dante:** Ishmael… ty…
+Ishmael wyławiała z wody szczątki trupa.
+Patrzyła na pogruchotane kości i mięśnie kogoś, kto wyglądał na kapitana, na świadomość zgasłą na zawsze, i cała drżała z rozkoszy.
+**Ishmael:** Na co pan czeka?
+**Ishmael:** Ruszajmy.
 
-### Etap 5-35 · Rafy
+### Etap 5-35 · Skały
 
-*Miejsce: Szalupa Mefistofelesa*
+*Miejsce: Szalupa Mephistophelesa*
 
-> Zgodnie z ustaleniami ze Starcem Indygo wiosłowaliśmy w stronę szarego Jeziora. Ponad mętną taflą majaczyły białawe kształty przypominające rafy, między którymi musieliśmy ostrożnie lawirować.
+> Tak jak ustaliliśmy z Indygowym Starcem, wiosłowaliśmy w stronę szarego jeziora. Na mętnej, posępnej wodzie widać w oddali coś białawego, jakby skały. Trzeba będzie chyba między nimi lawirować.
 
 *— Przed walką —*
 
-#### Mephistopheles' Skiff
+#### Szalupa Mephistophelesa
 
-As we discussed earlier, we took a different route from the Indigo Elder. We were to first arrive at separate destinations for our plan.
-**Dante:** ... Something's floating over there.
-Not long after we crossed the line where the lake water turned dark grey, we noticed something pale peeking out from the lake.
-**Sinclair:** Are those... Islands? There's a lot of them...
-**Outis:** They may be reefs. Perhaps that is this Lake's challenge... To navigate it while avoiding them to the best of our abilities.
-**Sinclair:** Well, they sure do look rocky. But... They're too big to be called reefs.
-**Yi Sang:** Do you sense aught, Dante?
-**Yi Sang:** We may attempt to discover a path that does not lead into an area cluttered with such obstacles, yet that would require us to hazard a path unknown. It may lead to this plan's ruin.
-**Dante:** Hm...
-**Faust:** If you can sense even the most general direction of the Golden Bough, please relay it to me. I can use that to approximate its location.
-**Faust:** I can assure you a degree of accuracy, now that we have with us additional data provided by the Indigo Elder.
-**Heathcliff:** Huh? Why couldn't you have just been our magic compass to begin with, clockhead?
-**Faust:** They are able to do this only under the peculiar conditions of the Great Lake, which has very few in the way of obstacles.
-**Faust:** The urban areas of the City are dense with structures, both high and low, and into the underground. The higher population density also complicates matters. Considering that Dante can detect the Golden Bough only in close proximities, considering that there may be insurmountable obstacles in our way, their sense will not be of much help there.
-**Heathcliff:** Tsk. So they're back to being just your usual clockhead anywhere else.
-**Dante:** Huh, so that's why... that's why I could feel the Golden Bough here, even when it was so far away...
-I raised my finger and pointed toward the general direction of this vague feeling.
-**Faust:** Confirmed. We will turn the ship around in that direction.
-Ishmael wordlessly steered the ship according to Faust's words.
-We grew ever nearer to the island... or a reef. A heavy silence descended upon the Sinners.
-**Ishmael:** ... Oh.
-Until Ishmael gasped with a sudden realization.
-**Ishmael:** It's this Lake.
-There was an incomprehensible look on Ishmael's face.
-Maybe I saw unrestrained joy. The joy of finding something she's been searching for so long. Such an overwhelming, all-consuming happiness that her facial muscles began to twitch on their own.
-Maybe I saw extreme fear. The fear in the face of destined, unavoidable horror. The Lake's splashing waves hit her trembling face and rolled down her cheeks. Or, maybe, she was sweating from dread.
-**Faust:** Ishmael, do you have any new information to share with us?
-**Ishmael:** ... Yeah. Here... I know what to do from here. I know exactly what to do.
-**Ishmael:** Outis, I can't clearly see what's in front of us from back here. Tell me precisely what you see. Their numbers, their sizes, all of it.
-**Outis:** ... Trying to avoid the wild currents and find a safe path around these rocks? Understood.
-Outis nodded emphatically before rising from her seat to gaze at the path ahead. She balanced herself as the ship rocked.
-**Outis:** About 350 meters ahead. Miniscule, plain patterned, glistening rock. About 500 meters ahead of that is a medium-sized rock. It has a bump on top of it that stands out.
-**Ishmael:** Continue.
-**Outis:** Hm. And not so far ahead from there is a large island with a rough, porous surface... Oh, upon closer inspection, it's like an archipelago of three... four similar islands.
-**Ishmael:** Good.
-Ishmael began fiddling with the steering gear and the engine's output levers as though something had clicked in her mind.
-**Outis:** ... Good. We've made it past the first rock.
-**Hong Lu:** Its texture was a bit... different from that of a normal rock, wasn't it?
-**Ryōshū:** G.E. That's not the texture of a rock. Or even soil.
-**Outis:** We just passed the second one.
-**Heathcliff:** Oi, what's so weird about the texture? I can't see over the big boy and the long one.
-**Ryōshū:** Hmph. That there... is a living, breathing thing.
-**Heathcliff:** What?
-**Outis:** ... Wait... Swabbie! Watch where you're steering this ship! We're going to crash into that third rock at this rate!
-**Ishmael:** And that's what I'm going to do, Outis. That's where we get off.
-**Heathcliff:** That rock? That creepy, porous rock over there?
-**Heathcliff:** Oi, feel free to crash into a rock on your free time, but don't take all of us with you! There's not even a single tree up there, let alone a person. What the bloody hell are we anchoring there for?
-**Ishmael:** You gotta screw your head on in a different direction in the Great Lake, Heathcliff.
-**Heathcliff:** What are you talking abou—
-A loud shock and an ear-splitting sound of the skiff scratching and sliding against something cut Heathcliff off.
-**Heathcliff:** Do you even know where you're going, woman?!
-**Ryōshū:** ... Oh yes, she knows. Huhu.
-**Sinclair:** Wait, that white color... Ishmael?
-**Ishmael:** Yeah. Those aren't islands or rocks.
-What we thought were islands suddenly rumbled, vibrating, as ground tremors from an earthquake.
-**Ishmael:** They're... all part of a Whale.
-A colossal creature shudders as it wakes from a long slumber.
+Zgodnie z planem rozdzieliliśmy się na chwilę z Indygowym Starcem i każdy płynął do ustalonego miejsca.
+**Dante:** …Coś tam chyba pływa.
+Niedługo po tym, jak minęliśmy granicę, za którą jezioro przybierało czarnoszarą barwę, na wodzie zamajaczyło coś białawego.
+**Sinclair:** To… wyspy? Coś ich dużo…
+**Outis:** Mogą to być rafy. Kto wie, może na tym jeziorze chodzi właśnie o to, żeby żeglować, omijając takie przeszkody.
+**Sinclair:** Są bardzo różnej wielkości… Ale tamta jest o wiele za duża jak na rafę.
+**Yi Sang:** Czy coś pan wyczuwa, Dante?
+**Yi Sang:** Moglibyśmy szukać przejścia tam, gdzie nie ma ich skupisk, lecz jeśli to zły kierunek, plan pójdzie na marne.
+**Dante:** Hm…
+**Faust:** Jeśli wskaże mi pan choćby przybliżony kierunek, na tej podstawie obliczę przewidywane położenie.
+**Faust:** Mamy też informacje od Indygowego Starca, więc oceniam, że przewidywania będą dość dokładne.
+**Heathcliff:** Co? To Zegarowy Łeb robi za kompas? Trzeba było tak od razu…
+**Faust:** Ten sposób w ogóle wchodzi w grę tylko dlatego, że Jezioro to szczególna, rozległa i otwarta przestrzeń.
+**Faust:** Lądowe Miasto jest szczelnie wypełnione budowlami nad ziemią i pod nią, a w nich mnóstwem ludzi, więc Złotą Gałąź trudno wyczuć inaczej niż z bliska, a nawet idąc we wskazanym kierunku, nic się nie zyska, jeśli drogę zagrodzi wielki mur.
+**Heathcliff:** Tsk, czyli wszędzie indziej to znowu zwykły Zegarowy Łeb.
+**Dante:** Więc o to chodzi. Dlatego mimo odległości coraz wyraźniej czuję, gdzie jest Złota Gałąź…
+Wskazałem palcem kierunek, z którego dochodziło to mgliste wrażenie w mojej głowie.
+**Faust:** Przyjęłam. Zmieniamy kurs w tę stronę.
+Na słowo Faust Ishmael bez słowa przełożyła ster.
+I tak coś, co mogło być wyspą albo rafą, było coraz bliżej, a ciasną łódź spowiła ciężka cisza.
+**Ishmael:** …Ach.
+Aż do chwili, gdy z ust Ishmael wyrwało się ciche westchnienie, jakby coś zrozumiała.
+**Ishmael:** Więc to to jezioro.
+Wyraz twarzy Ishmael był… czymś, czego nie dało się nazwać jednym spojrzeniem.
+Mógł wyglądać jak uśmiech, nad którym nie panowała, bo nie umiała opanować radości, że znalazła to, czego tak długo szukała.
+A zarazem lekko drżące policzki i brwi, i spływający po nich pot czy może bryzgi jeziora, zdradzały skrajne napięcie przed grozą, której zaraz miała stawić czoła.
+**Faust:** Ishmael, czy coś pani zrozumiała?
+**Ishmael:** …Tak. Doskonale wiem, co tu trzeba zrobić.
+**Ishmael:** Outis. Siedzę na rufie i nie widzę dokładnie. Więc proszę mi powiedzieć wszystko, co jest przed naszą łodzią: co, ile tego i jak duże.
+**Outis:** …Wokół raf płyną silne prądy, więc trzeba szybko ustalić, jak je ominąć, tak? Przyjęłam.
+Outis mocno kiwnęła głową, powoli wstała z miejsca i, łapiąc równowagę w kołyszącej się łodzi, spojrzała przed siebie.
+**Outis:** Na mniej więcej trzystu pięćdziesięciu metrach jedna maleńka rafa, gładka i lśniąca. Jakieś pięćset metrów dalej średniej wielkości rafa z charakterystycznym garbem.
+**Ishmael:** Dalej.
+**Outis:** Hm. A niedaleko od niej duża wyspa o chropowatej powierzchni, cała w dziurach… Ach, przy bliższym przyjrzeniu się to trzy, cztery takie zbite razem.
+**Ishmael:** …Dobrze.
+Ishmael zaczęła regulować ster i moc silnika, jakby coś sobie poukładała w głowie.
+**Outis:** …Dobrze. Pierwszą rafę minęliśmy bez szwanku.
+**Hong Lu:** Jakoś… jak na rafę ma inną fakturę, niż się spodziewałem, prawda?
+**Ryōshū:** D. W. To nie jest zrobione z twardej skały ani z ziemi.
+**Outis:** Druga też za nami.
+**Heathcliff:** Ej, zasłaniają mi ten wielki i ten tyczkowaty z przodu, więc nie widzę. Co jest nie tak z tą fakturą?
+**Ryōshū:** Hmf. To coś żyje i oddycha.
+**Heathcliff:** Co?
+**Outis:** …Chwila. Foko! Gdzie ty sterujesz?! Jak tak dalej pójdzie, wpadniemy na trzecią rafę!
+**Ishmael:** Dobrze płyniemy, Outis. Tam właśnie wysiadamy.
+**Heathcliff:** Czekaj, o tamtą chodzi? Tę obrzydliwą wyspę, całą w dziurach?
+**Heathcliff:** Ej! Jak ci odbiło, to świruj sobie sama! Tam nie ma nawet drzewa, o ludziach nie mówiąc, to po co tam wysiadać?
+**Ishmael:** …Już samo myślenie masz złe. Od początku.
+**Heathcliff:** Co niby złe…
+Zanim Heathcliff zdążył skończyć, łodzią wstrząsnął głośny łoskot, a burta z hałaśliwym zgrzytem prześlizgnęła się po czymś.
+**Heathcliff:** Kurde! Nie umiesz prosto sterować?!
+**Ryōshū:** …Wręcz przeciwnie. Zrobiła to dobrze. Hu, hu.
+**Sinclair:** Ta… biel. Czyżby, Ishmael?
+**Ishmael:** Tak. To od początku nie są żadne wyspy.
+Wtem to, co uważaliśmy za wyspę przy burcie, zaczęło dygotać z chrzęstem, jakby nadeszło trzęsienie ziemi.
+**Ishmael:** To wszystko… części jakiegoś wieloryba.
+Jakby przebudził się z długiego snu.
 
 ### Etap 5-37 · Blady Wieloryb
 
-*Miejsce: Szalupa Mefistofelesa*
+*Miejsce: Szalupa Mephistophelesa*
 
-> Domniemana rafa okazała się Dziurawym Wielorybem, z którego otworów wypełzły Syreny. Rozprawiliśmy się z nimi, lecz… to przecież nie tego Wieloryba szukamy. Co chodzi po głowie Ishmael?
-> Sądząc po minie Heathcliffa, nie tylko ja zachodziłem w głowę.
+> Pokonaliśmy syreny, które wylewały się z dziurawego wieloryba, wziętego przez nas za skałę. Ale… to chyba nie ten wieloryb, którego szukamy. Czemu Ishmael tak postąpiła?
+> Sądząc po minie Heathcliffa… nie tylko mnie to ciekawi.
 
 *— Po walce —*
 
-#### Mephistopheles' Skiff
+#### Szalupa Mephistophelesa
 
-**Heathcliff:** Right... I get it. I get it now. All of these 'rocks' were actually Whales. And I get that Mermaids pop out of those pores.
-**Heathcliff:** But I think it's a loony thing that... Why are we even drawing their ire, huh? We could've just gone around them!
-**Heathcliff:** Looking to let off some steam? Hankerin' for a game of whack-a-mole all of a sudden? Is that it?
-**Ishmael:** Of course not.
-**Ishmael:** This is just the only method I know.
-**Heathcliff:** ... You better be ready to explain what you're talking about.
-Heathcliff, furious... wasn't the only Sinner looking at Ishmael with expectant eyes.
-There were Outis and the other Sinners who all looked to her for some answers.
+**Heathcliff:** Dobra… Załapałem. Te niby kawały lądu to wszystko wieloryby, a z tych dziur wyskakują syreny. To też już wiem.
+**Heathcliff:** Tylko… po co się pchać w walkę, której można uniknąć? Hę?
+**Heathcliff:** Odreagowujesz stres… czy co? Jak przy waleniu w krety?
+**Ishmael:** Gdzieżby.
+**Ishmael:** Po prostu tylko taki sposób znam.
+**Heathcliff:** …Mam nadzieję, że to był wstęp do wyjaśnień.
+Wściekły Heathcliff nie był jedyny…
+Outis i wielu innych Grzeszników stało i patrzyło na Ishmael, czekając na wyjaśnienia.
 **Dante:** Ishmael.
-And I was too, of course.
-**Ishmael:** Haah... I also didn't think I'd actually be doing this...
-**Ishmael:** Well... so there's this legend-like tale.
-**Sinclair:** Legend...?
-**Ishmael:** Each Lake of the Great Lake has its own culture, with many wandering and choosing to call those places their homes. So, naturally, there are as many tales as there are Lakes.
-**Ishmael:** But there's that one tale of a certain Lake that is passed down orally from sailor to sailor. Just like the legends of old.
-**Ishmael:** The legend of the 'Gloomy Grey Lake of Wafting and Rumbling'. Sailors sang the legend of that Lake, passing it down for years upon years.
-**Ishmael:** Doom, and hew thy veiled path to misty seas.
-**Ishmael:** Begloom, and let Whales draw their pearls in search of pallid hue.
-**Ishmael:** Toom, shall be thy mist-path, heeding the weeping Whales.
-**Don Quixote:** ... Whatever does that mean?
-**Ishmael:** It's simple. Hit the Porous Whales to wake them, draw out and hunt their Mermaids, and the path to the Pallid Whale should clear of the mist.
-**Heathcliff:** Do you really believe that? You expect us to just... believe that hogwash?
-**Heathcliff:** Blimey, didn't think I'd ever get to say these words before my deathbed, but...
-**Heathcliff:** Are you stupid?
-**Rodion:** ... Pfft.
-**Heathcliff:** Haah... Listen. What does waking these Whales up have anything to do with getting rid of that thick fog? It's got to make even a little bit of sense, no?
-**Faust:** Heathcliff discusses the correlation between actions and consequences. This truly is a rare experience indeed.
-**Heathcliff:** Shut up, smartarse... I'm serious.
-**Ishmael:** ... And you think the law that sends Waves after us if we don't cross the borders at the exact right moment makes sense?
-**Heathcliff:** Huh?
-**Ishmael:** You think the law that makes us go in circles before reaching our destination, the law that doesn't let us go back the way we came from, makes any sense?
-**Ishmael:** I've been telling you this whole time. Common sense has no place in the Great Lake.
-**Ishmael:** That's just the way this place works, okay? Just... You just have to accept that.
-**Heathcliff:** ... Fine. I'll give you that. But they're like the laws of the City. As outlandish as they are, they're still strict laws that can be calculated into those variable coordinates or whatnot. What you're blathering here is some vague old song. Am I supposed to believe something so absurd?
-**Ishmael:** Yes. Because I've seen it myself.
-**Heathcliff:** ......
-**Ishmael:** Years ago, when a young, stupid, but motivated sailor boarded the ship, she had the most unfortunate opportunity of witnessing this very legend with her own eyes.
-**Ishmael:** Because that's how she saw the Pallid Whale.
-Heathcliff fell silent, scratching his head. The rest of the Sinners also nodded and began whispering.
-**Heathcliff:** ... I really don't like you.
-**Ishmael:** Took the words right out of my mouth.
-**Heathcliff:** I don't like... any of this. But I know that you're not the kind of lass to lie or tell tall tales just to get the upper hand in a petty squabble.
-**Ishmael:** …….
-**Heathcliff:** Fine, let's go all the way to the end. I'll keep whacking those mole-like things with this club.
-**Outis:** I can also accept your explanation. But... from now on, I would appreciate it if you could share your knowledge with us first before doing anything.
-**Ishmael:** ... I'll try.
-**Faust:** In a way, I am relieved that we now have a definite path forward.
-**Dante:** ... Yeah. Well, let's go find our next Whale.
-**Outis:** Yes, Executive Manager.
-**Outis:** All aboard, men!
-**Yi Sang:** ... Truly, the ocean mist is splitting as though a blade has hewn it in half.
-Once we eliminated the Mermaids of the last Whale singled out by Ishmael, the fog slowly began to fade. Behind it was a different Lake, beyond the grey sea.
-**Ishmael:** Haah... Finally.
+Ja też.
+**Ishmael:** Haa… Sama nie myślałam, że naprawdę będę to robić…
+**Ishmael:** Cóż… To była taka legenda.
+**Sinclair:** L-legenda?
+**Ishmael:** Skoro tylu ludzi błąka się po Wielkim Jeziorze i tu sobie urządza życie… ile jezior, tyle opowieści, można powiedzieć.
+**Ishmael:** Wśród żeglarzy krążą przekazywane z ust do ust historie o tych jeziorach, jak legendy.
+**Ishmael:** To… ‘Dryfujące, Rozkołysane, Mroczne Popielate Jezioro’. O nim też śpiewano legendę.
+**Ishmael:** ‘Uderzaj, by otworzyć, co kryje morska mgła.’
+**Ishmael:** ‘By bladą znaleźć barwę, niech wieloryb łka, wyłuskaj, co w nim tkwi.’
+**Ishmael:** ‘Gdy płacz wielorybów wybrzmi do dna, droga się odsłoni.’
+**Don Quixote:** …I cóż to, u licha, znaczy?
+**Ishmael:** Że jeśli tak jak teraz obudzimy dziurawe wieloryby z tego jeziora i wybijemy wszystkie syreny, otworzy się droga do Bladego Wieloryba.
+**Heathcliff:** Czyli… mamy w to teraz uwierzyć? I ty też w to wierzysz, tak?
+**Heathcliff:** Ej, nie myślałem, że kiedykolwiek w życiu to powiem, ale…
+**Heathcliff:** Głupia jesteś?
+**Rodion:** …Pff.
+**Heathcliff:** Haa… Słuchaj, co budzenie wielorybów ma wspólnego z tym, że rozwieje się ta gęsta mgła? Musi to mieć chociaż trochę sensu, nie?
+**Faust:** Pan Heathcliff obalający coś argumentem przyczynowo-skutkowym. Doprawdy rzadki widok.
+**Heathcliff:** Kibice niech się zamkną… Ja tu mówię poważnie.
+**Ishmael:** …A to, że jak nie wypłyniemy z jeziora na czas, przychodzą fale, ma sens?
+**Heathcliff:** Hę?
+**Ishmael:** Albo to, że do wyznaczonego miejsca nie można płynąć prosto ani zawrócić tą samą trasą, tylko trzeba krążyć tu i tam, to ma sens?
+**Ishmael:** Mówiłam od początku. Na Wielkim Jeziorze nie szukajcie zdrowego rozsądku.
+**Ishmael:** Tutaj wszystko tak działa. Po prostu tak jest.
+**Heathcliff:** …Dobra, w tym masz rację. Ale miejskie zasady, wszystkie te współrzędne i inne, są ściśle ustalone, a jakaś mglista piosenka to zupełnie co innego, nie? Mam w coś takiego uwierzyć?
+**Ishmael:** Bo sama to przeżyłam i widziałam.
+**Heathcliff:** …
+**Ishmael:** Dawno temu pewna nieopierzona nawigatorka, która o niczym nie miała pojęcia, sama weszła na pokład i sama przekonała się, że legenda mówi prawdę.
+**Ishmael:** Bo właśnie tak! Spotkała Bladego Wieloryba.
+Heathcliff drapał się po głowie i długo milczał. Pozostali Grzesznicy też chyba przyjęli to do wiadomości, bo tylko kiwali głowami albo szeptali między sobą.
+**Heathcliff:** …Naprawdę cię nie znoszę.
+**Ishmael:** Z wzajemnością.
+**Heathcliff:** Wszystko mi tu… nie pasuje, ale wiem przynajmniej, że nie kłamiesz i nie gadasz bzdur tylko po to, żeby wygrać kłótnię.
+**Ishmael:** …
+**Heathcliff:** No to dawaj, do końca. Przynajmniej walenie tą pałką w te krecie gnoje jest całkiem znośne.
+**Outis:** Ja też to przyjmuję. Ale… jeśli następnym razem będziesz mieć takie powody, wolałabym, żebyś najpierw o nich powiedziała.
+**Ishmael:** …Postaram się.
+**Faust:** W pewnym sensie cieszy mnie, że poznaliśmy pewny kierunek.
+**Dante:** …Tak. No to płyniemy do następnego wieloryba.
+**Outis:** Zgodnie z rozkazem.
+**Outis:** Wszyscy na pokład!
+**Yi Sang:** …Istotnie, morska mgła rozstępuje się, jakby ją rozcięto.
+Kiedy wybiliśmy syreny ostatniego wieloryba, o którym mówiła Ishmael, mgła w oddali zaczęła się rozwiewać i za popielatym morzem ukazało się inne jezioro.
+**Ishmael:** Haa… Nareszcie.
 
 ### Etap 5-38 · Blady Wieloryb 2
 
-*Miejsce: Szalupa Mefistofelesa*
+*Miejsce: Szalupa Mephistophelesa*
 
-> Przebiwszy się przez morską mgłę, wpłynęliśmy na kruczoczarne Jezioro.
-> Jezioro z legend opowiadanych przez Ishmael. A pośród jego wód…
-> …czekał przejmująco Blady Wieloryb.
+> Przedarliśmy się przez rozwiewającą się morską mgłę i wpłynęliśmy na czarne jak smoła jezioro.
+> Jezioro z legend, o którym mówiła Ishmael. A w nim…
+> przeraźliwie blady wieloryb.
 
 *— Przed walką —*
 
-**Meursault:** The weather there is quite hostile.
-Meursault was right. The Lake beyond the borders was nigh pitch-black. The waves crested tall, rising and crashing violently under the thundering rainstorm.
-**Yi Sang:** Mm... The wild winds have begun to sway the boat...
-Yi Sang's face was starting to grow pale.
-**Sinclair:** I'm starting to wonder if we can... really do this.
-**Heathcliff:** Did we ever let that stop us from trying?
-**Rodion:** Ha, I guess that's true~
-**Ishmael:** ... All right. Heading into the zone.
-**Outis:** Are there any laws of that Lake that we must be mindful of?
-**Ishmael:** I don't know the laws of that Lake, nor its Waves.
-**Ishmael:** I remember the way the fog split open. I remember the obsidian sea and the endless tempest.
-**Ishmael:** But the rest of it... All I remember is that the Captain was excitedly delivering a speech at witnessing the legends come to life, and that we were all busy preparing for the Whale hunt.
-**Ishmael:** ... So, what awaits us ahead is a real adventure. We'll be sailing blindly into the night.
-**Don Quixote:** ... Gulp.
-**Outis:** Then... we'll have to face everything head-on.
-**Ishmael:** Yes. If the Waves come to claim us, we will face them. Head-on.
-**Ishmael:** ... Even the Whale.
-**Ishmael:** ... No signs of that Whale yet, though.
-**Ishmael:** Back then, it attacked us mere minutes after we entered the Lake.
-Everyone was as tense as they could ever be, looking around nervously...
-**Sinclair:** Wait, what's... that? There's something there, something tall.
-**Meursault:** A close approach is recommended. I have a source of light to improve our visibility.
-Meursault got up with a lantern and pointed the light toward where Sinclair indicated.
-**Sinclair:** There's... several of them...?
-**Gregor:** What's that...? Hell, who put 'em there? What are they even for?
-**Rodion:** Maybe they're like lighthouses...?
-**Sinclair:** Lighthouses? Yeah, I can kinda see that...
-**Ishmael:** ......
-**Dante:** Do you remember seeing anything like that, Ishmael?
-**Ishmael:** No... I don't even have a hazy recollection of it. I've never seen it before in my...
-**Ishmael:** ...!
-**Yi Sang:** I-Ishmael. Has the nausea of the swaying sea gotten to you as well?
-**Yi Sang:** Your face has grown rather pale...
-I knew that that can't be true.
-A seasick sailor only exists in jokes. Besides, Ishmael was doing just fine mere moments ago.
-Then... she must've had a sudden realization.
-**Ishmael:** I see... So that's what it looked like. Even a small part of it is...
-A terrifying realization.
-**Sinclair:** W-what is it?
-**Ishmael:** You'll find out soon enough. Even if you don't want to.
-**Outis:** There, a rogue wave ahead...!
-**Outis:** All hands, brace! Grab onto what you can!
-**Sinclair:** A-ah! Agh...!
-Before we even had the chance to say anything, a leviathan of a wave rose to its crest, then crashed onto us from above...
-And sucked us deep into the Lake before throwing us back to the surface.
-**Faust:** Pah...!
-**Faust:** ... We were lucky. There was a high chance that the following vortex would have dragged the vessel deep underwater.
-**Heathcliff:** L-lucky? You saw what was down there, that was...
-**Dante:** ... Everyone okay?
-Everyone was soaking wet, nearly hyperventilating, but... mostly awestruck by what we've just witnessed.
-**Outis:** We have everyone, but...
-**Sinclair:** Huh? Huh...? What we just saw down there... were...
-**Hong Lu:** They weren't lighthouses... They were...
-**Hong Lu:** Tails of colossal Whales...!
-**Rodion:** Wow... Okay... I really wanna give up now, ha ha.
-**Rodion:** I wanna go back to the time when I didn't know what the Whales really looked like...
-**Ishmael:** So this is the Lake where the Whales come to sleep...
-**Ishmael:** Yeah. If they're deep in the water with their necks bent like that... I could see their tails rising tall over the surface.
-**Ishmael:** But... There's no way they missed this commotion.
-**Sinclair:** T-t-t-the ship is... We're... we're keeling over!
-**Ishmael:** ... The Whales are waking up.
-'We're finally here.'
-... I think that's what Ishmael whispered. But the storm, the waves buried her voice deep into the Lake.
-**Faust:** If the Indigo Elder made it here as we planned...
-**Don Quixote:** WOAAAAAAHHHHH!
-**Don Quixote:** OVER YONDER, I-IS THAT THE WHALE?!
-We didn't have to wonder even for a second about what Don Quixote was screaming at.
-An entire herd of entities, each dwarfing every single Whale we've weathered throughout this journey, emerged from the waters all at once. In unison, they began migrating in a singular direction. To witness something like that was...
-**Meursault:** …….
-... enough to make even Meursault gape with plain bewilderment.
-**Faust:** Looks like things are going according to plan.
-**Outis:** Then we'll have to do our part.
-**Ishmael:** Ah!
-**Ishmael:** There, there!
-There was a Whale that stood out even among the herd of ineffably immense Whales.
-Pallid as the pale death... Its hide, thick with scar tissue.
-**Outis:** That one's particularly scarred.
-**Ishmael:** Ha, ha ha ha... I've found it!
-**Ishmael:** Yes... He was right. The wounds, the scars that we... the Pequod made... they're all still there.
-**Vergilius:** I assume that you have finally located the Whale?
-**Faust:** I believe so, yes.
-**Vergilius:** As always... the chance of success must be miniscule.
-**Faust:** Indeed it is.
-**Ishmael:** OARSMEN!!!!!!!
-Ishmael thundered.
-**Dante:** Ishmael...?
-No, louder than the thunder itself. As though her personality itself had suddenly shifted. Her voice seemed to overwhelm the very storm itself.
-**Ishmael:** ANSWERS, YOU DOGS!!!!! OARSMEN!!!!
-**Heathcliff:** Huh?! A-aye!
-**Ishmael:** Set route to that pallid thing! FULL SPEED AHEAD!!!! ROW!
-**Outis:** ... Full speed ahead! Row!
-Even Outis was swept up in this sudden turn of events, repeating after Ishmael's bellowing commands.
-Is this what Ishmael was like when she sailed the Lakes? Or...
-**Ishmael:** Ha... HA HA...!
-... Or is this the Captain?
-**Faust:** I see light. ... It's the Indigo Elder.
-The old man and his skiff was sliding across the waters toward the Whale.
-**The Indigo Elder** (*???*): Listen well!
-**The Indigo Elder:** The rest of the awakened Whales have gone after the bait I've laid for them!
-**Outis:** Then the plan worked! Now... Ah...!
-It wasn't clear whether it was the thunder or the old man's bellow that awakened the Pallid Whale. Its eyelids began to lift.
-**Outis:** ... It's been so long since I've witnessed anything like this up close.
-It was an eye of astronomical proportions, so immense that it no longer resembled an eye—but a reflective mirror of the world.
-**The Indigo Elder:** Oh, how I wished to see you eye-to-eye.
-The old man, harpoon in hand, draws closer to the whale with a grim, stony expression. Ishmael also aims her harpoon at the great Whale, her face nearly tearing with uncontainable joy. Some sinners tremble with fear, while others prepare themselves.
-All of it, the world... contained in a single reflective eye that stretched even beyond our peripheral visions.
-**The Indigo Elder:** ... Now here's your bait, fish. Bite on it.
-**The Indigo Elder:** I know you have no other choice. Biting, devouring's all you've ever known.
-**Ishmael:** OARSMEN!!!!! SPLIT THE SEA WITH YOUR OARS!!!!!
-**The Indigo Elder:** I respect you, Pallid Whale. I respect that you have lived years in numbers that I cannot even begin to imagine. I respect that you hail from a place beyond my ken.
-**The Indigo Elder:** But...
-**The Indigo Elder:** I will take this chance to stand before you, to challenge you. And with this challenge, to the edge of understanding I will row.
-The giant harpoon soars across the black sky like a bolt of levin and strikes the Pallid Whale.
-**Outis:** Now is our chance! Row on, row on!
-Ishmael rose tall and alone, looking straight out beyond the speeding boat's swaying bow, harpoon in her hand.
-**Ishmael:** I've been thinking... ever since then... about what feelings you might dig up from my heart if I saw you again.
-**Ishmael:** Ha... But this feeling is much more straightforward than I expected.
-**Ishmael:** ... Nice meeting you again, you FUCKING WHALE!
-**The Pallid Whale** (*The Outskirts*): …! ……!
-Compared to the old man's harpoon, the harpoon Ishmael hurled was like a needle.
-But once struck, as though its body was wracked by an immense, unbearable pain, the Pallid Whale's maw opened—and the air itself began to vibrate.
-**Outis:** Its maw opens!
-**The Indigo Elder:** ......
-**The Indigo Elder:** Go. I will now fish this beast.
-Every Sinner heard the old man's voice.
-Every Sinner begins rowing with all their might.
-In desperation. As though death itself was in our pursuit.
-As though it was our fate, our destiny to row.
-We were sucked into an endless abyss...
-... and a rapid vortex pulled us into the maws of the beast, tenebrous as a well under a moonless sky.
+**Meursault:** Pogoda robi się paskudna.
+Tak jak mówił Meursault, za granicą rozciągało się jezioro tak ciemne, że śmiało można by je nazwać czarnym, pełne bryzgów, ulewy i wzbierających olbrzymich fal.
+**Yi Sang:** Mm… Wicher także przybiera na sile…
+Twarz Yi Sanga również bladła.
+**Sinclair:** Czy my… naprawdę damy radę?
+**Heathcliff:** A kiedy robiliśmy coś dlatego, że dawaliśmy radę?
+**Rodion:** Ha, no niby tak~
+**Ishmael:** …Wpływamy.
+**Outis:** Fale tego jeziora nas nie obchodzą?
+**Ishmael:** Nie znam zasad ani rodzaju fal w strefie przed nami.
+**Ishmael:** Pamiętam, jak otworzyła się morska mgła i jak za nią kłębiło się czarne jezioro, ale…
+**Ishmael:** Poza tym pamiętam tylko, jak kapitan, podniecona tym, że legenda okazała się prawdą, wygłaszała przemowę, i jak w pośpiechu szykowaliśmy się na polowanie na wieloryba.
+**Ishmael:** …Więc od tego miejsca zaczyna się prawdziwa przygoda.
+**Don Quixote:** …Glup.
+**Outis:** Zatem… trzeba będzie stawić wszystkiemu czoła.
+**Ishmael:** Tak. Jak przyjdą fale, wpłyniemy prosto w nie.
+**Ishmael:** …Nawet jeśli pojawi się ten wieloryb.
+**Ishmael:** …Na razie jest cicho.
+**Ishmael:** Wtedy zaatakował, zanim minęło kilka minut od wpłynięcia na jezioro.
+Kiedy wszyscy, skrajnie spięci, rozglądali się dookoła…
+**Sinclair:** Co… to jest? Coś tam chyba jest, coś długiego… i wysokiego.
+**Meursault:** Proponuję podpłynąć bliżej. Wstanę i poświecę z bliska.
+Meursault wstał z przygotowaną wcześniej latarnią i oświetlił miejsce, które wskazał Sinclair.
+**Sinclair:** Nie jest jedno…?
+**Gregor:** Co to… Po co coś takiego miałoby sterczeć na środku jeziora?
+**Rodion:** Może to jakieś latarnie morskie…?
+**Sinclair:** Latarnie… Faktycznie, trochę tak wyglądają…
+**Ishmael:** …
+**Dante:** Ishmael, nie pamiętasz czegoś takiego?
+**Ishmael:** Nie… To nawet nie tak, że pamiętam jak przez mgłę. Czegoś takiego nigdy w życiu nie…
+**Ishmael:** …!
+**Yi Sang:** P-panno Ishmael. Czyżby i panią dopadła nagle choroba morska?
+**Yi Sang:** Jest pani… bardzo blada.
+Wiem, że to niemożliwe.
+Żeglarz z ciężką chorobą morską to dobry żart, a Ishmael, jeszcze przed chwilą spokojna, nie mogła się tak nagle zmienić.
+Zostaje więc tylko jedno: coś zrozumiała.
+**Ishmael:** Więc tak… Tak to wyglądało. Już sam fragment… taki.
+I to, co zrozumiała, musiało nią wstrząsnąć.
+**Sinclair:** C-co to takiego?
+**Ishmael:** …Przekonasz się, czy chcesz, czy nie.
+**Outis:** To fala sztormowa…!
+**Outis:** Wszyscy, trzymać się mocno, czego się da!
+**Sinclair:** Ach, ach! Kh…
+Zanim ktokolwiek zdążył coś powiedzieć, fala wyższa niż nasza łódź zwaliła się na nas…
+…i na moment wciągnęło nas pod powierzchnię jeziora, a potem wyrzuciło z powrotem.
+**Faust:** Pfuh…!
+**Faust:** …Mieliśmy szczęście. Bardziej prawdopodobne było, że pójdziemy na dno.
+**Heathcliff:** Szczęście? Na pewno mamy szczęście? Przecież przed chwilą…
+**Dante:** …Wszyscy cali?
+Wszyscy byli przemoczeni do suchej nitki i łapali oddech, ale to, co przed chwilą ujrzeli, odebrało im mowę.
+**Outis:** Nikogo nie brakuje, ale…
+**Sinclair:** Co? Co? To, co przed chwilą… widzieliśmy…
+**Hong Lu:** To nie żadne latarnie… Wszystko to…
+**Hong Lu:** …były ogony olbrzymich wielorybów.
+**Rodion:** Ło… Serio… Może już skończmy, co? Ha, ha.
+**Rodion:** Chcę wrócić do czasów, kiedy nie wiedziałam, że wieloryby tak wyglądają…
+**Ishmael:** Czyli to jezioro, na które wieloryby przypływają spać…
+**Ishmael:** No tak, jeśli śpią z pochylonym łbem… ta część może wystawać tak wysoko…
+**Ishmael:** Ale… niemożliwe, żeby nie zauważyły tego zamieszania.
+**Sinclair:** …P-p-p… Przechylamy się!
+**Ishmael:** …Teraz się obudzą.
+‘Nareszcie tu dotarłam.’
+Tak chyba wyszeptała Ishmael, ale jej głos utonął w ryku burzy i fal.
+**Faust:** Jeśli Indygowy Starzec zgodnie z planem bezpiecznie do nas dołączył…
+**Don Quixote:** Uaaaaaaaach!!
+**Don Quixote:** C-czyż to ma być wieloryb?!
+Nie trzeba się było ani chwili zastanawiać, na co krzyczy Don Quixote.
+Wyłoniło się stado istot tak ogromnych, że wszystkie wieloryby, jakie widzieliśmy dotąd, nie mogły się z nimi równać, i wszystkie naraz popłynęły w jedną stronę. Ten widok…
+**Meursault:** …
+…sprawił, że zdumienie odmalowało się nawet na twarzy Meursaulta.
+**Faust:** Wygląda na to, że jak dotąd plan się powiódł.
+**Outis:** W takim razie i my zróbmy, jak było ustalone.
+**Ishmael:** Ach!
+**Ishmael:** Tam, tam!
+Tam, gdzie wskazała Ishmael, był wieloryb, który nawet wśród tych olbrzymów wyróżniał się wielkością.
+Biały aż do bólu oczu… ze skórą poznaczoną potwornymi bliznami.
+**Outis:** Ten ma wyjątkowo dużo ran.
+**Ishmael:** Ha, ha, ha… Znalazłam!
+**Ishmael:** Jednak… Tamta miała rację. Blizny, które mu wtedy zadaliśmy… które zadał mu Pequod, są tam, gdzie były.
+**Vergilius:** Zdaje się, że wreszcie go znaleźliście?
+**Faust:** Tak sądzę.
+**Vergilius:** Jak zwykle szanse powodzenia operacji są pewnie żałośnie małe.
+**Faust:** Owszem.
+**Ishmael:** Wioślarze!!!!!
+Wtedy Ishmael krzyknęła.
+**Dante:** Ishmael…?
+Głośniej niż grzmot, donośnie, jakby stała się kimś zupełnie innym.
+**Ishmael:** Odpowiadać!!!! Psy przy wiosłach!!!!
+**Heathcliff:** Hę? E! T-tak jest!
+**Ishmael:** Cel: to białe! Ze wszystkich sił!!!! Wiosłować!
+**Outis:** …Ze wszystkich sił! Wiosłować!
+Nawet Outis, która bez trudu dowodziła wszystkimi, ze zdumienia powtarzała rozkazy.
+Czy to nagle wyszła na wierzch Ishmael z czasów, gdy była nawigatorką, czy może…
+**Ishmael:** Ha, ha, ha…!
+…kapitan z przeszłości, którą mi pokazała?
+**Faust:** Widzę światło… To Indygowy Starzec.
+Tak jak mówiła Faust, łódź starca sunęła ku wielorybowi, jakby ślizgała się po wodzie.
+**Indygowy Starzec** (*???*): Słuchajcie uważnie!
+**Indygowy Starzec:** Wszystkie pozostałe obudzone wieloryby popłynęły za przynętą, którą rzuciłem!
+**Outis:** Plan się powiódł! Teraz…
+Czy obudził go grzmot, czy krzyk starca, tego nie wiadomo, ale nagle otworzył oko.
+**Outis:** …Dawno nie widziałam czegoś takiego z tak bliska.
+Zbyt olbrzymie, by nazwać je okiem… Wyglądało raczej jak lustro, które coś odbija.
+**Indygowy Starzec:** Długo czekałem, żeby zobaczyć je na własne oczy. To ślepie.
+Starzec z harpunem płynący ku wielorybowi bez cienia emocji na twarzy, Ishmael, która tak samo celuje harpunem, z twarzą pełną uniesienia, przerażeni Grzesznicy i Grzesznicy w gotowości.
+Coś, w czym nie dało się nawet poznać, gdzie zaczyna się źrenica, przyglądało się wszystkiemu, niczego nie pomijając.
+**Indygowy Starzec:** …No, rybo. Ty też chwyć przynętę.
+**Indygowy Starzec:** Nie masz wyboru. Zawsze tak robiłaś.
+**Ishmael:** Wioślarze!!!! Szybciej!!!!!
+**Indygowy Starzec:** Szanuję to, że żyjesz od niepoliczonych lat i że narodziłaś się w miejscu, którego nie pojmuję.
+**Indygowy Starzec:** Ale…
+**Indygowy Starzec:** Zanim ta okazja przeminie, zamierzam stanąć z tobą do walki własnym ciałem i dotrzeć do kresu zrozumienia.
+Ogromny harpun poleciał i wbił się w bladego wieloryba.
+**Outis:** Teraz! Wiosłować z całych sił, naprzód!
+Na rozpędzonej łodzi Ishmael wstała z harpunem w ręku, sama jedna.
+**Ishmael:** Dużo myślałam o tym, co poczuję, kiedy znów cię spotkam.
+**Ishmael:** Ha… A to wcale nie jest takie skomplikowane.
+**Ishmael:** …Miło cię znów widzieć, ty pieprzony wielorybie!
+**Blady Wieloryb** (*Peryferia*): …! …!
+Harpun był bez porównania mniejszy od tego, którym rzucił Indygowy Starzec.
+A jednak blady wieloryb zawył, jakby poczuł straszliwy ból, i powoli rozwarł swoją ogromną paszczę.
+**Outis:** Otwiera paszczę!
+**Indygowy Starzec:** …
+**Indygowy Starzec:** Ruszajcie. Ja zaczynam połów.
+Wszyscy Grzesznicy usłyszeli ten głos.
+Wszyscy Grzesznicy rozpaczliwie wiosłują.
+Zawzięcie, na śmierć i życie.
+Jakby wiosłowanie było naszym losem i misją.
+Wciągnęło nas w otchłań, której końca nie było widać,
+i z rwącym nurtem porwało w dół, jakbyśmy wpadali do czarnej studni.
 **Dante:** …!
-There was a deep noise.
-And like a droplet in sea, we melted into the fathomless dark.
-**Vergilius:** Acknowledge. Acknowledge. How goes the plan?
-**Vergilius:** Acknowledge. Hey!
-**Vergilius:** ... Looks like the radio's broken for good.
-**Charon:** Mhm. Worrying.
+Rozległ się jeden ciężki dźwięk.
+A potem zniknęliśmy w atramentowej ciemności.
+**Vergilius:** Halo… Słychać mnie? Jak idzie operacja?
+**Vergilius:** Słychać mnie? Hej!
+**Vergilius:** …Zdaje się, że krótkofalówka naprawdę wyzionęła ducha.
+**Charon:** Mhm, martwię się.
 
-### Etap 5-39 · W Kruczą Czerń
+### Etap 5-39 · W ciemność
 
 *Miejsce: Blady Wieloryb*
 
-> Przebiwszy się przez morską mgłę, wpłynęliśmy na kruczoczarne Jezioro.
-> Jezioro z legend opowiadanych przez Ishmael. A pośród jego wód…
-> …czekał przejmująco Blady Wieloryb.
+> Przedarliśmy się przez rozwiewającą się morską mgłę i wpłynęliśmy na czarne jak smoła jezioro.
+> Jezioro z legend, o którym mówiła Ishmael. A w nim…
+> przeraźliwie blady wieloryb.
 
 *— Po walce —*
 
-**Ishmael:** It is said that Queequeg's ropes, twisted by her powerful grip and her esoteric techniques…
-**Ishmael:** ... are tougher than any other rope in the world.
-**Ishmael:** Queequeg told me to not leave her alone in the cold, dark Lake.
-**Ishmael:** That she didn't want the Whales and Mermaids to tear her apart and devour her when her corpse sinks deep into its waters.
-**Ishmael:** I agreed.
-**Ishmael:** The wounds on her skin that only I knew of... the memories of her pain... I didn't want those monsters to heartlessly rip into them, to gorge themselves with her scarred flesh.
-**Ishmael:** So, Queequeg built herself a coffin.
-**Ishmael:** Built hardily and fastened with ropes twisted and knotted with all her strength. So that her coffin would not sink no matter how precariously the ship swayed.
-**Ishmael** (*The Pequod*): Huff... Huff...
-**Ishmael:** My hands gripping onto that very same rope tied to the coffin... were starting to peel and bleed.
-**Ishmael:** And my dearest friend's hollow coffin was the only thing keeping me afloat on that whirling Lake.
-**Ishmael:** Any... Is there anyone out there?
-**Ishmael:** ANYONE?!!!!!!!!
-**Ishmael:** In that empty lake, stranded amidst the Pequod's desolation, I called out from the top of my lungs.
-**Ishmael:** Please, anyone... say something. Anything.
-**Ishmael:** When I realized that everyone I ever had any ties to had, in the blink of an eye, been taken from this world,
-**Ishmael:** my gasping, wheezing self, barely holding onto life seemed...
-Come aboard my ship. And sail with me to the cold abyss of the Lake.
+**Ishmael:** Liny skręcała Queequeg własnoręcznie, swoim ogromnym chwytem i sposobem, który znała tylko ona…
+**Ishmael:** więc podobno były mocniejsze i twardsze niż jakikolwiek węzeł na świecie.
+**Ishmael:** A Queequeg prosiła, żebym nie zostawiała jej samej w jeziorze.
+**Ishmael:** Mówiła, że nie chce pójść na dno jako trup i dać się rozszarpać wielorybom i syrenom.
+**Ishmael:** Ja czułam to samo.
+**Ishmael:** Nie chciałam, żeby te stwory wyżarły rany na całej jej skórze, ślady po rozcięciach, o których wiedziałam tylko ja.
+**Ishmael:** Dlatego Queequeg zbiła sobie trumnę.
+**Ishmael:** I z całych sił okręciła ją linami, żeby choćby statek nie wiem jak się kołysał, trumna, w której zaśnie, nie poszła na dno.
+**Ishmael** (*Pequod*): Hhh… hhh…
+**Ishmael:** Ściskałam linę przywiązaną do tej trumny, aż popękała mi skóra na dłoniach.
+**Ishmael:** W wirującym jeziorze utrzymywała mnie na powierzchni tylko pusta trumna przyjaciółki.
+**Ishmael:** Jest… jest tu ktoś?
+**Ishmael:** Ktokolwiek!!!!!!!!!
+**Ishmael:** Krzyczałam ile sił w płucach nad jeziorem, po którym pływały tylko szczątki Pequoda.
+**Ishmael:** Ktokolwiek… niech mi ktoś odpowie.
+**Ishmael:** Kiedy zrozumiałam, że wszyscy, z którymi łączyły mnie więzy na tym świecie, zniknęli co do jednego,
+**Ishmael:** ja sama, łapiąca z trudem oddech…
+Wstąp na mój pokład, a popłyniemy aż na samo dno jeziora.
 **Ishmael:** …!
-**Ishmael:** Not even I, drowning yet breathing, could escape Captain Ahab...
-**Ishmael:** Even in this deafening silence, Ahab's echoing bellows strangle me...
-**Ishmael:** Even in death my mates remain trapped with the Captain.
-**Ishmael:** Agh... Argh...
-**Ishmael:** In joy, and in sorrow... I'll never forget...
-**Ishmael:** ... the strands that were ripped away from me.
-**Ishmael:** I'll be buried in this Lake forever to my last gasping breath.
-**Ishmael:** Try as I might to escape the rising waters, only loneliness fills my lungs.
-**Ishmael:** Haah... Haaah... Gah...
-**???:** Always told you. I did.
-**???:** Rope. Grab tight. Or sink.
-**Ishmael:** You...
-**Ishmael:** How long have you been... here?
-**???:** Always. Always been here.
-**Ishmael:** …….
+**Ishmael:** Nawet ja, choć nałykałam się wody i wciąż oddychałam, nie uwolniłam się od Ahab…
+**Ishmael:** Nawet w tej ciszy krzyk Ahab zaciska mi się na gardle…
+**Ishmael:** Oni pewnie i po śmierci słuchają głosu martwej kapitan.
+**Ishmael:** Kh… khh…
+**Ishmael:** Odtąd w nieszczęściu i w szczęściu…
+**Ishmael:** będę pamiętać więzy, które mi wyrwano.
+**Ishmael:** Na zawsze uwięziona w tym jeziorze, przez całe życie będę w nim tonąć.
+**Ishmael:** Choćbym próbowała uciec przed wzbierającą wodą, do płuc wpływa mi tylko samotność.
+**Ishmael:** Ha… haa… hhh…
+**???:** Dlatego mówiłam. Zawsze. Tobie.
+**???:** Lina. Nie trzymasz mocno. Toniesz.
+**Ishmael:** Ty…
+**Ishmael:** Od kiedy… tu jesteś?
+**???:** Byłam tu. Zawsze.
+**Ishmael:** …
 
 *— Po walce —*
 
 #### ???
 
-The immediate sensation upon waking up was that it was moist and cold, yet oddly warm in some places.
-**Dante:** Where... are we?
-**Hong Lu:** Mm... There's this long river-like thing. If we follow it, maybe...
-**Hong Lu:** ... there'll be something at the end of it?
-**Sinclair:** Hong Lu... How can you always be so calm about everything?
-**Gregor:** Is he...? I think that's just how that fella is with pretty much everything.
-**Sinclair:** No... That's not what I'm...
-**Sinclair:** I mean, where do you guys think this is...?
-**Sinclair:** We just...
-**Outis:** I am well aware.
-**Outis:** We rowed into the maws of the beast. Of our own volition.
-Not long ago...
+Kiedy powoli otworzyłem oczy, najbardziej drażniło mnie to, na czym leżałem: było wilgotne i zimne, a miejscami gorące.
+**Dante:** Gdzie… jesteśmy?
+**Hong Lu:** Hmm, ciągnie się tu coś w rodzaju długiej rzeki. Jeśli pójdziemy w górę…
+**Hong Lu:** …to może na coś trafimy?
+**Sinclair:** Panie Hong Lu… jak pan to robi, że zawsze jest pan taki spokojny?
+**Gregor:** Tak…? No, on chyba zawsze taki był.
+**Sinclair:** Nie… Nie o to mi chodzi.
+**Sinclair:** Jak wy wszyscy myślicie… gdzie my jesteśmy?
+**Sinclair:** Przecież my… na pewno…
+**Outis:** Wiem.
+**Outis:** Weszliśmy mu do brzucha. Z własnej woli.
+Niedawno…
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Ishmael:** I'm proposing that we... enter the stomach of the Whale that devoured the Golden Bough.
-**Heathcliff:** ... You're mad. All that thrashing's finally sent you off the deep end.
-**Ishmael:** I'm just going there for my mission. And the Golden Bough just happens to be in the way.
-**Ishmael:** I'll leave it up to you. Well, to the manager, since their decision matters the most.
-**Ishmael:** This Company, me... We're both just trying to find a way to reach our goals. That's all this is.
-**The Indigo Elder** (*???*): …….
-**Ishmael:** Besides, does anyone have a better idea?
-**Ishmael:** If that thing swallowed the Golden Bough... and if that Golden Bough really counteracts that damned Pallid Whale's Pallidification effects, then...
-**Ishmael:** ... We just might be able to survive without getting affected by it.
-**Rodion:** That's a gamble, Ishy. There's just...
-**Ishmael:** Yeah. You should know. It's one of your favorite things.
-**Ishmael:** What do you think, manager?
-Ishmael looked at me with expectant eyes as though she knew I had no choice but to agree to this plan.
-Her eyes were telling me: 'You came this far for the Golden Bough. You're not going to go back empty-handed now, are you?'
-**Vergilius:** …….
-**Vergilius:** Six hours.
-**Vergilius:** If I don't hear anything from you in six hours, LCA will be taking over the rest of this mission.
-**Gregor:** Okay, LCA takes over the mission, then... what?
-**Vergilius:** Well. If they hear the very unfortunate news that all of you decided to row into the Whale's belly and got yourselves trapped...
-**Vergilius:** They'll be having a long internal discussion about how they could blow that Pallid Whale apart.
-**Vergilius:** Then a very lengthy battle will ensue.
-**Dante:** Okay, so let me get this straight... If we fail to find the Golden Bough stuck somewhere inside the Whale's stomach in six hours, you won't hesitate blowing us to smithereens along with the Whale? Did I get that right?
-**Faust:** I will not relay that comment.
-**Vergilius:** …….
-**Dante:** Faust, what do you think of our odds?
-**Faust:** Our odds are non-zero. But it may as well be nil.
-**Faust:** At least with the currently known variables.
-**Ishmael:** So we *have* a chance.
-**Dante:** ... Do you have any other ideas that might get us the Golden Bough?
-**Faust:** No, not at this moment.
-**Faust:** What I can tell you, however, is that we have a history of dramatically completing missions with a veritably low chance of success.
-**Dante:** Okay, then. Let's get this done.
+**Ishmael:** Chodzi o to, żebyśmy weszli… do wnętrza wieloryba, który połknął Złotą Gałąź.
+**Heathcliff:** …Odbiło ci. Najwięcej z nas oberwałaś i do reszty ci się w głowie poprzestawiało.
+**Ishmael:** To po prostu mój cel. A Złota Gałąź akurat leży po drodze.
+**Ishmael:** Decydujcie sami. A, najważniejsza będzie pewnie decyzja Kierownika.
+**Ishmael:** Tak czy inaczej, i ta firma, i ja szukamy tylko sposobu, żeby osiągnąć swoje cele.
+**Indygowy Starzec** (*???*): …
+**Ishmael:** Poza tym nikt nie ma lepszego pomysłu, prawda?
+**Ishmael:** Skoro połknął Złotą Gałąź… i skoro ta Gałąź neutralizuje zblaknięcie, które sieje ten przeklęty Blady Wieloryb…
+**Ishmael:** …to może nawet w środku nie dopadnie nas zblaknięcie.
+**Rodion:** To hazard, Isiu. To…
+**Ishmael:** Wiem. A hazard to akurat jedna z rzeczy, które lubisz.
+**Ishmael:** Co pan o tym myśli, Kierowniku?
+Ishmael pyta, patrząc na mnie tak, jakbym nie miał innego wyjścia, jak tylko zgodzić się na ten plan.
+Jakby mówiła: “Skoro już tu dotarłeś, to i tak nie zostaje ci nic innego, jak szukać Złotej Gałęzi, prawda?”
+**Vergilius:** …
+**Vergilius:** Sześć godzin.
+**Vergilius:** Jeśli i po tym czasie nic się nie ruszy, następne zadanie przejmie zespół LCA.
+**Gregor:** A jak przejmie je LCA… to co potem?
+**Vergilius:** Cóż, jeśli usłyszą niefortunną wiadomość, że utknęliście w brzuchu wieloryba i nie możecie się wydostać…
+**Vergilius:** …zaczną rozmawiać o tym, jak wysadzić tego ogromnego, bladego wieloryba w całości.
+**Vergilius:** A potem nastąpi bardzo długa bitwa.
+**Dante:** Krótko mówiąc: jeśli w ciągu sześciu godzin nie wyciągniemy Złotej Gałęzi, która tkwi gdzieś w brzuchu, mamy się liczyć z tym, że wylecimy w powietrze zgodnie, ramię w ramię z wielorybem. Tak?
+**Faust:** Tego nie będę przekazywać.
+**Vergilius:** …
+**Dante:** …Faust, jak oceniasz szanse powodzenia tej operacji?
+**Faust:** Nie są zerowe, ale… dążą do zera.
+**Faust:** Przynajmniej przy zmiennych, którymi teraz dysponujemy.
+**Ishmael:** Czyli jest to możliwe.
+**Dante:** Masz inny plan do zaproponowania?
+**Faust:** Na tę chwilę również nie.
+**Faust:** Mogę jednak powiedzieć, że faktem jest, iż operacje, których szanse oceniałam nisko, nieraz kończyły się u nas spektakularnym sukcesem.
+**Dante:** …Dobra, to działamy.
 
-#### Inside the Pallid Whale
+#### Wnętrze Bladego Wieloryba
 
-**Faust:** ... Indeed. The lack of plan becomes the plan itself.
-**Faust:** This solidifies the veracity of my new theory even further.
-Luckily, we didn't lose any Sinners on the way down. All 12 of them made it down here, just as we planned.
-But...
-**Dante:** Guys, where's—where's the boat?
-The boat was nowhere to be seen.
-
-*— Po walce —*
-
-**Outis:** Men! We will commence a search. This boat must be found as soon as possible.
-**Meursault:** No, there is no need for a search.
-**Meursault:** 400 meters to your right. There is the boat—
-**Outis:** Quite observant you are. Let's not waste any time and return to the boat.
-**Meursault:** Allow me to finish. There is the boat in a ditch. 75% of its hull integrity has been breached and its remains are scattered on the ground.
-**Dante:** …….
-**Hong Lu:** Wow, so this was a piece of our boat, huh?
-**Faust:** ... That vessel was designed to be used more than three times.
-Hong Lu was pointing at the pitiful sight of an absolutely busted looking pieces of the propeller...
-... Well, to be exact, busted pieces of the propeller and what appeared to once have been our boat's engines. Something comes to a sputtering halt amidst the wreckage.
-**Yi Sang:** Thus it rests here forevermore...
-**Yi Sang:** This would have been quite the painful sight for Mika and Rain.
-**Faust:** …….
-**Dante:** ... This is a pretty painful sight for us, too.
-**Sinclair:** Uh, so... What do we...
-**Ishmael:** Manager. You can still sense the Golden Bough, right?
-**Dante:** Yeah. Unlike at the Lobotomy Corp. Branch, I can definitely feel that it's somewhere 'in here'. But it's also pretty far away, so I can't tell where it exactly—
-**Ishmael:** ... Great. Are you ready to turn the clock?
-**Dante:** What's that about turning the clock?
-**Dante:** Ohh...
-The Whale's pallor had taken over their bodies and minds.
-Of course. It only makes sense that this place is crawling with Mermaids.
+**Faust:** …Jednak brak planu okazuje się najbardziej planowym podejściem.
+**Faust:** To jeszcze mocniej utwierdza moją nową teorię.
+Na szczęście żaden z Grzeszników nigdzie nie przepadł; wyglądało na to, że cała dwunastka zgodnie z planem dotarła na dół.
+Za to…
+**Dante:** Łódź… gdzie jest łódź?
+Łodzi, którą przypłynęliśmy, nigdzie nie było widać.
 
 *— Po walce —*
 
-**Gregor:** Haah... Yeah, let's bounce before more of those Mermaids show up.
-**Sinclair:** Bounce where...? We're trapped inside a Whale.
-**Rodion:** Are we... are we gonna end up looking like them, too? You know, we've been... 'devoured'.
-**Faust:** The Golden Bough inside Dante's head is likely counteracting the Pallidification effects on the Sinners' bodies.
-**Faust:** But there is no guarantee that this defensive effect would last forever.
-**Faust:** We must take into account that we are in an unknown environment.
-In other words, spending too long here could turn us into Mermaids, just like them...
-I wasn't sure if I could bring back a Sinner that's turned into a Mermaid.
-**Dante:** But... Where do we even go?
-**Hong Lu:** Weird... I didn't know it could rain inside a Whale's belly.
-I was still unsure where to go, so much so that I was starting to feel completely lost... when Hong Lu suddenly blurted something about rain.
-**Dante:** ... What are you talking about?
-**Hong Lu:** Oh, it's just that I felt a few droplets of water on my shoulder.
-**Heathcliff:** ... Wait.
-**Heathcliff:** So this is the first place we landed on after the Whale swallowed us whole, innit?
-**Dante:** Right...
-**Heathcliff:** Sorry, I just sometimes need someone to confirm my common senses.
-**Heathcliff:** When you eat something... where does it usually land first?
-**Rodion:** My stomach, of course. My poor, starving stomach...
-**Faust:** ... I see your point, Heathcliff.
-**Faust:** The stomach constantly secretes acid in order to digest the food effectively.
-**Sinclair:** Yeah, I think I learned about it in school. It's usually some kind of powerful acid...
-**Sinclair:** That... dissolves everything it touches...
-**Hong Lu:** Ohh~
-**Hong Lu:** So that's why my clothes melted where the water touched. Feels a bit prickly, too.
-I stared at Hong Lu's shoulder. Something had burrowed a hole there, and the surrounding skin was sizzling and melting away.
-**Don Quixote:** Are we fated to become porridge... so soon after our arrival...?
-**Faust:** There is one positive discovery, however. This creature appears to share similar biological mechanisms and shapes as an ordinary organic lifeform.
-**Dante:** Everyone... We gotta run...!
+**Outis:** Wszyscy! Oczy szeroko otwarte, skupić się na szukaniu łodzi.
+**Meursault:** Nie, nie trzeba szeroko otwierać oczu.
+**Meursault:** Po prawej, mniej więcej czterysta metrów stąd. Tam jest łódź, którą przypłynęliśmy…
+**Outis:** Niezła spostrzegawczość. Ruszamy natychmiast.
+**Meursault:** Trzeba wysłuchać do końca. Łódź jest zniszczona w ponad 75% i leży rozrzucona na dnie.
+**Dante:** …
+**Hong Lu:** O, czyli to jest kawałek naszej łodzi.
+**Faust:** …A przecież budowano ją z myślą o wielokrotnym użyciu.
+Tam, gdzie wskazał Hong Lu, poniewierało się żałośnie roztrzaskane na kawałki śmigło…
+…a ściślej mówiąc, część, która kiedyś była zapewne silnikiem łodzi, zamiera z rzężeniem.
+**Yi Sang:** Wyzionęła wreszcie ducha…
+**Yi Sang:** Gdyby panna Mika i pan Rain ujrzeli ten widok, wielce by się zasmucili.
+**Faust:** …
+**Dante:** Najbardziej zasmuceni to jesteśmy chyba my…
+**Sinclair:** Co my teraz…
+**Ishmael:** Kierowniku, nadal pan wyczuwa, gdzie jest Złota Gałąź?
+**Dante:** Tak, tu jest inaczej niż w tamtej filii. Na pewno jest gdzieś ‘w środku’. Ale daleko. Dokładnego kierunku nie…
+**Ishmael:** …A jest pan gotów nakręcać zegar?
+**Dante:** A czemu nagle zegar…
+**Dante:** Ach…
+Istoty, których ciała i umysły pod wpływem tego wieloryba zbielały i zmętniały.
+No tak, to oczywiste, że to miejsce… musi się roić od syren.
 
 *— Po walce —*
 
-#### The Pallid Whale's Stomach
+**Gregor:** Haa… Trzeba się stąd zbierać, zanim zlezie się więcej syren.
+**Sinclair:** Siedzimy zamknięci w brzuchu wieloryba. Jest w ogóle dokąd się zbierać…?
+**Rodion:** Czy my… zaraz nie skończymy tak jak one? Przecież… nas zjadło.
+**Faust:** Na razie dzięki Złotej Gałęzi w głowie Dantego zblaknięcie Grzeszników powinno być powstrzymywane.
+**Faust:** Nie wiadomo jednak, jak długo to potrwa.
+**Faust:** Otoczenie się zmieniło.
+Czyli jeśli będziemy tu marudzić, możemy skończyć jak te syreny.
+Nie wiadomo też, czy mój zegar przywróci Grzesznika, który zamienił się w syrenę.
+**Dante:** Ale… w którą stronę iść?
+**Dante:** Nawet nie wiem, gdzie jesteśmy…
+**Hong Lu:** Dziwne… W brzuchu wieloryba też pada deszcz?
+Kiedy łamałem sobie głowę, nie wiedząc, co robić, Hong Lu nagle palnął coś od rzeczy.
+**Dante:** …O czym ty mówisz?
+**Hong Lu:** A, bo przed chwilą kapnęło mi na ramię kilka kropel wody.
+**Heathcliff:** …Ej, chwila.
+**Heathcliff:** To coś nas połknęło i od razu spadliśmy tutaj, prosto na ryj.
+**Dante:** No tak…
+**Heathcliff:** Czasem mi się mylą oczywiste rzeczy, więc pytam.
+**Heathcliff:** Jak się coś zje… to gdzie to najpierw trafia?
+**Rodion:** No jak to gdzie, do żołądka. Mojego biednego żołądka, który od dawna burczy z głodu…
+**Faust:** …Rozumiem, do czego zmierza pytanie pana Heathcliffa.
+**Faust:** Żołądek, by sprawnie trawić pokarm, bez przerwy wydziela kwas.
+**Sinclair:** Chyba się o tym uczyłem w szkole. Jakiś silny kwas…
+**Sinclair:** …który rozkłada… wszystko, czego dotknie…
+**Hong Lu:** Aha~
+**Hong Lu:** Dlatego… tam, gdzie kapnęła woda, rozpuściło mi ubranie. I trochę piecze.
+Spojrzałem na ramię Hong Lu: skwierczała tam dziura, jakby roztapiała się razem ze skórą.
+**Don Quixote:** Czyżbyśmy… ledwie przybywszy, mieli się rozpłynąć… w papkę?
+**Faust:** Jeśli mogę zameldować o jednym pozytywnym odkryciu: wygląda na to, że działa to na podobnej zasadzie jak narządy zwykłych organizmów.
+**Dante:** Wszyscy… biegiem, ile sił…
+**Dante:** W jakiejkolwiek postaci, byle coś z was zostało…
 
-And so we ran, trying to weave our way between the pouring stomach acid...
-... without even knowing where we were supposed to go.
-**???:** Wow, man. What a... what a funny sight, eh?
-**???:** Funny? That's more suspicious than funny.
-**???:** You're too loud...! Great, now we caught their attention.
-**Dante:** ...? Who's there?
-**???:** Hey. I heard you guys... talking down there.
-**Yi Sang:** Those Mermaids... speak...?
-**???:** We're not... Mermaids. Ever seen a Mer...maid this chatty?
-**Meursault:** Their Pallidification effects have only partially progressed.
-**Rodion:** So what does that make them? Half-human, half-fish?
-**???:** Well, we don't got... much time. So I'll make it... short.
-**???:** This zone... floods with acid every 10 minutes... or so.
-**???:** Unless you guys are all... made of steel...
-**???:** ... you better decide fast! Either ta...ke the rope we're about to lower down, or...
-**???:** ... become sludgy nutrient... for the Whale and be one with it... forever and ever.
-**???:** Well, even if you were to all turn into sludge, we can still salvage your weapons. We don't got nothing to lose.
-**???:** Some of 'em are already starting to melt.
-**Dante:** Do we even have a choice?
-**Heathcliff:** ROPE! NOW!
-They muttered something amongst themselves, as though they found something funny about this situation... and tossed an odd-looking rope in our direction.
-**Gregor:** This rope feels funny.
-**???:** That rope right... there's made of capillary we pulled straight... from its lungs. It'll last more than... an hour, even in its stomach acid.
-**Rodion:** Greg... Why'd you even ask that...? Eugh, I hate it...
-With Rodya and her grumblings in tow, we struggled up the bundle of capillary rope.
-**Dante:** ... Phew. I don't know who you guys are... But thanks.
-**???:** Hell yeah, what a catch! We'll net us upwards of 3 gold coins for this.
-**???:** I think this tick-tocking friend might be worth more than that.
-**Ryōshū:** A catch? You think you fished us up?
-**???:** We come here every... once in a while to check if... anyone's washed up, yeah.
-**???:** But most of 'em poor castaways... are already almost full Mermaids by the time we find 'em. In a matter of... minutes, they're all rearing to kill us. And the rest are... just your every-day Mermaids.
-**Hong Lu:** Haha, so this is a special occasion, then?
-**???:** This is probably the first time ever... that we found sailors that could not only... talk, but also weren't halfway turned... into Mermaids.
-**Dante:** So why do you guys come here every once in a while, then?
-**???:** The clock friend... here keeps tick-tockin'. Are they saying some...thing? Doubt they're a full-on robot.
-**???:** Don't most... people prefer to keep the ability to speak even when re...placing their bodies with prosthetics? Guess the trends have re...ally changed since we got here.
-**Gregor:** Uh, so that buddy there... Well, it's a long story. But yeah, they can't communicate normally.
-**???:** Hm, all... good. Everyone's got a sto...ry they don't want to tell.
-**???:** We can sympathize a little. Talking ain't... the easiest thi...ng to do.
-**???:** Consider yourselves lucked out, fellas! You guys ran into us, of all things!
-**???:** Cuz we'll be getting out of here real soon!
-We followed their confident, guiding steps, but there was no way to look at this situation without a bit of suspicion.
-**Dante:** Where do you think they're taking us?
-**Dante:** What if they're leading us into a trap...?
-**Ishmael:** If they were trying to attack us, they would've done so when we were almost at the top of the cliff. We were completely vulnerable to attacks there.
-**Ishmael:** And...
-Ishmael opened her mouth as though she was about to say something, then stopped herself before turning around. It looked like she hadn't finished processing her thoughts yet.
-**Ishmael:** ... I'm sure I've seen that harpoon before somewhere...
-**???:** So what ship a...re you guys from again?
-**Gregor:** Um... It's called the... The Limbus. You probably haven't heard of it, yeah...
-**???:** Well, talk straight, man! It's not like you're a Mermaid. Who's your Captain? If they're from U Corp, their name just might ring a bell.
-**Gregor:** Um... who's... our Captain again?
-**Don Quixote:** The helm... Forsooth... If this be all about who handles the wheel...
-**Don Quixote:** I am quite well aware of our Captain!!! Charon is our Captain, indeed!
-**???:** Aha... nope. Never hea...rd of 'em. I guess it's really been... a while, then...
-He scratched his head. 'Captain' Charon clearly didn't ring a bell.
-**Ishmael:** You... How long has it been since you were trapped in here?
-**???:** Eight months.
-**???:** No, dumbass! This is our third year! Our last count was at 644 days, so...
-**???:** I dunno, la...dy. I quit coun...ting the days a while ago. I've completely lost tra...ck of time since we got stuck deep in...side where the sun don't shine.
-**Ishmael:** ... I see.
-**Ishmael:** I know only one person who ties a knot to their harpoon like that...
-**???:** Oh, this? It's called the Desper...ate's Knot. Even in our town, only the... experienced few knows how to tie it.
-**Ishmael:** So... they're here...?
-**Ishmael:** I... I think I know you.
-Ishmael comes to a sudden stop. So do our guides.
-... Not because of what she said.
+*— Po walce —*
+
+#### Żołądek Bladego Wieloryba
+
+Uciekaliśmy przed kwasem żołądkowym, który lał się na oślep.
+Nie wiedząc nawet, dokąd właściwie biec.
+**???:** No proszę… Ale ciekawy widok.
+**???:** Raczej podejrzany niż ciekawy.
+**???:** Tak się pan głośno zachwycał, że wszyscy na nas patrzą.
+**Dante:** …? Kto to?
+**???:** Wy tam, przecież wy mówicie.
+**Yi Sang:** Syreny… mówią…
+**???:** Nie jesteśmy syrenami. Widzieliście kiedy syrenę, która tak ładnie gada?
+**Meursault:** Zblaknięcie objęło ich tylko częściowo.
+**Rodion:** To kto to niby? Pół człowiek, pół ryba?
+**???:** Nie ma czasu, więc powiem krótko.
+**???:** Tutaj co dziesięć minut leje się obficie kwas.
+**???:** Jeśli jesteście ze stali, nie będę was zatrzymywać…
+**???:** …ale lepiej wybierzcie. Albo złapiecie linę, którą wam spuścimy, i się stąd wydostaniecie,
+**???:** albo zostaniecie tu rozmiękłą pożywką i staniecie się jednym ciałem z tym bydlakiem.
+**???:** Zresztą jak się roztopicie, to my wyłowimy chociaż broń!
+**???:** Paru już się trochę roztopiło.
+**Dante:** A mamy jakiś wybór?
+**Heathcliff:** Dawać linę! Już!
+Wymienili między sobą kilka niewyraźnych słów, jakby coś ich bawiło, i rzucili w naszą stronę dziwnie wyglądającą linę.
+**Gregor:** Coś ta lina jest dziwna w dotyku.
+**???:** To pęk naczyń włosowatych wyrwanych z płuc. W kwasie wytrzyma ponad godzinę.
+**Rodion:** Greg… po co pytałeś… Fuj, ohyda…
+Przy wtórze narzekań Rodion wspinaliśmy się z całych sił po pęku naczyń włosowatych.
+**Dante:** …Uff. Nie wiem, kim jesteście, ale… dzięki.
+**???:** No, ten połów to pełen sukces. Jak wrócimy, dostaniemy w nagrodę ze trzy złote monety.
+**???:** Za tego tykającego chyba dadzą więcej.
+**Ryōshū:** Połów? Chcesz powiedzieć, że nas złowiliście?
+**???:** Regularnie tu zaglądamy.
+**???:** Tyle że połowa to biedni rozbitkowie tuż przed przemianą w syreny. Po paru minutach próbowali nas zabić. A druga połowa to po prostu syreny.
+**Hong Lu:** Ha, ha, czyli jesteśmy szczególnym przypadkiem.
+**???:** Chyba pierwszy raz spotykamy marynarzy, którzy mówią i nie zamieniają się w syreny.
+**Dante:** A po co tu regularnie zaglądacie?
+**???:** Ten marynarz z zegarem zamiast głowy ciągle tylko tyka. Mówi coś w ogóle? Maszyną to chyba nie jest.
+**???:** Chyba moda się mocno zmieniła, odkąd tu siedzimy. Nawet jak się wymienia głowę na protezę, to zwykle da się mówić, nie?
+**Gregor:** Ee, bo widzisz, on… ma swoje powody i nie może się normalnie porozumiewać.
+**???:** Hm, jasne. Każdy ma swoje powody.
+**???:** Nasi marynarze też. Mówienie zawsze przychodzi z trudem.
+**???:** Lepiej się cieszcie, że na nas trafiliście, chłopaki!
+**???:** Bo niedługo się stąd wydostaniemy!
+Szliśmy za nimi, a oni pewnie prowadzili, ale nie mogliśmy patrzeć na nich bez podejrzliwości.
+**Dante:** Dokąd nas prowadzą?
+**Dante:** Jeśli chcą nas wszystkich wykończyć…
+**Ishmael:** Gdyby chcieli zaatakować, zrobiliby to, kiedy wspinaliśmy się na urwisko. Wtedy najłatwiej było nas zaskoczyć.
+**Ishmael:** A poza tym…
+Ishmael jakby chciała powiedzieć coś jeszcze, ale najwyraźniej wciąż się nad czymś zastanawiała, bo odwróciła głowę i mruknęła:
+**Ishmael:** Ten harpun… na pewno już go widziałam…
+**???:** A z jakiego statku jesteście, mówiliście?
+**Gregor:** Ee… z Limbusa… tak się nazywa… Pewnie nie słyszałeś. No…
+**???:** Czemu tak kręcisz, przecież nie jesteś syreną? Podaj imię kapitana. Jak jest z U Corp., może coś mi zaświta.
+**Gregor:** Ee… nasz kapitan to… kto?
+**Dante:** Nigdy nie stałem za sterem. Mogę być kapitanem?
+**Don Quixote:** Ster… hmm… jeśli chodzi o tego, kto dzierży kierownicę…
+**Don Quixote:** Ja wiem!!! Kapitanem jest waćpanna Charon!
+**???:** Ach… nie, nie słyszałem. Chyba sporo czasu upłynęło.
+Tamten podrapał się po głowie, słysząc o Charon, która ni stąd, ni zowąd została kapitanem.
+**Ishmael:** Jak długo… jesteście tu uwięzieni?
+**???:** Osiem miesięcy.
+**???:** Nie, głąbie, trzy lata! Ostatnio naliczyliśmy 644 dni, więc…
+**???:** Nie wiem. Przestałem liczyć dni. Słońce tu nie dochodzi, więc straciłem poczucie czasu.
+**Ishmael:** …Rozumiem.
+**Ishmael:** O ile wiem, tylko jedna osoba wiąże węzeł na harpunie w ten sposób…
+**???:** To? To się nazywa Węzeł Rozpaczy. Nawet u nas w miasteczku zawiązać go umie tylko paru wprawnych.
+**Ishmael:** Czyli… jest tutaj…
+**Ishmael:** Ja… chyba znam twoje imię.
+Ishmael staje jak wryta. W tej samej chwili oni też się zatrzymują.
+…Ale nie dlatego, że powiedziała, że zna imię.
 
 *— Po walce —*
 
 #### Pequod Town
 
-**???:** Here we are! Welcome to Pequod Town.
-**???:** We're back, Cap'n! Look what we fished up!
-**Dante:** Captain?
-**Captain?** (*???*): Quite the catch indeed! You certainly are an excellent scout, Starbuck!
-A wiry old woman approached us, her harsh voice tickling our ears.
-**Captain?:** Two gold coins for you, lad. And here's one for the twins.
-**???:** Thank you, Cap'n.
-**Captain?:** It has been a long, long while since our Pequod Town gained new villagers.
-**Gregor:** ... Villagers? Not guests?
-**Outis:** That woman seems to think us already bound to this village.
-**Ishmael:** I knew it...
-**Captain?:** Welcome. I have built this village and watched over these poor, wretched souls. Soon, I shall set sail on the final voyage with my crew.
-**Ahab:** I am Captain Ahab.
-**Dante:** ... Ah, Ishmael...!
-**Ishmael:** You have... no idea how I've waited... how I've longed for this moment. You won't ever know.
-**Ishmael:** Because I'll gut you like a fish before you even have the chance to find out.
-Muttering, Ishmael charged at Ahab.
-**Ahab:** What a way to greet your Captain, Ishmael.
-The Captain remained serene, even as Ishmael suddenly charged at her.
-**???** (*Pequod Town*): I-Ishmael...?! Wa...it, now that you mention it—
-**Blinded Pequod Town Villager** (*Pequod Town*): You thankless bastards. You dare attack our Cap'n?!
-**Gagged Pequod Town Villager** (*Pequod Town*): We'll show you what we're made of!
-**Blinded Pequod Town Villager:** We'll toss you back into that river of acid!
+**???:** No, witajcie w Pequod Town.
+**???:** Pani kapitan! Wróciliśmy! Niech pani zobaczy, cośmy wyłowili!
+**Dante:** Kapitan?
+**Kapitan?** (*???*): A jakże! Jeśli chodzi o zwiad, nie ma ci równych, Starbuck!
+Podchodziła do nas jakaś stara kobieta. Głos miała schrypnięty.
+**Kapitan?:** Dwie złote monety są twoje. Jedną oddajmy naszym bliźniakom.
+**???:** Dziękujemy, pani kapitan.
+**Kapitan?:** Dawno, oj dawno nie przybyli do Pequod Town nowi mieszkańcy.
+**Gregor:** Mieszkańcy…? Nie goście?
+**Outis:** Tak mówi ktoś, kto za oczywiste uważa, że kto tu postawi stopę, ten od razu staje się jej poddanym.
+**Ishmael:** Tak myślałam…
+**Kapitan?:** Opiekuję się tymi nieszczęsnymi marynarzami, zbudowałam dla nich to miasteczko, a niebawem poprowadzę ich w ostatni rejs.
+**Ahab:** Jestem kapitan Ahab.
+**Dante:** …Ach, Ishmael…!
+**Ishmael:** Jak bardzo… jak strasznie pragnęłam tej chwili… Nie miałaś pojęcia i nigdy się nie dowiesz.
+**Ishmael:** Bo zdechniesz, zanim zdążysz.
+Mrucząc to, Ishmael rzuciła się na Ahab.
+**Ahab:** Cóż za gorące powitanie, Ishmael.
+I ani trochę nie straciła spokoju, choć Ishmael zaatakowała ją znienacka.
+**???** (*Pequod Town*): Ee… Ishmael…? Zaraz, przecież…?
+**Oślepiony mieszkaniec Pequod Town** (*Pequod Town*): Niewdzięczne kanalie. Rzucać się na panią kapitan!
+**Zakneblowany mieszkaniec Pequod Town** (*Pequod Town*): Damy wam nauczkę!
+**Oślepiony mieszkaniec Pequod Town:** Wrzucimy was z powrotem do tego kwasu!
 
 *— Po walce —*
 
-**Ishmael:** Not a lot of good men left, Ahab.
+**Ishmael:** Zostali ci już tylko marni marynarze, co?
 **Ishmael:** …!
-Ishmael quickly leaped to the side, evading a harpoon that struck the spot she was just standing on.
-**Ishmael:** Who's this now...?
-**Ahab:** My crew is nothing if not loyal. More so than anyone in the world.
-**Ahab:** And this one here is second to none when it comes to harpooneering.
-**Ahab:** So... do you still fail to see that to attack me here is to court death?
-**???:** …….
-A sailor wearing an odd-looking mask joined the fray.
-**Heathcliff:** Blimey... Look at the size of that harpoon.
-**Ryōshū:** A direct hit from that will turn your bones to dust. That one... That one's a real warrior. Huhu...
-**Heathcliff:** Gah! Could you stop being so bloody creepy for one second? Givin' me the shivers outta nowhere...
+Ishmael błyskawicznie uskoczyła w bok i w miejscu, gdzie stała, wbił się harpun.
+**Ishmael:** Kto znowu…
+**Ahab:** Marynarze z mojego statku są wierni jak nikt.
+**Ahab:** A ten tutaj to najlepszy harpunnik na świecie.
+**Ahab:** Czyż więc atak na mnie, tu, na moim terenie, nie jest zwykłym samobójstwem?
+**???:** …
+Do walki wtargnął marynarz w dziwacznej masce.
+**Heathcliff:** Cholera… Patrzcie, jaki wielki harpun.
+**Ryōshū:** Jak trafi porządnie, nie zostanie nawet kość do pozbierania. To wojownik. Hu, hu…
+**Heathcliff:** Ej! Nie chichocz, jak gadasz takie rzeczy! Ciarki mnie przechodzą…
 
 *— Po walce —*
 
-**???** (*Pequod Town*): All of you. Strong.
-**???:** But no sailors.
-**Ryōshū:** Why, talk, so, slow? Irritating.
-**Ryōshū:** If you're not abbreviating with acronyms... then all you're doing is wasting time.
-Ishmael's mace nicked the harpooneer's mask. She came dangerously close to smashing their skull.
-**Ishmael:** Should've gotten out of my way when I gave you the chance... Now I'm going to have to bash your face in.
-**???:** But you. You are sailor.
-**Ishmael:** ... Right.
-**Ishmael:** ... We both are.
+**???** (*Pequod Town*): Silni. Wy.
+**???:** Ale nie. Marynarze.
+**Ryōshū:** Czemu. Mówisz. Na raty? Drażni mnie to.
+**Ryōshū:** Jak już nie skracasz, to tylko nudno przeciągasz czas.
+Buzdygan Ishmael o włos minął maskę tamtej postaci.
+**Ishmael:** Trzeba było grzecznie zejść z drogi… Zaraz łeb ci odleci, nie widzisz?
+**???:** Ale ty… Tak. Marynarz.
+**Ishmael:** …Tak.
+**Ishmael:** Obie jesteśmy marynarzami.
 **Ishmael:** Queequeg!!!
-In a sudden, explosive burst of energy, Ishmael bolted forth like a cannonball toward Queequeg before holding her in a tight embrace.
-**Rodion:** Whew... wasn't she saying something about bashing her face in just moments ago?
-**Yi Sang:** This embrace is what one does when meeting an old fellow.
-**Yi Sang:** You fear they may flutter away unless you hold them tightly so.
-**Queequeg** (*Pequod Town*): Your hair color. Can't forget.
-**Queequeg:** Your name. I know.
-**Queequeg:** But no attacking Captain.
-**Ishmael:** Why...? I'm just...
-**Queequeg:** You attack Captain again, I attack you.
-**Queequeg:** Then kill or be killed. One of us.
-**Ishmael:** …….
-**Ahab:** Well now, whatever shall you do? Starbuck here has, out of the kindness of his heart, rescued you from jaws of death. Invited you to my village!
-**Ahab:** Yet you've elected to attack me, as if to spit on that very kindness.
-**Ahab:** Were we sailing the Great Lake, I would have had all of you tied and thrown overboard to be crushed underneath the keel of our ship, your lungs bloating with the Lake's waters.
-There were at least 40 people living in Pequod Town. And that was a conservative estimate.
-From their vicious glares, I could tell that every single one of them was a fiercely loyal follower of Ahab.
-Here we were in this unfamiliar environment, trapped and lost...
-**Dante:** Things aren't looking so good...
-A single word from Ahab, and they'll all be upon us...
-If we were to retreat... behind us is the river of stomach acid. Ahead of us is an unknown territory.
-**Ahab:** Haha!! Lads, lasses! Cast fear from your hearts.
-**Ahab:** It is lucky for you, that...
-**Ahab:** ... I am nothing if not merciful. I shall forgive your transgressions thus far.
-**Ahab:** I have questions I would like to ask you, and I am certain that you have a few for me as well.
-**Ahab:** If you are willing to talk, then enter the Captain's quarters.
-**Ahab:** In peace, mind.
-Ahab casually turned around and marched into one of the buildings. She carried herself with utmost confidence.
-It was almost like she knew that we would follow. That we had no choice but to follow.
-**Heathcliff:** ... Oi, them blokes that were glarin' at us... They're gone, like nothing happened.
-**Queequeg:** Captain forgave. Then everyone also forgives. I forgive, too.
-**Heathcliff:** Huh... To turn her back on someone who was charging at her with murderous intent just moments ago... It's...
-**Outis:** Yes. She is confident.
-**Outis:** Confident that she's got the numerical advantage, even if we were to press the offensive. Confident that we know there's more for us to lose by attacking her than by going along with her.
-**Outis:** With what just happened... she's made it clear as day that, at least while we're in here, she has absolute control of the situation.
-**Dante:** …….
-**Ishmael:** Talk with her? In peace...? Nonsense...
-**Dante:** It's not like we have a way out of here...
-Ishmael's gaze followed Queequeg, who walked wordlessly behind the Captain.
-**Ishmael:** Haah.
-**Ishmael:** ... Let's go.
-**Ishmael:** Let's listen to what that bastard's got to say.
-**Ishmael:** There's nowhere to run, after all.
-**Ishmael:** For her, or for us.
-**Queequeg:** …….
+Ishmael wystrzeliła jak z procy i z całej siły objęła tę, którą nazwała Queequeg.
+**Rodion:** Ojej… Przecież przed chwilą gadała coś o odlatującym łbie?
+**Yi Sang:** Czyż nie tak właśnie wygląda spotkanie z druhem?
+**Yi Sang:** Gdyby go tak mocno nie objąć, zdawałoby się, że zaraz gdzieś odfrunie.
+**Queequeg** (*Pequod Town*): Kolor włosów. Nie zapomnę.
+**Queequeg:** Imię. Znam.
+**Queequeg:** Ale tak nie wolno. Atakować Kapitan.
+**Ishmael:** Czemu… przecież ja…
+**Queequeg:** Zaatakujesz znowu. Ja też zaatakuję.
+**Queequeg:** Wtedy giniesz. Albo zabijasz. Jedno z dwóch.
+**Ishmael:** …
+**Ahab:** No i co teraz? Starbuck z dobroci serca was uratował… a nawet zaprosił do mojego miasteczka.
+**Ahab:** A wy tę dobroć roztrzaskaliście w drzazgi i rzuciliście się na mnie.
+**Ahab:** Gdyby to był zwykły rejs, kazałabym was przywiązać do liny, wrzucić do jeziora i przeciągnąć pod kilem.
+Mieszkańców Pequod Town było, ostrożnie licząc, ponad czterdziestu.
+I wszyscy, jak się zdawało, byli wiernymi marynarzami Ahab, bo patrzyli na nas wrogo.
+A my tkwiliśmy w obcym miejscu, bez żadnych informacji, nie wiedząc nawet, dokąd iść.
+**Dante:** Zdecydowanie nie wygląda to dobrze…
+Wystarczy jeden gest Ahab, a wszyscy rzucą się na nas.
+Gdybyśmy uciekli, tam, skąd przyszliśmy, czeka kwas, który rozpuszcza ciało, a co jest dalej, tego nikt nie wie.
+**Ahab:** Ha, ha!! Nie patrzeć na mnie z takim strachem!
+**Ahab:** Macie szczęście, bo ja…
+**Ahab:** …jestem kapitan o wielkodusznym sercu! Daruję wam dotychczasowe zuchwalstwo.
+**Ahab:** Mam do was kilka pytań, a wy zapewne macie pytania do mnie.
+**Ahab:** Jeśli więc gotowi jesteście porozmawiać, wejdźcie do mojej kajuty.
+**Ahab:** W pokoju, rzecz jasna.
+Ahab jakby nigdy nic odwróciła się i wielkimi krokami weszła do jednego z budynków.
+Szła tak, jakby wiedziała, że zaraz pójdziemy za nią. Jakbyśmy nie mieli innego wyjścia.
+**Heathcliff:** …Ej, te typy, co stały tam z tyłu… Przed chwilą gapiły się na nas wilkiem, a teraz zniknęły, jakby nic się nie stało?
+**Queequeg:** Kapitan. Wybaczyła. To wszyscy. Wybaczają. Ja też.
+**Heathcliff:** Ha… Żeby odwracać się plecami do kogoś, kto przed chwilą rzucił się na nią z zamiarem zabicia…
+**Outis:** Owszem. Jest pewna siebie.
+**Outis:** Wie, że ma marynarzy, którzy odeprą nas przy każdym ataku z zaskoczenia. I że napaść na nią przyniosłaby nam więcej strat niż korzyści.
+**Outis:** Samą tą jedną ustawioną sceną… ogłosiła, że jest tu władczynią absolutną.
+**Dante:** …
+**Ishmael:** Rozmowa w pokoju… Dobre sobie…
+**Dante:** Ale stąd nie bardzo mamy gdzie pójść…
+Wzrok Ishmael powędrował za Queequeg, która w milczeniu szła za kapitan.
+**Ishmael:** Haa.
+**Ishmael:** …Wejdźmy.
+**Ishmael:** Posłuchajmy, jakie brednie wypluje ta suka.
+**Ishmael:** I tak nikt stąd nie ucieknie.
+**Ishmael:** Ani ta gnida, ani my.
+**Queequeg:** …
 
 *— Po walce —*
 
-#### Ahab's Office
+#### Gabinet Ahab
 
-**Rodion:** Um... So what's that on the board over there?
-**Starbuck:** The number of gold coins assigned to... each crewman and woman.
-**Starbuck:** We can collect 'em by fish...ing up useful stuff or by hunting Mermaids.
-**Gregor:** Hm... And who's the one paying you?
-**Starbuck:** The Captain, ob...viously?
-**Outis:** Are you saying that there is economic activity within the Whale's stomach?
-**Outis:** What need of gold coins could you have in here? Let alone the means of procuring them?
-**Starbuck:** Told ya. We'll be outta here in just... a little bit.
-**Starbuck:** And once we're off this Whale, I'll get pa...id 63 gold coins.
-**Starbuck:** With that much dough... I just might be able to snag myself a half...way decent ship. Unless the inflation's gone... nuts, that is.
-**Starbuck:** Oh, by the way, ever be...en to the Marlin portship lately? Any chance you saw the sting...ray flattop grill place? I wonder if it's still... open.
-**Rodion:** Ohh... That sounds delish! Where is it?
-Looks like Ahab's giving out gold coins to her crew for their labor.
-The promise of a reward for services rendered... I'm sure that's a strong motivator.
-**Starbuck:** Hey, Ishmael. You really caught me off... guard earlier.
-**Starbuck:** Seriously, I didn't... think I'd find... you here, of all places.
-**Starbuck:** When we're outta here, we should go cr...ash at a bar and drink rum straight from a bar...rel! We'll make it a competition, just like the good ol...d days!
-**Starbuck:** Right, so did you get a chance to say hello to every...one? A little chat?
-**Starbuck:** And oh m...an, you sure did grow your ha...ir out! Whatever happened to 'long hair is annoying'?
-**Ishmael:** ... That's a lot of questions at once.
-**Ishmael:** I don't think any of them want to chat with me. I can tell from the looks they're giving me...
-**Starbuck:** Sometimes, peo...ple from other... ships would join us in the village...
-**Starbuck:** ... But none of 'em lasted more than a d...ay. We're the only ones who's made it this long.
-**Starbuck:** And it's all thanks to a solu...tion our Captain ca...me up with.
-**Outis:** ... A solution?
-**Starbuck:** A way to stop our bodies and minds from turning pal...lid.
-**Dante:** What is it?
-**Starbuck:** As you can see... with...out our Captain, we would've long been turn...ed into Mermaids. Without the Captain, this village wouldn't exist.
-**Starbuck:** So anyone that dares to anta...gonize the Captain... is our... enemy.
-**Starbuck:** Because to stand against the Cap...tain is to stand against our very survival.
-**Ishmael:** You've changed, Starbuck.
-**Ishmael:** I remember you butting heads with the Captain all the time.
-**Starbuck:** ... Did I?
-**Ishmael:** ... Don't forget who trapped all of you here in the first place. Led us to our deaths.
-Ishmael coldly walks past Starbuck before entering the office.
-**Ishmael:** Starbuck... first mate of the Pequod.
-**Ishmael:** He wanted to be a good person to everyone. And he was the closest of the crew to the Captain's ear.
-**Ishmael:** Which meant that they also squabbled pretty often, but... it didn't matter in the end.
-**Ishmael:** Ahab was equally indifferent to everyone anyway.
-**Ahab:** Please, excuse the state of my office.
-**Ahab:** A bottle of rum and this would have gone down much smoother. Yet, after all the time we've spent stuck in here... I've not seen a single bottle of it float its way in.
-**Outis:** Executive Manager, allow me to take charge of this negotiation.
-**Outis:** Ishmael... cannot be trusted to make a rational decision. And you, Executive Manager, cannot properly communicate with this woman. She will only hear your ticking sounds.
-**Dante:** Sure...
-**Outis:** Captain Ahab, is it? We...
-**Ahab:** Allow me to hazard a guess. You rowed in here, voluntarily, in search of something that the Pallid Whale devoured.
-**Ahab:** This means that you and your present company have also found a way to keep yourselves from turning into Mermaids.
-**Outis:** ... Well, I don't suppose there's any point hiding it when we've already come this far.
-**Don Quixote:** We are in search... of a certain object. Its appearance is as thus...
-Don Quixote started explaining, looking around excitedly as though she expected the Captain to suddenly produce the Golden Bough from her pockets.
-**Gregor:** Wait, are we really going to just tell her everything? Why don't we talk about this between us first, and—
-**Ahab:** I know what you seek. A golden stick of sorts, I presume.
-**Ahab:** Am I wrong?
-**Gregor:** Wh-what?
-We couldn't even deny her accusations thanks to Gregor's extremely telling reaction.
-**Ahab:** I know where to find it.
-**Ahab:** I can even bring you to it.
-**Outis:** Hmph, how do we know that you aren't bluffing?
-**Sinclair:** Yeah. W-what if you just overheard while we were talking...?
-**Ahab:** I shall prove it to you, then. From that branch emanates a very far-reaching golden light. Its glow is warm and bright, yet not bright enough to be blinding.
-**Faust:** ... It appears that she at least knows of a Golden Bough.
-**Faust:** What she has just told us is more than what an unrelated individual should be able to know.
-**Outis:** Hm... Still, I don't believe she's really about to tell us where the Bough is.
-**Ahab:** You presume that I would not part with this information? I have nothing to hide!
-Ahab slammed the desk and leaned aggressively toward us.
-She wore a knowing grin, as though she knew exactly what we wanted and what we were about to say to get it.
-**Ahab:** Let us speak plainly here. I have naught to hide from you. In fact, I daresay that it is you who are withholding things from me.
-**Ahab:** You called that stick the 'Golden Bough' did you? Well, then. That 'Golden Bough' is at the dead center of this accursed whale.
-**Hong Lu:** At the dead center...
-**Ahab:** The epicenter of this deep, resonant thumping. The spring of life that fuels this beast.
-**Ahab:** The heart. The heart that seeps with all that is evil in the world.
+**Rodion:** Hmm… A co to jest napisane na tej tablicy?
+**Starbuck:** Ile złotych monet przypada każdemu marynarzowi.
+**Starbuck:** Dostaje się je, jak wyłowisz coś przydatnego albo upolujesz syreny.
+**Gregor:** Hmm… A kto wam płaci te monety?
+**Starbuck:** No jak to kto? Pani kapitan, oczywiście.
+**Outis:** Chcesz powiedzieć, że w brzuchu wieloryba toczy się jakieś życie gospodarcze?
+**Outis:** Tutaj nie da się zdobyć złota, a i trzymać go nie ma po co.
+**Starbuck:** Przecież mówiłem. Niedługo stąd wychodzimy.
+**Starbuck:** A ja już mam do odebrania sześćdziesiąt trzy złote monety.
+**Starbuck:** Za tyle to może kupię w mieście jakiś porządny statek. Chyba że ceny przez ten czas poszły w górę.
+**Starbuck:** A, słuchaj, jeśli byliście w Porcie Marlina, to powiedz: ta knajpa z płaszczką i owocami morza z płyty jeszcze stoi?
+**Rodion:** Oo… Brzmi smakowicie. A gdzie to jest?
+Ahab najwyraźniej przyjęła zasadę, że marynarze dostają złote monety za różne prace.
+Jeśli za wykonanie rozkazu czeka zapłata, to zapał i morale na pewno rosną.
+**Starbuck:** A, Ishmael. Ale się wcześniej zdziwiłem.
+**Starbuck:** W życiu bym nie pomyślał, że cię tu spotkam.
+**Starbuck:** Jak wyjdziemy, może założymy się o beczułkę? Jak za starych czasów!
+**Starbuck:** No i jak, przywitałaś się już z resztą załogi?
+**Starbuck:** A w ogóle, czemu zapuściłaś takie długie włosy? Przecież mówiłaś, że przeszkadzają!
+**Ishmael:** …Dużo tych pytań.
+**Ishmael:** Nikt tu chyba nie ma ochoty ze mną rozmawiać. Patrzyli na mnie z nienawiścią.
+**Starbuck:** Bywali tu… czasem mieszkańcy z innych statków, ale…
+**Starbuck:** Żaden nie przetrwał nawet doby. Tak długo wytrzymaliśmy tylko my.
+**Starbuck:** Bo pani kapitan podsunęła nam rozwiązanie.
+**Outis:** …Rozwiązanie?
+**Starbuck:** Jedyny sposób, żeby ciało i głowa nie zbielały.
+**Dante:** Jest coś takiego?
+**Starbuck:** Sami widzicie. Gdyby nie pani kapitan, wszyscy byśmy tu zmienili się w syreny. W miasteczku nie zostałby nikt.
+**Starbuck:** Więc kto staje przeciw pani kapitan… staje się wspólnym wrogiem.
+**Starbuck:** Bo kto nie trzyma z panią kapitan, ten jakby nas wszystkich zabijał.
+**Ishmael:** Taki z ciebie człowiek, Starbuck?
+**Ishmael:** Pamiętam, że dość często stawałeś okoniem kapitan.
+**Starbuck:** …Tak?
+**Ishmael:** …A kto od początku prowadził marynarzy prosto na śmierć?
+Ishmael chłodno mija Starbucka i wchodzi do gabinetu.
+**Dante:** To nie był twój dawny towarzysz?
+**Ishmael:** Starbuck… pierwszy oficer Pequoda.
+**Ishmael:** Chciał być dobry dla wszystkich. A zarazem był najbliżej kapitan.
+**Ishmael:** Skoro tak blisko, to i często się z nią kłócił, ale… zresztą, to bez znaczenia.
+**Ishmael:** Ahab miała wszystkich równo w nosie. Można by to nawet nazwać równością.
+**Ahab:** Wybaczcie skromne progi.
+**Ahab:** Butelka rumu byłaby wisienką na torcie. Ale choćby nie wiem jak długo czekać, akurat butelki nigdy tu z prądem nie wpływają.
+**Outis:** Pozwoli pan, Kierowniku, że to ja poprowadzę negocjacje.
+**Outis:** Ishmael… raczej nie zdobędzie się na trzeźwy osąd, a Kierownika słychać tylko jako tykanie.
+**Dante:** No tak…
+**Outis:** Kapitan Ahab, zgadza się? My…
+**Ahab:** Pozwolicie, że zgadnę? Weszliście tu z własnej woli, żeby odszukać coś, co połknął ten Blady Wieloryb.
+**Ahab:** A to znaczy, że i wy znaleźliście inny sposób, by nie zmienić się w syreny.
+**Outis:** …Cóż, skoro zaszliśmy tak daleko, nie ma sensu tego ukrywać.
+**Don Quixote:** Szukamy pewnego… przedmiotu. Wygląd jego jest taki oto…
+Don Quixote zaczęła objaśniać, rozglądając się dokoła, jakby kapitan miała lada chwila wyciągnąć z kieszeni Złotą Gałąź i jej ją wręczyć.
+**Gregor:** Czekaj, tak można wszystko wypaplać? Może najpierw byśmy się naradzili…
+**Ahab:** Wiem. Szukacie czegoś w rodzaju złociście lśniącego kija.
+**Ahab:** Mylę się?
+**Gregor:** C… co?
+Gregor rozdziawił usta, jakby pytał, skąd ona to wie, i przez tę minę nie mogliśmy się już nawet wyprzeć.
+**Ahab:** Wiem, gdzie to jest.
+**Ahab:** Mogę was nawet tam zaprowadzić.
+**Outis:** Hmf, to mogą być czcze przechwałki.
+**Sinclair:** No właśnie. M… może pani podsłuchała, o czym rozmawialiśmy…
+**Ahab:** W takim razie dowiodę, że ją widziałam. Ta gałąź już z daleka rozsiewa złote światło. Olśniewające, a przy tym tak ciepłe, że nie oślepia.
+**Faust:** …Wygląda na to, że o Złotej Gałęzi naprawdę wie.
+**Faust:** Wie więcej, niż mogłaby wiedzieć osoba niezwiązana ze sprawą.
+**Outis:** Hm… Nawet jeśli, to pewnie i tak nie zamierza zdradzić, gdzie ona jest…
+**Ahab:** A czemu sądzisz, że będę coś ukrywać? Nie mam nic do ukrycia!
+Ta cała Ahab huknęła pięścią w stół i wyciągnęła szyję w naszą stronę.
+Uśmiechała się szeroko, jakby z góry przejrzała, co powiemy i w jakim zamiarze.
+**Ahab:** Postawmy sprawę jasno. To raczej wy, moi drodzy, coś przede mną ukrywacie.
+**Ahab:** Mówiliście, że ten kij nazywa się Złota Gałąź? Otóż ta ‘Złota Gałąź’ tkwi w samym środku tego przeklętego wieloryba.
+**Hong Lu:** W środku…
+**Ahab:** Tam, skąd dobiega łomot. W źródle, które sprawia, że to bydlę żyje i się porusza.
+**Ahab:** W sercu. W potwornym sercu, z którego bucha zło.
 **Dante:** …!
-**Ahab:** But... You are in luck.
-**Ahab:** It just so happens to be that the Pequod has set course for that very same destination. And we plan to set sail in the very near future.
-**Ahab:** Because the only way out of the Whale is by destroying its heart.
-**Hong Lu:** That's interesting. I wonder if this is just a coincidence?
-**Sinclair:** What's so interesting about it?
-**Hong Lu:** Isn't it interesting that, after all those years they spent preparing for their journey to the heart, we just happened to arrive as they were about to set sail~?
-**Ahab:** I have naught else to say but merely refer to the nature of fate. The threads of fate itself is weaved so that I, Ahab, shall be the one to pierce the heart of the Pallid Whale.
-**Ahab:** I have set more sails in the belly of this beast than the number of your gritted teeth combined. I have been to every nook and cranny of this place, all of which I clearly recall.
-**Ahab:** There is no method upon this earth that I have not attempted to pierce this beast's hide.
-**Ahab:** So allow me to preclude a few options for you. This beast's hide is as thick and impenetrable as R Corp.'s fortress. All the weapons in the world will not be able to pierce it.
-**Queequeg:** Tried to stab it. With my Harpoon.
-**Queequeg:** Wound it, yes. Puncture a hole, no.
-**Ahab:** Well, If you find my words so difficult to believe, then feel free to give it a try with your own weapons.
-**Don Quixote:** Mine attempts hardly left a mark...
-**Rodion:** If she's right, then... It won't matter what the Indigo Elder does, and it won't matter what LCA does...
-**Rodion:** It won't matter how hard they'll try, they can't get us out of here...
-**Ahab:** I... we know better than anyone.
-**Ahab:** The crushing pain of surviving at a place such as this with no hope of rescue. No sane mind survives such torment for long.
-**Ahab:** Behold my pitiful crew! They hold on, tooth and nail, to their sense of self as the pallid membrane tries to devour them whole!
-**Queequeg:** Nothing here. Nothing. None.
-**Ahab:** We can do naught here but scavenge the flotsam that washes up to its stomach. Mermaid corpses Queequeg brings back from her hunts are our only source of subsistence.
-**Queequeg:** Fins. Soft.
-**Rodion:** ... How the heck did you guys even survive here...?
-**Starbuck:** Faith. The faith that, as long as we foll...ow our Captain, she'll eventually lead us... out of here.
-**Starbuck:** That's the hope we hold onto.
-**Ishmael:** …….
-**Ahab:** Now, give my offer a listen.
-**Ahab:** I, Captain Ahab of the Pequod, the leader of the Pequod Town, have a responsibility to bring every single one of my crew home. Thus I make this offer to you.
-**Ahab:** I will destroy this bastard's heart. For long have I prepared; now, all that remains to be done is to set the plan in motion.
-**Ahab:** Our goals are the same, yet we each seek different treasures.
-**Ahab:** Assist me in my plan. We will hunt this Whale and escape, and the Golden Bough shall be yours.
-**Outis:** ... We must discuss this amongst ourselves first.
-**Ahab:** Take as much time as you want.
-Ahab nodded with a generous smile. We huddled in one corner of her office to discuss this.
-**Meursault:** The boat that carried us here is beyond salvaging.
-**Meursault:** Thus, it follows that we require a new boat for us to escape the Whale.
-**Meursault:** Moreover, moving across the bodily fluids of this Whale is necessary if we are to conduct an investigation of its interiors. For that, we require a new boat.
-**Outis:** Hmph, then commandeering their vessel is also one of our options—
-**Sinclair:** Guys, they can hear us! Pipe down!
-**Queequeg:** Our ship. Hard to sail. Complex.
-**Queequeg:** Only Pequod crew can handle Pequod boats.
-**Sinclair:** What'd I say...?
-**Outis:** ... How much time would it take if we were to build a boat from scratch?
-**Faust:** Considering that we possess no necessary materials, considering that we must reinforce it to be resistant to the Whale's acid... The estimated time of completion is...
-**Dante:** No, no. Let's... not even think about that.
-**Faust:** Let's not.
-**Ishmael:** Ha, so that's your offer? I could smell your bullshit coming from a mile away.
-**Ishmael:** She's not changed one bit. Driving people to their deaths with bullshit that, at a glance, seems plausible.
-**Ishmael:** ... Nothing's changed.
-**Sinclair:** Yeah... there's something off about her. Maybe we should just do this ourselves...
-**Heathcliff:** Right. Never trust something that requires too much explainin'.
-**Hong Lu:** I think they've spent a long time building a plan to destroy the heart and escape this place... Can we really do it on our own, from scratch?
-**Hong Lu:** I... also don't know how long we could hold out in here.
-**Rodion:** Yeah... That Captain probably knows this place better than anyone...
-**Gregor:** So our other options are... either turn into Mermaids and kill each other, or remain trapped in here forever. Are they really the only alternatives we've got?
-**Don Quixote:** The Red Gaze shall not abandon us...! Bwaah hah haaah...
-**Ryōshū:** We're having trouble coming to an agreement. I will mediate. Let's battle to the last person standing, and have them decide.
-The Sinners were all expressing their opinions... which were all very diametrically opposed to one another with little hope of meeting somewhere in the middle.
-And I...
-... was unnerved by how easily Ahab managed to see right through us.
+**Ahab:** Ale… uważajcie się, moi drodzy, za szczęściarzy.
+**Ahab:** Tak się składa, że nasz Pequod obrał ten sam cel… a do wypłynięcia na połów wieloryba zostało już niewiele czasu.
+**Ahab:** Bo jedyny sposób, by się stąd wydostać, to rozerwać mu serce.
+**Hong Lu:** Dziwne. Czyżby zbieg okoliczności?
+**Sinclair:** Co w tym dziwnego?
+**Hong Lu:** No bo pewnie długo szykowali się do wyprawy do serca, a my zjawiliśmy się akurat w samą porę.
+**Ahab:** Czyż nie takie bywa przeznaczenie? Można rzec, że mój los toczy się po to, abym to ja przebiła serce tego Bladego Wieloryba.
+**Ahab:** Odbyłam tu więcej rejsów, niż macie zębów wszyscy razem wzięci; przemierzyłam każdy zakątek i pamiętam wszystko co do joty.
+**Ahab:** I nie ma sposobu, którego bym nie spróbowała, by na jeziorze przebić jego skórę.
+**Ahab:** Oszczędzę wam trudu: choćbyście wbili w niego całą broń świata, jego skóra jest jak forteca R Corp., twardsza i mocniejsza niż cokolwiek innego.
+**Queequeg:** Zawsze wbijałam. Mój harpun.
+**Queequeg:** Rana jest. Przebić, nie.
+**Ahab:** Cóż, jeśli mi nie wierzycie, możecie spróbować tą bronią, którą trzymacie.
+**Don Quixote:** W istocie, nawet rysy nie zostawiłam…
+**Rodion:** Jeśli ona mówi prawdę, to na nic się zda wszystko, co zrobi Indygowy Starzec albo zespół LCA…
+**Rodion:** Czyli choćby nie wiem ile czasu minęło, nikt nas stąd nie wyciągnie…
+**Ahab:** Ja, my wszyscy wiemy to lepiej niż ktokolwiek.
+**Ahab:** Trudno zachować zdrowe zmysły tam, dokąd nikt nie przybędzie na ratunek.
+**Ahab:** Spójrzcie na moich biednych marynarzy! Biała błona lada chwila pokryje ich całe ciała, a oni trzymają się ze wszystkich sił!
+**Queequeg:** Nie ma tu. Niczego. Nic.
+**Ahab:** Wyławiamy szczątki statków, które spływają z żołądka, i przeżuwamy truchła syren upolowanych przez Queequeg. Tylko tak przetrwamy.
+**Queequeg:** Miękkie. Płetwy.
+**Rodion:** …Jak wy to w ogóle wytrzymujecie…
+**Starbuck:** Tylko jedno. Wiara, że jeśli będziemy słuchać pani kapitan, kiedyś stąd wyjdziemy.
+**Starbuck:** Tym się trzymamy.
+**Ishmael:** …
+**Ahab:** Oto więc moja propozycja.
+**Ahab:** Propozycja ode mnie, Ahab, kapitan Pequoda i przywódczyni Pequod Town, która ma obowiązek ocalić wszystkich tych marynarzy.
+**Ahab:** Rozerwę serce tej bestii. Przygotowywałam się do tego bardzo długo, pozostało już tylko działać.
+**Ahab:** Cel mamy wspólny, ale łupy różne.
+**Ahab:** Pomożecie mi w moim planie, a wy zabierzecie Złotą Gałąź, my zaś upolujemy wieloryba i wydostaniemy się na zewnątrz.
+**Outis:** …Musimy się naradzić.
+**Ahab:** Ile tylko chcecie.
+Ahab skinęła głową z wyrozumiałym uśmiechem, a my zebraliśmy się w kącie gabinetu i zaczęliśmy się naradzać.
+**Meursault:** Łodzi, którą tu przypłynęliśmy, nie da się naprawić.
+**Meursault:** Ponadto, by się stąd wydostać, znów potrzebna jest łódź.
+**Meursault:** Co więcej, aby zbadać wnętrze, trzeba się poruszać po tych płynach ustrojowych. Do tego również potrzebna będzie łódź.
+**Outis:** Hmf, w razie czego można by przejąć ich łódź siłą…
+**Sinclair:** Przecież wszystko słychać, jak pani tak mówi…!
+**Queequeg:** Nasze łodzie. Trudne. Sterowanie.
+**Queequeg:** Sterować umieją. Tylko marynarze stąd.
+**Sinclair:** No i usłyszeli…
+**Outis:** …A ile czasu zajęłoby budowanie wszystkiego od zera, zaczynając od tratwy?
+**Faust:** Biorąc pod uwagę brak jakichkolwiek materiałów oraz konieczność użycia tworzywa odpornego na kwas, szacowany czas wyniesie zapewne…
+**Dante:** Nie, lepiej tego nie licz…
+**Faust:** Dobrze.
+**Ishmael:** Ha, propozycja… Brednie, dokładnie takie, jakich się spodziewałam.
+**Ishmael:** Ona się nie zmienia. Wiarygodnie brzmiącymi bredniami pędzi ludzi prosto na śmierć.
+**Ishmael:** Tym razem nie będzie inaczej.
+**Sinclair:** Mnie też… ona wydaje się jakaś podejrzana. Może sami znajdziemy sposób…
+**Heathcliff:** Im dłuższy jęzor, tym bardziej trzeba uważać.
+**Hong Lu:** Ci ludzie chyba włożyli mnóstwo czasu w to, żeby rozerwać serce i stąd wyjść… Czy my damy radę tak od ręki?
+**Hong Lu:** Nie wiem nawet… jak długo tu wytrzymamy.
+**Rodion:** No… nikt chyba nie zna tego miejsca tak dobrze jak ta kapitan…
+**Gregor:** To co… albo zmienimy się w syreny i się nawzajem pozabijamy, albo utkniemy tu na zawsze… Tak?
+**Don Quixote:** Szkarłatne Spojrzenie nie mogłoby nas porzucić…! Buuu…
+**Ryōshū:** W takiej sytuacji decyzję podejmuje się prosto. Battle royale.
+Jak można się było spodziewać, Grzesznicy różnili się w zdaniach. I nic nie wskazywało, że dojdą do porozumienia.
+A ja…
+…nie mogłem przestać myśleć o tym, że Ahab przejrzała nas aż za dobrze.
 
 *— Po walce —*
 
-**Ahab:** I see that you are having some trouble coming to an agreement amongst yourselves.
-**Ahab:** That is quite understandable. It should be clear as day that the answer is right before your eyes. My offer is perfect for your present, rather desperate, situation.
-**Ahab:** But that is the whims of fate! These seemingly implausible, coincidental opportunities are the threads of fate weaving the path ahead for us!
-**Ahab:** You must first learn to be someone who grips their destiny when it presents itself. It is common wisdom among every seafarer.
-**Sinclair:** Ugh...
-Sinclair shuddered a little.
-A lot has happened. Various moments of past 'coincidences' must have passed before every Sinner's eyes.
-When we were almost sandwiched between two ships, when we encountered those floating Mermaids on a deserted ship,
-When we fought a Whale and its byproducts that came with the Waves...
-**Ishmael:** You and your arrogant, all-knowing speeches haven't changed one bit.
-**Ishmael:** Don't delude yourself. I'm not joining hands with you ever again. Even now I can't wait to chew you up and tear you apart.
-**Ahab:** Hahaha! What face! What words! The girl has finally learned how to speak like a proper seadog worth her salt! Haven't you, Ishmael?
-**Ishmael:** Didn't think you'd remember my name.
-**Ahab:** How could I not?
-**Ahab:** I heard your voice moments before the Whale swallowed me whole. The echoes of your voice calling my name, scattering to the winds amidst the desolation. Hah. I can hear it clearly, as though it happened but a day ago.
-**Ishmael:** …….
-**Ahab:** Even for a brief moment, through the tempest, our eyes met. And I peered into the depths of your heart.
-**Ahab:** Into the depths of your true desire.
-Ahab strode toward Ishmael.
-Ishmael stood her ground. She glared at the old woman with bloodshot eyes.
-**Ahab:** So I'll give you what you want.
-Her voice was low... yet personal. Honest.
-**Ishmael:** Huh. Let's see what kind of crap you come up with this time.
-**Ishmael:** Because what I want...
-**Ahab:** ... Is my heart.
+**Ahab:** Widzę, że i między sobą nie umiecie łatwo podjąć decyzji.
+**Ahab:** Nic dziwnego. Wystarczy chwila namysłu, by pojąć, że każdy mój warunek jest wam rozpaczliwie potrzebny i pasuje jak ulał.
+**Ahab:** Ale właśnie takie zdumiewające, przypadkowe sposobności zwie się przeznaczeniem!
+**Ahab:** Najpierw musicie się nauczyć chwytać los, kiedy nadchodzi. Każdy tutejszy marynarz to wie.
+**Sinclair:** Uch…
+Sinclair lekko się wzdrygnął.
+Przypadkiem omal nie zmiażdżyły nas na naszych oczach inne statki.
+Przypadkiem trafiliśmy na statek z powieszonymi syrenami, przypadkiem fala przyniosła wieloryba i jego produkty uboczne…
+Wszystkie te przypadkowe chwile musiały mignąć Grzesznikom przed oczami.
+**Ishmael:** Ten twój ton, jakbyś wszystkich przenikała na wylot, wcale się nie zmienił.
+**Ishmael:** Nie łudź się. Nie zamierzam z tobą współpracować. Nawet teraz mam ochotę przeżuć cię powoli na miazgę.
+**Ahab:** Ha, ha, ha! Cóż za wspaniała mina! Nauczyłaś się wreszcie mówić jak prawdziwy wilk morski, Ishmael!
+**Ishmael:** Nie sądziłam, że zapamiętasz moje imię.
+**Ahab:** Jakżebym mogła zapomnieć.
+**Ahab:** Tuż zanim połknął mnie ten wieloryb… wykrzykiwałaś moje imię spośród szczątków rozbitego statku. Ha. Słyszę to tak wyraźnie, jakby to było wczoraj.
+**Ishmael:** …
+**Ahab:** Spojrzałam ci wtedy w oczy i choć trwało to mgnienie, wyczytałam wszystko, co miałaś w sercu.
+**Ahab:** Czego tak bardzo pragniesz.
+Ahab wielkimi krokami podchodzi do Ishmael.
+Ishmael ani myśli się uchylić. Wpatruje się w nią przekrwionymi oczami.
+**Ahab:** Dlatego dam ci to, czego pragniesz.
+Mówiła cicho, poufnie… i szczerze.
+**Ishmael:** Ha, ciekawe, jakie bzdury znowu wymyślisz.
+**Ishmael:** Bo ja chcę…
+**Ahab:** …mojego serca.
 **Ishmael:** …!
-**Ahab:** Ishmael. Listen well. I am... the first and the only person who watched the birth of your life's greatest wish.
-**Ahab:** There was an awakening deep within you. A hateful obsession, screaming and thrashing with frenzy so that you may one day gut me yourself.
-**Ahab:** That very desire is what has brought you before me, past the trials and tribulations the world has thrown in your way. Am I wrong?
-**Ahab:** The Golden Bough they seek? You don't give a shit about that. Of course you don't.
-**Ahab:** My very heart is your Golden Bough, your plunder, the treasure you so desperately seek at the end of your journey.
-**Ahab:** I knew that, deep inside, you were still a sailor and a harpooneer. An excellent one at that.
-**Ahab:** From the moment of our reunion to now, you've been stabbing me over and over again in your head. And not once have you averted your eyes.
-**Ahab:** And what a harpooneer that makes you! Were I a Whale, I would have willingly given you my heart to kill.
-**Ishmael:** You'll give me your heart...
-**Ahab:** You know better than anyone that I do not lie, Ishmael! You know where the bow of my accumulated passion has set course to!
-**Ahab:** Help me destroy this Whale's heart...!
-**Ahab:** And I, Captain Ahab, shall willingly give you my life.
-**Ahab:** It matters not the manner in which you end me. I will accept it all gladly.
-**Ishmael:** Haah...
-Ahab snatches Ishmael's harpoon, and brings it close to her throat.
-**Ishmael:** ...!
-**Ahab:** Now! Do you not wish to tear open my arteries?
-**Ahab:** Allow me to make this task even easier for you. Shall I turn my neck so that my veins are plain to see?! All of this is yours... as long as I can achieve my goal.
-**Ahab:** Oh, what a keen harpoon you have whetted! I can imagine the nights you've spent sharpening it, drawing a picture of my painful demise. You must have felt it—the call of destiny, your fate! Just as I have!!!
-**Ahab:** No one on this earth understands you better than I do, Ishmael! I know that very longing, that very burning hatred that consumes your days!
-**Ishmael:** Yeah... You're right. I'm barely holding myself back from tearing into your arteries.
-**Ahab:** Yet you do not act.
-**Ishmael:** …….
-**Ahab:** Because even now, even as the tip of your razor-sharp harpoon tickles the fuzz on my neck, you know the truth so well.
-**Ahab:** That you are still too weak to kill me.
-**Ahab:** How pitiful, yet how clever... The girl knows her place.
-**Ahab:** And that cleverness serves you well. A foolish sailor would not have accepted this very generous offer of mine.
-**Ahab:** As long as I can kill the Pallid Whale with my two hands... I care not about what happens next.
-**Ahab:** My heart is yours to harpoon, Ishmael.
-**Ahab:** I will be made complete at that very moment. What happens afterward... I could not care less.
-**Ishmael:** Ha... Haha... Ha...
-Ishmael laughed and laughed.
-She did not fight back with her biting tongue, nor did she sharply and rationally criticize the Captain's words as she did ours.
-She laughed and laughed and laughed, glaring straight into Ahab's eyes.
-**Ahab:** Yes... I like the look in your eyes.
-**Ahab:** I can already see it. In fact, I may as well have already heard your decision from that look.
-**Ishmael:** Yeah... Enjoy your last voyage, Ahab.
-**Ishmael:** And whatever it takes, survive to the end of this voyage, until you destroy the Whale's heart.
-**Ishmael:** And I'll happily destroy you the moment you are made complete.
-**Ahab:** Ha! Ahahahaha!!
-**Ahab:** YES! Now I see the eyes of a proper seadog! Finally, conviction burns within your eyes!
-**Ahab:** I shall not disappoint, Ishmael. Allow my heart to beat like the very tempest, allow my heart to bleed hotter than the boiling blood of the Lava Whale. So that it may be a target worthy of your harpoon.
-**Ishmael:** HA! HAHAHAHA!!
-A sense of overwhelming dread emanated from the pair's mad laughter. Neither I nor the other Sinners dared to intrude.
-Their laughters were very much alike.
-To the point where I wasn't sure which belonged to Ishmael and which belonged to Ahab.
-What I was thinking then... I'm not really sure.
-It wasn't like we had any other choice, but...
-**Dante:** …….
-... maybe I was hoping that Ishmael would refuse the offer.
+**Ahab:** Wiesz, Ishmael… Byłam pierwszą i jedyną, która widziała, jak rodzi się największe pragnienie twojego życia.
+**Ahab:** Ta jedna jedyna obsesja, która się wtedy w tobie przebudziła, bez litości dźgała mnie zawziętym spojrzeniem i krzykiem.
+**Ahab:** Pewnie tylko dzięki niej przetrwałaś i doszłaś aż tutaj, co?
+**Ahab:** Złota Gałąź, której oni szukają? Ty nawet o niej nie myślisz. Ależ skąd.
+**Ahab:** Bo dla ciebie to moje serce jest Złotą Gałęzią, skrzynią skarbów i złotą monetą.
+**Ahab:** Wiedziałam. Wciąż jesteś wspaniałym marynarzem i harpunniczką.
+**Ahab:** Od pierwszej chwili, gdy spotkały się nasze oczy, dźgałaś mnie spojrzeniem pełnym żarliwej nienawiści, prawda? Ani na moment nie odwracając wzroku.
+**Ahab:** Doprawdy, harpun pasuje do ciebie jak do nikogo! Gdybym była wielorybem, sama oddałabym ci serce!
+**Ishmael:** Oddasz mi… serce.
+**Ahab:** Ty najlepiej wiesz, że to nie przechwałki, Ishmael! Wiesz dobrze, dokąd zmierza cała ta nagromadzona we mnie żądza!
+**Ahab:** Jeśli tylko pomożesz mi rozerwać serce tego wieloryba…!
+**Ahab:** …wtedy z ochotą. Oddam ci swoje życie.
+**Ahab:** Wszystko jedno, jak mnie zabijesz. Przyjmę to bez słowa.
+**Ishmael:** Haa…
+Ahab bierze harpun Ishmael i przykłada go sobie do szyi.
+**Ishmael:** …!
+**Ahab:** No! Nie chcesz mi przeciąć tętnicy choćby teraz?
+**Ahab:** Jeśli osiągnę cel, to proszę, o tak! Mogę ci nawet uprzejmie przekrzywić szyję, żeby tętnica była dobrze widoczna i wystawała.
+**Ahab:** Ten ostro wyszlifowany harpun! Pewnie ostrzyłaś go co noc, myśląc, jak zabić mnie w męczarniach! Czułaś, że to twoja misja i twoje przeznaczenie! Zupełnie jak ja!!!
+**Ahab:** Nikt nie rozumie cię lepiej niż ja! Tej rozdzierającej tęsknoty, tych dni pełnych nienawiści!
+**Ishmael:** Tak… Ledwo się powstrzymuję, żeby cię tu i teraz nie rozszarpać.
+**Ahab:** A jednak tego nie robisz.
+**Ishmael:** …
+**Ahab:** Bo za dobrze wiesz. Nawet teraz, gdy ostrze harpuna drapie meszek na mojej szyi!
+**Ahab:** Wiesz, że jesteś za słaba, żeby mnie zabić.
+**Ahab:** Biedna, a do tego bystra… Za dobrze znasz swoje miejsce.
+**Ahab:** Całe szczęście, że nie jesteś żałosnym marynarzem, który przez głupotę odtrąca okazję, co sama wpada mu w ręce.
+**Ahab:** Byle tylko zabić Bladego Wieloryba, byle skończyć z nim własnymi rękami… co będzie ze mną potem, nie ma znaczenia.
+**Ahab:** Przebij serce, które samo wpada ci w ręce, Ishmael.
+**Ahab:** Wtedy wszystko we mnie się dopełni. Co potem, nie ma znaczenia.
+**Ishmael:** Ha… ha, ha… ha…
+Ishmael śmiała się i śmiała.
+Nie ciskała jadowitymi docinkami, jak wobec nas, ani nie odpowiadała chłodną, rozsądną krytyką.
+Tylko śmiała się z szeroko otwartymi ustami, nie odrywając wzroku od źrenic Ahab.
+**Ahab:** Tak, dobre spojrzenie…
+**Ahab:** Już widzę twoją odpowiedź. W głowie już ją usłyszałam.
+**Ishmael:** Tak… Miłego ostatniego rejsu, Ahab.
+**Ishmael:** I przeżyj, choćby za cenę wszystkiego, aż to serce pęknie.
+**Ishmael:** A kiedy już się tak dopełnisz, z radością cię zatłukę.
+**Ahab:** Ha! Ha, ha, ha, ha!!
+**Ahab:** Tak, właśnie tak powinien patrzeć wilk morski, który ma cel!
+**Ahab:** Nie zawiodę cię, Ishmael. Będę sercem, które warto przebić: trzepoczącym i plującym krwią gorętszą niż u wieloryba lawowego.
+**Ishmael:** Ha, ha, ha, ha!!
+W ich śmiechu było coś tak przerażającego, że ani Grzesznicy, ani ja nie śmieliśmy się wtrącić.
+Pomyślałem też, że te dwa śmiechy są do siebie bardzo podobne.
+Tak bardzo, że nie dało się rozróżnić, który głos należy do Ishmael, a który do Ahab.
+Co wtedy pomyślałem… sam dokładnie nie wiem.
+Nie mieliśmy żadnego sensownego wyjścia, ale może ja…
+**Dante:** …
+…miałem nadzieję, że Ishmael tę propozycję odrzuci.
 
 #### Pequod Town
 
-**Starbuck:** So you're joining us for the jour...ney to the heart?
-**Starbuck:** Ain't that... nice. It's encouraging to have you lively-look...ing fellas along for the ride! Not a hint of that pale mem...brane to be seen on yous.
-**Starbuck:** Oh, speaking of which... How are you all so... okay?
-**Starbuck:** How come the Pallid Wha...le's got no effect on an...y of you?
-Curious, Starbuck asked.
-**Don Quixote:** Forsooth, that is— Mmmph?!
-**Gregor:** ... It's a long story. We just happened to get lucky... and I'll leave it at that.
-Gregor cut in and blocked Don Quixote's mouth.
+**Starbuck:** Podobno płyniecie z nami do serca?
+**Starbuck:** To dodaje otuchy. Tacy żwawi ludzie, bez śladu bieli, z nami na pokładzie.
+**Starbuck:** A… właśnie, czemu wam nic nie jest?
+**Starbuck:** Jak to możliwe, że ten Blady Wieloryb nic wam nie robi?
+Starbuck pytał z wyraźnym zaciekawieniem.
+**Don Quixote:** Otóż! Mmf…?!
+**Gregor:** …Tak jakoś wyszło. Mieliśmy szczęście, powiedzmy.
+Gregor jakoś to zbył. I przy okazji zatkał usta Don Quixote.
 
 *— Po walce —*
 
-**Ahab:** There are tasks that must be completed if we are to reach the heart.
-**Ahab:** Two ships, two routes. They must go their separate ways to reach the heart.
-**Ahab:** The Pequod will make its way through the pancreas.
-**Ryōshū:** Question.
-**Ahab:** Shoot.
-**Ryōshū:** Why are you the ones going through the pancreas?
-**Ahab:** The Whale's pancreas is vast and filled with treacherous acid. To go in there without knowing when and where the acid will spew from is to dance with death.
-**Ahab:** So I'm electing to bring those that have toiled here for years, not inexperienced landsmen such as you.
-Starbuck shrugged next to the Captain.
-**Ahab:** I must also mention that the pancreas is heavily populated by the Mermaids. It is better that we sailors, who have spent our entire lives hunting Mermaids and Whales, take that route instead.
-**Ahab:** While there aren't any particularly powerful or troublesome Mermaids there, our numerical advantage will still be useful in that path.
-**Ahab:** At the end of its pancreas, we will hew open its largest vein.
-**Ahab:** Then its left heart atrium will open to supply blood to the area.
-**Gregor:** Okay, so what about us...?
-**Ahab:** You will take this path. The right heart atrium connected to the lungs. This is a narrow path, so a smaller vessel will serve you well.
-**Ahab:** Some... other things have made their way into the path I send you on. They are neither Whale nor Mermaid. Their numbers are small, but each of them may pose a difficult fight.
-**Faust:** …….
-**Ahab:** What you lack in numbers, I assumed, will be made up by your individual prowess. You and your men will shine in targeted strikes, not all-out battles that the Pequod will face through the pancreas.
-**Ahab:** Were you not here, I would have had to send Starbuck, Queequeg, and at least eight other good men that way. A boat divided will have a higher chance of failing. In fact, it had been a rather significant concern of mine.
-**Ahab:** But you have arrived, fitting perfectly into this conundrum of a puzzle as though fate itself has ordained it. Destiny is one fickle thing, is it not?
-**Faust:** Ms. Ahab... must be referring to the Abnormalities that were swallowed alongside the Lobotomy Corp. Branch.
-**Ahab:** So you know something about those odd creatures. Indeed, our encounter was ordained by fate! The very destiny that leads me to the heart of the Whale!
-**Ahab:** Kill the monsters there, hew open the arteries, and the right atrium shall open.
-**Ahab:** And we will meet again at the heart where the atriums meet.
-**Ahab:** Then I shall enter and destroy its core... The heart of the heart, if you will.
-**Don Quixote:** Verily, you proclaim that there is a heart within a heart?!
-**Ahab:** I see that you have little experience contending a foe so great as the Whale.
-**Ahab:** It is obvious that such a colossal creature would have a heart that fuels its heart.
-**Dante:** Is that supposed to be obvious...?
-**Ahab:** The sun shall shine on us again only when we destroy the heart beating with the very essence of evil! Through the Whale's sundered flesh shall the gentle light rain over us!
-**Ahab:** And you will impale me with the final harpoon, to end my breath once and for all!
-**Ishmael:** ... Heh.
-**Outis:** While I am yet to analyze the geography of this entity... The general structure of the plan appears sound to me, Executive Manager.
-**Dante:** Yeah... I agree.
-Looks like Ahab wasn't kidding about checking every nook and cranny of the belly of the Whale.
-She did all that with a singular desire to hunt, to kill this great Whale once and for all. And for such a long time...
-**Heathcliff:** I still don't like this. Are we supposed to just, what, listen to some dodgy Captain orderin' us around? I thought the clockhead here was our boss.
-**Heathcliff:** Why don't we just finish this with our own hands instead of relying on her? Let's just do this ourselves. Let one or two of us go mad and turn into a Mermaid. At least it would've been our work at the end of the day.
-**Outis:** A most irresponsible suggestion.
-**Outis:** I would have been the first to suggest that, had I not estimated our losses to be higher than 'one or two' of us.
-**Heathcliff:** So why didn't you?
-**Outis:** We are at a significant disadvantage when it comes to information on this battlefield. The Executive Manager's life may be at risk at any moment.
-**Outis:** Not even witless rookies risk or gamble with the lives of their superiors. And all that for your pride? What foolishness.
-**Heathcliff:** ... Tsk.
-**Ishmael:** As long as we destroy the heart... I can end her.
-**Ishmael:** As long as we destroy the heart...
-She grits her teeth as she repeats it to herself like a mantra.
-So that she may never forget, not even for a moment.
-**Ahab:** Right, then. We will meet again at our rendezvous point.
-**Ahab:** Let this be a good voyage to us all.
-**Queequeg:** …….
-**Ahab:** The sunlight is within our grasp, my dearest crew.
-**Ahab:** We will soon breathe deep the metallic, traitorous stench of the City's air.
-Ahab provided us with a boat that could bring us all the way to the heart.
-**Queequeg:** Only Pequod crew steers Pequod boat.
-**Queequeg:** So, I steer.
-Queequeg joined us as our helmswoman.
-Queequeg wasn't lying—this boat wasn't like any other boat we'd ever seen. Its body was made of flesh and bones. I also noted that a few pieces of metal plates were visible between the organic materials.
-... Only a crew of the Pequod could possibly know how to steer this bizarre ship.
+**Ahab:** Żeby dotrzeć do serca, trzeba koniecznie wykonać kilka zadań.
+**Ahab:** Do serca muszą płynąć dwa statki naraz, każdy inną drogą.
+**Ahab:** Nasz Pequod popłynie przez trzustkę.
+**Ryōshū:** Pytanie.
+**Ahab:** Mów.
+**Ryōshū:** Czemu przez trzustkę płyniecie wy?
+**Ahab:** Trzustka jest bezkresna, a kwas wzbiera tam gwałtownie. Trzeba wiedzieć lepiej niż ktokolwiek, kiedy i gdzie tryska.
+**Ahab:** Dlatego lepiej nadadzą się ci, co już tu przeszli wszystko, niż wy, niezguły, co nic o tym miejscu nie wiecie.
+Ten cały Starbuck wzruszył obok ramionami.
+**Ahab:** Poza tym w trzustce roi się od syren jak nigdzie indziej. To rejs w sam raz dla naszych marynarzy, którzy całe życie polowali na syreny i wieloryby.
+**Ahab:** Nie ma tam co prawda szczególnie groźnych syren… ale najlepiej przytłoczyć je liczbą.
+**Ahab:** Na końcu trzustki przetniemy najgrubszą tamtejszą żyłę.
+**Ahab:** Wtedy otworzy się lewy przedsionek, żeby uzupełnić krew z serca.
+**Gregor:** A my mamy płynąć…
+**Ahab:** Tędy. Do prawego przedsionka serca, połączonego z płucami. Droga jest wąska, więc wystarczy mała łódź.
+**Ahab:** A przede wszystkim na drogę, którą chcę was posłać, napłynęło coś innego niż wieloryby i syreny. Jest tego niewiele, ale walka może nie być łatwa.
+**Faust:** …
+**Ahab:** Tak nieliczna grupa jak wy lepiej nadaje się do starcia z takimi kłopotliwymi stworami niż do wielkiej bitwy.
+**Ahab:** Gdyby nie wy, musiałabym tam posłać dziesięcioro najlepszych ludzi, w tym Starbucka i Queequeg. Rejs, w którym wszyscy najlepsi marynarze są po jednej stronie, częściej kończy się porażką. Nie lada był to dla mnie ból głowy…
+**Ahab:** Ale zjawiliście się jak zrządzenie losu i teraz wszystko do siebie pasuje. Taki już ten los: chodzi własnymi drogami.
+**Faust:** To coś innego, o czym mówi pani Ahab… to najpewniej Anomalie połknięte razem z filią Lobotomy.
+**Ahab:** Widzę, że coś wam świta. A więc to przeznaczenie, że się spotkaliśmy. Przeznaczenie, by upolować tego wieloryba!
+**Ahab:** Zabijecie tamtejsze potwory, tak samo przetniecie tętnicę i wtedy otworzy się prawy przedsionek.
+**Ahab:** A potem spotkamy się w sercu, tam, gdzie zbiegają się komory.
+**Ahab:** Wtedy ja wejdę do środka i rozerwę rdzeń serca… czyli serce serca.
+**Don Quixote:** Powiadasz, że w sercu jest jeszcze jedno serce?!
+**Ahab:** Widzę, że nie walczyliście jeszcze z czymś tak ogromnym.
+**Ahab:** Tak wielkie bydlę musi mieć serce, które napędza serce. To oczywiste.
+**Dante:** To ma być oczywiste…?
+**Ahab:** Dopiero gdy rozerwiemy serce, w którym pulsuje zło, ujrzymy wreszcie łaskawe światło słońca, sączące się z zewnątrz!!!
+**Ahab:** A wtedy wbij we mnie ostatni harpun. Ten, który odbierze mi dech!
+**Ishmael:** …Hm.
+**Outis:** Nie rozeznałam się jeszcze w tutejszym terenie, ale biorąc pod uwagę strukturę operacji, uważam ją za rozsądną, Kierowniku.
+**Dante:** Tak… też tak myślę.
+Najwyraźniej Ahab nie przesadzała, mówiąc, że przeszukała każdy zakątek.
+Z jedną myślą: zabić tego ogromnego wieloryba. Przez cały ten długi czas…
+**Heathcliff:** Dalej mi się to nie podoba… Oddać cały plan w łapy jakiejś kapitan nie wiadomo skąd i słuchać jej rozkazów? Przecież słuchamy tylko Zegarowego Łba, nie?
+**Heathcliff:** I nie podoba mi się przychodzić na gotowe. Już lepiej, nawet jak paru z nas odbije i zmieni się w cholerne syreny, załatwić to własnymi rękami.
+**Outis:** Cóż za nieodpowiedzialna wypowiedź.
+**Outis:** Gdybym uznała, że skończy się na takich stratach, sama bym to zaproponowała.
+**Heathcliff:** To czemu nie zaproponowałaś?
+**Outis:** …To nieznany teren i pole bitwy, na którym rozpaczliwie brakuje informacji. Nie wiadomo, kiedy i jak Kierownik znajdzie się w niebezpieczeństwie.
+**Outis:** Przeprowadzać z czystej dumy operację o marnych szansach, w której bezpieczeństwo Kierownika stoi pod znakiem zapytania? Tego nie zaproponowałby nawet najgłupszy rekrut.
+**Heathcliff:** …Tsk.
+**Ishmael:** Wystarczy rozerwać serce… i będę mogła z nią skończyć.
+**Ishmael:** Wystarczy rozerwać serce…
+Ishmael, nie zważając na nic, raz po raz powtarza to przez zaciśnięte zęby.
+Jakby nie chciała zapomnieć o tym ani na chwilę.
+**Ahab:** A zatem do zobaczenia w miejscu zbiórki.
+**Ahab:** Wszystkim pomyślnego rejsu.
+**Queequeg:** …
+**Ahab:** Moi marynarze! Niedługo ujrzymy słońce, na które tak długo czekaliśmy.
+**Ahab:** I odetchniemy znowu cuchnącym, podłym powietrzem Miasta.
+Ahab dała nam łódź, którą da się dopłynąć aż do serca.
+**Queequeg:** Tylko załoga Pequoda. Umie sterować. Tą łodzią.
+**Queequeg:** Więc. Ja steruję.
+Queequeg dołączyła do nas jako sterniczka.
+Jak mówiła Queequeg, łódź nie przypominała żadnej, którą dotąd płynęliśmy: dziwaczny twór z kości i strzępów mięsa… i kilku stalowych płyt, prześwitujących w szczelinach.
+…Zrozumiałem, czemu sterować nią może tylko ktoś stąd.
 
 *— Po walce —*
 
-#### The Pallid Whale's Right Atrium Entrance
+#### Wejście do prawego przedsionka Bladego Wieloryba
 
-Ishmael stares wordlessly at Queequeg.
-**Ishmael:** I... I thought you... everyone... died.
-**Queequeg:** Me too. Also thought you dead.
-**Queequeg:** Where I was, we bury dead people. No burning.
-**Queequeg:** In earth. In hearts. Deep. Never to dig up again.
-**Queequeg:** Because, we have to forget.
-**Ishmael:** Did you bury me... too?
-**Queequeg:** I...
-**Queequeg:** ... want to see sunset again.
-**Queequeg:** That keeps me going. Breathing. Throwing harpoons.
-**Ishmael:** ... I thought you didn't like the outside world?
-**Queequeg:** Sunset, always warm. Wherever it sets.
-**Ishmael:** …….
-**Dante:** I'm hearing a terrifying cry... coming from far away...
-**Ishmael:** It's the Mermaids' cry...
-**Queequeg:** Our future. If we fail to escape.
-**Queequeg:** Cry and cry. Trying to kill all we see.
-**Queequeg:** Then melt. Very slowly. And later...
-**Queequeg:** Float away. Like we were never here.
-**Queequeg:** Don't want to be Mermaid.
-**Queequeg:** The Pallid Whale. Have to kill it. Only then, we get out.
+Ishmael w milczeniu patrzy na Queequeg.
+**Ishmael:** Myślałam… że ty… że cała załoga nie żyje.
+**Queequeg:** Ja też. Myślałam, że nie żyjesz. Ty.
+**Queequeg:** A tam, skąd jestem. Zmarłych. Nie palą. Zakopują.
+**Queequeg:** W ziemię. I w serce. Głęboko. Żeby nie wykopać.
+**Queequeg:** Bo trzeba zapomnieć.
+**Ishmael:** Czyli dla ciebie… ja… jestem pogrzebana?
+**Queequeg:** Ja…
+**Queequeg:** Chcę zobaczyć. Zachód słońca.
+**Queequeg:** Ta myśl. Trzyma mnie. Oddycham. Rzucam harpun.
+**Ishmael:** …Przecież nie lubiłaś świata na zewnątrz?
+**Queequeg:** Zachód słońca jest ciepły. Zawsze. Wszędzie.
+**Ishmael:** …
+**Dante:** Z daleka… dochodzi jakieś wycie…
+**Ishmael:** Płacz syren…
+**Queequeg:** Takie będziemy. Jak nie wyjdziemy.
+**Queequeg:** Tylko wyją. Chcą zabić wszystko, co spotkają.
+**Queequeg:** Topnieją. Powoli. A potem… dużo później…
+**Queequeg:** Jakby nigdy ich nie było. Odpływają.
+**Queequeg:** Nie chcę. Być syreną.
+**Queequeg:** Blady Wieloryb. Trzeba zabić. Wtedy wyjdziemy.
 **Dante:** …!
-I see another vision of Ishmael.
-It's growing more and more frequent... Maybe it's the influence of the Golden Bough.
-**Ishmael:** Crying.
-**Ishmael:** Every night, a terrifying cry echoes from the holds.
+Znów napływa do mnie jakaś scena z życia Ishmael.
+Czy to wpływ Złotej Gałęzi…? Mam wrażenie, że widzę takie obrazy coraz częściej.
+**Ishmael:** Płacz.
+**Ishmael:** Z ładowni co dzień dobiegał straszny płacz.
 
-#### The Pequod
+#### Pequod
 
-**Starbuck:** Pip, it's your turn to go down there.
-**Ishmael:** The Mermaids cried every single night. So, we had to lock them deep in the holds.
-**Pip:** Pip doesn't wanna go down there... It's scary.
-**Starbuck:** That's just the luck of your draw, Pip. I'm sorry, but... you gotta accept it.
-**Ishmael:** Isn't it weird, Queequeg...?
-**Ishmael:** Why are we... doing any of this?
-**Queequeg:** …….
-**Queequeg:** Ishmael. Steel yourself.
-**Queequeg:** We'll see Pallid Whale. Soon.
-**Queequeg:** Which means all this be over. Soon.
-**Ishmael:** Yeah. It'll all be over, soon...
-**Ishmael:** So when this voyage is over...
-**Ahab:** What is this mess? Can you not even man your stations properly, you deckhands?
-**Pip:** Captain! Pip doesn't wanna go down there. Pip's scared to death. It's so scary down there.
-**Pip:** Every night Pip hears. Every night he scratches at the locked door.
-**Ahab:** Get a hold of yourself, Pip. That's just a Mermaid.
-**Pip:** Pip knows, Pip saw... That was...
-**Pip:** That was our mate Stubb, Captain. The Pallid Whale ate Stubb and the boat he was on, and...
-**Ahab:** Pip. Turn away from the sound of the holds. Look far beyond to the Great Lake.
-**Ahab:** The Pallid Whale's day of reckoning draws near.
-**Ahab:** The louder the Mermaid cries, the closer we are to our goal.
-**Ahab:** That creature will lead us to the Pallid Whale.
-**Ishmael:** …….
-**Ishmael:** That night, I snuck into Captain Ahab's quarters.
-**Ishmael:** To enter the Captain's quarters, unauthorized, was like breaking a Taboo. Every sailor knew that.
-**Ishmael:** If I was caught... I would've had to accept whatever punishment they decided to levy upon me for committing a sin that may as well have been a mutiny.
-**Ishmael:** But I don't know what I was thinking when I walked in there.
-**Ishmael:** ...!
-**Ishmael:** C-Captain Ahab... I...
-**Ahab:** …….
-**Ishmael:** C-Captain?
-**Ishmael:** The Captain's eyes were locked on the map of the Great Lake stuck to the ceiling of her quarters.
-**Ishmael:** She did not stir.
-**Ishmael:** I looked at this sight for a moment... before stumbling out of the Captain's quarters.
-**Ishmael:** I had to.
-**Starbuck:** So, you went into the Captain's quarters, huh?
-**Ishmael:** M-mister Starbuck...
-**Starbuck:** Captain never gets a proper shut-eye. Even when she sleeps, she sleeps with her eyes wide open.
-**Starbuck:** She's always looking for that Pallid Whale somewhere in the Great Lake. Even as she dreams...
-**Starbuck:** Captain ain't sleeping. She's awake. Always is.
-**Ishmael:** Yeah... on the Pequod, the Captain had a tight leash around us.
-**Ishmael:** We were merely gasping on what little air she permitted us.
-**Starbuck:** Go and get some rest. Like Captain said, that Whale's gotta be close.
-**Starbuck:** I don't always understand the Captain, and sometimes I wish she'd entertain some different ideas...
-**Starbuck:** ... But we won't have to suffer much more of that.
-**Starbuck:** We'll all be free soon.
-**Starbuck:** Once we kill the Pallid Whale and leave this ship... We...
-
-*— Po walce —*
-
-#### The Pallid Whale's Right Atrium
-
-**Queequeg:** That. Not Mermaid. Not Whale. Monster from other Outskirts?
-**Faust:** Their official denomination is 'Abnormalities'. They were once contained within the Lobotomy Corp. Branch, but the Whale has devoured them.
-**Queequeg:** I saw similar things before. But not Abnormality. Different.
-**Faust:** Yes, indeed. In the Outskirts, anything is within the realm of possibility. I find it credible that you may have encountered similar entities in the Outskirts.
-**Queequeg:** Abnormalities. Born how?
-**Faust:** They were once human. These have been created by humans as a source of new energy.
-**Queequeg:** They have wishes. Looks like.
-**Faust:** You ask if the Abnormalities have... specific wants or desires, yes?
-**Queequeg:** Yes. They know what they want? What they desire. What they wish?
-**Gregor:** Well, looks like wants and desires are all they have left.
-**Queequeg:** ......
-**Queequeg:** Must be nice.
-**Queequeg:** Knowing what you want. Knowing what you desire.
-Queequeg was ceaselessly scratching at her arm as her eyes remained fixed on the Abnormalities.
-She was scratching so hard that blood and pale gunk were starting to seep from her torn skin.
+**Starbuck:** Pip, teraz twoja kolej zejść do ładowni.
+**Ishmael:** Syreny wyły co noc, więc musieliśmy je zamykać w ładowni.
+**Pip:** Pip nie chce schodzić… Pip się boi.
+**Starbuck:** Tak wypadło w losowaniu. Przykro mi, ale… trzeba się z tym pogodzić.
+**Ishmael:** Queequeg… nie wydaje ci się to dziwne?
+**Ishmael:** Czemu my… w ogóle musimy to robić?
+**Queequeg:** …
+**Queequeg:** Trzeba wytrzymać. Ishmael.
+**Queequeg:** Bo spotkamy tego Bladego Wieloryba. Niedługo.
+**Queequeg:** To znaczy, że wszystko się skończy.
+**Ishmael:** Tak, niedługo… wszystko się skończy…
+**Ishmael:** A kiedy ten rejs się skończy…
+**Ahab:** Co to za harmider na moim statku? Nawet swoich stanowisk nie umiecie pilnować?
+**Pip:** Pani kapitan! Pip nie chce schodzić na dół. Pip boi się na śmierć. Pip ma stracha.
+**Pip:** Pip co noc słyszy. Jak coś drapie w drzwi ładowni.
+**Ahab:** Weź się w garść, Pip. To tylko syrena.
+**Pip:** Pip wie, Pip widział, to…
+**Pip:** To przecież był marynarz Stubb, pani kapitan… Blady Wieloryb pożarł łódź, w której płynął Stubb, i…
+**Ahab:** Pip, nie słuchać odgłosów z ładowni. Patrzeć w dal, za jezioro.
+**Ahab:** Niedługo spotkamy Bladego Wieloryba.
+**Ahab:** Skoro to coś wyje coraz głośniej, to znak, że wieloryb jest blisko.
+**Ahab:** To coś zaprowadzi nas do Bladego Wieloryba.
+**Ishmael:** …
+**Ishmael:** Tamtej nocy po kryjomu weszłam do kajuty kapitan Ahab.
+**Ishmael:** Wejść bez pozwolenia do kajuty kapitańskiej to było niemal tabu. Wiedział o tym każdy marynarz.
+**Ishmael:** Gdyby mnie złapano, za podejrzenie o bunt mogłam od ręki dostać jakąkolwiek karę,
+**Ishmael:** a sama nie wiedziałam, co mi właściwie chodziło po głowie.
 **Ishmael:** …!
-**Ishmael:** Queequeg, stop. You're bleeding...
-**Ishmael:** ... Still doing that, huh...?
-**Queequeg:** ... Born again.
-**Queequeg:** Cocoon. Couldn't become one.
+**Ishmael:** Pa… pani kapitan… Ahab… ja…
+**Ahab:** …
+**Ishmael:** Pa… pani kapitan?
+**Ishmael:** Oczy kapitan wpatrywały się prosto w mapę jeziora, przyczepioną do sufitu sypialni.
+**Ishmael:** Nawet nie drgnęła.
+**Ishmael:** Patrzyłam na to, a potem, zataczając się, otworzyłam drzwi i wyszłam z kajuty.
+**Ishmael:** Nie mogłam inaczej.
+**Starbuck:** Byłaś w kajucie kapitan?
+**Ishmael:** Pa… panie Starbuck…
+**Starbuck:** Kapitan nawet przez sen ma oczy szeroko otwarte.
+**Starbuck:** Wypatruje tego Bladego Wieloryba, który jest gdzieś na jeziorze.
+**Starbuck:** Kapitan nie śpi. Zawsze czuwa.
+**Ishmael:** Tak… tu wszystko było w garści kapitan.
+**Ishmael:** Ściskała nas całych, a my oddychaliśmy tylko tyle, ile nam pozwoliła.
+**Starbuck:** Idź się położyć. Jak mówi pani kapitan, ten wieloryb jest już blisko.
+**Starbuck:** Panią kapitan czasem trudno zrozumieć i nieraz wolałbym, żeby spojrzała na coś inaczej, ale…
+**Starbuck:** To już niedługo potrwa.
+**Starbuck:** Niedługo będziemy wolni.
+**Starbuck:** Jak złapiemy Bladego Wieloryba… i zejdziemy ze statku… to my…
 
 *— Po walce —*
 
-#### The Pequod
+#### Prawy przedsionek Bladego Wieloryba
+
+**Queequeg:** To. Nie syrena, nie wieloryb. Potwór z innych Peryferii?
+**Faust:** Nazywa się je Anomaliami. Kiedyś trzymano je w izolacji w filii Lobotomy, ale połknął je ten wieloryb.
+**Queequeg:** Inne, ale widziałam. Nie były. Anomaliami.
+**Faust:** Tak, na Peryferiach można spotkać wszystko, więc mogła pani widzieć byty podobne do Anomalii.
+**Queequeg:** Anomalie. Jak się rodzą?
+**Faust:** To byty, które kiedyś były ludźmi. Wytworzono je sztucznie, by produkować nową energię.
+**Queequeg:** Chyba mają. Czego chcą.
+**Faust:** Pyta pani, czy Anomalie… mają konkretne pragnienia.
+**Queequeg:** Czy wiedzą? Same. Czego chcą. Czego pragną.
+**Gregor:** No, wygląda na to, że nic innego im nie zostało.
+**Queequeg:** …
+**Queequeg:** Zazdroszczę.
+**Queequeg:** Wiedzieć dobrze. Czego się chce…
+Queequeg, patrząc na Anomalie, bez przerwy drapała się po ramieniu.
+Drapała tak mocno, że spływała z niego biała, lepka maź zmieszana z krwią.
+**Ishmael:** …!
+**Ishmael:** Queequeg, przestań. Ranisz się…
+**Ishmael:** Wciąż… masz ten nawyk?
+**Queequeg:** …Wyjść z kokonu.
+**Queequeg:** Poczwarką. Nie zostałam.
+
+*— Po walce —*
+
+#### Pequod
 
 **Ishmael:** Queequeg?
-**Ishmael:** What are you doing?!
-**Ishmael:** Queequeg used to spend some nights...
-**Ishmael:** ... in crushing loneliness. In unbearable pain.
-**Ishmael:** Queequeg sat in the corner of a dark, dark room. She looked down at her arms.
-**Ishmael:** Then, with a small dagger she uses for cutting harpoon ropes...
-**Ishmael:** She mercilessly tore into her arms. Like she was carving something into her flesh.
-**Queequeg:** This is price.
-**Ishmael:** I peered closer. Her body was covered with countless, strange tattoos. Over them were scars of old and gnashed wounds, cut as though to hide the tattoos drawn on her skin.
-**Ishmael:** Did you... do that to yourself?
-**Queequeg:** I did.
-**Ishmael:** But... why?
-**Queequeg:** Because of shame. Because the tattoos... I engraved them. Myself.
-**Ishmael:** Queequeg... don't do this.
-**Ishmael:** We'll go look for a place that could erase your tattoos. There's got to be one out there, at one of the nests. So... stop hurting yourself like this.
-**Queequeg:** My tattoos, tattooed in a special way. So no normal way to erase.
-**Queequeg:** And... even if there is...
-**Queequeg:** I won't erase like that.
-**Ishmael:** ... Why?
-**Queequeg:** No way to be free from... past.
-**Ishmael:** On a Whaling ship, any discussion of the crew's pasts was an unspoken taboo.
-**Ishmael:** Whalers were often running from their pasts,
-**Ishmael:** Wanted to wash their pasts away in the Waves,
-**Ishmael:** Or threw themselves against the Waves in their desperate need for money.
-**Queequeg:** Ishmael. You already knew.
-**Queequeg:** I come from the Middle.
-**Ishmael:** ... I had a hunch when I saw your tattoos.
-**Ishmael:** The Middle... never forgets.
-**Ishmael:** Everyone in the Backstreets knows the story. Though it may just be one of those tall tales, it's not a tale one can so casually laugh off.
-**Ishmael:** Once, a child bumped into a stranger and spilled ice cream on his clothes.
-**Ishmael:** The stranger, whose clothes were spoiled, comforted the crying child and sent him on his way home.
-**Ishmael:** That stranger was an officer of the Middle. And the spoiled clothes happened to be his favorite set.
-**Ishmael:** That day was the last day anyone, including the child, ever saw the child's family.
-**Ishmael:** Maybe it's just dark humor. Maybe it's just one of those countless, baseless urban legends. But no one dares to treat this tale like it is.
-**Ishmael:** Because the Middle really was like that.
-**Ishmael:** But the Middle that I've heard of...
-**Queequeg:** …….
-**Ishmael:** I know that the Middle accepts anyone into their fold... But... I also heard that once you're a part of the Middle... they'll never let you go...
-**Queequeg:** Yes. The Middle remembers. The Middle never forgets. Never.
-**Queequeg:** So, can't leave. So they captured me.
-**Queequeg:** They said to me... to really leave, erase everything of the Middle from me. If not, they catch me again.
-**Queequeg:** My tattoo is the Middle's brand. So I cut up the brand. Have to.
-**Queequeg:** My speech, also touched by the Middle. So I went to doctor... to cut up my tongue. To cut up my brain. To break myself.
-**Ishmael:** ......
-**Queequeg:** And I ran. Again.
-**Ishmael:** Even after you lost your speech... even after you cut your whole body up to erase your tattoos... they're still coming after you...? That's too high a price...
-**Queequeg:** Not true.
-**Queequeg:** Back then... I was...
-**Queequeg:** ... a maggot.
-**Ishmael:** Hey, you're being too hard on yourself, even if it's just a metaphor...
-**Queequeg:** Crawling in filth. Thinking filth was everything.
-**Queequeg:** Thought filth was the world. Thought I knew the world.
-**Queequeg:** They wanted to make me 'Big Sister'.
-**Queequeg:** So I killed. And killed. And killed. Not because of orders. Killed with my own hands. Because I wanted to. Because I wanted respect as Big Sister.
-**Ishmael:** ... No.
-**Ishmael:** We're all... still in our cocoons. Soon, we'll break out of our shells and be born again… okay?
-**Queequeg:** Born again...
-**Ishmael:** Yeah. Once this voyage is over...
-**Ishmael:** ... let's go find it together.
-**Ishmael:** A way to break out of our cocoons...
-**Queequeg:** How?
-**Ishmael:** I dunno. That's why I want to go find it with you, together.
-**Queequeg:** This is first time.
-**Queequeg:** First time I heard Ishmael... saying she don't know.
-**Ishmael:** …….
-**Ishmael:** That's how we started looking beyond this voyage.
-**Starbuck:** Kraken Port. That's gonna be the home of my very own seafood grill joint. I've eyed up a nice place during our last voyage, y'know.
-**Ishmael:** Aren'tcha just copying that one popular place from Marlin Port?
-**Starbuck:** I ain't!
-**Pip:** Pip wants to be rich.
-**Pip:** Pip wants to be a landlord. Landlords make a ton of money, y'know.
-**Starbuck:** Heh. I've got my eyes on you, kid. You're gonna be my dishwasher. I've seen how you scrape the oil off the ship!
-**Pip:** No, Starbuck. You'll rent Pip's building. And you better pay rent on time.
-**Starbuck:** ... My first mate badge don't mean crap to you guys, don't it?
-**Ishmael:** Pfft.
-**Ishmael:** People who wanted to bury their pasts. People living from one day to the next without dreams, without futures. People like me.
-**Ishmael:** Between every close call, between every moment of triumph, amidst the brutal trials we endured in solidarity, we began to sketch the rough pictures of our futures.
-**Ishmael:** I sketched something for myself, too.
-**Ishmael:** In that sketch... I'm walking alongside Queequeg in some small port shrouded in mist and the smell of fish.
-**Ishmael:** Maybe we're holding large textbooks in our hands.
-**Ishmael:** Or... maybe we're carrying suspiciously well-maintained weapons.
-**Ishmael:** Or maybe we're just heading somewhere with our hands full of tasty treats for the day.
-**Ishmael:** And... we kept sketching.
-**Ishmael:** How we will continue to live out the rest of our days. How we will persevere.
+**Ishmael:** Co ty robisz?
+**Ishmael:** Queequeg bardzo rzadko…
+**Ishmael:** …miewała noce samotniejsze i boleśniejsze niż ktokolwiek inny.
+**Ishmael:** W kącie ciemnego pokoju, do którego nie docierało światło, Queequeg spojrzała na swoje ramiona…
+**Ishmael:** …i małym sztyletem, który nosiła przy sobie, żeby przecinać liny harpunów,
+**Ishmael:** rozorywała je bez ładu i składu, jakby były czystą kartką papieru.
+**Queequeg:** To cena.
+**Ishmael:** Gdy przyjrzałam się bliżej, zobaczyłam, że ciało Queequeg pokrywają tajemnicze tatuaże i porąbane rany, jakby ktoś na siłę próbował je zetrzeć.
+**Ishmael:** To… sama sobie to zrobiłaś?
+**Queequeg:** Tak.
+**Ishmael:** Ale… czemu?
+**Queequeg:** Wstyd. Bo wyryłam je. Na swojej skórze. Sama.
+**Ishmael:** Queequeg… nie rób tak.
+**Ishmael:** Jak będziemy krążyć po różnych Gniazdach… na pewno znajdziemy sposób, żeby porządnie usunąć tatuaże. Więc nie kalecz się tak.
+**Queequeg:** Wytatuowane. Specjalnym sposobem. Więc nie zejdą. Zwykłym sposobem.
+**Queequeg:** A nawet jak znajdę sposób…
+**Queequeg:** Tak nie usunę.
+**Ishmael:** …Czemu?
+**Queequeg:** Sposobu, żeby czysto wymazać przeszłość. Nie ma.
+**Ishmael:** Wśród marynarzy ze statków wielorybniczych ‘przeszłość’ każdego była niepisanym tabu.
+**Ishmael:** Większość albo uciekała przed przeszłością,
+**Ishmael:** albo chciała, żeby zmyły ją fale,
+**Ishmael:** albo w ten czy inny sposób potrzebowała pieniędzy i rzuciła się w fale jak z urwiska.
+**Queequeg:** Ishmael. Wiedziałaś, prawda?
+**Queequeg:** Przyszłam. Ze Środkowego Palca.
+**Ishmael:** …Domyślałam się, odkąd pierwszy raz zobaczyłam te wszystkie tatuaże.
+**Ishmael:** Mówiono, że Środkowy Palec nigdy nie odpuszcza.
+**Ishmael:** Po Zaułkach krąży opowieść, którą zna chyba każdy, ale nikt nie potrafi jej zbyć śmiechem.
+**Ishmael:** Pewne dziecko podobno wpadło na przechodnia i pobrudziło mu ubranie lodami.
+**Ishmael:** Ten, komu poplamiło się ubranie, na miejscu pocieszył dziecko, które płakało po stracie lodów, i odesłał je do domu.
+**Ishmael:** Tyle że był to jeden z wysoko postawionych w Środkowym Palcu, a na nieszczęście miał tego dnia na sobie ulubione ubranie…
+**Ishmael:** Od następnego dnia nikt już nie widział rodziny tego dziecka. Prócz niego samego.
+**Ishmael:** Może to żart albo straszna historyjka, ale nikt jej tak nie traktuje.
+**Ishmael:** Bo taki właśnie jest Środkowy Palec.
+**Ishmael:** Ale ten Środkowy Palec, o którym słyszałam…
+**Queequeg:** …
+**Ishmael:** Słyszałam, że Środkowy Palec przyjmuje każdego… ale nikogo łatwo nie wypuszcza…
+**Queequeg:** Tak. Środkowy Palec pamięta. Nie zapomina. Nigdy.
+**Queequeg:** Więc ucieczka. Nie wolno. Ale mnie złapali.
+**Queequeg:** Ktoś mi powiedział. Złapanej. Żeby uciec. Wszystko ze Środkowego Palca. Trzeba usunąć. Jak nie usunę. W końcu złapią.
+**Queequeg:** Mój tatuaż. To piętno Środkowego Palca. Więc piętno też. Trzeba rozorać.
+**Queequeg:** W mojej mowie też Środkowy Palec. Więc rozorałam. Język i mózg. Sama. Poszłam do jednego lekarza.
+**Ishmael:** …
+**Queequeg:** I znowu uciekłam.
+**Ishmael:** Straciłaś mowę… pocięłaś całe ciało, żeby zetrzeć tatuaże… a oni wciąż cię ścigają… Jak na cenę to zdecydowanie za…
+**Queequeg:** Nie.
+**Queequeg:** Ja wtedy byłam, powiedzmy… tym.
+**Queequeg:** Czerwiem.
+**Ishmael:** Co ty, jak na porównanie to przesada…
+**Queequeg:** Pełzałam w gnoju. Myślałam, że nic więcej nie ma.
+**Queequeg:** Wierzyłam, że tam poznam. Świat.
+**Queequeg:** Chcieli zrobić ze mnie ‘Starszą Siostrę’.
+**Queequeg:** Więc dużo zabijałam. Nie rozkaz zabijał. Moje ręce. Ja, która chciała zostać Siostrą i mieć szacunek.
+**Ishmael:** …Nie.
+**Ishmael:** Na razie… wszyscy jesteśmy tylko poczwarkami. Nikt z nas jeszcze nie zaczął wychodzić z kokonu…
+**Queequeg:** Wyjść z kokonu.
+**Ishmael:** Tak. Kiedy ten rejs się skończy…
+**Ishmael:** …poszukajmy razem.
+**Ishmael:** Sposobu, żeby wyjść z kokonu…
+**Queequeg:** Jak?
+**Ishmael:** Nie wiem. Dlatego mówię, że poszukamy razem.
+**Queequeg:** Pierwszy raz.
+**Queequeg:** Ishmael. Mówi, że nie wie.
+**Ishmael:** …
+**Ishmael:** I tak zaczęliśmy myśleć o przyszłości, o tym, co będzie, kiedy zejdziemy ze statku.
+**Starbuck:** Port Kałamarnicy. Otworzę tam knajpę z owocami morza z płyty. Na ostatnim rejsie upatrzyłem sobie dobre miejsce.
+**Ishmael:** Czy to nie zwykła podróbka tej słynnej knajpy z Portu Marlina?
+**Starbuck:** Wcale nie!
+**Pip:** Pip chce zarobić dużo pieniędzy.
+**Pip:** Pip będzie miał własną kamienicę. Mówili, że na tym najwięcej się zarabia.
+**Starbuck:** Heh, tego małego już sobie zaklepałem na zmywak. Ostatnio widziałem, jak ładnie zdziera tłuste plamy.
+**Pip:** Nie. To Starbuck będzie wynajmował lokal w kamienicy Pipa. I płacił Pipowi.
+**Starbuck:** …Pierwszy oficer to dla was tylko pośmiewisko, co?
+**Ishmael:** Pff.
+**Ishmael:** Ludzie tacy jak ja, którzy pogrzebali przeszłość i żyli bez marzeń i przyszłości, z trudem widząc na krok przed siebie,
+**Ishmael:** na statku, między życiem a śmiercią, wspierając się nawzajem, zaczęli niewyraźnie, jeden po drugim, szkicować przyszłość.
+**Ishmael:** Ja też coś naszkicowałam.
+**Ishmael:** W jakimś małym, zamglonym porcie, cuchnącym rybą, idę razem z Queequeg.
+**Ishmael:** Może w rękach niesiemy grube księgi,
+**Ishmael:** może… jakieś podejrzanie zadbane ostrza,
+**Ishmael:** a może po prostu coś smacznego na obiad.
+**Ishmael:** I… dalej się zastanawiamy.
+**Ishmael:** Jak żyć wytrwale i spokojnie.
 
-#### The Pallid Whale's Right Atrium
+#### Prawy przedsionek Bladego Wieloryba
 
-Here, Ishmael stared wordlessly into her shimmering reflection. Into the rippling and opaque river of acid surrounding the boat.
-Just as she stared into the Lake back aboard Mephistopheles.
-Her expression was so solemn and withdrawn... that I couldn't bring myself to even approach her.
-In the opaque waters, Ishmael saw...
-Herself.
-Her future that now rested forever out of reach, at the cold abyss of the Lake.
-Her friends who could never return.
-How would it feel to know that your dreams will never come true?
-I was too absorbed in this hazy, ruminating thought to realize that I'd approached Ishmael and struck up a conversation.
-**Dante:** Ishmael, once this whole ordeal is over and we go back to Mephistopheles...
-She turns around.
-**Dante:** …….
-**Dante:** How about we all go get ice cream together?
-**Dante:** You know, the one Don Quixote wanted.
-It won't matter whatever future I bring up with Ishmael now. None of it would reach her.
-So... the most I could offer her now was a hopeful, immediate tomorrow.
-Something a little closer than the future that Ishmael is trying so hard to take back.
-**Ishmael:** Go... back?
-**Ishmael:** What will you do, manager...
-**Ishmael:** ... if I told you that I don't want to go back?
-**Dante:** ... What do you mean?
-**Ishmael:** Once we destroy the heart, and once I squeeze the life out of Ahab with my own two hands...
-**Queequeg:** …….
-**Ishmael:** ... What... would I... go back to? Why would I... go on?
-**Outis:** Is that an official resignation request?
-**Ishmael:** ... No. Forget it.
-**Dante:** …….
-If Ishmael finally gets what she wants...
-What's 'next'? Would there even be anything left?
-Should I... is it right for me to even ask her to continue onto the 'next'?
-
-*— Po walce —*
-
-**Heathcliff:** Oi, your headband...!
-**Heathcliff:** It's all mucked up with blood. Now that's a right terrifyin' look, innit...?
-**Ishmael:** Nothing a quick wash in the water can't fix.
-**Queequeg:** Your headband. Familiar.
-**Queequeg:** Familiar knot. Desperate's Knot.
-**Ishmael:** Queequeg... I survived by hanging onto the ropes you tied to your coffin.
-**Ishmael:** The ropes that you could have held... Instead, I held onto it with my dear life...
-**Queequeg:** That rope...
-**Queequeg:** ... also for you.
-
-#### The Pequod
-
-**Ishmael:** You want me to... bucket out oil from in there?
-**Starbuck:** Yep. It's not as hard as it looks, though.
-**Ishmael:** The cadaver of a Whale hung from a hook and swayed from side to side. Its stench was awful.
-**Starbuck:** The smaller and more nimble you are, the easier it will be.
-**Ishmael:** I'm not that small, though...
-**Stubb:** It's a job for greenhorns anyway! Less talk, more oil-bucketing. Get on with it, will ya?
-**Ishmael:** A Whaler's toil does not end with killing the Whale.
-**Ishmael:** Whalers also had to bucket and carry the inordinate amount of oil from the dead Whale.
-**Ishmael:** I mean... How the hell do I know what's in there...?
-**Stubb:** Well, whaddaya think? Whale oil! It feeds us, it keeps us warm...
-**Ishmael:** Aboard the Pequod was a man named Stubb, the second mate. He was a man of irritable disposition.
-**Ishmael:** I...
-**Ishmael:** I can't. Into that abyss, on nothing but a rope that looks like it'll snap from a slight breeze? I can't...
-**Ishmael:** ... Those words nearly escaped my mouth, when...
-**Queequeg:** …….
-**Ishmael:** What... are you doing?
-**Queequeg:** Your rope. Tie it to my waist.
-**Ishmael:** B-but why?
-**Queequeg:** Tethered like so. Now if you fall, I fall.
-**Queequeg:** You. Me. Together.
-**Ishmael:** Her sentences were stuttering and incomplete. But there was something there that oddly soothed me.
-**Ishmael:** Together...
-**Ishmael:** Someone to catch me if I fell.
-**Ishmael:** Someone to watch over me if I fell.
-**Ishmael:** So I tied one end of the rope to Queequeg's waist, and the other on mine.
-**Ishmael:** Ah... Huh...?
-**Ishmael:** Funny I should mention that.
-**Ishmael:** The rope was too short, too flimsy. It immediately snapped...
-**Ishmael:** And I was sent hurtling down into the lard-filled belly of the Whale.
-**Ishmael:** Kah! Gaah...
-**Ishmael:** What was harder to bear than the entrails, the viscera, the oil, and various other things I didn't want to think about... was the pitch-black darkness.
-**Ishmael:** Mmph! Mmrph!
-**Ishmael:** Whale oil makes a sound as it quivers and reverberates.
-**Ishmael:** The reverberating oil tries to become one with everything it touches.
-**Ishmael:** Some City folk talk about this phenomenon using big words like ultravibro-fusion, oscillation frequency... How such elements are used to produce the resonance tuning forks, their wavelengths and fuel...
-**Ishmael:** But the point is, a Whale's oil covers and devours anyone it comes in contact with.
-**Ishmael:** And when you're devoured by a living Whale's oil, you become a mermaid.
-**Ishmael:** And when you're devoured by a dead Whale's oil, your sense of self slowly scatters, until there is nothing of you left.
-**Ishmael:** ... Ha, ha... Haah...
-**Ishmael:** That's when I...
-**Ishmael:** ... realized how tiny and fragile I was. How insignificant of a thing I was.
-**Ishmael:** Maybe the Whales were just lonely.
-**Ishmael:** And that's why they carried within them the oil that had the power to turn others just like them.
-**Ishmael:** Maybe, people are the same...
-**Ishmael:** Out of loneliness, we want to make something, someone ours. To paint them just like us, to fill them with things that make us.
-**Ishmael:** I don't even know what makes me. How could I possibly paint others like me... if even I don't know what I am?
-**Ishmael:** Maybe I'm shallower than a Whale.
-**Ishmael:** I, who boarded the Pequod just because I wanted to live a life unlike those of others. Just because living a humdrum life was too boring for me...
-**Ishmael:** I...
-**Ishmael:** What do I even want?
-**Ishmael:** In the dark, where the distinction of all things begin to blur...
-**Ishmael:** I saw light.
-**Ishmael:** A ray of light scattered through an opening. I saw a rope drop from there. A rope lowered from the heavens into this dark, lonely abyss.
-**Ishmael:** This rope. I wanted to hold onto this rope and live.
-**Ishmael:** Because it was there, right before me.
-**Queequeg:** Ishmael!
-**Queequeg:** Rope, hold tight!
-**Ishmael:** Ah...
-**Starbuck:** Man... Dying in that oil... Now that would've left nothin' for nobody to remember.
-**Ishmael:** Yeah. Guess I almost died one of the most meaningless deaths in the City...
-**Ishmael:** I was born again that day, maybe.
-**Ishmael:** The rope I held onto that day... was a rope that could never be severed.
-
-#### The Pallid Whale's Right Atrium
-
-**Queequeg:** That rope. It snapped.
-**Ishmael:** No, no. It can... We can make it whole again. We'll tie another knot. As long as we can make it to the heart...
-**Ishmael:** ... you'll be free.
-**Queequeg:** Once we, trapped here...
-**Queequeg:** We had to think one thing. One thing only. To not become Mermaids.
-**Queequeg:** Doubting. Hesitating. And pale begin to grow on skin.
-**Queequeg:** You know. Like Whale oil.
-**Queequeg:** I thought one thing. To meet you again, to go on a new adventure with you, I have to escape. Have to kill the Whale.
-**Queequeg:** But to do that, I had to cut... the rope.
-**Queequeg:** To not become a Mermaid, I think that one thought. I think that one thought again and again. And suddenly...
-**Queequeg:** I, buried you.
-**Queequeg:** The Whale-heart. To kill it...
-**Queequeg:** I put my heart to sleep.
+Ishmael w milczeniu przyglądała się swojemu odbiciu w mętnych falach kwasu, które kołysały się pod łodzią.
+Tak jak wtedy, gdy na Mephistophelesie wpatrywała się w taflę jeziora… trwała bez słowa.
+Jej twarz była tak cicha i pogrążona w sobie… że nie potrafiłem się do niej odezwać.
+W tych mętniejących falach Ishmael…
+…widziała siebie,
+swoją przyszłość, która zatonęła na samym dnie jeziora,
+i przyjaciół, których już nie ma.
+Jak to jest, stracić marzenie?
+Zatopiony w takich myślach, odezwałem się do niej zupełnie naturalnie, jakbym zapadał w sen.
+**Dante:** Ishmael, jak skończymy tę operację i wrócimy…
+Ishmael się odwraca.
+**Dante:** …
+**Dante:** …chodźmy wszyscy razem na lody.
+**Dante:** Na te, na które Don Quixote miała taką ochotę.
+Jakąkolwiek przyszłość bym teraz przywołał, nic by w Ishmael nie poruszyło.
+Dlatego… mogłem jej podsunąć tylko jutro wymyślone na poczekaniu.
+Dzień odrobinę bliższy niż przyszłość, którą Ishmael tak zawzięcie próbuje pochwycić.
+**Ishmael:** Wrócimy… powiada pan.
+**Ishmael:** Kierowniku. A gdybym…
+**Ishmael:** Gdybym powiedziała, że nie wracam, co by pan zrobił?
+**Dante:** …Co masz na myśli?
+**Ishmael:** Kiedy już rozerwiemy serce… i wreszcie zabiję tę gnidę Ahab własnymi rękami…
+**Queequeg:** …
+**Ishmael:** Czy będę miała potem… powód, żeby wracać… żeby żyć?
+**Outis:** Czy to oficjalne wypowiedzenie?
+**Ishmael:** …Nie. Proszę zapomnieć.
+**Dante:** …
+Jeśli Ishmael wreszcie osiągnie to, czego chce,
+czy zostanie jej potem jakieś ‘dalej’?
+Czy mam prawo… żądać od niej tego ‘dalej’?
 
 *— Po walce —*
 
-#### The Pallid Whale's Right Ventricle
+**Heathcliff:** Ej, twoja opaska…!
+**Heathcliff:** Cała uwalana krwią. Jak z jakiegoś horroru…
+**Ishmael:** Spłuczę wodą i od razu zejdzie.
+**Queequeg:** Twoja opaska. Znajoma.
+**Queequeg:** Znajomy węzeł. Węzeł Rozpaczy.
+**Ishmael:** Queequeg, ja… przeżyłam, trzymając się liny przywiązanej do twojej trumny.
+**Ishmael:** Tej liny, której może ty mogłaś się chwycić… uczepiłam się jej z całych sił…
+**Queequeg:** Ta lina…
+**Queequeg:** Była też. Dla ciebie.
 
-**Outis:** So this is the second atrium the Captain mentioned...
-**Dante:** It's the center of the heart once we get past here, huh...
-Queequeg approached me.
-**Queequeg:** Your name, I know. They call you Dante.
-**Dante:** Yeah. That's my name. They call me Dante...
-**Queequeg:** Your words. I can't hear. Like Whale voices, like Mermaid voices.
-**Queequeg:** You bring back dead crew.
-**Dante:** ... Well, I guess that's all I do...
-**Queequeg:** But not just body-death.
-**Queequeg:** Heart-death, too.
-**Dante:** ... Heart?
-I couldn't help but be confused by what Queequeg said.
-Unless she's talking about an actual heart... I never had any powers like that. No one ever told me that I did, either.
-**Queequeg:** You don't make them lose way.
-**Queequeg:** Their way. Where they really want to go.
-**Queequeg:** You tell them. With your clock sound.
-**Dante:** …….
-**Queequeg:** Dante. Something I wish.
-**Queequeg:** I want... Ishmael to...
-**Queequeg:** ... find her way.
+#### Pequod
+
+**Ishmael:** Mam wejść do środka… i wynosić stamtąd tran?
+**Starbuck:** Tak, to nie takie trudne, jak się wydaje.
+**Ishmael:** Na haku kołysało się truchło wieloryba, które okropnie cuchnęło.
+**Starbuck:** Im ktoś drobniejszy i zwinniejszy, tym łatwiej mu idzie.
+**Ishmael:** Ja nie jestem aż taka drobna…
+**Stubb:** Takie roboty zawsze odwalają nowicjusze! Mniej gadania, więcej roboty, właź!
+**Ishmael:** Złowienie wieloryba wcale nie kończyło pracy.
+**Ishmael:** Do zadań wielorybnika należało też wybieranie i przenoszenie ogromnych ilości tranu z jego wnętrza.
+**Ishmael:** Ale… skąd mam wiedzieć, co tam w środku jest…?
+**Stubb:** Ech, ciężko z tobą. Tran, a co ma być! Dzięki niemu mamy ciepło i pełne brzuchy!
+**Ishmael:** Marynarz imieniem Stubb był drugim oficerem i niemal zawsze chodził rozdrażniony.
+**Ishmael:** Ja…
+**Ishmael:** Nie wejdę tam, w tę bezdenną otchłań, mając tylko linkę, którą przetnie jedno muśnięcie ostrza…
+**Ishmael:** Te słowa miałam już na końcu języka, gdy…
+**Queequeg:** …
+**Ishmael:** Co ty… robisz?
+**Queequeg:** Przywiąż. Twoją linę. Do mojego pasa.
+**Ishmael:** Cz… czemu?
+**Queequeg:** Jak tak przywiążesz. Jak spadniesz. Ja też spadnę.
+**Queequeg:** Jedno ciało. Żebyśmy były.
+**Ishmael:** Te niezdarne zdania, w których tyle brakowało, dziwnie mnie uspokoiły.
+**Ishmael:** Jedno ciało, czyli…
+**Ishmael:** …że jest ktoś, kto mnie złapie, gdy spadnę, a zarazem,
+**Ishmael:** ktoś, kto będzie patrzył, jak spadam.
+**Ishmael:** I tak jeden koniec liny był przywiązany do pasa Queequeg, a drugi do mnie.
+**Ishmael:** Co… co…?
+**Ishmael:** Ledwo to pomyślałam, a tu taki numer, aż trudno uwierzyć.
+**Ishmael:** Lina była za krótka i jak na złość pękła…
+**Ishmael:** …a ja runęłam w trzewia tej jamy pełnej tranu.
+**Ishmael:** Khe… khaa…
+**Ishmael:** Trudniejsza do zniesienia niż wszelkie wnętrzności, organy, tran i resztki była ciemność, w której nie widziałam nic.
+**Ishmael:** Mmf, mmf!
+**Ishmael:** Wielorybi tran drga, dudni i wydaje dźwięki.
+**Ishmael:** Mówi się, że drgający tran próbuje ze wszystkim złączyć się w jedno.
+**Ishmael:** Niektórzy mówią o tym niezrozumiałym miejskim żargonem: wiązanie ultradrgań, częstotliwość, kamertony rezonansowe, które się z tego robi, ich fale i paliwo…
+**Ishmael:** Koniec końców tran, który wypełnia wieloryba, przywłaszcza sobie wszystko i wszystko oblepia.
+**Ishmael:** Kogo oblepi tran żywego wieloryba, ten staje się syreną tego wieloryba.
+**Ishmael:** A kto wpadnie w tran martwego wieloryba, większego od niego, ten podobno blaknie, powoli się rozpuszcza i rozpływa.
+**Ishmael:** …Ha, ha… haa…
+**Ishmael:** Wtedy…
+**Ishmael:** …zrozumiałam, jaka jestem mała, krucha i nic nieznacząca.
+**Ishmael:** Może wieloryby po prostu były samotne.
+**Ishmael:** I dlatego noszą w sobie tran, który zmienia wszystko w coś takiego jak one.
+**Ishmael:** Może ludzie też…
+**Ishmael:** …z samotności próbują jakoś pomalować i wypełnić sobą coś, kogoś…
+**Ishmael:** A ja nawet nie wiem, czym jestem wypełniona. Jak miałabym kogokolwiek sobą malować i wypełniać…
+**Ishmael:** Chyba jestem jeszcze bardziej wyblakła niż wieloryb.
+**Ishmael:** Ja, która weszłam na pokład tylko dlatego, że chciałam żyć inaczej niż inni, bo znudziło mi się byle jakie życie…
+**Ishmael:** Ja.
+**Ishmael:** Czego ja właściwie chcę?
+**Ishmael:** W ciemności, w której wszystko blaknie…
+**Ishmael:** Wtedy zobaczyłam światło.
+**Ishmael:** W szczelinie, przez którą się sączyło, zobaczyłam linę, jakby spuszczoną z nieba.
+**Ishmael:** Chociaż tej liny. Chociaż tej liny przed oczami chciałam się chwycić własnymi rękami i przeżyć.
+**Ishmael:** Bo była wyraźna. Tuż przede mną.
+**Queequeg:** Ishmael.
+**Queequeg:** Lina, trzymaj mocno!
+**Ishmael:** Ach…
+**Starbuck:** Uff… Gdybyś tak zginęła, cała w tranie… to byłaby śmierć, po której nie zostałby nawet ślad.
+**Ishmael:** Jedna z najbardziej bezsensownych śmierci w Mieście…
+**Ishmael:** Może tamtego dnia narodziłam się na nowo.
+**Ishmael:** Tak, lina, której się wtedy chwyciłam… nigdy nie może pęknąć.
+
+#### Prawy przedsionek Bladego Wieloryba
+
+**Queequeg:** Lina. Pękła.
+**Ishmael:** Nie, można ją… znowu połączyć. Znowu spleść. Jeśli tylko dotrzemy do serca…
+**Ishmael:** …odzyskasz wolność.
+**Queequeg:** Jak nas tu uwięziło.
+**Queequeg:** Jedną myśl. Trzeba było mieć. Żeby nie zostać syreną.
+**Queequeg:** Jak wątpisz. Jak się wahasz. Ciało bieleje.
+**Queequeg:** Wiesz? Tran.
+**Queequeg:** Żeby znów cię spotkać i ruszyć na nową przygodę, trzeba stąd wyjść. Trzeba zabić to coś.
+**Queequeg:** A żeby to zrobić. Trzeba przeciąć. Linę.
+**Queequeg:** Żeby nie zostać syreną, myślałam tylko to jedno. W kółko. I w pewnej chwili…
+**Queequeg:** Pogrzebałam. Ciebie.
+**Queequeg:** Serce tego czegoś. Żeby zabić… moje serce…
+**Queequeg:** Uśpiłam swoje serce.
 
 *— Po walce —*
 
-**Dante:** Whew, we just need to get past that Abnormality. Then we can get to cutting the Whale's arteries.
-**Gregor:** Looks like we can cross that sinew-like bridge over there.
-Queequeg suddenly steps in between us and the bridge.
-**Ryōshū:** H.W. What are you doing?
-**Queequeg:** The bridge. Made of flimsy veins.
-**Ryōshū:** This way. Original plan.
-**Queequeg:** This looks like the way, but no. Not the way. Once one person cross, bridge snap under next.
-**Dante:** What...?
-Outis was the first to put the pieces together.
-**Outis:** I get it. You already knew that this path was going to snap. Despite that, you have led us here. That means...
-**Outis:** You were going to cross this bridge, and drop all of us behind you.
-**Heathcliff:** ... Blimey. What'd I say? There was something iffy about this plan! Oi, is this that loony Captain's orders?
-**Queequeg:** ... She said... sacrifice, necessary.
-**Queequeg:** Can't go forward unless someone falls.
-**Queequeg:** I wanted to escape. I wanted to escape with Pequod crew.
-**Heathcliff:** And we were just acceptable losses on the way, huh? Just like that?
-**Queequeg:** Yes.
-**Ishmael:** Then why... did you change your mind?
-**Queequeg:** Want to know, now.
-**Ishmael:** Know... what?
-**Queequeg:** My way. My path.
+#### Prawa komora Bladego Wieloryba
+
+**Outis:** To ta druga komora, o której mówiła kapitan…
+**Dante:** Mówiła, że jak ją miniemy, dotrzemy do samego środka serca…
+Queequeg podeszła do mnie.
+**Queequeg:** Twoje imię. Znam. Wołają cię Dante.
+**Dante:** Tak, nazywam się Dante…
+**Queequeg:** Twoich słów. Nie słyszę. Jak mowa wielorybów, syren.
+**Queequeg:** Ty wskrzeszasz. Marynarzy.
+**Dante:** No… w sumie tylko to umiem…
+**Queequeg:** Nie tylko ciało.
+**Queequeg:** Wskrzeszasz. Nawet serce.
+**Dante:** …Serce?
+Słowa Queequeg zbiły mnie z tropu.
+Nie miałem przecież żadnej tak wyrafinowanej umiejętności, nikt mi też o niczym takim nie wspominał.
+**Queequeg:** Nie dajesz im zabłądzić.
+**Queequeg:** Ich kierunek. Dokąd naprawdę chcą iść.
+**Queequeg:** Mówisz im. Tykaniem zegara.
+**Dante:** …
+**Queequeg:** Mam życzenie. Dante.
+**Queequeg:** Żeby Ishmael… już więcej.
+**Queequeg:** Nie dryfowała. Tego bym chciała.
 
 *— Po walce —*
 
-#### The Pequod
+**Dante:** Teraz tylko rozprawić się z tą Anomalią i przeciąć tętnicę…
+**Gregor:** Wystarczy przejść po tym moście, co wygląda jak upleciony ze ścięgien.
+Nagle Queequeg zastąpiła nam drogę.
+**Ryōshū:** E.j. Co robisz?
+**Queequeg:** Tutaj podłoże. Z cienkich żyłek.
+**Ryōshū:** Trzeba. Tędy. Taki był plan.
+**Queequeg:** Wygląda jak droga. Ale nie droga. Jeden przejdzie. Pod następnym się zawali.
+**Dante:** …Co?
+Pierwsza połapała się w sytuacji Outis.
+**Outis:** Już rozumiem. Wiedziałaś, że się zawali, a mimo to poprowadziłaś nas wszystkich tędy…
+**Outis:** …bo chciałaś przejść sama, a nas, idących za tobą, zrzucić w przepaść.
+**Heathcliff:** …No jasne. Mówiłem, że coś tu śmierdzi? Ej, to ta szurnięta kapitan ci kazała?
+**Queequeg:** …Ofiara. Potrzebna. Tak powiedziała.
+**Queequeg:** Że tu nie da się iść dalej. Dopóki ktoś nie spadnie.
+**Queequeg:** Chciałam wyjść. Razem. Z marynarzami Pequoda.
+**Heathcliff:** I tak po prostu łyknęłaś ten rozkaz?
+**Queequeg:** Tak.
+**Ishmael:** To czemu… zmieniłaś zdanie?
+**Queequeg:** Bo zachciałam wiedzieć. Ja też.
+**Ishmael:** Co…?
+**Queequeg:** Dokąd. Ja chcę płynąć.
 
-**Pip:** He got bit, trying to save Pip. The Whale bit him when he tried to save Pip, he...
-**Starbuck:** Shit, why'd that oil barrel have to fall on our oarsman...?
-**Starbuck:** None of it made sense from the start, making that kid row as a replacement...!
-**Pip:** Captain, please tell Pip. Is Stubb going to die?
-**Ahab:** …….
-**Ahab:** What did I say?
-**Ahab:** As long as you are my crew! None of you! Shall die without my explicit permission.
-**Ahab:** And I don't remember giving any of you permission to die just yet.
-**Stubb:** B-but... I... What will happen to...
-**Ahab:** The Pequod is on the brink of reaching the Pallid Whale of hatred! All we need is a good compass that'll lead us to it.
-**Ahab:** This Mermaid before us will serve that role better than anything.
-**Stubb:** B-but, Captain, I... am not... a Mermaid...
+*— Po walce —*
+
+#### Pequod
+
+**Pip:** Chciał ratować Pipa i wieloryb go ugryzł. Chciał ratować Pipa i wieloryb…
+**Starbuck:** Cholera, czemu wioślarz musiał się nagle wykąpać w tym przeklętym tranie…
+**Starbuck:** Od początku to było bez sensu, sadzać tego smarkacza na zastępstwo.
+**Pip:** Pani kapitan, niech pani powie Pipowi, czy Stubb teraz umrze?
+**Ahab:** …
+**Ahab:** Mówiłam już.
+**Ahab:** Na moim statku! Bez mojego pozwolenia! Nikt nie zamknie oczu.
+**Ahab:** A ja jeszcze nikomu z was nie pozwoliłam umrzeć.
+**Stubb:** T-to co… ze mną… teraz…
+**Ahab:** Pequod jest już o krok od Bladego Wieloryba nienawiści! Trzeba nam teraz tylko właściwego kompasu.
+**Ahab:** A syrena, którą mamy przed oczami, sprawi się jako kompas wyśmienicie.
+**Stubb:** C-co pani… mówi… Ja nie jestem syreną, pani kapitan…
 **Starbuck:** …!
-**Ahab:** Whatever that Whale devoured will eventually turn into a Pallid Mermaid. You must know that.
-**Ahab:** Incarcerate this Mermaid in the large cistern down by the holds. Its instinct will drive it toward the Whale of hatred.
-**Ishmael:** …….
-**Stubb:** Captain... Captain... Please, no...!
-**Ahab:** Starbuck, send down a skiff.
-**Ishmael:** ... What? Now?
-**Starbuck:** ... Aye.
-**Ishmael:** A few moments later, I heard a splash of water. All hands of the ship emerged from their stations and gathered around Ahab.
-**Ishmael:** And Ahab... thundered.
-**Ahab:** Ooh! I hear him! Listen well, for it is Stubb who speaks! Heed his voice!
+**Ahab:** Chyba wiesz, że wszystko, co pożre ten wieloryb, prędzej czy później staje się białą syreną.
+**Ahab:** Zamknąć syrenę w wielkim zbiorniku w ładowni. Instynkt każe jej płynąć tylko tam, gdzie czeka wieloryb nienawiści i odrazy.
+**Ishmael:** …
+**Stubb:** Pani kapitan… pani kapitan… błagam…
+**Ahab:** Starbuck, spuść na wodę szalupę.
+**Ishmael:** …Tak nagle?
+**Starbuck:** …Tak jest.
+**Ishmael:** Po chwili usłyszałam plusk, a tymczasem cała załoga wyległa na pokład i otoczyła Ahab.
+**Ishmael:** A Ahab… zagrzmiała.
+**Ahab:** Ooo! Skądś dobiega głos! To Stubb, to głos Stubba!
 **Pip:** …?
-**Ishmael:** What the hell is she...
-**Ahab:** All of you! Listen well! The voice of the great sailor Stubb echoes from across that Lake! The great sailor Stubb who so willingly threw his life in danger for the hunt of the Whale!
-**Stubb:** ... I... the great...
-**Ahab:** In our urgency, we had no time to bring him back aboard!
-**Ahab:** Yet he lives! He did not die! Though he is overboard, floating on the Lake after this fateful battle, he will soon find safety aboard the skiff I have lowered for him!
-**Ahab:** He shouts! Oh yes, he bellows for our victory! And he bellows that we must go on, sail forth to victory!
-**Ishmael:** What kind of insanity is...
-**Queequeg:** ... We. Sail forth.
-**Ishmael:** ... Queequeg?
-**Ahab:** This voyage will soon meet its victorious end. Then I shall sail to the nearest port!
-**Ahab:** And there he shall await us, the great Stubb! With a profound smile he shall greet us.
-**Ahab:** He will be rightly rewarded. And of course, we will all share tales of this long voyage over many sleepless nights!
-**Stubb:** With... a profound... smile... I...
-**Ahab:** And there you shall all be as well! We will buy rounds upon rounds of drinks for everyone in the tavern in Stubb's name!
-**Ahab:** Once! This voyage is over! EVERYTHING! WILL! COME TO BE!
-**Starbuck:** ... Once this voyage is over.
-**Queequeg:** Once this voyage... Over.
-**Stubb:** Once... this voyage... is over...
-**Stubb:** The Whale of Hatred... is finally... in our sights...
-**Stubb:** You'll kill it, right...? Captain...
-**Ahab:** Let us answer his calling! We will kill the Whale of Hatred... WE WILL KILL THE PALLID WHALE!
-**Ahab:** All aboard, men! All aboard for the hunt for the evil...!
-**Ahab:** All aboard on this voyage to hunt the fount of all evils of the world, of the City, the hateful evil that pushes you all to the brink of death!
-**Ahab:** All of your struggles, all of your injustices, all of your pains and losses... that very evil sprang forth from that very Whale...
-**Ahab:** So we'll kill it! We'll kill it and watch as the new dawn breaks upon a world that has been mended!
-**Queequeg:** ... Aye!
-**Ahab:** SHOUT! BELLOW!
-**Starbuck:** Aye, Captain...!
-**Pip:** Ehehehe, goodbye! Stubb!! Let's meet again! Again, and again!
-**Stubb:** ... Aye!!!
-**Ishmael:** Yeah. It'll all be over when we kill the Pallid Whale.
-**Ishmael:** When we kill the Whale of all evils...
+**Ishmael:** Co ona wygaduje…
+**Ahab:** Wszyscy! Słuchajcie uważnie! Głos wielkiego marynarza Stubba, który ochoczo oddał życie, by zabić tego wieloryba, niesie się gdzieś po jeziorze!
+**Stubb:** …Ja… wielki…
+**Ahab:** Rejs nie pozwala zwlekać, nie mogliśmy wziąć go z powrotem na pokład!
+**Ahab:** Ale on nie zginął! Choć po śmiertelnych zmaganiach nie zdołał wrócić na statek i kołysze się teraz na falach, wkrótce dopłynie w bezpieczne miejsce szalupą, którą dla niego spuściłam!
+**Ahab:** On woła! Woła z całych sił o nasze zwycięstwo! Jego głos każe nam płynąć naprzód!
+**Ishmael:** Co to za obłąkane brednie…
+**Queequeg:** …Płyniemy naprzód. My.
+**Ishmael:** …Queequeg?
+**Ahab:** Szczęśliwie zakończę ten rejs i najpierw zawinę do najbliższego portu!
+**Ahab:** Tam będzie czekał! Stubb! Powita nas z uśmiechem szczęścia na twarzy.
+**Ahab:** Wynagrodzę go, jak na to zasłużył. I całą długą noc będziemy opowiadać o naszym nieustępliwym rejsie!
+**Stubb:** Ja… szczęśliwy…
+**Ahab:** I wy tam będziecie! Wy wszyscy! Tej nocy w imię Stubba postawimy kolejkę całej tawernie!
+**Ahab:** Kiedy ten rejs się skończy! Wszystko! Się spełni!
+**Starbuck:** …Kiedy tylko ten rejs się skończy.
+**Queequeg:** Ten rejs. Kiedy się skończy.
+**Stubb:** Kiedy… rejs się… skończy…
+**Stubb:** Wieloryb nienawiści… wreszcie… przed nami…
+**Stubb:** Zabijemy go, prawda, pani kapitan…?
+**Ahab:** Odpowiedzmy na jego wołanie! Zabijemy… Bladego Wieloryba nienawiści!
+**Ahab:** Wszyscy, do dzieła! Zło, które od zawsze nosił w sobie świat i Miasto…
+**Ahab:** …nienawistne zło, które pcha was w objęcia śmierci, zgładzimy wspólnymi siłami!
+**Ahab:** Wszelka niedola, wszelka niesprawiedliwość, każde rozstanie to dzieło zła, które snuje ten wieloryb…
+**Ahab:** Zabijemy go i zobaczymy, jak wszystko wraca na swoje miejsce!
+**Queequeg:** …Tak jest!
+**Ahab:** Krzyczcie! Wołajcie!
+**Starbuck:** Tak jest! Pani kapitan…!
+**Pip:** Hi, hi, hi, żegnaj! Stubb!! Do zobaczenia! Jeszcze, jeszcze raz!
+**Stubb:** …Tak jest!!!
+**Ishmael:** Tak, wystarczy zabić Bladego Wieloryba i wreszcie wszystko się skończy.
+**Ishmael:** Wystarczy zabić tego wieloryba wszelkiego zła…
 
-#### The Pallid Whale's Right Ventricle
+#### Prawa komora Bladego Wieloryba
 
-**Dante:** So all along, we've not only...
-**Dante:** ... been trapped inside the Whale, but also in her palms, all along...
-
-*— Po walce —*
-
-Ahab's commands led us straight to her singular goal, the heart.
-**Dante:** We've all been played by the Captain... From the moment we met her...
-As the Pequod's Crew...
-Sailing for nothing, no one, but Ahab herself.
-**Heathcliff:** Clockhead. You see it too, don't you?
-Captain Ahab has the uncanny ability to effortlessly delve deep into one's heart, to fish out their deepest wishes.
-Those hidden, yet desperate wishes.
-Everyone bites onto that bait. Getting dragged deeper and deeper into the abyss.
-**Heathcliff:** Bite the bait and sink with the Captain, snared by those sweet words and the tantalizing hope that she dangles right in front of you. Not even knowing that you're slowly suffocating.
-**Heathcliff:** It's your job, clockhead. Fish her back up. The lass is sinking.
-**Queequeg** (*Pequod Town*): Broke it. Captain's orders.
-**Queequeg:** Broke Captain's orders. Can't see sunset again.
-**Ishmael:** No, you can. You'll see the sunset again. As long as you sail your own path...
-**Ishmael:** Because we'll get to the heart. No matter what.
-**Ishmael:** Ah...!
-**Ishmael:** Can you hear that? The distant beating of the heart.
-**Queequeg:** The heart, beating...
-**Dante:** It'll take us some time... But let's pay close attention to the heartbeat and feel our way there.
+**Dante:** My przez cały czas…
+**Dante:** …byliśmy nie tylko we wnętrzu wieloryba, ale gdzieś jeszcze głębiej…
 
 *— Po walce —*
 
-#### Rendezvous Area Before the Heart
-
-**Sinclair:** Finally, once this is over... We can get out of here.
-**Ishmael:** Tsk... is that an Abnormality?
-Something twitched before us. An entity skewered by numerous fluorescent bars.
-**Ishmael:** … Get out of my way.
-**Dante:** Watch out, it's charging!
-Perhaps it felt threatened when Ishmael grabbed her harpoon. It leaped out of the Lake and began rushing toward us.
+Wiedzeni rozkazami Ahab, skupiliśmy się na jednym celu: dotrzeć do serca.
+**Dante:** Od samego początku wszyscy byliśmy w garści kapitan…
+Wcieleni w załogę Pequoda…
+…płynęliśmy w rejsie wyłącznie dla Ahab.
+**Heathcliff:** Zegar. Ty też to widzisz?
+Kapitan Ahab szybciej niż ktokolwiek dostrzega to, co drugi człowiek skrywa najgłębiej.
+Kształt pragnień ukrytych, a przecież żarliwych.
+Każdy chwyta tę lśniącą, pachnącą przynętę i leci na łeb na szyję pod wodę.
+**Heathcliff:** Idzie na dno i zdycha. Dusi się słodkimi słówkami i nadzieją, nawet nie wiedząc, że zdycha. Powoli.
+**Heathcliff:** Zegarowy Łbie. Twoja robota: wyłowić ją, zanim pójdzie na dno.
+**Queequeg** (*Pequod Town*): Złamałam. Rozkaz Kapitan.
+**Queequeg:** Zachodu słońca. Nie zobaczę. Jak złamię rozkaz.
+**Ishmael:** Nie, zobaczysz. Jeśli tylko popłyniesz tam, dokąd chcesz…
+**Ishmael:** Bo cokolwiek się stanie, dotrzemy do serca.
+**Ishmael:** Ach…!
+**Ishmael:** Słyszycie? Gdzieś niedaleko dudni bicie serca.
+**Queequeg:** Bicie serca…
+**Dante:** Trochę to potrwa… ale trzeba szukać drogi, kierując się biciem serca.
 
 *— Po walce —*
 
-#### Thumping of the Heart
+#### Miejsce zbiórki przed sercem
 
-**Ahab:** Oh, you are doing much better than I expected.
-**Gregor:** Hey, you... Don't tell me you've just been twiddling your thumbs, watching us fight?
-**Ahab:** I would have just gotten in your way.
-It appeared that Ahab lost most of her crew on her way here.
-**Queequeg:** …….
-**Queequeg:** Rest of crew not here. Only five now. Why?
-**Ahab:** You dare question me now, eh? Your present company must've rubbed off on you.
-**Ahab:** I have enough men left. The rest were... disposable. They must have left you quite the impression, Queequeg.
-**Queequeg:** Say it. Why.
-**Ahab:** Before I do... Queequeg, where's your greeting for your Captain? For your surviving compatriots?
-**Ahab:** Especially when... the heart presents itself before us! We are THIS close to killing the Whale!
-**Pip:** Pip hates Mermaids!!! W-want to! Now! Want to get out of here!!!
-**Pip:** But the pale keeps trying to eat Pip. This. Ugh, ughh. It won't come off.
-**Ahab:** The Pallidification is progressing, the closer we get to the heart. It is starting to get rather... bothersome.
-The Pallidification effect was intensifying, indeed.
-**Ahab:** But you. All of you are somehow completely unaffected.
-**Ahab:** And... this ticking sound! It has been getting on my nerves!
-Ahab strode toward me.
-**Ahab:** Tell me. What will I find in your clock-head?
+**Sinclair:** Nareszcie… będziemy mogli stąd wyjść.
+**Dante:** Ahab jeszcze nie dotarła…?
+**Ishmael:** Tsk… Anomalia?
+Tak jak powiedziała Ishmael, przed nami drgało coś przebite na wylot fluorescencyjnymi prętami.
+**Ishmael:** …Z drogi.
+**Dante:** Szarżuje!
+Może sprowokowało go to, że Ishmael poprawiła chwyt na harpunie, dość że skoczyło na nas, jakby wyskakiwało z jeziora.
+
+*— Po walce —*
+
+#### Tam, skąd dobiega bicie serca
+
+**Ahab:** Walczycie lepiej, niż się spodziewałam.
+**Gregor:** Ej… nie mów, że stałaś z tyłu i tylko patrzyłaś, jak walczymy?
+**Ahab:** Gdybym się wtrąciła, tylko bym wam zawadzała.
+Za Ahab zostało wyraźnie mniej marynarzy.
+**Queequeg:** …
+**Queequeg:** Nie widzę. Reszty marynarzy. Tylko pięciu. Czemu?
+**Ahab:** Proszę, zaczęłaś mnie wypytywać. To pewnie ich wpływ.
+**Ahab:** Potrzebną liczbę głów zachowałam. Resztę można było przerzedzić, zanim tu dotarliśmy. Widać ich podszepty i tu cię dosięgły.
+**Queequeg:** Mów. Dlaczego.
+**Ahab:** Czy zamiast tego… nie powinnaś raczej powitać… ocalałej kapitan i marynarzy, Queequeg?
+**Ahab:** Serce… serce, przez które zabijemy tego wieloryba! Mamy je tuż przed oczami!
+**Pip:** Pip nie chce syren!!! Szyb… szybko, szybko!! Pip chce stąd wyjść!!!
+**Pip:** Ale Pip ciągle bieleje. To… ech, ech. Nie schodzi.
+**Ahab:** Zblaknięcie… postępuje… coraz bardziej, teraz naprawdę zaczyna przeszkadzać. Im bliżej… serca.
+Zblaknięcie najwyraźniej się u nich nasilało.
+**Ahab:** Ale wy od samego początku ani trochę się nie zmieniacie.
+**Ahab:** I… ten dźwięk, który drażni mnie od początku!
+Ahab podeszła do mnie wielkimi krokami.
+**Ahab:** Mów, co siedzi w tym łbie. Co to jest?
 **Dante:** …!
-Ahab looks into my head.
-And I, in turn, raise my head to return the gaze.
-**Dante:** This is...!
-Ahab's journey through the pancreas plays right before my eyes.
-**Hanging Villager** (*Pequod Town*): Cap'n... You said... you won't let me be... a Mermaid...
-**Ahab:** Well, then... this was not the right method indeed.
-**Despairing Villager** (*Pequod Town*): Huh...? No...! Don't cut that! Everyone behind you will...!
-**Pip:** Captain! That was Pip! Pip cut the vein!
-**Ahab:** Wonderful! Imagine how overjoyed Stubb would be, were he to witness your exploits!
-**Pip:** Think he's watching over Pip? Can we kill the hateful Whale?! Heheh! Ahahahaha!
-**Falling Villager** (*Pequod Town*): Huh... Huuh? Aaaaaahhhh!
-**Shocked Villager** (*Pequod Town*): C-Captain... What did you just...?
-**Ahab:** I kicked the lad in there. Looks like that wasn't the right path.
-**Ahab:** You dare beg for your life?
-**Hesitating Villager** (*Pequod Town*): C-Captain. That's not it. It's...
-**Ahab:** With every moment, every second we waste, the end of days grows near! Every beating of that Pallid Whale's heart is a bell tolling for the end of the world!
-**Ahab:** We can stop the apocalypse with our own two hands! Yet you kneel here and dare to grovel for your life?!
-**Ahab:** You mean to make your crew's sacrifices to have been for naught?! Unbelievable!
-**Hesitating Villager:** N-no, Captain...
-**Hesitating Villager:** I can die, for this cause I will...!
-**Ahab:** Nay, not death! I have never, and will never order my men to their deaths.
-**Ahab:** I send them to greatness, not death.
+Ahab zagląda w głąb mojej głowy.
+Ja też podnoszę głowę i patrzę jej w oczy.
+**Dante:** To…
+W tej chwili przed oczami nas wszystkich rozpościerają się drogi przez trzustkę, które przebyła Ahab.
+**Uczepiony mieszkaniec** (*Pequod Town*): Pani kapitan… Mówiła pani, że nie zostanę syreną…
+**Ahab:** Jednak… i ten sposób zawiódł.
+**Zrozpaczony mieszkaniec** (*Pequod Town*): Co…? Nie…! Jak to przetniesz, wszyscy marynarze z tyłu…!
+**Pip:** Pani kapitan! To Pip! Pip przeciął tę żyłę!
+**Ahab:** Wspaniale! Jakże by się ucieszył Stubb, gdyby to wiedział!
+**Pip:** Czy on patrzy na Pipa? Zabijemy wieloryba nienawiści?! He, he, ha, ha, ha!
+**Spadający mieszkaniec** (*Pequod Town*): Co… co? Aaaaaa!
+**Wstrząśnięty mieszkaniec** (*Pequod Town*): P-pani kapitan… Co pani zrobiła…
+**Ahab:** Wepchnęłam tego marynarza kopniakiem. Prawa odnoga to nie ta.
+**Ahab:** Zamierzasz tak żebrać o życie?
+**Wahający się mieszkaniec** (*Pequod Town*): Pa… pani kapitan… to nie tak…
+**Ahab:** Póki żyje ten blady wieloryb zła, świat nawet w tej chwili zbliża się coraz bardziej do końca!
+**Ahab:** Możemy go zniszczyć własnymi rękami, a ty to porzucasz i żebrzesz o życie?!
+**Ahab:** Ofiara wszystkich marynarzy, którzy dotąd padli, pójdzie na marne, na litość!
+**Wahający się mieszkaniec:** N-nie, pani kapitan…
+**Wahający się mieszkaniec:** Jestem gotów umrzeć…!
+**Ahab:** Nie umrzeć! Nigdy nie kazałam marynarzom umierać.
+**Ahab:** Macie nie umierać, tylko stać się wielcy.
 
 *— Po walce —*
 
-#### Rendezvous Area Before the Heart
+#### Miejsce zbiórki przed sercem
 
-**Ahab:** Your head... What an odd power it has. Just like the peculiarities of each Whale.
-**Queequeg:** ... Pequod crew sank. Right before heart.
-**Queequeg:** Because of you.
-It was a mistake to expect even a hint of surprise or shame from the Captain...
-... when it was revealed that she'd sent her crew to their deaths.
-**Ahab:** Hahahaha!
-**Ahab:** Yes, you can say that. You may indeed claim that I have sacrificed my crew.
-**Ahab:** By now they must be wandering the Whale's guts, transformed into Mermaids. Lucky ones probably turned to sludge in acid.
-**Gregor:** But why...
-**Ahab:** I know this heart better than anything else in the world. I know it better than my own body. The pancreas we have journeyed through is an endlessly winding maze! And if our limbs were to be melted off, we'd have no means of recovering them as you do.
-**Ahab:** I had to calculate the ideal path to the heart, losses be damned. I see no injustice committed in my pursuit of practicality.
-**Ahab:** I even encouraged and reminded them of their pride and greatness as they drew their last breaths.
-**Ahab:** When it could not be helped, I made sure that they perished before fear overwhelmed them.
-**Ahab:** My crew and I are one, bound by oath! The promise that we will hunt the Pallid Whale, whatever it takes!
-**Ahab:** Are we not, Ishmael?! Now, we shall...
-**Ishmael:** ... Sail... to the heart?
-**Ahab:** Quite! Yet we need one last piece of the puzzle before we set sail.
-Ahab turns to face me again, glaring at me with her burning eyes.
-**Ahab:** That shard of the Bough.
-**Dante:** What are you...
-**Ahab:** I, Captain Ahab, cannot be deceived! That thing in your clock-head... is a piece of that Golden Bough, is it not? It is that Golden thing that counteracts the Pallidification effects! Am I wrong in assuming that this is how you and your crew have remained untouched by its effects?!
-**Ahab:** Soon, our final battle for everything that we hold dear will commence. And for victory, I shall spare no quarter.
-**Ahab:** No one knows what will happen here, at the heart of the Whale from which all evils of the City, the world, spout.
-**Ahab:** And is it not patently clear that you are the only one inexperienced in combat?
-**Ahab:** What if you were to perish...? What fate shall befall your crew?
-**Ahab:** What fate shall befall your crew, should you meet a pathetic end without having destroyed the Whale's heart!
-**Dante:** That's...
-**Ahab:** Everyone here, including your crew and mine, will turn into Mermaids within hours.
-**Dante:** So... what the hell do you want me to do?
-**Ahab:** Hand it over. That golden shard in your head.
-**Ahab:** And I swear by my name that I will personally see to it that everyone trapped within this Whale safely makes it to the world outside.
-**Starbuck:** Captain ain't wrong, you know...
-**Dante:** Huh. I guess that makes... some sense.
-**Ahab:** It takes but a single sacrifice... to ensure that everyone survives. Down to every single crew.
-**Don Quixote:** I... I detest that. I shall not relinquish Manager Esquire's head to thee...!
-**Ahab:** Then what? Fail to destroy its heart and let us all be Mermaids together? Is that how you wish your tale to end?
-**Don Quixote:** That's...
-**Ahab:** My friends. Is there not something out there, past this Pallid Whale's flesh, that awaits your return?
-**Ahab:** Laying your lives down just to save the life of some useless clock cannot possibly be your dream.
-**Ahab:** You must have something that drives you! A desire, a goal, a mission that you must see to its end once you escape this Whale!!!
-Captain Ahab cuts through our hearts, cracking them little by little, and nests in there.
-Even the Sinners may have been moved by her speech, even for a brief moment.
-And that brief moment is all it takes for that thought to spread through the heart as water freezes between the cracks of a rock.
-That's what she's always done, I'm sure.
-And all of a sudden, when everything reaches a crescendo... it will shatter.
-Ishmael. Her crew. This is what Ahab had done to them...
-**Dante:** Tell her what I'm about to say, Faust.
-**Faust:** Understood.
-**Dante:** You're not going to be responsible for the Sinners.
-**Dante:** And no one knows what'll happen to the Sinners if my head is crushed.
-**Dante:** I'm not going to let the doubts you cast chart our futures.
-**Dante:** Because I am their Manager.
-**Heathcliff:** Ooh…
-**Ahab:** Hmph, predictable. Pleading for your life now, are you?
-**Dante:** Besides... I don't want to die.
-**Faust:** …….
-Sacrifice. A gilded name given to death so that it won't feel as hollow when it claims us.
-I've seen the Sinners die a thousand deaths. And I've shared that very same pain that killed them countless times.
-I've felt the weight of their every death... so I can't bring myself to wrap them up in a pretty box labeled 'sacrifice'.
-Instead, I endure. Endlessly.
-What gives our collective struggle significance, what gives our suffering meaning... is us. We share the weight and convey our own meanings to our battles.
-So that everyone can reach for their own dreams.
-That's why this struggle is no sacrifice.
-I won't seek death willingly.
-**Ishmael:** Ahab... You really haven't changed. ... No, you've become even more revolting.
-**Ishmael:** I struggled, I thrashed, yet... Again, you had us in the palm of your hands…
-**Ishmael:** Commandeering our ship, turning me into one of your crew again…
-**Ahab:** Silence!!! Shut up. This... is a moment of paramount importance.
-The path to the heart opened as Ahab finished her words.
-
-*— Po walce —*
-
-#### The Pallid Whale's Heart
-
-**Ahab:** Do you see it? This... is the heart.
-**Ahab:** An amalgamation of all that the Pallid Whale has ever devoured.
-**Ahab:** This makes the Pallid Whale breathe, this makes its heart pound, and from here its evil spouts! Behold! It spews evil again! Again! Again! And again!
-**Ishmael:** Stop laughing like you're happy when your path here was paved with the lives of your own crew.
-**Ishmael:** I suffered my whole life. Everything, my dreams, my friends, all of them… sank right before my eyes. You… it was you. You did that to me. You…!
-**Ahab:** Indeed, That was I! I led my crew to their deaths.
-**Ahab:** And what of it?
-**Ahab:** Their fates were sealed the moment the Whale swallowed them. Fated to become Mermaids, fated to wander the Whale's belly until they keeled over and died. I saved them!
-**Ahab:** I merely reap my recompense for extending their lives, even for a fleeting moment!
-**Ahab:** I looked after them, watched over them, and led them to this place... And for that, I have been rightly rewarded.
-**Ahab:** I was the one who sparked the proverbial fire in their meaningless, pathetic lives. It has always been me!
-**Ahab:** I still remember the day you lot boarded my ship, not even a spark of light manifest in your aimless eyes. What a pathetic display that was, nothing more than flotsam bobbing up and down without cause!
-**Ahab:** I gave your worthless lives a reason to go on. And on the Pequod, you sailed with conviction!
-**Ishmael:** No… You devoured the crew whole. You painted over their wills, just like the Whales— no! Just like the Pallid Whale! Molding them and shaping them to fit your wants and needs.
-**Ishmael:** We didn’t board your ship solely to hunt some stupid Whale. And you knew that.
-**Ahab:** I didn't. In truth, I could not care less about your reasons. The moment they set foot upon MY ship, their sights should have rightly been set upon the Pallid Whale!
-**Ahab:** In fact... You must know better than anyone that their hearts were flimsy. That they let themselves be swallowed because they were shallow; that they let themselves be molded because they were weak.
-**Ahab:** I am the only one who matters. What matters is that I have declared this beast evil—and that is my commandment, my belief, my religion, and my creed.
-**Ahab:** When I perish, this world shall perish as well. So my very life, my very existence itself, is then the world! And I have deemed it so! No one will be the helmsman of my life but myself!!! No one shall live my life in my stead!!!
-**Ahab:** What do you, all of you, believe in? Tell me. Is your belief unbreakable? Is it absolute?
-**Ahab:** My beliefs are absolute! My definitions of good and evil are clear-cut! Thus my beliefs are unclouded, unassailable. Because I have made it so.
-**Ahab:** That is why I will never be broken. That is why I stand tall, unshakable, as a missionary of my own faith.
-**Ahab:** I have blessed you with my absolute definitions of good and evil! So that you may live your life with unhesitating, unwavering tenacity!!!
-**Starbuck:** …….
-Starbuck stands next to Ahab. He wears a wide smile, as though a weight has been lifted from his shoulders.
-**Queequeg** (*Pequod Town*): …….
-Queequeg also slowly positions herself next to Ahab. I could not read her expression through the mask, but her shoulders appeared... laden.
-**Ishmael:** …….
-**Ishmael:** Then you are my definition of evil.
-**Ishmael:** All of my hatred, all of my goals, all of my failures, all of my past, all of my... losses!
-**Ishmael:** They all came from you, Ahab!
-**Ahab:** Very well! Then crash unto me like the Waves! Let your world and mine clash!
-**Ahab:** Let us see whose evil is the more tenacious, the more overwhelming!!!
+**Ahab:** Ten twój łeb… ma doprawdy osobliwą moc. Zupełnie jak wieloryby.
+**Queequeg:** …Marynarze Pequoda. Poszli na dno. Przed sercem.
+**Queequeg:** Przez ciebie.
+Myślałem, że kiedy wyszło na jaw, że posłała marynarzy na śmierć…
+…kapitan choć trochę się zmiesza albo zawstydzi. Czyste złudzenie.
+**Ahab:** Ha, ha, ha, ha!
+**Ahab:** Tak, można powiedzieć, że poświęciłam swoich marynarzy.
+**Ahab:** Pewnie gdzieś tam zmienili się w syreny, a jeśli mieli szczęście, rozpuścił ich kwas.
+**Gregor:** Dlaczego…
+**Ahab:** Znam to serce lepiej niż własne ciało. Trzustka, przez którą przeszliśmy, to długi, bez końca zawiły labirynt! A my, kiedy rozpuszczą się nam ręce i nogi, nie wracamy do życia tak jak wy.
+**Ahab:** Musiałam wyliczyć najlepszy sposób, by dotrzeć do serca! Czy to coś złego?
+**Ahab:** Mało tego, do ostatniej chwili przypominałam im o ich dumie i wielkości.
+**Ahab:** A kiedy to nie wystarczało, pomagałam im nawet umrzeć, zanim zdążyli poczuć strach.
+**Ahab:** Wiąże nas przysięga. Obietnica, że dla schwytania Bladego Wieloryba gotowi jesteśmy na wszystko!
+**Ahab:** Ishmael! Czyż nie tak? Teraz musimy…
+**Ishmael:** …płynąć… do serca?
+**Ahab:** Właśnie! A do tego potrzeba nam jeszcze jednej, ostatniej rzeczy.
+Ahab znów odwraca się do mnie z błyskiem w oczach.
+**Ahab:** Tego odłamka.
+**Dante:** Co ty wygadujesz…
+**Ahab:** Ahab nie da się nikomu oszukać! To, co masz w tym łbie, to kawałek złotego odłamka, który neutralizuje zblaknięcie. Mylę się? Dlatego nie zmieniliście się w syreny!
+**Ahab:** Idziemy stoczyć ostatnią walkę, w którą rzucimy wszystko.
+**Ahab:** W sercu tego bladego, nabrzmiałego nienawiścią wieloryba, który jest samym źródłem wszelkiego zła świata i Miasta, nie wiadomo, co nas spotka.
+**Ahab:** A z nich wszystkich najmniej doświadczony w walce jesteś bez wątpienia ty.
+**Ahab:** Co więc, jeśli zginiesz po drodze… Co stanie się z resztą twoich marynarzy?
+**Ahab:** Co będzie, pytam, jeśli żałośnie wyzioniesz ducha, zanim rozerwiesz serce?!
+**Dante:** To…
+**Ahab:** W ciągu kilku godzin twoi marynarze, a z nimi i moi, zamienią się w syreny.
+**Dante:** No i… co niby mam zrobić?
+**Ahab:** Oddaj mi złoty odłamek z twojego łba.
+**Ahab:** A wtedy wezmę na siebie całą odpowiedzialność i wyprowadzę stąd wszystkich, którzy tu zostali.
+**Starbuck:** Pani kapitan… nie mówi od rzeczy.
+**Dante:** Ha. Przez chwilę nawet mnie to kusi.
+**Ahab:** Wystarczy jedna ofiara… i wszyscy bezpiecznie wyjdą. Co do jednego, łącznie z ostatnimi biednymi marynarzami.
+**Don Quixote:** Jam przeciwna, nie oddam głowy Mości Kierownika…
+**Ahab:** Wolisz więc nie przebić serca i razem ze wszystkimi zostać syreną?
+**Don Quixote:** To…
+**Ahab:** Czyż wszyscy nie macie powodu, by tu przeżyć?
+**Ahab:** Czy celem waszego życia jest oddać je za tego zegarowego łba?
+**Ahab:** Czyż nie macie czegoś, co chcecie osiągnąć, kiedy już jakoś się stąd wydostaniecie?!!
+Kapitan Ahab rozgrzebuje ludzkie serca, robi w nich szczelinę i powoli się w nią wciska.
+Może nawet niejeden z Grzeszników choć przez krótką chwilę dał się poruszyć.
+A myśl, która raz wsączy się w szczelinę, rozlewa się, gdy serce słabnie.
+Tak pewnie robiła zawsze.
+Aż w decydującej chwili wszystko pęknie.
+Ishmael, inni marynarze. Właśnie w ten sposób…
+**Dante:** Przekaż jej, Faust.
+**Faust:** Rozumiem.
+**Dante:** Ty nie weźmiesz odpowiedzialności za Grzeszników.
+**Dante:** A jeśli rozbije się moja głowa, nikt nie wie, co się z nimi stanie.
+**Dante:** Nie powierzę naszej wspólnej przyszłości czemuś tak niepewnemu.
+**Dante:** Bo jestem Kierownikiem.
+**Heathcliff:** Ooo…
+**Ahab:** Phi, łatwo zgadnąć. Teraz będzie błaganie o życie?
+**Dante:** I… nie chcę umierać.
+**Faust:** …
+Słowo “ofiara” to tylko zgrabne opakowanie, żeby śmierć nie wydawała się bez sensu.
+Wiem to, bo wiele razy widziałem, jak Grzesznicy umierają, i raz po raz dzieliłem z nimi ich ból.
+Kto poczuł ciężar każdej z tych śmierci, temu nawet przez myśl nie przejdzie, żeby je tak opakowywać.
+Zamiast tego znoszę. Bez końca.
+Ich trud nabiera prawdziwego sensu tylko wtedy, gdy razem dźwigamy ten ciężar i sprawiamy, że każda walka coś znaczy.
+Żeby każdy… mógł dojść tam, dokąd zmierza.
+Dlatego wytrwać to nie to samo, co się poświęcić.
+Nie zamierzam umierać.
+**Ishmael:** Ahab, ty… wcale się nie zmieniłaś. Nie… stałaś się jeszcze bardziej odrażająca…
+**Ishmael:** Szarpałam się, a mimo to… znowu trzymasz nas w garści…
+**Ishmael:** Znowu samozwańczo przejęłaś statek i ani się obejrzałam, a znów byłam w twojej załodze…
+**Ahab:** Cisza!!! Zamknij się. To… najważniejsza chwila…
+Ledwie to powiedziała, otworzyły się wrota do serca.
 
 *— Po walce —*
 
-**Ishmael:** You could've given your crew a chance!
-**Ishmael:** A chance to see for themselves where they stood...!
-**Ahab:** Always in my wake... are pallid, opaque traces.
-**Ahab:** You say that I stole their chances? Wrong. They merely followed in my wake, setting their course to the same destination as mine.
-**Ahab:** Because had they not done so, they could not have endured this world. Because they were weak! I was their lighthouse in this world of tempest... I gave them an unambiguous path to follow!
-**Ahab:** The last of my sailors! By me! Heed my orders! Pursue them!
+#### Serce Bladego Wieloryba
+
+**Ahab:** Widzicie? To… jest serce.
+**Ahab:** Jedno ciało, w które zlało się wszystko, co pochłonął Blady Wieloryb.
+**Ahab:** To ono każe Blademu Wielorybowi bić i oddychać, to z niego bucha zło. Patrzcie! Znowu bucha złem! Znowu! Znowu! Znowu!!
+**Ishmael:** Nie śmiej się tak, jakbyś się cieszyła. Żeby tu dotrzeć, zaprowadziłaś na śmierć mnóstwo marynarzy.
+**Ishmael:** Cierpiałam całe życie. Moje marzenia i towarzysze szli na dno na moich oczach. To ty… to ty do tego doprowadziłaś. Ty…
+**Ahab:** Tak! To ja zaprowadziłam wszystkich marynarzy na śmierć.
+**Ahab:** I co z tego?
+**Ahab:** Gdyby nie ja, od chwili, gdy trafili do tego wieloryba, dawno zmieniliby się w syreny, błąkali się tu i pomarli!
+**Ahab:** Odpłacili mi tylko życiem za to, że choć trochę im je przedłużyłam!
+**Ahab:** Opiekowałam się nimi, prowadziłam ich i przywiodłam aż tutaj… więc odebrałam należną wdzięczność.
+**Ahab:** To zawsze ja rozpalałam gorący ogień woli życia w ich marnych, bezcelowych żywotach!
+**Ahab:** Kiedy wchodziliście na mój statek ze zgasłym, martwym spojrzeniem, byliście żałośniejsi niż tratwy dryfujące bez kierunku!
+**Ahab:** Zebrałam was, bezużytecznych, wzięłam na Pequoda i dałam wam powód, żeby żyć!
+**Ishmael:** Nie… Ty marynarzy pożarłaś. Przemalowałaś ich na swoją modłę. Tak jak inne wieloryby, nie! Przede wszystkim tak samo jak ten Blady Wieloryb, wszystko zagarniasz dla siebie… urabiasz do swojego smaku.
+**Ishmael:** Ty na pewno wiedziałaś. Że nie zaciągnęliśmy się tylko po to, żeby złapać jednego wieloryba.
+**Ahab:** Nie wiedziałam. Nie, nawet mnie to nie obchodziło. Od chwili, gdy weszli na mój statek, mieli mieć tylko jeden cel: złapać wieloryba!
+**Ahab:** Nie… czy to raczej nie ty wiesz najlepiej? Że ich serca były słabiutkie! Byli płytcy, więc dali się pożreć, byli słabi, więc dali sobą kręcić.
+**Ahab:** Bo koniec końców najważniejsza na tym świecie jestem ja, ja sama! Liczy się to, że to ja ogłosiłam tamto złem, i to jest moje prawo, moje wartości, moja religia i moja wiara.
+**Ahab:** Kiedy zginę, zginie i świat. A więc moje życie i mój sposób istnienia są samym światem! Tak postanowiłam! Nikt nie weźmie za nikogo odpowiedzialności za jego życie ani go za niego nie przeżyje!!!
+**Ahab:** Czy ktokolwiek z was ma wartości, których nic nie złamie?
+**Ahab:** Dla mnie dobro i zło są jasne! Znam je lepiej niż ktokolwiek! Dlatego nic mną nie zachwieje. Bo tak to sobie ustanowiłam.
+**Ahab:** Dlatego nigdy się nie złamię. Mogę głosić swoją wiarę i się nie zachwiać.
+**Ahab:** Ustanowiłam dobro i zło tego świata, w które nigdy nie zwątpię, i wyryłam je w was! Żebyście mogli żyć niezłomnie!!!
+**Starbuck:** …
+Starbuck staje obok Ahab z pogodnym uśmiechem ulgi na ustach.
+**Queequeg** (*Pequod Town*): …
+Queequeg również powoli podchodzi i staje u boku Ahab. Spod maski nie dało się wyczytać wyrazu twarzy, ale jej ramiona wydawały się ciężkie.
+**Ishmael:** …
+**Ishmael:** W takim razie dla mnie to ty jesteś złem.
+**Ishmael:** Cała moja nienawiść, cały mój cel, wszystkie moje porażki, cała moja przeszłość, wszystkie moje… straty!
+**Ishmael:** To wszystko twoje dzieło. Ahab!
+**Ahab:** Dobrze! Uderz we mnie! Niech zderzą się twój świat i mój!
+**Ahab:** Zobaczmy, czyje zło okaże się twardsze i silniejsze! Zmierzmy się!!!
+
+*— Po walce —*
+
+**Ishmael:** Mogłaś dać im szansę! Marynarzom!
+**Ishmael:** Żeby chociaż wiedzieli, gdzie właściwie są…
+**Ahab:** Gdziekolwiek płynę, zawsze zostaje za mną biały, mętny ślad.
+**Ahab:** Odebrałam marynarzom szansę? Błąd. To oni, patrząc na mój ślad, sami ustawili kurs według mnie.
+**Ahab:** Bo inaczej nie zdołaliby tego znieść. Bo są bezgranicznie słabi! Bo w niepewnym życiu to ja, pewna jak nic innego, wytyczam im drogę!
+**Ahab:** Moi ostatni marynarze! Gdzie jesteście? Wykonać mój rozkaz! Ścigać!
 
 ### Etap 5-16 · Piraci
 
-*Miejsce: Autobus-Łódź Mefistofeles*
+*Miejsce: Autobusołódź Mephistopheles*
 
-> Kierując się zmiennymi współrzędnymi od Pilota, płyniemy ku filii Lobotomy Corp. gdzieś na wodach Jeziora. Ishmael z napięciem na twarzy co chwilę spogląda przez lunetę.
+> Kierując się zmiennymi współrzędnymi od Pilota, musimy dotrzeć do filii Lobotomy, która jest gdzieś na jeziorze. Ishmael z niepokojem raz po raz zerka przez lunetę.
 
 *— W trakcie walki —*
 
 **Ishmael:** …!
-**Ahab** (*Effloresced E.G.O::GasHarpoon*): Do you still fail to see? They are already 'Ahab'.
-**Ahab:** They are my harpoons. My hatred is their hatred. My vengeance is their vengeance. And my harpoons... shall not be defied!
+**Ahab** (*Rozkwitłe E.G.O::GasHarpoon*): Nie rozumiesz? Oni już są Ahab.
+**Ahab:** Moja nienawiść jest ich nienawiścią, mój wróg ich wrogiem! Oto mój harpun, któremu nic się nie oprze!
 
 *— W trakcie walki —*
 
-**Pip:** Ehehehe, heheh. Hehe!
-**Ishmael:** Stubb's death did this to you, didn't it...?
-**Ahab** (*Effloresced E.G.O::GasHarpoon*): Stubb's not dead, Miss Ishmael!
-**Ahab:** Pip would have said as such! He crushed his own heart and gave himself to me, so that he would be freed from his guilt!
-**Ahab:** Be not so cruel to a mere child, Ishmael! Cast your eyes upon me!
-**Ahab:** His broken heart led him to me, and I have freed him from his guilt to the best of my abilities!
-**Ahab:** But what did you do? Nothing! The least you could have done was to volunteer to row in Pip's place on that fateful day!
-**Ahab:** The fault lies with you, Ishmael!
-**Ahab:** Yet I am the evil here?
+**Pip:** Hi, hi, hi, he, he. He, he!
+**Ishmael:** To przez śmierć Stubba stałeś się taki…?
+**Ahab** (*Rozkwitłe E.G.O::GasHarpoon*): Stubb nie umarł! Panno Ishmael!
+**Ahab:** Tak by powiedział Pip! Ten chłopak zmiażdżył własne serce i przylgnął do mnie, żeby uciec od poczucia winy!
+**Ahab:** Nie dręcz dziecka, Ishmael! Patrz na mnie!
+**Ahab:** Chłopakowi, który przybiegł do mnie ze złamanym sercem, z całych sił pomagałam zmazać poczucie winy!
+**Ahab:** A ty nie zrobiłaś nic! Czemu sama nie siadłaś do wioseł zamiast Pipa?
+**Ahab:** To twoja wina, Ishmael!
+**Ahab:** I to ja mam być złem?
 
 *— W trakcie walki —*
 
-**Ishmael:** Starbuck...! You... you were the only crew of the ship that could challenge Ahab.
-**Ishmael:** So how could you...
-**Ahab** (*Effloresced E.G.O::GasHarpoon*): How foolish, Ishmael! How foolish!
-**Ahab:** Starbuck was the first to kneel. It matters not how many waves a first mate has weathered... A first mate's station is still beneath his Captain...!
-**Ahab:** Out of his own volition, He blinded his eyes in that complacent belief that regardless of whatever paths we took, the Captain would lead him to his destination!
-**Ahab:** If you knew that he had sought a better path, then why have you not helped him see it?!
-**Ahab:** So the fault lies with you again, Ishmael!
+**Ishmael:** Starbuck, przecież ty… byłeś jedynym na statku, kto potrafił się postawić Ahab.
+**Ishmael:** Jak mogłeś…
+**Ahab** (*Rozkwitłe E.G.O::GasHarpoon*): Głupia, głupia… Ishmael!
+**Ahab:** Starbuck pierwszy padł na kolana. Bo pierwszy oficer koniec końców zawsze stoi niżej niż kapitan…
+**Ahab:** Sam sobie zasłonił oczy wygodną wiarą, że tak czy inaczej kapitan doprowadzi nas do celu!
+**Ahab:** Skoro wiedziałaś, że on chce patrzeć jasno, trzeba było mu wtedy pomóc, żeby się nie złamał!
+**Ahab:** To twoja wina, Ishmael!
 
 *— W trakcie walki —*
 
-**Ishmael:** Queequeg... I don't...! I don't want to let you go... Not you...!
-**Ahab** (*Effloresced E.G.O::GasHarpoon*): It's all because of you, Ishmael!
-**Ahab:** This happened because you dared to unearth her buried heart! Because you forced her broken heart into the open!
-**Ahab:** The fault lies with you once again, Ishmael!
-**Ahab:** Look at what you've done. Watch her determination crumble, her conviction collapse. Now, with her faith broken, the pale claims Queequeg!
+**Ishmael:** Queequeg, nie chcę… zerwać jeszcze z tobą…
+**Ahab** (*Rozkwitłe E.G.O::GasHarpoon*): To wszystko przez ciebie, Ishmael!
+**Ahab:** Stało się tak, bo na siłę próbowałaś wydobyć jej głęboko pogrzebane serce!
+**Ahab:** Znowu! To twoja wina, Ishmael!
+**Ahab:** Patrz dobrze, jak wiara, którą budowała z takim trudem, żeby nie zostać syreną, rozpada się, a ona umiera, bielejąc!
 
 *— W trakcie walki —*
 
-**Ishmael:** The Pallid Whale, and... Ahab...
-**Ishmael:** They force their way into the cracks in our hearts.
-**Ishmael:** Everyone has those cracks in their hearts. They're what makes us hesitate, what makes us waver.
-**Ishmael:** Confusion. Loneliness. The anxiety of the unknown. The fear of knowing that the people... the things you cherish... will one day leave your side.
-**Ishmael:** They tightly choke these fragile, countless cracks in our hearts to the point of breaking.
-**Ishmael:** Before I even knew it, those cracks in my heart... were filled with a singular obsession. So much so that I was suffocating.
-**Ishmael:** "I will kill Captain Ahab. The cause of all evils in the world that has brought me to this point."
-**Ishmael:** That obsession has wrapped me so tightly, and in so many impenetrable layers, that I...
-**Ishmael:** ... I could no longer even recognize the times I've spent with everyone... and the choices I've made...
-**Ishmael:** And all of a sudden...
-**Ishmael:** I began to sink, even memories of my own shape fading into oblivion.
-**Ishmael:** I'm lost here. I don't know where to go anymore.
-**Heathcliff:** …….
-**Heathcliff:** The hell are you doing in there?
-**Heathcliff:** Come out.
-**Ishmael:** Heath... cliff...?
-**Ishmael:** When... when did this happen...? When did it... I-I didn't realize...
+**Ishmael:** Blady Wieloryb… i Ahab…
+**Ishmael:** …wdzierają się w szczeliny serca.
+**Ishmael:** W drobne, drżące, chwiejne szczeliny, które musi mieć każdy człowiek.
+**Ishmael:** Zagubienie i samotność. Lęk przed niepewnym. Straty, których nie da się uniknąć.
+**Ishmael:** Szczelnie wypełniają te kruche, niezliczone szczeliny.
+**Ishmael:** Od pewnego momentu moje szczeliny… wypełniła jedna jedyna obsesja… aż do utraty tchu.
+**Ishmael:** Zabiję Ahab, sprawczynię wszystkiego… źródło wszelkiego zła, które mnie tu przywiodło.
+**Ishmael:** Wypełniłam się tą myślą tak szczelnie, warstwa po warstwie…
+**Ishmael:** …że zasłoniła mi czas spędzony z innymi… i wszystkie moje wybory, aż przestałam je rozpoznawać…
+**Ishmael:** Od pewnego czasu…
+**Ishmael:** …idę na dno, zapominając nawet, jaka byłam naprawdę.
+**Ishmael:** Nie wiem już, dokąd mam płynąć.
+**Heathcliff:** …
+**Heathcliff:** Co ty robisz?
+**Heathcliff:** Wyłaź.
+**Ishmael:** Heath… cliff?
+**Ishmael:** Od kiedy… to mnie… pokrywało… Nawet nie wiedziałam…
 
-#### The Pallid Whale's Heart
+#### Serce Bladego Wieloryba
 
-**Heathcliff:** No. I saw that very same look on your mug from the moment we first met.
-**Heathcliff:** Thought you might suffocate and kick the bucket any minute.
-**Ishmael:** …….
-The pallid membrane devours Queequeg before Ishmael's eyes.
-**Ishmael:** I’m so sorry, Queequeg… I… couldn’t save you…
-**Queequeg:** No. I was. Too late.
-**Queequeg:** Too late to think. About what is right and what is wrong. To think for myself. Too late.
-**Ishmael:** I, I should have been more... I should have...
-**Queequeg:** Hey.
-**Queequeg:** Your name. Tell me. Once more.
+**Heathcliff:** Nie, ta twoja gęba wyglądała tak od pierwszego dnia.
+**Heathcliff:** Myślałem, że lada chwila się udusisz i zdechniesz.
+**Ishmael:** …
+Na oczach Ishmael Queequeg bieleje.
+**Ishmael:** Przepraszam, Queequeg… że cię nie uratowałam…
+**Queequeg:** To ja. Za późno.
+**Queequeg:** Za późno zaczęłam. Sama myśleć. Co dobre, a co złe.
+**Ishmael:** Gdybym ja, gdybym bardziej…
+**Queequeg:** Słuchaj.
+**Queequeg:** Twoje imię. Jeszcze raz. Powiedz.
 
-#### The Pequod
+#### Pequod
 
-**Ishmael:** The Great Lake might be one of the worst places in the City... but it sure has a pretty sunset.
-**Queequeg:** …….
-**Queequeg:** Your name. What?
-**Ishmael:** My name? W-why?
-**Queequeg:** Because, your hair color. I like it.
-**Queequeg:** Whales. When they die, they turn to the sun.
-**Queequeg:** And your hair color. Sunset-color.
-**Queequeg:** So when I throw the harpoon, Whales turn to you.
-**Queequeg:** We can be good friends.
-**Ishmael:** Well... call me Ishmael, if you please.
+**Ishmael:** Jezioro jest okropne, ale zachód słońca piękny, prawda?
+**Queequeg:** …
+**Queequeg:** Ty. Imię. Jakie?
+**Ishmael:** Moje imię? A… po co?
+**Queequeg:** Bo kolor twoich włosów. Podoba mi się.
+**Queequeg:** Wieloryby. Kiedy umierają, odwracają głowę. Do słońca.
+**Queequeg:** A twoje włosy. Kolor zachodu.
+**Queequeg:** Więc kiedy rzucę harpun. Wieloryby zawrócą. Do ciebie.
+**Queequeg:** Możemy być. Dobrymi przyjaciółkami.
+**Ishmael:** …Proszę mówić mi Ishmael.
 
-#### The Pallid Whale's Heart
+#### Serce Bladego Wieloryba
 
-**Ishmael:** ... Call me... Ishmael...
-**Queequeg:** …….
-Queequeg disintegrated until she was no more.
-**Ishmael:** …….
-Ishmael limps toward Ahab. The Captain is on the ground, defeated.
-In Ishmael's hand is the harpoon that has been whetted and sharpened for this singular moment.
-**Dante:** …….
-**Ishmael:** You're in my way, Dante. Again.
-**Ishmael:** Why are you doing this? Why do you keep getting in my way? Why do you even turn the clock for me? What the hell do you get out of all this?
-**Ishmael:** What, does pretending to be a good person help you feel better?
-**Dante:** So I can... find you a path that doesn't go in circles.
-**Ishmael:** Do you... Do you even know?
-**Ishmael:** Do you even know where you're going?
-**Dante:** I'm... constantly searching.
-Maybe I summon the flow of time to turn the hands of my clock...
-... to find the paths for the endlessly wandering Sinners.
-For all those who are lost.
-So that I may not be lost.
-**Dante:** Ishmael, we're all Captains of our own hearts.
-**Dante:** We just happened to be sailing the same path, and sometimes we'd let each other take the helm...
-**Dante:** But at the end of all things, you still have to be the Captain of your own ship. You're the one who has to steer your very own path...
-**Dante:** So don't you dare let go of your helm before the voyage is over. Because I... I won't, either.
-
-*— W trakcie walki —*
-
-Ishmael slowly approaches Ahab. Her face is shrouded in a grim shadow.
-**Ahab** (*Effloresced E.G.O::GasHarpoon*): So you've finally killed everyone. Didn't even leave a single one of them alive.
-**Ishmael:** Yeah. And you're the last one.
-**Ahab:** Hah...
-**Ahab:** HA! HA! AHAHAHAHAHAHA!!!!
-**Ahab:** YES! Now, we have become one and the same, Ishmael.
-**Ahab:** The paths to our destinations are both unclouded. Any sacrifice, any amount of death can be justified as long as we can see our missions through to their ends!
-**Ahab:** As long as we kill that bastard, we will have nothing more to wish for in our lives!
+**Ishmael:** Mów mi… Ishmael…
+**Queequeg:** …
+Topniejąca powoli Queequeg w końcu zniknęła.
+**Ishmael:** …
+Ishmael, kulejąc, idzie ku leżącej Ahab.
+Z harpunem, który ostrzyła raz po raz tylko na tę jedną chwilę.
+**Dante:** …
+**Ishmael:** Znowu staje mi pan na drodze, Dante.
+**Ishmael:** Dlaczego pan to robi? Czemu ciągle mnie pan powstrzymuje? Czemu ciągle nakręca pan dla mnie zegar? Co pan z tego ma?
+**Ishmael:** Udaje pan dobrego, żeby wszystko jakoś po dobroci załagodzić, i od tego lżej panu na sercu?
+**Dante:** Chciałem cię lepiej poznać.
+**Ishmael:** A pan… wie?
+**Ishmael:** Dokąd pan zmierza?
+**Dante:** Wciąż… szukam.
+Może zbieram czas i obracam wskazówki zegara po to,
+by nadać kierunek niezliczonym tułaczkom Grzeszników.
+Dla wszystkich, którzy stracili kurs.
+Żebym sam nie stracił swojego.
+**Dante:** Ishmael, każdy z nas jest chyba kapitanem własnego serca.
+**Dante:** Czasem płyniemy w to samo miejsce, więc płyniemy razem i na chwilę oddajemy komuś rolę kapitana…
+**Dante:** …ale na samym końcu to ty musisz chwycić ster własnego statku i nim pokierować…
+**Dante:** Więc do końca rejsu… ani ja… ani ty, Ishmael… nie puszczajmy steru z własnej woli.
 
 *— W trakcie walki —*
 
-**Ishmael:** One day, I had a sudden epiphany.
-**Ishmael:** That I was tired of living like this.
-
-#### Somewhere in U Corp.'s Marlin Portship
-
-**Ishmael** (*District 21 Resident*): Hmm...
-**Ishmael:** Aimlessly taking tests, earning certificates, finding a place in a nest, landing myself a good career.
-**Ishmael:** Struggle in an endless competition, writhing and thrashing every single day to be a feather of a Wing so that I won't fall behind. All that to trap myself into a desk job, to make money...
-**Ishmael:** Yeah. I quit.
-**Ishmael:** ... What am I going do now? I don't know. I don't care.
-**Ishmael:** I wanted to leave everything behind. Everyone that told me to not do this. I wanted this dreary existence to end.
-**Ishmael:** I don't know if that meant that I wanted to die, or if I just wanted to do something new with my life.
-**Ishmael:** But I knew that I was always fond of the waters.
-**Ishmael:** So if I were to die... I wanted to die near a body of water.
-**Ishmael:** Recruiting sailors... for a Whaling ship. Huh.
-**Ishmael:** For the first time in my life, my heart began to pound.
-**Ishmael:** Requirements... an able body that does not suffer seasickness.
-**Ishmael:** ... That's it?
-**Ahab:** Another would be the generosity of your heart to not whine when someone tosses you a rag to shine the bow of the ship.
-**Ishmael:** ... Who am I talking to?
-**Ahab:** Just an old salt who doesn't like how the solid earth feels against her one good leg.
-**Ishmael:** …….
-**Ahab:** Whales are... magnificent yet mysterious monsters.
-**Ahab:** Everyone flees screaming at the sight of a Whale. But we give it a toothy grin and a wild guffaw.
-**Ishmael:** Every morning that I woke, I wondered what it meant to live.
-**Ishmael:** …….
-**Ishmael:** This woman stood before the recruitment board as I have, but...
-**Ishmael:** Her sights were set on something beyond the Lake's horizons.
-**Ishmael:** Though she had but one leg, she stood taller than anyone else.
-**Ishmael:** The Pequod, huh. This ship's Captain must be one lucky person.
-**Ahab:** Why do you think that?
-**Ishmael:** I wanted to be like her.
-**Ishmael:** Not a lot of sailors out there, willing to work for such a pittance.
-**Ahab:** Hm. Still, sailing with this ship will net you a Grade 9 Fixer license for the Eight Association.
-**Ishmael:** I hoped to be like her one day. To be someone who will face the destiny of her own choosing. To have something I could give it my all with conviction and without a moment of hesitation.
+Ishmael z twarzą okrytą głębokim cieniem powoli podeszła do Ahab.
+**Ahab** (*Rozkwitłe E.G.O::GasHarpoon*): Wybiłaś w końcu nawet moich ostatnich marynarzy. Co do jednego?
+**Ishmael:** Tak. Zostałaś tylko ty.
+**Ahab:** Ha…
+**Ahab:** Ha! Ha! Ha, ha, ha, ha, ha!!!!
+**Ahab:** Tak! Teraz jesteś taka jak ja. Ishmael.
+**Ahab:** Obie uważamy, że wolno nawet zabijać, byle tylko pochwycić to, co czeka na końcu!
+**Ahab:** Że kiedy tylko to zabijemy, nie będziemy już niczego pragnąć!
 
 *— W trakcie walki —*
 
-#### The Pallid Whale's Heart
+**Ishmael:** Pewnego dnia nagle przyszło mi do głowy,
+**Ishmael:** że mam dość takiego życia.
 
-**Ishmael:** Yeah. There once was a time when I wanted to be like you.
-**Ishmael:** Once, I was your Mermaid. Devoured and overwritten by your beliefs, I swam toward a towering mad Whale that wore your face.
-**Ishmael:** Because if I didn't... I... didn't know if I could go on.
-**Ishmael:** My years of aimless wandering. My loss of everyone that was ever precious to me. That I was the only one who survived. That, once I had one chance to get them back, I ended up killing them with my own hands.
-**Ishmael:** All of that had to be your fault. That was the only way to make it bearable.
-**Ishmael:** Before I saw that recruitment post... after I boarded the Pequod... even after I joined Limbus Company... I've never taken the helm of my own ship.
-**Ishmael:** But... I think I've finally found my compass.
-**Ahab** (*Effloresced E.G.O::GasHarpoon*): Does a mere deckhand dare speak of her own compass now?
-**Ishmael:** Yeah. An incredibly annoying compass that keeps getting in my way. But... they're also a compass that, even as they waver, points to where I want to go…
-**Ishmael:** So I want to go on an adventure with that compass. A real adventure. To explore and learn this world we live in.
-**Ishmael:** But that bloodied past I've sailed in this voyage... is also a path that I charted.
-**Ishmael:** I accept that now. And I'll carry that weight with me. ...All of it.
-**Ishmael:** That's why I have to let you live. That is how I will chart my own path.
-**Ahab:** What...?
+#### Gdzieś w Porcie Marlina, U Corp.
+
+**Ishmael** (*Mieszkaniec Dystryktu 21*): Hmm…
+**Ishmael:** Zdobywać bez celu kolejne certyfikaty, a potem dostać porządną posadę w Gnieździe.
+**Ishmael:** Codziennie się ścigać, żeby zostać Skrzydłem, szarpać się, żeby nie wypaść z wyścigu, siedzieć przykuta do biurka i zarabiać pieniądze…
+**Ishmael:** Tak, odchodzę.
+**Ishmael:** …Nie zdecydowałam jeszcze. Co dalej będę robić.
+**Ishmael:** Chciałam zostawić wszystkich, którzy mnie odwodzili, i postawić kropkę za tą nudną codziennością.
+**Ishmael:** Nie wiem dokładnie, czy chciałam umrzeć, czy spróbować czegoś nowego.
+**Ishmael:** Po prostu od zawsze lubiłam wodę.
+**Ishmael:** Więc gdybym miała umrzeć, wolałabym, żeby to było nad wodą.
+**Ishmael:** Nabór marynarzy… na wielorybnika, hm.
+**Ishmael:** Po raz pierwszy serce zabiło mi mocno.
+**Ishmael:** Wymagania… krzepkie ciało, odporne na chorobę morską.
+**Ishmael:** …I to wszystko?
+**Ahab:** Dodam jeszcze jedno: zapał, żeby nie marudzić, kiedy ci wcisną szmatę do szorowania dziobu.
+**Ishmael:** …Kim pani jest?
+**Ahab:** Zrzędliwa starucha, która nie lubi kuśtykać na jednej nodze po twardym lądzie.
+**Ishmael:** …
+**Ahab:** Wieloryby… to cudowne i tajemnicze potwory.
+**Ahab:** Na ich widok wszyscy uciekają, gdzie pieprz rośnie, a my szczerzymy zęby i się śmiejemy.
+**Ishmael:** Każdego ranka, budząc się, zastanawiałam się, czym jest życie.
+**Ishmael:** …
+**Ishmael:** Czytała ze mną ogłoszenie o naborze, ale ta kobieta…
+**Ishmael:** …wyraźnie widziała coś za jeziorem.
+**Ishmael:** Nie miała jednej nogi, a stała prościej niż ktokolwiek.
+**Ishmael:** Pequod, hm. Kimkolwiek jest kapitan tego statku, ma sporo szczęścia.
+**Ahab:** Czemu tak sądzisz?
+**Ishmael:** Chciałam być taka jak ona.
+**Ishmael:** Bo rzadko trafia się marynarz, który przy tak nędznej stawce godzinowej będzie sumiennie pracował.
+**Ahab:** Za to rejs na tym statku daje licencję Fiksera 9. stopnia Stowarzyszenia Eight.
+**Ishmael:** Pragnęłam, żebym kiedyś i ja, tak jak ona, mogła ochoczo rzucić się w los, który sama wybrałam, i oddać mu wszystko.
 
 *— W trakcie walki —*
 
-**Ahab:** What... What have you...!
-**Ishmael:** Look at me.
-**Ishmael:** And tell me that we're still "one and the same".
-**Ahab:** Why... Why...!
+#### Serce Bladego Wieloryba
 
-### Etap 5-39 · W Kruczą Czerń
+**Ishmael:** Tak, kiedyś chciałam być taka jak ty.
+**Ishmael:** Byłam… twoją syreną. Cała pokryta, przemalowana twoimi myślami, płynęłam tylko ku tobie, ku wielkiemu, obłąkanemu wielorybowi.
+**Ishmael:** Bo inaczej… nie umiałabym żyć w tej rzeczywistości.
+**Ishmael:** Z tym, że tylko tułałam się bez celu. Że potem straciłam wszystkich bliskich. Że tylko ja przeżyłam. Że nawet tych, których ledwo odzyskałam, zabiłam własnymi rękami…
+**Ishmael:** Mogłam to znieść, tylko zwalając wszystko na ciebie.
+**Ishmael:** Ani zanim zobaczyłam tamto ogłoszenie, ani po wejściu na statek… ani nawet po wstąpieniu do Limbus Company… ani razu nie trzymałam własnego steru.
+**Ishmael:** Ale… chyba wreszcie znalazłam swój kompas.
+**Ahab** (*Rozkwitłe E.G.O::GasHarpoon*): Nie jesteś nawet kapitanem, a mówisz o własnym kompasie?
+**Ishmael:** Takim, który ciągle staje mi na drodze i działa mi na nerwy… ale choć się chwieje, wskazuje, dokąd chcę płynąć…
+**Ishmael:** Dlatego chcę z tym kompasem ruszyć na przygodę. Na prawdziwą przygodę, żeby badać i poznawać świat.
+**Ishmael:** Ale krwawa droga, którą dotąd wiosłowałam, to też mój kurs…
+**Ishmael:** Będę z tym żyć… przyjmując to wszystko.
+**Ishmael:** Dlatego… muszę zostawić cię przy życiu. Tak właśnie wytyczam własny kurs.
+**Ahab:** Co…
+
+*— W trakcie walki —*
+
+**Ahab:** Ty… co ty…
+**Ishmael:** Przyjrzyj się dobrze.
+**Ishmael:** Czy wciąż jestem taka jak ty.
+**Ahab:** Dlaczego… dlaczego…!
+
+### Etap 5-39 · W ciemność
 
 *Miejsce: Blady Wieloryb*
 
-> Przebiwszy się przez morską mgłę, wpłynęliśmy na kruczoczarne Jezioro.
-> Jezioro z legend opowiadanych przez Ishmael. A pośród jego wód…
-> …czekał przejmująco Blady Wieloryb.
+> Przedarliśmy się przez rozwiewającą się morską mgłę i wpłynęliśmy na czarne jak smoła jezioro.
+> Jezioro z legend, o którym mówiła Ishmael. A w nim…
+> przeraźliwie blady wieloryb.
 
 *— Po walce —*
 
-#### The Pallid Whale's Heart
+#### Serce Bladego Wieloryba
 
-**Ahab:** You should have stabbed me! That harpoon should have pierced my heart! How! Why were you the one to—!
-**Ahab:** We must find the Pallid Whale! Look alive, men! Spring! Roar!
-**Ahab:** Harpooneers, tighten the ropes around your harpoons! Helmsman, set course to the Whale!
-**Ahab:** Full sail! Full sail, my first mate! Row! To the Pallid Whale from which the all evils of the world spout, we sail!
-**Ahab:** Navigators, chart course…! We set sail! We set… sail…
-Ahab roars. She cries out to her crew, but they will never return.
-Her voice scatters to nothingness.
-**Ishmael:** I will watch you live. Because you are the proof of my wandering years.
-**Ishmael:** So that I may endlessly struggle against the devouring seas. The testament to my sins. My Whale.
-**Ahab:** No, you will not look down at me…!
-**Ahab:** I am Captain Ahab. I, I…!
-Pale blood explodes from the gaping rupture in the Whale’s heart.
-As though the Pequod’s crew were raising a toast to victory.
-Drink to the Pallid Whale's death.
-Drink to the downfall of Captain Ahab.
-Thus the voyage came to an end.
-**Heathcliff:** Oi... The Whale's not letting us out, it's caving in on itself...!
-**Sinclair:** So what she said about destroying the heart and escaping...
-**Gregor:** Of course... Full of lies to the end.
-**Outis:** Well, it technically wasn't a lie. We will eventually end up outside the Whale.
-**Rodion:** She didn't say anything about being outside the Whale in one piece, I guess. Ugh, I shoulda seen this coming~
-THUMP!
-Someone, something dropped a large, sturdy rope from above us.
+**Ahab:** Trzeba było mnie przebić! Ten harpun miał celować we mnie! Dlaczego! Ty! Czemu ty!
+**Ahab:** Trzeba znaleźć Bladego Wieloryba! Oczy szeroko otwarte! Krzyczeć!
+**Ahab:** Harpunnicy! Mocno przywiązać harpuny! Sternik, zawracać statek!
+**Ahab:** Pierwszy oficer, stawiać żagle! Do wioseł! Tam, gdzie jest ten Blady Wieloryb, z którego bucha całe zło świata…
+**Ahab:** Moi oficerowie! Wypływamy…! Wypływamy…
+Ahab z rozpaczą woła marynarzy, którzy już nigdy nie wrócą.
+A jej krzyk rozwiewa się w pustce.
+**Ishmael:** Będę patrzeć, jak żyjesz. Bo jesteś dowodem mojej tułaczki.
+**Ishmael:** Świadkiem moich grzechów, żebym nie dała się pożreć i bez końca stawiała opór. Moim wielorybem.
+**Ahab:** Nie, nie patrz tak na mnie z góry!
+**Ahab:** Jestem kapitan Ahab. Ja… ja…!
+Z rozdarcia, które otwarło się w sercu, trysnęła biała krew.
+Wyglądało to, jakby wszyscy marynarze Pequoda wznosili kielichy za zwycięstwo.
+Za śmierć Bladego Wieloryba, wreszcie osiągniętą.
+Za upadek Ahab, wreszcie osiągnięty.
+Rejs dobiegł końca.
+**Heathcliff:** Ej… To się nie otwiera na zewnątrz, to się wali…!
+**Sinclair:** Czyli to, że po rozerwaniu serca wyjdziemy…
+**Gregor:** No tak… kłamała do samego końca.
+**Outis:** Nie, to nie było kłamstwo. Wyjść wyjdziemy.
+**Rodion:** Tylko nie powiedziała, że w jednym kawałku. Do przewidzenia~ No do przewidzenia~
+Bum!
+Z góry spadła gruba lina.
 **Ishmael:** …!
-**Dante:** Who dropped that rope...?
-**Rodion:** Doesn't matter, let's take it!
-Ishmael stared at that rope for a moment.
-**Heathcliff:** What are you standing around there for? Let's go.
-**Ishmael:** This rope...
-**Ishmael:** I have a feeling that this rope won't snap.
-**Ahab:** You... You should have killed me...
-**Ahab:** I should have been the one to kill the Whale...!
-**Heathcliff:** What... about her?
-**Ishmael:** ... We'll let her watch as this place crumbles around her.
-**Ishmael:** The Captain must go down with the ship, after all.
-We all grabbed onto the rope and climbed.
-Like Ishmael said, this rope did not snap. We felt the cool breeze blowing in from the outside.
-We never once looked back at the abyss that was the Whale.
-Never.
-After some time...
+**Dante:** Kto ją spuścił?
+**Rodion:** Mniejsza o to, szybko, wspinamy się!
+Ishmael przez dłuższą chwilę wpatrywała się w tę linę.
+**Heathcliff:** Co jest? Właź.
+**Ishmael:** Ta lina…
+**Ishmael:** Jakoś mi się wydaje, że ta nie pęknie.
+**Ahab:** Trzeba było… trzeba było mnie zabić…
+**Ahab:** To ja miałam zabić tego wieloryba…!
+**Heathcliff:** A z tą… co robimy?
+**Ishmael:** …Niech sobie do woli popatrzy, jak to wszystko się wali.
+**Ishmael:** Kapitan idzie na dno razem ze statkiem.
+Wszyscy chwytają linę i wspinają się w górę.
+Tak jak mówiła Ishmael, lina nie pękła, a z zewnątrz wiał już wiatr.
+Nie spojrzeliśmy już w dół, w otchłań pod gardłem wieloryba.
+Nigdy więcej.
+Jakiś czas później…
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Rodion:** Apparently the Whale's hide's too thick and tough for most things to puncture...
-**Rodion:** ... So how'd ya do it? Hmm? Hmmm?
-The Indigo Elder did not seem to mind Rodya's persistent, somewhat rude questioning; he replied patiently.
-**The Indigo Elder** (*???*): I do not know if it is because the Pallid Whale swallowed the Golden Bough... or because it swallowed you and your friends. But its behaviors changed in ways that I had never seen before. I presume that something had gone wrong with its brain.
-**The Indigo Elder:** So I punctured a hole in it with my anchor. That is all.
-**Vergilius:** Now... two of the five Calamities of the Lake have met their end by your hands.
-**Vergilius:** Will you remain here, Indigo Elder?
-**The Indigo Elder:** Why would I leave? The sea still harbors three Calamities.
-**Vergilius:** Hm.
-**Sinclair:** Oh... That butterfly...
+**Rodion:** Ale podobno skóra tego wieloryba jest tak twarda, że zwykłym sposobem nie da się jej przebić.
+**Rodion:** Jak to zrobiłeś? No? No?
+Choć dopytywanie Rodion mogło się wydać nieco nieuprzejme, Indygowy Starzec odpowiedział bez śladu urazy.
+**Indygowy Starzec** (*???*): Nie wiem, czy dlatego, że ten Blady Wieloryb połknął Złotą Gałąź, czy dlatego, że połknął was, ale zaczął się zachowywać inaczej niż bestia, którą znałem. Mózg mu się popsuł.
+**Indygowy Starzec:** Więc po prostu wbiłem w niego kotwicę.
+**Vergilius:** Na tym jeziorze ubyło więc dwóch Klęsk. Obu z pańskiej ręki.
+**Vergilius:** Zostaje pan tutaj, Indygowy Starcze?
+**Indygowy Starzec:** Nie mam powodu odchodzić. W morzu zostały jeszcze trzy Klęski.
+**Vergilius:** Hmm.
+**Sinclair:** O… ten motyl…
 
-#### Aboard Mephistopheles's Deck
+#### Pokład Mephistophelesa
 
-A solitary butterfly takes a moment to rest, before fluttering over the Lake's surface.
-**Sinclair:** That butterfly looks similar to the one we saw in the Lobotomy Corp. Branch.
-**Meursault:** It appears to be the exact same Butterfly.
-**Hong Lu:** I'm envious. To be able to cross the Lakes so unbound, so freely like that.
-**Dante:** What do you think his deal was? Rim...
-**Dante:** He did help us at the end of the day, but...
-**Faust:** He has certain expectations of us. I expect that he will return.
-**Heathcliff:** I don't like being a pawn in some dodgy bloke's games.
-**Sinclair:** I think... he was watching us from a short distance away. Maybe a step away.
-Ishmael was gazing beyond the Lake's horizons.
-She no longer casts her gaze into its waters.
+Motyl przysiada na chwilę, po czym odlatuje nad jeziorem.
+**Sinclair:** Podobny do tego, którego spotkaliśmy na statku-filii Lobotomy.
+**Meursault:** Wygląda na dokładnie tego samego motyla.
+**Hong Lu:** Zazdroszczę mu, że może tak swobodnie przelecieć nad jeziorem.
+**Dante:** Kim on właściwie był? Ten cały Rim.
+**Dante:** Koniec końców nam pomógł, ale…
+**Faust:** Czegoś się po nas spodziewa. Przypuszczam, że jeszcze wróci.
+**Heathcliff:** Paskudne uczucie, jakbym robił za pionka w czyichś szachach.
+**Sinclair:** Jakby… przyglądał się nam z pewnego dystansu.
+Ishmael od dłuższej chwili wpatruje się w dal, ponad jeziorem.
+Nie spogląda już w dół, w wodę.
 **Dante:** Ishmael.
-**Ishmael:** Oh, I was reading the winds.
-**Outis:** We're cutting it close. I expect to see the Waves rushing in our direction at any minute.
-**Ishmael:** ... Heh.
-Ishmael chuckled lightly.
-**Ishmael:** Then let's face it head-on this time. Ready, Dante?
-**Dante:** I... don't know how to sail.
-**Ishmael:** Haah... Don't you understand? After all that? It doesn't matter how good of a sailor you are.
-**Ishmael:** What's important... is that someone is there to help steer you right.
-**Ishmael:** And as the first mate of this ship, I'll trust and follow your directions.
-**Ishmael:** So... you're my Captain. For now.
-**Ishmael:** My skiff will go on an adventure of its own one day. But for now, I've tied that skiff to a bigger ship called Limbus Company and you.
-**Ishmael:** Because I really want to find out what's waiting for me at the end of this voyage.
-**Ishmael:** ... Besides, you guys are the only friends I have left.
-**Dante:** Ishmael...
-**Ishmael:** I'll trust your decisions and your orders, Captain. But I'm not going to just accept them at a face value. I'll constantly question and try to understand them.
-**Ishmael:** So that when I see that my compass no longer aligns with yours, I can take my skiff and sail away.
-**Ishmael:** So that I won't let anything consume me again. So that I won't lose myself again.
-I can see the Waves rushing toward us from a distance.
-The Waves are as colossal as always. There is a little fear in my heart.
-Yet...
-**Dante:** Well, I think we can manage that.
-**Ishmael:** Heh.
+**Ishmael:** Ach, patrzyłam, skąd wieje wiatr.
+**Outis:** Czas prawie minął. Lada chwila nadciągną fale.
+**Ishmael:** …Hm.
+Ishmael parsknęła cichym śmiechem.
+**Ishmael:** Może tym razem stawimy im czoło? Gotowy, Dante?
+**Dante:** Ja… nie umiem żeglować.
+**Ishmael:** Ha, wciąż pan nie rozumie? Choćby się nie wiem jak dobrze umiało prowadzić statek…
+**Ishmael:** …najważniejsze, żeby ktoś wskazał właściwy kierunek.
+**Ishmael:** A ja, jako pierwszy oficer tego statku, będę płynąć, ufając kierunkowi, który pan wskaże.
+**Ishmael:** Czyli… teraz to pan jest moim kapitanem. Na razie.
+**Ishmael:** Moją łódeczkę, którą kiedyś wypłynę na przygodę, przywiążę do pana i do wielkiego statku zwanego Limbus Company i popłynę za wami.
+**Ishmael:** Bo naprawdę jestem ciekawa, co czeka na końcu tego rejsu.
+**Ishmael:** …Poza tym nie mam już innych przyjaciół niż wy.
+**Dante:** Ishmael…
+**Ishmael:** Ale ufając decyzjom i rozkazom kapitana, będę je też nieustannie podawać w wątpliwość, dopytywać i rozważać.
+**Ishmael:** Żeby móc w każdej chwili odpłynąć własną łodzią, jeśli mój kompas w końcu rozejdzie się z pańskim.
+**Ishmael:** Żeby już nigdy. Nie dać się pożreć i nie stracić siebie.
+Z daleka nadciągają fale.
+Wciąż ogromne. Nawet trochę mnie przerażają.
+Ale…
+**Dante:** Cóż, nie takie, żebyśmy nie dali im rady.
+**Ishmael:** Hm.
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Outis:** Waves incoming in 15 seconds. Get to the helm, Swab— No.
-**Outis:** First mate Ishmael.
-**Ishmael:** You're not even the Captain, Outis. Come on.
-**Charon:** Sorry for intruding.
-**Charon:** But Charon's got the helm. Hold on, everyone.
-**Outis:** Khm...
-**Ishmael:** Haaah...
-Now that's a proper Ishmael sigh. I haven't heard her do that in a long while.
-With it, she tightly gripped a handle of the bus, her gaze fixed on the approaching Waves.
-Determined to never allow herself to be swept up by the tempest that the waves bring.
-Her hair, the color of sunset, flows and flutters in the wind.
-**Ishmael:** The wind feels... nice.
-**Ishmael:** It's a perfect breeze to push us toward a new voyage.
-**Charon:** Mhm. Voyage to ice cream. Splish splash.
+**Outis:** 15 sekund do zetknięcia z falą. Do steru, foko… Nie.
+**Outis:** Pierwszy oficerze Ishmael.
+**Ishmael:** Jak na kogoś, kto nawet nie jest kapitanem, za bardzo się tu rządzisz, Outis.
+**Charon:** Przepraszam, że psuję nastrój.
+**Charon:** Ster trzyma Charon. Wszyscy łapać się uchwytów.
+**Outis:** Ekhm…
+**Ishmael:** Haa…
+Z tym dawno niesłyszanym westchnieniem, tak bardzo w stylu Ishmael,
+Ishmael mocno chwyciła uchwyt i spojrzała prosto na nadciągające fale.
+Z determinacją w oczach, jakby już nigdy nie miała dać się porwać wichrowi, który niosą.
+Włosy Ishmael w kolorze zachodu słońca falują na wietrze.
+**Ishmael:** Wiatr… jest przyjemny.
+**Ishmael:** W sam raz, żeby wypłynąć w nowe strony.
+**Charon:** Mhm. Płyniemy na lody. Chlup, chlup.
 
-#### The Great Lake
+#### Gdzieś na Wielkim Jeziorze
 
-**Hermann** (*N Corp.*): My, what a mess...
-**Ahab** (*???*): …….
-**Ahab:** Is it still... not in your sights...?
-**Ahab:** That cannot be... We must continue our search... Comb... every corner...
-**Hermann:** Sorry that the Whale died.
-**Hermann:** But you don't have to completely give up on life, do you? What you've lost is but a 'single' Whale.
-**Ahab:** You... You're here to point and jeer at this Captain Ahab, have you...?
-**Hermann:** Captain. In this world of infinite possibilities... Do you really think that there is but a single Pallid Whale?
-**Ahab:** …….
-**Hermann:** Yes, now there's a spark in your eyes. I think we're starting to understand each other.
-**Hermann:** I'll help you kill that Whale. And I'll make sure that you're the one who gets to do it this time.
-**Hermann:** So that you may hunt every Pallid Whale in every world.
-**Hermann:** All I require from you is your staunch determination and conviction.
-**Hermann:** So, is that more than enough reason for you to come aboard my ship?
-**Hermann:** Let's make this voyage a good one.
+**Hermann** (*N Corp.*): Cóż za opłakany widok…
+**Ahab** (*???*): …
+**Ahab:** Nie widać go…? Wciąż…?
+**Ahab:** To niemożliwe… Trzeba go dalej tropić… przeszukać każdy kąt…
+**Hermann:** Przykro mi, że ten wieloryb zginął.
+**Hermann:** Ale nie trzeba od razu porzucać woli życia, prawda? Straciłaś tylko “jednego” wieloryba.
+**Ahab:** Przyszłaś… wyśmiać… Ahab…
+**Hermann:** Pani kapitan. Naprawdę sądzisz, że w tym świecie wszystkich możliwości jest tylko jeden Blady Wieloryb?
+**Ahab:** …
+**Hermann:** Tak, o to spojrzenie mi chodziło. Teraz możemy się dogadać.
+**Hermann:** Tym razem pozwolę ci własnoręcznie zabić wieloryba, którego szukasz.
+**Hermann:** Żebyś zabiła Blade Wieloryby wszystkich światów.
+**Hermann:** Potrzebuję tylko twojej niezłomnej determinacji i wiary.
+**Hermann:** No więc, teraz masz już dość powodów… by wejść na mój statek?
+**Hermann:** Niech to będzie przyjemny rejs.

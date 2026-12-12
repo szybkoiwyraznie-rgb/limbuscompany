@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=lcb_checkup_reward_popup_desc].content": {
-      "pl": "Zdobywaj <color=#ac1605>[Zgromadzone Dane]</color> przez:\npierwsze ukończenia etapów i lochów wydarzenia oraz Lustrzane Lochy.\n\nW oknie <color=#ac1605>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#ac1605>[Zgromadzone Dane]</color>.",
+      "pl": "Zdobywaj <color=#ac1605>[Zgromadzone Dane]</color> przez:\npierwsze ukończenia etapów i lochów wydarzenia oraz Lochy Lustra.\n\nW oknie <color=#ac1605>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#ac1605>[Zgromadzone Dane]</color>.",
       "kr_sha256": "cfa868fa0bcb35a6ac709a4f14bc8c7e2e9309fc0e9d65392cf69d3cbb85d007",
       "en_sha256": "cb8b62906fab33bae07245f1930ba2f17dd07f23e8b25873d7811252a41d480e",
       "origin": "ai"
@@ -49,13 +49,13 @@
       "origin": "ai"
     },
     "dataList[id=lcb_checkup_rewardpage_desc].content": {
-      "pl": "Zdobywaj <color=#ac1605>[Zgromadzone Dane]</color> za pierwsze ukończenia etapów wydarzenia i Głównej Fabuły oraz Lustrzane Lochy.\nDodatkowo z pewnym prawdopodobieństwem zdobędziesz <color=#ac1605>[Poufne Dane]</color>.\n\n<color=#ac1605>[Poufne Dane]</color> od razu zamieniają się na 20 <color=#ac1605>[Zgromadzonych Danych]</color>.",
+      "pl": "Zdobywaj <color=#ac1605>[Zgromadzone Dane]</color> za pierwsze ukończenia etapów wydarzenia i Głównej Fabuły oraz Lochy Lustra.\nDodatkowo z pewnym prawdopodobieństwem zdobędziesz <color=#ac1605>[Poufne Dane]</color>.\n\n<color=#ac1605>[Poufne Dane]</color> od razu zamieniają się na 20 <color=#ac1605>[Zgromadzonych Danych]</color>.",
       "kr_sha256": "ba9ca3f48caf12d84a30ef1005538384b25942b221cfaa0781860f2e9b4bc9c3",
       "en_sha256": "53f2fdaf88a28db20ecdf8035784ffe65158a7a5578ab844e664a3984ac8c1cc",
       "origin": "ai"
     },
     "dataList[id=lcb_checkup_scrap_guide_desc].content": {
-      "pl": "!!! Sprawdź, czy to jest gdziekolwiek używane — jeśli nie, usuń !!! Ukończywszy etapy wydarzenia lub Głównej Fabuły albo Lustrzane Lochy, z pewnym prawdopodobieństwem zdobędziesz <color=#ff99e6>[Poufne Dane]</color>.\n\n<color=#ff99e6>[Poufne Dane]</color> od razu zamieniają się na 20 <color=#ff99e6>[Zgromadzonych Danych]</color>.",
+      "pl": "!!! Sprawdź, czy to jest gdziekolwiek używane — jeśli nie, usuń !!! Ukończywszy etapy wydarzenia lub Głównej Fabuły albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#ff99e6>[Poufne Dane]</color>.\n\n<color=#ff99e6>[Poufne Dane]</color> od razu zamieniają się na 20 <color=#ff99e6>[Zgromadzonych Danych]</color>.",
       "kr_sha256": "519dffdf8dc652d5e666fe20765bbec09fd9a5d2b4f33e362986d55bc5c7451d",
       "en_sha256": "0e84da411ff55d7a07fbf78773a05eef3bff296d84641cf539e98544978e2a19",
       "origin": "ai"

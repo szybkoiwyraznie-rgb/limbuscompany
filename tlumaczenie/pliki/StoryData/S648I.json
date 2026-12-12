@@ -1,0 +1,259 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Faust, jeśli tutaj nic się nie poprawi…>",
+      "kr_sha256": "6466ef02e32b1de68abac28014228ab8fe87fe5e60161b351bc299d033cc9ad0",
+      "en_sha256": "f175f91f142d1049591f04428854d74ec1834d68d54ca310e6553de9b4754aea"
+    },
+    "dataList[id=10].content": {
+      "pl": "Dante.",
+      "kr_sha256": "ec32b42873da9ddf29081348147112119bae1cf32b8ca2a8a12f0bb497b17ac9",
+      "en_sha256": "07ca28a6406c422a07c7dc76b404adc1ccbe91f0e5ce4f24e84198d3865133f3"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ty też piszesz pamiętnik.",
+      "kr_sha256": "59f0c0a36ec72dcac7fe39d6e6cde2246d95367d7b042f2b96baeb13bf74ae56",
+      "en_sha256": "9a21d340b6bcf85a1d0988bd33466182aefe9eb976bc7479c9d2f8ceb282c16f"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ściśle mówiąc, to nie pamiętnik. Nie zapisuję w nim, co robiłem każdego dnia…",
+      "kr_sha256": "05a403b971ebb2b1a47aa1a5184d18ac835f7eadb1c0937a81d307f66aae8450",
+      "en_sha256": "1916105c210a12730dbeb66445b1494e7ea49a62dba81ca2e68fa17bef98227c"
+    },
+    "dataList[id=14].content": {
+      "pl": "To też pamiętnik.",
+      "kr_sha256": "6957fa2f6bf4d9d41cfb52bc4656a889d9228e1b804de3a2dcbba368a4cc3be4",
+      "en_sha256": "e1821c7e55c4a81740ecc0125142c3107221275261487e1c5a2037f788af46fa"
+    },
+    "dataList[id=15].content": {
+      "pl": "Zapis życia.",
+      "kr_sha256": "209d4580eaab264c550cb8e9c14a918a617c61f99843710aec77113685e43607",
+      "en_sha256": "eb4eb4257bb8addb96c4e991078c79122a00ccfc7ba8efb5476b36bafde837ac"
+    },
+    "dataList[id=16].content": {
+      "pl": "W takim razie… można chyba tak powiedzieć.",
+      "kr_sha256": "b26f45c2c96b49efd65e25b88cd6d043206769c85da5ae642a4a1b61e9ac6afd",
+      "en_sha256": "e33a2d4170490176306cf474bff8a6ee14b8fa446ca6b8eabb4704271746d8f5"
+    },
+    "dataList[id=17].content": {
+      "pl": "Catherine.",
+      "kr_sha256": "7fea5141b32bdc9eb7f04488a3da405015f6789c2efbb4993f3041ab78e17e69",
+      "en_sha256": "5e71af76464015eb3edcc4bf8abe76d5a68801eab1d3eb95629e385cc13d2eea"
+    },
+    "dataList[id=18].content": {
+      "pl": "Pamiętnik pisałam o świcie, w najcichszej porze dnia.",
+      "kr_sha256": "653c0e955b35bccba2b3a2c22ec71c3701890e16f448c9ddad9dc2ffdb0e5e5f",
+      "en_sha256": "41e5e3b6b1d2d70933291a1ad9bedd819dabae1259fa05cd6ec7af279aef54fa"
+    },
+    "dataList[id=19].content": {
+      "pl": "Zwłaszcza kiedy trawiła mnie gorączka. Nie mogłam wytrzymać, dopóki nie wyrzuciłam z siebie na papier wszystkich swoich przewin.",
+      "kr_sha256": "ee677841b118b1964faf447f37d3093dd597a12358cec5c52987b17558024c2e",
+      "en_sha256": "d3ca0e070a5b4d54a51c0c24b41e89ed72234230fc3d94692e6f86500d7584ea"
+    },
+    "dataList[id=1].content": {
+      "pl": "<…co się z nimi stanie?>",
+      "kr_sha256": "3e0038aa24cae71fa4d8d9931e0669bb424c350791450fd25cd889dc0d436323",
+      "en_sha256": "afa932be88c235c86964e7cb0b5330570bdda06a7b79ea6f81fe729bd284ac1f"
+    },
+    "dataList[id=20].content": {
+      "pl": "W pamiętniku pisałam o wszystkim szczerze.",
+      "kr_sha256": "befbde32d7b12eb0dcd79c0fbd204baa864723c478495ad6bcab531104c22b65",
+      "en_sha256": "1fd2304d8cd1f40bac6ba797b1c5ed0b1ff975be325657c42deb7dd7950ddcd5"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=22].content": {
+      "pl": "Za to poza pamiętnikiem byłam chyba najmniej szczera ze wszystkich.",
+      "kr_sha256": "9acf4bddff556bdcc56d1866100660c5de0126eab67959b8fd29ca5b35d0ee41",
+      "en_sha256": "bdc3c23c28601f4892ed7a24326e8d2a28da30d2ccbb172afd63f9be4349a406"
+    },
+    "dataList[id=23].content": {
+      "pl": "Sama ukrywałam przed tymi, których kochałam, co naprawdę czuję, i nic nie mówiłam… a i tak zawsze się złościłam, że nie rozumieją mojego serca.",
+      "kr_sha256": "4809f0889a748b32e51cec8fed185dee790d3efd8447fbf6acd9f7833a866ad1",
+      "en_sha256": "4fcc1a438383980259d978dc88b85486afbc7357ed4d5fdc62779e94db22e749"
+    },
+    "dataList[id=24].content": {
+      "pl": "Heathcliff nigdy się nie dowie.",
+      "kr_sha256": "05b31a7158378060215cc5ed1b569565bba70917f036a8ab61d8b8b16a87be8e",
+      "en_sha256": "1b17a62c8e83d73a78457a1babebb7fccf777ad094d4c6b67c832abb067eb52d"
+    },
+    "dataList[id=25].content": {
+      "pl": "Jak bardzo ja…",
+      "kr_sha256": "622a537c2d72fde43406becf78b7cd6b6462361ca669b54dbc8300e27616e671",
+      "en_sha256": "e357f8b0415a6d9586d81942ee00837936853f9b5a18a196ee4525865ac0957c"
+    },
+    "dataList[id=26].content": {
+      "pl": "Jak bardzo…",
+      "kr_sha256": "759a31b49f13ad1140415636a0946d6cf90957defcadb32c4a8e470f61b86af8",
+      "en_sha256": "757e2709fbcb9b77c4290a96604beac32e268904e5b2e2e70260e94a67d1f743"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie, ja muszę wiedzieć.",
+      "kr_sha256": "51eb9c320fedde97880cdba8267049cd7c55932b8efd8f6953999b6c04ab1f47",
+      "en_sha256": "ebd58e753187aef19ebfaf70fb2673204eb8e19a85af2e38ce5f3a7837c3a755"
+    },
+    "dataList[id=28].content": {
+      "pl": "Heathcliff? Jak się tu dostałeś?",
+      "kr_sha256": "30b051dfb3dd5e5f89e3f8e731f1092e2f3828f0da4ea63bcbb7d2f37c11dc92",
+      "en_sha256": "531b192ea5db0c25a61746a0553458b18748ce14d41486424465e0d35841302c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Żeby tu dojść, potrzebowałem mnóstwo odwagi.",
+      "kr_sha256": "cb08d1b0cfa908e4c40e236b236be6571e741940e3cf705e15440f634c64565a",
+      "en_sha256": "c5521d2227690b5e5f99c00e5aaaff570a8cae36badc9effbd011b529d1b8875"
+    },
+    "dataList[id=2].content": {
+      "pl": "Król Olch Heathcliff, gdy już unicestwi pana Heathcliffa, będzie przechodził przez wszystkie światy i unicestwiał kolejnych Heathcliffów…",
+      "kr_sha256": "88e2e4df2a8bd5ebe7926a65e951831e3c739b06cb76303639dce13dbb9f4cd5",
+      "en_sha256": "043dfbbfd4ce130e89d293751509c4a141c37b8abd9743978e6d0309a1a2e2e3"
+    },
+    "dataList[id=30].content": {
+      "pl": "Catherine.",
+      "kr_sha256": "7fea5141b32bdc9eb7f04488a3da405015f6789c2efbb4993f3041ab78e17e69",
+      "en_sha256": "5e71af76464015eb3edcc4bf8abe76d5a68801eab1d3eb95629e385cc13d2eea"
+    },
+    "dataList[id=31].content": {
+      "pl": "Tak łatwo mnie powalasz…",
+      "kr_sha256": "c2fd2edbad187b0a5795c6615de0140d0013220b5fd02ab6a8318d8a35b697b4",
+      "en_sha256": "03487301ed22c496ce2e0979311102e06888cb4bde7bf505974d29a48df4d2f4"
+    },
+    "dataList[id=32].content": {
+      "pl": "…i sprawiasz, że jestem niczym.",
+      "kr_sha256": "52400679f11f6cbea8f70ec1f3c2fef165373cf0cf07e2cdd73fc70760bb2af8",
+      "en_sha256": "229de19760e390c9ac63c161a7a50a76f14d007ce8a98165e4f2fd56bed30675"
+    },
+    "dataList[id=33].content": {
+      "pl": "Kiedy przychodziłaś, szalałem z radości, a kiedy na mnie spojrzałaś, cały dzień był szczęśliwy. Jak klęska żywiołowa.",
+      "kr_sha256": "a3adc8009fac99800aebda7a98a736ad6ad45611e40f8f44021f4ba00ef16253",
+      "en_sha256": "7e1484dd17aa6100d6279abe2949964b2e8979ecf995035e943511f86fc60958"
+    },
+    "dataList[id=34].content": {
+      "pl": "A ja tę klęskę, gwałtowną jak burza…",
+      "kr_sha256": "993c06986ef1bd37c86fc3ff0a2ea78a4b130a5acef759cc79f46c703a89a8d3",
+      "en_sha256": "4190281109ae6e6e56600fc47b0f1d19491c5699c55f032f51566e7b75869738"
+    },
+    "dataList[id=35].content": {
+      "pl": "…ani przez chwilę nie przestałem kochać, Catherine.",
+      "kr_sha256": "ac6656be3597faa009e3056755235d895c9f6deb2728870b951078edd94f7632",
+      "en_sha256": "b673f6bfc82f9060d44ac3922662052c7fa5c87982bb9ace1ac71f6507f12d95"
+    },
+    "dataList[id=36].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=37].content": {
+      "pl": "Dziękuję, że zebrałeś się na odwagę.",
+      "kr_sha256": "6d309099c18d29afbce77fba149710ee9b5fe246c2020a01fcc5913d311934ee",
+      "en_sha256": "4e6c19277034fb4588e1aef3b94457383a5034d983471229fb4292b355c841af"
+    },
+    "dataList[id=38].content": {
+      "pl": "Nasze serca…",
+      "kr_sha256": "dd37965770bcc6bfeef22338d1ab5114d246188f4947e8b22aa211a997a5e8b3",
+      "en_sha256": "b0de4a6597072ad8918449fcaf644a157a54c433928809f305c9ce240d70c682"
+    },
+    "dataList[id=39].content": {
+      "pl": "…wreszcie przestały się rozmijać.",
+      "kr_sha256": "de2a6e9f05aeadf17b0b458923eeac92e3ee0ee3e3699a7d635026c59f4923f3",
+      "en_sha256": "c9340d76642bb6a27788576fc168b0525975827d29ba9055d66e42dcaceba655"
+    },
+    "dataList[id=3].content": {
+      "pl": "…a jeśli przywołanie Catherine się powiedzie, ona również będzie wędrować przez wszystkie światy i powoływać do życia kolejne Catherine.",
+      "kr_sha256": "ca164bf1a7a9d7cbeb3833b6595aa0d45cec044877bd3804eaa586b4d119f85e",
+      "en_sha256": "bb8c8ce3dfca0bc6c407fe0f9987a19a360bc7ec02b83c8bcb58521c8991ec5b"
+    },
+    "dataList[id=40].content": {
+      "pl": "Dante, mogę na chwilę pożyczyć twój pamiętnik?",
+      "kr_sha256": "6c9bfdf868cabf62248c1efdcd35ea9ac137d71cffef7046134eef536651a1ac",
+      "en_sha256": "1d3843d5f7f7bde594374521c3385e6d005f03ee7a7321aaf0b4cc7df5cdd882"
+    },
+    "dataList[id=41].content": {
+      "pl": "Złota Gałąź ma o wiele większą moc, niż myślałam.",
+      "kr_sha256": "ddfe7af4136f9af1ffcfdd04b956cae99234010c9b0c80d1ebc9dc5045af2dc2",
+      "en_sha256": "09384540e562f708d8ead476c686a2bd40d493ddd57426c2a4cc0ffc5ca71e3d"
+    },
+    "dataList[id=42].content": {
+      "pl": "Jaką…?",
+      "kr_sha256": "89b9dfd771b14eacbe741267b798394ad62837bd0430f46a7bd7f24abfcd70d1",
+      "en_sha256": "eeeff64387a46cd01b14efa536c7b9d6f80e4ab2978013b108f327ebaca0b58f"
+    },
+    "dataList[id=43].content": {
+      "pl": "Przecież dotąd spełniała twoje życzenia.",
+      "kr_sha256": "beb9ca7c42e8de36e28c34eed7aec20942d500a1779d7260656d4ac5c2287fb2",
+      "en_sha256": "28d6b9a5484598ba44cecdafb6a1e3b68066bf7fe0a0b342707f96042550cf3a"
+    },
+    "dataList[id=44].content": {
+      "pl": "Więc…",
+      "kr_sha256": "44d3c08717b1efbfbdcf02906381e22019eb1dea6e0aa885b247e21e854a199a",
+      "en_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe"
+    },
+    "dataList[id=45].content": {
+      "pl": "…sposób, żeby mój Heathcliff był szczęśliwy…",
+      "kr_sha256": "d4824eb47522fd266e0aabdf14d12bec43baa85d05ff62364b0866b3edd522aa",
+      "en_sha256": "58744c7ea8689353f283fe9138db95b79ed7086cc08d10e39b8f13ad201d3f5d"
+    },
+    "dataList[id=46].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=47].content": {
+      "pl": "…znajdzie się w twoim pamiętniku.",
+      "kr_sha256": "6333819aac298a1e9fd47140c7499854625aab41a6abb0393e9c254726b64872",
+      "en_sha256": "24ce9a7107c24dc2e6eab0d3e93177a67d932df7af41319676457d66de909416"
+    },
+    "dataList[id=48].content": {
+      "pl": "Więc ja…",
+      "kr_sha256": "75488ccafe718fff74458e2c9c650fe636f9d46e7847dfc6c38ac920b28adc50",
+      "en_sha256": "e7dacccd58dda629b99054188590e0ce77cdc51d9e4ec0b4880d2ad9c5ce6619"
+    },
+    "dataList[id=49].content": {
+      "pl": "…spojrzałem na ekran mojego terminalu, który uważałem za zwykłe urządzenie do zapisywania.",
+      "kr_sha256": "4d9d1121931717e7294a2bb4a078fe2dd5c2478b3a4540778964950f35876201",
+      "en_sha256": "3efa853e0dcde08712d6560a1d7913f253c32357cd93857ea00702a5e978c7b9"
+    },
+    "dataList[id=4].content": {
+      "pl": "<A na końcu…?>",
+      "kr_sha256": "cf4f3ad418d4669cd2fcdedd046d875c01f5bde4bb2aafda6c1b3c6420e65275",
+      "en_sha256": "92f48fd75f42f6d769316c9c603b11ab0a094c52c57aea6cfbc91929296fa447"
+    },
+    "dataList[id=50].content": {
+      "pl": "Dziękuję, że powiedziałeś to pierwszy, Heathcliffie.",
+      "kr_sha256": "4a5886210e09ed36e9145aa7041a7855ffc6dc18af007aa3464fb4ad3e80d799",
+      "en_sha256": "3a726623e5aafdaed64f2fc57cdcd56cd04f0f7fc92b367419ecf0d193a3bf91"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ja też kocham nie Heathcliffa ze wszystkich światów…",
+      "kr_sha256": "684174fc74c20e9c73916e1db09d727f375ee2997b53717ec428cba017a5a14d",
+      "en_sha256": "0dc56f11c7ee4ef9cb86591fcc467e4a14a5cf5557bbebaeafb3526d017f816f"
+    },
+    "dataList[id=52].content": {
+      "pl": "…tylko ciebie. Takiego, jaki jesteś teraz.",
+      "kr_sha256": "e0d088666f087bbfcd5d6aa2abfb5c25c55ccc0807b30de3b5a65870856ec254",
+      "en_sha256": "6f118669dbef2cccb8757b565a8d04672032d53e46395fbaad1430fe5dcd17fd"
+    },
+    "dataList[id=5].content": {
+      "pl": "Na końcu… zostanie chyba tylko krzyk tych dwojga, Heathcliffa i Catherine.",
+      "kr_sha256": "d78691822eb1efa82bd9219baa4c741373f062b4b1aa1a14de758ce9b65309dd",
+      "en_sha256": "38f023889b8aab4a63ccaaea4b9afaa519d4fae0dca218f824028f0ce29896a4"
+    },
+    "dataList[id=6].content": {
+      "pl": "<…Hę?>",
+      "kr_sha256": "bcc109d9c20972440fba337078b99d9728f98e6e9d41d76ea13c96ae9dcf49be",
+      "en_sha256": "9eafee0722ef19b014319e6796f0813278dbd3006caaa9ff061055ed923c12da"
+    },
+    "dataList[id=7].content": {
+      "pl": "<Z terminalu… dochodzi jakiś dźwięk…>",
+      "kr_sha256": "e24c4e1b8f8f496d59664945109ad09d143c95e4d0f4c0f72bce99b34f9eb460",
+      "en_sha256": "957d576ac3d8e197df1e7e2927a25efa4850bc91577aac153a7b63693c52bb9c"
+    }
+  }
+}

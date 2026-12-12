@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=ego_gift].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=ego_gift_combine_explain_no_item_list].content": {
-      "pl": "Brak powiązanych receptur syntezy Darów E.G.O.",
+      "pl": "Brak powiązanych receptur syntezy E.G.O Gift.",
       "kr_sha256": "1f4e4a2d7a3fa5fd045f118abd896161d4eae00856409c1bb6b0adbed2f02f95",
       "en_sha256": "27054ef28301151af9573907db7c733c91747351ee9909364e1a11cfc10aaca0",
       "origin": "ai"
@@ -325,13 +325,13 @@
       "origin": "ai"
     },
     "dataList[id=ego_gift_effect_format].content": {
-      "pl": "Efekt Daru E.G.O 「{0}」",
+      "pl": "Efekt E.G.O Gift 「{0}」",
       "kr_sha256": "6ee8f4053accc6a53caf0b882362b7be01f1ed9956bd4788348f2e0bf69eacd0",
       "en_sha256": "73798bbeb30e447d754e6df6c5e846e0a4572c0147a3d8f96cb53a8244cb7b8c",
       "origin": "ai"
     },
     "dataList[id=ego_preview_notice].content": {
-      "pl": "Na tym ekranie wyświetlany jest maksymalny poziom Splotu Nici E.G.O.",
+      "pl": "Na tym ekranie wyświetlany jest maksymalny poziom Interpretacji Anomalii E.G.O.",
       "kr_sha256": "6608bb99f4e0b67aa80f7bfafa5f00b618f2ba8cf8060197280bd3c006bf29d8",
       "en_sha256": "4eeeb19d421a46ee1dcc38bf19cb77b7b2b2ae73d5ec5234acfeee0cc22e396a",
       "origin": "ai"
@@ -991,13 +991,13 @@
       "origin": "ai"
     },
     "dataList[id=mainui_abnormality_analysis].content": {
-      "pl": "Splot Nici",
+      "pl": "Interpretacja Anomalii",
       "kr_sha256": "92c48bfa94cdf90c990c236c2c639ea41b2489a704a8ce9a00f55787edc271dc",
       "en_sha256": "358844d8ed1b124df0d9b2b23efd54492b1705616e8c121db7bcaa9d39137163",
       "origin": "ai"
     },
     "dataList[id=mainui_abnormality_analysis_level].content": {
-      "pl": "Poziom Splotu Nici",
+      "pl": "Poziom Interpretacji Anomalii",
       "kr_sha256": "f8564156d508512a8fedbccb6fe8bd56db33b461fa10c3b9ba6d42a0f58d286d",
       "en_sha256": "a8fd423db94231962ad70ddf8098f6e46b53734624b22f71edcb000d3fae2c91",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_analysis].content": {
-      "pl": "Splot Nici",
+      "pl": "Interpretacja Anomalii",
       "kr_sha256": "7cebddfbc69e9faf8925b99f0eeb92c4d66715d0cf48a8ce56542865f1461874",
       "en_sha256": "892753b1175aec6d7dee187b40ba2a2808719ba4f071e2a0f53f4da482d37899",
       "origin": "ai"
@@ -1171,7 +1171,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_battleselection_everydungeon].content": {
-      "pl": "Lustrzane Lochy",
+      "pl": "Lochy Lustra",
       "kr_sha256": "2317f4133280cdc740348b484a5e263c6c1757d20935498dd9fa7d6a05f418b5",
       "en_sha256": "a35363b9f083591460a3edb04d6f661f8f27f7238689f2319cdadfa4cad1cdee",
       "origin": "ai"
@@ -1315,7 +1315,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_ego_awaken_completion].content": {
-      "pl": "Splot Nici Ukończony",
+      "pl": "Interpretacja Anomalii ukończona",
       "kr_sha256": "5e45dbbc69f6296fe9a2136ae00c629458bf37110d03f8e22d7673a82e001e0f",
       "en_sha256": "093cc053eea9d4e052745c21a78a16870423117667b490e95526eb1fdacd1915",
       "origin": "ai"
@@ -1411,25 +1411,25 @@
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_11_open_day].content": {
-      "pl": "Wydobycie PD #8 (Kłucie) jest otwarte w środy, czwartki i niedziele.",
+      "pl": "Wydobycie PD #8 (Przebicie) jest otwarte w środy, czwartki i niedziele.",
       "kr_sha256": "649a67789fdff4c0662876224f35df5318f7e7a8c51f4dea9785d5967979dea0",
       "en_sha256": "9320d5c74c565ef3e03d68d310fd1d8abed52057d3281042eefd39f4baf8ae27",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_11_title].content": {
-      "pl": "Wydobycie PD #8 (Kłucie)",
+      "pl": "Wydobycie PD #8 (Przebicie)",
       "kr_sha256": "fd45f95cf7c7d925b01d2ac9dca7966fd774865e54f09c7909914f95842c92fb",
       "en_sha256": "84c6b0970be2b0b6b670832a527cc1256a717139afb82efa12032bfbe5cf4044",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_12_open_day].content": {
-      "pl": "Wydobycie PD #8 (Obuch) jest otwarte w piątki, soboty i niedziele.",
+      "pl": "Wydobycie PD #8 (Uderzenie) jest otwarte w piątki, soboty i niedziele.",
       "kr_sha256": "daa39d4181e2fd6d84f3ab5401df648dd8a37071a2b90fa640858383bfe76ff5",
       "en_sha256": "7e35b7e82db820accc5c975470376bbf75b649734003ed42ed5d50433abf9afb",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_12_title].content": {
-      "pl": "Wydobycie PD #8 (Obuch)",
+      "pl": "Wydobycie PD #8 (Uderzenie)",
       "kr_sha256": "8e9960a380933ee5ecbb9ee6955887f6e9f3037e914e85936f7ea7b7baef4683",
       "en_sha256": "ecf6ed48b4fa9b9de11743f54e500ccc33a1b44477abcd9d639aae10837f6429",
       "origin": "ai"
@@ -1447,25 +1447,25 @@
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_14_open_day].content": {
-      "pl": "Wydobycie PD #9 (Kłucie) jest otwarte w środy, czwartki i niedziele.",
+      "pl": "Wydobycie PD #9 (Przebicie) jest otwarte w środy, czwartki i niedziele.",
       "kr_sha256": "0947a7b045f95fc4746930f1deeba9b875ca7b12a9c305f3a8742d5269b43c7e",
       "en_sha256": "9b031e259558bdd19eb196c2783d9552440459a1ca045e62c68c2b92d6848d24",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_14_title].content": {
-      "pl": "Wydobycie PD #9 (Kłucie)",
+      "pl": "Wydobycie PD #9 (Przebicie)",
       "kr_sha256": "40bede5ddd95a6b577e8efe4798bd1d626da0ea2966c735f13af681693f0d92b",
       "en_sha256": "cb3dc07053a1d2359b1e6fd714445ccfab09899bae935a369325749345f19837",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_15_open_day].content": {
-      "pl": "Wydobycie PD #9 (Obuch) jest otwarte w piątki, soboty i niedziele.",
+      "pl": "Wydobycie PD #9 (Uderzenie) jest otwarte w piątki, soboty i niedziele.",
       "kr_sha256": "5fa88335f975e841674fa25a5a2b9dd4e0f5eb4bbec73a3bfc97d7abc2d59987",
       "en_sha256": "13257bc4c32ad756a7f6c1f55e0e34d4dc900ebfc5f0714765cbecfea2045848",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_15_title].content": {
-      "pl": "Wydobycie PD #9 (Obuch)",
+      "pl": "Wydobycie PD #9 (Uderzenie)",
       "kr_sha256": "fd7a2a486370a76251ba188a7fbbd1f71014cc84981a664fc356c12a9ac4798c",
       "en_sha256": "ae687908da0eaf72a5ffb1298043396dc6bd382c79663f0701a4cb36e684b3ea",
       "origin": "ai"
@@ -1483,25 +1483,25 @@
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_17_open_day].content": {
-      "pl": "Wydobycie PD #10 (Kłucie) jest otwarte w środy, czwartki i niedziele.",
+      "pl": "Wydobycie PD #10 (Przebicie) jest otwarte w środy, czwartki i niedziele.",
       "kr_sha256": "e4e26a4c90e1bbacf6e5c18390cb9f889ec893e7d6d1c1ae235248901452c0e8",
       "en_sha256": "237dfca4c505f5f68736bf61bbbd75bbb88c1d25a55ca4c82aaef6ea8a673d6e",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_17_title].content": {
-      "pl": "Wydobycie PD #10 (Kłucie)",
+      "pl": "Wydobycie PD #10 (Przebicie)",
       "kr_sha256": "bd0f07105fdedba93c4ebe4bfb745f913ffcee21598004c64aeccbc8de4521ba",
       "en_sha256": "7f451a4ace7e665ad2d79c6d57249398307056ea82a57f9c7a4f3f6525dde0d5",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_18_open_day].content": {
-      "pl": "Wydobycie PD #10 (Obuch) jest otwarte w piątki, soboty i niedziele.",
+      "pl": "Wydobycie PD #10 (Uderzenie) jest otwarte w piątki, soboty i niedziele.",
       "kr_sha256": "0ee0020e5369aff4bf20780ab27eb2a4446fc3dd5b073875f0c8955712ac6783",
       "en_sha256": "4bb685c5c58806c07908caeeb441350613fe6735dc734d30b255891a4a2dbe87",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_18_title].content": {
-      "pl": "Wydobycie PD #10 (Obuch)",
+      "pl": "Wydobycie PD #10 (Uderzenie)",
       "kr_sha256": "4b4230cc4aed74159f3f304194a0b393548031f57577fc4fd7a46659e1e5bd5d",
       "en_sha256": "4a3190415fe88fd1b82dbd09c32a8c4d594a0db99668bf50c5c827cb12e2c741",
       "origin": "ai"
@@ -1519,25 +1519,25 @@
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_8_open_day].content": {
-      "pl": "Wydobycie PD #7 (Kłucie) jest otwarte w środy, czwartki i niedziele.",
+      "pl": "Wydobycie PD #7 (Przebicie) jest otwarte w środy, czwartki i niedziele.",
       "kr_sha256": "5ea8f1582b4e2725f4edf4c2b438acd8729f69e00f2cfee8285f8cba4be92e6a",
       "en_sha256": "b86cc2b6935beb7df9d129493073c3c93a33103206f65b8eb85c0e9a8565036e",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_8_title].content": {
-      "pl": "Wydobycie PD #7 (Kłucie)",
+      "pl": "Wydobycie PD #7 (Przebicie)",
       "kr_sha256": "5e1333223d19c6d4ed3fb3aed839643a35612e1395193fcbab25642e6749a00a",
       "en_sha256": "7163950a389da8798862832ecd0fd9f0112ea4f79f34ee2b2e6f5cb6678df363",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_9_open_day].content": {
-      "pl": "Wydobycie PD #7 (Obuch) jest otwarte w piątki, soboty i niedziele.",
+      "pl": "Wydobycie PD #7 (Uderzenie) jest otwarte w piątki, soboty i niedziele.",
       "kr_sha256": "699ff7ea229e0283dcab5f13af4201ac8b01164fa19c852b97b474cd156d8392",
       "en_sha256": "eb13607242247be7a952ba8283998d831c0d176a47503ddf44e14f3830192f27",
       "origin": "ai"
     },
     "dataList[id=mainui_exp_dungeon_9_title].content": {
-      "pl": "Wydobycie PD #7 (Obuch)",
+      "pl": "Wydobycie PD #7 (Uderzenie)",
       "kr_sha256": "d7576a5085d69f234d71d1f67aeb5aefe235c1d07d49c4e3d57f75835da249e5",
       "en_sha256": "52c6ba73d2528ceda42eca3a80e3d743f6084a0e9b658c64ff692b8ad2a5cb29",
       "origin": "ai"
@@ -2364,7 +2364,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_unlock_condition_by_ego_awaken_level].content": {
-      "pl": "Odblokowanie na {0}. poz. Splotu Nici",
+      "pl": "Odblokowanie na {0}. poz. Interpretacji Anomalii",
       "kr_sha256": "df40424b7f8c6301af76133925d106ff139d178365be2e581a0b0e92f8c846f6",
       "en_sha256": "db7fa80026c0e9ebcfa562427461429732752023be71d272ed7ae18d6ed12b0f",
       "origin": "ai"
@@ -2478,7 +2478,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_opened_desc].content": {
-      "pl": "Odblokowano Lustrzany Loch.",
+      "pl": "Odblokowano Loch Lustra.",
       "kr_sha256": "52fbe006727190a337e8c904610ad594478603679d06c0786be738be150d9c70",
       "en_sha256": "61e92dcede3d8e359fed357210ec3cc2998802b7f1748e90bf01fde1b75bd348",
       "origin": "ai"
@@ -2790,7 +2790,7 @@
       "origin": "ai"
     },
     "dataList[id=progress_ego_gacksung].content": {
-      "pl": "Wykonaj\nSplot Nici",
+      "pl": "Wykonaj\nInterpretację Anomalii",
       "kr_sha256": "142cc48099c8404631e4f934f16dde66eb491397074126720f5c828668796cc0",
       "en_sha256": "e33bb3bdfb410bbbd1f48a85e8f7117d982e6d35c2c5e21805a3e6b7b452d941",
       "origin": "ai"
@@ -3063,6 +3063,12 @@
       "pl": "Cechy Jednostki",
       "kr_sha256": "22d0fe86c49cc638dadf8caad72bb66fb1fd596da255c9714d81e81e459617ae",
       "en_sha256": "f5b6a272bbf57ee2deac69ecaee66a1318ce3720e0d708271c3bfc7955d0bb56",
+      "origin": "ai"
+    },
+    "dataList[id=unitinfo_synergy_member_ego_required_level].content": {
+      "pl": "{0} - Stopień Interpretacji Anomalii {1}",
+      "kr_sha256": "20b4459220f55cb238cd3306861a61c1940c9cb2499ba186e1bd254be70e07fe",
+      "en_sha256": "601b2b055fc0104b46f54b2a2a467908f64cfd3929ba2ef01f0f07a94c9a55eb",
       "origin": "ai"
     },
     "dataList[id=unitinfo_synergy_unsatisfied].content": {

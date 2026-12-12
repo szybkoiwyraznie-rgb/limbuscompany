@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=9835].simpleDesc[abilityID=98352].simpleDesc": {
-      "pl": "Jeżeli jednostka ma Uszkodzenie Nerwów, zużywa je i zyskuje proporcjonalne Podpalenie",
+      "pl": "Jeżeli jednostka ma Uszkodzenie nerwów, zużywa je i zyskuje proporcjonalne Oparzenie",
       "kr_sha256": "9b2098ff64138e02451fbd59598095f9eaf8c53037545c183c38350dd4daa3fa",
       "en_sha256": "94fbf5e1fa8105486c3f07e5a986099ab5eb89d0b6edd663e346259cc988ecda",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9836].desc": {
-      "pl": "Przy trafieniu atakiem Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) w pojedynczy cel (lub Partię Anomalii) zadaje +10% obrażeń.\nJeżeli Umiejętność nakłada Siłę, Licznik [Sinking] lub Szczególne Zatonięcie, efekt jest wzmocniony: zamiast tego +25% obrażeń.\n\n[Efekt wyłącznie dla E.G.O Ishmaela — Elegia Przypływu]\nJeżeli ta Umiejętność E.G.O celuje w 1 wroga, jej ostatnia Moneta zyskuje +4 Moc Monety i zadaje +20% obrażeń.",
+      "pl": "Przy trafieniu atakiem Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) w pojedynczy cel (lub Partię Anomalii) zadaje +10% obrażeń.\nJeżeli Umiejętność nakłada Siłę, Licznik [Sinking] lub Szczególne Zatonięcie, efekt jest wzmocniony: zamiast tego +25% obrażeń.\n\n[Efekt wyłącznie dla E.G.O Ishmael — Elegia Przypływu]\nJeżeli ta Umiejętność E.G.O celuje w 1 wroga, jej ostatnia Moneta zyskuje +4 Moc Monety i zadaje +20% obrażeń.",
       "kr_sha256": "9b1538411d462f04c4b3128aeb8e3e6f878dafb8864fc0cc0a9759d8e3944d44",
       "en_sha256": "f76cbc9435b8d0cbc79078aa17ed542e66bc48c9f449d32f04005e53882cc446",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=9836].simpleDesc[abilityID=98362].simpleDesc": {
-      "pl": "Wzmacnia E.G.O Ishmaela — Elegia Przypływu",
+      "pl": "Wzmacnia E.G.O Ishmael — Elegia Przypływu",
       "kr_sha256": "330cba896211a6d4718f71ba92843035c4700d44930e086e7055b1e7d3eb8d7c",
       "en_sha256": "815967f59cf5ea77ebb73095ac9d08d855cb777bad00710c5aacb2e07a3608bb",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=9837].desc": {
-      "pl": "Na początku tury: wszyscy sojusznicy zyskują 2 [TakeHpHealIncrease].\nTożsamości z Umiejętnościami ataku nakładającymi Siłę lub Licznik [Burst] zyskują zamiast tego 4 [TakeHpHealIncrease].\n\n[Efekt wyłącznie dla E.G.O Faust — Rozkaz : Roztopienie]\nNadwyżka HP wyleczona efektem lub Pasywką tej Umiejętności E.G.O zamienia się w Tarczę",
+      "pl": "Na początku tury: wszyscy sojusznicy zyskują 2 [TakeHpHealIncrease].\nTożsamości z Umiejętnościami ataku nakładającymi Siłę lub Licznik [Burst] zyskują zamiast tego 4 [TakeHpHealIncrease].\n\n[Efekt wyłącznie dla E.G.O Faust — Rozkaz: Stopienie]\nNadwyżka HP wyleczona efektem lub Pasywką tej Umiejętności E.G.O zamienia się w Tarczę",
       "kr_sha256": "4f57e8e32ffacea56e306c3b0ea9fb2db43baf7bd3dd65c822b419b2e2f32492",
       "en_sha256": "78638d899546865c248a4ad38c1a89cf7162420b4d32e20d817f5b5f9e7b2e84",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=9837].simpleDesc[abilityID=98372].simpleDesc": {
-      "pl": "Wzmacnia E.G.O Faust — Rozkaz : Roztopienie",
+      "pl": "Wzmacnia E.G.O Faust — Rozkaz: Stopienie",
       "kr_sha256": "e0caf38d81bb5bd31d225af995a96bd0db91f086c5f78f35d8427d1e3c2d0e53",
       "en_sha256": "9279ff313fd1d586790216cf7784d44a4032fc369bd70c12feed816385a6a1a7",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=9839].desc": {
-      "pl": "Umiejętności o Wadze Ataku 2+ zadają +15% obrażeń.\nUmiejętności nakładające Siłę, Licznik [Vibration] lub Szczególny Wstrząs zadają zamiast tego +(15 + Waga Ataku x 5)% obrażeń (maks. 50%).\n\n[Efekt wyłącznie dla E.G.O Gregor — Nieoślepiająca Chwała]\n- Przebudzenie: za każde ponowne użycie Monety Umiejętności E.G.O zadaje +20% obrażeń (maks. 60%)\n- Korozja: przed atakiem zyskuje 1 [AttackDmgUp] za każde zużyte 10 [MlynarWaiting] (maks. 4)",
+      "pl": "Umiejętności o Wadze Ataku 2+ zadają +15% obrażeń.\nUmiejętności nakładające Siłę, Licznik [Vibration] lub Szczególne Drżenie zadają zamiast tego +(15 + Waga Ataku x 5)% obrażeń (maks. 50%).\n\n[Efekt wyłącznie dla E.G.O Gregor — Nieolśniewająca Chwała]\n- Przebudzenie: za każde ponowne użycie Monety Umiejętności E.G.O zadaje +20% obrażeń (maks. 60%)\n- Korozja: przed atakiem zyskuje 1 [AttackDmgUp] za każde zużyte 10 [MlynarWaiting] (maks. 4)",
       "kr_sha256": "b2f2b6c597e0c4eae3866504c020f703aef11361d02cf1e137328846bcb129d9",
       "en_sha256": "f746c1150d7bcc8196ef9b57182fb5f68c8b669cdb7a9d14ae89a6a45c193c37",
       "origin": "ai"
@@ -217,13 +217,13 @@
       "origin": "ai"
     },
     "dataList[id=9839].simpleDesc[abilityID=98391].simpleDesc": {
-      "pl": "Umiejętności nakładające Wstrząs o Wadze Ataku 2+ zadają więcej obrażeń",
+      "pl": "Umiejętności nakładające Drżenie o Wadze Ataku 2+ zadają więcej obrażeń",
       "kr_sha256": "94c632bd2f8838e91ed3b63f10c53062faf7e9c121cb6c11d27e45454f36389f",
       "en_sha256": "9561c1caff536349a0d51dd4c4edc39d1f691999ebc9cfe1d6314fc0e4e24be2",
       "origin": "ai"
     },
     "dataList[id=9839].simpleDesc[abilityID=98392].simpleDesc": {
-      "pl": "Wzmacnia E.G.O Gregor — Nieoślepiająca Chwała",
+      "pl": "Wzmacnia E.G.O Gregor — Nieolśniewająca Chwała",
       "kr_sha256": "4967cffc62a242c24837bf2af6abaabeec4ea567c3b7f42f44fbe9b62c8b89a5",
       "en_sha256": "8d43c3136d228c32e8a2238f9b77053e9b781f8cc5d86602fd1555d35e6c4287",
       "origin": "ai"

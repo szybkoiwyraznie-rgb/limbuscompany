@@ -2,440 +2,440 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Wakashu Klanu Kurokumo: historia Rodion — Klan Kurokumo Wakashu
+## Wakashu Klanu Kurokumo: historia Rodion
 
-**Rodion** (*Kurokumo Wakashu*): Panie szanowny. Ja dobrze wiem, ile pan trzyma w sejfie.
-Dziecko mówi to przymilnym tonem, a jednocześnie z ostrym jak brzytwa, cynicznym uśmieszkiem.
+**Rodion** (*Wakashu Klanu Kurokumo*): Panie szanowny. Ja dobrze wiem, ile pan trzyma w sejfie.
+Rodion mówi to przymilnym tonem, a jednocześnie z ostrym jak brzytwa, cynicznym uśmieszkiem.
 Syndykaty w większości są do siebie podobne i Klan Kurokumo niczym się od nich nie różni.
 Na co dzień ściskają za gardło sklepy w Zaułkach pod pozorem opłat za ochronę i zgarniają brzęczące monety, wyciśnięte z biedaków jak krew.
-Ale, co ciekawe, spośród wszystkich sklepów w Zaułkach dziecko było szczególnie bezwzględne akurat dla tego.
+Ale, co ciekawe, spośród wszystkich sklepów w Zaułkach Rodion była szczególnie bezwzględna akurat dla tego.
 Pewnie gdzieś słyszała, że właściciel to znany sknera, i uznała, że jego pieniądze pomogłyby jej licznym głodującym podwładnym.
-Dziecko najchętniej od razu chwyciłoby tego dusigrosza za gardło, nie, poderżnęłoby mu gardło, ale chyba jakoś nie mogło się na to zdobyć.
-Samowolne działanie jest w Syndykacie zakazane, więc pewnie uznało, że lepiej nie szukać kłopotów.
-O, na szczęście nadchodzi chyba przewodniczka, która odwróci uwagę dziecka.
-**Ryōshū** (*Kurokumo Wakashu*): Rodia, D.W. Wreszcie wyrwiemy się z tych marnych zleceń.
+Rodion najchętniej od razu chwyciłaby tego dusigrosza za gardło, nie, poderżnęłaby mu gardło, ale chyba jakoś nie mogła się na to zdobyć.
+Samowolne działanie jest w Syndykacie zakazane, więc pewnie uznała, że lepiej nie szukać kłopotów.
+O, na szczęście nadchodzi chyba przewodniczka, która odwróci jej uwagę.
+**Ryōshū** (*Wakashu Klanu Kurokumo*): Rodia, D.W. Wreszcie wyrwiemy się z tych marnych zleceń.
 **Rodion:** …Mhm, czyli dobra wiadomość, tak?
 Przewodniczka, która bez potrzeby lubi wszystko skracać, uniosła kąciki ust i skinęła głową, po czym zapaliła papierosa i powiedziała:
 **Ryōshū:** Zatańczymy na miecze z tymi z Rodu Ostrza.
 
-## Zastępca kierownika LCCB: historia Rodion — LCCB Zastępca Kierownika
+## Zastępca kierownika LCCB: historia Rodion
 
-Oczy dziecka były pełne senności i zmęczenia.
-**Strict Junior** (*LCCB*): …Odczyty czujników w normie. Zabezpieczamy przejście.
+Oczy Rodion były pełne senności i zmęczenia.
+**Skrupulatny młodszy kolega** (*LCCB*): …Odczyty czujników w normie. Zabezpieczamy przejście.
 **Rodion** (*LCCB*): Aaach… Eee~ ale mi się nie chce.
-**Strict Junior:** …To praca.
+**Skrupulatny młodszy kolega:** …To praca.
 **Rodion:** No, skoro praca, to zrobię~ Haa, ale czemu my w ogóle musimy pomagać tym z autobusu?
-**Another Colleague** (*LCCB*): Przecież to zadanie LCC, prawda?
-Wiem przecież - rzuciło dziecko, mlasnąwszy, i zbyło to żartem.
-Wspieranie dwunastu Grzeszników jeżdżących Mephistophelesem, żeby skutecznie odzyskiwali Złote Gałęzie, to zadanie Działu Sprzątania, czyli LCC. Dziecko dobrze o tym wiedziało.
-Prawdę mówiąc, nie było to dla niego szczególnym ciężarem.
-Nie miało też amatorskich pretensji w rodzaju “nie chcę ryzykować życia dla ludzi, których nawet nie znam”.
-Tylko że… od tej pracy serce wcale nie biło mu szybciej.
+**Inny podwładny** (*LCCB*): Przecież to zadanie LCC, prawda?
+Wiem przecież - rzuciła Rodion, mlasnąwszy, i zbyła to żartem.
+Wspieranie dwunastu Grzeszników jeżdżących Mephistophelesem, żeby skutecznie odzyskiwali Złote Gałęzie, to zadanie Działu Sprzątania, czyli LCC. Rodion dobrze o tym wiedziała.
+Prawdę mówiąc, nie było to dla niej szczególnym ciężarem.
+Nie miała też amatorskich pretensji w rodzaju “nie chcę ryzykować życia dla ludzi, których nawet nie znam”.
+Tylko że… od tej pracy serce wcale nie biło jej szybciej.
 **Rodion:** Eech~ Ja też umiałabym jeździć autobusem. I tego… Vergiliusa? Też chciałabym go zobaczyć.
-**Another Colleague:** …Dobrze wiesz, że nie można. Ci Grzesznicy…
+**Inny podwładny:** …Dobrze wiesz, że nie można. Ci Grzesznicy…
 **Rodion:** Wiem, muszą rezonować z tym Zegarowym Łbem czy jakoś tak. Tsk, wiem. Tak sobie tylko gadam…
-Dziecko westchnęło i powiedziało do krótkofalówki:
+Rodion westchnęła i powiedziała do krótkofalówki:
 **Rodion:** Tu Rodia, rozpoczynam wstępne rozpoznanie izolatki w sektorze E-361~
-Po czym trochę się porozciągało i zwróciło do pozostałych:
+Po czym trochę się porozciągała i zwróciła do pozostałych:
 **Rodion:** Gotowi? Idziemy~?
-**Rodion:** Wejście siłowe!
+**Rodion:** Breaching!
 
-## Średni Młot N Corp.: historia Rodion — Korporacja N Mittelhammer
+## Średni Młot N Corp.: historia Rodion
 
-**Rodion** (*N Corp. Mittelhammer*): Wspaniale.
-**Rodion:** Doprawdy przecudownie!
-**Rodion:** Jak to możliwe, że na świecie istnieje ktoś taki?
-**Rodion:** Nie, jak to możliwe, że na świecie jest tylu wybrakowanych, którzy udają ludzi?
-**Rodion:** Dopiero kiedy spotkałam Dzierżącą, zrozumiałam. Że całe życie usilnie udawałam, że nie czuję smrodu, który bije z ulic, gdy tylko przejdzie się kawałek!
-**Rodion:** Głos Dzierżącej zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem.
-**Rodion:** Kiedy pierwszy raz powołano mnie na Młot, kiedy pierwszy raz zamachnęłam się młotem, to ten głos prowadził mnie ku ukojeniu!
-**Rodion:** Ach, czemu ja się w ogóle bałam rozbijać to, co nieprawe?
-**Rodion:** Czemu nie przyszło mi do głowy, że nieczyści ludzie, którzy panoszą się po ulicach, kalają ziemię?!
-**Rodion:** I wtedy zrozumiałam.
-**Rodion:** Że i po moim pięknym rodzinnym mieście bezwstydnie panoszą się tacy nieczyści… heretycy!
-**Rodion:** W pierwszym tygodniu jako Średni Młot pierwszy raz zwróciłam się do Dzierżącej. Wyznałam, że chcę naprawić przyszłość mojego rodzinnego miasta, która coraz bardziej mętnieje!
-**Rodion:** Dzierżąca jak zawsze uśmiechnęła się miłosiernie.
-**Faust** (*The One Who Grips*): Proszę tak uczynić.
-**Rodion:** Ach, a więc jednak jestem wybranką!
-**Rodion:** Tej nocy mieszkańcy Zaułków zmienili się w wieże z trupów.
-**Rodion:** Ach, racja. Ci mieszkańcy, którzy byli ‘heretykami’!
-**Rodion:** Patrząc na nich, nadzianych tak, by byli jak najdalej od ziemi… śmiałam się z radości.
-**Rodion:** Tak bardzo, że miałam ochotę ucałować oczyszczoną ziemię mojego miasta.
+**Rodia** (*Średni Młot N Corp.*): Wspaniale.
+**Rodia:** Doprawdy przecudownie!
+**Rodia:** Jak to możliwe, że na świecie istnieje ktoś taki?
+**Rodia:** Nie, jak to możliwe, że na świecie jest tylu wybrakowanych, którzy udają ludzi?
+**Rodia:** Dopiero kiedy spotkałam Dzierżącą, zrozumiałam. Że całe życie usilnie udawałam, że nie czuję smrodu, który bije z ulic, gdy tylko przejdzie się kawałek!
+**Rodia:** Głos Dzierżącej zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem.
+**Rodia:** Kiedy pierwszy raz powołano mnie na Młot, kiedy pierwszy raz zamachnęłam się młotem, to ten głos prowadził mnie ku ukojeniu!
+**Rodia:** Ach, czemu ja się w ogóle bałam rozbijać to, co nieprawe?
+**Rodia:** Czemu nie przyszło mi do głowy, że nieczyści ludzie, którzy panoszą się po ulicach, kalają ziemię?!
+**Rodia:** I wtedy zrozumiałam.
+**Rodia:** Że i po moim pięknym rodzinnym mieście bezwstydnie panoszą się tacy nieczyści… heretycy!
+**Rodia:** W pierwszym tygodniu jako Średni Młot pierwszy raz zwróciłam się do Dzierżącej. Wyznałam, że chcę naprawić przyszłość mojego rodzinnego miasta, która coraz bardziej mętnieje!
+**Rodia:** Dzierżąca jak zawsze uśmiechnęła się miłosiernie.
+**Faust** (*Dzierżąca*): Proszę tak uczynić.
+**Rodia:** Ach, a więc jednak jestem wybranką!
+**Rodia:** Tej nocy mieszkańcy Zaułków zmienili się w wieże z trupów.
+**Rodia:** Ach, racja. Ci mieszkańcy, którzy byli ‘heretykami’!
+**Rodia:** Patrząc na nich, nadzianych tak, by byli jak najdalej od ziemi… śmiałam się z radości.
+**Rodia:** Tak bardzo, że miałam ochotę ucałować oczyszczoną ziemię mojego miasta.
 
-## Szefowa Warsztatu Różanego Klucza: historia Rodion — Warsztat Różanego Klucza Rep
+## Szef Warsztatu Różany Klucz: historia Rodion
 
-**Rodion** (*Rosespanner Workshop*): Alright... I'm going all in~ Come at me if you can!
-Amidst the sounds of keyboards, flapping papers, and voices...
-Sounded a song too cheery for an Office like this place.
-**Rodion:** Yes...! That's what I'm talking about~
-The child looks thrilled and enthused, unlike everyone else whose brows are furrowed.
-On her screen is an online casino game that is said to be pretty popular on the side of the Backstreets where the child's Office is.
-The child seems to be deeply into this game lately.
-**Rodion:** Alright... I just need one good card...
-**Concerned Employee** (*Rosespanner Workshop*): Um, boss...
-**Rodion:** ...Huh? I'm trying to focus here, can it wait a bit?
-**Concerned Employee:** It can't wait. I need you to check this...
-Could that be the child's subordinate? Speaking to the child with a rather grumpy voice, the employee held a stack of paper in their arms.
-**Rodion:** Bah, c'mon...
-**Concerned Employee:** Here, I've got five days' worth of documents awaiting your approval. Read them quickly, and...
-**Rodion:** HERE IT IS!!!!!!
-...The scream silenced the various noises that had filled the Office for a second.
-**Rodion:** I've got it, I've got the thing! Check this out, babe! Royal. Straight. Flush!
-**Concerned Employee:** ...What's that?
-**Rodion:** You wanna know? That's the sound of three months' salary for everyone here rolling into my account!
-**Rodion:** Aighty~ Listen up, everybody! I just...
-No one in the Office pays attention to the child, but she goes on anyway.
-...The employee next to her whose patience was reaching its limit also went on.
-**Concerned Employee:** Boss! The work isn't going anywhere without your stamp on the papers! You need to work!
-**Rodion:** Yeesh, you're loud! Why are you like that~
-The child finally turned to face the nagging employee.
-**Rodion:** Lemme see... Approvals? You know I approve 'em most of the time, don't you? I even gave you my stamp!
-**Concerned Employee:** Still, there are procedures to...
-**Rodion:** Meh, what good are procedures in our teeny tiny workshop? We have to outsource everything 'cause we don't have the space for it!
-**Rodion:** And I gotta say... You think I'm not working? I'm the one who's bringing in the jobs, y'know~
-**Concerned Employee:** ...And those jobs are piling up on our desks.
-**Rodion:** That's not the rep's job to care~ Counting on my lovely staff, I am~
-**Concerned Employee:** ……
-**Rodion:** And also, I've never once had any of your salaries in arrears! Ain't I doing enough?
-Still, if we go on like this...
-**Rodion:** Ope, it's time for outdoor work. Aight, make way for the boss~ I'm about to get some work done as you so pleaded!
-Leaving behind the stunned employee, the child stormed out.
-...People have different definitions of what makes a good leader.
-To that employee, at least, the child must seem totally inept.
-And yet…
-**Rodion:** Huzzah~!
-The child was undoubtedly excellent at her "outdoor work".
-Thanks to her superb ability to "tune up", her workshop has never been left wanting for work...
-And her roguish magnetism made it that much easier to expand the workshop's customer base. She climbed to the seat of the representative because she was capable.
-A diamond rolling on a mudhill is still a diamond, as they say.
-**Rodion:** Aight... That's a wrap for this one... Haah, I need jobs with better pay...
-The child didn't want to care about the details, but she wanted her Office to grow nonetheless...
-To that end, she kept searching and searching for leads on juicy jobs.
-Perhaps the effort has paid off.
-**Rodion:** Oh? K Corp... A request from the Nest?
-**Rodion:** ...Hunh, this one's a request for "scrapping", not tuning up... Hm, guess it's time for a bit of a workout~
-It looks like the child has run into one hell of a job.
+**Rodia** (*Warsztat Różany Klucz*): No to… va banque~ No dalej, dawaj!
+Wśród stukotu klawiatur, szelestu przewracanych kartek i gwaru rozmów…
+…rozbrzmiewała wesoła piosenka, jakiej trudno by się spodziewać w biurze.
+**Rodia:** O to chodzi…! Ładnie się ułożyło~
+W przeciwieństwie do innych, którzy marszczą czoła, Rodion ma minę rozradowaną i podekscytowaną.
+Kasynowa gra online, która podobno jest ostatnio modna w Zaułkach, gdzie mieści się jej biuro.
+Od jakiegoś czasu Rodion najwyraźniej całkiem w niej przepadła.
+**Rodia:** Dobra… jeszcze tylko jedna dobra karta…
+**Zatroskany pracownik** (*Warsztat Różany Klucz*): Przepraszam, szefowo…
+**Rodia:** …Hę? Teraz się skupiam, nie może być później?
+**Zatroskany pracownik:** Nie może być później. Musi pani to przejrzeć…
+Może to ktoś z jej podwładnych? Osoba, która wołała ją lekko nadąsanym głosem, trzymała w objęciach naręcze papierów.
+**Rodia:** Ech, no weź…
+**Zatroskany pracownik:** Proszę, tu zaległe dokumenty do podpisu z 5 dni. Niech pani szybko przeczyta i…
+**Rodia:** JEST!!!!!!
+…Na moment cały gwar wypełniający biuro ucichł jak nożem uciął.
+**Rodia:** Jest, mówię ci, jest! Złotko, patrz no! Royal. Straight. Flush!
+**Zatroskany pracownik:** …A co to jest?
+**Rodia:** Co to jest? To, że trzymiesięczne pensje wszystkich tutaj właśnie wpłynęły mi na konto!
+**Rodia:** No~ Posłuchajcie wszyscy! Przed chwilą…
+Nikt w biurze nie słucha Rodion, ale ona się tym nie przejmuje.
+…Podobnie jak osoba, której cierpliwość właśnie się wyczerpała.
+**Zatroskany pracownik:** Szefowo! Bez podpisów robota stoi! Trzeba pracować!
+**Rodia:** Ojej, nie krzycz tak! O co ci w ogóle chodzi~
+Dopiero wtedy Rodion odwróciła się do kogoś, kto ją tak poganiał.
+**Rodia:** No pokaż… Podpisy? Przecież wiesz, że prawie nigdy niczego nie odrzucam. Dałam ci pieczątkę, nie?
+**Zatroskany pracownik:** Ale procedury…
+**Rodia:** Ech, jakie procedury w warsztaciku wielkości pudełka zapałek? I tak nie mamy gdzie pracować, to wszystko zlecamy na zewnątrz!
+**Rodia:** A poza tym… że niby ja nie pracuję? Przecież to ja przynoszę zlecenia z zewnątrz~
+**Zatroskany pracownik:** …I te zlecenia leżą i się piętrzą, bo nie ma kto ich robić.
+**Rodia:** Tym się szefowa nie zajmuje~ Szefowa ufa wam, moi mili~
+**Zatroskany pracownik:** …
+**Rodia:** A poza tym nigdy nie spóźniłam się wam z wypłatą! To chyba wystarczy, nie?
+Mimo to, jeśli tak dalej pójdzie…
+**Rodia:** Ach, czas na robotę w terenie. No~ Z drogi~ Tak jak mówisz, złotko, szefowa idzie popracować!
+Zostawiwszy osłupiały personel samemu sobie, Rodion wybiegła za drzwi.
+…Każdy ma inne wyobrażenie o tym, jak powinien wyglądać porządny szef.
+Ale przynajmniej w oczach tej jednej osoby Rodion jest szefową kompletnie do niczego.
+Ale…
+**Rodia:** Hop-siup~!
+Za to w “pracy w terenie” Rodion była naprawdę świetna.
+Od początku wielu ludzi szukało jej ze względu na wyjątkowy talent do “ulepszania”…
+…a do tego miała dar zjednywania sobie ludzi bez cienia skrępowania, więc mnożyła kontrahentów i w końcu doszła aż do stanowiska szefowej.
+Złoto i w błocie się świeci, jak to mówią.
+**Rodia:** No… z tym zleceniem koniec… Ech, nie ma czegoś, co lepiej płaci…
+Rodion nie znosiła zawracać sobie głowy szczegółami, ale bardzo chciała, żeby jej biuro rosło…
+…więc pilnie wyszukiwała informacji o nowych zleceniach.
+Może właśnie dzięki temu…
+**Rodia:** O? K Corp.… zlecenie z Gniazda?
+**Rodia:** …Ee, ale to nie zlecenie na ulepszenie, tylko na “złomowanie”… Hm, trzeba będzie się trochę rozruszać~
+Wygląda na to, że Rodion znalazła sobie nie lada robotę.
 
-## Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion — Południowe Stowarzyszenie Zwei Sekcja 5
+## Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion
 
-**Rodion** (*Zwei Section 5*): Hello~?
-**Heathcliff** (*Zwei Section 5*): …….
-**Rodion:** I'm talking to you, Heathcliff.
-**Heathcliff:** ...What.
-It's a bright, sunny day in the City.
-The child sat on a bench, wearing a pair of pitch black sunglasses.
-Next to her was another child, totally confident that he didn't look suspicious in the slightest.
-**Rodion:** Do you seriously think you don't look suspicious with the way you're acting?
-**Heathcliff:** ...Long as you don't keep bugging me with the prattle. What, there a problem?
-**Rodion:** Yeah, I've got a problem. Who reads both pages of a newspaper like that in this day and age?
-**Heathcliff:** ...Ugh.
-**Rodion:** If you're going to do that, at least stop peeking over the pages.
-**Rodion:** You're going to scare our VIP away, 'kay?
-The child sighed deeply, belittling her coworker.
-The two children were conducting a covert mission. Specifically, it was 'appointed-persons protection', one of the Zwei's job categories.
-It's a well-known fact that the Zwei Association specializes in client protection, but their exact methodology isn't so public.
-Covert supervision was one of those methodologies: a service for people who want protection without interruption to their daily lives.
-**Rodion:** Haah... Won't something please happen? Just dawdling here is starting to get boring.
-However, the child appears rather disgruntled.
-Understandably so, as she was assigned an appointed-persons protection job only because of her proclivity to act naturally in unfamiliar circumstances...
-Not because this was what she wanted to do per se.
-**Rodion:** Ugh... I should've picked a different job. But this looked so cool on paper...
-...Perhaps the child wasn't entirely free of fault.
-**Heathcliff:** …Hold on, he's on the move.
-**Rodion:** What? He's supposed to faff around there for another hour or... oi!
-The child next to her rose to his feet, crumpling the paper.
-**Rodion:** Woohoo~ Something's finally happening!
-**Heathcliff:** Blimey, speak of the devil...
-An excited child and a frustrated child...
-The duo subtly strode up behind the VIP.
-**Shady Dealer** (*???*): ...Hey.
-**Clumsy VIP** (*???*): H-Hey?
-**Shady Dealer:** You really don't get what's going down, do you?
-**Shady Dealer:** Look, I'm threatening you right now, got it~?
-**Clumsy VIP:** W-What in the? I'm just here to meet someone for the contract payment...
-**Shady Dealer:** Meet someone? More like greet my blade. Now, say hello!
-**Clumsy VIP:** A—Ahh...
-**Rodion:** Alright, hold your horses!
-A heavy thwack echoed through the narrow alley.
-**Clumsy VIP:** W—Who are?! Ah… The Zwei?
-**Rodion:** Yep~ Haven't seen each other since we signed the contract, eh?
-**Clumsy VIP:** Where in the world were you...
-**Rodion:** Listen, can you stick to the routine you told us before~?
-**Rodion:** It's not easy being stealthy around you when you veer off your usual course...
-**Rodion:** Anyways! From this point on, the Zwei's here to protect you!
-**Rodion:** Heath! Get this lout straight outta here~!
-With that, the child stepped in front of the client with her characteristic defensive stance.
-**Rodion:** Alright, who's up next? Come on out!
-Grinning that there was finally something to do.
+**Rodia** (*Sekcja 5 Stowarzyszenia Zwei*): Hej~
+**Heathcliff** (*Sekcja 5 Stowarzyszenia Zwei*): …
+**Rodia:** Do ciebie mówię, Heathcliff.
+**Heathcliff:** …Czego.
+Słoneczny dzień w Mieście.
+Rodion siedziała na ławce w czarnych jak smoła okularach przeciwsłonecznych.
+A obok siedział Heathcliff, święcie przekonany, że w żadnym razie nie może wyglądać podejrzanie.
+**Rodia:** Naprawdę myślisz, że jak tak siedzisz, to nie wyglądasz podejrzanie?
+**Heathcliff:** …Gdybyś tylko do mnie nie gadała, to pewnie bym nie wyglądał. No co, nie pasuje ci?
+**Rodia:** No, nie pasuje. Kto dziś czyta gazetę, rozkładając ręce na całą szerokość?
+**Heathcliff:** …Ech.
+**Rodia:** Jakbyś jeszcze siedział z nosem w gazecie, to pół biedy. Ale czemu co chwila zerkasz zza niej?
+**Rodia:** Nasz szanowny VIP się wystraszy i zwieje, no?
+Rodion zbeształa kolegę i westchnęła przeciągle.
+Oboje wykonywali zadanie w ukryciu. Konkretnie tak zwaną ochronę osób wyznaczonych, jeden ze sposobów działania Stowarzyszenia Zwei.
+Powszechnie wiadomo, że Stowarzyszenie Zwei zajmuje się ochroną klientów, ale niewielu wie, w jakich dokładnie formach ta ochrona się odbywa.
+Ochrona z ukrycia to jedna z nich. Usługa, można powiedzieć, dla ludzi, którzy potrzebują ochrony, ale nie chcą, by ktoś wkraczał w ich codzienność.
+**Rodia:** Haa… Niech się coś wydarzy~ Takie kiszenie się w miejscu jest strasznie nudne.
+Ale Rodion wygląda, jakby było jej to nie w smak.
+Nic dziwnego, bo ochronę osób wyznaczonych powierzono jej tylko dlatego, że umie udawać i wszędzie się wkręcić…
+…a wcale nie dlatego, że sama tego chciała.
+**Rodia:** Ech… Trzeba było wtedy powiedzieć, że wolę inną robotę. Wydawało się takie fajne…
+…Chyba jednak Rodion nie jest tu całkiem bez winy.
+**Heathcliff:** …Zaraz, ten typ się rusza?
+**Rodia:** Co? Miał tam jeszcze z godzinę się obijać… O!
+Heathcliff w mgnieniu oka zmiął gazetę i wstał.
+**Rodia:** Hura~ Wreszcie coś się dzieje!
+**Heathcliff:** Cholera, wykrakałaś, serio…
+Ona podekscytowana, on poirytowany…
+Oboje niepostrzeżenie przyspieszyli i przykleili się do VIP-a.
+**Podejrzany handlarz** (*???*): …Ej.
+**Niezdarny VIP** (*???*): E-ej?
+**Podejrzany handlarz:** Ty dalej nie łapiesz?
+**Podejrzany handlarz:** Właśnie cię szantażuję, kapujesz~
+**Niezdarny VIP:** C-co takiego? Przecież to miało być spotkanie w sprawie płatności za umowę…
+**Podejrzany handlarz:** Spotkanie, a jakże, z moim ostrzem. No, przywitaj się.
+**Niezdarny VIP:** Y-yyy…
+**Rodia:** Dość tego!
+W wąskim zaułku rozległo się potężne, głuche uderzenie.
+**Niezdarny VIP:** K-kto?! Ach… Zwei?
+**Rodia:** Tak~ Pierwszy raz się widzimy od podpisania umowy, prawda?
+**Niezdarny VIP:** Gdzie wy się podziewaliście…
+**Rodia:** Niedobrze, jak ruchy aż tak odbiegają od planu, który nam podano~
+**Rodia:** Trudno się trzymać w pobliżu tak, żeby nikt nie zauważył…
+**Rodia:** W każdym razie! Od tej chwili ochronę zapewnia Zwei~
+**Rodia:** Heath! Sprzątnij mi tego bezczelnego zbója~
+Mówiąc to, Rodion stanęła przed klientem w charakterystycznej postawie obronnej.
+**Rodia:** No, gdzie reszta? Wyłazić!
+Szczerząc się z radości, że wreszcie coś się dzieje.
 
-## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion — Południowe Stowarzyszenie Dieci Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion
 
-**Rodion** (*Dieci Section 4*): 'A Food for Thought'.
-**Rodion:** This book's got a real nice title, don't it?
-**Rodion:** Think about it. A meal for your heart... That better be one hearty meal, don'tcha think? That's what they say here, anyway.
-**Interviewer** (*???*): So that's why you're...
-**Interviewer:** ... having a whole meal in the library?
-**Rodion:** Yup.
-**Rodion:** Wait, no. C'mon, you gotta be exact in your wording, or suffer confusion and misunderstandings.
-**Rodion:** I'm having a 'snack'.
-**Interviewer:** ... Riiiight...
-**Rodion:** Look. This is a library. This is where you find various 'foods for thoughts', right? In other words, this place is full of 'foods'. Which is to say that this place is, in essence, pretty much one huge diner!
-**Rodion:** In conclusion, there's absolutely nothing wrong with having a little snack in here!
-**Interviewer:** Yeah, okay. I think we can end the interview right here. Unlike your 'foods for thoughts', this interview is severely lacking in substance.
-**Interviewer:** I'll let the Madam Librarian know that I had a rather fruitful interview with you about the Dieci Association and its vast mega—diner with dishes from all over the City. How's that?
-**Rodion:** Oh, come on! My bad, my bad!! I'll get serious. Just don't tell her any of that, 'kay?
-**Interviewer:** … Sigh.
-**Rodion:** Okay, so... You wanna know what the essence of the Dieci Association is?
-**Interviewer:** Yes. Well... I do know that it specializes in accumulation of 'knowledge'.
-**Interviewer:** But I do want to know what this Association means to you, Ms. Rodion.
-**Rodion:** Hm, what this Association means to me...
-**Rodion:** This place is like... home.
-**Rodion:** I'm sure ya already know that the Dieci Association picks up and raises kids without parents or guardians, right?
-**Interviewer:** I am aware, yes. To the public, your Association is known as the 'Association of Charity'.
-**Rodion:** Well, that's how I ended up here~ Boy, that really was a long time ago.
-**Rodion:** Before that, I'd live off dirty stale bread from the streets... sleep under sheets made of clothes stripped off the back of my dead friend's body... Yeah, guess I had times like that.
-**Interviewer:** Ahem, khm...
-**Rodion:** Oh, too dark for ya?
-**Rodion:** Well, anyways. They picked me up and gave me a proper life. It is kinda annoying though that, as a member of this Association, I gotta study so dang hard.
-**Interviewer:** Well, you've made it to Section 4. That means you've been working hard, right? I doubt all you've been doing here was feeding yourself with 'foods for the gut'.
-**Rodion:** Haah~ I dunno, don't think I studied that hard~ I must be a natural genius, hehe~
-**Interviewer:** ……
-**Rodion:** I gotta say though, studying isn't completely joyless.
-**Rodion:** Because... the more I know, the stronger I get.
-**Interviewer:** I've heard of that. Your strength is proportional to the amount of knowledge you've amassed...
-**Rodion:** Fuhu. The undying truth of the universe itself has my back. Of course I'd have no trouble beating the crap outta those knuckleheads.
-**Rodion:** Some birdbrained idiots underestimate Dieci Fixers, ya know? When they hear us coming, they think they're about to fight some nerds.
-**Interviewer:** ... So they look down on your Association. Doesn't that get irritating?
-**Rodion:** Not at all! Actually, it... spices things up.
-**Rodion:** Every time they dare look down upon us, my stoles glow with power... and my fists smite their ruin upon the curbside.
-**Rodion:** They're just perfect opportunities to show how wide the gap of knowledge is between us and those ignoramuses who don't know the true power of the Dieci Association.
-**Rodion:** Don'tcha think?
+**Rodia** (*Sekcja 4 Stowarzyszenia Dieci*): “Pokarm dla ducha”.
+**Rodia:** Strasznie lubię tytuł tej książki.
+**Rodia:** Posiłek, który je dusza… Uczą tu, że nic nie jest ważniejsze niż dbać, żeby był obfity.
+**Dziennikarka** (*???*): I dlatego… pani tu tak…
+**Dziennikarka:** je posiłek?
+**Rodia:** No właśnie.
+**Rodia:** Nie, trzeba się wyrażać precyzyjnie. Niepewna wiedza rodzi tylko nieporozumienia i zamęt.
+**Rodia:** Przegryzam, i tyle.
+**Dziennikarka:** …Rozumiem…
+**Rodia:** Słuchaj, złotko. To jest biblioteka. Miejsce, gdzie gromadzi się “pokarm dla ducha”… no, miejsce pełne “pokarmu”. Czyli, innymi słowy, to w zasadzie restauracja!
+**Rodia:** A zatem jedzenie tutaj to rzecz najzupełniej naturalna, ot co!
+**Dziennikarka:** Tak, dziękuję. Wywiad pełen bzdur nie ma żadnych wartości odżywczych, więc na tym zakończmy.
+**Dziennikarka:** Pani bibliotekarce przekażę, że rozmowa o Stowarzyszeniu Dieci, które prowadzi wielką restaurację pełną wszelkiego jadła, była bardzo pouczająca. W porządku?
+**Rodia:** Ach, nie, nie! Przepraszam!! Porządnie odpowiem na pytania, tylko bibliotekarce… dobrze?
+**Dziennikarka:** …Uff.
+**Rodia:** No więc… Chodziło ci o to, czym właściwie jest Stowarzyszenie Dieci, tak?
+**Dziennikarka:** Tak. Wiadomo, że zajmuje się “wiedzą”, to wie każdy.
+**Dziennikarka:** Hm… No tak. Chętnie też posłucham, czym jest to Stowarzyszenie dla pani Rodion.
+**Rodia:** Hmm… Czym jest…
+**Rodia:** Czymś w rodzaju domu.
+**Rodia:** Wiesz chyba, że Dieci bierze pod opiekę i wychowuje małe dzieci, które nie mają nikogo?
+**Dziennikarka:** Tak. Stowarzyszenie ma opinię dobroczynnego.
+**Rodia:** Ja też tak tu trafiłam~ Już nawet nie pamiętam, kiedy to było.
+**Rodia:** Jadłam zakurzony chleb, który się walał po ulicy… zdejmowałam ubrania z przyjaciela, który umarł przedwczoraj, i przykrywałam się nimi jak kołdrą… Chyba były i takie czasy.
+**Dziennikarka:** Ekhm, ekhm…
+**Rodia:** Ach, za ponuro?
+**Rodia:** No. W każdym razie potem trafiłam tutaj i zaczęłam żyć trochę po ludzku. W zamian, jako członkini Stowarzyszenia, nie mogę się obijać w nauce, a to bywa męczące.
+**Dziennikarka:** A jednak skoro doszła pani aż do Sekcji 4, chyba się pani przykładała. Trudno uwierzyć, że ktoś taki je tylko “pokarm dla ciała”.
+**Rodia:** Ha~ Jakoś specjalnie się nie przykładałam~ Pewnie po prostu urodziłam się zdolna~
+**Dziennikarka:** …
+**Rodia:** A poza tym nauka wcale nie jest taka nudna.
+**Rodia:** Im więcej wiem… tym większą mam siłę.
+**Dziennikarka:** Obiło mi się o uszy. Że siła rośnie w miarę zgromadzonej wiedzy…
+**Rodia:** Hi, hi. Skoro czuwa nade mną odwieczna prawda, to tłuczenie tych pustych łbów nie może być trudne.
+**Rodia:** Trafiają się tacy. Jak słyszą, że przysłało nas Dieci, lekceważą nas, że niby jakieś mole książkowe miałyby im podskoczyć.
+**Dziennikarka:** …Lekceważą was. To nie wkurza?
+**Rodia:** Nie. Wręcz przeciwnie… robi się ciekawiej.
+**Rodia:** Za każdym razem moja stuła rozbłyska… a pięść wymierza sąd ciemnym nieukom.
+**Rodia:** To dobra okazja, żeby tępakom, którzy nie znają prawdziwego oblicza Dieci, pokazać przepaść w wiedzy.
+**Rodia:** Prawda?
 
-## Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion — Południowe Stowarzyszenie Liu Sekcja 4 Dyrektor
+## Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion
 
-**Rodion** (*Liu Section 4 Director*): C'mon, Ishy! This way, this way~
-**Ishmael** (*Liu Section 4*): Whew... Director, we've been running from one restaurant to another for the last four hours.
-**Rodion:** Not 'Director', 'Rodya'. RODYA. C'mon, are ya gonna keep giving me the cold shoulder?
-**Ishmael:** R-Rody... Rodion.
-**Rodion:** Haah... well, that's an improvement, I guess. I'll take it!
-The child sighed with a pleasant smile on her face. She produced a snack from one of her paper bags and popped it into her mouth.
-It was quite obvious from the rows upon rows of shopping bags and food wrappings hanging from her arms that the child has been on this gastro-adventure for a good while.
-**Rodion:** Woo eeen—
-**Ishmael:** Rodion, please chew first before speaking.
-**Rodion:** Mmh... Hah. So... then!
-**Ishmael:** So how long are we going to be doing this?
-Tap.
-The other child stopped dead in her tracks, her hands deep in her pockets. She exhaled loudly with audible irritation...
-... then glared at the child.
-**Ishmael:** You stopped by this corner's HamHamPangPang for their time-limited dumplings. You picked up a big pack of twenty or so of their freshly-fried menbosha. And—
-**Rodion:** Green grapes, tangerines, or strawberries?
-The child very quietly, yet casually, muttered these three words as the other child looked like she was about to go on a rant.
-**Ishmael:** ... I'm sorry?
-**Rodion:** Pick one, Ishy. Green grapes, tangerines, or strawberries?
-The child's eyes flashed as she lightly shook the white paper bag.
-That flash in her eyes were that of confidence.
-**Ishmael:** Seriously, if you think you can bribe me with food—
-**Rodion:** I've known all along, Ishy.
-**Rodion:** ... that you've been watching this bag of tanghulu all along.
-**Ishmael:** Hup...
-**Rodion:** C'mon, I'll let you have the first dibs.
-**Rodion:** Oh, and we'll stop by a beef bowl place later... how's that?
-**Ishmael:** ... I'll take the tangerine.
-**Rodion:** Well, then~ Here it is! Enjoy!
-... The child's wit could always be relied upon to appease her fellows.
-Not just in situations like these... but in many other possibly contentious situations as well. Even in situations when a fight would've broken out under a less capable director, she always managed to calm things down between members of Section 4.
-Maybe the Liu Association is known to be more family-like because they tend to assign directorial positions to children like her.
-Of course, Liu's Directors may fall slightly short behind Directors of other Associations who have been picked solely for their combat prowess...
-But her sociable nature wasn't her only merit that gave her the position of a Director.
-**Rodion:** Hup!
-She stands alone, facing off against the enemy leader one-on-one. She intends to impale him with the tip of her open hand.
-This indicates two things.
-One: the enemy's lackeys won't get in her way.
-Two: her subordinates were shaping the battlefield as per her orders to ensure that she gets a one-on-one against the enemy leader.
-**Ryōshū** (*Liu Section 4*): T.A.D.
-**Ishmael:** Director! No need to worry about the lackeys, we're handling them as we usually do!
-**Rodion:** Haah~ Didn't I tell ya to call me by my name? Girl, seriously...
-The child does not avert her eyes from the Syndicate leader, even as she banters with her teammates.
-**Rodion:** Well, if you're gonna call me director, I guess I gotta pull my own weight, huh?
-The child struck the leader's solar plexus—which had long been weakened after series of strikes—with the tip of her fingers, and cleanly pierced right through his torso.
-**Ishmael:** Well... your boss is dead. Now what? Wanna keep going?
-**???:** Gah... Dammit!
-In a large-scale battle involving multiple combatants, the death of the leader often means the death of morale.
-The enemies began slowly backing away... until scattering and fleeing the battlefield.
-**Rodion:** Whew~ Another job done!
-This is how Liu Association handles their larger scale tasks. The members hold down the enemy grunts and isolate their leader... while the Director or a Director equivalent takes them on one-on-one.
-This, however, also means that they may not have a plan B when the Director is defeated.
-If that happens, then... well, let's not get into that just yet.
-I suppose we will find out when we look into a world with one such tale.
+**Rodia** (*Dyrektor Sekcji 4 Stowarzyszenia Liu*): No chodź, chodź! Isia! Tędy~
+**Ishmael** (*Sekcja 4 Stowarzyszenia Liu*): Uff, pani dyrektor. Od czterech godzin chodzimy tylko po knajpach.
+**Rodia:** Nie “pani dyrektor”, tylko Ro. Dia. Będziesz mi tu taka oficjalna?
+**Ishmael:** Pani… R-Rodia.
+**Rodia:** Ech~ No dobra, niech ci będzie~
+Rodion westchnęła krótko, zadowolona, i wrzuciła sobie do ust smakołyk z torebki.
+Torby i torebki, które dźwigała w obu rękach, od razu zdradzały, przez ile sklepów zdążyła przejść.
+**Rodia:** Fo fafej~
+**Ishmael:** Pani Rodio, proszę najpierw przełknąć.
+**Rodia:** Mhm… Ha. No więc, teraz idziemy!
+**Ishmael:** Do kiedy właściwie zamierza pani tak łazić?
+Tup.
+Ishmael, z rękami głęboko w kieszeniach, westchnęła tak, że omal ziemia się nie zapadła…
+i stanęła w miejscu, łypiąc na Rodion z naburmuszoną miną.
+**Ishmael:** Kupiła pani w tym zaułku pierożki w limitowanej edycji z HamHamPangPang, w głównym lokalu ponad dwadzieścia świeżo usmażonych menbosha. Do tego…
+**Rodia:** Zielone winogrona, mandarynki, truskawki.
+Na jej litanię żalów Rodion odpowiedziała cicho… i z wielkim spokojem wyliczyła te słowa.
+**Ishmael:** …Słucham?
+**Rodia:** Wybieraj, Isiu. Zielone winogrona, mandarynki, truskawki… Na co masz ochotę?
+Rodion zaszeleściła białą torebką, a oczy jej rozbłysły.
+…Były to oczy kogoś, kto ma pewność, że to zadziała.
+**Ishmael:** Jeśli pani myśli, że coś takiego na mnie…
+**Rodia:** Ja wszystko wiem, Isiu.
+**Rodia:** Od dłuższego czasu gapisz się tylko na torebkę z tanghulu.
+**Ishmael:** Hmp…
+**Rodia:** No weź, dam ci wybrać przed innymi…
+**Rodia:** A potem jeszcze skoczymy na zupę z wołowiną i makaronem… Co ty na to?
+**Ishmael:** …Mandarynki.
+**Rodia:** Proszę bardzo~ Oto i one!
+…Jej sposoby na udobruchanie innych zawsze działały bez pudła.
+I nie tylko w takich chwilach jak ta: sprawdzały się też zawsze, kiedy trzeba było łagodzić wszelkie spory w Stowarzyszeniu, a zwłaszcza w Sekcji 4.
+Może Stowarzyszenie Liu ma opinię bardziej rodzinnego od innych właśnie dlatego, że celowo powierza stanowiska dyrektorów głównie takim osobom jak ona.
+Oczywiście w porównaniu jeden na jeden z dyrektorami Stowarzyszeń, którzy zostali wybrani wyłącznie ze względu na umiejętności, może im trochę brakować…
+Ale Rodion nie została dyrektorką tylko dzięki temu, że ma gadane.
+**Rodia:** Hyp!
+Wokół niej nie ma nikogo. Został tylko dowódca wroga, którego zaraz przebije kantem dłoni.
+To oznacza dwie rzeczy.
+Po pierwsze, płotki nie mogą jej przeszkodzić w walce.
+Po drugie, jej podwładni kształtują pole bitwy tak, jak kazała: by jej i dowódcy wroga nikt nie przeszkadzał w pojedynku jeden na jednego.
+**Ryōshū** (*Sekcja 4 Stowarzyszenia Liu*): P. P.
+**Ishmael:** Pani dyrektor! Jak zwykle wszystkich tych drani zatrzymaliśmy!
+**Rodia:** Haa~ Mówiłam, żeby mówić do mnie po imieniu, takie to oschłe!
+Mówi tak, ale nie spuszcza wzroku z przywódcy Syndykatu, który stoi przed nią.
+**Rodia:** No nic~ Skoro mówicie do mnie “pani dyrektor”, to muszę coś zdziałać jak na dyrektorkę przystało, nie?
+Rodion jednym czystym pchnięciem przebiła splot słoneczny przeciwnika, już poharatany od niezliczonych ciosów.
+**Ishmael:** No… Wasz szef poległ. Dalej chcecie się bić?
+**???:** Khhh… Cholera!
+Kiedy w dużej bitwie pada dowódca, oddział się rozpada.
+Przeciwnicy, którym siadło morale, cofali się po cichu krok za krokiem, aż w końcu wszyscy uciekli.
+**Rodia:** Fiuu~ Dzisiaj też czysta robota!
+Tak właśnie Stowarzyszenie Liu zawsze odnosiło sukcesy w dużych bitwach: wszyscy wiążą przeciwnika otwartą walką, a w tym czasie ktoś w randze dyrektora usuwa jego dowódcę.
+Ale to oznacza też, że nie wiadomo, co się stanie, jeśli padnie ich własny dowódca.
+Co się wtedy dzieje… Chyba nie trzeba o tym teraz mówić.
+Gdy przyjdzie czas zajrzeć do świata, w którym toczy się taka historia, wszystko wyjdzie samo.
 
-## P10909 — T Corp. Klasa 2 Personel Zbierania
+## P10909 — Poborca 2. klasy T Corp.
 
-A restaurant in T Corp.
-**Don Quixote** (*T Corp.*): By the— Behold this glorious piece of steak! 'Tis practically dripping with juice!
-The child's coworker cheerfully chomps a mouthful of juicy steak and savors its flavor.
-**Class 2 Collection Staff** (*T Corp.*): I've got to say, we really chose a great place for lunch.
-The other coworker appears just as jolly as he happily wipes his mouth with a napkin.
-The food here was, going by the reactions from everyone else, nothing short of delicious.
-But... the child was glaring at the piece of steak at the tip of her fork as though she was eyeing something that wasn't even food.
-**Rodion** (*T Corp.*): This sucks...
-She probably knows that the steak is, if she could bring herself to bite into it, very delicious.
-It was simply that the sickly yellow-brown color of the steak did nothing to excite the child's taste buds.
-The sepia-monochrome steak inspired nothing but disgust...
-... which was very apparent from her repulsed expression.
-After staring and poking halfheartedly at the piece of steak, the child let out a deep sigh and put down her fork.
-**Don Quixote:** What is it, Rodya? Thou appeareth quite miffed today.
-**Rodion:** It's nothing. I just... I guess I just don't have the appetite today.
-**Don Quixote:** Mm~ That is quite the conundrum! Thine work-related stress must be relieved in some way, no? That is why we have chosen this delicious meal to be our vehicle for joy!
-**Don Quixote:** Now, now! Lift thine wine glasses! 'Tis a toast!
-**Rodion:** ... Like, now? It's only midday, though.
-**Don Quixote:** A dash of alcohol in thy bloodstream may help with work efficiency, indeed!
-**Class 2 Collection Staff:** She's not wrong. It ain't like we get a chance for this kinda outing very often, yeah?
-Her coworker was right. T Corp. employees of different Classes rarely dined together.
-Because they all lived varying hours in a given day, most T Corp. employees preferred to dine with those living in similar time scales.
-To dine together without making each other uncomfortable, their only choice was to go to a restaurant under the TT4 Protocol...
-... and those restaurants were usually out of low-ranking Staffs' budget ranges.
-They chose a place that serves colorless food in hopes of saving a bit of money while indulging as much as they can afford to.
-Because this restaurant isn't adorned with the expensive color-returning lamps, its prices are on the more affordable side of things.
-**Rodion:** Ugh, fiiine. Cheers, alright? Cheers. Let's do a toast.
-The child hesitated, then raised her glasses for a toast. She did not want to be the one to ruin this cheery mood, after all.
-The brown contents of the wineglass disgusted her still.
-She nevertheless tried her best to suppress that look of revulsion from being too apparent.
-Of course, it took a lot of effort to maintain that level of composure...
-... and the child couldn't stand being there anymore. She rose from her seat.
-Her food was still untouched.
-**Class 2 Collection Staff:** Leaving already?
-**Rodion:** It's the illegal inventions crackdown period, y'know~ I gotta get back to work or I won't make my time quota.
-**Don Quixote:** Hm hm, I did hear that we have been redoubling our regulation enforcement efforts. Try not to overwork thyself!
-**Rodion:** Ha ha... who knows, maybe I'll nab that promotion soon?
-**Rodion:** Anyways, see ya around.
-**Class 2 Collection Staff:** Umm, yeah. See you around.
-The child departed the restaurant for the Backstreets of T Corp.
-Her job today consisted of conducting on-site report verification, contacting the Technology Administration Agency with her findings, and retrieving any and all unregistered inventions.
-**Rodion:** Alright, we'll be confiscating all of your unregistered inventions. As for your fines...
-**Rodion:** ... According to the updated manuals... aha, it'll be eight hours for each item, which adds up to forty hours. Now cough it up.
-**Backstreets Inventor** (*District 20 Resident*): ... Forty hours?! Wasn't it seven hours per item last time?
-**Rodion:** The higher-ups raised the fines and tax rates in general, what can I do? ... What's with that look, huh? What, ya wanna take this to the Collections Office and go through each and every single one of these items? Is that what you want?
-**Backstreets Inventor:** Well, no. But...
-In truth, there weren't any changes made to the Time Tax rates.
-The child was just giving him an inflated number to skim a little bit off the top for her personal use.
-Embezzlement is a common practice among the lower-ranking, underpaid Collection Staff at T Corp.
-They fine people for more than they owe, and take the surplus time for themselves.
-Most Citizens of T Corp. already know this, but they simply allow it to happen because they don't want to risk beefing with a Collector, which is usually more trouble than it's worth.
-**Rodion:** Besides, you should consider yourself lucky that it's me you're dealing with. The other guys would've tried to rip you off for ten hours per item or something ridiculous like that.
-**Backstreets Inventor:** …….
-**Rodion:** Hey, hands off the timepiece.
-The child quickly stopped the inventor from reaching the timepiece hanging from his waist.
-Even the time-rich can't immediately make use of the abundance of time they have within the same day...
-But... if they've already readied and stored enough time the day before, they can accelerate themselves merely by touching their timepieces.
-But it wasn't his watch that the inventor was going for.
-**Rodion:** Is that a tool?!
-**Backstreets Inventor:** Well, you know what? You can sod right off. I ain't got the time to spare for one of you Collectors anyway.
-That may have been a signal; people holding all kinds of construction equipment slowly emerge from the alleyways of the Backstreets.
-Clearly, he wasn't planning to pay the fine anyway.
-**Rodion:** Oh my! You're a popular one, aren't you?
-**Backstreets Inventor:** You take forty hours from me, and I've got to live four-hour days for an entire week. That ain't living at all, lass.
-**Rodion:** You should be grateful that the four-hour policy even exists.
-The child flinched as they began to surround her, but she soon regained her composure and slowly started turning the clockwork on her watch.
-The clockwork rattles and turns—and her body begins to shimmer with afterimages.
-The T Corp. Collectors' standard issue watch.
-Once she depletes all the time that is assigned to her for the mission, she'll have to resort to using her own time.
-But the child decided to spend it anyway.
-**Rodion:** I don't want to waste my precious time on people like you, but... looks like I haven't got a choice.
-There is no response.
-Well—to be more precise, their response was too slow for her to understand.
-The attackers crowd around her, wildly swinging their weapons and tools in her direction, but it's all futile.
-Moving in condensed time, even for a brief moment, was more than enough for her to casually avoid every sluggish haymaker, every wild swing her enemies attempted.
-With every rapid step she takes, the greater the fear grows on the faces of her enemies.
-**Rodion:** I know ya can't hear me, but I gotta say my piece.
-**Rodion:** You'll pay dearly for wasting my time. Oh, just you wait 'till I'm done with ya.
+Pewna restauracja w T Corp.
+**Don Quixote** (*T Corp.*): Na Boga… Patrzajcie jeno, jak z tego steku cieknie sok!
+Jedna z jej koleżanek z pracy z pełnymi ustami przeżuwa stek, z którego aż kapie sok.
+**Poborca 2. klasy** (*T Corp.*): Jednak dobrze, że tu przyszliśmy.
+Drugi kolega, siedzący naprzeciwko, z zadowoloną miną ociera usta.
+Skoro wszyscy jedzą ze smakiem, to musi być całkiem niezła restauracja.
+Ale… ona nie tknęła ani kęsa, tylko wpatruje się w kawałek steku nabity na widelec.
+**Rodion** (*T Corp.*): Ale paskudztwo…
+Nie jest tak, że nie wie, że pokrojony stek jest smaczny.
+Po prostu stek, z którego wyssano kolor i który zrobił się żółtawy, wcale nie pobudzał jej apetytu.
+Ten odebrany kolor budził wręcz obrzydzenie…
+i tylko mroził jej minę.
+Pogrzebała niechętnie kilka razy w kawałku steku, po czym z głębokim westchnieniem odłożyła widelec.
+**Don Quixote:** Waćpanno Rodio, cóż się stało? Zda się, żeś dziś nie w humorze…
+**Rodion:** Nic takiego. Po prostu… nie mam apetytu.
+**Don Quixote:** Hmm~ Niedobrze! Wszak stres po ciężkiej pracy trzeba rozładować właśnie takim smakowitym posiłkiem!
+**Don Quixote:** No już, wznieśmy toast tym winem!
+**Rodion:** …Już? Przecież to dopiero przerwa obiadowa?
+**Don Quixote:** Odrobina alkoholu pomaga w wydajności pracy!
+**Poborca 2. klasy:** Racja. Przecież nie robimy tak często…
+Kolega ma rację: rzadko się zdarza, żeby pracownicy różnych klas jedli razem w takiej restauracji.
+Każdy żyje w innym czasie, więc w T Corp. pracownicy przeważnie jadają z tymi, z którymi zgrywa im się czas.
+Żeby naprawdę poczuć, że jedzą razem, musieliby pójść do lokalu, w którym obowiązuje Protokół TT4…
+a na takie miejsca nie stać pracowników niższych klas, którzy nie mają zbyt wiele czasu.
+Dlatego, żeby choć trochę zaoszczędzić, przyszli zjeść bezbarwne jedzenie.
+W tej restauracji nie ma lamp przywracających kolor, więc jest tu przynajmniej tanio.
+**Rodion:** Ech, no dobra. Wypijmy, wypijmy.
+Nie chcąc psuć atmosfery, niechętnie stuknęła się kieliszkiem.
+Oczywiście, kiedy zobaczyła kolor wina w kieliszku, poczuła wstręt.
+Ale ze wszystkich sił starała się, żeby nie było tego widać po jej twarzy.
+Rzecz jasna, utrzymanie takiej miny nie przychodziło łatwo…
+i wkrótce wstała od stołu.
+Nawet nie tknąwszy jedzenia.
+**Poborca 2. klasy:** Już się zbierasz?
+**Rodion:** Teraz jest akurat okres kontroli nielegalnych wynalazków~ Pora się ruszyć, bo nie wyrobię normy czasu.
+**Don Quixote:** Ostatnio przybyło tych kontroli. Wielki trud cię czeka!
+**Rodion:** Ha, ha… Kto wie, może przez to szybko awansuję?
+**Rodion:** W każdym razie lecę pierwsza.
+**Poborca 2. klasy:** Yyy… no dobra.
+Po posiłku skierowała się do Zaułków T Corp.
+Jej dzisiejsze zadanie to sprawdzić zgłoszone miejsca, skontaktować się z Agencją Techniki i zabrać niezarejestrowane wynalazki.
+**Rodion:** Wszystkie niezarejestrowane wynalazki do konfiskaty. A jeśli chodzi o grzywnę…
+**Rodion:** Według zaktualizowanego regulaminu ściągam po osiem godzin za sztukę, razem czterdzieści godzin. Jakieś zastrzeżenia?
+**Wynalazca z Zaułków** (*Mieszkaniec Dystryktu 20*): …Czterdzieści godzin?! Przecież ostatnio za to samo ściągnęliście siedem godzin.
+**Rodion:** Grzywny ostatnio poszły w górę~ Nie podoba się? Wolisz pójść do punktu poboru i przerzucać się argumentami o każdą sztukę z osobna?
+**Wynalazca z Zaułków:** Tego… nie, ale…
+Tak naprawdę podatek od czasu wcale nie wzrósł.
+Ona po prostu zawyżyła kwotę, żeby zarobić trochę czasu dla siebie.
+To częsta praktyka wśród poborców niższych klas T Corp., którzy dostają niewiele czasu.
+Ściągają więcej czasu, niż wynosi należność, a różnicę zużywają jako własny czas.
+Kto się narazi, temu mogą się przyczepić i kazać zapłacić jeszcze więcej, więc mieszkańcy T Corp. wiedzą o tym, ale przymykają oko.
+**Rodion:** Biorę tylko tyle, bo to ja~ Gdyby przyszedł inny poborca czasu, płaciłbyś pewnie po dziesięć godzin za sztukę.
+**Wynalazca z Zaułków:** …
+**Rodion:** I łapy precz od zegarka.
+Gdy wynalazca sięgnął do zegarka przy pasie, szybko go powstrzymała.
+Choćby ktoś miał mnóstwo czasu, nie da się od razu wykorzystać czasu, który ma się na bieżący dzień, ale…
+jeśli dzień wcześniej nakręcił sobie zapas, wystarczy dotknąć zegarka, by się przyspieszyć.
+Tyle że to, po co sięgał, nie było zegarkiem.
+**Rodion:** Narzędzie?!
+**Wynalazca z Zaułków:** Eee tam, nieważne. I tak nie mam czasu do oddania żadnemu poborcy.
+Gdy tylko uniósł narzędzie zza pasa, ze wszystkich zakamarków Zaułków wyszli ludzie z narzędziami w rękach.
+Od początku nie zamierzał płacić grzywny.
+**Rodion:** Ojej, kiedy zdążyłeś zwołać tylu kolegów?
+**Wynalazca z Zaułków:** Jak mi zedrzesz czterdzieści godzin, przez tydzień będę żył w dobie czterogodzinnej. Czy to jest ludzkie życie?
+**Rodion:** Dobrze, że w ogóle masz zagwarantowane cztery godziny.
+Na widok ludzi, którzy pojawili się znienacka, drgnęła, ale zaraz spokojnie zaczęła nakręcać mechanizm zegarka.
+Wraz z terkotem mechanizmu jej ciało zaczęło migotać, jakby zostawiało za sobą powidoki.
+Służbowy zegarek wydawany poborcom T Corp.
+Kiedy wyczerpie się czas przeznaczony na wykonanie zadania, trzeba będzie sięgnąć po własny czas, a mimo to…
+postanowiła wziąć czas w pożyczkę.
+**Rodion:** Szkoda marnować na was tyle czasu, ale… no trudno, nie mam wyboru.
+Odpowiedzi brak.
+A ściślej, odpowiedź przychodzi zbyt wolno.
+Ludzie raz za razem wymachują bronią i narzędziami, ale na nic się to nie zda.
+Bo choćby atakowali z dowolnej strony i na dowolny sposób, dla niej, która przez chwilę żyła w dłuższym czasie, wszystko działo się zbyt wolno.
+Z każdym krokiem, przyspieszona o tyle, o ile wydłużył się jej czas, na twarze przeciwników powoli wpełza strach.
+**Rodion:** Wiem, że i tak mnie nie słyszycie, ale powiem to dla porządku.
+**Rodion:** Za zmarnowanie mojego czasu. Porządnie was oskubię, nastawcie się.
 
-## P10910 — Północne Stowarzyszenie Devyat' Sekcja 3
+## P10910 — Północna Sekcja 3 Stowarzyszenia Devyat'
 
-**Rodion** (*Devyat' North Section 3*): Ya really are one weirdly dedicated gal, huh~?
-**Rodion:** I hardly expected you to follow me all the way out here when it's so cold out.
-**Interviewer** (*???*): Consider it an extension of my… duties as a professional.
-The interviewer replies, sniffling and shuddering, one hand holding tightly onto her notepad.
-They're in one of the Backstreets of the northern part of the City, a place of an almost unending blizzard.
-Not even the poorest of the poor would dare choose this place to fall asleep.
-The child, her colleagues, and the interviewer were trudging through the snow and the cutting wind.
-**Rodion:** Hmm... I guess for how popular the Devyat' is, people don't really know how we really run things here.
-**Interviewer:** Yeah! Most people only know you guys as the Fixers who deliver expensive or rare items to any place in the world.
-**Rodion:** Yeah~ Safer deliveries are usually handled by more familiar transportation companies or Fixer Offices.
-**Interviewer:** So it's gotta be a pretty dangerous job, huh? Why did you find work in this Association, if there are other options—
-**Rodion:** Mm... 'Cuz the pay is good?
-... She wasn't lying about the pay being good, of course.
-But she also intentionally omitted the fact that many Fixers who are in heavy debt end up working for the Devyat' Association.
-She didn't want to go into detail about her wilder past here, of course.
-**Rodion:** ... Ooh, the wind is subsiding.
-**Rodion:** Guys! Let's take a quick break here and get something to eat.
-The child shouts at her colleagues nearby, who all sigh in exasperated unison before reaching out to open their delivery trunks.
-**Interviewer:** Ooh...! So they're the famous Courier Trunk, huh?
-**Rodion:** Yeah, well. It's a fancy name for what's just a glorified delivery trunk. It's convenient when you're carrying a lot of stuff... Hup!
-**Poludnitsa** (*Courier Trunk*): [Unauthorized lock release outside of delivery coordinates detected.]
-**Rodion:** Shush! Be quiet.
-**Interviewer:** Did that bag just..? Oh, it's AI-activated, huh?
-While Artificial Intelligence with a similar sense of self as humans has been outlawed since a long time ago...
-... simple, minor assistant-level Artificial Intelligence was still used quite often in the City.
-An example of one such Artificial Intelligence was that trunk the child was lightly tapping on.
-**Rodion:** Mmhm~ This girl's called Poludnitsa. I bet most people don't know about these things.
-**Interviewer:** Ooh, yeah, yeah! I heard some witness reports of Devyat' Fixers talking to their trunks... So they're called... Polud... nitsa... got it.
-**Interviewer:** We all thought that you guys had all gone... you know, insane. Making these grueling treks day after day has to get to you eventually, right?
-**Rodion:** ... Had no idea that's what people think of us.
-She sighed deeply, her white breath scattering into the air, and pulled something from the trunk.
-It was smaller than a bean at first, but it grew larger as it emerged from the bag...
-... and soon grew to the size of a palm-sized energy bar.
-**Interviewer:** I knew it. So those trunks weren't just any old containers!
-**Rodion:** Yeah, we're an Association, y'know? You can stuff an item that's five times the size of this trunk into this thing.
-**Rodion:** Besides, even when transporting items that are hundreds of kilos... once we manage to stick 'em in here, we can hardly feel their weight.
-**Interviewer:** Hmm... the functionalities of this bag can bend space itself, and the item's mass within is barely felt... hm... I see!
-**Rodion:** T-those are some complicated concepts, huh... I remember the article about Dieci South leaning a bit less on the technical side of things.
-**Interviewer:** Ah, I studied science and engineering in the north. I guess that bleeds into my articles sometimes, ha ha. Even our editor reprimands me for losing track of what I'm writing.
-**Rodion:** ... W-want an energy bar or something?
-**Poludnitsa:** [Warning. Storage of unauthorized items is not recommended.]
-**Interviewer:** That, uh... Poludnitsa doesn't seem to like that idea.
-**Rodion:** Eh, don't worry about it. The Association usually lets these things slide, especially if a mission takes us straight through harsh environments like this.
-**Rodion:** After all, the only thing that matters... is that we make the delivery on time.
-The interviewer easily caught on to the fact that the child's voice briefly turned dark.
-**Interviewer:** What... happens if you don't make it in time?
-**Rodion:** Ya keep salting my wound, you know that...? That's...
-That's when an aggresive sound of something rushing toward them pierced through the ambient noise.
-**Interviewer:** Uhh...
-**Poludnitsa:** [Hostile forces detected. Activating Poludnitsa high-power delivery mode maneuvers.]
-**Rodion:** Ugh. Speak of the devil, huh? I guess thieves are coming out of the woodwork now that the blizzard's somewhat subsided.
-The child stuffed the remaining half of the energy bar into her mouth, jumped up, and swung the giant delivery trunk over her shoulder.
-**Rodion:** Polu, rupture energy unlock!
-**Poludnitsa:** [Authorized. Verify that there are no items at risk near the exhaust.]
-**Rodion:** Only stuff that's risky for me if kept alive!
-Just as she finished her sentence, a massive blade exploded out from one end of her trunk,
-which she swung against her enemies without hesitation.
-**Interviewer:** Ooh...
-**Rodion:** ... Hey, you. Ya sure it's safe for you out here? Aren'tcha scared?
-**Interviewer:** Yep! This is my expertise. I've seen stuff like this pretty often.
-**Rodion:** Hard life, huh?
-**Interviewer:** It also helped that my interview subjects were all very strong, which meant that I had nothing to worry about. I'm sure it won't be any different today!
-... That wasn't true, but the interviewer knew the right things to say to get the answers she wanted.
-**Rodion:** Hmph, look at you tryna butter me up~
-**Rodion:** Fine, I'll let you in on some more info!
-The child does not stop swinging her trunk around even as she explains the functionalities of the Courier Trunk.
-**Rodion:** Every time! We're about to be late for a delivery! This talking trunk!
-**Thief** (*???*): Kuhhh...
-**Rodion:** Enhances our strength! Because! Bein' late for a delivery! Is dangerous!
-**Rodion:** So... I'm tryna get my delivery done ASAP!
-**Interviewer:** I see!
-**Interviewer:** So... why is it dangerous...?
-**Rodion:** ... Um.
-**Rodion:** Well, you don't want to get on your boss' bad side, right? Same deal.
-**Interviewer:** I-I guess so...
-The child lied.
-The less and less time they have for the delivery, the greater the amount of energy expelled by the trunk.
-The energy builds and builds until it starts harming its user... and eventually, leaving nothing but the trunk in their place.
-**Rodion:** What, ya thought there was something special to it? C'mon, aren't we all motivated by our aversion to getting reprimanded by our bosses?
-But she didn't want to have to share that fact.
-Because doing so would also show her anxiety about how many users this Poludnitsa has had in the past...
-... or how she might be joining the ever-growing list of its 'former users'.
-And the interviewer would definitely catch onto that anxiety and write it in her report. She would prefer to avoid that if possible.
+**Rodia** (*Północna Sekcja 3 Stowarzyszenia Devyat'*): Ty to jesteś dziwadło, złotko~
+**Rodia:** Nie sądziłam, że przyjdziesz za nami w takie miejsce, gdzie jest zimno i tylko zamieć hula.
+**Dziennikarka** (*???*): Proszę to uznać za… etos zawodowy czy coś takiego.
+Dziennikarka, pociągając nosem i ściskając mocno notes, odpowiedziała drżącym głosem.
+To północ Miasta… i to Zaułki, w których przez większość czasu panuje siarczysty mróz i szaleją zamiecie.
+Mroźne, lodowate miejsce, w którym nawet ostatniemu biedakowi nie przyszłoby do głowy, żeby się tu przespać.
+Przez takie miejsce brnęli powoli tylko Rodion z towarzyszami… i jedna dziennikarka.
+**Rodia:** Hm… No, Stowarzyszenie Devyat' jest sławne, ale mało kto wie, jak właściwie pracuje, nie?
+**Dziennikarka:** Tak! Większość wie tylko tyle, że to Stowarzyszenie, które bierze na siebie odpowiedzialność za drogie i cenne rzeczy i dostarcza je wszędzie.
+**Rodia:** No nie~ Inne przesyłki w Mieście biorą przecież bardziej znane firmy albo biura.
+**Dziennikarka:** Ale to chyba przez to bardzo niebezpieczna praca? Jest tyle innych Stowarzyszeń, czemu…
+**Rodia:** Hmm~ Bo dobrze płacą?
+…Rodion nie kłamała, mówiąc, że zwykle zarabia się dobrze.
+Nie dodała jednak, że do Stowarzyszenia Devyat' trafiają zwykle Fikserzy z kiepskimi długami, którzy wybierają je niemal pod przymusem.
+Nie miała ochoty rozpowiadać o swojej burzliwej przeszłości.
+**Rodia:** …O, chyba wiatr trochę cichnie?
+**Rodia:** Wszyscy! Odpocznijmy tu jeszcze chwilę. Chyba lepiej przy okazji coś zjeść, nie?
+Gdy Rodion zawołała tak do towarzyszy, wszyscy krótko westchnęli i sięgnęli do toreb kurierskich.
+**Dziennikarka:** Oo…! To jest ten słynny Delivery Carrier?
+**Rodia:** No, chyba tak to nazywają… Ale to po prostu torba kurierska. Wygodnie się w nią pakuje to i owo… hop!
+**Południca** (*Kufer kurierski*): [Wykryto odblokowanie poza współrzędnymi dostawy.]
+**Rodia:** Ej, cicho bądź.
+**Dziennikarka:** Torba… Ach! Czyli działa w niej sztuczna inteligencja?
+W Mieście sztuczna inteligencja o samoświadomości na poziomie człowieka jest zakazana od bardzo dawna, ale…
+innymi słowy, SI-asystenci poniżej tego poziomu są w powszechnym użyciu.
+Torba, w którą Rodion postukuje palcami, to właśnie taka pomoc w pracy.
+**Rodia:** Mhm~ Ta tu ma na imię Południca. O tym mało kto wie, co?
+**Dziennikarka:** Och! Tak, tak! Połu… dnica. Słyszało się plotki, że są Fikserzy z Devyat', którzy ciągle gadają z torbami… To o to chodziło.
+**Dziennikarka:** My oczywiście myśleliśmy, że od łażenia po takich bezdrożach po prostu się państwu zdrowo w głowach poprzestawiało!
+**Rodia:** …Nie wiedziałam, że mamy aż taką złą sławę.
+Rodion westchnęła ciężko, aż para buchnęła jej z ust, i wyciągnęła coś z torby.
+Przy wyjmowaniu wydawało się mniejsze od ziarnka fasoli, ale im bardziej dłoń wysuwała się z torby, tym bardziej rosło…
+…aż zamieniło się w baton energetyczny wielkości dłoni.
+**Dziennikarka:** Wiedziałam, że to nie jest zwykła torba!
+**Rodia:** Jakby nie było, jesteśmy Stowarzyszeniem~ Mieści się tu nawet rzecz pięć razy większa od samej torby, ot tak!
+**Rodia:** Do tego nawet przedmiot ważący kilkaset kilo, jak już się go zapakuje, w ogóle nic nie waży.
+**Dziennikarka:** Rozmiar zmienia się skokowo, tak że aż zakrzywia się przestrzeń… masy włożonego obiektu się nie odczuwa… Hm… Rozumiem!
+**Rodia:** Uch, ale trudne słowa… Ktoś, kto pisał kiedyś artykuł specjalny o Południowym Dieci, pisał chyba z większym uczuciem.
+**Dziennikarka:** Ach, ja studiowałam na północy nauki ścisłe i techniczne. Przez to redaktor naczelny ciągle się złości, żebym pisała prościej… ha, ha.
+**Rodia:** …C-chcesz może batona?
+**Południca:** [Uwaga. Przechowywanie przedmiotów innych niż dopuszczone przesyłki nie jest zalecane.]
+**Dziennikarka:** Ee… zdaje się, że Południca mówi, że tak nie wolno?
+**Rodia:** Ach, nie przejmuj się. Stowarzyszenie po cichu… przymyka na to oko, kiedy idzie się przez takie bezdroża.
+**Rodia:** Tak czy inaczej… dla nas najważniejsze jest dostarczyć przesyłkę na czas.
+Dziennikarka od razu zauważyła, że spojrzenie i głos Rodion na chwilę posmutniały.
+**Dziennikarka:** A jeśli dostawa się spóźni… to co się dzieje?
+**Rodia:** Ale ty umiesz sypać sól na rany… No…
+W tej chwili z ciemności wdarł się odgłos czegoś, co rzucało się na nich pędem.
+**Dziennikarka:** Ee…
+**Południca:** [Wykryto wrogie siły. Południca uruchamia tryb dostawy wzmocnionej.]
+**Rodia:** Ech, o wilku mowa. Ledwo zamieć trochę zelżała, a już złodziejaszki się panoszą, co?
+Rodion wepchnęła sobie do ust resztę batona, przeżuwając go łapczywie, po czym z rozmachem zarzuciła na ramię torbę kurierską, na której dotąd siedziała jak na krześle.
+**Rodia:** Polu, uwolnij energię Rozerwania~
+**Południca:** [Zatwierdzono. Proszę się upewnić, że przy wylocie nie ma zagrożeń.]
+**Rodia:** Są tu tylko rzeczy, które zagrażają mnie, jasne?
+Ledwo skończyła mówić, z końca torby na jej ramieniu z chrzęstem wystrzeliło ogromne ostrze.
+Zanim dziennikarka zdążyła o cokolwiek jeszcze zapytać, Rodion zamachnęła się torbą na wroga, który pędził na nią z przodu.
+**Dziennikarka:** Ooo…
+**Rodia:** …Ty, lepiej się gdzieś schowaj. Nie boisz się?
+**Dziennikarka:** Nie! Specjalizuję się w bezdrożach, więc widziałam takie sceny mnóstwo razy.
+**Rodia:** Ciężkie masz życie…
+**Dziennikarka:** A poza tym! Wszyscy moi rozmówcy są silni, więc nigdy nie byłam w niebezpieczeństwie.
+…Nie jest to do końca prawda, ale pewnie i to jedna z życiowych sztuczek, które dziennikarka wyrobiła w sobie, żeby wyciągać dobre informacje.
+**Rodia:** Phi, popatrz no, jak ładnie mówi~
+**Rodia:** Dobra! To powiem ci jeszcze trochę.
+Rodion, wciąż wymachując wielką torbą ramię w ramię z towarzyszami, mówi dalej.
+**Rodia:** Ta gadająca torba! Za każdym razem! Kiedy mamy się spóźnić z dostawą!
+**Złodziej** (*???*): Kheek…
+**Rodia:** Mówi, że jak szybko nie dostarczymy! To robi się groźnie! I użycza nam siły!
+**Rodia:** Dlatego… staram się dostarczać jak najszybciej!
+**Dziennikarka:** Czyli tak to działa!
+**Dziennikarka:** Eee, a z jakiego dokładnie powodu…
+**Rodia:** …Hm.
+**Rodia:** Jak się spóźnisz, szef cię opieprzy, nie? Ha, ha.
+**Dziennikarka:** N-no tak…
+Słowa Rodion mijały się z prawdą.
+Im więcej czasu się traci, tym silniejsza staje się energia, którą wypuszcza torba…
+…aż w końcu krzywdzi i samego nosiciela, a w miejscu, gdzie zginął, zostaje tylko torba. Ta odpowiedź brzmiała zupełnie inaczej.
+**Rodia:** Co, myślałaś, że to coś wielkiego? Przecież wszyscy pracują, bo nie chcą dostać opieprzu, nie?
+Ale… nie chciała o tym opowiadać.
+Na przykład o tym, którą z kolei użytkowniczką rozpoznaje ją ta torba, ta Południca.
+Ani o niepokoju, że i ona wkrótce może stać się taką byłą użytkowniczką…
+Lepiej, żeby to nie trafiło do artykułu.
 
-## P10911 — La Manchaland Księżniczka
+## P10911 — Księżniczka La Manchalandu
 
 We were happy... at first.
 Father spent his days twaddling about silly things like dreams, but... I suppose he had his own charming mirth.
@@ -492,8 +492,8 @@ It's going to be so... beautiful...
 
 I see a small group of people fleeing, navigating past the bodies growing cold and stiff.
 But it won't matter. Don't they know that there's no getting away from the snakes?
-**Fearful Villager** (*Jia Family*): Gaaaaah!
-**Rodion** (*Heishou Pack - Si Branch*): …….
+**Wystraszony mieszkaniec** (*Ród Jia*): Gaaaaah!
+**Rodion** (*Wataha Heishou - Gałąź Si*): …
 While it is not as deadly as the Night in the Backstreets, the nighttime of Hongyuan is when various grievances and resentments come to light and clash.
 Maybe that's why...
 Nighttime is when those who harass and bully vendors and merchants during daytime then tremble and fall on the dirt to scurry under their desks.
@@ -505,7 +505,7 @@ Resentment. Fear. Sorrow.
 Familiar sentiments, all of them, swirl behind the gathering cloudiness of those eyes.
 **Rodion:** Hah. Think you've got it rough, huh? You don't deserve to look at me like that.
 **Rodion:** You've never felt the shearing cold. You've never felt the hunger, the sensation of bones sticking to your skin.
-**Defiant Villager** (*Jia Family*): How dare a mere beast of the Heishou lecture us?! You're nothing more than livestock!
+**Krnąbrny mieszkaniec** (*Ród Jia*): How dare a mere beast of the Heishou lecture us?! You're nothing more than livestock!
 I don't even look around as I decapitate the source of that voice with my polearm.
 I felt something rising from my throat. It was dry and discomforting.
 Don't they know why they're getting killed...? How do they not see this is totally just deserts?
@@ -524,7 +524,7 @@ I detect a very small noise coming from under the pile of crates.
 I reflexively reach out and destroy them... and a tiny shadow crawled out from under them.
 **Rodion:** Ha... ha...
 **Rodion:** So that's why the lord sent the Heishou here. He knew that they were secretly raising a potential candidate here... A potential rival to him.
-**Dziecko** (*Jia Family*): P-please don't kill me, Ms. Heishou!
+**Dziecko** (*Ród Jia*): P-please don't kill me, Ms. Heishou!
 **Dziecko:** Mom and dad said... If we wanna live in Daguanyuan's blessings...
 **Dziecko:** I-I have to work hard to become the Family Hierarch and bring prosperity to our family.
 **Rodion:** He's just a kid... he doesn't even know what he's talking about.
@@ -534,7 +534,7 @@ Now that I'm thinking about it, my lord probably didn't know for sure that there
 There wouldn't have been that awkwardly worded clause if he did. He would've just told me to kill the child.
 He must've sent a Heishou for this job... as a warning.
 A warning to others that he shouldn't even hear rumors of something like this.
-**Rodion:** …….
+**Rodion:** …
 **Dziecko:** Nngh...
 **Rodion:** Well, I see how it is.
 **Rodion:** If the lord's gonna get me outta here... well, he can't afford to use us snakes for the big missions, right?
@@ -548,8 +548,8 @@ And the other Heishou that's supposed to be here seems to have taken the liberty
 **Dziecko:** Uh... uhh...!
 **Rodion:** Sit still, kid. Don't wanna accidentally cut your head in half.
 I... won't have to crush his head. A quick beheading should do it—I can explain this to my lord, and—
-**Gregor** (*Heishou Pack - Si Branch*): Whoops, just realized that you pretty much had the situation handled.
-**Rodion:** ……
+**Gregor** (*Wataha Heishou - Gałąź Si*): Whoops, just realized that you pretty much had the situation handled.
+**Rodion:** …
 **Gregor:** I didn't just jump the gun, did I? My bad if I did.
 The head drops to the floor. There's a large hole straight through the skull.
 The boy's head hits the floor with a wet thump in a fashion unlike the other decapitated heads, which rolled away with an almost blithe bounciness.
@@ -595,36 +595,36 @@ I didn't want to think anymore.
 Thinking only seemed to sink me, drag me deeper into the endless abyss.
 I'm so cold.
 
-## P10913 — Lobotomy E.G.O:: Miecz Zaostrzony Łzami
+## P10913 — Lobotomy E.G.O:: Miecz Hartowany Łzami
 
 Clack, clack.
 The child's footsteps alone exude a crushing sense of melancholy.
 Every step insidiously seems to convey these distracting thoughts and palpable dissatisfaction to the very hallways of the Welfare Team.
-**Rodion** (*Welfare Team Agent*): …….
+**Rodia** (*Pracownik Zespołu Socjalnego*): …
 This sensation becomes even more blatant, more invasive, when she passes the once-familiar and frequented Containment Unit.
 'Why wasn't I chosen? Why didn't you choose me?' the resentful heart seems to convey.
-**Tactless Employee** (*Welfare Team Agent*): Heya, Miss Rodion. Another busy day, huh?
-**Rodion:** …….
-**Tactless Employee:** Miss Rodion?
-**Rodion:** Eh? Ah! H-heya. Sorry, I was uh... thinking about something. Ha ha.
-**Tactless Employee:** Are you sure you're okay? I heard you've been pulling a lot of all-nighters lately.
-**Rodion:** I guess I really do look that tired, huh... yeah, the manager's been assigning me to so many Containment Units recently.
-**Tactless Employee:** Oh man... Maybe you should talk to Mister Chesed about this? I mean, it kinda doesn't make sense for them to be so neglectful of a *Welfare* Team employee's welfare, right?
-**Rodion:** Even the Sephirot have to answer to someone, you know. It's entirely up to the manager to decide which Abnormality we get to work on.
-**Tactless Employee:** That's... true.
-**Tactless Employee:** I've got the opposite problem. I kept getting assigned to the same Abnormality over and over again... and it wasn't even that interesting. Most of the time, she just doesn't say anything or just whines and moans, so I'm usually the one who has to talk.
-**Rodion:** …….
-**Tactless Employee:** And whenever she did say something, it just never made any sense, you know? Saying stuff like she used to be a... a...
-**Rodion:** A Knight.
-**Tactless Employee:** Ooh, yeah, right!
-**Rodion:** Are you headed to... manage O-01-73 again?
-**Tactless Employee:** No... ever since the Abnormality gave me... something, I don't know, the manager's not been assigning me any management tasks.
-**Tactless Employee:** I'm not complaining, since I've been really tired as of late, but... I just hope I'm not getting intentionally excluded from work.
-**Rodion:** ... Ha ha. Wanna swap schedules with me, then?
-**Tactless Employee:** Oh, I can't possibly. You're the team's model employee, Miss Rodion. I couldn't even dream of surviving your packed schedule. I'm just not good enough for that...
-**Tactless Employee:** Oh, sorry. I'd love to sit here and talk, but I really gotta get going now. So...
-**Rodion:** Yeah... then go.
-**Tactless Employee:** Good luck with your day, too!
+**Nietaktowny pracownik** (*Pracownik Zespołu Socjalnego*): Heya, Miss Rodion. Another busy day, huh?
+**Rodia:** …
+**Nietaktowny pracownik:** Miss Rodion?
+**Rodia:** Eh? Ah! H-heya. Sorry, I was uh... thinking about something. Ha ha.
+**Nietaktowny pracownik:** Are you sure you're okay? I heard you've been pulling a lot of all-nighters lately.
+**Rodia:** I guess I really do look that tired, huh... yeah, the manager's been assigning me to so many Containment Units recently.
+**Nietaktowny pracownik:** Oh man... Maybe you should talk to Mister Chesed about this? I mean, it kinda doesn't make sense for them to be so neglectful of a *Welfare* Team employee's welfare, right?
+**Rodia:** Even the Sephirot have to answer to someone, you know. It's entirely up to the manager to decide which Abnormality we get to work on.
+**Nietaktowny pracownik:** That's... true.
+**Nietaktowny pracownik:** I've got the opposite problem. I kept getting assigned to the same Abnormality over and over again... and it wasn't even that interesting. Most of the time, she just doesn't say anything or just whines and moans, so I'm usually the one who has to talk.
+**Rodia:** …
+**Nietaktowny pracownik:** And whenever she did say something, it just never made any sense, you know? Saying stuff like she used to be a... a...
+**Rodia:** A Knight.
+**Nietaktowny pracownik:** Ooh, yeah, right!
+**Rodia:** Are you headed to... manage O-01-73 again?
+**Nietaktowny pracownik:** No... ever since the Abnormality gave me... something, I don't know, the manager's not been assigning me any management tasks.
+**Nietaktowny pracownik:** I'm not complaining, since I've been really tired as of late, but... I just hope I'm not getting intentionally excluded from work.
+**Rodia:** ... Ha ha. Wanna swap schedules with me, then?
+**Nietaktowny pracownik:** Oh, I can't possibly. You're the team's model employee, Miss Rodion. I couldn't even dream of surviving your packed schedule. I'm just not good enough for that...
+**Nietaktowny pracownik:** Oh, sorry. I'd love to sit here and talk, but I really gotta get going now. So...
+**Rodia:** Yeah... then go.
+**Nietaktowny pracownik:** Good luck with your day, too!
 ... The child stares blankly in the employee's general direction as he slowly walks away.
 She wasn't looking at the employee.
 It's that floating thing above his head...
@@ -655,28 +655,28 @@ He knows. He already knows everything there is to know about this Abnormality ev
 ... Well, let's continue on. That detail is not of much importance anyway.
 What matters is that there was no way for the manager to explain his thought process to the child.
 The other employee, much less competent than the child, ended up a cold, dead corpse in the merciless conditions of this company...
-**Rodion:** ... Been a while.
+**Rodia:** ... Been a while.
 And when the Abnormality escaped, the hollow pride that she still sought to protect someone broken, it encountered an employee with an icy glare—no, her old friend.
-**Rodion:** You've become so twisted that you can't even return my greeting.
-**Rodion:** More of that boring, old, useless self-loathing over failing to protect that kid, isn't it? That's just what you are, what you do, after all.
-**Rodion:** ... So why didn't you just choose me?
-**Rodion:** I wouldn't have gone out like that kid did. Not that pointlessly, anyway.
+**Rodia:** You've become so twisted that you can't even return my greeting.
+**Rodia:** More of that boring, old, useless self-loathing over failing to protect that kid, isn't it? That's just what you are, what you do, after all.
+**Rodia:** ... So why didn't you just choose me?
+**Rodia:** I wouldn't have gone out like that kid did. Not that pointlessly, anyway.
 A wailing cry tears across the very space itself; a reply, or an expression of wrath, stung by her words?
 The floating blades soon gather around her.
-**Rodion:** Gonna skewer me with your sharpened swords, huh?
-**Rodion:** ... Fine.
+**Rodia:** Gonna skewer me with your sharpened swords, huh?
+**Rodia:** ... Fine.
 The child raises her own blade in preparation.
 The same blade as the ones floating about the Abnormality.
-**Rodion:** Still... It still hurts me deep inside that you did not choose me.
-**Rodion:** But I realized that I can't mope around forever.
-**Rodion:** I'm busy as hell... got plenty of employees I've got to protect. A whole bunch of rookies just got hired, you know.
-**Rodion:** The upper layer's doing even worse. Miss Malkuth's finally about to snap from the crushing workload, apparently. They say that she's been acting stranger and stranger as of late.
-**Rodion:** So I've gotta get up there and help 'em out.
-**Rodion:** I don't have any more time to waste messing around with you.
+**Rodia:** Still... It still hurts me deep inside that you did not choose me.
+**Rodia:** But I realized that I can't mope around forever.
+**Rodia:** I'm busy as hell... got plenty of employees I've got to protect. A whole bunch of rookies just got hired, you know.
+**Rodia:** The upper layer's doing even worse. Miss Malkuth's finally about to snap from the crushing workload, apparently. They say that she's been acting stranger and stranger as of late.
+**Rodia:** So I've gotta get up there and help 'em out.
+**Rodia:** I don't have any more time to waste messing around with you.
 The child bites her lower lip, determined, and assumes a fighting stance.
-**Rodion:** Sure, I don't even have a smidge of pride left. But that doesn't stop the burden on my shoulders from growing, does it?
-**Rodion:** So... I'm gonna live up to that responsibility, at least.
-**Rodion:** Let's go home, O-01-73.
+**Rodia:** Sure, I don't even have a smidge of pride left. But that doesn't stop the burden on my shoulders from growing, does it?
+**Rodia:** So... I'm gonna live up to that responsibility, at least.
+**Rodia:** Let's go home, O-01-73.
 ... The child will probably survive this suppression effort. She'll succeed at it, too.
 But her suffering will continue, and this sense of gloom will eat her alive.
 Her unusually high level of attunement with the E.G.O gear makes her stronger, but allows for deeper corrosion...
@@ -687,9 +687,9 @@ Because that, in her mind... is the only way for her to be *chosen*, if such a t
 ... Fitting, isn't she?
 Her twisted thoughts... they fit this cold, cold corporation so well.
 
-## P10914 — R Corp. 4 Pack Zespół Reniferów
+## P10914 — Zespół Reniferów 4. Stada R Corp.
 
-**Rodion** (*R Corp. 4th Pack Reindeer*): The tree just needs this little star up here, and...
+**Rodion** (*Zespół Reniferów 4. Stada R Corp.*): The tree just needs this little star up here, and...
 **Rodion:** ... there ya go.
 Contracts have been pretty dry these last few days—last few weeks, actually—giving us very little to do in the meantime.
 The proxy war contract at H Corp. ended up fizzling out...
@@ -698,7 +698,7 @@ As a result, the Reindeer Pack's been off the front lines for quite some time no
 The pain brought on by our antlers, the throbbing migraines trailing behind brainwave manipulation, the endless neuroses that'd grip us without ever letting on...
 Every pain and agony that had been eating away at us was starting to lose its edge, like the dulling ache of wounds that get covered by scabs and calluses as they heal.
 **Rodion:** How's it going over there, Ishy? Is the fireplace coming along nicely?
-**Ishmael** (*R Corp. 4th Pack Reindeer*): Haven't even gotten to working on that yet.
+**Ishmael** (*Zespół Reniferów 4. Stada R Corp.*): Haven't even gotten to working on that yet.
 **Ishmael:** Speaking of which—I thought this was supposed to be just a modest celebration? What are we doing with all this?
 **Rodion:** C'mon, it's Christmas~
 **Rodion:** We got a turkey roasting inside that T Corp. acceleration oven, and I made sure to lighten the place up with some Christmas candles, too.
@@ -706,7 +706,7 @@ It's the most special time of the year, when we all remember to sand down the ed
 ... and surround our hearts with some peace and gentleness, as unfamiliar as they were.
 I proposed a Christmas party, certain that no opportunity like this would ever come again should we miss it...
 ... and with the Pack commander's authorization, we were able to Christmas up our living quarters.
-**Hong Lu** (*R Corp. 4th Pack Reindeer*): It is a rather modest celebration though, isn't it?
+**Hong Lu** (*Zespół Reniferów 4. Stada R Corp.*): It is a rather modest celebration though, isn't it?
 **Ishmael:** Maybe for you, Hong Lu.
 **Rodion:** Ha ha... Haven't you ever been to these Christmas parties before, Hong Lu?
 **Hong Lu:** If you mean parties with a real sense of camaraderie like this one, then no.
@@ -743,31 +743,31 @@ That desire overwhelmed any sense of jealousy that might've been there.
 **Rodion:** If work picks up again, it's back to bouts of neuroses and insomnia.
 **Rodion:** When else are we gonna get a chance to *feel* something like this?
 **Rodion:** Huh...?
-**Commander** (*R Corp. 4th Pack*): ... You've really gone above and beyond with gussying up this place.
+**Dowódca** (*4. Stado R Corp.*): ... You've really gone above and beyond with gussying up this place.
 **Rodion:** Oh, Commander? What're you doin' here? I thought you were busy...?
 **Rodion:** Wait, I know. Did you wanna celebrate Christmas with us?
-**Commander:** .......
-**Commander:** ... Sorry to be the party-killer, but we've got an urgent task on our hands.
+**Dowódca:** .......
+**Dowódca:** ... Sorry to be the party-killer, but we've got an urgent task on our hands.
 **Rodion:** Wh-what?! But you said we could take it easy for a while!
-**Commander:** That's what I thought when the contracts we had with the other Wings expired.
-**Commander:** Anyhow, about the mission: eliminate every guard and researcher within a research facility in the Backstreets of R Corp... and secure their internal files.
-**Commander:** The problem is that this task will soon be posted as an Urban Nightmare contract for the Fixer Associations.
+**Dowódca:** That's what I thought when the contracts we had with the other Wings expired.
+**Dowódca:** Anyhow, about the mission: eliminate every guard and researcher within a research facility in the Backstreets of R Corp... and secure their internal files.
+**Dowódca:** The problem is that this task will soon be posted as an Urban Nightmare contract for the Fixer Associations.
 **Rodion:** Ugh...
-**Commander:** The payout's enormous—that's why it's been designated an Urban Nightmare...
-**Commander:** But the job should be easy enough for even a Grade-5 Fixer Office to handle.
+**Dowódca:** The payout's enormous—that's why it's been designated an Urban Nightmare...
+**Dowódca:** But the job should be easy enough for even a Grade-5 Fixer Office to handle.
 **Ishmael:** Easy *and* rewarding—in the City? You sure this isn't bait, Commander?
 **Rodion:** *sigh* So... when do we set out?
-**Commander:** ... Now.
+**Dowódca:** ... Now.
 **Rodion:** Now?
-**Commander:** Seven Association's decided to put the intel up for sale in 15—no, 14 minutes from now.
-**Commander:** It's a simple job with big money. We've got to beat the crowd.
-**Commander:** It's not far from here, but it wouldn't hurt to get a move on.
+**Dowódca:** Seven Association's decided to put the intel up for sale in 15—no, 14 minutes from now.
+**Dowódca:** It's a simple job with big money. We've got to beat the crowd.
+**Dowódca:** It's not far from here, but it wouldn't hurt to get a move on.
 **Rodion:** H-hang on, why's it gotta be us? Aren't there plenty of other big-talk Packs you could rope into this?
-**Commander:** ... Call it a Christmas gift.
+**Dowódca:** ... Call it a Christmas gift.
 **Rodion:** What, so we're supposed to drop everything and head out on Christmas?
 **Rodion:** You've gotta be kidding me. Wait, you're serious, aren't you?
 **Rodion:** What about the turkey? We can't just leave it in the oven!
-**Commander:** .......
+**Dowódca:** .......
 **Rodion:** Hahaha...
 **Rodion:** I was wondering where that carol was coming from... Turns out the brainwaves zapped the melody tape to life.
 **Rodion:** Red lights, green lights... Hah. How very Christmas.
@@ -824,91 +824,91 @@ Everywhere I look, my vision is consumed by the gory remains of the slaughter th
 I didn't even need to check the time to know that Christmas had officially ended.
 And then, I hear it—the unmistakable sound of transmission static cutting between the carol.
 **Rodion:** Commander?
-**Commander:** Finally. I've been trying to reach you.
-**Commander:** What became of the mission?
+**Dowódca:** Finally. I've been trying to reach you.
+**Dowódca:** What became of the mission?
 **Rodion:** F-failed. We were totally outnumbered. There were too many of them, way more than what the briefing said...
-**Commander:** ... So you didn't get to unwrap the Christmas present.
-**Commander:** Ravens will arrive there soon.
+**Dowódca:** ... So you didn't get to unwrap the Christmas present.
+**Dowódca:** Ravens will arrive there soon.
 **Rodion:** .......
 **Rodion:** You're gonna... you're gonna have us culled just because of a single failure?
-**Commander:** ... Correct. The 4th Reindeer Pack, in its current state, is no longer deemed fit to serve. R Corp. has no need of underperforming units.
-**Commander:** The order comes from the Supreme Commander. It's final and beyond appeal.
-**Commander:** Any last words?
+**Dowódca:** ... Correct. The 4th Reindeer Pack, in its current state, is no longer deemed fit to serve. R Corp. has no need of underperforming units.
+**Dowódca:** The order comes from the Supreme Commander. It's final and beyond appeal.
+**Dowódca:** Any last words?
 Yeah. More than I'll ever get out, unfortunately.
 A whole shitload of curses, for starters. I mean, don't I have every right to be pissed about this? Why us, of all people? It's not fair. If I could, I'd yell until my throat gave out.
 But then it hits me—beneath all of it, there's just a single thing I actually want to say...
 Because keeping it in will hurt more than what's waiting for us.
 I swallow whatever migraine meds I had on me, the same meds I'd been saving so I could guzzle some goddamn wine down my throat tonight, and finally say the words I never got to say.
 **Rodion:** Merry Christmas.
-**Commander:** …….
-**Commander:** Thank you for your service, Rodion.
-**Commander:** Merry Christmas.
+**Dowódca:** …
+**Dowódca:** Thank you for your service, Rodion.
+**Dowódca:** Merry Christmas.
 
-## P10915 — Dom Ringu Fowizmu Docent
+## P10915 — Docent fowizmu Serdecznego Palca
 
-**Finicky Student** (*The Ring Fauvist Student*): You sure this is the Docent's artwork? Hold on—why doesn't it have any fur? Where are the claws?
-**Meticulous Student** (*The Ring Fauvist Student*): There's no way the Docent would skip using a wolf as the motif of her piece. Maybe you didn't examine it thoroughly enough.
-**Finicky Student:** I did. Right there—see? There's an autograph on this side. That's Miss Rodion's all right.
+**Wybredny student** (*Student fowizmu Serdecznego Palca*): You sure this is the Docent's artwork? Hold on—why doesn't it have any fur? Where are the claws?
+**Drobiazgowy student** (*Student fowizmu Serdecznego Palca*): There's no way the Docent would skip using a wolf as the motif of her piece. Maybe you didn't examine it thoroughly enough.
+**Wybredny student:** I did. Right there—see? There's an autograph on this side. That's Miss Rodion's all right.
 Anyone who joins the School of Fauvism carries a beast or two tucked away within their heart.
 Some cuddle up to a cat. Others leash a dog. Or a goat, even—tied real close to the core of who they really are.
 Well... Doesn't mean they can actually handle it. But hey, everyone's got at least one they draw from for their inspiration.
 And in my case... It's a wolf.
-**Meticulous Student:** A whale, though... That's rather unexpected. Do you think she's decided to switch styles?
-**Finicky Student:** That can't be right... How many artists do you know who survived these reinventions?
+**Drobiazgowy student:** A whale, though... That's rather unexpected. Do you think she's decided to switch styles?
+**Wybredny student:** That can't be right... How many artists do you know who survived these reinventions?
 Sure, changing the beast you're gonna stick with is a hot topic in the School of Fauvism...
 But I say that's the kind of nonsense idiots with no eye for beauty like to chew on.
 Anyone with a halfway decent eye would've clocked it already—I'm still running with a wolf. Yup, still there nestled in my heart and my work. Hasn't gone anywhere.
-**Fellow Docent** (*The Ring Fauvist Docent*): Hear them?
-**Rodion** (*The Ring Fauvist Docent*): Hello? Didn't I tell ya to keep it down during viewing hours? The walls have ears around here. Don't let that little bird going around telling people stuff hear ya, if ya know what I mean.
-**Fellow Docent:** Well, the Students *are* making a valid point.
-**Fellow Docent:** Chasing trends, flipping identities on a whim... it's an ugly sight, to be frank.
+**Kolega docent** (*Docent fowizmu Serdecznego Palca*): Hear them?
+**Rodion** (*Docent fowizmu Serdecznego Palca*): Hello? Didn't I tell ya to keep it down during viewing hours? The walls have ears around here. Don't let that little bird going around telling people stuff hear ya, if ya know what I mean.
+**Kolega docent:** Well, the Students *are* making a valid point.
+**Kolega docent:** Chasing trends, flipping identities on a whim... it's an ugly sight, to be frank.
 **Rodion:** I know, I know. It does kinda look like you're not committing to your inspiration. Folks get satisfied with a shallow lil' scratch, and they call it a day. Not my thing at all~
 **Rodion:** Yeah, not lotta people pull that off and make it work, right? Besides the Maestro, anyway.
-**Fellow Docent:** Well, the Maestro's... an outlier who has an exceptional understanding and affection for every beast.
-**Fellow Docent:** She returns from each excursion with a new fixation, and yet, it seems to deepen the profundity of her work all the more.
+**Kolega docent:** Well, the Maestro's... an outlier who has an exceptional understanding and affection for every beast.
+**Kolega docent:** She returns from each excursion with a new fixation, and yet, it seems to deepen the profundity of her work all the more.
 **Rodion:** That's true. And looks like she's back from a little excursion to the Outskirts this time.
-**Fellow Docent:** In any case, it would be prudent to address the Students' concerns. They might just walk away with the wrong impression otherwise.
-**Fellow Docent:** Will you be walking them through an interpretation of that piece?
+**Kolega docent:** In any case, it would be prudent to address the Students' concerns. They might just walk away with the wrong impression otherwise.
+**Kolega docent:** Will you be walking them through an interpretation of that piece?
 **Rodion:** Hmm... Still on the fence, honestly. Was kinda hoping one of 'em would connect the dots without me having to draw the lines for them, you know?
 They always say what matters is only the things your eyes can see—but if everything has to be so conspicuous, where's the fun in that?
 I guess even a single layer of interpretation's already too subtle for the Students' artistic perception.
 Fangs sunk into the whale hide, sinews stretched tight to keep it unrolled, all of them pulling together like a pack on the hunt...
 That ferocious medium, taken from wolves, makes the real, hidden artwork.
-**Fellow Docent:** If they'd just look a little closer at the seams, they'd be blown away by the intent of the maker...
-**Fellow Docent:** I know it feels like a waste of educational material to spell it out, but perhaps you could give them some guidance? A proper lecture to toss them a bit of inspiration?
-**Fellow Docent:** The Students' grades lately... let's just say they've seen better days. They probably haven't been exposed to the more recent iteration of artworks.
+**Kolega docent:** If they'd just look a little closer at the seams, they'd be blown away by the intent of the maker...
+**Kolega docent:** I know it feels like a waste of educational material to spell it out, but perhaps you could give them some guidance? A proper lecture to toss them a bit of inspiration?
+**Kolega docent:** The Students' grades lately... let's just say they've seen better days. They probably haven't been exposed to the more recent iteration of artworks.
 **Rodion:** Not exactly a promising batch, huh.
-**Fellow Docent:** Well, there's that one over there, and maybe the other one too...
+**Kolega docent:** Well, there's that one over there, and maybe the other one too...
 **Rodion:** That one? Ugh, nah. Seeing his artwork is like staring at something that's been declawed before it even learned to scratch.
 **Rodion:** No creativity, no curveballs... just straight lines and monotony.
-**Fellow Docent:** Still, his grasp on the theory is flawless. Oh, but I do understand why he doesn't stand out in your eyes, Rodya. You've always been exceptional at encapsulating ferity in artworks since your Student days.
-**Fellow Docent:** Your old piece—"Hunger, Thirst"—it's still being exhibited, you know. One of the few Student artworks deemed worthy of a pedestal of its own.
+**Kolega docent:** Still, his grasp on the theory is flawless. Oh, but I do understand why he doesn't stand out in your eyes, Rodya. You've always been exceptional at encapsulating ferity in artworks since your Student days.
+**Kolega docent:** Your old piece—"Hunger, Thirst"—it's still being exhibited, you know. One of the few Student artworks deemed worthy of a pedestal of its own.
 **Rodion:** Eeep! You've gotta be kidding me. That thing's still up?
 "Hunger, Thirst."
 Subpar junk I slapped together with whatever rotten scraps of meat and hide I could get my hands on, back when I was freezing my bones off, hungry as a wolf. Wasn't about chasing "art"... just needed something to catch the Ring's eye. Figured if I got noticed, I wouldn't have to go to sleep hungry.
 Didn't know a damn thing about fundamentals back then. And yet, people couldn't take their eyes off it.
 What was the critique again? Apparently, it "laid bare the hunger of a beast and the brutality that stems from it." Uh-huh.
-**Fellow Docent:** Hm, thought you'd be more flattered.
+**Kolega docent:** Hm, thought you'd be more flattered.
 **Rodion:** Ahaha... Actually, I'm not a huge fan.
 **Rodion:** It's mine, yeah, but it's just... grubby.
 **Rodion:** Not that I don't get why people are reacting like that. I mean, I couldn't recreate it if I tried. Not in a million years.
-**Fellow Docent:** Fair enough. Then let's leave it at that, shall we?
+**Kolega docent:** Fair enough. Then let's leave it at that, shall we?
 I got some money in my pocket now, can actually splurge on whatever materials caught my eye without a second thought. I get to put together some solid pieces and even go out on hunts...
 But back when I created that piece, this kind of life wasn't even on the table.
 Yeah, now I understand... what they mean by "ferity" when they talk about that artwork of mine.
 ... Still, I would *never* want to go back to those days just to encapsulate that kind of "ferity."
 **Rodion:** All right. Guess I'll schedule a lecture session. Tomorrow.
-**Fellow Docent:** Busy today?
+**Kolega docent:** Busy today?
 **Rodion:** Mmhmm. Got some business at the House of Spiders.
-**Fellow Docent:** So the rumors of its collapse were true after all.
-**Fellow Docent:** But is there anything there worth picking up? The last person who went said it remained much the same. Just Corporist works cluttering the place.
+**Kolega docent:** So the rumors of its collapse were true after all.
+**Kolega docent:** But is there anything there worth picking up? The last person who went said it remained much the same. Just Corporist works cluttering the place.
 **Rodion:** There's gotta be *something* waiting there if the Maestro's sending me out for anything that needs collecting, right?
 **Rodion:** Who knows... Maybe it's finally come together—the long-held wish the House of Spiders has been weaving for ages.
 Yeah, I talked big game, but figures. Nothing I didn't expect to see.
 You can't ride the same success forever just because it used to pay off. You've gotta be willing to cut it loose when it starts going stale. People get bored fast these days—if your piece can't be branded with the word "groundbreaking," viewers will just walk right past it.
 I mean, just look at this place... The gallery must've been lacking visitors enough for some strays to just walk in and build themselves a cozy little nest right in the open.
 **Rodion:** I can see eeevery bit of ya! No point playing coy behind that pillar. C'mon, get out here before things get awkward.
-**???** (*Wayfarer Doorbreach Team 5*): .......
+**???** (*Zespół Przełamania 5 Wayfarer*): .......
 **Rodion:** I've been hearing about this—more and more uninvited guests wandering the Corridors without a guide, without a sense of occasion.
 **Rodion:** So what is it between us? Have we met before, or is this our first meeting?
 **Rodion:** Hard to tell with those tasteless masks you're wearing.
@@ -920,7 +920,7 @@ And it really shows, walking through here. It's all the same stuff everywhere I 
 **Rodion:** But hey... Maybe you're the last audience the House of Spider's gallery's ever gonna get. Feels like a waste not to give ya even a simple tour, right?
 Even a dump like this deserves a final hurrah before it disappears.
 There's plenty of detail and intent here to talk about. Not like it's hard to play curator, either.
-**???** (*Wayfarer Doorbreach Team 5 Leader*): This is Doorbreach Team 5. We've encountered the Ring.
+**???** (*Lider Zespołu Przełamania 5 Wayfarer*): This is Doorbreach Team 5. We've encountered the Ring.
 **???:** Requesting confirmation of any viable escape routes.
 **Rodion:** Mm~ this one. See how the arteries and veins are stitched together? Each "thread" woven one strand at a time—it's a duet of blood vessels.
 **Rodion:** The artist went out of his way to almost completely drain the blood. Meaning, instead of color, it's all about the elasticity and tension in the vessels. Now this is the kind of art you wouldn't even try if you're not confident with delicate improvisation. I won't lie... This is one of those techniques where I just fall flat.
@@ -958,17 +958,17 @@ It's a form of art too intense and overwhelming for the undeserving...
 **Rodion:** But once you've breathed in the sight, there's no helping it.
 **Rodion:** Let it dig a scar in your sensibilities for life.
 
-## P10916 — Dom Pajęczyn: Abi Kciuka
+## P10916 — Dom Pająków: Piastun z Kciuka
 
-**???** (*The Pinky Nursefather*): You have not entered an Entanglement. That's... a relief.
-**Rodion** (*The Thumb Nursefather*): "Relief?" Fuck that, Ticket! Exactly which part of that is a "relief"?
+**???** (*Ojciec Małego Palca*): You have not entered an Entanglement. That's... a relief.
+**Rodion** (*Ojciec Kciuka*): "Relief?" Fuck that, Ticket! Exactly which part of that is a "relief"?
 **Rodion:** We got nothing. No results, no progress, nothing at all! Not even a half-decent excuse for the Central bastards who wouldn't stop crawling up my ass!
 **???:** ... This isn't what I came back for. I said I would do as I was told, that I wouldn't dare think of leaving again. So why... Why must you people do this to Yoshihide...?
-**Yi Sang** (*The Index Nursefather*): I understand the sorrow that has condensed within you. Yet now that you have sought refuge under our wings, fleeing the shadow of the Fingers... You know, as I do, that no gentler road remains within the arithmetic of these circumstances.
+**Yi Sang** (*Ojciec Wskaziciela*): I understand the sorrow that has condensed within you. Yet now that you have sought refuge under our wings, fleeing the shadow of the Fingers... You know, as I do, that no gentler road remains within the arithmetic of these circumstances.
 **Rodion:** Hah. Fine, Ticket. Let's get right down to it. Wanna know why we're doing this, huh? It's your fault. Don't ya know this whole mess is on ya?
 **Rodion:** Wandering out there, chasing some stupid-ass star that wasn't even supposed to be yours... Ya didn't just make a bad call.
 **Rodion:** Ya made the *worst* call, choosing the Dihui Star's Blade over the Tiansha Star's... We wouldn't have had to lock that damn brat up in the Time Vault if you'd just listened!
-**Hong Lu** (*The Ring Nursefather*): That would be enough, Rodion.
+**Hong Lu** (*Ojciec Serdecznego Palca*): That would be enough, Rodion.
 **Rodion:** .......
 **Hong Lu:** And I do hope you will understand as well, dearest daughter of ours. This will be a far better prospect for that child, too.
 **Hong Lu:** Yoshihide's aptitude to sense the flow of time is impressive indeed. Perhaps even comparable to yours...
@@ -977,14 +977,14 @@ It's a form of art too intense and overwhelming for the undeserving...
 **Hong Lu:** Let us check again in 2 days.
 **???:** You're going to put her through that again? No. No... I'll take her plac—Hrrk!
 **Rodion:** Fucking hell. Couldn't listen to another second of that crap. I've had it with this sob story routine.
-**Outis** (*The Middle Nursefather*): B-Buddy...!
+**Outis** (*Ojciec Środkowego Palca*): B-Buddy...!
 **Rodion:** Ugh, can it, will ya? I only knocked her out. Shut your trap and mind your own business.
 **Yi Sang:** ... Rodion. Where are you going?
 **Rodion:** I don't need to tell ya anything. Ya like to wander off without tellin' anyone shit too, don'tcha?
 **Rodion:** Go fuck yourself.
 **Rodion:** Feels like just yesterday you were sobbin' and snivellin' into your mommy's arms...
 **Rodion:** And now, you're all grown up! Stuff a brat in a Time Vault for a while, and it'll shoot right up like a frickin' weed. Hey, does that Vault come with bedtime milk on tap or something?
-**Yoshihide** (*The House of Spiders*): .......
+**Yoshihide** (*Dom Pająków*): .......
 **Yoshihide:** I've been wondering what you were up to. Booze, huh. Figures.
 **Yoshihide:** Those bottles look old as hell... Didn't the stuff inside go bad?
 **Rodion:** Hah, still a brat on the inside, huh? Now this is the kind of stupid that pisses me off.
@@ -993,7 +993,7 @@ It's a form of art too intense and overwhelming for the undeserving...
 **Rodion:** *puff* All right, then. Never thought that stuttering retard with her E.G.O and the clankin' tin-girl could stop ya, anyway.
 **Rodion:** But the other Nursefathers... No way in hell ya whacked 'em all and got this far on your own.
 Heathcliff carefully chimed in to explain what he'd witnessed.
-**Heathcliff** (*The Thumb Apprentice*): The Pinky Nursefather and Sinclair... They betrayed and turned on us.
+**Heathcliff** (*Uczeń Kciuka*): The Pinky Nursefather and Sinclair... They betrayed and turned on us.
 **Rodion:** ... Is she dead?
 **Heathcliff:** .......
 **Heathcliff:** Not the last time I saw her, Master. She was still engaged in a battle.
@@ -1015,42 +1015,42 @@ But rather than asking herself what had set fire to this wrath, or why it burned
 ... Rodion chose to fire that rage at the one who had dared to speak those words.
 **Rodion:** Ungrateful little bitch...
 **Rodion:** How dare you forget my Ticket!!!
-**Easygoing Comrade** (*Wing Employee*): And next up for the interview... Our very own War Hero, Rodion Bognatelli takes the...!
-**Easygoing Comrade:** Hmm? What are you doing hiding in that corner? That's not like you at all.
+**Beztroski kolega** (*Pracownik pewnego Skrzydła*): And next up for the interview... Our very own War Hero, Rodion Bognatelli takes the...!
+**Beztroski kolega:** Hmm? What are you doing hiding in that corner? That's not like you at all.
 **Rodion:** .......
-**Easygoing Comrade:** Wow, is that a picture you're looking at? Don't tell me it's your *family* photo or some shit like that.
-**Easygoing Comrade:** You know what we always say, Rodya. Soldiers looking longingly at their family photos are signing themselves up for a 99% chance of getting killed out there.
+**Beztroski kolega:** Wow, is that a picture you're looking at? Don't tell me it's your *family* photo or some shit like that.
+**Beztroski kolega:** You know what we always say, Rodya. Soldiers looking longingly at their family photos are signing themselves up for a 99% chance of getting killed out there.
 **Rodion:** ... Get the fuck outta here, and take that dumbass superstition with you.
 **Rodion:** People of my caliber don't die over stupid crap like that.
-**Easygoing Comrade:** Oh, wow. That's hella swagger you've got there. Stacked up like a damn skyscraper.
-**Easygoing Comrade:** Well, guess your record speaks for itself. How's your winning streak looking now? Counting formal duels and one-on-one battlefield bouts... 13 *and* consecutive, huh?
+**Beztroski kolega:** Oh, wow. That's hella swagger you've got there. Stacked up like a damn skyscraper.
+**Beztroski kolega:** Well, guess your record speaks for itself. How's your winning streak looking now? Counting formal duels and one-on-one battlefield bouts... 13 *and* consecutive, huh?
 **Rodion:** Get the damn number right if you're keeping score. It's 15.
-**Easygoing Comrade:** Dang. That's gotta be the highest winning streak on our front line, isn't it? And the poor bastards you offed weren't nobodies either. Every one of them was a big name with big game.
+**Beztroski kolega:** Dang. That's gotta be the highest winning streak on our front line, isn't it? And the poor bastards you offed weren't nobodies either. Every one of them was a big name with big game.
 **Rodion:** ... *scoff* Like it could've ended any other way.
-**Easygoing Comrade:** So, who's the kid in the photo? Your daughter?
+**Beztroski kolega:** So, who's the kid in the photo? Your daughter?
 **Rodion:** ... Yeah.
-**Easygoing Comrade:** Gotta thank your lucky stars she doesn't look anything like her mama, huh?
+**Beztroski kolega:** Gotta thank your lucky stars she doesn't look anything like her mama, huh?
 **Rodion:** What was that?
-**Easygoing Comrade:** Hey, easy there. That was a compliment. Kid looks like a sweetheart, that's all. Smart and well-behaved, too, I bet. Unlike, well...
+**Beztroski kolega:** Hey, easy there. That was a compliment. Kid looks like a sweetheart, that's all. Smart and well-behaved, too, I bet. Unlike, well...
 **Rodion:** Been too damn nice to ya 'cause you're a Class 5 Staff member, haven't I?
 **Rodion:** Sonuvabitch. The old me would've ripped an arm off ya for a good lesson, ya know that? Back in my day, I was an—
-**Easygoing Comrade:** Underboss, Sottocapo, yeah, we know. But you're not one now, are you?
+**Beztroski kolega:** Underboss, Sottocapo, yeah, we know. But you're not one now, are you?
 **Rodion:** Tsk... Not for long. Once the war is over...
-**Easygoing Comrade:** There it is again. That's enough jinxing to lose us the battle...
+**Beztroski kolega:** There it is again. That's enough jinxing to lose us the battle...
 **Rodion:** .......
-**Easygoing Comrade:** Still, a winning streak this good? You've practically earned the Sottocapo title back already. Don't worry—we'll all be groveling at your feet when that happens, making damn sure to add a "Miss" before "Rodion."
+**Beztroski kolega:** Still, a winning streak this good? You've practically earned the Sottocapo title back already. Don't worry—we'll all be groveling at your feet when that happens, making damn sure to add a "Miss" before "Rodion."
 **Rodion:** Hah!
 **Rodion:** "Miss Rodion?" Nah, "Miss Rodya" will do.
-**Easygoing Comrade:** Uh... What's the difference?
+**Beztroski kolega:** Uh... What's the difference?
 **Rodion:** It's got a different *echo*, apparently. Yeah... "Miss Rodion" doesn't exactly roll off the tongue.
-**Easygoing Comrade:** Echo?
+**Beztroski kolega:** Echo?
 **Rodion:** Yup. Something Ticket... my daughter says sometimes.
-**Courteous Soldato** (*The Thumb*): Miss Rodion. An enemy was spotted emerging from their camp.
-**Courteous Soldato:** Judging by the broadcast setup, they're probably preparing to air a single combat. Please get ready to—
+**Uprzejmy Soldato** (*Kciuk*): Miss Rodion. An enemy was spotted emerging from their camp.
+**Uprzejmy Soldato:** Judging by the broadcast setup, they're probably preparing to air a single combat. Please get ready to—
 **Rodion:** Which motherfucker are ya talkin' about?
-**Courteous Soldato:** An elite employee of L Corp., I hear.
+**Uprzejmy Soldato:** An elite employee of L Corp., I hear.
 **Rodion:** *puff* ... Guess that's my cue, then.
-**Easygoing Comrade:** All right, you're up! Our fearless War Hero's obviously about to add another glorious victory under her belt, so I'll just be the cameraman and enjoy the show from the sidelines.
+**Beztroski kolega:** All right, you're up! Our fearless War Hero's obviously about to add another glorious victory under her belt, so I'll just be the cameraman and enjoy the show from the sidelines.
 **Rodion:** Haha. Ya do that. Make sure ya keep your eyes open—and don'tcha forget to give me a big hand once I'm done.
 **Rodion:** Rodion Bognatelli is gonna strut back with another flashy victory.
 **Rodion:** *puff* ... Textbook. Ya stay put and keep your eyes open, ya hear me?
@@ -1099,7 +1099,7 @@ Never once did Rodion understand that the one who had set aflame the few scant t
 **Rodion:** Weakling.
 ... was none other than herself.
 **Rodion:** ... Weakling.
-**Injured Fixer** (*???*): That's fair. Haha... Just look at me. Can't say I've got much of a comeback...
+**Ranny fikser** (*???*): That's fair. Haha... Just look at me. Can't say I've got much of a comeback...
 **Rodion:** *puff* Still better than the other weaklings who are out cold... or croaked.
 **Rodion:** Tell me what happened while you can still think straight.
 **Rodion:** Well, you did manage to burn off the vermin's wings. At least you'd accomplished *something* before you ended up like this.
@@ -1114,25 +1114,25 @@ And once more, by T Corp.'s unthinkable inventions and other prestigious Fixer O
 Before long, however, it would appear on the front lines again.
 And once Command decided that the loss exchange ratio was no longer within the acceptable range, research attempts began for ways to counter G Corp.'s game changer...
 And they discovered that in its moment of death, the Lord of Flies would leave behind a unique entity known as the "Maggot Prince."
-**Injured Fixer:** The higher-ups didn't tell us what it takes for the Maggot Prince to metamorphose into the Lord of Flies...
+**Ranny fikser:** The higher-ups didn't tell us what it takes for the Maggot Prince to metamorphose into the Lord of Flies...
 **Rodion:** ... But the vermin won't stop spawning back if it's not killed before transforming, is that it?
-**Injured Fixer:** Yeah. To stop that... we had to limit as much of its mobility as possible and remove any chance for the Maggot Prince to hide or escape.
-**Injured Fixer:** Liu Association's flames burned away one pair of wings and the infestation zone, as planned.
-**Injured Fixer:** Our ranks broke halfway through and things got real ugly for a bit...
-**Injured Fixer:** But I managed to deal with the vermin's remaining wings before you got here. Lucky, huh?
-**Injured Fixer:** Well, seems this is as far as luck would take me.
+**Ranny fikser:** Yeah. To stop that... we had to limit as much of its mobility as possible and remove any chance for the Maggot Prince to hide or escape.
+**Ranny fikser:** Liu Association's flames burned away one pair of wings and the infestation zone, as planned.
+**Ranny fikser:** Our ranks broke halfway through and things got real ugly for a bit...
+**Ranny fikser:** But I managed to deal with the vermin's remaining wings before you got here. Lucky, huh?
+**Ranny fikser:** Well, seems this is as far as luck would take me.
 Half his upper body melted away, the Fixer directed a bitter gaze around him.
 Countless soldiers had fought beyond their limits, but they were nowhere near felling G Corp.'s bioweapon.
 And the only reinforcement that arrived at that hell... was a single fighter.
 Dawn had begun to settle on the battlefield. With eyes full of doubt, the Fixer finally gave voice to the question lodged in his throat.
-**Fixer at the Dawn** (*???*): Do you think... you can finish that monster off?
+**Fikser o brzasku** (*???*): Do you think... you can finish that monster off?
 **Rodion:** ... Hey.
 Rodion stepped forward with a savage smirk.
 She swept her gaze over the battlefield like she already owned it, standing straight with the arrogance of a hero marching at the head of a triumphal procession.
 Each firm step she took spoke of an unshakeable confidence that she would win the fight.
 **Rodion:** Don'tcha know who I am?
-**Fixer at the Dawn:** ... 'Course I do. I've seen you fight before.
-**Fixer at the Dawn:** Rodion of Famiglia Bognatelli... There isn't anyone on this front who doesn't know your name.
+**Fikser o brzasku:** ... 'Course I do. I've seen you fight before.
+**Fikser o brzasku:** Rodion of Famiglia Bognatelli... There isn't anyone on this front who doesn't know your name.
 **Rodion:** Huh. So you *do* know.
 **Rodion:** Then stop fidgeting like some scared puppy and get your ass to the rear.
 Anyone who had seen Rodion fight a duel, even once, knew better than to dismiss her arrogance for mere bluff...
@@ -1163,9 +1163,9 @@ Her rapier shoots forward in a blink, piercing through the erratic movement and 
 A fighter of mediocre skill would have died then and there, unable to defend against the thrust...
 ... but the same could not be said for the entity she's facing.
 **Rodion:** For fuck's sake... Your wings are burned off. Can't ya at least act like you're wobbling around, asshole?
-**The Lord of Flies** (*G Corp.*): .......
+**Władca Much** (*G Corp.*): .......
 **Rodion:** Tsk. I'd have to move at least twice as fast before this rapier can so much as graze that bastard...
-**The Lord of Flies:** You talk too much.
+**Władca Much:** You talk too much.
 **Rodion:** ...!
 In that instant, her precognition twists and bends.
 The prediction she had seen mere seconds ago is overwritten by something entirely different.
@@ -1173,7 +1173,7 @@ The Eye darts frantically, from one direction to the other.
 The direction from which the wind blows, the density of the clouding dust, the faint fluttering of her sleeves...
 The Eye braids every last clue together and derives a single possible outcome from it.
 It's a computation that has never once betrayed Rodion's expectations.
-**The Lord of Flies:** ... It dodged.
+**Władca Much:** ... It dodged.
 The instant Rodion registered the attack, she snapped her head aside. A single black line sliced past her face.
 Cold brushed across her cheek. A few strands of hair were cut off and scattered into the air as Rodion scoffed in disgust.
 **Rodion:** Hah! Disgusting fucking fly.
@@ -1187,7 +1187,7 @@ Whenever she realizes the monster has seen through her path, she changes the arc
 The building recoil is all it takes. With each clash, the Palermitan Style accelerates.
 And eventually...
 Rodion's footwork, which had been trailing behind one pace at a time, began to catch and lock into the rhythm of the Lord of Flies's assault.
-**The Lord of Flies:** .......
+**Władca Much:** .......
 In one swift turn, the Lord of Flies sweeps around to Rodion's back.
 An attack from the dead angle, aimed to break through her advantage.
 However...
@@ -1198,14 +1198,14 @@ It was simply that, for one brief moment, Rodion's Eye had seen farther ahead. T
 Rodion fires a lone bullet that had been loaded in place of an Acceleration Round—a fragmenting armor-piercer ammunition.
 The bullet tore forward with a deafening shot. For the first time since the duel began, the Lord of Flies lost its balance and crashed hard into the ground.
 **Rodion:** What's wrong, bug? That one got under your shell?
-**The Lord of Flies:** A mere underling of the Thumb... You dare?
+**Władca Much:** A mere underling of the Thumb... You dare?
 **Rodion:** Bad news for ya. This one's gonna hurt just a little more.
 Jagged metal shrapnel flew in every direction, ripping through everything nearby.
 *My win.*
 Convinced of her victory, Rodion moved in at once to collect the insect's head...
 But in that instant, one of the Lord of Flies's arms ballooned up right in front of her face.
 **Rodion:** Oh, shit...!
-**The Lord of Flies:** ... Your reaction has slowed.
+**Władca Much:** ... Your reaction has slowed.
 The more variables there were to predict, and the harder those variables became to read, the faster the Eye of Precognition would overheat.
 Rodion had already survived many close calls in this duel by drawing answers from its foresight...
 But when the overheated Eye failed her for just a heartbeat, corrosive fluid exploded from the Lord of Flies and ate through her leg.
@@ -1225,7 +1225,7 @@ K Corp.'s Singularity, condensed to its most potent form, mends her melted leg i
 And it doesn't stop there. The tears also restore the overheated Eye according to the "original state" Rodion pictures in her mind.
 **Rodion:** Whew. Thought that was the end of me.
 **Rodion:** Surprised? Didn't expect that, did ya? I'm good as new now.
-**The Lord of Flies:** .......
+**Władca Much:** .......
 **Rodion:** Really gets under your skin, huh. Join the winning side if you're jealous.
 Although she threw the line out like a victory cry, Rodion wasn't exactly in a position to brag.
 She had already used every decent high-grade round she had, and without the Soldatos to provide her extra supplies, there was no other crutch she could rely on.
@@ -1251,7 +1251,7 @@ Rodion's mind began to race.
 She had no idea what the Lord of Flies had learned while fighting the employees of the other Wings and Fixer Associations...
 But it was easy to guess that the vermin was blindsided by the fact that a bullet to the heart had actually healed her instead of killing her immediately.
 **Rodion:** Haha... Hahahaha!!
-**The Lord of Flies:** ... You make too much noise. Can you not fight quietly?
+**Władca Much:** ... You make too much noise. Can you not fight quietly?
 Rodion did not bother putting that thought into words.
 This opponent's killing blows would always come for the head. The brain.
 Putting that trivial fact into account on her own was enough to slow down the overload on the Eye of Precognition.
@@ -1287,7 +1287,7 @@ whose body still bore the bruises of his master's beatings...
 **Heathcliff:** .......
 ... finally stirred with a flicker of living light.
 
-## P10917 — Haute Couture:: Pracownia Przeróbek
+## P10917 — Haute Couture:: Pracownia przeróbek
 
 **Dubois** (*Le Kaki*): I always wanted to get rich.
 **Dubois:** .......
@@ -1296,7 +1296,7 @@ whose body still bore the bruises of his master's beatings...
 **Dubois:** Oh, right! My fabric reservation! Thanks for reminding me. I'd better get going!
 .......
 **Dubois:** Hello! I'm here to pick up the fabric I reserved. I was told it would be ready...
-**Rodion** (*Alteration Shop*): Are you sure that shroud of yours doesn't need mending? You're happy leaving it as it is?
+**Rodion** (*Pracownia przeróbek*): Are you sure that shroud of yours doesn't need mending? You're happy leaving it as it is?
 **???:** .......
 Sunshine is pouring into the Alteration Shop.
 Another customer is there talking to Miss Alterationist. He has a faded golden cloak over his shoulders.
@@ -1369,13 +1369,13 @@ So she really did get plenty of Rouge customers... Maybe I'd simply never been a
 That was what I was thinking as I made for the entrance... when a pair of scissors came flying into my path.
 There was a nail, made of bone, embedded in the scissors... and only then did I realize that one of the Rouges had thrown it at me. The scissors blocked it.
 **Dubois:** Huh...?
-**Hostile Customer** (*Le Rouge*): A lucky escape, Kaki.
-**Hostile Customer:** A Rouge leather coat, paired with Noir shoes...? One look at that ensemble was enough for me to send you free-falling to rock bottom.
+**Wrogi klient** (*Le Rouge*): A lucky escape, Kaki.
+**Wrogi klient:** A Rouge leather coat, paired with Noir shoes...? One look at that ensemble was enough for me to send you free-falling to rock bottom.
 **Dubois:** B-but look at how well they go together... It's much prettier like this...
 **Rodion:** *sigh* My dear customer... not now.
 **Rodion:** Save the talk and get out through the curtains behind that stack of thread spools. Get yourself out of the shop, unless you'd rather take a fall.
 **Rodion:** As for you... You sure didn't come for fabric. Was it that child who sent you?
-**Hostile Customer:** Our cherished one gave us his guidance. If we're to shut down every last Noir establishment, the Alteration Shops have to be our first targets.
+**Wrogi klient:** Our cherished one gave us his guidance. If we're to shut down every last Noir establishment, the Alteration Shops have to be our first targets.
 **Rodion:** ... Look at those eyes. All that greed, all that desire... burning right through.
 **Rodion:** Maybe that's why I never did take to Noir's fashion in the end. I like that look in the eyes of you Rouges, you know.
 **Rodion:** Which means this next part shouldn't come as any surprise to you:
@@ -1392,16 +1392,16 @@ There was a nail, made of bone, embedded in the scissors... and only then did I 
 | 10902 | Wakashu Klanu Kurokumo: historia Rodion | PL |
 | 10903 | Zastępca kierownika LCCB: historia Rodion | PL |
 | 10904 | Średni Młot N Corp.: historia Rodion | PL |
-| 10905 | Szefowa Warsztatu Różanego Klucza: historia Rodion | EN (fallback) |
-| 10906 | Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion | EN (fallback) |
-| 10907 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion | EN (fallback) |
-| 10908 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion | EN (fallback) |
-| 10909 | P10909 | EN (fallback) |
-| 10910 | P10910 | EN (fallback) |
+| 10905 | Szef Warsztatu Różany Klucz: historia Rodion | PL |
+| 10906 | Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion | PL |
+| 10907 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion | PL |
+| 10908 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion | PL |
+| 10909 | P10909 | PL |
+| 10910 | P10910 | PL |
 | 10911 | P10911 | EN (fallback) |
 | 10912 | P10912 | PL |
-| 10913 | P10913 | EN (fallback) |
-| 10914 | P10914 | EN (fallback) |
-| 10915 | P10915 | EN (fallback) |
-| 10916 | P10916 | EN (fallback) |
-| 10917 | P10917 | EN (fallback) |
+| 10913 | P10913 | PL |
+| 10914 | P10914 | PL |
+| 10915 | P10915 | PL |
+| 10916 | P10916 | PL |
+| 10917 | P10917 | PL |

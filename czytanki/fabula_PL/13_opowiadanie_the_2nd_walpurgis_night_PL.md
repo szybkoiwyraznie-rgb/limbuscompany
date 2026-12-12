@@ -1,154 +1,154 @@
 # Limbus Company — Opowiadanie: 2. Noc Walpurgii
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 2 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
 ### Etap 1 · Zielony Świt
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Dante:** This is...
-Green lights blinding our eyes and loud alarms rupturing our eardrums. I've gotten used to it by now.
-**Yi Sang:** Aough!
-**Yi Sang:** Ah... I have been wrested from my refuge of sleep once again...
-Thanks to the alarm, the Sinners begin waking up one by one from their naps.
-**Faust:** Walpurgis Night has descended once again.
-Even amidst that chaos, Faust remained as calm as ever. She walked up to the helm and shut off the alarm.
-**Dante:** Already...? I thought it was supposed to be a really rare occurrence.
-**Faust:** Yes, it is a rare occurrence. But its frequency is not something we can reliably predict.
-**Rodion:** Oww... Guess going back to sleep's out of the question now. So there's a chance that it goes off next week, too?
-**Faust:** The possibility is there, yes. Yet I don't believe that it would happen so soon; it takes some time for Mephistopheles' engine to resonate.
-**Faust:** Ah...
-Faust, who was busily interfacing with the device while answering Rodya's question, came to a sudden stop.
-**Dante:** ... What's up? Is there something wrong?
-**Faust:** ... No, everything is under control. This is within the predictable range of variables for one such volatility.
-**Faust:** I merely paused to contemplate how I should explain this to you and the rest of the Sinners, Dante. Considering that this will be a new environment for all of you, that is.
-New environment...?
-I looked at her curiously... but I did not voice my concerns.
-She was already walking toward the Backdoor. Faust was not going to answer my question anyway.
-**Faust:** It is said that a picture is worth a thousand words. In this case... a first-hand experience.
-**Dante:** Yep, knew it...
-**Don Quixote:** Ooh! Thus, our humdrum daily lives are spruced up once again!
-**Ishmael:** You know, it wasn't that long ago that you were scurrying all over the cabin and placing weird decorations everywhere. Don't tell me you're already tired of it...?
-**Don Quixote:** Forsooth, I believe that we've had more than enough celebration for that occasion!
-**Faust:** Dante, please lead the way.
-The bored Sinners seemed to find this new possibility of an adventure somewhat exciting. They slowly got up from their seats with enthusiasm.
-... We again made our way to the Backdoor.
+**Dante:** To…
+Kajuta rozbłyska zielonym światłem i rozlega się alarm, do którego chyba zaczynam już przywykać.
+**Yi Sang:** Uaa!
+**Yi Sang:** Ach… A dopiero co zbiegłem w schronienie, jakim jest sen…
+Nagły alarm budzi jednego po drugim Grzeszników, którzy drzemali płytkim snem.
+**Faust:** Noc Walpurgii nadeszła raz jeszcze, jak widzę.
+Faust, jakby przyszło coś zupełnie oczywistego, spokojnie podeszła do przodu kajuty i wyłączyła alarm.
+**Dante:** Wróciła szybciej, niż myślałem… Byłem pewien, że to strasznie rzadkie zjawisko.
+**Faust:** Samo zjawisko istotnie jest rzadkie, ale nie jest to zjawisko, którego termin potrafimy przewidzieć.
+**Rodion:** Ojej… No to po spaniu. Czyli za tydzień też może tak nagle zawyć?
+**Faust:** Nie można tego wykluczyć. Silnik Mephistophelesa potrzebuje jednak pewnego minimum czasu, by wejść w rezonans, więc nie sądzę, by odstęp był aż tak krótki.
+**Faust:** Ach…
+Ręce Faust, które pracowicie obsługiwały terminal, gdy odpowiadała Rodion, na moment znieruchomiały.
+**Dante:** …Co jest? Coś nie tak?
+**Faust:** …Nie. To tylko jeden z przewidywalnych rodzajów fluktuacji.
+**Faust:** Zastanawiałam się jedynie, jakich wyjaśnień będzie trzeba, bo dla pana, Dante, i dla Grzeszników będzie to nowe otoczenie.
+Nowe otoczenie…?
+W głowie zapaliły mi się znaki zapytania, ale żadne pytanie z nich nie wyszło.
+Faust już szła w stronę Tylnych Drzwi, więc było jasne, że pytać nie ma sensu.
+**Faust:** Najlepszym wyjaśnieniem będzie zapewne przekonać się na własne oczy.
+**Dante:** No tak…
+**Don Quixote:** Ooo! Nudna, bezsensowna codzienność znów się budzi do życia!
+**Ishmael:** Nie tak dawno robiłaś tu wielkie zamieszanie, żeby wszystko poprzystrajać, a już ci się znudziło…?
+**Don Quixote:** Com miała uczcić, tom uczciła, sądzę!
+**Faust:** Dante, proszę prowadzić.
+Grzesznicy też chyba porządnie się wynudzili, bo zaczęli się powoli podnosić, pomrukując z wyraźnym zadowoleniem…
+Znów ruszyliśmy w stronę Tylnych Drzwi.
 
-#### Bus’s Backdoor
+#### Tylne drzwi autobusu
 
-**Faust:** Dante, the door on which this volatility occurred is in the direction of the dungeons.
-**Dante:** Oh, so we gotta head toward my room...
-**Faust:** Yes. Please open the door.
-She did say something about the corridor changing depending on who opened the door...
-I walked across the corridor, trying to recall what Faust once told me.
-**Ishmael:** Nice, we're not going into the restricted zone this time.
-**Ishmael:** Unlike the other time we had to, while off-duty, jump to the rescue of some dumbasses who decided to saunter in there despite the repeated warnings...
-**Heathcliff:** Agh... I won't do it again, all right?
-**Outis:** You've gone against the warning twice already. You are far from the most trustworthy Sinner among us.
-**Ishmael:** Heh, agreed.
-**Heathcliff:** Haaaah...
-**Don Quixote:** I have done it only once, in case thou weren't aware...
-**Heathcliff:** Shut it, you!
-I'm starting to enjoy this raucousness among the Sinners.
-Hoping that this camaraderie would last for a long, long time, I turned the handle and opened the door.
-**Hong Lu:** Oho...?
-**Gregor:** That... door...
-Right, the door had transformed...
-... into an oddly familiar shape.
-**Dante:** This looks like one of those doors we saw back at one of the... Lobotomy Corp. branches.
-**Meursault:** It is identical.
-**Meursault:** It appears that different shapes are overlapping over the door, but all of them are of the same design.
-**Faust:** Correct. The overlapping shapes are more clear evidence that Walpurgis Night has returned.
-**Dante:** ... Opening now.
-The door creaks open, and another corridor appears before us.
+**Faust:** Dante. Ta fluktuacja… wystąpiła tam, gdzie są lochy.
+**Dante:** Aha, w stronę mojego pokoju…
+**Faust:** Tak. Wystarczy, że sam pan otworzy drzwi.
+Mówiła chyba, że korytarz, który się pojawia, zależy od tego, kto otwiera drzwi…
+Przypominając sobie, co Faust kiedyś powiedziała, szedłem powoli korytarzem.
+**Ishmael:** Na szczęście… tym razem nie idziemy za tamtą linię zakazu.
+**Ishmael:** Niektórzy durnie weszli tam na własną rękę i mieliśmy przez nich mnóstwo niepotrzebnej roboty…
+**Heathcliff:** Ech… Już więcej tego nie zrobię, jasne?!
+**Outis:** Słowa kogoś, kto złamał zakaz dwa razy, nie brzmią zbyt przekonująco, nie uważasz?
+**Ishmael:** Zgadzam się. Hm.
+**Heathcliff:** Haa…
+**Don Quixote:** Ja tom uczyniła… ledwie raz.
+**Heathcliff:** Ty się zamknij, wariatko!
+Ten gwar między Grzesznikami ma w sobie coś przyjemnego.
+Oby tak dalej… Z tą myślą przekręciłem klamkę i pchnąłem drzwi.
+**Hong Lu:** Oho…?
+**Gregor:** Te… drzwi…
+Drzwi rzeczywiście się zmieniły.
+I to w znajomy kształt, który gdzieś już widziałem.
+**Dante:** Wyglądają jak drzwi z… filii Lobotomy.
+**Meursault:** Są identyczne.
+**Meursault:** Nieco różnią się tym, że wyglądają, jakby nakładało się na nie kilka kształtów, ale założenia projektu są te same.
+**Faust:** Trafna obserwacja. To, że kształty się nakładają, można uznać za dowód, że nadeszła Noc Walpurgii.
+**Dante:** …Otwieram.
+Kiedy powoli otwieram drzwi, za nimi ciągnie się kolejny korytarz.
 
-#### L Corp. Branch?
+#### Filia L Corp.?
 
-**Heathcliff:** So this is another Lobotomy Corp. branch, innit?
-The longer I look at it, the more familiar it becomes. This place definitely looks a lot like those Lobotomy Corp. branches we've been to.
-**Heathcliff:** Oi, smartarse. If we could just pop open a door leading straight into one of 'em branches, why are we doing any of this tour bus business? Ain't we wasting time and effort out here?
-**Faust:** ... There are numerous inaccuracies in your statement that must be corrected. I will tackle them in reverse order of your presentation.
-**Faust:** First. Walpurgis Night is an unpredictable event that not even I could predict.
-**Outis:** To base our entire operation on such an unstable element would be a plan most foolish.
-**Heathcliff:** Tsk... I suppose that's true.
-**Rodion:** Heath, let's try to think a little before we speak, 'kay~?
-Heathcliff scowled at Rodya's remark, but soon grew dejected once he noticed that the other Sinners were nodding in agreement.
-**Faust:** Hm. Well. I won't completely deny the possibility of pursuing that method.
-**Faust:** However, I must clarify that this is not a real Lobotomy Corp. branch of the City. Merely a result of Walpurgis Night's mutation of the corridor.
-**Faust:** Therefore, I can say with quite the certainty that this does not align with our current mission, which is to retrieve the Golden Boughs from the branches existing in our current reality.
-**Heathcliff:** Right, right... Will you stop it with your lecture when I apologize for speaking without thinking?
-**Faust:** As I have said previously, I won't completely deny the possibility of pursuing that method. Besides...
-**Faust:** There are more inaccuracies to be addressed.
-**Dante:** ... More?
-I didn't think there was anything more for her to correct. But Faust clearly seemed to think that there was another critical error in Heathcliff's statement.
-And without even flinching, and wearing that serious expression, she looked into the distance.
-**Faust:** This is not one of the Lobotomy Corp. branches.
-Faust muttered.
-**Dante:** Not... one of them? So this isn't a Lobotomy Corp. facility?
-**Faust:** This is not a branch. We are at a Lobotomy Corp. Headquarters of the past—its point in time and the branch of possibility uncertain.
-**Ishmael:** ...!
-**Ishmael:** So this is...
-**Sinclair:** The broken Wing...!
+**Heathcliff:** No i co, nie mówiłem? Filia Lobotomy.
+Kiedy wchodzę i rozglądam się dokładniej, miejsce rzeczywiście przypomina filie Lobotomy, przez które przeszliśmy.
+**Heathcliff:** Ej, mądralo. Skoro można tak sobie wejść do filii Lobotomy, to po co, do cholery, tłuczemy się autobusem i szukamy ich po całym Mieście?
+**Faust:** …Sprostować trzeba niejedną rzecz, więc odpowiem od końca.
+**Faust:** Po pierwsze: Noc Walpurgii to zjawisko, którego nawet ja nie potrafię przewidzieć.
+**Outis:** Czyli sam pomysł, by opierać na tym działania, to czysty obłęd.
+**Heathcliff:** Tsk… No, w sumie racja.
+**Rodion:** A może by tak najpierw trochę pomyśleć, a dopiero potem gadać~, Heath?
+Heathcliff skrzywił się na słowa Rodion, ale kiedy zobaczył, że wszyscy wokół kiwają głowami, raczej oklapł i spuścił głowę.
+**Faust:** Hm, cóż. Samej możliwości wykluczać nie będę.
+**Faust:** Po drugie: to nie jest przestrzeń żadnej filii Lobotomy, której szukaliśmy gdzieś w Mieście. To tylko… jeden z korytarzy zmienionych pod wpływem Nocy Walpurgii.
+**Faust:** Można powiedzieć, że nie ma związku z naszym zadaniem, czyli odzyskiwaniem Złotych Gałęzi z istniejących obecnie filii.
+**Heathcliff:** Zrozumiałem, no… Jak przeproszę, że gadałem bzdury, to dasz już spokój?
+**Faust:** Powiedziałam, że samej możliwości nie wykluczam. A poza tym…
+**Faust:** To jeszcze nie wszystko.
+**Dante:** …Jeszcze?
+Myślałem, że wszystkie możliwe błędy w słowach Heathcliffa zostały już sprostowane, ale Faust miała minę, jakby zostało jeszcze to najważniejsze.
+I z tą samą miną, jakby coś nie dawało jej spokoju, patrząc gdzieś w dal…
+**Faust:** To nie jest filia.
+…powiedziała.
+**Dante:** Nie filia…? Czyli to nie jest Lobotomy Corporation?
+**Faust:** Nie filia, tylko centrala Lobotomy. Z pewnego punktu w przeszłości, w jednej z możliwych wersji.
+**Ishmael:** …!
+**Ishmael:** Czyli to jest…
+**Sinclair:** To złamane Skrzydło…
 
-#### L Corp. HQ Control Team Hallway
+#### Centrala L Corp. - korytarz Zespołu Kontroli
 
-**Faust:** Indeed. We find ourselves at a 'Control Team' hallway of the former L Corp. Headquarters.
-I can sense the rising apprehension among the Sinners.
-So this is where it happened. I don't remember it since it happened before my amnesia... but everyone in the City knows about that incident.
-The source of the blinding light that enveloped the City for days, which then sunk everyone into utter darkness for the next.
-**Faust:** ......
-But Faust appears unaffected by the general air of anxiety of those around her. Instead, she continues to look off into the distance, away from the Sinners.
-Maybe it's because she doesn't care... or maybe what she already knows doesn't faze her.
-**Dante:** ... Are you waiting for something, Faust?
-**Faust:** I am. There is more to this volatility than the volatility phenomena we have experienced in the past.
-**Faust:** Soon, it will...
-Before Faust finished, the lights of the corridor suddenly switched colors.
-**Faust:** It has begun.
-**Don Quixote:** W-what treachery is this? Is this... is this what they call 'Site Burial'...?!
-**Faust:** A different siren would play if an event of a magnitude requiring that level of response had occurred.
-**Gregor:** T-then what the hell is this...? I'm really not liking the look of that red light...!
-**Faust:** They're here. Ahead.
-I followed the tip of Faust's finger, which pointed toward the same direction she'd been looking at this entire time.
-Steam of unknown origin began to coalesce there...
-**Gregor:** ... Is that a machine...?
-... and a bizarre machine of sorts appeared there.
-**Faust:** This is an Ordeal. Color: Green. Time: Dawn.
-**Outis:** ... All units!
-**Gregor:** Don't need ya spell it out for us! That menacing pile of scrap's coming this way...!
-Everyone seemed to know that something like this was going to happen. They prepared for battle, warily eyeing the mysterious machine.
-**Heathcliff:** That an Abnormality, too...?
-**Dante:** No, wait... It feels more like a... peccatulum?
-I instinctively blurted out the immediate sense they gave off, and looked to Faust. She'll know what to say.
-Instead of giving me an answer, however, Faust brandished the Zweihander and stepped forward.
-**Faust:** ... We must first suppress the entities. Dante, prepare the Identity Cards.
+**Faust:** Tak. To dawne L Corp. Korytarz, z którego korzystał niegdyś Zespół Kontroli.
+Grzesznicy szemrzą, zbici z tropu.
+Ja tego nie pamiętam, ale to podobno wydarzenie, o którym wie każdy mieszkaniec Miasta…
+Bo to znaczy, że jesteśmy u źródła zjawiska, przez które całe Miasto na wiele dni pogrążyło się na przemian w jasnym świetle i w ciemności.
+**Faust:** …
+Ale Faust albo nie obchodzą takie wydarzenia… albo po prostu wie o nich wszystko.
+Raz po raz spogląda w jedną stronę i nie przyłącza się do szeptów Grzeszników.
+**Dante:** …Czekasz na coś, Faust?
+**Faust:** Tak. Informacje o fluktuacji nie kończyły się na tym.
+**Faust:** Zapewne zaraz…
+Zanim Faust skończyła, światło w korytarzu nagle zamigotało, jakby coś przełączyło się ze szczękiem.
+**Faust:** Zaczęło się.
+**Don Quixote:** C-cóż to? Czyżby to owo zasypanie placówki, o którym jeno słyszałam…?!
+**Faust:** Przy zdarzeniu tej skali rozlega się inny alarm.
+**Gregor:** T-to co to jest…? To czerwone światło, powiem wam, wcale mi się nie podoba…
+**Faust:** Nadchodzą. Na wprost.
+Faust wskazywała palcem to samo miejsce, w które wpatrywała się od początku.
+A tam z pary, która nie wiadomo kiedy się pojawiła, zaczęło się coś formować…
+**Gregor:** …Maszyna?
+Stało tam coś o groteskowym kształcie.
+**Faust:** To Próba. Barwa: zielona. Pora: świt.
+**Outis:** …Wszyscy!
+**Gregor:** Nie musisz mówić, wiemy. Ta kupa złomu idzie prosto na nas i wydaje upiorne dźwięki…!
+Wszyscy, jakby od początku się tego spodziewali, poprawili chwyt na broni i wpatrzyli się w nieznane coś.
+**Heathcliff:** To też Anomalia…?
+**Dante:** Nie, to raczej przypomina… Peccatula?
+Powiedziałem, co podpowiadał mi instynkt, i spojrzałem na Faust, licząc na dodatkowe wyjaśnienia.
+Ale Faust zamiast tego poprawiła chwyt na Zweihanderze i ruszyła naprzód.
+**Faust:** Najpierw… zajmijmy się tym. Dante, proszę przygotować karty Tożsamości.
 
 ### Etap 2 · Próba
 
-#### L Corp. HQ Control Team Hallway
+#### Centrala L Corp. - korytarz Zespołu Kontroli
 
-Eventually, we managed to reduce the machines to a pile of scrap metal.
-**Gregor:** ... Whew. Frau Faust, there's gotta be a reason we decided to stand our ground and fight instead of shutting the door on 'em, right?
-**Faust:** Yes. We stand to gain more reward by defeating them than by fleeing.
-**Gregor:** ... Reward?
-Gregor repeated, clearly expecting her to elaborate. But Faust ignored his gesture and instead began to observe the walls and items around her.
-**Yi Sang:** ... What were the nature of these... entities?
-Yi Sang stood next to Faust and began to muse alongside her.
-**Faust:** They are entities that used to appear in Lobotomy Corp. Headquarters. Entities... similar to yet different from the Abnormalities. Lobotomy Corp. Headquarters used to call them 'Ordeals'.
-**Yi Sang:** 'Ordeals'. I see. Then was this corridor, which is evidently not a containment unit, also utilized to contain certain entities as well?
-**Faust:** These monsters have a tendency to spontaneously appear during certain periods.
-**Dante:** Monsters? Like... monsters of the Outskirts?
-**Faust:** I suppose that is one way of looking at it. ... However, that comparison may grow increasingly inaccurate as we delve further into the technicalities. All I can share with you is that you will eventually come to know more of it, Dante.
-**Ryōshū:** Like the Nocturnal March of a Hundred Demons. Heh, I like it.
-**Faust:** Oh, Dante. There is something I must inform you.
-**Dante:** Yeah?
-**Faust:** There is a high chance of these 'Ordeals' or encounters of similar intensity appearing from these volatilities.
-**Faust:** I recommend challenging every occurrence of these encounters.
-**Dante:** ... So she says, guys.
-**Gregor:** Haah... I really don't like this lighting...
-**Don Quixote:** Aha! I welcome thy preposition! 'Tis two birds with one stone, indeed; we may find entertainment as we train ourselves to be better!
-Except for Faust and Yi Sang, who were quietly exchanging their observations, each Sinner began rowdily sharing their impressions.
-Well... I guess that's a more reasonable preposition than 'let's just doze off in the bus until we find land'.
-Hopefully Faust or Yi Sang will one day find the time to explain their findings to me...
-Right, we had to get moving. I approached the Sinners to get us going.
+W końcu wszystkie maszyny legły na podłodze w kawałkach.
+**Gregor:** …Uff. No to, pani Faust. Skoro tak się z nimi męczyliśmy, to chyba był jakiś powód?
+**Faust:** Tak. Nagroda, która nam za to przypadnie, jest wyjątkowo opłacalna.
+**Gregor:** …Nagroda?
+Gregor powiedział to tonem, który domagał się dalszych wyjaśnień, ale Faust najwyraźniej nie zamierzała nic dodawać, bo zajęła się oglądaniem ścian i sprzętów dookoła.
+**Yi Sang:** Czymże… były w gruncie rzeczy owe istoty?
+Yi Sang stanął obok Faust, oglądał wszystko razem z nią i zadał pytanie.
+**Faust:** Istotami, które niegdyś pojawiały się w centrali: podobnymi do Anomalii, a jednak innymi… bytami. W centrali Lobotomy nazywano takie potwory Próbami.
+**Yi Sang:** Próby. Ach tak. Hm, zda się, że choć to korytarz, a nie izolatka Anomalii, używano go niczym izolatki.
+**Faust:** Te potwory miały tę właściwość, że pojawiały się nagle w określonych porach.
+**Dante:** Potwory? Takie jak te, które widzieliśmy na Peryferiach?
+**Faust:** Można by tak to ująć… hm, choć w ścisłym sensie może nie. Mogę panu jedynie powiedzieć, że kiedyś się pan dowie, Dante.
+**Ryōshū:** Nocny pochód stu demonów. Hm. Ma to swój urok.
+**Faust:** Ach. Uprzedzam od razu, Dante.
+**Dante:** Hę?
+**Faust:** W kolejnych fluktuacjach jest duże prawdopodobieństwo, że pojawią się takie ‘Próby’ albo sytuacje podobnej wagi.
+**Faust:** Zalecałabym podejmować wyzwanie za każdym razem.
+**Dante:** …Tak mówi, ludzie.
+**Gregor:** Ech… Mówiłem, że nie znoszę tego światła…
+**Don Quixote:** Tym lepiej! I nuda nam nie grozi, i ćwiczenie bojowe jakoweś będzie!
+Grzesznicy hałaśliwie dzielili się wrażeniami, tylko Faust z Yi Sangiem rozmawiali ze sobą, jakby zamierzali zbadać coś jeszcze.
+Cóż… to chyba rozsądniejsze niż bezczynne dryfowanie po jeziorze.
+Z nikłą nadzieją, że Faust albo Yi Sang wyjaśnią mi kiedyś, czego się dowiedzieli…
+ruszyłem w stronę Grzeszników, żeby uciszyć ich gwar.

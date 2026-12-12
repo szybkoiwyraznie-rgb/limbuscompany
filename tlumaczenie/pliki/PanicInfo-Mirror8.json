@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "dataList[id=1128].lowMoraleDescription": {
+      "pl": "- Przy trafieniu nakłada na atakującego 1 Splątania (3 razy na Umiejętność)\n- Przy użyciu Umiejętności, jeżeli głównym celem jest jednostka przydzielona najwcześniej, Moc Starcia +1",
+      "kr_sha256": "4f5bbc8742e8c1df9fd1bf2f9a136af924caac53c75e43bd86b44fc541a48c39",
+      "en_sha256": "fc773a6286b82c2801e146aafc5b3943f2a88491973f87b5f01c4e419004cc5b",
+      "origin": "ai"
+    },
+    "dataList[id=1128].panicDescription": {
+      "pl": "- Wszystkie Ataki celują w Tożsamość przydzieloną najwcześniej\n- Przy użyciu Umiejętności, jeżeli głównym celem jest Tożsamość przydzielona najwcześniej, Moc Starcia +3\n- Na początku walki wszystkie Monety Umiejętności stają się [Niezniszczalnymi Monetami]\n- Przy trafieniu nakłada na atakującego 1 Splątania (6 razy na Umiejętność)",
+      "kr_sha256": "a6affe3f94bc4dbbfad8b2d10b4aa8860ee19092432d3aa07c6bff80d00f0524",
+      "en_sha256": "127cc9d83ee29903c0678b0053a231ed64cebe2bd6317c018b7cccb040a1d291",
+      "origin": "ai"
+    },
+    "dataList[id=1128].panicName": {
+      "pl": "Pogrążone w Żałobie po Dziecku",
+      "kr_sha256": "5672d688023ccf2ab90cec249748d959082c1285763fab960155beada1b213c7",
+      "en_sha256": "94d5c6ff576310bf4521502a375effdf65ec66054090c3a2ddbf0605665cc81d",
+      "origin": "ai"
+    }
+  }
+}

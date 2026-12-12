@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#1].text": {
-      "pl": "Ej... Czy tamte Wypaczenia to wypaczenia?",
+      "pl": "Ej... Czy tamte Zniekształcenia to zniekształcenia?",
       "kr_sha256": "eb40d9ecd80c44da417c0b158c2f7d6bd11613fb55a33a638cd715a36ce7fc60",
       "en_sha256": "e21b9afcb814356ad5e2af9ad2db1747a7f0ed317959583672c9f34ba82caad1",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[key=D2002].texts[#2].text": {
-      "pl": "<Uh... Kinds. Nikt ich <i>nie rozpoznaje</i> jako Wypaczenia, a to miejsce ma dla nich inną nazwę, ale... to są Wypaczenia.>",
+      "pl": "<Uh... Kinds. Nikt ich <i>nie rozpoznaje</i> jako Zniekształcenia, a to miejsce ma dla nich inną nazwę, ale... to są Zniekształcenia.>",
       "kr_sha256": "f3f195bae0a61755fcb408bc7d047d708bfe54e2a1a19949a61cea71608403f9",
       "en_sha256": "c8a1a76d2e8a176b441644c99a92678fdebb14cdfce7fe49a2e0198b4f024cab",
       "origin": "ai"
@@ -439,7 +439,7 @@
       "origin": "ai"
     },
     "dataList[key=D2006].texts[#3].text": {
-      "pl": "Całkowita powierzchnia i populacja Grand Magasin Sisyphe są obie wielokrotnie większe, niż mogłaby sugerować jego aparycja.",
+      "pl": "Całkowita powierzchnia i populacja Domu Towarowego Sisyphe są obie wielokrotnie większe, niż mogłaby sugerować jego aparycja.",
       "kr_sha256": "fb46c3e9ba5853ee0c2068ebbf61ba0505f0de5e409d1fbae61b071992a1f140",
       "en_sha256": "bb6843b2c1dcf0b8fe198ac4c13a56b470bb6ff27fb262043d21f4046679ab11",
       "origin": "ai"
@@ -877,7 +877,7 @@
       "origin": "ai"
     },
     "dataList[key=D2009].texts[#1].text": {
-      "pl": "<color=#7d7d7d>Prawdziwa trwałość Grand Magasin... wkrótce będzie wśród nas...\\nSame kości i cegły Grand Magasin skruszeją i zliquesiują w nieobecności Złotej Żywicy...</color>",
+      "pl": "<color=#7d7d7d>Prawdziwa trwałość Grand Magasin... wkrótce będzie wśród nas...\nSame kości i cegły Grand Magasin skruszeją i zliquesiują w nieobecności Złotej Żywicy...</color>",
       "kr_sha256": "f026d5b70a0b1f97c0f4a60fb4daf035148c0ad029cd9113644263966927bfb6",
       "en_sha256": "ab2235e52781683a27eea2c9ee17e903c9fb603f567adec8b71e3039b46209e0",
       "origin": "ai"

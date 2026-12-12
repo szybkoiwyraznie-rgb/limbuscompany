@@ -7,22 +7,20 @@
       "origin": "ai"
     },
     "dataList[id=131911].name": {
-      "pl": "Iron Maiden - Defibrillation",
+      "pl": "Iron Maiden - Defibrylacja",
       "kr_sha256": "6bfed5f1e05559471d62db39f872434c3c5de4b55568efa9e32932c8b06bbb3b",
-      "en_sha256": "c65b35971269a2f2be3e8333def8736ea1c8785d334d2a7b3694893ac45dac5a",
-      "origin": "ai"
+      "en_sha256": "c65b35971269a2f2be3e8333def8736ea1c8785d334d2a7b3694893ac45dac5a"
     },
     "dataList[id=135201].desc": {
-      "pl": "co 3 tury, wybiera losowego wroga, ustawia mu Szybkość na 1 i ustanawia go celem wszystkich swoich Umiejętności\n(jeżeli efekt nie mógł się uruchomić wskutek Oszołamienia, uruchamia go w następnej turze)",
+      "pl": "co 3 tury, wybiera losowego wroga, ustawia mu Szybkość na 1 i ustanawia go celem wszystkich swoich Umiejętności\n(jeżeli efekt nie mógł się uruchomić wskutek Przełamania, uruchamia go w następnej turze)",
       "kr_sha256": "c87ed973a2b4ecc68164ea5c62c6b70109b46ace6508d384b9675eba79360186",
       "en_sha256": "44ebba1476a49779496a12cd53b9ab8231d975532cf0af9d70469559367c656a",
       "origin": "ai"
     },
     "dataList[id=135201].name": {
-      "pl": "Hunter's Mark",
+      "pl": "Znak łowcy",
       "kr_sha256": "d841bcceb7a98b800bba975002936a2b54faf73127be00493ab78850c74c4138",
-      "en_sha256": "d3c050dcd5d3e90df06f42c2772e45b8e67b807196af064a26fcc5ce7007b678",
-      "origin": "ai"
+      "en_sha256": "d3c050dcd5d3e90df06f42c2772e45b8e67b807196af064a26fcc5ce7007b678"
     },
     "dataList[id=135501].desc": {
       "pl": "przy wejściu na etap, zyskuje Tarczę równą 20% Maks. HP (utrzymywana przez resztę tej walki)\n\nNa początku tury:\n- zyskuje [IndexPrescript_Base_2nd] zależnie od etapu [UnlockBuff_Base]\n- <color=#ff6000><mark=#ff000040><b><u>nakłada [IndexPrescriptTargetToPersonality] losowemu wrogowi i priorytet: atakowanie go</u></b></mark></color>\n\nzadaje +2.5% obrażeń [IndexPrescriptTargetToPersonality] za każdy [BlessingOfIndexPrescriptEnemy] (maks. 20%)\n- przy 9 [BlessingOfIndexPrescriptEnemy], zamiast tego zadaje +30% obrażeń wszystkim celom",
@@ -31,22 +29,20 @@
       "origin": "ai"
     },
     "dataList[id=135501].name": {
-      "pl": "Prescript Delivered on a Device",
+      "pl": "Nakaz przesłany na urządzenie",
       "kr_sha256": "295c73f7289f81cbfdb2b8b095efc137f0e0e6d88c3ae0f1d02e99ff0fb7eb97",
-      "en_sha256": "4a8d8865a9a715d06dbb1aa9075c3c5c96615cd8dd3944de4fba3175c8bf33d7",
-      "origin": "ai"
+      "en_sha256": "4a8d8865a9a715d06dbb1aa9075c3c5c96615cd8dd3944de4fba3175c8bf33d7"
     },
     "dataList[id=135503].desc": {
-      "pl": "Na koniec tury: przy 3/6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP 90%/70%/50% lub mniej:\n- zyskuje [UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- zużywa całe [PressureOfPrescript] i dochodzi do siebie z Oszołamienia\n- zyskuje 1 [BlessingOfIndexPrescriptEnemy] w turze po pierwszym zyskaniu [UnlockBuff_Base]\n\njeżeli [UnlockBuff_Base] został zyskany na skutek warunku HP powyżej:\n- zyskuje [KarmaOfIndexStudent] równe (przywrócone SP / 15)\n- jeżeli jednostka miała mniej niż 3/6/9 [BlessingOfIndexPrescriptEnemy], zwiększa Licznik [BlessingOfIndexPrescriptEnemy] do 3/6/9; za każdy zyskany Licznik [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze",
+      "pl": "Na koniec tury: przy 3/6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP 90%/70%/50% lub mniej:\n- zyskuje [UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- zużywa całe [PressureOfPrescript] i dochodzi do siebie z Przełamania\n- zyskuje 1 [BlessingOfIndexPrescriptEnemy] w turze po pierwszym zyskaniu [UnlockBuff_Base]\n\njeżeli [UnlockBuff_Base] został zyskany na skutek warunku HP powyżej:\n- zyskuje [KarmaOfIndexStudent] równe (przywrócone SP / 15)\n- jeżeli jednostka miała mniej niż 3/6/9 [BlessingOfIndexPrescriptEnemy], zwiększa Licznik [BlessingOfIndexPrescriptEnemy] do 3/6/9; za każdy zyskany Licznik [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze",
       "kr_sha256": "a79f6d04b59696080484a49e112e0c1c2ac1d798729ee16eb2cd5f87186e19ce",
       "en_sha256": "3c20ba6b56df47472a14000feaf6d134bfde1c079fb56f84e48ff6b722ae1858",
       "origin": "ai"
     },
     "dataList[id=135503].name": {
-      "pl": "Unlock",
+      "pl": "Odblokowanie",
       "kr_sha256": "5da49a05ace1b6f5073832cae6c4e59653a8faa7645f62487bfa318b058e4794",
-      "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c",
-      "origin": "ai"
+      "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c"
     },
     "dataList[id=135505].desc": {
       "pl": "przy [UnlockBuff_3], wywołuje następujące efekty:\n- [BlandishmentShinEnemyDelete], zyskuje Tarczę równą 50% Maks. HP (utrzymywana przez resztę tej walki)\n- zmienia [PressureOfPrescript] w [PressureOfPrescript_2nd] i maksymalizuje jego Licznik\n- na początku tury, zyskuje 1 [PressureOfPrescript_2nd]",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=135505].name": {
-      "pl": "Concentration",
+      "pl": "Zatopienie",
       "kr_sha256": "16a2a43f1fe3e22c166f8e4633f551ef4b56bd8bfb7893b626b3c47d1bce40b2",
-      "en_sha256": "c2cfec66629abd71488212efd5fbb8c6d88459318d65929dffc0e9d02ad26623",
-      "origin": "ai"
+      "en_sha256": "c2cfec66629abd71488212efd5fbb8c6d88459318d65929dffc0e9d02ad26623"
     },
     "dataList[id=137901].desc": {
       "pl": "otrzymuje o 50% mniej końcowych obrażeń, jeżeli „Uczeń Kciuka - Lucio” jest na polu walki",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=137901].name": {
-      "pl": "Authority Unbroken",
+      "pl": "Nienaruszony autorytet",
       "kr_sha256": "41a5f2420dccf30a72161dba2cb056ad0a21c7536b000830e10e91382a3287c1",
-      "en_sha256": "823cc0b7b506f1a6f5f578a90f273bae8c6bfa7deee3d14e38764e0dccfedcf9",
-      "origin": "ai"
+      "en_sha256": "823cc0b7b506f1a6f5f578a90f273bae8c6bfa7deee3d14e38764e0dccfedcf9"
     },
     "dataList[id=137902].desc": {
       "pl": "podczas Starcia, <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [LookingFuture] za każde Starcie</u></b></mark></color>\nmoże zyskać do ([FutureEyeOnMirror] na Początku Tury / 3) [LookingFuture] na turę\njeżeli jednostka ma [FutureEyeOnMirror], <color=#ff6000><mark=#ff000040><b><u>otrzymanie Ataku Jednostronnego albo przegrana w Starciu uruchamia Umiejętność „Precognition”</u></b></mark></color>",
@@ -85,13 +79,12 @@
       "origin": "ai"
     },
     "dataList[id=137902].name": {
-      "pl": "Accelerating Future",
+      "pl": "Przyspieszająca przyszłość",
       "kr_sha256": "e9e1aefe3c5c0eb6ecf389f849004dc58b324d3ebdef9fe80132573f352ca4db",
-      "en_sha256": "4631a3a8bab65cdc8ee21e01c4a40ea90b46cd486611d8ce2bae2f0864544952",
-      "origin": "ai"
+      "en_sha256": "4631a3a8bab65cdc8ee21e01c4a40ea90b46cd486611d8ce2bae2f0864544952"
     },
     "dataList[id=137904].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst], [Sinking]; o 30% mniej podnosi Próg Oszołomienia od [Vibration]\nprzy 1+ [AccelBullet], Umiejętności zużywające [AccelBullet] zadają +30% obrażeń i +150% obrażeń Tarczom\nzyskuje 4 [Breath] za każde zużyte [AccelBullet]\npodczas rzutu Monetą zużywającą [AccelBullet], nie przerywa ataku, nawet jeżeli jednostka nie ma Acceleration Round",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst], [Sinking]; o 30% mniej podnosi Próg Przełamania od [Vibration]\nprzy 1+ [AccelBullet], Umiejętności zużywające [AccelBullet] zadają +30% obrażeń i +150% obrażeń Tarczom\nzyskuje 4 [Breath] za każde zużyte [AccelBullet]\npodczas rzutu Monetą zużywającą [AccelBullet], nie przerywa ataku, nawet jeżeli jednostka nie ma Acceleration Round",
       "kr_sha256": "e4426ef3ce73bedb5420c62bb5bfa4ebb725de76284df3b3fd07151bf2412bee",
       "en_sha256": "52575a8794530b9238429fb19ea9b6d7b0b8ec620269b5ea298443f0ae983b5b",
       "origin": "ai"
@@ -103,13 +96,12 @@
       "origin": "ai"
     },
     "dataList[id=137904].name": {
-      "pl": "The Shame of Famiglia Bognatelli",
+      "pl": "Hańba Rodu Bognatelli",
       "kr_sha256": "cf1cba18a3d1baabf2c6f1503694aa6be29b483f27ace661e5d7e0b4411b6178",
-      "en_sha256": "09e80c8ece902cea3e6d0f5fc889855dba2824aeb2754927aa29cb1932b6ab71",
-      "origin": "ai"
+      "en_sha256": "09e80c8ece902cea3e6d0f5fc889855dba2824aeb2754927aa29cb1932b6ab71"
     },
     "dataList[id=137905].desc": {
-      "pl": "zadaje +15% więcej obrażeń Tarczom za każdy Podpalenie głównego celu (maks. 300%)\nprzy użyciu Umiejętności, jeżeli Umiejętność ataku celu jest Umiejętnością Cięcia albo Przebicia, Moc Starcia +1\njeżeli efekty Umiejętności jednostki uruchomiły [VibrationExplosion], zyskuje 2 [AttackDmgUp] w następnej turze (3 razy na turę)\njeżeli efekty Umiejętności jednostki trafiły krytycznie, przywraca 5 SP",
+      "pl": "zadaje +15% więcej obrażeń Tarczom za każdy Oparzenie głównego celu (maks. 300%)\nprzy użyciu Umiejętności, jeżeli Umiejętność ataku celu jest Umiejętnością Cięcia albo Przebicia, Moc Starcia +1\njeżeli efekty Umiejętności jednostki uruchomiły [VibrationExplosion], zyskuje 2 [AttackDmgUp] w następnej turze (3 razy na turę)\njeżeli efekty Umiejętności jednostki trafiły krytycznie, przywraca 5 SP",
       "kr_sha256": "5ffb7201a9f1c0c3d20239b811d65ad887f86a8a1adf890da7001f954d4337d8",
       "en_sha256": "0f6563cc92b9d8d23054795d52f0875f3ede5d4d340dd2c02b48e6ec89b0c837",
       "origin": "ai"
@@ -117,20 +109,18 @@
     "dataList[id=137905].name": {
       "pl": "La Spada di Palermo",
       "kr_sha256": "b3f71ef26929cb0dc52f542aaf8034d9715df3e8e751c9451c929ef849b2385e",
-      "en_sha256": "aa5f80179d3ccb7f9cd992c7dc33ddf27e9213886341f810d334aa4a2937269a",
-      "origin": "ai"
+      "en_sha256": "aa5f80179d3ccb7f9cd992c7dc33ddf27e9213886341f810d334aa4a2937269a"
     },
     "dataList[id=137906].desc": {
-      "pl": "gdy „Uczeń Kciuka - Lucio” zostanie pokonany, uruchamia się passivka „Time to Hunt”",
+      "pl": "gdy „Uczeń Kciuka - Lucio” zostanie pokonany, uruchamia się Pasywka „Godzina łowów”",
       "kr_sha256": "7f774de36d258a250d99c96ed3843f400b6b2f29fe0babd75c23363b417c23ba",
       "en_sha256": "ce12c62be7f84cd74837453d6908238df8f419bffc78de931eac21f43212c655",
       "origin": "ai"
     },
     "dataList[id=137906].name": {
-      "pl": "Lucio, you useless little shit!",
+      "pl": "Lucio, ty bezużyteczny śmieciu",
       "kr_sha256": "a3d94793da46d869e2a3b3c1b47e36c5160005c07e857a6a13a525508283e335",
-      "en_sha256": "cd6f629a49472347e8e3bbb1232591259a5c2e5ed46f60f97aa98c8b6f2152d7",
-      "origin": "ai"
+      "en_sha256": "cd6f629a49472347e8e3bbb1232591259a5c2e5ed46f60f97aa98c8b6f2152d7"
     },
     "dataList[id=137908].desc": {
       "pl": "następujące przyczyny zmniejszają Licznik [FutureEyeOnMirror] tej jednostki:\n- jeżeli jednostka nie zyska [LookingFuture], traci 1 [FutureEyeOnMirror] za każde Starcie\n- gdy jednostka zostanie zaatakowana Atakiem Jednostronnym, traci 1 [FutureEyeOnMirror]\n- w razie przegranej w Starciu, traci 3 [FutureEyeOnMirror]",
@@ -145,10 +135,9 @@
       "origin": "ai"
     },
     "dataList[id=137908].name": {
-      "pl": "Overloaded",
+      "pl": "Przeciążenie",
       "kr_sha256": "9fd698ba5d34442f097bf678d8a2b0659ab225d585c2727b77b80bc698d341f6",
-      "en_sha256": "b991604729c6632e280a4f147710b6a28fce1bc56f60181b6ed69c2dfbb588e2",
-      "origin": "ai"
+      "en_sha256": "b991604729c6632e280a4f147710b6a28fce1bc56f60181b6ed69c2dfbb588e2"
     },
     "dataList[id=137909].desc": {
       "pl": "gdy jednostka zostanie trafiona albo gdy „Uczeń Kciuka - Lucio” zostanie pokonany, zyskuje [ObsessionAndGreed] w następnej turze",
@@ -163,28 +152,26 @@
       "origin": "ai"
     },
     "dataList[id=137909].name": {
-      "pl": "Serce (心) - Valencina",
+      "pl": "Shin - Valencina",
       "kr_sha256": "cfbbb8c149a75140dbd1af4a5379863a1beef2076197cb2905e107752e810f23",
-      "en_sha256": "dfb51ba97442b5203ef6e5fca94d9250176c8d3e2359db308f9169b2fa95c5d1",
-      "origin": "ai"
+      "en_sha256": "dfb51ba97442b5203ef6e5fca94d9250176c8d3e2359db308f9169b2fa95c5d1"
     },
     "dataList[id=137910].desc": {
-      "pl": "na początku tury, jeżeli jednostka jest Oszołomiona, dochodzi do siebie z Oszołamienia\n\nwybiera losowego Grzesznika i nakłada [TeachersPrey]\n- uruchamia się raz na 4 tury po pierwszym uruchomieniu\n- jeżeli jednostka zabije cel Umiejętnością „Disposal”, uruchamia się ponownie w następnej turze",
+      "pl": "na początku tury, jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania\n\nwybiera losowego Grzesznika i nakłada [TeachersPrey]\n- uruchamia się raz na 4 tury po pierwszym uruchomieniu\n- jeżeli jednostka zabije cel Umiejętnością „Disposal”, uruchamia się ponownie w następnej turze",
       "kr_sha256": "3ea62061b1655b30ba06b997ac2d3de4650a4f3ac316b6a854b7c2b76e4f4c49",
       "en_sha256": "6bbf98f5c0def15ddda8ec4f16ddf33cac9b56bdb60a50d374cb459d7d0db820",
       "origin": "ai"
     },
     "dataList[id=137910].flavor": {
-      "pl": "Styl Palermitański ma wiele wspólnego z twórcą tej techniki miecza — La Famiglia Bognatelli.\nZarówno Famiglia, jak i ten styl walki słyną z bezlitosnego skupienia na jednej zdobyczy podczas polowania, które kończy Coup de Grâce — śmiało można je nazwać sekcją. Te egzekucje nie odbywają się w cieniu, lecz dumnie, na widoku publicznym.\nTa wspaniała i groźna sztuka miecza przyniosła Famiglii wiele honorów i prestiżu, aż w końcu zapewniła jej miejsce wśród Sette Famiglie Zaułków.\nValencina, mistrzyni Stylu Palermitańskiego, używała go, by polować i zabijać licznych oficerów i tak zwanych zahartowanych w boju żołnierzy podczas Wojny Dymów, stając się prawdziwym „Bohaterem Wojny”.\nIronia losu — nikt nie przypuszczał, że jej upadek będzie tak głęboki, jak niegdyś jej sława.",
+      "pl": "Styl Palermitański ma wiele wspólnego z twórcą tej techniki miecza — La Famiglia Bognatelli.\nZarówno Famiglia, jak i ten styl walki słyną z bezlitosnego skupienia na jednej zdobyczy podczas polowania, które kończy Coup de Grâce — śmiało można je nazwać sekcją. Te egzekucje nie odbywają się w cieniu, lecz dumnie, na widoku publicznym.\nTa wspaniała i groźna sztuka miecza przyniosła Famiglii wiele honorów i prestiżu, aż w końcu zapewniła jej miejsce wśród Sette Famiglie Zaułków.\nValencina, mistrzyni Stylu Palermitańskiego, używała go, by polować i zabijać licznych oficerów i tak zwanych zahartowanych w boju żołnierzy podczas Wojny Dymnej, stając się prawdziwym „Bohaterem Wojny”.\nIronia losu — nikt nie przypuszczał, że jej upadek będzie tak głęboki, jak niegdyś jej sława.",
       "kr_sha256": "8db45bc20587dff153da3b34dcd06d30e1f86bd8b4812b26aef5a6c1f52066a8",
       "en_sha256": "6e710fd047ae9d6c2580e3eea6a276db301f6909ee62ed5e0df7369915238857",
       "origin": "ai"
     },
     "dataList[id=137910].name": {
-      "pl": "Time to Hunt",
+      "pl": "Godzina łowów",
       "kr_sha256": "cd048aa740b0592e062e8781f80ac740f70dbe80db5ed830f786973d315903f7",
-      "en_sha256": "7eeeed3010aee8788a7033c54c99ebab6c70976cfa663372f0b68cbb39769318",
-      "origin": "ai"
+      "en_sha256": "7eeeed3010aee8788a7033c54c99ebab6c70976cfa663372f0b68cbb39769318"
     },
     "dataList[id=137911].desc": {
       "pl": "przy wejściu na etap, zyskuje 30 [FutureEyeOnMirror]\ngdy Licznik [FutureEyeOnMirror] spadnie do 0, zmienia [FutureEyeOnMirror] w [FutureEyeOffMirror]",
@@ -199,10 +186,9 @@
       "origin": "ai"
     },
     "dataList[id=137911].name": {
-      "pl": "The Eye of Precognition",
+      "pl": "Oko przewidywania",
       "kr_sha256": "d12dd170addfc19bb7d7c5a860d16054c495e1c67b16439c51da54ada7a4ae71",
-      "en_sha256": "18c2897cd5a6ae22c92ca06f2413da2a2ba4c6bb88d4a513ef0a793ffa40fe3a",
-      "origin": "ai"
+      "en_sha256": "18c2897cd5a6ae22c92ca06f2413da2a2ba4c6bb88d4a513ef0a793ffa40fe3a"
     },
     "dataList[id=138001].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>otrzymuje o 50% mniej obrażeń od Ataków Jednostronnych</u></b></mark></color>\notrzymuje o 50% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\ngdy przywraca SP z [UnlockBuff_Base], jeżeli SP jednostki poniżej 15, przywraca SP do 15\n\nprzy wejściu na etap, zyskuje [BurningWoundRien_Mask] i przywraca SP do 30\n\njeżeli HP jednostki spadnie do 55% lub mniej, tura się kończy i zmienia się faza\n- usuwa wszystkie efekty poza tymi wyłącznymi dla tej jednostki\n- jeżeli Licznik [StackRienSpecialSkill] jest niższy niż 9, zmienia go na 9",
@@ -217,10 +203,9 @@
       "origin": "ai"
     },
     "dataList[id=138001].name": {
-      "pl": "Rien, The Index Nursefather",
+      "pl": "Rien, Ojciec Wskaziciela",
       "kr_sha256": "b644d0cbb6f8f8ee404b34815d478e9c0a25e94293b79409bb2deb238696d9ca",
-      "en_sha256": "155c82aff6e074ab38ce23b4150f77ced3e6ca9ad7d3f6833e9bce8bb6361498",
-      "origin": "ai"
+      "en_sha256": "155c82aff6e074ab38ce23b4150f77ced3e6ca9ad7d3f6833e9bce8bb6361498"
     },
     "dataList[id=138002].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>do każdej Monety przypisywana jest losowa broń; każda broń ma unikalny efekt</u></b></mark></color>\n- [RienWeapon01Hatchet]\n- [RienWeapon02Stiletto]\n- [RienWeapon03Greatsword]\n- [RienWeapon04Rapier]\n- [RienWeapon05Sledgehammer]\n- [RienWeapon06Ultragreatsword]\n- [RienWeapon07Lance]\n- [RienWeapon08Chain]\n- [RienWeapon09Scythe]\n\nprzy użyciu Umiejętności ataku, zyskuje 1 [StackRienSpecialSkill] (maks. 9)\n- można zyskać 1 raz na Umiejętność (nie można zyskać 2 razy od tej samej Umiejętności)\n\n<color=#ff6000><mark=#ff000040><b><u>na początku tury, przy 9 Licznikach [StackRienSpecialSkill], używa potężnej Umiejętności</u></b></mark></color>\n- po zakończeniu Ataku: po pierwszym użyciu potężnej Umiejętności, zyskuje [Shin_Rien]\n- resetuje limit zyskiwania [StackRienSpecialSkill] na Umiejętność\n- Minimalna i Maksymalna Szybkość +15\n- na koniec tury, w następnej turze zyskuje 1 [Vulnerable] i 2 [ResultReduction]\n\nna początku 3. tury, jeżeli Licznik [StackRienSpecialSkill] jest niższy niż 9, zwiększa go do 9 i zyskuje (zyskana wartość x 3) [KarmaOfIndexRien]\n- następnie efekt uruchamia się co 3 tury",
@@ -229,16 +214,15 @@
       "origin": "ai"
     },
     "dataList[id=138002].flavor": {
-      "pl": "Wewnątrz Urządzenia pluska się zbiornik płynu wyglądającego jak ciekły metal, zdolny zmieniać kształt i masę — jego właściwości niemal jak te Singularności.\nPłyn przybiera formę zależną od Nakazu otrzymanego przez Urządzenie; broń, którą wytwarza, zależy od informacji o celu i wyznaczonego limitu czasu na wykonanie zabójstwa.\nPewnego dnia, gdy otrzymał sztylet zbyt mały do zadania, postanowił poczekać, aż Urządzenie wytworzy inną broń. Jednak mimo zbliżającego się terminu nie doczekał się porządnej broni; nie pozostało mu nic innego, jak zabić cel widelcem.",
+      "pl": "Wewnątrz Urządzenia pluska się zbiornik płynu wyglądającego jak ciekły metal, zdolny zmieniać kształt i masę — jego właściwości niemal jak te Osobliwości.\nPłyn przybiera formę zależną od Nakazu otrzymanego przez Urządzenie; broń, którą wytwarza, zależy od informacji o celu i wyznaczonego limitu czasu na wykonanie zabójstwa.\nPewnego dnia, gdy otrzymał sztylet zbyt mały do zadania, postanowił poczekać, aż Urządzenie wytworzy inną broń. Jednak mimo zbliżającego się terminu nie doczekał się porządnej broni; nie pozostało mu nic innego, jak zabić cel widelcem.",
       "kr_sha256": "6cb6d00065b522760095a60bf67f73ea9e251168a42f0288e81b23953b096f81",
       "en_sha256": "61c4fde0a53536d011301a657d8ed8217d793eb494cabb2872bec3f3a2b2ffa6",
       "origin": "ai"
     },
     "dataList[id=138002].name": {
-      "pl": "Oracle Device [Caduceus]",
+      "pl": "Urządzenie wyroczni [Kaduceusz]",
       "kr_sha256": "de1fcf45ed5249782658b0ad3f5d7c8dd1eedd14afdfd9229167660f5dc1cefc",
-      "en_sha256": "13bc6847a3249489b81dbd93047ce7e2df361651d075dc6907e7d57bdabf8903",
-      "origin": "ai"
+      "en_sha256": "13bc6847a3249489b81dbd93047ce7e2df361651d075dc6907e7d57bdabf8903"
     },
     "dataList[id=138003].desc": {
       "pl": "na początku tury:\n- zyskuje [IndexPrescript_Base_2nd] zależnie od etapu [UnlockBuff_Base]\n- nakłada [IndexPrescriptTargetToPersonality] losowemu Grzesznikowi i priorytet: atakowanie go\n<color=#ff6000><mark=#ff000040><b><u>- gdy używa Umiejętności na [IndexPrescriptTargetToPersonality], wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y</u></b></mark></color>\n\ngdy atakuje, jeżeli [IndexPrescriptTargetToPersonality] zginie albo jednostka nie może już zaatakować tego celu, <color=#ff6000><mark=#ff000040><b><u>używa pozostałych Umiejętności na losowym innym Grzeszniku\n- priorytet: cele z najmniejszym aktualnym HP, z wyjątkiem celów z 1 HP</u></b></mark></color>\n- jeżeli losowo wybrany Grzesznik zginie albo jego HP spadnie do 1, powtarza ten efekt na innym Grzeszniku\n\nzadaje +2.5% obrażeń [IndexPrescriptTargetToPersonality] za każdy [BlessingOfIndexPrescriptEnemy] (maks. 20%)\n- przy 9 [BlessingOfIndexPrescriptEnemy], zamiast tego zadaje +30% obrażeń wszystkim celom",
@@ -253,10 +237,9 @@
       "origin": "ai"
     },
     "dataList[id=138003].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
-      "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
-      "origin": "ai"
+      "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7"
     },
     "dataList[id=138004].desc": {
       "pl": "na koniec tury: jeżeli [IndexPrescript_Base_2nd] został wykonany w tej turze, przywraca 10 SP i zyskuje 3 [BlessingOfIndexPrescriptEnemy] (1 raz na turę)\n\n<color=#ff6000><mark=#ff000040><b><u>na koniec tury: jeżeli [IndexPrescript_Base_2nd] nie został wykonany w tej turze, zyskuje 8 [KarmaOfIndexRien]</u></b></mark></color>\n- jeżeli jednostka nie ma [UnlockBuff_Base], na koniec tury zyskuje 1 [BlessingOfIndexPrescriptEnemy]\n- przy 9 [BlessingOfIndexPrescriptEnemy], nie zyskuje [KarmaOfIndexRien]",
@@ -271,10 +254,9 @@
       "origin": "ai"
     },
     "dataList[id=138004].name": {
-      "pl": "Undertake Prescript",
+      "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
-      "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
-      "origin": "ai"
+      "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4"
     },
     "dataList[id=138005].desc": {
       "pl": "na koniec tury: przy 3/6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP 95%/85%/75% lub mniej:\n- zyskuje [UnlockBuff_Rien1]/[UnlockBuff_Rien2]/[UnlockBuff_Rien3]\n\nna koniec 1. tury: jeżeli etap [UnlockBuff_Base] jest niższy niż 1, zyskuje [UnlockBuff_Rien1]\nna koniec 2. tury: jeżeli etap [UnlockBuff_Base] jest niższy niż 2, zyskuje [UnlockBuff_Rien2]\n\nprzy pierwszym zyskaniu [UnlockBuff_Base], jeżeli SP jednostki poniżej 15, przywraca SP do 15\n\n\ngdy [UnlockBuff_Base] zostaje aktywowany wskutek warunku HP albo tury:\n- przy mniej niż 3/6/9 Licznikach [BlessingOfIndexPrescriptEnemy], zwiększa je do 3/6/9 i zyskuje 5 [KarmaOfIndexRien] na początku następnej tury za każdy zyskany Licznik",
@@ -289,10 +271,9 @@
       "origin": "ai"
     },
     "dataList[id=138005].name": {
-      "pl": "Unlock",
+      "pl": "Odblokowanie",
       "kr_sha256": "5da49a05ace1b6f5073832cae6c4e59653a8faa7645f62487bfa318b058e4794",
-      "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c",
-      "origin": "ai"
+      "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c"
     },
     "dataList[id=138101].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>otrzymuje o 75% mniej obrażeń od Ataków Jednostronnych</u></b></mark></color>\notrzymuje o 75% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\ngdy przywraca SP z [UnlockBuff_Base], jeżeli SP jednostki poniżej 15, przywraca SP do 15\n\ngdy jednostka wchodzi w nową fazę przy 55% HP, zyskuje następujące efekty:\n- usuwa wszystkie efekty poza tymi wyłącznymi dla tej jednostki\n- zyskuje [IndexPrescript_RienSecondPhase]\n- zmienia [BurningWoundRien_Mask] w [BurningWoundRien]\n- zmienia [KarmaOfIndexRien] w [KarmaOfIndexRien_2Phase]; następnie zyskuje 10 Liczników tego efektu\n- jeżeli jednostka nie ma [Shin_Rien], natychmiast go zyskuje\n\nprzy HP 25% lub mniej, zmienia wzorzec i znacznie wzmacnia pewną Umiejętność",
@@ -307,10 +288,9 @@
       "origin": "ai"
     },
     "dataList[id=138101].name": {
-      "pl": "Rien, the Father [Imitation]",
+      "pl": "Ojciec Rien [Imitacja]",
       "kr_sha256": "58c133468a1cfc56fe2453a711433b24821ac066bbbf9eda40df6b328b526643",
-      "en_sha256": "0b9efc5d331d2a87c56bb22961296ac9011af7159fa16950cccea5076aedfcfd",
-      "origin": "ai"
+      "en_sha256": "0b9efc5d331d2a87c56bb22961296ac9011af7159fa16950cccea5076aedfcfd"
     },
     "dataList[id=138102].desc": {
       "pl": "<color=#ff6000><mark=#ff000040><b><u>do każdej Monety przypisywana jest losowa broń; każda broń ma unikalny efekt</u></b></mark></color>\n- [RienWeapon01Hatchet2phase]\n- [RienWeapon02Stiletto2phase]\n- [RienWeapon03Greatsword2phase]\n- [RienWeapon04Rapier2phase]\n- [RienWeapon05Sledgehammer2phase]\n- [RienWeapon06Ultragreatsword2phase]\n- [RienWeapon07Lance2phase]\n- [RienWeapon08Chain2phase]\n- [RienWeapon09Scythe2phase]\n\nprzy użyciu Umiejętności ataku, zyskuje 1 [StackRienSpecialSkill] (maks. 9)\n- można zyskać 1 raz na Umiejętność (nie można zyskać 2 razy od tej samej Umiejętności)\n- nie zyskuje Liczników od Umiejętności używanej tylko w specjalnym wzorcu\n\nna początku tury, przy 9 Licznikach [StackRienSpecialSkill], używa potężnej Umiejętności\n- resetuje limit zyskiwania [StackRienSpecialSkill] na Umiejętność\n- Minimalna i Maksymalna Szybkość +15\n- na koniec tury, w następnej turze zyskuje 2 [Vulnerable] i 3 [ResultReduction]\n\nuruchamia następujące efekty od tury, w której zmieniono fazę\n- co 3 tury, jeżeli Licznik [StackRienSpecialSkill] jest niższy niż 9, zwiększa go do 9 i zyskuje (zyskana wartość x 5) [KarmaOfIndexRien_2Phase]",
@@ -325,10 +305,9 @@
       "origin": "ai"
     },
     "dataList[id=138102].name": {
-      "pl": "Oracle Device [Caduceus] - Full Unlock",
+      "pl": "Urządzenie wyroczni [Kaduceusz] - Pełne odblokowanie",
       "kr_sha256": "c69092d840ee66e80d871e9fbb9e9c52bd56055b3949b06f404c07b39bf1f3fb",
-      "en_sha256": "058703ce078dc9d88f511dc9934c089a51f303b3720244031d163cd210d5bf5e",
-      "origin": "ai"
+      "en_sha256": "058703ce078dc9d88f511dc9934c089a51f303b3720244031d163cd210d5bf5e"
     },
     "dataList[id=138103].desc": {
       "pl": "na początku tury:\n- nakłada [IndexPrescriptTargetToPersonality] losowemu Grzesznikowi i priorytet: atakowanie go\n<color=#ff6000><mark=#ff000040><b><u>- gdy używa Umiejętności na [IndexPrescriptTargetToPersonality], wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y</u></b></mark></color>\n- zyskuje [Protection] równe [BlessingOfIndexPrescriptEnemy] (maks. 9)\n<color=#ff6000><mark=#ff000040><b><u>\n· traci 1 Licznika za każde 20 [KarmaOfIndexRien_2Phase]</u></b></mark></color>\n\ngdy atakuje, jeżeli [IndexPrescriptTargetToPersonality] zginie albo jednostka nie może już zaatakować tego celu, <color=#ff6000><mark=#ff000040><b><u>używa pozostałych Umiejętności na losowym innym Grzeszniku\n- priorytet: cele z najmniejszym aktualnym HP, z wyjątkiem celów z 1 HP\n- jeżeli losowo wybrany Grzesznik zginie albo jego HP spadnie do 1, powtarza ten efekt na innym Grzeszniku</u></b></mark></color>\n\nzadaje +5% obrażeń [IndexPrescriptTargetToPersonality] za każdy [BlessingOfIndexPrescriptEnemy] (maks. 40%)\n- przy 9 [BlessingOfIndexPrescriptEnemy], zamiast tego zadaje +50% obrażeń wszystkim celom\n\nuruchamia następujące efekty od pierwszej tury po zmianie fazy:\n- na początku tury, zyskuje [BlackNightmare]\n· jeżeli jednostka użyła potężnego ataku w poprzedniej turze, w tej turze nie ma [BlackNightmare]\n- przy zyskiwaniu [BlackNightmare], jeżeli Licznik [StackRienSpecialSkill] jest niższy niż 9, uruchamia specjalny wzorzec",
@@ -343,10 +322,9 @@
       "origin": "ai"
     },
     "dataList[id=138103].name": {
-      "pl": "Will of the Prescript",
+      "pl": "Wola Nakazu",
       "kr_sha256": "2772e5e7cbf4ee6e6747944190daf44aa09359a070c901d502d6d5212b3b5e5a",
-      "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7",
-      "origin": "ai"
+      "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7"
     },
     "dataList[id=138104].desc": {
       "pl": "na koniec tury: jeżeli [IndexPrescript_Base_2nd] został wykonany w tej turze, przywraca 15 SP i zyskuje 1 [BlessingOfIndexPrescriptEnemy] (1 raz na turę)\n\n<color=#ff6000><mark=#ff000040><b><u>na koniec tury: jeżeli [IndexPrescript_Base_2nd] nie został wykonany w tej turze, zyskuje 8 [KarmaOfIndexRien_2Phase] i traci 1 [BlessingOfIndexPrescriptEnemy]</u></b></mark></color>\n- jeżeli jednostka użyła potężnej Umiejętności w tej turze, zamiast tego zyskuje 12 [KarmaOfIndexRien_2Phase] i traci 2 [BlessingOfIndexPrescriptEnemy]",
@@ -361,22 +339,20 @@
       "origin": "ai"
     },
     "dataList[id=138104].name": {
-      "pl": "Undertake Prescript",
+      "pl": "Wykonanie Nakazu",
       "kr_sha256": "1ffd6ae09a78acfdc55ec11bdaad2f406c96399e90ff1cc4c8d59ea0c0eab2ca",
-      "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4",
-      "origin": "ai"
+      "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4"
     },
     "dataList[id=138201].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration] i [Burst] (zaokrąglone w dół)\noprócz tego o 50% mniej podnosi Próg Oszołomienia (zaokrąglone w dół)",
+      "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration] i [Burst] (zaokrąglone w dół)\noprócz tego o 50% mniej podnosi Próg Przełamania (zaokrąglone w dół)",
       "kr_sha256": "1dca200e8193151f34c87ba792f3ad9efa172b53383c8dc18a6224b2bfde33d2",
       "en_sha256": "71d396f01b2feb77afb46b1f17ef5bccdf6f4efdd4ed94883d56b704cd371336",
       "origin": "ai"
     },
     "dataList[id=138201].name": {
-      "pl": "Vengeance Tattoos [<s>Great Brother</s>]",
+      "pl": "Tatuaż urazy [<s>Wielki brat</s>]",
       "kr_sha256": "5106c0cf81118d0de88a4c529da83a4649452c0a5a5da5dfe1833fc596aece0e",
-      "en_sha256": "8d45280f24c610c0a79b0b26b1337ca05c80e5c8398c4e140ed66b9ba24206e5",
-      "origin": "ai"
+      "en_sha256": "8d45280f24c610c0a79b0b26b1337ca05c80e5c8398c4e140ed66b9ba24206e5"
     },
     "dataList[id=138202].desc": {
       "pl": "przy wejściu na etap, nakłada [VengeanceBookSpider] na wszystkich Grzeszników\n\njeżeli w tej turze jednostka trafiła więcej niż 3 Umiejętności, zyskuje 1 [ReinforcedTattooSpider] w następnej turze za każdą nadwyżkową Umiejętność",
@@ -385,10 +361,9 @@
       "origin": "ai"
     },
     "dataList[id=138202].name": {
-      "pl": "The Book of Vengeance",
+      "pl": "Księga zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
-      "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8",
-      "origin": "ai"
+      "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8"
     },
     "dataList[id=138203].desc": {
       "pl": "po wygranej w Starciu, zyskuje 1 [DaughterEducationSpider]\n\nprzy trafieniu Umiejętnością, zyskuje 1 [DaughterEducationSpider] (1 raz na Umiejętność; nie uruchamia się dla Rozerwanych Monet)\n\npo wygranej w Starciu pierwszą używaną w turze Umiejętnością, zyskuje dodatkowo 1 [DaughterEducationSpider], a ta Umiejętność zyskuje Moc Monety +1",
@@ -397,10 +372,9 @@
       "origin": "ai"
     },
     "dataList[id=138203].name": {
-      "pl": "My Daughter's Education",
+      "pl": "Wychowanie córeczki",
       "kr_sha256": "70715ce4cd01455e62847b96da8e5b91ce7c7436f957b9d6fd48fc239584ceeb",
-      "en_sha256": "bf31270ae2e2637e1e34c943afc63975a965d833da43258dacb74ba5ae9320a7",
-      "origin": "ai"
+      "en_sha256": "bf31270ae2e2637e1e34c943afc63975a965d833da43258dacb74ba5ae9320a7"
     },
     "dataList[id=138204].desc": {
       "pl": "gdy jednostka zostanie trafiona 2 Umiejętnościami, zyskuje 1 [ResentmentSpider] i traci 1 [DaughterEducationSpider] (liczba otrzymanych trafień jest zawsze zliczana)\n\nprzy maksymalnym Liczniku [ResentmentSpider] używa potężnego ataku\n\nna koniec tury, jeżeli HP jednostki poniżej 90%, 60% albo 40%, zyskuje [ResentmentSpider] do maksymalnego Licznika",
@@ -409,10 +383,9 @@
       "origin": "ai"
     },
     "dataList[id=138204].name": {
-      "pl": "Resentment",
+      "pl": "Uraza",
       "kr_sha256": "0e23f48c859b2ac21f0cb7ccff4c7df88fd6c0b5570d807f016274f12929f61a",
-      "en_sha256": "f41301f3b74a299a0c33f1fb11fd10d4d1ad92bcfcb81c9f62df05cf8d95b6aa",
-      "origin": "ai"
+      "en_sha256": "f41301f3b74a299a0c33f1fb11fd10d4d1ad92bcfcb81c9f62df05cf8d95b6aa"
     },
     "dataList[id=138205].desc": {
       "pl": "gdy [MiddleFatherSwordFour] zostaje uwolniony, jednostka zyskuje [MiddleFatherGutsMirror]",
@@ -421,22 +394,20 @@
       "origin": "ai"
     },
     "dataList[id=138205].name": {
-      "pl": "Vengeance Tattoos Max Output... Unseal Lævateinn!",
+      "pl": "Tatuaże urazy na pełną moc… Odpieczętować Lævateinn!",
       "kr_sha256": "92cfc7e0c4bc32256589819d8c17c7e406121d1d0ad8d9f53eef64a7a1cad508",
-      "en_sha256": "c85b5f574c13dcdb10b260970ba9b1ceeb97b991bbd8571eda1df9436cf6bb6a",
-      "origin": "ai"
+      "en_sha256": "c85b5f574c13dcdb10b260970ba9b1ceeb97b991bbd8571eda1df9436cf6bb6a"
     },
     "dataList[id=138301].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna początku tury, jeżeli jednostka jest Oszołomiona, dochodzi do siebie z Oszołamienia. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może używać „Installation Art no. 3: Improvised Ribcage” (1 raz na walkę)\n\nna koniec tury, zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Vibration], [Burst] i [Sinking]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna początku tury, jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może używać „Instalacja nr 3: “Prowizoryczna klatka żeber”” (1 raz na walkę)\n\nna koniec tury, zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
       "kr_sha256": "ed739ce6741563df623f3d9408754e4e2bbc5f3dd87c769c5177ba70d5f3edba",
       "en_sha256": "74b4b52644a0b6317e8b8d9f4f44a430fcec8dfada890611e118f7007b5e3e9e",
       "origin": "ai"
     },
     "dataList[id=138301].name": {
-      "pl": "All of My Corpus has been Given to Tibia",
+      "pl": "Całe moje ciało należy już do Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
-      "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f",
-      "origin": "ai"
+      "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
     "dataList[id=138302].desc": {
       "pl": "na koniec tury, nakłada [RedemptionTheRings] w następnej turze na Grzesznika z najwyższą Szybkością",
@@ -445,10 +416,9 @@
       "origin": "ai"
     },
     "dataList[id=138302].name": {
-      "pl": "Please, Do Stop Running and Be Seated",
+      "pl": "Biegających widzów prosimy o zajęcie miejsc",
       "kr_sha256": "9b7977a93b3b6b934fd24698183088d944d6b504c6609a5b084b13b85ac71c47",
-      "en_sha256": "c84049809c0ed5553587181f3e92d6f1b8985f70880add7408cc7ede2287482e",
-      "origin": "ai"
+      "en_sha256": "c84049809c0ed5553587181f3e92d6f1b8985f70880add7408cc7ede2287482e"
     },
     "dataList[id=138306].desc": {
       "pl": "jeżeli jednostka ma [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku Starcia traci 1 [SupportProtect]</u></b></mark></color> (1 raz na Umiejętność)",
@@ -457,13 +427,12 @@
       "origin": "ai"
     },
     "dataList[id=138306].name": {
-      "pl": "Allow Me to Briefly Enjoy My Pupil's Exhibition",
+      "pl": "Pozwolę sobie obejrzeć wystawę ucznia",
       "kr_sha256": "784b3e6b2f7540104e87f5d520a9468cc58810b231294b49640dfce557324461",
-      "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351",
-      "origin": "ai"
+      "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351"
     },
     "dataList[id=138801].desc": {
-      "pl": "rozpoczyna walkę ze stanem [HeatingWireOffSpider]\n\nna początku tury, jeżeli jednostka ma 3+ [GotACompliment], zyskuje [HeatingWireOnSpider] i dodatkowo nakłada [Combustion] Umiejętnościami nakładającymi [Laceration]\n- na koniec tury, jeżeli jednostka ma mniej niż 3 [GotACompliment], zmienia [HeatingWireOnSpider] w [HeatingWireOffSpider]\n\njeżeli „Ojciec Środkowego - Matthias” ma [MiddleFatherSwordFour], jednostka nie przechodzi w stan [HeatingWireOffSpider]",
+      "pl": "rozpoczyna walkę ze stanem [HeatingWireOffSpider]\n\nna początku tury, jeżeli jednostka ma 3+ [GotACompliment], zyskuje [HeatingWireOnSpider] i dodatkowo nakłada [Combustion] Umiejętnościami nakładającymi [Laceration]\n- na koniec tury, jeżeli jednostka ma mniej niż 3 [GotACompliment], zmienia [HeatingWireOnSpider] w [HeatingWireOffSpider]\n\njeżeli „Ojciec Środkowego Palca - Matthias” ma [MiddleFatherSwordFour], jednostka nie przechodzi w stan [HeatingWireOffSpider]",
       "kr_sha256": "db72430a0086eecb900ff5ae0d77c0a80b4cf54b8d0d16a88de275141e8c6405",
       "en_sha256": "b34efebd98c6e1aa22d9ec769b5c16f0f66bcec958e7b05895fa72a70fe9c8ce",
       "origin": "ai"
@@ -475,10 +444,9 @@
       "origin": "ai"
     },
     "dataList[id=138801].name": {
-      "pl": "Am I doing this right, Papa?!",
+      "pl": "Tak się to robi, tato?!",
       "kr_sha256": "4a821da7671587c3b0b24afe08f77f14c19f24c9476b64ef54febbfd3c4ea32e",
-      "en_sha256": "48737ce10457bc8c7538c2197d0f72e2690a015fb9a4754bcf84f597bf7f9fdb",
-      "origin": "ai"
+      "en_sha256": "48737ce10457bc8c7538c2197d0f72e2690a015fb9a4754bcf84f597bf7f9fdb"
     },
     "dataList[id=138802].desc": {
       "pl": "jeżeli w tej turze jednostka trafiła więcej niż 2 Umiejętnościami, zyskuje 1 [ReinforcedTattooSpiderDaughter] w następnej turze za każdą nadwyżkową Umiejętność",
@@ -493,10 +461,9 @@
       "origin": "ai"
     },
     "dataList[id=138802].name": {
-      "pl": "The Middle Styled Tattoos",
+      "pl": "Tatuaże w stylu Środkowego Palca",
       "kr_sha256": "861672e0b2bae3a738a92980289596fdccd6ea5acc40257bde31cafa9cc1aae0",
-      "en_sha256": "a70b30aad9624bcb1c1f7a240c040d6a0672dd2f50825918382449046bc56c08",
-      "origin": "ai"
+      "en_sha256": "a70b30aad9624bcb1c1f7a240c040d6a0672dd2f50825918382449046bc56c08"
     },
     "dataList[id=138803].desc": {
       "pl": "po wygranej w Starciu, zyskuje 1 [GotACompliment]\n\nprzy trafieniu Umiejętnością, zyskuje 1 [GotACompliment] (1 raz na Umiejętność; nie uruchamia się dla Rozerwanych Monet)\n\npo wygranej w Starciu pierwszą używaną w turze Umiejętnością, zyskuje dodatkowo 1 [GotACompliment], a ta Umiejętność zyskuje Moc Monety +1",
@@ -505,10 +472,9 @@
       "origin": "ai"
     },
     "dataList[id=138803].name": {
-      "pl": "Praise is the Wind in Her Sail",
+      "pl": "Pochwała i Kirę porwie do tańca",
       "kr_sha256": "8ad24b38431823d75cf1f3a31ee1cc718a0d903a484707aff8752b4f771a762a",
-      "en_sha256": "ec267d8c660489137e829196569cc06a753e8c0a4bd6f5f65d3fa0b56d72ddf9",
-      "origin": "ai"
+      "en_sha256": "ec267d8c660489137e829196569cc06a753e8c0a4bd6f5f65d3fa0b56d72ddf9"
     },
     "dataList[id=138804].desc": {
       "pl": "gdy jednostka zostanie trafiona 2 Umiejętnościami, zyskuje 1 [ResentmentSpiderDaughter] i traci 1 [GotACompliment] (liczba otrzymanych trafień jest zawsze zliczana)\n\nprzy maksymalnym Liczniku [ResentmentSpiderDaughter] używa potężnego ataku\n\nna koniec tury, jeżeli HP jednostki poniżej 80%, 60% albo 40%, zyskuje [ResentmentSpiderDaughter] do maksymalnego Licznika",
@@ -517,10 +483,9 @@
       "origin": "ai"
     },
     "dataList[id=138804].name": {
-      "pl": "I'm pretty sure the Middle never forgets",
+      "pl": "Środkowy Palec zawsze się odpłaca, tak mówili",
       "kr_sha256": "5677a7932d9e4e839c8a5b8cc8a386dd01c17083bed0997d8572b83cff66ad39",
-      "en_sha256": "50ddbfe104d9b99464f68fa3ac1a167b8b8082640387115264a9854a0002af5a",
-      "origin": "ai"
+      "en_sha256": "50ddbfe104d9b99464f68fa3ac1a167b8b8082640387115264a9854a0002af5a"
     },
     "dataList[id=141704].desc": {
       "pl": "jeżeli jednostka ma [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku Starcia traci 1 [SupportProtect]</u></b></mark></color> (1 raz na Umiejętność)",
@@ -529,22 +494,20 @@
       "origin": "ai"
     },
     "dataList[id=141704].name": {
-      "pl": "Visitors Must Respect the Rules of the Gallery",
+      "pl": "Galeria ma własne zasady zwiedzania",
       "kr_sha256": "5410e9f78b0b71ceffcf149d579495929dabe77415d1b35f93b8dd61caf6823f",
-      "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622",
-      "origin": "ai"
+      "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622"
     },
     "dataList[id=141706].desc": {
-      "pl": "gdy Ojciec Serdecznego wchodzi na etap, jeżeli SP jednostki poniżej 20, przywraca SP do 20",
+      "pl": "gdy Ojciec Serdecznego Palca wchodzi na etap, jeżeli SP jednostki poniżej 20, przywraca SP do 20",
       "kr_sha256": "9d87a0ad1513e37e7c6cfdf5e76d5ea29cd7ea5cb882e48f47ab67bb70ab97ad",
       "en_sha256": "64879bc846c1340601077ea87a72e17e376de3713a5324ddc26b36daa9f3732c",
       "origin": "ai"
     },
     "dataList[id=141706].name": {
-      "pl": "With this Artwork, I will Prove Myself before the Maestro",
+      "pl": "Dziełem dowiodę swej wartości przed Maestro",
       "kr_sha256": "ea3180772cb49b793a5eedd1e004dc8bec75d6da990a9311105675fa28ff190a",
-      "en_sha256": "98bd07ae3c92e36c9644c24bd6e69180bcf6fa343787b0d8198e311c040e8e2c",
-      "origin": "ai"
+      "en_sha256": "98bd07ae3c92e36c9644c24bd6e69180bcf6fa343787b0d8198e311c040e8e2c"
     },
     "dataList[id=141801].desc": {
       "pl": "- na początku tury, zyskuje 3 [SupportProtect]\n- jeżeli Ojciec Kciuka wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako Atak Jednostronny przeciwko temu samemu celowi (2 razy na turę)",
@@ -559,10 +522,9 @@
       "origin": "ai"
     },
     "dataList[id=141801].name": {
-      "pl": "Desperate Struggle",
+      "pl": "Rozpaczliwa walka",
       "kr_sha256": "3e2f230814aad6431449e4dace8a76d89889bed29b18e9a29f84c86d22588a02",
-      "en_sha256": "ebac85778c3d90a6fe9c50c82dfbc69e978b0cf4713efad0b051b59326eeef10",
-      "origin": "ai"
+      "en_sha256": "ebac85778c3d90a6fe9c50c82dfbc69e978b0cf4713efad0b051b59326eeef10"
     }
   }
 }

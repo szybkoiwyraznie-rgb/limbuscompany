@@ -1,0 +1,84 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ojej, ale czy nie widzicie, że w doskonałym La Manchalandzie brakuje jeszcze jednej jedynej rzeczy?",
+      "kr_sha256": "783246bda8cb72449aa3236c6dd49af9886080477d094933bfad4b3da60da378",
+      "en_sha256": "0179f851a6c0f63b8936f03f2842c5e607cd2c8d8bcc57e63d35f7da038f485a"
+    },
+    "dataList[id=10].content": {
+      "pl": "Paskudny gust.",
+      "kr_sha256": "ea0aa96b5427b34b75a9e7fe2eaaf15e5e3c35522ee6ed1dbfbefd5a902a5ace",
+      "en_sha256": "d2afe00e29b3af7caec025277482505da4c7b885ba930c17ffb14fe15f8f5827"
+    },
+    "dataList[id=11].content": {
+      "pl": "Pogoń za oczywistym pięknem. Nie ma na co patrzeć.",
+      "kr_sha256": "65514c4b6da624531b781fde289b10819fb52fad8a25157346c64a609bc88d91",
+      "en_sha256": "b707fecc522471337632410db42ec198409cbf3d10b81912242450a9de531d06"
+    },
+    "dataList[id=12].content": {
+      "pl": "Dzięki wam La Manchaland stał się wreszcie doskonały, że lepiej być nie może.",
+      "kr_sha256": "8024b8e69f05cf11f90cf3cf5e0959868726f4ecf1d8d538b65188795ce8424e",
+      "en_sha256": "616ad8f8b437880d0271adc382b075f2894ecf71967d9aefe01212ef2903b4c3"
+    },
+    "dataList[id=13].content": {
+      "pl": "I tak Krwiopijcy i ludzie będą mogli żyć ze sobą w zgodzie i co dzień urządzać festyn.",
+      "kr_sha256": "ab7e9083fceee289947fce51795dc62e1ce6979bac52485dcd0579b4a835ec9a",
+      "en_sha256": "c91cac957fea78f665f02ee298562b290f645358f1101bfa4b2587c05fc914ae"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tym razem nasz poszukiwacz przygód pokonał okrutnych, niedobrych Krwiopijców w liczbie…",
+      "kr_sha256": "f83048c37a59738d800167f1b6ff9d5a3f0ec5adad539d5b1c69a902cff3d75c",
+      "en_sha256": "040ae6e5ccd29c57b3ec91923dfb92393f7a606793c56da5f6732e48963d83c1"
+    },
+    "dataList[id=15].content": {
+      "pl": "…gdzieś w połowie liczenia wypadło z głowy, ile, w każdym razie strasznie, strasznie dużo!",
+      "kr_sha256": "745995d13a730be6b3cafe74034e87dec823d489c590a622d66449d17ae399d8",
+      "en_sha256": "dc0a57b52b5980e7855e6710672fe8bdcbb67afbed6488c687668c8e8c3d2b4b"
+    },
+    "dataList[id=1].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=2].content": {
+      "pl": "Kiedy to się wreszcie skończy…",
+      "kr_sha256": "69944d909819ec0da99c7d969bb910da5be2fd7120dd7e3698ce334abd38127a",
+      "en_sha256": "ee39fef6c682fd31b0044015f486b0c5f8246988dee5672acaa77582f6d03e6c"
+    },
+    "dataList[id=3].content": {
+      "pl": "Najpierw jakieś dziwaczne bajeczki, potem wpuszczanie wrogów… Mam wrażenie, że ktoś nas bezgranicznie lekceważy. Niemiło.",
+      "kr_sha256": "2e0b327fd06eee4d29d9a462a867714732dcb3d36522e08307222bedaf4b023b",
+      "en_sha256": "4e6734f27c017eb5ee2080fedc9607ef60e92d2bb8526d5e403ca8ad6f6d6fff"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ej! Słuchasz, nie? Wcześniej było słychać, jak odpowiadasz!",
+      "kr_sha256": "c6f538fbe5e88b1e28ffc69aa7fb981fbab2e2fe068ab48cd3355c7c00069982",
+      "en_sha256": "b3dc0479c590e7e36e408acb27a7d60a021d6ca20c9874137dfc99b6f07e2b28"
+    },
+    "dataList[id=5].content": {
+      "pl": "Serio? Naprawdę nie widzicie?",
+      "kr_sha256": "877fb7fc6b5a376c41fcdc8e1a8f9fcf13cbd54b8b54b98275c659e3635ccf9b",
+      "en_sha256": "7751168c928ae9818ea2419e8fdc6737c53564fd52980918d0ea44a2129e3e90"
+    },
+    "dataList[id=6].content": {
+      "pl": "W La Manchalandzie trzeba przecież… mieć na sobie odpowiedni strój, nieprawdaż?",
+      "kr_sha256": "307f35343808f74cadd2d310424fbd3901975da8752542a91b58213ae23732f7",
+      "en_sha256": "bc2d85fcb7b3db4a7f8fe0681bf0f3fae4045d2fabd12a1ff517db28f3716494"
+    },
+    "dataList[id=7].content": {
+      "pl": "A najlepiej jeszcze piękną, strojną maskę!",
+      "kr_sha256": "2b2e8c90ecfc2628b3c487f582350289a9de55994ba91df8f420b3879b1154f2",
+      "en_sha256": "d17cbe454a9f811864e03c103a557e3c3ee330cffd752deee13ef2748a977e2b"
+    },
+    "dataList[id=8].content": {
+      "pl": "O tak! Od razu bardziej jak na festynie, prawda?",
+      "kr_sha256": "00b3d99d8f5be4b9f676120c8c97706f0e9809f72aa3ac04b6a71a70ed5a0c5c",
+      "en_sha256": "00672ea27c23a497cea6e7f77fadb7ea82ed471995813224d70a3104420c79ac"
+    },
+    "dataList[id=9].content": {
+      "pl": "Chyba już wiem, kto tak ślicznie wystroił te Bukłaki Krwi, które wybiegły z La Manchalandu~",
+      "kr_sha256": "0088816b8ac075deadc0cae25b18b614d38dd0c2da0f52df53830aa4ceb4dcb9",
+      "en_sha256": "d85fcbe951bad82d202d36727c17686b0225ccd1f3f95fbc1bd2b4e84d56b03e"
+    }
+  }
+}

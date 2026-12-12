@@ -1,0 +1,194 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Więc to… były syreny.>",
+      "kr_sha256": "5353b97862479858bcbe001fcd89dfa9894a36d6be3a73472a769a3503147dfe",
+      "en_sha256": "6d06004a025f1d4af29405bb2d19ce44cb26b217d08284ac0d102d38c0fcbd1c"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Więc taką drogę przeszła…>",
+      "kr_sha256": "042f429e4326937579238150faae6f262429fbc27e02bbb2258daf37d6cf8ee4",
+      "en_sha256": "2f949a5dc515aac3892cb62b54c107ad41d8658261707fd8a9c16eda4bab6c68"
+    },
+    "dataList[id=11].content": {
+      "pl": "Gdybym wiedział o tym wcześniej, czy potrafiłbym ją lepiej zrozumieć?",
+      "kr_sha256": "31fe2105a769c8bca33c61e3cf92b219f0e8c4b8e8106d7749b9ad99c17be27c",
+      "en_sha256": "95b8a5954c694fe1f6cf21b9979696b10b77e7494196eea079ecce436797911e"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wciąż nie daje mi spokoju tamta kłótnia z Ishmael w Stoczni.",
+      "kr_sha256": "86a6e9990a8a20f8ae410c09b548abffa3813394c65df41a1bba635701ec62a3",
+      "en_sha256": "022a3cf975895cdba79671b590224601736d97ebf1bbd722bf8daa6d963d4619"
+    },
+    "dataList[id=13].content": {
+      "pl": "Syreny, które zeszły na pokład, załatwiliśmy, ale jeśli będziemy zwlekać, to coś zacznie polować na nas.",
+      "kr_sha256": "208ee53c5cd49854599fe3e5f47bcb1aef8b09ed89a060abb0722629b5ccd337",
+      "en_sha256": "bc169ceaa4b5a3dfb31c5a14df4085ab4992b4b8481c70dd8eab93633ebf8a32"
+    },
+    "dataList[id=14].content": {
+      "pl": "Zabawa skończona. Wracamy.",
+      "kr_sha256": "be98addaee981edfba24e1d1d3e5d7f64b76117641c86b34043d86bb59e51617",
+      "en_sha256": "48dac94b61181048c93d86971c6210fe108d45cc84585b6d49af2ca64ab05037"
+    },
+    "dataList[id=15].content": {
+      "pl": "Szybko opuściliśmy statek wycieczkowy.",
+      "kr_sha256": "65d1536daf05f5ec45cd4155a6a545236c5cf0f38c3d2198c6196f807088ff5b",
+      "en_sha256": "f78082128abb0dea687ca441b68ed70c005d67fcfea9895c3780391bb77ec42f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jakiś czas później…",
+      "kr_sha256": "e6990775eddaa4601a8359bd08b280e0629a752a056ae5aaf1eabfc9c65d346a",
+      "en_sha256": "552e6cbd3f0ceebe9e6e00c3db9f21335c23edc4dc3b699711d96a6ed79bed5c"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Koniec końców nie znaleźliśmy nic konkretnego.>",
+      "kr_sha256": "ecfdef248005adf9eaceb256e7d5a3fa9dbd22418fadef905eed36394be927f7",
+      "en_sha256": "e13d897429e828208e58886c615ec962ccb18f9c905bba1528c9dd459075f9b9"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Źle oceniłem sytuację. Może powinienem był to lepiej przemyśleć.>",
+      "kr_sha256": "07c1fad5b76756d5c9bcf9b6757a7ef8b3f70d46c70b708e317722ef12b430f8",
+      "en_sha256": "4c3e75ea993e8d220f69cf43b3c311b93103c6ed270883e144a135c4010b1bc4"
+    },
+    "dataList[id=19].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=1].content": {
+      "pl": "Pewnie tak się zatracili w zabawie, że… zapomnieli przestrzegać zasad. I dlatego…",
+      "kr_sha256": "fb33cf79951f6d06a338d79870047b5e781b3ebce9ab6fe62fbc99c7a2c380d8",
+      "en_sha256": "1b3757060b98c0b36439d8eb33105f9408fddff827e9bd1e2ac14017b3e0387f"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dajmy spokój. Grunt, że przeżyliśmy.",
+      "kr_sha256": "7ebe1f4986daa692124a4ce582d2efc8a69c560228a4afd2619cfbb1992e395a",
+      "en_sha256": "15440f64242e0c81f59802a57b98c7e44363517304c2d6df751a0cc490a77b19"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ishmael nic więcej nie dodała.",
+      "kr_sha256": "dd99088c6a1312855bfac0fd24d2b03f8be7146bca08e911219f2b9a52d8fe13",
+      "en_sha256": "0793cf23bd3bd789d189c146a74e49f66f745439ac722cd1ae6e581e68a59554"
+    },
+    "dataList[id=22].content": {
+      "pl": "Za to udało nam się uzupełnić zapasy.",
+      "kr_sha256": "0b890f0005355263a9789920bd10a36415d0578dcecde5a43aa6b07b754cb0c5",
+      "en_sha256": "23bdfcf28c7abf40256e56304c2bc29ad2508a6b785cd0de1c2ef49d1701fbf9"
+    },
+    "dataList[id=23].content": {
+      "pl": "Hej, radar wyłapał coś dużego, czego przedtem nie było.",
+      "kr_sha256": "85335cd14da1562ec5fe21907a6fcedb45a637bbbe5bab2e737ea747ac3a2502",
+      "en_sha256": "7e0145042e2ed4035eb2dbf7e0e60ec3f1cab4f1ed30ace4273c62b1f21d0213"
+    },
+    "dataList[id=24].content": {
+      "pl": "…To bardzo blisko środka obszaru wyznaczonego przez współrzędne.",
+      "kr_sha256": "3f425574240911b14a3f994e6fb1f56471aac8e19ff791a3106d7a88ec9d3dfe",
+      "en_sha256": "03e0245dd1ebe0b0e2ca66d713376f439986611b05a69ea3f237ca4afe732c81"
+    },
+    "dataList[id=25].content": {
+      "pl": "W takim razie ten punkt…",
+      "kr_sha256": "aede9d141ef15320f8f951c1b8fc4448fc09eac2ae1fd02e16de75dbfb5685d7",
+      "en_sha256": "20b9ba2aae3464f512277647fd46092ffd450c98cd43c9d37f15d92383fbc155"
+    },
+    "dataList[id=26].content": {
+      "pl": "…to pewnie filia Lobotomy z Dystryktu 21.",
+      "kr_sha256": "033098e8987a761f66f5e6c693e90f7f517448a1f72fc12618c3dd81ae0a37f5",
+      "en_sha256": "b7036694734cb899add7307a22cc5419478db5d16aee243c1ae9a89a8f8cb8dd"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Wyjdę na chwilę zaczerpnąć powietrza.",
+      "kr_sha256": "a11aae4db28663bf0a3610ce9559f49c58f9f1281ce3ccdff69e3c952483ebae",
+      "en_sha256": "ab52bcf5570a586b87e7f3b16e8bcaa38386491f9c9e0cf6f9a951fff383dfb0"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ishmael powoli wróciła w miejsce, gdzie przedtem mamrotała, wpatrzona w jezioro.",
+      "kr_sha256": "a65b3315f8c872549908c4de280fe425bdf54f000c6e3832131ba0893ce55838",
+      "en_sha256": "9ca31e7162b4d5642806384515aff244c22a0dd4b5906892dc850453118b1ef9"
+    },
+    "dataList[id=29].content": {
+      "pl": "Przez moment pomyślałem, czy nie pójść za nią jak wcześniej.",
+      "kr_sha256": "ccbb1fbbd0e8e562b669c2d355831f8b44de77ef3010ecdee90a7db5d22d18e2",
+      "en_sha256": "62d2d1f35aa6fc74d186136cb4583b84974ed08de91d6d26c5f464bee5757acd"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Pożarł ich jakiś wieloryb.>",
+      "kr_sha256": "dff200fb8749247e7e7b9855c378310763760db502adf472853f5fccd1b8cf90",
+      "en_sha256": "47a438b74f69e112f07743998b5e77980d133fef415f9e20f5c79588027995e8"
+    },
+    "dataList[id=30].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ale uznałem, że pewnie chce to przetrawić w samotności, i dałem spokój.",
+      "kr_sha256": "cc3b87584446cbad899783ca05e59c174928a4b3795dccc682052b18c9e538e4",
+      "en_sha256": "92962a9401710593966937a414102d96137fa924b1e2d2dbf54d277bac4f3ca6"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Weź się w garść.",
+      "kr_sha256": "360e14d5accb84666fbc05f8a8020a6de388db252ebcce2d1f9c09a109357fa3",
+      "en_sha256": "0b8b7c9bcd2352945107867be791595ed318922bd967adc64c53ca044c94a7de"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nie wolno ci ciągle okazywać uczuć.",
+      "kr_sha256": "78bc75788131dbef8e6eb29b167781ff0587f71a839901696b423dd554ec4355",
+      "en_sha256": "20354611734dfd2cb46173a25915f3bcfa659f0ac7882e389d2fa4f9ee241840"
+    },
+    "dataList[id=34].content": {
+      "pl": "Postanowiłaś osiągnąć swój jedyny cel. Tyle się naostrzyłaś tego harpuna.",
+      "kr_sha256": "b9ef97af173427103ddc338943e37ba6327a32deb47d426b613da5b4fc8ce094",
+      "en_sha256": "386acc80d5ba491418576bb681cbbaff48a3421dd4d37a78967232eaea0ba2e5"
+    },
+    "dataList[id=35].content": {
+      "pl": "Musisz być… zimniejsza. Ostrzejsza.",
+      "kr_sha256": "94472d7479385e7850416bab9673b5f9ee4d79b3737705dfb4d3530385b3e288",
+      "en_sha256": "4aac2f4898fb3b423627540154c76eae318c28102fd86cea3c6a443806778617"
+    },
+    "dataList[id=36].content": {
+      "pl": "Mam… cel, który muszę osiągnąć…",
+      "kr_sha256": "1e3c25f670478a5a907d0dd0a28256342f545395ee39d95a96f5e6818772f788",
+      "en_sha256": "f7d0d67dcd17f20d3662e08d4309b0a205d1ba8479d947c6251580019a9bf549"
+    },
+    "dataList[id=37].content": {
+      "pl": "A wszystko, co mi w tym przeszkadza, wszystko, co mogłoby przeszkodzić…",
+      "kr_sha256": "e6c8bb9c6d6a9e8550e0bbc6f79987d760dd9b2362c06cfe10add868ade29316",
+      "en_sha256": "d55b01dd56a1bd5c5e88dddff7e13c5f00ac768f3ca2b61d0f8caeb3dc02af2e"
+    },
+    "dataList[id=3].content": {
+      "pl": "<A skutek to statek, na którym nikt nie został… Tak?>",
+      "kr_sha256": "381987450f886bb504078497de3164da42259ec8ea25ad561fa7a3aca79f3675",
+      "en_sha256": "7097f1dd06de778629ab1ea36bb18bd16580e1e6024b2ffeec17fa9088753d5d"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nawet jeśli nasz statek nie złamie zasad, to gdy zaplączemy się z innym, który je złamał i został zalany falami, to zależnie od rodzaju fal możemy oberwać rykoszetem.",
+      "kr_sha256": "0794512a2564655e8f7e899d000dad95cbce976b7b7796f6c041cda7ceec3082",
+      "en_sha256": "44afeb22c09587a745f6f0ef65e4b48588b43bdc5c8a681b925c38355524bae2"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tak straszne były skutki chwilowego błędu.",
+      "kr_sha256": "d2f36b2a70cf6964b176377d6da944646a27cf21482f639faa0a594c277b785c",
+      "en_sha256": "763c77dcc106dcd2e77b43bf60669608017a81f73bb29d4c9d4b03ab1a96f445"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nagle przypomniała mi się Ishmael, która mamrotała coś, wpatrując się w jezioro. I Ishmael, która ostrym, szorstkim tonem prawiła nam gorzkie słowa.",
+      "kr_sha256": "0b377def66e6a20e25cd89e2e96172bfd627d9cd62e5f059cfb7bc7eca15d29e",
+      "en_sha256": "98ebd5a8073022436c31cffdd8c43ad056396f9e379b5aad5f9dfe8ed6dffc7b"
+    },
+    "dataList[id=7].content": {
+      "pl": "Takie właśnie było jezioro, które Ishmael przepłynęła w minionych dniach.",
+      "kr_sha256": "4a8c8353d5e03ffcf90040eb22df84833af07da2f6600b8465cf50bde48551a3",
+      "en_sha256": "d791f7c9c9596723a889d85df65de432f2bbf28fc22d53dd4878fb1165f89769"
+    },
+    "dataList[id=8].content": {
+      "pl": "Miejsce, w którym najmniejsze potknięcie sprawia, że wszystko przestaje istnieć, jakby nigdy nie było.",
+      "kr_sha256": "897acab5be015fbfae17dfcbbf8269939085e259e3abc81208ae340e752e03f1",
+      "en_sha256": "aa51a9fa6cf1b7a5124f858dd8346d022e7157d525f82761341fdad8cf4f18f1"
+    },
+    "dataList[id=9].content": {
+      "pl": "Miejsce, w którym trzeba walczyć ze wszystkich sił, by przetrwać nieznane.",
+      "kr_sha256": "2f02c35e38c8718956eb406260667029ee03b79a1f31c1cf5e5a4ad8cad3461a",
+      "en_sha256": "3f533be5b82ceed8e1824e8569a3eab9e26744a762aceccb6bb9b9e2e3294dc2"
+    }
+  }
+}

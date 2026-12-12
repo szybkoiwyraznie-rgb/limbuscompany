@@ -1,0 +1,369 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ishmael w milczeniu patrzy na Queequeg.",
+      "kr_sha256": "462780e2339659b950f6214239c8c4235385db7ac073eeddafbe6c740c623ed4",
+      "en_sha256": "fefaefc7c95181b28840cca347ba46b94753dbb7a4d95a549a08a29ccb19f1de"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Przecież nie lubiłaś świata na zewnątrz?",
+      "kr_sha256": "9aabce9efaeb056a88694f9d731dcf0f3f15fd4d27c3a2c9d9b9353f35fbcb2f",
+      "en_sha256": "465ea69d1339fb934c4bc503509b48a091e91b377d6ac749cc5f525148953082"
+    },
+    "dataList[id=11].content": {
+      "pl": "Zachód słońca jest ciepły. Zawsze. Wszędzie.",
+      "kr_sha256": "11221299ae33b7b77fb86c34738a4016e4d23d171da16ab8de718175eb127c0f",
+      "en_sha256": "1ff22bfb2f36d3d839b3088609338a3f6630189622d68148566ee19661438782"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Z daleka… dochodzi jakieś wycie…>",
+      "kr_sha256": "eb8658592ad7f1aefd980d223b0781d7fd89936aba27a23a625b0ccc98ba89cf",
+      "en_sha256": "8962f4fb106b7ea0a941af49108ff90905d36c759db7eb33d914cfb84dd5d54f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Płacz syren…",
+      "kr_sha256": "db69d147153190f0a7251c800adf52abb199cefd4d8485f7cfda69ac2e4d93af",
+      "en_sha256": "2c5a18b844412a601d6173ca4afc5c7f0ba45800b45bd7eb3d3b67b00e43f477"
+    },
+    "dataList[id=15].content": {
+      "pl": "Takie będziemy. Jak nie wyjdziemy.",
+      "kr_sha256": "025fa48a9d809cae223586f86d20d433051b44e762813de90b2a2c1926c78952",
+      "en_sha256": "d8506a222d5cc809bef576e9ac80fab43adf959b8eaf9a5030621e2e267543b6"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tylko wyją. Chcą zabić wszystko, co spotkają.",
+      "kr_sha256": "038371070e3a58a8165615c7d63bddc5e331cc6539985016a83dd39fdb2e102e",
+      "en_sha256": "2c78f304d800535dda3fe33e74921102ff6f7466fc1682598a050fd362be9fcb"
+    },
+    "dataList[id=17].content": {
+      "pl": "Topnieją. Powoli. A potem… dużo później…",
+      "kr_sha256": "69e1d74ebb65f308fde5a78783b6417291e80cdfe2189f75b25048b81ee4b2b5",
+      "en_sha256": "101963c1e180e4a831ca44fd5c16fffa1dd54358a2f2596300071e58baff00b2"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jakby nigdy ich nie było. Odpływają.",
+      "kr_sha256": "f2c106cadf01ae6fd3e8e94ff90eead96e8dda72380c4126683e99b05a1c2922",
+      "en_sha256": "280caaaeec751328dc914f2136fca134d2b4c4f52c37296ec916688739a5baae"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nie chcę. Być syreną.",
+      "kr_sha256": "c15178d1a726f66cce7fbe51c626c45fbe91f4010a3b497ce91ab4d592176804",
+      "en_sha256": "bbdc64075e383aa05ddcc000b659740ff6fd74c27bd4f2924a500fab44f0632e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Myślałam… że ty… że cała załoga nie żyje.",
+      "kr_sha256": "d70e43bc667b957da946190efdc21bc854d5fbf70fcaf8907e5e6820e73c9386",
+      "en_sha256": "5a92f9800a86364464db5f84cc0e239ba0038474b98c3e77f91e967f4a9ffdb1"
+    },
+    "dataList[id=20].content": {
+      "pl": "Blady Wieloryb. Trzeba zabić. Wtedy wyjdziemy.",
+      "kr_sha256": "25f5cafd83e03f1b031304b1ebc9a6aefc9b7bfa74b86524f0c215a034adad84",
+      "en_sha256": "356dac13b9e8be95708aea3f5fb7e1639d5e05a33d66f8f3ec55604622997d3a"
+    },
+    "dataList[id=21].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=22].content": {
+      "pl": "Znów napływa do mnie jakaś scena z życia Ishmael.",
+      "kr_sha256": "2f8e36f6f169a5cd8a71db627d82c6c04c72a4d5d686cd5889fc0c8a6b7cdde4",
+      "en_sha256": "554f76dbac85c1aa1da9197910ac8a8c6f336da159677af54aba1a6154d64578"
+    },
+    "dataList[id=23].content": {
+      "pl": "Czy to wpływ Złotej Gałęzi…? Mam wrażenie, że widzę takie obrazy coraz częściej.",
+      "kr_sha256": "c769ed744d88a80f13ced03f26ddee5f1a7132c042a5628c335efc02187c711c",
+      "en_sha256": "bdcb29c42c1b9802b19e0be82f7133cc51bd663e61e56bf2da6d0960455120b3"
+    },
+    "dataList[id=24].content": {
+      "pl": "Płacz.",
+      "kr_sha256": "768918552816b756ead45ce5b460f06b588e76ccd82b667328095f64ae7dd458",
+      "en_sha256": "2cd582762edc3ca98eb28038779204e879d62d4d6779d46c69d751c8056bfb96"
+    },
+    "dataList[id=25].content": {
+      "pl": "Z ładowni co dzień dobiegał straszny płacz.",
+      "kr_sha256": "edea221b6b62dc5662e9ba1f228eace950244bc75cfbdc4584206b5e562e5e74",
+      "en_sha256": "490f348d071656caad151f7c6cca2a0b66a1a170bea38cde0c5bbaa06be6cfb7"
+    },
+    "dataList[id=26].content": {
+      "pl": "Pip, teraz twoja kolej zejść do ładowni.",
+      "kr_sha256": "edde4dbc6e390816a9b2bbcd2524dd102fb24b8430a026712970458d5e8a283b",
+      "en_sha256": "f81721551f89943cca7d2734ce2aa5348ee565358ad3c7441b60758e3f954d09"
+    },
+    "dataList[id=27].content": {
+      "pl": "Syreny wyły co noc, więc musieliśmy je zamykać w ładowni.",
+      "kr_sha256": "ee03fcc5c123ff1b2038e63d50a6150df095bd82042d4abe7355e356aae14636",
+      "en_sha256": "80cf79ea2c9c0cf21282dbd0a7f612485c21ec9ee2674d30c45cfadd8e6e3bdb"
+    },
+    "dataList[id=28].content": {
+      "pl": "Pip nie chce schodzić… Pip się boi.",
+      "kr_sha256": "2caeceadb2fcab0146b5faec934444455791c5df4c930f819a5e47a608506162",
+      "en_sha256": "9805fea11313fd3d57018f6d31b345113bc79971753bba77a1bc5c8a0db2d21b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tak wypadło w losowaniu. Przykro mi, ale… trzeba się z tym pogodzić.",
+      "kr_sha256": "6914f718efe1a472d548c4670c535d350bd24e251af2ce2bd8cd17a07babcc0f",
+      "en_sha256": "f65946299a98221ce3ac5766eb5f54fa792a306b88f608d42611805a68974720"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ja też. Myślałam, że nie żyjesz. Ty.",
+      "kr_sha256": "4f8841740255f9287c8fb8dee5b8e3e8c3b784c8fbfcfc4919d92794144c4dea",
+      "en_sha256": "c89fc3e8ea16aa41eff4b0179879cf870e6c5019196b17d8f93b2aa836e4b292"
+    },
+    "dataList[id=30].content": {
+      "pl": "Queequeg… nie wydaje ci się to dziwne?",
+      "kr_sha256": "76a504ebec04970fecb64e8a389ab413e6e8446fbfdd271215467897067e9b00",
+      "en_sha256": "9fd79bef32c7073886db1f28090f352ffe421f5217a90efb9c54dc90b690b163"
+    },
+    "dataList[id=31].content": {
+      "pl": "Czemu my… w ogóle musimy to robić?",
+      "kr_sha256": "42deec6426e34cc13eb86ca53ca29c517c21044397b4eb87384a55de0389d981",
+      "en_sha256": "b355628c51ee8430c02d0811ffc1adb959416b53f6ed68307ce7b937a3e54be3"
+    },
+    "dataList[id=32].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=33].content": {
+      "pl": "Trzeba wytrzymać. Ishmael.",
+      "kr_sha256": "db2a01ed99cdfc0c710593ecf145f634297b455d285eb2145717b8a0ac3a0d9b",
+      "en_sha256": "144eda270c23d12592f838e24b9d5194e63c10f7f05ebd7405fd520b75732a57"
+    },
+    "dataList[id=34].content": {
+      "pl": "Bo spotkamy tego Bladego Wieloryba. Niedługo.",
+      "kr_sha256": "30e267e5d308ffefbfa3089b93af1d6229c20d12d8bc539acb1a85784e5ea659",
+      "en_sha256": "52e6c92cdebd138c08ff5e132396ebb88ead197200aeb20469a849fecfa27ecb"
+    },
+    "dataList[id=35].content": {
+      "pl": "To znaczy, że wszystko się skończy.",
+      "kr_sha256": "ec4eccc2b71dc3d1486a1e5404446657a8e22d279ef0c780bb4c50b91178d4a8",
+      "en_sha256": "a2d44d8a4acbe7fb82f70d0997c8eee270b0d7479d8a2d36be71d2c935f51897"
+    },
+    "dataList[id=36].content": {
+      "pl": "Tak, niedługo… wszystko się skończy…",
+      "kr_sha256": "f1ee67528f3f6ac38cf3a2d70557a42f0a63e13870ce0e3151aa404de277527e",
+      "en_sha256": "51a85aec1da18cd2f3e1385e21e3be3f9b0b3104286ed09c76781bb018a7368f"
+    },
+    "dataList[id=37].content": {
+      "pl": "A kiedy ten rejs się skończy…",
+      "kr_sha256": "fb0ef86bcc58c6199496a00189887b5d44f2aa8a34ee79a2a7f6d4e72cc482e1",
+      "en_sha256": "4a86aa2f05809fcb24003a2b55d2ada68a45219eee7ea03c3233d92c2f503793"
+    },
+    "dataList[id=38].content": {
+      "pl": "Co to za harmider na moim statku? Nawet swoich stanowisk nie umiecie pilnować?",
+      "kr_sha256": "36aff548331d57fbbd78cff9b507649a58cf2492a9a658f8a02acab544d3476b",
+      "en_sha256": "db484fa82127f1d98db62ce901d1f24705e2453a47f1df21ec0e56af3b673bed"
+    },
+    "dataList[id=39].content": {
+      "pl": "Pani kapitan! Pip nie chce schodzić na dół. Pip boi się na śmierć. Pip ma stracha.",
+      "kr_sha256": "f73e4b2860331c4ac0696cf547bc3bf1280529f78fba2d54ca14e280a08162f7",
+      "en_sha256": "3e831b70a2c1ddbd7b5568a967aa27fdb994bc15deac5f57d7ad30b708de0b1b"
+    },
+    "dataList[id=3].content": {
+      "pl": "A tam, skąd jestem. Zmarłych. Nie palą. Zakopują.",
+      "kr_sha256": "8b625bf0b299091c9cd3ba6bcfc4cd1dda2a369842b47148c60726e83b5231b6",
+      "en_sha256": "67b2f11c653e7c48c114603f9ce542454e9da17ee36301f38da671312d73dfd5"
+    },
+    "dataList[id=40].content": {
+      "pl": "Pip co noc słyszy. Jak coś drapie w drzwi ładowni.",
+      "kr_sha256": "6e90a3964640c2b4b19462649ba2745f604ecc401ad25260667ae551cba36abb",
+      "en_sha256": "fe23b180a6921a6e98317beb16ccb577bec8ae08554908a4282391063c1e060c"
+    },
+    "dataList[id=41].content": {
+      "pl": "Weź się w garść, Pip. To tylko syrena.",
+      "kr_sha256": "5bd57d552016afcd75c789c28a78e88e0c5358c1bd55db8b4af1ea4dd4ce76b6",
+      "en_sha256": "cd1189a6aa70be5d608101d8d66e6b6d1beedde4325ed6ef2da8b57a662cf878"
+    },
+    "dataList[id=42].content": {
+      "pl": "Pip wie, Pip widział, to…",
+      "kr_sha256": "11021cd081a7c1939d3e70a974cd56b0f1e98f55c95fd062532770710d6bc26d",
+      "en_sha256": "2d89c232d3a4d552a089910d2ed0d86a75b7e78a7eebe36f1d22b348ae618fb6"
+    },
+    "dataList[id=43].content": {
+      "pl": "To przecież był marynarz Stubb, pani kapitan… Blady Wieloryb pożarł łódź, w której płynął Stubb, i…",
+      "kr_sha256": "bef686d4a592db7c6aeabb1f08e516870f4b6b90cc25bff5b6adce084d428cfd",
+      "en_sha256": "f403ddb87cf580e19a9ae5772fc9b2303312eb81183d00edc63216c3334d4226"
+    },
+    "dataList[id=44].content": {
+      "pl": "Pip, nie słuchać odgłosów z ładowni. Patrzeć w dal, za jezioro.",
+      "kr_sha256": "c01924497091250664e31deb8ac58ac84bb2ab74d78580ca2cf251a88e279cd3",
+      "en_sha256": "efaeb55f79dd31c04737ae1894b8dd7ae206d2114828c678197df3caf04b04e4"
+    },
+    "dataList[id=45].content": {
+      "pl": "Niedługo spotkamy Bladego Wieloryba.",
+      "kr_sha256": "bc8cd1ab9009b64160d1bbeb775b95a66a2e49c9525d32365ec79ed9a652cf5d",
+      "en_sha256": "43889113bf558fcbe20821bef135c088a7d5c38b725ea7fc7bf38bd3cfe8d7aa"
+    },
+    "dataList[id=46].content": {
+      "pl": "Skoro to coś wyje coraz głośniej, to znak, że wieloryb jest blisko.",
+      "kr_sha256": "3b76cf32261910dd985c9700eab57fb67162642cff51ef828a7e48e3a06cf19b",
+      "en_sha256": "1516dcaa263050c37bb536dd7efcefc7f5611aa77fe6f40ee68b2637fb3f34ad"
+    },
+    "dataList[id=47].content": {
+      "pl": "To coś zaprowadzi nas do Bladego Wieloryba.",
+      "kr_sha256": "ae2a8175024ed433fe1fa77abf961dea0c95bf155c9476f39ca458edf65a6575",
+      "en_sha256": "0da7c77172b0fcd1923b55eee4d7701a8edb53a358c9581a9ff2f76f90c2c3f6"
+    },
+    "dataList[id=48].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=49].content": {
+      "pl": "Tamtej nocy po kryjomu weszłam do kajuty kapitan Ahab.",
+      "kr_sha256": "52546bc637e95fdc44add0813ead1bf5b87d59e255c29057ee3019eb931f34e3",
+      "en_sha256": "a1f1bad071ac3f486d5fd1f90e834ac3cb8ecd3fab50896c1b8d6814bb2a9829"
+    },
+    "dataList[id=4].content": {
+      "pl": "W ziemię. I w serce. Głęboko. Żeby nie wykopać.",
+      "kr_sha256": "bb3802a5a73b63ca38b59a5f1968ca383f3efdca6e6da1c217d625bb5cc56329",
+      "en_sha256": "f21b52cdd4cc0bbc2077ddf1cd138dca872a43b8f68def234900f6cd9f2eec79"
+    },
+    "dataList[id=50].content": {
+      "pl": "Wejść bez pozwolenia do kajuty kapitańskiej to było niemal tabu. Wiedział o tym każdy marynarz.",
+      "kr_sha256": "e458b1aa514a7841d5a82f019e1a157bf72a8d91fbc147c276fdc85e8d664965",
+      "en_sha256": "6bbff28ea14114513258d2d55fb8ed27f7b0ae2715bbe112469404fb93d7a4b9"
+    },
+    "dataList[id=51].content": {
+      "pl": "Gdyby mnie złapano, za podejrzenie o bunt mogłam od ręki dostać jakąkolwiek karę,",
+      "kr_sha256": "1a27bc78dbd8c023bf3087b5adfdfc25acdce94592f6ad624f2cfabd200b1a6a",
+      "en_sha256": "f01648a16592e0fe0437981adf0cd797d4e03ae797bdd371be27ed30d832186d"
+    },
+    "dataList[id=52].content": {
+      "pl": "a sama nie wiedziałam, co mi właściwie chodziło po głowie.",
+      "kr_sha256": "9208d3bde0c7834d915cd1b2878ee95701b2daa1fb4eb86ef4da974e53e077d0",
+      "en_sha256": "b859c958301b2347fafabe84f2d9b7af60a9167a725743b063ed7e86ed912a57"
+    },
+    "dataList[id=53].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=54].content": {
+      "pl": "Pa… pani kapitan… Ahab… ja…",
+      "kr_sha256": "ac595952ff40e4d070a2e60a3f59e1a288756d685817d9e2efd2d661ae38928a",
+      "en_sha256": "1805384d2264d1414c41ec26b15ee148613ec5552a54f96c3b5e12c84d84556d"
+    },
+    "dataList[id=55].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=56].content": {
+      "pl": "Pa… pani kapitan?",
+      "kr_sha256": "7c2ffc57913c15c1bd1d5563937b478f55e8708152982272c2822b5ccd22fb0e",
+      "en_sha256": "41c6018611a210c88e37703bdb3b68aef0ec222dc96e11e032c2deddf398bb6b"
+    },
+    "dataList[id=57].content": {
+      "pl": "Oczy kapitan wpatrywały się prosto w mapę jeziora, przyczepioną do sufitu sypialni.",
+      "kr_sha256": "bbae3c39d2d27bffa7eceef73ab81e6f2f7618ff0364e06f52156c0ea4cac694",
+      "en_sha256": "ef1202591e075957b6ebb38819e527b83ca64baf301613171a9e427243572d0b"
+    },
+    "dataList[id=58].content": {
+      "pl": "Nawet nie drgnęła.",
+      "kr_sha256": "bee131dc250cbc7716a61dc66eb32eb8ea7b51ef3793e0bfe021824daec8a5e5",
+      "en_sha256": "c8981fb32f7906f23b5b32f0b4bc46e11eecf33ad59fea14476195face108b06"
+    },
+    "dataList[id=59].content": {
+      "pl": "Patrzyłam na to, a potem, zataczając się, otworzyłam drzwi i wyszłam z kajuty.",
+      "kr_sha256": "f2c0cd27f6361564d03094d1b25f764694e70b34b936d92464e20e1c83881024",
+      "en_sha256": "9cf35f1b15f69e2c8cd9adb20946d41598b56ea55561b8fde44cb25c5c3c1395"
+    },
+    "dataList[id=5].content": {
+      "pl": "Bo trzeba zapomnieć.",
+      "kr_sha256": "ad4cf5a8bbb85b0a4e1b4663a93add05566cd0f93cd36d2dcf33674eb0c68695",
+      "en_sha256": "7e5c4f3c5b83c81525574fd357950b9453b920b25eba89956988c0fdc3e19180"
+    },
+    "dataList[id=60].content": {
+      "pl": "Nie mogłam inaczej.",
+      "kr_sha256": "134e95dc739d348d7583e30e663214a179fe65f4ca1a8cdfcf178f319b6ae527",
+      "en_sha256": "6f8d64894d302e2bd3e291d3bc9d76925a5fe7d1f848f587786e096afb821027"
+    },
+    "dataList[id=61].content": {
+      "pl": "Byłaś w kajucie kapitan?",
+      "kr_sha256": "a1e27929ab50197b03b62ca6732f32908cc3ebf4e12f42020fdf4fcc6849e4ea",
+      "en_sha256": "8157c2f7d8a6dc9485c0ce7817b86524c5ab09f1937a168fd6361b320c90622c"
+    },
+    "dataList[id=62].content": {
+      "pl": "Pa… panie Starbuck…",
+      "kr_sha256": "e7d0d9d72c7747fd1676573f9beb440b83a7062eb84ff2bbbc8bd432449d5096",
+      "en_sha256": "3a4ce23446baf65c33d2c0e037bc6c56f14cb353149626a2240dbe33a4e6d715"
+    },
+    "dataList[id=63].content": {
+      "pl": "Kapitan nawet przez sen ma oczy szeroko otwarte.",
+      "kr_sha256": "448df34258361edcdbd295aa560d16c5270047002b1b7f259bcfbfb042c0a160",
+      "en_sha256": "7d3619aeac08f0b33499f575bec63ac114b526365500b12205a74d106c61c59e"
+    },
+    "dataList[id=64].content": {
+      "pl": "Wypatruje tego Bladego Wieloryba, który jest gdzieś na jeziorze.",
+      "kr_sha256": "ea19a2071778d0c195fb92f9092d4c0ddf1293da206e32a18aaaff8b28b138f6",
+      "en_sha256": "539e84752fb21b260c63bd544c894fa29d63d0ff64f19a8037da1919ba4b67a7"
+    },
+    "dataList[id=65].content": {
+      "pl": "Kapitan nie śpi. Zawsze czuwa.",
+      "kr_sha256": "ea76582d159f019eaa3e00d419051b089dd6493ca4c3b06d18cf2a8af1fb7e25",
+      "en_sha256": "de64f2405988634227397cce95f76d937c14e6a5fe71d5519c7f4e70f7fd56e3"
+    },
+    "dataList[id=66].content": {
+      "pl": "Tak… tu wszystko było w garści kapitan.",
+      "kr_sha256": "af3614a42e3b92eeb45cae96e383e100eee3c62aae0e20502f43566ced5c0f16",
+      "en_sha256": "2d604aa98b0a41fe34b04ac49c8fba60694a5f342b3b5f7cd11fc45bda51dd6d"
+    },
+    "dataList[id=67].content": {
+      "pl": "Ściskała nas całych, a my oddychaliśmy tylko tyle, ile nam pozwoliła.",
+      "kr_sha256": "c48773f77d6d2f52318bd46d1af1afcff17ed93e4bfaeb97419563f776e59f3f",
+      "en_sha256": "7527342bb70f071660fe99552b81bf8e3a8d85746f2976476c6e3351556382ba"
+    },
+    "dataList[id=68].content": {
+      "pl": "Idź się położyć. Jak mówi pani kapitan, ten wieloryb jest już blisko.",
+      "kr_sha256": "53734fe7ebc3c2c75e5d5e60dc2894e1989b85c608184962a842c4e728336463",
+      "en_sha256": "4e697a1406fe3600fe48beb743627b6887248bafc91ce2d49eb9cf61b368ea61"
+    },
+    "dataList[id=69].content": {
+      "pl": "Panią kapitan czasem trudno zrozumieć i nieraz wolałbym, żeby spojrzała na coś inaczej, ale…",
+      "kr_sha256": "f2819aaab75552e5cea043a23a75d8c4fed3f538c3fadcc001344c4a28b1f114",
+      "en_sha256": "f92f82e9dbbd6157d48b8e925539c360878f11932f6676bb38093330f261167a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czyli dla ciebie… ja… jestem pogrzebana?",
+      "kr_sha256": "e2a80b5b2defd2cf775981f608945f9ffcae231a7fb6b4cb77e742bc61c73104",
+      "en_sha256": "66502abd2e6810cc8e185284ae10e6b05776d35c576a4141cc7ac492b95f27c3"
+    },
+    "dataList[id=70].content": {
+      "pl": "To już niedługo potrwa.",
+      "kr_sha256": "c3a43c1b757e7b592266dbae4c757e91b9438bc784f95939442d6dba433c877d",
+      "en_sha256": "16968ec8c0d5a51b731fbe4b145f82af32532552ef1d9663f3f6fda09d5a8827"
+    },
+    "dataList[id=71].content": {
+      "pl": "Niedługo będziemy wolni.",
+      "kr_sha256": "8b0237ffad883e7205fe78b952c3ab1653a1a4eb17c0b100b7f87d800c7ec566",
+      "en_sha256": "6a9afc15872e10f22891a5b9a5e185967ea5d207297e80c317fb201eb0d6a14a"
+    },
+    "dataList[id=72].content": {
+      "pl": "Jak złapiemy Bladego Wieloryba… i zejdziemy ze statku… to my…",
+      "kr_sha256": "c6013fc468276da5c58183860654b1e9c1f1fd431096223747884a5e2c103f76",
+      "en_sha256": "ba6d61a654ce9141d9fb987017a42eb9e845bad17cd6d57dac68585e0df400d2"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ja…",
+      "kr_sha256": "9a12b830c2e7b71fae9e96f902689bd6a3c133128e36f8b9c867f88a50a2a7cd",
+      "en_sha256": "fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd"
+    },
+    "dataList[id=8].content": {
+      "pl": "Chcę zobaczyć. Zachód słońca.",
+      "kr_sha256": "662e8b127c8ec6aa49433140dd72fe9d862277ab565bb2aaaaf414a765a48ee8",
+      "en_sha256": "89f1749289c01a3ebf5cb51abd09fdb01261b3cc9f4438d6c83dfd65eae6da63"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ta myśl. Trzyma mnie. Oddycham. Rzucam harpun.",
+      "kr_sha256": "27c48dd317fd72873573e411c5ec33eb6879a2ce41da9d2e88820c2ce420b3a6",
+      "en_sha256": "b48d9d2ca68b34c7a03dc3c0734ad4fd23521010687607c33bed0e160e5d7591"
+    }
+  }
+}

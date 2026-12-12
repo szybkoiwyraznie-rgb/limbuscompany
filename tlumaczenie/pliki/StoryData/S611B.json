@@ -1,0 +1,639 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=100].content": {
+      "pl": "Ludzie bardziej godni zaufania i wierni niż ktokolwiek?",
+      "kr_sha256": "ee9b667d4bbfe756208260182ada50c3b38beedbbc62ed64deeeb95b3d481473",
+      "en_sha256": "810eec1fe4444001716159f02d2692ba21982e71082484bd43f2ce21325c62d4"
+    },
+    "dataList[id=101].content": {
+      "pl": "…to Fikserzy rodów!",
+      "kr_sha256": "06d40aae965c8273bc02341f9e0f4f4e14b6d14d75b02c17ca17d62d37947491",
+      "en_sha256": "03b97c4d617c8a2b25b5c3a6ae0d4b521b5cbd22a70730692d5b5af2632035dd"
+    },
+    "dataList[id=102].content": {
+      "pl": "…Ha. Teraz wszystko jasne. Dzięki wam za piękne podsumowanie, serio.",
+      "kr_sha256": "667d80d8a3d993e154c77e2ade9b199df3e253f961d69072e42f1241d89bc2f0",
+      "en_sha256": "2cbb87bcfe44272540f270e890ddb879c3abcf657b9889886099975264ddd1e3"
+    },
+    "dataList[id=103].content": {
+      "pl": "<Dobrze, że tym razem nie tylko ja nic nie wiem.>",
+      "kr_sha256": "d0020d938d23be8c57806b58b9c54243765c8e32d78641447bcf0b2284ac329d",
+      "en_sha256": "1c71300c20f98e124fd0d2451fd5614e4c54455c522c102258dad3de3dab6101"
+    },
+    "dataList[id=104].content": {
+      "pl": "Ale proszę, są tu tacy, którzy od razu wiedzą, kim są Butlerzy. To dość mało znane pojęcie i wielu ludzi w ogóle nie słyszało o Butlerach.",
+      "kr_sha256": "519bfe22f52cc54db1c82733f0abda7a7abc5f0d26c4807a04fc3111a7b5a78f",
+      "en_sha256": "c04c0017b9053cd0903cc05f4b63b5845490ad11332bd68a1ae80627a8d37384"
+    },
+    "dataList[id=105].content": {
+      "pl": "Hm~ Skoro trzymają ich tylko w bogatych domach, to zwykły człowiek raczej o nich nie wie.",
+      "kr_sha256": "6ed7948443b1ab160f125db53cc9b6cf79ce89c3d0cb0f280eea25732ec2ad82",
+      "en_sha256": "9c2c17b16494b4273be1f2d7326254c4fcf54b3728e22660088d4299f3e4b6c9"
+    },
+    "dataList[id=106].content": {
+      "pl": "…Chyba że jest w takim położeniu, że musi się najmować do bogatych domów.",
+      "kr_sha256": "c5c5101ac928700414f95ef4975e8ca4d74821dc33857fc0ced8230374bd82f8",
+      "en_sha256": "d3f43b07fcc390766193416a531eff8d8b5adb65754dbda22682a1f2dc751e57"
+    },
+    "dataList[id=107].content": {
+      "pl": "No, jest wśród nas ktoś, kto… bardzo… lubi Fikserów.",
+      "kr_sha256": "9ef4a29b3ff922feb1f8ccbc15b07c8c6ba6fb8e5ca97c656d313da1e8f18001",
+      "en_sha256": "dc3cf106e08ae5fa100be261c174ce768f83bedf1c092ac5e6df6b7237bca6e5"
+    },
+    "dataList[id=108].content": {
+      "pl": "Ach tak. Nasz Heathcliff ma takich bystrych przyjaciół!",
+      "kr_sha256": "2c215d144884fa87fd3266c345b87aeaba1f290b910fbbe7562c023991f60bf8",
+      "en_sha256": "3af841d567612232dcce102c28bed609313b47bf040412b94eb33ebcc75a287f"
+    },
+    "dataList[id=109].content": {
+      "pl": "Waćpanno Nelly…!",
+      "kr_sha256": "292f61eb5a455ab857e93d79a74bb914969e3419872b2cb399afb5a8c55ea0dc",
+      "en_sha256": "7f89e4f50d446a116045de14190c1daddb65fa168f9f8475c037e0de4c7390db"
+    },
+    "dataList[id=10].content": {
+      "pl": "I wreszcie pan Heathcliff, wymieniony w testamencie.",
+      "kr_sha256": "2ab7950d285fff4a91c3f88ca3de4077c1bcefed88d3396b44f3afdf7ec0bacd",
+      "en_sha256": "1a038fbf46f40e3a82a30686b58fff86efaccc765b9e9e0825c60f0a969b7840"
+    },
+    "dataList[id=110].content": {
+      "pl": "Gdy wrócę do autobusu, zdobędę wreszcie figurkę Butlera, z której zakupu już zrezygnowałam, i postawię ją na samym przedzie półki…!",
+      "kr_sha256": "0e26a35ca2fc8a50fb5c45588216fb9e9069adb1e1de37ae73ee7e46ca2835b9",
+      "en_sha256": "df5de5fc8f7fcb10f02fc55f2d77eed80eecc3256bfe9d209f6edc827f87eec2"
+    },
+    "dataList[id=111].content": {
+      "pl": "Oczy Don Quixote, która zapewne od dawna czuła, że nikt nie docenia jej wiedzy o Fikserach, dosłownie falowały ze wzruszenia.",
+      "kr_sha256": "9ba46f764d6f83fe479184becddae5c105462338856b85056d27f7422dce1220",
+      "en_sha256": "19af2e3e602d8f77f554565bcb506e8aa6880e067e7a36a789f87068cede218e"
+    },
+    "dataList[id=112].content": {
+      "pl": "Otóż Butlerzy to Fikserzy nieco inni od zwykłych.",
+      "kr_sha256": "ccd3f36ed0fe52ffe687100396cef320856b0af3ab2f61e986fee8b70239d574",
+      "en_sha256": "2c528affe42bd53ad90665016cd2912108a70ef893e9ffa4422f25a7e2537ec0"
+    },
+    "dataList[id=113].content": {
+      "pl": "Zwykle! Fikser należy do Stowarzyszenia lub biura i za każdym razem przyjmuje inne zlecenie, lecz z nimi jest inaczej!",
+      "kr_sha256": "8c9eb694a92664cf6e30b65322b89c8cee3752d3cfd174b791df90d8a726cea0",
+      "en_sha256": "cfada0c4d3cca742b9c831575ee5620dfea8fc02939a6d09d5a2183b291156c3"
+    },
+    "dataList[id=114].content": {
+      "pl": "Należą bowiem do rodu lub rezydencji i służą jako Fikserzy stale, przez długie lata! Rzecz jasna, jak inni Fikserzy, bywają też najmowani na służbę u jednej osoby!",
+      "kr_sha256": "509f33ccd92c41c1f53aeebedcc3fec59aa25c08e0d0cd856acb3b2d282e4d1f",
+      "en_sha256": "f7205447b2708376eca229531710b4928705df2d953ee6878adb06306d4152b8"
+    },
+    "dataList[id=115].content": {
+      "pl": "I zajmują się wieloma rzeczami naraz: prowadzeniem domu, walką, a nawet opieką.",
+      "kr_sha256": "cac2e78cfd5166d58624595a3607e258d54c85dfedfc67f41c6ee59c3cdf272c",
+      "en_sha256": "3da81ebe365fa41b503807302bbe9e0afe0f36bfa50d49e96b56ffa9468f2104"
+    },
+    "dataList[id=116].content": {
+      "pl": "To bardzo, bardzo trudny i rzadki zawód Fiksera, potrzeba w nim wszelakich talentów~",
+      "kr_sha256": "f1a3e21ae0e3346ef570b85d93f9089ae077f1264a2f8839c53f8d2673a51ef4",
+      "en_sha256": "174a05638ae200beb53b93b2ffe63123ec2fa7f0e347d023b54acb2698b8751d"
+    },
+    "dataList[id=117].content": {
+      "pl": "Wszelako słyszałam, że zatrudnienie Butlera jest niezwykle… niebotycznie… kosztowne.",
+      "kr_sha256": "57a6564b738465f29f69a04ef6c84ef393057030519def352d11daa754c1ba86",
+      "en_sha256": "cec828c5f24bb40b4f8ac24b27e2cfe2524de3082a021e8e771fb51cb010a61f"
+    },
+    "dataList[id=118].content": {
+      "pl": "Zgadza się. Pracy jest mnóstwo, ale przy każdym przedłużeniu kontraktu dostaje się niebotyczne wynagrodzenie, a do tego stałe świadczenia, na przykład emeryturę.",
+      "kr_sha256": "fa8fac497def4abb264afe56f3c2f48464c3b13e474fa8a05c8d086ea1d568a4",
+      "en_sha256": "bd804aa8a9482d918f3ba11a5c73c63609d126d015071549933d411fc6b7c808"
+    },
+    "dataList[id=119].content": {
+      "pl": "Zdarza się nawet, że renomowani Fikserzy odchodzą ze Stowarzyszenia i zostają Butlerami.",
+      "kr_sha256": "0d4090c2ac4b45ea04b5030b6f7366552c23608c32d0fa7b825746378aa85e74",
+      "en_sha256": "a234a150f18a2558d7d3501f9749c3c16035a9a89ddaac22327fbc9fcffd13db"
+    },
+    "dataList[id=11].content": {
+      "pl": "Skoro wszyscy zebrali się w jednym miejscu, warunki rozpoczęcia wykonania testamentu zostały spełnione.",
+      "kr_sha256": "0f16518257706484c92f9435c31ec220bcf772505953aa03741767eee25679be",
+      "en_sha256": "64bee92d4338457448e905dc648edc51e3fae54cda7f3bc3c652cda27da20a5b"
+    },
+    "dataList[id=120].content": {
+      "pl": "Służyłam jako Butler w rodzie panienki Catherine, a kiedy wyszła za panicza Lintona, połączyliśmy się z Butlerami Rodu Edgarów, ale…",
+      "kr_sha256": "a5460fc2e43e699b7cb6d41c9bd72292c58f7f01a966140d75101dc3a44ba021",
+      "en_sha256": "bf65626ed3d92eafaf4d24f7722ce2f6bec996c3dfcb44163f07f3c5ac562aa9"
+    },
+    "dataList[id=121].content": {
+      "pl": "…w drodze bardzo “pokojowych” negocjacji to ja zostałam Chief Butler, czyli kimś w rodzaju dowódcy Butlerów.",
+      "kr_sha256": "79dcfbe8cbf88025a4d35d1c1f99f999b89ce898515abe42793ac7bf70e09d14",
+      "en_sha256": "4cd2e554b972a8f864eb203517251327c377ef852837dc8c1449d36e3e72eaf5"
+    },
+    "dataList[id=122].content": {
+      "pl": "Rozumiem… Już po samym opisie widać, jak bardzo to było pokojowe…",
+      "kr_sha256": "c9c750183d61c78155de041568200cfa23cbe249b697f7c94b39cee7ca07073c",
+      "en_sha256": "68b47c1cac792700c62e61756305db26e5bde6f213826b28296e0a8cdf27ea7c"
+    },
+    "dataList[id=123].content": {
+      "pl": "Ooo… Pomyśleć, że i mości Heathcliff był kiedyś malutki, w głowie się nie mieści… Jakim był dzieckiem?",
+      "kr_sha256": "032ee14deac21b8e3e8d56477152dfe2f1ff6a0564cbb84eff4b42a194e6e4a5",
+      "en_sha256": "da6c557f81ad329f50ebe26f8a56f557bff631b161c4079b26cbe20a61151d00"
+    },
+    "dataList[id=124].content": {
+      "pl": "Hm… Można powiedzieć, że to w dużej mierze dzięki temu złotemu dziecku zostałam Chief Butler.",
+      "kr_sha256": "2980ea565574679f81b0a69ff0982d412f096e0d2bc4b7faea5501d4e4a0a1c1",
+      "en_sha256": "35017a4598676a19b11b08cf411f37d4854e0f5bf617cce486b678686349ec29"
+    },
+    "dataList[id=125].content": {
+      "pl": "Taki był kochany~",
+      "kr_sha256": "40de74b6b71407ce64d7d0484bd7fee0d12a1f9464af7d33a985c4682f6a0291",
+      "en_sha256": "15a9765d7f2a73def6a48190171235e9d7f53c2d18e17a97b8bdc365292e0c30"
+    },
+    "dataList[id=126].content": {
+      "pl": "Yyyhm… Kochany… Ach tak…",
+      "kr_sha256": "f4e133ac139a06e11dc722b4a49b68efa7985a0dda2171641e377970fd3c9d75",
+      "en_sha256": "7e0e448944c36ada3ab2a5dd046776fbd1b2f80c021c9f60ed6ca43ab8eb72a3"
+    },
+    "dataList[id=12].content": {
+      "pl": "Przystępujemy zatem do wykonania testamentu zleceniodawczyni, pani Catherine.",
+      "kr_sha256": "50c6a33c6cb802299bd619b36ed0beb29e1ae243c86c60a347d46d646a53431c",
+      "en_sha256": "40a828f093c5a4e61173814ca1e08a75239c7607ef682cd54ef3142c8288ad66"
+    },
+    "dataList[id=13].content": {
+      "pl": "Zgodnie z życzeniem zmarłej podczas uroczystości pogrzebowej pani Catherine odczytamy testament w należącej do niej rezydencji, a następnie…",
+      "kr_sha256": "f3e2f881a7442f2db25aff0d1d26a752f66567c263ca94ad124d284232f15aff",
+      "en_sha256": "b15a25fe4493f210b1b3c638c5912ef0da277815da57cb1f1a42057caa40f4b4"
+    },
+    "dataList[id=14].content": {
+      "pl": "Chwila.",
+      "kr_sha256": "3b5f1b185645354a54a8e9e44ebf27f355ca051abd37b57215465d3e3a49e6e4",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ty… przestań kłapać dziobem i zamknij się na moment.",
+      "kr_sha256": "724c6b1f1195edcfb42c48ee58315330ad500986b974f90edc7b40a2502aa1fc",
+      "en_sha256": "d9250ba6de5875f3ae7a321e121e50d6588bac96dc6a7f36e35a4f4eb3921079"
+    },
+    "dataList[id=16].content": {
+      "pl": "Czyj to pogrzeb?",
+      "kr_sha256": "b9648bf027dd0976598485e28ae20e2cd287be7d5c069ec36a53363ecd16cee7",
+      "en_sha256": "150caca137a65ca7f714c697a97621c93c4165ddba33e67f77306cac89e27fb5"
+    },
+    "dataList[id=17].content": {
+      "pl": "I…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=18].content": {
+      "pl": "Kto… jest czyim mężem?",
+      "kr_sha256": "bbad220768404ecd69dc47a73dae29eebe2fd8178f155fa1da635a4492d45fc9",
+      "en_sha256": "5e420d011f11fe655fa8e1d73275d46de9d0f5736a38153ebebb4f509e83085c"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ten cały Linton po raz pierwszy wstał z miejsca.",
+      "kr_sha256": "73cb7902d87e7a91cde4c459c65b5be3ff79c7cc4677fa01fd34ebd1312923e7",
+      "en_sha256": "0950e93ea7c49c84e509a6ab5941d1af804741b9dd0b513adc5a340e7a0c939a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Linton spojrzał na Heathcliffa przekrwionymi oczami.",
+      "kr_sha256": "f9c6598641ddb362eb799e9fc7c071044db613e06fd70bf93e9f884aa33273d0",
+      "en_sha256": "35703783b36bef25e82d44e358ff61fc9132e286cf8580ef8003283e0dac7d67"
+    },
+    "dataList[id=20].content": {
+      "pl": "Po tym, jak bez słowa stąd zniknąłeś…",
+      "kr_sha256": "db5121c9a50ddebc346c6910c5bb76f4f866dd6cdc949b1bf1890aa7ddced01b",
+      "en_sha256": "948f97cd43a5f8ea15045917846e5a05a0afb48e1c074443b3156cc5717ad03d"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Catherine od razu przyszła do mnie.",
+      "kr_sha256": "cced0462e29e43c8c88c73093d9704dbb9e417fbcc57f6a30aa78a103fef6313",
+      "en_sha256": "1d4bfe02ac9a0bdd6a4c79a4648156b605c4469ed386d4cdde57035f7677e2dd"
+    },
+    "dataList[id=22].content": {
+      "pl": "Byliśmy małżeństwem. Każdy dzień był szczęśliwy i pełny. Aż do ostatniego, w którym wydała ostatnie tchnienie…",
+      "kr_sha256": "8c3131d46a368969a47ee30ce0aea1f89462d663462fb8b3c8baa2722364ceaf",
+      "en_sha256": "a3e574c7633d91b0a8f65e9121e095fab58a4ae71093cbda6109e2119b3e344b"
+    },
+    "dataList[id=23].content": {
+      "pl": "Gówno prawda.",
+      "kr_sha256": "0107af84f3da0e9cdc2eda199553d5f5ddd401ab16c1578ce8d2dd5fffa6cb89",
+      "en_sha256": "ae3be4eeb2392d2ab877a042fc712e6bb951332f9f1178c6e6af2885b8c5a1ac"
+    },
+    "dataList[id=24].content": {
+      "pl": "Od chwili, gdy postawiłem nogę w tej rezydencji…",
+      "kr_sha256": "86caf23c1ab02494c039a11e260449ce8c0d7d48479c33714db2fa3f6e266c1e",
+      "en_sha256": "6041aa2ec1df256b414bcfc1ae7dcbe555bd00002613b604190287a868eb7b96"
+    },
+    "dataList[id=25].content": {
+      "pl": "…słyszałem, jak Catherine mnie woła. Czułem, że ona tu jest. Więc co ty za bzdury wygadujesz?",
+      "kr_sha256": "b94daf8e65f6c85fc6eb71b872790a3e6861f44b74baf22029254b0f6ae92a8c",
+      "en_sha256": "56d17a2fd11f0472f00de38e51c1831466367b11a6fb9d92fb24aece09927203"
+    },
+    "dataList[id=26].content": {
+      "pl": "Te sukinsyny na pewno wszystko ukartowały. Inaczej nie byłoby…",
+      "kr_sha256": "96081f6b03f86286b1dfe41ced54e6ad14333122b4b2b7b8d9ef909f354f6e40",
+      "en_sha256": "f0736897f49b6def41d38200420f0d5a685fea192a29f22e8a7fa16cd0176857"
+    },
+    "dataList[id=27].content": {
+      "pl": "Heathcliff, któremu z trudem przychodziło sklecić zdanie, na chwilę wstrzymał oddech.",
+      "kr_sha256": "bdcfa5fbde0d0d7e3a5bc866d6b484599ea99f0a243860075cc8f44919f3519d",
+      "en_sha256": "6f5aef00a41de2edbf291cf93a405b1d090a0954228031bb392a6e1f1f63e0d7"
+    },
+    "dataList[id=28].content": {
+      "pl": "…To nie może się tak skończyć.",
+      "kr_sha256": "cc7230aee50fa9ee0261a15aa60c35d2c54363fad6fd72f76483766c808d757f",
+      "en_sha256": "4a4da5012311228a3847b43396e64ccaebc78a39fef6c836166de6f8c6354bfe"
+    },
+    "dataList[id=29].content": {
+      "pl": "Połóżcie przede mną chociaż jej trupa. Wtedy może udam, że wierzę!",
+      "kr_sha256": "f501453cd4f4fb0721b0d23e8bb95212d4cd372b365c19d4a3e7a991a2bad4e9",
+      "en_sha256": "7201f054a5440e4cf30c7c7f37ea204f57a5d8b3be836b499acbbd4412f25a1b"
+    },
+    "dataList[id=2].content": {
+      "pl": "Sam to powiedziałeś… Jak myślisz, czemu my, którym wstrętny jest nawet widok własnych twarzy, zebraliśmy się tu wszyscy?",
+      "kr_sha256": "2655ebe56aaca4b3677bead76a5181375cd5f3e27b8eaf032d75906feb3edfbd",
+      "en_sha256": "40623f7e3fc1854c7af16b68cabe691d6bbed7e639b0fb921004a54c91e7c3e4"
+    },
+    "dataList[id=30].content": {
+      "pl": "Żałosny widok. Zamiast okazać zmarłej choć odrobinę szacunku i ją opłakiwać… Khe, khe.",
+      "kr_sha256": "ef9c46c5132ec8830251602968810aeecba0741a8a7e93a151fc67f54d9df9ae",
+      "en_sha256": "9dd855974a6b740286d3e6d183de2118e6d2f2d606478230b563650679ab528f"
+    },
+    "dataList[id=31].content": {
+      "pl": "Heathcliff, rozumiem, co czujesz, więc uspokój się i usiądź…",
+      "kr_sha256": "c372fc819bb53e7285557c5478e59dd30b375650348f0ce36946dc8a12f0708c",
+      "en_sha256": "96fa01b9b7739f87bf8bdb68bc736714f2957fbcfb7c4b03f564d6606fa31d5f"
+    },
+    "dataList[id=32].content": {
+      "pl": "Puść. Kto niby zdecydował, że ona nie żyje? Dopóki nie zobaczę Cathy…",
+      "kr_sha256": "44dad0a3f1e10fd8647552bce542e79cdc45a4e907c3d2003307fdc089c8f2a9",
+      "en_sha256": "3cf5675a894ac10b05e3f5b8e0bd23f686da9830eec3a1fdf1da013e11901fec"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ostrzegam. W razie dalszego utrudniania wykonania testamentu będziemy zmuszeni przeprowadzić je nawet z użyciem siły.",
+      "kr_sha256": "6d3a1c343cb372d4ec64a144ea634329cc138d7e5292ead96ee2a28b2f6e8a87",
+      "en_sha256": "e5d099ee2a47b0afbeef4ea6a8867de0fdd3e3026c0251d2b9e4a39ef115d24d"
+    },
+    "dataList[id=34].content": {
+      "pl": "Zamknij się! Nic nie wiesz, gnoju, to nie kłap dziobem!",
+      "kr_sha256": "f5fadf7c83faab5f4fdb10fc950d9cc29e6f116ab9297c11960b33e99187e79f",
+      "en_sha256": "65dddae940576bf6ee3979503cda60b05915030e2c097dc5ec4db6c11603bb12"
+    },
+    "dataList[id=35].content": {
+      "pl": "Heathcliff, rozpaczliwie niezdolny zapanować nad emocjami, dyszał ciężko, jakby nie zamierzał darować nikomu, kto go tknie.",
+      "kr_sha256": "07a618be8db5f0141253cf05e986e30b4eaa5f0b5083df52d9808685022a2c7f",
+      "en_sha256": "20a6dbf9049a34d5b6bca6265326050fd0c9473ee877bf05d7e76cb89353c85d"
+    },
+    "dataList[id=36].content": {
+      "pl": "Nie dało się nawet rozróżnić, czy to smutek, czy gniew, nad którym nie panuje.",
+      "kr_sha256": "e4be8ee4497aaf743ec7f761d9502b1615291584e65c264de0a9055a2eba9a30",
+      "en_sha256": "c018b7f237bf168fab39dd1d9a874293838d0e2f532531f6216febc4dc1b86a7"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ha! Ha! Heathcliff, to ty sobie popatrz w lustro, co? Wyglądasz żałośnie.",
+      "kr_sha256": "9bab284e17145b6b6b6cfb49aad7466db939181a361ff3d9e6a1926df82d7d84",
+      "en_sha256": "db8aa9cf7da23d5a71da384281714d9c6a74694977930dfdce0be05a07c42912"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jak się ktoś urodził zepsuty, to choćby nie wiem jakie łachy na siebie wciągnął, i tak w końcu wyjdzie, kim jest!",
+      "kr_sha256": "98a253f6a55748c319629368882952d26e7f1f817275623cfdbc4bc7b8083ce4",
+      "en_sha256": "441511cb0b4690f02fe03e919c52f9598b726caba036f7066c78e1e74b185daf"
+    },
+    "dataList[id=39].content": {
+      "pl": "A trupa Catherine zobaczysz zaraz, czy chcesz, czy nie, tak każe ceremoniał pogrzebowy, więc nie poganiaj. Ja też muszę na własne oczy zobaczyć, jak spokojnie sobie spoczywa, kiedy mnie doprowadziła do takiego stanu!",
+      "kr_sha256": "3e01e492b43c01ddd0825f5dec0b4b2e5d29c70da3584e992e3316b358102f8d",
+      "en_sha256": "b587505754956dbcc6c0842002ee5dd22d05bb71da656a5ab85c6acb64aea080"
+    },
+    "dataList[id=3].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=40].content": {
+      "pl": "Panie Hindley, panie Heathcliff. Nakazujemy obu panom natychmiast zająć miejsca. To ostatnie ostrzeżenie.",
+      "kr_sha256": "68c756b9bc0dcf5e3a40282232c149b3b0017e9017fed8a7d44e9f27c8b3a1d2",
+      "en_sha256": "99dfc97f6576ffc220741a609bc2dd54b4b9f5d6280c4235a8a3f85585c5e182"
+    },
+    "dataList[id=41].content": {
+      "pl": "Mości Kierowniku! Cóż nam czynić…! Fikserzy Stowarzyszenia Öufi, gdy umowa nie zostaje dotrzymana, mogą w razie potrzeby nawet wykonać egzekucję!",
+      "kr_sha256": "b187c0e210951e608546cf25599a4a8566c9ed957b62c73df7da944cfed089d6",
+      "en_sha256": "b5a6d35529600709d019d20c4a042bb60172604b29ff8cbc229a47a50e673c40"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nie chcę, by mości Heathcliffa stracono, ale nie chcę też walczyć z szanownymi Fikserami Öufi…",
+      "kr_sha256": "44b2edea786200e9bc97dcd997b972733a7e28dc0d57d67060a19dda0c844af2",
+      "en_sha256": "7df12c8033c99323e1e074a042b82c676974d6154543c40bcf884b25fcb92b3e"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ja też nie. Nie ma potrzeby wdawać się w niepotrzebną walkę… tylko że.",
+      "kr_sha256": "4c11e522015379325e15a5d65d257a5082fba8fcb946347e01912a741ceda7c0",
+      "en_sha256": "8cce55ffdc61741848727855efe319d1c3a2788538950b7bf9fcd9317351ec92"
+    },
+    "dataList[id=44].content": {
+      "pl": "<Chyba nic do niego nie dociera…>",
+      "kr_sha256": "34b989a6d2899134bed7479ec5a75d73eabe00229e86c4883ec71003b8699028",
+      "en_sha256": "caeb0405a5d1d6c1b157eeb85f36d2347a8886b9bb3607702f693dc0bc816a94"
+    },
+    "dataList[id=45].content": {
+      "pl": "Czy jest w ogóle ktoś, kto zdołałby powstrzymać Heathcliffa w takim stanie?",
+      "kr_sha256": "f24b20207d1c3bd8bb66d5da1e3b1f4a0be5dc4e931e1954cff345d5f06623da",
+      "en_sha256": "ca7118a5375cb0b99af7cfe340b1b6a1ca9a7dd30b4e22e2758136c580051a59"
+    },
+    "dataList[id=46].content": {
+      "pl": "Na tym kończymy ostrzeżenia.",
+      "kr_sha256": "2bd03da8a716f54d75a35ebf23affed0efba68af48495f47bde55224fa5fab0c",
+      "en_sha256": "0b5d99ab8a11a7bbbcd3f04c9b0939fce8968841132455b7790194b621f92748"
+    },
+    "dataList[id=47].content": {
+      "pl": "Kgh… khaa…",
+      "kr_sha256": "59bbcb31fc9ca49e8bffd24cc48e985f7abed0be8e36808816799b1977f7e85d",
+      "en_sha256": "c8deed2bb3702455e31c20cb6a06e36d131be3f5e28e9811242c169a46f8216f"
+    },
+    "dataList[id=48].content": {
+      "pl": "Nie mogliśmy nic zrobić. Fikserzy Stowarzyszenia Öufi zamachnęli się na Heathcliffa bronią… a on z krzykiem runął na kolana.",
+      "kr_sha256": "a0f69f1b441f2d2d060e1d5adfd684e3882071b3d876fbd9e42a6c7107ccb5d8",
+      "en_sha256": "eaad405185867a3c8925509c7171d255bf4218525598035ba47c04ded3d089a5"
+    },
+    "dataList[id=49].content": {
+      "pl": "…Sęk.",
+      "kr_sha256": "b6f5537609f8e209ae1c6b569591a207c1026eb92037396e77c7523890e196a8",
+      "en_sha256": "293e7b666e679f3fce40ce224d491dc922969819e116724d2616f572b2e61a24"
+    },
+    "dataList[id=4].content": {
+      "pl": "Co ty… bredzisz…",
+      "kr_sha256": "fe9911d8a1adca5a6611c3dc5cc11e67d33ffc59cbd15edd85c42532a221a2da",
+      "en_sha256": "2b33b0c3d208817b8e816fa2d4c49b56f5a8e611a3d49d86167d54b1190a68cd"
+    },
+    "dataList[id=50].content": {
+      "pl": "Proszę mówić.",
+      "kr_sha256": "b57ee387cefb7330bbc0dd434780cbce65003755227972187ef400e620b4be94",
+      "en_sha256": "a1deaec26070f36112008ffdbf26f43fd703a44567309cc17661ec0622cfc0a7"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie Sang. Sęk.",
+      "kr_sha256": "5e6c9070558addcb668205347a503fcedc52bc9139ec95b77891335d4ea23793",
+      "en_sha256": "5ef12359d73fca15aa2fee3ec9c571640dff0a433cab80a7adfc84f1d6770ff5"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Mimo to proszę mówić.",
+      "kr_sha256": "7a198951921f56db7242d2181753cae537ce4a5a9fe536840211527ef60abad0",
+      "en_sha256": "f9b8a9fe7579eeb07ba64bca84381df5dacd66ef03970191e868ffa9703ceeb9"
+    },
+    "dataList[id=53].content": {
+      "pl": "Sęk w tym, że coś tu śmierdzi. Wy, stać.",
+      "kr_sha256": "666d59a52582c6ba3517a63b89dab1bebe0d3eb35ec429b8250376339975abbf",
+      "en_sha256": "bacb8b3b79cc431ce9b71a06242b201ab8dd53caf03e24320391bd537cf8ead5"
+    },
+    "dataList[id=54].content": {
+      "pl": "Czy ma pani coś do powiedzenia w imieniu tego człowieka?",
+      "kr_sha256": "461ecbae71108a2eba307b87dcd0f22a797bf4da26444984ca45f1fa8fb68b48",
+      "en_sha256": "2b7be3a6966ec6b5c74a60bc76b4ffbb0319522fa03e6c76473d3fd03d3b505f"
+    },
+    "dataList[id=55].content": {
+      "pl": "…tak by właśnie powiedziała, ale zmieniła zdanie i uznała, że lepiej siedzieć cicho. Ha, ha… Prawda?",
+      "kr_sha256": "0c81426a0ed7e4c56a12e76a35f6047e5e47fefc3a7523bb2f02909fef1a81d1",
+      "en_sha256": "febd3f6ca8fe6993b473744ec91b7d83105b9299d86baac19363e983e4ed910b"
+    },
+    "dataList[id=56].content": {
+      "pl": "Hę? Co ty wyprawiasz, R.J.?",
+      "kr_sha256": "ca76685d5813c7762773451c0b457744c04d8e5af02e4dd9a995e0669dac831d",
+      "en_sha256": "e03734075e71462d29bcc8a309b2ae9315aba94ce7699228a2ad77605b99bd9f"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ryōshū. Rozumiem, że masz prawo się wściec, kiedy na twoich oczach ktoś tak tłucze innego Grzesznika. Ale…",
+      "kr_sha256": "4dd33915e35144996eb4b902deb6bf0c10d84eb08f183cf2ca14fd6a1175cae7",
+      "en_sha256": "31fc586e23c9ac6d770e04e97b7bdf42a56fd18c9352297d21ac9a0b88ace481"
+    },
+    "dataList[id=58].content": {
+      "pl": "…jak jeszcze ty się w to włączysz, to sprawa wymknie się spod kontroli…",
+      "kr_sha256": "d94edae92fa3ec1018b21e6b05b9bc0a28fd4f6ae069229456bccb68b7e56fcb",
+      "en_sha256": "27ee927e0e2e2e6f1a7f4dc996d5835613ff11340773ca17d74e77acc20c54e4"
+    },
+    "dataList[id=59].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=5].content": {
+      "pl": "A zatem.",
+      "kr_sha256": "07d3528793c0f7cded5360d1973ec164105f430f1a38ebf00a1d385fa1e5d233",
+      "en_sha256": "ad679280d5d454098660f053af92ae712ffaa21e89eea6520a87039069b4976f"
+    },
+    "dataList[id=60].content": {
+      "pl": "<Ale żeby Ryōshū… aż tak przejmowała się Heathcliffem?>",
+      "kr_sha256": "9b636060e0991b43c4f0f740eb99f45ad0c3bd7a94c2a0fbce71818b518df554",
+      "en_sha256": "643d8d23b522b766d2cfc5f7547adfc937575b68557fa1d3d73d1a5551ab6372"
+    },
+    "dataList[id=61].content": {
+      "pl": "…B.K.",
+      "kr_sha256": "31a3c00ac81ae3eb019fd0af611fad15c8612f86c7a1b7ca8f1f0b754b26d2ea",
+      "en_sha256": "8687a868cc0dcce2beed7779af45f0e39da05cbc953d00881cbfbe9b8c171a8e"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ryōshū, jakby straciła zainteresowanie, tylko strzepnęła popiół z papierosa. Bez komentarza.",
+      "kr_sha256": "ed0f027baefae38f37b23459d900efa8e5d84b0b86f83453fb8236e74e59e6cb",
+      "en_sha256": "2413dc19d35f5fccad58efa4e1e5dd3d71ba31d243016b06d56dff8a44f4a20d"
+    },
+    "dataList[id=63].content": {
+      "pl": "Wy… sukinsyny…",
+      "kr_sha256": "e034b302a4c54e42de7f1a67a1a55f77fef81c221aa31590dd795ab388bd2330",
+      "en_sha256": "ae432dd58ad319a15b2e0ca939a1dc7a0378d3160fb431082c18bd477214e79b"
+    },
+    "dataList[id=64].content": {
+      "pl": "Dobra. Chodźcie wszyscy naraz.",
+      "kr_sha256": "657940dcdc8cf8c3fa89982eefeae13fe7d4b3d2cbea4d251186fd855814c1da",
+      "en_sha256": "ef01a9e519ddab49bfb9293e75ecf316a7bd819bd6d8af7928a22d09a41287bf"
+    },
+    "dataList[id=65].content": {
+      "pl": "Heathcliff, chwiejnie podnosząc się z pałką w ręku, wbił wściekły wzrok w stojących przed nim ludzi.",
+      "kr_sha256": "68bcde2234bf3b7496b9f8f1081a64b91fa1d824ba10ac8ed97e366a921bbd46",
+      "en_sha256": "ff7f08bb71564af8f7a51a5d7ad5753789b0d2e844372c4964df4e0be5572b31"
+    },
+    "dataList[id=66].content": {
+      "pl": "Pierwsza interwencja nie skłoniła pana do współpracy.",
+      "kr_sha256": "6c1313c46b63ab7d4c03fc8a6799aaacbe715021cd645edaf292798494eef64b",
+      "en_sha256": "c4cc2e2099d394a5915439351b92a36ab17b8fa8bfac2eccb1b9f8b3cd665dc3"
+    },
+    "dataList[id=67].content": {
+      "pl": "Jeśli w ciągu minuty nie odłoży pan broni, przejdziemy do kolejnego etapu procedury.",
+      "kr_sha256": "fc243acac34102cf1ef1467759f5b6b4ff652abfa5eda413a0d8ee6d73e404ca",
+      "en_sha256": "d0a495ab76153226a08709cfb1945dc3156275fa8b04f2b359c3eade50205845"
+    },
+    "dataList[id=68].content": {
+      "pl": "Gdzieś mam te wasze procedury… Jak mi jej nie pokażecie…",
+      "kr_sha256": "7d36c856a8ffb602993a7f4e0f4c329fd27466c6f15606203470213c67a7672e",
+      "en_sha256": "f5dd51443ef346436d2c9d6e20728897fd97e6cba02991297f3bfe1e4111e532"
+    },
+    "dataList[id=69].content": {
+      "pl": "…to zdechniecie tu razem ze mną.",
+      "kr_sha256": "76dfeef9fc254a2b850083f18af5e13ff67e46fc9866d1814d34f9d37c17b53c",
+      "en_sha256": "1c369de2bc5cab0cc9fd7e35fc3640ca56a0be845dd9b64bf7a2721fb73814c9"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ludzie, których nazywano Fikserami Öufi, a którzy dotąd nie odezwali się ani słowem, po raz pierwszy przemówili.",
+      "kr_sha256": "3deab72ab90538298bf9a3f621037842975e131aecbea6fc894431100a143d8f",
+      "en_sha256": "ad3f395d403889e5a8293a4504d18899ec42496c4b6985fe5aa1e35bd8d76131"
+    },
+    "dataList[id=70].content": {
+      "pl": "<Heathcliff!>",
+      "kr_sha256": "62b626d22ff215297b9bb45528098c66b0c3618c143cc6e3d85c5fd4b67e5aaa",
+      "en_sha256": "8c71fe7d6385b85a7cd1a0a37c3b8267741bb978015296ef1b205bf799d92078"
+    },
+    "dataList[id=71].content": {
+      "pl": "Zamknij się! Zegarowy Łbie. Co mnie teraz obchodzi firma i jej zasady? Nawet nie próbuj mnie powstrzymywać.",
+      "kr_sha256": "4d42ce48eb2e6653b4c9ec7ecc19a4a5976b2f239782913ec397a448d47914cf",
+      "en_sha256": "995fab6aa6a9b7ffc0f0cae7985cd79259afe2e2d6c6555bcacb03fed933c1e8"
+    },
+    "dataList[id=72].content": {
+      "pl": "<Ach…>",
+      "kr_sha256": "bb0dc21d7702fae55a86953f60b19b6403c1489ac9ccaf52173efe52b832706e",
+      "en_sha256": "85243a19e9169f453b0b4b060bb5bcc51775981ed5533baedd48972b8ea12072"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ja… nie potrafię nic powiedzieć. Kiedy się nagle dowiadujesz, że umarł ktoś drogi… człowiek nic nie widzi i nic nie słyszy…",
+      "kr_sha256": "dab43857b77bd6cbfb10a6a64a742a7ebe4a14998090566a7bb3a2081f6c83b0",
+      "en_sha256": "85ae765e4ee18388c427002d402065afd0c0736f146554f53872ed355b69cbe1"
+    },
+    "dataList[id=74].content": {
+      "pl": "Słuchaj, Heath. Wiem, że strasznie cię to wkurza i dusi. Ale jak tak dalej pójdzie, to my…",
+      "kr_sha256": "5567feb8dedf3a84263cfc94c20571bdbcad5520743b20581321707e2e615ad9",
+      "en_sha256": "3a7782b7691253258e591a013737024f9d15c51e0ef81021098e35e0b7d492aa"
+    },
+    "dataList[id=75].content": {
+      "pl": "Zamknij się! Wszyscy stulcie pyski i łapy przy sobie. Chyba że też chcecie oberwać…",
+      "kr_sha256": "1f8b978fdcdb19d1aa304581c5fe52265cfabed0d76ee59d1b352080b8ed1709",
+      "en_sha256": "eac8ca72d4389a04968fbab6d9055bd9db55447556d8e7b17ad374b5656c9414"
+    },
+    "dataList[id=76].content": {
+      "pl": "…Heathcliff, pora na małą drzemkę.",
+      "kr_sha256": "d5681527a1d3e1f703e6236462717d8f50a5aba89df03d17cbe9cb7c08a411cc",
+      "en_sha256": "bf032f59526c06fba326bba2524a3d0d703873663924a7fa4e298ef412ff6651"
+    },
+    "dataList[id=77].content": {
+      "pl": "Agh!",
+      "kr_sha256": "f1f55cb75918424a2cc9ca8cd86db5902b81fe9e0f6e5fb84f1090d6e003e048",
+      "en_sha256": "d895a9b0ef257a8ea18ff1dff17452fced8ab6131413b50e648198c770914d22"
+    },
+    "dataList[id=78].content": {
+      "pl": "Ojoj…",
+      "kr_sha256": "b942c4ad96ddc74ddf09586ab3de6ce39f19ecdf2e144abaa8610e264d721303",
+      "en_sha256": "0343560fc800e81fa3cac989d845c3c00a5fa3d58c32e8e2b332ed68792ac367"
+    },
+    "dataList[id=79].content": {
+      "pl": "C-czy ona właśnie gołymi rękami położyła Heathcliffa?",
+      "kr_sha256": "6c53f4461c78fa99a64b5d162bef26ffe4be69f229a3d2654f69773c0aafead4",
+      "en_sha256": "467e1e4bc8a8a20b86af78034be64b37de6929276cd7febf7e04e5fcafa501f8"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nadeszła umówiona godzina.",
+      "kr_sha256": "caaebf8b87b36acdbe446b652678d0bcf43f6fceafc362d0c1a23c3f24748a33",
+      "en_sha256": "10e53d29a2eb4f11daa88a1fc8cfb2e6c9b75f6baf5b6e681801448fbceeddaa"
+    },
+    "dataList[id=80].content": {
+      "pl": "I to jednym kuksańcem?",
+      "kr_sha256": "68f2e40e5209abe9333d073040a22a00387f8c9519fd6838c31fb684f873d516",
+      "en_sha256": "1955834fecd630834362ed1e05af67c983a195de0df77b13d75c90988a150bcf"
+    },
+    "dataList[id=81].content": {
+      "pl": "Oddech w normie. Wygląda na to, że precyzyjnym uderzeniem w punkt na potylicy pozbawiła go na chwilę przytomności.",
+      "kr_sha256": "ac86efd87714ee09c7a42d431e2963dabfdf98bd1d90c2ef9d9d8488ae03ff25",
+      "en_sha256": "bc530e770d5dd7f57332c9c44301c6b6716eed9c65f08ecbec1c0791e73d0a15"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ani jednego zbędnego ruchu… Wyćwiczony, rzekłbym. Zupełnie jak w naszym rodzie…",
+      "kr_sha256": "1c5063a2f8a9b96562eff8c7691a56f3bc639f7fa7d3b348bdb17a52024d4e6a",
+      "en_sha256": "13661c0dc21ebde00a2dbade75ad728c71a67adb7147a1e4419931a0695dcc36"
+    },
+    "dataList[id=83].content": {
+      "pl": "M-mości Heathcliff padł za jednym zamachem… bęc!",
+      "kr_sha256": "f6579d91fbd1142198f054f0e8a3918765af4592ca087b514c10b894387cab9d",
+      "en_sha256": "84c372f29e6ca67c2f0aa6dcd3a83044b0d7bec879b0546e071c63f10efefabe"
+    },
+    "dataList[id=84].content": {
+      "pl": "Prawdziwy Butler musi opanować przynajmniej taką technikę. Jak dziecko przez dwadzieścia godzin upiera się, że nie pójdzie spać, ktoś przecież musi je uśpić, prawda?",
+      "kr_sha256": "aad0c4b32e455c34041972db09129ff3ad04a16cef685ef3134aa98e3dba61e5",
+      "en_sha256": "f0536201df447375b2569f5e357878ffe293efd1d832a22b670412a9c5986f8f"
+    },
+    "dataList[id=85].content": {
+      "pl": "Ja… ja zasypiam, ledwie się położę! N-naprawdę!",
+      "kr_sha256": "2a294590f9c223979e1e5eb5da086365e5d59fc59863f9932fa2a1d31d8d16be",
+      "en_sha256": "a3d7f5116505f634557f3bf3b63c4c91886a53d10e63734c65e92e2168bfc9b6"
+    },
+    "dataList[id=86].content": {
+      "pl": "Choć nie z własnej woli, broń została odłożona i stwierdzamy, że nastąpiło… uspokojenie.",
+      "kr_sha256": "2340f26d5b852b0cae54d007ccec921f23a346f568a518ab218cdb6288a17ac7",
+      "en_sha256": "b47bd20ea52a5220567730ccc0d3dde5899886902c8495df956038a57c19f609"
+    },
+    "dataList[id=87].content": {
+      "pl": "Ogłaszamy dziesięciominutową przerwę na uspokojenie, po czym będziemy kontynuować.",
+      "kr_sha256": "14b3b5322a9404452d775c21bd207cab847c99de5e2dc517a04f46aaf33e2599",
+      "en_sha256": "0e215aea4fc2816de29a8fc098ad6ce772e73aebfd050a6b2b37d8d613179cad"
+    },
+    "dataList[id=88].content": {
+      "pl": "Eee… pani Nelly…?",
+      "kr_sha256": "c56d35a477b77e536a2359a673a8a264b4c24d6d73ba2bd22176e489fe8ec850",
+      "en_sha256": "43c99cbf7d604fb17f5c0a73eec6c0696fec39242d23608b0d5108f669c48bdb"
+    },
+    "dataList[id=89].content": {
+      "pl": "Pani Nelly! Proszę mówić po prostu Nelly~",
+      "kr_sha256": "c3429401288ae9054808bd9a1433696e85e2f566fc8952faab0d09657a8b2551",
+      "en_sha256": "d7d149b6a1dd88253c0fbe283bfada03ac454608e33d5bfb507d977a1b17416f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pan Hindley Earnshaw, krewny zmarłej pani Catherine.",
+      "kr_sha256": "b25b944298ecf9b8aed0641c1e7537e83d41a1ca296b30b312b6191af6b083d3",
+      "en_sha256": "be02ebe0415d0875db361ee859bf4374804366b3e781fdef574a8b82f7994ac2"
+    },
+    "dataList[id=90].content": {
+      "pl": "Ci ludzie ze służby, których przyprowadził ten… pan Linton… kiedyś pracowali w tej rezydencji, tak?",
+      "kr_sha256": "ce936fe99b795c9cf061194a65d83fcf1ee629599e31e533e3a9f25ef44b9be3",
+      "en_sha256": "9c70a7286a37a9d2858d7af6ba465ac75e93676efe0073aad38269d80f90b94d"
+    },
+    "dataList[id=91].content": {
+      "pl": "Zgadza się, zgadza. Jest wśród nich kilku Butlerów Earnshawów, którzy razem ze mną poszli za panienką Catherine. Choć oczywiście Butlerzy, którymi rozporządza pan Linton, to w większości dawni Butlerzy Rodu Edgarów.",
+      "kr_sha256": "e81550ca2fd138bb8f39461e44946bdeac3974824f9121b9976fd5be0e6422bc",
+      "en_sha256": "20b37f23e6329785650b302ed129c4292a33776efd8fc6711c30e239dd2bca60"
+    },
+    "dataList[id=92].content": {
+      "pl": "To znaczy, że gdyby pan Linton wydał rozkaz… pani Nelly… też by nas…",
+      "kr_sha256": "c9ef4922bb88f64af976c25fd4d13ed1a211dd4834cb2210f3a4d952743c6c77",
+      "en_sha256": "71b2f918bdb021054e9f9ebc34ff9002b9059e25dfc11b90a33d84af73785f87"
+    },
+    "dataList[id=93].content": {
+      "pl": "Co też pan wygaduje…!",
+      "kr_sha256": "a6bd523341f26bf1a85ad6ad215e5ba3ce5c783ddfae70bb9c3fdc6ffce7fd91",
+      "en_sha256": "44c88d4114bca7f13287fa988a5be6da75fdf3fa9b2f0df4fdd91df506e5b16f"
+    },
+    "dataList[id=94].content": {
+      "pl": "Byłam osobistym Butlerem panienki Catherine.",
+      "kr_sha256": "5a95d21733865058c1efcf3dcfe6485afe142257008a5bccc20ed54382481bc4",
+      "en_sha256": "7708a58ac93d6113c38969acad4f39cc8f48248887deada1f44c1d1693ded04d"
+    },
+    "dataList[id=95].content": {
+      "pl": "Choćby panicz Linton uczepił się mojego fartucha i błagał na wszystkie świętości, nie mogę stać wyłącznie po jego stronie.",
+      "kr_sha256": "77f330df7b42eba27f4aa8bc69827a188b5f14d4885ffc2c0df06383bc2ac63f",
+      "en_sha256": "6d325f5829bd5cb72a655812c5a3ce6febe9139b0476067b46de8c880e2f3fc5"
+    },
+    "dataList[id=96].content": {
+      "pl": "Ee, słuchajcie…",
+      "kr_sha256": "4782c9676d7c90de24cfa48101851e682865d304f2561db39ddc89e38771e72a",
+      "en_sha256": "a46ce772a463e10dbf170c59f5de605bdd942ebc5e101f5e4352f0b5fea7e8bd"
+    },
+    "dataList[id=97].content": {
+      "pl": "Kim właściwie są ci… Butlerzy?",
+      "kr_sha256": "f6d20f199a56e548f225765ac238caadbaba77559c80e6883e32050894648f07",
+      "en_sha256": "8ea092a12a1fa8c1cda2a2b7f19aa425048864f7cb669f48d91021ca17103a04"
+    },
+    "dataList[id=98].content": {
+      "pl": "Butlerzy?! Otóż rzec by można, iż oni…",
+      "kr_sha256": "d0f6737d55015fcb7bd4f79e76a89aabec5daf5d257bcba0cd675edffbf24b57",
+      "en_sha256": "071f58936815294fd049ae14c971f697c708d90603111eb38b5e49f378c519a9"
+    },
+    "dataList[id=99].content": {
+      "pl": "Psy w budzie, które pan trzyma na smyczy.",
+      "kr_sha256": "b1b561949c1a229f8d43645a0bbae73db694c6ed1a19237b0e2f8f14d615a209",
+      "en_sha256": "75fb4db269e21305b30a0d18f9a972cd13567c7312e2ed43fde6c651dd222af6"
+    },
+    "dataList[id=9].content": {
+      "pl": "Pan Linton Edgar, mąż zmarłej pani Catherine.",
+      "kr_sha256": "0d6ee1fc6d13e4615ac733edc7db01f680494e1df77b5c74b52954915600a32a",
+      "en_sha256": "a3e0417ca61a06e504c4e501a3657371d07dd53604dbe6a947b44dad57ba276d"
+    }
+  }
+}

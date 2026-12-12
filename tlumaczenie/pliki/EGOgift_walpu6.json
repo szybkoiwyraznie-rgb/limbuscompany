@@ -43,13 +43,13 @@
       "origin": "ai"
     },
     "dataList[id=9807].desc": {
-      "pl": "Gdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Posępności równe Sile [Sinking] celu (1 raz na Umiejętność)\n\n- Jeżeli to była Umiejętność Kłucia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2)",
+      "pl": "Gdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Przygnębienia równe Sile [Sinking] celu (1 raz na Umiejętność)\n\n- Jeżeli to była Umiejętność Przebicia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2)",
       "kr_sha256": "4216879724be22d6b7848f3aa4f827e4ad2db2ee9a3d3c0dcfeb56b87422e7f0",
       "en_sha256": "c3216d9ebfd21d720f302cc6a808a17255efd70ae3b9f8e4da26ae762ea036a2",
       "origin": "ai"
     },
     "dataList[id=9807].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
       "en_sha256": "b03ae3ddf39dece1bc22b4f37032fa4785f05ed040705b3eb0023a901ae88539",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=9808].desc": {
-      "pl": "Za każdym razem, gdy sojusznik trafi Umiejętnością zyskującą lub zużywającą Liczniki [Charge] albo Szczególne Ładowanie, losowy sojusznik odzyskuje 3 HP lub SP (1 raz na Monetę; z wyjątkiem sojuszników z pełnym HP lub SP)\n\nGdy sojusznik dojdzie do siebie z Paniki lub Korozji E.G.O, odzyskuje 20 SP",
+      "pl": "Za każdym razem, gdy sojusznik trafi Umiejętnością zyskującą lub zużywającą Liczniki [Charge] albo Szczególny Ładunek, losowy sojusznik odzyskuje 3 HP lub SP (1 raz na Monetę; z wyjątkiem sojuszników z pełnym HP lub SP)\n\nGdy sojusznik dojdzie do siebie z Paniki lub Korozji E.G.O, odzyskuje 20 SP",
       "kr_sha256": "b99e79fd2be978a3cd8ad3968bcef304e295ca5256e96e1fd66fba5501068a81",
       "en_sha256": "290d0ae00496e573eb9e3bbb1f2ab53c9ab83f69560760846999004d1f9373b7",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=9809].desc": {
-      "pl": "Zużywając Liczniki [Charge] Umiejętnością ataku, następna tura zyskuje (zużyte Liczniki [Charge] / 2) [AttackUp] (maks. 10 na turę; łącznie ze Szczególnym Ładowaniem)\n\nNa koniec tury: jeżeli w tej turze sojusznik stracił SP, dotknięty sojusznik następnej tury zyskuje 1 [Enhancement] i 1 [Vulnerable]",
+      "pl": "Zużywając Liczniki [Charge] Umiejętnością ataku, następna tura zyskuje (zużyte Liczniki [Charge] / 2) [AttackUp] (maks. 10 na turę; łącznie ze Szczególnym Ładunkiem)\n\nNa koniec tury: jeżeli w tej turze sojusznik stracił SP, dotknięty sojusznik następnej tury zyskuje 1 [Enhancement] i 1 [Vulnerable]",
       "kr_sha256": "43b547026b22291362da22a3dd9cf330aa1d87dbd2bd36db99ebb5f6b8c7f6c9",
       "en_sha256": "aa8285280be642a135e2a4da070839efc0726b390d7485f8f11c91a72d5592d7",
       "origin": "ai"

@@ -6,7 +6,7 @@
       "en_sha256": "162d8c8ee4129a680bc194deb35e189f6d39f3a25f103ec26bf59608df483270"
     },
     "dataList[id=10].content": {
-      "pl": "Strach i niepokój kazały dziecku się zawahać…",
+      "pl": "Strach i niepokój kazały mu się zawahać…",
       "kr_sha256": "1e523bf968c7ef44d68a4eb581284793ed473d66966741568107b12cb21f263c",
       "en_sha256": "196d2f7ce326494f0c530fe91913977c4ee120f71ce38c7e6fd8fca2ca39a4c2"
     },
@@ -16,12 +16,12 @@
       "en_sha256": "587cdc96756d6279f216cbcd431cd2e477bc2e66d9ea15471cd62dae8c6f7ba0"
     },
     "dataList[id=12].content": {
-      "pl": "Na te słowa dziecku przypomniało się nagle to, co samo powiedziało na egzaminie.",
+      "pl": "Na te słowa Sinclairowi przypomniało się nagle to, co sam powiedział na egzaminie.",
       "kr_sha256": "2f9292a5967f6bf543bb47679ae8c3980862d7c0583af675d2fa3a2b35853d7b",
       "en_sha256": "fbecece389f0c5042e04ecf776ce18c09e7ca0e0a30720e2ba64a35ea1607026"
     },
     "dataList[id=13].content": {
-      "pl": "Skinęło więc cicho głową i powiedziało:",
+      "pl": "Skinął więc cicho głową i powiedział:",
       "kr_sha256": "2d7a513af117c3dfb4a8e1b572538e3351048a949920b5afc3f22448a3524745",
       "en_sha256": "eef3701a743bb7674538f4a6ca4e5c8fc6a816263caa1d4c4bdd8697bec7770b"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "7849125593f07e43be8e88461a081e44861beab8b8bc4030333f2e44c2ebb9bf"
     },
     "dataList[id=2].content": {
-      "pl": "Dziecko podchodziło do egzaminu wstępnego do Stowarzyszenia.",
+      "pl": "Sinclair podchodził do egzaminu wstępnego do Stowarzyszenia.",
       "kr_sha256": "073d13489021c9f0807348c0e899811a9706a0c3cfff210517a0730e960c556c",
       "en_sha256": "c8953d002a5cba7d7b8c59eb23a5275a538cb4ca1994f5416f1987869ce00ff0"
     },
@@ -66,12 +66,12 @@
       "en_sha256": "48b1cdb998de7507c3fc625be93871c4beaae13c4511c644379cc7eb20a8d4b3"
     },
     "dataList[id=8].content": {
-      "pl": "I tak dziecko przystąpiło do egzaminu wstępnego w Stowarzyszeniu Zwei…",
+      "pl": "I tak Sinclair przystąpił do egzaminu wstępnego w Stowarzyszeniu Zwei…",
       "kr_sha256": "6fbdb60a4d32712c890b1bafd35e0951e4a05b08262fe5823988f4305127266d",
       "en_sha256": "65ebdf425673971225259183b02732d9f2bc9d36aa802f86b5b2736862fbb98e"
     },
     "dataList[id=9].content": {
-      "pl": "…i nagle zobaczyło, jak ważna persona, której mieli strzec, wplątuje się w awanturę.",
+      "pl": "…i nagle zobaczył, jak ważna persona, której mieli strzec, wplątuje się w awanturę.",
       "kr_sha256": "87bc0f552eebb153050ea3f8136f6df0a476eb8493bf9faa1707b6c9468f720f",
       "en_sha256": "5c0be824876c408644bfd43327bec3942806c0e9771c610055e9ca2db317b7d3"
     }

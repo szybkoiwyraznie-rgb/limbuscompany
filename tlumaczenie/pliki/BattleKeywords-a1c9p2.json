@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=HornetPoison].desc": {
-      "pl": "- Przy trafieniu przez Vespę otrzymuje obrażenia stałe równe Siłe tego efektu\n- Po zakończeniu tury traci 1 Licznika (Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających Licznik Wstrząsu)",
+      "pl": "- Przy trafieniu przez Vespę otrzymuje obrażenia stałe równe Siłe tego efektu\n- Po zakończeniu tury traci 1 Licznika (Działa tak samo jak zwykłe Drżenie wobec efektów zwiększających Licznik Drżenia)",
       "kr_sha256": "d7618cc55e991201709bd4113c865346acc389983653ba5329d7dfc649cedda6",
       "en_sha256": "f8c4f834fd5deace933da8f09f1463908ce671e4dead59603c56673fdf1a70a1",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=IndexPrescriptTargetToPersonality].desc": {
-      "pl": "Siła Umiejętności -2 i otrzymuje +20% obrażeń od wrogów Wskazującego",
+      "pl": "Siła Umiejętności -2 i otrzymuje +20% obrażeń od wrogów Wskaziciela",
       "kr_sha256": "a978acd1044b4b5d09911de171d6f922594b7ddf67c5b66117e5be61f069d293",
       "en_sha256": "51c849dc26013ed3e55d5ffbf3d45e6915a2f02d2d47fd87be760987f6ff59f7",
       "origin": "ai"
     },
     "dataList[id=IndexPrescriptTargetToPersonality].name": {
-      "pl": "Cel Nakazu - Wskazujący",
+      "pl": "Cel Nakazu - Wskaziciel",
       "kr_sha256": "eeb11a91481dc17e3777afbf5c90a9d8263a6e612e44c8143292722f0949c0d3",
       "en_sha256": "b7d074c30740ccfa87290d272a3f6187b170d640ac1c0a6c123e6e417c761480",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=LittleFingerBoss_Shin].name": {
-      "pl": "Shin (心) - Gwiazda Dihui",
+      "pl": "Shin (心) - Gwiazda Mądrości Ziemi",
       "kr_sha256": "1d4e4614d1cd5e0d7b7c77536a7b84417c5c7a7b9eac5e802a8b4244905cd295",
       "en_sha256": "28911e108b90a2beec48b2604bd3cfcd24240ef0ad46779d773d0a1be5fac306",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=LvDownLittleFingerBoss].name": {
-      "pl": "Wyczekiwanie",
+      "pl": "Obserwacja z dystansu",
       "kr_sha256": "b0e93f1c2082736286360df94e6ae9293074c2fb2988c090f722e55d347dfdcf",
       "en_sha256": "b374328a696f2702d1059c7f7f8e7dfbc5f9c1a82f82af05a80609cf3fc4d748",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=PhantomIncisionTotal].name": {
-      "pl": "Ostrze Gwiazdy Dihui",
+      "pl": "Ostrze Gwiazdy Mądrości Ziemi",
       "kr_sha256": "ea36db50b70ebc1854edf19aa9363893b39b4a83a7001b80b6e7de94745a8bac",
       "en_sha256": "43b7768a36bf3d0854882e3d4d0dbea46bdb401f03d6a5f1294027ed0583e230",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuParrySoji].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje i otrzymuje +20% obrażeń od i wobec Ojca Małego Palca; po wygranym Starciu zadaje Ojcu Małego Palca 5 obrażeń Poczytalności\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
       "kr_sha256": "316ada4b621d68c541454c379956cd4864baa25af12021adbda3fbba794c8136",
       "en_sha256": "a2eec73502dcc200073f6bfa5241a81700ea99e2134ff276cba0fc2fda590741",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuStartA1C9P2].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Po Oszołomieniu wychodzi z Oszołomienia na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pająków\n- Po Przełamaniu wychodzi z Przełamania na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)",
       "kr_sha256": "2bbe2d816d2f1264f7ba44c39e9bd4f6500de55996aa5fb085bcadeaaf89fc4c",
       "en_sha256": "70ab1c676f2bda974cc0e1b48811b40c93b58b7cda437edf8b7b6c8f5f800346",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=Ryoshu_IndexFightBuff].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Przy otrzymaniu obrażeń, które oszołomiłyby ją, nie zostaje oszołomiona i usuwa dany Próg Oszołomienia; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pająków\n- Przy otrzymaniu obrażeń, które przełamałyby ją, nie zostaje przełamana i usuwa dany Próg Przełamania; w następnej turze zyskuje 1 Wzrost Mocy Ataku (1 raz na turę)\n- W tej walce po użyciu Umiejętności zyskuje +1 Zasób E.G.O Grzechu tej Umiejętności i +1 losowy Zasób E.G.O najmniej posiadanego Grzechu (2 razy na turę)\n- Wycofanie niemożliwe",
       "kr_sha256": "bd10711cc20b3d4784669f94640a8c44d38ea0fa804b8450daf89892f9f71dd4",
       "en_sha256": "41630ec1a17a12d2a9a77bbfcdac6516c02ba1e8c12eee119bf05059eef51441",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleFour].desc": {
-      "pl": "Splot Powideł 4. stopnia\n- Min. i Maks. Szybkość tej jednostki -2\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 1 Zatrucia\n  · Nakłada 2 Krwawienia\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Podpalenia",
+      "pl": "Splot Powideł 4. stopnia\n- Min. i Maks. Szybkość tej jednostki -2\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 1 Zatrucia\n  · Nakłada 2 Krwawienia\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Oparzenia",
       "kr_sha256": "8fdc8768d1c89ceabb03454c05ac977b98bfcb8ec62cbd284b4a6c522c709cb0",
       "en_sha256": "0776f453dfd23c31ba0731c6e177f23dc9c1f3629c42bd3a64dcc27ca8f59678",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleOne].desc": {
-      "pl": "Splot Powideł 1. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 2 Podpalenia",
+      "pl": "Splot Powideł 1. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 2 Oparzenia",
       "kr_sha256": "13286a9c7fa4c3cca3c422e2057e72d7533ee624dd54b1fc6e0fc9180f914cc8",
       "en_sha256": "d14fec78b4a7dd99d7ae2ec097cfebd3076e757860f79eabe322379380f1279c",
       "origin": "ai"
@@ -553,7 +553,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleThree].desc": {
-      "pl": "Splot Powideł 3. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 2 Krwawienia\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Podpalenia",
+      "pl": "Splot Powideł 3. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 2 Krwawienia\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Oparzenia",
       "kr_sha256": "cc019811d266f063cfa10bdc2a7832c89607a5e90ee66ca97efba03ecaa780bc",
       "en_sha256": "3a59aa845841ce4fdee8ea24b2a4c38fa1eca4e7f0b712cb798325ac12e08621",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeEntangleTwo].desc": {
-      "pl": "Splot Powideł 2. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Podpalenia",
+      "pl": "Splot Powideł 2. stopnia\n- Przy trafieniu działają następujące efekty:\n  · Nakłada 1 Spętanie w następnej turze\n  · Nakłada 2 Oparzenia",
       "kr_sha256": "6804d77c362e3bf6614f4b383a0c237461daa9d3b7cf2b82c6d409afb53cc178",
       "en_sha256": "c9c7456fd5c002402a72dde3e8ccca8d04be68024bc2d839ee9820c998c3672f",
       "origin": "ai"
@@ -685,7 +685,7 @@
       "origin": "ai"
     },
     "dataList[id=Vespa_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Zyskuje 1 Wzrost Mocy Kłucia i 1 Spadek Wydajności Leczenia Poczytalności",
+      "pl": "- Niskie Morale\n- Zyskuje 1 Wzrost Mocy Przebicia i 1 Spadek Wydajności Leczenia Poczytalności",
       "kr_sha256": "3dcb036daea5e6d8b2885fe2e7d9b779493af95d1c5bdfc3a51906a7cfd0a9d7",
       "en_sha256": "390c3508d54bcade9574485c356fc7ca27eebfa1e62017082146b840a3378f54",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=Vespa_Panic].desc": {
-      "pl": "- Panika\n- Zyskuje 2 Wzrostu Mocy Kłucia, 1 Wzrost Obrażeń Kłucia i 2 Spadek Wydajności Leczenia Poczytalności",
+      "pl": "- Panika\n- Zyskuje 2 Wzrostu Mocy Przebicia, 1 Wzrost Obrażeń Przebicia i 2 Spadek Wydajności Leczenia Poczytalności",
       "kr_sha256": "0cff1dd5e5c112bd57eeab2b82825603945223f5866d4058742697b682b09ed8",
       "en_sha256": "31feb4d85e8e4678d226b2777b6473f8f83a3de5564ede82a8f646c24bde6834",
       "origin": "ai"

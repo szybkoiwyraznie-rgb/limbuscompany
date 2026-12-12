@@ -1,0 +1,244 @@
+{
+  "entries": {
+    "dataList[id=971126].desc": {
+      "pl": "W wąskiej uliczce Hongyuan bawią się dzieci.\n\n“Co jest?! Czemu wypadł wąż?!”\n\n“No i patrz, wygrałem, nie?”\n\n“Do trzech razy sztuka. Jeszcze jedna runda!”\n\nZ ciekawości przyglądamy się z daleka kilku rundom — wygląda na to, że to gra, w której rywalizuje się żetonami w kształcie monet z wyrytymi zwierzętami.\n\n“Zając… wąż… owca… Wygląda na zabawkę wzorowaną na Heishou.”\n\n“Czy to aby nie za dużo jak na dziecięcą zabawę?”\n\n“Chyba oczywiste, że jest dla W.S.Z.Y.S.T.K.I.C.H.?”\n\nWśród rozbawionych dzieci jedno stoi z boku i niepewnie się tylko przygląda, nie mogąc dołączyć.\n\nWzrok przyciąga wytarty od dotyku żeton ze smokiem, który ściska w dłoni.\n\n“Hm… Zdaje się, że chciałoby dołączyć do zabawy.”\n\n“Ha! Może pomożemy mu się przyłączyć?”",
+      "kr_sha256": "6767e7113a45229de82b05c9898d4981f12dbdf9ba0e051e5aace05cdfc56996",
+      "en_sha256": "d07c3d7f1a2107c86d2d5eb6f0137bd5e148d656266077081f61d4ebe1399239",
+      "origin": "ai"
+    },
+    "dataList[id=971126].name": {
+      "pl": "H Corp.",
+      "kr_sha256": "1958679657aecbb94b8fa51786c01741bff2628a92181664deb3c68665de63a1",
+      "en_sha256": "bd76a3abbcb85aef4c47b885f3556d273fbb830b1cf59fe956fdce38765b713d",
+      "origin": "ai"
+    },
+    "dataList[id=971126].options[#0].message": {
+      "pl": "Pomóc dziecku dołączyć do zabawy.",
+      "kr_sha256": "2862b2043d8b64b520810f09abf3fead6a6333acfd90c4cdf89fad7409eb8745",
+      "en_sha256": "de862e171deb61c675398de25e9a3ccc52626786fa4df4ccd47ef0a4751f75dd",
+      "origin": "ai"
+    },
+    "dataList[id=971126].options[#0].messageDesc": {
+      "pl": "Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
+      "kr_sha256": "1104864108173d63daa7f50aeb9cf3f6bf31f9c2b82c3b583c776476d258a74e",
+      "en_sha256": "1156cc6c9bfb5007b0a74e37ea665c0408cd6fd757d3b91e3441bbf7d48f2960",
+      "origin": "ai"
+    },
+    "dataList[id=971126].options[#1].message": {
+      "pl": "Przejść obok.",
+      "kr_sha256": "e10cadcb39c78d822dff1bb1923bbe217ccc069505e4c3c63289359b97431325",
+      "en_sha256": "21c839f4d0a1867e08fd4f77f1922e715a45db211093a248d2b3756557b330b3",
+      "origin": "ai"
+    },
+    "dataList[id=971126].options[#1].messageDesc": {
+      "pl": "Brak dodatkowych efektów",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971126].options[#1].result[#0]": {
+      "pl": "Dorośli chyba nie muszą się wtrącać do dziecięcej zabawy.",
+      "kr_sha256": "5e9b7054f003efa0a0f48bfc4b544c6b95bfd442ecc1c0d736a0ac6c80c495aa",
+      "en_sha256": "47a64706963e0dc9e3eac98e4531b1490cae1a71fe38c1300f3f5a259b944006",
+      "origin": "ai"
+    },
+    "dataList[id=971127].desc": {
+      "pl": "Spacerując ulicami Hongyuan, znaleźliśmy na poboczu wachlarz.\n\nSądząc po czerwonych żeberkach, zdobnym złotym wzorze i starannie skręconym czerwonym sznurku,\n\nto chyba wachlarz, który nosiła przy sobie Xichun…\n\nMoże go zgubiła.\n\nCo zrobić?",
+      "kr_sha256": "4eea422fce3d6ec69b547efc1f79dbe6df0c635302c55189f7f68b25195e206b",
+      "en_sha256": "974515329dbae6d2160e5ab8e874877a1cd68e86a609782df805e4a4f6eb41ad",
+      "origin": "ai"
+    },
+    "dataList[id=971127].name": {
+      "pl": "Jia Xichun",
+      "kr_sha256": "63aa4b10918084a2b8d516e742d6722fa47f4ac98e67a1eb10dd73a061de9995",
+      "en_sha256": "6383cb51f0bb0b5faa0a0db4df1e7015ebecce11ed6cc9471c61111a8108b140",
+      "origin": "ai"
+    },
+    "dataList[id=971127].options[#0].message": {
+      "pl": "Pójść do H Corp., żeby go oddać",
+      "kr_sha256": "7301b1d50dd44a26b762285ea34e4953d2b52516e715cf1ffd7526ed7bc23e05",
+      "en_sha256": "4d0e01521f0fbb14406a6761f298e7e15072cb542feefb5d6d70f7b5d846a0de",
+      "origin": "ai"
+    },
+    "dataList[id=971127].options[#0].messageDesc": {
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
+      "kr_sha256": "8bde5d828ff57c3583f03a5b1aff7422a69cca9b30fee96d9c27efa0fda3a596",
+      "en_sha256": "da7922d9eaa06f93f3fa1dc07515320a0a5f9a1c19464053a38016914dbb740a",
+      "origin": "ai"
+    },
+    "dataList[id=971127].options[#1].message": {
+      "pl": "Zostawić go.",
+      "kr_sha256": "aa0ac3ed7e8b52bf589e59e91e3c334e67ad70a5edd064c3f82a1f091137953e",
+      "en_sha256": "c7cc6b64ada2c34f5537d90d0a56bc58f3bc34e74d275c7ed8d1080ff56da570",
+      "origin": "ai"
+    },
+    "dataList[id=971127].options[#1].messageDesc": {
+      "pl": "Brak dodatkowych efektów",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971127].options[#1].result[#0]": {
+      "pl": "Ona raczej nie gubiłaby broni na ulicy.\n\nTo pewnie inny wachlarz, tylko z podobnym wzorem.\n\nWłaściciel może go szukać, więc nie dotykaliśmy go i odeszliśmy.",
+      "kr_sha256": "96ead6d07019a9018ca144bc9306b20e14f291e9e577dc0599b7f8dd6c58851c",
+      "en_sha256": "946c5862f53497fee5bd5dc7dd8e4ca6a736ed43811fa4133c4842fb7e6f61fa",
+      "origin": "ai"
+    },
+    "dataList[id=971128].desc": {
+      "pl": "“…Pomożecie nam?”\n\nW głębokim cieniu Heishou z Gałęzi Wu, oblepiony jadem Obrzędu Śmierci, ze złamaną nogą, prosi o pomoc.\n\n“Jeśli nie przełamiemy okrążenia, wszystkich nas upolują.”\n\nZa leżącym widać, jak na szerokim placu między budynkami stado Heishou z Gałęzi Si okrąża stado Heishou z Gałęzi Wu.\n\nWęże wyrzucają Wężowe Ramiona, nie pozwalając koniom się przebić, i powoli zaciskają pierścień.\n\nStado Wu próbuje uformować szyk i znaleźć wyłom, ale przy przewadze liczebnej wroga przebicie się nie wygląda na łatwe.\n\nMimo zaciekłej walki konie chyba zginą co do jednego.\n\nPomóc im?",
+      "kr_sha256": "66f810989e7692bb384c4f954be9e9eae9e0609adbb0c6fda5b13f196b9bf7e7",
+      "en_sha256": "473585ee8c0dfea08e5b9695effed90967fe3904838bc30ccb9f950217134166",
+      "origin": "ai"
+    },
+    "dataList[id=971128].name": {
+      "pl": "Wataha Heishou - Gałąź Wu",
+      "kr_sha256": "a65af0fbf09d9bad2570922b86926ba91ec2c88b418833bfbfb37f7701dcc9f9",
+      "en_sha256": "af144fe6841184b3d96604f01429973f3872f8199726736495348733fea7720a",
+      "origin": "ai"
+    },
+    "dataList[id=971128].options[#0].message": {
+      "pl": "Pomóc.",
+      "kr_sha256": "4fcfecdfd8c397bc5e22903dcf10b5a4193094b298b9952fd0c19d8bb16eeed5",
+      "en_sha256": "101eaf0b8009a024670402c1449eb267e60b01113cc32e950472ab09f139feae",
+      "origin": "ai"
+    },
+    "dataList[id=971128].options[#0].messageDesc": {
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)",
+      "kr_sha256": "75fd490d1c55f7d3a7eb06e8bb1ec13627836155f2cfbaa22d8ec4f9767a23b5",
+      "en_sha256": "db2e32e0b5b16d4063bc53575101984f217e8735859c36e6507a9f4775a37779",
+      "origin": "ai"
+    },
+    "dataList[id=971128].options[#1].message": {
+      "pl": "Nie pomagać.",
+      "kr_sha256": "0384f07c6c4a1bd081d98c19c2710fc99f30bfd42bec373bfcc4e2966ea2307d",
+      "en_sha256": "af095bea0d06812fddd46dbca2275c590b516ba6fd9dca2c771d23a8c3eb4adb",
+      "origin": "ai"
+    },
+    "dataList[id=971128].options[#1].messageDesc": {
+      "pl": "Brak dodatkowych efektów",
+      "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
+      "origin": "ai"
+    },
+    "dataList[id=971128].options[#1].result[#0]": {
+      "pl": "Szkoda ich, ale pochopna pomoc mogłaby nas drogo kosztować.\n\nZostawiliśmy powalonego Heishou i odeszliśmy.\n\nTętent kopyt dobiegający z oddali powoli cichł.",
+      "kr_sha256": "9aca7e929e6ecc285d2c50217c497828a665f97a4222c4f20037bccd4aa1b35d",
+      "en_sha256": "07fbeb73177fb96945c79149136be8ff8eab2833bef2f2ea14e662edb9270b02",
+      "origin": "ai"
+    },
+    "dataList[id=971129].desc": {
+      "pl": "“Już czas moczyć nowych w słoju?”\n\nZagadnął nas ktoś z obandażowanym ramieniem, wyglądający na Heishou z Gałęzi Si.\n\n“Hm… Mętne te ślepia… Coś słabo to widzę.”\n\n“I tak się ich zmieli i wsypie nowych, więc co za różnica.”\n\n“…Chyba biorą nas za nowych rekrutów Heishou?”\n\n“Niby po czym? To z ich ślepiami jest coś nie tak, nie?”\n\n“Nie. Coś mi tu… śmierdzi.”\n\nZza dzbana powoli wyszedł Heishou z shemao w dłoni.\n\n“W sumie nie ma w nich ani wężowego jadu, ani goryczy tych, których sprzedano… Nic.”\n\n“To łatwo sprawdzić, nie? Jak naprawdę jesteście nowi… przegryźcie i połknijcie tę pigułkę.”\n\nHeishou z shemao podał nam pigułkę.\n\nCo zrobić?",
+      "kr_sha256": "b43809e1450c66602867e7a659ae333a30f806f8937ff97565735290d4e4cfc2",
+      "en_sha256": "0b69218d57e6aa3a745fa1fc49f688dbdcbf1548af8015a5a1b37722e022f693",
+      "origin": "ai"
+    },
+    "dataList[id=971129].name": {
+      "pl": "Wataha Heishou - Gałąź Si",
+      "kr_sha256": "474ea3fa2bdbd6dab14c5be4b1c36b138c168af2eaef19624c53cbbf6a9679be",
+      "en_sha256": "b254fd115fbfd14892aa1165f82308ab6296ee38e1f8e5a9ec35e06b0c97e947",
+      "origin": "ai"
+    },
+    "dataList[id=971129].options[#0].message": {
+      "pl": "Odmówić.",
+      "kr_sha256": "74e57466045f2325801170746f05561e43ba78de7ae78c02e9cdb4e66bc55918",
+      "en_sha256": "4a5b69c77188fe9a39a957957a689b0e2ec535ef794b6971185d7f5257e82164",
+      "origin": "ai"
+    },
+    "dataList[id=971129].options[#0].messageDesc": {
+      "pl": "Test z ułatwieniem (Przygnębienie · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Oddech)",
+      "kr_sha256": "2f52044f580ae0fa353f9c7faa0bcf1561a769bcc2565d3cc3cbcf7d6d2847ba",
+      "en_sha256": "9205d129a48d0e07aeca5edee27482b281fb80b357030f1d1a45be9137c457a6",
+      "origin": "ai"
+    },
+    "dataList[id=971129].options[#1].message": {
+      "pl": "Połknąć pigułkę.",
+      "kr_sha256": "935a58578914ea22632cce85081a881f1fee10e797a5ab15784b99e043b75ef4",
+      "en_sha256": "a46a9a10ec011cd1aceb97d15449c8cfcfa284c32b7ab41632e84cfb19980107",
+      "origin": "ai"
+    },
+    "dataList[id=971129].options[#1].messageDesc": {
+      "pl": "Wybuch Walki",
+      "kr_sha256": "80e65f97d5e541ab6ed07ca04bba426c53df98149bd747395e65ec78cd3514c7",
+      "en_sha256": "3e3ac3d57e444c6a3be7b82cae5510f279820f6c801acf7bafc96661993defd0",
+      "origin": "ai"
+    },
+    "dataList[id=971129].options[#1].result[#0]": {
+      "pl": "Gdy wzięliśmy pigułkę i mieliśmy ją połknąć,\n\nprzyglądający się Heishou machnął Wężowym Ramieniem i wyrwał nam ją.\n\n“Połknąć pigułkę?”\n\n“Jak szczur chce udawać węża, to powinien najpierw choć trochę się o wężach dowiedzieć.”\n\nOdwracamy się i uciekamy na oślep, a z tyłu nie dobiega żaden dźwięk.\n\nAle zniknął tylko dźwięk — mrożąca krew w żyłach obecność węży jest coraz bliżej.\n\nChyba nie unikniemy walki.",
+      "kr_sha256": "9e65397d08d0e5e7f5964153d25e2a9fc6118b0de47c3eca1db33cc86217ffa2",
+      "en_sha256": "f1a5b8f98f27501e855bbfa91889add9d0ce1898189be55b2db44c7533908e33",
+      "origin": "ai"
+    },
+    "dataList[id=97113002].desc": {
+      "pl": "Lekkie tarcie czubków stóp, szelest szat, wydychany oddech. Gdy powoli wymazujemy po kolei każde echo, które styka się ze światem, nasza obecność rozmywa się jak mgła.",
+      "kr_sha256": "f009f244df3618a7cde7babc068f0a26f65143f10b03cbfb5e21ebaf49aaf571",
+      "en_sha256": "0937845a4d2a24fc0f5d71206fcccf64a9acd9e87ebc431186ff6f32586b1669",
+      "origin": "ai"
+    },
+    "dataList[id=97113002].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni - Bez formy",
+      "kr_sha256": "ea0be80c5a890676eb9fe760668827c3e354a53c6cfb7a088f476b04f713d804",
+      "en_sha256": "655df6c908aa2836b3efa7e6a38f8d6f82d2a0fb69dbde038f250d2b9484a3f0",
+      "origin": "ai"
+    },
+    "dataList[id=97113002].options[#0].message": {
+      "pl": "Zapomnieć o formie",
+      "kr_sha256": "7ca249fad5e6a5000ecd14066ce180065c3d634f451a5c74bebd482b58e8798b",
+      "en_sha256": "18b44aaf1b27cbffccfab411e15e6f1636b1595d9ca5295ee7ab13e07dbd25bc",
+      "origin": "ai"
+    },
+    "dataList[id=97113002].options[#0].messageDesc": {
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: wybrana Tożsamość odzyskuje SP, pojawia się kolejny wybór",
+      "kr_sha256": "03f2188d8a2846df26a7cb239cdacd99ab0f428e89476e9c18cda2fcdb6baa31",
+      "en_sha256": "39d985273d32a9d2f572b18bd4cd96c946e295b5793151e6085e3dc7b4f54b7d",
+      "origin": "ai"
+    },
+    "dataList[id=97113004].desc": {
+      "pl": "Gdy zapominamy o broni w dłoni, o wyuczonej postawie, gdy łamiemy formę i stajemy się nurtem, a zostaje tylko wola tego, co chcemy zrobić, ruchy stają się nieregularne i nie do przewidzenia",
+      "kr_sha256": "c3bd63c07a48f9b5683b0f901856554803ea70cb243910012651610fc2b97a21",
+      "en_sha256": "94832455fba7a5aadf5dea0129196be5e38e72d54205848bc12a4c0699b58897",
+      "origin": "ai"
+    },
+    "dataList[id=97113004].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni - Bez myśli",
+      "kr_sha256": "878ff0352328c859e59714eacccbd26a30d79bea36315a5b60e0909105bca512",
+      "en_sha256": "00010984441bb2e870d3a49a0472d0b0e0fedf1ff9fc87de7c865d2079ea853d",
+      "origin": "ai"
+    },
+    "dataList[id=97113004].options[#0].message": {
+      "pl": "Opróżnić serce z kierunku, pragnień i zamiarów.",
+      "kr_sha256": "8104d980c889b28e3cdf440e1e9d89a643f1463d6535bfbf1209e4c17422c7b9",
+      "en_sha256": "ab8fcb1305c36a415b213cfaa8599f79feb7b8a44004271bc2a3acc73fc68d33",
+      "origin": "ai"
+    },
+    "dataList[id=97113004].options[#0].messageDesc": {
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: wybrana Tożsamość odzyskuje SP, otrzymujesz E.G.O Gift (Oddech)",
+      "kr_sha256": "c795342300b6f45172db1875974a6b36f8408752e7d0909e433df6b7fcc20ff0",
+      "en_sha256": "91dcf4c7918cca490ee9e9f64ec246d624d5dc74fe03483066a85d9a7888bcd7",
+      "origin": "ai"
+    },
+    "dataList[id=971130].desc": {
+      "pl": "Bez dźwięku.\nBez formy.\nBez myśli.\n\nPrzypominają nam się nauki tego, który w towarzystwie wina czuwał całe noce.",
+      "kr_sha256": "8008136ce780fa64acce9396ba5cd1acbb73ab466fa5434d6c5e77b1d9777128",
+      "en_sha256": "0cd6ac0882b9b834f0b69a2e97e765f05d6e0a30a60867877bc0feb301206242",
+      "origin": "ai"
+    },
+    "dataList[id=971130].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni - Początek",
+      "kr_sha256": "a82818fd93a996fff18257ddb0296d72938f09d69bf1391a5e33abfd1cc3b0ca",
+      "en_sha256": "c3b1042fa65e8b36245ab244d670b21d43583089222a8c28bba062452da7f6d6",
+      "origin": "ai"
+    },
+    "dataList[id=971130].options[#0].message": {
+      "pl": "Wymazać dźwięk",
+      "kr_sha256": "6e15ba59ccc82da9761cddbee3923a0499e915118319f89ec20e6fc166407281",
+      "en_sha256": "da32d3c75450d1f5814fabca75e6960b8af0d7cb7f8c86613b2f0315c834467c",
+      "origin": "ai"
+    },
+    "dataList[id=971130].options[#0].messageDesc": {
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: wybrana Tożsamość odzyskuje SP, pojawia się kolejny wybór",
+      "kr_sha256": "03f2188d8a2846df26a7cb239cdacd99ab0f428e89476e9c18cda2fcdb6baa31",
+      "en_sha256": "39d985273d32a9d2f572b18bd4cd96c946e295b5793151e6085e3dc7b4f54b7d",
+      "origin": "ai"
+    }
+  }
+}

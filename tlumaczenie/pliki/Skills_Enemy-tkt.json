@@ -25,10 +25,9 @@
       "origin": "ai"
     },
     "dataList[id=9014001].levelList[level=1].name": {
-      "pl": "Nie Przeszkadzaj",
+      "pl": "Nie przeszkadzaj",
       "kr_sha256": "d815fa060e7a59894bb3a34bd342c388e2b684566d20aa4e9a1eeb01794bfa55",
-      "en_sha256": "dfcf5b8aa63481abbd8c8aad4eed368a289c84e209c9eb7ce5c91c4305f624a5",
-      "origin": "ai"
+      "en_sha256": "dfcf5b8aa63481abbd8c8aad4eed368a289c84e209c9eb7ce5c91c4305f624a5"
     },
     "dataList[id=9014002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Vibration]",
@@ -61,10 +60,9 @@
       "origin": "ai"
     },
     "dataList[id=9014002].levelList[level=1].name": {
-      "pl": "Mój Tajny Oręż",
+      "pl": "Moja tajna broń",
       "kr_sha256": "2e50d9b3fd0e95d587bf9b3240a85870e17700da38aed53199f6daf101109b16",
-      "en_sha256": "64e5dc5c0eafddbf16959dea5bdb64207b8d80406975eaa97f20a6434c369e56",
-      "origin": "ai"
+      "en_sha256": "64e5dc5c0eafddbf16959dea5bdb64207b8d80406975eaa97f20a6434c369e56"
     },
     "dataList[id=9014003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje Licznik [Vibration] równy Licznikowi [Vibration] na sobie",
@@ -85,10 +83,9 @@
       "origin": "ai"
     },
     "dataList[id=9014003].levelList[level=1].name": {
-      "pl": "Plugawe Łańcuchy Zegarowe!",
+      "pl": "Plugawe dewizki!",
       "kr_sha256": "6944c5db5a4050818f3b35d5f0c14ea9d41606adcf902c8228d87d066720ad0a",
-      "en_sha256": "886c3cf340e63543499c5041446361703f4f530ed32ec312e49bfc568461a138",
-      "origin": "ai"
+      "en_sha256": "886c3cf340e63543499c5041446361703f4f530ed32ec312e49bfc568461a138"
     },
     "dataList[id=9014004].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje HP Tarczy równe 2 x (Licznik [Vibration] na sobie) (maks. 20)",
@@ -99,8 +96,7 @@
     "dataList[id=9014004].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9014101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje [Vibration] równy [Vibration] celu",
@@ -127,10 +123,9 @@
       "origin": "ai"
     },
     "dataList[id=9014101].levelList[level=1].name": {
-      "pl": "Z Drogi",
+      "pl": "Z drogi, z drogi",
       "kr_sha256": "b50b52e0a33ee6a46d48b6ea855dbcc7ddf3e007a478e4f811b548362225e334",
-      "en_sha256": "dfc37e0e00f790438c8dc481088e87feee0cac9e93910bc50ad7fa1bbd05d177",
-      "origin": "ai"
+      "en_sha256": "dfc37e0e00f790438c8dc481088e87feee0cac9e93910bc50ad7fa1bbd05d177"
     },
     "dataList[id=9014102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Vibration]",
@@ -163,10 +158,9 @@
       "origin": "ai"
     },
     "dataList[id=9014102].levelList[level=1].name": {
-      "pl": "Mocny Jestem, Co Nie?",
+      "pl": "Nie tak łatwo ze mną, co?",
       "kr_sha256": "cc2fdd30e929b8a2be065a760b097cc78a69c13f377f4c49883da09ec74b5517",
-      "en_sha256": "d3d0894f74f0e010e5453cc91ff5655021b5ba5c648db5eabe456109d7d4df83",
-      "origin": "ai"
+      "en_sha256": "d3d0894f74f0e010e5453cc91ff5655021b5ba5c648db5eabe456109d7d4df83"
     },
     "dataList[id=9014103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje [Vibration] równy [Vibration] celu",
@@ -187,10 +181,9 @@
       "origin": "ai"
     },
     "dataList[id=9014103].levelList[level=1].name": {
-      "pl": "Plugawe Łańcuchy Zegarowe!",
+      "pl": "Podłe dewizki!",
       "kr_sha256": "1d850e3ec7bed4f5bad9b9371ed1f3a524d3f6cccb65b31d7c3cf278f611898e",
-      "en_sha256": "65eb25277d0e5b9c290c9b7d85a96658022d572c2e258e5aa0bb187f92d4cb61",
-      "origin": "ai"
+      "en_sha256": "65eb25277d0e5b9c290c9b7d85a96658022d572c2e258e5aa0bb187f92d4cb61"
     },
     "dataList[id=9014104].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje HP Tarczy równe 2 x (Licznik [Vibration] na sobie) (maks. 20)",
@@ -201,8 +194,7 @@
     "dataList[id=9014104].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9014201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel ma 4+ Liczników [Vibration], nakłada 1 [InterlockingTime_Re]",
@@ -229,10 +221,9 @@
       "origin": "ai"
     },
     "dataList[id=9014201].levelList[level=1].name": {
-      "pl": "Naliczenie: Kontrola",
+      "pl": "Kontrola poborowa",
       "kr_sha256": "e370389bc330fc11c135265abb0cdd1ad7fb7578b52bb0ff4f6a3fc8b6053724",
-      "en_sha256": "9b409eae1bdf5f8811c93cf17fcca4317aebc20b8777cd1e688b1f98a1546f6d",
-      "origin": "ai"
+      "en_sha256": "9b409eae1bdf5f8811c93cf17fcca4317aebc20b8777cd1e688b1f98a1546f6d"
     },
     "dataList[id=9014202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Paralysis] w następnej turze",
@@ -271,10 +262,9 @@
       "origin": "ai"
     },
     "dataList[id=9014202].levelList[level=1].name": {
-      "pl": "Proszę Się Zatrzymać.",
+      "pl": "Proszę się zatrzymać.",
       "kr_sha256": "b164aa6223b4589a19885d23642af5d8406536c0271439a94e16658bf80df8dd",
-      "en_sha256": "f8ce870af3ea462f9c0220a0db05a8f3ca0475168c2d1a2ab11efc8178ddef89",
-      "origin": "ai"
+      "en_sha256": "f8ce870af3ea462f9c0220a0db05a8f3ca0475168c2d1a2ab11efc8178ddef89"
     },
     "dataList[id=9014203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje +2 Licznika [Vibration] w następnej turze",
@@ -337,10 +327,9 @@
       "origin": "ai"
     },
     "dataList[id=9014203].levelList[level=1].name": {
-      "pl": "Egzekwuję Naliczenie.",
+      "pl": "Przeprowadzę przymusowy pobór.",
       "kr_sha256": "60584709bf26747b823e7f5d4bb2ab74dbf935863f2f97596f3d988b84e3939a",
-      "en_sha256": "8bf929dbd6858d91e4cd7bc26ec97cffaf535d53758aa3c36f5bcb50788f4382",
-      "origin": "ai"
+      "en_sha256": "8bf929dbd6858d91e4cd7bc26ec97cffaf535d53758aa3c36f5bcb50788f4382"
     },
     "dataList[id=9014204].levelList[level=1].desc": {
       "pl": "[StartBattle] zużywa 5 Liczników [Vibration] i zyskuje +3 Licznika [TimeRentalTwo]",
@@ -349,10 +338,9 @@
       "origin": "ai"
     },
     "dataList[id=9014204].levelList[level=1].name": {
-      "pl": "Wypożyczony Czas",
+      "pl": "Pożyczony czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
-      "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461",
-      "origin": "ai"
+      "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
     "dataList[id=9014301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przy 3+ Licznikach [Vibration], nakłada 3 [Vibration]",
@@ -373,10 +361,9 @@
       "origin": "ai"
     },
     "dataList[id=9014301].levelList[level=1].name": {
-      "pl": "Przygotowanie do Zbierania",
+      "pl": "Przygotowanie do poboru",
       "kr_sha256": "e3892f05cbdcbcc9267426e930c88c32ba2ec6b7c5e93ca7d9a7c6569bc6fb65",
-      "en_sha256": "21a99f4384ae4a511edfa28ed73cd9815b146670e23fb23542ed0a4e06b983e6",
-      "origin": "ai"
+      "en_sha256": "21a99f4384ae4a511edfa28ed73cd9815b146670e23fb23542ed0a4e06b983e6"
     },
     "dataList[id=9014302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable] w następnej turze",
@@ -415,10 +402,9 @@
       "origin": "ai"
     },
     "dataList[id=9014302].levelList[level=1].name": {
-      "pl": "Przyspieszony Amputator Korporacji T",
+      "pl": "Akcelerowany amputator T Corp.",
       "kr_sha256": "58d3cb1309a3a7021bfb0907198e21c899f84ab3bf4fe97bef60f6c585c97566",
-      "en_sha256": "cc2ae9dc2daff500dbb5cfa4a94754941f22a2fdab0a110a5976f1483c3bf1ae",
-      "origin": "ai"
+      "en_sha256": "cc2ae9dc2daff500dbb5cfa4a94754941f22a2fdab0a110a5976f1483c3bf1ae"
     },
     "dataList[id=9014303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Vulnerable] w następnej turze",
@@ -445,10 +431,9 @@
       "origin": "ai"
     },
     "dataList[id=9014303].levelList[level=1].name": {
-      "pl": "Twój Zegarek, jeśli wolno.",
+      "pl": "Proszę pokazać zegarek.",
       "kr_sha256": "d99c46b17eb0eac6748315d29118164a1c6b09f9c09ac744b944090613d4c5f9",
-      "en_sha256": "5b86c1af900d20456b6878616f3782dc112c5921e38cd4079a50bcf4b0d8eb01",
-      "origin": "ai"
+      "en_sha256": "5b86c1af900d20456b6878616f3782dc112c5921e38cd4079a50bcf4b0d8eb01"
     },
     "dataList[id=9014304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zużywa 1 Licznik [Vibration] na sobie, by nałożyć 1 Wrażliwości",
@@ -487,10 +472,9 @@
       "origin": "ai"
     },
     "dataList[id=9014304].levelList[level=1].name": {
-      "pl": "Egzekwuję Naliczenie.",
+      "pl": "Przeprowadzę przymusowy pobór.",
       "kr_sha256": "60584709bf26747b823e7f5d4bb2ab74dbf935863f2f97596f3d988b84e3939a",
-      "en_sha256": "8bf929dbd6858d91e4cd7bc26ec97cffaf535d53758aa3c36f5bcb50788f4382",
-      "origin": "ai"
+      "en_sha256": "8bf929dbd6858d91e4cd7bc26ec97cffaf535d53758aa3c36f5bcb50788f4382"
     },
     "dataList[id=9014305].levelList[level=1].desc": {
       "pl": "[StartBattle] zużywa 4 Liczniki [Vibration] i zyskuje +3 Licznika [TimeRentalTwo]\n[StartBattle] zyskuje +2 Licznika [Vibration]",
@@ -499,10 +483,9 @@
       "origin": "ai"
     },
     "dataList[id=9014305].levelList[level=1].name": {
-      "pl": "Wypożyczony Czas",
+      "pl": "Pożyczony czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
-      "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461",
-      "origin": "ai"
+      "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
     "dataList[id=9014401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przy 3+ Licznikach [Vibration], nakłada 3 [Vibration]",
@@ -523,10 +506,9 @@
       "origin": "ai"
     },
     "dataList[id=9014401].levelList[level=1].name": {
-      "pl": "Przygotowanie do Zbierania",
+      "pl": "Przygotowanie do poboru",
       "kr_sha256": "e3892f05cbdcbcc9267426e930c88c32ba2ec6b7c5e93ca7d9a7c6569bc6fb65",
-      "en_sha256": "21a99f4384ae4a511edfa28ed73cd9815b146670e23fb23542ed0a4e06b983e6",
-      "origin": "ai"
+      "en_sha256": "21a99f4384ae4a511edfa28ed73cd9815b146670e23fb23542ed0a4e06b983e6"
     },
     "dataList[id=9014402].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zużywa 1 Licznik [Vibration] na sobie, by nałożyć 2 [Paralysis] w następnej turze. nakłada 2 [Vibration]",
@@ -553,10 +535,9 @@
       "origin": "ai"
     },
     "dataList[id=9014402].levelList[level=1].name": {
-      "pl": "Pułapka Czasu T Corp.",
+      "pl": "Sidła czasu T Corp.",
       "kr_sha256": "41d8af5f56f8e9e36cd451080c06b483ae4991881cfca0870f576cd3f0c54df3",
-      "en_sha256": "167cfddd4657f4c1d8f6dfb26df06b62434b7504e86a07bac30e5b6fecc01c42",
-      "origin": "ai"
+      "en_sha256": "167cfddd4657f4c1d8f6dfb26df06b62434b7504e86a07bac30e5b6fecc01c42"
     },
     "dataList[id=9014403].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zużywa 2 Liczniki [Vibration] na sobie, by nałożyć 2 [Binding] w następnej turze",
@@ -577,10 +558,9 @@
       "origin": "ai"
     },
     "dataList[id=9014403].levelList[level=1].name": {
-      "pl": "Proszę Nie Ruszać się.",
+      "pl": "Proszę stać w miejscu.",
       "kr_sha256": "badb4ff6797ab616bc58a6d30fd7a6b3568c6a6977db241cc0c9ac5e192eec38",
-      "en_sha256": "64a25065c348f739493207c1b2d0833a6574aa8819a91d965ff844ab4eef5d23",
-      "origin": "ai"
+      "en_sha256": "64a25065c348f739493207c1b2d0833a6574aa8819a91d965ff844ab4eef5d23"
     },
     "dataList[id=9014404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zużywa 1 Licznik [Vibration] na sobie, by nałożyć 1 Wrażliwości",
@@ -619,10 +599,9 @@
       "origin": "ai"
     },
     "dataList[id=9014404].levelList[level=1].name": {
-      "pl": "Egzekwuję Naliczenie.",
+      "pl": "Przeprowadzę przymusowy pobór.",
       "kr_sha256": "60584709bf26747b823e7f5d4bb2ab74dbf935863f2f97596f3d988b84e3939a",
-      "en_sha256": "8bf929dbd6858d91e4cd7bc26ec97cffaf535d53758aa3c36f5bcb50788f4382",
-      "origin": "ai"
+      "en_sha256": "8bf929dbd6858d91e4cd7bc26ec97cffaf535d53758aa3c36f5bcb50788f4382"
     },
     "dataList[id=9014405].levelList[level=1].desc": {
       "pl": "[StartBattle] zużywa 4 Liczniki [Vibration] i zyskuje +3 Licznika [TimeRentalTwo]\n[StartBattle] zyskuje +2 Licznika [Vibration]",
@@ -631,10 +610,9 @@
       "origin": "ai"
     },
     "dataList[id=9014405].levelList[level=1].name": {
-      "pl": "Wypożyczony Czas",
+      "pl": "Pożyczony czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
-      "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461",
-      "origin": "ai"
+      "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
     "dataList[id=9101701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Vibration]",
@@ -655,10 +633,9 @@
       "origin": "ai"
     },
     "dataList[id=9101701].levelList[level=1].name": {
-      "pl": "Wstydu Nie Masz?",
+      "pl": "Wstydu nie masz?",
       "kr_sha256": "7981b0a391880d2123c8c91da6a3de23429a00613d1ebc5dfa008a0b78c4c229",
-      "en_sha256": "807634baea68b077c71eae5717299d72c4db3c752927a48fdeeaffc30f3b2997",
-      "origin": "ai"
+      "en_sha256": "807634baea68b077c71eae5717299d72c4db3c752927a48fdeeaffc30f3b2997"
     },
     "dataList[id=9101702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Vibration]",
@@ -679,10 +656,9 @@
       "origin": "ai"
     },
     "dataList[id=9101702].levelList[level=1].name": {
-      "pl": "Widzę, Wstydu Nie Masz",
+      "pl": "Widzę, że nie masz wstydu",
       "kr_sha256": "60a2fef6c65e94a423a132c27697d947b78bc6216c24d28f62af589a2c1b47a0",
-      "en_sha256": "ca6a2ca06ce4212bc54efc57f07a4d71d2e6887b54713d9b0393e4cf459c05a7",
-      "origin": "ai"
+      "en_sha256": "ca6a2ca06ce4212bc54efc57f07a4d71d2e6887b54713d9b0393e4cf459c05a7"
     },
     "dataList[id=9101703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Vibration]",
@@ -709,10 +685,9 @@
       "origin": "ai"
     },
     "dataList[id=9101703].levelList[level=1].name": {
-      "pl": "Zdołasz Ich Chronić?",
+      "pl": "Zdołasz ich obronić?",
       "kr_sha256": "80c6d69aac610f589b13e281ce7d81ac3313cfee2854b4609c3fd545337b8a01",
-      "en_sha256": "b90b880af1e77f8846ff77b06a0eaa424c297e67af45ef9d7bb3f00399366384",
-      "origin": "ai"
+      "en_sha256": "b90b880af1e77f8846ff77b06a0eaa424c297e67af45ef9d7bb3f00399366384"
     },
     "dataList[id=9101704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Vibration]",
@@ -739,10 +714,9 @@
       "origin": "ai"
     },
     "dataList[id=9101704].levelList[level=1].name": {
-      "pl": "Tej Broni Już Nie Użyjesz",
+      "pl": "Tej broni już nie użyjesz",
       "kr_sha256": "3026d53716f357baa7938e158852fa8753c30b4166884506e19ba04c7704c2b5",
-      "en_sha256": "c6582bae0e8150f0db0042b57ec0465fdea4665b5da405cf7b294ce38089c376",
-      "origin": "ai"
+      "en_sha256": "c6582bae0e8150f0db0042b57ec0465fdea4665b5da405cf7b294ce38089c376"
     },
     "dataList[id=9101705].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 10 [Vibration]",
@@ -763,10 +737,9 @@
       "origin": "ai"
     },
     "dataList[id=9101705].levelList[level=1].name": {
-      "pl": "Gotowy na Bitę?",
+      "pl": "Gotowy na lanie?",
       "kr_sha256": "7aa53cc98cea4317094e75043bb5e29aaafd7ddca4de21185f489a24de4494a4",
-      "en_sha256": "3dcb87311807c891d09a688a14cc2adc8da397245c6f0b4c513a6f6a20bf3ae7",
-      "origin": "ai"
+      "en_sha256": "3dcb87311807c891d09a688a14cc2adc8da397245c6f0b4c513a6f6a20bf3ae7"
     },
     "dataList[id=9101706].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje HP Tarczy równe 3 x (Licznik [Vibration] na sobie) (maks. 30)",
@@ -777,8 +750,7 @@
     "dataList[id=9101706].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9101707].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 10 [Vibration]",
@@ -829,10 +801,9 @@
       "origin": "ai"
     },
     "dataList[id=9101707].levelList[level=1].name": {
-      "pl": "Dla Większego Dobra",
+      "pl": "Zbiórka dla większego dobra",
       "kr_sha256": "a6d392b0dca6bbf0b229a42785a470ea8510ff4fe3120fc48f0d59fed764b1e0",
-      "en_sha256": "5d47399888143817f5af1e68a6e6cf757b416f2d9262ff66365b963a3bcc40c7",
-      "origin": "ai"
+      "en_sha256": "5d47399888143817f5af1e68a6e6cf757b416f2d9262ff66365b963a3bcc40c7"
     }
   }
 }

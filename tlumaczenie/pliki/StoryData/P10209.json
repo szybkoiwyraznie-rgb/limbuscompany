@@ -1,0 +1,219 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "W takim razie pozwolę sobie się oddalić. Smacznego.",
+      "kr_sha256": "adeba176ae962879f0a212adc3a10aa8bd089c60df162304e933302211089bac",
+      "en_sha256": "aacde6e0d41c0215043bd4eaf22fcf1ff52a2474fac19d3c01f42550a53c7fcf"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Państwo rozpoczęli już rozmowy.",
+      "kr_sha256": "638b005489bbf92687a32cdd7285977718c68dfb32e0dd08034e7bf2ae82069d",
+      "en_sha256": "ca631ac6a7f9ed1f15fc0facbbbf4398bbf6241242851e739153798ef9c06a53"
+    },
+    "dataList[id=11].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
+    },
+    "dataList[id=12].content": {
+      "pl": "Gościna była… bez zarzutu, jak sądzę. Nie muszę nawet pytać: jeszcze nigdy mnie nie zawiodłaś.",
+      "kr_sha256": "e7997014d4bf5210042d69b369dd65ec3f13db0bf666bbc9e5c7b1b9821598d5",
+      "en_sha256": "209ed5764e37591ccf0aa335d359c9fb24b61c2069634e9413f0c2ab33731730"
+    },
+    "dataList[id=13].content": {
+      "pl": "Dziękuję za tak wysoką ocenę.",
+      "kr_sha256": "56da2f519caed93e188885160421b859b41b950e71f35c1988e7707d25874124",
+      "en_sha256": "7becf9b5127615b0d380e539e22b19f5fc18cfb0bd3b7b16a0517eeec243523b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Oceniłam cię tylko tak, jak należało. Ale…",
+      "kr_sha256": "74ce8169534f03954ad3ba2519653a329e97ba4e9b083e2edaa8e52078a91e0a",
+      "en_sha256": "3bf8abf51742077aa3fb90038816d9a7b8fb769bb04c9eb1ea415aec732aaba4"
+    },
+    "dataList[id=15].content": {
+      "pl": "Chief Butler podeszła do jednych z drzwi, mierząc je bystrym spojrzeniem…",
+      "kr_sha256": "20d59674d6763b3f558afa2c964d06480a0fac6063fb0e34f5da618c2eb267e6",
+      "en_sha256": "2f94364e059a86b4d71a0003b7603a289c576cdd30d9084e2cfd53a9ef85b409"
+    },
+    "dataList[id=16].content": {
+      "pl": "i powoli, chłodno i bez cienia emocji przesunęła opuszkami palców po wąskiej szczelinie we framudze.",
+      "kr_sha256": "8d3312f8e8d4dcacae6dff41d4f4c2507e19b1b1d329901ea408296c26b7c14d",
+      "en_sha256": "d152005b38751e277b000c4e90a3a4a48787ad226231b652ee9792a676026fdb"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Najwyraźniej pozostali Butlerzy wciąż wymagają szkolenia.",
+      "kr_sha256": "f404de8794895fe1e94acb9e11fb901c5faf74ace624ee11eb64fa4d8996d190",
+      "en_sha256": "95a7f509d377bc2d12c12b53460d8546994775524bcc03410fb9690c5219c70f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Na jej palcach została krew, której ktoś nie zdążył zetrzeć.",
+      "kr_sha256": "ae762c1fba61099c0e49b06b6f1d6240057a64c9e3f6c7dd2cc65a6d5500edff",
+      "en_sha256": "5fe64ee0259ece0c659f666350da2a73470c95c40e8d9f5c5a189eee9dac304c"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ślady potyczki z nieproszonymi gośćmi, których “przyjęto” przed przybyciem zaproszonych, najwyraźniej nie zostały jeszcze do końca uprzątnięte.",
+      "kr_sha256": "4e123ceb567dd531615a6e2825cceabbb0dd6238a1823c334f29fdb3fad15aab",
+      "en_sha256": "fabfd91c18d281e595d5011e221acebde4717a8914d485a96c17c1d18f1fb0ad"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jadalnia pełna wytwornej muzyki i kosztownego światła.",
+      "kr_sha256": "5acd4e3a628cee2e653e79244ab67c61fc1fdb231033b68e7583a79112b3d556",
+      "en_sha256": "b86e48bfb5e88e4ae27d3948aadf0598e1fddb506e25743fcb027f64e0ffeff0"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Przepraszam.",
+      "kr_sha256": "46368d90de3fd49bbae9d0faa9fe1241f86c2e635132ec67e267dc4fc090b1d5",
+      "en_sha256": "c76ea3cfa661318e43b36497e3d00744799fd7dbb362ea0e344f8c3df8304633"
+    },
+    "dataList[id=21].content": {
+      "pl": "Odpowiadasz za kuchnię, więc nie sądzę, byś musiała przepraszać.",
+      "kr_sha256": "fec6fbb0cc5cbecb739a1ca4c99ec502eb7d218fff5510231ff4ef567b833525",
+      "en_sha256": "c2a0aaabb736618f7c3c342cf50f8eb0bfd107e4895a44b09a415e42836b6db7"
+    },
+    "dataList[id=22].content": {
+      "pl": "Uważam jednak, że trzeba ci powierzyć dopilnowanie, by Butlerzy odpowiedzialni za czystość dobrze zrozumieli moje uwagi.",
+      "kr_sha256": "e46aee5467554f99ffb08d9f19afe74fb20cb02e5ce7e87ef376ffb5672269ee",
+      "en_sha256": "c35727c8eb59abe98c61b4631491925eb8f9c642a0295ecf5178c416c375de25"
+    },
+    "dataList[id=23].content": {
+      "pl": "Zrozumiałam, proszę pani.",
+      "kr_sha256": "589f26adc58470cd00e0d748479d5d70606a8e97ab29e4c4fe36ecf418e98b44",
+      "en_sha256": "f5dce36cac1fca6523b13db04c92957cd73bc025da4a33bb7dc63b539843ece4"
+    },
+    "dataList[id=24].content": {
+      "pl": "Dobrze. Może zejdziesz teraz na dół? Trening przed polowaniem zapewne trwa.",
+      "kr_sha256": "f2b4366675e44c8bc22e483e6413d55dacd935bb30efd33b289bec225911973d",
+      "en_sha256": "16245274d7535151e3455f66782595b8e44715f082f2d1333022e8dbcd670aba"
+    },
+    "dataList[id=25].content": {
+      "pl": "Tak, wszystko przebiega tak, jak pani poleciła.",
+      "kr_sha256": "4783652483d4b9dddb9b24dc58245eacd885b446d401ef06126c79d326ba68e0",
+      "en_sha256": "5e5b76f9e872f2c0fecaaed6fa19db85195b015b3ab47a54491570b10bb83abc"
+    },
+    "dataList[id=26].content": {
+      "pl": "Faust skłoniła się krótko i ruszyła w swoją stronę.",
+      "kr_sha256": "a224e9f97dfc622fbb31e5c79e077ce6dcc9c82e99c486ba3c3ba70f4e7ec0d7",
+      "en_sha256": "b3c65ef6bb799a328ec7dc94459ad233c87abaabed99a7c57c5acebe98e7638e"
+    },
+    "dataList[id=27].content": {
+      "pl": "Po długim kluczeniu otworzyła drzwi w ustronnym miejscu i powoli zeszła po schodach…",
+      "kr_sha256": "0d10d70270d9925053c15785d315f3df043be90ebc1a4a81309fc80fd94eed83",
+      "en_sha256": "5a49eb364d5193cbbc8bbe0994f32f295756aee8c0ab00ec2027804e00e2f65b"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ach, pani Faust.",
+      "kr_sha256": "877f868135fcbd3435c221b9aaf157f3ea222343edb23f7248492239f9a88a9d",
+      "en_sha256": "26410f843fda52750e4e86eff19b0b6d0240121d153c5ea7c76931ecf12d6ec2"
+    },
+    "dataList[id=29].content": {
+      "pl": "Powitała ją mroczna piwnica, cała zbryzgana krwią.",
+      "kr_sha256": "9dc22952cf565d45440d72b6fb0de31a2d653a275e5daaaefab0ea2e8482dcdc",
+      "en_sha256": "65a11c5a7765f06e5f45f472d3d1c3d70007a182882a7e28b682e7f3ee2852e5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Faust skłoniła się lekko ludziom, których stroje już na pierwszy rzut oka zdradzały drogie materiały, i bezszelestnie, tyłem, wycofała się z sali, dokładnie tak, jak robiła to Chief Butler, za którą podążała.",
+      "kr_sha256": "3cc8f52a7a4d0fb9d15c4d561b4b3d60bd045b3e1331e2578e6ca187b60e40c7",
+      "en_sha256": "6d5e16096947b8b8d3c5ee224df94f5201d25208fc7d3e4a592abd1439f7b401"
+    },
+    "dataList[id=30].content": {
+      "pl": "Faust jednak przyjęła to jak coś zwyczajnego; nawet nie drgnęła jej brew, gdy spokojnie odezwała się:",
+      "kr_sha256": "db4c235c4e78df355d85bcb7142c7e884548a381b06aa583e251cec995dcb8ca",
+      "en_sha256": "c89bb143d766158e2f063ed3a05dfe4b72fdcf60d5093df52536476b0abf7a50"
+    },
+    "dataList[id=31].content": {
+      "pl": "Czy trening bojowy z udziałem nieproszonych gości przebiega bez zakłóceń?",
+      "kr_sha256": "d6f31e59b024c925c396af3c90167dd70d21cfbb64531fa390c57d66f11a1a03",
+      "en_sha256": "3dc25d0fb46e9029df4f3d108b78bcd7531bd66bf13f0c73976f89d9ef8996c7"
+    },
+    "dataList[id=32].content": {
+      "pl": "Tak. Prawie opanowałem już taktykę, o której mówiła pani Outis.",
+      "kr_sha256": "94829808102a32e5ac0f8d0dd5d18ae57bad4f6fc87f45ce2e984365c9cca438",
+      "en_sha256": "57c726e3f8d000faba33826c500518eb5d378a0e4c626c6dd2b423e8cd0e2923"
+    },
+    "dataList[id=33].content": {
+      "pl": "Rozumiem. Proszę kontynuować.",
+      "kr_sha256": "f648a913a72ae5d47a510607c14e2f0b480eb68671545e285daca96d034f776f",
+      "en_sha256": "fb2e1ec0ec8f2b38c6164ee71f27936c929a6f2666f454abd60ee82c74142ea6"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ach, i jeszcze jedno…",
+      "kr_sha256": "c55d1c1c51da914780405a1e3b941731e91f2164a02c3f8e201049207b930947",
+      "en_sha256": "bb9a16648b044c2a0b79f65b69f850c488af78688a4c91fcecec03cc28ec0371"
+    },
+    "dataList[id=35].content": {
+      "pl": "Pani Outis zwróciła uwagę na “sprzątanie po”.",
+      "kr_sha256": "2a693067d5bcd9eb97a629db563c5eb05da1fc9831ca3c60038466b8447f2b1f",
+      "en_sha256": "bd5c889a39ed44291be1a46d79b1b60fff871d8c88d3dac9b05f9f367c2d07b1"
+    },
+    "dataList[id=36].content": {
+      "pl": "Och, ja…",
+      "kr_sha256": "4f2bb2a68497a07dfe208caab39548fc7ab6d13fcc3dadbe04f3b9abba1dbad6",
+      "en_sha256": "7cc20e143c71f0a3a8d8d462cae11799c4eac38235679da930481d49d8b4820c"
+    },
+    "dataList[id=37].content": {
+      "pl": "Proszę zwracać uwagę również na krew w niewidocznych szczelinach. Tak, by goście, którzy nas odwiedzają, nie doznali żadnej przykrości.",
+      "kr_sha256": "72d9e5f8d850b40f1876ff4ba450a4ce47c73e1ccea57a7b7b100ef16705021e",
+      "en_sha256": "86e2e4c1c645d12e7f73fffcac1bff1a7518b81d9ea17e677fd75c6d935e414e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Tak… Będę uważał.",
+      "kr_sha256": "85a5982c223ef3e0839f6b78aa4656da8a7327f4309d9aeeb83d3e866873590b",
+      "en_sha256": "5202c731b86fcaa7d43bb0c0806a60d73b4aed6b6a248db350dbdd46d55abe09"
+    },
+    "dataList[id=39].content": {
+      "pl": "Zatem…",
+      "kr_sha256": "b466596d2fadc61b6a5cbda74d1c6e555f7f7b3b964c30308b634db322d9e638",
+      "en_sha256": "f87b0bf63a2813d0b418740e3705c3447991adc3bfd04b79435f08f9ac60ba8f"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Uff.",
+      "kr_sha256": "b76c63b2fd7a4bfae2d91106a959e6df5ab717357ba918e4ae79a4b16bfc9967",
+      "en_sha256": "2cb4c315aad7293f4342d8ca492d1d67727a8dc4f514a30e284da8b67e807725"
+    },
+    "dataList[id=40].content": {
+      "pl": "Po krótkim upomnieniu Faust owinęła pięść serwetką i, jakby dołączenie do szeregu było rzeczą oczywistą, weszła w ciemną głąb piwnicy.",
+      "kr_sha256": "d04269e216f4199d6bdbc59d862b5b4eab913e2e53ed5b45ab60a48315c72254",
+      "en_sha256": "f4b84af96c3da422a714430e38184d670ae6f97bd29d06984afe588caf8d064b"
+    },
+    "dataList[id=41].content": {
+      "pl": "Stamtąd bez przerwy dobiegały odgłosy skoków i rzutów, cięcia i rozdzierania.",
+      "kr_sha256": "6e2fe7cde0b7f629f333a54146953bbee3b0cdca7feb5e189aa8418ff59387c5",
+      "en_sha256": "ec2d42215b51c0237c85d9bd5cfb6af1124a3ac83c56a131ec07cbdc63965026"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Wkrótce dołączyły do nich nowe dźwięki, inne w tonie, i wszystkie razem niosły się dalej, bez końca.",
+      "kr_sha256": "e30f0118bb44b3e6db81c34359ba66d7621a1e06396ec7cfc56cf56f93412c63",
+      "en_sha256": "8bc9e115e845b94989a546acff5913d0b617f9e1649fed0c5ae57410f320ad46"
+    },
+    "dataList[id=4].content": {
+      "pl": "Dopiero kiedy szczelnie zamknęła drzwi i odeszła od nich na kilka kroków, pozwoliła sobie na ciche westchnienie.",
+      "kr_sha256": "fb0e95e11cc34b32c1c491cc14eef72f4d1053b078438382eae80b25dcbff905",
+      "en_sha256": "5c7e71a5569f399723d5ddd93013a96c5e5ab496aa5d74ebe2a1564e928df0d3"
+    },
+    "dataList[id=5].content": {
+      "pl": "Wiedziała bowiem, o czym będzie się tam rozmawiać.",
+      "kr_sha256": "0c10c98d5274898f13cfc051f1a639cffc56c664b879a307d1460f1ad3d44397",
+      "en_sha256": "27020076145be71d4fb85922f9a8058f579eaa3c9949419963deb99814b75ea9"
+    },
+    "dataList[id=6].content": {
+      "pl": "O polowaniu na wilka.",
+      "kr_sha256": "e90b8782a6aa223b67fd8c2dd8c3b12aee14eba4818e4bc83783c571d611aca1",
+      "en_sha256": "8b47777069f73d6ab08b10644cb91c414e032a6a5b77de6f6548450a57c31bd6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tak można by nazwać bitwę, którą knuli Butlerzy Rodu Edgarów i Wuthering Heights… a także dziedzic Rodu Edgarów i jego Chief Butler.",
+      "kr_sha256": "f3917c8e3985ebb30da34f04f3ab2cee876913adf75a8d439c3d30a8abb897d9",
+      "en_sha256": "68ee58eed16831e654a66f9c9c1ede712598991a48a91593e3cdbb123ea0ae96"
+    },
+    "dataList[id=8].content": {
+      "pl": "Początkiem całego planu była zapewne wieść, że ktoś, kogo niegdyś przygarnięto i wychowano w Wuthering Heights, wraca teraz do domu na czele armii jakby z samych umarłych, niosąc ze sobą upadek i zagładę.",
+      "kr_sha256": "bcc59198a73c44fc2ab63739af62a217cba78508bb624c3490e5c29ec24ec744",
+      "en_sha256": "9498393f72a29640efcd31b279bb88de937fb632d858defcd82a25a7515d4f37"
+    },
+    "dataList[id=9].content": {
+      "pl": "Pewnie właśnie dlatego ci, których łączyły tak zawikłane interesy, tym razem podali sobie ręce.",
+      "kr_sha256": "70fb68a55fe85ac37cbd8fc5879483e5a29f8a55d0bb43711b025538d5d8c00d",
+      "en_sha256": "541b8f069f2aef2da5062060b8c6f1fd3e12ea0163eb72946666ef1274f3faca"
+    }
+  }
+}

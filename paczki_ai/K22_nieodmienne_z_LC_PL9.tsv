@@ -1,0 +1,4 @@
+# K22 — imiona nieodmienne jak u Tłumacza w LC_PL9 (E-118): Ahab (86× u Tłumacza, zawsze „Ahab”; LC_PL9: „pozostanie Ahabem” → „pozostanie Ahab”), Queequeg (59×; LC_PL9: „Pokuta Queequega” → „Pokuta Queequeg”).
+# Kolumny: zakres (fragment KR / ^plik :: adres / @plik) / wzorzec regex / zamiana / uwaga. Tylko origin: ai; bez zmian interpunkcji i stylu.
+에이해브	\bAhab(a|em|owi|ie)\b	Ahab	에이해브 = Ahab (nieodmienne, Tłumacz)
+퀴케그	\bQueequeg(a|iem|owi|u)\b	Queequeg	퀴케그 = Queequeg (nieodmienne, Tłumacz)

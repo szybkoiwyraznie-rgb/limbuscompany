@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10507_1].dlg": {
+      "pl": "Kh.",
+      "kr_sha256": "d4531478d4083431bf3767813714bc51c0fdba26aafde86b75e8d5ee06df02de",
+      "en_sha256": "045046b35a53797d7bd0ed018bc9592f0635b84543215cbc0c2be638c3c5f934"
+    },
     "dataList[id=battle_clear_10507_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10507_1].dlg": {
+      "pl": "Załatwione. Można wykreślić linijkę z księgi.",
+      "kr_sha256": "5b8d354d7ea321dd52efb26b6330d077260ffcd090dc23144e5d4ae792b31a21",
+      "en_sha256": "5a79255356f74c2370d51187e3706f20e9c5501b7671f4452cc9e6f0c20598ca"
     },
     "dataList[id=battle_clear_ex_10507_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10507_1].dlg": {
+      "pl": "Oddano to, co otrzymano, zgodnie z Księgą zemsty. Tak kończy się tknięcie rodziny. Proszę o tym pamiętać.",
+      "kr_sha256": "7a430bc40ada77b6eb257c60197478838e0c31863aebda4f7003a897dcb14d10",
+      "en_sha256": "90d96c420c83779201c3fafb6ba2544b5962a67e6fa09f843d089cf2a222045a"
+    },
     "dataList[id=battle_dead_10507_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10507_1].dlg": {
+      "pl": "Na mnie… to się nie… skończy… Środkowy Palec pamięta…",
+      "kr_sha256": "1a9fe1dbe1e6a2f0cf500c2a017e94787bc884e74fc8daf7879d1237b1fcde22",
+      "en_sha256": "71cf38fcf5ee38fa9d0291cba8b9be8c1e13e2fae0263158c109fdd6d4c40152"
     },
     "dataList[id=battle_defeat_10507_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10507_1].dlg": {
+      "pl": "Nic się nie stało. Ich zbrodnie zapisano w księdze… Środkowy Palec pamięta. Rodzina z pewnością wkroczy.",
+      "kr_sha256": "331236fac71800e3203f47312b126e7dcd287520ff8ce75ab7dc78df0ad95152",
+      "en_sha256": "8e0711b1c3cf2f19b4b28f0946c184787ceaa46505f9fe417349ba6bd116366b"
+    },
     "dataList[id=battle_endcommand_10507_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10507_1].dlg": {
+      "pl": "Odpłacę.",
+      "kr_sha256": "1903123dd3b3af6b2fd8e31128ed8b9ad1a830ed66cf73a5c60a03acf194f6d7",
+      "en_sha256": "f8d24419de8d37edc946dfe8c747f58ef23667c0eaef26d6829536e429b36584"
     },
     "dataList[id=battle_enemy_break_10507_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10507_1].dlg": {
+      "pl": "Z takim przygotowaniem tknąłeś naszą rodzinę?",
+      "kr_sha256": "0b3a6eecc4d820c4ac521e3f1d66b08153f8c4b34f7f843d63542e9bf2f2fa4d",
+      "en_sha256": "dbe41b78268e750816ad77843fd24ab72b9f190b27def8d3403655d96a848094"
+    },
     "dataList[id=battle_kill_10507_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10507_1].dlg": {
+      "pl": "Odpłacono.",
+      "kr_sha256": "443a64025e7c1918cf5b815d02744af51a110e2b4d5844ed1a9b52e63193f0e2",
+      "en_sha256": "45660187ba0a87219474924f9657737ab9b4cc0823d21745f5bb4c0cf4a08e8d"
     },
     "dataList[id=battle_select_10507_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10507_1].dlg": {
+      "pl": "Czytam księgę.",
+      "kr_sha256": "1995cc00edc6ead5578052640a863260806a090e5799f632424d074333057c85",
+      "en_sha256": "fdf4a0a27f56c84d5696b2c75143b19e14a98f5ea190da4a104134aae62b0763"
+    },
     "dataList[id=battleentry_10507_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10507_1].dlg": {
+      "pl": "Rozgrzewka.",
+      "kr_sha256": "d20433cdc915c2ff5712849eca05fbaaa9bccab9f289d60cf6486aa0d2e80360",
+      "en_sha256": "eae7ceb986e1454b046a527f52452c01f4cc04eb1c81a3451a01ef135dbac1ef"
     },
     "dataList[id=choice_fail_n_10507_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10507_1].dlg": {
+      "pl": "… Zrobi to ktoś z rodziny, kto nadaje się lepiej ode mnie.",
+      "kr_sha256": "1fdd15284340402aa5bb610f604696515611df84f4c7468f61de6ee1112292c7",
+      "en_sha256": "3cb5d1bfe2fe733949a40e940b1d824a537de791c65ad1293032c6b54c43811f"
+    },
     "dataList[id=choice_success_p_10507_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10507_2].dlg": {
+      "pl": "Hm. Okazało się możliwe.",
+      "kr_sha256": "21a75fe9ff4f38bca375cb74bd67f166ac65da7508ab0998e8fc9b8791768613",
+      "en_sha256": "54bc7944326519ae6c1a18e5597e9852a5348ca2e3fb06b50eb033ffd7737d62"
     },
     "dataList[id=formation_10507_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10507_1].dlg": {
+      "pl": "Dla Starszych Braci i Sióstr.",
+      "kr_sha256": "795a220297fa725887e0992691c8ecb21ca1f1e2e61c48eb91478cdf8e34ef85",
+      "en_sha256": "d032663609aeb42c30b73ecc90af5f222899a5e2acf214539504c9de54c6dcbe"
+    },
     "dataList[id=gacksung_10507_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10507_1].dlg": {
+      "pl": "Czy coś panu zrobiono? Proszę podejść i opowiedzieć szczegółowo. Zapiszę to w księdze i z pewnością odpłacę.",
+      "kr_sha256": "1efabd23c1a2a0506834a61bffa93b642d13ebbd4d302ea02435889e2f42d418",
+      "en_sha256": "08ecddbd17510238d5a1be28cc13cea19d386fe48894174cb5c20458abbe91db"
     },
     "dataList[id=get_10507_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10507_1].dlg": {
+      "pl": "Meursault. Służę Starszemu Bratu.\nTo wszystko.",
+      "kr_sha256": "6dbed4a0a2bc26c6422cb4b399a3c53bb264167fcdf4509e75f5ed075ca4d897",
+      "en_sha256": "a8dda1df7d56c04bca3c6c943af2aecb354115fe5ea7c2d870f2043ee750ab01"
+    },
     "dataList[id=lobby_morning_10507_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10507_1].dlg": {
+      "pl": "Wstał pan. Przejdźmy razem do salonu. Pozostali Młodsi Bracia, Starsi Bracia i Starsze Siostry chcą z panem porozmawiać.",
+      "kr_sha256": "2adb14d9fb6a655826089ce88f35e56c3b0909159a699c5c681a57c1d741442e",
+      "en_sha256": "a86053f759cfa513540efb39a77b4a07802895100ca362b560d9b5ce1514aff6"
     },
     "dataList[id=lobby_night_10507_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10507_1].dlg": {
+      "pl": "Ja… zostałem wezwany przez Starszego Brata i muszę udać się do lokalu. Nie wolno opuścić popijawy ze Starszym Bratem. Taka jest zasada.",
+      "kr_sha256": "309490bebc6e54e9e1d2fb15fc31975099f935bc233f5a27bb9575db3beeecaf",
+      "en_sha256": "4891cbca170256ed3bcaddc9d01dfc8a27cb127cace5dee048571ce02dbafc6b"
+    },
     "dataList[id=lobby_noon_10507_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10507_1].dlg": {
+      "pl": "Jeśli nie ma pan zaplanowanych zajęć na zewnątrz, proszę zjeść posiłek z domownikami. Wspólne jedzenie i rozmowa to ważny punkt dnia w Środkowym Palcu.",
+      "kr_sha256": "d3529d21be4706eac11548d71aa28699dab1d4322b1a70a152e51c20bfbdba3c",
+      "en_sha256": "e48b92a6249310b687e19a97faaa9d9c74fb12b58c768ab22b6e6b7e38c200e6"
     },
     "dataList[id=neglect_10507_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10507_1].dlg": {
+      "pl": "Samotność… jest mi obca.",
+      "kr_sha256": "7e0df0364d788c66793d46b943b6391fdac425a0b51ccaf0cf4439fd17cced8d",
+      "en_sha256": "d2c983fcca877f5e91098b617865d11c47ea057d8ab53b5f2552a7531ea5fa23"
+    },
     "dataList[id=smalltalk_10507_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10507_1].dlg": {
+      "pl": "Wśród nas, Młodszych Braci, nie ma hierarchii. Nie jest to istotne. Wspieramy Starszych i siebie nawzajem. To wszystko.",
+      "kr_sha256": "db40489cb6c09e29c66206b4d85770e1be4f6bc4c37bf4b075efec39ebaed80a",
+      "en_sha256": "871092496beae1181300099cecdcb6f28dc1740efd90e0f0790b204b2e7a632b"
     },
     "dataList[id=smalltalk_10507_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10507_2].dlg": {
+      "pl": "Drobne pomyłki w rodzinie się zdarzają. Tuszowanie ich to moja drobna przyjemność. Nauczono mnie, że to jest lojalność.",
+      "kr_sha256": "5dcf11f72c9ca8faa6c2655d8359d8e8b79ef0186ce2a5bdab48be6947f7b8be",
+      "en_sha256": "2f648e94a96815ecedbe777c9134d3dcf6dc3cac1fbbb4df9616451f3521095d"
+    },
     "dataList[id=smalltalk_10507_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10507_3].dlg": {
+      "pl": "Łańcuch ten oznacza podobno więź i połączenie. Wszyscy jesteśmy skuci tym samym łańcuchem: dzielimy los, dźwigamy ten sam ciężar i tę samą odpowiedzialność.\nNie ma potrzeby go zdejmować, nie da się go zdjąć, a ci, którzy chcieliby go zdjąć, nie są potrzebni.",
+      "kr_sha256": "f3cc66759654e823c2e20b1c369bfcdaa6c88b79b13ab7e24ca0367f82679fdc",
+      "en_sha256": "77f3449d6e3dd27a37094d48356155dc1ded21f70ef83eb303706796b20c0fb2"
     },
     "dataList[id=smalltalk_10507_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10507_4].dlg": {
+      "pl": "W Księdze zemsty zapisano wiele rzeczy. Od sposobu pomszczenia śmierci towarzysza… po odpłatę za nadepnięcie na stopę na ulicy. Tym razem stosuje się… artykuł 3, ustęp 1…",
+      "kr_sha256": "1c930858eed28d787f383b4997013248597dcd6b1a83e8373ebf6b2e8f31f5f4",
+      "en_sha256": "2a8b0638879ee69b9ae67b0e2cc9e977d632b8476dbfef4e870cc89a70a10eba"
+    },
     "dataList[id=smalltalk_10507_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10507_5].dlg": {
+      "pl": "Środkowy Palec zawsze oddaje. Jeśli sprawca nie jest jednym z nas, nic nie jest drobnostką.",
+      "kr_sha256": "f2c6b20a85292df8249a8d187b4d7318593ceced687390e0c7a6ba12e970e2d3",
+      "en_sha256": "b853c2d88537cb325d9b3a9640fcb8d7dbd4d1f98c97caccad4d76ff3c77b2bf"
     }
   }
 }

@@ -157,13 +157,13 @@
       "origin": "ai"
     },
     "dataList[id=ego_gift_info].content": {
-      "pl": "Informacje o Darze E.G.O",
+      "pl": "Informacje o E.G.O Gift",
       "kr_sha256": "d5a9a0278f8957a9e77dee60b130243a8d3db648d19381bbcfce704a26c4ddce",
       "en_sha256": "ff4cb3c0b6dbaa1bee10455ee5461f61d932d6aa8bdfef1964bd2e625cc9b8e2",
       "origin": "ai"
     },
     "dataList[id=ego_gift_list].content": {
-      "pl": "Posiadane Dary E.G.O",
+      "pl": "Posiadane E.G.O Gift",
       "kr_sha256": "3b6da70991d9a6abb061f8efa0bcb760a73cdfdd49685156a526fd0c1c38b351",
       "en_sha256": "d41715f0374e06b8783b08b0162e3371acd7ff3dd1bac5b89fd409a2b4783b03",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1011].content": {
-      "pl": "Wyższa ranga pojawiających się Darów Podpalenia",
+      "pl": "Wyższa ranga pojawiających się Darów Oparzenia",
       "kr_sha256": "77e9b8f65ca3b71acfd869879a74cca3cd868c93b5b8dfe9c42fb1149fd81a5d",
       "en_sha256": "48c1c81f5567486b2b206ca367d93a577cb340a8db2b7b0915efcbdfe88183b2",
       "origin": "ai"
@@ -241,13 +241,13 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1013].content": {
-      "pl": "Wyższa ranga pojawiających się Darów Wstrząsu",
+      "pl": "Wyższa ranga pojawiających się Darów Drżenia",
       "kr_sha256": "7643f49feafb1315bc17456e1e1b8f1aac3f21154bae6d244ceb4c6f670e4879",
       "en_sha256": "bc515418b21919b2b9c70a0180693fe0d12f3ca38711626d9b25590ba6d9a0d2",
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1014].content": {
-      "pl": "Wyższa ranga pojawiających się Darów Rozdarcia",
+      "pl": "Wyższa ranga pojawiających się Darów Rozerwania",
       "kr_sha256": "80bfbeeed822f8e8e866217fd1d0d8d648e214447d93373dc94ddef249e1c4b5",
       "en_sha256": "ef14b78871541eaa63548eaf2001bbe463bbf2a392a0c97fc6e6faf09e045c52",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1041].content": {
-      "pl": "Liczba pojawiających się Darów Podpalenia +1",
+      "pl": "Liczba pojawiających się Darów Oparzenia +1",
       "kr_sha256": "46bf687339163edaa49234d3a791be55790491c3ec732623ea450f1e86f6803b",
       "en_sha256": "86e4e922f0e40ece17dedc4581f69feac6cb11f6e6de9cec43d07b8036f0fd85",
       "origin": "ai"
@@ -331,13 +331,13 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1043].content": {
-      "pl": "Liczba pojawiających się Darów Wstrząsu +1",
+      "pl": "Liczba pojawiających się Darów Drżenia +1",
       "kr_sha256": "1fa4ba771bd9cdb745aa00a86a7d207065d84d6291c451de0c3ae76b7ed71865",
       "en_sha256": "21c1cbf58e3c9ad394c2ef82ba0ea7f0e49765196f48c52e4be18110ceac3704",
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1044].content": {
-      "pl": "Liczba pojawiających się Darów Rozdarcia +1",
+      "pl": "Liczba pojawiających się Darów Rozerwania +1",
       "kr_sha256": "048bef5502ffe21c7b1b63221e2a55aeb3c3c7c852f1d057fedeaea4fdac1a7f",
       "en_sha256": "a9c2d454085c8ac9c9f34e344c93e2676bf534059768a6bb00d331957cca633a",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1061].content": {
-      "pl": "Odblokowanie 2 nowych Darów Podpalenia",
+      "pl": "Odblokowanie 2 nowych Darów Oparzenia",
       "kr_sha256": "3ed964c8ff1d01d499132f6c80f95dd049181029847088bc8381eb4a700fcd4f",
       "en_sha256": "fb455fac0213b54a107d385841bf84f3cef112f5e0e1b5b20848107756c900c4",
       "origin": "ai"
@@ -409,13 +409,13 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1063].content": {
-      "pl": "Odblokowanie 2 nowych Darów Wstrząsu",
+      "pl": "Odblokowanie 2 nowych Darów Drżenia",
       "kr_sha256": "848444be813289ce0d5dba4171053d8ff78cb97c8d33073319581f34110ff377",
       "en_sha256": "9f8e573d3aa9e6d24d0cc7184b0711bc82ac120d0b0114978fba2885d4a5a831",
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1064].content": {
-      "pl": "Odblokowanie 2 nowych Darów Rozdarcia",
+      "pl": "Odblokowanie 2 nowych Darów Rozerwania",
       "kr_sha256": "a4baddd68632269051eaad09ed03fd8b38c5264d2c25e5f1dce9dc64dbdc0d85",
       "en_sha256": "40ac7e639875a1dc7e3a1c7aee596788ed96b54df7adbd7ad4b7fac203003030",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1102].content": {
-      "pl": "Niższy koszt ulepszenia Darów Podpalenia",
+      "pl": "Niższy koszt ulepszenia Darów Oparzenia",
       "kr_sha256": "55c94b93fdbaa16710a7a1cc81aa68aca6e934720aef0e5b265e3dacc648b7de",
       "en_sha256": "aa6675fab6023e5faeb72790667fcc6a22254d35e8c2d13742ba523307c663d5",
       "origin": "ai"
@@ -529,13 +529,13 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1104].content": {
-      "pl": "Niższy koszt ulepszenia Darów Wstrząsu",
+      "pl": "Niższy koszt ulepszenia Darów Drżenia",
       "kr_sha256": "8baecbb5600b3c89d337d57e5cf243bf65fdeda4ab2640e8de28e67a39921e0d",
       "en_sha256": "aa16dc0e5239c3740a872acd3466adb15a843af94917048d574775f27a923924",
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1105].content": {
-      "pl": "Niższy koszt ulepszenia Darów Rozdarcia",
+      "pl": "Niższy koszt ulepszenia Darów Rozerwania",
       "kr_sha256": "7afa20e3e525b3944c705071dca0a11be7af4a1653090fb62d30736ce80efcca",
       "en_sha256": "4c2beff6cd24daea5022ef429561d08ebec5858030b21adf087e269a829bb3db",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1121].content": {
-      "pl": "Niższy koszt zakupu Darów Podpalenia",
+      "pl": "Niższy koszt zakupu Darów Oparzenia",
       "kr_sha256": "04aa9b8ec0440602b8aa86bf773275b2aaa0e41ee52e83b847bffc956ddc70fe",
       "en_sha256": "bec1f608de5a2104ca46a968c236491176f306e11d4ca254f5f0b88d76c69d92",
       "origin": "ai"
@@ -589,13 +589,13 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1123].content": {
-      "pl": "Niższy koszt zakupu Darów Wstrząsu",
+      "pl": "Niższy koszt zakupu Darów Drżenia",
       "kr_sha256": "f87080b9fceb88d6f1b69ae7f146607f88afaa140695e8fea353a23e7e8d296b",
       "en_sha256": "f00d6653f41fea7deef206d1cab85aa44bf7986a30d493c10c0c1d82d561689b",
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1124].content": {
-      "pl": "Niższy koszt zakupu Darów Rozdarcia",
+      "pl": "Niższy koszt zakupu Darów Rozerwania",
       "kr_sha256": "21ca07caf1bee6f8740bcc411e4541d3de6db2efdf3a057b56b93a2bbc1cdce7",
       "en_sha256": "f0ae55bd666fbd5b7b0e84e04e1e493a8468216e27bbef0179e36c3670d6c0bb",
       "origin": "ai"
@@ -679,13 +679,13 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1225].content": {
-      "pl": "Zadawane obrażenia Kłute +4%",
+      "pl": "Zadawane obrażenia Przebicia +4%",
       "kr_sha256": "f3eeef2aa3df2ef5ae2b62556e84f035dcfeb1063b667c7f3bed9a2bb631f01f",
       "en_sha256": "8c631dc5edc39f57ca46348b4c0f7ef98613fdec3ff78c6511f86a852231111e",
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1226].content": {
-      "pl": "Zadawane obrażenia Obuchowe +4%",
+      "pl": "Zadawane obrażenia Uderzenia +4%",
       "kr_sha256": "30ec5d6d3e9bd39a3b88d26c946d1bb1ddfe7d3c1ce352900fce8270e2b01d69",
       "en_sha256": "561992307a8aa79143a6cbe912678c7ffb74f175fed0ac8def3e2aacada5c0ab",
       "origin": "ai"
@@ -721,13 +721,13 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1235].content": {
-      "pl": "Odporność na Kłucie -0,1",
+      "pl": "Odporność na Przebicie -0,1",
       "kr_sha256": "7b089d317bb4abb17f715bdec76f5a76a67999620ad63cd9eff048675658891b",
       "en_sha256": "53e0118f0d2d661163adf9d37d1b993632294530f21c4b50f52c43d4c4a203b3",
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_1236].content": {
-      "pl": "Odporność na Obuch -0,1",
+      "pl": "Odporność na Uderzenie -0,1",
       "kr_sha256": "cbeb23f67f82caf3e8e32840adb17aabaa63edc731fe6a5e46a75753e0b69775",
       "en_sha256": "80ea130c9996a5147dc6cd05350fdfb241db08c9bdb2e2668bd5752146cec127",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_151].content": {
-      "pl": "Liczba wybieranych Darów E.G.O +1",
+      "pl": "Liczba wybieranych E.G.O Gift +1",
       "kr_sha256": "be03144d041ab9ad228b7b026ad37a4b4d2447fb3e00ac273231e2775997001b",
       "en_sha256": "fe3db1920e253d63eddde8df32a07868ebaebe705bc495e5f6d99dc31510287d",
       "origin": "ai"
@@ -751,7 +751,7 @@
       "origin": "ai"
     },
     "dataList[id=md3_buffs_summaryDesc_153].content": {
-      "pl": "Po wyborze początkowego Daru E.G.O otrzymujesz dodatkowo losowy Dar E.G.O rangi 4 wybranej kategorii",
+      "pl": "Po wyborze początkowego E.G.O Gift otrzymujesz dodatkowo losowy E.G.O Gift rangi 4 wybranej kategorii",
       "kr_sha256": "2902dc1f6efed06fcca0a3ab8cc2f317674651f6c8c18eec457d8392dddf2b8d",
       "en_sha256": "2a7f68634319aa3a4c16bf48d00e1bd29f34e88e1d6af40e5da837b13dda83cd",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_3_buffs_title_2].content": {
-      "pl": "Chwytanie Okazji",
+      "pl": "Łap okazję",
       "kr_sha256": "2cad27303c63c7ee710a558518dbacb1a289b0dc8bee7feec7c6b92713e3f039",
       "en_sha256": "38c70aaaeffc5c5ff68cabcb0c0c8c16cb7554204c12a31bfb26800a104bea47",
       "origin": "ai"
@@ -1021,13 +1021,13 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_give_up_ego_gift_ask].content": {
-      "pl": "Kontynuować bez wyboru Daru E.G.O?",
+      "pl": "Kontynuować bez wyboru E.G.O Gift?",
       "kr_sha256": "407b09a71fb6f0d061db97d2280efbf4b3012384e2a19023d9a78c613352fe0e",
       "en_sha256": "24cd20d760c41326ff41f35eb90fb8f93215e5ef139ff41230136293be8100ca",
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_hard_require_condition_ego_gacksung].content": {
-      "pl": "- Splot Nici E.G.O poz. 3",
+      "pl": "- Interpretacja Anomalii E.G.O poz. 3",
       "kr_sha256": "2f5a86c8945f19e97c072d9187be7e10186ee81fd88e425664b8d9c253fc7d7a",
       "en_sha256": "191c245c24971d6b3377e2626ca8946923f53995c15afc53561b1d52d5d000bc",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_rewards_back_to_lobby_desc].content": {
-      "pl": "Przejść do Okna?\nOkno odbioru nagród za wyprawę pojawi się ponownie przy kolejnym wejściu do Lustrzanych Lochów.",
+      "pl": "Przejść do Okna?\nOkno odbioru nagród za wyprawę pojawi się ponownie przy kolejnym wejściu do Lochów Lustra.",
       "kr_sha256": "71b1dddd7d5b1418e651e479d4b99a240e415c4f087a17bfe6764b72e8f336cb",
       "en_sha256": "dcffd50a7f4fcb66a68b424570b4b0ce5861351b935f12b62649b54fd9de0081",
       "origin": "ai"
@@ -1375,7 +1375,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_with_number].content": {
-      "pl": "Lustrzany Loch {0}",
+      "pl": "Loch Lustra {0}",
       "kr_sha256": "f4c655850f84986769fb689315e7746dd508e20fdb077d8a6471cf14e43beb68",
       "en_sha256": "48f54bf38a5861d5a847e8817b81e9f5778ea0ae04144ec088d21b6a11979bc5",
       "origin": "ai"

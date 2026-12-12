@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=2020511].levelList[level=1].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -15,11 +15,10 @@
     "dataList[id=2020511].levelList[level=1].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=3].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -45,11 +44,10 @@
     "dataList[id=2020511].levelList[level=3].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=4].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -75,11 +73,10 @@
     "dataList[id=2020511].levelList[level=4].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020511].levelList[level=5].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -111,11 +108,10 @@
     "dataList[id=2020511].levelList[level=5].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=1].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -141,11 +137,10 @@
     "dataList[id=2020521].levelList[level=1].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=3].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -177,11 +172,10 @@
     "dataList[id=2020521].levelList[level=3].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=4].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -213,11 +207,10 @@
     "dataList[id=2020521].levelList[level=4].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020521].levelList[level=5].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
@@ -261,8 +254,7 @@
     "dataList[id=2020521].levelList[level=5].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2020611].levelList[level=1].abName": {
       "pl": "Kaczka Czasu",
@@ -313,10 +305,9 @@
       "origin": "ai"
     },
     "dataList[id=2020611].levelList[level=1].name": {
-      "pl": "Wieczne Trwanie",
+      "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020611].levelList[level=3].abName": {
       "pl": "Kaczka Czasu",
@@ -367,10 +358,9 @@
       "origin": "ai"
     },
     "dataList[id=2020611].levelList[level=3].name": {
-      "pl": "Wieczne Trwanie",
+      "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020611].levelList[level=4].abName": {
       "pl": "Kaczka Czasu",
@@ -427,10 +417,9 @@
       "origin": "ai"
     },
     "dataList[id=2020611].levelList[level=4].name": {
-      "pl": "Wieczne Trwanie",
+      "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020621].levelList[level=1].abName": {
       "pl": "Kaczka Czasu",
@@ -475,10 +464,9 @@
       "origin": "ai"
     },
     "dataList[id=2020621].levelList[level=1].name": {
-      "pl": "Wieczne Trwanie",
+      "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020621].levelList[level=3].abName": {
       "pl": "Kaczka Czasu",
@@ -523,10 +511,9 @@
       "origin": "ai"
     },
     "dataList[id=2020621].levelList[level=3].name": {
-      "pl": "Wieczne Trwanie",
+      "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020621].levelList[level=4].abName": {
       "pl": "Kaczka Czasu",
@@ -577,13 +564,12 @@
       "origin": "ai"
     },
     "dataList[id=2020621].levelList[level=4].name": {
-      "pl": "Wieczne Trwanie",
+      "pl": "Wieczność",
       "kr_sha256": "b940d2e9bfc69971ea94eb9ea203dce1271076f78a550f1b2aaaf357afc4061c",
-      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456",
-      "origin": "ai"
+      "en_sha256": "05c3a7bd5d1b293995a0ccc52b2018002c4b37cff7a7c0af39dc83ef1f05b456"
     },
     "dataList[id=2020711].levelList[level=1].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -613,13 +599,12 @@
       "origin": "ai"
     },
     "dataList[id=2020711].levelList[level=1].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020711].levelList[level=3].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -649,13 +634,12 @@
       "origin": "ai"
     },
     "dataList[id=2020711].levelList[level=3].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020711].levelList[level=4].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -685,13 +669,12 @@
       "origin": "ai"
     },
     "dataList[id=2020711].levelList[level=4].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=1].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -721,13 +704,12 @@
       "origin": "ai"
     },
     "dataList[id=2020721].levelList[level=1].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=3].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -763,13 +745,12 @@
       "origin": "ai"
     },
     "dataList[id=2020721].levelList[level=3].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020721].levelList[level=4].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -799,19 +780,18 @@
       "origin": "ai"
     },
     "dataList[id=2020721].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\njeżeli suma Prędkości tej jednostki i celu wynosi 6+, +1 do Mocy Monety\n+1 do Mocy Monety za każde 7 [Burst] celu (maks. 2)\n[BeforeAttack] następnej tury zyskuje 2 [Agility]\n<style=\"highlight\">[EndSkill] jeżeli cel zostaje Oszołomiony lub pokonany, następnej tury zyskuje 1 [ShamrockResultUp]</style>",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\njeżeli suma Prędkości tej jednostki i celu wynosi 6+, +1 do Mocy Monety\n+1 do Mocy Monety za każde 7 [Burst] celu (maks. 2)\n[BeforeAttack] następnej tury zyskuje 2 [Agility]\n<style=\"highlight\">[EndSkill] jeżeli cel zostaje Przełamany lub pokonany, następnej tury zyskuje 1 [ShamrockResultUp]</style>",
       "kr_sha256": "2d2b911f809c5293f50469d05f65e93705ceaa9fd9dce45f41e53eab7dd23795",
       "en_sha256": "eb3a9b5d134548725b6b097f5643456e5f497e0083bde9a55b51f832202bd9a9",
       "origin": "ai"
     },
     "dataList[id=2020721].levelList[level=4].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2020811].levelList[level=1].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -823,13 +803,12 @@
       "origin": "ai"
     },
     "dataList[id=2020811].levelList[level=1].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020811].levelList[level=3].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -853,13 +832,12 @@
       "origin": "ai"
     },
     "dataList[id=2020811].levelList[level=3].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020811].levelList[level=4].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -883,31 +861,29 @@
       "origin": "ai"
     },
     "dataList[id=2020811].levelList[level=4].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020821].levelList[level=1].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
     },
     "dataList[id=2020821].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Sile [Breath] poniżej 20 zyskuje Siłę [Breath] do 20 i traci HP równe (zyskana Siła [Breath] x 2)% Maks. HP\n- ten efekt nie powoduje Oszołomienia ani śmierci\n[BeforeAttack] nakłada wszystkim sojusznikom Siłę [Breath] równą (najwyższemu Rezonansowi) (maks. 4)\n- przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Breath] jednostkom objętym i nakłada na nie 1 [ReleaseBreath] oraz 1 [IndigoDamageUp] następnej tury",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Sile [Breath] poniżej 20 zyskuje Siłę [Breath] do 20 i traci HP równe (zyskana Siła [Breath] x 2)% Maks. HP\n- ten efekt nie powoduje Przełamania ani śmierci\n[BeforeAttack] nakłada wszystkim sojusznikom Siłę [Breath] równą (najwyższemu Rezonansowi) (maks. 4)\n- przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Breath] jednostkom objętym i nakłada na nie 1 [ReleaseBreath] oraz 1 [IndigoDamageUp] następnej tury",
       "kr_sha256": "9877ec77bc88c2a015c4f98cd04b47acc2225d46bce5b4a159e98fbd00456806",
       "en_sha256": "2c91ec6d4b9e4b253c207239ce3b34c9caff864e3279102b07f2a0458d992df4",
       "origin": "ai"
     },
     "dataList[id=2020821].levelList[level=1].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020821].levelList[level=3].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -925,19 +901,18 @@
       "origin": "ai"
     },
     "dataList[id=2020821].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Sile [Breath] poniżej 20 zyskuje Siłę [Breath] do 20 i traci HP równe (zyskana Siła [Breath] x 2)% Maks. HP\n- ten efekt nie powoduje Oszołomienia ani śmierci\n[BeforeAttack] nakłada wszystkim sojusznikom Siłę [Breath] równą (najwyższemu Rezonansowi) (maks. <style=\"highlight\">6</style>)\n- przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Breath] jednostkom objętym i nakłada na nie 1 [ReleaseBreath] oraz 1 [IndigoDamageUp] następnej tury",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Sile [Breath] poniżej 20 zyskuje Siłę [Breath] do 20 i traci HP równe (zyskana Siła [Breath] x 2)% Maks. HP\n- ten efekt nie powoduje Przełamania ani śmierci\n[BeforeAttack] nakłada wszystkim sojusznikom Siłę [Breath] równą (najwyższemu Rezonansowi) (maks. <style=\"highlight\">6</style>)\n- przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Breath] jednostkom objętym i nakłada na nie 1 [ReleaseBreath] oraz 1 [IndigoDamageUp] następnej tury",
       "kr_sha256": "9cf085a559ad2454be82aa0e764b8afba678828e013a0bda0d373ebb3f00aeb1",
       "en_sha256": "a816f7b7cec0cd22d586a487cefa628a2a5f30b77d899bae107fbaa0e5ec902c",
       "origin": "ai"
     },
     "dataList[id=2020821].levelList[level=3].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020821].levelList[level=4].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -955,16 +930,15 @@
       "origin": "ai"
     },
     "dataList[id=2020821].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Sile [Breath] poniżej 20 zyskuje Siłę [Breath] do 20 i traci HP równe (zyskana Siła [Breath] x 2)% Maks. HP\n- ten efekt nie powoduje Oszołomienia ani śmierci\n[BeforeAttack] nakłada wszystkim sojusznikom Siłę [Breath] równą (najwyższemu Rezonansowi) (maks. 6)\n- przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Breath] jednostkom objętym i nakłada na nie 1 [ReleaseBreath] oraz 1 [IndigoDamageUp] następnej tury<style=\"highlight\"></style>",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy Sile [Breath] poniżej 20 zyskuje Siłę [Breath] do 20 i traci HP równe (zyskana Siła [Breath] x 2)% Maks. HP\n- ten efekt nie powoduje Przełamania ani śmierci\n[BeforeAttack] nakłada wszystkim sojusznikom Siłę [Breath] równą (najwyższemu Rezonansowi) (maks. 6)\n- przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Breath] jednostkom objętym i nakłada na nie 1 [ReleaseBreath] oraz 1 [IndigoDamageUp] następnej tury<style=\"highlight\"></style>",
       "kr_sha256": "5b7b96cacbd7ad7044260c9c1c7f8d4c0271234d80fd9b03f23e02073224b9e7",
       "en_sha256": "94b4ad10a5fb444a649a78d2be397ce56210e22e946cf2c097d795402f8e4786",
       "origin": "ai"
     },
     "dataList[id=2020821].levelList[level=4].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2020911].levelList[level=1].abName": {
       "pl": "Kal'tsit",
@@ -991,10 +965,9 @@
       "origin": "ai"
     },
     "dataList[id=2020911].levelList[level=1].name": {
-      "pl": "Rozkaz : Roztopienie",
+      "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020911].levelList[level=3].abName": {
       "pl": "Kal'tsit",
@@ -1021,10 +994,9 @@
       "origin": "ai"
     },
     "dataList[id=2020911].levelList[level=3].name": {
-      "pl": "Rozkaz : Roztopienie",
+      "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020911].levelList[level=4].abName": {
       "pl": "Kal'tsit",
@@ -1051,10 +1023,9 @@
       "origin": "ai"
     },
     "dataList[id=2020911].levelList[level=4].name": {
-      "pl": "Rozkaz : Roztopienie",
+      "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020921].levelList[level=1].abName": {
       "pl": "Kal'tsit",
@@ -1087,16 +1058,15 @@
       "origin": "ai"
     },
     "dataList[id=2020921].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku\n[EndSkill] zyskuje 4 [CuredFilm]\n[EndSkill] jeżeli obrażenia tej Umiejętności nie Oszołomiły ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą otrzymanym obrażeniom HP z tego efektu\n- te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [CuredFilm] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [AttackDmgUp] (1 raz na turę)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku\n[EndSkill] zyskuje 4 [CuredFilm]\n[EndSkill] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą otrzymanym obrażeniom HP z tego efektu\n- te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [CuredFilm] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [AttackDmgUp] (1 raz na turę)",
       "kr_sha256": "f4b8d7259fe7c3363fadfb40bac52fd42f69d57585ffa4cd13fdd331883f307d",
       "en_sha256": "8231ed233245a27ac72d140a6575ce1c3bdc4c51d1ed5cec94ed158c08f44742",
       "origin": "ai"
     },
     "dataList[id=2020921].levelList[level=1].name": {
-      "pl": "Rozkaz : Roztopienie",
+      "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020921].levelList[level=3].abName": {
       "pl": "Kal'tsit",
@@ -1135,16 +1105,15 @@
       "origin": "ai"
     },
     "dataList[id=2020921].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">jeżeli cel główny ma 6+ (Siła [Burst] + Licznik [Burst]), +1 do Mocy Bazowej</style>\n[BeforeAttack] przy <style=\"highlight\">3</style>+ najwyższego Rezonansu zyskuje +1 Wagi Ataku\n[EndSkill] zyskuje <style=\"highlight\">7</style> [CuredFilm]\n[EndSkill] jeżeli obrażenia tej Umiejętności nie Oszołomiły ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą otrzymanym obrażeniom HP z tego efektu\n- te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [CuredFilm] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [AttackDmgUp] (1 raz na turę)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">jeżeli cel główny ma 6+ (Siła [Burst] + Licznik [Burst]), +1 do Mocy Bazowej</style>\n[BeforeAttack] przy <style=\"highlight\">3</style>+ najwyższego Rezonansu zyskuje +1 Wagi Ataku\n[EndSkill] zyskuje <style=\"highlight\">7</style> [CuredFilm]\n[EndSkill] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą otrzymanym obrażeniom HP z tego efektu\n- te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [CuredFilm] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [AttackDmgUp] (1 raz na turę)",
       "kr_sha256": "267d6ab377f3aa96fe1e61d8dd0863594e57ee64511545ef8612a55f33c3bafc",
       "en_sha256": "74e61c1017dba3c0631e562d00e898a633a835c225971c7e7539f16216d06c8f",
       "origin": "ai"
     },
     "dataList[id=2020921].levelList[level=3].name": {
-      "pl": "Rozkaz : Roztopienie",
+      "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2020921].levelList[level=4].abName": {
       "pl": "Kal'tsit",
@@ -1183,7 +1152,7 @@
       "origin": "ai"
     },
     "dataList[id=2020921].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[OnStartCoin] jeżeli obrażenia tej Umiejętności nie Oszołomiły ani nie zabiły żadnego celu, zadaje +30% obrażeń</style>",
+      "pl": "<style=\"highlight\">[OnStartCoin] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, zadaje +30% obrażeń</style>",
       "kr_sha256": "8cdfee154266d1bef34df93dc10c2a3ea68dac9e50ffd82799d97a74be20430b",
       "en_sha256": "9d421b11d22c6fd105fc9a027b5080e5db6947826b76bfd48f7a1b11cb80eeb1",
       "origin": "ai"
@@ -1195,19 +1164,18 @@
       "origin": "ai"
     },
     "dataList[id=2020921].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">+1 do Mocy Bazowej za każde 6 (Siła [Burst] + Licznik [Burst]) na celu głównym (maks. 2)</style>\n<style=\"highlight\">[BeforeAttack] zyskuje +1 Wagi Ataku za każde 3 najwyższego Rezonansu (maks. 2)</style>\n[EndSkill] zyskuje <style=\"highlight\">10</style> [CuredFilm]\n[EndSkill] jeżeli obrażenia tej Umiejętności nie Oszołomiły ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą <style=\"highlight\">(otrzymanym obrażeniom HP z tego efektu x 2)</style>\n- te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [CuredFilm] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [AttackDmgUp] (1 raz na turę)",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">+1 do Mocy Bazowej za każde 6 (Siła [Burst] + Licznik [Burst]) na celu głównym (maks. 2)</style>\n<style=\"highlight\">[BeforeAttack] zyskuje +1 Wagi Ataku za każde 3 najwyższego Rezonansu (maks. 2)</style>\n[EndSkill] zyskuje <style=\"highlight\">10</style> [CuredFilm]\n[EndSkill] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, otrzymuje obrażenia HP równe 20% Maks. HP tej jednostki i zyskuje Tarczę równą <style=\"highlight\">(otrzymanym obrażeniom HP z tego efektu x 2)</style>\n- te obrażenia nie zabijają tej jednostki. Na koniec tury Licznik [CuredFilm] zostaje zmaksymalizowany, a następnej tury zyskuje 2 [AttackDmgUp] (1 raz na turę)",
       "kr_sha256": "94b859c48075f9bbd46c739b88ba2855b028ebeefbfef10d06f32c7f785e594b",
       "en_sha256": "3c653f68ac2879674907bf3f017c8093c005c020d50828241d1476c5edcc8040",
       "origin": "ai"
     },
     "dataList[id=2020921].levelList[level=4].name": {
-      "pl": "Rozkaz : Roztopienie",
+      "pl": "Rozkaz: Stopienie",
       "kr_sha256": "902b6615166eaee104717fa61d3886e6467932240a135556a1b98dd94158aa25",
-      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf",
-      "origin": "ai"
+      "en_sha256": "32a302bf4d6354abc9eb679089ef3451dad97738f02787fa82949d846c4bc9bf"
     },
     "dataList[id=2021011].levelList[level=1].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1231,13 +1199,12 @@
       "origin": "ai"
     },
     "dataList[id=2021011].levelList[level=1].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021011].levelList[level=3].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1267,13 +1234,12 @@
       "origin": "ai"
     },
     "dataList[id=2021011].levelList[level=3].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021011].levelList[level=4].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1309,13 +1275,12 @@
       "origin": "ai"
     },
     "dataList[id=2021011].levelList[level=4].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=1].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1345,13 +1310,12 @@
       "origin": "ai"
     },
     "dataList[id=2021021].levelList[level=1].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=3].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1387,13 +1351,12 @@
       "origin": "ai"
     },
     "dataList[id=2021021].levelList[level=3].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021021].levelList[level=4].abName": {
-      "pl": "Ćma Szkarłatnego Płomienia",
+      "pl": "Ćma Płomiennego Kwiatu",
       "kr_sha256": "e62537de8100f88a4a00a3df455754b4cc28d307f814c5f56a08fb201f26204e",
       "en_sha256": "90d6003c546111f17f336276bf94abb5ee1edc2c92b00cfa9e70eec1e0e94a8f",
       "origin": "ai"
@@ -1435,10 +1398,9 @@
       "origin": "ai"
     },
     "dataList[id=2021021].levelList[level=4].name": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
-      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
-      "origin": "ai"
+      "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c"
     },
     "dataList[id=2021111].levelList[level=1].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1447,16 +1409,15 @@
       "origin": "ai"
     },
     "dataList[id=2021111].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nPrzy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Posępności, Pychy i Zawiści\nprzy 1+ [BulletHole] uruchamia się zamiast tego jako „Boucher un trou”\nTa Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia\n[EndSkill] zyskuje 5 [BulletHole]\n[EndSkill] zyskuje 5 Siły [Breath]\n[EndSkill] zyskuje +3 Licznika [Breath]\n[EndSkill] zyskuje +5 Licznika [Charge]\n[EndSkill] zyskuje 4 [BlackWingHole]",
+      "pl": "[CantDuel]\nPrzy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Przygnębienia, Pychy i Zazdrości\nprzy 1+ [BulletHole] uruchamia się zamiast tego jako „Boucher un trou”\nTa Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia\n[EndSkill] zyskuje 5 [BulletHole]\n[EndSkill] zyskuje 5 Siły [Breath]\n[EndSkill] zyskuje +3 Licznika [Breath]\n[EndSkill] zyskuje +5 Licznika [Charge]\n[EndSkill] zyskuje 4 [BlackWingHole]",
       "kr_sha256": "df0f12236cb063f584c0d9ca82e41c7a0523f8a7706d693964f23b7c9d40af42",
       "en_sha256": "6c765ed2c50c44221dfcfd1522553ad0db5ba02ad616efa639c091550a9ea97e",
       "origin": "ai"
     },
     "dataList[id=2021111].levelList[level=1].name": {
-      "pl": "Le Trou",
+      "pl": "Dziura (le trou)",
       "kr_sha256": "5e97165c739f6ee36f96a1119577cb7e4885a307874b965eec6f15f1d5488451",
-      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa",
-      "origin": "ai"
+      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa"
     },
     "dataList[id=2021111].levelList[level=3].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1465,16 +1426,15 @@
       "origin": "ai"
     },
     "dataList[id=2021111].levelList[level=3].desc": {
-      "pl": "[CantDuel]\nPrzy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Posępności, Pychy i Zawiści\nprzy 1+ [BulletHole] uruchamia się zamiast tego jako „Boucher un trou”\nTa Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia\n[EndSkill] zyskuje 5 [BulletHole]\n[EndSkill] zyskuje 5 Siły [Breath]\n[EndSkill] zyskuje +3 Licznika [Breath]\n[EndSkill] zyskuje +5 Licznika [Charge]\n[EndSkill] zyskuje 4 [BlackWingHole]",
+      "pl": "[CantDuel]\nPrzy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Przygnębienia, Pychy i Zazdrości\nprzy 1+ [BulletHole] uruchamia się zamiast tego jako „Boucher un trou”\nTa Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia\n[EndSkill] zyskuje 5 [BulletHole]\n[EndSkill] zyskuje 5 Siły [Breath]\n[EndSkill] zyskuje +3 Licznika [Breath]\n[EndSkill] zyskuje +5 Licznika [Charge]\n[EndSkill] zyskuje 4 [BlackWingHole]",
       "kr_sha256": "df0f12236cb063f584c0d9ca82e41c7a0523f8a7706d693964f23b7c9d40af42",
       "en_sha256": "6c765ed2c50c44221dfcfd1522553ad0db5ba02ad616efa639c091550a9ea97e",
       "origin": "ai"
     },
     "dataList[id=2021111].levelList[level=3].name": {
-      "pl": "Le Trou",
+      "pl": "Dziura (le trou)",
       "kr_sha256": "5e97165c739f6ee36f96a1119577cb7e4885a307874b965eec6f15f1d5488451",
-      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa",
-      "origin": "ai"
+      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa"
     },
     "dataList[id=2021111].levelList[level=4].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1483,16 +1443,15 @@
       "origin": "ai"
     },
     "dataList[id=2021111].levelList[level=4].desc": {
-      "pl": "[CantDuel]\nPrzy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Posępności, Pychy i Zawiści\nprzy 1+ [BulletHole] uruchamia się zamiast tego jako „Boucher un trou”\nTa Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia\n[EndSkill] zyskuje 5 [BulletHole]\n[EndSkill] zyskuje 5 Siły [Breath]\n[EndSkill] zyskuje +3 Licznika [Breath]\n[EndSkill] zyskuje +5 Licznika [Charge]\n[EndSkill] zyskuje 4 [BlackWingHole]",
+      "pl": "[CantDuel]\nPrzy pierwszym użyciu w walce zużywa o 5 mniej SP oraz o 2 mniej zasobów E.G.O: Przygnębienia, Pychy i Zazdrości\nprzy 1+ [BulletHole] uruchamia się zamiast tego jako „Boucher un trou”\nTa Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty zewnętrzne nie mogą wyzwolić jej ponownego użycia\n[EndSkill] zyskuje 5 [BulletHole]\n[EndSkill] zyskuje 5 Siły [Breath]\n[EndSkill] zyskuje +3 Licznika [Breath]\n[EndSkill] zyskuje +5 Licznika [Charge]\n[EndSkill] zyskuje 4 [BlackWingHole]",
       "kr_sha256": "df0f12236cb063f584c0d9ca82e41c7a0523f8a7706d693964f23b7c9d40af42",
       "en_sha256": "6c765ed2c50c44221dfcfd1522553ad0db5ba02ad616efa639c091550a9ea97e",
       "origin": "ai"
     },
     "dataList[id=2021111].levelList[level=4].name": {
-      "pl": "Le Trou",
+      "pl": "Dziura (le trou)",
       "kr_sha256": "5e97165c739f6ee36f96a1119577cb7e4885a307874b965eec6f15f1d5488451",
-      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa",
-      "origin": "ai"
+      "en_sha256": "23034607a7a6489a6e78f705645b8d98a20efdc97defbb946a8d85f12016f9aa"
     },
     "dataList[id=2021112].levelList[level=1].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1525,10 +1484,9 @@
       "origin": "ai"
     },
     "dataList[id=2021112].levelList[level=1].name": {
-      "pl": "Boucher un trou",
+      "pl": "Załatać (boucher un trou)",
       "kr_sha256": "d94f18642d8b952bfadc604fca01f951183ba09afab01e58964fd10dba37ae56",
-      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc",
-      "origin": "ai"
+      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc"
     },
     "dataList[id=2021112].levelList[level=3].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1561,10 +1519,9 @@
       "origin": "ai"
     },
     "dataList[id=2021112].levelList[level=3].name": {
-      "pl": "Boucher un trou",
+      "pl": "Załatać (boucher un trou)",
       "kr_sha256": "d94f18642d8b952bfadc604fca01f951183ba09afab01e58964fd10dba37ae56",
-      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc",
-      "origin": "ai"
+      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc"
     },
     "dataList[id=2021112].levelList[level=4].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1597,10 +1554,9 @@
       "origin": "ai"
     },
     "dataList[id=2021112].levelList[level=4].name": {
-      "pl": "Boucher un trou",
+      "pl": "Załatać (boucher un trou)",
       "kr_sha256": "d94f18642d8b952bfadc604fca01f951183ba09afab01e58964fd10dba37ae56",
-      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc",
-      "origin": "ai"
+      "en_sha256": "ec25b1138dd40d7a8c1181b159e725ddcbf4232be8551ec6766ab4fa0963f3cc"
     },
     "dataList[id=2021121].levelList[level=1].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1647,8 +1603,7 @@
     "dataList[id=2021121].levelList[level=1].name": {
       "pl": "Dziura",
       "kr_sha256": "bdf45aec9d9cea46cc2fabed2c23c3aa0bd92adca0c1ca071b71cba929c51433",
-      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73",
-      "origin": "ai"
+      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73"
     },
     "dataList[id=2021121].levelList[level=3].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1695,8 +1650,7 @@
     "dataList[id=2021121].levelList[level=3].name": {
       "pl": "Dziura",
       "kr_sha256": "bdf45aec9d9cea46cc2fabed2c23c3aa0bd92adca0c1ca071b71cba929c51433",
-      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73",
-      "origin": "ai"
+      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73"
     },
     "dataList[id=2021121].levelList[level=4].abName": {
       "pl": "Wydrążony Człowiek",
@@ -1743,8 +1697,7 @@
     "dataList[id=2021121].levelList[level=4].name": {
       "pl": "Dziura",
       "kr_sha256": "bdf45aec9d9cea46cc2fabed2c23c3aa0bd92adca0c1ca071b71cba929c51433",
-      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73",
-      "origin": "ai"
+      "en_sha256": "07e7305c53404dc1f5780fd802a6c69f837bbadd142d5f67f4f1109f16ffaa73"
     }
   }
 }

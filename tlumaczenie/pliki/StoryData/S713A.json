@@ -1,0 +1,34 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "A teraz czas, który nasi mali przyjaciele lubią najbardziej!",
+      "kr_sha256": "15c8615d7be15aaddae6099b83a1eef4a82b233151377077c10d8180215355e2",
+      "en_sha256": "b9de1962ab24564b877874680e9b8b64f564ad3ee6626bd98e8808a6e223e044"
+    },
+    "dataList[id=1].content": {
+      "pl": "Czyli: “To ja jestem Fikserem tej strefy”!",
+      "kr_sha256": "4c9306ca3ab7e928a9d6efa3c5747b3cd43cdaf8016bfa380528ce82563e8a7d",
+      "en_sha256": "c202d1f8ed79d63c74b249d352eef8ce671e1437231aa65c668af5afa4347e59"
+    },
+    "dataList[id=2].content": {
+      "pl": "Kiedy pojawią się Krwiopijcy, trzeba ich dzielnie przegonić zabawkowymi pałkami, które rozdawaliśmy przy wejściu!",
+      "kr_sha256": "5d49d1db11f6f9f1488d1fa5b39ec7f0f54284adfc6cbe30390350e2bcd377df",
+      "en_sha256": "2d680f27cb64340d2b2341776c1b01b27809375f9dadcdc81e0d62eb68c8232a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dorośli też mogą się bawić! Ognisty sposób, żeby jednym ciosem pozbyć się stresu…",
+      "kr_sha256": "01d7cf51cd670e8268de334dcc2b8cc73d043edeb6c1deafa7f5db7bdc16a16f",
+      "en_sha256": "ddf0e7405b4c88b78f36f0299d54e6ab81dae9f3e76304cf6a24c2e6e43233d9"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie! Nie potrzeba już Krwiopijców, którzy udają, że boli ich cios jakąś tam zabawkową pałką.",
+      "kr_sha256": "13c7e7e9ab73b0b5e8e2a868d966fb484ca6c1ef8055139801c0499d85fb1026",
+      "en_sha256": "3ecee240a5671e9c9cb0a6a92039eabb1a90c0c9c05be9242291ca1e307e17fd"
+    },
+    "dataList[id=5].content": {
+      "pl": "Bo zostali tu już tylko… prawdziwi.",
+      "kr_sha256": "da59e3efdc629560d80bebeb0cecd377a407f5650ed9713804cda76782108ca6",
+      "en_sha256": "a3b7a024cfcd0dc1f808354798d1d8b29c308d726ffe12d648e150aacdeaf446"
+    }
+  }
+}

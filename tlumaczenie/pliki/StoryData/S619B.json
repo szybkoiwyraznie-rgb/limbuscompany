@@ -1,0 +1,89 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Co wy… tu wyprawiacie?",
+      "kr_sha256": "82781c8a4f0f3456c08ee4d3e7870d140b5658415f90594c397becefd488c51e",
+      "en_sha256": "ff456d318bdbee3609a0d7bd18cdda792d21eb5ee110f8de1408c0acfc3547f9"
+    },
+    "dataList[id=10].content": {
+      "pl": "Gadaj lepiej, co kombinowaliście w pokoju Catherine.",
+      "kr_sha256": "76448e75b2451ac0a8cea444d6e3473e68a4ca2215a9a8bd84ae238aca3c52bf",
+      "en_sha256": "97c0419debb93a19693fceeb5998ce87331ce1d3923e54f3605a4f6b6c9dd5a2"
+    },
+    "dataList[id=11].content": {
+      "pl": "Już było powiedziane… że sprzątamy pokój, Heathcliff.",
+      "kr_sha256": "9c29ae38c7f65ec73d6ad6a12682a1a73fb1c77055c885758927b1f50ee74f92",
+      "en_sha256": "a7f1fca5158c633b4897ff0828f320d41479637121eb7be9c816d21767763e3d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Chyba że i ty zbratałeś się z Dead Rabbits, z tą hołotą.",
+      "kr_sha256": "6bbbda978087fdaba0e3effdf847ee0885bef24b911484cab6d41a96c613504b",
+      "en_sha256": "8337cf45a4c1abeaece1fea9e9888498b7995801cec98f71d72740d2fc97d89b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Od razu widać, że służycie temu wychuchanemu, lalusiowatemu Lintonowi. Tak samo nie łapiecie, co się do was mówi.",
+      "kr_sha256": "7991da99507c222b930ee3328dd24d301dd277975601d9fb80234881c22537b4",
+      "en_sha256": "49bf23b84779e2cdfcb425dd070dbd78800526433ae29a21d6fcba59c3de13b1"
+    },
+    "dataList[id=14].content": {
+      "pl": "Za daleko się posuwasz.",
+      "kr_sha256": "3535c54252a11b26b0531f4abc25ef13f30f7423dd44d1e91de3dd5b5d84c0c9",
+      "en_sha256": "41a4422346cebde13178d8440582eea6dcd7928a92a7c5be41e0251a9ebed7b8"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie. To wy posunęliście się za daleko, i to bezczelnie.",
+      "kr_sha256": "1a7433f819a8c14f4de1013a3f87d10d5ac169e065237ebd52042db6364bfb88",
+      "en_sha256": "e487586861438be54bcbea068c773bbec7e2058f10f6f96280cd0834e66f2bff"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jedyny, kto może wam pozwolić robić z tym pokojem, co chcecie, to ja. Nie ten gnój.",
+      "kr_sha256": "568bae26f6bd6b06889ed4dda24b421fda51230a1fee63afcf0c853c14ef0b09",
+      "en_sha256": "5ca60831b59078b83fa1831ba40fab7ba3f6e808660a73ad5004078159002272"
+    },
+    "dataList[id=1].content": {
+      "pl": "Pokój, który stracił swoją panią, był wywrócony do góry nogami.",
+      "kr_sha256": "7bd73d8420c718a32a34a284c6850d4318ef5741ec8b8b9c849bc240c7f4a3d6",
+      "en_sha256": "5d77c47882a588197699a419286fb5330afbdddc61ad18279d2cfed066406c91"
+    },
+    "dataList[id=2].content": {
+      "pl": "Pośrodku stali Butlerzy, zastygli jak ktoś przyłapany na czymś, czego robić nie wolno.",
+      "kr_sha256": "36f383b5dea1a47ec20183e8367ded8e4642c1fe78ec50ba0d35ace6df4ec5db",
+      "en_sha256": "eebd0d587b1a4b425315473c6279ac6858d3c8a095a17f44af72ff7f7417a18e"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Sprzątamy pokój na polecenie pana Lintona.",
+      "kr_sha256": "2dab536092d8acc630a89582a00eb8793d1620ef618b64d242abe5757700761c",
+      "en_sha256": "08755749ee1b63fa06c4e13390c25345dcf407fbe95b33d199debdeaa763881c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Przecież widać gołym okiem, że go przetrząsacie!",
+      "kr_sha256": "5730ca95ccb2cf2605c6bd54a028b946fd005c84611f71286c5c0ef51567e577",
+      "en_sha256": "0eb12a9cfd0883193faf422d591a4b359bc65758da7cbacc84ba85fae2a03578"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Czy nie widziała pani po drodze tych łotrów z Dead Rabbits albo Butlerów z Wuthering Heights, pani Nelly?",
+      "kr_sha256": "8eb94cc23ec8e88f679718515b9353fd91a7edea94c43f3dbc5858895ee7f577",
+      "en_sha256": "e22c9eaf83e8abbe49b6f6a08c4f8ce075af3d9484aaed78f74a59ee07ba150c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wygląda na to, że zmówili się z Hindleyem… z tym łajdakiem, żeby skrzywdzić pana Lintona.",
+      "kr_sha256": "e71e384d27e9502630fb2e91ec03dbb90062fa995d18f103d1341082b0b391fc",
+      "en_sha256": "ca69601f65d2106bc46aaa3a4765603590a0b6b79fcd148ca0cccae171fc15c1"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Dead Rabbits to nie banda, co się rzuca na ludzi bez żadnego powodu.",
+      "kr_sha256": "9d837bcdf38734a86558d8a3d40d3f242afd0bc2b102c44691aea8dba1f79129",
+      "en_sha256": "7a096c794044752c165c72628ef756f46dc3afea1a09130a59bbbc56bb428589"
+    },
+    "dataList[id=8].content": {
+      "pl": "Tyle że ci twoi kumple napadli na nas tak z marszu.",
+      "kr_sha256": "53b64b940ce8ddbfe664c694693a7fc0e48b29e1e6a7168ce00d33c8dd5e76b4",
+      "en_sha256": "5cb43bb326d0104581b31cd64c188ba5c757a4691cc000c433254374a16eaa62"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wiem! Szef na pewno miał jakiś powód.",
+      "kr_sha256": "b79f292e0aefc2e2fe6b395c3d5be21e6604562cc9b8c6bd8c5b2f698eb64ef0",
+      "en_sha256": "648f5b297a4d510e8a176b69b12df998bdc7ad8b38144c32a45fcd2ddddd9af4"
+    }
+  }
+}

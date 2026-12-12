@@ -1,9 +1,69 @@
 {
   "entries": {
+    "dataList[id=600101].name": {
+      "pl": "Tułów",
+      "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
+      "origin": "ai"
+    },
+    "dataList[id=600102].name": {
+      "pl": "Firmowy Rąbek Rękawa Le Rouge",
+      "kr_sha256": "f4f333307b149ccfb97c9b8f01a0971309e2ac61c7fc297c51db4192bc0007b1",
+      "en_sha256": "c99cc0eb6d6013d5d2a21938ffffe93a5b5c457ceee42ffb5813097667b78b5f",
+      "origin": "ai"
+    },
+    "dataList[id=600103].name": {
+      "pl": "Firmowy Rąbek Rękawa Le Rouge",
+      "kr_sha256": "f4f333307b149ccfb97c9b8f01a0971309e2ac61c7fc297c51db4192bc0007b1",
+      "en_sha256": "c99cc0eb6d6013d5d2a21938ffffe93a5b5c457ceee42ffb5813097667b78b5f",
+      "origin": "ai"
+    },
+    "dataList[id=600104].name": {
+      "pl": "Firmowy Rąbek Rękawa Le Rouge",
+      "kr_sha256": "f4f333307b149ccfb97c9b8f01a0971309e2ac61c7fc297c51db4192bc0007b1",
+      "en_sha256": "c99cc0eb6d6013d5d2a21938ffffe93a5b5c457ceee42ffb5813097667b78b5f",
+      "origin": "ai"
+    },
+    "dataList[id=600105].name": {
+      "pl": "Firmowy Rąbek Rękawa Le Rouge",
+      "kr_sha256": "f4f333307b149ccfb97c9b8f01a0971309e2ac61c7fc297c51db4192bc0007b1",
+      "en_sha256": "c99cc0eb6d6013d5d2a21938ffffe93a5b5c457ceee42ffb5813097667b78b5f",
+      "origin": "ai"
+    },
+    "dataList[id=600106].name": {
+      "pl": "Firmowy Rąbek Rękawa Le Rouge",
+      "kr_sha256": "f4f333307b149ccfb97c9b8f01a0971309e2ac61c7fc297c51db4192bc0007b1",
+      "en_sha256": "c99cc0eb6d6013d5d2a21938ffffe93a5b5c457ceee42ffb5813097667b78b5f",
+      "origin": "ai"
+    },
+    "dataList[id=600107].name": {
+      "pl": "Firmowy Rąbek Rękawa Le Rouge",
+      "kr_sha256": "f4f333307b149ccfb97c9b8f01a0971309e2ac61c7fc297c51db4192bc0007b1",
+      "en_sha256": "c99cc0eb6d6013d5d2a21938ffffe93a5b5c457ceee42ffb5813097667b78b5f",
+      "origin": "ai"
+    },
+    "dataList[id=6001].name": {
+      "pl": "Dyrektorka Marki Le Rouge",
+      "kr_sha256": "15bcb30fb775273f934d7a2f1eb28273e75e3c968f28c8b749d6a7e686e074e4",
+      "en_sha256": "643ce3279dab97af9f3ee70bd915f3dc9a869c9fd67f26fb9fda8a05e997e9e0",
+      "origin": "ai"
+    },
     "dataList[id=6002].name": {
       "pl": "Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo",
       "kr_sha256": "38b465966961c039e1afaabccd341a790545db9b9e4e146defc61494339e64a1",
       "en_sha256": "605aaaa1b9939ef70a92c4a28fe309c1336f0aa33f119076a9d63e527c6df0d8",
+      "origin": "ai"
+    },
+    "dataList[id=600301].name": {
+      "pl": "Tułów",
+      "kr_sha256": "7e2e396e44f9f1c8e7d2e0557a3fa15e374b423411c8cd9978a1f391b53f3232",
+      "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9",
+      "origin": "ai"
+    },
+    "dataList[id=6020].name": {
+      "pl": "Sprzedawca Le Rouge",
+      "kr_sha256": "af573951d96efc0fe1c79beff5c91f46d37ad68645c2a7f91cb1aec8c0fc2e5a",
+      "en_sha256": "9129d4a247ef4ffebd276ee3e1507a8fad0e48678fc9e5a9ddef0742ac0a7d06",
       "origin": "ai"
     }
   }

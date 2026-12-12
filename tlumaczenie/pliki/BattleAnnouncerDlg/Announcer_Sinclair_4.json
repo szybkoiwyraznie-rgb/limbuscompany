@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_4_1].dlg": {
-      "pl": "Niesamowite, Kierowniku…! Zdumiewające, jak przychodzą wam takie rozwiązania!",
+      "pl": "Kierowniku…! Jak zawsze wpada pan na sposoby, o których ja bym nawet nie pomyślał!",
       "kr_sha256": "220eb6fc74c8ae162de7dc34424aa3a91f862c14edb04137ff63f9b83a56086a",
-      "en_sha256": "262ccdd7cba96c5a258004353179a6ec53b60fe1b29b34b22a646eed64c656e0",
-      "origin": "ai"
+      "en_sha256": "262ccdd7cba96c5a258004353179a6ec53b60fe1b29b34b22a646eed64c656e0"
     },
     "dataList[id=announcer_advatk_physical_4_1].dlg": {
-      "pl": "Ten atak zdaje się działał dobrze.",
+      "pl": "Ten atak chyba nieźle zadziałał.",
       "kr_sha256": "c38d3edfe598190a8fa602d567c95241e5156372d03c84d7c3ca0b2bc05b9466",
-      "en_sha256": "3f5317b707507e9c6c9dbb6e780df4fbcfc16fae1a13e5a6c0425d466643d848",
-      "origin": "ai"
+      "en_sha256": "3f5317b707507e9c6c9dbb6e780df4fbcfc16fae1a13e5a6c0425d466643d848"
     },
     "dataList[id=announcer_ally_adv_4_1].dlg": {
-      "pl": "Myślę, że może nam się uda wygrać!",
+      "pl": "Chyba wygramy!",
       "kr_sha256": "6d3632bdf4eaeda09d662cdcbd688ac45d32bc348a56ea06455610abbaaa2d89",
-      "en_sha256": "28be6cd9448a4808c4285e5571dc890a3f3c20a8f2fea30bb7c55d9eb68dac73",
-      "origin": "ai"
+      "en_sha256": "28be6cd9448a4808c4285e5571dc890a3f3c20a8f2fea30bb7c55d9eb68dac73"
     },
     "dataList[id=announcer_ally_break_4_1].dlg": {
-      "pl": "Oh… To chyba nie jest dobry czas na atak.\\nPowinniśmy spróbować uciec ich uwadze… Myślę.",
+      "pl": "Ach… Teraz raczej trudno będzie zaatakować.\nChyba trzeba się… jak najmniej rzucać w oczy.",
       "kr_sha256": "f67a96ddec12053de299370c4630346b1d6de9647107c9801a0ca31c2f23fddb",
-      "en_sha256": "374547e4070b4cd80b02482f968dc974de1e99ae9213e5253e0f03487bc90e63",
-      "origin": "ai"
+      "en_sha256": "374547e4070b4cd80b02482f968dc974de1e99ae9213e5253e0f03487bc90e63"
     },
     "dataList[id=announcer_ally_dead_4_1].dlg": {
-      "pl": "O nie…! K-Kierowniku…",
+      "pl": "Ach…! K-Kierowniku…",
       "kr_sha256": "cba7c5d630bcaf1df8b3c35d74daee861a65d2f4d38181fecf788c6b955f9f60",
-      "en_sha256": "d96782b562a1850a56b1083dd7267dfb98c2fe5a0b8b0aef4620894cdc1842d3",
-      "origin": "ai"
+      "en_sha256": "d96782b562a1850a56b1083dd7267dfb98c2fe5a0b8b0aef4620894cdc1842d3"
     },
     "dataList[id=announcer_ally_specialbuff_4_1].dlg": {
-      "pl": "Oh… Nasi sojusznicy wszyscy zdają się podchwyceni. Czemu tego nie wykorzystać, Kierowniku?",
+      "pl": "Ach… Wszyscy są w świetnej formie. Może zaatakujemy teraz, Kierowniku?",
       "kr_sha256": "06deab5f41a557cdd43f95e1d5a6f8d1b9a6199b2241b9816ccd64bcf5be1dee",
-      "en_sha256": "62899d0c71f6128a88aa02a1950b8242ad3a18ae05225b77f0a7ed4f7946b614",
-      "origin": "ai"
+      "en_sha256": "62899d0c71f6128a88aa02a1950b8242ad3a18ae05225b77f0a7ed4f7946b614"
     },
     "dataList[id=announcer_ally_specialdebuff_4_1].dlg": {
-      "pl": "Mgh… Wszyscy wyglądają naburmuszeni. Chyba lepiej teraz nie zagadywać…",
+      "pl": "Ugh… Wszyscy chyba są w złym humorze. Lepiej się nie odzywać…",
       "kr_sha256": "82d147f74d31aa3abcf02749e537bc331f71e87685d2e96ecaaeee2869496fde",
-      "en_sha256": "3a5dde6314aa745275393f7f4384642309f21263beac162a3f3c9e4e9e25fa7b",
-      "origin": "ai"
+      "en_sha256": "3a5dde6314aa745275393f7f4384642309f21263beac162a3f3c9e4e9e25fa7b"
     },
     "dataList[id=announcer_cheer_4_1].dlg": {
-      "pl": "Mam nadzieję, że jakoś będę pomocny…",
+      "pl": "Mam nadzieję, że się państwu do czegoś przydam…",
       "kr_sha256": "217a8df9a44672bee82f93866bfc543400f76299ad4d0ab0beb5796fc268a9d0",
-      "en_sha256": "90eb9a1bcb6a7c935817f2124715670861714466c0d1d636270b36610ac71e8c",
-      "origin": "ai"
+      "en_sha256": "90eb9a1bcb6a7c935817f2124715670861714466c0d1d636270b36610ac71e8c"
     },
     "dataList[id=announcer_cheer_4_2].dlg": {
-      "pl": "Jeśli się da… Myślę, że najlepiej byłoby uniknąć rannych.",
+      "pl": "Jeśli się da… proszę walczyć tak, żeby nikt nie został ranny.",
       "kr_sha256": "a6d913c1142320984eb14004eeada1a47b35ab00ea00424446a008cc0a3f2e56",
-      "en_sha256": "326ea931fe95b99d41d1e33e5b571f6f6727b75286e4c8e2a8db3caaea327b00",
-      "origin": "ai"
+      "en_sha256": "326ea931fe95b99d41d1e33e5b571f6f6727b75286e4c8e2a8db3caaea327b00"
     },
     "dataList[id=announcer_danger_4_1].dlg": {
-      "pl": "…To musi być nasza ostatnia szansa. Mam przeczucie… że nie wypada przegapić tego, co dalej.",
+      "pl": "…To ostatnia szansa. Mam przeczucie, że… nie wolno jej przegapić.",
       "kr_sha256": "41aacb8aa4c4656768aba6623624f7a1e54d343f02fe70fed3be87e8a5f3c69b",
-      "en_sha256": "3ea29253d5861104bfac6402404db2ff48bc3a7aeef9f5df978b38cdc5e6506a",
-      "origin": "ai"
+      "en_sha256": "3ea29253d5861104bfac6402404db2ff48bc3a7aeef9f5df978b38cdc5e6506a"
     },
     "dataList[id=announcer_disadvatk_attr_4_1].dlg": {
-      "pl": "Uh… Kierowniku…? Jesteście… pewni, że to dobrze?",
+      "pl": "Kierow… niku…? Czy to… na pewno dobrze?",
       "kr_sha256": "d992bff85eda6e4dcf8a2afe7fb8c427d5bbfa35918c70a8d6b22ecaf8cf925a",
-      "en_sha256": "cd0e186d70885a7a7d668325a648c2b5bbfe6eeffebca0cd53c51984a971b206",
-      "origin": "ai"
+      "en_sha256": "cd0e186d70885a7a7d668325a648c2b5bbfe6eeffebca0cd53c51984a971b206"
     },
     "dataList[id=announcer_disadvatk_physical_4_1].dlg": {
-      "pl": "Oh, że to… To chyba tylko ich zdenerwowało…",
+      "pl": "Ach, ee… Chyba tylko ich rozzłościliśmy…",
       "kr_sha256": "376b0a4149eab11b840588a4cef1af9dea7391b240d8b395769767b22b8dfa2b",
-      "en_sha256": "d87a5f5d27cc775d85840d506ea616e3eb4e4487bd061ebe386bb7138f6e1efe",
-      "origin": "ai"
+      "en_sha256": "d87a5f5d27cc775d85840d506ea616e3eb4e4487bd061ebe386bb7138f6e1efe"
     },
     "dataList[id=announcer_enemy_adv_4_1].dlg": {
-      "pl": "Mamy sposób, by wydostać się z tej sytuacji…?",
+      "pl": "Czy naprawdę jest jakiś sposób, żeby się z tego wyrwać…?",
       "kr_sha256": "e355f796fb0faab7ddeb04e17cdb8fd2113bd94c1ce4ed18e78c92dd7282f335",
-      "en_sha256": "0433e1930d805f8cc28f5e9e7b6b2332dadf68b017c6037cdc68f297e8ad2066",
-      "origin": "ai"
+      "en_sha256": "0433e1930d805f8cc28f5e9e7b6b2332dadf68b017c6037cdc68f297e8ad2066"
     },
     "dataList[id=announcer_enemy_break_4_1].dlg": {
-      "pl": "Patrząc na nich, zdają się trochę zmęczeni…!",
+      "pl": "Oni chyba trochę opadli z sił…!",
       "kr_sha256": "0cd7966549e88bfdc70cddd32fe82bdc9dfb5ed3ee81358687dbcd221771cff3",
-      "en_sha256": "5b3691a4bf1bd96e061ed7f151bc708f523662ef3a06a9df501e7448ca18c419",
-      "origin": "ai"
+      "en_sha256": "5b3691a4bf1bd96e061ed7f151bc708f523662ef3a06a9df501e7448ca18c419"
     },
     "dataList[id=announcer_enemy_destroy_4_1].dlg": {
-      "pl": "Ta część została strącona!",
+      "pl": "Część odpadła!",
       "kr_sha256": "559b33476638920248e8b052a130dda31a2dfe28f257e3f168713fced005bf1c",
-      "en_sha256": "220cb999f4ddcee47fbbf72ea3e2a5b0ad012904f8cc25d973f880be4e581a76",
-      "origin": "ai"
+      "en_sha256": "220cb999f4ddcee47fbbf72ea3e2a5b0ad012904f8cc25d973f880be4e581a76"
     },
     "dataList[id=announcer_enemy_destroy_4_2].dlg": {
-      "pl": "To było czyste cięcie… Nie będzie już próbować niczego z tym kombinować.",
+      "pl": "Czysto odcięta… Teraz już tym nie wywinie żadnego numeru.",
       "kr_sha256": "871f6591ec9ed5b06071338e33b40edb0bd3cab76c2898328a39e5c5d17188eb",
-      "en_sha256": "7062788c45ad1d5e7618231075c442a6aeee853f193d6193d591922d6c62caab",
-      "origin": "ai"
+      "en_sha256": "7062788c45ad1d5e7618231075c442a6aeee853f193d6193d591922d6c62caab"
     },
     "dataList[id=announcer_enemy_specialbuff_4_1].dlg": {
-      "pl": "Otaczają ich dziwne aury!",
+      "pl": "Otacza ich jakaś dziwna aura!",
       "kr_sha256": "09eb41d403c8e643de37d76beb6b419d57bfc9ce01d968a5739c2dc918bffd68",
-      "en_sha256": "3b7b547fb00d637d0e3908dcac3c391c2004a5092c1c9c44aa543b7bedf3400a",
-      "origin": "ai"
+      "en_sha256": "3b7b547fb00d637d0e3908dcac3c391c2004a5092c1c9c44aa543b7bedf3400a"
     },
     "dataList[id=announcer_enemy_specialdebuff_4_1].dlg": {
-      "pl": "Wyglądają… nieco niespokojni… Jeśli uderzymy teraz, może nie będą w stanie odpowiedzieć.",
+      "pl": "Wyglądają… na zaniepokojonych… Jeśli zaatakujemy teraz, mogą sobie nie poradzić.",
       "kr_sha256": "7830607cc06c15f119d1126d81ed9581b0225401f298740a3d4e6734573cacf0",
-      "en_sha256": "d974a5fd969ad79d820ad5662420eef6c027088c01c12c194afda587e4b97a1a",
-      "origin": "ai"
+      "en_sha256": "d974a5fd969ad79d820ad5662420eef6c027088c01c12c194afda587e4b97a1a"
     },
     "dataList[id=announcer_enemy_specialgimmick_4_1].dlg": {
-      "pl": "N—nigdy czegoś takiego nie widziałem!",
+      "pl": "N-nigdy czegoś takiego nie widziałem!",
       "kr_sha256": "9632d89602fe18dfc4f458b4a8a87d9f57e549ad8bc46e261803fb43b232519e",
-      "en_sha256": "770e05d934826b83db20a2287f9ea049f5acb6cc99f923ab025799c720c7b5e4",
-      "origin": "ai"
+      "en_sha256": "770e05d934826b83db20a2287f9ea049f5acb6cc99f923ab025799c720c7b5e4"
     },
     "dataList[id=announcer_enemy_specialskill_4_1].dlg": {
-      "pl": "Powietrze wydaje się ciężkie… Chyba wkrótce na nas ruszą.",
+      "pl": "Powietrze zgęstniało… Zaraz się na nas rzucą.",
       "kr_sha256": "cae6a491bd1991218a2d9edacb903a69a8e03ee25fe919f6abe7ee09051e4515",
-      "en_sha256": "27b68338b243b25cecce20cc09e4acd46773060a5138576b7d89bc6bcd5c3ff1",
-      "origin": "ai"
+      "en_sha256": "27b68338b243b25cecce20cc09e4acd46773060a5138576b7d89bc6bcd5c3ff1"
     },
     "dataList[id=announcer_equip_4_1].dlg": {
-      "pl": "Ah… To Sinclair prowadzący komentarz audio. Mam nadzieję, że to nie uciążliwość…",
+      "pl": "Ach… Komentarz prowadzi Sinclair. Bardzo proszę o wyrozumiałość…",
       "kr_sha256": "44b419b733034083b35fc170477c15050f49d6a99f6dcd7aa699794c0e5ff3aa",
-      "en_sha256": "00ffe6893c5f9193834a3b0360dad4fb156029f80d40deabd98f5bd8bae22c5a",
-      "origin": "ai"
+      "en_sha256": "00ffe6893c5f9193834a3b0360dad4fb156029f80d40deabd98f5bd8bae22c5a"
     },
     "dataList[id=announcer_killenemy_4_1].dlg": {
-      "pl": "Uf… Zaczynam widzieć koniec tego.",
+      "pl": "Uff… Powoli widać już koniec.",
       "kr_sha256": "8da7a03726372fc77f1d98329e190a54a0badad736b4cdb9ddee5b2c253185ed",
-      "en_sha256": "54dc20c8248a5aa577561d190b5c83f0d4fadd8fc0cd63417ad55e335b06e0ee",
-      "origin": "ai"
+      "en_sha256": "54dc20c8248a5aa577561d190b5c83f0d4fadd8fc0cd63417ad55e335b06e0ee"
     },
     "dataList[id=announcer_multikillenemy_4_1].dlg": {
-      "pl": "Zgarnęli wszystkich tych wrogów jednym zamachem…!",
+      "pl": "Wymieść wszystkich wrogów w pojedynkę…!",
       "kr_sha256": "dea38c9937bffb6ce29ccc69dec76112e165f2fe302ab6b818508fd43371ac06",
-      "en_sha256": "0241ed6b29c82de3e425ab0081ab50ac1f1f531414c69539da1fec591e2bd32b",
-      "origin": "ai"
+      "en_sha256": "0241ed6b29c82de3e425ab0081ab50ac1f1f531414c69539da1fec591e2bd32b"
     },
     "dataList[id=announcer_round_givebigdmg_4_1].dlg": {
-      "pl": "To było… niesamowite!",
+      "pl": "Niesamo… wite!",
       "kr_sha256": "c07acf5391273aef91bc0729b195f1743b24f034208a5ae54cecdfda13f12a23",
-      "en_sha256": "13e87d16178b402048450cce298fb93c9ef9ef47a9a1ec856b1fd2eefc2f5a61",
-      "origin": "ai"
+      "en_sha256": "13e87d16178b402048450cce298fb93c9ef9ef47a9a1ec856b1fd2eefc2f5a61"
     },
     "dataList[id=announcer_round_givebigdmg_4_2].dlg": {
-      "pl": "Was ein mächtiger Angriff… Jak możecie być tak silni?",
+      "pl": "Co za potężny atak… Jak można być tak silnym?",
       "kr_sha256": "7f9efe3ab189a26b47657986d899e7f6cce2ff025473da6cbe8b54b6a6851c01",
-      "en_sha256": "35b3800a148754751e2f21ae40f820357e81c6d0f2510b64c4d029922a43e475",
-      "origin": "ai"
+      "en_sha256": "35b3800a148754751e2f21ae40f820357e81c6d0f2510b64c4d029922a43e475"
     },
     "dataList[id=announcer_round_takebigdmg_4_1].dlg": {
-      "pl": "Hngh?! J—nawet mnie to zabolało…",
+      "pl": "Ugh?! A-aż mnie zabolało…",
       "kr_sha256": "7c35b4e6bc4492909d1863760438fa06ccc4d9a0454c25ba30caea39321c925d",
-      "en_sha256": "b7ec99bc001906fb918a50931da2c3c3d11e3b82fbc15d7d21e09791a6073312",
-      "origin": "ai"
+      "en_sha256": "b7ec99bc001906fb918a50931da2c3c3d11e3b82fbc15d7d21e09791a6073312"
     },
     "dataList[id=announcer_round_takebigdmg_4_2].dlg": {
-      "pl": "Das war knapp…",
+      "pl": "Mało brakowało…",
       "kr_sha256": "1278f7135b0ea64854b4d40fa99aa88b1a85eeda8eda7dfdc62290df64e12e12",
-      "en_sha256": "c19ca496bf666b6f5b6d1ec3d78b5518e47393ef550a33d6482e408845bb7343",
-      "origin": "ai"
+      "en_sha256": "c19ca496bf666b6f5b6d1ec3d78b5518e47393ef550a33d6482e408845bb7343"
     },
     "dataList[id=announcer_specialcheer_4_1].dlg": {
-      "pl": "Oh, umm… Czy nie lepiej byłoby się wycofać i zebrać siły, Kierowniku?",
+      "pl": "E-ee… Może lepiej się wycofać i przegrupować, Kierowniku?",
       "kr_sha256": "6e65d8deee538ec1ea7d19d8453a185d3c12435dad07b44d7c013256fbb3afc2",
-      "en_sha256": "deb0e43f6f07473036e037e560d01efdc161cd5f78f3dac037c479c2b6d25ed7",
-      "origin": "ai"
+      "en_sha256": "deb0e43f6f07473036e037e560d01efdc161cd5f78f3dac037c479c2b6d25ed7"
     },
     "dataList[id=announcer_specialcheer_4_2].dlg": {
-      "pl": "Oh nie… Kiedy wszyscy tak się poszarpani? Co można zrobić…",
+      "pl": "Kiedy… wszyscy zdążyli tak oberwać? Czy nie ma jakiegoś sposobu…",
       "kr_sha256": "c899f35b451be4d527c361dd57c3c1a600835ea17476067c7bcbe155381959d0",
-      "en_sha256": "45a5b9654f40a9a72223783593337b839392e3c2338bc4828cf4b0c91fa4b438",
-      "origin": "ai"
+      "en_sha256": "45a5b9654f40a9a72223783593337b839392e3c2338bc4828cf4b0c91fa4b438"
     }
   }
 }

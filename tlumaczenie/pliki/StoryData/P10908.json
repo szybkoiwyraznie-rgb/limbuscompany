@@ -1,0 +1,274 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No chodź, chodź! Isia! Tędy~",
+      "kr_sha256": "a413c4e1acdbd27ffc6e3441ad8106ff192dcbac359323f9c065852df12181f2",
+      "en_sha256": "71ba2c8f4578754ca27e37716eecd22ebfa82dcecb0202fc04b6b9636978e180"
+    },
+    "dataList[id=10].content": {
+      "pl": "Do kiedy właściwie zamierza pani tak łazić?",
+      "kr_sha256": "d5d537f4a790d5c0dcc20742efd824767a298a76ce2ebbcb4d3b7592344b8419",
+      "en_sha256": "8b86c32d65f4a5885dfb61d9e038d2fedaefaeb52501a287360b7c2efb41e15f"
+    },
+    "dataList[id=11].content": {
+      "pl": "Tup.",
+      "kr_sha256": "f9d2a7977bbb47b0de2b1b35b0597c7569a8df5336ef463fd91c5829e10e73db",
+      "en_sha256": "ca3c5adb3bcb0082ad1af33c894b7c65f3d48d989907145e402385b6ac641aba"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ishmael, z rękami głęboko w kieszeniach, westchnęła tak, że omal ziemia się nie zapadła…",
+      "kr_sha256": "b106f65ae6fa229e86123ff395142e8004fc2ac7591a9f87c6a3c23d37b33179",
+      "en_sha256": "0c4fc8d87dd281bb9cec9df2f9f2eff8c39ae33baf7136c752e382fce1b204f8"
+    },
+    "dataList[id=13].content": {
+      "pl": "i stanęła w miejscu, łypiąc na Rodion z naburmuszoną miną.",
+      "kr_sha256": "e611058bc57f317bc8dded3ef2a88a11ee8d4ffc5597bfd1d955711c46165d58",
+      "en_sha256": "1b8c3bcd7d647aafe9766db9ea854a67a0c44cf30a09a86dc955f6944c1aacfa"
+    },
+    "dataList[id=14].content": {
+      "pl": "Kupiła pani w tym zaułku pierożki w limitowanej edycji z HamHamPangPang, w głównym lokalu ponad dwadzieścia świeżo usmażonych menbosha. Do tego…",
+      "kr_sha256": "ae5d161cbbed44031f734cb75ba10e2dd738f5cd77e7004437abed27dcd14212",
+      "en_sha256": "31c1227c5d228968bd4d1591d219dfdabafdc504401229ae5c67d1519838cb47"
+    },
+    "dataList[id=15].content": {
+      "pl": "Zielone winogrona, mandarynki, truskawki.",
+      "kr_sha256": "3dddef6956f59c9f789624f2e6216a17c8e0da70bfe3d8bb7c3a11e86de3669c",
+      "en_sha256": "7282b41cef59141a51550465fc6539ab046a7159bcc4288e149775dcc5d873c1"
+    },
+    "dataList[id=16].content": {
+      "pl": "Na jej litanię żalów Rodion odpowiedziała cicho… i z wielkim spokojem wyliczyła te słowa.",
+      "kr_sha256": "1bb25e9de424e5264fb3a1516bdc320cf173a08a615b54772393d02196a9c504",
+      "en_sha256": "5ee24668fe8fedcb7734aba8b0910387b2d3a4fd5823d6955e4b0ec4fc6e0b25"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Słucham?",
+      "kr_sha256": "ea526e1a24a4a95f6709c73b3b4048e03b65f2cc9384603eef727b42d6147d57",
+      "en_sha256": "0d1d597abe41ae8fc8c4703a5454180e8b8bebf2f3e889219c874a94162ecff0"
+    },
+    "dataList[id=18].content": {
+      "pl": "Wybieraj, Isiu. Zielone winogrona, mandarynki, truskawki… Na co masz ochotę?",
+      "kr_sha256": "cf0870611e5a90bf93596a5bc49e718fe3dd672b6880aa3b6b4483ac39bf6e6d",
+      "en_sha256": "b6fb3ae9193331d705ce30fe33c26505fa34cb8d788543b9591692774d92135c"
+    },
+    "dataList[id=19].content": {
+      "pl": "Rodion zaszeleściła białą torebką, a oczy jej rozbłysły.",
+      "kr_sha256": "cc28148a53ba494a1c5556b9cc49ea46b112a9e20da6fcc357abcd283189eb18",
+      "en_sha256": "7a105d5d3c1255302c1b0c94ed1b243a14b24697678d29fd1b22f3f12fcf425e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Uff, pani dyrektor. Od czterech godzin chodzimy tylko po knajpach.",
+      "kr_sha256": "dd99321e289015f89ba41ce6a0acf10f23536c7f8990062e44d217ca881f61e8",
+      "en_sha256": "beaac9dad80c6e314f35879f08535e9382b8673ceb97db9b61f7218a26f24934"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Były to oczy kogoś, kto ma pewność, że to zadziała.",
+      "kr_sha256": "b6c33f582aca1d61bf842c3c96a97a35a9622c485250ff0ff722df80114bb3ef",
+      "en_sha256": "80ee800350d23364032ef2bc80252ef9c47bc6403241e5e259690c199a17a72e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Jeśli pani myśli, że coś takiego na mnie…",
+      "kr_sha256": "3432489c6bec97b5f6041676203d32f14cd2295b6bb50b8df7827b55c4df83fb",
+      "en_sha256": "129748c0a0380f9f4206b4c1c23b33214a9e1aa8d5e39ef68b807c3c664e307b"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ja wszystko wiem, Isiu.",
+      "kr_sha256": "2643e15a49b7a92b4d4f20cc71ca0d44fc619e20942959af16a5078088c14b53",
+      "en_sha256": "70bd1a7a60b9f068469f8b36263dd6687a345b257c4580003b8640aa6953401e"
+    },
+    "dataList[id=23].content": {
+      "pl": "Od dłuższego czasu gapisz się tylko na torebkę z tanghulu.",
+      "kr_sha256": "4b325ed7d1cc99a863cfcf35e2731ec608ce8413a3704babaedc0aeb992ff2aa",
+      "en_sha256": "f93b19e015e487bcca36fda12d86c2f239dca5ebf86b8e905f7e30ec48299247"
+    },
+    "dataList[id=24].content": {
+      "pl": "Hmp…",
+      "kr_sha256": "b942c4ad96ddc74ddf09586ab3de6ce39f19ecdf2e144abaa8610e264d721303",
+      "en_sha256": "6168b3992edc1e7b41e9f296e75f3a310f47ecb39c21bebfae065ce500f985b8"
+    },
+    "dataList[id=25].content": {
+      "pl": "No weź, dam ci wybrać przed innymi…",
+      "kr_sha256": "ec2e4b1a15d8fcecc95f02c862fb2cc5675eba4f52d17307c30692887767158d",
+      "en_sha256": "3ebc142412d68ec6f34b1a4743d1ad0590597b707312232e4fc9b6fac3062022"
+    },
+    "dataList[id=26].content": {
+      "pl": "A potem jeszcze skoczymy na zupę z wołowiną i makaronem… Co ty na to?",
+      "kr_sha256": "7899fc200828289d06d96cac88e6a2a74562fdb44a3be4c884e3248a7654c778",
+      "en_sha256": "3bd4c83451aec0149cb27dd6aacfdc5a046bd4b8ca6c160a3fa8c0440171b7d9"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Mandarynki.",
+      "kr_sha256": "9cdcf9bebe0c4bcb464fb0c1934df17d183962b83d0e0e84fc26f0c6bf94eb6f",
+      "en_sha256": "e979025ec58eead48c0b4a0b3dfb7d8a573b38511ebc58f533a11dcc5a3fb05b"
+    },
+    "dataList[id=28].content": {
+      "pl": "Proszę bardzo~ Oto i one!",
+      "kr_sha256": "8961848952d0726119915de2ea0c72ab7e0e569f2c1e33dc78f37b3fd3f335a5",
+      "en_sha256": "b6289530bba725ea9e77c165c1fde62a94acb4fd36a3aa91eede2c380ae2371d"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Jej sposoby na udobruchanie innych zawsze działały bez pudła.",
+      "kr_sha256": "229867fc048cc80ab01e47a075eb7ec592d62952c0d3d7d5b02025e5cc9a1eb4",
+      "en_sha256": "aea8c13d11a8e12708f8829f6f5b8a74efc951371ca9819d609f90e80bb1c584"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie “pani dyrektor”, tylko Ro. Dia. Będziesz mi tu taka oficjalna?",
+      "kr_sha256": "949b7f3e96555f4e8ad690610712eb995aacacca287e268115a3d1c6faca4eb1",
+      "en_sha256": "f9f46250acdec65ace55b4bab1431f68007edad6e0382374cac24e6151fd3cee"
+    },
+    "dataList[id=30].content": {
+      "pl": "I nie tylko w takich chwilach jak ta: sprawdzały się też zawsze, kiedy trzeba było łagodzić wszelkie spory w Stowarzyszeniu, a zwłaszcza w Sekcji 4.",
+      "kr_sha256": "ee42191c31c1822e54a8dee25aff48c79ae2c1771063b9455352ad6c48de887d",
+      "en_sha256": "37d8ed44624655f6dfac723bf6149ac9221bb167f4aeeb41066f9946f453917a"
+    },
+    "dataList[id=31].content": {
+      "pl": "Może Stowarzyszenie Liu ma opinię bardziej rodzinnego od innych właśnie dlatego, że celowo powierza stanowiska dyrektorów głównie takim osobom jak ona.",
+      "kr_sha256": "735b6f3807b153f7a6ec9ea622dcc8b96fcb9e705598cd9b08bb7a201b1f5266",
+      "en_sha256": "9b3602aa33b9510bbc55f9e601642285788df2df13a11edae86da1dd874b655a"
+    },
+    "dataList[id=32].content": {
+      "pl": "Oczywiście w porównaniu jeden na jeden z dyrektorami Stowarzyszeń, którzy zostali wybrani wyłącznie ze względu na umiejętności, może im trochę brakować…",
+      "kr_sha256": "1ec11f321a2a387662ee374e9344d4bd1190090cad86a1860a998532c4d89404",
+      "en_sha256": "8c0ddd6ab52c22aad6cd15b1c5119c344596d9ad7dc820c529aa2856ad94fcad"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ale Rodion nie została dyrektorką tylko dzięki temu, że ma gadane.",
+      "kr_sha256": "a05a46e67956d49c152c6dc408dcfd5b3b35b79733bb4648525d72f2b061a013",
+      "en_sha256": "04c4039b1cdc3580b1cfd154dc276e247f4a83d7d8aae990d71a385ada69f543"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hyp!",
+      "kr_sha256": "afdfa3969148dde0cbcb4d11b00a91994af9e0dc94275cc8b5731220ab8b873d",
+      "en_sha256": "bbdbd15c053fc08ae0273e8da5d4dc997f4fc51962015f15ae80bf1a707ab3db"
+    },
+    "dataList[id=35].content": {
+      "pl": "Wokół niej nie ma nikogo. Został tylko dowódca wroga, którego zaraz przebije kantem dłoni.",
+      "kr_sha256": "0b14f3784ea99d8d4a5708ee1b33b4f1de05c2d2dd59e21ead5b342498237eb1",
+      "en_sha256": "bf2a978159af0c2dcfef3ef9d8283c3ed2090c3b7e91076c4ba3f9134f960633"
+    },
+    "dataList[id=36].content": {
+      "pl": "To oznacza dwie rzeczy.",
+      "kr_sha256": "2f2bd361255b146d7cd530570de0b5ca6b242bf4c8c8d722dd20d4822c82a4f6",
+      "en_sha256": "98dc3fb1fa03e721f5a1be9b9e808a18cea526738ee6bc14cb33b82a9eb1e4c0"
+    },
+    "dataList[id=37].content": {
+      "pl": "Po pierwsze, płotki nie mogą jej przeszkodzić w walce.",
+      "kr_sha256": "5254fab6b663dcc2d1c53262239c291c869e59f907ad75bdd4a773819cb70bc6",
+      "en_sha256": "29d502910963e157c643eb6231f2fbc2096000312a41373e6dcac449895a6e8c"
+    },
+    "dataList[id=38].content": {
+      "pl": "Po drugie, jej podwładni kształtują pole bitwy tak, jak kazała: by jej i dowódcy wroga nikt nie przeszkadzał w pojedynku jeden na jednego.",
+      "kr_sha256": "a14a74817360fa69f796eeb9e010e45aa5d75486c2b5450a8a1cd4b220582042",
+      "en_sha256": "dea4c2ace62306e986336bba14ce82049971e7e4e41be1cf6a5ede1a28663d09"
+    },
+    "dataList[id=39].content": {
+      "pl": "P. P.",
+      "kr_sha256": "c58bf930f03da95a634b89b75aa5a72092e9a9c6248c9eb8bc97c196d20724bd",
+      "en_sha256": "1f95212b1302f1424431014de7960ab665a234c396dd2e9bb3a3b1349586186e"
+    },
+    "dataList[id=3].content": {
+      "pl": "Pani… R-Rodia.",
+      "kr_sha256": "e89f42c17d8f734f6eca4c6bb1db07f5a024992387cccb18d3682f4714570261",
+      "en_sha256": "c2425261e272cfb8f18cd6177e43af165320f5c1488b117c4ba3ca58e8d26f8f"
+    },
+    "dataList[id=40].content": {
+      "pl": "Pani dyrektor! Jak zwykle wszystkich tych drani zatrzymaliśmy!",
+      "kr_sha256": "d7b71c636f27385341b1b108e50a2181ead34e72a71266d6103ad13c946798de",
+      "en_sha256": "584b35e726758af6059309cfb012749441a5e26dc68a105831d89f6e78ef4138"
+    },
+    "dataList[id=41].content": {
+      "pl": "Haa~ Mówiłam, żeby mówić do mnie po imieniu, takie to oschłe!",
+      "kr_sha256": "ad2a77deae49bddc65f377cf58e950047ed07c366c701ce6ce6b3dd1bc67131c",
+      "en_sha256": "b3b6575e06dbe43d478a07756b8f6c5c7a72256ed1842a3567e3058a075bb06f"
+    },
+    "dataList[id=42].content": {
+      "pl": "Mówi tak, ale nie spuszcza wzroku z przywódcy Syndykatu, który stoi przed nią.",
+      "kr_sha256": "905d09d2985524d09144ea64f8048148c85bbdd99bb3c5b642cf0abbdf781fc2",
+      "en_sha256": "f2b58b1fe6d7841ebb7190dd4d458ddb4fee3ece93a408ed8b640730d3184139"
+    },
+    "dataList[id=43].content": {
+      "pl": "No nic~ Skoro mówicie do mnie “pani dyrektor”, to muszę coś zdziałać jak na dyrektorkę przystało, nie?",
+      "kr_sha256": "b5f7a7f73de367b3950a0651df7e5c5d6aa6240759c19a35a2dd4cbf190ba6f9",
+      "en_sha256": "af636cf7ffb291a78d0780323049ede55afbb83db5b8fc33717e68d672297ff0"
+    },
+    "dataList[id=44].content": {
+      "pl": "Rodion jednym czystym pchnięciem przebiła splot słoneczny przeciwnika, już poharatany od niezliczonych ciosów.",
+      "kr_sha256": "5aa6296e4f8816c7831d5a17973b57f04149e41c0d6b6a36a8c3196540b16020",
+      "en_sha256": "12629a9850f01b17726aa4893bae965c20ea0b487728b48a8786c0f1531ffa69"
+    },
+    "dataList[id=45].content": {
+      "pl": "No… Wasz szef poległ. Dalej chcecie się bić?",
+      "kr_sha256": "3b41185b5068c25bdca55d42fdf8e1231a9809f9c735268be0d51863f4ba2bfa",
+      "en_sha256": "15e911157bd7472b6ed130b35782f377bba4b069c90911fe5bedd895ee81331e"
+    },
+    "dataList[id=46].content": {
+      "pl": "Khhh… Cholera!",
+      "kr_sha256": "c772c619bbe32cfb87338188235b2f4584953d54908871ca7d35bb52731769a1",
+      "en_sha256": "c4dc331e88532eb29114b87d5fdde6b6c7dec31cd4633742fc4d78bf72f5023f"
+    },
+    "dataList[id=47].content": {
+      "pl": "Kiedy w dużej bitwie pada dowódca, oddział się rozpada.",
+      "kr_sha256": "1cf2fb216f21454c20215979e2eff78dee78679b8b869c0d1cb033938c5a3abd",
+      "en_sha256": "788ea642519ff448f71ce4ad5d016046dd4f545fa3a022dc06ea1667b50c0672"
+    },
+    "dataList[id=48].content": {
+      "pl": "Przeciwnicy, którym siadło morale, cofali się po cichu krok za krokiem, aż w końcu wszyscy uciekli.",
+      "kr_sha256": "cc600a71ece313e07ec4a7476fb4a3814df86adeb9bbd3d1f2231e332eac10bb",
+      "en_sha256": "07ece988eb0a56d50a1ee467f0d0cae1fb124cb3e98f8b9a0397250a76193b46"
+    },
+    "dataList[id=49].content": {
+      "pl": "Fiuu~ Dzisiaj też czysta robota!",
+      "kr_sha256": "369bbd4b32d0dbe11b4131d5d66c0b094507d45c26a1d75b5dd13656bbd829d9",
+      "en_sha256": "1bf339d8aefa21739a1c9ce75245e469e3a618667320230edb9442c3bd98fa00"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ech~ No dobra, niech ci będzie~",
+      "kr_sha256": "36f5cd876ade1982f3868ebfb3e4a4cd4f9b0ffbd4f7b5fc57b699527627dd98",
+      "en_sha256": "e9aa72305de098e379239611303bc4bbfddca7fb2f3b788e038aaee3b775b305"
+    },
+    "dataList[id=50].content": {
+      "pl": "Tak właśnie Stowarzyszenie Liu zawsze odnosiło sukcesy w dużych bitwach: wszyscy wiążą przeciwnika otwartą walką, a w tym czasie ktoś w randze dyrektora usuwa jego dowódcę.",
+      "kr_sha256": "45d369298f345c114789984ad83000ce989d03b80b9c135d62f229387151d508",
+      "en_sha256": "3ad4cec8490451e950f7af96c0c4f748ddddac7a8c66dd964766e63660996a39"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ale to oznacza też, że nie wiadomo, co się stanie, jeśli padnie ich własny dowódca.",
+      "kr_sha256": "6eaa6293fb87c06fd3e5df40214388c1868ba3f439159a98933837bdb6bc67c8",
+      "en_sha256": "1dfdea4de860da6c749c8e87993dee0add2972781ffad8174db920a00844ee9d"
+    },
+    "dataList[id=52].content": {
+      "pl": "Co się wtedy dzieje… Chyba nie trzeba o tym teraz mówić.",
+      "kr_sha256": "d670ef134c342d967a81dc4c3a8521bb47b69daaafc3807225525b1c4ed0bd9e",
+      "en_sha256": "aec9f6587b27380aa50d4c10aeb11e604c77c564177d8f0b904adfe63326e245"
+    },
+    "dataList[id=53].content": {
+      "pl": "Gdy przyjdzie czas zajrzeć do świata, w którym toczy się taka historia, wszystko wyjdzie samo.",
+      "kr_sha256": "b12421552c7fe4a88d91f47ff717d980e0c4f0ba26b36c4f30b73d79afafa56d",
+      "en_sha256": "dee3bf7f1c8d731e4aa4d40a0dce4134eb5725d267cdb2e1fbdaf0484d1b9bbb"
+    },
+    "dataList[id=5].content": {
+      "pl": "Rodion westchnęła krótko, zadowolona, i wrzuciła sobie do ust smakołyk z torebki.",
+      "kr_sha256": "5846c9a93f94ce230e71ebf7272508aabb42cf164c63f993f2316debe32d6fd7",
+      "en_sha256": "cafbcd5a97965c314e3c18c03d1ec3694e477129183009c84cd1c2f616ed6524"
+    },
+    "dataList[id=6].content": {
+      "pl": "Torby i torebki, które dźwigała w obu rękach, od razu zdradzały, przez ile sklepów zdążyła przejść.",
+      "kr_sha256": "fa81ae8a4ceb0d9878713cf5f9f4a7472f09d07eff007bd89ab5cd7845793d27",
+      "en_sha256": "e7db0ace779d2752437b6565a6465ff9b0375436716b974db53c8958b39a2268"
+    },
+    "dataList[id=7].content": {
+      "pl": "Fo fafej~",
+      "kr_sha256": "41f755d3796c39c632b4a350b290abb7d24207c2824f79297fcbe4a54e387318",
+      "en_sha256": "59c0fb2ceef6c388bacb6153d3822e639fb70cbd905797781c4ff534890660fd"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pani Rodio, proszę najpierw przełknąć.",
+      "kr_sha256": "b74d67d751704eb440f61755920b92117fc44506f9373fc629e383d29b8f826a",
+      "en_sha256": "baf6fabc489267cdc15202b3ce4ce4370259e8df26b2c3f46406626f42c79961"
+    },
+    "dataList[id=9].content": {
+      "pl": "Mhm… Ha. No więc, teraz idziemy!",
+      "kr_sha256": "4f64d5db1cff0471c42a5c29b4885458a91d3489a08a0870cfd428d07e4e1d44",
+      "en_sha256": "40d04eb194f5131721bbe9a64230cef351afdf101c65a336988935b7f088cc2a"
+    }
+  }
+}

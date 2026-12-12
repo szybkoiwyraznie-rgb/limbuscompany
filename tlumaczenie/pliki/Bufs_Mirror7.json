@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=FutureEyeOffMirror].desc": {
-      "pl": "- Maks.: 30\n- Umiejętności ataku zadają -20% obrażeń\n- Wszystkie monety Umiejętności zużywających Pocisk Przyspieszenia stają się Niezniszczalnymi Monetami\n- Na początek tury rośnie o 10\n- Przy wartości 30 zamienia się w 'Oko Prekognicji'",
+      "pl": "- Maks.: 30\n- Umiejętności ataku zadają -20% obrażeń\n- Wszystkie monety Umiejętności zużywających Pocisk Przyspieszenia stają się Niezniszczalnymi Monetami\n- Na początek tury rośnie o 10\n- Przy wartości 30 zamienia się w 'Oko przewidywania'",
       "kr_sha256": "9bdc5aa8ff858d111a26f76cfa6199b891a82a61b41ab7ba9ea4d554b6c2040d",
       "en_sha256": "10c3f89938ef56a079160ba4aab81fb1bcf88f1bb580aaba7f74c90dc36bc0a5",
       "origin": "ai"
     },
     "dataList[id=FutureEyeOffMirror].name": {
-      "pl": "Oko Prekognicji - Przegrzanie",
+      "pl": "Oko przewidywania - Przegrzanie",
       "kr_sha256": "c09ead32f25b688fda591925676aaabdbd6c3bedc413770cb81d3a857f47c6b8",
       "en_sha256": "c4e196eda44ba1a4e99e825ddcb4997bc2d1489b8a9eea2344dff6b045e0ba23",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=FutureEyeOnMirror].name": {
-      "pl": "Oko Prekognicji",
+      "pl": "Oko przewidywania",
       "kr_sha256": "d12dd170addfc19bb7d7c5a860d16054c495e1c67b16439c51da54ada7a4ae71",
       "en_sha256": "8f945d161c1ac8fd71f0709f48d5ea22dd68c46423bf8f42ec400ed656e64aa8",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=KAmpouleMirror].desc": {
-      "pl": "Po otrzymaniu obrażeń, które obniżyłyby HP do 0, uruchamia następujące efekty:\n- Jeśli znajduje się w stanie Oszołomienia, znosi Oszołomienie\n- W pełni odzyskuje HP\n- Ten efekt uruchamia się przed efektami pasywów Tożsamości/E.G.O, które zapobiegają spadnięciu HP poniżej 1\n- Znika po uruchomieniu efektu",
+      "pl": "Po otrzymaniu obrażeń, które obniżyłyby HP do 0, uruchamia następujące efekty:\n- Jeśli znajduje się w stanie Przełamania, znosi Przełamanie\n- W pełni odzyskuje HP\n- Ten efekt uruchamia się przed efektami pasywów Tożsamości/E.G.O, które zapobiegają spadnięciu HP poniżej 1\n- Znika po uruchomieniu efektu",
       "kr_sha256": "049458a637456fa9c576cc134a848ff8e20157020fdafe15d26b654663403f5a",
       "en_sha256": "40de1ce321cd019888772301bd039817598df65c13420896c9b25a5b24f1cfe4",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=MD7Limit131].desc": {
-      "pl": "Umiejętności nakładają 2x Podpalenie, Krwawienie, Wstrząs, Rozdarcie i Zatonięcie",
+      "pl": "Umiejętności nakładają 2x Oparzenie, Krwawienie, Drżenie, Rozerwanie i Zatonięcie",
       "kr_sha256": "e1c82ea4edae407076feb33df3ee59420e1f0dd3446cbf30f7edba1c62016e22",
       "en_sha256": "2a80ee134cb7635e62ee8ca52adfe504d1e72cb4abc1c1b1c9899316a41f5f7b",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=MD7Limit141].desc": {
-      "pl": "Na początek tury nakłada na wszystkich sojuszników (tożsamości) 5 Mocy losowego efektu z puli: Podpalenie, Krwawienie, Wstrząs, Rozdarcie i Zatonięcie",
+      "pl": "Na początek tury nakłada na wszystkich sojuszników (tożsamości) 5 Mocy losowego efektu z puli: Oparzenie, Krwawienie, Drżenie, Rozerwanie i Zatonięcie",
       "kr_sha256": "c7b92ed05e8d416475fdfe21b1b851ca93fa6fbb861c377dda0393a2e449b9bf",
       "en_sha256": "50688b8614087202a0fc79ac1f5f81ee5ff3a3420d2fd6b3c7484e7b2d04014e",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=ObservationTheRingsHidden].desc": {
-      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczeń Pierścienia może walczyć, otrzymuje -70% obrażeń końcowych (bez części dziesiętnych, bez minimum)",
+      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczennica Serdecznego Palca może walczyć, otrzymuje -70% obrażeń końcowych (bez części dziesiętnych, bez minimum)",
       "kr_sha256": "79e954636aed6b3dc7f7533cc96357fd5053cda5777d1d321b134366114b3a62",
       "en_sha256": "404866fb3514b58d0015db7e1f8afee2ebb795150f9de8fcac70ed2609070848",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=RedButterfly].desc": {
-      "pl": "- Moc Końcowa wszystkich Umiejętności +2\n- Gdy wskutek obrażeń popada w stan Oszołomienia, natychmiast znosi Oszołomienie i zyskuje Tarczę równą 100% Maks. HP (raz na turę, z wyłączeniem wymuszonego Oszołomienia)",
+      "pl": "- Moc Końcowa wszystkich Umiejętności +2\n- Gdy wskutek obrażeń popada w stan Przełamania, natychmiast znosi Przełamanie i zyskuje Tarczę równą 100% Maks. HP (raz na turę, z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "71b82fde48f21c65114a0b6372e982f5bdfa90e95005b587d99352ab8ff17ed1",
       "en_sha256": "cbe79d7a13d04bbdd5e3a1783f1f89ed01779e5288ec286c966a4097549c46b5",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=RingFingerPhysical].desc": {
-      "pl": "- Umiejętności podstawowe używane przeciwko wrogom posiadającym 20+ Krwawienia zyskują Moc Monet +1 i zadają +20% obrażeń (dla Umiejętności o Wadze 2+ obliczane jako suma Krwawień wszystkich celów)\n- Umiejętności podstawowe zużywające Szczególne Ładowanie zyskują Moc Monet +1 (z wyłączeniem Umiejętności E.G.O)\n- Znika na koniec tury",
+      "pl": "- Umiejętności podstawowe używane przeciwko wrogom posiadającym 20+ Krwawienia zyskują Moc Monet +1 i zadają +20% obrażeń (dla Umiejętności o Wadze 2+ obliczane jako suma Krwawień wszystkich celów)\n- Umiejętności podstawowe zużywające Szczególny Ładunek zyskują Moc Monet +1 (z wyłączeniem Umiejętności E.G.O)\n- Znika na koniec tury",
       "kr_sha256": "7003ccf7c1f69f458e2e0e4b068d171d98fb7ac5839d6c1fce18c0833131a266",
       "en_sha256": "5a9a0a3303951130419b53c7a97fa1fab21616b2e4fcab95ce18913a70913270",
       "origin": "ai"

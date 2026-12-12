@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_56_1].dlg": {
-      "pl": "Sprawne. Tak jak ty.",
+      "pl": "Wydajnie. W twoim stylu.",
       "kr_sha256": "cd55c59c568c2e0463ce12202428f71876775a27a419c11401d6ebdc94bdb659",
-      "en_sha256": "7d3758ecfb516d6e6f757319c3fbe38ed6cb89bc704cd0f39262d8c1234b12df",
-      "origin": "ai"
+      "en_sha256": "7d3758ecfb516d6e6f757319c3fbe38ed6cb89bc704cd0f39262d8c1234b12df"
     },
     "dataList[id=announcer_advatk_physical_56_1].dlg": {
-      "pl": "Nudny i przewidywalny atak. Jak coś przybite do opakowania w fabryce.",
+      "pl": "Przewidywalny atak, jak przybity gwoździami.",
       "kr_sha256": "9a43afbef71d2e01410af03d9ee14bd14734b374d4fdb25be4333dfb0ff57d5f",
-      "en_sha256": "9fa064d722b5e704af25ba17d297cebf655422be1efc731d228bd7a5eaf05375",
-      "origin": "ai"
+      "en_sha256": "9fa064d722b5e704af25ba17d297cebf655422be1efc731d228bd7a5eaf05375"
     },
     "dataList[id=announcer_ally_adv_56_1].dlg": {
-      "pl": "Powiedzmy, że gdy nazbiera się dostatecznie wiele przypadków i w końcu wydostaniecie się na zewnątrz... A, a może byśmy się pobrali? Wtedy nie trzeba by było usuwać cuchnących słów o byłych kochankach — bośmy wciąż byłymi czyms... i świeżo po ślubie.",
+      "pl": "Gdyby zbieg wielu przypadków sprawił, że wyjdziesz na zewnątrz… ach, może weźmiemy ślub? Wtedy nawet nie trzeba by odrywać tego żałosnego “byli” sprzed “kochankowie”.",
       "kr_sha256": "17a576925ff19f812a5dc42bf8d4699088381b53c4d783a3c05a9e13069a7b15",
-      "en_sha256": "17b27e3dafbb57d2096f2b9c1b53bd44beb968d256a12b110f3dc1385894b01e",
-      "origin": "ai"
+      "en_sha256": "17b27e3dafbb57d2096f2b9c1b53bd44beb968d256a12b110f3dc1385894b01e"
     },
     "dataList[id=announcer_ally_advex_56_1].dlg": {
-      "pl": "Czyż nie byłoby prościej zacząć od nowa? To lepsze niż wysilać się w wygranej nie do wygrania.",
+      "pl": "Nie łatwiej zacząć od nowa? Lepsze to niż mozolne szamotanie się.",
       "kr_sha256": "6473c883f5407e23d0c7ec61af8adb2b914d680ba2ba6bf56abf23e51c3111e0",
-      "en_sha256": "81580d7a0418bb890f8a9c8bf867d07bfffc5c5a538eaae8e37483596ab17821",
-      "origin": "ai"
+      "en_sha256": "81580d7a0418bb890f8a9c8bf867d07bfffc5c5a538eaae8e37483596ab17821"
     },
     "dataList[id=announcer_ally_break_56_1].dlg": {
-      "pl": "Kiedy mnie męczy zawrót głowy... włączam muzykę. Zamykam oczy i słucham spokojnie — i po chwili robi się lżej.",
+      "pl": "Wiesz, kiedy kręci mi się w głowie, puszczam sobie muzykę. Jak zamknę oczy i słucham w spokoju, zaraz mi lepiej.",
       "kr_sha256": "ee63cd68827ae6c0a41a9d1a4072902343f2fc334b982dfd387a18a68b04a95c",
-      "en_sha256": "8f223ce623ebb18fc75b60e2c186dab6479ad061581fbd394479dd678264fcdd",
-      "origin": "ai"
+      "en_sha256": "8f223ce623ebb18fc75b60e2c186dab6479ad061581fbd394479dd678264fcdd"
     },
     "dataList[id=announcer_ally_dead_56_1].dlg": {
-      "pl": "Nie rob takiej miny, ma puce. Gdyby ktoś zobaczył, pomyślałby, że ktoś właśnie umarł.\\nTo przecież... tylko drobne zamieszanie w Cienistym, nieprawdaż?",
+      "pl": "Nie krzyw się tak, ma puce. Ktoś mógłby pomyśleć, że ktoś umarł.\nW końcu… to tylko chwilowe zamieszanie w świecie cieni, prawda?",
       "kr_sha256": "296bc4bc727788dc84dbca2021dddf1a66a6d071ec04b698278cf3963a88de5d",
-      "en_sha256": "5560567cdbcc377bbbb4b269f69f86eaf2f815c8baa9cded5fa43f2233e43ace",
-      "origin": "ai"
+      "en_sha256": "5560567cdbcc377bbbb4b269f69f86eaf2f815c8baa9cded5fa43f2233e43ace"
     },
     "dataList[id=announcer_ally_specialbuff_56_1].dlg": {
-      "pl": "Chwyciłaś pomocną dłoń bez wahania. Co teraz będzie, ciekawe? Zdrada? Może nic się nie stanie.",
+      "pl": "Chwycili pomocną dłoń bez namysłu. Jak myślisz, co teraz będzie? Zdrada? A może nic się nie stanie.",
       "kr_sha256": "5ae01e2197ee67884cc4ab1bfab64cfce5b1ce99ce1121e6e776e3ed1a613111",
-      "en_sha256": "6a653ece2236dc76109bdac44d0374e8a59d9a5c69a8226171a7cd8a6babf794",
-      "origin": "ai"
+      "en_sha256": "6a653ece2236dc76109bdac44d0374e8a59d9a5c69a8226171a7cd8a6babf794"
     },
     "dataList[id=announcer_ally_specialdebuff_56_1].dlg": {
-      "pl": "Gdy spędza się dostatecznie długo w lesie nieznajomych, znienacka łapie nagły zawrót głowy.",
+      "pl": "Pośród obcych rzeczy nagle przychodzą zawroty głowy.",
       "kr_sha256": "a8eef072a6207ca7292bb6dda683237a55c80fd0e6e64eebbcc961ba0e8de3f8",
-      "en_sha256": "73c5450aee6698e655fdabd26c430526c988581e2af52972430a921cf5363614",
-      "origin": "ai"
+      "en_sha256": "73c5450aee6698e655fdabd26c430526c988581e2af52972430a921cf5363614"
     },
     "dataList[id=announcer_battle_defeat_56_1].dlg": {
-      "pl": "Och. Czyżbyś postanowiła spędzić ze mną resztę życia? Jaka romantyczna.",
+      "pl": "Och. Czyżby to decyzja, by zostać ze mną do końca życia? Jakie to romantyczne.",
       "kr_sha256": "bd5c2ad496fbec728e0146a1e809f7837ba9f5dd27657a5facab5b71ea82fc28",
-      "en_sha256": "c2e2419822a1f70f95f88713254ef910a3d016fb5c850ed9bc4d4199171cd2ab",
-      "origin": "ai"
+      "en_sha256": "c2e2419822a1f70f95f88713254ef910a3d016fb5c850ed9bc4d4199171cd2ab"
     },
     "dataList[id=announcer_battle_win_56_1].dlg": {
-      "pl": "Gratulacje, ma puce. Choć ta drobna wygrana nie zmieni, jak to się skończy.",
+      "pl": "Gratulacje, ma puce. Choć to drobne zwycięstwo nie zmieni zakończenia.",
       "kr_sha256": "e49747de75db7f9af19866c39a94e8d63e7623a6ad5a872c768ed4820a92c85d",
-      "en_sha256": "b14771c396036b68f9b6e3d2b6b35f9347f63591de3705c6a5ca7c9bb5f47afa",
-      "origin": "ai"
+      "en_sha256": "b14771c396036b68f9b6e3d2b6b35f9347f63591de3705c6a5ca7c9bb5f47afa"
     },
     "dataList[id=announcer_cheer_56_1].dlg": {
-      "pl": "Mimo że przyglądam się temu dzień po dniu... wciąż się nie oswaja. Nic nigdy się nie oswaja.",
+      "pl": "Choć widzę to codziennie, wciąż nie mogę przywyknąć. Jak zawsze.",
       "kr_sha256": "1b6f3a6ae5001ef32d2a4e4f8ef3a5fd9ab74b76783b34e99dcd8afa4117a81d",
-      "en_sha256": "4450d95d44e7f4cf5ae41ed7e6d3af79957bf02789e0b1628a0a7639c7a399f8",
-      "origin": "ai"
+      "en_sha256": "4450d95d44e7f4cf5ae41ed7e6d3af79957bf02789e0b1628a0a7639c7a399f8"
     },
     "dataList[id=announcer_cheer_56_2].dlg": {
-      "pl": "Choć cykl <i>marée basse</i> i <i>marée haute</i> mojego życia nad oceanem jest niezmienny, zawsze podobały mi się drobne zmiany, które pojawiały się w powtarzalnym widoku. Nigdy nie zmieniają tego, jak kończy się dzień, lecz wyciągają ze pamięci pewne stare zmysły... które lubię.",
+      "pl": "Wiesz… lubię, kiedy w powtarzającym się co dzień pejzażu zachodzą drobne zmiany. Koniec dnia i tak nie będzie ani trochę inny, ale pewne dawne uczucie, które wtedy wypływa z pamięci… przypadło mi do gustu.",
       "kr_sha256": "6e82796b2d8eee6737dd248b73c613b77d881473e045b2047add17b4a54a5651",
-      "en_sha256": "0363f708666cdcbd71b9fe0ae866496e1460d423bd3abd0776f469402d604c2e",
-      "origin": "ai"
+      "en_sha256": "0363f708666cdcbd71b9fe0ae866496e1460d423bd3abd0776f469402d604c2e"
     },
     "dataList[id=announcer_danger_56_1].dlg": {
-      "pl": "Pewnie zdążyliście na mnie spojrzeć, lecz nikt nigdy nie może na mnie spojrzeć — a mimo to co jakiś czas czujecie, żeście spojrzeli. Wiedziecie, jak ludzie nazywają ten przypadkowy i nieodwracalny zmysł?\\nNazywają mnie „Nie ma czasu”.",
+      "pl": "Coś, co chyba się widziało, choć nikt nigdy nie może tego zobaczyć, a mimo to czasem nagle ma się wrażenie, że się zobaczyło. Wiesz, jak ludzie nazywają to przypadkowe i nieodwracalne uczucie?\nMówią: “Nie ma czasu.”",
       "kr_sha256": "c15b58cf81249824344dd9939d612c3eab3d0b9f38fd1bc7bc4619bb34ad8776",
-      "en_sha256": "10bc46b3bdbafef7084a6b25b4fa006ae9156af75faf07d9eb444794f28f34a2",
-      "origin": "ai"
+      "en_sha256": "10bc46b3bdbafef7084a6b25b4fa006ae9156af75faf07d9eb444794f28f34a2"
     },
     "dataList[id=announcer_disadvatk_attr_56_1].dlg": {
-      "pl": "Czyżby to było... odrobinę zabawne?",
+      "pl": "To… było nawet zabawne?",
       "kr_sha256": "bec0df7797b83ce5a78053b6bf1936580b5318e2d6a3eca739693f3718b7bda1",
-      "en_sha256": "28fa8c9e2b101735a23a8a0374a35c012a41e8317b556b96b8ce94137e491ac7",
-      "origin": "ai"
+      "en_sha256": "28fa8c9e2b101735a23a8a0374a35c012a41e8317b556b96b8ce94137e491ac7"
     },
     "dataList[id=announcer_disadvatk_physical_56_1].dlg": {
-      "pl": "Fuhu, chyba rozwinęłaś poczucie humoru, gdy nie patrzyłam? Zapamiętam ten mały popis, ma puce.",
+      "pl": "Hm, hm. Przybyło ci poczucia humoru? Zapamiętam ten gest, ma puce.",
       "kr_sha256": "3d94d7a4e8d4b059def27b5a04fd8ef4d4641a1bc870cec995762305f4128b0f",
-      "en_sha256": "02ecddfa1b8ef9206e52046afe26f563e6a824d6bad386e398709633f6fac115",
-      "origin": "ai"
+      "en_sha256": "02ecddfa1b8ef9206e52046afe26f563e6a824d6bad386e398709633f6fac115"
     },
     "dataList[id=announcer_enemy_adv_56_1].dlg": {
-      "pl": "Czy to potrzebuje powodu? Po prostu... tak się stoczyło. Nie skutek jakichś szczególnych przyczyn — naprawdę czystego przypadku.",
+      "pl": "Czy ta sytuacja potrzebuje powodu? Po prostu… tak wyszło. Nie stoi za tym żaden szczególny związek przyczynowo-skutkowy, to naprawdę przypadek… że tak się stało.",
       "kr_sha256": "f3d01c60d4fb5f90227a469dabd48fd6d2ce7eee7399a389a91b9df04962175c",
-      "en_sha256": "e48f3c22fe18cc93d149280422f118aa68d27f19f699200735415e8f6fbf25ed",
-      "origin": "ai"
+      "en_sha256": "e48f3c22fe18cc93d149280422f118aa68d27f19f699200735415e8f6fbf25ed"
     },
     "dataList[id=announcer_enemy_break_56_1].dlg": {
-      "pl": "Klienci wkrótce popłyną. Pękający z własnych pragnień, przybijający je... i sprzedający oraz kupujący, co się da.",
+      "pl": "Zaraz zlecą się klienci. Żeby wyładować swoje pragnienia… przybić je gwoździami… kupować i sprzedawać.",
       "kr_sha256": "f05973123e0c20279b2b050d26c094b3d913aee7a77615b2be9a9bf3d0729350",
-      "en_sha256": "f27818a7cf81b514e5a90808537a5418a64b0344e4f9a2ff6958ad417ebad6d8",
-      "origin": "ai"
+      "en_sha256": "f27818a7cf81b514e5a90808537a5418a64b0344e4f9a2ff6958ad417ebad6d8"
     },
     "dataList[id=announcer_enemy_destroy_56_1].dlg": {
-      "pl": "Z jednego uczyniono dwóch — lecz czy byli oni od początku jednym?",
+      "pl": "Z jednego zrobiły się dwa, ale czy od początku były jednym?",
       "kr_sha256": "37aad1cdb1c931926a486f798bb0e141a5e436bd3743a8ab540b064832e25c5e",
-      "en_sha256": "568857ceb604c6534072eba1fe46d4ade0f82b10a782c7224039bbef3fc6d975",
-      "origin": "ai"
+      "en_sha256": "568857ceb604c6534072eba1fe46d4ade0f82b10a782c7224039bbef3fc6d975"
     },
     "dataList[id=announcer_enemy_destroy_56_2].dlg": {
-      "pl": "Może na początku byli <i>jednym</i>. Lecz gdy ktoś dostanie rolę, a potem wystąpi na scenę i przyjmie spojrzenia widowni... nic, nikt nie może pozostać „jednym”.",
+      "pl": "Pewnie na początku były jednym. Ale kiedy dostaje się rolę, wchodzi na scenę i przyjmuje spojrzenia widzów… nic nie może być jednym.",
       "kr_sha256": "8296ccbbe17b9ff60e074f2f1b5a942dbe2cfeaaa589f30f4e8f3834147bca9a",
-      "en_sha256": "c3445b3eae37792099b24d9b7a02d6545507860e165bfd62ce912d152a2a95fc",
-      "origin": "ai"
+      "en_sha256": "c3445b3eae37792099b24d9b7a02d6545507860e165bfd62ce912d152a2a95fc"
     },
     "dataList[id=announcer_enemy_specialbuff_56_1].dlg": {
-      "pl": "Słońce jest dziś osobliwie przytulne. Dla ciebie chyba zbyt gorące?",
+      "pl": "Słońce jest dziś wyjątkowo przytulne. Tobie może trochę za gorąco?",
       "kr_sha256": "5cf3d8318ce626cbfa22cd92780a89bf2d0f18e088f9001f6904c862b25b4f40",
-      "en_sha256": "4d550fce34c973dac41e7707d68fde0f875d8a27c9fe6aa5c943287b2b842ee0",
-      "origin": "ai"
+      "en_sha256": "4d550fce34c973dac41e7707d68fde0f875d8a27c9fe6aa5c943287b2b842ee0"
     },
     "dataList[id=announcer_enemy_specialdebuff_56_1].dlg": {
-      "pl": "Nawet klientom, których każdy aspekt bytu był tak długo ciasno przybity, nie wszystko w Grand Magasin jest znajome. Od czasu do czasu czują tę samą nieznajomość.",
+      "pl": "Nawet klienci od dawna gęsto przybici gwoździami nie znają wszystkiego w domu towarowym. Oni też czasem czują się obco.",
       "kr_sha256": "921dfff20de33bca1d72d25918c853002a31eda467ba2875c0f86737a887836a",
-      "en_sha256": "a680637a60dd524ed3ad3f5ba70cc6f81ec5d4308455539e06f751668bb059c8",
-      "origin": "ai"
+      "en_sha256": "a680637a60dd524ed3ad3f5ba70cc6f81ec5d4308455539e06f751668bb059c8"
     },
     "dataList[id=announcer_enemy_specialgimmick_56_1].dlg": {
-      "pl": "Porzuć te bezużyteczne pytania, które zaczynają się od „dlaczego”.\\nJedynie rozczarujesz samego siebie, oczekując, że wszystko ma swoje miodne uzasadnienie.",
+      "pl": "Czemu trzeba tak robić? Porzuć takie zbędne pytania.\nOczekiwanie, że wszystko ma swój powód, tylko cię rozczaruje.",
       "kr_sha256": "97e9b23ae6a5b9108760cd54e46305615fb9a42cf8ba03e3c28414bc1d147ec3",
-      "en_sha256": "7833341b04b05db1aff8546992fecd327f5b9f9ca2bdcdb776021b979bfd8f8e",
-      "origin": "ai"
+      "en_sha256": "7833341b04b05db1aff8546992fecd327f5b9f9ca2bdcdb776021b979bfd8f8e"
     },
     "dataList[id=announcer_enemy_specialskill_56_1].dlg": {
-      "pl": "Popatrzcie, jak się krzątają; robią się niespokojne. Ostrzeżenie... zagrożenie...? A może zwykła frustracja?",
+      "pl": "Szamoczą się, jak pilnie. Co chcą wyrazić? Ostrzeżenie… kryzys… a może niezadowolenie?",
       "kr_sha256": "b1544cc1de1b2a3430f68b6ea4a4545977c463315945e0c11555fbab94027a9f",
-      "en_sha256": "3d1ca97ff9c09adeafd05d2fe54f67ddd7b610b2593aa4e4d428c18df801a47a",
-      "origin": "ai"
+      "en_sha256": "3d1ca97ff9c09adeafd05d2fe54f67ddd7b610b2593aa4e4d428c18df801a47a"
     },
     "dataList[id=announcer_equip_56_1].dlg": {
-      "pl": "Czy naprawdę trzeba się przedstawiać? Nazywam się Jeanne. To imię Głosu, który łaskawie wybrałam, by się z wami podzielić... i Olbrzymki Grand Magasin.",
+      "pl": "Potrzeba więcej przedstawień? Nazywam się Jeanne. To imię głosu, którym chętnie się z wami podzielę… i olbrzyma domu towarowego.",
       "kr_sha256": "c896facbf473ff82f8fce89a6c439d8c01a96130fa3e5c2bf929d553e8fe87bd",
-      "en_sha256": "a04a483cd18fb892841c7cbe768eb3dd74fcbbe56fc230f8f18700d876da7aa7",
-      "origin": "ai"
+      "en_sha256": "a04a483cd18fb892841c7cbe768eb3dd74fcbbe56fc230f8f18700d876da7aa7"
     },
     "dataList[id=announcer_killenemy_56_1].dlg": {
-      "pl": "Znowu ktoś na samo dno, jak się zdaje.",
+      "pl": "Znowu ktoś sięgnął dna.",
       "kr_sha256": "554704685701fb65289013ebe38a699e9dc309452a545412742ceae888b49ae2",
-      "en_sha256": "b2274009e28e43d11b19cd4bf08993573b36929af26b53793a798848b38968db",
-      "origin": "ai"
+      "en_sha256": "b2274009e28e43d11b19cd4bf08993573b36929af26b53793a798848b38968db"
     },
     "dataList[id=announcer_multikillenemy_56_1].dlg": {
-      "pl": "Już teraz prezentują tak gwałtowny chód! Ta wasza nowa koleżanka z pracy będzie wspaniałym klientem Grand Magasin Sisyphe.",
+      "pl": "Już potrafi tak zawzięcie kroczyć po wybiegu. Twój nowy kolega z pracy byłby chyba dobrym klientem Domu Towarowego Sisyphe.",
       "kr_sha256": "b3c9c8b3756b5c83d55e2d69e6f7d3f05d3e9d9d3cc50c331b06cba23a346732",
-      "en_sha256": "4920798a88363cbc922c25982e8d4f304f0de04e111e989aba72aa8241bf17c6",
-      "origin": "ai"
+      "en_sha256": "4920798a88363cbc922c25982e8d4f304f0de04e111e989aba72aa8241bf17c6"
     },
     "dataList[id=announcer_round_givebigdmg_56_1].dlg": {
-      "pl": "Patrząc, jak się rozpada... Wygląda, że przycisk Wyprzedaży Zapasów będzie nam potrzebny prędko.",
+      "pl": "Rozsypują się coraz bardziej, więc wyprzedaż końcówek już niedługo.",
       "kr_sha256": "accc58b18c676dd9166fc3a1a4331a5aa78f0a71f8b56c34e71f153d356f72c8",
-      "en_sha256": "7cea30c1512ef8191feb24bb3e3f6dcbe6f6146a7031867cee6be7e6a8cfa636",
-      "origin": "ai"
+      "en_sha256": "7cea30c1512ef8191feb24bb3e3f6dcbe6f6146a7031867cee6be7e6a8cfa636"
     },
     "dataList[id=announcer_round_givebigdmg_56_2].dlg": {
-      "pl": "I tak... zasługują na pochwały za robienie tego, czego chcą. Grand Magasin Sisyphe zaprojektowałam osobiście — byśmy wszyscy mogli być szczerzy wobec swoich najskrytszych pragnień.",
+      "pl": "Ale jednak… to, że ktoś robi, co chce, zasługuje na pochwałę. Dom Towarowy Sisyphe sama zaprojektowałam jako miejsce, gdzie można być szczerym wobec swoich pragnień.",
       "kr_sha256": "04b51fdcfb8444be1d0bc04c1baa904c15905ca4c001b0c62f72bc71d4bb5343",
-      "en_sha256": "ad6896312857a4fbfd521ca1aec614dc0c82c59436b37f85f2679c8180892913",
-      "origin": "ai"
+      "en_sha256": "ad6896312857a4fbfd521ca1aec614dc0c82c59436b37f85f2679c8180892913"
     },
     "dataList[id=announcer_round_takebigdmg_56_1].dlg": {
-      "pl": "Nie smućcie się. To wszystko... to nic ponad bezkierunkowy, zbędny dryf.",
+      "pl": "Nie ma się czym martwić. To wszystko to tylko ruch dryfujący bez kierunku.",
       "kr_sha256": "5ed6d2b4cdb3632a05a23182593c85e2ef0ca604e820a0fae2dd34460896789e",
-      "en_sha256": "17b95a5d6add332774f4b830aa79fa46e20e5168cfaec9f76bb784462144fe6d",
-      "origin": "ai"
+      "en_sha256": "17b95a5d6add332774f4b830aa79fa46e20e5168cfaec9f76bb784462144fe6d"
     },
     "dataList[id=announcer_round_takebigdmg_56_2].dlg": {
-      "pl": "A teraz już wiecie, prawda? Miotać się znaczy tylko pogłębiać smutek.",
+      "pl": "Ale teraz już wiesz, prawda? Że szamotanie tylko pogłębia smutek.",
       "kr_sha256": "68ced64b54232e21ce3a35d1d5386829ecdddc7d91d14ca97be99d743bc3a9a8",
-      "en_sha256": "1b7647392baec86c2ae3ae128f0c1f25f5d7d80a5bac87bdc3711b22d32eb059",
-      "origin": "ai"
+      "en_sha256": "1b7647392baec86c2ae3ae128f0c1f25f5d7d80a5bac87bdc3711b22d32eb059"
     },
     "dataList[id=announcer_specialcheer_56_1].dlg": {
-      "pl": "Za kilka dni zatęsknisz za mną, ma puce.",
+      "pl": "Niedługo zaczniesz za mną tęsknić, ma puce.",
       "kr_sha256": "15fad20561e2996bca52485d5d8e4a2b2ced5b47a54c6caf3febd22fb5440dc8",
-      "en_sha256": "c4aed23b9d026a443e78cfb6d02b7bd8cb55cfd768947b8a1c8149adb820e225",
-      "origin": "ai"
+      "en_sha256": "c4aed23b9d026a443e78cfb6d02b7bd8cb55cfd768947b8a1c8149adb820e225"
     },
     "dataList[id=announcer_specialcheer_56_2].dlg": {
-      "pl": "Pozwólcie jeszcze kilku takim gwoździom was przybić, a być może stracicie wszelkie znaczenie, jakie mieliście.",
+      "pl": "Jeśli dalej będą cię tak przybijać gwoździami, możesz stracić całe swoje znaczenie.",
       "kr_sha256": "95665ffa0659f2fe5cc55ecbaa270d9a819484a323eb5c56090540ad806a051d",
-      "en_sha256": "45670674e4fe9cdd797d826981166e9fd7765c6bab4be579baa48f07f99e9eff",
-      "origin": "ai"
+      "en_sha256": "45670674e4fe9cdd797d826981166e9fd7765c6bab4be579baa48f07f99e9eff"
     }
   }
 }

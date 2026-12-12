@@ -1,0 +1,344 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Załoga!",
+      "kr_sha256": "dc609283ac82db648592123f34a793616486e61ba2f755800bf961d9192a4b4b",
+      "en_sha256": "bbe95c77d4d7da66be7ca333b283a208683504d582c3c94d94dd71891deff110"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak! Płyniemy prosto na fale!",
+      "kr_sha256": "a1372a0983f893e9211e73ce6442624ec37c24577086d5eb829c800a1aeaf2b7",
+      "en_sha256": "829217bc9f5e56bca30e38183c574fc95ecbf3c5a75329706a9859caf8c908c7"
+    },
+    "dataList[id=11].content": {
+      "pl": "Żaden z marynarzy nie szemrze ani nie traci głowy.",
+      "kr_sha256": "ff78ec13eecc73b903106adb7ba147f42805613b29ff16d01fecf4876c3e38d5",
+      "en_sha256": "eb94395899483d385f3c1d1d736d53a71f0f4dd90715b974b33fad51708252fa"
+    },
+    "dataList[id=12].content": {
+      "pl": "Patrzyli w górę na Ishmael z determinacją w oczach, jakby usłyszeli rzecz najoczywistszą pod słońcem, a zarazem wzięli na serce wielkie postanowienie.",
+      "kr_sha256": "22e595ef744aa84ad40498b13f159b4099b68284697780314644eece92809bb0",
+      "en_sha256": "b65f76e37094da1af4a9baa6be2af09c0bef62cdd8d290ee0e39c70e26942908"
+    },
+    "dataList[id=13].content": {
+      "pl": "Co przyniosą te fale? To też jest oczywiste.",
+      "kr_sha256": "abb059790f13fff48bcd65fb182d32b7adc708f57395dcdb8a26a946ac2327dd",
+      "en_sha256": "e5065a4d78236d72d62633352c0ba871f161c07eb2b959ba1603fff739be9576"
+    },
+    "dataList[id=14].content": {
+      "pl": "Właśnie tak!",
+      "kr_sha256": "b1398ef8206a135af9a7a3a947c0fabb88b9edebc22e826a0e583feec34e5e07",
+      "en_sha256": "8aff5108a050bcfab25817bf86c37c2660c09db0c5cbea06cb49565c6644e7d2"
+    },
+    "dataList[id=15].content": {
+      "pl": "Dziś w nocy upolujemy wieloryba!",
+      "kr_sha256": "656585fa70245102da3ea0363377004745840b9049a4eaecd6cd6492f8c750a9",
+      "en_sha256": "cb9fc33a1f09a32c7d08f29a0aa8bc0ed012cf9380ce8efbdeddbf063b1f53f8"
+    },
+    "dataList[id=16].content": {
+      "pl": "Co to za wieloryb?!",
+      "kr_sha256": "e3ce6efe529a4ac5cd4f85710bfdca94003041445d0d8007307a57bfe8e54c73",
+      "en_sha256": "39b24d59fe2a6b219b1a312ab91ecdd2eff0914aa3ec636fe59231750619e053"
+    },
+    "dataList[id=17].content": {
+      "pl": "Szkarłatny Wieloryb, co wszystko wysusza!!!",
+      "kr_sha256": "051a711c8e6210ffcc18ee2f5ac472f779b915e58ee401b3110c11bf37cf6499",
+      "en_sha256": "9aa6eda9f569efbfa7ef1948742d16adab4fd67d9c009f3495e9c1a235db2962"
+    },
+    "dataList[id=18].content": {
+      "pl": "Wszyscy razem, jakby to przećwiczyli, wyrzucają z siebie tę długą nazwę.",
+      "kr_sha256": "fc6e6818ea7da49a61102ad3cec686bdd8c7f3f4313c18b7617e1f5dfb07e00a",
+      "en_sha256": "6b0acd412c354d154819a4833ceacb5ef4e8a93bbc3dd8efcf83c49fc44a28db"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ale Ishmael chyba nie była zadowolona, bo powoli… ale wyraźnie pokręciła głową i krzyczy.",
+      "kr_sha256": "a06508bb840342c77992d9deef43d647935cb7c4a587fc109040552c017cb183",
+      "en_sha256": "7fc95becebdb637e6ba98fd9301ce61ba12175686ca3a17602750bf6b0131455"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ishmael z hukiem wbiła w pokład ogromny harpun i krzyknęła donośnie.",
+      "kr_sha256": "913083345d8ae6b67b8c31496420b96cde1dfe8d71ea816f61e4dbf7e63ec106",
+      "en_sha256": "a1ee42d627542fa88cffa6dfff3a77a1b4768a18f6da378a4122a861788b5c61"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie!",
+      "kr_sha256": "313eeb1ab47c3fe56c1997fc961f4783b32edd8a456f2ec569ebef4c13a77fd9",
+      "en_sha256": "959e683ca7563084990398c3c9f0507b29ddce4571dcc2c439aad6131151f983"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ten wieloryb! To cały nasz cel! Nasza obsesja! Nasza racja bytu!",
+      "kr_sha256": "87612b056f32713e8fb4c24f74dcb94daf1415f8b5b9b693c3ffc7363f516058",
+      "en_sha256": "53669c423b4de93879aa28e3eac0474b87c4c132ac2ad0a0ccaad3853a76a643"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tak jest!!!",
+      "kr_sha256": "d306050c7b3a71736430dcc71a20de2821de52a65ce36ad7bb568d8428729351",
+      "en_sha256": "5c49da48d85f88fa5277d2faae345b386ac5888ab37cb6fce6334a60911931fc"
+    },
+    "dataList[id=23].content": {
+      "pl": "Oplecie nas swymi olbrzymimi ramionami!",
+      "kr_sha256": "c9bd6f6ec1bd32ff78882e0f8063fbd42cf30fbabaa571d9fc300d7bd2e8dd53",
+      "en_sha256": "4edfd994886b4935526620a676db9cbee4808afe3a69249fd5eccc0440fe0be0"
+    },
+    "dataList[id=24].content": {
+      "pl": "Koszmarne przyssawki z całych sił będą próbowały przywrzeć do tego statku i do jego załogi!",
+      "kr_sha256": "60725c285b4a994fb635fb37858d1f29586d368e12efb1e5a7e03c4e5225944d",
+      "en_sha256": "4444eb38f36ba3cd5ae7fc350f955d4281fbf7d5d3de3a2148b5c917faa721f3"
+    },
+    "dataList[id=25].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nikt nie odpowiada, ale nikt też nie wygląda na wystraszonego.",
+      "kr_sha256": "cb557211f1760e687c3a640f89244d18dac4949455841d93f9ad3a8b6a09b6af",
+      "en_sha256": "035a4a1c87958699a3a068bfe56f928de123af16b811de1fed81c72dc05afdbf"
+    },
+    "dataList[id=27].content": {
+      "pl": "Przeciwnie…",
+      "kr_sha256": "d4263182182bef3a0df41d6d7987b29b0da5f9d3c0550bb28281dbb8ec14c462",
+      "en_sha256": "b296763227fddf90e1e7190225170bdd766d4b584b697c9cba6ea0e4750b27e4"
+    },
+    "dataList[id=28].content": {
+      "pl": "śmieją się.",
+      "kr_sha256": "de1aed7f386330b5ecadea8ceb06f1f5c7725ac6be746d2f75c6db685637fc0e",
+      "en_sha256": "f232b59c77586cd9f4743c59231a671367f1c4d7c6b239988329173e05b2860a"
+    },
+    "dataList[id=29].content": {
+      "pl": "Szczerzą zęby i śmieją się, jakby przyszedł wreszcie prezent, na który wszyscy czekali.",
+      "kr_sha256": "5eaa6d7d902d72f59cff1abc310103e6aa89dc9d612a11b3549acc34e50766ae",
+      "en_sha256": "09ede1de7c42013deb9d289dc9bba0b773b951f42c81ed4747b77a210eac5efb"
+    },
+    "dataList[id=2].content": {
+      "pl": "Na jeziorze, gdzie fale kołysały się gwałtownie, na statku, który chybotał się niebezpiecznie.",
+      "kr_sha256": "efacf400646f9d116b69d049999afc3a76e3cb3929701973cc535baabd367265",
+      "en_sha256": "ef76ef7c29566fe830c0a0a9231383aa4d6aabb5ab207e03d573ef4073710d20"
+    },
+    "dataList[id=30].content": {
+      "pl": "Dobre miny!",
+      "kr_sha256": "396f88fbdc5b555e454b87e3b6f044c4f2b192eab85ba0c76df7857a952bb0aa",
+      "en_sha256": "88c727608bc8d25d5b67cb82bd4fba004a5de66d264bc006fa1c07c468644795"
+    },
+    "dataList[id=31].content": {
+      "pl": "Tak jest, załoga naszego Pequoda nie boi się takich rzeczy.",
+      "kr_sha256": "39e1e8e66019162225c45e65a86a553ec5b2a3dcb2d822a8df7bab5c4d6e3364",
+      "en_sha256": "cd92ce4bb77f8b2c3605b8155570688572f93f6d4a1b9222575739a3d4bba3fc"
+    },
+    "dataList[id=32].content": {
+      "pl": "Wy macie tylko jedno: iść za kompasem waszej kapitan, Ishmael!",
+      "kr_sha256": "c62048ec24b11c1b912e462880527ee9c9ca00969034d9e0cb94482844c1be96",
+      "en_sha256": "8025e68eeba925a1bdaec88485ecf5cf979c40d535cbdb4dfdaa3bf476a88887"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tam czeka sukces nas wszystkich! Tam jest cel, dla którego weszliśmy na ten pokład!",
+      "kr_sha256": "247e29f3c144924cf372ea4a8d3bf1d33bece2212a87cdc22620639f4eec5038",
+      "en_sha256": "f673a5e37e77b486bc21f842d1726e6dc35e6f8159355e77e78954b2647f3648"
+    },
+    "dataList[id=34].content": {
+      "pl": "Tak jest!!!",
+      "kr_sha256": "3fd3f2bc5e89ce7834b9bd30737073c69c1e83a20df4a897bf515eaa16201013",
+      "en_sha256": "35757bb3eb584bb7f44d307ca63c1113508a6c3f23051da6474c651199a2a194"
+    },
+    "dataList[id=35].content": {
+      "pl": "Pani kapitan! Nadciąga grzmot i sztorm!",
+      "kr_sha256": "7d2314ada4891fe79300d99a978ffb655d1d76c6d7777be48f40ed9e0b1571d4",
+      "en_sha256": "7270171618167d25d16b2c2feb6336a94c91de5d2582d799910732818214dc1f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wtedy z kajuty wypadł pospiesznie kolejny marynarz.",
+      "kr_sha256": "4bceb72d3b336d5f7c817c2e14c4bf53550fa14e044bd14d692e019919d13e82",
+      "en_sha256": "f67e417920671d54d7df09b24a10a336d742a4f5f7ae76a41b42e3c20c872fea"
+    },
+    "dataList[id=37].content": {
+      "pl": "Twarz miał wprawdzie naglącą, ale i on się nie bał. Przeciwnie, zdawało się, że lekko się uśmiecha.",
+      "kr_sha256": "9272a741562616e1b1751a962a331313ad1e9c195a9c157e127f840f8bc2d089",
+      "en_sha256": "e0c579e4e227b9f948a8757a8b0d0075f90cbf148da153ddab7e6216c0332c04"
+    },
+    "dataList[id=38].content": {
+      "pl": "Pora nadeszła!",
+      "kr_sha256": "cdc071e00a91b3afadbe2c2e1f0217c2a087949c57dce3c88968b2c5a00a9e80",
+      "en_sha256": "64f1ae73064654988c47870ea4d28ab80829631c543c1cffa5d855410ab3f9b7"
+    },
+    "dataList[id=39].content": {
+      "pl": "Na wszystkich spadają oślepiające błyski i ulewa, która nadciągnęła nie wiadomo skąd.",
+      "kr_sha256": "6d5eb9b14955560f8f475b0ded8e55b40376e4026d7240cdcccb90dc2c719e2f",
+      "en_sha256": "d9a0e15aa2849e5259df3f8dc0b733276e6dfd988d95ff9525dab30d7066cbbb"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wasza kapitan chce słyszeć wasze głosy, psy! Załoga!",
+      "kr_sha256": "ae6f88692c8956d34a1b9eb10993aa3354338696bca5bea1e8a7d26afd360bf0",
+      "en_sha256": "eb6f08b4143cceda3de93c0318915df17e6352e40bdc7dbd19d6ea969b79e352"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ale nikt nie próbuje się przed nią chować, nikomu nawet brew nie drgnie.",
+      "kr_sha256": "975bda905914aeed1a4e8d89692e0256cf983ebb64dda5ebd0330f0ced888d1c",
+      "en_sha256": "ffd751017a69ff3ed27161f9b858b6f74cf3d5979fa57157f0080ed467ec47d3"
+    },
+    "dataList[id=41].content": {
+      "pl": "Pierwszy oficer!",
+      "kr_sha256": "74ac61009d84dc534bf40625fae19fec8edb9c200cc74fa95209ba6269f4bd80",
+      "en_sha256": "b4c6fb0402471e2e219fa0f5b593cca5a5b274c77189033d31f247297a3ca7a9"
+    },
+    "dataList[id=42].content": {
+      "pl": "Słucham.",
+      "kr_sha256": "a826a2c9b6531b19f96db38b63e2aa14bdb68c52ffd38ed981c82c605a04263e",
+      "en_sha256": "51ed19449bf7978c064a881113e4307e6b63a765efeca4a450f775ed83171249"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ster przekazać drugiemu oficerowi! Cel bez zmian: ten szkarłatny wieloryb!",
+      "kr_sha256": "47b3ac1be152b69ff11c99f0e2865092be188c6bf8a6960b4e59fabf666a6004",
+      "en_sha256": "dcd80ce16bfc7339e0ac482d6ca583a9ee7fe838309517773746f07a02601495"
+    },
+    "dataList[id=44].content": {
+      "pl": "Jak tylko przekażesz ster, bierz harpun i do mnie!",
+      "kr_sha256": "9faa46a9ab3719a29e2ac928ac10af4cfe6383f1de58778b2c6d2ed16f568094",
+      "en_sha256": "b7b7fa869d8085876aef2cf875ffdba54af5125d8e6b5127c7de2086c2b07d4d"
+    },
+    "dataList[id=45].content": {
+      "pl": "Przekażę!",
+      "kr_sha256": "fe7ce998e55317afbbf82f29e26114dfb9b81cd603066d66da7ce5fc995347e7",
+      "en_sha256": "1b5d76a4c2c69bd11f3cbbf6299e49ca9a06ef03a5fe4da7d6b50f91e7f27df8"
+    },
+    "dataList[id=46].content": {
+      "pl": "Harpunnik!",
+      "kr_sha256": "0a6dbf1df52070d04695e0b20f9f66804bf9547280f4bf4b8b96844937b5e634",
+      "en_sha256": "bc7ceec00d4cedb996e58d5725261781b7b23538b21d40952e201ab5ea6fa5ab"
+    },
+    "dataList[id=47].content": {
+      "pl": "Na rufie czekaj na rozstrzygający moment! Ze wszystkich sił!",
+      "kr_sha256": "462672eec0406e4bb22fc1ba4a0fa3b2e3e78607aace7ae85c99170769165058",
+      "en_sha256": "85a8dfd36088ea490fa0b141342359fb5546188d05264cc3842c2d688b98775f"
+    },
+    "dataList[id=48].content": {
+      "pl": "Tak jest!!!",
+      "kr_sha256": "d306050c7b3a71736430dcc71a20de2821de52a65ce36ad7bb568d8428729351",
+      "en_sha256": "5c49da48d85f88fa5277d2faae345b386ac5888ab37cb6fce6334a60911931fc"
+    },
+    "dataList[id=49].content": {
+      "pl": "Padały gorące słowa, aż w końcu w jeziorze zaczęło falować coś szkarłatnego.",
+      "kr_sha256": "4adbb2b23d90326f98b38047e7c73bf9ad6bb506f8e0e5cc66db66ba0d8dd0e3",
+      "en_sha256": "be8f0349f81ef3a1c88232801ce2e5e1fd82d64411e441f5568de37b2fff15eb"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tak jest!!!",
+      "kr_sha256": "d306050c7b3a71736430dcc71a20de2821de52a65ce36ad7bb568d8428729351",
+      "en_sha256": "5c49da48d85f88fa5277d2faae345b386ac5888ab37cb6fce6334a60911931fc"
+    },
+    "dataList[id=50].content": {
+      "pl": "To on! Wieloryb w końcu rozkłada ogon!",
+      "kr_sha256": "cb609b28504214ad5618a421fc74b0a547aeaf541126273d73cc62788cfec142",
+      "en_sha256": "edbe521413491b482f10186427120296dce42075fde1519f3cc6c0b0b268c569"
+    },
+    "dataList[id=51].content": {
+      "pl": "Miło cię widzieć…",
+      "kr_sha256": "2447130aff9fd7d3dbd3b3f1b6cbc25bc0adc4806e1a2362554e81db37539fc3",
+      "en_sha256": "0e47b96401e352211eaa761280df29421a4ff16af079c7eed815db0450dd0011"
+    },
+    "dataList[id=52].content": {
+      "pl": "Patrząc na ogromne cielsko, które wyłania się z jeziora, Ishmael mruczy nisko.",
+      "kr_sha256": "504f67df4a20618e1fc39fdee7c22550bfe42973946a6f52b3f06085261a1358",
+      "en_sha256": "30532983b85abc9a4f4d115df38ea058e5dcb0e20dade04e824528e93c3afa02"
+    },
+    "dataList[id=53].content": {
+      "pl": "Kim jestem?!",
+      "kr_sha256": "b17646fa9a0f9a6175cb47873ec338ef94a196d87d789d740458c2c6bee1cf8b",
+      "en_sha256": "c00ba2c07a7fdbbb294bb36d1bb98e23403610057b16e5dc5701ea085733f03c"
+    },
+    "dataList[id=54].content": {
+      "pl": "Kapitan Pequoda, Ishmael!",
+      "kr_sha256": "5cf870c5a5fc3831d39aec00d518c2cf4cd4dc1ca85b45a3b01bc5c876540280",
+      "en_sha256": "368325d016016ed00b4770db889b8e3b3bf35a3ca0f6ff25014f48396b62a215"
+    },
+    "dataList[id=55].content": {
+      "pl": "Tak jest!",
+      "kr_sha256": "08e38a0890c783f5317f7c3f3a4a19aabb17eb97c39e4ae30a0973d9b8d52a10",
+      "en_sha256": "24d4c47f2dda66471b24bfa1b40908478c0c3ee285d985dbd59005299b041c40"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ishmael zakręciła z rozmachem ogromnym harpunem i wycelowała jego ostrze w ogon.",
+      "kr_sha256": "07c94477462c76d6238e199e43b35ebb562a3c7b788fd11ecf392866fc2a53d2",
+      "en_sha256": "b113db7b02b608d676dfae2b080d56802d2f3644690bfe8a7548dc305ec60e77"
+    },
+    "dataList[id=57].content": {
+      "pl": "Szkarłatny wielorybie, i ty wymów moje imię.",
+      "kr_sha256": "807378959fe28384a5809892db6bdf7ecd90a9504e9580604a75a68621a009a2",
+      "en_sha256": "bd7f548611357a2ff7b10ceecb379dc70f0a7276caca96cb27b8c3b1d8a64275"
+    },
+    "dataList[id=58].content": {
+      "pl": "Mów mi… Ishmael.",
+      "kr_sha256": "38ec66499f76e53a1765c9e187a279831625f26879d2532c8301effc20cda080",
+      "en_sha256": "2e6b987262f7e6a37888f0baaf471616c7a0dd7c741cd3ed06a1b61f6cf78d68"
+    },
+    "dataList[id=59].content": {
+      "pl": "Lampa gazowa w harpunie zapłonęła jasno i olśniewająco, jakby odpowiadała na ten zapał.",
+      "kr_sha256": "3a7086dc8592993c7c64bd992ba942706f6c456d93ed06099ee6fb8783a25d64",
+      "en_sha256": "3d9926eceb0c16c3c1b2e39496c2b968086c2754ad19d6f579dd9883554b4d31"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pierwszy wrzasnął ten z marynarzy, którego całe ciało pokrywały potężne tatuaże.",
+      "kr_sha256": "f28b60f97f119d99e068e715692e4392c8947fdc5f9cbab78909393bc76940c7",
+      "en_sha256": "16d3879a4ab83587ed51b5d0c290092b0ba75c2cfbe363448c95168c700e5cae"
+    },
+    "dataList[id=60].content": {
+      "pl": "Naprzód! Za płomieniem tego harpuna!",
+      "kr_sha256": "53832e8f8f329a8496d184a3b8d69b1aeb2dd3173ea911bfe8e06769667d803a",
+      "en_sha256": "8a3833ff83b2060df018f35ba56a4960aa25e4640d2f74f3590f9defb023634a"
+    },
+    "dataList[id=61].content": {
+      "pl": "A wtedy sięgniecie! Mojego celu! Waszego celu!",
+      "kr_sha256": "4e9e486a14aa538b3e4477aee4272fe6308858aa26ecb8aa7457e3128741967c",
+      "en_sha256": "03531578e2f8847aeed560918ffeb78419ad7b88a3084283d87d45d5d2987bf7"
+    },
+    "dataList[id=62].content": {
+      "pl": "Tak jest!!!",
+      "kr_sha256": "d306050c7b3a71736430dcc71a20de2821de52a65ce36ad7bb568d8428729351",
+      "en_sha256": "5c49da48d85f88fa5277d2faae345b386ac5888ab37cb6fce6334a60911931fc"
+    },
+    "dataList[id=63].content": {
+      "pl": "Wszyscy mają w oczach zawziętość, ale nie opętanie: to spojrzenie ludzi, którzy prą naprzód.",
+      "kr_sha256": "92de62e4170053460ff354dd11cb98e303d831b4e9c504d6baab2e5fdde96958",
+      "en_sha256": "4d93be07dd0842fae8e004a2792d5b0eda579de2c6900cf54ee31aef717feb8e"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ishmael omiotła wzrokiem te spojrzenia…",
+      "kr_sha256": "530e36626fa1b8b8d4711090292fcb6239f83cd94df1576277f4ee1b1a7647cb",
+      "en_sha256": "c45bcc83354232f82a566bc1a2a39f79d28282963d0ef3670f9afb24af9504a9"
+    },
+    "dataList[id=65].content": {
+      "pl": "Wszyscy!",
+      "kr_sha256": "3c748a1d0a93304df9f2c3e2d9ee024681ae2816abceafcaba09d004dd0abe96",
+      "en_sha256": "bbe95c77d4d7da66be7ca333b283a208683504d582c3c94d94dd71891deff110"
+    },
+    "dataList[id=66].content": {
+      "pl": "odbiła się od pokładu i skoczyła na wieloryba.",
+      "kr_sha256": "3c09f048adfdb2aa729d9d812ae8bbaae1fc6d381b90a0783e9cc871268b6eeb",
+      "en_sha256": "05188b10d0490aaaf90ff7b1c9151218329fb495f3d132a5c61170a94085303d"
+    },
+    "dataList[id=67].content": {
+      "pl": "Do ataku!",
+      "kr_sha256": "061989ad75fc33cb807dd4488eac3093ead1793f98ca6362986f71ec3add54d6",
+      "en_sha256": "3a07ceab943a6dfdae0ad4993d0c187715ae24124385f5beb7c983d8f0864f84"
+    },
+    "dataList[id=6].content": {
+      "pl": "A reszta to gęby nie ma? Załoga!!!",
+      "kr_sha256": "dcc5e303ea62375ee62aa9ac5da7e4b0a6362987d0b4f8bf2e7995b17b6e4c45",
+      "en_sha256": "62999316a1e2ed741a54071afc618cc7cbd2062200704f993f333c83813e3414"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tak jest!!!",
+      "kr_sha256": "d306050c7b3a71736430dcc71a20de2821de52a65ce36ad7bb568d8428729351",
+      "en_sha256": "5c49da48d85f88fa5277d2faae345b386ac5888ab37cb6fce6334a60911931fc"
+    },
+    "dataList[id=8].content": {
+      "pl": "Gdy Ishmael ryknęła na całe gardło, cała załoga jak jeden mąż odkrzyknęła głośno.",
+      "kr_sha256": "4ef1abbee1b97baf1b5d385e7785a0941c753ae9851e73ebd3df1e0e375e84a6",
+      "en_sha256": "e5144cf80350988288e38b5c29951e082cfdc7658433ad053ad85ff3ea7192e0"
+    },
+    "dataList[id=9].content": {
+      "pl": "Każdy, kto tu stoi, wie, dokąd płynie ten statek.",
+      "kr_sha256": "c382a3ff92f6d12bb73e01cda97afa0b9d4ec258e21c5219028be51bd4c66f1b",
+      "en_sha256": "ee651f162f85e6674efd1d714669601c06001829a2bc6645bc37ba7173664fd9"
+    }
+  }
+}

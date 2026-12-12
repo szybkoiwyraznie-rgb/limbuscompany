@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=CondensedBloodRefraction].desc": {
-      "pl": "- Maks. Mocy: 50\n- Na koniec tury otrzymuje obrażenia HP równe 1% Maks. HP za każdą wartość (min. 1; nie popada w Oszołomienie z tych obrażeń)\n- Przy użyciu Umiejętności obrony Licznik maleje o 1 (raz na turę)\n- Na koniec tury Moc rośnie dwukrotnie, a Licznik maleje o 1\n- Ten efekt znika dopiero przy Liczniku 0",
+      "pl": "- Maks. Mocy: 50\n- Na koniec tury otrzymuje obrażenia HP równe 1% Maks. HP za każdą wartość (min. 1; nie popada w Przełamanie z tych obrażeń)\n- Przy użyciu Umiejętności obrony Licznik maleje o 1 (raz na turę)\n- Na koniec tury Moc rośnie dwukrotnie, a Licznik maleje o 1\n- Ten efekt znika dopiero przy Liczniku 0",
       "kr_sha256": "dcd76068c63b938aa2ec7bc62f541a0a8104caebec35345a2fd81138854bcfc9",
       "en_sha256": "aba0e07a0d356e61ad9a569c6a2ee494f97f8f3aaa96cc2bea87adfdecd0e3d9",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatedWingScalesExplain].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Regres' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątane żywoty - Powrót' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "100a2c7e8577236c49c688aa660c51d696d0e2f991d7a006805ca4c37c993328",
       "en_sha256": "fa98a4c88f6c3cd7b0cfedd3735aa1730b76b7e1df55be4eea06ace08867e385",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatedWingScales].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątany Żywot - Regres' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątane żywoty - Powrót' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "c87292fe9e980515ed383323a9d01a11d4ab903bbaa72735bbcb13ef43e1cc3a",
       "en_sha256": "fa98a4c88f6c3cd7b0cfedd3735aa1730b76b7e1df55be4eea06ace08867e385",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=MiddleFingerLeashBuff].name": {
-      "pl": "Stłumiona Siła",
+      "pl": "Stłumiona moc",
       "kr_sha256": "4f90ec3e439a09722f3c754f9a7accb2c0c50cf67c0b33b8c417b95625f32207",
       "en_sha256": "a354c7d8b6f96c7655c5dce7f5995809113bf64803a4eca8819ef0b68511366a",
       "origin": "ai"
     },
     "dataList[id=NoeulNageuneBuffA3].desc": {
-      "pl": "- Maks. HP +50% (maks. 200, z wyłączeniem Peccatulum Zazdrości)\n- Usuwa pierwszy Próg Oszołomienia",
+      "pl": "- Maks. HP +50% (maks. 200, z wyłączeniem Peccatulum Zazdrości)\n- Usuwa pierwszy Próg Przełamania",
       "kr_sha256": "f94de6068ed8562d2e5a6da5816f5b8ba16edbd57c5ce8cbe2715c2cd86f9037",
       "en_sha256": "53999762befcd21970b28242f310d6dabad0a78c29e9a464035f8a7106000bbe",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=NoeulNageuneBuffA5].desc": {
-      "pl": "- Maks. HP +50% (maks. 200, z wyłączeniem Peccatulum Zazdrości)\n- Usuwa pierwszy Próg Oszołomienia\n- Na koniec tury 4 sojuszników z najniższą Poczytalnością odzyskuje 4 Poczytalności (z wyłączeniem sojuszników w stanie Paniki lub Korozji)",
+      "pl": "- Maks. HP +50% (maks. 200, z wyłączeniem Peccatulum Zazdrości)\n- Usuwa pierwszy Próg Przełamania\n- Na koniec tury 4 sojuszników z najniższą Poczytalnością odzyskuje 4 Poczytalności (z wyłączeniem sojuszników w stanie Paniki lub Korozji)",
       "kr_sha256": "eebd17dc6bc8a177b017e7d90e36534fdcd4554413233fed7f948dde214d427c",
       "en_sha256": "ffeef35e39ac73d66c2cd56a357de29181236dc925bc75c4e72c33086b320aba",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=NoeulNageuneBuffB3].desc": {
-      "pl": "- Na początek tury za każdego sojusznika tej samej frakcji na polu walki (wliczając siebie) zyskuje 1 Wzrost Poziomu Ataku (maks. 4)",
+      "pl": "- Początek tury: 1 Wzrost Poziomu Ataku za każdego sojusznika z tej samej frakcji na polu walki (wliczając siebie; maks. 4)",
       "kr_sha256": "515e2b8cf0455687e3dd132d27774161e69a06433001a19e938e9698e133484b",
       "en_sha256": "ea9fdb2eeb7a9f35a3200b8bf5a01e95887d52397b5ea1c979af9ebafdbf4167",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=ObservationTheRingsRail].desc": {
-      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczeń Pierścienia może walczyć, na początek tury zyskuje 7 Ochrony",
+      "pl": "- Bazowy Poziom Ataku -20\n- Bazowy Poziom Obrony -20\n- Jeśli Uczennica Serdecznego Palca może walczyć, na początek tury zyskuje 7 Ochrony",
       "kr_sha256": "b77b31b89f95efb3580a837207e04726e4afb0fd0c4ebd152940a7c48c055595",
       "en_sha256": "4c649988395f2cebaa2ef5ebc244b67e890c08e1f34257b283aa7cf2f0312a08",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=PainfulScarRailway_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Na początek tury zyskuje Moc Podpalenia 5 i Moc Krwawienia 5",
+      "pl": "- Niskie Morale\n- Na początek tury zyskuje Moc Oparzenia 5 i Moc Krwawienia 5",
       "kr_sha256": "2ac62fff04467b20de977b60422ac9300da1e058332276dfbd3a484531b62784",
       "en_sha256": "43697b17ce2d3be36176be5c2d2345ab44d8e41d3adf9878fe81e069490e6e12",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=PainfulScarRailway_Panic].desc": {
-      "pl": "- Panika\n- Na początek tury zyskuje Moc Podpalenia 5, Licznik Podpalenia 3, Moc Krwawienia 5 i Licznik Krwawienia 3",
+      "pl": "- Panika\n- Na początek tury zyskuje Moc Oparzenia 5, Licznik Oparzenia 3, Moc Krwawienia 5 i Licznik Krwawienia 3",
       "kr_sha256": "b7a64304f6eea5e2c237f4ff47e6691aa697d4c080b32db0b7d6223bcf44a2cd",
       "en_sha256": "e3c083e2bdf1d3e023f5a763b2564fd155ffce88aa699c5a7a34da73f15c1875",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=RustedWingScalesExplain].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Nadejście' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątane żywoty - Nadejście' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "0c513d58cf6a10f911f842134a258c398180f4d4ec38ac557ce6efec803741b1",
       "en_sha256": "b4fa917605407e401aedef5a282eeac2454314d021d4b7ffc15f9b32eb964825",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=RustedWingScales].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Nadejście' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątane żywoty - Nadejście' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "0c513d58cf6a10f911f842134a258c398180f4d4ec38ac557ce6efec803741b1",
       "en_sha256": "b4fa917605407e401aedef5a282eeac2454314d021d4b7ffc15f9b32eb964825",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=StackFutureActivate].desc": {
-      "pl": "- Pasyw 'Przyszłość [未來]' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Krwawienia i Licznik Krwawienia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Krwawienia +2 i Licznik Krwawienia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Krwawienia +3 i Licznik Krwawienia +2\n- Maks. 30",
+      "pl": "- Pasyw 'Przyszłość' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Krwawienia i Licznik Krwawienia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Krwawienia +2 i Licznik Krwawienia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Krwawienia +3 i Licznik Krwawienia +2\n- Maks. 30",
       "kr_sha256": "b23dff89a8e8325ed94ca36b1665eb2abcb09f15a898d944ae6e11270c3e73e3",
       "en_sha256": "661437be2c562823b29ef693b1c77f60fb336e92f61791982c29c7398701cb37",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=StackFuture].desc": {
-      "pl": "- Pasyw 'Przyszłość [未來]' nieaktywny\n- Maks. 30",
+      "pl": "- Pasyw 'Przyszłość' nieaktywny\n- Maks. 30",
       "kr_sha256": "c483f81cf39d2a145006d84453a55b41e676a1a22a66bdb6a3bbc9ec8377308f",
       "en_sha256": "969ae30e8c8f1a33047eaf7642ee9d4559ab4e06065b83a791208a0d8b7da137",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPastActivate].desc": {
-      "pl": "- Pasyw 'Przeszłość [過去]' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Podpalenia i Licznik Podpalenia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Podpalenia +2 i Licznik Podpalenia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Podpalenia +3 i Licznik Podpalenia +2\n- Maks. 30",
+      "pl": "- Pasyw 'Przeszłość' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności nadają Moc Oparzenia i Licznik Oparzenia +1\n· 11~20: Moc Starcia +1, Umiejętności nadają Moc Oparzenia +2 i Licznik Oparzenia +1\n· 21~30: Moc Końcowa +2, Umiejętności nadają Moc Oparzenia +3 i Licznik Oparzenia +2\n- Maks. 30",
       "kr_sha256": "c5be2e1f2d8fc325623a72cdde326d4b01ebc2a0a6036d75fba98870a85ea806",
       "en_sha256": "7d5b975b4e594c4db9ff28edfdfe272a1513e8233ebd4b1d8e68a32dfe2aab8d",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPast].desc": {
-      "pl": "- Pasyw 'Przeszłość [過去]' nieaktywny\n- Maks. 30",
+      "pl": "- Pasyw 'Przeszłość' nieaktywny\n- Maks. 30",
       "kr_sha256": "1cfe493712cc13fec82b05ccc31afba34106b7b4746befa8b44f0ec66990f81c",
       "en_sha256": "27bf8023ef46c3f67c41bb86129e13db3cc8c2f984184ca79dfc47b956b11e8a",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPresentActivate].desc": {
-      "pl": "- Pasyw 'Teraźniejszość [現在]' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności zyskują Moc Oddechu i Licznik Oddechu +1\n· 11~20: Moc Starcia +1, Umiejętności zyskują Moc Oddechu +2 i Licznik Oddechu +1\n· 21~30: Moc Końcowa +2, Umiejętności zyskują Moc Oddechu +3 i Licznik Oddechu +2\n- Maks. 30",
+      "pl": "- Pasyw 'Teraźniejszość' aktywny\n- Efekty zależne od wartości\n· 0~10: Umiejętności zyskują Moc Oddechu i Licznik Oddechu +1\n· 11~20: Moc Starcia +1, Umiejętności zyskują Moc Oddechu +2 i Licznik Oddechu +1\n· 21~30: Moc Końcowa +2, Umiejętności zyskują Moc Oddechu +3 i Licznik Oddechu +2\n- Maks. 30",
       "kr_sha256": "e75e0188d6030d7cd6539b1f1d02425691d372bd3804bc7d09faf37824f48a2b",
       "en_sha256": "2696bebc63b64a9c08ec2992c5d9161edfc11bc681cce71199f7e287dc038e97",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=StackPresent].desc": {
-      "pl": "- Pasyw 'Teraźniejszość [現在]' nieaktywny\n- Maks. 30",
+      "pl": "- Pasyw 'Teraźniejszość' nieaktywny\n- Maks. 30",
       "kr_sha256": "227e9a19b868f107439451cf34fc686bcaabfe915e77758374d1f05d9c9e57ac",
       "en_sha256": "e877e14d9e672adc49e4afc818cd4a69b13022ddfcb4894594e2f781e5fe3a13",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[id=TransparentWingScalesExplain].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Manifestacja' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z Umiejętnością 'Splątany Żywot - Manifestacja' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "f796ad436f0bbafe218d22ebe5f097f28516480eb77fd64d7e4b7d10f08bc585",
       "en_sha256": "986ff86ad3a55f5e53b782d0b21de4590afe0926925cac70f14c24a975e0a0ab",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=TransparentWingScales].desc": {
-      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątany Żywot - Manifestacja' Motyla Splątanych Żywotów::Poczwarki",
+      "pl": "- +0.25 do Odporności na Typy Ataku i Atrybuty Umiejętności, które prowadziły Starcie z 'Splątany Żywot - Manifestacja' Motyla Splątanych Żywotów::Kokonu",
       "kr_sha256": "bb8c4e459b49e8ad138d05aa55857d0226bf0a1d35a6fe7f05f8407323085961",
       "en_sha256": "986ff86ad3a55f5e53b782d0b21de4590afe0926925cac70f14c24a975e0a0ab",
       "origin": "ai"

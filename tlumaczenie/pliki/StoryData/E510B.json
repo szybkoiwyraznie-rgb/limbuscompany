@@ -1,0 +1,279 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No to jednak przyjechaliśmy…",
+      "kr_sha256": "80d4e6457a306abb2a380902ab632768ca1831e76d2eb3b01e4e4d653402324b",
+      "en_sha256": "78a5ff447c78a45e99779e4fe1ddaf7ecdb969c86cc929e82f949ed94bb69e02"
+    },
+    "dataList[id=10].content": {
+      "pl": "Hm? No! No… Tam, gdzie mieszkał Yi Sang, budynki chyba wyglądały jakoś inaczej niż tu, tak sobie pomyślałam~",
+      "kr_sha256": "d3696d33756afe12d6b7d46c7f415b7c91c4eea75e282f456e0ba5f4e7c54b3f",
+      "en_sha256": "9803014d01b2e6608257c63e3a0647e02c78593de0bc58e2f3580af7e7b893f5"
+    },
+    "dataList[id=11].content": {
+      "pl": "No właśnie! O tym chciałem pogadać.",
+      "kr_sha256": "df1b8597637bb247faf1deaa15b0bcdfe19716b6cd6714a3d4925c3e8b084457",
+      "en_sha256": "75e5f6698695798c50e9791b96103e3d39565005020ae9fdc421dafc09e5577b"
+    },
+    "dataList[id=12].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "56d6f745e008c0e3b5a72e6a9fca9cbc4a7fecc66c1677a2eb2f902e7d38604f"
+    },
+    "dataList[id=13].content": {
+      "pl": "Może to dlatego, że spędziłem z nimi już niemało czasu…",
+      "kr_sha256": "86e0e5b4eb0178ba6547a2ff3e4137bd338d052da707c9b0eda84a61586eb0df",
+      "en_sha256": "78288355cf5b0df452b1ffa5e8b8aa39e83b86e57ae86bfa4741e39ec8a58c1f"
+    },
+    "dataList[id=14].content": {
+      "pl": "…że to, jak Rodion i Gregor podają sobie piłeczkę, byle tylko nie dopuścić do kolejnej trudnej rozmowy, wydaje mi się całkiem zabawne.",
+      "kr_sha256": "0bf96987a143e5fd8222f889f18159abf83cf3df8e7135913d7af4582a3ea764",
+      "en_sha256": "b3004b33da6b0671a5a69d0381c95a2ff2df7fc11668738a3eb7bbbe7f76726b"
+    },
+    "dataList[id=15].content": {
+      "pl": "O, rzecz ma się tak…",
+      "kr_sha256": "506da81b3f81260bf8f622d325c39ae3696ade9e400c51e940876eec3033b0b9",
+      "en_sha256": "75fee8e292e8a40bde7c864ddf2885a3cd51a638ddab47a75fbf330d0a42f851"
+    },
+    "dataList[id=16].content": {
+      "pl": "A Yi Sang, który z pełną powagą zabiera się do wyjaśnień, też jest dokładnie taki, jakiego można się było spodziewać.",
+      "kr_sha256": "412bf6db02c28ea78afb3d18203951db837d7f14344e78dc0d1fce11413f442e",
+      "en_sha256": "3f45866d9742122f99a6e1a173a9abefa0136b00e6e497e8009e61659589c944"
+    },
+    "dataList[id=17].content": {
+      "pl": "Chętnie posłuchałbym więcej o tym, czym jest urządzenie zbierające barwy i jak T Corp. wygląda od kuchni, ale…",
+      "kr_sha256": "b2fc034a572db0c15ce7e4d24c117ad10d01696dbf11447e6e7e31f50b85215b",
+      "en_sha256": "351c8e668a426a5f4c5c542bf86c277e24b22ac5357d611bc694129a2e3f5e9a"
+    },
+    "dataList[id=18].content": {
+      "pl": "…to nie informacje, które da się zdobyć tylko teraz. Odłożę to na później.",
+      "kr_sha256": "7523d88c5534ebcb06d9f3a23f1218f47974958dc05923895278824aa3b218ff",
+      "en_sha256": "b433ce9411a7de85a5531bf1a339e733a4820e05ebd41b06f67edef7f1c97a24"
+    },
+    "dataList[id=19].content": {
+      "pl": "Z tą myślą podszedłem do Heathcliffa, który siedział sam, pogrążony w rozmyślaniach.",
+      "kr_sha256": "9f06cd1c60a2c251290cf3989d8dc4b3b42778cf1925c664f3fd0ecfacd1f54b",
+      "en_sha256": "bd4d3e746be29f094f5364a449c0c371d82f6ab32ac47f180f3e3b8685efdca4"
+    },
+    "dataList[id=1].content": {
+      "pl": "Heathcliff, z twarzą skrzywioną w ponurym grymasie, patrzył przez telepiącą się szybę.",
+      "kr_sha256": "08544f5c4ef896e1c68b2885086a61f3a9785b4edeaa2ed1a763969db4c25a38",
+      "en_sha256": "9ea6e0cb3fab3a320ca3ae91a1414d39584aff0759c86e9d82388f4b00345f0d"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Hę? A. Zegarowy Łeb.",
+      "kr_sha256": "07675eb47335446692e42591db6796848b329be361c11d32363f0896ae881ea0",
+      "en_sha256": "38f6f9dddb9d7b896d69d8fc0d868723e15397b8947054138c736042819146a5"
+    },
+    "dataList[id=21].content": {
+      "pl": "<Wciąż się zastanawiasz, w co się ubrać do Wuthering Heights?>",
+      "kr_sha256": "042165d03a618b2e872f7e89b79696efa49f0a813e53f33fec5039d33dc507b6",
+      "en_sha256": "ca56a0f69acc27d7271733f528f14ea1818d31ea38f29397ac2fda8048a8f683"
+    },
+    "dataList[id=22].content": {
+      "pl": "Co?! T-to nie tak.",
+      "kr_sha256": "80e980aeda71fd7728861b8254ad4ca512f29a9b5b18f0572a0bc6e9c26a386a",
+      "en_sha256": "68a2604ecf2cc87aef46aa021c60714de124c03c53d6f581377b1f5367f6763a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Heathcliff aż podskoczył, jakbym przejrzał go na wylot.",
+      "kr_sha256": "123669f216d23221a69813ef5cd863fd6c8b864cba77728680d5bba910aaed3c",
+      "en_sha256": "f42ec700b2e912450dde44641d63cbbcfed39c9cef3b26546ac253032e3d3dbb"
+    },
+    "dataList[id=24].content": {
+      "pl": "Znaczy, nie że w ogóle o tym nie myślałem… Ale bardziej mi się przypominają stare czasy i takie tam.",
+      "kr_sha256": "cb1f55d0de8a500d6e07fb051f8b89ea1d8a4a6ffacabd06bf5aceee1daa0765",
+      "en_sha256": "0338c4bbc0e72e8a06973a7b27f7a00af6e8f102d729535c8c824e37567abbd2"
+    },
+    "dataList[id=25].content": {
+      "pl": "Hm, skoro o tym mowa, Heathcliff wspominał chyba, że przez jakiś czas działał w Zaułkach.",
+      "kr_sha256": "d821683adc054115a8e57d2571b6a9cdd2bcb488c236641f0f6a833c3880aad5",
+      "en_sha256": "a298780d43536c0d6e2311f662f6cc27c870fd8bd900a631723ddce5249966d7"
+    },
+    "dataList[id=26].content": {
+      "pl": "Słyszałem też chyba, że należał do jakiegoś Syndykatu.",
+      "kr_sha256": "b2014cda5da0c60e5db225f312b8b8bb48b3acf8a75c8dbb450198f0650b13de",
+      "en_sha256": "c77a13d2ea6caf76edc233b0542272710bf6c14ecac60b5d9b971eb34683be3d"
+    },
+    "dataList[id=27].content": {
+      "pl": "A ostatnio Vergilius mówił… że nie jedziemy prosto do T Corp., tylko przez Zaułki, bo takie są polecenia firmy.",
+      "kr_sha256": "4dde3ff2e20542af4353ebc88483f556c24ff388d935d4133255a0228f5e4ad0",
+      "en_sha256": "2fefa84e0c5acdb6327864842ab1946d9f2bf1d580eff182b4bd06665c0e302a"
+    },
+    "dataList[id=28].content": {
+      "pl": "<…To znaczy, że tym razem mamy coś do załatwienia w samych Zaułkach, w których działał Heathcliff?>",
+      "kr_sha256": "a9fc20d9b62bb3f61e7a1e317e993a1a448015fb9a72ec4f724ca252cf8f102a",
+      "en_sha256": "a320af99d8247c6faa5a7d784d2792763c8276b1a8ce99004921a8a7b568485a"
+    },
+    "dataList[id=29].content": {
+      "pl": "<Może jest tam Złota Gałąź…>",
+      "kr_sha256": "c88af747368df1531832201a19cfd7a4454b17aedafaf15cae3fa4014a982b23",
+      "en_sha256": "9e9d3ff15058860c3d41addf5a11d2a7d391fbe75ef36ab5c7205542cc46d599"
+    },
+    "dataList[id=2].content": {
+      "pl": "Za oknem świat mętny i szary, choć wcale nie pada, a czarny, gryzący dym zasnuwa całe niebo.",
+      "kr_sha256": "6b4e10dc004bf07112577c0c441fcd3817b0e6ea26e581e5598e08a695b2177d",
+      "en_sha256": "42a209b41ebfce5eac7678a18df0b838cf9b383d65465a07dc884d37326de677"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jakim cudem? Gdyby to było coś w rodzaju zgniłego patyka, który wala się po Zaułkach, czy użeralibyśmy się z tym wszystkim jak głupi?",
+      "kr_sha256": "3168dee5a4c3268b6fb683b5e1c9a78475ae6c1942f7d363197d498641dac485",
+      "en_sha256": "c9a369bb229af0436556647a28cdbb4543b557730e05b2bfedf19a6bf8857e8f"
+    },
+    "dataList[id=31].content": {
+      "pl": "<N-no, w sumie racja…>",
+      "kr_sha256": "4529cef28f7eec69c5e74b4f402a36b50fe21c21a738032ebed8447efdf1966c",
+      "en_sha256": "13cc1fe02d28719c265390797fd6f0ece8281886042f46284641f3ba62916c4d"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Zresztą taka rezydencja, wielka pod tyloma względami, nie może przecież stać gdzieś przy takich Zaułkach, nie?",
+      "kr_sha256": "7dd474e314060ffba38d03dd564f8efa9b7617c52c2538401b814df8149165ed",
+      "en_sha256": "b7a6cd7101d3688891bfc40ae4bd7b1c16057840367955c0cc5a5d202f87c41a"
+    },
+    "dataList[id=33].content": {
+      "pl": "Między ludźmi, co się włóczą po zaułkach jak żebracy, a… nimi jest przepaść, i to nie byle jaka.",
+      "kr_sha256": "10bb056397539a7bf4ddbc0b73b62eb0d6875bbeb6723fc748b0915bf1cb34cd",
+      "en_sha256": "ba290e1de245b454b9f6dcd5c6f64aff99b1756ecdd96327d09d70a74e38eaa5"
+    },
+    "dataList[id=34].content": {
+      "pl": "Skoro mnie zaprosili, to jasne jak słońce, że tym razem Złota Gałąź będzie w Gnieździe, w którym stoi ta rezydencja. Zgadza się?",
+      "kr_sha256": "006cf958e72e9fd83eb4e19a54bad20c64397ea3b31fb2871a2449838c3c3ccc",
+      "en_sha256": "e82ba9ac5c9647862560c235c0881293348dbf74040babff65d67c81d646c761"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Zgadza się. Ostatecznie udamy się do Gniazda T Corp.",
+      "kr_sha256": "9bf4ea242ca2098f9b8c8998d1bf01f7ac626d3a7e36400e3145b563e66c75b2",
+      "en_sha256": "afc5a670b7898d5c58a3fda1371a866a4a6c16299860b5d13025ea70570c0c80"
+    },
+    "dataList[id=36].content": {
+      "pl": "Heathcliff mówi to cicho, pod nosem, a do jego głosu zdaje się mieszać jeszcze jakiś gwar.",
+      "kr_sha256": "472acbd6ce404a473e75ddb8d61048c042c6ac297286af5e3d4ccc20161ba71c",
+      "en_sha256": "7eed4016aad60e3478133d81b0dc650f4a062618dd8f48883f1e19065ee6a60e"
+    },
+    "dataList[id=37].content": {
+      "pl": "A zresztą… ostatecznie czy na początek, żeby cokolwiek zrobić, trzeba najpierw sprzątnąć tych, co się tam pętają pod nogami.",
+      "kr_sha256": "f49c5badaeac0572488995fd87c427e6f646965db8b01e9e0f62871114a8acbf",
+      "en_sha256": "9de8812d449bb98302e278f35b3eed4f411a4e219e9c1f0b90b74620bbfa0e14"
+    },
+    "dataList[id=38].content": {
+      "pl": "W połowie masz rację.",
+      "kr_sha256": "8977265273ba14770bad069a098989702830de129d697ac4fb3da9670f768d28",
+      "en_sha256": "7290e8cd60a9f6f8f378343a94ee05d09b6a49a23b9abf4339a1a387975ce11e"
+    },
+    "dataList[id=39].content": {
+      "pl": "Uch?!",
+      "kr_sha256": "972137e8115610d466d67e50457f6c70877dc143ee555753575bf7ec07c719da",
+      "en_sha256": "bd3164a779c6caa271a52b6f00dff02f1c088af9e5afd9e1401d4877b0e6ab32"
+    },
+    "dataList[id=3].content": {
+      "pl": "Czy to po takich miejscach Heathcliff kiedyś się włóczył?",
+      "kr_sha256": "7406809611d0b2a3ea22621d74a10e3f5e2e1df18d43c7b9e5bc6338b5eded6e",
+      "en_sha256": "1fb2aa5291ca6422af4995fb8d808199fe7bd6ac57a86cb0dc1bf37300354a53"
+    },
+    "dataList[id=40].content": {
+      "pl": "Heathcliff, który mamrotał jak ktoś zupełnie inny, w jednej chwili wytrzeszczył oczy i podniósł głos.",
+      "kr_sha256": "917866e7bfbe096fefdb0bf2f9f0952c6242d20fef56ebaa04fb6c58a2f551ac",
+      "en_sha256": "7a98361cc0506f6605e3461e21b013b73405e2c597527e0c37d9e812f3fd7cd7"
+    },
+    "dataList[id=41].content": {
+      "pl": "A, szlag… Ty i Brum-brum jesteście siebie warci. Nigdy niczego nie zapowiecie, co?",
+      "kr_sha256": "31910de5bf85d79c57c519012b07351df1173d338cf16e18f40bc60ea686f784",
+      "en_sha256": "10124e3745c23a471eb3e86ae9deb0425252d8c496029fc71b143fda83004723"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nie widzę potrzeby, by cokolwiek zapowiadać.",
+      "kr_sha256": "3513da5fd0c9350598c983c39857681d1df58c28fea6832cd3c03b849aa1531b",
+      "en_sha256": "72c2c2c9ec8b5e42a66a7000f1e6ac8f6f5a19fe2f0348be0caefd52cafa9251"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tak czy owak, ci na zewnątrz to “cel”.",
+      "kr_sha256": "0a2ce4ca6249b4974768a7e587e78a597baf9523d562d8eb54dad128611965b0",
+      "en_sha256": "d503637c17cb3e6da5ccdc87d999abab4b97c977c35587549395db66284bb377"
+    },
+    "dataList[id=44].content": {
+      "pl": "<Cel…?>",
+      "kr_sha256": "57430896cace40f4329746dec53bed4f703e69f360403df5936c7177ae745e49",
+      "en_sha256": "0c54297fc26489e6ad6b8f60f48d44799934e6c1f5fcb09e5652d60293d259f6"
+    },
+    "dataList[id=45].content": {
+      "pl": "Rozumiem przez to obiekt do eliminacji.",
+      "kr_sha256": "c93c718b23748132fbe253dfd36954094c76de8ccc267926a4420f68f982bece",
+      "en_sha256": "55845e0e12d6b06367ee776923933482223785e9b62b287e1b2cfde700c4e0d4"
+    },
+    "dataList[id=46].content": {
+      "pl": "Nie tylko to oznacza. Dokładnych informacji nie było, ale…",
+      "kr_sha256": "fc9e3c5294e1f6b31c14d26e3ccf91871ec45725851dc1c625edea1fdb730cea",
+      "en_sha256": "cec3c0ed3c60a85c5be14e3a5686e6054609cf1ef3b6bbad5baf0501cf71547a"
+    },
+    "dataList[id=47].content": {
+      "pl": "W każdym razie w tej zgrai jest podobno ktoś, z kim należy nawiązać kontakt.",
+      "kr_sha256": "cb91c721d3fffc475faa528e090a8d050ba662aadada84a5eb95611f1bf44f23",
+      "en_sha256": "ba7e365cd06e31e1480c1d0e11192bef4a890105cda9c1a52522cddaaade2376"
+    },
+    "dataList[id=48].content": {
+      "pl": "Wystarczy go znaleźć i wydobyć informacje. Kierowniku, czy to jasne?",
+      "kr_sha256": "10dbcafd79f1766cc5a0072781dfae14f4436851e4621017f2a90d248581a51c",
+      "en_sha256": "695b5b18d7b57c06ef89847d41a55579265e4860e934cd2fa6d0982ee838645a"
+    },
+    "dataList[id=49].content": {
+      "pl": "<Jak mamy znaleźć cel, o którym nic nie wiemy…?>",
+      "kr_sha256": "2100177a0a42b8f775a1d5fc577e160f623a1f77eaa85afb2c659b758baa9229",
+      "en_sha256": "07faf82a8935e2cf400dfc2de1e8453ffc534adbae152963a8c4fc69c473456c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wciąż blaknie w popielatą szarość, zda się. A przecież osada, do której zbiegłem z S Corp., była, o ile pamiętam, malowana w sepii.",
+      "kr_sha256": "7a2394bb4c2d48e50a10cc15a2dbc30c14dafb79d660ea5d1d78d85da5b2c186",
+      "en_sha256": "1a32e5228c1c4461f2df352e5b3127e680db104286b2580d6147248a30e3db0b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Dante pyta, czy nie ma sposobu, by ustalić, kto jest celem.",
+      "kr_sha256": "10abda68733187c5ad98683b9082d0b3ecd5127cfbf339b8cbcd6d1ee356d0cd",
+      "en_sha256": "938e8ff37c0a883fe0a7f6e887d7940e033d1bde2836862e031f013fd95d7239"
+    },
+    "dataList[id=51].content": {
+      "pl": "Na miejscu się okaże… Nie ma sensu pytać mnie o informacje, których sam nie mam, Dante.",
+      "kr_sha256": "d1366ad74804f5818ab472bbcdd576cb6195412777a4035eed24ce206aa8886c",
+      "en_sha256": "27b588070ecc2c35aab106afb495df588124078f2390efd6aead80a53eaf91df"
+    },
+    "dataList[id=52].content": {
+      "pl": "A zatem… wszyscy wysiadać.",
+      "kr_sha256": "cb5a0549e066154d871000459d9ce5ee7e754412472eeb7d8a82e86fb9b3e002",
+      "en_sha256": "ac4a67d089fb9cdd55c01c949d2c72d35aa69ae40fe8f41031349dac1c8909e7"
+    },
+    "dataList[id=53].content": {
+      "pl": "Odpowiedź Vergiliusa nie dawała mi spokoju, ale… w takich sytuacjach zawsze jakoś sobie radziliśmy.",
+      "kr_sha256": "be5589ccc291f0be35f6733d15c1abf261418d24bf4875f5110b0ad257775043",
+      "en_sha256": "cd7167722e8f1985cdf1de45e74d808fcb7a44aae98bc0d671b92b433be255a3"
+    },
+    "dataList[id=54].content": {
+      "pl": "Na pewno znajdzie się jakiś sposób. Z tą myślą powoli wysiadłem z autobusu razem z Grzesznikami.",
+      "kr_sha256": "893ecda771721101c04ba1a1023ee8181c75346c6d06235d40ae7f6fb846e7fc",
+      "en_sha256": "1981131b28c0cbfe76f11c0a7428faa35d34bfbedbfae79d36867178ef845327"
+    },
+    "dataList[id=5].content": {
+      "pl": "Bo urządzenie T Corp., które zbiera barwy, znajduje się w centrum. Odnotowano już, że z dala od strefy jego działania może występować takie zjawisko.",
+      "kr_sha256": "54e856acd8daa8be080db0be7269537bea46f4cfab91e0ef6ddf36e8d3c3c661",
+      "en_sha256": "04391e108d1ac795319663e9ef4dc517c07326ef0e53d3dbb7a793833fa02229"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ach, więc to tak. Zatem…",
+      "kr_sha256": "d805c576c03aff75f0513529193e11e47a7d9e839809d2be1c3c66618da13ea4",
+      "en_sha256": "cde9d9e080b2eaa657c6220ef4d1e5f88575fe8f6d74eac0d2d4be3f353150af"
+    },
+    "dataList[id=7].content": {
+      "pl": "Gdy tylko wygląda na to, że Yi Sang i Faust znów zaczną jakąś zawiłą rozmowę, część Grzeszników w popłochu zmienia temat.",
+      "kr_sha256": "344fe627b692d8da4ed96170f9a10aee2a0eb1b2879ea61d424833013bf1f08f",
+      "en_sha256": "0c370340fba9b9f807a784d5e14cf3e3da273ab1f881c9b9a7c4be04641d161f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Aaa! Właśnie, skoro o tym mowa~",
+      "kr_sha256": "36deeb250ee47820df2de3f6efb713ccd2987cfe23dc12a8334d317cd7f934ae",
+      "en_sha256": "d0e4f1171f7190f45344fcb46b2e6deed0558015818b27ad2826ba6376e80c99"
+    },
+    "dataList[id=9].content": {
+      "pl": "A, no tak, o tym?",
+      "kr_sha256": "f67e07bfd74028ddcc178080c58cefaa7e48ffbc808f85fb4d022eb530ce8fdb",
+      "en_sha256": "c1d44199d27bceb310427bd83074c246c1e59e5fcb981b1eaa9e0c65e7f0e216"
+    }
+  }
+}

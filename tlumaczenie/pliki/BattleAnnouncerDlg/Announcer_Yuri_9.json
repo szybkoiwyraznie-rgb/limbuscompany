@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_9_1].dlg": {
-      "pl": "To była odpowiednia metoda zarządzania. Jaka ulga.",
+      "pl": "Właściwy sposób postępowania. Co za ulga.",
       "kr_sha256": "a58586291bc87c7338ec9082152a645d3b35a390e8953ba2553b20c216062111",
-      "en_sha256": "5933ee42111a957b9d3e821ed73907e876fd93b0e54995d77d50c6c1d3248825",
-      "origin": "ai"
+      "en_sha256": "5933ee42111a957b9d3e821ed73907e876fd93b0e54995d77d50c6c1d3248825"
     },
     "dataList[id=announcer_advatk_physical_9_1].dlg": {
-      "pl": "Ostrze ładnie tnie... Chyba to była ich słabość, co?",
+      "pl": "Ostrze dobrze tnie… Ten atak to chyba był jego słaby punkt?",
       "kr_sha256": "b90a00d3163be0bf8d1358bbec13b49b812af31d26aeafa482d94f67cfce15cf",
-      "en_sha256": "d6a687545099835ef8556042da838b597e83651cce007f945ba96744e06ef816",
-      "origin": "ai"
+      "en_sha256": "d6a687545099835ef8556042da838b597e83651cce007f945ba96744e06ef816"
     },
     "dataList[id=announcer_ally_advex_9_1].dlg": {
-      "pl": "Sytuacji nie da się nazwać idealną... Ale wiem, że dacie radę!",
+      "pl": "Sytuacja nie jest dobra… ale państwo na pewno dadzą radę.",
       "kr_sha256": "eb145ae24bf4b6ffbe0b0ec7841f0936b83f41aec1acd8de4355229ab86260f7",
-      "en_sha256": "c537a90f40b47aa1f1ff3419858cab7aec3c8e96077d9c3a5d2fc868999ebc71",
-      "origin": "ai"
+      "en_sha256": "c537a90f40b47aa1f1ff3419858cab7aec3c8e96077d9c3a5d2fc868999ebc71"
     },
     "dataList[id=announcer_ally_break_9_1].dlg": {
-      "pl": "Ostrożnie... Ludzie z uszkodzonym umysłem lub ciałem, nawet jeśli to wasi przyjaciele, są nieprzewidywalni...",
+      "pl": "Trzeba uważać… Nie wiadomo, co się stanie z kimś, kto ucierpiał na ciele albo na umyśle…",
       "kr_sha256": "0699293b4eb69c81dc0c0911be87ada34d6f08fc17d1daff5fbe6a8862bb6082",
-      "en_sha256": "46cdeac285628c81884f3faad8b819ce193dcce1b06a904a0ec9cea97b800d07",
-      "origin": "ai"
+      "en_sha256": "46cdeac285628c81884f3faad8b819ce193dcce1b06a904a0ec9cea97b800d07"
     },
     "dataList[id=announcer_ally_dead_9_1].dlg": {
-      "pl": "D-Dante... pan naprawdę zdoła ich przywrócić... prawda...?",
+      "pl": "P-panie Dante… naprawdę może pan go wskrzesić…?",
       "kr_sha256": "54bf3e7b904c3b95fdc815013008aed6f90acc8a3180f50fe101a4e7922ffa90",
-      "en_sha256": "7e02975ce4d5f1a2ab2551f4fc79e42d93f888c53e193b8915d25ed26c992ef8",
-      "origin": "ai"
+      "en_sha256": "7e02975ce4d5f1a2ab2551f4fc79e42d93f888c53e193b8915d25ed26c992ef8"
     },
     "dataList[id=announcer_ally_specialbuff_9_1].dlg": {
-      "pl": "Hej, wyglądacie na podniesione nastroje.",
+      "pl": "Wszyscy wyglądają na zadowolonych.",
       "kr_sha256": "0538a5184605b26458be2eebe122337b3035b3d6a578bed69fa687247b4951de",
-      "en_sha256": "217e312b058227f9548ef1d375355ea314a9e8c509faa8bc7c32815ca0ccbf7b",
-      "origin": "ai"
+      "en_sha256": "217e312b058227f9548ef1d375355ea314a9e8c509faa8bc7c32815ca0ccbf7b"
     },
     "dataList[id=announcer_ally_specialdebuff_9_1].dlg": {
-      "pl": "Dante... Co powiesz na krótką przerwę dla Grzeszników...?",
+      "pl": "Panie Dante… Może zaproponować Grzesznikom chwilę odpoczynku…",
       "kr_sha256": "91f877846399ed9a8c3835022c8a3a29f9f5843c2d9b7c3ed0f52be33967067c",
-      "en_sha256": "f9396023f4343611264d36346b8d6749635f15af745b94210591e4873a3a8217",
-      "origin": "ai"
+      "en_sha256": "f9396023f4343611264d36346b8d6749635f15af745b94210591e4873a3a8217"
     },
     "dataList[id=announcer_cheer_9_1].dlg": {
-      "pl": "Czy nagrywarka działa? Czy mówić przez tutaj...? Oh, powodzenia!",
+      "pl": "Jak się tu mówi, to się nagrywa…? Ach, powodzenia!",
       "kr_sha256": "83dd3119027ad5848337287643f097ae115f9d8cee018d6fe28b5b4b3b51cfb7",
-      "en_sha256": "79aff7c7a74160b7b573c2ac8423145dbcb525eeeed9d1ca5f108840cd0511f3",
-      "origin": "ai"
+      "en_sha256": "79aff7c7a74160b7b573c2ac8423145dbcb525eeeed9d1ca5f108840cd0511f3"
     },
     "dataList[id=announcer_cheer_9_2].dlg": {
-      "pl": "Nie wiem, na ile będę pomocna... ale postaram się.",
+      "pl": "Nie wiem, czy się do czegoś przydam… ale postaram się.",
       "kr_sha256": "fb4d109eaf8a110746b5af925b778460fd73fdd82bf9db64dc5ab054535675cc",
-      "en_sha256": "d21d525bc4920ff6bf64041d2f2cd71de8c1c2d0131068c95aaddbf73d3aeec1",
-      "origin": "ai"
+      "en_sha256": "d21d525bc4920ff6bf64041d2f2cd71de8c1c2d0131068c95aaddbf73d3aeec1"
     },
     "dataList[id=announcer_danger_9_1].dlg": {
-      "pl": "Teraz musicie się skupić. Stawcie czoła, do końca.",
+      "pl": "Teraz trzeba się skupić. Proszę stawić temu czoło, do samego końca.",
       "kr_sha256": "c9ea86d711e14466074e46ad4e032aa93cf877590c051d8eea9c36257a7b160e",
-      "en_sha256": "0cfe2ac5b782c54ec4742426867000bce91c448d2b360ac5ac23b600085edc1d",
-      "origin": "ai"
+      "en_sha256": "0cfe2ac5b782c54ec4742426867000bce91c448d2b360ac5ac23b600085edc1d"
     },
     "dataList[id=announcer_disadvatk_attr_9_1].dlg": {
-      "pl": "Może inna metoda zadziałałaby lepiej przeciw tej Anomalii...",
+      "pl": "Na ten obiekt lepszy byłby chyba inny sposób…",
       "kr_sha256": "45dd74e26482ec9ae694f4446b09428ffc1a4e3a6e26a770b3206c6b30462483",
-      "en_sha256": "c03949b0442bfd0d1cd4795694575f85777056f61fe89259008cf0406a131166",
-      "origin": "ai"
+      "en_sha256": "c03949b0442bfd0d1cd4795694575f85777056f61fe89259008cf0406a131166"
     },
     "dataList[id=announcer_disadvatk_physical_9_1].dlg": {
-      "pl": "Oh... To nie wyglądało dobrze. Trzeba to zanotować w dzienniku zarządzania...",
+      "pl": "Ach… Ten atak raczej się nie sprawdza. Trzeba to wpisać do protokołu…",
       "kr_sha256": "2d1b7ac547838b8a73e2c2a3bf158c18eaa663dc8a1113b85063c8f427ee2d1f",
-      "en_sha256": "c1e3585171207d0d310215a3b84da0b1558c97ca99d3cb9bf45f53d40e3506fb",
-      "origin": "ai"
+      "en_sha256": "c1e3585171207d0d310215a3b84da0b1558c97ca99d3cb9bf45f53d40e3506fb"
     },
     "dataList[id=announcer_enemy_adv_9_1].dlg": {
-      "pl": "To totalny chaos... Tak jakbym... znów prawie słyszała syreny...",
+      "pl": "Kompletna katastrofa… W głowie… znowu słyszę alarm…",
       "kr_sha256": "5fc962a23b65d73480c15038493fcebabfaf6592722b123b71a064f8b3506e23",
-      "en_sha256": "dfe7ee8205b357addb844e27cb022f0042888ff13085d9e666659815d0c3154b",
-      "origin": "ai"
+      "en_sha256": "dfe7ee8205b357addb844e27cb022f0042888ff13085d9e666659815d0c3154b"
     },
     "dataList[id=announcer_enemy_break_9_1].dlg": {
-      "pl": "Tamta Anomalia — najpierw zadbajmy o tę.",
+      "pl": "Tam, ten obiekt. Najlepiej zająć się nim najpierw.",
       "kr_sha256": "3b664311d294e382a7d6bd1e6873188fe6c3a0f685778c512b703ac0d9308dd9",
-      "en_sha256": "3bbcb16eaed01f49ec9ad7bc7471f20a15f708f622df99d7820f3b30692b1bf7",
-      "origin": "ai"
+      "en_sha256": "3bbcb16eaed01f49ec9ad7bc7471f20a15f708f622df99d7820f3b30692b1bf7"
     },
     "dataList[id=announcer_enemy_destroy_9_1].dlg": {
-      "pl": "Odarliście jedną część! Teraz chyba pójdzie łatwiej.",
+      "pl": "Jedna część odcięta! Teraz pójdzie łatwiej.",
       "kr_sha256": "3f00239898907c04433300ac76ec444e2cd28c14c95d162e6d23de465e412745",
-      "en_sha256": "20535e98e672dee259ca89308586893982d44eb4bd3f06157e63860e1f81f9e9",
-      "origin": "ai"
+      "en_sha256": "20535e98e672dee259ca89308586893982d44eb4bd3f06157e63860e1f81f9e9"
     },
     "dataList[id=announcer_enemy_destroy_9_2].dlg": {
-      "pl": "Trzeba będzie też zanotować, jak zarządzać Anomaliami z brakującymi częściami...",
+      "pl": "Trzeba będzie też spisać postępowanie z obiektami bez części…",
       "kr_sha256": "4624381d7aae9d7b46cc9debdaf12309ea9c39840c8d44aec1245c46d9ae05e9",
-      "en_sha256": "78cd723a432e9b8bd6b4ef1661347b4e1e40a6f9990b0b02aa554c2ddd7de2fb",
-      "origin": "ai"
+      "en_sha256": "78cd723a432e9b8bd6b4ef1661347b4e1e40a6f9990b0b02aa554c2ddd7de2fb"
     },
     "dataList[id=announcer_enemy_specialbuff_9_1].dlg": {
-      "pl": "Wroga Anomalia wygląda na rozkręconą. Lepiej podchodzić do tego ostrożnie.",
+      "pl": "Obiekt wrogi wygląda na pewny siebie. Lepiej działać trochę ostrożniej.",
       "kr_sha256": "8842813aafcebe8b409a76d9959dda8ea21b9d60488caa68272c137c1c9778e5",
-      "en_sha256": "f10581fddad44f105e334633b8c097b18fedf99a09a388ad3d51a50f686d0bc8",
-      "origin": "ai"
+      "en_sha256": "f10581fddad44f105e334633b8c097b18fedf99a09a388ad3d51a50f686d0bc8"
     },
     "dataList[id=announcer_enemy_specialdebuff_9_1].dlg": {
-      "pl": "Ups?! Chyba opadły z sił...! Czy to nadeszła nasza szansa?",
+      "pl": "Och, coś opadli z sił! Czy to nasza szansa?",
       "kr_sha256": "38b5506e18a1dd6bdcb8e35efe8b822f66e0033d549dc14be89fe2b4ba1296a0",
-      "en_sha256": "814dfd61f9c49fce504bfb07aec1039fae95e32b3948896840aa3922303fc9b9",
-      "origin": "ai"
+      "en_sha256": "814dfd61f9c49fce504bfb07aec1039fae95e32b3948896840aa3922303fc9b9"
     },
     "dataList[id=announcer_enemy_specialgimmick_9_1].dlg": {
-      "pl": "Gorzki posmak w ustach... Zawsze tak jest tuż przed niebezpieczeństwem...?",
+      "pl": "Nagle gorzko mi w ustach… Tak było zawsze, kiedy zbliżało się niebezpieczeństwo…?",
       "kr_sha256": "d7c2fcfbc8a7716ac9bfd870e88d746e764a499487a284c01c71b587e8dbb23a",
-      "en_sha256": "7c225292aaac3a3e29363bcbd1bbc8bffff8b5ad9a4857d415c1eb800206c1c3",
-      "origin": "ai"
+      "en_sha256": "7c225292aaac3a3e29363bcbd1bbc8bffff8b5ad9a4857d415c1eb800206c1c3"
     },
     "dataList[id=announcer_enemy_specialskill_9_1].dlg": {
-      "pl": "Zaraz nadejdzie potężny atak...! Dacie radę, prawda?",
+      "pl": "Zaraz nadejdzie groźny atak…! Poradzą sobie państwo, prawda?",
       "kr_sha256": "e7bb47cff5b395cefd3a193f35651309309f980db6a3d98ce67679ceff6f5aec",
-      "en_sha256": "cae1f63d25a8a5015056743c25540d49c4186656fa5140c2a389eb27ca3b2d52",
-      "origin": "ai"
+      "en_sha256": "cae1f63d25a8a5015056743c25540d49c4186656fa5140c2a389eb27ca3b2d52"
     },
     "dataList[id=announcer_equip_9_1].dlg": {
-      "pl": "Tu Yuri... Nie przypuszczałam, że każe mi się robić coś takiego...",
+      "pl": "Tu… Yuri. Trochę mnie zaskoczyło, że nagle każą mi coś takiego robić…",
       "kr_sha256": "1e0f01c6596089aa8fb53d84ebc7a5a0c9c8d58a8a9ad051391cf7a9f5efec8f",
-      "en_sha256": "d6382c7a6b95872940e470a6263b8324a1362ef80d5d4c8533319a4953199ce5",
-      "origin": "ai"
+      "en_sha256": "d6382c7a6b95872940e470a6263b8324a1362ef80d5d4c8533319a4953199ce5"
     },
     "dataList[id=announcer_killenemy_9_1].dlg": {
-      "pl": "Powoli, ale posuwacie się naprzód. Nie poddawajcie się...!",
+      "pl": "Powoli idziemy do przodu. Proszę się nie poddawać…!",
       "kr_sha256": "1eeb6413b2de62989a9e051f81a146e89d201bff9573332414b962983925ad35",
-      "en_sha256": "492922ee4d4a9409392dc32bade4e8040ae08329a08601e5940ea5a2222114c0",
-      "origin": "ai"
+      "en_sha256": "492922ee4d4a9409392dc32bade4e8040ae08329a08601e5940ea5a2222114c0"
     },
     "dataList[id=announcer_multikillenemy_9_1].dlg": {
-      "pl": "Tyle naraz... Jak u Der Freischütz...",
+      "pl": "Tylu naraz… Zupełnie jak Zaczarowana Kula…",
       "kr_sha256": "de275eb7905dfc0076d724afa1065472b669e192456ff795e1fe5a9d06ff04b5",
-      "en_sha256": "383256c48d257ea1e6f2b4574f50d6f918d03c3c036d758be82bc447cd3a1125",
-      "origin": "ai"
+      "en_sha256": "383256c48d257ea1e6f2b4574f50d6f918d03c3c036d758be82bc447cd3a1125"
     },
     "dataList[id=announcer_round_givebigdmg_9_1].dlg": {
-      "pl": "Woah! Jak to zrobiliście? Zupełnie mnie to zaskoczyło...!",
+      "pl": "Ojej! Jak państwo to zrobili? Aż się przestraszyłam…!",
       "kr_sha256": "8c336da47cc8d8f9e06c1c1caf8a4a0fcdaef288ca60105053f615ef6a922fcc",
-      "en_sha256": "05728cfee5ae98ef842563e9a6e38d17f8b829f597dbba9aed64b5976287edc0",
-      "origin": "ai"
+      "en_sha256": "05728cfee5ae98ef842563e9a6e38d17f8b829f597dbba9aed64b5976287edc0"
     },
     "dataList[id=announcer_round_givebigdmg_9_2].dlg": {
-      "pl": "Chyba wasz wcześniejszy atak trochę ułatwił sprawę... Super!",
+      "pl": "Dzięki tamtemu atakowi chyba jest dużo łatwiej… Świetnie!",
       "kr_sha256": "1b8cd7cdb092e0fab84fbebc5618b1158883dabe7d3a5a9e6a522f2cdb71ec2a",
-      "en_sha256": "c3c30882ec4b0bf29f48dbaa7da9c23f9a2676adb3abcc77bda7549918a0d9ab",
-      "origin": "ai"
+      "en_sha256": "c3c30882ec4b0bf29f48dbaa7da9c23f9a2676adb3abcc77bda7549918a0d9ab"
     },
     "dataList[id=announcer_round_takebigdmg_9_1].dlg": {
-      "pl": "O Boże...! Wszyscy okej?",
+      "pl": "Mój Boże…! Wszystko w porządku?",
       "kr_sha256": "d7986ae462b6d050a433523c72539aca12222abd8c256c55e861d4a54f134bb9",
-      "en_sha256": "933c8e9d12a2718f97aa9f018989ef66cbecbbe86e0d4fd6241a3a151d3064de",
-      "origin": "ai"
+      "en_sha256": "933c8e9d12a2718f97aa9f018989ef66cbecbbe86e0d4fd6241a3a151d3064de"
     },
     "dataList[id=announcer_round_takebigdmg_9_2].dlg": {
-      "pl": "To był strasznie mocny atak... Chcę tylko, żeby wszystkim było dobrze...",
+      "pl": "To był bardzo silny atak… Oby nic się nie stało…",
       "kr_sha256": "0b7349ae975e3930d2b845a51cee05090afbc896a879dfc1c4db36df917919b8",
-      "en_sha256": "97600e3c5975e1734f854a79f28b343d501e4a820e49eefe2a3d9e1ccf963adb",
-      "origin": "ai"
+      "en_sha256": "97600e3c5975e1734f854a79f28b343d501e4a820e49eefe2a3d9e1ccf963adb"
     },
     "dataList[id=announcer_specialcheer_9_1].dlg": {
-      "pl": "Wszyscy okej...? Ten atak wyglądał na bolesny...",
+      "pl": "Wszystko w porządku…? Chyba wielu z państwa mocno ucierpiało od tego ataku…",
       "kr_sha256": "db6f070f56f6457c3e22d2e0798fd47e118a5fa77b7485a8574991093b201a39",
-      "en_sha256": "9d78ee636dab9b90fb789b54f92988921233fba6b817da0b730f6ac7d6e08256",
-      "origin": "ai"
+      "en_sha256": "9d78ee636dab9b90fb789b54f92988921233fba6b817da0b730f6ac7d6e08256"
     },
     "dataList[id=announcer_specialcheer_9_2].dlg": {
-      "pl": "O nie... Wyglądacie mocno poturbowani...",
+      "pl": "Uch… Chyba bardzo państwo ucierpieli…",
       "kr_sha256": "694774cec28de8cfa70b5c31e9569a2befe0809d131dccfaa29fe5e3efb5f2e2",
-      "en_sha256": "45b658f76eaf1dad511e31f0fee0b4f91e0da448eb8322606ba9e489ec55d47a",
-      "origin": "ai"
+      "en_sha256": "45b658f76eaf1dad511e31f0fee0b4f91e0da448eb8322606ba9e489ec55d47a"
     }
   }
 }

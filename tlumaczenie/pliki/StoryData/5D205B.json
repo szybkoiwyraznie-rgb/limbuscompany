@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Teraz tylko rozprawić się z tą Anomalią i przeciąć tętnicę…>",
+      "kr_sha256": "ec23d5694a77cd3b6b964405363cb8c5e756ab5b1da5165c2e487933c39590fe",
+      "en_sha256": "fae5150e8c106a4b89e68e577d781e1bf70bb3f36c54eec6b5db0f212914c05a"
+    },
+    "dataList[id=10].content": {
+      "pl": "…bo chciałaś przejść sama, a nas, idących za tobą, zrzucić w przepaść.",
+      "kr_sha256": "234a18dcf3e4b10dfd524044e20831299d97b595538d17aa58565d9426cb3066",
+      "en_sha256": "241e9b9e64bb8ea35795d7a2f648f39fee9514df83b418de22c07f1385adaf34"
+    },
+    "dataList[id=11].content": {
+      "pl": "…No jasne. Mówiłem, że coś tu śmierdzi? Ej, to ta szurnięta kapitan ci kazała?",
+      "kr_sha256": "ef7c13c3073b0ea68f2a98898937831983ae5e9133a378d153607de6a17e727c",
+      "en_sha256": "8f5c66b423b52206e7dc30b3e684e1e5a469b3fed6511bfafb80f698a3472031"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Ofiara. Potrzebna. Tak powiedziała.",
+      "kr_sha256": "c379ffcf0430e29ad6f32e9da194d0943b57db2cc5a358dcfe962af33998f73c",
+      "en_sha256": "42a14b19c12dc960e72ca4cb2450c8984c3710ae954d0c1b4212f5d429c70198"
+    },
+    "dataList[id=13].content": {
+      "pl": "Że tu nie da się iść dalej. Dopóki ktoś nie spadnie.",
+      "kr_sha256": "79da62c83796b9ba92b61ceb371851622beb69c15e0e255f348360ed8f6e94b6",
+      "en_sha256": "b8b975a3a5633335523cf6d97d3b001fe50165644fe1047ed3b777a79f3d6eff"
+    },
+    "dataList[id=14].content": {
+      "pl": "Chciałam wyjść. Razem. Z marynarzami Pequoda.",
+      "kr_sha256": "430e273556350c0832b1af662eae9e5835d4a8cf45154e97546af78d2dc598d4",
+      "en_sha256": "2da24059b39e1a9c1aa5ff33844e54ecc7501097035a4f0b528049e146e00b14"
+    },
+    "dataList[id=15].content": {
+      "pl": "I tak po prostu łyknęłaś ten rozkaz?",
+      "kr_sha256": "512aa5be889dbbce89db5ec4efc57426fb385cbf770b02ae775368e07d5eda5b",
+      "en_sha256": "f77db2a2e17c785d67326178a1efc366a68c7479f5579f0dc8d1e1b79eaa7aa6"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak.",
+      "kr_sha256": "47dd1707211c7354d813fcd6c66319369aef44dca3d28aedf2278035f5fb055c",
+      "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da"
+    },
+    "dataList[id=17].content": {
+      "pl": "To czemu… zmieniłaś zdanie?",
+      "kr_sha256": "d85738ea954c09cd1b106f68db41ba11f18d7b700fbfc6d797cbe8870ce7e663",
+      "en_sha256": "c8f0fe075f4897768f5bd591fe895b7b4365709da0f40718607df889efe99b1a"
+    },
+    "dataList[id=18].content": {
+      "pl": "Bo zachciałam wiedzieć. Ja też.",
+      "kr_sha256": "e20a8970816471b7fcef28c9af9ce62c079ac0dae6659720eee99705decda03e",
+      "en_sha256": "a808e26656f073355dacf620dc9caf320598438c6b5856707db2702abf664080"
+    },
+    "dataList[id=19].content": {
+      "pl": "Co…?",
+      "kr_sha256": "3fface96d41e6d31d7c016c73bf5171d0deb28e7e8eec12f20d385f8ff2b30f5",
+      "en_sha256": "0b605a014e5016852fae90c4a241336b9027ad892f27bfb221a3725819821fa5"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wystarczy przejść po tym moście, co wygląda jak upleciony ze ścięgien.",
+      "kr_sha256": "0f816fb6e9d6a055de433b136cc28039f890f8bcb8a55d2b3b8477ae4405cd17",
+      "en_sha256": "0c873d68569b7ca3f9d02346f207343555cb6402444602cc507ef2331eeb4239"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dokąd. Ja chcę płynąć.",
+      "kr_sha256": "cabb28ff5a1602e80b6785196c70f37758dc0c4ce1adc147eaa5c022f9a720a8",
+      "en_sha256": "aec04131a7e9ca4c6be2c1e9c005cf451a154add9084c93c2bb484d6e3a14675"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nagle Queequeg zastąpiła nam drogę.",
+      "kr_sha256": "1b015b9b3d7354e75faf756231220358b4e11d644f6f5bd35fb45de6a1837a5c",
+      "en_sha256": "7827f4fc50ee1499ac854ddcfa22183e3ee5b1cd66aee0948eed9ce87d3c7b31"
+    },
+    "dataList[id=3].content": {
+      "pl": "E.j. Co robisz?",
+      "kr_sha256": "b2c9b046ead204735df1e009c39738e856811107145e71717213ede59d5b18c3",
+      "en_sha256": "65988da6b857da777d54364768a0ad31da535b898fbac4a92333f31981b83cc2"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tutaj podłoże. Z cienkich żyłek.",
+      "kr_sha256": "1b1a636947b96be911a75d4eca013f27107f7e4059bca9116a498317a887b341",
+      "en_sha256": "3782903aab392cf4562c2572d200dc58d0adcb99a235148aa2522192397aecaf"
+    },
+    "dataList[id=5].content": {
+      "pl": "Trzeba. Tędy. Taki był plan.",
+      "kr_sha256": "53542c6bd2860e6672d8c4591e9413a4318ec55bc669ae499686b7ae1eb62083",
+      "en_sha256": "db29b98597d54fad74e924806cfbc512c330d84cfbe234db1bf6fa645aa64eed"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wygląda jak droga. Ale nie droga. Jeden przejdzie. Pod następnym się zawali.",
+      "kr_sha256": "9c98f4bb241d2f921eb0239c4ef7cf0fe96d55ff52a0e1dacdbe21feeebad00c",
+      "en_sha256": "ff2a70197f7a408f1063c7c7615364fb2a44fe78869adc0f233503af4c9e7d94"
+    },
+    "dataList[id=7].content": {
+      "pl": "<…Co?>",
+      "kr_sha256": "c3e25449cbbbfdde22f276707ad3513219d1791249d49d0f3fe0b60c153dfdce",
+      "en_sha256": "757695630d95907d58435a22a7b739e39b5f98c49be6fbc721121a3a59465097"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pierwsza połapała się w sytuacji Outis.",
+      "kr_sha256": "9d7232b0de88a8477ba8912b5477b1e3262197d3d6a2b3d70b9d4dacea023146",
+      "en_sha256": "6c30dd8312c72e559f28d0a4b3839527f7768e5428c96751e1b2b48336d3e9aa"
+    },
+    "dataList[id=9].content": {
+      "pl": "Już rozumiem. Wiedziałaś, że się zawali, a mimo to poprowadziłaś nas wszystkich tędy…",
+      "kr_sha256": "f16947d650ecb3e81ce79899df1f262a5191f3b94441adaa5e2e2ce930d00f21",
+      "en_sha256": "5839344d9531dac23c01a86587df5140fd83134cd2270171b3312d801d662fca"
+    }
+  }
+}

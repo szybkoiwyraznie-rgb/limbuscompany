@@ -1,0 +1,34 @@
+{
+  "entries": {
+    "dataList[id=CrazyWeiBokGak].desc": {
+      "pl": "- Poziom Ataku -10\n- Na koniec tury nie zyskuje Poziomu Obrony z efektu Siła nóg【Wu】; zamiast tego zyskuje Wzrost Poziomu Ataku równy wartości Siły nóg【Wu】",
+      "kr_sha256": "49bccc81d5b16627b7258ab9f0961864cbde4a6d7185ec410ad52e4594645811",
+      "en_sha256": "28c3ab967cd715a5183a929095693362acbeb6e2404c5b0219ac1810735f356e",
+      "origin": "ai"
+    },
+    "dataList[id=CrazyWeiBokGak].flavor": {
+      "pl": "„...Wszystko, co ośmieli się skrzywdzić moją panią... zdeptam na śmierć…”",
+      "kr_sha256": "915bd886335449d10fd00a3d2e0ef59c8a4c93e4ce0598c763f81193645011c3",
+      "en_sha256": "b3d0c8fe0b9fa1c3de0e587da8431e44f29f4615babc84265516b457b3b941b7",
+      "origin": "ai"
+    },
+    "dataList[id=CrazyWeiBokGak].name": {
+      "pl": "Szalone Kwitnienie",
+      "kr_sha256": "40370dff4d367eaf0a99662fb60057c55d633c6a28817e56365b329983431344",
+      "en_sha256": "1c38a36aac5a2aa1a0b9885de75a475f40b710c883a8684fcf43d1ca11d77e1e",
+      "origin": "ai"
+    },
+    "dataList[id=SnakePoisonJinBokGak].desc": {
+      "pl": "- Poziom Ataku -3\n- Poziom Obrony -3\n- Otrzymuje 1% Maks. HP obrażeń przy każdym Starciu",
+      "kr_sha256": "57bf1b130fcb8ac7d9c8937310f922f0be89f801b53f8cc8f1b62b1859cd29c4",
+      "en_sha256": "5f22c3577c9a4d5eab9ac3d47562274baf3e647f44584f398747d12fd5ab6899",
+      "origin": "ai"
+    },
+    "dataList[id=SnakePoisonJinBokGak].name": {
+      "pl": "Rozprzestrzeniający się Jad Węża",
+      "kr_sha256": "dd8ff6647ed73e258ccbcc9fcc6562de38d640ef89b76d7007d14276f1864972",
+      "en_sha256": "4f0ab78ba26264852459b0a19a28399298182f6d4126e167b7f0c78e74c861a5",
+      "origin": "ai"
+    }
+  }
+}

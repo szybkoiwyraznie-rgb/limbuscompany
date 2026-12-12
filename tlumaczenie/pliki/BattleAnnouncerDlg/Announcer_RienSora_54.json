@@ -1,202 +1,169 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_54_1].dlg": {
-      "pl": "Whoa... Mnie też naprawdę podoba się t-ta interpretacja!",
+      "pl": "Ojej… M-mnie też się podoba to odczytanie!",
       "kr_sha256": "439d8bcd6b216b1351ec831d416c18ac3719f17eb4c59c3334cc940ac40961ad",
-      "en_sha256": "3b66cbd1d3fb5a8c8b078829c51e222a1f183002ecf1aeb4a850467251c94639",
-      "origin": "ai"
+      "en_sha256": "3b66cbd1d3fb5a8c8b078829c51e222a1f183002ecf1aeb4a850467251c94639"
     },
     "dataList[id=announcer_advatk_physical_54_1].dlg": {
-      "pl": "Na pewno zrozumialiście w chwili, gdy ciężar tej broni wcisnął się w wasze dłonie przy wymachu — że trzymaliście zwycięski los.",
+      "pl": "Już przy zamachu dało się poczuć, że ta broń to wygrany los.",
       "kr_sha256": "1ac781fdadf65f3fad382c2e83e56463a62c0f5f505d75b89436c4ee3ab3e737",
-      "en_sha256": "a45b46418c8983aa7feb3ee3fca7cd108c70c9d66c54810d3bac349355f616a4",
-      "origin": "ai"
+      "en_sha256": "a45b46418c8983aa7feb3ee3fca7cd108c70c9d66c54810d3bac349355f616a4"
     },
     "dataList[id=announcer_ally_adv_54_1].dlg": {
-      "pl": "„- Los umie być łagodny w ten sposób, od czasu do czasu.\\n„- C-co to znaczy? Czyż P-Prescripty nie są zawsze takie łagodne?\\n„- ... Sora. Nie wszystkim błogosławi przychylność boga. Jeśli ktoś jest kochany, ktoś inny musi być nienawidzony.",
+      "pl": "- Czasem i tak łaskawy los się trafia.\n- Przecież Nakaz zawsze jest ł-łaskawy, prawda?\n- …Sora. Nie wszystkich może kochać bóg. Jeśli ktoś jest kochany, ktoś inny musi być znienawidzony.",
       "kr_sha256": "68e507e4bbe674e4871b68d2fc6a045be5f656812ddfa5eaec9949e5a7eb3bc7",
-      "en_sha256": "796393e1182798d48ebe07fa2f02daab2995ae82044f12617651a451fe06050f",
-      "origin": "ai"
+      "en_sha256": "796393e1182798d48ebe07fa2f02daab2995ae82044f12617651a451fe06050f"
     },
     "dataList[id=announcer_ally_advex_54_1].dlg": {
-      "pl": "„- Muszą natknąć się na wskazówkę, by rozwiązać ten dość zawilo-poskręcony Prescript.\\n„- N-nie m-martwcie się zbytnio. Los i tak jest już w-wykuty w kamień.",
+      "pl": "- To był zawiły Nakaz, ale chyba złapaliście trop.\n- N-nie trzeba się za bardzo m-martwić. Los jest j-już przesądzony.",
       "kr_sha256": "64e0346727983bf880cf943b92df09282e68dec46cb959a1486965536f39a605",
-      "en_sha256": "d498eb2410a31795756c6fdbe6632f8eb098bc45ea7a3e97b5ede8113dd34d2d",
-      "origin": "ai"
+      "en_sha256": "d498eb2410a31795756c6fdbe6632f8eb098bc45ea7a3e97b5ede8113dd34d2d"
     },
     "dataList[id=announcer_ally_break_54_1].dlg": {
-      "pl": "Jesteście wszyscy takimi u-uprzejmymi ludźmi... Więc pomożecie swoim p-przyjaciołom w niebezpieczeństwie, prawda?",
+      "pl": "Jesteście tacy m-mili… więc pomożecie t-towarzyszom w niebezpieczeństwie, prawda?",
       "kr_sha256": "68ac17bc509078d1b2154631df24381e289bbaa922dff419e39347102f02308c",
-      "en_sha256": "442af24beb7c67294622369caeb9c1a9ecca50296083dc228302a9129dde7b8c",
-      "origin": "ai"
+      "en_sha256": "442af24beb7c67294622369caeb9c1a9ecca50296083dc228302a9129dde7b8c"
     },
     "dataList[id=announcer_ally_dead_54_1].dlg": {
-      "pl": "To także jest wasz los. Wygląda na to, że Miasto miało niewiele potrzeby was.",
+      "pl": "To również twój los. Najwyraźniej Miasto nie bardzo cię potrzebowało.",
       "kr_sha256": "e6da24c5f6f4a762b96c7a677f1e9360f1c0d2bcac168d7f5ff2efdb7bc41ae0",
-      "en_sha256": "14572e8ff95f35f9cadfcbd2dba628694580262ebd678d8c63dadbc5b8a4a2dd",
-      "origin": "ai"
+      "en_sha256": "14572e8ff95f35f9cadfcbd2dba628694580262ebd678d8c63dadbc5b8a4a2dd"
     },
     "dataList[id=announcer_ally_specialbuff_54_1].dlg": {
-      "pl": "N-nie panikujcie! To także musi być W-wola Prescriptu.",
+      "pl": "N-nie ma co panikować. To pewnie też W-wola Nakazu.",
       "kr_sha256": "15acc67cbe2ae8cdfb6be3c9989208ca43f85d6f66056b3651c190359863cec3",
-      "en_sha256": "cc438853926b756cfcdbbc644b14da1c4df3f7a66a6cb5b973416ecd5be438ed",
-      "origin": "ai"
+      "en_sha256": "cc438853926b756cfcdbbc644b14da1c4df3f7a66a6cb5b973416ecd5be438ed"
     },
     "dataList[id=announcer_ally_specialdebuff_54_1].dlg": {
-      "pl": "N-nie wykonaliście Prescriptu. Czemu... Czemu zawiedliście go tak...?",
+      "pl": "Nie w-wypełniliście porządnie Nakazu. Czemu… czemu tak?",
       "kr_sha256": "9d5ec136280b5030c55300b969d6897ec913b9df92619174cd1d745b4e175e81",
-      "en_sha256": "807ea6c74853797328ca1cf600a2a2ba3e95c93610899f0aaf6d01fc60fc4c51",
-      "origin": "ai"
+      "en_sha256": "807ea6c74853797328ca1cf600a2a2ba3e95c93610899f0aaf6d01fc60fc4c51"
     },
     "dataList[id=announcer_battle_defeat_54_1].dlg": {
-      "pl": "Tak, zawsze najlepiej oszczędzać zakończenia na później.",
+      "pl": "Tak, zakończenie lepiej zachować na później.",
       "kr_sha256": "e84fe3a75f1c82e91b4f28f8df8465d91fe5164f98782b59e5b4730392e67132",
-      "en_sha256": "08b6b637d32d9527f8d14b7d5d0886f7f2812fa57753abea029a00d143543daa",
-      "origin": "ai"
+      "en_sha256": "08b6b637d32d9527f8d14b7d5d0886f7f2812fa57753abea029a00d143543daa"
     },
     "dataList[id=announcer_battle_win_54_1].dlg": {
-      "pl": "„- *beep* P-Prokura wykonana.\\n„- *beep* Prokura wykonana.",
+      "pl": "- (Piknięcie) P-Pełnomocnictwo wykonane.\n- (Piknięcie) Pełnomocnictwo wykonane.",
       "kr_sha256": "454f390d4980be81d38c20e718abb1597fb9093ea5a0f4e0effdf615f87a7ec7",
-      "en_sha256": "508e6d24d0702c6a21a9ad9e88bdeffd8c47ea56f2ce99d578e5e59a561fb6bf",
-      "origin": "ai"
+      "en_sha256": "508e6d24d0702c6a21a9ad9e88bdeffd8c47ea56f2ce99d578e5e59a561fb6bf"
     },
     "dataList[id=announcer_cheer_54_1].dlg": {
-      "pl": "„- Kartka Papieru. Towarzyszyć. Obserwować. Trzynaście... Chyba to są ci.\\n„- Jestem pewna, że już wam to przekazano, ale nie zwracajcie na nas uwagi. Musimy jedynie wykonać i prokurować Prescripty, jakie zostały nam wszystkim podane.",
+      "pl": "- Karteczka. Towarzyszyć. Obserwować. Trzynaście… To chyba oni.\n- Pewnie już wam przekazano, ale nie zwracajcie na nas uwagi. Wystarczy, że każde z nas wypełni swój Nakaz i dokona Pełnomocnictwa.",
       "kr_sha256": "342dfc2897e8f2b0e1fc816339cf20d5022845f3dbac49d224ea01a9969fbef7",
-      "en_sha256": "feebe0fede042b8394de74fb2f53e831df43a439b48e41a831b78577818ae56b",
-      "origin": "ai"
+      "en_sha256": "feebe0fede042b8394de74fb2f53e831df43a439b48e41a831b78577818ae56b"
     },
     "dataList[id=announcer_cheer_54_2].dlg": {
-      "pl": "„- P-Panie Rien, c-czy mogę dalej wychodzić na te wyprawy z panem od czasu do czasu... n-nawet gdy moja starsza siostra Yoshihide wróci?\\n„- Teraz zdaje się być zbyt wczesna pora, by rozważać takie pytania. Ale... Nie widzę, czemu nie.\\n„- J-jestem szczęśliwa to słysząc, hehe.",
+      "pl": "- Kiedy s-siostra Yoshihide w-wróci… czy dalej będę mogła czasem w-wychodzić z panem Rienem?\n- Na takie pytanie chyba za wcześnie. Ale… nie widzę powodu, by nie.\n- T-to się c-cieszę. Hi, hi.",
       "kr_sha256": "0bb65afc91b1eacbbc723de87d283db9b63db65f033fad4471a1ef1ce0815653",
-      "en_sha256": "97ad22db7e96c3d44e085a5f42e215ca8f15c812aca62a5cc9597dcfbcb5f733",
-      "origin": "ai"
+      "en_sha256": "97ad22db7e96c3d44e085a5f42e215ca8f15c812aca62a5cc9597dcfbcb5f733"
     },
     "dataList[id=announcer_danger_54_1].dlg": {
-      "pl": "„- Z-zostaje wam niewiele czasu, by dokończyć swój... Prescript. O-o nie, co robimy? Prescript nie może zostać n-niewykonany...\\n„- Hm. Chyba powinniście się spieszyć, nim los opuści waszą stronę.",
+      "pl": "- T-twój Nakaz… chyba niedługo mija termin. C-co robić? Nakaz m-musi zostać wypełniony…\n- Hm. Lepiej się trochę pospiesz, zanim los cię opuści.",
       "kr_sha256": "87d1605f07f629e7f0c31fb51410f72a5c08483b47013cc1f6e6435b2bdd9819",
-      "en_sha256": "22b039539721302ba950f275de24f4fb156e714615f8078c85eaf10d528873b9",
-      "origin": "ai"
+      "en_sha256": "22b039539721302ba950f275de24f4fb156e714615f8078c85eaf10d528873b9"
     },
     "dataList[id=announcer_disadvatk_attr_54_1].dlg": {
-      "pl": "C-czy jesteście pewni, że to p-poprawna interpretacja? Może powinniście przeczytać j-jeszcze raz...",
+      "pl": "C-czy naprawdę tak to o-odczytujecie? Chyba lepiej p-przeczytać jeszcze raz…",
       "kr_sha256": "792262cbda18a620910afdeeb1b8b6bea8f8c352c0236e7c28b0e5c4fde41737",
-      "en_sha256": "b8601968afb4829a54972f1c6ecdd1c37a9610c9fc6dcb04dc5811957f7abbdb",
-      "origin": "ai"
+      "en_sha256": "b8601968afb4829a54972f1c6ecdd1c37a9610c9fc6dcb04dc5811957f7abbdb"
     },
     "dataList[id=announcer_disadvatk_physical_54_1].dlg": {
-      "pl": "Tamta metoda... Zdaje się nieprzystająca do ciebie.",
+      "pl": "Ten sposób… chyba do ciebie nie pasuje.",
       "kr_sha256": "a89c42ce3bce6810ebca48cffd0a99d49c0e68e52ba31ee150f47a58684ea3d2",
-      "en_sha256": "5132c024e4587ac218f6d893e03bba777459cf7b1476b56ff54f134e0dd52b16",
-      "origin": "ai"
+      "en_sha256": "5132c024e4587ac218f6d893e03bba777459cf7b1476b56ff54f134e0dd52b16"
     },
     "dataList[id=announcer_enemy_adv_54_1].dlg": {
-      "pl": "Starajcie się nie urażać światu zbytnio. Możecie krzyczeć w udręce, lecz twarde, niezmienne ściany Miasta zwrócą jedynie echa.",
+      "pl": "Nie miej zbyt wiele żalu do świata. Krzycząc na niezmienne Miasto, usłyszysz w odpowiedzi tylko echo.",
       "kr_sha256": "1204e3cae3050811aa0b1ef8f0ad475a624e74a20303fe9eacc2de6e9355723b",
-      "en_sha256": "bbcd59cb46af24d5a768f6ca5ff032ad9ea79f00347d71c52f4ccfc6d8c9588d",
-      "origin": "ai"
+      "en_sha256": "bbcd59cb46af24d5a768f6ca5ff032ad9ea79f00347d71c52f4ccfc6d8c9588d"
     },
     "dataList[id=announcer_enemy_break_54_1].dlg": {
-      "pl": "Nie wypada wątpić w Prescript. Mm. Więc następnym razem, nie wahajcie się, i... pamiętajcie, by kłuć <i>głęboko</i>.",
+      "pl": "Nie wolno wątpić w Nakaz. Hm. Więc następnym razem bez wahania pchnij z całej siły.",
       "kr_sha256": "fb8ad084c0ac62a40614c920cd63794a625911592f031e3141fc1ac4e3b9c2c0",
-      "en_sha256": "3bc5d9db5cd4a1313fdda0208cdaee3a64b093ed58b3d8bf2e42d7192a22e500",
-      "origin": "ai"
+      "en_sha256": "3bc5d9db5cd4a1313fdda0208cdaee3a64b093ed58b3d8bf2e42d7192a22e500"
     },
     "dataList[id=announcer_enemy_destroy_54_1].dlg": {
-      "pl": "Zastosowanie takich metod dla tamtej Preskripty to... ciekawy wybór.",
+      "pl": "Taki sposób na ten Nakaz… ciekawe.",
       "kr_sha256": "f8f8c94ef10c3ae0c8389568ce11a3cdbd70f41877d5176bc85356619f295865",
-      "en_sha256": "caec4797ad34b403a630ca2cb711dc66559700a234903989ade3a6343cb75e3d",
-      "origin": "ai"
+      "en_sha256": "caec4797ad34b403a630ca2cb711dc66559700a234903989ade3a6343cb75e3d"
     },
     "dataList[id=announcer_enemy_destroy_54_2].dlg": {
-      "pl": "„- S-simply genialne... N-nie sądziłam, że rozwiążecie Preskryptę 【Uczyn ślepych ślepymi】 w ten sposób...!\\n„- Skoro ich ramiona zostały usunięte, ich los został zapieczętowany dla wykonania waszej następnej Preskripty.",
+      "pl": "- N-niesamowite. [Odbierz ślepcowi oczy]… Rozwiązaliście ten Nakaz w t-taki sposób…!\n- Obie ręce odcięte, więc i wypełnienie kolejnego Nakazu jest nieuniknione.",
       "kr_sha256": "c41aae770f8e12703ce4f05cb368a6c92f5c2f0a4e1fe481bd2ad5c879c9ca6f",
-      "en_sha256": "8088a59a73ffdd6936a4a175514703f5091066d45e7fb2ee5152f71241438f23",
-      "origin": "ai"
+      "en_sha256": "8088a59a73ffdd6936a4a175514703f5091066d45e7fb2ee5152f71241438f23"
     },
     "dataList[id=announcer_enemy_specialbuff_54_1].dlg": {
-      "pl": "... Musi być coś, co macie wypełnić, skoro obarczono was tak surowymi próbami.",
+      "pl": "…Skoro żąda się od ciebie tak surowej próby, widać czegoś się po tobie spodziewają.",
       "kr_sha256": "80d1469c9b75ad0478bf77a7947142cbc9a15512378a888cebe881f53dd0aaa6",
-      "en_sha256": "a78bebbb3c9d419050ff525380e26e8e8d3cfa7cdca0335819fe8299ec296095",
-      "origin": "ai"
+      "en_sha256": "a78bebbb3c9d419050ff525380e26e8e8d3cfa7cdca0335819fe8299ec296095"
     },
     "dataList[id=announcer_enemy_specialdebuff_54_1].dlg": {
-      "pl": "*chuckle* Jakie przyjemne miny. Czemu nie zwolnić i pocieszyć się tym widokiem?",
+      "pl": "Hm, hm… Ładne mają miny. Chyba można chwilę popatrzeć.",
       "kr_sha256": "b57686405db1c2ac149c72444e412edc79e56dddd07b0c999dea475c750b9d60",
-      "en_sha256": "d2a0842014b88239c076867d40320164f9c2944a8d515be0ad3afcf77f0daf9b",
-      "origin": "ai"
+      "en_sha256": "d2a0842014b88239c076867d40320164f9c2944a8d515be0ad3afcf77f0daf9b"
     },
     "dataList[id=announcer_enemy_specialgimmick_54_1].dlg": {
-      "pl": "„- Rada odemnie—świat nie jest podzielony tylko na widelce i łyżki... Złączenie ich też może być odpowiedzią.\\n„- Jak fp-fpork?\\n„- Poprawnie. Jak spork.",
+      "pl": "- Rada… świat nie dzieli się tylko na widelce i łyżki. Czasem i połączenie ich może być odpowiedzią.\n- Ł-łyżkowidelec?\n- Tak. Widelcołyżka.",
       "kr_sha256": "8352ac84e438e16f501b82e7dd728e77a7be3de03fa7c3ad650056c2dc3c1b0c",
-      "en_sha256": "bed52453e5e4eb66e14a1c2f7d5fe6fea75fa2b390b7394174ca4a2bbd796761",
-      "origin": "ai"
+      "en_sha256": "bed52453e5e4eb66e14a1c2f7d5fe6fea75fa2b390b7394174ca4a2bbd796761"
     },
     "dataList[id=announcer_enemy_specialskill_54_1].dlg": {
-      "pl": "*beep* 【Oddech płynie odwrotnie, starannie złóż ranę, by nie rozkwitała, i otwórz bramy dźwiękiem starszym niż kość.】",
+      "pl": "(Piknięcie) [Niech oddech płynie wstecz, nierozkwitłą ranę złóż starannie, a drzwi otwórz dźwiękiem starszym niż kość.]",
       "kr_sha256": "31df6b5d32f98ced853d4423f988f356c033521d6d0f006b7ccf4f6595a396a0",
-      "en_sha256": "7eb54938685eadbd2f8970b24d6b7671ae5f34bcbdf2524eb52098de5ec0247e",
-      "origin": "ai"
+      "en_sha256": "7eb54938685eadbd2f8970b24d6b7671ae5f34bcbdf2524eb52098de5ec0247e"
     },
     "dataList[id=announcer_enemy_specialskill_54_2].dlg": {
-      "pl": "*beep* 【Oddech tamtej strony. Złożona rana. Odległy dźwięk. Otwarte bramy.】 U-uważajcie.",
+      "pl": "(Piknięcie) [Oddech z tamtej strony. Złożona rana. Odległy dźwięk. Otwarte drzwi.] O-ostrożnie.",
       "kr_sha256": "e2c3604de39e1b429f5f166692b650a5b1d16d63673c83e1ccda7dabfaf6ce71",
-      "en_sha256": "8e51ea7cedc54cf2c37fc8884dd3e64e11a64c3cd37008ac8d60a5ff83dfe784",
-      "origin": "ai"
+      "en_sha256": "8e51ea7cedc54cf2c37fc8884dd3e64e11a64c3cd37008ac8d60a5ff83dfe784"
     },
     "dataList[id=announcer_equip_54_1].dlg": {
-      "pl": "„- Wsparcie dla Proselytów... Ah, b-byłoby tak miło mieć Pana Riena przy sobie przy takiej Preskrypcie...!\\n„- *beep* ... Daj mi znać, gdy będziecie gotowi. Zdaje się, że mam wam towarzyszyć.\\n„- P-pan otrzymał tę samą Preskryptę co ja, P-Panie R-Rien...?! Ah... Po raz kolejny W-wola Prescriptu zbiegła się z moją. Hehe.",
+      "pl": "- Wsparcie Prozelitów… T-taki Nakaz byłoby miło w-wykonać razem z panem Rienem…\n- (Piknięcie) …Powiedz, gdy będziesz gotowa, chyba muszę ci towarzyszyć.\n- P-pan Rien też dostał Nakaz…! I tym razem W-wola Nakazu była taka jak moje serce. Hi, hi.",
       "kr_sha256": "9225a8a811af9fa2817b0a2ac1d31fe8e55279daef397aac1ed31736d833f1c3",
-      "en_sha256": "a782ee35756b102728754db986bccd806cd8ba3118d0b819fa7ccf5ecc451ac7",
-      "origin": "ai"
+      "en_sha256": "a782ee35756b102728754db986bccd806cd8ba3118d0b819fa7ccf5ecc451ac7"
     },
     "dataList[id=announcer_killenemy_54_1].dlg": {
-      "pl": "T-to smutne, ale wasza ś-śmierć była nieunikniona.",
+      "pl": "S-szkoda, ale to była n-nieunikniona ś-śmierć.",
       "kr_sha256": "c311525c378ebe8886fe305e2db50ec4702af1aaa48391b9fe3aa388da7b7da9",
-      "en_sha256": "087523dce4b54a8b30ab7c7adae23be97db9be10fa9a606806da322ce496385b",
-      "origin": "ai"
+      "en_sha256": "087523dce4b54a8b30ab7c7adae23be97db9be10fa9a606806da322ce496385b"
     },
     "dataList[id=announcer_multikillenemy_54_1].dlg": {
-      "pl": "„- Whoa... To było t-tak cool!\\n„- Chyba wkrótce otrzymają tkaninę, by wydłużyć swoje płaszcze.",
+      "pl": "- Ojej… T-to było super!\n- Niedaleki jest dzień, gdy dostaną nowe sukno.",
       "kr_sha256": "43e9ec128277bead72bbadd9eb9caa4628a2d9e3e3277e8b854af7d37d051aa7",
-      "en_sha256": "ae36df92e513df7e43dd58482bd3c79447d449c0799aef43fda617ca8ef4c605",
-      "origin": "ai"
+      "en_sha256": "ae36df92e513df7e43dd58482bd3c79447d449c0799aef43fda617ca8ef4c605"
     },
     "dataList[id=announcer_round_givebigdmg_54_1].dlg": {
-      "pl": "Nie pozwólcie, by to strużyło wasz umysł. Człowiek potrzebuje cierpienia innych, by się rozwijać.",
+      "pl": "Nie przejmuj się. Żeby żyć, ktoś musi zostać zraniony.",
       "kr_sha256": "7784e9d504fceecf70413c4f40c7bc42cd8310798221dff19ceab73249901595",
-      "en_sha256": "7d1d21bbcad98e441f00b318e8ab8946a3bdfba817d50daf7cc344beb69c2f10",
-      "origin": "ai"
+      "en_sha256": "7d1d21bbcad98e441f00b318e8ab8946a3bdfba817d50daf7cc344beb69c2f10"
     },
     "dataList[id=announcer_round_givebigdmg_54_2].dlg": {
-      "pl": "„- Wy po prostu wykonywaliście Preskryptę daną przez Wolę Miasta. Nie trzeba być tak przesadnie wyniosłym, by odczuwać takie zawiłe emocje jak wstyd czy wyrzuty moralne, prawda?\\n„- R-rozumiem, jak przykro wam musi być z ich powodu, ale P-Prescript <i>musi</i> zostać wykonany, niezależnie od wszystkiego.",
+      "pl": "- Wypełnialiście tylko Nakaz zgodnie z wolą Miasta. Nie ma więc potrzeby czuć tak wzniosłych uczuć jak wstyd czy poczucie winy, prawda?\n- R-rozumiem, że wam przykro, ale Nakaz m-musi zostać wypełniony.",
       "kr_sha256": "7ae187131e51583a9f304e456f7f63645fd1e60bc9b118d434d884393af55f01",
-      "en_sha256": "01d168b56ebec851d54249e1d6ee52953c165f575c04695b0d62929a186b6d57",
-      "origin": "ai"
+      "en_sha256": "01d168b56ebec851d54249e1d6ee52953c165f575c04695b0d62929a186b6d57"
     },
     "dataList[id=announcer_round_takebigdmg_54_1].dlg": {
-      "pl": "Moje... Wyciągnęliście przegrywający los.",
+      "pl": "Ojej… Pusty los.",
       "kr_sha256": "f3d024e6a69d307ca7d73eb56bf84aa90a5ab258b9707b1c28e931e2f75a0504",
-      "en_sha256": "be8b6cffb5395bb1bbfe80a2c9c1aeea49f62a1b0a1e7d1f1bdc6472a18dd361",
-      "origin": "ai"
+      "en_sha256": "be8b6cffb5395bb1bbfe80a2c9c1aeea49f62a1b0a1e7d1f1bdc6472a18dd361"
     },
     "dataList[id=announcer_round_takebigdmg_54_2].dlg": {
-      "pl": "„- Czy wiecie, co zostaje z tych, którzy zawiedli w ochronie tego, co musieli chronić?\\n„- N-nie wiem...\\n„- ... Nic. Stają się pustą łupiną, wydrążoną na wskroś.",
+      "pl": "- Wiesz, co zostaje człowiekowi, który nie obronił tego, czego miał bronić?\n- N-nie wiem.\n- …Tylko skorupa. Zupełnie pusta.",
       "kr_sha256": "19ba0b9ec5406b337050e4050031a2eb1a87a3d1b3ff9edb430bd4a0de4d8889",
-      "en_sha256": "1a9da1fb015b838ab2830aaba6478a7bc8af26e01e294dfca54ef8ba8becd140",
-      "origin": "ai"
+      "en_sha256": "1a9da1fb015b838ab2830aaba6478a7bc8af26e01e294dfca54ef8ba8becd140"
     },
     "dataList[id=announcer_specialcheer_54_1].dlg": {
-      "pl": "*beep* J-jestem p-przepraszam... Chcę pomóc, ale Wola P-Prescriptu mówi, że n-nie powinna.",
+      "pl": "(Piknięcie) P-przepraszam… Chciałabym pomóc, ale W-wola Nakazu mówi, że n-nie wolno.",
       "kr_sha256": "8a29ca67038d1ae785be83f7312bb7f4b98c8b48588d9a0f0b2e1548802c99ff",
-      "en_sha256": "14f1d14ee91601afdbba755bddf1897704597e461fcc62738686ac64432a8a1d",
-      "origin": "ai"
+      "en_sha256": "14f1d14ee91601afdbba755bddf1897704597e461fcc62738686ac64432a8a1d"
     },
     "dataList[id=announcer_specialcheer_54_2].dlg": {
-      "pl": "„- Hm. Chyba najlepiej zacząć przygotowania do powrotu do domu.\\n„- T-tam wciąż zdaje się zostawać trochę n-nadziei, choć wygląda to p-późno cienko.",
+      "pl": "- Hm. Lepiej szykować się do powrotu do domu.\n- Ale chyba z-została jeszcze odrobina n-nadziei.",
       "kr_sha256": "29b2a04d08c5533ac4685bc6879a1ce7b0bc64753297181d014e80bf37073f84",
-      "en_sha256": "dff390fc10faf5093eca5e3c4d48fc5e5b7557b5e8d1466b59cd57541b5bcd16",
-      "origin": "ai"
+      "en_sha256": "dff390fc10faf5093eca5e3c4d48fc5e5b7557b5e8d1466b59cd57541b5bcd16"
     }
   }
 }

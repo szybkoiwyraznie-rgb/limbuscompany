@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=9243].desc": {
-      "pl": "Umiejętności ataku nakładające Siłę, Licznik [Combustion] lub Szczególne Podpalenie zadają +10% obrażeń\n- Jeżeli Umiejętność zwiększa własny Licznik [Combustion], dodatkowo +1 do Mocy Starcia\n- Za każde 2% brakującego własnego HP dodatkowo +1% obrażeń (maks. 15%)",
+      "pl": "Umiejętności ataku nakładające Siłę, Licznik [Combustion] lub Szczególne Oparzenie zadają +10% obrażeń\n- Jeżeli Umiejętność zwiększa własny Licznik [Combustion], dodatkowo +1 do Mocy Starcia\n- Za każde 2% brakującego własnego HP dodatkowo +1% obrażeń (maks. 15%)",
       "kr_sha256": "601674c6a2624b3459bab1af9e70ff6bacf46b45071801832abcbcb0a1226d35",
       "en_sha256": "8f8f466595d3e167594f29fafe5dcd776b59f5664ed5d6ca4ac60035b31ff8d5",
       "origin": "ai"
     },
     "dataList[id=9243].name": {
-      "pl": "Ekstrakcja : Gwiazda Żarzącego Kwiatu",
+      "pl": "Ekstrakcja : Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "feaaeb8e9f3e0e8e667dceed57b5361a7f0a120b1186d2257bbc72558a10337d",
       "en_sha256": "02a36c6d1493bc347e945d7cf08c444a641812f10bd7c17246794a42af831043",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=9245].desc": {
-      "pl": "Jeżeli w tej turze zyskano Liczniki [Charge] lub Szczególne Ładowanie ponad limit, następna tura zyskuje 1 [AttackUp] za każde 2 nadwyżki (maks. 2 na turę na Tożsamość)\n- Tożsamości z Podstawowymi Umiejętnościami zyskującymi lub zużywającymi Liczniki [Charge] albo Szczególne Ładowanie: zamiast tego maks. 6 na turę na Tożsamość\n- Jeżeli jednostka posiada [HighVoltageExoshell], dodatkowo zyskuje 1 Siły [Charge] (1 raz na walkę)",
+      "pl": "Jeżeli w tej turze zyskano Liczniki [Charge] lub Szczególny Ładunek ponad limit, następna tura zyskuje 1 [AttackUp] za każde 2 nadwyżki (maks. 2 na turę na Tożsamość)\n- Tożsamości z Podstawowymi Umiejętnościami zyskującymi lub zużywającymi Liczniki [Charge] albo Szczególny Ładunek: zamiast tego maks. 6 na turę na Tożsamość\n- Jeżeli jednostka posiada [HighVoltageExoshell], dodatkowo zyskuje 1 Siły [Charge] (1 raz na walkę)",
       "kr_sha256": "3268865b2fdd55e626f9d2b1f8a48961dd3a07362a064d0e766abdbecc90cf10",
       "en_sha256": "4ff98319cad202563fdeabd181d127c8c4453a7e3de04b44d4f60cf433a57928",
       "origin": "ai"

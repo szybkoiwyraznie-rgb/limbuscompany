@@ -3,32 +3,27 @@
     "dataList[id=816401].behaveDesc": {
       "pl": "Atak Heathcliffa…",
       "kr_sha256": "126e8739e6c23106ef87265cf1ee6e193b1b4dc6e0c532d520348a8cdf57426b",
-      "en_sha256": "62e0deba563d0f94ce830bb22cdb2d94cab28143d65faf4017b1c78cb82e5494",
-      "origin": "ai"
+      "en_sha256": "62e0deba563d0f94ce830bb22cdb2d94cab28143d65faf4017b1c78cb82e5494"
     },
     "dataList[id=816401].eventDesc": {
-      "pl": "Heathcliff z innego świata wpatruje się w Heathcliffa.\\n\\nKażde naczynko krwi w jego zaczerwienionych oczach zdaje się tętnić płonącą nienawiścią.\\n\\n\"Twoja dziecinna przygoda... kończy się tutaj.\"\\n\\n\"Rzuć się ze skalnego urwiska cierpienia. Niech rozpacz dręczy cię, aż twe ciało uderzy o ziemię, zimne.\"\\n\\n\"To najmniejsza ekspjacja, jaką możesz zapłacić Cathy jako jej zabójca.\"\\n\\n\"Ten wyrodek, nawet teraz...?!\"\\n\\nHeathcliff rusza pędem, niezdolny już się powstrzymać.",
+      "pl": "Heathcliff z innego świata mierzy Heathcliffa wściekłym wzrokiem.\n\nW jego przekrwionych oczach każda żyłka, tak czerwona, jakby ją tam wyryto, zdaje się nabrzmiewać nienawiścią.\n\n“Twoja żałosna przygoda kończy się tutaj.”\n\n“Rzuć się w otchłań cierpienia i męcz się bez końca, aż roztrzaskasz się na dnie.”\n\n“To najmniejsze zadośćuczynienie, jakie możesz dać Cathy, która zginęła przez Heathcliffa.”\n\n“Ty sukinsynu, do samego końca…!”\n\nJakby nie mógł już tego dłużej słuchać, Heathcliff odbił się od ziemi i rzucił naprzód.",
       "kr_sha256": "8531efadeb792bada4b98c69824ec8f75f049f2a1a2f98ae37ae5d3e7489c6c5",
-      "en_sha256": "f4bf8eb2f8c5846639523d3f115493ea18eaa168b4f7ad2c09119f01f430d318",
-      "origin": "ai"
+      "en_sha256": "f4bf8eb2f8c5846639523d3f115493ea18eaa168b4f7ad2c09119f01f430d318"
     },
     "dataList[id=816401].failureDesc[#0]": {
-      "pl": "Heathcliff rusza naprzód, wrzeszcząc, pochłonięty gniewem... być może jednak gniew stanął mu w drodze do chłodnej oceny.\\n\\n\"Haah...\"\\n\\nHeathcliff z innego świata czytał jego ruchy jak otwartą księgę; śmiertelny kontratak spadł na Heathcliffa.\\n\\n\"Pogódź się z losem, Heathcliffie. Przyjmij w objęcia śmierci.\"\\n\\nHeathcliff z innego świata przemawia do naszego Heathcliffa, który wstrząśnięty osuwa się na kolana.\\n\\n\"Tak... może masz rację. Może jestem tylko marnym łajdakiem, jak powiedziałeś...\"\\n\\n\"Ale... najpierw to ja cię zabiję...!\"\\n\\n... Heathcliff jeszcze się nie poddał.\\n\\nPozostali Grzesznicy też stają do walki. To wciąż nie koniec.\\n\\n\"... No dobrze. To dobrze, Heathcliffie. Prawda?\"\\n\\n\"Żywij się do mnie urazą, nienawidź mnie. Nie ustępuj. Bo to będzie początek twej wędrówki, by zabić każdego Heathcliffa... wędrówki, która kończy się twoją zagładą!\"\\n\\n\"Razem... wszyscy spadniemy aż na samo dno tej otchłani!\"\\n\\nZnów ryka z rozpaczy. Bitwa szaleje dalej.",
+      "pl": "Heathcliff ruszył z rykiem, jakby miał go pochłonąć gniew, ale może to właśnie gniew był problemem.\n\n“Ha…”\n\nHeathcliff z innego świata z łatwością przejrzał ten atak, a na Heathcliffa spadł za to zabójczy kontratak.\n\n“Pogódź się z tym i zdychaj, Heathcliff.”\n\nTak powiedział Heathcliff z innego świata do Heathcliffa, który osunął się na kolana.\n\n“Taa… Może i jestem sukinsynem, jak mówisz…”\n\n“Ale… najpierw zatłukę ciebie…”\n\n…Heathcliff jeszcze się nie poddał.\n\nGrzesznicy też poprawiają chwyt na broni. Bo to jeszcze nie koniec.\n\n“…Dobrze, czyż to nie lepiej? Heathcliff.”\n\n“Rzuć się na mnie, przeklinając mnie i nienawidząc. Od tego właśnie zacznie się zabijanie ciebie, wszystkich Heathcliffów!”\n\n“Wszyscy razem… spadniemy na samo dno otchłani!”\n\nWraz z tym zajadłym okrzykiem broń znów zaczęła się ścierać.",
       "kr_sha256": "a404e2474c76d2a1a29ffdd1f28184c0eb8a84a192b9f701c3cbd4a732056382",
-      "en_sha256": "36dfe48efbaa8a08eab70ce3a2c6803bdf034827e91bb07933284b9cbb8abafd",
-      "origin": "ai"
+      "en_sha256": "36dfe48efbaa8a08eab70ce3a2c6803bdf034827e91bb07933284b9cbb8abafd"
     },
     "dataList[id=816401].successDesc[#0]": {
-      "pl": "\"Gaah...!\"\\n\\nHeathcliff pędzi szturmem naprzód, wrzeszcząc z gniewu, i trafia Heathcliffa z innego świata prosto w czoło.\\n\\n\"Tak... może masz rację. Może jestem tylko marnym łajdakiem, jak powiedziałeś...\"\\n\\n\"Ale... najpierw to ja cię zabiję...!\"\\n\\nÓw Heathcliff wydaje krótki chichot.\\n\\n\"Dobrze! Bardzo dobrze, Heathcliffie! Podoba mi się to.\"\\n\\n\"Powalaj mnie w kółko, aż nie zostanie ze mnie kałuża krwi! Będę tylko jednym z wielu, wielu Heathcliffów, których zabijesz po drodze ku własnej zagładzie!\"\\n\\n\"Razem! Wszyscy spadniemy aż na samo dno tej otchłani!\"\\n\\nPowoli się podnosi, jakby pędzony aurą szaleństwa. Przy każdym wypowiedzianym słowie z jego ust wydobywa się krwista piana.\\n\\nTo wciąż nie koniec... Grzesznicy też doskonale o tym wiedzieli. Stanęli gotowi, by walczyć dalej.",
+      "pl": "“Khh…”\n\nPełna furii szarża Heathcliffa trafiła prosto w łeb Heathcliffa z innego świata, jakby ten sam ją wciągnął.\n\n“Taa… Może i jestem sukinsynem, jak mówisz…”\n\n“Ale… najpierw zatłukę ciebie…”\n\nTen, który od ciosu padł na kolana, parska śmiechem.\n\n“Dobrze, tym lepiej. Heathcliff!”\n\n“Zatłucz mnie, przeklinając mnie i nienawidząc. Od tego właśnie zacznie się zabijanie ciebie, wszystkich Heathcliffów!”\n\n“Wszyscy razem! Spadniemy na samo dno otchłani!”\n\nZ kipiącą na ustach krwawą pianą wykrzykuje to, wpatrzony w Heathcliffa, i powoli się podnosi, z twarzą obłąkaną, jakby coś go opętało.\n\nTo jeszcze nie koniec… Grzesznicy też to wiedzą, bo poprawiają chwyt na broni.",
       "kr_sha256": "8f252b29248bb3101a9864896cf4e0af7070aaeb332a58bc1fd6f32b58440bf5",
-      "en_sha256": "75d2a9c56bc8e1af9ccfd1220c783a2b30ea9438467229f679236a671425cbee",
-      "origin": "ai"
+      "en_sha256": "75d2a9c56bc8e1af9ccfd1220c783a2b30ea9438467229f679236a671425cbee"
     },
     "dataList[id=816401].title": {
-      "pl": "Erlking Heathcliff",
+      "pl": "Król Olch Heathcliff",
       "kr_sha256": "0215b6aae4924317c73242213ee8a7bf07c77e66ebcfa596c84417c9d57ca2d1",
-      "en_sha256": "f5055ae8872cdab767f38651fc6a7d9078c6e772729b6592429e7eeddd15f009",
-      "origin": "ai"
+      "en_sha256": "f5055ae8872cdab767f38651fc6a7d9078c6e772729b6592429e7eeddd15f009"
     }
   }
 }

@@ -1,0 +1,194 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Zawołałem was, bo tym razem…",
+      "kr_sha256": "3e5c4a9c5033dd56569cb100bf0aa9025ef88cbf6c038e6d6c92ee8ffc4d2617",
+      "en_sha256": "6ae5972f9f8c940eb982d77c81516b05ac27b2042cc25fdb9aade35d4292febd"
+    },
+    "dataList[id=10].content": {
+      "pl": "W szybie motyl może być teraz wolny.",
+      "kr_sha256": "1469e7dd5325edcb95bdcf77959c3fc0dac50d960da32345ac8ca5f7989ea379",
+      "en_sha256": "399405812e635d05fda731c5ead5659430c7e0affc3c23bebdd640c9e93cfd2a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Choćby zmoczył skrzydła, próbując przelecieć nad stawem, choćby ktoś zgniótł go w garści na proch, choćby usechł, nie znalazłszy kwiatów…",
+      "kr_sha256": "2b4a0f430447570c9f05029790237fe337748780f965b6888a8d1528474cc4f1",
+      "en_sha256": "f0245b8a09368ffe26e8dfea6deda4157c69da7e9d4d181e84954a9ffadaaf70"
+    },
+    "dataList[id=12].content": {
+      "pl": "motyl nie przestanie. Aż w końcu… w dalekiej przyszłości…",
+      "kr_sha256": "df73ed21574249515def5a49334485bab4070c274a261def9211cf77e0182ad9",
+      "en_sha256": "352da2cf53feb0873e210810ab4484db2be0e4bea900268ea4a822510bc217e5"
+    },
+    "dataList[id=13].content": {
+      "pl": "przeleci nawet przez morze.",
+      "kr_sha256": "01240a2e4c811d867b3e40cecfa8b28f499e99737cf6df78fbb55c960e9a01c7",
+      "en_sha256": "e6c979d4990dbdabcfcf692f85090db1769d15ad94253d174291a06969fe6cdd"
+    },
+    "dataList[id=14].content": {
+      "pl": "Czy wtedy motyl przestanie się bać nawet morza?",
+      "kr_sha256": "94bb22993610a8681e6ac69275bba81eb315c63d2b122267ae4109e2512afafd",
+      "en_sha256": "8fd93c9e8f28ca9728f4bd1cf042f02d7d784ffc594d1f3d314dabfb6a218ae2"
+    },
+    "dataList[id=15].content": {
+      "pl": "Niesamowite, Young-ji. Technika na takim poziomie ma nieograniczone zastosowania.",
+      "kr_sha256": "7995454568ac92cc759e1588e68a921931d266aca0da72bce69ce3391a56a30a",
+      "en_sha256": "985bbb5ced5d0f5687340aa56bb91f61a22f430c0d38d9d258f5b4aea831f814"
+    },
+    "dataList[id=16].content": {
+      "pl": "Young-ji… czy ty naprawdę… zrobiłeś to tylko na Wieczór Romantechniki?",
+      "kr_sha256": "9f0abac9c684bab8ca354daed32378446bae98bf9120b17971c9ab895afa54a7",
+      "en_sha256": "fa9c535d8b0e30e628bcd1b1ca2e5cff12e22bd994c3f3d19de165473e4195d1"
+    },
+    "dataList[id=17].content": {
+      "pl": "Co masz na myśli?",
+      "kr_sha256": "ee52877154023efedb8b70e64de2aa451c9f074002ac6e7c5d095e7a9ada7885",
+      "en_sha256": "d8fbfa4b988ebdc8024ca5ff4162d137141d06edcb9fbffc1a39c96c3e2c8220"
+    },
+    "dataList[id=18].content": {
+      "pl": "Każdy po pracy we własnym fachu wykraja trochę czasu, robi coś z techniki dla przyjemności, a potem pokazujemy to sobie nawzajem i dzielimy się wrażeniami…",
+      "kr_sha256": "155abfb1ebee3a1babc1fd8e1bf0b6d312fb0652de5b691c2d05e39f5e22ade1",
+      "en_sha256": "e40faec9a7ad2eedd2463dc9fea0d2b5e20ac1811d6e2345bfe1d2de69b7e6f4"
+    },
+    "dataList[id=19].content": {
+      "pl": "Czy nie na tym polegał sens i cały romantyzm Wieczoru Romantechniki naszego Koła Dziewięciu?",
+      "kr_sha256": "08f43f8076c218acccb2236e3a8f2ac76fe3ae2f9f1296e1f48bcc7635c6efba",
+      "en_sha256": "1d88e73ac60b53e2df314e7c1fe5ab4c02b37b77019cbce24cb9fdb716ae0b7c"
+    },
+    "dataList[id=1].content": {
+      "pl": "chciałem wam pokazać coś ciekawego, co zrobiłem.",
+      "kr_sha256": "4d62505ea3f1e69018f74470918c8cff575601924484434271eb95173cd7c523",
+      "en_sha256": "221ce655454f5bbc600ca7088012b046db1e546832547eaada5fc51182652d44"
+    },
+    "dataList[id=20].content": {
+      "pl": "A ta technika… nie wygląda mi na coś zrobionego zwyczajnie dla przyjemności.",
+      "kr_sha256": "4914de06502ffc90866cab804ed6a8f9cb9998b3727c38b501344f7173ac1db6",
+      "en_sha256": "1b55338719bdf2057d1b0bdb9b42fb0ad01b5345c28f574c4f7850746cf11d44"
+    },
+    "dataList[id=21].content": {
+      "pl": "Czyżbyś ty… wciąż przez to, co się wtedy stało…",
+      "kr_sha256": "70a7740b78bd3c772c8ddc4fc52a021a63f3fd49b362f743f4c3905724b68bcc",
+      "en_sha256": "a4c20c9aa58a22a39d29ac389f49f8fb8e3728ada7569adecae447316bb754fb"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Więc tak… to widzisz, Dongbaek…",
+      "kr_sha256": "7f5f8800233cf3f01e7ee760a09a1a785178d1d315d3280884936ecbbb2870cf",
+      "en_sha256": "77184251dfa15a4382ab32c1e4099b717c9e6c9fa0124c8bde0d20fb1f06ae82"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ciekaw jestem też twojego zdania, Yi Sang.",
+      "kr_sha256": "a410a93400731fe10abf407cd469617486bfa08608ee9412ab6d4871775e866b",
+      "en_sha256": "11d765218e4d05037394ae902533c48a520870a8729687c49a2fd266890bd8ae"
+    },
+    "dataList[id=24].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=25].content": {
+      "pl": "Jak rzekł Dongrang, nie będzie przesadą nazwać to wielkim, pierwszym odkryciem.",
+      "kr_sha256": "f2702e955547b9717458ac476bd271d83fa8e021018efe93d4bf34443a21c72a",
+      "en_sha256": "6c6ef157594b351be92ce1bf3ecf86e29e6098b59607456b6415575f971a9b02"
+    },
+    "dataList[id=26].content": {
+      "pl": "Lecz…",
+      "kr_sha256": "74f171158588bd095db6cbe79af1b1ff1ae8cad2ab998d17e957c08719e0b53d",
+      "en_sha256": "24c45b9a8136d2019fb4ba548f28e6ef5719ea73a47d91e3243dad37144f1c75"
+    },
+    "dataList[id=27].content": {
+      "pl": "jeśli szybę pokryje szron…",
+      "kr_sha256": "356b594c61bbc1dfc2129a14995fb289ef6e9eb4a3f44dc037dc168c49317a0e",
+      "en_sha256": "88c1d45ab33767c4680aa516bb42b8b2b921eb2f670edd19f1cd758a5100294b"
+    },
+    "dataList[id=28].content": {
+      "pl": "to i odbity w niej przedmiot będzie równie zamglony.",
+      "kr_sha256": "22bb2252272b704cb78c3e7f2930f2f9d2f62e5fac8aadeb958c97118e45bb6a",
+      "en_sha256": "35f385c23ac547d40cbe70fcd589678b31e218162b44b910892bc430e52cb1ca"
+    },
+    "dataList[id=29].content": {
+      "pl": "Toteż ramy Szyby… trzeba by uczynić mocniejszymi i prostszymi.",
+      "kr_sha256": "ca65fb4a2bb798b19a2d49c4af973316fab500eb314bbb63e17c151fb747a643",
+      "en_sha256": "f41c7809d58e455f1bbebe4d407c9ff96552f7218872d37b52260d8f60c24f43"
+    },
+    "dataList[id=2].content": {
+      "pl": "Hm, hm…",
+      "kr_sha256": "b01613fc8c317de260562d461f849132e7aec7b20c607de9a620a462a0475181",
+      "en_sha256": "84046f1d2be4df1687746f93c3bba89939b34e1599b39765c9da07358c921f4f"
+    },
+    "dataList[id=30].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=31].content": {
+      "pl": "Yi Sang, ledwie raz na to spojrzałeś, a już przejrzałeś samą istotę rzeczy.",
+      "kr_sha256": "4442def058c2cf7fe172b6a4c1438e77814b162a023a1aa1254acff0064cdba3",
+      "en_sha256": "497a5d7b40f6478965dd3ec901d45dd41dcb261e579c0d03f82a24541f1ee630"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ale mnie… nic nie przychodzi do głowy, więc może zrobimy tak?",
+      "kr_sha256": "fca923aa739ad8d5bec84898465f28d286cb037abad3cc9fc35e1f1da0b4ef8f",
+      "en_sha256": "e1a198723a6e57db63fdaa99ce27e212ef27b8e86c8942ff496a98b5e2bf2e8f"
+    },
+    "dataList[id=33].content": {
+      "pl": "Yi Sang, spróbuj zbudować to na nowo, po swojemu.",
+      "kr_sha256": "9c45c9234795b326f7c6f46d44f9ece22664b29e93d53bf5a1342426a45b2a50",
+      "en_sha256": "070d268413dd9b4da1299d507b59731e6903c03a33733ecde3aa2b79b41930f0"
+    },
+    "dataList[id=34].content": {
+      "pl": "Po swojemu…",
+      "kr_sha256": "0dbfbb63503371402f05d5b1df226248d60da6d3b77e465fd76a7b1d1d74acae",
+      "en_sha256": "08e59ce42e90d7bc29496765a76bbf0736aafc4a70d39a5fa8bc150a8e992908"
+    },
+    "dataList[id=35].content": {
+      "pl": "Tak. Na następny Wieczór Romantechniki.",
+      "kr_sha256": "0964b25ecd7e4c5a394799373d7f5b66168b7ebfbad362215fa5162c94d63c30",
+      "en_sha256": "a80c77c1df6d4c77aec9dcbffef4d3af8dc63589108e741af6370f7638b0e69f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Czy to… nic, że ja… będę się zajmował techniką tak cenną jak Szyba?",
+      "kr_sha256": "54047638408ac18e1e632460e39f9542f54335c60718239b6a162ac61537e729",
+      "en_sha256": "ce6e766636e33969036e11fb42f5167c0e94b506d625c4fb639ecbab1cdcb9da"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nie o to chodzi. Proponuję ci to właśnie dlatego, że jest cenna.",
+      "kr_sha256": "2a53f54a1e398f61ac4d9509153cc17b7575bfefd5898ef11c7fd7c7dd2b49ff",
+      "en_sha256": "fc212629a24ca8b47a1a4499e40b05df64a4b6049c469f5576bc84cfda3afccc"
+    },
+    "dataList[id=3].content": {
+      "pl": "Young-ji… co to jest?",
+      "kr_sha256": "1d3195606d7d0a204f2ab13aa601232585e0f872550adf7ed7952d4f25647ec6",
+      "en_sha256": "d150e8e8b837946ff13d0ce2302b513794d0f54048fba0331ecb2bb2acd644e6"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czy nie za dużo jest na świecie rzeczy, które marnie przemijają?",
+      "kr_sha256": "884fb1d42fbf0b76c2a4fbc0b35762ba3eb9dfa93a21904bd29bf3b030075179",
+      "en_sha256": "47831e24191032fc6eca39709cae572640353774b2fc6b38a9affbe68792c606"
+    },
+    "dataList[id=6].content": {
+      "pl": "Motyl chciał tylko lekko wzlecieć, a za tę winę musi na zawsze rozstać się z życiem… Pomyślałem, że to zbyt smutne.",
+      "kr_sha256": "dfbf4694d93fdc5f06aa71cc0930d5ca2a693cf8276007d7772369ed924472eb",
+      "en_sha256": "61c4764fe51d1b07564c3b7aa5032f1ef267c24742075cc37d5998589dd5000d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czyżbyś… wskrzesił… coś martwego? Przecież taką technikę Głowa traktatowo uznała za Tabu…",
+      "kr_sha256": "ef68707ae3677a64a1583fa8e6007edf3598f0ac497afa9acb0bc52259cab955",
+      "en_sha256": "21978e86d9dd8295712d385442cdbb1cf7d8ab6460f66a43409aef6a414031b1"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie. Truchło pozostało martwe, ale coś je przesłoniło.",
+      "kr_sha256": "b908ab008ff9837843299c639117ca3a265bd1bb302c1443005c17115ba822a2",
+      "en_sha256": "61ae58f36206bbfaef5b6f6e6f196926e75326215d594c46ab2663c0b405ccfe"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tak, a ściśle mówiąc… to Szyba.",
+      "kr_sha256": "4ee1e51cd84ba889f19321ffb27227af5ca4b151d6c9b1be3ab94d87e08ca0d3",
+      "en_sha256": "c866441baefa7e9574e9ca4ea2708c12eadc20a3c7fea281167a697e21534430"
+    }
+  }
+}

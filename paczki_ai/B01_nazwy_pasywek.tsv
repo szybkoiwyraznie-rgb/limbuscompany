@@ -1,0 +1,1090 @@
+# B01 — nazwy i opisy pasywek (Passives_*), które fala 4 zostawiła po angielsku (E-091).
+# Kolumny: KR, EN, PL, źródło (glossary = glosariusz Tłumacza; krmap = istniejący PL dla tego KR; B01 = nowy przekład AI; „+popr” = poprawiony).
+# PL = EN → celowo 1:1 (nazwy obce: francuskie/hiszpańskie/włoskie/łacińskie/japońskie, placeholdery deweloperskie).
+# Znaki łamania wiersza zapisane jako \n. Stosuje: tools/korekta_ai.py mapa --mapa paczki_ai/B01_nazwy_pasywek.tsv
+매지컬 아르카나	Magical Arcana	Magical Arcana	glossary
+원죄적 원피수급	Reaping Raw Hide: Original Sin Style	Zbiór Surowej Skóry: W Stylu Grzechu Pierworodnego	krmap
+무두질된 죄수	Tanned Prisoner	Wygarbowany Więzień	krmap
+표류 관성	Inertia of Drifting	Bezwładność Dryfu	krmap
+시들지 않는 꽃	Unwithering Flower	Niewiędnący Kwiat	krmap+popr
+헤집어진 문신	Mutilated Tattoos	Okaleczone Tatuaże	krmap+popr
+단단함	Harden	Utwardzenie	krmap+popr
+녹색 점액	Green Slime	Zielony Śluz	krmap
+깊은 상실	Deep Bereavement	Głęboka Żałoba	krmap
+악에 받친	Spite-driven	Napędzany Złością	krmap+popr
+포식	Predation	Drapieżność	krmap
+찢긴 마음	Broken Heart	Złamane Serce	krmap
+오기	Vying Spirit	Zawziętość	krmap
+혈찬	Bloodfeast	Krwawa Uczta	glossary+popr
+굶주림과 노쇠	Starved and Withered	Wygłodniały i Zwiędnięty	krmap
+퍼레이드는 영원히 반복될거야	The Parade Repeats for Eternity	Parada Powtarza się Wiecznie	krmap
+하얀 달의 기사	The Knight of the White Moon	Rycerz Białego Księżyca	krmap
+한 방울의 양분	A Drop of Nourishment	Kropla Pożywienia	krmap
+닳아버린 마음	Ailing Heart	Zmęczone Serce	krmap
+피로 물든 손	Bloodied Hand	Zakrwawiona Dłoń	krmap
+늘어붙은 쇠말뚝	Grimy Iron Stake	Oblepiony Żelazny Pal	krmap
+황금가지의 강제 조율	The Golden Bough's Forced Arbitration	Przymusowy Arbitraż Złotej Gałęzi	krmap
+다시 도는 피의 충동	Returning Bloodlust	Powracający Popęd Krwi	krmap
+자로여	Heed me, Zilu	Usłuchaj, Zilu	krmap
+압도	Overwhelm	Przytłoczenie	krmap
+팔레르모 검술	Palermitan Style	Szkoła Palermo	krmap
+피가 흐르는 차원	Hemorrhaging Dimension	Krwawiący Wymiar	krmap
+독이 들끓는 차원	Poisonous Dimension	Wymiar Wrzącej Trucizny	krmap
+끊임없이 진동하는 차원	Tremoring Dimension	Nieustannie Wstrząsany Wymiar	krmap
+전류를 뿜어내는 차원	Electrifying Dimension	Wymiar Emitujący Prąd	krmap
+정신일도	Singular Focus of the Mind	Jedność Umysłu	krmap
+보호와 억제를 위한 갑주	Armor of Protection & Repression	Zbroja dla Ochrony i Tłumienia	krmap
+소중한 작품 파시아	Fascia, My Precious Artwork	Fascia, Moje Ukochane Dzieło	krmap
+불씨 지피기	Stoke the Flames	Rozdmuchanie Płomieni	krmap
+끈질긴 생명력	Undying Persistence	Nieustępliwa Wytrwałość	krmap+popr
+가속하는 미래	Accelerating Future	Przyspieszająca Przyszłość	krmap
+일생의 작품 티비아	Magnum Opus: Tibia	Magnum Opus: Kość Piszczelowa	krmap
+신체극복	Transcend the Corpus	Przekroczenie Ciała	krmap
+뛰어다니는 관객은 의자에 앉아 감상하시죠	Please, Do Stop Running and Be Seated	Prosimy, Przestańcie Biegać i Zasiądźcie na Fotelach	krmap
+신체파	Corporism	Szkoła Korporyzmu	krmap
+책임의 무게	Burden of Responsibility	Brzemię Odpowiedzialności	krmap
+취수야객	Night Drifter of the Drunken Palm	Pijanica Nocny Wędrowiec	krmap
+추쇄건[推刷巾]	Scouring Hunterband [推刷巾]	Taśma Zmiatającego Łowcy [推刷巾]	krmap
+오랏줄 걸기	Throwing the Ohra Bond	Zarzucenie Więzów Ohra	krmap+popr
+육참	Yield My Flesh	Poświęcić Ciało	krmap+popr
+경혈식 글레이브	Hardblood Glaive	Glewia z Twardej Krwi	krmap+popr
+끈질김	Tenacious	Wytrwałość	krmap
+신경 손상	Nervous Impairment	Uszkodzenie Nerwów	krmap
+시본	Seaborn	Zrodzony z Morza	krmap
+새벽녘의 해결사	The Fixer at the Crack of Dawn	Fikser o Świcie	krmap
+격정	Passion	Namiętność	krmap
+불굴	Unrelenting	Niezłomność	krmap
+쐐기식 창술	Wedge-style Spearmanship	Włócznia w Stylu Klina	krmap
+도시의 사냥꾼	Hunters of the City	Łowcy Miasta	krmap
+닳디 닳은 기사	Weathered Knight	Wysłużony Rycerz	krmap+popr
+썩어가는 피부	Rotting Skin	Gnijąca Skóra	krmap
+고통의 몸부림	Pained Writhing	Bolesne Wicie się	krmap+popr
+휘파람의 공포	Fearsome Whistles	Przerażające Gwizdy	krmap+popr
+공포를 이기는 용기	Courage to Triumph Fear	Odwaga Pokonująca Strach	krmap
+팽창하는 슬픔	Expanding Sorrow	Rozszerzający Smutek	krmap
+흐트러진 마음	Faltering Heart	Roztrzęsione Serce	krmap
+빛나는 허영	Radiant Vanity	Jaśniejąca Próżność	krmap
+공허한 영예	Empty Honor	Pusta Chwała	krmap
+맺힌 결실	Borne Fruition	Dojrzały Owoc	krmap
+미끼 요정	Fairy Lure	Wabik Wróżek	krmap
+빛나는 욕망	Radiant Desire	Jaśniejące Pożądanie	krmap
+광포한 굶주림	Ravening Hunger	Zarłaczny Głód	krmap
+신선도 유지	Keep It Fresh	Zachowanie Świeżości	krmap
+채워지지 않는 허기	Bottomless Hunger	Nienasycony Głód	krmap
+굶주림	Hunger	Głód	krmap
+순환하는 업보	Cyclical Karma	Krążąca Karma	krmap
+처단의 기쁨	Joy of Execution	Radość Egzekucji	krmap
+HP탄	HP Bullets	Pociski HP	glossary
+광란	Frenzy	Szał	krmap
+자가 충전	Self-charge	Samoładowanie	krmap
+과충전	Overcharge	Nadładowanie	krmap
+열등감	Inferiority Complex	Kompleks Niższości	krmap
+목화 심기	Gossypium Planting	Sadzenie Bawełny	krmap
+작고 뾰족한 못	Tiny and Sharp Nails	Małe i Ostre Gwoździe	krmap
+위압	Domineer	Przytłaczanie	krmap
+백화	Pallidification	Pobladnienie	krmap+popr
+정리	Organizing	Porządkowanie	krmap+popr
+쥐사냥	Rat Hunt	Polowanie na Szczury	krmap
+마님의 소리가...!	The Mistress's Voice...!	Głos Pani...!	krmap
+노쇠	Withered	Zwiędnięcie	krmap
+핏빛 가위날	Blood-tinged Scissorblades	Zakrwawione Ostrza Nożyc	krmap
+혈귀 사냥꾼	Bloodfiend Hunter	Łowca Krwiożerców	krmap+popr
+분홍 리본	Pink Ribbons	Różowe Wstążki	krmap+popr
+넘쳐흐르는 슬픔	Overflowing Sorrow	Rozlewający się Smutek	krmap
+도상구축	Schemacraft	Konstrukcja Schematów	krmap
+쪽지로 전해진 지령	Prescript Delivered on Paper Slips	Nakaz Przekazany na Karteczce	krmap+popr
+차오르는 영감	Welling Inspiration	Rosnąca Inspiracja	krmap
+취기	Intoxication	Pijaństwo	krmap
+숙취 해소	Hangover Cure	Lekarstwo na Kaca	krmap
+집념	Persistence	Upór	krmap
+자가충전	Self-charging	Samoładowanie	krmap
+차원 마검	Dimensional Demon Edge	Wymiarowe Ostrze Demonów	krmap+popr
+차원 굴절 칼날 - Type: Blade Mk7	Dimensional Refraction Edge - Type: Blade Mk7	Ostrze Załamujące Wymiary - Type: Blade Mk7	krmap+popr
+견뎌내기	Enduring Spirit	Wytrwałość	krmap
+rrR-#4 슈트 가압 가동	Activate rrR-#4 Suit Pressurization	Aktywuj Nadciśnienie Kostiumu rrR-#4	krmap
+풀 뜯을 준비	Raring to Graze	Gotów do Pasania	krmap
+뇌파집속	Brainwave Focus	Skupienie Fal Mózgowych	krmap
+차오르는 액체	Filling Fluid	Napływający Płyn	krmap+popr
+살수	Slayer	Salsu	glossary
+광염	Mad Flame	Obłędny Płomień	krmap
+정신력 회복 효율 +1, 정신력 감소 효율 -1	+1 [MentalSystemResultIncrease_Typo], -1 [MentalSystemResultDecrease_Typo]	+1 [MentalSystemResultIncrease_Typo], -1 [MentalSystemResultDecrease_Typo]	B01
+권태	Ennui	Ennui	B01
+단절	Severance	Odcięcie	B01
+돌하르방	Dol Hareubang	Dol Hareubang	B01
+레모라지 앵테른(l'hémorragie interne)	L'Hémorragie interne	L'Hémorragie interne	B01
+르 트루 드 비당주(le trou de vidange)	Le Trou de Vidange	Le Trou de Vidange	B01
+삼도[三途]	Sanzu [三途]	Sanzu [三途]	B01
+참선	Dhyāna	Dhyāna	B01
+농락	Jugar con Enemigos	Jugar con Enemigos	B01
+듀라한	Dullahan	Dullahan	B01
+듀엘로 디스페라토	Duello Disperato	Duello Disperato	B01
+라 무아송(la moisson)	La Moisson	La Moisson	B01
+라 주이상스 팔리크(la jouissance phallique)	La Jouissance phallique	La Jouissance phallique	B01
+레 푸부아르 드 라 비(les pouvoirs de la vie)	Les Pouvoirs de la vie	Les Pouvoirs de la vie	B01
+르쌍티망	Ressentiment	Resentyment	B01
+말레우스 프로미시오니스	Malleus Promissionis	Malleus Promissionis	B01
+선배	Seonbae	Seonbae	B01
+승부수	Gambit	Gambit	B01
+시노유미	Shi-no-Yumi	Shi-no-Yumi	B01
+유년기의 끝(la Fin de l'enfance)	La Fin de l'Enfance	La Fin de l'Enfance	B01
+유흥	Júbilo Hedonista	Júbilo Hedonista	B01
+잘근잘근 냠냠	Om Nom Nom	Mniam Mniam	B01
+재회[再会]	Saikai [再会]	Saikai [再会]	B01
+추노꾼	Ch'unokkun	Ch'unokkun	B01
+코이코이[こいこい]	Koi-Koi [こいこい]	Koi-Koi [こいこい]	B01
+팔레르모 스파다	La Spada di Palermo	La Spada di Palermo	B01
+혈갑	Armadura de Sangre	Armadura de Sangre	B01
+흑운도	Kokuuntō	Kokuuntō	B01
+나오면 안되는 텍스트	NOT FOR DISPLAY	NOT FOR DISPLAY	B01
+간절한 성과	Earnest Accomplishment	Szczere Osiągnięcie	B01
+강화 공장 가동	Upgrade Factory at Work	Fabryka Ulepszeń w Ruchu	B01
+결의	Determination	Determinacja	B01
+고양되는 내음이죠?	Stimulating Smell, Isn't It?	Pobudzający Zapach, Prawda?	B01
+고통을 받아들여야 해!	You Must Accept the Pain!	Musisz Przyjąć Ból!	B01
+광기에 찬 눈동자	Frantic Eyes	Obłąkane Oczy	B01
+껍데기 회복	Regenerating Shell	Regenerująca się Skorupa	B01
+꿈틀거리는 본능	Wriggling Instincts	Wijące się Instynkty	B01
+끓어오르는 피	Boiling Blood	Wrząca Krew	B01
+나오면 안되는 패시브1	NOT FOR DISPLAY1	NOT FOR DISPLAY1	B01
+나오면 안되는 패시브2	NOT FOR DISPLAY2	NOT FOR DISPLAY2	B01
+나오면 안됨	DON'T LET THE KIDS READ THIS	NIE DAWAĆ DZIECIOM DO CZYTANIA	B01+popr
+나오면 안됨	NOT FOR DISPLAY	NOT FOR DISPLAY	B01
+넘치는 희열	Overflowing Ecstasy	Przelewająca się Ekstaza	B01
+다해진 우산	Ragged Umbrella	Postrzępiony Parasol	B01
+당신은 강해져야합니다	You Must Become Strong	Musisz Stać się Silny	B01
+드러난 밑동	Exposed Base	Odsłonięta Podstawa	B01
+등돌림의 대가	Price of Neglect	Cena Zaniedbania	B01
+로보토미 E.G.O	Lobotomy E.G.O	E.G.O Lobotomy	B01
+마음의 벽	Walled Heart	Mur wokół Serca	B01
+마지막 발버둥	Last Struggle	Ostatnia Walka	B01
+만들어진 휴식	Manufactured Respite	Wytworzone Wytchnienie	B01
+만발	Into Full Bloom	W Pełnym Rozkwicie	B01
+맥동하는 팔	Pulsating Arms	Pulsujące Ramiona	B01
+무결한 육체	Flawless Flesh	Nieskazitelne Ciało	B01
+무력화	Taken by the Horns	Wzięty na Rogi	B01
+발견되는 취약점	Discovered Weakness	Odkryta Słabość	B01
+버려진 낡은 우산	Old and Abandoned	Stary i Porzucony	B01
+번개	Lightning	Błyskawica	B01
+보살핌	Care	Troska	B01
+부서지는 파편	Breaking Pieces	Rozpadające się Odłamki	B01
+부서진 수단	Broken Means	Złamane Środki	B01
+부서진 우산	Broken Umbrella	Złamany Parasol	B01
+비릿한 웃음	Bitter Smile	Gorzki Uśmiech	B01
+비효율적인 판단	Inefficient Judgement	Nieefektywna Ocena	B01
+사과의 황홀기	An Apple’s Twilight	Zmierzch Jabłka	B01
+살갗을 에는 두려움	Shuddering Terror	Przeszywająca Groza	B01
+식사 접대	Invitation to a Meal	Zaproszenie na Posiłek	B01
+여분의 미끼	Spare Lure	Zapasowa Przynęta	B01
+여왕 호위	The Queen's Defenders	Obrońcy Królowej	B01
+옭아매는 욕망	Ensnaring Desires	Oplatające Pragnienia	B01
+옮겨붙는 불씨	Spreading Ember	Rozprzestrzeniający się Żar	B01
+완전 무력화	Downed by the Horns	Powalony Rogami	B01
+움직이는 신경	Motioning Nerves	Poruszające się Nerwy	B01
+위태로운 마음	Perilous Heart	Niepewne Serce	B01
+위태로운 정신	Perilous Mind	Niepewny Umysł	B01
+이상을 항하여	Toward the Ideal	Ku Ideałowi	B01
+이어지는 취약점	Connected Weakness	Połączona Słabość	B01
+일렁이는 분노	Shimmering Rage	Migoczący Gniew	B01
+자기 구제	Self Salvation	Samozbawienie	B01
+자라나는 꽃	Growing Flower	Rosnący Kwiat	B01
+잘려나간 팔	Severed Arm	Odcięte Ramię	B01
+잠깐의 배부름	Momentary Satiation	Chwilowa Sytość	B01
+조각난 황금	Cracked Gold	Pęknięte Złoto	B01
+찢겨진 팔	Torn Arm	Rozdarte Ramię	B01
+처단의 환희	Bliss of Execution	Rozkosz Egzekucji	B01
+체력 소모	Exhausting Endeavor	Wyczerpujący Wysiłek	B01
+취기가 딸꾹!	Booze Makes You Hicc!	Od Gorzały Czkawka!	B01
+텅 빈 배	Empty Belly	Pusty Brzuch	B01
+파괴된 중추	Frail Core	Kruchy Rdzeń	B01
+팽창된 공격성	Amplified Aggression	Spotęgowana Agresja	B01
+피뢰침	Lightning Rod	Piorunochron	B01
+피어난 순수	Blooming Purity	Rozkwitła Czystość	B01
+피어남의 대가	Cost of Blooming	Cena Rozkwitu	B01
+허물 벗기	Molt	Linienie	B01
+허물어진 사과	Rotting Apple	Gnijące Jabłko	B01
+헤어나올 수 없는 슬픔	Inconsolable Sorrow	Nieukojony Smutek	B01
+훼손당한 팔	Damaged Arms	Uszkodzone Ramiona	B01
+흐드러지는 마음	Flowering Mind	Rozkwitający Umysł	B01
+흔들리는 욕망	Wavering Desires	Chwiejne Pragnienia	B01
+몸에 붙어있는 것들, 이 덜렁거리는 것들, 어디까지가 나인지 헤아리기 어려워한다.	What are these dangling, floppy things attached to my body? Are these a part of "me"? It's so difficult to tell.	Co to za dyndające, wiotkie rzeczy przyczepione do mojego ciała? Czy to część „mnie”? Tak trudno powiedzieć.	B01
+안내방송을 제대로 안 듣고 흘려버리는 고객들이 너무 많았어… 들어줘서 고마워…	Too many customers let the announcements go in one ear and out the other... Thank you for listening...	Tylu klientów puszczało komunikaty mimo uszu… Dziękuję, że słuchasz…	B01
+죽고 싶진 않다.	Not willing to die for this.	Nie chcę za to umierać.	B01
+감사	Gratitude	Wdzięczność	B01
+격차	Disparity	Dysproporcja	B01
+경계심 체크	Cautionary Inspection	Kontrola Ostrożności	B01
+고객 안내	Ushering Customers	Obsługa Klientów	B01
+귀를 막아도 보이는 클레임	Unending, Unavoidable Stream of Customer Complaints	Niekończący się, Nieunikniony Strumień Reklamacji Klientów	B01
+근섬유 데님	Myofiber Denim	Denim z Włókien Mięśniowych	B01
+끊어진 생명줄	Severed Lifecord	Przerwana Nić Życia	B01
+대사작용	Metabolic Action and Reaction	Przemiana Materii	B01
+도망가는 거예요!	Flit and flee, you hear?	Zmykaj i uciekaj, słyszysz?	B01
+되먹임	Feedback	Sprzężenie Zwrotne	B01
+들려… 또 다른 신의 목소리가…	I hear it... the Voice of another god...!	Słyszę… głos innego boga…!	B01
+르누아르 개버딘 원단	Le Noir: Gabardine Fabric	Le Noir: Tkanina Gabardynowa	B01
+르누아르 원단	Le Noir: Fabric	Le Noir: Tkanina	B01
+르루주 부티크 신상 룩북	Boutique du Rouge: New Arrivals Lookbook	Boutique du Rouge: Lookbook Nowości	B01
+르루주 자켓	Le Rouge: Jacket	Le Rouge: Żakiet	B01
+맛있는 거예요!!!	Yummies yummers, you hear?	Pyszności, pyszniutkie, słyszysz?	B01
+맛있는 요리 재료.	Flavorful Cooking Ingredient.	Smakowity Składnik Kulinarny.	B01
+미숙한 붉은 신	The Preterm Crimson God	Przedwcześnie Narodzony Szkarłatny Bóg	B01
+배고파…	Hungry...	Głodny…	B01
+보존	Preservation	Zachowanie	B01
+보존 전환 역설	Conservation-Conversion Paradox	Paradoks Zachowania i Przemiany	B01
+보존 전환 역설의 역설	Paradox of the Conservation-Conversion Paradox	Paradoks Paradoksu Zachowania i Przemiany	B01
+봉제시작	The Sewing Commences	Szycie się Zaczyna	B01
+생존본능	Survival Instinct	Instynkt Przetrwania	B01
+수셰프	Sous Chef	Sous-chef	B01
+연육작용	Enzymatic Tenderization	Enzymatyczne Zmiękczanie	B01
+요리를 잘한다는 거예요	I can cook up delicious dishes so good, you hear?	Umiem gotować takie pyszności, słyszysz?	B01
+요리욕구	Culinary Ambitions	Kulinarne Ambicje	B01
+응축의 발산	Unleash the Condensed	Uwolnienie Skondensowanego	B01
+장밋빛으로 맥동하는 근육	Roseate Pulsation of Musculature	Różana Pulsacja Mięśni	B01
+절박함	Desperation	Desperacja	B01
+정지를 위한 변화	Change for Inertness	Zmiana ku Bezwładowi	B01
+지성 없는 맥동	Mindless Pulsation	Bezmyślna Pulsacja	B01
+탈의실 속으로	Into the Changing Room	Do Przymierzalni	B01
+패닉사살	Expunge the Panicked	Eliminacja Spanikowanych	B01
+패치워크	Patchwork	Patchwork	B01
+폭력적인 탄생의 폭주	Rampage of a Violent, Traumatic Birth	Szał Gwałtownych, Traumatycznych Narodzin	B01
+핸드메이드	Handmade	Rękodzieło	B01
+언니가 천을 꿰매면, 동시에 내가 색을 입히는 거야.	You stitch the fabric, Big Sis. I'll dye with you.	Ty zszywasz tkaninę, Siostrzyczko. Ja ją farbuję.	B01
+언니는 10000 SPM까지 도달할 수 있어	Big Sis can reach 10,000 SPM.	Siostrzyczka potrafi dojść do 10 000 SPM.	B01
+검수 보존	Inspection Preservation	Zachowanie Kontroli Jakości	B01
+끊을 수 없는 가위질	Scissors That Do Not Rest	Nożyce, które nie Odpoczywają	B01
+네일드 스티치	Nailed Stitch	Ścieg Gwoździowy	B01
+따갑게 내리쬐는 햇살	Shower of Stinging Sunshine	Deszcz Kłującego Słońca	B01
+땀수조절장치 조정	Stitch Count Regulator Adjustment	Regulacja Regulatora Gęstości Ściegu	B01
+멎지 않는 곡성	Ceaseless Wailing	Nieustający Lament	B01
+보존	Conservation	Zachowanie	B01
+수선	Alteration	Przeróbka	B01
+아직 마르지 않은 물기	Lingering Dampness	Utrzymująca się Wilgoć	B01
+엉킨 검은실	Tangled Black Thread	Splątana Czarna Nić	B01
+옛 바다속으로	Into the Waters of Eld	W Wody Dawnych Dni	B01
+원단 밀도 격차	Fabric Density Disparity	Dysproporcja Gęstości Tkaniny	B01
+원죄가죽 태너리 풀 가동	Tannery of the Original Sin: Full Operation	Garbarnia Grzechu Pierworodnego: Pełne Obroty	B01
+입춘	Spring's Advent	Nadejście Wiosny	B01
+재단	Tailoring	Krawiectwo	B01
+재무두질 준비	Retanning Preparation	Przygotowanie do Ponownego Garbowania	B01
+전투 속행	The Battle Continues	Walka Trwa	B01
+진형 보존	Formation Conservation	Zachowanie Szyku	B01
+초고속 SPM	Ultra-High-Speed SPM	Ultraszybkie SPM	B01
+컬러 스티치	Color Stitch	Kolorowy Ścieg	B01
+태너리 규칙	Rules of the Tannery	Zasady Garbarni	B01
+품질 보존	Quality Preservation	Zachowanie Jakości	B01
+흙으로 빚어진 인형	A Doll Molded from Clay	Lalka Ulepiona z Gliny	B01
+흙으로부터	From the Earth	Z Ziemi	B01
+“그 정지와 변화의 표상은… 신의 권능일 터…!”	"That which betokeneth stillness and change... is reserved for none but God...!!"	„To, co wyobraża bezruch i przemianę… należy jeno do Boga…!!”	B01
+“매뉴얼에 따르면… 이럴 때는 전부 다시 조정해야 돼. 다 이미 규정된 사항이라고. 여기 매뉴얼에 적혀있는 것만 봐도… 아, 그쪽에선 볼 수가 없겠군.”	"According to the manual... when this happens, everything has to be readjusted. It's all been laid out in the regulations already. You can see it right here in the manual... ah. Right. You can't see this from where you are."	„Według instrukcji… w takiej sytuacji trzeba wszystko wyregulować od nowa. Wszystko jest już w przepisach. Widać to tutaj, w instrukcji… ach. No tak. Ze swojego miejsca tego nie zobaczysz.”	B01
+“시스템이 언제나 완벽할 순 없겠다만은, 이 정도의 버그가 생길 줄은 몰랐지. 쯧, 유지보수팀을 불러야겠군.”	"No system's glitch-free all the time, of course, but a bug this bad...? Tsk. Looks like I'll have to call maintenance."	„Żaden system nie działa zawsze bez zarzutu, jasne, ale tak poważny błąd…? Tsk. Chyba muszę wezwać serwis.”	B01
+“정말 ‘기도하기’라도 해야 하지 않겠어?”	“About time you started 'praying,' don't you think?”	„Nie sądzisz, że czas zacząć się »modlić«?”	B01
+기억 속 왈츠, 다시 경험하는 거야.	That waltz in your memory—let's re-experience it.	Ten walc z twoich wspomnień — przeżyjmy go znowu.	B01
+내게 알려줘… 데려가 줘…	Keep teaching me things... I wanna go with you...	Ucz mnie dalej… Chcę iść z tobą…	B01
+설계되지 않은 설계.	Undesigned design.	Niezaprojektowany projekt.	B01
+손… 아직 잡아줄 거야…?	Will you still... hold my hand?	Czy nadal… potrzymasz mnie za rękę?	B01
+어지럽지? 하지만 절정은 이 다음이야.	Feeling dizzy? But the climax comes next.	Kręci ci się w głowie? Ale kulminacja dopiero nadejdzie.	B01
+이것이 백화점의 설계도.	This is the department store's blueprint.	Oto projekt domu towarowego.	B01
+함께 경험했잖아.	It was a shared experience, wasn't it?	Przeżyliśmy to razem, prawda?	B01
+‘보존의 규율대로’	"As Ordained by the Rule of Conservation"	„Jak Nakazuje Zasada Zachowania”	B01
+‘심판의 날’	"Dies Irae"	„Dies Irae”	B01
+…불가능하다!	... Impossible!	…Niemożliwe!	B01
+고해 도구	Implements of Confession	Narzędzia Spowiedzi	B01
+그분 곁에서 식지 않는 맥동	Persistent Pulsation Beside The Cherished One	Nieustająca Pulsacja u Boku Ukochanej	B01
+난 말이야…	You know, I...	Wiesz, ja…	B01
+눈물은 천을 적시고	Tears shall soak the cloth	Łzy nasączą płótno	B01
+눈물은 천을 적시고, 천은 목을 조르며	Tears shall soak the cloth, cloth shall close about the throat...	Łzy nasączą płótno, płótno zaciśnie się na gardle…	B01
+눈물은 천을 적시고, 천은 목을 조르며… 말도 안 떠오르네.	Tears shall soak the cloth, cloth shall close about the throat... now I can't even remember what's next.	Łzy nasączą płótno, płótno zaciśnie się na gardle… nie pamiętam już, co dalej.	B01
+느린 목을 노리는 낫	The Sickle Seeks the Slow	Sierp Szuka Powolnych	B01
+다시 살아지는 육체	Body Forced to Live Again	Ciało Zmuszone do Ponownego Życia	B01
+답을 주어야 할 때	Time to Answer	Czas na Odpowiedź	B01
+땅에 눌어붙은 살점	Flesh Gummed to the Ground	Ciało Przywarte do Ziemi	B01
+라 노제(la nausée)	La Nausée	La Nausée	B01
+라 주이상스 오트르(la jouissance Autre)	La Jouissance Autre	La Jouissance Autre	B01
+랑페르 쎄 레조트르(L'enfer, c'est les autres)	L'enfer, c'est les autres	L'enfer, c'est les autres	B01
+렉스티미테(l'extimité)	L'Extimité	L'Extimité	B01
+르 무아(le moi)	Le Moi	Le Moi	B01
+르 브주앵(le besoin)	Le Besoin	Le Besoin	B01
+모베즈 푸아(mauvaise foi)	Mauvaise Foi	Mauvaise Foi	B01
+밀어내지도, 쥐어내지도 못한 손	The hand they could neither push away nor hold	Dłoń, której nie mogli ani odepchnąć, ani utrzymać	B01
+보존의 규율대로	As Ordained by the Rule of Conservation	Jak Nakazuje Zasada Zachowania	B01
+비울수록 채워지리라	Emptiness Begets Satiation	Pustka Rodzi Sytość	B01
+사르트르	Sartre	Sartre	B01
+살에 내리는 은총	Blessings Upon the Flesh	Błogosławieństwa dla Ciała	B01
+삶의 흔적	Traces of Life	Ślady Życia	B01
+시선: 시지프 백화점	Gaze: Grand Magasin Sisyphe	Spojrzenie: Grand Magasin Sisyphe	B01
+시지프 시스템 유지보수 툴	Sisyphe System Maintenance Tool	Narzędzie Serwisowe Systemu Sisyphe	B01
+신성형벌촛대	Hallowed Candles of Retribution	Uświęcone Świece Odwetu	B01
+신의 대리인	Vicarius Dei	Vicarius Dei	B01
+심판의 날	Dies Irae	Dies Irae	B01
+완벽 보존	Perfect Conservation	Doskonałe Zachowanie	B01
+왈츠의 경험. 기억해?	Remember the experience of the waltz?	Pamiętasz, jak przeżywaliśmy walca?	B01
+왈츠의 박자, 기억해?	Remember the rhythm of the waltz?	Pamiętasz rytm walca?	B01
+의상 설계도	Outfit Ensemble Blueprint	Projekt Kompletu Stroju	B01
+자, 이제 퇴근해 볼까	All right. Time to clock out.	No dobra. Czas kończyć zmianę.	B01
+자아 설계도	Blueprint of the Self	Projekt Jaźni	B01
+젠장, 그런 글리치는 어떻게 찾아낸 거야.	Goddammit. How did you manage to find a glitch like that?	Cholera. Jak udało ci się znaleźć taki błąd?	B01
+패턴: 시지프 백화점	Pattern: Grand Magasin Sisyphe	Wzór: Grand Magasin Sisyphe	B01
+푸부아르 드 라 비(Pouvoirs de la vie)	Pouvoirs de la vie	Pouvoirs de la vie	B01
+피어오르는 죄악	Sin Aflame	Płonący Grzech	B01
+형벌적 구속	Chastening Bonds	Karzące Więzy	B01
+가라앉는 어둠	Sinking Darkness	Pogrążająca Ciemność	B01
+냉혹한 결단	Coldhearted Decision	Bezduszna Decyzja	B01
+단단한 패각	Solid Shell	Twarda Muszla	B01
+모든 것을 밝히는 불빛	The All-Illuminating Light	Wszystko Oświetlające Światło	B01
+밀려난 어둠	Darkness Deterred	Odparta Ciemność	B01
+불굴의 작살잡이	The Indomitable Harpooneer	Niezłomny Harpunnik	B01
+새겨지는 증오와 미움	Engraved Hatred and Animosity	Wyryta Nienawiść i Wrogość	B01
+선장의 명령	Captain's Orders	Rozkazy Kapitana	B01
+숭고의 대가	Price of Nobility	Cena Szlachetności	B01
+스타벅의 두려움	Starbuck's Fears	Lęki Starbucka	B01
+에이해브	Ahab	Ahab	B01
+작살 꿰뚫기	Puncturing Harpoon	Przebijający Harpun	B01
+조각난 패각	Cracked Shell	Pęknięta Muszla	B01
+퀴케그의 참회	Queequeg's Atonement	Pokuta Queequega	B01
+탁류	Siltcurrent	Mętny Nurt	B01
+파괴된 표류물	Destroyed Flotsam	Zniszczone Szczątki	B01
+피어오르는 불씨	Burning Embers	Płonące Żarzewie	B01
+피쿼드 호의 선장	Captain of the Pequod	Kapitan Pequoda	B01
+핍의 죄와 결백	Pip's Sin and Innocence	Grzech i Niewinność Pipa	B01
+혼탁한 정신	Clouded Mind	Zmącony Umysł	B01
+확산하는 산소	Expanding Oxygen	Rozprzestrzeniający się Tlen	B01
+휩쓸려가는 표류물	Rolling Flotsam	Toczące się Szczątki	B01
+흐릿해진 명령	Muddled Orders	Zagmatwane Rozkazy	B01
+나오면 안되는 텍스트	NOTHING TO SEE HERE	NIC TU NIE MA	B01+popr
+끊임없는 열등감	Endless Insecurity	Nieustające Poczucie Niższości	B01
+내가 설 자리	A Place for Me	Moje Miejsce	B01
+뜻 모를 분노	Fathomless Wrath	Niezgłębiony Gniew	B01
+복수심	Heart of Vengeance	Serce Zemsty	B01
+자기 혐오	Self-loathing	Wstręt do Siebie	B01
+폭발하는 감정	Explosive Emotions	Wybuchowe Emocje	B01
+표식	Marked	Oznaczony	B01
+향해지는 분노	Directed Wrath	Ukierunkowany Gniew	B01
+기다린 순간	Long-awaited Moment	Długo Wyczekiwana Chwila	B01
+끝나지 않은 복수	Continuing Revenge	Trwająca Zemsta	B01
+뒤엉킨 사냥	Chaotic Hunt	Chaotyczne Łowy	B01
+또 다른 인격	A Distant Identity	Odległa Tożsamość	B01
+맺힌 원한	Amalgamated Resentment	Nagromadzona Uraza	B01
+모든 히스클리프를 위하여	For Every Heathcliff	Za Każdego Heathcliffa	B01
+번지는 감정	Spreading Emotions	Rozlewające się Emocje	B01
+복수의 시간	Moment of Vengeance	Chwila Zemsty	B01
+분노 폭발	Erupting Wrath	Wybuch Gniewu	B01
+불속지객	The Uninvited	Nieproszony Gość	B01
+불행을 끊는 손	Misery-severing Hand	Dłoń Odcinająca Niedolę	B01
+싸늘한 몸	Cold Body	Zimne Ciało	B01
+악몽	Nightmare	Koszmar	B01
+우위	Superiority	Przewaga	B01
+응접도 제 9식 결박	Receiving Arts 9: Binding	Sztuka Gościny 9: Pętanie	B01
+자루	Sack	Worek	B01
+적의	Antagonism	Wrogość	B01
+죄악 내성	Sin Nullification	Neutralizacja Grzechu	B01
+지옥의 사냥개	Infernal Hound	Piekielny Ogar	B01
+퇴각 불가	Cannot Retreat	Nie Można się Wycofać	B01
+파탄의 와일드헌트	Wild Hunt of Desolation	Dziki Gon Spustoszenia	B01
+포기한 인간성	Humanity Abandoned	Porzucone Człowieczeństwo	B01
+포박 해제	Release From Binds	Uwolnienie z Więzów	B01
+화염 전이	Proliferating Flame	Rozprzestrzeniający się Płomień	B01
+흔들리는 자아	A Shaky Ego	Chwiejne Ego	B01
+1:1 대결	Single Combat	Pojedynek Jeden na Jednego	B01
+경혈식 가위	Hardblood Scissor	Nożyce z Twardej Krwi	B01
+너부터 오려줄게!	I'll Cut You First!	Ciebie Wytnę Pierwszego!	B01
+느긋한 숨고르기	Leisurely Breathing	Niespieszny Oddech	B01
+아름답지 않은 건 필요없어!!	I Don't Need Ugly Things!!	Nie Potrzebuję Brzydkich Rzeczy!!	B01
+아직 끝나지 않았어	It's Not Over Yet	To Jeszcze Nie Koniec	B01
+여유로운 기회	Casual Opportunity	Dogodna Okazja	B01
+집중 공격	Focused Attack	Skupiony Atak	B01
+패닉 회복	Panic Recovery	Wyjście z Paniki	B01
+피... 피... 피...!	Blood... Blood... Blood...!	Krew... Krew... Krew...!	B01
+피를 머금은 가위	Bloodsteeped Scissors	Nasączone Krwią Nożyce	B01
+아슬아슬한 승부	A Close Match	Wyrównany Pojedynek	B01
+영원한 행복의 퍼레이드	Eternal Parade of Happiness	Wieczna Parada Szczęścia	B01
+이렇게 끝나서는 안 돼	This isn't how it ends	To Nie Może się Tak Skończyć	B01
+퍼레이드의 주인공	The Parade's Lady	Pani Parady	B01
+행복의 퍼레이드	Parade of Happiness	Parada Szczęścia	B01
+환상의 축제	Festival of Wonders	Festiwal Cudów	B01
+가시 채찍	Spiked Whip	Kolczasty Bicz	B01
+가족을 등진 이기적인 바램	A Selfish Wish at the Expense of the Family	Samolubne Życzenie Kosztem Rodziny	B01
+가족을 위하여…	For the Family...	Dla Rodziny…	B01
+경혈 쐐기 구속	Hardblood Wedge Gaol	Klinowe Więzienie z Twardej Krwi	B01
+고백성사	Sacramentum Paenitentiae	Sacramentum Paenitentiae	B01
+굳어버린 모든 피	Total Blood Coagulation	Całkowite Zakrzepnięcie Krwi	B01
+귀기울여 듣게되어버린 이야기와 두근거림	The Enthralling Tales, the Beating Passion	Porywające Opowieści, Bijące Serce	B01
+기억하기	To Remember	Pamiętać	B01
+깨져 흩날리는 경혈	Shattering, Scattering Hardblood	Rozpryskująca się Twarda Krew	B01
+꿈결	In Dreams	We Śnie	B01
+나도 모험을 해도 되는걸까	Can I go on an adventure, too?	Czy ja też mogę przeżyć przygodę?	B01
+낯선 만찬	An Unfamiliar Banquet	Obca Uczta	B01
+다시... 다시 도는거란다.	Here we go... another lap.	No to… kolejne okrążenie.	B01
+덩굴 얽힌 말	Bramble Steed	Rumak z Cierni	B01
+돈키호테식 경혈	Don Quixote Hardblood Arts	Sztuka Twardej Krwi Don Quixote	B01
+되새기는 의지	Reminders of Determination	Przypomnienie o Determinacji	B01
+모험은 여기서 끝이다.	The adventure ends here.	Przygoda kończy się tutaj.	B01
+미쳐터져버리고만 싶어요!	This Explosive Insanity!	Ten Wybuchowy Obłęd!	B01
+버려지고 곪은 라만차랜드	La Manchaland, Abandoned and Festering	La Manchaland, Porzucony i Gnijący	B01
+본체 체력 1 유지	Fix Core HP to 1	HP Rdzenia Ustalone na 1	B01
+사랑 베풀기	To Love	Kochać	B01
+사랑했던 이들	The Once-loved Ones	Ci, Których Niegdyś Kochano	B01
+서로 뒤엉키는 가시 덩굴	Interlocking Brambles	Splecione Ciernie	B01
+아프지 않기를	Please Don't be Sick	Oby Nic Cię nie Bolało	B01
+안에서부터 결정화 되어가는 피	Internal Blood Crystallization	Krystalizacja Krwi od Środka	B01
+영원히 도는 풍차,대관람차 그리고 우리	The Eternal Cycle of Windmills, Wheels, and Us	Wieczny Krąg Wiatraków, Kół i Nas	B01
+옭아매는 한 송이	A Single Strangling Flower	Jeden Duszący Kwiat	B01
+이 지긋지긋한 병에서 벗어날수 있다면	If we can be freed from this excruciating sickness	Gdybyśmy tylko mogli uwolnić się od tej męczącej choroby	B01
+좀 더 해보렴	Please, try again	Spróbuj jeszcze raz	B01
+종부성사	Unctio Extrema	Unctio Extrema	B01
+지나온 모험의 기억들	Memories of the Journeys Past	Wspomnienia Minionych Podróży	B01
+지정 보호	Designated Protection	Wyznaczona Ochrona	B01
+카르밀라	Carmilla	Carmilla	B01
+품어서는 안될 무책임했던 꿈이었던거야	I never should've dreamed this irresponsible dream	Nigdy nie powinnam była śnić tego nieodpowiedzialnego snu	B01
+하지만 어버이가 있고, 가족이 있고, 외면할 수 없는	But I have my Father and my Family whom I cannot abandon	Ale mam Ojca i Rodzinę, których nie mogę porzucić	B01
+헛되고 안일했던 꿈의 조각	Broken Fragment of a Futile, Naive Dream	Odłamek Daremnego, Naiwnego Snu	B01
+가늠하기	Estimation	Ocena	B01
+가치우의 시험	Jia Qiu's Test	Próba Jia Qiu	B01
+개화 E.G.O::이립	Effloresced E.G.O::Érlì	Rozkwitłe E.G.O::Érlì	B01
+겨우 이 정도야?	Is that all you've got?	To wszystko, na co cię stać?	B01
+고통 돌려주기	Returning the Pain	Oddanie Bólu	B01
+광폭	Rampage	Szał	B01
+그 길의 끝은 여기까지구나	This is where your path ends	Tu kończy się twoja droga	B01
+금강불괴	Jin Gang, Unbreakable Diamond	Jin Gang, Niezniszczalny Diament	B01
+기분 째지는데!	I'VE NEVER FELT BETTER!	JESZCZE NIGDY NIE CZUŁEM SIĘ LEPIEJ!	B01
+기습 실패	Failed Ambush	Nieudana Zasadzka	B01
+기합	Focus	Skupienie	B01
+깃털 파열상	Rupture by Feathers	Rozdarcie od Piór	B01
+나는 아직 듣지 못했다.	I still await your answer.	Wciąż czekam na twoją odpowiedź.	B01
+네 허접한 무기와는 차원이 다르지	Your shabby weapons are incomparable to mine	Twoja nędzna broń nie umywa się do mojej	B01
+다시 묻지	I will ask again	Zapytam jeszcze raz	B01
+불로불사의 환?	Bolus of... Immortality?	Pigułka… Nieśmiertelności?	B01
+사특한 기운	Wicked Energy	Nikczemna Energia	B01
+삭폄(削貶)	Deteriorate (削貶)	Degradacja (削貶)	B01
+신(心) 발산	Shin (心) Radiance	Promieniowanie Shin (心)	B01
+앞선 전투에서의 부상	Wounded	Ranny	B01
+윽… 이 놈의 문양이…!	Ugh... these damn engravings...!	Ugh… te przeklęte grawerunki…!	B01
+이 몸은 이제 시작이다!	MY REVENGEANCE HAS JUST BEGUN!	MOJA ZEMSTA DOPIERO SIĘ ZACZYNA!	B01
+인적 자원은 이렇게 응용하는 거다	That's how you use your human resources	Tak się wykorzystuje zasoby ludzkie	B01
+전격도 보호막 전개	Deploy Lightning Shield	Rozłożenie Tarczy Błyskawic	B01
+전투 종료	The Battle's End	Koniec Walki	B01
+젠장... 저 놈들을 처리해!	Dammit... Take them out!	Cholera… Załatwcie ich!	B01
+주군이시여	My Lord	Mój Panie	B01
+주살[물동(勿動)]	Deathrite [Halt (勿動)]	Obrzęd Śmierci [Halt (勿動)]	B01
+주살[철주(掣肘)]	Deathrite [Impede (掣肘)]	Obrzęd Śmierci [Impede (掣肘)]	B01
+주살승을 부리는 자	Master of the Deathrite Monks	Mistrz Mnichów Obrzędu Śmierci	B01
+증오심	Hate	Nienawiść	B01
+폄(貶)	Diminish (貶)	Pomniejszenie (貶)	B01
+풀려난 저주	Unleashed Curse	Uwolniona Klątwa	B01
+현가불철	Infinite Song of Erudition	Nieskończona Pieśń Erudycji	B01
+E.G.O 순간 감응도 최대화	E.G.O Temporary Max Attunement	Chwilowe Maksymalne Dostrojenie E.G.O	B01
+E.G.O 침식 - N사	E.G.O Corrosion - N Corp.	Korozja E.G.O - N Corp.	B01
+금옥기외 패서기중[金玉其外 敗絮其中]	Rot and Decay in the Husk of Gold and Jade [金玉其外 敗絮其中]	Zgnilizna i Rozkład w Łupinie ze Złota i Jadeitu [金玉其外 敗絮其中]	B01
+나만 노려봐서는 안 될 텐데	Better avert your gazes	Lepiej odwróćcie wzrok	B01
+놓쳤던 동생의 손	My Little Brother's Hand I Let Slip	Dłoń Młodszego Brata, Którą Wypuściłem	B01
+누가 어르신들의 수발을 들고 선황충님의 뜻을 홍원에 펼쳐주겠느냐!!!	Who shall serve the elders, who shall convey the revered Xianhuang Worm's will to Hongyuan then?!!!	Kto będzie służył starszym, kto przekaże Hongyuan wolę czcigodnego Robaka Xianhuang?!!!	B01
+모든 가주는 선황충님에게 몸을 내어드리고 그 뜻을 이어받아왔거늘	Every Family Hierarch has the duty to surrender their bodies to the Xianhuang Worm and his honored will	Każdy Hierarcha Rodu ma obowiązek oddać ciało Robakowi Xianhuang i jego czcigodnej woli	B01
+벗이여, 새로운 시대가 오고 있다네.	A new era is upon us, my dear fellow.	Nadchodzi nowa era, mój drogi.	B01
+보옥아 여기서 가주의 대가 끊기면 안된다…	Little Baoyu, the lineage of Family Hierarchs cannot end here...	Mały Baoyu, ród Hierarchów nie może skończyć się tutaj…	B01
+보옥의 소임	Duties of the Precious Jade	Obowiązki Drogocennego Jadeitu	B01
+부디 새로운 이상을 위해 헌신해주게.	Please, dedicate yourself for the new ideal.	Proszę, poświęć się nowemu ideałowi.	B01
+불로불사는 영원토록 이어지리	Let us be eternally free from aging and death	Bądźmy wiecznie wolni od starości i śmierci	B01
+불로불사의 지식	Knowledge of Immortality	Wiedza o Nieśmiertelności	B01
+선인이시여 봐주십시오!	Witness Me, O Revered Xianren!	Bądź Mi Świadkiem, O Czcigodny Xianren!	B01
+선황충이 임하지 않은 가주는 홍원을 위해 움직이지도 않을 터	A Family Hierarch without the revered Xianhuang Worm will never serve Hongyuan	Hierarcha Rodu bez czcigodnego Robaka Xianhuang nigdy nie będzie służył Hongyuan	B01
+소녀를 지켜봐주세요…!	Watch this little girl...!	Patrz na tę dziewczynkę…!	B01
+손아귀	Grasp	Uchwyt	B01
+예로부터 홍원은 선인들의 뜻에 따라 다뤄져왔다	Hongyuan has always been a putty in the hands of the revered Xianren	Hongyuan zawsze był plasteliną w rękach czcigodnych Xianren	B01
+지고한 불사의 선인이시여	O The Supreme Xianren of Immortality	O Najwyższy Xianrenie Nieśmiertelności	B01
+출가	Departure	Odejście	B01
+파사현정[破邪顯正]	Refute the Evil; Restore Justice [破邪顯正]	Odeprzeć Zło, Przywrócić Sprawiedliwość [破邪顯正]	B01
+홍원금단 - 전흑선환[全黑仙丸]	Forbidden Pill of Hongyuan - Completed Heixian Bolus [全黑仙丸]	Zakazana Pigułka Hongyuan - Ukończona Pigułka Heixian [全黑仙丸]	B01
+황금가지의 동화 - 부감응	Golden Bough Assimilation - Malattunement	Asymilacja Złotej Gałęzi - Złe Dostrojenie	B01
+황금가지의 동화- 뒤틀림	Golden Bough Assimilation - Distortion	Asymilacja Złotej Gałęzi - Zniekształcenie	B01
+흉탄 비용	The Cost of Fell Bullets	Koszt Złowieszczych Kul	B01
+부여받은 명령	Bestowed Mission	Powierzona Misja	B01
+작은 형님	The Big Brother	Starszy Brat	B01
+전투 부상	Wounded in Battle	Ranny w Walce	B01
+조금 더 퍼석해져버린 머리	Deeper in the World of Bristly	Głębiej w Świecie Szczeciny	B01
+산타타의 웃음	Santata's Guffaw	Rechot Santaty	B01
+선물을 담을 수 없어요!!	I CAN'T BAG THE GIFTS!!	NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!	B01
+전구 방전	Lights Out	Gaśnięcie Światełek	B01
+흩어지는 호흡	Scattering Breath	Rozproszony Oddech	B01
+공격성 강화 - 억지력 부분해제	Increased Aggression - Partial Deterrence Release	Wzmożona Agresja - Częściowe Zwolnienie Tłumienia	B01
+단 하나의 뿌리	One Sole Root	Jedyny Korzeń	B01
+듀엘로	Duello	Duello	B01
+매혹	Charmed	Oczarowanie	B01
+무언가 찾는 팔 - 억지력 부분해제	Searching Arm - Partial Deterrence Release	Szukające Ramię - Częściowe Zwolnienie Tłumienia	B01
+별의 이름을 받기 위한 수행	Training to Inherit the Name of a Star	Trening, by Odziedziczyć Imię Gwiazdy	B01
+사냥 표식	Hunter's Mark	Znak Łowcy	B01
+아이언메이든- 가시	Iron Maiden - Spikes	Żelazna Dziewica - Kolce	B01
+아이언메이든- 재세동	Iron Maiden - Defibrillation	Żelazna Dziewica - Defibrylacja	B01
+앞선 미끼	Leading Lure	Wiodąca Przynęta	B01
+은혜	Grace	Łaska	B01
+이미 재료로 사용된 육체	Corpus Spent as Material	Ciało Zużyte jako Materiał	B01
+정검[整劍]	The Orthodox Blade [整劍]	Prawowite Ostrze [整劍]	B01
+정념[靜念]	Tranquility [靜念]	Spokój [靜念]	B01
+팔레르모식 레이피어 / 절참도	Palermitan Rapier / The Cleaving Blade	Rapier Palermitański / Rozszczepiające Ostrze	B01
+하나만을 위해 만들어진 교본	A Textbook with a Singular Purpose	Podręcznik o Jedynym Celu	B01
+휘감는 뿌리	Entangling Roots	Oplatające Korzenie	B01
+흑단 여왕 - 억지력 부분해제	Ebony Queen - Partial Deterrence Release	Hebanowa Królowa - Częściowe Zwolnienie Tłumienia	B01
+‘…지긋지긋한 낙인과도 같은 검.’	'... I'm weary of this stigma of a blade.'	„…Mam dość tego ostrza, które jest jak piętno.”	B01
+‘적당히 겨뤄주마’	'I Shall Give You Some Quarter'	„Dam Ci Fory”	B01
+개화 E.G.O::대행	Effloresced E.G.O::Procuration	Rozkwitłe E.G.O::Pełnomocnictwo	B01
+끊겨버린 생명력	Terminated Persistence	Przerwana Wytrwałość	B01
+단말기로 전해진 지령	Prescript Delivered on a Device	Nakaz Dostarczony na Urządzenie	B01
+말살 태세	Annihilation Form	Forma Zagłady	B01
+불타는 날개 - 억지력 부분해제	Flaming Wings - Partial Deterrence Release	Płonące Skrzydła - Częściowe Zwolnienie Tłumienia	B01
+살아있는 신경 - 억지력 부분해제	Living Nerves - Partial Deterrence Release	Żywe Nerwy - Częściowe Zwolnienie Tłumienia	B01
+여러 시간에서 베여오는 잔상	Lacerating Afterimages from Myriad Moments	Tnące Powidoki z Niezliczonych Chwil	B01
+자원 보급	Supply Resources	Zaopatrzenie	B01
+잔상 반향	Afterimage Reverberation	Pogłos Powidoku	B01
+중첩된 잔상	Superposed Afterimage	Nałożony Powidok	B01
+지령의 뜻	Will of the Prescript	Wola Nakazu	B01
+지혜성도 발도	Unsheathing Dihui Star's Blade	Dobycie Ostrza Gwiazdy Dihui	B01
+해금	Unlock	Odblokowanie	B01
+가연성 소재	Flammable Material	Materiał Łatwopalny	B01
+갤러리에서는 갤러리만의 감상 규칙이 있는 법	Visitors Must Respect the Rules of the Gallery	Zwiedzający Muszą Przestrzegać Zasad Galerii	B01
+검지 아비 뤼엔	Rien, The Index Nursefather	Rien, Ojciec Zastępczy Wskaziciela	B01
+고된 전투	Grueling Battle	Wyczerpująca Walka	B01
+과부하	Overloaded	Przeciążenie	B01
+관찰	Observation	Obserwacja	B01
+딸램 교육	My Daughter's Education	Edukacja Mojej Córki	B01
+뜯겨진 포장지	The Unwrapped Present	Rozpakowany Prezent	B01
+루치오. 이 쓸모없는 것	Lucio, you useless little shit!	Lucio, ty bezużyteczny gnojku!	B01
+마에스트로님의 앞에서 작품으로 증명해 보이겠어	With this Artwork, I will Prove Myself before the Maestro	Tym Dziełem Udowodnię Swoją Wartość przed Maestro	B01
+마지막 전투	The Final Battle	Ostatnia Walka	B01
+만족스러운 예술	Artwork Pleasing to the Senses	Dzieło Miłe dla Zmysłów	B01
+몰입	Concentration	Koncentracja	B01
+무너져가는 자세	Crumbling Form	Chwiejąca się Postawa	B01
+미래 잔상	Afterimage of the Future	Powidok Przyszłości	B01
+보냐텔리 가문의 수치	The Shame of Famiglia Bognatelli	Wstyd Rodu Bognatelli	B01
+사냥 시간	Time to Hunt	Czas na Łowy	B01
+새벽에서 황혼까지	From Dawn till Dusk	Od Świtu do Zmierzchu	B01
+시공간 잔상 분열	Spacetime Afterimage Collapse	Rozpad Czasoprzestrzennego Powidoku	B01
+신(心) - 발렌치나	Shin (心) - Valencina	Shin (心) - Valencina	B01
+신체중심미술	Corpus-centric Art	Sztuka Skoncentrowana na Ciele	B01
+신탁 단말기 [카두세우스]	Oracle Device [Caduceus]	Terminal Wyroczni [Kaduceusz]	B01
+신탁 단말기 [카두세우스] - 완전 해금	Oracle Device [Caduceus] - Full Unlock	Terminal Wyroczni [Kaduceusz] - Pełne Odblokowanie	B01
+아비 뤼엔 [모조품]	Rien, the Father [Imitation]	Rien, Ojciec [Imitacja]	B01
+예술로부터의 생존	Escape from the Art	Ucieczka przed Sztuką	B01
+예지안	The Eye of Precognition	Oko Przewidywania	B01
+원한	Resentment	Uraza	B01
+원한 문신 [<s>큰 형님</s>]	Vengeance Tattoos [<s>Great Brother</s>]	Tatuaż urazy [<s>Wielki Brat</s>]	B01
+원한 문신 최고 출력… 레바테인 봉인 해제다!	Vengeance Tattoos Max Output... Unseal Lævateinn!	Tatuaż urazy na Maksimum… Odpieczętować Lævateinn!	B01
+이렇게 하면 되는거죠 아빠!	Am I doing this right, Papa?!	Dobrze to robię, Tatusiu?!	B01
+재료 수확	Ingredient Harvest	Zbiór Składników	B01
+재료가 된 육체의 맥동	The Pulse and Beat of Corpus-turned-Ingredient	Puls i Bicie Ciała Zamienionego w Składnik	B01
+재료는 언제나 현장에서 수급하고 가공하는 것이 미학	The Aesthetics of Harvesting and Trimming the Ingredient On-site	Estetyka Pozyskiwania i Obróbki Składnika na Miejscu	B01
+재료선정	Ingredient Selection	Wybór Składnika	B01
+저거... 욜라 위험해보이는데?	Whoa... That looks mad dangerous!	Łoo… To wygląda na mega niebezpieczne!	B01
+제 모든 신체 요소는 이미 티비아에	All of My Corpus has been Given to Tibia	Całe Moje Ciało Oddałem Tibii	B01
+제자의 전시를 잠시 감상해 볼까요	Allow Me to Briefly Enjoy My Pupil's Exhibition	Pozwólcie, że Chwilę Podziwiam Wystawę Mojej Uczennicy	B01
+좋은 소재는 좋은 육체로부터	Healthy Corpus Leads to Healthy Ingredient	Zdrowe Ciało to Zdrowy Składnik	B01
+중지는 반드시 갚는 거라 했어	I'm pretty sure the Middle never forgets	Środkowy Palec nigdy nie zapomina, jestem pewien	B01
+중지식 문신	The Middle Styled Tattoos	Tatuaże w Stylu Środkowego Palca	B01
+지령 수행	Undertake Prescript	Wykonanie Nakazu	B01
+천살성상[天殺星傷]	Tiansha Star's Bladewound [天殺星傷]	Rana Ostrza Gwiazdy Tiansha [天殺星傷]	B01
+칭찬은 키라도 춤추게 한다	Praise is the Wind in Her Sail	Pochwała Dodaje Jej Skrzydeł	B01
+필사의 분전	Desperate Struggle	Rozpaczliwa Walka	B01
+황제의 군세	The Emperor's Legion	Legion Imperatora	B01
+황제의 망토	The Emperor's Mantle	Płaszcz Imperatora	B01
+황제의 백성	The Emperor's Subjects	Poddani Imperatora	B01
+황제의 진노	The Emperor's Wrath	Gniew Imperatora	B01
+황제의 피	The Emperor's Blood	Krew Imperatora	B01
+감히 이곳이 어디라고…!	Intrepid trespasser...!	Zuchwały intruzie…!	B01
+공포정치	Rule by Fear	Rządy Strachu	B01
+그 더러운 비늘 하나 남지 않도록…	I'll scrape every filthy scale off your skin...	Zedrę ci z ciała każdą plugawą łuskę…	B01
+그간의 피해	Damage Taken	Otrzymane Obrażenia	B01
+대련 종료	Sparring Complete	Sparing Zakończony	B01
+만취 수행	Plastered Training	Trening po Pijaku	B01
+비틀린 의지	Twisted Determination	Wypaczona Determinacja	B01
+술과 함께라면 아무것도 두려울 것이 없지	I've got nothing to fear with a bottle of wine by my side	Z butelką wina u boku niczego się nie boję	B01
+재밌을 것 같지 않나?	It's going to be so much fun, hmm?	Będzie świetna zabawa, hmm?	B01
+전 흑수 - 오 필두	Former Heishou - Wu Adept	Była Heishou - Adeptka Wu	B01
+조금 내려놓은 짐	Slightly Relieved Burdens	Nieco Lżejsze Brzemię	B01
+짓밟아서… 으깨드리겠습니다	I will trample... and crush you to mulch	Zdepczę… i zmiażdżę cię na miazgę	B01
+혈적성하(血滴成河)	River of Blooddrops (血滴成河)	Rzeka Kropli Krwi (血滴成河)	B01
+혼비중천(魂飛中天)	Soul Lost in Daylight (魂飛中天)	Dusza Zagubiona w Biały Dzień (魂飛中天)	B01
+회로 반전	Reversed Circuitry	Odwrócone Obwody	B01
+견고한 못질	Firm Nailing	Mocne Przybicie	B01
+기억에서 기록으로	From Memory to Record	Od Wspomnienia do Zapisu	B01
+명령 수행	Undertake Orders	Wykonanie Rozkazów	B01
+정렬된 정보	Arranged Information	Uporządkowane Informacje	B01
+흔적 추적	Tracking Traces	Tropienie Śladów	B01
+누전	Power Leakage	Upływ Prądu	B01
+어린 권속	A Young Kindred	Młody Pokrewny	B01
+억센 흡혈	Rough Bloodsucking	Brutalne Wysysanie Krwi	B01
+왕자의 발악	The Prince's Frenzy	Szał Księcia	B01
+제 7의 권속	The Seventh Kindred	Siódmy Pokrewny	B01
+터진 피주머니	Burst Bloodbag	Pęknięty Worek Krwi	B01
+피가 떨어져서는 안 돼	Must Retain Blood	Nie Wolno Tracić Krwi	B01
+피를 뇌로 보내기	Blood to Brain	Krew do Mózgu	B01
+피의 갈증	Thirst for Blood	Pragnienie Krwi	B01
+혈액 경화	Blood Coagulation	Twardnienie Krwi	B01
+흡혈	Bloodsucking	Wysysanie Krwi	B01
+라만차랜드의 악몽	Nightmare of La Manchaland	Koszmar La Manchaland	B01
+머금은 피	Stored Blood	Zgromadzona Krew	B01
+의체 모델 - L37	Prosthesis Model - L37	Model Protezy - L37	B01
+혈식 - 경화	Sanguivore - Coagulation	Krwiożerczość - Twardnienie	B01
+꼬미 때려도 사탕 안나와	Kkomi's not a Piñata	Kkomi to nie Piñata	B01
+나는 아직 듣지 못했다.	I am yet to hear your answer.	Wciąż nie usłyszałem twojej odpowiedzi.	B01
+대결	Dueling	Pojedynek	B01
+더는 못 먹어	I'm Stuffed	Już Nie Mogę	B01
+부릉부릉. 화났어	Vroom-vroom. Angry now	Brum-brum. Zła jestem	B01
+사탕 있어?	Got Candy?	Masz Cukierka?	B01
+아이언메이든 - 재세동	Iron Maiden - Defibrillation	Żelazna Dziewica - Defibrylacja	B01
+위신 유지	Authority Unbroken	Niezachwiany Autorytet	B01
+강해진 닭	Powerful Poussin	Potężny Kurczak	B01
+걸어다니는 봉이닭	Bongy Chicken Struts	Bongy Kroczy Dumnie	B01
+돌아오는 과거	Returning Past	Powracająca Przeszłość	B01
+메트로놈	Metronome	Metronom	B01
+별의 축제 개막	Let the Star Festival Fall	Niech Rozpocznie się Festiwal Gwiazd	B01
+불의 축제 개막	Let the Fire Festival Ignite	Niech Rozpali się Festiwal Ognia	B01
+새어나오는 증기	Leaking Steam	Ulatniająca się Para	B01
+소실된 과거	Misplaced Past	Zagubiona Przeszłość	B01
+열기	Frenzy	Szał	B01
+우상 숭배	Idolatry	Bałwochwalstwo	B01
+우울해진 닭	Gloomy Gallus	Przygnębiony Kurczak	B01
+찢어진 피주머니	Ruptured Blood Sac	Rozerwany Worek Krwi	B01
+찰박거림	Splash Around	Pluskanie	B01
+찰박찰박찰박	SplishSplashSplish	Plum-Plusk-Plum	B01
+취약해진 닭	Fragile Fowl	Kruchy Kurczak	B01
+파괴된 배연 기관	Broken Exhaust Port	Zepsuty Wylot Spalin	B01
+피의 축제 개막	Let the Blood Festival Flow	Niech Popłynie Festiwal Krwi	B01
+피주머니	Blood Sac	Worek Krwi	B01
+행복해진 닭	Vigorous Volaille	Wigorny Kurczak	B01
+힘이 쑥쑥 봉이닭	Bongy Chicken Beefs Up	Bongy Nabiera Krzepy	B01
+격랑의 포효	Roar of the Rogue Waves	Ryk Wzburzonych Fal	B01
+고투	Struggle	Zmaganie	B01
+기사의 망념	The Knight's Delusion	Urojenie Rycerza	B01
+내려다보는 창생	Overlook of All-life	Spojrzenie na Wszelkie Życie	B01
+동족 회유	Coaxing Kins	Kuszenie Pobratymców	B01
+동포의 부름	Call of the Bloodkin	Wezwanie Krewniaków	B01
+명흔 낙원	Nethersea Brand Utopia	Utopia Piętna Morza Otchłani	B01
+세포막	Cell Membrane	Błona Komórkowa	B01
+운명의 총아	Fate's Favored Child	Ulubione Dziecko Losu	B01
+주광성 행렬	Phototaxic Procession	Fototaktyczny Pochód	B01
+질주하는 로시난테	Galloping Rocinante	Galopujący Rocinante	B01
+책임 자아	Ego of Responsibility	Ego Odpowiedzialności	B01
+파도를 향한 분노	Rage Against the Waves	Gniew na Fale	B01
+파도의 대적자	Adversary of the Tides	Przeciwnik Pływów	B01
+표류하는 선의	Adrift Compassion	Dryfujące Współczucie	B01
+가속 재생 수복	Accelerated Regeneration	Przyspieszona Regeneracja	B01
+공평한 지출	Equal Expense	Równy Wydatek	B01
+구제한 시간	Rescued Time	Ocalony Czas	B01
+모두의 시간	Everyone's Time	Czas Wszystkich	B01
+시간 공동체를 위해	For the Time Community	Dla Wspólnoty Czasu	B01
+저 놈 시간부터 가져가!	Take Theirs First!	Najpierw Weź Ich Czas!	B01
+남겨진 시간	Remaining Time	Pozostały Czas	B01
+시간 초가속	Time Hyperacceleration	Hiperprzyspieszenie Czasu	B01
+정각	'O Clock	Pełna Godzina	B01
+야수파 - 마스크 드 루 : 일깨워지는 야성	Le Fauvisme - Masque de Loup : Résurgence de la Sauvagerie	Le Fauvisme - Masque de Loup : Résurgence de la Sauvagerie	B01
+야수파 - 물감 주입 극한치	Le Fauvisme - Maximum Paint Tolerance Dose	Le Fauvisme - Maksymalna Tolerowana Dawka Farby	B01
+야수파 - 야성적인 색채	Le Fauvisme - Couleurs Sauvages	Le Fauvisme - Couleurs Sauvages	B01
+약지 야수파 도슨트	The Ring's Docent of Fauvism	Przewodnik Fowizmu Serdecznego Palca	B01
+약지 야수파 도슨트 루포	Rufo, a Docent of The Ring's School of Fauvism	Rufo, Przewodnik Szkoły Fowizmu Serdecznego Palca	B01
+예술의 흔적	Remnant of Art	Pozostałość Sztuki	B01
+인생이 담긴 야수탈	Casque de Fauve - Empreinte Vitale	Casque de Fauve - Empreinte Vitale	B01
+지도 편달	Mentorship	Mentorstwo	B01
+강렬한 색채 부여	Inflict Palette Vibrante	Nakłada Palette Vibrante	B01
+고독한 해결사	The Lone Fixer	Samotny Fikser	B01
+불안정 개화 E.G.O::밀랍날개	Volatile Effloresced E.G.O::Waxen Pinion	Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło	B01
+불안정한 자아의 껍질	Unstable Shell of Ego	Niestabilna Skorupa Ego	B01
+쐐기 박기	Wedge Drive	Wbicie Klina	B01
+쐐기 원호	Assistance of the Wedge	Wsparcie Klina	B01
+정해진 결말	The Conclusion Prewritten	Z Góry Zapisane Zakończenie	B01
+BLACK 피해	BLACK Damage	Obrażenia BLACK	B01
+붕괴 임박	Imminent Decay	Bliski Rozpad	B01
+이해의 과실	Fruit of Understanding	Owoc Zrozumienia	B01
+침식	Corrosion	Korozja	B01
+팔 부위 패시브	Passive for the Arm Part	Pasywka Części Ramienia	B01
+나눠가지는 슬픔	Shared Sorrow	Dzielony Smutek	B01
+볼품없는 긍지	Hollow Pride	Pusta Duma	B01
+잊혀진 기사의 검	Sword of a Forgotten Knight	Miecz Zapomnianego Rycerza	B01
+절망을 찌르는 검	Despair-piercing Sword	Miecz Przebijający Rozpacz	B01
+칼 끝이 향하는 건 보호해 주지 못한 모든 이들	The Sword Points Toward Those Who Could Not be Protected	Ostrze Wskazuje Wszystkich, Których Nie Zdołano Ochronić	B01
+하나 남은 정의	One Last Justice	Ostatnia Sprawiedliwość	B01
+휴식	Respite	Wytchnienie	B01
+흐르는 무력한 눈물	River of Helpless Tears	Rzeka Bezsilnych Łez	B01
+맛의 비밀	The Secret of Taste	Sekret Smaku	B01
+방황하는 시련	Wandering Ordeal	Wędrująca Próba	B01
+식품 생산	Food Production	Produkcja Żywności	B01
+이어지는 시련	Lasting Ordeal	Trwająca Próba	B01
+입맛 저격	Tailored for the Palate	Skrojone pod Podniebienie	B01
+취약한 오렌지 버블	Fragile Orange Bubble	Krucha Pomarańczowa Bańka	B01
+다 함께 요리를 만들어요	Let's All Cook Together!	Gotujmy Wszyscy Razem!	B01
+뽕.황의 위엄	Dignity of the B.E.	Godność W.K.	B01
+삐져나온닭	Bulging Chicken	Wybrzuszony Kurczak	B01
+아이들을 위해서였어요	It was All... for the Kids.	To Wszystko… dla Dzieci.	B01
+입에 직접 쑤셔 넣어 주겠어!	I'll Just Have to Force-feed You!	Po Prostu Nakarmię Cię na Siłę!	B01
+칼춤	Blade Dance	Taniec Ostrzy	B01
+거대한 위용	Looming Presence	Górująca Obecność	B01
+게판	A Crab-eat-crab World	Świat, w Którym Krab Zjada Kraba	B01
+긴급 영양 보급	Emergency Nutrient Supply	Awaryjna Dostawa Składników Odżywczych	B01
+탈취한 파열성 소라	Stolen Rupturing Shell	Skradziona Rozrywająca Muszla	B01
+흉포한 산성 갑각	Ferocious Acidic Crust	Zaciekły Kwasowy Pancerz	B01
+나오면 안되는 텍스트	NOT FOR SEEING OR LOOKING AT	NIE DO OGLĄDANIA ANI PATRZENIA	B01+popr
+나오면 안되는 텍스트	SEE OF NO TEXT HERE\nHEAR OF NO TEXT HERE\nSPEAK OF NO TEXT HERE	NIE WIDZĘ TU TEKSTU\nNIE SŁYSZĘ TU TEKSTU\nNIE MÓWIĘ TU TEKSTU	B01+popr
+HP 앰플 주입	HP Ampule Injection	Wstrzyknięcie Ampułki HP	B01
+과부하	Overload	Przeciążenie	B01
+과부하 HP탄	Overloaded HP Bullet	Przeciążony Pocisk HP	B01
+나오면 안되는 텍스트	ANIKSHANA	ANIKSHANA	B01
+나오면 안되는 텍스트	THREE WISE TEXTS	TRZY MĄDRE TEKSTY	B01+popr
+마을 견학 캠페인 시작	Initiating Town Tour	Rozpoczęcie Wycieczki po Mieście	B01
+무아	Anatman	Anatman	B01
+변	Nirmāna	Nirmāna	B01
+수복	Bhaishajya	Bhaishajya	B01
+우울한 소리	Gloomy Noises	Przygnębiające Dźwięki	B01
+짓물린 취약점	Septic Weakness	Ropiejąca Słabość	B01
+파손 감지!	Damage Detected!	Wykryto Uszkodzenie!	B01
+푸른 진액	Blue Resin	Niebieska Żywica	B01
+고귀한 희생있도다	Noble be Thy Sacrifice	Szlachetna Jest Twa Ofiara	B01
+두드릴지라	Thou Shalt Hammer	Będziesz Kuł	B01
+파티 타임	Hora de Fiesta	Hora de Fiesta	B01
+겹쳐지는 과거	Overlapping Past	Nakładająca się Przeszłość	B01
+남색 장미 3	Azure Rose 3	Lazurowa Róża 3	B01
+남색 장미 5	Azure Rose 5	Lazurowa Róża 5	B01
+노란 장미 2	Yellow Rose 2	Żółta Róża 2	B01
+노란 장미 4	Yellow Rose 4	Żółta Róża 4	B01
+보란 장미 3	Purple Rose 3	Purpurowa Róża 3	B01
+보란 장미 5	Purple Rose 5	Purpurowa Róża 5	B01
+불안	Anxiety	Niepokój	B01
+비난	Outlash	Potępienie	B01
+세포 분열	Mitosis	Mitoza	B01
+시간 역행 반동	Time Reversion Retroaction	Reakcja Cofnięcia Czasu	B01
+시기	Jealousness	Zazdrość	B01
+우월함	Superiority	Wyższość	B01
+일방적 욕망	One-sided Desire	Jednostronne Pragnienie	B01
+초록 장미 2	Green Rose 2	Zielona Róża 2	B01
+초록 장미 4	Green Rose 4	Zielona Róża 4	B01
+파란 장미 3	Blue Rose 3	Niebieska Róża 3	B01
+파란 장미 5	Blue Rose 5	Niebieska Róża 5	B01
+허영된 마음	Vain Heart	Próżne Serce	B01
+황금 시간	Golden Time	Złoty Czas	B01
+경멸과 시선	Contempt and Gaze	Pogarda i Spojrzenie	B01
+구출	Rescue	Ratunek	B01
+꿰뚫린 시선	Penetrated Gaze	Przeszyte Spojrzenie	B01
+덧붙여진 경멸	Compounded Contempt	Spotęgowana Pogarda	B01
+손아귀 분쇄	Crushing Grasp	Miażdżący Uchwyt	B01
+얽혀오는 뿌리	Binding Roots	Pętające Korzenie	B01
+연결된 고통	Connected Hurt	Połączony Ból	B01
+피를 머금을	To be Drenched in Blood	By Nasiąknąć Krwią	B01
+나오면 안되는 텍스트	LOOK AWAY!	NIE PATRZ!	B01+popr
+과전류	Overcurrent	Przetężenie	B01
+끊어지는 붕대	Snapping Bandages	Pękające Bandaże	B01
+낯설지 않은 플러그	A Familiar Connector	Znajome Złącze	B01
+당신도 불청객의 식구군요?	You Must Be the Interloper's Family?	Ty Pewnie z Rodziny Intruza?	B01
+따라오는 눈길	Peering Gaze	Śledzące Spojrzenie	B01
+발전기	Generator	Generator	B01
+벗어나고 싶은	Want to be Free	Chcę Być Wolny	B01
+불청객 사냥	Interloper Hunt	Polowanie na Intruza	B01
+불청객 쫓기	Throwing Out the Interloper	Wyrzucenie Intruza	B01
+안전 제일 플러그	Safety Plug	Bezpieczna Wtyczka	B01
+연회의 끝	Closing of the Banquet	Koniec Uczty	B01
+연회의 서막	Prelude of the Banquet	Preludium Uczty	B01
+갈망	Yearning	Tęsknota	B01
+과녁 소환	Summon Targets	Przyzwanie Celów	B01
+굴절률 증가	Increased Refraction Rate	Wzrost Współczynnika Załamania	B01
+끊어지는 고통	Excruciating Suffering	Rozdzierające Cierpienie	B01
+끝없는 갈망	Endless Yearning	Bezkresna Tęsknota	B01
+끝없는 갈증	Endless Thirst	Bezkresne Pragnienie	B01
+날카로운 가시	Sharp Thorn	Ostry Cierń	B01
+내가 아니야	Not Me	To Nie Ja	B01
+늑골 재생	Ribcage Regeneration	Regeneracja Klatki Piersiowej	B01
+늑골 파괴	Shattered Ribcage	Strzaskana Klatka Piersiowa	B01
+산소 공급	Oxygen Supply	Dopływ Tlenu	B01
+산소 포화 상태	Oxygen-saturated	Nasycenie Tlenem	B01
+선수필승	First Strike Wins	Pierwszy Cios Wygrywa	B01
+잔혹한 혈향	Bloodthirsty Stench	Krwiożerczy Odór	B01
+절규 소리	Anguished Screaming	Krzyk Udręki	B01
+지정 사살	Designated Execution	Wyznaczona Egzekucja	B01
+탐닉하는 꽃잎	Indulgent Petals	Rozpustne Płatki	B01
+후유증	After Effect	Skutek Uboczny	B01
+퇴각 불가능	Cannot Retreat	Nie Można się Wycofać	B01
+고고한 정기	Lofty Energy	Wzniosła Energia	B01
+과거 - 분절 [分節]	The Past - Segmentation [分節]	Przeszłość - Segmentacja [分節]	B01
+과거 - 연기 [緣起]	The Past - Origination [緣起]	Przeszłość - Współzależne Powstawanie [緣起]	B01
+과거 [過去]	Past [過去]	Przeszłość [過去]	B01
+끝나버린 놀이	No More Playtime	Koniec Zabawy	B01
+나생의 시간	Moment of Entangled Lives	Chwila Splecionych Żywotów	B01
+놀아줄래? 놀아줄래? 놀아줄래?	Will You Play? Will You Play? Will You Play?	Pobawisz się? Pobawisz się? Pobawisz się?	B01
+단조의 세월	Time of Forging	Czas Kucia	B01
+더럽혀진 몸	Tarnished Body	Splamione Ciało	B01
+매화만개[梅花滿開]	Erumpent Flower-burying Efflorescence [梅花滿開]	Wybuchowy Rozkwit Grzebiących Kwiatów Śliwy [梅花滿開]	B01
+물귀원주[物歸原主]	Return to Origin [物歸原主]	Powrót do Źródła [物歸原主]	B01
+미래 - 분절 [分節]	The Future - Segmentation [分節]	Przyszłość - Segmentacja [分節]	B01
+미래 - 연기 [緣起]	The Future - Origination [緣起]	Przyszłość - Współzależne Powstawanie [緣起]	B01
+미래 [未來]	Future [未來]	Przyszłość [未來]	B01
+부서진 비늘	Broken Scale	Złamana Łuska	B01
+삼세인과 [三世因果]	Causality that Threads the Past, the Present, and the Future [三世因果]	Przyczynowość Łącząca Przeszłość, Teraźniejszość i Przyszłość [三世因果]	B01
+술래잡기 시작이야	Let's Play Tag! Here I Go!	Bawmy się w Berka! Gonię!	B01
+애착 인형	Attachment Plushie	Ukochany Pluszak	B01
+억겁의 산화	Erosion of Kalpas	Erozja Kalp	B01
+오를 수 없는 하늘	The Unreachable Heavens	Nieosiągalne Niebiosa	B01
+용맥[龍脈]	Dragon's Vein [龍脈]	Smocza Żyła [龍脈]	B01
+용의 비늘	Dragon's Scale	Smocza Łuska	B01
+우화 - 금생	Eclosion - Life That Is	Wyklucie - Życie Obecne	B01
+우화 - 내생	Eclosion - Life That Will Be	Wyklucie - Życie Przyszłe	B01
+우화 - 전생	Eclosion - Life That Was	Wyklucie - Życie Minione	B01
+일첨지명[一櫼之命]	Life Hanging on a Wedge [一櫼之命]	Życie Zawieszone na Klinie [一櫼之命]	B01
+진노[震怒]	Thundering Wrath [震怒]	Grzmiący Gniew [震怒]	B01
+찰나의 일순	Kṣaṇa of Circumvolution	Kṣaṇa Obrotu	B01
+태동	Quickening of the Unborn	Pierwsze Ruchy Nienarodzonego	B01
+파괴된 머리	Broken Skull	Strzaskana Czaszka	B01
+현재 - 분절 [分節]	The Present - Segmentation [分節]	Teraźniejszość - Segmentacja [分節]	B01
+현재 - 연기 [緣起]	The Present - Origination [緣起]	Teraźniejszość - Współzależne Powstawanie [緣起]	B01
+현재 [現在]	Present [現在]	Teraźniejszość [現在]	B01
+회광반조[回光返照]	One Last Radiance [回光返照]	Ostatni Blask [回光返照]	B01
+흘러나오는 용맥	The Dragon's Bleeding Vein	Krwawiąca Smocza Żyła	B01
+파상흡환	Bursting Strike, Breathing Siphon	Rozrywający Cios, Wysysający Oddech	B01
+파초환단	Ba Jiao Banana Bolus	Bananowa Pigułka Ba Jiao	B01
+금강환단	Jin Gang Bolus	Pigułka Jin Gang	B01
+내면의 자신	The Inner Self	Wewnętrzna Jaźń	B01
+도신	God of Gamblers	Bóg Hazardzistów	B01
+무감정대응	Apathetic Response	Apatyczna Reakcja	B01
+살아남는 법	How to Survive	Jak Przetrwać	B01
+상대를 달래주는 마음	The Reassuring Heart	Kojące Serce	B01
+알아가는 지식	Widening Knowledge	Poszerzana Wiedza	B01
+전쟁을 대비하는 법	How to Prepare for War	Jak Przygotować się do Wojny	B01
+짝꿍이자 라이벌	My Bestie and a Rival	Moja Najlepsza Przyjaciółka i Rywalka	B01
+천애검	The Tianya Sword	Miecz Tianya	B01
+포로 고문 기술	POW Torture Technique	Technika Torturowania Jeńców	B01
+가죽 봉제 못	Leather-sewing Nail	Gwóźdź do Szycia Skóry	B01
+도움의 손길	A Helping Hand	Pomocna Dłoń	B01
+라 팽 드 랑팡스(La Fin de l'enfance)	La Fin de l'Enfance	La Fin de l'Enfance	B01
+르 비스쾨아브젝트(le Visqueux-Abject)	Le Visqueux-Abject	Le Visqueux-Abject	B01
+맥동하는 본성	Pulsating Nature	Pulsująca Natura	B01
+어린 붉은 신	The Nascent Crimson God	Rodzący się Szkarłatny Bóg	B01
+여정	The Adventure	Przygoda	B01
+운명 이탈	Fate Lost	Utracony Los	B01
+주체되지 않는 몸	Body Out of Control	Ciało Poza Kontrolą	B01
+가척	Paired Assault	Podwójny Atak	B01
+부자	Aiding Stab	Wspierające Pchnięcie	B01
+흡조	Siphoning Fulfillment	Wysysające Spełnienie	B01
+궁니르	Gungnir	Gungnir	B01
+E.G.O 공명도 증가	E.G.O Resonance Boost	Wzrost Rezonansu E.G.O	B01
+개화 E.G.O::라바크롬 상귀니스	Effloresced E.G.O::Lavacrum Sanguinis	Rozkwitłe E.G.O::Lavacrum Sanguinis	B01
+검은 숲에서 길을 잃었을 때 함부로 빛을 따라가지는 말아야 한다는 건가	Don't Blindly Follow the Light when Lost in the Black Forest	Nie Podążaj Ślepo za Światłem, Gdy Zgubisz się w Czarnym Lesie	B01
+공수특전단 - 아브락사스의 전차	Special Airborne Operations Force - Abraxas Chariot	Specjalne Siły Powietrznodesantowe - Rydwan Abraxasa	B01
+깊은 사색	Deep Contemplation	Głęboka Kontemplacja	B01
+내면에 귀를 기울이고 그 소리의 표상을 붙잡는다면…	Lend My Ear to the Inner Self, Hold onto the Representation of its Voice...	Nadstawić Ucha Wewnętrznej Jaźni, Uchwycić Wyobrażenie jej Głosu…	B01
+뒤틀림 탐정 사무소의 말벌	The Wasp of the Distortion Detective Office	Osa z Biura Detektywistycznego Zniekształceń	B01
+무아몽중 [無我夢中]	Wading Through a Dream, the Self Nowhere to be Found [無我夢中]	Brnąc przez Sen, Nigdzie nie Znajdując Siebie [無我夢中]	B01
+불에 뛰어드는 나방과 같이	Like a Moth to a Flame	Jak Ćma do Płomienia	B01
+붉은 점	Crimson Point	Szkarłatny Punkt	B01
+아비규환 [阿鼻叫喚]	Like the Naraka of Avīci and Raurava [阿鼻叫喚]	Jak Piekła Avīci i Raurava [阿鼻叫喚]	B01
+역시 본사 E.G.O의 감응도에 따른 침식도는 만만치 않네	Can't Underestimate the HQ's E.G.O Attunement and its Corrosion	Nie Można Lekceważyć Dostrojenia E.G.O Centrali i jego Korozji	B01
+연기 버티기	Withstand the Smoke	Przetrwać Dym	B01
+의체 해체	Dismantle Prosthesis	Demontaż Protezy	B01
+이 눈으로 검은 숲 전체를 지켜봐 왔다는군	Its Eyes Have Watched Over the Entire Black Forest	Jego Oczy Strzegły Całego Czarnego Lasu	B01
+지리멸렬 [支離滅裂]	Severed and Torn until Even the Form is Undone [支離滅裂]	Rozerwane i Rozdarte, aż Rozpadnie się Nawet Forma [支離滅裂]	B01
+차원가방 [에즈라]	Dimensional Bag [Ezra]	Torba Wymiarowa [Ezra]	B01
+최후의 수단	The Last Resort	Ostateczność	B01
+탐정..! 아니.. 팀장님 저희만 믿으세요!	Detecti—I mean, Team Leader! We've Got Your Back!	Detekty— znaczy, Szefowo Zespołu! Możesz na Nas Liczyć!	B01
+할버드와 바스타드 소드	Halberd and Bastard Sword	Halabarda i Miecz Półtoraręczny	B01
+도망자	Fugitive	Zbieg	B01
+쾌검	Swiftblade	Szybkie Ostrze	B01
+나도… 결국 다른 사람들이랑 똑같았던거야?	In the end, I'm... just like the others?	Więc koniec końców… jestem taka jak inni?	B01
+모두들, 너무 고마워!	Thanks so much, everyone!	Wielkie dzięki, wszyscy!	B01
+사랑과 정의의 이름으로~ 지금 이 곳에 등장!	In the name of Love and Justice~ Here comes Magical Girl!	W imię Miłości i Sprawiedliwości~ Oto nadchodzi Magiczna Dziewczyna!	B01
+사랑과 정의의 힘	Power of Love and Justice	Moc Miłości i Sprawiedliwości	B01
+강화 육체	Augmented Body	Wzmocnione Ciało	B01
+공격 기능 과열	Overheating Attack Function	Przegrzanie Funkcji Ataku	B01
+공포 장치	Terror Device	Urządzenie Grozy	B01
+기계 정신	Mechanical Mentality	Mechaniczna Mentalność	B01
+긴급 앰플 과부하	Emergency Ampule Overdose	Przedawkowanie Awaryjnej Ampułki	B01
+날카로운 칼	Sharp Edge	Ostra Krawędź	B01
+단단한 외피	Solid Exterior	Twarda Powłoka	B01
+마지막인건가요	Guess I'm the Last	Chyba Zostałem Ostatni	B01
+벌레 육체	Verminous Body	Robacze Ciało	B01
+부상당한 강화 육체	Injured Augmentation	Ranne Wzmocnione Ciało	B01
+사기 하락	Weak Morale	Słabe Morale	B01
+스패너 가동	Spanner Up	Klucz w Ruch	B01
+아그들아!	Not Me Boys!	Nie Ja, Chłopaki!	B01
+어쩔 수 없네요	I've Got No Choice	Nie Mam Wyboru	B01
+얽혀오는 저주 부적	Entangling Curse Talisman	Oplatający Talizman Klątwy	B01
+영양분 보충	Nutritive Reinforcements	Wzmocnienie Odżywcze	B01
+옭아매인 저주 부적	Strangling Curse Talisman	Duszący Talizman Klątwy	B01
+응징	Retribution	Odwet	B01
+장미스패너 공방 대표	Rosespanner Workshop Rep	Szef Warsztatu Rosespanner	B01
+정신 파동	Mind Wave	Fala Umysłu	B01
+쥐는 자의 망치	Hammer of the One Who Grips	Młot Tej, Która Ściska	B01
+증식하는 저주 부적	Multiplying Curse Talisman	Mnożący się Talizman Klątwy	B01
+침식된 강화 육체	Corroded Augmentation	Skorodowane Wzmocnione Ciało	B01
+침식하는 저주 부적	Encroaching Curse Talisman	Wdzierający się Talizman Klątwy	B01
+큰형님	Big Boss	Wielki Szef	B01
+파손 기능 손상	Damageable Disuniter	Uszkadzalny Rozłącznik	B01
+파손 기능 완전 손상	Breakable Disuniter	Łamliwy Rozłącznik	B01
+파손 주의	Caution: Delicate	Uwaga: Delikatne	B01
+파티 종료	Se Acabó la Fiesta	Se Acabó la Fiesta	B01
+흔들림 기능 손상	Damageable Thumper	Uszkadzalny Tłuczek	B01
+흔들림 기능 완전 손상	Breakable Thumper	Łamliwy Tłuczek	B01
+흔들림 주의	Caution: Unsteady	Uwaga: Niestabilne	B01
+더 나답게… 옷만으로 표현되지 않는 진짜 나의 모습을…!	So that I can be myself... My true self, expressed beyond what mere clothes can express!	Żebym mogła być sobą… Moje prawdziwe ja, wyrażone ponad to, co mogą wyrazić same ubrania!	B01
+이번에는 어떤 코어가 트렌드인 거야?!	So, what's the core trend this season? Tell me before everyone else gets one!	No to jaki jest trend sezonu? Powiedz, zanim wszyscy go dorwą!	B01
+재봉 땀수가 중요해 땀수	Ends per inch, picks per inch, stitch per inch. Important!	Nitki na cal, wątki na cal, ściegi na cal. To ważne!	B01
+내 병은 안전해	Phew, my bottle's safe	Uff, moja butelka jest cała	B01
+디깅	Digging	Kopanie	B01
+바느질	Sewing	Szycie	B01
+병을 채워야 해	I must fill the bottle	Muszę napełnić butelkę	B01
+유리병은 조심해서 다뤄야하는데…!	Glass bottles need to be handled carefully...!	Ze szklanymi butelkami trzeba ostrożnie…!	B01
+지키기 위한 발악	Clinging to What Little Remains	Kurczowe Trzymanie się Resztek	B01
+트렌드 기다림	Awaiting Seasonal Trend	Oczekiwanie na Trend Sezonu	B01
+거기 따끔하지 않아?	Ain't That a Prick?	Nie Kłuje?	B01
+고래와의 연결	Cetacean Strand	Więź z Wielorybem	B01
+동전의 양면	Two Sides Of a Coin	Dwie Strony Monety	B01
+뭣들 하는 거야?	What Are You Doing?!	Co Wy Wyprawiacie?!	B01
+여유로운 호흡	Easy Breathing	Swobodny Oddech	B01
+연결된 아픔	Connected Pain	Połączony Ból	B01
+잠깐… 다가오지마!	No... Get Away From Me!	Nie… Odejdź ode Mnie!	B01
+최전선으로!!	To the Front Lines!!	Na Linię Frontu!!	B01
+환호하라!	Huzzah, Men!	Hurra, Ludzie!	B01
+덮쳐오는 부정	Crashing Filth	Napierający Brud	B01
+배로 갚기	Multifold Retribution	Wielokrotny Odwet	B01
+붕괴한 무기	Disintegrating Inorganic Material	Rozpadający się Materiał Nieorganiczny	B01
+사소한 원한	Little Vengeance	Mała Zemsta	B01
+쌓여가는 유기	Cumulating Organic Material	Gromadzący się Materiał Organiczny	B01
+얽혀있는 유기	Intertwined Organic Material	Spleciony Materiał Organiczny	B01
+유기적인 경화	Organic Hardening	Organiczne Twardnienie	B01
+유기적인 호흡	Organic Breathing	Organiczny Oddech	B01
+응어리 치유	Healing Resentment	Leczenie Urazy	B01
+퍼석해져버린 머리	In the World of Bristly	W Świecie Szczeciny	B01
+퍼져가는 불결	Spreading Flames	Rozprzestrzeniający się Plugawy Ogień	B01
+헤쳐진 무기	Scattered Inorganic Material	Rozrzucony Materiał Nieorganiczny	B01
+형용할 수 없는 형체	Ineffable Shape	Niewysłowiony Kształt	B01
+덮쳐오는 백화	Crashing Pallidification	Napierające Pobladnienie	B01
+선장님의 명령	Captain's Orders	Rozkazy Kapitana	B01
+억제된 백화	Suppressed Pallidification	Stłumione Pobladnienie	B01
+너로...구	It's... you...	To… ty…	B01
+독 안에 든 쥐	Dead End	Ślepy Zaułek	B01
+마님, 보고 계신가요?!	Will You Witness Me, Mistress?!	Czy Pani Na Mnie Patrzy?!	B01
+무례한 것!	Insolent Fool!	Bezczelny Głupiec!	B01
+정돈	Cleaning	Sprzątanie	B01
+제대로 치워주지...	I'll Clean You Up...	Posprzątam Cię…	B01
+죄송합니다...마님!	Apologies... Mistress!	Przepraszam… Pani!	B01
+최선을... 다하겠습니다	I Will... Do My Best	Zrobię… Co w Mojej Mocy	B01
+가시 배트	Spiked Bat	Kolczasta Pałka	B01
+느슨한 이행	Lenient Rule Fulfillment	Pobłażliwe Wypełnianie Zasad	B01
+데드레빗츠 보스?	Dead Rabbits Boss?	Szef Dead Rabbits?	B01
+본연의 멋	Natural Style	Naturalny Styl	B01
+쓸모 없는 것들...	Useless Fools...	Bezużyteczni Głupcy…	B01
+예술의 한 점	A Single Point of Art	Jeden Punkt Sztuki	B01
+육체 시술 - 육체 증폭	Body Augment - Phys. Boost	Zabieg na Ciele - Wzmocnienie Fizyczne	B01
+육체 시술 - 쿨다운	Body Augment - Cooldown	Zabieg na Ciele - Schłodzenie	B01
+이럴리가 없어	This Can't Be	To Niemożliwe	B01
+이번에는 이겼다...!	This Time, I Win...!	Tym Razem Wygram…!	B01
+전력 보강	Reinforcements	Posiłki	B01
+혈점	Bloody Point	Krwawy Punkt	B01
+혈점묘화	Sanguine Pointillism	Krwawy Puentylizm	B01
+...감	...rity	…ość	B01
+...몰이	...erding	…anie	B01
+...식	...ked	…ny	B01
+가...	oice...!	ło…!	B01
+것...	ool...	łup…	B01
+기...리	Opp... tta	Prz… …nik	B01
+다...	ies...	…ty…	B01
+뚜...	Tou...	Do…	B01
+위…	Threa...	Zagr…	B01
+육체...증폭	Bod... ...st	Wzm… …nie	B01
+정...	Hou...	Ogi…	B01
+포...	Pred...	Dra…	B01
+향...	Dir...	Kie…	B01
+과격한 사냥법	Aggressive Hunting Techniques	Agresywne Techniki Łowieckie	B01
+대 혈귀전용 망치	Anti-Bloodfiend Hammer	Młot na Krwiożerców	B01
+무시무시함	Big & Scary	Wielki i Straszny	B01
+비열함	Bullies	Łobuzy	B01
+사람까지 잡아먹는 곰	The Man-eating Bear	Niedźwiedź Ludojad	B01
+시시하지 않은 전투	An Encounter of Moderate Difficulty	Starcie o Umiarkowanej Trudności	B01
+악의 무리	The Wicked Caitiffs	Nikczemne Łotry	B01
+약자 표식	Weakling Mark	Znak Słabeusza	B01
+지혈제	Styptics	Środki Hamujące Krwawienie	B01
+피주머니	Bloodbag	Worek Krwi	B01
+어설픈 흡혈	Clumsy Bloodsucking	Niezdarne Wysysanie Krwi	B01
+축제 분위기	Festive Mood	Świąteczny Nastrój	B01
+축제 소리	Festive Sounds	Świąteczne Dźwięki	B01
+기본기 다지기	Remember the Basics	Pamiętaj o Podstawach	B01
+단지에 깃든 저주	Jar-haunting Curse	Klątwa Nawiedzająca Dzban	B01
+또렷해지는 목표	Focusing on Target	Skupienie na Celu	B01
+뚜렷해지는 목표	Honing in on Target	Namierzanie Celu	B01
+목표 - 가보옥	Target - Jia Baoyu	Cel - Jia Baoyu	B01
+성장하는 훈련용 인형	Upgradable Training Dummy	Ulepszalny Manekin Treningowy	B01
+수월한 임무	Easy Money	Łatwy Zarobek	B01
+엇나간 저주	Off-mark Curse	Chybiona Klątwa	B01
+이런 이런… 딸꾹 이러면 안되겠지	Well, well... Hic. This won't do	No, no… Hik. Tak nie może być	B01
+임무 수행	Mission Progress	Postęp Misji	B01
+주귀 단지	Cursed Spirit Jar	Dzban Przeklętego Ducha	B01
+확고해진 목표	Clear Target	Wyraźny Cel	B01
+훈련용 인형	Training Dummy	Manekin Treningowy	B01
+가주 후보 견제	Rival Candidate	Rywalizujący Kandydat	B01
+뛰어난 부적술사	Skilled Talisman Sorcerer	Biegły Czarownik Talizmanów	B01
+부적술사	Talisman Sorcerer	Czarownik Talizmanów	B01
+불길함 전이	Proliferating Misfortune	Rozprzestrzeniające się Nieszczęście	B01
+사(史)제 충전 회로	Shi(史) Family Charge Circuitry	Obwody Ładowania Rodu Shi (史)	B01
+실험 목표 - 만발	Experiment Goal - Blossom	Cel Eksperymentu - Rozkwit	B01
+실험 목표 - 발아	Experiment Goal - Germination	Cel Eksperymentu - Kiełkowanie	B01
+실험 목표 - 생장	Experiment Goal - Maturation	Cel Eksperymentu - Dojrzewanie	B01
+심한 과부하	Severe Overload	Poważne Przeciążenie	B01
+충전 회로 발동	Charge Circuitry Activation	Aktywacja Obwodów Ładowania	B01
+흡혼요법	Soul Siphon Technique	Technika Wysysania Dusz	B01
+규율 집행 - 아랫턱 부수기	Esecuzione della Regola - Crush the Lower Jaw	Esecuzione della Regola - Zmiażdżenie Żuchwy	B01
+규율 집행 - 준비 단계	Esecuzione della Regola - Preparation Stage	Esecuzione della Regola - Etap Przygotowań	B01
+네잎클로버	Four-leaf Clover	Czterolistna Koniczyna	B01
+맛있는 살점	Tasty Flesh	Smakowite Mięso	B01
+어긋난 규율	Regola Infranta	Regola Infranta	B01
+내 몫이움	Mine-omes	Mojeee-ee	B01
+싱싱한 인간이움	Fresh Human-omes!	Świeży Człowieeek!	B01
+뼈대에 묶인 매듭	Bonebound Knot	Węzeł Przywiązany do Kości	B01
+약지 아비의 작품	The Ring Nursefather's Artwork	Dzieło Ojca Zastępczego Serdecznego Palca	B01
+각오	Determination	Determinacja	B01
+기회가 보인다	I Spy an Opportunity	Widzę Okazję	B01
+기회는 지금	Now's Our Chance	Teraz Nasza Szansa	B01
+내면에 귀를 기울인다면…	If I lend my ear to the inner self...	Jeśli nadstawię ucha wewnętrznej jaźni…	B01
+사극독(蛇極毒)	Snake Deathvenom	Śmiertelny Jad Węża	B01
+사독(蛇毒)	Snake Venom	Jad Węża	B01
+수업의 성과	Fruits of Education	Owoce Nauki	B01
+약점이 보인다	I See Your Weakness	Widzę Twoją Słabość	B01
+마지막 숨	The Last Breath	Ostatni Oddech	B01
+살수본위	Bearing of a Salsu	Postawa Salsu	B01
+함께 쉬었던 숨	A Breath Taken Together	Oddech Wzięty Razem	B01
+긴급 앰플 투약	Emergency Ampule Administration	Podanie Awaryjnej Ampułki	B01
+탱고 양념장	Tango Marinade	Marynata Tango	B01
+회복 앰플 주입	Healing Ampule Injection	Wstrzyknięcie Ampułki Leczącej	B01
+흘러오는 우울	Floods of Sorrow	Fale Smutku	B01
+도포된 검	Dipped Blade	Zanurzone Ostrze	B01
+명령 대기	Standby	W Gotowości	B01
+생존 반사	Survival Reflexes	Odruchy Przetrwania	B01
+심층 인지	In-depth Cognition	Dogłębne Poznanie	B01
+심해 숭배	Abyssal Worship	Kult Otchłani	B01
+심해의 공포	Abyssal Horror	Groza Otchłani	B01
+잔해 제거	Debris Removal	Usuwanie Gruzu	B01
+주의 분산	Diversion	Odwrócenie Uwagi	B01
+참전	Combat-Ready	Gotowy do Walki	B01
+확산 본능	Propagatory Instinct	Instynkt Rozprzestrzeniania	B01
+반짝	Sparkle	Błysk	B01
+발도술[쿠로쿠모]	Battōjutsu [Kurokumo]	Battōjutsu [Kurokumo]	B01
+모두의 성과	Collective Achievement	Wspólne Osiągnięcie	B01
+시간 긴급 대출	Emergency Time Loan	Awaryjna Pożyczka Czasu	B01
+시간 대여 준비	Ready to Borrow Time	Gotowość do Pożyczenia Czasu	B01
+시간반동 I	Time Recoil I	Odrzut Czasu I	B01
+시간반동 II	Time Recoil II	Odrzut Czasu II	B01
+황금 시간 I	Golden Time I	Złoty Czas I	B01
+황금 시간 II	Golden Time II	Złoty Czas II	B01
+모두를 위해	For Everyone	Dla Wszystkich	B01
+강렬한 원색 - 루주	Intense Primary Color - Rouge	Intensywny Kolor Podstawowy - Rouge	B01
+강렬한 원색 - 블뢰	Intense Primary Color - Bleu	Intensywny Kolor Podstawowy - Bleu	B01
+마지막 붓질	Final Brushstroke	Ostatnie Pociągnięcie Pędzla	B01
+수행자의 검	Proselyte's Blade	Ostrze Prozelity	B01
+야수파 - 마스크 드 셰브르-이부	Le Fauvisme - Masque de Chèvre-Hibou	Le Fauvisme - Masque de Chèvre-Hibou	B01
+야수파 - 마스크 드 시앵	Le Fauvisme - Masque de Chien	Le Fauvisme - Masque de Chien	B01
+재빠른 표현	Alacritous Expression	Żwawa Ekspresja	B01
+고기 톱니	Meat Gear	Mięsny Tryb	B01
+고기 톱니: 강화	Meat Gear: Enhance	Mięsny Tryb: Wzmocnienie	B01
+내연기관	Internal Combustion Engine	Silnik Spalinowy	B01
+내연기관 이상	Internal Combustion Engine Malfunction	Awaria Silnika Spalinowego	B01
+뭉게뭉게	Puffy Brume	Kłębiąca się Mgiełka	B01
+생각 톱니	Thought Gear	Tryb Myśli	B01
+생각 톱니: 위해	Thought Gear: Risk	Tryb Myśli: Ryzyko	B01
+생각 톱니: 지연	Thought Gear: Delay	Tryb Myśli: Opóźnienie	B01
+HP 앰플	HP Ampule	Ampułka HP	B01
+비어버린닭	Hollowed Chicken	Wydrążony Kurczak	B01
+오래된 게딱지 탄	Molted Shell Shot	Strzał Zrzuconym Pancerzem	B01
+냉정	Poised	Opanowanie	B01
+속삭임	Whispers	Szepty	B01
+익숙해진 정리 업무	Cleanup Mastery	Mistrzostwo w Sprzątaniu	B01
+젠장...	Bugger…	Psiakrew…	B01
+휘파람	Whistles	Gwizdy	B01
+붉은 기운	The Red Aura	Czerwona Aura	B01

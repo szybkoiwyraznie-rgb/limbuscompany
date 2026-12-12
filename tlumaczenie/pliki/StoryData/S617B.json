@@ -1,0 +1,99 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wszyscy… słyszeliście?",
+      "kr_sha256": "6ca3a8c1a6a4f7be21cdc3f096f2e60fab4ab1915921fa119e2a992b54613fda",
+      "en_sha256": "2e80030436e26c35e4cb3a6ac4988786b1e9c4c559e8675ca4085df0d450184d"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wiem, że ocenianie ludzi po wyglądzie to nic dobrego, ale…",
+      "kr_sha256": "ebd2f6c04d661e40b2e56fe150d8bc4d8d82e7b3c60d0f1d18616570cb0bf5fb",
+      "en_sha256": "ff09d5635f3df1918e5c997adad2c690b7d2e926655441743b1842a20c6a36c3"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Ci tu… nie wyglądają mi na zbirów z brutalnych Syndykatów Zaułków.",
+      "kr_sha256": "0500af86df7e62527c99e5fb6f9ed8c980f3ee31805ce30b16e5b86146d2c2c7",
+      "en_sha256": "a95e37a7611112977e2c510ad542e35aaed341a8fefd48cedfeb5942904f9f48"
+    },
+    "dataList[id=12].content": {
+      "pl": "Sądząc po samych mięśniach, to raczej… cywile niż ludzie, którzy żyli w Syndykacie.",
+      "kr_sha256": "bd05382cfe96fa4271d112bfddb395ed342ada0738c9055370c8422409caa7db",
+      "en_sha256": "f135dd59fb0d021871dede42252428dfc5f71b6fa01db91457d72976f895bb5e"
+    },
+    "dataList[id=13].content": {
+      "pl": "Przecież… to oni zaatakowali pierwsi. My tylko…",
+      "kr_sha256": "dc46606b813b615fd761aa74db961c841c3e159c73819610c1f7d348e5e708bd",
+      "en_sha256": "cb72a1399f25a15c9777f856704ea43130e8c08284c0998659588b031e02feed"
+    },
+    "dataList[id=14].content": {
+      "pl": "Naprzeciwko. Znowu idą Dead Rabbits… Wciąż z czerwonym błyskiem w oczach.",
+      "kr_sha256": "2de1c4693c5739835a469335a5f66eb47b296b1223f7061c3434ce924ef75500",
+      "en_sha256": "ccf2a21a7e495e49f6c0510df1d1cacb70892d479f9f64b22d458e6dea88ba0d"
+    },
+    "dataList[id=15].content": {
+      "pl": "Hej, opamiętajcie się! Powiedzcie, co się z wami…!",
+      "kr_sha256": "640bb1e6fe8a13fa3aa0cec8f9a8f46f3fb834bc7b5374cf6e5a6bcbe7093f44",
+      "en_sha256": "94930c37dfc1875aef3f6ce73a48f22e0aa274545819abd55b99b34876574fb9"
+    },
+    "dataList[id=16].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=17].content": {
+      "pl": "Agh…",
+      "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
+      "en_sha256": "d55060cf27a79b762d8b3a9f1c49ae3c478005924e0c7018af95e16f4a21380a"
+    },
+    "dataList[id=18].content": {
+      "pl": "To chyba nie czas, by roztrząsać, co i jak…",
+      "kr_sha256": "af867f57c271cee60710538ae17e1318dabbe936ceb79fee211fe205992ff6fc",
+      "en_sha256": "d2b1aefbfb0e2aef9991b3e65aae2ca34d687f31ed8c03a4138d3a26d3ef6b56"
+    },
+    "dataList[id=1].content": {
+      "pl": "Za każdym razem, kiedy któryś z nich ginął, rozlegał się taki dźwięk. Zza maski…",
+      "kr_sha256": "5758e5b365757c7d1dbdf4dc0711bc647a329b771f7a2007278ca471febb138a",
+      "en_sha256": "f7605ed9a351f6d47ab2e5ea641b05eb75f0b3e2a7824e498112415af480f7ef"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dźwięk lustra…",
+      "kr_sha256": "93dd9496f093e326e8a0406e1a67948b009f53c1ff1325e9b3ee3d3722a1bf0c",
+      "en_sha256": "7310cfb93c061eb0682325e3b91a2bb9329f59db54ed2fd1f95e74a28868eedb"
+    },
+    "dataList[id=3].content": {
+      "pl": "Brzmiało to jak pękające lustro.",
+      "kr_sha256": "4766fbed3f50f6f04642f3a41a52d10fa6bfbb4205c4247ad764b8890acfdefe",
+      "en_sha256": "31db64d317c6c063c030bd88283fd3257d8aef71ccb81e3c5120588a9d6d9d89"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Chwileczkę.",
+      "kr_sha256": "23891b1d122e835ef3f9dbc8b20d64a0d38ee67199a74fb86efa0e52572dd2a0",
+      "en_sha256": "327b1e2ff2ec4e8779a18943d2c786aeba58bb514a386a60f3cfed301c352e63"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ishmael zdjęła maskę z trupa członka Dead Rabbits.",
+      "kr_sha256": "0c7df3ab3d0a1dffd70183e8e1cd0550715861f107a093e826c393ec39a30838",
+      "en_sha256": "f20ef3bd93e1b341bed28094928bae5e0630e62db2cf650fc985fd6b9621f109"
+    },
+    "dataList[id=6].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Eee. Coś tu jest nie tak…",
+      "kr_sha256": "feaa27754f5d4f022d9a5ea11c61f965e499dfb14a755277756a02469ac980ff",
+      "en_sha256": "5eba1384eb3c9fc86d2d1ad4c07c9452b299d5213a594a27b0467cab80af5e41"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Dla pewności lepiej zdjąć maski także pozostałym.",
+      "kr_sha256": "5559e437d88b619853461afa4cbc41cc5fae63927a2dd5627faeb52b12056a46",
+      "en_sha256": "e26240b0a8e4d5f9339b32b17521fada009648c953d53c46fffb6426a0e066ab"
+    },
+    "dataList[id=9].content": {
+      "pl": "Kiedy po kolei zdjęliśmy im maski… poczucie, że coś tu nie gra, jeszcze się pogłębiło.",
+      "kr_sha256": "68b3344f6661721d5998100d63077141a3b90ea10f88959cb445f0b86ff3debc",
+      "en_sha256": "ba7b0408cf4e96aafc645f885a3ba97c0c3597763e6b7959cf44cb9a5ed1c42c"
+    }
+  }
+}

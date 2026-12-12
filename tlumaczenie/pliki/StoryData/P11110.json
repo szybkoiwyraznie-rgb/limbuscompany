@@ -1,0 +1,459 @@
+{
+  "entries": {
+    "dataList[#0].content": {
+      "pl": "Pusty pociąg.",
+      "kr_sha256": "a809b5cf342f551c594d5bf59a76c7def46708f057fe090551cc3e421017b8d8",
+      "en_sha256": "87200c707fad762be1818b42592aed45527128c2d2bafe367c9c810701032948"
+    },
+    "dataList[#10].content": {
+      "pl": "Fuu…",
+      "kr_sha256": "56d7494563ddd2bac8ad16e16d0c4d95b188b9440b057d82536ec48a28b3a06c",
+      "en_sha256": "cbfccd52d8c040fd2d38ed55a6c0db7723fe60368c70e55c5dbf6ede13774808"
+    },
+    "dataList[#11].content": {
+      "pl": "Od pasażera w płaszczu z własnoręcznie zdartej skóry i w topornej koronie po uzbrojonych pasażerów, którzy na zmianę strzegli wejścia do pociągu.",
+      "kr_sha256": "302762cc912f4281c10ce7bdc6729d580bf33b6bbe0beb45626f55600c2bbb9d",
+      "en_sha256": "dc8e2d55e4668b4f915d7d3b60a3164829320a73f9e36e76fdaecba9a1831dd9"
+    },
+    "dataList[#12].content": {
+      "pl": "Wszyscy, którzy wciąż snują się po pociągu, najwyraźniej przetrwali długie lata, tworząc w nim własną cywilizację i własne zasady.",
+      "kr_sha256": "412aab24c20e18fb58646d16f97878a6f580bb42c77c29caee3f420eba39398b",
+      "en_sha256": "f9eb626bc7412be6b74a8646b7da4b5e5f37084592e009f8400367a405443510"
+    },
+    "dataList[#13].content": {
+      "pl": "Uznała, że to za wiele dla nowicjuszy, którzy nie opanowali nawet podstaw regulaminu.",
+      "kr_sha256": "def618ee28158845f3a5e0561e148eb8853ad532af052104ee8f08e59b1e1696",
+      "en_sha256": "0a535935407bb404cdcb7f6d6ef64cd814a0d39da94432f4e8ea3786995e8ea2"
+    },
+    "dataList[#14].content": {
+      "pl": "Dlatego do pociągu weszła tylko trójka agentów porządkowych 3. poziomu.",
+      "kr_sha256": "713d05003d2d3380ba72e938a256adc4b5456988217fdb89194d510660871988",
+      "en_sha256": "254bb49b49bb9d2801aae55a3a01d8bdaa1107c05d29bdd25d11cb1ae4af6809"
+    },
+    "dataList[#15].content": {
+      "pl": "Ostatnimi czasy zda się przybywać pociągów takiego osobliwego typu… A i godzina przyjazdu coraz częściej się opóźnia… Cóż o tym sądzi pani szefowa?",
+      "kr_sha256": "4365e695ed740865e08a45e3c2291c787cdd3abc99dfc7f8d62797422e1d85d5",
+      "en_sha256": "cfc09f5086b6a267620f0985b5df5f4a31a1f43e39b92ebae92be3681a694460"
+    },
+    "dataList[#16].content": {
+      "pl": "To przez obniżkę cen biletów i dodatkowe miejsca w klasie ekonomicznej.",
+      "kr_sha256": "d1d07955fa9abdc19c44828bb5dcf23812a43829a24ad146a71dfb91fc709936",
+      "en_sha256": "11f5c11c349e4d8e4ac89be0cbee10d19932ec651183e61b74c4d3e8ee7fc8cd"
+    },
+    "dataList[#17].content": {
+      "pl": "Pasażerów jest więcej, rośnie też odsetek tych podłego pokroju, więc i typów musi być coraz więcej.",
+      "kr_sha256": "2490341b0c789859147be74a9cf17249331735f32f9b98a1621ca4df7555c24e",
+      "en_sha256": "6ef964cba76bc5c7b3d6a1ce7ec4c8e9f7a5c3435eee09b096aea3cf169ba3f9"
+    },
+    "dataList[#18].content": {
+      "pl": "Czyż jednak tym da się wytłumaczyć częste opóźnienia?",
+      "kr_sha256": "22d3696475c9a7f858cfe41adc6d8cbd08b4b58d2267aef4e7012b3296b8e6e6",
+      "en_sha256": "8493b24b5626aca30ded18e5b9543a68474186079e9985a8fa4b4a36e501eeb7"
+    },
+    "dataList[#19].content": {
+      "pl": "Phi, to wszystko skutek tamtego wypadku pociągu, który ostatnio zamieciono pod dywan. Przez niego te matoły z pierwszej klasy…",
+      "kr_sha256": "bed65f9c2410fedd0cec56e5f1b78c08276dd12e61a376145cac383ef6570515",
+      "en_sha256": "c737510069b6c45913d80fe0a6faccb1f8591953d44415f6a46fb0ed7042f806"
+    },
+    "dataList[#1].content": {
+      "pl": "Do cichego pociągu, pełnego krwi i mięsa, wśród migotania różnobarwnych iskier weszła trójka.",
+      "kr_sha256": "4301852b23ccfa0f15602ee70628e7870954404e55ca9b9d41aaf3580b247d72",
+      "en_sha256": "1c937d73bed777b35f5f2798ecf0cc22b3345f7ad5f525ad84af851a73916769"
+    },
+    "dataList[#20].content": {
+      "pl": "Dość.",
+      "kr_sha256": "f107d1b06c35dc76f62b1d3d213be92cabb17107d22a32a6d1bfe1f00059386b",
+      "en_sha256": "eb4fe444eeba5f34c9adb76f865e282d96ae75e121d6a93c925f35a3e9f043b6"
+    },
+    "dataList[#21].content": {
+      "pl": "Tę sprawę objęto nakazem milczenia. Nie rozgrzebywać jej bez potrzeby.",
+      "kr_sha256": "3c00663a40e5d8209b40ad90897754efacb0965b381103398b087229045505ac",
+      "en_sha256": "91fbb13c97896ab6b9018b8e1c4200482b1293945d7d99524cc12f49b1b4949e"
+    },
+    "dataList[#22].content": {
+      "pl": "Ha…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "cbfccd52d8c040fd2d38ed55a6c0db7723fe60368c70e55c5dbf6ede13774808"
+    },
+    "dataList[#23].content": {
+      "pl": "No, skoro przybyło okazji do zgłębiania sztuki, tym razem posłucham.",
+      "kr_sha256": "81b13286d9a8689927800362bbe653bd35a5d6b48ced24c8babd8ffc20257260",
+      "en_sha256": "eae235716a9a44719ede1a0ca7db369a5b355c6ec55a920d67d4513ffb6b8e38"
+    },
+    "dataList[#24].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[#25].content": {
+      "pl": "Ona też mgliście się domyślała.",
+      "kr_sha256": "d46dc96ae737883d4c3739230224591e04e0378e13809b468f4225012f3a5944",
+      "en_sha256": "8f55af7007b6a2d97f9cecf1e92a7a877f8ca9107a8a0dbd5aee30ad47b75783"
+    },
+    "dataList[#26].content": {
+      "pl": "Bo od tamtego zdarzenia sprzed paru lat… chętnych na pierwszą klasę wciąż ubywało.",
+      "kr_sha256": "e9a2ab694b8727db01aada8bfdf6fd0c10e3d949bc7b47fd03dbca94cee2e8b9",
+      "en_sha256": "945aa3b2460f247d2fc1bb469593b96694b764c9f16ee5fa1e312b57b675444c"
+    },
+    "dataList[#27].content": {
+      "pl": "Na pewno w pierwszej klasie wydarzył się jakiś nieodwracalny wypadek.",
+      "kr_sha256": "935594e92fe231194aa18a30a46b96c09fd9833bc3c9609b8821603efaa81dad",
+      "en_sha256": "2f6bbf66d27aec8795c0bb40b4327cb55f1786f3ab2cf71a4ec5eb90aa6d116f"
+    },
+    "dataList[#28].content": {
+      "pl": "Ale jako zwykli pracownicy pewnie nie poznają prawdziwej przyczyny. Znają ją chyba tylko wysoko postawieni w W Corp.",
+      "kr_sha256": "e45af1e846975b25fcb1257942445bb5574b498d549b44608cf9ee624cfb14aa",
+      "en_sha256": "6618a89077710cf1d0d420465055d7eaed6a28a71e49cddbf177ef22779fd848"
+    },
+    "dataList[#29].content": {
+      "pl": "Wiedziała też, że gdy pracownik próbuje grzebać w takich sprawach… dla Skrzydła może to być w pewnym sensie większy ‘wypadek’ niż sam ‘wypadek’.",
+      "kr_sha256": "ebc77bc91d56fc619414e66cf74b6e3af1df617d95e017d842a42e6369b81fbe",
+      "en_sha256": "99fbac6a17349f81d97ac873aaa701aba6188ca300eea0eccb8cc50c174bd462"
+    },
+    "dataList[#2].content": {
+      "pl": "Szefowo Outis, czy aby na pewno wystarczymy sami…? Czyż nie lepiej byłoby zabrać i tych, co czekają na zewnątrz…",
+      "kr_sha256": "075f14a89ac4879a97662a4375c2b298841288e7718fc8801ad6044daee04e54",
+      "en_sha256": "ce98aa42445cb1eaf43493060962a729b4692b776b514a87ecc25f8f348efda7"
+    },
+    "dataList[#30].content": {
+      "pl": "…Ale jeśli zostawimy to w spokoju, może nadejść chwila, z którą pracownicy sobie nie poradzą.",
+      "kr_sha256": "d27a11b000899167db3e8be22ea069d26f240a892a88fe0a09651b7e51b42205",
+      "en_sha256": "8ad318bcc024a64db9c1c067fd0d0b4d3e12cb2bd0e2ef0e616393892a74f13d"
+    },
+    "dataList[#31].content": {
+      "pl": "Myśl wymknęła się jej znienacka na głos, po czym gwałtownie potrząsnęła głową.",
+      "kr_sha256": "f2efc4fe736a15551638aad0a86e622d10c2e456fad34966559f4831e688585d",
+      "en_sha256": "ed68feeefbfa897419eba0cda352fd499a674d4c848df65fa7618c40fa999eee"
+    },
+    "dataList[#32].content": {
+      "pl": "Dość pogaduszek, zaczynamy sprzątanie.",
+      "kr_sha256": "cea2c7818e1e679949f417c5307f24c66c16502082dcb4c2dba01364b0ba460b",
+      "en_sha256": "302b5f8aa0e3b478093d92da4c99b5cdc44b2e4a01241223a879e1aaaa181d39"
+    },
+    "dataList[#33].content": {
+      "pl": "Westchnęła i wyjęła regulamin.",
+      "kr_sha256": "9df871125b45a2a740b10033f6afa54eea4cbd80e386c269c8ef8d0afe9a4211",
+      "en_sha256": "510fbf086f6fe375a2047d21a1fd2319d798f1a270059ef77d56c14e62fb8dab"
+    },
+    "dataList[#34].content": {
+      "pl": "Bo takie myśli nie pomogą ani jej, ani młodszym pracownikom.",
+      "kr_sha256": "44b12e73edda26f21d0c6088c4559b2fbf5bf78bc23afc9310238593066acc9e",
+      "en_sha256": "9a446b74f0bd135de183d2105cf73a1e32c46b9fbde8bc642fa56895ac1ea7a1"
+    },
+    "dataList[#35].content": {
+      "pl": "Podczas jazdy pociągu należy powstrzymać się od rozdarć przestrzeni, gdyż może dojść do zaburzenia współrzędnych wymiarowych… Po zatrzymaniu pociągu nie otwierać kapsuł hibernacyjnych dla personelu… Hm, to nie ta strona.",
+      "kr_sha256": "08c3a82f7052bf3e647c3ad3b9fbcd4945557453b93034c6d0608efc0563ba16",
+      "en_sha256": "62bb1df908be621fb92de27404c9a50886e92957712b613112cf5aed11374be0"
+    },
+    "dataList[#36].content": {
+      "pl": "Wciąż mnóstwo tu przepisów, o których nie wiadomo, po co istnieją.",
+      "kr_sha256": "3bec661d1ce1b820088acd587ec701b1a44ca3fdd757a70c9f22267f634f4891",
+      "en_sha256": "d2e7d4dc0baaf1a3f48028b530ceaeddf5ccbfb6e7989ef465a2873d1d027d02"
+    },
+    "dataList[#37].content": {
+      "pl": "Ten o zmęczonym wyglądzie zerknął na to i dorzucił kilka słów.",
+      "kr_sha256": "954f95a9d53421c6c20b965efed7c0702c4965e8bcf28c88020f985de89337bb",
+      "en_sha256": "aa580f661baad70ddcaa5dce611c54401760e10dd7bd3db5ef9a31cd26729aae"
+    },
+    "dataList[#38].content": {
+      "pl": "B.S. Nie sądziłam, że wciąż nie dałeś sobie spokoju z rozumieniem tego.",
+      "kr_sha256": "e2d81580c15b8b4554b98b8cc4e8873f47fbc3fb81590ed1622c239061c76392",
+      "en_sha256": "dcbb589dee63ee6853b412d147cfd19c2c40ac7caa0dbef591d9d5c85608033a"
+    },
+    "dataList[#39].content": {
+      "pl": "Dość pogaduszek… Ach, tu jest. ‘Typ zorganizowany’, czas wykonania: godzina… Biorąc pod uwagę, kiedy wjeżdża następny pociąg, mamy mało czasu.",
+      "kr_sha256": "d4494f59c967a37c23777776e5452849a92fe79e59acdd8bd8bb8018b8a044a8",
+      "en_sha256": "719058da889caa8f284186d1fcc5b77550d5cb4eb5dffc55ec2205664c24fdad"
+    },
+    "dataList[#3].content": {
+      "pl": "Gdy ten o zmęczonym wyglądzie zapytał z troską, ona odpowiedziała stanowczo.",
+      "kr_sha256": "3b0f0cc7b1f83b35bc05a3fc617d3abc54202ed4b38115ef6a66f68564b0d3a5",
+      "en_sha256": "29dc6345249205607e549e0f09f82ea3e9f2fdfb8f75c34d493ce44d2a44fc3f"
+    },
+    "dataList[#40].content": {
+      "pl": "Wszyscy na pozycje. Sprzątamy szybko.",
+      "kr_sha256": "f18a8a608f5dd0f8138dc357507fdf352bdf2226d2fed992ef0e96aeaa855323",
+      "en_sha256": "f0057b71c7e15a9c7a8add021a7b50a63fd5663e1daf43aee954b596dc8561a7"
+    },
+    "dataList[#41].content": {
+      "pl": "Dowodzi rozsądnie, a zarazem skutecznie.",
+      "kr_sha256": "be026cc44babc1b6b1847710cd5b34faf3610c3dd0299a0b1cb87e490d3c1bb7",
+      "en_sha256": "aeda817b84d82861a5bee4e29d71f1588e21260a150dbb465d6d2ee3dcf51adf"
+    },
+    "dataList[#42].content": {
+      "pl": "Gdy natrafia na drzwi, których nie da się ruszyć, bo oplatają je naczynia krwionośne i strzępy mięsa, szybko otwiera szczelinę wymiarową, a gdy pasażer szaleje, każe każdemu działać stosownie do właściwości jego broni.",
+      "kr_sha256": "e9a956cfaee6b3114e4550300274d7d9ae90be4004975cd0ccc3d1bf015f1e96",
+      "en_sha256": "62257dd4bba0ea36ce412860c37351dedeb856db6fa6b6b3f01e619b0031dda2"
+    },
+    "dataList[#43].content": {
+      "pl": "Po wszystkim dostaniesz osobno czas na podziwianie, więc na razie posprzątaj pasażerów.",
+      "kr_sha256": "de6f2ea898f14085ab971e8057be09b55c1dfce1c63f0332bdc64d1af87129fa",
+      "en_sha256": "7598bae2436485aac1eb60fff5e40b2d2a01783e3c16cafeffaef01d3a9f7215"
+    },
+    "dataList[#44].content": {
+      "pl": "Hm… Podoba mi się.",
+      "kr_sha256": "b809a15eb52dba0da651a7db1be1447b5e3ea3a3a222c417ad5ae353c6c875de",
+      "en_sha256": "816597d9487f799c40590cc6015b5f2d93c4298e77c5f6906a6da1e71f69e999"
+    },
+    "dataList[#45].content": {
+      "pl": "Wiedząc, że ta z papierosem nie lubi dotykać pasażerów, kazała jej zbierać porozrzucane naczynia i strzępy mięsa...",
+      "kr_sha256": "a0202761e9c266a75d4f4185cf21965f874dd6a3fa5d88d4cf18e6aac738923c",
+      "en_sha256": "d253ce6c655a9901b5fade489e842c34258d904dd5b18bca4a5803b588f6b1e9"
+    },
+    "dataList[#46].content": {
+      "pl": "Yi Sang, ty przebijasz się naprzód. Skup się przede wszystkim na obezwładnianiu pasażerów.",
+      "kr_sha256": "baf198ae470923039bc2eac8430db64146554c50075173e49ffa982d4a598930",
+      "en_sha256": "839a37421351355855807a287ffdd633fa6ec728afe048bc965b8d0ca8c8d1bc"
+    },
+    "dataList[#47].content": {
+      "pl": "Lepsze to… niż zajęcie naszej koleżanki.",
+      "kr_sha256": "b913a31a377d5bbae44991770745a1c7da3ff5d6c596bf74c790157fb5dd3fef",
+      "en_sha256": "1ed73be890ff1e124684aab26b93bfb2dcf2c21356e98b5ac291a8f12a2f70aa"
+    },
+    "dataList[#48].content": {
+      "pl": "Znając usposobienie tego z głębokimi cieniami pod oczami, powierzyła mu obezwładnianie szalejących pasażerów.",
+      "kr_sha256": "39d99865567d9fd2e9de560953ca09e8925727147db260777a746916b035660b",
+      "en_sha256": "cb953e99d0df38e137892ea099c1b71f8a6537ac3b6d5a4fa31bc92c45440ec6"
+    },
+    "dataList[#49].content": {
+      "pl": "W razie zasadzki utrzymuję pole ładunku. Trzeba przebić zablokowane drzwi, więc za każdym naładowaniem wykonujecie rozdarcie przestrzeni.",
+      "kr_sha256": "f2f458078704b058ebe3e0fd6d7e10a2d140d7fa4c32a8260166e2becf6da59a",
+      "en_sha256": "ed754ce7da06dba88212a54670d0a818ea0e5583e6b9eca17fd18bb42ca6b1cf"
+    },
+    "dataList[#4].content": {
+      "pl": "Gdyby to był zwykły ‘typ samobójczy’, to co innego, ale to nie jest wagon, do którego można przychodzić z nowicjuszami.",
+      "kr_sha256": "30f0edb00560aefecd395f837854b452dd6404d599db583d60d876b78223dd33",
+      "en_sha256": "4b514755adb6900c79b3a21ff96eac5ed87e71c4add76f1ab782b991621a53ff"
+    },
+    "dataList[#50].content": {
+      "pl": "Do tego jeszcze trafnie używa sprzętu W Corp., więc pociągi, którymi się zajmuje, zawsze są sprzątane szybciej, niż przewiduje regulamin.",
+      "kr_sha256": "d240b467dd493b585d8e950bc09268c2b4111ef33035d8f33be6ef60ef821a6f",
+      "en_sha256": "6548739ee794151bd52b55d263b511cc0bf6eac7125d903765207cf7bc81520f"
+    },
+    "dataList[#51].content": {
+      "pl": "I tym razem idzie sprawnie.",
+      "kr_sha256": "e9950708b1bd8ed00ddf09a9b40f36da314f024ae9c160ba7ebf235bb1e772a7",
+      "en_sha256": "3c1abfbabdb20f1a8cdc2c4c6af99c45093cf30ba8e7965566de5f987503c0a5"
+    },
+    "dataList[#52].content": {
+      "pl": "Po półgodzinnym sprzątaniu dała znak ręką, żeby na chwilę przerwać.",
+      "kr_sha256": "87d15fd945a3984bef0979cb15518b0f2e855c8de58bbb0bc802717655fc22c8",
+      "en_sha256": "c45c7c0a61bba30feeb90d8a075734ca78f5e6abf37d03ae92b391da3f71a40b"
+    },
+    "dataList[#53].content": {
+      "pl": "Polecenie odpoczynku, które brało pod uwagę naładowanie broni i zmęczenie agentów porządkowych.",
+      "kr_sha256": "d138981a4896a082685b5d8fcdfad51d4af722e60d072cd21f9da6bc993a9e34",
+      "en_sha256": "8ba8a191a5fecbb4308b17cc33be6950cd9e7bbeeb02c9ead1586bcc0e4de9bd"
+    },
+    "dataList[#54].content": {
+      "pl": "Pięć minut przerwy.",
+      "kr_sha256": "fbd6d91bc976c7c041247e4c28c4a9d20e962d2d73219034d67453dd94ea2c9a",
+      "en_sha256": "26f6fb916283a84fd7dc157c0a1b582647e273c630ea079f3ccf71521e90ba52"
+    },
+    "dataList[#55].content": {
+      "pl": "Ach… nareszcie.",
+      "kr_sha256": "642123efdea3efa7005cc36123a99dae142dbb71fc35a19317567e5b10030b3a",
+      "en_sha256": "87255d6fe776f4840d766cb3b6788cbc5f24daac6825a212a957f0939f726be1"
+    },
+    "dataList[#56].content": {
+      "pl": "Ten o zmęczonym wyglądzie z ulgą zamknął oczy, a ta druga od razu wsadziła do ust nowego papierosa.",
+      "kr_sha256": "4a76ed1cc407ab8495126622ecd84cbb6e8ebdb46ed56a9ed1eaac906ad44396",
+      "en_sha256": "d46a4cfe5d7cd97d880f8ea8477c91d309acf8faff4983a1dc0b55d07d3f02ab"
+    },
+    "dataList[#57].content": {
+      "pl": "Pff, tym razem pasażerowie rozłożyli się całkiem ciekawie.",
+      "kr_sha256": "93d6d9f78bd88d4637785765d9fa1e43e8cbf4641554828f4709a176ced6f423",
+      "en_sha256": "ca4ca7d3ccc530d5df6a5e77b5ea1159d5d6e6ddb525c33c71ca85c4ecc85d39"
+    },
+    "dataList[#58].content": {
+      "pl": "To pewnie ślady po tym, że kilka wagonów służyło za więzienie albo izbę tortur. Typowe dla pasażerów, którzy utworzyli zorganizowaną grupę.",
+      "kr_sha256": "9e6b5fe160ee552f9bb31c9449e05d364462042c9b69b80348adf609880316ec",
+      "en_sha256": "661fe5e74a141b3ad6de24ebe87a3a44e754710d705125b29998afdb70e6b8a1"
+    },
+    "dataList[#59].content": {
+      "pl": "A czy pani szefowa sama nie odpocznie?",
+      "kr_sha256": "65309f2be657d072251f51652c21c3226a23924f6a646227ed18a0ae33da2066",
+      "en_sha256": "6a567acec93b8b399c0d95c035b71b5d98dba583bc86f0cc55ab64f9d7494834"
+    },
+    "dataList[#5].content": {
+      "pl": "Ś.R. Kurczaki tylko by się pałętały pod nogami.",
+      "kr_sha256": "6fd3a7185a4f4c7937cdffaab8a2f52c75d1561e23acae0e8c0c52820051545b",
+      "en_sha256": "1c576cf6c82ad7276e5a022f692b5b03945e26f3ee68e1d7674ddcdeaa86914b"
+    },
+    "dataList[#60].content": {
+      "pl": "Odpoczywam na swój sposób. To… taki nawyk, nie zwracaj uwagi.",
+      "kr_sha256": "9c35cf7493353e76e6025f8a83b46d6e4a1ba90179cc43aec2e7fa1f8e3463de",
+      "en_sha256": "49edd22c646dcee2958d0e226bdb23981710acd16767f37263c6a2022a94bdc9"
+    },
+    "dataList[#61].content": {
+      "pl": "Zamiast odpoczywać, zbiera porozrzucanych pasażerów w jedno miejsce.",
+      "kr_sha256": "c7f41a22587ed30b3dfb7c8d2754de8789b192daa26d8dafe8675245b7cffa17",
+      "en_sha256": "cc280135c77abcab2ffbe279c661d6b453e46d6a57958e703b3f6859206a68f5"
+    },
+    "dataList[#62].content": {
+      "pl": "Dzięki temu, że używała broni oszczędnie, ma jeszcze sporo ładunku… a i sił nie wyczerpała na tyle, by potrzebować odpoczynku.",
+      "kr_sha256": "fd51057a7fd89c95ccba1bfcb715cabe8bcc43d9266384e832b99530a373d9c0",
+      "en_sha256": "05656caaf27a3b53da23b55286ea44cab02b05280775c4cc55d16bcdfc71788a"
+    },
+    "dataList[#63].content": {
+      "pl": "Niezależnie od tego, że chce dać odpocząć innym, stara się zrobić choć trochę więcej.",
+      "kr_sha256": "55d895e6e34d7b8d84d9af42ba0e22300b86e3e90ef13664c075efd9e904d186",
+      "en_sha256": "0b4a8d32f39edbb6f4e4ce034847c5a9346a6a83aae6d8fdd8ba5ca910997cdc"
+    },
+    "dataList[#64].content": {
+      "pl": "Wtedy poczuła pod stopami słabe drżenie.",
+      "kr_sha256": "22a22edaeee5e77d806f9bf0d2e68b1d42b415e1b5b42de0e59d085ca79acdd1",
+      "en_sha256": "36be4cf126a2f74d8d07e2845e18512c45586401e471af19f942e93ad6e64824"
+    },
+    "dataList[#65].content": {
+      "pl": "Zaraz potem rozległ się cichy odgłos, jakby ktoś tupał.",
+      "kr_sha256": "19acd28b8e04ec7eb30801a07884c59d7ad69528b5bc4c58af6908ec25d5c3a2",
+      "en_sha256": "186fd9b5b75bc6a77c77ceabcb5c8e0f783932c5b56c91708babe56b8cd99b23"
+    },
+    "dataList[#66].content": {
+      "pl": "Czyż od jakiegoś czasu nie słychać dziwnych odgłosów?",
+      "kr_sha256": "e0c42b4f43bb34998332e7ad9b4adcce9b8e4f50898a3b1313d6eda7274517de",
+      "en_sha256": "36ee20cee2e4555e88459a4a29d1a42c8cb44cd12b5c1869ddcf04f84ce21451"
+    },
+    "dataList[#67].content": {
+      "pl": "Słychać. Wykryli nas?",
+      "kr_sha256": "458f56ca47dbfa6a4e9125c705a2b5c05f2f2e23f01ce271c253ae817b1db2f5",
+      "en_sha256": "2a5fa035b95d62fb52e7502cd75a7c3cad0767ceeb2ab4b6942495f822e6f73d"
+    },
+    "dataList[#68].content": {
+      "pl": "Ledwie to powiedziała, wyskoczył pasażer z zakrwawionymi kośćmi powbijanymi w całe ciało, rozbryzgując wokół lepkie strzępy mięsa.",
+      "kr_sha256": "4e053ef12c92303de2bef19dfff15cd316294c03ef27d14acbba3e1dc06e22fc",
+      "en_sha256": "29ca6bbe12f88a62862defac077795ae6eb5d682a01ff16df7065f3f2cc3ed89"
+    },
+    "dataList[#69].content": {
+      "pl": "Tsk, niedokończone dzieło, a się rzuca…",
+      "kr_sha256": "0ac213590c292a5b69a6b40c04f7c3b6f5b58888f0d087c4560e2ff4aa96c6d4",
+      "en_sha256": "934d61f877beb467e7e7dae0c203929733728f1d0cdd3bce3fb037a9776e0af1"
+    },
+    "dataList[#6].content": {
+      "pl": "Zabarykadowali wszystkie drzwi i się okopali, a to znaczy, że została im jeszcze resztka inteligencji. Nie tracić czujności.",
+      "kr_sha256": "9327265217157a44eb82a396ba8a51e06c038f2162da9f9bdfe33da7639b17a1",
+      "en_sha256": "6ac350f942a94a150b836b9108e49379f5f23c0d9df1c3c94ca9e8d8074a0b1e"
+    },
+    "dataList[#70].content": {
+      "pl": "Ta z papierosem chciała wstać, ale nie zdołała.",
+      "kr_sha256": "92bda41890e0a455b8f9f63babde4c0b6b79fe4e865f54c22df60561b937b227",
+      "en_sha256": "f9baf4b1a5350fdd674b2468d15f6dfd963249879d16b12677873ebe5a6b490f"
+    },
+    "dataList[#71].content": {
+      "pl": "Powstrzymała ją druga, która zauważyła, że jej broń nie jest naładowana.",
+      "kr_sha256": "427d02166c6ba34a0cffb93c4c5892eef9f4e68311593161f446f1a4cb867aec",
+      "en_sha256": "9b4420b7893cfef1a41ec46f3fec016ac67491a66b424e881d9b76f2f34cdd2f"
+    },
+    "dataList[#72].content": {
+      "pl": "…Co jest?",
+      "kr_sha256": "7569c5136186a16d9412cfa693b0e5f7ed2ef9b85c9793077e9110009b685cae",
+      "en_sha256": "b4073d09df116b624c57fc9e76d807f375ce558a67cb68603a66104bf2510dc9"
+    },
+    "dataList[#73].content": {
+      "pl": "Nie wychodź z niedoładowaną bronią.",
+      "kr_sha256": "af3f96af79b973beafc9164ca7f493237e23ed189f12d3c313be49409e825906",
+      "en_sha256": "2fa390f23eff0e137e0ad73615cd3c4f2d1c689ba4a00f03e4c9b45b94f3dc4b"
+    },
+    "dataList[#74].content": {
+      "pl": "R.P. przez W.D.M. staje się prawdziwą sztuką dopiero, gdy napije się mojej krwi…",
+      "kr_sha256": "d2a2be0dd3764d7cbd28cd72657a496e543d01f476a5fa21f6113cee587763aa",
+      "en_sha256": "0c54e1c6fc920ecd35d6fc7e5586842e20b8a4b764870d38034a72c35055e47a"
+    },
+    "dataList[#75].content": {
+      "pl": "Nie. Jeśli zamierzasz tego użyć, to lepiej siedź. Ja pójdę.",
+      "kr_sha256": "dc5f99ebc2d35aa9c9dc9e8f145ab20166a129e14a1b31d76b7c09ba77b5f27c",
+      "en_sha256": "6daeaf57e1dcf822e262bf97e409ddf98e46d7f6952e046d0782985cf2c07c82"
+    },
+    "dataList[#76].content": {
+      "pl": "W chwili, gdy na jej rękawicy zafalowało fioletowe światło, a wokół rękawicy pojawiło się pole, przy którym można było pomyśleć, że wykrzywia się sama przestrzeń,",
+      "kr_sha256": "4b4e68034f81f8a8eade7899a63d20ea98d700024f864fdcce10dcb7c6def699",
+      "en_sha256": "913ee1c08476adf61f3776a47c7c12541d29700a8e46f09209bb1d30c3b45101"
+    },
+    "dataList[#77].content": {
+      "pl": "nacierający pasażer w okamgnieniu poleciał aż na koniec wagonu i rozprysnął się na tysiące kawałków.",
+      "kr_sha256": "71410072c4b08e250b300f982bccb5da843a6bc7ab783a19fea1668da1db4220",
+      "en_sha256": "ecb755ce13ca3112ea3c2d3afcdc0e0ccd80c8938c46ad364f33f3e1baa4a19a"
+    },
+    "dataList[#78].content": {
+      "pl": "…Puzzle to nie mój styl, ale niech będzie.",
+      "kr_sha256": "d42396557268497154f9a547bd011053b85f77b93f865b71565f1ac192827527",
+      "en_sha256": "6eeea4fc1b63fc394ccc49e775610fe08fb345ac1d7a6337d06f3459619e4ad7"
+    },
+    "dataList[#79].content": {
+      "pl": "Wraz z dymem papierosowym dobiegło poirytowane mruczenie, ale ona, jakby nie słyszała, odwróciła się i wydała rozkaz.",
+      "kr_sha256": "1397b5ccd79760e0414c90a2b5867e19972839ef6bea983983a0f3f0eea9cee8",
+      "en_sha256": "a9d88e1728572c43e560d98462b1fd06ecefa5edb736f967153127011b7d925e"
+    },
+    "dataList[#7].content": {
+      "pl": "Dziś był dzień praktyk dla nowych agentów porządkowych.",
+      "kr_sha256": "c7b28e98ec8b7f77fec1ebe28bead2a1c26e333dcbd6dc657f7601ca3204bdea",
+      "en_sha256": "8a126f09dee50892d366810da31a680d78dad3c134d187011002378f9f0a9917"
+    },
+    "dataList[#80].content": {
+      "pl": "Pięć minut minęło. Kończymy sprzątanie.",
+      "kr_sha256": "a5f3190c0e7bbd973759547bf120354177533776e1c16750d1b760b9015a23e8",
+      "en_sha256": "7a49e41dab45335463da4eb62688e9c7ae6c726888b6a07cce7f2c7932b5d87f"
+    },
+    "dataList[#81].content": {
+      "pl": "Czas odpoczynku… czemuż tak łatwo przemija…",
+      "kr_sha256": "0724c1bc1813ce99137442dae6fd45c0e84e9b207cd318e7971839928fca2ce4",
+      "en_sha256": "0a1e9ecc97c847f465b2487605dfe1183e2e2e02315e203243d97f2709565864"
+    },
+    "dataList[#82].content": {
+      "pl": "Mimo to w następnym pociągu wystarczy tylko szkolić nowych agentów porządkowych… I to pociecha.",
+      "kr_sha256": "6ec41560985a9e22cb38b965277646364d9d6da1a5b276fb0e8a209e92c51475",
+      "en_sha256": "b9795eab1b037ef0da2fb15367fcac1f608c7a767d14e1d24b9ffc9d00199c76"
+    },
+    "dataList[#83].content": {
+      "pl": "Hm, niedokończone dzieła zostawimy żółtodziobom, a sami napatrzymy się na dzieła sztuki do syta.",
+      "kr_sha256": "16c6116ae79d35e74051815f8e54a9f2daf99cca80bac10c043e13eb692fa70c",
+      "en_sha256": "efdff716d5aa453f0d2be2388ac4150263803a08a0fa3f4064bee85f9f52ab3f"
+    },
+    "dataList[#84].content": {
+      "pl": "Słysząc ich pełne nadziei słowa, już miała coś dorzucić, ale dostrzegła na podłodze ulotkę i zacisnęła usta.",
+      "kr_sha256": "547de6fd6fec7ecc61bbd3aa83e153b5236bc6c636ca6b94b73e22cddd91d346",
+      "en_sha256": "437e41ac18a12b189c96db335186cec1ea99450156521c230e62127b2ff9711c"
+    },
+    "dataList[#85].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[#86].content": {
+      "pl": "Dokądkolwiek, w dziesięć sekund.",
+      "kr_sha256": "c2b68ca1a338747af9596af02fcc596b33468480134430408c916d22125e6691",
+      "en_sha256": "f8059f644bbb0d4c0e8df68a39311e65fc6f26df54e5484e25783ea9e7d5b963"
+    },
+    "dataList[#87].content": {
+      "pl": "Ulotka reklamowa pociągu Warp, która mimo upływu długiego czasu nie wyblakła.",
+      "kr_sha256": "962c26f8722d988f056ec521969cdd83c518ffb0fa9fdda09f2f682df6dd2212",
+      "en_sha256": "1d26a8a825a13464c6e2beb7135e17a3005c9f4f2439eeee1f4fffeef26e25f6"
+    },
+    "dataList[#88].content": {
+      "pl": "Nasunęła głęboko czapkę, podniosła ulotkę, położyła ją na siedzeniu i odwróciła wzrok.",
+      "kr_sha256": "09d3f3559cea646ecf51d8110cd82b0b4454bdd2a1c3ca9a1253be57021b8ebb",
+      "en_sha256": "36a1c206a443d8e44690b4a73112afbc502fbea4006c6cc9d54bd8a73f38f45e"
+    },
+    "dataList[#89].content": {
+      "pl": "Choć pracuję w takim pociągu, nie wiem, kiedy wrócę… nie w dziesięć sekund, ale choćby i po dziesięciu latach.",
+      "kr_sha256": "0c1f11df07410bf338cf88a46d14ee9842d2da21ce0e65fb5bbb5bd0ad04cbcc",
+      "en_sha256": "084b88139208012a3449b489e81e3883e686095424579ddb5dd5477836ae6e46"
+    },
+    "dataList[#8].content": {
+      "pl": "Normalnie miała dowodzić niezgrabnymi nowicjuszami i porządnie ich besztać, ale...",
+      "kr_sha256": "62af9ded4cfa0923d9e85e405d026e236fc32fadb615026cb5f8e999d89e8c10",
+      "en_sha256": "778a83a0d9d579a751f5e4502161a188b95e80c0c331705b593e9d1201591e8f"
+    },
+    "dataList[#90].content": {
+      "pl": "Droga powrotna… zawsze jest daleka i wyboista.",
+      "kr_sha256": "1eb3432f4a5de34023659cc4310605b029df4f2aa671098f48e5983cdf59a97a",
+      "en_sha256": "af380d296b2a1cd7538cd5b00059b7e8377450bfc1d469060bb545668ed2d9a0"
+    },
+    "dataList[#9].content": {
+      "pl": "akurat to, co pokazała kamera monitoringu z wnętrza pociągu Warp, wyglądało niepokojąco.",
+      "kr_sha256": "fa974580110b6421a66912cf37ac0f8a0c795bd4a1e07c04fe4994c46c58ee2c",
+      "en_sha256": "7dbaf407c67177fbfe9ca8a184fc411d8bcea4d87e7a4d32cdf74adb5cc621e0"
+    }
+  }
+}

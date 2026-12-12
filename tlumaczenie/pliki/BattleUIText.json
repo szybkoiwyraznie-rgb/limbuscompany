@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=KAA1C9ActivateEffect].content": {
-      "pl": "Zużyta Ampułka Korp. K",
+      "pl": "Zużyta Ampułka K Corp.",
       "kr_sha256": "ec3b320e935a9f3d357f0e02eb296edf313fb3d50f241607b8cd89055c87eb4c",
       "en_sha256": "c41c6cfd10926a7b2ae83fd68a5d57424c074c2fc89550081566394f3ab0794d",
       "origin": "ai"
@@ -625,7 +625,7 @@
       "origin": "ai"
     },
     "dataList[id=break_section_format].content": {
-      "pl": "Oszołomienie [{0}]",
+      "pl": "Przełamanie [{0}]",
       "kr_sha256": "6f0c5bad750963580d73ea22f659c882c91aab02de699aeec0b382c894581b10",
       "en_sha256": "bee2099f3b3a21cd9f3b04daa76d60a925e677b3597e5d7d8a4f603f627ee16f",
       "origin": "ai"
@@ -901,13 +901,13 @@
       "origin": "ai"
     },
     "dataList[id=get_ego_gift].content": {
-      "pl": "Zdobyto Dar E.G.O",
+      "pl": "Otrzymujesz E.G.O Gift",
       "kr_sha256": "349c55a3dea1b02e2e847031f508dab350c3872e0d1ef8928e846cb04fe51a37",
       "en_sha256": "e7b6fa377dc193a7f1873784b2ddc89b427889cb4f9f82faea1730bba7e7f052",
       "origin": "ai"
     },
     "dataList[id=get_ego_gift_desc].content": {
-      "pl": "Zdobyto Dar E.G.O!",
+      "pl": "Zdobyto E.G.O Gift!",
       "kr_sha256": "054f182d89615144eb3e3048cd9980cf7efd8ab1f0923a055fc7b8024ef6a293",
       "en_sha256": "0eea61a2291a438f9979eced4b75c59f7935cfef110ee6e75e9205bfe6963fd2",
       "origin": "ai"
@@ -919,13 +919,13 @@
       "origin": "ai"
     },
     "dataList[id=hit].content": {
-      "pl": "Obuch",
+      "pl": "Uderzenie",
       "kr_sha256": "035fbb69e1bf87792f1669179d16a1f7e2fc31c409d37ea6e2fee70b1028e877",
       "en_sha256": "b0a4414c4c0f6056f6a14531145966e40c2daea00a867f264e95d5d1bca59c5f",
       "origin": "ai"
     },
     "dataList[id=hit_resistance].content": {
-      "pl": "Odp. na Obuch",
+      "pl": "Odp. na Uderzenie",
       "kr_sha256": "c0a519faf4327d626bf9e470530ef5d76eb3056094464aec93d6044fe56794ef",
       "en_sha256": "c033f7352c458f2143b734774186bbc3ed63a92cba00ebe45992326073bf5ea4",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=no_break_section].content": {
-      "pl": "Brak Progu Oszołomienia",
+      "pl": "Brak Progu Przełamania",
       "kr_sha256": "23d7db70d4f62c0075d8e21f01734f00e87087577c03513751ead5ca3f4b0331",
       "en_sha256": "cbd519b6e19590d6747eb69f2d5489327765409e917a81413dc9a2f8d4f4ecff",
       "origin": "ai"
@@ -1057,13 +1057,13 @@
       "origin": "ai"
     },
     "dataList[id=penetrate].content": {
-      "pl": "Kłucie",
+      "pl": "Przebicie",
       "kr_sha256": "b1b6f9c01d5e9586d24aaadeb92a48f8ac9750a938cc88cf6ec6aa238d3e1cba",
       "en_sha256": "712c62949e028a91e3967aa595c3fde29a772118d0e0fa5952f90b9bbf40f9fa",
       "origin": "ai"
     },
     "dataList[id=penetrate_resistance].content": {
-      "pl": "Odp. na Kłucie",
+      "pl": "Odp. na Przebicie",
       "kr_sha256": "9dc43fb07ef20a6527f0b7f49024d967dd62501eb78a7c242ffc85fa01aa1877",
       "en_sha256": "88071be7bf26c637872d744852d1d4ce8d52b8d407b619e050492f8ccd4efb03",
       "origin": "ai"
@@ -1309,7 +1309,7 @@
       "origin": "ai"
     },
     "dataList[id=vibration_explosion].content": {
-      "pl": "Wyładowanie Wstrząsu!",
+      "pl": "Wyładowanie Drżenia!",
       "kr_sha256": "cf3ebdd18c14df12af212e35164d61ed6bef623295a8127f9b8723f368ce4536",
       "en_sha256": "47ae3352a328ab772855f5ee26d01905b777af8d615a4fe458b9b4c7f85eba88",
       "origin": "ai"

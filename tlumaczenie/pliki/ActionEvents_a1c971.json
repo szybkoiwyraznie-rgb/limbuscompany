@@ -1,184 +1,154 @@
 {
   "entries": {
     "dataList[id=108201].desc": {
-      "pl": "„Co cię trapi, Kierowniku? Twoje wysiłki tłumienia płyną gładko.”\\n\\n„Mm. Jest dokładnie tak, jak widziałeś, Kierowniku, z wyjątkiem kilku ocenzurowanych fragmentów. Nie ukrywałem przed tobą niczego.”\\n\\n„Nie wierzę, bym popełnił cokolwiek złego, uciekając z tamtego miejsca w pojedynkę, pozostawiając resztę, by je tam pogrzebano.”\\n\\n„Ach, oczywiście. Może to być naganne ze stanowiska moralnego. Lecz po co ktokolwiek miałby na to patrzeć z tej perspektywy, Kierowniku?”\\n\\n„Zwłaszcza kiedy doskonale wiesz, że w Mieście taka perspektywa jest całkowicie nieistotna i bezwartościowa.”\\n\\nCzuję jego wzrok na sobie.\\n\\nJak powiedział, tłumienie przebiega dobrze. Lecz to czuje się źle—że nie powinno tak się kończyć.\\n\\nCo mu powiedzieć?\\n\\nCzego Hohenheim chce przed nami ukryć?",
+      "pl": "“Tłumienie idzie wyjątkowo gładko, a jednak coś cię gryzie?”\n\n“Hm. Kierowniku, wszystko jest dokładnie tak, jak widziałeś. Wprowadziłem drobną cenzurę, ale pokazałem ci wszystko, niczego nie ukrywając.”\n\n“Nie uważam, by porzucenie pracowników i wyjście stamtąd w pojedynkę było złe.”\n\n“Ach, oczywiście zdaję sobie sprawę, że w sensie etycznym mogło być złe. Ale Kierowniku, czyż sam nie wiesz…”\n\n“jak jałowe i złudne jest takie spojrzenie w tym Mieście?”\n\nCzuję na sobie wzrok Hohenheima.\n\nJak sam powiedział, tłumienie idzie gładko, ale przeczucie mówi mi, że nie może się tak skończyć.\n\nCo powinienem powiedzieć?\n\nCo takiego Hohenheim chce przed nami ukryć?",
       "kr_sha256": "8c3efa8e4a3644e24aa57f6a4701e5eabc7dece374fd7756d1757b2312cea71e",
-      "en_sha256": "f433305ebbcc0137316f4433ce8437db1ba4aeb6565f8ac5b84ed4e84e63889c",
-      "origin": "ai"
+      "en_sha256": "f433305ebbcc0137316f4433ce8437db1ba4aeb6565f8ac5b84ed4e84e63889c"
     },
     "dataList[id=108201].options[#0].message": {
-      "pl": "A gdybyś jednak <i>czuł</i>, że zrobiłeś coś złego?",
+      "pl": "Tak naprawdę uważasz, że to było złe, prawda?",
       "kr_sha256": "1a194843e494077c68900a5728278d02d929584ef73d02637d4d46d8b96b820e",
-      "en_sha256": "93163a2882cf099b337e8cf9ce0a72d86f054151fbc4c99873ad3cb9f4258c12",
-      "origin": "ai"
+      "en_sha256": "93163a2882cf099b337e8cf9ce0a72d86f054151fbc4c99873ad3cb9f4258c12"
     },
     "dataList[id=108201].options[#0].messageDesc": {
-      "pl": "Osłabia Pasyw Poise 「Adaptation」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Oddechu “Adaptacja” słabnie na czas tej walki",
       "kr_sha256": "6801aface85448dbc983ab6c2b086b94c99eceb00e04244a9d2b8660323d6ab4",
-      "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713",
-      "origin": "ai"
+      "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713"
     },
     "dataList[id=108201].options[#0].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Widzę, jak mogłeś dojść do tego wniosku.”\\n\\n„Lecz się mylisz.”\\n\\n„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”\\n\\n„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”\\n\\n„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”\\n\\n„Rzeczywiście, nie było innego wyjścia.”\\n\\n„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”\\n\\n„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”\\n\\n„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”\\n\\n„... To nie powinno być złe.”\\n\\n'Nie zrobiłem nic złego. To nie jest grzech.'\\n\\nNawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.\\n\\nZwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Rozumiem, skąd wzięła się ta uwaga.”\n\n“A jednak nie.”\n\n“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”\n\n“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”\n\n“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”\n\n“Tak, żadna metoda nie przychodziła mi do głowy.”\n\n“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”\n\n“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”\n\n“Dlatego nie uważam, że to było złe.”\n\n“To nie… może być złe.”\n\nNie zrobiłem nic złego. To nie jest grzech.\n\nChoć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.\n\nZwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.",
       "kr_sha256": "299b08c0eb0b65c75bc3a331f3fd5e16381499e585de51d48fe8d9843c7d852c",
-      "en_sha256": "c4886088821792629050319183198da48232ff33e1c1ede206c1a3c697196847",
-      "origin": "ai"
+      "en_sha256": "c4886088821792629050319183198da48232ff33e1c1ede206c1a3c697196847"
     },
     "dataList[id=108201].options[#1].message": {
-      "pl": "Chyba uciekasz przed czymś.",
+      "pl": "Wygląda, jakbyś przed czymś uciekał.",
       "kr_sha256": "f2573740a0c44c49eb21514c308596d89a99768e560c1a5b7639a004a01a3d77",
-      "en_sha256": "cc6422326606338247e7a6909f3e61041f6c73b949eda8fc9a09b1a93c4fdb19",
-      "origin": "ai"
+      "en_sha256": "cc6422326606338247e7a6909f3e61041f6c73b949eda8fc9a09b1a93c4fdb19"
     },
     "dataList[id=108201].options[#1].messageDesc": {
-      "pl": "Osłabia Pasyw Tarczy 「Defense Mechanism」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Tarczy “Mechanizm obronny” słabnie na czas tej walki",
       "kr_sha256": "fa2132800f73c265d82de34ad64caa587ad0065008977b4a72a88cf227c926ae",
-      "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85",
-      "origin": "ai"
+      "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85"
     },
     "dataList[id=108201].options[#1].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Ucieczka? Ciekawe spostrzeżenie.”\\n\\n„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”\\n\\n„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”\\n\\n„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”\\n\\n„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”\\n\\n„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”\\n\\n„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”\\n\\n„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”\\n\\n„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”\\n\\nNie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...\\n\\n... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Ucieczka? Interesująca uwaga.”\n\n“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”\n\n“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”\n\n“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”\n\n“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”\n\n“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”\n\n“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”\n\n“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”\n\n“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”\n\nWiększości z tego, co mówił Hohenheim, nie zrozumiałem, ale…\n\nnie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.",
       "kr_sha256": "db72d0077c9af2858cec30737b1e25d825802faec5b714cb43c15accf2106a67",
-      "en_sha256": "47feda1e3dd9b83afa9871cd18dde8948e79a8bbd887e09fea5aa031097d2299",
-      "origin": "ai"
+      "en_sha256": "47feda1e3dd9b83afa9871cd18dde8948e79a8bbd887e09fea5aa031097d2299"
     },
     "dataList[id=108201].options[#2].message": {
-      "pl": "W tamtej opowieści jest druga strona.",
+      "pl": "Przeszłość, którą mi pokazałeś, ma drugie dno.",
       "kr_sha256": "abf33104a595bdb5c27328a993dce80aa00328543791ba5e401daf1092f3dfc7",
-      "en_sha256": "a929b3461d47a77872dc4043e3f4657d8f2fbbf78c5beb4cecda08841759d96f",
-      "origin": "ai"
+      "en_sha256": "a929b3461d47a77872dc4043e3f4657d8f2fbbf78c5beb4cecda08841759d96f"
     },
     "dataList[id=108201].options[#2].messageDesc": {
-      "pl": "Osłabia Pasyw Poczytalności 「Confirmation Bias」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Poczytalności “Efekt potwierdzenia” słabnie na czas tej walki",
       "kr_sha256": "c50d900cc46246d87a45526e5556d9a6315dbf8ead0ebd2d6bb5fa7c278de829",
-      "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a",
-      "origin": "ai"
+      "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a"
     },
     "dataList[id=108201].options[#2].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”\\n\\n„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”\\n\\n„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”\\n\\n„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”\\n\\n„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”\\n\\n„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”\\n\\n„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”\\n\\n„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”\\n\\n... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.\\n\\nChoć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...\\n\\n... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Drugie dno. Trafna uwaga.”\n\n“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”\n\n“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”\n\n“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”\n\n“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”\n\n“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”\n\n“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”\n\n“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”\n\nWysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.\n\nChoć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…\n\nnie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.",
       "kr_sha256": "3a02e38c686c6de3c899c4d91d6d39ed1213931eacd3290fee4549934a4306d1",
-      "en_sha256": "d64e7a76aee39fc9fec1ae616a7aaa1f0e2baf7536f0fb4458fcc096448611f7",
-      "origin": "ai"
+      "en_sha256": "d64e7a76aee39fc9fec1ae616a7aaa1f0e2baf7536f0fb4458fcc096448611f7"
     },
     "dataList[id=108202].desc": {
-      "pl": "„Zdaje się, że jest coś jeszcze, co chciałbyś mi powiedzieć.”\\n\\n„Dobrze, pytaj śmiało. Jestem przygotowany odpowiedzieć na każde z twoich pytań.”\\n\\nCzuję wzrok Hohenheima, przywierający do mnie.\\n\\nCo powiedzieć tym razem?\\n\\nCzego Hohenheim chce przed nami ukryć?",
+      "pl": "“Widzę, że masz mi jeszcze coś do powiedzenia.”\n\n“Mów śmiało. O cokolwiek zapytasz, jestem gotów odpowiedzieć.”\n\nCzuję na sobie wzrok Hohenheima.\n\nCo powiedzieć tym razem?\n\nCo takiego Hohenheim chce przed nami ukryć?",
       "kr_sha256": "358472aed30dc68682819a5c221ba74f8ca0c622cc597d5a04379ce4c8db4fb4",
-      "en_sha256": "e4f3f8932fba7ca6fd8e5f8f1bf106d884d1853533256bc52f44fcfc86001abd",
-      "origin": "ai"
+      "en_sha256": "e4f3f8932fba7ca6fd8e5f8f1bf106d884d1853533256bc52f44fcfc86001abd"
     },
     "dataList[id=108202].options[#0].message": {
-      "pl": "A gdybyś jednak <i>czuł</i>, że zrobiłeś coś złego?",
+      "pl": "Tak naprawdę uważasz, że to było złe, prawda?",
       "kr_sha256": "1a194843e494077c68900a5728278d02d929584ef73d02637d4d46d8b96b820e",
-      "en_sha256": "93163a2882cf099b337e8cf9ce0a72d86f054151fbc4c99873ad3cb9f4258c12",
-      "origin": "ai"
+      "en_sha256": "93163a2882cf099b337e8cf9ce0a72d86f054151fbc4c99873ad3cb9f4258c12"
     },
     "dataList[id=108202].options[#0].messageDesc": {
-      "pl": "Osłabia Pasyw Poise 「Adaptation」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Oddechu “Adaptacja” słabnie na czas tej walki",
       "kr_sha256": "6801aface85448dbc983ab6c2b086b94c99eceb00e04244a9d2b8660323d6ab4",
-      "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713",
-      "origin": "ai"
+      "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713"
     },
     "dataList[id=108202].options[#0].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Widzę, jak mogłeś dojść do tego wniosku.”\\n\\n„Lecz się mylisz.”\\n\\n„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”\\n\\n„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”\\n\\n„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”\\n\\n„Rzeczywiście, nie było innego wyjścia.”\\n\\n„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”\\n\\n„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”\\n\\n„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”\\n\\n„... To nie powinno być złe.”\\n\\n'Nie zrobiłem nic złego. To nie jest grzech.'\\n\\nNawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.\\n\\nZwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Rozumiem, skąd wzięła się ta uwaga.”\n\n“A jednak nie.”\n\n“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”\n\n“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”\n\n“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”\n\n“Tak, żadna metoda nie przychodziła mi do głowy.”\n\n“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”\n\n“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”\n\n“Dlatego nie uważam, że to było złe.”\n\n“To nie… może być złe.”\n\nNie zrobiłem nic złego. To nie jest grzech.\n\nChoć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.\n\nZwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.",
       "kr_sha256": "299b08c0eb0b65c75bc3a331f3fd5e16381499e585de51d48fe8d9843c7d852c",
-      "en_sha256": "c4886088821792629050319183198da48232ff33e1c1ede206c1a3c697196847",
-      "origin": "ai"
+      "en_sha256": "c4886088821792629050319183198da48232ff33e1c1ede206c1a3c697196847"
     },
     "dataList[id=108202].options[#1].message": {
-      "pl": "Chyba uciekasz przed czymś.",
+      "pl": "Wygląda, jakbyś przed czymś uciekał.",
       "kr_sha256": "f2573740a0c44c49eb21514c308596d89a99768e560c1a5b7639a004a01a3d77",
-      "en_sha256": "cc6422326606338247e7a6909f3e61041f6c73b949eda8fc9a09b1a93c4fdb19",
-      "origin": "ai"
+      "en_sha256": "cc6422326606338247e7a6909f3e61041f6c73b949eda8fc9a09b1a93c4fdb19"
     },
     "dataList[id=108202].options[#1].messageDesc": {
-      "pl": "Osłabia Pasyw Tarczy 「Defense Mechanism」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Tarczy “Mechanizm obronny” słabnie na czas tej walki",
       "kr_sha256": "fa2132800f73c265d82de34ad64caa587ad0065008977b4a72a88cf227c926ae",
-      "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85",
-      "origin": "ai"
+      "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85"
     },
     "dataList[id=108202].options[#1].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Ucieczka? Ciekawe spostrzeżenie.”\\n\\n„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”\\n\\n„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”\\n\\n„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”\\n\\n„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”\\n\\n„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”\\n\\n„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”\\n\\n„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”\\n\\n„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”\\n\\nNie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...\\n\\n... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Ucieczka? Interesująca uwaga.”\n\n“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”\n\n“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”\n\n“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”\n\n“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”\n\n“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”\n\n“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”\n\n“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”\n\n“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”\n\nWiększości z tego, co mówił Hohenheim, nie zrozumiałem, ale…\n\nnie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.",
       "kr_sha256": "db72d0077c9af2858cec30737b1e25d825802faec5b714cb43c15accf2106a67",
-      "en_sha256": "47feda1e3dd9b83afa9871cd18dde8948e79a8bbd887e09fea5aa031097d2299",
-      "origin": "ai"
+      "en_sha256": "47feda1e3dd9b83afa9871cd18dde8948e79a8bbd887e09fea5aa031097d2299"
     },
     "dataList[id=108202].options[#2].message": {
-      "pl": "W tamtej opowieści jest druga strona.",
+      "pl": "Przeszłość, którą mi pokazałeś, ma drugie dno.",
       "kr_sha256": "abf33104a595bdb5c27328a993dce80aa00328543791ba5e401daf1092f3dfc7",
-      "en_sha256": "a929b3461d47a77872dc4043e3f4657d8f2fbbf78c5beb4cecda08841759d96f",
-      "origin": "ai"
+      "en_sha256": "a929b3461d47a77872dc4043e3f4657d8f2fbbf78c5beb4cecda08841759d96f"
     },
     "dataList[id=108202].options[#2].messageDesc": {
-      "pl": "Osłabia Pasyw Poczytalności 「Confirmation Bias」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Poczytalności “Efekt potwierdzenia” słabnie na czas tej walki",
       "kr_sha256": "c50d900cc46246d87a45526e5556d9a6315dbf8ead0ebd2d6bb5fa7c278de829",
-      "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a",
-      "origin": "ai"
+      "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a"
     },
     "dataList[id=108202].options[#2].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”\\n\\n„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”\\n\\n„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”\\n\\n„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”\\n\\n„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”\\n\\n„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”\\n\\n„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”\\n\\n„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”\\n\\n... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.\\n\\nChoć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...\\n\\n... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Drugie dno. Trafna uwaga.”\n\n“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”\n\n“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”\n\n“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”\n\n“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”\n\n“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”\n\n“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”\n\n“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”\n\nWysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.\n\nChoć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…\n\nnie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.",
       "kr_sha256": "3a02e38c686c6de3c899c4d91d6d39ed1213931eacd3290fee4549934a4306d1",
-      "en_sha256": "d64e7a76aee39fc9fec1ae616a7aaa1f0e2baf7536f0fb4458fcc096448611f7",
-      "origin": "ai"
+      "en_sha256": "d64e7a76aee39fc9fec1ae616a7aaa1f0e2baf7536f0fb4458fcc096448611f7"
     },
     "dataList[id=108203].desc": {
-      "pl": "„Mam wrażenie, że udzieliłem ci całkiem wielu odpowiedzi... Lecz jest po prostu tyle ciekawości w twoich tykających odgłosach.”\\n\\n„Może masz pewne zdatności do bycia badaczem, poza tymi Kierownika.”\\n\\n„Jednakże... nie na każde pytanie da się odpowiedzieć. To będzie moja ostatnia odpowiedź, jaką ci udzielę.”\\n\\nCzuję jego wzrok na sobie.\\n\\nZadajmy mu ostatnie pytanie.",
+      "pl": "“Udzieliłem już chyba wielu odpowiedzi… a mimo to z twojego tykania wciąż nie ulatuje ciekawość.”\n\n“Zdaje się, że nie tylko na Kierownika, ale i na badacza miałbyś całkiem niezłe predyspozycje.”\n\n“Ale… nie na każde pytanie dostaje się odpowiedź. To będzie moja ostatnia.”\n\nCzuję na sobie wzrok Hohenheima.\n\nPorozmawiajmy z nim po raz ostatni.",
       "kr_sha256": "1567f51d351973d511a2ebf284ac312d8f2be8317b79d34f2b2c2bc49995eb44",
-      "en_sha256": "924995d43248dcb4eda419bbbae101c3458904ba0c72d062a9b23c9c452ea936",
-      "origin": "ai"
+      "en_sha256": "924995d43248dcb4eda419bbbae101c3458904ba0c72d062a9b23c9c452ea936"
     },
     "dataList[id=108203].options[#0].message": {
-      "pl": "A gdybyś jednak <i>czuł</i>, że zrobiłeś coś złego?",
+      "pl": "Tak naprawdę uważasz, że to było złe, prawda?",
       "kr_sha256": "1a194843e494077c68900a5728278d02d929584ef73d02637d4d46d8b96b820e",
-      "en_sha256": "93163a2882cf099b337e8cf9ce0a72d86f054151fbc4c99873ad3cb9f4258c12",
-      "origin": "ai"
+      "en_sha256": "93163a2882cf099b337e8cf9ce0a72d86f054151fbc4c99873ad3cb9f4258c12"
     },
     "dataList[id=108203].options[#0].messageDesc": {
-      "pl": "Osłabia Pasyw Poise 「Adaptation」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Oddechu “Adaptacja” słabnie na czas tej walki",
       "kr_sha256": "6801aface85448dbc983ab6c2b086b94c99eceb00e04244a9d2b8660323d6ab4",
-      "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713",
-      "origin": "ai"
+      "en_sha256": "141b687b704a3e437296f6ef9d44c872a7c35df58e0460eb49af41890f148713"
     },
     "dataList[id=108203].options[#0].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Widzę, jak mogłeś dojść do tego wniosku.”\\n\\n„Lecz się mylisz.”\\n\\n„Już wiele nad tamtą sprawą się zastanawiałem i dawno temu definitywnie stwierdziłem, że rzeczywiście nie zrobiłem nic złego.”\\n\\n„Powiem to z góry: jestem rzadkim gatunkiem badacza, który nienawidzi badania prawdopodobieństwa i statystyki.”\\n\\n„Ja, Hohenheim, nie jestem kimś, kto czyniłby nieracjonalne sugestie, jak losowanie, któremu przypadnie przetrwanie. Nie jestem też kimś, kto brałby udział w barbarzyńskich zawodach siły, by przeżyć.”\\n\\n„Rzeczywiście, nie było innego wyjścia.”\\n\\n„Moją jedyną opcją było przyjść z argumentem, który ostatecznie był próżny wobec naglącej potrzeby przetrwania—argumentować za swoim przetrwaniem na podstawie tego, że byłem z nas wszystkich najbardziej użyteczny.”\\n\\n„Lecz... oni wszyscy podjęli za mnie całkiem obiektywną decyzję. Przezwyciężyli swe bazowe pragnienia zwykłego przetrwania i podjęli myślącą o przyszłości decyzję.”\\n\\n„Więc nie. Nie mam powodów, by wierzyć, że zrobiłem coś złego.”\\n\\n„... To nie powinno być złe.”\\n\\n'Nie zrobiłem nic złego. To nie jest grzech.'\\n\\nNawet gdy Hohenheim bronił się, zdawało się, jakby jakieś poczucie odpowiedzialności ciągnęło go w dół.\\n\\nZwłaszcza te ostatnie słowa... Z ledwością czułem jego zwykłą aurę pewności siebie.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Rozumiem, skąd wzięła się ta uwaga.”\n\n“A jednak nie.”\n\n“Wiele już się nad tym zastanawiałem i dawno temu doszedłem do ostatecznego przekonania, że nie było to złe.”\n\n“Zaznaczę od razu, że jak na badacza wyjątkowo nie znoszę rachunku prawdopodobieństwa i statystyki.”\n\n“Zaproponować tam irracjonalne losowanie albo barbarzyńską walkę na siłę… to nie są metody, które przyszłyby do głowy istocie zwanej Hohenheimem.”\n\n“Tak, żadna metoda nie przychodziła mi do głowy.”\n\n“Mogłem jedynie powołać się na swoją przydatność na zewnątrz… argument bez znaczenia wobec woli przetrwania.”\n\n“Ale… oni dokonali obiektywnej oceny. Ponad pragnienie przeżycia przedłożyli wartość przyszłości.”\n\n“Dlatego nie uważam, że to było złe.”\n\n“To nie… może być złe.”\n\nNie zrobiłem nic złego. To nie jest grzech.\n\nChoć Hohenheim tak mówił, wyglądał, jakby nie potrafił zrzucić z siebie ciężaru jakiejś odpowiedzialności.\n\nZwłaszcza w ostatnich słowach… pewność, którą zwykle czuć w jego charakterystycznym tonie, jakby wyraźnie osłabła.",
       "kr_sha256": "299b08c0eb0b65c75bc3a331f3fd5e16381499e585de51d48fe8d9843c7d852c",
-      "en_sha256": "c4886088821792629050319183198da48232ff33e1c1ede206c1a3c697196847",
-      "origin": "ai"
+      "en_sha256": "c4886088821792629050319183198da48232ff33e1c1ede206c1a3c697196847"
     },
     "dataList[id=108203].options[#1].message": {
-      "pl": "Chyba uciekasz przed czymś.",
+      "pl": "Wygląda, jakbyś przed czymś uciekał.",
       "kr_sha256": "f2573740a0c44c49eb21514c308596d89a99768e560c1a5b7639a004a01a3d77",
-      "en_sha256": "cc6422326606338247e7a6909f3e61041f6c73b949eda8fc9a09b1a93c4fdb19",
-      "origin": "ai"
+      "en_sha256": "cc6422326606338247e7a6909f3e61041f6c73b949eda8fc9a09b1a93c4fdb19"
     },
     "dataList[id=108203].options[#1].messageDesc": {
-      "pl": "Osłabia Pasyw Tarczy 「Defense Mechanism」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Tarczy “Mechanizm obronny” słabnie na czas tej walki",
       "kr_sha256": "fa2132800f73c265d82de34ad64caa587ad0065008977b4a72a88cf227c926ae",
-      "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85",
-      "origin": "ai"
+      "en_sha256": "0eeb907dcb853cdf4bcfc45b7264410cbe1bdad47990ffed9f2d4df461f08a85"
     },
     "dataList[id=108203].options[#1].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Ucieczka? Ciekawe spostrzeżenie.”\\n\\n„Lecz na to, pozwól, że zareaguję. Mój wybór nie był ucieczką. Zaprzeczanie i unikanie tego, co się stało, to zbyt patologiczny wybór, czyż nie?”\\n\\n„Bardzo dobrze wiem, że jedynym sposobem na rozwiązanie problemu jest stawienie mu czoła.”\\n\\n„Co jest kolejnym aspektem mojej osoby, który odróżnia mnie od zwykłego człowieka.”\\n\\n„Kiedy pojawia się problem, albo, w bardzo rzadkich przypadkach, gdy znajdę się w turbulencjach natury emocjonalnej... najpierw próbuję ustalić logiczne wyjaśnienie.”\\n\\n„Rekonstruję to, co spostrzeżone, i reguluję emocje. Okazywanie furii i gniewu to zwykłe marnotrawstwo zasobów.”\\n\\n„... Lecz muszę coś przyznać. Teraz, gdy przeprowadziłem pewien poziom zimnej introspekcji...”\\n\\n„... przyznam, że nie było to całkiem dojrzałe z mojej strony—cenzurować tak dużo mojej Głębi.”\\n\\n„Oczywiście, nie znaczy to, że zamierzam teraz usunąć ocenzurowane wspomnienia. Moje ego nie jest tak kruche, by wstrząsnęło nim kilka słów.”\\n\\nNie zrozumiałem naprawdę większości tego, o czym mówił Hohenheim, lecz...\\n\\n... nie mogę otrząsnąć się z myśli, że wszystko, co mówił, było po prostu wysiłkiem, by zdystansować się od własnych emocji.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Ucieczka? Interesująca uwaga.”\n\n“Pozwól jednak, że zaoponuję: to, co wybrałem, nie było ucieczką. Zaprzeczanie temu, co się wydarzyło, i unikanie tego byłoby wyborem nazbyt patologicznym, nie sądzisz?”\n\n“Mam świadomość, że problemu, któremu nie stawi się czoła, nie da się rozwiązać.”\n\n“Już samo to pozwala uznać, że przewyższam przeciętnych ludzi.”\n\n“Kiedy pojawia się problem albo kiedy, z rzadka, chwieją mną emocje… staram się wyjaśnić to logicznie.”\n\n“Przebudowuję to, co postrzegłem, i reguluję emocje. Sama złość to przecież marnotrawstwo, czyż nie?”\n\n“…Ale owszem. Wysłuchawszy cię i chłodno to przemyślawszy… muszę przyznać…”\n\n“że cała ta cenzura w moich wyobrażeniach nie była zbyt dojrzała.”\n\n“Rzecz jasna nie mam najmniejszego zamiaru jej znosić. Moja jaźń nie jest tak krucha, by zachwiało nią kilka twoich słów.”\n\nWiększości z tego, co mówił Hohenheim, nie zrozumiałem, ale…\n\nnie mogę się pozbyć wrażenia, że wszystko, co wyjaśnia, to tylko próba odgrodzenia się od własnych uczuć.",
       "kr_sha256": "db72d0077c9af2858cec30737b1e25d825802faec5b714cb43c15accf2106a67",
-      "en_sha256": "47feda1e3dd9b83afa9871cd18dde8948e79a8bbd887e09fea5aa031097d2299",
-      "origin": "ai"
+      "en_sha256": "47feda1e3dd9b83afa9871cd18dde8948e79a8bbd887e09fea5aa031097d2299"
     },
     "dataList[id=108203].options[#2].message": {
-      "pl": "W tamtej opowieści jest druga strona.",
+      "pl": "Przeszłość, którą mi pokazałeś, ma drugie dno.",
       "kr_sha256": "abf33104a595bdb5c27328a993dce80aa00328543791ba5e401daf1092f3dfc7",
-      "en_sha256": "a929b3461d47a77872dc4043e3f4657d8f2fbbf78c5beb4cecda08841759d96f",
-      "origin": "ai"
+      "en_sha256": "a929b3461d47a77872dc4043e3f4657d8f2fbbf78c5beb4cecda08841759d96f"
     },
     "dataList[id=108203].options[#2].messageDesc": {
-      "pl": "Osłabia Pasyw Poczytalności 「Confirmation Bias」 na to Spotkanie",
+      "pl": "Po wyborze pasywka Poczytalności “Efekt potwierdzenia” słabnie na czas tej walki",
       "kr_sha256": "c50d900cc46246d87a45526e5556d9a6315dbf8ead0ebd2d6bb5fa7c278de829",
-      "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a",
-      "origin": "ai"
+      "en_sha256": "74372e70dcd6d6f8bbe8b7f22a7380bb3a558e406af0d70f492246e6e02e5f3a"
     },
     "dataList[id=108203].options[#2].result[#0]": {
-      "pl": "Faust przekazała moje słowa Hohenheimowi.\\n\\n„Druga strona mej opowieści, mówisz? Rzeczywiście, rzeczywiście. To całkiem możliwe.”\\n\\n„Masz rację. Ta „druga strona” to to, co często ginie w procesie obsesyjnego rozmyślania nad pozornymi konceptami, jak Głębia i serce.”\\n\\n„Mówiąc z punktu widzenia konsekwencji, perspektywa zapewniana przez pamięć jest z natury wąska.”\\n\\n„Nawet w Głębi—najgłębszej części czyjegoś serca, gdzie wielu wierzy, że leży nic poza empiryczną, absolutną prawdą—nadal jesteśmy zdolni kłamać. Fascynujące, czyż nie?”\\n\\n„Mianują to „błędem metapoznania”. Niektórzy mianują to również „nieświadomym uprzedzeniem”.”\\n\\n„... Widzę. Twierdzisz, że opowieść, którą ci pokazałem, była po prostu fabrykacją.”\\n\\n„... Rzeczywiście, nie podzieliłem się żadnymi perspektywami moich pracowników. Lecz i tak nie ma sposobu, by zweryfikować je. Czyż nie jest oczywiste, dlaczego?”\\n\\n„Wszyscy oni pogrzebani są pod ziemią. Odebrano im nawet ostatnie słowa.”\\n\\n... Zdołałem w końcu, przynajmniej w jakimś stopniu, zrozumieć, co Vergilius i Don Quixote mówili mi.\\n\\nChoć w jego Zniekształconej formie nie zostało nic, co mianowalibyśmy ludzką „twarz”...\\n\\n... zdaje się, że dostrzegłem chwilkę samotności w wyrazie twarzy Hohenheima.",
+      "pl": "Faust przekazała moje słowa Hohenheimowi.\n\n“Drugie dno. Trafna uwaga.”\n\n“Masz rację. To istota rzeczy, o której łatwo zapomnieć, gdy człowiek daje się powodować tak z pozoru efektownym pojęciom jak wyobrażenia czy najskrytsze myśli.”\n\n“W gruncie rzeczy pamięć zawsze ma ograniczoną perspektywę.”\n\n“Nawet w głębi serca, gdzie ponoć istnieje wyłącznie prawda absolutna, w tych wyobrażeniach… człowiek potrafi kłamać. Czyż to nie zdumiewające?”\n\n“Nazywa się to błędem metapoznawczym. Albo czasem nieświadomym uprzedzeniem.”\n\n“…Widzę, że chcesz powiedzieć, iż scena, którą ci pokazałem, to tylko zniekształcona opowieść, którą sobie wymyśliłem.”\n\n“…Owszem, nie ma tu perspektywy pracowników. Nie da się jej też sprawdzić. Czyż to nie oczywiste?”\n\n“Wszyscy leżą pogrzebani w ziemi i nie wydobędą z siebie ani słowa.”\n\nWysłuchawszy Hohenheima do końca, choć trochę zrozumiałem to, co mówili mi Vergilius i Don Quixote.\n\nChoć to postać Zniekształcenia, w której nie ostało się nic z ludzkiej twarzy…\n\nnie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie samotny.",
       "kr_sha256": "3a02e38c686c6de3c899c4d91d6d39ed1213931eacd3290fee4549934a4306d1",
-      "en_sha256": "d64e7a76aee39fc9fec1ae616a7aaa1f0e2baf7536f0fb4458fcc096448611f7",
-      "origin": "ai"
+      "en_sha256": "d64e7a76aee39fc9fec1ae616a7aaa1f0e2baf7536f0fb4458fcc096448611f7"
     }
   }
 }

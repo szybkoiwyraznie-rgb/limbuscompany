@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=1].content": {
-      "pl": "Odebranie nagród po ukończeniu Lustrzanego Lochu wymaga zużycia Modułów Enkefaliny.",
+      "pl": "Odebranie nagród po ukończeniu Lochu Lustra wymaga zużycia Modułów Enkefaliny.",
       "kr_sha256": "aca822c3b2840484378ec128a4acc6becb7a0e7318eee4047e5f6583f48dc801",
       "en_sha256": "bc5391ab4e4aeb049069019ca9537f4f8e8e86c98623598f5d89b54b60e48a71",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=21].content": {
-      "pl": "Gdy PŻ spadną poniżej progu Oszołomienia, odporności fizyczne stają się Podatne, a postać traci możliwość działania do końca kolejnej tury.",
+      "pl": "Gdy PŻ spadną poniżej progu Przełamania, odporności fizyczne stają się Podatne, a postać traci możliwość działania do końca kolejnej tury.",
       "kr_sha256": "f3033bf956b3eba69936ddf1a3895f0d5a3cae8d20f06f4942a556dc1191ad58",
       "en_sha256": "59d87a2d9cc9367f5b6b81020ddac0a782e20ee7332731a0c56b9fa9e1aabe3a",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=27].content": {
-      "pl": "Podczas starć skupionych mogą pojawić się wydarzenia wymagające wyboru — w zależności od wyniku można uzyskać rozmaite efekty lub Dary E.G.O.",
+      "pl": "Podczas starć skupionych mogą pojawić się wydarzenia wymagające wyboru — w zależności od wyniku można uzyskać rozmaite efekty lub E.G.O Gift.",
       "kr_sha256": "eee4477e3ef831c4cfbfc9d6e747b66ccf95526c92dd80471c920b9cd71b2482",
       "en_sha256": "44928ba8595fad822bbe633726edaefb2ce83ffc4f1538dd349cfd02c3269b50",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=29].content": {
-      "pl": "Podczas eksploracji lochu Dary E.G.O można zdobywać zarówno z wydarzeń, jak i z walk.",
+      "pl": "Podczas eksploracji lochu E.G.O Gift można zdobywać zarówno z wydarzeń, jak i z walk.",
       "kr_sha256": "5073fd978fa736eb78eaa3fe7db9a73276f2c400f5bf0b342abad003f786191a",
       "en_sha256": "f43ddcc3d5c769b15415b15a45b1c52fb835a9005e32e8048080abec45c9d917",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=31].content": {
-      "pl": "Jeśli PŻ Oszołomionej postaci spadną poniżej kolejnego progu Oszołomienia, otrzyma ona dodatkowe obrażenia.",
+      "pl": "Jeśli PŻ Przełamanej postaci spadną poniżej kolejnego progu Przełamania, otrzyma ona dodatkowe obrażenia.",
       "kr_sha256": "8bff6055fb70fc9a6ef364cb3737a47204217811f4ea0fbb831a24a3df2311d5",
       "en_sha256": "a3bf57e40a95f0f1a66a03693b4f4c1d0042213557d89cd104a0847146a66908",
       "origin": "ai"

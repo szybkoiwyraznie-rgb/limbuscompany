@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_4_banner_reward_condition_1].content": {
-      "pl": "Zdobywane za ukończenie Odcinka 4 Kolei Załamania — Linii 4",
+      "pl": "Zdobywane za ukończenie Odcinka 4 Lustrzanej Kolei Refrakcyjnej — Linii 4",
       "kr_sha256": "010e5b713fa5dfe5bd0385f690bfc4d7f511ec14c717132843a992fa2bb07fc9",
       "en_sha256": "8de7a703687fa9bc769d0564bce9bb0f751b0962edd6dd94823580a3a3a63038",
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_4_banner_reward_condition_2].content": {
-      "pl": "Zdobywane za ukończenie Odcinka 4 Kolei Załamania — Linii 4 w maks. {0} łącznych turach\nprzed końcem Sezonu 4: Clear All Cathy",
+      "pl": "Zdobywane za ukończenie Odcinka 4 Lustrzanej Kolei Refrakcyjnej — Linii 4 w maks. {0} łącznych turach\nprzed końcem Sezonu 4: Clear All Cathy",
       "kr_sha256": "9d8893c6144717b8bfe1adb341f461e9c5a7109419e90960f567e8f122813ae7",
       "en_sha256": "2473c557ef2a07a04e151d5706e757a40acab0ea8379fa773630bf2a9b4be365",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_4_entrance_recommended_gacksung].content": {
-      "pl": "- E.G.O: Splot Nici poz. 4",
+      "pl": "- E.G.O: Interpretacja Anomalii poz. 4",
       "kr_sha256": "acfd64c6e48791b5a62b177fb6e3560f6656f7e77d2abc2abf3ce0fbbbf7cb90",
       "en_sha256": "edf27e92e93875c4aa75d21044fc254a127586109162950adc269a407029f1b3",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_4_reward_condition_special_ticket].content": {
-      "pl": "※ Zdobywane za ukończenie Odcinka 4 Kolei Załamania — Linii 4 w maks. <color=#066386>{0}</color> łącznych turach\nprzed końcem <color=#4e3076>Sezonu 4: Clear All Cathy</color>",
+      "pl": "※ Zdobywane za ukończenie Odcinka 4 Lustrzanej Kolei Refrakcyjnej — Linii 4 w maks. <color=#066386>{0}</color> łącznych turach\nprzed końcem <color=#4e3076>Sezonu 4: Clear All Cathy</color>",
       "kr_sha256": "57e125d3dbe609e3487c1912da0466613e4bbe1c288b2dec8a394771b4ea3b86",
       "en_sha256": "1f587944e3486b29074f03a6644f76666b55bfe2bca3b330d43d0fd978e8b3e9",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_entrance_warning].content": {
-      "pl": "[Zalecane parametry wejścia]\n\n- Tożsamości: Synchronizacja poz. 4, poziom 45\n- E.G.O: Splot Nici poz. 4",
+      "pl": "[Zalecane parametry wejścia]\n\n- Tożsamości: Synchronizacja poz. 4, poziom 45\n- E.G.O: Interpretacja Anomalii poz. 4",
       "kr_sha256": "f852b824e9329935b60418b79fc9e910e60e432faa21dcd1bb6081ebe474035e",
       "en_sha256": "829fc7c5476af9b147b280b3c74b3b9f2e8caa0d3d4208afeb010115705fcfa3",
       "origin": "ai"

@@ -1,0 +1,204 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Sztuka jest jak barwy rozszczepione w odbiciach na odłamkach rozbitego lustra.",
+      "kr_sha256": "8292e4282c99e199a78e8ab01b4d17c6bd122b083f58d58157ab5d28ce75a0c1",
+      "en_sha256": "558ab5bac85b63819534f9b843de3be78e36c3ca43c320014e92888b89bb5152"
+    },
+    "dataList[id=10].content": {
+      "pl": "Dzieła pointylistów, nad którymi można by rozmyślać bez końca, choćby tylko na nie patrząc, przyciągały mnie z nieuchronną siłą.",
+      "kr_sha256": "d08b080bf83b1b3d0ab2c3080390794f48201a0cd2097609f6c27b25af76f0bc",
+      "en_sha256": "9e1f57278a7c81cefc699b72ddc4f875f04e6de5c26d0a974c31711ede24e804"
+    },
+    "dataList[id=11].content": {
+      "pl": "Gdy otrzymałem szlachetny tytuł Studenta, jak gdyby wyrosły mi sztuczne skrzydła, rozkoszowałem się wolnością i możliwościami.",
+      "kr_sha256": "27421507fecd254b74b6dcf6a68898b337bf328b59b80470250b43f35fda2212",
+      "en_sha256": "907bbd97dc50fb9f677da19ace93c32e9baefd0c4f759fe6f401b88443b9f537"
+    },
+    "dataList[id=12].content": {
+      "pl": "Śmiechu warte były tamte głupie dni. Że skrzydła wystarczy po prostu namalować samemu… tego ja z lat dziatwy, co majstrował przy drobnych częściach maszyn, nie pojąłby choćby za cenę życia.",
+      "kr_sha256": "d441af32efda2ae1f5d87e7829cf2a45555e4e4934f2dafcf741c1bbdacb7362",
+      "en_sha256": "92be75cf5f42547fa04fc398a6d7a00be86df8e61e5d1d210fafa2de8d261bbb"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ach… ileż zmarnowanego czasu.",
+      "kr_sha256": "caf3f57fa9caa6be526a4c0f8c44fb2fb5bdc2845265ea1567526fe1893475ef",
+      "en_sha256": "8148ee8254482af150287c330bc7e0da1b44824d9b7281a0764eba4372e89ae6"
+    },
+    "dataList[id=14].content": {
+      "pl": "O, dni, gdy mgliście przemijający czas uznawałem za przeznaczenie i trwałem w samozadowoleniu.",
+      "kr_sha256": "f858292a0d74164987dc844b6afa3cf5a0aeef7d9dc9bb5e98a17450d8a55757",
+      "en_sha256": "377f36f3a0780be67727eb4062385b4455610ee5fa4fddc1575b487a2f4ce0cf"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ująć pędzel i własną ręką odmienić ich postać.",
+      "kr_sha256": "0339229a200bb7b49023de2a45f0ad1e5ec22ee52c6ee226a2117b07a595f9d6",
+      "en_sha256": "762541bdd4f63eb278d8dca83c13c6a41558d8b857f230ec582152bac1894e5e"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak oto bezużyteczna przeszłość wznosi się do rangi sztuki. To, co zdawało się bezwartościowe, w okamgnieniu staje się piękne.",
+      "kr_sha256": "5ee41ad54bb0a15d70138a457c5a63b5c6caa8e526674e0fa71d22267656ca74",
+      "en_sha256": "af14a626df14bb6fdfefa26a6f0faaf49fe1f5293273b58fc90b5f8156b49ee6"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jestem dopiero Studentem, lecz gdy pójdę śladem Maestrów, spod których rąk wyszło tyle wybitnych dzieł, i moja twórczość wkrótce wzbije się w górę, rosnąc z dnia na dzień.",
+      "kr_sha256": "dc729dbb76748dad73fe6ef92b90683f6a693d6a664d542dbe9e919fc3793b1f",
+      "en_sha256": "23133db879dc9862705ee51445da03aee76f4cd6562b47292336cff1a252e185"
+    },
+    "dataList[id=18].content": {
+      "pl": "Na sercu zrobiło mi się lżej i myślę, że tę “ocenę zadań” zdołam przeprowadzić z jeszcze swobodniejszym duchem.",
+      "kr_sha256": "2c087f1918bd7029a810e2c97cf8d75cff995665a33500e95c78cea03b9f88fc",
+      "en_sha256": "d525f15cb49cb89ba5c4b76b1346d96cf220ea6caa18854ef1f56d0abab6ba04"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Niedługo potem docieram na miejsce oceny.",
+      "kr_sha256": "595d72a5ce50668ba89950ae096f73d84749a7c705884c07840b50bcbccc286b",
+      "en_sha256": "0f91ba2482cd914ce181828025143c3eb5544240b3cedd2e38c7cf2dc06a88a8"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zawiła, nieprzewidywalna, nieregularna, a jednak piękna.",
+      "kr_sha256": "c4b0d998701ce8496b381f58b3c40a22d85e6e8f1a92369cd6549402eb1d320e",
+      "en_sha256": "f7a3c63b1c5d58723f06c3e5241cbd03b95e1539c90c9dfcec1599006e7409f9"
+    },
+    "dataList[id=20].content": {
+      "pl": "Odrażające, bezsensowne dzieła i ludzie ogarnięci skrajnym niepokojem.",
+      "kr_sha256": "a0ce19eb4933dafdb858ae26a94149fbd4fa94e57423a40cb98120d0616f33c8",
+      "en_sha256": "07d421a67a6bf210ea3cfa7c19fa0bdb2ea8b99fda17fc6c0a0c3ec2e20775ad"
+    },
+    "dataList[id=21].content": {
+      "pl": "Zda się, że krąży wokół mnie wiele nakładających się głosów, które o coś żebrzą i błagają, ja jednak słyszę jedynie mamrotliwy szum.",
+      "kr_sha256": "1dbeb012c66968caa0634559b2f00344543a84e052908bfc216b6e0d7edc22be",
+      "en_sha256": "5341cd6f3d59110f870de0856b1b09dc3fe2082dc481e01103cb042f72dd583a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Zapewne błagają, bym ocenił je łagodnie, by mogli ocalić życie.",
+      "kr_sha256": "2a3974ba700471a78adf2bb193cdfd93297f3baa2b36065b1370962c4085c845",
+      "en_sha256": "cf3357aec9feb0fa2e92f6d5365748be66521909be9260630fe70e04add1ceb3"
+    },
+    "dataList[id=23].content": {
+      "pl": "Odpowiedź brzmi: oblane.",
+      "kr_sha256": "c9827664577ecc4d5c7f50cafd671acd28a932f257de55518714304803df984e",
+      "en_sha256": "fe18fb4585429e58a727f3adda762d6e51a8038a7a52f456b9c772467946ef04"
+    },
+    "dataList[id=24].content": {
+      "pl": "Wszystko to na nic.",
+      "kr_sha256": "6ce3018698069240a4f7eade2b636c8bd43780cc60b1cb62e8431c725a551ef8",
+      "en_sha256": "3b0fd77f349c4819005aecd932319ad72f2355389b029f4eda283580d803e22f"
+    },
+    "dataList[id=25].content": {
+      "pl": "Wszelako…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "92a0dbb280941b71f5a39919b5ee0ed30e54849e08077e735535b7ff41c31534"
+    },
+    "dataList[id=26].content": {
+      "pl": "Tak, rozwiązanie zapewne się znajdzie.",
+      "kr_sha256": "046a78ac35c1cb201b49347cf4b897055449ac2f1b31b5ae3fa13110e643be20",
+      "en_sha256": "d2e9b82b05e87713e9395601f04dc3403ac88e36b207e6cbad5778c17b806015"
+    },
+    "dataList[id=27].content": {
+      "pl": "Zbieram roztrzęsionych mieszkańców w jednym miejscu. Mówię, że ocenię ich dzieła.",
+      "kr_sha256": "df271b972da3ca6a088fb49b0ebbc4a2ca0a39120401f013f4669c1d4771ebac",
+      "en_sha256": "89045ba451ef41829c78ce869eae879f295292a1c00e8ddd4fe1f6a3896b7c03"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tak jest. Mówię, że ocenię to dzieło zbiorowe.",
+      "kr_sha256": "5a6525976ed950808cd128e76b1f326a57e0404b741fca89b987a33f47988f71",
+      "en_sha256": "a102f11bf3fb3b2be32735e23bac33abf6234e094aea68298dac1f12ebb54e85"
+    },
+    "dataList[id=29].content": {
+      "pl": "Rzecz jasna, każde z ich dzieł to praca indywidualna. Lecz jeśli przejdą przez moje ręce, choćby jeszcze niewprawne, lecz o lepszym od nich oku…",
+      "kr_sha256": "5f080668eb8a600930cea738686b055d6d8b7d9f311bb017cc2a5498bafe6fb1",
+      "en_sha256": "d6a75d3b2c86412d9c035d49a1e611cdcc7e03d662140829b34cb031598c07d1"
+    },
+    "dataList[id=2].content": {
+      "pl": "Skoro wolno namalować cokolwiek, to wolno też stworzyć wszystko, co się wyśniło.",
+      "kr_sha256": "6f8a697e25324c392339b57e887dd5e50fbf6941da86d21a9d321fa9b30f799c",
+      "en_sha256": "a509c7d20b84b5199676e1c238d1af50a09290bd66ec590f19dcf527ab8f416a"
+    },
+    "dataList[id=30].content": {
+      "pl": "…powstanie z tego wspaniałe dzieło zbiorowe.",
+      "kr_sha256": "f493874d67c6c5e07f1b18ee1f2a221f20aa6fd0ab9d82e9baafb622af2fd873",
+      "en_sha256": "cc36fcb0805f69d1cf003d537cb29568216dfe28825974851877b57d76d7f73b"
+    },
+    "dataList[id=31].content": {
+      "pl": "Na niektórych twarzach maluje się konsternacja. Stan doskonale idealny. Gdyby malowała się na wszystkich, byłoby to aż nazbyt proste.",
+      "kr_sha256": "456d2396910d23ccd7f072197cf211a994c076dc50e97b7dc4dd8cd137e512da",
+      "en_sha256": "68db764da0affed3e2095a3ffe6806f4f9842e2c3cdade82f989161e4523de3e"
+    },
+    "dataList[id=32].content": {
+      "pl": "A ja z radością…",
+      "kr_sha256": "f48ce6456cbe851930c673c01ad770eca77cf2b2d1269713459f8f3a47570c23",
+      "en_sha256": "a2c7e66bb0aafb36c8c1887a2c4ff5067ee489a71d67eae75b031548cb0e2255"
+    },
+    "dataList[id=33].content": {
+      "pl": "…niczym stawiając punkty, raz po raz szybko wbijam mój wielki pędzel w liczne tworzywa.",
+      "kr_sha256": "3d4de5aeaa932c383f7af7fe256a01c2abc0337a3523f039f1e47534cc566991",
+      "en_sha256": "e0ad209cc94038deb60da4143125c8a4a0e8bcdb60e021cc001c60306a95dcee"
+    },
+    "dataList[id=34].content": {
+      "pl": "Tryska czerwona farba.",
+      "kr_sha256": "642d5bc69300cfb761146bafea4cd66eb16b3c8dea7858d02b95caba518f3f8e",
+      "en_sha256": "1002c14f576264212732cc0301efc80e375cdd8b6d2473a1660741ab1094c436"
+    },
+    "dataList[id=35].content": {
+      "pl": "Twarze, w których zastygło zdumienie i konsternacja, lęk i rozpaczliwy wysiłek, osuwają się bezładnie, w nieregularnym kształcie.",
+      "kr_sha256": "fdb91702853ee653150bed3a3d8f4b8d112583d5957465ea296cfd7a0dd62f98",
+      "en_sha256": "978ec723d72d496e23855cb1cef1af339fc44055b1a8de984fa1068e7d88bde3"
+    },
+    "dataList[id=36].content": {
+      "pl": "To, że przygotowali zbiorowe dzieło z udziałem widza w taki sposób, wzrusza mnie aż do głębi.",
+      "kr_sha256": "e174d38cecb2d13ee1ca4c3e0554dae1db97d065fbc3f88c8c994f3e4d974844",
+      "en_sha256": "94433579b3a653388b130467903030a9eec8419f1b733e4f01c087c290a21f0c"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nie pozostaje mi zatem nic innego, jak wystawić im dobrą ocenę.",
+      "kr_sha256": "b17f5f2eeb6913ec820b0fe1ac456babc191548378bc852ad520001f8b1d93c3",
+      "en_sha256": "e2e4bb50c4722fce2bb5c93068c82e1fc03ce143fe5d76af8cd44f36deb9234e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ocena tego dzieła brzmi…",
+      "kr_sha256": "6ba87b4e6fc0fc6f2ce1bfff8b480a7cb615b577a707e15fb01d499b64c7388d",
+      "en_sha256": "083173b4c6f32032ebc45606278b98ca0520051126bb44bd47f831c295da0d79"
+    },
+    "dataList[id=39].content": {
+      "pl": "A+.",
+      "kr_sha256": "245c002abc8ac736c37a7eb2230ca7bf3565733a366674fccfca4f5a25c4e254",
+      "en_sha256": "245c002abc8ac736c37a7eb2230ca7bf3565733a366674fccfca4f5a25c4e254"
+    },
+    "dataList[id=3].content": {
+      "pl": "A nawet to, co dotąd nie mieściło się w wyobraźni, można pojąć i zaczerpnąć z tego natchnienie, patrząc na czyjeś dzieło.",
+      "kr_sha256": "3a5fb2c494cd30981057e658e11b3dfb7f0d53dc4dd301ae4df2e80fd6e447d9",
+      "en_sha256": "9902cbf034418bedd3d4b9b300e2523c0323b891207a40b57f1a72dd15beccab"
+    },
+    "dataList[id=4].content": {
+      "pl": "Dlatego Serdeczny Palec i sztuka były najprzedniejszym wyborem mego życia.",
+      "kr_sha256": "3fb843ca655972b8e00ccc4ef44c20f4012dd141e7b3327201bdf46b53f3ff63",
+      "en_sha256": "ee0751584e19f760a7e899915b56b089d8567eaab5427213320a1688a204a5f2"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kto wie, może moje życie było sztuką od samego początku.",
+      "kr_sha256": "8e4d47bec40608e1bc6f30e1d521ecf4f52bcb78d9a095bd478c3c4c0a147ff3",
+      "en_sha256": "2658ba1dd598658a2c8fcbd6bcf156b056018effe164404d4d543feaf1f7abc2"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wszak tak wiele rzeczy mnie zajmowało. Niczym siedem barw rozszczepionego światła…",
+      "kr_sha256": "0c655d4cc51e464fe4c001bdfeaa501231f8cc529b15e9b24c53146f39342992",
+      "en_sha256": "88d0baa97fbe5427f85ce5a63908f4df428a84bdb060a0f02293a26e4c930a48"
+    },
+    "dataList[id=7].content": {
+      "pl": "Żywot, w którym zatraca się człowiek w jednej umiejętności… i przechodzi przez byle jakie, przewidywalne pokazy, od początku nie był dla mnie.",
+      "kr_sha256": "281424fe2ce90a5f09421d6b6e8115dc33ce9faeca4ac4776c65532d2b6d4a13",
+      "en_sha256": "541e449ff626f884629390f05683bdbb6cb9ffdaa9d336db6e093877f64e455f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Także zaproszenie od pointylistów było dla mnie wspaniałą sposobnością.",
+      "kr_sha256": "cf91b866b88781064e5029eeb2b775162531df48ba91dccfd5ecafcaf231e77f",
+      "en_sha256": "73e2e215e119cdf70bf588e7d3adfb9efb1f0cfdd6a19c6f20b515e6c7b9a10f"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nieskończony wszechświat zamknięty w jednym punkcie. A gdy punktów przybywa, tworzy się zbiór wszechświatów, a ten zbiór sam staje się kolejnym wszechświatem…",
+      "kr_sha256": "8cac9523906ac1833eb1606c419eb2128d252eb7fa62bc61706284287ae12070",
+      "en_sha256": "1670cb8f58a01a6a4a63181ac1c55fceff1f17edf800dc05697e31291e1b6a1c"
+    }
+  }
+}

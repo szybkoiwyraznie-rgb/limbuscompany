@@ -1,0 +1,16 @@
+{
+  "entries": {
+    "dataList[id=10001].desc": {
+      "pl": "Nagroda za 40. poziom Przepustki Konstrukcji Schematów Beta",
+      "kr_sha256": "c8bdeb8ad3631785c84cce5f29b2758f6b8b7331207ac98ae45925bae5582ada",
+      "en_sha256": "68072259241e6f331794ee96717a81a68f365111c8fca2d7bc412cb931ec0ca1",
+      "origin": "ai"
+    },
+    "dataList[id=10001].name": {
+      "pl": "Konstrukcja Schematów Beta - Skórka UI",
+      "kr_sha256": "9aa17e189efe520acd8f96fb2ed5dbdee3d788f91ec65db410e1c5f66d4abac8",
+      "en_sha256": "12c6e4867d21c82b4eaea0f27af20de57274dd2bdc98c0b2544ab03443ec7e10",
+      "origin": "ai"
+    }
+  }
+}

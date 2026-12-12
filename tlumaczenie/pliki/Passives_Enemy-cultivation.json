@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9021501].name": {
-      "pl": "Now's Our Chance",
+      "pl": "Teraz albo nigdy",
       "kr_sha256": "3eaa88698c023c5706aa74b9468de122314feb6cd3313ec3516a115e7ae08477",
-      "en_sha256": "6a7167a93444e3a675be60ed9cf54cbe41fa31c337a7a8121b8c9a0c7549f265",
-      "origin": "ai"
+      "en_sha256": "6a7167a93444e3a675be60ed9cf54cbe41fa31c337a7a8121b8c9a0c7549f265"
     },
     "dataList[id=9021502].desc": {
       "pl": "jeżeli cel ma [BurstPoison], zadaje +2.5% obrażeń za każde [SnakeStance] jednostki (maks. 7.5%)",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9021502].name": {
-      "pl": "Snake Venom",
+      "pl": "Wężowy jad",
       "kr_sha256": "2f2b6eb866787e2460136beda7b42fdd0c7c049bebb451c966abfea881f23761",
-      "en_sha256": "421e2b2a6797ace883f8a722b6d5ca40015002f6b1120f7aa2510878bdc48bc3",
-      "origin": "ai"
+      "en_sha256": "421e2b2a6797ace883f8a722b6d5ca40015002f6b1120f7aa2510878bdc48bc3"
     },
     "dataList[id=9102301].desc": {
       "pl": "przy ataku [WideAreaRampage], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Burst]",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=9102301].name": {
-      "pl": "I See Your Weakness",
+      "pl": "Widzę słaby punkt",
       "kr_sha256": "71f324ab8fb53a94da61d36794869f2bdab444d66b79f26645b6d00ae49385c6",
-      "en_sha256": "8fefc18491bdf105c10c93fbfcd2c5ea639d1f3f4ea66aeb1120d02764778696",
-      "origin": "ai"
+      "en_sha256": "8fefc18491bdf105c10c93fbfcd2c5ea639d1f3f4ea66aeb1120d02764778696"
     },
     "dataList[id=9102302].desc": {
       "pl": "w ciągu tury, jeżeli jednostka zredukowała Licznik [BurstPoison] celu do 0, zyskuje 1 [PenetrateDamageUp] w następnej turze (maks. 2)",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=9102302].name": {
-      "pl": "I Spy an Opportunity",
+      "pl": "Widzę okazję",
       "kr_sha256": "12a235e20c190f72510790bad0d1b9739ccb546f293998ca98f75a857f4513cf",
-      "en_sha256": "e020135c5872ed50cc6e01eefe49433756e1c29ff83f682946e159fdc90cd356",
-      "origin": "ai"
+      "en_sha256": "e020135c5872ed50cc6e01eefe49433756e1c29ff83f682946e159fdc90cd356"
     },
     "dataList[id=9102303].desc": {
       "pl": "jeżeli cel ma [BurstPoison], zadaje +5% obrażeń za każde [SnakeStance] jednostki (maks. 15%)",
@@ -55,46 +51,42 @@
       "origin": "ai"
     },
     "dataList[id=9102303].name": {
-      "pl": "Snake Deathvenom",
+      "pl": "Śmiertelny wężowy jad",
       "kr_sha256": "c3160d0f2592b93469fb9331a2a57e230438bf5d9d4b872da6e2584e85c8519b",
-      "en_sha256": "4b4356d776145c4149e73c580364ec15d3d3debb16be3a6c91f37fa14e53d088",
-      "origin": "ai"
+      "en_sha256": "4b4356d776145c4149e73c580364ec15d3d3debb16be3a6c91f37fa14e53d088"
     },
     "dataList[id=9102601].desc": {
-      "pl": "gdy dochodzi do siebie z Oszołamienia, zyskuje 1 [Enhancement]",
+      "pl": "gdy dochodzi do siebie z Przełamania, zyskuje 1 [Enhancement]",
       "kr_sha256": "17c7ce37cbcf16148e9b27b4fbdf5297ac3a3c84ad4bf2cf8b2cd256a5ca5219",
       "en_sha256": "1c9d266ff50a379c3f818a0a39d8f4bc1f40a4cd49f59b425a2c65d8c10be737",
       "origin": "ai"
     },
     "dataList[id=9102601].name": {
-      "pl": "Determination",
+      "pl": "Determinacja",
       "kr_sha256": "cca36bb53d51212b9d1da928c188652cee834214844908f768dd8e2252a61e75",
-      "en_sha256": "c07513328104b15e2b3be00a018a690231b1fdf8fa441b5103182b3d8199aa55",
-      "origin": "ai"
+      "en_sha256": "c07513328104b15e2b3be00a018a690231b1fdf8fa441b5103182b3d8199aa55"
     },
     "dataList[id=9102602].desc": {
-      "pl": "przy wejściu na etap zyskuje [StudyStatSinclair] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach",
-      "kr_sha256": "07c358c8c8bf5a569ec81a984c4c613dd10a8f9df81ba2161b08245c5c9e37f6",
-      "en_sha256": "6ed17f20185deb490cddb99d89fc5978c558ee98119600dd2e0d07180ab62585",
+      "pl": "Przy wejściu na etap zyskuje [StudyStatSinclair] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach\n\nObrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)",
+      "kr_sha256": "e3456dc723a537c6db0429535e62c99a75d091aeb78a613ff24dc79e5a1a3412",
+      "en_sha256": "462b213d3870280672857524252fb3f857cb29ae1d49ed3c69e811aa33e9d79c",
       "origin": "ai"
     },
     "dataList[id=9102602].name": {
-      "pl": "Fruits of Education",
+      "pl": "Owoce nauki",
       "kr_sha256": "e3eaf0cab71542131e7364968759ab6fb3340822f241ece1d01338e22850db23",
-      "en_sha256": "ffa3b916e6d1fd85441cdbda1a669bab483ea164f6d37ae968bf89c30cf740c8",
-      "origin": "ai"
+      "en_sha256": "ffa3b916e6d1fd85441cdbda1a669bab483ea164f6d37ae968bf89c30cf740c8"
     },
     "dataList[id=9102603].desc": {
-      "pl": "na Początku tury, jeżeli jednostka jest w Oszołamieniu, dochodzi do siebie z Oszołamienia, a następnie zyskuje [StudySignSinclair] (1 raz na walkę)\n- każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety",
-      "kr_sha256": "04ad2f1bcf4341d0e09f39834bf6b68a974553506ef8b9b6b6393b02d118d9b2",
-      "en_sha256": "3ce7e4a8e88d936040a3c3e2ffa3f57b6882c34c1d4f8b34cca211d9ed2cae1c",
+      "pl": "Po Przełamaniu aktywuje następujące efekty:\n- w tej turze nie otrzymuje obrażeń HP\n- usuwa wszystkie własne usuwalne negatywne efekty\n- kończy turę\n\nNa początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [StudySignSinclair] (raz na walkę)\n- każda później użyta Umiejętność ma Niezniszczalne Monety",
+      "kr_sha256": "36b754468601a2bbec3e092efc664a1d445d7f8e03a6d58892f74f92999f16b0",
+      "en_sha256": "d03dda0802a4a89ece9da72da7f1d08bd0b54abf3964bf5a8e68c0877521bc13",
       "origin": "ai"
     },
     "dataList[id=9102603].name": {
-      "pl": "If I lend my ear to the inner self...",
+      "pl": "Gdy wsłucham się w siebie…",
       "kr_sha256": "395d59c659cc73dbf3b120a2beba19202347e75cf5628e9ce5f74775065d09eb",
-      "en_sha256": "6d315d9f041b7d9297df9a957f5c0d2eb940563061f3fc43e83041b04d37e257",
-      "origin": "ai"
+      "en_sha256": "6d315d9f041b7d9297df9a957f5c0d2eb940563061f3fc43e83041b04d37e257"
     }
   }
 }

@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[key=N101004].displayName": {
-      "pl": "Pracownik Le Rouge Mimosa",
+      "pl": "Sprzedawczyni Le Rouge Mimosa",
       "kr_sha256": "c9e179e35ce0b0bd963bf63a7823932ea68ea25d2fd0f6f5502dc224bc57aaf1",
       "en_sha256": "ffc7d3214e99a937905896ed094cae5ccaf776151c5fe6aea089e4926951f514",
       "origin": "ai"
     },
     "dataList[key=N101006].displayName": {
-      "pl": "Pracownik Le Noir Gustave",
+      "pl": "Sprzedawca Le Noir Gustave",
       "kr_sha256": "ab843b2e427e191df2dcc54e767169d2bee47493e3bd7b3c913860b3f14ce98d",
       "en_sha256": "b8c02e3a7aa171fcab4e7131c07aac0f19126e75ac783f1a7390275a82f6da49",
       "origin": "ai"

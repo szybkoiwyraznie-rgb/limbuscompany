@@ -1,0 +1,49 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Hi, hi, hi, he, he. He, he!",
+      "kr_sha256": "44648be65d87f6da5f0dac3779364366a51d4d06d92a803fb8c41ea49c398760",
+      "en_sha256": "09f3bc42e82c29f98556bf9ce80b4d296dda1206ee325df7e4c353eac86de3c2"
+    },
+    "dataList[id=1].content": {
+      "pl": "To przez śmierć Stubba stałeś się taki…?",
+      "kr_sha256": "f2d45a5835494eb2f83ad2dd5dc6f9e7b180f7146206df5fb9ced96aad74dea7",
+      "en_sha256": "dc5493dc9d226e826b84614a473bb6604c07038c5d209b87232f8c9f75aea484"
+    },
+    "dataList[id=2].content": {
+      "pl": "Stubb nie umarł! Panno Ishmael!",
+      "kr_sha256": "61d4f19f7c7648513f55ee10bf50403738cf2813fec326266597a5cd8206667d",
+      "en_sha256": "506dc0079fb4c80810d3e65625397a93b021d8a3260562d74e3f892bce97b754"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak by powiedział Pip! Ten chłopak zmiażdżył własne serce i przylgnął do mnie, żeby uciec od poczucia winy!",
+      "kr_sha256": "891c334953f4f7b31976e3640c9a545dadfcb4665637cec0743408d72a36ba86",
+      "en_sha256": "30f9bcfb378088a12a007c301e84ecc3733afdf23b032ae37061aea8c78892e6"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie dręcz dziecka, Ishmael! Patrz na mnie!",
+      "kr_sha256": "963b7b92622ab7084a1f6647586658aab34793b1983a6df3d6d3d3bd7823830e",
+      "en_sha256": "bec8f79b96e46e0343d318864ab48a731acd8851df739ec780c11fe849debe50"
+    },
+    "dataList[id=5].content": {
+      "pl": "Chłopakowi, który przybiegł do mnie ze złamanym sercem, z całych sił pomagałam zmazać poczucie winy!",
+      "kr_sha256": "9a6fa92bbc08c6962fc2601476832d05d61c58882767f20e7bf0b132894c0b5c",
+      "en_sha256": "4d999d8dfbd83a32db50be0faaddc16742be387004c959a3f6e9b77c9a4fb614"
+    },
+    "dataList[id=6].content": {
+      "pl": "A ty nie zrobiłaś nic! Czemu sama nie siadłaś do wioseł zamiast Pipa?",
+      "kr_sha256": "6a66ef1a663a8f442e0ce17a25f4d950030b7a53ad009214ba214df5bf8836ca",
+      "en_sha256": "3dd72674824f70e846f01253ef1a70c2bb5284156b4e81c3bb4ebb712eb008a1"
+    },
+    "dataList[id=7].content": {
+      "pl": "To twoja wina, Ishmael!",
+      "kr_sha256": "abc92b5eafd945e8a263fea22d6e095656fe12cd2a9705a8191a3f2ba9dc679f",
+      "en_sha256": "f1eb3a52d8a7212ae2933e9028e44978313fcf2327a9199a2daa48ae97eec72b"
+    },
+    "dataList[id=8].content": {
+      "pl": "I to ja mam być złem?",
+      "kr_sha256": "22999fa144c31a040aa1f5f84ca30b3127be891d1c8d06e1aaeee4b344a67d3a",
+      "en_sha256": "fc506af861ae814d360bbfdbe8ea6dc9480911378f4005e3b49c9c7a1d7cf06e"
+    }
+  }
+}

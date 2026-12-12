@@ -1,0 +1,549 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Prawda o niedorzecznym podatku od czasu wyszła na jaw łatwiej, niż się spodziewałem.",
+      "kr_sha256": "a23277e672005eaa6986b69a29a9754d15753cea04fc448b048e72dff3274906",
+      "en_sha256": "fe3b8cbaa47d6b51531626a6827f31b58202afe6ff57931c93f4df233602a194"
+    },
+    "dataList[id=100].content": {
+      "pl": "<Co z nim jest nie tak…>",
+      "kr_sha256": "8d343caf7c72a36abc1bb0f276ef20a88ae2788116be4c8ec9d7fada13c4d3d8",
+      "en_sha256": "27e4fde95feca68a3fbba245418b7ea3b8a262891bcc81be4cfd606b3a91039b"
+    },
+    "dataList[id=101].content": {
+      "pl": "Otwórz oczy, mości Meursault! Nie poddawaj się!",
+      "kr_sha256": "1d00438e6b2fbcdac3de10343d2f7adab12994fe20666e3173b012435240110e",
+      "en_sha256": "7d91ac5a1b2b87401fba69803a1de201fcd645b787ae597898b50c4b23e33a15"
+    },
+    "dataList[id=102].content": {
+      "pl": "…",
+      "kr_sha256": "b30dd9c0d5669af9b2fb3a42359f396349738434b86d973e1678ae2263eedff7",
+      "en_sha256": "b30dd9c0d5669af9b2fb3a42359f396349738434b86d973e1678ae2263eedff7"
+    },
+    "dataList[id=103].content": {
+      "pl": "Uech?! N-nic ci nie jest?",
+      "kr_sha256": "04a9354631f0871110948fe645352569d8a95976d361258b73c50c5b7a5c8fcd",
+      "en_sha256": "b9a87590d722879b67e174d3717eb479a2242a2f227fae6244e9e2cf2cd92b05"
+    },
+    "dataList[id=104].content": {
+      "pl": "Hm. Nic mi nie jest.",
+      "kr_sha256": "8c383731f2e9adbc0aa6cd10b07dc5e8a67e374a5c4239eae4728c8e47280576",
+      "en_sha256": "1d94eb9602f4f2432aaecdc793de0896e498cf609d444d5d7d0705ee34077d09"
+    },
+    "dataList[id=105].content": {
+      "pl": "M-może na razie, Meursault, zejdź szybko z tej… szubienicy, co?",
+      "kr_sha256": "dfec212c2bd6880a76d975b97ded3d0a1476e794eac2cf84283952f0ce6c6a31",
+      "en_sha256": "0614040b21fc2e882c7953916ee27e7c7f4bd71da82da3ba8b08fb92c987510b"
+    },
+    "dataList[id=106].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=107].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=108].content": {
+      "pl": "Miny Vergiliusa i Faust, którzy zjawili się w samą porę, nie wróżyły nic dobrego…",
+      "kr_sha256": "8b1a39a8369e9f158b92817120854f96a47b9ca80d7edcde5fa73721a7c734a7",
+      "en_sha256": "e6e7bf79088bc4584e55c46b5dad4efe22669561c538b2cacd79a89e0ddaa6af"
+    },
+    "dataList[id=10].content": {
+      "pl": "Dante, czy Kierownik pamięta? Wówczas…",
+      "kr_sha256": "cbbe195ff10e2c5d9dcce5fb3136010cb904c7b0edb6d7d87ec5a8d027cb55da",
+      "en_sha256": "4bd3dbe7813a52b46f40df6dc371a7f0b3efc6ce610d1bffb9af84468043b331"
+    },
+    "dataList[id=11].content": {
+      "pl": "Kilka dni wcześniej…",
+      "kr_sha256": "eb60592ccc324d57171d5a36e6c958205127242dcc0cf0335b5d9d70f7f9d2a5",
+      "en_sha256": "94c10ec352e37ef182f12679345673bfc457ebb981c59cf46adafd610d4a6f07"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Hm.",
+      "kr_sha256": "b5b89112c81759fac65af960b3e347d9a7f449c6f1250c37291f666dda8da4ff",
+      "en_sha256": "15629bffe719d71654e5edd29ff80b14205833f85bfd953a1ee2bebadda14f80"
+    },
+    "dataList[id=13].content": {
+      "pl": "Och! Mości Meursault, czyżby w twym codziennym ry-tu-a-le coś szwankowało?",
+      "kr_sha256": "c916cd61aa75b95824536b5883e88f7bbf286b6eacd02ca869c3b3d22852e885",
+      "en_sha256": "f353d405de243942ffb989b58fb1516ab7fee94d2dfa7a56fbc97e2185bd6598"
+    },
+    "dataList[id=14].content": {
+      "pl": "Było to wtedy, gdy zostawiwszy za sobą zamęt w Wuthering Heights, wszyscy wróciliśmy na Mephistophelesa.",
+      "kr_sha256": "f3514702783734996560343bb533165ca907dbcc8761aa5a6ef4421c492a8a9b",
+      "en_sha256": "8e95932d44b9e13991d00a7c785d27e23877a2bd8ea30e6db7c59391f7ef2bbb"
+    },
+    "dataList[id=15].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=16].content": {
+      "pl": "Przygnębienie Heathcliffa wciąż udzielało się pozostałym Grzesznikom, ale jak zawsze rozbrzmiewający w każdej chwili głos Don Quixote rozbijał ciszę.",
+      "kr_sha256": "cb7e966dfb82ed3530baba8c1344876cc332d02a0dca9e398d24111b9654209a",
+      "en_sha256": "890737519e49eebfbfa5049d5b37bf1957b65c8898e163503487828ddf763e65"
+    },
+    "dataList[id=17].content": {
+      "pl": "Odnotowano anomalię.",
+      "kr_sha256": "126c01bd285c2fd2b01b3a6225815e30a7587f1aa3c63fa0c1e671dfd37e10ce",
+      "en_sha256": "c81a446f29b970d11ed4597323793663d76ee45bf0a36e937f1f8171801bf855"
+    },
+    "dataList[id=18].content": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704"
+    },
+    "dataList[id=19].content": {
+      "pl": "Biorąc pod uwagę czas spędzony w rezydencji, powinna zostać dostarczona gazeta poranna. To jest gazeta wieczorna.",
+      "kr_sha256": "4e2e8ad4153340ce16f9e58592b92efcc7f0464cac3ab4a8d0143c0f353dedf8",
+      "en_sha256": "a196b412c5a10de1d94c72a1c42862edfdcb33f01cf2c994cd3b0cb7517945c4"
+    },
+    "dataList[id=1].content": {
+      "pl": "Mniej więcej tydzień temu w rezydencji Wuthering Heights zaobserwowano rozległe zjawisko wycieku czasu, na które nie wydano wcześniej zezwolenia. Z tego tytułu naliczono progresywny podatek od czasu.",
+      "kr_sha256": "ff89f715805eaade3efb13311460fc4240c3e2b600b551c60c9651fbd6ff39ff",
+      "en_sha256": "ea76136b99b198dbf1b17b63e0676936c6669f08a01c69e187a04242cb1e3cd1"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hm? Czyż nie zaszła po prostu jakaś pomyłka?",
+      "kr_sha256": "8c70a88097e9f140d77c6a83690be56be81de6dade77bdce490c4f06afad0cbc",
+      "en_sha256": "cff1af274b65c1e8d378f627d9429a2cd44318d7d998de449dd6b6ff86c04b09"
+    },
+    "dataList[id=21].content": {
+      "pl": "Gazety w tym autobusie dostarczane są regularnie. Poranna i wieczorna zawsze o wyznaczonej porze.",
+      "kr_sha256": "3dbf9e931bf2233ae5df40a21252156ea7d9bb3aaeeba5996acff6550445e212",
+      "en_sha256": "cbc3a3e7f44ab4d2d41ca20ce0c0cf3f92e2d80884ab35e50791d36f42a44d14"
+    },
+    "dataList[id=22].content": {
+      "pl": "Pomyłki nie można wykluczyć, ale jej prawdopodobieństwo jest znikome.",
+      "kr_sha256": "661d0d7f631340cb418e1f4d7b399205acac37b2647d493f555e9bfbf1b47ae3",
+      "en_sha256": "b7d2c6ec87b915cb6761a3692424be14a445249714a7b29b8e8817ab879e4c2e"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ach, teraz widzę. Przez brak kolorów nie zauważyłam… To nie wschód słońca, tylko zachód.",
+      "kr_sha256": "292968ee0a214e291096f4446fae2ef397bd9d860e9e7af6737d87602e965c2d",
+      "en_sha256": "3a6cdba495f06cf0998344fa2377f9500400f4a675ffba61bf462254906374c0"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jakże to! Wedle czasu powinno właśnie świtać…",
+      "kr_sha256": "bf48a66d786a924bcf12294db34090c49d13c40a919397e5716c593bad161618",
+      "en_sha256": "a0c115540d8456efd328332a394d283cdb30983708498cb30c63dd5df6d62bb3"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach, chyba pojmuję.",
+      "kr_sha256": "1eedb80da70dc14b71b6b9cb881493e07c1dbbecc93c47c58271e6f638f7f919",
+      "en_sha256": "e606233078b0541c7989dce2d5cb85b09574890917d5973d8ffe09539b5dab5d"
+    },
+    "dataList[id=26].content": {
+      "pl": "…No tak. Protokół TT4.",
+      "kr_sha256": "dba5ee44dc720bc01623ba58c4bf2b739103d0006b9badb2a6a96e0ba304063d",
+      "en_sha256": "4e1cccdbfdf6a12a2045b33eb3083ffe3e8848b4571ecff163213f34e3fc670b"
+    },
+    "dataList[id=27].content": {
+      "pl": "<…Co to takiego?>",
+      "kr_sha256": "ec748b6f3586d91b7f8da2ddc3778f8b9d3566f9a7fb58fd7e417591f2868848",
+      "en_sha256": "7566b8b9088c88978fa4136a453f0979c3e3bffc3ad39699f40dbcdffa7be464"
+    },
+    "dataList[id=28].content": {
+      "pl": "Urządzenie do synchronizacji tempa czasu… czy jakoś tak to nazywali.",
+      "kr_sha256": "5f57aa55e3280663329e650c7a3057c754f39c4b119bd074705cde16087b53fd",
+      "en_sha256": "513eebd943945404f9eda91a0cd65b1d9e70e0aee9131a95c0d475135695aad2"
+    },
+    "dataList[id=29].content": {
+      "pl": "“Luksusowe rozwiązanie, dzięki któremu wszyscy mogą się delektować wolnym czasem w równym tempie”…? Widziałem broszurę z taką gadką.",
+      "kr_sha256": "99c02f5647bc732b6d8d41796cd18ea4e9450884bba413a42a36672922753db4",
+      "en_sha256": "b35d34e240c5705f0626b32c42c031c12b1227f18e7a41bd3c515de0540ade5b"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zjawisko wycieku czasu?",
+      "kr_sha256": "15432588e0bb0ff4ad73b3be38ccaaf10ac2f8ec7285b955803cc948c95e049b",
+      "en_sha256": "f23520150eaa4a3e44266a7fd627996360757633becc0ead7a3b9f8391eb04e9"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ooo…? Tyleż uczonych słów, wcale do ciebie niepodobnych, mości Heathcliffie, aż mi się w głowie mąci!",
+      "kr_sha256": "a117e1fe1dd611c4be9c055f16c1055279fe30b357abe937c20a59b30e603591",
+      "en_sha256": "234bb91243cbbbe8a1ec867bba45130f42ea1dabc738e4ea4a3b8a4b3705d562"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Haaa…",
+      "kr_sha256": "c1de4cf1f71cf25787e9a22515b7f4ea6c0914ad1a74795e4fb8673a5e5c80ad",
+      "en_sha256": "63ece969214d92a04462ed1755903def9b613453e8831813c8fe649177f07541"
+    },
+    "dataList[id=32].content": {
+      "pl": "T-to znaczy, iż jest to urządzenie, dzięki któremu czas wszystkich ludzi tam, gdzie działa Protokół TT4, płynie w jednakowym tempie.",
+      "kr_sha256": "f58b223e6e83b8fa13b4dfbd3eb85089f276f0b3e4a6d47287212c6a53f0ca31",
+      "en_sha256": "34726d5c49ad9675b76a05a1ef4427d545ae60ef0d10172d303bc0a339a84d3d"
+    },
+    "dataList[id=33].content": {
+      "pl": "Aha…! Nic dziwnego, żem się dziwowała, czemuż ktoś tak bogaty rusza się i mówi w tym samym tempie co my!",
+      "kr_sha256": "0e7495cbab418a32f24d94ac83b9ca004bbbf667b019e42543e5f748081ab501",
+      "en_sha256": "af6a20e43a6f1565140026e5d2fc5c57021eb56f551cc1c2f66002638f614073"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hm. Wynika z tego, że czas spędzony w rezydencji płynął szybciej niż na zewnątrz.",
+      "kr_sha256": "2dc78b5741bcfb2b85a30b52cb87b4acb0537734e822012d461740ac0c47d0dd",
+      "en_sha256": "00f137ae8a0ea5f2c15e71e7af5735f5a90cdc0c66d1289fe2444c0d8783fdb8"
+    },
+    "dataList[id=35].content": {
+      "pl": "To wyjaśnia, dlaczego dostarczono teraz gazetę wieczorną.",
+      "kr_sha256": "d302a0fccffd8a02219169988b7557f0c2e4fd49da1daab13356fa927988b760",
+      "en_sha256": "ce5c45f721d398fb10b4aeb8bc65fbd7c4664d2abb29f901b8a970bd8af613be"
+    },
+    "dataList[id=36].content": {
+      "pl": "Dobrze. Skoro ciekawość została zaspokojona, nikt chyba nie ma nic przeciwko temu, żeby zająć się nową robotą.",
+      "kr_sha256": "1c731ff29489f92b2eb047e0b5faed1a348af6e95c038b99750f8dbef28e78e1",
+      "en_sha256": "54dd44b7af65982431067a6ce41f3348078836e41dab432a80fa49f85a51094f"
+    },
+    "dataList[id=37].content": {
+      "pl": "Od LCA przyszło nowe zlecenie na wytropienie Zniekształcenia. Szczegóły…",
+      "kr_sha256": "5f1a66a99766a2f06710875e0429440c57296591dacce7c021c216dfc6f85760",
+      "en_sha256": "8018f3e0d86ee714090e8189ef7ca9a40d82a48575b370727e98741cc141c60c"
+    },
+    "dataList[id=38].content": {
+      "pl": "<Czyli to, że użyłem mojej mocy w obrębie Protokołu TT4…>",
+      "kr_sha256": "70eae611b0eaabffadf1167e487c4df51fbf9b1d71a472476eb45de4b4a3d64a",
+      "en_sha256": "3d463dcbf3878884875ba420b15065c77695f7eed426d84f91527ba2fbf04888"
+    },
+    "dataList[id=39].content": {
+      "pl": "Hm… Wyszło na to, że majstrowano przy czasie już przyspieszonym, przeto patrząc z zewnątrz, wyciekło go naturalnie więcej, niż dało się odczuć.",
+      "kr_sha256": "43bec87a74818401c11547d3a0ff50dfe8cce3cf4ce518e9c2bb2ea75b57bbe5",
+      "en_sha256": "fc29462ead47a4b0d24e8cc86b483fd2d23e05bbc9eff0982b908cc8b572d962"
+    },
+    "dataList[id=3].content": {
+      "pl": "To znaczy, że w określonej przestrzeni czas zaczął płynąć wolniej. Co więcej, ta przestrzeń przez jakiś czas się przemieszczała. Hm… Zmierzono mniej więcej cztery godziny.",
+      "kr_sha256": "1cb8c8863eaf60accf5b67f46699c9d43af11e440bea336cc22560bc7bffcf62",
+      "en_sha256": "1e2d7c3a15a1d3e3ea782b757f5eab076763c9e87decfe81869c2f2150efc922"
+    },
+    "dataList[id=40].content": {
+      "pl": "Zna się pan na rzeczy. W dodatku nie manipulowali państwo czasem jednej osoby, tylko czasem całej przestrzeni.",
+      "kr_sha256": "d5e69e1ba167f54f2f37a46aba9314ea9e6a7ca887d1656c66b591934d07208d",
+      "en_sha256": "39607d05dffd1076b1c212069e949578197451d9f23b1ec727a7ff997c7cd727"
+    },
+    "dataList[id=41].content": {
+      "pl": "I to przestrzeni, która co sekundę się przemieszczała… Ech. Szczerze mówiąc, takiej sytuacji jeszcze nie było.",
+      "kr_sha256": "12b2c6d8753af85f30abeccb34e76575568419d18ba72d723374150907157d3a",
+      "en_sha256": "98ba309ae7f4cb8b30ac3f89395ba2da15965213e25626efb41c878b3876ee4e"
+    },
+    "dataList[id=42].content": {
+      "pl": "W ogóle to chyba mówili, że włącza się to tylko na specjalne okazje, bo kosztuje kupę forsy. Jak przyjeżdżało dużo gości…",
+      "kr_sha256": "97b0f7e5087f679091ef6cb817590f8bf19b4824dd64f6271766bf01b91f05b6",
+      "en_sha256": "4730f9d36b67340848b6514577412744f280bba77e5ef572795919261b0ae5a7"
+    },
+    "dataList[id=43].content": {
+      "pl": "Progresywny podatek od czasu pomnożony przez dopłatę od przestrzeni… nic dziwnego, że wyszła tak astronomiczna kwota.",
+      "kr_sha256": "74d30a409c310d26c263f1a951801b21e437db9823ddaee07d9731003559a5e1",
+      "en_sha256": "56f696ac10c7e363c21d8bec3422b8952ebf1a234bb7df699eff6e22fdae244c"
+    },
+    "dataList[id=44].content": {
+      "pl": "Skąd mieliśmy wiedzieć, że tak wyjdzie…",
+      "kr_sha256": "bc9c3dc538b1f53b6e0551d18231b902600edd0417205ef25e3bd0a976f28ce0",
+      "en_sha256": "4c40c2ce0fca40a8209aadd6fa51aadfe8c1eaa850b97f7a7a5bedbb8368619f"
+    },
+    "dataList[id=45].content": {
+      "pl": "W każdym razie, żeby uiścić podatek od czasu, muszą państwo wybrać jeden z dwóch sposobów.",
+      "kr_sha256": "cf991f83e43ab435e3a527b3678be795eaed89f2730e6434df505c1750d92a50",
+      "en_sha256": "29858fd18865e473412e17e4827515eab5b07a733b76f499b6c722d56a96d021"
+    },
+    "dataList[id=46].content": {
+      "pl": "Nie no. Jakie. Sposoby… Skąd niby weźmiemy dziesięć miliardów ahn…",
+      "kr_sha256": "0c7198ce70fc88da6030d395383c451fae575310c6fa33dac0c9b0b5d037de8d",
+      "en_sha256": "c404a838fe8c509a0da58fe362832fae1a4e356f5628f1a3e7671bbae265f431"
+    },
+    "dataList[id=47].content": {
+      "pl": "Pierwszy to zapłata pieniędzmi, a drugi to zapłata czasem…",
+      "kr_sha256": "4528fce1f06e2e54d454e608efb594ec5ba1dd9986b2f9bb6a050bba21069bf0",
+      "en_sha256": "40c68e4d68f2539130a003077689783da293b85ab9677b420f56dfc8271a218f"
+    },
+    "dataList[id=48].content": {
+      "pl": "Już to słyszałam… Ale co to w ogóle znaczy, zapłacić czasem?",
+      "kr_sha256": "5fcdb4d0b50a69919e4d400d4e28ef82f3c0d5a9771a5a420740116d3a0e15e7",
+      "en_sha256": "5b5911a8658a859553c11dfc323cea144d16e84fdae950ff324412b25cce0dd0"
+    },
+    "dataList[id=49].content": {
+      "pl": "To… Ach.",
+      "kr_sha256": "791e16dc355b6b9513b85f591028991595a6d308ec8f21f3500da634cb113538",
+      "en_sha256": "a7fd2d98f4a2978fd81759bcb22fbc1811b9ab9b8f0f736d032006fa993d67e1"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Co to za bełkot?",
+      "kr_sha256": "3ef867027171ce656041a8f0174dd8ad72751297214c0ae30c58a1518ba1d879",
+      "en_sha256": "d762ef73a76ba85bde0707098694cb8de5bc30f522b0d2b0e3590ab56fa35131"
+    },
+    "dataList[id=50].content": {
+      "pl": "Urzędnik z wyraźnym znudzeniem chciał coś jeszcze dodać, ale nagle zareagował na sygnał powiadomienia…",
+      "kr_sha256": "c35c3aa39bc0cf8b30da0e8bd8bac6726ff9c6bdeaf7d3cf19ebc5c7c4562231",
+      "en_sha256": "0092948e897f252c5ef6a8e8ca6012335f6afc61ed509ede2f9be2d3db2048d7"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Rozumiem.",
+      "kr_sha256": "1f90bc03f1d30b0046b62d66f2c2a8c77e1b4ef58ad58aa67633cb9ccda030ae",
+      "en_sha256": "ae89820d60a361e930c2ca7416bcbab5cb9dc2ec4d0c35ef5f65b5777d5e56e0"
+    },
+    "dataList[id=52].content": {
+      "pl": "Przyszła wiadomość. Nadzwyczajne zebranie w sprawie dzisiejszego incydentu jest gotowe. Ze strony Limbus Company mogą wejść dwie osoby.",
+      "kr_sha256": "dd3501eac3dbb4dc8839cefe4f3301aea7891bc97a8939acc4c5f5947bf0362f",
+      "en_sha256": "336737641654729076bae186e952603c6a08e684c47c141ea999aaebc17d98b5"
+    },
+    "dataList[id=53].content": {
+      "pl": "<Ach…>",
+      "kr_sha256": "bb0dc21d7702fae55a86953f60b19b6403c1489ac9ccaf52173efe52b832706e",
+      "en_sha256": "85243a19e9169f453b0b4b060bb5bcc51775981ed5533baedd48972b8ea12072"
+    },
+    "dataList[id=54].content": {
+      "pl": "Nie musi pan tak tykać z niepokojem, Dante. Zawiłe sprawy w rodzaju zebrań to moja działka.",
+      "kr_sha256": "67dbcf3242458306eef8c45c45e4d3473683d9c57ccaffffb44f6e35aad07548",
+      "en_sha256": "30f8b61777636502176b184c405c93c75f14bfc7451b1c9d8af497d1cbf5d96f"
+    },
+    "dataList[id=55].content": {
+      "pl": "Wystarczy, że podczas mojego spotkania z nimi dopilnuje pan Grzeszników. Ach, pani Faust. Pani idzie ze mną.",
+      "kr_sha256": "d455e6ba1367486747d25825016de3c23dc6672767a27a8479e1f2e7249472f1",
+      "en_sha256": "72d4aa4f8a03227c18d91714db8fb975221136643412ce9e86a4fd1283f01a89"
+    },
+    "dataList[id=56].content": {
+      "pl": "Dobrze.",
+      "kr_sha256": "8445741d7d6a831276e8794b874cebee94940ba0e963d4f109bf72f437426789",
+      "en_sha256": "334328a126b2f6fb3fe237920c70a4e64c64ca657fde58eee492f624684de3e4"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jeśli znowu zrobi się zamieszanie…",
+      "kr_sha256": "3c37fd894f590ca16c925afb7f5b79eaaf97861e8e85390bc5466f737d01a938",
+      "en_sha256": "ceb37d312fbc369cf6c18cade0159b1f5011dd103446eb876345b331e5c6744f"
+    },
+    "dataList[id=58].content": {
+      "pl": "…stanie się coś, co nie spodoba się nikomu poza Ryōshū… Proszę o tym pamiętać.",
+      "kr_sha256": "94826c5deca3df4e660886fbd64923ec7a16c2e0a602b501b1341b1de16fc15c",
+      "en_sha256": "382a683f66a9c3e89dfe0e82d1ec79ad453e72d89faccf67d416ca158c15fe99"
+    },
+    "dataList[id=59].content": {
+      "pl": "Hoho…",
+      "kr_sha256": "6c93a84cb3043b09e9980669d8e9e775cff5a550efd411c8e65317193d80861f",
+      "en_sha256": "2fec1346527797c77a2157c7414dd99b7b83f2b647e94a146f1c1497610d298f"
+    },
+    "dataList[id=5].content": {
+      "pl": "Określona przestrzeń zwolniła… Ach.",
+      "kr_sha256": "50a5795e6ca3153a373cbae8cabba4d259555246f0bc1009e691f198535441a6",
+      "en_sha256": "3215af93325f18a69a9cbe9905e259a1e842d69c82b479c37a693d6ea4478397"
+    },
+    "dataList[id=60].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=61].content": {
+      "pl": "Poszli, zanim zdążyliśmy cokolwiek przedyskutować…",
+      "kr_sha256": "204d34f9292a08325cc0f5b461c74ab5461cbe12b1177decce36686c8f23b218",
+      "en_sha256": "5050ab50ab16a3be02d5f308c0b3e3bf661770a758a1e2a78f3ac63f6219dacb"
+    },
+    "dataList[id=62].content": {
+      "pl": "Tu może chodzić o nasz los, a oni tak nas zostawiają…?",
+      "kr_sha256": "2cf0ccd1844211c47262e579f437e6106cd391821042a7c87d35c20973121de9",
+      "en_sha256": "34ac94a45faa8c7723b5c382ce752a8daff8a528ee222b412bf6adff7961576d"
+    },
+    "dataList[id=63].content": {
+      "pl": "Mam… takie drobne pytanie.",
+      "kr_sha256": "92b36b7e47ec2f18de2c97b905b53becc73d3c88781dcd424fc02500e52a2c1e",
+      "en_sha256": "91625e4782c9d3c170e0cdf5248a73b06f6971eade77da43535a16c8eabc9860"
+    },
+    "dataList[id=64].content": {
+      "pl": "Dlaczego Meursault stoi na szubienicy?",
+      "kr_sha256": "67a4af99986cc4d53df1ff1aa42b39ebb448114f82136bc4faaffcdba067ec11",
+      "en_sha256": "86378d8154cfaa5e932f953777f739d5ed5ea38148a67a631ac8c2c931b2d417"
+    },
+    "dataList[id=65].content": {
+      "pl": "<Co?>",
+      "kr_sha256": "15bff0b3b530a5a33c90e6e9e16f71922068ffd1cb03278de69cd170f3b427b1",
+      "en_sha256": "1df15994a7067b72a6cf379e5fc36134665148f6e449ff0a7c86d15d63e10d58"
+    },
+    "dataList[id=66].content": {
+      "pl": "<Meursault, czemu tam wlazłeś?!>",
+      "kr_sha256": "36eb17d4bea3fe8d1b60bee2b30bf5940a58aa5e7bb71d7820f549adb0de0f6e",
+      "en_sha256": "f1ca2897892f693c68cec5755ac1eab738c90ea6ef3b8374727c7f095f97c134"
+    },
+    "dataList[id=67].content": {
+      "pl": "Kazano mi wejść, więc wszedłem.",
+      "kr_sha256": "9b3b57f6f066d3610de90b8cb38d985f6246431e21fd7bbbfa46fcc35dc59648",
+      "en_sha256": "ecc32870666837519f67db2cfc33e0dba51102a13c0f86ee773c552f50a2b516"
+    },
+    "dataList[id=68].content": {
+      "pl": "Kto… ci kazał?",
+      "kr_sha256": "45d99428fc14f30659d0c302573e3ce4a7bf7e17185ea65900c481432848f68c",
+      "en_sha256": "75134f4ece897cef06b58c626a943de5f56271c5a6abf7113590b58af8492c41"
+    },
+    "dataList[id=69].content": {
+      "pl": "Ja! Ja kazałem. Chciałem wam pomóc zapłacić podatek od czasu.",
+      "kr_sha256": "62ca7707a98943fa75fbabbfea77a33f2d6c2902d2766c882acc7a81bbde4a73",
+      "en_sha256": "ff3f883a587de4a1a856757a06ae70197d6ae01b21c512d765ea6e64f2f4ffa3"
+    },
+    "dataList[id=6].content": {
+      "pl": "Zda się, że mowa o chwili, gdy w rezydencji, ścigając owego człowieka, Dante uczynił nasze ruchy chyżymi.",
+      "kr_sha256": "c090d61a252c02b61ffbee21eb5eb077d9a5450e2f38370854b9f47dd107d56b",
+      "en_sha256": "e6ab3132c0e6e511f39ddc81e68fcd4c030f976a770491005a105d65402554a7"
+    },
+    "dataList[id=70].content": {
+      "pl": "<Przecież wszyscy pracownicy mieli iść na zebranie?>",
+      "kr_sha256": "dbb394a503168ab12294aa1ef8371dc2c36defbeec8fffe605b157d7641e712f",
+      "en_sha256": "16f2fc86f4c7324be5ba7b8373bcb85423a88683e8d781a15c8f9a918afbfbc7"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ooo, chodzący zegar! Na tegorocznej Wystawie wynalazków miałbyś szansę co najmniej na dyplom za udział!",
+      "kr_sha256": "103400d39cfe6071c796c87a0d4b38e038e43a7a88254b4022b3e185d12885c9",
+      "en_sha256": "afb12f46ac227c281f28c36390d4f03e10eb5333482fd23094e56c9790706245"
+    },
+    "dataList[id=72].content": {
+      "pl": "Jak patrzę na zegar, to mi się przypomina, że kilka lat temu wystawiono zegarek z funkcją kompasu. Nawet dyplomu za udział nie dostał, a wiesz czemu? Bo jak się używało kompasu, nie dało się odczytać godziny. Wyobrażasz sobie? Albo szukasz kierunku, albo patrzysz, która godzina, jedno z dwojga! Czym to się różni od kompasu przyklejonego taśmą do zegarka, no powiedz…",
+      "kr_sha256": "d87333e1c3c8b3b9d93c3ca7f17868cc800e093a957f5303b5663ea441b3922c",
+      "en_sha256": "f9e22877f3760d90a4da40bc03110e44a2d101b9aee1d7e1686c43175dadb46c"
+    },
+    "dataList[id=73].content": {
+      "pl": "Eee…",
+      "kr_sha256": "65b1187cb88d16a32e53c5da2c3d6eb625d79da16b586bdc9daaae18a0dda977",
+      "en_sha256": "c03f60d1d7bd67e51e14ca56fbd103ff606633874f83f5f01b40156797a0a23a"
+    },
+    "dataList[id=74].content": {
+      "pl": "Ach! Właśnie, w tym biurze testowo działa Protokół TT5-2, więc miejcie na uwadze, że ci, którzy nie żyją według standardowej doby, mogą przez chwilę czuć się zdezorientowani.",
+      "kr_sha256": "d2d21ec925ef99f6afa91fd96b727d78284d4405fa72afd04c5c67f6f74d5d38",
+      "en_sha256": "dadc4ce3ba2586103303cab679ff2ea9e9ec86a98e7aad8fbca62778df924e88"
+    },
+    "dataList[id=75].content": {
+      "pl": "C-co… co takiego…?",
+      "kr_sha256": "3f6d9cd45403a15367da90602cc6f6cd1fb43c045bd60696d8f43eced5bafbf0",
+      "en_sha256": "a234d9ad8d150389e49ca273ae63ca76d746a23b30c001883472e214e2300d70"
+    },
+    "dataList[id=76].content": {
+      "pl": "Pierwszy raz słyszysz o TT5-2? Hmm~ Jak sama nazwa wskazuje, Protokół TT5-2 to technologia zaprojektowana tak, żeby wydajność czasowa była wyższa niż w Protokole TT4. Można go wypróbować tylko w kilku wybranych biurach T Corp. Jak chcecie zostawić opinię, piszcie śmiało na tej tablicy. Chwila, kto wystawił te trzy gwiazdki?",
+      "kr_sha256": "71234d99dd3e48a770e6fd30977e736a070dc1905160c37680158e086ccd1691",
+      "en_sha256": "723217664f51ef4c954ac17941f36d3e6b6c1b3541ec073caa61137ab716059b"
+    },
+    "dataList[id=77].content": {
+      "pl": "Mężczyzna, z wyglądu pracownik T Corp., zręcznie ciągnął monolog, choć nikt mu nie przytakiwał.",
+      "kr_sha256": "c60f83d57e00d86aa23f95e445cee27e87d286c5a83654b27407b7ea96105e9c",
+      "en_sha256": "29c816f30cd5e422e244c03019dd3a63c7ab41d3875b20cb025ae48c8d4bf27e"
+    },
+    "dataList[id=78].content": {
+      "pl": "Nikt z nas nie nadążał za jego tempem.",
+      "kr_sha256": "bd607ad27c14e0d2f84d9b641ad1f1eb30152446865f868206a05ca64e62473c",
+      "en_sha256": "6118932f47c64fc2cc52630abbfcea291d237a435287f6fce05c4b0c7e9f964a"
+    },
+    "dataList[id=79].content": {
+      "pl": "No dobra, jak już jesteście psychicznie gotowi, to może odpalimy?",
+      "kr_sha256": "fd56827b710334c0cb6dd5162c1ad4b8cbafb6c789e614f74342d01bc0e331e5",
+      "en_sha256": "52b363544725cfbdb4a6e922e4ac9b523deff9e79a77abf21a19c629665bcb75"
+    },
+    "dataList[id=7].content": {
+      "pl": "To się nie zgadza. Moc Kierownika działała niespełna 30 minut. Cztery godziny to najpewniej błąd.",
+      "kr_sha256": "75e6580ec4cd838671a373a8c4e0d160ed675127731c51b50b42f5f19f26f525",
+      "en_sha256": "4a9b96ad6c4f88a1d66f3dd162aeff1fae47a50e05c1531cb1b06b57054bc51e"
+    },
+    "dataList[id=80].content": {
+      "pl": "Jestem gotowy.",
+      "kr_sha256": "84f1579875d868ab17441a155c569186328e723705b48677f7fbe23b2d9f5731",
+      "en_sha256": "cafd51bb7859d65d640cf62f3750c7f8364c2b0e8c33851b4517a1da773119d9"
+    },
+    "dataList[id=81].content": {
+      "pl": "<Zaraz, chyba lepiej nie być na to gotowym…!>",
+      "kr_sha256": "ce77eb64622105dc175159195027d66a3aad6635ce9f362a3ddb14eb39d76b50",
+      "en_sha256": "e38dee8f90d4c5e469c06fc8c8137f1a0aa3e7eb7e58af9819ded83cb45277e4"
+    },
+    "dataList[id=82].content": {
+      "pl": "Lina złowrogo wyglądającej maszyny ciasno zaciskała się na szyi Meursaulta.",
+      "kr_sha256": "61fb87020ace37b8d0b20a253f7c9ccb76ceae0ede700a4dc9264178ce93aa8a",
+      "en_sha256": "d7518de2fbdf8ef23da8c24807298baa6300126244aca9cb3ea0b0f44a7efd9c"
+    },
+    "dataList[id=83].content": {
+      "pl": "Eee… czy to jest ten sposób płacenia podatku od czasu czasem? Powieszenie na szubienicy…?",
+      "kr_sha256": "4f92ccb8718f517a77a439db9f6e5f4e732388884026966179cd50e674590a90",
+      "en_sha256": "7b6298e8e4b20142a4a75afcadae28b49c320c83dffcd8bb90875bbc3e87f399"
+    },
+    "dataList[id=84].content": {
+      "pl": "Dokładna nazwa to szubienica-waga czasu. Waży się tyle, ile czasu trzeba zapłacić, a potem się ten czas wyciąga. Pierwotnie nazywała się inaczej, ale ktoś stwierdził, że 58 liter w nazwie wynalazku to przesada, i chyba ją zmienili.",
+      "kr_sha256": "b3b6cafc29d05bcd6931500616b6c2a0ded3c69d2fee28aec4ede2876346f933",
+      "en_sha256": "fd8a760f759303e6e0f1008325c0fc3658e52db1f0304ebb524258c1261f191b"
+    },
+    "dataList[id=85].content": {
+      "pl": "<Czy ktoś mógłby go zapytać, co się stanie z Meursaultem…>",
+      "kr_sha256": "0cc18b95240c38cfa7b5723be17a0393a51a73d5ece94505ae14615045780c3a",
+      "en_sha256": "d835d09a8196a023681532b5b800c2f395737806d143a20e12b7fbb175b04f11"
+    },
+    "dataList[id=86].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=87].content": {
+      "pl": "Czy pan Meursault umrze?!",
+      "kr_sha256": "0510b6e3cf2580767008a818d419e4eef832046af149909d473ef4c2a941469b",
+      "en_sha256": "31116b975efef461b3b2860afcc828cf929adadb0ba830dc161968bc3730accc"
+    },
+    "dataList[id=88].content": {
+      "pl": "Umrze?! W takiej spokojnej maszynie? Wykluczone! Tylko…",
+      "kr_sha256": "b8bd05c5a8b3f35b44bedd895a65a89c82b3e3c709c89f7eb5f62bc04a30bc9b",
+      "en_sha256": "c75867c273f1d8b9258e98c3a31839a0b913dcc8938ab38580000ec8da681b11"
+    },
+    "dataList[id=89].content": {
+      "pl": "Zazwyczaj gdy ktoś urywa na ‘tylko…’, czeka nas skutek straszniejszy i większy…",
+      "kr_sha256": "ef0a72bdb4c44d1e5d1508d70536810306561f70a795252e16d36430228b609c",
+      "en_sha256": "943302e19db573d6f3ddc00353e7048e6ea03d4f38656c523b7a7e30695c3c8c"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=90].content": {
+      "pl": "Właściwie sam do końca nie wiem. Pewnie zapłaci tyle czasu, ile odpowiada dziesięciu miliardom ahn?",
+      "kr_sha256": "3c8c1c324a3e3ff2151afccc6036fed4f0835ef9f88cdf8a942d381c3e8e1e5b",
+      "en_sha256": "43460df25be05b249928c98486f804d0b00c045f8fb2c67969457e336bca3402"
+    },
+    "dataList[id=91].content": {
+      "pl": "Mów konkretnie. Co się z nim stanie za tyle zapłaconego czasu?",
+      "kr_sha256": "0d3198eaf492fdfa2c2443be20b67568ef642666abec1334669582553455a8f3",
+      "en_sha256": "41429801655f755afaeb83c99c73a7413d9a056e8ba448670a4bdefa0547c684"
+    },
+    "dataList[id=92].content": {
+      "pl": "Chyba nie… zobaczymy pana Meursaulta dopiero za dziesięć miliardów godzin…",
+      "kr_sha256": "877cf573f31cbd593c26ea764c35f9a6b049ee02b252b4a172ef6052a49b2267",
+      "en_sha256": "45fb6165e4b6040ee8abe7dc6f0556277e8690180b333fb136fe8251a587d201"
+    },
+    "dataList[id=93].content": {
+      "pl": "Uhuch!",
+      "kr_sha256": "198cba6467661ebc1828b7701a9e1f2be935aaf8992b124558d880f58eaf4131",
+      "en_sha256": "8f13ae1efbd8d66b6a4d22b07c23f6e92c1ffce1f714c577924f15a4a31273ec"
+    },
+    "dataList[id=94].content": {
+      "pl": "Nie, to nie tak. W T Corp. istnieje coś takiego jak gwarancja czterech godzin na dobę. Fajnie, nie? Nawet w najgorszej z najgorszych z najgorszych sytuacji można przeżyć dobę w czterech godzinach. Komisja ds. Opieki Społecznej T Corp. twierdzi, że przy co najmniej czterech godzinach na dobę człowiek da radę utrzymać się przy życiu.",
+      "kr_sha256": "4a0e79fb286d6cffb043d2d5c802509f64f4b3cc3615a04c3e007d92699ae5cd",
+      "en_sha256": "8dcb7266ae23dabcdafe5a3d3a7d1eb0e84be2ed2db9edef6c81e71905bccee7"
+    },
+    "dataList[id=95].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=96].content": {
+      "pl": "No, no, no… Wyciągnąć za jednym razem dziesięć miliardów czterdzieści milionów ahn to jednak za dużo. Widzisz? Wyświetla ‘pomiar niemożliwy’. Rzadko się to zdarza.",
+      "kr_sha256": "5230713bbfa2b59304f60921b6b2dbb2dadb2914d869dc42a484d6a987b960b9",
+      "en_sha256": "75c82f2d19365dcdcf1ac4ef91aea82c533afd35f06ea242f7be6272b12b4eec"
+    },
+    "dataList[id=97].content": {
+      "pl": "…Chwila, to pan pociągnął za dźwignię z czystej ciekawości?",
+      "kr_sha256": "3fce1f59a69524df121af96432d1d58aadfd5098ba0b68f1f0eb146f90435d87",
+      "en_sha256": "1c2c41355bd8bc4bdf7023105678fb96be72dfbe1767d38d91b98c241174a748"
+    },
+    "dataList[id=98].content": {
+      "pl": "Hę? No jasne. Pierwszy raz widzę kogoś z zaległością na dziesięć miliardów ahn, nie mogłem przepuścić takiej okazji! Nawet wygrana w loterii czasu nie daje dziesięciu miliardów ahn przed opodatkowaniem, a tu ktoś ma tyle długu. To okaz godny muzeum.",
+      "kr_sha256": "a54e667ebb8c6fb3ea7582affa964b85f8705991791f8d137ce6baad3b607f74",
+      "en_sha256": "52113925a0ab6fed14250083e2adc700db1b18696860c92d1b030fba2e0bea8c"
+    },
+    "dataList[id=99].content": {
+      "pl": "A poza tym do tej pory na szubienicę dobrowolnie wchodzili ludzie, którzy zalegali najwyżej jakieś 150 godzin, wiesz? Ci z większymi zaległościami uciekali, żeby nie wchodzić, i tylko płacili jeszcze więcej czasu. Kto by pomyślał, że ktoś z zaległością na dziesięć miliardów ahn wejdzie tak potulnie.",
+      "kr_sha256": "c50288f989df21eec2dc60ae02f595d5a852b3e4b20949b5e729c26587ee88c5",
+      "en_sha256": "4d69f59df414df4d1464c427a61a6283842ace19b42437a666c56533a1d499b5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ach, nie. Jeśli zważyć, skąd wzięło się owo dziwne wrażenie, gdyśmy opuszczali rezydencję… to raczej nie błąd.",
+      "kr_sha256": "ee004ca29e16059cb011bbe1c9c8855eb0728fb959f256abe6ec790ed26cb7e2",
+      "en_sha256": "ee624eff54ab54313323836531b0d3c68498971ed109e668a884e6826738b073"
+    }
+  }
+}

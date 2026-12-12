@@ -1,0 +1,579 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Autobusołódź wciąż tylko dryfuje przy brzegu, znudzona i bezczynna.",
+      "kr_sha256": "c7c2e69a7d32619c8f5e45d372eb95843c38c2b26a8e9bd947626c5e98e161e0",
+      "en_sha256": "212018bddcf3f159f0e6157bf8b35976148968406cee649a5f3a405d8cbc57e4"
+    },
+    "dataList[id=100].content": {
+      "pl": "No, rozejść się. Kierowniku, proszę szybko coś wydobyć i wyłączyć ten alarm.",
+      "kr_sha256": "c4ba7ef924b0ebdb114f9981531028b6253942c3e122510aba575e72da907a10",
+      "en_sha256": "5020e929e4617815fd6cb1193bd4c6ecdd969591c154228c40a08865b3361a78"
+    },
+    "dataList[id=101].content": {
+      "pl": "P.R. Nawet jak wyskoczy coś nowego, i tak skończy się na łażeniu za Tylne Drzwi.",
+      "kr_sha256": "4d295e88e2908f7ef38aa0eb0056fee5ad3672360002ef0489856596f32ed6a2",
+      "en_sha256": "d8c8bbb8852adc3d059c99dfa8e63bf5e4d779796e9e22a904869d193ddc1f63"
+    },
+    "dataList[id=102].content": {
+      "pl": "A jednak~ kiedy indziej moglibyśmy tak beztrosko próżnować?",
+      "kr_sha256": "b9c3f53202828d2831b359d6cf5260735af1732f8e38f6543e870dc685305c9e",
+      "en_sha256": "9125613157e80b3cbd2a903c339665fac653cd3dd4d495fce055040843e38954"
+    },
+    "dataList[id=103].content": {
+      "pl": "Powiadają, że błogosławieni, którzy czekać umieją.",
+      "kr_sha256": "807aad38c09e151fc8969a2d485976471b8b93bdadeff00801f012a76a6e9886",
+      "en_sha256": "a84a47849ecd8327cd22f26833dc2ccbc6ffa5af16206ed14bcee15bfb4adbe3"
+    },
+    "dataList[id=104].content": {
+      "pl": "Każdy rzuca jakąś uwagę i wraca na swoje miejsce.",
+      "kr_sha256": "7867d6d4c438111468d1d35be4376aa759f8d9dd7fc429c376487d4fc5140be4",
+      "en_sha256": "eac09c48d785e07ec6123c7a21f10e929ff1917fab1f209237b20e58e8f1e66a"
+    },
+    "dataList[id=105].content": {
+      "pl": "Kilkoro wychodzi popatrzeć na jezioro, które pewnie zdążyło im się już przejeść. A może po prostu idą sobie westchnąć.",
+      "kr_sha256": "7f8d609a44329c1b9071820bf3b3163196967fc7ba49ae95a6420c75bfaad6f6",
+      "en_sha256": "c92a5c1add72b90a0bc4bc253adf2574c74bd36e63b35626dac491ed7002574f"
+    },
+    "dataList[id=106].content": {
+      "pl": "…I wtedy podeszła do mnie Outis.",
+      "kr_sha256": "dde56fcd1dbe8e59a7bca5af1766faa973cddc3b7b60b61cb0f9a3c6a46be3c3",
+      "en_sha256": "6ceaa5caa3dfa7d92049c42ae5495083ef67b31603c1e7d7fbf6f7a4a4017c84"
+    },
+    "dataList[id=107].content": {
+      "pl": "Kierowniku, czy to pana nie niepokoi?",
+      "kr_sha256": "652cf2af0d7351ac3585d9807e3fcd00753b73342ef98a6344ae8d5b747d1c18",
+      "en_sha256": "d83b71d1a1903150a5fbee099a563f842d7d6416877f6950a86e1ae0dba3afff"
+    },
+    "dataList[id=108].content": {
+      "pl": "<Hm?>",
+      "kr_sha256": "249bce852759513f5ef4920dca7513a42343bf7383cf7063235936e976377efb",
+      "en_sha256": "52f54206bda4aa3ed112bfb4ba59c67c997521f3d8d16b6b1d6fd8e0d476a70f"
+    },
+    "dataList[id=109].content": {
+      "pl": "Ta dziwaczna uczona powiedziała “na razie”… Coś się za tym kryje. Mogę to zbadać głębiej.",
+      "kr_sha256": "2b86a93e673961a3078f5a456a19eb766529f393f1fb73c9d02fa25f0c36c772",
+      "en_sha256": "2b5092c4733f32dea2889f67be0c4444ff24d43f0d0f7b1168b47fc2a4d35d45"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Nie.",
+      "kr_sha256": "607dd0b12068c856c9c90afc7fa986310f6d6348dc5cc12887ad2cc77ab48770",
+      "en_sha256": "6ab5696281fbb3c372ffe992a648424284e45d4a3b393f3065ce530fffe9294f"
+    },
+    "dataList[id=110].content": {
+      "pl": "Faktycznie… Faust pewnie wie o tym zjawisku coś więcej.",
+      "kr_sha256": "dee56dc8748309270a9f76f94d4bf07a07d3b3f211ed515201bbd37760a02bd1",
+      "en_sha256": "54780e2b1f1ae069c82dfb842c85b94c5e87f25fd42852097a6c7963d2687419"
+    },
+    "dataList[id=111].content": {
+      "pl": "Ale skoro mówi w ten sposób… to oczywiste, że nawet zapytana, nic nie powie.",
+      "kr_sha256": "339d1710a72ca15e030fc9aa74b100bc77929c24f904f53a5b7e5760c639de36",
+      "en_sha256": "ed76323a662ccc32dc545704c2bec9e07e4cc129c4cdff49236637467fc0f503"
+    },
+    "dataList[id=112].content": {
+      "pl": "<Nie, trochę mnie to niepokoi, ale… teraz i tak nic nie zrobimy. Po prostu dobrze to zapamiętajmy.>",
+      "kr_sha256": "755d6825c72dac45fef967db42b09baa3fbe478c812884582fce76e664188506",
+      "en_sha256": "56c75d016a73f095c7bc1d3102775e00dddcba0bc14ee0627588bf74fb0f6901"
+    },
+    "dataList[id=113].content": {
+      "pl": "Outis odparła, że rozumie, ukłoniła się i wróciła na swoje miejsce.",
+      "kr_sha256": "8c00fc6dc14d3034b8fa4f0eeb815a70fcaaa0b68775ade437400ed9759fbc53",
+      "en_sha256": "c0ec3757df4384d1c73a93d412f9a4be06853fb4f325ed35ace021a25bcaa53d"
+    },
+    "dataList[id=114].content": {
+      "pl": "No dobrze… to może zrobię to wydobycie, jak mówiła Faust.",
+      "kr_sha256": "0f94547b2836caae2ff58ff6b9c7b68731a02c067925ec707c80349e9da58be6",
+      "en_sha256": "29029843620544c4315310734b141aa226f48387712ed3838a55740c151cb668"
+    },
+    "dataList[id=11].content": {
+      "pl": "Vergilius zmarszczył brwi, jakby coś mu się nie zgadzało, i obejrzał się na Faust.",
+      "kr_sha256": "ffd40aa924b77eff66803f4e923954356f88fa23f72e6b0150b365880ab91e3b",
+      "en_sha256": "c4015e5de0301c3a7dbbf53599b5d92d0e4d76fc725416e7415d21070af82a38"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wyczuwałem w nim też, zupełnie do niego niepodobne, lekkie zmieszanie.",
+      "kr_sha256": "fe028d684f00754195b1e0fa89ba8db93d990a0c59dae1e4e352e30991dd152d",
+      "en_sha256": "2a1fe37ca0c59c1bb375cbb05d2f9f70fa0bb07f871b2446aaddc901e86a1b17"
+    },
+    "dataList[id=13].content": {
+      "pl": "Alarm, alarm. Mefi płacze, jakby miał pęknąć. Mefi chory?",
+      "kr_sha256": "6045532c98a76fcb0079cc372067995b085d916b7aed44429d492b6878cbcf8a",
+      "en_sha256": "37e4f1701a825c215ec819d790d023f36f95a7c09a74d1727b76abef52e70fae"
+    },
+    "dataList[id=14].content": {
+      "pl": "Pani Faust. Nikt mnie nie uprzedzał o takiej formie powiadomienia.",
+      "kr_sha256": "8bda78c37beafb1af8c108d0e6667d5382ac59061b7be6efe1cbd03bc450b48b",
+      "en_sha256": "3b26c901e1ff3226dd277d1af2217d6cb407cdd4b0f1ae034f9d1370f978172a"
+    },
+    "dataList[id=15].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=16].content": {
+      "pl": "Najpierw sprostuję nieprawdziwe informacje. Mephistopheles nie jest rzęchem. Nie wykonuje też czynności jedzenia.",
+      "kr_sha256": "4ae29ff23df7980cee9952bd4238c7ec1aa0cc175d562533f551b1356c56bfc6",
+      "en_sha256": "72b3a6000e686ae198c38567078f3cee2199cd37ac0cde402ac363dc31c24ff4"
+    },
+    "dataList[id=17].content": {
+      "pl": "Owszem, w celu uzupełnienia paliwa okazjonalnie korzysta z podajnika Enkefaliny w silniku, ale nie stanowi to problemu, a nawet gdyby coś poszło nie tak, po pełnym rozebraniu na części wszystko da się naprawić…",
+      "kr_sha256": "fc138bacfa55d47462b3ac2bd1c5ad13ff7f6c0ecaa3e36b108c8969e2ebceba",
+      "en_sha256": "eccfc9bd53151ae1459a3f8721ea584b8fddbdc4e261d91a29d8d78fa77f4d14"
+    },
+    "dataList[id=18].content": {
+      "pl": "Tak się tylko mówi! Tsk, to co tu się, do cholery, dzieje? Brzmi, jakby zaraz miało wybuchnąć!",
+      "kr_sha256": "da247a0958500aaba4c0a41f102fc497fa019b9e82d3777eda9c76ff047b191a",
+      "en_sha256": "4f5c0f6a16d944a3f3408dd6b5f24aa382bd8705fe0349b26c737d067b67dd88"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nazywanie Mephistophelesa rzęchem oznacza zlekceważenie projektu, w który Faust włożyła całe serce, i…",
+      "kr_sha256": "19f201991e91a051c3f4cdca3131be747d2d1ba0c8bdc8184caa01f2ad0313f8",
+      "en_sha256": "72242f0ef593082e0b73269d9de8db8599418d339ccbb6acfd5e44691638cc3c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Był czas, gdy na nudę narzekało tylko kilkoro Grzeszników, ale utyskiwań przybywało z dnia na dzień. Właśnie wtedy to się stało.",
+      "kr_sha256": "1aea7bd817bab448e263835e2392a16691c0f23b4d24ef412c6dc9d5ccc8b925",
+      "en_sha256": "0585674204be834973ea5bf56b29c73b58c05486e2d380ea9e8e97ad11284261"
+    },
+    "dataList[id=20].content": {
+      "pl": "Panie Heathcliffie, jeśli pan nie odwoła tego, co pan powiedział, ona chyba nigdy nie przestanie…",
+      "kr_sha256": "e7dadc8f9d3d9adf4844dcdb72711c558090e69b62669a0c8f0bc62234fcdc11",
+      "en_sha256": "51ad80a0a0565860592b79219006c365ee1854f950dfdf97d342c17fcd73b77f"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ha, cholera…",
+      "kr_sha256": "7358c164f85b6552d01efcdc23a7e75b3fa9d68a246dbc2161dfff1c36dbe4c3",
+      "en_sha256": "7cf53d03db0d5ef672296d9d3b8978ce81caa40b5c3dfe640d37390500721f63"
+    },
+    "dataList[id=22].content": {
+      "pl": "Heath, odwołaj to szybko… Co, jeśli to naprawdę wybuchnie, zanim usłyszymy jakiekolwiek wyjaśnienie?!",
+      "kr_sha256": "578b6a8aff4eac42d7348fb1da5e80d2451b985f0e658dd3ebd95631438af603",
+      "en_sha256": "01f9f58a42f636e40347f22dc3df97298aeeb7416879b98362e7988cba3f78e4"
+    },
+    "dataList[id=23].content": {
+      "pl": "Khh…",
+      "kr_sha256": "fa6dfbfab24b1bf2fb0a3df82374200d805cb40a442c44b743019cf46fcb139d",
+      "en_sha256": "06291b224a144910230c82e405033b9c44430e653d65e3e83990a7a1576c2cdd"
+    },
+    "dataList[id=24].content": {
+      "pl": "To, co powiedziałem wcześniej… odwołuję…",
+      "kr_sha256": "c851fe0e9d474b975cb6db3688f7e816bebcfb8debb2099dcc9953c26d861c71",
+      "en_sha256": "feba8f728e59a4213a3e0159a0ce39e079c13a260a186d6ae2bcefb446a89c45"
+    },
+    "dataList[id=25].content": {
+      "pl": "Określenie “wcześniej” ma bardzo szeroki zakres. Faust nie wie, którą konkretnie wypowiedź pan odwołuje. Za to Faust może konkretnie wyjaśnić, w czym przejawia się wspaniałość Mephistophelesa, weźmy choćby tę śrubę.",
+      "kr_sha256": "0cd1e117e81164e0b3bf7cd4671d5af0b8a811524667d7bdaa31f21d2aa614d6",
+      "en_sha256": "840c16e635a64d9cfa2794ce5e76be0ebc12aef481326ead9673ff6593fe5ab6"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ten! Autobus! Że rzęch! Że coś zeżarł! Odwołuję! Przepraszam!!!",
+      "kr_sha256": "6a373a0d425c8d9b5485a10c3c81d885ab1af5f8f519248861c328faa22f6b5c",
+      "en_sha256": "b17063385f0e1f80950fdcd2542eea27326f10850f5f08963e84147af6cf6d23"
+    },
+    "dataList[id=27].content": {
+      "pl": "Krzyk odbił się echem po kajucie… i zapadła krótka cisza.",
+      "kr_sha256": "a2fd12717b9709d6550f3e752dc3e90f7cbe079a64484f2a39022fbc4446fc56",
+      "en_sha256": "fc8aa7d7172c8b634bf990ac9a0b2760fe59435ba9981c1e7fe114fd9498eb39"
+    },
+    "dataList[id=28].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=29].content": {
+      "pl": "Na twarzy Faust chyba przemknął uśmiech zadowolenia…",
+      "kr_sha256": "54497f970ac2c8bfa22e0c7ba8af3b2eb95bba3e01281feab5826ebcbdf14445",
+      "en_sha256": "f9d063115d34664777a32ebc55371990c77090deb77331e828af06ae733591d2"
+    },
+    "dataList[id=2].content": {
+      "pl": "Łoo! Ale mnie wystraszyło!",
+      "kr_sha256": "59b2d5bce0ba4a400c0198b84b465917e814fdae812104293890d7c56ddfb200",
+      "en_sha256": "153744f8d199d75152dea4693c5f9102f814a4498175d718c1f42f236d6bf7f4"
+    },
+    "dataList[id=30].content": {
+      "pl": "Dobrze.",
+      "kr_sha256": "294956de49198fb271ef30bbbd6a0b8a013e2c87db67603ad1a3be2aa35f77d5",
+      "en_sha256": "2c33dcef91e066247cc05cc403f99dcf572e5bb8f45656fec462270e689916b6"
+    },
+    "dataList[id=31].content": {
+      "pl": "Skończyła się ta farsa? Nie jest szczególnie zabawna, więc przestańcie wystawiać moją cierpliwość na próbę.",
+      "kr_sha256": "18fc61e1f9ddd720576ca2148dcec533c535edae63af3ee441720106e78ba82c",
+      "en_sha256": "e3c556dcebeeed355d248ccc6f4b8b261da43defad81e254f271620dae31c4b9"
+    },
+    "dataList[id=32].content": {
+      "pl": "<No właśnie, ten alarm brzmi inaczej niż poprzednie… Chyba nie chodzi o nowe drzwi.>",
+      "kr_sha256": "ab6fd0be00674455c4b039b5e366d0ddac61a4092cbac750a1535ca9b3351484",
+      "en_sha256": "90495dd18ae9171a8e58c8719285c6cc8b1aaa61946b3fe43ecc604cd87908e5"
+    },
+    "dataList[id=33].content": {
+      "pl": "To proste. Nadeszła ta Noc.",
+      "kr_sha256": "17d17df32d0e3b02f93da7c56e06407fdd3fec6c0d19fa8c77dc9e9afbf06a66",
+      "en_sha256": "2e84b5d7474b1c24fc278e60713e28e44859649294c3898427fd84954b8e9de6"
+    },
+    "dataList[id=34].content": {
+      "pl": "M.P.L.",
+      "kr_sha256": "3ee8f86e9afebbb6535aa455f677135e1f2269d5a41645a94683252ef8b2a690",
+      "en_sha256": "bd26d36c6477f660835b0f6f2b2ff4dd446c67484affb71c31c15b835c390a34"
+    },
+    "dataList[id=35].content": {
+      "pl": "J.Z.U.K.",
+      "kr_sha256": "986430eeb59eaf7bbabb4776126e137df001e06d69e9bfe2ca86623564ab6b31",
+      "en_sha256": "b96f362b76f10f3d8538bfef8a8bcd4ea7969619546726ad7c1fdb38e428a850"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jak zdenerwujesz… to… kark…",
+      "kr_sha256": "9d948bb37ef96545c6e13db537df7db6e48c50063fbb6fce5e663c4e25d85c68",
+      "en_sha256": "97da515994f2387ffdee4c8790597badfc7a7bf01a85c7c6f57095f31f6a188c"
+    },
+    "dataList[id=37].content": {
+      "pl": "Wygląda na to, że nadeszła Noc Walpurgii.",
+      "kr_sha256": "e6d3b3877e6308e722b4a33e183edd12747c51e28f78ace61330084c5a5fc686",
+      "en_sha256": "173bca2b0ac8bf0ba8368d02af2c31c43d2a2ee2a5985493168d10c6138847b2"
+    },
+    "dataList[id=38].content": {
+      "pl": "Teraz nie jest noc. Przynajmniej nie na tym wybrzeżu.",
+      "kr_sha256": "70fbd1ab4920798aab654f9323ec3ff3f2369ba34332e771a19d7f957b3b401b",
+      "en_sha256": "9fcc6c89eed75006c69db294f7c801f04bcbfd7a9e14d7700f13d41a1c1a213e"
+    },
+    "dataList[id=39].content": {
+      "pl": "Nie mówię o nocy w zwykłym sensie… o zjawisku, kiedy słońca nie widać na niebie.",
+      "kr_sha256": "a2fd2d52b2d8f929a9934791f500bc7de1095332955df6922d258fafebde91ad",
+      "en_sha256": "89539ec97d6a8637b30d41794ea810b63597294dbcb919af09a1cff50a02106a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nagle w kajucie rozległ się przeraźliwy alarm.",
+      "kr_sha256": "f833b995ecd99bea6dbe3d33c1c86e0865b8a61f1a2124e12189193fc7fa31a2",
+      "en_sha256": "d41007d6cb781d029c76e13d2dd91dd74f49f6597a7edab4a45b553182c3eb30"
+    },
+    "dataList[id=40].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "6e72d95cb4b4fe164ee677f8ddce4bde2e5af04e9e282ccd4a2a17fa6ec71d81"
+    },
+    "dataList[id=41].content": {
+      "pl": "Z pani słów wynika zatem, że to nazwa nadana pewnemu zjawisku.",
+      "kr_sha256": "97fcb83f9b2b09f11918312400dbcc2ef48cc217fca5cec23c0885f535ae35f7",
+      "en_sha256": "7555fba41ee4d4a6f1bbaa0133be062f6bc36f2531f1548de822211666d7d7e7"
+    },
+    "dataList[id=42].content": {
+      "pl": "Może dlatego, że fale ucichły, ale twarz Yi Sanga zdawała się odzyskiwać trochę życia.",
+      "kr_sha256": "2dd85401602e6b2fec71f1de8c01085bbc410bff531470d351d880d344d8aaac",
+      "en_sha256": "af86d4007d85a3183603cce81ed3098752400beef1c42f7065d9771c564bb184"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tak. Silnik Mephistophelesa ma wiele funkcji, ale państwu najbliższa jest zapewne ta jedna: wydobywanie Tożsamości i E.G.O.",
+      "kr_sha256": "ee8d55ad7c447e22e1eed19c6e7e11f4dcc3398429c4185ebb4aabaa08b9a02d",
+      "en_sha256": "c7609403e076f5cfa47f3a6c68299f4656a0eb7468ce122a6b76ae2bfa4c3af4"
+    },
+    "dataList[id=44].content": {
+      "pl": "Jednak zakres, z którego można wydobywać, jest dość ograniczony. Stopniowo się poszerza, ale…",
+      "kr_sha256": "d4497cda7cfbc25d387238f9772fa78d07476b27f62d95afc1535ef4e5931d4c",
+      "en_sha256": "f3410af321899d023bb5311383d7f2ece1f678fc2fcd190ce99739aaf528ec7a"
+    },
+    "dataList[id=45].content": {
+      "pl": "To też ma coś wspólnego ze Złotymi Gałęziami? Miałam wrażenie, że w miarę postępów naszej podróży wyławia się coraz to nowe rzeczy.",
+      "kr_sha256": "2aed8dba76357765cc2626ace965e54738fa5fe794594b873933629cf8c8b65a",
+      "en_sha256": "e1b7743b7faf44bfc6a75c8303ec868ee804a3e1916057378733500d2382eca0"
+    },
+    "dataList[id=46].content": {
+      "pl": "Nie jest to zupełnie chybiona odpowiedź. Zakres wydobycia stopniowo się poszerza zależnie od tego, czego doświadczają Kierownik i my, Grzesznicy.",
+      "kr_sha256": "9217216c7493c5a00ba8a6b4b32337aacac8672ce376912123a5b36a65a9880b",
+      "en_sha256": "4285fbc0aa4e21f569fb261bd0c8bd936c4694c310c220001e333b9135b9dccf"
+    },
+    "dataList[id=47].content": {
+      "pl": "Zwykle za takie wydobycie trzeba zapłacić… ale, jak państwo doświadczyli, bywają karty Tożsamości, które wyskakują znienacka. Pamięta pan, Dante?",
+      "kr_sha256": "56e4e6cf9e37b8603139b3e3b72ee5317c7d4d4190aa48fd75c038ceb2f62ea0",
+      "en_sha256": "33551b0b7d943f07c355a91d0a7a12b11df70fa0a5dd249afc10a5966ac352a3"
+    },
+    "dataList[id=48].content": {
+      "pl": "<…Ach. Były takie karty Tożsamości, które silnik po prostu sam wypluł.>",
+      "kr_sha256": "dc096c8fb403e6debe3e39a8bb5fed1506e1cc27d69a0b27b18cc2141a61ba68",
+      "en_sha256": "982641b8f18b19147c27ad29730c672ddf91025ef77478bc90c8b819e7a85236"
+    },
+    "dataList[id=49].content": {
+      "pl": "Chwila, chwila. Nie nadążam…",
+      "kr_sha256": "a9b2a15c366794aa948dd3618778f20c12e6f62a2d1a4a6abc95a04986ce2746",
+      "en_sha256": "30e8dfb2a8d22e6ee1a00d3b2ced5bc9dfa5e9de0c3c2842d528895c87d5baae"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ten sam dźwięk, który słyszeliśmy już kilka razy… alarm, który rozbrzmiewa, gdy pojawia się nowa fluktuacja, ale ten wydawał się dużo głośniejszy i bardziej świdrujący.",
+      "kr_sha256": "dd232b7630d89020c881c121f33471496b0b0822a50772cf4dd4d8cea42982e0",
+      "en_sha256": "81d162c67eceba98287238fe820e05ec78c0b134056de13e07ac0596556c369c"
+    },
+    "dataList[id=50].content": {
+      "pl": "Co to znowu jest ta karta Tożsamości?",
+      "kr_sha256": "6d880a04e2e028d3745289d4b8b4a8512e5099a6fa713fadd7794317ea8be62e",
+      "en_sha256": "38a875246c3f704155597851c7cc23db8ff1d251a49a429cd0bd59a8f3334af5"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie wiedziałeś? Hmm… Ty, Heathcliff, zawsze interesujesz się wyłącznie tym, co cię interesuje. Trochę ci tego zazdroszczę.",
+      "kr_sha256": "48e363f29f33a3356aa8cacae90d3de1aaf15b9519ab3a78ac5e87983227aa6f",
+      "en_sha256": "ed7683310de983fa1fd90a35300bd714b36522cab9c84417dce2d303db04acbe"
+    },
+    "dataList[id=52].content": {
+      "pl": "Chcesz, żebym ci łeb rozwalił?",
+      "kr_sha256": "515210e5bf8384027c4776e070d768600fc108038a95b69776d9653547d74c7f",
+      "en_sha256": "4b0d55a08996a8d196779b5fb2ea92a34761f9733fd1d6e5f7a1d50bc0d7640c"
+    },
+    "dataList[id=53].content": {
+      "pl": "No już… dajcie spokój z tymi kłótniami. Nasz jegomość przewodnik już patrzy na nas wilkiem.",
+      "kr_sha256": "ee3cda971516116e62ad8f27921d7f59c332268507514b114465068c3ecc16e8",
+      "en_sha256": "91c69ff39402cc45678165ec7dc27e9bf6347d11203bbbb2be73a192f26bb47f"
+    },
+    "dataList[id=54].content": {
+      "pl": "W każdym razie, no, to… to. No wiesz. Szef co jakiś czas wyciąga coś z silnika i przynosi.",
+      "kr_sha256": "bfc543bc79bb7ae74d4cdca7831c08a7b20d0f733c5aef6f9187c3f29eb71964",
+      "en_sha256": "4b3a579686d3942b04f4cd8dbfb67381eafeb60e9791279a2fb8155d4d9294ed"
+    },
+    "dataList[id=55].content": {
+      "pl": "Inny świat… tak to szło? Lustrzany świat? A, no właśnie. W każdym razie chodzi o te rzeczy, na których jest narysowane, jak wyglądamy w tamtym świecie. Takie małe, podłużne… prostokątne coś.",
+      "kr_sha256": "9d9bc184be5fd14ea07265369ca33cd5def5e1afee06202bd1369367729a1ce4",
+      "en_sha256": "66c85a069f6147f436bd867f0a76d559178fb65fbf0fde6095b5e0e894c01893"
+    },
+    "dataList[id=56].content": {
+      "pl": "Zgadza się, wyglądają trochę jak kamienie do mahjonga, prawda?",
+      "kr_sha256": "df02c5f96041dd9eeb86fd9bf4ec551fcf1cfde4d933d9c934214c1856ba7e99",
+      "en_sha256": "8bff3e7fae4393778ca834f324e0e5dbacab949ada9a3c5418ed316b16062073"
+    },
+    "dataList[id=57].content": {
+      "pl": "A mnie się kojarzyły z wafelkami.",
+      "kr_sha256": "0abd8f1644e59f707c96b7a02a860a3e7a74ec58e4152773568547cd156bdafb",
+      "en_sha256": "fb82c1ddd62be7f6be917b84c35a79063661d4c57b95f50e30838b603bfe90ee"
+    },
+    "dataList[id=58].content": {
+      "pl": "Przedmiot, w którym zawarta jest Tożsamość, wygląda zupełnie jak karta… Toteż z czasem zaczęto go zwać kartą Tożsamości, jak mniemam.",
+      "kr_sha256": "8bda486d145128cbaae26905d2901b6814f7370b93fc33badf04348aa9d546c6",
+      "en_sha256": "d5b8fff3316479ea047b8fe759027da2436becfec6283d86207aa873638f019a"
+    },
+    "dataList[id=59].content": {
+      "pl": "Czyli… zmieniamy się w kogoś za pomocą tych prostokątnych zabawek?",
+      "kr_sha256": "50c0e80bca53cd33df9b33db63e4d9637104aed7f618435bcfbf7deb5e1f4b6e",
+      "en_sha256": "7d6f7456f5ce94226f9742937453ab821b9bd1ae4c0880f670aded26f3d43b34"
+    },
+    "dataList[id=5].content": {
+      "pl": "A do tego…",
+      "kr_sha256": "d486c013010aedac079eecf9ff054f46ee01fb5863069d1f8189150d6bfd358c",
+      "en_sha256": "354442d4410ce5fab15042a289615c95c9d7dd53d96fd22aaacef4ebe0be1b5c"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ja tam nigdy czegoś takiego nie używałem.",
+      "kr_sha256": "a4049b9364c7e139330bd5a4aafebbece65b25155ee3d9166c1de9336f84f155",
+      "en_sha256": "3106afac67090e9e99e13c0ae1efeba8003fadca1467f806fc8c015e76140c70"
+    },
+    "dataList[id=61].content": {
+      "pl": "<Bo to ja ich używam.>",
+      "kr_sha256": "27e92253eb23646dfcb39b0679e8d7ad0af336866a87eaafda75d396f928c516",
+      "en_sha256": "472fe4d289ae180e98f073fd9eadb3d8c6aab61703612d80354aace8840c2360"
+    },
+    "dataList[id=62].content": {
+      "pl": "W terminalu Kierownika są wyżłobienia, w które można bezpośrednio wsunąć posiadane karty Tożsamości i E.G.O. Kiedy któreś z nas staje do walki, ma to swoje odzwierciedlenie.",
+      "kr_sha256": "d5cc863fcf691b5a937c28a388c0e95c79ee1b473236d795a8aa03e618b0778a",
+      "en_sha256": "369d4cf465fd7cb2d2216e50e6cdeefadabc92220dbfdaf989eedbd641f507fa"
+    },
+    "dataList[id=63].content": {
+      "pl": "Zastanawiałem się, czym ty tak ciągle majstrujesz przed walką. To przy tym grzebałeś…",
+      "kr_sha256": "d15d7e98bfa24cfbab690f7f65de9ba860e644301d1049900ae788934b6dcfd9",
+      "en_sha256": "5166426eb464f1ebd118b050142427e86489f2c674a711b8581ffb54603cdf8a"
+    },
+    "dataList[id=64].content": {
+      "pl": "Heathcliff najwyraźniej nigdy się nad tym nie zastanawiał, bo zrobił minę, jakby odkrył coś zupełnie nowego.",
+      "kr_sha256": "0659935728d6f915d4bdef52d34576f5ebd45f0c8cbfc6bf08ac14d1d567628d",
+      "en_sha256": "7549c991f80a3a029940944b0b2917c0e0d81e5dd550adefefffa8010c0c7957"
+    },
+    "dataList[id=65].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=66].content": {
+      "pl": "Za to Don Quixote miała jakiś smutny wyraz twarzy.",
+      "kr_sha256": "a26cec00b319303bccb270ccfc4a366f552e4c5dbe06223c4afe4e3c7529166b",
+      "en_sha256": "52670f3ac8ca5a1bfd8b7e4e574cadf701d3439a960d2cd7b45cce3790b1b313"
+    },
+    "dataList[id=67].content": {
+      "pl": "<Don Quixote, coś się stało?>",
+      "kr_sha256": "44d67520d0247944c6e45dcdc4550389e89ad1e1604416de898f9b5f11bc07dd",
+      "en_sha256": "f93565bb3144ff5fcf31afcae264645e2ef3f2cf119b56cf2adde5dba439dde9"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ach, ja jeno…",
+      "kr_sha256": "01a0da960f91460ac1438480c4d5062a408679bac9d89fb1ca3dfd7626772593",
+      "en_sha256": "d6a9cdce9d518d0559cef13125a253184fbec13e37827e6b1e49011192b011e8"
+    },
+    "dataList[id=69].content": {
+      "pl": "W takiej chwili waćpanna Ishmael rzekłaby “To ty jeszcze tego nie wiesz?” albo “Żałosne”, a tu ani jej widu, ani słychu, przeto smutno mi na sercu…",
+      "kr_sha256": "f29e6616c23e50f103c70b2dfd0833224987b4283afaade02c87074669985a05",
+      "en_sha256": "1f66208111f4a43c62cdd5700fdfbd3f4f005f3b47d37adde0482b2bc5019a6c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Co jest… Przecież nigdy dotąd nie błyskało takim kolorem, nie?",
+      "kr_sha256": "e2784cdce6d8a0d0113e915b34ad5e25209e25bdb6eabe22a99a7c5689b9aeaa",
+      "en_sha256": "a40f0d1d11de8e6846aedcf01acc92fa108bd56f2af5ed58ed68eefcdfc867a7"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ach~ No tak. Tego tu brakowało.",
+      "kr_sha256": "6c219a12b15c892532e3be8fb2e87e46b1cb595563904c2cda610c1e3105ee47",
+      "en_sha256": "e12bb53409b296b8da0c416562ca36a9bf09ffd1fb23a237b10b4cd116a11dda"
+    },
+    "dataList[id=71].content": {
+      "pl": "Wy gnoje…",
+      "kr_sha256": "fb1936a1093d9787b370aab1a250e9de49a52658133ab77540bffe5159753b2a",
+      "en_sha256": "3057ebe5f6e7dde8d8e595ebf2bbded3c3c1515790a1b5acdc821c31e6c7a195"
+    },
+    "dataList[id=72].content": {
+      "pl": "Dość.",
+      "kr_sha256": "184517b12c11db2b831564d873f3c3c8bc0d03c45724ea27032817a31ed9e174",
+      "en_sha256": "eb4fe444eeba5f34c9adb76f865e282d96ae75e121d6a93c925f35a3e9f043b6"
+    },
+    "dataList[id=73].content": {
+      "pl": "Zalegają nam wyjaśnienia, pani Faust. Proszę na tym poprzestać i dokończyć wyjaśnienie tego zielonego światła.",
+      "kr_sha256": "7c6c04542504e8f8a96e69194c531036afd87111cbaaee0b907f20060a771182",
+      "en_sha256": "4fbff98d154db49416d4f8e1ec31162eb1744554df8b3d3249a7c718049891bd"
+    },
+    "dataList[id=74].content": {
+      "pl": "Hm. Sądząc po kartach Tożsamości, które Kierownik zdobył bez płacenia ceny w postaci Szaleństwa, można by wyjaśnić, że funkcja wydobycia Mephistophelesa cechuje się nieprzewidywalnością, wynikającą z niepewności.",
+      "kr_sha256": "dc5b1c9cf7f685eff87019ea72de7093eb7fc1bdebc6f1e84fb3fcd741ad3020",
+      "en_sha256": "eebef51e52aa622d230f1f931c0470021ff48b1bebba2a55cb5245d95143602e"
+    },
+    "dataList[id=75].content": {
+      "pl": "Co ona gada…",
+      "kr_sha256": "0fb73e8939753d04e52e3644d76ddb1b02f384cc69bbc46c75d172041b034291",
+      "en_sha256": "c6ba7726b0b82545d7c1d5bb010667556c536ac70609d22e3aec3acfb3c4262d"
+    },
+    "dataList[id=76].content": {
+      "pl": "Skoro w pani własny projekt wkrada się niepewność, to znaczy…",
+      "kr_sha256": "bf8e8ab30edc6415943c014cad636e5787a34b73c019c7891ab90659e8c1358d",
+      "en_sha256": "5eab4f5d1549d8f5820e32e70d08d73a93a4d796db23eec4864bbadbdc59eaee"
+    },
+    "dataList[id=77].content": {
+      "pl": "Właśnie. Ten silnik napędza Enkefalina, ale w funkcjach wydobycia i rekonstrukcji paliwem jest chaos… Mówiąc prościej, swego rodzaju możliwość.",
+      "kr_sha256": "8d3093ab46a269366d059398bda691c7bec26e38e6e2a22b3f27962ee2d11541",
+      "en_sha256": "19458a9636bd8a4e9aa13036e9ef280a5f7b7a898923bb228e25a7e15da17d36"
+    },
+    "dataList[id=78].content": {
+      "pl": "Zakres wydobycia rośnie za każdym razem, gdy spośród odgałęzień licznych lustrzanych światów istniejących gdzieś tam odnajdujemy te, których obserwacja stała się pewna… A teraz granice tych możliwości całkiem runęły.",
+      "kr_sha256": "4c01234561f9c338f96031aca905592c80bd4a9ca4551b2f0aa7779e1f7793d0",
+      "en_sha256": "b9ca3effc590b3451e5f3a84be66a771fbcc68e44c162beaa75e254dfc73cde1"
+    },
+    "dataList[id=79].content": {
+      "pl": "Zakres wydobycia, który dotąd mieścił się w granicach trzech lat w przeszłość i w przyszłość od chwili obecnej, kiedy nadchodzi Noc Walpurgii, rozszerza się do… dziesięciu lat. A może nawet więcej.",
+      "kr_sha256": "d362996b2125d586df874d179d8edb323e7469b6a33c15dd5c93d0d11d1d4601",
+      "en_sha256": "f894914fbfb1ada9750a073d11a2a579242e0448033f350f1ea487b0b231567b"
+    },
+    "dataList[id=7].content": {
+      "pl": "Co znowu…? Ten cholerny rzęch zeżarł coś nieświeżego, czy jak?",
+      "kr_sha256": "be5c5291a4c96604a379313e2864e92852fa229ef7893eb706e0e0ffe021f4fc",
+      "en_sha256": "b6f474526b173dcbad46ee9c9029799a32186d47759d6eb4943a0ca2ba1d5430"
+    },
+    "dataList[id=80].content": {
+      "pl": "W-wobec tego! Także Tożsamości Fikserów, co niegdyś wielce się wsławili…!",
+      "kr_sha256": "c46ad096a6dcad80223ccc3ed9177dd4febdad69e326e4bb31f45c337599cfca",
+      "en_sha256": "08d3b138fcf17d5485bbc52dd11701116e85924348cfb17b89f5bcb24f487674"
+    },
+    "dataList[id=81].content": {
+      "pl": "Teoretycznie tak. Ale każda Noc Walpurgii rządzi się własnymi prawami, więc nie da się wydobyć wszystkich możliwości bez liku.",
+      "kr_sha256": "79e3ad9504f26aa4f254ae69f9edd5d98d2352cbf1dafeeac1654d4aa806c308",
+      "en_sha256": "4e284aab9b7d013c0d06f2ad25ee9bcea39f799ffcfe909dab61fa6cd6bbdb65"
+    },
+    "dataList[id=82].content": {
+      "pl": "W-w-w-w-wobec tego! T-tedy. Dawnej. Najpotężniejszej, legendarnej Fikserki…",
+      "kr_sha256": "3f93410f8ac32e89ac76beef73ae4005c6c568e09095d56d854c23c156161015",
+      "en_sha256": "9356868aefb838a6c88f67f30a73bba85973520810bfcfdaefc506f1300869a9"
+    },
+    "dataList[id=83].content": {
+      "pl": "S-Szkarłatnej Mgły także…",
+      "kr_sha256": "e4498594207c249aa51eeba020643984c132d0a3c8642d162698d3f36e3523cf",
+      "en_sha256": "d87f1ceb82125b7d305138e8fc6091d725dd7c82eb527a9f0ddd9bf7ae7173e0"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Prawdopodobieństwo jest bardzo niskie, ale nie będę go wykluczać.",
+      "kr_sha256": "e21097f62d2a218cc0bcb3bfbc735322a2c4fd4188712533d6b07b0aabec186f",
+      "en_sha256": "88e313037228937c56b1d7a28826022c5f8383844beaeafae272c9726e7cd867"
+    },
+    "dataList[id=85].content": {
+      "pl": "Zakres obejmuje światy nieodzownie splecione z istnieniem tego świata… Typowym przykładem byłby okres centrali Lobotomy Corporation sprzed “Białych Nocy i Ciemnych Dni”.",
+      "kr_sha256": "daccd44c54760d7abcbfcf8639c2c68e1506abaf92978699b200ceb2b929bb07",
+      "en_sha256": "d4043c18b4a5da63b5b5cef5acab2c56f6eaf6c0fa3caf15fd2d1c9161a37a3e"
+    },
+    "dataList[id=86].content": {
+      "pl": "W pewnym sensie trafiła pani tym pytaniem w samo sedno, Don Quixote.",
+      "kr_sha256": "5cb5c639112fb780fe188103b44fd02e6e6babf33fb42a6e9699558998a84611",
+      "en_sha256": "047b0c5fc1cba6698fc4d31d963485935f5da0eb37e072ae173161a97e331b8e"
+    },
+    "dataList[id=87].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=88].content": {
+      "pl": "Nie bardzo wiem, kim jest Szkarłatna Mgła ani czym były Białe Noce i Ciemne Dni…",
+      "kr_sha256": "b583552895e661a160b91933e80e1b3c34dd20448d751d940183afbfe17be5ac",
+      "en_sha256": "8bf6d98b4e51e165472fd2f9d91364584beb5e7df1535ab3ea2ff3dc48bc25d0"
+    },
+    "dataList[id=89].content": {
+      "pl": "Ale z groźnej miny Vergiliusa i nastroju Grzeszników domyśliłem się, że chodzi o coś wyjątkowego.",
+      "kr_sha256": "14f6f4c73b3e3faed82b7417b9acabe80753b84979daf742ef695d489c0bcf9b",
+      "en_sha256": "4979aa4e62165d828396f960ffbf2b6b5006a165495e0029825b8b75b8d12ae6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ooo!! Czyżby nareszcie dobiegło kresu długie oczekiwanie i zaczynała się przygoda?!!!",
+      "kr_sha256": "31a62875b126d70ea7431cdeee5c217cf5519c3aded8443b644af8980db47368",
+      "en_sha256": "d11f3fd37fa8893321c8e001165671fa54e35c69b3c0b8e621292fa7a50c20f9"
+    },
+    "dataList[id=90].content": {
+      "pl": "Podsumowując: ten alarm nie oznacza żadnej nagłej sytuacji.",
+      "kr_sha256": "307160410e798362dd2479b497406fad71c56e5947616463a56b451d035e519a",
+      "en_sha256": "a8079d1866950f1c7574cba6fbd86241729e58232d1c85d4836830d525de85d6"
+    },
+    "dataList[id=91].content": {
+      "pl": "Zgadza się. Można to nazwać… świętem, które nadchodzi od czasu do czasu. Na razie.",
+      "kr_sha256": "ffe8dbb1280e7bb4731eca4ddf18cfb1a10deb31a8cb4c03f8a9f78304e9bd9f",
+      "en_sha256": "fd87c29801ff9ce8eb52d7478ce16f93e56b74b94ef96306581b7732bd3c6f1c"
+    },
+    "dataList[id=92].content": {
+      "pl": "Święto. Wesoło. Charon też wesoła.",
+      "kr_sha256": "a164476e0a4c76132f4701f272873e132f3ad81522f386dca969d8e266e468d5",
+      "en_sha256": "be87bdd31c1af2400e3a35f08879dd71b44a2c1f3b15b6c89c3413899fda940a"
+    },
+    "dataList[id=93].content": {
+      "pl": "Nie wszystko zrozumiałem, ale… to nie jest sygnał, na który czekaliśmy?",
+      "kr_sha256": "0ea14d6799a403dba5a5229b0b87b1da174f4ab9f0d7571ef408e8155fc23ba0",
+      "en_sha256": "310870bbe374af151965d7d27d6d95013d9c66bda3ad70a721fc434b0f73d27b"
+    },
+    "dataList[id=94].content": {
+      "pl": "Zgadza się. Czekamy dalej.",
+      "kr_sha256": "ecf85a3028bec54cf500dacc2175454f21d085afb40c4ead3db58ce82bddd647",
+      "en_sha256": "7f8d2eb038bbd73753c940efbf99f076d70411b49231db19ee4986c39ed51b6c"
+    },
+    "dataList[id=95].content": {
+      "pl": "Tsk.",
+      "kr_sha256": "4c533bf00dc33907ab523b6629cdcf3ef3cdf95222cabfe1b1b4c29099820f32",
+      "en_sha256": "111cc2aec37134fad269eb16d114896e6a7d585f221e6e5c07a236d738e337a8"
+    },
+    "dataList[id=96].content": {
+      "pl": "Grzesznikom znów opadają ręce, rozlegają się westchnienia.",
+      "kr_sha256": "7d734749f1435bd1292cdc8b61864207258c335593f3911da09848d217cde6f7",
+      "en_sha256": "1c7ace6c67e4c11a7086effb76c5892098b90d103a2e92ab7b73bc4424fd9fc1"
+    },
+    "dataList[id=97].content": {
+      "pl": "Coś nowego faktycznie się wydarzyło… ale skoro na tym bezkresnym morzu nadal stoimy w miejscu, pewnie czują, że ucieszyli się przedwcześnie.",
+      "kr_sha256": "7eefcdcfb5c3f9ff3f3fb6f15ea0ef7cdaa92d84ed54e8115099f1e810627b3e",
+      "en_sha256": "9f208ff0b78ffc92c3f87cfb385368a9ee927578e5fc9059e1c2cb5b3c1e6df2"
+    },
+    "dataList[id=98].content": {
+      "pl": "To… kiedy zgaśnie to wrzaskliwe zielone światło?",
+      "kr_sha256": "f550b661956003bd0269d42d0b5ea02a091d16fcd5a728c7e0375dacf9c6262e",
+      "en_sha256": "f5ab4fb00e91cf9e57695e72f791bc5e22d29a7b004540821bd62968e8f61706"
+    },
+    "dataList[id=99].content": {
+      "pl": "Zgaśnie samo, gdy tylko przeprowadzi się wydobycie w silniku. Proszę się nie martwić.",
+      "kr_sha256": "c15e96a80f8f787c1eb05df777498721f244a0065071ec5fb9671da4c7ba3f80",
+      "en_sha256": "f8af3059304380860e5ac455848320dea8cb84fe0b2cd4bbaacbce307e277090"
+    },
+    "dataList[id=9].content": {
+      "pl": "C-czy to… na to czekaliśmy?",
+      "kr_sha256": "4485fa90731037f72412b0c4384079bf3ef2b1fcf019967055bf81f61ee089d5",
+      "en_sha256": "6e8a97478aa574e7da2859c5186c732328d220f56f984db2a63ad0f9d8738c25"
+    }
+  }
+}

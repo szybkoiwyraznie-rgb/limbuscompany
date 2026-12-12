@@ -1,172 +1,144 @@
 {
   "entries": {
     "dataList[id=97111501].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97111501].failureDesc[#0]": {
-      "pl": "\"Powinieneś dorabiać na pół etatu i zarabiać gałki oczne, a nie stać i żebrzeć.\"\\n\\nMacki na twarzy sprzedawcy zerwały się do góry i zaczęły miotać.\\n\\n\"Zajęty jestem aż po brzegi, a tu jeszcze ci żebracy mnie doprowadzają! Możecie się wyno—\"\\n\\n\"...Hm, faktycznie... Materiału na nowy sezon i tak brakuje...\"\\n\\n\"Wy nadajecie się idealnie.\"",
+      "pl": "“Zamiast dorobić sobie choćby dorywczo i zarobić parę gałek ocznych, wy żebrzecie?”\n\nMacki na twarzy sprzedawcy sztywnieją\ni zaczynają drżeć…\n\n“I tak mam urwanie głowy, a jeszcze mnie wkurzacie! Wynocha, ale już…”\n\n“…Hm, nie, chwila. I tak brakuje mi materiału na nowy sezon…”\n\n“Uszyję coś z was!”",
       "kr_sha256": "a0141a5a16b90ce197c23905022b6624d11f7c073f4df732c61ba7ac9a9e41c7",
-      "en_sha256": "80f7487e6559b919c2e3568986372d6108c657df8178d752bc4254f0b03b23b5",
-      "origin": "ai"
+      "en_sha256": "80f7487e6559b919c2e3568986372d6108c657df8178d752bc4254f0b03b23b5"
     },
     "dataList[id=97111501].successDesc[#0]": {
-      "pl": "\"Serio zamierzacie nosić te ubrania z ubiegłego sezonu?\"\\n\\nSprzedawca mierzy nas wzrokiem od góry do dołu.\\n\\n\"Bierzcie. Sądząc po tym, co nosicie, owinielibyście się w brudny papier pakowy, byle móc nazwać to ubraniem.\"\\n\\nZebrałem ubrania, które sprzedawca Le Rouge rzucił bezceremonialnie.",
+      "pl": "“Serio chcecie chodzić w tych niemodnych ciuchach?”\n\nSprzedawca zmierzył nas wzrokiem od stóp do głów…\n\n“Bierzcie. Patrząc, w czym chodzicie, owinęlibyście się nawet uświnionym papierem pakowym, byle tylko dało się go na siebie narzucić.”\n\nPozbieraliśmy ubrania, które rzucił nam sprzedawca Le Rouge.",
       "kr_sha256": "39b3042065d61e36e0d71a455a11feffb3467f9a5a210bb489c1bafea35641c7",
-      "en_sha256": "2cae7efb873199621e13bb022026adf4454e68838c318c5c4408008121eb4e24",
-      "origin": "ai"
+      "en_sha256": "2cae7efb873199621e13bb022026adf4454e68838c318c5c4408008121eb4e24"
     },
     "dataList[id=97111501].title": {
-      "pl": "Le Rouge Sala Odzieży Codziennej, 1F",
+      "pl": "Dział SPA Le Rouge, 1. piętro",
       "kr_sha256": "88920873b33b2674308dfef9c69a08c90e0d5db1df9f2a8a5d8b552589e98460",
-      "en_sha256": "2ea3ef6623ee72dc2f4e4817ed541bfce0c2c2958239bbb8e6ad4d90e223bc1f",
-      "origin": "ai"
+      "en_sha256": "2ea3ef6623ee72dc2f4e4817ed541bfce0c2c2958239bbb8e6ad4d90e223bc1f"
     },
     "dataList[id=97111601].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97111601].failureDesc[#0]": {
-      "pl": "\"Ehehe~ No jasne! Pij, słyszysz?\"\\n\\n{0}, z mocno zaciśniętymi oczami, wziął łyk sody...\\n\\n\"...!\"\\n\\n{0} nie zdołał przełknąć sody i wypluł ją z powrotem.\\n\\nGdy tylko trafiła na podłogę, okoliczni klienci Strefy Gastronomicznej rzucili się i zaczęli zlizywać rozlaną plamę.\\n\\n\"Cóż za marnotrawstwo, słyszysz?! Mógłbym sprzedać każdemu z nich kubek i mieć 30 gałek ocznych, słyszysz?\"\\n\\n\"Wynoście się ze Strefy Gastronomicznej natychmiast, słyszysz? Zniknijcie, słyszysz?!\"\\n\\nPrzebiliśmy się przez rosnący tłum i pośpiesznie stąd umkneliśmy.",
+      "pl": "“Hi, hi, hi~ Masz, pij, słyszysz?”\n\nGrzesznik {0} zaciska mocno powieki i pociąga łyk sody, a smak…\n\n“…!”\n\nNie dając rady przełknąć, Grzesznik {0} od razu wypluwa sodę.\n\nWtedy do wyplutej na podłogę sody zbiegli się inni klienci strefy gastronomicznej i zaczęli ją zlizywać.\n\n“Co za marnotrawstwo, słyszysz?! Gdybym sprzedał każdemu z nich po kubku, miałbym ze trzydzieści gałek ocznych, słyszysz?!”\n\n“Wynocha ze strefy gastronomicznej, ale już, słyszysz?!”\n\nPrzepychając się przez napierający tłum, w pośpiechu się stamtąd wydostaliśmy.",
       "kr_sha256": "a7867a44cefa7aaf28d649da4b31d1d7a06210713c7ac7826206868b30d32a7e",
-      "en_sha256": "e78bd2afbee5a11b4dec42956b7f3b1003ea2efa80f1bbe1ab84c82e2faf0f2b",
-      "origin": "ai"
+      "en_sha256": "e78bd2afbee5a11b4dec42956b7f3b1003ea2efa80f1bbe1ab84c82e2faf0f2b"
     },
     "dataList[id=97111601].successDesc[#0]": {
-      "pl": "\"Ehehe~ No jasne! Pij, słyszysz?\"\\n\\n{0}, z mocno zaciśniętymi oczami, wziął łyk sody...\\n\\n\"...Hę. To jest zaskakująco...\"\\n\\nZaskakująco dobre, jak się zdaje.\\n\\nZaproponowaliśmy kilka monet jako zapłatę, lecz Sous Chef tylko mierzyła nas zmieszana.\\n\\n\"Co... to niby jest, słyszysz? Pytam, czy wypiłeś moją sodę nie mając nawet gałek ocznych, żeby za nią zapłacić, słyszysz?!\"\\n\\n\"To musisz się przynajmniej w czymś <i>przyczynić</i>, słyszysz?\"\\n\\n\"*puff* *puff* ...O! Ta robaczkowa robacza łapka! Daj jej się polizać, słyszysz?\"\\n\\nNie pozostawało nam nic innego, niż pozwolić Sous Chef polizać ramię Gregora. Zdawało się to poprawić jej humor, bo dostaliśmy jeszcze jeden kubek.",
+      "pl": "“Hi, hi, hi~ Jasne, że tak, słyszysz? Pij śmiało, słyszysz?”\n\nGrzesznik {0} zaciska mocno powieki i pociąga łyk sody, a smak…\n\n“…O, jest zaskakująco…”\n\nNajwyraźniej zaskakująco dobry.\n\nGdy podaliśmy kilka monet, Zastępca szefa kuchni popatrzył na nas, jakby nic nie rozumiał.\n\n“Co to… niby jest, słyszysz? Piliście sodę, a nie macie nawet gałek ocznych, słyszysz?”\n\n“To musicie się czymś odwdzięczyć, słyszysz?”\n\n“Niuch, niuch… To daj polizać tę robaczą-robaczywą robaczą rękę! Raz polizać, słyszysz?”\n\n…Nie było wyjścia, daliśmy mu polizać rękę Gregora. Chyba poprawiło mu to humor, bo dostaliśmy jeszcze jeden kubek.",
       "kr_sha256": "e846b56e62d40b6cc0bd7730a08be28e1a09428a8a170dacea88fb560d5d15ab",
-      "en_sha256": "01d46d00d8825c5575a1dac2897ecb89d4b993d4261ad88c1011f682ad6a3068",
-      "origin": "ai"
+      "en_sha256": "01d46d00d8825c5575a1dac2897ecb89d4b993d4261ad88c1011f682ad6a3068"
     },
     "dataList[id=97111601].title": {
-      "pl": "Sous Chef",
+      "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
-      "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
-      "origin": "ai"
+      "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1"
     },
     "dataList[id=97111701].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97111701].failureDesc[#0]": {
-      "pl": "\"Hm... żadnych gałek ocznych?\"\\n\\n\"Takich monet nie przyjmujemy w naszym domu mody...\"\\n\\nSprzedawca Noir mierzy nas niezadowoloną miną. {0} wysuwa się naprzód i zaczyna namiętną pochwałę estetyki Le Noir.\\n\\nChwali praktyczność Noirów, dewocję wobec zachowania Złotej Żywicy oraz elegancję, którą Noiry strzegą, nie poświęcając tamtych zasad. Lecz akurat gdy próbowali spiąć to wszystko z monetami, które przynieśliśmy...\\n\\n\"Cz-zaczekaj. Doskonale rozumiemy, że doceniasz filozofię i estetykę Le Noir.\"\\n\\n\"Lecz, niestety...\"\\n\\n\"To jedna sprawa. Zapłata to druga.\"\\n\\n\"Musimy pobrać to, co należy. Inaczej wartość samej szaty by się zmarniała.\"\\n\\nSprzedawcy Noir uprzejmie odmawiają oferty i odprowadzają nas z powrotem do wejścia.",
+      "pl": "“Hm… Nie macie gałek ocznych?”\n\nSprzedawca Le Noir popatrzył na nas nadąsany,\na wtedy wystąpił Grzesznik {0} i zaczął rozwlekle wykładać estetykę Le Noir.\n\nWygłaszał tyradę o pragmatyzmie Le Noir, woli ochrony Złotej Żywicy i elegancji, której nie tracą, choć niezłomnie trzymają się swojej filozofii, i już miał zgrabnie połączyć to z tym, co wspólnego mają z nimi nasze monety…\n\n“Z… zaraz. Twoje pochwały estetyki Le Noir w pełni zrozumieliśmy.”\n\n“Tak. Klient spoza Le Noir, który tak dobrze rozumie naszą filozofię i estetykę…”\n\n“Ale…”\n\n“Co innego to, a co innego gałki oczne.”\n\n“Niestety tak. Co się należy, to się należy. Inaczej i wartość wyblaknie.”\n\nSprzedawcy Le Noir uprzejmie odrzucili propozycję i odprowadzili nas do wyjścia.",
       "kr_sha256": "b89a72bfa48982a03a87cc60687bfa27a321ac163da950f3c79f59e8ef935e85",
-      "en_sha256": "231244baeea8dc73ea1ef2f7608835f5078029f6ee36e88531ce3782155fc15d",
-      "origin": "ai"
+      "en_sha256": "231244baeea8dc73ea1ef2f7608835f5078029f6ee36e88531ce3782155fc15d"
     },
     "dataList[id=97111701].successDesc[#0]": {
-      "pl": "\"Hm... żadnych gałek ocznych?\"\\n\\n\"Takich monet nie przyjmujemy w naszym domu mody...\"\\n\\nSprzedawca Noir mierzy nas niezadowoloną miną. {0} wysuwa się naprzód i zaczyna namiętną pochwałę estetyki Le Noir.\\n\\nChwalił praktyczność Noirów, dewocję wobec zachowania Złotej Żywicy oraz elegancję, którą Noiry strzegą, nie poświęcając tamtych zasad — po czym jakoś przemycił spięcie tego wszystkiego z monetami, które przynieśliśmy, w tym wąskim przecięciu, jakie istniało.\\n\\n...To była, szczerze mówiąc, niezwykła mowa.\\n\\n\"...Pomyśleć, że klient spoza Le Noir może tak dobrze rozumieć naszą filozofię i estetykę...\"\\n\\n\"Ile sezonów minęło od takiego klienta...? Właściwie to chyba pierwszy odkąd otwarto Maison.\"\\n\\n\"Dobrze. To nie gałki oczne... ale przyjmiemy te monety.\"\\n\\nKupiliśmy ubranie w Maison du Noir.",
+      "pl": "“Hm… Nie macie gałek ocznych?”\n\n“Takich monet dom towarowy nie przyjmuje…”\n\nSprzedawca Le Noir popatrzył na nas nadąsany,\na wtedy wystąpił Grzesznik {0} i zaczął rozwlekle wychwalać estetykę Le Noir.\n\nTa pochwała, zgrabnie łącząca pragmatyzm Le Noir, wolę ochrony Złotej Żywicy i elegancję, której nie tracą, choć niezłomnie trzymają się swojej filozofii, z tym, co wspólnego mają z nimi nasze monety,\n\n…była zaiste mistrzowską przemową.\n\n“…Klient spoza Le Noir, który tak dobrze rozumie naszą filozofię i estetykę…”\n\n“Ile sezonów minęło od takiego klienta…? Nie, chyba pierwszy raz od otwarcia Maison.”\n\n“Dobrze. Nawet jeśli to nie gałki oczne… przyjmiemy te monety.”\n\nKupiliśmy ubrania w Maison du Noir.",
       "kr_sha256": "835c80ce818f942d81270f1e1a79f6d9413a3ee4a7220462a0d3140da79df551",
-      "en_sha256": "eb9a9d87debacccc579d42568380ea9d41a4ee045d0cad95459fb93629facb5e",
-      "origin": "ai"
+      "en_sha256": "eb9a9d87debacccc579d42568380ea9d41a4ee045d0cad95459fb93629facb5e"
     },
     "dataList[id=97111701].title": {
       "pl": "Le Noir, 3. piętro",
       "kr_sha256": "e8d493d4ec9dd4468ff67a7a4727694e40d65a2b832a4df3ad7cc4b0a5ffb214",
-      "en_sha256": "522f0e4c2c762a87fa76ad0ba7068ce039bb69ab0d5dd71c738313f06c4eb518",
-      "origin": "ai"
+      "en_sha256": "522f0e4c2c762a87fa76ad0ba7068ce039bb69ab0d5dd71c738313f06c4eb518"
     },
     "dataList[id=97111702].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97111702].failureDesc[#0]": {
-      "pl": "{0} ruszył z entuzjastyczną pochwałą estetyki Butiku du Rouge, lecz... nic z tego nie trafiło.\\n\\n\"Nawet rigid od selvedge odróżnić nie potraficie?\"\\n\\n\"Pomieszaliście splot skośny z płóciennym... Hah. Uszy gniją mi od samego słuchania waszego bezsensownego bełkotu.\"\\n\\n\"Myślałem, że macie oko do mody. A wyszło, że to tylko bezczelni klienci bez oka dla piękna.\"\\n\\n\"Powinienem był wiedzieć po tym, jak jesteście ubrani. Więc jesteście z tych odrażających palantów Rouge, co?\"\\n\\n\"*westchnienie* Odejdźcie, póki jeszcze prosimy grzecznie.\"\\n\\nSprzedawcy Noir schwytali nas za kołnierze i wyrzucili.",
+      "pl": "Grzesznik {0} zapamiętale objaśniał estetykę Boutique du Rouge, ale…\n\n“Nie odróżniasz nawet surowego denimu od selvedge?”\n\n“Pomylić skośny splot z płóciennym… Ha, uszy mi gniją.”\n\nNic do nich nie trafiło.\n\n“Myślałem, że macie oko, a to tylko upierdliwi klienci bez krzty gustu.”\n\n“Już po tym, co macie na sobie, widać było, że daleko wam do elegancji. Więc jesteście od tamtych?”\n\n“Haa… Wynocha, póki prosimy grzecznie.”\n\nSprzedawcy Le Noir chwycili nas i wyrzucili za drzwi.",
       "kr_sha256": "5ef998c5bc89ab0dceeb496410b490cebb9bddd9a4887e4a0a1c4ce121664f99",
-      "en_sha256": "688f80c0905b2965f9608a79044e1016a2a6f162059c34b4f194178b58d60769",
-      "origin": "ai"
+      "en_sha256": "688f80c0905b2965f9608a79044e1016a2a6f162059c34b4f194178b58d60769"
     },
     "dataList[id=97111702].successDesc[#0]": {
-      "pl": "{0} zaczął rzucać celne porównania do Butiku du Rouge, po cichu przyplatając ubrania Le Noir.\\n\\nTwarze sprzedawców były ukryte za czarnym płótnem, lecz dało się w łatwy sposób wyczuć, że ich miny kostniały.\\n\\n\"...Mówicie tak tylko dlatego, że nigdy nie nosiliście naszych ubrań.\"\\n\\n\"Skóra tam... tkanina tu... Skąd wiecie? Skąd, skoro nie przymierzacie nawet naszych ubrań?\"\\n\\n\"Ośmielacie się... porównywać nas do śmiecia, które Rouges zwą \"modą?\"\"\\n\\n{0} nie zważał na gniewne riposty Noirów i kontynuował, stając się coraz bardziej dosadnym z każdym słowem.\\n\\n\"...Dobrze. Skoro tak tego chcesz.\"\\n\\n\"Nędzna rzecz w pracy w modzie to taka, że nawet gdy wiesz, że jesteś wabiony, to wciąż przyjmiesz stratę, byle udowodnić klientowi, że się myli... *jęk*\"\\n\\n\"Włóżcie... <i>potem</i> mówcie.\"\\n\\nDymiący z gniewu sprzedawcy Noir wpychają nam ubranie w dłonie.",
+      "pl": "Gdy Grzesznik {0} zaczął niby mimochodem porównywać ubrania z Boutique du Rouge i je umniejszać,\n\nczuć było, choć zasłaniał je czarny materiał, jak twarze sprzedawców stopniowo tężeją.\n\n“…Mówicie tak, bo nie przymierzyliście naszych ubrań.”\n\n“Nawet nie przymierzyli, a gadają, że skóra taka, a materiał owaki…”\n\n“Jak śmiesz, jak śmiesz… porównywać nas z tymi marnymi stworami?”\n\n…Grzesznik {0}, nic sobie z tego nie robiąc, drażnił ich coraz bardziej otwarcie.\n\n“…Dobrze, rozumiem. Tak chcecie grać.”\n\n“Smutne w byciu krawcem jest to, że choć wiesz, że cię podpuszczają, i tak robisz coś na własną szkodę… Ugh…”\n\n“Przymierz… a potem… gadaj…”\n\nOd sapiących ze złości sprzedawców Le Noir dostaliśmy ubrania.",
       "kr_sha256": "c29b052ed795cf06db46fba22d7933645de623b781f71a98e39fa034f7289c0c",
-      "en_sha256": "53945bae22499be2a18886bee15e9e1a294bf539e957851a9835d960593248d3",
-      "origin": "ai"
+      "en_sha256": "53945bae22499be2a18886bee15e9e1a294bf539e957851a9835d960593248d3"
     },
     "dataList[id=97111702].title": {
       "pl": "Le Noir, 3. piętro",
       "kr_sha256": "e8d493d4ec9dd4468ff67a7a4727694e40d65a2b832a4df3ad7cc4b0a5ffb214",
-      "en_sha256": "522f0e4c2c762a87fa76ad0ba7068ce039bb69ab0d5dd71c738313f06c4eb518",
-      "origin": "ai"
+      "en_sha256": "522f0e4c2c762a87fa76ad0ba7068ce039bb69ab0d5dd71c738313f06c4eb518"
     },
     "dataList[id=97111801].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97111801].failureDesc[#0]": {
-      "pl": "\"Dokładnie tego oczekuję od niecywilizowanych stworzeń o nadmiarze nóg.\"\\n\\n\"Czy to wasza przyrodzona natura, by pchać palce u nóg, gdzie wam nie po drodze? Jaka wulgarność.\"\\n\\n\"Nie mam ochoty trwonić na was więcej słów. Zawróćcie te bez wdzięku stopy i precz. A ty, nędzny łajdaku—chodź za mną do składziku.\"\\n\\n...Zostawiliśmy za sobą Czteronoga. Czarne płótno zakrywające jego twarz powoli robiło się wilgotne od łez.",
+      "pl": "“Oto, czego się spodziewać po prymitywnych stworach z tyloma nogami.”\n\n“Czy to wasza natura, ta prostacka, ordynarna maniera, żeby pchać czubki butów tam, gdzie nawet nie wiecie, czy jest gdzie stanąć?”\n\n“Szkoda mi na was słów, zawracajcie te swoje wulgarne kroki. A ty, nędzniku, za mną do magazynu.”\n\n…Zostawiliśmy Czworonoga, któremu czarny materiał zasłaniający twarz powoli nasiąkał łzami, i odeszliśmy.",
       "kr_sha256": "1eb8ca828063eed2a0f698ef14524774a59e1dc98bb9f5715bd38f764e993659",
-      "en_sha256": "2348bbac28647b96791723f8d8af23108afc01c0c57db548dcb86772f5eb6b7c",
-      "origin": "ai"
+      "en_sha256": "2348bbac28647b96791723f8d8af23108afc01c0c57db548dcb86772f5eb6b7c"
     },
     "dataList[id=97111801].successDesc[#0]": {
-      "pl": "\"*westchnienie* To nie dosyć, że czułem codzienną porcję irytacji od palców u nóg po głowę, to jeszcze banda nieznaczących Dwunogów musi się wczołgać. Czy stworzenia urodzone z taką liczbą nóg są po prostu niezdolne pojąć, jak prostackie i nędzne są?\"\\n\\nJednonoga przez pokaźną chwilę obrzucała nas gniewnymi słowami. Najwyraźniej zadowolona po wyżyciu się, w końcu odskoczyła skokiem.\\n\\n\"Dziękuję... Pomyśleć, że stanęlibyście w obronie kogoś takiego nędznego jak ja...\"\\n\\n\"To nie much, ale... proszę, weźcie to—skromny znak wdzięczności za to, co zrobiliście dla kogoś tak nisko po was...\"",
+      "pl": "“Haa… I tak gniew podchodzi mi od czubków palców, a tu jeszcze włażą jakieś marne Dwunogi. Czy stwory z tyloma nogami od urodzenia nie są świadome własnej prostackości i nędzy?”\n\n…Wylawszy i na nas długą tyradę obelg, Jednonóg najwyraźniej się udobruchał i odskakuje, stukając jedną nogą.\n\n“Dziękuję. Że też ujęliście się za kimś tak marnym jak ja…”\n\n“To drobiazg, ale w podzięce za to, że ujęliście się za kimś tak nędznym, dam wam to…”",
       "kr_sha256": "0cca6497616db8460be4b6ff1e012d90da2cc500ba36c6198d20b318cce2625f",
-      "en_sha256": "2dd6a7deeadf57bfa15e70bfe668c4f8aca38ff6d70786ad3b1997ff2a12c4c8",
-      "origin": "ai"
+      "en_sha256": "2dd6a7deeadf57bfa15e70bfe668c4f8aca38ff6d70786ad3b1997ff2a12c4c8"
     },
     "dataList[id=97111801].title": {
-      "pl": "Jednonoga, Czteronóg",
+      "pl": "Jednonóg, Czworonóg",
       "kr_sha256": "cea136e61002173f825f6b2b17da43a78674a69bc51e6548c2b26e61280bc91e",
-      "en_sha256": "d0e28034995e7ff97a7f5694d328225739d90fca42a839dbe6be7994a65f68ef",
-      "origin": "ai"
+      "en_sha256": "d0e28034995e7ff97a7f5694d328225739d90fca42a839dbe6be7994a65f68ef"
     },
     "dataList[id=97111901].behaveDesc": {
       "pl": "Który Grzesznik pójdzie?",
       "kr_sha256": "73a8a85ed660fbbfc0ecc1add43e043f4b6450a633c1eb4544065e6145da757b",
-      "en_sha256": "6a3722f9e2610cdafe4e9ff9cf697f8367c37c6af56d276f4d17593d9a0fc5cc",
-      "origin": "ai"
+      "en_sha256": "6a3722f9e2610cdafe4e9ff9cf697f8367c37c6af56d276f4d17593d9a0fc5cc"
     },
     "dataList[id=97111901].failureDesc[#0]": {
-      "pl": "Upłynęło całkiem sporo, lecz {0} wciąż nie wraca.\\n\\n\"Tam z tyłu jest dość ciemno... Może zapuścili się w ten korytarz pełen Igiełek?\"\\n\\nPędem zbiegamy korytarzem i znajdujemy {0}, wynoszonego gdzieś w górę przez gromadę Igiełek.\\n\\n...Musimy odzyskać {0}. I to szybko.",
+      "pl": "Minęło sporo czasu, a Grzesznik nie wraca.\n\n“Tam jest trochę ciemno… Chyba nie poszedł korytarzem pełnym Igiełków?”\n\nGdy w pośpiechu tam docieramy, w głębi korytarza Igiełki podrzucają Grzesznika {0} w górę i gdzieś go wloką.\n\n…Trzeba go szybko odbić z rąk Igiełków.",
       "kr_sha256": "95ca212806ff20a50e96893f3696193f0875c52a053ca185cdcfc959ad894c25",
-      "en_sha256": "7775a698c6da45aeb6cded5b91d90beb0b15fb3f835356e068b072feca6aa04d",
-      "origin": "ai"
+      "en_sha256": "7775a698c6da45aeb6cded5b91d90beb0b15fb3f835356e068b072feca6aa04d"
     },
     "dataList[id=97111901].successDesc[#0]": {
-      "pl": "\"Już wróciliście? Dzięki. Jesteście o wiele mili niż większość klientów.\"\\n\\n\".......\"\\n\\n\"Chętnie dam wam też trochę barwnika, lecz... mamy teraz zaległości, więc nic nie ma w zapasie. Weźcie zamiast tego to.\"\\n\\n\"I nie, nie zbywam wam śmiecia, gdybyście tak pomyśleli. Jako część kolana już się nie nada, lecz barwnik, który wsiąkł w środek, jest wystarczająco rzadki. Niektórych z tych barw nie da się już nawet wytworzyć.\"\\n\\nOtrzymaliśmy kawałek chrząstki.",
+      "pl": "“Co… Ale szybko wróciliście. Dzięki. W przeciwieństwie do innych klientów jesteście uprzejmi.”\n\n“…”\n\n“Dałabym wam jakiś barwnik, ale… teraz kolejka się przeciąga i nic nie zostało. Weźcie na razie chociaż to.”\n\n“To nie żaden śmieć. Na część do kolana już się nie nada, ale barwnik, który w nią wsiąkł, jest cenny. Wielu z nich nie da się już wyprodukować.”\n\nOtrzymaliśmy chrząstkę.",
       "kr_sha256": "db1581f925c4df31a9f17bd5d4fb2f1d0eebc38e159ac8f18f86789e61678126",
-      "en_sha256": "f3f783c2e9073ad0db9e54d3004fe9cb7a54f4e3f03e94333ace676db9dd12a2",
-      "origin": "ai"
+      "en_sha256": "f3f783c2e9073ad0db9e54d3004fe9cb7a54f4e3f03e94333ace676db9dd12a2"
     },
     "dataList[id=97111901].title": {
-      "pl": "Paleta i Kit",
+      "pl": "Palette i Putty",
       "kr_sha256": "bb18cd1ca92269a43a682bd40ee3e7be738efa5de35b9d2db6f999d6360dc028",
-      "en_sha256": "e6877e250ca97f040c11921f103b5c0e04d6cf352286b31dbafe0c3000f007ee",
-      "origin": "ai"
+      "en_sha256": "e6877e250ca97f040c11921f103b5c0e04d6cf352286b31dbafe0c3000f007ee"
     },
     "dataList[id=97112001].behaveDesc": {
-      "pl": "Czyją głowę jej pokazać?",
+      "pl": "Czyją głowę jej pokażemy?",
       "kr_sha256": "5ec454e19c3fa3e71174f09f037c52976e0ec56b2fc07d88e8d5b67d55ada2f9",
-      "en_sha256": "d4c37c7ec0e5a6aa9add85a43fdfc8d756364a248fde77f0ef0208d966a9a9e0",
-      "origin": "ai"
+      "en_sha256": "d4c37c7ec0e5a6aa9add85a43fdfc8d756364a248fde77f0ef0208d966a9a9e0"
     },
     "dataList[id=97112001].failureDesc[#0]": {
-      "pl": "\"Ach... wygląda na to, że to coś, co tam złożyłaś na przechowanie. Wybacz. Nie chciałam otwierać twojej sekretnej szuflady.\"\\n\\n\"Chyba nie dam rady jej zamknąć... weź to—uznaj to za przeprosiny.\"\\n\\n{0} się nie porusza, głowa wciąż otwarta.",
+      "pl": "“To… było starannie złożone i schowane. Przepraszam, przez pomyłkę otworzyłam szufladę.”\n\n“Chyba nie zdołam jej już zamknąć… Na przeprosiny możecie po prostu to wziąć.”\n\nGrzesznik {0} z otwartą głową się nie rusza.",
       "kr_sha256": "51b0b4f96100dc14b8596fbb6e767c81f3d3d0f40922c1c2bd34d4effbf82b38",
-      "en_sha256": "aef62c75de62f41e2551644c1b688ad5ca729b4a1fb8dab445939fc20d8f0399",
-      "origin": "ai"
+      "en_sha256": "aef62c75de62f41e2551644c1b688ad5ca729b4a1fb8dab445939fc20d8f0399"
     },
     "dataList[id=97112001].successDesc[#0]": {
-      "pl": "\"Więc... tak wygląda to w środku.\"\\n\\nZamruknęła Krawcowa, wpatrując się w otwartą głowę {0}.\\n\\n\"Dzięki, to umiliło mi trochę wolną chwilę. Widziałam dosyć. Zszyję cię z powrotem.\\n\\n\"Trzymaj. Nie wiem, co zamierzasz odciąć, ale możesz zabrać to na swoje <i>ciach-ciach</i>.\"",
+      "pl": "“A więc… tak to wygląda.”\n\nKrawcowa ogląda wnętrze głowy Grzesznika {0}.\n\n“Dzięki tobie wolna chwila nie była nudna. Napatrzyłam się. Zaszyję z powrotem.”\n\n“Proszę. Nie wiem, co zamierzacie odciąć, ale możecie to wziąć.”",
       "kr_sha256": "11f03b837809bdb1d5241e4fd964ab81beb150c8ab05b9e5c255a93b5fe415d5",
-      "en_sha256": "6413cebcde6b380a571d82a1b3d103df8ddd7a883cc0df7284f1227a568b873e",
-      "origin": "ai"
+      "en_sha256": "6413cebcde6b380a571d82a1b3d103df8ddd7a883cc0df7284f1227a568b873e"
     },
     "dataList[id=97112001].title": {
       "pl": "Annette",
       "kr_sha256": "c1c8a50d5b614f6213007cb60f5b3354babe92dcdf37e88041e93a26f596b8d4",
-      "en_sha256": "71f3f49d0db0721de059756793707d2a4e5dfc492b9c7115cd73b60cfeadcd01",
-      "origin": "ai"
+      "en_sha256": "71f3f49d0db0721de059756793707d2a4e5dfc492b9c7115cd73b60cfeadcd01"
     }
   }
 }

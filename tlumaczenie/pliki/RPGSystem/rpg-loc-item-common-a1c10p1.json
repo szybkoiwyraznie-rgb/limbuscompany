@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[key=I1208].statText": {
-      "pl": "Symboliczne <color=#00ff9c>HP</color> +1\n\n<color=#fe4b48>Szybkość Ataku</color> +10% w Symbolicznym\n\n<color=#F8C200>Szybkość Ruchu</color> +5% w Symbolicznym\n\nPrzeciwko wrogom typu Pracownik Le Noir [Sunshone] i Pracownik Le Rouge [Sunshone] w Symbolicznym:\n- otrzymywane <color=#fe4b48>Obrażenia</color> -1, zadawane <color=#fe4b48>Obrażenia</color> +1",
+      "pl": "Symboliczne <color=#00ff9c>HP</color> +1\n\n<color=#fe4b48>Szybkość Ataku</color> +10% w Symbolicznym\n\n<color=#F8C200>Szybkość Ruchu</color> +5% w Symbolicznym\n\nPrzeciwko wrogom typu Sprzedawca Le Noir [Sunshone] i Pracownik Le Rouge [Sunshone] w Symbolicznym:\n- otrzymywane <color=#fe4b48>Obrażenia</color> -1, zadawane <color=#fe4b48>Obrażenia</color> +1",
       "kr_sha256": "29c355fdeff24a6d6043a7226f8d4bd8d0654871d22932d5b29aa6b202bc1c24",
       "en_sha256": "9fad57d23f1f8acf7834274ff4337112938a4d3e9368144aec20b39841a4b4dd",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[key=I990110].description": {
-      "pl": "W Grand Magasin Sisyphe nie je się dla kalorii ani przetrwania. Spożywa się wyłącznie po to, by ukoić głód serca.",
+      "pl": "W Domu Towarowym Sisyphe nie je się dla kalorii ani przetrwania. Spożywa się wyłącznie po to, by ukoić głód serca.",
       "kr_sha256": "35f7e67723042318bd48449ef9271f853c9abf2f7d64319e329ac9c9f8d8de24",
       "en_sha256": "36696d1fcfa682b9e092656ae5dbb2504219584422abfd778fca3ea225388623",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[key=I990303].displayName": {
-      "pl": "Tkanina z Warsztatu Poprawek",
+      "pl": "Tkanina z Pracowni krawieckiej",
       "kr_sha256": "0811b88c808b3f8393a181e41c664cba99342a47e06dcf9f063e3beb1695e0b6",
       "en_sha256": "1b2d3ef5ec33f3960f20d1cac639208d9c2d8e52caff5977b428bc42faab0f4e",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[key=I990309].statText": {
-      "pl": "Po wejściu do walki w Zacienionym nakłada wszystkim wrogom 2 <color=#F8C200>Moc Wstrząsu</color> i +2 <color=#F8C200>Licznik Wstrząsu</color>\n\nW walce w Zacienionym, gdy sojusznik zostanie trafiony, otrzymuje +2 <color=#F8C200>Liczba Ładowań</color> (5 razy na turę)",
+      "pl": "Po wejściu do walki w Zacienionym nakłada wszystkim wrogom 2 <color=#F8C200>Moc Drżenia</color> i +2 <color=#F8C200>Licznik Drżenia</color>\n\nW walce w Zacienionym, gdy sojusznik zostanie trafiony, otrzymuje +2 <color=#F8C200>Liczba Ładunków</color> (5 razy na turę)",
       "kr_sha256": "0ef1ad0ebfe88f7b72c7b91945c77e02c718f2e37ab8d3535d3e42c20ead743f",
       "en_sha256": "96af1fffbbcc71df117192d2d1b2b6edd2c730f8c25d6b70a3211c52db83a432",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[key=I990310].statText": {
-      "pl": "W Symbolicznym przy trafieniu 20% szans na otrzymywane <color=#fe4b48>Obrażenia</color> -20% (zaokrąglone w dół)\n\nPo wejściu do walki w Zacienionym wszyscy Grzesznicy otrzymują +4 <color=#F8C200>Liczba Ładowań</color>",
+      "pl": "W Symbolicznym przy trafieniu 20% szans na otrzymywane <color=#fe4b48>Obrażenia</color> -20% (zaokrąglone w dół)\n\nPo wejściu do walki w Zacienionym wszyscy Grzesznicy otrzymują +4 <color=#F8C200>Liczba Ładunków</color>",
       "kr_sha256": "cbcfb67af54ab6e5e8814e60506f991ee8eb9d87e00ec13e3e90b7e522917857",
       "en_sha256": "846212a26733cd49ab829a06ccaa2eaad9a5cdb8a212e397a98453183e0ddcef",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[key=I990401].description": {
-      "pl": "W Grand Magasin Sisyphe imiona bledną. Zostają tylko nazwy produktów i brandy. Dlatego trzeba ubierać się w coraz więcej warstw.",
+      "pl": "W Domu Towarowym Sisyphe imiona bledną. Zostają tylko nazwy produktów i brandy. Dlatego trzeba ubierać się w coraz więcej warstw.",
       "kr_sha256": "367fc0171a58d6e55b1ef21abe5c9f05abb77f29ee01e58fa27426cd6a4d21bb",
       "en_sha256": "a1ba903ef977c0bc04da8613195fdb9d2a56cca484beba48b99fc8fe87cc1578",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[key=I990407].description": {
-      "pl": "Klienci i pracownicy Grand Magasin Sisyphe, którzy zapragnęli przestać myśleć, stali się meblami. Pewnego dnia pęknięcia zaczęły rosnąć, a przez ich szczeliny zaczęło sączyć się intensywne światło, które do nich szeptało — meble musiały się wybudzić i zacząć się ruszać.",
+      "pl": "Klienci i pracownicy Domu Towarowego Sisyphe, którzy zapragnęli przestać myśleć, stali się meblami. Pewnego dnia pęknięcia zaczęły rosnąć, a przez ich szczeliny zaczęło sączyć się intensywne światło, które do nich szeptało — meble musiały się wybudzić i zacząć się ruszać.",
       "kr_sha256": "504f18cd76e74007b2ee49ea287c4effd5244235455e3a2f07b19db09937c0d8",
       "en_sha256": "506cef54db8b7ce9201b1af1538d9ffb6c9fd7b4ff011f0613739794266e4a10",
       "origin": "ai"
@@ -1033,7 +1033,7 @@
       "origin": "ai"
     },
     "dataList[key=I990803].description": {
-      "pl": "To, co produkuje Strefa Gastronomiczna, może być pyszną potrawą, ale przestaje być posiłkiem. Wina nie leży w gotowaniu, lecz w tym, gdzie się je. To zagadka samej struktury.",
+      "pl": "To, co produkuje Strefa gastronomiczna, może być pyszną potrawą, ale przestaje być posiłkiem. Wina nie leży w gotowaniu, lecz w tym, gdzie się je. To zagadka samej struktury.",
       "kr_sha256": "1be8c6b8b382e6366047ca1bed626ad1edb7247bab7c0d53dc11725e19d5ad62",
       "en_sha256": "ac9631b1235df83b3684c398063a7903d7f193720df61c862453628bba6ca992",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[key=I990815].description": {
-      "pl": "Wiesz, gdzie kończy się jedzenie, a zaczynają resztki?\n\nZjesz jeden kęs, a resztę wyrzucisz — i to już jest śmiecice. Ale dla niektórych ten odpad jest cudownie rzadkim składnikiem, pochłanianym z rozkoszą. Chodzi mi o to, że to, co liczy się jako resztki, jest w Strefie Gastronomicznej kwestią szalenie ważną... a obecnie wszystko, co nie jest Le Noir, uważane jest za resztki.",
+      "pl": "Wiesz, gdzie kończy się jedzenie, a zaczynają resztki?\n\nZjesz jeden kęs, a resztę wyrzucisz — i to już jest śmiecice. Ale dla niektórych ten odpad jest cudownie rzadkim składnikiem, pochłanianym z rozkoszą. Chodzi mi o to, że to, co liczy się jako resztki, jest w Strefie gastronomicznej kwestią szalenie ważną... a obecnie wszystko, co nie jest Le Noir, uważane jest za resztki.",
       "kr_sha256": "18f5e0e486bbad7abb2c5108e2ab76a527a502aaad5a4ca34393919938ddaab5",
       "en_sha256": "13853222de8657db76fbaa65fdce0553409970e5c0e79aebd1fdabcda0673ae6",
       "origin": "ai"
@@ -1339,7 +1339,7 @@
       "origin": "ai"
     },
     "dataList[key=I990922].description": {
-      "pl": "Z czego — jak myślisz — zbudowane są ściany Grand Magasin Sisyphe?",
+      "pl": "Z czego — jak myślisz — zbudowane są ściany Domu Towarowego Sisyphe?",
       "kr_sha256": "2baca71c3353bdf5a09b8b78313ebaa93b1cae162d75a3b5584b26bdad8677da",
       "en_sha256": "69605344b2efe71b905ce56c040a5f3ab116794044e485852f4beec4d0639cec",
       "origin": "ai"
@@ -1375,7 +1375,7 @@
       "origin": "ai"
     },
     "dataList[key=I990924].description": {
-      "pl": "Nie wydaje ci się śmieszne, że ludzie Grand Magasin Sisyphe nazywają ten barwnik „błękitem nieba”, choć żaden z nich nie widział tu nieba? Poza tym „kolor nieba” nie istnieje — prawdziwe niebo zmienia barwę z porą dnia, pogodą, a czasem... sercem patrzącego.",
+      "pl": "Nie wydaje ci się śmieszne, że ludzie Domu Towarowego Sisyphe nazywają ten barwnik „błękitem nieba”, choć żaden z nich nie widział tu nieba? Poza tym „kolor nieba” nie istnieje — prawdziwe niebo zmienia barwę z porą dnia, pogodą, a czasem... sercem patrzącego.",
       "kr_sha256": "b5dc64ff5d0295ef9f60d5d50a3bab5ebde19d7c50183a6101567cf619aec7eb",
       "en_sha256": "19c01835985621637b99c089bb03283ac3c396b2d2f85912378502ea3eac001e",
       "origin": "ai"
@@ -1453,7 +1453,7 @@
       "origin": "ai"
     },
     "dataList[key=I992704].description": {
-      "pl": "Kokon jęczy, jakby kogoś wołał. Prz niesione z przeszłości, która już nie istnieje, dziecko wybiło się na brzeg, przepłynęło aż do Strefy Gastronomicznej... i stało się potrawą.",
+      "pl": "Kokon jęczy, jakby kogoś wołał. Prz niesione z przeszłości, która już nie istnieje, dziecko wybiło się na brzeg, przepłynęło aż do Strefy gastronomicznej... i stało się potrawą.",
       "kr_sha256": "ac841824f149f30093ed0defad3ece1d741d3d6fb03668e66148b10eb0de5bce",
       "en_sha256": "e651f191777fdfcd45903a11d7eecce585f2976c0d02a90394f0e496a96dcce1",
       "origin": "ai"

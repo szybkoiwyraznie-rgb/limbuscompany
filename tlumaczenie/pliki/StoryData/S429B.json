@@ -1,0 +1,84 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Niedobrze…",
+      "kr_sha256": "a8bbf03cc16bc6aeb02aad1a3648c1359e330bd32db41afab372298ebaeeda11",
+      "en_sha256": "b167489737a40bb0ff6a4e6c290d65702dcbfe7eb68791ff0b572dbf4799a2f4"
+    },
+    "dataList[id=10].content": {
+      "pl": "Rzeczywiście. I ciekawe, że Anomalie grzecznie siedziały w jajach.",
+      "kr_sha256": "23c4f21372123886bb3e82e83ba0a9dedeedd2629818612833d9cd709be42d6f",
+      "en_sha256": "41e42c0afcdaffb7128cf305b8d3decf6cd7e3cdbf956fd37a53d8200c01ebad"
+    },
+    "dataList[id=11].content": {
+      "pl": "Te całe Wyzwolenie… jak im tam, umieją zapakować Anomalie z powrotem do jaj, nawet nie kiwnąwszy palcem?",
+      "kr_sha256": "d3ec7ea409691b10e36d434494cd4a4be48e8b066aa5c99714601f361667c685",
+      "en_sha256": "f9ca580cd3084b413bb7344d9f68bf603732a2961f4cf0e1ef69dd30b56869bc"
+    },
+    "dataList[id=12].content": {
+      "pl": "Szczegóły trzeba zobaczyć na własne oczy, ale… jeśli to ludzie dysponujący techniką zamieniania Anomalii z powrotem w jaja…",
+      "kr_sha256": "fb748a9decda92a9fe5df763c2d7f45b76fd4f93c0cfd7b76ef036ad18890af1",
+      "en_sha256": "a75540319f9590515eab52f31917f4df73335d79295545917effbd4463f7d169"
+    },
+    "dataList[id=13].content": {
+      "pl": "z pewnością mają też technikę sięgającą jeszcze dalej.",
+      "kr_sha256": "c97a0251dfec0c2abf3646388557e4db1b2f8d36d4e3c6e7e6815502d4d8f00c",
+      "en_sha256": "ed65875df208bc7d0b699fae9c24edaac4571d761e5fecf520bb8de18ebaf615"
+    },
+    "dataList[id=14].content": {
+      "pl": "Oho, chyba trzeba uważać, Dongrang… Faust nie rzuca złowróżbnych słów na wiatr.",
+      "kr_sha256": "dd06802d4ab98454d60e2a18243d234a9a69cd1aca4a0ee6362d318297db4053",
+      "en_sha256": "dc6a5e14a6e4b84a870a9abce4fa56617879f5698cd149d32b51bee5987ca53d"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jakoś to będzie. Mamy ze sobą najlepszego badacza K Corp.… i, co więcej, dwoje największych geniuszy Miasta.",
+      "kr_sha256": "974ccc86cec145d6ed434dbcb5004ea75deee1c6fdf57d8c66a16df797fc7ed8",
+      "en_sha256": "258efdf9d7d92764dc08c6efdc6fe9ae9c765e79878c4bc20846410b31ef9f19"
+    },
+    "dataList[id=1].content": {
+      "pl": "Najwyraźniej w tej filii było urządzenie do łączności radiowej.",
+      "kr_sha256": "b6d51fea92499b4a6fbc90f789ad30f4609a5c0ffeca6a279842120355d10635",
+      "en_sha256": "b4257cc6ac59dfb2fb5ceccad48b03dd0b6afbbe08abe48812daff5b5e4b1789"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jego telefon wibrował raz po raz, jakby się palił.",
+      "kr_sha256": "daaf866e14f8d6d9502e5fa66bf5bc31c25b2c3a0fbc9aa13fb3253aec71fc7b",
+      "en_sha256": "dc57afbd024d48b60d24256214f1492cea5b67e0ace93e9cc0fbf381f2042081"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak, tak. Zaraz wracam.",
+      "kr_sha256": "b627978b974b19f62aeeb3fdbbcc308941a728ac26ab0362d9e548ae4f71b199",
+      "en_sha256": "bccf8090253f1a0f61dc3d8c88815c9d7d2a0bc3cf822d571457a75646b9db71"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wygląda na to, że laboratorium znów zostało zaatakowane.",
+      "kr_sha256": "8fb616dee3137fe57893cd1cbc0793020f2750d22b02ca4a0ab50a96b096f5ce",
+      "en_sha256": "e39c0c38098d62cca25f39348079fcb8103ad4149940068fd382469227eb3d08"
+    },
+    "dataList[id=5].content": {
+      "pl": "Podobno terrorystów jest więcej niż poprzednio i atakują z jeszcze większą siłą.",
+      "kr_sha256": "67145e9adc891bcb95e14029b676e9d4900b3989f85a0375bc902845700eff05",
+      "en_sha256": "8061c2fb3671b6a837fca3dac3ba5b230e4285fa83cb6d9ee6e86ae0eb4df653"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czyli tamto zamieszanie było przynętą, żeby zatrzymać nas tutaj.",
+      "kr_sha256": "37fcbdad2e972d976c28c975b8221f30256bc7ecc165ae5b7a8011b71ecedca2",
+      "en_sha256": "1b6a0bb26ac207fdc32cd29408292f1bc0060b3087dc198911fe22bf475cf7a2"
+    },
+    "dataList[id=7].content": {
+      "pl": "Kh… Gdyby nie wasze konszachty, można było temu bez trudu zapobiec.",
+      "kr_sha256": "2c65b36a7d40e631cc0058a67215cb5d8e455ba255377d72953202b5b9ad61f6",
+      "en_sha256": "7acff7f466626920b2ea7b3ee74c526f0a275cc18332f8ca1bf8024852983134"
+    },
+    "dataList[id=8].content": {
+      "pl": "Outis wybuchła, nie kryjąc złości.",
+      "kr_sha256": "7f29d342fed7e9c335161325bd96592fff69d6f2cd9aa328b53bf1dcb3473032",
+      "en_sha256": "13f59cc7005cb6b0283de563a31b8acd0b2db4a7d5bfb2038e6f1010943d88fc"
+    },
+    "dataList[id=9].content": {
+      "pl": "Trochę to dziwne… Chyba pierwszy raz przechodzimy przez filię L Corp. i nie spotykamy ani jednej Anomalii.",
+      "kr_sha256": "b42f8a6a5207f943100fa279196d90fa1cf2efd0ae934d447aa3aa5c7f878857",
+      "en_sha256": "8f46a11a15d784380214bb6a1c8ffb1a5c5d0d6628a8160cdd90e1e771f49c99"
+    }
+  }
+}

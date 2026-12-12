@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Zebraliśmy razem treść różnych karteczek z kieszeni pokonanych Jurodiwych, aż wreszcie…",
+      "kr_sha256": "6e4b655386f0eb53a3165279c738fdf7a9d3e924c4cf82adb0ceed71b87ba375",
+      "en_sha256": "63751701e80d0c6795ea5920b232f5a7075067e9295f9fac7b9016bd8e2b9777"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ten strój, ta nonszalancja… Wynika z tego, po pierwsze, że ten człowiek najpewniej naprawdę jest pracownikiem 5. klasy…",
+      "kr_sha256": "1ff66d954b4eedaa98f9159bb99c1b7ede8ec68447ba4a4e26c8e360a6e3d506",
+      "en_sha256": "b9ee448d391325349c50b51b4e60e07634f8e25fba833a3e60007ab58aba539d"
+    },
+    "dataList[id=11].content": {
+      "pl": "…a po drugie, że nie macie sumienia, skoro przyprowadziliście dewizkę 5. klasy do tej nędznej kryjówki.",
+      "kr_sha256": "68ce91d8e8707cdc1e7dffd53a3c7f2491d686a51b2cd9435038c90a29d57057",
+      "en_sha256": "d7972add7e57dc54b9325daa6765cd0a65bc0b3ba49d5c0b36e0cda34516fb42"
+    },
+    "dataList[id=12].content": {
+      "pl": "A co tu ma do rzeczy sumienie…?",
+      "kr_sha256": "0c9ab9b44158354d8bc249dff12aee7aa9ce88bf712a4c0f8385f3557de020b4",
+      "en_sha256": "3b1d2a35f6e9a16f216befbcb08250e22a82427f9babe6fd0b36cd5f1e297688"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie wiem jak z sumieniem, ale faktycznie jest tu nędznie.",
+      "kr_sha256": "da1acfa93143263cb1da850ccd52c201f9eb969e5e7e09d28f4f56de090f0c76",
+      "en_sha256": "d6d3491d098d15de49338c4c5e2c9a99af9da09e9ce54618517f4a3e5849456d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ach, to dla sprawiedliwości zróbmy tak. Ja się nie mieszam.",
+      "kr_sha256": "8aafa809209db1b69e7ead38363b0e6aae745b4505d0286e6a930fb18e29498a",
+      "en_sha256": "102038c3c164ef4922da7680dc2fc7e2e4e63683d8f0967140ced9adbc1541fd"
+    },
+    "dataList[id=15].content": {
+      "pl": "Gdybym walczył, to byłoby oszustwo, nie?",
+      "kr_sha256": "b9711b286bb906376ebb47d226b349a8f65fbf846a7e5ab398a9e388b361059f",
+      "en_sha256": "a696f2a57b37ab1d0a71b8bd0eebf555d7ce82835908d188a211b30d1a60f2ed"
+    },
+    "dataList[id=16].content": {
+      "pl": "To… uczciwe. Przyjmuję propozycję.",
+      "kr_sha256": "50a5088caf7968aa5465b2de6299a89f493c3888a32f98f37541a8c9037d7f89",
+      "en_sha256": "8a67d845c92a414a55a4eb24e98c02b73f2cab0ed062457e7abf0edc08767d90"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Czemu wy to sobie ustalacie między sobą…?>",
+      "kr_sha256": "a8091cafb1b626b2c4c42d39a19e3696659a56e6f144c33d3306a8ec5aa4ae9c",
+      "en_sha256": "632a06f65f48496cd02a3859d9308fc619153179d700f37cd6550accd62f9142"
+    },
+    "dataList[id=1].content": {
+      "pl": "…zdołaliśmy dotrzeć przed nędzny budynek, który wyglądał na ich kryjówkę.",
+      "kr_sha256": "4857d568d2983a9ef3d98ce74ea47d89e78eb78f783990e614ee05dc3982d5f5",
+      "en_sha256": "79cea49e6bfecddd24b978b9a27b0ea260cc436cf678b7b25ce6e1a9b6b021c6"
+    },
+    "dataList[id=2].content": {
+      "pl": "W końcu i tutaj nas znaleźliście, wy przeklęte dewizki T Corp.… i jakiś zegar.",
+      "kr_sha256": "1368948c5c052373dd52bd04f08f2eba33a8eb64f8483c578a3e54f3cd20f666",
+      "en_sha256": "6c87d0cef865b2b7d16ad71ac3539aaf458a919efe0d62363653408881560250"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Jakiś zegar…>",
+      "kr_sha256": "d654e01dd632f2506b5614561b48f71d191e540c0ca4cbc932b75900ffcfb537",
+      "en_sha256": "d16f8cc6f2158cf1e18c2fe862f86c07001128e010ab1fe6ffc1050252a5232f"
+    },
+    "dataList[id=4].content": {
+      "pl": "Elementarne. W końcu jestem… wielkim detektywem.",
+      "kr_sha256": "68ad3bb3e3984a3a80284c9305fad06c39c01c2c889695ee6b076543d8c786cb",
+      "en_sha256": "02d378f7464d802b12d944b57510cb86b0042bcca99ce5a8b15061f7e7597dc8"
+    },
+    "dataList[id=5].content": {
+      "pl": "Rodion powiedziała to pewnie, odrzucając włosy, ale w jej głosie chyba dało się wyczuć lekkie drżenie.",
+      "kr_sha256": "fa3712b6357a74add227796cbcb30c6397f670565730a12cee2a04396ee3a89a",
+      "en_sha256": "c5ed9918958d0b8bde42d738db234a719efcea7c355a58d7634fc2dead8d4e17"
+    },
+    "dataList[id=6].content": {
+      "pl": "Tak jest, jesteśmy wielkimi detektywami.",
+      "kr_sha256": "43d7c445e3119368985650b806ae3681553b34ae398a9533e5603044a7bba8de",
+      "en_sha256": "89d684ac2a4dc887c9991ebad6c9e0c22e44903fc67658781d24c014f0d367ab"
+    },
+    "dataList[id=7].content": {
+      "pl": "To bolesny błąd, że odkryliście naszą kryjówkę, ale nie wyglądacie na zbyt silnych.",
+      "kr_sha256": "677ae08876cbd35bdd8bece219e2753538b863bc685eb2ba04d934436d74b650",
+      "en_sha256": "7549330d5208c35c81c608761d64f23497f1084fdb0dd8f4647e9f75d3ba6a6d"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wszczynać walkę na terenie, który znamy na wylot… Jesteście chyba na to przygotowani?",
+      "kr_sha256": "da207c97e119a92fa897298f75040dfc0851218249c0c03b625772b5281e14ae",
+      "en_sha256": "ee617ad49d1b994b5ff8c3495f945761e0de640e06c2691e6e77aeb19a60adf8"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nieważne, mamy przecież pracownika aż 5. klasy. Nie?",
+      "kr_sha256": "e18665b2b898d2624e1398e944a8337f94d54d512e6319e46f8fa09f9754bbe5",
+      "en_sha256": "dd6ee09f5aee13f64f3833c59d4ebd14636b2561e08bc73d0a44c69b7bfa419f"
+    }
+  }
+}

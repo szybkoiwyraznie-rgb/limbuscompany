@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_cleared_railway_theme_pack_count].content": {
-      "pl": "Ukończone pakiety Kolei Załamania",
+      "pl": "Ukończone pakiety Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "738533a335869618db67ad0b49aa5b9671bd75ee5554a24826e37748cca6c7e5",
       "en_sha256": "6e552e52643cfce8fad57f7de2081c92ef306f8929d67e08cf7774538661dae0",
       "origin": "ai"
@@ -109,13 +109,13 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_ask_confirm_ego_gift_observation].content": {
-      "pl": "Wydać {0} Gwiezdnego Blasku, aby przeprowadzić Obserwację Darów E.G.O?",
+      "pl": "Wydać {0} Gwiezdnego Blasku, aby przeprowadzić Obserwację E.G.O Gift?",
       "kr_sha256": "e26a6fd066db11ca94064c6593fbb1fcc4016cef69d217f491fff90166c69e08",
       "en_sha256": "d27452e8e6c60273d3c8b68f0d6316ab5daa90226d26809243186aa4910cc533",
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_ask_give_up_ego_gift_observation].content": {
-      "pl": "Pominąć Obserwację Darów E.G.O?",
+      "pl": "Pominąć Obserwację E.G.O Gift?",
       "kr_sha256": "d82468fb76b40480d90d6dae9fb489314e314489d753a6fa6d2b37ea0ac31854",
       "en_sha256": "387bac3db1755646aad1210c3488082616c64caa674e2998aa3c6b1ff9f5b671",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_option_participation_modification].content": {
-      "pl": "Automatyczne przywracanie kolejności składu w Lustrzanych Lochach",
+      "pl": "Automatyczne przywracanie kolejności składu w Lochach Lustra",
       "kr_sha256": "5834039ffbef5c8ea77088f30d56d66edd0684b2d657a7792e5441d3d20742e0",
       "en_sha256": "87a113b1faa81543206f81d56f7c9bf5f9b5018e7a67243e35bb3c5ede42d79c",
       "origin": "ai"
@@ -409,13 +409,13 @@
       "origin": "ai"
     },
     "dataList[id=mirror_observation_ego_gift_select_list].content": {
-      "pl": "Wybrane Dary E.G.O",
+      "pl": "Wybrane E.G.O Gift",
       "kr_sha256": "9d5fb820e88dcb9e5646939ef4321af5126be413341d85be583c93b0f4dd0ff0",
       "en_sha256": "11159c1963c62b7d89d8a2aa5245742d5ff53f81c83fa6dda5c78a0e9a6ff0a8",
       "origin": "ai"
     },
     "dataList[id=mirror_observation_ego_gift_title].content": {
-      "pl": "Obserwacja Darów E.G.O",
+      "pl": "Obserwacja E.G.O Gift",
       "kr_sha256": "d81216c35cfaf8249bfec24a978f39523a68fdca0a44223175c2ae4dfbc31ab8",
       "en_sha256": "a075b7a76f21b60ace1d73dff4e06b44118e0fd0f978784d00951c9f953554df",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_starlight_result_dungeon_play_point_tooltip_item_railway_theme_pack].content": {
-      "pl": "Pakiet Kolei Załamania",
+      "pl": "Pakiet Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "9e2192c071a7a4579a5652bb1ec6976d26ffe269e15baee449659361619c17ae",
       "en_sha256": "fd16885de69103a4314f6804dca08f8e98ebe355af4f218b43276f2258fb7cb6",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_starlight_result_formation_bonus_multiplier_tooltip_item_detect_egogift].content": {
-      "pl": "Obserwacja Darów E.G.O",
+      "pl": "Obserwacja E.G.O Gift",
       "kr_sha256": "d81216c35cfaf8249bfec24a978f39523a68fdca0a44223175c2ae4dfbc31ab8",
       "en_sha256": "a075b7a76f21b60ace1d73dff4e06b44118e0fd0f978784d00951c9f953554df",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_starlight_personality_desc].content": {
-      "pl": "W okresie zachowania ukończenie Lustrzanego Lochu tymi Tożsamościami nie zużywa ich Premii Gwiezdnego Blasku.",
+      "pl": "W okresie zachowania ukończenie Lochu Lustra tymi Tożsamościami nie zużywa ich Premii Gwiezdnego Blasku.",
       "kr_sha256": "5a08977dc49dfd8ba009a7eb235913122d95f66ea6d4335a5252e43dff0a7334",
       "en_sha256": "8be8c4c6bde0ca236d93c4d352a2e091c3860d78104848f7a4a0b3a93ab37b68",
       "origin": "ai"
@@ -763,7 +763,7 @@
       "origin": "ai"
     },
     "dataList[id=side_desc_is_fixed_combine_egogift].content": {
-      "pl": "To receptura gwarantowanej Syntezy Daru E.G.O.",
+      "pl": "To receptura gwarantowanej Syntezy E.G.O Gift.",
       "kr_sha256": "d3219fa3b026cb306d6353c80e5c5fc7798a837fa4bc1fbb3843bf51eb93fa2a",
       "en_sha256": "f416e355565a15f05ab2f3ea55a558ec30dcc36d2b4c3dc402d4dbfa322670c0",
       "origin": "ai"

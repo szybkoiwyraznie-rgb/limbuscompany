@@ -1,0 +1,284 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kh… Cholera!",
+      "kr_sha256": "c0899d00ff6f1cee3f3c23b0be67c3eb96f7c69881adff45fa6fd7621c4f600c",
+      "en_sha256": "88734ed251ff2741191be3fc2e63b4c5787e06220ab35d9b935d592c98798a8b"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak, w Zaułkach to stosunkowo częste.",
+      "kr_sha256": "8021f90d1329c5ee63d1e99b87e40062fce0b2615275d6ce89d2f11281bc0242",
+      "en_sha256": "e007a8184c6a1860081068d36a77dcee9212ec4a63dd8f731f4869322fc0ea99"
+    },
+    "dataList[id=11].content": {
+      "pl": "Wchodząc, spojrzałem na sam szczyt budynku, w który wpatrywał się Hong Lu, i nagle coś mnie zaciekawiło.",
+      "kr_sha256": "7b7e0418294b9fc30c1f8f4e770307639945c6377a02c9536df2952e1022a114",
+      "en_sha256": "935ff23fe0377b965fde846a0b7782554b30227b4b916bae26653902d0772ee2"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Eee… Która właściwie jest godzina?>",
+      "kr_sha256": "bfee5b044524e079d5867e84578fed716d4e1f2cc683bb771083c0d23af18346",
+      "en_sha256": "f4978add30f6eedf5ce334bbd280541cc99b7001134f8cfbe464299d83f2bef6"
+    },
+    "dataList[id=13].content": {
+      "pl": "Dać ci lusterko?",
+      "kr_sha256": "753d185d6a74f5d0b49f3148e0a3e62bb57e2bbc45d4d01794dac481f6d25867",
+      "en_sha256": "6ca63cfff2904d42d4fdd12273287507ae5b4ee4f3d2a48b61c614f945b46c1e"
+    },
+    "dataList[id=14].content": {
+      "pl": "<…Moja głowa nie ma funkcji pokazywania godziny.>",
+      "kr_sha256": "01d04a48f17208999d3c5e68ac533eb91b7f88b093a8a82e8fe1f1b4a00d3e49",
+      "en_sha256": "f41c49ebc8c3cd8155ad2fe29efa2d46ac3d1f94661e07cac8b5d7693cede2a5"
+    },
+    "dataList[id=15].content": {
+      "pl": "Obecnie jest godzina 14:10.",
+      "kr_sha256": "f694c598876578e0a21773b1cdb33245015f2ffb22b09108d5ff2292e8be484b",
+      "en_sha256": "50e71329d8cad9fab3349d37cfe679bf8c17f32232737657a17b9f3733929972"
+    },
+    "dataList[id=16].content": {
+      "pl": "Druga po południu to nie samo południe, ale wciąż środek dnia…",
+      "kr_sha256": "aad414bd84e25256f002ced495eaf9bbdf3196e7aa6ed4533440f212e57aaf47",
+      "en_sha256": "b4d6d5db35a6c4b242cfb10ffbaab89a68f6e02a85bc03b230346df24eae878e"
+    },
+    "dataList[id=17].content": {
+      "pl": "<O tej porze tak mętnie i ciemno… Można stracić poczucie czasu.>",
+      "kr_sha256": "24930824488c37ab002e7b3dda178f332d5917e0ce73bdfdf5885770d31b99db",
+      "en_sha256": "45ec23cf77339f3088fd2338d023344e41307c3506ce19dabf62bc53d9eac58f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Tu jest chyba wyjątkowo kiepsko… No, w porównaniu z czasami Wojny Dymnej to jeszcze pikuś.",
+      "kr_sha256": "1373eb7fbc7f8c3abaf7f9eff67f72f31822958aaf5ba6a8a4ed12476f2c9e0e",
+      "en_sha256": "be9dfd8a60a2823792c676052219b8cc93128f970c1492e47b695937daf6146a"
+    },
+    "dataList[id=19].content": {
+      "pl": "Hm… To prawda.",
+      "kr_sha256": "18782e8f50c6545ae2d1d8413b94c0a1231db7e178dc717109bf4033ddba6e45",
+      "en_sha256": "e011dfaaa16f885429b8c6e739a8da6db4a73729e1dab76540fb94bb698a1fa4"
+    },
+    "dataList[id=1].content": {
+      "pl": "To był chyba ostatni…",
+      "kr_sha256": "8c8544f4643132bcd336d26b57fa1ffe46f77b95637c1117c9f7507d1b7a9dd3",
+      "en_sha256": "af7c8f741a1655c4ad23444eed426380608ac09211e282d92a6bbd276a839f53"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wiadomo, że w Zaułkach T Corp. stale panują takie warunki.",
+      "kr_sha256": "5ce31c7ac90a303483e2d881aff348dfe163742356725257ecd1005ed4973aa0",
+      "en_sha256": "1b203cf5b1d30c5a1e85529118c669221539ccd65ffbf876216888371a378fc8"
+    },
+    "dataList[id=21].content": {
+      "pl": "Maszyny pracują bez ustanku i bez ustanku wyrzucają dym, a do tego wydobywa się tu barwy, więc wszystko wydaje się jeszcze bardziej zadymione.",
+      "kr_sha256": "859a0bf5a9d12015b10c8cbd30a6100e17b9de8dc5ebaa176aac2e9a5e60708c",
+      "en_sha256": "995868679d20aff9143007335638335b186e93642c6a7336eba1d13c01ad3cd7"
+    },
+    "dataList[id=22].content": {
+      "pl": "Oczywiście, wskutek Wojny Dymnej nałożono ograniczenia, dzięki którym stan ten znacznie się poprawił, a wcześniej…",
+      "kr_sha256": "bfe318e128930108d008a71b6fa8865467dfb64fddd0385cc1d8ca69c84e4de0",
+      "en_sha256": "806077c2022cbb09865046db18a64934870b2decc26275b8918e2c4f7d681d38"
+    },
+    "dataList[id=23].content": {
+      "pl": "Czyż nie szkoda czasu na pogaduszki? Wchodźcie prędko!",
+      "kr_sha256": "0714f164f460f725d5a638343884bbeef5ab8726289273322917795c4bdc18dc",
+      "en_sha256": "382904154113db27f4fff8d82b2084d71e2b672b80243ab678421867a9f653a4"
+    },
+    "dataList[id=24].content": {
+      "pl": "Przyspieszyliśmy kroku w stronę, z której dobiegał gromki okrzyk Aeng-du.",
+      "kr_sha256": "dbf03b33530f63341d5293c7d0c3e22e93595640260e86522a4de0ee07c5b5d8",
+      "en_sha256": "6216b5ffc17f406d14d91661bf000579b0d5194db1013ef50071854a158ff3dc"
+    },
+    "dataList[id=25].content": {
+      "pl": "Kh… Że też z Rodu Ostrza ktoś jeszcze się ostał…",
+      "kr_sha256": "80419fa73c91c16c818da5b88ed8abd640a092e5b0cc1bc86d7772221995da2f",
+      "en_sha256": "d6469ef8b6cbb8cca0a29c702e5a06ea3e625325d5646f6fb78142da490ff129"
+    },
+    "dataList[id=26].content": {
+      "pl": "Co jest…? Już wszystkich załatwiła?",
+      "kr_sha256": "fba42fbfc915a27528fe1d38596f1665a12e26d533018749f132fefd3f1a29b1",
+      "en_sha256": "691dc659e37da61d4a54ae2c418e31396d31fb03fbca560805e22b1e0ef172f8"
+    },
+    "dataList[id=27].content": {
+      "pl": "Płotki.",
+      "kr_sha256": "e52cb43995e55b88ef476251d17c0a1e19037339e1f6e2b2c14e8f5bb615bb37",
+      "en_sha256": "3bc1e50a3a7f627ed14740743a6439a806eeb512522859d493f09740afe78bbd"
+    },
+    "dataList[id=28].content": {
+      "pl": "Żadnemu nie przyszło do głowy, by umknąć na górę; jeden w drugiego bez umiejętności, a rzucali się na mnie z samą zawziętością.",
+      "kr_sha256": "b7747dbbd9d1918dc2e41357a07ff6d3f8388e675fcfda9d796c6b83a22fc88d",
+      "en_sha256": "091504c4fe5e82236ed7e7605714b8b8bad7175c581a8a4962714180c498fc5d"
+    },
+    "dataList[id=29].content": {
+      "pl": "Szszt.",
+      "kr_sha256": "38ad0d0c40cdfcaf203cbcd25ee6a26462f2df07b1d21eb28a00a720db82460e",
+      "en_sha256": "3df6e6ec1c56baecdb6cf1ec1d19482e6d5470c43dd43482e8a571c723d9cddf"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zapach krwi… od tej, co dopiero trysnęła, po tę, co dawno zaschła skorupą…",
+      "kr_sha256": "f907f9c73a139903b0d59aca2533d8ec767307a12269c3e25690f16718be45c0",
+      "en_sha256": "9490c9b688fa64ec86c14c76338ff5d6a1406f9797701bd05899b251be1f2805"
+    },
+    "dataList[id=30].content": {
+      "pl": "Wtedy usłyszałem za pazuchą coś jakby elektroniczny dźwięk.",
+      "kr_sha256": "f8f0b7e66fad5cdeded67db7f40bc4ac8a916e6206c8b1021f962368c2dce50c",
+      "en_sha256": "cc574acfc08f724372be96486f4379b5095e28f14bb07fe2195fde6d6dc34f9c"
+    },
+    "dataList[id=31].content": {
+      "pl": "<Wywołanie przez radio…?>",
+      "kr_sha256": "20faa2f6874a7ddb0877cc2509966fecb807c7511de43d055bab207482ade8c4",
+      "en_sha256": "eba517139a0bd2356cbb26e9a7c4a6d9e90336a8c906e055135028f410109529"
+    },
+    "dataList[id=32].content": {
+      "pl": "Kiedy wyjąłem krótkofalówkę i rozłożyłem antenę, dźwięk stał się wyraźny.",
+      "kr_sha256": "6424e81c18be52d083611ae5c4cc6a54b6b2f1976fa0f20c2757862f058afba1",
+      "en_sha256": "58e9a54a1d810d424ca8726c7861f370fbdf250b87aef47da15494b77122c9e8"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tu LCD! LCD! Słychać? Słyszycie? Odpowiadać! Szybciutko~",
+      "kr_sha256": "1dcc76d31f2f7b943e408c4f24ca3455db0c2ccf5578f9634176718db52769cb",
+      "en_sha256": "4447047a0e5ba13bad61eb706336ad64a5ef097bd67495e0b9d08e9de8e9004b"
+    },
+    "dataList[id=34].content": {
+      "pl": "Głos po drugiej stronie był bardzo żywiołowy i… roztrzepany.",
+      "kr_sha256": "04ab6186b8dc992444be8feb9cec409ee06d5c7c62402b2bb6c9bdc207ba6f3f",
+      "en_sha256": "8af4f8ebc29a163433e86a6ed459247b23ea519c0d1f1ceb135f37c72bfc9f31"
+    },
+    "dataList[id=35].content": {
+      "pl": "N-najpierw wcisnąć guzik…",
+      "kr_sha256": "f8098dad1f3efb983948943c9342576ee7abe224f3798aca75adee6a3201b41b",
+      "en_sha256": "90b5807bbee07054ca59b718d3d401c7c80fa90b0cfa55e6cd01adf85c46cefa"
+    },
+    "dataList[id=36].content": {
+      "pl": "<M-mogę mówić, ale i tak mnie nie słychać…>",
+      "kr_sha256": "1f9119eb5cba0e6a5f4d957e1f2c26fc0ee23f8e4b868a31145942e04aab8f84",
+      "en_sha256": "70dbcb1154c76dc80303d2e37adfc549e572848a069a97883b4e2d9694bc7959"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ha, ha, ha! Naprawdę tyka!",
+      "kr_sha256": "ba7198b28938bc082217e6eaff0a270e694ffa5346064111ec062ef10f620a03",
+      "en_sha256": "8bab37dbc908ab4830d008e4c8de9f0d8c203eff9da9e0252c5ac97b5eca12c3"
+    },
+    "dataList[id=38].content": {
+      "pl": "A, nie czas na to. I tak tylko przekazuję wiadomość, więc nie musisz odpowiadać!",
+      "kr_sha256": "8754a68e2b4f31b519e6d9dcbb8ecc648af17c1804e976387c4d100812fde01e",
+      "en_sha256": "1f4a2b19fb787bab41e6b6eb5e73debec4345f238103ba5422a1e3fd7e2dfb2e"
+    },
+    "dataList[id=39].content": {
+      "pl": "<A, t-tak…>",
+      "kr_sha256": "a3be40b6531e601e0232f3d4eb26b01ba392ef3cb8b2b94bebbc9dc56d195809",
+      "en_sha256": "3cfd697cfcc534e0464aeed0af1999e2a7b2fe4c3cc27eeae013f441b8e1860e"
+    },
+    "dataList[id=3].content": {
+      "pl": "Hm, nie muszę patrzeć, żeby wiedzieć, że czeka tam kolaż najróżniejszych plam krwi.",
+      "kr_sha256": "2a34cadec6f0c2a23b4fd43a1a4c533d0eb84c01db8142277e0f8fff534089b5",
+      "en_sha256": "4650f6d885686886dfd3c81131e8cdd54fee754c011e9ba159a13451cd4d17c2"
+    },
+    "dataList[id=40].content": {
+      "pl": "Pilne, więc powiem tylko raz!",
+      "kr_sha256": "1688b5d583c8771c879ca338e1d40dc277ad9bebf5e58b0a566791fb9f91d581",
+      "en_sha256": "d90c904d7b742b287a9c5afd402091d262bb09d2ff9678aa6d7a3b909536aa43"
+    },
+    "dataList[id=41].content": {
+      "pl": "Monolith, który macie odzyskać, ta czarna stela!",
+      "kr_sha256": "16c49779ddd872c83bd92db622418b7b6a6b1c343f00cf7fb5d404cfaddd7f35",
+      "en_sha256": "ae2b230784dd3c219860dae410d6f8e9c2104c116bfe56ac5a6fd8354c311bbe"
+    },
+    "dataList[id=42].content": {
+      "pl": "Z waszego miejsca bije teraz strasznie silny sygnał aktywności Monolitha, wiesz? Sygnał, który siłą zmusza ludzi do Zniekształcenia!",
+      "kr_sha256": "0cb48fcab1eb0e375791bb26e4086b7c2a8df59c67622ca64c88d0bcf0614fa0",
+      "en_sha256": "7d06b1722e600c53c21b1f64c88d391a815f135a5db8467c74d3226b2de9e515"
+    },
+    "dataList[id=43].content": {
+      "pl": "Siłą zmusza do Zniekształcenia…?",
+      "kr_sha256": "65cfd9fecae46566372cd4719a3b47da679bb15e877da42eaedc4f0d3e193933",
+      "en_sha256": "e7b5ee0d5381dad60f0de2d58be9357a748bd9738008f4cdb71c6b4438b9bd5e"
+    },
+    "dataList[id=44].content": {
+      "pl": "Trzeba go szybko odzyskać, zanim wszystko się wyleje! Jasne?",
+      "kr_sha256": "ab6c83372193421d7bc3cca7e954c088063f171e7b866f588ac67820cff130be",
+      "en_sha256": "a9b8fe7d82c3ec7968e22792e0035e6ca0698ab70c465931fd73780e87800c2f"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ojej, a to znowu co?!",
+      "kr_sha256": "da88ad5e9275e2cf900154a406b1004710bf3ba36d490751177909a9f773854c",
+      "en_sha256": "19f4c1503fcd7e7ddb4781d1cfe19d5623e4ef4792698cb5ef8f4ee65a59f8cf"
+    },
+    "dataList[id=46].content": {
+      "pl": "A, przepraszam! Tu też jest robota, więc mam urwanie głowy! Dłużej nie pogadam! W każdym razie powiedziałam jasno, że to pilne! Koniec przekazu, bez odbioru!",
+      "kr_sha256": "962bf4565b30aa537986ee9ab9989944f915c6f297912fb80b1389d5cf0cdb7a",
+      "en_sha256": "45ba36b860093bbdc0955a957a9be8786b4563a44addf5f640743cd88520fad6"
+    },
+    "dataList[id=47].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=48].content": {
+      "pl": "I tak połączenie zostało jednostronnie przerwane.",
+      "kr_sha256": "82c3c7531d0ff598fec4ed1edba70639814e68d8fe012152a6f490b1b49f753b",
+      "en_sha256": "fa91b2de5103d5310e5460296e14ceea5d3efd3a6f02d2d370c823a0be05ac27"
+    },
+    "dataList[id=49].content": {
+      "pl": "<Strasznie energiczna…>",
+      "kr_sha256": "626ee810f12a976988e4afffca352da727be0343db39ae52ea1e9c150485e97d",
+      "en_sha256": "ec54b144a9e3e47c84aa22dcdc7f9638ad47f0621351b2eaa300e07c1e98bff5"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Ta tu snuje okrutne myśli, jakby nigdy nic.",
+      "kr_sha256": "54030660d8ab9575b24c75e7d17f049bb10c65f1e1da7ffe915dbab68f48fe47",
+      "en_sha256": "f95f5c5842d676109f4f2f6ef2d9c886ccad5b8fd5c38e722cff174687b559f6"
+    },
+    "dataList[id=50].content": {
+      "pl": "Czas teraz na zachwyty?",
+      "kr_sha256": "5bceb3e10571f83f95bae99bb0dca48a4b23850cc9720371167298f6578f7a26",
+      "en_sha256": "f306f742c808c993d9e110284ae35cdbffdae5d729a3b8eaec7b4b2464ee2f82"
+    },
+    "dataList[id=51].content": {
+      "pl": "Eee… tutaj winda chyba jest zepsuta.",
+      "kr_sha256": "db7440f8199a5cbf4ae9cc5f3981daddb51d1b029b35e2ec1450e1552d0a3a26",
+      "en_sha256": "966cb56370ba2b97e9ac4c1ba2bbd9d9806e005f102687f723317c84e0c278d0"
+    },
+    "dataList[id=52].content": {
+      "pl": "Zda się, że i waszmościowie mają już dość powodów, by się spieszyć.",
+      "kr_sha256": "804794a289d542d86aa0c96e83b2d06c71db0e842ba29b831312eeb7524a79ee",
+      "en_sha256": "6e6b45c2d7206ca50661deb5552242755d01961aa1973bdedb2675480b5a4433"
+    },
+    "dataList[id=53].content": {
+      "pl": "Czyż nie lepiej przedrzeć się tak przez klatkę schodową, podest po podeście?",
+      "kr_sha256": "46c034d9f91a03b8e5bda3b888a3bb06b3410b3db85790cf6227b292c375f2a0",
+      "en_sha256": "2a5e6985e59febd0d10bf0ad371e111bbd4cb5e94c8cd994315881ecf5e9ce45"
+    },
+    "dataList[id=54].content": {
+      "pl": "<Nie ma wyjścia… Pospieszmy się!>",
+      "kr_sha256": "996c39678afac7ba03d102e02982f283b894708e570a16af9ca84aeac4b2e5b5",
+      "en_sha256": "324b5c40a145fb568f908d4f610a26b940cd7622e18c378b10fb9b97b74839b5"
+    },
+    "dataList[id=55].content": {
+      "pl": "Schowałem krótkofalówkę z powrotem za pazuchę i pobiegłem w stronę schodów.",
+      "kr_sha256": "721de9ef92810f155bfb3e1c120ca5693716f35bee9a5102d32072489fffb22f",
+      "en_sha256": "114d0d4e4b823a51644a112fbf5fa43e4e0ea4fbe73ee4642412ee7dd28aab77"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ekhm, mniejsza z tym! Teraz możemy wejść do środka! Prędko!",
+      "kr_sha256": "f7dabfcf68c4da796a1d2527c43e9b0ee816bb2a7ca77dfd81994479cedb8381",
+      "en_sha256": "385538aac9be4cad030e190e20c3393c4ea6d4667c8a2a10475a5b5d2bb59c9a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Aeng-du krzyknęła do nas i w mgnieniu oka zniknęła w wejściu.",
+      "kr_sha256": "166adf6b7b0a3caa678c6f4922ec3517cb75d0859dff94496fd6f5b79209b188",
+      "en_sha256": "cc50cc9d170573653576d2c574d57f0fdf386db9e0502773b628c3ba3a8ca628"
+    },
+    "dataList[id=7].content": {
+      "pl": "Dopiero co zemdlała i się ocknęła, a tu taka werwa…",
+      "kr_sha256": "897a4851793243d53c2dc498a5c5d8f0bbec43f00a0bc8edfb5b220c3736ace4",
+      "en_sha256": "2f24535e71faca07953e48cf9107a5fe4d9159aa2e8b994bca06fada4e981f99"
+    },
+    "dataList[id=8].content": {
+      "pl": "Siła ducha. Skoro ich przywódcę pojmano, inaczej nie może.",
+      "kr_sha256": "fbd752a85cd072371de7fac8fc29cc2d43d64317a578acfb79fad57d220f0be4",
+      "en_sha256": "e5007e7f79190adda307b8e9bcb319b618327842a5ee774933a686642b64a591"
+    },
+    "dataList[id=9].content": {
+      "pl": "Eee… Taki budynek, z własną nazwą na szyldzie, a ma raptem sześć pięter?",
+      "kr_sha256": "dd052e326b2ab6d01490843cbcc587c8afaff43dc1e6a1c8ab03ba8900a6fd08",
+      "en_sha256": "c830b044ee3b59f7fdc69d8f749fcb991dd83e07ec3cd584214b20c1ea5f5f9d"
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Gdzie przywódca Koła Dziewięciu, Young-ji, i technika szkła?",
+      "kr_sha256": "d8423c9b839d1942f2500dca10a9fd331089b4f44cd30871128a0528b45a66e5",
+      "en_sha256": "8d208ad2eac310103259c6966131a83a88662262e528271e0a2a5804b298cbb3"
+    },
+    "dataList[id=10].content": {
+      "pl": "Zapytam ostatni raz. Naprawdę nie ma wśród was zdrajcy?",
+      "kr_sha256": "5310b3b6d8b6ba0056e49392c0218e601e551d71ceaafff12a64fc619d9fecf3",
+      "en_sha256": "40c62fc17a0e4faec278e4800fc8d443a34457b346ad385d56c41ac0aad3dc79"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czyż może być inaczej?",
+      "kr_sha256": "bab1a81cba56a8f27e6c0ae4b6028213a6d3528fdfcdc3d5524cf05d4aa02819",
+      "en_sha256": "4fc2a4089ab8c67b1be3f798278cd4cb6a5b1a3b7076298e922360491c3d1e04"
+    },
+    "dataList[id=12].content": {
+      "pl": "Niedorzeczne pytanie.",
+      "kr_sha256": "41c83393b0d708798a1a706cedf1f9720c7cb1e6acb05f67f0e8c517ad800bb5",
+      "en_sha256": "2cd50d15bf9bd28f070b015505c32b18ff71dfce36e899bddde5abbc46b0b694"
+    },
+    "dataList[id=13].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=14].content": {
+      "pl": "…To ja, Dongbaek. To ja sprzedałem Koło.",
+      "kr_sha256": "34b8272740d2d2d83279810ef72ebc9e54a8d5acab9fcd571a6b62ae36047704",
+      "en_sha256": "7a547ef1b644fe00406aa26b820df17d86fca35bac425a2b41166818e26c21aa"
+    },
+    "dataList[id=15].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ostatnie, co zobaczyłem, to wśród huku eksplozji na wpół spalona twarz Dongbaek…",
+      "kr_sha256": "9b0c63805016a9d8f1675fcb9b1458980e67e3c9098f18a0cdcebf8246ae07e3",
+      "en_sha256": "1f803adf6f1d4118f990d821f473cc138b574d5e9f65dc749dfdbae912a06f24"
+    },
+    "dataList[id=17].content": {
+      "pl": "I…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=18].content": {
+      "pl": "nasze… Koło Dziewięciu, płonące bez żadnej barwy.",
+      "kr_sha256": "3773f9c682e4df04e93cd2036ca0ca540be13ea3a4021ac1c95efcfa60378c0d",
+      "en_sha256": "54d1ecb7d406fcbd7d54aac62ee58f9670ce978e48c1a702c68add1217a4dc7b"
+    },
+    "dataList[id=19].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie, Dongrangu. Nie powiedziałeś Dongbaek prawdy.",
+      "kr_sha256": "7956a68833d88868b148b6d151eac0653f691d11653f9f539abcf2aed645488a",
+      "en_sha256": "76472220558f4f4100683087ecadb498031e575740a2f8bd1c132673f11c4810"
+    },
+    "dataList[id=21].content": {
+      "pl": "Dongbaek… nigdy się nie dowiedziała. Dlatego całe życie podejrzewała któregoś z nas.",
+      "kr_sha256": "fd46c28933fdf42e7c8575b65ea9828e59828adc0ed9aa237e310438aa8d85d6",
+      "en_sha256": "99048ef057e839e45f11ff1589c045224fc73133cc7885fb163d041ffa04b079"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tak naprawdę to byłem ja, Dongbaek. Ten, kto wtedy doniósł.",
+      "kr_sha256": "7e11a14a233d91f1887cc7d7a00b37525b151f7125e16ec1175c8876f93a26af",
+      "en_sha256": "d0133966093851ad8a5de44c6d85c041f89ca9fb4fbd4f8510843928ce9be8de"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wiedziałam… wiedziałam…!!!! Ty… ty… zdradziecki sukinsynu!!!!",
+      "kr_sha256": "97596b02dadcdab6beb30a9604c3f32e8770e6e50a30a2edf49e6d45df3361df",
+      "en_sha256": "82c0633f25a2a53db3d725029a9f81252d35624ae4bf316e7c1fd5f20a25898b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Dlatego oczy konającej Dongbaek zabarwił gniew…",
+      "kr_sha256": "5c4cb368a714943eb0bef48c73be5d1aa6c2230120c5ce1f423e3b6e83d78d65",
+      "en_sha256": "76782b2db9e2e5c98f5b37abaa08e9f0b8bfa82a1e4a0fa54101d84b0785dec1"
+    },
+    "dataList[id=25].content": {
+      "pl": "a kruche E.G.O pękło, załamało się i rozsypało w płatki, zda się.",
+      "kr_sha256": "90d81601de850c4ee7bcfc0eebd7c707e25a06877ab8c89c7f65e5fac590775e",
+      "en_sha256": "828c094999891e0f88c3cfcdd73bda0f2490df974430a9d6b18f6a6d92a9a13a"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Wiesz co, Yi Sang?",
+      "kr_sha256": "63ea2935590e7048f7ce4308aa9fe1199ce463ea23380708ac21baa0e4931064",
+      "en_sha256": "c1fc293e37c7065b5160e5aa2dae3ba6b98e574db835d1169e7dabb8c2aeb1ab"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jeśli przed drzwiami wyraźnie słychać tykanie, to znaczy, że w domu są już ludzie z Agencji Techniki T Corp.",
+      "kr_sha256": "eac59abce205a83d11d15d28c1f3f33fe98f38e9b5941142071759f1c876418b",
+      "en_sha256": "af91eb48031e644527b14b214ef8a11ee2c483fdf18be8d0f9461c9aba19eaba"
+    },
+    "dataList[id=28].content": {
+      "pl": "Większość z nas pewnie miała tę wizytę. Niezapomniane przeżycie. Ale ty o tym nie wiedziałeś. Wielce szanowny pan architekt korzystał przecież z łask T Corp.",
+      "kr_sha256": "e442f7432d744f99e6a9c6572282663fc3149b72a025f6e3775e4e75369a5359",
+      "en_sha256": "972919033ce83e960fff3c4f5ce51f7d4b4d7e80ae360e17ff76b5e6a5061fb8"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zwykle pierwsza wizyta jest nagła i cicha. Zjawiają się niespodziewanie i większość się gubi, ale… w sercu wciąż jest jeszcze duma z Koła i wiara.",
+      "kr_sha256": "9f552bcdf9cd11f201052cf51147dfecf6652c5b1bc255f8dbeec2dfc080037b",
+      "en_sha256": "0c4d8ae6634ac4a8a486e2d57f1e1302f87f93b6709bd35f237845e53c3e1e6e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Oto zapłata za czas, który źle spożytkowaliście.",
+      "kr_sha256": "30f93f18dee23c525128945e2efc68ca54ef52e7011ff430bc66f9ca6163f3d7",
+      "en_sha256": "09bbe6ffd80b0d138a70451dc339efe351ca6d5912a97fa3f8f1d4f4c3e893cc"
+    },
+    "dataList[id=30].content": {
+      "pl": "Oni też o tym wiedzą. Ale wiedzą też, że wyryli w tobie strach, że w każdej chwili mogą wrócić.",
+      "kr_sha256": "2c47db065c7189f1ac38968f481f92755a73fc31edfa69372dffb7aff4fceeb3",
+      "en_sha256": "cf94080cabbef34572c70ab532ca957f5b719ca010895645e0f5a843b098849b"
+    },
+    "dataList[id=31].content": {
+      "pl": "Od drugiej wizyty jest już inaczej. Bo oni wiedzą, skąd przypłynął mój czas i dokąd popłynie.",
+      "kr_sha256": "287f72e90243a5f45a66defdf8bc7c81434f044272a2ed3f01eef66e59f15633",
+      "en_sha256": "58cff83d8821ba8e9433efbc602c27e6f81cd423f829a376cafdd6aac764ecf5"
+    },
+    "dataList[id=32].content": {
+      "pl": "Trzymają w garści moją przeszłość, teraźniejszość i przyszłość. Kształt moich słabości i pragnień jest cały w ich rękach.",
+      "kr_sha256": "9d6757cf77ecbdf1002a88d568198d9314eb7c2893a3c8c2695c95c99f48d200",
+      "en_sha256": "802705fd22661c45b15c1daddf482a3374dbfa322d4cfb6e8a1d494b003d1c29"
+    },
+    "dataList[id=33].content": {
+      "pl": "A ty co byś zrobił? Wybrałbyś inaczej niż ja?",
+      "kr_sha256": "fba8f6709a740c8c8db2d277b4a384b1532d5708112e83a47f596540f22c5450",
+      "en_sha256": "13ce6a1d453722a1054e1ec16bd793db0828bd2e32d034c6b7f3e04282e36fcd"
+    },
+    "dataList[id=34].content": {
+      "pl": "I… naprawdę możesz to powiedzieć z całą pewnością?",
+      "kr_sha256": "fc90090ba6a081860143e3e04ce12a9125ba17838921bd34225124364b19b4c0",
+      "en_sha256": "d488fa9932ad2982caefb26cbe33e6110efc3d0613b6dbac71049f17b56b9b35"
+    },
+    "dataList[id=35].content": {
+      "pl": "Organizmy.",
+      "kr_sha256": "f595278972bda8482971401e658489995ba3fa3bf99e176377ec58401c7fdb22",
+      "en_sha256": "980296fcd52981a8d8c5a1b8d232483ccc0501332f5eec59980413dd685d2826"
+    },
+    "dataList[id=36].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=37].content": {
+      "pl": "A zwłaszcza, jak słyszę, interesuje cię regeneracyjne leczenie zwierząt.",
+      "kr_sha256": "c1b0e5499ad0e2dcf2ddf61de963ce955ee5bac5914395b3a9bd403f3c5a9e38",
+      "en_sha256": "7de04249c97c58f5312881f97572581f97fb19faa56801b50918a7f2e6a437ab"
+    },
+    "dataList[id=38].content": {
+      "pl": "Słyszałeś o K Corp., z którą ostatnio współpracujemy? To jedno z rosnących w siłę Skrzydeł, miasto pełne szmaragdowego blasku.",
+      "kr_sha256": "923345cc5d64300bd4a80b8f21f33f60dd22000547d725b20b4236b4c2884ab3",
+      "en_sha256": "50b81891e4fda7f446dae149c33257394666eb38bf6e953039492996c524dfb3"
+    },
+    "dataList[id=39].content": {
+      "pl": "Zdaje się, że tam mogą się zainteresować twoją techniką.",
+      "kr_sha256": "a2644b44b4842702f8a37428e9091a48adff92c2ffef1375b1103c47599da0d9",
+      "en_sha256": "e11dc3f02ef124ffb39f06a1ab6c4ec3dd4c0436c1f8471ce158475bfd1ebd0f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Otworzyć piwnicę.",
+      "kr_sha256": "005a6723525500c160370bb924db0dab34f32bfc6387127523ea8e3472014c88",
+      "en_sha256": "99f3c5b22f9c7804939698d3cdb42636496f8e6ffbdb4f15293e65b85f6ed13e"
+    },
+    "dataList[id=40].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Jak wiesz, taka okazja nie trafia się każdemu.",
+      "kr_sha256": "80a403b3d554903422ce4806aac8879ba40b2a6c35e8a19297df639a5ead1e3b",
+      "en_sha256": "95ebc88837bf157301fc7b74be09437f473aa8f8b9a4f5a09df02d3b11d98729"
+    },
+    "dataList[id=42].content": {
+      "pl": "I tak, Dongrangu, spełniłeś wreszcie swoje życzenie?",
+      "kr_sha256": "d8c17920759ef9b6fbba3211c444749d8c39afafad5abeaeb05bd7dfd1cc6300",
+      "en_sha256": "9d547c125f2c271bb664eb096d0d7eab2a41bfee9dff9db8781d5ea0f9d7507c"
+    },
+    "dataList[id=43].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wiedzą nawet o piwnicy…",
+      "kr_sha256": "ac4706204340482953abb00ca24682cf6ffb002ffc66c6877d1bd43180e60f5f",
+      "en_sha256": "12a28b8f92896185a11b8b7dc8935d3fd0f24018e063808c33dd448dc2b2832a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ktoś z nas zdradził.",
+      "kr_sha256": "333426c801308883770ec3705988395c5294c605e8d7f1d3a972aabeafd02bc1",
+      "en_sha256": "e8374b095f3f949af583521c746ce4097c7fafd94fa314344fa5058f82d42755"
+    },
+    "dataList[id=6].content": {
+      "pl": "Gap-ryong, który wczoraj przepadł… to jego sprawka?",
+      "kr_sha256": "3f158e428ae45f91aa702814f6a9ca4098accd0195f124e20e4553aebc9195ad",
+      "en_sha256": "8082aa9af3b2a447691172e39327b6f41b93fdb1630473ae2fddf20343be4c43"
+    },
+    "dataList[id=7].content": {
+      "pl": "To już nieważne, Dongbaek. Trzeba uciekać.",
+      "kr_sha256": "5ae7c70dfc9f5c67b3a6e78cf3065af9da24807a04119aece8aaaf0646d04f3b",
+      "en_sha256": "ceaba702c4529a3e550748a3655b8215c8b9ff575f34dc0e2e720b9b58251b2a"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Hej, nie chcecie na koniec zobaczyć odjazdowych fajerwerków? Ogień z daleka też jest całkiem ładnym kwiatem.",
+      "kr_sha256": "0830fbc1eca9dd9d6e35327c714b9505fc5fb9175ed2cde7177b22ae316b361b",
+      "en_sha256": "8d1418aca93d06ac3ba8f8cd2e7d2381f32ca30192767440bd23021058d75109"
+    },
+    "dataList[id=9].content": {
+      "pl": "Dongbaek. Chyba nie chcesz tego miejsca…",
+      "kr_sha256": "fbf78e65052850aef07d5db8b3c59c435d6a2abc7326af75dacc90cf83f6e80e",
+      "en_sha256": "e78c1d5d0dfa275842a1a4dfec027a9742f80ecdf366137321dd40fdc3448055"
+    }
+  }
+}

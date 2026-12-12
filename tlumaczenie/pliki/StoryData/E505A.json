@@ -1,0 +1,59 @@
+{
+  "entries": {
+    "dataList[#0].content": {
+      "pl": "Mają w sobie coś ludzkiego… ale jednak to nie ludzie, te całe gnomy.",
+      "kr_sha256": "8612f438012965a5d025ce5b760b51aac6e6dd33e78895e1c94997a245940752",
+      "en_sha256": "eefd213799a01d9c665e7cee10c0b1e3e1e2b59856fb7aec62c47c9b722b594e"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ishmael powiedziała to, wykopując drzwi, którymi weszły gnomy.",
+      "kr_sha256": "b6be30fafbc95892ab725c3bb536c9e711f19a0962addf5536da48f971229f3c",
+      "en_sha256": "b491706494ec0e58d233d87be0bbc0dee4745df268cc5fd2e6129cb4143bc058"
+    },
+    "dataList[id=12].content": {
+      "pl": "Idziemy. Ochronimy Kierownika i uratujemy tamtych dwoje, i po sprawie.",
+      "kr_sha256": "b06d1acb31b59e40bbf2bc6ce9d8f3a9136e0be9edecb163414244643b3cfb23",
+      "en_sha256": "7d32a5bc1615962299102f3d997653b0dcc855745f0efb728c1ab66895a30790"
+    },
+    "dataList[id=2].content": {
+      "pl": "Poza tym dziwnym sposobem mówienia… potwór, z którym tak dobrze się rozmawia… Czy w ogóle można to nazwać potworem?",
+      "kr_sha256": "17c820da6e69c02d56882cec2851ae64cf60ebdf9b13c7a3eec48be6a24e3858",
+      "en_sha256": "e85f1f92aa725678e7d64afd7f0558b0739b40652eca99426b51a7f8f0b6a9e6"
+    },
+    "dataList[id=3].content": {
+      "pl": "To kwestia definicji. Jedni powiedzą “potwór”, inni “odrębny gatunek”.",
+      "kr_sha256": "d1dbc556038aec768f3a500b5f8ab63dbbf4435db3c5cbce962928808ce5d1c1",
+      "en_sha256": "2871cbc8810ad5a776680b5cbb910d403abc26f54d5a2746a971dc884768bc5d"
+    },
+    "dataList[id=4].content": {
+      "pl": "Hmm…",
+      "kr_sha256": "8169db713eb952d2ad1706eb72a5c4fc4445500d6bd9465c3d7d1a4bdfc8bf42",
+      "en_sha256": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Takie analizy są ciekawe, ale najpierw chyba trzeba znaleźć Heathcliffa i Don Quixote.>",
+      "kr_sha256": "8f09e5e956be3a138d1ee14579825785b0f7ea16666cb16383ae31d9b5cd04f7",
+      "en_sha256": "245c03922a57b6fea8dbe51d4d6f63fdcf8d60cb4d9c582245c5493912ce626a"
+    },
+    "dataList[id=6].content": {
+      "pl": "I dziś, jak zawsze, Kierownik raczy mówić same słuszne rzeczy.",
+      "kr_sha256": "b423031cfa5071bc49e33288445eb62ad34af83b0d75c677bb203674c09f36f2",
+      "en_sha256": "591e559f4b0c91b043ae114a16b8495799699ecf7c904e06e7b6e85304b02f60"
+    },
+    "dataList[id=7].content": {
+      "pl": "Peryferie są bardziej niebezpieczne niż miejsca naszych zwykłych operacji. Aby zapewnić Kierownikowi bezpieczeństwo, potrzeba bardziej systematycznego planu…",
+      "kr_sha256": "c0263c22a892098a0e7571e9a4047aa82efaea5ce68127b8db03315f9e461b4f",
+      "en_sha256": "6d5e9905e4622344b070807b779734c9ee2cebc76e7642b3a80bff3d7bbb6a7b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Łup!",
+      "kr_sha256": "2b9e13bd738e6d8c9c2d9a3ea5a72e133471cbf612437a2d6a11198448804a23",
+      "en_sha256": "0a4628c5ae0771b1d27ac71e2d2574dec4174f35fa0a6c5e7e0f98871fbcc657"
+    },
+    "dataList[id=9].content": {
+      "pl": "Cóż, najprościej byłoby zostawić tę dwójkę i iść, ale to nie jest najlepsze wyjście.",
+      "kr_sha256": "52af91b5d6435ca93b73c0b8e82d3ac9a34487e544c3b4caccb6ae9f9696bd36",
+      "en_sha256": "2866a3af4daa53ba39f263628a84b0782ac576758dcab177a18ca26e25b9e953"
+    }
+  }
+}

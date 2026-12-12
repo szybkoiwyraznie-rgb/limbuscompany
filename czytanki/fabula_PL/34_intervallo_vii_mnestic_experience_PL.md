@@ -2,7 +2,7 @@
 
 *rok 985-03 · N Corp. · Dystrykt 14*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 18 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 13 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -14,7 +14,7 @@
 **Faust:** ... te.
 No, Heathcliff's been in the vanguard for too long. I should pull him back and let him—
 
-#### Dante's Room
+#### Pokój Dantego
 
 **Faust:** Dante.
 **Dante:** ... Huh? Oh, sorry. Did you say something?
@@ -475,9 +475,9 @@ Then, leaning closer to Don Quixote, she whispered:
 ... So that's what it was. I get it now.
 *slam*
 Just as I witnessed the budding of this peculiar bond of commiseration and camaraderie between our chivalric friends, the door leading outside was flung open with a loud slam.
-**Pracownik 2. Klasy Pinframing:** ... We have arrived at the target location. It appears that the advance party has already been defeated.
-**Pracownik 2. Klasy Pinframing:** Wait, who are these people?
-**Pracownik 2. Klasy Pinframing:** Didn't they say there was only a single violator?
+**Pracownik mocowania 2. klasy:** ... We have arrived at the target location. It appears that the advance party has already been defeated.
+**Pracownik mocowania 2. klasy:** Wait, who are these people?
+**Pracownik mocowania 2. klasy:** Didn't they say there was only a single violator?
 **Ezra:** Oh, crap...
 **Ishmael:** Looks like it's too late to talk our way out of this, whatever excuses we come up with.
 **Ezra:** *sigh* Oh boy, this is *not* gonna go well...
@@ -508,7 +508,7 @@ This...
 **Dante:** This... is the depth of the Fathoms. Fathoms made entirely out of Distortion.
 **Outis:** There are completely different Distortions where the N Corp. employees were just a moment ago, Executive Manager. It's...
 **Ezra:** This is exactly it! This is what I was tryna explain!
-**Ch'unokkun?:** .......
+**Łowca zbiegów?:** .......
 Where Ezra pointed, the people in smart, neat suits had vanished, and in their place, figures clad in blood-stained dopo robes were approaching us with dragging, uneasy steps.
 **Ezra:** Right... Let's fight first and talk later. Ready, Aeng-du?
 **Aeng-du:** My blade is poised to strike, Lady Ezra.
@@ -875,27 +875,27 @@ I took a closer look at the words written on the wicker basket in the first phot
 
 #### Pastry Shop, District 14
 
-**Właściciel Piekarni:** Ah... I know who you're looking for.
+**Właściciel piekarni:** Ah... I know who you're looking for.
 The owner of the bakery was a woman holding the same wicker basket as the one in the photograph. She took one glance at the picture I held up for her and gave a quick nod.
-**Właściciel Piekarni:** This man... he works in Cannery-17 right next. He's a regular.
-**Właściciel Piekarni:** He used to drop by every morning to buy sandwiches to share with his coworkers. Haven't seen him around lately, though.
+**Właściciel piekarni:** This man... he works in Cannery-17 right next. He's a regular.
+**Właściciel piekarni:** He used to drop by every morning to buy sandwiches to share with his coworkers. Haven't seen him around lately, though.
 **Outis:** And those coworkers, I assume they were wearing the same uniform?
 Asking the question on my behalf, Outis showed the baker another photograph.
-**Właściciel Piekarni:** Probably? He was always wearing one, too. I'd guess it's the Cannery uniform.
+**Właściciel piekarni:** Probably? He was always wearing one, too. I'd guess it's the Cannery uniform.
 **Outis:** This confirms our lead, Executive Manager. A few inquiries at that Cannery should bring us to the information we need.
 **Dante:** Yeah, you're right. But...
 **Dante:** ... It's just that she doesn't seem very concerned at all. She's one of the people in the photos that weren't affected by the Distortion, right? Thought she'd be a close acquaintance...
 **Outis:** Allow me to verify, Executive Manager.
 **Outis:** Do you know the name of this regular you spoke of?
-**Właściciel Piekarni:** His name? Am I supposed to know that?
+**Właściciel piekarni:** His name? Am I supposed to know that?
 Though I wasn't expecting her to actually know his name, the apathy evident in her voice gave me pause.
 **Outis:** He took a photo of you. Wouldn't it be reasonable to assume that you're well-acquainted with him?
-**Właściciel Piekarni:** Oh, that.
+**Właściciel piekarni:** Oh, that.
 The baker's demeanor changed when Outis pressed the point. She gave a strange, unsettling smile before pulling something from her apron pocket.
 A thin and round... can-like object.
-**Właściciel Piekarni:** He said he'd give me five of these Canned Experiences for free if I let him take my picture. Even said he'd throw in the Docugraph of the building of my choice!
-**Właściciel Piekarni:** He Docugraphs buildings, right? I hear he even takes work trips to the Nest every now and then. So I asked him to get me a Docugraph of this lovely mansion I saw by the Nest suburbs.
-**Właściciel Piekarni:** I know I'll never get to afford a beautiful place like that... But this way, I could at least *experience* what it's like. And gosh, it was... everything I'd ever hoped for... Hehe...
+**Właściciel piekarni:** He said he'd give me five of these Canned Experiences for free if I let him take my picture. Even said he'd throw in the Docugraph of the building of my choice!
+**Właściciel piekarni:** He Docugraphs buildings, right? I hear he even takes work trips to the Nest every now and then. So I asked him to get me a Docugraph of this lovely mansion I saw by the Nest suburbs.
+**Właściciel piekarni:** I know I'll never get to afford a beautiful place like that... But this way, I could at least *experience* what it's like. And gosh, it was... everything I'd ever hoped for... Hehe...
 I couldn't quite put my finger on it, but there was a distinct eeriness to that dreamy, blissful smile on the baker's face that sent a chill down my spine.
 **Outis:** Ahem...
 **Don Quixote:** Uhm... Young Meursault...
@@ -920,10 +920,10 @@ I couldn't quite put my finger on it, but there was a distinct eeriness to that 
 **Meursault:** Whether that annuls its significance, I cannot know.
 **Meursault:** But they sell well.
 **Don Quixote:** .......
-**Właściciel Piekarni:** So? How much will you be buying?
+**Właściciel piekarni:** So? How much will you be buying?
 **Ishmael:** Buy what?
-**Właściciel Piekarni:** You came barging in with all these questions, and I was patient enough to answer them politely, wasn't I? Don't you think you owe me a sale or two?
-**Właściciel Piekarni:** You're not about to leave without buying a single loaf after crowding up my bakery and scaring off my customers, are you...?
+**Właściciel piekarni:** You came barging in with all these questions, and I was patient enough to answer them politely, wasn't I? Don't you think you owe me a sale or two?
+**Właściciel piekarni:** You're not about to leave without buying a single loaf after crowding up my bakery and scaring off my customers, are you...?
 ... Her case was on point, actually. With our whole group gathered around, the passersby gave us a wide berth and hurried on, whispering among themselves. Nobody was about to come in and buy bread like that.
 **Rodion:** C'mon, lady! I practically cleared your shelf already, didn't I?
 **Heathcliff:** ... You did? Where the hell are you keepin' all that, then?
@@ -1073,7 +1073,7 @@ Something about what Ishmael said must've tickled Bamboo-hatted Kim, because he 
 **Yi Sang:** Indeed. At architecture conventions, there would be those in formal plaid shirts and suspenders milling about, and I could always trust them to lead me to the convention venue.
 **Gregor:** ... Uh-huh. And was it common for those plaid-shirt fellas to look around like they're scanning the area?
 **Gregor:** ... Did they also... go around checking people against photographs?
-**Pracownik 2. Klasy Pinframing:** ...r. Collec... vidence. Please advise for...
+**Pracownik mocowania 2. klasy:** ...r. Collec... vidence. Please advise for...
 **Gregor:** They also radioed each other? Glaring at people like they're glaring at... Huh?
 **Yi Sang:** ... Perhaps you could answer that series of queries yourself.
 ... Nope. *This* crowd sure don't look like they're gonna let us follow them.
@@ -1132,14 +1132,14 @@ The brief lull of battle came to a close...
 **Heathcliff:** Bloody hell, them blokes we fought downstairs must've been the weaker ones of the bunch...!
 **Rodion:** How does N Corp. have so many guys on their payroll...?! There's no end to them!
 **Hong Lu:** Haha... It *is* a Wing, after all.
-**Pracownik 2. Klasy Pinframing:** Are these the Taboo violators...? I thought the culprit worked alone?
-**Pracownik 2. Klasy Pinframing:** No, I'm quite certain they're the ones from the subsequent reports...
+**Pracownik mocowania 2. klasy:** Are these the Taboo violators...? I thought the culprit worked alone?
+**Pracownik mocowania 2. klasy:** No, I'm quite certain they're the ones from the subsequent reports...
 The N Corp. Fixers appeared just as confused as we were.
 It was clear to me that they were expecting to find the Taboo violator here, not a big group of a dozen or so people...
-**Pracownik 2. Klasy Pinframing:** What were they thinking, sending fodder like us to deal with an organized Taboo violation? They should've sent Taboo Hunters here instead...
-**Pracownik 2. Klasy Pinframing:** Why do you think they told us to consume Canned Experience containing mass-melee combat? They must've thought our current manpower would suffice to deal with this.
-**Pracownik 2. Klasy Pinframing:** I don't know about that...
-**Pracownik 2. Klasy Pinframing:** Wait, wasn't there an extra report? That one of them's a—
+**Pracownik mocowania 2. klasy:** What were they thinking, sending fodder like us to deal with an organized Taboo violation? They should've sent Taboo Hunters here instead...
+**Pracownik mocowania 2. klasy:** Why do you think they told us to consume Canned Experience containing mass-melee combat? They must've thought our current manpower would suffice to deal with this.
+**Pracownik mocowania 2. klasy:** I don't know about that...
+**Pracownik mocowania 2. klasy:** Wait, wasn't there an extra report? That one of them's a—
 All of a sudden...
 With a *click*, the room began to buzz with the metallic whir of some kind of machinery.
 And immediately, I could tell what it was.
@@ -1157,8 +1157,8 @@ I quickly turned away as well, making sure not to catch even a glimpse of it.
 
 **Outis:** ... The device could be playing a recorded video, Executive Manager.
 **Outis:** Even a brief look at it could constitute a Taboo violation.
-**Pracownik 2. Klasy Pinframing:** S-shit...!
-**Pracownik 2. Klasy Pinframing:** I-I saw that. I'm so finished...
+**Pracownik mocowania 2. klasy:** S-shit...!
+**Pracownik mocowania 2. klasy:** I-I saw that. I'm so finished...
 Just as panic began creeping into the voices of several unlucky individuals...
 **Kim w Bambusowym Kapeluszu:** Oh man, oh man... Folks, this is starting to get a little embarrassing.
 ... a sleepy voice breaks through the darkness past my (metaphorically speaking) shut eyes.
@@ -1167,20 +1167,20 @@ Just as panic began creeping into the voices of several unlucky individuals...
 **Ishmael:** The hell's wrong with you?! Don't you know that anyone who watches even a split second of a recorded video in N Corp. gets—
 **Kim w Bambusowym Kapeluszu:** ... Of course I know. But I watched it anyway.
 **Kim w Bambusowym Kapeluszu:** Open your eyes, esteemed fellows. This motion picture isn't "recorded."
-**Pracownik 2. Klasy Pinframing:** ... Hang on, he's right. That video's not a recording.
+**Pracownik mocowania 2. klasy:** ... Hang on, he's right. That video's not a recording.
 Possibly emboldened by Kim's comment, or perhaps believing that seeing the video could be excused as incidental exposure incurred while subduing violators, the N Corp. employees also opened their eyes and began to mutter amongst themselves.
-**Pracownik 2. Klasy Pinframing:** Is that thing... talking to us?
+**Pracownik mocowania 2. klasy:** Is that thing... talking to us?
 I finally allowed myself a good look at the machine, which was firing a conical beam of light against a side of the wall.
 And this was its message, delivered via white words on a black background:
 *"So you've tracked me down this far."*
 *"After what I went through to take refuge in here... They still ended up finding this place..."*
 *"All of you blindly consuming fake experience after fake experience, without even a care about the real thing..."*
-**Pracownik 2. Klasy Pinframing:** Case number TC3224. You are under suspicion of a Category 3 violation.
-**Pracownik 2. Klasy Pinframing:** Reveal yourself now and forfeit your illegal recordings. Should you comply, we will—
+**Pracownik mocowania 2. klasy:** Case number TC3224. You are under suspicion of a Category 3 violation.
+**Pracownik mocowania 2. klasy:** Reveal yourself now and forfeit your illegal recordings. Should you comply, we will—
 **Kim w Bambusowym Kapeluszu:** ... What is foolery but witless buffoonery in the absence of fools?
 **Kim w Bambusowym Kapeluszu:** The hollowed vessel, bereft of all but lingering delusions, grants not even a brool of echo to the dogged excoriation of tools.
 **Gregor:** What's this fella on about?
-**Pracownik 2. Klasy Pinframing:** If you mean to obstruct our official duties, we won't hesitate to use force—!
+**Pracownik mocowania 2. klasy:** If you mean to obstruct our official duties, we won't hesitate to use force—!
 *Clang!*
 Without even so much as turning around, Bamboo-hatted Kim raised his sword and parried away the N Corp. employee's nail-shaped weapon.
 **Kim w Bambusowym Kapeluszu:** I'm only speaking as my whim guides me, my dear fellows. No need to get so huffy.
@@ -1223,8 +1223,8 @@ Another flash.
 
 #### Projection Room, District 14
 
-**Pracownik 2. Klasy Pinframing:** What... what was that? Everything went dark...
-**Pracownik 2. Klasy Pinframing:** I don't understand what's happening, but first things first: We have to neutralize everyone here and get our mission back on track—
+**Pracownik mocowania 2. klasy:** What... what was that? Everything went dark...
+**Pracownik mocowania 2. klasy:** I don't understand what's happening, but first things first: We have to neutralize everyone here and get our mission back on track—
 *[Adjusting Projection…]*
 **Kim w Bambusowym Kapeluszu:** ... *sigh* I've been straying far and wandering all day for this exact reason, and...
 **Faust:** ... So that was its mechanism.
@@ -1407,7 +1407,7 @@ With a sigh, Kim shook his head and joined us, dragging his feet all the while.
 
 *"If that's how everyone's been living, then my life... my photographs too..."*
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Dante:** So this is S corp., too... right?
 **Yi Sang:** It is... reminiscent of my homeland, but the sights are much too hideous compared to what rests in my memories.
@@ -1451,7 +1451,7 @@ There was a figure standing tall next to the building, staring defiantly up towa
 **Im Gyeong-eop:** .......
 **Kim w Bambusowym Kapeluszu:** Why, am I "out of line," as they say?
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Ishmael:** ... You two *are* friends, right?
 **Kim w Bambusowym Kapeluszu:** This was our first meeting. So no, not at that precise moment.
@@ -1483,7 +1483,7 @@ There was a figure standing tall next to the building, staring defiantly up towa
 **Im Gyeong-eop:** I've been watching you from a distance for a while now, and...
 **Kim w Bambusowym Kapeluszu:** Really? Stalking someone's not very principled of you.
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Heathcliff:** ... You sure she didn't give you a good wallop after that?
 **Kim w Bambusowym Kapeluszu:** No. Truly a mystery, isn't it?
@@ -1540,7 +1540,7 @@ There was a figure standing tall next to the building, staring defiantly up towa
 **Im Gyeong-eop:** Return to this choga when you're human again. I'll buy you a drink as thanks.
 **Kim w Bambusowym Kapeluszu:** ... Hah!
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Kim w Bambusowym Kapeluszu:** She's a funny one, hmm?
 **Aeng-du:** Mentor, then this "fellow" you had often mentioned fondly was—
@@ -1701,7 +1701,7 @@ The vile wretch leaned down next to my ear, and whispered:
 **Im Gyeong-eop:** But I'm just hoping that the currents of the river will someday bring you back to S Corp., that's all.
 **Kim w Bambusowym Kapeluszu:** .......
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Kim w Bambusowym Kapeluszu:** ... Though I had left the rigged game, my records afterward weren't stellar. The laying of the stones on my board was always full of holes and mistakes.
 **Kim w Bambusowym Kapeluszu:** I joined the Blade Lineage, became their Mentor, dragged them into the Library... until eventually, I cut down those who had placed their faith in me. Self-defeating move after self-defeating move.
@@ -1751,7 +1751,7 @@ Like the projections of Kim's darkening fathoms...
 **Im Gyeong-eop:** I only hoped that one of those bends in that river of yours would... float you back to knock on the gates of S Corp. once it was primed for change.
 **Kim w Bambusowym Kapeluszu:** ... Has that changed?
 **Im Gyeong-eop:** Hm. What do you think?
-**Wypaczony Im Gyeong-eop:** You, at least, seem to think that I have.
+**Zniekształcony Im Gyeong-eop:** You, at least, seem to think that I have.
 **Im Gyeong-eop:** Because you believe that I shall stand in your path.
 **Kim w Bambusowym Kapeluszu:** Stand in my path...
 **Im Gyeong-eop:** ... and stem the flow of this river evermore.
@@ -1765,7 +1765,7 @@ Like the projections of Kim's darkening fathoms...
 
 *— W trakcie walki —*
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Kim w Bambusowym Kapeluszu:** She's not as powerful as I recall—yet weighed down by the Brand, I am not so far ahead or behind.
 **Ishmael:** I don't know... I think you're doing pretty well.
@@ -1906,12 +1906,12 @@ He must be the Distortion's...
 **Heathcliff:** B-blimey, that thing's still alive?!
 **Faust:** It is but an overlay of fathoms created within a Distorted space. The concept of life and death has little meaning for such a thing.
 **Yi Sang:** Yet faint does she grow... It must be that the Distortion's power is waning.
-**Wypaczony Im Gyeong-eop:** ... Hark, accused one, for these are your crimes:
-**Wypaczony Im Gyeong-eop:** The crime of fomenting chaos in a foreign Wing while impersonating Ch'unokkuns of Salpippyeo Agroindustries.
-**Wypaczony Im Gyeong-eop:** The crime of exploiting the suffering of Salpippyeo Agroindustries' downtrodden as a mere veil for one's own fathoms.
-**Wypaczony Im Gyeong-eop:** And...
-**Wypaczony Im Gyeong-eop:** ... though it be but a part of reenactment, impersonating a Military Commissioner of the kingdom without the Royal Decree.
-**Wypaczony Im Gyeong-eop:** Pursuant to the law of the homeland, the accused is to be sentenced to death by beheading.
+**Zniekształcony Im Gyeong-eop:** ... Hark, accused one, for these are your crimes:
+**Zniekształcony Im Gyeong-eop:** The crime of fomenting chaos in a foreign Wing while impersonating Ch'unokkuns of Salpippyeo Agroindustries.
+**Zniekształcony Im Gyeong-eop:** The crime of exploiting the suffering of Salpippyeo Agroindustries' downtrodden as a mere veil for one's own fathoms.
+**Zniekształcony Im Gyeong-eop:** And...
+**Zniekształcony Im Gyeong-eop:** ... though it be but a part of reenactment, impersonating a Military Commissioner of the kingdom without the Royal Decree.
+**Zniekształcony Im Gyeong-eop:** Pursuant to the law of the homeland, the accused is to be sentenced to death by beheading.
 And before we even had the chance to step in or anything, the faint mirage-like warrior brought down her sword on the Docugrapher's neck, decapitating him.
 **Yi Sang:** Can an entity of the fathoms... slay one outside it?
 **Faust:** Such an instance has heretofore never been observed, but... as it is happening *right now*, right before our eyes... I can only say "yes."
@@ -1995,19 +1995,19 @@ It was at that moment that I heard the sound of pebbles crunching under boots ap
 **Ezra:** Oh, dangit. Are ya here because we beat up some of your guys?! L-listen here, we had to, because of the Distortion! See...?
 **Faust:** It is as she says. The skirmish was an unfortunate consequence of combating the Distortion phenomenon.
 **Faust:** Limbus Company provides a customer damage compensation program in case of such unforeseen events. Instead of engaging us in battle, please elect to contact the Emergency Response Team at our headquarters as your first...
-**Pracownik 2. Klasy Pinframing:** Yes, we fully understand the circumstances surrounding the battle, and we intend to submit an expeditious request for damage compensation as you have recommended.
-**Pracownik 2. Klasy Pinframing:** But we are here on different business, so if you would be so kind as to let us speak...
+**Pracownik mocowania 2. klasy:** Yes, we fully understand the circumstances surrounding the battle, and we intend to submit an expeditious request for damage compensation as you have recommended.
+**Pracownik mocowania 2. klasy:** But we are here on different business, so if you would be so kind as to let us speak...
 **Dante:** Different business...?
 **Meursault:** They are here to arrest me, Manager.
 **Dante:** Hold on, Meursault. Let's hear them ou—
 **Dante:** Wait, what?
 Meursault did not resist. He walked past us and joined the group of N Corp. employees.
-**Pracownik 2. Klasy Pinframing:** Please confirm that you are Meursault, formerly One Who Nails, and a former member of the Maintenance and Management Team at the Grand Magasin Sisyphe headquarters.
+**Pracownik mocowania 2. klasy:** Please confirm that you are Meursault, formerly One Who Nails, and a former member of the Maintenance and Management Team at the Grand Magasin Sisyphe headquarters.
 **Meursault:** Confirmed.
-**Pracownik 2. Klasy Pinframing:** By the decree of "The Giants," you have been expelled from N Corp., with imprisonment as the penalty for noncompliance. Pursuant to Article 12 of the Eviction Regulations, you have also been informed that remaining in N Corp.'s District for more than 6 hours may subject you to immediate arrest.
-**Pracownik 2. Klasy Pinframing:** Please confirm that your memory pertaining to the above incident has not been expunged, and you are of sound mind to recall it in entirety.
+**Pracownik mocowania 2. klasy:** By the decree of "The Giants," you have been expelled from N Corp., with imprisonment as the penalty for noncompliance. Pursuant to Article 12 of the Eviction Regulations, you have also been informed that remaining in N Corp.'s District for more than 6 hours may subject you to immediate arrest.
+**Pracownik mocowania 2. klasy:** Please confirm that your memory pertaining to the above incident has not been expunged, and you are of sound mind to recall it in entirety.
 **Meursault:** Confirmed.
-**Pracownik 2. Klasy Pinframing:** Very well. Then, in keeping with the regulations, I hereby notify you that you are now subject to arrest and transport. Place your hands behind your back, and please offer no resistance. I am required to inform you that resistance may incur further penalties.
+**Pracownik mocowania 2. klasy:** Very well. Then, in keeping with the regulations, I hereby notify you that you are now subject to arrest and transport. Place your hands behind your back, and please offer no resistance. I am required to inform you that resistance may incur further penalties.
 **Meursault:** Mm.
 **Dante:** W-wait...! Stop!
 What the hell is going on?!
@@ -2021,8 +2021,8 @@ Meursault, who stood calmly with his arms behind his back as the N Corp. employe
 **Meursault:** You did not.
 **Dante:** I'd say, "You should've warned us way earlier," but you'd just reply, "I will follow those instructions going forward," right?
 **Meursault:** Yes, I would.
-**Pracownik 2. Klasy Pinframing:** Subject now in custody. From this moment onward, you are considered a suspect and will be transported to N Corp. headquarters for your trial.
-**Pracownik 2. Klasy Pinframing:** As for the rest of you... Would you be the organization the suspect is a part of?
+**Pracownik mocowania 2. klasy:** Subject now in custody. From this moment onward, you are considered a suspect and will be transported to N Corp. headquarters for your trial.
+**Pracownik mocowania 2. klasy:** As for the rest of you... Would you be the organization the suspect is a part of?
 **Heathcliff:** Organize your arse, what in the bloody hell do you think you're...!
 **Faust:** Heathcliff. You are about to antagonize N Corp., a Wing.
 **Faust:** In the absence of a reasonably justifiable cause, such as a contract, engaging in battle with the City's corporate entities is strongly discouraged.
@@ -2031,8 +2031,8 @@ Meursault, who stood calmly with his arms behind his back as the N Corp. employe
 **Faust:** Yet another development that was set in stone.
 Despite her calm and collected explanation, I could tell that this was not a pleasant situation for Faust, either, as she was sending an uncomfortable glance at the N Corp.'s employees.
 **Rodion:** S-so where are ya taking him?
-**Pracownik 2. Klasy Pinframing:** .......
-**Pracownik 2. Klasy Pinframing:** A retrial will be scheduled for the execution of the exile's sentence.
+**Pracownik mocowania 2. klasy:** .......
+**Pracownik mocowania 2. klasy:** A retrial will be scheduled for the execution of the exile's sentence.
 They replied dispassionately as they took Meursault into custody.
 We looked back at them, not knowing what to do or say.
 The late afternoon sun pricked at us like a thousand hot needles.

@@ -1,0 +1,329 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No… rzeczywiście wygląda to wygodnie. Złamane kości zrastają się w mgnieniu oka.",
+      "kr_sha256": "b59cf966e782338168dc81bf53d8bba04323e616ef2de48e8e9c4c63ddd89cdf",
+      "en_sha256": "d14197a4f0f97d02dc196a68b8dc29d8bcca2f58ea9958edf6a357cd6ab2a331"
+    },
+    "dataList[id=10].content": {
+      "pl": "Przecież…",
+      "kr_sha256": "5d6525aba7923520486f1379db383e19e072e1ec540afb81c8e26b53d9f250f2",
+      "en_sha256": "c6700b0f9e8aaf9ba7daed0f0ceac50c618adc918c552a30d4ef1e2e1cf61675"
+    },
+    "dataList[id=11].content": {
+      "pl": "Przecież oni już to robią, ci ochroniarze K Corp.…",
+      "kr_sha256": "b6ddd7cafce79e2525e64880116c36a1f363f349f2e359f74b685e3cbd385d14",
+      "en_sha256": "14585bd5e2698277dd9308dd2d5d18cb9af0fe493b34d2c8fa6cf447ac437cdc"
+    },
+    "dataList[id=12].content": {
+      "pl": "Żeby dostać ampułkę regeneracyjną… sami sobie odcinają kończyny…",
+      "kr_sha256": "93c2c33cd0c5dbd81ceb3ea919463fcb06dcdb884e8141fb223ecc0d812159fb",
+      "en_sha256": "3619c4edf196980e6d70fbe66cf8b1498b7e2cd6d2d4245abd90dc340dbfd835"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie ma innego wyjścia. Używanie ampułki regeneracyjnej przy każdym zadrapaniu byłoby poważnym marnotrawstwem.",
+      "kr_sha256": "1a800b47466bd78cf2120e9c3ac6e765271343165e74a257524a0b23e1622dca",
+      "en_sha256": "e7ee21f90fda9bd7bdc9f0674b4995b8c29aacdc75f2135d916b98b7a2a362d4"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nie chcę porównywać, ale to wartość, na którą taka mała firma jak państwa nie mogłaby sobie lekką ręką pozwolić.",
+      "kr_sha256": "5e87d17c402a8dd4addabf3b106ebd7b758daf5cb587dda379b555174f769e1a",
+      "en_sha256": "df55d69c4b614bf558497d3fece4636958cab13bf198e734f1a4897ccabab959"
+    },
+    "dataList[id=15].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Ojej…>",
+      "kr_sha256": "10a782cf2d3719da88fa6aeec4a85289fc4132d3f2dcdd85be00f607482b2d58",
+      "en_sha256": "b82a2af17efb93cca33e505fca75fbd9359ba80693a86b572ba7d0d42d161eb6"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Tu chyba jest trochę niebezpiecznie? Te maszyny są strasznie agresywne… jeszcze trochę, a i mnie zabiją.>",
+      "kr_sha256": "34ff1e25a40e3e6fd7c9ad36a36f094792eaba8389c4377c069f6f8f587053a4",
+      "en_sha256": "d0f7f68d874f66757ac217e3168b00144d42d1c28100d66dc9d88c64b17866a1"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Chyba bezpieczniej będzie odsunąć się trochę dalej…>",
+      "kr_sha256": "74b7ebfe33ffb23b09248e969167bf10d758718f223efaa93244d2a8268d309b",
+      "en_sha256": "33a7097719f34d392b681b0fb4f228fff629f36075497e4fbbf16236c4cddfb9"
+    },
+    "dataList[id=19].content": {
+      "pl": "Wtem coś z groźnym świstem przeleciało z tyłu tuż obok mojego zegara… nie, głowy.",
+      "kr_sha256": "8031590693b87ea1c3da2b2d4402d6e81e21d2bf136b6c1aff995f8dd6c62c7c",
+      "en_sha256": "6c63e4f45f3b925cd85131bf598ffc943894b38dcd212fcdcd2f1fc3e6cea065"
+    },
+    "dataList[id=1].content": {
+      "pl": "K Corp. przyznała nam astronomiczne fundusze na ulepszanie tych ampułek regeneracyjnych. Tylko ani słowa Shrenne, bo będzie się złościć ze trzy miesiące.",
+      "kr_sha256": "df163b95393ad71d9b4ed54959d09b687c9961cb94056ba20cd7c73e885f1758",
+      "en_sha256": "4873a57bcc8089f2123bc6d71818f064ebd5540364f7398640fd37183a79cd18"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Ach…>",
+      "kr_sha256": "bb0dc21d7702fae55a86953f60b19b6403c1489ac9ccaf52173efe52b832706e",
+      "en_sha256": "85243a19e9169f453b0b4b060bb5bcc51775981ed5533baedd48972b8ea12072"
+    },
+    "dataList[id=21].content": {
+      "pl": "Khh…",
+      "kr_sha256": "fa6dfbfab24b1bf2fb0a3df82374200d805cb40a442c44b743019cf46fcb139d",
+      "en_sha256": "ce1997ed9e29c8b20dc05f94455c4a8b08b2178dd720e6f909e4e13c3c0904c9"
+    },
+    "dataList[id=22].content": {
+      "pl": "W ostatniej chwili Ishmael błyskawicznie wyciągnęła rękę i przyjęła to na siebie.",
+      "kr_sha256": "081092d11c9a69e04cd8ac52de14294f4ba250ebee2d1e091d9c19f18b2e3fee",
+      "en_sha256": "145cd8fbc4afcb24ef3fec812cfca304e08623dd957f4a3773211e1d363d4ce6"
+    },
+    "dataList[id=23].content": {
+      "pl": "Tam, skąd to nadleciało… nie było maszyny wroga.",
+      "kr_sha256": "a61c18af3f7ac932d5e80cceee835571acdff874b467afaa90c09a1903f39909",
+      "en_sha256": "6271332a6aeef4d1ec18fa150b8df2819009ba123a33c2923169315d7ff39f8a"
+    },
+    "dataList[id=24].content": {
+      "pl": "Krążył tam dron regeneracyjny K Corp., który nie wiadomo kiedy zrobił się czerwony, i jakby świdrował nas wzrokiem.",
+      "kr_sha256": "11236469ca59d96dcfb21d25ff9a537bfc5271d00d84129d8e3a951da077eb9e",
+      "en_sha256": "aaa2dc0c52c7046ec64c52c8213a52a81cdde404ca0adcd87240b58f1f885f2b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Kierowniku! Nic panu nie jest?",
+      "kr_sha256": "c17a5cb008cdf19ebe4df4bd0bc2f8a2de5f8c9d47e3bdf8a3a798626fc75707",
+      "en_sha256": "ef2476b980ea26b65faaed1987848db1fefe21a00e075c1bee3ea54986c7dd57"
+    },
+    "dataList[id=26].content": {
+      "pl": "To ja dostałam, Outis…",
+      "kr_sha256": "fcae5863fa8b8991997d358ddf19ba6dc196db6b4efed96f8ff34c5d4511532f",
+      "en_sha256": "409370acf61a76add7c3d0f4a8790edc680ba84467c75e63dfbb2d37bef2e1f3"
+    },
+    "dataList[id=27].content": {
+      "pl": "To ja, Outis, powinnam była przyjąć ten cios, cholera!",
+      "kr_sha256": "70c9e64e27a08c4d3a306c5f1fb0ab0119a3b58930da80933d2ec1925e0f9eb1",
+      "en_sha256": "0dba2ac56ecfa41899744cc18162996d614388b20c040c79de5b2a7fdfe42ce3"
+    },
+    "dataList[id=28].content": {
+      "pl": "Halo…",
+      "kr_sha256": "0de222a866a8a4336b97899f660845b1cebaeb6a0c850a9e212ea2025828fd8b",
+      "en_sha256": "eda3c1ae9bfefe04a1591876619670cc5d70bd632707b624d5c63faef9588d67"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ha, ten robot, zbudowany za wasze drogie fundusze badawcze, jednak się zepsuł. Ostrzelał sojusznika!",
+      "kr_sha256": "00d8a081202d5f75418dd755f35b78b97f27f85de44cbea8f02a1d4a88cf38f3",
+      "en_sha256": "6900799a66a967876908c899dc412b40c9d22e6b8f018ae15c985348fc8dfcf2"
+    },
+    "dataList[id=2].content": {
+      "pl": "Hm… Zegar tak się bał tego marnego bólu, że obracał zegar dopiero, jak już poginęliśmy.",
+      "kr_sha256": "21442a2bd2d7257ada0e1c01e73b0f6bffb94b3c99f65918d37f4480dd779649",
+      "en_sha256": "38b50aa6016e50d0ec3e56c7d5d8afa59c859e4ac6dc5d1b3b7602e79230f64e"
+    },
+    "dataList[id=30].content": {
+      "pl": "Pozwolę sobie zaoponować. To nie był ostrzał własnych sił.",
+      "kr_sha256": "1f61b35be7f593bd9a8df7def84130aad8dfaa0c882ebce998d8d36ae65bac28",
+      "en_sha256": "38779795209025500d7007d9a7edd3c874b6a6f81f28cab21cf7238e6d2e8ecd"
+    },
+    "dataList[id=31].content": {
+      "pl": "Samjo krzyknął z tyłu, podnosząc wysoko rękę.",
+      "kr_sha256": "a4383e1d74a090f93c70dfb4a2fa0e9c3e6e5fce85b936735045ddb98487f5d0",
+      "en_sha256": "75920a84a9cf7268927d9a78e94181909fe8339d2813d5472987bdade8ee355c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Natomiast… najwyraźniej nie zdążono skonfigurować wyjątków. Za to przepraszam.",
+      "kr_sha256": "1971d81621cb9efe21b4400465b0445ddc90cb2f7d4190d824a7ed3e684723a5",
+      "en_sha256": "eec1b1396688ccebe79cba6e885d710ebe4ea144abfb0bfdd45cd0385e9d9e6c"
+    },
+    "dataList[id=33].content": {
+      "pl": "Co za bzdury…",
+      "kr_sha256": "47301676750346a2df835f30f434f4b8c3cdd2a2a10b6607eb49cb96577d20c7",
+      "en_sha256": "89bf246e7fd34aa806525cbb2ef3fdcd0207e3112643cffd049e90af999ce51f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Jak państwo wiedzą, dostali się państwo tutaj wyłącznie dzięki kaprysowi pana dyrektora.",
+      "kr_sha256": "5ac5a94843db1a6597506a76aa1dbb8c5012b751294345aca9ee2e96901cff49",
+      "en_sha256": "1b61c3ace6fc1d6fe485992b973e3f116ad0e018b1b1cb5fd8c45f1d5e108f39"
+    },
+    "dataList[id=35].content": {
+      "pl": "Goście bywają tu niezmiernie rzadko, w związku z czym ta okoliczność nie została uwzględniona.",
+      "kr_sha256": "1e98c7badaba2b8fd1f7c16d49ff51126e0cd8aceec161cb5d02d05955b563c3",
+      "en_sha256": "23213bfcb48e92a2127806c4d79e48b511adcc24c1ca0608ca4ce50edb59ee10"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ale… ugh… o czym pan w ogóle mówi?",
+      "kr_sha256": "f9da9461478e006d02c87012d9f12605e47f1f963d2444695fe220f700e3b0c4",
+      "en_sha256": "f31a88b8eab3305f993c4256db2e04b612a3cbafe99285d2c755c170912e0a7c"
+    },
+    "dataList[id=37].content": {
+      "pl": "O tym, że drony regeneracyjne K Corp. służą nie tylko do leczenia.",
+      "kr_sha256": "112af21794bc7931d438ddd1b539054984f14e2571583697c065bae6a42ce29e",
+      "en_sha256": "b122b8f7b6d67916562e54597acc89a74ae77320d60c3f09384f213e08a748bc"
+    },
+    "dataList[id=38].content": {
+      "pl": "Czemu… moje ciało wygląda, jakby się topiło? Niech mi ktoś… wreszcie wytłumaczy… po ludzku…",
+      "kr_sha256": "3b2e3e671121d40a907a789a121f333c37bc03fcaf1ff377242e3bc2d87a09de",
+      "en_sha256": "5490792fae08ac58ced3823dbfdb7316d823536e59d596b64cf6c3afb8ff88c8"
+    },
+    "dataList[id=39].content": {
+      "pl": "<Ishmael!>",
+      "kr_sha256": "275f98dce0e8acadb3cc70aac38f3d77c0f770e21170eed755cee80a6449c8ca",
+      "en_sha256": "4cd27b4b3bd516f8fe2b0e24d4ead30e02e94724de7785dddd2e0469b92e3c65"
+    },
+    "dataList[id=3].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "67edbf55a8ee9ed08fa013c521ca911941e46de6461565aeb03d4d8895d469ae"
+    },
+    "dataList[id=40].content": {
+      "pl": "Na co dzień drony K Corp. podają rannym ampułki regeneracyjne…",
+      "kr_sha256": "bdda0f6f4de8d7c28ff8bcfeebc79f537b9a3b55309495a2a2be385de9004e03",
+      "en_sha256": "55adba1bb7ec5f92bb56340a8dfe25d604af02fa7dea9676dd0d08a6b4c9fa28"
+    },
+    "dataList[id=41].content": {
+      "pl": "ale tym, którzy uciekają z pola walki, wstrzykują ampułkę rozpadu.",
+      "kr_sha256": "4ed4922b30799e63b91d37f372b515f8084a25bc847979fe4b0194def8236e5a",
+      "en_sha256": "621aa937e0c78ec93f5f270e74c0c6356831f8c5142f2c91d6dc55f99a6219b7"
+    },
+    "dataList[id=42].content": {
+      "pl": "<…Czyli wystrzeliło we mnie ampułką rozpadu, bo chciałem uciec z pola walki?>",
+      "kr_sha256": "6ad9f3c6e5389f85234c977beeb999afbd960c6c55e7b2452b8b73a46f60b0d1",
+      "en_sha256": "694c8be520670a5b6e413937ae48c20998b2b737205df7a562b141881b37aebc"
+    },
+    "dataList[id=43].content": {
+      "pl": "Obrzydliwe… Nawet wojny nie ma, a doraźne egzekucje są w porządku?",
+      "kr_sha256": "816f506352be315735c9c1f40194fe6d9788ed88c0bc3c874d0d2a4c079c8dc5",
+      "en_sha256": "8a3ecee76a997bc6480b3d867a3998735789c9f97468d1c66b39b790b2717695"
+    },
+    "dataList[id=44].content": {
+      "pl": "No, to czemu nie puścić tych dronów przodem, niech one walczą?",
+      "kr_sha256": "3e3f2a0a195966ba05054fcc1fbdd7e83004b89ca788acfa8aac6dd56e8a3e9a",
+      "en_sha256": "0bb50ddb90c54ba36e9141fd012641904d402eb709d8092f69140e52a8e04e32"
+    },
+    "dataList[id=45].content": {
+      "pl": "W Gnieździe, z którego pan pochodzi, ludzkie życie musiało być w cenie, prawda?",
+      "kr_sha256": "b58064feff57c0e6cfd626d4f06c7bc7845b526bfe53f173226fc838e5f62a71",
+      "en_sha256": "ec3eb163dc1085813701908be29e427a967a9957f6b22bceea77d157ace62f76"
+    },
+    "dataList[id=46].content": {
+      "pl": "Każda z tych maszyn kosztuje tyle, że nie dorównałoby jej nawet dziesięciu pracowników 2. klasy razem wziętych. Czy pan rozumie?",
+      "kr_sha256": "38e3186ff739af4c325fd8e9f262506a99744c4bd5e7349c7e4aff94244f010d",
+      "en_sha256": "888a2cc134c138299f7186240e6ad2d33c039896c289c7d8a74d1f9c1045ad17"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Zrozum. Pogódź się…",
+      "kr_sha256": "233fe4f4d2ee0762a6597b7c72ee27f978c11ac39a809b9deddbe9924d14f93e",
+      "en_sha256": "e47bb3fad3253e420f53fab98564c6388c9ade7f23198445addf7456a30ad0bb"
+    },
+    "dataList[id=48].content": {
+      "pl": "Tyle razy mi takie rzeczy wciskano, że jakoś już mi się nie chce. Co poradzisz.",
+      "kr_sha256": "4808cd3c6e725cc6513aa50964ceb828ca596d59b925ba700f39bbd9dc25b840",
+      "en_sha256": "396c3c55f80854611226e2023bec5313632cc9f66288d44a79df03cb27c3022c"
+    },
+    "dataList[id=49].content": {
+      "pl": "Rozumiem to. Były nawet badania, z których wynikało, że wprowadzenie dronów K Corp. na symulowane pole walki zwiększyło szanse zwycięstwa własnych sił o 23,5%.",
+      "kr_sha256": "b993c637566930f8768d3435a7615a45f8d4c20b067621412a7919e591b0cc25",
+      "en_sha256": "f2bd2a06c377fe273a74ac19bc649da39c385596819b8ef0aa444cf81c50bcca"
+    },
+    "dataList[id=4].content": {
+      "pl": "Chyba trochę pękła mi kość w prawej ręce~ Mogę dostać ampułkę? Trudno mi trzymać siekierę.",
+      "kr_sha256": "c2c69e57f7951e41f533770a19d6cd3cb36aacc443da2beaccc4240d7fdd317b",
+      "en_sha256": "6fce1abebe9ac3153362a52c4e71fd25b4e79ded9215fe39da457e56c01c3446"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ta praca była dość znana wśród badaczy.",
+      "kr_sha256": "c86f58d405495d889d3745cf5b273bc3f3abc3d31d48bbae626b9c25a3924d63",
+      "en_sha256": "f4b36259ceb110c5721267a9d8f3f62531befb48820ba6e42dc30b9ce858b81f"
+    },
+    "dataList[id=51].content": {
+      "pl": "Od wieków największą zgubą dla morale na polu walki nie była ani siła wroga, ani słabość dowódcy, tylko dezerterzy.",
+      "kr_sha256": "14f8932bbb777c6ab7a62edb8a517f7bfb9f3c01b114b8abac20b9dba08d211d",
+      "en_sha256": "d1e3474a26b2cc728ac84fef514ea1ade18ca95994bec2c6a09c2e9f0272b10c"
+    },
+    "dataList[id=52].content": {
+      "pl": "Publiczne karanie dezerterów to skuteczna taktyka, potwierdzona mnóstwem przykładów z historii.",
+      "kr_sha256": "9b81070f492d434458e64c792307881a0a2cb5a17988c34a70884bcdfadcd01f",
+      "en_sha256": "6ee57703b31a67b2cecab014fba753eba05437c467a6fb64fbed113b89085e48"
+    },
+    "dataList[id=53].content": {
+      "pl": "Tsk. To sobie rozumiejcie, ile wlezie.",
+      "kr_sha256": "8083d5ec6c932123e04d8df738d8861eb63fc91bfe74876e99b1f1f70a227a8e",
+      "en_sha256": "289933ee152e7057988f3d27fa758c1457fcf89c303d80372c1b7e88be91389d"
+    },
+    "dataList[id=54].content": {
+      "pl": "<Chwila, o czym wy wszyscy mówicie?>",
+      "kr_sha256": "5ffce9ce19bcc44c59f909cb6ceb6663427f917167243785b5e8d0e02cf39d2d",
+      "en_sha256": "0da771e8e2354dc62f61fea928eb2dc1f6a3fc94432e92edf982a1bb1fc373c0"
+    },
+    "dataList[id=55].content": {
+      "pl": "<Ishmael przecież… się rozpuszcza…!>",
+      "kr_sha256": "3096a37f61bf4a1cad30d8cb83fbbcc71b0fbc81dc05a1df028f192e7037ac70",
+      "en_sha256": "a84729e923d21ca8356427036ef13845b086eae20e603a85be8d2d600d111287"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ach, wybaczy pan, Kierowniku.",
+      "kr_sha256": "b033f7b31266f33842f97b7b6e12e5bdf3eaa9f187ea08913533e6c627084f8a",
+      "en_sha256": "aab2d15ed256dedee180e866356f4295513ba0d24475d6c4c776994691f0e46d"
+    },
+    "dataList[id=57].content": {
+      "pl": "Nie wzięłam pod uwagę bólu, jaki sprawia panu obracanie zegara.",
+      "kr_sha256": "cfa141856eb5905ae3615114ca29d4b4c37f3286c54b2bb34e295e492208d093",
+      "en_sha256": "0590cf7138a2ede830212b14111feded5cdf0d8cb1407fcf1377bced99d75104"
+    },
+    "dataList[id=58].content": {
+      "pl": "<Co? Nie o to mi…>",
+      "kr_sha256": "60df915966ffb0e1ea5a257062e83a236529765d35710cdb2f3f1bfad3c13505",
+      "en_sha256": "ddd990a2af0b997f450918e5dbb13811a4423726b8968805775a912cbf9217ca"
+    },
+    "dataList[id=59].content": {
+      "pl": "Trzeba szybko obrócić zegar. W tym stanie serce powinno być jeszcze nietknięte.",
+      "kr_sha256": "6a5df09c91d62c8bd35558af5ca23719185db42d8bcb1b5e60a6f0643a468803",
+      "en_sha256": "07668f73348d88371192f4f128010badf31b1b078dcf3a6d5185d7ac4a97ee5a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Rodion stanęła przed dronem K Corp. i wyciągnęła prawą rękę.",
+      "kr_sha256": "d94202847526a7d75ea44f1a1963a0ce9855050b6c8f35da1e50d9bed0168181",
+      "en_sha256": "c2e321e0d4bacbde635f8abf368408a82ba500ec31e309c00056fc54c103d396"
+    },
+    "dataList[id=60].content": {
+      "pl": "Kierowniku… co… co się ze mną stanie…",
+      "kr_sha256": "fe3e5fbc54864ce3a0dd6745118f117568202716d845a86c66d4f1a3f1a53b7c",
+      "en_sha256": "8b5ceeffbeefc57f62aa01f65e0df0db06306497094f4f24ecd681db1f0e6663"
+    },
+    "dataList[id=61].content": {
+      "pl": "…",
+      "kr_sha256": "40db5ba1c714e314fc4bcde885de45ff7909918e5e9c35f4422e7b567626c785",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=62].content": {
+      "pl": "Wskazówki zegara się obracają. Boleśnie.",
+      "kr_sha256": "f01d0d3a8b97b9bab8f9c8fc910b2cd87e3926ea8b608467668f5b601b1ccb62",
+      "en_sha256": "31207afd9f9f97126af065ef54b84dde824446ada875408a3a42ef00a6b2e534"
+    },
+    "dataList[id=63].content": {
+      "pl": "Tylko Yi Sang w milczeniu przyglądał się fiolkom po ampułkach, toczącym się po podłodze.",
+      "kr_sha256": "b12779952a96dc62d7cccbcedbe97c866dd1204d31af0f9f9661b8128ab7bc5e",
+      "en_sha256": "7467b1e973b3700400f834b5ed69e8a2946897b04c58e986229e019bc4f57204"
+    },
+    "dataList[id=64].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=6].content": {
+      "pl": "Witamy. Dron K Corp. zawsze na straży zdrowia. Rozpoczynam podawanie ampułki regeneracyjnej.",
+      "kr_sha256": "652340b2757497e219f926e66e009f66352dd2760b16ab830a5e69efbd133352",
+      "en_sha256": "3fc17cbfa1b7fdb7812556a05397cd139c03174d38b9f8ba4b53b031d4a3b675"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Podanie niemożliwe.",
+      "kr_sha256": "70dba93c8c3277dada84d00c64df020390fa6619bd913fd38cdf0ebdbf095e55",
+      "en_sha256": "14014d395850b391a9f9f04f5ec2a683a5c3cafa515cc2516c8773f1c4cff4de"
+    },
+    "dataList[id=8].content": {
+      "pl": "Informujemy, że obiekt przyjazny typu 3j-54 może otrzymać surowicę, ale ampułkę regeneracyjną podaje się tylko przy utracie ponad 1 l krwi, zatem w obecnej sytuacji podanie jest niemożliwe. Ponadto z uwagi na brak próby zgodności krzyżowej ampułek HP nie odpowiadamy za skutki uboczne. Dziękujemy.",
+      "kr_sha256": "e6b64f5f8d9c89a7fd35d58d9b21e321c06ee4242c4656fce186027108cc7e70",
+      "en_sha256": "18a4a8c83e5b864a1df15c8caf85aec4cbfd67c3721964f1c086133f9fa978b3"
+    },
+    "dataList[id=9].content": {
+      "pl": "Co~? Co ty gadasz, mam sobie uciąć rękę albo nogę czy jak?",
+      "kr_sha256": "9cd447a218177dfc2fe2c294a00f4a7f3bfd9a335013fb9cc04a0d8d493bb5b7",
+      "en_sha256": "afaa952ae914ccc9f41a22cc30be1a0913b203e8a792a36195dea0471c41bd1a"
+    }
+  }
+}

@@ -19,13 +19,13 @@
       "origin": "ai"
     },
     "dataList[key=Q3002].description": {
-      "pl": "Dotarliśmy na 3. piętro. I znów słychać dźwięk nożyc. Udamy się do Warsztatu Poprawek i spotkamy się z krawcową Annette.",
+      "pl": "Dotarliśmy na 3. piętro. I znów słychać dźwięk nożyc. Udamy się do Pracowni krawieckiej i spotkamy się z krawcową Annette.",
       "kr_sha256": "089da9fe15f5528d1a7782f56130ba2e1973431b056f25b5e55dfee608bce51d",
       "en_sha256": "de704c2f7110aa5aafee090c749babdccfddc65ca21eb4fdaf6c3f8ea84a79f0",
       "origin": "ai"
     },
     "dataList[key=Q3002].steps[#0].goalDescription1": {
-      "pl": "Udaj się do Warsztatu Poprawek",
+      "pl": "Udaj się do Pracowni krawieckiej",
       "kr_sha256": "e7ccbd9765df4fab378fd607559856c2b6cedc159f49eb1d435ede61486586c3",
       "en_sha256": "30dcdc2967ebae721b9193a30d1c50ffc96566d95be561664fecb0aa3c7c36e8",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[key=Q3006].description": {
-      "pl": "L'Inamovible, który wcześniej tylko cierpiał, powiedział, że znów słyszy głos. Może to za sprawą kawałka ciała, który nosimy przy sobie. On chce, byśmy zabili Annette z Warsztatu Poprawek. Nie wiemy jeszcze, co robić, ale na razie udamy się do Maison du Noir po prawej. Może „spotkanie” już się skończyło…",
+      "pl": "L'Inamovible, który wcześniej tylko cierpiał, powiedział, że znów słyszy głos. Może to za sprawą kawałka ciała, który nosimy przy sobie. On chce, byśmy zabili Annette z Pracowni krawieckiej. Nie wiemy jeszcze, co robić, ale na razie udamy się do Maison du Noir po prawej. Może „spotkanie” już się skończyło…",
       "kr_sha256": "b83960f9b748e34ee7bd726635ac6e1ebc16bf799fd8aa9f1cfdefeeb0b568a9",
       "en_sha256": "fa1be7eeb1d229c5f765c7b8c4ba6f1fad7e63752acbacd8ef6552ca90d0c462",
       "origin": "ai"
@@ -133,19 +133,19 @@
       "origin": "ai"
     },
     "dataList[key=Q3022].description": {
-      "pl": "Według Jeanne koniec Grand Magasin jest już przesądzony, a inne wybory nic nie zmienią. Ale nie możemy stać w miejscu z założonymi rękami. Żeby dokonać innego wyboru, postanowiliśmy wrócić do Warsztatu Poprawek.",
+      "pl": "Według Jeanne koniec Grand Magasin jest już przesądzony, a inne wybory nic nie zmienią. Ale nie możemy stać w miejscu z założonymi rękami. Żeby dokonać innego wyboru, postanowiliśmy wrócić do Pracowni krawieckiej.",
       "kr_sha256": "a305ed20d0a130658f12f43fc0f17b6157e506e5743bdf95b36993a810f3ca9d",
       "en_sha256": "5b919556b3dee68bbb472b13286f65a6fa83f15c57c097c37ed5793c6854e6d7",
       "origin": "ai"
     },
     "dataList[key=Q3022].steps[#0].goalDescription1": {
-      "pl": "Wróć do Warsztatu Poprawek",
+      "pl": "Wróć do Pracowni krawieckiej",
       "kr_sha256": "b9c4b223175ae76ebb6220ec3374361b1d9857b16d653259c6350f4a3212983b",
       "en_sha256": "857ebaee87275192963a1fcabe2ef06db29a7a72bd5e3c75ffbf6d6d53babd35",
       "origin": "ai"
     },
     "dataList[key=Q3022].title": {
-      "pl": "Wróć do Warsztatu Poprawek",
+      "pl": "Wróć do Pracowni krawieckiej",
       "kr_sha256": "b9c4b223175ae76ebb6220ec3374361b1d9857b16d653259c6350f4a3212983b",
       "en_sha256": "857ebaee87275192963a1fcabe2ef06db29a7a72bd5e3c75ffbf6d6d53babd35",
       "origin": "ai"

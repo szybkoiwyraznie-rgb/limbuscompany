@@ -1,58 +1,49 @@
 {
   "entries": {
     "dataList[id=12880101_failure_1].content": {
-      "pl": "<color=#ebcaa2>{0}</color> <color=#e30000>traci {1} PŻ.</color>",
+      "pl": "<color=#ebcaa2>{0}:</color> <color=#e30000>HP - {1}</color>",
       "kr_sha256": "72d731a2d4193d9836639d70174fac98a0ecb462791691a328251768fd076d36",
-      "en_sha256": "2512c3a7ea41e67077f400bd2839b2726761e57ed8897713f660ed6cf539cdc4",
-      "origin": "ai"
+      "en_sha256": "2512c3a7ea41e67077f400bd2839b2726761e57ed8897713f660ed6cf539cdc4"
     },
     "dataList[id=12880101_succeed_1].content": {
-      "pl": "<color=#ebcaa2>{0}</color> zyskuje % [{2} {1}]/%",
+      "pl": "<color=#ebcaa2>{0}</color> zyskuje %[{1} {2}]/%",
       "kr_sha256": "e653f7e1d39066cf7b374ff43a159d70d6cb63deb03e8283ef08a908d225ae05",
-      "en_sha256": "3d517f506fe30e46b9bc2bda2b579bc66828eb2afc203accab4d9f47b42a9d76",
-      "origin": "ai"
+      "en_sha256": "3d517f506fe30e46b9bc2bda2b579bc66828eb2afc203accab4d9f47b42a9d76"
     },
     "dataList[id=12880201_succeed_1].content": {
-      "pl": "Usuwa <color=#16849f>[{0}]</color> z <color=#ebcaa2>wszystkich sojuszników</color>",
+      "pl": "<color=#ebcaa2>Wszyscy sojusznicy</color> tracą <color=#16849f>[{0}]</color>",
       "kr_sha256": "1dfe19cf55b79ab10f264f9ce9e7b445a6dd181d062169d14a9edaae0575528c",
-      "en_sha256": "5c0920bd98a32ad4cfcc1a6c326e8d0ec8d3bf4995639a44fd0333aeaad6a2a1",
-      "origin": "ai"
+      "en_sha256": "5c0920bd98a32ad4cfcc1a6c326e8d0ec8d3bf4995639a44fd0333aeaad6a2a1"
     },
     "dataList[id=12880301_succeed_1].content": {
-      "pl": "<color=#ebcaa2>Umiejętność</color> <color=#185188>[{0}]</color> staje się zdolna do Starcia",
+      "pl": "<color=#ebcaa2>Z umiejętnością</color> <color=#185188>[{0}]</color> można wejść w starcie",
       "kr_sha256": "425f005e447b5dc327735e06b3f550fb285218bae87063372fa60632d6833a5a",
-      "en_sha256": "010ae156220bfb0c0505c3596d07d6b6c3197e73b58792f6d0e870a9b46191c1",
-      "origin": "ai"
+      "en_sha256": "010ae156220bfb0c0505c3596d07d6b6c3197e73b58792f6d0e870a9b46191c1"
     },
     "dataList[id=12880302_failure_2].content": {
-      "pl": "Nakłada %[{2} {1}]/% na <color=#ebcaa2>{0}</color>",
+      "pl": "<color=#ebcaa2>{0}</color> otrzymuje %[{1} {2}]/%",
       "kr_sha256": "8ef112da097d8eb14914e6c60019949a2a2a27ef13717dca5329451efb4a4190",
-      "en_sha256": "d8edfd2a4d606dac458bf1afcc262f23f06bc5b641d82659a62cf7154f91e483",
-      "origin": "ai"
+      "en_sha256": "d8edfd2a4d606dac458bf1afcc262f23f06bc5b641d82659a62cf7154f91e483"
     },
     "dataList[id=12880302_succeed_1].content": {
-      "pl": "<color=#ebcaa2>Pasywny</color> <color=#e46324>[{0}]</color> dezaktywowany",
+      "pl": "<color=#ebcaa2>Pasywka</color> <color=#e46324>[{0}]</color> wyłączona",
       "kr_sha256": "b5238c321a63bb56d4ec29a001a57c7697b3bce528ee915f788eacd855ce575b",
-      "en_sha256": "4eaf97d16c2e1afb9e6fdb05ad0304fca2be3173306fddaae7e453c895e5bc5d",
-      "origin": "ai"
+      "en_sha256": "4eaf97d16c2e1afb9e6fdb05ad0304fca2be3173306fddaae7e453c895e5bc5d"
     },
     "dataList[id=12880302_succeed_2].content": {
       "pl": "<color=#ebcaa2>{0}</color> zyskuje %[{1}]/%",
       "kr_sha256": "2229650e847b31aa35d984399ddcfb8ad3ee2b61f2c8e474721e2e4de49ecca3",
-      "en_sha256": "3164c33bd73b1c4d96d97f843024abcba4fcdf69b9a3e80497c2a0e74f2f11b2",
-      "origin": "ai"
+      "en_sha256": "3164c33bd73b1c4d96d97f843024abcba4fcdf69b9a3e80497c2a0e74f2f11b2"
     },
     "dataList[id=128803_2_1].content": {
-      "pl": "<color=#ebcaa2>{0}</color> zyskuje % [{2} {1}]/%",
+      "pl": "<color=#ebcaa2>{0}</color> zyskuje %[{1} {2}]/%",
       "kr_sha256": "e653f7e1d39066cf7b374ff43a159d70d6cb63deb03e8283ef08a908d225ae05",
-      "en_sha256": "3d517f506fe30e46b9bc2bda2b579bc66828eb2afc203accab4d9f47b42a9d76",
-      "origin": "ai"
+      "en_sha256": "3d517f506fe30e46b9bc2bda2b579bc66828eb2afc203accab4d9f47b42a9d76"
     },
     "dataList[id=129701].content": {
-      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> zyskują %[{0}]/% na czas trwania tego Spotkania",
+      "pl": "Na czas tej walki <color=#ebcaa2>wszyscy Grzesznicy</color> zyskują efekt %[{0}]/%",
       "kr_sha256": "ec21b7b7ceffd694c62a4eb0409faa928f3b397a99cb5a56b6d9205519cd50c8",
-      "en_sha256": "2c7fb7656ae7b9d162e5518543216902c014ddc31c6ddfadab8cc73ad601c868",
-      "origin": "ai"
+      "en_sha256": "2c7fb7656ae7b9d162e5518543216902c014ddc31c6ddfadab8cc73ad601c868"
     }
   }
 }

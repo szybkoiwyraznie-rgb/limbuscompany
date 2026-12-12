@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=ArcanaQueenOfHate].name": {
-      "pl": "Magiczna Arcana",
+      "pl": "Magical Arcana",
       "kr_sha256": "31fb2225e9615d03ff2d95e5e1728620eaaa76dfb7998bdf483eaef16b773628",
       "en_sha256": "4c1350ee462d5692e3f8ef156a0a7b53e502736c4c4b17c09717be4bf08c6e19",
       "origin": "ai"
     },
     "dataList[id=BestWelfareTeamMember].desc": {
-      "pl": "- Gdy Umiejętnościami nadaje Moc Podpalenia, Krwawienia, Rozdarcia, Zatonięcia lub Wstrząsu, wartość nadania +1 (również szczególne stany)\n- Ignoruje Panikę i Korozję, a w następnej turze Poczytalność spada do 0 (1 na walkę)\n- Jeśli ten efekt działa na Lobotomy E.G.O::Miecz Ostrzony Łzami Rodion, na początku każdej tury zyskuje 1 Wzrost Obrażeń Przebicia",
+      "pl": "- Gdy Umiejętnościami nadaje Moc Oparzenia, Krwawienia, Rozerwania, Zatonięcia lub Drżenia, wartość nadania +1 (również szczególne stany)\n- Ignoruje Panikę i Korozję, a w następnej turze Poczytalność spada do 0 (1 na walkę)\n- Jeśli ten efekt działa na Lobotomy E.G.O::Miecz Ostrzony Łzami Rodion, na początku każdej tury zyskuje 1 Wzrost Obrażeń Przebicia",
       "kr_sha256": "3eff3e520d788577db2f7bbed86932d95118e96ca85387533d96a28c9d95398b",
       "en_sha256": "ac9f4ba319c207f33a0646868e89e6cb5f545051fbaab40ece98e29caca99b95",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=CentralCommandTeamCaptain].desc": {
-      "pl": "- Sloty tej postaci: +1; liczba Umiejętności 1: -1; liczba Umiejętności 3: +1\n- Gdy Umiejętnościami nadaje Moc Podpalenia, Krwawienia, Rozdarcia, Zatonięcia lub Wstrząsu, wartość nadania +1 (również szczególne stany)\n- Gdy Umiejętnościami zyskuje Moc Oddechu lub Licznik Ładowania (również szczególne ładowanie), wartość +1\n- Ignoruje Panikę i Korozję, a w następnej turze Poczytalność spada do 0 (1 na walkę)\n- Podstawowe Umiejętności ataku o Wadze 2+ zadają +30% obrażeń\n- Przy zabiciu wroga: +2 zasobu E.G.O atrybutu zabijającej Umiejętności, +1 zasobu każdego pozostałego atrybutu",
+      "pl": "- Sloty tej postaci: +1; liczba Umiejętności 1: -1; liczba Umiejętności 3: +1\n- Gdy Umiejętnościami nadaje Moc Oparzenia, Krwawienia, Rozerwania, Zatonięcia lub Drżenia, wartość nadania +1 (również szczególne stany)\n- Gdy Umiejętnościami zyskuje Moc Oddechu lub Licznik Ładunku (również szczególne ładowanie), wartość +1\n- Ignoruje Panikę i Korozję, a w następnej turze Poczytalność spada do 0 (1 na walkę)\n- Podstawowe Umiejętności ataku o Wadze 2+ zadają +30% obrażeń\n- Przy zabiciu wroga: +2 zasobu E.G.O atrybutu zabijającej Umiejętności, +1 zasobu każdego pozostałego atrybutu",
       "kr_sha256": "345c9f8556d2fdb285e6522d8be039308e3b47e2a9bbd0fbe88f4cc6700f1bca",
       "en_sha256": "1f9d785261df974d1fd05f182a7b1a40bd4a7e18b378785e4308423b818508f2",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=ChasingArcana].desc": {
-      "pl": "- Maks. stosów: 3\n- +1 na początku tury\n- Przy 3 stosach w następnej turze zyskuje 20 Szybkości i używa ARCANA SLAVE",
+      "pl": "- Maks. stosów: 3\n- +1 na początku tury\n- Przy 3 stosach w następnej turze zyskuje 20 Szybkości i używa Arcana Slave",
       "kr_sha256": "2001eda8e8bba58ec0e039780ed26a778f8a240feebd838739266d610c54b46b",
       "en_sha256": "4ffe2b683238c682f05d2aed211735fb030e526318873d21fb53039eee4bece3",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=ChasingArcanahard].desc": {
-      "pl": "- Maks. stosów: 3\n- +1 na początku tury\n- Przy 3 stosach w następnej turze zyskuje 20 Spętań i używa ARCANA SLAVE",
+      "pl": "- Maks. stosów: 3\n- +1 na początku tury\n- Przy 3 stosach w następnej turze zyskuje 20 Spętań i używa Arcana Slave",
       "kr_sha256": "37dbd44c033fdbeed4dd178ce0299f2011159560dd5b50174c4f1790c0823ab7",
       "en_sha256": "9cc4e10b2c17021e6dc06a9bae6e629de3f983123eb7c6584c993e346ac66513",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=CollapsedPride].desc": {
-      "pl": "Używana przez pasyw „Zwietczały Rycerz”",
+      "pl": "Używana przez pasyw „Wysłużony rycerz”",
       "kr_sha256": "e1e99bd56db90dd012bb92d8a74ff8c042b1e899fda9257cf38dfadcbfa6948b",
       "en_sha256": "fb374694c613267da6020a1e8df151551e50dbe4ebb1a3a457684893fef2ce42",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=KnightBless].desc": {
-      "pl": "- Na początku tury zyskuje 2 Ochrony\n- Wszystkie Odporności fizyczne powyżej 1 są korygowane do 1 (poza stanem Oszołomienia)",
+      "pl": "- Na początku tury zyskuje 2 Ochrony\n- Wszystkie Odporności fizyczne powyżej 1 są korygowane do 1 (poza stanem Przełamania)",
       "kr_sha256": "a7a28112d2b5602275d2267ca5bf8164a4e0adb8239c111f7b3ac5dc52b2d32f",
       "en_sha256": "6fe5f3645e7419fb98d060c037d2490c718078e6f263a55588906143f1dfe897",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=MagicalGirlResponse].desc": {
-      "pl": "- Maks. stosów: 2\n- Przy uzyskaniu tego efektu zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Obrażeń\n- Podstawowe Umiejętności ataku, które zyskują lub zużywają Licznik Ładowania, zyskują Moc Końcową +1 i zadają +10% obrażeń\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. stosów: 2\n- Przy uzyskaniu tego efektu zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Obrażeń\n- Podstawowe Umiejętności ataku, które zyskują lub zużywają Licznik Ładunku, zyskują Moc Końcową +1 i zadają +10% obrażeń\n- Na koniec tury maleje o 1",
       "kr_sha256": "abf427564f88fbe11efdf36642a700c7172bb377e126c8fe375be51977c923e1",
       "en_sha256": "43ee479f4f0e4b5d1eb3a8f60fa83df685c312a2cc4c12e3d754c92c1f895489",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=PowerOfLoveAndJustice].desc": {
-      "pl": "- Za każdą Moc nadaje +1 więcej Mocy Rozdarcia",
+      "pl": "- Za każdą Moc nadaje +1 więcej Mocy Rozerwania",
       "kr_sha256": "f51a4fc10cf40dfca7ddcd4ef7e1306633bae139ae7d1ec449e01f8dca364284",
       "en_sha256": "c71217a4b8d79641f220d4501395d92b5f897e35f77e76f9af861c3dbca0efbe",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=VillainMark].desc": {
-      "pl": "- Otrzymuje +10% obrażeń od ataków Don Kichota\n\n- W każdej turze nakładany tylko na pierwszego celu, który go otrzymał",
+      "pl": "- Otrzymuje +10% obrażeń od ataków Don Quixote\n\n- W każdej turze nakładany tylko na pierwszego celu, który go otrzymał",
       "kr_sha256": "5f5231b4bacda3d318b17a956f5e89ac650d518dd18693128f48fe50d2925298",
       "en_sha256": "5c5b833d71e41ee1e1f101ace17fe0bc56a686da57b94b69917b1290e551c8f7",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=WornOutKnight].name": {
-      "pl": "Zwietczały Rycerz",
+      "pl": "Wysłużony rycerz",
       "kr_sha256": "77f781468394962499d35eff968d3b7c81c6494428f1386cb8a2e2d244805084",
       "en_sha256": "dbbf4a55726ba6f38eb19d02ea300a2f788a6bb55d20d27c4492bad16b81bb6b",
       "origin": "ai"

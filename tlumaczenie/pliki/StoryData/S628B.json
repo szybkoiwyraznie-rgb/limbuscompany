@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Mieliście przecież… posłużyć jako materiał do rytuału w tym laboratorium. Rozsądnie byłoby siedzieć grzecznie na górze, w rezydencji.",
+      "kr_sha256": "a8bd27be9c6d4e0f1d0f0dc7a64b49006e14efeaccd0eca594631ab02f74e18e",
+      "en_sha256": "2e54e3573c0e26b3e6ffa15f064a3a4e238ea117f102cffe5590df441e0ad021"
+    },
+    "dataList[id=1].content": {
+      "pl": "Psujecie nam plany. Kto was tu przysłał?",
+      "kr_sha256": "ac50b34058a231c06384d04fe0d23403f2bb476449911455cd22b95066894073",
+      "en_sha256": "898fe3eddb418b97735d85e4cfe9cfb128aea15d87e92f6a2fe36f897e634356"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jak powiem, że pamiętnik… to uwierzycie?",
+      "kr_sha256": "25098b0a90e23cfee70908effe96a694bcd65e3ee77b6365a3e376f0477d2c3e",
+      "en_sha256": "abf17e52f32452bb2276d14e2f907e5baa463b1782eaf76b8149497538bae9f0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Przestań… Aseah.",
+      "kr_sha256": "7e7b48c63446ec2e00270f491e020c11deb4242ffd07846943ace9350577f419",
+      "en_sha256": "0bb6bcd798a7172a734a3d1e7ee0af548dd4aa0dff4191d56cb0c363c7af8d4b"
+    },
+    "dataList[id=4].content": {
+      "pl": "Czemu twarze, za którymi tęskniłem… zawsze zjawiają się, gdy się ich nie spodziewam, i pierwsze rzucają się do ucieczki… Ja…",
+      "kr_sha256": "f6a095e2c62d194293e1e082c1fd4d50ee6499a2ea60e73253e1a674a39078f7",
+      "en_sha256": "ae6900fc88d6bac1d303b5955b789d88cd2844678e3633ab019cb74ebe8cc4c7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Przecież wiesz.",
+      "kr_sha256": "8f9cb617f7d413af1e016c25863c7ead99026014f3fb707cc5957ac74cd8b549",
+      "en_sha256": "9ef038aad3eff4cf864b2a95025c0cb275f4ba43f4d7eb8a4c524f0c480443d6"
+    },
+    "dataList[id=6].content": {
+      "pl": "Do bijatyki nigdy się nie nadawałem. Choć może kiedyś i ja spróbuję używać Lustra, jak ty…",
+      "kr_sha256": "e52c6d8f6d86ce887c9251bbef210cb1dd93a0336819cab922bab8f121fd6af5",
+      "en_sha256": "301c2d6ffc3df078deda5d3ef9c1e0dc571b75369897e6758cab9ac413e6c607"
+    },
+    "dataList[id=7].content": {
+      "pl": "Gdybyś był tu ze mną od początku… może byłoby nieco zabawniej.",
+      "kr_sha256": "cab6ccdff7151f88fe9ba5e8e69940d0e297476c862d033200fd210d32c34b0e",
+      "en_sha256": "c8fab89286b906a5f9337c85e5f36a4cc4a6b0399e1a408e6a87e4f5cb7a48df"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie żałuj, stary przyjacielu. Wkrótce znów się zobaczymy.",
+      "kr_sha256": "5192cc6fa1f1096952f1c3cb440208bc93eadfbf8594b9153825d14cbcb9af96",
+      "en_sha256": "c48ec01ffb5206d00b2a0c4994e605fbb6fcdf046a4ab92dc7bf1b3802d8cf86"
+    },
+    "dataList[id=9].content": {
+      "pl": "Na mnie już czas. Odpowiadam za robotę wielu ludzi, rzadko wychodzę z pracy o czasie.",
+      "kr_sha256": "b08068be1497c0c51647204ee650f07dbfae080ef640ffb22163d2e0d1a48c46",
+      "en_sha256": "735deb7e5db06c175691cfe18805d4637a70e3c4a423f184fd707809033a45e4"
+    }
+  }
+}

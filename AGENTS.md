@@ -15,27 +15,43 @@ własnych tłumaczeń** ([FEASIBILITY.md](docs/FEASIBILITY.md)).
   Pakiety dla Tłumacza, import zwrotek, budowę paczki `Lang/`, Czytanki,
   aktualizacje, testy i dokumentację. Ponadto — wzorem projektu `wherewindsmeet`
   ([`D-11`](docs/DECYZJE.md), [PLAN_TLUMACZENIA_AI.md](docs/PLAN_TLUMACZENIA_AI.md))
-  — **po wyraźnym sygnale właściciela** agenci tworzą tymczasowy przekład
-  `AI-tymczasowe` (`"origin": "ai"`) **wyłącznie** dla interfejsu (UI), opisów
-  technicznych mechanik/statusów oraz kart meta/statystyk (Tożsamości, skille,
-  pasywki, E.G.O, Dary E.G.O, statystyki wrogów, UI/zadania/przedmioty RPG).
+  — agenci tworzą tymczasowy przekład `AI-tymczasowe` (`"origin": "ai"`) dla
+  interfejsu (UI), opisów technicznych mechanik/statusów oraz kart
+  meta/statystyk, a ponadto **wyłącznie w zakresie zatwierdzonym przez
+  właściciela w [`D-13`](docs/DECYZJE.md)** (fala 4: komentatorzy, piosenki,
+  dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O, lore
+  Notatek Dantego, tryb RPG, kwestie Tożsamości do Canto V). **Fabuły
+  (`StoryData/`) — w tym Canto V i dalszych — AI nie tłumaczy nigdy.**
+- **Jedna procedura AI (D-13):** każdy wpis AI powstaje jako zwrotka w
+  `zwrotki/ai/`, zapisana w `zwrotki/REJESTR.json` i wprowadzona przez
+  `tools/rebuild_store.py --write` (importer z wszystkimi bramkami). Żadnych
+  skryptów zapisujących `tlumaczenie/` bezpośrednio — CI
+  (`rebuild_store.py --check`) to wykrywa ([WORKFLOW.md](docs/WORKFLOW.md)).
+- **Zasady nazw (właściciel, [`D-14`](docs/DECYZJE.md)):** (a) tłumaczymy
+  **z koreańskiego**, nie z angielskiego; (b) słowo KR będące zapisem
+  fonetycznym słowa obcego (시테러, 시본, 하모니) zostaje w tej obcej formie
+  (Sea Terror, Seaborn, Harmony); (c) słowo KR użyte znaczeniowo tłumaczymy
+  na polski (명흔 → Piętno Morza Otchłani). Formę ustala kolumna KR, nigdy EN.
 - **Tłumacz zewnętrzny** (wyspecjalizowany) ma bezwzględny priorytet w całym
-  projekcie i jest wyłącznym autorem przekładu całej fabuły, dialogów, kwestii
-  głosowych, tekstów piosenek, dzienników obserwacji, opisów lore w Notatkach
-  Dantego, zdarzeń Anomalii oraz narracji/dialogów RPG. **Agent nigdy nie
+  projekcie i jest wyłącznym autorem przekładu całej fabuły; w pozostałych
+  działach jego przekład zawsze zastępuje tymczasowy przekład AI, a AI idzie
+  za jego terminologią. **Agent nigdy nie
   nadpisuje ani nie „poprawia” przekładu Tłumacza**; zwrotki Tłumacza zawsze
   zastępują wpisy `AI-tymczasowe`, a pakiety generowane dla Tłumacza pomijają
   wpisy `"origin": "ai"`, zostawiając czyste puste pola `PL:`.
-- **Właściciel** podejmuje decyzje ([DECYZJE.md](docs/DECYZJE.md)), daje sygnał
-  do rozpoczęcia fal `AI-tymczasowe`, uruchamia zbieracz u siebie, przekazuje
-  pliki przez Dysk Google i testuje w grze.
+- **Właściciel** podejmuje decyzje ([DECYZJE.md](docs/DECYZJE.md)), w tym o
+  zakresie `AI-tymczasowe` (otwarte: `O-08`), uruchamia zbieracz u siebie,
+  przekazuje pliki przez Dysk Google i testuje w grze.
 
 ## Początek każdej sesji
 
 1. Przeczytaj `README.md`, `ENVIRONMENT.md`, `LESSONS.md`, `docs/CEL.md`,
    `docs/STATUS.md`, `docs/DECYZJE.md`, `docs/WORKFLOW.md`,
    `docs/DATA_POLICY.md`, `docs/FORMAT_LOCALIZE.md` oraz ostatnie wpisy
-   `docs/EXPERIMENT_LOG.md`. Zajrzyj do `docs/PRIOR_ART.md`, zanim zaczniesz
+   `docs/EXPERIMENT_LOG.md`. **Domyślne zadanie na start sesji (właściciel,
+   2026-11-30): przeczytaj dokumentację i zrób audyt poprzedniego PR** — bez
+   sięgania po pliki z Dysku i bez rozpoczynania pracy, o którą nikt nie
+   prosił. Zajrzyj do `docs/PRIOR_ART.md`, zanim zaczniesz
    badać coś, co inni już opisali. **Nie pytaj właściciela o rzeczy
    rozstrzygnięte** w `CEL.md` i `DECYZJE.md`.
 2. Sprawdź bieżącą gałąź, `git status` i otwarty PR z tej gałęzi. Nie nadpisuj
@@ -100,5 +116,8 @@ własnych tłumaczeń** ([FEASIBILITY.md](docs/FEASIBILITY.md)).
 - Nie przesyłaj tekstów gry do zewnętrznych usług poza uzgodnionym kanałem
   (Dysk właściciela). Nie publikuj prywatnych identyfikatorów plików Dysku ani
   ścieżek z nazwą użytkownika w publicznych logach i PR.
-- Nie uruchamiaj automatycznych wydań, dopóki nie powstanie i nie zostanie
-  sprawdzony bezpieczny proces wydawania.
+- **Wydania publiczne** tworzy wyłącznie `.github/workflows/release.yml`
+  (D-17): po każdym scaleniu do `main` albo ręcznie w Actions. Nie twórz
+  wydań ani tagów ręcznie. Przed scaleniem zatwierdź przebudowane `czytanki/`
+  (`tools/build_czytanki.py`) — inaczej przebieg wydania się przerwie. Treść
+  opisu wydania zmieniaj w `docs/release/NOTATKI_WYDANIA.md`.

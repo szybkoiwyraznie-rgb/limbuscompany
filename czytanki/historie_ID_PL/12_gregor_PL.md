@@ -2,78 +2,78 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Południowa Sekcja 6 Stowarzyszenia Liu: historia Gregora — Południowe Stowarzyszenie Liu Sekcja 6
+## Południowa Sekcja 6 Stowarzyszenia Liu: historia Gregora
 
-**Gregor** (*Liu Section 6*): Niesprawiedliwe? A co niby jest takie niesprawiedliwe, kolego? Aż mnie zaciekawiło.
-Dziecko lekko odrzuciło na bok tego, którym dotąd potrząsało za kołnierz, kucnęło przed tym, który to powiedział, i spojrzało mu w oczy.
-**Wincing Ruffian** (*???*): Ugh… Przede wszystkim to dziwne, że z pięści leci ci ogień, nie?
+**Gregor** (*Sekcja 6 Stowarzyszenia Liu*): Niesprawiedliwe? A co niby jest takie niesprawiedliwe, kolego? Aż mnie zaciekawiło.
+Gregor lekko odrzucił na bok tego, którym dotąd potrząsał za kołnierz, kucnął przed tym, który to powiedział, i spojrzał mu w oczy.
+**Obolały łobuz** (*???*): Ugh… Przede wszystkim to dziwne, że z pięści leci ci ogień, nie?
 **Gregor:** W Mieście byle Fikser, na jakiego się nadepnie, nosi broń zamówioną w Warsztacie, a ciebie dziwi coś takiego?
 **Gregor:** Poza tym, jak was tłukłem, to żadnej magii ognia nie używałem. To o co chodzi?
-**Wincing Ruffian:** Jaka tam magia…
+**Obolały łobuz:** Jaka tam magia…
 **Gregor:** Kolego… po prostu jesteś słaby i tyle. To po co zaczepiasz faceta, który sobie spokojnie przechodzi? Hę?
-**Wincing Ruffian:** No właśnie! O to chodzi!
-Dziecko, które właśnie poprawiało okulary, zrobiło minę w rodzaju “hę?”.
-**Wincing Ruffian:** Bo jak to możliwe, żeby taki stary dziad! Rozłożył na łopatki ośmiu młodziaków?!
+**Obolały łobuz:** No właśnie! O to chodzi!
+Gregor, który właśnie poprawiał okulary, zrobił minę w rodzaju “hę?”.
+**Obolały łobuz:** Bo jak to możliwe, żeby taki stary dziad! Rozłożył na łopatki ośmiu młodziaków?!
 **Gregor:** Stary…
-Na czole dziecka pojawiła się cienka zmarszczka, ale zaraz się wygładziła.
-No cóż, przez te wszystkie lata dziecko słyszało takie rzeczy nie raz i nie dwa.
+Na czole Gregora pojawiła się cienka zmarszczka, ale zaraz się wygładziła.
+No cóż, przez te wszystkie lata Gregor słyszał takie rzeczy nie raz i nie dwa.
 **Gregor:** Doświadczony… Jest takie ładne słowo: doświadczony, młodzieńcze. Co?
-**Wincing Ruffian:** I-i do tego taki kurdupel!
+**Obolały łobuz:** I-i do tego taki kurdupel!
 **Gregor:** Kurdupel…
-**Wincing Ruffian:** I w ogóle o siebie nie dba!
+**Obolały łobuz:** I w ogóle o siebie nie dba!
 **Gregor:** Nie… No bez przesady…
-**Wincing Ruffian:** Jaka tam przesada?! Nieogolony, włosy związane byle jak! Ty-
+**Obolały łobuz:** Jaka tam przesada?! Nieogolony, włosy związane byle jak! Ty-
 Łup.
-Pięść, którą dziecko wymierzyło w leżącego, buchnęła płomieniem, a włosy zaczęły trzeszczeć w ogniu.
-Dziecko wyjęło z kieszeni nieco pogniecionego papierosa, wsunęło go do ust i przytknęło końcówkę do pięści.
+Pięść, którą Gregor wymierzył w leżącego, buchnęła płomieniem, a włosy zaczęły trzeszczeć w ogniu.
+Gregor wyjął z kieszeni nieco pogniecionego papierosa, wsunął go do ust i przytknął końcówkę do pięści.
 **Gregor:** No… przynajmniej nie trzeba szukać zapalniczki.
 
-## Zastępca kierownika pierwszej klasy G Corp.: historia Gregora — Korp. G Pierwszy Porucznik
+## Zastępca kierownika pierwszej klasy G Corp.: historia Gregora
 
-Dziecko po prostu uderzało.
-Może rąbało.
-A może wbijało.
+Gregor po prostu uderzał.
+Może rąbał.
+A może wbijał.
 Na jego piersi, jakby w uznaniu dotychczasowych trudów, widniała już odznaka o stopień wyższa.
-Ale jasne, śmiałe niegdyś oczy dziecka zdawały się zapaść gdzieś głęboko pod ziemię. Nie było w nich żadnej barwy.
+Ale jasne, śmiałe niegdyś oczy Gregora zdawały się zapaść gdzieś głęboko pod ziemię. Nie było w nich żadnej barwy.
 Czy ta wojna miała jakiś sens?
-Splątane spory Skrzydeł o wpływy? Pewnie i to, ale czy liczyły się w nich interesy wszystkich tych dzieci, które poszły do tej bitwy?
+Splątane spory Skrzydeł o wpływy? Pewnie i to, ale czy liczyły się w nich interesy wszystkich tych ludzi, którzy poszli do tej bitwy?
 Chciałoby się wierzyć, że tak.
-Bo to dziecko z twarzą, która niczego już nie pragnie, raz po raz przebija serca wrogów.
-Jeszcze niedawno salutowało komuś z niewinną twarzą, a ta krótka chwila zapisała mu się w pamięci jako czas wcale nie krótki.
+Bo on z twarzą, która niczego już nie pragnie, raz po raz przebija serca wrogów.
+Jeszcze niedawno salutował komuś z niewinną twarzą, a ta krótka chwila zapisała mu się w pamięci jako czas wcale nie krótki.
 A tak wytarte serce…
 …chyba w końcu doszło do odpowiedzi, że słusznie jest zabijać i dławić w sobie uczucia.
 Dobrze.
 Jeśli to dla twojego dobra,
 to i to jest na swój sposób słuszne.
 
-## Pomoc kuchenna R.P.M.: historia Gregora — R. B. O. P. Sous-chef
+## Pomoc kuchenna R.P.M.: historia Gregora
 
-**Daft Thug** (*???*): Haa, ha… Mam cię! Ty gnoju! Dawaj wszystko, co masz!
-Dziecko zostało zapędzone w ślepy zaułek. Naprzeciw stał ktoś, kto je ścigał.
-Poprawił chwyt na długim mieczu, trzymanym oburącz, i powoli wyrównywał oddech. Wyglądał, jakby lada chwila miał rozpłatać dziecko na dwoje.
-**Daft Thug:** Nie… nie masz już dokąd uciec. Ha, nie męcz mnie na darmo, tylko…
+**Ciamajdowaty zbir** (*???*): Haa, ha… Mam cię! Ty gnoju! Dawaj wszystko, co masz!
+Gregor został zapędzony w ślepy zaułek. Naprzeciw stał ktoś, kto go ścigał.
+Poprawił chwyt na długim mieczu, trzymanym oburącz, i powoli wyrównywał oddech. Wyglądał, jakby lada chwila miał rozpłatać Gregora na dwoje.
+**Ciamajdowaty zbir:** Nie… nie masz już dokąd uciec. Ha, nie męcz mnie na darmo, tylko…
 …mówił coś tam ścigający, kiedy…
-**Daft Thug:** Ej! Gdzie…
-…dziecko z łoskotem zniknęło gdzieś na prawo.
-Ktoś, kto wyglądał na członka jakiegoś Syndykatu z Zaułków, rzuca przekleństwa i powoli rusza w głąb uliczki, tam, gdzie przed chwilą było dziecko.
-Żelazne drzwi oblepione czerwoną rdzą. Dziecko na pewno się tu schowało.
-**Daft Thug:** Cholera… Myślałeś, że w ciasnym pomieszczeniu długi miecz na nic się nie zda?
+**Ciamajdowaty zbir:** Ej! Gdzie…
+…Gregor z łoskotem zniknął gdzieś na prawo.
+Ktoś, kto wyglądał na członka jakiegoś Syndykatu z Zaułków, rzuca przekleństwa i powoli rusza w głąb uliczki, tam, gdzie przed chwilą był Gregor.
+Żelazne drzwi oblepione czerwoną rdzą. Gregor na pewno się tu schował.
+**Ciamajdowaty zbir:** Cholera… Myślałeś, że w ciasnym pomieszczeniu długi miecz na nic się nie zda?
 Zachichotał, wsunął miecz za pas i wyjął drugi, krótszy.
-**Daft Thug:** Głupek. Noszę dwa miecze nie bez powodu… Khe, khe.
+**Ciamajdowaty zbir:** Głupek. Noszę dwa miecze nie bez powodu… Khe, khe.
 Z paskudnym śmieszkiem członek Syndykatu wchodzi za drzwi.
 Nie wiedział jednak, że to właśnie jest pułapka.
-**Gregor** (*District 23 Backstreets*): Mam… cię.
-**Daft Thug:** Ach?!
-Przecież przed chwilą, kiedy się rozglądał, dziecka nie było, a tu nagle wyrasta mu za plecami.
+**Gregor** (*Zaułki Dystryktu 23*): Mam… cię.
+**Ciamajdowaty zbir:** Ach?!
+Przecież przed chwilą, kiedy się rozglądał, Gregora nie było, a tu nagle wyrasta mu za plecami.
 Nie mógł w to uwierzyć.
-**Daft Thug:** J-jak…
+**Ciamajdowaty zbir:** J-jak…
 **Gregor:** Długi miecz czy krótki, nic mnie to nie obchodzi… Jeszcze żaden materiał, który sam wlazł do mojej ‘pracowni’, nie wyrwał mi się z rąk.
-**Daft Thug:** M-materiał…?
+**Ciamajdowaty zbir:** M-materiał…?
 **Gregor:** No, ty… dałeś się złapać na haczyk. Świeżynka prosto od producenta.
 Dopiero wtedy ponury prześladowca zrozumiał.
 Że miejsce, do którego wpadł w pościgu… to magazyn lokalu w Zaułkach Smaku.
 **Gregor:** No i po co zaczepiasz kogoś, kto sobie spokojnie idzie… Człowiek o niczym nie myśli, a i tak zaczyna sprawdzać, czy świeży z ciebie towar.
-**Daft Thug:** T-to tutaj… to ten… Ryōshū i jej pasz…
+**Ciamajdowaty zbir:** T-to tutaj… to ten… Ryōshū i jej pasz…
 **Gregor:** Uff… Tak. R.P.M. Choć nazwa lokalu mi się nie podoba.
 Prześladowca… albo rabuś. Tak czy inaczej, zdegradowany już do roli żałosnej ofiary, wymamrotał to drżącym ze strachu głosem.
 Nawet on, świeżo upieczony członek Syndykatu, który jeszcze słabo znał okolicę, słyszał co nieco o lokalach rozsianych po zaułkach Dystryktu 23, w których robi się paszteciki z ludzkiego mięsa.
@@ -82,291 +82,291 @@ Nawet on, świeżo upieczony członek Syndykatu, który jeszcze słabo znał oko
 **Gregor:** Wiem, że doszedłem późno i dlatego zbieram po łbie i obelgi, ucząc się gotować… Haa, wszystko zniosę, ale tego jej talentu do nazw za nic nie pojmę.
 **Gregor:** Ej, ty też tak uważasz, nie? Od zbioru materiału przez krojenie po obróbkę wszystko robię ja, to chyba mogłaby chociaż poprawić nazwę lokalu?
 Stuk, stuk tępą stroną starego chińskiego tasaka.
-Postukując nim w ramię spiętej ofiary, dziecko wylewa swoje żale.
-**Daft Thug:** O-oczywiście! Pana zdanie powinno się liczyć!
+Postukując nim w ramię spiętej ofiary, Gregor wylewa swoje żale.
+**Ciamajdowaty zbir:** O-oczywiście! Pana zdanie powinno się liczyć!
 **Gregor:** Oj, przestań. Przed chwilą było “ty gnoju” i tak dalej… a tu nagle “pan”, aż mnie ciarki przechodzą.
-**Daft Thug:** P-przepraszam!
+**Ciamajdowaty zbir:** P-przepraszam!
 **Gregor:** …Nie przepraszaj. I tak cię nie wypuszczę.
-**Daft Thug:** P-proszę pana! Skoro jest pan taki świetny, to powinien pan sprzątnąć tę, co tam na górze firmuje wszystko swoim imieniem, i zająć jej miejsce! J-ja pomogę…
+**Ciamajdowaty zbir:** P-proszę pana! Skoro jest pan taki świetny, to powinien pan sprzątnąć tę, co tam na górze firmuje wszystko swoim imieniem, i zająć jej miejsce! J-ja pomogę…
 **Gregor:** Ho, ho… To niezły pomysł, co?
-**Daft Thug:** Naprawdę? To jeśli tylko mnie pan… spokojnie wypuści…!
+**Ciamajdowaty zbir:** Naprawdę? To jeśli tylko mnie pan… spokojnie wypuści…!
 **Gregor:** Ech, ale hałasujesz.
 Na tym rozmowa się skończyła, a w pomieszczeniu słychać było już tylko krojenie i siekanie.
 **Gregor:** No… dzięki, że tak dobrze o mnie myślisz, kolego. Ale i tak nie umiem jeszcze robić pasztecików, że palce lizać, jak szefowa kuchni Ryōshū.
-Pracując rękami przy mlaszczącej masie, dziecko mamrocze dalej.
+Pracując rękami przy mlaszczącej masie, Gregor mamrocze dalej.
 Choć nikt go już nie słucha.
 **Gregor:** Ciągle mnie wkurza i co chwila grozi, że mnie wyleje, aż mnie szlag trafia… ale jako nauczycielka gotowania nie jest zła… więc na razie trzeba jej słuchać. Na razie.
 **Gregor:** Więc nie miej mi za złe, kolego. Gdybyś był wziętym kucharzem, może bym się zastanowił. Hm.
-Co zamierza zrobić, kiedy to “na razie” minie? Ciekawe, co dziecko ma w głowie, ale…
+Co zamierza zrobić, kiedy to “na razie” minie? Ciekawe, co Gregor ma w głowie, ale…
 Cóż, to chyba nie dość spokojna chwila, żeby się nad tym zastanawiać. Prawda?
 
-## Fikser Warsztatu Różanego Klucza: historia Gregora — Warsztat Różanego Klucza Fikser
+## Fikser Warsztatu Różany Klucz: historia Gregora
 
 **???:** Khagh!
-Sounds of a chainsaw rumbling and roaring.
-**???:** Ugh...
-Sounds of a person's limbs being cut, hurried footsteps making an escape, and another pair of feet following them.
-This is how the child's outdoor work always looks. He takes care of wet jobs for his office, and goes on to handle the next one.
-**Gregor** (*Rosespanner Workshop*): Bah... Why is this thing so sluggish now?
-**???:** H—Help-
-**Gregor:** Oh, there we go.
-...Doesn't look like a scene too pleasing to keep watching, right?
-**Kind Employee** (*Rosespanner Workshop*): Here, mister~ A coffee for you.
-**Gregor:** Well, I'll be... Thanks a bunch!
-Once he returns to the office after a hard day at work, the child always does the same thing in the same spot.
-Holding a cup of cheap instant coffee in one hand, he smokes cigarettes until his fatigue yields and goes away.
-**Gregor:** No creamer, huh? You really care...
-**Kind Employee:** I've been making coffee for you for months now, how can I forget what you don't want?
-Chatting up, the employee who brought the coffee to the child lit their own cigarette.
-**Kind Employee:** Done with today's work?
-**Gregor:** No... Leeet's see.
-**Gregor:** I got two jobs done at once earlier today, so... There'll be some rest for me if I handle one early in the morning and one at daybreak.
-**Kind Employee:** Oh my... Are you sure you don't need to take it easy?
-**Gregor:** Eh... I gotta work hard to earn a lot. There's a fella who works overtime everyday, too, no?
-**Kind Employee:** At least he mostly does paperwork...
-'Fwhuu', the child exhales cigarette smoke, making a bitter smile.
-As the employee said, the child was aware that fatigue was wearing his body down with each passing day. He's human, after all.
-But, the child has a dream.
-**Gregor:** If I'm gonna make a machine that Tres will approve... it'll cost a fortune.
-**Kind Employee:** You're still at it, mister?
-**Gregor:** 'Course I am, bud~ Can't stay in this vicious workshop 'til I die, now can I.
-**Gregor:** Gotta make my own workshop product and stand on my own. Isn't that right?
-The child shook his arm with the coffee a little.
-Sometimes, it's a chainsaw. Sometimes a dagger, and other times, a flamethrower. That arm was 'his own machine' the child has been preparing.
-Though the child has been working himself to the bones as he didn't have the funds to apply for an approval or mass-produce the arm, he felt he was still fortunate.
-If even the gear he's been tinkering with all by himself required an approval, he'd have had to forfeit his dream.
-**Kind Employee:** ...Alright. Stay safe out there. You know you're the one that keeps our office running, right, mister?
-The child would only snuff out his cigarette with a snicker.
-He had no need to answer. Whether it was true or not, it didn't change the fact that it was time for him to get busy.
+Terkot rozpędzającej się piły łańcuchowej.
+**???:** Ugh…
+Odgłos odcinanych rąk i nóg, tupot uciekających stóp i drugi tupot, który je ściga.
+Praca Gregora w terenie zawsze tak wygląda. Bierze na siebie najcięższą robotę biura i zaraz rusza w kolejne miejsce. I tak w kółko.
+**Gregor** (*Warsztat Różany Klucz*): Ech… czemu to tak opornie chodzi?
+**???:** R-ratun-
+**Gregor:** O, poszło.
+…Chyba nie jest to widok, na który przyjemnie się patrzy, prawda?
+**Życzliwy pracownik** (*Warsztat Różany Klucz*): Wujku~ Proszę, kawa.
+**Gregor:** O, o… Dziękówa!
+Kiedy po robocie wraca do biura, Gregor zawsze robi to samo w tym samym miejscu.
+W jednej ręce tania kawa trzy w jednym, w drugiej papieros, którym się zaciąga, dopóki na siłę nie przegoni zmęczenia.
+**Gregor:** Bez śmietanki? No, dzięki…
+**Życzliwy pracownik:** Od miesięcy robię wujkowi kawę, to jak tu zapomnieć?
+Osoba, która przyniosła Gregorowi kawę, rzuciła jeszcze jakiś żart i odpaliła własnego papierosa.
+**Życzliwy pracownik:** Na dziś już koniec?
+**Gregor:** Nie… zaraz, niech no po-li-czę.
+**Gregor:** Wcześniej skończyłem dwie roboty za jednym zamachem… to jeszcze raz nad ranem, raz o świcie i będzie można trochę odpocząć.
+**Życzliwy pracownik:** Ojejku… A nie lepiej by tak po troszeczku, co?
+**Gregor:** Daj spokój… Jak się haruje, to się zarabia. Jest przecież taki jeden, co codziennie siedzi po godzinach, nie?
+**Życzliwy pracownik:** No ale on to głównie przy biurku…
+Pfuu. Gregor wypuszcza dym i uśmiecha się gorzko.
+Tak jak mówiono, Gregor jest w końcu tylko człowiekiem i sam wiedział, że z każdym dniem coraz bardziej zżera go zmęczenie.
+Ale Gregor ma marzenie.
+**Gregor:** Żeby zbudować maszynę, którą zatwierdzi Tres… trzeba kupy forsy.
+**Życzliwy pracownik:** Wujek dalej nie odpuścił?
+**Gregor:** A czemu miałbym odpuszczać~ Nie będę przecież siedział w tym warsztacie wyzyskiwaczy, aż umrę ze starości.
+**Gregor:** Trzeba szybko zrobić własny warsztatowy wyrób i iść na swoje. Nie?
+Mówiąc to, Gregor pomachał ręką, w której trzymał kawę.
+Ręka, z której raz wysuwa się piła łańcuchowa, raz sztylet, a raz bucha ogień. To była “jego własna maszyna”, nad którą Gregor głowił się w pocie czoła.
+Nie miał pieniędzy ani na zatwierdzenie w Stowarzyszeniu Tres, ani na produkcję seryjną, więc harował jak wół, ale mimo wszystko czuł, że i tak ma szczęście.
+Bo gdyby nawet maszyny dłubane w pojedynkę wymagały zatwierdzenia, musiałby bez gadania porzucić marzenie.
+**Życzliwy pracownik:** …No dobrze. W każdym razie niech wujek na siebie uważa. Wie wujek, że bez wujka nasze biuro by się nie kręciło?
+Gregor tylko zachichotał i zgasił papierosa.
+Nie musiał odpowiadać. Czy to prawda, czy nie, i tak nic nie zmieni faktu, że teraz musi się zbierać do roboty.
 
-## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora — Południowe Stowarzyszenie Zwei Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora
 
-**Gregor** (*Zwei Section 4*): Okay– client fella, why don't we take a quick smoke break right here?
-**Troubled VIP** (*???*): What? Another one?
-**Gregor:** Come on, we won't have another chance for a smoke break after this point. You'll thank me later, trust me.
-**Troubled VIP:** Hmm...
-**Gregor:** And uh, if I could borrow a light...
-The child casually reached out to the client, speaking jovially.
-They could almost be mistaken for two old pals from a distance.
-There are many ways in which the Zwei Association conducts their protection contracts, but proximity protection is the most commonly requested one among them.
-Staying in close proximity to the client, controlling variables in unanticipated circumstances around them.
-The child had been exclusively taking these contracts for quite some time.
-**Intense Bodyguard** (*???*): Stop right there. Maintain your distance from the VIP.
-**Gregor:** Aw, big guy… What are you so anxious about? This isn't your first day at work, is it?
-**Intense Bodyguard:** I don't know how the Zwei work, but this is not how we do things at our office.
-**Gregor:** Sheesh... If you're going to act that obvious about it, might as well make our client hold a sign that says "I know you're there! Try and get me!"
-The child sighed, puffing a heavy plume of smoke, and continued.
-**Gregor:** The best case scenario is where we DON'T have a 'situation'. It's the best of both worlds, right? No fuss, no muss and we still get paid. Free money.
-**Troubled VIP:** Um... I'm standing right here, you know.
-**Gregor:** Huh? Oh, right. My bad, my bad. Ha ha.
-The client was beginning to seem rather worried.
-**Troubled VIP:** I didn't feel safe enough with a Fixer from an office, so I paid a fortune to hire a bodyguard from the Zwei Association's Section 4...
-**Troubled VIP:** But I didn't expect them to send some old guy who doesn't understand the concept of personal space...
-**Gregor:** Some old guy? Come on...
-**Troubled VIP:** I thought the Zwei Association Fixers were of a more intense nature, adamantly abiding by their procedures and principles.
-**Gregor:** Huh? We are? Well... The coat does make me look a bit stuffy, don't it now?
-**Troubled VIP:** That's not what I...
-**Gregor:** Well, why does it matter how I look? It's all good as long as I do my job, right? Just...
-**Gregor:** ...like this.
-The child suddenly raised his leg and kicked the other bodyguard to the ground.
-**Troubled VIP:** Wha?!
-**Gregor:** Hey! Easy there, client fella. I'm not stabbing you in the back. I'm...
-Before he finished his sentence, numerous blades struck the spot where the bodyguard stood mere moments ago.
-**Gregor:** ...saving the big guy's life. You can thank me later!
-The child nonchalantly threw off his overcoat and stood between the client and the assailants.
-At the exact spot where an assailant's blade was striking.
-**Gregor:** Hyup!
-Underneath the overcoat was the "stuffy" navy-hued coat signifying his membership at the Zwei Association...
-And underneath his glove was his steel prosthetic arm.
-**Gregor:** Boy, there's a lot of 'em.
-Sparks flew from the Zweihänder that stopped the blade, glimmering brighter than the embers of the child's cigarette. The assailant had swung the blade with such might that, had it struck, it could have more than bisected the client.
-But the child easily held his ground.
-With his left hand, the child flicked the ashes off his cigarette, as though one hand was more than enough to withstand the strength behind the blade.
-And he remarks.
-**Gregor:** Hey... client fella? I can take care of this before my cig burns out. So just hang back and relax, okay?
-**Gregor:** Zwei is your shield, after all.
+**Gregor** (*Sekcja 4 Stowarzyszenia Zwei*): No~ kliencie, tu sobie zapalimy jednego i idziemy dalej.
+**Zakłopotany VIP** (*???*): Co? Znowu?
+**Gregor:** Ojej, jak tu przejdziemy, to długo nie będzie gdzie zapalić, mówię ci. Jeszcze mi potem podziękujesz.
+**Zakłopotany VIP:** Hm…
+**Gregor:** I tego… ogień by się znalazł…
+Gregor ze śmiechem w głosie wyciągnął jakby od niechcenia palce w stronę klienta.
+Z daleka można by bez trudu wziąć ich za starych kumpli.
+Zwei chroni klientów na wiele sposobów, ale jeśli wskazać najpowszechniejszy, to będzie nim pewnie ochrona osobista.
+Z najbliższej odległości panować nad nagłymi sytuacjami, które wyskakują znienacka.
+Gregor od dawna zajmował się wyłącznie ochroną osobistą.
+**Poważny ochroniarz** (*???*): Dość. Zbyt bliski kontakt z VIP-em.
+**Gregor:** Ojej… Wielkoludzie, czemu taki sztywny? Pierwszy raz w tej robocie?
+**Poważny ochroniarz:** Nie wiem, jak pracuje Zwei, ale nasze biuro nie toleruje takiego zachowania.
+**Gregor:** No wiesz… Jak tak wszystko robisz na pokaz, to jakby klient chodził i rozpowiadał: “Wiem, że napadniecie, wszystko gotowe, no dalej!”
+Gregor wypuścił gęsty dym i ciągnął dalej z westchnieniem w głosie.
+**Gregor:** Najlepiej, żeby żadna “sytuacja” w ogóle się nie wydarzyła. Siły się nie traci, a kasa leci. Fajnie, nie? Co?
+**Zakłopotany VIP:** Eee… Nie wypada chyba mówić tak przy zleceniodawcy?
+**Gregor:** Hę? A, przepraszam, przepraszam. Ha, ha.
+W oczach tej osoby, którą nazywano klientem, czaił się niepokój.
+**Zakłopotany VIP:** Sam Fikser z biura nie dawał mi spokoju, więc za ciężkie pieniądze doszedł jeszcze ktoś z Sekcji 4 Stowarzyszenia Zwei…
+**Zakłopotany VIP:** A tu przysyłają takiego namolnego wujaszka…
+**Gregor:** Zaraz “wujaszka”, ostro…
+**Zakłopotany VIP:** Zdawało mi się, że w Stowarzyszeniu Zwei są ludzie bardziej nieugięci, twardo trzymający się zasad.
+**Gregor:** Hę? Tak? No w sumie… ten płaszcz wygląda trochę sztywno. Nie?
+**Zakłopotany VIP:** Nie o to…
+**Gregor:** E tam, co za różnica, jak to wygląda z zewnątrz, byle robota była dobrze zrobiona? No więc…
+**Gregor:** Na przykład tak.
+Gregor nagle uniósł nogę i jednym pchnięciem stopy przewrócił ochroniarza z drugiego biura.
+**Zakłopotany VIP:** Ojej?!
+**Gregor:** Ach! Tylko bez nieporozumień, kliencie. To żadna zdrada…
+Chwilę później w miejsce, gdzie stał ochroniarz, wbiło się mnóstwo ostrzy.
+**Gregor:** Tylko ratunek. Wielkoludzie, mógłbyś okazać trochę wdzięczności~
+Rzucając żarcikami, Gregor zrzucił wierzchnie okrycie i stanął przed klientem.
+Bo właśnie w to miejsce spadało ostrze napastnika.
+**Gregor:** Hop!
+Pod zrzuconym okryciem ukazał się ten sam granatowy płaszcz Zwei, który podobno wyglądał tak sztywno.
+A spod rękawicy wyłoniła się stalowa proteza ręki.
+**Gregor:** Ojej, ale ich naciągnęli…
+Z Zweihändera, który zatrzymał ostrze, posypały się iskry jaśniejsze niż żar na końcu papierosa Gregora. Gdyby taki cios spadł na człowieka, przeciąłby go na pół i jeszcze by zostało.
+Ale Gregor przyjmuje go bez trudu.
+Jakby jedna ręka w zupełności wystarczała, by wytrzymać, Gregor wziął lewą ręką palonego papierosa i strząsnął popiół.
+I mówi tak:
+**Gregor:** No… kliencie? Skończę, zanim dopalę tego papierosa, więc spokojnie postój sobie z tyłu.
+**Gregor:** Bo Zwei jest twoją tarczą.
 
-## Pierwszy oficer Piratów Podwójnego Haka: historia Gregora — Piraci Podwójnego Haka Pierwsza Oficer
+## Zastępca kapitana Piratów Dwóch Haków: historia Gregora
 
-**Gregor** (*Twinhook Pirates First Mate*): Oh, man...
-Air sighed out of the sofa as the child rested on its cushion. He lifted his legs and placed his leather boot-wearing-feet on the desk.
-As soon as he sat down, everyone around him began busily going through the contents of their pockets...
-**Gregor:** Hm? Ooh, that one looks good. I'll try that cig today.
-**Nervous Pirate** (*Twinhook Pirates*): Yessir!
-**Gregor:** Gotta light, anyone~?
-**Perceptive Pirate** (*Twinhook Pirates*): Here it is, sir!
-One of the nearest sailors quickly ran up to the child with a lighter.
-The child motioned with his chin as though he'd grown accustomed to this royal treatment and let his underling light his cigarette. He breathed in a lungful of smoke.
-**Gregor:** Hoo... This ain't so bad. Which port didya snag this from?
-**Nervous Pirate:** We found it from one of our 'guests'. If you wish, sir, we could...
-**Gregor:** Nah, don't worry about it. Don't want them to get a heart attack and bite it or anything. This cig'll get old soon anyway.
-**Nervous Pirate:** Understood, sir.
-**Gregor:** Well, anyways...
-The child flicked the ashes on one of the pirates' hands, who'd been standing there with open palms like a human ashtray. He took a sweeping look at his crew, drawing another heavy hit from the cigarette.
-**Gregor:** Right, time for a morning assembly. How are our side jobs doing? Let's hear some reports. Starting from you. Yeah, you there. To my left.
-**Nervous Pirate:** Yes sir! We of the Mermaid Perfume department have captured ourselves a new species of Mermaids, and...
-As soon as the child gives his order, the crew begins listing the state of their respective departments.
-Sales figures from various products such as Mermaid perfume, ice cream, et cetra... Different numbers and statistics went in one ear and out the other.
-**Gregor:** ... Hm, well. Okay.
-**Gregor:** So it's all shit, then. Am I wrong?
-**Pirates** (*Twinhook Pirates*): ......
-**Gregor:** What's wrong? Cat got your tongues? C'mon, I'm not trying to blame anyone here~
-**Gregor:** None of them's our main moneymaker anyway... So let's get to our actual business.
-**Gregor:** ... How are our 'guests' doing?
-**Handy Pirate** (*Twinhook Pirates*): We currently have a total of 6 guests in our lodgings, including the one we snagged recently.
-**Gregor:** And how many customers do we have, looking to get our 'guests' back?
-**Handy Pirate:** We currently have two in active negotiation, sir. They say that one of them's pretty loaded, and came from one of the Nests...
-**Gregor:** Whoo. Nice~
-**Handy Pirate:** Oh, and, and one thing of note for one of our guests, sir.
-**Handy Pirate:** We managed to snag somebody sent from... some company. Apparently, a Team Leader of sorts. Maybe we can really milk this one dry, sir.
-**Gregor:** Oho, a Team Leader, eh? Now that's a catch.
-**Handy Pirate:** Seemed a bit... green for a Team Leader, but I don't believe that to be of much concern, first mate. Sir.
-**Gregor:** Aw. Yeah, you did good work~
-**Gregor:** Sorry about all the trouble, guys~ Having to listen to a lowly first mate in the Captain's absence... Sucks, don't it?
-**Pirates:** Not at all, sir!
-**Gregor:** Naw, I understand~ Sigh. Hook, that bastard... Used to be a lot more reliable when we sailed the high seas... But as soon as we're docked, poof! Gone, off to drown in that fairy wine or whatever.
-The child grumbles in a half-joking, half-serious manner, but none of the crew laughed nor moved. They stood stiff and still like new recruits.
-They were awfully rigid for pirates, but...
-They had a good reason to be.
-And that... was why this man of such casual, seemingly laid-back disposition was the first mate of the pirates.
-**Gregor:** Look here, now!
-**???:** Aaahhh!!
-**Gregor:** Oh~ Don't freak out, now. Thrash about a little too much, and I just might slip and take your whole noggin clean off. If something so unfortunate were to happen... well, don't blame me, 'kay?
-**???:** ... Gulp.
-**Gregor:** Now, lookee here~ My future guest~
-**Gregor:** This here is called a pistol. With a little POW!... you can get a new hole to breathe out of. Why don't you say hello to my little friend? You know, taxes make it one expensive friend to keep.
-**Gregor:** Ooh, don't you nod your little head too hard. I messed with the trigger mechanism... and now it's really a hair-trigger.
-**Gregor:** So I'd like you to answer with a blink~ Not that you've got much to say.
-**Gregor:** From now on, you'll be our 'guest'. You've got rich friends, rich family, hmm?
-**???:** ……
-**Gregor:** Yeah, just like that. Just blink. Chill with us here until your friends get here with the ransom, 'kay? Play nice, and I won't kill ya. Ain't that nice?
-**Gregor:** Not gonna blink? Eyes too dry? Want some eye drops? Still got some fight in ya, is that it?
-**???:** N-no! Not at...
-**Nervous Pirate:** ... Gulp.
-With him doing this to every new guest in front of the whole crew, how could they not be afraid?
-Maybe this 'Captain Hook' knew this child's talents. Maybe that's why the child was left to take charge in the Captain's absence.
-Captain Hook didn't seem to mind how annoyed the child was, though. Probably didn't even care to find out.
+**Gregor** (*Zastępca kapitana Piratów Dwóch Haków*): Ojojoj…
+Kanapa zapadła się głęboko, a obcasy grubych skórzanych butów stuknęły o blat stołu.
+Zaraz potem wokół zaczęło się gorączkowe szeleszczenie i przetrząsanie kieszeni…
+**Gregor:** Hm? O, niech będzie. Dziś zapalę tego.
+**Spięty pirat** (*Piraci Dwóch Haków*): Tak jest!
+**Gregor:** A ogień~?
+**Bystry pirat** (*Piraci Dwóch Haków*): Proszę bardzo!
+Jeden z marynarzy stojących obok w pośpiechu pstryknął zapalniczką i podsunął mu ją.
+Gregor, jakby był do tego aż nazbyt przyzwyczajony, kiwnął brodą, przytknął papierosa do płomienia i z lubością się zaciągnął.
+**Gregor:** Puuh… Niezły, co? Z jakiego portu?
+**Spięty pirat:** Miał go przy sobie ten, którego niedawno przywieźliśmy jako ‘gościa’. Jeśli pan sobie życzy, to od niego…
+**Gregor:** E, daj spokój, daj spokój. Jeszcze się chłop wystraszy i wyzionie ducha. I tak mi się zaraz znudzi~
+**Spięty pirat:** Tak jest…
+**Gregor:** Ale, ale…
+Strzepnął dwa razy popiół na dłoń marynarza, który nadstawiał ją jako popielniczkę, znów wziął papierosa w usta i powiódł wzrokiem po marynarzach ustawionych przed nim w szeregu.
+**Gregor:** No, czas na poranną odprawę. Zaczynamy od tych po lewej. Melduj, jak tam nasze boczne interesy.
+**Spięty pirat:** A, tak jest! My od perfum z syren złapaliśmy ostatnio nową syrenę i…
+Na jego polecenie marynarze po kolei recytują, co słychać w ich działkach.
+Utarg z perfum z syren, lodów i różnych innych drobiazgów chaotycznie wpadał mu jednym uchem i wypadał drugim.
+**Gregor:** … Hm, no. Niech będzie.
+**Gregor:** Czyli w sumie wszystko kiepsko. Mam rację?
+**Zbiry** (*Piraci Dwóch Haków*): …
+**Gregor:** Co, języki połknęliście? Czemu nikt nic nie mówi? Ja nikogo nie obwiniam~
+**Gregor:** I tak myślałem, że na żadnym z nich się nie zarobi… Nasz główny interes to przecież co innego, nie?
+**Gregor:** … Co z naszymi ‘gośćmi’?
+**Obrotny pirat** (*Piraci Dwóch Haków*): Licząc z tym nowo przyjętym, siedzi u nas w sumie sześciu.
+**Gregor:** A klienci, którzy się o nich dopytują?
+**Obrotny pirat:** Podobno dwóch prowadzi rozmowy. Jeden z nich jest z Gniazda i podobno ma gruby portfel…
+**Gregor:** Fiuu, nieźle~
+**Obrotny pirat:** A, i jeszcze jedna rzecz godna uwagi…
+**Obrotny pirat:** Przywieźliśmy kierownika zespołu, chyba wysłanego przez jakąś… firmę. Pewnie zaraz ktoś przyjdzie z gigantycznym okupem, nie?
+**Gregor:** Oho… Kierownik zespołu. Słono będzie kosztował.
+**Obrotny pirat:** Jak na kierownika zespołu wyglądał trochę na rozkojarzonego… Ale to nie sprawa, którą musiałby się pan przejmować, panie zastępco kapitana.
+**Gregor:** Ech, dobra~ Dobra robota~
+**Gregor:** Wy też się nieźle namęczycie~ Kapitan się obija, więc rządzi wami jakiś zastępca niskiej rangi. Co nie?
+**Zbiry:** Skądże!
+**Gregor:** Jak to skądże~ Ech, ten żałosny Hook. Kiedy razem walczyliśmy na pokładzie, dało się na nim jakoś polegać, ale ledwie zacumujemy, to tylko chodzi pić tę nalewkę z wróżek czy jak jej tam…
+Gregor żartuje sobie leniwym głosem, ale marynarze stoją bez ruchu jak żołnierze w karbach dyscypliny.
+Jak na takich, co nazywają się piratami, ta sztywna atmosfera jakoś do nich nie pasuje, ale…
+Prawdę mówiąc, mieli ku temu powód.
+I to był też… powód, dla którego zastępcą kapitana był ktoś tak cwanie wyluzowany.
+**Gregor:** No! Patrz no tutaj.
+**???:** Iiiiich!!
+**Gregor:** Oj~ Tylko się za bardzo nie bój. Jak ze strachu zaczniesz się trząść i się źle ruszysz, to będziesz miał w karku dziurę na przewiew. Nie zwalaj wtedy winy na mnie, dobra?
+**???:** … Glup.
+**Gregor:** No, patrz uważnie~ Przyszły gościu~
+**Gregor:** To jest tak zwany pistolet. Bum! I masz w ciele dziurę na przewiew. Straszny z niego kolega. Przywitasz się? Wiesz, że takie kulki są drogie przez te cholerne podatki?
+**Gregor:** A, a, tylko za mocno nie kiwaj głową. Majstrowałem trochę przy spuście, więc wystarczy podmuch wiatru i bum!
+**Gregor:** Więc odpowiadaj samym mruganiem~ Choć wyboru odpowiedzi to ty i tak raczej nie masz.
+**Gregor:** Od teraz będziesz naszym ‘gościem’. Twoi przyjaciele albo rodzina mają pewnie kupę kasy. Zgadza się?
+**???:** …
+**Gregor:** Grzeczny. Właśnie tak, mrugnij. Dopóki twoi kumple nie przyjdą z okupem, pomieszkasz sobie z nami. To wtedy nie umrzesz. Fajnie, nie?
+**Gregor:** Oho, oczy ci wyschły? Czemu nie mrugasz? Jeszcze ci się chce stawiać?
+**???:** N-nie! Nie…
+**Spięty pirat:** … Glup.
+… Marynarze za każdym razem patrzyli, jak tak traktuje każdego przywiezionego gościa, więc nie mogli się go nie bać.
+Może kapitan, którego zwą Hookiem, wiedział o tym i dlatego zostawił wszystko na jego głowie.
+A czy Gregora to męczy, czy nie, kapitana pewnie niespecjalnie obchodziło.
 
-## Kapitan Klanu Kurokumo: historia Gregora — Klan Kurokumo Kapitan
+## Wicedowódca Klanu Kurokumo: historia Gregora
 
-**Gregor** (*Kurokumo Clan Captain*): Y'know what's cool about alcohol? It makes people honest.
-**Gregor:** It kills your liver, makes you sloppy... lotsa downsides, sure. But I gotta say, it's got its uses.
-**Gregor:** If you're a part of a Syndicate... I mean, if you survive long enough in a Syndicate, that is...
-**Gregor:** ... you'll be getting some underlings.
-**Gregor:** Three, four underlings? Easily manageable. I can figure them out after chatting and working with 'em a few times.
-**Gregor:** But once you start getting 10 or more underlings, it gets a bit... hard to manage.
-**Gregor:** They're supposed to be my eyes and ears, hands and feet, right? I don't want any bad apples in any of that. One bad apple could mess everything up. Which means that I still gotta remain hands-on... which is annoying as hell.
-**Gregor:** And that! My friends, is when alcohol comes in useful. Mmhmm.
-**Gregor:** And if I act like I just downed a whole-ass barrel...
-**Gregor:** ... they'll start to think 'oh man, I got assigned to some brainless drunk as my Captain'.
-**Gregor:** Especially our new recruits, who's never seen me sober.
-**Gregor:** That's when they start to let some things slip. Things that let me know who they really are.
-**Gregor:** Pretty useful, huh? This alcohol...
-**Gregor:** Now... c'mon. Pour me some liquor already~
-**Loyal Underling** (*Kurokumo Clan*): Seriously, Captain...? You should've saved that speech for when the recruits ain't around. They're all here, y'know?
-**Gregor:** Unnnh? Uh... They are?
-It's been about 30 minutes since the child started this slurring rant. His face was flat against the table the entire time, of course.
-It was unclear whether that fact registered or not as he continued to mumble at the poor subordinate who had the misfortune of sitting next to him.
-**Loyal Underling:** Listen up, boys and girls.
-**Underlings** (*Kurokumo Clan*): Yessir!!
-**Loyal Underling:** Just 'cuz our Captain is a bit sloshed don't mean that he's just some common drunkard, ya got that? Answers!
-**Underlings:** Yessir! Of course not!
-**Gregor:** Aw, c'mon, man. You're makin' me blush. Just shaddap and pour, 'kay?
-The subordinate's effort to bring back a semblance of dignity to this gathering was immediately dashed by the child's casual demeanor.
-He wished that the child would act with some gravitas for once, but... that was probably a tall order for someone who holds these drinking parties pretty much every day.
-Well, he wasn't exactly worried for the child, though.
-He knew that the Captain was the man who gets the job done, regardless of his usual demeanor.
-The man who knew when to get serious.
-The subordinate knew that very, very well. He'd been at the child's side for a long enough time to know.
-He knew that the child had a bizarre power to get over any hangover or drunkenness with a single roar. Every time he was assigned a job, he'd stumble up, roar, and he'd be sober. No hangover or anything.
-**Gregor:** Alrighty, boys! Are we ready to teach those hobos that dared to encroach on our territory a lesson?
-**Loyal Underling:** Yessir! Everyone's been whetting their blades in preparation for that very day, sir!
-**Loyal Underling:** Those Blade Lineage bastards have been a thorn in our side. Not just to the Patriarch, but to you as well.
-**Gregor:** Well, the Patriach... well, that's none of my business. But... hic.
-**Gregor:** All I wanna do is test their mettle. See what they're made of.
-The child downed the liquor with a single gulp, then let out a satisfied sigh.
-**Gregor:** The Backstreets swordsmen rarely ever really swing their swords for the love of it... Eh?
-**Gregor:** I bet you're the same, you... You learned how to swing that thing around just so you can strut about, puffed chest and all, eh? Scare some people, make some cash...
-**Loyal Underling:** T-that's not it.
-**Gregor:** "T-that's not it." C'mon. Sigh... Kurokumo Clan's got a severe lack of boys and girls who are serious about the way of the blade.
-**Gregor:** Didya know that our predecessors in the Kurokumo Clan used to train in a real martial arts style? Many of them, in fact? Just look at us now...
-The child scratched his hair, obviously annoyed.
-**Gregor:** Who knows, maybe everyone who was serious about the blade just got tired of working for the Thumb. Maybe that's why they all left the Clan to make their own dojos and stuff. Am I wrong?
-**Loyal Underling:** Captain! You can't talk about the Thumb like that! What if...
-**Gregor:** I-I know, I know. And that's exactly why the Kurokumo Clan's in the shitter right now.
-**Gregor:** Makin' pocket money here and there, doin' whatever they tell us to do, fighting whoever they tell us to fight... I joined up with the gang way too late for all the fun.
-**Loyal Underling:** But Kurokumo Clan ain't a dojo. They've got Syndicates and Fixer Offices for that kinda—
-**Gregor:** Oh, are ya tellin' me that I should just leave everything I've built up in the Clan just to be a rookie again at some other place? Man, seriously?
-**Gregor:** Hic! BUT! Oh, I have such high expectations for the upcoming battle. They're special, I just know it.
-**Gregor:** That's exactly why I'm in a good mood. Heh.
-The child was speaking from his heart.
-He's always loved to wield his blade, and that's what led him to joining this Syndicate.
-... But he was disappointed to learn that not many members of the Kurokumo Clan shared his passion.
-Still, his passion for the blade was what brought him to a relatively high position of the Captain within the Clan; he soon became one of Kurokumo Clan's best men for the upcoming strife.
-And that's why so many of his men showed him proper respect.
-The subordinate laughed a little to himself.
-Tonight, he'll try to restore the Captain's drained dignity among his men back to full. The Captain didn't deserve such derision; he really was an impressive swordsman.
-**Gregor:** Hey! Where's my drink?
-**Loyal Underling:** ... Yessir, coming right up.
-Along with restoring his liquor cup to full.
-... Thus came the day of the strife.
-The Kurokumo Clan, the Blade Lineage... It was a face-off. The tension between the two Syndicates was palpable.
-That alleyway will soon be littered with blood and flesh of many men.
-**Gregor:** Watch out for that one in the bamboo hat, boys and girls.
-It was as though the child had transformed from a common drunk to a Captain overnight; with a commanding voice, he points at a man on the other side of this standoff.
-**Rodion** (*Kurokumo Wakashu*): Huh? Oh, that weird-hatted guy?
-**Ryōshū** (*Kurokumo Wakashu*): Oho. His sword has seen much blood. And his eyes... eyes of a blade fiend.
-The henchmen begin murmuring fearfully at the Captain's warning.
-But that's exactly what the child wanted. Now that his men will try to steer clear of that one...
-... he'll get the hat man all to himself.
-**Gregor:** Blade fiend or blunder fiend, I don't care! Let's split the clouds!
-The child shouted from the top of his lungs and unsheathed his blade.
-And that's how the strife began.
+**Gregor** (*Wicedowódca Klanu Kurokumo*): Wiecie, gorzała, ona robi z człowieka całkiem szczerego gościa.
+**Gregor:** Wątroba siada, człowiek się myli… No, gadają, że ma mnóstwo paskudnych skutków ubocznych, ale nie znaczy to, że nie ma z niej żadnego pożytku.
+**Gregor:** Jak się żyje w Syndykacie… a ściślej, jak się nie zdycha i trochę dłużej wytrzyma…
+**Gregor:** to pod człowiekiem pojawiają się jeden po drugim podwładni.
+**Gregor:** Póki jest ich niewielu, popracujesz z nimi, pogadasz parę razy i już wiesz, co za jeden…
+**Gregor:** Ale jak się namnoży tylu, że na dziesięciu palcach nie zliczysz, to już człowiek nie ogarnia.
+**Gregor:** A przecież to ludzie, którymi masz się posługiwać jak własnymi rękami i nogami, więc jak weźmiesz jakiegoś z nierówno pod sufitem, to możesz wszystko zawalić. Nie da się tego olać… Głowa pęka.
+**Gregor:** I wtedy! Nie ma nic bardziej przydatnego niż gorzała, ot co.
+**Gregor:** A jak jeszcze sam zacznę się zachowywać, jakbym się porządnie wymoczył w beczce z gorzałą…
+**Gregor:** to sobie pomyślą, że ich szef to nic wielkiego, rozumiecie?
+**Gregor:** Zwłaszcza żółtodzioby, które nigdy nie widziały mnie trzeźwego.
+**Gregor:** I wtedy wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ.
+**Gregor:** No i co, przydatna rzecz ta gorzała, nie?
+**Gregor:** No… to szybciutko dolej mi~
+**Wierny podwładny** (*Klan Kurokumo*): Znowu to samo… Szefie, jak już pan musi takie rzeczy mówić, to wtedy, kiedy dzieciaków nie ma.
+**Gregor:** Hę? Ee… Tak?
+Gregor od pół godziny leżał policzkiem na stole i bełkotał, obracając językiem, który dawno mu się poplątał.
+Czy zdawał sobie z tego sprawę, czy nie… powtarzał tylko w kółko to samo temu, kto siedział obok.
+**Wierny podwładny:** Ej, dzieciaki.
+**Zbiry** (*Klan Kurokumo*): Tak jest!!
+**Wierny podwładny:** Nie myślcie sobie, że szef jest pijusem tylko dlatego, że tak tu teraz leży, jasne? Hę?
+**Zbiry:** Tak jest! Oczywiście!
+**Gregor:** Ojej, przestań, bo się zawstydzę~ Lej no szybciej, mówię…
+Podwładny, który próbował zaprowadzić powagę, zwiesił głowę i westchnął przeciągle na te błazeństwa.
+Chciałby, żeby Gregor choć trochę się uszanował, ale też wiedział, że od kogoś, kto co dzień urządza popijawy, nie ma co wymagać za wiele.
+No, nie żeby się o niego martwił.
+Kiedy trzeba, to robi, co trzeba. Nie ma lepszych słów, żeby go opisać.
+Człowiek, który wie, gdzie kończy się robota, a zaczyna prywata. To też dobrze do niego pasuje.
+Podwładny, który długo trwał u jego boku, dobrze to wiedział.
+Wiedział, że ten, kto minutę temu chwiał się pijany, ledwie usłyszy, że jest robota, jednym okrzykiem zrzuca z siebie cały rausz. Ma w sobie siłę jak jakiś potwór.
+**Gregor:** No. To jak tam, gotowi, żeby przetrzepać te przybłędy?
+**Wierny podwładny:** Tak jest! Na dzień, który pan wyznaczył, wszyscy ostrzą miecze.
+**Wierny podwładny:** Te gnoje z Rodu Ostrza grzebią po całym naszym terenie… Dowódca i pan wicedowódca muszą się porządnie martwić.
+**Gregor:** No, dowódca pewnie tak… Hik.
+**Gregor:** Ja tam chcę się tylko z nimi zmierzyć na miecze.
+Gregor wychylił czarkę jednym haustem, odetchnął z zadowoleniem i mówił dalej.
+**Gregor:** Wśród tych, co machają mieczami w Zaułkach, mało jest takich, co naprawdę kochają miecz… Nie?
+**Gregor:** Ty też, co? Złapałeś za miecz tylko po to, żeby w Syndykacie zarobić trochę kasy i się popuszyć.
+**Wierny podwładny:** Och… N-nie, skądże.
+**Gregor:** Skądże, akurat. …Ech~ W Kurokumo nie ma nikogo, kto by chciał iść prawdziwą drogą miecza.
+**Gregor:** Podobno kiedyś, no wiesz, w Klanie Kurokumo też wymyślano i szlifowano różne style szermierki… A teraz co~
+Mówiąc to, nerwowo drapał się po głowie, wyraźnie poirytowany.
+**Gregor:** Może to przez to, że weszliśmy pod Kciuk… Wszyscy, co choć trochę umieli machać mieczem, pozakładali własne szkoły i poszli gdzie indziej. Nie?
+**Wierny podwładny:** Szefie! Nie wolno tak źle mówić o Kciuku. Jak ktoś usłyszy…
+**Gregor:** Aaa~ wiem, wiem. Właśnie dlatego Kurokumo jest teraz w takim stanie.
+**Gregor:** Bijemy się na rozkaz o grosze. Za późno tu przyszedłem.
+**Wierny podwładny:** Klan Kurokumo to przecież nie szkoła szermierki. Od tego są inne organizacje albo biura Fikserów…
+**Gregor:** No właśnie! Tyle lat się tu tłukłem! Mam teraz tam się wczołgiwać od nowa?
+**Gregor:** Hik! Ale! Ci, z którymi zaraz skrzyżujemy miecze, będą inni!
+**Gregor:** Dlatego gorzała tak dobrze smakuje. He, he.
+Mówił szczerze.
+Gregor zawsze kochał władać mieczem i to go przywiodło aż do tego Syndykatu, ale…
+trudno mu było znaleźć ludzi, którzy tak jak on traktowaliby miecz na serio.
+Za to jego pozycja szybko rosła, aż dochrapał się stanowiska wicedowódcy, a w nadchodzącej wojnie o wpływy ludzie z Syndykatu mieli w nim największe oparcie.
+Dzięki temu otoczyło go tylu podwładnych, którzy go szanowali.
+Trzeba więc i dziś pilnie mu służyć i choć po trochu odbudowywać roztopiony autorytet tego wspaniałego szefa.
+Tak myślał podwładny i parsknął cichym śmiechem.
+**Gregor:** Ej! Gorzała!
+**Wierny podwładny:** …Tak jest.
+No i, rzecz jasna, dolewać mu do czarki też trzeba.
+…I nastał dzień wojny o wpływy.
+Klan Kurokumo i Ród Ostrza stanęli naprzeciw siebie w napięciu.
+W pewnym zaułku, gdzie zaraz miały bryzgać krew i strzępy ciał.
+**Gregor:** Ej. Uważajcie na tego w słomianym kapeluszu.
+Głosem tak władczym, że trudno było uwierzyć, iż jeszcze wczoraj chwiał się pijany, Gregor wskazuje kogoś po przeciwnej stronie.
+**Rodia** (*Wakashu Klanu Kurokumo*): Hm? Ach, ten w dziwnym kapeluszu?
+**Ryōshū** (*Wakashu Klanu Kurokumo*): Ho. Miecz zaprawiony krwią i oczy upiora ostrza.
+Na słowa wicedowódcy pozostali podwładni też zaczynają jeden po drugim szemrać.
+Ale dla Gregora tym lepiej. Skoro ostrzegł swoich ludzi…
+to sam zmierzy się z tym groźnie wyglądającym typem.
+**Gregor:** E tam, upiór ostrza czy nie upiór! Potniemy ich jak chmurki na niebie!
+Gregor ryknął na całe gardło i dobył miecza…
+I tak zaczęła się wojna o wpływy.
 
-## Dziedzic Rodu Edgarów: historia Gregora — Rodzina Edgar Następca
+## Dziedzic Rodu Edgarów: historia Gregora
 
-There are things in this world one could never grow accustomed to.
-The bizarre tang of the dregs, a broken piece of tea leaves from the last fill of the teacup from the pot.
-The disappointing flavor of lukewarm Scotch whiskey, diluted from melted ice.
-... And the taste of nightmares that continue to haunt me, despite my hatred of them.
-In that awful dream, I am visited by the one I abhor the most.
-The beast that took my little sister and destroyed my family...
-The cunning, cruel wolf... who took so much from me that I can't even recall all that he's deprived me of...
-The one who took my arm and left me to wear this shameful, hateful arm... the wretch that took my arm but not my life, leaving me to live out this abominable life.
-He never arrives alone. In this nightmare, I am beset by foes on all sides with no escape in sight.
-Is this the true magnitude of my fear?
-A body born weak and ailing, a body that forces me to struggle tooth and nail just to survive those that seek to harm me... cannot conquer the fear from the source?
-I aim with the sharpened tip of my saber and stab them all with gloom-tempered swordplay I have trained my entire life in.
-But that nightmare always ends with my flailing defeat, its conclusion distant and unreachable.
-As the dream draws to a close, I come to a certain understanding.
-... That once again, I am the robbed one, the one deprived of even a chance to struggle.
-Then I awaken from the nightmare.
-... I struggled desperately to escape the yoke of my weak constitution.
-I couldn't simply continue to live in my parents' glory. There were far too many vultures circling me for a chance to take my place, my wealth.
-I could not appear weak before them.
-I learned how to wield a blade. Trained my body.
-I grew far too familiar with the pain that ravaged my lungs. Yet my damnably weak body cared not for my determination; it pressed upon me with such cruelty.
-But that is how I have protected what is mine. What I could get my hands on.
-A good home. Quality clothes. Delectable food. My inheritance.
-Once, I even found myself absorbed in that presumptuous belief that I may have overcome the curse I was born with.
-But there was something that had completely slipped my mind.
-The vagabond I saw at that tempestuous manor...
-The resentful eyes of that ill-tempered vagrant, burning with hatred behind his wet, ragged hair.
-He appeared before me, as I was still drunk on delusion.
-Just like then... I could see my fear reflected in his eyes. My fear that he is here to take everything I have.
-He cut off my arm in the blink of an eye.
-... I don't even want to think back to this memory.
-Merely recalling that memory makes my stump ache. I feel the bitter taste of stomach acid rising up my throat.
-But I won't be defeated like this.
-He wants to play hide-and-seek, does he? Very well. He shall have it.
-To sever this nightmare from me... this intangible terror...
-The wolven hunt must begin.
-... Because slaying the source of horror with my own hands is the only way to free myself from it.
+Są na świecie rzeczy, do których nie sposób przywyknąć.
+Dziwaczny smak okruchu herbacianego liścia, który wypłynął z ostatnią filiżanką z dzbanka i przypadkiem trafił pod zęby.
+Smak szkockiej whisky, której nie wypiło się w porę, aż wielka kostka lodu stopniała i rozwodniła ją w mętną ciecz.
+…I smak koszmarów, które powracają, choćbym nie wiem jak tego nie chciał.
+W tym śnie nawiedza mnie ten, którego nigdy więcej nie chcę spotkać.
+To coś, co odebrało mi siostrę i zmiotło mój dom…
+Ten przebiegły, okrutny wilk, który odebrał mi tyle drogich rzeczy, że nie potrafię ich nawet spamiętać…
+Ten, przez którego mam tę rękę… tę rękę, która przynosi mi wstyd tak wielki, że aż jej nienawidzę. Ten, który zabrał mi rękę, ale zostawił życie, żebym ciągnął dalej ten piekielny żywot.
+On nigdy nie przychodzi sam. Napiera na mnie mnóstwo ich, tylu, że otaczają mnie ze wszystkich stron.
+Czy to miara mojego strachu?
+Czy to znaczy, że to ciało, od urodzenia słabowite, które bez zaciekłego wysiłku nie zdoła oprzeć się żadnej sile z zewnątrz, nie potrafi przezwyciężyć strachu płynącego z samego jego rdzenia?
+Mierzę w nich wyostrzoną szablą i wbijam w nich szermierkę, której poświęciłem całe życie i którą wykułem w przygnębieniu.
+Ale ten sen zawsze kończy się moją porażką: zostaje mi tylko szamotanina i nieosiągalny cel.
+W końcu zdaję sobie sprawę.
+Że i tym razem nie zdołam stawić oporu, będę tylko tym, któremu się odbiera.
+I budzę się z koszmaru.
+…Rozpaczliwie walczyłem, by przezwyciężyć wrodzoną słabość.
+Bo zbyt wiele było szakali, które czyhały na moją pozycję i pieniądze, bym mógł żyć beztrosko, licząc tylko na plecy rodziców.
+Musiałem jak najmniej okazywać przed nimi słabość.
+Nauczyłem się władać szablą, wyrobiłem kondycję.
+Ból, od którego pękały płuca, stał mi się niemal bliski. Przeklęte ciało, bez względu na to, co czułem, łamało się raz za razem i przygniatało mnie, jakby modliło się, bym się roztrzaskał.
+Tak, krok po kroku, broniłem tego, co zdołałem zdobyć.
+Dobrego domu i ubrań… jedzenia, a nawet spadku.
+Był czas, gdy w swojej zarozumiałości myślałem nawet, że może udało mi się przezwyciężyć klątwę ciążącą na moim ciele.
+Ale zupełnie zapomniałem.
+O tym, którego zobaczyłem w rezydencji smaganej burzą…
+o tym żebraku z włosami jak szmaciany worek, o pełnym żalu spojrzeniu kogoś, kto wybuchał gniewem przy najlżejszym dotknięciu.
+Zjawił się przede mną wtedy, gdy najbardziej upajałem się zarozumiałością.
+Tak jak wtedy… w jego oczach odbijał się mój lęk, że odbierze mi wszystko.
+Ręka odleciała w okamgnieniu.
+…Nie chcę nawet o tym myśleć.
+Już samo wspomnienie sprawia, że odcięte miejsce zaczyna mrowić, a z pustego żołądka podchodzą mdłości.
+Ale tak się nie złamię.
+Chce się bawić w berka? Proszę bardzo, właśnie na to czekałem.
+Jeśli mam odciąć ten koszmar… ostatni skrawek tego nieuchwytnego strachu,
+nie pozostaje nic innego, jak rozpocząć polowanie na wilka.
+…Bo w końcu skuteczne będzie tylko jedno: zabić jego źródło własnymi rękami.
 
-## P11210 — Kapłan z La Manchaland
+## P11210 — Proboszcz La Manchalandu
 
-**Outis** (*The Barber of La Manchaland*): Resorting to whipping yourself again? You certainly are impatient.
-**Gregor** (*The Priest of La Manchaland*): Huh. Haven't I asked you to knock first?
+**Outis** (*Balwierz La Manchalandu*): Resorting to whipping yourself again? You certainly are impatient.
+**Gregor** (*Proboszcz La Manchalandu*): Huh. Haven't I asked you to knock first?
 **Outis:** Hmph, have you given a thought about the pl—
 **Gregor:** I also recall asking you to not bring up that subject before me again.
 **Outis:** ... Still unwilling to participate in the plan?
@@ -432,12 +432,12 @@ Maybe they really could have coexisted even with the Hunters. If a day like toda
 **Gregor:** You did not pay La Manchaland a visit once, ever since the Bloodfiend War was over. I see that you've managed to suppress your hatred of our kind.
 **Gregor:** Why was that, I wonder. Were you merely curious? Or was there something else?
 **Gregor:** ... I guess the answer doesn't matter anymore.
-**Bloodfiend Hunter** (*Fanghunt Office*): There was a doubt in my heart, even as we ran toward this stench of blood, this screaming.
-**Bloodfiend Hunter:** I wondered if La Manchaland had become under siege by a different Family that were envious of your success.
+**Łowca Krwiopijców** (*Biuro Łowców Kłów*): There was a doubt in my heart, even as we ran toward this stench of blood, this screaming.
+**Łowca Krwiopijców:** I wondered if La Manchaland had become under siege by a different Family that were envious of your success.
 **Gregor:** A foolish thought. ... A thought that Father would have been overjoyed to hear.
-**Bloodfiend Hunter:** I admit. We were foolish to hope.
-**Bloodfiend Hunter:** The ranks of Bloodfiend Hunters will only grow like wild grass on the fields. And when this day becomes history, they'll all learn a lesson from our folly.
-**Bloodfiend Hunter:** That you Bloodfiends... are evil by nature. That you can never change what you are.
+**Łowca Krwiopijców:** I admit. We were foolish to hope.
+**Łowca Krwiopijców:** The ranks of Bloodfiend Hunters will only grow like wild grass on the fields. And when this day becomes history, they'll all learn a lesson from our folly.
+**Łowca Krwiopijców:** That you Bloodfiends... are evil by nature. That you can never change what you are.
 **Gregor:** …….
 With that, neither the child nor the Hunters said a word.
 They both knew that further communication was meaningless.
@@ -446,65 +446,65 @@ It's not about his sin. It's not about the upcoming punishment.
 It's joy.
 It was the child's only thought, his only emotion as he took in the Hunters' blood drenching his body.
 
-## P11211 — Biuro Ognistej Pięści Ocalały
+## P11211 — Ocalały z Biura Ognista Pięść
 
-**Gregor** (*Firefist Office*): They're all from the Firefist Office! I recognize their outfits, they're from our Office!
-**Big Sis** (*???*): …….
+**Gregor** (*Biuro Ognista Pięść*): They're all from the Firefist Office! I recognize their outfits, they're from our Office!
+**Siostra** (*???*): …….
 **Gregor:** Man, I knew you'd be fine even in all that mess, big sis. How come you never gave me a call?
-**Big Sis:** La... Manchaland... let's...
-**Participating Fixer** (*???*): Hey, wake up! In what world is that your Office's outfit?!
+**Siostra:** La... Manchaland... let's...
+**Fikser z obławy** (*???*): Hey, wake up! In what world is that your Office's outfit?!
 **Gregor:** What... what are you talking about? Look, her outfit... it's ours. She's from our Firefist Office.
-**Big Sis:** ... all dream free here... We hope...
-**Participating Fixer:** What's gotten into you, man?! Get away from that Bloodbag! You're gonna get yourself killed!
+**Siostra:** ... all dream free here... We hope...
+**Fikser z obławy:** What's gotten into you, man?! Get away from that Bloodbag! You're gonna get yourself killed!
 **Gregor:** Let go! There-there she is! My big sis! She's right there!
-**Big Sis** (*Bloodbag*): ... you stay away from here!!!
+**Siostra** (*Bukłak Krwi*): ... you stay away from here!!!
 **Gregor:** …!
-**P Corp. Staff** (*P Corp.*): You good? You zoned out for a sec there.
+**Pracownik P Corp.** (*P Corp.*): You good? You zoned out for a sec there.
 **Gregor:** ... I'm good. Just felt faint for a moment. Anyways...
 **Gregor:** So... they're not open today either, huh?
 I've been waiting for so long for them to open, yet it still remains closed.
-**P Corp. Staff:** Nope. They've locked themselves up completely with the nonstop raining and all that.
+**Pracownik P Corp.:** Nope. They've locked themselves up completely with the nonstop raining and all that.
 Yeah... the reason was simple. It's the constant rain.
 But I don't have anywhere to go back to, even if that were the case.
 There's the Firefist Office, but all that's waiting for me there is a tiny room with barely any space for furniture, let alone people... and piles of late rent notices.
 **Gregor:** I'd... like to go in there.
-**P Corp. Staff:** Okay, just stay away from the command tent.
-**P Corp. Staff:** ... Going in to recover your friends' things?
+**Pracownik P Corp.:** Okay, just stay away from the command tent.
+**Pracownik P Corp.:** ... Going in to recover your friends' things?
 **Gregor:** No, but... actually, yeah. I better do that.
 The empty lot was vast, but it wasn't hard to see where the entrance was.
 Unlike blood, oil that leaked out of a ruptured fuel tank doesn't get washed away so easily in the rain.
 I followed the glistening, oily rainbow to find a broken fuel tank and an abandoned gas mask.
 A fortnight ago...
 Big sis gathered everyone in the Office and opened the window wide in front of them.
-**Big Sis** (*Firefist Office*): Alright, boys. Listen up. Look out the window.
+**Siostra** (*Biuro Ognista Pięść*): Alright, boys. Listen up. Look out the window.
 Through the window, we saw the skyscrapers of P Corp. shining in their pale, hazy lights.
-**Big Sis:** We take care of this contract, we'll nab the contribution fee, and we'll literally and figuratively move up in the world to a high-rise office like the ones over there.
-**Big Sis:** Once we get paid, the first order of business'll be to move. And we'll change our gears to something with better fuel efficiency.
+**Siostra:** We take care of this contract, we'll nab the contribution fee, and we'll literally and figuratively move up in the world to a high-rise office like the ones over there.
+**Siostra:** Once we get paid, the first order of business'll be to move. And we'll change our gears to something with better fuel efficiency.
 **Gregor:** Big sis, sorry to say, but this all sounds like you're just chasing some pipe dream. A third-rate Office like ours won't even be able to lay a finger on that contribution fee. We'd be lucky if we don't end up becoming meat shields for others, you know?
-**Big Sis:** Dammit, it's not that kinda contract! We won't even have to kill a single Bloodfiend or whatever they're called.
-**Firefist Office Fixer** (*Firefist Office*): R-right. They told us that all we have to do is to survive and collect enough intel to make a fifteen-minute testimony...
+**Siostra:** Dammit, it's not that kinda contract! We won't even have to kill a single Bloodfiend or whatever they're called.
+**Fikser Biura Ognista Pięść** (*Biuro Ognista Pięść*): R-right. They told us that all we have to do is to survive and collect enough intel to make a fifteen-minute testimony...
 **Gregor:** Mmh... I dunno, fellas. Something feels real off about this whole deal...
-**Big Sis:** Listen. This open contract's been posted by none other than a Wing. Plenty of fancy Association Fixers'll be there too, so it's legit. All we gotta do is not die, am I right?!
-**Big Sis:** Oh! Another thing. Why don't we go pick up some of those missing persons flyers from the station? Just think about how much we could make by saving just one of them, huh?
+**Siostra:** Listen. This open contract's been posted by none other than a Wing. Plenty of fancy Association Fixers'll be there too, so it's legit. All we gotta do is not die, am I right?!
+**Siostra:** Oh! Another thing. Why don't we go pick up some of those missing persons flyers from the station? Just think about how much we could make by saving just one of them, huh?
 Everything about this was questionable.
 The La Manchaland's an Urban Nightmare. Why'd they even approve some third-rate Office like ours to take part?
 I saw that some prestigious Offices in P Corp. territory were participating in the eradication efforts too, so how come they still need more people?
 But when I saw how her eyes twinkled with hope, I could not bring myself to voice those suspicions.
-**Big Sis:** We're not staying in this hole forever. We gotta move up in the world, move up from taking these low-rate contracts, right?
+**Siostra:** We're not staying in this hole forever. We gotta move up in the world, move up from taking these low-rate contracts, right?
 I also wanted to get out of this hole.
 I didn't want to rain on their parade, on the hope that was spreading like wildfire among us.
 Everyone wanted to move on from the life of living like insects in this half-basement Office, away from the cold, clammy walls, away from the rooms that never saw even a ray of sunlight.
 So, with that smallest speck of optimism found at the bottom of the barrel...
 ... we took on the contract, as a weak-willed escape from our present lots in life.
-**P Corp. Staff:** I told you already, they don't open on rainy days...
-**P Corp. Staff:** You already collected your friends' things earlier, so...
+**Pracownik P Corp.:** I told you already, they don't open on rainy days...
+**Pracownik P Corp.:** You already collected your friends' things earlier, so...
 Day after day, I found myself returning to the empty lot.
 I had no way of knowing whether it was habit, guilt, or obsession that guided my feet here.
 **Gregor:** ... I know. I gotta go back. I just don't know where to.
 I could still hear the reverberations of the song, through the heavy rain, through the downpour that swallowed up even the City's clamor.
 La Manchaland devoured everything—our dream, our hope for the future... I had nowhere else to return to but here.
-**Bloodfiend** (*La Manchaland*): Why... why do you have to go this far...?
-**Bloodfiend:** I shared everything I know the last time! So what are you doing back in here?!
+**Krwiopijca** (*La Manchaland*): Why... why do you have to go this far...?
+**Krwiopijca:** I shared everything I know the last time! So what are you doing back in here?!
 **Gregor:** Haah...
 **Gregor:** Where else would I go?
 **Gregor:** Back to that cold, clammy room shoved halfway into the dirt? Where there's no one left to greet me?
@@ -513,13 +513,13 @@ First, I used it to purchase as much fuel as I could—more than enough to last 
 Then, with the remaining funds, I bought every scrap of information I could find and afford about La Manchaland.
 **Gregor:** Let's see... it was the sixth expedition, I think. That's when a Bloodfiend Hunter explained to me just how important blood is to your kind... that it might as well be what all of you live for.
 **Gregor:** And man, what a relief it was to know that your kind actually cares about something so deeply. Especially when it's something I can burn right before your eyes.
-**Bloodfiend:** N-no...! Stop! Leave... leave some blood, please! Just a drop!
+**Krwiopijca:** N-no...! Stop! Leave... leave some blood, please! Just a drop!
 The flame burns everything. The structures, the bodies, and that damned outfit they forced onto her.
 And the blood they so desired, too.
 It melts, it congeals, and in the end—nothing remains. Every time I give them this show, the Bloodfiends all react with a predictable manner.
 Denial comes first. Then they get angry, only to be reduced to a sobbing, begging mess at the end.
 I let out a hollow laughter. They reminded me of myself on the day I saw her get turned into a Bloodbag.
-**Bloodfiend:** Please, I'll do anything! I-I can think of more... Ah! Area 2! I can tell you how to get through Area 2...!
+**Krwiopijca:** Please, I'll do anything! I-I can think of more... Ah! Area 2! I can tell you how to get through Area 2...!
 **Gregor:** That's... actually pretty intriguing. Why didn't you lead with that?
 I flick off the ignition switch and listen as the Bloodfiend begins to explain.
 It told me what I'll find in Area 2, where the Bloodfiends are hiding, and what their Overseer is like.
@@ -527,7 +527,7 @@ Last time, I left as soon as I got the necessary intel because I was cutting it 
 Perhaps that's why there was a slight look of hope and anticipation in the Bloodfiend's eyes after sharing that deluge of information.
 That I won't go any further than this.
 **Gregor:** ... I'm sure that intel will fetch me a fair price. I don't think they've ever mentioned those details in the briefing.
-**Bloodfiend:** Then please— Aaaaargh!!!
+**Krwiopijca:** Then please— Aaaaargh!!!
 I hosed the Bloodfiend down with a burst of flame as it tried to stumble to its feet.
 It writhes on the floor, screaming, staring up at me in terrified confusion.
 **Gregor:** See, here's something I learned about revenge.
@@ -545,14 +545,14 @@ If not today, tomorrow. If not tomorrow, the very next day.
 
 ## P11212 — Wataha Heishou - Gałąź Si
 
-**Gregor** (*Heishou Pack - Si Branch*): Man.
+**Gregor** (*Wataha Heishou - Gałąź Si*): Man.
 **Gregor:** I guess it was all just a lie. What was it again? This procedure's gonna replace my arm with an actual snake? Very funny.
 **Gregor:** This is why I never listen to the guys who made it out first.
 The child impassively inspects his mutated arm, growing pensive.
 Was it because this seventh procedure did not result in the changes he was expecting?
 His arm became more flexible, and the venom coursing through his veins had become even more deadly, but...
 ... it wasn't all that impressive to the child, whose emotions had been dulled and eroded by the Heishou Bolus.
-**Veteran Snake** (*Heishou Pack - Si Branch*): Will you excuse us? The Heishou-Xianren has bestowed us a Bolus.
+**Zaprawiony Wąż** (*Wataha Heishou - Gałąź Si*): Will you excuse us? The Heishou-Xianren has bestowed us a Bolus.
 The child, who was still investigating his changed arm, looked up curiously at the other Heishou entering to use the Bolus.
 It was odd; new Boluses already? It hadn't been long since they received the last batch.
 Not to mention how they were accompanied by a small crowd that was soon to be converted into snakes.
@@ -575,14 +575,14 @@ So the child stopped, thought for a moment, then attempted to alleviate some of 
 **Gregor:** Well, at least lemme give you a few pointers. Let's see... hm.
 **Gregor:** I've got no idea if this applies to all Heishou Boluses, but... you do *not* want to drink the Si Bolus solution, okay?
 **Gregor:** One time, there was this guy who grew a bit impatient with the process, so he decided to chug the Si Bolus solution, and... Well, let's just say that he wasn't much use to us anymore. The mutations were too severe.
-**Novice Snakes** (*Heishou Pack - Si Branch*): …….
+**Młode Węże** (*Wataha Heishou - Gałąź Si*): …….
 **Gregor:** Just relax and soak it in, huh? You barely have to do anything. It's not like they're sawing your arms off.
 **Gregor:** Oh, and remember to take it slow at first, okay? It takes some time getting used to how squiggly your arm can get. I swear, getting them tangled up was a real mess.
-**Novice Snakes:** …….
+**Młode Węże:** …….
 They were certainly... helpful, but also rather cold. The silence in the room grew even more awkward.
 The child scratched his hair for a bit, before slowly turning to the other snake to change the subject.
 **Gregor:** So... weren't you supposed to be on a different mission from our lord today?
-**Veteran Snake:** ... A different snake is on standby, having volunteered to take on the assignment instead. With our lord's approval, of course.
+**Zaprawiony Wąż:** ... A different snake is on standby, having volunteered to take on the assignment instead. With our lord's approval, of course.
 **Gregor:** Mm. I've got a feeling I know who that snake might be.
 **Gregor:** I'll head over there too, just in case. If she's infiltrating the infamous Jia family... it won't hurt to have an extra snake to back her up.
 **Gregor:** ... I had a feeling this would happen.
@@ -601,7 +601,7 @@ The polearm in the child's hand suddenly leaped forth, a swift strike...
 The strike was quick and silent. There was no room for emotional judgment in his motion.
 The child casually saunters up to the other snake, who stood frozen, her eyes trembling with shock. He chats her up.
 **Gregor:** Whoops, just realized that you pretty much had the situation handled.
-**Rodion** (*Heishou Pack - Si Branch*): ……
+**Rodion** (*Wataha Heishou - Gałąź Si*): ……
 **Gregor:** I didn't just jump the gun, did I? My bad if I did.
 The child understands how his fellow snake feels.
 He's been a beast of the Heishou for a long, long time... he knew exactly what this newcomer wanted.
@@ -618,9 +618,9 @@ But his expression is utterly neutral, his gait unaffected.
 Perhaps the reason this child was able to survive all those missions, to the point where he was receiving his seventh procedure...
 ... was because he stuck to being nothing more than a tool in the hands of others.
 
-## P11213 — Szydła Nocy Capitano
+## P11213 — Capitano Nocnych Szydeł
 
-**Gregor** (*Night Awls Capitano*): The Boss... at the Thumb summit? ... Huh.
+**Gregor** (*Capitano Nocnych Szydeł*): The Boss... at the Thumb summit? ... Huh.
 **Gregor:** Got it... Thanks for the warning.
 **Gregor:** I'll carry your name to the grave even if we end up getting Purged.
 Resting his gaze on the skyscrapers outside the window, the child lit his cigar.
@@ -640,7 +640,7 @@ but the leader of the Night Awls couldn't hold his temper in check and asked the
 **Gregor:** A bit of careless talk... and we're suddenly painted red for the Purge.
 **Gregor:** Hard to believe the same unease I felt back when we were the Enforcers of the Purge... is happening for real.
 **Gregor:** Anyone outside?
-**Committed Subordinate** (*Night Awls*): Yes, Capitano?
+**Poważny podwładny** (*Nocne Szydła*): Yes, Capitano?
 **Gregor:** Send up the remaining crew to my office.
 **Gregor:** And... make sure to let them know what I'm about to say. Don't leave out a single word.
 The child gathered up what was remaining of the crew at headquarters...
@@ -648,85 +648,85 @@ But not the ones outside. He couldn't let the Thumb find out that the Night Awls
 No sense in dying for the ones who're already doomed, he told himself.
 **Gregor:** Is everyone here?
 **Gregor:** You all must've heard about what happened... at the Thumb Summit.
-**Committed Subordinate:** We all knew the Boss had a habit of jumping the gun... But none of us even had an inkling it'd turn out like this.
-**Desperate Subordinate** (*Night Awls*): ... Can't wrap my head around it. To think he had the audacity to question the Capo dei Capi's intentions...
-**Desperate Subordinate:** Is it our turn to get Purged now?
-**Committed Subordinate:** After everything we did to Purge the other Syndicates... How could it possibly turn on us?
+**Poważny podwładny:** We all knew the Boss had a habit of jumping the gun... But none of us even had an inkling it'd turn out like this.
+**Zdesperowany podwładny** (*Nocne Szydła*): ... Can't wrap my head around it. To think he had the audacity to question the Capo dei Capi's intentions...
+**Zdesperowany podwładny:** Is it our turn to get Purged now?
+**Poważny podwładny:** After everything we did to Purge the other Syndicates... How could it possibly turn on us?
 It wasn't surprising at all that the rank and file started to blame their dead Boss.
-**Committed Subordinate:** ... Why couldn't *you* be our Boss, Capitano?
+**Poważny podwładny:** ... Why couldn't *you* be our Boss, Capitano?
 **Gregor:** No use thinking about shoulda coulda wouldas.
 **Gregor:** We can't deny it was that young streak of his that helped us expand this far.
 **Gregor:** Me... I liked being out in the field, getting a little action. The Boss might've been impatient as hell... but damn if he didn't know how to keep us in business.
 **Gregor:** *puff* For now, we gotta think of ways to stay alive. You can spit on the Boss's grave later once we've saved our own necks.
-**Committed Subordinate:** ... How about we cut through L Corp.'s Nest and get to the other side of the Backstreets before the heat catches on?
+**Poważny podwładny:** ... How about we cut through L Corp.'s Nest and get to the other side of the Backstreets before the heat catches on?
 Fortunately enough, it was raining in District 12.
 The Nest of L. Corp, shrouded in a thick blanket of fog following its Collapse... was a perfect place to move without drawing eyes.
 **Gregor:** ... Any thoughts on where to go from there?
-**Committed Subordinate:** How about... V Corp.?
-**Committed Subordinate:** I heard some kind of monster tore through their Nest and left it looking like a butcher's floor... The whole place is a real mess.
-**Committed Subordinate:** By now, though... there should be *somewhere* we can stay holed up if we can get there.
+**Poważny podwładny:** How about... V Corp.?
+**Poważny podwładny:** I heard some kind of monster tore through their Nest and left it looking like a butcher's floor... The whole place is a real mess.
+**Poważny podwładny:** By now, though... there should be *somewhere* we can stay holed up if we can get there.
 **Gregor:** Not a bad idea...
 **Gregor:** But the question is, how do we even get there?
 **Gregor:** L Corp.'s Nest and Backstreets... have long turned into a hellhole where all kinds of pests come crawling in.
 **Gregor:** Thumb subsidiaries like us, R Corp., and even Liu Association are all stirring the place up like vultures on a carcass.
-**Committed Subordinate:** One wrong move... and we'd be dead before we even manage to get away.
-**Committed Subordinate:** I say we lay low till sundown. We could use the Night in the Backstreets as cover to get out.
+**Poważny podwładny:** One wrong move... and we'd be dead before we even manage to get away.
+**Poważny podwładny:** I say we lay low till sundown. We could use the Night in the Backstreets as cover to get out.
 **Gregor:** Wings may Collapse... but don't forget that Nests are still out of reach for Sweepers.
 **Gregor:** Getting out of L Corp.'s Nest is one thing; getting away from waves of Sweepers when we're dead on our feet is another.
-**Committed Subordinate:** .......
-**Committed Subordinate:** So there's really no way out...
+**Poważny podwładny:** .......
+**Poważny podwładny:** So there's really no way out...
 With everyone at their wits' end, a stifling silence fell upon the room...
 But the child remembered that they still had a way out.
 His instincts kept screaming that this might be jumping out of the frying pan into the fire,
 however, the fact was that the Night Awls simply had no other choice.
 The child's decision was already swaying toward the only exit available.
 **Gregor:** ... We go to the Library.
-**Committed Subordinate:** You managed to get an Invitation?
+**Poważny podwładny:** You managed to get an Invitation?
 **Gregor:** No. It was already on my desk when I heard what happened to the Boss...
 **Gregor:** ... as if we were being summoned there.
-**Committed Subordinate:** .......
+**Poważny podwładny:** .......
 Though the child's knowledge was by no means necessary for the collection of the One True Book...
 I still hoped that the Library had a bookshelf to house the child's desperation for survival.
 Because that's why I'd had that Invitation given to him.
-**Committed Subordinate:** ... If that's our Capitano's order... We follow.
+**Poważny podwładny:** ... If that's our Capitano's order... We follow.
 **Gregor:** *inhale* Drop the formalities. We're on the same boat—we don't have the time to mind the Thumb's rules between us at this point.
 **Gregor:** Just speak up if you have any suggestions. We need all the ideas we can get if we want to increase the odds of our survival.
-**Committed Subordinate:** Going to the Library... is way too risky.
-**Committed Subordinate:** Word is, even Grade 1-Fixer Offices are backing out of any contracts that have to do with the Library. Imagine those money hounds actually eating penalty fees just to stay away.
-**Desperate Subordinate:** Not just the Fixer Offices. Even the Fingers are calling it a graveyard—there were Index Proselytes who went missing there not long ago...
+**Poważny podwładny:** Going to the Library... is way too risky.
+**Poważny podwładny:** Word is, even Grade 1-Fixer Offices are backing out of any contracts that have to do with the Library. Imagine those money hounds actually eating penalty fees just to stay away.
+**Zdesperowany podwładny:** Not just the Fixer Offices. Even the Fingers are calling it a graveyard—there were Index Proselytes who went missing there not long ago...
 **Gregor:** ... The Index, huh.
 **Gregor:** Of course, the Index. Now that I think about it, they went to the Library too.
 **Gregor:** And if there's any truth to that rumor... we might be able to gather valuable intel on the Index in the Library.
 **Gregor:** The Book of the Index. That would be bargain enough for the Thumb to overlook our Boss's insolence.
-**Committed Subordinate:** Are you sure about this?
+**Poważny podwładny:** Are you sure about this?
 **Gregor:** There's not much time left before we're Purged to the last man. Those of you who're thinking of backing out, now's the time.
 **Gregor:** I... I'm going to put my name on the Invitation.
-**Desperate Subordinate:** ... It's been an honor, Capitano.
-**Decorous Subordinate** (*Night Awls*): Hope we meet again someday, Capitano. I hope you'll survive no matter what.
+**Zdesperowany podwładny:** ... It's been an honor, Capitano.
+**Grzeczny podwładny** (*Nocne Szydła*): Hope we meet again someday, Capitano. I hope you'll survive no matter what.
 Some of the crew bowed deeply to the child and left the office.
-**Committed Subordinate:** ... I trust in your judgement.
-**Aggressive Subordinate** (*Night Awls*): Rumors always get blown up. The Library, eh? I'm pretty confident we can bring it down.
+**Poważny podwładny:** ... I trust in your judgement.
+**Agresywny podwładny** (*Nocne Szydła*): Rumors always get blown up. The Library, eh? I'm pretty confident we can bring it down.
 The majority, on the other hand, stayed and waited for the child to sign the Invitation.
 **Gregor:** ... Let's set off.
 **Gregor:** I'd thought the rumors were exaggerated...
 **Gregor:** Guess there's a reason they call it *the* Library. Never imagined it'd be this massive.
-**???** (*Library Director*): Greetings, dear guests.
+**???** (*Dyrektor Biblioteki*): Greetings, dear guests.
 **???:** May you find your book in this place.
 **Gregor:** *puff* Figured nothing really fazes you past a certain age.
 **Gregor:** To think that a Fixer in the uniform of Shi Association's South Section would show off Kurokumo's sword technique...
 **Gregor:** ... and is that R Corp.'s combat style this time? Color me surprised.
 With calm and calculated footwork, the child slid past the gleaming arc of an Assistant Librarian's orange blade.
 A sudden thrust attack immediately followed, but the child sidestepped it and pressed into his opponent's outstretched arms.
-**Assistant Librarian** (*Floor of History*): Hrrk...!
+**Asystent bibliotekarza** (*Piętro Historii*): Hrrk...!
 **Gregor:** Not a single opening to strike...
 However, the child's pointed peg leg, which sparked as it raked across the floor, was blocked before it could pierce through the opponent's neck.
-**Committed Subordinate:** Are you alright, Capitano?!
+**Poważny podwładny:** Are you alright, Capitano?!
 **Gregor:** Not in the slightest.
 **Gregor:** Thought we at least had some fighting chance when we took down that Index Proselyte wielding Liu Association's flames...
 **Gregor:** *exhale* How many of us are still standing?
-**Committed Subordinate:** ... Half of our men are dead.
-**Committed Subordinate:** These Librarians... the rumors have got nothing on these monsters.
-**Committed Subordinate:** Shouldn't we just call it quits and cut our losses?
+**Poważny podwładny:** ... Half of our men are dead.
+**Poważny podwładny:** These Librarians... the rumors have got nothing on these monsters.
+**Poważny podwładny:** Shouldn't we just call it quits and cut our losses?
 **Gregor:** .......
 **Gregor:** These bastards... are no monsters.
 **Gregor:** They're humans, just like us. Humans who are afraid of getting killed.
@@ -734,14 +734,14 @@ However, the child's pointed peg leg, which sparked as it raked across the floor
 For an instant, a surge of emotion cracked the child's mask of composure before he impaled the Librarian, killing them.
 Perhaps it was the sight of their unflinching leader fighting that inspired them,
 because the rest of the crew charged into battle once more, the firm grip on the hilt of their stilettos a testament to their renewed morale.
-**Aggressive Subordinate:** Those freaks... How'd they get so much power...?
-**Despairing Subordinate** (*Night Awls*): Why did we have to take the fall...? Gyaargh!
+**Agresywny podwładny:** Those freaks... How'd they get so much power...?
+**Krzyczący podwładny** (*Nocne Szydła*): Why did we have to take the fall...? Gyaargh!
 Predictably though, whatever hope they managed to muster came to a rather grisly end.
 Every time the curtains closed...
 ... some of them would be squashed flat by a giant teddy bear, gnawed and torn apart by frenzied fairies, and roasted alive in giant pyres.
 **Gregor:** .......
 In the end, the last man left standing was the child.
-**Patron Librarian** (*Floor of History*): Yeah, it's going smooth! It's too soon to be rejoicing, though.
+**Wyznaczony Bibliotekarz** (*Piętro Historii*): Yeah, it's going smooth! It's too soon to be rejoicing, though.
 **Gregor:** Too soon, huh... Yeah. It's too soon to give up.
 **Gregor:** I didn't come all this way... just to snuff it... *puff* like a damn dog.
 The outcome wouldn't change no matter how hard the child fought against the odds,
@@ -758,9 +758,9 @@ The LCE's death certificates are honest and straightforward. These cold, emotion
 Take, for example, the word "corpse." What other interpretation could it possibly have?
 I read the document again and again, but its meaning stays the same.
 **???:** Excuse me, Gregor. Do you have a minute?
-**Gregor** (*LCE Research Team Chief*): Hm. You're...
+**Gregor** (*Główny badacz Zespołu Badawczego LCE*): Hm. You're...
 **Gregor:** Who are you again? Don't think I've seen you around here before.
-**???** (*LCA HR Management Team 2*): Ah, I'm from HR Management Team 2. My name is—
+**???** (*Zespół Zarządzania Kadrami 2 LCA*): Ah, I'm from HR Management Team 2. My name is—
 **Gregor:** Oh, I remember you now, sort of. So if you don't mind, please save the small talk for later and get straight to the point: what do you want?
 **???:** I've been informed that most of your research personnel have been killed, Gregor.
 I slid the death certificate into my desk drawer.
@@ -792,18 +792,18 @@ Naturally, memories of those who were once with me, in spite of myself, return t
 Someone had once butted into a conversation regarding U Corp.'s Great Lake and said that the shores of S Corp. also had quite the pleasant character to them.
 That someone then continued, saying that T Corp. isn't such a bad place either for those interested in technology.
 When I asked what that drab, urban landscape had to offer me, he replied that observing their innovative inventions oft did spark flashes of inspiration.
-**Gregor:** Now that I'm really thinking about it, perhaps I might need a little more time than 3 months. 3 years—no, more.
+**Gregor** (*Główny badacz LCE*): Now that I'm really thinking about it, perhaps I might need a little more time than 3 months. 3 years—no, more.
 Our lives, independent as they might seem, are always accompanied by the presence of others.
 It's only natural that they'll all eventually come back to me.
 The memories of the dead. Regardless of what triggers them to return.
 So instead of searching for a reason to stop grieving, I decided to search for a *way* to get over them.
-**Team Leader** (*LCA HR Management Team 2*): This isn't you, Gregor. Why don't we—
+**Szef zespołu** (*Zespół Zarządzania Kadrami 2 LCA*): This isn't you, Gregor. Why don't we—
 **Gregor:** *puff* What, are you goading me into retorting "what *am* I, really?" or something?
 **Gregor:** I've long since excluded such anachronistically adolescent lines of thought from contaminating my verbiage ever since I took my first steps. Try to avoid such a poor choice of words if you'd really like to convince me otherwise.
-**Team Leader:** Listen—
+**Szef zespołu:** Listen—
 Tragically for him, I saw little to no improvement in his subsequent word choices.
 Instead of letting him ramble on, I placed two documents on the table—first, a request to be included in the mission, and second, a letter of resignation, freshly inked as I had no reason to carry such a thing before.
-**Team Leader:** What is wrong with you?! You know there isn't a single other Corporation in the City other than this one that'll hire someone like you—
+**Szef zespołu:** What is wrong with you?! You know there isn't a single other Corporation in the City other than this one that'll hire someone like you—
 **Gregor:** I'm well aware how stubbornly the stigma of being a fallen Wing's remnant clings to me, how it diminishes my employment prospects in the eyes of corporations.
 **Gregor:** But am I not a rather excellent talent despite all that, even for someone like you?
 **Gregor:** I'm quite certain I'm competent enough to make a living for myself even if I were to end up leaving the company.
@@ -811,7 +811,7 @@ Instead of letting him ramble on, I placed two documents on the table—first, a
 And that was my one and final chance to use that card.
 The company now knows that I have no qualms about putting forth such a binary choice.
 **Gregor:** Well, I don't think there's anything else to talk about. Let's adjourn this meeting.
-**Team Leader:** W-wait. You can't just leave me to report this to the higher-ups. What am I even supposed to say to—
+**Szef zespołu:** W-wait. You can't just leave me to report this to the higher-ups. What am I even supposed to say to—
 **Gregor:** Relay this conversation exactly as it happened. The facts and nothing but the facts, with no room for subjectivity.
 As expected...
 ... they did not sign my letter of resignation.
@@ -823,10 +823,10 @@ Don't worry. Everyone will be safe as long as I'm here.
 **Gregor:** Hm. I regret that I did not, out of some prophetic insanity, decide to wear this E.G.O Gear 27 hours ago. Because I would have had a perfectly logical retort to that statement had I done so.
 I see a perilous child. Let's protect them.
 **Gregor:** That's no child—that's an adult. Adults must learn to look after themselves; overprotectiveness is—
-**Researcher** (*LCE Research Team*): Boss!
+**Badacz** (*Zespół Badawczy LCE*): Boss!
 **Gregor:** …….
 **Gregor:** Sorry about that.
-**Researcher:** Are you sure this is a good idea?
+**Badacz:** Are you sure this is a good idea?
 **Gregor:** Why, isn't it plain enough?
 Torn and tattered fabric of space shimmers in every corner of the room, courtesy of T-02-21-07.
 Despite that, no corner is left untouched by the gaze.
@@ -836,41 +836,41 @@ I swing the invisible hammer and block T-02-21-07's approach from one side and f
 **Gregor:** Glad I thought to reshape the hammer into a crossbow.
 **Gregor:** As I don't have the aptitude to wield two hammers at once...
 **Gregor:** ... the better option is to switch between them and use only one at a time.
-**Researcher:** Concluding test now.
-**Researcher:** ... Boss. Are you sure about partaking in the mission?
+**Badacz:** Concluding test now.
+**Badacz:** ... Boss. Are you sure about partaking in the mission?
 **Gregor:** Never been more certain. Oh, but don't you even think about tagging along.
 **Gregor:** Because there's a beast in that forest.
 
 ## P11215 — LCE E.G.O:: AEDD
 
-**Gregor** (*LCE Research Team Chief*): So, you've yet to handle any Abnormality management work.
-**Novice Researcher** (*LCE Research Team*): No, sir! I haven't been... assigned anything yet. That's what, uh, Researcher...
-**Yi Sang** (*LCE Research Team*): Yi Sang.
-**Novice Researcher:** Ah, yes. That's what Researcher Yi Sang told me the other day.
+**Gregor** (*Główny badacz Zespołu Badawczego LCE*): So, you've yet to handle any Abnormality management work.
+**Nowy badacz** (*Zespół Badawczy LCE*): No, sir! I haven't been... assigned anything yet. That's what, uh, Researcher...
+**Yi Sang** (*Zespół Badawczy LCE*): Yi Sang.
+**Nowy badacz:** Ah, yes. That's what Researcher Yi Sang told me the other day.
 **Gregor:** Hmm... I see. Here, take this.
-**Novice Researcher:** Uh...
+**Nowy badacz:** Uh...
 **Gregor:** Call it a tradition of sorts. In our team, the individual who has made the most... yes, "aggressive" projection of the day's expected yield buys coffee for everyone in the team.
-**Faust** (*LCE Research Team*): Amending in the spirit of accuracy, it is the individual who has made the most "far-fetched" projection of the day's expected yield.
+**Faust** (*Zespół Badawczy LCE*): Amending in the spirit of accuracy, it is the individual who has made the most "far-fetched" projection of the day's expected yield.
 **Gregor:** I'd rather not argue over semantics when we're effectively saying the same thing.
 **Faust:** I sense an ulterior motive on your part to obscure the overwhelming margin of error in your calculations.
 **Gregor:** ... Take the cup already. My hand's starting to burn.
-**Novice Researcher:** Oh, sorry!
+**Nowy badacz:** Oh, sorry!
 In the dim hallway, a coffee vending machine stands out with its conspicuous glow among the few flickering lights.
 The child and the other children—his teammates—are gathered around the coffee machine, each holding a cup as they always do during late-night overtime.
 Tonight, there are four of them, with the newly assigned researcher joining the circle.
 **Yi Sang:** Miss Faust, perhaps you would want to refrain from provoking our team leader so excessively.
 **Yi Sang:** You are well aware that, were it not for the three procedural errors that have occurred earlier this day, the team leader's calculations would have aligned ideally.
-**Novice Researcher:** Oh, wait...
-**Novice Researcher:** It was me, wasn't it...? The work I did during my training today...
+**Nowy badacz:** Oh, wait...
+**Nowy badacz:** It was me, wasn't it...? The work I did during my training today...
 **Gregor:** Are you not going to take the cup?
 The child casually pressed the coffee into the novice researcher's hands, preemptively stifling the newcomer's apology before it even escaped his lips, then lit up another cigarette.
 **Gregor:** Another uncontrollable variable, I suppose. I don't normally factor in mistakes into my calculations regarding projects of this nature. It's my blind spot that these two often exploit to outmaneuver me in our wagers.
-**Novice Researcher:** ... I'm sorry.
+**Nowy badacz:** ... I'm sorry.
 **Gregor:** Not really something that warrants your apology, is it?
 The child took a sip of coffee and studied the newcomer with a calm expression.
 That composed gaze stirred a faint hope in the novice researcher—that the Research Team Chief might offer something encouraging, perhaps a remark or two about how everyone has to start somewhere and that mistakes are simply part of the journey. However...
 **Gregor:** Whether or not you are a natural-born genius is hardly a variable within your control. The fault lies with me for expecting the rest of humanity to perform at my level.
-**Novice Researcher:** Oh. I see...
+**Nowy badacz:** Oh. I see...
 The newcomer could only stand there, stunned into silence. There was not a trace of arrogance in the child's tone—the child's words were delivered so matter-of-factly, as though he were stating some of the most obvious, common-sense facts about the world.
 **Yi Sang:** Pray understand. As you have surely perceived, no ill intent resides in his speech.
 **Gregor:** Did it sound as though I were being spiteful?
@@ -883,22 +883,22 @@ They knew that the child could leave a rather unpleasant impression...
 ... but they also knew that it only takes a brief time together for people to realize that he is, in fact, a man with a heart of gold.
 And that, if anyone were ever to hear about the past he'd had to live through...
 ... the unpleasant first impression would melt into sympathy and a quiet wish for his peace of mind.
-**Novice Researcher:** ... ry.
-**Novice Researcher:** I'm sorry, I'm sorry, I'm so sorry...
+**Nowy badacz:** ... ry.
+**Nowy badacz:** I'm sorry, I'm sorry, I'm so sorry...
 A few days later...
 The familiar warning siren rang out, followed by the sound of hurried footsteps racing through the research team's hallway.
 **Gregor:** No need to be so harsh on yourself. Confusing a managerial work with another has happened 3 or 4 times, I'd say, since the establishment of the LCE Department.
 **Gregor:** As a point of fact, however, the researchers responsible for those mistakes are no longer with us in this department.
-**Novice Researcher:** Ahh...
+**Nowy badacz:** Ahh...
 While the child and his teammates in E.G.O gears dispatched the Peccatula one by one, the novice researcher could only cower behind them—whether due to inexperience with the newly assigned E.G.O gear, or from sheer panic.
 **Yi Sang:** Miss Faust. The most rational solution would be for me to handle the Peccatulum Irae.
 **Faust:** Then I leave it to you.
 **Faust:** It tends to lunge and charge without warning. You'll want to make sure it doesn't reach your junior.
 **Yi Sang:** There shall be no such concern...!
-**Novice Researcher:** I'm sorr— No, no, this isn't the time to be saying that...
+**Nowy badacz:** I'm sorr— No, no, this isn't the time to be saying that...
 **Gregor:** Good. Glad to see you recognize that. If you've got time for apologies, then use it to observe and learn from your seniors.
 **Gregor:** Don't trouble yourself with what I am doing. It is, in any event, a caliber not easily attained by ordinary minds such as yours.
-**Novice Researcher:** ... I promise, once this is over, I'll focus on analyzing E.G.O and do better. It's time I learned to carry my own weight...
+**Nowy badacz:** ... I promise, once this is over, I'll focus on analyzing E.G.O and do better. It's time I learned to carry my own weight...
 **Gregor:** Others will be carrying your body weight if you keep speaking as though you are leaving your last words.
 **Yi Sang:** Chief Gregor... Ngh! Are you not yet finished?
 **Gregor:** Almost done here.
@@ -918,7 +918,7 @@ And on such days... the child busies himself, gathering fresh data for his resea
 **Gregor:** At any rate, I imagine I will soon arrive at the answer through my own inquiry... we can revisit the subject then.
 **Yi Sang:** Hah...! Might you be arranging another experiment that erodes your own life in the process?
 **Gregor:** *'The deceased employee's corpse has been collected and transported to a designated site within the Research Facility.'* If my life is to conclude as nothing more than so tedious a line in a death report, I would much rather leave behind a corpus of data bearing my name.
-**Novice Researcher:** T-Team Leader... Someday, I'll develop the same conviction as you...
+**Nowy badacz:** T-Team Leader... Someday, I'll develop the same conviction as you...
 **Yi Sang:** Pay no heed to such words. You have scarcely donned that white coat for long, and already you would make of it a burial shroud... I have no wish to be handed the death report of my junior.
 **Gregor:** You took the words right out of my mouth, Yi Sang. Don't think I haven't noticed you walking that fine line between fearlessness and foolishness, especially with those Attunement Level experiments...
 **Yi Sang:** Ahem...
@@ -935,20 +935,20 @@ And the second is that...
 **Gregor:** I only allow myself to say these things to you... because you're my team.
 ... beneath that frosty veneer, he is someone who cares more deeply for his team than anyone realizes.
 
-## P11216 — Biuro Świtu Rep
+## P11216 — Szef Biura Jutrzenka
 
 With every breath I took, the acrid air around me burned my throat.
 Cries of pain, sorrow, and fear rang out from every direction, and other indescribable horrors overwhelmed my senses as the thick blanket of smoke squeezed the oxygen out of the air.
 The smoke permeated everything—even in fields of battle packed full with the spray of blood and scattering shrapnel, clashing blades and bullets whizzing past comrades and enemies both, the miasma found the cracks to suffuse.
 ... We used to call its stench the "scent of humans."
-**Gregor** (*Dawn Office Rep*): Ooh, here comes my daily fix!
-**Sinclair** (*Dawn Office Fixer*): Ah, let me set it on your table, Master... It's hot—you don't want to burn yourself.
+**Gregor** (*Szef Biura Jutrzenka*): Ooh, here comes my daily fix!
+**Sinclair** (*Fikser Biura Jutrzenka*): Ah, let me set it on your table, Master... It's hot—you don't want to burn yourself.
 **Gregor:** Listen, Kid. There's really no need to baby me like that.
 Years have passed since that smoke left its final mark on my memory, and now I'm leading a small Fixer Office where I nurture and train pupils of my own.
 I wonder what my younger self would think if he saw me as I am now.
 Could he ever have imagined this kind of life?
 The kind of prosaic, peaceful life where I get to sit in a cool, air-conditioned room and sip on a pleasantly warm cup of ssanghwa-cha my pupil brewed?
-**Faust** (*Dawn Office Fixer*): He has a point, Sinclair. Perhaps it would be best for your career prospects if you redirected the focus of your endeavors onto tasks that more befit the responsibilities of a Fixer, rather than that of a tea-brewer.
+**Faust** (*Fikser Biura Jutrzenka*): He has a point, Sinclair. Perhaps it would be best for your career prospects if you redirected the focus of your endeavors onto tasks that more befit the responsibilities of a Fixer, rather than that of a tea-brewer.
 **Faust:** Brewing ssanghwa-cha can't possibly be so important a task that you would spend the time every morning to carefully analyze your superior's mood and choose which toppings would suit his palate.
 **Sinclair:** W-well... Still, I think I'm pretty good at it, so...
 Could he have imagined the kind of sedate life where I get to enjoy a hearty chuckle every now and then, watching the shenanigans unfold as my pupils passive-aggressively throw jabs at one another about what are, ultimately, frivolities?
@@ -1002,53 +1002,53 @@ Enough... time has passed now, anyway.
 I was a part of a detachment—perhaps a rather too grand a name for what really was a hastily assembled group of Fixers with even the remotest preparations against the damage of fire and heat in the War.
 We were a bunch of ragtag soldiers at best, but I won't deny that there was an air of unwarranted confidence among us, given that all we needed to do was burn up a pair of wings.
 But that day, on that hill...
-**Dependable Section Director** (*Liu Association*): We ain't falling back here! Push the line forward!
-**Levelheaded Fixer** (*Liu Association*): Infestation zone cleared! Regroup and rendezvous with the Section Director and—
-**Inspiring Fixer** (*Liu Association*): Calling all recruited Office Fixers, we can do this together! Our right flame wall needs reinforcement!
+**Niezawodny dyrektor** (*Stowarzyszenie Liu*): We ain't falling back here! Push the line forward!
+**Opanowany fikser** (*Stowarzyszenie Liu*): Infestation zone cleared! Regroup and rendezvous with the Section Director and—
+**Dodający otuchy fikser** (*Stowarzyszenie Liu*): Calling all recruited Office Fixers, we can do this together! Our right flame wall needs reinforcement!
 A monstrosity of evasive abilities bordering on precognition and offensive capabilities that, with a single hit, could all but guarantee instant death.
 That was one of the decisive weapons of G Corp., and Liu Association was selected specifically to handle it.
 I was probably stronger than each individual Liu Fixer, but...
-**Levelheaded Fixer:** One set of wings reduced to ashes! Just one more push, and—
-**Dependable Section Director:** Don't let your guard down, Team. Stay alert.
-**Gregor** (*Fixer*): Huh, looks like we might actually have a chance.
+**Opanowany fikser:** One set of wings reduced to ashes! Just one more push, and—
+**Niezawodny dyrektor:** Don't let your guard down, Team. Stay alert.
+**Gregor** (*Fikser*): Huh, looks like we might actually have a chance.
 ... there's really no point in measuring individual merit when it comes to Liu Fixers.
 The moment an all-out battle began, they came together with combined fluidity not unlike that of a single organism—a dragon, charging through the enemy forces under the Section Director's command...
 and it wasn't long before their flames dominated the entire battlefield.
 For a moment, the situation seemed so favorable that I began to hope we might defeat this foe without needing reinforcements...
 ... and with how things looked, this enemy was definitely on its back foot—we would be able to seize victory with just a little more effort.
-**Dependable Section Director:** Enemy altitude's down, but velocity remains constant.
-**Levelheaded Fixer:** Its erratic movements haven't slowed at all either, Director. Goddamn bug...
-**Dependable Section Director:** Its airborne vertical maneuverability won't be diminished much, even if we somehow manage to burn all its wings.
-**Dependable Section Director:** ... I see. The point of this operation was to prevent high-speed airborne escape.
+**Niezawodny dyrektor:** Enemy altitude's down, but velocity remains constant.
+**Opanowany fikser:** Its erratic movements haven't slowed at all either, Director. Goddamn bug...
+**Niezawodny dyrektor:** Its airborne vertical maneuverability won't be diminished much, even if we somehow manage to burn all its wings.
+**Niezawodny dyrektor:** ... I see. The point of this operation was to prevent high-speed airborne escape.
 But whatever possible scenario we could come up with based on common sense...
 ... did not apply to a decisive weapon of a Wing.
-**The Lord of Flies** (*G Corp.*): *This* is the famous flame of Liu?
-**The Lord of Flies:** Slower than I imagined.
+**Władca Much** (*G Corp.*): *This* is the famous flame of Liu?
+**Władca Much:** Slower than I imagined.
 The raging, seemingly impenetrable wall of fire flickered as it danced, inadvertently revealing the most minuscule of openings—and the monster's eyes caught sight of two Liu Fixers.
 And in the blink of an eye, they were gone.
 Before most of the Fixers could even comprehend what had happened,
 I ran desperately to block the beginnings of a growing rupture in the formation...
 **Gregor:** ... Hey! It's right above you! Swing up!
-**Dependable Section Director:** Gah?!
-**The Lord of Flies:** You swung, but with a... curious delay. Was he your favorite?
-**Dependable Section Director:** You... You fuck!
-**Levelheaded Fixer:** Director, don't let that monster get to you! Calm yourself and re— Aagh!
+**Niezawodny dyrektor:** Gah?!
+**Władca Much:** You swung, but with a... curious delay. Was he your favorite?
+**Niezawodny dyrektor:** You... You fuck!
+**Opanowany fikser:** Director, don't let that monster get to you! Calm yourself and re— Aagh!
 Once a crack begins to split open, it only grows into a rift.
 Without moving as one in organic, fluid motion, the flames will scatter into mere cinders—no longer merged as a flame dragon.
 The monster turned the tide, taking cover behind the fire and heat haze that obscured not only its vision, but ours too. Fixers of mediocre ability, scattered across the battlefield, served only as hostages or meat shields for the monstrosity.
 Before we could even complete our initial goal of burning its wings...
-**Dependable Section Director:** Haha...
-**Dependable Section Director:** G Corp. bastards... Just what the hell... have you created...?
-**Tensed Colleague** (*Liu Association*): Director!!!
+**Niezawodny dyrektor:** Haha...
+**Niezawodny dyrektor:** G Corp. bastards... Just what the hell... have you created...?
+**Spięty kolega** (*Stowarzyszenie Liu*): Director!!!
 ... the Lord of Flies descended upon the dragon's head and crushed it to a pulp.
 Our forces were minutes away from complete annihilation. I had to do something—so I ran up to the front of the line and rallied the troops.
 **Gregor:** Regroup here, to me!
 **Gregor:** You know who I am! We even had a quick meet-and-greet, remember?!
 **Gregor:** All of you are now under my command! Focus entirely on providing me support, and I swear I'll burn that fucking vermin's remaining wings to ash!
-**Tensed Colleague:** ... You're not our Section Director. We work with him best. I doubt you can fill his boots.
+**Spięty kolega:** ... You're not our Section Director. We work with him best. I doubt you can fill his boots.
 **Gregor:** Maybe, but you, me—we're not exactly flush with options, are we?
-**Tensed Colleague:** No, guess not.
-**Tensed Colleague:** ... Fine, we'll march with you. Lead us.
+**Spięty kolega:** No, guess not.
+**Spięty kolega:** ... Fine, we'll march with you. Lead us.
 The world was on fire, and we were trapped in a flaming cage.
 The sky above was nothing but pitch-black darkness. Smoke from fires and smoke that smelled of humans mingled, creating a horrible, crimson eye of a noxious storm I could hardly describe in any fitting words.
 But I was the leader on the hill now. And so, I imitated the dragon's head to the best of my abilities.
@@ -1068,7 +1068,7 @@ The situation seemed rather hopeless, but I was young at the time. I still had t
 So I gathered whatever strength I had left in me—all the muscle memory, all the training I've done up to that moment—and held it all in my hand.
 **Gregor:** ... Hey, Fly bud. I don't know if you've been keeping track of the time, but...
 **Gregor:** The sun'll be peeking over the horizon soon. Just look at how the faintest blue is starting to encroach into the black night...
-**Gregor** (*The Fixer at the Crack of Dawn*): ... heralding the crack of dawn.
+**Gregor** (*Fikser o brzasku*): ... heralding the crack of dawn.
 The heated blade draws a beautiful pattern as it cleaves through space before me under the distant sky.
 But the reach of my blade is too short to strike the monster.
 It evades to the side with ease, and regurgitates a stream of corrosive fluid...
@@ -1078,11 +1078,11 @@ It evades to the side with ease, and regurgitates a stream of corrosive fluid...
 I could feel its fluid spreading, eating away at my torso, from shoulder to hip.
 But at the same time, so does the space my purest resolve and sword has rent through, its sundered fabric melting away as though by flame...
 ... and the fly's wings that were touching the very tip of my blade's arc fall apart, its sliced segments melting away.
-**The Lord of Flies:** Now *that*, I didn't see coming...
-**The Lord of Flies:** But what will you do now? It seems you are now out of options.
+**Władca Much:** Now *that*, I didn't see coming...
+**Władca Much:** But what will you do now? It seems you are now out of options.
 **Gregor:** I didn't quite imagine it happening like this, but... at least they made it in time for the sunrise.
 **Gregor:** Say hello to my reinforcement... and your death.
-**The Lord of Flies:** ...!
+**Władca Much:** ...!
 **???:** ... Weakling.
 Though the battle was fierce, all we managed to do at the end of the day was cut off its means of escape.
 And the "reinforcement" Command decided to send out was but a single combatant. A *single* combatant to face this insurmountable foe who was still armed with unpredictable movements and a seemingly bottomless well of stamina.
@@ -1127,7 +1127,7 @@ The Floor Manager I met down on B2F was a relaxed, easygoing... "person." That w
 He smelled faintly of stale cigarette smoke, and where one arm should've been, he had this ugly thing that looked an awful lot like an insect's leg. It put me off a little, sure, but by Grand Magasin standards? I figured I'd be fine.
 **Dubois** (*Le Kaki*): Uh, yeah... I'm pretty sure I have.
 **Gregor:** Good, good. That's a weight off my mind... It means He still wears the shroud I made for Him.
-**Dubois:** Wait, you made it? That's funny... I could've sworn they said the Skein Nest spins nothing but thread all season.
+**Dubois:** Wait, you're the one who made it? That's funny... I could've sworn they said the Skein Nest spins nothing but thread all season.
 **Dubois:** That's what I came for, actually. Some thread to sew my piece together...
 **Gregor:** Don't you worry, you've come to the right place. And whoever told you that had it right, too. A few seasons back, thread was the whole business that made this place go 'round.
 **Gregor:** Nothing stopping me from taking your order right now... So. What is it you want?
@@ -1162,7 +1162,7 @@ Then he said:
 **Gregor:** That's where this curiosity of yours stems from, isn't it? Well, then... this in-progress work of yours calls for two-ply at the very least. Tell me if I'm wide of the mark.
 **Dubois:** Actually, I was going to ask your advice about all that, too...
 **Dubois:** But hearing you talk, I can see how that kind of thread would suit what I'm making.
-I guess that was what I wanted, after all. A desire of my own, you might say.
+I guess that's what I want, after all. Something like... a desire of my own.
 **Gregor:** ... As for me, well.
 **Gregor:** Used to be I'd sit here in my nest, spinning thread and listening to whatever stories came my way. Not much else to it.
 **Gregor:** I had the Voice of Fate talking me through it. Where to start, how to go about it, the thread to spin... always there to tell me what I ought to spin next.
@@ -1210,16 +1210,16 @@ I hadn't told him the first thing about the thread I wanted. Still, when he head
 | 11202 | Południowa Sekcja 6 Stowarzyszenia Liu: historia Gregora | PL |
 | 11203 | Zastępca kierownika pierwszej klasy G Corp.: historia Gregora | PL |
 | 11204 | Pomoc kuchenna R.P.M.: historia Gregora | PL |
-| 11205 | Fikser Warsztatu Różanego Klucza: historia Gregora | EN (fallback) |
-| 11206 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora | EN (fallback) |
-| 11207 | Pierwszy oficer Piratów Podwójnego Haka: historia Gregora | EN (fallback) |
-| 11208 | Kapitan Klanu Kurokumo: historia Gregora | EN (fallback) |
-| 11209 | Dziedzic Rodu Edgarów: historia Gregora | EN (fallback) |
-| 11210 | P11210 | EN (fallback) |
-| 11211 | P11211 | EN (fallback) |
-| 11212 | P11212 | EN (fallback) |
-| 11213 | P11213 | EN (fallback) |
-| 11214 | P11214 | EN (fallback) |
-| 11215 | P11215 | EN (fallback) |
-| 11216 | P11216 | EN (fallback) |
+| 11205 | Fikser Warsztatu Różany Klucz: historia Gregora | PL |
+| 11206 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora | PL |
+| 11207 | Zastępca kapitana Piratów Dwóch Haków: historia Gregora | PL |
+| 11208 | Wicedowódca Klanu Kurokumo: historia Gregora | PL |
+| 11209 | Dziedzic Rodu Edgarów: historia Gregora | PL |
+| 11210 | P11210 | PL |
+| 11211 | P11211 | PL |
+| 11212 | P11212 | PL |
+| 11213 | P11213 | PL |
+| 11214 | P11214 | PL |
+| 11215 | P11215 | PL |
+| 11216 | P11216 | PL |
 | 11217 | P11217 | EN (fallback) |

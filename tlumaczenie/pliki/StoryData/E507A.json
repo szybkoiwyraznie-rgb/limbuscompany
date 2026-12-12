@@ -1,0 +1,449 @@
+{
+  "entries": {
+    "dataList[id=10].content": {
+      "pl": "Milczeć!",
+      "kr_sha256": "1c9646cc19181cffa82569fdacd248c35e7df582507ba55421a516d05cfcaf72",
+      "en_sha256": "dbb971cf7eb081ef6c8eb572a917eb1e68a25411e3583cd273b6a5f4ce63df12"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie waż się tak mówić o Kierowniku! Bezczelny typ!",
+      "kr_sha256": "052aaf6c5509d3eed9180ea3a1e3080c55119d62a9a9e009004491ebabef12f6",
+      "en_sha256": "ef3eddc37cddfbe5065d1341d20f05cf43db4ee03138b78f5a6be3838d98ad6c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Iiik! Zawiniłam, zawiniłam!",
+      "kr_sha256": "5cbcadb7e8ec2d2a3bbff78b2b449f7ff0f042e57434f3c40a1767d67acbcc5f",
+      "en_sha256": "b7646c726e9889198c68cd2c7d0674087901c1baa7d74a70a43cae162676fbbc"
+    },
+    "dataList[id=13].content": {
+      "pl": "Scena bardzo podobna do tych, gdy w dzieciństwie beształa mnie matka.",
+      "kr_sha256": "835592c654fcd232012e03759c12a3c4a125d7c4eba3b1a8c604e3e07a7a8d87",
+      "en_sha256": "320e137601829f323c8e2f3a9b0dfe73b5936fbe2bfd4897e9f637daeb99734b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Bura Outis ani myślała zmierzać ku końcowi…",
+      "kr_sha256": "c09df8dce726e933d5a57c8f91faf1547e180f988cf2003be9851a6bbab4e75a",
+      "en_sha256": "c37d377d449e829a4d725717f4412279b235030241b3fa2480a85aeb74d6f1bc"
+    },
+    "dataList[id=15].content": {
+      "pl": "…a tamtych dwoje, najwyraźniej przytłoczonych, już od dłuższej chwili milczało ze zwieszonymi głowami.",
+      "kr_sha256": "58a52793ba2f2c91f313bc4eae13bdd1e23f7343e2bf9eeb8f522eaf5f67d684",
+      "en_sha256": "5be7ece6416b6a900d16b8d77531b93ed36d0342f7e9f95ad69a22b576c41938"
+    },
+    "dataList[id=16].content": {
+      "pl": "Mnie… zaczęło gryźć sumienie, więc postanowiłem na chwilę zajrzeć gdzie indziej.",
+      "kr_sha256": "67273ffb99e7c8dd23e97c735cba3f0474485edda9a652539a7cd398b31361c3",
+      "en_sha256": "dbe9f5a82e426e96307fde36ea8e8961cbfa2cb8ae3bbf28a5b1e9143c4b957b"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Z Crayon wszystko w porządku…?>",
+      "kr_sha256": "2597c243649b7a883a7fec9cb8b83bd4dc959e91d73b5085ba68dcdd91b9b409",
+      "en_sha256": "10b8194e0d6e8c20f0c822f064edf572162241ce1b29c726925f8768667472b9"
+    },
+    "dataList[id=18].content": {
+      "pl": "Tak. Po prostu na chwilę zemdlała z powodu nadmiernego wstrząsu psychicznego.",
+      "kr_sha256": "9abf9e8c49d307f4670e9bb4d824fd718402cbef68c2737672e49088a08b923e",
+      "en_sha256": "5f240e1b5d45cbe09c02d6d495a75f7b376cc058b1cf151d047f572fe6ea4a8f"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=22].content": {
+      "pl": "Jakim sposobem trafiła panienka w takie miejsce?",
+      "kr_sha256": "c76d9ca74d9e04fc963c5c39c9f5d2c1f53db3aa9d2a0b00b1e99b8db01341b6",
+      "en_sha256": "1b3d93939ff4e0b54ad4af4c9f8a0dfa7e526fa015e4a85a650f103a0c26ed2c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Jesteś… człowiekiem, tak? I to naprawdę Peryferie?",
+      "kr_sha256": "0c4a1052c44218a777534c5b01eb21854dfe3220831c28fef01983bbc2c2cf9a",
+      "en_sha256": "fa995d9aecccf96dfa5a8fa9d4b5ad60357c1481e467f002a38a2bbbc4838f23"
+    },
+    "dataList[id=24].content": {
+      "pl": "Crayon, zasypana gradem pytań, wyglądała na nieco zagubioną, ale wkrótce zaczęła powoli mówić.",
+      "kr_sha256": "8e403cd7ef11c479a58a6a1750fbc4a1b14ea8a237b7dad79ecb9ebcfde16e89",
+      "en_sha256": "e163681eba5def00eac67f09ecb71e623a4df3d24d41a51cffedde0b1c2c740b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Czyli… państwo naprawdę są z Miasta.",
+      "kr_sha256": "181e90905ff91aead2663dd276b326085c230f39b8996a9fb240f453ef7ab834",
+      "en_sha256": "52e4b5ed57ee8b8e65a5fc14e816bce9562e2182b91362a16124edfb26612535"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ja jestem z wioski na północy Peryferii… z Chmurnej Wioski.",
+      "kr_sha256": "22dd2586e56a02c0101fa3074b8d5e657f15a3b6457160451934aa37234dd595",
+      "en_sha256": "f8a8d5e4b3fa9010ab47e488d005e22d20fe46ea62d49eb13f80759cec15644e"
+    },
+    "dataList[id=27].content": {
+      "pl": "Czy na Peryferiach jest dużo takich… potworów jak te gnomy? Które jeszcze gadają ludzkim głosem?",
+      "kr_sha256": "dc968d20de97358ff051b29df8774a9e13ad1d3d2659ffd16426c794fb7f330a",
+      "en_sha256": "2bcffe9c08f1a81a9bdb0417200fa0f9ca795f5bc79655bc255e5b0ac493db55"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tak. Nie tylko gnomy… jest dużo różnych potworów. Niektóre widziałam sama, a w opowieściach starszych z wioski jest ich jeszcze mnóstwo.",
+      "kr_sha256": "2117bbcf9a3a30f22b295a91f704b4779ca4d500638b7522d661404c51aed136",
+      "en_sha256": "0ab5a6bfc82fa2c417985129c24eff3bcb4e7471adbdacffe91223015f4c4cff"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nasza wioska to jedno z miejsc zbudowanych po to, żeby się przed nimi chować.",
+      "kr_sha256": "a4ec07cd8c06a20c73c0e4489f852b201fb67e559d926daf9a7c95bc1f9cb77b",
+      "en_sha256": "ab826d47e5d69721c66e3eda892999de7f3114e05495acfff2811dd1059bcc2f"
+    },
+    "dataList[id=2].content": {
+      "pl": "Walka dobiegła końca.",
+      "kr_sha256": "9ccd9ffff4e2bdd4f9449b7e7d2a3d62266e7736869405912e9a37707448e392",
+      "en_sha256": "d45a415c057b1f07de961031542f0dbf664d161c2697228e0ab0800101ab150b"
+    },
+    "dataList[id=30].content": {
+      "pl": "Dzisiaj też… normalnie o tej porze szykowalibyśmy wszyscy razem kolację w wiosce.",
+      "kr_sha256": "079fc5a22a710e8b2056e93f005e7e008418f38e30834d751d0373e2b26bc5a3",
+      "en_sha256": "ecfd2fb3a484fbb42c7c3b98c8edb0831e646d9a9b68bd4ccb4fa7b749511197"
+    },
+    "dataList[id=31].content": {
+      "pl": "A tu nagle na was napadli.",
+      "kr_sha256": "1584be40fdca282b687cc0946eb66a4b61e3779a743901234bf49c12a69e8bd7",
+      "en_sha256": "69a46bb74421c2b14a1d74ee294d20c97742eeff0df7696c146c88d9be0efeae"
+    },
+    "dataList[id=32].content": {
+      "pl": "Tak… Akurat kiedy Łowców nie było…",
+      "kr_sha256": "2cf7405a35d693f924790e912114aa53bc41a995e5dbfbad9e77a004bebc505a",
+      "en_sha256": "5570a06d22f843c298a24f3f2150fb1c3e636b1daebda171e251946b084ca2d3"
+    },
+    "dataList[id=33].content": {
+      "pl": "Przecież to nie była pora, kiedy przychodzą potwory… dlatego myśleliśmy, że jest bezpiecznie… a one nagle wpadły na saniach i…",
+      "kr_sha256": "367f744dae8f4874613f9ac4c09f950ab55c22bc60b823dd376f84b9700e7b0d",
+      "en_sha256": "845052ae0c0179a2e46b1b82f166cc922f8565541e97710f8f213211e84b373f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Próbowaliśmy walczyć, ale prawie nikt nie dał im rady… Dużo osób zginęło. A wszystkie ciała powrzucali do worków na tych saniach.",
+      "kr_sha256": "dd5ef010c78a160b7dce271eb20ae7c4aa8c5206788c1ce3a10d3864db74cd22",
+      "en_sha256": "568ef302c9c746db65404d2724d0f746202d7da0ed32731b12d4174b1b2abf22"
+    },
+    "dataList[id=35].content": {
+      "pl": "Tak strasznie się bałam, że zemdlałam… Chyba myśleli, że nie żyję, i wrzucili mnie razem z innymi do worka.",
+      "kr_sha256": "151389d4140732085c25453c2ee298105ab4692c378ff765f23a7a758f44df91",
+      "en_sha256": "913be8b4ce4176b79b8eafa4cd52cd5d31c0e8a55796f7edcec03422c9521e9c"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ech… Musiałaś nam opowiadać o czymś takim. Przepraszam.",
+      "kr_sha256": "fe6ce77c942144d3eced3e99b7865eb2331381b6b22f6dba2e123ba7ad808dd9",
+      "en_sha256": "81f95903b89d15d076120f53989508d556e9b9f0507a1e1a56e3392a298a934e"
+    },
+    "dataList[id=37].content": {
+      "pl": "N-nie, nic nie szkodzi… A czy… ja też mogę o coś zapytać?",
+      "kr_sha256": "7df99058a519846ee124b25b888f2d8f8b4b272bcb14f3b305dbbaee7df116cb",
+      "en_sha256": "2ee045074511e06838412d382d16ac74a9803d430f5880c0dba4981259d42be1"
+    },
+    "dataList[id=38].content": {
+      "pl": "Pytaj, o co chcesz.",
+      "kr_sha256": "08b1d8b0de0fea6eeaf95dadf25d7c968a8a8228b695378360277412e74b9e2d",
+      "en_sha256": "6ea238dfa07eb607ab8622487511a1c8a03de101b5924b58d975cca3d82afc1b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Czy to prawda, że w Mieście są kredki w 48 kolorach? I że jest wśród nich złota i srebrna?",
+      "kr_sha256": "44757be3687c861096be07742b96571f06ca4a86d8176ef68abac9f2ab4c0d3b",
+      "en_sha256": "9dcf7e065b4ca481581f021ad9bf1f98ddf13a43e029ac0c5ae6292867161214"
+    },
+    "dataList[id=3].content": {
+      "pl": "Don Quixote i Heathcliff klęczeli przed wszystkimi.",
+      "kr_sha256": "0799245990df726ec51582afcee3bd7d587133bb21b9b3150d901a20da9ba992",
+      "en_sha256": "8b652f8a4ab6fecd7d1d563c08ac5610011b0b9d3323219c88030b1a0700c2e5"
+    },
+    "dataList[id=40].content": {
+      "pl": "Hm… pewnie tak…",
+      "kr_sha256": "78dcedc9e8bd314441c1e0da1f1102926dface58de30e0878946062530caf9d0",
+      "en_sha256": "dc73948f31b4fb6278858170ad483de6624664d97f357b3dcd4a252bd1d5283b"
+    },
+    "dataList[id=41].content": {
+      "pl": "I jeszcze…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=42].content": {
+      "pl": "W Mieście… mieszkają tylko ludzie, prawda? Bez takich… potworów, które chcą nas zabić!",
+      "kr_sha256": "6e138d34cdc3183b42dc2e94b55a9122770b505c9732ceb05124548b69a287fe",
+      "en_sha256": "ed04852389f57620b1d9278c3b743b66ef5cc2a1f4c70fdd5aadc10b18c533dc"
+    },
+    "dataList[id=43].content": {
+      "pl": "Hmm… To dość skomplikowane pytanie.",
+      "kr_sha256": "7ba77ae96aee026be3a3280ef5d1b30c7b6b0cac424c82e14842c71df31b6f46",
+      "en_sha256": "62f15da4bd07140daec80e901fc1b4e6b6971553c8e15abf56c2dc37cf52e419"
+    },
+    "dataList[id=44].content": {
+      "pl": "Czasem wchodziłam wysoko i stamtąd patrzyłam. I myślałam: w Mieście jest pełno pięknych świateł~ Tak strasznie błyszczących, że nie dałoby się ich narysować kolorami, które mam.",
+      "kr_sha256": "68fd42b880afd82411565e5bc6e45478a7c1e4046489572fe804550297536749",
+      "en_sha256": "d4faacf421a12420f8e8613d582c15b39953c6c018572d7de15fce71f997e4c4"
+    },
+    "dataList[id=45].content": {
+      "pl": "Zazdrościłam. Wszyscy mogą tam szczęśliwie żyć z sąsiadami i nie martwić się, kiedy napadną ich potwory…",
+      "kr_sha256": "1ba771e6fb2b136ca3c0af02bb6be886850c27fbe0332ed8fa7528c05bf84d9d",
+      "en_sha256": "1d5fccf5a209fb31d1ecbeee33b34a90738038944a3423639eb3535fe17e47eb"
+    },
+    "dataList[id=46].content": {
+      "pl": "Naprawdę nigdy nie byłaś w Mieście, co?",
+      "kr_sha256": "97543a94aacd762ea70910b93d211824b9375afe690c3aa2b946169f87bc710f",
+      "en_sha256": "5bd84c031b26fad07ad4bf28150884822d1d3da1242382eb4db19362c9fde3e8"
+    },
+    "dataList[id=47].content": {
+      "pl": "W. T. S.",
+      "kr_sha256": "8fc4e45ae3800a170cbb9362b9436e31881735712b578d222f87051b53030f38",
+      "en_sha256": "520a8422cfe634d19b81de90590796efdcc60a8e4c787a7d8499a60de3a22cdb"
+    },
+    "dataList[id=48].content": {
+      "pl": "Słucham…?",
+      "kr_sha256": "90bb27e95daa6641575c36668bfb81fb4b6e0890e248b742216506fd9699a2be",
+      "en_sha256": "c6ab038ce1c9f483b0cd2f0ccbea63cd379187aa5b87b4e471802093ea8d39f3"
+    },
+    "dataList[id=49].content": {
+      "pl": "Wszędzie to samo. Czy tu, czy tam, śmierć zawsze jest blisko.",
+      "kr_sha256": "c73b66f5b97ba22d3a6b68ead6aea96eb79192d1ecb5c0a1a1b73517e245bea6",
+      "en_sha256": "0b6fb42551105acbf5c99e5afce8a5c9112302644f6b58611116789f2914abda"
+    },
+    "dataList[id=4].content": {
+      "pl": "Pomyślałem, że może i ja powinienem się po cichu do nich dołączyć, i już się schyliłem, ale Outis stanowczo odciągnęła mnie na bok…",
+      "kr_sha256": "53d3dc706e9b3ecbc9de3ae98991be0099695ca6278177871d5e6bee1eaae1ea",
+      "en_sha256": "74874d66a377d8f1bd4ea99b242765a9de1e586c58a4c9246219e0a00ce6a61b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ojej… ale super… Proszę, jeszcze raz!",
+      "kr_sha256": "888ce9e968cd6b4d8d5e712dbdffb3af47887a393be6f2141716229b1ce37e06",
+      "en_sha256": "b4d3d27466f97d4a28e7538837cd50ef8357867d3df0b8946a7c199342750dc4"
+    },
+    "dataList[id=51].content": {
+      "pl": "<Hę? Super…?>",
+      "kr_sha256": "f883a660cd92b7bd68ea2d67218d956585b0614706310434ace2b8a196469968",
+      "en_sha256": "4827dd352dde0c7e22294be302bf3ceb9314e7a27dbe46b52cca5da952004c71"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Ach! I jeszcze… nie widzieli państwo w pobliżu nikogo innego?",
+      "kr_sha256": "a8f24dade89e3054fe500524e3a14a53f69275a21f6119a7e660458739d48272",
+      "en_sha256": "7069dd14ebeea88f9a2fbbb5590ace6885a3093ac41e6c24d12a0bf5504722d8"
+    },
+    "dataList[id=53].content": {
+      "pl": "Chyba nie widzieliśmy tu żadnych ludzi.",
+      "kr_sha256": "0a7b44f5b7dfe395f8e054166ae76f071d330701bb2d41c2fc47fe5092d84336",
+      "en_sha256": "077d16c2ccb223e66f5cbfe82f765b89faca5a7b64743fbcfd6d20eac806a0f1"
+    },
+    "dataList[id=54].content": {
+      "pl": "Niemożliwe… Przecież na pewno przyszedł nas ratować…",
+      "kr_sha256": "1be259ae8bdfcde9a51b6307f0a510c3fc5c4ff06e84b708dc0326465ce44d91",
+      "en_sha256": "39d164f8b3c728f5f7c29ea1382768961c4d0d1549d7724f7cc91374970475c6"
+    },
+    "dataList[id=55].content": {
+      "pl": "A kto taki?",
+      "kr_sha256": "bdec0a214115259710465ddad31b2303364e75d349e61c1c06252ae08534139f",
+      "en_sha256": "5d67a568420cda3de89beb98ed740ef209d91b7b757e1921200ebcbe960c8fa9"
+    },
+    "dataList[id=56].content": {
+      "pl": "Najlepszy Łowca z naszej Chmurnej Wioski… Gdyby on był na miejscu, ten napad…",
+      "kr_sha256": "aecfe7f603383ad54c5d6f161bc4170443a769125e537f74b4935debeb22ca6c",
+      "en_sha256": "fd65d10e110f6589c61fc161659b891e26b2f47be2a8983768277433d231e5e7"
+    },
+    "dataList[id=57].content": {
+      "pl": "Wnosząc z tych słów, na Peryferiach, podobnie jak wielorybnicy na Jeziorze, żyją Łowcy, którzy zawodowo polują na potwory.",
+      "kr_sha256": "1f8032f5f61cab8ae8f995ffb864fe460e775a1d0fc3ce69219d0b18d182bdcb",
+      "en_sha256": "c840ece890a0a9ec787251d62e56fedcf68aa27dc53de8588a3fb78dcfe63778"
+    },
+    "dataList[id=58].content": {
+      "pl": "Ale… chwileczkę.",
+      "kr_sha256": "9f9fc725354822b9e334d68ad104dd02f23b6b72fc040c553eae3253865c2fb6",
+      "en_sha256": "85bf2a15b6e4449f183a24ff02345b65149d3516bae0b7b588dc579acd79fba2"
+    },
+    "dataList[id=59].content": {
+      "pl": "Przecież wyszło na to, że łapią ludzi i robią z nich takie… prezenty.",
+      "kr_sha256": "208332c34407c9f70156fafc54b56d8f67bb8d5dbf05c49fc6e3d106819ff29c",
+      "en_sha256": "07e826e8340cda471eb06542c16c8e5ac4abf2d3d75dfc45a1e2bc0b52e2b7dc"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Hm… jakoś głupio mi wobec nich.>",
+      "kr_sha256": "2eb0e9e991bf85005aac5db883dd21c5b06054a9741356e44d58e1f509311156",
+      "en_sha256": "95bbb73c8a5f62c75d44352d68b2637ab8f1dc6fe22174b6101e402ff1904d8d"
+    },
+    "dataList[id=60].content": {
+      "pl": "…To dla kogo są te prezenty?",
+      "kr_sha256": "c646cc00d583f0563935e079e18a7710f1109d428e3ff49fc50ef04a72c63fe0",
+      "en_sha256": "4cc45d6c061e0b3ae6798ca5f1caa164ebb50897184142da40f574a085239f92"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ho! Ho! Ho!",
+      "kr_sha256": "a4f55c07dc6e32ba64590290f19defcc489b20b8903e8189efa0e19a560b5947",
+      "en_sha256": "02a9c79e94a6950c96b2c2feb62ade6edf978dd2268b4141d67d2c1317a1fab0"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ależ oczywiście dla naszych biednych, grzecznych sąsiadów, którzy nigdy nie płaczą!",
+      "kr_sha256": "f779f96cd1097918134eb0a103791e6a5fa7b8c87d7f4a257619d40e8664c9c9",
+      "en_sha256": "6e7a5f3d4a0b6e95b78d2ae1346a93441acd6ca6b671127cdfaddb9bfecf6e94"
+    },
+    "dataList[id=63].content": {
+      "pl": "Kierowniku! Proszę się cofnąć!",
+      "kr_sha256": "75068234d018b8ae44bb2110a732b01e791dd0f6e696a0be175441aace0ee073",
+      "en_sha256": "fbc7ed383bcc22c38bc8a85a1811c0a54b2090c85318b33adb6bb8430236039e"
+    },
+    "dataList[id=64].content": {
+      "pl": "Zanim się zorientowaliśmy, za naszymi plecami wyrósł ogromny cień.",
+      "kr_sha256": "53b7fd01087fbde00dc491e6969b5ad29c9dfef3921e6f31d66f4d47a660fdc7",
+      "en_sha256": "ad79a155ef3264beb70531cf95f9030827f720b69a5432c343abc1dac0d7c9fb"
+    },
+    "dataList[id=65].content": {
+      "pl": "Aaa, ale mnie wystraszył! A to co znowu?!",
+      "kr_sha256": "cdf3a36c833101438e98373d31570d426afc27286601851fda5201d2b38383db",
+      "en_sha256": "33b7d3a9a600943fcfbbc1fb6952b6b89d5766498f946806bfdde07ef1b129fb"
+    },
+    "dataList[id=66].content": {
+      "pl": "Jestem Santata i rozdaję sąsiadom prezenty! Ho! Ho! Ho!",
+      "kr_sha256": "b7dbce0d2e553294ddbd67b92c6b5aaf1fee48ce0b74f49960c65123f9f818d4",
+      "en_sha256": "03ddc7254aa72805d1e4aaa74159cbdd2a826a4f755d1a0b07eacb4514176dab"
+    },
+    "dataList[id=67].content": {
+      "pl": "Olbrzymia postać w czerwonym stroju, z przerzuconym przez ramię workiem na prezenty, wielkim jak ona sama, śmiała się tubalnie.",
+      "kr_sha256": "5b4cde258c01ab27008fd98c442fbde0d214a32a4b45e2c49cd1780d33cc15df",
+      "en_sha256": "db70bd8062e4525933dee037bdd0c7f212e3ac7e4ee28fc5016e23b3bc7473ec"
+    },
+    "dataList[id=68].content": {
+      "pl": "To na pewno nie był człowiek.",
+      "kr_sha256": "8384a72558e1120485117990fce1e1524009d0b1669f4640b3615f9de29585b0",
+      "en_sha256": "d6cc49f4c2108e9a52f074f670ac1acab621f3b1b128d6627d8ad33ddeb497cc"
+    },
+    "dataList[id=69].content": {
+      "pl": "Tak! To ten! Gnomy mówiły, że to on tu rządzi!",
+      "kr_sha256": "9c5e23829dae476858c2750333d946d036507a12d3467025cce72bbaa63a5413",
+      "en_sha256": "4e7dae381e653f173d141258e8ec3faa0a8a37fae0a893066194c71759a92cc5"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Gotowam… Zaczynaj… mościa pani Outis…",
+      "kr_sha256": "05b5f778fc87348467a8be0dcc5c8ea7105b4449f408d14b9a44342039f4c17e",
+      "en_sha256": "7ccb9b26559b1b8410c2ff9cfb46ba726879d102cbf2165773ca670b6b2d38b7"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ten strój! To ten strój! Ta czerwień, której szukaliśmy…",
+      "kr_sha256": "d168a320db45042298d1291022a3bfb725857507b10e8b2b767a0a759473d3c2",
+      "en_sha256": "668831ad5aca8a5d8f49a76e5758681f839fce13ddaf0105df687b42074aee56"
+    },
+    "dataList[id=71].content": {
+      "pl": "Klęczący dotąd Grzesznicy poderwali się jednocześnie, jakby się zmówili, i zaczęli wykrzykiwać.",
+      "kr_sha256": "78883ca787b49fa8b396184cabd94a94824cdd4126bbb4c7e67e6a49b582b4d7",
+      "en_sha256": "00c34b6a88684c0225c08f00d643fa8903c59a4730fd0185738fa24d63e077ab"
+    },
+    "dataList[id=72].content": {
+      "pl": "To jest strój tego Fiksera, Czerwonego Worka…? Ej, to znaczy, że…",
+      "kr_sha256": "a56e7f9b86305bf4f03a5198eef7fe96ef6883195a86f66dd0a780913ec133f7",
+      "en_sha256": "58ed8c7f7fadfe1a5c86a0513330d845ff2e004ee785e6d43be592f76e431990"
+    },
+    "dataList[id=73].content": {
+      "pl": "N-niemożliwe… Nawet Renifer-Man!",
+      "kr_sha256": "1b6d56dde6d6c0c123d6aba6698d3994c599366b31184e6294b287139fce00cf",
+      "en_sha256": "81540488bafd3fe7d348326c7dcbabe20459f94b4c74ca9869a9227efdf6fc5e"
+    },
+    "dataList[id=74].content": {
+      "pl": "Zamknąć się! Znowu te bzdury…",
+      "kr_sha256": "5857dd8d34f38e7e862f796d1734407bbd7976f80abf4b178241e6fe5f53475b",
+      "en_sha256": "6835cec8c71174066232797d5e5920f7d1f4496c08bc1aee52df3258962ef748"
+    },
+    "dataList[id=75].content": {
+      "pl": "Outis jednym cięciem ucięła ich gadaninę, po czym zwróciła się do mnie półgłosem.",
+      "kr_sha256": "e257ff08f71004fa3884b27abe74c714e97fc08b8d1c2b59217ea455cc172411",
+      "en_sha256": "b2744cc851b9e05ade574ea6bfa5380a98011b57a9d3183e96fb581fd19114b5"
+    },
+    "dataList[id=76].content": {
+      "pl": "Kierowniku, wygląda na istotę rozumną, więc najpierw spróbuję rozmów… ale gdyby coś poszło nie tak, lepiej być gotowym do natychmiastowego starcia.",
+      "kr_sha256": "1abaeeceb1c3b8678e58305e440790f3440da50650cdda118b3dee2748563b84",
+      "en_sha256": "4699332eeee8cde344f1db17e2b599cc93dd8d3c21e3bbcea8f0ceae0132e3f3"
+    },
+    "dataList[id=77].content": {
+      "pl": "<…Tak, zróbmy tak.>",
+      "kr_sha256": "cb5cf69b9b9aab6f5373d7ea2a7bd9546f8c4b878c004dc96d5ddceceff1480e",
+      "en_sha256": "06bf50eb60bf7ac80c70ef0c57957efb0716640fd17c3e730c5ebad0eabe92ef"
+    },
+    "dataList[id=78].content": {
+      "pl": "Sąsiedzi… czyli kto? Skrzydła z Miasta albo jacyś klienci?",
+      "kr_sha256": "ecb8701b926ef7693e00ec7ef47469b9d7737e16a2739e860a76827f39093145",
+      "en_sha256": "5e6fa18afb84f7ef68a2c7c8b939fa41449d3fb4770202ccb02c838d286a4959"
+    },
+    "dataList[id=79].content": {
+      "pl": "Ho! Ho! Ho! A czy nas w ogóle wpuszczają do Miasta?",
+      "kr_sha256": "b15940dc0b0c4dcf470e6f4e1bdfe42f219cf819716136de38a758c56d5484f0",
+      "en_sha256": "726f470827f8d534dbe9f71f3ae48bb921d1ea72fc0da9cc872506f9522dfa24"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wy… Skąd się, do licha, bierze w was taka bezmyślność?",
+      "kr_sha256": "c7d41cdcb77575420ea57593c07bb9d6bcebd15b169d6e3bff54c9ffe4b8b6e9",
+      "en_sha256": "417de2259942ba33346df5a080cbddb3162465e5b92e69716e8804fdbf138262"
+    },
+    "dataList[id=80].content": {
+      "pl": "To cielsko to też gnom…?",
+      "kr_sha256": "3dde661d04284ed02af4845046d84d8afb3734a002a3a45892afd21713e89c8b",
+      "en_sha256": "5fcae415c0251769ffc6a4f7e0783e5bbadcb8289d086915492e6edda790e337"
+    },
+    "dataList[id=81].content": {
+      "pl": "Podsłuchałam gnomy… Mówiły, że tutejszy wódz to nie gnom, jeno tak zwany brodaty olbrzym.",
+      "kr_sha256": "2a9079874783f85347aec0fb7bc3aa9b5bbeeeb8c2ad5c5672ba95e55e36c758",
+      "en_sha256": "7f5e541adf3deed3e3f863bc73d9cc95fc9db963e55a922326e0db18634b0ff2"
+    },
+    "dataList[id=82].content": {
+      "pl": "Jeszcze olbrzymy… Naprawdę, czego tu nie ma.",
+      "kr_sha256": "ab19b530b105e399640720ab00679439b89191859c9f3e423ccfc581e473035e",
+      "en_sha256": "7022c4c551c19384bfb845cbceac1210c7f2315599572441f846a6c1b3b3def7"
+    },
+    "dataList[id=83].content": {
+      "pl": "Dante, to nie jest Anomalia?",
+      "kr_sha256": "6fbd0521237d03731828215641610f4853ce77ba1fd0f5829d2d7a0b58a14044",
+      "en_sha256": "980fd330194eed6413277342db80fe996662f3ae65deba5bb7701452e4384125"
+    },
+    "dataList[id=84].content": {
+      "pl": "<Nie, to nie przypomina Anomalii… ani Zniekształcenia. Prędzej to, co czułem przy wielorybach…>",
+      "kr_sha256": "9608760c600163786b40ae9f380da86d34c1af26c54af8b3c66e0fbe6d459f64",
+      "en_sha256": "b295d3c9b18a782bab23085260680b22f9a3d3933c4d9c02214aa23adb4cb654"
+    },
+    "dataList[id=85].content": {
+      "pl": "Ho! Ho! Wy też chcecie dostać prezent? Choć macie już wszystko?",
+      "kr_sha256": "bfa071d42bc8359ecb600db208f103aca1f18bb444cbd10522ae701915de19c5",
+      "en_sha256": "4af135f62e0dca86e56cfd6d7db6b66ab02fdd27bfa6618b405eeeefe0055678"
+    },
+    "dataList[id=86].content": {
+      "pl": "Nasi sąsiedzi z Peryferii odliczają dni do tego dnia. To jedyny dzień, kiedy mogą zaznać radości i pociechy, dostając prezenty zrobione z ludzi.",
+      "kr_sha256": "c3fc39760cdbec074b44352940875c1295aade2edcff915ddfa66b6634698b95",
+      "en_sha256": "c11c6d1438daab3c494d4ce875bb2a99ab7e26a582996940f412cd791ae96176"
+    },
+    "dataList[id=87].content": {
+      "pl": "Robicie zatem zabawki z ludzi i dajecie je w prezencie tym, którzy ludzi nienawidzą.",
+      "kr_sha256": "8f1f6af7217ca25f9a196378c8ea82dea80b970158ea3cce59f56283413aceb9",
+      "en_sha256": "cea316abf62a8428d03327c2411a1fcde4bde5526d84403477a712a1051611ce"
+    },
+    "dataList[id=88].content": {
+      "pl": "Z czystej dobroci serca.",
+      "kr_sha256": "f114a25aa7e2eaafb382040f686240027d20797efb7eff32d839e5ee164e42c1",
+      "en_sha256": "dd2bbce3a190380b003df6be1b86dea1df00ea590390a61f4a25aa0e7f82b805"
+    },
+    "dataList[id=89].content": {
+      "pl": "Tutaj, gdzie wszystko, co ludzie strącili w dół i wygnali, żyje stłoczone, tuląc się do siebie…",
+      "kr_sha256": "5b5342d3fddfc51f008f38f0cc342bdf2ef0165bff89842a4c642a4b5ab77add",
+      "en_sha256": "8f99d24de3f2b33833a3ceb4fef6660adb04a34f9bbb10d6952c4546f8ab84bc"
+    },
+    "dataList[id=8].content": {
+      "pl": "Czy wy w ogóle wiecie, ile Kierownik się przez was namartwił i na jakie ryzyko się narażał?!",
+      "kr_sha256": "46d0de267afbff7b8e773f0eb7cbe217f14dce4c3bdae3cde12819a5e4580550",
+      "en_sha256": "03f7169621ae9f263c3917267dce3accedf0176b699c19c023dd2549a910e615"
+    },
+    "dataList[id=90].content": {
+      "pl": "…pakujemy je zawsze z największą starannością, wkładając w to bezgraniczną nienawiść. Ho! Ho! Ho!",
+      "kr_sha256": "d1ae1b6425d71054ac7e4f82bf2191b23b9149ad57ad270cb3e7f8d4a2e8afb7",
+      "en_sha256": "45b8d1512e7c661f70827b2c55aa289daf2e6b4e8321e7692164b2b6c7d02641"
+    },
+    "dataList[id=91].content": {
+      "pl": "Rozwlekły sposób, by powiedzieć: rozmowy zerwane.",
+      "kr_sha256": "49d0de2d77ca8f5c924cd89016e27feb1258d5c2c05135aa3cd73370602b1627",
+      "en_sha256": "44768c589c3285cb22078c27c59880dda4ba06c8502386b554f1e75ea492bb94"
+    },
+    "dataList[id=92].content": {
+      "pl": "Ho! Ho! Ho! A może wolelibyście sami zostać prezentami, które komuś sprawią radość?",
+      "kr_sha256": "b88483e3ce98e19780876e119c1523bad88c0c761c7fa3027f333fb0dec87e46",
+      "en_sha256": "00e3c425142ad0c7e957dadaf3746646979a999b13704269b889aaed982669c5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tak właściwie to Zegarowy Łeb też chciał, żeby…",
+      "kr_sha256": "7f303d2235198d24d1cfce6d9c444e02945028dc32b276a4b38bc5496670d9b7",
+      "en_sha256": "2a6ce66924a23ba5d8cc33a852ceea1acf198f771c33a8d0f9b767252d38a9f2"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Queequeg, nie chcę… zerwać jeszcze z tobą…",
+      "kr_sha256": "6483fbe98a2af07a39d0e79e38b57eb8c6ff1d75d4c2ced9ca7990b2dd8850d3",
+      "en_sha256": "97a8e16c3336bfef187c72a39c7836f22028d7e286f8f22d2c76649358411abb"
+    },
+    "dataList[id=1].content": {
+      "pl": "To wszystko przez ciebie, Ishmael!",
+      "kr_sha256": "a15da856a4b2bc90f39b28a97dee16c36d7797cba4c4c8063537f958bcb0ba4a",
+      "en_sha256": "b6162d528990b594996a71737f3e4a5663591831a81e4214bdaed5281f57c578"
+    },
+    "dataList[id=2].content": {
+      "pl": "Stało się tak, bo na siłę próbowałaś wydobyć jej głęboko pogrzebane serce!",
+      "kr_sha256": "7dfb12816a9674d01edcc18a27eae3295c712e3ab3ffe87de675614a899cec65",
+      "en_sha256": "4a010a626b646ad15212e329527996b56aa49d903d29050e13afd3367bf08a28"
+    },
+    "dataList[id=3].content": {
+      "pl": "Znowu! To twoja wina, Ishmael!",
+      "kr_sha256": "d9d84a6a90f9d84bca4677878a8ff27e830f36d42ff6a8eb03c37aecd6cf035b",
+      "en_sha256": "389e0bba0db9f18909096aaa028ce580a13cbbb36028426e8859278af1c1aaa0"
+    },
+    "dataList[id=4].content": {
+      "pl": "Patrz dobrze, jak wiara, którą budowała z takim trudem, żeby nie zostać syreną, rozpada się, a ona umiera, bielejąc!",
+      "kr_sha256": "1946b822040ac1eefedee6610b3a057baec73a94b481a996bd7304e87aaf0b80",
+      "en_sha256": "7734a24ca8f39d51a82a74689e298e85acaac55b75ea08c4d4668748d9d75e9e"
+    }
+  }
+}

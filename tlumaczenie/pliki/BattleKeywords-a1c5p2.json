@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePbBe].name": {
-      "pl": "Zemsta",
+      "pl": "Odwet",
       "kr_sha256": "808288a75656d34867bdc260e5f3b8bfc53074f46dd0cfaea6ed5c01481ebc55",
       "en_sha256": "f67321dac096b3ad1e49b55231663e26f3f9d96efafe79d75719a6eb72fc5caa",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePbBf].name": {
-      "pl": "Zemsta",
+      "pl": "Odwet",
       "kr_sha256": "808288a75656d34867bdc260e5f3b8bfc53074f46dd0cfaea6ed5c01481ebc55",
       "en_sha256": "f67321dac096b3ad1e49b55231663e26f3f9d96efafe79d75719a6eb72fc5caa",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePbBi].desc": {
-      "pl": "Na koniec tury traci 1 ładunek\nDopóki aktywny jest ten efekt, obrażenia od Umiejętności oraz obniżenie Progu Oszołomienia z Wyładowania Wstrząsu są potrajane.\nJeżeli przy znikaniu tego efektu jednostka nie jest oszołomiona, na początku następnej tury zyskuje 5 Wzrostu Obrażeń",
+      "pl": "Na koniec tury traci 1 ładunek\nDopóki aktywny jest ten efekt, obrażenia od Umiejętności oraz obniżenie Progu Przełamania z Wyładowania Drżenia są potrajane.\nJeżeli przy znikaniu tego efektu jednostka nie jest przełamana, na początku następnej tury zyskuje 5 Wzrostu Obrażeń",
       "kr_sha256": "f84d71fbaa0503ed9cb1f33e0cbdae3ca4803e90f1c6dbbbbcfd3eaddc52f06f",
       "en_sha256": "5ba313a07884402d2568d8ab4c60af94e1390b32f21701d502e176089d94f4cd",
       "origin": "ai"

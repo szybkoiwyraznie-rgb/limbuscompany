@@ -7,7 +7,9 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -23,45 +25,47 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    |           Sezon | Grzech wyróżniony | Słowa kluczowe |
-| -------: | ------------------------------------------- | --------------: | ----------------- | -------------- |
-|        0 | LCB Sinner                                  |               0 | Pride             | Rupture        |
-|      000 | Blade Lineage Salsu                         |               0 | Glut.             | Poise, Bleed   |
-|       00 | Zwei Assoc. South Section 6                 |               0 | Gloom             | Tremor         |
-|       00 | Los Mariachis Jefe                          |               1 | Sloth             | Poise, Sinking |
-|      000 | The One Who Shall Grip                      |               1 | Wrath             | Bleed, Burn    |
-|       00 | Lobotomy E.G.O::Red Sheet                   |               2 | Lust              | Rupture        |
-|       00 | Molar Boatworks Fixer                       |               2 | Gloom             | Tremor         |
-|      000 | Cinq Assoc. South Section 4 Director        |               0 | Glut.             | Poise          |
-|      000 | Dawn Office Fixer                           | wydarzenie 9103 | Gloom             | Burn           |
-|       00 | Zwei Assoc. West Section 3                  |               5 | Lust              | Tremor         |
-|      000 | Devyat' Assoc. North Section 3              |               0 | Glut.             | Rupture        |
-|      000 | The Middle Little Brother                   |               0 | Glut.             | Bleed          |
-|      000 | The Thumb East Soldato II                   |               6 | Wrath             | Burn, Tremor   |
-|      000 | Heishou Pack - You Branch                   |               6 | Lust              | Rupture, Burn  |
-|      000 | The House of Spiders: The Pinky Apprentice  |               7 | Gloom             | Poise, Bleed   |
-|      000 | Haute Couture:: The Crimson God of Le Rouge |               8 | Glut.             | Charge, Bleed  |
-|      000 | Wedge Office Fixer                          | wydarzenie 9110 | Glut.             | Poise, Tremor  |
+| Rzadkość | Identity                                    | Sezon                                       | Grzech wyróżniony | Tagi                                     | Słowa kluczowe |
+| -------: | ------------------------------------------- | ------------------------------------------- | ----------------- | ---------------------------------------- | -------------- |
+|        0 | LCB Sinner                                  | Standard                                    | Pride             | Limbus Company, LCB                      | Rupture        |
+|      000 | Blade Lineage Salsu                         | Standard                                    | Glut.             | Syndicate, Blade Lineage                 | Poise, Bleed   |
+|       00 | Zwei Assoc. South Section 6                 | Standard                                    | Gloom             | Fixer, Zwei Association                  | Tremor         |
+|       00 | Los Mariachis Jefe                          | Season 1: Orientation                       | Sloth             | Syndicate, The Backstreets, Los          | Poise, Sinking |
+|          |                                             |                                             |                   |   Mariachis                              |                |
+|      000 | The One Who Shall Grip                      | Season 1: Orientation                       | Wrath             | N Corp., N Corp. Fanatic                 | Bleed, Burn    |
+|       00 | Lobotomy E.G.O::Red Sheet                   | Season 2: Reminiscence                      | Lust              | E.G.O Gear, Technology Liberation        | Rupture        |
+|          |                                             |                                             |                   |   Alliance                               |                |
+|       00 | Molar Boatworks Fixer                       | Season 2: Reminiscence [S.E.A]              | Gloom             | Fixer, Molar Office                      | Tremor         |
+|      000 | Cinq Assoc. South Section 4 Director        | Standard                                    | Glut.             | Fixer, Cinq Association                  | Poise          |
+|      000 | Dawn Office Fixer                           | Walpurgisnacht - III                        | Gloom             | Fixer, Dawn Office                       | Burn           |
+|       00 | Zwei Assoc. West Section 3                  | Season 5: Oblivion                          | Lust              | Fixer, Zwei Association                  | Tremor         |
+|      000 | Devyat' Assoc. North Section 3              | Standard                                    | Glut.             | Fixer, Devyat' Association               | Rupture        |
+|      000 | The Middle Little Brother                   | Standard                                    | Glut.             | The Fingers, The Middle                  | Bleed          |
+|      000 | The Thumb East Soldato II                   | Season 6: Zàng Huā Yín                      | Wrath             | The Fingers, Soldato II, The Thumb       | Burn, Tremor   |
+|      000 | Heishou Pack - You Branch                   | Season 6: Zàng Huā Yín [Spring Cultivation] | Lust              | Heishou Pack, Heishou Pack - You Branch, | Rupture, Burn  |
+|          |                                             |                                             |                   |   H Corp.                                |                |
+|      000 | The House of Spiders: The Pinky Apprentice  | Season 7: Kumo no ito · oti on akA          | Gloom             | The House of Spiders                     | Poise, Bleed   |
+|      000 | Haute Couture:: The Crimson God of Le Rouge | Season 8: Punctum                           | Glut.             | Le Rouge, Sisyphe                        | Charge, Bleed  |
+|      000 | Wedge Office Fixer                          | Walpurgisnacht - X                          | Glut.             | Fixer, Wedge Office                      | Poise, Tremor  |
 
 ## Profile
 
 ### 0 LCB Sinner — Sinclair
+Standard
 
-> Sinclair’s 1st Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 60 (+2,07 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | Standard                                                  |
+| HP                        | 60 (+2,07 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Limbus Company, LCB                                       |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Downward Swing
 
@@ -145,22 +149,21 @@ When an ally is defeated, gain 1 Attack Power Up next turn.
 - **Defeat Wail:** Sorry. I should have done better… I still have a lot of room for improvement.
 
 ### 000 Blade Lineage Salsu — Sinclair
+Standard
 
-> Sinclair’s 2nd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 86 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Blade_Lineage                                              |
-| Słowa kluczowe            | Poise, Bleed                                               |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 86 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Syndicate, Blade Lineage                                  |
+| Słowa kluczowe            | Poise, Bleed                                              |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Slice then Stab
 
@@ -272,22 +275,21 @@ Whenever an ally other than this unit gains Poise Count, this unit gains +1 Pois
 - **Defeat Wail:** I let my reluctance hold me back when it mattered most. It’s my fault.
 
 ### 00 Zwei Assoc. South Section 6 — Sinclair
+Standard
 
-> Sinclair’s 3rd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 88 (+3,05 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Zwei                                                       |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Standard                                                  |
+| HP                        | 88 (+3,05 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | Fixer, Zwei Association                                   |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Baton
 
@@ -387,22 +389,21 @@ At the start of the combat phase, apply 2 Defense Power Up and 1 Protection to a
 - **Defeat Wail:** I couldn’t protect the others. I thought things would be different this time…
 
 ### 00 Los Mariachis Jefe — Sinclair
+Season 1: Orientation
 
-> Sinclair’s 4th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 95 (+3,26 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Mariachi                                                   |
-| Słowa kluczowe            | Poise, Sinking                                             |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 1: Orientation                                     |
+| HP                        | 95 (+3,26 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Sloth                                                     |
+| Tagi                      | Syndicate, The Backstreets, Los Mariachis                 |
+| Słowa kluczowe            | Poise, Sinking                                            |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Baile y Rola
 
@@ -504,22 +505,21 @@ After a successful evade, lower Stagger Threshold by the evade skill’s Power a
 - **Defeat Wail:** We can always try again. Nothing says we can’t give it another shake.
 
 ### 000 The One Who Shall Grip — Sinclair
+Season 1: Orientation
 
-> Sinclair’s 5th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 1                                                          |
-| HP                        | 79 (+2,73 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                      |
-| Słowa kluczowe            | Bleed, Burn                                                |
-| Data aktualizacji         | 20230504                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 1: Orientation                                     |
+| HP                        | 79 (+2,73 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Tagi                      | N Corp., N Corp. Fanatic                                  |
+| Słowa kluczowe            | Bleed, Burn                                               |
+| Data aktualizacji         | 20230504                                                  |
 
 #### Umiejętność 1 (×3): Coerced Judgement
 
@@ -637,22 +637,21 @@ If said ally is below 0 SP, further boost their Blunt damage the lower their SP 
 - **Defeat Wail:** Scheiße, just how did—? Grrmgh…
 
 ### 00 Lobotomy E.G.O::Red Sheet — Sinclair
+Season 2: Reminiscence
 
-> Sinclair’s 6th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 2                                                          |
-| HP                        | 76 (+2,7 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Atl                                                        |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20230629                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 2: Reminiscence                                    |
+| HP                        | 76 (+2,7 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | E.G.O Gear, Technology Liberation Alliance                |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20230629                                                  |
 
 #### Umiejętność 1 (×3): Magnify Wound
 
@@ -753,22 +752,21 @@ On hit, if the target had [Rupture], gain 1 Talisman.
 - **Defeat Wail:** It must be... that the cursed can't so much as curse others...
 
 ### 00 Molar Boatworks Fixer — Sinclair
+Season 2: Reminiscence [S.E.A]
 
-> Sinclair’s 7th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 2                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Molar                                                      |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20230727                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 2: Reminiscence [S.E.A]                            |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | Fixer, Molar Office                                       |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20230727                                                  |
 
 #### Umiejętność 1 (×3): Fierce Assault
 
@@ -871,22 +869,21 @@ On hit with Heads Coins at 10+ Tremor Count on self, Inflict +1 Tremor and Tremo
 - **Defeat Wail:** Noo... I didn't think it'd go this way... What was I missing...
 
 ### 000 Cinq Assoc. South Section 4 Director — Sinclair
+Standard
 
-> Sinclair’s 8th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 79 (+2,73 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Cinq                                                       |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20231221                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 79 (+2,73 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Fixer, Cinq Association                                   |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20231221                                                  |
 
 #### Umiejętność 1 (×3): Remise
 
@@ -1001,22 +998,21 @@ The fastest ally, On Evade, gains 1 [Haste] next turn (Max 5)
 - **Defeat Wail:** It can't end like this. I have—I know I can do better!
 
 ### 000 Dawn Office Fixer — Sinclair
+Walpurgisnacht - III
 
-> Sinclair's 9th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9103                                            |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Dawn                                                       |
-| Słowa kluczowe            | Burn                                                       |
-| Data aktualizacji         | 20240502                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Walpurgisnacht - III                                      |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | Fixer, Dawn Office                                        |
+| Słowa kluczowe            | Burn                                                      |
+| Data aktualizacji         | 20240502                                                  |
 
 #### Umiejętność 1 (×3): Fierce Charge
 
@@ -1233,22 +1229,21 @@ When the #1 Sinner to be Deployed Heads Hits, inflict +1 [Burn] Count (4 times p
 - **Defeat Wail:** Not yet... I've got to, I've got to go ask for help...!
 
 ### 00 Zwei Assoc. West Section 3 — Sinclair
+Season 5: Oblivion
 
-> Sinclair’s 10th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 5                                                          |
-| HP                        | 86 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60%                                                        |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Zwei                                                       |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20241010                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 5: Oblivion                                        |
+| HP                        | 86 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 60%                                                       |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | Fixer, Zwei Association                                   |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20241010                                                  |
 
 #### Umiejętność 1 (×3): Suppressing.
 
@@ -1379,22 +1374,21 @@ Turn End: apply 1 [Haste] and 3 [Defense Level Up] to 1 ally with the lowest HP 
 - **Defeat Wail:** We... failed the contract. I couldn't protect anyone... They're... all dead...
 
 ### 000 Devyat' Assoc. North Section 3 — Sinclair
+Standard
 
-> Sinclair’s 11th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 73 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Devyat                                                     |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20241128                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 73 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Fixer, Devyat' Association                                |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20241128                                                  |
 
 #### Umiejętność 1 (×3): Courier Trunk - Decay Hammer
 
@@ -1570,22 +1564,21 @@ When 1 ally with the fastest Speed hits an enemy with [Rupture], inflict 1 [Defe
 - **Defeat Wail:** Pant... pant... I-I'm almost there, Poludnitsa! I just need five more minutes, please...!
 
 ### 000 The Middle Little Brother — Sinclair
+Standard
 
-> Sinclair’s 12th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 92 (+3,05 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Middle_Finger                                              |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20250403                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 92 (+3,05 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | The Fingers, The Middle                                   |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20250403                                                  |
 
 #### Umiejętność 1 (×3): Is it You?!
 
@@ -1755,22 +1748,21 @@ Combat Start: 1 ally with the least current HP percentage gains 2 [Defense Level
 - **Defeat Wail:** ... I don't care that we failed. It's my failure, not the Middle's. And the Middle always pays its debts.
 
 ### 000 The Thumb East Soldato II — Sinclair
+Season 6: Zàng Huā Yín
 
-> Sinclair’s 13th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 79 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Thumb_Finger                                               |
-| Słowa kluczowe            | Burn, Tremor                                               |
-| Data aktualizacji         | 20250619                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
+| HP                        | 79 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Wrath                                                     |
+| Tagi                      | The Fingers, Soldato II, The Thumb                        |
+| Słowa kluczowe            | Burn, Tremor                                              |
+| Data aktualizacji         | 20250619                                                  |
 
 #### Umiejętność 1 (×3): Adherence to Propriety.
 
@@ -1970,22 +1962,21 @@ When the 1 ally Identity with the earliest Deployment order among those using [A
 - **Defeat Wail:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
 
 ### 000 Heishou Pack - You Branch — Sinclair
+Season 6: Zàng Huā Yín [Spring Cultivation]
 
-> Sinclair’s 14th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 75 (+2,5 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Black_Beast_Chicken, H_Corp                                |
-| Słowa kluczowe            | Rupture, Burn                                              |
-| Data aktualizacji         | 20250828                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]               |
+| HP                        | 75 (+2,5 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | Heishou Pack, Heishou Pack - You Branch, H Corp.          |
+| Słowa kluczowe            | Rupture, Burn                                             |
+| Data aktualizacji         | 20250828                                                  |
 
 #### Umiejętność 1 (×3): Oh, Let the Smell of Burning Blood...
 
@@ -2090,7 +2081,7 @@ Moneta 2: [On Hit] Inflict 1 [Burn]
 Moneta 1: [On Hit] Inflict +1 [Rupture] Count  
 Moneta 2: [On Hit] Inflict 1 [Burn]
 
-#### Pasywka bojowa: Gamefowl
+#### Pasywka bojowa: Gamefowl [鬪鷄]
 
 *od ulepszenia 1*
 
@@ -2101,7 +2092,7 @@ Cannot be Staggered or fall below 1 HP due to [Burn] damage.
   
 Gain 3 [Bloodflame [血炎]] in the same turn it Substitutes or Returns in.
 
-#### Pasywka bojowa: Gamefowl
+#### Pasywka bojowa: Gamefowl [鬪鷄]
 
 *od ulepszenia 2*
 
@@ -2156,22 +2147,21 @@ When an ally with the fastest Speed inflicts [Burn] or [Rupture] Potency with th
 - **Defeat Wail:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
 
 ### 000 The House of Spiders: The Pinky Apprentice — Sinclair
+Season 7: Kumo no ito · oti on akA
 
-> Sinclair’s 15th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Spider_House                                               |
-| Słowa kluczowe            | Poise, Bleed                                               |
-| Data aktualizacji         | 20260205                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | The House of Spiders                                      |
+| Słowa kluczowe            | Poise, Bleed                                              |
+| Data aktualizacji         | 20260205                                                  |
 
 #### Umiejętność 1 (×3): Chainstrike [連擊]
 
@@ -2355,22 +2345,21 @@ The ally with the fastest Speed heals 5 SP and gains 5 Shield when starting comb
 - **Defeat Wail:** It seems my lowly self's usefulness... has run its course here. This sword of mine is still soft and dull—unable to safeguard the fragile, delicate master I serve, nor attain the uttermost height of the Way of the Blade. In the end, I have achieved nothing of worth...
 
 ### 000 Haute Couture:: The Crimson God of Le Rouge — Sinclair
+Season 8: Punctum
 
-> Sinclair’s 16th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 8                                                          |
-| HP                        | 77 (+2,9 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 55%                                                        |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Le_Rouge, Sisyphe                                          |
-| Słowa kluczowe            | Charge, Bleed                                              |
-| Data aktualizacji         | 20261015                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 8: Punctum                                         |
+| HP                        | 77 (+2,9 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 55%                                                       |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Le Rouge, Sisyphe                                         |
+| Słowa kluczowe            | Charge, Bleed                                             |
+| Data aktualizacji         | 20261015                                                  |
 
 #### Umiejętność 1 (×3): La Pulsion
 
@@ -2949,22 +2938,21 @@ The said ally heals 5% HP at Attack Skill End (min 1, once per turn)
 - **Defeat Wail:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
 
 ### 000 Wedge Office Fixer — Sinclair
+Walpurgisnacht - X
 
-> Sinclair’s 17th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9110                                            |
-| HP                        | 72 (+2,52 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Wedge                                                      |
-| Słowa kluczowe            | Poise, Tremor                                              |
-| Data aktualizacji         | 20261112                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Walpurgisnacht - X                                        |
+| HP                        | 72 (+2,52 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Fixer, Wedge Office                                       |
+| Słowa kluczowe            | Poise, Tremor                                             |
+| Data aktualizacji         | 20261112                                                  |
 
 #### Umiejętność 1 (×3): Collision
 

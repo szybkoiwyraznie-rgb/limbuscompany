@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "dataList[id=10].content": {
+      "pl": "Prezenty z ludzi…",
+      "kr_sha256": "18e14d9c315ba93106383d39dc7fe84250a3ac1f1cb904b806aee5591af73339",
+      "en_sha256": "1a87ef07d5eb7b123b91f627df5ca0541f07ce80dfd3389d1397ea3c4f5cd906"
+    },
+    "dataList[id=11].content": {
+      "pl": "Haa… Czy Peryferie, czy Miasto, wszędzie wszystko robi się z ludzi.",
+      "kr_sha256": "c834987f4b8aa509f11e03203a52cd46ab126db88fe068048e362ba3940a7fda",
+      "en_sha256": "0d374a4e2aab6fa7720efecf32bac70f15cf7d4cd23e0b376f353966c1b043b1"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tyle że najważniejsze jest chyba… dla kogo są te prezenty.",
+      "kr_sha256": "0928cb4cab0e31a980709db55beeaacaf286a2212846b9bbfdb04d3e89b57752",
+      "en_sha256": "a76192b65b50bbef5cde49121396f7a5df6bc93f8af3c477af54a03a157cdf79"
+    },
+    "dataList[id=13].content": {
+      "pl": "Kto… chciałby dostać coś takiego?",
+      "kr_sha256": "e5a8bb939315cd5c64cda1163c5eddecb9b4bf392f7bbde3c0f1305fd0e023a5",
+      "en_sha256": "754fa327079fd8ecbc6bbcebc57db2755c9c8cef3dd466dad6297fa0a60d948b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Kto wie. Wśród bogaczy zawsze trafiają się tacy z dość zboczonymi gustami.",
+      "kr_sha256": "e692d0a51348194161989945e023e64c7028742cf8c24250bd8d42bc495530d1",
+      "en_sha256": "02e1429d1508c02dabb6b9b69808eebe6463b89292e99b4021ada7c9f45b4984"
+    },
+    "dataList[id=15].content": {
+      "pl": "Eee… ale wiecie co…",
+      "kr_sha256": "23bd6cd03ee4aed96f7bd3a339237b8f7b96c60f5ae50209413cc9bb7ae1dc1c",
+      "en_sha256": "dbc5da0e439196c49552b820ae4d99498ae9d150ca306f883138c8ffdbeeb466"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jeśli robią prezenty z ludzi, to Heathcliff i Don Quixote też… zostaną… prezentami?",
+      "kr_sha256": "6235d504ab97a78f44a3c7cef1c31cf41fdbfb90dbf0afe85ca208c749093e4a",
+      "en_sha256": "7f407d9a1e0474452e4a41e1f0e1be56971b181e8055c12fb7d0d8ca2b5b40f1"
+    },
+    "dataList[id=17].content": {
+      "pl": "<…Właśnie, gnomy gadały coś o jakimś materiale…?>",
+      "kr_sha256": "9ea8aaefe756875d2b8312b596838ff16e668062848d2b27930144714b31a7c2",
+      "en_sha256": "0a505cea4a398cf578c6ff726e9de60444600813b808b2425e68dce2282e4520"
+    },
+    "dataList[id=18].content": {
+      "pl": "Każda chwila zatem na wagę złota.",
+      "kr_sha256": "937017b1d72676738289cf9ff880af9bcc999a7152258a36885c16cb43c85ac7",
+      "en_sha256": "2b25f5f6bc42ccfdd045b08a90b9e20842642a5cc3c6ff4c5e7cfb367d3a77bd"
+    },
+    "dataList[id=19].content": {
+      "pl": "Przy założeniu, że jeszcze nie stali się prezentami, potrafię wskazać miejsce, gdzie najprawdopodobniej się znajdują.",
+      "kr_sha256": "d81e703719f89799bcecd56a29c275595d1794a78e9f4324cfab7110d385b9f6",
+      "en_sha256": "c6a0fc2136564c8ab7150671f7f2cca35e09bc8927b62a79aa8a8020d226a6c9"
+    },
+    "dataList[id=1].content": {
+      "pl": "Walcząc dalej z gnomami, przetrząsaliśmy fabrykę, aż w końcu…",
+      "kr_sha256": "b4b3b4bc94363ed911ae23e933931dd46630c3d14fb37e2b9b2f5ea872f76ccb",
+      "en_sha256": "4c8baf1d9d0e0a6dc054b6f5a66d6e16ecf32ca76384f494e63c11b7e0616be0"
+    },
+    "dataList[id=20].content": {
+      "pl": "Meursault, który dotąd w milczeniu przysłuchiwał się rozmowie, wskazał coś ręką.",
+      "kr_sha256": "60b47660de89f5afae88c70d6acda3fcc3e2b7939685ac7fc2fa405fa4721df4",
+      "en_sha256": "11f0400ccc56fb666c1f6e87489156f7f121a3c85cae66bb8ee9ac79d8a1b0f3"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tam. Wisi szyld z napisem “Montownia prezentów”.",
+      "kr_sha256": "72df05a68d5255cbb4fb2399b0c4592027315de9151b403b4ca24f954169386b",
+      "en_sha256": "ed2bdf48dc5902e7236dd8a217de200fc44c0163b71f9c72a1c235f438887805"
+    },
+    "dataList[id=2].content": {
+      "pl": "…stało się jasne, że to, co jechało po taśmociągach, nie było zwykłymi prezentami.",
+      "kr_sha256": "dedb60bad871899f165c41b4668fa813e2bc598898ef443f1b961597b3959e61",
+      "en_sha256": "f57214d878efdf398dec5864e3caebf66855fb9b40747c60c86fcd3b1be3877d"
+    },
+    "dataList[id=3].content": {
+      "pl": "To… stopa? Po co tam wisi tabliczka z narysowaną stopą?",
+      "kr_sha256": "9d730fdfd1faa9766f78d7400c8c5cb8ab4ba395b25cd732841ce178aa11aac5",
+      "en_sha256": "3a4c9cfd132de36eecf7a2848383a0d7724472de8adb401f18fc6afcaaaed450"
+    },
+    "dataList[id=4].content": {
+      "pl": "Na tej zaś narysowano gałkę oczną…",
+      "kr_sha256": "df52ffb8bd74d911b8b08a001c71a651c4bbf27d4a856c2901e92c16e3d4d2df",
+      "en_sha256": "e44607e5cd7aef68dbad54a6fd4e5db938a917efa2d7eed959684c432ae50e1c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Należy przypuszczać, że te prezenty nie są wykonane z materiałów, z jakich zwykle wyrabia się takie przedmioty.",
+      "kr_sha256": "a4c59763646253f499676e11c63b158431beeda09017b75423094588b7ad0f06",
+      "en_sha256": "3fb7406fbcc5c47b1703ba08fad4d86bc1a61869ae90f76d4c5f418d3acd8302"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kształtem przypominają pluszowe misie, kredki, zabawkowe pociągi…",
+      "kr_sha256": "c9a4b8ba5c2cbd5bc9811eb9510a0f6068739d427b034afd7bb20b7b08824136",
+      "en_sha256": "53d68f91113e450b0b08dbbb79c5a296c9f4afb9182fc7894d3f9801928377c7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale zawartość białka i fosforu jest w nich wyjątkowo wysoka.",
+      "kr_sha256": "4a4a0c6899d7b08e552a1d0e534bdda409a6a580ab7b9c0c76cbc2e76e715ccf",
+      "en_sha256": "268e6f25155055f75cd522d3eb4664d0926e3ecd72b8c938e5bc3ca579e950c6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Żaróweczki i ozdoby już nie… Te zapewne pozbierano spośród śmieci z Miasta i porozwieszano.",
+      "kr_sha256": "1c639b2d3fe17b6ebe5da4ef5df6d938c6a55d1dd2382104704d25f98cd7a650",
+      "en_sha256": "d297fd1f6166494af65b1335441d3042a7cfb5f4caeb0690bcfb27b8e09a826e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Oczywiste. P. Z. L.",
+      "kr_sha256": "e201b62d657004ba93e6463e51885a2d5d73a0ccc6b8219eb63ad5df81269554",
+      "en_sha256": "3c30acb806bc381be5f2556eb5a9388d95d19e44f24cb7705c3de2201e5e5f36"
+    }
+  }
+}

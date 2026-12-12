@@ -1,16 +1,15 @@
 {
   "entries": {
     "dataList[id=142201].desc": {
-      "pl": "na początku tury zyskuje <color=#ff6000><mark=#ff000040><b><u>2 [Protection]</u></b></mark></color> za każdego sojusznika Fauvist Student of the Ring\n- jeżeli jednostka użyła „Critique\" w tej walce, od następnej tury efekt jest wzmocniony: zamiast tego zyskuje 2 [Protection] i przywraca 5 Poczytalności\n(poniżej -15 Poczytalności efekt przywracania Poczytalności działa podwójnie)\n- jeżeli nie ma sojuszników Fauvist Student of the Ring, zamiast tego zyskuje 2 [Vulnerable] i traci Poczytalność do 0\n\nbezpośrednio przed otrzymaniem trafienia Umiejętnością o Wadze Ataku 1, jeżeli jest inny sojusznik Student, ta jednostka <color=#ff6000><mark=#ff000040><b><u>przyjmuje atak zamiast celu (2 razy na turę, z wyłączeniem jednostek wsparcia)</u></b></mark></color>\n\nna koniec tury, w której jednostka użyła „Critique\", jeżeli w tej walce pokonano sojusznika Fauvist Student of the Ring, jego miejsce zostaje <color=#ff6000><mark=#ff000040><b><u>ponownie zapełnione tą samą jednostką Student</u></b></mark></color>\n- na początku każdej tury Student, który zapełnił miejsce tym efektem, zyskuje (liczba pokonanych w tej walce sojuszników) [Vulnerable] i [AttackDown] (każdy maks. 10)",
+      "pl": "na początku tury zyskuje <color=#ff6000><mark=#ff000040><b><u>2 [Protection]</u></b></mark></color> za każdego sojuszniczego Studenta fowizmu Serdecznego Palca\n- jeżeli jednostka użyła „Krytyki\" w tej walce, od następnej tury efekt jest wzmocniony: zamiast tego zyskuje 2 [Protection] i przywraca 5 Poczytalności\n(poniżej -15 Poczytalności efekt przywracania Poczytalności działa podwójnie)\n- jeżeli nie ma sojuszniczych Studentów fowizmu Serdecznego Palca, zamiast tego zyskuje 2 [Vulnerable] i traci Poczytalność do 0\n\nbezpośrednio przed otrzymaniem trafienia Umiejętnością o Wadze Ataku 1, jeżeli jest inny sojusznik Student, ta jednostka <color=#ff6000><mark=#ff000040><b><u>przyjmuje atak zamiast celu (2 razy na turę, z wyłączeniem jednostek wsparcia)</u></b></mark></color>\n\nna koniec tury, w której jednostka użyła „Krytyki\", jeżeli w tej walce pokonano sojuszniczego Studenta fowizmu Serdecznego Palca, jego miejsce zostaje <color=#ff6000><mark=#ff000040><b><u>ponownie zapełnione tą samą jednostką Student</u></b></mark></color>\n- na początku każdej tury Student, który zapełnił miejsce tym efektem, zyskuje (liczba pokonanych w tej walce sojuszników) [Vulnerable] i [AttackDown] (każdy maks. 10)",
       "kr_sha256": "e56446ce8542aa569093fd90db97816b7d8742038158d3654afc0287dd54e4f4",
       "en_sha256": "e6ff4e2e1f70b0b6ad36eb64ede8389a999946ac8a79899b96da363e56328eb9",
       "origin": "ai"
     },
     "dataList[id=142201].name": {
-      "pl": "The Ring's Docent of Fauvism",
+      "pl": "Przewodnik po fowizmie Serdecznego Palca",
       "kr_sha256": "3e93990eb56cd7595e1b90f4a9a88bb45930ab4a9efa7f178f7f0a7b6a243f41",
-      "en_sha256": "dcbc1dbf7fdd4ba8af43884329f5690e430e3a7631592ea0e618aaf94cafd0a3",
-      "origin": "ai"
+      "en_sha256": "dcbc1dbf7fdd4ba8af43884329f5690e430e3a7631592ea0e618aaf94cafd0a3"
     },
     "dataList[id=142201].summary": {
       "pl": "bezpośrednio przed otrzymaniem trafienia wymusza, by atak przyjął sojusznik Student",
@@ -19,16 +18,15 @@
       "origin": "ai"
     },
     "dataList[id=142202].desc": {
-      "pl": "na początku tury nakłada sojusznikom Fauvist Student of the Ring losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Oszołamiony, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Oszołamienia</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Oszołamienia tym efektem, zmieniają się w następnej turze na „Fatal\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
+      "pl": "na początku tury nakłada sojuszniczym Studentom fowizmu Serdecznego Palca losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Przełamany, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Przełamania</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Przełamania tym efektem, zmieniają się w następnej turze na „Zabójcza\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
       "kr_sha256": "270ffc60a353ec96cc5b596628f5ae93d845841c0495b408eb84848723cdd520",
       "en_sha256": "bfb83db3c6b621f67a61968a60250c109878904c2ca1739b6b661fd677839788",
       "origin": "ai"
     },
     "dataList[id=142202].name": {
-      "pl": "Mentorship",
+      "pl": "Opieka mentorska",
       "kr_sha256": "df621094d8cdd63080c3eb13fd59988586d2abc3cdf4d60a435cd1ab6020296d",
-      "en_sha256": "737250f70bb33b35b515147673bd1e3ff398a9e5a6deaa48b90b4ae53813a3cd",
-      "origin": "ai"
+      "en_sha256": "737250f70bb33b35b515147673bd1e3ff398a9e5a6deaa48b90b4ae53813a3cd"
     },
     "dataList[id=142203].desc": {
       "pl": "na koniec walki <color=#ff6000><mark=#ff000040><b><u>nakłada 1 [IntenseColors] w następnej turze</u></b></mark></color> Grzesznikom, którzy jednocześnie mają [BearClawWound], [EagleClawWound] i [BoldBrushstrokes]\n- jeżeli cel ma odpowiednio 3+/6+/9+ [BearClawWound] i [EagleClawWound], zamiast tego nakłada 2/3/4 [IntenseColors] (ilość zależy od efektu z najmniejszą liczbą Stosów)",
@@ -43,13 +41,12 @@
       "origin": "ai"
     },
     "dataList[id=142203].name": {
-      "pl": "Le Fauvisme - Couleurs Sauvages",
+      "pl": "Fowizm - Dzikie barwy",
       "kr_sha256": "146b57ce1070978fc5aff81e926432e4b1b620801a35c8974d72373ffbace978",
-      "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672",
-      "origin": "ai"
+      "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672"
     },
     "dataList[id=142203].summary": {
-      "pl": "Inflict Palette Vibrante",
+      "pl": "Nakłada Palette Vibrante",
       "kr_sha256": "f654cb80c69bd1d479fa77e58e58f9fdf4b5652b5b0e4f40720a0f3c66e36e07",
       "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b",
       "origin": "ai"
@@ -61,10 +58,9 @@
       "origin": "ai"
     },
     "dataList[id=142204].name": {
-      "pl": "Casque de Fauve - Empreinte Vitale",
+      "pl": "Maska bestii z odciskiem życia",
       "kr_sha256": "c4cd49d6d73af4b97a0a6b9b37fc36dfba79df1c53abab01642e3b265b74bfaf",
-      "en_sha256": "695fb52b6633edd902837331351c282d0e4685a99eca7e403d4ff214ccf81633",
-      "origin": "ai"
+      "en_sha256": "695fb52b6633edd902837331351c282d0e4685a99eca7e403d4ff214ccf81633"
     },
     "dataList[id=142301].desc": {
       "pl": "w turze użycia potężnego ataku Min. i Maks. Szybkość +15\n\notrzymuje -30% obrażeń od ataków bez kontr\nzadaje +30% obrażeń atakami bez kontr\n- jeżeli slot wskazany przez atak bez kontr tej jednostki ma 2+ [Aggro], zwiększenie obrażeń z tego efektu maleje o 5% za każdy Stos [Aggro] (min. 0%)\n\npo przegranej Starcia zyskuje 1 [AttackDmgUp] (maks. 5 na turę)\n- na koniec tury lub po zakończeniu ataku Umiejętności, która trafiła Grzesznika, [AttackDmgUp] zdobyty tym efektem wygasa",
@@ -73,10 +69,9 @@
       "origin": "ai"
     },
     "dataList[id=142301].name": {
-      "pl": "Rufo, a Docent of The Ring's School of Fauvism",
+      "pl": "Rufo, przewodnik po fowizmie Serdecznego Palca",
       "kr_sha256": "edfd9bfaeb41320206d0522eacfedb5a508534b1ebc1b872ac21a678c5e66db1",
-      "en_sha256": "406bda369cf2c5d07385168b1c482ba84c4a98221b5daf4a9e3f31fa75cc4582",
-      "origin": "ai"
+      "en_sha256": "406bda369cf2c5d07385168b1c482ba84c4a98221b5daf4a9e3f31fa75cc4582"
     },
     "dataList[id=142301].summary": {
       "pl": "mniejsze obrażenia od ataków bez kontr, większe zadawane takimi atakami\npo przegranej Starcia zyskuje Wzrost Obrażeń",
@@ -85,16 +80,15 @@
       "origin": "ai"
     },
     "dataList[id=142302].desc": {
-      "pl": "na początku tury, <color=#ff6000><mark=#ff000040><b><u>zyskuje 8 [Protection]</u></b></mark></color>\n- liczba zyskiwana na początku tury maleje o 2 za każdy posiadany negatywny efekt\n- po przegranej Starcia Umiejętnością „Burst Forth the Pulsing Crimson under Your Skin.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę efekt ten zmienia się w zyskiwanie 2 [Vulnerable]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>za każde trafienie tą jednostki monetą Umiejętności zyskuje 1 Poziomu Obrony</u></b></mark></color> (maks. 20 na turę)\n- na koniec tury Poziom Obrony zdobyty tym efektem wygasa\n- po przegranej Starcia Umiejętnością „Burst Forth the Pulsing Crimson under Your Skin.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę za każde trafienie monetą Umiejętności traci zamiast tego 1 Poziomu Obrony</u></b></mark></color> (maks. 20; wygasa na koniec tury)",
+      "pl": "na początku tury, <color=#ff6000><mark=#ff000040><b><u>zyskuje 8 [Protection]</u></b></mark></color>\n- liczba zyskiwana na początku tury maleje o 2 za każdy posiadany negatywny efekt\n- po przegranej Starcia Umiejętnością „Wyzwolę dziko czerwień pulsującą pod twoją skórą.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę efekt ten zmienia się w zyskiwanie 2 [Vulnerable]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>za każde trafienie tą jednostki monetą Umiejętności zyskuje 1 Poziomu Obrony</u></b></mark></color> (maks. 20 na turę)\n- na koniec tury Poziom Obrony zdobyty tym efektem wygasa\n- po przegranej Starcia Umiejętnością „Wyzwolę dziko czerwień pulsującą pod twoją skórą.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę za każde trafienie monetą Umiejętności traci zamiast tego 1 Poziomu Obrony</u></b></mark></color> (maks. 20; wygasa na koniec tury)",
       "kr_sha256": "e565ea71da31a221ffb5cec738a5e4c0d160ddf89eea9516270f389b15b85628",
       "en_sha256": "35632d1e63c76585ba82ad435010033e5271bc2a1306dc77806db7cb0fd5c9ca",
       "origin": "ai"
     },
     "dataList[id=142302].name": {
-      "pl": "Le Fauvisme - Masque de Loup : Résurgence de la Sauvagerie",
+      "pl": "Fowizm - Masque de Loup : Przebudzenie dzikości",
       "kr_sha256": "79501dcbdaaab485fc77991c26e8201e1937058c6fce62a3b7f59efa70d580fc",
-      "en_sha256": "6e5099c89bbe726bb87fac16a2947f4ae1b6a52ee94000a7e687dba88b6e2f98",
-      "origin": "ai"
+      "en_sha256": "6e5099c89bbe726bb87fac16a2947f4ae1b6a52ee94000a7e687dba88b6e2f98"
     },
     "dataList[id=142302].summary": {
       "pl": "przy otrzymaniu trafienia zyskuje Poziom Obrony\njeżeli jednostka przegrała Starcie określoną Umiejętnością, zamiast tego traci Poziom Obrony",
@@ -115,13 +109,12 @@
       "origin": "ai"
     },
     "dataList[id=142303].name": {
-      "pl": "Le Fauvisme - Couleurs Sauvages",
+      "pl": "Fowizm - Dzikie barwy",
       "kr_sha256": "146b57ce1070978fc5aff81e926432e4b1b620801a35c8974d72373ffbace978",
-      "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672",
-      "origin": "ai"
+      "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672"
     },
     "dataList[id=142303].summary": {
-      "pl": "Inflict Palette Vibrante",
+      "pl": "Nakłada Palette Vibrante",
       "kr_sha256": "f654cb80c69bd1d479fa77e58e58f9fdf4b5652b5b0e4f40720a0f3c66e36e07",
       "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b",
       "origin": "ai"
@@ -133,10 +126,9 @@
       "origin": "ai"
     },
     "dataList[id=142304].name": {
-      "pl": "Le Fauvisme - Maximum Paint Tolerance Dose",
+      "pl": "Fowizm - Graniczna dawka farby",
       "kr_sha256": "bcd7ffb2bbe9ac2cfa30b9c1710ffd3c0de857faf22f094266559f920e4c26ae",
-      "en_sha256": "cd65052d15aa8b66dd53218c39bd18a8da4b8d589bb43c53be7e6b16cc7ed410",
-      "origin": "ai"
+      "en_sha256": "cd65052d15aa8b66dd53218c39bd18a8da4b8d589bb43c53be7e6b16cc7ed410"
     },
     "dataList[id=142401].desc": {
       "pl": "przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu",
@@ -145,10 +137,9 @@
       "origin": "ai"
     },
     "dataList[id=142401].name": {
-      "pl": "Remnant of Art",
+      "pl": "Ślad sztuki",
       "kr_sha256": "aec82eeb6e59c04d740f9cd90692e7e9c5067fb34a747e41debdebbacbfec295",
-      "en_sha256": "d460efcd0ea92da9c4e08f26be8ab62eaebc80eec1f1bb784131d5b516d7bba7",
-      "origin": "ai"
+      "en_sha256": "d460efcd0ea92da9c4e08f26be8ab62eaebc80eec1f1bb784131d5b516d7bba7"
     },
     "dataList[id=142401].summary": {
       "pl": "daje Zasoby E.G.O przy śmierci",
@@ -157,28 +148,26 @@
       "origin": "ai"
     },
     "dataList[id=500601].desc": {
-      "pl": "przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] akumuluje się do maks. 30, a Licznik do maks. 10",
-      "kr_sha256": "9717894c840769cfb5fc0784e5b596ab7bad47e3abfdef4bf415aa29bf764988",
-      "en_sha256": "a5ecce8a6193664a85249e0e9aaa0691ad4481520a11356eea4c9ba720a6b73e",
+      "pl": "Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30, a Licznik do maks. 10",
+      "kr_sha256": "3e2ab70547a065bb410b6aefcd26e2c9df8ff11de7a5d6e2993e0a831d41b8a9",
+      "en_sha256": "2907d6ed4c602d1e81f49231502cef1bed7573c7dffa3b985256408c9a7117ed",
       "origin": "ai"
     },
     "dataList[id=500601].name": {
-      "pl": "Reflectrial",
+      "pl": "Bój odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
-      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447",
-      "origin": "ai"
+      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
     "dataList[id=500602].desc": {
-      "pl": "na początku tury zyskuje <color=#ff6000><mark=#ff000040><b><u>2 [Protection]</u></b></mark></color> za każdego sojusznika Fauvist Student of the Ring\n- jeżeli jednostka użyła „Critique\" w tej walce, od następnej tury efekt jest wzmocniony: zamiast tego zyskuje 2 [Protection] i przywraca 5 Poczytalności\n(poniżej -15 Poczytalności efekt przywracania działa podwójnie)\n- jeżeli nie ma sojuszników Fauvist Student of the Ring, zamiast tego zyskuje 2 [Vulnerable] i traci Poczytalność do 0\n\nbezpośrednio przed otrzymaniem trafienia Umiejętnością o Wadze Ataku 1, jeżeli jest inny sojusznik Student, nakłada na tę jednostkę 2 [Protection], po czym <color=#ff6000><mark=#ff000040><b><u>ta jednostka przyjmuje atak zamiast celu (2 razy na turę)</u></b></mark></color>\n\nna koniec tury, w której jednostka użyła „Critique\", jeżeli w tej walce pokonano sojusznika Fauvist Student of the Ring, jego miejsce zostaje <color=#ff6000><mark=#ff000040><b><u>ponownie zapełnione tą samą jednostką Student</u></b></mark></color>\n- na początku każdej tury Student, który zapełnił miejsce tym efektem, zyskuje (liczba pokonanych w tej walce sojuszników) [Vulnerable] i [AttackDown] (każdy maks. 10)",
+      "pl": "na początku tury zyskuje <color=#ff6000><mark=#ff000040><b><u>2 [Protection]</u></b></mark></color> za każdego sojuszniczego Studenta fowizmu Serdecznego Palca\n- jeżeli jednostka użyła „Krytyki\" w tej walce, od następnej tury efekt jest wzmocniony: zamiast tego zyskuje 2 [Protection] i przywraca 5 Poczytalności\n(poniżej -15 Poczytalności efekt przywracania działa podwójnie)\n- jeżeli nie ma sojuszniczych Studentów fowizmu Serdecznego Palca, zamiast tego zyskuje 2 [Vulnerable] i traci Poczytalność do 0\n\nbezpośrednio przed otrzymaniem trafienia Umiejętnością o Wadze Ataku 1, jeżeli jest inny sojusznik Student, nakłada na tę jednostkę 2 [Protection], po czym <color=#ff6000><mark=#ff000040><b><u>ta jednostka przyjmuje atak zamiast celu (2 razy na turę)</u></b></mark></color>\n\nna koniec tury, w której jednostka użyła „Krytyki\", jeżeli w tej walce pokonano sojuszniczego Studenta fowizmu Serdecznego Palca, jego miejsce zostaje <color=#ff6000><mark=#ff000040><b><u>ponownie zapełnione tą samą jednostką Student</u></b></mark></color>\n- na początku każdej tury Student, który zapełnił miejsce tym efektem, zyskuje (liczba pokonanych w tej walce sojuszników) [Vulnerable] i [AttackDown] (każdy maks. 10)",
       "kr_sha256": "8c045d2c741c21721300d409a37495cd91b10387abbb81e96d8491b6f9dc516a",
       "en_sha256": "7e99a98df2ac227acc164c364219a200d3967740240042b4a2462ffb3854f9f4",
       "origin": "ai"
     },
     "dataList[id=500602].name": {
-      "pl": "The Ring's Docent of Fauvism",
+      "pl": "Przewodnik po fowizmie Serdecznego Palca",
       "kr_sha256": "3e93990eb56cd7595e1b90f4a9a88bb45930ab4a9efa7f178f7f0a7b6a243f41",
-      "en_sha256": "dcbc1dbf7fdd4ba8af43884329f5690e430e3a7631592ea0e618aaf94cafd0a3",
-      "origin": "ai"
+      "en_sha256": "dcbc1dbf7fdd4ba8af43884329f5690e430e3a7631592ea0e618aaf94cafd0a3"
     },
     "dataList[id=500602].summary": {
       "pl": "bezpośrednio przed otrzymaniem trafienia wymusza, by atak przyjął sojusznik Student",
@@ -187,16 +176,15 @@
       "origin": "ai"
     },
     "dataList[id=500603].desc": {
-      "pl": "na początku tury nakłada sojusznikom Fauvist Student of the Ring losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Oszołamiony, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Oszołamienia</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Oszołamienia tym efektem, zmieniają się w następnej turze na „Fatal\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
+      "pl": "na początku tury nakłada sojuszniczym Studentom fowizmu Serdecznego Palca losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Przełamany, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Przełamania</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Przełamania tym efektem, zmieniają się w następnej turze na „Zabójcza\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
       "kr_sha256": "270ffc60a353ec96cc5b596628f5ae93d845841c0495b408eb84848723cdd520",
       "en_sha256": "bfb83db3c6b621f67a61968a60250c109878904c2ca1739b6b661fd677839788",
       "origin": "ai"
     },
     "dataList[id=500603].name": {
-      "pl": "Mentorship",
+      "pl": "Opieka mentorska",
       "kr_sha256": "df621094d8cdd63080c3eb13fd59988586d2abc3cdf4d60a435cd1ab6020296d",
-      "en_sha256": "737250f70bb33b35b515147673bd1e3ff398a9e5a6deaa48b90b4ae53813a3cd",
-      "origin": "ai"
+      "en_sha256": "737250f70bb33b35b515147673bd1e3ff398a9e5a6deaa48b90b4ae53813a3cd"
     },
     "dataList[id=500604].desc": {
       "pl": "na koniec walki <color=#ff6000><mark=#ff000040><b><u>nakłada 1 [IntenseColors] w następnej turze</u></b></mark></color> Grzesznikom, którzy jednocześnie mają [BearClawWound], [EagleClawWound] i [BoldBrushstrokes]\n- jeżeli cel ma odpowiednio 3+/6+/9+ [BearClawWound] i [EagleClawWound], zamiast tego nakłada 2/3/4 [IntenseColors] (ilość zależy od efektu z najmniejszą liczbą Stosów)",
@@ -211,13 +199,12 @@
       "origin": "ai"
     },
     "dataList[id=500604].name": {
-      "pl": "Le Fauvisme - Couleurs Sauvages",
+      "pl": "Fowizm - Dzikie barwy",
       "kr_sha256": "146b57ce1070978fc5aff81e926432e4b1b620801a35c8974d72373ffbace978",
-      "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672",
-      "origin": "ai"
+      "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672"
     },
     "dataList[id=500604].summary": {
-      "pl": "Inflict Palette Vibrante",
+      "pl": "Nakłada Palette Vibrante",
       "kr_sha256": "f654cb80c69bd1d479fa77e58e58f9fdf4b5652b5b0e4f40720a0f3c66e36e07",
       "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b",
       "origin": "ai"
@@ -229,22 +216,20 @@
       "origin": "ai"
     },
     "dataList[id=500605].name": {
-      "pl": "Casque de Fauve - Empreinte Vitale",
+      "pl": "Maska bestii z odciskiem życia",
       "kr_sha256": "c4cd49d6d73af4b97a0a6b9b37fc36dfba79df1c53abab01642e3b265b74bfaf",
-      "en_sha256": "695fb52b6633edd902837331351c282d0e4685a99eca7e403d4ff214ccf81633",
-      "origin": "ai"
+      "en_sha256": "695fb52b6633edd902837331351c282d0e4685a99eca7e403d4ff214ccf81633"
     },
     "dataList[id=500701].desc": {
-      "pl": "przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] akumuluje się do maks. 30, a Licznik do maks. 10",
-      "kr_sha256": "9717894c840769cfb5fc0784e5b596ab7bad47e3abfdef4bf415aa29bf764988",
-      "en_sha256": "a5ecce8a6193664a85249e0e9aaa0691ad4481520a11356eea4c9ba720a6b73e",
+      "pl": "Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30, a Licznik do maks. 10",
+      "kr_sha256": "3e2ab70547a065bb410b6aefcd26e2c9df8ff11de7a5d6e2993e0a831d41b8a9",
+      "en_sha256": "2907d6ed4c602d1e81f49231502cef1bed7573c7dffa3b985256408c9a7117ed",
       "origin": "ai"
     },
     "dataList[id=500701].name": {
-      "pl": "Reflectrial",
+      "pl": "Bój odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
-      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447",
-      "origin": "ai"
+      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
     "dataList[id=500702].desc": {
       "pl": "w turze użycia potężnego ataku Min. i Maks. Szybkość +15\n\notrzymuje -50% obrażeń od ataków bez kontr\nzadaje +50% obrażeń atakami bez kontr\n- jeżeli slot wskazany przez atak bez kontr tej jednostki ma 2+ [Aggro], zwiększenie obrażeń z tego efektu maleje o 5% za każdy Stos [Aggro] (min. 0%)\n\npo przegranej Starcia zyskuje 1 [AttackDmgUp] (maks. 5 na turę)\n- na koniec tury lub po zakończeniu ataku Umiejętności, która trafiła Grzesznika, [AttackDmgUp] zdobyty tym efektem wygasa",
@@ -253,10 +238,9 @@
       "origin": "ai"
     },
     "dataList[id=500702].name": {
-      "pl": "Rufo, a Docent of The Ring's School of Fauvism",
+      "pl": "Rufo, przewodnik po fowizmie Serdecznego Palca",
       "kr_sha256": "edfd9bfaeb41320206d0522eacfedb5a508534b1ebc1b872ac21a678c5e66db1",
-      "en_sha256": "406bda369cf2c5d07385168b1c482ba84c4a98221b5daf4a9e3f31fa75cc4582",
-      "origin": "ai"
+      "en_sha256": "406bda369cf2c5d07385168b1c482ba84c4a98221b5daf4a9e3f31fa75cc4582"
     },
     "dataList[id=500702].summary": {
       "pl": "mniejsze obrażenia od ataków bez kontr, większe zadawane takimi atakami\npo przegranej Starcia zyskuje Wzrost Obrażeń",
@@ -265,16 +249,15 @@
       "origin": "ai"
     },
     "dataList[id=500703].desc": {
-      "pl": "na początku tury, <color=#ff6000><mark=#ff000040><b><u>zyskuje 10 [Protection]</u></b></mark></color>\n- liczba zyskiwana na początku tury maleje o 1 za każdy posiadany negatywny efekt\n- po przegranej Starcia Umiejętnością „Burst Forth the Pulsing Crimson under Your Skin.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę efekt ten zmienia się w zyskiwanie 2 [Vulnerable]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>za każde trafienie tą jednostki monetą Umiejętności zyskuje 1 Poziomu Obrony</u></b></mark></color> (maks. 20 na turę)\n- na koniec tury Poziom Obrony zdobyty tym efektem wygasa\n- po przegranej Starcia Umiejętnością „Burst Forth the Pulsing Crimson under Your Skin.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę za każde trafienie monetą Umiejętności traci zamiast tego 1 Poziomu Obrony</u></b></mark></color> (maks. 20; wygasa na koniec tury)",
+      "pl": "na początku tury, <color=#ff6000><mark=#ff000040><b><u>zyskuje 10 [Protection]</u></b></mark></color>\n- liczba zyskiwana na początku tury maleje o 1 za każdy posiadany negatywny efekt\n- po przegranej Starcia Umiejętnością „Wyzwolę dziko czerwień pulsującą pod twoją skórą.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę efekt ten zmienia się w zyskiwanie 2 [Vulnerable]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>za każde trafienie tą jednostki monetą Umiejętności zyskuje 1 Poziomu Obrony</u></b></mark></color> (maks. 20 na turę)\n- na koniec tury Poziom Obrony zdobyty tym efektem wygasa\n- po przegranej Starcia Umiejętnością „Wyzwolę dziko czerwień pulsującą pod twoją skórą.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę za każde trafienie monetą Umiejętności traci zamiast tego 1 Poziomu Obrony</u></b></mark></color> (maks. 20; wygasa na koniec tury)",
       "kr_sha256": "80abd401ce4b3ea3cd1722a74ce73d5c0a8a8d0c99ab4ae04b39a080efabb7f4",
       "en_sha256": "0b12aebff885bbe010d69e0d371861f223a6791e9c66b9287fea600b03a73b5b",
       "origin": "ai"
     },
     "dataList[id=500703].name": {
-      "pl": "Le Fauvisme - Masque de Loup : Résurgence de la Sauvagerie",
+      "pl": "Fowizm - Masque de Loup : Przebudzenie dzikości",
       "kr_sha256": "79501dcbdaaab485fc77991c26e8201e1937058c6fce62a3b7f59efa70d580fc",
-      "en_sha256": "6e5099c89bbe726bb87fac16a2947f4ae1b6a52ee94000a7e687dba88b6e2f98",
-      "origin": "ai"
+      "en_sha256": "6e5099c89bbe726bb87fac16a2947f4ae1b6a52ee94000a7e687dba88b6e2f98"
     },
     "dataList[id=500703].summary": {
       "pl": "przy otrzymaniu trafienia zyskuje Poziom Obrony\njeżeli jednostka przegrała Starcie określoną Umiejętnością, zamiast tego traci Poziom Obrony",
@@ -295,13 +278,12 @@
       "origin": "ai"
     },
     "dataList[id=500704].name": {
-      "pl": "Le Fauvisme - Couleurs Sauvages",
+      "pl": "Fowizm - Dzikie barwy",
       "kr_sha256": "146b57ce1070978fc5aff81e926432e4b1b620801a35c8974d72373ffbace978",
-      "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672",
-      "origin": "ai"
+      "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672"
     },
     "dataList[id=500704].summary": {
-      "pl": "Inflict Palette Vibrante",
+      "pl": "Nakłada Palette Vibrante",
       "kr_sha256": "f654cb80c69bd1d479fa77e58e58f9fdf4b5652b5b0e4f40720a0f3c66e36e07",
       "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b",
       "origin": "ai"
@@ -313,10 +295,9 @@
       "origin": "ai"
     },
     "dataList[id=500705].name": {
-      "pl": "Le Fauvisme - Maximum Paint Tolerance Dose",
+      "pl": "Fowizm - Graniczna dawka farby",
       "kr_sha256": "bcd7ffb2bbe9ac2cfa30b9c1710ffd3c0de857faf22f094266559f920e4c26ae",
-      "en_sha256": "cd65052d15aa8b66dd53218c39bd18a8da4b8d589bb43c53be7e6b16cc7ed410",
-      "origin": "ai"
+      "en_sha256": "cd65052d15aa8b66dd53218c39bd18a8da4b8d589bb43c53be7e6b16cc7ed410"
     }
   }
 }

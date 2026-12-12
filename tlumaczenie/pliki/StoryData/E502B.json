@@ -1,0 +1,449 @@
+{
+  "entries": {
+    "dataList[id=10].content": {
+      "pl": "Hm, wszak co zimę gości na okładce magazynu dla Fikserów. Jakże możesz go nie znać?",
+      "kr_sha256": "761d329402ecc56e24b3ac2dc68585772a47c675f004e5f8949095a3035900aa",
+      "en_sha256": "f3f80f20619bef21d43f66bca412f562ec47d14a977aa1abfc7fa23d2f02b016"
+    },
+    "dataList[id=11].content": {
+      "pl": "Don Quixote mówiła tonem kogoś, kto szczerze nie może w to uwierzyć.",
+      "kr_sha256": "f52400c1c868fb9ebb22e0ef32cc84fbabe535d7287c199fd9e77f3ead891e0e",
+      "en_sha256": "bd613da76cf491b0152ecaf019c550f3db875b1896abcb17c00919729a7ea3ff"
+    },
+    "dataList[id=12].content": {
+      "pl": "A po co ja bym czytał takie rzeczy…",
+      "kr_sha256": "42af250d904201ec2d6f1b89829cf67dc5b931b39b3edca41782f70043209042",
+      "en_sha256": "c174c345e5563d5da3b3ec1f1b53ba7e97bdffa79c5741c00b668b8130f98cdf"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ejże, “takie rzeczy”?! Mości Kierowniku! Ty z pewnością o nim słyszałeś?",
+      "kr_sha256": "ebaa5bbf4841bb76e29a2130c9bf48e40aca1afe09a66a8ea44294b65d2dd27b",
+      "en_sha256": "73c4a8406fad9cf94cd86ab6105350d931dc49c88d430322821ecfe222fa3b1d"
+    },
+    "dataList[id=14].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "56d6f745e008c0e3b5a72e6a9fca9cbc4a7fecc66c1677a2eb2f902e7d38604f"
+    },
+    "dataList[id=15].content": {
+      "pl": "Uznałem, że lepiej nic nie mówić, i tylko postukałem palcem w tykający zegar na głowie.",
+      "kr_sha256": "6264361271e984e1d75fdda10e9461b427353b802e8b057bcd673782aa238d65",
+      "en_sha256": "6d8bcda0e8d674c4e868353081f8f3117b1b5339276155cce6928344b56f5d99"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zatem… nikt go nie prenumeruje… Ileż razy wam go zachwalałam, co sił w płucach…",
+      "kr_sha256": "e5bdb02b1d7d3ada55d294b5e98afe8536bf0f6457f5e94a962b0a5a0b20aecf",
+      "en_sha256": "efcda65c4a84438816c529befc0e7e2748b233d4127ab83c7a397e3635e52f88"
+    },
+    "dataList[id=17].content": {
+      "pl": "W każdym razie! Ważne jest wszak to, że nasz mości Heathcliff musi się wystroić znakomicie! Wytwornie! Tak, by nikomu nie ustępować!",
+      "kr_sha256": "7cfbe089249dbef085a5892f863814a4148ace084a228f9585c888780b951906",
+      "en_sha256": "c3629259e8bcf4067d82135b365107eb5cb533efbdd69de59c691c644c833926"
+    },
+    "dataList[id=18].content": {
+      "pl": "No, wreszcie przechodzisz do rzeczy. Gadaj dalej.",
+      "kr_sha256": "befb1282dffc0050c2f7a8b6b23215f28bf3a1588cad26f7be2c001df8aa18e6",
+      "en_sha256": "b63edac74d41ff86aa1cd0881a620c7e656734abca19d36691aeb187f779b1d8"
+    },
+    "dataList[id=19].content": {
+      "pl": "A ja dobrze wiem, że najlepszym wzorem takiego wystrojenia są stroje Czerwonego Worka i jego pomocnika, Renifer-Mana!",
+      "kr_sha256": "a212f28995fa471c1e896949b940dc306e4a189569fec7e2fd722da2841310f7",
+      "en_sha256": "2e5d1712eae1d42cde53f5bb0674e2db667bdbd9806bd4230416c21730c8ceb0"
+    },
+    "dataList[id=1].content": {
+      "pl": "No to… co to za przedni fortel?",
+      "kr_sha256": "44d833f2f881d19d8ee2e94d77f65cf89dc105975d4154aa7bfde63889bb364a",
+      "en_sha256": "b9d97168489a692e22d6bfa63a8c47efbe73171ec506c08e7bfc9cbb9aee515a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ha… Coś mi tu śmierdzi.",
+      "kr_sha256": "c674ec96b5439436345a81a3229349ef24f77f2228d01670f000184c184845f7",
+      "en_sha256": "b322954e3c51c3366102586a7b69e5dc4b15386e33716a29b2e58c8b5747ef21"
+    },
+    "dataList[id=21].content": {
+      "pl": "To nie będą jakieś durne ciuchy jak u tych od zachodu słońca czy jak im tam?",
+      "kr_sha256": "e6351df3a7b0c31d53a4160c89dd2a74b72b3a4a1ee10d4dc45fc7f3c2c702c8",
+      "en_sha256": "e88824f04af5ed439e403017cede1f42762c35b7e79a21166eb4f01cbf7d8ae1"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wcale nie durne! I jakże możesz tak mówić, skoro nawet nie zgodziłeś się na cosplay Fikserów Płonącego Zachodu! Nie godzi się tak mówić, nie przymierzywszy ich porządnie!!",
+      "kr_sha256": "d6e97012a9c43a505a48ebeeb048928ece7cbab34fbaa14570198494200adb27",
+      "en_sha256": "67d0ea6a9adb22c418441d723d897d60a19d0613c21a113b72e62fe6cc078961"
+    },
+    "dataList[id=23].content": {
+      "pl": "Tak się puszyłaś, że myślałem, a nuż coś z tego będzie… A tu znowu te bzdury o Fikserach.",
+      "kr_sha256": "af9c6f7d8656ab6460f3967ffbbe99cccb9dbdc27bdf40bd8ecde1e1301ca057",
+      "en_sha256": "f71049beb0b712bf76efad1bd017dae206dc2e77e1d00c91832173aa81824f20"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ha… Teraz nie mam siły, więc na razie pięć w łeb masz u mnie na krechę…",
+      "kr_sha256": "5c97a1a7b8feb3adab1f8a82e084ad6f0f89f90ae180cd063acbb1d3ad465f28",
+      "en_sha256": "3a061b8959ab79cfe559bf352ecee39448ed3f87db1e9dbb46b094ccf27d6a4e"
+    },
+    "dataList[id=25].content": {
+      "pl": "Wtedy, gdy z twarzy Heathcliffa ulatywały resztki zaufania…",
+      "kr_sha256": "e28f848b0cc67d32ab485a0677e5386d624778664ce3fe74fa8e2465efec06bf",
+      "en_sha256": "64d9bc4bbb1813d7071cf84b183fadfe637915a2ec8f14eccf88d06ed4fb84b6"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Jacy byli Fikserzy, których dotąd widzieliśmy?",
+      "kr_sha256": "2465640c7d697b887b23e3eea54a7d1805afb9d97686a1d7d7988b81f97b2cb9",
+      "en_sha256": "f6a9ad2702791e572002778dcb241cf98819687c7dd6f6103d3470467fce20f9"
+    },
+    "dataList[id=27].content": {
+      "pl": "Co?",
+      "kr_sha256": "ad515411f8355b6183c96154ec9514f8daa2a114beedbd128930008eb202d731",
+      "en_sha256": "a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d"
+    },
+    "dataList[id=28].content": {
+      "pl": "Czy Fikserzy wyglądali śmiesznie? Przypomnij sobie. Czyż nie byli raczej odziani elegancko i schludnie? Otwórz oczy i serce, a potem powiedz stanowczo!",
+      "kr_sha256": "370ac87f15449a8a13dc2714befed8ebda8f9d10ee630ff720be8ec797c628bf",
+      "en_sha256": "d5e570142e7290a18d9098b95d11431b035463635a684c796d05275ee1be6e69"
+    },
+    "dataList[id=29].content": {
+      "pl": "No. Ten w obcisłym trykocie z K Corp. dalej mnie śmieszy, jak sobie przypomnę.",
+      "kr_sha256": "f4c552ec86ee8ed3709c17ae830d200ac41759cf92c32731809926f9b4dfd05e",
+      "en_sha256": "a2173425ddba5cb686741e4bd5c6619a72d35b2afdea21057fd936411773c9ac"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wyrazu twarzy Heathcliffa nie dało się łatwo opisać.",
+      "kr_sha256": "4a04803c8655994ba1e63686362cf77be026bd3ebe5905927dcff3d9110b8255",
+      "en_sha256": "41ec83a899bde7b7a1924fe074c638328ec939c7a7bddde870fcbc327e523065"
+    },
+    "dataList[id=30].content": {
+      "pl": "Nieeeee!!! Pan Siegfried wcale nie jest śmieszny! Jego kostium jest wspaniały!!!! Gdy idzie o samą tkaninę…",
+      "kr_sha256": "3bdd7d363f290dee16ef54b4b37747d3430f7c58d45faa556e4d3edccbde9766",
+      "en_sha256": "b5836b17227dea41df0f2e5cd0e2fbfd7c6720de4ad332a4754c49992ab341d9"
+    },
+    "dataList[id=31].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ekhm, wybaczcie. Ojej! Wracaj, mości Heathcliffie! Jam jeszcze nie skończyła!",
+      "kr_sha256": "a18e76eee8dcac7710e47ccae384c8dc2ae695d39c738195ec1b3bf30b427d90",
+      "en_sha256": "2370f62f80a2824cc6c3360154d0ce6a4ffb57836065d0265e90e382b860c8d7"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ha… Co ją dzisiaj tak nosi…",
+      "kr_sha256": "634932c5bc2be2404fc90e864fb926f4449debc1c2ab2f1d000853a8833baa55",
+      "en_sha256": "c8787b2a44630b64b95d3321b2339b27ad05393e8364f6b0ff80a2f8288b7dda"
+    },
+    "dataList[id=34].content": {
+      "pl": "Są, rzecz jasna, i takie spe-cjal-ne persony jak pan Siegfried, lecz większość Fikserów nosi się wytwornie… a nade wszystko, czyż nie są szlachetni?",
+      "kr_sha256": "e793e35917efb97c3b692905fd3419e2727b3f6ff56509b5908fdd7459d47b7d",
+      "en_sha256": "150668d52c730bdf48ef90fde2bda270485639e1dcd852842c444bf53136b0cc"
+    },
+    "dataList[id=35].content": {
+      "pl": "Szlachetni…? Tego to nie wiem… Ale paru chyba nosiło niezłe ciuchy…",
+      "kr_sha256": "2c83a6bfaf9760ce5ab2b488e1d2f9ddbb6fee7f2eca5b38737430d6842696fe",
+      "en_sha256": "9725274feb5dd70074d184594c6e0d84a981bdf7fcd6e54911fc22867036f328"
+    },
+    "dataList[id=36].content": {
+      "pl": "Otóż to! Jeśli tylko pójdziesz za mną, odtworzysz ich wspaniałe stroje co do joty!",
+      "kr_sha256": "579995dae9d5aae1f8c53b55cd0a968ac9132a9c829c95edc5550230bed1d5f8",
+      "en_sha256": "11abb929705fb388a1357dabd703a28bb063dd87d0e843edd12ff56a4582d272"
+    },
+    "dataList[id=37].content": {
+      "pl": "T-tak? Cholera, nawet jakbym chciał się kłócić, to co ja niby wiem o ciuchach i strojeniu się…",
+      "kr_sha256": "faedfaf98f5698769b2b5cff20981d0ea6eccb4b00500d0bdc482f19824b49f6",
+      "en_sha256": "3b296394e9e622c15166cca7e878d66fa017e0b70bbb7fee4e98a14cdb4f5bea"
+    },
+    "dataList[id=38].content": {
+      "pl": "No i? Skąd weźmiemy takie ciuchy? Szczerze, jak mówili tamci, zanim nie zejdziemy na ląd, ciężko będzie cokolwiek załatwić.",
+      "kr_sha256": "02b86c324550520b151bdb3eccc5230e6ec2549d664fe87122c48cef3bba1209",
+      "en_sha256": "c834f3f83dfeb43746bab3793f6384656dcf53309cea215b305b3010aa005529"
+    },
+    "dataList[id=39].content": {
+      "pl": "Jam to wszystko przemyślała, nim przemówiła!",
+      "kr_sha256": "c18be97f33582bf14f2043fc742614ee90d0441f223c44390ee368eedfa8dae3",
+      "en_sha256": "0c670b61895d2249d24de61622759005b3c3ff7425ccdd449ba78e2bcc61cbc3"
+    },
+    "dataList[id=3].content": {
+      "pl": "Niby niewiele sobie obiecywał po Don Quixote, a jednak na jego twarzy malowała się skryta myśl: “a może jednak”.",
+      "kr_sha256": "21aa3deaec65d2510a1b211a05e574304b53b007f11c09792517fbae7a29aa11",
+      "en_sha256": "c1fdacc20a37495cf50ef2cb1e01568b3d90a2b3d7ab3d14a4ff5bf469411ab1"
+    },
+    "dataList[id=40].content": {
+      "pl": "Czy pamiętasz… jak wczoraj w autobusie zawył alarm?",
+      "kr_sha256": "801911ccb46adc19a7d6ae1038434a262c349e726d13ac85e3ed1387f5931ecf",
+      "en_sha256": "257897300a9b28a2ff40c6059b366e516f1761555d5b0026a867a6bd008d11bd"
+    },
+    "dataList[id=41].content": {
+      "pl": "Rzeczywiście, wczoraj, niedługo przed końcem pracy, rozległ się alarm.",
+      "kr_sha256": "049f41822adb3e5361253e0f9d5996607adcc3ff57a675e2a7227dc21ebf5302",
+      "en_sha256": "d9433de7b65e701972166d02af73d88ae17d20766a6f67d783742e952bbd6491"
+    },
+    "dataList[id=42].content": {
+      "pl": "<Faust mówiła, że to zwykłe wahanie Tylnych Drzwi i nie ma się czym przejmować.>",
+      "kr_sha256": "dfa7b93febc1e15ce0429ccc3497985ceaaa91a18006f05b42326c50a6b5031f",
+      "en_sha256": "3d1c597c029cb81a18dab212267a6fbf4ce5f10f6549ea93de2fd5b37bd83d42"
+    },
+    "dataList[id=43].content": {
+      "pl": "Mnie zaś ciekawiło, na jakiejż to podstawie Faust tak osądza! Toteż gdy wszyscy tłoczyli się przy Tylnych Drzwiach…",
+      "kr_sha256": "7dfbaaa7d5901f7a3b73063e49ce1c0c5be1cffd2ef3eb1f26152608548b880f",
+      "en_sha256": "6e1ff72c3acb816a81a2a9704c7fb46d1a839e6d6c0901bc9d249026d451081a"
+    },
+    "dataList[id=44].content": {
+      "pl": "…ostrożnie i skrycie, ta oto rycerka wysunęła się sama naprzód i zajrzała w ów ekran!",
+      "kr_sha256": "9d51602c57a74ce1bafa4ada59f7058b8236117f66a38159604aae3666d94acd",
+      "en_sha256": "5b6f3cc28f15bc88c8f3548b88a6af9358c1456f4019ee02b418bb8f0e783759"
+    },
+    "dataList[id=45].content": {
+      "pl": "<Czyli po prostu ukradkiem podejrzałaś ekran.>",
+      "kr_sha256": "535cb4f603ff3d24d7d618383f7a90df5fdc5379ebf9a1135748db8ec9174563",
+      "en_sha256": "8e6bd05ce0b727dbe969631a9a6b4c2003a6dc3fef35b28c4d421dedc3e96700"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ty niby rozumiesz te wszystkie zawiłe znaczki?",
+      "kr_sha256": "8e77c6e3d4b288e44c940a758c3a5539100beb6a10af29aacf34605b1443ef4f",
+      "en_sha256": "d902b6a871b0a5399055579dd191c65ccda62938a01501ad5c79ddc92187d1c5"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nie zaglądałam tam w przekonaniu, że cokolwiek pojmę, ale…",
+      "kr_sha256": "6add429f11c886153862c9a6055fe2a6490ef7a3436eb011b9f0cdfe438c7283",
+      "en_sha256": "7e99c814741d7af00103e5bba9403a76b1b5e1618793cfb17f381e770f740479"
+    },
+    "dataList[id=48].content": {
+      "pl": "…znaki, które tam były, okazały się nad podziw łatwe do odgadnięcia!",
+      "kr_sha256": "062f8f01d5d1a848dc42a4d39b7e60485d53ec18a1c0d66536d9a407ea4adaa0",
+      "en_sha256": "c2ee04de5f07302f748d15ace1ea07fac016e634b75bc34ae5702a4283d9cbd6"
+    },
+    "dataList[id=49].content": {
+      "pl": "Był tam symbol Czerwonego Worka i Renifer-Mana! A także znak, co oznaczał wytworne stroje!",
+      "kr_sha256": "9bbf4120be5d7ef6908209116659d9a0b1ae9e4d588a25054383a913053d5ca4",
+      "en_sha256": "71f91c696c7b85b003b17ffe36a7f51c3b949d0e13a67d36d41a3fef044078e7"
+    },
+    "dataList[id=4].content": {
+      "pl": "Hm, hm, hm…",
+      "kr_sha256": "3a0947c4331c2c17ccffe238fa1c75121e5efaac7cd80defc3d0f250e2e02a01",
+      "en_sha256": "6a3268952403579f7ce6f9fdd8e531a3cc908a0092c4bd17d7e755b46be58337"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nie może być, żeby to było takie proste…",
+      "kr_sha256": "94d09ddb49f5a0b0ea5a4064d99a8b08031bf1ab196c7407db6eb1796bce9ce8",
+      "en_sha256": "b7ae93ad3b85df753a95f88fa6f86d7e2a80d66f9bb1509fecf8f61502b54be9"
+    },
+    "dataList[id=51].content": {
+      "pl": "No właśnie, to nie może być takie proste.",
+      "kr_sha256": "89247deda325e6251d3bc08ee5320dd3d30a83a6577094b2bfff04a06b1f6c53",
+      "en_sha256": "b6c0985410bd58fc7e86c8bf393e9feb9405ec4c59f542a01cd996ea63d54918"
+    },
+    "dataList[id=52].content": {
+      "pl": "Pomyślałem to samo, ale Don Quixote, jakby spodziewała się tych słów, wciąż była pełna triumfu.",
+      "kr_sha256": "a2486457b5db6bb3ef24c2ccdb6c03dd2cd83bbde8be266567453f2928e29bfb",
+      "en_sha256": "210feae0756d5210588bb56d0e2548569817855d5243a795f390342bf47bc1a1"
+    },
+    "dataList[id=53].content": {
+      "pl": "Czy wiecie…",
+      "kr_sha256": "0bf1bfae2123a0b96d9c1b134ee082b9af54028b93480e0cbccebc7586ef3a54",
+      "en_sha256": "77da2ec0cdd4cd1c3af78c9a1a65ad136dfbb52ed179698193ab36a788863a30"
+    },
+    "dataList[id=54].content": {
+      "pl": "…że na niezliczonych drzwiach za Tylnymi Drzwiami czasem pojawiają się znaki?",
+      "kr_sha256": "deae3ec045fb9a890ef003f99e082dd4261e91fca0bf33469dd983e67770320d",
+      "en_sha256": "944b9814bc19faf3ae7d3c667d8665eb1bac01c6a825e21a50f34778907b355a"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Co?",
+      "kr_sha256": "a69190400ff25db9babd62e85a52280f400ca790b9348dd22c067efbb855b249",
+      "en_sha256": "eb0691f8a199ab18c3be17dc91f20f4a9026ad5c2a3c04b37edaf1b2d3c8b902"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ilekroć szłam odpocząć, ilekroć tamtędy przechodziłam… ilekroć mi się przypomniało, przyglądałam się im uważnie…",
+      "kr_sha256": "b6b2ab54336e4c0ce4a0006aed3e4f4d45a5a48e816c45287c03b1624f9ae761",
+      "en_sha256": "e6adbb842300494e218869453932103c3057b8224393c12cedb805b5803f116a"
+    },
+    "dataList[id=57].content": {
+      "pl": "I właśnie wczoraj! Znalazłam w korytarzu drzwi z dokładnie takim samym znakiem jak ten na ekranie!",
+      "kr_sha256": "04f490a7d5c64423732c47650333fa946f27b2244c1783efdc4aa669d41cd915",
+      "en_sha256": "fa3e1ce61a54a0ff06d199c5e4d3d147ab9160592b9ca382ae25ac4ecb9fd6d3"
+    },
+    "dataList[id=58].content": {
+      "pl": "<…Don Quixote, chyba nie…!>",
+      "kr_sha256": "a4c1a996d97aa8ca603694fde69877b2592290021632b680332a4880becb69e3",
+      "en_sha256": "d7a9c1a3889430386c8bf5579bb046abc51938725a4922b8b39c8f7380fbf6ff"
+    },
+    "dataList[id=59].content": {
+      "pl": "Wybacz, Mości Kierowniku! Jeśli w czymś zawiniłam, to w tym, że nie zdołałam stłumić kipiącego we mnie ducha przygody.",
+      "kr_sha256": "ef935cbf230178edf5d5f10d235273b3427a9b25992a2cd6d5ede477473e02a7",
+      "en_sha256": "e03851128369121350b231f4a4595e018daa7a1f08af7f0e0b33ed791cbe4e8c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Don Quixote, nie wiem, czy świadoma tego, co działo się w sercu Heathcliffa, czy nie, zaczęła mówić z wyraźnym, radosnym przejęciem.",
+      "kr_sha256": "1220da388c604bb8055c66106f4a842530701a2e213b0e6633d9430fbc6f222d",
+      "en_sha256": "dc1c7538360d4d06a6c425643730eea4aae4bcf61f324a05434a1a1b96a06749"
+    },
+    "dataList[id=60].content": {
+      "pl": "Lecz gdy te drzwi uchyliłam… ledwie na chwilkę… odrobinkę… i zajrzałam do środka!",
+      "kr_sha256": "6b9ffbf32da6739ddffbbd018fc43cbb80e281835a775d3bff3ee5c7f90317e2",
+      "en_sha256": "1ab92260b18a3bb911a87e4c7c2a11e37f571fac23c2955d53986e5aec747eaf"
+    },
+    "dataList[id=61].content": {
+      "pl": "Gdybyście usłyszeli, że wszystkie moje wnioski i domysły okazały się trafne!",
+      "kr_sha256": "e9ee4156543562cd7d9ff8c176cd5531d3b6ac661109d61cafcb611c407ff4c5",
+      "en_sha256": "851b52b04e5956de4ea9e60551b2c1b3e444bd385af7e824fca44225b5831114"
+    },
+    "dataList[id=62].content": {
+      "pl": "…czyż nie mogłabym liczyć na okoliczności łagodzące?",
+      "kr_sha256": "ccaed5b66bd457737b3cd4748c0fb249c0c0545904bc426d25e34e6586005729",
+      "en_sha256": "2cb55d942f1ed45271bd58dc50ac4935edcd67a3f599b9f40ad0118d54b3ff8d"
+    },
+    "dataList[id=63].content": {
+      "pl": "Do cholery, czemu ta wariatka ciągle robi to, czego jej zabraniają?",
+      "kr_sha256": "c8ce8d0f8aff7d710a9413cdf8fa76d6b32fbb6fac2f9e711e7713550fa99c71",
+      "en_sha256": "a5a35dda1c280440b9ed41ca02250308e6a5f7647bc1816a827ec1c43b41c53a"
+    },
+    "dataList[id=64].content": {
+      "pl": "<No właśnie, Heathcliff. Czemu niektórzy tak robią?>",
+      "kr_sha256": "677010afbb3a78d73ffa26984c51be21e3ee77f1eb67f2e3b7b8c4b70545e4cf",
+      "en_sha256": "9bd6600bd1a2fddd83b6499d28cfdb69d08289d8e3fb50a8d36acc059ce8e4db"
+    },
+    "dataList[id=65].content": {
+      "pl": "…Khm.",
+      "kr_sha256": "80a612ea7ae745ff1c04ba3791b5347a0d09d6fc178431e1573fc13ad416741c",
+      "en_sha256": "a0ae040a632c60e68e188931d5b8ca189eb2dc04a4b7bba136ef84dd63cbbffc"
+    },
+    "dataList[id=66].content": {
+      "pl": "Pamiętam, jak Heathcliff na własną rękę wyszedł za dozwolony odcinek korytarza za Tylnymi Drzwiami, do strefy zakazanej.",
+      "kr_sha256": "f1469d6044804af2b772bbf798cb197c68b9900954b4469e0a4a2d6fc1068285",
+      "en_sha256": "7dec3cb5fe5acbdbe72aea2b8603d496329412e6e8889508a0848f61d15bc15a"
+    },
+    "dataList[id=67].content": {
+      "pl": "Niewiele brakowało… a stracilibyśmy Heathcliffa.",
+      "kr_sha256": "9cbbcd982446b00614cb861da9ac39bdb331dc965db8996e97d5a163799b767a",
+      "en_sha256": "16b40f420a6c32bd5e99bfb035df544ea23dd0158459fb1992472f1c1a7fd490"
+    },
+    "dataList[id=68].content": {
+      "pl": "Różnica była taka, że wtedy Heathcliff ruszył, nie wiedząc, co jest za drzwiami.",
+      "kr_sha256": "1a5b7d42c61bcf365ed8bcb2afd0cb599c8d46c7bae5198defc08fc283adf75b",
+      "en_sha256": "58c8017c4a5fad91d6c4148b8223a90e632d08b4ac3d6efdf278518f1d53e1ce"
+    },
+    "dataList[id=69].content": {
+      "pl": "A teraz wiemy, co tam jest.",
+      "kr_sha256": "f4f0ec9a6829bc58e729a4a691a40de05960707e5fa581d5e3fa9f950f02446d",
+      "en_sha256": "3077733b94dc5034818ddfc2e6e67014f56b8dc29830c5ef4626358a219f6314"
+    },
+    "dataList[id=6].content": {
+      "pl": "Mości Heathcliffie, czy słyszałeś kiedy o legendarnym Fikserze ze Stowarzyszenia Devyat’, co żył dawno, dawno temu… o Czerwonym Worku?",
+      "kr_sha256": "fbbed08cd460add55af51b7454ec9d65f944c0b7daa06ec3f24589da07b3698b",
+      "en_sha256": "2e444bf42325edb357e29098b1b7ee14c4a1bf15f89e9f163e8ec86f8aff5255"
+    },
+    "dataList[id=70].content": {
+      "pl": "<No i… chcesz teraz zwołać wszystkich i tam iść na zwiady?>",
+      "kr_sha256": "7b570300ab621ec9238a947cd3e5c4cf9d1d89b21017f7c7e85a83e83a466d30",
+      "en_sha256": "85cfb6004d52ff3e4510dac4466d8d9b2d5b8f64ac92df0ca1789b5c506812b9"
+    },
+    "dataList[id=71].content": {
+      "pl": "Nie! Nam trojgu wystarczy. Trójka to w sam raz. Każda opowieść zaczyna się od trojga.",
+      "kr_sha256": "adf68e4aff2d3b40ace8f4eee24b30511a533d2af826d8ee9e00a6e5abe14219",
+      "en_sha256": "f6ddefe3d28384b334374160710cd17395bbeafa5b03588b6c8d0437d37a208a"
+    },
+    "dataList[id=72].content": {
+      "pl": "<…A może po prostu boisz się “rozmowy”?>",
+      "kr_sha256": "fcfbd7f6ebaa0c671d781964ec88d16aa696ce46e4774beb7ea34be05db7c4a8",
+      "en_sha256": "f00917a27ad9183c9fbba620ae7ac1a5b5c20acdd0546d3683780ba429abf143"
+    },
+    "dataList[id=73].content": {
+      "pl": "N-nie wiem, o czym mówisz~",
+      "kr_sha256": "cdf34f91e899c3a525cf44d48aedffaf994d90c171692188be192ac9989c9077",
+      "en_sha256": "db94aae9dba9cacc6f644a26c6e51424488c963249abaeb36dbf1d82f560ccb0"
+    },
+    "dataList[id=74].content": {
+      "pl": "Na zdrowy rozum należałoby powiedzieć, że to zbyt ryzykowne, i wepchnąć oboje z powrotem do ich pokoi.",
+      "kr_sha256": "c25fe4cf48a114a5dc8e1cb3f62f8433b33ca83399153dedb8d09ea9cf0f490d",
+      "en_sha256": "ccaca90585752f891253901d36418642da0fbdc5c4b655cbcc3743aec1033124"
+    },
+    "dataList[id=75].content": {
+      "pl": "Mości Kierowniku… tam w środku wydawało się naprawdę spokojnie…!",
+      "kr_sha256": "16fbb684d5ceeaecdc44208eb347025fb8a8bcf1509d21db2e3ec21b1c8ac6c0",
+      "en_sha256": "f3b6283487ce0e34771a86b168d8c8268c8503aa4df953469d7e46241da00068"
+    },
+    "dataList[id=76].content": {
+      "pl": "Wystarczy wszak, że wyniesiemy stamtąd parę strojów dla mości Heathcliffa…",
+      "kr_sha256": "0e3bbf0a5053da6fd683c6ecf3459527ecf27c40db92159b0579386b7305bb8a",
+      "en_sha256": "53bb5c33f07fcb59d476579c4a1c61348fb7df68a475d321b5d24f7f9544b6f7"
+    },
+    "dataList[id=77].content": {
+      "pl": "Wiem, że Don Quixote nie robi tego wyłącznie z dobroci serca, żeby pomóc Heathcliffowi.",
+      "kr_sha256": "283f94f7214cd8aa5c48ac731c95c8cce4740100017c9b2b4e6428a33fc5be25",
+      "en_sha256": "3218f5a849a29c9be69a5cb122c61c9def49f8ec9a9f9053a2c59be0845cde22"
+    },
+    "dataList[id=78].content": {
+      "pl": "Może zatęskniła za przygodą… a może przy okazji chce sobie zrobić ten cosplay ukochanych Fikserów.",
+      "kr_sha256": "db81932602f78639bf16a0ef605c82d89300b89942cf890a9f42104e949d5a66",
+      "en_sha256": "3b07f069368bb08df9d1f7315b8ad25a4bb131842fa8eb2811018c4ea38af9eb"
+    },
+    "dataList[id=79].content": {
+      "pl": "Ale jeśli uda się tam zdobyć trochę ubrań, przy których Heathcliff się uspokoi…",
+      "kr_sha256": "5e17daf9c747fb2f2ca213bc2c2c6d0c9a3f15c7d6378c0e87b72688e799d241",
+      "en_sha256": "3cd94cf5db96a899d83bdc0b7e96a7029c1a988fb37fe4ee3374c053af014f65"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czerwonym… co? Coś jak Vergilius?",
+      "kr_sha256": "197a4e17b776071aff7294886e4b9c4f4a60cb931e3404d9857acc170022ec21",
+      "en_sha256": "0ea9776689d63149a771cf0c52c24537cbf407ae55f199943127439ce9e71b20"
+    },
+    "dataList[id=80].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=81].content": {
+      "pl": "…może uda się zawczasu zapobiec przerażającym skutkom, jakie miał wcześniej niepokój doprowadzony do ostateczności.",
+      "kr_sha256": "843053ab8f9fecfe1b89922f71047d6081c34a7ef77fa8734f1d4ebbecda624e",
+      "en_sha256": "989b39a1720d260b1d5344113b9e4a56984bdf9573a40c118d5fe3c7c19ebefb"
+    },
+    "dataList[id=82].content": {
+      "pl": "<…Jak tylko zrobi się niebezpiecznie, od razu wracamy.>",
+      "kr_sha256": "84ae56c5f05eee9bfa2838ba7e51fb61a9d170eea217622487f1079decbdff3c",
+      "en_sha256": "9abc0fcbc32ea13003e16023a67d91c83674d4bfcaf4583e311d9e460ad10c18"
+    },
+    "dataList[id=83].content": {
+      "pl": "Serio mówisz…",
+      "kr_sha256": "5343f1a72f85837087014b2eb11ed5eaa92a78bd3e8e3fa7fc295ce1c255fd47",
+      "en_sha256": "b6585faa7774d9529ed5a940c8296ee68e06323e636fa071045bd9f48b7fc876"
+    },
+    "dataList[id=84].content": {
+      "pl": "<Ty też uznałeś, że warto spróbować, jeśli można zdobyć ubrania.>",
+      "kr_sha256": "f6aa1a02f8c6510053472d4073e6090f7f4382d7d14bc53d7eff18b276de0db6",
+      "en_sha256": "7105c3a1c7440dc4f2c7d4775a4fbe146783f3fdc0cf8ad1c715be6aff971fdd"
+    },
+    "dataList[id=85].content": {
+      "pl": "…No, jak Zegarowy Łeb idzie z nami, to chyba będzie dobrze.",
+      "kr_sha256": "ed808072bcf57094e3a80abbd9b32fb17121bbc91f9ac390d61a7ddaa4f3edc8",
+      "en_sha256": "ccc32d23968633f56b52aaadacf07e6f3fe7d4a95964548ecdbf8bd39bca7358"
+    },
+    "dataList[id=86].content": {
+      "pl": "He, he… Słuszna decyzja. Zatem dziś w nocy, pod drzwiami Mości Kierownika. Zapukamy tak: puk. Puk-puk. Puk. A wtedy ty, Mości Kierowniku, odpowiesz hasłem…",
+      "kr_sha256": "fbb7b68029b250c115b77f9a9988b5148f09af2c466dbcaa40ac42a8dd80f681",
+      "en_sha256": "b292c07b962289229758264c98c5ffe603161019af7c1b0e7dbdb987340ccce3"
+    },
+    "dataList[id=87].content": {
+      "pl": "Idź spać.",
+      "kr_sha256": "85fb56a39fd1bd73775d43bf0d9eac261bef982191e0c7e6e0c369151e008977",
+      "en_sha256": "4a689cfa8148e378bc3c39568e4d7cb8c9292d4ae04129400850c071c2556353"
+    },
+    "dataList[id=88].content": {
+      "pl": "…Oby to nie poszło na marne.",
+      "kr_sha256": "0c35666884eae4009d67bec96d82a0ddbd8c91b1d58e98f4aad81d4fc11a5162",
+      "en_sha256": "c53df5cfbaa823dda59aaee48f76b1188df3de9d063d59a077abd3d437c1fdaa"
+    },
+    "dataList[id=89].content": {
+      "pl": "Umówiliśmy się na spotkanie w korytarzu i każde wróciło do swojego pokoju.",
+      "kr_sha256": "07fc542b558740dd523ea0d8edbd619556682e0b6d6caaf6195c3774c2de221f",
+      "en_sha256": "c8d044d1680e6385bedfe1a8b2402f8d64a0a38c60ca786ee1ef266acb121944"
+    },
+    "dataList[id=8].content": {
+      "pl": "Czerwony Worek… wraz ze swym pomocnikiem, Renifer-Manem, przemierzał Miasto wzdłuż i wszerz! Powiadają, że zawsze dostarczał przesyłki, choćby w miejsca najsroższe!",
+      "kr_sha256": "629c580a29b042be01f1175a7943be06b142a725c4ae84f40daa5ba37481795a",
+      "en_sha256": "62eec6b25ad3a331e1c18d5fa35d4a22cda97e5d7f8cb81ac69d9f425d7521d2"
+    },
+    "dataList[id=9].content": {
+      "pl": "A zwłaszcza! W Święta rozdawał prezenty grzecznym dzieciom Miasta, nie biorąc za to żadnej zapłaty.",
+      "kr_sha256": "3aa12521cbc4a3ca3ea424f3d733111881bd38fcae18a43f3a6682f061bc3fb5",
+      "en_sha256": "2935059c55069663497f8128634e126d77ea61f293bcca587139fcb4f7fa059f"
+    }
+  }
+}

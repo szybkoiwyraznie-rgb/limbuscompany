@@ -1,0 +1,144 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czy to nie jest spalarka pojęć?",
+      "kr_sha256": "0902cc6ba1adb6379870f9a675f03bdf12cca7bb12f000d3b04412622fc886f1",
+      "en_sha256": "89e01ba0d8a7e2818147236f9e17fb937d1277b75b5bb04477ab2847a4492f20"
+    },
+    "dataList[id=10].content": {
+      "pl": "Spójrzmy szerzej. Nie wydaje ci się, że przejmie ją nie T Corp., tylko Miasto?",
+      "kr_sha256": "fd4421b0d8b44fb46eff729cabd59a3afd05ac106618822c1a0f6ed37c4389ab",
+      "en_sha256": "685677fbc73f8f26ef7bf6c0d8ff041d97bd72e959362c20ce7687cef722c6d9"
+    },
+    "dataList[id=11].content": {
+      "pl": "Technika nabiera wartości dopiero wtedy, gdy służy innym. Do tego czasu to tylko zabawka.",
+      "kr_sha256": "38dc92304b02a225cceb31c41bd405a6e8aceb58c6438250e91b87f1eae4c7fc",
+      "en_sha256": "fba3c04bd8483b30f4f2c5228e2e96fadc9cb82bd8d7447701bfeca9f259e4c8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Sama ta jedna technika leczenia, którą stworzyłem, mogłaby uratować w tym Mieście co najmniej kilkaset osób.",
+      "kr_sha256": "d60ebcb4ff5e577b490c57281c371ac690c8b68d216e371723517b410165483d",
+      "en_sha256": "ad8d3618c80ac57cac316fc942f88ab6e003e287dc9ea4e32b7a3646e486e792"
+    },
+    "dataList[id=13].content": {
+      "pl": "A ja mam to wyrzucić, żeby bronić tego bezcielesnego… złudzenia zwanego Kołem Dziewięciu?",
+      "kr_sha256": "307869e4eef65f11f09250079fb005ea8258bac9ba10e5dbe08dd2434159cdea",
+      "en_sha256": "05bf033eded4bb626f576736431bc9ee45324af37d38c155a5bc4af5759ac07a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Dongrang, jeśli nie zamierzasz zbawić wszystkich ludzi w Mieście, daruj sobie te nieporadne próby.",
+      "kr_sha256": "c724868b36831278dc2bae0a99b2231e1221a29c8b4a6a2d8686b547bf070978",
+      "en_sha256": "95d4986b5f9f131c842ec6cf8f3ede480ffa109b090c6a2318a8dce12dc4e6f9"
+    },
+    "dataList[id=15].content": {
+      "pl": "Gdybym myślała, że taka marna technika może uratować wszystkich, dawno oddałabym jej wszystko.",
+      "kr_sha256": "7bf3d40f4214a356ac5431b4c9b913175bce9836b00abb665cfb47bbf80815d6",
+      "en_sha256": "adbad1e7594c2df57e2d5774e446cb4d5a833bd47f5e88bef6b348729b549474"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ale… myślisz, że to coś zmieni? Dalej będzie syf i bałagan.",
+      "kr_sha256": "791d13b20aa965e4fb4f96e5eb3e4fbc793923881137f182b61d7478139eeaa8",
+      "en_sha256": "4c21e714582dfaef57353f4e7c2465728e4b7cc9bd5d53403a2ea1b01fbc7395"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=18].content": {
+      "pl": "No tak, źle myślałem. Co to wszystko w ogóle jest warte.",
+      "kr_sha256": "2dc500dbab2ce042bfddd1cc983442dba95a1961d24d6547e196b4f71e76dd17",
+      "en_sha256": "d421dee475263e1ba3f3b590a6f44c95eb29a459bcbe144bae2f22691592ec05"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ojej… ta spalarka… ale ładnie się pali. Ciekawe, czy ten, kto ją zbudował, też był badaczem, któremu chodziło tylko o czyste zgłębianie wiedzy, jak nam?",
+      "kr_sha256": "595099ec810997f34576bc9cd38c5f282c52394a10e670f65ead4a0fde754179",
+      "en_sha256": "7978b4866b15228700de75809e6d534db5559539253e464fa2336caf438fe3f0"
+    },
+    "dataList[id=1].content": {
+      "pl": "Skąd tu spalarka…",
+      "kr_sha256": "e6517fe9f53279b73814341fda26c989d2057acfed7f7569b0d0b27facbe51ff",
+      "en_sha256": "38a84da51df745390d06daab4bef3248faf4acd8b06ee88344c6b13130f88e4c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Dongrangu… czy aby na pewno nic ci nie jest?",
+      "kr_sha256": "5955627dd5165de3f3798066f61b16bc7b4c1396cf471fbaa7a57d73c0558a25",
+      "en_sha256": "c1f127c1333277ae9bfc552ddbcdf24022857b9bbea6b6a33ff18c295611163d"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ach, zobacz, Yi Sang.",
+      "kr_sha256": "5e9636546d593db953e4d859761e8b9d41770aa669517feed44bc9f98ba97a76",
+      "en_sha256": "a8b6863360aef9ca794273cf0b0c795e99a1004e2919e112dc01f1c1b6969c0f"
+    },
+    "dataList[id=23].content": {
+      "pl": "Przypadkiem trafiłem w Zaułkach na ciekawą rzecz.",
+      "kr_sha256": "d5eb850bc8989d7c3e17f2c33769a620c42f2715544b879c11131ab663fc2f85",
+      "en_sha256": "709c6d2ef84785d1dc5c6e755160b62509541f85214debfed15dc4c9cafb4960"
+    },
+    "dataList[id=24].content": {
+      "pl": "Podobno produkuje to teraz inne Skrzydło, K Corp. Rój nanorobotów tak drobnych, że wyglądają jak płyn. Jak się to wstrzyknie…",
+      "kr_sha256": "7f1f78299d2e670884f6eff18f64fca8b3c7000903b6f6458d0b2ec4b6460bbd",
+      "en_sha256": "cb907c489940a79de636f10d40b6a70155a0a9531e5d1ef78ebaca2d89459811"
+    },
+    "dataList[id=25].content": {
+      "pl": "to choćbyś był zmiażdżony, ranny, połamany, rozpruty, porąbany, poćwiartowany…",
+      "kr_sha256": "c0baa3b4cae14688d716671855564f646ec00ff4d6c26d5569d5f5674645f9a1",
+      "en_sha256": "b4b925a4c301da26d7919655ea1901b736173decb5e38db6f88a6c7532ba06f6"
+    },
+    "dataList[id=26].content": {
+      "pl": "zaraz się regenerujesz. Niesamowite, nie? A od pewnego momentu w ogóle przestaje się czuć ból. Ha, ha, ha.",
+      "kr_sha256": "4948030cbf9391dce7dbbd6f879d9a8e070a19d381e5008381e94d3e8ea1e658",
+      "en_sha256": "4d3774033d14f8ba4bc6f41bfe342cf6c9b0cab2cb5e04118e7c1452501be729"
+    },
+    "dataList[id=27].content": {
+      "pl": "Czyli można było spokojnie dać się zranić. Wcale nie musiałem się sam męczyć z leczeniem i przeżywać tego w sercu. Ale byłem głupi, prawda?",
+      "kr_sha256": "e15e2db1cf14ad25b841937fea3739ce97d86db4c92fa4de7e4fed90555a4b70",
+      "en_sha256": "b88f959444779e9b17716ab08e4b16443e23d9bfec5f040ed45ddec89794c648"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Dongrangu.",
+      "kr_sha256": "3936d0c3e071c826740fe2fd96f977db9971ccc355cd75ab639df5a745433a71",
+      "en_sha256": "c089a2e06f321a7c547032c4ce0f5d5b375565f0544ff29110a149a3b2da045a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Przyszło pismo urzędowe: każde prywatne zgromadzenie pięciu lub więcej osób, niezarejestrowane jako działalność gospodarcza, a służące wynalazkom technicznym, wymaga oficjalnego zezwolenia T Corp.",
+      "kr_sha256": "13f2deeb43c2657ab51e6e14f9e366e354dc0fd9027a1e9ef9530859000f13d5",
+      "en_sha256": "f358de3783cc8af3b4b7657bd72a4b3ab0f5550c4410cb009b898bee51405204"
+    },
+    "dataList[id=3].content": {
+      "pl": "Z techniką tak samo. Wszystko, na co Agencja Techniki T Corp. nie wyda zezwolenia, zostanie skonfiskowane.",
+      "kr_sha256": "2dc32f5bf191b385b42ea086c9f10a92ea95082c3600f6b2050ec8da1d1765e2",
+      "en_sha256": "73cae8d37935e9db4897df319343a3f2818a6ec144df1e2e0432eb250806460e"
+    },
+    "dataList[id=4].content": {
+      "pl": "A czy Agencja to zarejestruje, czy nam odbierze… koniec końców tak czy inaczej zostanie to użyte w sposób, jakiego nikt z nas nie chciał.",
+      "kr_sha256": "b9d375867282522f19c1b338cddcda32b7d74eab2f1f1e1b3b515df3d5c33eb3",
+      "en_sha256": "07a60587363d07b1e26c86de406800e22ff8c5a92e9511b4911ebc06fba4ec65"
+    },
+    "dataList[id=5].content": {
+      "pl": "Dlatego zniszczymy to własnymi rękami, zanim do tego dojdzie.",
+      "kr_sha256": "bcb7b01a8c0ebfa2a4a232774e8f6620839e9911a0f3d1aa79d361c8e1534d0c",
+      "en_sha256": "a5344b588c68dba0fe6c89342463b2903b6970855e6a3f6723974739f424f57b"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ale czemu akurat teraz? Czy to przez spotkania naszego Koła… nie, przez tę Szybę…?",
+      "kr_sha256": "3f8287df32155beb9d714ede5a3bb665d9884448bf1b7d5497bf84ea6f10bcbd",
+      "en_sha256": "ff9da69445edd360e80cec06acd00dbd4949e89821eb96b2380c2a221bbf4c36"
+    },
+    "dataList[id=7].content": {
+      "pl": "Chwila, chwila. Czy to nie pułapka, ten pomysł, że technikę trzeba tworzyć w ukryciu? Kto wie, może T Corp. da nam zezwolenie.",
+      "kr_sha256": "072bfe8971a097efb7d6908c8cd9b6fc4ffc00e0f394948d75ed9bb17f2a64c2",
+      "en_sha256": "4d12195e0624ed08f8a92e47a2d10c5dcdf86139b4fe040d7af0a9aa45249372"
+    },
+    "dataList[id=8].content": {
+      "pl": "Niedorzeczne pytanie. Zapomniałeś, po co powstało Koło Dziewięciu? Zebraliśmy się dla czystego zgłębiania wiedzy. Nie po to, by zostać jucznymi mułami jakiegoś Skrzydła.",
+      "kr_sha256": "61a0a1f3836c357e82c734d7e1c94f2cbf6bf1c48dd83730596632574a1a4b1b",
+      "en_sha256": "2f8457387dd046a33b3cfa4fcd33d8fd34ad9ba1a85c88703a2ae4257a0e0519"
+    },
+    "dataList[id=9].content": {
+      "pl": "Porzuciliśmy nawet rodzinne strony, a teraz mamy oddać wiedzę T Corp.? Teraz?",
+      "kr_sha256": "2ab25c5a9d70bac644c65a75ad39a461e1e9f65207fe8642b413488f204d4505",
+      "en_sha256": "ce700520e00ad4de24a08090d4b5e62191232ef1c72e33cf5c0954e230eac67f"
+    }
+  }
+}

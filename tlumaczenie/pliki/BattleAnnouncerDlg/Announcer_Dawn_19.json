@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_19_1].dlg": {
-      "pl": "„- Podoba mi się wasze wielowymiarowe myślenie. To był właściwy sposób ataku.\\n„- Spróbujcie zapamiętać, coście właśnie zrobili, dobrze?",
+      "pl": "- Dobrze, że nie myślisz jednostronnie. Ten atak był właściwą odpowiedzią.\n- Zapamiętaj to wyczucie, dobra?",
       "kr_sha256": "b70dfe0732e05fc08cd8feb67e49551664cdaddc3c42d0efa1e29568c27a1ea4",
-      "en_sha256": "49708bb8e80954961c3e6d4bfcf4fda03861ab0cdb229e0837b5ccc299f5916a",
-      "origin": "ai"
+      "en_sha256": "49708bb8e80954961c3e6d4bfcf4fda03861ab0cdb229e0837b5ccc299f5916a"
     },
     "dataList[id=announcer_advatk_physical_19_1].dlg": {
-      "pl": "„- To był całkiem niezły plan ataku.\\n„- Da się to poznać jednym spojrzeniem, seonbae...?\\n„- No, to tylko podstawowa obserwacja.",
+      "pl": "- Całkiem niezły sposób ataku.\n- Od razu to widzisz, Philip…\n- Cóż, to podstawy.",
       "kr_sha256": "e32522f91abb826bc58f9dc1f448ba658ae590b49217b15ea00a2a8998ae574d",
-      "en_sha256": "5680fba36fa4ba10d0c7f0ee6113c3ef07f9dc2224106474b75e3354c649009c",
-      "origin": "ai"
+      "en_sha256": "5680fba36fa4ba10d0c7f0ee6113c3ef07f9dc2224106474b75e3354c649009c"
     },
     "dataList[id=announcer_ally_advex_19_1].dlg": {
-      "pl": "„- Czy macie pewność, że im dobrze...? Wygląda na niebezpieczeństwo.\\n„- Mm... Przyjrzyjcie się bliżej, Philipie. Wrogowie też nie wyglądają na dużo lepiej, prawda?",
+      "pl": "- …Czy z nimi wszystko w porządku? Sytuacja wygląda źle.\n- Ojej… Przyjrzyj się dobrze, młody Philipie. Czy wróg nie jest w gorszym położeniu?",
       "kr_sha256": "4ab365096cf54430094f1864a4b87a28b83aa82f0239e5ff905a87c605fe6ddf",
-      "en_sha256": "b38cffa3d9ec0ee6bce561937d2644b7a735763d3b16b86e1ef64d040e05d5f3",
-      "origin": "ai"
+      "en_sha256": "b38cffa3d9ec0ee6bce561937d2644b7a735763d3b16b86e1ef64d040e05d5f3"
     },
     "dataList[id=announcer_ally_break_19_1].dlg": {
-      "pl": "„- Za moich czasów znosiliśmy takie uderzenia na samym krzyku... Młodzież dzisiejsza ma takie kruche ciała.\\n„- Znów te dawne opowieści, co.",
+      "pl": "- Za moich czasów takie coś wytrzymywało się samym hartem… Dzisiejsza młodzież jest wątła.\n- Znowu stare historie.",
       "kr_sha256": "9d11f2d4857ff6d782a9058deb46fd4f3aa9389647ed250981236f6e6c3b5813",
-      "en_sha256": "712abb99fa7e9244de4ed3d814e2dd553c8b3faa4347701aab8c27e1250765bf",
-      "origin": "ai"
+      "en_sha256": "712abb99fa7e9244de4ed3d814e2dd553c8b3faa4347701aab8c27e1250765bf"
     },
     "dataList[id=announcer_ally_dead_19_1].dlg": {
-      "pl": "„- Czy to naprawdę jedyny wybór... siedzieć i patrzeć, jak giną koledzy...?\\n„- Philipie... nie zawsze dane nam wybierać.",
+      "pl": "- Mamy tylko patrzeć… jak giną towarzysze…?\n- Philipie… czasem tak trzeba.",
       "kr_sha256": "2cbf0780c0726b3947d19687196f929834f28c3fc1722ed2fdec25181f0a765f",
-      "en_sha256": "9622353f75e6f067a23f96799c44c9935caa7d37f5ee3b7a5e15bbea5c1e61fa",
-      "origin": "ai"
+      "en_sha256": "9622353f75e6f067a23f96799c44c9935caa7d37f5ee3b7a5e15bbea5c1e61fa"
     },
     "dataList[id=announcer_ally_specialbuff_19_1].dlg": {
-      "pl": "„- Wygląda, że będzie chwila oddechu. W tym sensie, Philipie, zaparz mi kubek ssanghwa-cha, skoro można?\\n„- Z-zaraz będzie, mistrzu!\\n„- Ech...",
+      "pl": "- Będzie chwila oddechu. A skoro tak, młody Philipie, poproszę filiżankę ziołowej herbaty.\n- J-już parzę!\n- Ech…",
       "kr_sha256": "74f37be30be40bfb9feb730e1276e1e82f544a8c31e1887ab4ad2f86033a1235",
-      "en_sha256": "318d8de6767ced20839abacc771478419ac6cc080b376ee2e7153b9b6adab55f",
-      "origin": "ai"
+      "en_sha256": "318d8de6767ced20839abacc771478419ac6cc080b376ee2e7153b9b6adab55f"
     },
     "dataList[id=announcer_ally_specialdebuff_19_1].dlg": {
-      "pl": "„- W takich stanach... nadal zamierzacie walczyć? To lekkomyślność.\\n„- Czy to lekkomyślność, czy nie, decydować mają ci na polu, Philipie. Nie nam to orzec.",
+      "pl": "- W takim stanie… chcecie walczyć? To niemożliwe.\n- Czy to niemożliwe, czy nie, rozstrzygają ci na miejscu, Philipie.",
       "kr_sha256": "873926125e40418a51354907060d893ae91a7f8c1dbde687b10fcb4afee52988",
-      "en_sha256": "cd896ca7e112e3ecabe7b2d3eeed91b60584e00b26cc04ea69d0530b8e93d50d",
-      "origin": "ai"
+      "en_sha256": "cd896ca7e112e3ecabe7b2d3eeed91b60584e00b26cc04ea69d0530b8e93d50d"
     },
     "dataList[id=announcer_cheer_19_1].dlg": {
-      "pl": "„- Fu, ten zapach ssanghwa-cha... Naprawdę zawieźliście to aż tutaj?\\n„- Zaraz... to, otwieram okno, seonbae.\\n„- To jedna z ostatnich radości tego starca, Yuna. Zróbcie mu łaskę i zrozumcie.",
+      "pl": "- Uch, ten zapach ziołowej herbaty… Przyniósł pan ją aż tutaj?\n- Zaraz… otworzę okno, mistrzu.\n- To jedna z ostatnich radości starego człowieka, panno Yuna, wyrozumiałości.",
       "kr_sha256": "6d7f7877e7a51a398cda36d1d77cb5c7bc4a99c4ee1b86534404941a58e77c6d",
-      "en_sha256": "4e0e07cf82f299c425f376be859890d93c94190db4eac4aeb06c844c06ecb42d",
-      "origin": "ai"
+      "en_sha256": "4e0e07cf82f299c425f376be859890d93c94190db4eac4aeb06c844c06ecb42d"
     },
     "dataList[id=announcer_cheer_19_2].dlg": {
-      "pl": "„- Gdy skończy się to zlecenie, spróbuję zaproponować seonbae wspólną wizytę w herbaciarni...\\n„- Mm... Zastanowię się, gdy ogarniemy czynsz.\\n„- S-seonbae! Od kiedy tu pani!?",
+      "pl": "- Jak skończymy to zlecenie, spróbuję zaprosić Philipa do herbaciarni…\n- Hm… Pomyślę o tym, jak opłacimy czynsz.\n- P-Philip, od kiedy tu stoisz?!",
       "kr_sha256": "eac764d0ea1dee4766a46095f66ac5a7cfa2debecbe4c66af2ec7189a3936ca6",
-      "en_sha256": "57df4b3c092dd50a484c1a156c2048f00660d98a01b58c6e9b7ececbfd580bc8",
-      "origin": "ai"
+      "en_sha256": "57df4b3c092dd50a484c1a156c2048f00660d98a01b58c6e9b7ececbfd580bc8"
     },
     "dataList[id=announcer_danger_19_1].dlg": {
-      "pl": "„- To napięcie... Przypomina mi czasy Wojny Dymów.\\n„- Nie nazwiesz siebie prawdziwym Fixerem, póki nie pokonasz tak stresujących sytuacji.",
+      "pl": "- To napięcie… przypomina mi czasy Wojny Dymnej.\n- Tylko kto przetrwa coś takiego, zostaje naprawdę dobrym Fikserem.",
       "kr_sha256": "eaf5842294a7fb6487d972e707c6d52703a1c888a162f68dc0b6698be04786ce",
-      "en_sha256": "13b176e3e5e1b11cfdad230a62bb741e4e21fa90c9dd57801e984dff03acb906",
-      "origin": "ai"
+      "en_sha256": "13b176e3e5e1b11cfdad230a62bb741e4e21fa90c9dd57801e984dff03acb906"
     },
     "dataList[id=announcer_disadvatk_attr_19_1].dlg": {
-      "pl": "„- Ten... atak... wyglądał jak zupełnie bezsensowny—\\n„- To znaczy, nie tak, żeby całkiem nie trafił, prawda?",
+      "pl": "- Taki atak… po co w ogóle…\n- No, ale jakieś obrażenia jednak zadał.",
       "kr_sha256": "cb05b87339124a3bd9821f13f87fa2db36778ea7507174d0b8853b06406f833c",
-      "en_sha256": "c139a1a91cf122dfb12b49f1308a0a29eda4d76264f01619fa4266893c722f07",
-      "origin": "ai"
+      "en_sha256": "c139a1a91cf122dfb12b49f1308a0a29eda4d76264f01619fa4266893c722f07"
     },
     "dataList[id=announcer_disadvatk_physical_19_1].dlg": {
-      "pl": "„- Hehe, ta była całkiem nieskuteczna.\\n„- Też to zauważył pan, dziadku?\\n„- Starzejące się ciało gromadzi tyle doświadczenia, ile lat przetrwało.",
+      "pl": "- He, he, ten był płytki, ano.\n- Dziadek też zauważył?\n- Stare ciało nosi w sobie tyleż doświadczenia, ile lat.",
       "kr_sha256": "824c297d438b61f5233ee515a02679de91a1b48f2821939bb7973508100f6faa",
-      "en_sha256": "ff5452b02810c9791a1ce725c84e1184c185dc6e0e86fa3f424cf22d0e5b221e",
-      "origin": "ai"
+      "en_sha256": "ff5452b02810c9791a1ce725c84e1184c185dc6e0e86fa3f424cf22d0e5b221e"
     },
     "dataList[id=announcer_enemy_adv_19_1].dlg": {
-      "pl": "„- Walczyć do końca, choćby prąd był przeciwko wam.\\n„- Seonbae ma rację. Trzeba... walczyć do końca...",
+      "pl": "- Nawet w złej sytuacji trzeba się opierać do końca.\n- Philip ma rację. Nie wolno… się poddawać…",
       "kr_sha256": "6fa368aba91d3d852a71ff1747d9b93743d3ec1b35b6dea00f04a99963b5547a",
-      "en_sha256": "a4032efd444851ec8c3911e49869897175988d4120539fe9ba7d238aca1a022f",
-      "origin": "ai"
+      "en_sha256": "a4032efd444851ec8c3911e49869897175988d4120539fe9ba7d238aca1a022f"
     },
     "dataList[id=announcer_enemy_break_19_1].dlg": {
-      "pl": "„- Uderzenie bez wahania to odpowiedź w takich sytuacjach. Prawda, mistrzu?\\n„- Zupełnie słusznie. To doskonała okazja.",
+      "pl": "- W takiej chwili właściwą odpowiedzią jest atak bez wahania, prawda, mistrzu?\n- Słusznie. Oto właśnie okazja.",
       "kr_sha256": "3221d2e3ad8d1e12bfaabc77a57b9b179a2ea7367d31f15393f4429e6eb5502a",
-      "en_sha256": "d77510d34cf74d72aa82164d6c7b9bfbca1996c2f415ea3e3fd7b083918913be",
-      "origin": "ai"
+      "en_sha256": "d77510d34cf74d72aa82164d6c7b9bfbca1996c2f415ea3e3fd7b083918913be"
     },
     "dataList[id=announcer_enemy_destroy_19_1].dlg": {
-      "pl": "„- Odłamkowali część wroga!\\n„- He, niezła taktyka.",
+      "pl": "- Zniszczyli część wroga!\n- Niezła strategia.",
       "kr_sha256": "eca777b55d4d900aa663d1697edf9f9d6d0c1b6e028739d971decba94cfc9c55",
-      "en_sha256": "1e3dd81c7980cbca786feb0192dacae3e76d906aa6ee20ba8d9dfeae5ff19faf",
-      "origin": "ai"
+      "en_sha256": "1e3dd81c7980cbca786feb0192dacae3e76d906aa6ee20ba8d9dfeae5ff19faf"
     },
     "dataList[id=announcer_enemy_destroy_19_2].dlg": {
-      "pl": "„- Niszczenie najpierw jednej części zawsze wydaje się skuteczną strategią.\\n„- Rzecz oczywista. Ogranicza to ich opcje, przez co ataki stają się przewidywalne.",
+      "pl": "- Strategia rozbicia najpierw jednej części zawsze działa.\n- Rzecz jasna. Ruchy wroga siłą rzeczy stają się monotonne.",
       "kr_sha256": "eabd0248ff8316fdd63dc70530eb86b5d0bae78d3ab37c93a9cbc889569203d2",
-      "en_sha256": "b6c9ab1bddb8fd92efc4bbfb33f3ada47202730d9e536a7f25b40e378cb93272",
-      "origin": "ai"
+      "en_sha256": "b6c9ab1bddb8fd92efc4bbfb33f3ada47202730d9e536a7f25b40e378cb93272"
     },
     "dataList[id=announcer_enemy_specialbuff_19_1].dlg": {
-      "pl": "„- Szczerze, nie chce mi się wierzyć... ale wrogowie chyba się wzmocnili.\\n„- Mm. Wciąż wierzę, że zwycięstwo pozostaje w zasięgu.",
+      "pl": "- Szczerze, nie chcę w to wierzyć… ale wróg chyba się wzmocnił.\n- Hm, a jednak dadzą radę.",
       "kr_sha256": "9460517729569960a3718a13c0403835f5ebbc3598180e3b3614801be9953167",
-      "en_sha256": "8377411f3927bb329f4eddbf79ceec398f5a7d4ecbf529698987f598d6c9e5b8",
-      "origin": "ai"
+      "en_sha256": "8377411f3927bb329f4eddbf79ceec398f5a7d4ecbf529698987f598d6c9e5b8"
     },
     "dataList[id=announcer_enemy_specialdebuff_19_1].dlg": {
-      "pl": "„- Coś nie tak z wrogami. Może szykują coś?\\n„- Nie, to jest...\\n„- ... Szansa. Szansa, która nie przychodzi łatwo.",
+      "pl": "- Z wrogiem dzieje się coś dziwnego. Szykuje coś?\n- Nie, to jest…\n- …okazja. Wyborna okazja.",
       "kr_sha256": "b3791858ab1ee29f67197fa2069ba0c1af6d8d208d16da73088ca3e72099e558",
-      "en_sha256": "6b1896a3859d8beb4459f293e5c118bfeebc6a77a21ab5fec9b463f4ea3484e9",
-      "origin": "ai"
+      "en_sha256": "6b1896a3859d8beb4459f293e5c118bfeebc6a77a21ab5fec9b463f4ea3484e9"
     },
     "dataList[id=announcer_enemy_specialgimmick_19_1].dlg": {
-      "pl": "„- Seonbae, ta potęg...!\\n„- Tak. Coś się tam warzy... strożcie się.",
+      "pl": "- Philip, to wrażenie…\n- Tak, nadchodzi coś niezwykłego. Uważaj.",
       "kr_sha256": "4964beb45a5563554277545072a8dfae5eed25ffe7ce4738a04dddc161e20a63",
-      "en_sha256": "f0728852987bb4064f1dbd5635397316e5a38a0b93d49e0622006ea90e111a1d",
-      "origin": "ai"
+      "en_sha256": "f0728852987bb4064f1dbd5635397316e5a38a0b93d49e0622006ea90e111a1d"
     },
     "dataList[id=announcer_enemy_specialskill_19_1].dlg": {
-      "pl": "„- Patrząc na ruchy wroga, ich następne posunięcie jawi się samo.\\n„- Prawda. Przewidywanie tego, co potem, rozstrzyga o porażce i zwycięstwie.",
+      "pl": "- Patrząc na ruchy wroga, czyż nie widać jego następnego posunięcia?\n- Fakt, przewidywanie tego, co przed i po, nieraz rozstrzyga o wyniku.",
       "kr_sha256": "14d9a113b2d1648adbf54ea9eae193390916a595397e07f06e9e8b05a2d60b97",
-      "en_sha256": "31b86898d071c09316024605a723cd0a4866641a3845fdc070570672e1f8f923",
-      "origin": "ai"
+      "en_sha256": "31b86898d071c09316024605a723cd0a4866641a3845fdc070570672e1f8f923"
     },
     "dataList[id=announcer_equip_19_1].dlg": {
-      "pl": "„- W tym zleceniu mamy przyglądać się walce innych Fixer—\\n„- Hm, nie trzeba czytać słowo w słowo. Już to przejrzałem.\\n„- Ja też znam wszystko, co trzeba. Bez briefingu obędziemy się.\\n„- Dobra...",
+      "pl": "- W tym zleceniu mamy obserwować walkę innego Fiksera-\n- Hm, już to przeczytałem, objaśniać nie trzeba, ano.\n- Ja też znam treść, nie musisz nam robić odprawy.\n- Dobra…",
       "kr_sha256": "cf3549ef4a2a51fa4985c03f9e44f508bea51375e23801964d5e1445dab127c0",
-      "en_sha256": "762bbeda9d0b9c5561b07cefbd5d0d508734be9e3d9c269a6c7e792b9451845d",
-      "origin": "ai"
+      "en_sha256": "762bbeda9d0b9c5561b07cefbd5d0d508734be9e3d9c269a6c7e792b9451845d"
     },
     "dataList[id=announcer_killenemy_19_1].dlg": {
-      "pl": "„- Gdy raz postanowi się zabijać, trzeba porzucić wszelką litość. Tak jak oni.\\n„- Zapamiętam to, mistrzu.",
+      "pl": "- Kto postanowił zabić, nie może mieć w dłoni litości. O, tak jak oni.\n- Zapamiętam, mistrzu.",
       "kr_sha256": "4ccc4d9d84ecc7d8ceb8b928dfa09605e56b37f0cd6d4705cc4191aded58dc97",
-      "en_sha256": "1082e2f1e8894bbcd2a6b8e184d7b9e76333af1267ad2c51725bdb5fd61ba1e7",
-      "origin": "ai"
+      "en_sha256": "1082e2f1e8894bbcd2a6b8e184d7b9e76333af1267ad2c51725bdb5fd61ba1e7"
     },
     "dataList[id=announcer_multikillenemy_19_1].dlg": {
-      "pl": "„- Hehe... Jakbym oglądał własną młodość w boju.\\n„- Słyszałem, że i naon czasach był pan niebywały, mistrzu.\\n„- Przestań przypodobować się dziadkowi, Philipie. Albo zacznie tego oczekiwać w każdym drugim zdaniu.",
+      "pl": "- Ho, ho… Jakbym patrzył na siebie za młodu.\n- Słyszałem, że za młodu był pan niesamowity, mistrzu…\n- Philip. Nie podlizuj się dziadkowi, bo mu się w głowie poprzewraca.",
       "kr_sha256": "813196a47d65ed08311e716ef1fe715734c7d3a751ef6875cf1096d45e83266f",
-      "en_sha256": "a45f92dbced0eebd8351829574219cfb89fb7ab203acd59a0458b99f7e757510",
-      "origin": "ai"
+      "en_sha256": "a45f92dbced0eebd8351829574219cfb89fb7ab203acd59a0458b99f7e757510"
     },
     "dataList[id=announcer_round_givebigdmg_19_1].dlg": {
-      "pl": "„- Nie byle jaki cios. Miasto przyjęłoby więcej takich Fixerów.\\n„- Ja też... spróbuję się bardziej starać.",
+      "pl": "- Całkiem dobry cios. Przydałoby się Miastu więcej takich zdolnych Fikserów.\n- Ja też… muszę się bardziej starać.",
       "kr_sha256": "f175c0d1d1f75d8e0ffaa8acc5ea33dab4eab6a1d9897dd0874dcf3c4ef27eeb",
-      "en_sha256": "98555c1f72898ab54a80db8c43f20b9ed2f8a25fbc7f32e7f3d4eb883af99552",
-      "origin": "ai"
+      "en_sha256": "98555c1f72898ab54a80db8c43f20b9ed2f8a25fbc7f32e7f3d4eb883af99552"
     },
     "dataList[id=announcer_round_givebigdmg_19_2].dlg": {
-      "pl": "„- Czy ja kiedyś też będę umiał coś takiego?\\n„- Oczywiście, Philipie. Widzę w tobie wielki potencjał.\\n„- No pewnie. Dlatego to jemu ciągle zleca się zaparzanie ssanghwa-cha?",
+      "pl": "- Czy ja też tak kiedyś potrafię?\n- Oczywiście. Młody Philip ma talent.\n- To czemu codziennie każe mu pan biegać po ziołową herbatę?",
       "kr_sha256": "e28a7fd6a984eaa6f01b3bbbc2ad8f1dc7893b289305852ed1d990680adb85f7",
-      "en_sha256": "48375c26d24f6214e060f1372fa906a46fbc780d9b81ca699ce90d821d886944",
-      "origin": "ai"
+      "en_sha256": "48375c26d24f6214e060f1372fa906a46fbc780d9b81ca699ce90d821d886944"
     },
     "dataList[id=announcer_round_takebigdmg_19_1].dlg": {
-      "pl": "„- To źle. Wrogowie trafili ich dokładnie w boleść.\\n„- Gdy ich natarcie się wyczerpie, i dla was nadejdzie chwila, nieprawdaż?",
+      "pl": "- To niebezpieczne. Porządnie oberwali.\n- Ale gdy natarcie się skończy, czyż nie przyjdzie i wasza kolej?",
       "kr_sha256": "94b7804885a543d7f95fe4da4b2f550b43cdea90de6994a94be8a3822db876ad",
-      "en_sha256": "0b4635af11a212cd180fc4ca839c1306bd3d2ec3e514a2c354a2e2bf8943f9a4",
-      "origin": "ai"
+      "en_sha256": "0b4635af11a212cd180fc4ca839c1306bd3d2ec3e514a2c354a2e2bf8943f9a4"
     },
     "dataList[id=announcer_round_takebigdmg_19_2].dlg": {
-      "pl": "„- Czy z nimi na pewno wszystko w porządku, mistrzu? Może teraz pora się wycofać...\\n„- Wycofanie nie zawsze jest możliwe, Philipie. Teraz to właśnie taki czas.",
+      "pl": "- Czy na pewno wszystko w porządku, mistrzu? Może jeszcze się wycofać…\n- Nie zawsze można uciec. Dla nich chwila jest właśnie taka.",
       "kr_sha256": "1859058a81af276971959fc89c22e4e31982de900f8aca029c885ca387dc7f94",
-      "en_sha256": "fecbf482b655fe984297e0b51e7b191ebd1587473d2d47029164eedb11e8393e",
-      "origin": "ai"
+      "en_sha256": "fecbf482b655fe984297e0b51e7b191ebd1587473d2d47029164eedb11e8393e"
     },
     "dataList[id=announcer_specialcheer_19_1].dlg": {
-      "pl": "„- Ah...\\n„- Hehe, Philipie. Spójrzcie tam; wygląda na to, że popełniają ten sam błąd, co ty zazwyczaj.",
+      "pl": "- Ach…\n- He, he, młody Philipie. Spójrz no. Ktoś popełnia ten sam błąd co ty.",
       "kr_sha256": "ac11416bab5c9ce49c56a3d4900731d556c20109bde0bcfc1dd57cce14da694b",
-      "en_sha256": "e8bedda938a2de5e376dbeeb05f0520da0f19ecce90bd556bab1963270e2ee1c",
-      "origin": "ai"
+      "en_sha256": "e8bedda938a2de5e376dbeeb05f0520da0f19ecce90bd556bab1963270e2ee1c"
     },
     "dataList[id=announcer_specialcheer_19_2].dlg": {
-      "pl": "„- C-co robimy? Robi się tam naprawdę groźnie.\\n„- Trzymać się ich blisko.\\n„- Zlecenie trwa, dziadku.",
+      "pl": "- C-co robimy? Sytuacja jest bardzo zła.\n- Daleko nie zajdą, ano.\n- Zlecenie się jeszcze nie skończyło, dziadku.",
       "kr_sha256": "f10c9f3c4ab3cd2bdc2723a7ad274052c9bf172ec4af7d113306865e77e07750",
-      "en_sha256": "2261e436173566190a82ec437d1c1bf38053378408a4320a2ec7c8d04897bc8e",
-      "origin": "ai"
+      "en_sha256": "2261e436173566190a82ec437d1c1bf38053378408a4320a2ec7c8d04897bc8e"
     }
   }
 }

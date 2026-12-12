@@ -1,0 +1,214 @@
+{
+  "entries": {
+    "dataList[id=9308].desc": {
+      "pl": "Jeżeli Szybkość tej jednostki przewyższa głównego celu Umiejętności, ta Umiejętność zadaje +10% obrażeń za każdy punkt różnicy Szybkości (maks. 30%)\n\n[Efekt tylko dla Tożsamości z H Corp.]\nJeżeli jest co najmniej 5 Tożsamości z H Corp., aktywuje się na czas tej walki (bez rezerwy)\n\nUmiejętność 3 zadaje +(50/liczba Monet)% obrażeń (także wzmocnione Umiejętności)\n- Umiejętności Pychy zadają dodatkowo +20% obrażeń\n\n[Efekt tylko dla Tożsamości z Watahy Heishou]\nPodstawowe Umiejętności Tożsamości-Przodowników zyskują Moc Monet +1\n\nPodstawowe Umiejętności zyskują <noparse>Wzrost Mocy Bazowej</noparse> równy [HeishouComboCount] tej jednostki\n- Umiejętności Obżarstwa i Umiejętność 3 zamiast tego zyskują Moc Bazową +2 za każdy [HeishouComboCount]",
+      "kr_sha256": "156d1212ef30b34abd0a9b5cbd85c50f34dc8ac460d41fd558ffb7914fda302b",
+      "en_sha256": "a2da9d9aa4fbaf731659266f65a7ddc3e6d758b4eb111c77abcac52b6ae74096",
+      "origin": "ai"
+    },
+    "dataList[id=9308].name": {
+      "pl": "Żeton ze Smokiem",
+      "kr_sha256": "f308cbba600d47782a92e03ec2d92d2b1e5eb58b9db30722d8a00e2f4ae91349",
+      "en_sha256": "2a30bcd15d1fe01ce63857f552b7a0a4cb74b99fde900de0f323164551929ad0",
+      "origin": "ai"
+    },
+    "dataList[id=9308].simpleDesc[abilityID=93081].simpleDesc": {
+      "pl": "Umiejętność 3: więcej obrażeń; Podstawowe Umiejętności: <noparse>Wzrost Mocy</noparse>",
+      "kr_sha256": "ddb38c994a1949d3ab3b51a38b98232162b740a6f9bb1264764f98dcc1cf2cb5",
+      "en_sha256": "6386f633a1112df0ec42a808f7c7fa4ad717fc186daf257cc4d6472b4963aa30",
+      "origin": "ai"
+    },
+    "dataList[id=9308].simpleDesc[abilityID=93082].simpleDesc": {
+      "pl": "<noparse>Wzrost Mocy Bazowej</noparse> równy [HeishouComboCount]",
+      "kr_sha256": "be1dd7fba12c4462679108cecb505b67583db9f4cb60acf8e4d481097afcd3a1",
+      "en_sha256": "bdec849429fd160468a8cbd750e3e50d516cd35b204a01580ce43bc343a17c61",
+      "origin": "ai"
+    },
+    "dataList[id=9308].simpleDesc[abilityID=9308].simpleDesc": {
+      "pl": "<noparse>Wzrost Obrażeń</noparse> zależny od różnicy Szybkości",
+      "kr_sha256": "ad09db49f0b6e697315e4f74ca4b34ac29449215ab590655ad8bd04672eb5cce",
+      "en_sha256": "1ad6c0b345e20dc9021163bc3c8b584486aa0281051516dedb671f02e95a4647",
+      "origin": "ai"
+    },
+    "dataList[id=9309].desc": {
+      "pl": "Umiejętności użyte na wroga z co najmniej 6 negatywnymi efektami zadają +20% obrażeń (w walce skupionej: część)\n\n[Efekt tylko dla Kandydata na głowę rodu Ishmael]\nPodstawowe Umiejętności użyte na wroga z co najmniej 6 negatywnymi efektami zyskują Moc Końcową +(8/liczba Monet) (min. 1, zaokrąglone <noparse>w dół</noparse>; w walce skupionej: część)\n\nJeżeli przed rozpoczęciem ataku Umiejętnością „Szkarłatna wiosna” główny cel ma co najmniej 20 [Burst], przy trafieniu ostatnią Monetą zadaje głównemu celowi obrażenia Zazdrości równe 100% obrażeń końcowych\n\nZyskuje podwójną ilość [StartXichun] z efektu [StartXichun]\n\nGdy Umiejętność innej sojuszniczej Tożsamości trafi wroga atakiem nieopartym, zyskuje 1 [WaitingXichun] (raz na Umiejętność)\n\nNa początku walki, jeżeli [WaitingXichun] wynosi 3, jako pierwsza w kolejce używa „Szkarłatny cios - Inicjacja” na losowym celu (nie aktywuje się w turze Wejścia Rezerwy lub Powrotu tej jednostki)\n\nNa koniec tury, jeżeli jest Przełamana, wychodzi z Przełamania, a na początku następnej tury nakłada 1 [AttackUp] na wszystkich sojuszników (raz na walkę; nie dotyczy wymuszonego Przełamania)",
+      "kr_sha256": "534ae111c01c18959abadb26bf53a88335c57ddeb2db3ad45842c5152e9ed61d",
+      "en_sha256": "5976021b677b449cd831d54614938f86ed498adc69e20bf0306202b21c3632cf",
+      "origin": "ai"
+    },
+    "dataList[id=9309].name": {
+      "pl": "Szkarłatny Wachlarz",
+      "kr_sha256": "9da4ca565e54102d454e2433a27f1599c8d970937e3251b072e6d53119b14521",
+      "en_sha256": "26768f152e176c599cca0ed09db1e5850873715e98df3b7f053a16a5fcccbc90",
+      "origin": "ai"
+    },
+    "dataList[id=9309].simpleDesc[abilityID=93091].simpleDesc": {
+      "pl": "Podstawowe Umiejętności: <noparse>Wzrost Mocy Końcowej</noparse>",
+      "kr_sha256": "6a8a6351d6c1422c631b9dd592365cdb8e642b62d13c3069cdfdee65d5b80474",
+      "en_sha256": "feaab53a2792aa2b867e3d99b9563a4120f4661ef65005015da6548a484aa988",
+      "origin": "ai"
+    },
+    "dataList[id=9309].simpleDesc[abilityID=93092].simpleDesc": {
+      "pl": "Obrażenia Zazdrości przy trafieniu „Szkarłatną wiosną”",
+      "kr_sha256": "5f57c0dd3fc80ca1e7b08f77c82aa3d7021dbd48f75a666efbd3d3bbf72fd614",
+      "en_sha256": "aadde1c36f18e516fc55fefdbc30514a6ffd3c5584da237035ff7a615aa6847c",
+      "origin": "ai"
+    },
+    "dataList[id=9309].simpleDesc[abilityID=93093].simpleDesc": {
+      "pl": "Zyskuje podwójną ilość [StartXichun]",
+      "kr_sha256": "69776798c9880030dff60fdc399fc344642943533e8ab28491b8b23fc35a4218",
+      "en_sha256": "c3e4639e9b736f9ff49b054fdc851485a5faca988db43c92457ea2875dda1e90",
+      "origin": "ai"
+    },
+    "dataList[id=9309].simpleDesc[abilityID=93094].simpleDesc": {
+      "pl": "Zyskuje [WaitingXichun]",
+      "kr_sha256": "7e0c259786bb1d294c37c2fb44457312946ebebb03b1bd913f34e3de619c2cd3",
+      "en_sha256": "b2320e6948f4e96df18ad45ac8ba78b6b52f94e644accc19e192d3c4b556abf6",
+      "origin": "ai"
+    },
+    "dataList[id=9309].simpleDesc[abilityID=93095].simpleDesc": {
+      "pl": "Wychodzi z Przełamania; nakłada [AttackUp] na wszystkich sojuszników",
+      "kr_sha256": "616179944ebbe60aa23516f35906b58ff4d72bba70dc2771c4dd68d67b44c7be",
+      "en_sha256": "2d7c1683b526e943792cd6837089fb8777b920bb4a5ded3a32ee7413deacf5eb",
+      "origin": "ai"
+    },
+    "dataList[id=9309].simpleDesc[abilityID=9309].simpleDesc": {
+      "pl": "<noparse>Wzrost Obrażeń</noparse> przeciw wrogom z wieloma negatywnymi efektami",
+      "kr_sha256": "2043af02d5649f4334b8c256ab26e5d10724f7ccedee7d3cfd3d3bad65b7c23b",
+      "en_sha256": "b6743ac74c581b3a9a62452809c81ac3faed59c4d5b5b24f031659c659e78415",
+      "origin": "ai"
+    },
+    "dataList[id=9310].desc": {
+      "pl": "Gdy Grzesznik zostanie Przełamany, do końca Przełamania jego odporność fizyczna wynosi 0,5 (raz na walkę; nie dotyczy wymuszonego Przełamania)\n- Jeżeli to Tożsamość z H Corp., odzyskuje 50% Maks. HP\n- Natychmiastowe wyjście z Przełamania nie zużywa aktywacji tego efektu\n\n[Efekt tylko dla Watahy Heishou - Przodownika Gałęzi Wu i wyższych]\nNa początku tury zyskuje 3 [BreakthroughHorse]\n\nJeżeli Szybkość tej jednostki przewyższa cel wskazany Umiejętnością, „Szarża awangardy” i „Półksiężycowe ścięcie Czarnego Wichru” zyskują Moc Monet +2",
+      "kr_sha256": "8e1ab71b469ff980e2b8fc59376e06e5752bce62d5cc9fd0b74803cd7ef7bfec",
+      "en_sha256": "e91188ff9276e6df47bec2a543d9aebbd885b7c773c89e6f2052b1a7f3210298",
+      "origin": "ai"
+    },
+    "dataList[id=9310].name": {
+      "pl": "Czarna Przyłbica",
+      "kr_sha256": "e0c2ddb0ddecbfa2d13714d71fad654e95f6872f5513219e31509d7a764d60ac",
+      "en_sha256": "1b4f4f60df0a039998220be1d11ea906cdb1ba188dee930cf78d945c5f4390de",
+      "origin": "ai"
+    },
+    "dataList[id=9310].simpleDesc[abilityID=93101].simpleDesc": {
+      "pl": "Zyskuje [BreakthroughHorse] i <noparse>Wzrost Mocy</noparse> Monet",
+      "kr_sha256": "1b9a341a2cb02c9f47b33eb1f51198f63c895f856a6612f518460696fb43515e",
+      "en_sha256": "244cd133cc1f830955a448d6f1f9a55ed22641b9b3a5fec4ed389efcd54d824c",
+      "origin": "ai"
+    },
+    "dataList[id=9310].simpleDesc[abilityID=9310].simpleDesc": {
+      "pl": "Odporność fizyczna 0,5 podczas Przełamania",
+      "kr_sha256": "e59992acf7cd629de4101eeb44cdf515612823cc01c8df206b2f5c0ce4bf84b1",
+      "en_sha256": "5c4263f2b8c5438437b362b03240ff0e5f8c134917451c07d7b55216a4961da8",
+      "origin": "ai"
+    },
+    "dataList[id=9311].desc": {
+      "pl": "Na koniec ataku, jeżeli wróg ma nałożony dowolny rodzaj Obrzędu Śmierci, stosuje poniższe efekty (2 razy na turę)\n- Licznik [Burst] celu rośnie o 3\n- Zyskuje 5 Siły [Breath], a Licznik [Breath] rośnie o 2\n\nGdy [BurstPoison] wywoła na wrogu obrażenia [Burst], zadaje dodatkowo obrażenia Zazdrości równe tym obrażeniom\n\n[Efekt tylko dla Watahy Heishou - Gałęzi Si]\nNa początku tury zyskuje 1 [CriticalDamageUp] za każdy [SnakeStance] na tej jednostce\n\nGdy Wataha Heishou - Gałąź Si Rodion użyje „Śmiertelnej nawały węża”, Wataha Heishou - Gałąź Si Gregor użyje „Przebijającego ramienia wężowych nożyc”, a Wataha Heishou - Przodownik Gałęzi Si Meursault użyje „Duszącego splotu węża” lub „Śmiertelnej nawały Głowy Węży”, nakłada [BurstPoison] na głównego celu\n\nPrzy użyciu Umiejętności 3 na cel z [BurstPoison] Moc Końcowa +(5/liczba Monet) (min. 1, zaokrąglone <noparse>w dół</noparse>; także wzmocnione Umiejętności)",
+      "kr_sha256": "bc536d72fda6b2f8ac6a4417ab5c4dc5142a71e50d4e342d0f605fa372594349",
+      "en_sha256": "fcdcab43ca96eeaff91bb4122009f6acb9ea751547ac0ab72bfcad877eab6ce0",
+      "origin": "ai"
+    },
+    "dataList[id=9311].name": {
+      "pl": "Szal z Wężowej Łuski",
+      "kr_sha256": "c38c57f5d8bf2177f378f429e64c96b18ca5255354032f31f0ae533ef16c64cc",
+      "en_sha256": "d8ccbf268b86c96cfb9c9d8d541621fe06b88dbd9d67c15369bfa25c4e30c460",
+      "origin": "ai"
+    },
+    "dataList[id=9311].simpleDesc[abilityID=93111].simpleDesc": {
+      "pl": "Obrażenia Zazdrości równe obrażeniom [BurstPoison]",
+      "kr_sha256": "d158c2d98656f56a088fe8a8066905097dce52494c79faad4737210368c7f5f0",
+      "en_sha256": "518245680877bd2bedc4906b4662161c15635f38a94919af67455b41a010bd7d",
+      "origin": "ai"
+    },
+    "dataList[id=9311].simpleDesc[abilityID=93112].simpleDesc": {
+      "pl": "Zyskuje [CriticalDamageUp]",
+      "kr_sha256": "a3b3da9ae61c83bada4f61c583b6e95cdaf479b829298e1bf60ac00ec662c31e",
+      "en_sha256": "1b57d358af87ef7ff248a6f06cbdc99afe3e0caf9dd10bbd69b723ecc77b6e00",
+      "origin": "ai"
+    },
+    "dataList[id=9311].simpleDesc[abilityID=93113].simpleDesc": {
+      "pl": "Nakłada [BurstPoison]",
+      "kr_sha256": "1ce24e898d220e4c686fbbe36658ccc9aaedb32df9407c9a9add72273fbdb3cf",
+      "en_sha256": "3432d4cadf8d00c9b3967eeffe6c4d354e21dd78a28ff05a179b070fb811ff45",
+      "origin": "ai"
+    },
+    "dataList[id=9311].simpleDesc[abilityID=93114].simpleDesc": {
+      "pl": "Umiejętność 3: <noparse>Wzrost Mocy Końcowej</noparse>",
+      "kr_sha256": "9d61997bc174acf4cfbe5401590c8f36b949e77ee04379f58401e061e7d7539c",
+      "en_sha256": "66e57749a9b9e6922aa7582f6e3d186c02e1e81f2b4431e67ba2cf01db957561",
+      "origin": "ai"
+    },
+    "dataList[id=9311].simpleDesc[abilityID=9311].simpleDesc": {
+      "pl": "Licznik [Burst] celu rośnie; zyskuje [Breath]",
+      "kr_sha256": "252ad7d6fdac541192313a9dcee4244288c2f6a2f656bc6726203c6507388b37",
+      "en_sha256": "5bf56159e832c6b6ec5fb58c6576405e98d86435641d280359a0744744fbb729",
+      "origin": "ai"
+    },
+    "dataList[id=9312].desc": {
+      "pl": "Gdy Tożsamość z Umiejętnością ataku nakładającą lub zyskującą Siłę [Breath] lub Licznik [Breath] trafi krytycznie, w następnej turze zyskuje 1 [CriticalDamageUp] (raz na turę na Tożsamość)\n- Jeżeli Umiejętność nakłada Siłę lub Licznik [Burst], zamiast tego zyskuje 2\n\n[Efekt tylko dla <noparse>Nocnego Wędrowca Pijanej Dłoni</noparse> Sinclaira]\nPrzy pierwszym pojawieniu się w etapie zyskuje 1 [DrunkAwakeningAlly] (raz na walkę)\n\nPrzy co najmniej 4 [SipOfAlcoholAlly] otrzymywane obrażenia -20%\n\nPodstawowe Umiejętności ataku użyte na wroga z co najmniej 15 Siły [Burst] zyskują Moc Końcową +(8/liczba Monet) (min. 1, zaokrąglone w dół)",
+      "kr_sha256": "361274c20893322089c6f41ead0aeeba277ba0db1c684ca1de2e57a862bc7e65",
+      "en_sha256": "bf706261cd1417da3bb1cf71a4b6948c7185e884127427d6f71d3dd6c23ab595",
+      "origin": "ai"
+    },
+    "dataList[id=9312].name": {
+      "pl": "Butelka Czystego Wina",
+      "kr_sha256": "c7a3d49d0afe80009e5f3994ec06ae4edb93dd1f94089b1a73c57770efd92d6e",
+      "en_sha256": "c668cf2a101d966db6926b59a45c5bfeefa506b230c44030ab80320719ffe961",
+      "origin": "ai"
+    },
+    "dataList[id=9312].simpleDesc[abilityID=93121].simpleDesc": {
+      "pl": "Zyskuje [DrunkAwakeningAlly]",
+      "kr_sha256": "35c02a26f2f1284b32679e839843c9d8fba76c05967ace3f714cc10f8f23410c",
+      "en_sha256": "e97b3b0df5b6d5e35763c728a1e29417ae4cf8b69c83efbbf53d1d3d8c5ccfe9",
+      "origin": "ai"
+    },
+    "dataList[id=9312].simpleDesc[abilityID=93122].simpleDesc": {
+      "pl": "<noparse>Spadek otrzymywanych obrażeń</noparse>",
+      "kr_sha256": "cdde3cd11bb6910090a1600014119f55e84d0651cc26e98973bc7e728893f173",
+      "en_sha256": "c12f70b6ebdf5ef14943cd3c2d44cd05c1b2dd91edbb1f742c38edb105e9187c",
+      "origin": "ai"
+    },
+    "dataList[id=9312].simpleDesc[abilityID=93123].simpleDesc": {
+      "pl": "Podstawowe Umiejętności: <noparse>Wzrost Mocy Końcowej</noparse>",
+      "kr_sha256": "6a8a6351d6c1422c631b9dd592365cdb8e642b62d13c3069cdfdee65d5b80474",
+      "en_sha256": "feaab53a2792aa2b867e3d99b9563a4120f4661ef65005015da6548a484aa988",
+      "origin": "ai"
+    },
+    "dataList[id=9312].simpleDesc[abilityID=9312].simpleDesc": {
+      "pl": "W następnej turze zyskuje [CriticalDamageUp]",
+      "kr_sha256": "1e3dbe1422728c8023c37acbef7a3e970d7c3ba9f26fb0eb7298f43065b7c848",
+      "en_sha256": "a3612b38ec2e52880519f140cefc69ae03e5ac5832fb046e1a0ec5dab2cc0898",
+      "origin": "ai"
+    },
+    "dataList[id=9313].desc": {
+      "pl": "Na początku Starcia, jeżeli wróg ma co najmniej 40/60/80 Siły [Burst], jego Moc Starcia maleje o 1/2/3 (w walce skupionej: część)\n\n[Efekt tylko dla Tożsamości ze Stowarzyszenia Seven]\nZamiast powyższego efektu stosuje się poniższy\n- Na początku Starcia, jeżeli wróg ma co najmniej 20/30/40 Siły [Burst], jego Moc Starcia maleje o 3/4/5 (w walce skupionej: część)\n\nJeżeli w składzie są co najmniej 2/3/4 Tożsamości ze Stowarzyszenia Seven, na czas tej walki ich Podstawowe Umiejętności ataku zyskują poniższe efekty (bez rezerwy)\n- Co najmniej 2: +70% obrażeń przeciw wrogom z odpornością fizyczną lub na grzech na poziomie Krytycznym\n- Co najmniej 3: jeżeli przed rozpoczęciem ataku główny cel ma co najmniej 7 Siły [Burst], ta Umiejętność zyskuje Moc Końcową +2\n- Co najmniej 4: jeżeli przed rozpoczęciem ataku główny cel ma co najmniej 7 Licznika [Burst], ta Umiejętność zyskuje Moc Monet +2",
+      "kr_sha256": "9a898dfef7732955108943d4be4977a9b31d2609dbf34f22aa2cab88c5e7eb6b",
+      "en_sha256": "a659277c09e132f60e24795975b0dae6c6860b524d5116640870097d2822e5d1",
+      "origin": "ai"
+    },
+    "dataList[id=9313].name": {
+      "pl": "Odznaka Stowarzyszenia Seven",
+      "kr_sha256": "ec495bf2a809d7ef25edafc6340cc542590655ebc11de88e81a200913b54c9b9",
+      "en_sha256": "44021794ac7dbcd4f5f7f735119309c78bd56724fa257b626433014b1d1a760b",
+      "origin": "ai"
+    },
+    "dataList[id=9313].simpleDesc[abilityID=93131].simpleDesc": {
+      "pl": "<noparse>Wzrost Obrażeń</noparse> przeciw wrogom z Krytyczną odpornością",
+      "kr_sha256": "4c129724d3c2325c9fef098e099b8e0893bde53ecb86bdc3b3e5c015f5e214b0",
+      "en_sha256": "a99d1fcfde8c062583ce39463f4ccc5ad5712b9003036c95fcba409791e386e1",
+      "origin": "ai"
+    },
+    "dataList[id=9313].simpleDesc[abilityID=93132].simpleDesc": {
+      "pl": "Moc Końcowa i <noparse>Wzrost Mocy</noparse> Monet",
+      "kr_sha256": "fb14b4534b8eb1a0dbacdcbed03b4feb2432740fde592757ed4291eb6a732967",
+      "en_sha256": "4e8a16fe28ed5863d3df50c6e922706394e0fe96063c5e81711ea5fc841e5d5f",
+      "origin": "ai"
+    },
+    "dataList[id=9313].simpleDesc[abilityID=9313].simpleDesc": {
+      "pl": "<noparse>Spadek Mocy Starcia</noparse> wroga",
+      "kr_sha256": "174d6d7f673cea601eaea4b941da20293acec2aa1108a640a0e77c9cbd0509b9",
+      "en_sha256": "9e9a89af8e777971c41f9109b1f2ae1d344ffec5b7e85be179ba7085e89bf471",
+      "origin": "ai"
+    }
+  }
+}

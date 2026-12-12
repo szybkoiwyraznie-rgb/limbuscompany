@@ -1,0 +1,114 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ale raban. Który kapitan was przysłał? A może ktoś znowu wyznaczył nagrodę za moją głowę?",
+      "kr_sha256": "f2cf45e8d23981c4bd58656c73575665a05cabb3704a7fb201be9ad47489f038",
+      "en_sha256": "872aa0f5e6e25eec903f82bce6bb062c90bea9f1c220b07fa72a0ef416433c78"
+    },
+    "dataList[id=10].content": {
+      "pl": "Szukamy zakładnika, którego najwyraźniej przetrzymuje wasza organizacja. Wydaj te informacje.",
+      "kr_sha256": "2a2fbe78b601e060871dd6df6eb08bd678e6bca62c8aeeecf1a55006cf800f69",
+      "en_sha256": "51aeb000dbd533a72ca9921062dde24fa0ef8922b311955d4ab679c6ffebd7d4"
+    },
+    "dataList[id=11].content": {
+      "pl": "Zaraz tam zakładnika, ale ostre słowa. My na to mówimy: gość.",
+      "kr_sha256": "8f494a7bc801353b3aee22644e0a7fc5d08c543853f4a7b73b4f422f39226b3f",
+      "en_sha256": "a6a77b533af968fa45bcd39559ffe6d1e0fc74e2185bbf51cb7aba469970c206"
+    },
+    "dataList[id=12].content": {
+      "pl": "G-gość…?",
+      "kr_sha256": "1bb2e36f6fc004e8febf4d35b86784723548bdd5c9e9b8dcff6365ae8901dd33",
+      "en_sha256": "eb55507eac7ae4344e9a20d5d17a1b5892bef61def971431555204847475d71d"
+    },
+    "dataList[id=13].content": {
+      "pl": "No. To co… zróbmy wymianę.",
+      "kr_sha256": "db97a9a92f871749a208bca55ba86f824ef338988b061703522dfc4f5834d519",
+      "en_sha256": "65be5455301f3c5048368c03d32e6139fbe79b865665b430cc70d6e5b5f746d0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Dacie mi informacje o Queequeg. A ja bezpiecznie wypuszczę waszego gościa.",
+      "kr_sha256": "324c9fc8ce4631b680463e7ce1c219563e6c1b557ec15f3819805ad46ff0be42",
+      "en_sha256": "d4e6a512789edd6917552171eae475cbc08be767a2953c2671403283a164bfb0"
+    },
+    "dataList[id=15].content": {
+      "pl": "W dodatku… gruba ryba z tego gościa. LC… coś tam, szef zespołu, tak mówił.",
+      "kr_sha256": "9b4e8bb880689324c7161183784ae430da6be33b2faa5872999cc6300de9b886",
+      "en_sha256": "f7c62c4eaa989b14dead4e3d120377dbccfbf61f2cb9a532b206e00808ddf6c4"
+    },
+    "dataList[id=16].content": {
+      "pl": "A ktoś z was jest podobno… przyjaciółką Queequeg?",
+      "kr_sha256": "275f417fd4dec4d3b952c73f3b5a74cb7941143ecac00edc0815740d3bee3551",
+      "en_sha256": "c7a8e24fbfbd9dd137284f1622cdabf4960fc629453888a83faae6d89cb5ac27"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=18].content": {
+      "pl": "Mów wszystko, co wiesz o Queequeg.",
+      "kr_sha256": "cd18b96c1ea75cc254a6cf1d34ce263940a01dab84c9c6d494862d1f235ecfb0",
+      "en_sha256": "4790b18a4f0d012dc552168b485827e3862d923309595bc828a193039ec7208a"
+    },
+    "dataList[id=19].content": {
+      "pl": "Gdzie jest i co robi, z kim się spotyka, co ostatnio powiedziała. Wszystko.",
+      "kr_sha256": "ebc56379e5e226e04fb95dc4a727fb090db3c956b37f48afd196dac97916e62f",
+      "en_sha256": "1eb6fc11887999b17d92131571e40d47649e4e5615a56efffd69888a4ed42835"
+    },
+    "dataList[id=1].content": {
+      "pl": "Uff, to ty tu jesteś szefem?",
+      "kr_sha256": "0ece93210f6195f6d41dbc21c5048fa43b4e6052979d04f5ed7e7345b96aeb78",
+      "en_sha256": "ce261fbcc99ea596835183f68095f86f0a70578f3d440b63b878f7d077c83f7c"
+    },
+    "dataList[id=20].content": {
+      "pl": "Kto ma przewagę w tej wymianie, chyba nie muszę mówić?",
+      "kr_sha256": "95df7002f0ca100c859207c7f0deadbeff1796bfd4d22b12e27837ab42f28343",
+      "en_sha256": "01ce2e1004b0bc3964954a965d6b0619785bccfd833baf13013d5f8aa8d56a0e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ha… Naprawdę, gdybym mogła cokolwiek powiedzieć, sama byłabym szczerze rada.",
+      "kr_sha256": "41d04f7ac6ac68d3541f91717241253db7362ec66ca3941ee181791f5bb03a3e",
+      "en_sha256": "b06756a80e7e0c25c97370510f5166389797b0d29dd54b6d262b1496f7812650"
+    },
+    "dataList[id=2].content": {
+      "pl": "No, jestem… zastępczynią kapitana Piratów Dwóch Haków. Smee.",
+      "kr_sha256": "5c0069829b0fa0c8ca0ee94b2346f109187f4cb173be2a3370511a16f7ccc58b",
+      "en_sha256": "f4a550decb5e60b452e30166034dedee8cad5143b82d5c772afea2814de98476"
+    },
+    "dataList[id=3].content": {
+      "pl": "Podobno chcieliście mnie widzieć. Co, mam wam dać autograf?",
+      "kr_sha256": "803b774fdc17d89f496ddeae74307f42442554f238dfebbfdd51c7c515476227",
+      "en_sha256": "9ba1f1fd95203dd682b6e53eaf3cfe79b02fdbdc526a061b3141a1009b16e988"
+    },
+    "dataList[id=4].content": {
+      "pl": "Słyszałem, że jesteś tu numerem dwa.",
+      "kr_sha256": "fdccd9d0e081fe255c35048e281fe73efc939b9139beb4b79eaf302647ae4575",
+      "en_sha256": "97280affb32b6bf36635a523934aeeebf65168acab09ee8731c8893c82d2dd52"
+    },
+    "dataList[id=5].content": {
+      "pl": "Chcemy szefa. Gdzie on jest.",
+      "kr_sha256": "dc832d30a3294a25d54254b6385ab932236e8242701e8dcd75bbb9b956fdbaac",
+      "en_sha256": "4de6163c54d5d6bd57fdcf1fd917620be42161e2c6142a348763b7d1c26b574d"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Ten gamoń Hook pewnie znowu gdzieś chla nalewkę z wróżek.",
+      "kr_sha256": "d7a16ba8092903a2a1b1e452bbef9b9a3daee602f2b0e1b0f2b24e123842fda2",
+      "en_sha256": "7f8527c1228f43ebb594728ef0303efb6f66ac573b70950daaaf8072af70e68d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Więc w praktyce śmiało można uznać, że to ja tu rządzę.",
+      "kr_sha256": "56cfe8efd31363936a37b77aec96fc0757fed5068c1b2cc38a029292af6c403a",
+      "en_sha256": "1b781bd41cbd5f30a3ff75e2b841a942b79f8334ec4251fbd779b88410f69ea1"
+    },
+    "dataList[id=8].content": {
+      "pl": "Poza tym w tym porcie z samych perfum kasy jest za mało. Więc kręci się parę interesów na boku. I to ja je zleciłam.",
+      "kr_sha256": "77f11c76211782a058af27cdbfab22e5671a1ab5cb6d539cf803b66824e8b56a",
+      "en_sha256": "42e3df80f83d4129d95ddba31136b61361c96200d934f44d86f8962d781269dd"
+    },
+    "dataList[id=9].content": {
+      "pl": "Zrozumiałem. Zatem masz informacje, których szukamy.",
+      "kr_sha256": "219325794684693a5a87bb07b3f32beb4f3eb6ad178927cd08e9118aff5c53a3",
+      "en_sha256": "316795722c35765732d4001d513886337a324770237b7ec3288c3eafc6c5f0f4"
+    }
+  }
+}

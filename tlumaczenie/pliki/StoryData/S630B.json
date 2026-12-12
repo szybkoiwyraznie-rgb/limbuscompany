@@ -1,0 +1,234 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Heathcliff!",
+      "kr_sha256": "446b1650e56c04602c8c07ad3e4b949e9c3e7a7e625611f7f857a0246c7adbb8",
+      "en_sha256": "0e42b93fc2d691d8dd768c883ba7558e0836ac642353696c729fef08dab6dfce"
+    },
+    "dataList[id=10].content": {
+      "pl": "A potem zabierzemy Złotą Gałąź z tej trumny i…",
+      "kr_sha256": "b463da2db96e6b0fde32b41174ac2fb56a9aaab9815c572c8094694031c38efb",
+      "en_sha256": "5d7ed78c36e533ce4e987781bc250d4c9e93a5160468bb17d9d25a7e53e307e2"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Nie tłumacz mi. Myślisz, że tym mnie przekonasz?",
+      "kr_sha256": "6775c49d9076dd6c1d4f2c539af02ab5ad3445101b4a4bafbb1ffb4bb48ce579",
+      "en_sha256": "684a1ca7a060455e90131f40bb9e9ddcf6993541e58f528eca7e0ad13840d306"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Może to właśnie ta chwila, o której była mowa w autobusie: kiedy trzeba go powstrzymać, choćby rozbijając mu łeb.",
+      "kr_sha256": "9b7fcaac690b3951260b01f620781b348f8c8288a26459a4b85e9a0be0fd7858",
+      "en_sha256": "d9f5b9a8311fbcc2069a6840b8bb497c271a073df9c293d352bacef2590c3bd6"
+    },
+    "dataList[id=14].content": {
+      "pl": "Kiedy tak myślałem…",
+      "kr_sha256": "f2342ff52b9869af3af966d8074fd31b8d1fc8d41ae6cb0aaa70ef10dc386dab",
+      "en_sha256": "77d31538785ac76a5774695bf4eb993f4017c63c6975e08d0022d81028ce3903"
+    },
+    "dataList[id=15].content": {
+      "pl": "No tak… wy też jesteście tylko bandą rabusiów, co przyszli ograbić ten dom…",
+      "kr_sha256": "24d9f5a42d2406594b9389b7275c9e536543a925a84dbcb547395334e2b820b5",
+      "en_sha256": "a4cb362457533d4189b6d345b302b06fe42887b25015ba2ea77a303b680591a2"
+    },
+    "dataList[id=16].content": {
+      "pl": "Panie Hindley…!",
+      "kr_sha256": "4749ae5706edab75ca2e5202e6cfa752b20c05b77573e24eb8407bd0d5fe190d",
+      "en_sha256": "313cf377cbeec599ff1ee72ed33d5fe1f3e80b60ae15a99bc673ca7a20d43f70"
+    },
+    "dataList[id=17].content": {
+      "pl": "Co pan każe wyprawiać tym Dead Rabbits?",
+      "kr_sha256": "6cff38600dfda64688f5fe102f4329d2ec3adeee70992b53b7766a58be51948e",
+      "en_sha256": "6f2d28d5fe753eaf2b0eef8586fab390aa340cf6be0bba719db64804b38fe7fe"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Szefie.",
+      "kr_sha256": "4af1ea26e65dc06ca5a0ed4c3c7aeaf593fd572dc17f371d809250e5d13f6ce3",
+      "en_sha256": "40bbe9f2dafd770e885fd871eff5343ed37426f861899a5a83a70292b2c1e959"
+    },
+    "dataList[id=19].content": {
+      "pl": "Gdzieś ty się podziewał? Wiesz, w jakim stanie łażą twoi Dead Rabbits?",
+      "kr_sha256": "7b5986549aba7e3a02cf8f487e711777a1e98652eea78e51dd0c213b0de3f15c",
+      "en_sha256": "2cbbb083022d2ac67937fa14669cbf2c01f41acd1da06afd5c393c897c7dcb8a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tch… akurat jak zaczynało się robić ciekawie.",
+      "kr_sha256": "75a7cbcd56ad75886d4cf9b112f10af2eec57fce28c05105f8f7db33153925e3",
+      "en_sha256": "0d9e7d9c110b0f894d4f67bd25bd6f63b9ad854656fc31825e6dd129cbc0e84b"
+    },
+    "dataList[id=20].content": {
+      "pl": "Słyszałem nawet coś dziwnego. Że Dead Rabbits już dawno temu…",
+      "kr_sha256": "86300c90170be69cd66d0f4a38548aa76026163e81e3ddbf82f0c0975aa044d1",
+      "en_sha256": "4fca8df70232e1e901ebbfc51270c03f5b8da20c2fc42a2eccd300d355cfe4b8"
+    },
+    "dataList[id=21].content": {
+      "pl": "Hola, hola. Spokojnie, Heathcliff.",
+      "kr_sha256": "0e5013a073b55c702d651b1d462eb1959ae6180ddebc64318dd3d43c4e88704a",
+      "en_sha256": "644992da9f897da80435d1ad513bc79cd66f5f88a583217fd91c87a980e0e91b"
+    },
+    "dataList[id=22].content": {
+      "pl": "To był mój dom. Niech to szlag…",
+      "kr_sha256": "3cb11fad57debc29d1088866bb146949925ea941566d76609835377180f69f12",
+      "en_sha256": "49270252b4aa432ba4a51d3413ec56ae1ddf3256818f3cbd088f52801c282393"
+    },
+    "dataList[id=23].content": {
+      "pl": "Gra była prawie wygrana. Gdyby ten cholerny gnój nie wyłożył nagle tej karty…",
+      "kr_sha256": "46371886e1dca3f8146792f092eb0099b70b4f7eb4812576312eec2cebb82040",
+      "en_sha256": "839968a4bef8dbe441922d17729b881af871adfa8517d3ba019d5c48d58e1f94"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ale, panie Hindley…",
+      "kr_sha256": "75ee09bf4849c58e5426e1214c0e388f65b3b61fce477527e8238bf03eed55ba",
+      "en_sha256": "72024550b218eb5ff1b181e397e2bd4bbc360378a71e0414fbe94edbe7970693"
+    },
+    "dataList[id=25].content": {
+      "pl": "Przecież mówiłem panu, że takie sprawy trzeba głębiej przemyśleć.",
+      "kr_sha256": "017fa3c775ee0bbe82a0cf30ea0c3cedfb7c0b679b6d8c742de41987d144408f",
+      "en_sha256": "2633d21cec6ce6b1614049c5a7a3da90655f944ebcbb7e561356b1ccc99dd860"
+    },
+    "dataList[id=26].content": {
+      "pl": "Jak życie nagle zaczyna się dziwnie sypać…",
+      "kr_sha256": "c03eeca5bc07d2d84f55a22962dabdcfabdf941986a1d6ffde8b7ca57df9cddd",
+      "en_sha256": "afad53bbc718e4dd881c5e32bee15c0748f40006bc8e7a220c355ac0bae2c21f"
+    },
+    "dataList[id=27].content": {
+      "pl": "…to przyczyna na pewno gdzieś się zaszyła i siedzi cichutko.",
+      "kr_sha256": "4458bb458f0e768dac8991bfacbe61512245dc54b1cfc53a1e676c02e5ea8bb1",
+      "en_sha256": "f5913a61c23d34747183b033a2e578f57efd69cd4b44c6f542dc5b80efda18c9"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Racja. Dobrze to sobie przemyślałem.",
+      "kr_sha256": "0425214745494448870d90a72177ce9aaa4876e691623c7024dcb7a5d4636289",
+      "en_sha256": "9e8e51785bbb833ee8e3270481edec181123722ba993e9a12f03d2d06d7e33a6"
+    },
+    "dataList[id=29].content": {
+      "pl": "Kiedy i gdzie wszystko poszło nie tak.",
+      "kr_sha256": "3f721f4b401d12a42733ece754e9bf76bab75d2a25af3e66e27eb7be4cc6638e",
+      "en_sha256": "2e8c8d1c61cfe7a3aad04fdf7150609f95a794df77e231a9a4e7654f56cdd790"
+    },
+    "dataList[id=2].content": {
+      "pl": "<…Co zamierzasz, Heathcliff?>",
+      "kr_sha256": "0088344c93ebd23469c6eec753bf6e23bc61effe9840a761162c8b50b21be2e5",
+      "en_sha256": "3ddcaffc7dc0514aa2a3989d9f6ff9f8ec3cb13ca218e0fcad8547d09a4d06ca"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jeden guzik źle zapięty od samego początku… i przez niego jednego…",
+      "kr_sha256": "524a0b634e4921a30d46ee2d82836cfb4aa04cad7cbe8c1a3915b08022401314",
+      "en_sha256": "b3c76c4b8aeff396b173707bff7e4d217de28c692f8f7f8e408636839dbc4f2a"
+    },
+    "dataList[id=31].content": {
+      "pl": "…wszystko się pokręciło.",
+      "kr_sha256": "2144bfc78704113189938abcde2d880f3ce82fb0ba1a03c343a3f8f61aac9e7b",
+      "en_sha256": "2803ef017da1012367b0367958f25092a0911858345394f6a7db9b4f307b491f"
+    },
+    "dataList[id=32].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tamtego dnia… zimą, kiedy wiało jak diabli.",
+      "kr_sha256": "cb3cecd0b5231270a310669cb23af53749f89faf9b6d8ac2c4ae0fed8f2836fa",
+      "en_sha256": "36a7741705ee765ab20bdff7d67ef760ebbe5bc1f9eea953cdfcc674a8fe3a37"
+    },
+    "dataList[id=34].content": {
+      "pl": "Kiedy przede mną zjawił się jakiś obdartus razem z kawałkami połamanych skrzypiec.",
+      "kr_sha256": "774497702e88dc4992b704478870fd30483f2722e584c58b45dcb1c0b92d1e2b",
+      "en_sha256": "0d9f51df34ab9ca838b8ac0e17b1c3df60056f2e81a29baf7fc9d0e3a580bcd0"
+    },
+    "dataList[id=35].content": {
+      "pl": "To był mój źle zapięty guzik.",
+      "kr_sha256": "24321e3583eba85abe58e02a96c5f925a1626b8aa34526c2cba0d7dc2187a366",
+      "en_sha256": "e5c5c406ebba5195782a1a9c14047fb294b7b2d604ed90a74c14b60009344331"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ten gnój powinien był wtedy po prostu zamarznąć na ulicy.",
+      "kr_sha256": "5e35fb7f03e3ad677bee315d991e859c14884b7975f7413157ff1367764a523e",
+      "en_sha256": "13943459ff7fb3db533f32c51a3d0b7d769092b3ff49834c376b646cc232d2ff"
+    },
+    "dataList[id=37].content": {
+      "pl": "W tych Zaułkach bez żadnego koloru…",
+      "kr_sha256": "91636f6503790defe2de4515800d395e8d634b99f23d84c17afa635ac9dd1aa3",
+      "en_sha256": "e1a5137a595db22ded918ef02ba0c237fb537c1966180b1fc0e0db1b302a5f83"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Proszę się uspokoić, panie Hindley.",
+      "kr_sha256": "90b626c9811d70e12699a8b04179c669aed31b49432c4b92f5d69573b5527fb8",
+      "en_sha256": "bdf14f94771e6d36c3aba9d1beae43db7359eabe7900b07a3f1f3b50c261eabe"
+    },
+    "dataList[id=39].content": {
+      "pl": "Mówię panu, mam teraz mało ludzi, nic dobrego nie wyjdzie z niepotrzebnej bijatyki z nimi.",
+      "kr_sha256": "c5de369a124426c12291ecc3b3658b96eaf3c68ce8e1635754505e06580846a2",
+      "en_sha256": "70b907f4bda27fcb45db2870e3ef99e741dc973fad0be3db9d7993391dfacd62"
+    },
+    "dataList[id=3].content": {
+      "pl": "Chyba jasne. Wyciągnę Cathy. Z tej maszyny, czy to trumna, czy aparatura do eksperymentów…",
+      "kr_sha256": "23348952f053c349dbf070a16d144d2ed49174754323578b563588cc955f410a",
+      "en_sha256": "330113d21b963e1c5ef34fcef2e514ff707adc53c5ad08de90bec26ec6bf402b"
+    },
+    "dataList[id=40].content": {
+      "pl": "Nie! Ktoś taki jak ja…!",
+      "kr_sha256": "96d2904dfe030450dd9ccace21d8518d312864268897aa992707f922c283c6de",
+      "en_sha256": "d262a5f4589db4d57fcd1a52d78cd222c48b14fdbdf3cebd4ee06fa1f31b95e6"
+    },
+    "dataList[id=41].content": {
+      "pl": "Nawet jeśli przeszedł pan kiedyś augmentacje, a ojciec wysłał pana do szkoły z internatem, gdzie wyszkolono pana do walki.",
+      "kr_sha256": "43459fb59a6b8a5457cff576d8c633c6e850ef6f1855d217d8c85c1bb08b2150",
+      "en_sha256": "18bb2f7e75d6dbc7eda32462efe8002eee2f62414cfd190b59c6bb26d5332297"
+    },
+    "dataList[id=42].content": {
+      "pl": "Hindley spojrzał z wyrzutem na Matthew, jakby ten odebrał mu słowa z ust, a potem prychnął śmiechem.",
+      "kr_sha256": "bcc84e48e19fa89fdbd64d8ced98297b7e8a634bbf6f180bb95d249fe96f67cd",
+      "en_sha256": "06188b5a366a1dfd7168e7e333e5b174a6d5b1831345ef682367908e0181645f"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ha… Ja… byłem panem tej rezydencji. Nie jestem jak wy, hołota, co tu wpełzła, żeby się dobrać do tego domu.",
+      "kr_sha256": "0838f8d7707449cec03a80cc9a6a6e726ddd2c4aa82752adb027f316ef4a4d01",
+      "en_sha256": "f21329a602179d6a21a6b6278f28a3deaed372c9f00475fe6ef028bf525d3505"
+    },
+    "dataList[id=44].content": {
+      "pl": "Trzymajcie się za mną i tyle.",
+      "kr_sha256": "7c34753cd8545a5315ee31c9d7092713bbbc4f0172396946434b56f54f52ad8f",
+      "en_sha256": "c3c577019476e58ef9b844b8c509845a8c6817feea7229e8fb411becc869206f"
+    },
+    "dataList[id=45].content": {
+      "pl": "Bo tego gnoja muszę zabić sam… Dawno już powinienem był to zrobić.",
+      "kr_sha256": "7d468edb80493b698d8184d562e3c3bcbc3526475a96c1f30e39c1e0238465b2",
+      "en_sha256": "4f8eedfeb4d3916783f88504287f0affef37996fda885af4cb9b87c0ff6307eb"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Ale…>",
+      "kr_sha256": "f61fabbcdd5274df9243b6aca5cec1758634794b8c085d97178e01b74561b187",
+      "en_sha256": "59b42e3a0942708fee0b181d74132e14b397b3a4c12e5b40faff8863bfadf988"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jak myślisz, że te brednie w stylu ‘a co z ludźmi w kapsułach’…",
+      "kr_sha256": "7e7e2812eec2c8c9e3ca7e407dfc6196c8d36acfb652a7ae77554393337efd07",
+      "en_sha256": "44625e5aa43806d06fafcf9326d95d4de3e4e68a72c60847f25f3d1f2ac88e74"
+    },
+    "dataList[id=6].content": {
+      "pl": "…coś na mnie podziałają, to się mylisz.",
+      "kr_sha256": "da9cc439ceb502a58b01ea5ef2715e0089dda8f691ad103291d428e9c46955ac",
+      "en_sha256": "44c40d5eeba593aa9c56a3fa2c427dac191e80ec344197e49e0c04f94615322d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Chyba już wiesz, co ze mnie za typ i jak długo zaciskałem zęby.",
+      "kr_sha256": "58c9f9a5cd5b36177d872bb54b260e262a7920aa459bba92c58b34712011d15f",
+      "en_sha256": "9071eb8ec28f9a56f864775559f4c4f1f8f30cab4e4d2c067ac954c666aa3624"
+    },
+    "dataList[id=8].content": {
+      "pl": "Heathcliff…",
+      "kr_sha256": "3fa71d4f94b174d976a6e6813c0f8befb68f64181b3bce66525d8a02ac5c71f6",
+      "en_sha256": "592ea3d8ed1814a3125aba1edadfde00d5302007ea72fa802a58f41339f0b3dd"
+    },
+    "dataList[id=9].content": {
+      "pl": "Z-zaraz. Jak dobrze poszukamy, na pewno znajdzie się sposób, żeby odciąć zasilanie.",
+      "kr_sha256": "6e8b20387130d5edd1083b7232abd87617b5d38cd7c125fc17dd4f02969f934f",
+      "en_sha256": "aad25aa28f58585d0a4189a41dcf200033468ef971a373733247a1594cd88cc4"
+    }
+  }
+}

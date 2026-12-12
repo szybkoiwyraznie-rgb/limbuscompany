@@ -1,0 +1,6 @@
+# K20 — odmiana Gregora i Sinclaira w opisach Tożsamości (desc) jak u Tłumacza w LC_PL8 (E-116).
+# Kolumny: zakres (fragment KR / ^plik :: adres / @plik) / wzorzec regex / zamiana / uwaga. Tylko origin: ai.
+@Personalities.json	Tożsamość Gregor\Z	Tożsamość Gregora	LC_PL8: „Siódma Tożsamość Gregora” (11207.desc)
+@Personalities.json	Tożsamość Sinclair\Z	Tożsamość Sinclaira	LC_PL8: „Ósma Tożsamość Sinclaira” (11008.desc)
+@Personalities-x1p1c1.json	Tożsamość Gregor\Z	Tożsamość Gregora	jak wyżej
+@Personalities-x1p1c1.json	Tożsamość Sinclair\Z	Tożsamość Sinclaira	jak wyżej

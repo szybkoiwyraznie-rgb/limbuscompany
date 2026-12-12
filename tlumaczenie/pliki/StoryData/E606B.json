@@ -1,0 +1,224 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Może spróbujmy pomyśleć odwrotnie.",
+      "kr_sha256": "0dbc27ad205c9a4e85f27debbba3d7fa76ceb54c9689cda2eed4df67ff28a23e",
+      "en_sha256": "e76979ae57734ac93913d7e57c63c5d1fb4ef771b2f5dc6af67e711a2b8e19c2"
+    },
+    "dataList[id=10].content": {
+      "pl": "Może nie jedna osoba… Chwila. Jak tak myślę, to chyba znam… taką organizację.",
+      "kr_sha256": "18bd5c8311fe762ffaf0b21e266d68331ccdb27611434539acf520ee875da838",
+      "en_sha256": "88a7891b0f1c4dcbd6fae8ec20ab8991f89c761fe3b57292fd9ac3892ab76c50"
+    },
+    "dataList[id=11].content": {
+      "pl": "Eee, to raczej nie oni? Oni już przecież… nie działają sami w taki sposób. Nawet w J Corp.…",
+      "kr_sha256": "00ec875053fecc0ab480d832d8b3bca7f71b85d50e77cfc54011f0be825c90f0",
+      "en_sha256": "c389bd2c9c838b49a201913513fcd9cc98187079caee035b9bb1add38b735194"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ooo, co za zbieg okoliczności. Ja też ostatnio wiele słyszałem o grupie, która działa w ten sposób.",
+      "kr_sha256": "c586c32e66af3fc1e6436c71f95679dc547a62c2c8b51caee39c36676f1372a8",
+      "en_sha256": "90f6dadaa37c0e51acdace9b589adab8e0c75d88952600b2560ca2c94a032d84"
+    },
+    "dataList[id=13].content": {
+      "pl": "Chwilę później, w uliczce…",
+      "kr_sha256": "dd4e021207d9552663d5a487fe9dfee71f0d21fce9bea1a72160003634b0cf71",
+      "en_sha256": "3f4c11239db030ca051f788caa5d3fa0a97b8d75465e655bddde8160ad7b0af7"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ludzie niezadowoleni z Gniazda?",
+      "kr_sha256": "651b1776b0824473f5ffd7a4ef518ea1b947dcf84b670600c75a9d719d88ef10",
+      "en_sha256": "d254194d184945e1b8c75645767c04fa93ab479a5bb50615abdd7c43f4d9ca52"
+    },
+    "dataList[id=15].content": {
+      "pl": "Czy chodzi państwu o Jurodiwych?",
+      "kr_sha256": "28ab3dcf52ccd3b3ae293161c56b59355fbfa233abc610d6783dca033256037b",
+      "en_sha256": "1aff57e6a86236f92d381ff682f2161cd595043d3b2a6d89a3797f517f9c92d6"
+    },
+    "dataList[id=16].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ach, pamiętam. To organizacja, którą założył twój przyjaciel, Rodion, tak?",
+      "kr_sha256": "be7b4e6b93324a1d649fae3d785cc8079c4cdc080db460e956ebc272f4181b3d",
+      "en_sha256": "9411544cfc197a43a3c13a6715830fc7e3178ba90dd4c846f4b06b1be3dd624e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Rodion stanęła jak wryta.",
+      "kr_sha256": "e45f124cadb684374a1fb36bbc84c2bee4469ca33bf15b7336a918c530d4cda6",
+      "en_sha256": "ff712de67b4544f6d24042a7d28f549f0cbd15dd3d61dbf61d12d500c15485bf"
+    },
+    "dataList[id=19].content": {
+      "pl": "Jurodiwi…",
+      "kr_sha256": "bb2e41ead3d31209d90f02aab0f4050f88b549ef9c773cdc1607627e9aa8bcab",
+      "en_sha256": "ca44c4b8beba70a4766aa98e231831c97a8b25dce11fff3273a9ce35f38e7075"
+    },
+    "dataList[id=1].content": {
+      "pl": "Rodion, jacy ludzie twoim zdaniem zwykle nienawidzą bogaczy?",
+      "kr_sha256": "917383bde2e0826c4f5c167780d732cdd5f093b5f3011a87e4311c8738ac8ae7",
+      "en_sha256": "91c452a3ae039d2c2df52c8f322427876fccf17b239841242a64cca81c60ebf7"
+    },
+    "dataList[id=20].content": {
+      "pl": "Są i tutaj?",
+      "kr_sha256": "dd224f24102b388441b64f26e3ba536d30d7f25c9007fc7b1c295dc2e35a3d45",
+      "en_sha256": "28a3eb05bab5f0696c9b0feb48935bcc6f49694bc64cde41ce0f075f6c513649"
+    },
+    "dataList[id=21].content": {
+      "pl": "Wiedzą państwo coś o tej organizacji?",
+      "kr_sha256": "ae6753415dc7e53b241230cfcf5d1a7fb568b05744f085faa33971793f69a747",
+      "en_sha256": "f2916a1ed92058dbae64c4052de8584961f45fcd77b8edca2d336b2fe0897134"
+    },
+    "dataList[id=22].content": {
+      "pl": "Słyszałam, że działają w wielu Gniazdach. W T Corp. pojawili się stosunkowo niedawno.",
+      "kr_sha256": "283029bb626d5853162b2b00fe937ef3a0b157295190c78d07b59f4a5248538f",
+      "en_sha256": "ef08b89529d7a0fb7d8ab8c8f6e455924f6f55fad159ffe8927ca3db7e31ff54"
+    },
+    "dataList[id=23].content": {
+      "pl": "Dlatego pracownicy podlegli bezpośrednio T Corp., tacy jak ja, pełnią dyżury i kontrolują podejrzanych.",
+      "kr_sha256": "21a4f1ffbeb0dbd521c8abaf20d1c388b3e6367a86a90ec660e89024d72bcf7e",
+      "en_sha256": "6f28d69afce42b7e7c01a111b6957531f3aec5b03d54aaea4df61f98fb2c6f18"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nudzę się na śmierć. Ciągle tylko kontrola w tym samym miejscu…",
+      "kr_sha256": "3e7686908f3fb2943178d2337c56140011e3ec928f8d9d21d3f5b0c4befb56bd",
+      "en_sha256": "deb3cd7915fdf3405130365a8e104c8a099c7c273a1c29db1e189cbfef5d15a5"
+    },
+    "dataList[id=25].content": {
+      "pl": "A co… ci Jurodiwi tu wyprawiają?",
+      "kr_sha256": "ed3a555dee3f0a3be85ad825be10abb6b48e7a03c4b0974c559dfc1f18ccc8ee",
+      "en_sha256": "9e7a13413fb797046274c9cc84bbb3781fac2e28fc9946587b70f69f510da2d9"
+    },
+    "dataList[id=26].content": {
+      "pl": "Wszelkie złodziejaszkowskie numery. Kradną pieniądze albo czas…",
+      "kr_sha256": "3724db19962f240998f76eab27e1987aca4262aa294e104355f5b7e0da150d16",
+      "en_sha256": "891191c40e5489d19ff462b95a5e3308be55e878d1c82d5af2915f454deffc49"
+    },
+    "dataList[id=27].content": {
+      "pl": "No, podobno czasem bawią się też w detektywów i rozwiązują sprawy, które zlecają im ludzie bez pieniędzy i bez czasu…",
+      "kr_sha256": "2eebd6f09ed0a1372ae2f7ddb12cca8a30a19fd2a189ea961c2925e42ad93f9e",
+      "en_sha256": "be3c5121dc9fbc5cafda42a30ef19087a511bfb2457c0504b24540b7e4013e9f"
+    },
+    "dataList[id=28].content": {
+      "pl": "Chwileczkę, pan tam! Czemu pan tak przemyka zgarbiony? To kontrola!",
+      "kr_sha256": "19be58c626c1ff9e783dc60ab256fccf3ec852079680ff4fc203f17d69cd5e07",
+      "en_sha256": "cb9e49f7dc4e127b6e63aaa5b4eee5497c2d2f8deb9407fad22c16e664992ea6"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ależ… ta pani z papierosem tak groźnie się na mnie gapi…!",
+      "kr_sha256": "e8488f3d4793dda79117cca339137412e0fcc198c22e8431cd79b917a2eb7d4a",
+      "en_sha256": "e275586c0fd83cf75cec1b80be89b28d905e99404d5fdabeb00f59489f8103ca"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tylko bez rodziny. Gdyby mnie nagle zamordowano w tajemniczych okolicznościach, sprawcą na pewno byłby ktoś z mojej rodziny. A jeśli nie, to może… Heathcliff? Hi, hi.",
+      "kr_sha256": "eeb88b361d353526436d5b1942ca6cfd144e22a1d7a2efd42270adc1a10f607d",
+      "en_sha256": "e872eb55584004966cf6f6aa85318a84f8fec41d2a1634ebe135eceaac6fe45a"
+    },
+    "dataList[id=30].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Gdzie można spotkać Jurodiwych?",
+      "kr_sha256": "cd2e4dbec15f7151a5f2933475773cfe045e29e4166e03768c564d1ab2de84cf",
+      "en_sha256": "4743fa4666351074d90ffa7a20c065cfeecf1501fc22a51e39e282f409236da2"
+    },
+    "dataList[id=32].content": {
+      "pl": "No… To chyba nic trudnego…",
+      "kr_sha256": "36446926c2f35d3be143690ccbcf7993006029f5a138bef538bd48bb4c469074",
+      "en_sha256": "78b656d6a6107d29d46cb685aa0032b30ce4cb7d9dc21f4057c192518609388c"
+    },
+    "dataList[id=33].content": {
+      "pl": "<Hong Lu!!!>",
+      "kr_sha256": "5566270e92a286b22f797ec793eab3e8de3f281063950f9e7a764a89a3d0567c",
+      "en_sha256": "7006eb7e2d4fb52a841c9eecfff64558f6916f2dcc260a87c0159b08a6cbff65"
+    },
+    "dataList[id=34].content": {
+      "pl": "Zajrzał tylko na moment w jakąś uliczkę, a nagły wybuch odebrał Hong Lu życie…",
+      "kr_sha256": "23285b6eeef5c92dc854cacf998cb591ddec554f18871394860f3bef7a5dd8f8",
+      "en_sha256": "3ff6e8f8249e4677756e846b0f1c6fa62329774d38405217c052269cdb0cc06f"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ledwie o nich wspomnieć, a już są jak na zawołanie… Gdybym wiedział, to bym od razu włączył tę funkcję odznak.",
+      "kr_sha256": "254eb31cad7ad9882f6a76083e5c0970a1655d2814979bf5d7aae2f5cccf74b1",
+      "en_sha256": "0b32cd200eeb592407e2d4bae4244c51a254b732c3b3ac41701090b58892fec9"
+    },
+    "dataList[id=36].content": {
+      "pl": "<Tę funkcję…?>",
+      "kr_sha256": "a1e00091616ae04338fe61c5cbc042d12d67c0db765263d69ad44a712098d09c",
+      "en_sha256": "3363c2281de756751d0a84a982334b116b4a191339756b9a711f5e3495c83a77"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ojej… Dante, walka jeszcze się porządnie nie zaczęła, a ty już masz robotę.",
+      "kr_sha256": "8b0979c682c13fa848395196bc23aa578df35cc7c6b342c82df5e836c5ccd6ea",
+      "en_sha256": "0dc62b2f60f71db9888f21ae85beeb574307094a0d20c309fae5ab9315981f0e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Szybko go wskrześmy.",
+      "kr_sha256": "3d6d06f22d017069a23143c9b7dfe7080c141b90a6b9b4b7cb3ac28a6bd7c460",
+      "en_sha256": "b82bf9a6f0792ef6883ef1f085c121e4971e04edd92642a01ac492aa0dba4caa"
+    },
+    "dataList[id=39].content": {
+      "pl": "<Dobra… nakręcam zegar.>",
+      "kr_sha256": "2780925d7925b046a8d1643cdf0cfbac6110f02cef1dd47225939e1389481899",
+      "en_sha256": "25d870438e4ba8a0398099276bd11a41738a431fc96b8544e5f059601d39f61f"
+    },
+    "dataList[id=3].content": {
+      "pl": "<…Mroczny żart.>",
+      "kr_sha256": "3de32a392052b12c98c7a600a442e6e5471934b556735bb654ec34380659a6e7",
+      "en_sha256": "1c362cbe004bccb3eb40b688ca0f49747afe00c77633357708640b74e0ecc3bb"
+    },
+    "dataList[id=40].content": {
+      "pl": "Chwila, jak to wskrzesić…?",
+      "kr_sha256": "3f6eab3408e2406d7af4445ba045423dd0d7a1c47112018a4c31a4a9b473bdc0",
+      "en_sha256": "e6856e576ca2fbe5684c4ec01bc5738a9b01a4b28e72b813195130bcb2a81d90"
+    },
+    "dataList[id=41].content": {
+      "pl": "Tam! Tam wybuchła bomba, którą podłożyliśmy!",
+      "kr_sha256": "f64cdc639c0d2327ef0973c504b4ec6a44394bae64fe42818195a5637f2f1bc4",
+      "en_sha256": "63e57a9c8ca910789ec4e3b31bb8177e323d0da5a01b27ff574215ce52c5cffe"
+    },
+    "dataList[id=42].content": {
+      "pl": "Wiedziałem, że o tej porze wyjdziecie na pobór… Przeklęte dewizki…!",
+      "kr_sha256": "706733d41742ba86f73336ba7b22abc79bf77d4a8dca633aadec5c4346b6f429",
+      "en_sha256": "31e15aea12a1b99d00db24b7161112fc6e33119d584c58c03844163665007460"
+    },
+    "dataList[id=43].content": {
+      "pl": "Chyba wszyscy wiemy, że nie ma czasu na wyjaśnienia… Pogadamy później.",
+      "kr_sha256": "7013a2c3b444f50c25c735a5a1de65b66b6e273a159ec2b1472e280365350df0",
+      "en_sha256": "ffee5b1128506f9ac912ce3caa8e957ee86395fd20cae83b95a791516e5c33ea"
+    },
+    "dataList[id=4].content": {
+      "pl": "Sprawca celował dokładnie w pana Bumble’a… Ale pracownicy tutaj nie są w stanie ruszać się tak szybko. I nie wyglądają na Zniekształcenie.",
+      "kr_sha256": "3c6b5bdd7f1f92a1ecdd8cdd99698d4b1acbec06757366aa54bf9f317175f4e8",
+      "en_sha256": "590c4dd0a9b1bf9518e727d33dee117f63e3b78fe43449c2c97b844f94a206a5"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tak, gdyby sprawcą był któryś z tych ślimaków, Zegar wyczułby to pierwszy.",
+      "kr_sha256": "dec276376ee54dd6e1ee7cc69ad9bc58f19c9547059f37e1c77360bd656943f7",
+      "en_sha256": "6c02c10052769e8385c80c58f0dd92cf1e86a3c315515142f263918333e2cbb1"
+    },
+    "dataList[id=6].content": {
+      "pl": "W takim razie sprawcą jest… ktoś z zewnątrz, kto nie ma wiele czasu. Ktoś, kto ma żal do bogaczy czasu z Gniazda T Corp.",
+      "kr_sha256": "ee598b5ebba4535172e9c3db68990b4273418a5c7e38642e83657ba4157a4184",
+      "en_sha256": "2fed90b1909a0c1817edfc0356ff4bb9dd747d49c1231758f9d3b2a4f5f9484f"
+    },
+    "dataList[id=7].content": {
+      "pl": "A może ktoś, kto ma żal do samego Gniazda T Corp.",
+      "kr_sha256": "823b209d692fd202f2ba1aba573d365e612166a16eff92c09241138d1596f076",
+      "en_sha256": "2c876c59e840d4c6f4d610d619158a5a2fbafe5f71cfda5d7211c7b3c1b0b8e0"
+    },
+    "dataList[id=8].content": {
+      "pl": "I jeszcze… Tak jak mówi pan Dante, to może być moc Zniekształcenia, ale równie dobrze sprawca może mieć wynalazek niezarejestrowany w Agencji Techniki.",
+      "kr_sha256": "7352286a8d90c956bacf7343e1610e35831cb1b4cff64a8d55815f2298e6435d",
+      "en_sha256": "9b36a0d10a6e9f801d1083a28cae70f5691a9a635f97a1e25d3bae17960d4080"
+    },
+    "dataList[id=9].content": {
+      "pl": "W takim razie to może nie być jeden typ.",
+      "kr_sha256": "3bf2dbf3dda01ae281bcc41575701d89121444b73ca381ede5a9bb8f1b6e1c45",
+      "en_sha256": "0948becd6777430bc889b7a988319d7290f85e22fede3130188f9f6a7103b3a7"
+    }
+  }
+}

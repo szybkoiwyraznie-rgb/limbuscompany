@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10408_1].dlg": {
+      "pl": "Tch…",
+      "kr_sha256": "c196e8fd2346ecfda311a6fe1425b0ea392c27a52704eb859c222d3678ed165a",
+      "en_sha256": "67b54851cd81bc05dbc411169d4760ebc254bf51a479ec067b832bffbd096299"
+    },
     "dataList[id=battle_clear_10408_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10408_1].dlg": {
+      "pl": "Skoro “obowiązki domowe” załatwione, to wracamy wcześnie. Kto późno pójdzie spać i jutro rano odwali robotę byle jak, temu U.K.",
+      "kr_sha256": "3e1da7f03f72e213a811b28b30981b7394c10e5e9961476e39ea2f620b8e1acc",
+      "en_sha256": "069e2d6448eec0578e616930a9a21a9ddacd0dbab0605026e79280287da99c7f"
     },
     "dataList[id=battle_clear_ex_10408_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10408_1].dlg": {
+      "pl": "Bojowa obsługa gości zakończona sukcesem. Nieźle się ruszaliście. Teraz wracamy do pozostałych “obowiązków domowych”.",
+      "kr_sha256": "ae0d60b1066ad3a76c7a540ae4a506aaab8540d49b3693d43d8483972ecc773f",
+      "en_sha256": "07a0100185e45ed501a16ac6d42b6fbe8f10faa1b011981f129149234a705832"
+    },
     "dataList[id=battle_dead_10408_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10408_1].dlg": {
+      "pl": "Khe… Jeszcze… muszę zadbać… o tego jaśniepanka.",
+      "kr_sha256": "f25d25e010b256f3580d0a8812af78ea869ab74be0f10daa82ff6944752ec33d",
+      "en_sha256": "f4168e306e2ae8169566d6e30409cbb89617a4f6de3864ded976d2e32b3cacbc"
     },
     "dataList[id=battle_defeat_10408_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10408_1].dlg": {
+      "pl": "Polowanie się nie udało… Wiele trzeba poprawić. Haa, Butlerzy to jedno, ale… ten nasz jaśniepanek wymaga gruntownego przeszkolenia.",
+      "kr_sha256": "c35c9b3d58214aca25ff8d927b2831af48fc704a409cd267816695f07809cc65",
+      "en_sha256": "ed8e3ea2e768ac5dbf3a0cb5e9d301a35279bab74e9b3578d20b11512afcda12"
+    },
     "dataList[id=battle_endcommand_10408_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10408_1].dlg": {
+      "pl": "Przystępuję do bojowej obsługi gości.",
+      "kr_sha256": "94645da7d9d5ae2f92fe04562e130dc5b9edab66a2808b2fd52950480f5df002",
+      "en_sha256": "63ef34d954862b53512ef3e1a7ccb6178fc39a8597f94fb74f8b70f0d9f9a132"
     },
     "dataList[id=battle_enemy_break_10408_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10408_1].dlg": {
+      "pl": "Szykuj się do zamknięcia oczu…",
+      "kr_sha256": "ea73ba0f64f45e4af5077c7364e4ccfd85199999e966154194d36a973ca8e597",
+      "en_sha256": "caa580c1490bcc57b953c8f5971486c7a366e6114dc84257b15d1b7cdde6c00a"
+    },
     "dataList[id=battle_kill_10408_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10408_1].dlg": {
+      "pl": "Do snu. Natychmiast.",
+      "kr_sha256": "9e7a09e4566a5922dc5efc6522cd9bfce234fa6084785f3a706f25ee17ffbf9d",
+      "en_sha256": "afca6fb009bedf99e5d92675955337d1152a70795b1cbfe55f647602aaf9b877"
     },
     "dataList[id=battle_select_10408_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10408_1].dlg": {
+      "pl": "Nie wyrywaj się, stań za mną, jaśniepanku.",
+      "kr_sha256": "254e836f09dda2d02ec1d156749f65e40e89df8ba02bac0e2c94a7024529e532",
+      "en_sha256": "dee1258e45e6d11a15d751ea5a3dfd43604a73693280ac8d8e338d69d11adec8"
+    },
     "dataList[id=battleentry_10408_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10408_1].dlg": {
+      "pl": "Hunting Cutlery w gotowości.",
+      "kr_sha256": "91afbb1de1a992512aff6123b6e836a7477165f9542b06e7501f3cd0d60f59e1",
+      "en_sha256": "71670143ec0eccb7088a23d61c36b0cdd8d4a5d68e8deec3feb72a4da619abac"
     },
     "dataList[id=choice_fail_n_10408_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10408_1].dlg": {
+      "pl": "No, to wykraczało poza zakres obowiązków. Radź sobie.",
+      "kr_sha256": "3fac3da020647bab61b9e6aa405d8f6dd3ea6539eea676a846ee48894e200c8e",
+      "en_sha256": "fccc969ebb244c6705f29da5519bfbd4c2d051e630cd656ad691a29a89eb8fb6"
+    },
     "dataList[id=choice_success_p_10408_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10408_2].dlg": {
+      "pl": "Hmf, posprzątane.",
+      "kr_sha256": "031c2bc48910e17d9342f12b62174a341ae636156515cbd9f66b11f05fde3d99",
+      "en_sha256": "8075dfeb0d8277454ec86a1dd1595c5292181ef2426b76efa40e52c4c5bb040c"
     },
     "dataList[id=formation_10408_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10408_1].dlg": {
+      "pl": "Zgodnie z wolą tego naszego jaśniepanka, gotowe.",
+      "kr_sha256": "6211aceb894f636de908717481be9922ee3ec15af9cbc4619f662ec2c7d47ecb",
+      "en_sha256": "04bcff5c0979e8143cefff248b603fc3146ef30dc35a7d46b491efec15fd3b27"
+    },
     "dataList[id=gacksung_10408_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10408_1].dlg": {
+      "pl": "Tak, czas z tym skończyć… Heathcliffie. Bo ty jesteś… “obowiązkiem domowym”, który muszę załatwić.",
+      "kr_sha256": "2da3bf48670fe5e599b62ea56d28d2a186e5c70482142631aa8ea65691d91508",
+      "en_sha256": "1ebb5cb0ac3ed6460e6b22d9bb45b79eed181ddc244082ddbf97f65004563e03"
     },
     "dataList[id=get_10408_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10408_1].dlg": {
+      "pl": "S. D. I to ma być Butler? Odsuń się, pokażę ci. Szybko i dokładnie…",
+      "kr_sha256": "7f1cf66d5d9650900ebe005c2ce6f5e9fe8446582202cd95fc09aec76629d44b",
+      "en_sha256": "7b5d1560d7cd968b049c23304700c1bb72e2e02b2afa4edefab415c428f24b07"
+    },
     "dataList[id=lobby_morning_10408_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10408_1].dlg": {
+      "pl": "Poranek Butlera zaczyna się dwie godziny przed porankiem pana. Postawić wszystkich na nogi, choćby trzeba było ich stłuc.",
+      "kr_sha256": "a5c95b4a70aa7a79e03557d74f4dc9d1651f9c004927a4086cd96d1704feb275",
+      "en_sha256": "1ef8df0e410872e06f4f9d6a6cfd1c49e5756c00b458b59ac348e5a1d8dbe09e"
     },
     "dataList[id=lobby_night_10408_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10408_1].dlg": {
+      "pl": "Noże i widelce macie dobrze naostrzyć. Prawdziwa przyjemność Butlera to “nocna warta”… Hm, hm.",
+      "kr_sha256": "2bc4bceb18279f66123375375c28082fbf6be3defd8c5aa6efe71777d686004c",
+      "en_sha256": "ec266c4bc449de8b0dd8c3b333726e4fedd0d77f2bd2e01adae1f72d4cc05157"
+    },
     "dataList[id=lobby_noon_10408_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10408_1].dlg": {
+      "pl": "Gdzie się podziewa obsługa kuchni? Lunch pracodawców spóźnił się pięć minut. Czy to ma jakiś sens? Też chcecie kary K.N.U.K.?",
+      "kr_sha256": "60b83c6194391b430c02747ba60cdbfc245a6cdf5186a40f8d04df91697df5ad",
+      "en_sha256": "43f854fbf7dd39d5c2c4bbcb7577cf2f9bf88b4e66ebb1622d011e107f3160c6"
     },
     "dataList[id=neglect_10408_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10408_1].dlg": {
+      "pl": "Nie stój jak kołek, tylko naostrz chociaż nóż. Haa… język sobie zetrę.",
+      "kr_sha256": "39b7001292156622f239fe908f9a70f6a66ba577132a301425d19412b5037ea9",
+      "en_sha256": "a56db7a5b4ea9c5435c2bcfd19ecb09a0eb361792deb7393125cfa674e5a95a2"
+    },
     "dataList[id=smalltalk_10408_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10408_1].dlg": {
+      "pl": "Nie lubię się rozgadywać… ale przez tych żałosnych partaczy język mi się ciągle wydłuża.\nHaa… Ciężki los Chief Butler.",
+      "kr_sha256": "7eaaa82c4d53cee4793e54a64aea5863e53789a6d0fd18fa940212c6777ab645",
+      "en_sha256": "7e6120a10e743dde98899521b0752374b5a52f6961b29df49fa7b120cf2690c0"
     },
     "dataList[id=smalltalk_10408_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10408_2].dlg": {
+      "pl": "Jak się tak układa… to skąd niby wyciągniesz sztućce, kiedy będzie pilnie? Nie do wiary…\nPatrz uważnie. Pokażę od początku. Już siódmy raz, ale…",
+      "kr_sha256": "328afdc82d042518f1ca7947449b7360cfe20c77acc4bb0f10009e4dbdb65fa1",
+      "en_sha256": "b4a4e8fe0a8b9ae2e3f0e8555ef7359658103a6fcffa1bb882e5eac30214c0ee"
+    },
     "dataList[id=smalltalk_10408_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10408_3].dlg": {
+      "pl": "Do polowania zostało niewiele. Tym razem cel… to ktoś, z kim kiedyś dzieliłam dolę i niedolę, więc trochę mnie to uwiera, ale…\nTsk, i tak nie ma innego sposobu, niż żebym sama to załatwiła. Dotarliście do tego Gregora?",
+      "kr_sha256": "9ff8506ab695ebbdb44c3068654155e789265dc3160c6577325fdfcd4276eb19",
+      "en_sha256": "9c53b74c510db220103bbe03c025dbf12ad3177566c0dd72da39a89c8a54fba5"
     },
     "dataList[id=smalltalk_10408_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10408_4].dlg": {
+      "pl": "Cofnąć się! Ten tu… Tsk. Długo tłumaczyć. Wasze ataki, marniejsze od robactwa, na nic się tu nie zdadzą, wracajcie do rezydencji kończyć sprzątanie.\nTym… zajmę się ja.",
+      "kr_sha256": "404d7c53cfac8bd22dc1cf60d4bf33b37c1204f63d81614583054e0e12d98339",
+      "en_sha256": "dc438e639b4dfe4f1e0ad451c7285a5d24365a9a3a18ab21ca43e866fd3f1644"
+    },
     "dataList[id=smalltalk_10408_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10408_5].dlg": {
+      "pl": "Więc jednak spotykamy się w ten sposób… Dziwne uczucie. Takie odwiedziny w rodzinnych stronach Chief Butler nie są w smak.\nW takim razie… wypada przynajmniej urządzić ci ostre powitanie. Hm.",
+      "kr_sha256": "d7a1fecf9a2399d2e96b5d3c1438b31829afa3a196bfd5311f7b45027b2b6a4c",
+      "en_sha256": "763b245a832e894e11ba7671bc5eed332489219717941ff2192ddebbf354d1f5"
     }
   }
 }

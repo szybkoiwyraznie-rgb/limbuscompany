@@ -1,286 +1,241 @@
 {
   "entries": {
     "dataList[id=971121].desc": {
-      "pl": "Widziałem dwóch młodych Fixerów przytulonych do siebie na końcu dusznego zaułka, razem pochylonych nad magazynem.\\nJeden z nich nosił długi płaszcz, szyty zdawało się na kogoś co najmniej dwukrotnie wyższego; urocza to scena — jak on gniotł te brzegi w desperackiej próbie, by wyglądały choć trochę pasująco.\\n\\n\"No co, wyglądać w miarę?\"\\n\"Wyglądać jak parodia tamtego Fixera, może. Ufaj mi, stary. Ubrania mogą niewiele; nawet w tym samym płaszczu, co <i>on</i>.\"\\n\"Ck... Naprawdę? Mimo to, to chociaż podziała na nastawienie... Bo o co w Fixerach chodzi, jeśli nie o nastawienie...?\"\\n\\nTamten Fixer zasmiały się sarkastycznie, po czym pochylił się ku nam i szepnął donośnie.\\n\\n\"Chłopaki, ale rad jestem widzieć prawdziwych Fixerów. Wy <i>jestecie</i> Fixerami, co? Przynajmniej wyglądacie jak trzeba. Pogadacie mu do rozumu? Biedak od 30 minut poprawia kołnierz na sto różnych sposobów.\"",
+      "pl": "Na końcu wąskiego zaułka dwaj młodzi Fikserzy, pochyleni głowa przy głowie, kartkowali razem czasopismo.\nJeden z nich miał na sobie płaszcz dwa razy dłuższy od siebie i co chwilę coś w nim poprawiał, co wyglądało dość komicznie.\n\n“No i jak, trochę podobnie?”\n“Akurat. Myślisz, że jak się ubierzesz tak samo, to staniesz się taki jak on?”\n“Ech… Tak myślisz? Ale przynajmniej inaczej się wtedy do wszystkiego podchodzi…”\n\nSłysząc to, drugi Fikser parsknął śmiechem i zagadnął nas, gdy przechodziliśmy obok.\n\n“O, w samą porę. Wyglądacie na Fikserów, to powiedzcie mu coś. Od pół godziny tylko kołnierz poprawia.”",
       "kr_sha256": "d758622e0052b045c90a19e2381703994e5fade081a240d7b3b59a377f1ca98b",
-      "en_sha256": "661f3f1d122a2f7dcdebc22f0c00f2d0ce6f67a2d4d187496a74f9872fb6c21d",
-      "origin": "ai"
+      "en_sha256": "661f3f1d122a2f7dcdebc22f0c00f2d0ce6f67a2d4d187496a74f9872fb6c21d"
     },
     "dataList[id=971121].name": {
-      "pl": "Wzorowy Fixer",
+      "pl": "Wzorzec Fiksera",
       "kr_sha256": "666497d98aab4839a1e143bd08d7aa563d9474eb19ce6756637827b001aa1999",
-      "en_sha256": "29932697481df4dc310f92be3780ee4ea07eb0f9ca77edbd1de62004e3997fc0",
-      "origin": "ai"
+      "en_sha256": "29932697481df4dc310f92be3780ee4ea07eb0f9ca77edbd1de62004e3997fc0"
     },
     "dataList[id=971121].options[#0].message": {
-      "pl": "Doradzamy młodym Fixerom, co poprawić.",
+      "pl": "Doradzić, co powinien poprawić.",
       "kr_sha256": "4632de866d6f6b621499c6800da14299af4ad9d23f802a0cf938a70592f8e486",
-      "en_sha256": "144aa24818450b0a1da6704121bf805b75b0a88f52b48cb8146e98990314568d",
-      "origin": "ai"
+      "en_sha256": "144aa24818450b0a1da6704121bf805b75b0a88f52b48cb8146e98990314568d"
     },
     "dataList[id=971121].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "84b1476be314df32de18f85777f744f515cf09fca6fe0d3140a5c13cc1616fef",
-      "en_sha256": "03a9811121c220ced654ef20487ca2596ad1497fa94dd88201ab95eb15e2654c",
-      "origin": "ai"
+      "en_sha256": "03a9811121c220ced654ef20487ca2596ad1497fa94dd88201ab95eb15e2654c"
     },
     "dataList[id=971121].options[#1].message": {
-      "pl": "\"Ten płaszcz świetnie na tobie leży.\" (Kłamstwo)",
+      "pl": "Na siłę pochwalić, że płaszcz świetnie na nim leży.",
       "kr_sha256": "035775e4ffbd7f3b2e67a799208cf8206da91f02d1bf31618442fa902c7391c7",
-      "en_sha256": "8324fc2a42009d5506d682851f9c83d48ea077530322026042f801234c8f4557",
-      "origin": "ai"
+      "en_sha256": "8324fc2a42009d5506d682851f9c83d48ea077530322026042f801234c8f4557"
     },
     "dataList[id=971121].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971121].options[#1].result[#0]": {
-      "pl": "\"Uh... Świetny płaszcz, stary.\"\\n\\n\"Mógłby mnie, no, oszukać. Leży... jak uszyta na miarę suknia.\"\\n\\nMłody Fixer radośnie rozpromienił się od komplementów.\\n\\n\"No właśnie, co nie? Teraz patrzcie. Opoierzę broń na ramieniu tak beztrosko... i bum! Jak wygląda?\"\\n\\n... Wygląda jak małe dziecko desperacko usiłujące wyglądać jak postać z komiksu.\\n\\nGdy rozglądaliśmy się wle i wewi między jego usiłowaniem a Fixerem z okładki, powoli zaczęło do nas docierać, że różnica między nimi to nie tylko kwestia stroju; to poziom metafizyczny — kwestia \"energii\".\\n\\nWmuszeni przez chwilę przypatrywać się temu pokazowi mody jednego człowieka, Grzesznicy powoli tracili cierpliwość, aż niektórzy w końcu się odezwali.\\n\\n\"Gdybym miał pytać, młody panie— toż to usiłowanie sztuki 'cosplayu', zaiste? Hmm... Zaprawdę, przyznaję, pewnych różnic fizjologicznych nie da się odtworzyć; owszem, lecz radzę, abyś szukał płaszcza, co lepiej pasowałby do twej postury...\"\\n\\n\"No pewnie, stary. Chodź tydzień w tym gowie, a zaraz zapiszą cię w magazynach. Tylko nie pytaj, w jakiej rubryce.\"\\n\\n\"... Jesteście wszyscy tacy marni.\"\\n\\nFixer fuknął i odszedł, ciągnąc za sobą długi płaszcz.\\n\\n\"*kaszlnięcie* Widzę, że szczera rozmowa... to też sposób. Przepraszam, że odebrałem wam czas.\"",
+      "pl": "“Eee… Fajny płaszcz…”\n\n“Pasuje… Jak szyty na miarę.”\n\nPochwalony młody Fikser rozpromienił się w uśmiechu.\n\n“No nie? A jak jeszcze położę broń na ramieniu… o, tak, dokładnie… To jak?”\n\n…Wygląda jak dziecko, które naśladuje postać z kreskówki.\n\nI nie chodzi tylko o wygląd, ale i o to, co bije od człowieka, o tę aurę: nie ma w nim nic z tamtego z czasopisma.\n\nSkoro jego prywatny pokaz mody nie zapowiadał się na koniec, kilku Grzeszników w końcu nie wytrzymało i wyznało szczerze, co myśli.\n\n“Rzeknij mi… azaliż to ma być cosplay? Hmm… Postury wiernie oddać się nie da, lecz proporcje płaszcza wypadałoby choć dopasować…”\n\n“Pochodź tak z tydzień, to i ciebie wydrukują w gazecie. Tylko lepiej sobie nie wyobrażaj, jaki dadzą tytuł.”\n\n“…Jesteście okropni.”\n\nObrażony Fikser odszedł, wlokąc płaszcz po ziemi.\n\n“Ekhm… No, czasem trzeba komuś powiedzieć szczerze, jak jest. Przepraszam, że zabraliśmy wam czas.”",
       "kr_sha256": "32ac844c9a8d4dcfaf659325c6d94c081e2c8bb341cdeeccfd1e0c7daaa29a66",
-      "en_sha256": "c3265afa7c7adc6a037c5baabab67780fdfeee2acb19a2d624554da1ffddbd8d",
-      "origin": "ai"
+      "en_sha256": "c3265afa7c7adc6a037c5baabab67780fdfeee2acb19a2d624554da1ffddbd8d"
     },
     "dataList[id=971122].desc": {
-      "pl": "Przyciągnięci tajemniczą, miło gorzką wonią, zatrzymujemy się pod szyldem \"Dawn Office\".\\n\\nGdy weszliśmy, starzec wylegiwał się na kanapie, czytając papiery, a młody Fixer w okularach ostrożnie stawiał przed nim parującą filiżankę herbaty.\\n\\n\"Hm... Przybyliście po kontrakt?\"\\n\"Ach, widzę, że przyciągnął was zapach. Ta herbata ma całkiem przyjemną won, nieprawdaż? Zaparzyliśmy na zapas, więc nie krępujcie się, weźcie filiżankę czy dwie.\"\\n\"Niewystarczająco dla <i>wszystkich</i> tu obecnych, mistrzu...\"\\n\\nFixer w okularach rzucił zmartwione spojrzenie na dzbanek.\\n\\n\"W takim razie oddam moją. Goście przecież najpierw.\"",
+      "pl": "Zwabieni cierpkawym zapachem, który skądś napływał,\nstanęliśmy pod szyldem z napisem ‘Biuro Jutrzenka’.\n\nKiedy otworzyliśmy drzwi i weszliśmy do środka, na kanapie siedział staruszek i czytał dokumenty,\na Fikser w okularach ostrożnie stawiał przed nim parującą filiżankę.\n\n“Hm… Zlecenie?”\n“Nie, chyba przyszliście za zapachem… Akurat zaparzyliśmy sporo, weźcie sobie po filiżance.”\n“Aż tyle to nie zaparzyliśmy…”\n\nFikser w okularach z zakłopotaniem zerknął na czajnik.\n\n“To oddam im swoją. Ugoszczenie gości jest najważniejsze.”",
       "kr_sha256": "a90e6ca32d7dbff3af27ef3f12ce49e1d224400aa758355c26e864632a56d0cd",
-      "en_sha256": "ac14d4ae8f9516a621e632d2d2ddb18db69bf278ba4d2f36dc9567aeff2ac961",
-      "origin": "ai"
+      "en_sha256": "ac14d4ae8f9516a621e632d2d2ddb18db69bf278ba4d2f36dc9567aeff2ac961"
     },
     "dataList[id=971122].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
-      "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
-      "origin": "ai"
+      "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe"
     },
     "dataList[id=971122].options[#0].message": {
-      "pl": "Przyjmujemy filiżankę ssanghwa-cha",
+      "pl": "Dać się poczęstować ziołową herbatą",
       "kr_sha256": "5d7b458efc6b9f92caffac0aa5b0d1255e5c4b200cd4987e03595983b6204a96",
-      "en_sha256": "a6b8c2ecf489da95fa2da80d73e7d103322e186f1d8c8061fa1d823b664fefc3",
-      "origin": "ai"
+      "en_sha256": "a6b8c2ecf489da95fa2da80d73e7d103322e186f1d8c8061fa1d823b664fefc3"
     },
     "dataList[id=971122].options[#0].messageDesc": {
-      "pl": "Wybierz, by uleczyć PŻ i Poczytalność wszystkich sojuszników",
+      "pl": "Po wyborze wszyscy sojusznicy odzyskują HP i Poczytalność.",
       "kr_sha256": "89393240f6c85398b8a8321e56ce4159dec937c5731dc6ec875edc668f29d85a",
-      "en_sha256": "41daaeec5bba22589f6d8a3dad794edba81062b72b34e4e8a04014b05dd245c6",
-      "origin": "ai"
+      "en_sha256": "41daaeec5bba22589f6d8a3dad794edba81062b72b34e4e8a04014b05dd245c6"
     },
     "dataList[id=971122].options[#0].result[#0]": {
-      "pl": "Ciepło rozchodzi się z dłoni otulających filiżankę.\\nNa gorycz na końcu języka twarz lekko się krzywi, lecz po jednym łyku w ustach zostaje delikatna słodycz.\\n\\nZanim odłożyliśmy filiżanki, ramiona — bez naszej wiedzy spięte — rozluźniły się nieco.\\n\\n\"Nic w tym złego, że żyje się goniąc; lecz w trakcie filiżanki herbaty pozwólcie sobie odpuścić napięcie i wypocząć.\"\\n\"Każdy potrzebuje chwili na oddech, hm?\"\\n\\nZgodnie z własną radą starzec ani razu nie dopytywał, co nas tu przywiodło, dopóki nie opróżniliśmy filiżanek.",
+      "pl": "Ciepło filiżanki objętej obiema dłońmi rozchodzi się po ciele.\nGorycz na koniuszku języka sprawiła, że lekko się skrzywiłem, ale po pierwszym łyku w ustach została delikatna słodycz.\n\nZanim odstawiłem filiżankę, mocno spięte ramiona zdążyły się trochę rozluźnić.\n\n“Dobrze jest żyć pracowicie, ale przy herbacie trzeba odłożyć napięcie i porządnie odpocząć.”\n“Każdy powinien mieć chwilę na złapanie oddechu, nie sądzicie?”\n\nDopóki nie dopiliśmy herbaty, staruszek ani słowem nie zapytał, z czym przyszliśmy.",
       "kr_sha256": "1259cb40fbe44ded9ff6c09141ed124ef169cd39838e5954820342fc211ad025",
-      "en_sha256": "76522de264da7719a4881c9e7ddc1bfbe0169397d6fb4cfa2b0bf4a8e8989137",
-      "origin": "ai"
+      "en_sha256": "76522de264da7719a4881c9e7ddc1bfbe0169397d6fb4cfa2b0bf4a8e8989137"
     },
     "dataList[id=971122].options[#1].message": {
-      "pl": "Uczymy się parować własne ssanghwa-cha",
+      "pl": "Nauczyć się parzenia",
       "kr_sha256": "66c7e1ea49afe76476f9c41bf6310f25f03247ce3d0b97bf3e45d025a2173361",
-      "en_sha256": "9a1e761b2cc9d9291193d1c75a1a46dfb83c309f3fba8a6ec20fd3b0d1558b4a",
-      "origin": "ai"
+      "en_sha256": "9a1e761b2cc9d9291193d1c75a1a46dfb83c309f3fba8a6ec20fd3b0d1558b4a"
     },
     "dataList[id=971122].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu. Sukces daje podarunek E.G.O Kłucia.",
+      "pl": "Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "ac53ba7935d996bef892747395c6aac4c8dcc3b7b893d7b869aa4abb399e065b",
       "en_sha256": "abc30393f342fbd86017d1bae341014b7b79521f15142588a493337f62eaf23c",
       "origin": "ai"
     },
     "dataList[id=97112302].desc": {
-      "pl": "Na końcu ciemnego przejścia rycerz samotnie strzeże miejsca obok miecza świecącego na niebiesko.\\n\\nGdy podchodzimy, rycerz milcząco ogląda nasze rany, po czym wyciąga rękę.\\n\\n\"Więc... wciąż jest coś, co warto chronić.\"\\n\\nBezdenny smutek osiada na wyciągniętej dłoni, a na czubku unoszącego się obok miecza — bezkresna rozpacz.",
+      "pl": "Na końcu ciemnego korytarza samotnie trwa na posterunku rycerka z mieczem bijącym błękitnym blaskiem.\nGdy podeszliśmy, rycerka w milczeniu popatrzyła na nasze rany i wyciągnęła dłoń.\n\n“Więc… jeszcze zostało coś do obrony.”\n\nW wyciągniętej dłoni rycerki krył się bezdenny smutek, a na czubku miecza unoszącego się obok zawisła bezkresna rozpacz.",
       "kr_sha256": "644a7644a4a712e92cb9c1d6fea59c1b590634e1dac931b41872549f6389ea47",
-      "en_sha256": "e2d0337052b430c1bdeda1ee8b2651d5a5a4360f881131b9982d04cd91c8df68",
-      "origin": "ai"
+      "en_sha256": "e2d0337052b430c1bdeda1ee8b2651d5a5a4360f881131b9982d04cd91c8df68"
     },
     "dataList[id=97112302].name": {
       "pl": "Rycerz Rozpaczy",
       "kr_sha256": "857ee9ce8eafd95f901720f6a5512540134d6a083172d61a8f9fdf5cdd7d5f03",
-      "en_sha256": "0835de5a7038e9483aaa3a7d5b2c672e1c9a7b035e4479fbb90ba6d86aec5902",
-      "origin": "ai"
+      "en_sha256": "0835de5a7038e9483aaa3a7d5b2c672e1c9a7b035e4479fbb90ba6d86aec5902"
     },
     "dataList[id=97112302].options[#0].message": {
-      "pl": "Przyjmujemy błogosławieństwo.",
+      "pl": "Przyjąć błogosławieństwo.",
       "kr_sha256": "13bb6f432516b2bc7bf7a7d5dca66f69abbf3754fabf665918f4f626ff04175c",
-      "en_sha256": "096ef30ca115a07f14beacd9e8e49a55e917d027e20adde4a1fff2f2a95d2aa4",
-      "origin": "ai"
+      "en_sha256": "096ef30ca115a07f14beacd9e8e49a55e917d027e20adde4a1fff2f2a95d2aa4"
     },
     "dataList[id=97112302].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3313e883f6f773199ef279a1437496010973f71f1bf9c89d654e6863c6e5d2e1",
-      "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198",
-      "origin": "ai"
+      "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198"
     },
     "dataList[id=97112302].options[#1].message": {
-      "pl": "Odmawiamy błogosławieństwa.",
+      "pl": "Odmówić przyjęcia błogosławieństwa.",
       "kr_sha256": "1541df1a058a25fa8ee60d8c50b9242798af573d6bd944b76d4c82c98aafdb5a",
-      "en_sha256": "6fa832410f129bc21412d0119d45a7c4179742fede172f368ab61bf68a6952ee",
-      "origin": "ai"
+      "en_sha256": "6fa832410f129bc21412d0119d45a7c4179742fede172f368ab61bf68a6952ee"
     },
     "dataList[id=97112302].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=97112302].options[#1].result[#0]": {
-      "pl": "Nic więcej się nie wydarzyło.",
+      "pl": "Nic się nie stało.",
       "kr_sha256": "5e8cfb8a9ee8998cbecdfd36bc06cfb962d2d4017f89b18e9258dd54fc596264",
-      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f",
-      "origin": "ai"
+      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f"
     },
     "dataList[id=971123].desc": {
-      "pl": "Na końcu ciemnego przejścia rycerz samotnie strzeże miejsca obok miecza świecącego na niebiesko.\\n\\nGdy podchodzimy, rycerz milcząco ogląda nasze rany, po czym wyciąga rękę.\\n\\n\"Więc... wciąż jest coś, co warto chronić.\"\\n\\nBezdenny smutek osiada na wyciągniętej dłoni, a na czubku unoszącego się obok miecza — bezkresna rozpacz.",
+      "pl": "Na końcu ciemnego korytarza samotnie trwa na posterunku rycerka z mieczem bijącym błękitnym blaskiem.\nGdy podeszliśmy, rycerka w milczeniu popatrzyła na nasze rany i wyciągnęła dłoń.\n\n“Więc… jeszcze zostało coś do obrony.”\n\nW wyciągniętej dłoni rycerki krył się bezdenny smutek, a na czubku miecza unoszącego się obok zawisła bezkresna rozpacz.",
       "kr_sha256": "644a7644a4a712e92cb9c1d6fea59c1b590634e1dac931b41872549f6389ea47",
-      "en_sha256": "e2d0337052b430c1bdeda1ee8b2651d5a5a4360f881131b9982d04cd91c8df68",
-      "origin": "ai"
+      "en_sha256": "e2d0337052b430c1bdeda1ee8b2651d5a5a4360f881131b9982d04cd91c8df68"
     },
     "dataList[id=971123].name": {
       "pl": "Rycerz Rozpaczy",
       "kr_sha256": "857ee9ce8eafd95f901720f6a5512540134d6a083172d61a8f9fdf5cdd7d5f03",
-      "en_sha256": "0835de5a7038e9483aaa3a7d5b2c672e1c9a7b035e4479fbb90ba6d86aec5902",
-      "origin": "ai"
+      "en_sha256": "0835de5a7038e9483aaa3a7d5b2c672e1c9a7b035e4479fbb90ba6d86aec5902"
     },
     "dataList[id=971123].options[#0].message": {
-      "pl": "Przyjmujemy błogosławieństwo.",
+      "pl": "Przyjąć błogosławieństwo.",
       "kr_sha256": "13bb6f432516b2bc7bf7a7d5dca66f69abbf3754fabf665918f4f626ff04175c",
-      "en_sha256": "096ef30ca115a07f14beacd9e8e49a55e917d027e20adde4a1fff2f2a95d2aa4",
-      "origin": "ai"
+      "en_sha256": "096ef30ca115a07f14beacd9e8e49a55e917d027e20adde4a1fff2f2a95d2aa4"
     },
     "dataList[id=971123].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Dumy. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "3313e883f6f773199ef279a1437496010973f71f1bf9c89d654e6863c6e5d2e1",
-      "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198",
-      "origin": "ai"
+      "en_sha256": "7dca11d6dc7d95e5b5d70f8e36b56d65a0d7d43657282250b10a4b1cef182198"
     },
     "dataList[id=971123].options[#1].message": {
-      "pl": "Odmawiamy błogosławieństwa.",
+      "pl": "Odmówić przyjęcia błogosławieństwa.",
       "kr_sha256": "1541df1a058a25fa8ee60d8c50b9242798af573d6bd944b76d4c82c98aafdb5a",
-      "en_sha256": "6fa832410f129bc21412d0119d45a7c4179742fede172f368ab61bf68a6952ee",
-      "origin": "ai"
+      "en_sha256": "6fa832410f129bc21412d0119d45a7c4179742fede172f368ab61bf68a6952ee"
     },
     "dataList[id=971123].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971123].options[#1].result[#0]": {
-      "pl": "Nic więcej się nie wydarzyło.",
+      "pl": "Nic się nie stało.",
       "kr_sha256": "5e8cfb8a9ee8998cbecdfd36bc06cfb962d2d4017f89b18e9258dd54fc596264",
-      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f",
-      "origin": "ai"
+      "en_sha256": "12d359c2c0f9b59f7b526fedb858e23dadf1dd120fdee2454eca6d9c1f8bb51f"
     },
     "dataList[id=971123].options[#2].message": {
-      "pl": "Ofiarujemy Sword Sharpened with Tears.\\n<size=75%><color=#a16a3b>Wybór odblokowany z podarkiem E.G.O \"Sword Sharpened with Tears\"</color></size>",
+      "pl": "Podać Miecz Hartowany Łzami.\n<size=75%><color=#a16a3b>Dostępne, gdy masz E.G.O Gift “Miecz Hartowany Łzami”</color></size>",
       "kr_sha256": "2bab5891daa6380253857c0c9b4a7875b97a5241353461b810a6fee738fdb45c",
-      "en_sha256": "340a4ee5f2c1a6efd17462376a2ba9be1b142dffeceb8c7a96fc0b9e205339f5",
-      "origin": "ai"
+      "en_sha256": "340a4ee5f2c1a6efd17462376a2ba9be1b142dffeceb8c7a96fc0b9e205339f5"
     },
     "dataList[id=971123].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Tonienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)",
       "kr_sha256": "929c78290550e7359530ad0e84a86c462c755a4d5c8de835e97053faf68a9df2",
-      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2",
-      "origin": "ai"
+      "en_sha256": "7edbabfe06f0bd20c9d63cfdde433da55550bcf65861a1e5d0f77f250270e9d2"
     },
     "dataList[id=971123].options[#2].result[#0]": {
-      "pl": "\"Ten miecz...\"\\n\\nRycerz kładzie rękę na ostrzu, które ofiarowujemy. Z jej oka spływa kropla zimnej, czarnej łzy i wsiąka w klingę.\\n\\n\"Miecz... skuty i naostrzony z przysiąg, których nie zdołano dotrzymać...\"\\n\"Zostaje mi tylko ta pusta duma... lecz weźcie ją...\"\\n\\nPrzyjmujemy miecz od Rycerza. Bezkresna rozpacz pełznie po ramieniu, które go trzyma.",
+      "pl": "“Ten miecz…”\n\nRycerka cicho położyła dłoń na podanym przez nas mieczu.\nJedna zimna, czarna łza spłynęła z jej oka i wsiąkła w ostrze.\n\n“Miecz… hartowany przysięgą, której nie zdołano dotrzymać…”\n“To tylko marna duma… ale weź go…”\nGdy przyjąłem miecz od rycerki, po dłoni, która go trzymała, popełzła rozpacz bez końca.",
       "kr_sha256": "c51a53a719a725093052dc1f948c44b7a073ed55ef543d5362532c4adf612380",
-      "en_sha256": "e4f47676ca8c33a6a779ec95f08e8ee4d12ea32e889fb301db2a2c9e3969b14d",
-      "origin": "ai"
+      "en_sha256": "e4f47676ca8c33a6a779ec95f08e8ee4d12ea32e889fb301db2a2c9e3969b14d"
     },
     "dataList[id=971124].desc": {
-      "pl": "Nad eleganckimi, staroświeckimi drzwiami wisi szyld \"Wedge Office\".\\n\\nOstrożnie pukamy; drzwi otwierają dwie drobne Fixerki.\\n\\n\"Przybyliście, by dać nam kontrakt?\"\\n\"Czy to sposób, by zwracać się do gościa? Powinno być kulturalniej.\"\\n\"No zaczynajcie. To co mam powiedzieć?\"\\n\"<i>Czy mogę zapytać</i>, czy przybywacie </i>zlecić</i> kontrakt?\"\\n\"... Co w tym miałoby być bardziej 'kulturalne'?\"\\n\"Nazywa się to 'tonem profesjonalnym'. Jak można być tak ślepym?\"\\n\\nGdy dwie Fixerki, wyglądające jak bliźniaczki, sprzeczkają się między sobą, z tylnego pokoju wychodzi mężczyzna w schludnym czarnym płaszczu, by nas powitać.\\n\\n\"Nie sądzę, byśmy się znali. Nie wyglądacie na klientów z zleceniem... Szukacie pracy?\"",
+      "pl": "Nad staroświeckimi drzwiami wisiał szyld z napisem ‘Biuro Klin’.\nGdy ostrożnie zapukaliśmy, otworzyło nam dwoje niskich Fikserów.\n\n“Przyszliście ze zleceniem?”\n“Co to za maniery wobec gości?”\n“Czepiasz się. To jak mam mówić?”\n“Czy przybyli państwo ze zleceniem?”\n“Ej! Przecież to jedno i to samo.”\n“To bardziej oficjalne sformułowanie. Nie wiesz tego?”\n\nGdy dwoje Fikserów, wyglądających na bliźnięta, przekomarzało się ze sobą, z pokoju w głębi wyszedł nam na spotkanie mężczyzna w eleganckim czarnym płaszczu.\n\n“Nie znam was. Na klientów ze zleceniem chyba nie wyglądacie. Szukacie roboty?”",
       "kr_sha256": "ac66396a2e7e63a98a3e4e96641ff4473859458c3988d3ec72dfe423cd7e109c",
-      "en_sha256": "91af3e6455c47c0e69f6a84600cd5bf479f3936f52a460e6e6994b64958d0ca2",
-      "origin": "ai"
+      "en_sha256": "91af3e6455c47c0e69f6a84600cd5bf479f3936f52a460e6e6994b64958d0ca2"
     },
     "dataList[id=971124].name": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
-      "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
-      "origin": "ai"
+      "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7"
     },
     "dataList[id=971124].options[#0].message": {
-      "pl": "Pytamy, czy możemy z nimi pracować.",
+      "pl": "Chcemy z wami pracować.",
       "kr_sha256": "22125765ee5fe763e4261f83fda370b9f1fa776b41d3a0e796e1de6204f1622c",
-      "en_sha256": "926da8ee71a407d78d32066bdf73cf9c04583f3df95da91bf42dee8966975375",
-      "origin": "ai"
+      "en_sha256": "926da8ee71a407d78d32066bdf73cf9c04583f3df95da91bf42dee8966975375"
     },
     "dataList[id=971124].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Kłucia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "a4ad25d84ba2d88a04b949bc37e37aaae34d20dee439cd80f021692f512d0486",
       "en_sha256": "3120106eea1bfac7ee85a22f620c9728b83078c38d3f0ceb168d409a6bc38616",
       "origin": "ai"
     },
     "dataList[id=971124].options[#0].result[#0]": {
-      "pl": "\"Chcecie z nami pracować, raczej.\"\\n\\nPrzypatruje się nam przez chwilę, po czym powoli kręci głową.\\n\\n\"Na zewnątrz... zmysł bojowy całkiem przyzwoity... ale nie sposób ocenić, jak u was z panowaniem sytuacji.\"\\n\\n\"Wątpię, byście potrafili teraz działać z nami w jednym rytmie.\"\\n\\n\"Lecz w naszym siostrzanym Biurze sprawa mogłaby wyglądać inaczej.\"\\n\\nWyciąga z szuflady biurka biały krawat i wręcza nam go.\\n\\n\"Zabierzcie to do Dawn Office. Oni cenią zmysł bojowy bardziej niż my.\"\\n\\nWstaje i odprowadza nas razem z dwójką Fixerów.\\n\\n\"Może kiedyś jeszcze się spotkamy.\"",
+      "pl": "“Chcecie z nami pracować…”\n\nPrzyglądał nam się przez chwilę, po czym powoli pokręcił głową.\n\n“Z wyglądu… wyczucie walki macie chyba niezłe… ale nie wiem, jak z waszym osądem.”\n\n“Wątpię, żebyście już teraz zgrali się z nami.”\n\n“Ale w naszym bratnim biurze może być inaczej.”\n\nWyjął z szuflady biurka białą krawatkę i nam ją podał.\n\n“Weźcie to i idźcie do Biura Jutrzenka. Oni bardziej cenią ludzi z dobrym wyczuciem walki.”\n\nWstał i razem z dwojgiem Fikserów odprowadził nas do drzwi.\n\n“Mam nadzieję, że jeszcze się kiedyś spotkamy.”",
       "kr_sha256": "c40eaae6488b14c8ebecd5eaa1719ddda948f812e51a74b3264b94fa439c520b",
-      "en_sha256": "ca0346ccb872139cffcda0f0763b8a2163593d4b52a3dd61a578e62041c2dbb1",
-      "origin": "ai"
+      "en_sha256": "ca0346ccb872139cffcda0f0763b8a2163593d4b52a3dd61a578e62041c2dbb1"
     },
     "dataList[id=971124].options[#1].message": {
-      "pl": "Twierdzimy, że jesteśmy nowymi rekrutami z ich siostrzanego Biura",
+      "pl": "Powiedzieć, że jesteśmy nowymi z bratniego biura",
       "kr_sha256": "a7f16b6fdb635df46b986dcb1b5b5fe74b320511278e31e4f8959f22c0fab53f",
-      "en_sha256": "89698c1c1297dbe02e879f821810c2932730936a57916097324a8b02f9760f70",
-      "origin": "ai"
+      "en_sha256": "89698c1c1297dbe02e879f821810c2932730936a57916097324a8b02f9760f70"
     },
     "dataList[id=971124].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Drgania",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "4effa1eb79c81a5ca004a21af136d7c906727a508cae8a1a12af373088371f9a",
-      "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac",
-      "origin": "ai"
+      "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac"
     },
     "dataList[id=971124].options[#1].result[#0]": {
-      "pl": "Ogląda nas po kolei, po czym pyta z nutą podejrzeń.\\n\\n\"Które to siostrzane Biuro, mówicie?\"\\n\\nGdy się wahamy, jego spojrzenie robi się coraz bardziej podejrzliwe. Wtem...\\n\\n\"T-to Dawn Office!\"\\n\\n\"O? Salvador nie wspominał o przyjmowaniu nowych rekrutów.\"\\n\\n\"Za-zaiste, to— ee...\"\\n\\nZaskoczeni pytaniem miotaliśmy się, desperacko składając to, co wiedzieliśmy, by uchodzić za nowicjuszy Dawn Office.\\n\\n\"... Rozumiem. Chyba pojąłem.\"\\n\\nWstaje, bierze z wieszaka czarny kapelusz i wręcza nam go.\\n\\n\"Najwyraźniej solidnie odrobiliście lekcję o Biurach Fixerów.\"\\n\\n\"Ale rada: następnym razem, gdy ktoś zapyta, nie rozpisujcie się aż tak. Tylko wzbudzacie podejrzenia.\"\\n\\n\"Mówię wam, ledwo powstrzymywałem śmiech.\"\\n\\n\"Kłamstwa też wymagają treningu, wiecie.\"\\n\\nWzięliśmy kapelusz i wyszli. Ledwie drzwi się zatrzaśnęły, w środku wybuchnął śmiech.",
+      "pl": "Przyjrzał się nam po kolei i zapytał podejrzliwie:\n\n“Bratnie biuro, czyli które?”\n\nZawahaliśmy się, a gdy w jego spojrzeniu podejrzliwość już miała się pogłębić…\n\n“Ju… Jutrzenka, ma się rozumieć!”\n\n“O… Nie słyszałem, żeby mój przyjaciel przyjął kogoś nowego.”\n\n“To… to bowiem…”\n\nZaskoczeni pytaniem, plątaliśmy się w zeznaniach, ale rozpaczliwie wyciskaliśmy z siebie wszystko, co wiedzieliśmy, udając Biuro… Jutrzenka.\n\n“…Dobrze. Wszystko jasne.”\n\nWstał, zdjął z wieszaka czarny kapelusz i nam go podał.\n\n“Nieźle się przyłożyliście do nauki o tym biurze.”\n\n“Ale zapamiętajcie: jeśli następnym razem ktoś was o to zapyta, taka staranna odpowiedź może się wydać podejrzana.”\n\n“Ledwo powstrzymałem się od śmiechu.”\n\n“Kłamać też trzeba poćwiczyć.”\n\nLedwie z kapeluszem w rękach zamknęliśmy za sobą drzwi, w środku wybuchł śmiech.",
       "kr_sha256": "15ad96296b711d4b57c81731247b5f32a3dd58ac5d134724640bebedefca5e6d",
-      "en_sha256": "f919484612c4a64fb55ce127363f5f98624ffa03c32f02e1e5b7e20486da8002",
-      "origin": "ai"
+      "en_sha256": "f919484612c4a64fb55ce127363f5f98624ffa03c32f02e1e5b7e20486da8002"
     },
     "dataList[id=971125].desc": {
-      "pl": "Przed okienkiem w zaułku dwie Fixerki o wyraźnie różnym wzroście kłócą się z pracownikiem punktu przyjęć.\\n\\n\"Przecież cięcie było czyste. Odebraliśmy głowę, gdy cała sytuacja się wyjaśniła.\"\\n\\n\"Drogi panie, czy naprawdę myślicie, że płacilibyśmy za tak drogie opakowanie stazy, by popełnić oszustwo ubezpieczeniowe?\"\\n\\n\"Zgodnie z polisą musicie wrócić i odzyskać także tułów, nim zdołamy pomóc—\"\\n\\n\"No dawaj. Przecież to nie żarty.\"\\n\\nNiższa Fixerka trzyma głos nisko, lecz jej słowa ostro wgryzają się w urzędnika ubezpieczeniowego.\\n\\n\"Jestem tu tylko pracownikiem. Muszę trzymać się warunków waszej polisy.\"\\n\\n\"To trzymaj się ich. Jaki problem? Naprawdę mnie denerwujesz.\"\\n\\n...Wygląda na to, że to spór o odszkodowanie ubezpieczeniowe.\\n\\nJak mamy postąpić?",
+      "pl": "Przed okienkiem w zaułku dwoje Fikserów o wyraźnie różnym wzroście składa reklamację u pracownicy recepcji.\n\n“Jasne, że cięcie było czyste. Przynieśliśmy, co zostało, kiedy wszystko się już skończyło.”\n\n“Czy wy użylibyście drogiego opakowania konserwującego tylko po to, żeby wyłudzić odszkodowanie?”\n\n“Zgodnie z warunkami ogólnymi muszą państwo jeszcze teraz wrócić i przynieść tułów…”\n\n“Ej. Co to za brednie?”\n\nNiska Fikserka cichym, spokojnym głosem bezlitośnie przypiera pracownicę ubezpieczalni do muru.\n\n“Ja tu jestem tylko pracownicą, muszę postępować zgodnie z umową.”\n\n“To postępuj zgodnie z umową, w czym problem? Ależ ty irytujesz.”\n\nChyba… poszło o wypłatę odszkodowania.\n\nCo robimy?",
       "kr_sha256": "6c6999a2c2981b3b39b59f02c569822751910988d93097bb694a8d4f656de9c2",
-      "en_sha256": "dc7b46cb7338a8a0f77bd1f5dcdab8a11fa31a58cebfe782f4c9dfbf1f784725",
-      "origin": "ai"
+      "en_sha256": "dc7b46cb7338a8a0f77bd1f5dcdab8a11fa31a58cebfe782f4c9dfbf1f784725"
     },
     "dataList[id=971125].name": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
-      "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
-      "origin": "ai"
+      "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7"
     },
     "dataList[id=971125].options[#0].message": {
-      "pl": "Stajemy po stronie pracownika ubezpieczenia.",
+      "pl": "Stanąć po stronie pracownicy ubezpieczalni.",
       "kr_sha256": "f0074bb8e419d9e59e2f649fa8705b397d9b1008e6453e44a3d6333a85e77673",
-      "en_sha256": "bd7e1a55348059f49d96edd36467d920620123fe28dcde78bb03849cc598f20d",
-      "origin": "ai"
+      "en_sha256": "bd7e1a55348059f49d96edd36467d920620123fe28dcde78bb03849cc598f20d"
     },
     "dataList[id=971125].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Drgania",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Drżenie)",
       "kr_sha256": "4effa1eb79c81a5ca004a21af136d7c906727a508cae8a1a12af373088371f9a",
-      "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac",
-      "origin": "ai"
+      "en_sha256": "0645d8596b18d8f13a09837141505e399c0850184547dd0c5ba8b1efbbd4f0ac"
     },
     "dataList[id=971125].options[#0].result[#0]": {
-      "pl": "\"Jeśli nie ma sposobu, by to udowodnić, pozostaje trzymać się warunków umowy...\"\\n\\n\"W Mieście takie rzeczy zdarzają się na porządku dziennym, wie pan.\"\\n\\n\"Nazywacie nas oszustkami? Naprawdę Was to oburza.\"\\n\\nWtem, gdy mniejsza Fixerka zaczyna obracać swoją włócznię ku nam...\\n\\n\"Z całym uszanowaniem, Pani — jeśli będzie Pani trwała w takim postępowaniu, nie pozostanie nam nic innego, jak przepędzić was siłą.\"\\n\\nPracownik wyglądający na przełożonego wysuwa się naprzód, trzymając ostro zakończoną laskę.\\n\\n\"Wracajmy. ... Trzeba będzie znaleźć odpowiednie sztuczne ciało.\"\\n\\n\"Przeklęte ubezpieczyciele. Zawsze tak samo.\"\\n\\n\"Następnym razem przeczytajcie polisę dokładnie.\"\\n\\nDwie Fixerki biorą swoją skrzynię stazy i odchodzą.\\n\\n\"To była od komplikacji o włos. Słuchajcie, czy macie ubezpieczenie? Mamy polisę idealną na takie spory. Może wysłuchacie mnie? Za samą konsultację dostaniecie darmowy podarunek! No, pierwsze, co oferuje ten plan, to...\"\\n\\nWydarcie się z objaśnień sprzedażowych pracownika zajęło nam więcej czasu, niż zamierzaliśmy poświęcić.\\n\\nW zamian za stracone godziny ściskamy w dłoni jeden mały gadżet promocyjny.",
+      "pl": "“Jeśli nie da się tego udowodnić, trzeba postępować zgodnie z umową…”\n\n“W Mieście to przecież codzienność.”\n\n“Masz nas za oszustów? No, wkurzające.”\n\nGdy drobna Fikserka już miała obrócić włócznię w naszą stronę…\n\n“Szanowna klientko? Jeśli tak dalej pójdzie, będziemy zmuszeni wyprosić panią siłą.”\n\nPracownik wyglądający na przełożonego wyszedł z ostrą laską w ręku.\n\n“Wracajmy. …Trzeba będzie poszukać odpowiedniej protezy ciała.”\n\n“Przeklęta ubezpieczalnia. Zawsze to samo.”\n\n“Następnym razem proszę dokładnie czytać umowę.”\n\nDwoje Fikserów zabrało przyniesioną skrzynkę konserwującą i odeszło.\n\n“Dzięki wam ominęły mnie kłopoty. A tak przy okazji… czy mają państwo ubezpieczenie? Akurat mamy polisę bardzo przydatną w takich sporach, proszę chwilę posłuchać. Za samą konsultację jest prezent. A więc, ten produkt…”\n\nPracownica długo nas nie wypuszczała, aż w końcu jakoś się wyrwaliśmy.\n\nW rękach ściskaliśmy mały upominek, za który zapłaciliśmy kilkoma godzinami straconego czasu.",
       "kr_sha256": "5877945113e48398cdff67b609627d5c8e50533ad08b4dd4936559830bd3d8d3",
-      "en_sha256": "7eeac24ed6a68312e4f5ae03c1e405fd37e8502d676ea19e60da2cb6e6d46001",
-      "origin": "ai"
+      "en_sha256": "7eeac24ed6a68312e4f5ae03c1e405fd37e8502d676ea19e60da2cb6e6d46001"
     },
     "dataList[id=971125].options[#1].message": {
-      "pl": "Stajemy po stronie Fixerek",
+      "pl": "Stanąć po stronie Fikserów",
       "kr_sha256": "a89be2ae6d114ca5700f37e75a0c7f918680f148e7f3917fb21723ecf9167752",
-      "en_sha256": "2671f04c72cc3c40e33ec3b0dba8a1a9c7b7d8ff43310d660ba57e934055c587",
-      "origin": "ai"
+      "en_sha256": "2671f04c72cc3c40e33ec3b0dba8a1a9c7b7d8ff43310d660ba57e934055c587"
     },
     "dataList[id=971125].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Kłucia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "a4ad25d84ba2d88a04b949bc37e37aaae34d20dee439cd80f021692f512d0486",
-      "en_sha256": "3120106eea1bfac7ee85a22f620c9728b83078c38d3f0ceb168d409a6bc38616",
-      "origin": "ai"
+      "en_sha256": "3120106eea1bfac7ee85a22f620c9728b83078c38d3f0ceb168d409a6bc38616"
     },
     "dataList[id=971125].options[#1].result[#0]": {
-      "pl": "\"Hm... Jest tu jedna klauzula szczególna...\"\\n\\n\"Klauzula...? Gdzie?\"\\n\\nPrzyglądamy się bliżej dokumentom ubezpieczeniowym, które trzymają Fixerki.\\n\\nDrobniutkim, niemal przezroczystym drukiem przymocowana jest klauzula, że pierwsze roszczenie jest pokrywane niezależnie od przyczyny.\\n\\n\"... Czy ja się na to zgodziłam?\"\\n\\n\"Mówiłem, żebyś czytała dokładnie przed podpisaniem.\"\\n\\n\"... Cóż, właściwie to dobrze się składa. Czyli jest pokryte, tak?\"\\n\\n\"... Cholera, to polisa pierwszej generacji, prawda? Zmieniliśmy ją dzień po premierze, bo warunki były tak niekorzystne... Dobra, zaczekajcie. Rozliczymy roszczenie zgodnie z zapisem.\"\\n\\nPracownik ubezpieczeniowy, zniechęcony, gniecie dokumenty i bąblując wchodzi do środka.\\n\\n\"Dziękuję. Dobre oko.\"\\n\\n\"Niewiele teraz mamy w zamian do dania... Weźcie to.\"\\n\\n\"Jest uszkodzone, ale materiał jest drogi. Dobry Workshop zapłaci za nie przyzwoitą sumę.\"\\n\\nChwilę później, na pokazanie pracownika, dwie Fixerki biorą swoją skrzynię stazy i wchodzą do środka.",
+      "pl": "“Hm… Jest tu jedna klauzula dodatkowa…”\n\n“Klauzula dodatkowa…? Gdzie?”\n\nGdy dokładnie przejrzeliśmy dokumenty ubezpieczeniowe, które trzymali Fikserzy,\n\nokazało się, że malutkim, półprzezroczystym drukiem dodano klauzulę: pierwsza szkoda zostanie pokryta bez względu na przyczynę.\n\n“…Zgodziłam się na coś takiego?”\n\n“Czy nie mówiłem, żebyś czytała dokładnie wszystko, co podpisujesz?”\n\n“…No, w każdym razie tym lepiej. To chyba znaczy, że jesteśmy objęci ochroną, co?”\n\n“…To polisa pierwszej generacji, którą zmieniono już po jednym dniu, bo warunki były niekorzystne… Cholera. Proszę zaczekać. Rozpatrzymy to zgodnie z warunkami.”\n\nPracownica ubezpieczalni z miną pokonanej zmięła papiery i burcząc pod nosem, poszła do środka.\n\n“Dzięki. Masz bystre oko.”\n\n“Nie mamy teraz nic szczególnego do dania… Weźcie chociaż to.”\n\n“Wprawdzie jest uszkodzone, ale materiał jest drogi. Sprzedacie to w porządnym Warsztacie, to sporo zarobicie.”\n\nChwilę później, zgodnie ze wskazówkami pracownicy ubezpieczalni, dwoje Fikserów zabrało skrzynkę konserwującą i weszło do środka.",
       "kr_sha256": "e5139447c765dfcb4b8da2a8d9d111e4a305db4c0d0601333c59f4913898ae8f",
-      "en_sha256": "cf6a77d0ef7f1dd6fa70caa27f8de9392166b8b7cba20d4ff172c60af0bdba1f",
-      "origin": "ai"
+      "en_sha256": "cf6a77d0ef7f1dd6fa70caa27f8de9392166b8b7cba20d4ff172c60af0bdba1f"
     }
   }
 }

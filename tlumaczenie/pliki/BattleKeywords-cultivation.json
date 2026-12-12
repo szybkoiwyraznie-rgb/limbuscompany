@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=ConcussionWei].desc": {
-      "pl": "- Maks. stosów: 3\n- Przy trafieniu otrzymuje +30% obrażeń za każdy stos (maks. 90%)\n- Podczas tego efektu otrzymuje x1,5 podniesienia Progu Oszołomienia od Wyładowania Wstrząsu i obrażeń Rozdarcia (zaokrąglone w dół)\n- Przy Maks. stosów zużywa je wszystkie na koniec tury i przechodzi w wymuszone Oszołomienie w następnej turze",
+      "pl": "- Maks. stosów: 3\n- Przy trafieniu otrzymuje +30% obrażeń za każdy stos (maks. 90%)\n- Podczas tego efektu otrzymuje x1,5 podniesienia Progu Przełamania od Wyładowania Drżenia i obrażeń Rozerwania (zaokrąglone w dół)\n- Przy Maks. stosów zużywa je wszystkie na koniec tury i przechodzi w wymuszone Przełamanie w następnej turze",
       "kr_sha256": "165000a15e0e7c8a27fa00bbbbed7d92700de8775793134013c0f140cb811ec4",
       "en_sha256": "b87731afaf51c3e4aeae1d2a7cb4467cac0ebebdc8ed36e03b52fbf1bb1b2be0",
       "origin": "ai"
@@ -13,9 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=CrazyWei].desc": {
-      "pl": "- Poziom Ataku -15\n- Poziom Obrony -15\n\n- Na koniec tury nie zyskuje Poziomu Obrony z Siły Nóg 【Wu】; zamiast tego zyskuje Wzrost Poziomu Ataku równy stosom Siły Nóg 【Wu】",
-      "kr_sha256": "f448855b83dccbcef959929374aa31b988bb152fa2e5947942ff26afb6f2f45e",
-      "en_sha256": "5bdd3d21bfecc16b7c15c6dd75ca3c29886c9c313f32c2d5c866cc213d7637f7",
+      "pl": "- Poziom Ataku -15\n- Poziom Obrony -15\n\n- Na koniec tury nie zyskuje Poziomu Obrony z efektu Siła nóg【Wu】; zamiast tego zyskuje Wzrost Poziomu Ataku równy wartości Siły nóg【Wu】",
+      "kr_sha256": "83ba9bddaba107666387ce0300bc5c52e7c1d442d48a74a280da585f1f980c2a",
+      "en_sha256": "1145a4ad2ab3c367ad293b46f6919a83652b5d70932e898c1ecbded45360718a",
       "origin": "ai"
     },
     "dataList[id=CrazyWei].flavor": {
@@ -55,9 +55,9 @@
       "origin": "ai"
     },
     "dataList[id=DrunkAwakening].desc": {
-      "pl": "- Maks. stosów: 1\n- Dopóki posiada ten efekt: Moc Końcowa +4 i otrzymuje +30% obrażeń\n- Przy trafieniu Monetą nakładającą Siłę Krwawienia nakłada dodatkowo 2 Krwawienia (maks. 10 na turę)\n- Jeżeli posiada Oddech, zadaje +50% obrażeń Krytycznych",
-      "kr_sha256": "47c15b3711b6de0577779e79097ba78216f52a91e00e8c9843e26dedfce87f41",
-      "en_sha256": "16c79bbfd3d8c04e5f4175a65bdc1465150997bfe4fabafbc0acf446995cf763",
+      "pl": "- Maks. stosów: 1\n- Dopóki posiada ten efekt: Moc Końcowa Umiejętności ataku +4 i otrzymuje +30% obrażeń\n- Przy trafieniu Monetą nakładającą Siłę Krwawienia nakłada dodatkowo 2 Krwawienia (maks. 10 na turę)\n- Jeżeli posiada Oddech, zadaje +50% obrażeń Krytycznych\n- Znika na koniec tury",
+      "kr_sha256": "71969ec8ac3a9d2b9c19483d671bcc0795bc53ddc5b583694d8cf7bd24a520b5",
+      "en_sha256": "12c069b7acfbe1dc479fc1ff1f98f13ae357d63e7dbb0c99740edefe24e50069",
       "origin": "ai"
     },
     "dataList[id=DrunkAwakening].name": {
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=DrunkDrifter_LowMorale].name": {
-      "pl": "Pijanica Nocny Wędrowiec",
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
       "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
       "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca",
       "origin": "ai"
@@ -97,13 +97,13 @@
       "origin": "ai"
     },
     "dataList[id=DrunkDrifter_Panic].name": {
-      "pl": "Pijanica Nocny Wędrowiec",
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
       "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
       "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca",
       "origin": "ai"
     },
     "dataList[id=LegStrengthHorse].desc": {
-      "pl": "- Maks. stosów: 3\n- Na koniec tury zyskuje 2 Pośpiechu i (stosy x 2) Wzrost Poziomu Obrony w następnej turze\n- Umiejętności nakładają dodatkowo Siłę Wstrząsu równą stosom przy trafieniu (maks. 6 na turę)",
+      "pl": "- Maks. stosów: 3\n- Na koniec tury zyskuje 2 Pośpiechu i (stosy x 2) Wzrost Poziomu Obrony w następnej turze\n- Umiejętności nakładają dodatkowo Siłę Drżenia równą stosom przy trafieniu (maks. 6 na turę)",
       "kr_sha256": "80b80aaf6980c97e3005cba9b19a3dd0a4c83a9ca07bbf1bebcad56ca51089dd",
       "en_sha256": "43ba80deb6cf579d88e083a6374bceaea0591c2f9468d0a74fa38e31bc94272e",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=ReboundWei].flavor": {
-      "pl": "To odrzut po wywołaniu Wyładowania Wstrząsu na niewłaściwym celu. Każde działanie ma równą i przeciwną reakcję.",
+      "pl": "To odrzut po wywołaniu Wyładowania Drżenia na niewłaściwym celu. Każde działanie ma równą i przeciwną reakcję.",
       "kr_sha256": "ed32a2ee87fa88e713d4b697504bdcca9bd2658dc64cb5b4d1aec169f83e61fb",
       "en_sha256": "a904c51d3846794f5f0d2208ce9998902e5d2bec60e530b25efbfbd2cdc17fcf",
       "origin": "ai"
@@ -193,9 +193,9 @@
       "origin": "ai"
     },
     "dataList[id=SnakePoisonJin].desc": {
-      "pl": "- Poziom Ataku -7\n- Poziom Obrony -7\nOtrzymuje 1% HP obrażeń przy każdym Starciu",
-      "kr_sha256": "61e52cce25e0429cbef8c1d2427ebbcb0d237522f9ac72ed9d3c72857f181c6f",
-      "en_sha256": "bf143748bb255b2820ebd8c0fee924fbc1cb5f4498ad28dccb72144ce6820be2",
+      "pl": "- Poziom Ataku -7\n- Poziom Obrony -7\n- Otrzymuje 1% Maks. HP obrażeń przy każdym Starciu",
+      "kr_sha256": "243d41184f96b58058d21f5e492c02bd29a6b2215df65fcd63d59ca17d713b10",
+      "en_sha256": "a0520ac6a0629de125aaea96485b4721e8a3409f0f4b87513a2390eeb3946e4d",
       "origin": "ai"
     },
     "dataList[id=SnakePoisonJin].name": {
@@ -235,9 +235,9 @@
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_A].desc": {
-      "pl": "- Co turę odzyskuje 3 Poczytalności\n- Min. i Maks. Szybkość +1\n- Poziom Ataku +2\n- Poziom Obrony +2",
-      "kr_sha256": "030a169a287b4e324d7f0be8dd09bf9d742ef65cabc06254e464d82ae220a35f",
-      "en_sha256": "f930303388de128e116699f6f029aeb3997c81a4b16507de733a5a54222c0c30",
+      "pl": "- Co turę odzyskuje 3 Poczytalności\n- Min. i Maks. Szybkość +1\n- Poziom Ataku +2\n- Poziom Obrony +2\n- Nie zyskuje Krwawienia",
+      "kr_sha256": "09339eaa53ec5524b1b8b2b6d6f0785e4a8dc8ab7435097e14445525a173c187",
+      "en_sha256": "ce2e3aa6943171c162b8ec94078ecef8600d56cdd5526047b835f097214448d7",
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_A].name": {
@@ -247,9 +247,9 @@
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_B].desc": {
-      "pl": "- Co turę odzyskuje 5 Poczytalności\n- Min. i Maks. Szybkość +1,\n- Co turę zyskuje 1 Wzrost Mocy Ataku i 1 Ochrony\n- Poziom Ataku +2\n- Poziom Obrony +2",
-      "kr_sha256": "52d530e9ddc7c968e707c042935fd347b2e98fe95bfc172fb94c69da721ca56a",
-      "en_sha256": "4ca3f56a94160d94feb154f346cbed69edc67fe3afccc9d8c43fd6a6f6a67405",
+      "pl": "- Co turę odzyskuje 5 Poczytalności\n- Min. i Maks. Szybkość +1,\n- Co turę zyskuje 1 Wzrost Mocy Ataku i 1 Ochrony\n- Poziom Ataku +2\n- Poziom Obrony +2\n- Nie zyskuje Krwawienia",
+      "kr_sha256": "0a5349d69589a2aff6451b5cd3d1feb47c541d40bb2de18bb67a3f5954417cef",
+      "en_sha256": "d6e32cfd90b2df85c220f6c1f0ee05b3e4a30eea053df8b9ee98e815036ae5fb",
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_B].name": {
@@ -259,9 +259,9 @@
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_C].desc": {
-      "pl": "- Co turę odzyskuje 5 Poczytalności\n- Min. i Maks. Szybkość +1; co turę zyskuje 1 Wzrost Mocy Ataku i 1 Ochrony\n- Podstawowe Umiejętności zyskują 1 Moc Starcia\n- Poziom Ataku +3\n- Poziom Obrony +3",
-      "kr_sha256": "e08bfd376297db7920ae4f5690af95f67596d78f96930a8fc475d81a56d60645",
-      "en_sha256": "03f954a787c63f59b50b7097066996ca47a9ad90c851957cfc0c21747795cd01",
+      "pl": "- Co turę odzyskuje 5 Poczytalności\n- Min. i Maks. Szybkość +1; co turę zyskuje 1 Wzrost Mocy Ataku i 1 Ochrony\n- Podstawowe Umiejętności zyskują 1 Moc Starcia\n- Poziom Ataku +3\n- Poziom Obrony +3\n- Nie zyskuje Krwawienia",
+      "kr_sha256": "fb5f800e9faba5e10cc2db922ccf78384205064a2d6a91179f2c72c0bcbe574e",
+      "en_sha256": "26fbaa636f7938b4debe85a11bb67e33c7f55655c411cb9f2887fbf30dfe7c4a",
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_C].name": {
@@ -271,9 +271,9 @@
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_D].desc": {
-      "pl": "- Co turę odzyskuje 10 Poczytalności\n- Min. i Maks. Szybkość +1; co turę zyskuje 1 Wzrost Mocy Ataku i 1 Ochrony\n- Podstawowe Umiejętności zyskują 1 Moc Starcia\n- Poziom Ataku +4\n- Poziom Obrony +4",
-      "kr_sha256": "db37a9b6f96562b8b7ffde79396a1d4d599ea9425dae084e35be3611ad7e3602",
-      "en_sha256": "c3270fd5d5778b6bfe15ca8fccdfe77db9c220ad6ae95a6377797fc0d5002f51",
+      "pl": "- Co turę odzyskuje 10 Poczytalności\n- Min. i Maks. Szybkość +1; co turę zyskuje 1 Wzrost Mocy Ataku i 1 Ochrony\n- Podstawowe Umiejętności zyskują 1 Moc Starcia\n- Poziom Ataku +4\n- Poziom Obrony +4\n- Nie zyskuje Krwawienia",
+      "kr_sha256": "0ea71d0803a5d77da2c7ee435113c9c0069c34c10910a9345fd50754a11969dd",
+      "en_sha256": "91b6899af7b09c30d67794c13d06501a7ac8c8d991a8a43a74d943552b3c08eb",
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_D].name": {
@@ -283,9 +283,9 @@
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_E].desc": {
-      "pl": "- Co turę odzyskuje 15 Poczytalności\n- Min. i Maks. Szybkość +2; co turę zyskuje 1 Wzrost Mocy Ataku i 1 Ochrony\n- Podstawowe Umiejętności zyskują 1 Moc Starcia\n- Podstawowe Umiejętności zyskują 1 Moc Monety\n- Poziom Ataku +5\n- Poziom Obrony +5",
-      "kr_sha256": "133b7897d21ab3e900e736c6b1cdbb228399506baa8d98c490b9f02602038fac",
-      "en_sha256": "6562e317ca679673233d3afd9ecdaaecd675cebd02782224e4a44cd8979884f1",
+      "pl": "- Co turę odzyskuje 15 Poczytalności\n- Min. i Maks. Szybkość +2; co turę zyskuje 1 Wzrost Mocy Ataku i 1 Ochrony\n- Podstawowe Umiejętności zyskują 1 Moc Starcia\n- Podstawowe Umiejętności zyskują 1 Moc Monety\n- Poziom Ataku +5\n- Poziom Obrony +5\n- Nie zyskuje Krwawienia",
+      "kr_sha256": "1485429ed291fd95bbf2a9a0c8c4bbdd4ea80a225f10422b85427e4736aba9f3",
+      "en_sha256": "db956fe1f088cd589bee133c23c550ad53252ccfe16e03c748f50c343e6dea9a",
       "origin": "ai"
     },
     "dataList[id=StudyStatSinclair_E].name": {
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=SweptAwayWei].desc": {
-      "pl": "- Maks. stosów: 10\n- Podwaja podniesienie Progu Oszołomienia od Wyładowania Wstrząsu\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. stosów: 10\n- Podwaja podniesienie Progu Przełamania od Wyładowania Drżenia\n- Na koniec tury maleje o 1",
       "kr_sha256": "fece6bbab39b5fdeb67616328ec812b5df9af788331c4706aea283bbabdbacf5",
       "en_sha256": "09229c107bc1b660fd993b3972d1f2c75daff835f385ead9d583cec97b009d89",
       "origin": "ai"

@@ -1,160 +1,134 @@
 {
   "entries": {
     "dataList[id=announcer_911404_90001_1].dlg": {
-      "pl": "Celem tej oceny jest zmierzenie waszej zdolności bojowej na wypadek, gdyby Kierownik został oddzielony od grupy. Proszę podejść do prób z całą powagą.",
+      "pl": "Ta ocena zakłada sytuację, w której Kierownika w razie zagrożenia odizolowano. Podejdźcie do niej poważnie.",
       "kr_sha256": "dd5945813ee5da238c08302102c2db19098d00762c226df28013bbdd244c8419",
-      "en_sha256": "b6662c989352edf9b3ecc920a1745b61c2c266695d3776f6e5f86ae2788eb36f",
-      "origin": "ai"
+      "en_sha256": "b6662c989352edf9b3ecc920a1745b61c2c266695d3776f6e5f86ae2788eb36f"
     },
     "dataList[id=announcer_911404_90001_2].dlg": {
-      "pl": "Wygląda na to, że Grzesznicy nie poradzą sobie z Peccatula Invidiae bez należytego dowodzenia. ... Kierowniku?",
+      "pl": "Bez dowodzenia trudno będzie dojść aż do Peccatula Zazdrości… Kierowniku?",
       "kr_sha256": "1dec98ea47d6e4a9b03f987a3961b5e37aa1afbaac763fea8606883f90cd5c84",
-      "en_sha256": "213daa226d49710e050390d5a448881166b68d7399d05ab9b4f47059f786266e",
-      "origin": "ai"
+      "en_sha256": "213daa226d49710e050390d5a448881166b68d7399d05ab9b4f47059f786266e"
     },
     "dataList[id=announcer_911406_90001_1].dlg": {
-      "pl": "Tym razem warunkiem jest dopilnowanie, by żaden z Grzeszników nie odniósł ciężkich obrażeń.",
+      "pl": "Warunek: żaden Grzesznik nie może odnieść w walce ciężkich obrażeń.",
       "kr_sha256": "36ffc5e0f28e0c0d0d08c4099ea1fd31bf21b753a123ea89a3cb2ef7b00799a7",
-      "en_sha256": "9c3188350fde80aae9f6aea0a1a933ebcaecf4e91a7b05beae778a52abc34f73",
-      "origin": "ai"
+      "en_sha256": "9c3188350fde80aae9f6aea0a1a933ebcaecf4e91a7b05beae778a52abc34f73"
     },
     "dataList[id=announcer_911406_90001_2].dlg": {
-      "pl": "Hm. Wygląda, że to była dość prosta próba... Przejdźmy do następnego testu.",
+      "pl": "Hm, to chyba nie było trudne. Przejdźmy do następnego eksperymentu.",
       "kr_sha256": "02a3e97b791f82e0039d0468037ab4fa49e018b8188c14ced9be691805b1f66e",
-      "en_sha256": "5f5c47592e1ef3daf18640892a7e8b5ce9ed21fa91e682374e38a8e99d16ab89",
-      "origin": "ai"
+      "en_sha256": "5f5c47592e1ef3daf18640892a7e8b5ce9ed21fa91e682374e38a8e99d16ab89"
     },
     "dataList[id=announcer_911406_90001_3].dlg": {
-      "pl": "Pozwoliłeś, by Grzesznicy dostali, Kierowniku. Czyż nie oswajacie się już z ich stratami?",
+      "pl": "Dopuściłeś do trafienia. Kierowniku, czy nie stajesz się nieczuły na straty wśród Grzeszników?",
       "kr_sha256": "1ffd26b7bc567804f06040fbdac173d25ee9e49ef31634e3a27990cd38cf0d0f",
-      "en_sha256": "3c7fd25ace0a487240d147b93743d5b9f8336b486ba6ba51ea4772b20dbd377c",
-      "origin": "ai"
+      "en_sha256": "3c7fd25ace0a487240d147b93743d5b9f8336b486ba6ba51ea4772b20dbd377c"
     },
     "dataList[id=announcer_911406_90001_4].dlg": {
-      "pl": "Nie spełniono warunków testu. Cóż... proszę próbować dalej.",
+      "pl": "Warunku eksperymentu nie spełniono, cóż. Próbuj dalej.",
       "kr_sha256": "61d38994835bb0cf0f34fa52f4198af2eec398dac585e4d2788239312ce85d64",
-      "en_sha256": "b5dd93b91b421fc862ffeb256542fb52ef5f8b3877c1668061737054320b25a0",
-      "origin": "ai"
+      "en_sha256": "b5dd93b91b421fc862ffeb256542fb52ef5f8b3877c1668061737054320b25a0"
     },
     "dataList[id=announcer_911407_90001_1].dlg": {
-      "pl": "Tym razem należy stłumić jednostki jak najprędzej.",
+      "pl": "Warunek: jak najszybciej obezwładnić obiekty.",
       "kr_sha256": "3bd755a968880abf697416ccdb1993ee7c9d9eaf85bb5282b79b54b3e52c3421",
-      "en_sha256": "8a1e9b7e3f17da7811a81096066ceb62ad5479c11175ae3f01398d62776a6807",
-      "origin": "ai"
+      "en_sha256": "8a1e9b7e3f17da7811a81096066ceb62ad5479c11175ae3f01398d62776a6807"
     },
     "dataList[id=announcer_911407_90001_2].dlg": {
-      "pl": "W tym stłumieniu wszystko poszło zgodnie z przewidywaniami. Cóż, nie sądzę, by trzeba było cokolwiek korygować w tej zmiennej.",
+      "pl": "Pierwsze obezwładnienie zgodnie z przewidywaniami. Cóż, to nie zmienna, którą trzeba by szczególnie korygować.",
       "kr_sha256": "98df064a4e56d1e8a9082b843e1d44ed1b84ea47f7ff7fdfbb146d53ae3a11be",
-      "en_sha256": "8492c6a7b24c2801c5f5c82258cd4e768fa26c705376126c90f84706a143a31a",
-      "origin": "ai"
+      "en_sha256": "8492c6a7b24c2801c5f5c82258cd4e768fa26c705376126c90f84706a143a31a"
     },
     "dataList[id=announcer_911407_90001_3].dlg": {
-      "pl": "Zajmuje to dłużej, niż przewidywałem. Mam nadzieję, że zdołacie zakończyć starcie w tej fazie rozkazów.",
+      "pl": "Trwało dłużej, niż sądziłem. Liczę, że w miarę możliwości skończysz w tej turze dowodzenia.",
       "kr_sha256": "b41c3754a009cb8029a211e2ffa86b4c78d01d9b13d9219d2574eb1095b64bbd",
-      "en_sha256": "cf22f9ac7e5f757646107fb4bc609638a6c11dc2d3d1789eea4816cb8673a1b2",
-      "origin": "ai"
+      "en_sha256": "cf22f9ac7e5f757646107fb4bc609638a6c11dc2d3d1789eea4816cb8673a1b2"
     },
     "dataList[id=announcer_911407_90001_4].dlg": {
-      "pl": "Nie ekscytujcie się zbytnio. W tych wynikach nie było nic wyjątkowego. Przejdźmy do następnego testu.",
+      "pl": "Wynik nie jest zdumiewający, więc nie ciesz się za bardzo. Przejdźmy do następnego eksperymentu.",
       "kr_sha256": "b52e769d999d93739781a58fbee7a6cba065abe47e0f65abc203b70f9164c718",
-      "en_sha256": "586b79d9bc131be605eb1cee6dc7c7b10c108ef1a4cdd1876a44dbce1855ad91",
-      "origin": "ai"
+      "en_sha256": "586b79d9bc131be605eb1cee6dc7c7b10c108ef1a4cdd1876a44dbce1855ad91"
     },
     "dataList[id=announcer_911407_90001_5].dlg": {
-      "pl": "O włos, ale... zaliczone to zaliczone.",
+      "pl": "Na włosku, ale… warunek spełniony. Oceniam: PASS.",
       "kr_sha256": "b2a29af180e3211b22ce950bb0048c43ddac2b87bd0f1c73c85bcbe621b5205e",
-      "en_sha256": "7958a6274f7cb2ab154f1473853f54992065f68ee2014ade814d59255f4f3415",
-      "origin": "ai"
+      "en_sha256": "7958a6274f7cb2ab154f1473853f54992065f68ee2014ade814d59255f4f3415"
     },
     "dataList[id=announcer_911407_90001_6].dlg": {
-      "pl": "Nie spełniono warunków testu. Cóż... proszę próbować dalej.",
+      "pl": "Warunku eksperymentu nie spełniono, cóż. Próbuj dalej.",
       "kr_sha256": "61d38994835bb0cf0f34fa52f4198af2eec398dac585e4d2788239312ce85d64",
-      "en_sha256": "b5dd93b91b421fc862ffeb256542fb52ef5f8b3877c1668061737054320b25a0",
-      "origin": "ai"
+      "en_sha256": "b5dd93b91b421fc862ffeb256542fb52ef5f8b3877c1668061737054320b25a0"
     },
     "dataList[id=announcer_911408_90001_1].dlg": {
-      "pl": "Tym razem warunek może być dla was nieco bardziej karkołomny. Pozbądźcie się jednostek, nim same się unicestwią.",
+      "pl": "Tym razem warunek jest nieco kłopotliwy. Zlikwiduj obiekty, zanim same się unicestwią.",
       "kr_sha256": "3e9a9fe873a650a95228db4a4a25f219ab92a25cb21549490d8f0cf432e360dc",
-      "en_sha256": "1cd9d790b5e4c4c45d0d0e2e8c86aadb2fde2242ee918dd86b316e4435e16c21",
-      "origin": "ai"
+      "en_sha256": "1cd9d790b5e4c4c45d0d0e2e8c86aadb2fde2242ee918dd86b316e4435e16c21"
     },
     "dataList[id=announcer_911408_90001_2].dlg": {
-      "pl": "Pokaźna wprawa. Może często zetknęliście się z takimi formami Peccatula w przeszłości?",
+      "pl": "Wprawnie. Często miałeś do czynienia z takimi Peccatula?",
       "kr_sha256": "a61d9e37a8a2e6e42f43a792befcb3c38eda18c606db7752dd6f33bce144f87a",
-      "en_sha256": "9091f0b51f530d10cd021d58f9da2ef4a6098f3dd40f33d1a98c6aae724d6ec1",
-      "origin": "ai"
+      "en_sha256": "9091f0b51f530d10cd021d58f9da2ef4a6098f3dd40f33d1a98c6aae724d6ec1"
     },
     "dataList[id=announcer_911408_90001_3].dlg": {
-      "pl": "Hm. Jak na wymagające warunki — całkiem niezły rezultat. Bardzo dobrze. Przejdźmy do następnego testu.",
+      "pl": "Hm, jak na trudne warunki dobry wynik. Dobrze, przejdźmy do następnego eksperymentu.",
       "kr_sha256": "9706e7010585ef45563a70174da9303ebf2f35118424bb679f9a5918132bb944",
-      "en_sha256": "95d2d1b102a4593863804dfc427ec9a0d6dd58bfb494b6ae81783cc35c4fadd2",
-      "origin": "ai"
+      "en_sha256": "95d2d1b102a4593863804dfc427ec9a0d6dd58bfb494b6ae81783cc35c4fadd2"
     },
     "dataList[id=announcer_911408_90001_4].dlg": {
-      "pl": "Wygląda, że najpierw powinniście dbać o to, by Grzesznicy nie ginęli, a dopiero potem zdążyć z Peccatula... Cóż, proszę się nie poddawać.",
+      "pl": "Zamiast martwić się samozniszczeniem Peccatula, trzeba było martwić się o Grzeszników… cóż. Na razie próbuj do końca.",
       "kr_sha256": "e16ff69f235f34d987e41b7c25f46cf5327254fd3da65386c330ac7d3d6095ec",
-      "en_sha256": "c1db60a763e4215560b8d12d48f610beb6715981d11f15b5af6b96fcdb5b3fbf",
-      "origin": "ai"
+      "en_sha256": "c1db60a763e4215560b8d12d48f610beb6715981d11f15b5af6b96fcdb5b3fbf"
     },
     "dataList[id=announcer_911408_90001_5].dlg": {
-      "pl": "Nie spełniono warunków testu. Cóż... proszę próbować dalej.",
+      "pl": "Warunku eksperymentu nie spełniono, cóż. Próbuj dalej.",
       "kr_sha256": "61d38994835bb0cf0f34fa52f4198af2eec398dac585e4d2788239312ce85d64",
-      "en_sha256": "b5dd93b91b421fc862ffeb256542fb52ef5f8b3877c1668061737054320b25a0",
-      "origin": "ai"
+      "en_sha256": "b5dd93b91b421fc862ffeb256542fb52ef5f8b3877c1668061737054320b25a0"
     },
     "dataList[id=announcer_911409_90001_1].dlg": {
-      "pl": "Tym razem zaobserwujemy wasze zdatności uniku. Proszę pokonać je bez przyjęcia choćby jednego trafienia — z wyjątkiem ataków całkowicie nieuniknionych.",
+      "pl": "Tym razem przyjrzymy się umiejętności uników. Poza sytuacjami nie do uniknięcia spróbuj ich zlikwidować bez otrzymania ciosu.",
       "kr_sha256": "d7dda433416824923117b88a0622878d2aa9961e8f9ac9bbc79c3b4f1dd23fcd",
-      "en_sha256": "05fdddd67dfc4a4f00a67c2e0bcf2e1f917033921082a33037487c40fe530d60",
-      "origin": "ai"
+      "en_sha256": "05fdddd67dfc4a4f00a67c2e0bcf2e1f917033921082a33037487c40fe530d60"
     },
     "dataList[id=announcer_911409_90001_2].dlg": {
-      "pl": "Zatem troska Kierownika o Grzeszników nie były tylko pustymi słowami... Całkiem nieźle — zgadza się to z wstępnymi raportami, jakie miałem pod ręką.",
+      "pl": "A więc dowodzenie troszczy się o Grzeszników nie tylko w słowach. To, że dane zgadzają się z raportami, jest znakomite.",
       "kr_sha256": "c246a49fe65a56db5ce572b9c43c01d0f80939249153c7be6e62e056caca8da6",
-      "en_sha256": "c121a96f39e54868646c435ee2e6b0b8d5e414b11caa6f0bfd34b8b49d50d251",
-      "origin": "ai"
+      "en_sha256": "c121a96f39e54868646c435ee2e6b0b8d5e414b11caa6f0bfd34b8b49d50d251"
     },
     "dataList[id=announcer_911409_90001_3].dlg": {
-      "pl": "Hm, błąd po stronie Grzesznika? Miejmy nadzieję, że to nie niedomaganie samego systemu rozkazów.",
+      "pl": "Hm, błąd Grzesznika? Oby nie był to brak w łańcuchu dowodzenia.",
       "kr_sha256": "1fa6d844378753a0040fcc54b5cf2e56d5dff355d036fcf799f1618066ad47f1",
-      "en_sha256": "7faf1d3df7cc2beaf88958646d1a14d4560e8d4757ac971721c6bce499a64a61",
-      "origin": "ai"
+      "en_sha256": "7faf1d3df7cc2beaf88958646d1a14d4560e8d4757ac971721c6bce499a64a61"
     },
     "dataList[id=announcer_911409_90001_4].dlg": {
-      "pl": "Dziesięć błędów z rzędu zdaje się sugerować, że <i>była</i> to porażka dowódcy, ale... hm, proszę kontynuować.",
+      "pl": "Dziesięć błędów z rzędu uważam za porażkę dowodzenia… cóż, próbuj dalej.",
       "kr_sha256": "b2363e4c15dadba5c66d6b90542d2f4f3b853b583a44be3e8cb4ac3c91acc9e6",
-      "en_sha256": "70ad61aadacafdf34901fb03bc67621a3e857359b143f92bb346d940022fa4cd",
-      "origin": "ai"
+      "en_sha256": "70ad61aadacafdf34901fb03bc67621a3e857359b143f92bb346d940022fa4cd"
     },
     "dataList[id=announcer_911410_90001_1].dlg": {
-      "pl": "Skoro to nasz ostatni test dnia, pozwolę sobie utrudnić. Sprawcie, by każdy Grzesznik pokonał własne Peccatulum Invidiae.",
+      "pl": "Skoro to ostatni, postawmy trudny warunek. Niech każdy Grzesznik zlikwiduje Peccatulum o własnej postaci.",
       "kr_sha256": "724d28a68f5c3b5fd52c58f92638cfcf039f4e9aba4c510bc7d3fedaa23cd891",
-      "en_sha256": "cd8beac86e3be0c754ba8757e7c36bcc52f3d362cfce859c1343d198c85c805c",
-      "origin": "ai"
+      "en_sha256": "cd8beac86e3be0c754ba8757e7c36bcc52f3d362cfce859c1343d198c85c805c"
     },
     "dataList[id=announcer_911410_90001_2].dlg": {
-      "pl": "Słyszałem liczne opowieści o waszym geniuszu, nim w ogóle staliście się zasobem firmy. Wygląda, że wszystkie były prawdziwe. Gratulacje.",
+      "pl": "Jeszcze zanim stałeś się aktywem firmy, słyszałem, że jesteś niezwykły. Potwierdziło się, gratuluję.",
       "kr_sha256": "b9c1c774e241dce925058be5a023cb25b3a211563c10149a8b93decb794d3e95",
-      "en_sha256": "3a6658eebe2a94c41e1a6e69b52a310b51f7cf9585bb53e647af817fbf5cf8e4",
-      "origin": "ai"
+      "en_sha256": "3a6658eebe2a94c41e1a6e69b52a310b51f7cf9585bb53e647af817fbf5cf8e4"
     },
     "dataList[id=announcer_911410_90001_3].dlg": {
-      "pl": "... Hm. Wygląda na to, że siła skuwająca artefaktu została odzwierciedlona także na Peccatulum. To całkiem interesujące.",
+      "pl": "…Hm. Wygląda na to, że działanie tych więzów przenosi się też na Peccatula. To dość interesujące.",
       "kr_sha256": "38c5950ec75f33a27fe7aa7b696cecb2276d29dabeea028b9ff7c8a34da148e8",
-      "en_sha256": "a455d583942dd3ce75a8adc0bd0cfa823d2cc00879865f1f7a5b53ee89c00c9c",
-      "origin": "ai"
+      "en_sha256": "a455d583942dd3ce75a8adc0bd0cfa823d2cc00879865f1f7a5b53ee89c00c9c"
     },
     "dataList[id=announcer_911410_90001_4].dlg": {
-      "pl": "Skoro stawiam warunki, to należy je spełni— ech, nieważne. Proszę przynajmniej dokończyć pozostałe testy, jak każę.",
+      "pl": "Jeśli podaję warunek, trzeba postępować zgodnie z… nie, nieważne. Przynajmniej resztę wykonaj zgodnie z założeniem.",
       "kr_sha256": "75b1a4c0154c6cd17b28663fbdabe5eb4d9c67a18c7fb8fdede27e49c270d2cd",
-      "en_sha256": "a3bd14f548601aa7a3bab7980feddc2306f10119b7af93f1ffdaca6f6953d45e",
-      "origin": "ai"
+      "en_sha256": "a3bd14f548601aa7a3bab7980feddc2306f10119b7af93f1ffdaca6f6953d45e"
     },
     "dataList[id=announcer_911410_90001_5].dlg": {
-      "pl": "Cóż... biorąc pod uwagę trudność testu, taki wynik da się pojąć. Ale porażka pozostaje porażką.",
+      "pl": "Cóż… było trudno, więc taki wynik da się zrozumieć. Ale eksperyment zakończył się porażką.",
       "kr_sha256": "1df880dbadfeaad1d0ccba0b17be06f1e12b7933c5141fe646f47e22da674d10",
-      "en_sha256": "29b631c4b7cb57127e2f126e361372b93475bc1d4ad401f58141c2fc2cc72b02",
-      "origin": "ai"
+      "en_sha256": "29b631c4b7cb57127e2f126e361372b93475bc1d4ad401f58141c2fc2cc72b02"
     }
   }
 }

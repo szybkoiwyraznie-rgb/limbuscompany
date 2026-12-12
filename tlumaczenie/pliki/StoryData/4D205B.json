@@ -1,0 +1,159 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "W dziewiątce zagościło więdnięcie.",
+      "kr_sha256": "48cd9a4331f6a53d51b5ca53b7eb707223baa4f2426acbd87944e7b41cf2c67d",
+      "en_sha256": "042c334f0e0c396c7823bb95bedcc4c9f5961f7c36cead3cbe7d438b0e0a85c0"
+    },
+    "dataList[id=10].content": {
+      "pl": "Mówiłeś, że moja technika nic nie jest warta! Sam to powiedziałeś, Young-ji! Pomóż! Nie chcę, żeby mnie zabrali!",
+      "kr_sha256": "84b8c45146d3dfd0402910586ea6441c52bdb2e44fee7d58b227558e1cc6f64b",
+      "en_sha256": "215fff7b08d370b08a2a5d3ded1c5843dd5534c9c9390be0487cf8e7e36b5c3a"
+    },
+    "dataList[id=11].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak by na to nie patrzeć… wyjście jest tylko jedno.",
+      "kr_sha256": "84a0a5f6f0f75f335ae34ea4f67b0093c422f37ea8fae5124ee934799ffb9166",
+      "en_sha256": "8958497fbb3ac25ab71009d8429151d21c283901e2e6db59b8db311c81c14edb"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wystarczy, że wrócę, i wszystko się skończy. Jeśli oddam szkło…",
+      "kr_sha256": "f447f8fefc25d473288efc9514ef078224ba1f1b2677aa072c49aa331369f29d",
+      "en_sha256": "f48e39325cde78c87ac379536ff65ad99c01a79e5765315a880c74c99666a31a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jeśli cię zgarną, to koniec Koła. Wiesz, co oni zrobią z techniką szkła, kiedy wpadnie im w ręce?",
+      "kr_sha256": "08881e2e47705547aa6022bf9c07b5bf0dd6c239805654b8855143cc68a5fad1",
+      "en_sha256": "df9e706410196aba5932ca4d84f636372de566158fa7be1306b2942a56393c70"
+    },
+    "dataList[id=15].content": {
+      "pl": "Choć krzyk rozpaczy krążył po izbie, nic się nie zmieniało.",
+      "kr_sha256": "9d87d91853ca6f9cf2d43c8852f3bdc7047914aa86ec1badb6877cd8ce42ae78",
+      "en_sha256": "a1ada2395a0e1b5ff75620f7709b1664ba5e84850fe9f25caa423d57e41e352d"
+    },
+    "dataList[id=16].content": {
+      "pl": "I tak byli ci, którzy upierali się, że nie oddadzą techniki…",
+      "kr_sha256": "65475a817e1316934e01bdc13c3666be770b449908ad39e68ed3328b43adcb81",
+      "en_sha256": "113c14a3ea5685d24ecd500d29724292e4d4d9c8687b91e48fd4c612b2c3e237"
+    },
+    "dataList[id=17].content": {
+      "pl": "Wiedziałem, że przyjdzie i moja kolej.",
+      "kr_sha256": "1dcd91e0e7002f2afc88f37445d1c0a238ce0970f4b690722987f61895b3a3a6",
+      "en_sha256": "34b60c9328597010a8ea36cb79a58d40c3adcc5091b4279f564ab3820e288aef"
+    },
+    "dataList[id=18].content": {
+      "pl": "I… sądzę, że już się nie zobaczymy.",
+      "kr_sha256": "544fafd98b153cdd3831c4f9d13f4e66b74a017734d53e2a281d24629734d89e",
+      "en_sha256": "a8e6244dc0ffbec3f2d28c73eea5ee08932723eb43cb13783c9c131dc3a8f548"
+    },
+    "dataList[id=19].content": {
+      "pl": "ci, którzy dali się zabrać ze spokojem…",
+      "kr_sha256": "7258d02b4d8b8cb4f834a70a7402e8de758a02eaf31b6e3b53814c3acc6995b6",
+      "en_sha256": "31b08fe4fc341e9aae5fec00b209fb972e8fa1bfa2708522c7c7797685c4b7be"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ci, którzy jak za dawnych dni badali z twarzami pełnymi czystości i zachwytu, zwinęli już swoje pąki.",
+      "kr_sha256": "a23cebe20f830d0a9db3852f1695c7b7c10efadd01969c1bd1f9042db0eef632",
+      "en_sha256": "b2c42b9c5feb02441ff37abaa529cc049abb4c2e96754485a82a3f6d2100712e"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nudzi mi się już to ciągłe ukrywanie.",
+      "kr_sha256": "9e7e5001498dc10c88f41573dc5e4d8238df8c34f9877a04cbb0ec494ad0bfac",
+      "en_sha256": "682357cd30c6dda5bb7c0c9764acbefc162da607ebc3d7bc6138bdc65935556e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Postanowiłem pójść własną drogą. Najlepiej, żebyśmy się więcej nie widzieli.",
+      "kr_sha256": "95912300f0e82d74a7aa14ad219340d6ac2219a5d9b590b989c9e655f73fdb50",
+      "en_sha256": "64eb1aad4da826de9657ebc4ef7f7cc26eb8e096e888c2fbf963c9f8e0a634bf"
+    },
+    "dataList[id=22].content": {
+      "pl": "byli i tacy, którzy odeszli o własnych siłach…",
+      "kr_sha256": "1a1712d8bf39fa5168a269208e9f68496d3773750849b60616de4c4d3760fa3c",
+      "en_sha256": "2c2fb471a6fe5c5884557412def58be6df51d5c6bd9ad2b3ee11858a7dc5171d"
+    },
+    "dataList[id=23].content": {
+      "pl": "Jest takie dziecko, podobne do morza.",
+      "kr_sha256": "ad5f879c5cf2b5cb77ea35e8a0758a4b9e088ea5fe423fd9a665b62ce3dd1a44",
+      "en_sha256": "ea3ad7339831561989b6356306beac1403bd660f7d42a7f77ab177d946615787"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nie jest jak szkło… ani jak Lustro, ale lubię to, co odbija się w falach i grzywach morza.",
+      "kr_sha256": "7bdcd1c0b678229e1bfbd7a66212826cc1c9de850f0df94638743bb4695e8236",
+      "en_sha256": "e2840d026a88cd764cbe64afa1bb12fd3b3c8ff46cedb9499f087bc3dbdece47"
+    },
+    "dataList[id=25].content": {
+      "pl": "Głębi nie sposób zmierzyć, więc pójdę za nim.",
+      "kr_sha256": "bc82ceb7bc6f334db984aa33f9cdccda4bd9367e9008fdc2d6995a3e7588989d",
+      "en_sha256": "8ef15610daff7de833ceb8b986c534337b79dd916f474a5e042e169a397b04a1"
+    },
+    "dataList[id=26].content": {
+      "pl": "byli wreszcie i tacy, którzy zostawili po sobie niezrozumiałe słowa i przepadli na zawsze.",
+      "kr_sha256": "b4995c77e6d93ab8e03ffc71750f715177b27ddd5e91ce408be6f7663f5146ff",
+      "en_sha256": "d5d696da280236ca6a97ba2b169a555283086417d26ca2dac5e313323f7ad6af"
+    },
+    "dataList[id=27].content": {
+      "pl": "Tak oto… nadchodziła zima.",
+      "kr_sha256": "5171e091eb79538b503913c7788b7e0b00d318e26b2fdff9a5b111e3d403d4aa",
+      "en_sha256": "75b05d5c1082e6e12a704e8024e19443d0f94110864d85d5251b861d88861018"
+    },
+    "dataList[id=28].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=29].content": {
+      "pl": "To było bolesne. Jakbym naprawdę stała się członkinią Koła Dziewięciu…",
+      "kr_sha256": "7d982cec157d11f2d06e7e26edf68f6e8c3d3b7d1b382623ddc5fdf501f1a32f",
+      "en_sha256": "16264c013460d1a2255a6aefa82f766db2cce21bdde1788e7a964e50be17cbe5"
+    },
+    "dataList[id=2].content": {
+      "pl": "W zamian zaczęły napływać obce dźwięki.",
+      "kr_sha256": "6a945238d424bd0a886929775c2e92994bef3c9e77d2a9ec9286f98312593892",
+      "en_sha256": "b0096a80f2f817426038877b7cf984f0bf0ded6bd4eadf31a47a071b692b3b2a"
+    },
+    "dataList[id=30].content": {
+      "pl": "Bo stapiamy się ze wspomnieniami. Nic dziwnego, że ślady przeszłości na nas wpływają.",
+      "kr_sha256": "3853b40d4f7de93b4ff86002ccd86388f1000d5712efde6d432204b19504277d",
+      "en_sha256": "fd55ce5fd2e251862781596268c75dc999d44c1f6a7ab6f1ac5c72fd7bec0c14"
+    },
+    "dataList[id=3].content": {
+      "pl": "Miarowe kroki, terkot nakręcanych mechanizmów sprawdzających tożsamość, ciężkie, niskie głosy.",
+      "kr_sha256": "e75992c599f14f89acf7a5ee91224d55eb7dbf827a05df4f2d485102b462d8f7",
+      "en_sha256": "9b3b70127dc6f08611b872db9e3d3e7b75d4f2e43ec27693dd97db60e93c5325"
+    },
+    "dataList[id=4].content": {
+      "pl": "Czemu… zdradziłeś im, gdzie jest Koło, Aneung?",
+      "kr_sha256": "5facf828861d2f36d9cd49278bd7f3b257f6dec78b2a906e1a7858254781f2b2",
+      "en_sha256": "89ea84219d2449e64389b43c4edd4e12a76b27f6767e93fa5a97ad53f32ece4c"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Każdy by tak zrobił.",
+      "kr_sha256": "cff4cc6a127c9bc94fc435681f5b6887a8f1d5040ee92a4828757d819574bcd5",
+      "en_sha256": "e51094f24ff6240e139d488c2b6b30db22c3557cc69f1adfd2242026c5228d50"
+    },
+    "dataList[id=6].content": {
+      "pl": "Powiedzieli, że jeśli nie wyjawię, skąd pochodzi technika… odeślą mnie siłą do S Corp.!",
+      "kr_sha256": "60a72874ac03b782434d04a0403b0d4113b73456318ecb89423776bee682b2ef",
+      "en_sha256": "5486e625397dbef108736ec4c2c47d842ba26167e3f7d39aa344200c02663847"
+    },
+    "dataList[id=7].content": {
+      "pl": "To trzeba było wrócić w rodzinne strony i sam sobie odgryźć język!",
+      "kr_sha256": "19973eda64150f0266e0b29f14e5a082723a94a1f16e2d65969fde97c8045011",
+      "en_sha256": "a2b2b989cb7580b0c6700edb8bdbcf066df283e63650f74be660f2ba0485768a"
+    },
+    "dataList[id=8].content": {
+      "pl": "C-czemu ci ludzie mnie zabierają?",
+      "kr_sha256": "7f8793274c9e7a8996a750c9f81ebdb892beb3de52a2b5131f1f8593554b1551",
+      "en_sha256": "72d59c952eff37f355ec7747006daaa50706a5329e5d7f465dcb510d36a988a8"
+    },
+    "dataList[id=9].content": {
+      "pl": "Od kiedy to zbrodnia, że nie oddało się techniki?",
+      "kr_sha256": "b7946d025d9cfd5b512cb92a687b166ca0a6d918137a5a53081489dadc49a261",
+      "en_sha256": "827860452eacd30e99c1c4ec07c217ee7309e9677ddde3511e2c5940bde98df8"
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nie, wypocząłem dostatecznie. Wprawdzie często wzywają mnie do pracy, lecz nie jest mi to bynajmniej niemiłe, nie frasuj się więc.",
+      "kr_sha256": "2852a8ca56712bbc1d8d3ba8c39e895bf7a91383521288656a758c08409ad6cb",
+      "en_sha256": "fef3ca294686ed2da713adec0bf9f9bd17f21521ca7b0be53f0a0cae19338083"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jeśli ktoś ma w sobie za mało prawości, rozmowa z nim nie przedstawia dla niej wartości…",
+      "kr_sha256": "d43f4e45e7c68a9e400693feaced36978d597e475ba0d0fdf261d3ff9445f929",
+      "en_sha256": "3ec299fdf0ed71fb4c27c571efae9ecd0f87dad154463484a9e8d8e15ed65b6d"
+    },
+    "dataList[id=11].content": {
+      "pl": "A pracownik w gorącej wodzie kąpany szybko opada z sił i skarży się na zmęczenie.",
+      "kr_sha256": "dd2be0b53182d6a4ab858932c1bb3b03995c906381d4dc8b7a730a5281fe9017",
+      "en_sha256": "4878548e0c6a563ebaae2fed70ecee8ac8d91d08030f708aadbe4b172d2a2b5f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Pod tym względem Yi Sang to wręcz idealny człowiek do pracy z tą Anomalią.",
+      "kr_sha256": "2fea013643ced708b9a589c6141aeb0cfa9fd3cdbeaf5dc66292f7dbf37e0708",
+      "en_sha256": "c07c825aac1053ee0677a808a9ed4dec705f46e136bc093b1c6b2ea3ae5270ec"
+    },
+    "dataList[id=13].content": {
+      "pl": "Obie te cechy ma w sam raz, a choć tłumi popędy Anomalii, nie robi tego zwykłym przymusem, tylko niepostrzeżenie panuje nad nią przez rozmowę.",
+      "kr_sha256": "17e039d3163723be416b21d84ceb274f8907145308f62cd9f5715e3cd19ea582",
+      "en_sha256": "3bb740a46cf4867fb8c7a44944cf68f7ae046cc975868bff901fa854784030cb"
+    },
+    "dataList[id=14].content": {
+      "pl": "Anomalia wydaje się dość inteligentna, by wiedzieć, że to jeden ze sposobów postępowania z nią, ale nie pozwala, by zepsuło jej to humor.",
+      "kr_sha256": "f9c593a22e3143b4c015a1767b00e0927d73966f393789f47e054e460477f5f0",
+      "en_sha256": "4904992b32a2f1dcf59dca415f5bccd1dbc8e16ae8f2b4a115ec37ea4c59a5ef"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tak czy inaczej, pracownik, którego umysł nie kruszy się i nie rozpada w rozmowie z nią, to rzadkość.",
+      "kr_sha256": "ff90a0d99a183b9ea1e945afcaf212722d8ccb58a53ced43ff9568c2f1db4a0e",
+      "en_sha256": "59f98ee2ca8fec05d3613eb8d693349da0394d323175ac67a46808ce5479b59d"
+    },
+    "dataList[id=16].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "08c98305c29c08718861a85c328e63913f352678099bafa876f8b532b3f3d0b1"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jeden, nieco głuchy dźwięk dzwonu.",
+      "kr_sha256": "fa00fb8c8577e3a3c5910e6d715b25558827fcd5060bfb9b35b5e4eee1c2390b",
+      "en_sha256": "823e22d7e68d0e485eaea06901532770739ec86adb8665474d02d27d3569f833"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ach. Patrzyłem na motyla, który przysiadł na grzbiecie twej dłoni.",
+      "kr_sha256": "0a7fa02d39c86a378a78938fbf7ed9173d4f2b82b280b290d516245aa4596036",
+      "en_sha256": "414b80d50dff6f47de75b40e756420a82d010d0bd3af944b86efd353e1c95221"
+    },
+    "dataList[id=19].content": {
+      "pl": "Zdaje się… osiadają na tobie ci, którzy nie mają dokąd wrócić. Czy tak to szło?",
+      "kr_sha256": "7aa0481efe9ef37e2900af7eb1bb109767ea3ac401b0ebb6c641176af148b417",
+      "en_sha256": "6d0a85961c7e8378a2a36de06ecd10bf5a4d27e8e6aed39ce049fc5d1e71d416"
+    },
+    "dataList[id=1].content": {
+      "pl": "Dwa radosne dźwięki dzwonu.",
+      "kr_sha256": "c4b2c4e04925d0fe62c82197a8ad56bcba54745dd9d9bc4eaccf978b2c44fcad",
+      "en_sha256": "b06c9a8db7d885f74fe34a49f378af9eec6f365dbdcc6418b394c4e8dc7c5553"
+    },
+    "dataList[id=20].content": {
+      "pl": "Zamiast dzwonu lekko poruszają się skrzydła wielkiego motyla, który zdobi głowę Anomalii.",
+      "kr_sha256": "3d86584e33bceb9c7e6cc1ed6bb100f555d87839ecd36024276e4e6f160c8f2f",
+      "en_sha256": "3483de22511b7a58510529a01b7afe8958ff40fea63eb7fa567e7abf29702efe"
+    },
+    "dataList[id=21].content": {
+      "pl": "U człowieka odpowiadałoby to pewnie skinieniu głową.",
+      "kr_sha256": "50462fd2efe0773b258293924dce3f7d9cf46235812b691d718e9298c22bfc21",
+      "en_sha256": "5ae501673a4fe60c5eef5a894a2ba7f128c51e8d98b5ce0768e05c34a50eaee8"
+    },
+    "dataList[id=22].content": {
+      "pl": "Gdy ty umrzesz… czy te motyle znów zechcą odlecieć?",
+      "kr_sha256": "ac721e6ac4ed706df81d87def0c7df83a70a638e95fc44fdd58a652cb177faa7",
+      "en_sha256": "e42ec256b40c1c0b53ee9511114c4ed185fdf0525bcf5a1444bb703acd5ae505"
+    },
+    "dataList[id=23].content": {
+      "pl": "Jak ktoś, kto usiadł, a potem znowu wstaje.",
+      "kr_sha256": "bf88cc475d15956b591616348da86f20d33af5d639968d245797231222a1f651",
+      "en_sha256": "3ddc10fc314606ed877eb0cd8c292200e99066185b7f76ae19470339be3d230f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Słowa Yi Sanga niełatwo pojąć tak od razu.",
+      "kr_sha256": "45a3027c00f92abf02d3aee70139345f86702476920a08b4de17d94d3cd1cc2c",
+      "en_sha256": "f73f3641a4b08dd81adf1d1698e472e717f2b94993b96c3ebcf2fd22f9e2b603"
+    },
+    "dataList[id=25].content": {
+      "pl": "Trudno też odgadnąć, co ma na myśli, mówiąc tak, choć wie przecież, że Anomalie nie umierają.",
+      "kr_sha256": "261b569180be50564aaa7aabd8576ae7094fa48350e8bd255d967a40e2f27c6a",
+      "en_sha256": "cf26b02ab7bae989017e4d022ef8930f1188ab02d23f9c33f17741759550a717"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jeden czysty, dźwięczny dzwon wyraźnie oznajmił, że i ta praca zakończyła się pomyślnie.",
+      "kr_sha256": "8498c47187d21be9fc812e8ff9a3760f2bf14844a0f84df2cab3b9bb93290b40",
+      "en_sha256": "e55aa1a3a926413ed5f5fdbc70319c7acdc0dc08eb120633a475d81ed85dd366"
+    },
+    "dataList[id=28].content": {
+      "pl": "Najwidoczniej te słowa bardzo przypadły jej do gustu. Chyba.",
+      "kr_sha256": "8e9d4a5c5866a941da30fd94692a6973e2ce93f76bca0d32fcc2a3098c777b08",
+      "en_sha256": "c7a8cf8f012af078acdf6538a909448fe83f1e0e05c2019547722a5aa39a2235"
+    },
+    "dataList[id=29].content": {
+      "pl": "Hm. Zatem będę się zbierał. Bywaj. Do następnego razu.",
+      "kr_sha256": "612c5e6115142c8a6d14294d8eb871ddb132e7eb1e690657f5fe12d8ed4f03c9",
+      "en_sha256": "435f364bac6d1fe2cd076ea03f73d16645009b71e6fd726a8017f17f7050b84e"
+    },
+    "dataList[id=2].content": {
+      "pl": "W izolatce z pewnością rozbrzmiewają tylko głos Yi Sanga i dzwon.",
+      "kr_sha256": "8e6aff9b444b4910fe0c335f88a5bf1ba991519da6b3ce759c955ebac2b0d581",
+      "en_sha256": "7dc665a262a0877c3588495064cb19c83d7445313b5aa1ec113245a0509cfcdf"
+    },
+    "dataList[id=30].content": {
+      "pl": "Pożegnawszy się krótko, Yi Sang wyszedł z izolatki.",
+      "kr_sha256": "47f6581e4a72ee146d2a1e5694d2f353d03b43c3951150cdc1e218f9a2cc5501",
+      "en_sha256": "d06eb75d870b523377d7ab37e599416c38315f2d6e88af9fc2b19f0e692dff07"
+    },
+    "dataList[id=31].content": {
+      "pl": "Chwila wytchnienia, pomyślał, a tuż obok niego…",
+      "kr_sha256": "8aab17157657a10524a9bcc90f514072bb2a0bd4a388ec6450dddbc9ca4fbc99",
+      "en_sha256": "de8ffcbcd28f7208dee8af09c9e05708cf32273bc89725cde9d5d46da0f668a1"
+    },
+    "dataList[id=32].content": {
+      "pl": "Wciąż nie możesz się otrząsnąć?",
+      "kr_sha256": "39d9c73b12e4c615d83d0974b0ff8fca6287f6979942e3032c5e02796d33997a",
+      "en_sha256": "f54aa7bf4272bd7fc6cddab8568e2d732501ca729289d1d580be6083761ecc56"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Szefowo Ryōshū.",
+      "kr_sha256": "11964327014dbc8478f29167fd123fcd8fe05b2960010436bc8ef1bd974fdc4b",
+      "en_sha256": "0305e2d8827db58f9c530c3cd3f88c23b872593e27e8cb999dd379da3525200c"
+    },
+    "dataList[id=34].content": {
+      "pl": "…stała szefowa Zespołu Bezpieczeństwa z papierosem w ustach i przyglądała mu się nieruchomo.",
+      "kr_sha256": "ed1fd23ae8d0dfcb6b78f676f063a62e89d704413a7258f4a94eef43b766e7e4",
+      "en_sha256": "5d8d11b981acbdd34c9112b6c97768374c032f4d85f072f1e961dd7bf9b7d437"
+    },
+    "dataList[id=35].content": {
+      "pl": "Traktowanie Anomalii jak osób przynosi same kłopoty.",
+      "kr_sha256": "d9d015651e82e7020ee95add00724529db5824e92aa62ca77aeefb7a0df7fd8b",
+      "en_sha256": "17710220035808fd463801029cdff601c279a3e02be4219f6fc7c16d1cf7aaf6"
+    },
+    "dataList[id=36].content": {
+      "pl": "Mówiłam: N.K.P.",
+      "kr_sha256": "a06540991b62f7d1b9afbb2f3b73b401b3793c6df5f827dfdf5730cd41eab9e4",
+      "en_sha256": "3bc1b6bfd00e0e23241da4de9285942f394790850af92a1fb216dbfa6708d94b"
+    },
+    "dataList[id=37].content": {
+      "pl": "…Daję jej jedynie poczuć, że ją tak traktuję. Jak wiesz, ta Anomalia…",
+      "kr_sha256": "c9accc719d8ef7a399514f4e1f3d4743242114db642f0cf09b767758647edecc",
+      "en_sha256": "c97ef0fa6a237eb9b8b77e9ddf12986dfff454aae2f75fe5430154a48e51dc94"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ukryj chociaż te kąciki ust… Tsk, nie czas na to.",
+      "kr_sha256": "ab5d177092d683d2a063cc973fc7a42710c0f736f48a09034af440aadc523f18",
+      "en_sha256": "5a8ae426214ada1d3eb27407e2d7599228ab081f2f2f8df17ee283e6b30ceb18"
+    },
+    "dataList[id=39].content": {
+      "pl": "[Uwaga, pojawiła się Próba Fioletowego Świtu. Uruchomiono Trumpet 1. stopnia. Personel ds. tłumienia ze wszystkich działów…]",
+      "kr_sha256": "0f3c6b3fe34e5d6cc4b0759a64459d765302979fe634a21ebad721cf23aaf0c9",
+      "en_sha256": "fdc93cee4473b8b2bacdc798029195cf66c339349353325aa544ea092ee29f7d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Przepracowanie… Tak czuje się ten, kto na co dzień ma niewiele pracy. Żyję tak już dość długo, więc nie ma w tym nic złego.",
+      "kr_sha256": "cf09dbf67bdc5c37177f8c876e12342cebffefbe9e2462719555ba3829f61c3c",
+      "en_sha256": "12ee7f8b8eef6169f81ea0e029c574ebfacb165531a99231d82c6bdba0437e8b"
+    },
+    "dataList[id=40].content": {
+      "pl": "Oto Próba.",
+      "kr_sha256": "05fd9a920ec929a1d80083e73745e19402a5557f39822c731e655db4c9f7a779",
+      "en_sha256": "0a0cd9a69533e1f90e3f5ab73cc516f5edc816eafdfe8d5928644e46b3137ccc"
+    },
+    "dataList[id=41].content": {
+      "pl": "Tak. Idziesz ze mną.",
+      "kr_sha256": "ef010057e3c00644ec63f068fe4436b748250b5c7c43a4fb3c687c3ebe63ab25",
+      "en_sha256": "dc8c578ee0c6325da80f9a0b69627eadfe0953ceefe29d8dc9ab65e168ef904d"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Nie, zda się, że nie będzie takiej potrzeby.",
+      "kr_sha256": "8304390266a3b0f6aa6572a6b293853e6328c73719d15601790f5d120beebb4f",
+      "en_sha256": "e28e46ec865c6c74fe4a76fc2bf21a7431f7fd8acc90f7b9f21a7057c6926ae6"
+    },
+    "dataList[id=43].content": {
+      "pl": "Yi Sang poprawił w dłoniach pistolety, w których kryją się motyle, i stanął plecami do szefowej.",
+      "kr_sha256": "aef3a0dcaf4fbe9d472e566706a56ec024ba50c7f4387b4b1c8abf1b831074bb",
+      "en_sha256": "d852230bd31171c28b9b487efcd5c92d0139fbb1b64647d5865df5966cb91abc"
+    },
+    "dataList[id=44].content": {
+      "pl": "Tsk. Plany ciągle się sypią.",
+      "kr_sha256": "f5cdb86a64508aeb0662a5c6f70270ac75275f5178cb4961837986e5dde07f37",
+      "en_sha256": "2e737a62f1ef2232636aeed63240993dcfe3fe86f156101316c4b6ae8addfc6e"
+    },
+    "dataList[id=45].content": {
+      "pl": "Czyż w tej firmie cokolwiek kiedykolwiek szło po myśli?",
+      "kr_sha256": "588652e3ee7e4555e97fea3441e2af108784b5f4fce2d9e657aa4a2073136177",
+      "en_sha256": "2e45977d51f7f323314d0bc8e42e088d8ee8e9ab1f557bfb634f6d3cb2afe99c"
+    },
+    "dataList[id=46].content": {
+      "pl": "…Ty powstrzymasz je tutaj.",
+      "kr_sha256": "6153ae8dbc73204bf7eb49d6d6e18cae2dc750f9ec49d831e70b0f0932339dd9",
+      "en_sha256": "5aa45a0d0f3729ba1b4d719dc120490b27547500773141654cf209c2bf92c18f"
+    },
+    "dataList[id=47].content": {
+      "pl": "Jeśli wszystkie izolatki w tym dziale wylecą w powietrze, to nawet jak przeżyjesz, sama cię zabiję. Zrozumiano?",
+      "kr_sha256": "0c5044290c9c18b236a14d38cc3abad6d715751aa525deef30623fcaa4c48025",
+      "en_sha256": "1af628bae2bddbfb8ca96505258e3d7ac5b297f6e1ae312901431386e767c681"
+    },
+    "dataList[id=48].content": {
+      "pl": "Takiej śmierci wolałbym uniknąć…",
+      "kr_sha256": "76f340ab52c0cb67da78a73cd661ae6c62eaa10e77e95c9aff55c68f6f6c1981",
+      "en_sha256": "cfe68003ec9c41a1415c812f89c2beedbf04dbcc1ca5f9f890da5e7bd2a10217"
+    },
+    "dataList[id=49].content": {
+      "pl": "Yi Sang z miną pełną niesmaku wystrzeliwuje pociski z motyli.",
+      "kr_sha256": "abf845617b363c28c3e1a2e4a1ea771cefa367594714dadafa9f3fb18c979e69",
+      "en_sha256": "e110288b9cea0e24f9a02fecf763270fcb429bc93546772767c76364b23f9689"
+    },
+    "dataList[id=4].content": {
+      "pl": "A jednak Yi Sang odpowiada tak, jakby naprawdę coś słyszał.",
+      "kr_sha256": "4a88870b68ec708c62da007ea5ce5530cf237e3258d17f304cc44569ccadff49",
+      "en_sha256": "370d0e9f42bf2df5669b10080a72757c5843cbfa77e1514f13e8453dbb96e2c8"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nabrał już takiego doświadczenia, że potrafi atakować, nie przerywając rozmowy.",
+      "kr_sha256": "456c9fc3d076df4d9013ae648262094b878aa7368df610e842ebbff7f8ce1bf2",
+      "en_sha256": "23c49109814136cf210ab2fb45eb399dbad420775af437facf6fa14157a78de2"
+    },
+    "dataList[id=51].content": {
+      "pl": "Czy pani szefowa nie pomoże?",
+      "kr_sha256": "c7d0a6ef0fbee44e7c4cdfd7d3f80545bf06b9b5d70dd0fedb9e68cc95c1e499",
+      "en_sha256": "93d20d59d8a7fefe3185ef076b5fbdc8c04ffe2147df850c2632a7da90d06c10"
+    },
+    "dataList[id=52].content": {
+      "pl": "Idę do Zespołu Informacji po ‘pociski’, które podobno przenieśli ze Środkowej Warstwy.",
+      "kr_sha256": "3116e43a9df0d177449b249909f5d3eb818ba1a2edf32974459a1e1cc55cbae3",
+      "en_sha256": "7c7f996fa0ca380d4ed108a1ad335483c203a0a573c6330d9bd74ac391758bc5"
+    },
+    "dataList[id=53].content": {
+      "pl": "Pociski… Rozumiem. Te, które Kierownik i Sephirot wystrzeliwują, by zadbać o nasze bezpieczeństwo.",
+      "kr_sha256": "721d88f8909b764c0e3fde2aff525431df3d6bd2904427928a3ad26a17f1b09e",
+      "en_sha256": "4d9d8e277bbead7338892d781c20f2aa86707f8487a560fb5038ac9287249af5"
+    },
+    "dataList[id=54].content": {
+      "pl": "Phi. Piękniejsze byłyby pociski, od których po prostu pęka ten, kogo nie lubię.",
+      "kr_sha256": "546c48bb001af44e822fedd737d82f3f8e35a50a48832d04f6351586b7f2190e",
+      "en_sha256": "3e3175af583584f161d5fce073512702e1cfaaa61f759c577097fd4c411400a1"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ale przydatnych trzeba zostawić przy życiu.",
+      "kr_sha256": "6981ec233e037b3461b9178decfa57736cbae594b2cfe1173fbd94292df3cc4a",
+      "en_sha256": "5df477c6d65989aa871bed31ca97f54cab0dd5f1911958e2dad07d5c8eff1947"
+    },
+    "dataList[id=56].content": {
+      "pl": "Szefowa Zespołu Kontroli kazała podwładnym przenieść zapasy ze Środkowej Warstwy na górę. Niby w celach szkolenia informacyjnego.",
+      "kr_sha256": "0ff5a389b7b25701abf83c88c685cd1e192714aee9c9c9d0f5081ffbb596c87f",
+      "en_sha256": "f8a1ae269865b10e411cc43aad8e42aab3c746cbbc3b5bc63f316931c9a99f0a"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ach, mówi pani o szefowej Faust?",
+      "kr_sha256": "2528d933b1520bb477b15fd8eb0994498a71f765311066788b303ee108fa462d",
+      "en_sha256": "18e1eb0dfbff7eabe98aa2ec381bd5da29633f0b11e85bdf8954ae0daf93df24"
+    },
+    "dataList[id=58].content": {
+      "pl": "W takim razie… to nie cel, a pretekst.",
+      "kr_sha256": "e878695618e1d9a7c018641801d475bc265d9f8b84f45eac8b813487a6167486",
+      "en_sha256": "3f260a985a17873f06dfb2a94cbbbd5d863965386c8c95c32a02217f7eebaf29"
+    },
+    "dataList[id=59].content": {
+      "pl": "Przy Próbie Świtu nikt by się tak nie przygotowywał… Niechybnie zanosi się na zdarzenie spoza wszelkich norm.",
+      "kr_sha256": "7aa28d6a65a17eb762efa5271da0e0c7d33eb296c3a466d69d75e0aab10b7af4",
+      "en_sha256": "fbe64038b60c901d0e113b8d1f213ed455fca8e90df00d24c1764f6682ec5a30"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zapewne ta Anomalia z głową podobną do motyla potrafi wtłaczać słowa wprost do głowy pracownika.",
+      "kr_sha256": "e130860fd578cc8d1ac77138fce625f96e8591536b74b7555779ff1720467757",
+      "en_sha256": "91b49eedaf89337107491b9d9f2ecc9f25fbd3b00215f8486e44344de96ca59b"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ciebie szkoda by było na pocisk rozrywający. Do czegoś się nadajesz.",
+      "kr_sha256": "e212681e4eb50c568f74052504da559acf8b620addcc6523e040bba4959d3adb",
+      "en_sha256": "90ab595f537b96a814bc8e8ddfff6ef942f4ccf42d655fe1e3c3840eb42394f7"
+    },
+    "dataList[id=61].content": {
+      "pl": "Sephirah, która nadzoruje jej dział, to ktoś, komu charakter nie wykrzywia się jedynie wtedy, gdy sama zawsze błyszczy…",
+      "kr_sha256": "80a6010a7e43208ecdb5a2943a596ec95632ee007e9129551abf2d3f4737eab8",
+      "en_sha256": "1dbfb6c35edf762106595b11164af4955e7f2111642dc90928a24ab518bffbaa"
+    },
+    "dataList[id=62].content": {
+      "pl": "Halo, halo! Słyszycie mnie? Górna Warstwa! Tu Malkuth! Dzisiejszą Próbą kieruję osobiście, wszyscy wykonujcie moje polecenia!",
+      "kr_sha256": "b6107568bef1126326965877332132d60620cb3727e0de0930141152ca15fe16",
+      "en_sha256": "4fd8422e400900d4669b6aeab57eb241a702c8751cbb393da2c87c9d0b184c9e"
+    },
+    "dataList[id=63].content": {
+      "pl": "Plany układa drobiazgowe, ale brakuje jej paru śrubek, więc tamta szefowa na pewno przewidziała sytuację awaryjną.",
+      "kr_sha256": "4046358855464c48c4f1d2b24cc9aa217af99f18f47218c7203282242be92a69",
+      "en_sha256": "8e2d19932818aa5329cadeaacfef5c454c799992f5e5b245907080efffab5742"
+    },
+    "dataList[id=64].content": {
+      "pl": "Cóż, im misterniejsza konstrukcja, tym pewniej znajdzie się w niej dziura czy dwie, których nikt nie dostrzeże.",
+      "kr_sha256": "42039214034d3079c41790cd637040e68ed0c38e0bc589871edda5a193d419f2",
+      "en_sha256": "3326e60a65dfdd5d25b8976264eae7e8bd4d2fe2c6962fc294682e19e05bc7b0"
+    },
+    "dataList[id=65].content": {
+      "pl": "Zespół Szkoleniowy, Zespół Informacji, Zespół Bezpieczeństwa! Was też to dotyczy! Jasne? Wierzę, że wszyscy świetnie sobie poradzicie!",
+      "kr_sha256": "6b721e6dbcb3e8603dfbee1ec34bd3c7e9bac69f55e0073c97cc811a7c4bdda2",
+      "en_sha256": "a79c332ca69f61231af7048638c302d2c761a0961d56902d32e54418a9bef0cb"
+    },
+    "dataList[id=66].content": {
+      "pl": "Phi, kto sobie nie radzi, tego nawet za pracownika nie uważa, więc w sumie ma rację.",
+      "kr_sha256": "416d515c519c147b5bac2da20b57fc17329fc3035e290a24e397398386ea9b30",
+      "en_sha256": "e0dd71a06a909877018dca8cfb5f97ed075952d5b7075e87a550ce3beae3c6a1"
+    },
+    "dataList[id=67].content": {
+      "pl": "Z tymi słowami szefowa zwinnie obróciła się na pięcie i zniknęła po drugiej stronie korytarza.",
+      "kr_sha256": "6b615296ea57421c70660b7c2ec9cb1add67467346120a9f8d09fb1835f7e5bd",
+      "en_sha256": "b9f9421933eb304b449669c4b1b8da2e06d562ee3d5b5fa4fd4e7568e66f9625"
+    },
+    "dataList[id=68].content": {
+      "pl": "Haa…",
+      "kr_sha256": "33d4c4b997d92b28e5bafa94d16aa51cc08d4e0028b5e39753d1d3cf11a2b6a0",
+      "en_sha256": "cbfccd52d8c040fd2d38ed55a6c0db7723fe60368c70e55c5dbf6ede13774808"
+    },
+    "dataList[id=69].content": {
+      "pl": "Teraz, zostawszy sam, Yi Sang kieruje lufy na fioletowe stwory.",
+      "kr_sha256": "56dede349fa5c6936e26d10dcd131af8165a649fe3d3ebe2f7b751f4440a0195",
+      "en_sha256": "3e3dc0df9e65e38c4262a021c5e90bcd9694ac9eebc43fecaca460206476e354"
+    },
+    "dataList[id=6].content": {
+      "pl": "Przeciwnie, rozmowa z tobą często sprawia mi radość, zda się bowiem, że poszerza moje horyzonty.",
+      "kr_sha256": "c30ab24764ba315f2f9efd1cd7bdbc1fc0f73492d40cb01eed00f387eb8e4ebb",
+      "en_sha256": "83bb561118fd28bfc7221b938f5972af7585c71fbe6feb9dcee47d8b046a1fbe"
+    },
+    "dataList[id=70].content": {
+      "pl": "Owoce Zrozumienia… czyż i wy nie macie dokąd pójść?",
+      "kr_sha256": "f94dbbf9e5425d56c231c073c7b43d0bc3898c8de425281b8d3424ef1b17c667",
+      "en_sha256": "c3824abc2f3f7d80e2a280399659f710026523187d722954daba92ba66c4a06f"
+    },
+    "dataList[id=71].content": {
+      "pl": "Strzelając motylami, które także nie mają dokąd odlecieć, Yi Sang robi po prostu to, co do niego należy.",
+      "kr_sha256": "c92220b02de2da20ca04bb6d558ae7dcc7435010a461ec1c6c21aa45c862fd15",
+      "en_sha256": "a13abb67784a79007183726ed155c00f1949b590daf593ab0f82fe872116ac99"
+    },
+    "dataList[id=72].content": {
+      "pl": "Opłakuję was… rozkwitnijcie więc same i stańcie się dla siebie nawzajem przystanią.",
+      "kr_sha256": "918b346c75c6bba810ea3a9aa9d659f22355b0ec66cac7789d60d9b1101871aa",
+      "en_sha256": "8724cde69ac6b33f59c6ddd684341a6d3bf332bfa94587ecaa34ee940cc0a991"
+    },
+    "dataList[id=73].content": {
+      "pl": "W milczeniu i z powagą.",
+      "kr_sha256": "9cd7ea126d1acf1a8a024adba05cc32115c41c68d27bc8aacbc9790ecb19f4f3",
+      "en_sha256": "110c099fd39a77d6433ad99e7a417802ba3c7e4ad7c89b6588f50083894a7a50"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Anomalia, z którą rozmawia Yi Sang, należy do tych na swój sposób kłopotliwych.",
+      "kr_sha256": "c4d89170855b11f2e57a9dbf6fcfcfd527e4f893d71a0e538a886ca2efbfd497",
+      "en_sha256": "70c70e29f8f8de418bcff51a49335e604e40dc93257c8f1eef9dcb004abdbc5c"
+    },
+    "dataList[id=8].content": {
+      "pl": "T-01-68, Pogrzeb Martwych Motyli.",
+      "kr_sha256": "46da8d93ab0fa5584ad06a0af0c9f19f9926b408c7716f8d65983ae1feb8108d",
+      "en_sha256": "43969c832f61690c55849bdfc1aebbfa05e4bb70439ec0df5c5937015ab143e4"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ta Anomalia sama wybiera pracownika, który ma się nią zajmować.",
+      "kr_sha256": "72dfc66071913591149940dfb3b63f56f1122c7a4d4c5cb547a7e8271ff257a2",
+      "en_sha256": "d46d2931aff2ddd7729ff35f923f001fda05a6785f750e2c600a8a75fa5156cc"
+    }
+  }
+}

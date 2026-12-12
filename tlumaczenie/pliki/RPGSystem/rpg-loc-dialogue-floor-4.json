@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[key=D40210].texts[#1].text": {
-      "pl": "Podoba ci się? Rocinante na pewno będzie szczęśliwy znaleźć tu tak wielu przyjaciół.",
+      "pl": "Podoba ci się? Rosynant na pewno będzie szczęśliwy znaleźć tu tak wielu przyjaciół.",
       "kr_sha256": "a599d11375732dc72450a52b670ceb3db933ba8a63034d785df6a12fc83d9f61",
       "en_sha256": "c91bd0c93fc4d50c655edf40c8e5b3d8702d3a5bd1e3f3d0d3e41e974cd1ac3a",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[key=D40210].texts[#2].text": {
-      "pl": "Niestety! Nie pielęgnuj strachu, najdroższy Rocinante... Bo nie jestem tak marnym stajennym, by porzucić wiernego rumaka takiego jak ty dla pierwszego nowego wierzchowca, który schwyta moje oko.",
+      "pl": "Niestety! Nie pielęgnuj strachu, najdroższy Rosynant... Bo nie jestem tak marnym stajennym, by porzucić wiernego rumaka takiego jak ty dla pierwszego nowego wierzchowca, który schwyta moje oko.",
       "kr_sha256": "cc49cf17b9f859171d59e4be4b84872ad865011a5ab99b63a1e72c838a3b34c0",
       "en_sha256": "9205c18f8313dec192a99d009438d93dd6693a21ffa4a3de4f22824c41c25fbc",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[key=D40211].texts[#0].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -235,7 +235,7 @@
       "origin": "ai"
     },
     "dataList[key=D40211].texts[#1].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[key=D40212].texts[#0].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[key=D40212].texts[#1].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[key=D40212].texts[#2].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[key=D40212].texts[#3].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#0].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#10].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#14].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#15].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#17].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#18].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#19].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#21].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#22].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -475,7 +475,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#23].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#24].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -499,7 +499,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#25].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#26].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#27].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -547,7 +547,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#29].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#2].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -571,7 +571,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#30].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#31].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#32].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#33].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -631,7 +631,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#35].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -661,7 +661,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#3].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#4].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#6].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -709,7 +709,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#7].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[key=D40213].texts[#8].speaker": {
-      "pl": "Four-legs",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"
@@ -1045,7 +1045,7 @@
       "origin": "ai"
     },
     "dataList[key=D40230].texts[#0].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1057,7 +1057,7 @@
       "origin": "ai"
     },
     "dataList[key=D40230].texts[#1].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1069,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[key=D40230].texts[#2].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1093,7 +1093,7 @@
       "origin": "ai"
     },
     "dataList[key=D40230].texts[#4].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[key=D40230].texts[#5].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#0].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1153,7 +1153,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#10].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#11].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1177,7 +1177,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#12].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1189,7 +1189,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#13].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1201,7 +1201,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#14].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1249,7 +1249,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#18].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1261,7 +1261,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#19].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1273,7 +1273,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#1].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1309,7 +1309,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#22].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1321,7 +1321,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#23].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1333,7 +1333,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#24].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1345,7 +1345,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#25].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1369,7 +1369,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#27].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1381,7 +1381,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#28].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1405,7 +1405,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#2].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1417,7 +1417,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#30].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1483,7 +1483,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#6].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1495,7 +1495,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#7].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1507,7 +1507,7 @@
       "origin": "ai"
     },
     "dataList[key=D40231].texts[#8].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -1621,7 +1621,7 @@
       "origin": "ai"
     },
     "dataList[key=D40311].texts[#11].text": {
-      "pl": "Mogę skrzypieć odrobinę—ostatni klient, który mnie oglądał, niestety był szorstki rękami. Lecz nie martwcie się. Moje funkcje nie są ani odrobinę naruszone. ",
+      "pl": "Mogę skrzypieć odrobinę—ostatni klient, który mnie oglądał, niestety był szorstki rękami. Lecz nie martwcie się. Moje funkcje nie są ani odrobinę naruszone.",
       "kr_sha256": "37a6765e3fcf0dc59dba88675622f9662f2f0c1f2f50ef370b3d889a3e1d85f7",
       "en_sha256": "0533300413dbfdb539e1c86e74b153e29298e38f39b264c72ebfd2be5808996f",
       "origin": "ai"
@@ -2509,7 +2509,7 @@
       "origin": "ai"
     },
     "dataList[key=D40510].texts[#33].text": {
-      "pl": "Jeśli nie zrobicie tego, to my...\\nJeśli nie zrobicie tego, to my...",
+      "pl": "Jeśli nie zrobicie tego, to my...\nJeśli nie zrobicie tego, to my...",
       "kr_sha256": "c345b9458ef8b8a755c827847366a2be710470ca3c876224dd00707c065945c2",
       "en_sha256": "008b7220f378818fc1c88c6de53490d19edd34876b8b3e29e4ef5275fa35a6bd",
       "origin": "ai"
@@ -2737,7 +2737,7 @@
       "origin": "ai"
     },
     "dataList[key=D40611].texts[#6].text": {
-      "pl": "Zanadto wolno!\\nZanadto wolno!",
+      "pl": "Zanadto wolno!\nZanadto wolno!",
       "kr_sha256": "5dfc1d5d3473a4886f1aa22eaf15bcce92cd31af82c639c67ac8a50ce44ed0c2",
       "en_sha256": "091da5f9c58a2fd4d42a3606d295ba765063a8d7653d5dd4e450644b36ae3a19",
       "origin": "ai"
@@ -3355,7 +3355,7 @@
       "origin": "ai"
     },
     "dataList[key=D40714].texts[#1].text": {
-      "pl": "<Wow, uprzejmy Wypaczony—znaczy, Mebel po raz pierwszy.>",
+      "pl": "<Wow, uprzejmy Zniekształcony—znaczy, Mebel po raz pierwszy.>",
       "kr_sha256": "5c1dfe5bc1cddd52b2c09a39b5603f316045043845326f314a3ef8dc068e559b",
       "en_sha256": "9f54b8edecae2fd6383d8235833065a1e366bda984b12806dcb2efce17a4c258",
       "origin": "ai"
@@ -3379,7 +3379,7 @@
       "origin": "ai"
     },
     "dataList[key=D40714].texts[#3].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
       "origin": "ai"
@@ -3463,7 +3463,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#0].text": {
-      "pl": "Mnie tę!\\nTę!",
+      "pl": "Mnie tę!\nTę!",
       "kr_sha256": "51dcf6df01ee7f5cde037bae0e2abbf4bd2ee6d1a7e60a96cabed5a09f3ae32b",
       "en_sha256": "62446741a46dc8ac665760b6404d0132dac7f07ff4803d326d1636d623a74b78",
       "origin": "ai"
@@ -3487,7 +3487,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#11].text": {
-      "pl": "Co za próżniak!\\nCo za próżniak!",
+      "pl": "Co za próżniak!\nCo za próżniak!",
       "kr_sha256": "2577a976a8093bdd5369b94bee36cf8e3f9b428ea03038aedfa19d1e5a8b3420",
       "en_sha256": "ad927c3a99059f9feae3aea2dfda5473c4b6324be18a661659dee6ab5180d272",
       "origin": "ai"
@@ -3523,7 +3523,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#1].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
       "origin": "ai"
@@ -3535,7 +3535,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#2].text": {
-      "pl": "Wow!\\nWow!",
+      "pl": "Wow!\nWow!",
       "kr_sha256": "96677c6aeb1ec3aea8b737682dda120340891173e7f2189442d1c2e5b4d571e4",
       "en_sha256": "9396b170d823cac746b1edceceafa15cbd968d4ca0c2522a5127b7aa10f4aa68",
       "origin": "ai"
@@ -3547,7 +3547,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#3].text": {
-      "pl": "Dziękies!\\nDziękies!",
+      "pl": "Dziękies!\nDziękies!",
       "kr_sha256": "b02a721e4c7e936ea96979445b9cc8278c7b2939a9a16e26f44f080f93950c6c",
       "en_sha256": "b4d849c5a37aca717ee11faa4e3fe94b261928215105a0148af0b8d8db8c0a76",
       "origin": "ai"
@@ -3571,7 +3571,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#5].text": {
-      "pl": "Kupisz mnie?\\nKup mnie!",
+      "pl": "Kupisz mnie?\nKup mnie!",
       "kr_sha256": "b77a57e9db03fc207b29d26043e6cac344a21fe56dc0ebd6e697c40b94b9c0fe",
       "en_sha256": "80ef393e523762ce78a8e32a3676796e47dc75d5d360c045320ea98e52916b1f",
       "origin": "ai"
@@ -3583,7 +3583,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#6].text": {
-      "pl": "9 900 gałek ocznych! Okazja!\\nOkazja!",
+      "pl": "9 900 gałek ocznych! Okazja!\nOkazja!",
       "kr_sha256": "72ad9a9f03c0fef5af80ae0205d6faacfc817229f22ea7d0e8a20f8a7de149ac",
       "en_sha256": "6a205c1dea95504a12d177a98db3021a2d69d6941c595f2cd3f9f669d4b70f7a",
       "origin": "ai"
@@ -3607,7 +3607,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#8].text": {
-      "pl": "Jup, jup!\\nJup, jup!",
+      "pl": "Jup, jup!\nJup, jup!",
       "kr_sha256": "ec661264e0886638e6a851796d6aec5e1fbb0cefb2031e49f0616ae0564fb8ab",
       "en_sha256": "5271ff64f7b37d6ce33881124d5fbe7d0e2cc52b0f7ce2e27a1235b36caf3ae9",
       "origin": "ai"
@@ -3619,7 +3619,7 @@
       "origin": "ai"
     },
     "dataList[key=D40715].texts[#9].text": {
-      "pl": "Bo jestem super!\\nJestem super!",
+      "pl": "Bo jestem super!\nJestem super!",
       "kr_sha256": "c69c80ac0093447300b76f22bd775f2ba6c012983b0043814925a4aec105edb5",
       "en_sha256": "4d38917b363e20716646a5db2208903b8e041e2fafbb7dd3aecc6b610de903ca",
       "origin": "ai"
@@ -4099,7 +4099,7 @@
       "origin": "ai"
     },
     "dataList[key=D40811].texts[#6].text": {
-      "pl": "Chcę wszystko!\\nWszystko!",
+      "pl": "Chcę wszystko!\nWszystko!",
       "kr_sha256": "a90f312d91b698e0ebbdfd0605205b81d9eed58844e7a106238238780d28e253",
       "en_sha256": "a35a70ed39f2a2c3966406ad88406ed61cb82b05f78194227530b7d757d7d304",
       "origin": "ai"
@@ -4363,7 +4363,7 @@
       "origin": "ai"
     },
     "dataList[key=D40812].texts[#27].text": {
-      "pl": "Ooh, serce!\\nOoh, serce!",
+      "pl": "Ooh, serce!\nOoh, serce!",
       "kr_sha256": "91532386ae82033c7fcad472a5790b245a6c5a5d43ccecf81dee2f0026c195c8",
       "en_sha256": "8534fbea30a27b39ddcc87b9c91598bc11f0fd45c677981e255df37af7aacfb3",
       "origin": "ai"
@@ -4375,7 +4375,7 @@
       "origin": "ai"
     },
     "dataList[key=D40812].texts[#28].text": {
-      "pl": "Moje!\\nMoje!",
+      "pl": "Moje!\nMoje!",
       "kr_sha256": "27364f005ee5d1957e622b1a01d0824ee5f792ea7415c82891cf5e37d4d5d51f",
       "en_sha256": "0f5e6aae422ff8ff74f1c80b6143fdd1585649c7d492f75ddef65fef2a67f6d2",
       "origin": "ai"
@@ -4675,7 +4675,7 @@
       "origin": "ai"
     },
     "dataList[key=D40814].texts[#7].text": {
-      "pl": "Zostawcie brwi!\\nZostawcie brwi!",
+      "pl": "Zostawcie brwi!\nZostawcie brwi!",
       "kr_sha256": "71a75cbc39902feebc4c62d596bd3ea00deadab669e4091b800c302b769179b8",
       "en_sha256": "8c041648aac9d4f7a6784b751269a14e126fe14b6cd55d65a2be48d303b6ef27",
       "origin": "ai"
@@ -5557,7 +5557,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#10].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5581,7 +5581,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#12].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5617,7 +5617,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#15].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5629,7 +5629,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#16].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5659,7 +5659,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#19].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5671,7 +5671,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#1].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5683,7 +5683,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#2].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5695,7 +5695,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#3].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5719,7 +5719,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#5].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5755,7 +5755,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#8].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5767,7 +5767,7 @@
       "origin": "ai"
     },
     "dataList[key=D41331].texts[#9].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -5881,19 +5881,19 @@
       "origin": "ai"
     },
     "dataList[key=D41910].texts[#0].text": {
-      "pl": "To coś wywołało.\\nZaledwie sekundy po tym, jak położyłem ręce na czarnej kanapie, wyraźne szuranie Mebli zaczęło skradać się w naszą stronę z cieni.",
+      "pl": "To coś wywołało.\nZaledwie sekundy po tym, jak położyłem ręce na czarnej kanapie, wyraźne szuranie Mebli zaczęło skradać się w naszą stronę z cieni.",
       "kr_sha256": "566e75b7029a4df3e0782a60913cca0dff7e0a637151c71caef3c3436f4ee4a5",
       "en_sha256": "a9df34ac8ad90e42be8d080cb1d8d2969cbb39f9ffce5ec2527bcaecd589bbfd",
       "origin": "ai"
     },
     "dataList[key=D41912].texts[#0].text": {
-      "pl": "Chyba nie powinienem był tego dotykać...\\nSłyszę Meble skradające się na jaw i taszczące w naszą stronę skądinąd.",
+      "pl": "Chyba nie powinienem był tego dotykać...\nSłyszę Meble skradające się na jaw i taszczące w naszą stronę skądinąd.",
       "kr_sha256": "2f8edc8c40a58521b679e224bbec4c5b549f7437f5b19df32519c54b48623c41",
       "en_sha256": "119feb2e566b63fba9695fb37fa94d36ad8647eb14f2dc00e1af7bc29bd2a731",
       "origin": "ai"
     },
     "dataList[key=D41914].texts[#0].text": {
-      "pl": "Zcieram grubą warstwę kurzu, która osiadła na czarnej kanapie.\\nMebl wszystkie maści skrzypią do życia dokoła nas... i zaczynają skradać się w naszym kierunku.",
+      "pl": "Zcieram grubą warstwę kurzu, która osiadła na czarnej kanapie.\nMebl wszystkie maści skrzypią do życia dokoła nas... i zaczynają skradać się w naszym kierunku.",
       "kr_sha256": "883998c662c185ce3ee83ddcf0d0fd6d89a2a95b5e022770febd2673310c4da8",
       "en_sha256": "9717e01df5b49ac0433d0fb9b64d37b89ef84823f01894ab0324172ce4a71056",
       "origin": "ai"
@@ -5971,7 +5971,7 @@
       "origin": "ai"
     },
     "dataList[key=D41949].texts[#0].text": {
-      "pl": "To stojak na buty, przy którym Don Quixote niebezpiecznie blisko była nosiem go dźgać. Jego design jest dość podobny do Rocinante'a.",
+      "pl": "To stojak na buty, przy którym Don Quixote niebezpiecznie blisko była nosiem go dźgać. Jego design jest dość podobny do Rosynant'a.",
       "kr_sha256": "7a6ab9a796750167e3f4cb67d6d666c6d1e8443f78d67aded8743cf2bcdff6ad",
       "en_sha256": "87b5a1b64d5e956a759fc639644dbadb4f7739075f39a8400d7d68ef67d5d166",
       "origin": "ai"
@@ -6283,7 +6283,7 @@
       "origin": "ai"
     },
     "dataList[key=D4960].texts[#0].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -6295,7 +6295,7 @@
       "origin": "ai"
     },
     "dataList[key=D4961].texts[#0].speaker": {
-      "pl": "One-leg",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
@@ -6457,7 +6457,7 @@
       "origin": "ai"
     },
     "dataList[key=D4974].texts[#0].text": {
-      "pl": "Auć!\\nAuć!",
+      "pl": "Auć!\nAuć!",
       "kr_sha256": "366259af8bacff91e318ae4e018431f04f2d95c4589ff027b7b36be7dd4e6ee6",
       "en_sha256": "682579818cad45292c159d65e1a7adb0fa3993ea79ddb69d78124f09f91af251",
       "origin": "ai"
@@ -6469,7 +6469,7 @@
       "origin": "ai"
     },
     "dataList[key=D4975].texts[#0].text": {
-      "pl": "Boli!\\nBoli!",
+      "pl": "Boli!\nBoli!",
       "kr_sha256": "74b56a0d128f4e921ad1b553ef27c32e6ed31d7d4ddda916d457f7f193a968a9",
       "en_sha256": "276b020c812ee60ac35dbe33ab9d1b2ecf468906cc484ffd6ddb9768f39c4cb5",
       "origin": "ai"

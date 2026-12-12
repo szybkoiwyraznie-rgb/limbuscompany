@@ -1,0 +1,31 @@
+# K21 — tagi Tożsamości (UnitKeyword) i odwołania do nich w tekstach AI w formach Tłumacza (E-117).
+# Kolumny: zakres (fragment KR / ^plik :: adres / @plik) / wzorzec regex / zamiana / uwaga. Tylko origin: ai; bez zmian interpunkcji i stylu.
+# Formy Tłumacza: 혈귀 = Krwiopijca (AbEvents, ActionEvents); 권속 = krewniak („Siódmy krewniak”, „Młody krewniak”, „wyższego krewniaka”);
+# 중지/약지 = Środkowy/Serdeczny Palec; 갈고리 사무소 = Biuro Hak; 지혜성 = Gwiazda Mądrości Ziemi; 신탁 대행자 = Pełnomocnik wyroczni;
+# 구 G사 = dawne G Corp.; 피쿼드호 = Pequod; E.G.O 장비 = sprzęt E.G.O.
+# Wpisy jednostkowe
+^FormationNameEtcFilter.json :: dataList[id=formation_name_filter_Etc_BLOODFIEND].content	\AKrwiożerczy\Z	Krwiopijcy	filtr składu 혈귀
+^UI_Mission_MirrorDungeon7Event.json :: dataList[id=mission_ui_condition_tags_201003035].content	Tożsamości Krwiożerczych	Tożsamości Krwiopijców	혈귀 인격
+^StoryTheaterDanteNoteDetail_9.json :: dataList[id=DanteNoteDetail_137].desc	rysy Krwiożerczej Don Quixote	rysy Don Quixote jako Krwiopijcy	혈귀
+^StoryTheaterDanteNoteDetail_9.json :: dataList[id=DanteNoteDetail_137].desc	z innymi Krwiożerczymi	z innymi Krwiopijcami	혈귀
+^StoryTheaterDanteNoteDetail_9.json :: dataList[id=DanteNoteDetail_137].desc	za dużo Krwiożerczych do	za dużo Krwiopijców do	혈귀
+^StoryTheaterDanteNoteDetail_9.json :: dataList[id=DanteNoteDetail_137].desc	Generacje Kindred różnicuje oddzielenie od First Kindred	Pokolenia krewniaków różnicuje oddzielenie od Pierwszego krewniaka	권속 (EN pozostawione)
+^StoryTheaterDanteNoteDetail_9.json :: dataList[id=DanteNoteDetail_137].desc	od First Kindred Don Quixote	od Don Quixote — Pierwszego krewniaka	제1권속
+# Tagi (UnitKeyword) — tylko nazwy
+@UnitKeyword	\AŚrodkowy\Z	Środkowy Palec	중지
+@UnitKeyword	\A<s>Środkowy</s>\Z	<s>Środkowy Palec</s>	중지 (skreślony)
+@UnitKeyword	\ASerdeczny\Z	Serdeczny Palec	약지
+@UnitKeyword	\APełnomocnik Wyroczni\Z	Pełnomocnik wyroczni	신탁 대행자 (Passives Tłumacza)
+@UnitKeyword	\AStara G Corp\.\Z	Dawne G Corp.	구 G사 (ScenarioModelCodes Tłumacza)
+@UnitKeyword	\AZałoga Pequoda\Z	Pequod	피쿼드호 (ScenarioModelCodes Tłumacza)
+@UnitKeyword	\ARynsztunek E\.G\.O\Z	Sprzęt E.G.O	E.G.O 장비 (Tłumacz: sprzęt E.G.O)
+@UnitKeyword	\APokrewny\Z	Krewniak	권속
+@UnitKeyword	\A(Pierwszy|Drugi|Trzeci) Pokrewny\Z	\1 krewniak	제N권속
+# Reguły ogólne (z odmianą)
+권속	wyższy Pokrewny	wyższy krewniak	상위 권속
+권속	\(Wyższy Pokrewny\)	(Wyższy krewniak)	상위 권속
+권속	\(Wyżsi Pokrewni\)	(Wyżsi krewniacy)	상위 권속
+권속	Wyższych Pokrewnych	Wyższych krewniaków	상위 권속 (D. l.mn.)
+혈귀	Krwiożerc(?=a|y|ę|ą|o|ów|e)	Krwiopijc	혈귀 = Krwiopijca (ta sama odmiana); przymiotnik „krwiożerczy” (살기, 흡혈 갈망) bez zmian
+지혜성	(Gwiazd[a-ząęó]*) Dihui	\1 Mądrości Ziemi	지혜성
+갈고리 사무소	(Biur[a-z]*) Haka\b	\1 Hak	갈고리 사무소

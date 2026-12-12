@@ -162,7 +162,7 @@ Te słowa Vergiliusa brzmiały zupełnie tak, jakby mówił:
 “Sam nie jesteś szczególnie godny zaufania, więc idę za tobą”… ale
 …postanowiłem nic nie mówić.
 
-### Etap 3-3 · Kod purpurowy
+### Etap 3-3 · Code Purple
 
 *Miejsce: Punkt kontrolny K Corp.*
 
@@ -264,14 +264,14 @@ zobaczyłem, jak usta dziecka rozpaczliwie wołają za odciąganym człowiekiem.
 **Dziecko:** aaato!
 **Don Quixote:** Skoro ty nie kwapisz się do czynu, jam sama to załatwię!
 **Urzędnik punktu kontrolnego:** …Ech.
-**Urzędnik punktu kontrolnego:** Kod purpurowy, kod purpurowy. Naruszenie Tabu K185 na miejscu.
-**Urzędnik punktu kontrolnego:** Wzywam wsparcie Trombocytów. Powtarzam, Trombocyty…
+**Urzędnik punktu kontrolnego:** Code Purple, Code Purple. Naruszenie Tabu K185 na miejscu.
+**Urzędnik punktu kontrolnego:** Wzywam wsparcia Thrombocyte. Powtarzam, Thrombocyte…
 Urzędnik, który zdawał się nie znać żadnych słów poza jedną formułką, zaczął w końcu wypowiadać do radiostacji groźnie brzmiące słowa,
-**Komunikat** (*K Corp.*): Komunikat. Kod purpurowy, kod purpurowy. Hala Obiegu 2, stanowisko kontrolne 14. Trombocyty, Leukocyty.
+**Komunikat** (*K Corp.*): Komunikat. Code Purple, Code Purple. Hala Obiegu 2, stanowisko kontrolne 14. Thrombocyte, Leukocyte.
 a grube stalowe drzwi zatrzaskiwały się z łoskotem, wśród niezrozumiałych komunikatów i bezlitośnie wyjących syren.
 **Heathcliff:** …Trzeba było jej rozwalić łeb, wsadzić do worka na zwłoki i tak przenieść.
 **Ishmael:** Nie sądzę, żeby to wiele zmieniło.
-**Yi Sang:** Trombo-, leuko-… Zda się, że chodzi o płytki krwi i białe krwinki.
+**Yi Sang:** Thrombo-, leuko-… Zda się, że chodzi o płytki krwi i białe krwinki.
 **Faust:** Zapewne mowa o nich. Pasuje do K Corp.
 Wszyscy odwrócili głowy tam, gdzie wskazywał palec Faust…
 a ludzie w groźnie wyglądających uniformach również patrzyli na nas.
@@ -338,7 +338,7 @@ Jak można się było spodziewać, pierwsza z trzaskiem pękła cierpliwość He
 Ryōshū wymachiwała pochwą miecza z kwaśną miną, najbardziej udręczoną, jaką u niej kiedykolwiek widziałem.
 Tniesz i tniesz, a rana zrasta się, zanim zdąży porządnie popłynąć krew. Dla Ryōshū nie mogło być gorszej walki.
 **Dante:** Nic się nie da zrobić…?
-**Faust:** HP… helapoeza to technologia, która nieustannie uzupełnia utracone komórki ciała.
+**Faust:** HP… Helapoiesis to technologia, która nieustannie uzupełnia utracone komórki ciała.
 **Faust:** Nawet jedna dawka działa bardzo długo, a oni dostają zaopatrzenie prosto z Gniazda…
 **Faust:** Można by powiedzieć, że w walce nie da się ich pokonać.
 Kiedy nawet Faust pokręciła głową,
@@ -368,7 +368,7 @@ Wśród drwiących okrzyków na środek pobojowiska wkroczył rubaszny mężczyz
 **Vergilius:** Już myślałem, że się nie zjawisz.
 **Vergilius:** Słyszałem, że zostałeś etatowcem na pensji u Skrzydła, Siegfried.
 **Siegfried** (*Fikser?*): Ha, ha, ha! Widzę, że dalej masz język jak brzytwa!
-**Siegfried:** Przygnałem co sił na kod purpurowy, a tu, jak mniemam, twoi przyjaciele!
+**Siegfried:** Przygnałem co sił na Code Purple, a tu, jak mniemam, twoi przyjaciele!
 **Vergilius:** To nie przyjaciele. Byłbym rad, gdybyś przyjął do wiadomości, że z tym zamieszaniem nie mam nic wspólnego.
 **Siegfried:** W takim razie…
 **Vergilius:** Tak. Liczę na porządną, ognistą reedukację.
@@ -440,7 +440,7 @@ Przecież to on przed chwilą posiekał ją na kawałki, ale najwyraźniej i to 
 **Siegfried:** Ha! Fikserski narybek! Czasu mam niewiele, ale autograf złożyć mogę!
 **Don Quixote:** Cz… czy to prawda? Zatem autograf… autograf… tutaj… Ehehe…
 **Gregor:** Oddychaj, Don Quixote…
-**Komunikat** (*Punkt kontrolny K Corp.*): Komunikat. Kod purpurowy odwołany. Kod purpurowy odwołany. Wszystkie kody zamknięte.
+**Komunikat** (*Punkt kontrolny K Corp.*): Komunikat. Koniec zdarzenia, Code Purple. Koniec zdarzenia, Code Purple. All code, clear.
 **Siegfried:** Ha! Robota wykonana jak należy!
 **Siegfried:** Zatem do zobaczenia, gdzieś, kiedyś! Ha, ha, ha, ha!!
 Ziemia zadrżała, a Siegfried wystrzelił w niebo i zniknął…

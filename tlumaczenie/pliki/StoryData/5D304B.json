@@ -1,0 +1,34 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Mogłaś dać im szansę! Marynarzom!",
+      "kr_sha256": "bdc8bfb6b5056e98f5848a0e3146b873d981259f1e7762d2c805adab1c14d239",
+      "en_sha256": "07a1291b9cd683aab17885b309f09bd496e388f864100001976a01f71dd9d9de"
+    },
+    "dataList[id=1].content": {
+      "pl": "Żeby chociaż wiedzieli, gdzie właściwie są…",
+      "kr_sha256": "d41fbd31f5ed6ebe7755577d260a4f6282963b665784c8eb50848858dc3d3189",
+      "en_sha256": "1437115ea042e2f9b4b8295e58427b104d3f275335ea06b8736bb84beb7a9bcb"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gdziekolwiek płynę, zawsze zostaje za mną biały, mętny ślad.",
+      "kr_sha256": "f4de734003006723252513419953fe45d944ba8b023a34cc41954d49db80eed2",
+      "en_sha256": "8004659121dc56e8de91c837146a8792d39d268ee1c562c2d226d62d1fe317d5"
+    },
+    "dataList[id=3].content": {
+      "pl": "Odebrałam marynarzom szansę? Błąd. To oni, patrząc na mój ślad, sami ustawili kurs według mnie.",
+      "kr_sha256": "88500f64b98d899e287932b08523162c63c59af08e6d745c38a806586eac428c",
+      "en_sha256": "27ee692b9aff9a0baa25799782249d74f5e5b203ccfcc0cb097925c985762141"
+    },
+    "dataList[id=4].content": {
+      "pl": "Bo inaczej nie zdołaliby tego znieść. Bo są bezgranicznie słabi! Bo w niepewnym życiu to ja, pewna jak nic innego, wytyczam im drogę!",
+      "kr_sha256": "52e8bebc485578abf7a19af914f4744fdbafb2616ec32807098b94e8cd2fa660",
+      "en_sha256": "285ca2f663fcba6b4217f547c89a0df598331a6433f3fe311a590459ef88b38a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Moi ostatni marynarze! Gdzie jesteście? Wykonać mój rozkaz! Ścigać!",
+      "kr_sha256": "373718639b1f8c86c1ea19440db5397182f1f7c9f23f4b583456e90ef2e5fda5",
+      "en_sha256": "94202ef1f89060b889b643834dc511f8bf9fce04695a521dc3ce1ef2c2278168"
+    }
+  }
+}

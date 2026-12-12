@@ -7,13 +7,12 @@
       "origin": "ai"
     },
     "dataList[id=201011].name": {
-      "pl": "Widok Oka Wrony",
+      "pl": "Z Lotu Wrony",
       "kr_sha256": "29626d3b2291abc80cfa5252d2c35ffdbc94b73e4b0d1be1a4b9d1727fb0a3c5",
-      "en_sha256": "e234a09d8e86c080c4dc2e5f9afd914a21791bdb3157288c5b9a45a0292f6da0",
-      "origin": "ai"
+      "en_sha256": "e234a09d8e86c080c4dc2e5f9afd914a21791bdb3157288c5b9a45a0292f6da0"
     },
     "dataList[id=203011].desc": {
-      "pl": "Sprzęt E.G.O wyłącznie na filmową sekwencję bojową Don Kichota",
+      "pl": "Sprzęt E.G.O wyłącznie na filmową sekwencję bojową Don Quixote",
       "kr_sha256": "43b22fc18920f54626e7dc8ff1f736eeb880a6ea9179e1aad78bd4875cf8a6fb",
       "en_sha256": "c8b61e5ca2d2c5cfbbb6087d692c403d20ca129ff8b558485f8eda82204e2940",
       "origin": "ai"
@@ -21,8 +20,7 @@
     "dataList[id=203011].name": {
       "pl": "La Sangre de Sancho",
       "kr_sha256": "a95de870d52ab519904c84158ea2d08c2f92f07c33ded67942a438566370da31",
-      "en_sha256": "3e71445c66939a1ec8606e14cb4125744def27f3238ffe8267fea0ccd20d191c",
-      "origin": "ai"
+      "en_sha256": "3e71445c66939a1ec8606e14cb4125744def27f3238ffe8267fea0ccd20d191c"
     },
     "dataList[id=205011].desc": {
       "pl": "Wyłączny Sprzęt E.G.O Meursaulta do sekwencji kinowych",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=205011].name": {
-      "pl": "Łańcuchy Innych",
+      "pl": "Cudze Łańcuchy",
       "kr_sha256": "aad0b119807cc0d93e8881eb60d65b5dd8da5fc357900ccb2e3f677afeadbac5",
-      "en_sha256": "31b13ec4a416103a382326997f0decf05ae76a8a419fa1cda99a59a8111bd6f7",
-      "origin": "ai"
+      "en_sha256": "31b13ec4a416103a382326997f0decf05ae76a8a419fa1cda99a59a8111bd6f7"
     },
     "dataList[id=206011].desc": {
       "pl": "Wyłączny Sprzęt E.G.O Hong Lu do sekwencji kinowych",
@@ -45,8 +42,7 @@
     "dataList[id=206011].name": {
       "pl": "Kraina Złudzeń",
       "kr_sha256": "f3d26bc91c2e07fe276916b598cc1985abc5dbbabb0b79641e80f8aea663597d",
-      "en_sha256": "ef039921e1804bc34024dd2a1097a06567207f3cb2c8790554175644e5b5b7a0",
-      "origin": "ai"
+      "en_sha256": "ef039921e1804bc34024dd2a1097a06567207f3cb2c8790554175644e5b5b7a0"
     },
     "dataList[id=211011].desc": {
       "pl": "Wyłączny Sprzęt E.G.O Outis ze Scenką Walki",
@@ -57,8 +53,7 @@
     "dataList[id=211011].name": {
       "pl": "To Páthos Máthos",
       "kr_sha256": "6fe1e82d46a5537c03e657a1b1b8d534b963dac85d944072d2a40b9c16c78d7d",
-      "en_sha256": "c982e79e2132288d53527ed31a4822f0a46639fefaa466fc6b23abe3a8b27d32",
-      "origin": "ai"
+      "en_sha256": "c982e79e2132288d53527ed31a4822f0a46639fefaa466fc6b23abe3a8b27d32"
     }
   }
 }

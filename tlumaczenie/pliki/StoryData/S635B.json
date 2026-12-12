@@ -1,0 +1,74 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "U… uciekajcie!",
+      "kr_sha256": "a0a0913a96d1be108df55df06393fbb3cb5702a4912ad1439bd4bc08a3cd95e6",
+      "en_sha256": "da13a1f82d5acb675546ea6040eab298985275ac7411043c9281669a5a22ee3f"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=11].content": {
+      "pl": "<A jednak…>",
+      "kr_sha256": "61f907d5de3d3892603ff6b2f9d37ae7a053fcf36ace1ebae57430c92ff60a18",
+      "en_sha256": "9cf79adedc9018d234faa7cb0fcab4c421775db755c95400fc97406419f39e38"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Musimy go przywrócić.>",
+      "kr_sha256": "b000e33bafd79c22da599ed85cbdc59826541b74cbbfa49a84ef831328d6d156",
+      "en_sha256": "fd08570ed0574029176c0a69f5c9dded02778f2ac2027f7fca22a86a3505ebb7"
+    },
+    "dataList[id=13].content": {
+      "pl": "Zegar się kręci.",
+      "kr_sha256": "091d27141411fdb556d628aeacdceeb6abe2e8a2423085a80d76cccc0f771afc",
+      "en_sha256": "e5c97b6266deee1f3f25d4f5ea6bb55b7cd77605d70f516c0ce99348ad4627f2"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zobaczyłem przed sobą Heathcliffa, który uległ Zniekształceniu.",
+      "kr_sha256": "0bba373c6c1a9dcdf9c6d5beed4f317b8f001c1b70696651600d5afd90c23be2",
+      "en_sha256": "d722ba5ba321c360878ec32766aa4b963dc8430ad8bf19619ca20ad3913d79d4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kąsa i rozszarpuje wszystko, co ma przed sobą, ale…",
+      "kr_sha256": "affe7589e7f76a3394439056c63efb9b8e4091b1618133bc67cf990ddf685ab6",
+      "en_sha256": "1ca52a47e7a8c1a866ed85e34d60703b8d3d3fcf36dc6d75896bb9d8df75794b"
+    },
+    "dataList[id=4].content": {
+      "pl": "…jego wycie jest tak żałosne, że trudno go słuchać.",
+      "kr_sha256": "26adbf0f1dbb385975ff7e289bb48e8ae086faef4423e024b95e05ccee97ae84",
+      "en_sha256": "818cf05ad0421270afaeac6b4a7a7e25d28395e515a19dd9cfc02a3541d6552b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zabija wszystkich jak leci: ludzi w kapsułach, badaczy, Dead Rabbits…",
+      "kr_sha256": "bad2d20091f6e59b90a25b195cbc440a22312888bc7462a162cd2a8e9f3f471a",
+      "en_sha256": "cc49fdbb274a60399c145fa94514e522603f24b4871d26a0b759b77fe425732c"
+    },
+    "dataList[id=6].content": {
+      "pl": "<Jeśli staniemy Heathcliffowi na drodze…>",
+      "kr_sha256": "0d912644701b55460b8785931305d23977292134d783de9ed84a0ab67b8eb5c1",
+      "en_sha256": "176a95ca196ce858841ea8d9a7f34fc1ec3b4dfbd4e8d35c53eb57e486feeb15"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tak, zaatakuje nawet nas, Kierowniku.",
+      "kr_sha256": "1918a76b24d740e02289ee275058af1fb54ad1e86c2f60153f00a93e83089766",
+      "en_sha256": "58a88a8c5d7f7e347a7a2a1115eac2a4e7cdecbec3de5668db8a55c4755ad09d"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ta walka nie będzie łatwa dla nikogo.",
+      "kr_sha256": "a7a3f5caf535e1a6e44b391beb1ceb850ad57d30d5dd76758b24229e0c045efc",
+      "en_sha256": "d433f8badda6d0bf2d32084818ae887b2d25784209ba5cb51bd277cb3ded2fbd"
+    },
+    "dataList[id=9].content": {
+      "pl": "I wszyscy wyjdą z niej głęboko zranieni.",
+      "kr_sha256": "335362893bf0f85967b4538c7e579962647e8be00d5eb0737fcf13cdd8d255d2",
+      "en_sha256": "c5b451d03769f03d510a826c6d648161442f248c8a6d435e576c67e491038524"
+    }
+  }
+}

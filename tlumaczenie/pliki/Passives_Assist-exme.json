@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=40003801].name": {
-      "pl": "Specjalna Prototypowa Proteza mk5 Limbus Company - Ramię Dokkaebi",
+      "pl": "Specjalna proteza Limbus Company, prototyp mk5 - Ręce Dokkaebi",
       "kr_sha256": "ac042e5dbef6fd14743d3c389572b78134cc7797f07f2424e5376936a0f65b41",
-      "en_sha256": "ea44521ba411e8b2cf9a6fe2462ee9c06e24ac14152f801d1f17866d59bc4193",
-      "origin": "ai"
+      "en_sha256": "ea44521ba411e8b2cf9a6fe2462ee9c06e24ac14152f801d1f17866d59bc4193"
     },
     "dataList[id=40003801].summary": {
       "pl": "Zyskuje [SupportProtect]",
@@ -25,16 +24,15 @@
       "origin": "ai"
     },
     "dataList[id=40003802].desc": {
-      "pl": "Koniec Umiejętności: zyskuje 1 [WindBlade] za każde 3 [Breath] (maks. 5, 2 razy na turę)\n\nKoniec Umiejętności ataku bazowego: przy 15+ [WindBlade] uruchamia na wrogu „Even the Balance - Lucent Rippling Flame” (1 raz na turę)\n\nPo przegranej starciu Umiejętnością obrony, przy 3+ [Agility], do końca tej Umiejętności nie może zostać Oszołomiona przez obrażenia, a po trafieniu uruchamia na wrogu „To Claim Their Bones” (2 razy na turę, poza wymuszonym Oszołomieniem)",
+      "pl": "Koniec Umiejętności: zyskuje 1 [WindBlade] za każde 3 [Breath] (maks. 5, 2 razy na turę)\n\nKoniec Umiejętności ataku bazowego: przy 15+ [WindBlade] uruchamia na wrogu „Wyrównanie szans - Lśniący falisty płomień” (1 raz na turę)\n\nPo przegranej starciu Umiejętnością obrony, przy 3+ [Agility], do końca tej Umiejętności nie może zostać Przełamana przez obrażenia, a po trafieniu uruchamia na wrogu „Zmiażdżyć kości” (2 razy na turę, poza wymuszonym Przełamaniem)",
       "kr_sha256": "d45cfda51b66ba2e377acfe46f95eb57f89cb5eb23ecdfa4da1369f33d346fce",
       "en_sha256": "2042c8fc7097b915e42364761cb12f6d8e69167afbee23a81190c763275502f8",
       "origin": "ai"
     },
     "dataList[id=40003802].name": {
-      "pl": "Przechwyt Demonognia",
+      "pl": "Rozłupujący Kręgosłupy Demoniczny Ogień",
       "kr_sha256": "b4425ef53c3e4b400844f99af4a872220e5ef19380eb333562f5906bfa2b3548",
-      "en_sha256": "d4a99a3d60bc53db8719718eb93f3422baacb8d6da1e7ab84cff1fb108c19c8f",
-      "origin": "ai"
+      "en_sha256": "d4a99a3d60bc53db8719718eb93f3422baacb8d6da1e7ab84cff1fb108c19c8f"
     },
     "dataList[id=40003802].summary": {
       "pl": "Uruchamia dodatkową Umiejętność przy spełnieniu warunków",
@@ -49,10 +47,9 @@
       "origin": "ai"
     },
     "dataList[id=40003803].name": {
-      "pl": "Swiftblade",
+      "pl": "Szybkie ostrze",
       "kr_sha256": "0c28f0c87c9e1b201421b7a5a0c72371289a0b0ccf3a4afb5bbe2e6eb0640ef5",
-      "en_sha256": "7c70c6fe464aabf0ceb3238ac04018ddade68854108f211a570536343b076646",
-      "origin": "ai"
+      "en_sha256": "7c70c6fe464aabf0ceb3238ac04018ddade68854108f211a570536343b076646"
     },
     "dataList[id=40003803].summary": {
       "pl": "Zyskuje [Agility]",
@@ -67,22 +64,20 @@
       "origin": "ai"
     },
     "dataList[id=40003804].name": {
-      "pl": "Tam, Dokąd Muszę Wrócić",
+      "pl": "Tam, dokąd muszę wrócić",
       "kr_sha256": "e6e4838cd6ceae7ec5cc13653b1a1a1878fef024165d2985687538dfa0d181a5",
-      "en_sha256": "bd4d70bb18c6663f9e55d78e8adefc64605741d4566a470719ea55855614262f",
-      "origin": "ai"
+      "en_sha256": "bd4d70bb18c6663f9e55d78e8adefc64605741d4566a470719ea55855614262f"
     },
     "dataList[id=40003901].desc": {
-      "pl": "Początek etapu: zyskuje 1 [DimensionalBagEzraA]\n\nJeżeli ta jednostka użyła aktualnej broni warsztatowej co najmniej 1 raz, w następnej turze wymienia broń warsztatową\n\nLista broni warsztatowej:\n- Allas Workshop Gloves\n- Nester Workshop Hammer\n- Screw Atelier Drill Hammer\n- Namir Workshop Gauntlets\n- YuRia Atelier Axe",
+      "pl": "Początek etapu: zyskuje 1 [DimensionalBagEzraA]\n\nJeżeli ta jednostka użyła aktualnej broni warsztatowej co najmniej 1 raz, w następnej turze wymienia broń warsztatową\n\nLista broni warsztatowej:\n- Rękawice Warsztatu Allas\n- Młot Warsztatu Nester\n- Młot Wiertniczy z Atelier Screw\n- Rękawice Bojowe Warsztatu Namir\n- Topór Warsztatu YuRia",
       "kr_sha256": "92048193b2ab623d8b2770d6665bb4cc54b7c21c3c72259860f828f009b7efba",
       "en_sha256": "f9dcc5e63c38e7584002dcaa8919ee92c516d9edad88f7c6f845eb16ae81e131",
       "origin": "ai"
     },
     "dataList[id=40003901].name": {
-      "pl": "Dimensional Bag [Ezra]",
+      "pl": "Torba wymiarowa [Ezra]",
       "kr_sha256": "2521ab011458119466e922b86670be377ab362006469fc4ccdc5c7150d3a3961",
-      "en_sha256": "bab561663ba855b8b143e57af5ca621cc530670b6e899dc0b8ce574fd9e53c16",
-      "origin": "ai"
+      "en_sha256": "bab561663ba855b8b143e57af5ca621cc530670b6e899dc0b8ce574fd9e53c16"
     },
     "dataList[id=40004001].desc": {
       "pl": "Przy pierwszym pojawieniu się w etapie zyskuje [BrandedKimSatgat]",
@@ -91,22 +86,20 @@
       "origin": "ai"
     },
     "dataList[id=40004001].name": {
-      "pl": "Fugitive",
+      "pl": "Zbieg",
       "kr_sha256": "0564865289f3804c3dae102007931f2f9fa41d86768aeae9ed98390d04bc2efa",
-      "en_sha256": "c6457a1eae0cf4c4cd272a63105d398b8753124f101f6793f75b122bec70ab00",
-      "origin": "ai"
+      "en_sha256": "c6457a1eae0cf4c4cd272a63105d398b8753124f101f6793f75b122bec70ab00"
     },
     "dataList[id=40004002].desc": {
-      "pl": "Przy 1 Licznika [Breath] zamiast tracić Licznik [Breath] traci 10 HP (ten efekt nie Oszołomuje tej jednostki, a jej HP nie spada poniżej 1)\n\nObrażenia krytyczne Umiejętności bazowych tej jednostki rosną o (procent utraconego HP / 2) (maks. 50%)",
+      "pl": "Przy 1 Licznika [Breath] zamiast tracić Licznik [Breath] traci 10 HP (ten efekt nie Przełamuje tej jednostki, a jej HP nie spada poniżej 1)\n\nObrażenia krytyczne Umiejętności bazowych tej jednostki rosną o (procent utraconego HP / 2) (maks. 50%)",
       "kr_sha256": "157f77a8081354138971a2daf0ec85c294e73c811167be439e5b5a15723d6bef",
       "en_sha256": "b7018f0c364849c837712bb4f5a1d487975e3b016a706874e4749308063417a6",
       "origin": "ai"
     },
     "dataList[id=40004002].name": {
-      "pl": "Postawa Salsu",
+      "pl": "Postawa zabójcy",
       "kr_sha256": "fb6916eb0964a8d299af770b9f493c649b82530e9dcfbb82b9b09c8bc520bd5a",
-      "en_sha256": "26471ced9b57c5f6e096f4413f65c4be7421be9beb033c372068bc03774b7905",
-      "origin": "ai"
+      "en_sha256": "26471ced9b57c5f6e096f4413f65c4be7421be9beb033c372068bc03774b7905"
     },
     "dataList[id=40004003].desc": {
       "pl": "Początek walki: jeżeli aktywowano Rezonans Pychy,\n- zyskuje (Rezonans Pychy x 2) [Breath] (maks. 8)\n- nakłada 1 [SlashResultUp] i 1 [CriticalDamageUp] na wszystkich Grzeszników i jednostki asystujące poza tą jednostką (na cele z Rodu Ostrza nakłada podwójnie)\n\nKoniec tury: zyskuje ([Breath] tej jednostki / 4) [Agility] w następnej turze (maks. 6, zaokrąglone w dół)",
@@ -115,10 +108,9 @@
       "origin": "ai"
     },
     "dataList[id=40004003].name": {
-      "pl": "Szermierka Ojczyzny",
+      "pl": "Ojczysta szermierka",
       "kr_sha256": "0a914d496c45899d80b4078945c03706ff05be2acce495940c28ce0cb0b305ca",
-      "en_sha256": "f2b8979fdb49ece56539eb4d804aca9a2ce3311ee6bad541d2246069d18446fa",
-      "origin": "ai"
+      "en_sha256": "f2b8979fdb49ece56539eb4d804aca9a2ce3311ee6bad541d2246069d18446fa"
     },
     "dataList[id=40004004].desc": {
       "pl": "Zyskując Siłę/Licznik [Breath] dzięki własnym Umiejętnościom i efektom Monet, zwiększa Siłę [Breath] o 1 i Licznik [Breath] o 1 dla Grzesznika i 2 jednostek asystujących bez [Breath] lub z najniższą Mocą [Breath] (poza tą jednostką)\n- jeżeli sojusznik należy do Rodu Ostrza, zamiast tego zwiększa Siłę [Breath] o 3 i Licznik [Breath] o 2\n\nGdy ginie Grzesznik lub jednostka asystująca z Rodu Ostrza, ta jednostka traci 10 SP",
@@ -127,22 +119,20 @@
       "origin": "ai"
     },
     "dataList[id=40004004].name": {
-      "pl": "Mentor Rodu Ostrza",
+      "pl": "Przywódca Rodu Ostrza",
       "kr_sha256": "10e90c2225ba2b9dc625b6befcb50a3b631127f8f7ad3248ad61aa6d219404b2",
-      "en_sha256": "8272cf2cda2063f8272b7a01c951b6e6b149b4d9ab4713de2f23750620f7b158",
-      "origin": "ai"
+      "en_sha256": "8272cf2cda2063f8272b7a01c951b6e6b149b4d9ab4713de2f23750620f7b158"
     },
     "dataList[id=40004005].desc": {
-      "pl": "W tej walce: gdy ta jednostka ma otrzymać obrażenia obniżające jej HP do 0, nie otrzymuje ich, a przez resztę tury jej HP nie spada poniżej 1 (1 raz na walkę)\n\nKoniec tury: przy 30+ Siły [Breath] zamraża Szybkość tej jednostki na 20 w następnej turze i wyposaża „Yield My Flesh” w skrajnie lewym slocie\n- jeżeli przez efekt Umiejętności „Yield My Flesh” jest niedostępna, ten efekt nie działa",
+      "pl": "W tej walce: gdy ta jednostka ma otrzymać obrażenia obniżające jej HP do 0, nie otrzymuje ich, a przez resztę tury jej HP nie spada poniżej 1 (1 raz na walkę)\n\nKoniec tury: przy 30+ Siły [Breath] zamraża Szybkość tej jednostki na 20 w następnej turze i wyposaża „Poświęcić ciało” w skrajnie lewym slocie\n- jeżeli przez efekt Umiejętności „Poświęcić ciało” jest niedostępna, ten efekt nie działa",
       "kr_sha256": "db560b6a03724b98dd17fc8a68456fd8cbda0998100713881e6553a2f1caf8f9",
       "en_sha256": "5dfe69f3b2df6a0044c6f8b0bb79f55cbe1b541f53c8bf81e9f1336f29bd9fee",
       "origin": "ai"
     },
     "dataList[id=40004005].name": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości",
       "kr_sha256": "9509ec09eb2b43783f11239f2ca90599d3658ab19069fb09a3ca4b93231cb723",
-      "en_sha256": "c720dfea4335cbf0876933d387d947209aeb83862fd66e0f451e965431a88374",
-      "origin": "ai"
+      "en_sha256": "c720dfea4335cbf0876933d387d947209aeb83862fd66e0f451e965431a88374"
     },
     "dataList[id=40004006].desc": {
       "pl": "Jeżeli ta jednostka ginie, walka jest przegrana",
@@ -157,10 +147,9 @@
       "origin": "ai"
     },
     "dataList[id=40004006].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     }
   }
 }

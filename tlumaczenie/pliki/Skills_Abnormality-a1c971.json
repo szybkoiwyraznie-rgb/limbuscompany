@@ -21,8 +21,7 @@
     "dataList[id=107901].levelList[level=1].name": {
       "pl": "Powalenie",
       "kr_sha256": "00a807b2e43c140a54bbb2b2721adb37f353fba1ef68295dc6f7747b30cbe858",
-      "en_sha256": "4bdad3aea28f48e9def3104dd179aa913c310f48fc9143142ba60800a27f7b67",
-      "origin": "ai"
+      "en_sha256": "4bdad3aea28f48e9def3104dd179aa913c310f48fc9143142ba60800a27f7b67"
     },
     "dataList[id=107902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=107902].levelList[level=1].name": {
-      "pl": "Zadanie Rany",
+      "pl": "Zranienie",
       "kr_sha256": "5a2a2d05e673eac3da444d400a10af92b037370829650e69cd179dfebae8de34",
-      "en_sha256": "d65e2bcd794b2834437ee7b9555151145968d2768987fa4670d399f1dab5f119",
-      "origin": "ai"
+      "en_sha256": "d65e2bcd794b2834437ee7b9555151145968d2768987fa4670d399f1dab5f119"
     },
     "dataList[id=107903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
@@ -67,10 +65,9 @@
       "origin": "ai"
     },
     "dataList[id=107903].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 4 - Sundering",
+      "pl": "Twarda Krew Don Quixote, forma 4 - Wycięcie",
       "kr_sha256": "71bd270ded170cfdccd8d485afc75c04cf86f9bbdc9fc7061c9a94ff40aaaab6",
-      "en_sha256": "cf0d541b3506ec7f62f4a73d3e217bdd940ce2edae90bda41f96ea1f08b7ae69",
-      "origin": "ai"
+      "en_sha256": "cf0d541b3506ec7f62f4a73d3e217bdd940ce2edae90bda41f96ea1f08b7ae69"
     },
     "dataList[id=107904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
@@ -97,10 +94,9 @@
       "origin": "ai"
     },
     "dataList[id=107904].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 11 - Impaling",
+      "pl": "Twarda Krew Don Quixote, forma 11 - Przebicie",
       "kr_sha256": "60e35397f2f6b529b6af0348ee75474dd6a785214f98432bb419fb37d8d39de9",
-      "en_sha256": "77f18f800c81c15b4442ff68f90b020a5b2a18b4681eed284a6d64b9d0e5317a",
-      "origin": "ai"
+      "en_sha256": "77f18f800c81c15b4442ff68f90b020a5b2a18b4681eed284a6d64b9d0e5317a"
     },
     "dataList[id=107905].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 8 [Laceration]",
@@ -121,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=107905].levelList[level=1].name": {
-      "pl": "Wariant Don Quixote: Sancho Arts 4 - Tropienie",
+      "pl": "Wariant Don Quixote: Sancho, forma 4 - Tropienie",
       "kr_sha256": "f16824fd6fba1c0ad37ad4289ee5bb6d4f69b2924fc4f2c0c088aee9582979bf",
-      "en_sha256": "3075bbf35d7fe89e616a38697db86df6dc22dd17693c754246eaa0d5dcf29c52",
-      "origin": "ai"
+      "en_sha256": "3075bbf35d7fe89e616a38697db86df6dc22dd17693c754246eaa0d5dcf29c52"
     },
     "dataList[id=107906].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
@@ -151,10 +146,9 @@
       "origin": "ai"
     },
     "dataList[id=107906].levelList[level=1].name": {
-      "pl": "Wariant Don Quixote: Sancho Arts 3 - Zasadzka",
+      "pl": "Wariant Don Quixote: Sancho, forma 3 - Zasadzka",
       "kr_sha256": "d31e085a3afd7911a17a4b4c0c1a78d406223c610f1a97e6acfd1b02f9115d5a",
-      "en_sha256": "9566ca4923c8932bc9164f1e7af3530d3e1e7d6522bbcffe2355b1e9d7874c37",
-      "origin": "ai"
+      "en_sha256": "9566ca4923c8932bc9164f1e7af3530d3e1e7d6522bbcffe2355b1e9d7874c37"
     },
     "dataList[id=107907].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -193,10 +187,9 @@
       "origin": "ai"
     },
     "dataList[id=107907].levelList[level=1].name": {
-      "pl": "Don Quixote Hardblood Arts 2 - Hardblood",
+      "pl": "Twarda Krew Don Quixote, forma 2 - Twarda Krew",
       "kr_sha256": "e099607a318c82bbd5b2c4db3c6d613a05c17f7e35791613fcb6bc1cf829988b",
-      "en_sha256": "2d14da69be48adda6bd881a060ac984a0e44ed7493f5fa72fa3b9ea2bee480d6",
-      "origin": "ai"
+      "en_sha256": "2d14da69be48adda6bd881a060ac984a0e44ed7493f5fa72fa3b9ea2bee480d6"
     },
     "dataList[id=107908].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -225,8 +218,7 @@
     "dataList[id=107908].levelList[level=1].name": {
       "pl": "La Aventura Ha Terminado",
       "kr_sha256": "1620b5eaad1880c71bc4ca67cb97f4bdb8ba718526f833ffc5374b57a1321107",
-      "en_sha256": "2ea4795adb65d37f2c9b7fbcb55b3a6f1e08f39a4bb9d275d3c73b38ca3c8352",
-      "origin": "ai"
+      "en_sha256": "2ea4795adb65d37f2c9b7fbcb55b3a6f1e08f39a4bb9d275d3c73b38ca3c8352"
     },
     "dataList[id=107909].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -247,10 +239,9 @@
       "origin": "ai"
     },
     "dataList[id=107909].levelList[level=1].name": {
-      "pl": "La Aventura Ha Terminado...",
+      "pl": "La Aventura Ha Terminado…",
       "kr_sha256": "9d1f1baffe119ccb5b46d6b5297bafe08a5c8de368fb1c08a9d5b87a145725ac",
-      "en_sha256": "8daa88898d77b8c3c4100ac7dee72a2f8666ec7366fdb658b09113e6ffbcf74c",
-      "origin": "ai"
+      "en_sha256": "8daa88898d77b8c3c4100ac7dee72a2f8666ec7366fdb658b09113e6ffbcf74c"
     },
     "dataList[id=108001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 8 [Vibration]",
@@ -271,10 +262,9 @@
       "origin": "ai"
     },
     "dataList[id=108001].levelList[level=1].name": {
-      "pl": "Kamienna Kąpiel",
+      "pl": "Deszcz głazów",
       "kr_sha256": "d73233e0b95fffea221d1b813c4201914588745434eec2b7c16953d0d076ad32",
-      "en_sha256": "cdad90a9f09a792914af4accb57bb3fbc0e6888cb3db3abe5c151a92e56fc9a3",
-      "origin": "ai"
+      "en_sha256": "cdad90a9f09a792914af4accb57bb3fbc0e6888cb3db3abe5c151a92e56fc9a3"
     },
     "dataList[id=108002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 8 [Vibration]",
@@ -295,10 +285,9 @@
       "origin": "ai"
     },
     "dataList[id=108002].levelList[level=1].name": {
-      "pl": "Zbieranie Kamieni",
+      "pl": "Zbieranie kamieni",
       "kr_sha256": "5d8cc07d69c0dd68e8616a508687be0af762a05bf9ad944f7a8a0f9c3755b34f",
-      "en_sha256": "18af03de5989106ba7f36674a87d82ec91d74992ac3aded864c3a621b0d339c2",
-      "origin": "ai"
+      "en_sha256": "18af03de5989106ba7f36674a87d82ec91d74992ac3aded864c3a621b0d339c2"
     },
     "dataList[id=108003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] uruchamia [Switch_Vibration], przekształcając je w [VibrationEcho]",
@@ -325,10 +314,9 @@
       "origin": "ai"
     },
     "dataList[id=108003].levelList[level=1].name": {
-      "pl": "Wzrastające Lenistwo",
+      "pl": "Wzbierające lenistwo",
       "kr_sha256": "057b75b39eb6c14119f13ba6c2a8027c504bbafb0c507100338fad929226112f",
-      "en_sha256": "ab88deaee33c808eb2182251cf58c56e80376555ae607d431e0411167138e691",
-      "origin": "ai"
+      "en_sha256": "ab88deaee33c808eb2182251cf58c56e80376555ae607d431e0411167138e691"
     },
     "dataList[id=108004].levelList[level=1].desc": {
       "pl": "przy otrzymaniu trafienia, dopóki pozostało HP Tarczy, nakłada 2 [Vibration] atakującemu\n[WhenUse] zyskuje 3 Ochrony.",
@@ -339,8 +327,7 @@
     "dataList[id=108004].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=108101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -361,10 +348,9 @@
       "origin": "ai"
     },
     "dataList[id=108101].levelList[level=1].name": {
-      "pl": "Zderzenie Rozkładu",
+      "pl": "Pochłaniające zderzenie",
       "kr_sha256": "cc2e5b1041f793342ec123909d69455e5e13c2aba77bc7cde981c5870e8d0935",
-      "en_sha256": "fcbbf106e9e92836b9345fd574aba47c407e9f65776609085218b6446fa58077",
-      "origin": "ai"
+      "en_sha256": "fcbbf106e9e92836b9345fd574aba47c407e9f65776609085218b6446fa58077"
     },
     "dataList[id=108102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 8 [Sinking] i 2 Licznika [Sinking]",
@@ -385,10 +371,9 @@
       "origin": "ai"
     },
     "dataList[id=108102].levelList[level=1].name": {
-      "pl": "Nawał Wody",
+      "pl": "Ulewa",
       "kr_sha256": "41539888d6bff290b13335342f6ea9a89d7f64bf9e5c779c7260073017023ebb",
-      "en_sha256": "3814901724ff0a4d478101669f4c292e173a0d96cba9068bff28ab69110e07ad",
-      "origin": "ai"
+      "en_sha256": "3814901724ff0a4d478101669f4c292e173a0d96cba9068bff28ab69110e07ad"
     },
     "dataList[id=108103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Sinking] i 4 Licznika [Sinking]",
@@ -421,10 +406,9 @@
       "origin": "ai"
     },
     "dataList[id=108103].levelList[level=1].name": {
-      "pl": "Kaskada Posępności",
+      "pl": "Lawina przygnębienia",
       "kr_sha256": "210273d0acd70c233401b09482e60d6f2f9bbc0fc3f6bb159ec176985ca54d1b",
-      "en_sha256": "e9ade5320130e3050080621db655aa73cd7d088e5e2723caad4067487a8d3a85",
-      "origin": "ai"
+      "en_sha256": "e9ade5320130e3050080621db655aa73cd7d088e5e2723caad4067487a8d3a85"
     },
     "dataList[id=108104].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] cel traci 5 SP",
@@ -435,8 +419,7 @@
     "dataList[id=108104].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=108201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Siły [Vibration]",
@@ -457,10 +440,9 @@
       "origin": "ai"
     },
     "dataList[id=108201].levelList[level=1].name": {
-      "pl": "Ucisk",
+      "pl": "Kompresja",
       "kr_sha256": "4a76bba29928e71863d7adb59e138df1a3e40dc893b4e2fab4958ea76d4cb50e",
-      "en_sha256": "278b1b2a9c84730f37f6d36630281494544a27e37168b4c6e45859667777f609",
-      "origin": "ai"
+      "en_sha256": "278b1b2a9c84730f37f6d36630281494544a27e37168b4c6e45859667777f609"
     },
     "dataList[id=108202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Siły [Vibration]",
@@ -487,10 +469,9 @@
       "origin": "ai"
     },
     "dataList[id=108202].levelList[level=1].name": {
-      "pl": "Rozbiórka",
+      "pl": "Rozkład",
       "kr_sha256": "4a407260ca0a0c5d7fc0e309c2b86f30cf8c43182f7ab70ebb703b1aae8b414a",
-      "en_sha256": "0afec4019674bd789119e2261780836e76bc68912f2bd47e1a5fb7c17c73c300",
-      "origin": "ai"
+      "en_sha256": "0afec4019674bd789119e2261780836e76bc68912f2bd47e1a5fb7c17c73c300"
     },
     "dataList[id=108203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -523,10 +504,9 @@
       "origin": "ai"
     },
     "dataList[id=108203].levelList[level=1].name": {
-      "pl": "Przeprowadzenie Analizy",
+      "pl": "Przeprowadzenie analizy",
       "kr_sha256": "2a0d4a57ce61518a50b71a8e94ed6c8b94e0655094e96f07d1366e2150ec80c5",
-      "en_sha256": "2d590da10304a2081299f8131b89edb79c163d515b56ce27b0d9b8e72c3b5e72",
-      "origin": "ai"
+      "en_sha256": "2d590da10304a2081299f8131b89edb79c163d515b56ce27b0d9b8e72c3b5e72"
     },
     "dataList[id=108204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -559,10 +539,9 @@
       "origin": "ai"
     },
     "dataList[id=108204].levelList[level=1].name": {
-      "pl": "Aktywacja Sekwencji Wymazania",
+      "pl": "Uruchomienie sekwencji anihilacji",
       "kr_sha256": "2e7900fadb563138d9927974b2e643d178e09e29b70b50604b4cde6a8bef2074",
-      "en_sha256": "aba2924edda48c2d245b8875e655ccb836921e6c779daca68645946f95d31608",
-      "origin": "ai"
+      "en_sha256": "aba2924edda48c2d245b8875e655ccb836921e6c779daca68645946f95d31608"
     },
     "dataList[id=108205].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Końcowa +1 za każde 3 Siły [Breath] jednostki (maks. 5)\n[WhenUse] zyskuje 4 Siły [Breath]\n- jeżeli jednostka ma Tarczę, zyskuje dodatkowo 2 Licznika [Breath]",
@@ -571,10 +550,9 @@
       "origin": "ai"
     },
     "dataList[id=108205].levelList[level=1].name": {
-      "pl": "Kontemplacja",
+      "pl": "Rozważanie",
       "kr_sha256": "bf7c0e55deeb605e39ac44bcdf51ffae4b58f8dfe22075d5959d2a7e514fc023",
-      "en_sha256": "e6ece9261cec57ed449d11bec6961c37c89549f28c5c147792ec8a3fee744c0f",
-      "origin": "ai"
+      "en_sha256": "e6ece9261cec57ed449d11bec6961c37c89549f28c5c147792ec8a3fee744c0f"
     },
     "dataList[id=137801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Siły [Vibration]",
@@ -595,10 +573,9 @@
       "origin": "ai"
     },
     "dataList[id=137801].levelList[level=1].name": {
-      "pl": "Ucisk",
+      "pl": "Kompresja",
       "kr_sha256": "4a76bba29928e71863d7adb59e138df1a3e40dc893b4e2fab4958ea76d4cb50e",
-      "en_sha256": "278b1b2a9c84730f37f6d36630281494544a27e37168b4c6e45859667777f609",
-      "origin": "ai"
+      "en_sha256": "278b1b2a9c84730f37f6d36630281494544a27e37168b4c6e45859667777f609"
     },
     "dataList[id=137802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Siły [Vibration]",
@@ -625,10 +602,9 @@
       "origin": "ai"
     },
     "dataList[id=137802].levelList[level=1].name": {
-      "pl": "Rozbiórka",
+      "pl": "Rozkład",
       "kr_sha256": "4a407260ca0a0c5d7fc0e309c2b86f30cf8c43182f7ab70ebb703b1aae8b414a",
-      "en_sha256": "0afec4019674bd789119e2261780836e76bc68912f2bd47e1a5fb7c17c73c300",
-      "origin": "ai"
+      "en_sha256": "0afec4019674bd789119e2261780836e76bc68912f2bd47e1a5fb7c17c73c300"
     },
     "dataList[id=137803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -661,10 +637,9 @@
       "origin": "ai"
     },
     "dataList[id=137803].levelList[level=1].name": {
-      "pl": "Przeprowadzenie Analizy",
+      "pl": "Przeprowadzenie analizy",
       "kr_sha256": "2a0d4a57ce61518a50b71a8e94ed6c8b94e0655094e96f07d1366e2150ec80c5",
-      "en_sha256": "2d590da10304a2081299f8131b89edb79c163d515b56ce27b0d9b8e72c3b5e72",
-      "origin": "ai"
+      "en_sha256": "2d590da10304a2081299f8131b89edb79c163d515b56ce27b0d9b8e72c3b5e72"
     },
     "dataList[id=137804].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -697,10 +672,9 @@
       "origin": "ai"
     },
     "dataList[id=137804].levelList[level=1].name": {
-      "pl": "Aktywacja Sekwencji Wymazania",
+      "pl": "Uruchomienie sekwencji anihilacji",
       "kr_sha256": "2e7900fadb563138d9927974b2e643d178e09e29b70b50604b4cde6a8bef2074",
-      "en_sha256": "aba2924edda48c2d245b8875e655ccb836921e6c779daca68645946f95d31608",
-      "origin": "ai"
+      "en_sha256": "aba2924edda48c2d245b8875e655ccb836921e6c779daca68645946f95d31608"
     },
     "dataList[id=137805].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -715,10 +689,9 @@
       "origin": "ai"
     },
     "dataList[id=137805].levelList[level=1].name": {
-      "pl": "Kontemplacja",
+      "pl": "Rozważanie",
       "kr_sha256": "bf7c0e55deeb605e39ac44bcdf51ffae4b58f8dfe22075d5959d2a7e514fc023",
-      "en_sha256": "e6ece9261cec57ed449d11bec6961c37c89549f28c5c147792ec8a3fee744c0f",
-      "origin": "ai"
+      "en_sha256": "e6ece9261cec57ed449d11bec6961c37c89549f28c5c147792ec8a3fee744c0f"
     }
   }
 }

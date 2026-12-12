@@ -1,0 +1,269 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ty…",
+      "kr_sha256": "21de7a50ff3ecdc378bf92b1205747e0cdea35ff7a64139bc3010ad9bde35e13",
+      "en_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037"
+    },
+    "dataList[id=10].content": {
+      "pl": "A… rozumiem. Wędrowcy…",
+      "kr_sha256": "5dbee6aebb60a5e4132377c3fdc00ed70bc8d684fa247a213f41bf711ffd3dfe",
+      "en_sha256": "78a80d2befda788eff6ec1a469585e257a6c31c12c002935b8f0e42e8edc8fcf"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ale czemu oni żądają czasu, a nie pieniędzy?",
+      "kr_sha256": "64a0f5596a9e192c951035df56709ba80ceddd5044f7a630ad92bb8921f74af8",
+      "en_sha256": "997b9ca31370d69a02c1b9e1687f24450d50075d62e0eb7d8a124d3ea1e25f2f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Czas też… można kupić i sprzedać?",
+      "kr_sha256": "d3a208b33047e15e5e4e2d0ff38f07d071ed07d68be61c37da5a1ea7675c7c04",
+      "en_sha256": "06b1d08bf0afe329d580ce3e1987f8b5e5008468af2838557c1ade040272f433"
+    },
+    "dataList[id=13].content": {
+      "pl": "Przewodnik po T Corp.… znowu… dalej nikt…?",
+      "kr_sha256": "8bc0c04102172d86b097ef8aa2c26631719045e1da4d28c519d42666a18c54e6",
+      "en_sha256": "196140babee7391b0a24f371455f26cc673376ba5ee248a0eddb533f4e819cd6"
+    },
+    "dataList[id=14].content": {
+      "pl": "Wzrok Ishmael błądzi. Jak zwykle wygląda na to, że tylko ona poczytała cokolwiek o celu naszej podróży…",
+      "kr_sha256": "ff2c0f605457d0e99707c83a2d199cb86b932a7a2218aec8f7204f11543af461",
+      "en_sha256": "ae5aeae69464b7da5d005ac4ed2a90cbace07b3cbdb65c41b12a2c4d18152b5d"
+    },
+    "dataList[id=15].content": {
+      "pl": "W T Corp.… czyli w TimeTrack Corporation…",
+      "kr_sha256": "bf31377ff3642ab1220cd9b193dce1886266694915a77ae8c25bfd4c07085046",
+      "en_sha256": "b630da3ba0e7d1386e1502d34ec958d00cdafb50e8d8e8468ffea8ca017c2499"
+    },
+    "dataList[id=16].content": {
+      "pl": "…zegarki służą za dowód tożsamości. Za ich pośrednictwem handluje się też czasem zamiast pieniędzmi. Większość robotników otrzymuje za swą pracę zapłatę w czasie.",
+      "kr_sha256": "fe504cfb40876fa82d811d85ac728ca460e3080c2e653b9f21aef98222718ce8",
+      "en_sha256": "789bfe7822e2fd8425365845fc1181e533f0ef1b538003dd641484dcfe5a9136"
+    },
+    "dataList[id=17].content": {
+      "pl": "Uff… Przez wzgląd na Yi Sanga tym razem odpuszczę.",
+      "kr_sha256": "d0e1e584f906516de1802e65f2d67d4fcf4400dfb7eb7704b51743100f3635c9",
+      "en_sha256": "982ea302cfd04b73071f82371cf94e9d56c7c198cd95b6565d84c45d81879b38"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Ale z nas wszystkich zegarek ma tylko Outis. Nic nam nie będzie?>",
+      "kr_sha256": "674a45c05744c3586071c3cbd0de24f41ec40342cb0fb5e39149728e41d89dff",
+      "en_sha256": "c3d45906566ab6bc4e4df2a019e597df09fe3109fc89b1c7ec65bb83b10c0e9a"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ach~ Chodzi o ten zatrzymany zegarek na rękę? Który nosisz dla ozdoby…",
+      "kr_sha256": "d2e26414e2c4a230562002084698624d25a78a8ba3c5a96522529cf8e74b88f2",
+      "en_sha256": "7b7b00e32d3faba4e886e4d75e99bfd1c10bf4bc42d17abdbcd451772f8e12fc"
+    },
+    "dataList[id=1].content": {
+      "pl": "Iiiiii!!!",
+      "kr_sha256": "d0c60d9f47760a295de428603c5d54295de40d694401f452e197a5cdfabd03cc",
+      "en_sha256": "7936198b2cac314059e54476a6758f6e243f036e063f8fd40e6e6bc90030d411"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Nigdy nie był ozdobą. Co za impertynencja.",
+      "kr_sha256": "e5c3912c73265bf38d9c9763ea012cd8bb0eb92b5523a088dac1f5f3470e5b29",
+      "en_sha256": "cdb404dad31e3e88a3b694aaf0acf8bc6f6d28c1a9dc974b22371eb5482b4a2e"
+    },
+    "dataList[id=21].content": {
+      "pl": "A co to było z tym porwaniem, o którym mówiłeś?",
+      "kr_sha256": "3b0f4c51ad08dec799f3cee6f6d2a154b350996cf0449e3f355fb68c3b152d5f",
+      "en_sha256": "c90c06510ca3bdcedaebc0e75f3575c4e4570d9b277905e1b3063644ff0ffe2d"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ach… Po ulicach T Corp. krążą złowrogie plotki, że ludzi porywa się na prawo i lewo.",
+      "kr_sha256": "0bd154dfca759ed02c6eb064cf829946f5b93634ef340d4f259dce166e8b1241",
+      "en_sha256": "d75410abe40c6af86165bacc8a17d540e05011b0f077c62351785c1873e40390"
+    },
+    "dataList[id=23].content": {
+      "pl": "Teraz nikt już tędy nie chodzi, a państwo szli taką gromadą, więc pomyślałem, że to może ta banda porywaczy z plotek…",
+      "kr_sha256": "03d2b0883c2f298270c021c5b7f7b882bbc63c6215ce3f5f5609a85ab0fea2fd",
+      "en_sha256": "a961dd435711231608e6cf0438cef733506b2b401d5cca05a1b115b7e38e3dba"
+    },
+    "dataList[id=24].content": {
+      "pl": "Konkretnie. Najlepiej: kto, co, gdzie, kiedy, jak i dlaczego.",
+      "kr_sha256": "76493d07fb63595fffcf1d7ce568bb18e8e6d1bffbef58881f83cc07e89867aa",
+      "en_sha256": "72560984cf7ba186c06191d8c183393fdeb472adfe72eec6a45c3c112f598603"
+    },
+    "dataList[id=25].content": {
+      "pl": "Z… zaginieni, o to chodzi.",
+      "kr_sha256": "902d419830058ad05e129ab21a47643e2b730938c7331f5e51ec4c6528e2e045",
+      "en_sha256": "f134a059322037dd195bb0897e5daa8343c47736fd30544f6181e2dab12bd0fa"
+    },
+    "dataList[id=26].content": {
+      "pl": "Podobno ostatnio ludzie znikają tu bez śladu. Teraz wystarczy, że zgęstnieje mgła, a wszyscy ze strachu siedzą zamknięci w domach.",
+      "kr_sha256": "9177ec8e1db54d8655f2820951770d4e45cc25840ef77026e893aa3baf41c104",
+      "en_sha256": "a2964051d3c056c9af4869c4c37fe6f3e57f59b18d6c893866ca296a86c97b6f"
+    },
+    "dataList[id=27].content": {
+      "pl": "O, n-na pierwszej stronie tej T-Times, co się tu akurat poniewiera, też o tym piszą. Tajemnicze porwania, szok, przerażenie, groza… Nie odnaleziono ani jednego ciała… Czytać dalej?",
+      "kr_sha256": "4916f5c3f26017858bd5991bf2acddcba1074a852759c5d5b4a231b28b30f9e5",
+      "en_sha256": "bdffa6d414afd807461b785efd41dbc7ad38c380b0536812129a496357581973"
+    },
+    "dataList[id=28].content": {
+      "pl": "Meursault, Rodion i Don Quixote z zapałem rzucili się do lektury gazety z krzykliwymi nagłówkami.",
+      "kr_sha256": "9487f71aa9a34cfdf6f05dffdef9861c99cc7a586ce7b302ec586c38c8d217da",
+      "en_sha256": "2145b05d1364db4bcfa970084d525d77c9fd9671ec9b0e86f762c66ff1a25328"
+    },
+    "dataList[id=29].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "08c98305c29c08718861a85c328e63913f352678099bafa876f8b532b3f3d0b1"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zamknij się… Przez to twoje durne wrzeszczenie wszystko się ciągle sypie.",
+      "kr_sha256": "c6c5ca90a94fd96ba9b06b60c19c4125d3a84b47b6a02514ea83db765cb0ef81",
+      "en_sha256": "3a96bb271ecb49a4e35f087e4c357d5e9f4785efcd81643223d20cadaffe7fa6"
+    },
+    "dataList[id=30].content": {
+      "pl": "O… Oho… Nagrodzona knajpka gdzieś w pobliżu…",
+      "kr_sha256": "c229aeff536d6110fe85f9e923291d37f9da989f6542ec054abb4992f67a57df",
+      "en_sha256": "3a1ab02558de5d733a6f10967e9464d6e4640453bc03996dd938ba7bc3509a5e"
+    },
+    "dataList[id=31].content": {
+      "pl": "Hmm… Fikserzy od odzyskiwania czasu udzielili takiego wywiadu…",
+      "kr_sha256": "147900ee3f3afaa6d41dd27f145028711b850fe8e576b1b43d074f34c574869c",
+      "en_sha256": "e48e9623276a4ef05d3481c1dd4d9e7f9ae0346a84f7c4a4f29f3cbe1dc8c3e1"
+    },
+    "dataList[id=32].content": {
+      "pl": "<Wy… na pewno czytacie tę samą gazetę?>",
+      "kr_sha256": "9c4378ff88e9213160ab7dd80f639d081d9b5092297a06e437edc8c84577ad70",
+      "en_sha256": "da11759a9571b0156161f35538961957b0f1a1b0fe9cc72a2b00a61930274e41"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Fakt. Ludzi chodzi tu dużo mniej niż kiedyś.",
+      "kr_sha256": "daa062e11c7cf51e30e9a766ef7e2e0cb88c36f51d0aa4f0a6b862287a81184e",
+      "en_sha256": "d41221ed1ad50139accb98e836c4a75b57231d457662352e9d1556a6c9da523b"
+    },
+    "dataList[id=34].content": {
+      "pl": "Tu zawsze był tłok: robotnicy szli do fabryk, wynalazcy wystawiali swój tandetny sprzęt… Nigdy nie było tu tak pusto… a jednak.",
+      "kr_sha256": "b753ca75c917a531297cff9bdbfbab88c0873e1c133755eb2072c13e5ef364db",
+      "en_sha256": "5476622e4da2e4f8bad0e8302cdd672d5b37f52e64712e869a8ea1119f565aba"
+    },
+    "dataList[id=35].content": {
+      "pl": "Na opustoszałej ulicy T Corp. zamiast tłumów, o których mówił Heathcliff, kłębiła się gęsta mgła.",
+      "kr_sha256": "c8204afedbf36aa1fb331d0d09bde25b382014e5b22118a3eb26b6d8de9f19d9",
+      "en_sha256": "94a490e506e8557b2b87629635e7df7a27a68590cdd304c9095aeea1652209c8"
+    },
+    "dataList[id=36].content": {
+      "pl": "Może wydawała się tak gęsta przez to, że to miejsce zabrało nam kolory.",
+      "kr_sha256": "2a464a3b3434e83cd31a3f7614930058c73eda153609fb7c827078429e583175",
+      "en_sha256": "19e25b549f4d6726718c5e95564cccbc4fde7dae48a80af13d862991c37624cd"
+    },
+    "dataList[id=37].content": {
+      "pl": "Przypomina to upiorną historię, którą słyszeliśmy przy niedawnej awanturze z Rodem Ostrza.",
+      "kr_sha256": "04d82b6826e58fb8f24874ba3385d451452f66160509b1dfb4c264bd81f5cb86",
+      "en_sha256": "156a5baf3067fee8445d65790b7203d1a3570f6a2545f38e90c697eeb3733ab0"
+    },
+    "dataList[id=38].content": {
+      "pl": "Zaginięcia… Czyli jednak działa tu jakaś podła organizacja, która porywa i sprzedaje ludzi?",
+      "kr_sha256": "0103f31e8f0510ef4a18225c76cc449cd7b75a105064d665564307472762f278",
+      "en_sha256": "a26e51676db39ea9a103a8365681de00c97e45ebcb8c9a806bcab4c0d6a8b84a"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Nie słyszałem, żeby takie gnoje panoszyły się tu otwarcie. Przynajmniej… za moich czasów.",
+      "kr_sha256": "faba967fe34cd0af421ed12633422dc20fd83c8e91d1585c6606bfcac8d817b1",
+      "en_sha256": "b54394d724839b1d3dae454b04145a30157661edad8a6c65938fe534e3a0570d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jak się zaraz nie zamkniesz, to zawlokę cię do autobusu-ludożercy i dam na pożarcie tej kupie złomu, kapujesz?",
+      "kr_sha256": "da03f1226cc0455387824eef65172068732416e9973ec7b02bdb1b44fbb3539e",
+      "en_sha256": "f367186388f1f6a4493d70e9fc56da0db10af961e444b3290b43728597e7ce7e"
+    },
+    "dataList[id=40].content": {
+      "pl": "Jeśli istnieje organizacja trudniąca się handlem ludźmi, musi zostawić ślad. Albo dwa.",
+      "kr_sha256": "d57ccb4dba690701669984dda64a8fe6f899ae93c3b5b07184b745859cc42702",
+      "en_sha256": "27ac36bcdb05f9014e841759c7835c67fc822430b11fca61a42f2fd4b167f553"
+    },
+    "dataList[id=41].content": {
+      "pl": "Tym bardziej przy działalności na skalę, która tak wyludniła ulice. Ciało lub dwa zawsze się znajduje.",
+      "kr_sha256": "d3f96879c5fc2a9916bd5910487bcff3a799db4d6a98838f685b3274ea50a2f6",
+      "en_sha256": "b6331f6bbeed7fd871f61188d004f38cca09bfdf75a2fcf970ff02034ddb45a0"
+    },
+    "dataList[id=42].content": {
+      "pl": "Skoro nie zostają nawet ciała… to nie chodzi tylko o to, że ktoś ginie albo zabija…",
+      "kr_sha256": "74feb56c5934a800363c2782410adb158f99b2b1c8a170ded302c33d4ed02f56",
+      "en_sha256": "fa681e297ea94a2398b367d83028b7062c8eae0ef2c419744a8da51ce845f518"
+    },
+    "dataList[id=43].content": {
+      "pl": "Czyli im głębiej będziemy kopać, tym może być niebezpieczniej?",
+      "kr_sha256": "c2f8674543340b3b898872b12951c81bba8396d1a4c543b5e7ed77b3a95457bb",
+      "en_sha256": "de889def4f0cceb2bc9329c784bc51933bb249055576746736cf0c5fbaf9d878"
+    },
+    "dataList[id=44].content": {
+      "pl": "<Jeśli to nie jest po prostu okrutna historia… to może trzeba założyć, że działa tu jakaś wielka siła.>",
+      "kr_sha256": "d94225a94fe91231c8b33e49b4691eb53b82e60d577a6593d01f492596c6756c",
+      "en_sha256": "a91677c2efc8a3295fcf3e2d20401fcfc75281cafe93d98eed5fbe008a41fef3"
+    },
+    "dataList[id=45].content": {
+      "pl": "Nie no. Po samym braku ciał trudno tak wyrokować~",
+      "kr_sha256": "0710fad220d9c38019470f2e784d3ae5e86b31da440f7247c7c69998f196687b",
+      "en_sha256": "b8a80f5b2fdbc126c1e991272b4710d4509d7cded4ea653e181f873d5425f39c"
+    },
+    "dataList[id=46].content": {
+      "pl": "Słucham?",
+      "kr_sha256": "e90774397330b356f02b6151396edc31d5a7be718de0c4a01f9a2248aa98da3f",
+      "en_sha256": "303af98c3b62b6bc1d1495bf7b98caff026bb0bbbddf2d050e92faa96ae4af36"
+    },
+    "dataList[id=47].content": {
+      "pl": "Przecież jest Noc w Zaułkach.",
+      "kr_sha256": "1932c806a34c3ac4fc15fee7f957a747801bf5df4451610b1bb636cfa2be1d31",
+      "en_sha256": "0328670dfaf38ea7d6c621bef95f09ab4d10f16c7136620bc8db6dad8cc5e70d"
+    },
+    "dataList[id=48].content": {
+      "pl": "Jak przejdą Zamiatacze, to wszystkie śmieci, razem z trupami, są sprzątnięte do czysta.",
+      "kr_sha256": "77e0d839fe7023eb1248a5e0715b0345d03548a80ae0e13df15c3c6735e3f790",
+      "en_sha256": "544a4296f6401889ddcd63ed74005318d850c73750cf708820f3b4556415f843"
+    },
+    "dataList[id=49].content": {
+      "pl": "No tak… Mogą uprzątnąć nawet ciała.",
+      "kr_sha256": "04448f40e6cad311eef9354fdf5a653769d8a6dc1dbb8390d4759fe985e62ae9",
+      "en_sha256": "287756e7e7aefd919e6c4d73b7844f7dd45ff5255c6473e93cc2e2b4b169c7c0"
+    },
+    "dataList[id=4].content": {
+      "pl": "T… to…",
+      "kr_sha256": "3060eb535abde0350395ff51097fd159097f15749391a0cdb8c99f119cc7335e",
+      "en_sha256": "e37f243c9dd974c5fe93598d7162a950a4270f96bab3850967a675575ee7e820"
+    },
+    "dataList[id=50].content": {
+      "pl": "Pewnie, to straszne, że sprzątają nie tylko śmieci~",
+      "kr_sha256": "8f5df5debc4266770778617413fb77b1c01277535028faa95ff7fb0206af949f",
+      "en_sha256": "d44b2d76064437eb0e9dde2816160a62086af6f5c85ac78d414c0c8c082334be"
+    },
+    "dataList[id=51].content": {
+      "pl": "<Zamiatacze… Sinclair przez jakiś czas strasznie się ich bał.>",
+      "kr_sha256": "d4cdc31adf46360da6b6925854cd5ddbb412cd7a30dc8fc8560e05dcbf8d9216",
+      "en_sha256": "ed9a48068e39c2ab54dfadd8438b1178ceb3afff5860ddad4392f05ae6eeb75f"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Bo pani Rodion co noc robiła jakieś dziwne odgłosy i tylko mnie…!",
+      "kr_sha256": "29d473d3627a2950c20ef03e900b974c451e0cdf0611bb9504dadd43402b99f9",
+      "en_sha256": "f77604ecc17ce2865e1885ac2a109151c4da3b5b657ed7e6892fc1eeb468f5b4"
+    },
+    "dataList[id=5].content": {
+      "pl": "To państwo nie przyszli mnie porwać…?",
+      "kr_sha256": "0f0f0bbfd275340b929f9e4429c26147654ab12470deafd08da8a7dc9b117980",
+      "en_sha256": "b7a41a9b473f26c5ac505ca69307a69e15342289308f5bf5d0ed3243bb2971c4"
+    },
+    "dataList[id=6].content": {
+      "pl": "No nie, mówiliśmy ci to już chyba ze sto razy…",
+      "kr_sha256": "cd3303d70a3e1a2942cc3cb7ea9812b244c9e08696573fb6f1819735392e1047",
+      "en_sha256": "b7dc7c419b926c74c6ba0108ff7dd5d43a6ae1931c3806e0aeb9c22e8a958b3a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ależ skądże!! Jesteśmy przypadkiem przechodzącymi… sprawiedliwymi… Limb… Fik…",
+      "kr_sha256": "cc5238b746e0aac9f1d893dd5572aeabd2c508eafdfe2276bf62a463fd31dd9c",
+      "en_sha256": "737d67c6cb2a29e1ebaaa8a6c938e56452eb823b5c9a22ab9b7c87af6c5d1717"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Dzielnie się trzymasz, Don Quixote.",
+      "kr_sha256": "cb9221eb712f1787ffd6afc49f14b319d2a6d4eb536deba5f0ce177a0747b8c6",
+      "en_sha256": "c63e5152db7bde83f62c7de7f1c3c625c1b5f8db85c9387cdbbf3564a7e6807b"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nie, wędrowcami jesteśmy. Ten oto mości Heathcliff ma jeno nieco opryskliwy sposób mówienia…",
+      "kr_sha256": "69e4ca0c845657177f09349f8b027d1fc0a5d654863d3b5717aefc1100285d0b",
+      "en_sha256": "5556dd2b29a80d5ece6117b00eb0418e15086ffa3b431f8e388716bbad404d61"
+    }
+  }
+}

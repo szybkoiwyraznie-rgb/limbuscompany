@@ -1,76 +1,64 @@
 {
   "entries": {
     "dataList[id=97111001].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97111001].failureDesc[#0]": {
-      "pl": "\"Czemu? Więc nie wiecie?\"\\n\\nMłodzieniec odszedł, cmoknąwszy językiem z rozczarowania.\\n\\n\"...Hmmh.\"\\n\\nLedwie młodzieniec znikł nam z oczu, Kim w bambusowym kapeluszu, który wykradł się na tyły gromady, nagle wypuścił głęboki wzdych.\\n\\n\"Czy masz coś do powiedzenia, Mentorze?\"\\n\"Ech, to... ja. To ja jestem tym młodzieńcem.\"\\n\\n...Nagle wyznanie na chwilę zamotało Grzeszników.\\n\\n\"Wówczas byłem zarozumiałym głupcem, który z duma węszył we własne bzdury, nie wiedząc, jak śmiesznie wygląda.\"\\n\"Egzamin polegał na napisaniu wypracowania o pewnym kimś, który zdradził S Corp. Pełen — jak zawsze — głupiej pewności siebie, spisałem im długi papier upokarzający zdrajcę, by taka hańba nigdy więcej nie splamiła naszej historii...\"\\n\"...i dopiero po powrocie do domu pojąłem, kim on był. Któżby się spodziewał, że 'zdrajca', którego tak zajadle obszarpnąłem na egzaminie, to własny przodek?\"\\n\\n\"T-to dlatego nie poszedłeś do urzędu, mimo zdanego egzaminu...?\"\\n\\n\"Jakże bym się ośmielił, Aeng-du. Czemu myślisz, że żaden przewodnik nie zgłosił się, by prowadzić mojego głupiego przeszłego ja?\"\\n\"Bo każdy w S Corp. oprócz mnie wiedział już, co uczyniłem, kim jestem — łajdakiem, który sprzedał imię własnego przodka, by zdać egzamin.\"\\n\\nKim mruknął spokojnie, jakby dzielił się lekko zabawnym żartem, po czym odszedł przed nas...\\n\\n\"Lecz nie musieli mnie zawstydzać do złamania pędzla, bo sam uczyniłem to już wcześniej.\"\\n\\n...gwałtownie chowając drżącą dłoń pod drugą.",
+      "pl": "“Co, nie wiecie?”\n\nSkoro tak, trudno, rzekł młodzieniec, cmoknął z niezadowoleniem i gdzieś zniknął.\n\n“…Hmm.”\n\nGdy odszedł, Kim w Kapeluszu, który do tej pory stał z tyłu z rękami założonymi za plecami, jakby nic go to nie obchodziło, cicho westchnął.\n\n“Czy Przywódca chce coś powiedzieć?”\n“Nie, to… to byłem ja.”\n\n…Na tę niespodziewaną uwagę Grzesznicy na chwilę podnieśli wrzawę.\n\n“Z czasów, kiedy jeszcze nie bałem się ani nieba, ani ziemi i włóczyłem się zachwycony samym sobą.”\n“Akurat tematem egzaminu był zdrajca, więc w uniesieniu rozpisałem się, jak sprawić, żeby taki łotr nigdy więcej się nie pojawił…”\n“A dopiero w domu się dowie, że ten zdrajca to jego własny przodek.”\n\n“T-to znaczy… że Przywódca, choć zdał egzamin, nie objął urzędu, bo…”\n\n“A choćbym chciał, to czy mógłbym, Aeng-du? Jak myślisz, czemu temu durniowi nikt nie dał przewodnika?”\n“Wszyscy oprócz mnie znali całą sprawę. Po świecie poszła plotka, że jestem sukinsynem, który sprzedał własnego przodka, żeby zdać egzamin.”\n\nKim w Kapeluszu wyrzucił to z siebie, jakby nic go to nie obchodziło, jakby żartował, i ruszył przodem.\n\n“Zresztą nawet gdyby nie to, i tak sam złamałbym pędzel ze wstydu.”\n\n…szybko chowając za plecami lekko drżące dłonie.",
       "kr_sha256": "e97e815625a0c4c5a76b79eddf1b7b6194dd2a1b9a49fbfe3788ea3f37fdf5e6",
-      "en_sha256": "fc9c91c00b0bb24e3d6ead49a4476b3ba0571e137a8eff6ce874f96a7521a506",
-      "origin": "ai"
+      "en_sha256": "fc9c91c00b0bb24e3d6ead49a4476b3ba0571e137a8eff6ce874f96a7521a506"
     },
     "dataList[id=97111001].successDesc[#0]": {
-      "pl": "{0} otworzył usta, by zacząć, zamarł, po czym odwrócił się ku Kimowi w bambusowym kapeluszu i Aeng-du.\\n\\n\"Ja... ja nie znam zbytnio okolicy. Może Mentor będzie wiedział lepiej...?\"\\n\\n\"...No dalej.\"\\nKim wydał słyszalnie skwaszony wzdych, po czym podszedł do młodzieńca, by wskazać mu drogę.\\n\\n\"...I zdejmij ten królewski wieniec świętowania. Nie chcesz, by ludzie wiedzieli, że zdałeś egzamin.\"\\n\"Hm? A czemuż to...?\"\\n\"Jest na to dobry powód. Zrób, jak mówię, a któregoś dnia podziękujesz mi.\"\\n\\nMłodzieniec spojrzał na niego zdziwiony, po czym najwyraźniej uznał, że należna wdzięczność za pomoc Kima jest ważniejsza. Wręczył nam coś, co wyglądało jak małe naczynie ceramiczne.\\n\\n\"Ach, czyż to kroplownica do kaligrafii pędzlem?\"\\n\"Choć może wam się nie przydać praktycznie, bo widzę, że mało kto z was obcował ze sztuką rozcierania tuszu na kamieniu, ofiaruję ten dar w nadziei, że ta kroplownica zrodzi mały nurt w rzekach waszego życia.\"\\n\"...Ha!\"\\n\\n...Choć moment mógłby być wzruszający, gdyby nie przesadzone <i>prych</i> Kima, młodzieniec spiesznie ruszył swoją drogą, nie zważając na nagłą nieuprzejmość.\\n\\nAeng-du później pytała Kima, co pchnęło go do tego nagłego wybuchu, lecz on nie udzielił jej odpowiedzi, wybierając milczenie za ściśniętymi ustami.",
+      "pl": "Grzesznik {0} już miał coś tłumaczyć, ale nagle, jakby wpadł na lepszy pomysł, obejrzał się na Kima w Kapeluszu i Aeng-du.\n\n“Ja… nie znam dobrze tych okolic, ale może Przywódca…”\n\n“…Ech.”\nKim w Kapeluszu westchnął ciężko z wyraźnym niesmakiem w oczach, po czym podszedł do młodzieńca i coś mu wytłumaczył.\n\n“…I radzę zdjąć tę czapkę z królewskim kwiatem.”\n“Hm? Czemuż to…”\n“Jak mówię, żebyś zdjął, to zdejmij. Wszystko ma swój powód.”\n\nMłodzieniec miał niepewną minę, ale zaraz uznał, że ważniejsze jest należycie podziękować za pomoc, i wręczył nam coś w rodzaju małego porcelanowego naczynka.\n\n“Ho, azaliż to naczynko na wodę do tuszu?”\n“Waszmościom zapewne nie przyjdzie rozcierać tuszu, lecz niechaj ta maleńka buteleczka wprawi w ruch choć maleńki strumyk w nurcie waszego życia.”\n“…Ha!”\n\n…Gdyby nie to, że na koniec Kim w Kapeluszu tylko prychnął, byłaby to pewnie wzruszająca scena.\nMłodzieniec też już nic nie odpowiedział i pospiesznie ruszył w swoją drogę.\n\nPóźniej Aeng-du spytała Kima w Kapeluszu, czemu tak się zachował, ale on wciąż nie krył niezadowolenia i tylko zacisnął usta.",
       "kr_sha256": "cf80e9d9374f27cd3480d43c9097743e85c07ad8364ab22367d19e2f19b328cf",
-      "en_sha256": "2bed9faf00976ed11feea4f17bb83eca21e9a1630facaca5bd8fb7c8256a33e2",
-      "origin": "ai"
+      "en_sha256": "2bed9faf00976ed11feea4f17bb83eca21e9a1630facaca5bd8fb7c8256a33e2"
     },
     "dataList[id=97111001].title": {
-      "pl": "Przeszłość Kima w bambusowym kapeluszu 1",
+      "pl": "Przeszłość Kima w Kapeluszu 1",
       "kr_sha256": "35761338348875f33c1c7c897ffe622ea13ab56758f7ba6fabb86fc52e511179",
-      "en_sha256": "362ff5651f0449824e93ae8d34590dc2eb9a9fe31b5d9e00221f1ca7b4346f0b",
-      "origin": "ai"
+      "en_sha256": "362ff5651f0449824e93ae8d34590dc2eb9a9fe31b5d9e00221f1ca7b4346f0b"
     },
     "dataList[id=97111101].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97111101].failureDesc[#0]": {
-      "pl": "Właśnie gdy {0} miał zacząć odpowiedź...\\n\\n\"Nie pamiętam, bym o coś ciebie pytał.\"\\n\\nGłos młodzieńca — Kima w bambusowym kapeluszu z przeszłości — zyskał teraz lodowaty brzeg, być może z irytacji milczeniem Kima.\\n\\n\"...Dobrze. Skoro wolisz milczeć, to jedź dalej.\"\\n\\nMłodzieniec odrzucił dłonią w gestie poganiający, po czym osunął się z powrotem na ziemię. Nie widząc powodu, by zwlekać, ruszyliśmy dalej bez słowa.",
+      "pl": "W chwili, gdy Grzesznik {0} już ma coś powiedzieć…\n\n“Nie waści pytałem.”\n\nMłodzieniec… nie, dawny Kim w Kapeluszu, chyba niezadowolony, że Kim w Kapeluszu milczy, odezwał się nieco chłodniejszym tonem.\n\n“…Cóż, jak nie chcecie mówić, to trudno. Idźcie swoją drogą.”\n\nMachnął ręką, jakby odganiał muchy, i znów klapnął na ziemię, a my bez słowa odeszliśmy.",
       "kr_sha256": "6e85c67f06c172e79ab4019e3af1837911e7d39da22feeb7f67d1b25dbbf30fa",
-      "en_sha256": "08962a74e4172e23accbfb510316de9c33841d7d2b04a4898dd9c3a4f76c5036",
-      "origin": "ai"
+      "en_sha256": "08962a74e4172e23accbfb510316de9c33841d7d2b04a4898dd9c3a4f76c5036"
     },
     "dataList[id=97111101].successDesc[#0]": {
-      "pl": "{0} powiedział Kimowi z przeszłości, że nawet gdyby nie skorzystał z okazji teraz, sposobność i tak powinna znów się zjawić.\\n\\n\"A ty co myślisz, co powinienem uczynić?\"\\n\"To przecież ciebie chciałem wysłuchać.\"\\n\\nLecz odpowiedź {0} musiała nie zadowolić młodzieńca — to znaczy, Kima z przeszłości — bo skierował pytanie ponownie ku Kimowi z teraźniejszości, który nie krył skwaszenia.\\n\\n\"Więc jeśli odpowiem sam na własne pytanie z przeszłości, czy liczy się to jako moja 'druga sposobność'?\"\\n\"Cm, to i tak więcej, niż mnie dane.\"\\n\\n...Odpowiedzi Kima to nic innego jak sucha sarkastyczna riposta.\\n\\nLecz młodzieniec parsknął lekkim chichotem, jakby uznał tę nieodpowiedź za zadowalającą, po czym osunął się z powrotem na ziemię.\\n\\n\"Cóż, pytałem o radę, lecz chyba wybór ostatecznie spada na mnie.\"\\n\"Trzymaj. Wiem, że za cudzy czas się płaci, odpowiedź albo nie.\"\\n\\nPogrzebał chwilę w kieszeniach i wręczył nam spory kluch tteoku owinięty wielkim liściem.\\n\\n\"To pakunek pysznego tteoku za twój trud. Weźcie w drogę.\"",
+      "pl": "Grzesznik {0} powiedział, że okazja nie musi być tylko teraz, bo szanse przychodzą nieraz.\n\n“…Waść też tak uważasz?”\n“W końcu to waści zadałem pytanie.”\n\nJakby nie była to odpowiedź, której oczekiwał, młodzieniec… nie, dawny Kim w Kapeluszu zagadnął niby mimochodem obecnego Kima w Kapeluszu, który nie krył niezadowolenia.\n\n“Jeśli waść mi teraz odpowiesz, to czy znaczy, że okazja przyszła po raz drugi?”\n“No, to w takim razie okazje przychodziły do waści całymi stadami, nie ma co.”\n\n…Kim w Kapeluszu rzucał tylko opryskliwe uwagi.\n\nAle ta odpowiedź chyba nie była taka zła, bo młodzieniec parsknął śmiechem i znów klapnął na ziemię, opierając się plecami.\n\n“Cóż, to nie sprawa, którą rozwiąże cudza rada.”\n“Odpowiedzi nie znalazłem, ale za poświęcony czas się odwdzięczę.”\n\nPogrzebał za pazuchą i podał nam spory pakunek ciastek ryżowych zawiniętych w wielki liść.\n\n“Zjedzcie po drodze. Całkiem smaczne, te ciastka.”",
       "kr_sha256": "0df2da4611de1bc3dda442995f711e78d8a15e247a39bd038b835ae57ed2b22b",
-      "en_sha256": "181175d09d75fc8f46bb54933434698a0cb5670cc53a15e6052877504de1c98b",
-      "origin": "ai"
+      "en_sha256": "181175d09d75fc8f46bb54933434698a0cb5670cc53a15e6052877504de1c98b"
     },
     "dataList[id=97111101].title": {
-      "pl": "Przeszłość Kima w bambusowym kapeluszu 2",
+      "pl": "Przeszłość Kima w Kapeluszu 2",
       "kr_sha256": "01ceba7c1cb6dffecff6b52d690da54883de3cd79e7a81aff430c230b650a1c1",
-      "en_sha256": "4a339fdc438f8f3b4749b09c1cb642b2bc416f46c2f6024a115f3e43d9f247c8",
-      "origin": "ai"
+      "en_sha256": "4a339fdc438f8f3b4749b09c1cb642b2bc416f46c2f6024a115f3e43d9f247c8"
     },
     "dataList[id=97111202].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97111202].failureDesc[#0]": {
-      "pl": "\"...? Nie sądzę, bym was rozpoznawał. Kim wy w ogóle jesteście?\"\\n\\nNim {0} zdążył wejść w szczegóły, uwięziony nagle zabrał głos.\\n\\nChoć mógł pragnąć milczeć, zdaje się, że historia, którą znać miał jedynie on, opowiedziana z ust obcych, poruszyła jego wargi.\\n\\n\"Nie znacie ich?\"\\n\"Wtedy mogę... uznać ich za nic innego jak szpiegi, które przemknęły do więzienia Sądu Królewskiego?\"\\n\\nDaliśmy nogi, gdy kobieta, nie dawszy nam nawet sekundy na tłumaczenie się, ruszyła na nas z dobyta bronią.",
+      "pl": "“…? Kim waszmościowie jesteście, że twierdzicie, iż mnie znacie?”\n\nZanim Grzesznik {0} zdążył powiedzieć wiele, ten, kto siedział skulony w celi, niespodziewanie się odezwał.\n\nKtoś, kogo w życiu nie widział, mówił, jakby go znał… nie, wyrecytował jednym tchem to, co naprawdę się wydarzyło, więc może więzień, choćby i chciał milczeć, nie zdołał.\n\n“…Co?”\n“Czy to znaczy… że mogę uznać, iż do więzienia dworu zakradły się szumowiny?”\n\nNie dając nam czasu na żadne wyjaśnienia, rzuciła się na nas, a jej ataki były zaciekłe.\n\nRazem z Grzesznikami, z duszą na ramieniu, mogłem tylko uciec gdzie indziej…",
       "kr_sha256": "3917b2241a6a46e250035e6cc810acce7c4b56b9a325afd42905e8bab62ee7b5",
-      "en_sha256": "285be3cdfe6f038466ebd1aa60e41a147685179f0383db2bdbdbe5cdaf8cb481",
-      "origin": "ai"
+      "en_sha256": "285be3cdfe6f038466ebd1aa60e41a147685179f0383db2bdbdbe5cdaf8cb481"
     },
     "dataList[id=97111202].successDesc[#0]": {
-      "pl": "\"...Odwiedzić <i>tego palanta</i>?\"\\n\\nNa to {0} i Kim wysunęli się naprzód, by wyjaśnić, co doprowadziło do incydentu w rezydencji Prawego Radcy Stanu.\\n...Z... wyjątkowo sieczącym akcentem, gdy opisywali własne poczynania Kima, to znaczy.\\n\\n\"Więc <i>to</i> się wydarzyło...?!\"\\n\"E— Ech, chwileczkę. Skąd ten człowiek wie, co się stało—\"\\n\"Nie ma czasu na pustą paplaninę. Musisz opuścić S Corp. natychmiast, i...\"\\n\\nNim historia Kima dobiegła końca, pytania więźnia w końcu przetoczyły się ponad granicę i groziły wylaniem; jednak kobieta, która właśnie poznała prawdę o zajściu, nie chciała w ogóle dyskutować i skupiała się wyłącznie na zdjęciu dyb zaciśniętych wokół gardła więźnia.\\n\\n\"Nie możesz tu zostać; wciąż wiele jest do zrobienia.\"\\n\"Ach, co do moich spiskowców — chyba najlepiej, by i wy zniknęli z pola widzenia, biorąc pod uwagę waszą chwiejną pozycję w S Corp.\"\\n\"Boczne wejście, którym weszłam, powinno być wciąż otwarte i niestrzeżone. Wynoście się, szybko!\"\\n\\nPracowała dłońmi dalej, zręcznie rozpinając dyby, nawet gdy wyznaczała nam drogę tak szczegółowo i barwnie, że moglibyśmy odnaleźć wyjście z więzienia bez mapy.\\n\\n\".......\"\\nW międzyczasie Kim w bambusowym kapeluszu pomańczył w kąt pomieszczenia i podniósł kawał połamanego drewna, wsuwając go do kieszeni.",
+      "pl": "“…Mówicie o tamtym?”\n\nGrzesznik {0} i Kim w Kapeluszu wystąpili ciężkim krokiem i wyłożyli całą sprawę od początku.\nOczywiście tonem, który bezlitośnie… zjadliwie… krytykował tamte poczynania.\n\n“A więc tak się to skończyło…!”\n“E, ej. Chwileczkę. Kim jest ten człowiek, że zna moje sprawy…”\n“Nie ma czasu na pogawędki. Masz się teraz wydostać z S Corp. i…”\n\nWięzień w celi był wyraźnie zaskoczony i chciał zasypać nas pytaniami,\nale ta, która wysłuchała opowieści Kima w Kapeluszu, wpadła we wściekłość i nawet go nie słuchając, zajęła się wyłącznie rozpinaniem więzów.\n\n“Masz jeszcze wiele do zrobienia na zewnątrz…”\n“Ach, i waszmościom, zważywszy na wasze położenie w S Corp., lepiej będzie szybko zniknąć.”\n“Bocznym przejściem, którym weszłam, pewnie jeszcze nikt nie chodzi. Wyjdźcie tamtędy.”\n\nOpisała drogę tak szczegółowo, że dało się ją zobaczyć oczami wyobraźni, a przy tym ani na chwilę nie zwolniła rąk rozpinających więzy.\n\n“…”\nA w tym czasie Kim w Kapeluszu z zamyśloną miną podniósł z kąta coś jakby pokruszony kawałek drewna i schował do kieszeni.",
       "kr_sha256": "5882cc82a2e1f5a3bbd18a055e028f075c6a7a45ec90f737c1dbf35c8afb79fd",
-      "en_sha256": "6e0daa138d26d35471b4c484adf177b8300210f11fac45a9daaef2b133b90cbb",
-      "origin": "ai"
+      "en_sha256": "6e0daa138d26d35471b4c484adf177b8300210f11fac45a9daaef2b133b90cbb"
     },
     "dataList[id=97111202].title": {
-      "pl": "Przeszłość Kima w bambusowym kapeluszu 3",
+      "pl": "Przeszłość Kima w Kapeluszu 3",
       "kr_sha256": "561da61a3cbfb1b9efd40b5247754749a918101d757a9faf8495dd96d42f2684",
-      "en_sha256": "30d02916aa63929a2f3f44103a395afa82de8a74a22b11802caf1963c186bd19",
-      "origin": "ai"
+      "en_sha256": "30d02916aa63929a2f3f44103a395afa82de8a74a22b11802caf1963c186bd19"
     }
   }
 }

@@ -1,0 +1,154 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Gdy walka na chwilę przycichła, do Grzeszników podszedł pracownik T Corp. w innym mundurze.",
+      "kr_sha256": "c34bd536878fa7cb624e980da909567f0960e763e08ce9d41986a587155d2913",
+      "en_sha256": "04b75d134fb5f5c90a04f26d8edd85ce344fbebb94bde3da0a3e6597a9373b09"
+    },
+    "dataList[id=10].content": {
+      "pl": "Zjawił się.",
+      "kr_sha256": "f1440558a0c2ae47b0b28324bcdb888a2824bdd5c227d43db3d28d2fe866987e",
+      "en_sha256": "4cb1c537c30990175795f6cb2fdc5ac5923dbf5d525a7b360f8ec68a2709f964"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jeszcze kilka dni temu atmosfera z naszym przewodnikiem była taka ciepła… a teraz to jakby wieki temu.",
+      "kr_sha256": "3aa2fbf7a019fc4f9071baf1b5fde7751f9bf67276e49713eecacec06ffdd130",
+      "en_sha256": "e4c70ccf0cef103e2f8857e36a280abba0e9036b00ed62898d087861486c2b85"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie patrz tak na nas spode łba, tylko posłuchaj. Nas tu krzywdzą~ Od razu żądają, żebyśmy wyłożyli dziesięć miliardów ahn~",
+      "kr_sha256": "de3e788f9393abddfe957c85d59125a86d9be8e8fd9a16f186bf67f9865a9495",
+      "en_sha256": "8c03652bbf2113a42e9316305fd975ead88bd96b0d8af39ed6b0b4f51583c2f6"
+    },
+    "dataList[id=13].content": {
+      "pl": "Dokładnie dziesięć miliardów czterdzieści milionów ahn.",
+      "kr_sha256": "be1e74ad08070475247540f53a2bdaae000a9f28da6a5728cbc4ac00594659c4",
+      "en_sha256": "8c5bd45837353907fd81626d4c541820f48dab1f5bf43e82eba4e8b3f50815e4"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nagrałeś to sobie czy co? Ciągle to samo…",
+      "kr_sha256": "9857ac503ba701b2cb349e3b0b0b325ee47ecd5d27a37c98a97b359bdba83e76",
+      "en_sha256": "dd8f8f2452456256118cbbf076965c9b8b3fa2239e75af045210547978cc9f57"
+    },
+    "dataList[id=15].content": {
+      "pl": "No właśnie, nie ma mowy, żebyśmy mieli aż taki podatek! Jesteśmy najporządniejsi pod słońcem i…",
+      "kr_sha256": "2c003780d42b3bfdf683d8fc4b7eaf59fb7a534996d3d8c7428e81458e994bc4",
+      "en_sha256": "9a7dd8b5569e097b8dd1a194bbec52e9768558256c7c9500b1b62dc7521477a3"
+    },
+    "dataList[id=16].content": {
+      "pl": "Żyjemy sprawiedliwie!",
+      "kr_sha256": "feab2bf7720a7edbf66ed7fad6d782088fd3d7c9b376f4ddffecf77ac4914193",
+      "en_sha256": "fd28d16d6926ccef2a12889a2387756d3e83fd89115d64a28d577b9df61dc73a"
+    },
+    "dataList[id=17].content": {
+      "pl": "No właśnie~!",
+      "kr_sha256": "1c4da4343c4977f97290f9d2f5ecd62bd05ebd8ec13ece92df4e355d6fdd2fd0",
+      "en_sha256": "b64b0ec199b35bf9db2ae66df28da5276b990751d1503b5747dcb15a20b419eb"
+    },
+    "dataList[id=18].content": {
+      "pl": "Vergilius w milczeniu słucha jazgotu Grzeszników, istnego kabaretowego skeczu, po czym powoli otwiera usta.",
+      "kr_sha256": "d7cb22b179ebb7527cc93e0b15ffd77b5758735c92d60a825e7093e74cd64cf4",
+      "en_sha256": "b909e0f1816355030fd35343c6dec70b03fb1caed1b7ea330f82402ff2562aa4"
+    },
+    "dataList[id=19].content": {
+      "pl": "Owszem, jak mówicie, dziesięć miliardów ahn to dziwna kwota. Jednak.",
+      "kr_sha256": "e16daf0837736396c6d4f5edc1e78c5a197970f6c7605f3a412942eb58676f8b",
+      "en_sha256": "386c563953cd666c1396dbbdcdd3482187f9e29cf2e9a0628f9ac06ddf719e2f"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ktoś chyba powinien był pojąć rzecz oczywistą: po takiej bezsensownej bijatyce na środku ulicy trudno będzie uporać się ze skutkami.",
+      "kr_sha256": "5946801c7e76200ba06483dadfe0263a6d56b1e6ec3b07c04ceac77cc958f576",
+      "en_sha256": "1c2e4faaf91df1382e1965fb041cab6a9e82bbf0d084123815292831c546516d"
+    },
+    "dataList[id=21].content": {
+      "pl": "Hm…",
+      "kr_sha256": "88753503014213187cfc8ded22db9bff637036c76abece7fa77d88cf95e79af1",
+      "en_sha256": "9876a1d6a221548ff4cbb59321fa66347d453723e1f46925c273c516798b9237"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ha…",
+      "kr_sha256": "33d4c4b997d92b28e5bafa94d16aa51cc08d4e0028b5e39753d1d3cf11a2b6a0",
+      "en_sha256": "6480bc956ed67a1c0e1aa5754fa0dd41c0c28977d4ef2a958e7d1e9723f5e6ea"
+    },
+    "dataList[id=23].content": {
+      "pl": "Vergilius westchnął ciężko, po czym spojrzał na pracownika T Corp.",
+      "kr_sha256": "877d10382358d39fa0e857d3429905344c064005b2854e7de6fd3b04a07a4711",
+      "en_sha256": "4d1082be547a566c04adc1f4d95dd2bfd08ae81ce215973315407d8fb9c9e57a"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ubolewamy, że doszło do rozlewu krwi, jednak…",
+      "kr_sha256": "c40e812beea5a2322be072d0f97f0c849ce68a2aef08f3413972ee5973d5b065",
+      "en_sha256": "415ed80919f0ec0c8ff0a8455ebf352b72558a4739d418d84e80d5a773c47265"
+    },
+    "dataList[id=25].content": {
+      "pl": "Dziesięć miliardów ahn to kwota… nie do przyjęcia.",
+      "kr_sha256": "738bae1e4a1ac8fe49b8e1baa8bf3b59ab66ce8d3d3768b8d591e34b333fe598",
+      "en_sha256": "01a003e0838bccd84e6d1233b32abdd06a17b887a830e66389180d75b083337a"
+    },
+    "dataList[id=26].content": {
+      "pl": "Sami państwo dobrze wiedzą, że tak olbrzymiego poboru nie da się po prostu przeprowadzić na ulicy.",
+      "kr_sha256": "aa92d9399a96b716599302e09cc0e337cdc72afccc187ff5e639c1fc21d11a4c",
+      "en_sha256": "3d330d6c3a1ed89f8cf66a5a60f5d90f22b76065e59a2bc07f8113f03b5b0b7e"
+    },
+    "dataList[id=27].content": {
+      "pl": "Uważam, że zamiast od razu przychodzić po podatek od czasu, należało najpierw szczegółowo wyjaśnić okoliczności.",
+      "kr_sha256": "106a26e6b92342f042cb07debe01059b56f92e239b974483fc57a80462323300",
+      "en_sha256": "a8ddb918eda021e21eea336541fd0904f952db68529806a695763d74af43b023"
+    },
+    "dataList[id=28].content": {
+      "pl": "Istotnie, tak nietypowe zgłoszenie poboru to rzadkość. Także po naszej stronie dostrzeżono powagę sytuacji; we właściwym urzędzie zwołuje się nadzwyczajne zebranie.",
+      "kr_sha256": "7c54e33a27f5983f3cb76c84a825e5dd29780f944d7b55bfbfc7f23bf0bb0a40",
+      "en_sha256": "7dd218a8f5a4b4b70db7ab000d8b22198f5c0baf72d927c3803cc0b17100c58e"
+    },
+    "dataList[id=29].content": {
+      "pl": "Najlepiej będzie przenieść się do właściwego punktu poboru i tam omówić przyczynę i rozwiązanie.",
+      "kr_sha256": "9cc6deb652f32ad937052c1faa0ef68b340e534b211eb79b20a0a7c614c4d1ac",
+      "en_sha256": "b042a54bffa287c3b92067e87d65fb865734e738c730b296c856424e9be2eaa4"
+    },
+    "dataList[id=2].content": {
+      "pl": "…To ich herszt?",
+      "kr_sha256": "116001194664fac43c0435f9c1b8d706f0a2c2b8395475eda102a6854fbcd42f",
+      "en_sha256": "98a92af0c0b460acdee3ac49e9028d7ffda449179d00aa66e5de48f73a05d9c8"
+    },
+    "dataList[id=3].content": {
+      "pl": "Może i wyższy rangą, lecz to także zwykły pracownik T Corp. Nie w tym rzecz…",
+      "kr_sha256": "b502a05d9c5ef6b8ca8c2e07626ec371ba1b59cdd0f24416b9961d21b7da7918",
+      "en_sha256": "3bb0fb5051fa4d571ed022454f1759945413bd803a9339c73d5874c5efc153ac"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jeśli dalej będziemy się z nimi spierać, możemy narazić się całej T Corp.…",
+      "kr_sha256": "30f7bdac3973b5ed8091f4563ff806170e4387970aba77df7ddc8cc489a37f3f",
+      "en_sha256": "9db69d545a2188b7633d690538aa9c5163bd142307987a480e26ddeef0763957"
+    },
+    "dataList[id=5].content": {
+      "pl": "Natychmiast przerwać walkę.",
+      "kr_sha256": "e768f1bfe2900185f2d7f2f8e3ac7e1912884b03b8b4d9cd6564e8ca190081c0",
+      "en_sha256": "40caf356044eb161f8757534461845882ef944d6f041a40e5c197d53b6042a45"
+    },
+    "dataList[id=6].content": {
+      "pl": "W razie odmowy współpracy wszyscy obecni zostaną uznani za siły wrogie T Corp. i spacyfikowani…",
+      "kr_sha256": "ca435f2edfb28aa29ef7c96ef8f83955f22889b8c90418292f23e6c36f84aa1f",
+      "en_sha256": "530d3ef0c3e45b0578f6d501684cf352f56bdf672064017a6db8a1843ddf76a7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Hm, hm… Robi się wesoło.",
+      "kr_sha256": "d302c0831095c1498088b9d9bce3c004b45062ea2293656a8dda08e212195007",
+      "en_sha256": "e5617e3874b7005265683e680b79038369b1a4dc9206baa55b62f6405be77f17"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach… jak tak dalej pójdzie…",
+      "kr_sha256": "228e9a1c08f848d2501e92443a9cb992fff3cc4c5f3cc8a4f0d963286aefc48a",
+      "en_sha256": "17d5c89369bca404821331cbe417f5cd69a78ffbae0fcbc0834a46ec7bee2fce"
+    },
+    "dataList[id=9].content": {
+      "pl": "<W takiej chwili zwykle gdzieś z boku zjawia się Vergilius z groźnie wytrzeszczonymi oczami i…>",
+      "kr_sha256": "75dedbce45ee3508fd9272de1e2ca3891219e058fba0384a845675b82abab675",
+      "en_sha256": "45e78e43b46c00d979099c771b5069abaa1ffb23f928af766a19983c79d66d27"
+    }
+  }
+}

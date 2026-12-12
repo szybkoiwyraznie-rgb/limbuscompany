@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=AlriunePetal].desc": {
-      "pl": "- Maks. ładunków: 3\n- <color=#ff6000><mark color=#ff000040><b><u>Przy 3 ładunkach w tej turze używa potężnej Umiejętności</u></b></mark></color>\n- Zadaje oszołomionym celom obrażenia +(Płatki na sobie x 10)%\n- Na koniec tury zyskuje 1 ładunek",
+      "pl": "- Maks. ładunków: 3\n- <color=#ff6000><mark color=#ff000040><b><u>Przy 3 ładunkach w tej turze używa potężnej Umiejętności</u></b></mark></color>\n- Zadaje przełamanym celom obrażenia +(Płatki na sobie x 10)%\n- Na koniec tury zyskuje 1 ładunek",
       "kr_sha256": "f6520eb1cb096faaa15e95d6eb9a213c56c4de6a3092c7bd2a664cbb83daf366",
       "en_sha256": "3d5bcdce103987d86c1869136ae434ae559de9ec984082db6126f660c45308cf",
       "origin": "ai"
@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=AlriuneSillage].desc": {
-      "pl": "- Maks. ładunków: 30\n- Na koniec tury otrzymuje obrażenia Poczytalności równe liczbie ładunków\n- Przy otrzymaniu obrażeń od Zatonięcia zyskuje 1 ładunek\n- Przy Wyładowaniu Wstrząsu nakłada 1–2 „Subtelnego Aromatu” na 3 innych losowych sojuszników\n- Przy Maks. ładunków zyskuje 2 Wstrząsu i wywołuje Wyładowanie Wstrząsu, otrzymuje obrażenia Posępności równe własnemu Zatonięciu, a Subtelny Aromat znika; do końca tury nie można go zyskać\n- Przy śmierci rozdziela losowo między sojuszników połowę własnych ładunków „Subtelnego Aromatu” (zaokrąglane w dół)",
+      "pl": "- Maks. ładunków: 30\n- Na koniec tury otrzymuje obrażenia Poczytalności równe liczbie ładunków\n- Przy otrzymaniu obrażeń od Zatonięcia zyskuje 1 ładunek\n- Przy Wyładowaniu Drżenia nakłada 1–2 „Subtelnego Aromatu” na 3 innych losowych sojuszników\n- Przy Maks. ładunków zyskuje 2 Drżenia i wywołuje Wyładowanie Drżenia, otrzymuje obrażenia Przygnębienia równe własnemu Zatonięciu, a Subtelny Aromat znika; do końca tury nie można go zyskać\n- Przy śmierci rozdziela losowo między sojuszników połowę własnych ładunków „Subtelnego Aromatu” (zaokrąglane w dół)",
       "kr_sha256": "966829e1a0b4d1e93904f3dd9953c10ebcd832541b9c4c51640ea17fa414b789",
       "en_sha256": "6a6e13d6f570437b5a6f3fcc9019a43d2384e00efe1379be3405bca8331a3b1a",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=BuffetGoldenClothes].desc": {
-      "pl": "- Poziom Obrony +10\n- Na koniec tury, jeżeli jednostka jest oszołomiona, wychodzi z Oszołomienia i odzyskuje 50% Maks. HP (1 raz na walkę)",
+      "pl": "- Poziom Obrony +10\n- Na koniec tury, jeżeli jednostka jest przełamana, wychodzi z Przełamania i odzyskuje 50% Maks. HP (1 raz na walkę)",
       "kr_sha256": "09bf6d21dda0015c6ace4904e260e916499e7f0d43e43684c057bfddc8b16f02",
       "en_sha256": "db8b7b11ab4f09afb5070f279565b9f257188a8d94243dcefa561bca3754f4bc",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=ChargeKhaki].name": {
-      "pl": "Bezwładność Dryfu",
+      "pl": "Bezwładność dryfu",
       "kr_sha256": "47d7764893093f7c9ce6e109a347c2314d5ccc876171005c4d405b7cb9cda284",
       "en_sha256": "1fd78544bba2eed7c305ed00198a0a97cb8cf501033fb0b6584460915d1a1461",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=FlowerLaurelWreath].desc": {
-      "pl": "- Usuwa wszystkie Progi Oszołomienia\n- Moc Starcia +2\n- Otrzymuje -50% obrażeń Poczytalności od Zatonięcia (zaokr. w dół)\n- Na koniec tury odzyskuje 10 Poczytalności i 5 Pośpiechu w następnej turze\n- <color=#ff6000><mark color=#ff000040><b><u>Po wygranej w Starciu wszyscy sojusznicy (łącznie z Wsparciem) odzyskują 5 Poczytalności</u></b></mark></color>",
+      "pl": "- Usuwa wszystkie Progi Przełamania\n- Moc Starcia +2\n- Otrzymuje -50% obrażeń Poczytalności od Zatonięcia (zaokr. w dół)\n- Na koniec tury odzyskuje 10 Poczytalności i 5 Pośpiechu w następnej turze\n- <color=#ff6000><mark color=#ff000040><b><u>Po wygranej w Starciu wszyscy sojusznicy (łącznie z Wsparciem) odzyskują 5 Poczytalności</u></b></mark></color>",
       "kr_sha256": "0e7937d31d288b89757e150325668197600c9ce53ac281dc8b389c9815b6a081",
       "en_sha256": "1bb54574d8ea509e91df62f1c8e7d4a17e40b78c9c8c358131d0a5b11ec8c185",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=GourmandiseAlly].desc": {
-      "pl": "- Moc Bazowa +1, wszystkie Monety wszystkich Umiejętności stają się Niezniszczalnymi Monetami\n- Zadaje obrażenia +5% za każde 3 własne Krwawienia (maks. 30%); leczy cele o 10% więcej HP (maks. 100%, zaokrąglane w dół)\n- Nie może ulec Oszołomieniu; otrzymuje -90% obrażeń od Krwawienia (z wyłączeniem wymuszonych Oszołomień)\n- Na koniec tury traci 1 ładunek",
+      "pl": "- Moc Bazowa +1, wszystkie Monety wszystkich Umiejętności stają się Niezniszczalnymi Monetami\n- Zadaje obrażenia +5% za każde 3 własne Krwawienia (maks. 30%); leczy cele o 10% więcej HP (maks. 100%, zaokrąglane w dół)\n- Nie może ulec Przełamaniu; otrzymuje -90% obrażeń od Krwawienia (z wyłączeniem wymuszonych Przełamań)\n- Na koniec tury traci 1 ładunek",
       "kr_sha256": "8223af45c54f0d41333d9c38a348476b513ecf5ed43069998b6f77ea9d78d252",
       "en_sha256": "72f73e1f4471a255f9560d2c85780ae5af3fdd58947cb05a022f56babbcf07cc",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=HideBlackYarn].desc": {
-      "pl": "- Maks. Siły: 6\n- Maks. licznika: 2\n- <color=#ff6000><mark color=#ff000040><b><u>Przy trafieniu traci 1 Siły</u></b></mark></color> (1 raz na Umiejętność)\n- Na koniec tury traci 1 Licznika\n- <color=#ff6000><mark color=#ff000040><b><u>Znika, gdy Siła lub Licznik osiągną 0</u></b></mark></color>\n- Nie może ulec Oszołomieniu\n- Przy Ataku Jednostronnym zadaje obrażenia +100%\n- Otrzymuje obrażenia -100%",
+      "pl": "- Maks. Siły: 6\n- Maks. licznika: 2\n- <color=#ff6000><mark color=#ff000040><b><u>Przy trafieniu traci 1 Siły</u></b></mark></color> (1 raz na Umiejętność)\n- Na koniec tury traci 1 Licznika\n- <color=#ff6000><mark color=#ff000040><b><u>Znika, gdy Siła lub Licznik osiągną 0</u></b></mark></color>\n- Nie może ulec Przełamaniu\n- Przy Ataku Jednostronnym zadaje obrażenia +100%\n- Otrzymuje obrażenia -100%",
       "kr_sha256": "d69b2d0ff23562c8391d9e6cc5912c915670199c48f1bc2bbe3674542f926cf5",
       "en_sha256": "79fc2e3c7236bd4bffdd08f65b2365b7fa7e19bf81d7675c9ffddbc08e8682d5",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirNail].desc": {
-      "pl": "- Maks. ładunków: 3\n- Gdy na tej jednostce wywołane zostaje Wyładowanie Wstrząsu,\n· otrzymuje obrażenia Lenistwa równe własnej Siły Wstrząsu\n· zyskuje 1 Wrażliwości\n· traci 1 ładunek",
+      "pl": "- Maks. ładunków: 3\n- Gdy na tej jednostce wywołane zostaje Wyładowanie Drżenia,\n· otrzymuje obrażenia Lenistwa równe własnej Siły Drżenia\n· zyskuje 1 Wrażliwości\n· traci 1 ładunek",
       "kr_sha256": "0fab3b1b553d51e9b20b7e58ae00d255b6eee173094c2f6bdbbdb8f8ea22fe33",
       "en_sha256": "6a6fd1f42f73750e4005176f9bc51acfb38bc5cea5f51d08f4053e6754578cbb",
       "origin": "ai"
@@ -517,7 +517,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirShieldUp].desc": {
-      "pl": "- Maks. Siły: 999\n- Początkowy Licznik: 2\n- Nie może ulec Oszołomieniu\n- Na początku tury Część zyskuje Tarczę równą liczbie ładunków\n- Ten efekt liczy się jako efekt zarządzania Tarczą\n- Gdy traci Tarczę, traci też ładunki\n- Na koniec tury traci 1 Licznika",
+      "pl": "- Maks. Siły: 999\n- Początkowy Licznik: 2\n- Nie może ulec Przełamaniu\n- Na początku tury Część zyskuje Tarczę równą liczbie ładunków\n- Ten efekt liczy się jako efekt zarządzania Tarczą\n- Gdy traci Tarczę, traci też ładunki\n- Na koniec tury traci 1 Licznika",
       "kr_sha256": "7f053c45df2f985931d1a96842fb76e7abbfd9eceb24613276888b8c44cf3159",
       "en_sha256": "c25d248746577a6e45ede9c011429e02bc4f01f57ebd25dd46437165cc9d8adc",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictBoss].desc": {
-      "pl": "Gdy na początku walki Umiejętność ataku celuje w Nadzorcę, ten efekt znika, a atakujący zyskuje 1 Naruszenia Zasad Garbarni\nNa koniec tury ten efekt znika",
+      "pl": "Gdy na początku walki Umiejętność ataku celuje w Nadzorcę, ten efekt znika, a atakujący zyskuje 1 Naruszenia Zasad garbarni\nNa koniec tury ten efekt znika",
       "kr_sha256": "a9e2490f15c0d91d0aee3e672987795072761e812a7707b6c318b1bf3c9db03a",
       "en_sha256": "4e204b3720fbb7c12847f519465a914eecc5a4ed9c20897264cc83ac8206d76f",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictDef].desc": {
-      "pl": "Jeżeli na początku walki wyposażono Umiejętności obrony, ten efekt znika, a jednostka zyskuje 1 Naruszenia Zasad Garbarni\nNa koniec tury ten efekt znika",
+      "pl": "Jeżeli na początku walki wyposażono Umiejętności obrony, ten efekt znika, a jednostka zyskuje 1 Naruszenia Zasad garbarni\nNa koniec tury ten efekt znika",
       "kr_sha256": "7dcf7f7acfbe179c19dc60d42c08499cdf2e24ab935dc577e33ade793f9bcc30",
       "en_sha256": "2957292547859e8c5e4b8795223ef5413b8e31f6129f6d4467f52c9949ff3843",
       "origin": "ai"
@@ -613,7 +613,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictDenied].name": {
-      "pl": "Naruszenie Zasad Garbarni",
+      "pl": "Naruszenie Zasad garbarni",
       "kr_sha256": "70f3a6a04a794eebd0560134f27c998e4edac49bc4b3f9a5e00594a109800c34",
       "en_sha256": "dee6fd2ce23835a05b978ff02d4e4dfe26337e268cda3a2f1d805736f4863f21",
       "origin": "ai"
@@ -637,7 +637,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictMob].desc": {
-      "pl": "Gdy na początku walki Umiejętność ataku celuje w Wygarbowanego Więźnia, ten efekt znika, a atakujący zyskuje 1 Naruszenia Zasad Garbarni\nNa koniec tury ten efekt znika",
+      "pl": "Gdy na początku walki Umiejętność ataku celuje w Wygarbowanego Więźnia, ten efekt znika, a atakujący zyskuje 1 Naruszenia Zasad garbarni\nNa koniec tury ten efekt znika",
       "kr_sha256": "0cc640faa060662f8dbebbe4b52801eeed81ce96939ebbd501409eb4114524d0",
       "en_sha256": "1d175b450e46445cfc3e057ba839c6075e817923c1a9ac8655c59bdf478cb3a5",
       "origin": "ai"
@@ -649,7 +649,7 @@
       "origin": "ai"
     },
     "dataList[id=RestrictTier1].desc": {
-      "pl": "Jeżeli na początku walki wyposażono Umiejętność ataku, ten efekt znika, a jednostka zyskuje 1 Naruszenia Zasad Garbarni (z wyłączeniem Umiejętności E.G.O)\nNa koniec tury ten efekt znika",
+      "pl": "Jeżeli na początku walki wyposażono Umiejętność ataku, ten efekt znika, a jednostka zyskuje 1 Naruszenia Zasad garbarni (z wyłączeniem Umiejętności E.G.O)\nNa koniec tury ten efekt znika",
       "kr_sha256": "5a3d05f265dd82a61a40d343289cc5da3b1dd33709e294d17dab1492ff3a6df3",
       "en_sha256": "5256263d85f4ebb656bf0236d698ce6581ad7c139752e10ae6aefad97862c851",
       "origin": "ai"
@@ -673,13 +673,13 @@
       "origin": "ai"
     },
     "dataList[id=SapsareeGold].flavor": {
-      "pl": "„Sous-chef ma serce gorące, jasne? Sous-chef jest nabity pewnością siebie, jasne?!”",
+      "pl": "„Zastępca szefa kuchni ma serce gorące, jasne? Zastępca szefa kuchni jest nabity pewnością siebie, jasne?!”",
       "kr_sha256": "11b35cc4e5639df50ccc03633dc31f3f8957433c97fd469fd8a8c5400e60e617",
       "en_sha256": "6a5ce18513e1fc6088f43e8187db1af658b79e527cb2ab87cc597a38d2db5d6d",
       "origin": "ai"
     },
     "dataList[id=SapsareeGold].name": {
-      "pl": "Parzące Promienie Słońca [Sous-chef]",
+      "pl": "Parzące Promienie Słońca [Zastępca szefa kuchni]",
       "kr_sha256": "0ed39c22519f485d520fd04758a501e6ed20890b5b8eda92fba4d430b39f344c",
       "en_sha256": "75bc045a6a68d89dfc21e1b359acd1441401d4ecad2f5ca22629200e8a1743fb",
       "origin": "ai"
@@ -721,7 +721,7 @@
       "origin": "ai"
     },
     "dataList[id=SisyphusDiamond].desc": {
-      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +2\n- Moc Końcowa +1\n- Zadaje obrażenia +10%",
+      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +2\n- Moc Końcowa +1\n- Zadaje obrażenia +10%",
       "kr_sha256": "24db689457a42a741a831397f97d601ab1f57fcc9ceb60136a148f6d847f1ee2",
       "en_sha256": "8e0e5be244194c92133c44a25bd613c565fdb119bf85b93c7a3756cd9e3d9215",
       "origin": "ai"
@@ -733,7 +733,7 @@
       "origin": "ai"
     },
     "dataList[id=SisyphusOnyx].desc": {
-      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +2\n- Moc Końcowa +1",
+      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +2\n- Moc Końcowa +1",
       "kr_sha256": "04fc30a834cef23c879fae08d6456dfae0f797354b9fc8a7ef06e62f5f0f98c5",
       "en_sha256": "b5685fa8efbf843390f3de430d23c1444d3bc433ef7547b2696ea49625fa35ab",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=SisyphusSapphire].desc": {
-      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Podpalenia, Krwawienia, Wstrząsu, Rozdarcia i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +1\n- Moc Końcowa +1",
+      "pl": "- Umiejętności nakładają na wrogów o 1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia\n- Zyskuje o 2 więcej Licznika przy zdobywaniu Licznika Ładunku i Licznika Oddechu\n- Przy zdobyciu tego efektu zyskuje 10 Licznika Ładunku (1 raz na walkę)\n- Moc Starcia +1\n- Moc Końcowa +1",
       "kr_sha256": "aa998a256686c23a1ed35e0cee724dd79d4fe68f24c7b362bfa055c7a3eda7b7",
       "en_sha256": "ecccfeac898ad9178a318b2e9a66e66ab80cd535dcb1bde0e20fe7a9989ce2b8",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=ThirdTailor_LowMorale].desc": {
-      "pl": "- Niskie Morale\nOtrzymuje obrażenia +7,5%\nPrzy każdym trafieniu zyskuje +1 Licznika Wstrząsu (1 raz na Umiejętność, maks. 5 na turę)",
+      "pl": "- Niskie Morale\nOtrzymuje obrażenia +7,5%\nPrzy każdym trafieniu zyskuje +1 Licznika Drżenia (1 raz na Umiejętność, maks. 5 na turę)",
       "kr_sha256": "78dfa37df2283b633ef5d272eab3e823cea49de55a94ae2038948d76c8a20b90",
       "en_sha256": "73eed867174c50451195205d6f7585b9e788ccb6320e31fbf7ee3085c5d552ff",
       "origin": "ai"
@@ -847,7 +847,7 @@
       "origin": "ai"
     },
     "dataList[id=ThirdTailor_Panic].desc": {
-      "pl": "- Panika\nOtrzymuje obrażenia +15%\nPrzy każdym trafieniu zyskuje 1 Siły Wstrząsu i +1 Licznika Wstrząsu (1 raz na Umiejętność, maks. 5 na turę)",
+      "pl": "- Panika\nOtrzymuje obrażenia +15%\nPrzy każdym trafieniu zyskuje 1 Siły Drżenia i +1 Licznika Drżenia (1 raz na Umiejętność, maks. 5 na turę)",
       "kr_sha256": "4e34038ba87a3693af1b630e2bacfa9e0732113a071de30b4767ab15bbc31e69",
       "en_sha256": "c4bce3a050209860595208ad8712295e04efefea9805c25e9d3a053a113d7061",
       "origin": "ai"
@@ -883,7 +883,7 @@
       "origin": "ai"
     },
     "dataList[id=VibrationResonance].desc": {
-      "pl": "- Maks. ładunków: 2\n- Otrzymuje -90% obrażeń od Wyładowania Wstrząsu i -90% obniżenia Progu Oszołomienia\n- Zadaje obrażenia +20%\n- Na koniec tury traci 1 ładunek",
+      "pl": "- Maks. ładunków: 2\n- Otrzymuje -90% obrażeń od Wyładowania Drżenia i -90% obniżenia Progu Przełamania\n- Zadaje obrażenia +20%\n- Na koniec tury traci 1 ładunek",
       "kr_sha256": "7ed71affe54b96b724f1acdc82edc570ffdc6412996f70f675faca7a5a79642e",
       "en_sha256": "1cd191a06f32c32d680e2206b3fc9705003a4424806d7a81eedf3fdbae3bc203",
       "origin": "ai"

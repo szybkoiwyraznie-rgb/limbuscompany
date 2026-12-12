@@ -7,7 +7,9 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -21,45 +23,50 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                        |           Sezon | Grzech wyróżniony | Słowa kluczowe  |
-| -------: | ----------------------------------------------- | --------------: | ----------------- | --------------- |
-|        0 | LCB Sinner                                      |               0 | Glut.             | Bleed           |
-|      000 | Kurokumo Clan Wakashu                           |               0 | Gloom             | Bleed, Poise    |
-|       00 | LCCB Assistant Manager                          |               1 | Pride             | —               |
-|       00 | N Corp. Mittelhammer                            |               1 | Pride             | Bleed           |
-|      000 | Rosespanner Workshop Rep                        |               2 | Pride             | Tremor, Charge  |
-|       00 | Zwei Assoc. South Section 5                     |               0 | Wrath             | Poise           |
-|      000 | Dieci Assoc. South Section 4                    |               0 | Wrath             | Sinking         |
-|      000 | Liu Assoc. South Section 4 Director             |               0 | Sloth             | Burn            |
-|       00 | T Corp. Class 2 Collection Staff                |               0 | Envy              | Tremor          |
-|      000 | Devyat' Assoc. North Section 3                  |               0 | Lust              | Rupture         |
-|      000 | The Princess of La Manchaland                   |               5 | Pride             | Bleed, Rupture  |
-|      000 | Heishou Pack - Si Branch                        |               6 | Pride             | Rupture, Poise  |
-|      000 | Lobotomy E.G.O:: The Sword Sharpened with Tears | wydarzenie 9106 | Gloom             | Charge, Sinking |
-|      000 | R Corp. 4th Pack Reindeer                       |               0 | Gloom             | Charge, Sinking |
-|      000 | The Ring Fauvist Docent                         |               7 | Glut.             | Bleed, Sinking  |
-|      000 | The House of Spiders: The Thumb Nursefather     |               7 | Sloth             | Burn, Tremor    |
-|      000 | Haute Couture:: Alteration Shop                 |               8 | Pride             | Charge, Tremor  |
+| Rzadkość | Identity                                        | Sezon                                       | Grzech wyróżniony | Tagi                                    | Słowa kluczowe  |
+| -------: | ----------------------------------------------- | ------------------------------------------- | ----------------- | --------------------------------------- | --------------- |
+|        0 | LCB Sinner                                      | Standard                                    | Glut.             | Limbus Company, LCB                     | Bleed           |
+|      000 | Kurokumo Clan Wakashu                           | Standard                                    | Gloom             | Syndicate, Kurokumo Clan                | Bleed, Poise    |
+|       00 | LCCB Assistant Manager                          | Season 1: Orientation                       | Pride             | Limbus Company, LCC                     | —               |
+|       00 | N Corp. Mittelhammer                            | Season 1: Orientation                       | Pride             | N Corp., N Corp. Fanatic                | Bleed           |
+|      000 | Rosespanner Workshop Rep                        | Season 2: Reminiscence                      | Pride             | Fixer, Rosespanner Workshop             | Tremor, Charge  |
+|       00 | Zwei Assoc. South Section 5                     | Standard                                    | Wrath             | Fixer, Zwei Association                 | Poise           |
+|      000 | Dieci Assoc. South Section 4                    | Standard                                    | Wrath             | Fixer, Dieci Association                | Sinking         |
+|      000 | Liu Assoc. South Section 4 Director             | Standard                                    | Sloth             | Fixer, Liu Association                  | Burn            |
+|       00 | T Corp. Class 2 Collection Staff                | Standard                                    | Envy              | T Corp.                                 | Tremor          |
+|      000 | Devyat' Assoc. North Section 3                  | Standard                                    | Lust              | Fixer, Devyat' Association              | Rupture         |
+|      000 | The Princess of La Manchaland                   | Season 5: Oblivion                          | Pride             | Bloodfiend, Second Kindred, La          | Bleed, Rupture  |
+|          |                                                 |                                             |                   |   Manchaland                            |                 |
+|      000 | Heishou Pack - Si Branch                        | Season 6: Zàng Huā Yín                      | Pride             | Heishou Pack, Heishou Pack - Si Branch, | Rupture, Poise  |
+|          |                                                 |                                             |                   |   H Corp.                               |                 |
+|      000 | Lobotomy E.G.O:: The Sword Sharpened with Tears | Walpurgisnacht - VI                         | Gloom             | Lobotomy Corp. Headquarters, E.G.O      | Charge, Sinking |
+|          |                                                 |                                             |                   |   Gear, L Corp.                         |                 |
+|      000 | R Corp. 4th Pack Reindeer                       | Standard                                    | Gloom             | R Corp.                                 | Charge, Sinking |
+|      000 | The Ring Fauvist Docent                         | Season 7: Kumo no ito · oti on akA [Twining | Glut.             | The Fingers, Docent, The Ring, School   | Bleed, Sinking  |
+|          |                                                 |   Threads]                                  |                   |   of Fauvism                            |                 |
+|      000 | The House of Spiders: The Thumb Nursefather     | Season 7: Kumo no ito · oti on akA          | Sloth             | Sottocapo, The Fingers, Smoke War, War  | Burn, Tremor    |
+|          |                                                 |                                             |                   |   Hero, The Thumb, The House of         |                 |
+|          |                                                 |                                             |                   |   Spiders, Le Sette Famiglie            |                 |
+|      000 | Haute Couture:: Alteration Shop                 | Season 8: Punctum                           | Pride             | Sisyphe                                 | Charge, Tremor  |
 
 ## Profile
 
 ### 0 LCB Sinner — Rodion
+Standard
 
-> Rodion’s 1st Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 78 (+2,69 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | Standard                                                  |
+| HP                        | 78 (+2,69 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Limbus Company, LCB                                       |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Strike Down
 
@@ -151,22 +158,21 @@ On hit, inflict 1 Bleed at a 50% chance.
 - **Defeat Wail:** You coulda done better~ Just saying, not my fault.
 
 ### 000 Kurokumo Clan Wakashu — Rodion
+Standard
 
-> Rodion’s 2nd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 86 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Black_Cloud                                                |
-| Słowa kluczowe            | Bleed, Poise                                               |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 86 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | Syndicate, Kurokumo Clan                                  |
+| Słowa kluczowe            | Bleed, Poise                                              |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Sharpened Blade
 
@@ -286,22 +292,21 @@ At 5+ [Poise], counter skills use Skill 3.
 - **Defeat Wail:** Things just don’t work out sometimes~ It’s not my sword’s fault.
 
 ### 00 LCCB Assistant Manager — Rodion
+Season 1: Orientation
 
-> Rodion’s 3rd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 63 (+2,17 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                         |
-| Słowa kluczowe            | —                                                          |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 1: Orientation                                     |
+| HP                        | 63 (+2,17 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Limbus Company, LCC                                       |
+| Słowa kluczowe            | —                                                         |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Bludgeon
 
@@ -395,22 +400,21 @@ Deal +10% damage to enemies that used defense skills this turn.
 - **Defeat Wail:** Pah… Mission failed. Tsk, talk about a downer.
 
 ### 00 N Corp. Mittelhammer — Rodion
+Season 1: Orientation
 
-> Rodion’s 4th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                      |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230309                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 1: Orientation                                     |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | N Corp., N Corp. Fanatic                                  |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230309                                                  |
 
 #### Umiejętność 1 (×3): Devoted Hammering
 
@@ -508,22 +512,21 @@ After an enemy is defeated, apply 1 [Haste] and 1 Damage Up next turn to the all
 - **Defeat Wail:** This… humiliation… will not be forgotten…
 
 ### 000 Rosespanner Workshop Rep — Rodion
+Season 2: Reminiscence
 
-> Rodion’s 5th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 2                                                          |
-| HP                        | 73 (+2,51 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Trouble_Shooter                                            |
-| Słowa kluczowe            | Tremor, Charge                                             |
-| Data aktualizacji         | 20230601                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 2: Reminiscence                                    |
+| HP                        | 73 (+2,51 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Fixer, Rosespanner Workshop                               |
+| Słowa kluczowe            | Tremor, Charge                                            |
+| Data aktualizacji         | 20230601                                                  |
 
 #### Umiejętność 1 (×3): Rev Up
 
@@ -638,22 +641,21 @@ When 1 ally with the slowest Speed triggers [Tremor Burst], increase the Stagger
 - **Defeat Wail:** Ha… This might can the contract…
 
 ### 00 Zwei Assoc. South Section 5 — Rodion
+Standard
 
-> Rodion’s 6th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 88 (+3,05 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Zwei                                                       |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20230713                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Standard                                                  |
+| HP                        | 88 (+3,05 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Tagi                      | Fixer, Zwei Association                                   |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20230713                                                  |
 
 #### Umiejętność 1 (×3): Careful Obstruction
 
@@ -752,22 +754,21 @@ At the start of the combat phase, 1 ally with the lowest HP percentage gains 1 S
 - **Defeat Wail:** Crap... Now I've got letters of explanation to write... Sniffle.
 
 ### 000 Dieci Assoc. South Section 4 — Rodion
+Standard
 
-> Rodion's 7th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 88 (+3,1 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Dieci                                                      |
-| Słowa kluczowe            | Sinking                                                    |
-| Data aktualizacji         | 20230921                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 88 (+3,1 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Wrath                                                     |
+| Tagi                      | Fixer, Dieci Association                                  |
+| Słowa kluczowe            | Sinking                                                   |
+| Data aktualizacji         | 20230921                                                  |
 
 #### Umiejętność 1 (×3): Illuminate Thy Vacuity
 
@@ -885,22 +886,21 @@ If this unit has 3 [Insight] at the end of the turn, remove 1 negative effect ap
 - **Defeat Wail:** Ugh, maybe I've been eating too much... I feel sluggish, too... I guess I shoulda studied harder...
 
 ### 000 Liu Assoc. South Section 4 Director — Rodion
+Standard
 
-> Rodion's 8th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 79 (+2,74 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Liu                                                        |
-| Słowa kluczowe            | Burn                                                       |
-| Data aktualizacji         | 20240307                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 79 (+2,74 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Tagi                      | Fixer, Liu Association                                    |
+| Słowa kluczowe            | Burn                                                      |
+| Data aktualizacji         | 20240307                                                  |
 
 #### Umiejętność 1 (×3): Flaming Fists
 
@@ -1024,22 +1024,21 @@ Combat Start: If all enemies have 6+ [Burn] Potency, apply 1 [Wrath DMG Up] to (
 - **Defeat Wail:** Welp, ya win some, ya lose some. Let's fill up with some food, train hard, and try again! I'm sure we'll get 'em next time.
 
 ### 00 T Corp. Class 2 Collection Staff — Rodion
+Standard
 
-> Rodion's 9th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 86 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | T_Corp                                                     |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20240627                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Standard                                                  |
+| HP                        | 86 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Envy                                                      |
+| Tagi                      | T Corp.                                                   |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20240627                                                  |
 
 #### Umiejętność 1 (×3): Prepare To Collect
 
@@ -1169,22 +1168,21 @@ To 1 ally with the fastest Speed: Clash Power +1 when Clashing against targets t
 - **Defeat Wail:** We failed this mission, but don't be too hard on yourself. We'll... take our time and try it again. From the start.
 
 ### 000 Devyat' Assoc. North Section 3 — Rodion
+Standard
 
-> Rodion's 10th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 81 (+2,88 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Devyat                                                     |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20240919                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 81 (+2,88 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | Fixer, Devyat' Association                                |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20240919                                                  |
 
 #### Umiejętność 1 (×3): Courier Trunk - Decay Knife
 
@@ -1358,22 +1356,21 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Rupture] 
 - **Defeat Wail:** ... W-we gotta try this fight again now. C'mon, let's go at 'em right now. I might be late for delivery, for real... T-then...
 
 ### 000 The Princess of La Manchaland — Rodion
+Season 5: Oblivion
 
-> Rodion's 11th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 79 (+2,73 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | La_Mancha_Land                                             |
-| Słowa kluczowe            | Bleed, Rupture                                             |
-| Data aktualizacji         | 20241114                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 5: Oblivion                                        |
+| HP                        | 79 (+2,73 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Bloodfiend, Second Kindred, La Manchaland                 |
+| Słowa kluczowe            | Bleed, Rupture                                            |
+| Data aktualizacji         | 20241114                                                  |
 
 #### Umiejętność 1 (×3): Begone...
 
@@ -1591,24 +1588,23 @@ To 1 ally that has the highest [Bleed] Potency at Turn End: Reduce the ally's [B
 - **Defeat Wail:** ... Maybe this is a blessing in disguise. I often wondered if anyone would come along to put an end to the Parade. I suppose... I'll rest a little.
 
 ### 000 Heishou Pack - Si Branch — Rodion
+Season 6: Zàng Huā Yín
 
-> Rodion's 12th Identity
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Heishou Pack, Heishou Pack - Si Branch, H Corp.           |
+| Słowa kluczowe            | Rupture, Poise                                            |
+| Data aktualizacji         | 20250515                                                  |
 
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Black_Beast_Snake, H_Corp                                  |
-| Słowa kluczowe            | Rupture, Poise                                             |
-| Data aktualizacji         | 20250515                                                   |
-
-#### Umiejętność 1 (×3): Serpent Glint
+#### Umiejętność 1 (×3): Serpent Glint [巳閃]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1659,7 +1655,7 @@ Moneta 3: [On Hit] At 30+ [Poise], consume 10 [Poise] on self to Reuse Coin once
 Moneta 3: [On Hit] Inflict [Deathrite【Venom】]  
 Moneta 3: [On Crit] Gain 1 [Serpent Arm]
 
-#### Umiejętność 3 (×1): Serpent's Mortal Flurry
+#### Umiejętność 3 (×1): Serpent's Mortal Flurry [絶命巳亂]
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1688,7 +1684,7 @@ Moneta 3: [On Hit] Inflict +1 [Rupture] Count
 Moneta 3: [On Crit] Reduce [Deathrite【Venom】] on target by 1  
 Moneta 3: [On Crit] Reuse this Coin once (2 times per Skill)
 
-#### Obrona: Reversal Kick
+#### Obrona: Reversal Kick [反蹴]
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1745,22 +1741,21 @@ When 1 ally with the fastest Speed inflicts [Rupture] damage to an enemy, inflic
 - **Defeat Wail:** ... Looks like this lord's don't got much time left, either. Well, I never expected much from him anyway. I just have to butter up our next lord. And... and one day, I'll...
 
 ### 000 Lobotomy E.G.O:: The Sword Sharpened with Tears — Rodion
+Walpurgisnacht - VI
 
-> Rodion's 13th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9106                                            |
-| HP                        | 90 (+3,14 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | L_Corp                                                     |
-| Słowa kluczowe            | Charge, Sinking                                            |
-| Data aktualizacji         | 20250717                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Walpurgisnacht - VI                                       |
+| HP                        | 90 (+3,14 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
+| Słowa kluczowe            | Charge, Sinking                                           |
+| Data aktualizacji         | 20250717                                                  |
 
 #### Umiejętność 1 (×3): The Knight's Sanctuary
 
@@ -2138,22 +2133,21 @@ At -30 or less SP, +15% damage and +1 Final Power to Minus Coin Skills instead
 - **Defeat Wail:** I always screw everything up... and in the end, I'll fail to protect anything. Just... just end me, please... So I can't hold a blade ever again.
 
 ### 000 R Corp. 4th Pack Reindeer — Rodion
+Standard
 
-> Rodion's 14th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 86 (+2,4 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 35%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | R_Corp                                                     |
-| Słowa kluczowe            | Charge, Sinking                                            |
-| Data aktualizacji         | 20251218                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 86 (+2,4 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 35%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | R Corp.                                                   |
+| Słowa kluczowe            | Charge, Sinking                                           |
+| Data aktualizacji         | 20251218                                                  |
 
 #### Umiejętność 1 (×3): Energy Strike - 'That's What You Get for Giving Us Holiday Shifts!'
 
@@ -2310,22 +2304,21 @@ At less than 35% HP, Base Attack Skills gain Final Power +1
 - **Defeat Wail:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
 ### 000 The Ring Fauvist Docent — Rodion
+Season 7: Kumo no ito · oti on akA [Twining Threads]
 
-> Rodion’s 15th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 71 (+2,6 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                           |
-| Słowa kluczowe            | Bleed, Sinking                                             |
-| Data aktualizacji         | 20260416                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads]      |
+| HP                        | 71 (+2,6 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | The Fingers, Docent, The Ring, School of Fauvism          |
+| Słowa kluczowe            | Bleed, Sinking                                            |
+| Data aktualizacji         | 20260416                                                  |
 
 #### Umiejętność 1 (×3): Vehement Overpainting
 
@@ -2602,22 +2595,21 @@ Apply the following effects to the Identity with the earliest Deployment order:
 - **Defeat Wail:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
 
 ### 000 The House of Spiders: The Thumb Nursefather — Rodion
+Season 7: Kumo no ito · oti on akA
 
-> Rodion’s 16th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 66 (+3,03 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60%                                                        |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Thumb_Finger, Spider_House, Sevenfamilies_Canceled         |
-| Słowa kluczowe            | Burn, Tremor                                               |
-| Data aktualizacji         | 20260625                                                   |
+| Parametr                  | Wartość bazowa                                                                                  |
+| ------------------------- | ----------------------------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                                             |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                                              |
+| HP                        | 66 (+3,03 za poziom)                                                                            |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                                           |
+| Poziom obrony             | poziom +0                                                                                       |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)                                       |
+| Progi Przełamania (HP)    | 60%                                                                                             |
+| Grzech wyróżniony         | Sloth                                                                                           |
+| Tagi                      | Sottocapo, The Fingers, Smoke War, War Hero, The Thumb, The House of Spiders, Le Sette Famiglie |
+| Słowa kluczowe            | Burn, Tremor                                                                                    |
+| Data aktualizacji         | 20260625                                                                                        |
 
 #### Umiejętność 1 (×3): Colpi di Taglio
 
@@ -3059,22 +3051,21 @@ Base Skills deal +1% damage for every 2 [Burn] on the main target (max 15%)
 - **Defeat Wail:** You... you little...! Heathcliff... You... You dare betray me, after everything...? Gah...
 
 ### 000 Haute Couture:: Alteration Shop — Rodion
+Season 8: Punctum
 
-> Rodion's 17th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 8                                                          |
-| HP                        | 72 (+3,03 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 4–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Sisyphe                                                    |
-| Słowa kluczowe            | Charge, Tremor                                             |
-| Data aktualizacji         | 20260924                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 8: Punctum                                         |
+| HP                        | 72 (+3,03 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 4–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Sisyphe                                                   |
+| Słowa kluczowe            | Charge, Tremor                                            |
+| Data aktualizacji         | 20260924                                                  |
 
 #### Umiejętność 1 (×3): Retouche
 

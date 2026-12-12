@@ -1077,7 +1077,7 @@ From what I can tell, Faust has always been operating based on information she r
 **Faust:** ... that the Bloodfiend is just as desperate as we are.
 **Faust:** Thus the only option that remains at present is to... compromise.
 **Cassetti:** You there... Looks like thou art the one who's been regenerating your friends...
-**Cassetti:** Stop... stop doing that, alright? Don't heal a single one them.
+**Cassetti:** Stop... stop doing that, alright? Don't heal a single one of them.
 **Cassetti:** Or I'll smash your precious key to pieces!
 **Don Quixote:** M-Manager Esquire...
 **Don Quixote:** Compromise...? To compromise with a villain as vile as that cur...!

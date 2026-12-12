@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10508_1].dlg": {
+      "pl": "Sam się… osaczyłem.",
+      "kr_sha256": "6f18897f0f7db021f3a8c42c58352c43612c116e12e83e39905e66979ffd5750",
+      "en_sha256": "0e2fb28464d1d9a5facdeaad4229876560161d30886f986332459c8f94f3f70e"
+    },
     "dataList[id=battle_clear_10508_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10508_1].dlg": {
+      "pl": "Zaciekle, ale dobra końcówka. Teraz możemy szukać drogi do przetrwania.",
+      "kr_sha256": "f398049223d07d60af8e1ae5cbba0b47d5ef9460047957cac4ebc70461f53032",
+      "en_sha256": "fd55dfacff2207123a4364a58e11d5cf595e3d80fc2e6cde33a500bc489eacdf"
     },
     "dataList[id=battle_clear_ex_10508_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10508_1].dlg": {
+      "pl": "Ruch rozstrzygający zadziałał. Przewaga była całkowicie po naszej stronie. Oby nie stracić tego impetu, dopóki nie znajdziemy miejsca, by osiąść.",
+      "kr_sha256": "7f60db04d0809aec1987bd40e18025ad487f5edd2c3cf9589f9be1ee1ad3663c",
+      "en_sha256": "4c97b9897ba42da2b602664f03b4e9aa61840a2ec93409783759b26b8e83fa71"
+    },
     "dataList[id=battle_dead_10508_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10508_1].dlg": {
+      "pl": "Ach… Nie będę mógł… spojrzeć druhom w oczy.",
+      "kr_sha256": "135bf4a4b996933b4deafdcc2c602c09f21e97c6dee4ce26604ab0437d9bcac1",
+      "en_sha256": "40ea2de90543c9b5f675f9cd896e1d76db97fa280e3928372ea42f0256f74e15"
     },
     "dataList[id=battle_defeat_10508_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10508_1].dlg": {
+      "pl": "Był przegrywający ruch. I tak na ciele przybywa mi kolejna blizna po ostrzu.",
+      "kr_sha256": "4062f78c6d0e23bdff290c2f0eb3f718b31b7c40db65f863e9908b0000ece606",
+      "en_sha256": "85401142b0972eb4bc90bd7425f7167b67d1357fd8ad36a30cc74583ddc8c16c"
+    },
     "dataList[id=battle_endcommand_10508_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10508_1].dlg": {
+      "pl": "Jeśli ciąć, to stawiając życie na szali.",
+      "kr_sha256": "912f839eb5c93a063329cbc2e8359410d402fdde4564af5fe2557eb2779e516c",
+      "en_sha256": "824ac3eaf7f5ff61c396dc1ca45e4857ef9680838755ac6f7e11140614246655"
     },
     "dataList[id=battle_enemy_break_10508_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10508_1].dlg": {
+      "pl": "Rozciąć ciało,",
+      "kr_sha256": "2fcdfa5f964d42699b1d4db7c17b6b5d954314b45d1dd301b24616d84df029f1",
+      "en_sha256": "67450b95771a9f93424e97b206a6d4c69feca42f109c60744a9430fee0c26732"
+    },
     "dataList[id=battle_kill_10508_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10508_1].dlg": {
+      "pl": "zmiażdżyć kości.",
+      "kr_sha256": "2208dd3a4b7431e22a3b912cfa72250103f48f6c54330c774b9504ebf2b684c0",
+      "en_sha256": "a31abaeb2c6c42c4861004635edc9103ee892796a0d8472be09f3cc9b2e18e14"
     },
     "dataList[id=battle_select_10508_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10508_1].dlg": {
+      "pl": "Podpowiedzi są zakazane.",
+      "kr_sha256": "dc2fc6eda5c4f7d7d1110239f8c8b4e2c4c8345bc20a3062ff2a09b8886cf7fb",
+      "en_sha256": "cc5883be823effa998cae290471b81873d3be7f6a8bf8f70f13ca2ade98ad20c"
+    },
     "dataList[id=battleentry_10508_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10508_1].dlg": {
+      "pl": "Ruch.",
+      "kr_sha256": "ea9fb797282256e9f453b22bce22c8e3f1a1d13d7dd43a223291628f0ec4e4bf",
+      "en_sha256": "afe49e5dc2d7622ac9e637d18962f5c4d4d4fa5a6e87ba3a7b391cc157b11c35"
     },
     "dataList[id=choice_fail_n_10508_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10508_1].dlg": {
+      "pl": "Fatalny ruch.",
+      "kr_sha256": "43340c48120878e2753574a7a0e319c30f262e536f6fb1880bbb20e715fb79fb",
+      "en_sha256": "0c40933eccaf6fb351dd930c3ca2069712b6fb4bbb520b504d6c78336bfbfb2d"
+    },
     "dataList[id=choice_success_p_10508_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10508_2].dlg": {
+      "pl": "Znakomity ruch.",
+      "kr_sha256": "12f69956ed03c4c564dbece76770608c91cb0de17a5a10e1dc056a0debb94bd1",
+      "en_sha256": "966e232707e31ee3772b237201bd834e7f79b8e4edbb8691805699c26232b253"
     },
     "dataList[id=formation_10508_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10508_1].dlg": {
+      "pl": "Stawiam na punkt gwiazdy.",
+      "kr_sha256": "1d5b2c89ac40ab1d4bffcd39ecec59fdf7a885045f03e006d780dc10fa58d0a0",
+      "en_sha256": "ed2c4768c0080935475c271841e09228050d3f881a54fbbdaac8e37ba4ff0bff"
+    },
     "dataList[id=gacksung_10508_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10508_1].dlg": {
+      "pl": "Ilu by nie przysłali zabójców, dla mnie to tylko jeden ruch na planszy.\nMój ruch jeszcze się nie skończył… Odpowie pan?",
+      "kr_sha256": "872b6e70c2ec6bdfb7f484687350ce3ff22605855f8c51da8b63fac34dac4021",
+      "en_sha256": "de830191cfbc4fe06c776dea2ff8fd684d05c3468814af59de88a4c917a6c67a"
     },
     "dataList[id=get_10508_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10508_1].dlg": {
+      "pl": "Nie stawia pan kamienia. Hm. W tym położeniu pozostaje nam tylko poddać partię.",
+      "kr_sha256": "76557daab2dd56f0fe83f1b27b7959dc086a143697283c4448b300384b7e6f87",
+      "en_sha256": "17f24b010fc0b86f74c353460cd15539f560d5f209ac1895048315c9c0ed7faa"
+    },
     "dataList[id=lobby_morning_10508_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10508_1].dlg": {
+      "pl": "Ranek należy zaczynać wcześnie. Jest wiele do przemyślenia i wiele do zrobienia.",
+      "kr_sha256": "a1e164f403fddb9699131782852e8458a75e5a41869496e1ef3e6cafeddf8d37",
+      "en_sha256": "6f92b862504f82dd7cfbc3f9a2162a63661b76f4c40072fc7920e68d39b6c9c2"
     },
     "dataList[id=lobby_night_10508_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10508_1].dlg": {
+      "pl": "Przy silnym świetle księżyca należy uważać. Nie należy pokazywać ran, które nosi się na ciele.",
+      "kr_sha256": "d55dff2af5241807dd4192c5988e146aa8299c42bbb132cf428795f72d9beeb7",
+      "en_sha256": "bcc6037b46b0918234d42b9f8699bbd2f1362f39aff5bd17397b17ad35e71465"
+    },
     "dataList[id=lobby_noon_10508_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10508_1].dlg": {
+      "pl": "Jeśli grafik jest wolny, może partia? Potrzebuję chwili, by uporządkować myśli.\nTrzeba się zastanowić, gdzie się osiedlimy.",
+      "kr_sha256": "cd63c2df33d13c699c770d23ba298db241007ee091c6a9c51cf79550ee6b332a",
+      "en_sha256": "c9547d5eb3f2dcf96c6e330dab4f7b6a1dea58128c01cbfb354499c7bf6f8968"
     },
     "dataList[id=neglect_10508_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10508_1].dlg": {
+      "pl": "…Hm. Zaczynam odliczanie.",
+      "kr_sha256": "d78a4fedd067f21a799ca054611caa662dde8a729b2e487cd170d4fda4343c65",
+      "en_sha256": "6da7ea45aa8ff0109795d8ae972891c20136d41e03a256572b2b7639a60ae31c"
+    },
     "dataList[id=smalltalk_10508_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10508_1].dlg": {
+      "pl": "Władając mieczem, nie wolno się wahać. Wahanie oznacza… że miecza używało się za mało. Należy przyłożyć się do ćwiczeń.",
+      "kr_sha256": "488c2f66d5aa0a01433669ba35d9d12244413af4011cf3e77aea2acb38d280f8",
+      "en_sha256": "cb846e4d984a4ac3fe0aa5a3bde63574ad144aed1331c1b7f5c798b6756a95ec"
     },
     "dataList[id=smalltalk_10508_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10508_2].dlg": {
+      "pl": "Go to gra odpowiednia, by zbadać, jak walczyć z przeciwnikiem, który siedzi naprzeciw.\nWraz z kolejnymi ruchami samo odczytuje się, co przeciwnik myśli.",
+      "kr_sha256": "9289c97eb2d2983806f5b1a581c6c333884621e46703e91f04edc937d9f2e77f",
+      "en_sha256": "d65e3b755beb8dbd1021cb54beae8f9233794a5ef69f9e8e59361e9b19ef04a5"
+    },
     "dataList[id=smalltalk_10508_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10508_3].dlg": {
+      "pl": "Wkrótce chyba wybuchnie wielki zamęt. Powierzono mi ochronę, więc będę bronić do końca… Ale być może stracimy miejsce w S Corp.\nTen, kogo mam chronić, ja i druhowie.",
+      "kr_sha256": "49f56ab8304483239b2473903a1f0129c9f3c82b4300b112bfc49f111de0698d",
+      "en_sha256": "8c4518d1a8ddacdf2c0c410d65fecf9604a0c078c47f55cc68a74435d6031a1b"
     },
     "dataList[id=smalltalk_10508_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10508_4].dlg": {
+      "pl": "Gdy ktoś mi kiedyś powiedział, że będę żyć jak tułacz, prychnąłem… A teraz naprawdę czeka mnie życie wędrowca.",
+      "kr_sha256": "b29226701102634769101930fec922740189cd4d1d9abfb2bccc24f3b36781fb",
+      "en_sha256": "68a42378aea50d54e9b63a0f7bb02d50fe634a4acae429b2dbc4fe067c95a958"
+    },
     "dataList[id=smalltalk_10508_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10508_5].dlg": {
+      "pl": "Rozciąć ciało, przeciąć kość. To znaczy, że przy każdym cięciu trzeba się skupić tak, by przeciąć aż do kości.\nProszę patrzeć i zapamiętać ciałem.",
+      "kr_sha256": "e4021da31d41118540fa7b2e1701e9ebe19a56e47e232e237d5de788d09419da",
+      "en_sha256": "e97cffae4c0d71e15eeb05ef7e22ff7e6c22075e025231552110cb497f71182e"
     }
   }
 }

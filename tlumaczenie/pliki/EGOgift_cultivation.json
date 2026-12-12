@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=9819].desc": {
-      "pl": "Na początku pierwszej tury walki: Tożsamości z Podstawowymi Umiejętnościami ataku nakładającymi [Combustion] zyskują 5 [Combustion] i odzyskują 8 SP\n\nTożsamości frakcji Heishou - Gałąź You mają Maks. HP ograniczone do 49%; w zamian otrzymują o 50% mniej obrażeń i o 50% mniej leczenia (z wyjątkiem leczenia z Darów E.G.O)",
+      "pl": "Na początku pierwszej tury walki: Tożsamości z Podstawowymi Umiejętnościami ataku nakładającymi [Combustion] zyskują 5 [Combustion] i odzyskują 8 SP\n\nTożsamości frakcji Heishou - Gałąź You mają Maks. HP ograniczone do 49%; w zamian otrzymują o 50% mniej obrażeń i o 50% mniej leczenia (z wyjątkiem leczenia z E.G.O Gift)",
       "kr_sha256": "c052a88e44a6d509ca1ea45f468d94b370c44987a1dc9cfc9687a548f568e764",
       "en_sha256": "84a5f135e52e81a3b92e581a496de1e1718a501e2646537c69632994a200841f",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=9820].simpleDesc[abilityID=98201].simpleDesc": {
-      "pl": "Nakłada Siłę Wstrząsu proporcjonalną do Prędkości; następna tura zyskuje Poziom Obrony",
+      "pl": "Nakłada Siłę Drżenia proporcjonalną do Prędkości; następna tura zyskuje Poziom Obrony",
       "kr_sha256": "720a439495f93db1dbed310e7470af3bfab4f3d210e1be9483b6b928d8c13746",
       "en_sha256": "f5db237ffe0078fae7df847d25bfd7e98d5c8709801b8b067f2bc8154dd232ea",
       "origin": "ai"
@@ -85,9 +85,9 @@
       "origin": "ai"
     },
     "dataList[id=9821].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nGdy inni sojusznicy trafią wroga Atakiem Jednostronnym, następna tura zyskuje 1 [AttackUp] (każda Tożsamość wywołuje to 1 raz na turę; efekt działa maks. 6 razy na turę)\n\nGdy inni sojusznicy wykonają [RetreatForCommon], następna tura zyskuje 1 [SlashResultUp] i 1 [SlashDamageUp] (maks. 1 raz na turę)\n\nJeżeli wszystkie powyższe warunki są spełnione, następna tura zyskuje 1 [ResultEnhancement] (maks. 1 raz na turę)",
-      "kr_sha256": "95bdc036b02908aa6c7530d29afe6713a56a4ba6fff97b0112852351ab323697",
-      "en_sha256": "132bbc19c5edd175fa705aa606e64f7ff6f429e64ab0473dc25562c89849b448",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nGdy inni sojusznicy trafią wroga Atakiem Jednostronnym, następna tura zyskuje 1 [AttackUp] (każda Tożsamość wywołuje to 1 raz na turę; efekt działa maks. 6 razy na turę)\n\nGdy inni sojusznicy wykonają [RetreatForCommon], następna tura zyskuje 1 [SlashResultUp] i 1 [SlashDamageUp] (maks. 1 raz na turę)\n\nJeżeli wszystkie powyższe warunki są spełnione, następna tura zyskuje 1 [ResultEnhancement] (maks. 1 raz na turę)\n\n[Efekt tylko dla Władcy Hongyuan Hong Lu]\nPodstawowe Umiejętności zyskują Moc Monet +1 i Moc Bazową +2\n\nPodstawowe Umiejętności zyskują Moc Końcową +1 za każde 3 [HeishouSynergy] (maks. 3)\n\nNa początku następnej tury zyskuje <noparse>Wzrost Poziomu Ataku</noparse> równy liczbie Umiejętności użytych w tej turze przez Tożsamości z Watahy Heishou (maks. 7)",
+      "kr_sha256": "bf2ec8c3aec2a981917b9d47a9a648f1a77b4b4e36596f68ac7426c8feadc881",
+      "en_sha256": "3d2b94a097082ee5b9ba42fedbd3c64f85e418dc021125c54cc6ae431955a0dd",
       "origin": "ai"
     },
     "dataList[id=9821].name": {
@@ -169,15 +169,27 @@
       "origin": "ai"
     },
     "dataList[id=9825].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #6]\n\nGdy wygra Starcie Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) nakładającą Siłę lub Licznik [Burst], leczy 20 HP, a następna tura zyskuje 3 [AttackUp] i 3 [DefenseUp] (maks. 1 raz na turę)\n- Frakcja Kandydata na Głowę Rodu dodatkowo nakłada na wszystkich sojuszników, łącznie z tą jednostką, 1 [Agility], 1 [Protection] i 3 [AttackUp] następnej tury",
-      "kr_sha256": "a9ead7f945fa417a6a68dde9f088a9d8cc1b5368f0b68c6078a01cfc0d03363c",
-      "en_sha256": "256b721fe10f27d4b32cf5543bae26d7c1e4b4bd529a3f595a30ce46adeb2854",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #6]\n\nGdy wygra Starcie Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) nakładającą Siłę lub Licznik [Burst], leczy 20 HP, a następna tura zyskuje 3 [AttackUp] i 3 [DefenseUp] (maks. 1 raz na turę)\n- Frakcja Kandydata na głowę rodu dodatkowo nakłada na wszystkich sojuszników, łącznie z tą jednostką, 1 [Agility], 1 [Protection] i 3 [AttackUp] następnej tury\n\n[Efekt tylko dla Tożsamości Kandydat na głowę rodu Ishmael]\nPrzy trafieniu Monetą Podstawowej Umiejętności zwiększa o 2 Licznik losowego statusu spośród [Combustion], [Laceration], [Vibration] i [Sinking] (2 razy na Umiejętność na turę)\n\nPrzy użyciu „Szkarłatny cios - Inicjacja” na wroga nakłada 1 [HitResistDown] i 2 [SlashResistDown]",
+      "kr_sha256": "a02a8e070571ae1a3a530a01a3e0cf5f23af6fda594f350e6b43fcfc58699343",
+      "en_sha256": "d6bcfb1c71d434e666f604691f13d54a5c49f2f62f674fc17a810b62cb979d97",
       "origin": "ai"
     },
     "dataList[id=9825].name": {
       "pl": "Szlifowanie: Tnij, Piłuj, Rzeźb, Poleruj (切磋琢磨)",
       "kr_sha256": "96710a0151a898fe0313e015847e1f22635f8bd201033695a82155a3d3f87914",
       "en_sha256": "21510506f4f8bd56cbd0b1211f543aad935f2a5fa1943416f6befe4e36d5ada5",
+      "origin": "ai"
+    },
+    "dataList[id=9825].simpleDesc[abilityID=98251].simpleDesc": {
+      "pl": "Zwiększa Licznik losowego statusu spośród [Combustion], [Laceration], [Vibration] i [Sinking]",
+      "kr_sha256": "65b74c73d644ea5f2c071fb8a6d39f23db972f02eef9325c98d60731d8380b4d",
+      "en_sha256": "2e97e4fff490cd0c06da60a9bd1015578cf78be662c7e22580fb5eb66fc4d821",
+      "origin": "ai"
+    },
+    "dataList[id=9825].simpleDesc[abilityID=98252].simpleDesc": {
+      "pl": "Nakłada [HitResistDown] i [SlashResistDown]",
+      "kr_sha256": "5ecc35e0b2f60ee086dcf17aeaff8524b1d18ec3c665d21847be8fd2a1edef16",
+      "en_sha256": "ca6893798fd9a7cc8f861ca09a152eea8174a30b511ef08cf97df0b4071336f3",
       "origin": "ai"
     },
     "dataList[id=9825].simpleDesc[abilityID=9825].simpleDesc": {
@@ -205,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=9827].desc": {
-      "pl": "Ilość wytwarzanej Krwawej Uczty w walce jest dwukrotnie większa\nUmiejętności nakładające Siłę, Licznik [Laceration] lub Szczególne Krwawienie: na koniec ataku leczy HP równe 30% zadanych obrażeń HP (maks. 20)\n- Jednostka, która leczyła się tym efektem, na początku następnej tury zyskuje 1 [Enhancement] (maks. 2)\n\nZa każde 50 [BloodDinner_Common_Accumulation] wszyscy sojusznicy na początku następnej tury zyskują 1 [AttackUp] (maks. 5)\nJednostki La Manchaland dodatkowo zyskują 1 [AttackUp] za każde 30 własnego [BloodDinner_Accumulation] na początku następnej tury (maks. 3)",
+      "pl": "Ilość wytwarzanej Krwawej uczty w walce jest dwukrotnie większa\nUmiejętności nakładające Siłę, Licznik [Laceration] lub Szczególne Krwawienie: na koniec ataku leczy HP równe 30% zadanych obrażeń HP (maks. 20)\n- Jednostka, która leczyła się tym efektem, na początku następnej tury zyskuje 1 [Enhancement] (maks. 2)\n\nZa każde 50 [BloodDinner_Common_Accumulation] wszyscy sojusznicy na początku następnej tury zyskują 1 [AttackUp] (maks. 5)\nJednostki La Manchaland dodatkowo zyskują 1 [AttackUp] za każde 30 własnego [BloodDinner_Accumulation] na początku następnej tury (maks. 3)",
       "kr_sha256": "14b0de480277a7761c4c6fb463b60339efaa79badf3d67c58b74c1f2c6beddb2",
       "en_sha256": "d5de99251e75d68e58b86c04eb543a022a32503c622df3ce7a0f6abc1e6cad22",
       "origin": "ai"
@@ -235,13 +247,13 @@
       "origin": "ai"
     },
     "dataList[id=9827].simpleDesc[abilityID=9827].simpleDesc": {
-      "pl": "Generuje więcej Krwawej Uczty",
+      "pl": "Generuje więcej Krwawej uczty",
       "kr_sha256": "c416021c74cf85b801b9f395f9f1fc6d022c2923f8ad99debda283cca43aca51",
       "en_sha256": "ea490f6aeea2904f07099228b1199ce5b5ffef8dd360d98791895a05e0e58410",
       "origin": "ai"
     },
     "dataList[id=9828].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\nPrzy użyciu Umiejętności zużywającej [Bullet] działają następujące efekty:\n- Następna tura zyskuje 3 [Agility] (1 raz na turę)\n- Przy trafieniu: wywołuje [VibrationExplosion] i zużywa 1 Licznika [Vibration] (2 razy na turę)\n- Przy trafieniu po wygranym Starciu: jeżeli cel ma jednocześnie [Combustion] i [Vibration] (łącznie ze Szczególnym Podpaleniem i Szczególnym Wstrząsem), zadaje obrażenia Gniewu równe sumie Sił [Combustion] i [Vibration]. (2 razy na turę)\n\nPrzy Rezonansie Gniewu 4+ działają następujące efekty:\n- Umiejętności Gniewu przy użyciu zyskują +2 Moc Monety\n- Przy trafieniu, jeżeli zużyto [Bullet], zadaje +30% obrażeń",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\nPrzy użyciu Umiejętności zużywającej [Bullet] działają następujące efekty:\n- Następna tura zyskuje 3 [Agility] (1 raz na turę)\n- Przy trafieniu: wywołuje [VibrationExplosion] i zużywa 1 Licznika [Vibration] (2 razy na turę)\n- Przy trafieniu po wygranym Starciu: jeżeli cel ma jednocześnie [Combustion] i [Vibration] (łącznie ze Szczególnym Oparzeniem i Szczególnym Drżeniem), zadaje obrażenia Gniewu równe sumie Sił [Combustion] i [Vibration]. (2 razy na turę)\n\nPrzy Rezonansie Gniewu 4+ działają następujące efekty:\n- Umiejętności Gniewu przy użyciu zyskują +2 Moc Monety\n- Przy trafieniu, jeżeli zużyto [Bullet], zadaje +30% obrażeń",
       "kr_sha256": "68103d592cb131729ebc5d1ee2d268df4300c5118b4a728d8497569314ef8c1c",
       "en_sha256": "510075387fad0145e4c5028c856a1edeaba489d3f9c3efdee3f45b25680fc251",
       "origin": "ai"
@@ -253,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=9828].simpleDesc[abilityID=98281].simpleDesc": {
-      "pl": "Wybuch Wstrząsu",
+      "pl": "Wybuch Drżenia",
       "kr_sha256": "4996b40ea1c0ef64f4e8663bf08b27ebdf8dc98c46ff19dcd40038b52c7e2186",
       "en_sha256": "e250b75ca1bc836cffb2612210b600afca13839efbd25864c75222028a4fd783",
       "origin": "ai"
@@ -283,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=9829].desc": {
-      "pl": "Podstawowe Umiejętności Obuchu: +1 do Mocy Monety; Tożsamości frakcji Środkowego zyskują zamiast tego +2 do Mocy Monety\nGdy sojusznik zostanie trafiony, wszyscy sojusznicy następną turę zyskują 2 [AttackUp] (maks. 3 razy na turę)\n\nPoniższe efekty działają dodatkowo, gdy w walce są co najmniej 3 Tożsamości frakcji Środkowego.\nPoczątek Walki: za każdą wartość Rezonansu Zawiści zyskuje 1 [Enhancement] i 1 [Protection] (maks. 3)\nGdy Tożsamość frakcji Środkowego użyje Podstawowej Umiejętności Zawiści, jej Monety zamieniają się w [SuperCoin], otrzymuje o 50% mniej obrażeń, a w tej i następnej turze zyskuje 2 [HitDamageUp]",
+      "pl": "Podstawowe Umiejętności Uderzenia: +1 do Mocy Monety; Tożsamości frakcji Środkowego zyskują zamiast tego +2 do Mocy Monety\nGdy sojusznik zostanie trafiony, wszyscy sojusznicy następną turę zyskują 2 [AttackUp] (maks. 3 razy na turę)\n\nPoniższe efekty działają dodatkowo, gdy w walce są co najmniej 3 Tożsamości frakcji Środkowego.\nPoczątek Walki: za każdą wartość Rezonansu Zazdrości zyskuje 1 [Enhancement] i 1 [Protection] (maks. 3)\nGdy Tożsamość frakcji Środkowego użyje Podstawowej Umiejętności Zazdrości, jej Monety zamieniają się w [SuperCoin], otrzymuje o 50% mniej obrażeń, a w tej i następnej turze zyskuje 2 [HitDamageUp]",
       "kr_sha256": "cd9be033d0a8799a56519a78e6d96206e11317a5ac846ce6e70c40ce938a8b9d",
       "en_sha256": "094950fc1c3bfad1672108c6b7c512817902a81f4a948d1af02f58d66dff3eb3",
       "origin": "ai"

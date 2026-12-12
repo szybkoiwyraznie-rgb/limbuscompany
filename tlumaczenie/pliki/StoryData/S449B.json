@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<color=#d4e1e8>Ach, a zatem…</color>",
+      "kr_sha256": "66db0d0b985de683d0dd96c577f15134d20e82253f939e1bacead3ac37d5599d",
+      "en_sha256": "cdc4439f004c2d1de6757bc1d8ccfdebca7ab34e1bbeeaebc4dbb33d16c5e6d9"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ciała martwe od dłuższego czasu chwiejnie dźwigają się z ziemi.",
+      "kr_sha256": "bec80248ea93282aecc10ae7b699ba4253053b878f9d8070af7c73d12635c4a0",
+      "en_sha256": "7d374dbfca2fb7092b6d33e75e75ba501814f14142aa7328a95b2c69dad0e16a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Większość z nich miała zniszczone narządy i ciała, więc zjawisko to można nazwać tylko “powrotem do życia”.",
+      "kr_sha256": "90cb31323856ce92651daff3149242b064b4b19d0912f84a79adaaee4c5841e7",
+      "en_sha256": "3af9ea285da9fbdc685c59c1521f998e4e438a497a6f0bd4a6a9d3543ce31604"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ha, ale żeby wskrzeszać umarłych… to już przecież brednie. Podobno nawet ampułki HP K Corp. tego nie potrafią?",
+      "kr_sha256": "466ff2581417623da36a3bca06a89bf270cea493c40d8e193825811558e251c4",
+      "en_sha256": "9cbd5f52b0fc15b2a7955c701f5554f2e6108183dc427c379a51c1566cef037c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Trudno przypuszczać, by nigdy nie istniała technika czy Osobliwość zdolna w pełni wskrzesić zmarłego.",
+      "kr_sha256": "536f8360a5d2cfb1c41e1a5420c594e77c86f9c18f17f7c72e3a3eb37e2b79b1",
+      "en_sha256": "e09f30c69e428f3c2f67955b642d5bf54a05496bf3843ad84b39c3a0ee2a62c0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ale o takiej technice… nie słyszałam nawet w czasie wojny.",
+      "kr_sha256": "d0efc677841b81fbc525540bd92ee3180100ba886e8569346249620aadab44fe",
+      "en_sha256": "a37c8ad546e3eb685b96a5e5755f0cd19d062da9ae563b95f6cf6eed5d8a2046"
+    },
+    "dataList[id=15].content": {
+      "pl": "A zatem… to technika, która nie może się szerzyć w Mieście. …Ta sytuacja zapewne… Głowa…",
+      "kr_sha256": "2ab4b8d53727ba197b1237fe3ca005a6af900417ae903f7f22bb8462d45bd6b8",
+      "en_sha256": "376deb13e47f8b1c442367d7d0684b588cc0aebad88087d529a5f1c23bc6bb58"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak. Możliwe, że narusza nawet Tabu ustanowione przez Głowę.",
+      "kr_sha256": "24e587c8e746d5037ea12a196b16b823cdf517f1288d0ac52a4cf5dd8e1338a6",
+      "en_sha256": "ff1766b05628a6c5e5f3c9e5cd9e319373a73ad4aadf94920356007cc84da08e"
+    },
+    "dataList[id=17].content": {
+      "pl": "To zupełnie co innego niż w Limbus Company… niż w przypadku nas, którzy doświadczamy wskrzeszenia dzięki synchronizacji z Dantem.",
+      "kr_sha256": "2c7cb83a0518dd7bd45c49851bce191ceac795558d202e24520af5f95b954d41",
+      "en_sha256": "97add45d332f7ea52538cfa538b6a592fc53f5992a7eb95784721480bf9a7e1e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Inne. I niewłaściwe.",
+      "kr_sha256": "a955eddf797fa6ec6529a72fea2d5f8e3c95cea299f0f7a7a70ee82e99ec3aaf",
+      "en_sha256": "e0984a395beb14f62108487a7a479c9badcb7a488bdfc992c528a70c564dbe86"
+    },
+    "dataList[id=19].content": {
+      "pl": "W odróżnieniu od nas to nie jest pełna regeneracja. Oni po prostu…",
+      "kr_sha256": "a0031b8f6a07b1b0d760831e50c3becd7ee7a55fc7ed5731400c255b050805f4",
+      "en_sha256": "444fd2853aff369ca190924af39dbcc2fb0e34e1848bc73ed9cc03c0d64b5532"
+    },
+    "dataList[id=1].content": {
+      "pl": "<color=#d4e1e8>czyżbym wciąż był “niczym”?</color>",
+      "kr_sha256": "29c47d2f130a643f7bfb43eb6f27173391f0cae1e159537523c3f892c14aa6c5",
+      "en_sha256": "a49ce94a2153595a92e0f3f9e6d32e6251eb5a5233f407b4f7e8e868b84e84e2"
+    },
+    "dataList[id=20].content": {
+      "pl": "Po prostu żyją i nic ponadto. Nie widać u nich świadomości ani rozumu.",
+      "kr_sha256": "7c54c0b9983eb9f99fdca654dcf80d7849d4c4f7554005ad112bf285647530a2",
+      "en_sha256": "38d481f0f1b4b8be00c64179a2afe4943bec428f28a31a1dac711cd608ea1ebf"
+    },
+    "dataList[id=21].content": {
+      "pl": "Czyli… na odwrót, dopiero wskrzeszenie i jaźni, i ciała… mogłoby naruszać Tabu Głowy, co?",
+      "kr_sha256": "3ed51ca1d137967495f9d0ac6801e10fa629e4b99c589b347a0eed5088224f95",
+      "en_sha256": "46f649a423a8d3384256dc86d3815a82381064b5deb26cf639675e1ed1771e74"
+    },
+    "dataList[id=22].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ostry złoty blask gaśnie, a przestrzeń zaczyna się marszczyć i wykrzywiać.",
+      "kr_sha256": "d61f9aa6261b181a7776592f43f3ffe2d09df14948bbae98f791847737c62c32",
+      "en_sha256": "0dd8554743180b31b54d3537e77861e32b9d780cab1537612b193c3e702682a9"
+    },
+    "dataList[id=3].content": {
+      "pl": "Złota Gałąź ma nawet taką moc? Chyba jeszcze nie weszliśmy do Głębi Jaźni… a ona potrafi przekształcić nawet istniejącą przestrzeń?",
+      "kr_sha256": "3b2cbb79b7e0eb538dd7a3f00fafc5e6069844c880680adc500eaeddb33d365c",
+      "en_sha256": "f6c5ffd3ba29ef8d8ac3fc1c97b07becc6e0536e7ac4c30505c02907afdf01a8"
+    },
+    "dataList[id=4].content": {
+      "pl": "Okazywanie zdumienia i zadawanie pytań przy każdym zjawisku związanym ze Złotymi Gałęziami nie ma sensu.",
+      "kr_sha256": "db8684b61257896c62242c1f26166a05d2b099c630b805c51a65cf91418c44ca",
+      "en_sha256": "85af129ddcf49c96f318d168766d51a069fab9e452d01c95e3199c9e7ddca5d4"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zarówno dla państwa, jak i dla Faust… to, co dzieje się teraz na naszych oczach, jest czymś, czego wszyscy jesteśmy pierwszymi świadkami.",
+      "kr_sha256": "945c9204f26542473907aad0b5b98b8daf8b2fff9933ce3aebff4bfab680bcf5",
+      "en_sha256": "763743e673c7a3fe8a72c225a7a003aba965b4e79c2c91e2fe6bc17c29df1883"
+    },
+    "dataList[id=6].content": {
+      "pl": "Rachunek prawdopodobieństwa podpowiada, że i dalej będą się działy rzeczy, których nikt nie zna.",
+      "kr_sha256": "c64429ee0eca60d32ec053804792b0f7d65e84fe4ae421c8a7b0cb78d6e16f24",
+      "en_sha256": "c1bcadff4e44f9997f760fc0f612471011d0cc97eb0bb0402a1fb5942ec8ede1"
+    },
+    "dataList[id=7].content": {
+      "pl": "No właśnie… przecież tam…",
+      "kr_sha256": "3ca43b4df14b04e91e6ca5829442e9a7066eabd426db87eed48ec67ea0e6a079",
+      "en_sha256": "06e8efe71d7e9a4ac812bbe1feb760ebb643c5c2e451765fd4f4c63145053194"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ishmael nie zdołała wydobyć z siebie słowa, więc tylko wskazała palcem gdzieś w dal.",
+      "kr_sha256": "aac8fd1a54ea554fb2fc25708d2992d704c074d1bb086013249fb1f4eb4d72a8",
+      "en_sha256": "76e8f28f28edc73a366775d78319a6ac3c72cb287780a866b75eba908fbfaf91"
+    },
+    "dataList[id=9].content": {
+      "pl": "Że aż wskrzesza umarłych…",
+      "kr_sha256": "e3c02c3adbec186ae8bd7b6ae80b47ae6572c1f7b48122cb23a7ff4e88650de8",
+      "en_sha256": "ed25dd882c6c665ace519e746d6a8a24c0b46ba683b030c6f10772712e71229b"
+    }
+  }
+}

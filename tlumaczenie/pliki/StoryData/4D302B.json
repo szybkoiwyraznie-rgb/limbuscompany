@@ -1,0 +1,214 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Co ten przyjaciel, Gubo, chciał zrobić z pomocą Lustra?",
+      "kr_sha256": "74730b8c80f512633d66e2afccdaa1dedd64db9ebc6500bd584aaf1c6cfd8c14",
+      "en_sha256": "077ee88f423bcbaa1c6af2c6afa5a5aa045494f50e6a35b5c5599038718009f6"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ale uznałam, że najpierw grzecznie zapytać to kwestia szacunku wobec twojego przyjaciela.",
+      "kr_sha256": "fe934b2583510d004381ce449fbee1ad2e3bf3631a9985fd57aecada062eff95",
+      "en_sha256": "e81095fe05fabbc0bd19ec7e68e2d6e238ace4d790ff1de688eaee483ecc4c04"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ach, niech to zostanie naszym małym sekretem. Tylko we troje.",
+      "kr_sha256": "cb732b3eb927901cde319f2bbe67c41a221154968a18fd2103a1d2b7bb64835f",
+      "en_sha256": "c0e9d065822492996cb8ee897919f441dabcde007e9ec020d699fb1f2a734ae8"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Ci dwaj wciąż zwlekają z powrotem do Koła? Aseah, zdaje się, nie robi to żadnej różnicy. Za to ci dwaj są nieco kłopotliwi.",
+      "kr_sha256": "ee2682cba24ad830ee6f79d9e0c287d258b7094bf71ce21a53657679bf22f307",
+      "en_sha256": "2f5379c40b624dd799dc414061e576093d56814053840348d7ce2871fa27d8da"
+    },
+    "dataList[id=13].content": {
+      "pl": "Proszę się nie obawiać. Wkrótce się zdecydują.",
+      "kr_sha256": "331e05053f4aa80acfce81c7a149384e166c8122b8696c9f2ff568446ed32bfe",
+      "en_sha256": "8c92f0eaf3edabfe44b739902e12d99fb7cb2eb02313e1dcae39c62ba2090181"
+    },
+    "dataList[id=14].content": {
+      "pl": "Koło Dziewięciu, które tu powstanie na nowo, będzie o wiele potężniejsze niż dawniej. Wspiera je przecież nie kto inny, jak pani Hermann.",
+      "kr_sha256": "1d0599c8ac408852d1a77234b56b7ded8edc495442ab09f0a04df2b6fc1c0cff",
+      "en_sha256": "207c8023109dc37835bd9fa4eca7376e673977b92bd56a556d4c2b9e0c154ca6"
+    },
+    "dataList[id=15].content": {
+      "pl": "Cóż, bez Dongranga i Dongbaek nie umiesz się zdecydować?",
+      "kr_sha256": "15ac28fe900327ec5a1e2c285599c11af621d0219a946877fa684a641f49c86a",
+      "en_sha256": "8777bbaae3bfcbc95a78f63818c15db87d3ab4a2ad4bd9269f2fd3cf539e8e08"
+    },
+    "dataList[id=16].content": {
+      "pl": "…Naprawdę nie rozumiesz, że dopiero gdy ty jasno wyrazisz swoją wolę, ja też będę mógł spokojnie wstąpić?",
+      "kr_sha256": "350838f251e76f103e18fb44edc49375a8a5cccdcf0f3f061034c9d7ea99e27f",
+      "en_sha256": "76eb36fafa6a30eead792e34f0e76300f5b72288aa4796163d1ae2f06f01b498"
+    },
+    "dataList[id=17].content": {
+      "pl": "Moja wola nie zmieniła się od tamtej pory.",
+      "kr_sha256": "57832bb03990728067ce33beb8f91db79b03cb5100c16ee7e243b4a10a9770b0",
+      "en_sha256": "c966fd359252ab2ba1588d5b08530ebb4cffcb8d7a228aed902471990ab82f87"
+    },
+    "dataList[id=18].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Zniszczenie lustrzanych światów, co? Ten Gubo i ta cała Hermann wyglądali na całkiem zdeterminowanych.",
+      "kr_sha256": "476de5c7f6de3f9a83f9798959fe12bb80dbcbc21bbdd0707754a8cf37a675cd",
+      "en_sha256": "709f239c2cb9dfbc5123e6ceee716651bb3008f1949703ec9325784c75ecff18"
+    },
+    "dataList[id=1].content": {
+      "pl": "Co dokładnie zamierzano w N Corp.… tego i ja w szczegółach nie wiem. Nie dopytywałem.",
+      "kr_sha256": "f52ede0676b0d21142b2503782a60b09309e45ad8508eb4fa4cd1b2c37b5949f",
+      "en_sha256": "11f7ac0ad3d9b189abbbabc7a41203d2426c484475825c011d6f256879f734f8"
+    },
+    "dataList[id=20].content": {
+      "pl": "W rzeczy samej. Jeśli on postanowił obrać tę drogę, dopnie swego.",
+      "kr_sha256": "f0629f725ea96384f8522d3d15ed5f688356616d951c6f441ca83a6797bb817a",
+      "en_sha256": "bfc86ac2195722e0093835b1b5c96a624bc8bb7c6e5035abff73414ebdd9dfda"
+    },
+    "dataList[id=21].content": {
+      "pl": "A i ja… w końcu pomogę mu osiągnąć to, czego pragnie…",
+      "kr_sha256": "8e9a871f86f26a1398719df398fc76f6db3166a098adccff06635d94df93f6e5",
+      "en_sha256": "150479bec43fcc6421de8548406de505518d58ea548f5a92443bfb59142abfd9"
+    },
+    "dataList[id=22].content": {
+      "pl": "Lecz…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "9da4c08f2c9d94f93f7090740a0b0dcaf087b7532629d6a1968bed765eeadc54"
+    },
+    "dataList[id=23].content": {
+      "pl": "chciałbym, byś przynajmniej ty nie zniknął.",
+      "kr_sha256": "8f3cb6af9e4a1d65cee75e2987eedb8aa4e366cf3f06eeb1a351b20136e1c3d4",
+      "en_sha256": "6688d8521518222f4a443fe455d9867fb2b45f713608497beb8f94aa8b1e1cb5"
+    },
+    "dataList[id=24].content": {
+      "pl": "Odleć stąd, nim Gubo zniszczy i ciebie.",
+      "kr_sha256": "66994dedd80642c658d176bb6fe4e4741dea673c9640e7abb784e68db5627268",
+      "en_sha256": "7b63d2e116b0d32f281372cb43c97233d931aca6fbfd914b1229564af7993742"
+    },
+    "dataList[id=25].content": {
+      "pl": "…A ty?",
+      "kr_sha256": "324cc27a2c37f4acb7efaffb83acef43bece55ae77eef1d022a6a718bb18ee7c",
+      "en_sha256": "5b8a64f01ee402ec3c8fd4ac724400262fd84791b01e72a3ffc70be8e2b9e330"
+    },
+    "dataList[id=26].content": {
+      "pl": "Czyż nie wiesz? Nic nie mogę uczynić. Nie mam skrzydeł, by odlecieć, jak ty.",
+      "kr_sha256": "9f86d4fb2b53d523798a81cd260f2c62e23ba4ff6911f67afe65c74ab28263b0",
+      "en_sha256": "4b8b525bf57da7c2555d861fa8fd0aac6b351f26314dfbd89adcfc85057ff9f6"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie skarżę się. Jeśli będę potulnie robił, co każą, nie tkną mnie.",
+      "kr_sha256": "c1d089d6923a6d83848d96b192e6fe8b1edb2c1cc16a398181a14b406781c815",
+      "en_sha256": "db13ad3545d07c4847f28825a6dd8599af648a2af0e403ad7d877090d02a4ce9"
+    },
+    "dataList[id=28].content": {
+      "pl": "Czyż nie mówiłem, że zostałeś mi już tylko… ty, poza Lustrem?",
+      "kr_sha256": "0d06288d7d3ea7b20fb9ad2edaa9d7034ad4982235557c801c301f6c344c0a8c",
+      "en_sha256": "0161eaf0c6ea9098307aaadee7f3c0386cfae288ed5f0a0a8a86409d23523bb0"
+    },
+    "dataList[id=29].content": {
+      "pl": "…A kiedy coś tracisz, nie myślisz, żeby wypełnić to czymś nowym?",
+      "kr_sha256": "01fe256e4391e15727c478da7123f8d4a45bfa37214a2e92d12e822259dbb5d4",
+      "en_sha256": "739ca93cf5d9c6cae2d287bf1e974e1980a4c63338ae668675334cff078bc7e5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tyle tylko…",
+      "kr_sha256": "567e3d6f0a9b1010afe8f76e23a4795c41f07f2a8bd80b82e1e8217bc0ef8166",
+      "en_sha256": "9da4c08f2c9d94f93f7090740a0b0dcaf087b7532629d6a1968bed765eeadc54"
+    },
+    "dataList[id=30].content": {
+      "pl": "Osobliwe słowa. Mój świat to całe to miejsce; czymże miałbym je wypełnić na nowo?",
+      "kr_sha256": "654fb2bda929a5ea46c4fbef9a871bf06d043c2b5ca7dc25a9ac11d4e4c4e3cd",
+      "en_sha256": "9e9d13c91af8babb1be89590401234165e3a7c1d982b1889e60d9c3aa38f4532"
+    },
+    "dataList[id=31].content": {
+      "pl": "A potem przez jakiś czas się przede mną nie zjawiałeś.",
+      "kr_sha256": "d0cd64a154f4c19ac0a12f415ffa681461c882ffc72db95d9e0384069ce79c5a",
+      "en_sha256": "7a0f80b6d5e11d231e86ff601e6e824f5ad989bc774eb420aef16f47f355b16d"
+    },
+    "dataList[id=32].content": {
+      "pl": "Czasem się zastanawiam,",
+      "kr_sha256": "d35b09f7b5ae7712b3875c1416396fdab78771eea6fc2392f96b99bc689e0fe0",
+      "en_sha256": "95387e46fdee50346af4dc5bfb3036a9b986af4b35a10cf9afe56801dd599876"
+    },
+    "dataList[id=33].content": {
+      "pl": "czemu, choć to ja rzekłem, że to wszystko, co mam, to ty miałeś minę, jakbyś stracił wszystko.",
+      "kr_sha256": "9b82626766660ae8348956cff4bde0e0145bab4b7f3ac484a3c451800d5348bd",
+      "en_sha256": "577c1fc86b9d5b9e81bb4bdacedd7f323504331ce4a3105e104a842251dbba18"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ten Yi Sang w lustrze…",
+      "kr_sha256": "54b7e44f8e80015b2407a66cb60b45ed06e982f296ea93c817bdc48436220569",
+      "en_sha256": "797c3cad1b8cc8bce7495774290289a7e5b077be56e3ef32fc97eb0754fdc64d"
+    },
+    "dataList[id=35].content": {
+      "pl": "chyba chciał zatrzymać Yi Sanga tutaj na dobre. Świat na zewnątrz jest niebezpieczny, więc zostań w środku…",
+      "kr_sha256": "e1e843d83cacedff1f16ed5bdbb7e8a7fc6553b07ac266ddd391edc978b1355b",
+      "en_sha256": "3cd01a87ec204247fbfe3490d0ee95d4b2ed4a87671e4d4fa6755e110667e176"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ale po co miałby…",
+      "kr_sha256": "7d8f67580bfb1d84147f063862f89b8952320b432a0eb7f740b2055748d8ee8e",
+      "en_sha256": "73455b80dadf47879597cf74ee7d605253c4319d82b3436447fbb608833ab7ca"
+    },
+    "dataList[id=37].content": {
+      "pl": "Przybyliśmy przejąć technikę stworzoną przez Koło Dziewięciu, nielegalną organizację wywrotową.",
+      "kr_sha256": "a738c33ce5818c06538115bdc5bf31525af3021fb2dc3b722d7f72610225f54d",
+      "en_sha256": "de3c56822cba234af56432bc5c452d41a0d7c5f41f6af7f10d299cbf0d68d0b4"
+    },
+    "dataList[id=38].content": {
+      "pl": "Wszyscy wyjąć zegary i podać dokładną tożsamość.",
+      "kr_sha256": "7fb4207d158e96904352153cb8ed88a5dc3fe211ce366c681f09a3495d5b1706",
+      "en_sha256": "00ba0a5ae3d1e2d71d7e077429c9fd259c02b1f6097139a054b7ee2a577d4a5b"
+    },
+    "dataList[id=39].content": {
+      "pl": "<Ludzie z Agencji Techniki T Corp. dotarli za nim aż tutaj?>",
+      "kr_sha256": "f143d8f104cf1ed2e9539c461a6b3ac933d6de25876e3f75045cf87b659facee",
+      "en_sha256": "28d9f392debf8204b64d4ca6c77952a53d1b6108a78b741b7f3a69aee6e012e1"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jak ci tu, da się żyć? Jesz porządnie?",
+      "kr_sha256": "bda06e6bc8da73e66425016fb172d721bfd328a6f77ef23166e485de2b94671a",
+      "en_sha256": "32de9e1de262e5ce29ab18ff2bd75a7503b9cfefb838e1e18ddf37c15d898e92"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ludzie z Agencji Techniki T Corp. nie mogliby dotrzeć aż do N Corp.",
+      "kr_sha256": "395da759cc2ee554ce7ff9d7852dbf4a0fb4d08536559123aee3a374a80bfbf4",
+      "en_sha256": "659af0b717a5ec3c97d9ae11d591451886baf8d75b1d7d0f09e648569ed02952"
+    },
+    "dataList[id=41].content": {
+      "pl": "Zatem to jedno z ciał obcych, które próbują wtargnąć do Głębi Jaźni.",
+      "kr_sha256": "64d7e6f7ba47e5b4e5bbee64f2f09999c4576a5d8a2df36cd6e3ed918b01b66e",
+      "en_sha256": "ed970114cddb4ea5bda75b0064b4a0e0704ab79b5688d0824adea3f6af11a2d6"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czyż nie mówiłem, pani, że to człowiek wyjątkowo małomówny?",
+      "kr_sha256": "38481d666e47e75639c157588bfa47fbed1f7995fe4512b90c37945789dd75ca",
+      "en_sha256": "088433937c282d71a98a38dbc554a4a4dc740a95298cce73e4adf0f88a8d3c2a"
+    },
+    "dataList[id=6].content": {
+      "pl": "A czy wiesz również, jak zniszczyć świat w lustrze i w szybie… wszystkie te światy możliwości?",
+      "kr_sha256": "341343d1589754b0643c6934fe976cde29c5a47be0147b176009ff7db0dd5e56",
+      "en_sha256": "99b122a354b1e73e905772d41408694c241609ebb53bc7879aa4eead0070c0b3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ja…",
+      "kr_sha256": "9a12b830c2e7b71fae9e96f902689bd6a3c133128e36f8b9c867f88a50a2a7cd",
+      "en_sha256": "fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd"
+    },
+    "dataList[id=8].content": {
+      "pl": "Powiesz, że nie wiesz. To znaczy, że masz się tego dowiedzieć.",
+      "kr_sha256": "f536571d2ed398d790765fb4fc7820b908b755561ff4c34430dd0ab1595f51a7",
+      "en_sha256": "728feb55fc32854fc2657ba27b477daa4d774a89aa03c4dce5660555dd444fd3"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nawet jeśli nie masz ochoty, zostaje mi jeszcze wiele sposobów.",
+      "kr_sha256": "34b744aefe32b24c4d0fe7c94e085b5b5294349af025679ac3b812c9182b997a",
+      "en_sha256": "ce412990d49ab4f008158d8c17dd67d03692f3f9535464cbfe6eb3c937912967"
+    }
+  }
+}

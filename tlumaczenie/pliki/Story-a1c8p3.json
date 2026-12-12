@@ -3,8 +3,7 @@
     "dataList[id=danteability_morositas].content": {
       "pl": "<color=#3256a1><i>Pod miłosierdziem wszyscy staną się równi</i></color>",
       "kr_sha256": "f0fb5e7d15f09d9b366340dcba441ff86a3e3cf78110f077c1047616cc8e35f7",
-      "en_sha256": "0f87e9d636c2dc5a22194ea8ab1684927c9b1eb31929883274ba177c1fd89735",
-      "origin": "ai"
+      "en_sha256": "0f87e9d636c2dc5a22194ea8ab1684927c9b1eb31929883274ba177c1fd89735"
     }
   }
 }

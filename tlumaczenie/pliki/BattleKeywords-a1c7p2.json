@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=BloodyHand].desc": {
-      "pl": "- Maks. wartości: 10\n- Wartość bazowa: 0\n- Przy 10 stosach Umiejętności tej jednostki nakładają przy trafieniu dodatkowe 1 Rozdarcia",
+      "pl": "- Maks. wartości: 10\n- Wartość bazowa: 0\n- Przy 10 stosach Umiejętności tej jednostki nakładają przy trafieniu dodatkowe 1 Rozerwania",
       "kr_sha256": "f5bb6f194ec326aed40d844d97b1fbada541409696b3c01ea5f6091d3005dd5c",
       "en_sha256": "041304616358b23eaa9eb5282568d03c6dfb7872cf33bc3b061a55a434b7c053",
       "origin": "ai"
     },
     "dataList[id=BloodyHand].name": {
-      "pl": "Krwawa Dłoń",
+      "pl": "Ręka zbroczona krwią",
       "kr_sha256": "952a1b29dba155ef94a3492437f03e583f57ecd905cf04ed519b40e6fc5a3d9d",
       "en_sha256": "0e50eb6e2cc106e9e3e1e53de70ef24c5fa4394bf862cddab0aee94c740251c0",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThorns_2nd].desc": {
-      "pl": "- Efekty zdobywające Kwitnący Cierń zdobywają zamiast tego ten efekt\n- Maks. wartości: 10\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku za każde 3 stosy (maks. 3)\n- Gdy otrzymuje obrażenia od Umiejętności, nakłada na atakującego Krwawienie równe stosom i traci 1 stos (zaokrąglone w górę)\n- Umiejętności tej jednostki nakładają przy trafieniu o 1 więcej Siły Krwawienia i Licznika Krwawienia\n- Gdy sojusznik (poza sobą) nakłada Monetą Umiejętności Wzrost Poziomu Ataku lub Wzrost Poziomu Obrony, nakłada dodatkowo 1 Wzrost Mocy Starcia na następną turę\n- Umiejętności zużywające Krwawą Ucztę zyskują Moc Monety +1",
+      "pl": "- Efekty zdobywające Kwitnący Cierń zdobywają zamiast tego ten efekt\n- Maks. wartości: 10\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku za każde 3 stosy (maks. 3)\n- Gdy otrzymuje obrażenia od Umiejętności, nakłada na atakującego Krwawienie równe stosom i traci 1 stos (zaokrąglone w górę)\n- Umiejętności tej jednostki nakładają przy trafieniu o 1 więcej Siły Krwawienia i Licznika Krwawienia\n- Gdy sojusznik (poza sobą) nakłada Monetą Umiejętności Wzrost Poziomu Ataku lub Wzrost Poziomu Obrony, nakłada dodatkowo 1 Wzrost Mocy Starcia na następną turę\n- Umiejętności zużywające Krwawą ucztę zyskują Moc Monety +1",
       "kr_sha256": "b9a8c7557aa8155eb4c9332d89166d64409717f6212b87a48ddc08216cba0231",
       "en_sha256": "62bc545b034d10b76c5352a492b4314ba3bfb5d187181540918d32be555897ef",
       "origin": "ai"
@@ -43,13 +43,13 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThorns_2nd].summary": {
-      "pl": "Nakłada na atakującego Krwawienie równe stosom\nNakłada o 1 więcej Siły Krwawienia i Licznika Krwawienia\nSojusznikom nakłada 1 Wzrost Mocy Starcia\nJeżeli Umiejętność zużywa Krwawą Ucztę, Moc Monety +1",
+      "pl": "Nakłada na atakującego Krwawienie równe stosom\nNakłada o 1 więcej Siły Krwawienia i Licznika Krwawienia\nSojusznikom nakłada 1 Wzrost Mocy Starcia\nJeżeli Umiejętność zużywa Krwawą ucztę, Moc Monety +1",
       "kr_sha256": "a2f251580af3a666bf00e14ece2ca03f4ee6f63384a4d1587473b508d604fa76",
       "en_sha256": "a4a940253fd738100c898336a327fb84c416ffa03137d9ec1c09f2e86a6afb27",
       "origin": "ai"
     },
     "dataList[id=BloomingThorns_3rd].desc": {
-      "pl": "- Efekty zdobywające Kwitnący Cierń zdobywają zamiast tego ten efekt\n- Maks. wartości: 10\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku za każde 2 stosy (maks. 5)\n- Gdy otrzymuje obrażenia od Umiejętności, nakłada na atakującego Krwawienie równe stosom i traci 1 stos (zaokrąglone w górę)\n- Umiejętności tej jednostki nakładają przy trafieniu o 2 więcej Siły Krwawienia i Licznika Krwawienia\n- Gdy sojusznik (poza sobą) nakłada Monetą Umiejętności Wzrost Poziomu Ataku lub Wzrost Poziomu Obrony, nakłada dodatkowo 2 Wzrostu Mocy Starcia na następną turę\n- Umiejętności zużywające Krwawą Ucztę zyskują Moc Monety +2 i zadają +50% obrażeń\n- Przy użyciu Umiejętności „Parada powtarza się wiecznie” zamiast leczyć HP, leczy tę samą liczbę Poczytalności",
+      "pl": "- Efekty zdobywające Kwitnący Cierń zdobywają zamiast tego ten efekt\n- Maks. wartości: 10\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku za każde 2 stosy (maks. 5)\n- Gdy otrzymuje obrażenia od Umiejętności, nakłada na atakującego Krwawienie równe stosom i traci 1 stos (zaokrąglone w górę)\n- Umiejętności tej jednostki nakładają przy trafieniu o 2 więcej Siły Krwawienia i Licznika Krwawienia\n- Gdy sojusznik (poza sobą) nakłada Monetą Umiejętności Wzrost Poziomu Ataku lub Wzrost Poziomu Obrony, nakłada dodatkowo 2 Wzrostu Mocy Starcia na następną turę\n- Umiejętności zużywające Krwawą ucztę zyskują Moc Monety +2 i zadają +50% obrażeń\n- Przy użyciu Umiejętności „Parada powtarza się wiecznie” zamiast leczyć HP, leczy tę samą liczbę Poczytalności",
       "kr_sha256": "8882b3d008127c4534f4238121bceb4460ca639770d32cac076ab8efbb38f2f8",
       "en_sha256": "38aa73c9bceb63408f5ce136133181709937c311f6d4643273c95f9b07a917c5",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThorns_3rd].summary": {
-      "pl": "Nakłada na atakującego Krwawienie równe stosom\nNakłada o 2 więcej Siły Krwawienia i Licznika Krwawienia\nSojusznikom nakłada 2 Wzrostu Mocy Starcia\nJeżeli Umiejętność zużywa Krwawą Ucztę, Moc Monety +2 i +50% obrażeń",
+      "pl": "Nakłada na atakującego Krwawienie równe stosom\nNakłada o 2 więcej Siły Krwawienia i Licznika Krwawienia\nSojusznikom nakłada 2 Wzrostu Mocy Starcia\nJeżeli Umiejętność zużywa Krwawą ucztę, Moc Monety +2 i +50% obrażeń",
       "kr_sha256": "28129fcbd0d7a3693538892e43792478d0c0198c8bf5c06d322ca2dc24f521c6",
       "en_sha256": "8747c6a265bc6e8e0ababcb7627b420b128b44f2e98143300dae7d6e777ebba5",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=IncompleteParade].desc": {
-      "pl": "- Maks. wartości: 50\n- Zyskuje 2, gdy ginie Worek Krwi\n- Zyskuje 3, gdy ginie Krwiożerca\n- Na początku tury zyskuje 1 Wrażliwości za każde 5 skonsumowanych stosów",
+      "pl": "- Maks. wartości: 50\n- Zyskuje 2, gdy ginie Bukłak Krwi\n- Zyskuje 3, gdy ginie Krwiopijca\n- Na początku tury zyskuje 1 Wrażliwości za każde 5 skonsumowanych stosów",
       "kr_sha256": "1e39736282e65191af9963a38e6af63399271b9cf939abe95ab02892371e9c01",
       "en_sha256": "29c4ae0cb8863dbd12032317ea4a94f077d130e45d6408c314d6543ecc6eed02",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=StarvingDolcineaOne].name": {
-      "pl": "Zwiędnięcie",
+      "pl": "Zgrzybiałość",
       "kr_sha256": "ce2cc8c95a600ab71b7a9b07b20fc6a0295acb2815f5f1b4b38e76164de01a34",
       "en_sha256": "569e0e5a062b3f0364a21d10d68a897dd5ecff9c63ae542ad7c0c9ffaacf7994",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=StarvingDolcineaServant].name": {
-      "pl": "Zwiędnięcie",
+      "pl": "Zgrzybiałość",
       "kr_sha256": "ce2cc8c95a600ab71b7a9b07b20fc6a0295acb2815f5f1b4b38e76164de01a34",
       "en_sha256": "569e0e5a062b3f0364a21d10d68a897dd5ecff9c63ae542ad7c0c9ffaacf7994",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=StarvingPriestOne].name": {
-      "pl": "Zwiędnięcie",
+      "pl": "Zgrzybiałość",
       "kr_sha256": "ce2cc8c95a600ab71b7a9b07b20fc6a0295acb2815f5f1b4b38e76164de01a34",
       "en_sha256": "569e0e5a062b3f0364a21d10d68a897dd5ecff9c63ae542ad7c0c9ffaacf7994",
       "origin": "ai"

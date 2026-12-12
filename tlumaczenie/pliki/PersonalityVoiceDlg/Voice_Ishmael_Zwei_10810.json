@@ -5,121 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10810_1].dlg": {
+      "pl": "C-co, co…?",
+      "kr_sha256": "42237230f632a9efd4616ae38a84bfabd407dd3bafe20bf4381b41f045ca345f",
+      "en_sha256": "5a4c75c3929c6db8ad6d0e8af4d290e62bd804fbc894517b6e1705a2ae0d0871"
+    },
     "dataList[id=battle_clear_10810_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10810_1].dlg": {
+      "pl": "Trochę szkód w otoczeniu. Odejmą to od wyników, ale… przynajmniej ludzi ochroniliśmy, więc dobrze.",
+      "kr_sha256": "7ff7a6802a1b7b0594e6bae36a55f9efc57413f7a0a71f45d61c3419aa1b044e",
+      "en_sha256": "e2f0082fd7f8bb88b528b2dc0f60ef15e6f166dfd064a88da7ad8f37503c1dc1"
     },
     "dataList[id=battle_clear_ex_10810_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10810_1].dlg": {
+      "pl": "Brak ofiar w ludziach. Szkody w mieniu niewielkie… Idealnie, nie? Jak się rozniesie… przez jakiś czas nie będzie końca zleceniom ochrony włości jaśnie państwa.",
+      "kr_sha256": "7bc768d48869eeaa3cab2bf961409fe2ff51c4745061381dca078f8980c68219",
+      "en_sha256": "cc0958801264dd1ff6d7ca9604a736c8619953ff1477d41da4ed09a5a9f37c2e"
+    },
     "dataList[id=battle_dead_10810_1].desc": {
-      "pl": "MARTWY",
+      "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10810_1].dlg": {
+      "pl": "Dorwali mnie… Szybko, wezwać wsparcie…",
+      "kr_sha256": "d1d88632908d03cb279d7ab4568254552e2f1d91b9dfe03b0ec522b5fc13443b",
+      "en_sha256": "66bfd4ff51321017f27e96c49c43b86748a7295cdf1ff23fe9136431067ac009"
     },
     "dataList[id=battle_defeat_10810_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10810_1].dlg": {
+      "pl": "Ochrona terenu nieudana… Haa… Przez mój błąd honor Zwei legnie w gruzach…",
+      "kr_sha256": "d77372fbe1177d09a01b056fb0906163a5e0c3f9303a1ef8092f8a09db793fd2",
+      "en_sha256": "07a13069e900cedeb086729d979b22912c201aa4b8bcde3adc9b77efaffe5d71"
+    },
     "dataList[id=battle_endcommand_10810_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10810_1].dlg": {
+      "pl": "Wykryto osobę niebezpieczną. Tłumię.",
+      "kr_sha256": "c876ac56c19d1f435665f2d04eae5bad4696f6751409908a9b79c43dc50b0421",
+      "en_sha256": "bfdff919c1b1c013b5c0c59913857478dd5c3dbdfb51079df905743aaf79ce99"
     },
     "dataList[id=battle_enemy_break_10810_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10810_1].dlg": {
+      "pl": "Gdyby zlecić to Zwei…",
+      "kr_sha256": "9850ad6bd5f4d070a668b550ee1f65150eed757d2b90a4dca5b24052d45c9ece",
+      "en_sha256": "74a1321624f24cc5f44b93024ae38108ba13df02c2abf670c3d0ae94d06c396e"
+    },
     "dataList[id=battle_kill_10810_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10810_1].dlg": {
+      "pl": "…wielki miecz nie rozłupałby ci łba.",
+      "kr_sha256": "f9ea539b6a0dcf0695b99cd1efa252212770c45b3dea263998d749db8ebf5cc1",
+      "en_sha256": "73d71a031807686530277f84a4e5d9f2babbd1ace90d5a58a6f8d2380b052f2b"
     },
     "dataList[id=battle_select_10810_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10810_1].dlg": {
+      "pl": "Jesteśmy w trakcie walki, więc proszę krótko.",
+      "kr_sha256": "f2f01e80ec05ca7a2e66986f3392ab3383d476a57e5023c5112eb85b13397fc3",
+      "en_sha256": "7a9c33c0a3a84ff5d7b2c3c4eed5b32a5b54bfa4ab8dc6445214fa5b4ce97c2b"
+    },
     "dataList[id=battleentry_10810_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10810_1].dlg": {
+      "pl": "Szarżuję na pozycję celu.",
+      "kr_sha256": "866015b89bc39bb64b55cd8ab42d3bc0030fcbc8b53b577f931abf6767736fb6",
+      "en_sha256": "91ccf4c406f563847092baf3f4de8a58c1f49bf2dedb7e42e9392ca62033255b"
     },
     "dataList[id=choice_fail_n_10810_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10810_1].dlg": {
+      "pl": "Przecież tego nie musiałam chronić.",
+      "kr_sha256": "48b7a7bf0a2ba7de27c030c07fd19f9d9a2d9dd54febc59231aea976dedc3d4f",
+      "en_sha256": "d3ab60f0ad640728ddc4be24414d3eadaa976a8958cba7acdc836edce69171d7"
+    },
     "dataList[id=choice_success_p_10810_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10810_2].dlg": {
+      "pl": "Khm, khm. To chyba wynik, przy którym można by porozmawiać o podwyżce stawki za zlecenie?",
+      "kr_sha256": "1ce729395310ddde42469bb2294569b05ef3c59c8be28a1539b1c2f7f4d63093",
+      "en_sha256": "f664448bf86da7d05bf776a0becaebc0d26b8e10b34880bbd9850eb3f5e01a62"
     },
     "dataList[id=formation_10810_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10810_1].dlg": {
+      "pl": "Potwierdzam zamieszki w wyznaczonej strefie ochrony.",
+      "kr_sha256": "ea01e70e03bc7f175076c38e702126ae4e254e42be42b92e8adb867045ef4f18",
+      "en_sha256": "b3c33eb3c97930df7187e866e7e6a90afc9fbd1ddbd6ddc6775e490caf53edd9"
+    },
     "dataList[id=gacksung_10810_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10810_1].dlg": {
+      "pl": "Spokojnie. Dopóki jest pan za mną, nie dosięgnie pana ani jedna strzała.",
+      "kr_sha256": "10017abe4854067122ee8657cdee958272d8837c3cd9af2b5086ecfabdcba177",
+      "en_sha256": "11b252d016d235f7495d0fa8bb10fd1638517a75c05f7cebd81790192025dbe4"
     },
     "dataList[id=get_10810_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10810_1].dlg": {
+      "pl": "Bez gadania, proszę ustawić się w równym szeregu. Nie znoszę, jak już na porannym apelu jest opieprz.",
+      "kr_sha256": "b646d80241430ed90ca921ec39a3c989b9eafa30efc294b796af4f5938b2e28d",
+      "en_sha256": "2f463c5a32a0223c9981e0c48d4fb2473bb40034119ddd031d2f3c174a5bd644"
+    },
     "dataList[id=lobby_morning_10810_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10810_1].dlg": {
+      "pl": "…Czemu poranny bieg nie jest dobrowolny?\nBiegać to ja mogę, ale… biegać całą grupą po ulicach to już trochę nie to.",
+      "kr_sha256": "469cbc0da4d21b1237ae9951a3b1cf6037701bc479b7b2a128185353bf7dde04",
+      "en_sha256": "9f56cb40367482212cb9e0ef0f723d97ff50dfc9809e36ead41c386cdef98c75"
     },
     "dataList[id=lobby_night_10810_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10810_1].dlg": {
+      "pl": "Wyznaczone strefy patrolujemy też nocą, ale mimo to proszę uważać.\nNocą cień tarczy też blednie.",
+      "kr_sha256": "8b03599d4308edb2794d22ff5b42947c9437d9183a3d05795878107e2d288586",
+      "en_sha256": "6ab19a7e6c33dcd9eb3cb2069a5b04e439ecf6397b36d702cb76aa3aa91ab1d8"
+    },
     "dataList[id=lobby_noon_10810_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10810_1].dlg": {
+      "pl": "Używać wielkiego miecza w przerwie obiadowej jako stołu albo krzesła to chyba całkiem niezły pomysł, nie?",
+      "kr_sha256": "f088dded6f655b4ba8da1e301788d0d194a97ac6396cc7cb4adbe5c539be0221",
+      "en_sha256": "983eec7b9cc19e0bc3131b70aaeaac188a462565df2126fc6e0a07f256de50eb"
     },
     "dataList[id=neglect_10810_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10810_1].dlg": {
+      "pl": "Dokąd się pan tak chyłkiem wymyka? Chyba nie chce pan opuścić apelu?",
+      "kr_sha256": "f2ed9802594adde2be9a08a0c433969bcc6299f0de9716cacefd655930d9614e",
+      "en_sha256": "0847534f67197c338b9da6c2f9f11d7510040d69904deb27197ce94513b182c9"
+    },
     "dataList[id=smalltalk_10810_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10810_1].dlg": {
+      "pl": "No proszę… nadal są ludzie z tym przestarzałym przekonaniem, że w zbroi i z wielkim mieczem człowiek musi być powolny.\nTo jest lżejsze, niż się wydaje. Sprzęt z Warsztatu, to chyba oczywiste?",
+      "kr_sha256": "7ee3a55b6a5454409aeda65a07f59fa1425941178100dc819644f13ab6ddd954",
+      "en_sha256": "fa64d270add9a6833fcdd2dd4067aa46bea827ffa5c2ae55935503690f67f357"
     },
     "dataList[id=smalltalk_10810_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10810_2].dlg": {
+      "pl": "Rycerskość, serio… Tego szybciej poszukać u błędnych rycerzy, co łażą tylko i narobią bigosu.\nMy jesteśmy tarczą ze Stowarzyszenia Zwei, a nie rycerzami z bajek.",
+      "kr_sha256": "5e5d64fadd3842668fee63258e0900c70ba609c579b23ca7321dbe384a4e8e9b",
+      "en_sha256": "aa3ae1f5e2051b01a9a1aee1e6d4c0dcc642aa7ea4fbec8d23677bd82d7e46d3"
+    },
     "dataList[id=smalltalk_10810_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10810_3].dlg": {
+      "pl": "To bardziej satysfakcjonujące niż na statku opętanym polowaniem na wieloryby… i mniej nudne niż w Skrzydle… ale nie zostanę tu na zawsze.\nŻeby żyć, uznając ochronę innych za swoje powołanie… muszę się jeszcze zemścić na jednym człowieku.",
+      "kr_sha256": "a18f262485fcd72d6c79063cd37f76441cb441a5a806569d6fb9e7c7e12a0a68",
+      "en_sha256": "1d46997b127d27cf8e2b8149b0ac19e94df6f9b2a705a8c2554fb0daad86f491"
     },
     "dataList[id=smalltalk_10810_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10810_4].dlg": {
+      "pl": "Ochrona, przy której ochroniarz niepostrzeżenie wtapia się w otoczenie klienta… to specjalność sekcji z południa.\nA my jesteśmy od tego, żeby stać obok z takim wielkim mieczem… w stylu “no, chodź tu, jak masz odwagę”.",
+      "kr_sha256": "e3602e1dd7309017d29379dc0de6f95c320a7e46a9c42c1133284630947a5d28",
+      "en_sha256": "edf3af6e4ba6c029748e18feb8e2095d5020e236c23a0a124bf5c287be157713"
+    },
     "dataList[id=smalltalk_10810_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10810_5].dlg": {
+      "pl": "Niech pan zbytnio nie ufa tym na zachodzie, co sami nazywają się zakonami rycerskimi. Chyba że należą do Skrzydła, jak Zakon Księżycowego Oblicza z M Corp., bo zwykle niewiele się różnią od biur Fikserów.\nProszę nie podchodzić do nich z romantycznymi wyobrażeniami, bo poleje się krew… Zlecenia ochrony lepiej powierzać nam, Zwei, którzy rzetelnie odpracowują to, co dostali.",
+      "kr_sha256": "5445a4836cbb2462720c31e7fe3118d5ea1e80269d67b038b01c8e2a47ffffd6",
+      "en_sha256": "0862273a3e128876388dc3a0fc011ac65d5cc289269de5d0fab373201a79c698"
     }
   }
 }

@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=BlackCloudBladeEnemy].name": {
-      "pl": "Ostrze Czarnej Chmury",
+      "pl": "Kokuuntō",
       "kr_sha256": "84160b15fea33de16a223dd7718e4e4519dc6f45f1b4d2d55893d6502d3af9ad",
       "en_sha256": "73d0f8c98753701fd9a5a9a0bee5c8ee6a5f58c657426d70b7bb32e23d8b9959",
       "origin": "ai"
     },
     "dataList[id=ElectricPolePower].desc": {
-      "pl": "- Maks. stosów: 10\n- Przy trafieniu Wyładowaniem Wstrząsu traci 5 stosów (raz na Umiejętność)\n- Przy trafieniu Umiejętnościami Lenistwa traci 1 stos (raz na Umiejętność)\n- Otrzymuje -100% obrażeń od Umiejętności poza Lenistwem\n- Nie może zostać oszołomiony",
+      "pl": "- Maks. stosów: 10\n- Przy trafieniu Wyładowaniem Drżenia traci 5 stosów (raz na Umiejętność)\n- Przy trafieniu Umiejętnościami Lenistwa traci 1 stos (raz na Umiejętność)\n- Otrzymuje -100% obrażeń od Umiejętności poza Lenistwem\n- Nie może zostać przełamany",
       "kr_sha256": "afe1e22a2a12d794daf1a4d264bfe57bc08b77629aeae40c78ab8521c49d851a",
       "en_sha256": "16a1c5fca3fb1a3971a8a6e17e3e255d5babdfe10c5bbad8e7fca3556b965d0b",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=EngageToBattleEnemy].name": {
-      "pl": "Gotowość Bojowa",
+      "pl": "Gotów do boju",
       "kr_sha256": "a2c9fb78df8bf34e456162822d7f880d4f6c995adf0287a23f2ec1bb02e5a4ae",
       "en_sha256": "ae37fcfcd0b53181e36372c2c03e866acc61ebd6f7008706b13183934eaf347e",
       "origin": "ai"
@@ -60,8 +60,44 @@
       "en_sha256": "53fb85f14281ac6178b2decd0efca9b0d4aeb5553cb17bc63c842bff07d32aaa",
       "origin": "ai"
     },
+    "dataList[id=RougeManagerInterior].desc": {
+      "pl": "- Maks.: 40\n- jednostki Le Rouge zadają +5% obrażeń za każdy 1 (maks. +200%)\n- jednostki Le Rouge zyskują Moc Starcia +1 za każde 10 (maks. +3)",
+      "kr_sha256": "d630a417743eb93135c7094ae5a1e6383b73a198fcf7b8f62bff2badfaaf0154",
+      "en_sha256": "c1407e8f9466f34c7ecba6a83315b9492a9574ed7a8fcfe02584ab01f441eee1",
+      "origin": "ai"
+    },
+    "dataList[id=RougeManagerInterior].flavor": {
+      "pl": "Ten zaniedbany, cuchnący zaułek stanie się odtąd flagowym sklepem Le Rouge. Musimy wszystko przygotować, aby nasz bóg mógł do nas przybyć.",
+      "kr_sha256": "1473cc830604f102351217f9c6a6e1ba0879719de8efdd761941727996b65b0e",
+      "en_sha256": "260e1cb9b6886ee76088ea1c41233627fca1536e6bbdbf09c29ec0ba087e95f3",
+      "origin": "ai"
+    },
+    "dataList[id=RougeManagerInterior].name": {
+      "pl": "Powitanie Szkarłatnego Boga",
+      "kr_sha256": "2930c79311ce21121d6d242245e09a428d6bec519430d66ac87b91b91579cc63",
+      "en_sha256": "760491ab5f85f7fab437867a4718f9b7817f427522c9a07502d65ca25cb68de0",
+      "origin": "ai"
+    },
+    "dataList[id=RougeManagerTentacle].desc": {
+      "pl": "Otrzymuje -50% obrażeń\nOtrzymuje +100% obrażeń od Umiejętności E.G.O z Wagą Ataku 2+",
+      "kr_sha256": "fbd5ad46709131e4537a08ccda5c9fbe6cb0f94a523669770a7600d90d2f459d",
+      "en_sha256": "c19885cdc456d3c7ad0c885e1feb8835700ab473cb015d9a70da43b2c695c03e",
+      "origin": "ai"
+    },
+    "dataList[id=RougeManagerTentacle].flavor": {
+      "pl": "Zwisający rąbek, który czule otula kołyskę, a zarazem bezlitośnie odtrąca wszystko, co zbacza z obranego kierunku.",
+      "kr_sha256": "dbb9676f4f403b50075893aac829b3bb0040d743d942b9d74fb56f84ced3443e",
+      "en_sha256": "c7f7abac319776b5a92c50b8e7b817f789e0b146156e49b58543f77b67ebba60",
+      "origin": "ai"
+    },
+    "dataList[id=RougeManagerTentacle].name": {
+      "pl": "Rąbek Rękawa",
+      "kr_sha256": "ea4ca6a2b50f2e362c5e0a6d16592a87d841fb72e6031dae9bccaeae4c23a815",
+      "en_sha256": "6f813b3340baf0cdecf920ac1742572b6a8512f4bb8cadae1889d110f7b9d8d9",
+      "origin": "ai"
+    },
     "dataList[id=SharpSensibility].desc": {
-      "pl": "- Maks. stosów: 100\n- Przy trafieniu Monetami Umiejętności, gdy „Battō Shisei” jest wyposażone w slot, zyskuje 10 stosów (1 raz na Umiejętność)\n- Zużywana przez określone Umiejętności",
+      "pl": "- Maks. stosów: 100\n- Przy trafieniu Monetami Umiejętności, gdy „Postawa Dobycia” jest wyposażona w slot, zyskuje 10 stosów (1 raz na Umiejętność)\n- Zużywana przez określone Umiejętności",
       "kr_sha256": "098c5d2f5a9675cdd33e3c9b33dbf4c71bafdce3f797fa451d2bdd8a4a439443",
       "en_sha256": "0bd534fb4b3e56b7b03bae5cacccbd574867c602cc746a406ed9e43e374761a5",
       "origin": "ai"

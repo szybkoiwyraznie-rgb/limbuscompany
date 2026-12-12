@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=40000601].levelList[level=1].name": {
-      "pl": "Obstruction",
+      "pl": "Ostrożne powstrzymanie",
       "kr_sha256": "1dac12a9038fbed5317170b2d98ea6f0f6153a26152ace3c10c4d59b42574ad4",
-      "en_sha256": "7b8bd6be5f4fd18632f780e72f40e4286d4df003749928612b4fb28ae2b02b8d",
-      "origin": "ai"
+      "en_sha256": "7b8bd6be5f4fd18632f780e72f40e4286d4df003749928612b4fb28ae2b02b8d"
     },
     "dataList[id=40000602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 3",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=40000602].levelList[level=1].name": {
-      "pl": "Double Chaincleave",
+      "pl": "Podwójne cięcie łańcuchowe",
       "kr_sha256": "3b8d735d886310fa76d5d87cd7b3099787870f077d5e85a2c206c09d2172268c",
-      "en_sha256": "2d033edc1d1fb4c04ec601077f263d3ab0fc112327e8a9b0d0375247022f61c3",
-      "origin": "ai"
+      "en_sha256": "2d033edc1d1fb4c04ec601077f263d3ab0fc112327e8a9b0d0375247022f61c3"
     },
     "dataList[id=40000603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -61,7 +59,7 @@
       "origin": "ai"
     },
     "dataList[id=40000603].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o wartość 80% zadanych obrażeń",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o wartość 80% zadanych obrażeń",
       "kr_sha256": "8abb12b5ea33cc2455b85dc92cd67d233fe5249ad55ac6ba9670f010cbbcf0f2",
       "en_sha256": "60a6c1d252d2029094a701f39c039d31b0a1b0c01aed3bd75ec3a5b704e19726",
       "origin": "ai"
@@ -73,10 +71,9 @@
       "origin": "ai"
     },
     "dataList[id=40000603].levelList[level=1].name": {
-      "pl": "Harpoon Throw",
+      "pl": "Rzut harpunem",
       "kr_sha256": "df121a5b9f075a2f18b26eb677d251f4be23f16937d9cf58faa8371e43fb9449",
-      "en_sha256": "9e00251c7c95a3c6225f35f34cd21980026ae2c593ed98c581100eb3c4a5a67f",
-      "origin": "ai"
+      "en_sha256": "9e00251c7c95a3c6225f35f34cd21980026ae2c593ed98c581100eb3c4a5a67f"
     },
     "dataList[id=40000604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -91,7 +88,7 @@
       "origin": "ai"
     },
     "dataList[id=40000604].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Oszołamia cel",
+      "pl": "[OnSucceedAttack] Przełamuje cel",
       "kr_sha256": "8ce72714970fbd5a297fdf3dfb9b4bbc711628e88efdd139d718dc5ab5362cbd",
       "en_sha256": "305b0afacef119a1bf5a920fc00f91235866fbd8990cf493bf14717e35f480bd",
       "origin": "ai"
@@ -103,10 +100,9 @@
       "origin": "ai"
     },
     "dataList[id=40000604].levelList[level=1].name": {
-      "pl": "Harpoon Impalement - There It Is.",
+      "pl": "Wbicie harpuna - Czy to tam?",
       "kr_sha256": "7c68d6b91dc909eadd0525487b62dd25a46613e9582d3b97d3c8fd4fc4d68a18",
-      "en_sha256": "6bd1f9ecd5965581068d15a635902163bd393cf36073bd3e373eb7302680278e",
-      "origin": "ai"
+      "en_sha256": "6bd1f9ecd5965581068d15a635902163bd393cf36073bd3e373eb7302680278e"
     },
     "dataList[id=40000605].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] usuwa Nested Harpoon z celu",
@@ -121,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[id=40000605].levelList[level=1].name": {
-      "pl": "Harpoon Recall",
+      "pl": "Odzyskanie harpuna",
       "kr_sha256": "b1f571ff4f2be1ae3785f9d75b6f43e088f0112f4ac8698710495d160fe3e88a",
-      "en_sha256": "f6da35b03a578ec1058719e2c9b17d8c01696d2bbe6d3b59f5c0fcc3e7d45da9",
-      "origin": "ai"
+      "en_sha256": "f6da35b03a578ec1058719e2c9b17d8c01696d2bbe6d3b59f5c0fcc3e7d45da9"
     },
     "dataList[id=40000606].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Vibration]",
@@ -145,10 +140,9 @@
       "origin": "ai"
     },
     "dataList[id=40000606].levelList[level=1].name": {
-      "pl": "Counterattack.",
+      "pl": "Oddajmy cios.",
       "kr_sha256": "15480cbee63557532b03c68f1ca644d012e8d2253ef340bb33a9bbe39792024f",
-      "en_sha256": "aa2ed8ec988dd9cd929a4f00486c309e92e37ad5e4d094c9fa6f8eac15b7a1f2",
-      "origin": "ai"
+      "en_sha256": "aa2ed8ec988dd9cd929a4f00486c309e92e37ad5e4d094c9fa6f8eac15b7a1f2"
     },
     "dataList[id=40000607].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -163,10 +157,9 @@
       "origin": "ai"
     },
     "dataList[id=40000607].levelList[level=1].name": {
-      "pl": "Defensive Assist.",
+      "pl": "Osłonię was.",
       "kr_sha256": "763805492e42d8d6fe56123e95f4b92511f9e800c55357bc0de8d215cce5dd00",
-      "en_sha256": "d7f810353104fe39f40380267d4fccbf7f91601d0540ebf420870c431d3c5eb6",
-      "origin": "ai"
+      "en_sha256": "d7f810353104fe39f40380267d4fccbf7f91601d0540ebf420870c431d3c5eb6"
     }
   }
 }

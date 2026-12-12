@@ -1,0 +1,264 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Hm~ To może najpierw się rozejrzymy?",
+      "kr_sha256": "3aa8857663d7d5b442c223e46b3970b7ab714c2333b7c9c1ab35b7929d030d2a",
+      "en_sha256": "36cf376cdd14de6586b16f3a10e1775d9c5be2a3e6708c541814515ae6195a52"
+    },
+    "dataList[id=10].content": {
+      "pl": "A potem, gdy nie zgadzają się w sprawie Skrzydeł i Gniazd, dochodzi do rękoczynów… No cóż, jak to zwykle w Mieście bywa, ktoś przy tym ginie albo zostaje ranny.",
+      "kr_sha256": "cf29afd2c5845dbc55d7a2a4d5ce0506c8c14b22a029af1da0ac2eaff6f3f042",
+      "en_sha256": "59eaf8ee333d7528453ce5451fd81232cc7af00e31178d9758e5c98d0d709ffb"
+    },
+    "dataList[id=11].content": {
+      "pl": "W takich sytuacjach to on bada sprawę… z własnej woli pełni wśród Jurodiwych rolę swego rodzaju detektywa.",
+      "kr_sha256": "4778cc98cded37b80eb847a89b1ed883344a387075e8c39245b4f4f20eea4b57",
+      "en_sha256": "9c5a36bc8d13ba7bfc0347c3c92c3ffe19cf1b8b96e46bc037375dc5a090ea4c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ojej, wszędzie pełno krwi… i wszystkie kubki potłuczone. Ciężko będzie za to zapłacić.",
+      "kr_sha256": "7bd23698cada9c8950cc08763aab59116178b3feed492606f4d7a381ca519448",
+      "en_sha256": "009445912b63cb05de6deb3258a0f7991edd8fc057487af14cbc80931cebd83f"
+    },
+    "dataList[id=13].content": {
+      "pl": "O, jesteś już?",
+      "kr_sha256": "0ff1c6540827b4b978fc01de094bc8c6411d707fa4486814be14438d58af1003",
+      "en_sha256": "79935b8beeddf2a68f403c9bf6674f0ca6c0074f7b330c02a56c68694de8791a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tak. Opowiesz mi, jak to wygląda?",
+      "kr_sha256": "a0fb172af159a0a414c07f9a0e64f2bc60d33d5bea76acddaf932fe6c9d248b4",
+      "en_sha256": "dcdb732dbc897024d24667de49c3fba57c066ea382141b941273ef36d306a739"
+    },
+    "dataList[id=15].content": {
+      "pl": "Kiedy przeszedł pod kilkoma warstwami taśmy, przywitał się z nim kolega, który był na miejscu wcześniej.",
+      "kr_sha256": "98135e4425ac8b46349277db3f9f5591f3f45e942b86da9824f6ca94527b40d8",
+      "en_sha256": "abc451bb863674ec27b1b8de7b71821fbb2d540dcfc3b4070f419e25f43d3f50"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jak to wygląda… W sumie nie ma czego opowiadać. Jak zawsze…",
+      "kr_sha256": "c46458cb0749d54c5bf96b7b5839a32a97628f0da0c01828fb32cb74bb734705",
+      "en_sha256": "7f65f8b90b65022c868a65939e19f88dc49fc8688e99f173d3585076dacbe5ad"
+    },
+    "dataList[id=17].content": {
+      "pl": "Pewnie znowu przy wódce zaczęli podnosić głos i żarli się, kto ma rację.",
+      "kr_sha256": "68134944748f7a8aec4f3dc302904777b3fd5e8197e1bf4bdb108062dfe69bbd",
+      "en_sha256": "6caa0bbd9e7d8f0f3ebbf42e2c6d0391ad41a85d79ef33d8ce6b2081af25aa73"
+    },
+    "dataList[id=18].content": {
+      "pl": "Sprawdziłem u mieszkańców, którzy pili obok, i u właściciela lokalu. Podobno w pewnej chwili jeden zdzielił drugiego szklanką prosto w czoło!",
+      "kr_sha256": "1ba043e9533bd9bc9b905e7d0a88ea978411065a24a77eef323dc83f9eb7bcaf",
+      "en_sha256": "ffc6089f20fb278a9e1f0938fe2c4389a098d8f8a8933dd57995ad52484d883a"
+    },
+    "dataList[id=19].content": {
+      "pl": "Auć… To musiało boleć.",
+      "kr_sha256": "7f3ad9111d4261d8bac32f5ad17dbe0670e723d98a8dd3ab805b0dbf00528f5b",
+      "en_sha256": "75f53009a66db6590d7ee79b4482d1fc41d4d74f331d2f7931977092eeae4664"
+    },
+    "dataList[id=1].content": {
+      "pl": "Mroczne, zatęchłe pomieszczenie. Pewnie gdzieś w podziemiach.",
+      "kr_sha256": "c120bf52af572ebe4a39fc85530ddc76096f2d085061e9afdc57a534653ab64d",
+      "en_sha256": "47ca55067ec74b0d7c6bad4766e376751a3b2695198fb48f5bbfc0f9ac13c187"
+    },
+    "dataList[id=20].content": {
+      "pl": "Pewnie, że bolało, a pewnie i krew go zalała… No to chyba nic dziwnego, że skoczyli sobie do gardeł na śmierć i życie?",
+      "kr_sha256": "4fa689b5a7d2bee585b34fbe9d1bb207a87a3573ab89f00efd44fb3df236e229",
+      "en_sha256": "692eebc0ee4ca658a958e2ee351051eefa7703609938f4edaf3c7e91ebf1d477"
+    },
+    "dataList[id=21].content": {
+      "pl": "Kolega wyrzucił to z siebie jednym tchem i ciężko westchnął.",
+      "kr_sha256": "f65071ceceb28a463a7f9149f525d215e43625713318c5a0c418e4063a046724",
+      "en_sha256": "938dd574ed5fe6429dd99a93df6d9cb40ab5866e92800040b1132b43ce91cdb9"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ech… Nie rozumiem, czemu tak się palą, żeby się nawzajem pozagryzać. Przecież zebraliśmy się dla wspólnej sprawy, nie?",
+      "kr_sha256": "f4e20c64b69e19c123bb7814601f681ede3d2e952cf002477896c9f16129eba2",
+      "en_sha256": "3dfccb0c57ff97ee03c6d4cba1e05392b0cf0debce971330b38c8e03ab21443b"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ludzi, którzy zbierają się dla przyjemności, zwykle łączy ten sam cel…",
+      "kr_sha256": "8bfadb13cb2524f0052e50a20128c3bd8b6312b90758e4b32cc0b84d511f8fc0",
+      "en_sha256": "d97f8703c35ab20820b6c4e13624657da6d681fc81aaddee42c43aef1b1fad45"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ale ci, którzy zbierają się w gniewie, z niewesołego powodu, mają cele o wiele bardziej różne, niż by się zdawało.",
+      "kr_sha256": "395c9d4825f09af195518076a86f0ef65ac8a50207d7011bb84035f7dda5393b",
+      "en_sha256": "0b6a57e3ad508866601356e5c6996163097c2409076b30c2c112df687beaed9d"
+    },
+    "dataList[id=25].content": {
+      "pl": "Każdy ma swój powód, żeby być niezadowolonym ze Skrzydeł~ Prawda?",
+      "kr_sha256": "b0662fb1f0ff29b7e8a284482a28c22db4113a66e60fcc8c3cc6f12d15bcf451",
+      "en_sha256": "9749a894c555d4d10ef8fcc01393d3e6fe06aa9f785675116c589a8aa15ae8cf"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Czasem gadasz tak, jakbyś już wszystkie rozumy pozjadał.",
+      "kr_sha256": "0d773812d09c670b7277727a751dfb16e981b9622455f75688d61e500556cf00",
+      "en_sha256": "ca3a73b57553550abc60e06bbd2580f9d8f5610fc4f2d97d31aec10c9de44b6a"
+    },
+    "dataList[id=27].content": {
+      "pl": "Skoro wstąpiłeś do Jurodiwych, to chyba nie różnisz się od innych, co?",
+      "kr_sha256": "2bd1af84dc6323ec9a00e5d5bbc1714bdfaf242696b1bc645310e43b9f5a38da",
+      "en_sha256": "c3f1427ad9dde145f91fb977e951ee58046bc4b4f42aa2bd3096d320678d42fa"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ach, mnie po prostu bardzo zależało na tym, żeby poszerzyć horyzonty… Dzięki temu poszerzyło mi się też ‘pole widzenia’ przy sprawach, hi, hi.",
+      "kr_sha256": "c3f6e818609b76c6edffb1a99323e611bafa6e63efd8af0fd57f8f3f5626490c",
+      "en_sha256": "36b7a55500753f68a499daf8614af13630d16d63783c03669bc8231733af7dc6"
+    },
+    "dataList[id=29].content": {
+      "pl": "Hmm…",
+      "kr_sha256": "f4cba44c17f1aa206a6033d9295963bf046405d1590ae77e782a18229f2f0487",
+      "en_sha256": "1939549d25007b1e8d69f967b45d3de55cfc9d183473045126b476a02e181328"
+    },
+    "dataList[id=2].content": {
+      "pl": "Szedł przez nie powoli, krok za krokiem, z beztroską miną.",
+      "kr_sha256": "dd30d3ed013af989896cd20e230b6e166ee7692fdce0388ee713b227af739e91",
+      "en_sha256": "b6528ce05b4878e98acad64c1d76b63dd5f0a7c2f3acef5ed68f88700689334a"
+    },
+    "dataList[id=30].content": {
+      "pl": "Kolega pomyślał, że nigdy go nie zrozumie, a zarazem że właśnie dlatego, że jest taki, potrafi rozwiązywać te sprawy szybko i bezstronnie.",
+      "kr_sha256": "2642ff9f1368a2de6ea6b8257cd8ba724e72ca9bc10232a46f1468c60c2f7e67",
+      "en_sha256": "af25bc35e365b2bed87aaf88c3b93d595a573eb907bdd93c4121b2c56a031295"
+    },
+    "dataList[id=31].content": {
+      "pl": "A poza tym bardziej przystoi ideałom Jurodiwych, żeby członkowie rozwiązywali takie sprawy między sobą, niż żeby badało je Skrzydło albo Stowarzyszenie.",
+      "kr_sha256": "ed44e6d4c334dd28f05086ca6a3cf334d7a3ff76433a28dbafc689e0603e7dc2",
+      "en_sha256": "f39dd7d32cd378504f5d21eea683d21a60b34394c7e155cf509b04ba74559295"
+    },
+    "dataList[id=32].content": {
+      "pl": "No więc… co tym razem widzisz? Mów.",
+      "kr_sha256": "6d8276314741db696912d643a86d8009a5289ccee8ba5797e9892e0b3f931074",
+      "en_sha256": "ef73dbdd2078490283620c3a2ec70663e9e79a5cf4f105c2aa9673709f8c6635"
+    },
+    "dataList[id=33].content": {
+      "pl": "Dobrze~ Zrekonstruujmy przebieg zdarzeń.",
+      "kr_sha256": "b642eee4c9a052963786203d8a66f40160a62eb00bbfdedd4db2e6cbdd12ec1b",
+      "en_sha256": "b135edb3170ae19c64b2a29b4bf94af7700d8cbd8e29ef6f03240ea8efade7ff"
+    },
+    "dataList[id=34].content": {
+      "pl": "Odpowiedział wyraźnie zadowolony i z cichym zgrzytem przekręcił nakręcany monokl na oku.",
+      "kr_sha256": "7926b4937a4b57426fb0cef1ce3a17ea5f057f5c5f5ed085c9af286ee4657144",
+      "en_sha256": "2d9973886531996eee4f20acaa4a8a8a4a7f914e96f81753517a7a756547ebf9"
+    },
+    "dataList[id=35].content": {
+      "pl": "Monokl, zrobiony przez rzemieślnika, który wywodził się ze słynnego Warsztatu w szeregach Jurodiwych, miał taką funkcję, że gdy patrzyło się przez niego z ciekawością na przedmiot i manipulowało pokrętłem, ukazywał różne sceny pomocne w snuciu domysłów.",
+      "kr_sha256": "bed24bde54d6542bffaf3db1695a3d3c0cc1f8f105136f7cf7f7ceabce2db276",
+      "en_sha256": "01e27d582ee4f77204e0a73dd815436a58d1ea3304106f39f30705c8c6fdb4ac"
+    },
+    "dataList[id=36].content": {
+      "pl": "Plamy krwi zaschły każda inaczej. Ta wsiąkła głęboko i przywarła, a ta prysnęła chyba trochę później.",
+      "kr_sha256": "3aff9bf4635124798106498dafae545b46b3ddac4d69b8e925eb8f578afd2b9f",
+      "en_sha256": "1bf09a335833176b22b7b392026d05aa96bc90880ac0a9d0a36e220ad3db356f"
+    },
+    "dataList[id=37].content": {
+      "pl": "A to w ogóle coś daje? Jeśli jeden żył w dobie ośmiogodzinnej, a drugi w sześciogodzinnej, to po plamach krwi trudno będzie ustalić kolejność.",
+      "kr_sha256": "e06f25533f6cf7d422355041916f75405cc84f3d549fe6c65ff1c724e724b4ed",
+      "en_sha256": "aa8192d85f4249fa9c0795df5f6bf548b94e189a6f724157258719c9ff5e6de3"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ślady potłuczonego szkła… Jak je poskładać, to nie szklanka, tylko żarówka. A jeśli spojrzeć w górę…",
+      "kr_sha256": "963dd27e363c8ff3654a203b4b319b26d197e9b89e0c6ff235120aff84ac3be7",
+      "en_sha256": "9f6963a8069098f418b7eb8853c999601ac892a432f833ed73d81c41b7bdb625"
+    },
+    "dataList[id=39].content": {
+      "pl": "Jednej… żarówki brakuje?",
+      "kr_sha256": "ace66230d0565bf71dc1d78658364313c381a7d91ecb515265619e6dacc9f7f6",
+      "en_sha256": "cbf4d25c2825e62c843a797b15ff3de88d3b49ad3016b229d2eb4cc040a03d9a"
+    },
+    "dataList[id=3].content": {
+      "pl": "W ustach słodki lizak. Swobodny, spokojny chód.",
+      "kr_sha256": "0db8e4bc41998bdb9980044a9697b10f6f5307321035bdc06418cb9680967374",
+      "en_sha256": "63c898c324d671cc99b0f117b8c3a927021f9d6d5a3bdaae112d361a873eca18"
+    },
+    "dataList[id=40].content": {
+      "pl": "Chyba wyjdzie z tego coś ciekawego. Zajrzymy na chwilę za ladę?",
+      "kr_sha256": "5e893ee8ed1e349bcb59685989fc6c1ad44c5d1470e341e8e387d0d4bdf2be33",
+      "en_sha256": "28f9546fd7fb14c00e42257a4b425050a0f8b0646a8aad5d74fc3fb58428d3e8"
+    },
+    "dataList[id=41].content": {
+      "pl": "Jakby sprawa sprawiała mu frajdę, nucąc pod nosem, lekkim krokiem podszedł do kasy.",
+      "kr_sha256": "6448ea1a9716ef40b21bdea00360761bb71c01b56fee8f5a0e12f26fe89944a8",
+      "en_sha256": "5689b93bf0bb5c88e18cb1b8e5d87898f121c6eaf76d9298215da495e95c641b"
+    },
+    "dataList[id=42].content": {
+      "pl": "Właściciel tego lokalu miał zwyczaj zbierać dzienny utarg na paragonach i odkładać je na bok. Często się tym chwalił, kiedy przychodziliśmy tu coś zjeść…",
+      "kr_sha256": "448879c3c81f0208d0dd716a6f7cb8ab69c5ea4aa274d18a218a3271e00a86ad",
+      "en_sha256": "1abb615da2df4aa72715c68c12f0f788d1e92ba8ba51dac076bc4923e0af37e4"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ostatnie utargi wszystkie wpisane na czerwono… Nic dziwnego, że nie miał za co naprawić starej żarówki.",
+      "kr_sha256": "5a17013be02a6d44c907263ee429e4f3009216a4b9356190e9be0302203e4a6d",
+      "en_sha256": "f9289f455f18c2484aeb8e1d9feccb9061c781b339f4c198718a5e1ac3cd3970"
+    },
+    "dataList[id=44].content": {
+      "pl": "Czyli…",
+      "kr_sha256": "aba3f720ea830887c8ec943f4c7b27fe92e5a3fa05f676a42202a5250456518b",
+      "en_sha256": "42c2c3a6ba5ac94ebe6a20716808052c4676184f4e0995f804a3581fda2f3ee0"
+    },
+    "dataList[id=45].content": {
+      "pl": "Właśnie tak.",
+      "kr_sha256": "cc1a52c282b055540ea9794df5fb9498600ac09d08f8e358c6a66b149a2d58e9",
+      "en_sha256": "6eaba6ac4f20e504cebb4b04cf388ee07bb17dbcab673b97ba3fc091835b93f5"
+    },
+    "dataList[id=46].content": {
+      "pl": "Coś mi się zdawało… że ofiara, którą widziałem przez monokl, miała strasznie zdezorientowaną minę~",
+      "kr_sha256": "01c892efc3da1225b73b34ff52cf4086733e4d34a154443671611016e6dea5eb",
+      "en_sha256": "dcbfa311767582163917f6f75d6ec2c2b2d08167035acefa5e8601974ab85a48"
+    },
+    "dataList[id=47].content": {
+      "pl": "Haa… Czyli wszystko przez pomyłkę…",
+      "kr_sha256": "ef7b77ddb30d732a7ec7f7a4651a5b1493cbe6dce0d5bdbc2d037f6305dd2417",
+      "en_sha256": "bd9ea585a69056f8f76f5c9198e812078131ba590a9a4173dc6aae90c1444dbf"
+    },
+    "dataList[id=48].content": {
+      "pl": "Kolega z gorzką miną przeczesał włosy i westchnął tak, że omal ziemia się nie zapadła.",
+      "kr_sha256": "7fe14bae4d15185147a21b4390e30b83e8ca5b64b0b3b971aa5b3d129f45976d",
+      "en_sha256": "03c00535ccf0d60ab85300930ec3890ed6b619b8e7305263d7608dd1960a235a"
+    },
+    "dataList[id=49].content": {
+      "pl": "Pewnie bolało go serce, że Jurodiwi, którzy zbierali się pod hasłami w rodzaju ‘obalić’ i ‘zburzyć’, z dnia na dzień tracą dobre imię.",
+      "kr_sha256": "56dc06c31885a585fcad10ca18ebf6fbcd4c78cd02659a10f04f1c695e6abbb5",
+      "en_sha256": "46b38744a3fd57a57e3b787858434985006ebd85d976175685b60868c65a0e37"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ludzie, którzy nosili szaliki z tym samym wzorem, jaki on miał na szyi, co do jednego byli zaaferowani albo zabiegani, więc bardzo się od nich różnił.",
+      "kr_sha256": "4acfdbf3f63a200cbfe2937e3a7e6ebaabcfa8f713de9f6fbea7c8330cd999b1",
+      "en_sha256": "8a083699f79e67f641f6846b30b1cb98023d24455cdb75e88c0e509e5e766930"
+    },
+    "dataList[id=50].content": {
+      "pl": "To smutne… ale może po prostu nie da się tego uniknąć.",
+      "kr_sha256": "ec3795fc8b4aee66a4d2356e38a527fade4df573460643c5069907c5402e4573",
+      "en_sha256": "c266ebd5ba76af9c3fa0a673b169ef588c2d93f8e6dcc327c2818ed32d2a16e5"
+    },
+    "dataList[id=51].content": {
+      "pl": "Bo wierzyć, że w świecie, który zmienia się jak w kalejdoskopie, wszystko potoczy się jak należy, to śnić o świecie aż nazbyt idealnym.",
+      "kr_sha256": "011744bc0ae9e4ba19b5abe98d898603f01664cc15531bc58214736b7f1b8e47",
+      "en_sha256": "7f95a5498b6521ecf2f08900c3a398f840c37bc3d0eb3fc39eda5f4b86a6db90"
+    },
+    "dataList[id=5].content": {
+      "pl": "To nie pierwszyzna, że Jurodiwi okładają się nawzajem… ale tym razem sprawa wygląda dość nietypowo.",
+      "kr_sha256": "73c51e3addbeaa412085fd6d94f893b9689ea45046a551528c95e773a475498f",
+      "en_sha256": "c31ed7d8605f9266c91b35543479fdc4d68025cebfb1480815bb9c39c5e07c91"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jurodiwi.",
+      "kr_sha256": "b982db080b218e1a9d2a0003e7dfc072f92ede2886ea26874350e2df16b22ed1",
+      "en_sha256": "2f00052feff1f3099e2d9c7de34c5df6ba9f672b244f56d4f181dfdf8c795705"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ruch powstał po to, żeby nie pozwolić garstce zgarniać wszystkiego i zbudować sprawiedliwy świat, ale nie wszyscy jego członkowie marzą o takim ideale.",
+      "kr_sha256": "5034d99e7e8e8891def25a7969a7dd310d7b56eb61eee5d965b24ccbcf9cf635",
+      "en_sha256": "798bc25ce35bb7d6ad8d87babb9260354ac2cb20233159e9906c6208696c1419"
+    },
+    "dataList[id=8].content": {
+      "pl": "Odkąd ruch Jurodiwych rozplenił się tak, że można go spotkać nawet w niektórych Gniazdach…",
+      "kr_sha256": "3cd1815ac0ce1099a5cf961f43e43754e342e4ff6ab96ca3249e563627c4fd84",
+      "en_sha256": "3d1ebdc656d167e5260e1431f577b5d487ff7dcd73b22f41fc272a5957ccd4c5"
+    },
+    "dataList[id=9].content": {
+      "pl": "schodzą się do nich także ludzie, którzy po prostu biadolą nad własnym losem albo zwyczajnie są niezadowoleni ze Skrzydeł.",
+      "kr_sha256": "6c4cae70679464c100570433e6ef06dd2d4ea4a4452d6c7a97f72b826d1ed865",
+      "en_sha256": "137bdb61197c6536830f5b7a9d3b0747353cfa9bc8e0bc0c22968c3debafc542"
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nie wiem, kto to urządził…",
+      "kr_sha256": "bf16d3e3311112ea005eb024fe67b4bb26acac646a67e0c9daf65f5157b9860a",
+      "en_sha256": "69bfd6e98bbb62de11f2cac8222c1a9896694bea163f1e8f31b59b3ea6530374"
+    },
+    "dataList[id=10].content": {
+      "pl": "To nie może być takie proste! To tylko pamiętnik. Możesz go pytać do woli, czemu mamy iść do piwnicy, a i tak…",
+      "kr_sha256": "4845a74eb80917b9b761f3e42edde6ba1336902220ee43eb4da9996436a8e429",
+      "en_sha256": "3ec6abb9b3198ac82cdbe6bdb3f2a2ac5704cd6220b0091c644a8eb86182f77d"
+    },
+    "dataList[id=11].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Heathcliff, czemu nagle tak się wpatrujesz w ten pamiętnik?>",
+      "kr_sha256": "63eda4e229fc36a1e705e31ca5e68fbdeba2e9332f91bcf75484569b64ccf813",
+      "en_sha256": "63b03084759cd4e96923c03580c9ed704dd3ac8d3964ecb648ad895bee41aa74"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wcześniej… machnąłem na to ręką, bo myślałem, że mi się wydaje.",
+      "kr_sha256": "9c699c274d1a655b33fc5b7c7c4c0bcb1f1af5ba5733091cd0343b451a7a23e6",
+      "en_sha256": "fa5952fdffaec87947f865651d61d87b4025fae9686a728803ac311a6cffb7da"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ale znowu to poczułem.",
+      "kr_sha256": "4c938d246f205dad46799e4b97f85fe6c4aecec90f9292e70f86bf20866fe6ba",
+      "en_sha256": "53eb17a2ee2da0a0617450b4fc11ffbcbf85153ac80051e557e79d35a996a2f4"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ten pamiętnik, co go trzymam. Jak to powiedzieć… Ha, w każdym razie poczułem coś dziwnego.",
+      "kr_sha256": "2b3c4e84177d880bd0b6e5727cd2a205ec799dfda127c8da103a96f575cd9fac",
+      "en_sha256": "34bd9f3d95061536f8d976f5befbce886e7c60e32b5668c13d8663e447345ebb"
+    },
+    "dataList[id=16].content": {
+      "pl": "Podobnie było wtedy, jak pękła ta szyba i się przestraszyliśmy.",
+      "kr_sha256": "444fb56f3cd3120e057fb531f85d716e97d46859ce6217ce5c0fb642ed270b0c",
+      "en_sha256": "2ac62bcbf91d875ed50b66e410efd7189605bff19187749c38b164f78e10a75d"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=18].content": {
+      "pl": "Heathcliff, czy przypadkiem.",
+      "kr_sha256": "bff4f013b46f70ac4cf972b331d9af20d02da8e9b4a09c8d120eef58bbbd5b15",
+      "en_sha256": "b259f2a9390b0c03caf1bfee332f85e7914645d964fbc48a720ebcbba6eae445"
+    },
+    "dataList[id=19].content": {
+      "pl": "Wiem! Brzmi, jakbym zwariował, nie?! Ale…",
+      "kr_sha256": "a62e2c8019b0479b8ca824f1d3c6d858841173b4315fa16c43bd5e82e55dd8e4",
+      "en_sha256": "1fbaadbd824f50643ea798bf1822ebacecb28b4845f99471e1ce78cbbd720d76"
+    },
+    "dataList[id=1].content": {
+      "pl": "Uch, ale chyba za wszelką cenę nie chce nas wpuścić do piwnicy…",
+      "kr_sha256": "c054534e6aaebcd978a6d99e59a4ada7e290febf13e0d044a96051974fa7e067",
+      "en_sha256": "e6017b84c3a8804fe140a251af0266b35206cf41895136a02d1594e50ba5af74"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie, Heathcliff. Ten pamiętnik nie został po prostu zapisany zwykłym atramentem.",
+      "kr_sha256": "6537578724d1dcb1d9f8edd3064a6495b4f7e44ce678a4ec3bbaea590e2d7b28",
+      "en_sha256": "c26b4b3d401ee90bfeaa6221a9b3ecf4f211722c354eac1991a9c8adf193bfd5"
+    },
+    "dataList[id=21].content": {
+      "pl": "Uważam, że to ‘przypuszczenie’, o którym pan myśli, może być prawdą.",
+      "kr_sha256": "7143e321dfe2b00b1c5a5918e02b0198b215ef60f1cfa6502b6fc02eed9a0ed5",
+      "en_sha256": "66929781db68ea9dfbd15f2c92f583d2bb154ecf4a38019b60701d6725dd93c0"
+    },
+    "dataList[id=22].content": {
+      "pl": "O czym wy w ogóle mówicie, oboje…",
+      "kr_sha256": "45ed73b6f0b68755350cb56eb8d3e865d577a1ca306b287232d0355072898eec",
+      "en_sha256": "abb17243afd0f139e760a3a0f5cf3100713fad976bbe547bfbb85ed03505a1df"
+    },
+    "dataList[id=23].content": {
+      "pl": "Radziłabym, żeby otworzył go pan sam, Heathcliff.",
+      "kr_sha256": "53b34590c1310b96f75079f757dbcfd923a3900d5bc1041aa7293d59f0b8d059",
+      "en_sha256": "1ffb550ab3c093a6db7980a8ce8294b4b23be34192b688c09b051b669246acb4"
+    },
+    "dataList[id=24].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=25].content": {
+      "pl": "Heathcliff z zaciętą twarzą otworzył pamiętnik…",
+      "kr_sha256": "815a765b7494ab6145fdce6de0f995fcb4c43867995887037598be8093dc507c",
+      "en_sha256": "f3839ed77a515dc8381e2f9a5d83580ccc36fa1b139cae6e7e78ae4830a5691c"
+    },
+    "dataList[id=26].content": {
+      "pl": "…i znowu strona pokryta plamami, jakby nigdy nic, zamieniła się w rzędy liter.",
+      "kr_sha256": "a5c397f8776b02ec31c314c074e55aaad3f1ce9adaaea0259e85574ad54a1de4",
+      "en_sha256": "f3b1efac25eb575c3d405df8752c352074268211aa1323dfd7cc485125721586"
+    },
+    "dataList[id=27].content": {
+      "pl": "XX/XX",
+      "kr_sha256": "5d15d14dad00fc869db9d30902c081cd8369c7824590eb07f8f0d70858cea2bf",
+      "en_sha256": "c8e84e2e949dc435cbfa08dddab39ef665b0d64ae67021e27fd6a0ff4a9b942e"
+    },
+    "dataList[id=28].content": {
+      "pl": "Miałam kiedyś sen.",
+      "kr_sha256": "0d57e4d021cb501e3df106f43fd302b213dff0ee24331386b28d8f2e484dd031",
+      "en_sha256": "9c50d867f3700a34bdc49712f641c479adb3eb04a889c884226b1b8ad2ed4e77"
+    },
+    "dataList[id=29].content": {
+      "pl": "Że nagle umarłam albo zapadłam w wieczny sen…",
+      "kr_sha256": "bab95a2d67e2c9c8bac168def7d46fc100597ef1f7809c2b31a6b8cda9ea4c5e",
+      "en_sha256": "d648ba034c3591b0c64887b1bd6343d63a8cc33c44024c877059e80dc575005d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Im bliżej wejścia, tym więcej tych Peccatula.",
+      "kr_sha256": "21f6505b727c712c6655a46267b27f44c3d344b1c5e200a44544c2e76946282c",
+      "en_sha256": "d1966f0a461b1af2f72e0d57134aea6e1a3f51f1b16f693981d349aef85dee8f"
+    },
+    "dataList[id=30].content": {
+      "pl": "…i kiedy otworzyłam oczy, byłam w niebie.",
+      "kr_sha256": "087d5d7f4c15367525c5ce32af2c036f0315f1b9daba4dad550e67bdc4bfd12f",
+      "en_sha256": "c5487de821c4680866ae4558b8f28bc6b579ba4de65de85591b862cce0404083"
+    },
+    "dataList[id=31].content": {
+      "pl": "Dokładnie takim jak w książkach. Wokół mnie śpiewały anioły.",
+      "kr_sha256": "78ef870de0384811f636164bdfbed1075043cf54a372dbb1d4c808ea011754fd",
+      "en_sha256": "061cf14fb5d3c413b9a1b4bd703af62e025f61d1259b4e0d7cbbd717b83b3fc5"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ale zaraz też zrozumiałam, że to nie jest moje miejsce.",
+      "kr_sha256": "85268b5d2796d4c6e27108efa6399fef50f6e9d7f2c7c63e39e5ec7faa89b38f",
+      "en_sha256": "c244ed3b193a25bf2ad06f627d14015d5b2e63a2e6de8e81464f89181d0f2526"
+    },
+    "dataList[id=33].content": {
+      "pl": "Szlochałam i błagałam anioły, żeby odesłały mnie z powrotem…",
+      "kr_sha256": "1cdad5c7c335b9327238e422adcd4780696b9f0560e81ddeec6a504f6b8b587e",
+      "en_sha256": "e626aefc90e9ca70845973abdc4c49760a13e246229f67e58b4c01ac43e063b8"
+    },
+    "dataList[id=34].content": {
+      "pl": "…a anioły rozgniewały się okropnie i strąciły mnie na sam szczyt Wuthering Heights, porośnięty fioletowymi kwiatami.",
+      "kr_sha256": "ae0539bb269811c79e158645f3a294a71313b5ee376ef89cf303bc5cda2c21d9",
+      "en_sha256": "348e16b062b6104e62c7de693d47499062849b63a35f6a8093c0eddd4e4cc6d8"
+    },
+    "dataList[id=35].content": {
+      "pl": "Dopiero wtedy obudziłam się, płacząc z radości.",
+      "kr_sha256": "25bb3f0a7ccbf71794e7253235a99a17f6fe293c9dd12788cdc2636018b83858",
+      "en_sha256": "c5210e4abf1f18e9ea10df0e4839a2b8cabf7e45314a10dc9fd349dc67eac457"
+    },
+    "dataList[id=36].content": {
+      "pl": "I… teraz, kiedy to wspominam…",
+      "kr_sha256": "db562a22e9f80ed69bc722121b5f838ac2a298722d2503da61e88ff6ee11e96c",
+      "en_sha256": "ee08a7b0dcea3494155485ea867987e2d51d2bb94bcfad17fac1ae2bd2e83f36"
+    },
+    "dataList[id=37].content": {
+      "pl": "…nie myślę już, że to był tylko sen.",
+      "kr_sha256": "39ed0b6de22f83bab6b94e289f68e91e91bc072dfa23935099ae5b2a464fa79c",
+      "en_sha256": "ed8cdf64667b05f6f280b21802172fa1570436da189a6b9cf9ff70307d4fce2a"
+    },
+    "dataList[id=38].content": {
+      "pl": "Tak samo jak to, że od dziecka widywałam w tej rezydencji ducha, wcale nie było moim wymysłem…",
+      "kr_sha256": "23a7ce3379872b413c21402c8767e3055a78f18c46c05450e1f4c4e0b1af8d80",
+      "en_sha256": "597be473a8bfc90653191b763dac646a153c4bf62039c754b82674dc01d3214f"
+    },
+    "dataList[id=39].content": {
+      "pl": "Tak, w niebie bylibyśmy bezgranicznie nieszczęśliwi.",
+      "kr_sha256": "fe278240c9689ab3247596e768f2c5bf284e438990f4add0e2082f415bc26a74",
+      "en_sha256": "890e2b647fad8cbe061ed45918e2fc25ef957ad546b4825093af57fb13987c92"
+    },
+    "dataList[id=3].content": {
+      "pl": "Innego przejścia tu nie ma… więc trzeba założyć, że cały czas ciągną z piwnicy.",
+      "kr_sha256": "90059e4e18e9ca46cab9abb1498823faf314a940d02db14fb6741f280db4aea2",
+      "en_sha256": "48cecb5f160bb76f0c67ffd039cd490e9f7d51580e41757ffb91605fb2a30c6e"
+    },
+    "dataList[id=40].content": {
+      "pl": "Dlatego nie pozostaje nic innego, jak przyjąć nadciągające grzechy i schodzić coraz niżej, na samo dno.",
+      "kr_sha256": "7d243105c50f825828f85417a54171cecaa692632d536681ad5130fdd5f9f632",
+      "en_sha256": "a717110322a71347f2bcf5c736c8cf6e6079857a736f73e0c86118bc2d2f0110"
+    },
+    "dataList[id=42].content": {
+      "pl": "Tu też to jest. ‘My’…",
+      "kr_sha256": "7ba793e20c33a645ffe68dc9cfe1ebeb2ef5d7ab415afce6c5d70322f5341899",
+      "en_sha256": "7376191ea7d78d9fb74246c3f7026a7ef2e14b02ff120efcabca047cda6b1ef4"
+    },
+    "dataList[id=43].content": {
+      "pl": "W pamiętnikach zwykle pisze się w pierwszej osobie. Nic ci to nie mówi, Heathcliff?",
+      "kr_sha256": "cc950db40ebab607f342ff92bc48783b4e068724ea954d87dde523fb8ab968a4",
+      "en_sha256": "c9b5342a78169681fa28def4d834fd42838af6ecab771262861cbc282d70599e"
+    },
+    "dataList[id=44].content": {
+      "pl": "Nie wiem… Pierwszy raz słyszę o tym śnie.",
+      "kr_sha256": "80b92cc6126ad64d370ca5de36437cd8a15fd99405ea0448eedf979893899879",
+      "en_sha256": "a84e5ac9aa9ecdc529acba06df6501e05b367e408b0ba1039d2f51d34995ba08"
+    },
+    "dataList[id=45].content": {
+      "pl": "Może to czcze domysły…",
+      "kr_sha256": "a2fcfab921bf92bd79da3a84c415be74a8172fe987f07689906e8873186df203",
+      "en_sha256": "6cb821b3b18e24ee412e3496b1da574a363b422d003468f961b92105e6443503"
+    },
+    "dataList[id=46].content": {
+      "pl": "…lecz słowa “przyjąć nadciągające grzechy i schodzić coraz niżej, na samo dno”…",
+      "kr_sha256": "628bc9bf5326b7107d10a113056c7d2201ab2ace06e801f108f4059799e410e6",
+      "en_sha256": "95f330f0ef446d88d8ab7f8fbabdcdaa2bf5d060306e8155abbbd3e9ba0194fc"
+    },
+    "dataList[id=47].content": {
+      "pl": "…brzmią dla mnie, jakby kazano nam pokonać wszystkie te Peccatula i iść dalej, do piwnicy.",
+      "kr_sha256": "29a4dbfc4114ad25433c65ef0716d8457e098122a6bf86438741d5fd7209461e",
+      "en_sha256": "da9114d32f3ccdb85e35603e05b9d397910c3191edaf2ee96d30c6866befee94"
+    },
+    "dataList[id=48].content": {
+      "pl": "Chcesz powiedzieć, że Catherine… przygotowała to wszystko?",
+      "kr_sha256": "cbadbbd2c981a895dcc1b435955f9b74c866c5fdc4ba8c12856c286b2ae6b92a",
+      "en_sha256": "0dbb4098827ca34dfe8e057173f61d7bf9d3112c3ef301071e1efd8a06ba6cc3"
+    },
+    "dataList[id=49].content": {
+      "pl": "Hmm. Nie wiem też, czy to właśnie miała na myśli panna Faust, lecz…",
+      "kr_sha256": "c067111d3af079a0e26d7948c0603f0a9de3ce389a3d66e6730fc98694ff3300",
+      "en_sha256": "108051577e91bed2919c5f2e888a1fc89168239b4ba9af5b94fe593ae01ecf3c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Co oni… w tej piwnicy ukrywają…",
+      "kr_sha256": "c2461cb8b1421ac19ed42cd86c94fc9f98317acf182947a132fb84bf058e7b75",
+      "en_sha256": "cdf7345bea65d62adb18046359fdb62bd855b148f3a3e198a42b973e2cee72a4"
+    },
+    "dataList[id=50].content": {
+      "pl": "Panie Heathcliffie… czyż nie wydaje się panu, że pamiętnik odpowiedział, bo pan go wezwał?",
+      "kr_sha256": "0af9893544a9668797e0ba887ba8a5ba4d6340211adabb34770ec05aa2316a06",
+      "en_sha256": "b6765d20add1f30bb8984f2b8323dbb6ec75095c45a3eaabd80d3b8ae8ed02c8"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Czyli nie tylko mnie się tak wydaje, co?",
+      "kr_sha256": "6ba92e701273dad46b81dc481b20e8c9baea4c8bbbd05aea8fb4471379debe36",
+      "en_sha256": "1dff63bf92c67e21ab78cdc8d0fdb265cf1c7abdc2c9200fae8c1a1808533231"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ta pani Catherine…",
+      "kr_sha256": "90871072fbf6fda7f4a2396d0f051350f1fc09a14cf81aeb1f6e4665d5b3b72b",
+      "en_sha256": "a3fa94a19829013f4648f28e09b6f9f0161666dfe09f80e37b7f3bda4972d7d9"
+    },
+    "dataList[id=53].content": {
+      "pl": "Nie wiem, czy wypada tak mówić o zmarłej, ale była trochę…",
+      "kr_sha256": "2308053d97e3ec7163d601da08289f5c2a0d1299abbad2331e02e0536ee29d36",
+      "en_sha256": "67156cc0770e743485ff7702ac5bec580e8b42b02d39e47bb714034fdd3798e6"
+    },
+    "dataList[id=54].content": {
+      "pl": "Tak, czasem bywała zwariowana, a przy tym aż ciarki przechodziły.",
+      "kr_sha256": "054dbd6fcbe97605201a4178eaaf6b61cd919dbcebea697110deab952e94f155",
+      "en_sha256": "18d37d9f54423dd54197c457c435862860cb0fa06893b5d743409b1b54fd8531"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Nelly, przecież ten… Linton mówił, że widział moje listy w spalarni.",
+      "kr_sha256": "e81bffce880f86a1b43d5da955c7e026795858eefa658e8a84dae0098847ff89",
+      "en_sha256": "1049aa739df691724e4d1787c3ff30f2820cad95015c58dada10314b3868caac"
+    },
+    "dataList[id=56].content": {
+      "pl": "Myślisz, że to ten gnój… przechwytywał wszystkie moje listy?",
+      "kr_sha256": "7ad95a1f8294720bb7510221608011ad0221bfdfeaab078a632f6b20b7ddd0ac",
+      "en_sha256": "bbe01d16df3eec1f0f813fee212a95d311a4254da56f71cb0fe247fb13cda1f3"
+    },
+    "dataList[id=57].content": {
+      "pl": "Tak, pan Linton… mógł coś takiego zrobić, nie zdziwiłabym się.",
+      "kr_sha256": "93a0330a2e53246cb3a4a81d88df9383406765fcf4106b3423f8c621cdf1cab4",
+      "en_sha256": "49628da2d1c3f51cebb29edc0b164639cf491cc191b14b651d0f25121af9ab95"
+    },
+    "dataList[id=58].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ale zwykle… jak się w takiej wielkiej rezydencji… robi piwnicę…",
+      "kr_sha256": "458114412421f0bc61f0fac561bb1cc07ecc1022a73cf2063602b130387bbed1",
+      "en_sha256": "688c2514746637c399aaf223ab76db04f53b9152cc581bb8fed9398d3c77daf0"
+    },
+    "dataList[id=6].content": {
+      "pl": "To chyba po to, nie? Żeby pędzić dobrą whisky i ją leżakować…",
+      "kr_sha256": "d7dae8c394dca0584ca7976fc937dc62da1c923db72e840867ca13d9f5b0cdab",
+      "en_sha256": "dabb295754665d768bef3e78ee944d1512db2448463078b63270e1f6240598af"
+    },
+    "dataList[id=7].content": {
+      "pl": "Albo trzymać tam cenne rzeczy, taki skarbczyk… Hi, hi, nieźle się je czyściło.",
+      "kr_sha256": "347ce96d34174f383c43652b5f5bc3a222b0a97cb906524fd208836cc0b28a23",
+      "en_sha256": "21ee801fb618718cc0dff65e4a373338e922129c00ec7058d0554d01aa953e7d"
+    },
+    "dataList[id=8].content": {
+      "pl": "Hm… w każdym bogatym domu pewnie jest inaczej… ale do tworzenia czegoś, co chce się ukryć, piwnica nadaje się najlepiej.",
+      "kr_sha256": "388b0b8d0ffd600131699c359c6e6cb64d35cddc9364a3247617abf420439542",
+      "en_sha256": "e22622cf4f66b46662e04969d518f8b4dc6de4aa57f34793387015cc16b199fa"
+    },
+    "dataList[id=9].content": {
+      "pl": "Heath. Otwórz jeszcze raz ten pamiętnik. Może znowu pokazało się coś, czego wcześniej nie było widać?",
+      "kr_sha256": "2e3a529288a955f4f6b0428a1e28269a2db31a64390f64756f38e8340c9bd905",
+      "en_sha256": "2fad7d64cbc5f40311db7a70f1fee080819d3b17414a164f25bf0a36f19fd168"
+    }
+  }
+}

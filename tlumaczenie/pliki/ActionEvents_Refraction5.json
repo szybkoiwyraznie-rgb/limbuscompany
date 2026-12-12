@@ -1,124 +1,109 @@
 {
   "entries": {
     "dataList[id=863201].desc": {
-      "pl": "Wielka czaszka podnosi powoli głowę, a wraz z głośnym zgrzytem przeraźliwy rechot wypełnia przestrzeń.\\n\\nPod spodem uspokojonego powietrza drga energia gotowa eksplodować; czaszka szykuje potężny atak.\\n\\nLecz musi to być skutek jej nadwyrężenia;\\n\\nkorpus pęka i chwie się, dając nam okazję.\\n\\nLepiej zaatakować okazję w jej korpusie, niż czekać, aż zaatakuje nas.\\n\\nCo robimy?",
+      "pl": "Gdy olbrzymia czaszka powoli unosi głowę, przestrzeń wypełnia skrzypienie i upiorny śmiech.\n\nW zastygłym powietrzu kłębi się energia gotowa eksplodować: czaszka szykuje potężny atak.\n\nAle może przez to przeciążenie…\n\nkorpus pęka i chwieje się, odsłaniając lukę.\n\nZamiast tak czekać, chyba lepiej uderzyć w pękający korpus, póki jest odsłonięty.\n\nCo robimy?",
       "kr_sha256": "86c5cadb2edaa1c0618522e138bcac6425bf8ad330c6fdeef012295aee9e4ee2",
-      "en_sha256": "d09eb1290bed66eb155601959381a13aa5345d6936e7d89b9558432a7ee74903",
-      "origin": "ai"
+      "en_sha256": "d09eb1290bed66eb155601959381a13aa5345d6936e7d89b9558432a7ee74903"
     },
     "dataList[id=863201].options[#0].message": {
-      "pl": "Celujemy w korpus.",
+      "pl": "Celować w korpus.",
       "kr_sha256": "4f1164bc8c009bb5fdd6500cdda444a7b11153c45e957c34a5f19e3e0b37ce5a",
-      "en_sha256": "a14aa420bb240de0f4db137b6b5646dfe09c86f5182560e981bb2c3c42f3cf75",
-      "origin": "ai"
+      "en_sha256": "a14aa420bb240de0f4db137b6b5646dfe09c86f5182560e981bb2c3c42f3cf75"
     },
     "dataList[id=863201].options[#0].messageDesc": {
-      "pl": "Wybierz, by osłabić odporności Anomalii, ale podnieść jej obrażenia krytyczne",
+      "pl": "Po wyborze odporności Anomalii spadają, ale rosną obrażenia krytyczne",
       "kr_sha256": "4a1898c5f0068975db67b863dee5f35a101c9703bd01e66faaf452edb7286bfd",
-      "en_sha256": "659c98aba7b6172ba9d1d3921149096840fa1506050cfc8fe11fcb89402c319b",
-      "origin": "ai"
+      "en_sha256": "659c98aba7b6172ba9d1d3921149096840fa1506050cfc8fe11fcb89402c319b"
     },
     "dataList[id=863201].options[#0].result[#0]": {
-      "pl": "Grzesznicy z przedniej linii błyskawicznie wbiegli w szczelinę i celnym ciosem ostrzelali korpus istoty.\\n\\nPęknięcie na jej korpusie pogłębia się, otwierając w szczelinę.\\n\\nW tamtej chwili poczułem, jak para oczu spogląda na mnie z odmętu ciemności za kośćmi.",
+      "pl": "Grzesznicy z pierwszej linii wdarli się w lukę i błyskawicznie zadali cios.\n\nNa pękniętym korpusie pojawiła się jeszcze większa rysa.\n\nW tej chwili miałem wrażenie, że spomiędzy kości spojrzał mi w oczy czarny kształt.",
       "kr_sha256": "fc1a0f290e12d1e6d3eb5a034f4f0ae44957acbe36c899bc41761065c9035b7c",
-      "en_sha256": "3fe9216a1d4dc036f21f3b54016bc365e97bc8ff470a6d65f96587e007ef8033",
-      "origin": "ai"
+      "en_sha256": "3fe9216a1d4dc036f21f3b54016bc365e97bc8ff470a6d65f96587e007ef8033"
     },
     "dataList[id=863201].options[#1].message": {
-      "pl": "Czekamy i obserwujemy.",
+      "pl": "Obserwować sytuację.",
       "kr_sha256": "e7f006ca7839ad06fd896dc858b287d5d38a268b9c181be9547042277b443da4",
-      "en_sha256": "bdecfcb330a34934a9acc8550cabd59ff01dc10da2832043aab75f3796c4e480",
-      "origin": "ai"
+      "en_sha256": "bdecfcb330a34934a9acc8550cabd59ff01dc10da2832043aab75f3796c4e480"
     },
     "dataList[id=863201].options[#1].messageDesc": {
-      "pl": "Wybierz, by nałożyć Ochronę na sojuszników",
+      "pl": "Po wyborze sojusznicy otrzymują Ochronę",
       "kr_sha256": "fdd116f33b2540b1eced9916d21f2214e06573702e92173cb415acf62a1dea8b",
-      "en_sha256": "766b2a7ba15f137fd6b115335c7b28de25e10b969491c536cf9bdca840b6cf77",
-      "origin": "ai"
+      "en_sha256": "766b2a7ba15f137fd6b115335c7b28de25e10b969491c536cf9bdca840b6cf77"
     },
     "dataList[id=863201].options[#1].result[#0]": {
-      "pl": "Tuż przed wydaniem rozkazu ataku, przez nieustający strumień wydechu, ujrzałem oczy figury w cieniach.\\n\\nByć może prawdziwym zagrożeniem nie jest ochronna czaszka, lecz ów cień-postać.\\n\\nPewna ulotna intuicja powstrzymuje moją dłoń. Nie powinniśmy działać pochopnie; zachowajmy obronę i przyglądnijmy się, jak to się rozegra.",
+      "pl": "Tuż przed wydaniem rozkazu do ataku, przez nieustannie buchający oddech, spojrzałem w oczy czarnemu kształtowi.\n\nMoże prawdziwym zagrożeniem nie jest okrywająca go czaszka, tylko ten cienisty kształt?\n\nZaufałem przebłyskowi przeczucia i zamiast działać pochopnie, postanowiłem ostrożnie obserwować sytuację.",
       "kr_sha256": "64f7fab64a9fff322f098b87e130bd14c0fca7f017d632b56707570020e6137f",
-      "en_sha256": "0666aa95bbac7720fc1ef9500636b77f7c3633052a3e631608c1c30427a7029d",
-      "origin": "ai"
+      "en_sha256": "0666aa95bbac7720fc1ef9500636b77f7c3633052a3e631608c1c30427a7029d"
     },
     "dataList[id=863301].desc": {
-      "pl": "Róża pije krew chłonnie, przechwalając się swoją czerwienią.\\n\\nLecz czy nawet tej zalewowej ilości krwi było jej mało?\\n\\nJej lśniące oczy żarliwie patrzą na Grzesznika spomiędzy płatków.",
+      "pl": "Róża pije do syta płynącą krew i pyszni się swoją czerwienią.\n\nAle czy, choć wypiła tyle krwi, wciąż jej mało?\n\nSpomiędzy płatków błyszczą lśniące oczy, wpatrzone w Grzeszników.",
       "kr_sha256": "6b524aae6c553ef0a67a1c2bfefe78accc58ad9ec3120a93a1db1fe568c4c80f",
-      "en_sha256": "47759d8730605ee33d239931697ea53d435736e47636a6a68549100df2730263",
-      "origin": "ai"
+      "en_sha256": "47759d8730605ee33d239931697ea53d435736e47636a6a68549100df2730263"
     },
     "dataList[id=863301].options[#0].message": {
-      "pl": "Ignorujemy ich.",
+      "pl": "Zignorować.",
       "kr_sha256": "910496dc298a31f95eba1ae6239ce9e375b13a79d7a664c166daed21f89f397a",
-      "en_sha256": "003d041cefcaa4d2a964f85b0bff2a47614dbafa3cfeac70f3ceef730fc3ba2f",
-      "origin": "ai"
+      "en_sha256": "003d041cefcaa4d2a964f85b0bff2a47614dbafa3cfeac70f3ceef730fc3ba2f"
     },
     "dataList[id=863301].options[#0].messageDesc": {
-      "pl": "Wybierz, by podnieść Moc Ataku Anomalii, obniżając jej Poziom Obrony",
+      "pl": "Po wyborze atak Anomalii rośnie, a obrona spada",
       "kr_sha256": "1d22b275f2c38508b5a56dbecf30a3869fea014bc441e7298d4b3fd00e9ab19d",
-      "en_sha256": "dafc68b5cf0ca57b88b93f794aa7df7bb28841dd9d386861b7ffcde5121e59a1",
-      "origin": "ai"
+      "en_sha256": "dafc68b5cf0ca57b88b93f794aa7df7bb28841dd9d386861b7ffcde5121e59a1"
     },
     "dataList[id=863301].options[#0].result[#0]": {
-      "pl": "Postanowiliśmy nie dawać mu krwi.\\n\\nNiezaspokojone pragnienie rodzi frustrację, jak się zdaje.\\n\\nRóża stroszy ostre kolce i szarżuje na Grzeszników.",
+      "pl": "Postanowiliśmy nie dawać jej krwi.\n\nMoże dlatego, że nie dostała tego, czego chciała…\n\nróża zjeża groźnie kolce i sunie w stronę Grzeszników.",
       "kr_sha256": "729cc371673d9150e154426424bbf03b2fb1d9a3b41584b353f9b06f622bc500",
-      "en_sha256": "263e06c3bb5d9cc70e1a3588bea88164b174695336ae2d07f4e2a87adafa958d",
-      "origin": "ai"
+      "en_sha256": "263e06c3bb5d9cc70e1a3588bea88164b174695336ae2d07f4e2a87adafa958d"
     },
     "dataList[id=863301].options[#1].message": {
-      "pl": "Każdy Grzesznik oddaje mu nieco krwi.",
+      "pl": "Każdy Grzesznik oddaje trochę krwi.",
       "kr_sha256": "a16fe4dcae112efc17bd7a7aee7d3bb11c723e1e518599226493fa3b3f744d6f",
-      "en_sha256": "d37c57eb3ac0d288f0381fb77b0ced982c9b36ede6371594432efca24c96a564",
-      "origin": "ai"
+      "en_sha256": "d37c57eb3ac0d288f0381fb77b0ced982c9b36ede6371594432efca24c96a564"
     },
     "dataList[id=863301].options[#1].messageDesc": {
-      "pl": "Wybierz, by skonsumować PŻ sojuszników, obniżając Moc Ataku Anomalii i podnosząc jej Poziom Obrony",
+      "pl": "Po wyborze, kosztem HP sojuszników, atak Anomalii spada, a obrona rośnie",
       "kr_sha256": "695dbdf7f8c97c8e5c31e45c654e79d2ccb3cc050c4c73510d965a0b7469dbd5",
-      "en_sha256": "2947b2e479629943cb7b8eab2f7cb0b7f0f80d393c62c89b18bd8d3b30f84a0f",
-      "origin": "ai"
+      "en_sha256": "2947b2e479629943cb7b8eab2f7cb0b7f0f80d393c62c89b18bd8d3b30f84a0f"
     },
     "dataList[id=863301].options[#1].result[#0]": {
-      "pl": "Kiedy rozdaliśmy krwi Grzeszników, róża wydaje się zadowolona.\\n\\nRóża chowa swój lśniący wzrok i kurzy płatki.",
+      "pl": "Gdy Grzesznicy podzielili się z nią krwią, róża wydaje się zadowolona.\n\nGasi lśniący blask oczu i stula płatki.",
       "kr_sha256": "ae467eae6dcbd2bae4f2d544c8c4d9a7141621215facd2a516050f7e5a1ba52f",
-      "en_sha256": "f296b79f6b0be6167df8bdb268ddeb4a34c0493f41b047946dca400303edda24",
-      "origin": "ai"
+      "en_sha256": "f296b79f6b0be6167df8bdb268ddeb4a34c0493f41b047946dca400303edda24"
     },
     "dataList[id=863301].options[#2].message": {
-      "pl": "Każdy Grzesznik oddaje mu umiarkowaną ilość krwi.",
+      "pl": "Każdy Grzesznik oddaje umiarkowaną ilość krwi.",
       "kr_sha256": "d03c8878fa2e13df5bbeb20d48fd4bd42753b118dd3af2b5b8c113f6b4d90f59",
-      "en_sha256": "0f01a44fd74e53cc90b44bc740c06ad048e54d481fdade8cbd26883d9a3cc9fe",
-      "origin": "ai"
+      "en_sha256": "0f01a44fd74e53cc90b44bc740c06ad048e54d481fdade8cbd26883d9a3cc9fe"
     },
     "dataList[id=863301].options[#2].messageDesc": {
-      "pl": "Wybierz, by skonsumować PŻ sojuszników, obniżając Moc Ataku Anomalii i podnosząc jej Poziom Obrony",
+      "pl": "Po wyborze, kosztem HP sojuszników, atak Anomalii spada, a obrona rośnie",
       "kr_sha256": "695dbdf7f8c97c8e5c31e45c654e79d2ccb3cc050c4c73510d965a0b7469dbd5",
-      "en_sha256": "2947b2e479629943cb7b8eab2f7cb0b7f0f80d393c62c89b18bd8d3b30f84a0f",
-      "origin": "ai"
+      "en_sha256": "2947b2e479629943cb7b8eab2f7cb0b7f0f80d393c62c89b18bd8d3b30f84a0f"
     },
     "dataList[id=863301].options[#2].result[#0]": {
-      "pl": "Kiedy rozdaliśmy krwi Grzeszników, róża wydaje się zadowolona.\\n\\nRóża chowa swój lśniący wzrok i kurzy płatki.",
+      "pl": "Gdy Grzesznicy podzielili się z nią krwią, róża wydaje się zadowolona.\n\nGasi lśniący blask oczu i stula płatki.",
       "kr_sha256": "ae467eae6dcbd2bae4f2d544c8c4d9a7141621215facd2a516050f7e5a1ba52f",
-      "en_sha256": "f296b79f6b0be6167df8bdb268ddeb4a34c0493f41b047946dca400303edda24",
-      "origin": "ai"
+      "en_sha256": "f296b79f6b0be6167df8bdb268ddeb4a34c0493f41b047946dca400303edda24"
     },
     "dataList[id=863301].options[#3].message": {
-      "pl": "Kazujemy Grzesznikom posprzątać krew",
+      "pl": "Kazać posprzątać krew dookoła",
       "kr_sha256": "7d741a427d341e9abbce79e12dec81b74b2b00026d2b43427cf42c88df459d9a",
-      "en_sha256": "ae1a0984876687077842505f1101487eb1dedd051878ff1ab69aa77d056cf742",
-      "origin": "ai"
+      "en_sha256": "ae1a0984876687077842505f1101487eb1dedd051878ff1ab69aa77d056cf742"
     },
     "dataList[id=863301].options[#3].messageDesc": {
-      "pl": "Wybierz, by częściowo usunąć Krwawą Ucztę, podnieść Moc Ataku Anomalii i obniżyć jej Poziom Obrony",
+      "pl": "Po wyborze część krwawej uczty znika, atak Anomalii rośnie, a obrona spada",
       "kr_sha256": "9b2f3103accc4d709673f9d7eb78f3d32659c2b834ba86fd0a983b32e9afb9ca",
-      "en_sha256": "46a8385808ea4d4e8693061f79ca1b40e85e95ef6e4fd5f87830cfe29542f3a4",
-      "origin": "ai"
+      "en_sha256": "46a8385808ea4d4e8693061f79ca1b40e85e95ef6e4fd5f87830cfe29542f3a4"
     },
     "dataList[id=863301].options[#3].result[#0]": {
-      "pl": "Grzesznicy sprawnie rozbiegli się, sprzątając ile w ich mocy krwi z otoczenia.\\n\\nPrzede wszystkim dlatego, że krwi do picia jest jeszcze mniej...\\n\\n... jej płatki zaczynają dziwacznie drżeć, a kolce groźnie straszą.",
+      "pl": "Kazałem Grzesznikom dokładnie posprzątać krew dookoła.\n\nMoże dlatego, że krwi do picia jest jeszcze mniej…\n\nróża dziwacznie drży płatkami i jeży kolce.",
       "kr_sha256": "7ae9e6935088c62edc27605f229bbc39d20da1423d60793a5c6137eea33c07ff",
-      "en_sha256": "adcdfdd49e72abbaa2a74d25f3e5e383cd80a1393be1d86e795ef06b02dadcc5",
-      "origin": "ai"
+      "en_sha256": "adcdfdd49e72abbaa2a74d25f3e5e383cd80a1393be1d86e795ef06b02dadcc5"
+    },
+    "dataList[id=863301].prevDesc": {
+      "pl": "Coś wstawione na próbę",
+      "kr_sha256": "2fa83865fa76710d139c84e95b30d6de8e7d00c212d9ef5b16681e7d8f2849d2",
+      "en_sha256": "2fa83865fa76710d139c84e95b30d6de8e7d00c212d9ef5b16681e7d8f2849d2"
     }
   }
 }

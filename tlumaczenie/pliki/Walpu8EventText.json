@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=LobotomyStartTypo_Title_Walpu8_Start].content": {
-      "pl": "Próba Bursztynowego Zmierzchu",
+      "pl": "Próba Bursztynowego Świtu",
       "kr_sha256": "0f9af51151b0a14fa8477be65df4f44bf44064613d974dc631bb47d68009fca4",
       "en_sha256": "99c189a8a5719c3ac11df0f882bb83373085754f61a5d6f26055f3b43a761190",
       "origin": "ai"
@@ -265,13 +265,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_walpu8_03_desc_01].content": {
-      "pl": "Dotknij drzwi, aby wejść do walki na poziomie Łatwym.\nW okresie 8. Nocy Walpurgii walka zużywa Moduł Enkefalinu przy wejściu.\nNa poziomie Łatwym Tożsamości na poziomie niższym niż 60 podnoszone są do poziomu 60.\nPonadto Stopień Synchronizacji Tożsamości i Stopień Splotu Nici E.G.O niższy niż 3 podnoszony jest do 3.",
+      "pl": "Dotknij drzwi, aby wejść do walki na poziomie Łatwym.\nW okresie 8. Nocy Walpurgii walka zużywa Moduł Enkefalinu przy wejściu.\nNa poziomie Łatwym Tożsamości na poziomie niższym niż 60 podnoszone są do poziomu 60.\nPonadto Stopień Synchronizacji Tożsamości i Stopień Interpretacji Anomalii E.G.O niższy niż 3 podnoszony jest do 3.",
       "kr_sha256": "00c81580448dee7e0048643af09fd1011f9189e308e75a5d200985616960ec03",
       "en_sha256": "cb2d4e5873dfa13577d263fb6f39125ab0f8feca57a1de3fc0c56210d2fd1b81",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_walpu8_03_desc_02].content": {
-      "pl": "Ukończenie walki na poziomie Łatwym odblokowuje walkę na poziomie Trudnym. Na poziomie Trudnym obowiązują obecne Poziomy Tożsamości, Stopnie Synchronizacji Tożsamości i Stopnie Splotu Nici E.G.O.",
+      "pl": "Ukończenie walki na poziomie Łatwym odblokowuje walkę na poziomie Trudnym. Na poziomie Trudnym obowiązują obecne Poziomy Tożsamości, Stopnie Synchronizacji Tożsamości i Stopnie Interpretacji Anomalii E.G.O.",
       "kr_sha256": "d8be413b31b42f908ba2bacfd5c6ecbb71d5c42c5adaaea8f53686c7e070fd10",
       "en_sha256": "f8561d1616f1cf97fa69d0f64ab58213e419ac56f297c8698789a9d207d5a9a8",
       "origin": "ai"

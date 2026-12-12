@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kh… Khh… Cholera…",
+      "kr_sha256": "fb5f284ad19cbb899d899d5c3c67794b432513bf37d9095502312fb6833f9da6",
+      "en_sha256": "7d4f84a96e87a782be992953e1667ca8f285dc9f8d970d629b7c00f8963b7aa2"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ha, ha. Nie łapiesz?",
+      "kr_sha256": "8e1ae0ee10377909e43cefb0906f4b3628c2c9e3827e3a439517325bfc27e666",
+      "en_sha256": "9a563bf8ec4e9dd8f76e1c0a0e2fc4cea6e9ebc7f1198353164e231503ddb9e1"
+    },
+    "dataList[id=11].content": {
+      "pl": "Chodzi o czarną koniczynkę…",
+      "kr_sha256": "80d8e31961c191a5983746f1a8132fbe9520055c542132250a3d52481fd52b9e",
+      "en_sha256": "2e8058ece577e04eefd369106a0e3a3a808444eae0a249568b3eac6e00e5836b"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak w kartach do pokera. Trefl, jego kształt i kolor.",
+      "kr_sha256": "292bb3c6aa88388ad12fc399cdfccc573da2baef96e7debcecb1e689d2fe231b",
+      "en_sha256": "6bdc2c96de2a52c244c8980f26ced937ea871c6d6003560a0ece337379b27e4d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ha, ha, panie Hindley. A nie mówiłem panu ile razy?",
+      "kr_sha256": "5a4dc6bb67c4880f8848d9433e88a35d6dd76c46e392f504723ea677c12a27d3",
+      "en_sha256": "47cf6b602a136a7a2cec1a26671b5b3919c6ef2e760f9c8f38beedaa7152be2d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Że trzeba uważać na czarną trawę.",
+      "kr_sha256": "d15fc8574ed910f5aa3d20852fd2e8b5343dd6e80eb5accbd8d098df439fee96",
+      "en_sha256": "ed026bed852c16f209d2a0bacdd332791e8fdf20dbfc041034a8dbcc8d48629e"
+    },
+    "dataList[id=3].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ty… ty…",
+      "kr_sha256": "b7c62d31f7cd50558d2095e10b6c1a0188f32a26fa4d7e66da2f0c4ca0c80477",
+      "en_sha256": "3420841b1f8abe6cd03bda205f0fb1b0c185018706242def46acebc95e34172e"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czy szefa Dead Rabbits nie wynajął przypadkiem Hindley?",
+      "kr_sha256": "f7bb667b776c059aec7f3a0aff1fdf03c6849e1863d62a182124fba54f645d1b",
+      "en_sha256": "2e9fbe4d7b3baa50ca6b532d7ac2d1689b2cd94a28b16088643fc0ce0b549285"
+    },
+    "dataList[id=7].content": {
+      "pl": "To czemu wygląda to tak…",
+      "kr_sha256": "241d84264da4946439280c926d0adf2eabd03986f49c8333f76d3178ca89c2f4",
+      "en_sha256": "88ff4ae6f10530ff90a83f490359cba32b98f0e64cb76db7d131fc778df98b42"
+    },
+    "dataList[id=8].content": {
+      "pl": "…jakby podjudzał Hindleya, żeby walczył z nami i jeszcze bardziej się wściekał…",
+      "kr_sha256": "f6054aa3f397671a1858fea104f9a902b31c0f8feee1cc43bcbb3d1bb3cd646e",
+      "en_sha256": "ae6bd1f57ea0ac5800b956fcdc04085afe038c3e74f9c7b8ef2691713269e65d"
+    },
+    "dataList[id=9].content": {
+      "pl": "A ta czarna trawa to co ma niby znaczyć?",
+      "kr_sha256": "d693874f8229f8b32c8738b34dda9559b21bfc1377530b876b3184a278d75b00",
+      "en_sha256": "516a7b15ba70d572c683641b8e526a4098744a01eac7c5660db4c5427c8358be"
+    }
+  }
+}

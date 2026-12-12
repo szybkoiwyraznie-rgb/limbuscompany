@@ -1,0 +1,479 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Przestań! Heathcliff!",
+      "kr_sha256": "462ebb8076fa059b9bba6f1558a1ca8f4a33b110c80318a0b40df932b293a705",
+      "en_sha256": "a9266d0cd3bbd06b41d98f1870035af544ddd04147ab153928898be9f4105a1d"
+    },
+    "dataList[id=10].content": {
+      "pl": "No proszę. A po co paniczowi Lintonowi ten pamiętnik?",
+      "kr_sha256": "970065029264757beba112be8205d3962025481e90e132d4bc1cf5ae86cfe6c0",
+      "en_sha256": "7f0befcd1b2861391592359b41a5dc1c493a2fe52ef9c30af0ff7434ba4758d4"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mówił, że musi… znaleźć sposób.",
+      "kr_sha256": "85e572e248fdf5e6e99ee7da91ed666a31c96b8294f57065ee1310725650344c",
+      "en_sha256": "01f7b7d3ba98a38f5ad8463d7925984460b4f97ab0af0aed8eb233a098e2ee84"
+    },
+    "dataList[id=12].content": {
+      "pl": "Dalej będziecie mówić tak mgliście? Mam wam odegrać, w jaki sposób zdobyłam stanowisko Chief Butler?",
+      "kr_sha256": "1c7d7fd148dad2ba74da66403daa44323ef959a8c91c535962d575890807a192",
+      "en_sha256": "07334de6562a7bc6eddc71fc79cfa6d6b85ad2dfe28b67a13592dc690e4556e9"
+    },
+    "dataList[id=13].content": {
+      "pl": "To prawda. Nie powiedział… sposób na co. Więcej nie wiemy.",
+      "kr_sha256": "0d8eca8f8f953d672f8bd07b886c4d4aa0cd08f1cba624323e9a4d1cf0af54bd",
+      "en_sha256": "df76b70798ace4872d3fc80c2aee50b7f89b89c1e3a2186c0076ae058931f668"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jak będziesz tylko powtarzać, że nie wiesz…",
+      "kr_sha256": "75ddacb8152d9648c1a9764167fe752b5bab969e6825216cf4dd9e1a1dfb225c",
+      "en_sha256": "163738ac003ce6f3c5d47ac4114ff1229750e570a6589008e5ae72ce10a26875"
+    },
+    "dataList[id=15].content": {
+      "pl": "Dość, Heathcliff. Chyba naprawdę nie wiedzą. A wy już idźcie.",
+      "kr_sha256": "0c961bdc11e8ef81dc3b7278930b40ef30392bbbd3162913fa71bbb9974402c8",
+      "en_sha256": "79c890095bd357bfbf4d21375283e320e7b2164a00a1c7c28188491d6b2d660b"
+    },
+    "dataList[id=16].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=17].content": {
+      "pl": "I nie pokazujcie mi się więcej na oczy. Bardzo proszę…",
+      "kr_sha256": "4287a1f97b75fdd1b2b0f362fd9a2cb319720c7b454ef540b828a0165229f54b",
+      "en_sha256": "f60144bb62b3a351f59dcfdb851df0cd826655a0452f6ac88145e995b2962fce"
+    },
+    "dataList[id=18].content": {
+      "pl": "Pani Nelly…",
+      "kr_sha256": "7a1a12bd83664b472adc358181bb57a260331788fc94696f067cd7c08c246ebb",
+      "en_sha256": "1d02e5c4081e8bd988912b864b99b82fae5965fd82f8b60525cee3cfa43579a1"
+    },
+    "dataList[id=19].content": {
+      "pl": "Według naszych informacji…",
+      "kr_sha256": "bdb83fe6bb61bdf0ec9242919efcc8e625be409c31bfc8d21354784fb11c8a89",
+      "en_sha256": "1c9c1a0062e08fc78a9517607ec211bb119e88dd6317c6725132d2b056ab1694"
+    },
+    "dataList[id=1].content": {
+      "pl": "Kha… Khe, khe…",
+      "kr_sha256": "4d99a0a9613eeae9fc7673cfba0865bcfde9cdbd792389d92618939a9e0c1a1a",
+      "en_sha256": "9ce9e8b4b906a34e22b7196e3a4f780b3780e4981fc1c947537a1f9ed69fe433"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Dead Rabbits, Syndykat klasy Plagi Miasta, już dawno temu zostali rozbici w Zaułkach T Corp.",
+      "kr_sha256": "91de150b912dd7dfb752077d70b0bc936e6652a56466c611b1e7974c267f9c1f",
+      "en_sha256": "2036f369a043569298a7a0e75c2088205d259e97062536cf3829cada8fecc207"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Co?",
+      "kr_sha256": "a69190400ff25db9babd62e85a52280f400ca790b9348dd22c067efbb855b249",
+      "en_sha256": "139bd1fdc8ec7bb92c77db0720956363665e3250ae3ef1a867d206445b803a61"
+    },
+    "dataList[id=22].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=23].content": {
+      "pl": "Od dawna nie działali… Krótko mówiąc, to organizacja zlikwidowana. Inne gangi też od dawna nie widziały Dead Rabbits w Zaułkach.",
+      "kr_sha256": "f29af688aecb1980ff37a41dd286218a2a0dae6abb5015f168600cd01ccfec4a",
+      "en_sha256": "bd53fbc2254c4af78888ee5c7ebd5590ea666eacbc061e4abdc484285813e3d6"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nie wiadomo, kim są ci ludzie. Proszę bardzo uważać.",
+      "kr_sha256": "b81b6c682d28424e8b64147569e4703e66488f7e17a07b42cd94cbdef0e301ca",
+      "en_sha256": "e784560bd4631f878a3254c75cec5a68fcfee5e57b066be61aa3464a15f7dccf"
+    },
+    "dataList[id=25].content": {
+      "pl": "Kogo ten pan Hindley wpuścił do tego domu… I jeszcze ten pamiętnik…",
+      "kr_sha256": "7c980c16cfe06a89bff305efa9e2d792658854aa9e1dd93974fe91e964e8b25e",
+      "en_sha256": "18a084c9d9ad65fcfb8038a2252a872ded92f638414c9adf3a20fb4ec2b57c31"
+    },
+    "dataList[id=26].content": {
+      "pl": "<Pamiętnik… Nie wiem, co w nim jest, ale…>",
+      "kr_sha256": "8c99b0a0665560dc741d8ca99b0751470992002aaf5c3bed5e33ef4aa3390e15",
+      "en_sha256": "766ee3f669677e524887b7a33889d0b44d6e124562ffd9b57bcfd466b154c92c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jeśli go znajdziemy… da nam przynajmniej jakiś trop, jak się z tego wyplątać.",
+      "kr_sha256": "d164baf7584ac2380fb17b05a73ba99d1609448eb03b1fed0d1377389b085de9",
+      "en_sha256": "135a1a7e7481614a03980343cbebfda63ef39d8cdf2e49705fa158f7f82797a3"
+    },
+    "dataList[id=28].content": {
+      "pl": "Pamiętnik… tak mały przedmiot dałoby się schować najwyżej na półkach z książkami albo w szufladach…",
+      "kr_sha256": "be6f474890eb8d8e3501462f03022c6bd71e3fe8ba6302bda801a4e872262370",
+      "en_sha256": "58ea7d7b20115d8ab857194aafb3083a6782897decf2085faa629ae0feda3f13"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale, jak widać, oni już przetrząsnęli je najstaranniej, jak umieli.",
+      "kr_sha256": "749d0a2bcdd4417a7a92abab24614221ac96ef35a5de18ff55d9d60f1b8cb302",
+      "en_sha256": "d4eac8f3e1217bfe959f800b579c6974a3e6279300ef8e63901fc49a52f4a52f"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ten Butler musi przeżyć. Inaczej się nie dowiemy, czego szukali i po co.",
+      "kr_sha256": "6a279bd7c35b236b21714cb177636fd948fb94567f2050f536dd7db7dfd4e13f",
+      "en_sha256": "f47bf8db4e45816a630f25be16924b6c811004f39e808c711b42737e7e26dd35"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hm, hm…! Widziałam już coś takiego.",
+      "kr_sha256": "89a45e75f12f1ea0ac41462943e0b885854085a84b554a8bc83b2e99d98a6e5d",
+      "en_sha256": "df592692dddd29b86c19541799e9aa35cf0fc27cb59bca7d16b0ea993466ac30"
+    },
+    "dataList[id=31].content": {
+      "pl": "Zwykle jest gdzieś ukryty przycisk! Wystarczy przez lupę, o wiele większą niż ta mości Gregora, wnikliwie przyjrzeć się takim zakamarkom…!",
+      "kr_sha256": "3ff3985928b5e949588516786bed9d7c0f769639f09640e3ac7381fe6e49ce64",
+      "en_sha256": "abfe46d6638d05f09a2dd3bd46a85af6ac4776f62f13946d4ec474d84cf25915"
+    },
+    "dataList[id=32].content": {
+      "pl": "To są okulary na krótkowzroczność…",
+      "kr_sha256": "7622297e08a30eb3a06c2ab717a81a60c0a7766c05e714ade1f35f1eb95c38cd",
+      "en_sha256": "ecda20ff668ab87d3fbbac86ea0b3f3d06dd3c4e20c389ba3ee43017823df4b7"
+    },
+    "dataList[id=33].content": {
+      "pl": "W tej poduszce jest pełno piór najróżniejszych ptaków. Chyba z tysiąc.",
+      "kr_sha256": "db5e94dcdd113d80bb9badc74fc60d59051c0d6ec637c5898f1acd4f9cf18f9b",
+      "en_sha256": "443259d2cec86e961e2ab87fa96858f36db2992085a54a7c25bd90aa9352fa2f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Inni bogacze zbierają podobno pióra rzadkich ptaków i wypychają nimi poduszki… ale ja tego nie lubię.",
+      "kr_sha256": "e7882529f4e0841bc90fa3549b62eada4b813fce8821beb8ca3d05fbf046647e",
+      "en_sha256": "cba5cf713ab534a9c6b0df5bab23f55367ef5bfdf0fc7a572e7356812431cef3"
+    },
+    "dataList[id=35].content": {
+      "pl": "Wiesz… dlaczego?",
+      "kr_sha256": "e624028eed3525c82c75011790e92e0bac7baec773c981736688a64e4048893d",
+      "en_sha256": "136f10b6d545f2083eb186a3b68a328fe7c6874a8bd7d37338d76cac655ff815"
+    },
+    "dataList[id=36].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=37].content": {
+      "pl": "Bo ptaków… nie powinno się zabijać. Mają latać.",
+      "kr_sha256": "f987d0db65c80fe98533e4b82ef64cdce90e9b53c2d6bb0ebd19ae1649440696",
+      "en_sha256": "e898ed56cfb1a980100a011648f1971ea5e6bd70360b67a0831adfc0a7246f6e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Właśnie. Ptaki rodzą się po to, żeby uciec z klatki i latać po niebie.",
+      "kr_sha256": "348ef9dd748704700f4eeaacbd8787ad4ab9abf549aab2477a27ee4fded7b97f",
+      "en_sha256": "9d8dea1cdd88b7633f4c15fb453e4aa42fef9ac2e97ba61fbc65094487a21d28"
+    },
+    "dataList[id=39].content": {
+      "pl": "Dlatego wyciągnę z niej wszystkie pióra.",
+      "kr_sha256": "d157963ea8debed2030a7f4281f92949c74fda71bfa33e8e7e2aadbde9896358",
+      "en_sha256": "c0667e2193dc272c7e833038bef89ad1268e55e6f6991b29aa1c079069eba37f"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Gadaj.",
+      "kr_sha256": "11d1e6d2969f75d7e1887f14f7434c55014cf8309bfeb9b8120ae82b85f3f7e3",
+      "en_sha256": "62d03bcf8344f1b13ceb2565359f16f41f7c71745152aa429c9f008b022b170d"
+    },
+    "dataList[id=40].content": {
+      "pl": "A w środek, w to puste miejsce, włożę swój sekret.",
+      "kr_sha256": "8c92b67fdb9f2a42699ed93bac4b0dc350822578f3691771fd9962e7d3120a42",
+      "en_sha256": "367c01efdd189af1076ba3684947fa886328fda359f757ec37a90558bac2f4d6"
+    },
+    "dataList[id=41].content": {
+      "pl": "Żebym mogła go zawsze otworzyć, tuż przy głowie.",
+      "kr_sha256": "4204d49dcccf6aebe3bd3db7585f4fc196620fc855c4877da92a78de3c4f76cc",
+      "en_sha256": "096ddd272352830f6e0075b33eed6b68aa76a52d3a2612a08f8dac37585513d2"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Heathcliff? Czemu nagle rozdzierasz poduszkę…",
+      "kr_sha256": "0c221256a84e6e0b5a28cb9cb06459a60674fe9d96af7f51d3ae5cb9bd3cceb1",
+      "en_sha256": "c5001724f6bed509ac54e632891fa0893ce8d1ac8265a20aaea9b44282767cf2"
+    },
+    "dataList[id=43].content": {
+      "pl": "Cathy na pewno… na pewno…!",
+      "kr_sha256": "19fc3fd6fff08a4ad4767f9cff94fb8318f5dabf238b33b939659e8bdabe75f8",
+      "en_sha256": "46e9eb2a6306b8a66728d10fdb932603006fece1bcc864ee5ad42fdf59678a2d"
+    },
+    "dataList[id=44].content": {
+      "pl": "…Pamiętnik. W poduszce.",
+      "kr_sha256": "acf2d595ed27fcb6ddf81508ba1144369e990aeb92c5e6c4bc791edacd602885",
+      "en_sha256": "46b4ea690e2b4f391d212c1225c8c9fa757bfbc0a4b98ad02d7f1d693e67478d"
+    },
+    "dataList[id=45].content": {
+      "pl": "Hm… Ogromne plamy. Już na okładce.",
+      "kr_sha256": "d855abb04f2d9acb9a9c5c8a29f6eb7867d4e86dc5392a1af53f35221520540e",
+      "en_sha256": "4fc752b70ae431ef8857eff83aaba13a8ee02092f4b828be37e9fba43dd8b3cb"
+    },
+    "dataList[id=46].content": {
+      "pl": "Skąd na nim takie plamy…",
+      "kr_sha256": "45a9a9b944ba41ad35f4596ec12dd69da5134f463e311a3d2febb5d92ccdfc2d",
+      "en_sha256": "bd042d2ca3005f6bd238ccae001f04d9969bc37caf048efa95ced7386339c3c4"
+    },
+    "dataList[id=47].content": {
+      "pl": "Hm… Kiedy człowiek bardzo długo nie wie, co napisać, i cały czas przyciska pióro do kartki…",
+      "kr_sha256": "94fa5df8ee5815bd43bf811fb0ebc7bee142fca6b298004a330ad3f57aafbcba",
+      "en_sha256": "b56d62783c9cc9d78595d54e250e16bc6a6e32571c74f0a7a1c9fec05fa47999"
+    },
+    "dataList[id=48].content": {
+      "pl": "…kałuża atramentu rozlewa się i rozlewa~ i zostają właśnie takie wielkie kleksy.",
+      "kr_sha256": "308764b15b0e7334f380e1fed8f423b97b1b480145b1ebc05608a6741445bf9d",
+      "en_sha256": "d809d34feb09eac98152ca9941e96c179bc5126e992eeb07dbebb361c036ec75"
+    },
+    "dataList[id=49].content": {
+      "pl": "To nie wygląda na zwykły atrament. Plama na jednej stronie nie pozostawia żadnego śladu na następnej…",
+      "kr_sha256": "2c526ab54949e8cb547c6a7be82b09bd6f31a46989de9386f7b84d48700d81e0",
+      "en_sha256": "197fd525ed657ddaedd76ed135fe1263b5e26897f1abccb162638657b09e21ce"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jak mnie nie przekonacie, utnę wam po kolei palce. Waszymi własnymi sztućcami.",
+      "kr_sha256": "cbaa52cd4711e2e544b9a3d54c714a62099e061c28419f97442192283cd472c1",
+      "en_sha256": "01419a018de0bec3aa56bbafa64363ce6fa8b256850b15cff980e631d5ec8b80"
+    },
+    "dataList[id=50].content": {
+      "pl": "A przede wszystkim.",
+      "kr_sha256": "c5f036b84c26d09323f6a0798d309250c040d25ff3acf9cb6cbf6413e1884fe1",
+      "en_sha256": "94e896fd449de0734a8d2f2565602e235e7af97dbcbcfb8107c880297898799e"
+    },
+    "dataList[id=51].content": {
+      "pl": "Można by pomyśleć, że celowo zasłania litery.",
+      "kr_sha256": "be926d8531fff2676b311bbd5b5cf26bebad5a55dcbc820c40b680e92e454535",
+      "en_sha256": "2f730c2ffde1af6955e3f0decc3cd8e27212a5947f492211ba1d782d572adfd0"
+    },
+    "dataList[id=52].content": {
+      "pl": "Jeśli ten cały Linton tak zawzięcie szuka właśnie tego pamiętnika…",
+      "kr_sha256": "1d57f1f144a00c8286673af376f46b10e87af2ea0b4cebb1ebb982555702edc9",
+      "en_sha256": "e273eeadd52fb4f8fb1e5578a9fef45c7bd2ab792921346c3003f45bcc0d031c"
+    },
+    "dataList[id=53].content": {
+      "pl": "…to na pewno jest w nim coś ważnego.",
+      "kr_sha256": "dbafbaf37796f50d42922d257ccccabeeddb111c78032d91f561c0dc7b801604",
+      "en_sha256": "7402a1770eab4617504885f670e96e85e6247dc501d03d2323d4a6f6aa15f5f3"
+    },
+    "dataList[id=54].content": {
+      "pl": "…Plamy są prawie na każdej stronie.",
+      "kr_sha256": "65172a8d7ab048de5e56361d1f1739b6df2fcc807f4ba1901b14096a548a9836",
+      "en_sha256": "2514457df6498bce7b62d1c49b74e42b7ea47b4ece7f0960f966beea88eb901a"
+    },
+    "dataList[id=55].content": {
+      "pl": "Tak jak mówił Heathcliff, niewiele stron dawało się przeczytać w całości.",
+      "kr_sha256": "7184f25089f0b87119b27ee9b076c9992f88429beb53299f81bf2b872574b31e",
+      "en_sha256": "881836e9c766e268343caeb864e991acb77500f5960d692bc0e961b626c71a4e"
+    },
+    "dataList[id=56].content": {
+      "pl": "…Chciałbym to przeczytać. Choć trochę.",
+      "kr_sha256": "ccfd57167a750931268c550135f64db4f94ede843ab8fc1df41ae2a68f3fb46a",
+      "en_sha256": "2665d6aa12eda447d1c18b72024108f2f6e27ecccd7a1fedcd3b3610916f420b"
+    },
+    "dataList[id=57].content": {
+      "pl": "I wtedy.",
+      "kr_sha256": "51f1301814d702533d670adcea61bd84f6345606cd19323316f86e0b0a2ad2db",
+      "en_sha256": "9fe6a1df865462dc8736a8846a479d9ffe5412c9063ce1b260ed9f4a19faa60b"
+    },
+    "dataList[id=58].content": {
+      "pl": "Kartki pamiętnika zaczęły nagle szybko się przewracać, aż zatrzymały się na stronie, na której widać było litery.",
+      "kr_sha256": "ead85db23db507137b32b1776fff157dcb9f6052f5e4bd295c2b7adcd508b6b1",
+      "en_sha256": "492794359bcce92349a25c55a6a5b4296bf76e7954469293427af381c666ce5f"
+    },
+    "dataList[id=59].content": {
+      "pl": "Gdyby to był wiatr… tyle że okno było szczelnie zamknięte…",
+      "kr_sha256": "6f0c621a797507f37f656d343ddcaee0cbae2f2fc2c240e160e87854aa59317f",
+      "en_sha256": "29a54eeb8d5fe6fb0b68a7e98419a48118e0e3bbf5fe41a7128457221abf78fc"
+    },
+    "dataList[id=5].content": {
+      "pl": "Sami najlepiej wiecie, jak dobrze tną.",
+      "kr_sha256": "e19c5a1baf70dac95c353ab548baa510a84f6f7572b1a2eee3abe6a41c72bd2a",
+      "en_sha256": "4dc48b1d24ffcdb0818da130c06405c204bbd32f2f5fb8d9f34bbae1bafccb6a"
+    },
+    "dataList[id=60].content": {
+      "pl": "XX/XX",
+      "kr_sha256": "5d15d14dad00fc869db9d30902c081cd8369c7824590eb07f8f0d70858cea2bf",
+      "en_sha256": "c8e84e2e949dc435cbfa08dddab39ef665b0d64ae67021e27fd6a0ff4a9b942e"
+    },
+    "dataList[id=61].content": {
+      "pl": "Heathcliff mnie zostawił. Odszedł bez słowa.",
+      "kr_sha256": "8903680d63ec6befaa7685237daa3339ae82221241266813ea91ed4abaee23b2",
+      "en_sha256": "d1ae7e414409a0939b189dd9b62259ae7f7359c6ca25362a8459d623622a8f7c"
+    },
+    "dataList[id=62].content": {
+      "pl": "Na dworze szaleje burza, grzmi i leje.",
+      "kr_sha256": "87cac0de36f26379b1562538d18ada77d09c1be958ffa436f9af446f3bd4445f",
+      "en_sha256": "1c74b662696d6fff801acd98430c1c4a64b0126218ca7dda33a9d25970be88e3"
+    },
+    "dataList[id=63].content": {
+      "pl": "Czy kiedy ta ulewa przejdzie, jak mówi Nelly, on przestanie mnie dręczyć i wróci do domu?",
+      "kr_sha256": "5ab822e52bd82f8712f9afe4cb196d61c0dbddd5c46552e055852a203be0d4a8",
+      "en_sha256": "1c74866440de61c5d9dbd4b99d7f09886ed2396cdb0e2c5e8deb69d02f742d34"
+    },
+    "dataList[id=64].content": {
+      "pl": "XX/XX",
+      "kr_sha256": "5d15d14dad00fc869db9d30902c081cd8369c7824590eb07f8f0d70858cea2bf",
+      "en_sha256": "c8e84e2e949dc435cbfa08dddab39ef665b0d64ae67021e27fd6a0ff4a9b942e"
+    },
+    "dataList[id=65].content": {
+      "pl": "Dobrze, nie wracaj.",
+      "kr_sha256": "7e212e9cdd1a233577519acb4392d0d3b534620bfd13811f7a87b2f7494d9d17",
+      "en_sha256": "d84e1a5a8e97498c1a512f0049f32971adce3cf6fdd8acc911a272365639d3de"
+    },
+    "dataList[id=66].content": {
+      "pl": "Ja też nie chcę cię więcej widzieć.",
+      "kr_sha256": "2fe5a35b3545cb1e5dde84100a2e7bc934be8c9aef9846127ce798dfe877aae6",
+      "en_sha256": "465f84856f7b63f71567ccafa62af1cd92c63ca1c0dad8abf324c3fd65d853ae"
+    },
+    "dataList[id=67].content": {
+      "pl": "XX/XX",
+      "kr_sha256": "5d15d14dad00fc869db9d30902c081cd8369c7824590eb07f8f0d70858cea2bf",
+      "en_sha256": "c8e84e2e949dc435cbfa08dddab39ef665b0d64ae67021e27fd6a0ff4a9b942e"
+    },
+    "dataList[id=68].content": {
+      "pl": "Przecież masz tylko tę rezydencję i mnie.",
+      "kr_sha256": "48da35e29cf186d8f8b5b40633013dee370ae688c7cd04e1411af6546e55f4ba",
+      "en_sha256": "a8951035240f6740943955c1f2552ba0d4e838c6ffb2d3eec1002e98102e0c07"
+    },
+    "dataList[id=69].content": {
+      "pl": "A może naprawdę chcesz porzucić wszystko, co masz?",
+      "kr_sha256": "6e497755ee7f853805dcdb7f36ece1041bf43b14a8dcb83a7e9ce97658904419",
+      "en_sha256": "1470163dfeb2b74fa71a54fcbd4d4b295ade2a2d03968702e64e30a1310f5769"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Powiesz nam? Nie chciałabym własną ręką posyłać i was do krainy snów…",
+      "kr_sha256": "3507d148a43b41bbec4cbc4a59ab107d9e6180f432a3b94e08da84701a88b3aa",
+      "en_sha256": "d394fa1549591ca05f4bb86b159e601e3c5bc38869b5f0404620c9cc97333fa1"
+    },
+    "dataList[id=71].content": {
+      "pl": "Oj, czy my w ogóle powinniśmy to dalej czytać?",
+      "kr_sha256": "b07bc5f88e84e72362173c04edaa53acc9ad44700a3b3258d7bf1dfcacbce1eb",
+      "en_sha256": "6f4de5e62ab988e8fe7120aacf9448ed7f9c9054a1139eaba8026cb2de7a47cd"
+    },
+    "dataList[id=72].content": {
+      "pl": "Może Heathcliff powinien przeczytać to sam…",
+      "kr_sha256": "70983d2b1765ce99783cdba5b3131414a48c09467ebe41ba5cc8ee90463eb29f",
+      "en_sha256": "7cebc989f205860c6e312983e725bc857cd386aab92ccb72dee5863b7391504a"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Nie. Chyba jest tu coś dziwnego.",
+      "kr_sha256": "910a553dd0ef16648e31ebfcb900a1216ff51889175c78254e147242417753c7",
+      "en_sha256": "8d4f705d77cec4ac4d46f7d3ea4041a6a51fd135b42c30bf05fea3e7611b7e1d"
+    },
+    "dataList[id=74].content": {
+      "pl": "XX/XX",
+      "kr_sha256": "5d15d14dad00fc869db9d30902c081cd8369c7824590eb07f8f0d70858cea2bf",
+      "en_sha256": "c8e84e2e949dc435cbfa08dddab39ef665b0d64ae67021e27fd6a0ff4a9b942e"
+    },
+    "dataList[id=75].content": {
+      "pl": "Po długim czasie do rezydencji zawitał gość.",
+      "kr_sha256": "5ad7ecb88978a72ce3e45b290a242dd93c0a03f3d329c3e8c8d9d74e8e371858",
+      "en_sha256": "8bc552521f9091ebd28533cc7dc9b94b9db54cd4925c8ce41e1c88b4157c191a"
+    },
+    "dataList[id=76].content": {
+      "pl": "Rozmowa z kimś nowym rozjaśniła mi w głowie, wyobraź sobie.",
+      "kr_sha256": "e89d59306c54c4141e186dbf07a9f2a57a74a69f18827485bbc07f7ecf6cb071",
+      "en_sha256": "f10bd78c4bd8f1d374fd1da6af8f39d63dc7a3eaa13f04434234b90d81a3ee19"
+    },
+    "dataList[id=78].content": {
+      "pl": "I nagle zobaczyłam swoje odbicie w lustrze przed sobą.",
+      "kr_sha256": "a057b0386b2627cf32fe42e9ced1b9fc9937a1da5437cf6e5488c615b5b1a559",
+      "en_sha256": "3792243723b4ae68d4f18d4c88c5eecde6c0e0c507e23850a8d944a1e016b6b5"
+    },
+    "dataList[id=79].content": {
+      "pl": "Chyba wreszcie wiem, co mam zrobić.",
+      "kr_sha256": "1c5d8bbee28fd07727e27772a9bf4d2fe33fbfbec2c779b6354587bd258ebd2b",
+      "en_sha256": "5847d370b5410d54f2f5531625356397d05dd48927f2bf35beb51bf59e50c208"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Pamiętnik.",
+      "kr_sha256": "daf55247fdbc321c57639c9b2f59e69fa6e0112a577d79f9bc3b0b66ca87757e",
+      "en_sha256": "d23017e98ef55d0819971358ebf31df4e7d14c39fc38a224e548e017ad8aab24"
+    },
+    "dataList[id=80].content": {
+      "pl": "Piwnica.",
+      "kr_sha256": "05e36736c4954790f9b3c3a06b162f1ef87941df30d1335c9f4e4ed4c74a3a26",
+      "en_sha256": "2ab4ad6de9353ccd3cc96de3b145c26b6d525a93859dad44847f2b07bbf19d56"
+    },
+    "dataList[id=81].content": {
+      "pl": "Musimy… tam zejść.",
+      "kr_sha256": "17cbd845bd5e06e8aa2faccc2dfc14f9f00b01839bb7c03e3f6dceab63419a17",
+      "en_sha256": "fdb1555fba5829b0ae4348a710fc334476ece2d186f1e72b6dc5be04e60f8615"
+    },
+    "dataList[id=82].content": {
+      "pl": "‘My’… czyli kto?",
+      "kr_sha256": "f591907f89a74c08121c1ba04c6e13a1c4adfde82a9f9e3e30929938d2594c34",
+      "en_sha256": "4d6fa3dc8992b6d5d17aa10f18d03f50c1048db4ddf01d9f599b48c958df3188"
+    },
+    "dataList[id=83].content": {
+      "pl": "Piwnica… piwnica…",
+      "kr_sha256": "5485957f5755e96b555d5748c9187a8d05917c8548f7bee348e10364b283c91d",
+      "en_sha256": "ab971a37a42ff39d8a78405ed449acef7245ba87d462cbd5f95bb2e448ef4d13"
+    },
+    "dataList[id=84].content": {
+      "pl": "Nelly… jeśli dobrze pamiętam…",
+      "kr_sha256": "9d8954ac313ea4b84d383ac8445a20fb105fc47e9bc836768fb841ca05f64dfd",
+      "en_sha256": "76cf504c626f70201061f28e46de2d38c31b8fac27880bb8028037b8776dbcab"
+    },
+    "dataList[id=85].content": {
+      "pl": "Tak, Heathcliff.",
+      "kr_sha256": "2ca0413d87f590b46238d954dbbd293589d67e18d74c8bfbbd69afc930920b17",
+      "en_sha256": "c3cc4532e5998e8946e323f6a12c6ab5b51eccac971b3cc8eea5114a416f1c04"
+    },
+    "dataList[id=86].content": {
+      "pl": "Proszę państwa, wygląda na to, że teraz musimy zejść do piwnicy.",
+      "kr_sha256": "bba3233f7e6c9a2ff48791a045efbb55cb6a4f66446a4118978f5fffe3e1b01a",
+      "en_sha256": "cdba32e5066c58322d3260718c0f3cb763a25fa78471189845056c7f28188efd"
+    },
+    "dataList[id=87].content": {
+      "pl": "Skąd taki wniosek?",
+      "kr_sha256": "cda6469b3c58898b74e9a56564226d9d9dc4eeb5154ec8203459f90d9886d4d8",
+      "en_sha256": "518daff8ff5889145371ee13c745cba4b2937f797a72301a11c1e0113589c0ee"
+    },
+    "dataList[id=88].content": {
+      "pl": "Dawno temu, na polecenie świętej pamięci jaśnie pani, piwnicę w tej rezydencji zamurowano.",
+      "kr_sha256": "4441c0efdaa480606eab7cc8c34c45163e220746a6d62ad2dba0f73b8538fcf5",
+      "en_sha256": "31e43336c3470c6ef86c780c0930107292b307a0feb4ba5764fe30a6aad32308"
+    },
+    "dataList[id=89].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pan Linton kazał… znaleźć pamiętnik w pokoju pani Catherine.",
+      "kr_sha256": "3a3b8d01e711f04f361ea1968bc17ade8a21ad3d5b0dce34d60f7a0eae3c7fc2",
+      "en_sha256": "2ce4ca458e4383ad9ceed55a54eb3c865f873ba49c2908a52f59f887c0f8b2c9"
+    },
+    "dataList[id=90].content": {
+      "pl": "Czyli otworzono ją na nowo przy przebudowie.",
+      "kr_sha256": "aa3e503bb7f2ac84f38cd819379fa3a576d695adbc6a3bd9be1f9b01b5a82a77",
+      "en_sha256": "3e1e8ca5a5e2a8c52f1edf2f9bdabb88fcdba3fdb984dc9b37052656774eb8cb"
+    },
+    "dataList[id=91].content": {
+      "pl": "Czemu… do piwnicy…",
+      "kr_sha256": "6b7902deb0d3c27582202a4cf1a8921a53dfc13d8632fd70e09b5968d4e0bd7b",
+      "en_sha256": "ee7f7c9f9d32c1f9f98bd074f190fc90cfbb35b64dca61ee72ec372479ae7063"
+    },
+    "dataList[id=92].content": {
+      "pl": "Cathy nie znosiła ciemności. Zawsze chciała mieć w pokoju kilka latarni.",
+      "kr_sha256": "33713989abd98f031f56a371ff926227222aa30bbb6d1828b0fb336760d35b5b",
+      "en_sha256": "4e509df568ebced32739bb25c7719a76d1a6e0e6dc0317ecc205640735834ee2"
+    },
+    "dataList[id=93].content": {
+      "pl": "Przez to za każdym razem, jak szłam na targ, musiałam kupować całe naręcze latarni.",
+      "kr_sha256": "32ff3bac3617bd0c0895dc69ef02f6a867495546faf53e3a712b14c36195ee2d",
+      "en_sha256": "4fa77a45883825ea76d0d01383beff5a552dd7c82e1e58d702870c95e2fb969e"
+    },
+    "dataList[id=94].content": {
+      "pl": "Rzeczywiście, to podejrzane.",
+      "kr_sha256": "701ad4c0bece660323b75ab5639fe5b3c05fdcfe4054977b60af3e613c903903",
+      "en_sha256": "1fb5bd0503898cd04f8497a975a0bd8ad47b1736ca9d2bd17b8b6aa165d96c58"
+    },
+    "dataList[id=95].content": {
+      "pl": "Masz pomysł, gdzie może być wejście do piwnicy, Nelly?",
+      "kr_sha256": "f8c6d38abef44c6280ac90313e189e7087246b93d613f0bf1e02500805964b27",
+      "en_sha256": "538a4c6e165f8bd12687a3e9e7397e29ff7e44da812b008f8bbf53360c051cd5"
+    },
+    "dataList[id=96].content": {
+      "pl": "Ech~ w każdym domu jest mniej więcej tak samo. Zacznijmy od kuchni.",
+      "kr_sha256": "74ff0938310da690458b78dd10e8a8b4960c1002e07e1cbc2b9e45a8e57e4d17",
+      "en_sha256": "4c75caa8f6b6e6610f3258f01d251a4054bf75c54bc69c11cff61d6430216353"
+    },
+    "dataList[id=9].content": {
+      "pl": "Mówił, że kiedy przebudowywano rezydencję… pani Catherine musiała go gdzieś schować…",
+      "kr_sha256": "b5e0d6e3144b342005958d4880849ac627b31b6dcf5b67dc79d93f4480a3f697",
+      "en_sha256": "24211635226e5877f9b3811eec11693fda0f2e91000f377689cb7f1770af3365"
+    }
+  }
+}

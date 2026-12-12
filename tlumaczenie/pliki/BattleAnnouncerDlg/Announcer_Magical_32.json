@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_32_1].dlg": {
-      "pl": "Czuję, jak los woła! Na pewno wybraliście właściwy rodzaj ataku!",
+      "pl": "Energia losu chyba rezonuje! Dobrze wybraliście atak!",
       "kr_sha256": "496c239933cc32e7cb5a2dbed48007fd80eb9559289e3289b5188bee76affffa",
-      "en_sha256": "a14f2e9ae55c8d11a3ad71a200d20d301e89cd0645f49b90e3269c4c94ecf58f",
-      "origin": "ai"
+      "en_sha256": "a14f2e9ae55c8d11a3ad71a200d20d301e89cd0645f49b90e3269c4c94ecf58f"
     },
     "dataList[id=announcer_advatk_physical_32_1].dlg": {
-      "pl": "Udało się! Hehe~ Ja bym zrobiła to samo!",
+      "pl": "Udało się? Hi, hi~ Ja też bym tak zrobiła!",
       "kr_sha256": "36d1d904f9b685c951173240586d2fd046ca29bf6ad2a58afc9d7334ccfe2915",
-      "en_sha256": "937f7a8d0b12156939dbc5eabe235213e60a6df4b7190cdeb9674097bd425170",
-      "origin": "ai"
+      "en_sha256": "937f7a8d0b12156939dbc5eabe235213e60a6df4b7190cdeb9674097bd425170"
     },
     "dataList[id=announcer_ally_adv_32_1].dlg": {
-      "pl": "Heh heh, teraz jasne jak dzień, że Arcana zostaną oczywiste przez przytłaczającą moc miłości! No dalej, była wam ogromną pomocą, prawda?",
+      "pl": "Hi, hi, jasna sprawa! Przytłaczająca moc miłości oczyści wszystkie Arcana! Strasznie wam pomogłam, co?",
       "kr_sha256": "24596aa9a3c1b0b5d9b309fd9441fb76abae7f0804fb296213bc66fa53e90917",
-      "en_sha256": "f1cafbf6637732806b147b579798607546417be064b6b6396131e5a810cc440f",
-      "origin": "ai"
+      "en_sha256": "f1cafbf6637732806b147b579798607546417be064b6b6396131e5a810cc440f"
     },
     "dataList[id=announcer_ally_advex_32_1].dlg": {
-      "pl": "Phewie... to było blisko. Przez chwilę bałam się, że nie damy rady...\\nAle przeszłyśmy przez to, wszystkie razem jako jedno! Dzięki wielkie, wszyscy!",
+      "pl": "Fiuuu… Było naprawdę groźnie. Bałam się, że w końcu nam się nie uda…\nAle dotarliśmy aż tutaj, bo wszyscy połączyli siły. Wszystkim wielkie dzięki!",
       "kr_sha256": "3d9b095b5ee903adc67bf30fc308e2c5b58d1d584d173d4386fc6df81272f30f",
-      "en_sha256": "ff3503d9b7f21188849be670528d63cdef6f31c5c8e71d2b1ca45d3ae79a2179",
-      "origin": "ai"
+      "en_sha256": "ff3503d9b7f21188849be670528d63cdef6f31c5c8e71d2b1ca45d3ae79a2179"
     },
     "dataList[id=announcer_ally_break_32_1].dlg": {
-      "pl": "Nie... Arcana ich dorwą przy tym tempie... Jako ich przyjaciel, musicie ich chronić!",
+      "pl": "Ugh… Jak go tak zostawicie, Arcana go dopadną… Jesteście przyjaciółmi, więc szybko się nim zajmijcie!",
       "kr_sha256": "40075a49b55047d89e06c2ba36862f47d29c37a73c52e948ef12b4334fe51b08",
-      "en_sha256": "c8a4314543a56cdc5ce78db39838b0eb134eb481982985e420c76911cfa76714",
-      "origin": "ai"
+      "en_sha256": "c8a4314543a56cdc5ce78db39838b0eb134eb481982985e420c76911cfa76714"
     },
     "dataList[id=announcer_ally_dead_32_1].dlg": {
-      "pl": "Po-pochłonięte ponownie... ale tyle się staram... Czemu to się wciąż dzieje?",
+      "pl": "Z-znowu kogoś pożarło… A tak się staram… Czemu zawsze tak się kończy?",
       "kr_sha256": "7aef3030a2e62289528d5d6060243a869eb2424de95bf111f37292fb589bb716",
-      "en_sha256": "1522fff87f9213d7897de1d9263ef32de290fe4cc4d51397973803c5b7d7f2ef",
-      "origin": "ai"
+      "en_sha256": "1522fff87f9213d7897de1d9263ef32de290fe4cc4d51397973803c5b7d7f2ef"
     },
     "dataList[id=announcer_ally_specialbuff_32_1].dlg": {
-      "pl": "Czujecie? Właśnie zaklęłam czar, by pomóc wszystkim... Ah! Chyba działa. Do boju!",
+      "pl": "Czujecie? Rzuciłam dla was zaklęcie… Tak! Chyba zadziałało. No, do walki!",
       "kr_sha256": "bbb2086fdfca31b9c6772632471b9db570e74c3c7e31195fb9bcb42b7adcb70a",
-      "en_sha256": "62d6c1f93cb51b1045db865e6281e8fc967bea312741bf987da0af1e59e4003f",
-      "origin": "ai"
+      "en_sha256": "62d6c1f93cb51b1045db865e6281e8fc967bea312741bf987da0af1e59e4003f"
     },
     "dataList[id=announcer_ally_specialdebuff_32_1].dlg": {
-      "pl": "Co się... dzieje? Wszyscy wyglądacie przygnębieni... Tylko nie mówcie, że walczycie między sobą albo coś...? Nie, przyjaciele nie powinni się kłócić...",
+      "pl": "Co… się dzieje? Macie takie ponure miny… Chyba się nie… pokłóciliście? Nie wolno, przyjaciele się nie kłócą…",
       "kr_sha256": "bc984842f8cc9469b7b2e7b444ba710a2a25f1d2e7fc3e2b5e051e09639fe755",
-      "en_sha256": "0e3d38424fdb0b3cc9dc8bfcb4cf5d16dc3fa2c8e980bf7999c0928c7173b835",
-      "origin": "ai"
+      "en_sha256": "0e3d38424fdb0b3cc9dc8bfcb4cf5d16dc3fa2c8e980bf7999c0928c7173b835"
     },
     "dataList[id=announcer_battle_defeat_32_1].dlg": {
-      "pl": "Jestem tak bezużyteczna, nie umiem nawet zająć się tymi Arcana... Nie, może... może dlatego, że to nie był— Może dlatego, że ja, wybranka, tam nie byłam...? Gdybym tylko tam była...",
+      "pl": "Nie poradziłam sobie z Arcana, jestem do niczego… Nie, może… to dlatego, że to nie ja… nie ja, ta wybrana…? Gdybym to ja tam była…",
       "kr_sha256": "9928f8cdbae335fe958668477660de6cce7541b275aa0e4f257def48c748c2db",
-      "en_sha256": "4c46af9e41e5e7eaf72c4f45e887825e4f69baf3e9335038f8e4cd5a42c96b50",
-      "origin": "ai"
+      "en_sha256": "4c46af9e41e5e7eaf72c4f45e887825e4f69baf3e9335038f8e4cd5a42c96b50"
     },
     "dataList[id=announcer_battle_win_32_1].dlg": {
-      "pl": "Kolejny łotrzyk~ Pokonany! Kolejny dzień imponujących popisów, wszyscy! Obiecajcie zawołać mnie też jutro, ok? Fuhu, takie miłe uczucie widzieć świat robiący się spokojniejszy. Hmm~ Ciekawe, czy jutro też będzie tak cicho?",
+      "pl": "No to~ złoczyńcy~ pokonani! Dziś też był wspaniały popis! Jutro też mnie zawołacie, obiecujecie? Hi, hi, to miłe, kiedy na świecie robi się spokojnie. Hm~ Ale czy jutro też będzie tak cicho?",
       "kr_sha256": "c3655b77993d4dc37d89e0d51b179fe419ad77230aa9c656163918bbe4aec9e9",
-      "en_sha256": "6df053b0469bcc0183adb5fccf1f6841d9ed8cbf3b0978a1601ffd6d7bdb37e6",
-      "origin": "ai"
+      "en_sha256": "6df053b0469bcc0183adb5fccf1f6841d9ed8cbf3b0978a1601ffd6d7bdb37e6"
     },
     "dataList[id=announcer_cheer_32_1].dlg": {
-      "pl": "Sprawmy, by to był kolejny dzień wymierzania sprawiedliwości! Wszyscy razem~ <i>Arcana... Beats!</i>",
+      "pl": "Niech dziś też będzie dzień sprawiedliwości, do dzieła! Wszyscy razem~ Arcana… Beat!",
       "kr_sha256": "a96eab47ed8b60d6b32a115106a4322363f6965aaed9be58cafedd57c0b7f0e4",
-      "en_sha256": "b0c548b00fe581953178ca37243a98a7f575e17ad7bdbd699714f1dd848f571f",
-      "origin": "ai"
+      "en_sha256": "b0c548b00fe581953178ca37243a98a7f575e17ad7bdbd699714f1dd848f571f"
     },
     "dataList[id=announcer_cheer_32_2].dlg": {
-      "pl": "Major... hm, nie. One są mniej więcej tak silne jak Minor Arcana, myślę? Niemniej, uważajcie. Nawet Minor Arcana mogą być silniejsze, niż się spodziewacie. Będę wam kibicować!",
+      "pl": "Major… hm, nie. To chyba najwyżej Minor Arcana? Uważajcie, nawet Minor bywają silniejsze, niż się wydaje. Będę wam kibicować!",
       "kr_sha256": "0dd74a54039a824e153227c3450b306eae4e168ce23b8c96a341a1eb88012c35",
-      "en_sha256": "f249c65f8a8171e8c1d4f9a61f74294160f3e7a43d88ca28531449d20a14621b",
-      "origin": "ai"
+      "en_sha256": "f249c65f8a8171e8c1d4f9a61f74294160f3e7a43d88ca28531449d20a14621b"
     },
     "dataList[id=announcer_danger_32_1].dlg": {
-      "pl": "Arcana zostały już tylko z ich finalnym Spreadem. Dawałyśmy radę do tej pory, lecz los lubi kaprysić na ostatnią minutę... Trzymajmy formę aż do końca!",
+      "pl": "Teraz został już tylko ostatni Spread tych Arcana. Do tej pory się trzymaliśmy, ale los zawsze płata figle na samym końcu. Walczmy do ostatka!",
       "kr_sha256": "5852edee2459484aaf0e6b15f4c253f311ed2912376c34d472379cefcd5347b3",
-      "en_sha256": "59e568e5e3ce8116d93c39cfd2d1098f8d586cd186b2be094c649c92d5919b64",
-      "origin": "ai"
+      "en_sha256": "59e568e5e3ce8116d93c39cfd2d1098f8d586cd186b2be094c649c92d5919b64"
     },
     "dataList[id=announcer_disadvatk_attr_32_1].dlg": {
-      "pl": "Eh...? Ja... nie wiem, czy to coś dało...? Ugh, gdyby tylko moi senpais tu byli, by nas ratować! N-nie wiem, co tam poszło nie tak, ale... może spróbujcie uderzyć mocniej?",
+      "pl": "Hę… hę? Chyba nie ma żadnej reakcji… Ugh, gdyby były tu starsze koleżanki, zapytałabym. N-na razie nie wiem, więc może spróbujecie mocniej?",
       "kr_sha256": "e6498c53a7460a0f8921512d272d7bb431aa9dfa6a9cb81dedda74a6592ffa8c",
-      "en_sha256": "df991e778956c6dc4f4188f18475573aa62ee91f5656467e45d16ab196bf8862",
-      "origin": "ai"
+      "en_sha256": "df991e778956c6dc4f4188f18475573aa62ee91f5656467e45d16ab196bf8862"
     },
     "dataList[id=announcer_disadvatk_physical_32_1].dlg": {
-      "pl": "Mm... Chyba to nie działa... Może po prostu potrzebujecie więcej mocy miłości?",
+      "pl": "Hm… To chyba nie bardzo działa… Może brakuje wam mocy miłości?",
       "kr_sha256": "63efd70a31d99ffec9666448a05220d63032bff7428186213ca15e57863054b5",
-      "en_sha256": "18c724098fc25697f253b5e7fdf02508d6d47a1cc669c119b1cca6d4b75de576",
-      "origin": "ai"
+      "en_sha256": "18c724098fc25697f253b5e7fdf02508d6d47a1cc669c119b1cca6d4b75de576"
     },
     "dataList[id=announcer_enemy_adv_32_1].dlg": {
-      "pl": "Ale... myślałam, że sprawiedliwość ma zwyciężać, dopóki nigdy nie uciekamy...? Jestem... taka jak wszyscy inni na końcu, tak? To... po co ja... właściwie... jestem...?",
+      "pl": "Jeśli się nie ucieka… to sprawiedliwość na pewno zwycięża, prawda? Czy ja… jednak jestem taka sama jak inni? To w takim razie… na co ja… się przydam?",
       "kr_sha256": "e0dcef756b7f08b704d5e687d23b434d046041ab9a87173a48c54a45076e4c29",
-      "en_sha256": "3893c2ae48710c4d72ec42dcd1e1704d372dbe3637ce2502edb8e4dd0ff67d88",
-      "origin": "ai"
+      "en_sha256": "3893c2ae48710c4d72ec42dcd1e1704d372dbe3637ce2502edb8e4dd0ff67d88"
     },
     "dataList[id=announcer_enemy_break_32_1].dlg": {
-      "pl": "Wiedziałam, że to w was siedzi! Pokonywanie tych łotrzyków będzie banalnie proste!",
+      "pl": "No pewnie, to dla was pestka! Takich złoczyńców łatwo pokonać!",
       "kr_sha256": "c330efe9c2484d4abe432a6af27b9cb9b650730bd13c977bc5720fc9b46519cb",
-      "en_sha256": "a0a7c0d857e8bf14012a652b64cc43cd5254fb236f832e8855f8622191797700",
-      "origin": "ai"
+      "en_sha256": "a0a7c0d857e8bf14012a652b64cc43cd5254fb236f832e8855f8622191797700"
     },
     "dataList[id=announcer_enemy_destroy_32_1].dlg": {
-      "pl": "Zniszczyliście Arcanum centralne dla Spreadu! Zacznie się teraz osłabiać... super!",
+      "pl": "Zniszczyliście Arcanum ze środka Spreadu! Teraz będzie powoli tracić moc… Super!",
       "kr_sha256": "f783c522ed9489db4d58c38316335648a83837047c19118a8b4bffc0ada41588",
-      "en_sha256": "21a297d328dc19bb685888af5a96dbce9535128ac2f7df0f73a510432ef1fca7",
-      "origin": "ai"
+      "en_sha256": "21a297d328dc19bb685888af5a96dbce9535128ac2f7df0f73a510432ef1fca7"
     },
     "dataList[id=announcer_enemy_destroy_32_2].dlg": {
-      "pl": "Postawiliście łotrzyków na nogi tyłem przez rozbicie tej części! Czas na atak totalny! Ruszajmy, w imię miłości i sprawiedliwości...!",
+      "pl": "Dzięki temu, co przed chwilą rozbiliście, złoczyńcy stracili siły! Teraz pełna ofensywa! No to, w imię miłości i sprawiedliwości…!",
       "kr_sha256": "6d34a71e028a4e50265d4ac22bd9ba5de638884a8418e95132dd8e8d511b7a00",
-      "en_sha256": "c7645876093940323bca0a389ef8c46bc0149a682dc736fbfcd487fbd2bb596e",
-      "origin": "ai"
+      "en_sha256": "c7645876093940323bca0a389ef8c46bc0149a682dc736fbfcd487fbd2bb596e"
     },
     "dataList[id=announcer_enemy_specialbuff_32_1].dlg": {
-      "pl": "Ten Spread Arcana musi być zaczarowany potężną sugestią. Uważajcie!",
+      "pl": "To… na Spread tych Arcana na pewno rzucono silną sugestię. Trzeba uważać!",
       "kr_sha256": "e406ea139feaeb0cebfc1ad85a85cb595f95485377ff12e8085459ecb1e60794",
-      "en_sha256": "d66fe39672de685e815ef2e2c4e91e15cdc0cb5b6e7e8c6afabf9579755a0724",
-      "origin": "ai"
+      "en_sha256": "d66fe39672de685e815ef2e2c4e91e15cdc0cb5b6e7e8c6afabf9579755a0724"
     },
     "dataList[id=announcer_enemy_specialdebuff_32_1].dlg": {
-      "pl": "Odwrócony...? To na pewno to. Wątpię, by łotrzykowie spodziewali się tej sytuacji. Teraz wasza szansa!",
+      "pl": "Odwrócona…? Tak, na pewno. Złoczyńcy też się tego nie spodziewali. Teraz jest okazja!",
       "kr_sha256": "2501abf46d7fa3811b4145df9a50942682a340383b6db86dd940765202cb8b5d",
-      "en_sha256": "3ef5bdb9276c8cfb1897156f37c1494a13e7ebee7358ac862d749ebe3bacdde6",
-      "origin": "ai"
+      "en_sha256": "3ef5bdb9276c8cfb1897156f37c1494a13e7ebee7358ac862d749ebe3bacdde6"
     },
     "dataList[id=announcer_enemy_specialgimmick_32_1].dlg": {
-      "pl": "Nngh... Niet jestem dobra w skomplikowane rzeczy jak moi senpais, więc nie mogę tu wiele pomóc, ale... Wiem, że one próbowałyby znaleźć rozwiązanie, przeglądając znalezione wskazówki. Może wy też powinniście to robić?",
+      "pl": "Ugh… Nie umiem tak skomplikowanie myśleć jak starsze koleżanki, więc w takiej chwili się nie przydam… ale one na waszym miejscu znalazłyby rozwiązanie po wskazówkach zebranych w walce. Może spokojnie wszystko przemyślicie?",
       "kr_sha256": "9eadd8b572b662760bf178f6bea2a4f02e404defa9002500f97b3980f21bd63a",
-      "en_sha256": "b9c073c7bfa7c318d041be1641cb2aae9d1454724f65f9d5152d4c27338785d4",
-      "origin": "ai"
+      "en_sha256": "b9c073c7bfa7c318d041be1641cb2aae9d1454724f65f9d5152d4c27338785d4"
     },
     "dataList[id=announcer_enemy_specialskill_32_1].dlg": {
-      "pl": "Poziomy rosną... Nie żartujmy, czyżby to były Major Arcana od początku? Czuję to, ten następny atak będzie dewastujący...!",
+      "pl": "Poziom rośnie… Czyżby to były Major Arcana? Czuję to, ten atak jest groźny…!",
       "kr_sha256": "3b1344839bfdad1f4e7779376d1fa035952384931dd995af79d68271f11773c4",
-      "en_sha256": "4eacb8d21046e550db439a941867348f4a2fd1c5944dd08147d7f4defa177be5",
-      "origin": "ai"
+      "en_sha256": "4eacb8d21046e550db439a941867348f4a2fd1c5944dd08147d7f4defa177be5"
     },
     "dataList[id=announcer_equip_32_1].dlg": {
-      "pl": "W imię Miłości i Sprawiedliwości~ Oto nadchodzi Magical Girl! Jeśli potrzebujecie pomocy w zajmowaniu się Arcana, jestem tu! Moc Sprawiedliwości rośnie tym bardziej, im bardziej współpracujemy! Do dzieła!",
+      "pl": "W imię Miłości i Sprawiedliwości~ Oto jestem! Jeśli chodzi o rozprawienie się z Arcana, też pomogę! Bo moc sprawiedliwości rośnie, im więcej się jej łączy! Liczę na was!",
       "kr_sha256": "ec5f543868200e1c854a33e2a1925df5f8017d5d851b1e6d532023118dd9ebbf",
-      "en_sha256": "5ef0bb831d819fd3cc559ad0ff0b92480b0d82d6158ec367efb38c10b35d04cf",
-      "origin": "ai"
+      "en_sha256": "5ef0bb831d819fd3cc559ad0ff0b92480b0d82d6158ec367efb38c10b35d04cf"
     },
     "dataList[id=announcer_killenemy_32_1].dlg": {
-      "pl": "Świetna robota! Hę? Co masz na myśli? Nie można służyć sprawiedliwości bez zabijania łotrzyków, prawda? Nie trzeba się nad nimi smucić.",
+      "pl": "Super robota! Hę? Sprawiedliwość może istnieć tylko wtedy, gdy zabija się złoczyńców, więc nie ma co się nad nimi litować, nie?",
       "kr_sha256": "d0b082451c7a31d5dd773d5c922f8708c7c7065f4b01ab0e06e4cbe6efc2bfde",
-      "en_sha256": "8f9c8dd8dffebe4698054fe6b72d9f44e2954e096322246eb6d16830b3559dfa",
-      "origin": "ai"
+      "en_sha256": "8f9c8dd8dffebe4698054fe6b72d9f44e2954e096322246eb6d16830b3559dfa"
     },
     "dataList[id=announcer_multikillenemy_32_1].dlg": {
-      "pl": "Hehe, to było prawie tak silne jak mój Arcana Slave! Super silny atak niszczący wielu łotrzyków naraz... to jest właśnie ruch ultimate, super! Ciekawe, czy ja wyglądam tak samo fajnie, gdy to robię?",
+      "pl": "Hi, hi, to prawie poziom mojego Arcana Slave! Atak, który zmiata złoczyńców za jednym zamachem, pasuje na cios specjalny, co? Super! Czy ja też tak fajnie wtedy wyglądam?",
       "kr_sha256": "70691ff19b6c05c06836798c4a37d4111ff79bd2d84f96bb30097ac4d7dbb580",
-      "en_sha256": "9ed57bd3f2521a762d9f97553ac2aa33783572338e04bf85488ea6ab45b22546",
-      "origin": "ai"
+      "en_sha256": "9ed57bd3f2521a762d9f97553ac2aa33783572338e04bf85488ea6ab45b22546"
     },
     "dataList[id=announcer_round_givebigdmg_32_1].dlg": {
-      "pl": "To było fantastyczne! Wasza moc miłości i światła triumfowała nad złymi Arcana ciemności! Zwycięstwo to już tylko kwestia czasu!",
+      "pl": "Ale było super! Wasza moc miłości, moc światła! Wstrząsnęła tymi mrocznymi, złymi Arcana! Tak dalej, a zwycięstwo to kwestia czasu!",
       "kr_sha256": "3449e0df281f0143a0ccd654d53c08799f86f511881d78283ec4071c2d7aecd3",
-      "en_sha256": "a7c5f09e4249d8732ff5f5f0b0c7cd12ea45067eb5a9f3df7c8eacb4dcef6625",
-      "origin": "ai"
+      "en_sha256": "a7c5f09e4249d8732ff5f5f0b0c7cd12ea45067eb5a9f3df7c8eacb4dcef6625"
     },
     "dataList[id=announcer_round_givebigdmg_32_2].dlg": {
-      "pl": "Wiecie, my Magical Girls zawsze cierpimy na brak ludzi, więc... jeśli wam to nie przeszkadza, możecie nam pomóc... Ah, nieważne. To nie może się zdarzyć bez «wybrania», więc to nie ode mnie zależy... Um, szkoda, co?",
+      "pl": "Wiecie co? Magicznym dziewczynom zawsze brakuje rąk do pracy… Jeśli tylko wy chcecie, to może pomoglibyście nam… A, nie. Do tego trzeba chwili “wybrania”. Ja o tym nie decyduję… Hm, szkoda, nie?",
       "kr_sha256": "bad6a6efa34c5d2ede3f1a5bbe10cfcdfe70b60fae4c8a5c08650ba9e4c8c7b4",
-      "en_sha256": "d72a029c1018e060c6e6d4301a35d608fd9bf0d11ba130a1961dbbc6073ac6fd",
-      "origin": "ai"
+      "en_sha256": "d72a029c1018e060c6e6d4301a35d608fd9bf0d11ba130a1961dbbc6073ac6fd"
     },
     "dataList[id=announcer_round_takebigdmg_32_1].dlg": {
-      "pl": "Nngh... Czy... z wami okej? Ten atak zdawał się wstrząsnąć samą przestrzenią— Trafiony? Haah... T-to nic! Trzymajcie głowy wysoko i pchnijmy naprzód!",
+      "pl": "Ugh… Wszystko… w porządku? Przestrzeń przed chwilą się zatrzęsła… i ten atak… was trafił? Ha… N-nie, nic! Głowa do góry, dalej!",
       "kr_sha256": "0ad0cc83e395ad176d62f2f14b3a65fdfe18f87013ab919bce362f8f49212329",
-      "en_sha256": "810a76d780eb639411dd296bffce0520fa4cd3259aeee606863c240b93a16528",
-      "origin": "ai"
+      "en_sha256": "810a76d780eb639411dd296bffce0520fa4cd3259aeee606863c240b93a16528"
     },
     "dataList[id=announcer_round_takebigdmg_32_2].dlg": {
-      "pl": "Arcana są znacznie dziksze, niż spodziewałam się, ale... to los Magical Girls, by zmagać się z przytłaczającymi łotrzykami! Głowy do góry!",
+      "pl": "Arcana stawiają większy opór, niż myślałam… ale pokonywanie silnych złoczyńców to przeznaczenie nas, magicznych dziewczyn! Głowa do góry!",
       "kr_sha256": "a69cbf895bf72de1b4e3ae38f5e562a628b140c1564a621bb61fc2463ccbc743",
-      "en_sha256": "0ead58631171be9be71cfb4980493adc20dd8db17389976e0a4bf4b429a318f5",
-      "origin": "ai"
+      "en_sha256": "0ead58631171be9be71cfb4980493adc20dd8db17389976e0a4bf4b429a318f5"
     },
     "dataList[id=announcer_specialcheer_32_1].dlg": {
-      "pl": "Czekajcie! Zostaniecie skorodowane przez Arcana przy tym tempie... No dobrze, uciekajcie stąd! Ja— J-ja znaczy... Nngh, czy naprawdę nie mogę tu nic zrobić...?",
+      "pl": "Czekajcie! Jak tak dalej pójdzie, Arcana was skorodują… Najpierw uciekajcie! Ja… a, nie… Ugh, naprawdę nic nie mogę w takiej chwili zrobić…?",
       "kr_sha256": "6e8716e9a7b23601263671909ede0104f30e02b7835662e3288e5cda812d2432",
-      "en_sha256": "0ad0e154fbff0ecf50602bda0fccf8a8fd8da0f6b556305d4ae7bc0a3e580ca3",
-      "origin": "ai"
+      "en_sha256": "0ad0e154fbff0ecf50602bda0fccf8a8fd8da0f6b556305d4ae7bc0a3e580ca3"
     },
     "dataList[id=announcer_specialcheer_32_2].dlg": {
-      "pl": "Ngh... Nie będę kłamać, to nie wygląda dobrze. Ale sprawiedliwość triumfuje nad złem niezależnie od wszystkiego, tak długo, jak się nie poddacie...!",
+      "pl": "Ugh… To prawda, że sytuacja nie jest dobra. Ale jeśli tylko się nie poddacie, zło w końcu zawsze przegrywa ze sprawiedliwością…!",
       "kr_sha256": "7ad715e76d2d3ecbc0e464d4a1a1954b8da7aa8e5ae6027f412db57ce4130f25",
-      "en_sha256": "23446fad427474eafdd660b6d19964675eaacead894513b7bda2eb02ba8d9cb0",
-      "origin": "ai"
+      "en_sha256": "23446fad427474eafdd660b6d19964675eaacead894513b7bda2eb02ba8d9cb0"
     }
   }
 }

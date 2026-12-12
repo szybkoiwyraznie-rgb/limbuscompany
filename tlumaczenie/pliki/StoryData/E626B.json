@@ -1,0 +1,699 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Więc tędy przechodzi się prosto do Mephistophelesa…>",
+      "kr_sha256": "196aebefbfb504a89af44c76f70ac3ecbe8f071bdd4415157f81e44e8f0de32a",
+      "en_sha256": "e050f320996ff1e5bc68b0f44c676ef6402a3dee8f8e99f229502003ad0b6a6e"
+    },
+    "dataList[id=100].content": {
+      "pl": "Gęsty zapach krwi wypełnił cały autobus.",
+      "kr_sha256": "c77b5d6bc846c1655dd1d65eb6104769cbd1218e70b3c1d0e5ff50e4a9144e7a",
+      "en_sha256": "b60b93827a6d116a71c6a6dabf2d343a8a8493aa0a142aec7ac713aea835a61a"
+    },
+    "dataList[id=101].content": {
+      "pl": "…I została ciemność.",
+      "kr_sha256": "99da2448a4ec43de76f21f57bdfe1514afe5188dd69c0a2fe4bdd4cd54a48e10",
+      "en_sha256": "00dddc31d7d3f71189a89d62dc2d321f152f12f59092134cea66e680bb3b2bbe"
+    },
+    "dataList[id=102].content": {
+      "pl": "T… to niemożliwe…",
+      "kr_sha256": "7e25d4845a2cedbad1e6b532dca6bccf6f0084a3fde2837d91d699f28cfeb3c5",
+      "en_sha256": "1b6d655f3712c9434e594cfa9acce5bfce430c44a1f36e1096df3ddde767135f"
+    },
+    "dataList[id=103].content": {
+      "pl": "W ciemności światłem był głos.",
+      "kr_sha256": "fcdb02035d660b2a73f946b9b2e4064d0bf568e0ec7a59a0333ac36e75e217e2",
+      "en_sha256": "f2b3f0d0d5cbe808295fbe2ca903ed4a3dcdff3fc570872b20b3379348fbb226"
+    },
+    "dataList[id=104].content": {
+      "pl": "Ty… jesteś Drugą krewniaczką… Jak to możliwe, że dotąd nie zdradziło cię najmniejsze drganie…",
+      "kr_sha256": "47b826a86a42bdb980c55c080c14ae6a105b4f591b77e9f5f0debd7f446ccfb2",
+      "en_sha256": "f4ec56368754e9792d2fe406c07be0dae69faf5da8f707ac136acb6f172959cd"
+    },
+    "dataList[id=105].content": {
+      "pl": "Chyba rzeczywiście widziałem coś jakby drganie.",
+      "kr_sha256": "7491d30e64308ff0ebf13055a17d2b673af6524cb30396d1c162452380c01a33",
+      "en_sha256": "248d3f98c0de1f13f5c9d2448738cd86b524b4e9e6628dd656261dff0e1ac32b"
+    },
+    "dataList[id=106].content": {
+      "pl": "Coś czerwonego… jak długa ozdoba z futra.",
+      "kr_sha256": "278deb037612e4f5d2ebb991a1bc9e7409273632fe820894ee49430c8936ed34",
+      "en_sha256": "f654b01821ddf59d37c7d92d0e83852885ec80553e9a4396eb546f0e5481d688"
+    },
+    "dataList[id=107].content": {
+      "pl": "A spomiędzy tego drgania… chyba mignęły mi czerwone oczy.",
+      "kr_sha256": "c58025889d7948163b27dee546c53eea8f685e25398f58bb1a5c7a9745d4fffa",
+      "en_sha256": "1f34f66a8d3f7212c3dd7da12df3c02cb2c843054af3ebd1f4c86d8cbb9b6e07"
+    },
+    "dataList[id=108].content": {
+      "pl": "Wyrodność. I rzecz zakazana.",
+      "kr_sha256": "9de76e01c9ba75c5e72eacecfae74e853e52e2866098f16c602b414eb3ead3a4",
+      "en_sha256": "7ee1465f8e368695c913f37fbce007904f28e4a410a837ff4a8c5594acf72098"
+    },
+    "dataList[id=109].content": {
+      "pl": "Słyszę znajomy, ale dużo niższy i cięższy głos.",
+      "kr_sha256": "26ad9f2ae969513ad3bd211f80637ec4951005de865274ab4fa6dbbbf30621f4",
+      "en_sha256": "5f77201c762556b954c893576ef9c7b926459bb31771a3320793c32a0eb0fbc0"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Wiedziałaś?>",
+      "kr_sha256": "e44f3b90a830cad4c0f2de1685060d6c5dc9320f4e3475d17b442cf3da1444d6",
+      "en_sha256": "5f1d40c44828e664bd39c2aa58c6ea4875c66e47e746165d983c063a14642bca"
+    },
+    "dataList[id=110].content": {
+      "pl": "Ten głos zwraca się do kogoś w dole.",
+      "kr_sha256": "545f90ee4dda76cd3a0b2333511704827fcf59bc00f3c8623e2a1de139b671d2",
+      "en_sha256": "a56a55164f7933390a2fa9a3f6864f410c444c71629e8c6c66598fa9aec257f2"
+    },
+    "dataList[id=111].content": {
+      "pl": "Do skulonego na kolanach… naprawdę żałosnego Krwiopijcy.",
+      "kr_sha256": "dd22e126bd73009b5066cf7a7a6be7ef4c0557955b4db249c41acea9284db5e8",
+      "en_sha256": "e895b08a482b3390e7e96484111537ab5cc7cc5e17d47f1228fb6e9ef429574e"
+    },
+    "dataList[id=112].content": {
+      "pl": "Czcigodna przodkini, odrobinę litości, Druga krewniaczko, odrobinę litości, Druga krewniaczko, odrobinę litości…",
+      "kr_sha256": "9b49b5b45e34de550f53cf1469aed82f636911ae661ad33d4b5e19a7550d8110",
+      "en_sha256": "4c475d324767c13ae551ee954dcb5f1d94dcd5d98124a726347e9538dc4ecf2a"
+    },
+    "dataList[id=113].content": {
+      "pl": "Nieokrzesana gnido.",
+      "kr_sha256": "707c915f7277f423a617bd029c1a032b51c2cdad45bce6c348bb5dd250bbab8d",
+      "en_sha256": "208fa264fed17dde74c3fb4abe5e1758eaca0fe24d33fbba35ef2eec0c30adff"
+    },
+    "dataList[id=114].content": {
+      "pl": "Khaaa…",
+      "kr_sha256": "9a58b2264d897b80680e46decc38221f7b4ec0249e063a7a87e7f747fc47b1bd",
+      "en_sha256": "89bdc6464ca893fea8771afacff4b2dbf3f6e61db6a668617cc652192a381853"
+    },
+    "dataList[id=115].content": {
+      "pl": "Na twarzy klęczącego Krwiopijcy zaczynają wzbierać jakby grudki krwi, które zaciskają mu usta i tężeją.",
+      "kr_sha256": "3cd39ef3ced53740441551916ae5de3996fa8a84647f5023a6627ca8ebacedb8",
+      "en_sha256": "9adf736aefa33140f3c369bba501282fe847d322309d347d90e14ea739f18063"
+    },
+    "dataList[id=116].content": {
+      "pl": "Nie masz prawa zamienić ze mną ani słowa.",
+      "kr_sha256": "8a208acecd708c74a0de0ca398b04b5d70a8940faaee98a8ac6a74db161bc23f",
+      "en_sha256": "172273953e5f6a1596177a1cdb53d25e5e68c682c3f6b5f97b6d9c40d36fe5f6"
+    },
+    "dataList[id=117].content": {
+      "pl": "Nie…",
+      "kr_sha256": "3359be8d2af1d34093be6bd24188a7e07af0475ec52a813bb7f58fdd451f1571",
+      "en_sha256": "2d5e8b40a728cdea272c2e372deb61ef6cc2f7e0a747bdf45a68acf8939969cd"
+    },
+    "dataList[id=118].content": {
+      "pl": "Już to, że stoisz przed moimi oczami, splamiony wyrodnością, która idzie pod prąd krwi, jest nie do przyjęcia.",
+      "kr_sha256": "c601591345ceeb8341113f0ed2ea55e90224d28ea2795d61c8710d178517c0f9",
+      "en_sha256": "5302c41c630a1fb4cefd675769320537c5f5376f116a71500a6ab4b412638bdf"
+    },
+    "dataList[id=119].content": {
+      "pl": "Mmm! Mmmf! Mmmmf!!!",
+      "kr_sha256": "1d8e5bf5deb003ff3844716df755f2e3cde4e70fc373024a7b3132540379f77e",
+      "en_sha256": "8fe25255c456ec13f185a0e55a9a5aa3e7f7bf49ebf10e2f6e09a2044309b311"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie. Jak już mówiłam, to był hazard. Moje niepewne założenie, przy którym trudno było nawet obliczyć prawdopodobieństwo.",
+      "kr_sha256": "aef05318c6b619a541ed1726aaf232476b643838ed64a5a4f43c264ca63ad8c7",
+      "en_sha256": "9faed67b56128309e1ef4206a7462e6d55b071a53d4efab1ab07927551ed8cd4"
+    },
+    "dataList[id=120].content": {
+      "pl": "Zakrzepnij… i rozpłyń się.",
+      "kr_sha256": "f3d14af6513ee62370e9db05718fbd120b856e1c14182cf2485670a5d576dcdf",
+      "en_sha256": "37b55fb08fc27fe814fe88ef58c1e9a17e9689fe849bf09daf0e6078e47e4b53"
+    },
+    "dataList[id=121].content": {
+      "pl": "Ledwie to zostało powiedziane, ciało Cassettiego powoli zaczyna zamieniać się w krwawą ciecz i spływać.",
+      "kr_sha256": "52465a29caa6d61ca2e8e7793563b32f97e0581da527ed1e56b84be694cbaaf9",
+      "en_sha256": "790a21f6f3d0e508bef1ea1dace1f8b9720ddbb35799de8c88c8ae51fa65d8c3"
+    },
+    "dataList[id=122].content": {
+      "pl": "Szybko, a zarazem ciężko. Okrutnie, jak lody, które Don Quixote tak lubiła, kiedy pewnego dnia upadły na rozgrzany chodnik i się roztopiły.",
+      "kr_sha256": "bca15ea8edfedbfc7437da556247a9176ddd6b4fd42fdf1f41d6bc7f2188f2d5",
+      "en_sha256": "8ba1329c5632f371fa8e9ecc3ab5f4c4fd10117260836b317a288ca4321ee1f4"
+    },
+    "dataList[id=123].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=124].content": {
+      "pl": "…Ach.",
+      "kr_sha256": "69a52d6452685e9d4a2590df9b0cd4f074465a5a8e6e347d0b4bc10652bfd80a",
+      "en_sha256": "8b271aeb94dcb67efe4d0035b6c198d802131868a587e888e52dfe3db8036372"
+    },
+    "dataList[id=125].content": {
+      "pl": "Ty.",
+      "kr_sha256": "f5ba921b23f32230b848a011b771c6e50433ac7d09d76d9df98bc8763aa98d2c",
+      "en_sha256": "4c8824f6be1d365235e3bb0dc0ce3c364155d2eda654be3d99cca3e9beca9512"
+    },
+    "dataList[id=126].content": {
+      "pl": "W końcu Don Quixote spojrzała na mnie, siedzącego na podłodze.",
+      "kr_sha256": "185859ddd85985b01fef797d97531b696cc37197cb13375fbc5347a0190caf0b",
+      "en_sha256": "050a9351e41a2ce578b563140d27a555fd84aba5503c046291a69266a3fe8028"
+    },
+    "dataList[id=127].content": {
+      "pl": "A potem, z jakimś żałosnym wyrazem twarzy…",
+      "kr_sha256": "50df75f7dc441892dd48c47bb772338fbab0d24dd7f3a1ca6bf0cb2bbce002eb",
+      "en_sha256": "49cef86ff5cbd77adb43d0c081347d0b3702333cd23153f8c767d1a8fa2ff3ca"
+    },
+    "dataList[id=128].content": {
+      "pl": "Tak… to ty jesteś obiecanym zegarem…",
+      "kr_sha256": "bc23ce6aa3a15249a74193c0a23c7eb4f5bc7f03fed38e7e85c4ecb878dc661e",
+      "en_sha256": "b6b9567edc7e6b255259a7c5f15c876b32ae7b6e5a89eb0c1e8ac02ab7439e09"
+    },
+    "dataList[id=129].content": {
+      "pl": "…powiedziała coś, czego nie mogłem dobrze zrozumieć.",
+      "kr_sha256": "f71e3f14a31be3193586449d8c4896086d67e36e50326a235a824a3f2c67689d",
+      "en_sha256": "ca5f4faafa6ea5430ead39afae6719a8d65163ef92357f9d5760538947f14b6d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Teraz, kiedy się udało, chyba trochę rozumiem, czemu pani Rodion tak lubi hazard.",
+      "kr_sha256": "3b1e30ad099c9d753dd5535ec4370be31e250a41d79ef1210b3ef1c5583b8a38",
+      "en_sha256": "2e00332c6fb79d5a44622a7d66d37742601d9cc44c5ef2d7d33b92044ce2ce42"
+    },
+    "dataList[id=130].content": {
+      "pl": "Rosynanta… podaj mi…",
+      "kr_sha256": "e9a49c8b257ce77e6b7e7be335a77051bc7833fdbb1654c160cca53a5f961b85",
+      "en_sha256": "05b8f64bec58b950dea1ed96246d2752425d93e9ba044a67b1f9af0fbd051a26"
+    },
+    "dataList[id=131].content": {
+      "pl": "Rosynanta…",
+      "kr_sha256": "f343c8ba62c46e37e86148d5f652b42b86560411d7547b76c271874dcdf112cf",
+      "en_sha256": "0584f4641ac724f75a24bda23c2b11193ca165df0ac6cba681b43bb9e12515cd"
+    },
+    "dataList[id=132].content": {
+      "pl": "Proszę…",
+      "kr_sha256": "715dd5e285728b0f665a63ac53c72c97712ec6f41754906904345134797273d5",
+      "en_sha256": "396641dfc0434c7f629897b072e66c99d8740f0de7c6403da9d67a1c19911067"
+    },
+    "dataList[id=133].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=134].content": {
+      "pl": "Powoli wyciągnąłem rękę, podniosłem buty Don Quixote…",
+      "kr_sha256": "cbfffc56bfce7f3f93060838492eec1e5e4f1ff285e77849a193f2647fdfa351",
+      "en_sha256": "db3f2ac471f01f2d289ec07b5e5941bdbf002432310fa0e4e52157cd5b2db6ab"
+    },
+    "dataList[id=135].content": {
+      "pl": "…i jeden po drugim włożyłem je na jej bose stopy, którymi stała na podłodze.",
+      "kr_sha256": "fee10ca8a281539fa55b5bbee4846c99b9257d2a999bc8325d64d26ef1894b50",
+      "en_sha256": "ce5425e581d7a2131b02aa78b288fe97e276f6d30f10c2a3b6c555b82425be30"
+    },
+    "dataList[id=136].content": {
+      "pl": "Ach… kiedyś…",
+      "kr_sha256": "d8d87ecbd6903d79a4cee18b99e94476951e661d295b833350ebcddeba113f6d",
+      "en_sha256": "b2838312f8ae389988522a82ebb45340aa617a3380272edb6859f03d73974e51"
+    },
+    "dataList[id=137].content": {
+      "pl": "Zaraz potem Don Quixote cicho westchnęła, zachwiała się…",
+      "kr_sha256": "3c4ca30d075a08b92e4ead4f36573864b961fdd4323a3df04abb7978adb5e718",
+      "en_sha256": "6e4d8604ad6d1a63d8e8f8566c16d04b99e86412755adb3cbf586050d1cbb0a9"
+    },
+    "dataList[id=138].content": {
+      "pl": "…i osunęła się na podłogę.",
+      "kr_sha256": "a56ea0fdae49f60f3eb16faed3759e70952d2e449623ac2862049f622eb85319",
+      "en_sha256": "6648ff94d19dd8b16f406600cd63c1292b61bbbdaa58a512189c35f327580382"
+    },
+    "dataList[id=13].content": {
+      "pl": "Faust, która rzuciła żartem i nikło się uśmiechnęła, jakby coś sobie przypomniała, znów spoważniała.",
+      "kr_sha256": "0da316fb97ba890d75702574682d59d78c0175ffa6c2eb5a36157f3084b45f72",
+      "en_sha256": "e269bc489e0751442b6a4a6a42e5854cd59befcfbcbaa3add8a788eaa9c2d056"
+    },
+    "dataList[id=14].content": {
+      "pl": "Skoro połączenie wróciło, chciałabym natychmiast złożyć skargę na Faust z kierownictwa Gesellschaft za to, że pominęły ważną informację, iż w pociągu Warp połączenie z “Faust” zostaje zerwane…",
+      "kr_sha256": "9c80bc9b731ad6f5182cf3a965973bae69a67b5c83647ac3a64b519be7e80fd9",
+      "en_sha256": "f252158b5c191698662b1955ffe452fe1e078f3a4da21c7a25428c9ab3f0d25b"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ale najpierw powinnam znaleźć wyjście z tej sytuacji. Sądzę, że pominięcie było w dużej mierze celowe… ale mam nadzieję, że nie.",
+      "kr_sha256": "6e3a809948fec4b46d89525d34d8802fad64d408e52dddd9f2544cd818490486",
+      "en_sha256": "030d20e2b81bbd0b611115791b7f56d3b2894f7954dd80e80a0841bc87b349db"
+    },
+    "dataList[id=16].content": {
+      "pl": "Z tymi słowami Faust postąpiła nieco naprzód i zwróciła się do Krwiopijcy.",
+      "kr_sha256": "2cecef3ae53d4caf1c26f619d2f446b5a70a0210cb97343cf8f5161697b7165b",
+      "en_sha256": "5162487c878ad73c11357c86e136d4366382c3565bb3f028eedc6435e9c5cada"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Porozmawiajmy o negocjacjach. Pod jakim warunkiem odda nam pan uniwersalną kartę-klucz?",
+      "kr_sha256": "a970dbb37681e722c90ad88759553131d906933c50debe7499352e32a948db32",
+      "en_sha256": "a0d7d5ddf734740fff2fd79309235447fe49ab4f6b2713e527cb935d5f845e83"
+    },
+    "dataList[id=18].content": {
+      "pl": "W zwykłych okolicznościach… zamieniłbym was w Bukłaki Krwi i wypił do ostatniej kropli… ale wy nie jesteście jak zwykli ludzie…",
+      "kr_sha256": "6f8f6c5ac7e54836222a82642ecd8d94591261809c6f0a6c8d457c226c79fac5",
+      "en_sha256": "1f4d73441debbcd6e64c4215b4fc070b432286a12d75d2573d4a9939f457d6c3"
+    },
+    "dataList[id=19].content": {
+      "pl": "Pragnę, by to królestwo trwało w ukryciu, w ciszy… bardzo, bardzo długo. A wy chcecie się stąd wydostać, czyż nie?",
+      "kr_sha256": "181299ab4b3586b19abd0ef3591c2fababcbebe8cd0216e4f6268d2963aeeda1",
+      "en_sha256": "9458bf1d14093c703974325e5c3cb9bfcc50953d72df6c571e588d34a316c3c6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tak, od samego początku to był problem… Ten… ten cholerny autobus zakłócił mi sen!",
+      "kr_sha256": "4af62a9b2a704f02ad119312c3f5bfc5b3ff137b54d01356bb2c3a16fde07a40",
+      "en_sha256": "8f0b4816db4cee328857f60b9c2102530f7f5068c8441050a34b7d1724e1d71a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dostaniecie kartę-klucz… wrócicie do swojej… pierwszej klasy, a my będziemy tu sobie żyć, jakby nic się nie stało!",
+      "kr_sha256": "99c20354fccdb5c23238e9235119a95194d6708d42959ab26c38cc7c9339f2c0",
+      "en_sha256": "b933679312a501beafba00afaeee7885cd00400e2d3eb88bcaeb092b56ec44c6"
+    },
+    "dataList[id=21].content": {
+      "pl": "Kiedy pociąg dojedzie, wysiądziecie. Każdy wróci tam, gdzie jego miejsce! I jak?",
+      "kr_sha256": "97bed02b4199d34906de64a1204fe3825b368d8a2c009fc3ec948251e34e341f",
+      "en_sha256": "bae077f46949b489a91893c8cc60ee3f5ac76f230e29e150cead0f34a597fc5b"
+    },
+    "dataList[id=22].content": {
+      "pl": "Jakby nic się nie stało…",
+      "kr_sha256": "276029398c1d8e8fbc930f95d64e892f5e03b2d556ed17ee4682970429c93f56",
+      "en_sha256": "22c63f3b7e8df6a9c1361dee47622bf604170deaef77618e8d4e35dc2af85603"
+    },
+    "dataList[id=23].content": {
+      "pl": "<…Faust, a co ze zleceniem, które przyjęliśmy…>",
+      "kr_sha256": "555eae55ca9d78de755d7bc530bb4231e6e8b0bd0888a2423837607936019af1",
+      "en_sha256": "93e9c4fa9751dbd769d154cb24f82e72af92b44aa787106fc292420aa276fe52"
+    },
+    "dataList[id=24].content": {
+      "pl": "Skoro nasze wspomnienia i wszelkie ślady znikną bez reszty, nie będziemy mieli nawet jak przekazać, czy zlecenie się powiodło.",
+      "kr_sha256": "6da00b704e5707b89ed2c2c552bd90e619dddec98dce6c865889fdb91b0b6ba6",
+      "en_sha256": "8b85c2aa39a30f2e8ae75fe4e99b49bba33322a82e34bfeff6d70976afda35f9"
+    },
+    "dataList[id=25].content": {
+      "pl": "Gdybyśmy zdołali pokonać tego Krwiopijcę, W Corp. przynajmniej poinformowałaby nas, że sprawa została rozwiązana…",
+      "kr_sha256": "629481ca0ebcc6e495a4aa24fd89e25351c41c7e583776532c3007ba52804454",
+      "en_sha256": "bc74823f54723d83376dc9d260d5f1c352061223c4c9e113b196452c8d1dc03f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ale w takim wypadku nie dostarczymy nawet najprostszej wskazówki i zlecenie skończy się porażką.",
+      "kr_sha256": "978afae7d5b5585c62a9f7f82578b0c79965623ba875bf153aa697ae4040fff9",
+      "en_sha256": "4c250a57a9a77cf9b565b20134e28802d4257de3cd3512908957178fe8d3dcdd"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jednak ważniejsze od tego jest zapewnienie równowagi psychicznej panu i Grzesznikom.",
+      "kr_sha256": "bdfbcbb2a207c4d5dd1582dc3e7f53d7eaf1d4db7292b39903c31f5530f0d6b5",
+      "en_sha256": "b4265c8dd67c8575730d20d7d5ad3619720f9ec63bb971855550150a76c29f79"
+    },
+    "dataList[id=28].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nie jest tak, że wszystko zawsze nam się udawało. Ale…",
+      "kr_sha256": "fa5fca48a6bf72a6e0998037e954b71dee8e1ed4145e29c06b2c813f5006963f",
+      "en_sha256": "472fb980d8b6bc2b831e9aee5d207591391dc965b48437f85647c80755351395"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gdyby ten autobus nie zapchał całego wagonu towarowego… wcale nie zamierzałem tak wcześnie urządzać parady ani tworzyć krewniaków…",
+      "kr_sha256": "99d9ace82e94a7aa0f6264f3919715346d0e577f8ccf9fccf40c94dc57040ae1",
+      "en_sha256": "02bb35971c57c39fa0e35cdc6ab60cf5e54ed34f440c29599dcfec959f4bee5c"
+    },
+    "dataList[id=30].content": {
+      "pl": "<A co… z pasażerami tego pociągu… i z tymi, którzy dopiero nim pojadą?>",
+      "kr_sha256": "62a16662ad1d774927d3917584c82901bb4d29acda3ed5ba82f42bba967787fc",
+      "en_sha256": "c24ef79b7d613ef82bae4a7709a65d0db8d9f641065b7676ffb1743a736a1924"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nagle przypomniała mi się twarz Don Quixote, która nie umiała znieść niesprawiedliwości i zawsze pierwsza się wyrywała.",
+      "kr_sha256": "0ab970d6ca4929c92802cfaaa4d8e8513180175bc530b830c23ffb5d4ffc2a77",
+      "en_sha256": "61ba1648d2d4998116f7f7c1d92fd36e883af3da5c69d17b776fd6e3771bb638"
+    },
+    "dataList[id=32].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=33].content": {
+      "pl": "Faust nie odpowiada.",
+      "kr_sha256": "fc15a9921d90f4efba65c3c7df537a62064c25aba4cafcc3e7f42d569afdd565",
+      "en_sha256": "3b8a9588ca8daaf946f88cc83f5e8a4e36f8058d20df990fe55b429717b97c3e"
+    },
+    "dataList[id=34].content": {
+      "pl": "A ja… wiem, co znaczy to milczenie.",
+      "kr_sha256": "865950c38824aab829b9f36de05fba91cecf10668a4c73b8c537690c18e8526c",
+      "en_sha256": "be86ef21b6e5e18e85a6c379106d6fe92110929b498c08996227517ef66e60fa"
+    },
+    "dataList[id=35].content": {
+      "pl": "<Mamy… się poddać?>",
+      "kr_sha256": "84ba5e1290718611956749165163129c3f46ced091e9c94a4b4e0a0fafcac6a2",
+      "en_sha256": "345299cf68319b04795bdad6449583d42fab54fbc82771d89bd8962d5db8d684"
+    },
+    "dataList[id=36].content": {
+      "pl": "To ofiara z niewinnych ludzi, ale nie może mieć pierwszeństwa przed naszym bezpieczeństwem.",
+      "kr_sha256": "b12f034be21dc4adccdf17705900d7f29e4c4f6c63856451fa0f7acfd8ea2d7a",
+      "en_sha256": "fd46c4ad4092185a473f4808dd0bbeab8c1e3159b1c660f0fb2b5c1c5de15a58"
+    },
+    "dataList[id=37].content": {
+      "pl": "Tak pewnie brzmi zasada, którą kieruje się Faust… a dalej cała firma.",
+      "kr_sha256": "19e452d817c1e178c73bea1122afa65f4e7ec578b52e44685407f6f8a1c6126c",
+      "en_sha256": "7ffb439deb9e6b34b17b2370a08747f4a17eb811de4647d67a2f5dd1b48499b3"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "660e0e3fb226592c31ea09109ebf02445b9641c6d41237e778277487e941f99b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Nie mogę… na to pozwolić…",
+      "kr_sha256": "0afa8199bca331fd12cf7c753c5e343999638c40d6a8e1330d3b9de4b3d80b0a",
+      "en_sha256": "82dcdac1780ba3762816ee01b4e6751cd594977e5c49b2d16a4315378538add4"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Dante.",
+      "kr_sha256": "a5ca3fe321f84e11bad6af1cead13e2a3adfe06cdb5c446a80ff43174fb0154b",
+      "en_sha256": "8628cbc54bc0115a5dc650c4c565b95e769b3bb97ba9711a4d9f10f384858f74"
+    },
+    "dataList[id=40].content": {
+      "pl": "<D-Don Quixote…>",
+      "kr_sha256": "00ec04d4fe8396d06278ad77db9428701dd75abdfc3d17ff14911985ab28d3db",
+      "en_sha256": "c9c00fd1c55d1ff59526cda6c6d0657e715a6955f3898168b8c8b85eea4a6a80"
+    },
+    "dataList[id=41].content": {
+      "pl": "Don Quixote, która przecież była tak ciężko ranna, że nie mogła się porządnie ruszyć, wtoczyła się chwiejnie do wagonu towarowego.",
+      "kr_sha256": "b39193206d038b8a2472bd3bd2068a91432ac4f8e91f0014bd998c0f6bd0d6e8",
+      "en_sha256": "25e7535ebdb80589f4d78ab089fe30cfd67499994889788a1e30f0c428adcb40"
+    },
+    "dataList[id=42].content": {
+      "pl": "Mości Kierowniku… tego podłego i nikczemnego… łotra… nie możemy puścić, jakby nic się nie stało…",
+      "kr_sha256": "660a7dd01be708e6f18c8c539446ff23e990ec1770194deaba93af737941fc85",
+      "en_sha256": "93a17d52d0ac8124569a85abc7b9f2a6d21357d475d61e1672b3bbb0f87b14e6"
+    },
+    "dataList[id=43].content": {
+      "pl": "T-ta znowu…",
+      "kr_sha256": "660f5adb8c4d1df19e920bba011eef767d5380af43d624ea0d83a8dbf659e4d2",
+      "en_sha256": "f4816555fc86034fbd6ed5de879f96f9884ae0feb9a9ca390bad613d655ab874"
+    },
+    "dataList[id=44].content": {
+      "pl": "T… to co, chcecie dalej siedzieć ze mną zamknięci w tym pociągu? Ja… ja wiem… wystarczy, że złamię ten klucz… a będziecie tu tkwić przez całą wieczność…",
+      "kr_sha256": "f1671916721a4cb4dde6e74d9b7ce199238e1ae8989c79dcc983487a5ad0a12c",
+      "en_sha256": "e809cbc41f06b20e1b7bd0816f5069d8fb89aa9b513f5c6e84dc9e048f13b4e6"
+    },
+    "dataList[id=45].content": {
+      "pl": "Niechaj tak będzie… Zamiast przymknąć oko na niegodziwość łotra i iść dalej… wolę tu karać cię bez końca…",
+      "kr_sha256": "86ca227e62067511abfbeb4b2c2db4cad0f3d2271df30b2ea62e5ad28db72719",
+      "en_sha256": "8f5bca7dc0ce0c74a3b433c3af5bab0a18356317bcefe4c4e9c4d49ca88a1b46"
+    },
+    "dataList[id=46].content": {
+      "pl": "Razem z Faust przytrzymałem Don Quixote, która rwała się ponad siły. Zwykle wyrwałaby się nam i rzuciła na wroga, ale teraz nie miała na to dość sił.",
+      "kr_sha256": "d73afc0fd2690b79449b1aa12b4637bc477c390b0e219dc433ceb65b1fa664e1",
+      "en_sha256": "239585993bd7336286a7e95df29d1ea26347afe6bcc273c60ffbed4eaec19bd5"
+    },
+    "dataList[id=47].content": {
+      "pl": "Waćpanno Faust… puśćże mnie… Mości Kierowniku, tobie też nie godzi się tak czynić…",
+      "kr_sha256": "91a8bb884c02cb0c6d136388b3a30ec7496f804ab0a718ff3009b4f776384b0a",
+      "en_sha256": "243b345c027c2eab1cbd5b2741f912718eb45b8ab43622e2d2ea26c19039e89d"
+    },
+    "dataList[id=48].content": {
+      "pl": "<Don Quixote… jeśli klucz zniknie, pozostali Grzesznicy będą cierpieć przez kilka tysięcy lat.>",
+      "kr_sha256": "a928544381ba43cda694b250737f93c9dc2e91ab063b53ae21626de21cae9294",
+      "en_sha256": "a4c4c92ab9b38c49245afb9ebe2a8e15c0e926a27385dd0a7c13720e8933bff8"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ja… opowiem wam mnóstwo zajmujących historii, com je w czasopismach wyczytała… Jeśli wszyscy się postaramy, wszak zniesiemy… choćby najdłuższe lata…",
+      "kr_sha256": "8544e81311c7946bb188ea87bc077d849f943c1ce80696d49f28e17114d9aa18",
+      "en_sha256": "090663f3817d6a7c4c8e3fa95419d933f5bbee072d56fe282b3eb327fb4b4cef"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Hm?>",
+      "kr_sha256": "249bce852759513f5ef4920dca7513a42343bf7383cf7063235936e976377efb",
+      "en_sha256": "70994a8079b759eb0d211b25870644d62c75f73e6043e06b4f6cce357d5b2e7a"
+    },
+    "dataList[id=50].content": {
+      "pl": "Sądzę, że pani też wie, Don Quixote, że to niczego nie rozwiąże.",
+      "kr_sha256": "10b5e35959e623862b5d01db7677078c5ae8615b3070dc96566e84ad9350d201",
+      "en_sha256": "ba40c954fa0b77fc35fcf163abcd65c9ab56ee134fea43d0b49875985ef2218e"
+    },
+    "dataList[id=51].content": {
+      "pl": "T-to… musi przecież być jakiś inny sposób… prawda?",
+      "kr_sha256": "2a31a3288a6b6bc911e56d46191f3b0ab2f2dc0b04b5bc3d9ebc98b2b92cef0e",
+      "en_sha256": "20fc5e2529cf0785b79a00fc5320fb42e7c150bf49f5cb43c962cffb6c41ce88"
+    },
+    "dataList[id=52].content": {
+      "pl": "Waćpanna Faust i Mości Kierownik to wszak ludzie mądrzy… Czyż naprawdę nie ma sposobu, by ukarać tego złoczyńcę… i by Grzesznikom nic się nie stało…?",
+      "kr_sha256": "5ef2e9a82d8d7d0d26770478ee788a96140a128e480dff16415c2846bd4baeaa",
+      "en_sha256": "0b5ee594d8efad8872d68e0e57a03490a74899c48fb6f032caa812eade236479"
+    },
+    "dataList[id=53].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=54].content": {
+      "pl": "Szarpanina Don Quixote zaczyna słabnąć. Nie wygląda to na pogodzenie się z losem, prędzej na zwątpienie.",
+      "kr_sha256": "2e53c8ff696e87f53148822b7bd0d98e8531489d329bdf40271a124c71f644a7",
+      "en_sha256": "7c0ed86cd69a52a4f5e730f46c00130feea66fafae7916495fceec44ea302e17"
+    },
+    "dataList[id=55].content": {
+      "pl": "<Cz-czekaj! Don Quixote, uciekaj!>",
+      "kr_sha256": "5aa9da30cd8261eace066b20f20e1959a6f1358fb31e654ad7cdadb921e8cfd5",
+      "en_sha256": "9324df9b48e70d703714a49d324e2999302c436ad9051a9de05bef1e755f4fcd"
+    },
+    "dataList[id=56].content": {
+      "pl": "Kiedy powstrzymywaliśmy Don Quixote, Krwiopijca znalazł się tuż obok; na jego widok razem z Faust natychmiast ją puściliśmy.",
+      "kr_sha256": "3969cd752f97626caba0c3792ef7eaa20563ba3cae9160c2d78f2d90d1121b16",
+      "en_sha256": "e4b93fa515abfe539946f8f468c004d6f0e9e97b8f9b4516f34f895cef3a0900"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ale… zauważyliśmy go za późno.",
+      "kr_sha256": "72c840774fd9c27971110980d90750ea99c8bb5199ac767a5d0435129ca15930",
+      "en_sha256": "c78493bd5f097e0839fd3d43fcaababa6b8b1091059a913a52df444ac7122f96"
+    },
+    "dataList[id=58].content": {
+      "pl": "Ach… Ojcze, wybacz, że bez pozwolenia stworzę jeszcze jednego…",
+      "kr_sha256": "580a97b6d718458b41bec10b237c9e2df64010b843f79a6306178de8b52183f1",
+      "en_sha256": "80d22ebf3c2c8567a25a9bd8fe4b49b9d0e8b78675dd1a852c6858699f75e995"
+    },
+    "dataList[id=59].content": {
+      "pl": "Od teraz… będziesz moją drugą krewniaczką!",
+      "kr_sha256": "8dfe791aaaaf2a53fa0525ea7197f8c57d6ffb97065fb42c2734e56232242fce",
+      "en_sha256": "debde34e5c52321f12385e141deedb480d269927142465817c4c91f6a9e147bd"
+    },
+    "dataList[id=5].content": {
+      "pl": "Chyba mam połączenie.",
+      "kr_sha256": "12d2edf05ec21e5ac147adf35bc564678fda8305fe19a884b7f80dba4aa66764",
+      "en_sha256": "be64421d9cef363b553a91b089ac451775158d506a3cb4b6120deea0bb558fd1"
+    },
+    "dataList[id=60].content": {
+      "pl": "Cassetti z jakimś nieludzkim wrzaskiem rzucił się nagle naprzód i wbił ostre kły prosto w szyję Don Quixote.",
+      "kr_sha256": "fe4e94a7b2aa4ae025c12ada78d6f7bffddc3ec65b787f0f89f0f5018f14dd98",
+      "en_sha256": "ddc4e0cb78297ad0d4e318cd53a1ada963d5972ddff05a4978b44b8b30d96406"
+    },
+    "dataList[id=61].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=62].content": {
+      "pl": "…Nie sądziłam, że rozwiąże się to w taki sposób…",
+      "kr_sha256": "fa6131ebf947ff00d45babffa805be130b470f82c55723c778fbf20cc1a8db74",
+      "en_sha256": "cfdea51c1b9d1837767fed11ea4ea3c7075a25a3ce6d1b761d91a61e2dd48745"
+    },
+    "dataList[id=63].content": {
+      "pl": "<Faust…? Jak to, rozwiąże…?>",
+      "kr_sha256": "e85bc2c9f41b3f3b967ea486d9e2204a48540811f900c4909fc0b4b164b5e611",
+      "en_sha256": "c69dde1e9634202968599cdd9cc2dcc13da160eb6526b35f3cea73904f026388"
+    },
+    "dataList[id=64].content": {
+      "pl": "…Według informacji, które widziałam już wcześniej, a teraz przejrzałam raz jeszcze…",
+      "kr_sha256": "70065890e436f166a813f293b1fe37b943ac08ced79aeb8683f4e631ac76a7a0",
+      "en_sha256": "cc81ee82145000436f2393c8918c74508acac6b008c76072396f2cdc31ffdb21"
+    },
+    "dataList[id=65].content": {
+      "pl": "Dante, proszę nie wychodzić zza moich pleców.",
+      "kr_sha256": "6fcbca9eecbcfc30a3410003340456f471957cc39aa62728d4c812a700169835",
+      "en_sha256": "c6604d73fd07dfb328f83b66b88bcdc0ef8d98274a93ed7a43666109c7c2fc32"
+    },
+    "dataList[id=66].content": {
+      "pl": "I to, co się zaraz wydarzy, pod żadnym pozorem nie może dotrzeć do pozostałych Grzesz…",
+      "kr_sha256": "7bd37c8981c2f9e38f1cb35675bdd2f3e8e534761b4c8a6941eff105ca3ed2b1",
+      "en_sha256": "06075efc879d8024101a1c8334640fe27213cb5e5c9887ca053044522d8caf05"
+    },
+    "dataList[id=67].content": {
+      "pl": "Ach.",
+      "kr_sha256": "df2132c55e071020e61238c28e57da03164d821b974da358cb7f6b6d12170127",
+      "en_sha256": "b356a126e4318643dbf54db33635cfdeb6f432960fe14752ab6caeec04b5dbfe"
+    },
+    "dataList[id=68].content": {
+      "pl": "W tej chwili Don Quixote unosi się lekko w powietrze, a sznurówki jej butów zaczynają same się rozwiązywać…",
+      "kr_sha256": "c249f7bce7f2ae46862fea90939710db3348782621d1340892e52c20e4f87720",
+      "en_sha256": "c5b1bcd1469dfe958e9852b8c98d68fa438a7c4809a3e83a49c4a253eafa695e"
+    },
+    "dataList[id=69].content": {
+      "pl": "Buty zsuwają się same i spadają na podłogę; bosa już Don Quixote patrzy na nie zagubionym wzrokiem.",
+      "kr_sha256": "8df764c4f682c3602586a023e42022600e43a541c6623abfbcf41a5bd36e3203",
+      "en_sha256": "b993ab90f4b7e4478f3eb12fbe3d6bee761f4b82b9224d61acdf019680aee0ce"
+    },
+    "dataList[id=6].content": {
+      "pl": "Połączenie…?",
+      "kr_sha256": "83526e41f8df62c321f55ece75d87f8d35885192e43c7e7859a690990be6d360",
+      "en_sha256": "fd2cbf31c56930b745ea9857a02c2ceb2e1c1be87eac9e00532516ad1fb3acf0"
+    },
+    "dataList[id=70].content": {
+      "pl": "A poza tym…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=71].content": {
+      "pl": "Aaaaaaaa!",
+      "kr_sha256": "203b260c6571de0925ae7d30c9903047b45da5fd567216a9d3bd6eb026ab3329",
+      "en_sha256": "cf4c24bd27c97b3b529a74ac7220f92a3dfd8314922dcfe17adb851a6ad303e8"
+    },
+    "dataList[id=72].content": {
+      "pl": "Aaaaaaaaaaaaaa! Rosynancie!!!!!!",
+      "kr_sha256": "a41c4ea8da6875b83202fa15da069088811710c86969142a1079f25c3cd2d99a",
+      "en_sha256": "823b5122399feafb82acc1f428d6785a554a24fc1f46efc9f9245d0d36be02d2"
+    },
+    "dataList[id=73].content": {
+      "pl": "Od dawna nie dawało mi spokoju jedno pytanie.",
+      "kr_sha256": "673cf12c525dc18ca153ec518be48e0ca34f43a921684e701c9f8ab36ce53767",
+      "en_sha256": "0163e74a8c9e96e76ea47db710ec1cfa66a4c0993b875bf84b587ac52f23b8fa"
+    },
+    "dataList[id=74].content": {
+      "pl": "<Don Quixote, czemu tak strasznie chuchasz i dmuchasz na te trampki?>",
+      "kr_sha256": "c727893a6286dfdcae968e64bebb025eacb6a4cebc7f2d51fda06616383cfcd0",
+      "en_sha256": "e89cec9d992032d3b4a6f85a8f7966e0d89f5af3fb1dc15548235439d4803498"
+    },
+    "dataList[id=75].content": {
+      "pl": "Hm? Trampki? Ach…",
+      "kr_sha256": "37225662ee658433cad3edfe176fff1a939c3aef830b50806dbd29b034796c3d",
+      "en_sha256": "18532b044beb08218ee3b19b1e95ce5c075c0c3c3e133809ff719154af89d797"
+    },
+    "dataList[id=76].content": {
+      "pl": "Mówisz o naszym Rosynancie?",
+      "kr_sha256": "dbc5e9c1bfefe95086cc2b72a93e7051b62f9e80a088bb78d34912274c3aab45",
+      "en_sha256": "6719d6a2fc89ae9fa418e6712564271a8dde377b3344e016a176a437550e0695"
+    },
+    "dataList[id=77].content": {
+      "pl": "<No… o nich…>",
+      "kr_sha256": "8867aad92edc6d09200f5c3cfd72cad8f7b48acffe3bc4a353a02db1fd3b2234",
+      "en_sha256": "96e279719ade353fe4533e640b610728432543e14c81f6d6ce41443cfc68e01e"
+    },
+    "dataList[id=78].content": {
+      "pl": "Ja! Z Rosynantem przeżyłam niezliczone przygody. W smutku i w radości, a i w każdej niedoli, od jakiegoś czasu nie odstępuje mnie ani na krok. Wierny druh, co mnie strzeże.",
+      "kr_sha256": "91cff9a9614c3ae8b781397b4afefd9cb9f357e3dbfc156b022556db8320d546",
+      "en_sha256": "4d6d06213f9c042ed86d079ad49d79a28d6596c375a965013ca0bcf6b3f1994f"
+    },
+    "dataList[id=79].content": {
+      "pl": "Od jakiegoś czasu…?",
+      "kr_sha256": "78dfff2472eefa8cfc0fdd5acdac8e2565786ba5b8aa9450fccb2b9b0a8f12e5",
+      "en_sha256": "36bc3f59d045631b6095ee840520f9cf467a3075caf226165c7056b249461d41"
+    },
+    "dataList[id=7].content": {
+      "pl": "Kiedy, nie rozumiejąc nagłego szeptu, przechyliłem głowę, Faust, nie spuszczając wzroku z Krwiopijcy, szepnęła jeszcze ciszej.",
+      "kr_sha256": "06508f0d96b8fb60142c58692a499322442a5190b79363275ba8d9d8b278f40e",
+      "en_sha256": "244be806f28bef5465c17b729c768e4b8946bb4a98c7cc7a55a9d28d0ca6d30d"
+    },
+    "dataList[id=80].content": {
+      "pl": "No, Mości Kierowniku, przywitajże się i ty z Rosynantem!",
+      "kr_sha256": "750b18ed756964aeaff104a4d503f795a71db733476211e55efbc800c9116c68",
+      "en_sha256": "40df936ca66274270fb658c95269f20151c60ca4eee5d1a1e56159f00606ef3e"
+    },
+    "dataList[id=81].content": {
+      "pl": "<Nie, dzięki…>",
+      "kr_sha256": "b5f6c7ad7963192ec9cec71d1b708cb4df07e6c28df415fdddf42c4841a81476",
+      "en_sha256": "e0f2354a1f8033aecc266d2d2b389aa63a068d6eb76366d2f4f69ee0437d7fe0"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ej, nie wstydźże się, śmiało!",
+      "kr_sha256": "958181aa3fe9b2b92c10ca3d7b8f9f31a064c35927d43592ba3a3588d94bca73",
+      "en_sha256": "a14a6cd0d958f4d572ccf8de3e233b49a8c3a2c9d3505f42773931822592bf0a"
+    },
+    "dataList[id=83].content": {
+      "pl": "Brudne. Pewnie śmierdzi. Mała męczy Tik-Taka smrodem.",
+      "kr_sha256": "a02afb7ccec5ce34c4cc131c116dd03d98225af4de37e35d24f7b71851d16278",
+      "en_sha256": "9cca81b769247e7ea357034f0b6d421d643399237959d064eb192e5c38cb4a25"
+    },
+    "dataList[id=84].content": {
+      "pl": "Rosynant nie śmierdzi! Choć tak wygląda, jest nad podziw czysty…! A i jam nie żadna mała, ni-",
+      "kr_sha256": "ccd406a28a92cbb190bd84cc37fb89c7acfd690135e0e9a60e91c72ce1ba2222",
+      "en_sha256": "f80edd089cfcd186088555f932028069466f6fcbfbe6b9dd0abc7ab1d7a6faf8"
+    },
+    "dataList[id=85].content": {
+      "pl": "Ewakuacja, ewakuacja.",
+      "kr_sha256": "c8b09227a2e6e800aeb575f64be859121ac54e2bd789c945ecdd7b054ed1821b",
+      "en_sha256": "dd8b4052f36331bf5a2f264dfd89ce534fcfdfa0c7c5636e4a0ea506edda21f6"
+    },
+    "dataList[id=86].content": {
+      "pl": "<Don Quixote, tylko mi nie mów, że w tych tramp… znaczy, w Rosynancie też śpisz?>",
+      "kr_sha256": "7b40085528c78135e3e4ef95c4ed6d71d30b1374d420e4682cf63b09d7fd662b",
+      "en_sha256": "da31e472ca090b4074147a1d6d1bb1ff85a7ca1dcd8f8b83578cba1adebdbf84"
+    },
+    "dataList[id=87].content": {
+      "pl": "Och, Mości Kierowniku! Jakżeś łaskaw, że i o zdrowie Rosynanta się troszczysz!",
+      "kr_sha256": "2168ed2dc4de18f1d4f26d65eecd67ab0517e9480e94d113a20ab6addadbe781",
+      "en_sha256": "81403c4021676dc03bfa38834853aaa5f4d6728d35825264399b57f39d67a5b4"
+    },
+    "dataList[id=88].content": {
+      "pl": "Nie dodałem, że pytam, bo Grzesznicy donosili, że widzieli ją, jak chodziła w piżamie i w Rosynancie.",
+      "kr_sha256": "68f0e084da4806a05ca89e3effd0776431774403d2f4924fad9ce2bf107d24d6",
+      "en_sha256": "cb2c7758714ecbb9d7e0f4f2156c952df462ed429bbb6e776793fd1ac644b541"
+    },
+    "dataList[id=89].content": {
+      "pl": "Nie jeno we śnie; jam z Rosynantem nierozłączna, cokolwiek by się działo.",
+      "kr_sha256": "6d37b16c7ea359e078901186ea377b704882976d7966efd5ec20d9a5aa770509",
+      "en_sha256": "fc17f718347f07db8be45302dd8e21b929eb52e4c0a9a5bbd9b06c48bbed29e4"
+    },
+    "dataList[id=8].content": {
+      "pl": "Po wejściu do Mephistophelesa… połączenie z “Faust” zostało przywrócone.",
+      "kr_sha256": "0ce212f51871ef0282f7be8fd3bd49c596a07e6b7751b8d14a0e2022ad75ea50",
+      "en_sha256": "4ef1bbd59203e2d244701e97e150e2ec78233ce8ee27ecd462d1e528c07215b1"
+    },
+    "dataList[id=90].content": {
+      "pl": "Nie szukamy się tylko w potrzebie, lecz jesteśmy razem w każdej chwili.",
+      "kr_sha256": "9a881bf055c5ece09ebfa70c9d19339185cee79b2ec996b4a6ee96c6aff7a71d",
+      "en_sha256": "9fc980dd675d3f7d48b6cd1018828b413de48f5abdc9cec9f575256c018d94de"
+    },
+    "dataList[id=91].content": {
+      "pl": "W każdej Tożsamości Don Quixote miała na nogach te buty zwane Rosynantem.",
+      "kr_sha256": "70e1b87a54d7c338bd388ec56369d59484a67ba6fccbcf572b309279a8a1f796",
+      "en_sha256": "63b4b6c9a50f4dc1345e62615c65cc1fa7d941a32bde4a512d2b06bfe13b7f34"
+    },
+    "dataList[id=92].content": {
+      "pl": "<A zdjęłaś kiedyś Rosynanta?>",
+      "kr_sha256": "2574f15c24447a928ace8a21b7b697bfb87d0d434a7ce057baf203ab3e4ad928",
+      "en_sha256": "d870b2c3517e7b096088ca07c0272976c06278f95c60c656aa56c9a549a03daf"
+    },
+    "dataList[id=93].content": {
+      "pl": "Zdjąć? Cóż to ma znaczyć? Odłączyć od siebie Rosynanta? Ależ dziwy prawisz, Mości Kierowniku!",
+      "kr_sha256": "1a08a40c2a5dd2d9ba47862eb7ba3693d5771f466a836f197f7a7a77ad63c3f3",
+      "en_sha256": "fccec309601b396c225d9802259330d96e57fe1779926ed66215a5b5547194c8"
+    },
+    "dataList[id=94].content": {
+      "pl": "Don Quixote patrzyła na mnie zdziwiona, jakby to, że Rosynanta nie można zdjąć, było rzeczą oczywistą.",
+      "kr_sha256": "7ded07cdd31fe5da4cac970ca70d6bf3550a4c02fd4c3a801d745f715f5e937d",
+      "en_sha256": "0c405ab8c7534b3bb00f5b7d1073faa7f141f6a14c6034d9dac7cd2ea31f7a0a"
+    },
+    "dataList[id=95].content": {
+      "pl": "Coś więcej niż ukochane buty… Postawa, która za oczywistość uważa coś, co bardzo daleko odbiega od zdrowego rozsądku…",
+      "kr_sha256": "9db02f5c8f2afcd96ec2f8c28531de09042faafbcfb79865573baad1716d043c",
+      "en_sha256": "6a354115483254ea67f72e29cac66621cbdf54cce1845151c1a83d4336399de4"
+    },
+    "dataList[id=96].content": {
+      "pl": "Czym właściwie jest Rosynant dla Don Quixote?",
+      "kr_sha256": "163ac9301d13c3d4f22c5b31f988ad9c6f63b1757f58f9f1c5151881b83a73d7",
+      "en_sha256": "efa5e3656248690d3a00fa632c30faf37bf9c1f4fb2dced3d4d9a92e83575f90"
+    },
+    "dataList[id=97].content": {
+      "pl": "Czym, u licha, jest ten cały Rosynant?",
+      "kr_sha256": "4eae388908574dca15cf84e5d0ee39e6ed2df576328c2748743825353be25719",
+      "en_sha256": "1fe825089d31a8c7fd968da015c3943fa802e33421222614e7ce0a66712b4f2b"
+    },
+    "dataList[id=98].content": {
+      "pl": "<Uuuch…!>",
+      "kr_sha256": "64bb8ef6e02d07a1291daa03251865c1bfa7285587a8da526c978901377a8fb5",
+      "en_sha256": "585057220e647271723eb7c7fe8a899d9246047afda8e73807ddcbef648d69cf"
+    },
+    "dataList[id=99].content": {
+      "pl": "Potężne ciśnienie rozeszło się na wszystkie strony.",
+      "kr_sha256": "6e4a0e92cbf6a48e21a00f0144233692187471f8e55c39a5dfd194104e7ec37a",
+      "en_sha256": "ace861bfe9b48bcecca2b3fc12e881edb111861a7c430798513f9c2e00f92fa3"
+    },
+    "dataList[id=9].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    }
+  }
+}

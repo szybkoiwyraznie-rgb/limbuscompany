@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=AccumulatedPast].desc": {
-      "pl": "Wyświetla łączną liczbę tur na Lustrzanej Kolei Załamania.\nNa koniec tury rośnie o 1.\nPrzy zniszczeniu części Tułowia zużywana jest całkowicie.",
+      "pl": "Wyświetla łączną liczbę tur na Lustrzanej Kolei Refrakcyjnej.\nNa koniec tury rośnie o 1.\nPrzy zniszczeniu części Tułowia zużywana jest całkowicie.",
       "kr_sha256": "c22a9561f29f2fcaaef896606e8a2369b48c34cf2f258d9a63c778c86e692b9a",
       "en_sha256": "ea437e15a6b57a9671571121725eb9c7934a2207b802aef594486d1a127e9417",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=PassedPortal_Blue].name": {
-      "pl": "Wymiar Emitujący Prąd",
+      "pl": "Wymiar Tryskający Prądem",
       "kr_sha256": "d957bbc61afb934fefdccc5637f41d1325a5b7010df3290d57d233d4b2b41179",
       "en_sha256": "45e46b78cce868787fbba7d8ad8edd7679015d480e873179440fb662c92e22c6",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=PassedPortal_Yellow].name": {
-      "pl": "Nieustannie Wstrząsany Wymiar",
+      "pl": "Nieustannie Drżący Wymiar",
       "kr_sha256": "b9c6009a94cba6f5c796ad746a9c739bb1aae127bd43bb1e2d4134707ba5306e",
       "en_sha256": "063249787f1fdd799b3f7a54e6e21d6ad77bb0721dbf46bdcab5a5d4830acd92",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeRental_Re].name": {
-      "pl": "Pożyczony Czas",
+      "pl": "Pożyczony czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
       "en_sha256": "a47c6ba0532a3c1f10432e94dbb8cd9629abbc74bd057b4af48be665af617038",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=WaveFoxUmbrella].desc": {
-      "pl": "Wszystkie części zyskują Ochronę równą {0}\nPrzy użyciu Umiejętności 'Oczekiwanie' przywołuje Stary Parasol w liczbie {0}\nPrzy zniszczeniu parasola zużywa 1",
+      "pl": "Wszystkie części zyskują Ochronę równą {0}\nPrzy użyciu Umiejętności 'Czekanie' przywołuje Stary Parasol w liczbie {0}\nPrzy zniszczeniu parasola zużywa 1",
       "kr_sha256": "95eeab9e07e248c8ffc0eff1187ec3aa052d59317c6f5a7104f0dcc705351493",
       "en_sha256": "4d32b988e758535242df4ef3059ac0db22d14a7f9a8d406e21aef3db950023e9",
       "origin": "ai"

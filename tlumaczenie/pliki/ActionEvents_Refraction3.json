@@ -1,94 +1,79 @@
 {
   "entries": {
     "dataList[id=858501].desc": {
-      "pl": "Czujesz jedynie przenikliwe, intensywne spojrzenie, jakby coś pytało.",
+      "pl": "Czuję tylko przenikliwe spojrzenie, jakby o coś pytało.",
       "kr_sha256": "c9fbd4cc0c793d159d80f877b420033e4fe797cfd8520c05a4ef179bacc41f99",
-      "en_sha256": "6d7227850021520c916874d38cc1a06f03c2e041ae401a0a3cba4a438df68557",
-      "origin": "ai"
+      "en_sha256": "6d7227850021520c916874d38cc1a06f03c2e041ae401a0a3cba4a438df68557"
     },
     "dataList[id=858501].options[#0].message": {
-      "pl": "To ostre spojrzenie ścina wszystko.",
+      "pl": "To spojrzenie jest ostre i tnie wszystko.",
       "kr_sha256": "afba0851c66565625f71a1e9d9aab4fbe3077a313f43503d65204af3d3b1124d",
-      "en_sha256": "76b9401b167ad67d059ac83e9d3b321caff7755273f89922b710a41a392f0fbc",
-      "origin": "ai"
+      "en_sha256": "76b9401b167ad67d059ac83e9d3b321caff7755273f89922b710a41a392f0fbc"
     },
     "dataList[id=858501].options[#0].result[#0]": {
-      "pl": "To ostre spojrzenie ścina także siebie.",
+      "pl": "Ostre spojrzenie tnie także samo siebie.",
       "kr_sha256": "ff2e60d3234a51823dd83865759eaa99d401021d55c9a900db188a7598703330",
-      "en_sha256": "dad823137eedfb8d213f91a9115b11f7ca153995fd37972cd68a0b40c3f48745",
-      "origin": "ai"
+      "en_sha256": "dad823137eedfb8d213f91a9115b11f7ca153995fd37972cd68a0b40c3f48745"
     },
     "dataList[id=858501].options[#1].message": {
-      "pl": "To ostre spojrzenie przebija wszystko",
+      "pl": "To spojrzenie jest ostre i przeszywa wszystko",
       "kr_sha256": "fef5e47d3bbf776dbb7d0ae3f8f56c2dba94d867c3d6c97e4808f909d4fbad58",
-      "en_sha256": "50e78fa77acd78bc939a93d0fa6746fb3b1bc0cc7e24d25cd6997b2e469d8a68",
-      "origin": "ai"
+      "en_sha256": "50e78fa77acd78bc939a93d0fa6746fb3b1bc0cc7e24d25cd6997b2e469d8a68"
     },
     "dataList[id=858501].options[#1].result[#0]": {
-      "pl": "To przebijające spojrzenie przebija także siebie.",
+      "pl": "Przeszywające spojrzenie przeszywa także samo siebie.",
       "kr_sha256": "84f45dbc7ca4d6f58b595e9322da34fd8bbc34984e0d415856d6c509656ad379",
-      "en_sha256": "89068cec48a76944cf1840aeac32ef57a696f7618f3adbd28eea807fb5978460",
-      "origin": "ai"
+      "en_sha256": "89068cec48a76944cf1840aeac32ef57a696f7618f3adbd28eea807fb5978460"
     },
     "dataList[id=858501].options[#2].message": {
-      "pl": "To ostre spojrzenie miażdży wszystko.",
+      "pl": "To spojrzenie jest ostre i miażdży wszystko.",
       "kr_sha256": "3e8e0fec515c5e9ac06f89550045eb2b55b95344ede0c80a864be7e0f2fef3b1",
-      "en_sha256": "ffc16af6fd8466025b33ea3a495800b268ecfaf7a6f52ce60dd4fda3ba05c022",
-      "origin": "ai"
+      "en_sha256": "ffc16af6fd8466025b33ea3a495800b268ecfaf7a6f52ce60dd4fda3ba05c022"
     },
     "dataList[id=858501].options[#2].result[#0]": {
-      "pl": "To miażdżące spojrzenie miażdży także siebie.",
+      "pl": "Miażdżące spojrzenie miażdży także samo siebie.",
       "kr_sha256": "20a08f4fbc5753c87e0bd25e3b2a00b2c4e0bdcf66057d727416e100b70a1081",
-      "en_sha256": "72c4a9162f8df21b12f39cc0ab9dead00cb3dad1e07d56772c8686d541a2d722",
-      "origin": "ai"
+      "en_sha256": "72c4a9162f8df21b12f39cc0ab9dead00cb3dad1e07d56772c8686d541a2d722"
     },
     "dataList[id=858502].desc": {
-      "pl": "Intensywne spojrzenie niepostrzeżenie stało się spojrzeniem innych doznań.",
+      "pl": "Przenikliwe spojrzenie niepostrzeżenie zmieniło się w spojrzenie budzące inne odczucie.",
       "kr_sha256": "db8ff9a6993dae1740785b26b8582721199d16901b18db2f08d2bd488bf012eb",
-      "en_sha256": "f19c4019c7c1db8cfd6b155ce0857ab0ded8330a06dfe62420b515e239d6dd9d",
-      "origin": "ai"
+      "en_sha256": "f19c4019c7c1db8cfd6b155ce0857ab0ded8330a06dfe62420b515e239d6dd9d"
     },
     "dataList[id=858502].options[#0].message": {
-      "pl": "Doznanie spojrzenia, które pali wszystko.",
+      "pl": "To było odczucie spojrzenia, które spala wszystko.",
       "kr_sha256": "b90475fd34569bb67db9ada0232632b9ff06eab081c8b9dc9a5ff91038bc6ce9",
-      "en_sha256": "ed643a66f94fca6a4e0b6a757ad64f58e178cf26940dee01ba3b52162afbab74",
-      "origin": "ai"
+      "en_sha256": "ed643a66f94fca6a4e0b6a757ad64f58e178cf26940dee01ba3b52162afbab74"
     },
     "dataList[id=858502].options[#1].message": {
-      "pl": "Doznanie spojrzenia, które rani wszystko.",
+      "pl": "To było odczucie spojrzenia, które rani wszystko.",
       "kr_sha256": "44551d49466163b4418e3c94f3eed8a944bdd31ebc212bdbe17ecaa5e15fedfd",
-      "en_sha256": "6a71b8d03c9f11bf61ded5401c0b9c03720dd9c185c47411a7c41826bb21a82a",
-      "origin": "ai"
+      "en_sha256": "6a71b8d03c9f11bf61ded5401c0b9c03720dd9c185c47411a7c41826bb21a82a"
     },
     "dataList[id=858502].options[#2].message": {
-      "pl": "Doznanie spojrzenia, które przygląda się wszystkiemu.",
+      "pl": "To było odczucie spojrzenia, które wszystko obserwuje.",
       "kr_sha256": "4f195b8b8e9c7b40b491e76ff233ba53a5cdf1977a896e577e934cf84426f2f0",
-      "en_sha256": "d1b50c8f333b6959e3ca2026ef6db014d54759d2ba0953aaaabd6136f343e3d1",
-      "origin": "ai"
+      "en_sha256": "d1b50c8f333b6959e3ca2026ef6db014d54759d2ba0953aaaabd6136f343e3d1"
     },
     "dataList[id=858502].options[#3].message": {
-      "pl": "Doznanie spojrzenia, które pożera wszystko.",
+      "pl": "To było odczucie spojrzenia, które pożera wszystko.",
       "kr_sha256": "8090dfd43a0f928c78452889d235423b0615461f76bd35f7ee469f5fb966d018",
-      "en_sha256": "7697c78fc81380887a0f1e9e3f5bfbdf2a39befbb66122e8f2bdcf324d945521",
-      "origin": "ai"
+      "en_sha256": "7697c78fc81380887a0f1e9e3f5bfbdf2a39befbb66122e8f2bdcf324d945521"
     },
     "dataList[id=858502].options[#4].message": {
-      "pl": "Doznanie spojrzenia, które zalewa wszystko mrokiem.",
+      "pl": "To było odczucie spojrzenia, które wszystko pogrąża w marazmie.",
       "kr_sha256": "0ef272f88732260849876ee846d3900b2976ebc4e1dc57a5ad9e0623f047587f",
-      "en_sha256": "26696f2d90e5dcc24b735a3b710cad0d025c9f437d3944e136df2f9ded5d36e4",
-      "origin": "ai"
+      "en_sha256": "26696f2d90e5dcc24b735a3b710cad0d025c9f437d3944e136df2f9ded5d36e4"
     },
     "dataList[id=858502].options[#5].message": {
-      "pl": "Doznanie spojrzenia pełnego pogardy dla wszystkiego.",
+      "pl": "To było odczucie spojrzenia, które wszystkim gardzi.",
       "kr_sha256": "8d4c951ea2b4288bf6cadeb318a690e5c078644da01d10c5aeaa04145fb72f5a",
-      "en_sha256": "3990bafa6e344e9f4bc59880b2c09413300194348ba05984a3ec9ec2c29a691d",
-      "origin": "ai"
+      "en_sha256": "3990bafa6e344e9f4bc59880b2c09413300194348ba05984a3ec9ec2c29a691d"
     },
     "dataList[id=858502].options[#6].message": {
-      "pl": "Doznanie spojrzenia pełnego zazdrości dla wszystkiego.",
+      "pl": "To było odczucie spojrzenia, które wszystkiego zazdrości.",
       "kr_sha256": "f93fdfb8694de7f0604bdf41ca5ccb4762617d22fba62ceac55a4703077dfe6b",
-      "en_sha256": "09248bcb3812edcc9e515385aba7bb9506a8a5e39f70745a74159094e0906416",
-      "origin": "ai"
+      "en_sha256": "09248bcb3812edcc9e515385aba7bb9506a8a5e39f70745a74159094e0906416"
     }
   }
 }

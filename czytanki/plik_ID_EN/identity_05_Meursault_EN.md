@@ -7,7 +7,9 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -16,43 +18,45 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               |           Sezon | Grzech wyróżniony | Słowa kluczowe  |
-| -------: | -------------------------------------- | --------------: | ----------------- | --------------- |
-|        0 | LCB Sinner                             |               0 | Sloth             | Tremor          |
-|       00 | Liu Assoc. South Section 6             |               0 | Lust              | Burn            |
-|      000 | W Corp. L2 Cleanup Agent               |               0 | Envy              | Charge, Rupture |
-|      000 | N Corp. Großhammer                     |               1 | Wrath             | Bleed           |
-|       00 | Rosespanner Workshop Fixer             |               2 | Gloom             | Tremor, Charge  |
-|      000 | R Corp. 4th Pack Rhino                 |               0 | Envy              | Charge, Bleed   |
-|       00 | The Middle Little Brother              |               3 | Envy              | Bleed           |
-|      000 | Blade Lineage Mentor                   |               3 | Pride             | Poise           |
-|       00 | Dead Rabbits Boss                      |               4 | Glut.             | Rupture         |
-|      000 | Dieci Assoc. South Section 4 Director  |               0 | Glut.             | Sinking         |
-|      000 | Cinq Assoc. West Section 3             |               5 | Pride             | Rupture, Poise  |
-|      000 | The Thumb East Capo IIII               |               6 | Sloth             | Burn, Tremor    |
-|      000 | The Prince of La Manchaland            |               6 | Wrath             | Bleed, Rupture  |
-|      000 | Lobotomy E.G.O:: Hornet 【Alteration】 | wydarzenie 9108 | Lust              | Burn, Bleed     |
-|      000 | The Ring Fauvist Student               |               7 | Gloom             | Bleed, Sinking  |
+| Rzadkość | Identity                               | Sezon                                      | Grzech wyróżniony | Tagi                                              | Słowa kluczowe  |
+| -------: | -------------------------------------- | ------------------------------------------ | ----------------- | ------------------------------------------------- | --------------- |
+|        0 | LCB Sinner                             | Standard                                   | Sloth             | Limbus Company, LCB                               | Tremor          |
+|       00 | Liu Assoc. South Section 6             | Standard                                   | Lust              | Fixer, Liu Association                            | Burn            |
+|      000 | W Corp. L2 Cleanup Agent               | Standard                                   | Envy              | W Corp.                                           | Charge, Rupture |
+|      000 | N Corp. Großhammer                     | Season 1: Orientation                      | Wrath             | N Corp., N Corp. Fanatic                          | Bleed           |
+|       00 | Rosespanner Workshop Fixer             | Season 2: Reminiscence                     | Gloom             | Fixer, Rosespanner Workshop                       | Tremor, Charge  |
+|      000 | R Corp. 4th Pack Rhino                 | Standard                                   | Envy              | R Corp.                                           | Charge, Bleed   |
+|       00 | The Middle Little Brother              | Season 3: Bon Voyage                       | Envy              | The Fingers, The Middle                           | Bleed           |
+|      000 | Blade Lineage Mentor                   | Season 3: Bon Voyage [Yield My Flesh to    | Pride             | Syndicate, Blade Lineage                          | Poise           |
+|          |                                        |   Claim Their Bones]                       |                   |                                                   |                 |
+|       00 | Dead Rabbits Boss                      | Season 4: Clear All Cathy                  | Glut.             | Syndicate, The Dead Rabbits                       | Rupture         |
+|      000 | Dieci Assoc. South Section 4 Director  | Standard                                   | Glut.             | Fixer, Dieci Association                          | Sinking         |
+|      000 | Cinq Assoc. West Section 3             | Season 5: Oblivion                         | Pride             | Fixer, Cinq Association                           | Rupture, Poise  |
+|      000 | The Thumb East Capo IIII               | Season 6: Zàng Huā Yín                     | Sloth             | The Fingers, Capo IIII, The Thumb                 | Burn, Tremor    |
+|      000 | The Prince of La Manchaland            | Season 6: Zàng Huā Yín [Murder on the WARP | Wrath             | Bloodfiend, Third Kindred, La Manchaland          | Bleed, Rupture  |
+|          |                                        |   Express BokGak]                          |                   |                                                   |                 |
+|      000 | Lobotomy E.G.O:: Hornet 【Alteration】 | Walpurgisnacht - VIII                      | Lust              | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.  | Burn, Bleed     |
+|      000 | The Ring Fauvist Student               | Season 7: Kumo no ito · oti on akA         | Gloom             | The Fingers, Student, The Ring, School of Fauvism | Bleed, Sinking  |
+|          |                                        |   [Twining Threads]                        |                   |                                                   |                 |
 
 ## Profile
 
 ### 0 LCB Sinner — Meursault
+Standard
 
-> Meursault’s 1st Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 90 (+3,1 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                                  |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | Standard                                                  |
+| HP                        | 90 (+3,1 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
+| Grzech wyróżniony         | Sloth                                                     |
+| Tagi                      | Limbus Company, LCB                                       |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Un, Deux
 
@@ -141,22 +145,21 @@ At less than 50% HP, gain 1 Protection at the start of the combat phase.
 - **Defeat Wail:** I implore you to revise the strategy.
 
 ### 00 Liu Assoc. South Section 6 — Meursault
+Standard
 
-> Meursault’s 2nd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Liu                                                        |
-| Słowa kluczowe            | Burn                                                       |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Standard                                                  |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | Fixer, Liu Association                                    |
+| Słowa kluczowe            | Burn                                                      |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Assault
 
@@ -256,22 +259,21 @@ When attacked, inflict 1 Burn on a random enemy.
 - **Defeat Wail:** It’s alright. I’ve grasped the problem.
 
 ### 000 W Corp. L2 Cleanup Agent — Meursault
+Standard
 
-> Meursault’s 3rd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 79 (+2,73 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | W_Corp                                                     |
-| Słowa kluczowe            | Charge, Rupture                                            |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 79 (+2,73 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Tagi                      | W Corp.                                                   |
+| Słowa kluczowe            | Charge, Rupture                                           |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Rip
 
@@ -386,22 +388,21 @@ After losing a clash, gain +1 Charge Count. (Up 6 times, counted independently o
 - **Defeat Wail:** It’s a necessary step for familiarization.
 
 ### 000 N Corp. Großhammer — Meursault
+Season 1: Orientation
 
-> Meursault’s 4th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 1                                                          |
-| HP                        | 99 (+3,41 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                      |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230309                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 1: Orientation                                     |
+| HP                        | 99 (+3,41 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Wrath                                                     |
+| Tagi                      | N Corp., N Corp. Fanatic                                  |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230309                                                  |
 
 #### Umiejętność 1 (×3): Drive
 
@@ -504,22 +505,21 @@ If the ally is an 'N Corp. Fanatic', also apply 1 Fanatic.
 - **Defeat Wail:** It is all… the fault of my weakness…
 
 ### 00 Rosespanner Workshop Fixer — Meursault
+Season 2: Reminiscence
 
-> Meursault’s 5th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 2                                                          |
-| HP                        | 76 (+2,7 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Trouble_Shooter                                            |
-| Słowa kluczowe            | Tremor, Charge                                             |
-| Data aktualizacji         | 20230601                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 2: Reminiscence                                    |
+| HP                        | 76 (+2,7 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | Fixer, Rosespanner Workshop                               |
+| Słowa kluczowe            | Tremor, Charge                                            |
+| Data aktualizacji         | 20230601                                                  |
 
 #### Umiejętność 1 (×3): Saddled Tasks
 
@@ -629,22 +629,21 @@ When recovering from Stagger, heal 5% of Max HP.
 - **Defeat Wail:** Things… have gotten complicated.
 
 ### 000 R Corp. 4th Pack Rhino — Meursault
+Standard
 
-> Meursault’s 6th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 95 (+3 za poziom)                                          |
-| Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 40%                                                        |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | R_Corp                                                     |
-| Słowa kluczowe            | Charge, Bleed                                              |
-| Data aktualizacji         | 20230713                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 95 (+3 za poziom)                                         |
+| Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 40%                                                       |
+| Grzech wyróżniony         | Envy                                                      |
+| Tagi                      | R Corp.                                                   |
+| Słowa kluczowe            | Charge, Bleed                                             |
+| Data aktualizacji         | 20230713                                                  |
 
 #### Umiejętność 1 (×3): Weighty Bash
 
@@ -768,22 +767,21 @@ At the end of the turn, 1 ally that has the highest Charge Count gains Max Speed
 - **Defeat Wail:** I lacked... combat experience... I will be sent back to the Hatchery, then...
 
 ### 00 The Middle Little Brother — Meursault
+Season 3: Bon Voyage
 
-> Meursault’s 7th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 3                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Middle_Finger                                              |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20231123                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 3: Bon Voyage                                      |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Tagi                      | The Fingers, The Middle                                   |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20231123                                                  |
 
 #### Umiejętność 1 (×3): We Remember
 
@@ -901,20 +899,19 @@ The 1 ally with the least SP heals 10 SP at Turn End if there is another ally fr
 - **Defeat Wail:** It is all right. Their crimes are now written in the Book of Vengeance... The Middle remembers. The family will now come to claim their vengeance.
 
 ### 000 Blade Lineage Mentor — Meursault
-
-> Meursault’s 8th Identity
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
 | Parametr                  | Wartość bazowa                                             |
 | ------------------------- | ---------------------------------------------------------- |
 | Rzadkość                  | 000                                                        |
-| Sezon                     | 3                                                          |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] |
 | HP                        | 82 (+2,73 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
 | Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 80% / 20%                                                  |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)  |
+| Progi Przełamania (HP)    | 80% / 20%                                                  |
 | Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Blade_Lineage                                              |
+| Tagi                      | Syndicate, Blade Lineage                                   |
 | Słowa kluczowe            | Poise                                                      |
 | Data aktualizacji         | 20240222                                                   |
 
@@ -1136,22 +1133,21 @@ Combat Start: 1 ally that has the most [Poise] deals +15% damage on Critical Hit
 - **Defeat Wail:** I must have made a losing move. Thus I yield my flesh to another scar.
 
 ### 00 Dead Rabbits Boss — Meursault
+Season 4: Clear All Cathy
 
-> Meursault’s 9th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 4                                                          |
-| HP                        | 76 (+2,6 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Dead_Rabbits                                               |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20240328                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | Season 4: Clear All Cathy                                 |
+| HP                        | 76 (+2,6 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Syndicate, The Dead Rabbits                               |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20240328                                                  |
 
 #### Umiejętność 1 (×3): Bat Strike
 
@@ -1268,22 +1264,21 @@ When 1 ally with the fastest Speed hits an enemy that has 3+ [Rupture], inflict 
 - **Defeat Wail:** Sometimes we end up losing time. ... This is fine. As long as there is some time remaining in our watch... we will be all right.
 
 ### 000 Dieci Assoc. South Section 4 Director — Meursault
+Standard
 
-> Meursault’s 10th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Dieci                                                      |
-| Słowa kluczowe            | Sinking                                                    |
-| Data aktualizacji         | 20240711                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Standard                                                  |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Tagi                      | Fixer, Dieci Association                                  |
+| Słowa kluczowe            | Sinking                                                   |
+| Data aktualizacji         | 20240711                                                  |
 
 #### Umiejętność 1 (×3): Studious Dedication
 
@@ -1404,22 +1399,21 @@ If the unit has [Insight], multiply the above Shield value by 1.5
 - **Defeat Wail:** We will gain new knowledge as a consequence of this defeat. Hone it to forge our next victory.
 
 ### 000 Cinq Assoc. West Section 3 — Meursault
+Season 5: Oblivion
 
-> Meursault’s 11th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Cinq                                                       |
-| Słowa kluczowe            | Rupture, Poise                                             |
-| Data aktualizacji         | 20241010                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 5: Oblivion                                        |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Pride                                                     |
+| Tagi                      | Fixer, Cinq Association                                   |
+| Słowa kluczowe            | Rupture, Poise                                            |
+| Data aktualizacji         | 20241010                                                  |
 
 #### Umiejętność 1 (×3): Allez
 
@@ -1576,22 +1570,21 @@ The fastest ally, on Clash Win, gains 1 [Haste] next turn (2 times per turn)
 - **Defeat Wail:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
 
 ### 000 The Thumb East Capo IIII — Meursault
+Season 6: Zàng Huā Yín
 
-> Meursault’s 12th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65%                                                        |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Thumb_Finger                                               |
-| Słowa kluczowe            | Burn, Tremor                                               |
-| Data aktualizacji         | 20250619                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 65%                                                       |
+| Grzech wyróżniony         | Sloth                                                     |
+| Tagi                      | The Fingers, Capo IIII, The Thumb                         |
+| Słowa kluczowe            | Burn, Tremor                                              |
+| Data aktualizacji         | 20250619                                                  |
 
 #### Umiejętność 1 (×3): Double Slash - Blast [爆]
 
@@ -1855,20 +1848,19 @@ When 1 ally with the fastest Speed uses a Skill that spends [Ammo], if their Spe
 - **Defeat Wail:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 The Prince of La Manchaland — Meursault
-
-> Meursault’s 13th Identity
+Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]
 
 | Parametr                  | Wartość bazowa                                             |
 | ------------------------- | ---------------------------------------------------------- |
 | Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
+| Sezon                     | Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak] |
 | HP                        | 88 (+3,05 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                      |
 | Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65%                                                        |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)  |
+| Progi Przełamania (HP)    | 65%                                                        |
 | Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | La_Mancha_Land                                             |
+| Tagi                      | Bloodfiend, Third Kindred, La Manchaland                   |
 | Słowa kluczowe            | Bleed, Rupture                                             |
 | Data aktualizacji         | 20251030                                                   |
 
@@ -2144,22 +2136,21 @@ For the turn, multiply the amount of [Bloodfeast] generated by 1.5 (2 times per 
 - **Defeat Wail:** ... Was that not enough blood...?! Nngh... Return to the shadows... we need only begin anew. It's... all the same, anyway.
 
 ### 000 Lobotomy E.G.O:: Hornet 【Alteration】 — Meursault
+Walpurgisnacht - VIII
 
-> Meursault's 14th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9108                                            |
-| HP                        | 72 (+2,52 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | L_Corp                                                     |
-| Słowa kluczowe            | Burn, Bleed                                                |
-| Data aktualizacji         | 20260305                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Walpurgisnacht - VIII                                     |
+| HP                        | 72 (+2,52 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
+| Słowa kluczowe            | Burn, Bleed                                               |
+| Data aktualizacji         | 20260305                                                  |
 
 #### Umiejętność 1 (×3): Warning Shot
 
@@ -2399,22 +2390,21 @@ Apply the following effects for this turn (2 times per Encounter)
 - **Defeat Wail:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 The Ring Fauvist Student — Meursault
+Season 7: Kumo no ito · oti on akA [Twining Threads]
 
-> Meursault’s 15th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 69 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                           |
-| Słowa kluczowe            | Bleed, Sinking                                             |
-| Data aktualizacji         | 20260416                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads]      |
+| HP                        | 69 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 40%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Tagi                      | The Fingers, Student, The Ring, School of Fauvism         |
+| Słowa kluczowe            | Bleed, Sinking                                            |
+| Data aktualizacji         | 20260416                                                  |
 
 #### Umiejętność 1 (×3): Rough Portrayal
 

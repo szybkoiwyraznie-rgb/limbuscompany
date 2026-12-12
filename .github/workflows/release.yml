@@ -1,0 +1,128 @@
+name: Wydanie (GitHub Releases)
+
+# Każde scalenie do main (push) i ręczne uruchomienie (workflow_dispatch) publikuje
+# nowe wydanie: paczka językowa + Czytanki + pokrycie + sumy SHA-256 (D-17, E-124).
+# Pull request do main tylko buduje (kontrola, że wydanie się zbuduje) — bez publikacji.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    name: Zbuduj wydanie
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      version: ${{ steps.build.outputs.version }}
+      lang_zip: ${{ steps.build.outputs.lang_zip }}
+    steps:
+      - name: Pobierz repozytorium (pełna historia — lista zmian)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Przygotuj Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Testy i magazyn (D-13)
+        run: |
+          python tools/check_repository.py
+          python tools/run_tests.py
+          python tools/rebuild_store.py --check --quiet
+      - name: Zbuduj paczkę, Czytanki, pokrycie i notatki
+        id: build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          VERSION="${GITHUB_RUN_NUMBER}-${GITHUB_SHA:0:8}"
+          PREV="$(gh api "repos/${GITHUB_REPOSITORY}/releases/latest" --jq .target_commitish 2>/dev/null || true)"
+          ARGS=()
+          if [ -n "$PREV" ] && git cat-file -e "${PREV}^{commit}" 2>/dev/null; then
+            ARGS+=(--poprzedni "$PREV")
+            echo "Poprzednie wydanie: $PREV"
+          else
+            echo "Brak poprzedniego wydania — pierwsze wydanie."
+          fi
+          python tools/build_release.py --version "$VERSION" --out release \
+            --commit "$GITHUB_SHA" --sprawdz-czytanki "${ARGS[@]}"
+          (cd release && sha256sum --check SHA256SUMS.txt)
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "lang_zip=$(cd release && ls LCB_PL_Polski_*.zip)" >> "$GITHUB_OUTPUT"
+          cat release/RELEASE_NOTES.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Zapisz artefakt
+        uses: actions/upload-artifact@v4
+        with:
+          name: limbus-pl-${{ steps.build.outputs.version }}
+          path: release/
+          if-no-files-found: error
+          retention-days: 30
+
+  publish:
+    name: Opublikuj wydanie
+    needs: build
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: release-publish
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      VERSION: ${{ needs.build.outputs.version }}
+    steps:
+      # Kolejność ma znaczenie: checkout PRZED pobraniem artefaktu (checkout czyści
+      # katalog roboczy i usunąłby pobrane pliki — lekcja z mtgcrawler, przebieg 448).
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Pobierz artefakt
+        uses: actions/download-artifact@v4
+        with:
+          name: limbus-pl-${{ needs.build.outputs.version }}
+          path: release
+      - name: Sprawdź pliki
+        run: |
+          set -euo pipefail
+          test -f release/RELEASE_NOTES.md
+          test -f release/PL_COVERAGE.json
+          test -f "release/${{ needs.build.outputs.lang_zip }}"
+          test -f "release/LCB_Czytanki_PL_${VERSION}.zip"
+          (cd release && sha256sum --check SHA256SUMS.txt)
+      - name: Utwórz wydanie
+        run: |
+          set -euo pipefail
+          TAG="pl-build-${VERSION}"
+          # ponowne uruchomienie tego samego przebiegu: wydanie już istnieje → tylko podmiana plików
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --draft --target "$GITHUB_SHA" \
+              --title "Limbus Company — polskie tłumaczenie (wydanie robocze ${VERSION})" \
+              --notes-file release/RELEASE_NOTES.md
+          fi
+          gh release upload "$TAG" --clobber \
+            "release/${{ needs.build.outputs.lang_zip }}" \
+            "release/LCB_Czytanki_PL_${VERSION}.zip" \
+            release/PL_COVERAGE.json release/SHA256SUMS.txt
+          # „Latest” tylko wtedy, gdy main nadal wskazuje ten commit (starszy przebieg
+          # zakończony po nowszym nie może przejąć oznaczenia najnowszego wydania).
+          LATEST=false
+          if [ "$(gh api "repos/${GH_REPO}/commits/main" --jq .sha)" = "$GITHUB_SHA" ]; then
+            LATEST=true
+          fi
+          gh release edit "$TAG" --draft=false --latest="$LATEST"
+          echo "Opublikowano $TAG (latest=$LATEST)" >> "$GITHUB_STEP_SUMMARY"

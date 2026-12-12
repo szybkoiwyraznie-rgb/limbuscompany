@@ -184,7 +184,7 @@ I tak trudno go oddać słowami.
 **Sinclair:** …D-dziękuję…
 Sinclair z bolesnym jękiem podniósł się, ukłonił mi się nisko i chwiejnie wrócił na miejsce.
 
-### Etap 1-2 · Pora tańca
+### Etap 1-2 · Dance Time
 
 *Miejsce: Gdzieś w Zaułkach Dystryktu 4*
 
@@ -213,7 +213,7 @@ Zajedziemy na stację benzynową?
 Jakoś trudno mi sobie wyobrazić Vergiliusa z pistoletem dystrybutora w ręku.
 **Vergilius:** Żeby pojazd jechał, potrzebne jest paliwo.
 **Vergilius:** Charon, pomrugaj światłami. Jak reflektorami na scenie.
-**Charon:** Mhm. Pora tańca.
+**Charon:** Mhm. Dance time.
 **Ishmael:** Zaraz, z włączonymi światłami to my się wręcz prosimy o napad.
 **Meursault:** Taki jest zamiar.
 **Ishmael:** …Słucham?

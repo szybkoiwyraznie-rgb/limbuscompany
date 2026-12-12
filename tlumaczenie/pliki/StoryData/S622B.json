@@ -1,0 +1,149 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Schody, które miały się skończyć po paru krokach, ciągnęły się w dół bez końca.",
+      "kr_sha256": "77ae9a7619256bd3ced3e9e26b05de811e4e657427527ababba30aaaef94f925",
+      "en_sha256": "e47d20f5f303b7fd031bee143bec7dea102bd76b729daf69de4d089c7a467204"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ale chyba powoli… bardzo powoli idę do przodu.",
+      "kr_sha256": "6514adc50843cf97503aec3500a4205f4564a6bbb225280ddcf01f615d9f6575",
+      "en_sha256": "8dc25d6ffe899f789d8189b8b08862617c7f97d9fa885df28f41c823c302bdf6"
+    },
+    "dataList[id=11].content": {
+      "pl": "<…Tak. Też to widzę.>",
+      "kr_sha256": "eb9621ac4eb42fee5e3e973e20d0c8ccdcb4ef1c941b307559d3a4cd0b090a46",
+      "en_sha256": "33bb2fcd762f29ffb6d8e38b627cb5f5848c90542b13a3ac84a14c5952f9aa8a"
+    },
+    "dataList[id=12].content": {
+      "pl": "…To dobrze. Bałem się, że tylko mnie się tak wydaje.",
+      "kr_sha256": "69231a99a0fcd15aadab4d4b1bf5d15b0234077ecbbd2b4d9d4cb115a07d0c52",
+      "en_sha256": "b048ce727dcbc9bb92b3af067cad8d0905e64f148a143a11e0fd8379484c301a"
+    },
+    "dataList[id=13].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=14].content": {
+      "pl": "Skądś znajome wrażenie drażni mi wprost mózg.",
+      "kr_sha256": "63956a131abe76b6b598754a5c3f564555135be7a577dfee81fb8b9b94b58a85",
+      "en_sha256": "5456c1b774154b7d60fd4011598b2292fcf38155a9ea0197ddd6517533b0379b"
+    },
+    "dataList[id=15].content": {
+      "pl": "Zaraz potem słyszę dźwięk, który na pewno już kiedyś słyszałem.",
+      "kr_sha256": "11f83f8a1b248c2e37f53177f2425c67b3bf6638f887dadf4120748fec5fde9a",
+      "en_sha256": "8c8c8b8bc252063b00e6d8758f44fedeb92cf87be0a6e9fdb766e6454b13ee3a"
+    },
+    "dataList[id=16].content": {
+      "pl": "Coś się zbliża, szurając nieprzyjemnie po podłodze…",
+      "kr_sha256": "7953987bbf92581b3b2aa4e23e4a4301685d05cc76f40b6220069ff5925371b9",
+      "en_sha256": "97b7c796125de3c7ae7d00706365a7eae3e13658a0d4c4e4cdd78ada8fade03f"
+    },
+    "dataList[id=17].content": {
+      "pl": "Nie, pełznąc…",
+      "kr_sha256": "2dbf1c0485c9d3942a6eaa31128194c79dc0951d30f746482b769183e5eee4e7",
+      "en_sha256": "2e4a2cab7e455ec13da4fb7a2bf403ed87d56383ead8129452d228b4c9a499c6"
+    },
+    "dataList[id=18].content": {
+      "pl": "Chyba coś tu pełznie… Tylko nie mów, że Anomalia? W takim miejscu?",
+      "kr_sha256": "76e9051b4e93b73a59b724c51576b21f4ae3f24a18885fed4798fbac08e5cc80",
+      "en_sha256": "c0a432b8e3a1227f2ee60e1dc9cf1432300e959d9c0d56e917acbfb3aed9252b"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Nie… to pewnie…>",
+      "kr_sha256": "ce2b2495ab511dc208d8f4df369da94e8f7832bbc6d98153e17729968b11c6fe",
+      "en_sha256": "89bf63848132cfdfd7450211fff7b9f0c77116bc87dd8d620b6845676284160c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Te schody nie mają końca…",
+      "kr_sha256": "bc65d3c9c3ddc7cb3e21ebb3e90f25e8ead63ad491e8d9d7dd60dd3cf5cae7a2",
+      "en_sha256": "40a6af78c7b147c17fbe7db6e98a41afe7c1870ca4e0583604b62a5593a0179b"
+    },
+    "dataList[id=20].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=21].content": {
+      "pl": "Peccatula.",
+      "kr_sha256": "4e1512f951abec9c16007df3c28dd0900f5e0954b8ba8473fa5d13e47343d622",
+      "en_sha256": "f42cb17e12c149da5631fd55215af4acb1691b1399257e0f3117b1b804e922c2"
+    },
+    "dataList[id=22].content": {
+      "pl": "To miejsce nie jest filią Lobotomy ani, jak rezydencja Sinclaira, przejściem połączonym z filią.",
+      "kr_sha256": "f0b2b3ba476b28698c4ff1e9cb9fc395b5a9332fda0dc7c2af971d81fcfc9785",
+      "en_sha256": "8cb13a213951a16f77266878ef7a42c13c868fcfc6b100130ef8c93cf35c1362"
+    },
+    "dataList[id=23].content": {
+      "pl": "Zgadza się. Filia w T Corp. leży daleko stąd.",
+      "kr_sha256": "60e9b559b6026b001cf804ce089aa5f56a0025308faffe9c642cc933bcbb3e46",
+      "en_sha256": "349e18062d7ee876ec9b6766aba7ecad98b8ac93ed86dabba837b331b847c3fe"
+    },
+    "dataList[id=24].content": {
+      "pl": "Skutek bez przyczyny. Nie rozumiem, czemu tak się dzieje.",
+      "kr_sha256": "eaf70d6d36e0b6f9551422f1754b1bd033c60c18a6aaabffacb060253583326d",
+      "en_sha256": "f3c338732e83d4c0c20fb4cfb272976efe43824e84640bea8f82e52166573e64"
+    },
+    "dataList[id=25].content": {
+      "pl": "Jak zawsze, nawet w sytuacjach niezrozumiałych przyczyna zawsze się znajdowała.",
+      "kr_sha256": "4aa09cd63748f04cfc74706cb11a9025695e84b2204f1130da7a1a064028c21e",
+      "en_sha256": "bb8fc7be74fb2471fc6e15c6f7ace2ed07bd6e2cea4170cd4357935c3c920d2d"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Przyjąłem.",
+      "kr_sha256": "f98d76f2644e468307448cedfb8d425cd76b3093efc23beed8aef6ac56ba7ced",
+      "en_sha256": "ae89820d60a361e930c2ca7416bcbab5cb9dc2ec4d0c35ef5f65b5777d5e56e0"
+    },
+    "dataList[id=27].content": {
+      "pl": "No…",
+      "kr_sha256": "42234a60ee08e2aa11e600650f2fd37680d206799092e83718eb501a8a7c75fa",
+      "en_sha256": "5af35db6f8fe39ad7419a02803f002172cf4eb9530b21188e2c81497136783d2"
+    },
+    "dataList[id=28].content": {
+      "pl": "Przyczynę pewnie poznamy, jak zejdziemy na sam dół piwnicy.",
+      "kr_sha256": "f9d94bb84fa2e3afe2f732945cb3e01a09f0fb6e2377cd09302a2416bd0ece80",
+      "en_sha256": "3d6ae8e6be99008ac27697e028ac707a13984d9ce5c537fd699496e15615cb1a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Po co było kopać aż tak głęboko? Służba musiała się nieźle namęczyć.",
+      "kr_sha256": "d8b662d680b065a9140a79a21ed73baf5f885f6d1259f217f440706173311bf4",
+      "en_sha256": "fb2babf6ec99944c08ea748c8dd9b8e252c0ec7d7213fbe5a1314f366b0b2f6d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Możliwe, że nikt nie budował ich stopień po stopniu. Jeśli działa tu ta sama zasada co w korytarzu…",
+      "kr_sha256": "4b3b17148672e65ee82124823049725f64eb218ae9f9c67d3b9df629cbda60fa",
+      "en_sha256": "0977961da31673a4fb291763c2da81bde378b8b23339dcd598891e01bece1bb3"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=5].content": {
+      "pl": "Sinclair nie ma zbyt pogodnej miny.",
+      "kr_sha256": "2d96a7da058ca84470a9ba706b7833db6e57bfa61bd707b6baf2c97cda171f24",
+      "en_sha256": "31fbb578318ffad525b222f58a9cd160d9deda6331a85238845adc0794562e49"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Pewnie przez wspomnienie, jak schodziliśmy i szliśmy przez podobne miejsce.",
+      "kr_sha256": "e1374a7e5b8e52a215e6da844b8c8c369d5ebaa7841080a265f448a5a8b2a302",
+      "en_sha256": "63c2bcf5ba10849952445c530b55027cd5ce1b4f333705f74f85548dba2136d2"
+    },
+    "dataList[id=7].content": {
+      "pl": "W piwnicy u mnie w domu… była dokładnie taka atmosfera.",
+      "kr_sha256": "480a8000410cedf386762e8090d7b91aedf8ce49829d3517bfe837bc8ac1a0a3",
+      "en_sha256": "ce03fd3952fb994bba1854efee876d5439700893576712d36f89f1f38f6d5115"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Dalej ci ciężko przez to, co się wtedy stało, prawda? …Sinclair.>",
+      "kr_sha256": "c37913eeebd88f2d99f874cf609647223873edb6faa1753c5c93cd72c2d8434a",
+      "en_sha256": "7c2533a11fd8bafce8d8ac5f47a5d6e1aec6fdcec6bc1f51d0ddb8454b3640ac"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nie mogę powiedzieć, że nie…",
+      "kr_sha256": "6e38d3857b9165845c082ff239000b5ad10f1200f97f70dc750b11e825054575",
+      "en_sha256": "f46a5601e82843176239f7519b0419f8bf489650f10ba30adad9766c5521387a"
+    }
+  }
+}

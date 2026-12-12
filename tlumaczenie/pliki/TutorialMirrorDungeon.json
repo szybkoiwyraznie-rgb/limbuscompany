@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=TutoMD05_P10_D1].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P10_D2].content": {
-      "pl": "Na węzłach walk w Lustrzanych Lochach wyświetlane są skuteczne typy ataków i grzechy oraz liczba Kosztu za ukończenie starcia.",
+      "pl": "Na węzłach walk w Lochach Lustra wyświetlane są skuteczne typy ataków i grzechy oraz liczba Kosztu za ukończenie starcia.",
       "kr_sha256": "b7e2967345d4fb6317774bd9475748ddf49945df87f8273747a156dfd3580237",
       "en_sha256": "b58e57931e4dc60e32984c833a3efd432f78771a109e51321891ce7d26006e41",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P10_T1].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P11_D2].content": {
-      "pl": "W Sklepie wydasz Koszt na zakup Darów E.G.O, leczenie i wskrzeszanie, zmianę składu lub wymianę umiejętności Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt na zakup E.G.O Gift, leczenie i wskrzeszanie, zmianę składu lub wymianę umiejętności Tożsamości.",
       "kr_sha256": "0e561b8b62d615d332fcf36414041cede18decf2a940c840ffa106184371d353",
       "en_sha256": "15e0643465e123bb7ca5808ac13ddd2c75be0a387e3db8ad9e0b451e8d3cf7bf",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P11_D3].content": {
-      "pl": "Możesz też sprzedawać Dary E.G.O za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne Dary E.G.O.",
+      "pl": "Możesz też sprzedawać E.G.O Gift za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne E.G.O Gift.",
       "kr_sha256": "fe2c7f070e79f68188c16484fbab3ed04de7ce3e6cf778c2438518025afd2b8b",
       "en_sha256": "39aa5ce0cae580a3588aae068723d111c1df99da338dc6db3decfc679c2908f3",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P12_D2].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "1ad1421c1c84fa708d74e8738ee4e9824f8af2ac3bd0d45bd06cbf1271eacc6f",
       "en_sha256": "492162a88395774dda1244d753eaf2ed9126bf1ec25a609cc1993199f40b66aa",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P13_D1].content": {
-      "pl": "Po ukończeniu piętra wybierasz Dar E.G.O wraz z powiązanym z nim efektem Próby.",
+      "pl": "Po ukończeniu piętra wybierasz E.G.O Gift wraz z powiązanym z nim efektem Próby.",
       "kr_sha256": "088adcbf0bf2ca6f1c9a12638d7f35220c47c51761fcf6be7f719c1438af4d12",
       "en_sha256": "3029ad1b3664d29cf350dc98123fb2648f9186f0adf283ec31216ff8c3eebd6d",
       "origin": "ai"
@@ -109,19 +109,19 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P13_D3].content": {
-      "pl": "Na poziomie Hard możesz wybrać 2 Dary E.G.O, lecz wiąże się to również z wyborem 2 efektów Prób.",
+      "pl": "Na poziomie Hard możesz wybrać 2 E.G.O Gift, lecz wiąże się to również z wyborem 2 efektów Prób.",
       "kr_sha256": "73f96b78696ab6476abeed5d9f12e4a69246442a1e1356157962927f0b67f821",
       "en_sha256": "ab9ee28a956bfd2b9ad5b1e5082096ea60201bd69c88985d3be087a02d124d1c",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P13_T1].content": {
-      "pl": "Dary E.G.O i dodawane Próby",
+      "pl": "E.G.O Gift i dodawane Próby",
       "kr_sha256": "ddecf5eb1a8f8709b1a602cbc2aaeeeb7c4ac30bd6d8fdf9d0ab4a7ed22c9b28",
       "en_sha256": "5c8e8d34a30f9ea2234b3911ffed668a1b74e279d1508e127d4498e29403ae88",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P14_D1].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów wydaj Moduły Enkefaliny, aby odebrać nagrody.",
+      "pl": "Po ukończeniu Lochów Lustra wydaj Moduły Enkefaliny, aby odebrać nagrody.",
       "kr_sha256": "dd30989bddb32df6d1b452585c7f0b930c64bb3e27eba887c8dba43adffccfa7",
       "en_sha256": "92827e6e7f8b13c4d9b1c9c93391956eed1f5b64f1bd2768c1ad7c9610a8a839",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P14_T1].content": {
-      "pl": "Nagrody Lustrzanych Lochów",
+      "pl": "Nagrody Lochów Lustra",
       "kr_sha256": "c4b0c3ea82a6d1342cd80a5b987c6d4c5efbf59f31f5ce1c7761080ddf241b17",
       "en_sha256": "557ca6aa1539e9de71558a0dca0da438feaa138ef08e18efa61e3e4f21b50715",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P16_D2].content": {
-      "pl": "Ukończenie lochu zaliczane jest wyłącznie wtedy, gdy w oknie odbioru nagród zużyjesz Moduły Enkefaliny.\n\nPamiętaj o tym podczas wykonywania Osiągnięć wymagających ukończenia Lustrzanych Lochów.",
+      "pl": "Ukończenie lochu zaliczane jest wyłącznie wtedy, gdy w oknie odbioru nagród zużyjesz Moduły Enkefaliny.\n\nPamiętaj o tym podczas wykonywania Osiągnięć wymagających ukończenia Lochów Lustra.",
       "kr_sha256": "e92ccc6e76ed46c0cfc244876bb8255047650189a549a421680dec251b5b4b08",
       "en_sha256": "d34a5135529289e06b9ddd51d96c1b572aa5dc06c5c055693439bfee9261e4fd",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P18_D1].content": {
-      "pl": "Włączenie Trybu Superpozycji Równoległej pozwala kontynuować wyzwanie Lustrzanych Lochów aż do 10. piętra.",
+      "pl": "Włączenie Trybu Superpozycji Równoległej pozwala kontynuować wyzwanie Lochów Lustra aż do 10. piętra.",
       "kr_sha256": "870e7245a9858d9c51e986a9c62546e8ab5f4624c5d375cab033e8ad01749f82",
       "en_sha256": "1cdd6bc0cc9c9cc821ec9ef95ba23e8af36dafe161e4609dcd8bda6791c97ec4",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P1_D1].content": {
-      "pl": "Lustrzane Lochy Sezonu 5 noszą nazwę „Lustro Snu”.",
+      "pl": "Lochy Lustra Sezonu 5 noszą nazwę „Lustro Snu”.",
       "kr_sha256": "d1076c1c5c6811aaedbbeed23afa674adde24386ab0dc59677312df6b52ac270",
       "en_sha256": "0382538f26db8b615130c69867e308d767cd9bf44b4ae1682d775cb4a22f7195",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P2_D1].content": {
-      "pl": "Co tydzień w Lustrzanych Lochach otrzymujesz\n3 szanse na Cotygodniową Premię.",
+      "pl": "Co tydzień w Lochach Lustra otrzymujesz\n3 szanse na Cotygodniową Premię.",
       "kr_sha256": "34853caae7c86fc44f08f42280508cc5a8b237fb74fbe6e6b811dbe50e6c9b0d",
       "en_sha256": "a1736701105ef51154ee0ddae25bf78ddc95c8e6864942743f9ab0cccf746c46",
       "origin": "ai"
@@ -301,13 +301,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P3_D2].content": {
-      "pl": "Tutaj przejrzysz Pakiety Tematyczne występujące w Lustrzanych Lochach. Zbierane są tu wpisy o wybranych podczas wypraw pakietach.",
+      "pl": "Tutaj przejrzysz Pakiety Tematyczne występujące w Lochach Lustra. Zbierane są tu wpisy o wybranych podczas wypraw pakietach.",
       "kr_sha256": "af546f0547f36ad385584fa87faaa3b1f35b3f76310a09a7c36567a3e7823beb",
       "en_sha256": "2ec255615df95fa72631f8bcfecfc4172f4090e49eb5504d43577de02df05960",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P3_D3].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lustrzanych Lochach. Zdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra. Zdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "1ddeecce9f9de7797c1eb5dd3e9fdde75089a39607b4803f0097182da94ef8d8",
       "en_sha256": "1167e375eb22d14f9567166cabeac871717453891573e2fcdb92555568dee19c",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P3_T3].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
@@ -349,13 +349,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P5_D1].content": {
-      "pl": "Przy wejściu do Lustrzanych Lochów możesz wykorzystać Premię Odpoczynku wystawionych Tożsamości, aby wybrać specjalne efekty Błogosławieństwa Śniącej Gwiazdy.",
+      "pl": "Przy wejściu do Lochów Lustra możesz wykorzystać Premię Odpoczynku wystawionych Tożsamości, aby wybrać specjalne efekty Błogosławieństwa Śniącej Gwiazdy.",
       "kr_sha256": "76ad6a68b5cd2d34b29719f7b871ded9e49188a3ac9727e59462d9d710f92a7d",
       "en_sha256": "2e3c6abc56c71be87c042de4d9bb2d9a2ec01fdbf3f1e2233108c029fe6bc03b",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P5_D2].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów Premia Odpoczynku początkowego składu resetuje się do 0, a wszystkie niewystawione Tożsamości zyskują +1 Premii Odpoczynku.",
+      "pl": "Po ukończeniu Lochów Lustra Premia Odpoczynku początkowego składu resetuje się do 0, a wszystkie niewystawione Tożsamości zyskują +1 Premii Odpoczynku.",
       "kr_sha256": "8d4d5d0e7aaf894880aafe9c810121757f1f9255279b525c9ba930b6f104c4a9",
       "en_sha256": "3a2a9a2cbaf23d40b1fd56d42c3279669134a00c690fd758903fe9d2f2cf165a",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P5_D4].content": {
-      "pl": "Po zakończeniu ustawiania Tożsamości i E.G.O naciśnij przycisk potwierdzenia, aby wejść do Lustrzanych Lochów.",
+      "pl": "Po zakończeniu ustawiania Tożsamości i E.G.O naciśnij przycisk potwierdzenia, aby wejść do Lochów Lustra.",
       "kr_sha256": "67f5f95c9319147a108d8b17b88ab1c8464aa1dd1e000462709e45fa9d29945c",
       "en_sha256": "3408f79c1fb0ada23a0f0547ba90fbdf991839d5fdc47c290de20d4dbeefeb0e",
       "origin": "ai"
@@ -403,7 +403,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P6_D4].content": {
-      "pl": "Pozostała Premia Odpoczynku zamienia się w Koszt dostępny podczas wyprawy w Lustrzanych Lochach.",
+      "pl": "Pozostała Premia Odpoczynku zamienia się w Koszt dostępny podczas wyprawy w Lochach Lustra.",
       "kr_sha256": "41d22d28721cd2a45cf8be703acfd6817fcba8760eb6ea1910e0ec6cfacf997f",
       "en_sha256": "6013c9d86d31cbf6109261725a58e77d904935580c79b39abb5c41ed90e8c6e8",
       "origin": "ai"
@@ -421,25 +421,25 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P7_D1].content": {
-      "pl": "Przy wejściu do Lustrzanych Lochów prezentowane są kategorie Darów E.G.O według słów kluczowych.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych.",
       "kr_sha256": "adadaf637f751a08d614eb4e88fad0abf46748c76e2456a8543d77f77f6d8050",
       "en_sha256": "333e4d15b519a5120e160ba2852cfe075f3ed0e2de30ae643a056bfc1787e087",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P7_D2].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P7_D3].content": {
-      "pl": "Dary E.G.O odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
+      "pl": "E.G.O Gift odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
       "kr_sha256": "450fc8c5c089f64b27f9379c1ccd1acb7a3d640fc9c1005685e61d4438eff83a",
       "en_sha256": "802e1edb903f29ea2c0038ff3e655604a88e94898b4fe309221a415789260d5c",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P7_T1].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
@@ -451,13 +451,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P8_D2].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O dostępne jako nagrody za walki.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift dostępne jako nagrody za walki.",
       "kr_sha256": "f9d0e349bc9bcffcb0147c40c6564611fe3e3812aae6459e3622bb05c3f2f8e7",
       "en_sha256": "3eb2c78f779818f12fc01257c0279a69400ad3474a3b3bc0570cdac6eba328b7",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P8_D3].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O proponowanych po pokonaniu bossa tego pakietu.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift proponowanych po pokonaniu bossa tego pakietu.",
       "kr_sha256": "5413a6209ae3388b05cf4917b24a30dbacb72c375f591bee98033ef00fdc5099",
       "en_sha256": "ea81e7a1ff34d28a9c7810d64c47c065f062b02c5ad8e47193ff6a170c09d8f2",
       "origin": "ai"
@@ -475,13 +475,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P8_D6].content": {
-      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra pula proponowanych Darów E.G.O rośnie z 3 do 4, a niektóre Dary E.G.O dostępne są wyłącznie na poziomie Hard.",
+      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra pula proponowanych E.G.O Gift rośnie z 3 do 4, a niektóre E.G.O Gift dostępne są wyłącznie na poziomie Hard.",
       "kr_sha256": "9aa593411fe572e4df071189ca18c86c188fe4b89f5ae8f654cbc14b976f47e5",
       "en_sha256": "7a4ab63fbfee8c373a59482abc7390e6c04beb2f0064cb8bfcf2099779a27f3f",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P8_D7].content": {
-      "pl": "Ponadto na poziomie Hard musisz wybrać po 2 Dary E.G.O i 2 Próby, a po drodze może pojawić się Wzmocniony Sklep.",
+      "pl": "Ponadto na poziomie Hard musisz wybrać po 2 E.G.O Gift i 2 Próby, a po drodze może pojawić się Wzmocniony Sklep.",
       "kr_sha256": "a2f2cdd78ca0e1f312934b95f0e3d0ec52f272472c1b9a13bf04f89a2be160f2",
       "en_sha256": "f624fe8ec43a5d285cad7acb2a36078e7a148b206188634224db57367e305aa5",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P9_D1].content": {
-      "pl": "Po wejściu do Lustrzanych Lochów starcia oraz ścieżki generowane są losowo.",
+      "pl": "Po wejściu do Lochów Lustra starcia oraz ścieżki generowane są losowo.",
       "kr_sha256": "bc57826a40760db146ff4147a7111dc82c6d4a0e2ce3b72f5b0af9f26cfc5d46",
       "en_sha256": "04f0ea93e5c2a1d9691eb87695545059b2da4c95c48a24e9c997c453ba6203c1",
       "origin": "ai"
@@ -517,13 +517,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P9_D3].content": {
-      "pl": "Podczas wyprawy przez Lustrzane Lochy zdobywasz Koszt, za który skorzystasz z funkcji Sklepów.",
+      "pl": "Podczas wyprawy przez Lochy Lustra zdobywasz Koszt, za który skorzystasz z funkcji Sklepów.",
       "kr_sha256": "11ad1b546efc64c994d2ee004be62430a3c6853dd2f5b387bc2830a19959054c",
       "en_sha256": "6cb9717604a862ecb766ac285f69a1c52845057591992641b3e1a87e434d81ce",
       "origin": "ai"
     },
     "dataList[id=TutoMD05_P9_T1].content": {
-      "pl": "Eksploracja Lustrzanych Lochów",
+      "pl": "Eksploracja Lochów Lustra",
       "kr_sha256": "82f357632a2853ba2cabcee428b0201bdfb173380d72333abd3d5a59657a1b48",
       "en_sha256": "49d41a43e869183a31632bda69398710501978341cccbbda19975f6750a60d4a",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P10_D1].content": {
-      "pl": "Po wejściu do Lustrzanych Lochów starcia oraz ścieżki generowane są losowo.",
+      "pl": "Po wejściu do Lochów Lustra starcia oraz ścieżki generowane są losowo.",
       "kr_sha256": "bc57826a40760db146ff4147a7111dc82c6d4a0e2ce3b72f5b0af9f26cfc5d46",
       "en_sha256": "04f0ea93e5c2a1d9691eb87695545059b2da4c95c48a24e9c997c453ba6203c1",
       "origin": "ai"
@@ -547,13 +547,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P10_D3].content": {
-      "pl": "Podczas wyprawy przez Lustrzane Lochy zdobywasz Koszt, za który skorzystasz z funkcji Sklepów.",
+      "pl": "Podczas wyprawy przez Lochy Lustra zdobywasz Koszt, za który skorzystasz z funkcji Sklepów.",
       "kr_sha256": "11ad1b546efc64c994d2ee004be62430a3c6853dd2f5b387bc2830a19959054c",
       "en_sha256": "6cb9717604a862ecb766ac285f69a1c52845057591992641b3e1a87e434d81ce",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P10_T1].content": {
-      "pl": "Eksploracja Lustrzanych Lochów",
+      "pl": "Eksploracja Lochów Lustra",
       "kr_sha256": "82f357632a2853ba2cabcee428b0201bdfb173380d72333abd3d5a59657a1b48",
       "en_sha256": "49d41a43e869183a31632bda69398710501978341cccbbda19975f6750a60d4a",
       "origin": "ai"
@@ -565,13 +565,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P11_D1].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P11_D2].content": {
-      "pl": "Na węzłach walk w Lustrzanych Lochach wyświetlane są skuteczne typy ataków i grzechy oraz liczba Kosztu za ukończenie starcia.",
+      "pl": "Na węzłach walk w Lochach Lustra wyświetlane są skuteczne typy ataków i grzechy oraz liczba Kosztu za ukończenie starcia.",
       "kr_sha256": "b7e2967345d4fb6317774bd9475748ddf49945df87f8273747a156dfd3580237",
       "en_sha256": "b58e57931e4dc60e32984c833a3efd432f78771a109e51321891ce7d26006e41",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P11_T1].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -619,13 +619,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P12_D2].content": {
-      "pl": "W Sklepie wydasz Koszt na zakup Darów E.G.O, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt na zakup E.G.O Gift, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
       "kr_sha256": "87fe222748d1eb8998672b0223d6f62c2f3c84122a3a00cb3ed2e82ecfb3b394",
       "en_sha256": "e0ac33333c78821b88231b157920a98735732f576388e14fe1f6548c18c83284",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P12_D3].content": {
-      "pl": "Możesz też sprzedawać Dary E.G.O za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne Dary E.G.O.",
+      "pl": "Możesz też sprzedawać E.G.O Gift za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne E.G.O Gift.",
       "kr_sha256": "fe2c7f070e79f68188c16484fbab3ed04de7ce3e6cf778c2438518025afd2b8b",
       "en_sha256": "39aa5ce0cae580a3588aae068723d111c1df99da338dc6db3decfc679c2908f3",
       "origin": "ai"
@@ -643,7 +643,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P13_D1].content": {
-      "pl": "Życzenie Gwiazd to nowa funkcja pozwalająca wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy Darów E.G.O.",
+      "pl": "Życzenie Gwiazd to nowa funkcja pozwalająca wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy E.G.O Gift.",
       "kr_sha256": "8c303f31e619c4d0b8f1935fc80b56e6f0cdfd695a901ddc64afda4b5f818ed5",
       "en_sha256": "e6612d95a708a58dcb441a387aae6fba8eeb8fb353b576da7b1f6aedb3e81a01",
       "origin": "ai"
@@ -667,7 +667,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P14_D2].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "9c0e59e968e41651e091c7d8a3d792269b1d8319443b82b62e9f2e4f08d3f9c8",
       "en_sha256": "d62dd1e985aeb1bbf7670068386380c79c163387542d11bc67c6dddb8d3a1ec2",
       "origin": "ai"
@@ -679,7 +679,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P15_D1].content": {
-      "pl": "Po ukończeniu piętra wybierasz Dar E.G.O wraz z powiązanym z nim efektem Próby.",
+      "pl": "Po ukończeniu piętra wybierasz E.G.O Gift wraz z powiązanym z nim efektem Próby.",
       "kr_sha256": "088adcbf0bf2ca6f1c9a12638d7f35220c47c51761fcf6be7f719c1438af4d12",
       "en_sha256": "3029ad1b3664d29cf350dc98123fb2648f9186f0adf283ec31216ff8c3eebd6d",
       "origin": "ai"
@@ -691,19 +691,19 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P15_D3].content": {
-      "pl": "Na poziomie Hard możesz wybrać 2 Dary E.G.O, lecz wiąże się to również z wyborem 2 efektów Prób.",
+      "pl": "Na poziomie Hard możesz wybrać 2 E.G.O Gift, lecz wiąże się to również z wyborem 2 efektów Prób.",
       "kr_sha256": "73f96b78696ab6476abeed5d9f12e4a69246442a1e1356157962927f0b67f821",
       "en_sha256": "ab9ee28a956bfd2b9ad5b1e5082096ea60201bd69c88985d3be087a02d124d1c",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P15_T1].content": {
-      "pl": "Dary E.G.O i dodawane Próby",
+      "pl": "E.G.O Gift i dodawane Próby",
       "kr_sha256": "ddecf5eb1a8f8709b1a602cbc2aaeeeb7c4ac30bd6d8fdf9d0ab4a7ed22c9b28",
       "en_sha256": "5c8e8d34a30f9ea2234b3911ffed668a1b74e279d1508e127d4498e29403ae88",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P16_D1].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów wydaj Moduły Enkefaliny, aby odebrać nagrody.",
+      "pl": "Po ukończeniu Lochów Lustra wydaj Moduły Enkefaliny, aby odebrać nagrody.",
       "kr_sha256": "dd30989bddb32df6d1b452585c7f0b930c64bb3e27eba887c8dba43adffccfa7",
       "en_sha256": "92827e6e7f8b13c4d9b1c9c93391956eed1f5b64f1bd2768c1ad7c9610a8a839",
       "origin": "ai"
@@ -727,13 +727,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P16_T1].content": {
-      "pl": "Nagrody Lustrzanych Lochów",
+      "pl": "Nagrody Lochów Lustra",
       "kr_sha256": "c4b0c3ea82a6d1342cd80a5b987c6d4c5efbf59f31f5ce1c7761080ddf241b17",
       "en_sha256": "557ca6aa1539e9de71558a0dca0da438feaa138ef08e18efa61e3e4f21b50715",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P17_D1].content": {
-      "pl": "Ukończenie Lustrzanych Lochów lub zdobycie Osiągnięcia zwiększa Stopień Projekcji.\n\nPo osiągnięciu kolejnych progów Stopnia Projekcji odbierzesz rozmaite nagrody.",
+      "pl": "Ukończenie Lochów Lustra lub zdobycie Osiągnięcia zwiększa Stopień Projekcji.\n\nPo osiągnięciu kolejnych progów Stopnia Projekcji odbierzesz rozmaite nagrody.",
       "kr_sha256": "6e53086f7d0166323d9fb8a2f7478cf613dee700823e08383bd25f32d3fc481f",
       "en_sha256": "8209613782d8c9f84605e75e1c1ac6c61a7c6e5589851954e1d19f908347f535",
       "origin": "ai"
@@ -775,7 +775,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P1_D1].content": {
-      "pl": "Lustrzane Lochy Sezonu 6 noszą nazwę „Lustro Nieśmiertelności”.",
+      "pl": "Lochy Lustra Sezonu 6 noszą nazwę „Lustro Nieśmiertelności”.",
       "kr_sha256": "08f19bc12bbaf3a4bf2c0e861a5096febf1656a4d7bb8450686c235101f5024e",
       "en_sha256": "ac9f2e4d697bcd5c368ca0800d4bf995a986ae6f67cc37a55e60432ec4b2fb95",
       "origin": "ai"
@@ -793,31 +793,31 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P21_D1].content": {
-      "pl": "Obserwacja Darów E.G.O to nowa funkcja pozwalająca za Gwiezdny Blask dobrać dodatkowy Dar E.G.O z listy.",
+      "pl": "Obserwacja E.G.O Gift to nowa funkcja pozwalająca za Gwiezdny Blask dobrać dodatkowy E.G.O Gift z listy.",
       "kr_sha256": "2da429b3cee45a1f1d27ed20b0d7f8f34295a0357ab7a8891f65796e4548754e",
       "en_sha256": "ab3a481a8df5459846c2c8571cf2e6e11d65604de36e9d3b08053795b0c5851d",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P21_D2].content": {
-      "pl": "Funkcję Obserwacji Darów E.G.O możesz przełączać (WŁ./WYŁ.).",
+      "pl": "Funkcję Obserwacji E.G.O Gift możesz przełączać (WŁ./WYŁ.).",
       "kr_sha256": "86ee3f59bb92521b3c0c8ece195bf73a0510913ebb2a9bb0e27f2a1e37fa3736",
       "en_sha256": "28badc8fe5379232f279c65aaca36c519d8b1f3da97bc7547e56a39968acfd01",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P21_D3].content": {
-      "pl": "Nie możesz wybrać posiadanego już Daru E.G.O, a wraz z liczbą wybranych Darów E.G.O rośnie koszt do zapłaty.",
+      "pl": "Nie możesz wybrać posiadanego już E.G.O Gift, a wraz z liczbą wybranych E.G.O Gift rośnie koszt do zapłaty.",
       "kr_sha256": "5e9fda6114ab8b73c1e96946bb611125d3c7f23c5e59ebbadb76011d4b4099e6",
       "en_sha256": "cd52d2c360e7f12d07036dface316fa1944ca30176d6278c49664aff2cd7c9ac",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P21_T1].content": {
-      "pl": "Obserwacja Darów E.G.O",
+      "pl": "Obserwacja E.G.O Gift",
       "kr_sha256": "d81216c35cfaf8249bfec24a978f39523a68fdca0a44223175c2ae4dfbc31ab8",
       "en_sha256": "a075b7a76f21b60ace1d73dff4e06b44118e0fd0f978784d00951c9f953554df",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P22_D1].content": {
-      "pl": "Wypożyczenie Tożsamości pozwala wypróbować Lustrzane Lochy oraz nowe Tożsamości przy użyciu gotowej talii niewymagającej rozwoju.",
+      "pl": "Wypożyczenie Tożsamości pozwala wypróbować Lochy Lustra oraz nowe Tożsamości przy użyciu gotowej talii niewymagającej rozwoju.",
       "kr_sha256": "203cec3d87801e535fd32b050ac95ae115a02b1bd12e2bd83155c2a0ad8a53c2",
       "en_sha256": "34d5abbe172a48b76e466a9fd018222b3c4d05b3d928b39b4eff8d331d4f84d5",
       "origin": "ai"
@@ -835,13 +835,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P23_D1].content": {
-      "pl": "W okresie wypożyczenia możesz jednorazowo wypożyczyć skład, aby rozegrać Lustrzane Lochy.",
+      "pl": "W okresie wypożyczenia możesz jednorazowo wypożyczyć skład, aby rozegrać Lochy Lustra.",
       "kr_sha256": "08df2c3abdbcb4bc5dbd2a805d308684b47465a615cfde6b7190a888adac58e0",
       "en_sha256": "cbeeb53b45cffbdb22158d0180a4d326cfce80f42e15b27e8747cc423a184e26",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P23_D2].content": {
-      "pl": "Limit wypożyczenia zostaje zużyty w momencie odbioru nagród za ukończenie Lustrzanych Lochów.",
+      "pl": "Limit wypożyczenia zostaje zużyty w momencie odbioru nagród za ukończenie Lochów Lustra.",
       "kr_sha256": "dc51d444ca571eb21bfa426026beec77e94b1a2bbec6259c067e3d4170ce0218",
       "en_sha256": "2c987960fc6177fb68d21873d1752fb09b607d5c08c2fa5ada30c6d144119152",
       "origin": "ai"
@@ -895,7 +895,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P27_D1].content": {
-      "pl": "Włączenie Trybu Superpozycji Równoległej pozwala kontynuować wyzwanie Lustrzanych Lochów aż do 10. piętra.",
+      "pl": "Włączenie Trybu Superpozycji Równoległej pozwala kontynuować wyzwanie Lochów Lustra aż do 10. piętra.",
       "kr_sha256": "870e7245a9858d9c51e986a9c62546e8ab5f4624c5d375cab033e8ad01749f82",
       "en_sha256": "1cdd6bc0cc9c9cc821ec9ef95ba23e8af36dafe161e4609dcd8bda6791c97ec4",
       "origin": "ai"
@@ -943,7 +943,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P2_D1].content": {
-      "pl": "Co tydzień w Lustrzanych Lochach otrzymujesz\n3 szanse na Cotygodniową Premię.",
+      "pl": "Co tydzień w Lochach Lustra otrzymujesz\n3 szanse na Cotygodniową Premię.",
       "kr_sha256": "34853caae7c86fc44f08f42280508cc5a8b237fb74fbe6e6b811dbe50e6c9b0d",
       "en_sha256": "a1736701105ef51154ee0ddae25bf78ddc95c8e6864942743f9ab0cccf746c46",
       "origin": "ai"
@@ -955,7 +955,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P2_D3].content": {
-      "pl": "Jeśli przed ukończeniem Lustrzanych Lochów wszystkie Pakiety Tematyczne zaliczono na poziomie Hard, możesz zużyć naraz 2 lub więcej szans Cotygodniowej Premii i odebrać proporcjonalne nagrody.",
+      "pl": "Jeśli przed ukończeniem Lochów Lustra wszystkie Pakiety Tematyczne zaliczono na poziomie Hard, możesz zużyć naraz 2 lub więcej szans Cotygodniowej Premii i odebrać proporcjonalne nagrody.",
       "kr_sha256": "5c82b2b200533fd6e0ada5e29a30dd6d4726ae4f1b5a0547b1b6715ca87ac917",
       "en_sha256": "cea660002f4af2e291a4a424014cededa7beb75c329248db9c31ff4087a94cde",
       "origin": "ai"
@@ -973,7 +973,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P2_D6].content": {
-      "pl": "Ilość zdobywanego Gwiezdnego Blasku rośnie wraz z osiągniętym piętrem oraz liczbą ukończonych pakietów Hard. Dodatkowy Gwiezdny Blask zdobędziesz też za Pakiety Tematyczne Kolei Załamania i Karty Nagród za Walkę.",
+      "pl": "Ilość zdobywanego Gwiezdnego Blasku rośnie wraz z osiągniętym piętrem oraz liczbą ukończonych pakietów Hard. Dodatkowy Gwiezdny Blask zdobędziesz też za Pakiety Tematyczne Lustrzanej Kolei Refrakcyjnej i Karty Nagród za Walkę.",
       "kr_sha256": "b74bad74528a6cbda7e1aca73f3652f758be21493191a4c32ffb2c5f4df15cbd",
       "en_sha256": "36192f125784351c9881d9163f0bd7057be48e2bd444d7ba2858d9be97b89635",
       "origin": "ai"
@@ -985,7 +985,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P2_D8].content": {
-      "pl": "Gwiezdny Blask zdobyty z Ekstrakcji jest natychmiast uwzględniany także w trwającej wyprawie Lustrzanych Lochów.",
+      "pl": "Gwiezdny Blask zdobyty z Ekstrakcji jest natychmiast uwzględniany także w trwającej wyprawie Lochów Lustra.",
       "kr_sha256": "728733ea9eeb31c872da579d365a422f968adf4476d98222b035fda9529b3c21",
       "en_sha256": "05e1d488a686b5b0ccd7f73286afb97e6766dd6dd43c2189c9e14f32aff9ee4e",
       "origin": "ai"
@@ -1003,7 +1003,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P30_D1].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów i odbiorze nagród zdobywasz Stopień Projekcji. Jego ilość zależy od przebiegu wyprawy.",
+      "pl": "Po ukończeniu Lochów Lustra i odbiorze nagród zdobywasz Stopień Projekcji. Jego ilość zależy od przebiegu wyprawy.",
       "kr_sha256": "03005f3b23a04ebb3470bc9c19ac16df21c586d86ae06deb16f315bc46f00816",
       "en_sha256": "366ddf2484a1196a879e4c9a7024c76eff0e7bcc943a28dd3b02f8b95c9e5c46",
       "origin": "ai"
@@ -1087,13 +1087,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P3_D2].content": {
-      "pl": "Tutaj przejrzysz Pakiety Tematyczne występujące w Lustrzanych Lochach.\nZbierane są tu wpisy o wybranych podczas wypraw pakietach.",
+      "pl": "Tutaj przejrzysz Pakiety Tematyczne występujące w Lochach Lustra.\nZbierane są tu wpisy o wybranych podczas wypraw pakietach.",
       "kr_sha256": "c54f0ba97d152e8b1f5996f192ef33600d65f135c8b068e7f5e7cbc91b8f3cbe",
       "en_sha256": "d6bfed85fcd3a7da22784acacaa2615ff488274b69a63baecb7ba23b1b79b765",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P3_D3].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lustrzanych Lochach.\nZdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra.\nZdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "eacf802bb9d3199f2b78e5ee15374b2691369f6130da7cf148ccbe2a7b954b80",
       "en_sha256": "6dbf5c4239ec826dbcb41bcb142b13bbfabb557acfb7adab660530c0bcd36faa",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P3_T3].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P4_D3].content": {
-      "pl": "Stopień Synchronizacji Tożsamości oraz stopień Splotu Nici E.G.O nie podlegają jednak korekcie.",
+      "pl": "Stopień Synchronizacji Tożsamości oraz stopień Interpretacji Anomalii E.G.O nie podlegają jednak korekcie.",
       "kr_sha256": "1400d8b3deff22562407cbb91ed80ab2b8d656de1d8a8fb2af5a6032d45b92d5",
       "en_sha256": "5845fa9b6d466da6af73695d4847c35382fb708f6d2ea672e5febe9c6280f3ab",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P5_D1].content": {
-      "pl": "W oknie składu Grzeszników Lustrzanych Lochów sprawdzisz pasek Premii Gwiezdnego Blasku każdej Tożsamości.",
+      "pl": "W oknie składu Grzeszników Lochów Lustra sprawdzisz pasek Premii Gwiezdnego Blasku każdej Tożsamości.",
       "kr_sha256": "c999dec23f52bbb7ce0b81ca964c0e3b698702356d0f9aabf5170eeba04b2168",
       "en_sha256": "7cd4a27b1b20995e71ec4582e038f10eda7c709e237d483dd349b7db6d28ca7f",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P5_D4].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów Premia Gwiezdnego Blasku początkowego składu resetuje się do 0, a wszystkie niewystawione Tożsamości zyskują +1 Premii Gwiezdnego Blasku.",
+      "pl": "Po ukończeniu Lochów Lustra Premia Gwiezdnego Blasku początkowego składu resetuje się do 0, a wszystkie niewystawione Tożsamości zyskują +1 Premii Gwiezdnego Blasku.",
       "kr_sha256": "762020468a7d6f7b993096c0b80a4a476fe79b766d0b5f379bd17979694491f6",
       "en_sha256": "8823e5562d08d35fc567477f300c3afe951305ffaf156c31c4c170f14568687a",
       "origin": "ai"
@@ -1207,25 +1207,25 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P7_D1].content": {
-      "pl": "Przy wejściu do Lustrzanych Lochów prezentowane są kategorie Darów E.G.O według słów kluczowych.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych.",
       "kr_sha256": "adadaf637f751a08d614eb4e88fad0abf46748c76e2456a8543d77f77f6d8050",
       "en_sha256": "333e4d15b519a5120e160ba2852cfe075f3ed0e2de30ae643a056bfc1787e087",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P7_D2].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P7_D3].content": {
-      "pl": "Dary E.G.O odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
+      "pl": "E.G.O Gift odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
       "kr_sha256": "450fc8c5c089f64b27f9379c1ccd1acb7a3d640fc9c1005685e61d4438eff83a",
       "en_sha256": "802e1edb903f29ea2c0038ff3e655604a88e94898b4fe309221a415789260d5c",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P7_T1].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
@@ -1237,13 +1237,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P8_D2].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O dostępne jako nagrody za walki.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift dostępne jako nagrody za walki.",
       "kr_sha256": "f9d0e349bc9bcffcb0147c40c6564611fe3e3812aae6459e3622bb05c3f2f8e7",
       "en_sha256": "3eb2c78f779818f12fc01257c0279a69400ad3474a3b3bc0570cdac6eba328b7",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P8_D3].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O możliwych do wyboru po pokonaniu bossa tego pakietu.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift możliwych do wyboru po pokonaniu bossa tego pakietu.",
       "kr_sha256": "8ed0288d865b0070991bb9f1082b9b6cc48cf939920ceabd527d4745708d1b98",
       "en_sha256": "ea81e7a1ff34d28a9c7810d64c47c065f062b02c5ad8e47193ff6a170c09d8f2",
       "origin": "ai"
@@ -1261,13 +1261,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P8_D6].content": {
-      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych Darów E.G.O rośnie z 3 do 4. Możesz wybrać z niej 2 Dary E.G.O, lecz nałożone zostaną także 2 Próby.",
+      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych E.G.O Gift rośnie z 3 do 4. Możesz wybrać z niej 2 E.G.O Gift, lecz nałożone zostaną także 2 Próby.",
       "kr_sha256": "01c8cfb000cb61ec9966b9c4538aefb92133365f9e13060d6ecaf4a83c9a3f79",
       "en_sha256": "90521cedc2adc143014c20d0aba4a04c9c23552b9bf27b92e015dd27ae407958",
       "origin": "ai"
     },
     "dataList[id=TutoMD06_P8_D7].content": {
-      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre Dary E.G.O dostępne są wyłącznie na poziomie Hard.",
+      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre E.G.O Gift dostępne są wyłącznie na poziomie Hard.",
       "kr_sha256": "d2645bc1b8be96419ceb01781c74204b30682843689ddd7ccb422279559049d4",
       "en_sha256": "3e1c0572f65e0e07ad0da5f33a645285cf6333d98d67c9621feebafd1a64799a",
       "origin": "ai"
@@ -1351,7 +1351,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P11_D1].content": {
-      "pl": "Po wejściu do Lustrzanych Lochów starcia oraz ścieżki generowane są losowo.",
+      "pl": "Po wejściu do Lochów Lustra starcia oraz ścieżki generowane są losowo.",
       "kr_sha256": "bc57826a40760db146ff4147a7111dc82c6d4a0e2ce3b72f5b0af9f26cfc5d46",
       "en_sha256": "04f0ea93e5c2a1d9691eb87695545059b2da4c95c48a24e9c997c453ba6203c1",
       "origin": "ai"
@@ -1363,13 +1363,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P11_D3].content": {
-      "pl": "Podczas wyprawy przez Lustrzane Lochy zdobywasz Koszt, za który skorzystasz z funkcji Sklepów.",
+      "pl": "Podczas wyprawy przez Lochy Lustra zdobywasz Koszt, za który skorzystasz z funkcji Sklepów.",
       "kr_sha256": "11ad1b546efc64c994d2ee004be62430a3c6853dd2f5b387bc2830a19959054c",
       "en_sha256": "6cb9717604a862ecb766ac285f69a1c52845057591992641b3e1a87e434d81ce",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P11_T1].content": {
-      "pl": "Eksploracja Lustrzanych Lochów",
+      "pl": "Eksploracja Lochów Lustra",
       "kr_sha256": "82f357632a2853ba2cabcee428b0201bdfb173380d72333abd3d5a59657a1b48",
       "en_sha256": "49d41a43e869183a31632bda69398710501978341cccbbda19975f6750a60d4a",
       "origin": "ai"
@@ -1381,7 +1381,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P12_D1].content": {
-      "pl": "Na węzłach walk w Lustrzanych Lochach wyświetlane są skuteczne typy ataków i grzechy oraz liczba Kosztu za ukończenie starcia.",
+      "pl": "Na węzłach walk w Lochach Lustra wyświetlane są skuteczne typy ataków i grzechy oraz liczba Kosztu za ukończenie starcia.",
       "kr_sha256": "b7e2967345d4fb6317774bd9475748ddf49945df87f8273747a156dfd3580237",
       "en_sha256": "b58e57931e4dc60e32984c833a3efd432f78771a109e51321891ce7d26006e41",
       "origin": "ai"
@@ -1393,7 +1393,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P12_D3].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P12_T3].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -1447,13 +1447,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P13_D2].content": {
-      "pl": "W Sklepie wydasz Koszt na zakup Darów E.G.O, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt na zakup E.G.O Gift, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
       "kr_sha256": "87fe222748d1eb8998672b0223d6f62c2f3c84122a3a00cb3ed2e82ecfb3b394",
       "en_sha256": "e0ac33333c78821b88231b157920a98735732f576388e14fe1f6548c18c83284",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P13_D3].content": {
-      "pl": "Możesz też sprzedawać Dary E.G.O za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne Dary E.G.O.",
+      "pl": "Możesz też sprzedawać E.G.O Gift za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne E.G.O Gift.",
       "kr_sha256": "fe2c7f070e79f68188c16484fbab3ed04de7ce3e6cf778c2438518025afd2b8b",
       "en_sha256": "39aa5ce0cae580a3588aae068723d111c1df99da338dc6db3decfc679c2908f3",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P14_D1].content": {
-      "pl": "Sprawdzisz tu receptury Darów E.G.O wymagających określonych składników.",
+      "pl": "Sprawdzisz tu receptury E.G.O Gift wymagających określonych składników.",
       "kr_sha256": "2fd7d23ce1e27fff50a5c2a1211d1ca15014db228746bab15021bc06025e9d52",
       "en_sha256": "2adcb82369589e4ed67fde95277366e012fe11ec50a4729eb1b5926148e93242",
       "origin": "ai"
@@ -1489,7 +1489,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P15_D1].content": {
-      "pl": "Życzenie Gwiazd pozwala wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy Darów E.G.O.",
+      "pl": "Życzenie Gwiazd pozwala wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy E.G.O Gift.",
       "kr_sha256": "0442f0550748df25a610a30714a99b0c817279f1c62b9aa588335a877a38d683",
       "en_sha256": "e6ebd121b7517abc45c14d43c9907ff870bdf7adebca69db8479994a2a47c207",
       "origin": "ai"
@@ -1513,7 +1513,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P16_D2].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "9c0e59e968e41651e091c7d8a3d792269b1d8319443b82b62e9f2e4f08d3f9c8",
       "en_sha256": "d62dd1e985aeb1bbf7670068386380c79c163387542d11bc67c6dddb8d3a1ec2",
       "origin": "ai"
@@ -1525,7 +1525,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P17_D1].content": {
-      "pl": "Po ukończeniu piętra wybierasz Dar E.G.O wraz z powiązanym z nim efektem Próby.",
+      "pl": "Po ukończeniu piętra wybierasz E.G.O Gift wraz z powiązanym z nim efektem Próby.",
       "kr_sha256": "088adcbf0bf2ca6f1c9a12638d7f35220c47c51761fcf6be7f719c1438af4d12",
       "en_sha256": "3029ad1b3664d29cf350dc98123fb2648f9186f0adf283ec31216ff8c3eebd6d",
       "origin": "ai"
@@ -1537,19 +1537,19 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P17_D3].content": {
-      "pl": "Na poziomie Hard możesz wybrać 2 Dary E.G.O, lecz wiąże się to również z wyborem 2 efektów Prób.",
+      "pl": "Na poziomie Hard możesz wybrać 2 E.G.O Gift, lecz wiąże się to również z wyborem 2 efektów Prób.",
       "kr_sha256": "73f96b78696ab6476abeed5d9f12e4a69246442a1e1356157962927f0b67f821",
       "en_sha256": "ab9ee28a956bfd2b9ad5b1e5082096ea60201bd69c88985d3be087a02d124d1c",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P17_T1].content": {
-      "pl": "Dary E.G.O i dodawane Próby",
+      "pl": "E.G.O Gift i dodawane Próby",
       "kr_sha256": "ddecf5eb1a8f8709b1a602cbc2aaeeeb7c4ac30bd6d8fdf9d0ab4a7ed22c9b28",
       "en_sha256": "5c8e8d34a30f9ea2234b3911ffed668a1b74e279d1508e127d4498e29403ae88",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P18_D1].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów wydaj Moduły Enkefaliny, aby odebrać nagrody.",
+      "pl": "Po ukończeniu Lochów Lustra wydaj Moduły Enkefaliny, aby odebrać nagrody.",
       "kr_sha256": "dd30989bddb32df6d1b452585c7f0b930c64bb3e27eba887c8dba43adffccfa7",
       "en_sha256": "92827e6e7f8b13c4d9b1c9c93391956eed1f5b64f1bd2768c1ad7c9610a8a839",
       "origin": "ai"
@@ -1573,7 +1573,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P18_T1].content": {
-      "pl": "Nagrody Lustrzanych Lochów",
+      "pl": "Nagrody Lochów Lustra",
       "kr_sha256": "c4b0c3ea82a6d1342cd80a5b987c6d4c5efbf59f31f5ce1c7761080ddf241b17",
       "en_sha256": "557ca6aa1539e9de71558a0dca0da438feaa138ef08e18efa61e3e4f21b50715",
       "origin": "ai"
@@ -1591,7 +1591,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P1_D1].content": {
-      "pl": "Lustrzane Lochy Sezonu 7 noszą nazwę „Lustro Imion i Pająków”.",
+      "pl": "Lochy Lustra Sezonu 7 noszą nazwę „Lustro Imion i Pająków”.",
       "kr_sha256": "20474504931e290a0956b31fb859f6907dcf233bb5b6c2bf8c915b19fd70039c",
       "en_sha256": "d40b22cd9112bca1430b0a4cb6b5557c6d121afe36196fb7cc6f91b990587658",
       "origin": "ai"
@@ -1609,7 +1609,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P20_D1].content": {
-      "pl": "Wypożyczenie składu pozwala wypróbować Lustrzane Lochy oraz nowe Tożsamości gotową talią niewymagającą rozwoju.",
+      "pl": "Wypożyczenie składu pozwala wypróbować Lochy Lustra oraz nowe Tożsamości gotową talią niewymagającą rozwoju.",
       "kr_sha256": "a7336964159571e6e7daca1d13d7ecf2768a9ae48db563f51f551996ffed794f",
       "en_sha256": "7c6c67a26edde1631d9a7b49930d1e6207969b52a367ca05db01c1ed1b09982d",
       "origin": "ai"
@@ -1627,13 +1627,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P21_D1].content": {
-      "pl": "W okresie wypożyczenia możesz jednorazowo wypożyczyć skład, aby rozegrać Lustrzane Lochy.",
+      "pl": "W okresie wypożyczenia możesz jednorazowo wypożyczyć skład, aby rozegrać Lochy Lustra.",
       "kr_sha256": "08df2c3abdbcb4bc5dbd2a805d308684b47465a615cfde6b7190a888adac58e0",
       "en_sha256": "cbeeb53b45cffbdb22158d0180a4d326cfce80f42e15b27e8747cc423a184e26",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P21_D2].content": {
-      "pl": "Limit wypożyczenia zostaje zużyty w momencie odbioru nagród za ukończenie Lustrzanych Lochów.",
+      "pl": "Limit wypożyczenia zostaje zużyty w momencie odbioru nagród za ukończenie Lochów Lustra.",
       "kr_sha256": "dc51d444ca571eb21bfa426026beec77e94b1a2bbec6259c067e3d4170ce0218",
       "en_sha256": "2c987960fc6177fb68d21873d1752fb09b607d5c08c2fa5ada30c6d144119152",
       "origin": "ai"
@@ -1687,7 +1687,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P25_D1].content": {
-      "pl": "Włączenie Trybu Superpozycji Równoległej pozwala kontynuować wyzwanie Lustrzanych Lochów aż do 10. piętra.",
+      "pl": "Włączenie Trybu Superpozycji Równoległej pozwala kontynuować wyzwanie Lochów Lustra aż do 10. piętra.",
       "kr_sha256": "870e7245a9858d9c51e986a9c62546e8ab5f4624c5d375cab033e8ad01749f82",
       "en_sha256": "1cdd6bc0cc9c9cc821ec9ef95ba23e8af36dafe161e4609dcd8bda6791c97ec4",
       "origin": "ai"
@@ -1735,7 +1735,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P28_D1].content": {
-      "pl": "Zdobycie Osiągnięcia lub ukończenie Lustrzanych Lochów zwiększa Stopień Projekcji.",
+      "pl": "Zdobycie Osiągnięcia lub ukończenie Lochów Lustra zwiększa Stopień Projekcji.",
       "kr_sha256": "19724b7b81bd3253cc93a869a9543d37771fd47976825b149b4b15002a0b7827",
       "en_sha256": "fe174bf2d81b613b808157cdbf76b3a7ac1bce40aa4ff7b558cedf1572e807c0",
       "origin": "ai"
@@ -1771,7 +1771,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P2_D1].content": {
-      "pl": "Co tydzień w Lustrzanych Lochach otrzymujesz\n3 szanse na Cotygodniową Premię.",
+      "pl": "Co tydzień w Lochach Lustra otrzymujesz\n3 szanse na Cotygodniową Premię.",
       "kr_sha256": "34853caae7c86fc44f08f42280508cc5a8b237fb74fbe6e6b811dbe50e6c9b0d",
       "en_sha256": "a1736701105ef51154ee0ddae25bf78ddc95c8e6864942743f9ab0cccf746c46",
       "origin": "ai"
@@ -1783,7 +1783,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P2_D3].content": {
-      "pl": "Jeśli przed ukończeniem Lustrzanych Lochów wszystkie Pakiety Tematyczne zaliczono na poziomie Hard, możesz zużyć naraz 2 lub więcej szans Cotygodniowej Premii i odebrać proporcjonalne nagrody.",
+      "pl": "Jeśli przed ukończeniem Lochów Lustra wszystkie Pakiety Tematyczne zaliczono na poziomie Hard, możesz zużyć naraz 2 lub więcej szans Cotygodniowej Premii i odebrać proporcjonalne nagrody.",
       "kr_sha256": "5c82b2b200533fd6e0ada5e29a30dd6d4726ae4f1b5a0547b1b6715ca87ac917",
       "en_sha256": "cea660002f4af2e291a4a424014cededa7beb75c329248db9c31ff4087a94cde",
       "origin": "ai"
@@ -1801,7 +1801,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P2_D6].content": {
-      "pl": "Ilość zdobywanego Gwiezdnego Blasku rośnie wraz z osiągniętym piętrem oraz liczbą ukończonych pakietów Hard. Dodatkowy Gwiezdny Blask zdobędziesz też za Pakiety Tematyczne Kolei Załamania i Karty Nagród za Walkę.",
+      "pl": "Ilość zdobywanego Gwiezdnego Blasku rośnie wraz z osiągniętym piętrem oraz liczbą ukończonych pakietów Hard. Dodatkowy Gwiezdny Blask zdobędziesz też za Pakiety Tematyczne Lustrzanej Kolei Refrakcyjnej i Karty Nagród za Walkę.",
       "kr_sha256": "b74bad74528a6cbda7e1aca73f3652f758be21493191a4c32ffb2c5f4df15cbd",
       "en_sha256": "36192f125784351c9881d9163f0bd7057be48e2bd444d7ba2858d9be97b89635",
       "origin": "ai"
@@ -1813,7 +1813,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P2_D8].content": {
-      "pl": "Gwiezdny Blask zdobyty z Ekstrakcji jest natychmiast uwzględniany także w trwającej wyprawie Lustrzanych Lochów.",
+      "pl": "Gwiezdny Blask zdobyty z Ekstrakcji jest natychmiast uwzględniany także w trwającej wyprawie Lochów Lustra.",
       "kr_sha256": "728733ea9eeb31c872da579d365a422f968adf4476d98222b035fda9529b3c21",
       "en_sha256": "05e1d488a686b5b0ccd7f73286afb97e6766dd6dd43c2189c9e14f32aff9ee4e",
       "origin": "ai"
@@ -1843,7 +1843,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P31_D1].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów i odbiorze nagród zdobywasz Stopień Projekcji. Jego ilość zależy od przebiegu wyprawy.",
+      "pl": "Po ukończeniu Lochów Lustra i odbiorze nagród zdobywasz Stopień Projekcji. Jego ilość zależy od przebiegu wyprawy.",
       "kr_sha256": "03005f3b23a04ebb3470bc9c19ac16df21c586d86ae06deb16f315bc46f00816",
       "en_sha256": "366ddf2484a1196a879e4c9a7024c76eff0e7bcc943a28dd3b02f8b95c9e5c46",
       "origin": "ai"
@@ -1945,13 +1945,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P3_D2].content": {
-      "pl": "Tutaj przejrzysz Pakiety Tematyczne występujące w Lustrzanych Lochach.\nZbierane są tu wpisy o wybranych podczas wypraw pakietach.",
+      "pl": "Tutaj przejrzysz Pakiety Tematyczne występujące w Lochach Lustra.\nZbierane są tu wpisy o wybranych podczas wypraw pakietach.",
       "kr_sha256": "c54f0ba97d152e8b1f5996f192ef33600d65f135c8b068e7f5e7cbc91b8f3cbe",
       "en_sha256": "d6bfed85fcd3a7da22784acacaa2615ff488274b69a63baecb7ba23b1b79b765",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P3_D3].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lustrzanych Lochach.\nZdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra.\nZdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "eacf802bb9d3199f2b78e5ee15374b2691369f6130da7cf148ccbe2a7b954b80",
       "en_sha256": "6dbf5c4239ec826dbcb41bcb142b13bbfabb557acfb7adab660530c0bcd36faa",
       "origin": "ai"
@@ -1969,7 +1969,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P3_T3].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
@@ -1987,7 +1987,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P4_D3].content": {
-      "pl": "Stopień Synchronizacji Tożsamości oraz stopień Splotu Nici E.G.O nie podlegają jednak korekcie.",
+      "pl": "Stopień Synchronizacji Tożsamości oraz stopień Interpretacji Anomalii E.G.O nie podlegają jednak korekcie.",
       "kr_sha256": "1400d8b3deff22562407cbb91ed80ab2b8d656de1d8a8fb2af5a6032d45b92d5",
       "en_sha256": "5845fa9b6d466da6af73695d4847c35382fb708f6d2ea672e5febe9c6280f3ab",
       "origin": "ai"
@@ -1999,7 +1999,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P5_D1].content": {
-      "pl": "W oknie składu Grzeszników Lustrzanych Lochów sprawdzisz pasek Premii Gwiezdnego Blasku każdej Tożsamości.",
+      "pl": "W oknie składu Grzeszników Lochów Lustra sprawdzisz pasek Premii Gwiezdnego Blasku każdej Tożsamości.",
       "kr_sha256": "c999dec23f52bbb7ce0b81ca964c0e3b698702356d0f9aabf5170eeba04b2168",
       "en_sha256": "7cd4a27b1b20995e71ec4582e038f10eda7c709e237d483dd349b7db6d28ca7f",
       "origin": "ai"
@@ -2017,7 +2017,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P5_D4].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów Premia Gwiezdnego Blasku początkowego składu resetuje się do 0, a wszystkie niewystawione Tożsamości zyskują +1 Premii Gwiezdnego Blasku.",
+      "pl": "Po ukończeniu Lochów Lustra Premia Gwiezdnego Blasku początkowego składu resetuje się do 0, a wszystkie niewystawione Tożsamości zyskują +1 Premii Gwiezdnego Blasku.",
       "kr_sha256": "762020468a7d6f7b993096c0b80a4a476fe79b766d0b5f379bd17979694491f6",
       "en_sha256": "8823e5562d08d35fc567477f300c3afe951305ffaf156c31c4c170f14568687a",
       "origin": "ai"
@@ -2071,49 +2071,49 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P7_D1].content": {
-      "pl": "Przy wejściu do Lustrzanych Lochów prezentowane są kategorie Darów E.G.O według słów kluczowych.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych.",
       "kr_sha256": "adadaf637f751a08d614eb4e88fad0abf46748c76e2456a8543d77f77f6d8050",
       "en_sha256": "333e4d15b519a5120e160ba2852cfe075f3ed0e2de30ae643a056bfc1787e087",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P7_D2].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P7_D3].content": {
-      "pl": "Dary E.G.O odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
+      "pl": "E.G.O Gift odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
       "kr_sha256": "450fc8c5c089f64b27f9379c1ccd1acb7a3d640fc9c1005685e61d4438eff83a",
       "en_sha256": "802e1edb903f29ea2c0038ff3e655604a88e94898b4fe309221a415789260d5c",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P7_T1].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P8_D1].content": {
-      "pl": "Obserwacja Darów E.G.O pozwala wydać Gwiezdny Blask, aby dobrać dodatkowy Dar E.G.O z listy.",
+      "pl": "Obserwacja E.G.O Gift pozwala wydać Gwiezdny Blask, aby dobrać dodatkowy E.G.O Gift z listy.",
       "kr_sha256": "63312fa058be2e95d6b6de18a68795efccdd6b67e30ca5c47e53c842a4201c2a",
       "en_sha256": "ab3a481a8df5459846c2c8571cf2e6e11d65604de36e9d3b08053795b0c5851d",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P8_D2].content": {
-      "pl": "Funkcję Obserwacji Darów E.G.O możesz przełączać (WŁ./WYŁ.).",
+      "pl": "Funkcję Obserwacji E.G.O Gift możesz przełączać (WŁ./WYŁ.).",
       "kr_sha256": "86ee3f59bb92521b3c0c8ece195bf73a0510913ebb2a9bb0e27f2a1e37fa3736",
       "en_sha256": "28badc8fe5379232f279c65aaca36c519d8b1f3da97bc7547e56a39968acfd01",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P8_D3].content": {
-      "pl": "Nie możesz wybrać posiadanego już Daru E.G.O, a wraz z liczbą wybranych Darów E.G.O rośnie koszt do zapłaty.",
+      "pl": "Nie możesz wybrać posiadanego już E.G.O Gift, a wraz z liczbą wybranych E.G.O Gift rośnie koszt do zapłaty.",
       "kr_sha256": "5e9fda6114ab8b73c1e96946bb611125d3c7f23c5e59ebbadb76011d4b4099e6",
       "en_sha256": "cd52d2c360e7f12d07036dface316fa1944ca30176d6278c49664aff2cd7c9ac",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P8_T1].content": {
-      "pl": "Obserwacja Darów E.G.O",
+      "pl": "Obserwacja E.G.O Gift",
       "kr_sha256": "d81216c35cfaf8249bfec24a978f39523a68fdca0a44223175c2ae4dfbc31ab8",
       "en_sha256": "a075b7a76f21b60ace1d73dff4e06b44118e0fd0f978784d00951c9f953554df",
       "origin": "ai"
@@ -2125,13 +2125,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P9_D2].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O dostępne jako nagrody za walki.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift dostępne jako nagrody za walki.",
       "kr_sha256": "f9d0e349bc9bcffcb0147c40c6564611fe3e3812aae6459e3622bb05c3f2f8e7",
       "en_sha256": "3eb2c78f779818f12fc01257c0279a69400ad3474a3b3bc0570cdac6eba328b7",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P9_D3].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O możliwych do wyboru po pokonaniu bossa tego pakietu.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift możliwych do wyboru po pokonaniu bossa tego pakietu.",
       "kr_sha256": "8ed0288d865b0070991bb9f1082b9b6cc48cf939920ceabd527d4745708d1b98",
       "en_sha256": "ea81e7a1ff34d28a9c7810d64c47c065f062b02c5ad8e47193ff6a170c09d8f2",
       "origin": "ai"
@@ -2149,13 +2149,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P9_D6].content": {
-      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych Darów E.G.O rośnie z 3 do 4. Możesz wybrać z niej 2 Dary E.G.O, lecz nałożone zostaną także 2 Próby.",
+      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych E.G.O Gift rośnie z 3 do 4. Możesz wybrać z niej 2 E.G.O Gift, lecz nałożone zostaną także 2 Próby.",
       "kr_sha256": "01c8cfb000cb61ec9966b9c4538aefb92133365f9e13060d6ecaf4a83c9a3f79",
       "en_sha256": "90521cedc2adc143014c20d0aba4a04c9c23552b9bf27b92e015dd27ae407958",
       "origin": "ai"
     },
     "dataList[id=TutoMD07_P9_D7].content": {
-      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre Dary E.G.O dostępne są wyłącznie na poziomie Hard.",
+      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre E.G.O Gift dostępne są wyłącznie na poziomie Hard.",
       "kr_sha256": "d2645bc1b8be96419ceb01781c74204b30682843689ddd7ccb422279559049d4",
       "en_sha256": "3e1c0572f65e0e07ad0da5f33a645285cf6333d98d67c9621feebafd1a64799a",
       "origin": "ai"
@@ -2209,7 +2209,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P11_D1].content": {
-      "pl": "Po wejściu do Lustrzanych Lochów starcia oraz ścieżki generowane są losowo.",
+      "pl": "Po wejściu do Lochów Lustra starcia oraz ścieżki generowane są losowo.",
       "kr_sha256": "bc57826a40760db146ff4147a7111dc82c6d4a0e2ce3b72f5b0af9f26cfc5d46",
       "en_sha256": "04f0ea93e5c2a1d9691eb87695545059b2da4c95c48a24e9c997c453ba6203c1",
       "origin": "ai"
@@ -2221,13 +2221,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P11_D3].content": {
-      "pl": "Podczas wyprawy przez Lustrzane Lochy zdobywasz Koszt, za który skorzystasz z funkcji Sklepów.",
+      "pl": "Podczas wyprawy przez Lochy Lustra zdobywasz Koszt, za który skorzystasz z funkcji Sklepów.",
       "kr_sha256": "11ad1b546efc64c994d2ee004be62430a3c6853dd2f5b387bc2830a19959054c",
       "en_sha256": "6cb9717604a862ecb766ac285f69a1c52845057591992641b3e1a87e434d81ce",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P11_T1].content": {
-      "pl": "Eksploracja Lustrzanych Lochów",
+      "pl": "Eksploracja Lochów Lustra",
       "kr_sha256": "82f357632a2853ba2cabcee428b0201bdfb173380d72333abd3d5a59657a1b48",
       "en_sha256": "49d41a43e869183a31632bda69398710501978341cccbbda19975f6750a60d4a",
       "origin": "ai"
@@ -2239,7 +2239,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P12_D1].content": {
-      "pl": "Na węzłach walk w Lustrzanych Lochach wyświetlane są skuteczne typy ataków i grzechy oraz liczba Kosztu za ukończenie starcia.",
+      "pl": "Na węzłach walk w Lochach Lustra wyświetlane są skuteczne typy ataków i grzechy oraz liczba Kosztu za ukończenie starcia.",
       "kr_sha256": "b7e2967345d4fb6317774bd9475748ddf49945df87f8273747a156dfd3580237",
       "en_sha256": "b58e57931e4dc60e32984c833a3efd432f78771a109e51321891ce7d26006e41",
       "origin": "ai"
@@ -2251,7 +2251,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P12_D3].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -2281,7 +2281,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P12_T3].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -2305,13 +2305,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P13_D2].content": {
-      "pl": "W Sklepie wydasz Koszt na zakup Darów E.G.O, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt na zakup E.G.O Gift, leczenie i wskrzeszanie Grzeszników, zmianę składu lub wymianę umiejętności Tożsamości.",
       "kr_sha256": "87fe222748d1eb8998672b0223d6f62c2f3c84122a3a00cb3ed2e82ecfb3b394",
       "en_sha256": "e0ac33333c78821b88231b157920a98735732f576388e14fe1f6548c18c83284",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P13_D3].content": {
-      "pl": "Możesz też sprzedawać Dary E.G.O za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne Dary E.G.O.",
+      "pl": "Możesz też sprzedawać E.G.O Gift za Koszt albo syntezować je, aby zdobyć jeszcze bardziej przydatne E.G.O Gift.",
       "kr_sha256": "fe2c7f070e79f68188c16484fbab3ed04de7ce3e6cf778c2438518025afd2b8b",
       "en_sha256": "39aa5ce0cae580a3588aae068723d111c1df99da338dc6db3decfc679c2908f3",
       "origin": "ai"
@@ -2329,7 +2329,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P14_D1].content": {
-      "pl": "Sprawdzisz tu receptury Darów E.G.O wymagających określonych składników.",
+      "pl": "Sprawdzisz tu receptury E.G.O Gift wymagających określonych składników.",
       "kr_sha256": "2fd7d23ce1e27fff50a5c2a1211d1ca15014db228746bab15021bc06025e9d52",
       "en_sha256": "2adcb82369589e4ed67fde95277366e012fe11ec50a4729eb1b5926148e93242",
       "origin": "ai"
@@ -2347,7 +2347,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P15_D1].content": {
-      "pl": "Życzenie Gwiazd pozwala wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy Darów E.G.O.",
+      "pl": "Życzenie Gwiazd pozwala wydać dodatkowy Gwiezdny Blask, aby zwiększyć szansę powodzenia Syntezy E.G.O Gift.",
       "kr_sha256": "0442f0550748df25a610a30714a99b0c817279f1c62b9aa588335a877a38d683",
       "en_sha256": "e6ebd121b7517abc45c14d43c9907ff870bdf7adebca69db8479994a2a47c207",
       "origin": "ai"
@@ -2371,7 +2371,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P16_D2].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "9c0e59e968e41651e091c7d8a3d792269b1d8319443b82b62e9f2e4f08d3f9c8",
       "en_sha256": "d62dd1e985aeb1bbf7670068386380c79c163387542d11bc67c6dddb8d3a1ec2",
       "origin": "ai"
@@ -2383,7 +2383,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P17_D1].content": {
-      "pl": "Po ukończeniu piętra wybierasz Dar E.G.O wraz z powiązanym z nim efektem Próby.",
+      "pl": "Po ukończeniu piętra wybierasz E.G.O Gift wraz z powiązanym z nim efektem Próby.",
       "kr_sha256": "088adcbf0bf2ca6f1c9a12638d7f35220c47c51761fcf6be7f719c1438af4d12",
       "en_sha256": "3029ad1b3664d29cf350dc98123fb2648f9186f0adf283ec31216ff8c3eebd6d",
       "origin": "ai"
@@ -2395,19 +2395,19 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P17_D3].content": {
-      "pl": "Na poziomie Hard możesz wybrać 2 Dary E.G.O, lecz wiąże się to również z wyborem 2 efektów Prób.",
+      "pl": "Na poziomie Hard możesz wybrać 2 E.G.O Gift, lecz wiąże się to również z wyborem 2 efektów Prób.",
       "kr_sha256": "73f96b78696ab6476abeed5d9f12e4a69246442a1e1356157962927f0b67f821",
       "en_sha256": "ab9ee28a956bfd2b9ad5b1e5082096ea60201bd69c88985d3be087a02d124d1c",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P17_T1].content": {
-      "pl": "Dary E.G.O i dodawane Próby",
+      "pl": "E.G.O Gift i dodawane Próby",
       "kr_sha256": "ddecf5eb1a8f8709b1a602cbc2aaeeeb7c4ac30bd6d8fdf9d0ab4a7ed22c9b28",
       "en_sha256": "5c8e8d34a30f9ea2234b3911ffed668a1b74e279d1508e127d4498e29403ae88",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P18_D1].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów wydaj Moduły Enkefaliny, aby odebrać nagrody.",
+      "pl": "Po ukończeniu Lochów Lustra wydaj Moduły Enkefaliny, aby odebrać nagrody.",
       "kr_sha256": "dd30989bddb32df6d1b452585c7f0b930c64bb3e27eba887c8dba43adffccfa7",
       "en_sha256": "92827e6e7f8b13c4d9b1c9c93391956eed1f5b64f1bd2768c1ad7c9610a8a839",
       "origin": "ai"
@@ -2431,7 +2431,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P18_T1].content": {
-      "pl": "Nagrody Lustrzanych Lochów",
+      "pl": "Nagrody Lochów Lustra",
       "kr_sha256": "c4b0c3ea82a6d1342cd80a5b987c6d4c5efbf59f31f5ce1c7761080ddf241b17",
       "en_sha256": "557ca6aa1539e9de71558a0dca0da438feaa138ef08e18efa61e3e4f21b50715",
       "origin": "ai"
@@ -2449,7 +2449,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P1_D1].content": {
-      "pl": "Lustrzane Lochy Sezonu 8 noszą nazwę „Lustro Sisyphe”.",
+      "pl": "Lochy Lustra Sezonu 8 noszą nazwę „Lustro Sisyphe”.",
       "kr_sha256": "9dacc7b07d0208f46f6a81195b8dc81d86b67df17c3ab7b3384d9c74e5ddd22d",
       "en_sha256": "40d7868a2e2fcf855542bb7c61e1d4f3499f40e4373557bd1186f62a63267427",
       "origin": "ai"
@@ -2467,7 +2467,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P20_D1].content": {
-      "pl": "Wypożyczenie składu pozwala wypróbować Lustrzane Lochy oraz nowe Tożsamości gotową talią niewymagającą rozwoju.",
+      "pl": "Wypożyczenie składu pozwala wypróbować Lochy Lustra oraz nowe Tożsamości gotową talią niewymagającą rozwoju.",
       "kr_sha256": "a7336964159571e6e7daca1d13d7ecf2768a9ae48db563f51f551996ffed794f",
       "en_sha256": "7c6c67a26edde1631d9a7b49930d1e6207969b52a367ca05db01c1ed1b09982d",
       "origin": "ai"
@@ -2485,13 +2485,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P21_D1].content": {
-      "pl": "W okresie wypożyczenia możesz jednorazowo wypożyczyć skład, aby rozegrać Lustrzane Lochy.",
+      "pl": "W okresie wypożyczenia możesz jednorazowo wypożyczyć skład, aby rozegrać Lochy Lustra.",
       "kr_sha256": "08df2c3abdbcb4bc5dbd2a805d308684b47465a615cfde6b7190a888adac58e0",
       "en_sha256": "cbeeb53b45cffbdb22158d0180a4d326cfce80f42e15b27e8747cc423a184e26",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P21_D2].content": {
-      "pl": "Limit wypożyczenia zostaje zużyty w momencie odbioru nagród za ukończenie Lustrzanych Lochów.",
+      "pl": "Limit wypożyczenia zostaje zużyty w momencie odbioru nagród za ukończenie Lochów Lustra.",
       "kr_sha256": "dc51d444ca571eb21bfa426026beec77e94b1a2bbec6259c067e3d4170ce0218",
       "en_sha256": "2c987960fc6177fb68d21873d1752fb09b607d5c08c2fa5ada30c6d144119152",
       "origin": "ai"
@@ -2545,7 +2545,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P25_D1].content": {
-      "pl": "Włączenie Trybu Superpozycji Równoległej pozwala kontynuować wyzwanie Lustrzanych Lochów aż do 10. piętra.",
+      "pl": "Włączenie Trybu Superpozycji Równoległej pozwala kontynuować wyzwanie Lochów Lustra aż do 10. piętra.",
       "kr_sha256": "870e7245a9858d9c51e986a9c62546e8ab5f4624c5d375cab033e8ad01749f82",
       "en_sha256": "1cdd6bc0cc9c9cc821ec9ef95ba23e8af36dafe161e4609dcd8bda6791c97ec4",
       "origin": "ai"
@@ -2593,7 +2593,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P28_D1].content": {
-      "pl": "Zdobycie Osiągnięcia lub ukończenie Lustrzanych Lochów zwiększa Stopień Projekcji.",
+      "pl": "Zdobycie Osiągnięcia lub ukończenie Lochów Lustra zwiększa Stopień Projekcji.",
       "kr_sha256": "19724b7b81bd3253cc93a869a9543d37771fd47976825b149b4b15002a0b7827",
       "en_sha256": "fe174bf2d81b613b808157cdbf76b3a7ac1bce40aa4ff7b558cedf1572e807c0",
       "origin": "ai"
@@ -2629,7 +2629,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P2_D1].content": {
-      "pl": "Co tydzień w Lustrzanych Lochach otrzymujesz\n3 szanse na Cotygodniową Premię.",
+      "pl": "Co tydzień w Lochach Lustra otrzymujesz\n3 szanse na Cotygodniową Premię.",
       "kr_sha256": "34853caae7c86fc44f08f42280508cc5a8b237fb74fbe6e6b811dbe50e6c9b0d",
       "en_sha256": "a1736701105ef51154ee0ddae25bf78ddc95c8e6864942743f9ab0cccf746c46",
       "origin": "ai"
@@ -2641,7 +2641,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P2_D3].content": {
-      "pl": "Jeśli przed ukończeniem Lustrzanych Lochów wszystkie Pakiety Tematyczne zaliczono na poziomie Hard, możesz zużyć naraz 2 lub więcej szans Cotygodniowej Premii i odebrać proporcjonalne nagrody.",
+      "pl": "Jeśli przed ukończeniem Lochów Lustra wszystkie Pakiety Tematyczne zaliczono na poziomie Hard, możesz zużyć naraz 2 lub więcej szans Cotygodniowej Premii i odebrać proporcjonalne nagrody.",
       "kr_sha256": "5c82b2b200533fd6e0ada5e29a30dd6d4726ae4f1b5a0547b1b6715ca87ac917",
       "en_sha256": "cea660002f4af2e291a4a424014cededa7beb75c329248db9c31ff4087a94cde",
       "origin": "ai"
@@ -2659,7 +2659,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P2_D6].content": {
-      "pl": "Ilość zdobywanego Gwiezdnego Blasku rośnie wraz z osiągniętym piętrem oraz liczbą ukończonych pakietów Hard. Dodatkowy Gwiezdny Blask zdobędziesz też za Pakiety Tematyczne Kolei Załamania i Karty Nagród za Walkę.",
+      "pl": "Ilość zdobywanego Gwiezdnego Blasku rośnie wraz z osiągniętym piętrem oraz liczbą ukończonych pakietów Hard. Dodatkowy Gwiezdny Blask zdobędziesz też za Pakiety Tematyczne Lustrzanej Kolei Refrakcyjnej i Karty Nagród za Walkę.",
       "kr_sha256": "b74bad74528a6cbda7e1aca73f3652f758be21493191a4c32ffb2c5f4df15cbd",
       "en_sha256": "36192f125784351c9881d9163f0bd7057be48e2bd444d7ba2858d9be97b89635",
       "origin": "ai"
@@ -2671,7 +2671,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P2_D8].content": {
-      "pl": "Gwiezdny Blask zdobyty z Ekstrakcji jest natychmiast uwzględniany także w trwającej wyprawie Lustrzanych Lochów.",
+      "pl": "Gwiezdny Blask zdobyty z Ekstrakcji jest natychmiast uwzględniany także w trwającej wyprawie Lochów Lustra.",
       "kr_sha256": "728733ea9eeb31c872da579d365a422f968adf4476d98222b035fda9529b3c21",
       "en_sha256": "05e1d488a686b5b0ccd7f73286afb97e6766dd6dd43c2189c9e14f32aff9ee4e",
       "origin": "ai"
@@ -2701,7 +2701,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P31_D1].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów i odbiorze nagród zdobywasz Stopień Projekcji. Jego ilość zależy od przebiegu wyprawy.",
+      "pl": "Po ukończeniu Lochów Lustra i odbiorze nagród zdobywasz Stopień Projekcji. Jego ilość zależy od przebiegu wyprawy.",
       "kr_sha256": "03005f3b23a04ebb3470bc9c19ac16df21c586d86ae06deb16f315bc46f00816",
       "en_sha256": "366ddf2484a1196a879e4c9a7024c76eff0e7bcc943a28dd3b02f8b95c9e5c46",
       "origin": "ai"
@@ -2803,13 +2803,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P3_D2].content": {
-      "pl": "Tutaj przejrzysz Pakiety Tematyczne występujące w Lustrzanych Lochach.\nZbierane są tu wpisy o wybranych podczas wypraw pakietach.",
+      "pl": "Tutaj przejrzysz Pakiety Tematyczne występujące w Lochach Lustra.\nZbierane są tu wpisy o wybranych podczas wypraw pakietach.",
       "kr_sha256": "c54f0ba97d152e8b1f5996f192ef33600d65f135c8b068e7f5e7cbc91b8f3cbe",
       "en_sha256": "d6bfed85fcd3a7da22784acacaa2615ff488274b69a63baecb7ba23b1b79b765",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P3_D3].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lustrzanych Lochach.\nZdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra.\nZdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "eacf802bb9d3199f2b78e5ee15374b2691369f6130da7cf148ccbe2a7b954b80",
       "en_sha256": "6dbf5c4239ec826dbcb41bcb142b13bbfabb557acfb7adab660530c0bcd36faa",
       "origin": "ai"
@@ -2827,7 +2827,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P3_T3].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
@@ -2845,7 +2845,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P4_D3].content": {
-      "pl": "Stopień Synchronizacji Tożsamości oraz stopień Splotu Nici E.G.O nie podlegają jednak korekcie.",
+      "pl": "Stopień Synchronizacji Tożsamości oraz stopień Interpretacji Anomalii E.G.O nie podlegają jednak korekcie.",
       "kr_sha256": "1400d8b3deff22562407cbb91ed80ab2b8d656de1d8a8fb2af5a6032d45b92d5",
       "en_sha256": "5845fa9b6d466da6af73695d4847c35382fb708f6d2ea672e5febe9c6280f3ab",
       "origin": "ai"
@@ -2857,7 +2857,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P5_D1].content": {
-      "pl": "W oknie składu Grzeszników Lustrzanych Lochów sprawdzisz pasek Premii Gwiezdnego Blasku każdej Tożsamości.",
+      "pl": "W oknie składu Grzeszników Lochów Lustra sprawdzisz pasek Premii Gwiezdnego Blasku każdej Tożsamości.",
       "kr_sha256": "c999dec23f52bbb7ce0b81ca964c0e3b698702356d0f9aabf5170eeba04b2168",
       "en_sha256": "7cd4a27b1b20995e71ec4582e038f10eda7c709e237d483dd349b7db6d28ca7f",
       "origin": "ai"
@@ -2875,7 +2875,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P5_D4].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów Premia Gwiezdnego Blasku początkowego składu resetuje się do 0, a wszystkie niewystawione Tożsamości zyskują +1 Premii Gwiezdnego Blasku.",
+      "pl": "Po ukończeniu Lochów Lustra Premia Gwiezdnego Blasku początkowego składu resetuje się do 0, a wszystkie niewystawione Tożsamości zyskują +1 Premii Gwiezdnego Blasku.",
       "kr_sha256": "762020468a7d6f7b993096c0b80a4a476fe79b766d0b5f379bd17979694491f6",
       "en_sha256": "8823e5562d08d35fc567477f300c3afe951305ffaf156c31c4c170f14568687a",
       "origin": "ai"
@@ -2929,49 +2929,49 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P7_D1].content": {
-      "pl": "Przy wejściu do Lustrzanych Lochów prezentowane są kategorie Darów E.G.O według słów kluczowych.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych.",
       "kr_sha256": "adadaf637f751a08d614eb4e88fad0abf46748c76e2456a8543d77f77f6d8050",
       "en_sha256": "333e4d15b519a5120e160ba2852cfe075f3ed0e2de30ae643a056bfc1787e087",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P7_D2].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P7_D3].content": {
-      "pl": "Dary E.G.O odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
+      "pl": "E.G.O Gift odpowiadające wybranemu na tym etapie słowu kluczowemu będą pojawiać się częściej podczas wyprawy.",
       "kr_sha256": "450fc8c5c089f64b27f9379c1ccd1acb7a3d640fc9c1005685e61d4438eff83a",
       "en_sha256": "802e1edb903f29ea2c0038ff3e655604a88e94898b4fe309221a415789260d5c",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P7_T1].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P8_D1].content": {
-      "pl": "Obserwacja Darów E.G.O pozwala wydać Gwiezdny Blask, aby dobrać dodatkowy Dar E.G.O z listy.",
+      "pl": "Obserwacja E.G.O Gift pozwala wydać Gwiezdny Blask, aby dobrać dodatkowy E.G.O Gift z listy.",
       "kr_sha256": "63312fa058be2e95d6b6de18a68795efccdd6b67e30ca5c47e53c842a4201c2a",
       "en_sha256": "ab3a481a8df5459846c2c8571cf2e6e11d65604de36e9d3b08053795b0c5851d",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P8_D2].content": {
-      "pl": "Funkcję Obserwacji Darów E.G.O możesz przełączać (WŁ./WYŁ.).",
+      "pl": "Funkcję Obserwacji E.G.O Gift możesz przełączać (WŁ./WYŁ.).",
       "kr_sha256": "86ee3f59bb92521b3c0c8ece195bf73a0510913ebb2a9bb0e27f2a1e37fa3736",
       "en_sha256": "92298d72c3218d0cbedc962bec20acf2d34544d00d23436d333f43836fa120ac",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P8_D3].content": {
-      "pl": "Nie możesz wybrać posiadanego już Daru E.G.O, a wraz z liczbą wybranych Darów E.G.O rośnie koszt do zapłaty.",
+      "pl": "Nie możesz wybrać posiadanego już E.G.O Gift, a wraz z liczbą wybranych E.G.O Gift rośnie koszt do zapłaty.",
       "kr_sha256": "5e9fda6114ab8b73c1e96946bb611125d3c7f23c5e59ebbadb76011d4b4099e6",
       "en_sha256": "cd52d2c360e7f12d07036dface316fa1944ca30176d6278c49664aff2cd7c9ac",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P8_T1].content": {
-      "pl": "Obserwacja Darów E.G.O",
+      "pl": "Obserwacja E.G.O Gift",
       "kr_sha256": "d81216c35cfaf8249bfec24a978f39523a68fdca0a44223175c2ae4dfbc31ab8",
       "en_sha256": "a075b7a76f21b60ace1d73dff4e06b44118e0fd0f978784d00951c9f953554df",
       "origin": "ai"
@@ -2983,13 +2983,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P9_D2].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O dostępne jako nagrody za walki.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift dostępne jako nagrody za walki.",
       "kr_sha256": "f9d0e349bc9bcffcb0147c40c6564611fe3e3812aae6459e3622bb05c3f2f8e7",
       "en_sha256": "3eb2c78f779818f12fc01257c0279a69400ad3474a3b3bc0570cdac6eba328b7",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P9_D3].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O możliwych do wyboru po pokonaniu bossa tego pakietu.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift możliwych do wyboru po pokonaniu bossa tego pakietu.",
       "kr_sha256": "8ed0288d865b0070991bb9f1082b9b6cc48cf939920ceabd527d4745708d1b98",
       "en_sha256": "ea81e7a1ff34d28a9c7810d64c47c065f062b02c5ad8e47193ff6a170c09d8f2",
       "origin": "ai"
@@ -3007,13 +3007,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P9_D6].content": {
-      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych Darów E.G.O rośnie z 3 do 4. Możesz wybrać z niej 2 Dary E.G.O, lecz nałożone zostaną także 2 Próby.",
+      "pl": "W Pakietach Tematycznych Hard po pokonaniu bossa piętra lista proponowanych E.G.O Gift rośnie z 3 do 4. Możesz wybrać z niej 2 E.G.O Gift, lecz nałożone zostaną także 2 Próby.",
       "kr_sha256": "01c8cfb000cb61ec9966b9c4538aefb92133365f9e13060d6ecaf4a83c9a3f79",
       "en_sha256": "90521cedc2adc143014c20d0aba4a04c9c23552b9bf27b92e015dd27ae407958",
       "origin": "ai"
     },
     "dataList[id=TutoMD08_P9_D7].content": {
-      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre Dary E.G.O dostępne są wyłącznie na poziomie Hard.",
+      "pl": "Na poziomie Hard może pojawić się Wzmocniony Sklep,\na niektóre E.G.O Gift dostępne są wyłącznie na poziomie Hard.",
       "kr_sha256": "d2645bc1b8be96419ceb01781c74204b30682843689ddd7ccb422279559049d4",
       "en_sha256": "3e1c0572f65e0e07ad0da5f33a645285cf6333d98d67c9621feebafd1a64799a",
       "origin": "ai"
@@ -3037,7 +3037,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_01_desc_01].content": {
-      "pl": "Lustrzane Lochy Sezonu 4 noszą nazwę „Lustro Wichury”.",
+      "pl": "Lochy Lustra Sezonu 4 noszą nazwę „Lustro Wichury”.",
       "kr_sha256": "165d499c1b5dc65bcae4e113b14fdf9713716c144c9874520054434c653f4e87",
       "en_sha256": "80d209d119e38f93cd36663f21a285c7717e7eef023ab73aae7e876d91e43c0b",
       "origin": "ai"
@@ -3055,7 +3055,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_02_desc_01].content": {
-      "pl": "W Lustrzanych Lochach dostępna jest Cotygodniowa Premia. Wykorzystanie jej szansy przy odbiorze nagród znacznie zwiększa zdobywane łupy.",
+      "pl": "W Lochach Lustra dostępna jest Cotygodniowa Premia. Wykorzystanie jej szansy przy odbiorze nagród znacznie zwiększa zdobywane łupy.",
       "kr_sha256": "64e5477b5cee2187a91ef48ecf7aafa7d27bf99213dcef995af685c6227488fd",
       "en_sha256": "4e8ff0957eeb3ed5c818c56891d0fb2f0b5889d591dba6c4c58cb0922eebd7bb",
       "origin": "ai"
@@ -3091,19 +3091,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_03_desc_02].content": {
-      "pl": "Wykorzystaj Gwiezdny Blask zdobywany za kończenie Lustrzanych Lochów, aby odblokować rozmaite wzmocnienia ułatwiające wyprawy.",
+      "pl": "Wykorzystaj Gwiezdny Blask zdobywany za kończenie Lochów Lustra, aby odblokować rozmaite wzmocnienia ułatwiające wyprawy.",
       "kr_sha256": "d6f68edd031a61769f42831d96ebe5cece0b9d69d3fe8777ba363edfe56f1b25",
       "en_sha256": "2c78ebad019f7b30f25c3619187c61331e008d7d4473ce56e1d2d2f00f554b89",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_03_desc_03].content": {
-      "pl": "Tutaj przejrzysz Pakiety Tematyczne pięter występujące w Lustrzanych Lochach. Zbierane są tu wpisy o wybranych podczas wypraw motywach.",
+      "pl": "Tutaj przejrzysz Pakiety Tematyczne pięter występujące w Lochach Lustra. Zbierane są tu wpisy o wybranych podczas wypraw motywach.",
       "kr_sha256": "5f463317c6eab279c394b7891907fad32210c4f024ba612c03b0d46bfa17b435",
       "en_sha256": "55815990bdb07b130288a1ab1fe6c77447ac0dfa27fd4a50efd64c6ff596b0d7",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_03_desc_04].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lustrzanych Lochach. Zdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra. Zdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "41b3eb508462286779eb7a8d00636fefa1217d53fa7fc733ee66f10eecb47fb4",
       "en_sha256": "1167e375eb22d14f9567166cabeac871717453891573e2fcdb92555568dee19c",
       "origin": "ai"
@@ -3127,13 +3127,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_03_title_04].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_04_desc_01].content": {
-      "pl": "Im więcej wzmocnień startowych aktywujesz, tym większa szansa na zdobycie pomocnych Darów E.G.O w trakcie wyprawy.",
+      "pl": "Im więcej wzmocnień startowych aktywujesz, tym większa szansa na zdobycie pomocnych E.G.O Gift w trakcie wyprawy.",
       "kr_sha256": "c92cb8ab8c4bfede0944b0744fe2551f7503f4adcd8ec270e915a889862dd3fb",
       "en_sha256": "c922ad03ea1bab6fa623e4ed188ef099e6b2022a1d54aceb938d09fc52dcad8b",
       "origin": "ai"
@@ -3145,7 +3145,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_04_desc_03].content": {
-      "pl": "Gwiezdny Blask zdobywasz za ukończenie Lustrzanych Lochów.",
+      "pl": "Gwiezdny Blask zdobywasz za ukończenie Lochów Lustra.",
       "kr_sha256": "ead66955701674d358e4ecaa7596ebf48ecbbe5948bf9e0b3e2c0e00c3bfeee7",
       "en_sha256": "f9865d7976989235cfdb908826f773f7e4cfb349162460a0e1485d16f9c62a9d",
       "origin": "ai"
@@ -3169,31 +3169,31 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_05_desc_01].content": {
-      "pl": "Przy wejściu do Lustrzanych Lochów prezentowane są kategorie Darów E.G.O według słów kluczowych. Początkowo dostępna jest tylko kategoria losowa, lecz kolejne odblokujesz poprzez wzmocnienia startowe.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowane są kategorie E.G.O Gift według słów kluczowych. Początkowo dostępna jest tylko kategoria losowa, lecz kolejne odblokujesz poprzez wzmocnienia startowe.",
       "kr_sha256": "c69e26f487d0c63d5ce6dafd825cb43f9b5affbd689af23494d6dcf12de9341b",
       "en_sha256": "2fa7b3fabab62ba9fc59b7d379f66020731e73cfca00826189b942f42783c9cf",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_05_desc_02].content": {
-      "pl": "Pula Darów E.G.O w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle Darów E.G.O, na ile pozwala twój limit.",
+      "pl": "Pula E.G.O Gift w każdej kategorii słowa kluczowego jest stała; z wybranej kategorii możesz dobrać tyle E.G.O Gift, na ile pozwala twój limit.",
       "kr_sha256": "93b775dfc8482067f5596852142145cca33cb9f10e2446d948ce5798adde72d6",
       "en_sha256": "d5b5c2a3aa0c88d99293f78e885eef9f9ade73994d46dce0435c7a6787316e4b",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_05_desc_03].content": {
-      "pl": "Ukończenie Lustrzanych Lochów z kategorią Darów E.G.O niewybraną w bezpośrednio poprzedzającej wyprawie zapewnia dodatkowy Gwiezdny Blask.",
+      "pl": "Ukończenie Lochów Lustra z kategorią E.G.O Gift niewybraną w bezpośrednio poprzedzającej wyprawie zapewnia dodatkowy Gwiezdny Blask.",
       "kr_sha256": "a5f835b29dc7f0d6514f3cc979d785c3dfdfe0efb7a4872c4ed23dee5f61d7be",
       "en_sha256": "f6da66bbe2accc005e485a43a1b74f74c13636bc568a2f3604af9b0df6aec6ad",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_05_title_01].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_06_desc_01].content": {
-      "pl": "Wybierz i ustaw Grzeszników, którzy wezmą udział w wyprawie do Lustrzanych Lochów.",
+      "pl": "Wybierz i ustaw Grzeszników, którzy wezmą udział w wyprawie do Lochów Lustra.",
       "kr_sha256": "3f02457d6082b9d2c6763572885a4ea05aaa2c297686ba86401825c61625f2e7",
       "en_sha256": "eba61b1eaf34879407f561bf6f57b8b49b043c5c496f02ec87e5cf39a3ab81ec",
       "origin": "ai"
@@ -3223,7 +3223,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_07_desc_01].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów cały Pasek Odpoczynku wystawionych Tożsamości zostaje zużyty, a jego suma zapewnia dodatkowy Gwiezdny Blask.",
+      "pl": "Po ukończeniu Lochów Lustra cały Pasek Odpoczynku wystawionych Tożsamości zostaje zużyty, a jego suma zapewnia dodatkowy Gwiezdny Blask.",
       "kr_sha256": "942db1c68e7db9d28674cc45ec6f25a1be171d2a6452ab9f95e38da54d47ba50",
       "en_sha256": "41110ba5a361a12602d63ce060c3936b8053410d51d722cc65f72c7f795e1f78",
       "origin": "ai"
@@ -3247,7 +3247,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_08_desc_01].content": {
-      "pl": "Po zakończeniu ustawiania Tożsamości i E.G.O naciśnij przycisk potwierdzenia, aby wejść do Lustrzanych Lochów.",
+      "pl": "Po zakończeniu ustawiania Tożsamości i E.G.O naciśnij przycisk potwierdzenia, aby wejść do Lochów Lustra.",
       "kr_sha256": "02580f16e5adfb4d77e1bb782f2a442f20274573a3796f6e27237f7d8b578832",
       "en_sha256": "d0cca0e2b7dc07244cdf8e68e49119827553a58f024cccc386eacb4ec21b13a8",
       "origin": "ai"
@@ -3259,7 +3259,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_08_title_01].content": {
-      "pl": "Wejście do Lustrzanych Lochów",
+      "pl": "Wejście do Lochów Lustra",
       "kr_sha256": "1a8f28e2c2b4acc60129a6602789374a9678756ee59a91784e743b6b410a73d4",
       "en_sha256": "68164dfa49f1f06f7e57ef58af597f976d90e471d03ef7459a3f115a6025b783",
       "origin": "ai"
@@ -3271,19 +3271,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_09_desc_02].content": {
-      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz Dary E.G.O z tego pakietu.",
+      "pl": "Przycisk w prawym górnym rogu każdego Pakietu Tematycznego pozwala sprawdzić możliwych bossów oraz E.G.O Gift z tego pakietu.",
       "kr_sha256": "0d2d0cc68ca89bea78191bef4d167c1de528f976cc26ab60b2b31d71d8d00a61",
       "en_sha256": "0283fa39da239eafe24c8a5524746c1eeb797b1ab6d5f17e1cef9cf2cf3d1ba8",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_09_desc_03].content": {
-      "pl": "U dołu Pakietu Tematycznego widnieje lista Darów E.G.O do wyboru po pokonaniu bossa danego piętra.",
+      "pl": "U dołu Pakietu Tematycznego widnieje lista E.G.O Gift do wyboru po pokonaniu bossa danego piętra.",
       "kr_sha256": "1d2611ebb06d80e5c34fd7cd288f6f2a47e632c693aac7e07942cb45e197158e",
       "en_sha256": "f921709adc97122387ff4edd4d7531b19c2e65d1bf04b80f817b9b51ea047972",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_09_desc_04].content": {
-      "pl": "Każdy motyw piętra ma określoną pulę wrogów, Darów E.G.O oraz wydarzeń — najkorzystniej wybierać Pakiety Tematyczne z przeciwnikami podatnymi na twój obecny skład lub zawierające potrzebne drużynie Dary E.G.O.",
+      "pl": "Każdy motyw piętra ma określoną pulę wrogów, E.G.O Gift oraz wydarzeń — najkorzystniej wybierać Pakiety Tematyczne z przeciwnikami podatnymi na twój obecny skład lub zawierające potrzebne drużynie E.G.O Gift.",
       "kr_sha256": "8a254addc00c2679f62b34cf6e32096a7287dcf95984c16f4b15330b8fb281f5",
       "en_sha256": "16e89dfa1a28a6dcd1fff8f9aadbab1c1313249a1996c3c7254a93b8fda0bea4",
       "origin": "ai"
@@ -3295,7 +3295,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_10_desc_01].content": {
-      "pl": "Po wejściu do Lustrzanych Lochów komnaty oraz ścieżki generowane są losowo.",
+      "pl": "Po wejściu do Lochów Lustra komnaty oraz ścieżki generowane są losowo.",
       "kr_sha256": "dc56ea903cfe6dcf59ac0b4ee78ae3e1af6e2aa2da3480f99d0771e1c42edc30",
       "en_sha256": "58ece87c4aa353f393b5168b331990b09e02e69ca8db7405aa35d07c952366ca",
       "origin": "ai"
@@ -3313,7 +3313,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_10_title_01].content": {
-      "pl": "Eksploracja Lustrzanych Lochów",
+      "pl": "Eksploracja Lochów Lustra",
       "kr_sha256": "82f357632a2853ba2cabcee428b0201bdfb173380d72333abd3d5a59657a1b48",
       "en_sha256": "49d41a43e869183a31632bda69398710501978341cccbbda19975f6750a60d4a",
       "origin": "ai"
@@ -3325,13 +3325,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_11_desc_01].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_11_desc_02].content": {
-      "pl": "Pod węzłami walk w Lustrzanych Lochach wyświetlane są typy ataków i grzechy skuteczne na danym etapie.",
+      "pl": "Pod węzłami walk w Lochach Lustra wyświetlane są typy ataków i grzechy skuteczne na danym etapie.",
       "kr_sha256": "9532a2898a8122f7f9b9dbd4ed4117a7b1ddf9f2fefff92bc5c5c3ffa0892bdc",
       "en_sha256": "51ab6a73be20afc292fb18a7029117f6c8b877c2f3eb6371fbbb68fe9edd3f34",
       "origin": "ai"
@@ -3343,7 +3343,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_11_title_01].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -3361,13 +3361,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_12_desc_01].content": {
-      "pl": "W Sklepie możesz wydawać Koszt, aby kupować Dary E.G.O, leczyć sojuszników, dobierać skład lub wzmacniać wskazane Tożsamości.",
+      "pl": "W Sklepie możesz wydawać Koszt, aby kupować E.G.O Gift, leczyć sojuszników, dobierać skład lub wzmacniać wskazane Tożsamości.",
       "kr_sha256": "fcbf58965eee0e0dbb6b70e8e9e02d34f6721c921dfa61098c0410473529bf9c",
       "en_sha256": "c70a44ac7a39670ff91dda3b640e5d5f69ff34344dd787fc2d7a7006c6993c1f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_12_desc_02].content": {
-      "pl": "W Sklepie możesz sprzedawać nieużywane Dary E.G.O, aby zyskać Koszt.",
+      "pl": "W Sklepie możesz sprzedawać nieużywane E.G.O Gift, aby zyskać Koszt.",
       "kr_sha256": "ea2e706b1a29d4a33be7e2d442bf3d7b6ebaa80701a3633a14a06016e6dc1200",
       "en_sha256": "6baa4f6f636e36d17787a9b5f59198f41c1308f9d58ad3b6281805ecef1f77f1",
       "origin": "ai"
@@ -3379,13 +3379,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_13_desc_01].content": {
-      "pl": "Na Przystanku Odpoczynku możesz wydać Koszt na leczenie sojuszników, dobór składu oraz ulepszanie Darów E.G.O.",
+      "pl": "Na Przystanku Odpoczynku możesz wydać Koszt na leczenie sojuszników, dobór składu oraz ulepszanie E.G.O Gift.",
       "kr_sha256": "ab4e666c0aae100ff65dda1537897a2b795a0320aaa62861e3e8b87a3b91302d",
       "en_sha256": "fac0d0fbb7c757c2d0f6fb6799dc4141d6618556f6606de2e0ddd488f09e7290",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_13_desc_02].content": {
-      "pl": "Możesz też syntezować Dary E.G.O, aby spróbować zdobyć inny Dar E.G.O.",
+      "pl": "Możesz też syntezować E.G.O Gift, aby spróbować zdobyć inny E.G.O Gift.",
       "kr_sha256": "e9cdab196500c702ce50c70d8fee8e25d02a88b1d5eeb05ea1bc1d170a2ce618",
       "en_sha256": "0c74f533a5cb2b364a354b44765c830cd6d0611e0b0ee4337c5cd6bda4b1f590",
       "origin": "ai"
@@ -3403,7 +3403,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_14_desc_02].content": {
-      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, Dary E.G.O lub zasoby E.G.O.",
+      "pl": "Z Kart Nagród za Walkę zdobędziesz Koszt, Gwiezdny Blask, E.G.O Gift lub zasoby E.G.O.",
       "kr_sha256": "fb9817db0549c8a25da28c3c2c653b75ce529b9aa3e52c3c2c147355644251dc",
       "en_sha256": "d62dd1e985aeb1bbf7670068386380c79c163387542d11bc67c6dddb8d3a1ec2",
       "origin": "ai"
@@ -3415,7 +3415,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_15_desc_01].content": {
-      "pl": "Po ukończeniu piętra wraz z Darem E.G.O nakładane jest powiązane z nim losowe wzmocnienie wrogów.",
+      "pl": "Po ukończeniu piętra wraz z E.G.O Gift nakładane jest powiązane z nim losowe wzmocnienie wrogów.",
       "kr_sha256": "d8912a3366d47a6146804485be8b197ead68201b76fdf50d56a0d4b72f6b0cd6",
       "en_sha256": "ce164aea948367f612fcb9d2503d6f6672a5b5539d782c09ba1d821bc0a011db",
       "origin": "ai"
@@ -3433,7 +3433,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_16_desc_01].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów wydaj Moduły Enkefaliny, aby odebrać nagrody.",
+      "pl": "Po ukończeniu Lochów Lustra wydaj Moduły Enkefaliny, aby odebrać nagrody.",
       "kr_sha256": "dd30989bddb32df6d1b452585c7f0b930c64bb3e27eba887c8dba43adffccfa7",
       "en_sha256": "92827e6e7f8b13c4d9b1c9c93391956eed1f5b64f1bd2768c1ad7c9610a8a839",
       "origin": "ai"
@@ -3445,7 +3445,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon04_page_16_title_01].content": {
-      "pl": "Nagrody Lustrzanych Lochów",
+      "pl": "Nagrody Lochów Lustra",
       "kr_sha256": "c4b0c3ea82a6d1342cd80a5b987c6d4c5efbf59f31f5ce1c7761080ddf241b17",
       "en_sha256": "557ca6aa1539e9de71558a0dca0da438feaa138ef08e18efa61e3e4f21b50715",
       "origin": "ai"

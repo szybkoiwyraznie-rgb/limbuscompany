@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=40000301].levelList[level=1].name": {
-      "pl": "With Love!",
+      "pl": "Z miłością!",
       "kr_sha256": "82744ceff18186d629f3cc6dbb951dbf1c89120a29fdbe035280dd21b7c43c88",
-      "en_sha256": "37a2a855198299fee8b64125d255387a7421ac88cb24b29b3b2baf83861e809c",
-      "origin": "ai"
+      "en_sha256": "37a2a855198299fee8b64125d255387a7421ac88cb24b29b3b2baf83861e809c"
     },
     "dataList[id=40000302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 2",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=40000302].levelList[level=1].name": {
-      "pl": "In the Name of Justice!",
+      "pl": "W imię sprawiedliwości!",
       "kr_sha256": "2a94f19f9db25aa8fd3a962b908516a32892c1176a7c4d33371d93c447281488",
-      "en_sha256": "71d520cbaf5015d02c6be1981a56b3361857e5ba3c52a0c736185443c69ae195",
-      "origin": "ai"
+      "en_sha256": "71d520cbaf5015d02c6be1981a56b3361857e5ba3c52a0c736185443c69ae195"
     },
     "dataList[id=40000303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] jeżeli cel jest wrogiem, nakłada 1 [Burst]",
@@ -93,8 +91,7 @@
     "dataList[id=40000303].levelList[level=1].name": {
       "pl": "Arcana Beats",
       "kr_sha256": "5515c4f8e1e111d01322fc5cc6a445ba263f5b24bcd50b0739292bec01dac217",
-      "en_sha256": "2291a43462aed2c383bcd00a4af31cdd22aeb3177df0af3f7d0b19e1c379518c",
-      "origin": "ai"
+      "en_sha256": "2291a43462aed2c383bcd00a4af31cdd22aeb3177df0af3f7d0b19e1c379518c"
     },
     "dataList[id=40000304].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje 1 [ChasingArcana]\n[StartBattle] zyskuje 50 Tarczy\n[StartBattle] zyskuje 20 [Aggro] w następnej turze",
@@ -103,10 +100,9 @@
       "origin": "ai"
     },
     "dataList[id=40000304].levelList[level=1].name": {
-      "pl": "Looks Like I'll Have to Use This Power!",
+      "pl": "Nie mam wyboru, muszę użyć tej techniki!",
       "kr_sha256": "fb5085b4f8d28084b56eb78517bc9ad746f533f8800cbc069d6b099e263e363f",
-      "en_sha256": "c4c39ee0bf7580a416d60181d6922427567fb6c08840877bc573151ff576bd6e",
-      "origin": "ai"
+      "en_sha256": "c4c39ee0bf7580a416d60181d6922427567fb6c08840877bc573151ff576bd6e"
     },
     "dataList[id=40000305].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje 50 Tarczy\n[StartBattle] zyskuje 20 [Aggro] w następnej turze\n[EndBattle] gdy nie ma pozostałej Tarczy, wycofuje się",
@@ -115,10 +111,9 @@
       "origin": "ai"
     },
     "dataList[id=40000305].levelList[level=1].name": {
-      "pl": "Chanting - Arcana Slave",
+      "pl": "Inkantacja - Arcana Slave",
       "kr_sha256": "e1e3c30800ff5e0b4a7860624e5655562c733797c428569254c9eef700fc8234",
-      "en_sha256": "ca37d55081b422033de30b5858c74103f727eccd7a3922dcaa962b10b13c7d53",
-      "origin": "ai"
+      "en_sha256": "ca37d55081b422033de30b5858c74103f727eccd7a3922dcaa962b10b13c7d53"
     },
     "dataList[id=40000306].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] ustawia HP celu na (100 - (Stos [CollapsedPride] x 33))% aktualnego HP",
@@ -133,10 +128,9 @@
       "origin": "ai"
     },
     "dataList[id=40000306].levelList[level=1].name": {
-      "pl": "ARCANA SLAVE",
+      "pl": "Arcana Slave",
       "kr_sha256": "c70600ff6a0cd7c2c35f870a670631794e65f6ce103f55e485cc310eb2ef6dae",
-      "en_sha256": "c6e05d5a592a050e7780fbe73d98249d0815a2be8971835b3877527c5f3ec334",
-      "origin": "ai"
+      "en_sha256": "c6e05d5a592a050e7780fbe73d98249d0815a2be8971835b3877527c5f3ec334"
     },
     "dataList[id=40000307].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje (Stos [CollapsedPride] x 200) obrażeń stałych",
@@ -145,16 +139,15 @@
       "origin": "ai"
     },
     "dataList[id=40000307].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nzadaje obrażenia wyłącznie efektami Monet\nnie zadaje obrażeń Mieczowi Łamiącemu Serce, Mieczowi Rozdzierającemu Serce ani Mieczowi Przebijającemu Serce\nkończy turę po trafieniu wroga z [WornOutKnight] i HP 600 lub mniej\n[EndBattle] zyskuje [UsedTooMuchPower]",
+      "pl": "[CantDuel]\nzadaje obrażenia wyłącznie efektami Monet\nnie zadaje obrażeń Mieczowi Kruszącemu Serca, Mieczowi Rozdzierającemu Serca ani Mieczowi Przebijającemu Serce\nkończy turę po trafieniu wroga z [WornOutKnight] i HP 600 lub mniej\n[EndBattle] zyskuje [UsedTooMuchPower]",
       "kr_sha256": "d5ff4972d6ed59f712d79ea049e826303e57926dfddc8a130b9765ef857e1bf4",
       "en_sha256": "6d53518760c940dfcc14db92b7b0f74bb2986ca3d1610fc225fed76f9449dece",
       "origin": "ai"
     },
     "dataList[id=40000307].levelList[level=1].name": {
-      "pl": "ARCANA SLAVE",
+      "pl": "Arcana Slave",
       "kr_sha256": "c70600ff6a0cd7c2c35f870a670631794e65f6ce103f55e485cc310eb2ef6dae",
-      "en_sha256": "c6e05d5a592a050e7780fbe73d98249d0815a2be8971835b3877527c5f3ec334",
-      "origin": "ai"
+      "en_sha256": "c6e05d5a592a050e7780fbe73d98249d0815a2be8971835b3877527c5f3ec334"
     },
     "dataList[id=40000308].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje 1 [ChasingArcanahard]\n[StartBattle] zyskuje 50 Tarczy\n[StartBattle] zyskuje 20 [Aggro] w następnej turze",
@@ -163,10 +156,9 @@
       "origin": "ai"
     },
     "dataList[id=40000308].levelList[level=1].name": {
-      "pl": "Looks Like I'll Have to Use This Power!",
+      "pl": "Nie mam wyboru, muszę użyć tej techniki!",
       "kr_sha256": "fb5085b4f8d28084b56eb78517bc9ad746f533f8800cbc069d6b099e263e363f",
-      "en_sha256": "c4c39ee0bf7580a416d60181d6922427567fb6c08840877bc573151ff576bd6e",
-      "origin": "ai"
+      "en_sha256": "c4c39ee0bf7580a416d60181d6922427567fb6c08840877bc573151ff576bd6e"
     }
   }
 }

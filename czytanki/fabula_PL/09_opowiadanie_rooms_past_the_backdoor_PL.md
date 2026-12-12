@@ -1,219 +1,224 @@
-# Limbus Company — Opowiadanie: O Pokojach za Tylnymi Drzwiami
+# Limbus Company — Opowiadanie: O pokojach za Tylnymi Drzwiami
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 2 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
-### Etap 4 · O Pokojach za Tylnymi Drzwiami
+### Etap 4 · O pokojach za Tylnymi Drzwiami
 
-Whether we're riding the bus through a forest or navigating the busboat over a vast lake, our daily routine changes very little.
-**Faust:** Thank you kindly. Starting now, you all will be given a maximum of 12 hours to partake in sleep and rest; the duration is subject to change. Have a good night.
-The usual hubbub, followed by the usual leisurely idleness.
-I guess I'm not the only one starting to enjoy these normal, routine days.
-It wasn't by our choice, though. By now, I thought we'd be sailing vigorously across the waters toward the Lobotomy Corp. Branch located somewhere within U Corp.
-But here we are, unable to leave the coastal side of the Great Lake, dawdling and twiddling our thumbs.
-Well, it's not like there's been an accident. While Faust didn't elaborate, she explained that we had to wait for now.
-If I were to hazard a guess, we were waiting here to complete some kind of an entry procedure like we did at K Corp. Either that, or we're waiting for someone(probably the Before team) to get in touch with us.
-Which brings us here, surrounded by nothing but endless, endless water. The Sinners chattered about inane subjects before complaining about this immense boredom...
-But deep down, we were all exhausted from the unending onslaught of physically and emotionally draining happenings. Deep down, we all knew these leisurely days would not last.
-So we each elected to enjoy this brief maritime respite in our own ways.
-**Yi Sang:** Huff, Hurk...
-**Don Quixote:** If thou needest mine assistance...
-**Yi Sang:** ... As I have repeatedly made myself clear...
-**Yi Sang:** I am... quite... alright...
-**Don Quixote:** Thy countenance, returning the contents within thy stomach to the Lake with such vigor... sayeth otherwise...
-Except for Yi Sang, who had a surprisingly low tolerance for seasickness...
-... This voyage was proving to be rather uneventful.
-**Dante:** Yi Sang, the day's over. You can go back to your room now...
-**Yi Sang:** Oh... Shall I finally be freed from this suffering...?
-**Dante:** Seriously, I told you that you could rest in your room if you wanted.
-**Yi Sang:** Our fellows must also have their share of suffering... I can not, in good faith, seek comfort only for myself.
-**Dante:** You're the one with the biggest share of suffering right now...
-While I wished that he'd be more reasonable with himself, I could see where he was coming from...
-I thought better of it than to try to convince him otherwise. I instead chose to help Yi Sang to his room.
-**Yi Sang:** I thank you, Dante. Then... until later.
-I waved at him and watched until he stumbled into his room and closed the door behind him.
-**Don Quixote:** Then I shall seek myself respite as well, Manager Esquire!
-**Dante:** Yeah, rest well.
-Don Quixote walked into the same Door that Yi Sang had walked into. I could get a blurry glimpse into her room over her shoulder.
-I couldn't get a good look at it... but it was certainly not the same room Yi Sang had walked into.
-I should probably be used to this by now, but it's still pretty fascinating how the rooms changed based on who opened the doors.
-I turned, leaving their shut door behind, ready to return to my room.
-**Dante:** ......
-There's a door immediately to the right side of that demarcation of the corridor we're not allowed to cross.
-Within that door is a space somewhat different from the Sinners' rooms.
-In there were the wooden door to my room and the metal door leading into the Mirror Dungeons.
-The doors leading to the Luxcavation Dungeons and the recently-opened door to the Refraction Railway also come into view.
-**Dante:** No new doors... yet.
-For no reason in particular, I creak those doors open and take a quick peek inside to see if anything changed.
-Well... I've never actually managed to catch any changes myself, but... who knows?
-Maybe I'll notice something worth keeping to myself...
-... Which I should probably report to Faust.
-**Dante:** ...!
-Something must've caught wind of my rather mischievous thought.
-An ear-splitting siren blares all the way here from the other end of the bus.
-**Heathcliff:** Blimey, what the hell is...
-**Gregor:** Oh boy, this again?
-**Ryōshū:** M.E. Kill the volume...
-I spun around to face the other side of the corridor. The Sinners, alarmed by the noise, were one by one peeking out of their rooms.
-They were used to this siren by now, but that didn't change the unpleasant fact that their sweet private hours were disturbed...
-**Faust:** Well met, Dante. Let us observe this disturbance together.
-**Dante:** O-okay.
-... I accompanied Faust to the helm.
-She fiddled with a few buttons, and shut off the alarm. Incomprehensible, complicated-looking letters began to fill the round screen.
-**Dante:** ... Is that a new room?
-**Faust:** Even Faust needs a moment to decipher.
-**Dante:** Right, right...
-The siren always comes without warning.
-And with it appeared the Mirror Dungeons, the Luxcavation Dungeons, and the Refraction Railways.
-**Faust:** It is unlikely that anything new would appear from that entrance.
-**Faust:** I find it difficult to believe that the next Line would arrive so soon when the glow of the door leading to Line 2 has yet to go out.
-The first Railway really took me by surprise when it appeared.
-A new door had appeared before us, its edges shimmering with a blue glow. And when we entered it...
-A mysterious vehicle was just sitting there, waiting for us.
-Its appearance somewhat resembled that of Mephistopheles... but it was also patently clear that I'd never seen anything like it before. An odd feeling.
-**Faust:** I see that your first encounter with the train has left a strong impression, Dante.
-**Faust:** Well, I recall that you had a rather violent reaction when I entered the train to observe its interiors.
-**Dante:** Come on, I wasn't the only one that freaked out. Everyone did...
-What if that thing left the Station before the rest of us got on?
-... Was what I wanted to say if Faust hadn't already turned around from the screen, to which her eyes had been metaphorically glued for a while, and walked away.
-**Dante:** This wasn't it, then?
-**Faust:** No. This particular volatility is not something we can utilize.
-**Dante:** Right... I thought it was an awkward time for a new door to appear. Too soon, too soon.
-**Faust:** The Dungeons and the Railways appeared at 'awkward times' as well, Dante. I recommend that you refrain from settling into a premature conclusion. A new variable may present itself at any moment.
-**Faust:** ... Moreover...
-**Faust:** If this volatility has triggered an alarm in Mephistopheles' engine, then it naturally follows that a new door has appeared at an indeterminate location down the corridor.
-**Faust:** This may reveal a space from which one could never return. It is best that we keep track of these incidents.
-**Dante:** Even Heathcliff won't do anything like that again. ... Probably.
-**Faust:** ... As per my last advice to you, a premature conclusion is...
-**Dante:** ......
-**Faust:** Regardless, no serious issues have been detected at this moment. ... It would be most apt that we enjoy our remaining rest period.
-**Faust:** Now, if you will excuse me. Rest well, Dante.
-With those as her parting words, Faust disappeared into her room in her usual manner.
-Left alone again, on this bus... boat.
-I looked at the numerous letters displayed on the screen.
-Numbers. Unintelligible letters. Drawings and symbols depicting something.
-I had to shake my clock head after staring at that dizzying sight for a while.
-I was barely able to hold back the vertigo from setting in. Time to saunter back to my room.
-Let's turn in early tonight...
+**Dante:** Zatwierdzam zakończenie pracy Grzeszników.
+Nawet gdy dryfujemy pośrodku rozległego jeziora, rozkład dnia pozostaje bez zmian.
+**Faust:** Dziękuję. Od tej chwili rozpoczyna się sen i odpoczynek, maksymalnie 12 godzin, z zastrzeżeniem możliwych zmian. Dobrej nocy.
+Zwykły gwar, zwykła leniwa, rozciągnięta w czasie atmosfera.
+Chyba nie tylko ja zacząłem dochodzić do wniosku, że takie zwyczajne chwile wcale nie są złe.
+Tyle że to rozleniwienie nie było naszym wyborem. Według moich wyobrażeń powinniśmy żwawo płynąć do filii L Corp., która znajduje się gdzieś w U Corp., ale…
+Tymczasem nie potrafimy nawet porządnie ruszyć z miejsca: łódź stoi przy brzegu, a my nudzimy się jak mopsy.
+No, nie żeby zdarzył się jakiś wypadek… Faust wyjaśniła tylko, że na razie musimy czekać.
+Pewnie, jak w K Corp., trzeba przygotować jakąś procedurę wjazdu albo czekamy, aż ktoś się z nami skontaktuje (może zespół Before?).
+W efekcie tkwimy na bezkresnych wodach i całymi dniami gapimy się na jezioro… Grzesznicy, mieląc jęzorami o byle czym, narzekali wprawdzie na nudę, ale…
+Bo dotąd wciąż brnęliśmy przez sprawy, które wyczerpywały ciało i duszę, i dobrze wiedzieliśmy, że taki spokój nie zdarza się często.
+Dlatego wszyscy na swój sposób łapali oddech i rozkoszowali się tym rejsem wzdłuż brzegu.
+**Yi Sang:** Uch, uuch…
+**Don Quixote:** Na pewno nic ci nie jest?
+**Yi Sang:** …Mówiłem to już niezliczone razy, lecz odpowiem raz jeszcze…
+**Yi Sang:** Nic mi… nie jest…
+**Don Quixote:** Raz po raz oddajesz jezioru, coś miał w żołądku, i to ma być “nic”…?
+…Wszyscy, z wyjątkiem Yi Sanga, który okazał się zdumiewająco podatny na chorobę morską.
+Poza tym rejs był całkiem spokojny.
+**Dante:** Yi Sang, pora już wracać do pokojów, więc…
+**Yi Sang:** Och… Czyżbym wreszcie mógł się od tego uwolnić…
+**Dante:** No właśnie, przecież mówiłem, żebyś posiedział u siebie.
+**Yi Sang:** Druhowie także mają swoje… utrapienia. Jakże mógłbym sam jeden się od nich uchylać.
+**Dante:** Nikt tu się nie męczy tak jak ty…
+Szkoda tylko, że brak mu trochę elastyczności, ale rozumiem też, co nim kieruje…
+Zamiast dalej go przekonywać, podtrzymałem go i odprowadziłem pod same drzwi prowadzące do jego pokoju.
+**Yi Sang:** Dziękuję, Dante. Zatem… do zobaczenia niebawem.
+Pomachałem mu, kiedy chwiejnym krokiem wchodził do środka, i patrzyłem, jak drzwi się zamykają.
+**Don Quixote:** Mości Kierowniku! Tedy i ja udam się na spoczynek!
+**Dante:** Jasne, idź.
+Don Quixote otworzyła te same drzwi, przez które wszedł Yi Sang, i weszła do pokoju, którego wnętrze majaczyło niewyraźnie.
+Choć widziałem je tylko mgliście, był to z całą pewnością zupełnie inny pokój niż ten, do którego wszedł Yi Sang.
+**Dante:** Za każdym razem mnie to zadziwia…
+Powinienem już przywyknąć, ale to, że pokój zmienia się zależnie od tego, kto otwiera drzwi, wciąż wydaje mi się niezwykłe.
+Zostawiłem za sobą ich szczelnie zamknięte drzwi i ruszyłem w stronę swojego pokoju.
+**Dante:** …
+Tuż przed miejscem, którego nie wolno nam przekraczać, po prawej stronie są drzwi.
+Za nimi kryje się przestrzeń trochę inna niż u Grzeszników.
+Drewniane drzwi do mojego pokoju i metalowe drzwi do Lochów Lustra.
+A do tego drzwi do Lochów Wydobywczych i do niedawno otwartej Lustrzanej Kolei Refrakcyjnej.
+**Dante:** Na razie… nowych drzwi nie przybyło.
+Bez szczególnego powodu uchylam po cichu te drzwi i sprawdzam, czy coś się w środku nie zmieniło.
+Oczywiście ani razu nie przyłapałem żadnej zmiany na własne oczy… ale nigdy nic nie wiadomo.
+Może pojawi się coś, o czym będę wiedział tylko ja.
+…Ale wtedy chyba i tak musiałbym zameldować o tym Faust?
+**Dante:** …!
+Może to kara za takie niecne myśli.
+Od strony autobusu rozległ się alarm tak głośny, że aż łupało w głowie.
+**Heathcliff:** A niech to, co znowu…
+**Gregor:** To jest to samo co wtedy, nie?
+**Ryōshū:** P.B. Niech ktoś to ściszy…
+Kiedy pospiesznie wróciłem na korytarz z drzwiami, Grzesznicy, poruszeni hałasem, już jeden po drugim otwierali drzwi i wyglądali na zewnątrz.
+Zdarzyło się to już kilka razy, więc przywykli, ale przerwany słodki odpoczynek w samotności na pewno nie poprawia nastroju…
+**Faust:** Dante, w samą porę. Chodźmy razem sprawdzić, co się dzieje.
+**Dante:** D-dobra.
+…Razem z Faust wróciłem aż do miejsca kierowcy.
+Kiedy Faust wcisnęła kilka przycisków i wyłączyła alarm, okrągły ekran zaczął się zapełniać gęstwiną jakichś zawiłych znaków.
+**Dante:** …Pojawiło się nowe miejsce?
+**Faust:** Nawet Faust potrzebuje nieco czasu, by to odszyfrować.
+**Dante:** No tak…
+Ten ogłuszający alarm zawsze zjawia się bez zapowiedzi.
+I to razem z nim zjawiły się Lochy Lustra, Lochy Wydobywcze i Lustrzana Kolej Refrakcyjna.
+**Dante:** Nie wiem, czy to ma coś do rzeczy, ale… wcześniej przypadkiem zajrzałem za drzwi do kolei i nie wyglądało na to, żeby miało się tam pojawić coś nowego.
+**Faust:** Z tamtej strony najmniej prawdopodobne.
+**Faust:** Drzwi do linii 2 wciąż się świecą, trudno więc uwierzyć, by następna pojawiła się tak szybko.
+**Dante:** Też racja.
+Kiedy kolej pojawiła się po raz pierwszy, nieźle mnie to zbiło z tropu.
+Za nowymi drzwiami stały sobie najzwyczajniej w świecie kolejne drzwi o krawędziach świecących na niebiesko, a kiedy je otworzyłem…
+Stał tam sobie, jak gdyby nigdy nic, jakiś pojazd, którego nigdy wcześniej nie widziałem.
+Dziwne uczucie: niby czymś przypominał Mephistophelesa… a jednak czułem wyraźnie, że to pojazd, którego nie znam.
+**Faust:** Widzę, że pierwsze spotkanie z koleją zrobiło na panu duże wrażenie, Dante.
+**Faust:** Zresztą zareagował pan dość gwałtownie, kiedy Faust weszła do środka, żeby obejrzeć wnętrze.
+**Dante:** Grzesznicy za mną też wszyscy się wtedy wystraszyli…
+Całe szczęście, że ten pojazd nie odjeżdżał, dopóki nie wsiedliśmy wszyscy, ja i Grzesznicy.
+Tak zamierzałem dodać, ale Faust odwróciła się od monitora, w który przed chwilą wpatrywała się jak sroka w gnat, i cofnęła się o krok.
+**Dante:** …Pudło?
+**Faust:** Tak. Ta fluktuacja nie jest nam do niczego przydatna.
+**Dante:** Pomyślałem sobie, że to dziwny moment… jak na nowe drzwi trochę za szybko.
+**Faust:** Lochy i kolej również pojawiły się w dziwnych momentach, Dante. Nie wiadomo, kiedy da się zaobserwować nowy element, dlatego radzę unikać pochopnych założeń.
+**Faust:** …I jeszcze jedno.
+**Faust:** Alarm, który silnik Mephistophelesa włącza po wykryciu fluktuacji, oznacza zarazem, że gdzieś w korytarzu pojawiły się nowe drzwi.
+**Faust:** Mogłyby się za nimi otworzyć miejsca, z których naprawdę nie ma powrotu, należy więc mieć nad tym pełne rozeznanie.
+**Dante:** Heathcliff chyba drugi raz tego nie zrobi… chyba.
+**Faust:** …Pochopne założenia.
+**Dante:** …
+**Faust:** W każdym razie na razie nie ma poważnego problemu… Uważam więc, że rozsądniej będzie nacieszyć się resztą przerwy.
+**Faust:** Wracam pierwsza. Proszę dobrze wypocząć, Dante.
+Rzuciwszy tylko tyle, Faust jak zwykle zniknęła za drzwiami.
+I znów zostałem sam w autobusie… to znaczy w łodzi.
+Popatrzyłem na mnóstwo znaków na monitorze, który jeszcze nie zgasł.
+Cyfry, litery o niepojętych kształtach, rysunki i symbole, które zdawały się coś przedstawiać.
+Wpatrywałem się chwilę w tę bezładną plątaninę, aż w końcu potrząsnąłem głową.
+**Dante:** Czy Yi Sang tak się właśnie czuje z tą chorobą morską… Aż mi się zrobiło niedobrze.
+Z trudem tłumiąc nadciągające zawroty głowy, postanowiłem powoli wrócić do pokoju.
+Dziś… położę się wcześnie.
 
 ### Etap 5 · 1. Noc Walpurgii
 
-Another day, another prolonged and dreary period of waiting, waiting, and some more waiting for something to happen. Of course, our busboat was still floating on the coastal Great Lake.
-Voices of discontent among the Sinners started small, but they have been growing increasingly incessant as of late.
-**Gregor:** GAH! Holy CRAP!
+Autobusołódź wciąż tylko dryfuje przy brzegu, znudzona i bezczynna.
+Był czas, gdy na nudę narzekało tylko kilkoro Grzeszników, ale utyskiwań przybywało z dnia na dzień. Właśnie wtedy to się stało.
+**Gregor:** Łoo! Ale mnie wystraszyło!
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-All of a sudden, an ear-splitting siren echoes throughout the cabins.
-It's that alarm again— Warning us of a volatility in Mephistopheles. But it was much louder, much more painful than the ones we've heard before.
-And this time, it wasn't the only thing that assaulted our senses.
-**Rodion:** Huhh...? We've never had flashing lights like this before, right?
-**Heathcliff:** What is it this time? The hell did you feed this bloody rickety bus?
-**Don Quixote:** Ooo!! This must be a signal that the long-awaited adventure is finally nigh!!!
-**Sinclair:** I-is this... what we've been waiting for this whole time?
-**Vergilius:** ... No.
-Vergilius frowned as though he sensed that something was off. He turned to Faust.
-It was one of those rare occasions when I could sense the slightest hint of confusion from him.
-**Charon:** Weewoo weewoo. Mephi's blaring and crying. Mephi sick?
-**Vergilius:** What is this, Ms. Faust? I wasn't informed about a siren like this before.
-**Faust:** ……
-**Faust:** First, A correction of falsehoods is in order. Mephistopheles is not 'bloody rickety'. And 'eating' is not a part of its behaviors.
-**Faust:** It does make infrequent use of the Enkephalin supply gear installed in the engine for fuel, but that is of no negative consequence. Even if it was, whatever issues that may arise can handily be repaired after a proper total disassembly—
-**Heathcliff:** That was just a figure of speech! Tsk. So what's this now? Sounds like the bus is about to explode!
-**Faust:** To label Mephistopheles as some 'bloody rickety bus' completely disregards the amount of pain and effort Faust dedicated to designing and—
-**Sinclair:** Heathcliff, if you don't take it back... I don't think she's ever going to stop...
-**Heathcliff:** Haah, seriously...?
-**Rodion:** Yeah, Heath. Take it back... The bus might actually blow up before she explains anything!
-**Heathcliff:** Ugh...
-**Heathcliff:** ... I take back what I said earlier.
-**Faust:** I cannot comprehend what you are attempting to take back. Your rather abstract reference to this unknown concept that you supposedly mentioned 'earlier' is hardly clarifying. Anyway, allow me to list the specifications of screws used in Mephistopheles' construction that make this creation so impressive. First—
-**Heathcliff:** Fine! I take back what I said about the Bus! It's not bloody rickety, and it doesn't eat! I'm sorry, alright?!!!
-The cabin briefly echoes with his cries, then... a brief silence.
-**Faust:** ……
-I think... I saw Faust flash the briefest grin of satisfaction...
-**Faust:** Good.
-**Vergilius:** Is the clown show over? This juvenile, tedious exchange is testing my patience.
-**Dante:** Yeah, it's a bit different from the usual alarms... Don't think this one's for a new door.
-**Faust:** It is quite simple. The Night is here.
-**Ryōshū:** W.D.Y.M.
-**Ryōshū:** T.O.I.S.Y.N.C.
-**Sinclair:** Talk, Or I Snap Your—
-**Faust:** Walpurgis Night is here, it seems.
-**Meursault:** The night is not here. That is very apparent, at least in this coastal area.
-**Faust:** The... name does not refer to the time of day in which the sun moves beyond our line of sight.
+Nagle w kajucie rozległ się przeraźliwy alarm.
+Ten sam dźwięk, który słyszeliśmy już kilka razy… alarm, który rozbrzmiewa, gdy pojawia się nowa fluktuacja, ale ten wydawał się dużo głośniejszy i bardziej świdrujący.
+A do tego…
+**Rodion:** Co jest… Przecież nigdy dotąd nie błyskało takim kolorem, nie?
+**Heathcliff:** Co znowu…? Ten cholerny rzęch zeżarł coś nieświeżego, czy jak?
+**Don Quixote:** Ooo!! Czyżby nareszcie dobiegło kresu długie oczekiwanie i zaczynała się przygoda?!!!
+**Sinclair:** C-czy to… na to czekaliśmy?
+**Vergilius:** …Nie.
+Vergilius zmarszczył brwi, jakby coś mu się nie zgadzało, i obejrzał się na Faust.
+Wyczuwałem w nim też, zupełnie do niego niepodobne, lekkie zmieszanie.
+**Charon:** Alarm, alarm. Mefi płacze, jakby miał pęknąć. Mefi chory?
+**Vergilius:** Pani Faust. Nikt mnie nie uprzedzał o takiej formie powiadomienia.
+**Faust:** …
+**Faust:** Najpierw sprostuję nieprawdziwe informacje. Mephistopheles nie jest rzęchem. Nie wykonuje też czynności jedzenia.
+**Faust:** Owszem, w celu uzupełnienia paliwa okazjonalnie korzysta z podajnika Enkefaliny w silniku, ale nie stanowi to problemu, a nawet gdyby coś poszło nie tak, po pełnym rozebraniu na części wszystko da się naprawić…
+**Heathcliff:** Tak się tylko mówi! Tsk, to co tu się, do cholery, dzieje? Brzmi, jakby zaraz miało wybuchnąć!
+**Faust:** Nazywanie Mephistophelesa rzęchem oznacza zlekceważenie projektu, w który Faust włożyła całe serce, i…
+**Sinclair:** Panie Heathcliffie, jeśli pan nie odwoła tego, co pan powiedział, ona chyba nigdy nie przestanie…
+**Heathcliff:** Ha, cholera…
+**Rodion:** Heath, odwołaj to szybko… Co, jeśli to naprawdę wybuchnie, zanim usłyszymy jakiekolwiek wyjaśnienie?!
+**Heathcliff:** Khh…
+**Heathcliff:** To, co powiedziałem wcześniej… odwołuję…
+**Faust:** Określenie “wcześniej” ma bardzo szeroki zakres. Faust nie wie, którą konkretnie wypowiedź pan odwołuje. Za to Faust może konkretnie wyjaśnić, w czym przejawia się wspaniałość Mephistophelesa, weźmy choćby tę śrubę.
+**Heathcliff:** Ten! Autobus! Że rzęch! Że coś zeżarł! Odwołuję! Przepraszam!!!
+Krzyk odbił się echem po kajucie… i zapadła krótka cisza.
+**Faust:** …
+Na twarzy Faust chyba przemknął uśmiech zadowolenia…
+**Faust:** Dobrze.
+**Vergilius:** Skończyła się ta farsa? Nie jest szczególnie zabawna, więc przestańcie wystawiać moją cierpliwość na próbę.
+**Dante:** No właśnie, ten alarm brzmi inaczej niż poprzednie… Chyba nie chodzi o nowe drzwi.
+**Faust:** To proste. Nadeszła ta Noc.
+**Ryōshū:** M.P.L.
+**Ryōshū:** J.Z.U.K.
+**Sinclair:** Jak zdenerwujesz… to… kark…
+**Faust:** Wygląda na to, że nadeszła Noc Walpurgii.
+**Meursault:** Teraz nie jest noc. Przynajmniej nie na tym wybrzeżu.
+**Faust:** Nie mówię o nocy w zwykłym sensie… o zjawisku, kiedy słońca nie widać na niebie.
 **Meursault:** Hm.
-**Yi Sang:** Then it appears to me that, by that designation, you are referring to a certain phenomenon?
-Yi Sang seemed to be doing a little better, now that the waves had died down somewhat.
-**Faust:** I am, indeed. I am certain that all of you are most familiar with the fact that extracting Identities and E.G.O from mirror worlds is one of the many functions of Mephistopheles' Engine.
-**Faust:** But its reach is rather limited. Even as it has expanded over our journey, we have yet to reach mirror worlds that are too far from our own.
-**Outis:** Is this the Golden Boughs' doing? I noticed that it was fishing up more and more new things the longer our journey went on.
-**Faust:** Broadly speaking, yes. You could say that. Dante and our collective experiences gradually expand our range of Extractions.
-**Faust:** Normally, Extractions require a certain resource... but there were times when the Identity Cards appeared out of nowhere. Do you recall them, Dante?
-**Dante:** Uh, yeah. Some of them just randomly popped out of the engine.
-**Heathcliff:** Wait. Wait. Slow down.
-**Heathcliff:** The hell's an Identity Card?
-**Hong Lu:** Oh, you still didn't know? Hm... I'm jealous of you, Heathcliff. You have a talent for ignoring anything you don't care about~
-**Heathcliff:** You lookin' to get your head smashed in or what?
-**Gregor:** Right, right. Knock it off, you guys. Guide Bud's giving us the evil eye.
-**Gregor:** They're, you know, the... uh, the things Manager Bud pulls out of the engine from time to time.
-**Gregor:** Those little rectangular objects with our alternate world... Wait, was it mirror worlds? Anyways, it's those things with depictions of our 'other' selves on them.
-**Hong Lu:** Yes! The things that look like mahjong tiles.
-**Rodion:** I thought they looked a bit like wafers.
-**Yi Sang:** I believe their denomination comes from their appearance as cards that contain Identities. Thus, it naturally follows that they are named... Identity Cards.
-**Heathcliff:** So we're using those rectangular toys to transform into our alternate selves?
-**Heathcliff:** I never used 'em before.
-**Dante:** That's because I'm the one using them.
-**Faust:** On the device issued to Dante are indentations through which Identity Cards and E.G.O can be inserted. They are reflected when we participate in a battle.
-**Gregor:** Oh, so that's what they were fidgeting with before every fight...
-I could tell from his flabbergasted expression that none of it had ever even occurred to Heathcliff.
-**Don Quixote:** …….
-On the other hand, Don Quixote wore... a somewhat forlorn expression.
-**Dante:** What's wrong, Don Quixote?
-**Don Quixote:** Well, I...
-**Don Quixote:** Is this not about time when Ishmael would intrude upon this conversation and denounce Heathcliff with biting words such as 'You still didn't know? That's just like you'? This emptiness weighs heavily upon mine heart...
-**Rodion:** Ohh~ You're right. Something was missing from this whole convo. I knew it.
-**Heathcliff:** You right daft bastards...
-**Vergilius:** Enough.
-**Vergilius:** We're not getting the information we need. Ms. Faust, Please explain the present situation. What are these green lights?
-**Faust:** Understood. If we take into account the case of Identity Cards Dante received without spending any Lunacy, we can draw a conclusion that the Mephistopheles' Extraction has an element of unpredictability tied to its uncertainty.
-**Heathcliff:** The hell is she blathering about now...?
-**Yi Sang:** Yet this item is of your design. To say that it has an element of unpredictability would indicate that...
-**Faust:** Correct. Enkephalin fuels the Engine, yes. However, Extractions and reconstructions utilize chaos... Well, in easier terms, you could say that it uses the concept of possibilities itself as fuel.
-**Faust:** Our Extraction range grows when we are able to clearly observe specific possibilities in the infinitely branching mirror worlds. During this period, however... the borders between the mirror realities are entirely shattered.
-**Faust:** Using the present as our anchoring point, it could be said that our current Extraction range is approximately three years to the past or the future. During Walpurgis Night, however, that range grows to about 10 years or even more.
-**Don Quixote:** I-in that case! Thou meanest to say that Identities of prominent Fixers from times past may grace us with...?!
-**Faust:** Theoretically speaking, yes. But each Walpurgis Night has its own peculiarities. It will not let us reach into all potential possibilities.
-**Don Quixote:** Th-th-th-th-th-then does that mean that we may also be availed our alternate selves as the legendary Fixer, the archmagnificence, the one and only...
-**Don Quixote:** R-RED MIST...?!
-**Faust:** ... That is extremely unlikely. But I will not completely dismiss the possibility.
-**Faust:** The extended range, I suppose, could be defined by worlds affected by entities that were indispensable to the formation of this current state of the world. An example of that would be the Lobotomy Corporation Headquarters prior to 'White Nights and Dark Days' incident.
-**Faust:** In some ways... your words sometimes find a roundabout way to the truth, Don Quixote.
-**Vergilius:** ……
-I didn't know who this Red Mist was, nor did I know what White Nights and Dark Days was...
-But I could hazard a guess that they both must've been pretty significant, considering that Vergilius' face grew visibly tense as soon as they were mentioned. The Sinners were unsettled, too.
-**Vergilius:** We can conclude that this siren is no cause for any immediate concern, then.
-**Faust:** No, it isn't. Consider it... a festival that arrives once in a while. For now.
-**Charon:** Festival. Festive times. Charon is festive too.
-**Sinclair:** I don't know if I got all that, but... this isn't what we've been waiting for, is it?
-**Vergilius:** No. We will continue to wait.
+**Yi Sang:** Z pani słów wynika zatem, że to nazwa nadana pewnemu zjawisku.
+Może dlatego, że fale ucichły, ale twarz Yi Sanga zdawała się odzyskiwać trochę życia.
+**Faust:** Tak. Silnik Mephistophelesa ma wiele funkcji, ale państwu najbliższa jest zapewne ta jedna: wydobywanie Tożsamości i E.G.O.
+**Faust:** Jednak zakres, z którego można wydobywać, jest dość ograniczony. Stopniowo się poszerza, ale…
+**Outis:** To też ma coś wspólnego ze Złotymi Gałęziami? Miałam wrażenie, że w miarę postępów naszej podróży wyławia się coraz to nowe rzeczy.
+**Faust:** Nie jest to zupełnie chybiona odpowiedź. Zakres wydobycia stopniowo się poszerza zależnie od tego, czego doświadczają Kierownik i my, Grzesznicy.
+**Faust:** Zwykle za takie wydobycie trzeba zapłacić… ale, jak państwo doświadczyli, bywają karty Tożsamości, które wyskakują znienacka. Pamięta pan, Dante?
+**Dante:** …Ach. Były takie karty Tożsamości, które silnik po prostu sam wypluł.
+**Heathcliff:** Chwila, chwila. Nie nadążam…
+**Heathcliff:** Co to znowu jest ta karta Tożsamości?
+**Hong Lu:** Nie wiedziałeś? Hmm… Ty, Heathcliff, zawsze interesujesz się wyłącznie tym, co cię interesuje. Trochę ci tego zazdroszczę.
+**Heathcliff:** Chcesz, żebym ci łeb rozwalił?
+**Gregor:** No już… dajcie spokój z tymi kłótniami. Nasz jegomość przewodnik już patrzy na nas wilkiem.
+**Gregor:** W każdym razie, no, to… to. No wiesz. Szef co jakiś czas wyciąga coś z silnika i przynosi.
+**Gregor:** Inny świat… tak to szło? Lustrzany świat? A, no właśnie. W każdym razie chodzi o te rzeczy, na których jest narysowane, jak wyglądamy w tamtym świecie. Takie małe, podłużne… prostokątne coś.
+**Hong Lu:** Zgadza się, wyglądają trochę jak kamienie do mahjonga, prawda?
+**Rodion:** A mnie się kojarzyły z wafelkami.
+**Yi Sang:** Przedmiot, w którym zawarta jest Tożsamość, wygląda zupełnie jak karta… Toteż z czasem zaczęto go zwać kartą Tożsamości, jak mniemam.
+**Heathcliff:** Czyli… zmieniamy się w kogoś za pomocą tych prostokątnych zabawek?
+**Heathcliff:** Ja tam nigdy czegoś takiego nie używałem.
+**Dante:** Bo to ja ich używam.
+**Faust:** W terminalu Kierownika są wyżłobienia, w które można bezpośrednio wsunąć posiadane karty Tożsamości i E.G.O. Kiedy któreś z nas staje do walki, ma to swoje odzwierciedlenie.
+**Gregor:** Zastanawiałem się, czym ty tak ciągle majstrujesz przed walką. To przy tym grzebałeś…
+Heathcliff najwyraźniej nigdy się nad tym nie zastanawiał, bo zrobił minę, jakby odkrył coś zupełnie nowego.
+**Don Quixote:** …
+Za to Don Quixote miała jakiś smutny wyraz twarzy.
+**Dante:** Don Quixote, coś się stało?
+**Don Quixote:** Ach, ja jeno…
+**Don Quixote:** W takiej chwili waćpanna Ishmael rzekłaby “To ty jeszcze tego nie wiesz?” albo “Żałosne”, a tu ani jej widu, ani słychu, przeto smutno mi na sercu…
+**Rodion:** Ach~ No tak. Tego tu brakowało.
+**Heathcliff:** Wy gnoje…
+**Vergilius:** Dość.
+**Vergilius:** Zalegają nam wyjaśnienia, pani Faust. Proszę na tym poprzestać i dokończyć wyjaśnienie tego zielonego światła.
+**Faust:** Hm. Sądząc po kartach Tożsamości, które Kierownik zdobył bez płacenia ceny w postaci Szaleństwa, można by wyjaśnić, że funkcja wydobycia Mephistophelesa cechuje się nieprzewidywalnością, wynikającą z niepewności.
+**Heathcliff:** Co ona gada…
+**Yi Sang:** Skoro w pani własny projekt wkrada się niepewność, to znaczy…
+**Faust:** Właśnie. Ten silnik napędza Enkefalina, ale w funkcjach wydobycia i rekonstrukcji paliwem jest chaos… Mówiąc prościej, swego rodzaju możliwość.
+**Faust:** Zakres wydobycia rośnie za każdym razem, gdy spośród odgałęzień licznych lustrzanych światów istniejących gdzieś tam odnajdujemy te, których obserwacja stała się pewna… A teraz granice tych możliwości całkiem runęły.
+**Faust:** Zakres wydobycia, który dotąd mieścił się w granicach trzech lat w przeszłość i w przyszłość od chwili obecnej, kiedy nadchodzi Noc Walpurgii, rozszerza się do… dziesięciu lat. A może nawet więcej.
+**Don Quixote:** W-wobec tego! Także Tożsamości Fikserów, co niegdyś wielce się wsławili…!
+**Faust:** Teoretycznie tak. Ale każda Noc Walpurgii rządzi się własnymi prawami, więc nie da się wydobyć wszystkich możliwości bez liku.
+**Don Quixote:** W-w-w-w-wobec tego! T-tedy. Dawnej. Najpotężniejszej, legendarnej Fikserki…
+**Don Quixote:** S-Szkarłatnej Mgły także…
+**Faust:** …Prawdopodobieństwo jest bardzo niskie, ale nie będę go wykluczać.
+**Faust:** Zakres obejmuje światy nieodzownie splecione z istnieniem tego świata… Typowym przykładem byłby okres centrali Lobotomy Corporation sprzed “Białych Nocy i Ciemnych Dni”.
+**Faust:** W pewnym sensie trafiła pani tym pytaniem w samo sedno, Don Quixote.
+**Vergilius:** …
+Nie bardzo wiem, kim jest Szkarłatna Mgła ani czym były Białe Noce i Ciemne Dni…
+Ale z groźnej miny Vergiliusa i nastroju Grzeszników domyśliłem się, że chodzi o coś wyjątkowego.
+**Vergilius:** Podsumowując: ten alarm nie oznacza żadnej nagłej sytuacji.
+**Faust:** Zgadza się. Można to nazwać… świętem, które nadchodzi od czasu do czasu. Na razie.
+**Charon:** Święto. Wesoło. Charon też wesoła.
+**Sinclair:** Nie wszystko zrozumiałem, ale… to nie jest sygnał, na który czekaliśmy?
+**Vergilius:** Zgadza się. Czekamy dalej.
 **Outis:** Tsk.
-The Sinners sighed and groaned with disappointment as the newfound anticipation fizzled.
-Well, something did happen... but it wasn't something that would get us moving. I can see what a disappointment this might be to them.
-**Gregor:** So... how do we stop that green light from flashing?
-**Faust:** It will turn itself off when Dante extracts something from the engine. Do not worry.
-**Vergilius:** Right, back to business, all. Dante, extract something and turn that alarm off.
-**Ryōshū:** W.A.D. We'll just be running more Dungeons through the Backdoor with whatever new thing they pull anyway.
-**Hong Lu:** Still, this leisureliness is a very rare opportunity, isn't it~?
-**Yi Sang:** Blessed be the patient ones, or so it is said.
-Every Sinner says their piece before returning to their seats.
-Some of them walk out of the cabin to gaze at the Lake. It's something they must be growing a tad tired of doing at this point. ... Maybe they're just going out for a long sigh.
-... And Outis walked up to me.
-**Outis:** Are you not worried, Executive Manager?
-**Dante:** Huh?
-**Outis:** About what that mad scientist said. "For now"... There has to be more to that statement. Should I investigate this matter further?
-Outis was right... While Faust did tell us to consider this nothing more than a festival that arrives once in a while... she definitely knew more than she was letting on.
-But if Faust speaks of something in her characteristically cryptic manner... it means that she'll never tell us until she wants to.
-**Dante:** Well, it does bother me a little... But right now, we don't have a lot of options. Let's just put a pin in it for now.
-Outis nodded affirmatively, bowed, and returned to her seat.
-Well... let's get extracting like Faust said.
+Grzesznikom znów opadają ręce, rozlegają się westchnienia.
+Coś nowego faktycznie się wydarzyło… ale skoro na tym bezkresnym morzu nadal stoimy w miejscu, pewnie czują, że ucieszyli się przedwcześnie.
+**Gregor:** To… kiedy zgaśnie to wrzaskliwe zielone światło?
+**Faust:** Zgaśnie samo, gdy tylko przeprowadzi się wydobycie w silniku. Proszę się nie martwić.
+**Vergilius:** No, rozejść się. Kierowniku, proszę szybko coś wydobyć i wyłączyć ten alarm.
+**Ryōshū:** P.R. Nawet jak wyskoczy coś nowego, i tak skończy się na łażeniu za Tylne Drzwi.
+**Hong Lu:** A jednak~ kiedy indziej moglibyśmy tak beztrosko próżnować?
+**Yi Sang:** Powiadają, że błogosławieni, którzy czekać umieją.
+Każdy rzuca jakąś uwagę i wraca na swoje miejsce.
+Kilkoro wychodzi popatrzeć na jezioro, które pewnie zdążyło im się już przejeść. A może po prostu idą sobie westchnąć.
+…I wtedy podeszła do mnie Outis.
+**Outis:** Kierowniku, czy to pana nie niepokoi?
+**Dante:** Hm?
+**Outis:** Ta dziwaczna uczona powiedziała “na razie”… Coś się za tym kryje. Mogę to zbadać głębiej.
+Faktycznie… Faust pewnie wie o tym zjawisku coś więcej.
+Ale skoro mówi w ten sposób… to oczywiste, że nawet zapytana, nic nie powie.
+**Dante:** Nie, trochę mnie to niepokoi, ale… teraz i tak nic nie zrobimy. Po prostu dobrze to zapamiętajmy.
+Outis odparła, że rozumie, ukłoniła się i wróciła na swoje miejsce.
+No dobrze… to może zrobię to wydobycie, jak mówiła Faust.

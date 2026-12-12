@@ -1,0 +1,209 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Bezowocne rozmowy dobiegały końca, gdy autobus z leniwym zgrzytem hamulców się zatrzymał.",
+      "kr_sha256": "5636c4886b62aef8062f0c7d58a5187362e41541f5e3dabdc5a82d8e18e638b5",
+      "en_sha256": "1b1e545443ae1e8b717340491755327510e433d85d42e8b87ebcdb6b48fa2c79"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ten człowiek to…",
+      "kr_sha256": "242b6094c8570f71c40b06094587aa5899d43de7594b9f408aec45d19ef7f75e",
+      "en_sha256": "d5c2c8911e2e6e0ea29cbfca2c2e49ee500b7317d19d92bdb0d9e59e9a450383"
+    },
+    "dataList[id=11].content": {
+      "pl": "Miło znów państwa widzieć. Dla jasności: to nie formułka biznesowa, tylko szczera prawda.",
+      "kr_sha256": "cf4eb69cdc7020323ec14bad38cf305eee444502272e61fbdf69b30b0262e454",
+      "en_sha256": "f9fce55ebdafa17a06876eeb7552b32f8354df517485599828b5253600d9592e"
+    },
+    "dataList[id=12].content": {
+      "pl": "Przywitała nas znajoma twarz, której nie spodziewałem się już więcej zobaczyć.",
+      "kr_sha256": "865892490bd0fa181a970cc36b00c1dfb8fb0bb195f8a88cb5183df6745e1afd",
+      "en_sha256": "ad2ff8348e608e439f8687643e601d30b87b65b04d0abddb51a2ebcae1e0afb1"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Idę stąd. Mówiłem?",
+      "kr_sha256": "e4aa3da31358e1a29b2998b0e1c70fba45cb7dd843c1a9b387eccbf3bf35829f",
+      "en_sha256": "7fde25e1e2f7597bfa74d4651cd842b82b414dce932052d6cdf3fde7702d82ef"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Czekaj! Nie powinniśmy chociaż posłuchać, co ma do powiedzenia?>",
+      "kr_sha256": "d410708642e48258a1de894167e4cf26ec7c4ca1cfea34f6c27f31e92f49a1b4",
+      "en_sha256": "14edcf2ea81a14ce909083d8c874ca1552e46663e32a1a561efe7b25238ff187"
+    },
+    "dataList[id=15].content": {
+      "pl": "Puszczaj! Wiesz, jak to jest śnić koszmary, w których tańczysz tango z surowymi kurami? Co?",
+      "kr_sha256": "97f8e05c7986675f6417047c5dd145caecd819a0f339622e00e92f014ab765b4",
+      "en_sha256": "c0c5aa9f13e8fb40b4a1928140a41eb5c430f15e09d91d4029a2d00a629ffcfc"
+    },
+    "dataList[id=16].content": {
+      "pl": "Prawdę mówiąc, poprzednie zlecenie było zleceniem wstępnym, które miało sprawdzić państwa możliwości.",
+      "kr_sha256": "c759bb5d665f39004ac6b551b2051e3900cd749f992c23bfb305b5eec641b6d0",
+      "en_sha256": "4c02ec05b28d96e0cfbc3354ba3a2764fb1aa21e4854a784912df37178dfd7b7"
+    },
+    "dataList[id=17].content": {
+      "pl": "Zdali je państwo na znakomitą ocenę. Gratuluję. To również szczera prawda.",
+      "kr_sha256": "b696fc7fcfd7813a52a27116011c7c7abc0a17d643fe9d0dbf1cf08453633889",
+      "en_sha256": "de70c9c9a413d31a1957e2fbee4f6869685bfa2d882d5acb48c96f318ab26d0f"
+    },
+    "dataList[id=18].content": {
+      "pl": "A kto ci pozwolił nas sprawdzać i dawać oceny?! Ty…",
+      "kr_sha256": "646ea5c0c8e36266ace23e7db1a651ed51fe3c39bae9829ef8553e2447326aae",
+      "en_sha256": "03c75cb4478cbf27f8d93e5641118094c86f2ffaa454624e59a647fd5bab0867"
+    },
+    "dataList[id=19].content": {
+      "pl": "To oczywiście…",
+      "kr_sha256": "a50322e2f910fa2aaee138bfd89f1871d7177167c951a16dc97d2f5582d39b6b",
+      "en_sha256": "f47dfa23340d2526cc88a95627217582391f397585554a5cb7c59e463f4975af"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wysiedliśmy… przed wysokim budynkiem, którego pięter nie dałoby się szybko policzyć.",
+      "kr_sha256": "22f4967be5c3fe17fdfa76b484edefc4b7c23b8d9914658ae18df8a87de88590",
+      "en_sha256": "347fb05f8d5a9ea6d4f9004aa4cbca2e199ad21b17cf0b990070543448c361b1"
+    },
+    "dataList[id=20].content": {
+      "pl": "To oczywiście wedle uznania mojego bystrego sekretarza, Samjo. A państwo… to Limbus Company, jak rozumiem.",
+      "kr_sha256": "a0eb45e0efcd1407d9b25577e2b11d3d383e408a71d336fe1a7d3284edf05ed9",
+      "en_sha256": "94ad46d998f3fd2fdc136fb5b37695ddb442aa3f867fb2b3cf6e61ffa77226ce"
+    },
+    "dataList[id=21].content": {
+      "pl": "Miło mi, jestem Dongrang. Samjo tyle mi o państwu opowiadał, że omal nie zostałem waszym wielbicielem.",
+      "kr_sha256": "9ce52391a642b54b669a56519665ca28fabcf800b2de2e8b4f218f22edb37dc7",
+      "en_sha256": "a5119f9c5fd115af89316c013e29f468bc7a09eec5eb2de17e8a4fa2c2fbf759"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wielbicielem??? Rzekłeś przed chwilą “wielbicielem”?",
+      "kr_sha256": "1f333fe2ca597d44db04bf49b84633bdc1975141926a3e1aa55209581a6bc41b",
+      "en_sha256": "8e28425bb43be989b4e4cce883c4addcd8b22a1d2fe0f6f48fbeaec9c26fa358"
+    },
+    "dataList[id=23].content": {
+      "pl": "To tylko takie gadanie, Don Quixote…",
+      "kr_sha256": "ca88920e1f467dec87f13e114ff60f5aad6e51750dbe8de876462e14546e905a",
+      "en_sha256": "569a41dab92aae6d4cc4f4faa449ccc9e07be571e0fa8c4bec59a451499550d9"
+    },
+    "dataList[id=24].content": {
+      "pl": "Szczerze mówiąc… ten wstępny sprawdzian to nie był mój pomysł. Przecież nie są państwo kurami doświadczalnymi, to by była przesada.",
+      "kr_sha256": "9daf15ef09d302ab6a1306aa7ad7d21f85acbec49e9fd6428337d81fa49b1e2f",
+      "en_sha256": "f3d862b495e99f1edc7de9a0ebccb2da519d40d7b5f6cd7f9a4aed661ea5fcee"
+    },
+    "dataList[id=25].content": {
+      "pl": "Tak, to ja go zaproponowałem.",
+      "kr_sha256": "5f8744e6a1422f17a85f64a764a73fe39e92c0e27d62965f6bf49c6522c21db8",
+      "en_sha256": "c8f9599a20ca40797bbf33a11a651b7faa800165d4a4f3178d485aff765e02b4"
+    },
+    "dataList[id=26].content": {
+      "pl": "Bo przecież o “Limbus Company” prawie nic nie wiadomo. Nowa firma… a może i nie nowa. Nie wiadomo, co to w ogóle jest.",
+      "kr_sha256": "bc3ccb2fdf0f7d6dc4806b341676cf9fe985303cf5a3ed4cbce3a3bd62590057",
+      "en_sha256": "028cda1dd0d46a8a6a7efe43b4a506c7ddb34b425c0ccd94cb77977a6e159e5e"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie mogliśmy przecież zawierzyć na słowo panu dyrektorowi i powierzyć zlecenia na własne ryzyko.",
+      "kr_sha256": "2f139d5af8652106a672660b86cd410b42e44f85aae0c1cb25eabf3f66e4c70a",
+      "en_sha256": "2c28e778c6f4f182a2b582dba997e202558877a2812dd1ca673c988706b7fee2"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ekhm… Czyli zlecenie…",
+      "kr_sha256": "bdfa97cbc39a4944dd207ad3e4d29dd279b7753f5087b8442d39a78679d1ed48",
+      "en_sha256": "fcec22fe2dd3a1cf4b24d4381c3d77d544027397456520d7f6c916e3dd9bf63b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ishmael zapytała z wyraźną dumą na twarzy, czy zlecenie złożono bezpośrednio im.",
+      "kr_sha256": "b4b687d21482e3103d095b6bcf408b4480aac4198ecf3d93c4199c45fd28e041",
+      "en_sha256": "2af621d03627bc49f1750db7474f9de5d07f4443406d48fb9b1ed2faf77856f3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Niektórzy skulili się onieśmieleni. (Po Sinclairze można się było tego spodziewać, ale ku mojemu zdziwieniu speszeni wydawali się też Heathcliff i Ishmael).",
+      "kr_sha256": "f9ac88ce6ce7b1c628240bb86f68c25e664c79de7f77643247ae39751b564993",
+      "en_sha256": "f6941cbe2340779aebc9b2dac7e8eedf7913decffa1ff54bb5d44ff16fa3b549"
+    },
+    "dataList[id=30].content": {
+      "pl": "Oczywiście. Ponieważ państwo…",
+      "kr_sha256": "00a6e325c815406b7f6b485c58925eb3183c98b5e3cd55e7553fa5e755fddc32",
+      "en_sha256": "3308e8841e5d084606d36e5a4a7b0a54d5f344b908a91372fb84be374a167ca8"
+    },
+    "dataList[id=31].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ach, zamiast tak tu stać, może pokażę państwu moją pracownię? Mam tam mnóstwo ciekawych rzeczy.",
+      "kr_sha256": "fcec378383b31365fcdbfdff8dc0a4d0d7528d4aabddf65815017d569c3c6d0c",
+      "en_sha256": "b211fbf8641e77d582135cdddfce71447d3d0cf941fa54b1a56e544e45a11a67"
+    },
+    "dataList[id=33].content": {
+      "pl": "<Tak ostentacyjnie połknął resztę zdania, że teraz jeszcze bardziej mnie to gryzie…>",
+      "kr_sha256": "66929b62c9033305e718abf94d884bf345ac3491ae2da54f2a297565045a1514",
+      "en_sha256": "60fd4fbc84fc4cd7d8190e4c4dac1bfbea357263e1af83c06b28d4f5ff037018"
+    },
+    "dataList[id=34].content": {
+      "pl": "Słucham? Chce pan ich zabrać do swojej pracowni, panie dyrektorze? Tych ludzi?",
+      "kr_sha256": "be8e7e80bd606019a9e68382708ba3bf659f088cf1e06296459df3932d73496c",
+      "en_sha256": "e687e902fc2639cbd736b5d77681ff7dc9fa2a564bc3767c14406dd81feb72e4"
+    },
+    "dataList[id=35].content": {
+      "pl": "A czemu nie? Sam mówiłeś, że zdali sprawdzian, Samjo.",
+      "kr_sha256": "971ebe184db910c0a72f3310a02dca996a51ad22499bdc1e5c81bbcbc79cb14c",
+      "en_sha256": "1a6064cca6c83a43134e534308a7948b99beb8ff1481aa48f339f07c170e0fe6"
+    },
+    "dataList[id=36].content": {
+      "pl": "Poza tym skoro tak sprawnie poradzili sobie nawet z tą… jak jej tam, Anomalią…",
+      "kr_sha256": "1122037344415d0fb26c8c768e7cd849fd683ef452b3db48cda10b618d0e79ba",
+      "en_sha256": "5eaf87f3be0e112766a6d847844290c7a0b7e9c6573f0466c650d398f3eadb6b"
+    },
+    "dataList[id=37].content": {
+      "pl": "Aha~ A więc doszły cię już słuchy? Zaiste, ślady bohaterskich czynów rozchodzą się w mig! Hi, hi…",
+      "kr_sha256": "bd20bbc6957523288387de9a8ca74ccc9f126afee01776f370e542484194449b",
+      "en_sha256": "fd97f1e6f1476474ec5bb013a22ed11759216f1ceb1b3b6da3bd3898c8467881"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ha, ha, zabawnie pani mówi.",
+      "kr_sha256": "770fbeb549b19d3496ec19277e5ef65905bd0c06ad01d8e0cbe307c1e2f29f1e",
+      "en_sha256": "7c437513eb2fcb1106a267abcf3dbe648c48cdf01fac96af55833a8b90985923"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ach, a pan jest Kierownikiem… Dante, tak? Możemy zamienić słówko?",
+      "kr_sha256": "ea50ce10f3266f148ebae903e35c9155e6538428c50710ed914d66c7a04cdf15",
+      "en_sha256": "8e4feca9757d35dffaba67a3f76855c23c6146c566a006971586912704a64273"
+    },
+    "dataList[id=3].content": {
+      "pl": "Niektórzy rozglądali się z ciekawością, wytrzeszczając oczy…",
+      "kr_sha256": "8d6fe4548dc085d6eb1a89d120e3c4ee965de2fa0c1a0ebd517b9aa1f33185b0",
+      "en_sha256": "17a9e72fddb9919bf5f134ae13dd2b270f61e671779e1f0987dc1cec5fa6887f"
+    },
+    "dataList[id=40].content": {
+      "pl": "Faust wystąpiła, żeby coś powiedzieć Dongrangowi, ale on i Samjo zdążyli już odciągnąć mnie na bok.",
+      "kr_sha256": "d111f42756aeae2be80e7b7eacb6c8ff2fac5e30e68fd0deb3c8ad250ec87fef",
+      "en_sha256": "3336bc614d121ad3c66b1987133080fd0da7117c506a82bfe86c1a9b1c099f8e"
+    },
+    "dataList[id=4].content": {
+      "pl": "A niektórzy weszli swobodnym krokiem, jakby takie przyjęcie im się po prostu należało.",
+      "kr_sha256": "037a11395cfaa824fcb84cacf6bde84b5f8525f28de5208f5a60bcf3967184c1",
+      "en_sha256": "792282660eb57ef021fa22bde13b8ecde684d08cc1cc2615458680a123153cbb"
+    },
+    "dataList[id=5].content": {
+      "pl": "Hi, hi, chyba zrobiliśmy się sławni. Nareszcie zapraszają nas do miejsc, gdzie mieszkają zwyczajni ludzie.",
+      "kr_sha256": "4157ef73a37ddeaa96e1c31160100b72b2f70eb8ff8557c395b6394b39a79546",
+      "en_sha256": "57a1b9932ea8654899318baa3f9ce864dda9a895abf5ffe94e3a9189bdd55e86"
+    },
+    "dataList[id=6].content": {
+      "pl": "Mówię od razu… jak zlecenie i zapłata znowu będą od czapy jak ostatnio, to ja się z tego wypisuję. Zapamiętajcie.",
+      "kr_sha256": "9ff19f8ef8dab4675d181ba6a95d0499405928867ad334d31b7eddfbea344a07",
+      "en_sha256": "4f1496df9148556136014f4a8b617cdb28e5556c2e45a91feef92f4b025eec02"
+    },
+    "dataList[id=7].content": {
+      "pl": "Może przez słowa Hong Lu… a może dlatego, że przypomniał sobie tamten raz, Heathcliff zazgrzytał zębami.",
+      "kr_sha256": "1325ef1d682935ff37f698ef7909129150fec8a3d990ba4e8e1eec3423257318",
+      "en_sha256": "06e5c27b115e8f89badd680f275c361561645f2fabb0c35a88d354cbac92b52e"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach, spóźnili się państwo trochę, zgodnie z przewidywaniami.",
+      "kr_sha256": "c60542f86aab57e2df8a1f6c52fd09d182ba58a8fdd65bbebc6b8f7ca4028d81",
+      "en_sha256": "9e720dade82466df2078a45753171e7ee236dcb6a0d134addba766e5af431644"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Zgodnie z przewidywaniami?>",
+      "kr_sha256": "bb319ce6dc1e0b209279ec94384d2992868188834cf58e03458219277ca4198a",
+      "en_sha256": "8096ea37eac7f81003a18217a9cc7a2b9b606648be219d90c3700879258a666e"
+    }
+  }
+}

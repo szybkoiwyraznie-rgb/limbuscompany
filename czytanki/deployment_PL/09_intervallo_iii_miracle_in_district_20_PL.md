@@ -1,49 +1,49 @@
 # Limbus Company — Intervallo III: Cud w Dystrykcie 20 — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-5`
 
-### Etap 3 · Nieoczekiwana Wyprawa
+### Etap 3 · Nieoczekiwana podróż
 
-- **Fala 1:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40)
-- **Fala 2:** Leafy Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40)
-- **Fala 3:** Leafy Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40)
-- **Fala 4:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40); Dodoru ×1 (poz. 40)
+- **Fala 1:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40)
+- **Fala 2:** Zielony Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40)
+- **Fala 3:** Zielony Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40)
+- **Fala 4:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Dodoru ×1 (poz. 40)
 
-#### Leafy Gnome
+#### Zielony Gnom
 
-*Wystąpienia: ×6 (poz. 40).*
+*Wystąpienia w tej części: ×28 w 7 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
+| Typ paniki        | Wzburzenie                                                                                                                                                    |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Człowiek-om! (×2)
+##### Umiejętność: Człowieki są-um! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Złapać Ich-om!
+##### Umiejętność: Łapać-um
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Om, Om!!
+##### Umiejętność: Um, um!!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -51,42 +51,42 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Cherry Gnome
+#### Czerwony Gnom
 
-*Wystąpienia: ×4 (poz. 40).*
+*Wystąpienia w tej części: ×31 w 8 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                          |
+| Szybkość          | 1–3                                                                                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                        |
+| Progi przełamania | 70% / 0%                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
+| Typ paniki        | Wzburzenie                                                                                                                                                    |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
+##### Umiejętność: Świeżutkie-um (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Żwawy Jak Trzeba-om!
+##### Umiejętność: Żwawe-um!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -94,42 +94,42 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-#### Shadowy Gnome
+#### Czarny Gnom
 
-*Wystąpienia: ×2 (poz. 40).*
+*Wystąpienia w tej części: ×16 w 7 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                          |
+| Szybkość          | 1–2                                                                                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                        |
+| Progi przełamania | 50% / 0%                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
+| Typ paniki        | Wzburzenie                                                                                                                                                    |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
+##### Umiejętność: Zrobim z was meble-um! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ruchy z Tym-om!
+##### Umiejętność: Szybko przeniesim-um
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum, hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -137,48 +137,48 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
 #### Dodoru
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 89 (+3,07 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Sloty akcji        | start: 1/2/3 · maks. 3                                                                                                                         |
-| Progi oszołomienia | 45% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 89 (+3,07 za poziom)                                                                                                                                          |
+| Szybkość          | 2–5                                                                                                                                                           |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                        |
+| Progi przełamania | 45% / 0%                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
+| Typ paniki        | Wzburzenie                                                                                                                                                    |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Porwę Was-om! (×2)
+##### Umiejętność: Nie wypuścim-um (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Złoto Znalezione-om!
+##### Umiejętność: Żyła złota-um!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Materiał Lokalny-om!
+##### Umiejętność: Prosto od producenta-um!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -186,494 +186,72 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-### Etap 4 · Prezenty Potworów
+### Etap 4 · Prezenty potworów
 
-- **Fala 1:** Leafy Gnome ×3 (poz. 40); Cherry Gnome ×2 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×3 (poz. 40); Czerwony Gnom ×2 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
-#### Leafy Gnome
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom.*
 
-*Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
+### Etap 5 · Wzruszające spotkanie
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+- **Fala 1:** Czerwony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+*Opis przy wcześniejszym spotkaniu: Czerwony Gnom, Czarny Gnom.*
 
-*Opis:* wroga jednostka
+### Etap 6 · W poszukiwaniu tych dwojga
 
-##### Umiejętność: Człowiek-om! (×2)
+- **Fala 1:** Zielony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czarny Gnom, Czerwony Gnom.*
 
-##### Umiejętność: Złapać Ich-om!
+### Etap 7 · W poszukiwaniu tych dwojga
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
+- **Fala 1:** Czerwony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
-##### Umiejętność: Om, Om!!
+*Opis przy wcześniejszym spotkaniu: Czerwony Gnom, Czarny Gnom, Zielony Gnom.*
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
+#### Gnom-Zarządca
 
-**Pasywki:**
+*Wystąpienia w tej części: ×7 w 4 spotkaniach (poz. 40) · też jako wsparcie.*
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Cherry Gnome
-
-*Wystąpienia: ×5 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 79 (+2,72 za poziom)                                                                                                                                          |
+| Szybkość          | 2–5                                                                                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                        |
+| Progi przełamania | 45% / 0%                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
+| Typ paniki        | Wzburzenie                                                                                                                                                    |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* wroga jednostka
 
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
+##### Umiejętność: Nie wypuścim-um (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Żwawy Jak Trzeba-om!
+##### Umiejętność: Żyła złota-um!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Prosto od producenta-um!
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +4 |      3 |    1 |
 
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-### Etap 5 · Wzruszające Spotkanie
-
-- **Fala 1:** Cherry Gnome ×3 (poz. 40); Shadowy Gnome ×2 (poz. 40); Cherry Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie)
-
-#### Cherry Gnome
-
-*Wystąpienia: ×6 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Shadowy Gnome
-
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hoom Hoom~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-### Etap 6 · W Poszukiwaniu Dwójki
-
-- **Fala 1:** Leafy Gnome ×3 (poz. 40); Shadowy Gnome ×2 (poz. 40); Cherry Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie)
-
-#### Leafy Gnome
-
-*Wystąpienia: ×3 (poz. 40).*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Shadowy Gnome
-
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hoom Hoom~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Cherry Gnome
-
-*Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-### Etap 7 · W Poszukiwaniu Dwójki
-
-- **Fala 1:** Cherry Gnome ×3 (poz. 40); Shadowy Gnome ×2 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Shadowy Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie)
-
-#### Cherry Gnome
-
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Shadowy Gnome
-
-*Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hoom Hoom~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Leafy Gnome
-
-*Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Manager Gnome
-
-*Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 79 (+2,72 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                         |
-| Progi oszołomienia | 45% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Porwę Was-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -681,564 +259,36 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
+- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-### Etap 8 · Komu Pakują Prezenty
+### Etap 8 · Komu gnomy pakują prezenty
 
-- **Fala 1:** Leafy Gnome ×2 (poz. 40); Cherry Gnome ×2 (poz. 40); Shadowy Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie)
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×2 (poz. 40); Czarny Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
-#### Leafy Gnome
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
+### Etap 9 · Komu gnomy pakują prezenty
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom-Zarządca ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
-*Opis:* wroga jednostka
+### Etap 10 · Prezenty wytłoczone z nienawiści
 
-##### Umiejętność: Człowiek-om! (×2)
+- **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom-Zarządca ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
-##### Umiejętność: Złapać Ich-om!
+### Etap 11 · Olbrzym roznoszący prezenty
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Cherry Gnome
-
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Shadowy Gnome
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hoom Hoom~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Manager Gnome
-
-*Wystąpienia: ×1 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 79 (+2,72 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                         |
-| Progi oszołomienia | 45% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Porwę Was-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-### Etap 9 · Komu Pakują Prezenty
-
-- **Fala 1:** Leafy Gnome ×2 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40); Manager Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie)
-
-#### Leafy Gnome
-
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Cherry Gnome
-
-*Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Shadowy Gnome
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hoom Hoom~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Manager Gnome
-
-*Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 79 (+2,72 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                         |
-| Progi oszołomienia | 45% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Porwę Was-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-### Etap 10 · Prezent Wykuty z Nienawiści
-
-- **Fala 1:** Leafy Gnome ×2 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40); Manager Gnome ×1 (poz. 40); Leafy Gnome ×1 (poz. 40) (wsparcie); Leafy Gnome ×1 (poz. 40) (wsparcie); Cherry Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie); Manager Gnome ×1 (poz. 40) (wsparcie)
-
-#### Leafy Gnome
-
-*Wystąpienia: ×4 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 42 (+1,45 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Człowiek-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Cherry Gnome
-
-*Wystąpienia: ×2 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 45 (+1,55 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Shadowy Gnome
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 48 (+1,66 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                                                                                                         |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om!
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hoom Hoom~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-#### Manager Gnome
-
-*Wystąpienia: ×3 (poz. 40) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 79 (+2,72 za poziom)                                                                                                                           |
-| Szybkość           | 2–5                                                                                                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                         |
-| Progi oszołomienia | 45% / 0%                                                                                                                                       |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                 |
-| Typ paniki         | Wzburzenie                                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-##### Umiejętność: Porwę Was-om! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Fresh Human-omes!** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Mine-omes** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
-
-### Etap 11 · Olbrzym Rozwożący Prezenty
-
-- **Fala 1:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40)
-- **Fala 2:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Manager Gnome ×2 (poz. 40)
+- **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Czarny Gnom (wariant 2) ×1 (poz. 40)
+- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Gnom-Zarządca (wariant 2) ×2 (poz. 40)
 - **Fala 3:** Santata ×1 (poz. 40)
 
-#### Leafy Gnome
+#### Zielony Gnom (wariant 2)
 
-*Wystąpienia: ×2 (poz. 40).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1247,7 +297,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1256,39 +306,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                           |
+| Progi przełamania | 60% / 0%                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Człowiek-om! (×3)
+##### Umiejętność: Człowieki są-um! (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Złapać Ich-om! (×2)
+##### Umiejętność: Łapać-um (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Om, Om!!
+##### Umiejętność: Um, um!!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
 
-#### Cherry Gnome
+#### Czerwony Gnom (wariant 2)
 
-*Wystąpienia: ×2 (poz. 40).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1297,7 +347,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1306,39 +356,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                          |
+| Szybkość          | 1–3                                                                                                                                                           |
+| Progi przełamania | 70% / 0%                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Świeżuteńkie Mięsko-om (×3)
+##### Umiejętność: Świeżutkie-um (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Żwawy Jak Trzeba-om! (×2)
+##### Umiejętność: Żwawe-um! (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
 
-#### Shadowy Gnome
+#### Czarny Gnom (wariant 2)
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1347,7 +397,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1356,39 +406,39 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                          |
+| Szybkość          | 1–2                                                                                                                                                           |
+| Progi przełamania | 50% / 0%                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Zrobię z Was Mebel-om! (×3)
+##### Umiejętność: Zrobim z was meble-um! (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ruchy z Tym-om! (×2)
+##### Umiejętność: Szybko przeniesim-um (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Hoom Hoom~
+##### Umiejętność: Hum, hum~
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
 
-#### Manager Gnome
+#### Gnom-Zarządca (wariant 2)
 
-*Wystąpienia: ×2 (poz. 40).*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1397,7 +447,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1406,37 +456,37 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 78 (+2,67 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Progi oszołomienia | 45% / 0%                                                                                                                                       |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 78 (+2,67 za poziom)                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                           |
+| Progi przełamania | 45% / 0%                                                                                                                                                      |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Porwę Was-om! (×3)
+##### Umiejętność: Nie wypuścim-um (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Złoto Znalezione-om! (×2)
+##### Umiejętność: Żyła złota-um! (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Materiał Lokalny-om!
+##### Umiejętność: Prosto od producenta-um!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Niczego To Nie Daje-om!
+##### Umiejętność: Zablokowane-um!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1444,7 +494,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 #### Santata
 
-*Wystąpienia: ×1 (poz. 40).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
@@ -1453,7 +503,7 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Sloty akcji  | start: 5 · maks. 5                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1462,55 +512,55 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 211 (+8 za poziom)                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                 |
-| Progi oszołomienia | 30% / 0% / -10%                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,2; Posępność ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Gift Sack
-
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 51 (+1,94 za poziom)                                                                                                                |
-| Szybkość           | 2–5                                                                                                                                 |
-| Progi oszołomienia | 20% / 0% / -10%                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,2; Posępność ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                               |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                     |
+| HP                | 211 (+8 za poziom)                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                   |
+| Progi przełamania | 30% / 0% / -10%                                                                                                                                       |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Bądź Radością
+##### Worek z Prezentami
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +3 |      1 |    1 |
+| Parametr          | Wartość                                                                                                                                               |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                     |
+| HP                | 51 (+1,94 za poziom)                                                                                                                                  |
+| Szybkość          | 2–5                                                                                                                                                   |
+| Progi przełamania | 20% / 0% / -10%                                                                                                                                       |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-##### Umiejętność: Bądź Ukojeniem
+*Opis:* Część
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +4 |      2 |    1 |
+##### Umiejętność: Bądźcie radością
 
-##### Umiejętność: Prezent od Mnie
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +3 |      1 |    1 |
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    1 |
+##### Umiejętność: Bądźcie pociechą
 
-##### Umiejętność: Pakuję
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +4 |      2 |    1 |
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          9 |         +3 |      3 |    1 |
+##### Umiejętność: To prezent
 
-##### Umiejętność: Czas Zapakować Prezent
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          6 |         +8 |      1 |    1 |
+
+##### Umiejętność: Zapakuję was
+
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          9 |         +3 |      3 |    1 |
+
+##### Umiejętność: Pora pakowania prezentów
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1518,302 +568,16 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **Santata's Guffaw** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
+- **Rechot Santaty** — przy 10+ Licznika [Ładunek], zyskuje [HO! HO! HO!] w następnej turze.
 przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Lights Out** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Oszołamienie.
-- **Scattering Breath** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **I CAN'T BAG THE GIFTS!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
+- **Zgaszone lampki** — traci wszystkie Liczniki [Ładunek], gdy przechodzi w Przełamanie.
+- **Rozproszony oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
+- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Zapakuję was” -2, jeżeli Część „Worek z Prezentami” została zniszczona.
 
 ### Etap 13 · Santata
 
-- **Fala 1:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Shadowy Gnome ×1 (poz. 40)
-- **Fala 2:** Leafy Gnome ×1 (poz. 40); Cherry Gnome ×1 (poz. 40); Manager Gnome ×2 (poz. 40)
+- **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Czarny Gnom (wariant 2) ×1 (poz. 40)
+- **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Gnom-Zarządca (wariant 2) ×2 (poz. 40)
 - **Fala 3:** Santata ×1 (poz. 40)
 
-#### Leafy Gnome
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 52 (+1,61 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Progi oszołomienia | 60% / 0%                                                                                                                                       |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Człowiek-om! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Złapać Ich-om! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +7 |      1 |    1 |
-
-##### Umiejętność: Om, Om!!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | obrona: kontra |          3 |         +3 |      2 |    1 |
-
-#### Cherry Gnome
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 52 (+1,61 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                           |
-| Szybkość           | 1–3                                                                                                                                            |
-| Progi oszołomienia | 70% / 0%                                                                                                                                       |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Świeżuteńkie Mięsko-om (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Żwawy Jak Trzeba-om! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +8 |      1 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |         +7 |      1 |    1 |
-
-#### Shadowy Gnome
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 52 (+1,61 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 52 (+1,61 za poziom)                                                                                                                           |
-| Szybkość           | 1–2                                                                                                                                            |
-| Progi oszołomienia | 50% / 0%                                                                                                                                       |
-| Odporności         | Kłucie ×1,5; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrobię z Was Mebel-om! (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ruchy z Tym-om! (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Cięcie |          5 |         +6 |      1 |    1 |
-
-##### Umiejętność: Hoom Hoom~
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          5 |         +8 |      1 |    1 |
-
-#### Manager Gnome
-
-*Wystąpienia: ×2 (poz. 40).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 78 (+2,67 za poziom)                           |
-| Sloty akcji  | start: 2 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                                        |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                              |
-| HP                 | 78 (+2,67 za poziom)                                                                                                                           |
-| Szybkość           | 1–4                                                                                                                                            |
-| Progi oszołomienia | 45% / 0%                                                                                                                                       |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,75 (Endured); Obżar. ×1,5 (Weak); Posępność ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Porwę Was-om! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Złoto Znalezione-om! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Materiał Lokalny-om!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Niczego To Nie Daje-om!
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          8 |         +8 |      1 |    1 |
-
-#### Santata
-
-*Wystąpienia: ×1 (poz. 40).*
-
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 264 (+10 za poziom)                            |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Normal)                          |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* wroga jednostka
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 211 (+8 za poziom)                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                 |
-| Progi oszołomienia | 30% / 0% / -10%                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,2; Posępność ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Gift Sack
-
-| Parametr           | Wartość                                                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                   |
-| HP                 | 51 (+1,94 za poziom)                                                                                                                |
-| Szybkość           | 2–5                                                                                                                                 |
-| Progi oszołomienia | 20% / 0% / -10%                                                                                                                     |
-| Odporności         | Kłucie ×1,2; Gniew ×1,5 (Weak); Lenistwo ×0,5 (Ineff.); Obżar. ×1,2; Posępność ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Bądź Radością
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +3 |      1 |    1 |
-
-##### Umiejętność: Bądź Ukojeniem
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Prezent od Mnie
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          6 |         +8 |      1 |    1 |
-
-##### Umiejętność: Pakuję
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          9 |         +3 |      3 |    1 |
-
-##### Umiejętność: Czas Zapakować Prezent
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |         80 |        +20 |      1 |    1 |
-
-**Pasywki:**
-
-- **Santata's Guffaw** — przy 10+ Licznika [Ładowanie], zyskuje [HO! HO! HO!] w następnej turze.
-przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Lights Out** — traci wszystkie Liczniki [Ładowanie], gdy przechodzi w Oszołamienie.
-- **Scattering Breath** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **I CAN'T BAG THE GIFTS!!** — Moc Bazowa „Let's Get Packing” -2, jeżeli Część Gift Sack została zniszczona.
+*Opis przy wcześniejszym spotkaniu: Zielony Gnom (wariant 2), Czerwony Gnom (wariant 2), Czarny Gnom (wariant 2), Gnom-Zarządca (wariant 2), Santata.*

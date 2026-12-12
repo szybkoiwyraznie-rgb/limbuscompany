@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=9292].desc": {
-      "pl": "Jeżeli w składzie są co najmniej 2 Tożsamości „Fixerów”, wywołuje następujący efekt dla 1 sojusznika Fixera z najpóźniejszym Przydziałem (nie licząc Rezerwy):\n- Przy pierwszym pojawieniu się w walce zyskuje [Emulation]\n\nNa początku tury: sojusznicy Fixerzy odzyskują 2 SP za każdych 2 Tożsamości Fixerów na polu\n\nJeżeli na polu są co najmniej 3 Tożsamości Fixerów tej samej frakcji, działa następujący efekt:\n- Podstawowe Umiejętności ataku sojuszników z [Emulation] zadają +(liczba sojuszników Fixerów na polu x 3)% obrażeń (maks. 15%)\n\nJeżeli na polu są co najmniej 3 Tożsamości Fixerów różnych frakcji, działa następujący efekt:\n- Gdy sojusznik z [Emulation] użyje Podstawowej Umiejętności ataku, zyskuje 1 [Enhancement] (2 razy na turę)\n- Gdy sojusznik z [Emulation] trafi Podstawową Umiejętnością ataku, nakłada 1 [Vulnerable] (2 razy na turę; w starciach skupionych liczone per Część)",
+      "pl": "Jeżeli w składzie są co najmniej 2 Tożsamości „Fikserów”, wywołuje następujący efekt dla 1 sojusznika Fiksera z najpóźniejszym Przydziałem (nie licząc Rezerwy):\n- Przy pierwszym pojawieniu się w walce zyskuje [Emulation]\n\nNa początku tury: sojusznicy Fikserzy odzyskują 2 SP za każdych 2 Tożsamości Fikserów na polu\n\nJeżeli na polu są co najmniej 3 Tożsamości Fikserów tej samej frakcji, działa następujący efekt:\n- Podstawowe Umiejętności ataku sojuszników z [Emulation] zadają +(liczba sojuszników Fikserów na polu x 3)% obrażeń (maks. 15%)\n\nJeżeli na polu są co najmniej 3 Tożsamości Fikserów różnych frakcji, działa następujący efekt:\n- Gdy sojusznik z [Emulation] użyje Podstawowej Umiejętności ataku, zyskuje 1 [Enhancement] (2 razy na turę)\n- Gdy sojusznik z [Emulation] trafi Podstawową Umiejętnością ataku, nakłada 1 [Vulnerable] (2 razy na turę; w starciach skupionych liczone per Część)",
       "kr_sha256": "3cf47dd4a55dfb97119fee05e3e44331cd416ec92b647db91c6e1adb4d569b8a",
       "en_sha256": "fb03674e87c495deadadefa6392bd8c0a93a1f4c7ba3b0804fd65f0c7d61186f",
       "origin": "ai"
@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=9293].desc": {
-      "pl": "Umiejętności ataku dodatkowo wywołane przez Umiejętności z efektem [ComboSkill] lub przez efekty Umiejętności/Pasywek sojuszników zadają +10% obrażeń\n- Za każde wywołanie powyższego efektu +2% obrażeń dodatkowo (maks. 10%)\n- Przy użyciu Umiejętności z efektem [ComboSkill] zyskuje 1 [AttackDmgUp] (maks. 2 na Tożsamość)\n- Jeżeli sojusznik należy do frakcji <noparse>Biura Świtu</noparse> lub <noparse>Biura Klinów</noparse>, zyskuje 1 [Enhancement] (maks. 2 na Tożsamość)",
+      "pl": "Umiejętności ataku dodatkowo wywołane przez Umiejętności z efektem [ComboSkill] lub przez efekty Umiejętności/Pasywek sojuszników zadają +10% obrażeń\n- Za każde wywołanie powyższego efektu +2% obrażeń dodatkowo (maks. 10%)\n- Przy użyciu Umiejętności z efektem [ComboSkill] zyskuje 1 [AttackDmgUp] (maks. 2 na Tożsamość)\n- Jeżeli sojusznik należy do frakcji <noparse>Biura Jutrzenka</noparse> lub <noparse>Biura Klin</noparse>, zyskuje 1 [Enhancement] (maks. 2 na Tożsamość)",
       "kr_sha256": "706e23d52157bf3d48ac4e09209a9f5cb267433aa3e64b03f5abd936c23758b3",
       "en_sha256": "6bdc10f928536994050e60b417084bb3a7b3e3291c7ac381ebbe1d4328e1bada",
       "origin": "ai"
@@ -31,13 +31,13 @@
       "origin": "ai"
     },
     "dataList[id=9294].desc": {
-      "pl": "Początek walki: nakłada [CursedBlessing] na 1 losowego sojusznika\nJeżeli Tożsamość z [CursedBlessing] przeżyje 6 wygranych walk, ten Dar E.G.O się zmienia (Duma Rycerza)\n{0}",
+      "pl": "Początek walki: nakłada [CursedBlessing] na 1 losowego sojusznika\nJeżeli Tożsamość z [CursedBlessing] przeżyje 6 wygranych walk, ten E.G.O Gift się zmienia (Duma Rycerza)\n{0}",
       "kr_sha256": "77c1ebe81b3f9b64e361f2f9df4bc90afd873c007e995d9164995720f97aac82",
       "en_sha256": "446fdb74169d604456762f365172740cb4b227ae2fc2faaa3e921062412274be",
       "origin": "ai"
     },
     "dataList[id=9294].name": {
-      "pl": "Pusta Duma",
+      "pl": "Marna duma",
       "kr_sha256": "b255804ceab004547ec0a1205acbcafc50291f3c2c91b36e52963258e47c1454",
       "en_sha256": "ed791c7805c5d261510f1970340c8d7cd2f9644d626aae0f59ba19d7628e4404",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=9295].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\nUsuwa wszystkie Progi Oszołomienia. Początek walki: nakłada [BeyondDespair].",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\nUsuwa wszystkie Progi Przełamania. Początek walki: nakłada [BeyondDespair].",
       "kr_sha256": "4c1ddda1ea99a7824fb15c8cce8ad9c1177ecd9a87413f8b690a59bcc6178935",
       "en_sha256": "720e4fae5623a64b77e8e46fe9d254cbcd3bdbe4e8812d72224d5f7a2b2c9db5",
       "origin": "ai"
@@ -67,25 +67,25 @@
       "origin": "ai"
     },
     "dataList[id=9296].desc": {
-      "pl": "Podstawowe Umiejętności Kłucia nakładające Siłę, Licznik lub Szczególne [Sinking] zyskują +1 do Mocy Końcowej\n\nGdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Posępności równe Sile [Sinking] celu (1 raz na Umiejętność)\n- Jeżeli to była Umiejętność Kłucia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2) (1 raz na Umiejętność)\n\n[Lobotomy E.G.O::<noparse>The Sword Sharpened with Tears</noparse> — Efekt wyłącznie dla Rodion]\nGdy ostatnia Moneta Podstawowej Umiejętności zużywającej [BlackTearsAlly] i mającej Wagę Ataku 1 trafi wroga, zadaje wszystkim wrogom obrażenia Pychy równe (zużyte [BlackTearsAlly])% obrażeń końcowych\n\n[<noparse>The Sword Sharpened with Tears</noparse> — Efekt wyłącznie dla Umiejętności E.G.O Hong Lu]\nUmiejętność E.G.O zyskuje +1 do Mocy Końcowej",
+      "pl": "Podstawowe Umiejętności Przebicia nakładające Siłę, Licznik lub Szczególne [Sinking] zyskują +1 do Mocy Końcowej\n\nGdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Przygnębienia równe Sile [Sinking] celu (1 raz na Umiejętność)\n- Jeżeli to była Umiejętność Przebicia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2) (1 raz na Umiejętność)\n\n[Lobotomy E.G.O::<noparse>Miecz Hartowany Łzami</noparse> — Efekt wyłącznie dla Rodion]\nGdy ostatnia Moneta Podstawowej Umiejętności zużywającej [BlackTearsAlly] i mającej Wagę Ataku 1 trafi wroga, zadaje wszystkim wrogom obrażenia Pychy równe (zużyte [BlackTearsAlly])% obrażeń końcowych\n\n[<noparse>Miecz Hartowany Łzami</noparse> — Efekt wyłącznie dla Umiejętności E.G.O Hong Lu]\nUmiejętność E.G.O zyskuje +1 do Mocy Końcowej",
       "kr_sha256": "14bcdab3b3051cfa6839b4c7be2cbfc781781d22cb4a0c75e183cb655730d9a8",
       "en_sha256": "2a676b75f6bf6b568880dc03065be0f414dc00bb85b9a8ca2c2f920635ce1b1a",
       "origin": "ai"
     },
     "dataList[id=9296].name": {
-      "pl": "Miecz Przesiąknięty Żałobą",
+      "pl": "Miecz spowity żalem",
       "kr_sha256": "500805c1640d7b279d4698b301bd2dc289bf33652fe69aa6459142e9afb907d9",
       "en_sha256": "5be6ba5eaeab975d2a17a940f59154d74742b71fa035f5c92ef015e48fd0ca3d",
       "origin": "ai"
     },
     "dataList[id=9296].simpleDesc[abilityID=9296].simpleDesc": {
-      "pl": "Umiejętności zyskują Moc Końcową, zadają obrażenia Posępności; przy niskim SP celu dodatkowe stałe obrażenia",
+      "pl": "Umiejętności zyskują Moc Końcową, zadają obrażenia Przygnębienia; przy niskim SP celu dodatkowe stałe obrażenia",
       "kr_sha256": "f0e9cad100fc79adda8b644ecf95784aae9d9d5614020fbbafb5f1929d6061fb",
       "en_sha256": "8358c7fa619b8f094369c08b0e583caafd8fa435470fd6d23506e587f7dad9d0",
       "origin": "ai"
     },
     "dataList[id=9297].desc": {
-      "pl": "Wywołuje na początku tury, gdy jest co najmniej 3 Tożsamości frakcji <noparse>Biura Klinów</noparse> (licząc Tożsamości w Rezerwie)\n\n[<noparse>Biuro Klinów</noparse> — Efekt wyłącznie dla Rep Outis]\n- Na początku tury, gdy warunek powyżej zostanie spełniony po raz pierwszy, zyskuje 20 [ComboWedge]\n- Przy użyciu „Przyjęcia Szyku Klina”, „...Wszystkie jednostki, gotowość do szarży.” lub „Klin Przebijający za Świtem” następna tura zyskuje 1 [ComboWedgeDawn] (2 razy na turę)\n- Jeżeli użyto „Przyjęcia Szyku Klina”, na początku następnej tury odzyskuje połowę [ComboWedge] zużytego przez tę Umiejętność (1 raz na turę, zaokrąglenie w dół)",
+      "pl": "Wywołuje na początku tury, gdy jest co najmniej 3 Tożsamości frakcji <noparse>Biura Klin</noparse> (licząc Tożsamości w Rezerwie)\n\n[<noparse>Biuro Klin</noparse> — Efekt wyłącznie dla Szefowej Outis]\n- Na początku tury, gdy warunek powyżej zostanie spełniony po raz pierwszy, zyskuje 20 [ComboWedge]\n- Przy użyciu „Szyku klina”, „…Wszystkie jednostki, gotowość do zderzenia.” lub „Klin nadciągający za świtem” następna tura zyskuje 1 [ComboWedgeDawn] (2 razy na turę)\n- Jeżeli użyto „Szyku klina”, na początku następnej tury odzyskuje połowę [ComboWedge] zużytego przez tę Umiejętność (1 raz na turę, zaokrąglenie w dół)",
       "kr_sha256": "ecc19b8007816dff878c2dd9d570fb1ae62309db8564eba9a79c818cf97e4e70",
       "en_sha256": "f97827d8bd769396409444587ccd947048e1f8ae14a460c199b3c8c65d7a6ca4",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=9298].simpleDesc[abilityID=9298].simpleDesc": {
-      "pl": "W Starciu nakłada Wstrząs\nWywołuje Wyładowanie Wstrząsu przy spełnionych warunkach; Umiejętności zadają więcej obrażeń krytycznych",
+      "pl": "W Starciu nakłada Drżenie\nWywołuje Wyładowanie Drżenia przy spełnionych warunkach; Umiejętności zadają więcej obrażeń krytycznych",
       "kr_sha256": "8913c1a68397994037adcb51d3a638405f10eca6662e504b7c4d186d7657dfeb",
       "en_sha256": "b5aa9f2ae031a5b332d942e3b86d3dfd4fe0ae2d168e60bb8eabdfaba3222121",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=9300].desc": {
-      "pl": "Przy trafieniu krytycznym Podstawową Umiejętnością ataku Kłucia nakłada na cel [EmbeddedSpearhead] na koniec ataku (1 raz na turę na Tożsamość; w starciach skupionych liczone per Część)",
+      "pl": "Przy trafieniu krytycznym Podstawową Umiejętnością ataku Przebicia nakłada na cel [EmbeddedSpearhead] na koniec ataku (1 raz na turę na Tożsamość; w starciach skupionych liczone per Część)",
       "kr_sha256": "dd147b0153aa4016377163b26a9203ef53cec4db5c41735469049f14883484a9",
       "en_sha256": "cf26dfe58541dc8f647a99cb7acfde200840d823fb7a23cef61d4da60c3b2714",
       "origin": "ai"

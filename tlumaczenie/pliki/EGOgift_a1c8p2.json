@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=2066].name": {
-      "pl": "Granulat Wytrwałości",
+      "pl": "Bolus Wytrwałości",
       "kr_sha256": "8f7b107e65d77253a4d6904e8b797057bc90f520af4dbcf444907ffb73e7009f",
       "en_sha256": "d8336c2a3ef3042b44eae3a5892e5c862efd6aec1a56ee29ca476c3e065a33cc",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=2067].simpleDesc[abilityID=2067].simpleDesc": {
-      "pl": "Nakłada 3 Siły Rozdarcia i +1 do Licznika Rozdarcia na wszystkich wrogów bez Rozdarcia",
+      "pl": "Nakłada 3 Siły Rozerwania i +1 do Licznika Rozerwania na wszystkich wrogów bez Rozerwania",
       "kr_sha256": "fb6499c5a0ebc790b6c45cbf226a41c20e73a400101b489daab4ed7b4be67658",
       "en_sha256": "7e7eb5cec5cb3d68b5d8f2427f0bbb6c14786e86948d406b7ed45e0c06d35f07",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=2070].desc": {
-      "pl": "Przy trafieniu atakiem we wroga z co najmniej 5 Siły Rozdarcia zyskuje 1 Siłę Oddechu i +1 do własnego Licznika Oddechu (maks. 3 razy na Umiejętność).\n\n<i><color=#a16a3b>Niech płynąca woda i opadający kwiat będą równie bezlitosne.</color></i>",
+      "pl": "Przy trafieniu atakiem we wroga z co najmniej 5 Siły Rozerwania zyskuje 1 Siłę Oddechu i +1 do własnego Licznika Oddechu (maks. 3 razy na Umiejętność).\n\n<i><color=#a16a3b>Niech płynąca woda i opadający kwiat będą równie bezlitosne.</color></i>",
       "kr_sha256": "8913f0e6cf5b47f488ad491e8de6f5965a59d91936a0ef9f2c8b20957d525564",
       "en_sha256": "98a28fcc134fc043dc6ed38c03caedd1a441dcd31a4701aa4a227fc2b6c942a5",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[id=2070].simpleDesc[abilityID=2070].simpleDesc": {
-      "pl": "Przy trafieniu atakiem we wroga z co najmniej 5 Rozdarcia zyskuje Siłę Oddechu i Licznik Oddechu",
+      "pl": "Przy trafieniu atakiem we wroga z co najmniej 5 Rozerwania zyskuje Siłę Oddechu i Licznik Oddechu",
       "kr_sha256": "23fc8995e24889d786bae51eca99e45d2fff7902e2de8c9b3d862602138540f0",
       "en_sha256": "0b196d8054b4c3d41e2784709b794100871727dd32c014bd00266f434e4825bf",
       "origin": "ai"
@@ -193,13 +193,13 @@
       "origin": "ai"
     },
     "dataList[id=2071].simpleDesc[abilityID=20712].simpleDesc": {
-      "pl": "Jeżeli cel z co najmniej 15 Rozdarcia ginie, pokonująca go jednostka następnej tury zyskuje 2 Wzrosty Poziomu Ataku",
+      "pl": "Jeżeli cel z co najmniej 15 Rozerwania ginie, pokonująca go jednostka następnej tury zyskuje 2 Wzrosty Poziomu Ataku",
       "kr_sha256": "063a7462bf5c08cca251f17c8f19de6e1b675016b2a6d641d523b4a837e812a9",
       "en_sha256": "5dae4b9189134f2a3eee900ea443d6839e314e65e5bddc6a92a21a9041640907",
       "origin": "ai"
     },
     "dataList[id=2071].simpleDesc[abilityID=2071].simpleDesc": {
-      "pl": "Umiejętności nakładające Rozdarcie: +1 do Mocy Starcia, +10% obrażeń",
+      "pl": "Umiejętności nakładające Rozerwanie: +1 do Mocy Starcia, +10% obrażeń",
       "kr_sha256": "0e4d7865a60d1417c1abd209f50a2a50b211bfeae83855dd5b316100b858ec13",
       "en_sha256": "0d9407a9e69bc2b2b97a214569f91a4f22243daffe9684efd335eab015a97bf0",
       "origin": "ai"
@@ -217,19 +217,19 @@
       "origin": "ai"
     },
     "dataList[id=2072].simpleDesc[abilityID=20721].simpleDesc": {
-      "pl": "Przy 2+ Ładowania następnej tury zyskuje 1 Wzrost Mocy Starcia",
+      "pl": "Przy 2+ Ładunku następnej tury zyskuje 1 Wzrost Mocy Starcia",
       "kr_sha256": "b1d7e6ca61f9c2e9630d69ed9c09dce4620a0a40ba111ef92399dbaf22a7e001",
       "en_sha256": "e31dcb8c676b69cc4e8a094e62446bba5f29ff314fb761a42851ddb69d97cf67",
       "origin": "ai"
     },
     "dataList[id=2072].simpleDesc[abilityID=20722].simpleDesc": {
-      "pl": "Przy trafieniu Umiejętnością, która zużyła 5+ Liczników Ładowania, nakłada 1 Rozdarcie",
+      "pl": "Przy trafieniu Umiejętnością, która zużyła 5+ Liczników Ładunku, nakłada 1 Rozerwanie",
       "kr_sha256": "aa94244720be3e8a1a885973ea3240f28fb4787b2eb3319acab5f758ea7529f8",
       "en_sha256": "a57210598a30068b9a2784f3335b74d53e11c9f6cc011d5826f2dd77d2417bca",
       "origin": "ai"
     },
     "dataList[id=2072].simpleDesc[abilityID=2072].simpleDesc": {
-      "pl": "Za każde zużycie 10 Liczników Ładowania zyskuje 1 Ładowanie",
+      "pl": "Za każde zużycie 10 Liczników Ładunku zyskuje 1 Ładunek",
       "kr_sha256": "cee5d82cae18fd6d17b4171f02ceeb7e6625e3c319b1641c3910fccb9d04ab59",
       "en_sha256": "a0e15da141e695365084ced6f8471c2ffc74ddae81e4736056cfddb8ddfb250c",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[id=2078].desc": {
-      "pl": "Poziom Hong Lu rośnie do 55\nPoziomy Synchronizacji Hong Lua i Splotu Nici jego E.G.O rosną do poziomu 4\n\n<i><color=#a16a3b>„Pamiętajcie dzień zagłady Rodu Kong,\nktóry za winy bezmiernie ciężkie poniósł zagładę domu.\nCzyn złamania praw Hongyuan nie budzi litości — jedynie śmiech.\nTak wiec odwet niechybnie nadejdzie.”</color></i>",
+      "pl": "Poziom Hong Lu rośnie do 55\nPoziomy Synchronizacji Hong Lu i Interpretacji Anomalii jego E.G.O rosną do poziomu 4\n\n<i><color=#a16a3b>„Pamiętajcie dzień zagłady Rodu Kong,\nktóry za winy bezmiernie ciężkie poniósł zagładę domu.\nCzyn złamania praw Hongyuan nie budzi litości — jedynie śmiech.\nTak wiec odwet niechybnie nadejdzie.”</color></i>",
       "kr_sha256": "51cd9f8be6f71cbd0b6e2eea98865fb2fb76f110113e488c8829677e7c126353",
       "en_sha256": "c6bfc12d2f4ccdb05c4c46a7f35b8f9f9b19b1625b93b98d5774f475cd106f2c",
       "origin": "ai"

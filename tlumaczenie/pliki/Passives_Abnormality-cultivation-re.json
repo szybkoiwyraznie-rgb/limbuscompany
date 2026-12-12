@@ -1,0 +1,136 @@
+{
+  "entries": {
+    "dataList[id=163801].desc": {
+      "pl": "Początek walki: SP tej jednostki spada do -15, zyskuje 3 [LegStrengthHorse] i 1 [CrazyWeiBokGak]\nOtrzymuje o 50% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglane w dół)\n\nPrzy trafieniu rozbitym [SuperCoin]em nie uruchamia efektu [Burst] celu (nie zużywa też jego Licznika)\n\nZadaje +50% obrażeń Przełamanym wrogom",
+      "kr_sha256": "a1302beee6e37bea49b572b20125302ed9f20d784b47e915ddac7575db344b88",
+      "en_sha256": "79907af07c5a5f3d20a24b1348aca2d9774b3f034b6a91dedaa4786191e6f916",
+      "origin": "ai"
+    },
+    "dataList[id=163801].name": {
+      "pl": "Były Heishou - Przodownik Gałęzi Wu",
+      "kr_sha256": "6ace63757b02cd9722519d2da21b9d78e571ee74b49175b1a7805ed019408103",
+      "en_sha256": "99010c4137da425da5f06f4619c7a0be99f69f576feb2e01db77447087621cc8",
+      "origin": "ai"
+    },
+    "dataList[id=163802].desc": {
+      "pl": "jeżeli jednostka ma [LegStrengthHorse], nakłada 1 [ConcussionWei] na główny cel za każdym razem, gdy uruchamia na nim [VibrationExplosion]",
+      "kr_sha256": "c67880b621194d5dbf472b62f2a666146fea6ad1b7fc24ce66be20c825af2a91",
+      "en_sha256": "9c8018c3c6fbc2386722cddfc8c35f552f282a8993687fb2d420473fdab6c3e3",
+      "origin": "ai"
+    },
+    "dataList[id=163802].name": {
+      "pl": "Stratuję… i zmiażdżę na miazgę",
+      "kr_sha256": "262bfd48dd8d54fa668b511005bd9d8c50fcf3418cd8e856c5223713c4b97617",
+      "en_sha256": "5e2582794f799cf983820bf6210bb9c32bc08368539be3128d7214218d00f279",
+      "origin": "ai"
+    },
+    "dataList[id=163803].desc": {
+      "pl": "Jeżeli jednostka ma [LegStrengthHorse], <color=#ff6000><mark color=#ff000040><b><u>zyskuje 1 [ReboundWei] przy trafieniu Monetą z efektem [VibrationExplosion] celu bez [Vibration]</color></mark></b></u> (nie zyskuje [ReboundWei], jeżeli osiągnął maksimum)\n\nNa koniec tury, jeżeli [ReboundWei] jednostki osiągnął maksimum, zużywa go cały i traci 1 [LegStrengthHorse]",
+      "kr_sha256": "281ed20ac569b7c664482031e72d05c6c3c37a04917e7444f47dfe0f23a572d7",
+      "en_sha256": "b9777f34d41c5592cb6125c77329f68e92a05519fd7dd9616d0569a13f5b3674",
+      "origin": "ai"
+    },
+    "dataList[id=163803].name": {
+      "pl": "Dusza ulatuje w biały dzień",
+      "kr_sha256": "0f95ea5756415d7431cfee155272bbc5d81fc92aba1bae36ecf8a2aeaba68455",
+      "en_sha256": "109f4148cec6cde7a9cd33230a0e231d450a05c271983dafe74bd4e851c22144",
+      "origin": "ai"
+    },
+    "dataList[id=163804].desc": {
+      "pl": "na Początku tury zyskuje 1 [AttackUp] za każde 2 Szybkości tej jednostki (maks. 2)\nprzy Szybkości 5+ dodatkowo zyskuje 1 [SlashDamageUp] i 1 [HitDamageUp]",
+      "kr_sha256": "9d8547002ef5173c0d012fb5d42a447386555dfe0a9300cb6eca7833797f5f21",
+      "en_sha256": "5f5ed6592dcade3d14ce6793241a5c32ee041a91987fde4895ad8d07728c7455",
+      "origin": "ai"
+    },
+    "dataList[id=163804].name": {
+      "pl": "Nie zostawię ani jednej plugawej łuski…",
+      "kr_sha256": "b8c659305b9acc64a3e21d845dc91e16714ef74200d857f0adae19113ba8514f",
+      "en_sha256": "fbfbc48ebeb032192b108fee5c9334836a7e844c96c4de315d431ffa288f5303",
+      "origin": "ai"
+    },
+    "dataList[id=163805].desc": {
+      "pl": "po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)\n- jeżeli Afinnością Umiejętności był Gniew albo Obżarstwo, dodatkowo daje 2 zasoby E.G.O Afinności, których ma najmniej",
+      "kr_sha256": "2661ad339a4cfa0e31f398194aa7be34bcfcf4c79216678fb229d286a21196eb",
+      "en_sha256": "8f3071a0a179997a5693ba07440a07f4c9f0feb9fe87b99c7d6cd64c5a0ea119",
+      "origin": "ai"
+    },
+    "dataList[id=163805].name": {
+      "pl": "Jak śmiesz tu wkraczać…!",
+      "kr_sha256": "5a86abbf6d811938ab88ad5cc8df298dac9f9b7e689d8a8288b4724767fb6db0",
+      "en_sha256": "3d8a4ba10f7e8d501f56158eb5c17b8b35c7e8fe4a0066e59f4fc4a721fcd97e",
+      "origin": "ai"
+    },
+    "dataList[id=163806].desc": {
+      "pl": "Przy zdobyciu [ReboundWei] odzyskuje 5 SP\n\nPrzy utracie [LegStrengthHorse] traci 15 SP\n\n<color=#ff6000><mark color=#ff000040><b><u>Na koniec tury, jeżeli SP wynosi 45, spada do 0</color></mark></b></u>\n\nNa początku tury, przy HP ≤50%, Moc Starcia +1\n- Jeżeli SP wynosi 0 lub więcej, zamiast tego Moc Starcia +2",
+      "kr_sha256": "65fd25dfb1b11dd07b361e343a993e02eb097674f76e944495abe97977289e33",
+      "en_sha256": "b9be141668370d55b21c0281267b5107710f8a99b4d992bf92a3d621c6ce42f1",
+      "origin": "ai"
+    },
+    "dataList[id=163806].name": {
+      "pl": "Zmącony Osąd",
+      "kr_sha256": "2f1dbd4cc301fcb94e56408987e67aaa3563bebe60e826835afd4bb36806dca3",
+      "en_sha256": "446cb9ab7af0c0b43c2b7f250e8c6298f59c2274d564e283cef35e062b942ce9",
+      "origin": "ai"
+    },
+    "dataList[id=163901].desc": {
+      "pl": "przy otrzymaniu obrażeń podczas fazy walki: +20% zadawanych obrażeń w tej turze\npodczas fazy walki: po przegranej w Starciu otrzymuje +15% obrażeń od tej Umiejętności",
+      "kr_sha256": "9116b2b84def7da99656b5208024d13e988ccce425d7f8e4465f3096b6081c4f",
+      "en_sha256": "1f10618ed81293aff71e4deaea8269dcc662f56eddf917472a47a70dd42ac112",
+      "origin": "ai"
+    },
+    "dataList[id=163901].name": {
+      "pl": "Dotychczasowe obrażenia",
+      "kr_sha256": "109303fe7c65e4be8b24637abd0516b83ef439645205751ce6d8a3257d5cb4d2",
+      "en_sha256": "13dec6f9421af3b766b62d0d9082287be2d5e80c355a662c05943cc5860762df",
+      "origin": "ai"
+    },
+    "dataList[id=163902].desc": {
+      "pl": "zadaje +2% obrażeń za każde 1% brakującego HP jednostki (maks. 100%)",
+      "kr_sha256": "b72bec8e03a09b13578e31010891349ea66c40b0763ec1b9fc42c38fe7bd3dd6",
+      "en_sha256": "06162c05bc3e87fbdfa228e45f600597fbdeb3505b646a33e7aabdc09f7135a4",
+      "origin": "ai"
+    },
+    "dataList[id=163902].name": {
+      "pl": "Pijacki trening",
+      "kr_sha256": "1c93b8808d50e4c50770df89e45941b31c021f9e38e8d4511b2a56b4edbb6aa2",
+      "en_sha256": "c64ae213773be627cb56febc3301677327527628822fdd4409c3bb77f0a451a2",
+      "origin": "ai"
+    },
+    "dataList[id=163903].desc": {
+      "pl": "na Początku tury, jeżeli Licznik [SipOfAlcoholJin] osiągnął maksimum, zużywa 2 Liczniki i zyskuje [DrunkAwakening]",
+      "kr_sha256": "29b497dd73e1891ff3e5a06f39389d6221f907f1814dd96021fd8796399a3ab7",
+      "en_sha256": "b35dc99898a6ff9a4cd3568af688288f84a0792a53c8ba171edac33a866bed7a",
+      "origin": "ai"
+    },
+    "dataList[id=163903].name": {
+      "pl": "Z trunkiem u boku niczego się nie boję",
+      "kr_sha256": "c7a713d1165934e6f6b4d82613a745595b9a5c69411a49f3ac4dce2a72ad2364",
+      "en_sha256": "618a520b780acf2ddd8178a257ce6948d7a8922611b8de1b136e13af728c09f0",
+      "origin": "ai"
+    },
+    "dataList[id=163904].desc": {
+      "pl": "Początek walki: SP tej jednostki rośnie do 15\nOtrzymuje o 50% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglane w dół)\n\nOtrzymuje o 30% mniej obrażeń od Grzeszników\n\nJeżeli w poprzedniej turze jednostka zyskała 2 lub więcej [SipOfAlcoholJin], na początku tury przywraca 5 SP za każde 10% brakującego HP (maks. 40)\n\nPrzy zmianie fazy, jeżeli jednostka jest Przełamana, wychodzi z Przełamania",
+      "kr_sha256": "a2d466367c4d0cd5195295115d665bf2761e72d16ba6f4660cf91092ad6f87ff",
+      "en_sha256": "eb48a6166c80cb70b007f1f284e2d2e17de31aad234134ba17bdbdac11b8c7ca",
+      "origin": "ai"
+    },
+    "dataList[id=163904].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
+      "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
+      "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca",
+      "origin": "ai"
+    },
+    "dataList[id=163905].desc": {
+      "pl": "Uruchamia się na koniec tury, jeżeli co najmniej 1 wróg ma 10+ [Laceration]\nNa wrogach z [Laceration] nakłada 1 [DrunkBlood] za każde 5 [Laceration] wroga (3 razy na Grzesznika)",
+      "kr_sha256": "c01b20be98065f93d5ca3d61eb20a6e00d5be0eb533ba8c3be565680d4bb6eb0",
+      "en_sha256": "cceb1fdc4f20c00c3070340edb89aef6d4cb4166d5a4815feb47df730ca1a33b",
+      "origin": "ai"
+    },
+    "dataList[id=163905].name": {
+      "pl": "Z kropel krwi rzeka",
+      "kr_sha256": "3a3d65f71bc06809bd206cc1e40cede28f53d3a402dd3bb1bd35eddbde31450a",
+      "en_sha256": "55be1d5dc610f7296077d8437e9597fb6b1ecffc406b2b075caf889f625a4ac1",
+      "origin": "ai"
+    }
+  }
+}

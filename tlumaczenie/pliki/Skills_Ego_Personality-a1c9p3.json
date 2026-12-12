@@ -25,10 +25,9 @@
       "origin": "ai"
     },
     "dataList[id=2010112].levelList[level=4].name": {
-      "pl": "Widok Oka Wrony",
+      "pl": "Z Lotu Wrony",
       "kr_sha256": "29626d3b2291abc80cfa5252d2c35ffdbc94b73e4b0d1be1a4b9d1727fb0a3c5",
-      "en_sha256": "e234a09d8e86c080c4dc2e5f9afd914a21791bdb3157288c5b9a45a0292f6da0",
-      "origin": "ai"
+      "en_sha256": "e234a09d8e86c080c4dc2e5f9afd914a21791bdb3157288c5b9a45a0292f6da0"
     },
     "dataList[id=2030112].levelList[level=4].abName": {
       "pl": "Don Quixote",
@@ -51,8 +50,7 @@
     "dataList[id=2030112].levelList[level=4].name": {
       "pl": "La Sangre de Sancho",
       "kr_sha256": "a95de870d52ab519904c84158ea2d08c2f92f07c33ded67942a438566370da31",
-      "en_sha256": "3e71445c66939a1ec8606e14cb4125744def27f3238ffe8267fea0ccd20d191c",
-      "origin": "ai"
+      "en_sha256": "3e71445c66939a1ec8606e14cb4125744def27f3238ffe8267fea0ccd20d191c"
     },
     "dataList[id=2050112].levelList[level=4].abName": {
       "pl": "Meursault",
@@ -91,10 +89,9 @@
       "origin": "ai"
     },
     "dataList[id=2050112].levelList[level=4].name": {
-      "pl": "Łańcuchy Innych",
+      "pl": "Cudze Łańcuchy",
       "kr_sha256": "aad0b119807cc0d93e8881eb60d65b5dd8da5fc357900ccb2e3f677afeadbac5",
-      "en_sha256": "31b13ec4a416103a382326997f0decf05ae76a8a419fa1cda99a59a8111bd6f7",
-      "origin": "ai"
+      "en_sha256": "31b13ec4a416103a382326997f0decf05ae76a8a419fa1cda99a59a8111bd6f7"
     },
     "dataList[id=2060112].levelList[level=4].abName": {
       "pl": "Hong Lu",
@@ -109,7 +106,7 @@
       "origin": "ai"
     },
     "dataList[id=2060112].levelList[level=4].desc": {
-      "pl": "[EndSkill] odzyskuje 15 SP dla tej jednostki i wszystkich sojuszników\n[EndSkill] usuwa Podpalenie od tej jednostki i wszystkich sojuszników",
+      "pl": "[EndSkill] odzyskuje 15 SP dla tej jednostki i wszystkich sojuszników\n[EndSkill] usuwa Oparzenie od tej jednostki i wszystkich sojuszników",
       "kr_sha256": "132c390c91180811cf9a8b9639be0694aa0ab1544f0b765a675666a6f33b6f18",
       "en_sha256": "8a91deec245aafbcd69d765a94772fed2619486b3eb788964c4f34e87252de68",
       "origin": "ai"
@@ -117,8 +114,7 @@
     "dataList[id=2060112].levelList[level=4].name": {
       "pl": "Kraina Złudzeń",
       "kr_sha256": "f3d26bc91c2e07fe276916b598cc1985abc5dbbabb0b79641e80f8aea663597d",
-      "en_sha256": "ef039921e1804bc34024dd2a1097a06567207f3cb2c8790554175644e5b5b7a0",
-      "origin": "ai"
+      "en_sha256": "ef039921e1804bc34024dd2a1097a06567207f3cb2c8790554175644e5b5b7a0"
     },
     "dataList[id=2110112].levelList[level=4].abName": {
       "pl": "Outis",
@@ -147,8 +143,7 @@
     "dataList[id=2110112].levelList[level=4].name": {
       "pl": "To Páthos Máthos",
       "kr_sha256": "6fe1e82d46a5537c03e657a1b1b8d534b963dac85d944072d2a40b9c16c78d7d",
-      "en_sha256": "c982e79e2132288d53527ed31a4822f0a46639fefaa466fc6b23abe3a8b27d32",
-      "origin": "ai"
+      "en_sha256": "c982e79e2132288d53527ed31a4822f0a46639fefaa466fc6b23abe3a8b27d32"
     }
   }
 }

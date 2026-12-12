@@ -1,6 +1,6 @@
 # Limbus Company — Opowiadanie: 10. Noc Walpurgii
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). Brak tekstu 1 scen w tej wersji danych. 3 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). Brak tekstu 1 scen w tej wersji danych. 2 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -207,11 +207,11 @@ Yi Sang stepped forward, answering the question in a quiet voice.
 **Philip:** I have to move forward...
 **Philip:** This power has to be an opportunity given to me.
 
-### Etap 2 · Wnioskowanie Indukcyjne o Nocy
+### Etap 2 · Rozumowanie indukcyjne o nocy
 
 *— Po walce —*
 
-#### Bus’s Backdoor
+#### Tylne drzwi autobusu
 
 His vengeful anguish drifted farther and farther away until even that sound scattered without a trace. By the time my vision settled, all that remained was the familiar sight of our bus's corridor and the long row of doors lining it.
 **Faust:** ... It seems that this is where this scenario ends.

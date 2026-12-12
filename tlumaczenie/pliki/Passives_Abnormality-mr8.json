@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=155101].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [SapsareeCooking], używa Umiejętności „Aah! I'm on lunch break, you hear?” na samym końcu tury</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo jednostka jest Oszołomiona)\nna koniec tury, jeżeli jednostka nie użyła Umiejętności „Aah! I'm on lunch break, you hear?”, zyskuje 1 [SapsareeHungry]",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli jednostka ma [SapsareeCooking], używa Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?” na samym końcu tury</u></b></mark></color>\n(nie uruchamia się, jeżeli wszystkie inne cele zostały pokonane albo jednostka jest Przełamana)\nna koniec tury, jeżeli jednostka nie użyła Umiejętności „Ach! Mam przerwę na posiłek, słyszysz?”, zyskuje 1 [SapsareeHungry]",
       "kr_sha256": "a54ba51fbe3e538ec6ad955a2c458982d6cc2d2c40b53165d7e6c1c432a04e2f",
       "en_sha256": "f33711d1cb1267b10384e5749dfe047b2bfe24217e2a4dfb543f6c7adcf88edf",
       "origin": "ai"
@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=155101].name": {
-      "pl": "I can cook up delicious dishes so good, you hear?",
+      "pl": "Gotuję pysznie, słyszysz?",
       "kr_sha256": "e0a7f5b6c53603c74f31cb989a6cea663a6a42163d8f0b78e88e56e35f19c176",
-      "en_sha256": "7a661d67ba7aeccc1ff7a9bdb751c4c5bb20241db5ac6e3956082828fd130364",
-      "origin": "ai"
+      "en_sha256": "7a661d67ba7aeccc1ff7a9bdb751c4c5bb20241db5ac6e3956082828fd130364"
     },
     "dataList[id=155702].desc": {
       "pl": "Moc Końcowa Umiejętności +1 za każdego Needlekin[TabExplain] na polu walki",
@@ -33,11 +32,10 @@
     "dataList[id=155702].name": {
       "pl": "Handmade",
       "kr_sha256": "dbf8553443ef9349a7b09ac34e2900b3c307f9c3ae0256716695677f2ddc0847",
-      "en_sha256": "354daa8752272b474f36848515530335e4e1a3442683dd616f4bfd1537bbe822",
-      "origin": "ai"
+      "en_sha256": "354daa8752272b474f36848515530335e4e1a3442683dd616f4bfd1537bbe822"
     },
     "dataList[id=156301].desc": {
-      "pl": "przy wejściu na etap, zyskuje 30 [NoirSuit]\n\nna początku tury, zyskuje Tarczę równą ([NoirSuit] / 5)% Maks. HP jednostki (chyba że jest Oszołomiona)",
+      "pl": "przy wejściu na etap, zyskuje 30 [NoirSuit]\n\nna początku tury, zyskuje Tarczę równą ([NoirSuit] / 5)% Maks. HP jednostki (chyba że jest Przełamana)",
       "kr_sha256": "a404ed532ba688ace29a4ab80c52d050495f45b5f04f0d6255544461bd8a6224",
       "en_sha256": "7dd227f7ef4ce8d85eb5229efd14aa0572ab8ef905f4f96a8d5c9ce50622fe31",
       "origin": "ai"
@@ -49,10 +47,9 @@
       "origin": "ai"
     },
     "dataList[id=156301].name": {
-      "pl": "Le Noir: Gabardine Fabric",
+      "pl": "Le Noir: gabardyna",
       "kr_sha256": "89055c7f49804cf56f956f4f1e95db52889fd28eeb33a0ad52d45117c4a7ff31",
-      "en_sha256": "32e99135dc38466ce02b1aa60cb99629d5ae47ef0c14edfc7d0f87bacf861f62",
-      "origin": "ai"
+      "en_sha256": "32e99135dc38466ce02b1aa60cb99629d5ae47ef0c14edfc7d0f87bacf861f62"
     },
     "dataList[id=156403].desc": {
       "pl": "zwiększa Poziom sojuszników „Le Noir”\n\nwszyscy sojusznicy „Le Noir” otrzymują o 5% mniej obrażeń za każdego żywego sojusznika „Le Noir” na polu walki\npo śmierci sojusznika „Le Noir”, wszyscy sojusznicy „Le Noir” zyskują 1 [NoirSquareCollapse] przez resztę tej walki (łącznie z nowo przywołanymi jednostkami)",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=156403].name": {
-      "pl": "Formation Conservation",
+      "pl": "Zachowanie szyku",
       "kr_sha256": "0ec33ab5c274a24737e700f8d3e6f3e76beb04d7e9048ea29483bec9d1866fca",
-      "en_sha256": "454add2cc5bd9ba75d7c512a5263795710137db53867259c52197cde525ca854",
-      "origin": "ai"
+      "en_sha256": "454add2cc5bd9ba75d7c512a5263795710137db53867259c52197cde525ca854"
     },
     "dataList[id=156404].desc": {
       "pl": "rozpoczyna tę walkę z 45 SP",
@@ -79,9 +75,548 @@
       "origin": "ai"
     },
     "dataList[id=156404].name": {
-      "pl": "The Battle Continues",
+      "pl": "Walka trwa dalej",
       "kr_sha256": "96a971aed2ec52a975a74a09b03ec3cc2fa277fb9c061e6814c931f7b9f9f410",
-      "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817",
+      "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817"
+    },
+    "dataList[id=160301].desc": {
+      "pl": "Przy pierwszym pojawieniu się w etapie nakłada 1 [ObservedPerson] na wszystkich wrogów,\na następnie zyskuje Siłę [Breath] i zwiększa Licznik [Breath] o liczbę jednostek z [ObservedPerson]\n\nNa początku tury nakłada 1 [ObservedPerson] na cele bez [ObservedPerson]\n\nZa każde 10 [ObservedPerson] celu Siła i Licznik [Vibration] nakładane Umiejętnościami +1 (maks. 3)",
+      "kr_sha256": "ccd910a05615908f73044128f41c404e20159924f18b00dffc2a0be9b63921d6",
+      "en_sha256": "69364df3fb802aa912928b7f6a8df02fa73bf5c5f445fce28153698aab9edf22",
+      "origin": "ai"
+    },
+    "dataList[id=160301].name": {
+      "pl": "Obserwacja",
+      "kr_sha256": "74ce91c9756e4fb24225653ca0b96c2c0656d02372cdbc37982e9a6591e434a1",
+      "en_sha256": "d239e9cf6a51335bf996fc5db77623d8be287e8b4d8e1cd1be3a0e00c8bbfe57",
+      "origin": "ai"
+    },
+    "dataList[id=160302].desc": {
+      "pl": "zyskuje 1 Moc [Breath] za każdym razem gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo 1 Moc [Breath] przy każdym trafieniu\n\nzyskuje +1 Licznik [Breath] za każdym razem gdy otrzymuje obrażenia efektami Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo +1 Licznik [Breath] przy każdym otrzymanym trafieniu\n\n<color=#ff9000><mark=#ff000040><b><u>na początku tury nakłada 3 [ResultReduction] i 5 [ObservedPerson] na Grzesznika, który w poprzedniej turze zadał tej jednostce najwięcej obrażeń\n- jeżeli cel ma 30 [ObservedPerson], zamiast tego nakłada 5 [ResultReduction]</u></b></mark></color>",
+      "kr_sha256": "e4fd1d19974af072b9d406cfd48a514bdcb9e34b6d7b9749918cef312143c624",
+      "en_sha256": "a6975a2344bf4974d91cccd08ae940198b0613adf58dc332842849150c3ff832",
+      "origin": "ai"
+    },
+    "dataList[id=160302].name": {
+      "pl": "Adaptacja",
+      "kr_sha256": "a074c1b50bb86e93cceda5d38d2732d8fe53e3556a00ebb7b85ba05eb108767f",
+      "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348",
+      "origin": "ai"
+    },
+    "dataList[id=160303].desc": {
+      "pl": "na początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)</u></b></mark></color>\n- jeżeli ta jednostka ma [Combustion], traci (Licznik [Combustion] x 1.5)% HP Tarczy\n- Tarcza otrzymuje +100% obrażeń z efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na początku tury zyskuje 1 [DefenseDown] za każde zniszczenie Tarczy (maks. 5)",
+      "kr_sha256": "f43a69823a0184b5a1dcf8abd6a4e156a33df4ed5daa602b5b71781a3bbef011",
+      "en_sha256": "b64399d128b1a483e31ed208df8bb9cb2a2f5335eb682e2e0be4f5795aa36813",
+      "origin": "ai"
+    },
+    "dataList[id=160303].name": {
+      "pl": "Mechanizm obronny",
+      "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
+      "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08",
+      "origin": "ai"
+    },
+    "dataList[id=160304].desc": {
+      "pl": "na koniec tury <color=#ff9000><mark=#ff000040><b><u>wyssie 10 Poczytalności Grzesznikom</u></b></mark></color> (maks. 3 Grzeszników w kolejności od najwyższej Poczytalności; nie kumuluje się na tym samym celu)\n(nie aktywuje się gdy Hohenheim jest w Panice)\n\n<color=#ff9000><mark=#ff000040><b><u>Poczytalność tej jednostki nie spada poniżej 15</u></b></mark></color>",
+      "kr_sha256": "39d5c65eb8d4f6853d353df4047c31b7779214208108555e1aea9dced1c7764d",
+      "en_sha256": "69cda2a13dd625ee4d2a9cd57795f29ec112b2575e342047ffba1cbc4b81d38c",
+      "origin": "ai"
+    },
+    "dataList[id=160304].name": {
+      "pl": "Efekt potwierdzenia",
+      "kr_sha256": "e09382acf1e03eaf873d17af08d44db0a9b33a5f4846697d5c7e7239e3a373a3",
+      "en_sha256": "0dc6e46745b9e1522c4a5e53869fac14e7b890db2986ca309d8ed8533459e114",
+      "origin": "ai"
+    },
+    "dataList[id=160305].desc": {
+      "pl": "W trzeciej turze zmienia wzorzec i zaczyna przygotowywać potężną Umiejętność.\nPotem, na koniec tury, powyższy efekt uruchamia się przy 30+ Licznika [Breath]\n\nJeżeli podczas przygotowania potężnej Umiejętności nie otrzymała obrażeń HP, moc niszcząca tej Umiejętności gwałtownie rośnie (obrażenia Tarczy się nie liczą)",
+      "kr_sha256": "8a745b6eee99e67f84560e795e018c4f67f1c29d973a5533afaafc4adf240663",
+      "en_sha256": "e4590acb8f351e9167fdef24890d3c66585ac2e94feac5dfbdfbcf98ef9670bd",
+      "origin": "ai"
+    },
+    "dataList[id=160305].name": {
+      "pl": "Postawienie hipotezy",
+      "kr_sha256": "d6140443d295aa2a13c64b0c86832f1bfe63aa739763f0e01a62a27005cc5e79",
+      "en_sha256": "d0beebb8c52578d632fa87ed4eb764ea5add9bb8c9460bd576177e138e5990e3",
+      "origin": "ai"
+    },
+    "dataList[id=160306].desc": {
+      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptacja”\n\nzyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie rosną ani nie maleją",
+      "kr_sha256": "d311824a8a4b40a1df14bcc8b154534b8d25c97eea1f6034406a004c0dbc1952",
+      "en_sha256": "51788faa5d4b9067c060f7b215d95de5c10785abf5d603f5bb87ecb262471baa",
+      "origin": "ai"
+    },
+    "dataList[id=160306].name": {
+      "pl": "Nieprzystosowanie",
+      "kr_sha256": "0bd2b1cbd86cc9385bd3acb7c5c399aa41c9959fdf0c60c51671690696c77525",
+      "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da",
+      "origin": "ai"
+    },
+    "dataList[id=160307].desc": {
+      "pl": "Po osłabieniu przez Wydarzenie Wyboru ta pasywka zastępuje „Mechanizm Obrony”\n\nNa początku tury zyskuje Tarczę równą 15% brakującego HP (Tarcza nie może przekroczyć 5% Maks. HP)\n- W stanie [Combustion] wartość Tarczy gwałtownie maleje o ([Licznik Combustion] x 2)%\n- Tarcza otrzymuje +150% obrażeń z efektów [Burst]\n\nNa koniec tury, jeżeli Tarcza zyskana tym efektem została zniszczona, przez resztę walki zyskuje 2 [DefenseDown] na początku tury za każde zniszczenie (maks. 10)",
+      "kr_sha256": "4417e4f0434e4cb820df0ee0cccc07bc723b3e3d7f37d69fbe9d03a00f9e35d4",
+      "en_sha256": "1b3846945b55be1aff8b0c8bf8214671142f7b6ef56cdec958e28aee41c5b6c6",
+      "origin": "ai"
+    },
+    "dataList[id=160307].name": {
+      "pl": "Nieudolny mechanizm obronny",
+      "kr_sha256": "d20cde2ef034511108aeb17c5a41d9439a49c3513f64e358dc8b18988c3fa2cc",
+      "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6",
+      "origin": "ai"
+    },
+    "dataList[id=160308].desc": {
+      "pl": "gdy jednostka jest osłabiona przez Wybór, ta pasywka zastępuje 「Efekt Potwierdzenia」 następującymi efektami\n\nna początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje 3 [Vulnerable]</u></b></mark></color> i traci 15 Poczytalności\nna koniec tury wyssie 5 Poczytalności celom z wyższą Poczytalnością niż ta jednostka (maks. 3 cele; w kolejności od najwyższej Poczytalności; nie kumuluje się na tym samym celu)\n(nie aktywuje się gdy Hohenheim jest w Panice)",
+      "kr_sha256": "e3c94b534e34c66464923fb02aeea85cd36a426ac3464c6c7ce80a652054b1c7",
+      "en_sha256": "fcfec5f46c105312c3e1a51f6683af27173f3639d7eb6dc3c1751fc668be9dbc",
+      "origin": "ai"
+    },
+    "dataList[id=160308].name": {
+      "pl": "Zwątpienie w siebie",
+      "kr_sha256": "219e5318b2ca07443f21dd8a79d4fa5753b6da0fe4c909b7879cd84d08f14b3b",
+      "en_sha256": "4e8454d28ad9000f135350641ce93bc5fc96c2b8bfd9cdddf1c08093373049d1",
+      "origin": "ai"
+    },
+    "dataList[id=160309].desc": {
+      "pl": "zyskuje 1 Moc [Breath] za każdym razem gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo 1 Moc [Breath] przy każdym trafieniu\n\nzyskuje +1 Licznik [Breath] za każdym razem gdy otrzymuje obrażenia efektami Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowo +1 Licznik [Breath] przy każdym otrzymanym trafieniu\n\n<color=#ff9000><mark=#ff000040><b><u>na początku tury nakłada 3 [ResultReduction] i 5 [ObservedPerson] na Grzesznika, który w poprzedniej turze zadał tej jednostce najwięcej obrażeń\n- jeżeli cel ma 30 [ObservedPerson], zamiast tego nakłada 5 [ResultReduction]</u></b></mark></color>",
+      "kr_sha256": "e4fd1d19974af072b9d406cfd48a514bdcb9e34b6d7b9749918cef312143c624",
+      "en_sha256": "a6975a2344bf4974d91cccd08ae940198b0613adf58dc332842849150c3ff832",
+      "origin": "ai"
+    },
+    "dataList[id=160309].name": {
+      "pl": "Adaptacja",
+      "kr_sha256": "a074c1b50bb86e93cceda5d38d2732d8fe53e3556a00ebb7b85ba05eb108767f",
+      "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348",
+      "origin": "ai"
+    },
+    "dataList[id=160310].desc": {
+      "pl": "na początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)</u></b></mark></color>\n- jeżeli ta jednostka ma [Combustion], traci (Licznik [Combustion] x 1.5)% HP Tarczy\n- Tarcza otrzymuje +100% obrażeń z efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na początku tury zyskuje 1 [DefenseDown] za każde zniszczenie Tarczy (maks. 5)",
+      "kr_sha256": "f43a69823a0184b5a1dcf8abd6a4e156a33df4ed5daa602b5b71781a3bbef011",
+      "en_sha256": "b64399d128b1a483e31ed208df8bb9cb2a2f5335eb682e2e0be4f5795aa36813",
+      "origin": "ai"
+    },
+    "dataList[id=160310].name": {
+      "pl": "Mechanizm obronny",
+      "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
+      "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08",
+      "origin": "ai"
+    },
+    "dataList[id=160311].desc": {
+      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptacja”\n\nzyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie rosną ani nie maleją",
+      "kr_sha256": "d311824a8a4b40a1df14bcc8b154534b8d25c97eea1f6034406a004c0dbc1952",
+      "en_sha256": "51788faa5d4b9067c060f7b215d95de5c10785abf5d603f5bb87ecb262471baa",
+      "origin": "ai"
+    },
+    "dataList[id=160311].name": {
+      "pl": "Nieprzystosowanie",
+      "kr_sha256": "0bd2b1cbd86cc9385bd3acb7c5c399aa41c9959fdf0c60c51671690696c77525",
+      "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da",
+      "origin": "ai"
+    },
+    "dataList[id=160312].desc": {
+      "pl": "nakłada efekt [PanicChangeLock]\nna koniec tury, jeżeli ta jednostka jest w Panice, Poczytalność rośnie do 45",
+      "kr_sha256": "8df94502631e28ed39988d7ef819b95d8621749c7c13ecebab1f98535c635057",
+      "en_sha256": "3352baa320f0b58963a1cc6f2fab08fc4ddd0a7b85d557bc52b1f61e6cbc120a",
+      "origin": "ai"
+    },
+    "dataList[id=160312].name": {
+      "pl": "Stała panika",
+      "kr_sha256": "022645407df8f1f503b3d72fa79a606d0cf612893766211214b3e4678922de6c",
+      "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f",
+      "origin": "ai"
+    },
+    "dataList[id=160601].desc": {
+      "pl": "Na początku tury, jeżeli na polu walki nie ma [TagGameBuff], nakłada 3 [TagGameBuff] na 1/2/3 Peccatulum Invidiae według poniższej kolejności (z każdą aktywacją efektu rośnie liczba jednostek, na które nakłada [TagGameBuff]; w obrębie jednego priorytetu wybór jest losowy)\n  • Priorytet 1: Meursault, Don Quixote, Sinclair\n  • Priorytet 2: Heathcliff, Ishmael\n  • Priorytet 3: Outis\n\n<color=#ff9000><mark=#ff000040><b><u>Jeżeli [TagGameBuff] wygaśnie, gdy Peccatulum Invidiae z [TagGameBuff] wciąż żyje</u></b></mark></color>, aktywują się następujące efekty:\n- wszyscy Grzesznicy otrzymują obrażenia HP równe 40% własnego Maks. HP (ten efekt może Przełamać i zabić)\n- Poczytalność losowego Grzesznika zdolnego do Erozji lub Paniki zostaje wymuszona na -45\n\nJeżeli Peccatulum Invidiae z [TagGameBuff] zginie z ręki Grzesznika, zabójca zyskuje 1 [ResultEnhancement] na czas tej walki (raz na Umiejętność; efekt się kumuluje)",
+      "kr_sha256": "cdd7443b34d698575c1ca2de19f89f94279f3e900910d93db7655beeee580453",
+      "en_sha256": "fa6c6f17c23d2b937bd790e605bbca288a272be3ba052008ba8ac612ccc496e2",
+      "origin": "ai"
+    },
+    "dataList[id=160601].name": {
+      "pl": "Gramy w berka! Gonię!",
+      "kr_sha256": "87cd233f98e7b511415a5e9f6da55558251c215ac58c94696af908e6bdc6baa2",
+      "en_sha256": "5b25b5f01f8c864b00345f707a42506f73a0e26c6f4449070794a0e4cd71c8c6",
+      "origin": "ai"
+    },
+    "dataList[id=160602].desc": {
+      "pl": "na koniec tury, jeżeli ta jednostka jest jedynym żyjącym sojusznikiem albo HP Core wynosi 50% lub mniej, używa w następnej turze „Bawmy się razem na zawsze~!\" (1 raz na walkę)",
+      "kr_sha256": "361fae2d7af944e967cba0eb815d5e5d262f329b1c81c70fe8ae370cb3645092",
+      "en_sha256": "e5f8233fc2371e830932103fa7198f5d5478d004272b426be909bfd6e1f80b4e",
+      "origin": "ai"
+    },
+    "dataList[id=160602].name": {
+      "pl": "Pobawisz się? Pobawisz się? Pobawisz się?",
+      "kr_sha256": "13b656e4bff6fe3bfe6a0de3d7c29c89610dfea5c736a818843619691a2e7d01",
+      "en_sha256": "c58c8f65c984be5918329a17a8e3153cb147ad9368c64e2416603583e295a42f",
+      "origin": "ai"
+    },
+    "dataList[id=160603].desc": {
+      "pl": "Na początku tury część „Pluszak” <color=#ff9000><mark=#ff000040><b><u>zyskuje [Protection] równą liczbie Peccatulum Invidiae poza tą jednostką</u></b></mark></color>\n\nGdy część „Pluszak” zostanie zniszczona, „Pobawisz się ze mną?” i pozostałe Peccatulum Invidiae giną",
+      "kr_sha256": "c210e84de9da4f16592799d914efe521e1e21464072434a75c43322c355b60ad",
+      "en_sha256": "6e1cf5577da42fb7125e56b782e187d9683ee891dfbccb1b9ab080759add9bf7",
+      "origin": "ai"
+    },
+    "dataList[id=160603].name": {
+      "pl": "Koniec zabawy",
+      "kr_sha256": "e306d130bcd815e3136ec140860fda67cc31126a5b0ed1345e7dc5219d034133",
+      "en_sha256": "c93d42074a5b06f09263f36f171c5c919af1b9e713cf1476c65a61ae96acd09b",
+      "origin": "ai"
+    },
+    "dataList[id=160604].desc": {
+      "pl": "<color=#ff9000><mark=#ff000040><b><u>obrażenia HP otrzymywane przez Core są stałe i wynoszą 0</u></b></mark></color>",
+      "kr_sha256": "1d9a7e7a9379a62ace34264b22612177b33ae4f759738c8d6fd66bf13d123c43",
+      "en_sha256": "02228d8575bb478adf67e7846d2a45d70ae66bbdf133e51657526713d1f3ce4d",
+      "origin": "ai"
+    },
+    "dataList[id=160604].name": {
+      "pl": "Ukochana przytulanka",
+      "kr_sha256": "bfff809f712add0261ac3f8133ba8717c9f4d57878967e91c4efe7c665a2d084",
+      "en_sha256": "77ab7ae21fa13d42225e440fe3f8d7e8733f5ce9514ef5c639021686d35ad500",
+      "origin": "ai"
+    },
+    "dataList[id=160701].desc": {
+      "pl": "po pojawieniu się w walce zyskuje [MiddleFingerLeashBuff]",
+      "kr_sha256": "b651aec527beb9bcfcebd7107e6d7b7699c331b29ed1388ac2a996d53265f2d9",
+      "en_sha256": "b263cbb535d0cfd2691ff7d4d169a93319a627c4ccbf23bb430bebf38b21b788",
+      "origin": "ai"
+    },
+    "dataList[id=160701].name": {
+      "pl": "Stłumiona moc",
+      "kr_sha256": "4f90ec3e439a09722f3c754f9a7accb2c0c50cf67c0b33b8c417b95625f32207",
+      "en_sha256": "a354c7d8b6f96c7655c5dce7f5995809113bf64803a4eca8819ef0b68511366a",
+      "origin": "ai"
+    },
+    "dataList[id=162101].desc": {
+      "pl": "na początku walki zyskuje 3 [YesdragonSelfRefraction]\nna koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nza każdym razem gdy pasywka „Thundering Wrath\" się aktywuje, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej",
+      "kr_sha256": "09a5a11d07f2be82cbceb0d49fb00f0ba3d5700564310c1ba27c7e6d6cfc36f1",
+      "en_sha256": "125203069243b2990da6eb2320e11041076dbbb1d3438a0e3ed89096c0970bf7",
+      "origin": "ai"
+    },
+    "dataList[id=162101].name": {
+      "pl": "Życie zawieszone na klinie",
+      "kr_sha256": "198d90f093df10f76f11989773cd6585ed846fe92516019b1b2036d18c1a63d1",
+      "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847",
+      "origin": "ai"
+    },
+    "dataList[id=162102].desc": {
+      "pl": "część „Odwrócona Łuska” otrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł\ngdy część „Odwrócona Łuska” zostanie trafiona, znika ze slotów Umiejętności w następnej turze; za każdy Stos [YesdragonSelfRefraction] zużyty przez Umiejętność „Gniew Odwróconej Łuski\" zyskuje 1 [AttackUp] i 1 [DefenseDown]",
+      "kr_sha256": "667ab795fdcf15746be4ff06488966dceee65d9f123b365c32b1a2a846eeaf35",
+      "en_sha256": "5b22a74864d7403795375ce63bc9ea9c652eee2e244f3c1761acf544117ca81a",
+      "origin": "ai"
+    },
+    "dataList[id=162102].name": {
+      "pl": "Grzmiący gniew",
+      "kr_sha256": "f5039c89cec21930d600e1c966e1a0b408a79bb45ed4120e04e6e644038d09db",
+      "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9",
+      "origin": "ai"
+    },
+    "dataList[id=162104].desc": {
+      "pl": "niezależna od [Agility] i [Binding]\notrzymuje -50% obrażeń HP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; [Vibration] podnosi Próg Przełamania o 50% mniej",
+      "kr_sha256": "8f65f09a6b595bba03b2bd89265700c5c7b5fd2668f2af62ff08a7c061cafe70",
+      "en_sha256": "e917a4ad5bece66153ed5af0cb371d544c8adecc19376046088dd1ed27f78125",
+      "origin": "ai"
+    },
+    "dataList[id=162104].name": {
+      "pl": "Smocza łuska",
+      "kr_sha256": "e909e0eac9d2196a18bcc827dcbb32a887d752f65cd555995fee2a6a000548ba",
+      "en_sha256": "e87cb140325578cb268d1ecc21062eef448ea4542283c22c71c87a19b874494b",
+      "origin": "ai"
+    },
+    "dataList[id=162105].desc": {
+      "pl": "na początku walki część Head zyskuje Tarczę równą 100% Maks. HP tej jednostki\nna koniec tury nie traci Tarczy\ngdy Tarcza pęknie, rozpoczyna się nowa faza",
+      "kr_sha256": "4e56aa8c15edcca6895678557a8010c428ecd1a34263e9272cd7e715fdc960fb",
+      "en_sha256": "46ca2a8b7d6409a3bf1af162f3b300500e0143dbbb8b3346c3173e56f2515632",
+      "origin": "ai"
+    },
+    "dataList[id=162105].name": {
+      "pl": "Nieosiągalne niebiosa",
+      "kr_sha256": "ced7964b2a070b6145737b829158564e8080113c88844f0e7560596eee7d17ad",
+      "en_sha256": "ba1e86f8eb439bb42166dfc94338ed3b0e0a76b5db301a75dfc28e50b0b30a03",
+      "origin": "ai"
+    },
+    "dataList[id=162201].desc": {
+      "pl": "wszystkie Części mogą być zniszczone, ale nie da się ich odciąć\nzniszczone Części po 3 turach <noparse>odrastają</noparse> z 30% HP",
+      "kr_sha256": "e8d05e7d005b1cbb96149fef8348aef190d8b86bf652126024df60b4b9966198",
+      "en_sha256": "5460cfb9a4bb8501843e923e817f8cad1d94ecc9fc7fa3e02d801a71879fbb02",
+      "origin": "ai"
+    },
+    "dataList[id=162201].name": {
+      "pl": "Splugawione ciało",
+      "kr_sha256": "b68834a0b4f169d97c8d52810fd9a49131da76112a1368c53a476cf5045f2267",
+      "en_sha256": "7a9e37efdaa5eee43189986bd8223daf79ce1f4a51749c915ff8ffacdd4090b8",
+      "origin": "ai"
+    },
+    "dataList[id=162202].desc": {
+      "pl": "nie może zginąć dopóki część „Klin Grzebiący Kwiaty” nie zostanie zniszczona",
+      "kr_sha256": "e4498eacfeca9010237c53832401c4c72f9d42fd90cec7e2ec07148ffc032290",
+      "en_sha256": "4e8ec1bc179bf33009c86109f37d2e171b24459cc609f607c55a1c26711c757d",
+      "origin": "ai"
+    },
+    "dataList[id=162202].name": {
+      "pl": "Życie zawieszone na klinie",
+      "kr_sha256": "198d90f093df10f76f11989773cd6585ed846fe92516019b1b2036d18c1a63d1",
+      "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847",
+      "origin": "ai"
+    },
+    "dataList[id=162203].desc": {
+      "pl": "Gdy część „Odwrócona Łuska” zostanie zniszczona, pasywka „Grzmiący gniew” nie aktywuje się, a wszystkie części zyskują 6 [DefenseDown]\nDopóki część „Odwrócona Łuska” jest zniszczona, na początku tury wszystkie części zyskują 3 [AttackUp] i 6 [DefenseDown]",
+      "kr_sha256": "f4d33e32fa311fafe6ad5de71b545d4e880f16a0584d5f01ecc03a3c59e27b3b",
+      "en_sha256": "a8c10df6605b2a80c64b5a9bc0793ac4bf072cec054468082203a6b545bb813a",
+      "origin": "ai"
+    },
+    "dataList[id=162203].name": {
+      "pl": "Pęknięta łuska",
+      "kr_sha256": "48aebf1a0edaac619cbcccc3ebdf5d2958b99a61d1f28bacf6f42ea60b7e0dcf",
+      "en_sha256": "9b6b003c9d0d2084c7a9860c4003be1f7ad4748d36bf5688bcc7f0584e9e04f1",
+      "origin": "ai"
+    },
+    "dataList[id=162204].desc": {
+      "pl": "dopóki część Head jest zniszczona, wszystkie Części zyskują 2 [Vulnerable] co turę",
+      "kr_sha256": "b03dce896a8a727cd6b9d9031ebd73523ec1b7d5ea6b6f3cb6b6389e03f53033",
+      "en_sha256": "5807ad7ec9790287de9996e92a483b40e150ec0bae87732a3858ebaa3ec983a1",
+      "origin": "ai"
+    },
+    "dataList[id=162204].name": {
+      "pl": "Strzaskana głowa",
+      "kr_sha256": "fde16c1961f99980cd3a53e45062d39e8b433d4d446310fd0a82826af7462d32",
+      "en_sha256": "41f0ff775425386a6e4f5950432c32d559dd021c94a050e78a44ef0959aa79dd",
+      "origin": "ai"
+    },
+    "dataList[id=162207].desc": {
+      "pl": "Na początku walki zyskuje 3 [YesdragonSelfRefraction]\nNa koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nZa każdym razem, gdy aktywuje się pasywka „Grzmiący gniew”, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej\n- gdy część „Odwrócona Łuska” się zregeneruje, dodatkowa wartość zostaje zresetowana",
+      "kr_sha256": "09e35fcc06644a841ba41e2668703073bf4b2684434a87cc1edf83629d26a651",
+      "en_sha256": "943bf8db0248429d03e9410252b65bd8997fb596f9a9f6d66d8c05e0b08c35a1",
+      "origin": "ai"
+    },
+    "dataList[id=162207].name": {
+      "pl": "Pełny rozkwit śliwy",
+      "kr_sha256": "8b4c8cec6b3956e70667926b6360407044c1b74c7e753ac845bb5fefd2be529d",
+      "en_sha256": "e0cde0df06e9652c1fd49c334249be0529d29d5c2b90a9753290a634c448c326",
+      "origin": "ai"
+    },
+    "dataList[id=162208].desc": {
+      "pl": "część „Odwrócona Łuska” otrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł\ngdy część „Odwrócona Łuska” zostanie trafiona, znika ze slotów Umiejętności w następnej turze; za każdy Stos [YesdragonSelfRefraction] zużyty przez Umiejętność „Gniew Odwróconej Łuski\" zyskuje 1 [AttackUp] i 1 [DefenseDown]",
+      "kr_sha256": "667ab795fdcf15746be4ff06488966dceee65d9f123b365c32b1a2a846eeaf35",
+      "en_sha256": "5b22a74864d7403795375ce63bc9ea9c652eee2e244f3c1761acf544117ca81a",
+      "origin": "ai"
+    },
+    "dataList[id=162208].name": {
+      "pl": "Grzmiący gniew",
+      "kr_sha256": "f5039c89cec21930d600e1c966e1a0b408a79bb45ed4120e04e6e644038d09db",
+      "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9",
+      "origin": "ai"
+    },
+    "dataList[id=162301].desc": {
+      "pl": "na początku tury zyskuje Tarczę równą 300% Maks. HP Core\n- ten efekt nie aktywuje się gdy wyposażone są Umiejętności ataku\nna początku tury, jeżeli jest Przełamana, dochodzi do siebie z Przełamania",
+      "kr_sha256": "a96b4f4633d66f716bcce31d571302cd68e5272cfd7725195904088b04e8e2e3",
+      "en_sha256": "0955704d74a012fd701a78a49195fec7c5de9d02825df985eed58264857a3035",
+      "origin": "ai"
+    },
+    "dataList[id=162301].name": {
+      "pl": "Smocza żyła",
+      "kr_sha256": "7d66a0ed7f29f9ebdc21f1bd2d26da9179482aeb1b4b56cab4a650a832193e5d",
+      "en_sha256": "b61fa89633293f96d378ae704c8408dcb903d1a20ea240747ebea06b0e19de49",
+      "origin": "ai"
+    },
+    "dataList[id=162302].desc": {
+      "pl": "przy otrzymaniu trafienia nakłada [YesdragonPower] na atakującego w następnej turze\n\nnatychmiast po śmierci nakłada [YesdragonPower] na wszystkich Grzeszników",
+      "kr_sha256": "91a01db8a835ab1f4fcf6cd9a0ce4b86fc53c1bbfe9fd2f3b4c0996ab3493428",
+      "en_sha256": "aee1d94725c2be4ab60281b8241b1c607e95f74592e3065806f1c646883efc1e",
+      "origin": "ai"
+    },
+    "dataList[id=162302].name": {
+      "pl": "Krwawiąca smocza żyła",
+      "kr_sha256": "9bd91ab14dae2695bab7dc12d6091b822ea5e23197d183a4c6a2815f58024106",
+      "en_sha256": "8d446c7d7ef2da4c95f587f84e76754183b34b3493277875ee931ad0963ab20f",
+      "origin": "ai"
+    },
+    "dataList[id=162303].desc": {
+      "pl": "gdy ta jednostka otrzyma obrażenia sprowadzające jej HP do 0, w tej turze jej HP nie spada poniżej 1; dochodzi do siebie z Przełamania od obrażeń\nprzez resztę tury ta jednostka nie może zostać Przełamana ani zginąć od obrażeń, a na samym końcu tury używa Umiejętności „Impale the Self, Impurity[TabExplain] to Purge\"",
+      "kr_sha256": "4052592ad3843b340e9c9cb41a23d9cafd904f24344cbb8f75fea04242331761",
+      "en_sha256": "5b3b5cb3d28e3b4cb0ff32a609c1084ebfa788aca13a4ddfdf45522cc3d71226",
+      "origin": "ai"
+    },
+    "dataList[id=162303].name": {
+      "pl": "Ostatni blask",
+      "kr_sha256": "cd1b7bfb0a088d81f79ebc1674f5e8127fc731bc9f11be0b8a8e228a91b4b618",
+      "en_sha256": "d0e8f74d387731f1b417030a2d4cadf1eee8f8b4c5deb16c9354886c02cc7757",
+      "origin": "ai"
+    },
+    "dataList[id=162304].desc": {
+      "pl": "ta jednostka nie może być leczona ani korzystać z Asysty obronnej[TabExplain]\notrzymuje obrażenia tylko z Umiejętności, dla których jest głównym celem; nie otrzymuje obrażeń z innych źródeł",
+      "kr_sha256": "e5e989dd0246135a218e134a906b0a86a135aadb1109ded454342947da3d4777",
+      "en_sha256": "7008a37dea8ff82c7f5b76bab74eddcbda8769c73c43281afb282f873fc46882",
+      "origin": "ai"
+    },
+    "dataList[id=162304].name": {
+      "pl": "Wyniosła energia",
+      "kr_sha256": "f78afef270f1856f8d8f324c1f2686de4c5516fa8f3c6196d828f93c3a3b4a95",
+      "en_sha256": "00affa6d1bd117b88685e35b901bdd07b81035fc5a1c1f10b3861eac1d527581",
+      "origin": "ai"
+    },
+    "dataList[id=162306].desc": {
+      "pl": "Nie Można się Wycofać",
+      "kr_sha256": "656c9057b2bb8905af8a46e0e13b0c1cc6b05a56106c92501e9df4a9365e279f",
+      "en_sha256": "3b84215656f8b15aa293082eb5be7dbcdc72a37abd56f4a28438346bc0b50b49",
+      "origin": "ai"
+    },
+    "dataList[id=162306].name": {
+      "pl": "Załamane wyjście",
+      "kr_sha256": "173d2edcc9c05a00aadd722c8e06dfda730982c3dd0f1ed145c211d5dafb3aa7",
+      "en_sha256": "73e8fb8bba6b33188d284ce166ee33b15cd422bb4ff2be3314615727318eb0b4",
+      "origin": "ai"
+    },
+    "dataList[id=162401].desc": {
+      "pl": "gdy zostanie trafiona Umiejętnością „Levinfall\" Yinglonga, natychmiast ginie i nakłada 1 [YesdragonSelfRefraction] na Yinglonga",
+      "kr_sha256": "2d9a922e7af83a9dc6501178c036a79e0b798b7356c862bd10d6e77970a3a50c",
+      "en_sha256": "1eaf88cfef9fafb289b8bf55a3f094c01fd48cd5ec0e3e6d4eb8f56ea17023fd",
+      "origin": "ai"
+    },
+    "dataList[id=162401].name": {
+      "pl": "Powrót do prawowitego właściciela",
+      "kr_sha256": "c466e989322179b84eebf6411decfba7baefeb4b83aa42b035f4eac05bec4b77",
+      "en_sha256": "1097eae5c5b4756308336f11c8cbd42c35ed10562e0dfaeab5c601761fbb7d93",
+      "origin": "ai"
+    },
+    "dataList[id=163501].desc": {
+      "pl": "Na początku etapu: przywraca HP do maksimum\n\nrdzeń i Części nie otrzymują obrażeń od [Combustion] i [Laceration]",
+      "kr_sha256": "1a4e684167ce43dfdd65bfe2259cc1236429ab67b70284a0edbae91f3325a351",
+      "en_sha256": "5038715f1d536223c98e280266e1dc63831f30089dec2ad764427e5fb791160b",
+      "origin": "ai"
+    },
+    "dataList[id=163501].flavor": {
+      "pl": "Porcelanowa skóra pochodzi z gliny.",
+      "kr_sha256": "4ffd3c60033ebc7065b4fd8774b9d66865a63404f3e10501e3f3eac58bbaa328",
+      "en_sha256": "edcd0bcfe1bcd4e38432d16e88c35a3c0abedf5f4895aa06228847aa0079e465",
+      "origin": "ai"
+    },
+    "dataList[id=163501].name": {
+      "pl": "Lalka ulepiona z gliny",
+      "kr_sha256": "18a066fcbe35630bcd2eca52e9aba056253f1b4b080a534c304d9d3e1bed82c4",
+      "en_sha256": "4732cda512d708fa44c23be23b34e54b32e66b0bd9b2a25c8d13d253847d22c4",
+      "origin": "ai"
+    },
+    "dataList[id=163502].desc": {
+      "pl": "Na początku walki zyskuje 1 [AlriunePetal]\n\nJeżeli ta jednostka zostanie Przełamana:\n- w następnej turze zyskuje 2 [Vulnerable]\n- Grzesznicy i jednostki wsparcia odzyskują 20 SP\n- na początku tury, w której wychodzi z Przełamania, resetuje [AlriunePetal] do 1\n\nNa początku tury, jeżeli żaden wróg nie ma [FlowerLaurelWreathMirror], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Wonny wieniec laurowy”</color></mark></b></u>\n- jeżeli założono „W nadziei powrotu do prochu…”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>Otrzymuje -50% obrażeń z Umiejętności wrogów bez [FlowerLaurelWreathMirror]</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>Otrzymuje +150% obrażeń z Umiejętności wrogów z [FlowerLaurelWreathMirror]</color></mark></b></u>",
+      "kr_sha256": "51af580b61d0b7e96411d01ac33e56df1433bbc6ce778d85b5d02d0a033a1675",
+      "en_sha256": "9c63aa1f691faecadee41add419943ac9a9e750e630d57b0aee1e717ad6beeaf",
+      "origin": "ai"
+    },
+    "dataList[id=163502].flavor": {
+      "pl": "Kwiaty więdną. I znów zakwitają.",
+      "kr_sha256": "e37457145c1f6024ac7e3fe84a8b2467c49a214a4dd4f17dd597617bb7f3e1b2",
+      "en_sha256": "3096f4b2531e7ec3c49ca2471acaa2bee5000031d7518e086cb6fd45454baf71",
+      "origin": "ai"
+    },
+    "dataList[id=163502].name": {
+      "pl": "Niewiędnący kwiat",
+      "kr_sha256": "b52c07986d32af24dd4b5afe9991983420a74b1190021a06fd848a91663491e5",
+      "en_sha256": "5b3a762139ab33046fdc62911828e53c33247102d657e6f12d299ae5dd051d3e",
+      "origin": "ai"
+    },
+    "dataList[id=163503].desc": {
+      "pl": "zadaje 20 obrażeń SP przełamanym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... …wróci do grobu ze wszystkim, co pragnie żyć” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Który Wyszedł z Ziemi\n- efekt nie uruchamia się, jeżeli na polu są 4 jednostki „Ten, Który Wyszedł z Ziemi”",
+      "kr_sha256": "3b17a938332c55951deadbb5d0d15569e6ad41fa5df90589090a1588199099de",
+      "en_sha256": "ac0e675ef659ade4c0299efffda4c1accb0a3ab6ba70dfd4bee4e0f2845bb27e",
+      "origin": "ai"
+    },
+    "dataList[id=163503].flavor": {
+      "pl": "Gdy przyjdzie wiosna, zakwitnie.",
+      "kr_sha256": "b421a68cf3205ddbaef6c88ac4c00f1d47e5610091956999b0b0d4a458f4b60b",
+      "en_sha256": "43d2c8d7b924b6efb29b6147dc6c0994827ab1bbf2303aaac8af6fbf4dbc6241",
+      "origin": "ai"
+    },
+    "dataList[id=163503].name": {
+      "pl": "Nadejście wiosny",
+      "kr_sha256": "36fb6899705c862f96e6661026a5ae73c77b9626bbb875d0129522589e3ec147",
+      "en_sha256": "7231e9e8b25aaa360620e66596b329b690147d82539b5211065e63499d64fba2",
+      "origin": "ai"
+    },
+    "dataList[id=163601].desc": {
+      "pl": "ta jednostka nie otrzymuje obrażeń od [Combustion] i [Laceration]\n\n<color=#ff6000><mark color=#ff000040><b><u>podniesienie Progu Przełamania przez [Vibration] zwiększa się o 100%</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>ta jednostka zostaje pokonana, gdy przechodzi w Przełamanie</u></b></mark></color>",
+      "kr_sha256": "46acc2cbe3c90efcbccc3f74bbcf9e6010fd42105eb1635c1e86c195adf5d160",
+      "en_sha256": "32be00f2c6ded8e13d8fb0a61b5c56df5dee33a7aaf7de1ed3c458799cdad497",
+      "origin": "ai"
+    },
+    "dataList[id=163601].flavor": {
+      "pl": "Z powrotem do ziemi.",
+      "kr_sha256": "477902459cca9dbcde4b0dc6794b3c019afa27340d694db19cd331d9bb1674ce",
+      "en_sha256": "e6cc98b591b6c07fd98cebfde76323e6df8993c18f8a9ab7e91b9be5a481c94a",
+      "origin": "ai"
+    },
+    "dataList[id=163601].name": {
+      "pl": "Z ziemi",
+      "kr_sha256": "14684e0ce5b7753001a776f9a1ddaec0f21ef82831b09b76e2543c5da958419d",
+      "en_sha256": "5fbaa6a5532f8224b4ca5dafc8ed66118e89140f1d653c6f49c421a1a705e681",
+      "origin": "ai"
+    },
+    "dataList[id=163701].desc": {
+      "pl": "Przy pierwszym pojawieniu się w etapie rozpoczyna walkę w Panice z SP -45",
+      "kr_sha256": "79228e1a33883aa65d6134acd924f2150d2dc2c820aa44f67382cb0605c53f85",
+      "en_sha256": "221abd9b5d6a1c6ddac553997a9e02f965664186db19f98778126fb0ac6999b0",
+      "origin": "ai"
+    },
+    "dataList[id=163701].flavor": {
+      "pl": "Dzieci dawnej rzeczy już nie istnieją.",
+      "kr_sha256": "b6cae2ba0336cec20c657041cf3c43091c1ae798234b303098447d7beafb6477",
+      "en_sha256": "a3f9dd67538efdc6d2e2d9371b404cf3cf4f6d84acddd28ee2bd667f2fa95fa1",
+      "origin": "ai"
+    },
+    "dataList[id=163701].name": {
+      "pl": "Nieustający lament",
+      "kr_sha256": "84f7943e24dc0093a65dceeaca22ab38328adfac92fb5701ec205f4f7aa51689",
+      "en_sha256": "818e56b617dc85638199697a9c78d6a41279d1073ecb5b140fe4a57a2ef049de",
+      "origin": "ai"
+    },
+    "dataList[id=163702].desc": {
+      "pl": "Umiejętności oraz efekty Niskiego Morale i Paniki nakładają na wroga [TangleBlackYarn]\n※ [TangleBlackYarn] można zmniejszyć, <color=#ff6000><mark color=#ff000040><b><u>używając Umiejętności obrony lub określonych Umiejętności</color></mark></b></u>\n\nPrzy trafieniu uruchamia następujące efekty:\n- zyskuje 1 [SickBlackYarn]\n- jeżeli trafiająca Umiejętność ma <color=#ff6000><mark color=#ff000040><b><u>typ Cięcia</color></mark></b></u>, zyskuje dodatkowo 1 [SickBlackYarn]\n- przy trafieniu Umiejętnością o <color=#ff6000><mark color=#ff000040><b><u>Wadze Ataku 5+</color></mark></b></u> w następnej turze zyskuje [HeavyBlackYarn] (raz na turę)",
+      "kr_sha256": "0ec8045c93233387296f3e01b9f6f001c95621786ca6bb75547570611e1f9483",
+      "en_sha256": "defce3dd2f5943ad8471323bb8a88ccb18a9c57f9a68c0a90190f8638f479502",
+      "origin": "ai"
+    },
+    "dataList[id=163702].flavor": {
+      "pl": "Czarne włókno oplatające jego ciało nie znajdowało się tam wcześniej. Z czystego szczęścia, gdy poprzednia era ustępowała następnej, włókna oplotły ciało dawnej rzeczy. Oplecione włóknem ciało pozwoliło mu przetrwać Erę Domu Towarowego. A teraz te czarne włókna zaczynają się rozplatać.\n\nPrzed Erą Akwarium była Era Placu, Era Schronów, Era Sali Rozpraw i wiele innych. Różniły się nazwami i formą, lecz istota napędzająca System Sisyphe pozostawała niezmienna.\n\nZ każdą zmianą ery ludzie dostosowywali się do przemienionego świata, odcierając cierpienia kolejnych czasów w ludzkiej postaci.\n\nWłókna splątane w obecnej Erze nie są jedynie spleceniem dwóch poprzednich, lecz wszystkich er, które osiadały tu warstwa po warstwie.",
+      "kr_sha256": "a47782fd5411b1c024aea4e7a829469d897dbc6ed3e1bd308adb54ec3174f2fd",
+      "en_sha256": "bbaf32722b19c711eb85df9981a9a3083607d652cab8fb425e15045c881685f2",
+      "origin": "ai"
+    },
+    "dataList[id=163702].name": {
+      "pl": "Splątana czarna nić",
+      "kr_sha256": "d73176f8e2a9a86980f112e9515f9e10ad9bfe1fea2fa4558319831d7cb5a5ce",
+      "en_sha256": "3d3cb33f3271994a6c9e26dc7a1c9625f83f14e1b12c0e3132f87861cafffaad",
+      "origin": "ai"
+    },
+    "dataList[id=163703].desc": {
+      "pl": "gdy <color=#ff6000><mark color=#ff000040><b><u>Część przechodzi w Przełamanie</u></b></mark></color>, <color=#ff6000><mark color=#ff000040><b><u>usuwa po 1 Próg Przełamania z innych Części i kończy turę</u></b></mark></color>, a następnie wszystkie Części zyskują [HideBlackYarn] w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli [HideBlackYarn] wygasło przez trafienie</u></b></mark></color>,\n- zyskuje 10 [SickBlackYarn]\n- jeżeli zyskane [SickBlackYarn] przekroczyło maksimum, zyskuje w tej i w następnej turze 3 Kruchości\n\njeżeli [HideBlackYarn] wygasło na koniec tury,\n- zyskuje (7 - pozostała Siła) [SickBlackYarn]\n- zyskuje 1 [AngryBlackYarn] w następnej turze",
+      "kr_sha256": "b1e26c9aed60f09c74de7388a937abb8828694cb302ba6676684d9a597cd5926",
+      "en_sha256": "687dad67857a4e5d6c2dba854d381954723443ccb7428b28973ef6346541c8b5",
+      "origin": "ai"
+    },
+    "dataList[id=163703].flavor": {
+      "pl": "W objęcia morza minionej ery, gdzie niegdyś pływało tak swobodnie i naturalnie, jak tylko się dało.",
+      "kr_sha256": "9c533789e80a63fbeaf703b10d496898aba7172c7e6c790e2ba8189053b83cf3",
+      "en_sha256": "1a5868bafa86e1130f68a36f6cde196aba1bc3d1db14ada5cf4da2539654295b",
+      "origin": "ai"
+    },
+    "dataList[id=163703].name": {
+      "pl": "W wody pradawnego morza",
+      "kr_sha256": "637f4a4c95487de3a8981a2965e436fd7d497d0401b8f028eec2f29465606e0d",
+      "en_sha256": "60c43a4d67a777978a40dc774b0b034914588b9e84674add8c9f50930aa18aca",
+      "origin": "ai"
+    },
+    "dataList[id=163704].desc": {
+      "pl": "otrzymuje -50% obrażeń HP i SP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; podniesienie Progu Przełamania przez [Vibration] zmniejsza się o 50%\n\ntyp Paniki tej jednostki nie ulega zmianie\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0",
+      "kr_sha256": "3e51fdc378af7c669d1d6e847b4b18a20b2e128939ef8365ba18aad89e442531",
+      "en_sha256": "b81526185c081b1bc7cffafb01117e2bb2a394be61ba097438a32c2516a31a75",
+      "origin": "ai"
+    },
+    "dataList[id=163704].flavor": {
+      "pl": "Aquarium Sisyphe odszedł, lecz w tym ciele wciąż kryje się nikłe mokre piętno tamtych czasów — wilgoć, która nie zdążyła stać się włóknem.",
+      "kr_sha256": "06004f245d817fe30eb4a92ac2b7ed6cdbc6f2da65acbeca1815596465612529",
+      "en_sha256": "c5bb8ca7d3846371bcc34ab8d5ff1bfb52590b88d8bafd6793c33f0a6ed198fd",
+      "origin": "ai"
+    },
+    "dataList[id=163704].name": {
+      "pl": "Nieobeschnięta wilgoć",
+      "kr_sha256": "5ac923bbf00e7f736f339bbab2efd8e4c41fb172ddaaa573c812f8174bc11847",
+      "en_sha256": "aadf2b04e175bd149885bcfb30cad72550c31851b14b0e1895769f25f3a96f10",
       "origin": "ai"
     }
   }

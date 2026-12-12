@@ -2,10 +2,10 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Agent porządkowy 3. poziomu W Corp.: historia Don Quixote — W Corp. L3 Agentka Oczyszczania
+## Agent porządkowy 3. poziomu W Corp.: historia Don Quixote
 
-**Don Quixote** (*W Corp. Cleanup Agent*): Mościa starsza koleżanko! Mam pytanie!
-**Faust** (*W Corp. Cleanup Agent*): Słucham.
+**Don Quixote** (*Agent porządkowy W Corp.*): Mościa starsza koleżanko! Mam pytanie!
+**Faust** (*Agent porządkowy W Corp.*): Słucham.
 **Don Quixote:** Słyszałam, że pociągi Warp, by przy wielkiej prędkości uniknąć zderzeń, rozpędzają się, kołując przez Peryferia, a potem wracają. Azaliż to prawda?
 **Faust:** Nie.
 **Don Quixote:** R-rozumiem… W takim razie! Czy prawdą jest, że pasażerowie pierwszej klasy dostają aperitif z ‘próżniowej piwniczki’, która ponoć istnieje w siedemnastowymiarowej przestrzeni warp?!
@@ -15,360 +15,360 @@
 **Don Quixote:** Zaiste!
 **Faust:** …Proszę na razie usiąść. I tak niedługo zobaczy pani pociąg na własne oczy.
 **Don Quixote:** Hu-haaa!!!!!! N-niechaj tak będzie!
-Tylko że dziecko nie mogło jeszcze wiedzieć,
-czemu starsza koleżanka przerwała mu właśnie w tym miejscu.
+Tylko że Don Quixote nie mogła jeszcze wiedzieć,
+czemu starsza koleżanka przerwała jej właśnie w tym miejscu.
 Czemu jej odpowiedzi były tak zwięzłe i jasne.
-Niedługo jednak dziecko poznało prawdę.
+Niedługo jednak poznała prawdę.
 **Faust:** …Fantazje fantazjami, nie mam nic przeciwko nim, pani Don Quixote.
 **Don Quixote:** T-to jest…
 **Faust:** Ale proszę pamiętać, że rzeczywistość może się od nich mocno różnić.
-Niedługo potem dziecko stanęło oko w oko z wnętrzem przybyłego pociągu i z twarzą pobladłą od konsternacji i wstrętu osunęło się na ziemię tam, gdzie stało.
+Niedługo potem Don Quixote stanęła oko w oko z wnętrzem przybyłego pociągu i z twarzą pobladłą od konsternacji i wstrętu osunęła się na ziemię tam, gdzie stała.
 Cóż, każdy by tak zareagował.
 Gdyby poznał… prawdziwą naturę tego pociągu.
 
-## Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote — Południowe Stowarzyszenie Shi Dyrektorka Sekcji 5
+## Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote
 
-Dziecko zawsze wybuchało gromkim śmiechem i jak nikt lubiło głupie żarty, ale nie teraz.
-Prawdę mówiąc, wcale nie taka była jego natura.
-Może uśmiechy dla innych i zjednywanie sobie ludzi były tylko sposobem na życie, który dziecko obrało, żeby móc zabijać.
-Miecz dziecka jest szybki. W ułamku chwili, której nikt nie dostrzega, ostrze już przecina wroga na pół.
-Twarz dziecka nie wyraża przy tym niczego.
+Don Quixote zawsze wybuchała gromkim śmiechem i jak nikt lubiła głupie żarty, ale nie teraz.
+Prawdę mówiąc, wcale nie taka była jej natura.
+Może uśmiechy dla innych i zjednywanie sobie ludzi były tylko sposobem na życie, który obrała, żeby móc zabijać.
+Jej miecz jest szybki. W ułamku chwili, której nikt nie dostrzega, ostrze już przecina wroga na pół.
+Jej twarz nie wyraża przy tym niczego.
 Ani smutku, ani radości, ani uśmiechu, ani łez.
-Ale wystarczy, że zrobi kilka kroków i dołączy do towarzyszy, a jego twarz znów się odmieni.
+Ale wystarczy, że zrobi kilka kroków i dołączy do towarzyszy, a jej twarz znów się odmieni.
 Pojawi się szelmowski uśmiech i żarciki rzucane mimochodem.
 Pewnie nikt nie wie,
-jak to dziecko wygląda, kiedy wykonuje zadania w pojedynkę.
+jak ona wygląda, kiedy wykonuje zadania w pojedynkę.
 
-## Średni Młot N Corp.: historia Don Quixote — Korporacja N Mittelhammer
+## Średni Młot N Corp.: historia Don Quixote
 
-**Don Quixote** (*N Corp. Mittelhammer*): …Ale z tobą postanowię przymierze moje…
-Dziecko miało marzenie, jeszcze zanim przywdziało ciężką zbroję oblepioną zakrzepłą krwią.
-Gdyby gdzieś w Mieście istniał sąd, chciałoby spuszczać na zło młot sprawiedliwości… sędziowski młotek.
+**Don Quixote** (*Średni Młot N Corp.*): …Ale z tobą postanowię przymierze moje…
+Don Quixote miała marzenie, jeszcze zanim przywdziała ciężką zbroję oblepioną zakrzepłą krwią.
+Gdyby gdzieś w Mieście istniał sąd, chciałaby spuszczać na zło młot sprawiedliwości… sędziowski młotek.
 **Don Quixote:** …a nieczystych, co przyprawili sobie ohydne przyrządy, przywiedzie gwoźdźmi…
-Dziecko miało też wielki talent do czytania w skupieniu.
-Choć przez to nabrało nawyku, że gdy w nic się akurat nie wpatruje, gada bez przerwy…
+Miała też wielki talent do czytania w skupieniu.
+Choć przez to nabrała nawyku, że gdy w nic się akurat nie wpatruje, gada bez przerwy…
 **Don Quixote:** Aha. Przeto zło przebijamy gwoźdźmi, by Dzierżąca mogła się nim posłużyć jako narzędziem, co utoruje drogę sprawiedliwości… Hi, hi.
-Wraz z tym okrzykiem oczy dziecka rozbłysły. Blask był co prawda nieco mętny, ale jednak był.
-**Stern Inquisitor** (*N Corp. Großhammer*): Koniec odpoczynku. Średnie i Małe Młoty, zbiórka w dotychczasowym szyku.
+Wraz z tym okrzykiem jej oczy rozbłysły. Blask był co prawda nieco mętny, ale jednak był.
+**Surowy inkwizytor** (*Wielki Młot N Corp.*): Koniec odpoczynku. Średnie i Małe Młoty, zbiórka w dotychczasowym szyku.
 **Don Quixote:** Kolejny owocny odpoczynek… Móc w przerwie od trudów chłonąć słowa Dzierżącej, czyż może być lepsze świadczenie socjalne?
-Dziecko oparło o ziemię młot większy od siebie i podniosło się z rześką miną.
-**Stern Inquisitor:** Trzeci Młot, naprzód o dwie przecznice. Wyczyścić teren.
+Don Quixote oparła o ziemię młot większy od siebie i podniosła się z rześką miną.
+**Surowy inkwizytor:** Trzeci Młot, naprzód o dwie przecznice. Wyczyścić teren.
 **Don Quixote:** Nie zawiodę oczekiwań! Niechaj sprawiedliwości stanie się zadość!
-Nawet Młoty z długim stażem były już zmęczone nieustannym ‘oczyszczaniem’, ale po dziecku nie było tego widać ani trochę.
-Wręcz przeciwnie: ledwie padł rozkaz, puściło się przed siebie jak opętane.
-**Stern Inquisitor:** …To ten Młot? Ten, który podobno ani razu nie tknął konserwy?
-**Solemn Inquisitor** (*N Corp. Großhammer*): Gdyby tylko to. Odkąd była Małym Młotem, ani razu nie poddano jej ‘szkoleniu’.
-**Stern Inquisitor:** …To zdumiewające.
-Patrząc za dzieckiem, po którym został tylko tuman kurzu, dwa Młoty wymieniały takie uwagi.
-**Stern Inquisitor:** Wierność to cnota, owszem… ale dziwna z niej sztuka.
-**Solemn Inquisitor:** Nie mów. Wiesz, czemu w czasie przerw nie zdejmuje butów?
-**Stern Inquisitor:** Więc plotki są prawdziwe? …Że pod pancernymi butami nosi jeszcze trampki, więc nie chce jej się tego wszystkiego zdejmować…
-**Solemn Inquisitor:** Mówi, że to jej towarzysze w wymierzaniu sprawiedliwości. Cóż, Dzierżąca nie kazała karać za takie rzeczy, więc dałem spokój.
+Nawet Młoty z długim stażem były już zmęczone nieustannym ‘oczyszczaniem’, ale po niej nie było tego widać ani trochę.
+Wręcz przeciwnie: ledwie padł rozkaz, puściła się przed siebie jak opętana.
+**Surowy inkwizytor:** …To ten Młot? Ten, który podobno ani razu nie tknął konserwy?
+**Dostojny inkwizytor** (*Wielki Młot N Corp.*): Gdyby tylko to. Odkąd była Małym Młotem, ani razu nie poddano jej ‘szkoleniu’.
+**Surowy inkwizytor:** …To zdumiewające.
+Patrząc za Don Quixote, po której został tylko tuman kurzu, dwa Młoty wymieniały takie uwagi.
+**Surowy inkwizytor:** Wierność to cnota, owszem… ale dziwna z niej sztuka.
+**Dostojny inkwizytor:** Nie mów. Wiesz, czemu w czasie przerw nie zdejmuje butów?
+**Surowy inkwizytor:** Więc plotki są prawdziwe? …Że pod pancernymi butami nosi jeszcze trampki, więc nie chce jej się tego wszystkiego zdejmować…
+**Dostojny inkwizytor:** Mówi, że to jej towarzysze w wymierzaniu sprawiedliwości. Cóż, Dzierżąca nie kazała karać za takie rzeczy, więc dałem spokój.
 Nic więcej nie przyszło im do głowy.
 Nigdy dotąd nie widzieli rekruta, który bez szkolenia i bez dni spędzonych na jedzeniu konserw z doświadczeniem od razu tak zatraciłby się w doktrynie. Pewnie ich to zmroziło.
 Może i dobrze, że zmroziło ich właśnie to.
 **Don Quixote:** Hu-ha-ha-ha! Ha, ha, ha!!
-Bo tym, którzy stali przed dzieckiem, nie starczało już sił nawet na to, by zamarznąć ze strachu.
-**Captive Prosthesis** (*???*): R-ratun…
+Bo tym, którzy stali przed nią, nie starczało już sił nawet na to, by zamarznąć ze strachu.
+**Pojmany posiadacz protezy** (*???*): R-ratun…
 **Don Quixote:** Blaszana puszka bez serca umie mówić! Ha, ha!
 Odgłos rozdzieranej skóry, odgłos olbrzymiego młota rozrywającego powietrze.
-**Terrified Prosthesis** (*???*): T-to. Odepnę to. J-ja…
+**Przerażony posiadacz protezy** (*???*): T-to. Odepnę to. J-ja…
 Rany cięte i szarpane, pęknięcia i stłuczenia.
 **Don Quixote:** Jakże wierzyć słowom złoczyńcy!
-**Terrified Prosthesis:** Ja…? Czemu, zło-
+**Przerażony posiadacz protezy:** Ja…? Czemu, zło-
 **Don Quixote:** Wyrok!
 Jakby wszystkie rany i hałasy świata zgromadziły się w tym jednym miejscu.
 Tak właśnie musi wyglądać piekło na ziemi.
 Podobno najstraszniejsi są ci, którzy wierzą, że zawsze mają rację…
 No tak, pewnie coś w tym jest.
-Kto wie, może dziecko po prostu chciało wierzyć tylko w to, w co chciało wierzyć.
+Kto wie, może Don Quixote po prostu chciała wierzyć tylko w to, w co chciała wierzyć.
 
-## Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote — Południowe Stowarzyszenie Cinq Dyrektorka Sekcji 5
+## Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote
 
-**Don Quixote** (*Cinq Section 5 Director*): Ah! Please, come thee hither!
-The child strode through the alley, excitement clear in her eyes. Following closely behind her was a woman with a small notepad in her hands.
-**Interviewer** (*???*): W-wait... But the purpose of this interview was to learn about the kind of jobs that the Cinq Association would take?
-**Don Quixote:** Thou art learning, at this very moment!
-**Interviewer:** No, we're just taking a stroll through the alleys...
-The woman, fidgeting with the notepad, was growing increasingly and visibly disappointed.
-When she landed this interview, she was excited at the prospect of learning more of the Cinq Association's work environment, which has remained rather obscure until now...
-And here she was, tagging along to this director's leisurely afternoon stroll about the alleyways.
-**Don Quixote:** Tsk tsk, thou art yet to understand!
-Yet the child's nonchalance was unrelenting, as she grinned and wagged her index finger at the woman.
-**Don Quixote:** I ask thee! What dost thou think the primary function of the Cinq Association is?
-**Interviewer:** Well... it's a dueling association, isn't it?
-**Interviewer:** You fight duels in your clients' stead... and stuff like that, right?
-**Don Quixote:** Ha ha! Forsooth, thou art indeed yet to understand!
-**Interviewer:** ...You're not about to tell me that you seek out evildoers to duel them in the name of justice, are you?
-**Interviewer:** It's not like you guys are pretending to be 'bringers of justice' or anything like that. There were reports claiming that you had some odd delusions of grandeur, but that'd be preposterous.
-**Interviewer:** I mean, you couldn't possibly have gotten so far in this industry with such a childish philosophy, right?
-**Don Quixote:** Ahem! Khm...
-She coughed as though the interviewer had touched upon a sensitive subject, but responded confidently.
-**Don Quixote:** Patently not... of course. I must say, mine motivation was something of a more practical nature.
-As they walked out of the alleyway...
-Two people, surrounded by a large crowd and appearing ready to throw down, came into view.
-**Interviewer:** What is this...? Was there a request?
-**Don Quixote:** Nay! I have relayed what request there was to other members of the Association.
-**Interviewer:** Then what is...
-**Don Quixote:** Dost thou see now? 'Tis too commonplace an occurrence, kerfuffles such as this, in these alleys.
-**Don Quixote:** Thus~
-**Fight Spectator** (*???*): I-it's the Cinq Association!
-**Bullied Citizen** (*???*): O-oh boy, am I glad to have one of you here! Lemme request you to duel in my stead!
-**Agitated Citizen** (*???*): Wha- Oh, you cheeky little... M-me, too!
-**Don Quixote:** Now now, calm thyselves! Now explain-what hath transpired here?
-Hearing what the two had to say, the child took off one of her gloves...
-**Don Quixote:** Ahem. Then mine client has been decided!
-And hurled it at the one standing opposite of her.
-**Don Quixote:** There are rules and etiquette to proposing a proper duel!
-**Don Quixote:** I cannot forgive thee, knave, thou who holler with nary a care for such things!
-**Agitated Citizen:** Agh... You son of a...
-**Don Quixote:** Alas, I must wonder what part of this noble duel request irks thee so.
-**Don Quixote:** Now step aside, dear interviewer!
-The child drew her sword from the waist and readied herself.
+**Don Quixote** (*Dyrektor Sekcji 5 Stowarzyszenia Cinq*): Nuże! Tędy, prędko, chodźże!
+Don Quixote z rozpromienioną miną wysforowała się naprzód zaułkiem. Tuż za nią szła osoba z małym notesem w ręku.
+**Dziennikarka** (*???*): Z-zaraz… Ten wywiad miał przecież pokazać, czym zajmuje się Stowarzyszenie Cinq?
+**Don Quixote:** Azaliż nie pokazuje? Właśnie teraz!
+**Dziennikarka:** Nie, teraz to my tylko spacerujemy po zaułkach…
+Osoba mnąca notes robiła coraz bardziej nadąsaną minę.
+Jeszcze przy umawianiu wywiadu liczyła, że pozna mało znane od kulis warunki pracy w Stowarzyszeniu Cinq, ale…
+…pani dyrektor od pół godziny tylko kluczyła po zaułkach.
+**Don Quixote:** Tsk, tsk… Niewiele ty wiesz, jak widzę!
+Ale Don Quixote nic sobie z tego nie robiła, tylko kiwała palcem wskazującym i się uśmiechała.
+**Don Quixote:** Pytam przeto! Cóż według ciebie jest główną powinnością Cinq?
+**Dziennikarka:** No… Cinq to przecież stowarzyszenie pojedynkowe.
+**Dziennikarka:** Stajecie do pojedynków w zastępstwie klientów… i tak dalej, prawda?
+**Don Quixote:** Ha, ha, a widzisz! Wszak nic nie wiesz!
+**Dziennikarka:** …Chyba nie powie mi pani, że chodzicie szukać złoczyńców i wyzywać ich na pojedynki?
+**Dziennikarka:** Jacy tam z was apostołowie sprawiedliwości… Były sygnały, że pani dyrektor ma takie urojenia, ale nikt nie brał ich na poważnie.
+**Dziennikarka:** Z takim dziecinnym podejściem jak niby można by dojść do stanowiska dyrektora, prawda?
+**Don Quixote:** Ekhm! Khm, khm…
+Zdawało się, że trafiono w czuły punkt, ale Don Quixote nie dała tego po sobie poznać.
+**Don Quixote:** Rzecz jasna… nie o to chodzi. Rzekłabym raczej, że powód jest nieco bardziej praktyczny.
+Z tymi słowami zaułek został za plecami…
+…a w hałaśliwym tłumie rzuciły się w oczy dwie osoby, które lada chwila miały skoczyć sobie do gardeł.
+**Dziennikarka:** Co to…? Przyszło zlecenie?
+**Don Quixote:** Nie! Zlecenie przekazałam innym członkom Stowarzyszenia.
+**Dziennikarka:** To w takim razie…
+**Don Quixote:** Pojmujesz? W takich zaułkach o zwadę i bijatykę aż nazbyt łatwo.
+**Don Quixote:** A skoro tak~
+**Gap przy bójce** (*???*): C-Cinq! Stowarzyszenie Cinq!
+**Pokrzywdzony obywatel** (*???*): W-w samą porę! Tutaj! Ja zlecam pojedynek w zastępstwie!
+**Wzburzony obywatel** (*???*): Ej, ty gnoju… J-ja też!
+**Don Quixote:** No, no~ Spokojnie, mości państwo! Posłuchajmyż, cóż tu zaszło?
+Don Quixote wysłuchała obu stron, po czym zdjęła rękawicę…
+**Don Quixote:** Hm, hm. Wiem już, z kim zawrę umowę!
+…i z rozmachem cisnęła nią w tego, kto stał naprzeciwko.
+**Don Quixote:** I zlecenie pojedynku ma swoje procedury i etykietę!
+**Don Quixote:** Kto się pcha bez ładu i jeno gardło zdziera, temu przebaczyć nie mogę!
+**Wzburzony obywatel:** Kh… ty… psi…
+**Don Quixote:** Doprawdy. Czemuż to szlachetne wyzwanie zawsze przyjmuje się w takim gniewie?
+**Don Quixote:** Ach, ty, od wywiadu! Odstąp no nieco!
+Don Quixote dobyła miecza zza pasa i przyjęła postawę,
 **Don Quixote:** Allez!
-The duel ended swiftly, with the defeat of the one that had been slapped by the glove.
-**Interviewer:** Amazing... Such haste!
-**Don Quixote:** This was naught to be amazed about. Ah, Make thy payment for the request to this address.
-The child handed a card to the profusely bowing client before returning to the interviewer.
-**Don Quixote:** Heroes fighting in the name of justice... Indeed, such a notion may appear childish in the City.
-**Don Quixote:** If performed in the form of "business" such as this, however, they consider it a real result worth counting.
-**Don Quixote:** And that is my compromise. What say you, is it still a childish delusion?
-With that, she smiled radiantly.
+…a wkrótce pojedynek skończył się porażką tego, kto oberwał rękawicą.
+**Dziennikarka:** Niesamowite… Tak błyskawicznie?
+**Don Quixote:** Nie ma się czym zachwycać. Ach, a należność za zlecenie uiść pod tym adresem.
+Don Quixote wręczyła wizytówkę klientowi, który kłaniał się raz po raz, i wróciła do osoby z notesem.
+**Don Quixote:** Apostoł sprawiedliwości… W Mieście może i uchodzi to za dziecinadę.
+**Don Quixote:** Lecz jeśli robi się to jako “pracę”, w ten oto sposób, wliczają to do wyników.
+**Don Quixote:** Taki to mój kompromis. I cóż, wciąż dziecinne?
+Z rześkim uśmiechem na twarzy.
 
-## Młodsza Siostra Środkowego: historia Don Quixote — Środkowego Młodsza Siostra
+## Młodsza Siostra Środkowego Palca: historia Don Quixote
 
-**Don Quixote** (*The Middle*): 'Tis true honor that I was availed the chance...
-**Don Quixote:** ... to be a squire to none other than the Big Brother himself!
-**Don Quixote:** And that is not all! I am brought to tears that I have been deemed enough to be made a member of the Middle!
-**Don Quixote:** How... could have I known, that a FINGER hath deemed me worthy...?!
-**Tired Little Brother** (*The Middle*): Ahm. H-ha ha...
-**Chill Little Brother** (*The Middle*): Hey, new girl... We like your energy, we really do. But Big Brother'll be here soon. So...
-**Tired Little Brother:** ... let's try to watch our manners for now. 'kay?
-**Don Quixote:** Hup! Q-quite!
-With a most dramatic and exaggerated expression, the child shuts her mouth. Then she straightened her back and politely placed one palm over the other.
-**Don Quixote:** Khm! Hm. Hmm...
-But there was a tempest of words whirling behind the child's shut, yet restlessly trembling, mouth. If anyone were to give her a chance... it would come pouring out like a cascade.
-With everyone lined up so neatly along the walls, the mood seemed somewhat serious in this hallway. Some might say that the child could not possibly fit in to such a group, but...
-... looking closer would reveal that even the other members were secretly giggling and whispering amongst each other in low voices. Maybe this organization is more laid back and tight-knit than it initially appeared.
-Well, maybe not as loud as this child, but still.
-**Don Quixote:** Ah! There he arriveth...!
-An intimidating figure could be seen confidently walking from the other end of the hallway.
-**Don Quixote:** By the... Behold, the density of tattoos on his magnificence...!
-His entire body was covered with the augmentation tattoos of the Middle. With each vengeance carried out, a Middle member would gain the right to add a single tattoo. There was this unseen aura about him, as though he could defeat dozens of enemies all on his own...
-His overwhelming aura made the child's skin tingle merely by proximity.
-**Big Brother** (*The Middle*): Lookin' lively, boys and girls. Everything good?
-**Don Quixote:** Ooohh... Oho...
-**Don Quixote:** How hath he found the time to enumerate so many Vengeances? Carrying them out alone must have been a trial! To fill that gargantuan Book to the brim with grievances must require more than mere scribbling with a pencil—
-**Big Brother:** ... Khm.
-**Big Brother:** Who's this kid?
-**Chill Little Brother:** Ah, she's our new family. Bit of a chatterbox, but she's pretty capable.
-**Don Quixote:** Ahm...!
-**Big Brother:** Is that so... Yeah, I can see that.
-**Big Brother:** Hm. A new Sister, huh? Now this is an occasion deserving of a proper evening party.
-**Don Quixote:** Par...ty...!
-**Big Brother:** Too bad I'm a bit busy this evening. I'll leave it up to you guys to take care of it. Here, take this card. Get whatever you want.
-**Tired Little Brother:** Thank you, Big Brother!
-**The Big Brother** (*The Middle*): And good luck to you, new girl. I've got some business to take care of at a different portship, so I'll be gone for a while.
-**Little Brothers** (*The Middle*): Yessir!
-As soon as the Big Brother turned the corner of the hallway, waving his hand...
-**Don Quixote:** D-d-d-d-didst thou see that! D-d-d-d-didst thou hear?!
-**Don Quixote:** Sir Big Brother, he... he hath beheld mine countenance in his eyes! And plans to host a party in my honor!
-**Chill Little Brother:** Geez, the girl's got a whole loudspeaker in her lungs or somethin'. Heh, good for you though, good for you~
-**Tired Little Brother:** We do that for every new member, y'know? No need to lose your head over it.
-**Don Quixote:** I! LOVE! TO! PAR-TAY!!
-**Tired Little Brother:** Well, if ya love to party that much, let's try finishing our chores early today so we can get right to it, huh?
-**Chill Little Brother:** Yeah, let's make this quick. 'Kay?
-**Don Quixote:** WELL!!! SAID!!!
-How will this child even fit in at a place like this? ... One might wonder.
-But it is often the case that... such a simple mind can bring the best results.
-**Don Quixote:** PAR-TAY! PAR-TAY!
-**???:** Kuh... Ugh...
-As long as a reward is in sight... their work efficiency will skyrocket.
-**Don Quixote:** Behold! Thy sins enumerated in this very Book!
-**Don Quixote:** I must leave this place posthaste for a PAR— ah, for a business! Resist not and accept thy punishment with dignity!
-**???:** I-I didn't know! I didn't...! I didn't know they were one of the Middle—
-**Don Quixote:** I! CARE! NOT!
-**???:** Augh...
-**Don Quixote:** Thou art evil! For it is evil to speak so ill of the brotherhood, the sisterhood of the Middle, to not take the Middle's side! Fie on thee!
-**Don Quixote:** With mine vengeance, and with mine justice and thy sin, I shall add another tattoo to myself!
-**Chill Little Brother:** She's really beating the crap outta that one, huh... And with such a bright smile, too...
-**Tired Little Brother:** Betcha she'll go far. She won't be one of us juniors for long. We better make the party something to remember then, eh?
-**Chill Little Brother:** Oi, Don Quixote! Craving anything in particular for the party?
-**Don Quixote:** I! WANT! TO! EAT! ICEEE-CRRREAM!
-The child carries out the vengeance of the Middle, shouting the name of her current cravings from the top of her lungs.
-Truly, an individual most fit for the Middle.
+**Don Quixote** (*Środkowy Palec*): Ja, powiadam wam!
+**Don Quixote:** Zaiste, toż to zaszczyt służyć u boku samego Starszego Brata!
+**Don Quixote:** Jużci samo przyjęcie w szeregi Środkowego Palca wzrusza mnie do łez!
+**Don Quixote:** Jakżeż ja…! Jakżem mogła wiedzieć! Że Palec sam mnie zechce…!
+**Zmęczony Młodszy Brat** (*Środkowy Palec*): Ekhm, ha, ha, ha…
+**Wyluzowany Młodszy Brat** (*Środkowy Palec*): Słuchaj, nowa… Fajnie, że masz tyle energii, ale zaraz przyjdzie Starszy Brat, więc…
+**Zmęczony Młodszy Brat:** Może postoimy chwilę z buzią na kłódkę, dobra?
+**Don Quixote:** Hup! D-dobrze!
+Don Quixote przesadnie mocno zacisnęła usta, które przed chwilą trajkotały bez ustanku, grzecznie złożyła ręce i wyprostowała plecy jak struna.
+**Don Quixote:** Khm, hm, hmm…
+Ale wargi wciąż jej drgały, jakby tylko czekała, aż ktoś da jej okazję, żeby wylać z siebie wodospad słów.
+Ludzie ustawieni wzdłuż korytarza mieli dość uroczyste miny, co niezbyt pasowało do jej usposobienia, ale…
+Skoro i oni po cichu chichotali i szeptali między sobą, można było pomyśleć, że ta grupa z natury jest raczej wyluzowana i zżyta.
+Oczywiście nie aż tak hałaśliwa jak ona.
+**Don Quixote:** Ach, nadchodzi…!
+Tak jak szepnęła, z drugiego końca korytarza powoli nadchodził ktoś o potężnej posturze.
+**Don Quixote:** Na Boga… Patrzcie, jak gęsto pokryty jest tatuażami… Ileż urazów musiał wyrównać…!
+Całe jego ciało pokrywały tatuaże wzmacniające, właściwe tylko Środkowemu Palcowi, które można sobie dodać za każdą wyrównaną urazę. Bił od niego taki duch, jakby sam jeden mógł się rozprawić z kilkudziesięcioma ludźmi naraz…
+Wyglądał tak przytłaczająco, że bez przesady można rzec, iż otaczała go potężna siła, i Don Quixote czuła na własnej skórze, jak przechodzą ją ciarki.
+**Starszy Brat** (*Środkowy Palec*): No, widzę, że wszyscy w formie. Wszystko w porządku?
+**Don Quixote:** Ooo… Oho…
+**Don Quixote:** Jakimże sposobem spisał tyle urazów? Wszak samo wymierzanie zemsty musiało go tak zaprzątać! By zapełniać księgę większą niż moja, nie wystarczy zapewne gryzmolić ołówkiem, jeno…
+**Starszy Brat:** … Khm.
+**Starszy Brat:** A to kto?
+**Wyluzowany Młodszy Brat:** A, to nowa w rodzinie. Trochę gaduła, ale robotę zna.
+**Don Quixote:** Hmhm…!
+**Starszy Brat:** Tak? No, widać.
+**Starszy Brat:** Hm, jak przyszedł ktoś nowy, to trzeba by wyprawić wieczorem imprezę.
+**Don Quixote:** Im… pre… za…!
+**Starszy Brat:** Ja dziś jestem zajęty. Załatwcie to sami. Macie, tu karta.
+**Zmęczony Młodszy Brat:** Dziękujemy!
+**Starszy Brat:** Powodzenia, nowa! Ja mam dziś sprawę na innym statku portowym, więc wiecie.
+**Młodsi Bracia** (*Środkowy Palec*): Tak jest!
+Gdy ten, którego zwano Starszym Bratem, zniknął w głębi korytarza, machając na pożegnanie…
+**Don Quixote:** Wi-wi-wi-wi-widzieliście?! Sły-sły-sły-sły-słyszeliście?!
+**Don Quixote:** Starszy Brat mnie dostrzegł! Rzekł, że wyprawi dla mnie im-pre-zę!!!
+**Wyluzowany Młodszy Brat:** Ała, ale głośna… Heh. No, ciesz się, ciesz.
+**Zmęczony Młodszy Brat:** Zawsze to robimy, jak ktoś nowy dochodzi. Aż tak cię to cieszy?
+**Don Quixote:** Ja! Imprezy! Uwielbiam!!
+**Zmęczony Młodszy Brat:** To jak chcesz się nacieszyć tą swoją imprezą, trzeba szybko skończyć dzisiejszą robotę, nie?
+**Wyluzowany Młodszy Brat:** Migiem tam i z powrotem, co?
+**Don Quixote:** Zgo!!! Da!!!
+… Czy ktoś taki naprawdę odnajdzie się w życiu Syndykatu? Pewnie można by mieć wątpliwości.
+Ale, o dziwo, takim prostolinijnym ludziom najłatwiej jest powierzać zadania.
+**Don Quixote:** Im-pre-za, im-pre-za!
+**???:** Khhh, ugh…
+Wystarczy dać im wyraźną motywację… a wydajność pracy wystrzeli w górę.
+**Don Quixote:** Hej, ty! Czyż nie widzisz, że twe przewiny spisane są w tej oto księdze?!
+**Don Quixote:** Mam wieczorem pilną im… znaczy, sprawę! Nie opieraj się już i stój spokojnie!
+**???:** Nie wiedziałem, nie wiedziałem…! Gdybym wiedział, że to ktoś ze Środkowego Palca…
+**Don Quixote:** Nie! Ob! Chodzi mnie to!
+**???:** Aaagh…
+**Don Quixote:** Już to, żeś wzgardził braterstwem Środkowego Palca i nie stanął po jego stronie, czyni cię złoczyńcą!
+**Don Quixote:** A ja! Wymierzę tę sprawiedliwość i wytatuuję sobie kolejną kreskę na znak zasłużonego odznaczenia!
+**Wyluzowany Młodszy Brat:** Ale z jaką minką ona leje ludzi…
+**Zmęczony Młodszy Brat:** Coś czuję, że taki talent nie będzie długo kisł wśród młodszych. Chyba trzeba zrobić porządną imprezę, co?
+**Wyluzowany Młodszy Brat:** Ej, Don Quixote! Masz na coś szczególną ochotę na imprezę?
+**Don Quixote:** Ja! Chcę! LOOODÓÓÓW!
+Wykrzykując łamanym od emocji głosem, na co ma ochotę, wymierzała zemstę Środkowego Palca…
+Nie sposób nie przyznać, że pasowała do niego jak nikt inny.
 
-## Lobotomy E.G.O::Latarnia: historia Don Quixote — Lobotomy E.G.O:: Latarnia
+## Lobotomy E.G.O:: Latarnia: historia Don Quixote
 
-'Tis Day 15!
-What a busy day it was!
-Though it has only been four days since I was assigned to the Training Team, it feels as though I have done enough work to fill years' worth of toil!
-Our merry band gains one or two new employees as a day goes by, yet they seem to disappear the very next day... Verily, I have nary a time to remember their faces.
-Well... it is said that employees here are oft moved from department to department, from team to team! It must simply be the case that the new employees have been assigned to places better fit for their expertise!
-I was once again assigned Work with O-04-84... Ah, apologies. I was once again assigned Work with young Lantern today.
-Ah, 'twould be more veracious to say that my dear fellow Lantern had once again escaped from the confinements to bloom a flower elsewhere!
-I had little choice but to haul young Lantern back to the containment unit to conduct mine Work...
-Many times have I warned my good fellow that no game of hide-and-seek is to be played without a proper announcement of 'ready or not, here I come'! Yet young Lantern refuseth to heed mine words.
-Unlike other Abnormalities here, young Lantern doth not trigger a particular alarm with its escapades.
-I, as the employee tasked with handling our young Lantern fellow, oft come to a late realization upon noticing the tragic vacancy of young Lantern's containment unit... or upon noticing a sudden spike in disappearances of fellow employees in a particular area.
-When I realize that, and hurry to that suspicious area... voilà, our young Lantern can be found hiding there, indeed.
-Choosing a containment unit entrance most random, blooming a flower there, gobbling up innocent young employees and turning them into manure...! I can hardly let such mischief stand!
-I regret to inform thee that I had little choice but to smack its hiney a few times... before herding it back to the containment unit.
-Then... I have conducted the list of Work that were to be completed today.
-'Twere the Grooming Procedure, Adjustment of Light Intensity... yet I also wished to conduct an additional Work on the young Lantern! I had to converse with it regarding the mischief from earlier today! Forsooth, I shall not let this naughtiness go without a proper consequence!
-Ah... however....
-Prithee, think! Can thee find within thyself cruelty to punish such a plush, fluffy creature such as this?
-I had not the heart to punish it properly and had to make do with petting it a tad harsher than usual... Mayhaps mine own heart was far too tender for this kind of work.
-Well... thus I departed the containment unit and submitted the PE-Boxes...
-Which is when I heard the siren ring all across the company hallway! Perhaps it was time for an Ordeal, indeed!
-Lady Outis... ah, Captain Outis was mid-Work in one of the containment units, so she could not be a part of the Ordeal Suppression team. On account of the first responder team's failure to Suppress the Ordeal, some containment units had fallen.
-Among the friends that made it to the hallway were... Ah, one of my former responsibilities, the Fraggy of the Universe fellow!
-It hath deigned to gift me this adorable heart-shaped badge... it saddens me that I had to lightly bonk it and haul it back to its respective chamber.
-Alas... a job is a job! The company hath trusted my judgment enough to assign me with these responsibilities, and thus I must answer the call!
-If a work hath been assigned... I shall meet it with gusto!
-And complete it with heart full of joy.
-Thus doth my daily journaling come to an end!
+Dzień piętnasty!
+I dziś dzień był szalony!
+Minęły cztery dni, odkąd przydzielono mnie do Zespołu Szkoleniowego, a grafik wciąż zda się napięty jak cięciwa.
+Z każdym dniem pojawia się tu i ówdzie jakiś nowicjusz, lecz nazajutrz znowu go nie ma… Zaiste, nie sposób nawet twarzy zapamiętać.
+Ano~ zespoły często wypożyczają sobie ludzi albo się nimi wymieniają, przeto mniemam, że nowicjuszy przeniesiono tam, gdzie lepiej im się pracuje!
+Ja zaś i dziś pracowałam z O-04-84… ach, nie, nie tak. Z paniczem Latarnią.
+Ach, ściślej rzecz ujmując, panicz Latarnia znowu wybrał się gdzieś na korytarz, by zakwitnąć!
+Musiałam go odprowadzić z powrotem do izolatki, by móc wykonać pracę.
+A przecież przestrzegałam, by nie zaczynał zabawy w chowanego bez słowa uprzedzenia… Snadź nie tak łatwo go do posłuchu nakłonić.
+Panicz Latarnia, w odróżnieniu od innych Anomalii, nie wywołuje ucieczką żadnego szczególnego alarmu.
+Spostrzega się to dopiero… gdy ja, pracownica do niego przydzielona, widzę pustą izolatkę, albo gdy w którymś sektorze nagle mnożą się zgłoszenia o zaginięciu pracowników.
+Gdy tylko się zorientuję i co sił pobiegnę w podejrzany sektor… panicz Latarnia zawsze tam się chowa.
+Wybiera sobie wedle kaprysu wejście do jakiejś izolatki w firmie, zakwita tam… i jak się zdaje, połyka niczego nieświadomych nowicjuszy, chlup, chlup, na nawóz! Nie mogę tego tak zostawić!
+Nie było rady, musiałam dać przyjacielowi parę kuksańców… i odesłać go do izolatki.
+Potem… wykonałam zaplanowaną pracę.
+Przeprowadziłam przewidzianą procedurę czystości i test regulacji natężenia światła w izolatce… lecz chciałam też porozmawiać z nim, by porządnie zbesztać go za dzisiejszą ucieczkę!
+Ach… wszelako.
+Pomyślcie jeno! Czyż można łatwo skarcić stworzonko owinięte tak puszystym futerkiem?
+Musiałam poprzestać na pogłaskaniu go po futrze nieco mocniej niż zwykle, miast udzielić nagany… i pomyślałam, czy aby serce nie jest u mnie zbyt miękkie.
+Ano… kiedy wyszłam z izolatki i patrzyłam, jak przesyłają się PE-BOXY…
+widać przyszła już pora, bo po całej firmie rozległ się alarm o pojawieniu się Próby!
+Mościa pani Outis… nie, pani szefowa zespołu, pracowała w izolatce i nie mogła stawić czoła Próbie, a pierwsza reakcja chyba się nie powiodła, bo znowu kilka izolatek zostało uszkodzonych.
+Pośród przyjaciół, którzy wyskoczyli na korytarz… ach, był i panicz Kosmos, którym niegdyś się opiekowałam!
+Podarował mi tę oto prześliczną odznakę w kształcie serduszka, przeto smutno mi nieco, że i jemu musiałam dać kuksańca.
+Ale… praca to praca! Wszak firma powierzyła mi ją w zaufaniu!
+Skoro zadanie już przydzielone, to najlepiej z radością!
+Trzeba je wykonać.
+Na tym kończę dzisiejszy dziennik!
 
-## Salsu Rodu Ostrza: historia Don Quixote — Ród Ostrza Salsu
+## Zabójca Rodu Ostrza: historia Don Quixote
 
-**Outis** (*Blade Lineage Salsu*): Stop, STOP!
-The one seated opposite the child shouted indignantly. The child stopped just as she was about to chug the liquor straight from the bottle.
-**Don Quixote** (*Blade Lineage Salsu*): H-huh? Wherefore hast thou shouted so...?
-**Outis:** We are no mere peasants, Don Quixote. We do *not* drink straight from a bottle.
-**Don Quixote:** N-no...?
-The other child, furious and frustrated, sighed deeply and shut her eyes with exasperation.
-They were members of the Blade Lineage on the run... but as soon as they clear their names, as soon as they can return to S Corp... they will be taking jobs as personal guards of the high-ranking officials.
-And that meant that they would have to know high society etiquette by heart in case they had to join them for a meal. The other child's head began to fill with all kinds of terrible faux pas shenanigans that this child would put herself into.
-**Outis:** One must drink from a cup, not the bottle. That is the proper drinking etiquette.
-**Outis:** Once the cup is empty, and only when it is empty do you refill it for another drink.
-**Don Quixote:** ... Yet... wherefore?
-The child looks back with a genuinely puzzled expression.
-**Don Quixote:** 'Tis more work for the same amount of alcohol, is it not? To drink from such a petite bowl...
-**Outis:** ... It is to prevent one from getting completely intoxicated while maintaining compo—
-**Don Quixote:** Guugh! Cough, cough!
-Whatever the other child said, it didn't register in this one.
-The child began chugging straight from the bottle...
-Perhaps it was the unexpected flavor, perhaps it was the piercing aroma. Or maybe it was just that strong of a liquor.
-... She immediately expelled the entirety of the bottle's contents like a fountain spray.
-**Outis:** …….
-It need not be said that the lecturing child was completely showered in whatever burst forth from the child's mouth.
-**Don Quixote:** I-I...! 'Twas not mine intention to—
-**Don Quixote:** The flavor was... simply too different from what I'd...
-**Outis:** …….
-**Don Quixote:** ... 'Tis made of rice, is it not? I had thought with quite the confidence that its flavor would be no different from that of sikhye or gamju...
-**Outis:** What did I say? What did I just say?
-**Don Quixote:** Eek!
-**Outis:** I just told you to drink from the cup, little by little.
-**Outis:** If you had listened, this would not have happened.
-**Don Quixote:** I-I mean...
-**Outis:** Speak properly! Though we may be of the same rank, at this precise moment I am your instructor and superior! You will do well to address me as one!
-**Don Quixote:** Y-yes ma'am!
-**Outis:** First! You are wielding your chopsticks in a manner most improper!
-**Don Quixote:** Uh, this was merely to free my other hand for the bottle—
-**Outis:** Behold! This! Is how you properly wield a chopstick! Your sloppy technique is a disgrace...
-... The other child's lecture continued without end.
-At this point, it was starting to sound like she was just unloading all of her frustrations on the child for the sake of unloading them, but...
-... it *was* the child's fault, no? Actions do have consequences.
-**Outis:** ... And I will leave it at that.
-**Don Quixote:** Agh...
-**Outis:** Have you completed your reconnaissance? I have been waiting many days to hear your reports.
-**Don Quixote:** Ahm. I have discovered in my journeys about five different respectable locations in the Backstreets.
-**Outis:** Hm, that is good news indeed. Yet I must also inquire you about Kurokumo Clan's—
-**Don Quixote:** Ahem! Worry not thy heart! I have spied on the Kurokumo Clan curs as they dined!
-**Don Quixote:** ... 'Tis in two days.
-The liquor in the other child's cup rippled as her hand twitched ever-so-slightly.
-**Outis:** Indeed... A match catches fire when struck.
-**Outis:** Yet we must survive. Persist. And one day... we will find ourselves an opportunity. That is what our mentor has told us.
-**Outis:** You have done well, Don Quixote. Venturing so deep into enemy territory...
-**Don Quixote:** Heheh, a handful of them did notice my trail...
-**Don Quixote:** ... But they have all been taken care of.
-The child held up her blade and spoke casually. It was spoken with the same casual cadence as though she had just swatted a few specks of dust from her cloak.
-Though they may not have started out as members of a Syndicate wandering the Backstreets, the reason the members of Blade Lineage have no hesitation in cutting people down...
-... is that they have all each been slayers for a long time. Blade Lineage or not.
-Yet, there is a difference.
-**Outis:** …….
-That the blade they used to wield in service of others... is now for no one else but their own.
+**Outis** (*Zabójca Rodu Ostrza*): Dość, dość!
+W chwili, gdy już podniosła butelkę i miała przełknąć, siedząca naprzeciw towarzyszka huknęła na nią, jakby oglądała największą głupotę świata.
+**Don Quixote** (*Zabójca Rodu Ostrza*): C-cóż się stało?! Czemuż tak nagle krzyczysz…
+**Outis:** Nie jesteśmy prostactwem, Don Quixote. Zamierzasz pić z gwinta?
+**Don Quixote:** Z… gwinta?
+Ta po drugiej stronie stołu westchnęła ciężko, jakby brakło jej cierpliwości, i zacisnęła powieki.
+Teraz są tułaczkami z Rodu Ostrza, ale jeśli kiedyś zmyją z siebie wszystkie hańby i zdołają wrócić do S Corp., przyjdzie im służyć wysokim urzędnikom…
+A wtedy zdarzy się i zasiąść z nimi do stołu. Po głowie Outis powoli pełzła myśl, że jeśli tak dalej pójdzie, czeka je wyłącznie przyszłość pełna kompromitacji.
+**Outis:** Trunek pije się, nalewając go do czarki…
+**Outis:** Opróżniasz czarkę i nalewasz na nowo. To podstawa podstaw.
+**Don Quixote:** …A czemuż to?
+W oczach Don Quixote maluje się najszczersze niezrozumienie.
+**Don Quixote:** Z takiej maleńkiej czarki to jeno dodatkowy trud, nieprawdaż?!
+**Outis:** …Chodzi o umiar. Żeby nie upić się do nieprzytomności, nalewa się do czarki i pije po trochu…
+**Don Quixote:** Bleee! Khe, khe!
+Cokolwiek mówiła ta po drugiej stronie, nie miało to znaczenia.
+Don Quixote przechyliła butelkę i łyknęła prosto z niej…
+Może smak i zapach okazały się inne, niż się spodziewała, a może alkohol zapiekł ją w gardle.
+…W każdym razie wszystko wyprysnęło z powrotem, prosto na drugą stronę stołu.
+**Outis:** …
+I, rzecz jasna, całą zawartością oberwała ta, która wygłaszała kazanie.
+**Don Quixote:** N-nie… Nie uczyniłam tego umyślnie!
+**Don Quixote:** Jeno smak był inny, niźli myślałam…
+**Outis:** …
+**Don Quixote:** P-przecież mówiłaś, że to z ryżu? Mniemałam, że będzie słodkie jak ryżowy napitek albo kleik…
+**Outis:** Mówiłam ci.
+**Don Quixote:** Iii!
+**Outis:** Żebyś nalewała do czarki i piła po trochu.
+**Outis:** Gdybyś posłuchała, nic takiego by się nie stało.
+**Don Quixote:** A-ależ…
+**Outis:** Mów z szacunkiem! Czy w tej chwili to nie ja cię uczę?!
+**Don Quixote:** T-tak jest!
+**Outis:** Już samo to, jak trzymasz pałeczki, jest błędem!
+**Don Quixote:** T-to jeno chwilowo przełożyłam, by sięgnąć po butel,
+**Outis:** Pałeczki! Trzyma się! Tak! A ty tak niechlujnie…
+…I tak kazanie z drugiej strony stołu ciągnęło się bez końca.
+Mniej więcej od połowy brzmiało raczej jak wyładowywanie złości, ale…
+Skoro Don Quixote nie posłuchała i narobiła bałaganu, to chyba słusznie ponosi konsekwencje, prawda?
+**Outis:** …Na tym poprzestańmy.
+**Don Quixote:** Uuu…
+**Outis:** Zwiad poszedł gładko? Czekałam na wieści od wielu dni.
+**Don Quixote:** Khm. Tułając się po okolicznych Zaułkach, wypatrzyłam ze pięć godnych miejsc.
+**Outis:** Hm. To akurat dobra wiadomość. Ale ważniejsze, co z Klanem Kurokumo…
+**Don Quixote:** Ehem! Jakże by inaczej, podpatrzyłam ich biesiadę!
+**Don Quixote:** …Rzekli, że za dwa dni.
+Czarka w dłoni Outis drgnęła. Na powierzchni krystalicznie czystego trunku pojawiła się drobna zmarszczka.
+**Outis:** Tak… Kamień, który przyturlał się z daleka, prędzej czy później musi uderzyć w ten, co tkwi w ziemi.
+**Outis:** Ale jeśli choćby tak, tułając się, zdołamy przetrwać, nasza szansa na pewno nadejdzie… Tak mówił Przywódca.
+**Outis:** Swoją drogą, zręcznie wymknęłaś się z obozu wroga.
+**Don Quixote:** Hehe, prawdę rzekłszy, na koniec kilku chwyciło mnie za kark…
+**Don Quixote:** Lecz załatwiłam ich bez śladu.
+Mówiła o tym, że chwyciła za miecz i posiekała ludzi z Syndykatu, tak jakby strzepnęła z ubrania pyłek kurzu.
+Może dawniej nie byli członkami Syndykatu tułającymi się po Zaułkach, ale skoro dziś jako Ród Ostrza potrafią tak dobywać mieczy, to z pewnością dlatego…
+że w Rodzie czy nie… od dawna byli zabójcami, którzy żyli z mieczem u boku.
+Jeśli jest jakaś różnica.
+**Outis:** …
+To chyba ta, że kiedyś wznosili miecze dla kogoś, a teraz tną już tylko dla siebie.
 
-## P10309 — Korporacja T 3. klasy Personel Poboru
+## P10309 — Poborca 3. klasy T Corp.
 
-**Don Quixote** (*T Corp.*): Ho there! Art thou home~?
-The child boastfully calls upon the homeowner.
-She stands in front of a house in some average looking residential area. Flanking her are other uniformed individuals, also patiently waiting for the stubbornly shut door to open.
-**Don Quixote:** Hm... I sense naught in the way of responses.
-**Rodion** (*T Corp.*): I mean, we've kinda been crowding in front of his door and demanding him to come out. Heck, I wouldn't leave my home if I was him.
-**Don Quixote:** Peace! Speak not of which that thou knowest not!
-**Don Quixote:** There must be aught that nags him; verily, 'tis said that the hearts of the guilty are tell-tale hearts! I believe that the same outcome would have awaited me had I visited him all on my lonesome.
-**Rodion:** Well, maybe we don't always have to start our jobs by confidently banging on their front doors like this...
-**Don Quixote:** There are procedures to these, procedures...
-The child whispered something to the other child standing behind her, before straightening her back and clearing her voice.
-**Don Quixote:** Hark! I am a T Corp. Class 3 Staff, and I carry with me the authority to collect thy time!
-**Don Quixote:** I have awaited for thine answer for five minutes upon arrival in accordance with our procedures, and have even produced this identification watch to prove mine identity...
-**Don Quixote:** ... yet thou art yet to respond in any fashion. Thus do I declare that any further refusal to comply shall be met with swift punishments befitting thy crime of tax evasion!
-Time Collectors.
-An odd profession unique to T Corp.
-In this district, the use of time manipulation isn't only for speeding up or slowing down someone's day. Time itself is also used as a currency, and as a part of the economic system, it is only natural that it would be subject to taxation.
-Most people with time debt are quite good with making their payments. People working for a halfway decent company often have their time expenses covered by the company, or are provided with extra time as part of the employee benefits. However...
-... there are two kinds of people who often fail to pay their Time Taxes.
-First are those who, in their greed, intentionally maneuver around having to pay their taxes despite their immense wealth,
-And the second are the destitute ones, those who could not keep up with the exponentially rising Time Tax interest.
-Some may condemn the former and take pity on the latter...
-But eventually, all choose to remain silent before the seemingly fair and equal notion that the Collectors come to claim time from both the rich and the poor.
-But this system is but an illusion of equality.
-Because an hour's worth to a rich man is quite different from an hour's worth to a poor man.
-There is nothing fair or equal about this.
-However, given the confident tone of the child's voice, despite her clear knowledge of this inequality, it is quite likely that the owner of this house is someone of the former category.
-**Don Quixote:** No responses, is it? Unjust villain...!
-Her enthusiasm is a good indicator of whether the collection target is someone of the former or the latter. Whenever she has to collect time from the latter... her enthusiasm completely sizzles out, and she practically drags her feet to get the job done.
-**Rodion:** Are ya sure he's home?
-**Don Quixote:** Forsooth! I have meticulously studied the time use records of this long-term tax evader, Classification Number 9730015307!
-**Don Quixote:** It hath been confirmed that an instance of temporal acceleration was activated within the building a mere three hours ago, and remains within the building's premises.
-**Don Quixote:** In other words, this villain is completely ignoring our orders, despite hearing our every word! The coward hides behind the walls of his home, waiting in bated breath for our departure!
-**Rodion:** You're unusually prepared today. I remember how you were during the Backstreets collections job—didn'tcha stop and complain every few steps that you wanted something to eat?
-**Don Quixote:** ... Ahem! Now that the homeowner's lack of intent to respond hath been verified... Rodya, ram the gates!
-**Rodion:** Gotcha... Hooah, I do enjoy this door-kicking part of my job.
-The door shatters to pieces with a loud bang.
-**Time Tax Evader** (*District 20 Resident*): Augh... What the hell?! This is trespassing, I'll have you know! You destroyed my door!
-**Don Quixote:** Oh, trespassers, are we? Verily, 'tis quite apparent that thou art unaware that we are allowed to enter thy property without a warrant, should we espy a probable cause!
-**Time Tax Evader:** Oh, shit...
-**Time Tax Evader:** S-still, this is completely unreasonable! How can you possibly justify making me, a kind, innocent, and poor man, pay that much in taxes?! This is—
-**Don Quixote:** …Accelerating.
-The tax evader should not have said that.
-The child's voice, which had been enthusiastically lighthearted until this moment, suddenly cooled into a deep, icy tone. There was a brief click of the Clockwork before the child turned into a blur, and she burst forth in an explosion of speed as she entered the accelerated time.
-**Time Tax Evader:** Kagh...
-**Don Quixote:** Mm, my timepiece warns me that mine assigned hours for work purposes is running low... yet I shan't spare any expense for the likes of thee.
-The massive pickaxe held in her hand slammed into the tax evader.
-**Don Quixote:** Worry not for thy health. This collection pickaxe doth not affect thy physical body... contrary to mine wishes that it would, that is.
-Just as the child said, the pickaxe wasn't touching the tax evader; it was floating slightly above his flesh.
-Because the dial was set to time collection mode, it won't dish out any physical harm...
-... but his time was getting siphoned up into the pickaxe through that tiny gap, as though it was a syringe drawing fluid into its container.
-**Don Quixote:** Hm. Kind, innocent, and poor, is it?
-There is still some time until the proper amount of time is siphoned through the pickaxe, so the child takes that moment to have a look around the house. Several trinkets that immediately caught her eye when her coworker smashed through the door comes into view.
-**Don Quixote:** That item there is a limited edition trinket from the famous artisan from the east of the Nest, is it not?
-**Don Quixote:** It is said that their shop operates only under the highest possible level of acceleration, limiting its sales only to those beyond a certain level of affluence, hm?
-**Rodion:** Ohh... I know that store. It's that novelty store for rich folks, right? The store that just opens and shuts its doors in an instant so that regular Joes can't even try to enter.
-**Don Quixote:** Indeed... Certainly, it hardly appeareth to be an item that a 'poor' person may have in their possessions, no?
-**Time Tax Evader:** ?!>@!#$@!?!>#!#!
-**Don Quixote:** ... I have aught else to condemn thee with, yet it appeareth that thy time hath slowed out-of-sync with our own already.
-The child mutters solemnly before dislodging her pickaxe from the tax evader.
-**Don Quixote:** Let the following truths be clearly understood by thee as thou remainest gaoled here in decelerated time, able to do naught as the world outside passes thee by with nary a care.
-**Don Quixote:** The loss thou hast inflicted upon others in thy greed. In thy extortion of those who are truly destitute. In thy reluctance to pay what is due.
-**Don Quixote:** Collections completed for Classification Number 9730015307.
-**Rodion:** Haha, I always enjoy watching those time-rich dumbasses slow down to a crawl after getting bonked by that time pickaxe! Look, it'll take a whole thirty-minutes for him to take that next step.
-The child and her companions left the decelerated tax evader, who was now moving slower than a sloth, and exited the building through the broken door.
-One must wonder how much it would cost to fix that broken door?
-... Well, that is, if he even manages to make it to the door before the sun sets.
+**Don Quixote** (*T Corp.*): Hej-hola, ekhm! Zastałam gospodarza~?
+Woła kogoś głosem pełnym dumy.
+Zwyczajna dzielnica domków w Gnieździe T Corp. Przed szczelnie zamkniętymi drzwiami stoją trzy osoby, wliczając ją samą, wszystkie w jednakowych mundurach.
+**Don Quixote:** Hm… Nie raczy się odezwać.
+**Rodion** (*T Corp.*): Zbiegliśmy się tu całą gromadą i od paru minut każemy mu wyjść. Ja bym nie wyszła, choćby dlatego, że to podejrzane…
+**Don Quixote:** Ha, mówisz, nie wiedząc, co mówisz!
+**Don Quixote:** Nie wychodzi, bo sumienie go gryzie, wszak sam wie, co ma na koncie! Zaiste, nawet gdybym przyszła tu sama, rzecz skończyłaby się tak samo.
+**Rodion:** To może trzeba by zmienić sposób odwiedzin…
+**Don Quixote:** Wszak są procedury, procedury…
+Szepnęła coś do drugiej, stojącej za nią, po czym znów odchrząknęła: ekhm.
+**Don Quixote:** Baczność! Jam jest pracownica 3. klasy T Corp., upoważniona do poboru czasu!
+**Don Quixote:** Zgodnie z procedurą odczekałam pięć minut od pierwszego wezwania, a w ostatecznym upomnieniu okazałam ci oto ten zegarek służbowy na dowód mej tożsamości…
+**Don Quixote:** Przeto oznajmiam: jeśli i tym razem nie odpowiesz, za uchylanie się od podatku przeprowadzę egzekucję przymusową!
+Pobór czasu.
+Osobliwy zawód, który istnieje tylko w T Corp.
+W tym rejonie czas, którym ludzie żyją, można spowolnić albo przyspieszyć, więc nadaje mu się wartość i nakłada na niego podatek.
+Większość tych, którzy wzięli czas na kredyt, rzetelnie go spłaca, a kto pracuje w porządnej firmie, temu firma zwykle wszystko rozlicza albo daje czas za darmo, więc żyje się bez kłopotów…
+Ale są dwa rodzaje ludzi, którzy zawsze zalegają z czasem.
+Pierwsi zgromadzili przytłaczający majątek, a mimo to celowo uchylają się od podatku, żeby jeszcze więcej zaoszczędzić.
+Drudzy to biedacy, tak skrajnie ubodzy, że nie nadążają z podatkiem od czasu, który rośnie jak procent składany, im więcej czasu zużyją.
+Ktoś potępi pierwszych, a nad drugimi się użali…
+Ale skoro pobór czasu budzi strach w każdym, system wydaje się całkiem sprawiedliwy, więc koniec końców wszyscy wolą milczeć.
+Tyle że to pewnie złudzenie.
+Bo czas bogacza i czas nędzarza, nawet jeśli to ta sama godzina, mają zupełnie inną wartość…
+W gruncie rzeczy to niesprawiedliwe prawo.
+Ona wie o tym wszystkim, ale skoro mówi tak pewnym siebie tonem… tym razem do poboru wyznaczono chyba kogoś z pierwszej grupy.
+**Don Quixote:** Brak odpowiedzi… Cóż za niegodziwiec!
+Z jej usposobieniem, gdyby przyszło ściągać czas od kogoś z drugiej grupy, uszłoby z niej całe powietrze i pracowałaby bez cienia zapału.
+**Rodion:** A może po prostu nie ma go w domu…?
+**Don Quixote:** Wykluczone! Przejrzałam już cały rejestr czasu tego długoletniego dłużnika… numer ewidencyjny 9730015307!
+**Don Quixote:** Jakieś trzy godziny temu wywołał w środku przyspieszenie czasu, a pole przyspieszenia wciąż stoi nad tym domem.
+**Don Quixote:** Co znaczy! Że ów łotr przyczaił się w środku, słyszy każde nasze słowo i nic sobie z tego nie robi!
+**Rodion:** Coś dziś jesteś wyjątkowo przygotowana… Ostatnio w Zaułkach co pięćdziesiąt kroków jęczałaś, że jesteś głodna.
+**Don Quixote:** Ekhm! Tak czy owak, brak odpowiedzi stwierdzony, przystępuję do egzekucji! Waćpanno Rodio, wyważ bramę!
+**Rodion:** Się robi… hi. Przyznam, że takie walenie butem w drzwi to całkiem niezła frajda.
+Łup! Drzwi stają otworem, a w środku…
+**Dłużnik czasowy** (*Mieszkaniec Dystryktu 20*): Uuu… To naruszenie miru domowego! Jak można wyłamywać ludziom drzwi?!
+**Don Quixote:** Mówisz, nie wiedząc, co mówisz. W trakcie procedury poboru, jeśli zachodzi uzasadniona przyczyna, wolno wkroczyć do prywatnej przestrzeni dłużnika bez nakazu!
+**Dłużnik czasowy:** Cholera…
+**Dłużnik czasowy:** Jak można nakładać taki gigantyczny podatek na porządnego, ubogiego człowieka?! Przecież to…
+**Don Quixote:** …Przyspieszam.
+Dłużnik wypowiedział chyba słowa, których nie powinien był mówić.
+Bo jej głos, przed chwilą jeszcze dobrodusznie jowialny, nagle zrobił się zimny jak lód, a zegarowy mechanizm zachrzęścił i przyspieszył jej czas do zawrotnej prędkości.
+**Dłużnik czasowy:** Khh…
+**Don Quixote:** Zegarek mówi mi, że czasu przydzielonego do służby nie zostało wiele… lecz dla kogoś twego pokroju nie poskąpię ani chwili.
+W ciele dłużnika tkwi ogromny kilof.
+**Don Quixote:** Bądź spokojny. Choć wielce mnie to martwi, ten kilof poborczy nie wyrządzi szkody twemu ciału.
+Tak jak powiedziała, kilof nie dotyka dłużnika, tylko unosi się tuż nad jego ciałem.
+Ustawiony jest na tryb odzyskiwania czasu, więc nie zadaje fizycznych ran…
+Szczelina nad skórą. Przez tę maleńką szparę, powoli, jak płyn zasysany do strzykawki… uciekał z niego czas.
+**Don Quixote:** Hm. Porządny i ubogi, powiadasz.
+Czekając, aż czas zostanie wyssany do końca, rozgląda się po wnętrzu. Widzi kilka przedmiotów, które wypatrzyła już w progu, jednym spojrzeniem.
+**Don Quixote:** Oto ozdoba z limitowanej serii słynnego rzemieślnika, który wyrabia bibeloty na wschodzie Gniazda.
+**Don Quixote:** Podobno, aby kupić mogli ją jeno najzamożniejsi, sprzedawał ją przy najwyższym stopniu przyspieszenia czasu.
+**Rodion:** Aha… Ten sklep? Dla zwykłego człowieka drzwi otwierają się i zamykają w mgnieniu oka.
+**Don Quixote:** Niechybnie człek ubogi posiada takie cudeńko… nieprawdaż?
+**Dłużnik czasowy:** ?!>@!#$@!?!>#!#!
+**Don Quixote:** …Jest tego więcej, lecz czas już z niego uchodzi i nasze rozmowy przestały się zgrywać w czasie.
+Rzekła to z udawaną powagą, wyjęła kilof, skoro pobór dobiegł końca, i odwróciła się.
+**Don Quixote:** Obyś, patrząc, jak świat na zewnątrz przemyka w okamgnieniu, wreszcie pojął,
+**Don Quixote:** jak ogromną stratę przyniósł czas wyzyskany od prawdziwych biedaków, gdy zsumować go z czasem, który winieneś był rzetelnie zapłacić.
+**Don Quixote:** Numer ewidencyjny 9730015307, pobór zakończony.
+**Rodion:** Ha, ha. Jak te nadziane czasem typki po ciosie kilofem robią jeden krok na pół godziny, to zawsze jest widok~
+Zostawiwszy za sobą dłużnika, który w jednej chwili zamienił się w leniwca, ona i jej koledzy ruszyli z powrotem ku wyważonym drzwiom.
+Ile czasu ten dłużnik będzie musiał jeszcze wydać, żeby naprawić drzwi wejściowe?
+…O ile w ogóle dowlecze się do nich przed zmrokiem.
 
-## P10310 — Zarząd La Manchaland
+## P10310 — Zarządca La Manchalandu
 
-**Sancho** (*The Manager of La Manchaland*): …….
+**Sancho** (*Zarządca La Manchalandu*): …
 What are you thinking, Father?
-**Outis** (*The Barber of La Manchaland*): What are you doing?! Stab him!
-**Gregor** (*The Priest of La Manchaland*): Ah... ahh...
+**Outis** (*Balwierz La Manchalandu*): What are you doing?! Stab him!
+**Gregor** (*Proboszcz La Manchalandu*): Ah... ahh...
 What are you thinking now, at this precise moment...
 ... as the family who once loved you so much impales you, who once loved us in return, with these brutal stakes?
 **Outis:** Stab him now!!!
 **Gregor:** *Gah, aaaaargh!!!*
-**Rodion** (*The Princess of La Manchaland*): ... Know that you were the one who wronged us. You abandoned all of us—you abandoned the whole Family.
+**Rodion** (*Księżniczka La Manchalandu*): ... Know that you were the one who wronged us. You abandoned all of us—you abandoned the whole Family.
 What are you thinking, Father?
 What are the thoughts swirling in your mind as the outpouring of curses and condemnation, stained by both wrath and hatred, strike your ears?
 **Sancho:** Rouse yourself from the dream, O Father.
@@ -424,7 +424,7 @@ The halls still echo with Father and the Knight's laughter.
 Now, more than ever, I feel an intense hatred for that noise.
 I felt my own feet moving on their own toward the confessional as though they were possessed.
 **Sancho:** How did the consultations go?
-**Gregor:** …….
+**Gregor:** …
 **Gregor:** Well, it's no different from the usual. All are at peace, tranquil, as they always are, and all that.
 **Sancho:** You lie. Do you take me for such a fool that I would fail to pick up on what really is happening?
 Splatters of blood marred his room. His back was rough and torn with fresh wounds.
@@ -440,15 +440,15 @@ For he stood alone before the flood, taking the outpouring pain, suffering, and 
 His eyes wavered on me with a look of unmistakable distrust...
 **Gregor:** ... Please do not hesitate to ask me for assistance, should any questions or difficulties arise.
 ... but he did not refuse my help.
-**Sancho:** …….
-**Gregor:** …….
+**Sancho:** …
+**Gregor:** …
 What words must be said to alleviate one such absence of exchange?
 I stood there for what felt like an eternity, trying to come up with something to talk about, but there was nothing. When I turned to leave, Gregor called to me in a peculiar tone.
 **Gregor:** That... reminds me.
 **Gregor:** I heard through the grapevine that Father was preparing to leave on an adventure.
 **Sancho:** Yes. All on his own, too. Once again, it seems that the human is responsible for this.
 **Gregor:** I hear that this adventure will be a quest for a legendary helm. The sheer idea of it... I can hardly wait.
-**Sancho:** …….
+**Sancho:** …
 **Sancho:** You... What do you know about that adventure?
 The Priest is acting overtly secretive.
 I looked straight into his nervously wandering eyes and asked in an interrogative tone.
@@ -461,7 +461,7 @@ That this despicable plot of filial impiety, so horrible that anyone hearing it 
 **Gregor:** ... It's all for the happiness of the Family.
 ... was shared to me by none other than the Priest.
 My instincts are screaming at me to immediately take this matter to Father.
-**Sancho:** …….
+**Sancho:** …
 The confessional, it alone a sight of madness manifest, cuts through my heart.
 When the Priest succumbs to madness—which is only a matter of time—another Bloodfiend will have to sit in that small room, all alone, to shoulder the burden of anxiety from the entire Family.
 It need not be said that the same fate awaits all who shall take his place.
@@ -488,7 +488,7 @@ Our sacrifice was all it took to perpetuate this idyllic reality.
 ... Yes. Our sacrifice, and only our sacrifice.
 **Sancho:** Father's ridiculously juvenile dream, it's... becoming real. They're starting to acknowledge it.
 **Rodion:** You mean the dream that made our every waking moment a nightmare?
-**Sancho:** …….
+**Sancho:** …
 **Rodion:** Haah... I guess it is my fault for expecting you to have changed at all. You'd always agree with Father no matter—
 **Sancho:** Do as you will.
 What meaning is there to happiness if I... if we are all excluded from its blessing?
@@ -502,7 +502,7 @@ At my confident reply, an odd light begins to shimmer in my sister's eyes. The e
 **Sancho:** It is Father who has abandoned us.
 **Sancho:** And that plan...
 **Sancho:** ... comes from none other than you, who had to look after the entire Family while our absent Father was chasing his hollow dreams.
-**Rodion:** …….
+**Rodion:** …
 **Sancho:** Focus on the plan, and leave it to me to take care of the Family in the meantime.
 **Rodion:** I thought you were still so... disinterested in everything happening before your eyes.
 **Rodion:** Hey, I kinda... like the new you.
@@ -518,7 +518,7 @@ At my confident reply, an odd light begins to shimmer in my sister's eyes. The e
 **Sancho:** That's—
 **Outis:** A lighthearted jest. I merely thought to break the ice, given that you have remained entirely silent since the moment you stepped into this room. Please don't concern yourself with my comments.
 **Sancho:** I will try on your dress... next time. For now, I would like you to elaborate on your 'plan'.
-**Outis:** …….
+**Outis:** …
 **Outis:** We plan to place the Helm of Mambrino over Father's head.
 **Rodion:** We received this intelligence from that Relic peddler who kept swindling our Father.
 **Outis:** The Relic's function is as follows: whosoever wears the helm shall be viewed as an equal in the eyes of the beholder.
@@ -583,50 +583,50 @@ La Manchaland is falling apart.
 Because this crimson rain falls from the cumulus of broken things...
 ... the blood overflows, flooding the land before the earth can claim it.
 
-## P10311 — Wschodnie Stowarzyszenie Cinq Sekcja 3
+## P10311 — Wschodnia Sekcja 3 Stowarzyszenia Cinq
 
-**Don Quixote** (*Cinq East Section 3*): Mm~ Prithee, dost thou truly find this acceptable? For I am in midst of a meal...
-**Interviewer** (*???*): Well, we both know how busy you Association Fixers are. Actually, I hope I'm not taking up too much of your lunchtime.
+**Don Quixote** (*Wschodnia Sekcja 3 Stowarzyszenia Cinq*): Mm~ Prithee, dost thou truly find this acceptable? For I am in midst of a meal...
+**Dziennikarka** (*???*): Well, we both know how busy you Association Fixers are. Actually, I hope I'm not taking up too much of your lunchtime.
 **Don Quixote:** Pah, worry thee not! Only the most heartless few shall refuse thee in spite of thy manners!
 The child fixed her grip on the chopsticks as she reassured the interviewer.
 Then, she grabbed a large bundle of noodles and veggies with her chopsticks and raised them before her excited eyes...
 **???:** Get your ass back here!
 ... all the while chairs, utensils, and all kinds of miscellaneous sundries were being flung about in the background.
 **Don Quixote:** Hm. Meal is a meal indeed, yet I worry that thou mayest be putting thyself in unnecessary risk in this kezhan—that is, a tavern.
-**Interviewer:** Eh, don't worry about it. It's not the rarest sight for interviewers like me.
-**Interviewer:** I worked out a lot at the Association gym when I was growing up, so I'm not really unfamiliar with this kinda stuff.
+**Dziennikarka:** Eh, don't worry about it. It's not the rarest sight for interviewers like me.
+**Dziennikarka:** I worked out a lot at the Association gym when I was growing up, so I'm not really unfamiliar with this kinda stuff.
 **Don Quixote:** Oho... thou'rt quite the brave one. Ah! Watch thy head!
-**Interviewer:** Whoops. Phew, thanks for the heads-up.
+**Dziennikarka:** Whoops. Phew, thanks for the heads-up.
 **Don Quixote:** Good, good... Very good! I shall answer earnestly to whatever question thou wouldst like to ask. Proceed!
 To a passing viewer, who might only catch a glimpse of the child's composed discussion with the reporter, this may appear to be nothing more than a peaceful interview over lunch...
 ... but the pair of them were surrounded by utter destruction wrought by an ongoing tavern brawl, regardless of their seeming lack of involvement.
 ... If they weren't moving out of the way from unfortunate projectiles, one could almost forget that the entire kezhan was embroiled in violent fisticuffs.
-**Interviewer:** So, our magazine's trying to run a special on the Cinq Association...
-**Interviewer:** ... and we intend to focus on comparing the Cinq Association branches to one another.
+**Dziennikarka:** So, our magazine's trying to run a special on the Cinq Association...
+**Dziennikarka:** ... and we intend to focus on comparing the Cinq Association branches to one another.
 **Don Quixote:** Mmhm! 'Tis true, 'tis true that the Cinq of the west and the south have gained certain notoriety among the press.
-**Interviewer:** Ah, I see that you always try to keep up-to-date with the news?
+**Dziennikarka:** Ah, I see that you always try to keep up-to-date with the news?
 **Don Quixote:** Forsooth! 'Tis an indispensable quality of a true Fixer to remain acutely aware of the goings-on of the world.
 The child thought for a moment about mentioning how she only reads the sections discussing Fixer businesses, but... she did not feel it necessary to mention that.
 She's had enough worldly experience to know that sometimes, some things were better left unsaid.
-**Interviewer:** So cool... Now, let's get to the questions, shall we?
-**Interviewer:** I heard that Cinq west, which is where your headquarters is, and Cinq east, the branch you work for, operate very differently. What differences might there be?
+**Dziennikarka:** So cool... Now, let's get to the questions, shall we?
+**Dziennikarka:** I heard that Cinq west, which is where your headquarters is, and Cinq east, the branch you work for, operate very differently. What differences might there be?
 **Don Quixote:** Hm~ while I was never availed the opportunity to visit the Association headquarters, I have indeed heard much.
 **Don Quixote:** It is said that they always carry a sword with them. Verily, it appeared that they were bound by countless rules such as traditions on how one must wield their bladed instrument.
 **Don Quixote:** In contrast, I might say that our eastern branch is relatively free to do as we will. We may, indeed, wield weapons should we choose to do so; yet we are free all the same to not. Ah, of course, 'tis true that we prefer a much more intimate distance than the one that might be availed by the use of swords.
 With that, the child raised her wrist.
 She was wearing a thick luminescent bangle or a bracelet of sorts there; it appeared as though it had been carved straight from solid jade.
-**Interviewer:** Ahh...! So that's what you guys call... virescent pyrojade, right?
+**Dziennikarka:** Ahh...! So that's what you guys call... virescent pyrojade, right?
 **Don Quixote:** Ah, so thou'rt a learned one! Verily, this bangle is what superheats my gloves; most material melts simply before its heat.
-**Interviewer:** So that's why you don't throw your gloves...
+**Dziennikarka:** So that's why you don't throw your gloves...
 **Don Quixote:** Aha, thou must be speaking of the tradition by which my colleagues in the headquarters declare an intent to duel?
 **Don Quixote:** Indeed, the east operates differently in that matter as well. Instead of chucking an object, we prefer to politely state one's name and affiliation afore engaging in combat.
-**Interviewer:** Hm, yeah. I've seen a lot more of that around here, now that I think about it.
+**Dziennikarka:** Hm, yeah. I've seen a lot more of that around here, now that I think about it.
 **Don Quixote:** Yet, forsooth, I do find a certain charm in the methods of the west or the south...
-**Interviewer:** ... So this isn't exactly relevant, but...
+**Dziennikarka:** ... So this isn't exactly relevant, but...
 **Don Quixote:** Hyaah... What a delicacy this is... Hm? Do speak thy mind.
-**Interviewer:** You've been shaking your leg like, a lot this entire time... Is there something wrong?
+**Dziennikarka:** You've been shaking your leg like, a lot this entire time... Is there something wrong?
 **Don Quixote:** Thou asketh if aught is wrong? N-nay, verily! Ha ha, 'tis but an unshakable habit of mine!
-**Interviewer:** You're looking a bit... anxious...
+**Dziennikarka:** You're looking a bit... anxious...
 **Don Quixote:** Ah... ahaha, ahem...
 The child was indeed anxious.
 Perhaps it was frustration, not anxiety.
@@ -635,14 +635,14 @@ The fight she had no choice but to sit on her hands and watch was rather one-sid
 But the core of the Cinq Association was to be a proxy in duels, nothing more.
 **Don Quixote:** W-well... I had thought that I should be contracted to duel in their stead about now...
 **Don Quixote:** It... uh. This particular client appeareth quite delayed in making a request...
-**Interviewer:** ... What?
+**Dziennikarka:** ... What?
 **Don Quixote:** Ah, allow me to put it this way. To be in audience of such an unfairly one-sided battle maketh one's blood boil, no?
-**Interviewer:** Ohh... You can't wait to duke it out with that guy, huh?
+**Dziennikarka:** Ohh... You can't wait to duke it out with that guy, huh?
 **Don Quixote:** Fie! Thou shan't speak so lightly of this matter; there is no justice to be found in battles without balance.
 **Don Quixote:** Yet... as a member of the Association, I cannot act in lieu of a contract...
 The child's voice crawls to a stop.
 And in her words, the interviewer senses a familiar story from long past.
-**Interviewer:** Huh, you're reminding me of another story from a few years ago, where a complete newcomer to the Cinq Association went around making a ruckus like she was some kind of vigilante...
+**Dziennikarka:** Huh, you're reminding me of another story from a few years ago, where a complete newcomer to the Cinq Association went around making a ruckus like she was some kind of vigilante...
 **Don Quixote:** Ahem, ahemm! Ahhem! V-verily, thou mustn't compare my present self to that naive past!
 **Don Quixote:** For I am a changed person! I leap not into the fray at the first sight of injustice, and I have learned the art of pah-patience!
 Clang!
@@ -724,25 +724,25 @@ Ahem, this must be fatigue speaking!
 Ah, I must also visit this 'Welfare Team', for it hath opened anew today!
 In today's management session, she claimed that there was a strange stir in the air! Perchance, one of her elusive 'senpai' hath arrived here as an Abnormality... I must go meet the employee responsible for her management posthaste.
 Well... with jolly anticipation for what tomorrow holds...
-Thus doth my daily journaling come to an end!
+Na tym kończę dzisiejszy dziennik!
 
 ## P10313 — Wataha Heishou - Gałąź Wei
 
-**Don Quixote** (*Heishou Pack - Wei Branch*): Oh, ooh...!
+**Don Quixote** (*Wataha Heishou - Gałąź Wei*): Oh, ooh...!
 The Backstreets of Hongyuan, where buildings crowd and cave into one another, leaving only the narrowest gaps through which the artificial sky above can be glimpsed.
 The child turned her gaze upward, locking her twinkling eyes on the distant firmament.
 However, in her vision entered not only the sky, but also a towering castle that had devoured countless stacks of rooms and walls to amass its bulk.
 **Don Quixote:** Dost thou see that, O Adept of Hares? The castle yonder, how glorious it is!
 **Don Quixote:** Verily, 'tis the semblance of the bourne our lord hath spoken of... Thither we must make our way...!
-**Faust** (*Heishou Pack - Mao Branch Adept*): Then it is a relief there is no need for us to search the perimeters to find it.
+**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): Then it is a relief there is no need for us to search the perimeters to find it.
 **Faust:** The Psychoment user our lord commanded to retrieve must be located inside the castle.
 **Don Quixote:** Yet 'tis... 'tis... Aaah...
 **Don Quixote:** Achoo! *snuffle* 'tis none other than the Backstreets of Hongyuan.
 **Don Quixote:** The castle that standeth before us—'tis built so broad and high, meant to make a show of its magnificence!
 **Don Quixote:** Verily, I misdoubt the champion of justice our lord doth seek would dwell in an abode so sumptuous!
-**Gamefowl** (*Heishou Pack - You Branch*): ... What does it matter if they are just or not? Our lord has spoken. We but obey.
-**Oxlord** (*Heishou Pack - Chou Branch*): Our lord also commands that we bear 32 palanquins full of treasure there.
-**Oxlord:** Surely there is someone in that castle whose worth matches the weight of the burden on our backs.
+**Kogut bojowy** (*Wataha Heishou - Gałąź You*): ... What does it matter if they are just or not? Our lord has spoken. We but obey.
+**Pan Wół** (*Wataha Heishou - Gałąź Chou*): Our lord also commands that we bear 32 palanquins full of treasure there.
+**Pan Wół:** Surely there is someone in that castle whose worth matches the weight of the burden on our backs.
 The Heishou might, from time to time, question their leash-holder's orders, but the idea of disobedience is the one thing they would never entertain. This applies to the vast majority of them.
 They also tend to be indifferent to their own Packmates, much less inclined to engage in a friendly conversation with other Heishou Packs.
 Perhaps that is why these cold-eyed Heishou were so aloof and unresponsive to one another even though they were tasked to travel together.
@@ -787,10 +787,10 @@ Entranced by the sight of steamers stacked above head height, the child happily 
 **Faust:** Any heat your meal provides will immediately be extinguished by the effect of the Wei Bolus.
 **Don Quixote:** *shiver* Aye, I know... yet my spirits will surely... Achoo!
 **Don Quixote:** By the way, whither goest thou, Sir Rooster?
-**Gamefowl:** ... I'm goin' back to the inn. Call me when the mission starts.
-**Gamefowl:** There's no fun where there's no fight.
-**Oxlord:** I don't think all the dumplings the shop has to offer could sate the hunger of us oxlords.
-**Oxlord:** We'll get our own dinner at a kezhan somewhere and return to the inn.
+**Kogut bojowy:** ... I'm goin' back to the inn. Call me when the mission starts.
+**Kogut bojowy:** There's no fun where there's no fight.
+**Pan Wół:** I don't think all the dumplings the shop has to offer could sate the hunger of us oxlords.
+**Pan Wół:** We'll get our own dinner at a kezhan somewhere and return to the inn.
 **Don Quixote:** Ehhh...? Cold as winter's breath, every one of you... Our quest beginneth in the dark hours of the night. We shall meet then...!
 The ox and the rooster left without an answer.
 As soon as the two were out of sight, the child, timid as she was, shamelessly begged the Mao Branch Adept:
@@ -810,8 +810,8 @@ After some time...
 **Don Quixote:** Yet such a mighty castle as this... 10 sheep alone cannot hope to cast it down apace.
 **Faust:** Not to worry. You don't need to destroy the entire castle. The Mao Branch will guide you to the walls that need breaking.
 **Faust:** And, should the need arise, the Chou Branch will assist you with your task.
-**Oxlord:** ... Can't deliver the palanquins without a way ahead.
-**Oxlord:** These walls... we're pushing, but they won't budge.
+**Pan Wół:** ... Can't deliver the palanquins without a way ahead.
+**Pan Wół:** These walls... we're pushing, but they won't budge.
 X Corp.'s alloys and P Corp.'s construction technology.
 The City's protective technologies have progressed in tandem with its destructive ones.
 However... only those in the uppermost echelons of the society, with enormous wealth and influence to match, can enjoy the benefits of these technologies.
@@ -841,7 +841,7 @@ When the leash-holder issues a command, the sheep are gripped by the sense that 
 The command *must* be obeyed. The approaching terror *must* be eluded.
 Only when those two thoughts alone remain to drive their minds can the pack of sheep finally stampede ahead to crush and shatter all that stands in their path.
 **Don Quixote:** Forth... Battering Ram Horns(衝破角)!
-**Pack of Sheep** (*Heishou Pack - Wei Branch*): Battering Ram Horns! Forth!
+**Stado owiec** (*Wataha Heishou - Gałąź Wei*): Battering Ram Horns! Forth!
 **Don Quixote:** Shatter...! *slam*
 **Don Quixote:** Crush...! *slam*
 A tremendous force focused on one spot brought the wall crashing down. With heavy breaths, the child advanced slowly...
@@ -850,12 +850,12 @@ The tougher the obstacle, the more their strength surged. Nothing could impede t
 **Don Quixote:** I must hurry onward...
 **Don Quixote:** Farther, farther onward.
 
-## P10314 — Pełnomocnik Wskazującego - Rozkwitła E.G.O:: Pełnomocnictwo
+## P10314 — Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo
 
 **???:** ... Whoever... art thou?
 **???:** Hm.
-**???** (*The Index Proxy*): I was bidden to introduce myself a Proxy of the Index, the one who will guide you to an abode of your dwelling.
-**Yi Sang** (*The Index Proxy*): Or perhaps you could call me "Yi Sang" should that be to your preference.
+**???** (*Pełnomocnik Wskaziciela*): I was bidden to introduce myself a Proxy of the Index, the one who will guide you to an abode of your dwelling.
+**Yi Sang** (*Pełnomocnik Wskaziciela*): Or perhaps you could call me "Yi Sang" should that be to your preference.
 **Yi Sang:** Hermes—hm, I meant to say—the Prescript. By the Prescript's own implication, extrapolated from its wording... a Second Kindred you must be.
 **???:** "Second... Kindred?" Whatever art thou referring to? And... my fellow Fixers here have warned me that I mustn't leave the confines of this—
 **Yi Sang:** Hm... there is little cause for you to be so fixated on these so-called Fixers and the things they utter.
@@ -867,22 +867,22 @@ The tougher the obstacle, the more their strength surged. Nothing could impede t
 **Yi Sang:** You might wish to think it this way: it is thanks to this device—the Great Magicked Beeper.
 **Yi Sang:** Here... do you see it? Its beeps and bleeps carry along certain words to be displayed...
 **???:** Ooh... Ooooh!!
-**Don Quixote** (*The Index Apprentice*): R-Rocinante... V-verily, I deem this not the right path...
+**Don Quixote** (*Uczennica Wskaziciela*): R-Rocinante... V-verily, I deem this not the right path...
 **Don Quixote:** I w-wish to set forth anon and fulfill the task of which m-my master hath laid upon me...
 **Don Quixote:** And yet, the G-Great Magicked Beeper is still...
-**Don Quixote:** …….
+**Don Quixote:** …
 **Don Quixote:** Ah!
 **Don Quixote:** Th-this is it!
 **Don Quixote:** Nngh... Master, the c-ciphers, verily, they appear too intricate...
 **Don Quixote:** Should I, by mischance, let them slip from my memory, would I then be lost to this place forevermore?
-**Yi Sang** (*The Index Nursefather*): Be at ease, for naught here calls for your concern.
+**Yi Sang** (*Ojciec Wskaziciela*): Be at ease, for naught here calls for your concern.
 **Yi Sang:** Once you have carried out the Prescript, the Great Magicked Beeper will lead you back home.
 **Yi Sang:** You need only gallop on to where the Prescript points, astride the saddle of Rocinante the faithful.
-**Don Quixote:** …….
+**Don Quixote:** …
 **Don Quixote:** Pray... w-wouldst thou open this door for me?
 **Don Quixote:** 'Tis locked, forbidding my passage.
 **Don Quixote:** Nngh... 'tis a grievous hindrance indeed. I would f-fain step within...
-**Don Quixote:** …….
+**Don Quixote:** …
 **Don Quixote:** Hark, Rocinante. To c-cast all caution aside and ch-charge forth with reckless abandon... 'tis a thing most unwise.
 **Don Quixote:** I... I am not well-versed in the s-speechcraft of persuasion, but...
 **Don Quixote:** A-ahem.
@@ -891,8 +891,8 @@ The tougher the obstacle, the more their strength surged. Nothing could impede t
 **Don Quixote:** F-fear not, friend. Thou needst not q-quake so. These were but unkind s-souls—most unkind.
 **Don Quixote:** A-as I observed upon my way hither... I did notice th-the researchers here to be... uhm, kind. Aye, they were kind, forsooth, each and all of them.
 **Don Quixote:** Verily, I am q-quite fond of those who are kind! I p-pray thee, open the door. I sh-shall do thee no harm...
-**Don Quixote:** …….
-**Don Quixote:** …….
+**Don Quixote:** …
+**Don Quixote:** …
 **Yi Sang:** Has aught gone awry? You look as though you are sunken beneath a heavy gloom.
 **Yi Sang:** It mirrors the memory of your disappointment a few months ago when you told me that the just and heroic Fixers inked in pages failed to take flesh among those you met.
 **Don Quixote:** W-well...
@@ -933,18 +933,18 @@ One cannot blossom an E.G.O merely by believing in or by adhering to the delinea
 To quote a certain child... it is possible only when the infinite verisimilitude to one's own immanent yearning and the Prescripts are attained.
 Like a looping echo...
 ... the Prescripts and the child's consciousness must interlock with the infinitesimal difference.
-**Researcher** (*LCE*): ... These security walls are useless without the emergency defensive systems, huh... She ripped right through it.
-**Researcher:** But as long as I have this E.G.O Gear...
+**Badacz** (*LCE*): ... These security walls are useless without the emergency defensive systems, huh... She ripped right through it.
+**Badacz:** But as long as I have this E.G.O Gear...
 **Don Quixote:** Thus spake my Master:
 **Don Quixote:** Bring the outfit of the one who walketh the path full of dazzling colors... the path intent on thwarting all attempts to memorize it.
 **Don Quixote:** 'Tis by great fortune that I found it in time.
-**Researcher:** Attunement level at 70%... With this, I can...
+**Badacz:** Attunement level at 70%... With this, I can...
 The researcher, who lost all will to fight as soon as he saw the child tear through the security wall, raised his Attunement level with the E.G.O.
 He must've been rather optimistic about his chance of survival and escape, especially with an E.G.O extracted from the wayward child.
 However...
-**Don Quixote:** …….
+**Don Quixote:** …
 **Don Quixote:** 30 seconds.
-**Researcher:** Gah...!
+**Badacz:** Gah...!
 The distorted and pulverized vibrations of the City contain more than just the present.
 In the flutterings of anticipation lies the future... and in the reverberations of regret the past.
 Thus, in between the myriad vibrations...
@@ -973,15 +973,15 @@ She has come across a fork in the road: a choice must be made.
 **Don Quixote:** Hee hee. H-hast thou borne witness to it, O Rocinante?
 **Don Quixote:** Once again, the Will of the P-Prescript did align with mine own.
 
-## P10315 — Haute Couture:: Le Noir Menadżerka Marki
+## P10315 — Haute Couture:: Le Noir Menedżer marki
 
-**Don Quixote** (*Le Noir Brand Manager*): How fareth the recall upon the fourth floor?
-**Sales Associate** (*Maison du Noir*): The Footwear Hall has completed its mass recall and begun inspections. The Handbags Hall, however... says it will need a little more time.
+**Don Quixote** (*Menedżer marki Le Noir*): How fareth the recall upon the fourth floor?
+**Sprzedawca** (*Maison du Noir*): The Footwear Hall has completed its mass recall and begun inspections. The Handbags Hall, however... says it will need a little more time.
 **Don Quixote:** Dispatch a few sales associates to the Handbags Hall. Should we tarry much longer, the Rouges shall drive us from the fourth floor as well.
 **Don Quixote:** As for the third floor... Was Two-piece not hired to bar the corridor? Yet our foes have broken through still.
-**Sales Associate:** There was an incident involving a stranger who assisted the Rouges, but most of the trouble came from those who infiltrated through the Public Address Room route.
+**Sprzedawca:** There was an incident involving a stranger who assisted the Rouges, but most of the trouble came from those who infiltrated through the Public Address Room route.
 **Don Quixote:** ... This new Voice hath turned the Rouges' ears from the broadcasts. Convey this to the third floor's Floor Manager: I would have them pledge allegiance to Le Noir, and bar those intruders from our stores.
-**Sales Associate:** Understood.
+**Sprzedawca:** Understood.
 **Don Quixote:** Hmm. And what tidings of the first floor?
 Plans for running each store, plans for taking back the Luxury Hall...
 The conversation beside me just kept going, filling my ears with all sorts of rumors that were all equally beyond my league.
@@ -1066,10 +1066,10 @@ Well, now that I've seen the Brand Manager up the escalator...
 **Dubois:** "The human forms... converge again and again... upon the structure of a... tree..."
 **Dubois:** "Past life." Past life, in a past life, I...
 
-## P10316 — Biuro Klin Fikser
+## P10316 — Fikser Biura Klin
 
-**Sinclair** (*Wedge Office Fixer*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
-**Don Quixote** (*Wedge Office Fixer*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?
+**Sinclair** (*Fikser Biura Klin*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
+**Don Quixote** (*Fikser Biura Klin*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?
 **Don Quixote:** I beseech thee to consider this counterpoint mine. Recall our slaying of the second foe: despite my spear pulverizing the bones of its limbs quadruple and hips painful, 'twas thou who had delivered the final blow by piercing its throat, was it not?
 **Sinclair:** ... Okay, and?
 **Don Quixote:** Continue the search within thy recollection, and thou may recall that I deigned to defer that glory mine to thee; in short, 'twas a fair and just accrediting of glory to thee, for thine was the thrust that put an end to its lifebreath!
@@ -1134,7 +1134,7 @@ And I do agree with that.
 Perhaps that child's irate tantrums house what people commonly term "selflessness."
 The child's words may have sounded like annoyance; he says that he would prefer the "punk" not to cause his Office further grief... But words are only layers that mask our intent. Beneath it all, the child hopes that the young man will stop going down this self-destructive path. Beneath it all, he is *concerned* for the young man.
 Even that, however, must amount to no more than another form of selfishness that demands he give voice to the thoughts that arise in his mind.
-**Outis** (*Wedge Office Rep*): Hm. All present, I see.
+**Outis** (*Szef Biura Klin*): Hm. All present, I see.
 **Sinclair:** Ah, you're here.
 The child rises from the stool, dusting off his clothes to greet a distant figure wielding a spear much like their own.
 Closely following is another figure, this one wearing a gray jacket and an expression just as colorless and grim.
@@ -1168,15 +1168,15 @@ Ah yes, of course. *That* child would say...
 | 10302 | Agent porządkowy 3. poziomu W Corp.: historia Don Quixote | PL |
 | 10303 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote | PL |
 | 10304 | Średni Młot N Corp.: historia Don Quixote | PL |
-| 10305 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote | EN (fallback) |
-| 10306 | Młodsza Siostra Środkowego: historia Don Quixote | EN (fallback) |
-| 10307 | Lobotomy E.G.O::Latarnia: historia Don Quixote | EN (fallback) |
-| 10308 | Salsu Rodu Ostrza: historia Don Quixote | EN (fallback) |
-| 10309 | P10309 | EN (fallback) |
-| 10310 | P10310 | EN (fallback) |
-| 10311 | P10311 | EN (fallback) |
-| 10312 | P10312 | EN (fallback) |
-| 10313 | P10313 | EN (fallback) |
-| 10314 | P10314 | EN (fallback) |
-| 10315 | P10315 | EN (fallback) |
-| 10316 | P10316 | EN (fallback) |
+| 10305 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote | PL |
+| 10306 | Młodsza Siostra Środkowego Palca: historia Don Quixote | PL |
+| 10307 | Lobotomy E.G.O:: Latarnia: historia Don Quixote | PL |
+| 10308 | Zabójca Rodu Ostrza: historia Don Quixote | PL |
+| 10309 | P10309 | PL |
+| 10310 | P10310 | PL |
+| 10311 | P10311 | PL |
+| 10312 | P10312 | PL |
+| 10313 | P10313 | PL |
+| 10314 | P10314 | PL |
+| 10315 | P10315 | PL |
+| 10316 | P10316 | PL |

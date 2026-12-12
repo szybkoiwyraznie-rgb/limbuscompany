@@ -1,0 +1,274 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "To…",
+      "kr_sha256": "378eddc99ed2a72594aca3c6576ea1ec28cde5a1be36878a6953dd5e9265860d",
+      "en_sha256": "376f27f88f1af3f367616dad457c70494348c49c8855ae14470683173e651235"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Chciałbym usłyszeć pani zdanie… na wypadek, gdybym się mylił.",
+      "kr_sha256": "1093c7b4f22f0a800262276b4055e16d9596d6b64212cef833f007850c0543fe",
+      "en_sha256": "7bea8c33d0292a0824d2097ae744e4b005029c07df4abe2583eb111dbbe6d1d0"
+    },
+    "dataList[id=12].content": {
+      "pl": "Czyż przedmiotem tego eksperymentu nie jest człowiek?",
+      "kr_sha256": "64aab74a6a04e4bb89247df03a886909cc8a08ba326008300ec80f1878858b9f",
+      "en_sha256": "06fca7a14cc2d463f5fcebe821ff1a3610a396b5950d192fb94b52d063ca5e00"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Według Faust ten eksperyment ma zaprząc wszystkie możliwości spośród niezliczonych sposobów, na jakie da się wykorzystać moc Złotej Gałęzi.",
+      "kr_sha256": "7ec92bab577ea958be0bf105bef96ebe9e1aef949607daab5f865da1beb12e3d",
+      "en_sha256": "b3d953f19443ab51a5bd32e466552c05dc3bb77ec8acaf5451bdd457d133961a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Eksperyment, który ma… zrodzić człowieka? Podobno ma stworzyć pewien rodzaj człowieka.",
+      "kr_sha256": "a4acf8cb050769386fad8b7bc3fd9d07825e6181842f2408d114ae1c474d4fe5",
+      "en_sha256": "338d4138e1203f63198adb7b93c93ff7f4910583b864856761614598be4fdab8"
+    },
+    "dataList[id=15].content": {
+      "pl": "A gdyby rozważyć jeszcze szerszy wachlarz możliwości… ta piwnica to tylko miejsce, w którym uruchamia się zasilanie…",
+      "kr_sha256": "235d4935ff7cbfaf8cb4de77174d62e6aa0e7e5a95400dd73cc0744374aa95a1",
+      "en_sha256": "752c95e24273d5d98d203c0c07f66b209bd78842526eeed6efad61cda66c2a55"
+    },
+    "dataList[id=16].content": {
+      "pl": "…a sama rezydencja stała się jednym wielkim laboratorium.",
+      "kr_sha256": "1db76aa011c01ae4d7ae5bcf3cb800f37dab821be02c20508996a2bdbf7ca2d3",
+      "en_sha256": "5df2019093aca2c15ae6371632383a857d2d8f1ee5cc4167b732867e68bdfdbf"
+    },
+    "dataList[id=17].content": {
+      "pl": "<…Czasem mam wrażenie, że Faust, zanim coś powie, najpierw coś sobie podgląda.>",
+      "kr_sha256": "e55116900aeb31017c9bc79cdbab8269d5c041d771dde65ba757f12904c677c1",
+      "en_sha256": "5e78260302991ed16816a641c98573f2aa97979ca82737142369955028bba602"
+    },
+    "dataList[id=18].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=19].content": {
+      "pl": "Co wydaje się panu znajome, panie Yi Sang?",
+      "kr_sha256": "57693bad5a01ed8c5a8380f83b0aaa2a4a0c024d18ed37413ad4d5b739976cc8",
+      "en_sha256": "1b7325d11f6cb8dc485f2268efa610c4caff233c0f9d4bb91e925e9915e076b7"
+    },
+    "dataList[id=1].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie wydaje się… Ja to widzę.",
+      "kr_sha256": "15218d23959ba22dea4ecbfbb0edd5048ac1f38c36743038a1bb45182e175d02",
+      "en_sha256": "d17875efc96be2f7b49dabc7f027996f8a34fc417dc86ee2f7d1a7d5bda79a0d"
+    },
+    "dataList[id=21].content": {
+      "pl": "Urządzenia, które sam projektowałem i badałem.",
+      "kr_sha256": "d1f01f1d91295be9c15ffd92e933cbb08bc919b6429556f18e293ea0c886a1b9",
+      "en_sha256": "67d86b3c2b7eb9be9abbd59d120d59a899f4d8e6c788824ae3bfa473b7faf0ca"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nie po to je badałem, by służyły czemuś takiemu. Nie po to, by zużywać ludzi… a tym bardziej ich wytwarzać… nie dla tak potwornych celów.",
+      "kr_sha256": "799ac93e96721d100d37514677f23c54ba1547c48f56cb93367b08d321ca80d2",
+      "en_sha256": "6a999531919e703abd357f3c4949cfc314ab6e2164a0f707002bf655df08d307"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Jest pan bardzo blady.",
+      "kr_sha256": "e17d3a65b8f5a12297dc39a8ab1e838993b5283c734da726d87f6ccb04af9c20",
+      "en_sha256": "0e4a04051fb824d9aed70f3d32f52d96ed043931a39e9813bd1846df7ad63548"
+    },
+    "dataList[id=24].content": {
+      "pl": "Czyli… problem nie polega tylko na tym, że ktoś tak wykorzystuje pana badania?",
+      "kr_sha256": "048ff237d7baac15d67346419cd34f9905fd4c44746fc04b9dc17280e3ea6974",
+      "en_sha256": "b16bbeb57a06162637eb3c7db184e34b4fd5068f3b07c6cdc754a11a4aa7ee39"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach… jest coś jeszcze straszniejszego, panie Yi Sang?",
+      "kr_sha256": "10d517f3316554fd88c3c1454afcbfa39928cdfe935dfa8162aa5781c79c8b2a",
+      "en_sha256": "32073db8183f7a6ed356ac725a7c08c5b28224867d4aafdf6dcebc1dee62a226"
+    },
+    "dataList[id=26].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=27].content": {
+      "pl": "Lękam się tego, że…",
+      "kr_sha256": "f4b4ceb82eb94cb167c00a1814b21bcd7910150892ec505c14b786e6f944bbcd",
+      "en_sha256": "7536e8650df6c22d530dedd2f612106df967f82cca5cfc3443a6dc542d5641f8"
+    },
+    "dataList[id=28].content": {
+      "pl": "…choć część z nich zaprojektowałem sam… nigdy nie zdołałbym tego dokonać bez pomocy moich ówczesnych przyjaciół…",
+      "kr_sha256": "b7e33683fc181c9d1a7f4b5683a45c2f93a94b33bb89b1af0d1c14cb559cf419",
+      "en_sha256": "1acb2bc05530b7f33c1e49bd8664e65420f80d45216e2b2069e65b756a32ca10"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nigdy…",
+      "kr_sha256": "8d30eec715974d670c099e92dda29e59cda7cb27242f05e5d26c99d12551fa88",
+      "en_sha256": "feb8ea4a9567e2d463501ccc20cc9c7c7d81db8e46194ac3ec78ff9ae11e135d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wypełzają z kapsuł, w których są uwięzieni ludzie…!",
+      "kr_sha256": "b65d7826eeb8a70d1e55e73d646a2858f428c495146b03816d0da58c3ef92fba",
+      "en_sha256": "e84251cb13f43a56af19fd9a45f51f02a29d3b6df2312f19c77bd3914b1b26ab"
+    },
+    "dataList[id=30].content": {
+      "pl": "Nie kończąc zdania, Yi Sang patrzy przed siebie.",
+      "kr_sha256": "80d43841bc76692877c2f18a452a7677b050979075946b82b14b6149adc0ba1f",
+      "en_sha256": "4ebb9cd382d8f0e186f15b7e4d4a81616d19067734a79ae8bd298ac1c2bacece"
+    },
+    "dataList[id=31].content": {
+      "pl": "<Ten człowiek…>",
+      "kr_sha256": "e77c49c4cdb7db9991332b86f610037e1e9ba365a8567bfad5ab7b5e7e31f7b1",
+      "en_sha256": "cf5911c8b0b3339282536d8daec36116ead4376cf353df0acec22ec0488d82e2"
+    },
+    "dataList[id=32].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Czyż nie poznałeś mnie już dawno?",
+      "kr_sha256": "08a53ef0bee6d3a9def3a4d4ece553c88fc73255e8bf2d87dd2f23f1b0f8cb72",
+      "en_sha256": "fac684fba31702ffc1e91ef545a04485cdb03d90a1a8f2d304951f6d621ba76b"
+    },
+    "dataList[id=34].content": {
+      "pl": "Powiedz cokolwiek.",
+      "kr_sha256": "121b63f6701f91efba81247c86969221a4a64dbe8c11aff5013048c3b1d2432f",
+      "en_sha256": "30fc3b5e7fbcd40e8c6a6f5e504da5f90564b0f7fe269b714eeb745aa59b0fb0"
+    },
+    "dataList[id=35].content": {
+      "pl": "Że miło cię widzieć, że niemiło, pytanie, jak ci się wiedzie…",
+      "kr_sha256": "919d9c4752724524cc6a8174b73c6bfbf01123a2335fee61bec26cc29b6982eb",
+      "en_sha256": "44d9487d40c5e1ee259d23775bfe5ee67b0a801cbed66c8cea8578038e329c0c"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wszystko to nieznośnie niezręczne. Nie ma więc lepszej odpowiedzi niż milczenie.",
+      "kr_sha256": "3f0d6dbc33afc1d9958b9fe0fd5d488e5b62b89c3d45763e8ed7fb5ac70b4b14",
+      "en_sha256": "232bf177e22d429298ad2cc832d055f5123a8c6279af4b6a9f67adec90bbc218"
+    },
+    "dataList[id=37].content": {
+      "pl": "Tak jak ty w tamtych czasach trzymałeś się blisko milczenia… prawda?",
+      "kr_sha256": "4519af8e1f94601a6090cee77be8c8154fe00347cfb5eee228914d3cde66bfed",
+      "en_sha256": "8c3dd35f2844f7799638d5a437059ddfa7cc5b641fb82cbbaaeb8e9aca084e6c"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jeśli patrząc na to wszystko, potrafisz mówić tak spokojnie…",
+      "kr_sha256": "d2693095bfe89dc5f7beef9ad6e8aed9b2f61e5dcbb6f791c2cd6fb1c67b36eb",
+      "en_sha256": "ae63116c31443125f521a4aebae8c3a55abe7a7f6db918f7c2edbadc72ddb34d"
+    },
+    "dataList[id=39].content": {
+      "pl": "…to musiałeś przyglądać się temu od dawna.",
+      "kr_sha256": "72394b74acfafb2ed134c7c826f420c0a56c4a1a499cf2557abd2cf270553dd7",
+      "en_sha256": "cac3e54ae596ecfd50db28dc686960f3e7354a6dda6c60d8993038b4584ea880"
+    },
+    "dataList[id=3].content": {
+      "pl": "T-to przecież nie może tak być… Czemu Peccatula…",
+      "kr_sha256": "006292fd813a68ff5338ba95e839dac3ad9c4026086b1b96772dbb3189530b4e",
+      "en_sha256": "3f19024e9769eb6c6be5d0c7c3dd96e066f6f8526e4c331f4e2284944c40902d"
+    },
+    "dataList[id=40].content": {
+      "pl": "Aseah.",
+      "kr_sha256": "40e0e0a490b22e6d07d85d1221bdd80841e2513d7f751ab37e798c70086de01f",
+      "en_sha256": "8e6f239a2e2af18ab6d7e7bee6af985bc4dd66160a134780792361eda8950335"
+    },
+    "dataList[id=41].content": {
+      "pl": "Cóż… nie wynikło to wyłącznie z mojej decyzji.",
+      "kr_sha256": "57e4bab32d07fc5877236f97d44278fd145da38da0c666d35e55bce56db1f6e8",
+      "en_sha256": "8fd21a25daf64aa23c4dfd2ff89e1a770171deed56eda3ca7c7346a6d8599471"
+    },
+    "dataList[id=42].content": {
+      "pl": "Przecież wiesz. Nigdy nie byłem człowiekiem aż takich ambicji.",
+      "kr_sha256": "f866bcb884fbdac3cc03e7cce14173b4dcc04e5d3b62c3c80b02f9f51dfcf9ad",
+      "en_sha256": "24fa14c1a44bd7cc77ded1f4a14181bdce8bd91acb30c9f0b925a718cfbf469e"
+    },
+    "dataList[id=43].content": {
+      "pl": "Hej, nie pokazuj tak twarzy…!",
+      "kr_sha256": "b71985cfd7f6fd88f4256a156a61a28a2c45583a82ede06df00113bcba0fb8de",
+      "en_sha256": "ae90c457e680d94cc341dba4adabb9f0c76dfaadcfae3afcebe08a158378bee6"
+    },
+    "dataList[id=44].content": {
+      "pl": "Skoro wszystko już wyszło na jaw, po co tak gorączkowo się chować? To żałosne.",
+      "kr_sha256": "f586a2ce2ed151e419c7c4f6b858736cf9d6357298d31a0278d4f203607d8d81",
+      "en_sha256": "1a624ae4891efef2e23fa49ae1b5b9ec6aa31617059013bec56c70a2ea4619a1"
+    },
+    "dataList[id=45].content": {
+      "pl": "Mamy cię już serdecznie dość. Tym razem na pewno złożymy im pełny raport…",
+      "kr_sha256": "2d20412c25e7ce1578e19b990ff58d37ef380421e726a7cb284d495df66f81b4",
+      "en_sha256": "67e53948f4deff51c22bdd3823f1348f8907da83803d017284dbdebc339a8624"
+    },
+    "dataList[id=46].content": {
+      "pl": "Im, powiadasz. Ciekawe. Docentom? Czy może Maestro?",
+      "kr_sha256": "e8cc645a70c5f686990e25762f6203d6ed2bc1f1316225b786fe994f14388e48",
+      "en_sha256": "310413ad4e0eb380438a5828794c2b6444be368734f9fc5b10fde2d19bbc8ace"
+    },
+    "dataList[id=47].content": {
+      "pl": "Co ty mówisz, Ryōshū? Przecież te nazwy…",
+      "kr_sha256": "4f5f9a377e688c3be54da4f390753cd762281abd0fa3dde7841ccf21888461cc",
+      "en_sha256": "ca4c2938d374160ed67db7179605ad48dd7a3976d79216263a2ffedd5d20c236"
+    },
+    "dataList[id=48].content": {
+      "pl": "Mówiłam. Coś z nimi jest nie tak.",
+      "kr_sha256": "8c299144376ee83a441c8c70d1e5bfe77d98265b1e24a1d0fb87c042559c9a62",
+      "en_sha256": "477a56fa7f555945c5fbe4fc7ba30a97f3f3ee8dcad82936f4373c6b0876934d"
+    },
+    "dataList[id=49].content": {
+      "pl": "Przypomniało mi się, jak Ryōshū nabrała podejrzeń na widok Fikserów Öufi w rezydencji.",
+      "kr_sha256": "c4f84404fc0df1ac7f003e247637c76fc085ae8251357f110662028299444ff9",
+      "en_sha256": "cdc5457c0380812ac4204c4cab2fd02bba703b68e392437653d232686a3c7c38"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Panno Faust.",
+      "kr_sha256": "8c2200c5d3bf51ddd35eb4c54d18aeabe3865c05e21a70586f4cf05882e2e175",
+      "en_sha256": "c76f20228a2d9308d0c9399a14e9b99d481c34be5dc18cc0870439ac391ff2b0"
+    },
+    "dataList[id=50].content": {
+      "pl": "Czyli…",
+      "kr_sha256": "b466596d2fadc61b6a5cbda74d1c6e555f7f7b3b964c30308b634db322d9e638",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=51].content": {
+      "pl": "To nie Öufi.",
+      "kr_sha256": "13cab250e34316912005d6d78e2ed435f142b06c2a27859dc0f8e5e7a1cb6543",
+      "en_sha256": "ab77ab7f29138d8afa1ce1cdf0036e382fa89163ae2233dbead5b42af0874cb0"
+    },
+    "dataList[id=52].content": {
+      "pl": "Tanie podróbki.",
+      "kr_sha256": "914db970df7301aa08fd8d40d49aeb84f65f2f9f0709f44245123438d37290ea",
+      "en_sha256": "391cbd45a66fd86f75bd418eda822b6c962bdbd44d2730ff6f43970133adfe4f"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ehę?!",
+      "kr_sha256": "139cf2ce88009d6f467e53d73f54e87681aa24ff7739193f67a88ff0169b8462",
+      "en_sha256": "4cb72dd5dceb5f854ff9b93dd544f08a2593b65a68b5e57855a29c141c1d628a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Słucham.",
+      "kr_sha256": "015aa6cd22fd99e491fb4f85a78e1793a0d9ab8a4c2878c6788073cf35e43818",
+      "en_sha256": "c4fb5c702a1ed97d995688d9eef48fe9800eaa4b195c824ed6e2b48baa822953"
+    },
+    "dataList[id=6].content": {
+      "pl": "Pani, najzdolniejsza z nas, przenikająca wszystko na wskroś… zapewne wie to doskonale.",
+      "kr_sha256": "5053fc04b482675f89ddf1d67121c30beef32fa4383691aa4d45279fb34a6de6",
+      "en_sha256": "cd908b107329034b3cf3f1be6a39707df1c4ed192602ac2d46e3689531ca4b28"
+    },
+    "dataList[id=7].content": {
+      "pl": "Lecz wiele jest rzeczy, które, choć się je zna, nie godzi się wypowiadać, toteż pani nie mówiła o nich pierwsza.",
+      "kr_sha256": "3981e080ca6112a9f7a846b3cf5fe7625bcd0d2101d438b330e6c98f260c422b",
+      "en_sha256": "47d82daa5e458ab2840654eca0d93e168c92dc2982dca6d908a36b9fc8415105"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pozwolę więc sobie zacząć.",
+      "kr_sha256": "afe700d1c4a628a23b62423cf1b1b21e0e8d9efc67a7010b49df064dbae08f64",
+      "en_sha256": "e9db60ee2895340f37e6ac3834fead88577ea5fde7e34787e7a0283d56f8b1cf"
+    },
+    "dataList[id=9].content": {
+      "pl": "Albowiem ten widok wcale nie jest mi obcy.",
+      "kr_sha256": "352c0e90c7698ab3ab76182809ba01fa532cf4fba8805330cec3ce2c5ae4ede5",
+      "en_sha256": "2c46a5c70ced00dbef2d88db4b344fc5e52bd28f50ad8cf4195cba8095772988"
+    }
+  }
+}

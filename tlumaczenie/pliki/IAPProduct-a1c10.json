@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=516].desc": {
-      "pl": "Pakiet z okazji premiery „Ekstrakcja Celowana 10. Nocy Walpurgii” — zawiera następujące składniki:\n\n· Moduł Skoku — Splot Nici E.G.O [HE] x 1",
+      "pl": "Pakiet z okazji premiery „Ekstrakcja Celowana 10. Nocy Walpurgii” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [HE] x 1",
       "kr_sha256": "8c49c1b352b6026b731ac3fb23297d4b6db1d8ee16342424403f1c3041385eca",
       "en_sha256": "0ea00ec1db95aa96bf64d5e4ab04c29ed103410edff2dc5cf0f252cd4ba56ef7",
       "origin": "ai"
@@ -238,6 +238,42 @@
       "pl": "Pakiet Rozwoju Tożsamości",
       "kr_sha256": "a12f2207cc0978a578736e81d66b050cc256d1e04795eda5acc6d51d9fc8532a",
       "en_sha256": "4a27cf83a2b6223e793f1972ec16f13fd524a857c13daa7ab963abac23add60f",
+      "origin": "ai"
+    },
+    "dataList[id=519].desc": {
+      "pl": "Pakiet z okazji premiery „Nowa Ekstrakcja Celowana: Tożsamość i E.G.O — Wiosenne szlify BokGak” — zawiera następujące składniki:\n\n· Bilet Dekaekstrakcji x 4",
+      "kr_sha256": "d90b772e9bce193e5a54109576d37cdca57d8da031aec1d520974117e3d3d569",
+      "en_sha256": "5b1fa268a0bf6970abb6ca47225e813eddf0cb03325b4438799c5b6979a9fe3e",
+      "origin": "ai"
+    },
+    "dataList[id=519].name": {
+      "pl": "Pakiet Ekstrakcji Celowanej",
+      "kr_sha256": "e8447b16ea8bd9c3524a77310aef7d92be52236b14a000d7452285d6fee9dede",
+      "en_sha256": "8edc985ca2503215e4af8c865b1d95d1f4789dfffbdc4018808a1cef607d31b6",
+      "origin": "ai"
+    },
+    "dataList[id=520].desc": {
+      "pl": "Pakiet z okazji premiery „Nowa Ekstrakcja Celowana: Tożsamość i E.G.O — Wiosenne szlify BokGak” — zawiera następujące składniki:\n\n· Moduł Skoku — Synchronizacja Tożsamości x 1\n· Bilet Treningu Tożsamości IV x 90\n· Bilet Treningu Tożsamości III x 40",
+      "kr_sha256": "c9a8eed326221c9554ecf780f2da275cd7a8e55a2a70140ce12e0a78d1d80394",
+      "en_sha256": "ddb6c9a1ebbe0e832a4e6c381776cb90dc954ed24ceafc91d2cff7620a5d1701",
+      "origin": "ai"
+    },
+    "dataList[id=520].name": {
+      "pl": "Pakiet Rozwoju Tożsamości",
+      "kr_sha256": "a12f2207cc0978a578736e81d66b050cc256d1e04795eda5acc6d51d9fc8532a",
+      "en_sha256": "4a27cf83a2b6223e793f1972ec16f13fd524a857c13daa7ab963abac23add60f",
+      "origin": "ai"
+    },
+    "dataList[id=521].desc": {
+      "pl": "Pakiet z okazji premiery „Nowa Ekstrakcja Celowana: Tożsamość i E.G.O — Wiosenne szlify BokGak” — zawiera następujące składniki:\n\n· Moduł Skoku — Interpretacja E.G.O [WAW] x 1",
+      "kr_sha256": "9254ac82d03184e386c600091fa08b0135109f651b1b537817adb62f4a44650c",
+      "en_sha256": "c79a4436fa22e87c41a9a912a12f88a0972abeba5a96020f3ae238637307617f",
+      "origin": "ai"
+    },
+    "dataList[id=521].name": {
+      "pl": "Pakiet Rozwoju E.G.O",
+      "kr_sha256": "ff1ccd346010490ffe8a52e2728716b4f285cf92682e57acd83e3b55b6f86fd2",
+      "en_sha256": "23524eeaca8d04a4df2f010929f9de34e6089df00e82fd8136de1313e0e49576",
       "origin": "ai"
     },
     "dataList[id=607].desc": {

@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=17].name": {
-      "pl": "Biuro Trzonowca",
+      "pl": "Biuro Trzonowiec",
       "kr_sha256": "b19ac264bb14704fc198bca2d050e57f47bdb0a9e874a49ba2489f70930a7145",
       "en_sha256": "ce1b77c8deca421b64466666d8a478e846af8a6ab1af640b720f66628741de02",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=19].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=22].name": {
-      "pl": "Krwiożercy z La Manchy",
+      "pl": "Krwiopijcy z La Manchy",
       "kr_sha256": "a9c77b04ae4790e2615b44b726de00eed329b75c3d40e863da7929fac17e2068",
       "en_sha256": "7974f5dde3c95c5ab61c9effef0d79e11c47c7a6a1b65ee9334939f89cbd988d",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=25].name": {
-      "pl": "Biuro Kropki",
+      "pl": "Biuro Kropka",
       "kr_sha256": "5050ca5ee8c12ed176ec53af225a67bb9d19191622b48deedb910818c7190b41",
       "en_sha256": "5df659a8f28cd95ab36cb8a90390b9425db8099fe79b372d132a1b272c2a15eb",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=28].name": {
-      "pl": "Wergiliusz",
+      "pl": "Vergilius",
       "kr_sha256": "c17124f4fb2ab4276f551a7e1bf05b8cc4c900b7ae180a011d42f66344f5aea9",
       "en_sha256": "e449e72b3014d1b6ab496b37e0d75809028066486a9cf88c7b7a4636a88e568c",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=38].name": {
-      "pl": "System Nagłośnienia Pociągu WARP W Corp.",
+      "pl": "System Nagłośnienia Pociągu Warp W Corp.",
       "kr_sha256": "6abd13550fe75f7d5fd26e44ec12da12f0f8279dc8b77591b069de81635eaa03",
       "en_sha256": "6c229db1cc68e68a453d5f6b6268bb58034442b31332953aab786ebee5a3c719",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=49].name": {
-      "pl": "Kim w Słomkowym Kapeluszu i Aeng-du",
+      "pl": "Kim w Bambusowym Kapeluszu i Aeng-du",
       "kr_sha256": "0d5d9d27505afa57a3521764f0b1daac25131d8b9dc99c770eab395c03623607",
       "en_sha256": "f14c2daa0c7fd74a0185828ece7c046082c8978a03ba1959c55ef19ecbfcd55e",
       "origin": "ai"
@@ -322,6 +322,12 @@
       "pl": "Nadzorca",
       "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
       "en_sha256": "23845d7ca03935699f7123636c13b518aef2017ec4af1ee3876050394c92255b",
+      "origin": "ai"
+    },
+    "dataList[id=61].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
+      "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
+      "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca",
       "origin": "ai"
     },
     "dataList[id=6].name": {

@@ -1,130 +1,109 @@
 {
   "entries": {
     "dataList[id=971051].desc": {
-      "pl": "Noc pogłębia się.\\n\\nJadeitowe światło prześwituje przez okno pod dławiącym bezksiężycowym nocnym niebem.\\n\\nGdy rozmawiałem z Grzesznikiem, coś nagle zatarło światło.\\n\\nStojąc na czujność, ktoś wbiegł do pokoju i wymachnął ostrzowym narzędziem.\\n\\nNa szczęście Grzesznik, dobywszy broni, zablokował atak intruza.\\n\\nChyba uznali, że misja poniosła fiasko.\\n\\nPrzeciwnik patrzył na nas w ciszy przez chwilę, po czym zaczął umykać w ciemności.",
+      "pl": "Głęboka noc.\n\nPod zasklepionym niebem, na które nie wschodzi nawet księżyc, przez okno wpada nefrytowe światło.\n\nGdy rozmawiałem z Grzesznikiem, coś nagle przesłoniło światło.\n\nNim zdążyliśmy się przygotować, z ostrym zgrzytem stali ktoś wpadł do pokoju i ciął ostrzem.\n\nNa szczęście Grzesznik dobył broni i odparł atak nieproszonego gościa.\n\nCzyżby uznał, że coś poszło nie tak?\n\nPrzeciwnik w milczeniu popatrzył na nas, po czym rzucił się do ucieczki w mrok.",
       "kr_sha256": "10bc0b3965fbafedb4931923d280f30baf4a63e2d1e29f4ff24c007e8803a727",
-      "en_sha256": "07fabea8e960ff4d86e9bf29d0c71551d261b3c630b85e704d305d3027f909ea",
-      "origin": "ai"
+      "en_sha256": "07fabea8e960ff4d86e9bf29d0c71551d261b3c630b85e704d305d3027f909ea"
     },
     "dataList[id=971051].options[#0].message": {
-      "pl": "Gonimy uciekającego intruza.",
+      "pl": "Złapać uciekiniera.",
       "kr_sha256": "2dd3993e224a40134b9a0928e63fdce31f3a1aa33f7881795a7c3827e8488ae4",
-      "en_sha256": "824b1ce2f2f7a0366ab37a1fd44e86198ff4e41c11d4d84536060ab06cb3b191",
-      "origin": "ai"
+      "en_sha256": "824b1ce2f2f7a0366ab37a1fd44e86198ff4e41c11d4d84536060ab06cb3b191"
     },
     "dataList[id=971051].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "c9a30ba8bb42f75c3265ef5738c09b467e50e5feb7f7970589b35efc3e0fbd76",
-      "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221",
-      "origin": "ai"
+      "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221"
     },
     "dataList[id=971051].options[#1].message": {
-      "pl": "Patrzymy tylko, jak intruz ucieka.",
+      "pl": "Tylko patrzeć, jak ucieka.",
       "kr_sha256": "130a6252eb0289b3305a9738a0e473010f42a233a500ba620414ef34ca4f8ad2",
-      "en_sha256": "299d652d4119e73c217e28741e0f59299b4adaec37ee6e61ea8532507e9af7d4",
-      "origin": "ai"
+      "en_sha256": "299d652d4119e73c217e28741e0f59299b4adaec37ee6e61ea8532507e9af7d4"
     },
     "dataList[id=971052].desc": {
-      "pl": "Spostrzegamy zauszników Middle stojących w oddali, dyskutujących o czymś.\\n\\nPrawdopodobnie szukają celu, który zapisano w ich Księdze Zemsty.\\n\\nGdy się zbliżamy, zatrzymują nas na miejscu i pokazują nam zdjęcie.\\n\\n„Widzieliście kiedyś takiego gościa?”",
+      "pl": "W oddali zebrali się członkowie Środkowego Palca i o czymś rozmawiają.\n\nWygląda na to, że szukają kogoś wpisanego do Księgi zemsty.\n\nGdy podchodzimy bliżej, zatrzymują nas i pokazują zdjęcie.\n\n“Widzieliście takiego gościa?”",
       "kr_sha256": "725121c40ffa46d04214d21b7f92b6b7421b43718b8fe910563a917795541d15",
-      "en_sha256": "39ae884622d3d7b8fc9d26123b1545213a1406392f4c6922064099cef71ff132",
-      "origin": "ai"
+      "en_sha256": "39ae884622d3d7b8fc9d26123b1545213a1406392f4c6922064099cef71ff132"
     },
     "dataList[id=971052].options[#0].message": {
-      "pl": "Mówimy „Chyba go widzieliśmy”.",
+      "pl": "Powiedzieć, że chyba go widziałem.",
       "kr_sha256": "8488b8277114d1685abbd903dc7343f71a51284a236df75cb8266c4f52418ba0",
-      "en_sha256": "5f162f87589849fa3e971edd12da4607ad40b8e602a172dadd691d3c5a6a9d33",
-      "origin": "ai"
+      "en_sha256": "5f162f87589849fa3e971edd12da4607ad40b8e602a172dadd691d3c5a6a9d33"
     },
     "dataList[id=971052].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty, Dumy i Żądzy — podarunek E.G.O Obuchowych.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Uderzenie)",
       "kr_sha256": "82ceba44be963f23f137a789c6ba131375c024c08ca134dad7f1cd8cf06751f0",
-      "en_sha256": "361f8ebd8e8fc335d1ea1c1131e93f4f0f333d2c4b3c4b27e1274bcacf388413",
-      "origin": "ai"
+      "en_sha256": "361f8ebd8e8fc335d1ea1c1131e93f4f0f333d2c4b3c4b27e1274bcacf388413"
     },
     "dataList[id=971052].options[#1].message": {
-      "pl": "Mówimy „Nie, nigdy go nie widzieliśmy”.",
+      "pl": "Powiedzieć, że nie znam tej twarzy.",
       "kr_sha256": "e60640d799432ff293aad48055c7575b5c7637d7442f795c0b4300a63928ec63",
-      "en_sha256": "aafb8941dceaa8db6a410bb55386e7007488f7dc44e33a16f60ca5a13934ef9e",
-      "origin": "ai"
+      "en_sha256": "aafb8941dceaa8db6a410bb55386e7007488f7dc44e33a16f60ca5a13934ef9e"
     },
     "dataList[id=971052].options[#1].result[#0]": {
-      "pl": "Patrzyliśmy na nich pustymi, niewinnymi oczami, aż postanowili wypuścić nas bez kłopotów.",
+      "pl": "Stanęliśmy z niewinną miną, jakbyśmy nic nie wiedzieli, i Środkowy Palec bez oporu nas puścił.",
       "kr_sha256": "ca6de5c66563e9dbc8b5735849beba6be733d2a555b3b138454b47000df69113",
-      "en_sha256": "da5bd0f87a017d90df3bf877742db51df085ad3dcc929367fd7096eb8ae05a5f",
-      "origin": "ai"
+      "en_sha256": "da5bd0f87a017d90df3bf877742db51df085ad3dcc929367fd7096eb8ae05a5f"
     },
     "dataList[id=971053].desc": {
-      "pl": "Zastajemy ciemne wnętrze.\\n\\nLudzie w ciemnych ubiorach stoją w grupie. Wszyscy noszą słomkowe kapelusze.\\n\\nZdaje się, że ta grupa oczekuje wrogów; zajętym tempem przygotowują coś.\\n\\n„Przechwyciliśmy wiedzę, że ktoś dzisiejszej nocy pójdzie za naszym panem.”\\n\\n„Zespół rezerwowy, zostańcie tu i czekajcie na następny rozkaz.”\\n\\n„Zespół operacyjny, udajcie się do punktów infiltracji wroga i przygotujcie ich przybycie.”\\n\\n„Wszyscy znacie swoje misje. Trzymajcie się ich.”",
+      "pl": "Ciemne wnętrze.\n\nZebrali się tu ludzie w czarnych strojach i bambusowych kapeluszach.\n\nPrzygotowują się starannie, jakby spodziewali się czyjegoś wtargnięcia.\n\n“Mamy informację, że ktoś czyha dziś na naszego pana.”\n\n“Oddział rezerwowy czeka tutaj na dalsze rozkazy.”\n\n“Oddział operacyjny rusza na trasę wtargnięcia wroga i wszystko przygotowuje.”\n\n“Każdy działa zgodnie z przydziałem.”",
       "kr_sha256": "7bf48e0dc1e42a949b89aab09d70123550868ac798268ff75cd720120cc34b1f",
-      "en_sha256": "3ecab32acdf3fc89340abd7dd7029498ec0c64dbfd2afbad11cc11de4ed55208",
-      "origin": "ai"
+      "en_sha256": "3ecab32acdf3fc89340abd7dd7029498ec0c64dbfd2afbad11cc11de4ed55208"
     },
     "dataList[id=971053].options[#0].message": {
-      "pl": "Czekamy na rozkazy.",
+      "pl": "Czekać na rozkazy.",
       "kr_sha256": "d30e83b29cbc3b5a60e6cc4798a25568f41e49017236d131381adbeb588ec258",
-      "en_sha256": "47c2fd1fd7a20592a70f7e7b49f1e1434dee8dc80ae2ea835b03323eb8d70078",
-      "origin": "ai"
+      "en_sha256": "47c2fd1fd7a20592a70f7e7b49f1e1434dee8dc80ae2ea835b03323eb8d70078"
     },
     "dataList[id=971053].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "c9a30ba8bb42f75c3265ef5738c09b467e50e5feb7f7970589b35efc3e0fbd76",
-      "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221",
-      "origin": "ai"
+      "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221"
     },
     "dataList[id=971053].options[#1].message": {
-      "pl": "Podążamy za zespołem operacyjnym.",
+      "pl": "Pójść za oddziałem operacyjnym.",
       "kr_sha256": "788a9e0ef7ed160b5a5363270f3a199ea47d3c47265960601ee9e314d7ee2b62",
-      "en_sha256": "1f8674fa8ec612dc45c04f6c4155adfefc3fb0027a1ff0ad83a8fe6045be478e",
-      "origin": "ai"
+      "en_sha256": "1f8674fa8ec612dc45c04f6c4155adfefc3fb0027a1ff0ad83a8fe6045be478e"
     },
     "dataList[id=971053].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "c9a30ba8bb42f75c3265ef5738c09b467e50e5feb7f7970589b35efc3e0fbd76",
-      "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221",
-      "origin": "ai"
+      "en_sha256": "00bdf249dbca5df4d844850cb966163886bdb4c81914ec4b7c8d9aa7e9206221"
     },
     "dataList[id=971054].desc": {
-      "pl": "To ta godzina nocy, w której niemożliwe staje się zgadnięcie czasu.\\n\\nWysiedliśmy z autobusu na rekonesans, gdy czuję nagły, złowieszczy wstrząs.\\n\\nOdwracam wzrok ku źródłu wstrząsu, tylko by zobaczyć masową falę Sweeperów pędzącą ku nam, migając czerwonymi światłami.\\n\\nZmiotą wszystko na czysto, gdzie przejdą.\\n\\nIm dłużej się wahamy, tym bliżej są.",
+      "pl": "Ciemna noc, w której nie sposób określić godziny.\n\nWysiedliśmy z autobusu na zwiad i po krótkim marszu poczułem podejrzane drżenie.\n\nGdy spojrzałem w stronę jego źródła, zobaczyłem Zamiataczy, którzy migając czerwonymi światłami, nadciągali z oddali niczym fala.\n\nTam, którędy przejdą, wszystko zostanie wyczyszczone do cna.\n\nGdy się wahamy, Zamiatacze są coraz bliżej.",
       "kr_sha256": "4abb286712ae84ccd1c8c87812bac4f4ad9bd3b5104ee69c45b6c10ec761a1c8",
-      "en_sha256": "7b75d79f186c11a67ab425842ed462227a1b4e9d8dc5ccbf4a4958d869fcee52",
-      "origin": "ai"
+      "en_sha256": "7b75d79f186c11a67ab425842ed462227a1b4e9d8dc5ccbf4a4958d869fcee52"
     },
     "dataList[id=971054].options[#0].message": {
-      "pl": "Znajdujemy pobliskie schronienie",
+      "pl": "Schować się w pobliskiej kryjówce",
       "kr_sha256": "903ed107b4d5fb2f05c7f0a09aaa1fca62cf5ddbc0e1b6cfacae7394fdd7df51",
-      "en_sha256": "56b7c2b2416b9ec4473257400a969de85eb4af56a30b5f3c7fa8af4d00c19aa7",
-      "origin": "ai"
+      "en_sha256": "56b7c2b2416b9ec4473257400a969de85eb4af56a30b5f3c7fa8af4d00c19aa7"
     },
     "dataList[id=971054].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "8193bcb8258f770a925a2b18f35852476ed050e4ac0151f21c923a48efc52a58",
-      "en_sha256": "6dff7f5968bc4b21b335e6c8ff28cedfef8d2d87d32e247ad47621b8bd4b2540",
-      "origin": "ai"
+      "en_sha256": "6dff7f5968bc4b21b335e6c8ff28cedfef8d2d87d32e247ad47621b8bd4b2540"
     },
     "dataList[id=971054].options[#1].message": {
-      "pl": "Biegniemy do autobusu",
+      "pl": "Biec co sił z powrotem do autobusu.",
       "kr_sha256": "2889543b5e0400da565b4ae64f8e8d636853d2331abc02e7632bc8de4de515a9",
-      "en_sha256": "e7970c995a1db76978c17a614c068347083ec930a48a68098aa6f6c8d74fcdb2",
-      "origin": "ai"
+      "en_sha256": "e7970c995a1db76978c17a614c068347083ec930a48a68098aa6f6c8d74fcdb2"
     },
     "dataList[id=971054].options[#1].messageDesc": {
-      "pl": "Szansa 50%, że rozpocznie się Spotkanie bojowe. Zwycięstwo daje podarunek E.G.O bez atrybutu",
+      "pl": "50% szansy na walkę. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "91d203683646a0ca98b6031e388bd3b670633538a9405e93e0bbc7f0720b09cd",
-      "en_sha256": "2f3a646dfb06c2e6d5e34568c02f7f379335dc4f0d49f5c5dc9f96700eb967bf",
-      "origin": "ai"
+      "en_sha256": "2f3a646dfb06c2e6d5e34568c02f7f379335dc4f0d49f5c5dc9f96700eb967bf"
     },
     "dataList[id=971054].options[#1].result[#0]": {
-      "pl": "Jedynie sprintem z powrotem do Mephistophelesa zdołaliśmy wejść wszyscy do środka.\\n\\nNieustępliwa fala Sweeperów mija nas chwilę po zamknięciu za nami drzwi.",
+      "pl": "Pędząc co sił do Mephistophelesa, ledwo zdążyliśmy wpuścić do środka wszystkich Grzeszników.\n\nTuż po zamknięciu drzwi za oknem przetoczyła się ogromna fala Zamiataczy.",
       "kr_sha256": "6807af1aab0b575c19dd32a2f912e378d80fa1d3d4bc93360764e21192f20c7b",
-      "en_sha256": "824f7f064f927351280a715eb022d40805ba61fcb2dae88a68122b10320db666",
-      "origin": "ai"
+      "en_sha256": "824f7f064f927351280a715eb022d40805ba61fcb2dae88a68122b10320db666"
     },
     "dataList[id=971054].options[#1].result[#1]": {
-      "pl": "Sprintem wracamy do Mephistophelesa, lecz zdaje się, że byliśmy sekundę za późno.\\n\\nNie mamy nawet czasu się odwrócić, nim plaga nas przytłoczyła.",
+      "pl": "Pobiegliśmy co sił do autobusu. Zabrakło jednak jednego kroku.\n\nNim zdążyliśmy się obejrzeć, nadciągająca masa pochłonęła wszystko, co było w zasięgu wzroku.",
       "kr_sha256": "9cf8a8b9d281b7e165a5d0511c0606c3bf0db8a2d47bbb22a0ec0a2361b98857",
-      "en_sha256": "9001b2d1b5738cf2615da898e9fd09d0d6347dd0541d5516f5150417e4559067",
-      "origin": "ai"
+      "en_sha256": "9001b2d1b5738cf2615da898e9fd09d0d6347dd0541d5516f5150417e4559067"
     }
   }
 }

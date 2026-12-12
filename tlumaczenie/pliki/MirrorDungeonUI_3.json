@@ -13,7 +13,7 @@
       "origin": "ai"
     },
     "dataList[id=choose_starting_ego_gift].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "6d54c6204c0d3cc895b3793e0adbfb4ef47f04a93c42441881b42c14775801e2",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
@@ -49,13 +49,13 @@
       "origin": "ai"
     },
     "dataList[id=ego_gift_combine_ui_main_text].content": {
-      "pl": "Zsyntezować wybrane Dary E.G.O?",
+      "pl": "Zsyntezować wybrane E.G.O Gift?",
       "kr_sha256": "2112d3dcf06c2bf5fc33898828fb178d41957f8302c94fcba7c36c2bf37b9d18",
       "en_sha256": "504440166917edc910fe1c55617a29994b5ff2004d656df52a0f4d0a90e99b96",
       "origin": "ai"
     },
     "dataList[id=ego_gift_combine_ui_title].content": {
-      "pl": "Synteza Darów E.G.O",
+      "pl": "Synteza E.G.O Gift",
       "kr_sha256": "11de89ed546981fc48cb16ca5381e0c97e896159fed114eca35420b4eee82a45",
       "en_sha256": "0069593b04ea4b1ca70edbed331cb73f33b0a9f78c679a8d0dbc6056d00b09e0",
       "origin": "ai"
@@ -67,25 +67,25 @@
       "origin": "ai"
     },
     "dataList[id=ego_gift_sell_ui_title].content": {
-      "pl": "Sprzedaż Daru E.G.O",
+      "pl": "Sprzedaż E.G.O Gift",
       "kr_sha256": "b538d5972a4ec13a8f87837e60053407c4ef1b36aafc07ebabd43b1d90b76159",
       "en_sha256": "98a2625121ccec4430d5782972a33ae15da12195c7447698988ab7168d4f28e3",
       "origin": "ai"
     },
     "dataList[id=ego_gift_upgrade_confirm_format].content": {
-      "pl": "Wydać <color=#F8C200>{0}</color> Kosztu, aby ulepszyć Dar E.G.O?",
+      "pl": "Wydać <color=#F8C200>{0}</color> Kosztu, aby ulepszyć E.G.O Gift?",
       "kr_sha256": "23b27ded1ca20e477ef3b14a922ad6b8b51155ef7c173da60341d680e3952afe",
       "en_sha256": "85d2a7d041dfd2adf4a0702c45df5274eefd13d714adb27bb772bf990333fc3e",
       "origin": "ai"
     },
     "dataList[id=ego_gift_upgrade_not_enough_cost_format].content": {
-      "pl": "Brakuje <color=#990000>{0}</color> Kosztu do ulepszenia Daru E.G.O.",
+      "pl": "Brakuje <color=#990000>{0}</color> Kosztu do ulepszenia E.G.O Gift.",
       "kr_sha256": "46ce2f915f7e68e672666005b7019d3655e426517963bd35bccbf9d6e0d3cbfc",
       "en_sha256": "c4c849bf813caa75c752a878a3603aeb12fba7f22c87be077d6975ecb67dc8df",
       "origin": "ai"
     },
     "dataList[id=ego_gift_upgrade_ui_title].content": {
-      "pl": "Ulepszanie Daru E.G.O",
+      "pl": "Ulepszanie E.G.O Gift",
       "kr_sha256": "2e1b8eb6345ee519e7dabc07c439c9dcc2a65f484876bb17399df2893982012d",
       "en_sha256": "f05ce35e0dea68ff8188d98b6d090ca84f61249ce53c6cdc825fc84ee2ed9f6c",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=guided_sell_ego_gift].content": {
-      "pl": "Wybierz Dar E.G.O na sprzedaż.",
+      "pl": "Wybierz E.G.O Gift na sprzedaż.",
       "kr_sha256": "7d86cec430b734d96944046ef2d1148358d33fa9ae622c02d48cd4a57945e63e",
       "en_sha256": "57050a3426be8150d0628248c832a9ebc4ab7f6ccab4d4f44a68b2a0fe4892f0",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_acquire_ego_gift_desc].content": {
-      "pl": "Zdobywany Dar E.G.O",
+      "pl": "Zdobywany E.G.O Gift",
       "kr_sha256": "1e1c8b8cf091391a4f89de5daa2d585bfd18777e65e25ef740907a54a74c5426",
       "en_sha256": "06a50019da5e68652540382c28345d4671c4c9a98891ad773ab3bd8b20fecc39",
       "origin": "ai"
@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_give_up_getting_ego_gift_with_enemy_buff].content": {
-      "pl": "Jeśli pominiesz wybór Daru E.G.O, zostanie wylosowana próba piętra.",
+      "pl": "Jeśli pominiesz wybór E.G.O Gift, zostanie wylosowana próba piętra.",
       "kr_sha256": "4073058c1516a7128a9908426dfa5ca025a12afc864a219551550eaa3f8955fa",
       "en_sha256": "1a91f2ea768f915ab63b1b0ad3c0202e2370a2a53b940bfbed422a0ef8ff0836",
       "origin": "ai"
@@ -253,19 +253,19 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_select_chip_effect_desc_not_selected].content": {
-      "pl": "Zużyj posiadany Gwiezdny Blask, aby aktywować specjalne efekty w tej wyprawie do Lustrzanego Lochu.",
+      "pl": "Zużyj posiadany Gwiezdny Blask, aby aktywować specjalne efekty w tej wyprawie do Lochu Lustra.",
       "kr_sha256": "3c3c43ddca828bfe1e89cbf2d6316a3a766cbdde57ab19d183708e573c59b1d7",
       "en_sha256": "7d7bd11d08e9ec3664b9de1b539d5080b11d77cb5b643c1e37166cffff78dccd",
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_select_chip_effect_desc_selected].content": {
-      "pl": "Zużyj {0} Gwiezdnego Blasku, aby aktywować wybrany efekt w tej wyprawie do Lustrzanego Lochu.\nDopóki nie wyłączysz efektu lub nie wyczerpiesz Gwiezdnego Blasku, pozostanie on automatycznie zaznaczony przy kolejnych wejściach.",
+      "pl": "Zużyj {0} Gwiezdnego Blasku, aby aktywować wybrany efekt w tej wyprawie do Lochu Lustra.\nDopóki nie wyłączysz efektu lub nie wyczerpiesz Gwiezdnego Blasku, pozostanie on automatycznie zaznaczony przy kolejnych wejściach.",
       "kr_sha256": "d947b4a43559e5cfc824ad4d9b823587a7cca78af1d54b52d177da5e3b2779cf",
       "en_sha256": "10673494b41483f865367b95f6c283937179b25899e49d62706231facfb979d2",
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_selected_ego_gift].content": {
-      "pl": "Wybrany Dar E.G.O",
+      "pl": "Wybrany E.G.O Gift",
       "kr_sha256": "9d5fb820e88dcb9e5646939ef4321af5126be413341d85be583c93b0f4dd0ff0",
       "en_sha256": "11159c1963c62b7d89d8a2aa5245742d5ff53f81c83fa6dda5c78a0e9a6ff0a8",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=mirror_dungeon_unable_to_modify_activation_of_start_buff_during_running].content": {
-      "pl": "Nie można zmieniać aktywacji wzmocnień początkowych podczas trwającej wyprawy do Lustrzanego Lochu.",
+      "pl": "Nie można zmieniać aktywacji wzmocnień początkowych podczas trwającej wyprawy do Lochu Lustra.",
       "kr_sha256": "691ee912e6299864ff6444ccb04141da41678b9ca772f136123ad45fa58c41c3",
       "en_sha256": "050c9b5127aa5b9a1f790e4f7c91d93cb42a8c6a119a5974ed8ee73ce19cff5f",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_unable_to_change_activation_buffs_when_running_dungeon].content": {
-      "pl": "Nie można zmieniać aktywacji wzmocnień początkowych podczas trwającej wyprawy do Lustrzanego Lochu.",
+      "pl": "Nie można zmieniać aktywacji wzmocnień początkowych podczas trwającej wyprawy do Lochu Lustra.",
       "kr_sha256": "691ee912e6299864ff6444ccb04141da41678b9ca772f136123ad45fa58c41c3",
       "en_sha256": "050c9b5127aa5b9a1f790e4f7c91d93cb42a8c6a119a5974ed8ee73ce19cff5f",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=number_of_acquired_ego_gift].content": {
-      "pl": "Zdobyte Dary E.G.O",
+      "pl": "Zdobyte E.G.O Gift",
       "kr_sha256": "7eb928a9c7985c9331d7e5f6d9fdf21301b683114742becc1bf8a30c14df8eb5",
       "en_sha256": "391d0e75786c9a001a63792641b1fa243cc4df4fcd09882a8243293e36a4f4c5",
       "origin": "ai"
@@ -373,49 +373,49 @@
       "origin": "ai"
     },
     "dataList[id=side_content_already_owned_tier_ego_gift].content": {
-      "pl": "W tym Przystanku Odpoczynku nie można już uzyskać Daru E.G.O tej rangi poprzez Syntezę.",
+      "pl": "W tym Przystanku Odpoczynku nie można już uzyskać E.G.O Gift tej rangi poprzez Syntezę.",
       "kr_sha256": "95952ca67379fb203d4eefcfe8297ac764c86700eec2cf62b1282e8ccaa98ce9",
       "en_sha256": "dbf3cc9d1429b104b81adaed1c7f0e8baedd9877e5adaa1276e09fffa929b1a6",
       "origin": "ai"
     },
     "dataList[id=side_content_ego_gift_is_maximum_upgraded].content": {
-      "pl": "Ten Dar E.G.O jest już maksymalnie ulepszony.",
+      "pl": "Ten E.G.O Gift jest już maksymalnie ulepszony.",
       "kr_sha256": "64bfd9d3cbc3687ba4d69b1d6982f4718302ef09c5cfb5260e5e5c5421129633",
       "en_sha256": "7414822a76659faad704675227862a86613d2d6d71b374b4f9eba9167d275826",
       "origin": "ai"
     },
     "dataList[id=side_content_ego_gift_is_not_for_sale].content": {
-      "pl": "Tego Daru E.G.O nie można sprzedać.",
+      "pl": "Tego E.G.O Gift nie można sprzedać.",
       "kr_sha256": "0d2d6c0fb7e34183bdc58fe3f5127dd6374d7df114e34cd8aa9eb73bc589c6e3",
       "en_sha256": "965862d38d7975e84ebf4912693ced6fab9dd4d701f9aa542c55111bf3ef8d32",
       "origin": "ai"
     },
     "dataList[id=side_content_ego_gift_is_not_upgradeable].content": {
-      "pl": "Tego Daru E.G.O nie można ulepszyć.",
+      "pl": "Tego E.G.O Gift nie można ulepszyć.",
       "kr_sha256": "2cf80d0e7857450d8144517c7fd1eabade8ec1f1c233d8b26bdd8bc30296852f",
       "en_sha256": "f95d4bcef90cbf69aad2812c25c7b2f079ba4f9b87ba4e0159b2cb7f7398eba0",
       "origin": "ai"
     },
     "dataList[id=side_content_ego_gift_is_unable_combine].content": {
-      "pl": "Tego Daru E.G.O nie można użyć do Syntezy.",
+      "pl": "Tego E.G.O Gift nie można użyć do Syntezy.",
       "kr_sha256": "bfcdb3fc2f6cbbc4f3f67e5728e7fa89f51a21500b9532e85221e8fe9df99980",
       "en_sha256": "55d51e0e567d3b66e4f259aead8ce5e09ac37628f47db19b86d0a8e35c150f02",
       "origin": "ai"
     },
     "dataList[id=side_content_need_lower_tier_ego_gift].content": {
-      "pl": "Można wybrać wyłącznie Dary E.G.O rangi 3 lub niższej.",
+      "pl": "Można wybrać wyłącznie E.G.O Gift rangi 3 lub niższej.",
       "kr_sha256": "f5d5c00dc8dc47e2eaf5462fa09d89cd4633df0bf88be2fd4c0678b507cd05d8",
       "en_sha256": "27b21d5e35165ae158d801791eded4e9fcb6fbc20058af13867e5fa71e42f3b5",
       "origin": "ai"
     },
     "dataList[id=side_content_need_more_ego_gift].content": {
-      "pl": "Wymagane są co najmniej 2 Dary E.G.O.",
+      "pl": "Wymagane są co najmniej 2 E.G.O Gift.",
       "kr_sha256": "915b7510f45e9e2dea5099441273eaeea1cf90a4416ed965bb40dc6a2fdbd935",
       "en_sha256": "44c987d40a50fbae3518373d70af94925a84567466f4ec95b7f48a1ed9c7e435",
       "origin": "ai"
     },
     "dataList[id=side_content_not_have_any_ego_gift].content": {
-      "pl": "Brak posiadanych Darów E.G.O.",
+      "pl": "Brak posiadanych E.G.O Gift.",
       "kr_sha256": "17e1c59a64a58e4a8d990d06a4b8389d2cb3a55fc667a3dc8cdb2f69716258a9",
       "en_sha256": "e8c5464682291a2f9ef5821174c6210f285abf6c1cd4b909919f4a52ee49c115",
       "origin": "ai"

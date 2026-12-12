@@ -1,0 +1,84 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Aż do samego celu gwar ani na chwilę nie ucichł.",
+      "kr_sha256": "ff655951e5ccc2823e5cd1ba3ab09f244c96a8bc20d6f229f01dd81a3768a6b5",
+      "en_sha256": "cf16786d00540f9694934384b09ebda09008346008368680841e6ec43a3bc499"
+    },
+    "dataList[id=10].content": {
+      "pl": "Uważam, że ta zwyczajna, pospolita, jak jej tam… a, era człowieka dobiega końca. Teraz nastaje era najlepszych umysłów. Choć niewielu jeszcze zrozumiało to sercem.",
+      "kr_sha256": "bac2cf83ea1f81745498a258c3a5fea24c2864c6cbc6f38deecc08b152b0d54d",
+      "en_sha256": "a80df550130a93f434c8cc2da1036ba0c7310d375eb403b2d430c0f2350689f6"
+    },
+    "dataList[id=11].content": {
+      "pl": "<Jaka znowu era człowieka?>",
+      "kr_sha256": "96487d48dd6e7a3e330e2698e67c8a50552e60101b875a12ad33a2bdfc66197d",
+      "en_sha256": "39d4d370c1c7e59bf70ed5734d362c0ce1b379caade01b3a1bff2f2d6ddf7f4a"
+    },
+    "dataList[id=12].content": {
+      "pl": "Dlatego nawet pan nie wie, jak się ucieszyłem, że państwo do nas dołączyli.",
+      "kr_sha256": "bb81ca3adae256698669a25216c0691679c97f48261515da49ff591407d860fa",
+      "en_sha256": "24f49c541859d35d4a2fcab57cfd9d812e4cb55ff1aa8d10b5b0a1143750a612"
+    },
+    "dataList[id=13].content": {
+      "pl": "<…Strasznie jednostronna ta rozmowa… Gorzej niż z Vergiliusem.>",
+      "kr_sha256": "23f120566fba86f617dbe3c5ffdad249262ecb9b4a8650a65801afea3349ffdf",
+      "en_sha256": "80928aab6d7f393a2ad90e4e8c540e610bb893ed418c9a8d35f419051d30a40e"
+    },
+    "dataList[id=14].content": {
+      "pl": "Skoro w ogóle nie doszła do skutku, to czy to jeszcze rozmowa?",
+      "kr_sha256": "d25833d373aaf29b1e75e660172013d7ca95761ca38e3ca4d70adb6bfaa6ae57",
+      "en_sha256": "909e196e0dbb7c178b565bc6bb8ada0a9344fc284e136dceb538149a0499b828"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ćśś. Ktoś tu jest.",
+      "kr_sha256": "74843f40dcc6797aa4f70911c9975da2fdce7377d2502fb47b64d640bd6c111d",
+      "en_sha256": "03585e38a2cc63b8f91b32279e324b953c924280c64129d90562fa16f979f04c"
+    },
+    "dataList[id=16].content": {
+      "pl": "Wydaje mi się, że wystarczy, żebyś ty zamknął usta.",
+      "kr_sha256": "4be0cdf874672b2012d485ea48367575e26237980c914bc4896d12cebc0773e8",
+      "en_sha256": "5e35571efa4a3d618144e0cfb76d547a23bb3ce0f76e644e453630c78f21321a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Sztuka powinna rozkwitać z wdziękiem, w ciszy…",
+      "kr_sha256": "60b77f70fa71dcd9331cd2f197c0c96c42504a25241d82c9119d4c830f90271f",
+      "en_sha256": "fd455441abec838144679548895d91a8477c744afa09bd7cad5dee5572b26674"
+    },
+    "dataList[id=2].content": {
+      "pl": "W każdym zespole zawsze panoszą się jacyś nieznośni typowie.",
+      "kr_sha256": "da313d9c6cb16f285de152c886251ddabc75d02ec411d7d1b2c0d7e87d2609e8",
+      "en_sha256": "a71844825bf0a519d1a5fe2635e62f3534b531bfc866630f729fb601d30d73b7"
+    },
+    "dataList[id=3].content": {
+      "pl": "Zgadzam się. Nie wiadomo, czy przyszli wykonać zlecenie, czy się zabawić… Byle co, a już tracą czujność…",
+      "kr_sha256": "7cbf3d9e9f33c426fe446aa3201f4b4223c4712731fb8f8f15ea5c01595bdb10",
+      "en_sha256": "2c8978171ea2107f3736352bb8fdc7d57a97f6d5d368f7a903e899d70d79bddc"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ale przynajmniej Anomalii tu nie będzie. Zawsze to jakieś szczęście w nieszczęściu.",
+      "kr_sha256": "d1e2122457fc804881f29315c6025a466aaac466b21353c8a1a5bfb93ca81304",
+      "en_sha256": "713401941fd0229ff4816f43e5e05d888d55d2b70481870d85430cbcf9164f13"
+    },
+    "dataList[id=6].content": {
+      "pl": "<Czemu ten człowiek ciągle do mnie mówi?>",
+      "kr_sha256": "f5671705ed584fd97717a99e624542d921f946cede3c030c3d5343700ec44d02",
+      "en_sha256": "853bb5c6ececcf195ebc79b2cf1f95220ce5619c3f81c79235fb15c5040bd385"
+    },
+    "dataList[id=7].content": {
+      "pl": "Prawdę mówiąc, kiedy pierwszy raz zobaczyłem te całe Anomalie, przeżywałem szok za szokiem.",
+      "kr_sha256": "bf59639abf5557f77c17bceed54b6566b6f9e368857cd6f1617b51cc8fcca107",
+      "en_sha256": "9573b54b2c433fbc08854d9a6474972522152c5660ee22899bdcee9ea7adaa9c"
+    },
+    "dataList[id=8].content": {
+      "pl": "Takie to było… hybrydowe, że tak powiem. Nowe źródło energii z ludzkiej podświadomości! Sam w życiu bym na to nie wpadł.",
+      "kr_sha256": "c2a00a55b34e4ba393e63ef67653bc23d48d40c7f197fb861989faaa6c10d238",
+      "en_sha256": "cce0ce6a499175d58b09145a6bab5e4eb75ba6ba8954269d45f5cea371698e9f"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "d6449773decc67d86a5c064ce73732000e9b082cf2795b52d2c325198824ec09"
+    }
+  }
+}

@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[key=Q-1002].description": {
-      "pl": "Wróciliśmy z Rozmyślaniami Ofiary do Strefy Gastronomicznej. Sous Chef, po powąchaniu Pwie, nagle rzuciła się na nas. Najpierw opanujmy Sous Chef.",
+      "pl": "Wróciliśmy z Rozmyślaniami Ofiary do Strefy gastronomicznej. Sous Chef, po powąchaniu Pwie, nagle rzuciła się na nas. Najpierw opanujmy Sous Chef.",
       "kr_sha256": "b7cd3fbc3146373a1a51580efaff0a4a223fc82c2656ccc93d2e9077ddee4f0a",
       "en_sha256": "dd897c2a562aa6eff010c1dd07f57456c4f627b7ea42129546f892e1d6d60dce",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[key=Q-1008].description": {
-      "pl": "Znaleźliśmy larwę, która jeszcze oddycha. Wróćmy do Strefy Gastronomicznej i przekażmy ją Sous Chef.",
+      "pl": "Znaleźliśmy larwę, która jeszcze oddycha. Wróćmy do Strefy gastronomicznej i przekażmy ją Sous Chef.",
       "kr_sha256": "7283210418cecc75780bb7b6afee40b8015b47eb7a7e9dda9d9554c622dde0eb",
       "en_sha256": "8661e6782a016dac9b0efe1f3b201501ba3fc2a2d5938e93d626e2d84d6e3808",
       "origin": "ai"

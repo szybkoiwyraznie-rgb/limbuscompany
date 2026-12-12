@@ -1,0 +1,419 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ty to jesteś dziwadło, złotko~",
+      "kr_sha256": "966884459437e10f24fae24d9287834fd6b8961e53a1e66d23c5322c90e7b408",
+      "en_sha256": "7dccebb1161e98ea4c7c241e81875a364a72381382f506e1877423277405889c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ale to chyba przez to bardzo niebezpieczna praca? Jest tyle innych Stowarzyszeń, czemu…",
+      "kr_sha256": "603ce50f62a9a0e287e8860ade700d122a6aca77297b644a3efbbb5e08275709",
+      "en_sha256": "9e0c872f33e2d96e43fddc746496dec85bea9cad8ec92cae7b83eb95897c8007"
+    },
+    "dataList[id=11].content": {
+      "pl": "Hmm~ Bo dobrze płacą?",
+      "kr_sha256": "b0dfdf68065495f1e54c9d313dc45652b44211c6dac49cb157f21416954cda8e",
+      "en_sha256": "955ac3a6cfff04cbdeedd7622e4497e69892f4f16fa9e1c8ade2a67bb94aa0bb"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Rodion nie kłamała, mówiąc, że zwykle zarabia się dobrze.",
+      "kr_sha256": "068e4803308ddf31a3009e830b9c86e9b019aa2fea40c5b42509608d6299ece2",
+      "en_sha256": "a2ffcb21647886516febf6c285e7074e85c36c9ef27ad2198a47613e44a000b1"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie dodała jednak, że do Stowarzyszenia Devyat' trafiają zwykle Fikserzy z kiepskimi długami, którzy wybierają je niemal pod przymusem.",
+      "kr_sha256": "55afd5c16125ad102629038b4c36afbd9427072bc7497b70c4afef3eca083378",
+      "en_sha256": "b7564eaf898e4e1f30ddde409758808b05c8c757c16272042a91ce67b82094a0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nie miała ochoty rozpowiadać o swojej burzliwej przeszłości.",
+      "kr_sha256": "b647b6a3c37dfc8ac8fd6eeeaaa3eb0e050c3099c9206cb95335529d63634961",
+      "en_sha256": "98e7d05f775328f1f00dc65a87747ec3a2f45a701a07118aee458403eaa90da8"
+    },
+    "dataList[id=15].content": {
+      "pl": "…O, chyba wiatr trochę cichnie?",
+      "kr_sha256": "8fe848bbaa760a3b469216242e7a299eddf51ef3d9a7aea57532373199f1a2cf",
+      "en_sha256": "f88acd9f9430164dd6b45aba11f82ca96b683ad4313e5bf5c2951ddf4be03c40"
+    },
+    "dataList[id=16].content": {
+      "pl": "Wszyscy! Odpocznijmy tu jeszcze chwilę. Chyba lepiej przy okazji coś zjeść, nie?",
+      "kr_sha256": "3b824f3cd526fd4c672bf4e3c6c0d45ba65bbf0df4767a8104fb29a4a78b93fe",
+      "en_sha256": "09c39583bdebbd7faed330ffd40a27dca261857079410c3dfefd1a02e17e2987"
+    },
+    "dataList[id=17].content": {
+      "pl": "Gdy Rodion zawołała tak do towarzyszy, wszyscy krótko westchnęli i sięgnęli do toreb kurierskich.",
+      "kr_sha256": "98f837aca8b1102be84aba9e67a19643327869ab056856cfa04a3fd8446940fd",
+      "en_sha256": "088e6c9b88250baf854701d2f6e64923a7bece64316dc0734b7a30ef0eb25b3e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Oo…! To jest ten słynny Delivery Carrier?",
+      "kr_sha256": "45559b4c209cf0985835d03724d43fe2cf7deacbf6664ac28318df7aede27a3a",
+      "en_sha256": "90c84145845315b52bac8696b8e8d5361a2304b6f62565506b93f9d584ecf1ab"
+    },
+    "dataList[id=19].content": {
+      "pl": "No, chyba tak to nazywają… Ale to po prostu torba kurierska. Wygodnie się w nią pakuje to i owo… hop!",
+      "kr_sha256": "6196c12739ff0ea75c5281d2e09603d568dd4bc7c07207322a56f67d12b223c3",
+      "en_sha256": "c368edacd3eb1001df93a9362dc506b91847d8bad6c9aa1f8532ed449a97f1be"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie sądziłam, że przyjdziesz za nami w takie miejsce, gdzie jest zimno i tylko zamieć hula.",
+      "kr_sha256": "f63045cd267291e6c0651d00bcf5dac9c5f9bf5606df65a6b9629ba7c1c34a98",
+      "en_sha256": "b56deac73add1c2bb35914c0bb93dd6f000a0a427f7f9b7b19e328064a9c41ad"
+    },
+    "dataList[id=20].content": {
+      "pl": "[Wykryto odblokowanie poza współrzędnymi dostawy.]",
+      "kr_sha256": "d2fd72d0a2983c8683fc30c04585c43322b34c74c9e5177f6ba48f73c15b6ca9",
+      "en_sha256": "38ea5311d18a17285e6387a4b0edb833c24b94244869a56c9c3a468320bd98fe"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ej, cicho bądź.",
+      "kr_sha256": "e557034d88b07ed1ab8cdb2e85b85dff37f9c7616a26c9c721d97ce496ec6f74",
+      "en_sha256": "281989a33bba997f1829f0c76b10e9b3d20b2611d19437d0ea6424119025ca6a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Torba… Ach! Czyli działa w niej sztuczna inteligencja?",
+      "kr_sha256": "08a8cd1941793536ead9cff8d3ff6567431fb84afec5f07a2167a434347a1d1d",
+      "en_sha256": "1c6dcaf95a0a33d339c5733f0451f76f657fa9c35e5d3e2619f05cb256e6ec76"
+    },
+    "dataList[id=23].content": {
+      "pl": "W Mieście sztuczna inteligencja o samoświadomości na poziomie człowieka jest zakazana od bardzo dawna, ale…",
+      "kr_sha256": "a58c4688f1536ef999d66b032af2704f71bbe13a8626e4f3b63ba6a7e6a7b2d5",
+      "en_sha256": "2aab25719ef07324ec90def528e62fdd11c1dd4edd3d3153b03c7cc775e16105"
+    },
+    "dataList[id=24].content": {
+      "pl": "innymi słowy, SI-asystenci poniżej tego poziomu są w powszechnym użyciu.",
+      "kr_sha256": "2baf4d1925c48f073567ab9b1a39fdb812623b21d84d2028b830cfd5fc75d060",
+      "en_sha256": "2f14bc7af091df60541cafc83c0e5fe8c4787423806a99f3c8411117c140d201"
+    },
+    "dataList[id=25].content": {
+      "pl": "Torba, w którą Rodion postukuje palcami, to właśnie taka pomoc w pracy.",
+      "kr_sha256": "1eb5dac2b324dd63f40d51ba7ebb9bb56135e9e37aa7e3c277c289ac1936826d",
+      "en_sha256": "f1421eab0ef6ac88c510e7f0e36c37e25ce8491b759f23a50baed5e3e6295b06"
+    },
+    "dataList[id=26].content": {
+      "pl": "Mhm~ Ta tu ma na imię Południca. O tym mało kto wie, co?",
+      "kr_sha256": "31c341fa35be23a34a5d989798a2c30beb65be9aa72df8fcac7691da0c996cb6",
+      "en_sha256": "fc154f6f30ddc497547c8b3b29862e3202abd1313cee21c4a4bbd21c2d91c2b6"
+    },
+    "dataList[id=27].content": {
+      "pl": "Och! Tak, tak! Połu… dnica. Słyszało się plotki, że są Fikserzy z Devyat', którzy ciągle gadają z torbami… To o to chodziło.",
+      "kr_sha256": "dfa30e033e1ada6084bc2576fc42c78aa0065245dba53eca366034cbddcfb1a9",
+      "en_sha256": "5a42b84c48eb3b511bd4594ba897cb11f132396bef87a7c2da1f2f54ac1b02a8"
+    },
+    "dataList[id=28].content": {
+      "pl": "My oczywiście myśleliśmy, że od łażenia po takich bezdrożach po prostu się państwu zdrowo w głowach poprzestawiało!",
+      "kr_sha256": "7cde81c6b2c8a5b8a0b66f16d7155285342ac98af2f1f5c106e7cfc0f25a01f8",
+      "en_sha256": "15f5661d62342e8d2225b2ad560cf6fa42d727c9f2a4f23775432ffff43ba78d"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Nie wiedziałam, że mamy aż taką złą sławę.",
+      "kr_sha256": "a7794a6d2e63efbcbb5561df03fc7f4abffe902299c85c1f925d174276e82776",
+      "en_sha256": "bc66e0b45b5df03b86913b1d67eb3568013e896444a9d74ce3615d6bc728a29c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Proszę to uznać za… etos zawodowy czy coś takiego.",
+      "kr_sha256": "68635019924bc68d9fbdee734504b6c138287b6c0e63d9b9df5a283041b53320",
+      "en_sha256": "e65e90be63562f3b7ed583e1f3b6f50a0233d6f3a860219329b7a267f8bcf445"
+    },
+    "dataList[id=30].content": {
+      "pl": "Rodion westchnęła ciężko, aż para buchnęła jej z ust, i wyciągnęła coś z torby.",
+      "kr_sha256": "88bc9c620a9ef067ab2d20711ded42e4dc8be52fc176f3e892d49a8d33c49845",
+      "en_sha256": "bb80ded78d676cdb28e289fdde0b7453114c769407b647cfb2d1a05541cbadb8"
+    },
+    "dataList[id=31].content": {
+      "pl": "Przy wyjmowaniu wydawało się mniejsze od ziarnka fasoli, ale im bardziej dłoń wysuwała się z torby, tym bardziej rosło…",
+      "kr_sha256": "e8f9d341541dadc27bb8a7e4a8b8c911beec9f71e4b73075befea0e5216c6c15",
+      "en_sha256": "ea1c75ff44be1a2b55e82883fc7035cf21e697e56b021242e282d9d9b7b334ad"
+    },
+    "dataList[id=32].content": {
+      "pl": "…aż zamieniło się w baton energetyczny wielkości dłoni.",
+      "kr_sha256": "2130fdaa5c474414e3d81b49d6be905f62f04a5e0ed7e7cf4686fe708521e5f0",
+      "en_sha256": "3ff50b3538844f34560b92014c82d099aed4b935ad43227be36534e95ddfbcf9"
+    },
+    "dataList[id=33].content": {
+      "pl": "Wiedziałam, że to nie jest zwykła torba!",
+      "kr_sha256": "3f62ad2ebe03cd315923d1071d6cd6e9bdbebc14b68d4583d3cd39e1693c22ea",
+      "en_sha256": "da3f5cf0259758f4ab2a830f85c5aaa6c5abbed04eb8f6eab6778a2aec1acb7b"
+    },
+    "dataList[id=34].content": {
+      "pl": "Jakby nie było, jesteśmy Stowarzyszeniem~ Mieści się tu nawet rzecz pięć razy większa od samej torby, ot tak!",
+      "kr_sha256": "7af3d195c8c44cd30f3f3ac744e9ee566e595cd94f74ac55c2e2632c9ef46128",
+      "en_sha256": "f6c2422a249912bcdd5470585af3e461d53b0d9df4692cae8a97f9f52101d983"
+    },
+    "dataList[id=35].content": {
+      "pl": "Do tego nawet przedmiot ważący kilkaset kilo, jak już się go zapakuje, w ogóle nic nie waży.",
+      "kr_sha256": "7a122c09e3888d6e3464ac909fd4cde5c1f7af053d418c66ee9f7c6b8b35df5e",
+      "en_sha256": "76a55777878e1b52a9f02cc2c40557d9d5e4bedf5281e03441b2367902061d53"
+    },
+    "dataList[id=36].content": {
+      "pl": "Rozmiar zmienia się skokowo, tak że aż zakrzywia się przestrzeń… masy włożonego obiektu się nie odczuwa… Hm… Rozumiem!",
+      "kr_sha256": "41bd1b988a1806dde58642814187802028e1c52d80cddbe1a24730d56b49f4ca",
+      "en_sha256": "854e0ea2b9cdbfe26a642f9adf8155b7bb15858b7df195f35d2bf4bf10911652"
+    },
+    "dataList[id=37].content": {
+      "pl": "Uch, ale trudne słowa… Ktoś, kto pisał kiedyś artykuł specjalny o Południowym Dieci, pisał chyba z większym uczuciem.",
+      "kr_sha256": "d5fe6ed1d7f6e9131d5238085943a20320bb5cd7f126b36ff268fc40da9a8055",
+      "en_sha256": "396c73d3c8210cf70e0cf4e8fb1f5288835236279114002fd0fd7381f712e5b3"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ach, ja studiowałam na północy nauki ścisłe i techniczne. Przez to redaktor naczelny ciągle się złości, żebym pisała prościej… ha, ha.",
+      "kr_sha256": "e3b4dc9a104d454b0c78c395b127126703857ffa779706b96818756dbd44559f",
+      "en_sha256": "47d3de721338cc6aa8390c2168649f63ad349b76d50c78c4a5950616d4aa6c87"
+    },
+    "dataList[id=39].content": {
+      "pl": "…C-chcesz może batona?",
+      "kr_sha256": "cfe3891d5b078cbe2a2e1aed4fc721a1763db79ca06f30a362a0a1bb6cf1d81a",
+      "en_sha256": "df00d9716f792d705e04e0f51c2bff04d3c49737a46091e1e535c69bb76bcdba"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dziennikarka, pociągając nosem i ściskając mocno notes, odpowiedziała drżącym głosem.",
+      "kr_sha256": "ef2f5520e3bba0ad9cb652452dbfdf1738d2a72d5b6b517212c42149e2092cd5",
+      "en_sha256": "0568d0a15ec02e4795bbeb3c00160f66f1683ab16f7b697a2dd3e9cd4deb2a28"
+    },
+    "dataList[id=40].content": {
+      "pl": "[Uwaga. Przechowywanie przedmiotów innych niż dopuszczone przesyłki nie jest zalecane.]",
+      "kr_sha256": "624b5ae20b7f8577b5a6d8a9fcea66e797a8fc2eebb3c6fd72e7c5609caf4660",
+      "en_sha256": "8b2397d15ffcf4c3502919ea1642cc9b5badd82eabbd8a75072dd960e2a9b496"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ee… zdaje się, że Południca mówi, że tak nie wolno?",
+      "kr_sha256": "66280d1c25c64ebc79106d6d1056172c374317834f2c1bba741ed14726af6b78",
+      "en_sha256": "2aaaad7344a478ec5b27de3a71816d9f3bd4882a4ad2aca4e7f8dc443d0bfee3"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ach, nie przejmuj się. Stowarzyszenie po cichu… przymyka na to oko, kiedy idzie się przez takie bezdroża.",
+      "kr_sha256": "b0e820d254837af9f40a4a14522ce77d7df8a451c308395087b30b3baae50aec",
+      "en_sha256": "a232371ae3e67530d148c36bc5b2b65fac3acf02c80cc044dcc22f4d4c6e954b"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tak czy inaczej… dla nas najważniejsze jest dostarczyć przesyłkę na czas.",
+      "kr_sha256": "7e260fad1f840918dc0228c6a9ceda2cdb8fd08c350afe4575a302e9c53efec7",
+      "en_sha256": "de4599ce097b0aec7ea1935a6e20bc9bba0f44ae24984b6eb24218ad8bc0e7c4"
+    },
+    "dataList[id=44].content": {
+      "pl": "Dziennikarka od razu zauważyła, że spojrzenie i głos Rodion na chwilę posmutniały.",
+      "kr_sha256": "cab450303633515b3a8bc3746d3789b45d08200a9fe4872721a878d7d53385bc",
+      "en_sha256": "7f70529a747f18eb880497b430fe00b9d0b545c2c27d2670016ea35247b6979d"
+    },
+    "dataList[id=45].content": {
+      "pl": "A jeśli dostawa się spóźni… to co się dzieje?",
+      "kr_sha256": "1c1d12358780e3a3e3393296f4e5515b08a7d70321a091b1423ed3b0d3ae8e78",
+      "en_sha256": "1d5acae078617598f66c7ae0b623bc8a9b886739a5df1d75ea0155673cf2572e"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ale ty umiesz sypać sól na rany… No…",
+      "kr_sha256": "c441bb872a0e6c2528c5c0cb57a74d29bcf520d717a2779d198d991fd6edf437",
+      "en_sha256": "bcdeace5e03b27d1a03b86e24112438c5945c8e884f41ce235e6a4558817e288"
+    },
+    "dataList[id=47].content": {
+      "pl": "W tej chwili z ciemności wdarł się odgłos czegoś, co rzucało się na nich pędem.",
+      "kr_sha256": "573f2abbcd7b38c310c641009207a8e18c2ae58d087863b1fcb60ba5f9325729",
+      "en_sha256": "50e5afc85d9b607043558ad22d9ad2115b737b370c30982fbe7cf4f7d2fce641"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ee…",
+      "kr_sha256": "0a792aae7b608fc310db78c1b147ff38873ca6297dfdaaee40dadfadc346ab09",
+      "en_sha256": "9ef6c2a099c875181eb05fdb32262606bedd1a8257329c6bf5290c0206e91b9f"
+    },
+    "dataList[id=49].content": {
+      "pl": "[Wykryto wrogie siły. Południca uruchamia tryb dostawy wzmocnionej.]",
+      "kr_sha256": "c93b3ab5f103312f234e3910d4e5e6bc15bc88d686328d82fec7360a6982ed6d",
+      "en_sha256": "616774784eea973d0202153ca0251b174124fbab6eab0406668c4560d75cd53a"
+    },
+    "dataList[id=4].content": {
+      "pl": "To północ Miasta… i to Zaułki, w których przez większość czasu panuje siarczysty mróz i szaleją zamiecie.",
+      "kr_sha256": "807e1b83fb4358e43fcd733ae605d14ea97333a454a444f1c53bbb08bcc37562",
+      "en_sha256": "c9576389d9cfc83164aad8f29cfbf0c3a3a65e7c33521bfdbdc1d30598c54d56"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ech, o wilku mowa. Ledwo zamieć trochę zelżała, a już złodziejaszki się panoszą, co?",
+      "kr_sha256": "4da773477bbdb93d72117c42728c70b6bf81a14c1d6aac8a38c43c910318a824",
+      "en_sha256": "fc5984727b6004feb267d5f7d3046a127fc1258a54341c395af338f5b2f41de8"
+    },
+    "dataList[id=51].content": {
+      "pl": "Rodion wepchnęła sobie do ust resztę batona, przeżuwając go łapczywie, po czym z rozmachem zarzuciła na ramię torbę kurierską, na której dotąd siedziała jak na krześle.",
+      "kr_sha256": "8fdae96a9dae9a06ae5b23f704fa9df9f85f1877d4259c13057b1837b2432fcf",
+      "en_sha256": "8d5ae26022c621e09cc332ceeabd666318d6b80e6de58a0761a9f3c54286ee02"
+    },
+    "dataList[id=52].content": {
+      "pl": "Polu, uwolnij energię Rozerwania~",
+      "kr_sha256": "bf112bb5c766060d65e81ce0cdf632592a21fa4f3272271078b36454f60266c2",
+      "en_sha256": "9fb79762a9a7ff2437d9d2e1d4cf356a1d1ac2e7f69e7d9151a70bcddff61c67"
+    },
+    "dataList[id=53].content": {
+      "pl": "[Zatwierdzono. Proszę się upewnić, że przy wylocie nie ma zagrożeń.]",
+      "kr_sha256": "cac2e0904759ff56f8e87f782a2a8b00c16de1c808fe88133ec90bbec42b7b10",
+      "en_sha256": "da95e6a716536daa94b05187b6bd0c2060bfd53ddd0d16f833bc9a7be31605e5"
+    },
+    "dataList[id=54].content": {
+      "pl": "Są tu tylko rzeczy, które zagrażają mnie, jasne?",
+      "kr_sha256": "d0c1a8d89b29682d67fd0402d1085a64b3e77bcecd9882f2b31f2b6d5b6100e6",
+      "en_sha256": "3f1fc92e2dcda7eebfff48a7e5f7ef0526f73efd45223571dfdb8b81e4a4acd8"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ledwo skończyła mówić, z końca torby na jej ramieniu z chrzęstem wystrzeliło ogromne ostrze.",
+      "kr_sha256": "96ea99b1ba8741557840ffcedd125663e81a221083ffcbb57b0cdfca641b425f",
+      "en_sha256": "09bba1e18f2c063842a739321e23fce72413bdd643ad71efad59b23a1dd611bb"
+    },
+    "dataList[id=56].content": {
+      "pl": "Zanim dziennikarka zdążyła o cokolwiek jeszcze zapytać, Rodion zamachnęła się torbą na wroga, który pędził na nią z przodu.",
+      "kr_sha256": "07059a414d4216e8a170db3f4877bcbac366ec5365b9b911442072e0079f47c5",
+      "en_sha256": "fea57d6382c2d3e028d06cd50b6250858f9138d9580c421f55c89413c888ea15"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ooo…",
+      "kr_sha256": "65fbf6ffd13ace1853ddcfbb8ab10f63eb5e77a2b8f3e1087ef0aee5de302f26",
+      "en_sha256": "58a31a14773e6889c6560a2d8eb31908f9513f0278bc774d76bc2c2e9b0fc8c1"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Ty, lepiej się gdzieś schowaj. Nie boisz się?",
+      "kr_sha256": "cc783b03bf3e53f13dba8be28663b27398f24e5ee2045d69c623a80817cb9704",
+      "en_sha256": "68bc405cbe3ffabb14b18cdb3e2aa6added2e2a1b46825218edee440b372c5da"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nie! Specjalizuję się w bezdrożach, więc widziałam takie sceny mnóstwo razy.",
+      "kr_sha256": "8b7a1cf69d340573e07688036ab6156df8217013414cc37c45f14221437b541f",
+      "en_sha256": "508cf36c8a29a4af9ea585e5a9eecc4f977234b6b5a057be215b792cc981066c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Mroźne, lodowate miejsce, w którym nawet ostatniemu biedakowi nie przyszłoby do głowy, żeby się tu przespać.",
+      "kr_sha256": "43cd8a0113f922e9f2135e6f2028f9c791a2dffe2770a17c06532c7e0e827d0c",
+      "en_sha256": "bb8b45bafe852806c6a2434e1755aa9264c34cd82a3332cae0d0fad56b84fc9b"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ciężkie masz życie…",
+      "kr_sha256": "0e146b9f7761b973067be5ba075e4613b480cf5c349dda3701bc83d658e46ebf",
+      "en_sha256": "51e01fb19abda55f334d49a8c5a6242d9e114941cf7375e6c223359a98537316"
+    },
+    "dataList[id=61].content": {
+      "pl": "A poza tym! Wszyscy moi rozmówcy są silni, więc nigdy nie byłam w niebezpieczeństwie.",
+      "kr_sha256": "123fa3da3df311c3914a72737fc7db554514617af4046d994d030f921d6e1adb",
+      "en_sha256": "d01dd8fb35523fb4c896b1be9b57a20a5e64c64755f5468ccf2fae55b55134e6"
+    },
+    "dataList[id=62].content": {
+      "pl": "…Nie jest to do końca prawda, ale pewnie i to jedna z życiowych sztuczek, które dziennikarka wyrobiła w sobie, żeby wyciągać dobre informacje.",
+      "kr_sha256": "75ea459c1d5ab8b7f94e18a43920b1fb7b6c0c590bca5a540633fe5a2b64df45",
+      "en_sha256": "88f0f7b0df6ab096cafec5f6058c80ecce0f9358dc8bf776bf4410885eed5671"
+    },
+    "dataList[id=63].content": {
+      "pl": "Phi, popatrz no, jak ładnie mówi~",
+      "kr_sha256": "4abc3c969af0b24f3b82de6e1835193b5a113c16dd33fc0ffb370840efc7b0fe",
+      "en_sha256": "e0d7bca203f807b4b5134a75b133b6805b8d0e3f0cb7804738835a5b3647ad51"
+    },
+    "dataList[id=64].content": {
+      "pl": "Dobra! To powiem ci jeszcze trochę.",
+      "kr_sha256": "64d75d38590c53140e6bd734a1a26227191286e4e7ef499510e5b0a54b17b1cb",
+      "en_sha256": "6a7f20625d692c84f5b222e5d5aeec629c9a46a212753b29e0ccbaf1d642403c"
+    },
+    "dataList[id=65].content": {
+      "pl": "Rodion, wciąż wymachując wielką torbą ramię w ramię z towarzyszami, mówi dalej.",
+      "kr_sha256": "365c8f351169b10d8643d787b68b8673393a890849fcedc754bcbe7a46962f22",
+      "en_sha256": "9e224d8debbb84cd08b65b39cce936c4a266e3d00b512af49165eedbfc265149"
+    },
+    "dataList[id=66].content": {
+      "pl": "Ta gadająca torba! Za każdym razem! Kiedy mamy się spóźnić z dostawą!",
+      "kr_sha256": "56d56e7b259c2c366d803cba69c7ca2243e2320e56eeb009c85470bfc2558b97",
+      "en_sha256": "b01034c7e5c25c9c6987c6303c4e93278c9a38cf0e25bc6ead458240846c0839"
+    },
+    "dataList[id=67].content": {
+      "pl": "Kheek…",
+      "kr_sha256": "325bac6662c448650616036e29eac28ce9d8108d22ce54e6ff59d5deb52ae6d8",
+      "en_sha256": "1bef6979e217bbca8c8f40107f5b101cc638d59dd3d7826b26d7789aacdc6c84"
+    },
+    "dataList[id=68].content": {
+      "pl": "Mówi, że jak szybko nie dostarczymy! To robi się groźnie! I użycza nam siły!",
+      "kr_sha256": "5db3925ee45c339c2decd52cce70f4fc5eb2ab0bb16fe91ae33778be71ea07f1",
+      "en_sha256": "a42c772182c2140062e40d90b84b1c7fd685d0a1aaf43023fb0e0fe7b7392b43"
+    },
+    "dataList[id=69].content": {
+      "pl": "Dlatego… staram się dostarczać jak najszybciej!",
+      "kr_sha256": "1e9c8cba8c246243de998c8409021b209b5aa1dc28555bd70b4ce763071084ac",
+      "en_sha256": "f9558ffe589e23da9a9558918bf26adaf2a7c4d3a289c08198992f84bc786d2f"
+    },
+    "dataList[id=6].content": {
+      "pl": "Przez takie miejsce brnęli powoli tylko Rodion z towarzyszami… i jedna dziennikarka.",
+      "kr_sha256": "a47b28c585337d4aef40e008513c713f0d8131187a02fe7a4773290c7daf4cd9",
+      "en_sha256": "eb720b237bc5f56c838e34ebb934dabc3a864cf5176d83b581976b1075b8bff0"
+    },
+    "dataList[id=70].content": {
+      "pl": "Czyli tak to działa!",
+      "kr_sha256": "42d3448be4e578fb180a91d5d1d223552a4cfced4b2119a817a74eca875a96d1",
+      "en_sha256": "01ad111d87f24ca6e7d48412ffb9452280f988fb0eceaa1f75bebca757f8afc3"
+    },
+    "dataList[id=71].content": {
+      "pl": "Eee, a z jakiego dokładnie powodu…",
+      "kr_sha256": "1dad9a64ade3d25bc5d4b3024dedaa259ec99b0143ef2a0f437786b2d21f4173",
+      "en_sha256": "62505c36b0aa14f543c8227e534c24c9288bd737b6fe3840e70562e65ca653f8"
+    },
+    "dataList[id=72].content": {
+      "pl": "…Hm.",
+      "kr_sha256": "d924869f1ef0033396f1f32875dbcd61a34efc9b01587d3e947d58b810b1db3f",
+      "en_sha256": "ebf1d6617ea18e63ee7d98b88180b595d66d8cf95ec15cb6d5635b685195ce16"
+    },
+    "dataList[id=73].content": {
+      "pl": "Jak się spóźnisz, szef cię opieprzy, nie? Ha, ha.",
+      "kr_sha256": "6c7a5b9d3aea1134caa5386f3a366e9707b7040f6c4b97c40f1df9e013ef014b",
+      "en_sha256": "fee6b01f388b71daa87ecd64613a82c23b3be2c43ce3e0c49efd92c2aeff297e"
+    },
+    "dataList[id=74].content": {
+      "pl": "N-no tak…",
+      "kr_sha256": "2f655750f87aab2b67fd4b9d3b03a1deb018794871ba2a22bf0c73381fad129b",
+      "en_sha256": "cdd2082fe82ff5f597fb846c2dae35907a613a99d932c256e31dab87127a04ba"
+    },
+    "dataList[id=75].content": {
+      "pl": "Słowa Rodion mijały się z prawdą.",
+      "kr_sha256": "6c4986d15e717b05f193b81526d02b79be2d8f35615c5fcae21d822b23af7e82",
+      "en_sha256": "5533f2c7c0a8a687c29c7f95530706c308fdcbbfd90de3e012a3102c8cc3bc52"
+    },
+    "dataList[id=76].content": {
+      "pl": "Im więcej czasu się traci, tym silniejsza staje się energia, którą wypuszcza torba…",
+      "kr_sha256": "f7950e6c521d2a710c92c6bbc0bdec0b2fb468a9ba58035b754fac4812cc028a",
+      "en_sha256": "4ff03fa89a6a1041bcdbbff66d22a1d4521d6dbeb50454d74c4c38a155d8ad64"
+    },
+    "dataList[id=77].content": {
+      "pl": "…aż w końcu krzywdzi i samego nosiciela, a w miejscu, gdzie zginął, zostaje tylko torba. Ta odpowiedź brzmiała zupełnie inaczej.",
+      "kr_sha256": "7edb5cc296ed1f721a6f9ddf265e19a28fb01e8a404321c0b3c8b053cd245285",
+      "en_sha256": "37b5e1e85f02656cef6de3a2a3bc6eb9a2cc79272aef5e414d287a1adb382ea7"
+    },
+    "dataList[id=78].content": {
+      "pl": "Co, myślałaś, że to coś wielkiego? Przecież wszyscy pracują, bo nie chcą dostać opieprzu, nie?",
+      "kr_sha256": "9afb3631f6a9cbfd8fc6fbec94ce255b8bdbdb749ef243c4a341614c7d09233f",
+      "en_sha256": "f3aa88e2cabddf9194ac2740eaeb2bc6a29db8f7f7e1c94a63b4805e1bbde2d8"
+    },
+    "dataList[id=79].content": {
+      "pl": "Ale… nie chciała o tym opowiadać.",
+      "kr_sha256": "c66ab4490878710c836c677d0a45cf2ecf2da2778f8e20937564672e9b4310f0",
+      "en_sha256": "54fb6e821d8bd66d66e91cb0295e9ac5ef785059175185cb882a76f7efaf8794"
+    },
+    "dataList[id=7].content": {
+      "pl": "Hm… No, Stowarzyszenie Devyat' jest sławne, ale mało kto wie, jak właściwie pracuje, nie?",
+      "kr_sha256": "714970a36b1a33b4d3fb56dee35a4806660e411203865807477a4bc769203032",
+      "en_sha256": "affd48bd4ea74e4f7aedf4b750ca67150c685e3e2280892f7f1f9c7c6b7c28f7"
+    },
+    "dataList[id=80].content": {
+      "pl": "Na przykład o tym, którą z kolei użytkowniczką rozpoznaje ją ta torba, ta Południca.",
+      "kr_sha256": "b20ab652bbecbf470a600da5d8e5c798f7f528bdc93087f6555e276abcf92f36",
+      "en_sha256": "7e1a8f3537c88482c798d63aac133e4d438df8ddd082093b242609c461dac3f2"
+    },
+    "dataList[id=81].content": {
+      "pl": "Ani o niepokoju, że i ona wkrótce może stać się taką byłą użytkowniczką…",
+      "kr_sha256": "93d67675232e6dd0284ebbcb1e06fc78a330435335e3de9ae967dc9b9cbddfe4",
+      "en_sha256": "cbd8f702fbbebe15a7dd8ff18839d1a8d1792da895e862a9f5d58a3b6cd59142"
+    },
+    "dataList[id=82].content": {
+      "pl": "Lepiej, żeby to nie trafiło do artykułu.",
+      "kr_sha256": "b2f7c57ce930a2e97e41d2e10dc004dc25c8f608c4fdaca74a70cead6e5fbf3e",
+      "en_sha256": "b7f5d0f1a37e3b23a2800cbcfe4e7c243a4a06ab722ecaf7b7c915663d68b0f5"
+    },
+    "dataList[id=8].content": {
+      "pl": "Tak! Większość wie tylko tyle, że to Stowarzyszenie, które bierze na siebie odpowiedzialność za drogie i cenne rzeczy i dostarcza je wszędzie.",
+      "kr_sha256": "73990ec780613167d962109b63be445014f06dfcf0a61fd91cda5941a31e79db",
+      "en_sha256": "895ca946eb1c19c8395e42c60d50fe1e34d455d81ad31902c4ea4423eb5f43cc"
+    },
+    "dataList[id=9].content": {
+      "pl": "No nie~ Inne przesyłki w Mieście biorą przecież bardziej znane firmy albo biura.",
+      "kr_sha256": "2e8e303fb630b6c780f615b269e0ff664e461cc0aece9326edf4ef57469cd647",
+      "en_sha256": "5ff397ca7ed36fc59469ded7e213f10fd21ddb8e75635dbffc29299c5bddc7d3"
+    }
+  }
+}

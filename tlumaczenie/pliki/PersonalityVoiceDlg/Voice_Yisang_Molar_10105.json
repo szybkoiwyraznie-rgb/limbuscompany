@@ -6,10 +6,9 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10105_1].dlg": {
-      "pl": "Ach…",
+      "pl": "Kh…",
       "kr_sha256": "838384a0d1b765f8ed31a4172fd6fb547fcbd1b44e805df3957de939ef8f06a1",
-      "en_sha256": "aabd3fb5ab10edd33994f6813f5d42808949d1b51fb0851c20216cc80fe5901a",
-      "origin": "ai"
+      "en_sha256": "aabd3fb5ab10edd33994f6813f5d42808949d1b51fb0851c20216cc80fe5901a"
     },
     "dataList[id=battle_clear_10105_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10105_1].dlg": {
-      "pl": "…Kontrakt zrealizowany. Zbierzmy się, nim dalsze kłopoty nas znajdą.",
+      "pl": "…Zlecenie wykonane. Opuśćmy to miejsce, zanim sprawy się skomplikują.",
       "kr_sha256": "c22a7268d1ab61fa12dd6fe9ce70456928200c1c2e490eedb66117e198fdb530",
-      "en_sha256": "788bd9362a1f3160767b0b983b18f70d386f6984c67d4862a277b9aeb4c0bc0e",
-      "origin": "ai"
+      "en_sha256": "788bd9362a1f3160767b0b983b18f70d386f6984c67d4862a277b9aeb4c0bc0e"
     },
     "dataList[id=battle_clear_ex_10105_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,22 +26,19 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10105_1].dlg": {
-      "pl": "Zakładając, że pozostaniemy stali, kontrakt takiego kalibru nie powinien stanowić dla nas trudności.",
+      "pl": "Jeśli tylko zachowa się spokój, takie zlecenie da się wykonać bez zarzutu.",
       "kr_sha256": "cd551c9499e8f3a8e50472a008761e1341fe5240caeda2ae55df7af2cd25e63b",
-      "en_sha256": "85ed2c6309393e0c36722c7022e82beb72914d30f2f48d071ad2bad77778000f",
-      "origin": "ai"
+      "en_sha256": "85ed2c6309393e0c36722c7022e82beb72914d30f2f48d071ad2bad77778000f"
     },
     "dataList[id=battle_dead_10105_1].desc": {
-      "pl": "MARTWY",
+      "pl": "Własna śmierć",
       "kr_sha256": "8956bc48af89db62a2820444a9401bbb4be32d28b1d247608c97dcb6c11a8d5a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_10105_1].dlg": {
-      "pl": "…Tyleż i oczekiwałem po sobie.",
+      "pl": "…A więc jednak nie podołam.",
       "kr_sha256": "8bc250469876a2a48acc0bef1d2d6c27fd560cc3741af4e9bf8f4ebba9dec6e2",
-      "en_sha256": "460ab29f0a63fc95b0b9933b9727b2592223d6f22b2a7a89eaae2be8908044b7",
-      "origin": "ai"
+      "en_sha256": "460ab29f0a63fc95b0b9933b9727b2592223d6f22b2a7a89eaae2be8908044b7"
     },
     "dataList[id=battle_defeat_10105_1].desc": {
       "pl": "Porażka",
@@ -51,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10105_1].dlg": {
-      "pl": "Nafabrykowałem zbyt wiele błędów… Przepraszam. Nie pomogłem ci w niczym.",
+      "pl": "Za dużo błędów… Nie byłem pomocny. Przepraszam.",
       "kr_sha256": "6ad4962dd2eca7343c6bb3ce87032e61b44478aa1956747a236f4c6865cb7971",
-      "en_sha256": "8ea4b24e0c0f92619eea67a06f05bab19567e78c4758bcadd8aa2f2fc39b25f2",
-      "origin": "ai"
+      "en_sha256": "8ea4b24e0c0f92619eea67a06f05bab19567e78c4758bcadd8aa2f2fc39b25f2"
     },
     "dataList[id=battle_endcommand_10105_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -62,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10105_1].dlg": {
-      "pl": "Zachowaj spokój.",
+      "pl": "Spokojnie.",
       "kr_sha256": "935e72daed9b80b98d7adb2d76a394498efec100aafed666ac81faf80ce57b5b",
-      "en_sha256": "d718c96c9be6c2df42c9b64cd8f600a7031b0b85d1a50c361ae1d6ffec671ee6",
-      "origin": "ai"
+      "en_sha256": "d718c96c9be6c2df42c9b64cd8f600a7031b0b85d1a50c361ae1d6ffec671ee6"
     },
     "dataList[id=battle_enemy_break_10105_1].desc": {
       "pl": "Przełamanie wroga",
@@ -73,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10105_1].dlg": {
-      "pl": "To sposobność.",
+      "pl": "Oto okazja.",
       "kr_sha256": "2030db1fd5b0990bcc80b46f422c1749f3deb97c41437f12f216daed12934c9f",
-      "en_sha256": "7f7364cc844e5e14260466944227fc428d517db7ffc53a1419710912d1fb1eb2",
-      "origin": "ai"
+      "en_sha256": "7f7364cc844e5e14260466944227fc428d517db7ffc53a1419710912d1fb1eb2"
     },
     "dataList[id=battle_kill_10105_1].desc": {
       "pl": "Pokonanie wroga",
@@ -84,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10105_1].dlg": {
-      "pl": "Nie było się czym martwić.",
+      "pl": "Nic trudnego.",
       "kr_sha256": "251760272232a0dc332e5a4ee921bb67c2e89823d04ff967d020393c15216180",
-      "en_sha256": "303c1a89dc55ea09e8d941116c8b8ef1e075110e0720e96bcf8258955c7e7e20",
-      "origin": "ai"
+      "en_sha256": "303c1a89dc55ea09e8d941116c8b8ef1e075110e0720e96bcf8258955c7e7e20"
     },
     "dataList[id=battle_select_10105_1].desc": {
       "pl": "Wybór w walce",
@@ -95,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10105_1].dlg": {
-      "pl": "Sytuacja jest dotąd dość… idealna.",
+      "pl": "Jak dotąd bez zakłóceń. Tyle.",
       "kr_sha256": "575b8b5e70313639bce597eaef4a2fdef74b56e09ee39ffa0877d25d343e0af4",
-      "en_sha256": "2732855a5d9926c43aa921a8e2151d05475f0db8f0c7909c20bffe1c83c28557",
-      "origin": "ai"
+      "en_sha256": "2732855a5d9926c43aa921a8e2151d05475f0db8f0c7909c20bffe1c83c28557"
     },
     "dataList[id=battleentry_10105_1].desc": {
       "pl": "Wejście na etap",
@@ -106,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10105_1].dlg": {
-      "pl": "Niech to będzie dla nas wszystkich pozytywne doświadczenie.",
+      "pl": "Niechaj to będzie dobre doświadczenie.",
       "kr_sha256": "8fd181a085907f8b04cec669a4af8d09d83e008fdaf1e3f1a16b649e493bdc7c",
-      "en_sha256": "109053039a350f63d57c675db0ee8a05a6bf397978f0622e39360ec3928a223c",
-      "origin": "ai"
+      "en_sha256": "109053039a350f63d57c675db0ee8a05a6bf397978f0622e39360ec3928a223c"
     },
     "dataList[id=choice_fail_n_10105_1].desc": {
       "pl": "Nieudana próba",
@@ -117,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10105_1].dlg": {
-      "pl": "…Źle oszacowałem ryzyka tej gry.",
+      "pl": "…Zbyt ryzykowne zagranie, zda się.",
       "kr_sha256": "8e21fc6d7756666720e9d81c7ee891790933b85ee76c2766d5e8c0e5e09cd3b9",
-      "en_sha256": "9bdd88988e8e4dbec0df3cd18518d5623270604973cb8047c0303898b2658440",
-      "origin": "ai"
+      "en_sha256": "9bdd88988e8e4dbec0df3cd18518d5623270604973cb8047c0303898b2658440"
     },
     "dataList[id=choice_success_p_10105_2].desc": {
       "pl": "Udana próba",
@@ -128,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10105_2].dlg": {
-      "pl": "Zdaje się, że moja gra przyniosła owoc.",
+      "pl": "Ryzykowne zagranie, lecz się udało.",
       "kr_sha256": "b2f671ed40bdcd199d777e7ad7a392b2a39d957e6ea45c66dadc09c9cdde1f7e",
-      "en_sha256": "f1a83e97ea8f304be6440e304f22b86de590bb23a0df4e6503e1c4d6a0b1c262",
-      "origin": "ai"
+      "en_sha256": "f1a83e97ea8f304be6440e304f22b86de590bb23a0df4e6503e1c4d6a0b1c262"
     },
     "dataList[id=formation_10105_1].desc": {
       "pl": "Wybór do składu",
@@ -139,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10105_1].dlg": {
-      "pl": "Wyjazd, mówisz? Pozwól, że towarzyszyć ci będę.",
+      "pl": "Ruszamy? Pójdę za panem.",
       "kr_sha256": "1e6ccfaa180fa0af552047176e5ba6d7553c6ac54068577b99813617b19ec95e",
-      "en_sha256": "ee2fd4e8865b68d9d0010c7815a5bc57d813b7c015d08b5b3873de3d6c244855",
-      "origin": "ai"
+      "en_sha256": "ee2fd4e8865b68d9d0010c7815a5bc57d813b7c015d08b5b3873de3d6c244855"
     },
     "dataList[id=gacksung_10105_1].desc": {
       "pl": "Synchronizacja",
@@ -150,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10105_1].dlg": {
-      "pl": "Hm. To niemałe zobowiązanie. Postaram się jak najlepiej sprostać twoim oczekiwaniom.",
+      "pl": "Hm. Obdarzono mnie wielkim zaufaniem. Postaram się sprostać oczekiwaniom.",
       "kr_sha256": "10c13145b92883191b6bcec4b70e282241e60ecc5cd9a9ec5173914600ae7771",
-      "en_sha256": "56921f3dcd96302b6fba01a86031e6b56c0e151b6f55641e53dac10c36a783a4",
-      "origin": "ai"
+      "en_sha256": "56921f3dcd96302b6fba01a86031e6b56c0e151b6f55641e53dac10c36a783a4"
     },
     "dataList[id=get_10105_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -161,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10105_1].dlg": {
-      "pl": "Niestety, zdaje się, że musimy włączyć się w tę sprawę.",
+      "pl": "Koniec końców to my musimy się tym zająć, zda się.",
       "kr_sha256": "a6adbcad0f640598eabb90ba4235ac854ebfcfe336c3555193897ce73b653590",
-      "en_sha256": "b22a38a1d219d93d9366e77bb0acc47fbad1e9185f698037a93a513c14a25b46",
-      "origin": "ai"
+      "en_sha256": "b22a38a1d219d93d9366e77bb0acc47fbad1e9185f698037a93a513c14a25b46"
     },
     "dataList[id=lobby_morning_10105_1].desc": {
       "pl": "Poranne powitanie",
@@ -172,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10105_1].dlg": {
-      "pl": "A zatem jest ranek jak każdy inny, jego rytm niezmienny od zawsze. Jeśli masz sprawę dotyczącą kontraktu, proszę, poczuj się u nas swobodnie w naszym biurze.",
+      "pl": "Ranek najzwyklejszy z możliwych, jak co dzień. Jeśli to w sprawie zlecenia, proszę przejść w głąb biura.",
       "kr_sha256": "dea562391c28d7f6720e9a7e1a5ef571d8a4e18d27dd59aac57c4d09ac12ef02",
-      "en_sha256": "272bee6a8237001ef465b3c0fd20e3ceddcbaae8f7981363c5e9f22753d8c974",
-      "origin": "ai"
+      "en_sha256": "272bee6a8237001ef465b3c0fd20e3ceddcbaae8f7981363c5e9f22753d8c974"
     },
     "dataList[id=lobby_night_10105_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -183,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10105_1].dlg": {
-      "pl": "Choć mogę wydawać się godny politowania, pracując tak późno w noc… nie jest to całkiem niepożądane, bo znaczy, że jest praca do zrobienia. Wiele biur w tym mieście potrafi czekać dniami, nie ujrzawszy ani jednego porządnego kontraktu.",
+      "pl": "Praca do późnej nocy może się wydawać niedolą… lecz znaczy też, że jest co robić, więc nie jest to samo zło.\nW Mieście pełno biur, które nie mają ani jednego zlecenia.",
       "kr_sha256": "950e6ae067776f6870b6e33db72b1205d9136f92daaff4c464a82edd282abdda",
-      "en_sha256": "27f23ebfb9711dceadd31ffd8504ca0d210660eac1c2031ee0c98ccaadbf6fb7",
-      "origin": "ai"
+      "en_sha256": "27f23ebfb9711dceadd31ffd8504ca0d210660eac1c2031ee0c98ccaadbf6fb7"
     },
     "dataList[id=lobby_noon_10105_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -194,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10105_1].dlg": {
-      "pl": "Hmm… Połowa dnia jeszcze pozostała. Jak ci idzie?",
+      "pl": "Hm… Połowa dnia za nami. Czy u pana wszystko dobrze?",
       "kr_sha256": "2abcc4c331b8602e7d1efbe77ae3ef0d570d1ad18b80dea621dff9c41de47729",
-      "en_sha256": "ff40bf1c5cafd4f3f3c3f6fb3550710d4ac16f1c13b30456a7be7d7f13869f2d",
-      "origin": "ai"
+      "en_sha256": "ff40bf1c5cafd4f3f3c3f6fb3550710d4ac16f1c13b30456a7be7d7f13869f2d"
     },
     "dataList[id=neglect_10105_1].desc": {
       "pl": "Bezczynność",
@@ -205,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10105_1].dlg": {
-      "pl": "Wykorzystam ten przestój, by skatalogować nasze dokumenty. Wypada nie gnuśnieć… w takich czasach.",
+      "pl": "Wolny czas lepiej poświęcić na porządkowanie dokumentów. Właśnie w takich chwilach… nie wolno się rozleniwiać.",
       "kr_sha256": "17a5c81e97c8e1c9c30f277316a0adfdb184f6436b3505a81c5af80f685f8dda",
-      "en_sha256": "225497e088434a4df4e0e39dc00e1ecd539f0969a164bcc2deb7af805adc1d89",
-      "origin": "ai"
+      "en_sha256": "225497e088434a4df4e0e39dc00e1ecd539f0969a164bcc2deb7af805adc1d89"
     },
     "dataList[id=smalltalk_10105_1].desc": {
       "pl": "Rozmowa 1",
@@ -216,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10105_1].dlg": {
-      "pl": "By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt. Cóż… nie ma potrzeby, by się krępować. To jedynie prosty układ między dwiema stronami.",
+      "pl": "Kto chce, byśmy przyjęli zlecenie, musi oficjalnie spisać z nami umowę.\nCóż… to tylko wielkie słowo; w istocie to po prostu wzajemna obietnica.",
       "kr_sha256": "30b3ea2ae3a7728e764f1137f9ef09416be15c4d364d2f9f82db3497fd2489e3",
-      "en_sha256": "4cc1430372e02edd9ca000a02413b7744079e72503fce05bce2064049e196f5f",
-      "origin": "ai"
+      "en_sha256": "4cc1430372e02edd9ca000a02413b7744079e72503fce05bce2064049e196f5f"
     },
     "dataList[id=smalltalk_10105_2].desc": {
       "pl": "Rozmowa 2",
@@ -227,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10105_2].dlg": {
-      "pl": "Siostra jest… zajęta w tej chwili jakąś sprawą na zewnątrz. Jeśli masz jej coś przekazać, możesz powiedzieć to mnie. …Prosić o jej dane kontaktowe… może być nierozsądne. Mogę z całą pewnością rzec, że nie jest ona w stanie odpowiednim do prowadzenia dialogu.",
+      "pl": "Szefowa… wyszła w teren. Jeśli ma pan coś do przekazania, przekażę w jej imieniu.\n…Prosić o kontakt nie byłoby chyba stosowne. Z pewnością nie jest w stanie prowadzić rozmów.",
       "kr_sha256": "2a34f8a4c451d787e8cd307a178206d9e86bccfca74f81c62ee86624cbcc2906",
-      "en_sha256": "80d929abe667765b4417c1fe1ad9ed679e9a5874c72a06a916c45b218c44f5e3",
-      "origin": "ai"
+      "en_sha256": "80d929abe667765b4417c1fe1ad9ed679e9a5874c72a06a916c45b218c44f5e3"
     },
     "dataList[id=smalltalk_10105_3].desc": {
       "pl": "Rozmowa 3",
@@ -238,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10105_3].dlg": {
-      "pl": "Pytasz o tę broń? Rzeczywiście, to rękodzieło jakiegoś warsztatu. Modyfikacje…? Hmm, po co miałaby być potrzebna modyfikacja? Ja również nie widzę siebie grzebiącym w jej konstrukcji.",
+      "pl": "Pyta pan o tę broń? Rzecz jasna, to wyrób warsztatowy.\nPrzeróbki…? Hm, czyż są potrzebne? Nie sądzę, bym kiedykolwiek się do nich zabrał.",
       "kr_sha256": "7d8f216557bc2513b51d1860dfd9f1966856aa339777f26068fe1dcf555e3169",
-      "en_sha256": "2e9319cad8a9d7b10ec2366a90b643d15bdf901762d1c840addb0250bcbf8ae9",
-      "origin": "ai"
+      "en_sha256": "2e9319cad8a9d7b10ec2366a90b643d15bdf901762d1c840addb0250bcbf8ae9"
     },
     "dataList[id=smalltalk_10105_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -249,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10105_4].dlg": {
-      "pl": "Kontrakty od Stowarzyszeń i kontrakty od Skrzydeł niosą zupełnie różne poziomy znaczenia. Zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane. Tym samym kontrakt od R Corp. jest także… rzeczą nadzwyczaj doniosłą.",
+      "pl": "Zlecenie od Stowarzyszenia i zlecenie od Skrzydła mają zupełnie inną wagę. Jeśli Skrzydło powierza sprawę zwykłemu biuru, znaczy to, że zdobyło ono uznanie.\nZlecenie od R Corp. jest w tym sensie bardzo ciężkim… zleceniem.",
       "kr_sha256": "e19586fd38e3058ab8c67d430b23cf3539b2bddfe027a10547d4cf627db2cca2",
-      "en_sha256": "121d05763db40f1a7dca7e51dc20e29ec7f7b4275fe6fe3ee919d34cf523434f",
-      "origin": "ai"
+      "en_sha256": "121d05763db40f1a7dca7e51dc20e29ec7f7b4275fe6fe3ee919d34cf523434f"
     },
     "dataList[id=smalltalk_10105_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -260,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10105_5].dlg": {
-      "pl": "Choć żywię pewne wątpliwości… rozumiem też, że może to być nadzwyczajna sposobność. Żywię nadzieję, że zdołamy zrealizować ten kontrakt, o ile okażę się wystarczającym wsparciem dla Siostry.",
+      "pl": "Nie przeczę, że po części mnie to niepokoi… lecz wiem aż nadto dobrze, że to ogromna szansa.\nWierzę, że jeśli tylko będę dobrze wspierał szefową, poradzimy sobie.",
       "kr_sha256": "7d761337eb35c3991f8a84b87ecfd4a76ffc6b136cef16f6f9b46b063f2fb32e",
-      "en_sha256": "88876bff77bde6393e6860bb9db62aa1a5e8944b4599367c291746a43c30bfc7",
-      "origin": "ai"
+      "en_sha256": "88876bff77bde6393e6860bb9db62aa1a5e8944b4599367c291746a43c30bfc7"
     }
   }
 }

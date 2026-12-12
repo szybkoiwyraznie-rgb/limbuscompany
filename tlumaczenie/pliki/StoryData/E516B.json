@@ -1,0 +1,244 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ech… tsk. Czemu to znowu się zepsuło…",
+      "kr_sha256": "d67a22303600b2046752782b1939058f6359e6b2f3ec13774f8156fe29dc02f5",
+      "en_sha256": "2a0b3449df79e9f4cf296fa3c821f3b65b51666e235d468ddfdc67eada732245"
+    },
+    "dataList[id=10].content": {
+      "pl": "Co jest?!",
+      "kr_sha256": "3d9fc74f8d07221c2984b3f7b441fe863c63c3a735d207d0f48f2ce590746c8b",
+      "en_sha256": "604b05188c0510f361e0e534b63cd2a5c7da8ef6c2fea5d0f4ab7fc3d3219db8"
+    },
+    "dataList[id=11].content": {
+      "pl": "Głowa Rodu Ostrza, której tak żeście pożądali, stoi przed tobą! Broń się!",
+      "kr_sha256": "cdf230600ce8103b8f9c3835b7d2e2c07c59d6add193796282ec4324eccbdd90",
+      "en_sha256": "27f811ff1c52ae9d5029e3ea2b80d8af5771205f7c4a20441ce3560c00a3d93c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tsk… Czyli wszystkich chłopaków załatwiliście, zanim tu weszliście.",
+      "kr_sha256": "39973b3a2fed5c258a46835e66bc1369705be754ff591cbe2eb9d74c1d3a21cb",
+      "en_sha256": "05379230b5834ecf7630dea573678b9b60d856df50b7d5249bae8cdffea6f9b9"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Najchętniej po prostu wrzuciłbym was do biura.",
+      "kr_sha256": "3d71f94ab60a85538f8d54622f4abb297fc7f12e15074639bd9e40d3598cc829",
+      "en_sha256": "ca997144b9194440a80be7bffc8aaeccae906e0b9e03947961751909887a5968"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ale w środku jest “towar”, więc nie bardzo mogę… Ach, ale to wkurza… serio.",
+      "kr_sha256": "af9d9a8abd7d636c2c1ac1308bae823797c82091b2cfd169c26263221c2237c6",
+      "en_sha256": "54c38057b4dadb8a690bd6c3395667aa4a821133546577084dd0da799cc436d1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nic, tylko się z wami bić… Wypadałoby chociaż zapytać o imię.",
+      "kr_sha256": "e05aac0425ee6b9bfb0b6f6127c778558810a3d7b7f6bc6ef02542f8afcf6178",
+      "en_sha256": "939541cb26c13909c41f857d86b0f8fc5f29090a1fb18918d1746c2d3c064b6a"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jestem Jun. Wicedowódca tych, których wyrżnęliście po drodze.",
+      "kr_sha256": "dc10d7936ab5e8e38527273953da878870bdb5ac81b9b80a06fc177f3f8cb5c6",
+      "en_sha256": "0e1c61786f69c4e9700452d34dfff4789b35cc003fdd25bdaef5e8a882f082dc"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Aeng-du. Zabójczyni Rodu, który włada ostrzem, podwładna Przywódcy, Kima w Kapeluszu.",
+      "kr_sha256": "0db05ca57a36fbcfe02f52d680ee438795a325a710fce908a0231e8999510ec7",
+      "en_sha256": "13a19a38d2f409426f3011c651c901b38a26c21a7bad34f4197e39353957be1e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Korytarz przed biurem pogrąża się w ciszy.",
+      "kr_sha256": "5d1fbf7eb7e5d04b48122320a1524c6b79e504c099582770dadc09a0ba84bbbb",
+      "en_sha256": "db3393f3d5a267cdb5e0bebbd0f52d4adcc01e3ac684fed254f9b227fd514a63"
+    },
+    "dataList[id=19].content": {
+      "pl": "Dwoje ludzi z dobytymi mieczami powoli mierzy dzielącą ich odległość, jakby się badali…",
+      "kr_sha256": "6ad7a227b7bd6d45e343bc27bc6453c478683bcfadcdb18f8888d651ab2fbd27",
+      "en_sha256": "d1984258195001aaa39f54de14ada26ebbc0fbe8358f0db7cfa181d122a4d80e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Gdy dotarliśmy na koniec schodów, na szóste, najwyższe piętro budynku…",
+      "kr_sha256": "fa6fbd99816ae1c48343d53abea6744445cf80263dbdb1623bde5a2fd432911d",
+      "en_sha256": "46befe75b4403625278fcdd47d612386e5b2b4ddb2b7da9e91e56208cb315a64"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hah!",
+      "kr_sha256": "aa7fde42791237954e3ad89cf65979aaab819f09c6c9cebf41690eced48ed13f",
+      "en_sha256": "185285d9f35f89ebfa90d6389a1c9cc3d1a87b2c8baf460629004b3d606065d9"
+    },
+    "dataList[id=21].content": {
+      "pl": "Wymiana ciosów musiała trwać mgnienie oka, bo gdy się otrząsnąłem, oboje stali już na swoich miejscach, tylko na odwrót.",
+      "kr_sha256": "9eade33db459a14ca96fda3f6aab6b510d2228ac991273592d60bcf5b4ad62eb",
+      "en_sha256": "e13ab6a6f16198ca1649ae909020e97507c903be5f0f478b3153f88534fe3a0e"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wynik…",
+      "kr_sha256": "474c62108c39492fe5913ec34bb2ef05eae936c862a97fa72651cce891820793",
+      "en_sha256": "77d0ae36c2da8a876f09ca7f69e09b1a11f5502c437846fb2b251d5faa778c59"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Ugh.",
+      "kr_sha256": "c9e69a8f24d960d34be1efabe70c1ae7c69ccf1b7590fc671108a30f07d35b03",
+      "en_sha256": "bd57aa076ff10afadfeb772f6b9e431bf1cafccfecf2c6a470db867323dfa827"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ej, co to ma być? Hę?",
+      "kr_sha256": "49556d7b013877f889fcf5bf15feeebf4fab75f22d5a63be4c8cb1351d4f07ac",
+      "en_sha256": "1f62f40f8ba552d2cf42aa5ec1926341c18f536682949de22da63a2d6c02f4a2"
+    },
+    "dataList[id=25].content": {
+      "pl": "Aeng-du!",
+      "kr_sha256": "b7e4c393e82062d5555a70f2570b0b7f371c576b3723b7f3638cfb82259ad899",
+      "en_sha256": "d324a53acea30fe882be284fc92a09148499a75817862bc5ec20e5382c93f18c"
+    },
+    "dataList[id=26].content": {
+      "pl": "Aeng-du najwidoczniej przegrała to starcie, bo nagle osunęła się na kolana.",
+      "kr_sha256": "354272799ae71a8fb8aa3b80774bc7965310b237feaf6c95da8b1a02592e4bd7",
+      "en_sha256": "56a5306e0b053f58cf7f66eec24140a56820053f003cca9a09ddfe8c871cd3e8"
+    },
+    "dataList[id=27].content": {
+      "pl": "No nie… przecież nawet porządnie nie zaczęliśmy.",
+      "kr_sha256": "4b1e321e33fa93c3e34d6dcf9cdbfb7d6202395d2135467769b9bf1f08e5ffa2",
+      "en_sha256": "14c64492c765f2443ef29e468de77d25a20791d96690f16a021a895c3cb91ddc"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ledwo dyszy, a mimo to rzuca się na mnie…",
+      "kr_sha256": "065cdf8bfe40cafdb79ab86b0adbd6d7293c71670b4dd465c59d0fe1e5f92a69",
+      "en_sha256": "e5eb731a173a1c6baccc7644284ea64c9866c371b5d7a9b036f61b0598d6b254"
+    },
+    "dataList[id=29].content": {
+      "pl": "Khh…",
+      "kr_sha256": "fa6dfbfab24b1bf2fb0a3df82374200d805cb40a442c44b743019cf46fcb139d",
+      "en_sha256": "69b7046d238a757c7e4659faae9431b22418983ad24963d073a93a29669d221f"
+    },
+    "dataList[id=2].content": {
+      "pl": "…pod jednymi z drzwi stał z nerwową miną ktoś, kto wyglądał zupełnie inaczej niż wszyscy dotąd.",
+      "kr_sha256": "a67e154f90d0ebde4c2c3ee34cf10ec7eff22e7aec0432ec81a38be423f3c22f",
+      "en_sha256": "414cf77f8f19e8c349922935d8f46755d8b43f29b5aab0de8a2b56c4f0ca7821"
+    },
+    "dataList[id=30].content": {
+      "pl": "<…Cały czas walczyła z ludźmi Kurokumo przed nami, więc może opadła z sił.>",
+      "kr_sha256": "5407c8c7e24e5cb47a3cea09af67e5cfc348b3487cd2844655920e59d6c257b6",
+      "en_sha256": "dec8999b41d499f79b36fffb34c58782b19e70fbc9117419a66fb1103b83d10c"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ledwie co doszła do siebie po ciężkich ranach. Przeforsowała się.",
+      "kr_sha256": "06fd9f02341adf368a3ec39ddb35a85311e6ccc6d78ec450019ceb95bb0a23fd",
+      "en_sha256": "cdb2f6ad74c570029642fbbe0604979162cb6524fe4e9411588269637805c3f6"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Wy też się na mnie rzucicie? Na tylu to nawet ja mogę się nie wyrobić…",
+      "kr_sha256": "7914b528cf67ef4a5c283af80200c0c5d9c3e1582e5db10b4ba047708e332652",
+      "en_sha256": "644fe3a3e11f802e46aa8c0e0b231986f5eaebba74bac95e51c47b9262e07cfc"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ten cały Jun oparł niedbale miecz na ramieniu i krzywił się z irytacją, ale po tym, jak przed chwilą obracał ostrzem, wiedziałem, że łatwo z nim nie będzie.",
+      "kr_sha256": "4ef40f3834c98ed33f1cc70550a081317d9b63df7c5cb7cc1bfbb1685fd176f0",
+      "en_sha256": "6c755b45d17c146075f47290959c8d7afd8b8e384e395be59bea924d67e2db3c"
+    },
+    "dataList[id=34].content": {
+      "pl": "<Trochę to nieuczciwe, ale…>",
+      "kr_sha256": "be61ce9a249152d946b0a4404cd165420548326897975fb3bd506a6088b0f89a",
+      "en_sha256": "622f2084d713a5f76e94fe2314c507b706d2b4493193736a70218fce8dcdcac2"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ale tyka. To w T Corp. łażą już nawet z takimi protezami-zegarami?",
+      "kr_sha256": "9f4bb95a26b7e20c4604dbf8eb84bc66d2cc268cac5ab21bc82ecadb1af61e0e",
+      "en_sha256": "350bad509ede20f61faf25c3b7738cbf7305be53451d2c03cabaf1b9d467c75a"
+    },
+    "dataList[id=36].content": {
+      "pl": "…A, zegar? Ej. Ten zegar dobrze chodzi?",
+      "kr_sha256": "e85f2c45f42e68451f7291326829a41c8bcc28947719cbeaa14072891255c149",
+      "en_sha256": "e506e01328c3411df3e6943c8eda931fcedb017db11ae36e250dd5e44b673667"
+    },
+    "dataList[id=37].content": {
+      "pl": "A skąd. To nie jest zegar od pokazywania godziny.",
+      "kr_sha256": "c4c6d287d962b40c3cc12f18e2fcce2d567a29900814392b809c5b3a87a9e193",
+      "en_sha256": "8e6302e34ec04adecae3dbfe3e6f692609a89ca3633b4f9df9724dd44ce05869"
+    },
+    "dataList[id=38].content": {
+      "pl": "Hę? To po co sobie łeb wymieniać? Bez sensu…",
+      "kr_sha256": "9b68211008bbfb755655b7cccf73e693b0d4446f375de13de0548855f7028121",
+      "en_sha256": "29462d6c92c27352cbd7ab51eaa2bbb60c806985ee08a7068b251f09d9151e6b"
+    },
+    "dataList[id=39].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=3].content": {
+      "pl": "Czy tam w środku… cicho? Żeby to chociaż siedziało spokojnie…",
+      "kr_sha256": "5c3dd9de2a834c73a9e9d5f47cee8d6163d225628324e65a3806ada8e7368f3a",
+      "en_sha256": "7325f876512590f96fc29356d78758c2b37437ceade6391bc0baa606ffad69c0"
+    },
+    "dataList[id=40].content": {
+      "pl": "No to ma któryś z was zegarek? Ten złom znowu się zepsuł.",
+      "kr_sha256": "01e42c15c6df5194b2ebe54d130ea8e3937fa9921da0641a09ef474020bee78c",
+      "en_sha256": "58399276dc7d844c369bc3a470cdf8612873a8f6409d546288eb84882283cdde"
+    },
+    "dataList[id=41].content": {
+      "pl": "Grzesznicy bez słowa tylko otaczają Juna.",
+      "kr_sha256": "88c2755509cbdc15b5f3b417d9ac2b5082fdad6e27c0bee21f5ad47307055ca4",
+      "en_sha256": "6d133d0cc4a0ca0b3ff661cb0c945e4415d20e6d5b2f2f530fd5fc8e86b0348c"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nikt…? Same gołe nadgarstki.",
+      "kr_sha256": "2753499a2a7d4576a918c25cdfc6b237c6e25143a2491185545a83b2a6ec703d",
+      "en_sha256": "47a612f74f42a63916e545daa6e1ef52eace09090e53e252e2713cd568b06d94"
+    },
+    "dataList[id=43].content": {
+      "pl": "Pogięło was? Łazić bez zegarka…",
+      "kr_sha256": "181e1248f6ba098e61d942e11f4a04cd2126597451f709635e676d72560a7be4",
+      "en_sha256": "cfe841c58de8d9dd36547276d7283a594a971092cb414981c0ebd31558811856"
+    },
+    "dataList[id=44].content": {
+      "pl": "Nawet gdybym go miała, nie jestem ci winna odpowiedzi!",
+      "kr_sha256": "394f8580682f5d91849821043660deb3c5e7c1d18530750ee7cbfaa566134430",
+      "en_sha256": "a7f2a8ae5e49b0c716d6a0addef269886a836b61e370f0eba2bb90548e629eb7"
+    },
+    "dataList[id=45].content": {
+      "pl": "…Ale mnie wkurzacie, wy…!",
+      "kr_sha256": "7107b15ba3ed79522be0eac6ee78ff2438531dd27a1b650be36ee6ed63973780",
+      "en_sha256": "d178f7439d763c9e7d25ffa9df1f7b26f183a518cc328ab36cd5a4b321812d4a"
+    },
+    "dataList[id=46].content": {
+      "pl": "I tak nie mam odwrotu. Jak kogoś tam wpuszczę, to sam będę miał przechlapane.",
+      "kr_sha256": "8b9bb3f6ebf9d5887279f36f04dddf9bea86ce9262cbf3c5ae13fc2f60c120de",
+      "en_sha256": "a826d9e7c0351f5aafb5db1409e36c9754afa81dc58b1779f3d405462aba875b"
+    },
+    "dataList[id=47].content": {
+      "pl": "No dalej, ruchy! Zanim do reszty opadnę z sił, potnę choć jednego więcej!",
+      "kr_sha256": "4f9e6c74025a7ff0ca7a876efcd1474a1eabc59441c477759ce55411be49b785",
+      "en_sha256": "5a987cd80fe7b53e4bd9e57dd0258a2d34547df617974bec3a12d0d76d191cae"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jakby za drzwiami było coś, czego się bał, nie mógł sobie znaleźć miejsca i co chwila zerkał na zegarek kieszonkowy.",
+      "kr_sha256": "57479e3f170822ff64eeb24f107dcdcb5d833216b46bc1e4dba816e83437adfd",
+      "en_sha256": "60e8f8c82d0c0b28a5bfa29f8b7d07b438728cd25f8f3059b95f7e66545a0530"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ten tam…",
+      "kr_sha256": "242b6094c8570f71c40b06094587aa5899d43de7594b9f408aec45d19ef7f75e",
+      "en_sha256": "4e1c63f32295112a56daa155444e57bbcddf3a91b419ba84dae8724c3d936198"
+    },
+    "dataList[id=6].content": {
+      "pl": "Strój w wysokim stopniu podobny do stroju Klanu Kurokumo. Najpewniej osoba powiązana, prawdopodobnie wyższa rangą niż poprzedni.",
+      "kr_sha256": "31cfa6fd5900c5c136b8f62e6e1b2d4a064d5acf7450e46481db7ccb1715c0b1",
+      "en_sha256": "7b7acf12e9399ee67f9689f8417eedef8420b2cf9e9329a922b6a922d0b6ce49"
+    },
+    "dataList[id=7].content": {
+      "pl": "Skoro tak…!",
+      "kr_sha256": "fbe1d33188614fde3d32edbe5f816f3b81887e25b059950e3d817bf871e1d5ae",
+      "en_sha256": "18927f0eefa2694800177e9b6d48f4c37137263d11886d9b672837fd176ab3ee"
+    },
+    "dataList[id=8].content": {
+      "pl": "Zanim zdążyliśmy choćby omówić, co robić, Aeng-du rzuciła się na niego z szybkością błyskawicy.",
+      "kr_sha256": "df0e6777b9b28a872505f4ad0a9ac013aa995d99ef5492eafac6d222ad9b270d",
+      "en_sha256": "cb7b258d6f62bc64764d98ceab45f678fb564d4e1bcbe6d1c23ab04ad6b08ee5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ty, łotrze, jesteś zapewne wicedowódcą Klanu Kurokumo!",
+      "kr_sha256": "d2404470fba26bdd58fe1ab047fd131b01f33c445ca7f112a336fa453d85e398",
+      "en_sha256": "36363f114e29876a09dbe679f6eb7657b5e00d9f460726a132f70ff8289fad23"
+    }
+  }
+}

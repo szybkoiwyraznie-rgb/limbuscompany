@@ -1,0 +1,279 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Krwią zbroczona posadzka, gdzie okiem sięgnąć…",
+      "kr_sha256": "f92e3b9923de07e69ce98da1b24067169289872e80821deaa128c322061fc6ab",
+      "en_sha256": "9c4edc4f25681efad14d0d3d182ee352b8ebe70775640eed84c85d9b9c4e092b"
+    },
+    "dataList[id=10].content": {
+      "pl": "Josephine, z rezydencją dzieje się coś dziwnego. Wiesz coś o tym?",
+      "kr_sha256": "954c7cb4f53a8ab14fa89c5d279a8acd5976c7ceddbc88997cc3e96b13822e7a",
+      "en_sha256": "9f1594dc84dbb9821cedb011f753f2a296e64ab15665f576941f65e5d079c70c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Wuthering Heights zawsze takie było. I jak śmiesz przyprowadzać tu tę hołotę. Gdyby jaśnie pani wiedziała, kazałaby cię wychłostać, ot co!",
+      "kr_sha256": "67bea53be1b1df4fccf4c0e4c27e509e1b877d82359462721db59dba95af03a5",
+      "en_sha256": "42514d1261c68c4a85098892cfab903f2354657334d9d9aa41c900c531a32ead"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nic nie wiemy! Zgasło światło, a jak się zapaliło, ludzie zniknęli nam sprzed oczu. I… co to za odgłosy dochodzą z okolicy?",
+      "kr_sha256": "2ba58a4fc968722d9c8416f1f7435b61549a23bc2d0afbdccd0d8862e30e1379",
+      "en_sha256": "dbfa46d1a7c70a267f8848d105b4f51ddfaca8b3ba0fe568700fb6213bc40726"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie wiesz? W całej rezydencji Butlerzy biją się z tymi z Dead Rabbits. Gryzą się, szarpią, drapią. Żeby się tak jeszcze wyrżnęli nawzajem do nogi!",
+      "kr_sha256": "7c5dfdf8f93113ffdeb02776c4002ce7d92ad4ffadf87ffe7e2a47aeadeed21f",
+      "en_sha256": "a8f77e4c87836f16f065c604aef89fdbd120305cc61b5ac82d6ff94c14ade2d5"
+    },
+    "dataList[id=14].content": {
+      "pl": "Biją się? Ale… czemu?",
+      "kr_sha256": "fb9558bff5fb5029abf2577640eb1ea56162991d0b2dd938ef0edb047edd4430",
+      "en_sha256": "433ec4162488114ad45ab2c4fd588154d17460892347caea69cfb10caab5e038"
+    },
+    "dataList[id=15].content": {
+      "pl": "Uderzył piorun… na chwilę zrobiło się ciemno, potem światło wróciło…",
+      "kr_sha256": "f5f0c9a72160884eb823ac3fb0d225d8796cb6b3e7db3eefb12d1a1b4374eb3d",
+      "en_sha256": "6b31b287694fa5f8bc993be733c85b71fb0aaacb4c54dafe23a39888fb05630f"
+    },
+    "dataList[id=16].content": {
+      "pl": "…i ci z Dead Rabbits nagle się na nas rzucili.",
+      "kr_sha256": "f43091674ae7a388faf26fe021df6e0c590753add2acffcc59a4be2e5677a194",
+      "en_sha256": "80e955e43d1888f25c8865576d36db10ea011912b641dd79ec59a354fc7346e2"
+    },
+    "dataList[id=17].content": {
+      "pl": "Hindley… Ten tu na pewno ostrzy sobie zęby na naszą rezydencję.",
+      "kr_sha256": "c082776a30fba5e8c82f7b668053d1984fa972c1616106f6a655a706908a5eff",
+      "en_sha256": "25ea645b6d66444a3b051b4cab39ec9993e595f5f4b8fa04e88e80dfce8f7dd8"
+    },
+    "dataList[id=18].content": {
+      "pl": "Co ty…",
+      "kr_sha256": "90a554ae755f1fc67daa0e1dd0b3544bc31a3f79d89ad628bf89cdd6e5f5c44f",
+      "en_sha256": "ad82d656e21c9a8199b99830bb28d9ea2e22a88ce24cfee5e03969eb8c4ce6ab"
+    },
+    "dataList[id=19].content": {
+      "pl": "To Wuthering Heights… to jaśnie pani tak mówi, nie słyszysz?!",
+      "kr_sha256": "65ce7e9935631e77bccba038e5e0352ca9a2b97e7f4a69c011c6664fdae6a4fe",
+      "en_sha256": "d46e41cb4f8c3394b98d3be07e59ae7241b5467a8e751ada4e1f4f76060bb4e3"
+    },
+    "dataList[id=1].content": {
+      "pl": "Na pewno nie działo się tu nic dobrego…",
+      "kr_sha256": "3233c092ba924864efa4e9f7e1c14aa05eaa8bdd9bc2c5fd63dc3ce18ba16dc0",
+      "en_sha256": "1b9b13f08793809d543d40cdf471bf2d41d4c9a66b0a8fa127a6129e12bf909d"
+    },
+    "dataList[id=20].content": {
+      "pl": "A co ja mam wspólnego z tym, co wyprawiają ci z Dead Rabbits?! Nie wydałem im żadnego rozkazu!",
+      "kr_sha256": "472a3e0e66f6a46382ad7da0683981f5c6d5178526e93a9b3bad04a4115ef73f",
+      "en_sha256": "f5b68ce645442fa0a5c7ef44777ab8e83bda1512c459a174c894c7328301129f"
+    },
+    "dataList[id=21].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nelly, nie możesz ich jakoś powstrzymać? Bo zaraz i nam się oberwie…",
+      "kr_sha256": "8fae8a12e74b2397f4c36656e500f6a998d66d14e0eb45c9f359e11c9ff2f6c7",
+      "en_sha256": "cc097d938f4a18b84f8b355def6cea4119e5a3a981b58099a6737187bf731fd8"
+    },
+    "dataList[id=23].content": {
+      "pl": "Josephine i ci Butlerzy to przecież ci, co kiedyś służyli Hindleyowi?",
+      "kr_sha256": "180b4933b234e95aa74679d01f9990b08f8f4fc075f802dbcd985ac975519bea",
+      "en_sha256": "c4de65412672f08a4d6267e21c6aab9db366fc44570d2f21d2f64358700cd42b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Oni są Butlerami samego Wuthering Heights.",
+      "kr_sha256": "8d43066bb524b06e67c7ffa5a6ae0b1b6853814099532b17d7da09e19f18dcb0",
+      "en_sha256": "0a8728bd1e8da612e1fa9f2e2210e163822d8b4da6c2b751a207c4b62f8e308a"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ściśle mówiąc… wiąże ich zupełnie inny kontrakt niż mnie.",
+      "kr_sha256": "c515e2c85ac0c5d84eacde1ab3a3072b331a6ea75bb06ba64b59f55c13c0e42f",
+      "en_sha256": "ee06726be5a82f8ed1a6d37109b63877ccca865026259dafe9d6e74b9e137438"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ja zawarłam kontrakt z konkretną osobą z rodu, a oni są przypisani do samej rezydencji i ziemi, więc…",
+      "kr_sha256": "f0834c733424b9be7ef023d081266b10259a47b70773a33a245bd64e188920f3",
+      "en_sha256": "585099f210629b1950d0def137fd2129a5628b530afe1951e367430227256d7d"
+    },
+    "dataList[id=27].content": {
+      "pl": "No dobra, rozumiem, że chcą zarabiać jako Fikserzy u bogaczy, ale co mają z tego, że są tak zawile przywiązani do domu czy ziemi?",
+      "kr_sha256": "532f564be0462b1bf33c18ac2c38390aff4a15a7e1ab94e1748050607d9432b0",
+      "en_sha256": "2d1f910c0f57b091f8712cd4cf39209c610e479c41df714d977c36dbf4d4451e"
+    },
+    "dataList[id=28].content": {
+      "pl": "To zależy od warunków kontraktu.",
+      "kr_sha256": "da8484a73ac2942373c892591489901ac5265a918365d4cf824a7b9c4e195ccb",
+      "en_sha256": "e1701cb80c07d9515dac137a03b398b292857b0795b84ca0e8a7d0fd27201eab"
+    },
+    "dataList[id=29].content": {
+      "pl": "Kiedy Butler odsłuży określony czas albo spełni określone warunki…",
+      "kr_sha256": "499d2c01df536cd2ba3662dc91fc598ae35fa9475dfe6de89ca8081dc5056e0f",
+      "en_sha256": "c2a3a2afcabfd1b079a191b3eade0f274d83babf5a3b9eb2fa1c719827db1686"
+    },
+    "dataList[id=2].content": {
+      "pl": "I raczej nie ma tu samych dobrych ludzi. Wystarczy popatrzeć…",
+      "kr_sha256": "be91cb23c40042d58d00be5ea0efe423dc56b8e4a6fc1bad20a7bd5405d6e7c5",
+      "en_sha256": "2c678cb3ff61f2eed80258388b49056391252535d313e70554b572308343bae2"
+    },
+    "dataList[id=30].content": {
+      "pl": "…może podnieść swój stopień Fiksera albo uzyskać prawo do przejęcia czegoś cennego, co wiąże się z tą ziemią.",
+      "kr_sha256": "e9cbf49f170281b0542424c20035756fb34aaed479758c4f20e08f5b6a6c1392",
+      "en_sha256": "084a7086a2ce6be3797355da320fa84d72c7e50ce4d282982c79dbc22800426b"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ironia polega na tym… że Butlerzy przypisani do rezydencji i ziemi, tacy jak oni, często dziedziczą ten fach z pokolenia na pokolenie. Trochę siłą rozpędu…",
+      "kr_sha256": "7551ecf5b489d8179da0b38c0e22797923b4b79819047a000dd561fa231e9b71",
+      "en_sha256": "b67b0e98105eba36ee9c5013fd38d485a01e781ce5a3f85b90d0bf4288013315"
+    },
+    "dataList[id=32].content": {
+      "pl": "…aż w końcu nikt już nie pamięta, od jakiego kontraktu wszystko się zaczęło.",
+      "kr_sha256": "27a81fab4317f86d54340b47093fd90a66b86c7446368b2442d2a0fe2b8a485b",
+      "en_sha256": "99cadb105c7bb4dbcc1ff97cbb54b02e7c38313d0f8f421e2587724446a263cd"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ech, to po takim czasie pewnie wszyscy zapomnieli, co było w kontrakcie!",
+      "kr_sha256": "67453a599d6ff621b269421ae10a451e3d6227bafedcb1583eec58dc327b36b9",
+      "en_sha256": "6986d401c5825eb5121cf48826e8e6a09851242a32e572a13693511fa81a19b7"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ha, ha… Ale kontrakt nadal obowiązuje. Jak się go złamie, jakieś nieznane Gniazdo może przysłać łowców Tabu albo zjawi się Stowarzyszenie Öufi, które przed chwilą widzieliśmy.",
+      "kr_sha256": "96178fa52757cf56e07083b6c7146076e7019058f9c6b8f58dd2002cc53457d5",
+      "en_sha256": "6a4429cc4e704c9eb47340d33bc48f6dfa8726085c405dbd529aaedd8db2c193"
+    },
+    "dataList[id=35].content": {
+      "pl": "A ta Josephine od dawna nie słucha nikogo poza świętej pamięci jaśnie panią.",
+      "kr_sha256": "7eb2b310b9b54784f71bf908e6e45bda1a0ae2ed247f37cdbdbb34dde8f70b2c",
+      "en_sha256": "9f9a2bc8e875a83da4206bf5dc154355b31f0b1862116b61bf4eb02b24ba1557"
+    },
+    "dataList[id=36].content": {
+      "pl": "Dobrze mnie znasz. To wynoś się stąd, póki jeszcze mówię z uśmiechem, Nelly.",
+      "kr_sha256": "a102c5a43c81d80a7ec503c3d66fcfb91cb6fa26006791a9781939c00001cedb",
+      "en_sha256": "bf56165f51b22a03af8473155d493815f3f5af72898999af3f2d6fd292d6d397"
+    },
+    "dataList[id=37].content": {
+      "pl": "Muszę dać nauczkę temu wielmożnemu szczurowi, co knuje nędzne intrygi, żeby nam odebrać Wuthering Heights.",
+      "kr_sha256": "3485ad10d8061b4ad36f43fa1c2e2aee24ceb629d7eb9a660147bd26138eb577",
+      "en_sha256": "aefb23192ccf1add10b953fa5675eea81162074367fc3e4ee917058cdc54c707"
+    },
+    "dataList[id=38].content": {
+      "pl": "J-jasne~ To my sobie przejdziemy, jakby nic się nie stało.",
+      "kr_sha256": "d4af91237ca7030915eb19632d48abdef40cb76a557d310ab51f5279eefbde63",
+      "en_sha256": "5833e4783e1dcfc70a61cb46044f77c989784f20e151587a234cf815f5b14f43"
+    },
+    "dataList[id=39].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=3].content": {
+      "pl": "Odsunąć się, odsunąć, wy psie syny! Wiecie w ogóle, komu zastępujecie drogę?",
+      "kr_sha256": "f6df87fd8f5cb791633c55ff8004554ae2889cb18ac81a44a58e2e891888c863",
+      "en_sha256": "c8836543552e1016d17bf45b42b1332c2305e5f6db0f718396f8f2a45933f34d"
+    },
+    "dataList[id=40].content": {
+      "pl": "Zamykam drzwi, Heathcliff. Nie zasługujesz, żeby tu wejść.",
+      "kr_sha256": "5c3cf0ceb40312197ca45cd43f76b1521a65e255ff23094dcc130c39b300897f",
+      "en_sha256": "ec8e28c61a48cd02b3f019979823ce79c94e72c5d22cebc1f1c8903377e616ac"
+    },
+    "dataList[id=41].content": {
+      "pl": "Myślisz, że ktoś taki jak ty ma prawo siadać przy jednym stole z moją rodziną?",
+      "kr_sha256": "f868cc5e08727f1c8b7764bab297e7edf895bb5beaaa887462d649b7a045d7ef",
+      "en_sha256": "5f3cb354ccd63ae1f898abad82f063c3c692f68c27dc6a8372d16766a45b5ca0"
+    },
+    "dataList[id=42].content": {
+      "pl": "Siedź grzecznie w stodole. Jak cię przyłapię, że bez pozwolenia zszedłeś do salonu…",
+      "kr_sha256": "4888aad7041cd2041f791b7e9b8e8b0311500db20f438145ea9d8f333623c133",
+      "en_sha256": "49d4efcac232dfc5afd9113cc36901d2c2036d36dc97ef8e43e99648553e7a99"
+    },
+    "dataList[id=43].content": {
+      "pl": "Od Heathcliffa niczym echo dobiega dawny głos Hindleya.",
+      "kr_sha256": "7a62b59f7f9a113fc0e261caaf361cc11583098c594ba31e506822a12124db38",
+      "en_sha256": "379beb50849099421a07ced72151b7ec755c4ea440379897f6b6e73bb49cfdb5"
+    },
+    "dataList[id=44].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=45].content": {
+      "pl": "Może zemsta przyjdzie łatwiej, niż się wydaje.",
+      "kr_sha256": "c9b25e2ac43589ac1bfc7540ee3d177eed217750962b159fcbeb2e65b5400b40",
+      "en_sha256": "2a488a17de2e2a10320cc93ab8c3e2d31fcc02acff1c2f60fa4d461ef81eceb1"
+    },
+    "dataList[id=46].content": {
+      "pl": "Jeśli udamy, że nie widzimy tu Hindleya, i po prostu przejdziemy obok, Josephine i Butlerzy nie zostawią go w spokoju,",
+      "kr_sha256": "87d84492fe7858987cc6fb857a7bd929c12d558025d7d1b2a1a83742329a4348",
+      "en_sha256": "10e1dbdb1a980de79c244f8c7c4acbe8ddd2da369bfd79241dfcc5b80ad0438a"
+    },
+    "dataList[id=47].content": {
+      "pl": "a choćby Hindley trochę umiał się bić, kto wie, jak długo wytrzyma bez swoich ludzi.",
+      "kr_sha256": "f883dcbe850824c3e1aa3bf25787081666d156067eb94f64cb045144ef004e1b",
+      "en_sha256": "91460ca71b5392fef0195039c83bc1d237ec0ac16b23997441640c84f2ca7afc"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ha…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "cbfccd52d8c040fd2d38ed55a6c0db7723fe60368c70e55c5dbf6ede13774808"
+    },
+    "dataList[id=49].content": {
+      "pl": "Poczułem, że Heathcliff odwraca się lekko i na mnie patrzy.",
+      "kr_sha256": "35ccaa1ca3bc7884c35484a35982ce1b7d5a7c9d03e6ff5eeb3ad6049c0fc993",
+      "en_sha256": "ce8d987b3c4adac049f71480fccd42cc1f189b09c5197f2dae7a1d2109ab001a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Niech Hindley lepiej wszystko wyśpiewa. Co Hindley zrobił z tą rezydencją?",
+      "kr_sha256": "5890bfc95c734194a123224d646054a20945bc897fe16b2d875bde9a895a7e49",
+      "en_sha256": "4b7c245eb12e0b379c6d988708772f4f12aa7ac8651406aaa4d1d0e66ad04f6c"
+    },
+    "dataList[id=50].content": {
+      "pl": "Pewnie… myśli o tym samym.",
+      "kr_sha256": "77d496b0431214f23ff03746929cdd08f0fe1e814235827c38407244cc962f64",
+      "en_sha256": "3b5493a9c485f2f892d5f4cb6074ce46adf9f73458745fde2b743ef83ba3ac15"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Zegarowy Łbie. Nie zrobię tak, jak myślisz.",
+      "kr_sha256": "19a211370196ed2d28b7e2c50a0c8bfd28779c3035a5cc65988f99ad1bc9527e",
+      "en_sha256": "077f6ee81e348d480cb83871862b2a551c84f947c30782ef9890e265ab11e13f"
+    },
+    "dataList[id=52].content": {
+      "pl": "<…Nie zrobisz?>",
+      "kr_sha256": "27d623a772e6a6b6d4dbad3c55037b2b1fcc469411ff5b8d66ac7e265bf02776",
+      "en_sha256": "f5f46489fb76abd70cf9c44ef5bf84d8a9f6dd1d7cc4712530a9e45f33f884d9"
+    },
+    "dataList[id=53].content": {
+      "pl": "Nie…",
+      "kr_sha256": "5ffdd5377f623fc19a5803951fb05d10b80f290e336c47e11cbf55c1e02c13a8",
+      "en_sha256": "6ce6d390d649765e1eabf90ea653d7fe1736c9ac9ba2c188434a0490f4235c78"
+    },
+    "dataList[id=54].content": {
+      "pl": "Cathy… nie chciałaby, żebym zostawił tego gnoja na pastwę losu.",
+      "kr_sha256": "056c545b53d132f22c29d630597b3aa6954291ea1a622fdb1e53b7e02b2e3203",
+      "en_sha256": "f4f030417c262e42cef8ed62a71535250df3417ee9b62b6c98fa81630e2f9955"
+    },
+    "dataList[id=5].content": {
+      "pl": "Cholera, sam nie wiem, co się stało!",
+      "kr_sha256": "37c2e02c126790fa0b878709345e5c9cfc007dc7506ea5f43a6b24cf7bba4c0f",
+      "en_sha256": "14335609c6f953f2874f08e51d4431580be02b08d577f45346caaeccd2b2c2fe"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nelly! Zabierz ode mnie te typy!",
+      "kr_sha256": "1db51b5f29bcd5a2c408cce66a91565970245e5d343d4f87e4eb8e164bc11081",
+      "en_sha256": "d9f3bc7dc7341f53044749c2fddcd46519eb753de3e99410e58b883643e02aa1"
+    },
+    "dataList[id=7].content": {
+      "pl": "Co wy tu wyprawiacie?",
+      "kr_sha256": "415fa858ab4fb4559f3e9162e5139fbc3662d3ea8a54b2bfe525f4d78678f92f",
+      "en_sha256": "9ae60eb1f5175164231e98e8d4bbbac1b8db61bc4eee374c57bb10953667bf03"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach… a to ci, Nelly. I ten obwieś z rezydencji z nieproszonymi gośćmi, których przywlókł.",
+      "kr_sha256": "9660b36b5381856217fcad0183ef74db7db9fde9edef5e878695d7e0fbcf654e",
+      "en_sha256": "60681c54b672042d9f59d6cd07970a55e55c0ca8b53f5fcca7bcf5671bf3360c"
+    },
+    "dataList[id=9].content": {
+      "pl": "T-to o nas?",
+      "kr_sha256": "60ea9764b853e89d2f32de9515189dcb946833f0b6e44e97bd27a8cd43417ff1",
+      "en_sha256": "7678e8fa74fe308ba0403a848b498b06d26a08c3fb5bf617269d7f30a0eb12f0"
+    }
+  }
+}

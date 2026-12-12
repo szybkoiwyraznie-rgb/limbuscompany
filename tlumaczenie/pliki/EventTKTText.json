@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=tkt_reward_popup_desc].content": {
-      "pl": "Zdobywaj <color=#c69136>[Zegarek Kieszonkowy]</color> przez:\nukończenia etapów wydarzenia i lochów, pierwsze ukończenia\netapów i lochów Głównej Fabuły oraz Lustrzane Lochy.\n\nW oknie <color=#c69136>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#c69136>[Zegarki Kieszonkowe]</color>.",
+      "pl": "Zdobywaj <color=#c69136>[Zegarek Kieszonkowy]</color> przez:\nukończenia etapów wydarzenia i lochów, pierwsze ukończenia\netapów i lochów Głównej Fabuły oraz Lochy Lustra.\n\nW oknie <color=#c69136>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#c69136>[Zegarki Kieszonkowe]</color>.",
       "kr_sha256": "660b0b2fb6d93f845f25407ebe716258da595914ebc9db00e3287608d8b0c58a",
       "en_sha256": "c97d86892efc3271cee69c4243b6f68b4199de9de4191ac816208ce23309c724",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=tkt_rewardpage_desc].content": {
-      "pl": "Ukończoną każdą etap wydarzenia i loch, zdobywasz\n<color=#c69136>[Zegarek Kieszonkowy]</color>. Możesz go także zdobyć za pierwsze ukończenia etapów i lochów Głównej Fabuły lub Lustrzane Lochy.\n\nUkończywszy etapy wydarzenia, Głównej Fabuły i lochy albo Lustrzane Lochy, z pewnym prawdopodobieństwem zdobędziesz <color=#c69136>[Pęk Zegarków Kieszonkowych]</color>, który od razu zamienia się na 20 <color=#c69136>[Zegarków Kieszonkowych]</color>.\n\nW oknie <color=#c69136>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#c69136>[Zegarki Kieszonkowe]</color>.",
+      "pl": "Ukończoną każdą etap wydarzenia i loch, zdobywasz\n<color=#c69136>[Zegarek Kieszonkowy]</color>. Możesz go także zdobyć za pierwsze ukończenia etapów i lochów Głównej Fabuły lub Lochy Lustra.\n\nUkończywszy etapy wydarzenia, Głównej Fabuły i lochy albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#c69136>[Pęk Zegarków Kieszonkowych]</color>, który od razu zamienia się na 20 <color=#c69136>[Zegarków Kieszonkowych]</color>.\n\nW oknie <color=#c69136>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#c69136>[Zegarki Kieszonkowe]</color>.",
       "kr_sha256": "59236e59493408cd477aaa621695da184e51a5faf71762d28bc3430a82172eb6",
       "en_sha256": "8a8a51aaff1ae0fc686113e8929e3aef90d2382943f12d3c60252be83c829234",
       "origin": "ai"
     },
     "dataList[id=tkt_scrap_guide_desc].content": {
-      "pl": "Ukończywszy etapy wydarzenia, Głównej Fabuły oraz lochy albo Lustrzane Lochy, z pewnym prawdopodobieństwem zdobędziesz </color> <color=#c69136>[Pęk Zegarków Kieszonkowych]</color>.\n\n<color=#c69136>[Pęk Zegarków Kieszonkowych]</color> od razu zamienia się na 20 <color=#c69136>[Zegarków Kieszonkowych]</color>.",
+      "pl": "Ukończywszy etapy wydarzenia, Głównej Fabuły oraz lochy albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz </color> <color=#c69136>[Pęk Zegarków Kieszonkowych]</color>.\n\n<color=#c69136>[Pęk Zegarków Kieszonkowych]</color> od razu zamienia się na 20 <color=#c69136>[Zegarków Kieszonkowych]</color>.",
       "kr_sha256": "4af3eb229294d086e2be3d5f52a2f2593f9f0acfaa52c4663936656628d744c2",
       "en_sha256": "dfe2b776a0dd88346719f3122631ea5a3fc55230ddeb4edbd70e666b2083b26e",
       "origin": "ai"

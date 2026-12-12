@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=955001].levelList[level=1].name": {
-      "pl": "Deathedge [絶命]",
+      "pl": "Kres życia",
       "kr_sha256": "f5bece0b4245c62c1abab0d3aecc92ae17b9c4be641b896c4936d4e30ef4ced3",
-      "en_sha256": "c146c1bc4a22dd9a5deb9da9c4486634985d5928334828367b06bc5d1f3b9c3a",
-      "origin": "ai"
+      "en_sha256": "c146c1bc4a22dd9a5deb9da9c4486634985d5928334828367b06bc5d1f3b9c3a"
     },
     "dataList[id=955110].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -49,7 +48,7 @@
       "origin": "ai"
     },
     "dataList[id=955110].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n- Moc Starcia +5 (<color=#ff6000><mark=#ff000040><b><u>maleje o 1 za każde 8 [KarmaOfIndexRien] na tej jednostce, do minimum 0</u></b></mark></color>)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 1 Mang\n- zadaje +20% obrażeń; Moc Końcowa +3\n[WinDuel]\n- zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 3 [Laceration], 1 [Binding] i 1 [Vulnerable]\n[DefeatDuel]\n- zyskuje 4 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 20 Poczytalności\n[EndSkill] kończy tę turę",
+      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n- Moc Starcia +5 (<color=#ff6000><mark=#ff000040><b><u>maleje o 1 za każde 8 [KarmaOfIndexRien] na tej jednostce, do minimum 0</u></b></mark></color>)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 1 Mang\n- zadaje +20% obrażeń; Moc Końcowa +3\n[WinDuel]\n- zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 3\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 3 [Laceration], 1 [Binding] i 1 [Vulnerable]\n[DefeatDuel]\n- zyskuje 4 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 20 Poczytalności\n[EndSkill] kończy tę turę",
       "kr_sha256": "c9e07b2b8790fc57e97936d865a59a068fc43f153a048747adb20c53d29a1358",
       "en_sha256": "bf6e555336f92f9859021a39bd376935145345c047669fab0a7504b0375e51fe",
       "origin": "ai"
@@ -57,8 +56,7 @@
     "dataList[id=955110].levelList[level=1].name": {
       "pl": "Furioso-Replica",
       "kr_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705",
-      "en_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705",
-      "origin": "ai"
+      "en_sha256": "9e916c4cdfc4117ae7cae6759f0bf7dde7c0bffa81c28c12d9c715f03c5a3705"
     },
     "dataList[id=955207].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 [Sinking]",
@@ -97,16 +95,15 @@
       "origin": "ai"
     },
     "dataList[id=955207].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Uderzenie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Uderzenia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Uderzenia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Uderzenia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Uderzenia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Uderzenia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] podnosi Próg Oszołomienia celu o 25\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Uderzenie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Uderzenia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Uderzenia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Uderzenia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Uderzenia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Uderzenia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] podnosi Próg Przełamania celu o 25\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
       "kr_sha256": "7b4eaa7db782eab96bb644ab2315c8647e4fa6cf915f2b0f2baac669f394477f",
       "en_sha256": "c13492de7c2bf0912bcb2eb6d074930ea30ba238243c728cdb28ac9751da0976",
       "origin": "ai"
     },
     "dataList[id=955207].levelList[level=1].name": {
-      "pl": "Zniszcz Dźwięk, Rozgnieć Płasko Myśl",
+      "pl": "Roztrzaskaj dźwięk, zgnieć myśl na płasko",
       "kr_sha256": "80dc6a283493dbe4cc5def40b544f94806ca45c07e53789a1fc87e7b161fb140",
-      "en_sha256": "b19429dd6cdc1b763ddd4a6164d8c60ac6c5d2e5be772991817fc40886240d78",
-      "origin": "ai"
+      "en_sha256": "b19429dd6cdc1b763ddd4a6164d8c60ac6c5d2e5be772991817fc40886240d78"
     },
     "dataList[id=955208].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 [Sinking]",
@@ -145,16 +142,15 @@
       "origin": "ai"
     },
     "dataList[id=955208].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Przebicie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Przebicia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Przebicia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Przebicia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Przebicia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Przebicia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] zyskuje 2 [AttackDmgUp] w następnej turze\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Przebicie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Przebicia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Przebicia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Przebicia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Przebicia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Przebicia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] zyskuje 2 [AttackDmgUp] w następnej turze\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
       "kr_sha256": "c3cb90d7d810d963efe76561914750b560cebdbde983f9dc0732e63ca4312978",
       "en_sha256": "097f7ce11ebfd57cd933bf87a4ef8c9d0788108f341299a7d66bc5dc22cce433",
       "origin": "ai"
     },
     "dataList[id=955208].levelList[level=1].name": {
-      "pl": "Przebij Serce Ciszy, Przeniknij Pamięć",
+      "pl": "Pchnij w serce ciszy, przeszyj wspomnienie",
       "kr_sha256": "4640b49d5b5051392fd290ccbe670b872fd6cb497bd87656b2116c10f01a9ee5",
-      "en_sha256": "ddaaef63f995a89586477f316db257ee1ef8a5ac18f44eee5e8666411f9a0dce",
-      "origin": "ai"
+      "en_sha256": "ddaaef63f995a89586477f316db257ee1ef8a5ac18f44eee5e8666411f9a0dce"
     },
     "dataList[id=955209].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] zyskuje 3 [Breath]",
@@ -193,16 +189,15 @@
       "origin": "ai"
     },
     "dataList[id=955209].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Ścięcie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Ścięcia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Ścięcia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Ścięcia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Ścięcia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Ścięcia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] Moc Końcowa +3\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\njeżeli ta jednostka ma [BlackNightmare]:\n- wszystkie monety zmieniają się w [SuperCoin]y\n- <color=#ff6000><mark=#ff000040><b><u>gdy toczy Starcie z Umiejętnością inną niż Ścięcie</u></b></mark></color>, Moc Monet +2 i zadaje +50% obrażeń\n- przy przegranej Starcia z Umiejętnością Ścięcia:\n  - Moc Monet -2 i zadaje -50% obrażeń\n  - obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n\nbroń Ścięcia pojawia się częściej\n- przy 75+ [KarmaOfIndexRien_2Phase], broń Ścięcia pojawia się rzadziej\n- przy 150+ [KarmaOfIndexRien_2Phase], broń Ścięcia pojawia się jeszcze rzadziej\nefekty zależą od typu ataku używanej broni\n- broń Ścięcia zadaje +60% obrażeń\n- broń innego typu zadaje -30% obrażeń\n[WhenUse] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[WinDuel] Moc Końcowa +3\n- przy 150+ [KarmaOfIndexRien_2Phase], ten efekt nie aktywuje się",
       "kr_sha256": "a4d530be7e505495b70b501ed74bb18e4c5dbfab73dd3df4fff6b64934c4ebb8",
       "en_sha256": "e9c5eb9b60f6b8b026e1e9b66b7dba2fbc0ccca5e23a8d68e671fff965e8e0a5",
       "origin": "ai"
     },
     "dataList[id=955209].levelList[level=1].name": {
-      "pl": "Z Naostrzoną Tajemnicą, Utnij Formę",
+      "pl": "Wytnij kształt ostro wykutym sekretem",
       "kr_sha256": "5f7660988b20bb9d4611d8eff15f789b5f24bea4c1d84d6884b13a1a66645f57",
-      "en_sha256": "eec0c104681a5a7ed54aabe6e4c2511200cafdaedb79ba93e19c5d6508d65f3e",
-      "origin": "ai"
+      "en_sha256": "eec0c104681a5a7ed54aabe6e4c2511200cafdaedb79ba93e19c5d6508d65f3e"
     },
     "dataList[id=955210].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -229,7 +224,7 @@
       "origin": "ai"
     },
     "dataList[id=955210].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 6 [Breath] i zwiększa Licznik [Breath] o 6\n- Moc Starcia +10 (<color=#ff6000><mark=#ff000040><b><u>maleje o 1 za każde 8 [KarmaOfIndexRien_2Phase] na tej jednostce</u></b></mark></color>)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 2 Mangi\n- zadaje +40% obrażeń; Moc Końcowa +5\n[WinDuel]\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 4 [Laceration], 2 [Binding] i 2 [Vulnerable]\n[DefeatDuel]\n- zyskuje 6 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 25 Poczytalności\n[EndSkill] kończy tę turę",
+      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 6 [Breath] i zwiększa Licznik [Breath] o 6\n- Moc Starcia +10 (<color=#ff6000><mark=#ff000040><b><u>maleje o 1 za każde 8 [KarmaOfIndexRien_2Phase] na tej jednostce</u></b></mark></color>)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 2 Mangi\n- zadaje +40% obrażeń; Moc Końcowa +5\n[WinDuel]\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 4 [Laceration], 2 [Binding] i 2 [Vulnerable]\n[DefeatDuel]\n- zyskuje 6 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 25 Poczytalności\n[EndSkill] kończy tę turę",
       "kr_sha256": "58f43f7ba70dbbf2a4fdb6d467d7e1c33e0bd2dd8dbcef93b97789024103d60b",
       "en_sha256": "b742ee258ce5ab10f587a1ce577d86106ba0c0c5ab37e5341d2eb71c01d8d6c4",
       "origin": "ai"
@@ -237,8 +232,7 @@
     "dataList[id=955210].levelList[level=1].name": {
       "pl": "Furioso [Crescendo]",
       "kr_sha256": "d39ac0038107588efa80acba1bf84a5c4d7705753dba2a71cafe59c6b8fa7c27",
-      "en_sha256": "d39ac0038107588efa80acba1bf84a5c4d7705753dba2a71cafe59c6b8fa7c27",
-      "origin": "ai"
+      "en_sha256": "d39ac0038107588efa80acba1bf84a5c4d7705753dba2a71cafe59c6b8fa7c27"
     },
     "dataList[id=955211].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -265,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=955211].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 9 [Breath] i zwiększa Licznik [Breath] o 9\n- Moc Starcia +15 (maleje o 1 za każde 8 [KarmaOfIndexRien_2Phase] na tej jednostce)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 3 Mangi\n- zadaje +60% obrażeń; Moc Końcowa +8\n[WinDuel]\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 5 [Laceration], 3 [Binding] i 3 [Vulnerable]\n[DefeatDuel]\n- zyskuje 8 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Oszołamiają celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 30 Poczytalności\n[EndSkill] kończy tę turę",
+      "pl": "[WideAreaRampage]\n<color=#ff6000><mark=#ff000040><b><u>ta Umiejętność nie aktywuje Umiejętności obronnych celu</u></b></mark></color>\nmoże przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- zyskuje 9 [Breath] i zwiększa Licznik [Breath] o 9\n- Moc Starcia +15 (maleje o 1 za każde 8 [KarmaOfIndexRien_2Phase] na tej jednostce)\n[WhenUse] przy Poczytalności 0 lub wyższej, tworzy 3 Mangi\n- zadaje +60% obrażeń; Moc Końcowa +8\n[WinDuel]\n- po zakończeniu ataku nakłada na wszystkie trafione cele, w następnej turze, 5 [Laceration], 3 [Binding] i 3 [Vulnerable]\n[DefeatDuel]\n- zyskuje 8 [AttackDmgDown] i 9 [Paralysis]\n- obrażenia z tej Umiejętności nie Przełamują celu; przy trafieniu nie aktywuje [Sinking] na celu\n[EndSkill] jeżeli ta Umiejętność utworzyła Mang, traci 30 Poczytalności\n[EndSkill] kończy tę turę",
       "kr_sha256": "f8c42ae7a007bd47e54e7ec39edc236d5be83b7adc4e5d2a5a49894cf338d71d",
       "en_sha256": "a1af1718a3ae08576c8fe33caf71d6f98c6de4965c78160f933969cdf3128905",
       "origin": "ai"
@@ -273,8 +267,7 @@
     "dataList[id=955211].levelList[level=1].name": {
       "pl": "Furioso [Lacrimosa-Crescendo]",
       "kr_sha256": "65bd1a905a705f920d37985005bdb4a399b2b72f49cad05871744b340bf6cba2",
-      "en_sha256": "65bd1a905a705f920d37985005bdb4a399b2b72f49cad05871744b340bf6cba2",
-      "origin": "ai"
+      "en_sha256": "65bd1a905a705f920d37985005bdb4a399b2b72f49cad05871744b340bf6cba2"
     },
     "dataList[id=955401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje obrażenia SP zamiast obrażeń HP",
@@ -289,7 +282,7 @@
       "origin": "ai"
     },
     "dataList[id=955401].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack]\n<color=#ff6000><mark=#ff000040><b><u>oszołomia cel i w następnej turze zamienia go w [LivingSpecimenTheRings]</u></b></mark></color>",
+      "pl": "[OnSucceedAttack]\n<color=#ff6000><mark=#ff000040><b><u>przełamuje cel i w następnej turze zamienia go w [LivingSpecimenTheRings]</u></b></mark></color>",
       "kr_sha256": "ad7ebcf1b25792d46e5b2a95f5451121a4666e125b2549a4af7fcc7bcb6d9561",
       "en_sha256": "f97a453d8da56f9ca0d9dcc66166485cc54c60a304826cbd5c3dcb4d1c40f247",
       "origin": "ai"
@@ -301,10 +294,9 @@
       "origin": "ai"
     },
     "dataList[id=955401].levelList[level=1].name": {
-      "pl": "Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa",
+      "pl": "Instalacja nr 3: “Prowizoryczna klatka żeber”",
       "kr_sha256": "75307f2dc6263faf25fcaa8c0813baeabd9dc17362e0fb4dd29e7e163067fcba",
-      "en_sha256": "5f04c19ce96f11abfe9b0d7bcf80447d12c2e25b3cd591bf3083c01761e10279",
-      "origin": "ai"
+      "en_sha256": "5f04c19ce96f11abfe9b0d7bcf80447d12c2e25b3cd591bf3083c01761e10279"
     },
     "dataList[id=955404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -373,16 +365,15 @@
       "origin": "ai"
     },
     "dataList[id=955404].levelList[level=1].desc": {
-      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction] <color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością ataku</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\nza każdego celu zabitego tą Umiejętnością przywraca 15 Poczytalności\n[StartBattle] zyskuje 4 [Protection]\n[WhenUse] zadaje +3% obrażeń za każde 6 ([Laceration] na głównym celu + [Laceration] na celu drugorzędnym) (maks. 30%)\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] [MineTheRings] wygasa",
+      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction] <color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością ataku</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\nza każdego celu zabitego tą Umiejętnością przywraca 15 Poczytalności\n[StartBattle] zyskuje 4 [Protection]\n[WhenUse] zadaje +3% obrażeń za każde 6 ([Laceration] na głównym celu + [Laceration] na celu drugorzędnym) (maks. 30%)\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] [MineTheRings] wygasa",
       "kr_sha256": "90d9f5778bfe8c895d2d54530025fc1c8a55ba4bb551ce08bf9eec53bd410051",
       "en_sha256": "89f18a8cd760f06d7f67e17a260a0b38e683cac5e8ff007e0b1275684640ffba",
       "origin": "ai"
     },
     "dataList[id=955404].levelList[level=1].name": {
-      "pl": "Melodia Kości Piszczelowej - Anatomizacja Nzanatomizowanego przez Anatomizowane",
+      "pl": "Melodia Tibii - rozebrane rozbiera nierozebrane",
       "kr_sha256": "c5f6bbab8be494d2327aef443220120fc0d3123d85dc00f9e41579382bf76d77",
-      "en_sha256": "e836f2502a7f82112dbae880decfba4d50f4a61a1f6446d1feceac09dbc21e52",
-      "origin": "ai"
+      "en_sha256": "e836f2502a7f82112dbae880decfba4d50f4a61a1f6446d1feceac09dbc21e52"
     },
     "dataList[id=955505].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -451,16 +442,15 @@
       "origin": "ai"
     },
     "dataList[id=955505].levelList[level=1].desc": {
-      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction] <color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością ataku</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)\nnie przechodzi w Oszołamienie przed użyciem tej Umiejętności\nza każdego celu zabitego tą Umiejętnością przywraca 15 Poczytalności\n[StartBattle] zyskuje 4 [Protection]\n[WhenUse] zadaje +3% obrażeń za każde 6 ([Laceration] na głównym celu + [Laceration] na celu drugorzędnym) (maks. 30%)\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] [BoneBladeTheRings] wygasa",
+      "pl": "w turze, w której ta jednostka ma wyposażoną tę Umiejętność, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction] <color=#ff6000><mark=#ff000040><b><u>przy trafieniu Umiejętnością ataku</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)\nnie przechodzi w Przełamanie przed użyciem tej Umiejętności\nza każdego celu zabitego tą Umiejętnością przywraca 15 Poczytalności\n[StartBattle] zyskuje 4 [Protection]\n[WhenUse] zadaje +3% obrażeń za każde 6 ([Laceration] na głównym celu + [Laceration] na celu drugorzędnym) (maks. 30%)\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] [BoneBladeTheRings] wygasa",
       "kr_sha256": "910dba118ebc499d09e220909b228ef4675f6ea64bb7dfa078cabbf11de16862",
       "en_sha256": "768dd4a76c30bce155520c258536dc0f4735a9a56ac22360d2e341b3d8c59894",
       "origin": "ai"
     },
     "dataList[id=955505].levelList[level=1].name": {
-      "pl": "Wyzwolenie Tłumionego Ciała",
+      "pl": "Wyzwolenie stłamszonego ciała",
       "kr_sha256": "901bfbc2f188904d2f634d7f4fb7ab2843e3755470438916a13dafeae2f9065e",
-      "en_sha256": "bb7e127d3689cae7c5c89701baff46a9f42221aad8d7265d02953cdb3c35190c",
-      "origin": "ai"
+      "en_sha256": "bb7e127d3689cae7c5c89701baff46a9f42221aad8d7265d02953cdb3c35190c"
     },
     "dataList[id=955601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -475,10 +465,9 @@
       "origin": "ai"
     },
     "dataList[id=955601].levelList[level=1].name": {
-      "pl": "Broń Mnie",
+      "pl": "Obroń mnie",
       "kr_sha256": "50a39901c097beae4410fc49ff6ee484c53f277764cbcd08bffd0dc0d91fa9f6",
-      "en_sha256": "646347249c2b5cbd2d78b7af19021330a5e4ffaa3fedb6e0b49854c412d56bc6",
-      "origin": "ai"
+      "en_sha256": "646347249c2b5cbd2d78b7af19021330a5e4ffaa3fedb6e0b49854c412d56bc6"
     },
     "dataList[id=955602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -499,16 +488,15 @@
       "origin": "ai"
     },
     "dataList[id=955602].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 i zadaje +5% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -7\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "Moc Końcowa +1 i zadaje +5% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -7\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "91b03d7138485d3b36ef89d7d70fbd29c0a134612bfcdc1d2c9b06003c8a5e51",
       "en_sha256": "eac461d7e19d3f9df4aa678406d39325050ff33430e9e93ad0873851ccceef27",
       "origin": "ai"
     },
     "dataList[id=955602].levelList[level=1].name": {
-      "pl": "Baw się Ze Mną!",
+      "pl": "Pobaw się ze mną!",
       "kr_sha256": "cc01238d7c35638a9320c0d288e73bc7a3f869ca8b09103601ae4b17dd6ff2e9",
-      "en_sha256": "525f7b2e882ab690890011bcbde9b59eb93f09feb46a2207521845caf29b1c16",
-      "origin": "ai"
+      "en_sha256": "525f7b2e882ab690890011bcbde9b59eb93f09feb46a2207521845caf29b1c16"
     },
     "dataList[id=955603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -523,16 +511,15 @@
       "origin": "ai"
     },
     "dataList[id=955603].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 i zadaje +10% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -8\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "Moc Końcowa +1 i zadaje +10% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -8\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "0d04c17324aabe91b24aefe56e0065a63c3a30ae4384c8389638b9acb47d73b6",
       "en_sha256": "93726adc50fe0acf6e54e148b9238ebc117a4f296807e96b4b1465be2a204d54",
       "origin": "ai"
     },
     "dataList[id=955603].levelList[level=1].name": {
-      "pl": "Jas!",
+      "pl": "Hop!",
       "kr_sha256": "a7936480a203ea67b8d85998c8dca42449df9fb28848787495955fb37c4852bb",
-      "en_sha256": "c34da054db33421f7221d32975777e2591520a3b0ba67e140b303ec5d0f128cb",
-      "origin": "ai"
+      "en_sha256": "c34da054db33421f7221d32975777e2591520a3b0ba67e140b303ec5d0f128cb"
     },
     "dataList[id=955604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -553,16 +540,15 @@
       "origin": "ai"
     },
     "dataList[id=955604].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 i zadaje +5% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -10\n[DefeatDuel] obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "Moc Końcowa +1 i zadaje +5% obrażeń za każdego pokonanego sojusznika w tej walce\n[DefeatDuel] Moc Bazowa -10\n[DefeatDuel] obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "9b4fbc04ea30f0cd5973e971c3ed4c0b11d319d96551d83d808ad41a6fa36314",
       "en_sha256": "070c2a60d79155a1147742a963c8c1d44d9a5c4b17d77fb1f686ce62444a8eaa",
       "origin": "ai"
     },
     "dataList[id=955604].levelList[level=1].name": {
-      "pl": "Lubisz Lalki?",
+      "pl": "Lubisz lalki?",
       "kr_sha256": "0befb33cca511599e9d24e5b4fc43b964829255ff4d29066cc615ba1a157b646",
-      "en_sha256": "0f3092d9f7e1a10c5a17c730cf855c775d6208d3e8a69f14bb759eb4403eec65",
-      "origin": "ai"
+      "en_sha256": "0f3092d9f7e1a10c5a17c730cf855c775d6208d3e8a69f14bb759eb4403eec65"
     },
     "dataList[id=955605].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -589,16 +575,15 @@
       "origin": "ai"
     },
     "dataList[id=955605].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli to atak bez kontr lub ta Umiejętność przegrywa Starcie, zadaje +300% obrażeń</u></b></mark></color>\n[StartDuel] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [ResultReduction], Moc Starcia +20</u></b></mark></color>\n[WinDuel] ta Umiejętność nie aktywuje Umiejętności obronnej celu\n[WinDuel] kończy tę Umiejętność i używa na celu „You Win...\"",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>jeżeli to atak bez kontr lub ta Umiejętność przegrywa Starcie, zadaje +300% obrażeń</u></b></mark></color>\n[StartDuel] <color=#ff6000><mark=#ff000040><b><u>jeżeli cel ma [ResultReduction], Moc Starcia +20</u></b></mark></color>\n[WinDuel] ta Umiejętność nie aktywuje Umiejętności obronnej celu\n[WinDuel] kończy tę Umiejętność i używa na celu „Wygrałeś…\"",
       "kr_sha256": "2fbf6260e71b270c173bab9b5c35b12e1c7b3260928988e01a8c788f87fbbd8e",
       "en_sha256": "64b9663cd2f3bd159e3af2cb8ac27b001cdee59edd8a4eea1e817b3f98554b47",
       "origin": "ai"
     },
     "dataList[id=955605].levelList[level=1].name": {
-      "pl": "Ja Graję Nożyczki. A Ty?",
+      "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
-      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c",
-      "origin": "ai"
+      "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
     "dataList[id=955606].levelList[level=1].desc": {
       "pl": "[CantDuel]\nta Umiejętność ma następujące właściwości:\n- nie aktywuje Umiejętności obronnych\n- jej atak nie trafia\n[WhenUse] nakłada 2 [AttackUp] na cel w następnej turze\n[EndSkill] przywraca (Moc Końcowa tej monety x 5) HP dwóm Grzesznikom z najniższym aktualnym HP",
@@ -607,10 +592,9 @@
       "origin": "ai"
     },
     "dataList[id=955606].levelList[level=1].name": {
-      "pl": "Wygrałeś...",
+      "pl": "Wygrałeś…",
       "kr_sha256": "c2d6253557fc1856b4d518e23c412ce070baf74987cd5869173d9d6788163202",
-      "en_sha256": "91853e29611f7eb96dd545a82665e160adffb669b8155baf79e625088e80b047",
-      "origin": "ai"
+      "en_sha256": "91853e29611f7eb96dd545a82665e160adffb669b8155baf79e625088e80b047"
     },
     "dataList[id=955607].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -637,16 +621,15 @@
       "origin": "ai"
     },
     "dataList[id=955607].levelList[level=1].desc": {
-      "pl": "ta Umiejętność nie aktywuje Umiejętności obronnych i można ją przeprowadzić w Starcie niezależnie od Szybkości\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>zadaje o 90% mniej obrażeń celom z wyposażoną Umiejętnością obronną</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>[StartDuel] Moc Końcowa +20</u></b></mark></color>\n[WinDuel] zadaje +100% obrażeń\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Oszołamiają celu\n[DefeatDuel] w następnej turze wszystkie Części przechodzą w Oszołamienie\n[EndSkill] kończy tę turę",
+      "pl": "ta Umiejętność nie aktywuje Umiejętności obronnych i można ją przeprowadzić w Starcie niezależnie od Szybkości\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>zadaje o 90% mniej obrażeń celom z wyposażoną Umiejętnością obronną</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>[StartDuel] Moc Końcowa +20</u></b></mark></color>\n[WinDuel] zadaje +100% obrażeń\n[DefeatDuel] zadaje o 90% mniej obrażeń, a obrażenia z tej Umiejętności nie Przełamują celu\n[DefeatDuel] w następnej turze wszystkie Części przechodzą w Przełamanie\n[EndSkill] kończy tę turę",
       "kr_sha256": "68e3ca5b8a394d431d73ac129312b5279836736e5b16c67a2c62c27051a16491",
       "en_sha256": "43fbde32e946aee21bed6682d4b0b147f343e55fe62d46203f3808de7baebe84",
       "origin": "ai"
     },
     "dataList[id=955607].levelList[level=1].name": {
-      "pl": "Bawmy się Razem Zawsze~!",
+      "pl": "Bawmy się razem na zawsze~!",
       "kr_sha256": "d78809f0804f123dd22eaed165a2c3d013a9e2203ea7d75937b427c7ae5f1ba4",
-      "en_sha256": "c5ff67bfafa490834ae85ccb344f33bf209a48869742046d962b8c6488d09ed3",
-      "origin": "ai"
+      "en_sha256": "c5ff67bfafa490834ae85ccb344f33bf209a48869742046d962b8c6488d09ed3"
     },
     "dataList[id=956301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Combustion]",
@@ -679,10 +662,9 @@
       "origin": "ai"
     },
     "dataList[id=956301].levelList[level=1].name": {
-      "pl": "Chaos Uderzeń",
+      "pl": "Chaotyczny atak",
       "kr_sha256": "15c37b14162e9f2e4a81fdad451cd01b40cf872e16b44bba3d0c639eb37727d6",
-      "en_sha256": "6e182e6251054020ee0804ad3dba17b7b128058beed7abb18f8b453d33dd1612",
-      "origin": "ai"
+      "en_sha256": "6e182e6251054020ee0804ad3dba17b7b128058beed7abb18f8b453d33dd1612"
     },
     "dataList[id=956302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik [Combustion] celu o 1",
@@ -715,10 +697,9 @@
       "origin": "ai"
     },
     "dataList[id=956302].levelList[level=1].name": {
-      "pl": "Pulweryzacja",
+      "pl": "Zmiażdżenie",
       "kr_sha256": "3ccee3fbca67f6101965d1850f89637020b59580927cf6feafcdaf385d52c643",
-      "en_sha256": "d18ad91357f7bb8ae63aa1d1f47b5d1617a407f2361840bd04505eea5a5f29e2",
-      "origin": "ai"
+      "en_sha256": "d18ad91357f7bb8ae63aa1d1f47b5d1617a407f2361840bd04505eea5a5f29e2"
     },
     "dataList[id=956303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -733,10 +714,9 @@
       "origin": "ai"
     },
     "dataList[id=956303].levelList[level=1].name": {
-      "pl": "Pierwsze Ruchy Płodu",
+      "pl": "Pierwsze poruszenia",
       "kr_sha256": "78dec8ad9b06667703f4fb1a6c0dd4205a7fdb5860a18338941dda4ed6539f1c",
-      "en_sha256": "5fb39afcbaabaa04e8bc1a7010cb6395bec2d482c26e284cae699aac66ede736",
-      "origin": "ai"
+      "en_sha256": "5fb39afcbaabaa04e8bc1a7010cb6395bec2d482c26e284cae699aac66ede736"
     },
     "dataList[id=956304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -751,10 +731,9 @@
       "origin": "ai"
     },
     "dataList[id=956304].levelList[level=1].name": {
-      "pl": "Splątany Żywot - Regres",
+      "pl": "Splątane żywoty - Powrót",
       "kr_sha256": "26f92ae6cf2b7c5bda1563781df34e3cc4db6f4f8d670244a8e6cc7261765939",
-      "en_sha256": "fffa333740b8f8cc8a2c65fea7e63ab6d4b57fb91e11b46c94692e9bc73909d8",
-      "origin": "ai"
+      "en_sha256": "fffa333740b8f8cc8a2c65fea7e63ab6d4b57fb91e11b46c94692e9bc73909d8"
     },
     "dataList[id=956305].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -769,10 +748,9 @@
       "origin": "ai"
     },
     "dataList[id=956305].levelList[level=1].name": {
-      "pl": "Splątany Żywot - Objawienie",
+      "pl": "Splątane żywoty - Objawienie",
       "kr_sha256": "36993f0b8410b57b87f58d0e192b40dda7d184efcde36e3ab1e1f6108ff1273c",
-      "en_sha256": "0214dd5f86495a511a75bf52544498e76f43c1bb0cdadb916f0a21affe505de9",
-      "origin": "ai"
+      "en_sha256": "0214dd5f86495a511a75bf52544498e76f43c1bb0cdadb916f0a21affe505de9"
     },
     "dataList[id=956306].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -787,10 +765,9 @@
       "origin": "ai"
     },
     "dataList[id=956306].levelList[level=1].name": {
-      "pl": "Splątany Żywot - Nadejście",
+      "pl": "Splątane żywoty - Nadejście",
       "kr_sha256": "9b25a822e2143d0d803f6aba7dabfb0be34c288447aa1ce447dc0104546a3e17",
-      "en_sha256": "faf5e68a55691b549b9a7f65d188dcc05caad9cadbcd1504c842f10961efee1f",
-      "origin": "ai"
+      "en_sha256": "faf5e68a55691b549b9a7f65d188dcc05caad9cadbcd1504c842f10961efee1f"
     },
     "dataList[id=956401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -807,8 +784,7 @@
     "dataList[id=956401].levelList[level=1].name": {
       "pl": "Przepoczwarzenie",
       "kr_sha256": "c0afa7f8d1922ba29438242cbd62717dae5e1e1269acf160c4ea38f1a2aa62bb",
-      "en_sha256": "80bc9aa353953892c1bc27ab38d5cd044da256451bbef4e97a3ab875c7957c96",
-      "origin": "ai"
+      "en_sha256": "80bc9aa353953892c1bc27ab38d5cd044da256451bbef4e97a3ab875c7957c96"
     },
     "dataList[id=956501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -825,8 +801,7 @@
     "dataList[id=956501].levelList[level=1].name": {
       "pl": "Przepoczwarzenie",
       "kr_sha256": "c0afa7f8d1922ba29438242cbd62717dae5e1e1269acf160c4ea38f1a2aa62bb",
-      "en_sha256": "80bc9aa353953892c1bc27ab38d5cd044da256451bbef4e97a3ab875c7957c96",
-      "origin": "ai"
+      "en_sha256": "80bc9aa353953892c1bc27ab38d5cd044da256451bbef4e97a3ab875c7957c96"
     },
     "dataList[id=956601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -843,8 +818,7 @@
     "dataList[id=956601].levelList[level=1].name": {
       "pl": "Przepoczwarzenie",
       "kr_sha256": "c0afa7f8d1922ba29438242cbd62717dae5e1e1269acf160c4ea38f1a2aa62bb",
-      "en_sha256": "80bc9aa353953892c1bc27ab38d5cd044da256451bbef4e97a3ab875c7957c96",
-      "origin": "ai"
+      "en_sha256": "80bc9aa353953892c1bc27ab38d5cd044da256451bbef4e97a3ab875c7957c96"
     },
     "dataList[id=956701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Combustion]",
@@ -877,10 +851,9 @@
       "origin": "ai"
     },
     "dataList[id=956701].levelList[level=1].name": {
-      "pl": "Chaos Uderzeń",
+      "pl": "Chaotyczny atak",
       "kr_sha256": "15c37b14162e9f2e4a81fdad451cd01b40cf872e16b44bba3d0c639eb37727d6",
-      "en_sha256": "6e182e6251054020ee0804ad3dba17b7b128058beed7abb18f8b453d33dd1612",
-      "origin": "ai"
+      "en_sha256": "6e182e6251054020ee0804ad3dba17b7b128058beed7abb18f8b453d33dd1612"
     },
     "dataList[id=956702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik [Combustion] celu o 1",
@@ -913,10 +886,9 @@
       "origin": "ai"
     },
     "dataList[id=956702].levelList[level=1].name": {
-      "pl": "Pulweryzacja",
+      "pl": "Zmiażdżenie",
       "kr_sha256": "3ccee3fbca67f6101965d1850f89637020b59580927cf6feafcdaf385d52c643",
-      "en_sha256": "d18ad91357f7bb8ae63aa1d1f47b5d1617a407f2361840bd04505eea5a5f29e2",
-      "origin": "ai"
+      "en_sha256": "d18ad91357f7bb8ae63aa1d1f47b5d1617a407f2361840bd04505eea5a5f29e2"
     },
     "dataList[id=956703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -955,10 +927,9 @@
       "origin": "ai"
     },
     "dataList[id=956703].levelList[level=1].name": {
-      "pl": "Rozgardiasz",
+      "pl": "Zgiełk",
       "kr_sha256": "b7875b32d8b75be754dc8952b30596e02059e24f0eb1463716d86f765f963da3",
-      "en_sha256": "982a6814743a9975359fe4d5455332e192661092ca7ad32ca464c17064512d33",
-      "origin": "ai"
+      "en_sha256": "982a6814743a9975359fe4d5455332e192661092ca7ad32ca464c17064512d33"
     },
     "dataList[id=956704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Combustion] i zwiększa Licznik [Combustion] o 1",
@@ -973,16 +944,15 @@
       "origin": "ai"
     },
     "dataList[id=956704].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Combustion] na celu (maks. 6)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Combustion] na celu (maks. 6)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "768729ca7319c4d5a165696ebe38d0d4e85bbc21d6cf37e278acc02efcbffa54",
       "en_sha256": "1ca482b5fac3545b57ef3868dce648ac2bfa1012370a4db8cf01a3cad06e7209",
       "origin": "ai"
     },
     "dataList[id=956704].levelList[level=1].name": {
-      "pl": "Kucie i Odlewanie",
+      "pl": "Kucie i odlew",
       "kr_sha256": "60a962644a3ebf84482c4e4816915f9b8bdc258d8b768b8df29826234ab25f5f",
-      "en_sha256": "561a919ce9412745209cd856f1f7133b2e80ae019691d20336eeda09e49c1b39",
-      "origin": "ai"
+      "en_sha256": "561a919ce9412745209cd856f1f7133b2e80ae019691d20336eeda09e49c1b39"
     },
     "dataList[id=956705].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa Licznik [Combustion] celu o 2",
@@ -1015,16 +985,15 @@
       "origin": "ai"
     },
     "dataList[id=956705].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Combustion] na głównym celu (maks. 6)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPastActivate] x 2)% obrażeń</u></b></mark></color> (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Combustion] na głównym celu (maks. 6)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPastActivate] x 2)% obrażeń</u></b></mark></color> (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "1939561bb1246a476a0b67c710abe379373dff44b9e5805c2cfd8b761df47c46",
       "en_sha256": "0f05ded11b35851a9a247d98d3981d633ebce9920190b726fa77a7932016a957",
       "origin": "ai"
     },
     "dataList[id=956705].levelList[level=1].name": {
-      "pl": "Spalenie",
+      "pl": "Spopielenie",
       "kr_sha256": "3fb10eaed7e1848bb61151dece7a17d41e71078dbc06d07d3f88030abf13dc33",
-      "en_sha256": "913ae163503ad75297c6bba664552b4686f486536b8263e287182287df32a4a5",
-      "origin": "ai"
+      "en_sha256": "913ae163503ad75297c6bba664552b4686f486536b8263e287182287df32a4a5"
     },
     "dataList[id=956706].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1081,16 +1050,15 @@
       "origin": "ai"
     },
     "dataList[id=956706].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 za każde 6 [Combustion] na głównym celu (maks. 6)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPastActivate] x 4)% obrażeń</u></b></mark></color> (maks. 120%)\n[WinDuel] zyskuje 5 [StackPastActivate]\n[DefeatDuel]\n- zmniejsza [StackPastActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 4 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 za każde 6 [Combustion] na głównym celu (maks. 6)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPastActivate] x 4)% obrażeń</u></b></mark></color> (maks. 120%)\n[WinDuel] zyskuje 5 [StackPastActivate]\n[DefeatDuel]\n- zmniejsza [StackPastActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 4 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "a0ed8d28c1ba61ac4364ddaf4ba3f68dbe3921730cc084af75478c456bdd8776",
       "en_sha256": "6e7bbdbc62019217b29a9ecfa692306b910153ac60cc2188241e82ac197b6b55",
       "origin": "ai"
     },
     "dataList[id=956706].levelList[level=1].name": {
-      "pl": "Kalpāgni",
+      "pl": "Ogień kalpy",
       "kr_sha256": "6dde3d8777129af80e557c7a5af412d61da129625d1bb7bf24a28e04b5e6d62b",
-      "en_sha256": "18b5fb7d0f9ee51789bc08b9dadbec163b22c720081d4921d4f91fb1a04b7fa3",
-      "origin": "ai"
+      "en_sha256": "18b5fb7d0f9ee51789bc08b9dadbec163b22c720081d4921d4f91fb1a04b7fa3"
     },
     "dataList[id=956707].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 1 [Breath] i zwiększa Licznik [Breath] o 1",
@@ -1105,16 +1073,15 @@
       "origin": "ai"
     },
     "dataList[id=956707].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 i zadaje +10% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[BeforeAttack] zyskuje 2 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 i zadaje +10% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[BeforeAttack] zyskuje 2 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "422ab6bade76f7488675754f27486c1f03c4df0a81b709487373ab0379bc2260",
       "en_sha256": "214153d371e3c2ecff4c2e42801604a4172ee2a193086a21e47c3f0d6c9b8023",
       "origin": "ai"
     },
     "dataList[id=956707].levelList[level=1].name": {
-      "pl": "Anitya",
+      "pl": "Nietrwałość",
       "kr_sha256": "b28b6ad4b16a6d0c905e053577c7a65d30824fe31ce8b2f07b2647a8c8ba98af",
-      "en_sha256": "ab9d3a0da62bcdf134e8b07157ddfff120ec2271fb2f0920ef23034e176ab3f7",
-      "origin": "ai"
+      "en_sha256": "ab9d3a0da62bcdf134e8b07157ddfff120ec2271fb2f0920ef23034e176ab3f7"
     },
     "dataList[id=956708].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zyskuje +1 Licznika [Breath]",
@@ -1165,16 +1132,15 @@
       "origin": "ai"
     },
     "dataList[id=956708].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 i zadaje +10% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 60%)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPresentActivate] x 2)% obrażeń</u></b></mark></color> (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[BeforeAttack] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 i zadaje +10% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 60%)\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPresentActivate] x 2)% obrażeń</u></b></mark></color> (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[BeforeAttack] zyskuje 3 [Breath] i zwiększa Licznik [Breath] o 2\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "0853babb5a44b69d3b9cca8b2478c5f9786fbe22245571915ee2e24203c936b1",
       "en_sha256": "548b223f396d8d412970f9f53804b0469b41546ebba8932e6ff834cc967e0e3a",
       "origin": "ai"
     },
     "dataList[id=956708].levelList[level=1].name": {
-      "pl": "Przebicie Nieba",
+      "pl": "Przebicie nieba",
       "kr_sha256": "6c7ff857849c8f2863b6872a4ee99a2529e6ea053a894d95aabc8f8a07c1a21a",
-      "en_sha256": "87db34b22c20cc65183f155f13b9e47c6b30251a176e769b7160dc39e56d01e9",
-      "origin": "ai"
+      "en_sha256": "87db34b22c20cc65183f155f13b9e47c6b30251a176e769b7160dc39e56d01e9"
     },
     "dataList[id=956709].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1195,16 +1161,15 @@
       "origin": "ai"
     },
     "dataList[id=956709].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 i zadaje +20% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 120%)\n- zyskuje 4 [Breath] i zwiększa Licznik [Breath] o 4\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPresentActivate] x 4)% obrażeń (maks. 120%)</u></b></mark></color>\n[BeforeAttack] jeżeli Siła [Breath] tej jednostki przekracza 20, zużywa nadwyżkową Siłę [Breath] ponad 20 (do maks. 20), zadając +(zużyte [Breath] x 5)% obrażeń (maks. 100%)\n- nie aktywuje się w razie przegranej Starcia\n[WinDuel] zyskuje 5 [StackPresentActivate]\n[DefeatDuel]\n- zmniejsza [StackPresentActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 1 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Oszołamiony\n[EndSkill] jeżeli cel zginął, ponownie używa tej Umiejętności na celu z najwyższym HP (1 raz na turę)\n- nie aktywuje się w razie przegranej Starcia",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Końcowa +1 i zadaje +20% obrażeń za każde 6 [Breath] na sobie (maks. odpowiednio 6 i 120%)\n- zyskuje 4 [Breath] i zwiększa Licznik [Breath] o 4\n- zadaje <color=#ff6000><mark=#ff000040><b><u>+([StackPresentActivate] x 4)% obrażeń (maks. 120%)</u></b></mark></color>\n[BeforeAttack] jeżeli Siła [Breath] tej jednostki przekracza 20, zużywa nadwyżkową Siłę [Breath] ponad 20 (do maks. 20), zadając +(zużyte [Breath] x 5)% obrażeń (maks. 100%)\n- nie aktywuje się w razie przegranej Starcia\n[WinDuel] zyskuje 5 [StackPresentActivate]\n[DefeatDuel]\n- zmniejsza [StackPresentActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 1 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Przełamany\n[EndSkill] jeżeli cel zginął, ponownie używa tej Umiejętności na celu z najwyższym HP (1 raz na turę)\n- nie aktywuje się w razie przegranej Starcia",
       "kr_sha256": "144c37b9155a296ea00b194e3868ae8ce0b85edd12863c43a8c957b50c08c650",
       "en_sha256": "0c70a5950930da2da9f725ddf85dae5f3b5bd2f213e1871191f1348b527a5be2",
       "origin": "ai"
     },
     "dataList[id=956709].levelList[level=1].name": {
-      "pl": "Zgniot Złych",
+      "pl": "Pogromienie zła",
       "kr_sha256": "d43bba78c3efa40ed344ce00ebe8ba46f9b39f963ccaa7f77169ec40cce30054",
-      "en_sha256": "c1917040d789bfb1680a1306056854fdc8cc5f65d8277e4b5ec88b77ec546e9a",
-      "origin": "ai"
+      "en_sha256": "c1917040d789bfb1680a1306056854fdc8cc5f65d8277e4b5ec88b77ec546e9a"
     },
     "dataList[id=956710].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Laceration] i zwiększa Licznik [Laceration] o 1",
@@ -1219,7 +1184,7 @@
       "origin": "ai"
     },
     "dataList[id=956710].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Laceration] na celu (maks. 6)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Laceration] na celu (maks. 6)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "2063be95f304396912011a479326ac91a91829b7fbfd3fa79ad5b37d41c66a7b",
       "en_sha256": "57d7bb09aa78a768fca5c587412a628616b147ef81026f33df56cdf2b6b10c83",
       "origin": "ai"
@@ -1227,8 +1192,7 @@
     "dataList[id=956710].levelList[level=1].name": {
       "pl": "Korozja",
       "kr_sha256": "bd492cf427085a97234b4b88fa38a460d8150e68290459476e4013aeabe25940",
-      "en_sha256": "8ee2da16f4cbc241e5ff55319a8716f57fc87a6d9a3645e371d8eaab39977df8",
-      "origin": "ai"
+      "en_sha256": "8ee2da16f4cbc241e5ff55319a8716f57fc87a6d9a3645e371d8eaab39977df8"
     },
     "dataList[id=956711].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i zwiększa Licznik [Laceration] o 2",
@@ -1249,16 +1213,15 @@
       "origin": "ai"
     },
     "dataList[id=956711].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\ndopóki toczy Starcie z tą Umiejętnością, <color=#ff6000><mark=#ff000040><b><u>Licznik [Laceration] głównego celu nie spada poniżej 1</u></b></mark></color>\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Laceration] na głównym celu (maks. 6)\n- zadaje +([StackFutureActivate] x 2)% obrażeń (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\ndopóki toczy Starcie z tą Umiejętnością, <color=#ff6000><mark=#ff000040><b><u>Licznik [Laceration] głównego celu nie spada poniżej 1</u></b></mark></color>\n[WhenUse]\n- Moc Starcia +1 za każde 6 [Laceration] na głównym celu (maks. 6)\n- zadaje +([StackFutureActivate] x 2)% obrażeń (maks. 60%)\n- przy poniżej 66% HP druga moneta zmienia się w [SuperCoin]\n- przy poniżej 33% HP wszystkie monety zmieniają się w [SuperCoin]y\n[DefeatDuel] do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "679358ee81f69456e371a9ecd377856725b3b02ffe1753b9edea27584b3de5aa",
       "en_sha256": "52de99085fd4d972dbe34dfb3489f93837b444bc22493467c98cfebe53ca7218",
       "origin": "ai"
     },
     "dataList[id=956711].levelList[level=1].name": {
-      "pl": "Gnilne Wymazanie",
+      "pl": "Gnijąca zagłada",
       "kr_sha256": "b22c55fa7a598385f17375bd556fa8dea334ccdaa145c317598a53faab3c23fb",
-      "en_sha256": "4e161f32460fe4f368a0c0a32baa20bf33d9e2cbaea755393b3844d53190ef23",
-      "origin": "ai"
+      "en_sha256": "4e161f32460fe4f368a0c0a32baa20bf33d9e2cbaea755393b3844d53190ef23"
     },
     "dataList[id=956712].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1297,16 +1260,15 @@
       "origin": "ai"
     },
     "dataList[id=956712].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\ndopóki toczy Starcie z tą Umiejętnością, <color=#ff6000><mark=#ff000040><b><u>Licznik [Laceration] głównego celu nie spada poniżej 1</u></b></mark></color>\n[WhenUse]\n- Moc Końcowa +1 za każde 6 [Laceration] na głównym celu (maks. 6)\n- zadaje +([StackFutureActivate] x 4)% obrażeń (maks. 120%)\n[WinDuel] zyskuje 5 [StackFutureActivate]\n[DefeatDuel]\n- zmniejsza [StackFutureActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 2 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Oszołamiony",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\ndopóki toczy Starcie z tą Umiejętnością, <color=#ff6000><mark=#ff000040><b><u>Licznik [Laceration] głównego celu nie spada poniżej 1</u></b></mark></color>\n[WhenUse]\n- Moc Końcowa +1 za każde 6 [Laceration] na głównym celu (maks. 6)\n- zadaje +([StackFutureActivate] x 4)% obrażeń (maks. 120%)\n[WinDuel] zyskuje 5 [StackFutureActivate]\n[DefeatDuel]\n- zmniejsza [StackFutureActivate] o połowę (zaokrąglone w dół)\n- zyskuje 2 [AttackDmgDown] i 2 [Paralysis]\n- do końca Ataku tą Umiejętnością cel nie może być Przełamany",
       "kr_sha256": "be8824a767d84dc4d6c7f6f60211a1e7374757cfc472f353182678cc3cb1b255",
       "en_sha256": "e6070648bac304bc561cd1939b3a52336a4f46bac0262e18770ead678bb0e4ef",
       "origin": "ai"
     },
     "dataList[id=956712].levelList[level=1].name": {
-      "pl": "Krwisty Kwiat",
+      "pl": "Krwawy kwiat",
       "kr_sha256": "42ea72bbae847197489cbb0885bbff166e89740d42c3ea9d0594daaeff5e1475",
-      "en_sha256": "d847eadf7ca089866e732823056154c5f6e3804fd93e4a9071da078573b243a3",
-      "origin": "ai"
+      "en_sha256": "d847eadf7ca089866e732823056154c5f6e3804fd93e4a9071da078573b243a3"
     },
     "dataList[id=956801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1345,16 +1307,15 @@
       "origin": "ai"
     },
     "dataList[id=956801].levelList[level=1].desc": {
-      "pl": "ta Umiejętność aktywuje się tylko gdy <color=#ff6000><mark=#ff000040><b><u>część „Inverted Scale\" zostanie trafiona jako główny cel</u></b></mark></color>\n[WhenUse] zużywa <color=#ff6000><mark=#ff000040><b><u>wszystkie własne [YesdragonSelfRefraction]</u></b></mark></color> i ponownie używa ostatniej monety (liczba zużytych Stosów) razy (maks. 5)",
+      "pl": "ta Umiejętność aktywuje się tylko gdy <color=#ff6000><mark=#ff000040><b><u>część „Odwrócona Łuska\" zostanie trafiona jako główny cel</u></b></mark></color>\n[WhenUse] zużywa <color=#ff6000><mark=#ff000040><b><u>wszystkie własne [YesdragonSelfRefraction]</u></b></mark></color> i ponownie używa ostatniej monety (liczba zużytych Stosów) razy (maks. 5)",
       "kr_sha256": "03617c1746628d3f572f95adce21ba82e7c9d54128ec85a9e987f6ba92ffedbf",
       "en_sha256": "e82c24d980e62ca7e84d42ff363522241be23610b69e9410fe69048364a15d49",
       "origin": "ai"
     },
     "dataList[id=956801].levelList[level=1].name": {
-      "pl": "Cios w Odwróconą Łuskę [逆鱗之禍]",
+      "pl": "Klęska Odwróconej Łuski",
       "kr_sha256": "87e49aaae13b1324f3ab80bf5f02ef45833805d448ee37f52ac4367265cc7e51",
-      "en_sha256": "71175f6b08139fdfc631935e0ccb8674981e0ef3f19ac872b1cad58a9e009004",
-      "origin": "ai"
+      "en_sha256": "71175f6b08139fdfc631935e0ccb8674981e0ef3f19ac872b1cad58a9e009004"
     },
     "dataList[id=956802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Burst]",
@@ -1369,10 +1330,9 @@
       "origin": "ai"
     },
     "dataList[id=956802].levelList[level=1].name": {
-      "pl": "Błysk Pioruna [閃雷]",
+      "pl": "Błysk gromu",
       "kr_sha256": "71bd4ac37f6705a417993407d12e7e8b4da7c3fdba90478400c39fac6f8f79e6",
-      "en_sha256": "6d31604818c30cdab5adbab47bb7c750930b8f8d3bbc7a8ca8c5f45e8b1d126e",
-      "origin": "ai"
+      "en_sha256": "6d31604818c30cdab5adbab47bb7c750930b8f8d3bbc7a8ca8c5f45e8b1d126e"
     },
     "dataList[id=956803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
@@ -1393,10 +1353,9 @@
       "origin": "ai"
     },
     "dataList[id=956803].levelList[level=1].name": {
-      "pl": "Ryk Smoka [龍聲]",
+      "pl": "Głos smoka",
       "kr_sha256": "d6ef336511b980c4f53c1a84bb598b3b835d888436ce4e60882f898ed05b93cf",
-      "en_sha256": "947f01d5a1ab4b88fb6224ef841535ffa9c275df698b2ace4f21860eda81b276",
-      "origin": "ai"
+      "en_sha256": "947f01d5a1ab4b88fb6224ef841535ffa9c275df698b2ace4f21860eda81b276"
     },
     "dataList[id=956804].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst] i 2 Licznika [Burst]",
@@ -1405,16 +1364,15 @@
       "origin": "ai"
     },
     "dataList[id=956804].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każde 2 [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli cel ma [Binding] lub [Paralysis], Moc Bazowa +2\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przyzywa \"<noparse>Flower-burying Pin</noparse>\" w następnej turze</u></b></mark></color>\n[DefeatDuel] odnawia celowi 5 Poczytalności\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>nie przyzywa \"<noparse>Flower-burying Pin</noparse>\"</u></b></mark></color>, a głowa otrzymuje <color=#ff6000><mark=#ff000040><b><u>stałe obrażenia</u></b></mark></color>",
+      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każde 2 [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli cel ma [Binding] lub [Paralysis], Moc Bazowa +2\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przyzywa \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" w następnej turze</u></b></mark></color>\n[DefeatDuel] odnawia celowi 5 Poczytalności\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>nie przyzywa \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\"</u></b></mark></color>, a głowa otrzymuje <color=#ff6000><mark=#ff000040><b><u>stałe obrażenia</u></b></mark></color>",
       "kr_sha256": "f64dd9435079503ee646d47f884e15416f961736491b977fdabcdd5c936c3706",
       "en_sha256": "3f8a8241ddac17e658df2f23599c8569b07f1800a4024291bbb37dd4aa72b499",
       "origin": "ai"
     },
     "dataList[id=956804].levelList[level=1].name": {
-      "pl": "Opadająca Igła [落針]",
+      "pl": "Spadająca szpila",
       "kr_sha256": "27c719383d9f5b3f05f0b0d7e851b2aae5414cc649d6a4a460096e139c6bc000",
-      "en_sha256": "5dc85bc6e731f7f52a1996d53c1a74e3af737e56ba1e4877ffec28ac5af5bcec",
-      "origin": "ai"
+      "en_sha256": "5dc85bc6e731f7f52a1996d53c1a74e3af737e56ba1e4877ffec28ac5af5bcec"
     },
     "dataList[id=956805].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
@@ -1441,10 +1399,9 @@
       "origin": "ai"
     },
     "dataList[id=956805].levelList[level=1].name": {
-      "pl": "Smoczy Wir [龍卷]",
+      "pl": "Smoczy wir",
       "kr_sha256": "743d211117cdde5960aeadab56ce4c1fa480727aff36c8d4ccbe356dced219b0",
-      "en_sha256": "22c67eb4197a3d752f11330c69422f1d4f98fda4b4f0d67604ccd724ac1f024d",
-      "origin": "ai"
+      "en_sha256": "22c67eb4197a3d752f11330c69422f1d4f98fda4b4f0d67604ccd724ac1f024d"
     },
     "dataList[id=956806].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
@@ -1483,16 +1440,15 @@
       "origin": "ai"
     },
     "dataList[id=956806].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "738fbba6685ff2369e8b4490255c958657396b3fa99f66a4463a4b67b67a193c",
       "en_sha256": "63830f43ef5cd1fb275e938573fa96e418dbf41cf44448a072c7b28634173907",
       "origin": "ai"
     },
     "dataList[id=956806].levelList[level=1].name": {
-      "pl": "Zbierający Deszcz [積雨]",
+      "pl": "Zbierający się deszcz",
       "kr_sha256": "2731cf6759bf00736d3de2d52e97ab64f833b5eabcfcad8db53830cf6c761317",
-      "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab",
-      "origin": "ai"
+      "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab"
     },
     "dataList[id=956807].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Burst] i zwiększa Licznik [Burst] o 3",
@@ -1507,16 +1463,15 @@
       "origin": "ai"
     },
     "dataList[id=956807].levelList[level=1].desc": {
-      "pl": "[CantDuel][CantChangeTarget]\n<color=#ff6000><mark=#ff000040><b><u>wskazuje \"<noparse>Flower-burying Pin</noparse>\" jako cel</u></b></mark></color>\njeżeli \"<noparse>Flower-burying Pin</noparse>\" zginie, ta Umiejętność zostaje anulowana",
+      "pl": "[CantDuel][CantChangeTarget]\n<color=#ff6000><mark=#ff000040><b><u>wskazuje \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" jako cel</u></b></mark></color>\njeżeli \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" zginie, ta Umiejętność zostaje anulowana",
       "kr_sha256": "cd3469d6ae1e1830ee4fb6c209c2fe5e87b4585b19c363527f3301ce2aab033f",
       "en_sha256": "366b5dfaa786f9d737e0f6ffaf329e09b06a94adf07c1bb28c7de72cfccaa4f4",
       "origin": "ai"
     },
     "dataList[id=956807].levelList[level=1].name": {
-      "pl": "Robienie Zamieszania",
+      "pl": "Uderzenie pioruna",
       "kr_sha256": "fc660c2f326cd4f7033c9759ca62d4c254256ed830de8da324c9397167839638",
-      "en_sha256": "8eeb2873d9ec20b7ce2ea38df3c1956549d187690cbc9f7a2f887ffe6d8677aa",
-      "origin": "ai"
+      "en_sha256": "8eeb2873d9ec20b7ce2ea38df3c1956549d187690cbc9f7a2f887ffe6d8677aa"
     },
     "dataList[id=956901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1531,10 +1486,9 @@
       "origin": "ai"
     },
     "dataList[id=956901].levelList[level=1].name": {
-      "pl": "Klin Smoka [龍之櫼]",
+      "pl": "Smoczy klin",
       "kr_sha256": "9edd31e85be56ade36ef5e1a4b7c393511b1100e4e4854074f8202b5b3159024",
-      "en_sha256": "e6d0c276394a1c663c88cfb0c6580923029dd1b73f321f85550b45e22ba7e373",
-      "origin": "ai"
+      "en_sha256": "e6d0c276394a1c663c88cfb0c6580923029dd1b73f321f85550b45e22ba7e373"
     },
     "dataList[id=956902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1579,16 +1533,15 @@
       "origin": "ai"
     },
     "dataList[id=956902].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa <color=#ff6000><mark=#ff000040><b><u>wszystkie własne [YesdragonSelfRefraction]</u></b></mark></color> i ponownie używa ostatniej monety (liczba zużytych Stosów) razy (maks. 5)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] zużywa <color=#ff6000><mark=#ff000040><b><u>wszystkie własne [YesdragonSelfRefraction]</u></b></mark></color> i ponownie używa ostatniej monety (liczba zużytych Stosów) razy (maks. 5)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "b16d41cf2c7f2da243f3ad9d94841c454f75d55325b2a8ad06772ecc559988c8",
       "en_sha256": "231ad4801f8d43c6d7f2ff1097e625cca6fc09dd46bc657ca04092d05cfcd4b6",
       "origin": "ai"
     },
     "dataList[id=956902].levelList[level=1].name": {
-      "pl": "Cios w Odwróconą Łuskę [逆鱗之禍]",
+      "pl": "Klęska Odwróconej Łuski",
       "kr_sha256": "87e49aaae13b1324f3ab80bf5f02ef45833805d448ee37f52ac4367265cc7e51",
-      "en_sha256": "71175f6b08139fdfc631935e0ccb8674981e0ef3f19ac872b1cad58a9e009004",
-      "origin": "ai"
+      "en_sha256": "71175f6b08139fdfc631935e0ccb8674981e0ef3f19ac872b1cad58a9e009004"
     },
     "dataList[id=956903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1627,16 +1580,15 @@
       "origin": "ai"
     },
     "dataList[id=956903].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli główny cel ma poniżej 35 Poczytalności, Moc Bazowa +1\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] jeżeli główny cel ma poniżej 35 Poczytalności, Moc Bazowa +1\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "b62738751bad6357f4a1a3ccebda435137251e915143d1912c138cbf16c21d8e",
       "en_sha256": "5f4f969d83e1af5e814681415309ec4bcaea8972e24ef3300a36be88643c7703",
       "origin": "ai"
     },
     "dataList[id=956903].levelList[level=1].name": {
-      "pl": "Błysk Pioruna [閃雷]",
+      "pl": "Błysk gromu",
       "kr_sha256": "71bd4ac37f6705a417993407d12e7e8b4da7c3fdba90478400c39fac6f8f79e6",
-      "en_sha256": "6d31604818c30cdab5adbab47bb7c750930b8f8d3bbc7a8ca8c5f45e8b1d126e",
-      "origin": "ai"
+      "en_sha256": "6d31604818c30cdab5adbab47bb7c750930b8f8d3bbc7a8ca8c5f45e8b1d126e"
     },
     "dataList[id=956904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1669,16 +1621,15 @@
       "origin": "ai"
     },
     "dataList[id=956904].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli główny cel ma poniżej 35 Poczytalności, Moc Monet +1\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] jeżeli główny cel ma poniżej 35 Poczytalności, Moc Monet +1\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "f19d70bb7c9dcc62333b8837effd2aaa8e475e17e022e85c9ca0e3f16d2f2f29",
       "en_sha256": "6c43d40b8b481b629a7e1ad3d92edccf3c05adf42cd6f99df9245cf07f11aa56",
       "origin": "ai"
     },
     "dataList[id=956904].levelList[level=1].name": {
-      "pl": "Ryk Smoka [龍聲]",
+      "pl": "Głos smoka",
       "kr_sha256": "d6ef336511b980c4f53c1a84bb598b3b835d888436ce4e60882f898ed05b93cf",
-      "en_sha256": "947f01d5a1ab4b88fb6224ef841535ffa9c275df698b2ace4f21860eda81b276",
-      "origin": "ai"
+      "en_sha256": "947f01d5a1ab4b88fb6224ef841535ffa9c275df698b2ace4f21860eda81b276"
     },
     "dataList[id=956905].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje 5 obrażeń SP",
@@ -1693,16 +1644,15 @@
       "origin": "ai"
     },
     "dataList[id=956905].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każde 2 [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli cel ma [Binding] lub [Paralysis], Moc Bazowa +2\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przyzywa \"<noparse>Flower-burying Pin</noparse>\" w następnej turze</u></b></mark></color>\n[DefeatDuel]<color=#ff6000><mark=#ff000040><b><u>nie przyzywa \"<noparse>Flower-burying Pin</noparse>\"</u></b></mark></color>",
+      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każde 2 [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli cel ma [Binding] lub [Paralysis], Moc Bazowa +2\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>przyzywa \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" w następnej turze</u></b></mark></color>\n[DefeatDuel]<color=#ff6000><mark=#ff000040><b><u>nie przyzywa \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\"</u></b></mark></color>",
       "kr_sha256": "561cb5eb9bae51899c449aeb936e15871809df0520c3fd5fbe7d21e3bf34be70",
       "en_sha256": "56eb5f82882066214d3862a64b454b0639c70deff542eaf892e01242fbb4d060",
       "origin": "ai"
     },
     "dataList[id=956905].levelList[level=1].name": {
-      "pl": "Opadająca Igła [落針]",
+      "pl": "Spadająca szpila",
       "kr_sha256": "27c719383d9f5b3f05f0b0d7e851b2aae5414cc649d6a4a460096e139c6bc000",
-      "en_sha256": "5dc85bc6e731f7f52a1996d53c1a74e3af737e56ba1e4877ffec28ac5af5bcec",
-      "origin": "ai"
+      "en_sha256": "5dc85bc6e731f7f52a1996d53c1a74e3af737e56ba1e4877ffec28ac5af5bcec"
     },
     "dataList[id=956906].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
@@ -1747,10 +1697,9 @@
       "origin": "ai"
     },
     "dataList[id=956906].levelList[level=1].name": {
-      "pl": "Smoczy Wir [龍卷]",
+      "pl": "Smoczy wir",
       "kr_sha256": "743d211117cdde5960aeadab56ce4c1fa480727aff36c8d4ccbe356dced219b0",
-      "en_sha256": "22c67eb4197a3d752f11330c69422f1d4f98fda4b4f0d67604ccd724ac1f024d",
-      "origin": "ai"
+      "en_sha256": "22c67eb4197a3d752f11330c69422f1d4f98fda4b4f0d67604ccd724ac1f024d"
     },
     "dataList[id=956907].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje 5 obrażeń SP",
@@ -1801,16 +1750,15 @@
       "origin": "ai"
     },
     "dataList[id=956907].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu",
+      "pl": "[WhenUse] Moc Bazowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy [YesdragonSelfRefraction]</u></b></mark></color> na sobie\n[WhenUse] jeżeli ta jednostka ma <color=#ff6000><mark=#ff000040><b><u>5+ [YesdragonSelfRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
       "kr_sha256": "738fbba6685ff2369e8b4490255c958657396b3fa99f66a4463a4b67b67a193c",
       "en_sha256": "63830f43ef5cd1fb275e938573fa96e418dbf41cf44448a072c7b28634173907",
       "origin": "ai"
     },
     "dataList[id=956907].levelList[level=1].name": {
-      "pl": "Zbierający Deszcz [積雨]",
+      "pl": "Zbierający się deszcz",
       "kr_sha256": "2731cf6759bf00736d3de2d52e97ab64f833b5eabcfcad8db53830cf6c761317",
-      "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab",
-      "origin": "ai"
+      "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab"
     },
     "dataList[id=956908].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Burst] i zwiększa Licznik [Burst] o 3",
@@ -1825,16 +1773,15 @@
       "origin": "ai"
     },
     "dataList[id=956908].levelList[level=1].desc": {
-      "pl": "[CantDuel][CantChangeTarget]\n<color=#ff6000><mark=#ff000040><b><u>wskazuje \"<noparse>Flower-burying Pin</noparse>\" jako cel</u></b></mark></color>\njeżeli \"<noparse>Flower-burying Pin</noparse>\" zginie, ta Umiejętność zostaje anulowana",
+      "pl": "[CantDuel][CantChangeTarget]\n<color=#ff6000><mark=#ff000040><b><u>wskazuje \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" jako cel</u></b></mark></color>\njeżeli \"<noparse>Szpila Grzebiąca Kwiaty</noparse>\" zginie, ta Umiejętność zostaje anulowana",
       "kr_sha256": "cd3469d6ae1e1830ee4fb6c209c2fe5e87b4585b19c363527f3301ce2aab033f",
       "en_sha256": "366b5dfaa786f9d737e0f6ffaf329e09b06a94adf07c1bb28c7de72cfccaa4f4",
       "origin": "ai"
     },
     "dataList[id=956908].levelList[level=1].name": {
-      "pl": "Robienie Zamieszania",
+      "pl": "Uderzenie pioruna",
       "kr_sha256": "fc660c2f326cd4f7033c9759ca62d4c254256ed830de8da324c9397167839638",
-      "en_sha256": "8eeb2873d9ec20b7ce2ea38df3c1956549d187690cbc9f7a2f887ffe6d8677aa",
-      "origin": "ai"
+      "en_sha256": "8eeb2873d9ec20b7ce2ea38df3c1956549d187690cbc9f7a2f887ffe6d8677aa"
     },
     "dataList[id=956909].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1868,8 +1815,8 @@
     },
     "dataList[id=956909].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [CondensedBloodRefraction]",
-      "kr_sha256": "d2ef3f3f61659a57fb23941038f68c476b9d3452bfd0e67a50bfb20c20ae95b8",
-      "en_sha256": "867586341c322db80202bf5f15f56995dbcd54d147e0324b7a80e33a156786ec",
+      "kr_sha256": "56d4bebd46886f3151b554d232af05727067b0840fc5d8fcb745eb300236b148",
+      "en_sha256": "ebc24281b44ad81a9d5c1047818dac6e8bdea6a654175290bbbb36262f4ae285",
       "origin": "ai"
     },
     "dataList[id=956909].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
@@ -1897,39 +1844,38 @@
       "origin": "ai"
     },
     "dataList[id=956909].levelList[level=1].desc": {
-      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] do końca tej Umiejętności ta jednostka nie może być Oszołamiona obrażeniami\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>za każdy własny [DragonLanceRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n- jeżeli [DragonLanceRefraction] osiągnie maks. Stosów, zadaje dodatkowo +100% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Oszołomić celu\n[DefeatDuel] zyskuje 3 [Vulnerable] do końca następnej tury\n[EndSkillAll] zmniejsza Stosy [DragonLanceRefraction] do 1",
+      "pl": "może przeprowadzić Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] do końca tej Umiejętności ta jednostka nie może być Przełamana obrażeniami\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>za każdy własny [DragonLanceRefraction]</u></b></mark></color>, Moc Monet +1 i Waga Ataku +1\n- jeżeli [DragonLanceRefraction] osiągnie maks. Stosów, zadaje dodatkowo +100% obrażeń\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n[DefeatDuel] zyskuje 3 [Vulnerable] do końca następnej tury\n[EndSkillAll] zmniejsza Stosy [DragonLanceRefraction] do 1",
       "kr_sha256": "dbf8342fb2ba5a853f87e83980ee148cd2c5a63fa194e82c73e3a1d5606b5d83",
       "en_sha256": "a9a07215726a537531e6637be4def11d2e2d2b5be732028e63d087b2204ea946",
       "origin": "ai"
     },
     "dataList[id=956909].levelList[level=1].name": {
-      "pl": "Fale Narodzone ze Smoczych Łez [龍淚成濤]",
+      "pl": "Fale zrodzone ze smoczych łez",
       "kr_sha256": "a72a60edf56e885508576b8d1fe75fa2153838f31cad765d7ab567e6b980901f",
-      "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c",
-      "origin": "ai"
+      "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 5",
-      "kr_sha256": "4a74cc5c9ad37975b3169bdaf26d91d5edad4827d3d37fdc518a7f53d2ef9278",
-      "en_sha256": "cbd9d5be93e9185386e12c8ba0e94004cbf365201c75777080d31a877952702a",
+      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
-      "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
-      "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
-      "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].desc": {
@@ -1939,10 +1885,9 @@
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].name": {
-      "pl": "Nadzianie Siebie, Zmycie Nieczystości [自穿滅汚]",
+      "pl": "Przebić siebie, by zmyć skazę",
       "kr_sha256": "94a055baf58dde8dba1dc8475ccac5ed1d4d2ec53bf8e03da7f11edb0b283c13",
-      "en_sha256": "5867c1aa428a8a47f2b362f790674f67c4a2aa240dffe45c94baf2b0cf7adda7",
-      "origin": "ai"
+      "en_sha256": "5867c1aa428a8a47f2b362f790674f67c4a2aa240dffe45c94baf2b0cf7adda7"
     },
     "dataList[id=957101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1957,10 +1902,9 @@
       "origin": "ai"
     },
     "dataList[id=957101].levelList[level=1].name": {
-      "pl": "Igła Niosąca Ducha Smoka",
+      "pl": "Szpila nasycona smoczą mocą",
       "kr_sha256": "61e9fe4b76f709cb027480eb45de94782f9fdb43bf048662790c39811da2075e",
-      "en_sha256": "fd2044b06452bb4b52dba7b9aa27acc7e5d40e85d4c8dbe715facd9d63edf90b",
-      "origin": "ai"
+      "en_sha256": "fd2044b06452bb4b52dba7b9aa27acc7e5d40e85d4c8dbe715facd9d63edf90b"
     }
   }
 }

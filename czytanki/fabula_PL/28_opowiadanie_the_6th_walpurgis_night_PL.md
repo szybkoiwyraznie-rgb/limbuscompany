@@ -6,7 +6,7 @@
 
 ## Sceny fabularne
 
-### Etap 1 · A Jednak Nadchodzi Noc
+### Etap 1 · A jednak noc nadchodzi
 
 #### Daguanyuan Pavilion
 
@@ -164,7 +164,7 @@ Just as we braced...
 **???:** Sorry I'm late.
 **Magical Girl?** (*???*): Here comes~ Magical Girl!
 
-### Etap 3 · Czarodziejka
+### Etap 3 · Magiczna dziewczyna
 
 #### L Corp. HQ Central Command
 
