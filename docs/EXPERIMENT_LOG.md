@@ -3148,6 +3148,18 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   2121011), 20 826 wpisów Tłumacza i 74 089 AI w plikach magazynu.
   Wpisy AI równe EN (835) i Tłumacza równe EN (1 409) to nazwy własne i
   tabele techniczne — nie defekty.
+- **Domknięta kwestia liczby adresów:** `index/localize/kr` ma **`195 196`**
+  niepustych, tłumaczalnych liści (po odjęciu pól technicznych
+  `NON_TRANSLATABLE_FIELDS`), a magazyn **`130 840` wpisów w `1 975`
+  plikach** (1 019 z nich leży w podkatalogach, np. `StoryData/`,
+  `PersonalityVoiceDlg/`, `BattleAnnouncerDlg/`). Różnica `64 356` to
+  **`41 093`** liści w `517` plikach, których Tłumacz jeszcze nie
+  dostarczył (m.in. 442 pliki `StoryData/` bez zwrotki) oraz **`23 266`**
+  liści bez wpisu w plikach już dostarczonych — w praktyce `title`/`teller`/
+  `place` dialogów (nagłówek mówcy jest częścią linii `[Dialog — …]`, a nie
+  osobnym wpisem) i znaczniki `표시용`/`어시스트 이름`. Wcześniejsze „76 754”
+  brało się z pominięcia plików w podkatalogach. Liczby pokrycia w wydaniu
+  (`153 234 / 195 187`) liczą się z tych samych liści — spójne.
 - **Defekty potwierdzone wobec KR/EN** (hejlistyka wskazała 141 „zgubionych”
   tagów `[Burst]` i 58 form „Załamanie…” — po sprawdzeniu KR okazało się, że
   tagi są zgodne z KR, a „Załamany/-a” to forma Tłumacza dla 굴절된, więc
