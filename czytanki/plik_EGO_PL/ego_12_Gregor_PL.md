@@ -6,6 +6,8 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
@@ -45,6 +47,11 @@ Standard
 *Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] nakłada 6 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 10 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
+
+#### Pasywka: Niekontrolowana przemiana
+
+na początku tury, przy HP niższym niż 25%, odzyskuje 15 HP i zyskuje 2 [Ochrona]  
+gdy ten efekt się uruchomi, nakłada +2 [Wydajność Spadku Poczytalności] na 1 innego losowego sojusznika i 1 losowego wroga
 
 ### Mydlenie Oczu
 Season 1: Orientation
@@ -93,6 +100,10 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 Krwawienia
 Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Czerwie]
 
+#### Pasywka: Czerwie
+
+przy trafieniu nakłada 5 [Czerwie] z szansą (Rezonans Absolutny Obżarstwa x 8)%
+
 ### Latarnia
 Standard
 
@@ -127,6 +138,10 @@ Moneta 1: [Trafienie Awersem] Nakłada 3 Rozerwania
 Atakuje cel z najwyższym HP  
 Moneta 1: [Przy Trafieniu] leczy własne HP o 30% zadanych obrażeń  
 Moneta 1: [Trafienie Awersem] Nakłada 5 Rozerwania
+
+#### Pasywka: Wchłanianie składników odżywczych
+
+po pokonaniu wroga posiadającego [Rozerwanie], odzyskuje HP równe (Rezonans Absolutny Obżarstwa)% Maks. HP.
 
 ### AEDD
 Season 2: Reminiscence
@@ -171,6 +186,10 @@ Moneta 1: [Przy Trafieniu] nakłada 10 [Wyładowanie Prądu] i +5 Licznika [Ład
 priorytetowo atakuje jednostki posiadające [Ładunek]  
 [Przed Atakiem] zyskuje +10 Licznika [Ładunek]  
 Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu] i +7 Licznika [Ładunek] celu
+
+#### Pasywka: Wyładowanie przemienne
+
+przy trafieniu Orłem zużywa 2 Licznika [Ładunek], by nakładać +1 Licznika [Ładunek] na sojusznika posiadającego [Ładunek] z najniższym Licznikiem [Ładunek]
 
 ### Ogród Cierni
 Season 3: Bon Voyage
@@ -234,6 +253,11 @@ Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadając
 - przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej temu Atrybutowi  
 - przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury
 
+#### Pasywka: Korona z róż
+
+na początku tury nakłada 2 Siły [Rozerwanie] na 1 losowego wroga.(w walkach skupionych na wszystkie Części)  
+jeżeli wywołano Rezonans Absolutny, na początku walki nakłada 2 Siły [Rozerwanie] na wszystkich wrogów.
+
 ### Minione Dni
 Season 4: Clear All Cathy
 
@@ -281,6 +305,12 @@ jeżeli cel ma [Klątwa], zadaje +50% obrażeń
 Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Przygnębienie]. dodatkowo nakłada 1 [Wrażliwość na Przygnębienie] za każde 2 Rezonansu Przygnębienia (maks. 2)  
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Klątwa]
+
+#### Pasywka: Gdybym mógł cofnąć czas…
+
+na koniec ataku tej jednostki, jeżeli cel został pokonany, zyskuje 1 zasobu najmniej posiadanego Atrybutu E.G.O.  
+dodatkowo zyskuje 1 zasobu za każde 5 (Siła [Zatonięcie] celu + Licznik) (maks. 3)  
+(jeżeli najmniej posiadanych Atrybutów E.G.O jest 2 lub więcej, zyskuje losowo zasób 1 z nich)
 
 ### Uroczysta Żałoba
 Walpurgisnacht - IV
@@ -359,6 +389,11 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
 Moneta 1: [Przy Trafieniu] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażenia Przygnębienia równe wszystkim wartościom [Motyl] na celu  
 - obliczane jako suma Żywych i Odeszłych
 
+#### Pasywka: Żałoba
+
+na koniec tury, jeżeli ta jednostka ma negatywny efekt, następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
+przy atakowaniu celów w panice lub w erosji E.G.O, zadaje +15% obrażeń
+
 ### Świąteczny Koszmar
 Season 5: Oblivion [Miracle in District 20 BokGak]
 
@@ -429,6 +464,11 @@ Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonan
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
 
+#### Pasywka: Bezsenna noc
+
+na początku walki nakłada na wszystkich wrogów po 1 [Spadek Poziomu Ataku] lub 1 [Spadek Poziomu Obrony] (tyle razy, ile wynosi liczba wrogów Przełamanych, w Niskim Moralu lub w Panice). (maks. 2 razy na turę)  
+- nie kumuluje się z Prezentami E.G.O o tym samym efekcie.
+
 ### Nieolśniewająca Chwała
 Collaboration - Limited
 
@@ -464,7 +504,7 @@ ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zew
 [Koniec Ataku] odzyskuje 25 SP  
 [Koniec Ataku] następnej tury zyskuje 2 [Wzrost Poziomu Ataku] i 1 [Wzrost Obrażeń]
 
-#### Wariant: Nieolśniewająca Chwała - Blask
+#### Wymiana umiejętności: Nieolśniewająca Chwała - Blask
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -606,6 +646,16 @@ Moneta 4: [Przy Trafieniu] Nakłada 5 [Oparzenie]
 Moneta 4: [Przy Trafieniu] nakłada 5 [Drżenie]  
 Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
 
+#### Pasywka: Rycerski wojownik
+
+zyskuje [Człowiek w Pochwie] przy spełnieniu jednego z poniższych warunków  
+- zyskuje 1 za każde 3 otrzymanych obrażeń HP  
+- zyskuje 1 za każde 5 otrzymanych obrażeń Tarczy  
+- zyskuje 10 za każdego sojusznika innego niż ta jednostka, który zostaje Przełamany  
+- zyskuje 20 za każdego sojusznika innego niż ta jednostka, który zostaje pokonany  
+  
+na początku tury, jeżeli ta jednostka jest Przełamana przez obrażenia i ma 40+ [Człowiek w Pochwie], na czas tej tury ustala wartość wszystkich jej Odporności na 2 i zdejmuje z siebie Przełamanie (1 raz na walkę; z wyłączeniem wymuszonego Przełamania)
+
 ### Zameldowanie
 Season 7: Kumo no ito · oti on akA
 
@@ -706,6 +756,14 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
 Moneta 2: [Początek Monety] zużywa maks. 8 Licznika [Ładunek]  
 Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładunek], zadaje obrażenia Zazdrości równe (zużyty Licznik [Ładunek] x 5)% końcowych obrażeń tej Monety (min. 5%, maks. 40%)
+
+#### Pasywka: Rozpatrzenie zgłoszenia meldunkowego
+
+przy najwyższym Rezonansie 3+: przy trafieniu Umiejętnością, następnej tury nakłada 1 [Spętanie] na cel główny (1 raz na turę)  
+  
+przy 3+ Siły [Ładunek] następujące Podstawowe Umiejętności zadają +10% obrażeń:  
+- Podstawowe Umiejętności zyskujące lub zużywające Licznik [Ładunek]  
+- Podstawowe Umiejętności nakładające Siłę lub Licznik [Oparzenie] na wrogów
 
 ## Kwestie E.G.O
 

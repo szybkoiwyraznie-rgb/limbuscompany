@@ -3207,3 +3207,55 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Ograniczenie:** wpisy pozostają `origin: ai` — każdy zastąpi zwrotka
   Tłumacza; wersji gry i pakietu nie zmieniono (wersja pozostaje
   `27283367`), więc patch v52 dalej pasuje do builda.
+
+## E-126 · 2026-12-12 · Plik E.G.O: pasywki kart, wersja inscenizacyjna i wymiana umiejętności (pytanie właściciela o dane E.G.O)
+
+- **Pytanie właściciela:** czy dane kart E.G.O niosą fabułę / dialogi / opisy
+  nietechniczne, czy statystyki różnią się między zwykłym użyciem a
+  Przeciążeniem (Stabilne/Niestabilne), i co znaczą sekcje Czytanek
+  **Przebudzenie / Erozja / Wariant**.
+- **Odpowiedź (dane gry, bez zmian w plikach):** karta E.G.O to rekord
+  techniczny — `Egos`/`Egos-a1c9p3` mają tylko `id`, `name`, `desc`
+  (podtytuł „… 기본/전용/연출 전용 EGO 장비”, 123 rekordy, 0 innych pól), brak
+  sekcji fabularnej (w `Localize` nie ma ciągu „E.G.O 스토리”, `StoryTheaterMain`
+  to fabuła główna); jedyne teksty literackie w domenie E.G.O to pola `flavor`
+  dwóch pasywek (2021111 Faust, 2051011 Meursault). **Przeciążenie nie ma
+  własnych statystyk:** w `StaticData` nie ma ani `오버클록` (koreański termin to
+  zapożyczenie, nie 과부하), ani `overclock`; tutorial (`TutorialDesc0-4`,
+  `TutorialMainUIText`) mówi, że Przeciążenie wymusza umiejętność Erozji za
+  1,5× zasobów i PP, a Stabilne/Niestabilne różnią się tylko rozróżnianiem
+  sojuszników i ujemnymi zasobami — efekt i wartości są te same co w Erozji.
+  Różnica Przebudzenie vs Erozja jest natomiast realna (dwie umiejętności, np.
+  Yi Sang 14 → 15 mocy bazowej, 1 → 3 monety).
+- **Defekty znalezione przy tej okazji:**
+  1. **Sekcje `#### Pasywka` nie powstawały** — `build_ego.py` szukał pasywki
+     pod id karty (`Passive_Ego['20101']`), a `Passive_Ego` kluczuje pasywki
+     7-cyfrowym id (`2010111`); karta wskazuje je polem `awakeningPassiveList`.
+     W 12 plikach `czytanki/plik_EGO_PL` było **0** nagłówków „Pasywka”, choć
+     dane mają 129 pasywek dla 123 kart (7 kart ma dwie: podstawową i
+     rozszerzoną z polem `summary`). Nie powstawały też `*Wymagania: …*`.
+  2. **Etykieta „Wariant” mieszała dwie rzeczy.** Skill `…12` to `EGO_AWAKEN`,
+     ale (a) na kartach z `additionalList` (21209, 20211, 20608) jest **drugą
+     umiejętnością bojową** o własnych liczbach, (b) na pięciu kartach
+     „연출 전용” (`Egos-a1c9p3`: 201011, 203011, 205011, 206011, 211011) jest
+     **wersją inscenizacyjną** — te karty mają `awakeningSkillId` wskazujący na
+     `…12` karty bazowej, nie mają progu Erozji i nie są drugą pozycją katalogu.
+     Dokumentacja (`CZYTANKI.md`) nazywała to „sezonowymi wariantami danych”.
+- **Zmiana:** `tools/build_ego.py` — sekcja pasywki z `awakeningPassiveList`
+  (nazwa, `*Wymagania: …*` z `requireIDList` skilla Przebudzenia, `desc`,
+  `flavor` kursywą, `summary` jako `*Skrót: …*` przy dwóch pasywkach karty);
+  nowe etykiety **Wariant inscenizacyjny** i **Wymiana umiejętności** z
+  adnotacją pod tą drugą („Wersja inscenizacyjna z karty «…»…”); dobór skilli
+  karty przez `id // 100` zamiast dopasowania prefiksu (prefiks `20101` łapał
+  też skille karty `201011`); dwa wiersze w „Zakresie i zasadach odczytu”
+  (Przeciążenie = Erozja za 1,5×; co znaczą oba warianty). Testy
+  `tests/test_build_ego.py` **+4** (pasywki z listy karty, etykieta wymiany,
+  wersja inscenizacyjna pod kartą bazową, brak przecieku skilli między kartami).
+- **Wynik:** Czytanki PL przebudowane (12 plików): sekcje `Pasywka` **129**,
+  `Przebudzenie` 117, `Erozja` 105, `Wariant inscenizacyjny` 5, `Wymiana
+  umiejętności` 3, katalog 118 kart (5 kart scenicznych zostaje przy kartach
+  bazowych jako adnotacja, nie jako osobne wpisy). Testy 137/137,
+  `check_repository.py` OK.
+- **Ograniczenie:** wersji gry (`27283367`) i patcha (v52) nie zmieniono —
+  zmiana dotyczy wyłącznie Czytanek; numer wersji Czytanek do decyzji
+  właściciela (ostatnia wydana: v49).

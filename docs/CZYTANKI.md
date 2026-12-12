@@ -11,7 +11,7 @@ Decyzja o układzie: [DECYZJE.md](DECYZJE.md) D-07.
 |---|---|---|---|
 | **Fabuła** | `tools/build_reading.py` | jeden plik na rozdział (Prolog, Canto, Intervallo, opowiadania) w kolejności gry | **prototyp** — [`czytanki/fabula_EN`](../czytanki/fabula_EN/00_spis_EN.md), [`czytanki/fabula_KR`](../czytanki/fabula_KR/00_spis_KR.md) (po 36 rozdziałów), [`czytanki/fabula_PL`](../czytanki/fabula_PL/00_spis_PL.md) (PL + fallback EN) |
 | **Plik ID (Identity)** | `tools/build_profiles.py` | jeden plik na Grzesznika: akta, katalog Identity, profile z liczbami, umiejętnościami, pasywkami i kwestiami | **prototyp** — `czytanki/plik_ID_EN`, `czytanki/plik_ID_KR`, `czytanki/plik_ID_PL` (PL + fallback EN) |
-| **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (Przebudzenie/Erozja/warianty sezonowe, statystyki per Uptie, opisy monet), pasywki z wymaganiami, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
+| **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (Przebudzenie / Erozja / Wariant inscenizacyjny / Wymiana umiejętności, statystyki per Uptie, opisy monet), pasywki z wymaganiami i wersją rozszerzoną, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
 | **Historie Grzeszników (ID Stories)** | `tools/build_idstories.py` | jeden plik na Grzesznika: wszystkie Historie Tożsamości (`StoryData/P*`, Teatr Opowieści) jako dialog w układzie fabuły | **prototyp** — `czytanki/historie_ID_PL` (PL + fallback EN, 12 plików + spis) |
 | **Plik META** | `tools/build_meta.py` | elementy spoza głównych grup: Dary E.G.O, Notatki Dantego, piosenki, samouczki… (E-020) | `czytanki/plik_META_PL` (6 plików) |
 | **Deploymenty** | `tools/build_deployments.py` | przeciwnicy etapów: fale i karty jednostek (E-021) | `czytanki/deployment_PL` (32 pliki) |
@@ -114,12 +114,37 @@ Season 1: Orientation                                     ← przydział w grze 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | … |  ← Uptie 1/3/4, zmienne wiersze
 *Od ulepszenia N:* opis + opisy monet
 #### Erozja: …                                            ← `skillType` = EGO_EROSION, gdy karta ją ma
-#### Wariant: …                                           ← sezonowe warianty danych (np. a1c9p3)
+#### Wariant inscenizacyjny: …                            ← skille „…12” kart 연출 전용 (Egos-a1c9p3)
+#### Wymiana umiejętności: …                              ← drugi skill bojowy karty (`additionalList`)
 #### Pasywka: <nazwa>
-*Wymagania: przebudzenie E.G.O na poziomie 2*             ← `passive-ego` requireIDList
+*Wymagania: przebudzenie E.G.O na poziomie 2*             ← requireIDList skilla Przebudzenia
 opis pasywki
+*<flavor>*                                               ← pole `flavor` (są 2 w całej grze)
+#### Pasywka: <nazwa> (wersja rozszerzona)                ← druga pasywka karty; `summary` jako *Skrót:*
 ## Kwestie E.G.O                  ← EGOVoiceDig: sytuacja + kwestia (per Grzesznik)
 ```
+
+Wiersz „Zakres i zasady odczytu” mówi też, że **Przeciążenie E.G.O** (Stabilne /
+Niestabilne) nie ma własnych statystyk — gra uruchamia wtedy umiejętność Erozji za
+1,5× zasobów, więc liczby należy czytać z sekcji Erozja (E-126).
+
+**Skąd bierze się podział sekcji (E-126).** Końcówka id skilla mówi, czym on jest:
+`…11` = `EGO_AWAKEN` (Przebudzenie), `…21` = `EGO_EROSION` (Erozja), `…12` =
+`EGO_AWAKEN`, ale jego rola zależy od karty:
+
+* karta ma `additionalList` → `…12` to **druga umiejętność bojowa**, którą gra
+  podmienia za Przebudzenie (21209 Młynar, 20211 Faust, 20608 Hong Lu; każda ma
+  własne liczby);
+* karta jest sprzętem wyłącznie do scen (`Egos-a1c9p3`, id 6-cyfrowe, podtytuł
+  „… 연출 전용 EGO 장비”, `season: 9`, bez progu Erozji) → jej
+  `awakeningSkillId` wskazuje na `…12` karty bazowej, więc skill jest **wersją
+  inscenizacyjną** i stoi pod kartą bazową z adnotacją; taka karta nie jest
+  drugą pozycją katalogu (ta sama nazwa i ta sama pasywka).
+
+**Pasywki** (`awakeningPassiveList`): `Passive_Ego` kluczuje je **7-cyfrowym id
+pasywki** (`2010111`), nie id karty (`20101`) — dlatego karta musi wskazać je
+swoją listą; 122 z 123 kart mają po jednej, 7 ma dwie (podstawowa + rozszerzona
+z polem `summary`). Karta `201011` (Yi Sang, sceniczna) dzieli pasywkę z kartą bazową.
 
 ## Wersja PL (fallback EN)
 

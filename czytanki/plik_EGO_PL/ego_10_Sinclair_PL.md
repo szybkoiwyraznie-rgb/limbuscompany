@@ -6,6 +6,8 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
@@ -49,6 +51,10 @@ Moneta 1: [Trafienie Rewersem] odzyskuje 10 SP
 *Od ulepszenia 4:* Moneta 1: [Trafienie Awersem] nakłada 12 [Rozerwanie]  
 Moneta 1: [Trafienie Awersem] traci 10 SP. następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
 Moneta 1: [Trafienie Rewersem] zyskuje 10 SP. następnej tury zyskuje 1 [Ochrona]
+
+#### Pasywka: Niestabilność
+
+przy trafieniu Monetą inną stroną niż poprzednia Moneta tej samej Umiejętności, traci 5 SP i w tej turze zyskuje 1 [Wzrost Obrażeń] (maks. 3 razy na turę)
 
 ### Nadchodzący Dzień
 Season 1: Orientation
@@ -96,6 +102,10 @@ Atakuje losowy cel
 przy HP celu niższym niż 25%, +50% obrażeń  
 Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 10 [Krwawienie]  
 Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
+
+#### Pasywka: Żywa ofiara
+
+po pokonaniu wroga Umiejętnością Ataku lub Kontry, zyskuje 5 zasobów E.G.O odpowiadających Grzechowi tej Umiejętności.
 
 ### Dożywotni Gulasz
 Season 1: Orientation [Hell's Chicken]
@@ -180,6 +190,26 @@ Moneta 1: [Przy Trafieniu] [Oparzenie] 2 Oparzenia
 Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Oparzenie]  
 Moneta 1: [Trafienie bez Pęknięcia] jeżeli zużyto zasób E.G.O przez efekt tej Umiejętności, zadaje obrażenia Żądzy równe 50% końcowych obrażeń tej Monety
 
+#### Pasywka: Wytrysk gulaszu
+
+przy trafieniu Reszką, jeżeli celem jest wróg, nakłada 1 Oparzenia
+
+#### Pasywka: Wytrysk gulaszu (wersja rozszerzona)
+
+*Skrót: przy trafieniu Reszką nakłada [Oparzenie] na cel. odzyskuje lub traci SP; albo zadaje więcej obrażeń*
+
+przy trafieniu Reszką, jeżeli celem jest wróg, nakłada 1 [Oparzenie]  
+  
+przy użyciu Podstawowych Umiejętności Ataku nakładających Siłę lub Licznik [Oparzenie] na wrogów,  
+  
+- dla Umiejętności z Monetą Plus:  
+· przy SP niższym niż 40 odzyskuje 4 SP  
+· przy SP 40 lub wyższym zadaje +10% obrażeń  
+  
+- dla Umiejętności z Monetą Minus:  
+· przy SP wyższym niż -25 traci 4 SP (ten efekt nie obniża SP tej jednostki poniżej -40)  
+· przy SP -25 lub niższym zadaje +10% obrażeń
+
 ### Latarnia
 Standard
 
@@ -226,6 +256,10 @@ Atakuje cel z najwyższym HP
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 3  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Spadek Poziomu Obrony]  
 Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
+
+#### Pasywka: Wróżkowa przynęta
+
+po pokonaniu wroga atakującego tę jednostkę jako cel główny, na początku walki leczy HP o (3 + (Rezonans Absolutny Obżarstwa))% Maks. HP
 
 ### 9:2
 Season 3: Bon Voyage
@@ -276,6 +310,12 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 6 Oparzenia  
 Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
 Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 2 Kruchości Żądzy
+
+#### Pasywka: Proroctwo zguby
+
+przy trafieniu Orłem Umiejętnością Żądzy, zadaje 4 obrażeń SP sobie i celowi.  
+(nie działa wobec celów będących jednostkami bez SP)  
+po pokonaniu wroga Umiejętnością Żądzy, zyskuje 5 zasobów E.G.O Żądzy
 
 ### Głuche Zawodzenie
 Standard
@@ -337,6 +377,11 @@ Moneta 1: [Koniec Ataku] nakłada na siebie Tarczę równą (20 + najwyższy Rez
 Moneta 1: - jeżeli ta jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
 Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"  
 Moneta 1: - przy Rezonansie Przygnębienia 4+ dodatkowo nakłada na siebie Tarczę równą 10% Maks. HP tej jednostki
+
+#### Pasywka: Film łzowy
+
+na początku tury, gdy na tej jednostce działa Tarcza, zyskuje 1 [Ochrona]  
+gdy na tej jednostce działa [Pękająca Bańka], dodatkowo zyskuje 1 [Ochrona]
 
 ### Gwóźdź Klątwy
 Season 5: Oblivion
@@ -404,6 +449,11 @@ Moneta 2: [Przy Trafieniu] nakłada 3 [Gwóźdź]
 Moneta 2: [Przy Trafieniu] przy Rezonansie Zazdrości 4+ (wliczając tę Umiejętność), nakłada 1 [Spadek Mocy Starcia] (1 raz na turę)  
 Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spętanie] (1 raz na turę)  
 Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spadek Poziomu Obrony] (1 raz na turę)
+
+#### Pasywka: Przywarta skóra
+
+Początek walki: jeżeli ta jednostka ma nałożony negatywny efekt, zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Mocy Obrony]  
+- zyskuje 1 [Ochrona] za każde 3 negatywnych efektów na sobie (maks. 2)
 
 ### Łzy Skażonej Krwi
 Season 6: Zàng Huā Yín
@@ -490,6 +540,11 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
 Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)  
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
+
+#### Pasywka: Płacz łzami [泣淚]
+
+- na koniec tury, jeżeli ta jednostka miała negatywny efekt albo straciła HP lub SP, odzyskuje 5 SP.  
+- jeżeli ta jednostka lub sojusznik został pokonany, następnej tury nakłada 1 [Wrażliwość] na wszystkich wrogów (maks. 1 raz na turę)
 
 ### Harmony
 Walpurgisnacht - VIII
@@ -618,6 +673,15 @@ Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)
+
+#### Pasywka: To… był naprawdę rytm
+
+na początku tury zyskuje 2 [Rytm]  
+  
+po pokonaniu celu ta jednostka odzyskuje 5% HP i 5 SP (1 raz na turę)  
+- jeżeli cel został pokonany Umiejętnością E.G.O „Harmony”, ten efekt leczy podwójną ilość  
+  
+na koniec tury, jeżeli ta jednostka straciła SP w tej turze, odzyskuje (4 + suma Siły [Oparzenie] i [Krwawienie] wszystkich wrogów / 10) SP (maks. 10, zaokrąglone w dół)
 
 ## Kwestie E.G.O
 

@@ -6,6 +6,8 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
@@ -57,7 +59,9 @@ Moneta 1: [Przy Trafieniu] nakłada 4 Redukcji Mocy Ataku następnej tury
 Moneta 1: [Przy Trafieniu] zyskuje 3 Redukcji Mocy Ataku następnej tury  
 Moneta 1: [Przy Trafieniu] zyskuje 2 Ochrony następnej tury
 
-#### Wariant: Cudze Łańcuchy
+#### Wariant inscenizacyjny: Cudze Łańcuchy
+
+*Wersja inscenizacyjna z karty „Cudze Łańcuchy” — sprzęt wyłącznie do scen, ta sama Pasywka.*
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -69,6 +73,10 @@ Moneta 1: [Przy Trafieniu] zyskuje 3 [Spętanie] następnej tury
 Moneta 1: [Przy Trafieniu] nakłada 4 [Spadek Mocy Ataku] następnej tury  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Mocy Ataku] następnej tury  
 Moneta 1: [Przy Trafieniu] zyskuje 2 [Ochrona] następnej tury
+
+#### Pasywka: Odmowa osądu
+
+Początek walki: przy 3+ Umiejętnościach skierowanych na tę jednostkę zyskuje 3 Ochrony
 
 ### Cios bez Piątej Klepki
 Season 1: Orientation
@@ -105,6 +113,10 @@ Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
 Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu  
 Moneta 1: podnosi Próg Przełamania o wartość 30% zadanych obrażeń
 
+#### Pasywka: Ostatnia modyfikacja
+
+przy HP niższym niż 25% użycie Umiejętności E.G.O \<Cios bez Piątej Klepki> daje tej jednostce co turę 3 zwiększenia Mocy Umiejętności, Wytrzymałości i Szybkości, ale umiera ona po 3 turach
+
 ### Egzekucja
 Standard
 
@@ -140,6 +152,10 @@ Moneta 1: [Trafienie Awersem] Wybuch Drżenia
 Atakuje losowy cel  
 [Koniec Ataku] nakłada 2 [Wrażliwość] i 3 zwiększenia zadawanych obrażeń następnej tury na 2 innych sojuszników z najniższym HP  
 Moneta 1: [Przy Trafieniu] Wybuch Drżenia
+
+#### Pasywka: Objawienie z niebios
+
+po wygranej Walce lewym Umiejętnością Panelu Sterowania nakłada 1 [Wzrost Mocy Ataku] lub [Wzrost Mocy Obrony] na losowego sojusznika następnej tury
 
 ### Capote
 Season 2: Reminiscence
@@ -202,6 +218,10 @@ Moneta 1: [Przy Trafieniu] nakłada [Drżenie] w ilości równej [Oparzenie] cel
 Moneta 1: [Przy Trafieniu] nakłada 3 Oparzenia na 5 losowych jednostek  
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +4 Licznika [Oparzenie] na 5 losowych jednostek
 
+#### Pasywka: Nieokiełznane wzburzenie
+
+Początek walki: przy 2+ Umiejętnościach skierowanych na tę jednostkę Moc Bazowa Umiejętności tej jednostki +1; przy trafieniu nakłada 1 [Oparzenie] na atakującego (5 razy na turę)
+
 ### Żal
 Walpurgisnacht - I
 
@@ -263,6 +283,11 @@ zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podnies
 zmniejsza Licznik [Drżenie] o 1  
 Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia następnej tury.
 
+#### Pasywka: Spętany gniew
+
+Moc Bazowa lewej Umiejętności Panelu Sterowania tej jednostki -1, Moc Monety +2  
+Początek tury: przy Szybkości 4- zyskuje 1 zwiększenia Mocy Uderzenia
+
 ### Elektryczny Wrzask
 Season 4: Clear All Cathy
 
@@ -319,6 +344,11 @@ Atakuje losowy cel
 [Przed Atakiem] przy 10+ Licznika [Ładunek] zużywa do 20 Licznika [Ładunek], zadając +3% obrażeń za każdy 1 zużyty Licznik [Ładunek] (maks. 60%)  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Paraliż]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
+
+#### Pasywka: Przeciążone kable
+
+Początek walki: przy Rezonansie 4+ zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony].  
+jeżeli ten Rezonans był Rezonansem Zazdrości, nakłada powyższe efekty także na 2 sojuszników sąsiadujących z tą jednostką przy Panelu Sterowania
 
 ### Pragnienie-Mircalla
 Season 5: Oblivion
@@ -416,6 +446,11 @@ Moneta 3: - jeżeli cel nie miał [Klin Róży], nakłada dodatkowo 4 Mocy [Klin
 Moneta 4: [Moneta Niezniszczalna]  
 Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absolutny Rezonans / 2) razy. (maks. 3 razy, cel traci Liczniki [Krwawienie] równe liczbie uruchomień)  
 Moneta 4: [Przy Zabiciu] jeżeli zadane obrażenia przekroczyły pozostałe HP wroga, zadaje nadwyżkę jako obrażenia stałe, rozdzielane między wszystkich wrogów. (min. 1)
+
+#### Pasywka: Okrutna uczta
+
+przy zadawaniu lub otrzymywaniu obrażeń [Krwawienie] leczy HP równe obrażeniom [Krwawienie] (maks. 10 na turę)  
+- przy uruchomieniu efektu Umiejętności/Monety nakładającej [Krwawienie], jeżeli cel ma [Klin Róży], nakłada na cel 1 [Krwawienie] (2 razy na turę)
 
 ### Przeszłość na Przemiał
 Season 6: Zàng Huā Yín [Timekilling Time BokGak]
@@ -515,6 +550,15 @@ Moneta 1: [Przy Trafieniu] nakłada +(Rezonans Nieczułości) Licznika [Drżenie
 Moneta 1: [Przy Trafieniu] na głównym celu uruchamia [Splątanie Amplitudy] odpowiadający aktualnemu typowi [Drżenie] celu  
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2  
 Moneta 1: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
+
+#### Pasywka: Metronom
+
+Początek tury: w nieparzystych turach zyskuje 1 [Wzrost Obrażeń], w parzystych turach 1 [Ochrona]  
+- nie kumuluje się z Prezentem E.G.O Metronom. (jeżeli ten Prezent jest w stanie wzmocnionym, najpierw odejmowane są jego wartości)  
+- nie wpływa na instancje tego efektu nakładane na innych sojuszników  
+  
+przy użyciu Umiejętności E.G.O zyskuje 1 [Zakumulowana Przeszłość] następnej tury (1 raz na Encounter)  
+- po tym zyskuje 1 [Zakumulowana Przeszłość] przy każdym kolejnym zakończeniu tury
 
 ### Ostrze Spowite Cieniem
 Season 7: Kumo no ito · oti on akA [Mnestic Experience]
@@ -631,6 +675,28 @@ Moneta 3: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz n
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 4: [Moneta Niezniszczalna]  
 Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
+
+#### Pasywka: Krople trunku na sztychu
+
+[Efekt Stały - Wyłącznie dla Przywódcy Rodu Ostrza Meursaulta]  
+  
+przy trafieniu Podstawową Umiejętnością Ataku nakłada 2 [Krwawienie] na cel (1 raz na Umiejętność)  
+  
+ta Tożsamość liczy się jako Tożsamość nakładająca [Krwawienie] i [Oddech]  
+- przez ten efekt Podstawowe Umiejętności tej jednostki liczą się jako Umiejętności nakładające [Krwawienie] i [Oddech]  
+  
+[Efekt Użycia]  
+  
+przy pokonaniu sojusznika zyskuje 1 [Trunek Pamięci] następnej tury  
+- jeżeli pokonany sojusznik należy do Rodu Ostrza, zamiast tego zyskuje 2 [Trunek Pamięci]  
+  
+Początek tury: jeżeli ta jednostka ma [Trunek Pamięci], wchodzi w stan [Uraza]  
+- Przywódca Rodu Ostrza Meursault zyskuje przy tym dodatkowo [Pochwa przesiąknięta żalem]  
+  
+Początek tury: jeżeli ta jednostka nie ma [Trunek Pamięci], wygasają następujące efekty: [Uraza], [Narastająca uraza] i [Pochwa przesiąknięta żalem]  
+  
+jeżeli ta jednostka ma [Trunek Pamięci] i otrzymuje obrażenia sprowadzające jej HP do 0, leczy HP równe (Licznik [Trunek Pamięci] x 25)% Maks. HP, po czym [Trunek Pamięci] wygasa (1 raz na walkę; ten efekt uruchamia się po Pasywach Tożsamości o podobnym działaniu)  
+- w stanie Przełamania dochodzi do siebie (poza wymuszonym Przełamaniem)
 
 ### Dziura
 Season 8: Punctum
@@ -813,6 +879,20 @@ Moneta 2: - [Przy Zabiciu] leczy HP równe 5% Maks. HP tej jednostki
 Moneta 2: - [Koniec Ataku Tej Monety] zużywa wszystkie [Popielaty Pocisk] tej jednostki  
 Moneta 2: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
+
+#### Pasywka: L'Hémorragie interne
+
+[Efekt Stały]  
+jeżeli ta jednostka ma 5 [Popielaty Pocisk], użycie Umiejętności E.G.O „Hollow” (zarówno Przebudzenia, jak i Erozji) nie zużywa zasobów E.G.O  
+  
+Początek tury: zyskuje 1 [Popielaty Pocisk]  
+  
+[Efekt Użycia]  
+Początek tury: zyskuje 1 [Czarne Skrzydła]  
+  
+za każde skumulowane zużycie lub utratę 3 [Amunicja] odzyskuje 5 SP i zyskuje 1 [Wzrost Mocy] następnej tury (w tym unikalne [Amunicja]; rozpatrywane do maks. 9 [Amunicja] na turę)
+
+*Spojrzenie innego wbija się we mnie, wydrążając otwór, z którego wysypuje się mnóstwo. To wyładowanie zostaje obite w pocisk, który znów wierci w tobie otwór.*
 
 ## Kwestie E.G.O
 

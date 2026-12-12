@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-12-12** (E-125).
+Stan na **2026-12-12** (E-125, E-126).
 
 ## Gdzie jesteśmy
 
@@ -16,6 +16,14 @@ Stan na **2026-12-12** (E-125).
   liści po polsku (z tego przekład Tłumacza `74 160` = `37,99%`), fallback EN
   dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
+- **Plik E.G.O (E-126):** 12 plików `czytanki/plik_EGO_PL` — karty z sekcjami
+  `Przebudzenie` / `Erozja` / `Wariant inscenizacyjny` / `Wymiana umiejętności`
+  i **pasywkami** z `awakeningPassiveList` (129 sekcji; wcześniej brak —
+  `build_ego.py` szukał pasywki pod id karty zamiast pod id pasywki), z
+  wymaganiami, `flavor` (2 w danych) i `summary` jako *Skrót*. Karty „연출 전용”
+  nie są osobnymi wpisami katalogu: ich skill `…12` stoi pod kartą bazową jako
+  wersja inscenizacyjna. Testy `tests/test_build_ego.py` (+4). Czytanki
+  wymagają przebudowania do nowej wersji — numer do decyzji właściciela.
 - **Czytanki PL v49:** `LCB_Czytanki_PL_2026-12-11_v49.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.

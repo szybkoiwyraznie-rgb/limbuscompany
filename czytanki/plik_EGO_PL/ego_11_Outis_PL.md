@@ -6,6 +6,8 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
@@ -49,7 +51,9 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 Rozerwania
 Moneta 1: [Przy Trafieniu] Nakłada 4 Rozerwania  
 Moneta 1: [Przy Zabiciu] daje 1 [Wzrost Obrażeń] losowemu sojusznikowi
 
-#### Wariant: To Páthos Máthos
+#### Wariant inscenizacyjny: To Páthos Máthos
+
+*Wersja inscenizacyjna z karty „To Páthos Máthos” — sprzęt wyłącznie do scen, ta sama Pasywka.*
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -59,6 +63,10 @@ Moneta 1: [Przy Zabiciu] daje 1 [Wzrost Obrażeń] losowemu sojusznikowi
 jeżeli HP celu jest niższe niż 50%, zadaje +30% obrażeń  
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Rozerwanie]  
 Moneta 1: [Przy Zabiciu] nakłada 1 [Wzrost Obrażeń] na losowego sojusznika
+
+#### Pasywka: Taktyczna perfekcja
+
+jeżeli ta jednostka nie zostanie trafiona w trakcie tury, następnej tury zyskuje 1 [Wzrost Obrażeń]. za każdą kolejną turę bez trafienia zyskuje 1 dodatkowy [Wzrost Obrażeń] (maks. 3)
 
 ### Czarna Łodyga
 Season 1: Orientation
@@ -98,6 +106,11 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] Nakłada 5 Rozerwania  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] nakłada 3 Kruchości Obżarstwa
+
+#### Pasywka: Łodyga nieufności
+
+co turę zyskuje 1 [Wzrost Obrażeń Przebicia]  
+przy trafieniu Orłem następnej tury nakłada 1 [Spętanie] i +1 Licznika [Rozerwanie]
 
 ### Pustka jest formą
 Standard
@@ -139,6 +152,10 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości Żądzy  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość]  
 Moneta 1: [Trafienie Rewersem] zyskuje 2 [Wrażliwość]
+
+#### Pasywka: Opróżnienie
+
+co turę zyskuje 1 [Wzrost Obrażeń Żądzy]. jeżeli SP tej jednostki jest niższe niż 0, dodatkowo zyskuje 1
 
 ### Ślepy Deszcz
 Season 2: Reminiscence
@@ -197,6 +214,11 @@ Moneta 1: [Przy Trafieniu] nakłada 6 [Rozerwanie]
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 3 Spętania  
 Moneta 1: [Trafienie Krytyczne] wywołuje [Wybuch Drżenia]; nakłada +3 Licznika [Zatonięcie] i Licznika [Rozerwanie]
 
+#### Pasywka: Oddech łowów
+
+po zakończeniu starcia zyskuje 2 [Oddech]  
+gdy zostaje Przełamana, zyskuje 2 [Ochrona]; gdy wraca z Przełamania, zyskuje 5 [Oddech]
+
 ### Holiday
 Season 3: Bon Voyage [Miracle in District 20]
 
@@ -250,6 +272,10 @@ Moneta 1: [Przy Trafieniu] cel traci 10 SP
 Moneta 1: [Przy Trafieniu] Wybuch Drżenia  
 Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem  
 Moneta 1: [Koniec Ataku Rewersem] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem
+
+#### Pasywka: Sprawiedliwe prezenty
+
+gdy nakłada pozytywne efekty na innych sojuszników efektami Umiejętności lub Monet, nakłada 1 Siły 1 losowo wybranego z następujących efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie] na 1 losowego wroga (uruchamia się maks. 5 razy na turę. maks. 5 nakładań na 1 wroga, w przypadku aberracji na losową Część.)
 
 ### Więzy
 Season 4: Clear All Cathy
@@ -317,6 +343,10 @@ Moneta 1: [Trafienie Rewersem] wywołuje [Wybuch Drżenia]
 Moneta 1: [Trafienie Rewersem] wywołuje [Wybuch Drżenia]  
 Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Drżenia]
 
+#### Pasywka: Wystawne powitanie
+
+na koniec ataku tej jednostki, jeżeli cel stał się Przełamany lub został pokonany, zyskuje +1 zasobu E.G.O Pychy i +1 zasobu E.G.O 1 losowego innego Atrybutu (uruchamia się maks. 3 razy na turę)
+
 ### Rozdzieracz Wymiarów
 Season 4: Clear All Cathy [Murder on the WARP Express]
 
@@ -383,6 +413,11 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada ([Ładunek] - 1) [Szczelina Wymiarowa] (maks. 4)  
 Moneta 1: [Przy Trafieniu] za każdy [Ładunek] następnej tury zyskuje 1 [Pośpiech] i 1 [Obciążenie] (maks. 3 każdego na Umiejętność)  
 Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładunek]
+
+#### Pasywka: Błądzący
+
+maks. Licznik [Ładunek] +5  
+Umiejętności zużywające Licznik [Ładunek] zadają +2% obrażeń za każde ([Ładunek] - 1) (maks. 10%)
 
 ### Zaczarowana Kula
 Walpurgisnacht - V
@@ -499,6 +534,12 @@ Moneta 1: [Przy Trafieniu] nakłada tyle [Oparzenie], ile wynosi [Zaczarowana Ku
 Moneta 1: [Przy Trafieniu] nakłada +([Zaczarowana Kula] / 2) Licznika [Oparzenie] (zaokrąglone w dół)  
 Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
+#### Pasywka: Siedem kul
+
+przy trafieniu Podstawową Umiejętnością Ataku, nakłada tyle [Oparzenie], ile wynosi ([Zaczarowana Kula] / 3) (maks. 3 na turę)  
+- w przypadku Tożsamości Outis Lobotomy E.G.O::Zaczarowana Kula, zamiast tego nakłada tyle [Oparzenie], ile wynosi [Zaczarowana Kula] (maks. 3 na turę)  
+- jeżeli Siła [Oparzenie] celu wynosi 30 lub więcej, zamiast tego nakłada 1 [Czarny Płomień] (maks. 2 na turę)
+
 ### Ja pokażę nożyce, a ty?
 Season 7: Kumo no ito · oti on akA
 
@@ -582,6 +623,12 @@ Moneta 2: [Moneta Niezniszczalna]
 Moneta 2: [Przy Trafieniu] nakłada 2 [Klątwa]  
 Moneta 3: [Moneta Niezniszczalna]  
 Moneta 3: [Przy Trafieniu] nakłada 1 [Gwóźdź]
+
+#### Pasywka: Kara dla przegranego: klątwa
+
+przy wygranej starciu zadaje celowi 4 obrażeń Zazdrości  
+- jeżeli HP celu jest niższe niż 33% albo własne HP jest niższe niż 33%, następnej tury nakłada 1 [Spadek Mocy] (1 raz na turę)  
+- w turze, w której uruchomił się Prezent E.G.O „Laleczka Voodoo", ten efekt pasywny nie nakłada [Spadek Mocy]
 
 ## Kwestie E.G.O
 

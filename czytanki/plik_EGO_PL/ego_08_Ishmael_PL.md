@@ -6,6 +6,8 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
@@ -53,6 +55,10 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Drżenie]
 Moneta 1: [Przy Trafieniu] nakłada 6 [Spętanie] następnej tury  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Drżenie]  
 Moneta 1: [Przy Trafieniu] Wybuch Drżenia
+
+#### Pasywka: Przymus
+
+jeżeli szansa wygranej Walki jest korzystna lub lepsza, Moc Walce +2. jeżeli szansa wygranej Walki jest niekorzystna lub gorsza, Moc Walce -2
 
 ### Różowe Pożądanie
 Season 1: Orientation
@@ -103,6 +109,10 @@ Atakuje cel z najwyższą Szybkością
 Moneta 1: [Przy Trafieniu] nakłada 10 zmniejszenia Poziomu Ataku  
 Moneta 1: [Przy Trafieniu] Nakłada 5 Paraliżu  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Spętanie] następnej tury
+
+#### Pasywka: Różowe wstążki
+
+przy wygranej Walce nakłada 1 [Różowe wstążki]
 
 ### Gwiazda Płomiennego Kwiatu
 Standard
@@ -156,6 +166,10 @@ Atakuje losowy cel
 Moneta 1: [Koniec Ataku] nakłada Oparzenie równe (Rezonansu Gniewu x 2) na wszystkich jednostek  
 Moneta 1: [Przy Trafieniu] podnosi Próg Przełamania o wartość 60% zadanych obrażeń
 
+#### Pasywka: Deszcz iskier
+
+przy trafieniu, jeżeli cel ma [Oparzenie], nakłada 1 Oparzenia na 3 losowych wrogów
+
 ### Capote
 Season 2: Reminiscence
 
@@ -198,6 +212,10 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 5 Oparzenia  
 Moneta 1: [Przy Trafieniu] zadaje celowi 15 obrażeń SP  
 Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +2 Licznika [Oparzenie] na 3 losowych jednostek
+
+#### Pasywka: Dobicie wśród wiwatów
+
+przy atakowaniu celu z HP niższym niż 30% Umiejętności Grzechu Gniewu zadają +20% obrażeń
 
 ### Ślepa Obsesja
 Season 3: Bon Voyage
@@ -250,6 +268,10 @@ Moneta 1: [Przy Trafieniu] odzyskuje HP równe 3% Maks. HP
 Moneta 1: [Przy Trafieniu] zyskuje 1 Równowagi i +1 Licznika Równowagi  
 Moneta 1: [Przy Trafieniu] nakłada 3 Kruchości Pychy w tej i następnej turze  
 Moneta 1: [Koniec Ataku] nakłada 2 zwiększenia zadawanych obrażeń w tej i następnej turze na 4 sojuszników z najniższym SP
+
+#### Pasywka: Zuchwały rejs
+
+na koniec tury nakłada 5 Zatonięcia na 1 innego sojusznika z najniższym HP, a następnej tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Ataku]
 
 ### Trzepot Skrzydeł
 Walpurgisnacht - III
@@ -322,6 +344,14 @@ Atakuje cel z najniższym HP Rdzenia
 Moneta 1: [Trafienie Rewersem] odzyskuje HP równe 20% zadanych obrażeń  
 Moneta 1: [Trafienie Rewersem] nakłada 3~6 [Krwawienie]  
 Moneta 1: [Przy Zabiciu] następnej tury zyskuje 1 [Wzrost Mocy Ataku] (maks. 3)
+
+#### Pasywka: Łakomstwo
+
+przy użyciu Umiejętności jeżeli główny cel otrzymał w tej turze obrażenia HP i ma HP poniżej maksimum:  
+przy trafieniu  
+- przy pełnym HP tej jednostki zadaje +5~+10% obrażeń.  
+- jeżeli HP tej jednostki nie jest pełne, odzyskuje 2~5 HP.  
+(7 razy na turę)
 
 ### Minione Dni
 Standard
@@ -396,6 +426,11 @@ Moneta 1: [Przy Trafieniu] za każde 3 Rezonansu Przygnębienia nakłada 1 [Wra�
 Moneta 1: [Przy Trafieniu] nakłada 2 [Nieproszony Gość]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Echa Rezydencji]
 
+#### Pasywka: Powitanie intruza
+
+jeżeli cel ma [Nieproszony Gość] lub efekt zmiany typu Paniki, Moc Walce +1.  
+przy trafieniu w ten cel odzyskuje 5 SP dla 1 sojusznika z najniższym SP. (1 raz na turę)
+
 ### Świąteczny Koszmar
 Season 5: Oblivion [Miracle in District 20 BokGak]
 
@@ -467,6 +502,12 @@ Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani w Panice, wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
+#### Pasywka: Spojrzenie z mroku
+
+sojusznicy zyskują +1 więcej Licznika [Drżenie] z efektów Umiejętności lub Monety (2 razy na turę)  
+- jeżeli cel ataku sojusznika jest Przełamany, z Niskim Moral lub w Panice, zamiast tego +2  
+- nie kumuluje się z Prezentem E.G.O o identycznym efekcie.
+
 ### Śmiertelna Stonoga
 Season 6: Zàng Huā Yín
 
@@ -519,6 +560,11 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 5)
+
+#### Pasywka: Odwrócona śmierć od trucizny gu
+
+za każdym razem, gdy ta jednostka nakłada Siłę [Zatonięcie], Licznik [Zatonięcie] lub Szczególne Zatonięcie swoimi Umiejętnościami Ataku, następnej tury zyskuje 1 [Wzrost Poziomu Ataku] (maks. 2)  
+- przy Rezonansie Absolutnym 3+ przy tym samym warunku zamiast tego zyskuje 1 [Wzrost Poziomu Ataku] (maks. 3)
 
 ### Elegia Fal
 Collaboration - Limited
@@ -624,6 +670,11 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Drżenie]
 Moneta 4: [Przy Trafieniu] Nakłada 2 [Drżenie]  
 Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, następnej tury nakłada 1 [Wrażliwość na Przygnębienie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+
+#### Pasywka: Taniec otchłani
+
+- na początku Walki jeżeli jest tylko 1 wróg, skrajna lewa Umiejętność Ataku tej jednostki na Pulpicie zyskuje Moc Walce +1, a przy trafieniu po wygranej Walce zadaje +11.5% obrażeń (wliczając Umiejętności E.G.O)  
+- w turach, w których ta jednostka Wróciła na pole lub Zastąpiła inną jednostkę: Min. i Maks. Szybkość +1, Moc Walce +1
 
 ### Łzy Skażonej Krwi
 —
