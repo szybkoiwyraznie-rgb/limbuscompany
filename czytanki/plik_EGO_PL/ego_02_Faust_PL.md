@@ -320,7 +320,7 @@ Przy trafieniu awersem Umiejętności Gniewu lub Żądzy nakłada 1 [Oparzenie] 
 Przy użyciu Umiejętności Podstawowej Obżarstwa zyskuje 1 zasób E.G.O Obżarstwa (1 raz na turę)
 
 ### Wieczność
-Season 4: Clear All Cathy [Czas zabijania czasu]
+Season 4: Clear All Cathy [Czas Zabijania Czasu]
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -663,7 +663,7 @@ Na koniec tury jeżeli ostatnią Umiejętnością E.G.O użytą przez Faust w te
 - ten efekt działa już w turze użycia Umiejętności E.G.O
 
 ### Gwiazda Płomiennego Kwiatu
-Season 7: Kumo no ito · oti on akA [Okresowe badania LCB]
+Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]
 
 *Wyłączny Sprzęt E.G.O Faust*
 

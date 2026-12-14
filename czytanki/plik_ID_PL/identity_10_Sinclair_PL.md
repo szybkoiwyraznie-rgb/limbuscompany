@@ -40,7 +40,7 @@
 |      000 | Północna Sekcja 3 Stowarzyszenia Devyat' | Standard                                 | Obżar.            | Fikserzy, Stowarzyszenie Devyat'            | Rozerwanie            |
 |      000 | Młodszy Brat Środkowego Palca            | Standard                                 | Obżar.            | Palce, Środkowy Palec                       | Krwawienie            |
 |      000 | Soldato II Wschodniego Kciuka            | Season 6: Zàng Huā Yín                   | Gniew             | Palce, Soldato II, Kciuk                    | Oparzenie, Drżenie    |
-|      000 | Wataha Heishou - Gałąź You               | Season 6: Zàng Huā Yín [Wiosenne szlify] | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, | Rozerwanie, Oparzenie |
+|      000 | Wataha Heishou - Gałąź You               | Season 6: Zàng Huā Yín [Wiosenne Szlify] | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, | Rozerwanie, Oparzenie |
 |          |                                          |                                          |                   |   H Corp.                                   |                       |
 |      000 | Dom Pająków: Uczeń z Małego Palca        | Season 7: Kumo no ito · oti on akA       | Przygnębienie     | Dom Pająków                                 | Oddech, Krwawienie    |
 |      000 | Haute Couture:: Szkarłatny Bóg Le Rouge  | Season 8: Punctum                        | Obżar.            | Le Rouge, Sisyphe                           | Ładunek, Krwawienie   |
@@ -1957,12 +1957,12 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 - **Porażka:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
 
 ### 000 Wataha Heishou - Gałąź You — Sinclair
-Season 6: Zàng Huā Yín [Wiosenne szlify]
+Season 6: Zàng Huā Yín [Wiosenne Szlify]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín [Wiosenne szlify]                              |
+| Sezon                     | Season 6: Zàng Huā Yín [Wiosenne Szlify]                              |
 | HP                        | 75 (+2,5 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −4                                                             |

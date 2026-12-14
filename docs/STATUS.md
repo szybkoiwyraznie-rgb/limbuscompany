@@ -36,10 +36,15 @@ Stan na **2026-12-12** (E-125, E-126).
   zamiast nazwy z angielskiego ogłoszenia (`Season 2: Reminiscence [M.O.R.Z.E.]`,
   `[Czas zabijania czasu]`, `[Poświęcić ciało, by zmiażdżyć kości]`…), powtórki
   bez wyróżnika, Special Attendance Check Event →
-  `[Specjalne wydarzenie listy obecności]` (nazwa AI do potwierdzenia przez
-  Tłumacza). 46 jednostek (31 Tożsamości, 15 E.G.O), 23 pliki PL; wersje EN/KR
-  bez zmian. Test `test_event_titles_follow_the_translator`; Czytanki
-  przebudowane i wydane jako **v52**.
+  `[Specjalne Wydarzenie Listy Obecności]` (nazwa AI do potwierdzenia przez
+  Tłumacza). Nazwy w zapisie tytułowym (E-129): wielka litera na każdym słowie,
+  mała na spójnikach i przyimkach, skróty i wersaliki nietknięte. 46 jednostek
+  (31 Tożsamości, 15 E.G.O), 23 pliki PL; wersje EN/KR bez zmian. Testy
+  `test_event_titles_follow_the_translator` i `test_title_case_of_event_names`;
+  Czytanki przebudowane i wydane jako **v53**.
+- **Czytanki PL v53:** `LCB_Czytanki_PL_2026-12-12_v53.zip` (na Dysku, obok
+  v52; `3 120 650` B, SHA-256 `78cf9183…5791`) — 112 plików MD w 6 seriach;
+  wobec v52: nazwy wydarzeń w zapisie tytułowym (E-129).
 - **Czytanki PL v52:** `LCB_Czytanki_PL_2026-12-12_v52.zip` (na Dysku, obok
   v51; `3 120 608` B, SHA-256 `3391a52e…6cead`) — 112 plików MD w 6 seriach;
   wobec v51: polskie nazwy wydarzeń w przydziale ID/E.G.O (E-128).

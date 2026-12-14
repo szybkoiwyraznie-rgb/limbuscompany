@@ -473,7 +473,7 @@ Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Krwawienie]
 Za każdym razem gdy ta jednostka używa Umiejętności Podstawowego Ataku na wrogu, dodatkowo zyskuje 1 zasób E.G.O losowego, najmniej posiadanego Grzechu nieodpowiadającego Grzechowi użytej Umiejętności Ataku (2 razy na turę)
 
 ### Ból w Piersi
-Season 5: Oblivion [Okresowe badania LCB]
+Season 5: Oblivion [Okresowe Badania LCB]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 

@@ -38,14 +38,14 @@
 |          |                                           |   Warp Expressie]                       |                   |   MultiCrack                                 |                                 |
 |      000 | Wild Hunt                                 | Season 4: Clear All Cathy               | Zazdrość          | Wild Hunt, Wuthering Heights                 | Zatonięcie                      |
 |      000 | Fikser Biura Kropka                       | Walpurgisnacht - V                      | Przygnębienie     | Fikserzy, Biuro Kropka                       | Oddech                          |
-|      000 | Wakashu Klanu Kurokumo                    | Season 5: Oblivion [Poświęcić ciało, by | Gniew             | Syndykat, Klan Kurokumo                      | Krwawienie                      |
-|          |                                           |   zmiażdżyć kości]                      |                   |                                              |                                 |
+|      000 | Wakashu Klanu Kurokumo                    | Season 5: Oblivion [Poświęcić Ciało, by | Gniew             | Syndykat, Klan Kurokumo                      | Krwawienie                      |
+|          |                                           |   Zmiażdżyć Kości]                      |                   |                                              |                                 |
 |      000 | Agent porządkowy 4. poziomu W Corp. - CCA | Season 6: Zàng Huā Yín [Morderstwo w    | Obżar.            | W Corp.                                      | Ładunek, Rozerwanie             |
 |          |                                           |   Warp Expressie]                       |                   |                                              |                                 |
 |      000 | Wataha Heishou - Przodownik Gałęzi You    | Season 6: Zàng Huā Yín                  | Gniew             | Wataha Heishou, Przodownik Watahy Heishou, H | Rozerwanie, Oparzenie           |
 |          |                                           |                                         |                   |   Corp., Wataha Heishou - Gałąź You          |                                 |
 |      000 | Starszy Brat Środkowego Palca             | Season 7: Kumo no ito · oti on akA      | Zazdrość          | Palce, Środkowy Palec                        | Krwawienie, Oparzenie           |
-|          |                                           |   [Nocne zamiatanie]                    |                   |                                              |                                 |
+|          |                                           |   [Nocne Zamiatanie]                    |                   |                                              |                                 |
 |      000 | Dom Pająków: Uczeń z Kciuka               | Season 7: Kumo no ito · oti on akA      | Gniew             | Palce, Kciuk, Dom Pająków                    | Drżenie, Oparzenie              |
 |      000 | Haute Couture:: Król Szycia Le Rouge      | Season 8: Punctum                       | Żądza             | Le Rouge, Sisyphe                            | Krwawienie, Ładunek             |
 
@@ -1723,12 +1723,12 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 - **Porażka:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
 
 ### 000 Wakashu Klanu Kurokumo — Heathcliff
-Season 5: Oblivion [Poświęcić ciało, by zmiażdżyć kości]
+Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [Poświęcić ciało, by zmiażdżyć kości]              |
+| Sezon                     | Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości]              |
 | HP                        | 70 (+3,19 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -2355,12 +2355,12 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 - **Porażka:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
 
 ### 000 Starszy Brat Środkowego Palca — Heathcliff
-Season 7: Kumo no ito · oti on akA [Nocne zamiatanie]
+Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Nocne zamiatanie]                 |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie]                 |
 | HP                        | 90 (+3,2 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +5                                                             |

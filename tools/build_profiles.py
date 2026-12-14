@@ -84,6 +84,42 @@ def season_titles(texts: Texts) -> dict[str, str]:
 EVENTS_FILE = ROOT / "wiedza" / "wydarzenia_event.json"
 
 
+# Words kept lowercase inside a title (Polish and English function words), like on the
+# game's Limbus Pass banners: ``Murder on the WARP Express``, ``Poświęcić Ciało, by …``.
+TITLE_MINOR = {
+    "a", "aby", "and", "an", "as", "at", "by", "but", "dla", "do", "for", "from", "i",
+    "in", "into", "ku", "na", "nad", "o", "od", "of", "on", "onto", "or", "oraz", "per",
+    "po", "pod", "przez", "przy", "the", "to", "u", "via", "w", "we", "with", "z", "za", "ze",
+}
+
+
+def title_case(text: str) -> str:
+    """Zapis tytułowy nazwy: każde słowo z wielkiej litery, spójniki i przyimki małą (E-129).
+
+    Only the first letter of a word changes; the rest stays as written, so caps inside
+    a name survive (``LCB``, ``WARP``) and dotted abbreviations are untouched (``S.E.A.``).
+    """
+    def word(token: str) -> str:
+        head = token.lstrip("„(“\"'")
+        tail = token[len(head):]
+        if not head:
+            return token
+        parts = re.split(r"([-–—/])", head)  # ``Check-Up``, ``Miracle/District``
+        parts = [part if part in "-–—/" else (part[:1].upper() + part[1:] if part else part) for part in parts]
+        return "".join(parts) + tail if token else token
+
+    tokens = text.split(" ")
+    out = []
+    for index, token in enumerate(tokens):
+        bare = re.sub(r"[^\w]+", "", token).lower()
+        if index and bare in TITLE_MINOR:
+            # keep the punctuation, lower the word itself
+            out.append(re.sub(r"(\w)(.*)", lambda m: m.group(1).lower() + m.group(2), token, count=1))
+        else:
+            out.append(word(token))
+    return " ".join(out)
+
+
 def event_titles(texts: Texts, path: Path = EVENTS_FILE, lang: str | None = None) -> dict[str, str]:
     """Event name (as in ``wiedza/wydarzenia_event.json``) → its title in the reading language.
 
@@ -111,9 +147,9 @@ def event_titles(texts: Texts, path: Path = EVENTS_FILE, lang: str | None = None
     for name, entry in catalog.items():
         chapter = chapters.get(fold(re.sub(r"\s*BokGak$", "", name)))
         if chapter and local.get(chapter):
-            labels[name] = local[chapter]
+            labels[name] = title_case(local[chapter])
         elif entry.get("nazwa_pl") and lang == "pl":
-            labels[name] = entry["nazwa_pl"]
+            labels[name] = title_case(entry["nazwa_pl"])
     return labels
 
 

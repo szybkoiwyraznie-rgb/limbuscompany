@@ -35,9 +35,9 @@
 |       00 | Południowa Sekcja 4 Stowarzyszenia Liu   | Standard                               | Obżar.            | Fikserzy, Stowarzyszenie Liu                   | Oparzenie                     |
 |      000 | Chief Butler Rodu Edgarów                | Season 4: Clear All Cathy              | Pycha             | Fikserzy, Ród Edgarów                          | Oddech                        |
 |       00 | Jurodiwy z Dystryktu 20                  | Season 4: Clear All Cathy [Czas        | Żądza             | Syndykat, Jurodiwi                             | Drżenie                       |
-|          |                                          |   zabijania czasu]                     |                   |                                                |                               |
+|          |                                          |   Zabijania Czasu]                     |                   |                                                |                               |
 |      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | Walpurgisnacht - IV                    | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp. | Ładunek, Krwawienie           |
-|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocne zamiatanie]  | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H  | Rozerwanie                    |
+|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocne Zamiatanie]  | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H  | Rozerwanie                    |
 |          |                                          |                                        |                   |   Corp.                                        |                               |
 |      000 | N Corp. E.G.O:: Pogarda, Bojaźń          | Season 6: Zàng Huā Yín                 | Zazdrość          | Sprzęt E.G.O, N Corp.                          | Krwawienie, Drżenie           |
 |      000 | Wędrowny szermierz z Hongyuan            | Season 6: Zàng Huā Yín                 | Przygnębienie     | H Corp.                                        | Oddech, Rozerwanie            |
@@ -1053,12 +1053,12 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 - **Porażka:** Polowanie się nie udało… Wiele trzeba poprawić. Haa, Butlerzy to jedno, ale… ten nasz jaśniepanek wymaga gruntownego przeszkolenia.
 
 ### 00 Jurodiwy z Dystryktu 20 — Ryōshū
-Season 4: Clear All Cathy [Czas zabijania czasu]
+Season 4: Clear All Cathy [Czas Zabijania Czasu]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 4: Clear All Cathy [Czas zabijania czasu]                      |
+| Sezon                     | Season 4: Clear All Cathy [Czas Zabijania Czasu]                      |
 | HP                        | 71 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1411,12 +1411,12 @@ Na początku walki:
 - **Porażka:** Zaraz będzie słychać słodki alarm trąbek i wrzaski. Ten wielce szanowny gnojek Kierownik znów będzie się miotał, żeby to ogarnąć. Niezłe będzie przedstawienie… hm.
 
 ### 000 Wataha Heishou - Gałąź Mao — Ryōshū
-Season 5: Oblivion [Nocne zamiatanie]
+Season 5: Oblivion [Nocne Zamiatanie]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [Nocne zamiatanie]                                 |
+| Sezon                     | Season 5: Oblivion [Nocne Zamiatanie]                                 |
 | HP                        | 69 (+2,34 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −2                                                             |

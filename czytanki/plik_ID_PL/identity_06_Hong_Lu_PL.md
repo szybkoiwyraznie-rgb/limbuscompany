@@ -34,7 +34,7 @@
 |       00 | Fikser Biura Hak                              | Walpurgisnacht - I                 | Żądza             | Fikserzy, Zaułki, Biuro Hak               | Krwawienie             |
 |      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      | Standard                           | Lenistwo          | Fikserzy, Stowarzyszenie Dieci            | Zatonięcie             |
 |      000 | Jurodiwy z Dystryktu 20                       | Season 4: Clear All Cathy [Czas    | Przygnębienie     | Syndykat, Jurodiwi                        | Drżenie                |
-|          |                                               |   zabijania czasu]                 |                   |                                           |                        |
+|          |                                               |   Zabijania Czasu]                 |                   |                                           |                        |
 |       00 | Fikser Biura Łowców Kłów                      | Season 5: Oblivion                 | Obżar.            | Fikserzy, Biuro Łowców Kłów               | Rozerwanie             |
 |      000 | Szef Biura Kropka                             | Walpurgisnacht - V                 | Lenistwo          | Fikserzy, Biuro Kropka                    | Oddech                 |
 |      000 | Zespół Reniferów 4. Stada R Corp.             | Standard                           | Obżar.            | R Corp.                                   | Ładunek, Zatonięcie    |
@@ -42,7 +42,7 @@
 |      000 | Dom Pająków: Piastun z Serdecznego Palca      | Season 7: Kumo no ito · oti on akA | Pycha             | Mechaniczny Amalgamat, Palce, Maestro,    | Krwawienie, Ładunek    |
 |          |                                               |                                    |                   |   Korporyzm, Serdeczny Palec, Dom Pająków |                        |
 |      000 | Łowca zbiegów S Corp.                         | Season 7: Kumo no ito · oti on akA | Obżar.            | Fikserzy, S Corp.                         | Krwawienie, Oddech     |
-|          |                                               |   [Pamięć doświadczeń]             |                   |                                           |                        |
+|          |                                               |   [Pamięć Doświadczeń]             |                   |                                           |                        |
 |      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        | Standard                           | Przygnębienie     | Fikserzy, Stowarzyszenie Cinq             | Oddech, Oparzenie      |
 |      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro | Season 8: Punctum                  | Przygnębienie     | Le Noir, Sisyphe                          | Ładunek, Drżenie       |
 
@@ -988,12 +988,12 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na 
 - **Porażka:** Może trzeba się było uczyć wszystkiego po trochu… Chyba nie powinienem tak bardzo zatapiać się w jednym temacie.
 
 ### 000 Jurodiwy z Dystryktu 20 — Hong Lu
-Season 4: Clear All Cathy [Czas zabijania czasu]
+Season 4: Clear All Cathy [Czas Zabijania Czasu]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 4: Clear All Cathy [Czas zabijania czasu]                      |
+| Sezon                     | Season 4: Clear All Cathy [Czas Zabijania Czasu]                      |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -2439,12 +2439,12 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 - **Porażka:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
 
 ### 000 Łowca zbiegów S Corp. — Hong Lu
-Season 7: Kumo no ito · oti on akA [Pamięć doświadczeń]
+Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Pamięć doświadczeń]               |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]               |
 | HP                        | 84 (+2,9 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +2                                                             |

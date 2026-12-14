@@ -62,7 +62,7 @@ The chatter was what finally got me to open my eyes.      ← narracja: zwykły 
 ## Katalog Identity               ← tabela: rzadkość, Identity, sezon, grzech, tagi, słowa kluczowe
 ## Profile
 ### 00 Molar Office Fixer — Yi Sang
-Season 2: Reminiscence [Specjalne wydarzenie listy obecności]  ← przydział w grze (E-121, E-122, E-128): Standard / Season N: nazwa [wydarzenie] / Walpurgisnacht - N
+Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]  ← przydział w grze (E-121, E-122, E-128, E-129): Standard / Season N: nazwa [wydarzenie] / Walpurgisnacht - N
 | Parametr | Wartość bazowa |     ← rzadkość, sezon, HP (+za poziom), szybkość per ulepszenie,
                                     poziom obrony, odporności (×0,5 Endured…), progi Stagger,
                                     grzech wyróżniony, tagi, słowa kluczowe
@@ -91,16 +91,20 @@ profilu Identity i karty E.G.O, po angielsku jak w grze: pole `season` z
 pola — klient czyta je jako 0) → `Standard`; `1`–`8` → `Season N: <nazwa>` z
 `SeasonTitle` (nazwy pisane wersalikami w zapisie tytułowym, jak na banerach
 Limbus Pass: `Season 4: Clear All Cathy`), przy `EVENT` z nazwą wydarzenia w
-nawiasie, bez numeru rozdziału (`Season 3: Bon Voyage [Poświęcić ciało, by
-zmiażdżyć kości]`; E-122) — dane gry tego powiązania nie zawierają, tabela
+nawiasie, bez numeru rozdziału (`Season 3: Bon Voyage [Poświęcić Ciało, by
+Zmiażdżyć Kości]`; E-122) — dane gry tego powiązania nie zawierają, tabela
 `wiedza/wydarzenia_event.json` pochodzi z oficjalnych ogłoszeń (każda pozycja z
 odnośnikiem do ogłoszenia; „BokGak” = powtórka wydarzenia, czytana tym samym
 tytułem co pierwsza edycja). **Nazwa wydarzenia idzie za Tłumaczem (E-128,
 D-18):** tabela EN daje powiązanie wydarzenia z rozdziałem, a `StageChapterText`
 w języku czytanki — jego tytuł (`[M.O.R.Z.E.]`, `[Czas zabijania czasu]`,
-`[Nocne zamiatanie]`); wydarzenie bez rozdziału ma w tabeli pole `nazwa_pl`
-(Special Attendance Check Event → `[Specjalne wydarzenie listy obecności]`,
-wpis AI do potwierdzenia). Jednostka `EVENT` spoza tabeli → `[Event]`, test
+`[Nocne Zamiatanie]`); wydarzenie bez rozdziału ma w tabeli pole `nazwa_pl`
+(Special Attendance Check Event → `[Specjalne Wydarzenie Listy Obecności]`,
+wpis AI do potwierdzenia). **Zapis tytułowy (E-129):** w nazwie wydarzenia każde
+słowo zaczyna się wielką literą, a spójniki i przyimki (`w`, `by`, `z`, `na`,
+`on`, `the`, `of`…) zostają małą — tak jak na banerach Limbus Pass. Zmieniana
+jest tylko pierwsza litera wyrazu, więc skróty i wersaliki zostają
+(`[Okresowe Badania LCB]`, `[M.O.R.Z.E.]`, `[Morderstwo w Warp Expressie]`). Jednostka `EVENT` spoza tabeli → `[Event]`, test
 pilnuje kompletności; tytuł brakujący w języku czytanki zostaje angielski
 (fallback), jak reszta Czytanek;
 `9101`–`9110` → `Walpurgisnacht - I`…`X`; `8000` → `Collaboration - Limited`.

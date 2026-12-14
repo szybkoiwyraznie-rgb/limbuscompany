@@ -33,8 +33,8 @@
 |       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                    | Obżar.            | Fikserzy, Warsztat Różany Klucz            | Ładunek, Drżenie, Rozerwanie |
 |      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        | Standard                                  | Lenistwo          | Fikserzy, Stowarzyszenie Zwei              | —                            |
 |      000 | Zastępca kapitana Piratów Dwóch Haków          | Season 3: Bon Voyage                      | Żądza             | Syndykat, Piraci Dwóch Haków               | Oddech, Krwawienie           |
-|       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Poświęcić ciało, by | Żądza             | Syndykat, Klan Kurokumo                    | Krwawienie                   |
-|          |                                                |   zmiażdżyć kości]                        |                   |                                            |                              |
+|       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Poświęcić Ciało, by | Żądza             | Syndykat, Klan Kurokumo                    | Krwawienie                   |
+|          |                                                |   Zmiażdżyć Kości]                        |                   |                                            |                              |
 |      000 | Dziedzic Rodu Edgarów                          | Season 4: Clear All Cathy                 | Przygnębienie     | Ród Edgarów                                | Zatonięcie                   |
 |      000 | Proboszcz La Manchalandu                       | Season 5: Oblivion                        | Przygnębienie     | Krwiopijca, Trzeci krewniak, La Manchaland | Krwawienie, Rozerwanie       |
 |      000 | Ocalały z Biura Ognista Pięść                  | Season 5: Oblivion                        | Żądza             | Fikserzy, Biuro Ognista Pięść              | Oparzenie                    |
@@ -43,7 +43,7 @@
 |      000 | Capitano Nocnych Szydeł                        | Walpurgisnacht - VII                      | Lenistwo          | Syndykat, Nocne szydło                     | Drżenie, Krwawienie          |
 |      000 | Lobotomy E.G.O:: Lamp                          | Season 7: Kumo no ito · oti on akA        | Przygnębienie     | Sprzęt E.G.O, Limbus Company, LCE          | Zatonięcie, Oparzenie        |
 |      000 | LCE E.G.O:: AEDD                               | Season 7: Kumo no ito · oti on akA        | Zazdrość          | Sprzęt E.G.O, Limbus Company, LCE          | Ładunek, Rozerwanie          |
-|          |                                                |   [Okresowe badania LCB]                  |                   |                                            |                              |
+|          |                                                |   [Okresowe Badania LCB]                  |                   |                                            |                              |
 |      000 | Szef Biura Jutrzenka                           | Walpurgisnacht - IX                       | Gniew             | Fikserzy, Biuro Jutrzenka                  | Oparzenie, Drżenie           |
 |      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                         | Obżar.            | Le Rouge, Sisyphe                          | Krwawienie, Ładunek          |
 
@@ -889,12 +889,12 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 - **Porażka:** Ha… Wszystko zapamiętałem. Twarze, imiona… Jak wkroczy Starsza Siostra, będzie po was.
 
 ### 00 Wicedowódca Klanu Kurokumo — Gregor
-Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]
+Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]            |
+| Sezon                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]            |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -2181,12 +2181,12 @@ Na koniec tury stosuje poniższe efekty na sojusznika z najwcześniejszą kolejn
 - **Porażka:** Hah... I see. There never was any beast... in this forest...
 
 ### 000 LCE E.G.O:: AEDD — Gregor
-Season 7: Kumo no ito · oti on akA [Okresowe badania LCB]
+Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Okresowe badania LCB]             |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]             |
 | HP                        | 86 (+3,14 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                                 |
 | Poziom obrony             | poziom +3                                                             |

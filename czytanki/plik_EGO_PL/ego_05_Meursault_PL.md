@@ -489,7 +489,7 @@ przy zadawaniu lub otrzymywaniu obrażeń [Krwawienie] leczy HP równe obrażeni
 - przy uruchomieniu efektu Umiejętności/Monety nakładającej [Krwawienie], jeżeli cel ma [Klin Róży], nakłada na cel 1 [Krwawienie] (2 razy na turę)
 
 ### Przeszłość na Przemiał
-Season 6: Zàng Huā Yín [Czas zabijania czasu]
+Season 6: Zàng Huā Yín [Czas Zabijania Czasu]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -602,7 +602,7 @@ przy użyciu Umiejętności E.G.O zyskuje 1 [Zakumulowana Przeszłość] następ
 - po tym zyskuje 1 [Zakumulowana Przeszłość] przy każdym kolejnym zakończeniu tury
 
 ### Ostrze Spowite Cieniem
-Season 7: Kumo no ito · oti on akA [Pamięć doświadczeń]
+Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 

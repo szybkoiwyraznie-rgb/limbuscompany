@@ -199,19 +199,36 @@ class StoryToolsTests(unittest.TestCase):
             # build PL czyta ten sam snapshot (tytuły rozdziałów), ale bierze tytuł polski;
             # tu podstawiamy tylko wpis „nazwa_pl”, bo atrapa nie ma wersji PL rozdziałów
             polish = build_profiles.event_titles(texts, catalog, lang="pl")
-        self.assertEqual(labels["Inter en"], "Inter en")
-        self.assertEqual(labels["Inter en BokGak"], "Inter en")  # powtórka = ten sam tytuł
+        self.assertEqual(labels["Inter en"], "Inter En")  # zapis tytułowy (E-129)
+        self.assertEqual(labels["Inter en BokGak"], "Inter En")  # powtórka = ten sam tytuł
         self.assertNotIn("Elsewhere Event", labels)  # bez rozdziału i bez języka PL — zostaje angielska nazwa
         # wydarzenie bez rozdziału w grze: nazwa z magazynu, tylko w wersji PL
-        self.assertEqual(polish["Elsewhere Event"], "Wydarzenie spoza gry")
+        self.assertEqual(polish["Elsewhere Event"], "Wydarzenie Spoza Gry")
         titles = {"season_title_2": "REMINISCENCE"}
         events = {10001: "Inter en", 10002: "Unknown Event"}
         self.assertEqual(build_profiles.season_label({"id": 10001, "season": 2, "additionalAttachment": "EVENT"},
                                                     titles, events, labels),
-                         "Season 2: Reminiscence [Inter en]")
+                         "Season 2: Reminiscence [Inter En]")
         self.assertEqual(build_profiles.season_label({"id": 10002, "season": 2, "additionalAttachment": "EVENT"},
                                                     titles, events, labels),
                          "Season 2: Reminiscence [Unknown Event]")
+
+    def test_title_case_of_event_names(self) -> None:
+        """Zapis tytułowy: wielka litera na każdym słowie, mała na spójnikach i przyimkach (E-129)."""
+        cases = {
+            "Specjalne wydarzenie listy obecności": "Specjalne Wydarzenie Listy Obecności",
+            "Czas zabijania czasu": "Czas Zabijania Czasu",
+            "Morderstwo w Warp Expressie": "Morderstwo w Warp Expressie",
+            "Poświęcić ciało, by zmiażdżyć kości": "Poświęcić Ciało, by Zmiażdżyć Kości",
+            "Okresowe badania LCB": "Okresowe Badania LCB",     # skrót zostaje wersalikami
+            "LCB Regular Check-Up": "LCB Regular Check-Up",     # angielska nazwa bez zmian
+            "Murder on the WARP Express": "Murder on the WARP Express",
+            "Hell’s Chicken": "Hell’s Chicken",
+            "S.E.A.": "S.E.A.",                                  # skróty z kropkami nietknięte
+            "Kumo no ito · oti on akA": "Kumo No Ito · Oti on AkA",  # „on” to przyimek
+        }
+        for source, expected in cases.items():
+            self.assertEqual(build_profiles.title_case(source), expected, source)
 
     def test_event_names_cover_repository_data(self) -> None:
         """wiedza/wydarzenia_event.json ↔ StaticData: każda jednostka [Event] (poza Walpurgisnacht) ma wydarzenie."""

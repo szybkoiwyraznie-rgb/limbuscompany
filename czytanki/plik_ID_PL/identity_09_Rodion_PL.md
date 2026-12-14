@@ -43,7 +43,7 @@
 |          |                                          |                                    |                   |   Corp.                                   |                        |
 |      000 | Zespół Reniferów 4. Stada R Corp.        | Standard                           | Przygnębienie     | R Corp.                                   | Ładunek, Zatonięcie    |
 |      000 | Docent fowizmu Serdecznego Palca         | Season 7: Kumo no ito · oti on akA | Obżar.            | Palce, Docent, Serdeczny Palec, Szkoła    | Krwawienie, Zatonięcie |
-|          |                                          |   [Splatanie nici]                 |                   |   Fowizmu                                 |                        |
+|          |                                          |   [Splatanie Nici]                 |                   |   Fowizmu                                 |                        |
 |      000 | Dom Pająków: Piastun z Kciuka            | Season 7: Kumo no ito · oti on akA | Lenistwo          | Sottocapo, Palce, Wojna Dymna, Bohater    | Oparzenie, Drżenie     |
 |          |                                          |                                    |                   |   Wojenny, Kciuk, Dom Pająków, Siedem     |                        |
 |          |                                          |                                    |                   |   Rodzin                                  |                        |
@@ -2303,12 +2303,12 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 - **Porażka:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
 ### 000 Docent fowizmu Serdecznego Palca — Rodion
-Season 7: Kumo no ito · oti on akA [Splatanie nici]
+Season 7: Kumo no ito · oti on akA [Splatanie Nici]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Splatanie nici]                   |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Splatanie Nici]                   |
 | HP                        | 71 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +0                                                             |

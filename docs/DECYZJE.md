@@ -344,6 +344,17 @@ sezonów (`SeasonTitle`) zostają po angielsku jak w grze.
 - **Kod i test:** `build_profiles.event_titles(texts, lang)` + argument
   `event_labels` w `season_label()`; test `test_event_titles_follow_the_translator`.
 
+### D-19 · 2026-12-12 · Nazwy wydarzeń w zapisie tytułowym
+
+Właściciel (po E-128): nazwy wydarzeń w przydziale ID/E.G.O mają być pisane
+wielkimi literami — `Season 2: Reminiscence [Specjalne Wydarzenie Listy
+Obecności]`. Zapis tytułowy: wielka litera na początku każdego słowa, mała na
+spójnikach i przyimkach (`w`, `by`, `z`, `na`, `on`, `the`, `of`…), jak na
+banerach Limbus Pass; zmieniana jest tylko pierwsza litera wyrazu, więc skróty
+i wersaliki zostają (`Okresowe Badania LCB`, `M.O.R.Z.E.`, `Morderstwo w Warp
+Expressie`). Reguła w `build_profiles.title_case()`, wspólna dla PL i EN;
+wpis w [CZYTANKI.md](CZYTANKI.md) (E-129).
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

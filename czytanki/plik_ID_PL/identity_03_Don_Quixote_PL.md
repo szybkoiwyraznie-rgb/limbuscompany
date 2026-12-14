@@ -36,8 +36,8 @@
 |      000 | Młodsza Siostra Środkowego Palca       | Season 3: Bon Voyage                      | Zazdrość          | Palce, Środkowy Palec                       | Krwawienie                      |
 |       00 | Lobotomy E.G.O:: Latarnia              | Walpurgisnacht - II                       | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Rozerwanie                      |
 |          |                                        |                                           |                   |   Corp.                                     |                                 |
-|       00 | Zabójca Rodu Ostrza                    | Season 3: Bon Voyage [Poświęcić ciało, by | Lenistwo          | Syndykat, Ród Ostrza                        | Oddech                          |
-|          |                                        |   zmiażdżyć kości]                        |                   |                                             |                                 |
+|       00 | Zabójca Rodu Ostrza                    | Season 3: Bon Voyage [Poświęcić Ciało, by | Lenistwo          | Syndykat, Ród Ostrza                        | Oddech                          |
+|          |                                        |   Zmiażdżyć Kości]                        |                   |                                             |                                 |
 |      000 | Poborca 3. klasy T Corp.               | Standard                                  | Obżar.            | T Corp.                                     | Drżenie                         |
 |      000 | Zarządca La Manchalandu                | Season 5: Oblivion                        | Gniew             | Krwiopijca, Drugi krewniak, La Manchaland   | Krwawienie                      |
 |      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq | Standard                                  | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech, Oparzenie               |
@@ -907,12 +907,12 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 - **Porażka:** Snadź to ja… miałam zostać schrupana przez te zęby.
 
 ### 00 Zabójca Rodu Ostrza — Don Quixote
-Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]
+Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]            |
+| Sezon                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]            |
 | HP                        | 73 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom −2                                                             |

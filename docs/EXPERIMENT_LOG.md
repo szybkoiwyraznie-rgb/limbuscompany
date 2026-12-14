@@ -3335,3 +3335,25 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki PL **v52** — `dist/LCB_Czytanki_PL_2026-12-12_v52.zip`,
   112 plików MD, `3 120 608` B, SHA-256 `3391a52e…6cead`; ZIP na Dysku w
   folderze kanału. Wersji gry (`27283367`) i patcha nie zmieniono.
+
+## E-129 · 2026-12-12 · Nazwy wydarzeń w zapisie tytułowym (uwaga właściciela) — Czytanki v53
+
+- **Uwaga właściciela:** nazwy wydarzeń mają być wielkimi literami —
+  `Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]`.
+- **Zmiana:** `build_profiles.title_case()` — wielka litera na początku każdego
+  słowa, mała na spójnikach i przyimkach PL/EN (`w`, `by`, `z`, `na`, `on`,
+  `the`, `of`, `and`…), jak na banerach Limbus Pass; zmieniana jest tylko
+  pierwsza litera wyrazu, więc wersaliki i skróty zostają. Reguła działa na
+  etykietę wydarzenia, nie na tytuł rozdziału w magazynie przebrań — wpisy
+  Tłumacza bez zmian.
+- **Wynik (PL):** `[M.O.R.Z.E.]`, `[Czas Zabijania Czasu]`, `[Poświęcić Ciało,
+  by Zmiażdżyć Kości]`, `[Morderstwo w Warp Expressie]`, `[Nocne Zamiatanie]`,
+  `[Wiosenne Szlify]`, `[Splatanie Nici]`, `[Pamięć Doświadczeń]`, `[Cud w
+  Dystrykcie 20]`, `[Okresowe Badania LCB]`, `[Specjalne Wydarzenie Listy
+  Obecności]`, `[Hell’s Chicken]`; EN bez zmian (nazwy już w tym zapisie).
+- **Testy:** `test_title_case_of_event_names` (10 przypadków: spójniki,
+  wersaliki, skróty z kropkami, myślnik w `Check-Up`); zaktualizowane asercje
+  `test_event_titles_follow_the_translator`; 140/140.
+- **Wydanie:** Czytanki PL **v53** — `dist/LCB_Czytanki_PL_2026-12-12_v53.zip`
+  (112 plików MD, `3 120 650` B, SHA-256 `78cf9183…5791`), ZIP na Dysku
+  w folderze kanału. Wersji gry i patcha bez zmian.

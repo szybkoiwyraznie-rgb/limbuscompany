@@ -27,8 +27,8 @@
 |       00 | Fikser Warsztatu Różany Klucz          | Season 2: Reminiscence                    | Przygnębienie     | Fikserzy, Warsztat Różany Klucz         | Drżenie, Ładunek       |
 |      000 | Zespół Nosorożców 4. Stada R Corp.     | Standard                                  | Zazdrość          | R Corp.                                 | Ładunek, Krwawienie    |
 |       00 | Młodszy Brat Środkowego Palca          | Season 3: Bon Voyage                      | Zazdrość          | Palce, Środkowy Palec                   | Krwawienie             |
-|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Poświęcić ciało, by | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
-|          |                                        |   zmiażdżyć kości]                        |                   |                                         |                        |
+|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Poświęcić Ciało, by | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
+|          |                                        |   Zmiażdżyć Kości]                        |                   |                                         |                        |
 |       00 | Szef Dead Rabbits                      | Season 4: Clear All Cathy                 | Obżar.            | Syndykat, Dead Rabbits                  | Rozerwanie             |
 |      000 | Dyrektor Południowej Sekcji 4          | Standard                                  | Obżar.            | Fikserzy, Stowarzyszenie Dieci          | Zatonięcie             |
 |          |   Stowarzyszenia Dieci                 |                                           |                   |                                         |                        |
@@ -39,7 +39,7 @@
 |      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]  | Walpurgisnacht - VIII                     | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O,  | Oparzenie, Krwawienie  |
 |          |                                        |                                           |                   |   L Corp.                               |                        |
 |      000 | Student fowizmu Serdecznego Palca      | Season 7: Kumo no ito · oti on akA        | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła | Krwawienie, Zatonięcie |
-|          |                                        |   [Splatanie nici]                        |                   |   Fowizmu                               |                        |
+|          |                                        |   [Splatanie Nici]                        |                   |   Fowizmu                               |                        |
 
 ## Profile
 
@@ -898,12 +898,12 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 - **Porażka:** Nic się nie stało. Ich zbrodnie zapisano w księdze… Środkowy Palec pamięta. Rodzina z pewnością wkroczy.
 
 ### 000 Przywódca Rodu Ostrza — Meursault
-Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]
+Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]            |
+| Sezon                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]            |
 | HP                        | 82 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -2389,12 +2389,12 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 - **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 Student fowizmu Serdecznego Palca — Meursault
-Season 7: Kumo no ito · oti on akA [Splatanie nici]
+Season 7: Kumo no ito · oti on akA [Splatanie Nici]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Splatanie nici]                   |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Splatanie Nici]                   |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |

@@ -29,8 +29,8 @@
 |       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                                     | Przygnębienie     | Fikserzy, Stowarzyszenie Seven         | Rozerwanie          |
 |      000 | Zabójca Rodu Ostrza                      | Standard                                     | Pycha             | Syndykat, Ród Ostrza                   | Oddech              |
 |      000 | Rozkwitłe E.G.O:: Kamelia                | Season 2: Reminiscence                       | Lenistwo          | Sojusz Wyzwolenia Techniki             | Drżenie, Zatonięcie |
-|       00 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Specjalne wydarzenie | Lenistwo          | Fikserzy, Biuro Trzonowiec             | Drżenie             |
-|          |                                          |   listy obecności]                           |                   |                                        |                     |
+|       00 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Specjalne Wydarzenie | Lenistwo          | Fikserzy, Biuro Trzonowiec             | Drżenie             |
+|          |                                          |   Listy Obecności]                           |                   |                                        |                     |
 |      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                                     | Zazdrość          | W Corp.                                | Ładunek, Rozerwanie |
 |       00 | Pierwszy oficer Pequoda                  | Season 3: Bon Voyage                         | Pycha             | Pequod                                 | Krwawienie, Oddech  |
 |       00 | Południowa Sekcja 4 Stowarzyszenia Dieci | Standard                                     | Obżar.            | Fikserzy, Stowarzyszenie Dieci         | Zatonięcie          |
@@ -38,10 +38,10 @@
 |          |                                          |                                              |                   |   Serdeczny Palec                      |                     |
 |      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | Walpurgisnacht - IV                          | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, | Zatonięcie          |
 |          |                                          |                                              |                   |   L Corp.                              |                     |
-|       00 | LCE E.G.O:: Latarnia                     | Season 5: Oblivion [Okresowe badania LCB]    | Obżar.            | Sprzęt E.G.O, Limbus Company, LCE      | Rozerwanie          |
+|       00 | LCE E.G.O:: Latarnia                     | Season 5: Oblivion [Okresowe Badania LCB]    | Obżar.            | Sprzęt E.G.O, Limbus Company, LCE      | Rozerwanie          |
 |      000 | Południowa Sekcja 3 Stowarzyszenia Liu   | Standard                                     | Lenistwo          | Fikserzy, Stowarzyszenie Liu           | Oparzenie           |
 |      000 | N Corp. E.G.O:: Złowieszcza Kula         | Season 6: Zàng Huā Yín                       | Gniew             | Sprzęt E.G.O, N Corp.                  | Krwawienie, Oddech  |
-|      000 | Wataha Heishou - Przodownik Gałęzi Wu    | Season 6: Zàng Huā Yín [Wiosenne szlify]     | Lenistwo          | Wataha Heishou, Przodownik Watahy      | Rozerwanie, Drżenie |
+|      000 | Wataha Heishou - Przodownik Gałęzi Wu    | Season 6: Zàng Huā Yín [Wiosenne Szlify]     | Lenistwo          | Wataha Heishou, Przodownik Watahy      | Rozerwanie, Drżenie |
 |          |                                          |                                              |                   |   Heishou, Ród Jia, Wataha Heishou -   |                     |
 |          |                                          |                                              |                   |   Gałąź Wu, H Corp.                    |                     |
 |      000 | Dom Pająków: Piastun ze Wskaziciela      | Season 7: Kumo no ito · oti on akA           | Obżar.            | Palce, Pełnomocnik wyroczni,           | Zatonięcie, Oddech  |
@@ -502,12 +502,12 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 - **Porażka:** Dotąd mieliśmy po prostu szczęście… Ot, ziemia, którą uprawialiśmy, była żyzna…
 
 ### 00 Fikser Biura Trzonowiec — Yi Sang
-Season 2: Reminiscence [Specjalne wydarzenie listy obecności]
+Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 2: Reminiscence [Specjalne wydarzenie listy obecności]         |
+| Sezon                     | Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]         |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1446,12 +1446,12 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 - **Porażka:** Widzę konającego motyla pośród rozbitego lustra. Powinność żałoby spoczywa na mnie, a nie umiem sprawić, by błądzący motyl rozkwitł. Doprawdy żal.
 
 ### 00 LCE E.G.O:: Latarnia — Yi Sang
-Season 5: Oblivion [Okresowe badania LCB]
+Season 5: Oblivion [Okresowe Badania LCB]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 5: Oblivion [Okresowe badania LCB]                             |
+| Sezon                     | Season 5: Oblivion [Okresowe Badania LCB]                             |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1995,12 +1995,12 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 - **Porażka:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Wu — Yi Sang
-Season 6: Zàng Huā Yín [Wiosenne szlify]
+Season 6: Zàng Huā Yín [Wiosenne Szlify]
 
 | Parametr                  | Wartość bazowa                                                                         |
 | ------------------------- | -------------------------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                                    |
-| Sezon                     | Season 6: Zàng Huā Yín [Wiosenne szlify]                                               |
+| Sezon                     | Season 6: Zàng Huā Yín [Wiosenne Szlify]                                               |
 | HP                        | 66 (+3,41 za poziom)                                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                                  |
 | Poziom obrony             | poziom +5                                                                              |
