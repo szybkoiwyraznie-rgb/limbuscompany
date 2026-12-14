@@ -23,31 +23,31 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                                       | Grzech wyróżniony | Tagi                                      | Słowa kluczowe         |
-| -------: | ---------------------------------------- | ------------------------------------------- | ----------------- | ----------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                            | Standard                                    | Obżar.            | Limbus Company, LCB                       | Krwawienie             |
-|      000 | Wakashu Klanu Kurokumo                   | Standard                                    | Przygnębienie     | Syndykat, Klan Kurokumo                   | Krwawienie, Oddech     |
-|       00 | Zastępca kierownika LCCB                 | Season 1: Orientation                       | Pycha             | Limbus Company, LCC                       | —                      |
-|       00 | Średni Młot N Corp.                      | Season 1: Orientation                       | Pycha             | N Corp., Fanatyk N Corp.                  | Krwawienie             |
-|      000 | Szef Warsztatu Różany Klucz              | Season 2: Reminiscence                      | Pycha             | Fikserzy, Warsztat Różany Klucz           | Drżenie, Ładunek       |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Zwei  | Standard                                    | Gniew             | Fikserzy, Stowarzyszenie Zwei             | Oddech                 |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci | Standard                                    | Gniew             | Fikserzy, Stowarzyszenie Dieci            | Zatonięcie             |
-|      000 | Dyrektor Południowej Sekcji 4            | Standard                                    | Lenistwo          | Fikserzy, Stowarzyszenie Liu              | Oparzenie              |
-|          |   Stowarzyszenia Liu                     |                                             |                   |                                           |                        |
-|       00 | Poborca 2. klasy T Corp.                 | Standard                                    | Zazdrość          | T Corp.                                   | Drżenie                |
-|      000 | Północna Sekcja 3 Stowarzyszenia Devyat' | Standard                                    | Żądza             | Fikserzy, Stowarzyszenie Devyat'          | Rozerwanie             |
-|      000 | Księżniczka La Manchalandu               | Season 5: Oblivion                          | Pycha             | Krwiopijca, Drugi krewniak, La Manchaland | Krwawienie, Rozerwanie |
-|      000 | Wataha Heishou - Gałąź Si                | Season 6: Zàng Huā Yín                      | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź    | Rozerwanie, Oddech     |
-|          |                                          |                                             |                   |   Si, H Corp.                             |                        |
-|      000 | Lobotomy E.G.O:: Miecz Hartowany Łzami   | Walpurgisnacht - VI                         | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L  | Ładunek, Zatonięcie    |
-|          |                                          |                                             |                   |   Corp.                                   |                        |
-|      000 | Zespół Reniferów 4. Stada R Corp.        | Standard                                    | Przygnębienie     | R Corp.                                   | Ładunek, Zatonięcie    |
-|      000 | Docent fowizmu Serdecznego Palca         | Season 7: Kumo no ito · oti on akA [Twining | Obżar.            | Palce, Docent, Serdeczny Palec, Szkoła    | Krwawienie, Zatonięcie |
-|          |                                          |   Threads]                                  |                   |   Fowizmu                                 |                        |
-|      000 | Dom Pająków: Piastun z Kciuka            | Season 7: Kumo no ito · oti on akA          | Lenistwo          | Sottocapo, Palce, Wojna Dymna, Bohater    | Oparzenie, Drżenie     |
-|          |                                          |                                             |                   |   Wojenny, Kciuk, Dom Pająków, Siedem     |                        |
-|          |                                          |                                             |                   |   Rodzin                                  |                        |
-|      000 | Haute Couture:: Pracownia przeróbek      | Season 8: Punctum                           | Pycha             | Sisyphe                                   | Ładunek, Drżenie       |
+| Rzadkość | Identity                                 | Sezon                              | Grzech wyróżniony | Tagi                                      | Słowa kluczowe         |
+| -------: | ---------------------------------------- | ---------------------------------- | ----------------- | ----------------------------------------- | ---------------------- |
+|        0 | Grzesznik LCB                            | Standard                           | Obżar.            | Limbus Company, LCB                       | Krwawienie             |
+|      000 | Wakashu Klanu Kurokumo                   | Standard                           | Przygnębienie     | Syndykat, Klan Kurokumo                   | Krwawienie, Oddech     |
+|       00 | Zastępca kierownika LCCB                 | Season 1: Orientation              | Pycha             | Limbus Company, LCC                       | —                      |
+|       00 | Średni Młot N Corp.                      | Season 1: Orientation              | Pycha             | N Corp., Fanatyk N Corp.                  | Krwawienie             |
+|      000 | Szef Warsztatu Różany Klucz              | Season 2: Reminiscence             | Pycha             | Fikserzy, Warsztat Różany Klucz           | Drżenie, Ładunek       |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Zwei  | Standard                           | Gniew             | Fikserzy, Stowarzyszenie Zwei             | Oddech                 |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci | Standard                           | Gniew             | Fikserzy, Stowarzyszenie Dieci            | Zatonięcie             |
+|      000 | Dyrektor Południowej Sekcji 4            | Standard                           | Lenistwo          | Fikserzy, Stowarzyszenie Liu              | Oparzenie              |
+|          |   Stowarzyszenia Liu                     |                                    |                   |                                           |                        |
+|       00 | Poborca 2. klasy T Corp.                 | Standard                           | Zazdrość          | T Corp.                                   | Drżenie                |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat' | Standard                           | Żądza             | Fikserzy, Stowarzyszenie Devyat'          | Rozerwanie             |
+|      000 | Księżniczka La Manchalandu               | Season 5: Oblivion                 | Pycha             | Krwiopijca, Drugi krewniak, La Manchaland | Krwawienie, Rozerwanie |
+|      000 | Wataha Heishou - Gałąź Si                | Season 6: Zàng Huā Yín             | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź    | Rozerwanie, Oddech     |
+|          |                                          |                                    |                   |   Si, H Corp.                             |                        |
+|      000 | Lobotomy E.G.O:: Miecz Hartowany Łzami   | Walpurgisnacht - VI                | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L  | Ładunek, Zatonięcie    |
+|          |                                          |                                    |                   |   Corp.                                   |                        |
+|      000 | Zespół Reniferów 4. Stada R Corp.        | Standard                           | Przygnębienie     | R Corp.                                   | Ładunek, Zatonięcie    |
+|      000 | Docent fowizmu Serdecznego Palca         | Season 7: Kumo no ito · oti on akA | Obżar.            | Palce, Docent, Serdeczny Palec, Szkoła    | Krwawienie, Zatonięcie |
+|          |                                          |   [Splatanie nici]                 |                   |   Fowizmu                                 |                        |
+|      000 | Dom Pająków: Piastun z Kciuka            | Season 7: Kumo no ito · oti on akA | Lenistwo          | Sottocapo, Palce, Wojna Dymna, Bohater    | Oparzenie, Drżenie     |
+|          |                                          |                                    |                   |   Wojenny, Kciuk, Dom Pająków, Siedem     |                        |
+|          |                                          |                                    |                   |   Rodzin                                  |                        |
+|      000 | Haute Couture:: Pracownia przeróbek      | Season 8: Punctum                  | Pycha             | Sisyphe                                   | Ładunek, Drżenie       |
 
 ## Profile
 
@@ -2303,12 +2303,12 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 - **Porażka:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
 ### 000 Docent fowizmu Serdecznego Palca — Rodion
-Season 7: Kumo no ito · oti on akA [Twining Threads]
+Season 7: Kumo no ito · oti on akA [Splatanie nici]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads]                  |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Splatanie nici]                   |
 | HP                        | 71 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +0                                                             |

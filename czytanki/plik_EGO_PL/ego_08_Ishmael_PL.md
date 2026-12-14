@@ -468,7 +468,7 @@ jeżeli cel ma [Nieproszony Gość] lub efekt zmiany typu Paniki, Moc Walce +1.
 przy trafieniu w ten cel odzyskuje 5 SP dla 1 sojusznika z najniższym SP. (1 raz na turę)
 
 ### Świąteczny Koszmar
-Season 5: Oblivion [Miracle in District 20 BokGak]
+Season 5: Oblivion [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 

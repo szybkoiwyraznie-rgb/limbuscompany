@@ -538,7 +538,7 @@ po pokonaniu celu posiadającego 10+ Licznika [Oparzenie] rozdziela Licznik [Opa
 - przy maksymalnym SP zamiast tego odzyskuje 5 SP dla 1 sojusznika z najniższym SP
 
 ### W Łunę Zachodu
-Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak]
+Season 7: Kumo no ito · oti on akA [Nocne zamiatanie]
 
 *Wyłączny Sprzęt E.G.O Rodion*
 

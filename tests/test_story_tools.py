@@ -186,6 +186,33 @@ class StoryToolsTests(unittest.TestCase):
                          "Season 1: Orientation [Event]")
         self.assertEqual(label({"id": 10404, "season": 1}, titles, events), "Season 1: Orientation")
 
+    def test_event_titles_follow_the_translator(self) -> None:
+        """Nazwa wydarzenia w nawiasie = tytuł rozdziału w języku czytanki (E-128)."""
+        catalog = Path(self.tmp.name) / "events.json"
+        _write(catalog, {"wydarzenia": {
+            "Inter en": {"rozdzial": "Ch. 4.5"},            # tytuł rozdziału = nazwa z ogłoszenia
+            "Inter en BokGak": {"rozdzial": "Ch. 4.5"},
+            "Elsewhere Event": {"rozdzial": None, "nazwa_pl": "Wydarzenie spoza gry"}}})
+        with Snapshot.open(self.snap) as snapshot:
+            texts = Texts(snapshot, "en")
+            labels = build_profiles.event_titles(texts, catalog, lang="en")
+            # build PL czyta ten sam snapshot (tytuły rozdziałów), ale bierze tytuł polski;
+            # tu podstawiamy tylko wpis „nazwa_pl”, bo atrapa nie ma wersji PL rozdziałów
+            polish = build_profiles.event_titles(texts, catalog, lang="pl")
+        self.assertEqual(labels["Inter en"], "Inter en")
+        self.assertEqual(labels["Inter en BokGak"], "Inter en")  # powtórka = ten sam tytuł
+        self.assertNotIn("Elsewhere Event", labels)  # bez rozdziału i bez języka PL — zostaje angielska nazwa
+        # wydarzenie bez rozdziału w grze: nazwa z magazynu, tylko w wersji PL
+        self.assertEqual(polish["Elsewhere Event"], "Wydarzenie spoza gry")
+        titles = {"season_title_2": "REMINISCENCE"}
+        events = {10001: "Inter en", 10002: "Unknown Event"}
+        self.assertEqual(build_profiles.season_label({"id": 10001, "season": 2, "additionalAttachment": "EVENT"},
+                                                    titles, events, labels),
+                         "Season 2: Reminiscence [Inter en]")
+        self.assertEqual(build_profiles.season_label({"id": 10002, "season": 2, "additionalAttachment": "EVENT"},
+                                                    titles, events, labels),
+                         "Season 2: Reminiscence [Unknown Event]")
+
     def test_event_names_cover_repository_data(self) -> None:
         """wiedza/wydarzenia_event.json ↔ StaticData: każda jednostka [Event] (poza Walpurgisnacht) ma wydarzenie."""
         index = build_profiles.ROOT / "index" / "static-data"

@@ -35,7 +35,8 @@ import unicodedata
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.build_profiles import coin_text, event_names, merged_levels, number, season_label, season_titles, signed
+from tools.build_profiles import (coin_text, event_names, event_titles, merged_levels, number, season_label,
+                                  season_titles, signed)
 from tools.lcb_text import Texts, one_line, to_markdown
 from tools.md_table_align import align_markdown_tables
 from tools.localize import Snapshot
@@ -82,6 +83,7 @@ class Library:
         self.staged: dict[int, int] = self.staged_skills()
         self.season_titles = season_titles(texts)
         self.events = event_names("ego")
+        self.event_labels = event_titles(texts, lang=texts.lang)
         self.characters = texts.by_id("Characters")
         self.sins = {k: one_line(to_markdown(v.get("name"))) for k, v in texts.by_id("AttributeText").items()}
         self.ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
@@ -253,7 +255,8 @@ class Library:
         card = self.cards[card_id]
         name = one_line(to_markdown(card.get("name"))) or str(card_id)
         subtitle = one_line(to_markdown(card.get("desc")))
-        out += [f"### {name}", (season_label(self.ego_rows[card_id], self.season_titles, self.events) if card_id in self.ego_rows else "—"), ""]
+        out += [f"### {name}", (season_label(self.ego_rows[card_id], self.season_titles, self.events, self.event_labels)
+             if card_id in self.ego_rows else "—"), ""]
         if subtitle:
             out += [f"*{subtitle}*", ""]
         self.voice_block(card_id, out)

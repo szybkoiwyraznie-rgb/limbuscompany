@@ -31,6 +31,18 @@ Stan na **2026-12-12** (E-125, E-126).
   karty do Grzesznika-właściciela, wiersze wrogów bez id karty w osobnej
   sekcji „Kwestie E.G.O bez przypisania do karty”. Testy `tests/test_build_ego.py`
   (+1); Czytanki przebudowane i wydane jako **v51** (ZIP na Dysku).
+- **Nazwy wydarzeń po Tłumaczu (E-128, D-18):** w przydziale pod tytułem
+  Identity i E.G.O nawias wydarzenia bierze tytuł rozdziału z języka czytanki
+  zamiast nazwy z angielskiego ogłoszenia (`Season 2: Reminiscence [M.O.R.Z.E.]`,
+  `[Czas zabijania czasu]`, `[Poświęcić ciało, by zmiażdżyć kości]`…), powtórki
+  bez wyróżnika, Special Attendance Check Event →
+  `[Specjalne wydarzenie listy obecności]` (nazwa AI do potwierdzenia przez
+  Tłumacza). 46 jednostek (31 Tożsamości, 15 E.G.O), 23 pliki PL; wersje EN/KR
+  bez zmian. Test `test_event_titles_follow_the_translator`; Czytanki
+  przebudowane i wydane jako **v52**.
+- **Czytanki PL v52:** `LCB_Czytanki_PL_2026-12-12_v52.zip` (na Dysku, obok
+  v51; `3 120 608` B, SHA-256 `3391a52e…6cead`) — 112 plików MD w 6 seriach;
+  wobec v51: polskie nazwy wydarzeń w przydziale ID/E.G.O (E-128).
 - **Czytanki PL v51:** `LCB_Czytanki_PL_2026-12-12_v51.zip` (na Dysku w
   folderze kanału, obok v50; `3 120 793` B, SHA-256 `f94c8cb9…f2ab`) — 112
   plików MD w 6 seriach; wobec v50: kwestie bojowe pod kartami E.G.O

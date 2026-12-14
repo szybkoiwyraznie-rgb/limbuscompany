@@ -24,31 +24,31 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               | Sezon                                   | Grzech wyróżniony | Tagi                                        | Słowa kluczowe                  |
-| -------: | -------------------------------------- | --------------------------------------- | ----------------- | ------------------------------------------- | ------------------------------- |
-|        0 | Grzesznik LCB                          | Standard                                | Żądza             | Limbus Company, LCB                         | Krwawienie                      |
-|      000 | Agent porządkowy 3. poziomu W Corp.    | Standard                                | Lenistwo          | W Corp.                                     | Ładunek, Rozerwanie             |
-|       00 | Dyrektor Południowej Sekcji 5          | Standard                                | Gniew             | Fikserzy, Stowarzyszenie Shi                | Oddech                          |
-|          |   Stowarzyszenia Shi                   |                                         |                   |                                             |                                 |
-|       00 | Średni Młot N Corp.                    | Season 1: Orientation                   | Gniew             | N Corp., Fanatyk N Corp.                    | Drżenie, Krwawienie             |
-|      000 | Dyrektor Południowej Sekcji 5          | Standard                                | Pycha             | Fikserzy, Stowarzyszenie Cinq               | —                               |
-|          |   Stowarzyszenia Cinq                  |                                         |                   |                                             |                                 |
-|      000 | Młodsza Siostra Środkowego Palca       | Season 3: Bon Voyage                    | Zazdrość          | Palce, Środkowy Palec                       | Krwawienie                      |
-|       00 | Lobotomy E.G.O:: Latarnia              | Walpurgisnacht - II                     | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Rozerwanie                      |
-|          |                                        |                                         |                   |   Corp.                                     |                                 |
-|       00 | Zabójca Rodu Ostrza                    | Season 3: Bon Voyage [Yield My Flesh to | Lenistwo          | Syndykat, Ród Ostrza                        | Oddech                          |
-|          |                                        |   Claim Their Bones]                    |                   |                                             |                                 |
-|      000 | Poborca 3. klasy T Corp.               | Standard                                | Obżar.            | T Corp.                                     | Drżenie                         |
-|      000 | Zarządca La Manchalandu                | Season 5: Oblivion                      | Gniew             | Krwiopijca, Drugi krewniak, La Manchaland   | Krwawienie                      |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq | Standard                                | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech, Oparzenie               |
-|      000 | Lobotomy E.G.O:: W Imię Miłości i      | Walpurgisnacht - VI                     | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Ładunek, Rozerwanie, Zatonięcie |
-|          |   Nienawiści                           |                                         |                   |   Corp.                                     |                                 |
-|      000 | Wataha Heishou - Gałąź Wei             | Season 6: Zàng Huā Yín                  | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Wei, | Rozerwanie, Zatonięcie          |
-|          |                                        |                                         |                   |   H Corp.                                   |                                 |
-|      000 | Pełnomocnik Wskaziciela - Rozkwitłe    | Season 7: Kumo no ito · oti on akA      | Żądza             | Palce, Wskaziciel, Dom Pająków              | Oddech, Zatonięcie              |
-|          |   E.G.O:: Pełnomocnictwo               |                                         |                   |                                             |                                 |
-|      000 | Haute Couture:: Le Noir Menedżer marki | Season 8: Punctum                       | Pycha             | Le Noir, Sisyphe                            | Ładunek, Drżenie                |
-|      000 | Fikser Biura Klin                      | Walpurgisnacht - X                      | Lenistwo          | Fikserzy, Biuro Klin                        | Oddech, Drżenie                 |
+| Rzadkość | Identity                               | Sezon                                     | Grzech wyróżniony | Tagi                                        | Słowa kluczowe                  |
+| -------: | -------------------------------------- | ----------------------------------------- | ----------------- | ------------------------------------------- | ------------------------------- |
+|        0 | Grzesznik LCB                          | Standard                                  | Żądza             | Limbus Company, LCB                         | Krwawienie                      |
+|      000 | Agent porządkowy 3. poziomu W Corp.    | Standard                                  | Lenistwo          | W Corp.                                     | Ładunek, Rozerwanie             |
+|       00 | Dyrektor Południowej Sekcji 5          | Standard                                  | Gniew             | Fikserzy, Stowarzyszenie Shi                | Oddech                          |
+|          |   Stowarzyszenia Shi                   |                                           |                   |                                             |                                 |
+|       00 | Średni Młot N Corp.                    | Season 1: Orientation                     | Gniew             | N Corp., Fanatyk N Corp.                    | Drżenie, Krwawienie             |
+|      000 | Dyrektor Południowej Sekcji 5          | Standard                                  | Pycha             | Fikserzy, Stowarzyszenie Cinq               | —                               |
+|          |   Stowarzyszenia Cinq                  |                                           |                   |                                             |                                 |
+|      000 | Młodsza Siostra Środkowego Palca       | Season 3: Bon Voyage                      | Zazdrość          | Palce, Środkowy Palec                       | Krwawienie                      |
+|       00 | Lobotomy E.G.O:: Latarnia              | Walpurgisnacht - II                       | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Rozerwanie                      |
+|          |                                        |                                           |                   |   Corp.                                     |                                 |
+|       00 | Zabójca Rodu Ostrza                    | Season 3: Bon Voyage [Poświęcić ciało, by | Lenistwo          | Syndykat, Ród Ostrza                        | Oddech                          |
+|          |                                        |   zmiażdżyć kości]                        |                   |                                             |                                 |
+|      000 | Poborca 3. klasy T Corp.               | Standard                                  | Obżar.            | T Corp.                                     | Drżenie                         |
+|      000 | Zarządca La Manchalandu                | Season 5: Oblivion                        | Gniew             | Krwiopijca, Drugi krewniak, La Manchaland   | Krwawienie                      |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq | Standard                                  | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech, Oparzenie               |
+|      000 | Lobotomy E.G.O:: W Imię Miłości i      | Walpurgisnacht - VI                       | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Ładunek, Rozerwanie, Zatonięcie |
+|          |   Nienawiści                           |                                           |                   |   Corp.                                     |                                 |
+|      000 | Wataha Heishou - Gałąź Wei             | Season 6: Zàng Huā Yín                    | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Wei, | Rozerwanie, Zatonięcie          |
+|          |                                        |                                           |                   |   H Corp.                                   |                                 |
+|      000 | Pełnomocnik Wskaziciela - Rozkwitłe    | Season 7: Kumo no ito · oti on akA        | Żądza             | Palce, Wskaziciel, Dom Pająków              | Oddech, Zatonięcie              |
+|          |   E.G.O:: Pełnomocnictwo               |                                           |                   |                                             |                                 |
+|      000 | Haute Couture:: Le Noir Menedżer marki | Season 8: Punctum                         | Pycha             | Le Noir, Sisyphe                            | Ładunek, Drżenie                |
+|      000 | Fikser Biura Klin                      | Walpurgisnacht - X                        | Lenistwo          | Fikserzy, Biuro Klin                        | Oddech, Drżenie                 |
 
 ## Profile
 
@@ -907,12 +907,12 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 - **Porażka:** Snadź to ja… miałam zostać schrupana przez te zęby.
 
 ### 00 Zabójca Rodu Ostrza — Don Quixote
-Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
+Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]            |
+| Sezon                     | Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]            |
 | HP                        | 73 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom −2                                                             |

@@ -33,12 +33,12 @@
 |       00 | Południowa Sekcja 4 Stowarzyszenia Zwei  | Standard                                  | Zazdrość          | Fikserzy, Stowarzyszenie Zwei                  | —                   |
 |      000 | Południowa Sekcja 4 Stowarzyszenia Seven | Standard                                  | Obżar.            | Fikserzy, Stowarzyszenie Seven                 | Rozerwanie          |
 |      000 | Lobotomy E.G.O:: Żal                     | Walpurgisnacht - I                        | Gniew             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp. | Drżenie             |
-|      000 | Zabójca Rodu Ostrza                      | Season 3: Bon Voyage [Yield My Flesh to   | Pycha             | Syndykat, Ród Ostrza                           | Oddech, Krwawienie  |
-|          |                                          |   Claim Their Bones]                      |                   |                                                |                     |
+|      000 | Zabójca Rodu Ostrza                      | Season 3: Bon Voyage [Poświęcić ciało, by | Pycha             | Syndykat, Ród Ostrza                           | Oddech, Krwawienie  |
+|          |                                          |   zmiażdżyć kości]                        |                   |                                                |                     |
 |       00 | Butler Wuthering Heights                 | Season 4: Clear All Cathy                 | Pycha             | Fikserzy, Wuthering Heights                    | Zatonięcie          |
-|      000 | Szef Biura MultiCrack                    | Season 4: Clear All Cathy [Murder on the  | Przygnębienie     | Fikserzy, Mechaniczny Amalgamat, Biuro         | Ładunek             |
-|          |                                          |   WARP Express]                           |                   |   MultiCrack                                   |                     |
-|      000 | LCE E.G.O:: Gwiazda Płomiennego Kwiatu   | Season 5: Oblivion [LCB Regular Check-Up] | Gniew             | Sprzęt E.G.O, Limbus Company, LCE              | Oparzenie           |
+|      000 | Szef Biura MultiCrack                    | Season 4: Clear All Cathy [Morderstwo w   | Przygnębienie     | Fikserzy, Mechaniczny Amalgamat, Biuro         | Ładunek             |
+|          |                                          |   Warp Expressie]                         |                   |   MultiCrack                                   |                     |
+|      000 | LCE E.G.O:: Gwiazda Płomiennego Kwiatu   | Season 5: Oblivion [Okresowe badania LCB] | Gniew             | Sprzęt E.G.O, Limbus Company, LCE              | Oparzenie           |
 |      000 | Wataha Heishou - Przodownik Gałęzi Mao   | Season 6: Zàng Huā Yín                    | Obżar.            | Wataha Heishou, Przodownik Watahy Heishou,     | Rozerwanie          |
 |          |                                          |                                           |                   |   Wataha Heishou - Gałąź Mao, H Corp.          |                     |
 |      000 | Wschodnia Sekcja 3 Stowarzyszenia Shi    | Standard                                  | Gniew             | Fikserzy, Stowarzyszenie Shi                   | Krwawienie, Oddech  |
@@ -905,12 +905,12 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 - **Porażka:** Zespół Kontroli nie zdołał stłumić. Prośba o wsparcie do kolejnego działu…
 
 ### 000 Zabójca Rodu Ostrza — Faust
-Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
+Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]            |
+| Sezon                     | Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]            |
 | HP                        | 76 (+2,5 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1166,12 +1166,12 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 - **Porażka:** Przepraszam. Wygląda na to, że w obsłudze wystąpił problem. …Następnym razem dołożę wszelkich starań, by nie przysparzać panu zmartwień.
 
 ### 000 Szef Biura MultiCrack — Faust
-Season 4: Clear All Cathy [Murder on the WARP Express]
+Season 4: Clear All Cathy [Morderstwo w Warp Expressie]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 4: Clear All Cathy [Murder on the WARP Express]                |
+| Sezon                     | Season 4: Clear All Cathy [Morderstwo w Warp Expressie]               |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1305,12 +1305,12 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładunek] zabije wroga, zyskuje 3 Licz
 - **Porażka:** Wyprawa zakończyła się porażką. Po odwrocie trzeba wymienić uszkodzone protezy i przygotować się od nowa.
 
 ### 000 LCE E.G.O:: Gwiazda Płomiennego Kwiatu — Faust
-Season 5: Oblivion [LCB Regular Check-Up]
+Season 5: Oblivion [Okresowe badania LCB]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [LCB Regular Check-Up]                             |
+| Sezon                     | Season 5: Oblivion [Okresowe badania LCB]                             |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |

@@ -118,7 +118,7 @@ Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
 po pokonaniu wroga Umiejętnością Ataku lub Kontry, zyskuje 5 zasobów E.G.O odpowiadających Grzechowi tej Umiejętności.
 
 ### Dożywotni Gulasz
-Season 1: Orientation [Hell's Chicken]
+Season 1: Orientation [Hell’s Chicken]
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 

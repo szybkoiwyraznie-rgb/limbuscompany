@@ -24,31 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                                   | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
-| -------: | ---------------------------------------- | --------------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
-|        0 | Grzesznik LCB                            | Standard                                | Lenistwo          | Limbus Company, LCB                         | Rozerwanie            |
-|       00 | Zabójca Rodu Ostrza                      | Standard                                | Gniew             | Syndykat, Ród Ostrza                        | Oddech                |
-|       00 | Dyrektor G Corp.                         | Season 1: Orientation                   | Lenistwo          | G Corp.                                     | Zatonięcie            |
-|      000 | Dyrektor Południowej Sekcji 6            | Standard                                | Obżar.            | Fikserzy, Stowarzyszenie Seven              | Rozerwanie            |
-|          |   Stowarzyszenia Seven                   |                                         |                   |                                             |                       |
-|      000 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Special         | Lenistwo          | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
-|          |                                          |   Attendance Check Event]               |                   |                                             |                       |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Cinq  | Standard                                | Pycha             | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
-|      000 | Lobotomy E.G.O:: Zaczarowana Kula        | Walpurgisnacht - II                     | Pycha             | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Oparzenie             |
-|          |                                          |                                         |                   |   Corp.                                     |                       |
-|      000 | Chief Butler Wuthering Heights           | Season 4: Clear All Cathy               | Pycha             | Fikserzy, Wuthering Heights                 | Zatonięcie            |
-|       00 | Student pointylizmu Serdecznego Palca    | Standard                                | Żądza             | Palce, Student, Szkoła Pointylizmu,         | Krwawienie            |
-|          |                                          |                                         |                   |   Serdeczny Palec                           |                       |
-|      000 | Szef porządkowych 3. poziomu W Corp.     | Standard                                | Pycha             | W Corp.                                     | Ładunek, Rozerwanie   |
-|      000 | Balwierz La Manchalandu                  | Season 5: Oblivion                      | Obżar.            | Krwiopijca, Trzeci krewniak, La Manchaland  | Krwawienie            |
-|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocturnal Sweeping] | Lenistwo          | Wataha Heishou, Wataha Heishou - Gałąź Mao, | Rozerwanie            |
-|          |                                          |                                         |                   |   H Corp.                                   |                       |
-|      000 | Poborca siłowy 3. klasy T Corp.          | Season 6: Zàng Huā Yín [Timekilling     | Pycha             | T Corp.                                     | Drżenie               |
-|          |                                          |   Time BokGak]                          |                   |                                             |                       |
-|      000 | Dowódca Zespołu 3 Awangardy Udjat LCA    | Season 7: Kumo no ito · oti on akA      | Pycha             | Limbus Company, LCA                         | Drżenie, Zatonięcie   |
-|      000 | Dom Pająków: Piastun ze Środkowego Palca | Season 7: Kumo no ito · oti on akA      | Żądza             | Palce, Wielka Siostra, Dom Pająków,         | Oparzenie, Krwawienie |
-|          |                                          |                                         |                   |   Środkowy Palec                            |                       |
-|      000 | Szef Biura Klin                          | Walpurgisnacht - X                      | Żądza             | Fikserzy, Biuro Klin                        | Drżenie, Oddech       |
+| Rzadkość | Identity                                 | Sezon                                         | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
+| -------: | ---------------------------------------- | --------------------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
+|        0 | Grzesznik LCB                            | Standard                                      | Lenistwo          | Limbus Company, LCB                         | Rozerwanie            |
+|       00 | Zabójca Rodu Ostrza                      | Standard                                      | Gniew             | Syndykat, Ród Ostrza                        | Oddech                |
+|       00 | Dyrektor G Corp.                         | Season 1: Orientation                         | Lenistwo          | G Corp.                                     | Zatonięcie            |
+|      000 | Dyrektor Południowej Sekcji 6            | Standard                                      | Obżar.            | Fikserzy, Stowarzyszenie Seven              | Rozerwanie            |
+|          |   Stowarzyszenia Seven                   |                                               |                   |                                             |                       |
+|      000 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Specjalne wydarzenie  | Lenistwo          | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
+|          |                                          |   listy obecności]                            |                   |                                             |                       |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Cinq  | Standard                                      | Pycha             | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
+|      000 | Lobotomy E.G.O:: Zaczarowana Kula        | Walpurgisnacht - II                           | Pycha             | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Oparzenie             |
+|          |                                          |                                               |                   |   Corp.                                     |                       |
+|      000 | Chief Butler Wuthering Heights           | Season 4: Clear All Cathy                     | Pycha             | Fikserzy, Wuthering Heights                 | Zatonięcie            |
+|       00 | Student pointylizmu Serdecznego Palca    | Standard                                      | Żądza             | Palce, Student, Szkoła Pointylizmu,         | Krwawienie            |
+|          |                                          |                                               |                   |   Serdeczny Palec                           |                       |
+|      000 | Szef porządkowych 3. poziomu W Corp.     | Standard                                      | Pycha             | W Corp.                                     | Ładunek, Rozerwanie   |
+|      000 | Balwierz La Manchalandu                  | Season 5: Oblivion                            | Obżar.            | Krwiopijca, Trzeci krewniak, La Manchaland  | Krwawienie            |
+|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocne zamiatanie]         | Lenistwo          | Wataha Heishou, Wataha Heishou - Gałąź Mao, | Rozerwanie            |
+|          |                                          |                                               |                   |   H Corp.                                   |                       |
+|      000 | Poborca siłowy 3. klasy T Corp.          | Season 6: Zàng Huā Yín [Czas zabijania czasu] | Pycha             | T Corp.                                     | Drżenie               |
+|      000 | Dowódca Zespołu 3 Awangardy Udjat LCA    | Season 7: Kumo no ito · oti on akA            | Pycha             | Limbus Company, LCA                         | Drżenie, Zatonięcie   |
+|      000 | Dom Pająków: Piastun ze Środkowego Palca | Season 7: Kumo no ito · oti on akA            | Żądza             | Palce, Wielka Siostra, Dom Pająków,         | Oparzenie, Krwawienie |
+|          |                                          |                                               |                   |   Środkowy Palec                            |                       |
+|      000 | Szef Biura Klin                          | Walpurgisnacht - X                            | Żądza             | Fikserzy, Biuro Klin                        | Drżenie, Oddech       |
 
 ## Profile
 
@@ -489,12 +488,12 @@ Przy ataku słabą lub śmiertelną dla celu stroną zadaje +10% obrażeń
 - **Porażka:** Tsk… Już… tak zardzewiałam.
 
 ### 000 Fikser Biura Trzonowiec — Outis
-Season 2: Reminiscence [Special Attendance Check Event]
+Season 2: Reminiscence [Specjalne wydarzenie listy obecności]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 2: Reminiscence [Special Attendance Check Event]               |
+| Sezon                     | Season 2: Reminiscence [Specjalne wydarzenie listy obecności]         |
 | HP                        | 68 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -1545,12 +1544,12 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 - **Porażka:** Are! You! Seeing! This! Mess! I'm almost ashamed to return home in this state... Oh... But... to what home will I return? Is it even there, still?
 
 ### 000 Wataha Heishou - Gałąź Mao — Outis
-Season 5: Oblivion [Nocturnal Sweeping]
+Season 5: Oblivion [Nocne zamiatanie]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [Nocturnal Sweeping]                               |
+| Sezon                     | Season 5: Oblivion [Nocne zamiatanie]                                 |
 | HP                        | 69 (+2,34 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -1693,12 +1692,12 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 - **Porażka:** My failure is not the failure of our Heishou Pack. I am but one of many beasts... for I am nobody, nothing at all. More will arrive in droves to erase this failure.
 
 ### 000 Poborca siłowy 3. klasy T Corp. — Outis
-Season 6: Zàng Huā Yín [Timekilling Time BokGak]
+Season 6: Zàng Huā Yín [Czas zabijania czasu]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín [Timekilling Time BokGak]                      |
+| Sezon                     | Season 6: Zàng Huā Yín [Czas zabijania czasu]                         |
 | HP                        | 73 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |

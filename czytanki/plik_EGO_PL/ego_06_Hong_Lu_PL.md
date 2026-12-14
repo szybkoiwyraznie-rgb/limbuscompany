@@ -191,7 +191,7 @@ przy trafieniu wroga posiadającego negatywne efekty zyskuje +1 Licznika [Ładun
 przy spadku HP do 0 zużywa wszystkie Liczniki [Ładunek], lecąc HP proporcjonalnie do zużytych Liczników (1 raz na walkę; maks. 25% HP)
 
 ### Soda
-Season 2: Reminiscence [S.E.A]
+Season 2: Reminiscence [M.O.R.Z.E.]
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 

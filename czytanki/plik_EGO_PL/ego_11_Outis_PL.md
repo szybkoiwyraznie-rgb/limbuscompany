@@ -241,7 +241,7 @@ po zakończeniu starcia zyskuje 2 [Oddech]
 gdy zostaje Przełamana, zyskuje 2 [Ochrona]; gdy wraca z Przełamania, zyskuje 5 [Oddech]
 
 ### Holiday
-Season 3: Bon Voyage [Miracle in District 20]
+Season 3: Bon Voyage [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Outis*
 
@@ -379,7 +379,7 @@ Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Drżenia]
 na koniec ataku tej jednostki, jeżeli cel stał się Przełamany lub został pokonany, zyskuje +1 zasobu E.G.O Pychy i +1 zasobu E.G.O 1 losowego innego Atrybutu (uruchamia się maks. 3 razy na turę)
 
 ### Rozdzieracz Wymiarów
-Season 4: Clear All Cathy [Murder on the WARP Express]
+Season 4: Clear All Cathy [Morderstwo w Warp Expressie]
 
 *Wyłączny Sprzęt E.G.O Outis*
 

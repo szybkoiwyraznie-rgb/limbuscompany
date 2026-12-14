@@ -1,5 +1,5 @@
 {
- "opis": "Wydarzenie (event) Tożsamości i E.G.O oznaczonych w StaticData `additionalAttachment: EVENT` — nazwa bez numeru rozdziału, jak w oficjalnych ogłoszeniach Project Moon (E-122). Dane gry nie zawierają tego powiązania; każda pozycja sprawdzona w ogłoszeniu, w którym Tożsamość/E.G.O wychodzi jako nagroda lub jednostka wydarzenia. BokGak = oficjalna nazwa powtórki wydarzenia.",
+ "opis": "Wydarzenie (event) Tożsamości i E.G.O oznaczonych w StaticData `additionalAttachment: EVENT` — nazwa bez numeru rozdziału, jak w oficjalnych ogłoszeniach Project Moon (E-122). Dane gry nie zawierają tego powiązania; każda pozycja sprawdzona w ogłoszeniu, w którym Tożsamość/E.G.O wychodzi jako nagroda lub jednostka wydarzenia. BokGak = oficjalna nazwa powtórki wydarzenia. Nazwy polskie biorą się w Czytankach z tytułów rozdziałów „StageChapterText” (E-128); wydarzenie bez rozdziału w grze ma tu pole „nazwa_pl” z podanym źródłem.",
  "zrodlo": "oficjalne ogłoszenia Limbus Company (archiwum ItsMalikx/limbus-news-archive na GitHubie, notices/<slug>)",
  "wydarzenia": {
   "Hell's Chicken": {
@@ -15,7 +15,9 @@
   "Special Attendance Check Event": {
    "rozdzial": null,
    "miesiac": "2023-09",
-   "ogloszenie": "2023-08-21-new-content-special-attendance-check-event"
+   "ogloszenie": "2023-08-21-new-content-special-attendance-check-event",
+   "nazwa_pl": "Specjalne wydarzenie listy obecności",
+   "nazwa_pl_zrodlo": "tlumaczenie/pliki/DailyLoginEvent_2.json, dataList[id=daily_login_event_2_event_Title].content (origin: ai)"
   },
   "Miracle in District 20": {
    "rozdzial": "Ch. 5.5",

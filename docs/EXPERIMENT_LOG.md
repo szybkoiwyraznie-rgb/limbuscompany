@@ -3297,3 +3297,41 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki PL **v51** (przebudowana seria `plik_EGO_PL`).
 - **Ograniczenie:** wersji gry ani patcha nie zmieniono — zmiana dotyczy
   wyłącznie Czytanek.
+
+## E-128 · 2026-12-12 · Nazwa wydarzenia w przydziale ID/E.G.O po Tłumaczu (pytanie właściciela o „[S.E.A]”) — Czytanki v52
+
+- **Pytanie właściciela:** czy wydarzenia w nawiasie (`Season 2: Reminiscence
+  [S.E.A]`, `[Special Attendance Check Event]`) nie mają polskich nazw
+  Tłumacza (`M.O.R.Z.E.` itp.).
+- **Ustalenie:** w grze nazwy sezonów (`SeasonTitle`) są po angielsku także po
+  polsku (`REMINISCENCE`, `BON VOYAGE`…), więc `Season 2: Reminiscence` jest
+  poprawne. Ale **nazwy wydarzeń** brałem z angielskich ogłoszeń
+  (`wiedza/wydarzenia_event.json`, E-122), a Tłumacz ma je po polsku w
+  `StageChapterText` (pole `chaptertitle` rozdziałów Intervallo; wpisy własne,
+  bez `origin: ai`): `S.E.A` → **M.O.R.Z.E.**, `Miracle in District 20` →
+  **Cud w Dystrykcie 20**, `Yield My Flesh to Claim Their Bones` → **Poświęcić
+  ciało, by zmiażdżyć kości**, `Timekilling Time` → **Czas zabijania czasu**,
+  `Murder on the WARP Express` → **Morderstwo w Warp Expressie**, `LCB Regular
+  Check-Up` → **Okresowe badania LCB**, `Nocturnal Sweeping` → **Nocne
+  zamiatanie**, `Spring Cultivation` → **Wiosenne szlify**, `Twining Threads` →
+  **Splatanie nici**, `Mnestic Experience` → **Pamięć doświadczeń**; `Hell’s
+  Chicken` Tłumacz zostawia po angielsku.
+- **Decyzja właściciela (D-18):** nazwy Tłumacza; powtórki (BokGak) bez
+  wyróżnika; Special Attendance Check Event z nazwą AI „Specjalne wydarzenie
+  listy obecności” (wpis `origin: ai`; Tłumacz go jeszcze nie potwierdził).
+- **Zmiana:** `build_profiles.event_titles(texts, lang, path)` — tabela EN daje
+  powiązanie wydarzenia z rozdziałem (`StageChapterText`), język czytanki jego
+  tytuł; `season_label(..., event_labels)` podstawia etykietę; `Library`
+  (profile i E.G.O) przekazuje `lang=texts.lang`. `wiedza/wydarzenia_event.json`:
+  pole `nazwa_pl` + źródło przy wydarzeniu bez rozdziału. Test
+  `test_event_titles_follow_the_translator` (tytuł z rozdziału, powtórka = ten
+  sam tytuł, `nazwa_pl` tylko w PL).
+- **Wynik:** 46 jednostek (31 Tożsamości, 15 E.G.O) w 23 plikach PL; 0
+  pozostałych angielskich nazw wydarzeń; etykiety `Season 2: Reminiscence
+  [M.O.R.Z.E.]`, `Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]`,
+  `Season 5: Oblivion [Okresowe badania LCB]`… Wersje EN/KR bez zmian (EN
+  dostaje tytuł z tabeli EN, więc czyta się jak dotąd). Wpisy Tłumacza
+  nietknięte; testy 139/139.
+- **Wydanie:** Czytanki PL **v52** — `dist/LCB_Czytanki_PL_2026-12-12_v52.zip`,
+  112 plików MD, `3 120 608` B, SHA-256 `3391a52e…6cead`; ZIP na Dysku w
+  folderze kanału. Wersji gry (`27283367`) i patcha nie zmieniono.

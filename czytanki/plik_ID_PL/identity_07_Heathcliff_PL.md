@@ -24,30 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                  | Sezon                                 | Grzech wyróżniony | Tagi                                         | Słowa kluczowe                  |
-| -------: | ----------------------------------------- | ------------------------------------- | ----------------- | -------------------------------------------- | ------------------------------- |
-|        0 | Grzesznik LCB                             | Standard                              | Zazdrość          | Limbus Company, LCB                          | Drżenie                         |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Shi    | Standard                              | Żądza             | Fikserzy, Stowarzyszenie Shi                 | Oddech                          |
-|      000 | Zespół Królików 4. Stada R Corp.          | Standard                              | Gniew             | R Corp.                                      | Ładunek, Krwawienie, Rozerwanie |
-|       00 | Mały Młot N Corp.                         | Season 1: Orientation                 | Gniew             | N Corp., Fanatyk N Corp.                     | Krwawienie                      |
-|      000 | Lobotomy E.G.O:: Ślepy Deszcz             | Season 2: Reminiscence                | Zazdrość          | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki     | Zatonięcie, Rozerwanie          |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Seven  | Standard                              | Obżar.            | Fikserzy, Stowarzyszenie Seven               | Rozerwanie                      |
-|      000 | Harpunnik Pequoda                         | Season 3: Bon Voyage                  | Zazdrość          | Pequod                                       | Oddech, Krwawienie              |
-|      000 | Południowa Sekcja 3 Stowarzyszenia Öufi   | Standard                              | Zazdrość          | Fikserzy, Stowarzyszenie Öufi                | Drżenie                         |
-|       00 | Fikser Biura MultiCrack                   | Season 4: Clear All Cathy [Murder on  | Zazdrość          | Fikserzy, Mechaniczny Amalgamat, Biuro       | Ładunek                         |
-|          |                                           |   the WARP Express]                   |                   |   MultiCrack                                 |                                 |
-|      000 | Wild Hunt                                 | Season 4: Clear All Cathy             | Zazdrość          | Wild Hunt, Wuthering Heights                 | Zatonięcie                      |
-|      000 | Fikser Biura Kropka                       | Walpurgisnacht - V                    | Przygnębienie     | Fikserzy, Biuro Kropka                       | Oddech                          |
-|      000 | Wakashu Klanu Kurokumo                    | Season 5: Oblivion [Yield My Flesh to | Gniew             | Syndykat, Klan Kurokumo                      | Krwawienie                      |
-|          |                                           |   Claim Their Bones BokGak]           |                   |                                              |                                 |
-|      000 | Agent porządkowy 4. poziomu W Corp. - CCA | Season 6: Zàng Huā Yín [Murder on the | Obżar.            | W Corp.                                      | Ładunek, Rozerwanie             |
-|          |                                           |   WARP Express BokGak]                |                   |                                              |                                 |
-|      000 | Wataha Heishou - Przodownik Gałęzi You    | Season 6: Zàng Huā Yín                | Gniew             | Wataha Heishou, Przodownik Watahy Heishou, H | Rozerwanie, Oparzenie           |
-|          |                                           |                                       |                   |   Corp., Wataha Heishou - Gałąź You          |                                 |
-|      000 | Starszy Brat Środkowego Palca             | Season 7: Kumo no ito · oti on akA    | Zazdrość          | Palce, Środkowy Palec                        | Krwawienie, Oparzenie           |
-|          |                                           |   [Nocturnal Sweeping BokGak]         |                   |                                              |                                 |
-|      000 | Dom Pająków: Uczeń z Kciuka               | Season 7: Kumo no ito · oti on akA    | Gniew             | Palce, Kciuk, Dom Pająków                    | Drżenie, Oparzenie              |
-|      000 | Haute Couture:: Król Szycia Le Rouge      | Season 8: Punctum                     | Żądza             | Le Rouge, Sisyphe                            | Krwawienie, Ładunek             |
+| Rzadkość | Identity                                  | Sezon                                   | Grzech wyróżniony | Tagi                                         | Słowa kluczowe                  |
+| -------: | ----------------------------------------- | --------------------------------------- | ----------------- | -------------------------------------------- | ------------------------------- |
+|        0 | Grzesznik LCB                             | Standard                                | Zazdrość          | Limbus Company, LCB                          | Drżenie                         |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi    | Standard                                | Żądza             | Fikserzy, Stowarzyszenie Shi                 | Oddech                          |
+|      000 | Zespół Królików 4. Stada R Corp.          | Standard                                | Gniew             | R Corp.                                      | Ładunek, Krwawienie, Rozerwanie |
+|       00 | Mały Młot N Corp.                         | Season 1: Orientation                   | Gniew             | N Corp., Fanatyk N Corp.                     | Krwawienie                      |
+|      000 | Lobotomy E.G.O:: Ślepy Deszcz             | Season 2: Reminiscence                  | Zazdrość          | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki     | Zatonięcie, Rozerwanie          |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Seven  | Standard                                | Obżar.            | Fikserzy, Stowarzyszenie Seven               | Rozerwanie                      |
+|      000 | Harpunnik Pequoda                         | Season 3: Bon Voyage                    | Zazdrość          | Pequod                                       | Oddech, Krwawienie              |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Öufi   | Standard                                | Zazdrość          | Fikserzy, Stowarzyszenie Öufi                | Drżenie                         |
+|       00 | Fikser Biura MultiCrack                   | Season 4: Clear All Cathy [Morderstwo w | Zazdrość          | Fikserzy, Mechaniczny Amalgamat, Biuro       | Ładunek                         |
+|          |                                           |   Warp Expressie]                       |                   |   MultiCrack                                 |                                 |
+|      000 | Wild Hunt                                 | Season 4: Clear All Cathy               | Zazdrość          | Wild Hunt, Wuthering Heights                 | Zatonięcie                      |
+|      000 | Fikser Biura Kropka                       | Walpurgisnacht - V                      | Przygnębienie     | Fikserzy, Biuro Kropka                       | Oddech                          |
+|      000 | Wakashu Klanu Kurokumo                    | Season 5: Oblivion [Poświęcić ciało, by | Gniew             | Syndykat, Klan Kurokumo                      | Krwawienie                      |
+|          |                                           |   zmiażdżyć kości]                      |                   |                                              |                                 |
+|      000 | Agent porządkowy 4. poziomu W Corp. - CCA | Season 6: Zàng Huā Yín [Morderstwo w    | Obżar.            | W Corp.                                      | Ładunek, Rozerwanie             |
+|          |                                           |   Warp Expressie]                       |                   |                                              |                                 |
+|      000 | Wataha Heishou - Przodownik Gałęzi You    | Season 6: Zàng Huā Yín                  | Gniew             | Wataha Heishou, Przodownik Watahy Heishou, H | Rozerwanie, Oparzenie           |
+|          |                                           |                                         |                   |   Corp., Wataha Heishou - Gałąź You          |                                 |
+|      000 | Starszy Brat Środkowego Palca             | Season 7: Kumo no ito · oti on akA      | Zazdrość          | Palce, Środkowy Palec                        | Krwawienie, Oparzenie           |
+|          |                                           |   [Nocne zamiatanie]                    |                   |                                              |                                 |
+|      000 | Dom Pająków: Uczeń z Kciuka               | Season 7: Kumo no ito · oti on akA      | Gniew             | Palce, Kciuk, Dom Pająków                    | Drżenie, Oparzenie              |
+|      000 | Haute Couture:: Król Szycia Le Rouge      | Season 8: Punctum                       | Żądza             | Le Rouge, Sisyphe                            | Krwawienie, Ładunek             |
 
 ## Profile
 
@@ -1028,12 +1028,12 @@ Gdy przekształca [Drżenie] w [Drżenie - Rozpad] efektami własnych Umiejętno
 - **Porażka:** Znowu jedna umowa zerwana. Ha… Tego nawet nie wpiszą do wyników. Tsk, trzeba lecieć do następnej sprawy.
 
 ### 00 Fikser Biura MultiCrack — Heathcliff
-Season 4: Clear All Cathy [Murder on the WARP Express]
+Season 4: Clear All Cathy [Morderstwo w Warp Expressie]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 4: Clear All Cathy [Murder on the WARP Express]                |
+| Sezon                     | Season 4: Clear All Cathy [Morderstwo w Warp Expressie]               |
 | HP                        | 71 (+2,55 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1723,12 +1723,12 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 - **Porażka:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
 
 ### 000 Wakashu Klanu Kurokumo — Heathcliff
-Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak]
+Season 5: Oblivion [Poświęcić ciało, by zmiażdżyć kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak]       |
+| Sezon                     | Season 5: Oblivion [Poświęcić ciało, by zmiażdżyć kości]              |
 | HP                        | 70 (+3,19 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1938,12 +1938,12 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 - **Porażka:** Blimey, this is some embarrassin' shite... Oi, I ain't going back until we deal with this mess. Tell the Captain... that I'll be back before our next meeting.
 
 ### 000 Agent porządkowy 4. poziomu W Corp. - CCA — Heathcliff
-Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]
+Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]            |
+| Sezon                     | Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]                  |
 | HP                        | 99 (+3,41 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -2355,12 +2355,12 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 - **Porażka:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
 
 ### 000 Starszy Brat Środkowego Palca — Heathcliff
-Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak]
+Season 7: Kumo no ito · oti on akA [Nocne zamiatanie]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak]        |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Nocne zamiatanie]                 |
 | HP                        | 90 (+3,2 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +5                                                             |

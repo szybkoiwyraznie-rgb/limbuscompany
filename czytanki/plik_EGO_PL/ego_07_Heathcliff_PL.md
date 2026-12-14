@@ -245,7 +245,7 @@ następnie odzyskuje 15% aktualnych Maks. HP; przy HP niższym niż 30% aktualny
 (uruchamia się maks. 3 razy na walkę. na koniec walki Maks. HP wraca do wartości bazowej, a aktualne HP zostaje dostosowane do procentowego HP z chwili zakończenia walki.)
 
 ### Holiday
-Season 3: Bon Voyage [Miracle in District 20]
+Season 3: Bon Voyage [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 

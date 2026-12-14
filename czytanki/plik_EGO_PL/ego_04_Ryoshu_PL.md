@@ -263,7 +263,7 @@ Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, 
 Jeżeli ta jednostka odzyskała w tej turze więcej niż 10% Maks. HP, następnej tury zyskuje 1 [Wzrost Mocy Ataku].
 
 ### Soda
-Season 2: Reminiscence [S.E.A]
+Season 2: Reminiscence [M.O.R.Z.E.]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -473,7 +473,7 @@ Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Krwawienie]
 Za każdym razem gdy ta jednostka używa Umiejętności Podstawowego Ataku na wrogu, dodatkowo zyskuje 1 zasób E.G.O losowego, najmniej posiadanego Grzechu nieodpowiadającego Grzechowi użytej Umiejętności Ataku (2 razy na turę)
 
 ### Ból w Piersi
-Season 5: Oblivion [LCB Regular Check-Up]
+Season 5: Oblivion [Okresowe badania LCB]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 

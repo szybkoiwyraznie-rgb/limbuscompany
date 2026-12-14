@@ -18,28 +18,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               | Sezon                                      | Grzech wyróżniony | Tagi                                    | Słowa kluczowe         |
-| -------: | -------------------------------------- | ------------------------------------------ | ----------------- | --------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                          | Standard                                   | Lenistwo          | Limbus Company, LCB                     | Drżenie                |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu | Standard                                   | Żądza             | Fikserzy, Stowarzyszenie Liu            | Oparzenie              |
-|      000 | Agent porządkowy 2. poziomu W Corp.    | Standard                                   | Zazdrość          | W Corp.                                 | Ładunek, Rozerwanie    |
-|      000 | Wielki Młot N Corp.                    | Season 1: Orientation                      | Gniew             | N Corp., Fanatyk N Corp.                | Krwawienie             |
-|       00 | Fikser Warsztatu Różany Klucz          | Season 2: Reminiscence                     | Przygnębienie     | Fikserzy, Warsztat Różany Klucz         | Drżenie, Ładunek       |
-|      000 | Zespół Nosorożców 4. Stada R Corp.     | Standard                                   | Zazdrość          | R Corp.                                 | Ładunek, Krwawienie    |
-|       00 | Młodszy Brat Środkowego Palca          | Season 3: Bon Voyage                       | Zazdrość          | Palce, Środkowy Palec                   | Krwawienie             |
-|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Yield My Flesh to    | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
-|          |                                        |   Claim Their Bones]                       |                   |                                         |                        |
-|       00 | Szef Dead Rabbits                      | Season 4: Clear All Cathy                  | Obżar.            | Syndykat, Dead Rabbits                  | Rozerwanie             |
-|      000 | Dyrektor Południowej Sekcji 4          | Standard                                   | Obżar.            | Fikserzy, Stowarzyszenie Dieci          | Zatonięcie             |
-|          |   Stowarzyszenia Dieci                 |                                            |                   |                                         |                        |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq | Season 5: Oblivion                         | Pycha             | Fikserzy, Stowarzyszenie Cinq           | Rozerwanie, Oddech     |
-|      000 | Capo IIII Wschodniego Kciuka           | Season 6: Zàng Huā Yín                     | Lenistwo          | Palce, Capo IIII, Kciuk                 | Oparzenie, Drżenie     |
-|      000 | Książę La Manchalandu                  | Season 6: Zàng Huā Yín [Murder on the WARP | Gniew             | Krwiopijca, Trzeci krewniak, La         | Krwawienie, Rozerwanie |
-|          |                                        |   Express BokGak]                          |                   |   Manchaland                            |                        |
-|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]  | Walpurgisnacht - VIII                      | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O,  | Oparzenie, Krwawienie  |
-|          |                                        |                                            |                   |   L Corp.                               |                        |
-|      000 | Student fowizmu Serdecznego Palca      | Season 7: Kumo no ito · oti on akA         | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła | Krwawienie, Zatonięcie |
-|          |                                        |   [Twining Threads]                        |                   |   Fowizmu                               |                        |
+| Rzadkość | Identity                               | Sezon                                     | Grzech wyróżniony | Tagi                                    | Słowa kluczowe         |
+| -------: | -------------------------------------- | ----------------------------------------- | ----------------- | --------------------------------------- | ---------------------- |
+|        0 | Grzesznik LCB                          | Standard                                  | Lenistwo          | Limbus Company, LCB                     | Drżenie                |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu | Standard                                  | Żądza             | Fikserzy, Stowarzyszenie Liu            | Oparzenie              |
+|      000 | Agent porządkowy 2. poziomu W Corp.    | Standard                                  | Zazdrość          | W Corp.                                 | Ładunek, Rozerwanie    |
+|      000 | Wielki Młot N Corp.                    | Season 1: Orientation                     | Gniew             | N Corp., Fanatyk N Corp.                | Krwawienie             |
+|       00 | Fikser Warsztatu Różany Klucz          | Season 2: Reminiscence                    | Przygnębienie     | Fikserzy, Warsztat Różany Klucz         | Drżenie, Ładunek       |
+|      000 | Zespół Nosorożców 4. Stada R Corp.     | Standard                                  | Zazdrość          | R Corp.                                 | Ładunek, Krwawienie    |
+|       00 | Młodszy Brat Środkowego Palca          | Season 3: Bon Voyage                      | Zazdrość          | Palce, Środkowy Palec                   | Krwawienie             |
+|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Poświęcić ciało, by | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
+|          |                                        |   zmiażdżyć kości]                        |                   |                                         |                        |
+|       00 | Szef Dead Rabbits                      | Season 4: Clear All Cathy                 | Obżar.            | Syndykat, Dead Rabbits                  | Rozerwanie             |
+|      000 | Dyrektor Południowej Sekcji 4          | Standard                                  | Obżar.            | Fikserzy, Stowarzyszenie Dieci          | Zatonięcie             |
+|          |   Stowarzyszenia Dieci                 |                                           |                   |                                         |                        |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq | Season 5: Oblivion                        | Pycha             | Fikserzy, Stowarzyszenie Cinq           | Rozerwanie, Oddech     |
+|      000 | Capo IIII Wschodniego Kciuka           | Season 6: Zàng Huā Yín                    | Lenistwo          | Palce, Capo IIII, Kciuk                 | Oparzenie, Drżenie     |
+|      000 | Książę La Manchalandu                  | Season 6: Zàng Huā Yín [Morderstwo w Warp | Gniew             | Krwiopijca, Trzeci krewniak, La         | Krwawienie, Rozerwanie |
+|          |                                        |   Expressie]                              |                   |   Manchaland                            |                        |
+|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]  | Walpurgisnacht - VIII                     | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O,  | Oparzenie, Krwawienie  |
+|          |                                        |                                           |                   |   L Corp.                               |                        |
+|      000 | Student fowizmu Serdecznego Palca      | Season 7: Kumo no ito · oti on akA        | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła | Krwawienie, Zatonięcie |
+|          |                                        |   [Splatanie nici]                        |                   |   Fowizmu                               |                        |
 
 ## Profile
 
@@ -898,12 +898,12 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 - **Porażka:** Nic się nie stało. Ich zbrodnie zapisano w księdze… Środkowy Palec pamięta. Rodzina z pewnością wkroczy.
 
 ### 000 Przywódca Rodu Ostrza — Meursault
-Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
+Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]            |
+| Sezon                     | Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]            |
 | HP                        | 82 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1847,12 +1847,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 - **Porażka:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 Książę La Manchalandu — Meursault
-Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]
+Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]            |
+| Sezon                     | Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]                  |
 | HP                        | 88 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -2389,12 +2389,12 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 - **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 Student fowizmu Serdecznego Palca — Meursault
-Season 7: Kumo no ito · oti on akA [Twining Threads]
+Season 7: Kumo no ito · oti on akA [Splatanie nici]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads]                  |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Splatanie nici]                   |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |

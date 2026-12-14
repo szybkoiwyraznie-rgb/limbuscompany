@@ -430,7 +430,7 @@ na koniec tury, jeżeli ta jednostka ma negatywny efekt, następnej tury zyskuje
 przy atakowaniu celów w panice lub w erosji E.G.O, zadaje +15% obrażeń
 
 ### Świąteczny Koszmar
-Season 5: Oblivion [Miracle in District 20 BokGak]
+Season 5: Oblivion [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Gregor*
 

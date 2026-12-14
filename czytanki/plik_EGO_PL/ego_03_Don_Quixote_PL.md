@@ -179,7 +179,7 @@ Moneta 1: [Koniec Ataku] daje wszystkim sojusznikom 5 [Wrażliwość], 10 [Rozer
 Początek walki: losowy sojusznik posiadający [Ładunek] zyskuje +(Rezonans Absolutny Zazdrości / 2) Licznika [Ładunek]
 
 ### Dożywotni Gulasz
-Season 1: Orientation [Hell's Chicken]
+Season 1: Orientation [Hell’s Chicken]
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 

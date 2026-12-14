@@ -84,6 +84,45 @@ def season_titles(texts: Texts) -> dict[str, str]:
 EVENTS_FILE = ROOT / "wiedza" / "wydarzenia_event.json"
 
 
+def event_titles(texts: Texts, path: Path = EVENTS_FILE, lang: str | None = None) -> dict[str, str]:
+    """Event name (as in ``wiedza/wydarzenia_event.json``) → its title in the reading language.
+
+    The event names in the repository table are the English chapter titles of
+    ``StageChapterText`` (E-122) — the same events have the Translator's own titles in
+    the Polish package (``S.E.A`` → ``M.O.R.Z.E.``, ``Timekilling Time`` → ``Czas
+    zabijania czasu``). The English table gives the chapter id, the reading language
+    gives the title, so the event bracket follows the Translator (E-128). A title
+    missing from the reading language stays English, like the rest of the fallback.
+    ``BokGak`` (a rerun) shares the chapter of the original, so both editions read
+    the same — like the chapter list of the game. An event without a chapter (a login
+    event) may carry ``nazwa_pl`` in the table, used for the Polish build.
+    """
+    catalog = event_catalog(path)
+    if not catalog:
+        return {}
+    lang = lang or texts.lang
+    source = Texts(texts.snapshot, "en") if "en" in texts.snapshot.files else texts
+    fold = lambda value: re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", value or "").lower())
+    chapters = {fold(one_line(to_markdown(row.get("chaptertitle")))): str(row.get("id"))
+                for row in source.by_id("StageChapterText").values() if row.get("chaptertitle")}
+    local = {str(row.get("id")): one_line(to_markdown(row.get("chaptertitle")))
+             for row in texts.by_id("StageChapterText").values() if row.get("chaptertitle")}
+    labels = {}
+    for name, entry in catalog.items():
+        chapter = chapters.get(fold(re.sub(r"\s*BokGak$", "", name)))
+        if chapter and local.get(chapter):
+            labels[name] = local[chapter]
+        elif entry.get("nazwa_pl") and lang == "pl":
+            labels[name] = entry["nazwa_pl"]
+    return labels
+
+
+def event_catalog(path: Path = EVENTS_FILE) -> dict[str, dict]:
+    if not path.is_file():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8")).get("wydarzenia") or {}
+
+
 def event_names(kind: str, path: Path = EVENTS_FILE) -> dict[int, str]:
     """Event of each ``[Event]`` Identity (``kind="identity"``) or E.G.O (``"ego"``), E-122.
 
@@ -96,12 +135,14 @@ def event_names(kind: str, path: Path = EVENTS_FILE) -> dict[int, str]:
     return {int(k): v for k, v in (data.get(kind) or {}).items()}
 
 
-def season_label(row: dict, titles: dict[str, str], events: dict[int, str] | None = None) -> str:
+def season_label(row: dict, titles: dict[str, str], events: dict[int, str] | None = None,
+                 event_labels: dict[str, str] | None = None) -> str:
     """In-game assignment of an Identity/E.G.O (E-121), e.g. ``Season 3: Bon Voyage [Event]``.
 
     ``season`` 0 = Standard (also when the field is missing: the client reads it as 0),
     1–899 = Season N (``additionalAttachment: EVENT`` → ``[<event name>]`` from ``events``,
-    ``[Event]`` when the event is not known — E-122), 8000 = collaboration,
+    ``[Event]`` when the event is not known — E-122; the name is replaced by the chapter
+    title of the reading language — E-128), 8000 = collaboration,
     9101–9199 = Walpurgisnacht N (Roman numeral). Names come from ``SeasonTitle``; titles written
     in capitals are shown in title case, as on the game's Limbus Pass banners.
     """
@@ -121,7 +162,8 @@ def season_label(row: dict, titles: dict[str, str], events: dict[int, str] | Non
     label = f"Season {value}: {name}" if name else f"Season {value}"
     if row.get("additionalAttachment") != "EVENT":
         return label
-    return f"{label} [{(events or {}).get(row.get('id'), 'Event')}]"
+    name = (events or {}).get(row.get("id"), "Event")
+    return f"{label} [{(event_labels or {}).get(name) or name}]"
 
 
 def resist_name(value: float, names: dict[str, str] | None = None) -> str:
@@ -172,6 +214,7 @@ class Library:
         self.resists = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("ResistText").items()}
         self.season_titles = season_titles(texts)
         self.events = event_names("identity")
+        self.event_labels = event_titles(texts, lang=texts.lang)
         # przynależność: kod ``associationList`` → nazwa z ``UnitKeyword_<KOD>`` (E-101)
         self.associations = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("UnitKeyword").items()}
         self.voices: dict[int, list[dict]] = {}
@@ -186,7 +229,7 @@ class Library:
         return to_markdown(text, self.texts.keywords)
 
     def season(self, row: dict) -> str:
-        return season_label(row, self.season_titles, self.events)
+        return season_label(row, self.season_titles, self.events, self.event_labels)
 
     def sin(self, key: object) -> str:
         return self.sins.get(str(key), str(key).title() if key else "—")

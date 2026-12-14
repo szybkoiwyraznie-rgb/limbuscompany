@@ -24,27 +24,27 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                                       | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
-| -------: | ---------------------------------------- | ------------------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
-|        0 | Grzesznik LCB                            | Standard                                    | Pycha             | Limbus Company, LCB                         | Rozerwanie            |
-|      000 | Zabójca Rodu Ostrza                      | Standard                                    | Obżar.            | Syndykat, Ród Ostrza                        | Oddech, Krwawienie    |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei  | Standard                                    | Przygnębienie     | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
-|       00 | Szef Los Mariachis                       | Season 1: Orientation                       | Lenistwo          | Syndykat, Zaułki, Los Mariachis             | Oddech, Zatonięcie    |
-|      000 | Ten, który będzie dzierżył               | Season 1: Orientation                       | Gniew             | N Corp., Fanatyk N Corp.                    | Krwawienie, Oparzenie |
-|       00 | Lobotomy E.G.O:: Czerwony Arkusz         | Season 2: Reminiscence                      | Żądza             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki    | Rozerwanie            |
-|       00 | Fikser Stoczni Trzonowiec                | Season 2: Reminiscence [S.E.A]              | Przygnębienie     | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
-|      000 | Dyrektor Południowej Sekcji 4            | Standard                                    | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
-|          |   Stowarzyszenia Cinq                    |                                             |                   |                                             |                       |
-|      000 | Fikser Biura Jutrzenka                   | Walpurgisnacht - III                        | Przygnębienie     | Fikserzy, Biuro Jutrzenka                   | Oparzenie             |
-|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei   | Season 5: Oblivion                          | Żądza             | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
-|      000 | Północna Sekcja 3 Stowarzyszenia Devyat' | Standard                                    | Obżar.            | Fikserzy, Stowarzyszenie Devyat'            | Rozerwanie            |
-|      000 | Młodszy Brat Środkowego Palca            | Standard                                    | Obżar.            | Palce, Środkowy Palec                       | Krwawienie            |
-|      000 | Soldato II Wschodniego Kciuka            | Season 6: Zàng Huā Yín                      | Gniew             | Palce, Soldato II, Kciuk                    | Oparzenie, Drżenie    |
-|      000 | Wataha Heishou - Gałąź You               | Season 6: Zàng Huā Yín [Spring Cultivation] | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, | Rozerwanie, Oparzenie |
-|          |                                          |                                             |                   |   H Corp.                                   |                       |
-|      000 | Dom Pająków: Uczeń z Małego Palca        | Season 7: Kumo no ito · oti on akA          | Przygnębienie     | Dom Pająków                                 | Oddech, Krwawienie    |
-|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge  | Season 8: Punctum                           | Obżar.            | Le Rouge, Sisyphe                           | Ładunek, Krwawienie   |
-|      000 | Fikser Biura Klin                        | Walpurgisnacht - X                          | Obżar.            | Fikserzy, Biuro Klin                        | Oddech, Drżenie       |
+| Rzadkość | Identity                                 | Sezon                                    | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
+| -------: | ---------------------------------------- | ---------------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
+|        0 | Grzesznik LCB                            | Standard                                 | Pycha             | Limbus Company, LCB                         | Rozerwanie            |
+|      000 | Zabójca Rodu Ostrza                      | Standard                                 | Obżar.            | Syndykat, Ród Ostrza                        | Oddech, Krwawienie    |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei  | Standard                                 | Przygnębienie     | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
+|       00 | Szef Los Mariachis                       | Season 1: Orientation                    | Lenistwo          | Syndykat, Zaułki, Los Mariachis             | Oddech, Zatonięcie    |
+|      000 | Ten, który będzie dzierżył               | Season 1: Orientation                    | Gniew             | N Corp., Fanatyk N Corp.                    | Krwawienie, Oparzenie |
+|       00 | Lobotomy E.G.O:: Czerwony Arkusz         | Season 2: Reminiscence                   | Żądza             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki    | Rozerwanie            |
+|       00 | Fikser Stoczni Trzonowiec                | Season 2: Reminiscence [M.O.R.Z.E.]      | Przygnębienie     | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
+|      000 | Dyrektor Południowej Sekcji 4            | Standard                                 | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
+|          |   Stowarzyszenia Cinq                    |                                          |                   |                                             |                       |
+|      000 | Fikser Biura Jutrzenka                   | Walpurgisnacht - III                     | Przygnębienie     | Fikserzy, Biuro Jutrzenka                   | Oparzenie             |
+|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei   | Season 5: Oblivion                       | Żądza             | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat' | Standard                                 | Obżar.            | Fikserzy, Stowarzyszenie Devyat'            | Rozerwanie            |
+|      000 | Młodszy Brat Środkowego Palca            | Standard                                 | Obżar.            | Palce, Środkowy Palec                       | Krwawienie            |
+|      000 | Soldato II Wschodniego Kciuka            | Season 6: Zàng Huā Yín                   | Gniew             | Palce, Soldato II, Kciuk                    | Oparzenie, Drżenie    |
+|      000 | Wataha Heishou - Gałąź You               | Season 6: Zàng Huā Yín [Wiosenne szlify] | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, | Rozerwanie, Oparzenie |
+|          |                                          |                                          |                   |   H Corp.                                   |                       |
+|      000 | Dom Pająków: Uczeń z Małego Palca        | Season 7: Kumo no ito · oti on akA       | Przygnębienie     | Dom Pająków                                 | Oddech, Krwawienie    |
+|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge  | Season 8: Punctum                        | Obżar.            | Le Rouge, Sisyphe                           | Ładunek, Krwawienie   |
+|      000 | Fikser Biura Klin                        | Walpurgisnacht - X                       | Obżar.            | Fikserzy, Biuro Klin                        | Oddech, Drżenie       |
 
 ## Profile
 
@@ -750,12 +750,12 @@ Przy trafieniu, jeżeli cel ma [Rozerwanie], zyskuje 1 Talizmanu
 - **Porażka:** Czyżby… przeklęty nie nadawał się nawet do tego, by przeklinać innych…
 
 ### 00 Fikser Stoczni Trzonowiec — Sinclair
-Season 2: Reminiscence [S.E.A]
+Season 2: Reminiscence [M.O.R.Z.E.]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 2: Reminiscence [S.E.A]                                        |
+| Sezon                     | Season 2: Reminiscence [M.O.R.Z.E.]                                   |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1957,12 +1957,12 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 - **Porażka:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
 
 ### 000 Wataha Heishou - Gałąź You — Sinclair
-Season 6: Zàng Huā Yín [Spring Cultivation]
+Season 6: Zàng Huā Yín [Wiosenne szlify]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]                           |
+| Sezon                     | Season 6: Zàng Huā Yín [Wiosenne szlify]                              |
 | HP                        | 75 (+2,5 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −4                                                             |

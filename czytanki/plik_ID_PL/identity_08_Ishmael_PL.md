@@ -24,27 +24,27 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               | Sezon                                       | Grzech wyróżniony | Tagi                                      | Słowa kluczowe                |
-| -------: | -------------------------------------- | ------------------------------------------- | ----------------- | ----------------------------------------- | ----------------------------- |
-|        0 | Grzesznik LCB                          | Standard                                    | Gniew             | Limbus Company, LCB                       | Drżenie                       |
-|      000 | Zespół Reniferów 4. Stada R Corp.      | Standard                                    | Przygnębienie     | R Corp.                                   | Ładunek, Zatonięcie           |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Shi | Standard                                    | Zazdrość          | Fikserzy, Stowarzyszenie Shi              | Oddech                        |
-|       00 | Zastępca kierownika LCCB               | Season 1: Orientation                       | Obżar.            | Limbus Company, LCC                       | Drżenie, Rozerwanie           |
-|       00 | Lobotomy E.G.O:: Chlupot               | Season 2: Reminiscence                      | Obżar.            | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki  | Drżenie, Rozerwanie           |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Liu | Standard                                    | Żądza             | Fikserzy, Stowarzyszenie Liu              | Oparzenie                     |
-|      000 | Fikser Stoczni Trzonowiec              | Season 2: Reminiscence [S.E.A]              | Lenistwo          | Fikserzy, Biuro Trzonowiec                | Zatonięcie, Drżenie           |
-|      000 | Kapitan Pequoda                        | Season 3: Bon Voyage                        | Pycha             | Pequod                                    | Krwawienie, Oparzenie, Oddech |
-|       00 | Butler Rodu Edgarów                    | Season 4: Clear All Cathy                   | Pycha             | Fikserzy, Ród Edgarów                     | Oddech, Zatonięcie            |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei | Standard                                    | Pycha             | Fikserzy, Stowarzyszenie Zwei             | Drżenie                       |
-|      000 | Wicedowódca Klanu Kurokumo             | Season 5: Oblivion [Yield My Flesh to Claim | Zazdrość          | Syndykat, Klan Kurokumo                   | Krwawienie                    |
-|          |                                        |   Their Bones BokGak]                       |                   |                                           |                               |
-|      000 | Kandydat na głowę rodu                 | Season 6: Zàng Huā Yín                      | Przygnębienie     | Kandydat na głowę rodu, Ród Jia, H Corp.  | Rozerwanie, Oddech            |
-|      000 | Szef Biura Jeonga                      | Walpurgisnacht - VII                        | Gniew             | Fikserzy, Biuro Jeonga, Biuro             | Drżenie, Zatonięcie           |
-|          |                                        |                                             |                   |   Współpracujące - Öufi                   |                               |
-|      000 | Dom Pająków: Uczeń ze Środkowego Palca | Season 7: Kumo no ito · oti on akA          | Żądza             | Palce, Środkowy Palec, Dom Pająków        | Krwawienie, Oparzenie         |
-|      000 | Zespół Dedukcji Terenowej LCD          | Season 7: Kumo no ito · oti on akA [Mnestic | Gniew             | Syndykat, Limbus Company, LCD, Ród Ostrza | Krwawienie, Oddech            |
-|          |                                        |   Experience]                               |                   |                                           |                               |
-|      000 | Haute Couture:: Boutique du Rouge      | Season 8: Punctum                           | Gniew             | Le Rouge, Sisyphe                         | Krwawienie, Ładunek           |
+| Rzadkość | Identity                               | Sezon                                      | Grzech wyróżniony | Tagi                                      | Słowa kluczowe                |
+| -------: | -------------------------------------- | ------------------------------------------ | ----------------- | ----------------------------------------- | ----------------------------- |
+|        0 | Grzesznik LCB                          | Standard                                   | Gniew             | Limbus Company, LCB                       | Drżenie                       |
+|      000 | Zespół Reniferów 4. Stada R Corp.      | Standard                                   | Przygnębienie     | R Corp.                                   | Ładunek, Zatonięcie           |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi | Standard                                   | Zazdrość          | Fikserzy, Stowarzyszenie Shi              | Oddech                        |
+|       00 | Zastępca kierownika LCCB               | Season 1: Orientation                      | Obżar.            | Limbus Company, LCC                       | Drżenie, Rozerwanie           |
+|       00 | Lobotomy E.G.O:: Chlupot               | Season 2: Reminiscence                     | Obżar.            | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki  | Drżenie, Rozerwanie           |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Liu | Standard                                   | Żądza             | Fikserzy, Stowarzyszenie Liu              | Oparzenie                     |
+|      000 | Fikser Stoczni Trzonowiec              | Season 2: Reminiscence [M.O.R.Z.E.]        | Lenistwo          | Fikserzy, Biuro Trzonowiec                | Zatonięcie, Drżenie           |
+|      000 | Kapitan Pequoda                        | Season 3: Bon Voyage                       | Pycha             | Pequod                                    | Krwawienie, Oparzenie, Oddech |
+|       00 | Butler Rodu Edgarów                    | Season 4: Clear All Cathy                  | Pycha             | Fikserzy, Ród Edgarów                     | Oddech, Zatonięcie            |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei | Standard                                   | Pycha             | Fikserzy, Stowarzyszenie Zwei             | Drżenie                       |
+|      000 | Wicedowódca Klanu Kurokumo             | Season 5: Oblivion [Poświęcić ciało, by    | Zazdrość          | Syndykat, Klan Kurokumo                   | Krwawienie                    |
+|          |                                        |   zmiażdżyć kości]                         |                   |                                           |                               |
+|      000 | Kandydat na głowę rodu                 | Season 6: Zàng Huā Yín                     | Przygnębienie     | Kandydat na głowę rodu, Ród Jia, H Corp.  | Rozerwanie, Oddech            |
+|      000 | Szef Biura Jeonga                      | Walpurgisnacht - VII                       | Gniew             | Fikserzy, Biuro Jeonga, Biuro             | Drżenie, Zatonięcie           |
+|          |                                        |                                            |                   |   Współpracujące - Öufi                   |                               |
+|      000 | Dom Pająków: Uczeń ze Środkowego Palca | Season 7: Kumo no ito · oti on akA         | Żądza             | Palce, Środkowy Palec, Dom Pająków        | Krwawienie, Oparzenie         |
+|      000 | Zespół Dedukcji Terenowej LCD          | Season 7: Kumo no ito · oti on akA [Pamięć | Gniew             | Syndykat, Limbus Company, LCD, Ród Ostrza | Krwawienie, Oddech            |
+|          |                                        |   doświadczeń]                             |                   |                                           |                               |
+|      000 | Haute Couture:: Boutique du Rouge      | Season 8: Punctum                          | Gniew             | Le Rouge, Sisyphe                         | Krwawienie, Ładunek           |
 
 ## Profile
 
@@ -764,12 +764,12 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 30%)
 - **Porażka:** Chyba potrzeba mi… więcej ćwiczeń i doświadczenia…
 
 ### 000 Fikser Stoczni Trzonowiec — Ishmael
-Season 2: Reminiscence [S.E.A]
+Season 2: Reminiscence [M.O.R.Z.E.]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 2: Reminiscence [S.E.A]                                        |
+| Sezon                     | Season 2: Reminiscence [M.O.R.Z.E.]                                   |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1371,12 +1371,12 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 - **Porażka:** Ochrona terenu nieudana… Haa… Przez mój błąd honor Zwei legnie w gruzach…
 
 ### 000 Wicedowódca Klanu Kurokumo — Ishmael
-Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak]
+Season 5: Oblivion [Poświęcić ciało, by zmiażdżyć kości]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak]       |
+| Sezon                     | Season 5: Oblivion [Poświęcić ciało, by zmiażdżyć kości]              |
 | HP                        | 93 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -2195,12 +2195,12 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 - **Porażka:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
 ### 000 Zespół Dedukcji Terenowej LCD — Ishmael
-Season 7: Kumo no ito · oti on akA [Mnestic Experience]
+Season 7: Kumo no ito · oti on akA [Pamięć doświadczeń]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Mnestic Experience]               |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Pamięć doświadczeń]               |
 | HP                        | 85 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
