@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -32,7 +32,7 @@
 ## Karty
 
 ### To, co Rzucone
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Rodion*
 
@@ -63,7 +63,7 @@ Moneta 1: [Przy Trafieniu] następnej tury zyskuje -2 wydajności utraty SP
 +1 [Wydajność Leczenia Poczytalności], -1 [Wydajność Spadku Poczytalności]
 
 ### Płomień Czwartej Zapałki
-Season 1: Orientation
+HE · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -132,7 +132,7 @@ na początku Walki jeżeli został aktywowany Rezonans Absolutny Gniewu, przy wy
 po pokonaniu wroga z [Oparzenie] odzyskuje HP równe (Rezonansowi Gniewu)% Maks. HP (maks. 12%)
 
 ### Lodowa Goleń
-Season 1: Orientation
+TETH · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -194,7 +194,7 @@ przy trafieniu wroga, na którego nałożono 5+ [Zatonięcie], następnej tury n
 (3 razy na wroga)
 
 ### Wrząca Korozja
-Season 3: Bon Voyage
+TETH · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -254,7 +254,7 @@ Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 przy trafieniu Monetą na Wierzch Umiejętnością Przebicia nakłada 1 [Spętanie] (maks. 2 razy na turę)
 
 ### Egzekucja
-Standard
+HE · Standard
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -312,7 +312,7 @@ Moneta 1: [Przy Trafieniu] jeżeli cel jest Przełamany lub pokonany, odzyskuje 
 za każdym Przełamaniem wroga sojusznik z najniższym aktualnym procentem HP odzyskuje HP równe 4% Maks. HP tego sojusznika (1 raz na turę)
 
 ### Krwawe Pożądanie
-Walpurgisnacht - III
+WAW · Walpurgisnacht - III
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -387,7 +387,7 @@ Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Krwawienie]
 skrajna lewa Umiejętność tej jednostki na Pulpicie nakłada 2 razy większą Siłę [Krwawienie] (1 raz na turę)
 
 ### Gwóźdź Klątwy
-Season 5: Oblivion
+HE · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -463,7 +463,7 @@ przy nakładaniu [Krwawienie] lub Szczególnego Krwawienia na wroga Podstawową 
 jeżeli sojusznik, wliczając tę jednostkę, otrzymał bezpośrednie obrażenia HP od wroga, nakłada 1 [Klątwa] na tego wroga (2 razy na turę)
 
 ### Wyznaczony Sąd
-Season 5: Oblivion
+WAW · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -538,7 +538,7 @@ po pokonaniu celu posiadającego 10+ Licznika [Oparzenie] rozdziela Licznik [Opa
 - przy maksymalnym SP zamiast tego odzyskuje 5 SP dla 1 sojusznika z najniższym SP
 
 ### W Łunę Zachodu
-Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie]
+ZAYIN · Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie]
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -634,7 +634,7 @@ jeżeli skrajna lewa Podstawowa Umiejętność Ataku tej jednostki na Pulpicie j
 jeżeli tym efektem zadała maksymalne możliwe obrażenia, następnej tury zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Grzechu, a powyższy efekt nie może się uruchomić przez 2 tury
 
 ### Lustrzany Dotyk
-Season 8: Punctum
+TETH · Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Rodion*
 

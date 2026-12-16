@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -32,7 +32,7 @@
 ## Karty
 
 ### La Sangre de Sancho
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Don Quixote*
 
@@ -74,7 +74,7 @@ Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 Przy trafieniu jeżeli cel ma [Krwawienie], odzyskuje 3 HP
 
 ### Wodny Pęcherz
-Season 1: Orientation
+HE · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -134,7 +134,7 @@ Cel najbardziej prawej Umiejętności na panelu sterowania traci na koniec Ataku
 (celami bez SP są jednostki otrzymujące zamiast tego obrażenia Przygnębienia)
 
 ### Słup Telegraficzny
-Standard
+HE · Standard
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -179,7 +179,7 @@ Moneta 1: [Koniec Ataku] daje wszystkim sojusznikom 5 [Wrażliwość], 10 [Rozer
 Początek walki: losowy sojusznik posiadający [Ładunek] zyskuje +(Rezonans Absolutny Zazdrości / 2) Licznika [Ładunek]
 
 ### Dożywotni Gulasz
-Season 1: Orientation [Hell’s Chicken]
+TETH · Season 1: Orientation [Hell’s Chicken]
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -265,7 +265,7 @@ Na początku tury zamienia 1 losowy zasób E.G.O innego Grzechu niż Żądza na 
 Umiejętności Podstawowe Żądzy zadają +1% obrażeń za każdy posiadany zasób Żądzy przed atakiem (maks. 10%)
 
 ### Kamień Życzeń
-Standard
+TETH · Standard
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -324,7 +324,7 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]; następnie zmniejsza Liczn
 zyskuje 2 [Oddech] i +2 Licznika [Oddech] przy pokonaniu wroga posiadającego [Krwawienie] (maks. 3 razy na turę)
 
 ### Elektryczny Wrzask
-Season 4: Clear All Cathy
+TETH · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -392,7 +392,7 @@ Moneta 1: [Przy Zabiciu] zyskuje +3 Licznika [Ładunek]
 Jeżeli cel ginie na koniec Umiejętności Cięcia lub Grzechu Zazdrości tej jednostki, następnej tury zyskuje 1 [Wzrost Mocy Ataku] (1 raz na turę)
 
 ### Pragnienie-Mircalla
-Season 5: Oblivion
+WAW · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -502,7 +502,7 @@ Moneta 2: [Trafienie po Wygranym Starciu] leczy 50% zadanych obrażeń HP (maks.
 Za każdym razem gdy wystąpi 10+ obrażeń od [Krwawienie], odzyskuje 1 SP (maks. 10 na turę)
 
 ### Czerwony Arkusz
-Season 6: Zàng Huā Yín
+HE · Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -564,7 +564,7 @@ Przy trafieniu Umiejętnościami tej jednostki: jeżeli cel ma 15+ [Rozerwanie] 
 - gdy ten efekt Pasywnego się uruchamia, nie kumuluje się z efektem E.G.O Gift „Stara Drewniana Lalka”.
 
 ### W Imię Miłości i Nienawiści
-Walpurgisnacht - VI
+WAW · Walpurgisnacht - VI
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -709,7 +709,7 @@ zyskuje 1 [Ładunek] za każde skumulowane zużycie 10 Liczników [Ładunek]
 Jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 dodatkowe użycie Umiejętności 3
 
 ### Ja pokażę nożyce, a ty?
-Season 7: Kumo no ito · oti on akA
+ZAYIN · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 

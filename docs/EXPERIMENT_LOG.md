@@ -3357,3 +3357,23 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki PL **v53** — `dist/LCB_Czytanki_PL_2026-12-12_v53.zip`
   (112 plików MD, `3 120 650` B, SHA-256 `78cf9183…5791`), ZIP na Dysku
   w folderze kanału. Wersji gry i patcha bez zmian.
+
+## E-130 · 2026-12-12 · Typ karty E.G.O w plikach `ego_*` — Czytanki v54
+
+- **Uwaga właściciela:** w Czytankach `ego_*` brakuje typu danej karty
+  (ZAYIN, TETH, HE, WAW, ALEPH).
+- **Zmiana:** wiersz pod tytułem karty zaczyna się od typu — pola `egoType`
+  tabeli `StaticData` `ego`, zapisane grą (wersalikami, jak w Notatkach Dantego
+  i dialogach o klasyfikacji), obok przydziału na tej samej linii, po „·”:
+  `ZAYIN · Standard`, `WAW · Season 4: Clear All Cathy [Czas Zabijania Czasu]`.
+  Katalog E.G.O bez zmian (pytał tylko o sekcję karty — decyzja właściciela).
+- **Zakres:** 118 kart w 12 plikach `czytanki/plik_EGO_PL` — ZAYIN 22, TETH 34,
+  HE 41, WAW 20; jedna karta bez typu: `20811` „Łzy Skażonej Krwi” nie ma
+  wiersza w tabeli `ego` (lustro StaticData starsze niż karta) → `— · —`,
+  jak przydział; dane gry typu nie zawierają, więc nie zgadujemy (ALEPH w
+  grze nie ma na żadnej karcie E.G.O).
+- **Testy:** `test_card_type_sits_on_the_line_under_the_title` (typ, przydział,
+  fallback „—” dla karty spoza lustra); 141/141.
+- **Wydanie:** Czytanki PL **v54** — `dist/LCB_Czytanki_PL_2026-12-12_v54.zip`
+  (112 plików MD, `3 121 707` B, SHA-256 `76db905d…eeae1`), ZIP na Dysku
+  w folderze kanału. Wersji gry i patcha bez zmian.

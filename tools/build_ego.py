@@ -13,7 +13,9 @@ Identity profile files (``tools/build_profiles.py``):
   (``Podstawowe`` / ``Wyłączny`` / ``Inscenizacyjne`` — the last one is the
   story-only gear ``Egos-a1c9p3`` that ``build_ego`` used to fold into the
   base card as a bare „Wariant”);
-* per card: the subtitle, the Awakening skill with power per Uptie and its
+* per card: the risk class (``egoType`` — ``ZAYIN``/``TETH``/``HE``/``WAW``/
+  ``ALEPH``, on the line under the title next to the in-game assignment), the
+  subtitle, the Awakening skill with power per Uptie and its
   coin texts, the Erosion skill when the card has one, the swapped skill of a
   card that trades its Awakening for another one (``additionalList``), the
   passives bound to the card (``awakeningPassiveList``, with their awakening
@@ -255,8 +257,13 @@ class Library:
         card = self.cards[card_id]
         name = one_line(to_markdown(card.get("name"))) or str(card_id)
         subtitle = one_line(to_markdown(card.get("desc")))
-        out += [f"### {name}", (season_label(self.ego_rows[card_id], self.season_titles, self.events, self.event_labels)
-             if card_id in self.ego_rows else "—"), ""]
+        row = self.ego_rows.get(card_id) or {}
+        assignment = (season_label(row, self.season_titles, self.events, self.event_labels)
+                      if card_id in self.ego_rows else "—")
+        # typ karty = klasa zagrożenia E.G.O (E-130): wartość ``egoType`` z tabeli
+        # ``StaticData`` ``ego``, dokładnie zapisana w grze (ZAYIN/TETH/HE/WAW/ALEPH)
+        kind = row.get("egoType") or "—"
+        out += [f"### {name}", f"{kind} · {assignment}", ""]
         if subtitle:
             out += [f"*{subtitle}*", ""]
         self.voice_block(card_id, out)
@@ -350,7 +357,8 @@ class Library:
                "(„… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność "
                "bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).",
                "- **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.",
-               "- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, "
+               "- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, "
+               "`WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, "
                "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.",
                "- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel "
                "`EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym "

@@ -42,6 +42,12 @@ Stan na **2026-12-12** (E-125, E-126).
   (31 Tożsamości, 15 E.G.O), 23 pliki PL; wersje EN/KR bez zmian. Testy
   `test_event_titles_follow_the_translator` i `test_title_case_of_event_names`;
   Czytanki przebudowane i wydane jako **v53**.
+- **E-130 (2026-12-12): typ karty E.G.O** w wierszu pod tytułem każdej karty
+  `ego_*` (`ZAYIN · Standard`, `WAW · Season 4: …`), z `egoType` StaticData,
+  zapis grą; katalog bez zmian; test +1 → 141/141; wydanie **v54**.
+- **Czytanki PL v54:** `LCB_Czytanki_PL_2026-12-12_v54.zip` (na Dysku, obok
+  v53; `3 121 707` B, SHA-256 `76db905d…eeae1`) — 112 plików MD w 6 seriach;
+  wobec v53: typ karty E.G.O w wierszu pod tytułem każdej karty `ego_*` (E-130).
 - **Czytanki PL v53:** `LCB_Czytanki_PL_2026-12-12_v53.zip` (na Dysku, obok
   v52; `3 120 650` B, SHA-256 `78cf9183…5791`) — 112 plików MD w 6 seriach;
   wobec v52: nazwy wydarzeń w zapisie tytułowym (E-129).

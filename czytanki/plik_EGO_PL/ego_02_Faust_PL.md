@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -33,7 +33,7 @@
 ## Karty
 
 ### Emiter Wyobrażeń
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Faust*
 
@@ -59,7 +59,7 @@ Standard
 Jeżeli wróg zostaje Przełamany podczas ataku tej jednostki, nakłada +2 [Wydajność Leczenia Poczytalności] następnej tury na sojusznika z najniższym SP (maks. 3 razy na turę)
 
 ### Wodny Pęcherz
-Season 1: Orientation
+HE · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -113,7 +113,7 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] następnej tury
 Na początku tury nakłada 2 [Ochrona] na sojusznika z najniższym HP (wliczając tę jednostkę)
 
 ### Gwóźdź Klątwy
-Standard
+TETH · Standard
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -173,7 +173,7 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma [Klątwa], zadaje +50% obrażeń
 zadaje +10% obrażeń za każdy rodzaj negatywnego efektu na tej jednostce (maks. 50%)
 
 ### Słup Telegraficzny
-Standard
+HE · Standard
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -231,7 +231,7 @@ Jeżeli ta jednostka posiada [Ładunek], zadaje +2% obrażeń za każdy Licznika
 Umiejętności zużywają -2 Licznika [Ładunek].
 
 ### 9:2
-Season 3: Bon Voyage
+TETH · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -320,7 +320,7 @@ Przy trafieniu awersem Umiejętności Gniewu lub Żądzy nakłada 1 [Oparzenie] 
 Przy użyciu Umiejętności Podstawowej Obżarstwa zyskuje 1 zasób E.G.O Obżarstwa (1 raz na turę)
 
 ### Wieczność
-Season 4: Clear All Cathy [Czas Zabijania Czasu]
+WAW · Season 4: Clear All Cathy [Czas Zabijania Czasu]
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -412,7 +412,7 @@ Moneta 1: [Przy Trafieniu] następnej tury zmniejsza o połowę Maksymalną Prę
 Gdy ta jednostka wywołuje [Wybuch Drżenia] na wrogu Umiejętnością, następnej tury zyskuje 1 [Pośpiech]. (maks. 4 razy na turę, licząc Umiejętności E.G.O)
 
 ### Pętla
-Season 5: Oblivion
+TETH · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -490,7 +490,7 @@ Moneta 3: [Przy Trafieniu] zadaje +2% obrażeń za każdy 1 [Rozerwanie] celu (m
 Koniec Ataku: jeżeli cel zostaje Przełamany lub pokonany, nakłada +1 Licznika [Rozerwanie] na 2 losowych wrogów (1 raz na turę; nie kumuluje się; w walkach skupionych na 2 losowe Części)
 
 ### Ból w Piersi
-Season 5: Oblivion
+HE · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -562,7 +562,7 @@ Koniec tury: leczy (najwyższy Rezonans) sojuszników o ([Nebulizer α] Stos)% H
 - jeżeli leczona jednostka ma 20+ Siły [Oddech], wywołuje leczenie 1 dodatkowy raz
 
 ### Rozkaz: Stopienie
-Collaboration - Limited
+HE · Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -663,7 +663,7 @@ Na koniec tury jeżeli ostatnią Umiejętnością E.G.O użytą przez Faust w te
 - ten efekt działa już w turze użycia Umiejętności E.G.O
 
 ### Gwiazda Płomiennego Kwiatu
-Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]
+HE · Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -756,7 +756,7 @@ za każde 10 własnego [Oparzenie] Siła [Oparzenie] nakładana wrogom efektami 
 Po użyciu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zdegradowana Korozja】” ta jednostka nie umiera na koniec ataku tej Umiejętności; zamiast tego odzyskuje 40% całkowitego HP, a następnej tury zyskuje 2 [Wzrost Obrażeń Uderzenia] i 1 [Wzrost Obrażeń Gniewu] (wywołuje 1 raz na walkę)
 
 ### Dziura
-Season 8: Punctum
+WAW · Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Faust*
 

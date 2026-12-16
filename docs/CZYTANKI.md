@@ -11,7 +11,7 @@ Decyzja o układzie: [DECYZJE.md](DECYZJE.md) D-07.
 |---|---|---|---|
 | **Fabuła** | `tools/build_reading.py` | jeden plik na rozdział (Prolog, Canto, Intervallo, opowiadania) w kolejności gry | **prototyp** — [`czytanki/fabula_EN`](../czytanki/fabula_EN/00_spis_EN.md), [`czytanki/fabula_KR`](../czytanki/fabula_KR/00_spis_KR.md) (po 36 rozdziałów), [`czytanki/fabula_PL`](../czytanki/fabula_PL/00_spis_PL.md) (PL + fallback EN) |
 | **Plik ID (Identity)** | `tools/build_profiles.py` | jeden plik na Grzesznika: akta, katalog Identity, profile z liczbami, umiejętnościami, pasywkami i kwestiami | **prototyp** — `czytanki/plik_ID_EN`, `czytanki/plik_ID_KR`, `czytanki/plik_ID_PL` (PL + fallback EN) |
-| **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (Przebudzenie / Erozja / Wariant inscenizacyjny / Wymiana umiejętności, statystyki per Uptie, opisy monet), pasywki z wymaganiami i wersją rozszerzoną, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
+| **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (typ karty, Przebudzenie / Erozja / Wariant inscenizacyjny / Wymiana umiejętności, statystyki per Uptie, opisy monet), pasywki z wymaganiami i wersją rozszerzoną, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
 | **Historie Grzeszników (ID Stories)** | `tools/build_idstories.py` | jeden plik na Grzesznika: wszystkie Historie Tożsamości (`StoryData/P*`, Teatr Opowieści) jako dialog w układzie fabuły | **prototyp** — `czytanki/historie_ID_PL` (PL + fallback EN, 12 plików + spis) |
 | **Plik META** | `tools/build_meta.py` | elementy spoza głównych grup: Dary E.G.O, Notatki Dantego, piosenki, samouczki… (E-020) | `czytanki/plik_META_PL` (6 plików) |
 | **Deploymenty** | `tools/build_deployments.py` | przeciwnicy etapów: fale i karty jednostek (E-021) | `czytanki/deployment_PL` (32 pliki) |
@@ -111,6 +111,14 @@ pilnuje kompletności; tytuł brakujący w języku czytanki zostaje angielski
 Karta bez wiersza w tabeli `ego` (nowsza niż lustro StaticData) → „—”. Ta sama
 etykieta jest w wierszu „Sezon” i w kolumnie „Sezon” katalogu.
 
+**Typ karty (E-130)** — wiersz pod tytułem karty E.G.O zaczyna się od jej typu,
+czyli klasy zagrożenia z pola `egoType` tabeli `ego`: `ZAYIN`, `TETH`, `HE`,
+`WAW`, `ALEPH` — dokładnie tak, jak zapisuje je gra (wersalikami, jak w
+Notatkach Dantego i dialogach o klasyfikacji). Typ i przydział idą na jednej
+linii, rozdzielone „·”: `ZAYIN · Standard`, `WAW · Season 4: Clear All Cathy
+[Czas Zabijania Czasu]`. Karta bez wiersza w tabeli `ego` nie ma ani typu,
+ani przydziału → `— · —`. Katalog E.G.O bez zmian (karta, podtytuł).
+
 ## Układ pliku E.G.O
 
 ```text
@@ -119,7 +127,7 @@ etykieta jest w wierszu „Sezon” i w kolumnie „Sezon” katalogu.
 ## Katalog E.G.O                  ← tabela: karta, podtytuł („Podstawowe/Wyłączny…”)
 ## Karty
 ### 4. Płomyk Zapałki
-Season 1: Orientation                                     ← przydział w grze (E-121), tabela StaticData `ego`
+ZAYIN · Season 1: Orientation                             ← typ karty (E-130) + przydział w grze (E-121), tabela StaticData `ego`
 *Wyłączny Sprzęt E.G.O Yi Sanga*                          ← podtytuł z tabeli `Egos`
 *Kwestie bojowe tej karty:*                               ← EGOVoiceDig: linie TEJ karty (E-127)
 - **Aktywacja E.G.O:** …                                   ← `battle_awaken_<karta>_<n>`

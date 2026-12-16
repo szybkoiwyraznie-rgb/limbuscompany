@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -31,7 +31,7 @@
 ## Karty
 
 ### Z Lotu Wrony
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Yi Sanga*
 
@@ -78,7 +78,7 @@ Po otrzymaniu obrażeń następna tura zyskuje 3 Spętania; zadaje +20% obraże�
 (wywołuje 1 raz na turę)
 
 ### Płomień Czwartej Zapałki
-Season 1: Orientation
+TETH · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -153,7 +153,7 @@ Przy użyciu Umiejętności Gniewu lub nakładającej Siłę, Licznik [Oparzenie
 Po wygranym Starciu nakłada na cel główny (Rezonans Gniewu x 2) [Oparzenie] (na Umiejętność maks. 8)
 
 ### Kamień Życzeń
-Standard
+TETH · Standard
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -202,7 +202,7 @@ Moneta 1: [Trafienie Awersem] nakłada 3 Spętania następnej tury
 Co turę zyskuje 3 Ochrony przed Uderzeniem i Ochrony przed Lenistwem
 
 ### Rozdzieracz Wymiarów
-Standard
+HE · Standard
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -271,7 +271,7 @@ Na początku tury: jeżeli w poprzedniej turze nie otrzymano obrażeń, +4 do w�
 Przy trafieniu atakiem we wroga o wolniejszej Prędkości +1 do Licznika Rozerwania celu (maks. 3 razy na turę).
 
 ### Ślepy Deszcz
-Season 2: Reminiscence
+WAW · Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -316,7 +316,7 @@ Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 2 Wrażliwości na 
 Na początku tury wszyscy sojusznicy odzyskują 3 SP
 
 ### Minione Dni
-Season 4: Clear All Cathy
+ZAYIN · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -370,7 +370,7 @@ Jeżeli cel ma 6+ Siły [Zatonięcie], +1 do Mocy Starcia
 Jeżeli cel ma 4+ Licznika [Zatonięcie], +1 do Mocy Starcia
 
 ### Złowieszcza Kula
-Season 5: Oblivion
+HE · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -494,7 +494,7 @@ Moneta 2: [Trafienie Krytyczne] nakłada 5 [Krwawienie]
 Koniec Ataku: jeżeli cel zginął, zyskuje +2 Licznika [Oddech] (maks. 2 razy na turę)
 
 ### Wielki Trzytysięczny Świat
-Season 7: Kumo no ito · oti on akA
+WAW · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -622,7 +622,7 @@ Jeżeli cel posiada [Rozbity Świat], Umiejętności Podstawowego Ataku tej jedn
 Za każdego wroga zmarłego od obrażeń [Oparzenie] następnej tury zyskuje 1 Wzrost Obrażeń losowego Typu ataku (maks. 3 na turę; za każdym razem losowo)
 
 ### Uroczysta Żałoba
-Walpurgisnacht - IX
+HE · Walpurgisnacht - IX
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 

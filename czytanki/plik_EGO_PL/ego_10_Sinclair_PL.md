@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -31,7 +31,7 @@
 ## Karty
 
 ### Gałąź Drzewa Poznania
-Standard
+ZAYIN · Standard
 
 *Podstawowy Sprzęt E.G.O Sinclair*
 
@@ -62,7 +62,7 @@ Moneta 1: [Trafienie Rewersem] zyskuje 10 SP. następnej tury zyskuje 1 [Ochrona
 przy trafieniu Monetą inną stroną niż poprzednia Moneta tej samej Umiejętności, traci 5 SP i w tej turze zyskuje 1 [Wzrost Obrażeń] (maks. 3 razy na turę)
 
 ### Nadchodzący Dzień
-Season 1: Orientation
+TETH · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -118,7 +118,7 @@ Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
 po pokonaniu wroga Umiejętnością Ataku lub Kontry, zyskuje 5 zasobów E.G.O odpowiadających Grzechowi tej Umiejętności.
 
 ### Dożywotni Gulasz
-Season 1: Orientation [Hell’s Chicken]
+TETH · Season 1: Orientation [Hell’s Chicken]
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -226,7 +226,7 @@ przy użyciu Podstawowych Umiejętności Ataku nakładających Siłę lub Liczni
 · przy SP -25 lub niższym zadaje +10% obrażeń
 
 ### Latarnia
-Standard
+HE · Standard
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -282,7 +282,7 @@ Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
 po pokonaniu wroga atakującego tę jednostkę jako cel główny, na początku walki leczy HP o (3 + (Rezonans Absolutny Obżarstwa))% Maks. HP
 
 ### 9:2
-Season 3: Bon Voyage
+HE · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -343,7 +343,7 @@ przy trafieniu Orłem Umiejętnością Żądzy, zadaje 4 obrażeń SP sobie i ce
 po pokonaniu wroga Umiejętnością Żądzy, zyskuje 5 zasobów E.G.O Żądzy
 
 ### Głuche Zawodzenie
-Standard
+ZAYIN · Standard
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -413,7 +413,7 @@ na początku tury, gdy na tej jednostce działa Tarcza, zyskuje 1 [Ochrona]
 gdy na tej jednostce działa [Pękająca Bańka], dodatkowo zyskuje 1 [Ochrona]
 
 ### Gwóźdź Klątwy
-Season 5: Oblivion
+TETH · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -490,7 +490,7 @@ Początek walki: jeżeli ta jednostka ma nałożony negatywny efekt, zyskuje 1 [
 - zyskuje 1 [Ochrona] za każde 3 negatywnych efektów na sobie (maks. 2)
 
 ### Łzy Skażonej Krwi
-Season 6: Zàng Huā Yín
+WAW · Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -586,7 +586,7 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawa
 - jeżeli ta jednostka lub sojusznik został pokonany, następnej tury nakłada 1 [Wrażliwość] na wszystkich wrogów (maks. 1 raz na turę)
 
 ### Harmony
-Walpurgisnacht - VIII
+HE · Walpurgisnacht - VIII
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 

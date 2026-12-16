@@ -40,6 +40,8 @@ def _localize() -> dict[str, bytes]:
         "Egos.json": _doc([
             {"id": 20101, "name": "Synthetic base card", "desc": "Synthetic basic gear"},
             {"id": 20102, "name": "Synthetic swapped card", "desc": "Synthetic exclusive gear"},
+            # newer than the StaticData mirror: no ``ego`` row, no skills (E-130 fallback)
+            {"id": 20103, "name": "Synthetic unknown card", "desc": "Synthetic future gear"},
         ]),
         "Egos-a1c9p3.json": _doc([
             {"id": 201011, "name": "Synthetic staged card", "desc": "Synthetic staged gear"},
@@ -84,8 +86,8 @@ def _static_tree(base: Path) -> Path:
     for folder in ("personality", "ego", "skill"):
         (root / folder).mkdir(parents=True, exist_ok=True)
     (root / "ego" / "ego-1.json").write_bytes(_static([
-        {"id": 20101, "awakeningSkillId": 2010111, "awakeningPassiveList": [2010111]},
-        {"id": 20102, "awakeningSkillId": 2010211, "corrosionSkillId": 2010221,
+        {"id": 20101, "egoType": "ZAYIN", "awakeningSkillId": 2010111, "awakeningPassiveList": [2010111]},
+        {"id": 20102, "egoType": "TETH", "awakeningSkillId": 2010211, "corrosionSkillId": 2010221,
          "awakeningPassiveList": [2010211, 2010212],
          "additionalList": [{"level": 1, "additionalList": [
              {"awakeningSkillId": 2010212, "corrosionSkillId": 2010221, "requirementList": []}]}]},
@@ -169,6 +171,15 @@ class BuildEgoTests(unittest.TestCase):
         # the story-only card's line is shown once, under the base card, not twice
         self.assertEqual(text.count("Synthetic staged line"), 1)
         self.assertNotIn("## Kwestie E.G.O", text)
+
+    def test_card_type_sits_on_the_line_under_the_title(self) -> None:
+        # typ karty = klasa zagrożenia z pola ``egoType`` tabeli ``ego`` (E-130),
+        # zapis grą, wersaliki; przydzielenie sezonowe zostaje na tej samej linii
+        text = self._file()
+        self.assertIn("### Synthetic base card\nZAYIN · Standard", text)
+        self.assertIn("### Synthetic swapped card\nTETH · Standard", text)
+        # karta spoza lustra StaticData nie ma ani typu, ani przydziału → „—”
+        self.assertIn("### Synthetic unknown card\n— · —", text)
 
     def test_staged_skill_is_not_attached_to_the_base_card(self) -> None:
         # The staged skill 2010112 exists only under the story-only card 201011: a prefix
