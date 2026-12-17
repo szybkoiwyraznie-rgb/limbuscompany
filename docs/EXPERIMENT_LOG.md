@@ -3438,6 +3438,16 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   (`42 099` B, SHA-256 `6789b543…606c`, zakres `items`): 1 sceny `.md`,
   11 widoków `.md`, 33 pozycje PL wypełnione, 167 pustych, 0 nieindeksowanych
   nowych scen; przekazany na Dysk właściciela (folder kanału).
+- **Czytanki:** przebudowane z nowych danych (`tools/build_czytanki.py` —
+  bramka `--sprawdz-czytanki` w wydaniu wykryła rozjazd), wydanie **v56** —
+  `dist/LCB_Czytanki_PL_2026-12-17_v56.zip` (112 plików MD, `3 120 703` B,
+  SHA-256 `85939c85…be77`): opis pasywy „Gdy wsłucham się w siebie…” wraca do
+  fallbacku EN (źródło zmienione w patchu, przekład nieaktualny — adres
+  `Passives_Enemy-cultivation 9102603` jest w pakiecie przyrostowym do
+  przetłumaczenia), spis META Notatek Dantego 279 → 283 i nowe hasła zestawu 15
+  (Le Kaki, Le Néant, Le Noir, Le Rouge); seria EN/KR bez zmian.
+  Paczka do gry (v52, build `27283367`) bez zmian — nowa dopiero po zwrotce
+  Tłumacza (D-13).
 - **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
-  indeksu). Czytanki (v55) i paczka do gry (v52, build `27283367`) bez zmian —
-  nowa paczka do gry dopiero po zwrotce Tłumacza z pakietu przyrostowego.
+  indeksu); CI: „Kontrole repozytorium” zielone, „Wydanie” buduje się
+  (`--sprawdz-czytanki` po przebudowie).

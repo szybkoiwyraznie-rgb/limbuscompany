@@ -151,6 +151,13 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 - **Dom Towarowy Sisyphe**
 - **Samobójczy Automat**
 
+### Hasła — zestaw 15
+
+- **Le Kaki**
+- **Le Néant**
+- **Le Noir**
+- **Le Rouge**
+
 ## Cechy regionów
 
 ### Zapiski #1 - 984.12.11

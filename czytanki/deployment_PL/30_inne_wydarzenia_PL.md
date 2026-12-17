@@ -1966,13 +1966,14 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 - **Owoce nauki** — Przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
 
 Obrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)
-- **Gdy wsłucham się w siebie…** — Po Przełamaniu aktywuje następujące efekty:
-- w tej turze nie otrzymuje obrażeń HP
-- usuwa wszystkie własne usuwalne negatywne efekty
-- kończy turę
+- **Gdy wsłucham się w siebie…** — At 70% HP, activate the following effects
+- Does not take HP damage for this turn
+- Remove all removable negative effect on self
+- End the turn
 
-Na początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [Pewien Znak] (raz na walkę)
-- każda później użyta Umiejętność ma Niezniszczalne Monety
+Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain [Pewien Znak] (once per Encounter)
+- If this unit has remaining Stagger Thresholds, remove them
+- Every Skill used after this activates becomes Unbreakable Coins
 - **Koniec sparingu** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ## Pula Część `cultivation` — jednostki bez przypisanego etapu
@@ -2202,13 +2203,14 @@ Szybkość w następnej turze jest ustalona na 10
 - **Owoce nauki** — Przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
 
 Obrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)
-- **Gdy wsłucham się w siebie…** — Po Przełamaniu aktywuje następujące efekty:
-- w tej turze nie otrzymuje obrażeń HP
-- usuwa wszystkie własne usuwalne negatywne efekty
-- kończy turę
+- **Gdy wsłucham się w siebie…** — At 70% HP, activate the following effects
+- Does not take HP damage for this turn
+- Remove all removable negative effect on self
+- End the turn
 
-Na początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [Pewien Znak] (raz na walkę)
-- każda później użyta Umiejętność ma Niezniszczalne Monety
+Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain [Pewien Znak] (once per Encounter)
+- If this unit has remaining Stagger Thresholds, remove them
+- Every Skill used after this activates becomes Unbreakable Coins
 
 ## Część: Część `event1`
 

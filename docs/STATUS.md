@@ -27,8 +27,15 @@ Stan na **2026-12-17** (E-132).
   `rebuild_store --check` bajt w bajt; indeks fabuły przebudowany. Pakiet
   przyrostowy dla Tłumacza `pakiet_przyrostowy_27283367_do_27436545.zip`
   (`42 099` B, SHA-256 `6789b543…606c`) na Dysku w folderze kanału. Testy
-  141/141; Czytanki v55 i paczka do gry v52 bez zmian — nowa paczka do gry
-  dopiero po zwrotce Tłumacza (D-13).
+  141/141; Czytanki przebudowane i wydane jako **v56** (3 pliki: opis pasywy
+  „Gdy wsłucham się w siebie…” bez nieaktualnego przekładu — fallback EN,
+  spis META Notatek Dantego 283, nowe hasła zestawu 15); paczka do gry v52
+  bez zmian — nowa dopiero po zwrotce Tłumacza (D-13).
+- **Czytanki PL v56:** `LCB_Czytanki_PL_2026-12-17_v56.zip` (na Dysku, obok
+  v55; `3 120 703` B, SHA-256 `85939c85…be77`) — 112 plików MD w 6 seriach;
+  wobec v55: aktualizacja danych gry `27436545` — opis pasywy „Gdy wsłucham
+  się w siebie…” bez nieaktualnego przekładu (fallback EN), nowe hasła Notatek
+  Dantego (zestaw 15) — E-132.
 - **Plik E.G.O (E-126):** 12 plików `czytanki/plik_EGO_PL` — karty z sekcjami
   `Przebudzenie` / `Erozja` / `Wariant inscenizacyjny` / `Wymiana umiejętności`
   i **pasywkami** z `awakeningPassiveList` (129 sekcji; wcześniej brak —
