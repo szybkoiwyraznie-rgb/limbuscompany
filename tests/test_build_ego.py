@@ -79,6 +79,15 @@ def _localize() -> dict[str, bytes]:
         ]),
         "EGOVoiceDig/Voice_EGO_Common_998.json": _doc([
             {"id": "battle_awaken_201011_1", "desc": "", "dlg": "Synthetic staged line"},
+            # wiersz wspólny bez id karty — nie ma przypisania, więc nie ma go w Czytankach (D-20)
+            {"id": "9SV-EGO-01", "desc": "", "dlg": "Synthetic unassigned common line"},
+        ]),
+        "EGOVoiceDig/Voice_EGO_Enemy_999.json": _doc([
+            # id karty w tabeli wrogów: kwestia należy do Grzesznika z id karty (20101 → 1)
+            {"id": "battle_awaken_20101_1", "desc": "Synthetic activation", "dlg": "Synthetic enemy card line"},
+            # wiersze wrogów bez id karty — pomijane, nie ma osobnej sekcji (D-20, E-135)
+            {"id": "battle_ak_8105_1-02", "desc": "", "dlg": "Synthetic unassigned enemy line"},
+            {"id": "battle_special_1", "desc": "", "dlg": "Synthetic unassigned special line"},
         ]),
     }
     return {f"Localize/en/EN_{name}": data for name, data in files.items()}
@@ -185,6 +194,17 @@ class BuildEgoTests(unittest.TestCase):
         self.assertIn("### Synthetic swapped card\nTETH · Synthetic Teddy · Standard", text)
         # karta spoza lustra StaticData nie ma ani typu, ani przydziału → „—”
         self.assertIn("### Synthetic unknown card\n— · —", text)
+
+    def test_unassigned_voice_lines_are_left_out(self) -> None:
+        """Kwestia bez przypisania do karty nie trafia do Czytanek wcale (D-20, E-135)."""
+        text = self._file()
+        self.assertNotIn("Synthetic unassigned common line", text)
+        self.assertNotIn("Synthetic unassigned enemy line", text)
+        self.assertNotIn("Synthetic unassigned special line", text)
+        self.assertNotIn("bez przypisania", text)
+        # wiersz tabeli wrogów z id karty trafia pod kartę swojego Grzesznika
+        self.assertIn("- **Aktywacja E.G.O:** Synthetic enemy card line", text)
+        self.assertEqual(text.count("Synthetic enemy card line"), 1)
 
     def test_staged_skill_is_not_attached_to_the_base_card(self) -> None:
         # The staged skill 2010112 exists only under the story-only card 201011: a prefix

@@ -3208,6 +3208,11 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   Tłumacza; wersji gry i pakietu nie zmieniono (wersja pozostaje
   `27283367`), więc patch v52 dalej pasuje do builda.
 
+- **Sprostowanie (E-135):** „0 znaków hangul w PL” dotyczy treści przekładu.
+  W magazynie jest 5 wpisów z hangul w tokenach: 2 komentarze techniczne
+  `//효과연출1` / `//효과연출2` (`3D309I2`) i 3 znaczniki ruby
+  `<ruby=천퇴성>` / `<ruby=천구성>` (`S830B`, `S833A`) — do zachowania w tekście.
+
 ## E-126 · 2026-12-12 · Plik E.G.O: pasywki kart, wersja inscenizacyjna i wymiana umiejętności (pytanie właściciela o dane E.G.O)
 
 - **Pytanie właściciela:** czy dane kart E.G.O niosą fabułę / dialogi / opisy
@@ -3263,6 +3268,11 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Ograniczenie:** wersji gry (`27283367`) i patcha (v52) nie zmieniono —
   zmiana dotyczy wyłącznie Czytanek.
 
+- **Sprostowanie (E-135):** liczba „129” to sekcje **w danych** (123 karty
+  `Egos` + `Egos-a1c9p3`). W plikach Czytanek powstaje **124 nagłówki
+  `#### Pasywka:` dla 118 kart katalogu** (110 po jednej, 7 po dwie, 1 bez
+  pasywki) — 5 kart scenicznych dzieli pasywki z kartami bazowymi.
+
 ## E-127 · 2026-12-12 · Plik E.G.O: kwestie bojowe pod kartą, z przypisaniem do Grzesznika (korekta właściciela po E-126)
 
 - **Pytanie właściciela:** kwestie E.G.O mają stać **przy karcie** („że dany
@@ -3297,6 +3307,13 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki PL **v51** (przebudowana seria `plik_EGO_PL`).
 - **Ograniczenie:** wersji gry ani patcha nie zmieniono — zmiana dotyczy
   wyłącznie Czytanek.
+
+- **Sprostowanie (E-135):** zdanie „nic nie jest gubione” było nieprawdziwe —
+  sekcja `## Kwestie E.G.O bez przypisania do karty` nie powstawała nigdy
+  (`voice_extra` kluczowane 998/999, a blok wołany tylko dla Grzeszników 1–12),
+  więc z 389 wierszy `EGOVoiceDig` poza Czytankami zostawało 56. Właściciel
+  zdecydował (D-20): kwestie bez przypisania do karty **mają nie pojawiać się
+  w Czytankach wcale** — martwy kod usunięty w E-135, opis poprawiony.
 
 ## E-128 · 2026-12-12 · Nazwa wydarzenia w przydziale ID/E.G.O po Tłumaczu (pytanie właściciela o „[S.E.A]”) — Czytanki v52
 
@@ -3452,6 +3469,12 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   indeksu); CI: „Kontrole repozytorium” zielone, „Wydanie” buduje się
   (`--sprawdz-czytanki` po przebudowie).
 
+- **Dopisek (E-135):** „130 907” to stan po imporcie nowego buildu, a E-133
+  podaje „130 917” jako stan magazynu przed zwrotką `LC_PL10` — różnicę `10`
+  stanowią przekłady odtworzone z wcześniejszej zwrotki (te same, które ten
+  wpis opisuje jako „10 nieaktualnych podmienionych na wcześniejszy przekład
+  zgodny ze źródłem gry”). Obie liczby są poprawne, dotyczą różnych momentów.
+
 ## E-133 · 2026-12-17 · Zwrotka Tłumacza LC_PL10 — Magazyn, patch v53 i Czytanki v57
 
 - **Rodzaj dowodu:** **fakt na rzeczywistej zwrotce Tłumacza** + testy
@@ -3500,3 +3523,104 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   pliki ID/E.G.O, deploymenty, spis META; na Dysku w folderze kanału.
 - **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
   indeksu), `rebuild_store.py --check` bajt w bajt.
+
+## E-134 · 2026-12-17 · Audyt po scaleniu PR #5 (E-125…E-133) — odtworzenie wydania i ustalenia
+
+- **Rodzaj dowodu:** audyt na czystym klonie gałęzi z `main` = `d5a7506`
+  (squash PR #5: baza `c364e53f`, głowa `a9a2ceb8`, 15 commitów, 668 plików,
+  `+416 346 / −33 197`). Bez plików z Dysku i bez zmian w danych.
+- **Odtworzenie (fakt, liczby z tego przebiegu):** `check_repository.py` OK
+  (11 125 wpisów indeksu), `run_tests.py` **141/141**, `rebuild_store.py
+  --check` **bajt w bajt** (43 zwrotki; `LC_PL10` 57 plików / 43 204 adresy /
+  28 ostrzeżeń, `K25` 12 plików / 26 adresów). `build_lang.py` →
+  `7 625 632` B, SHA-256 `0652f5be…94fc`, 2 443 pliki JSON,
+  **`176 224 / 195 421` = `90,18%`** (Tłumacz 100 608 / AI 75 616),
+  0 znaczników — **identyczne z patchem v53 i z assetem wydania**
+  `pl-build-17-d5a75060`. `build_czytanki.py --jezyki pl` → **0 różnic**
+  wobec Gita; ZIP `3 051 672` B, SHA-256 `6f8f05d9…f077` — **identyczny
+  z Czytankami v57**. Magazyn: 2 241 plików, 78 878 Tłumacz + 73 137 AI =
+  152 015, 0 pustych `PL:`, zgodny z `MANIFEST.json` (`steam_buildid`
+  27436545). Wniosek: to, co publikuje `release.yml`, odtwarza się z
+  repozytorium co do bajtu.
+- **Ustalenia (nic nie zmieniono — czekają na polecenie właściciela):**
+  1. **`tools/build_ego.py`: sekcja „Kwestie E.G.O bez przypisania do karty”
+     nie powstaje.** `voice_extra` jest kluczowane numerami tabel (998/999),
+     a `extra_voice_section()` woła się tylko dla Grzeszników 1–12, więc
+     w 12 plikach `czytanki/plik_EGO_PL` jest **0** takich nagłówków, choć
+     opisuje ją [CZYTANKI.md](CZYTANKI.md) i E-127 („nic nie jest gubione”).
+     Z 389 wierszy KR `EGOVoiceDig` nie trafia do Czytanek **56**: 53 bez id
+     karty (`Common_998` 4, `Enemy_999` 47, `Voice_EGO_Ishmael_8`
+     `battle_special_1/2`) + 3 z kartą spoza Gry (`battle_entry_10001_*`);
+     pozostałe 333 wiersze to 321 linii po scaleniu 12 powtórzeń
+     („…_1” / „…_1-1”). Dotyczy wyłącznie Czytanek — paczka `Lang/` bez zmian.
+  2. **`tools/build_profiles.py: title_case()` psuje token z wiodącym
+     cudzysłowem/nawiasem.** `tail = token[len(head):]` liczy końcówkę
+     z długości słowa po `lstrip`, więc `„Nocne` → `Nocnee`, `(Special` →
+     `Speciall`, `"Hell's` → `Hell'ss` (znak ginie, ostatnia litera się
+     dubluje). W obecnych danych **żaden** tytuł rozdziału (`kr` i `en`) nie
+     zaczyna się takim znakiem, więc objaw jest utajony; test
+     `test_title_case_of_event_names` pokrywa tylko zwykłe tytuły.
+  3. **Dokumentacja nieaktualna wobec E-132/E-133:** `README.md` („Stan”:
+     v52, `78,51%`, Czytanki v49 — a jest v53, `90,18%`, v57);
+     `STATUS.md` „Magazyn przekładów” (`1 975` plików / `56 753` Tłumacza /
+     `74 180` AI / `808`+`232` mówców, lista zwrotek bez `LC_PL10`) —
+     sprzeczny z nagłówkiem tego samego pliku i z `MANIFEST.json`
+     (2 241 / 78 878 / 73 137 / 1 272+111); `STATUS.md` o wydaniach
+     („Pierwsze wydanie powstanie po scaleniu PR #4”) — wydania
+     `pl-build-2-c364e53f` i `pl-build-17-d5a75060` (Latest) już są.
+  4. **Drobne, do dopisania przy okazji:** `STATUS.md` „129 sekcji” pasywek
+     to liczba z danych (123 karty `Egos` + `Egos-a1c9p3`), a w plikach PL
+     wychodzi 124 nagłówki `#### Pasywka:` dla 118 kart katalogu (5 kart
+     scenicznych zwiniętych pod karty bazowe) — dwie liczby z różnych
+     poziomów; E-125 „0 hangul” — w magazynie jest 5 wpisów z hangul
+     w tokenach (2 `//효과연출…` z komentarzy KR, 3 `<ruby=천퇴성>` /
+     `<ruby=천구성>`), czyli 0 w samej treści przekładu; E-132 „130 907”
+     i E-133 „130 917” to dwa różne momenty (po imporcie vs przed zwrotką
+     `LC_PL10`, po odtworzeniu 10 przekładów) — brak zdania, które je wiąże.
+- **Ograniczenia:** brak testu w grze (patch v53 czeka na właściciela),
+  brak danych spoza `index/`; audyt nie sięgał na Dysk.
+
+## E-135 · 2026-12-17 · Poprawki po audycie E-134 (decyzje właściciela: D-20, tytuły, README, STATUS)
+
+- **Polecenie właściciela:** sekcja „Kwestie E.G.O bez przypisania do karty”
+  niepotrzebna — każda kwestia ma być przypisana do karty, a nieprzypisanej nie
+  ma być w Czytankach wcale; naprawić `title_case()`, poprawić README
+  i dokumentację, domknąć drobiazgi z audytu.
+- **Kod — `tools/build_ego.py` (D-20):** usunięte `self.voice_extra`
+  i `extra_voice_section()` wraz z wywołaniem; wiersz `EGOVoiceDig` bez id
+  karty jest pomijany (53 wiersze: `Common_998` 4, `Enemy_999` 47, w tym
+  `battle_special_1/2` Ishmaela), a wiersz z tabeli 998/999 liczy się tylko
+  wtedy, gdy id niesie kartę Grzesznika (1–12; `201011` → `20101`) — inaczej
+  też jest pomijany (3 wiersze `battle_entry_10001_*`). Kwestie przypisane
+  zostają bez zmian: 321 linii w 118 kartach, scalanie wariantów („…_1” /
+  „…_1-1”) bez zmian.
+- **Kod — `tools/build_profiles.title_case()` (E-129):** token dzielony na
+  interpunkcję wiodącą, słowo i interpunkcję końcową (`split_token()`,
+  `^(\W*)(.*?)(\W*)$`). Wcześniej `tail = token[len(head):]` liczyło końcówkę
+  z długości słowa po `lstrip`, więc `„Nocne` → `Nocnee`, `(Special` →
+  `Speciall`, `"Hell's` → `Hell'ss` (znak ginął, ostatnia litera się
+  dublowała). Teraz `„Nocne Zamiatanie”`, `(Special Attendance) Event`,
+  `"Hell's Chicken"`, `…Zatem, świat` zostają nietknięte poza wielkością
+  pierwszej litery; funkcja jest idempotentna i obsługuje też spójniki
+  z interpunkcją (`„a tale of two cities”` → `„A Tale of Two Cities”`).
+- **Testy:** `tests/test_build_ego.py` — `test_unassigned_voice_lines_are_left_out`
+  (wiersze bez id karty nie występują w pliku; wiersz 999 z id karty trafia pod
+  kartę Grzesznika; brak sekcji zbiorczej); `tests/test_story_tools.py` —
+  `test_title_case_of_event_names` rozszerzony o 5 przypadków z interpunkcją.
+  `run_tests.py` **142/142**, `check_repository.py` OK.
+- **Wynik w danych:** `build_czytanki.py --jezyki pl` — **0 różnic** wobec
+  Gita (usunięcie martwej sekcji i poprawka `title_case` nie zmieniają żadnego
+  pliku: sekcja nie powstawała, a żaden obecny tytuł rozdziału nie zaczyna się
+  interpunkcją); `build_lang.py` — `7 625 632` B, SHA-256 `0652f5be…94fc`,
+  `176 224 / 195 421` = `90,18%` — paczka bez zmian. Nowe wydanie Czytanek
+  nie jest potrzebne (v57 bez zmian), ale przy scaleniu powstanie wydanie
+  z identycznymi plikami.
+- **Dokumentacja:** `README.md` (stan: v53, `90,18%`, Czytanki v57, zwrotki
+  `LC_PL1`–`LC_PL10`); `docs/STATUS.md` (wydania zamiast „pierwsze powstanie
+  po PR #4”, magazyn `2 241` / `78 878` / `73 137` / `1 272`+`111`, lista
+  zwrotek z `LC_PL10`, „0 hangul w treści przekładu”, `129` vs `124` sekcji
+  pasywek, `142/142` testów); `docs/CZYTANKI.md` (brak sekcji zbiorczej,
+  56 wierszy bez przypisania pomijanych, `129` vs `124` pasywek);
+  `docs/DECYZJE.md` — **D-20**. Sprostowania w E-125, E-126, E-127 i E-132.
+- **Ograniczenia:** bez zmian w `index/`, magazynie, patchu i Czytankach;
+  testu w grze dla v53 nadal nie ma (czeka na właściciela).

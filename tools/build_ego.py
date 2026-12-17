@@ -22,7 +22,8 @@ Identity profile files (``tools/build_profiles.py``):
   card that trades its Awakening for another one (``additionalList``), the
   passives bound to the card (``awakeningPassiveList``, with their awakening
   requirement and the ``flavor`` line when the game ships one), and the card's
-  voice lines.
+  voice lines. A voice line that carries no card id has no assignment and is
+  left out of the Czytanki entirely (owner's decision, D-20).
 
 Output: ``czytanki/plik_EGO_<LANG>/`` (Markdown, versioned in Git like the
 source texts in ``index/``).
@@ -109,7 +110,6 @@ class Library:
         # the card is the variant of the line, not the card (an earlier parse took it for
         # the card id and lost every line but the „…_1” ones).
         self.voices: dict[int, list[tuple[int, str, dict]]] = {}
-        self.voice_extra: dict[int, list[dict]] = {}
         for logical in texts.names():
             match = re.match(r"(?:[A-Z]{2}_)?EGOVoiceDig/Voice_EGO_(\w+)_(\d+)\.json$", logical)
             if not match:
@@ -118,8 +118,10 @@ class Library:
             for row in texts.table(logical):
                 parsed = VOICE_ID.match(str(row.get("id", "")))
                 if not parsed:
-                    if character > 12:  # 999: enemy/anomaly lines without a card id
-                        self.voice_extra.setdefault(character, []).append(row)
+                    # Bez id karty nie ma przypisania (m.in. linie wrogów i anomalii z tabel
+                    # 999/998 oraz dwa wiersze ``battle_special_*``) — właściciel: każda
+                    # kwestia musi być przypisana do karty, inaczej nie ma jej w Czytankach
+                    # w ogóle (D-20, E-135).
                     continue
                 kind, card = parsed[1], int(parsed[2])
                 if character > 12:
@@ -348,18 +350,6 @@ class Library:
             out.append(f"- **{label}:** {dlg}")
         out.append("")
 
-    def extra_voice_section(self, character: int, out: list[str]) -> None:
-        """Lines of the enemy/anomaly table (999) that carry no card id — kept, not dropped."""
-        lines = self.voice_extra.get(character, [])
-        if not lines:
-            return
-        out += ["## Kwestie E.G.O bez przypisania do karty", ""]
-        for line in sorted(lines, key=lambda row: str(row.get("id", ""))):
-            dlg = to_markdown(line.get("dlg")).replace("\n", " ")
-            if dlg:
-                out.append(f"- **{one_line(to_markdown(line.get('desc'))) or '—'}:** {dlg}")
-        out.append("")
-
     def sinner_file(self, character: int, lang: str) -> tuple[str, str]:
         self.character = character
         name = one_line(to_markdown(self.characters.get(str(character), {}).get("name"))) or f"Grzesznik {character}"
@@ -399,7 +389,6 @@ class Library:
             out += ["", "## Karty", ""]
             for card_id in ids:
                 self.card(card_id, out)
-        self.extra_voice_section(character, out)
         text = "\n".join(out).rstrip() + "\n"
         # Gra dopisuje adnotacje po tokenach („[Motyl](Żyjącego)”); łamiemy
         # sąsiedztwo „](”, by markdown nie czytał tego jako linku.

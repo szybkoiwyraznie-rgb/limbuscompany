@@ -1,14 +1,16 @@
 # Status
 
-Stan na **2026-12-17** (E-132, E-133).
+Stan na **2026-12-17** (E-133, E-135).
 
 ## Gdzie jesteśmy
 
 - **Wydania w GitHub Releases (D-17, E-124):** `.github/workflows/release.yml`
   publikuje paczkę, Czytanki PL, `PL_COVERAGE.json` i `SHA256SUMS.txt` po
   każdym scaleniu do `main` i na żądanie (Actions → *Wydanie* → *Run
-  workflow*); PR do `main` tylko buduje. Pierwsze wydanie powstanie po
-  scaleniu PR #4.
+  workflow*); PR do `main` tylko buduje. Wydania **`pl-build-2-c364e53f`**
+  (pierwsze, E-124/E-125) i **`pl-build-17-d5a75060`** (Latest, E-133) są
+  opublikowane; audyt E-134 odtworzył z repozytorium ich paczkę
+  (`7 625 632` B) i Czytanki (`3 051 672` B) **bajt w bajt**.
 
 - **Paczka do gry — patch v53:** `LCB_PL_Polski_27436545_v53.zip` (na Dysku
   w folderze kanału; `7 625 632` B, SHA-256 `0652f5be…94fc`, build Steam
@@ -61,7 +63,8 @@ Stan na **2026-12-17** (E-132, E-133).
   spis META — E-133.
 - **Plik E.G.O (E-126):** 12 plików `czytanki/plik_EGO_PL` — karty z sekcjami
   `Przebudzenie` / `Erozja` / `Wariant inscenizacyjny` / `Wymiana umiejętności`
-  i **pasywkami** z `awakeningPassiveList` (129 sekcji; wcześniej brak —
+  i **pasywkami** z `awakeningPassiveList` (129 sekcji w danych dla 123 kart;
+  w Czytankach 124 nagłówki dla 118 kart katalogu; wcześniej brak —
   `build_ego.py` szukał pasywki pod id karty zamiast pod id pasywki), z
   wymaganiami, `flavor` (2 w danych) i `summary` jako *Skrót*. Karty „연출 전용”
   nie są osobnymi wpisami katalogu: ich skill `…12` stoi pod kartą bazową jako
@@ -71,9 +74,10 @@ Stan na **2026-12-17** (E-132, E-133).
   (**Aktywacja E.G.O** / **Erozja E.G.O** / **Wyzwolenie E.G.O** / **E.G.O
   w szale**), a nie zbiorcza sekcja na końcu pliku. 118 kart z kwestiami,
   321 linii w 12 plikach; wiersze `Voice_EGO_Common_998` przypisane po id
-  karty do Grzesznika-właściciela, wiersze wrogów bez id karty w osobnej
-  sekcji „Kwestie E.G.O bez przypisania do karty”. Testy `tests/test_build_ego.py`
-  (+1); Czytanki przebudowane i wydane jako **v51** (ZIP na Dysku).
+  karty do Grzesznika-właściciela, a wiersze bez id karty są pomijane —
+  każda kwestia musi być przypisana do karty, inaczej nie ma jej w Czytankach
+  wcale (D-20, E-135). Testy `tests/test_build_ego.py` (+1); Czytanki
+  przebudowane i wydane jako **v51** (ZIP na Dysku).
 - **Nazwy wydarzeń po Tłumaczu (E-128, D-18):** w przydziale pod tytułem
   Identity i E.G.O nawias wydarzenia bierze tytuł rozdziału z języka czytanki
   zamiast nazwy z angielskiego ogłoszenia (`Season 2: Reminiscence [M.O.R.Z.E.]`,
@@ -118,20 +122,21 @@ Stan na **2026-12-17** (E-132, E-133).
   Pod tytułem każdego profilu Identity i karty E.G.O — przydział w grze
   (`Standard` / `Season N: nazwa [wydarzenie]` / `Walpurgisnacht - N`; D-16,
   E-121, E-122).
-- **Magazyn przekładów (`tlumaczenie/`):** `1 975` plików, **`56 753` wpisy
-  Tłumacza** (zwrotki `LC_PL1`–`LC_PL9`: fabuła od Prologu do Canto VII a
-  — w tym Intervalla I–IV i opowiadania, 140 ze 186 historii Tożsamości, akta
+- **Magazyn przekładów (`tlumaczenie/`):** `2 241` plików, **`78 878` wpisów
+  Tłumacza** (zwrotki `LC_PL1`–`LC_PL10`: fabuła od Prologu do Canto IX a,
+  w tym Intervalla I–VI i opowiadania, historie Tożsamości, akta
   Grzeszników, widoki rozdziałów/interfejsu, kwestie i karty Tożsamości,
   umiejętności i pasywki Tożsamości, E.G.O, wrogów i Anomalii, przewodnik
   Anomalii, mówcy, wydarzenia interaktywne i wydarzenia Anomalii,
-  komentatorzy bitwy, dymki wrogów) i **`74 180` wpisów AI**
-  (`"origin": "ai"`), `808` mówców/tytułów/miejsc Tłumacza (+ `232` AI).
+  komentatorzy bitwy, dymki wrogów) i **`73 137` wpisów AI**
+  (`"origin": "ai"`), `1 272` mówców/tytułów/miejsc Tłumacza (+ `111` AI).
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`7`, `LC_PL7.1`, `LC_PL8`, `LC_PL9`,
-  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`, `K25`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `LC_PL10`, `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`, `K25`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Audyt po pierwszym wydaniu (E-125):** wydanie `pl-build-2-c364e53f`
   odtworzone lokalnie bajt w bajt (oba ZIP-y), `rebuild_store.py --write`
-  bez różnic, 0 adresów spoza `index/`, 0 pustych `PL:`, 0 hangul, 0
-  nieaktualnych `kr_sha256`. Poprawiona reszta terminów, której nie objęły
+  bez różnic, 0 adresów spoza `index/`, 0 pustych `PL:`, 0 hangul w treści
+  przekładu (5 wpisów z hangul wyłącznie w tokenach: 2 komentarze
+  `//효과연출…`, 3 `<ruby=…>`), 0 nieaktualnych `kr_sha256`. Poprawiona reszta terminów, której nie objęły
   reguły `K05`/`K06`/`K16`–`K18` — zwrotka **`K25`** (26 adresów AI:
   흐트러짐 → Przełamanie w nagłówkach i formach czasownikowych, 우울 →
   Przygnębienie, 인격 → Tożsamość, 수감자 → Grzesznik, 브랜드 매니저 →
@@ -337,7 +342,7 @@ Stan na **2026-12-17** (E-132, E-133).
   `pakiet_przyrostowy_26917622_do_27030324.zip` (E-111) i
   `pakiet_przyrostowy_27030324_do_27283367.zip` (E-120) i
   `pakiet_przyrostowy_27283367_do_27436545.zip` (E-132).
-- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 141/141 testów,
+- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 142/142 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem), wydania `release.yml` (D-17). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 

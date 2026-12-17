@@ -355,6 +355,17 @@ i wersaliki zostają (`Okresowe Badania LCB`, `M.O.R.Z.E.`, `Morderstwo w Warp
 Expressie`). Reguła w `build_profiles.title_case()`, wspólna dla PL i EN;
 wpis w [CZYTANKI.md](CZYTANKI.md) (E-129).
 
+### D-20 · 2026-12-17 · Kwestie E.G.O tylko przypisane do karty — bez sekcji zbiorczej
+
+Właściciel po audycie E-134: sekcja „Kwestie E.G.O bez przypisania do karty” nie
+jest potrzebna — **każda kwestia ma być przypisana do karty, a jeżeli nie jest,
+nie ma jej w Czytankach w ogóle**. Wykonanie (E-135): `tools/build_ego.py` nie
+prowadzi już `voice_extra` i nie ma `extra_voice_section()`; wiersze
+`EGOVoiceDig` bez id karty (w tym tabele `Voice_EGO_Enemy_999`,
+`Voice_EGO_Common_998` i `battle_special_*`) są pomijane, a kwestia z tabeli
+wspólnej/wrogów trafia pod kartę tylko wtedy, gdy jej id niesie kartę Grzesznika
+(`201011` → karta `20101`). Opis w [CZYTANKI.md](CZYTANKI.md).
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa
