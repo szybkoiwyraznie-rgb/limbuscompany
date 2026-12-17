@@ -1,0 +1,729 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "W wiosce chyba zrobiło się jakieś zamieszanie.",
+      "kr_sha256": "28a21946127b96091ca681373c5f62d0c6479c20a734b87302a2fedcab625450",
+      "en_sha256": "68b9f75c7f01da9e7a6472e77a70381f280cca06f3c01aceebc2c7703b3babf9"
+    },
+    "dataList[id=100].content": {
+      "pl": "Oni… przeżyli na tym wybrzeżu całe lata bez ochrony Inkwizycji. To nie ma sensu.",
+      "kr_sha256": "f39377771a57327995b131a3b8747311d96e414e91b691527d1875740f684997",
+      "en_sha256": "14947c507eaec5c96ec8169d752e6be0cf2ce9377bc112570117c1ef5537b352"
+    },
+    "dataList[id=101].content": {
+      "pl": "Słucham, słucham… i co, ty serio tak gadasz?",
+      "kr_sha256": "b764be9c041a3884e0bf3edbf3a53a6d98e834114224a672a778d2b4c4e3ee78",
+      "en_sha256": "74b14639d3794cb859753f2609318c6b6f116764f597bb33e24bf64f546821e7"
+    },
+    "dataList[id=102].content": {
+      "pl": "Jak żeście wiedzieli, to trzeba było ich dawno znaleźć i chronić.",
+      "kr_sha256": "69e1000691cec4a212dc41570eb7ba2beb193ad878af538a2a5c710cc6404d1b",
+      "en_sha256": "6429e2d068f176547f2bfd2ffc0c2f99b7071dfd3ddeb8dc7df0b0bae8ca43f7"
+    },
+    "dataList[id=103].content": {
+      "pl": "A teraz się zjawiasz i co? Że to bez sensu, że żyją? Że trzeba wszystkich zgarnąć?",
+      "kr_sha256": "34540bcd52b3cca52694ce90232955b9979db8551906da13301972328cdf4ac2",
+      "en_sha256": "5550532d558e9c8847f43e3349eeecd8d841cc8c8cc64968c61375103da99a6f"
+    },
+    "dataList[id=104].content": {
+      "pl": "Że powinni byli wszyscy zdechnąć. O to chodzi?",
+      "kr_sha256": "597bfca77e0caa4104950101222ceda67b774f6f532dcea0491a0d82c61aac50",
+      "en_sha256": "5aba8b10239c946a0e244afb82f5ac64b351ee1d31cb32af7fe3b6a217c5a443"
+    },
+    "dataList[id=105].content": {
+      "pl": "…Tak. Jakkolwiek liczyć, ludzie nie powinni przeżyć w takim miejscu.",
+      "kr_sha256": "b755e1ff4c1ea981506827eb10fb0580475158fd3499420756ffe920ba8a1539",
+      "en_sha256": "d1cfd04f91061553c123b723cabb8239dee68d719da34cbc89a9324e62ddd398"
+    },
+    "dataList[id=106].content": {
+      "pl": "Na te słowa Heathcliffowi chyba skończyła się cierpliwość, bo uniósł pałkę i chciał ruszyć naprzód, ale…",
+      "kr_sha256": "5eac9fb437669a266b82b00fcdf3c947c061f2635da598dcf41856abf0e556c9",
+      "en_sha256": "ad63411f2c3c9a637a8263c28a4751f827abe31f550718c2c8edfc5f28696603"
+    },
+    "dataList[id=107].content": {
+      "pl": "Ha… Dość tego.",
+      "kr_sha256": "69759beaa5303c745788c49c9a12bd1506a71051c8f7c5e3170c3520a80dd2ff",
+      "en_sha256": "79ffe17644d64be349b02a17c24ce5f43b3bb80220c285c2bea24c5bd274be8c"
+    },
+    "dataList[id=108].content": {
+      "pl": "Jak od tej chwili tkniesz choćby włos na głowie tych ludzi…",
+      "kr_sha256": "cb39d29edfa6e81d7d8fbd05703bd4fb03ba6bf3faea6814b11eddab87001795",
+      "en_sha256": "7b1d4b4043749a4e999587f047ba9cd27d82624f5ac565cbefa8411a187197e1"
+    },
+    "dataList[id=109].content": {
+      "pl": "Proszę się uspokoić, panie Heathcliffie.",
+      "kr_sha256": "f2e478e63af7940caef4e5c6a95d8d5c1c9b67665fe72faa099156c48b027528",
+      "en_sha256": "01bbaa9b4c8630411f34c407621424acafefce4e6cf6ffb57ffb06d6a9512fee"
+    },
+    "dataList[id=10].content": {
+      "pl": "…A więc Inkwizycja w końcu odnalazła naszą wioskę.",
+      "kr_sha256": "df054f01cc1109fab7ac412b9ee4c3ee411bdde3729fe29bef3fca1c93444d5a",
+      "en_sha256": "18cff761d5f0757bc0f7872c9bab3315ccd61bd2fbd9195ccfc22b033e82a978"
+    },
+    "dataList[id=110].content": {
+      "pl": "Zatrzymał go Hong Lu.",
+      "kr_sha256": "b237c930cf9fac89e31604fadb79885a29e3f4c46a371d4bce74177ed983165d",
+      "en_sha256": "274e4bdac4dbd6b5bc591a337e9a0a8caac12e86cce183a76b5e274d92913662"
+    },
+    "dataList[id=111].content": {
+      "pl": "Cholera! Puszczaj! Dość już się powstrzymywałem!",
+      "kr_sha256": "f0683c34effcdae7195d0585afaac6dfd60bc9e41ab9ebe9fdb2a6cb5024cd43",
+      "en_sha256": "9a1670cc490cdf27374c6ef1653014d4b5defb442575db5f902a7c857ae4bde9"
+    },
+    "dataList[id=112].content": {
+      "pl": "Jeśli dalej będzie pan jej grozić… skończy się to źle. Nie sądzę… żeby pan o tym nie wiedział.",
+      "kr_sha256": "97a88af0846efa6d29bb0bd039a9f8a73c66bd4820a947b87d9ac9ecba38096a",
+      "en_sha256": "b7d8041abb417cc7f66179ae3cc882148cad8af5af2bca608a8785de9dcfa1fd"
+    },
+    "dataList[id=113].content": {
+      "pl": "…To co? Co niby zrobisz? Z nią się nie da gadać, rozumiesz?",
+      "kr_sha256": "4d09846e0f3930ac958a27629398de8e48f21258beef7a6a4efdf59b5646a2f9",
+      "en_sha256": "eb69090e93c98bc2ff312a18e24a98f0b894f91dab32391d92961a6072fd7dbe"
+    },
+    "dataList[id=114].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=115].content": {
+      "pl": "…Pani sędzio, co to znaczy, że ludzie nie powinni przeżyć w takim miejscu?",
+      "kr_sha256": "5c25af91c6d9b7612599c0f8af77d3afa290ff3893a04470c328abdd63d8f08a",
+      "en_sha256": "c532c5075768dd596c223d002b12578cbd48b017c84ccc219e113d6b3995eeff"
+    },
+    "dataList[id=116].content": {
+      "pl": "Dokładnie to, co mówię.",
+      "kr_sha256": "36c28d3dedb934832ebe907a83137289ae5d1d599f336f51ef955b1a70fe9d0d",
+      "en_sha256": "6040729cc0dbf2ac8b923d26d2fa0bd8598619cd89da2d1c2d6225a29d7205c2"
+    },
+    "dataList[id=117].content": {
+      "pl": "Nawet gdyby przeżyli, normalnie przymieraliby nieustannie głodem… i miotali się w obliczu nieuchronnej katastrofy.",
+      "kr_sha256": "1eeaf71753ec45d4e60b5caea8f8b4e0e3e2a85caa9d9de689c849031de5d3fb",
+      "en_sha256": "f2517b6e82dd24ee0922a283f9d877e8a3722b19afad38530e32f99316f8119e"
+    },
+    "dataList[id=118].content": {
+      "pl": "A oni… są za zdrowi.",
+      "kr_sha256": "6339d1cbb0480c30e5d13a50da94bff53f0d058273de091e78dc4e657ea1935c",
+      "en_sha256": "daf0e4693feeb84a84d00c917d3e6aad62a4e6fb99df2c1ab9b963358ed23d62"
+    },
+    "dataList[id=119].content": {
+      "pl": "To trzeba ich chwalić, a nie! Na pewno sami ledwo dali radę!",
+      "kr_sha256": "d2207cff85088c269c429c10bb0e396682663f4d805a9dcf7d30311e77652730",
+      "en_sha256": "25dd4516e305d4a307a63ee33b5edf982ab3069a639b975c179cd20f2bff5292"
+    },
+    "dataList[id=11].content": {
+      "pl": "Naprawdę sądziliście, że Inkwizycja nigdy nie znajdzie takiej wioski? Za dużo marzeń, obywatelu.",
+      "kr_sha256": "ae7388487e4085a3c1cab8330c1a20af22053329e2d361fd528c14166cd8e353",
+      "en_sha256": "1e933dbca8832a9d8346821ad08ee4c7691f7ad002fe1181890e31bc39df12b6"
+    },
+    "dataList[id=120].content": {
+      "pl": "Jestem sędzią.",
+      "kr_sha256": "e31216c4220b9fe5545c4031041c872e461624c3aeb4331fd307421b5676c2e1",
+      "en_sha256": "9d26e582644cb62f66c0244411999af716ebd132de247965ed27b9bd4590049d"
+    },
+    "dataList[id=121].content": {
+      "pl": "Nie jakąś szaloną, która bez powodu prześladuje i wiesza obywateli Iberii.",
+      "kr_sha256": "4e6f83be29627287f91383f8f42248626c3de18f35e0858eb6c8dedce0d08d7c",
+      "en_sha256": "1046e31e50c341920193e17171903476958f5567346e857c91ece64317628b1f"
+    },
+    "dataList[id=122].content": {
+      "pl": "Okoliczności budzące podejrzenia są liczne. Po prostu nie mogę wam, obcym, tłumaczyć każdej z osobna… Wyrok wydam po rzetelnym śledztwie.",
+      "kr_sha256": "e63140253fd145c339d8f2e1964f7df2d54bbef1fb2ccd4b7ea937d3b164df20",
+      "en_sha256": "5c088d84eaa15fab9e974b8855e8b337e9d2581da2f1b005bbef465728a639f1"
+    },
+    "dataList[id=123].content": {
+      "pl": "Więc przestańcie wreszcie utrudniać egzekucję prawa.",
+      "kr_sha256": "78c3b0b97660e3e0c2bffb61340050a8d9fe59420cdfb31fe260dcc3702d4877",
+      "en_sha256": "ef9100f42f88741e3e0815e2abe0cd1ec9a4223a758291c855a475016b88b613"
+    },
+    "dataList[id=124].content": {
+      "pl": "Sędzia, z goryczą w głosie, dobyła rapiera i potrząsnęła nim groźnie.",
+      "kr_sha256": "d1584214b819a0ecc67c32b7043124989c4b0911346786f96dc5598d15e34958",
+      "en_sha256": "df2945c2ce6d15506d4e6e227f15d6d1e6d5a064911f8885f8831c9a18fde5a9"
+    },
+    "dataList[id=125].content": {
+      "pl": "…Dante.",
+      "kr_sha256": "a5ca3fe321f84e11bad6af1cead13e2a3adfe06cdb5c446a80ff43174fb0154b",
+      "en_sha256": "9e7fcec871751fe7056ad029f0b58381b939076d3b501a5be91d72076ed6db10"
+    },
+    "dataList[id=126].content": {
+      "pl": "Nie znając dokładnie okoliczności, Faust również nie zaleca dalszej wrogości wobec kogoś, kto wygląda na tutejszą władzę.",
+      "kr_sha256": "8beb3edd5529e56ff7dacf8fa55b04ed9b6901d45ff0d03bb92661d1671a8f25",
+      "en_sha256": "10966fb49214adc4e75a09a6db7201b4992baa2ddb53b9d83335b9319b422711"
+    },
+    "dataList[id=127].content": {
+      "pl": "Zgadzam się z panią Faust.",
+      "kr_sha256": "f039dfd1fdeb598af0a821c4b42b5ba9d668f387f9e2de7f9f5f9f02c467b759",
+      "en_sha256": "541f7be9dd2390af9da4e334ca9de3d5aff3847a8d35e34350491879d18c61da"
+    },
+    "dataList[id=128].content": {
+      "pl": "Ta pani nie jest jak tamci sędziowie z opowieści pani Mayors, którzy bezlitośnie wieszają niewinnych…",
+      "kr_sha256": "2f26736de1264e69865e6a0e9530f929d898d1b1733be0fe0275dec461c55281",
+      "en_sha256": "6c956aa0b532fc6390c58abc60f1f0cfd5553b6c14ddcd84f3277326f34d3786"
+    },
+    "dataList[id=129].content": {
+      "pl": "Wydaje mi się, że to nie ten rodzaj sędziego co Inkwizytorzy N Corp., których widzieliśmy w Calw.",
+      "kr_sha256": "5a8001ff83fd2e80d91db14eb3fe50406ec92e2989b3d385eb2b707fa74fafbf",
+      "en_sha256": "2e8b9f3dbd621bec38676a95894eea441fb2d3c55408e9e1e4616abab37bbcae"
+    },
+    "dataList[id=12].content": {
+      "pl": "Fabius. Przesłuchiwany przez Inkwizycję w związku z podejrzeniem udziału w Kościele Głębin, w trakcie śledztwa nagle zniknął.",
+      "kr_sha256": "1b657389b888a426266c90e295dd2c979ad92c5ce3655c23030010dedf1553bc",
+      "en_sha256": "bfcac0abcfa2331764391d75d91f7be5d24bba3b25d780fbd957aed3830e4de8"
+    },
+    "dataList[id=130].content": {
+      "pl": "Skoro nie znamy dokładnie okoliczności… trudno dalej stawać na drodze sędzi, która wygląda na tutejszą władzę.",
+      "kr_sha256": "34c34129c260c25c1f5cafec7004494b9cee3825beb3e1ab82a580e72af01107",
+      "en_sha256": "473022baa1a4c1f2eae580c7e68df8fe8f5b10942e61a83b3c6c73fd5ff538c0"
+    },
+    "dataList[id=131].content": {
+      "pl": "Sędzia nie ma obowiązku rozwiewać waszych wątpliwości.",
+      "kr_sha256": "2d49a90224279abf7ae34b71540bfeb890a0350d92afe023dd74e8ec2d53a9e1",
+      "en_sha256": "2b6230a041ef40f74a6e607f78dd7869137a89d64a060cd23827d8b48c7014c9"
+    },
+    "dataList[id=132].content": {
+      "pl": "Jeśli dalej będziecie przeszkadzać w egzekucji prawa, następnym razem…",
+      "kr_sha256": "7a24fa1945455da844783b3413def5733efd4e3059a792d3d058aacf587bc6e7",
+      "en_sha256": "5132e612820aacfe2261efe39f6f907394c95200fec61d9bbfde8fdf29a3bee5"
+    },
+    "dataList[id=133].content": {
+      "pl": "I wtedy, gdy napięcie stało się niemal nie do zniesienia…",
+      "kr_sha256": "6abcd4a06e3157cf8e5e5a1186f8d5d3d4845af2c36f4a2268d1ce279faa24c3",
+      "en_sha256": "6dc1df5e334f27e88d17eb908e171e27d469c8532a9d45308d2ff8fd19aabed2"
+    },
+    "dataList[id=134].content": {
+      "pl": "Pani Mayors?",
+      "kr_sha256": "7bca75cbdd767a40470209154d71ec5df4c1a75ea276e60d2a0c4e06f05f1bd0",
+      "en_sha256": "6832b79b2e4e7a6e733138ceb7e57fddcbb79dba6675c065a970850e97211774"
+    },
+    "dataList[id=135].content": {
+      "pl": "…Ja wam wszystko wyjaśnię. Więc na razie posłuchajmy pani sędzi.",
+      "kr_sha256": "977c437f88725ce3966064a80d53524ec262c5bbe5408866b75e363701313da9",
+      "en_sha256": "3442783a016d027b4536b4f17cf9907f1fbc0d626035841cb1293cd00dba814c"
+    },
+    "dataList[id=136].content": {
+      "pl": "Mayors, która od powrotu do wioski chowała się za nami, nagle wystąpiła naprzód.",
+      "kr_sha256": "dd9f2a3ff5dc648e4253d7dfa64ef009209ca1ce02d8dc75f852f17ee24f529e",
+      "en_sha256": "3e8c49363ac908d90a836f49731aa88be785b84bcb76467229c9c53b0a395045"
+    },
+    "dataList[id=137].content": {
+      "pl": "A-ale… wtedy dziadek waćpanny Mayors i mieszkańcy…",
+      "kr_sha256": "187e0f454df9be97813a9dd134a0ed541c873e17d8876c82c07070e81ffccb17",
+      "en_sha256": "8a91e36339e187fc0cc2ae6f8a2ad3da1c053bef08df4423912344b9d7932378"
+    },
+    "dataList[id=138].content": {
+      "pl": "Spokojnie. Pani sędzia pewnie… po prostu jeszcze nie wie wszystkiego.",
+      "kr_sha256": "7eec17c797813283be35015f4030cffd4558648c30292a175de1634646fae7cb",
+      "en_sha256": "96f4db53f1701f520ccfefc688ad4dedcb0fc67da6262d21c4fdcb03bc5d52bd"
+    },
+    "dataList[id=139].content": {
+      "pl": "Co masz na myśli, mówiąc, że wyjaśnisz?",
+      "kr_sha256": "9686426776704ae59c2dbbc5a3e31791c743a2931c97dd4017f0f12025f467bf",
+      "en_sha256": "111b0c8b89a06331d3bbfcd6b9cdeaf8891fdde9ce841fd4cfe0cd0f5e021349"
+    },
+    "dataList[id=13].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=140].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=141].content": {
+      "pl": "‘Cisza.’",
+      "kr_sha256": "0a5507e5e886b7035860684072120a9ed4ed3ba9043595d4b102a718210f334a",
+      "en_sha256": "76b5845a1709b5716e4b870c7c94c2509625288e865bd917679392d68527f7a1"
+    },
+    "dataList[id=142].content": {
+      "pl": "Jedno słowo, którym Mayors odpowiedziała na pytanie Outis.",
+      "kr_sha256": "74aab99669b38b7d8504d7b9681727873422aff1d484930632a99a2771b925f6",
+      "en_sha256": "d1dd70fda8ea0163c071f3a1d9b5ee5c58158a6a9f565b342ec4276f74711e5b"
+    },
+    "dataList[id=143].content": {
+      "pl": "Nie brzmiało niczym szczególnym, ale sędzia drgnęła i wyraźnie stała się czujna.",
+      "kr_sha256": "ebfa3bbb10282987433fdfc186de34c0be381909b966deee84aee7978eeca7fb",
+      "en_sha256": "3d03eee2158860e38bb0277d1489fdebd7b296aed8fc0fa91c78c00ad92b5dc2"
+    },
+    "dataList[id=144].content": {
+      "pl": "To nazwa katastrofy, która spadła na Iberię.",
+      "kr_sha256": "b2eadb4502dc3f883f2e42ade3baf0d4b9cfa1bac370c12b0d301a159d4b8edd",
+      "en_sha256": "8829d607ae971e94dc6a9faebf2ca26104f769cb57fcfc90502c215dd98bbfd2"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ostatnie ustalone miejsce pobytu: Solna Pustynia. Według innych sędziów widziano cię, jak krążyłeś po peryferiach w towarzystwie piratów.",
+      "kr_sha256": "b5c33ebe053695ac0d39a02b8b55b37a1389901dcd8a8223c2c836c012979691",
+      "en_sha256": "0ae5d351af19477a07f1b4b8911d92707029768c57a04ba6298317e2ce02f796"
+    },
+    "dataList[id=15].content": {
+      "pl": "Najpierw przestępca, potem banita… Imponująca kariera.",
+      "kr_sha256": "c5722ea810fcdf1fc976a97ddb8619eb03a898ca755766d227bd4531c0e1c3f1",
+      "en_sha256": "e2a5e310a8d62a2fdcc4a7444720406b895dba4ed337dea2717d505e562d5694"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ale na tym koniec.",
+      "kr_sha256": "d6dc5ce7206c098a7f671eceef0962aeb06dfe30092ecbfd3befc5fbfc3c942a",
+      "en_sha256": "a5b3dd37614a0a13df714a029bd07ebe075fab312aff3087b4fc1947b73559eb"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ty i wszyscy obywatele tutaj… pójdziecie ze mną do Inkwizycji.",
+      "kr_sha256": "f949bf626794917d0d8a34e10ce9e7da0d67b97bff46e2508d63e3e2ee49a509",
+      "en_sha256": "26ce3f1a36db3977b4d7acad5ed0a48213f8aaad30623a63f1f06fea0a183842"
+    },
+    "dataList[id=18].content": {
+      "pl": "…W przeciwieństwie do mnie oni nigdy nie złamali prawa ani nie żyli poza nim.",
+      "kr_sha256": "3430a64aa987e907af016e784cc9235986546f62557f2742ca75c5c8a9afc345",
+      "en_sha256": "b25abf6d24ad4eaf70de83f5eca3de74db1785911d39c1894d1e02eada5fabbb"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ośmieliliście się zlekceważyć władzę Inkwizycji, samowolnie ukryć się przed okiem Iberii i osiedlić się na takim wybrzeżu.",
+      "kr_sha256": "bcc189942341dfa2ccd3e5439ea5ef92da757a6dcd4f9bea25f38a030588f92a",
+      "en_sha256": "e2989f3783553e3fcb98d6844f3c1a6d2b26222f572748c1087c1de09fa17830"
+    },
+    "dataList[id=1].content": {
+      "pl": "Faktycznie. Słychać jakieś podniesione głosy…",
+      "kr_sha256": "0d588ac017a5dd3a2a7212488d96a1117ddf78eba83fe2b2bbc083d8551408e0",
+      "en_sha256": "f0aae4930987bf8de4cb136e56e8f764474abf6b4ef3ef2ad3cd55c0442f4e07"
+    },
+    "dataList[id=20].content": {
+      "pl": "Już samo to sprawia, że muszę was podejrzewać.",
+      "kr_sha256": "89a1279907e1b1ca9d3e1635a2ba194a1df270d5c9da2ac93ffb99c833093198",
+      "en_sha256": "20c595fdccae11ea01aaf1e69245e06e584947ec5e972246358d7202e3051a0c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Co to za bzdury?",
+      "kr_sha256": "b6ff1773681e00adb3b3e8a69aa80091d9460694a73220cc2142490c462fba3a",
+      "en_sha256": "046accd1beaddf0ff7269f8c28604f3510bbf156a2aac065898f7f882f09a2ad"
+    },
+    "dataList[id=22].content": {
+      "pl": "Zabierać ludzi tylko na podstawie takich podejrzeń… Tak nie wolno!",
+      "kr_sha256": "e2f92607c5f63d6219492b54f06e02d30d578a715a9a091a1b044fccb7c51028",
+      "en_sha256": "b82c4761e43e87928b72db948fe04f394c7fbb353d3b53d7b7f5962967e301a4"
+    },
+    "dataList[id=23].content": {
+      "pl": "M-my chcemy tylko żyć w spokoju!",
+      "kr_sha256": "9d595ca8ccc5de3554221cb6b66af33bf64ddc1a4b60cd0ead1d4fc3bd3a939d",
+      "en_sha256": "16015b876f7abceb96db1e4609961965ac8cb3fdbc9df72219b7e4b8c8be383b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jeśli naprawdę chcieliście tylko żyć w spokoju, może jeszcze kiedyś wrócicie do tej wioski.",
+      "kr_sha256": "fe43692612d4f14e1af0824240ac585e7a7ac3a11e049ead7048d2bd07add281",
+      "en_sha256": "00be076bbb4876192509725dd231416cc741867aea08c88f65035a294c5285a3"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ty, Fabiusie… raczej nie.",
+      "kr_sha256": "98d7cc1fc3379a3f4a1cc8796186b3a2f1acfd110e18b19555da28bee1409aaf",
+      "en_sha256": "4342b819840d7e88b23aae445c3e01d4b7befdbe1f03a6abe7d2b365fe499c90"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Pani Mayors. Sołtys był… piratem?",
+      "kr_sha256": "b97fbffcf3817fb752a4c3fa7e6e6a9c18b04102b665b81fcf24572c07393fab",
+      "en_sha256": "4ae89cf8bd23f9c159e5257e843eee949b30baebd94508ea56f615ec5d669485"
+    },
+    "dataList[id=27].content": {
+      "pl": "No… z tego, co wiem, dawno już z tym skończył.",
+      "kr_sha256": "b64598afc9933786936c275e1adc061a4003b16c7a975f59c483ab8c774d7620",
+      "en_sha256": "938ef481e305ff00f02e5b9b5ff537e16f7a5d9c5d8c272e4dfc5d6e0387d766"
+    },
+    "dataList[id=28].content": {
+      "pl": "A-ale… nawet kiedy był piratem, to tylko rozdawał wioskom suszone łuskowce…",
+      "kr_sha256": "e5447868c3899df391232b3c0ef0797bd2caae5c31095611a3e34c1aef6a48e6",
+      "en_sha256": "31373f58234d0fcff09d7f7ccadf8147dda3757b982aaaaa14d703811cb44347"
+    },
+    "dataList[id=29].content": {
+      "pl": "i jeździł po okolicznych wioskach, przewożąc Ægirczyków na statku. To wszystko.",
+      "kr_sha256": "a5bd730f4487cad3e52f842885429fa19368a4c84d7326e68327fc3cc0267991",
+      "en_sha256": "397029047d30fa4c5870e5de048a87e61cd593be1c4acefb62bd70a1e2139c1e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Kiedy po naprawie statku wróciliśmy do wioski, atmosfera była nie najlepsza.",
+      "kr_sha256": "89d6c139e851f83ad459f99f4c79a890fa4338913f6f3190c0b12ce5fb21aaaf",
+      "en_sha256": "2400dbde4099f54b34fd6ada31c9f265e1dc841d2fa18a691dde63d41a45aee7"
+    },
+    "dataList[id=30].content": {
+      "pl": "Nawet jeśli wszystko, co pani mówi, jest prawdą, Inkwizycja nie okaże pobłażania.",
+      "kr_sha256": "f4020d364d5ffa1cc01abc1d9e397fddd106d4a617e701ac1224acef871bb2ae",
+      "en_sha256": "0d35a63ac96cbb03915b081253d2382c4284cf7ccb0e86fd640836752eb15f1f"
+    },
+    "dataList[id=31].content": {
+      "pl": "<…Co robimy?>",
+      "kr_sha256": "c7047eafbe99f2b9861799a8d9b96a9c57ef0853281871661e826eba53ea085e",
+      "en_sha256": "c092349ab797c0fff972d70ff6fc9e673b166dad9f9cdde010a80d1f032533a4"
+    },
+    "dataList[id=32].content": {
+      "pl": "Chciałabym zadać jedno pytanie.",
+      "kr_sha256": "ae40bffbe6b2ca1f4a259db2a1fc763d0fb7b7c78a1dc92bdd42bf971122401a",
+      "en_sha256": "941e9192e4d8b1a698a7b1be328c4f578b9f768cb9dbe7b9d3008f0310f7a1a3"
+    },
+    "dataList[id=33].content": {
+      "pl": "Czy postępowanie tej sędzi… jest zgodne z prawem?",
+      "kr_sha256": "f00591d4106531f8f980971dcdae4a45117a47bf2320007f29d5f8bcf6f62f0c",
+      "en_sha256": "817c6539796ca8cd1d0a445891d077489b119e42103996f18ec5a40fae82af23"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie znam dobrze iberyjskiego prawa, ale doktor Kal'tsit mówiła… że słowo sędziego jest tu właściwie prawem.",
+      "kr_sha256": "87fea2e28eb771b851295fbfebf87af8852c6f74aeeb5b9a76cf184d7f8cbe9e",
+      "en_sha256": "f4c1ab6f6dbd270de6c3442883e998ea93d56ecd673bfef4d1e93be76ba12b9e"
+    },
+    "dataList[id=35].content": {
+      "pl": "Najpewniej procedura jest w porządku. Mieszkańcy wioski uciekli właśnie dlatego, że procedury im nie odpowiadały.",
+      "kr_sha256": "96c553e187b54c5b7e6b2a27164f881e20a4eab488422eecbffb8c7972cc9643",
+      "en_sha256": "78eccaee24cc13945d3121179e383ad53d3dcc2d5fec52a0bcda6c73789810af"
+    },
+    "dataList[id=36].content": {
+      "pl": "…A więc postanowione.",
+      "kr_sha256": "36df2eb8ce307388b7a0184e671abde9b552bed2c6b0845649a9b506c2f400c2",
+      "en_sha256": "bfdce7f94e771b4ab8c3f49b38478b8f0731e031952015f37ecbd0d53ba89e23"
+    },
+    "dataList[id=37].content": {
+      "pl": "Outis odciągnęła mnie na bok, poza zasięg uszu Mayors, i odezwała się cicho.",
+      "kr_sha256": "044e4dd65fcd556572622892ef91341ef81e0ade99417461cde9f6e68dcfd041",
+      "en_sha256": "c47582da7b8d30c2316733dacf133c4a45896a6121c03355b7a562ff9dc35706"
+    },
+    "dataList[id=38].content": {
+      "pl": "Grzesznicy stojący tuż obok chyba jednak usłyszeli…",
+      "kr_sha256": "08b4976ec8e0a733c99faaafd5c5a8075bbe71af570a2884dd931f7ac20657da",
+      "en_sha256": "eaff02e5d8a61d21e529e67dfd6867e57e457aea177a110982106b6e14baddf4"
+    },
+    "dataList[id=39].content": {
+      "pl": "Kierowniku. Zamiast mieszać się w tę sytuację, najlepiej będzie wrócić na statek i popłynąć samodzielnie.",
+      "kr_sha256": "176074adddb9886c2d00812a6c19b38a767d4511368756411a8b38c331caea32",
+      "en_sha256": "2b6705d0cf1bda626b3416fea37caaa3b41f933f714e9960923d60ec4dc5f8fb"
+    },
+    "dataList[id=3].content": {
+      "pl": "Na placu zebrało się na oko jakieś dwadzieścia osób.",
+      "kr_sha256": "d1744eb36296ad132ced519387edfa70aee6bef2ce822507deb62de36abeb7c8",
+      "en_sha256": "bef30afb7663bde89e9765b6df8c15c95d1bfc221238c3709f77a4a71f4cf847"
+    },
+    "dataList[id=40].content": {
+      "pl": "Co?! Czyli mamy tylko patrzeć, jak tych ludzi zabierają?",
+      "kr_sha256": "11473bc0476a9b72db50998e4d303242826da7e2495424ec828a145f1b1b23e3",
+      "en_sha256": "77ee176876935897395725039d0d5393f443415544b3a697a48bd020d87e3248"
+    },
+    "dataList[id=41].content": {
+      "pl": "Nie słyszałeś, co mówiła ta sędzia? Skoro wszystko jest zgodne z procedurą, nie mamy prawa się wtrącać. Lepiej ruszyć, zanim zajmą i statek.",
+      "kr_sha256": "253ccc1e10c1eb05933cef04493d481b0ebd2487dec7598eed56c1141175ee17",
+      "en_sha256": "7301139fcff828a933969a05c61b40219ebed032e2002858be7e651b614e0280"
+    },
+    "dataList[id=42].content": {
+      "pl": "J-jak pani może? Nawet jeśli procedura jest w porządku… słyszała pani przecież razem z nami historię pani Mayors.",
+      "kr_sha256": "0558ce312fee898b3a8f1791453b9e16c7e3a44732dbb901f0581abe5c614941",
+      "en_sha256": "dfc671cc02766a9696e8e8a590ef95088c05608dd1fa852789a8b12e1e500153"
+    },
+    "dataList[id=43].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=44].content": {
+      "pl": "Inkwizytorzy N Corp., którzy przyszli do naszej wioski, też działali zgodnie z procedurą.",
+      "kr_sha256": "49c334ab1cab8dae99a96c9a05374c981c1ba4647aa5a2929a08a8dc1fda3e29",
+      "en_sha256": "d5474b0c7e7cfa7e6b8a0932e45d5de3f52e892d2d7733b1719cab03a1949f6e"
+    },
+    "dataList[id=45].content": {
+      "pl": "Gdyby wtedy ktoś się wstawił…",
+      "kr_sha256": "d1c17338aa72cf9c90064bc90227aba0b3140d8682e580cd021642fe5640a2cf",
+      "en_sha256": "7bbe97bd76afd09d304e57417fe25c3c127e233d9e9f5a71810ea7e0ca1afa8d"
+    },
+    "dataList[id=46].content": {
+      "pl": "…Znam twoją historię, ale podejmowanie ryzykownych decyzji w tak obcym miejscu nie wchodzi w grę.",
+      "kr_sha256": "d6aa747bcb6dde3ae6cad1509d7822b0154988efe0cca2baa990dca4e498c7e1",
+      "en_sha256": "acf8cdb1a31c825300dc693afc4121f401cfd0387ee31f764b7270f32e316dd7"
+    },
+    "dataList[id=47].content": {
+      "pl": "Postaram się jak najlepiej opanować sterowanie statkiem. A nawet gdyby mi się nie udało, jest Ishmael, więc żegluga nie powinna sprawić większych trudności.",
+      "kr_sha256": "53bb811d57955ba73856a18605de658fcd9fc221823c9fed58bd0aa20cd4a3fc",
+      "en_sha256": "d8e40ad37dfd071eae8206bbce6f53769301192ed273c52380a654fb2272754b"
+    },
+    "dataList[id=48].content": {
+      "pl": "Rozsądna ocena, ale ani pani, ani ja nie wiemy nic o prądach i zasadach na tym morzu, prawda?",
+      "kr_sha256": "3897d4a9ac39ad92c554285292257e5cd0d915376347652e363fedd164250e6d",
+      "en_sha256": "0a41be69c34a41be4ec5c5f86ae3584bf5eb651f283b9a77424ee381d6886576"
+    },
+    "dataList[id=49].content": {
+      "pl": "Nawet jeśli wypłyniemy, nie ma gwarancji, że bezpiecznie dotrzemy tam, gdzie są te wrota.",
+      "kr_sha256": "16fa1a4ac269c38968186f0351f4c56b277fa2be616aef1231fcafc778854acc",
+      "en_sha256": "c750852120b4ac4ba36d12248becb3ea810eeecbdab0bc836309f49d3f8426c1"
+    },
+    "dataList[id=4].content": {
+      "pl": "Biorąc pod uwagę, ilu ludzi mieszka w wiosce, przyszli właściwie wszyscy.",
+      "kr_sha256": "8329e6a5a00fa16b9aea6a13b379552454e9601705978354206d1849a28bd50d",
+      "en_sha256": "fa8360bb8945379617b9bde2babc67b3aba855cebebd362f917cf6cb3af3bf81"
+    },
+    "dataList[id=50].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Ty. Znasz może tutejsze prądy morskie?",
+      "kr_sha256": "3b47f9a919b576d38cf57ee8a9f924ce8c0eb6b53e567c00f61f6bf1817c4128",
+      "en_sha256": "c86c8f0dda921d175067ea985917db400fc1620215cfa9d0905eed3a83d45d01"
+    },
+    "dataList[id=52].content": {
+      "pl": "Nie za dobrze… ale przybrzeżne prądy jako tako znam.",
+      "kr_sha256": "5555930707fe45c5d683e77a1b2dc98b12336cb4bef4a136389c058f46e2de79",
+      "en_sha256": "23c90fbc80ca7ad8ef068e94e4333c55485f1e3df3f47edcc752411966528dbb"
+    },
+    "dataList[id=53].content": {
+      "pl": "W Iberii nie wolno… stawiać się sędziom. Może lepiej uciec statkiem.",
+      "kr_sha256": "6372252b8c309a7ac5ae13ea1ffe30462d6017576b87057aaa61a4d5986a5f23",
+      "en_sha256": "12c0b48cfd4d163dad9232f2286791b08bce08f32eac8b4c50a70a551c4d12b3"
+    },
+    "dataList[id=54].content": {
+      "pl": "Hm… Co robimy, Dante?",
+      "kr_sha256": "d674af8ed575d67f9f18a16ea67903efcb16cf62885d1f901f5f9f5ac08cb208",
+      "en_sha256": "eb50a7a8d521dafb4bc9104b99e4becf94a972b6577206f5b0d795d1ff3b118f"
+    },
+    "dataList[id=55].content": {
+      "pl": "<Zabrać statek i odpłynąć samemu to też… dość niezręczne…>",
+      "kr_sha256": "69f59ceac62ab87f1c0863d1a7b77505bb37d6cb955464cbf1a043b93e4e4cb5",
+      "en_sha256": "eb4a5a17868f63804fa25134029893e4460bf7a7f8d22b3152ba78b373f5c349"
+    },
+    "dataList[id=56].content": {
+      "pl": "To może najpierw porozmawiajmy z tą panią sędzią?",
+      "kr_sha256": "e3aa55cd652655d3a44b79a90fd4ea5eac6461195b9330191b8f40e2529a3795",
+      "en_sha256": "06d59615049dd6cca663bbf1bf4a9969553e20b20043dedfe946e42eb7140dbd"
+    },
+    "dataList[id=57].content": {
+      "pl": "Myślę, że najpierw trzeba ich wysłuchać. I pani sędzi, i Sołtysa.",
+      "kr_sha256": "fbdb0e14ce4d977b909504fb8cc2c0b2b54fbe8fbb809564805d0f67bde7283d",
+      "en_sha256": "df092080c3950ecfb44656a1105f249bb4fbe8efd1715f3d2fb466854fcc54a4"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Jeśli rozmowa dobrze pójdzie, nie można wykluczyć, że uzyskamy nawet pomoc Inkwizycji.",
+      "kr_sha256": "e7ba1e549d23773d6f56d3f2a6f381cd8897c1834e240a52a3910a2db6ff53d6",
+      "en_sha256": "38f12ede24fc04a7864a9ff69777f4bd9a9ad6feae8f653b36d90c485c76f992"
+    },
+    "dataList[id=59].content": {
+      "pl": "Jak powiedział pan Hong Lu, wysłuchajmy ich… a potem spróbujmy przekonać.",
+      "kr_sha256": "ad4a76abe37952f6a2a4acb5b7b2a2cbc97c76125d353cc563e8ec49e058f8ad",
+      "en_sha256": "10ba9b91cb727b1f47103632f23d717efffaf2b6e84f3df96ceb22c0d86a721b"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Kto… to jest?>",
+      "kr_sha256": "3ed68331412b22abf7fb930ef6c7a94f08afc22b38b198561d2f687294b8791e",
+      "en_sha256": "08a8d442597045d00dab1dce7b4e94b15cfa5799c5057aa54ae3f93fc13db611"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tak, jak mówili oboje - na początek przynajmniej porozmawiajmy z tą całą sędzią…",
+      "kr_sha256": "b040cf0c6080d13c41e398d552f147166e4919a709c1dc8c1b9f78288a6df915",
+      "en_sha256": "31151a2c1c75d019048bd9043895eed08a7632f82b158345f247c450ff6c85b9"
+    },
+    "dataList[id=61].content": {
+      "pl": "K.M.R.",
+      "kr_sha256": "f7cfac73c8242a6e364835190551e5f5f17462bec526317131131d862a13a118",
+      "en_sha256": "0315e5a8c174252dcd0f2d1a4d52ce7a4a1f67adc99cc4d8bff4d57cd29ba1a5"
+    },
+    "dataList[id=62].content": {
+      "pl": "“Królik ma rację”… tak mówi?",
+      "kr_sha256": "1edd296d68165ffd65c1b73426bd1066fc1478653ffb348aed5f79225062ee3e",
+      "en_sha256": "670963c33c1bbcfa0292320312e88a2a5a076fd1b53c6b8800c7c0e7356e2641"
+    },
+    "dataList[id=63].content": {
+      "pl": "Panie Sinclairze? Czy aby nie zrozumiał pan źle?",
+      "kr_sha256": "36d3c0896c8c1d76d71ee65ec383b723228c7d3f54a35defddc15934c45d45f7",
+      "en_sha256": "00bbc3d24f1c32e5b775aecba357d55e48e3ccb6543433ccd219c449f1c2a5d4"
+    },
+    "dataList[id=64].content": {
+      "pl": "No właśnie? Ryōshū nigdy by nie wybrała rozmowy.",
+      "kr_sha256": "d63af78f038cecc8f9411ea3480e6fdd5dab1b8f9ffbc64a8b86d358fd8e25d9",
+      "en_sha256": "973c7f4dc42a330499dcb22c7cd142940a7f63ec7015117c46a035372f905dcb"
+    },
+    "dataList[id=65].content": {
+      "pl": "Tsk… Bo inne opcje są bezwartościowe, debile.",
+      "kr_sha256": "bc5a8d892a8ad0a293b45ff9f55a36a6dda5d6c5bb9c51e812d11cbbb2afd248",
+      "en_sha256": "2222d63d3c28f8cb888da02c57b54191742c804ee10efc2b7215f53cd8efd1d6"
+    },
+    "dataList[id=66].content": {
+      "pl": "Tamta… już nas zauważyła. Pewnie uważa nas za wplątanych w sprawę.",
+      "kr_sha256": "693e95e4dac89f829a0131183040e27608433e7dc77d53331e2fbbea79095990",
+      "en_sha256": "b113af9e3cf5189ca68cf7b1a477740ff89014405870ee774014aaa333e95576"
+    },
+    "dataList[id=67].content": {
+      "pl": "Jak spróbujemy uciec, na pewno będzie próbowała nas zatrzymać.",
+      "kr_sha256": "b8e345bef387901de85c43e86e82889ad2f5c64ca033bbd5eaf65667b10ef1ae",
+      "en_sha256": "5907a77da859360c7a2376df0db9b90a33446cb29740b46508be3c2e5814607c"
+    },
+    "dataList[id=68].content": {
+      "pl": "Więc najpierw rozmowa. Potem, przy okazji, cios.",
+      "kr_sha256": "fbf90fcbadb6bc204a60f51762ff75bc7024ca8c3db3339e4f0576a949d03cbd",
+      "en_sha256": "659f94480ad896235b0fab8029efb47f5bde337d43a24498ff985de9b5938b0d"
+    },
+    "dataList[id=69].content": {
+      "pl": "<To raczej daleko od rozmowy, o której mówiła Amiya…>",
+      "kr_sha256": "cf07dbef9d34f1faf70021393cc9049f67471644be85968579be5a35666b04fb",
+      "en_sha256": "cba163e5c4290a1f4bce1773e638fa935d56494f7325c06ee032b634f10683b4"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Sędzia.",
+      "kr_sha256": "b68fc04ac729a58bfa817cb018fab1cac93a46af844557390b24f81c438a8c37",
+      "en_sha256": "cece2cb69c11e504bbae01feee1028f542a6c0594b99f8347680da1ffd2ff136"
+    },
+    "dataList[id=70].content": {
+      "pl": "<W każdym razie… lepsze to niż ucieczka, która tylko sprowokuje walkę. Chodźmy.>",
+      "kr_sha256": "e3ea320a8a0719f271e206fd0a7479f15f08970489e72944b8b3d02bb1beacd2",
+      "en_sha256": "999ded378404ecdf86ba3463ae1143d95628654ce8df7b875059d06ad103c321"
+    },
+    "dataList[id=71].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zastanawiałam się, kim są ci, którzy się tam chowają…",
+      "kr_sha256": "a62dacbede9ebe008bd53a58d7444d21c18d5d189f98e3ba1ec1e3f6fc97dd3f",
+      "en_sha256": "89f6455b6ecede836523f1e1d66239df5fb612da9f6acb929f4f39cce5dd7499"
+    },
+    "dataList[id=73].content": {
+      "pl": "Zegar zamiast głowy…? Jesteście z Federacji Columbii?",
+      "kr_sha256": "db721c0e82ee89d75b274e9c0aeefa6f9ed08877e77759b772caa6d0a9d48b7c",
+      "en_sha256": "ec2ede15f10836df55b289228849cfb7b678a4fc0145852537d5460e77efe13b"
+    },
+    "dataList[id=74].content": {
+      "pl": "Z pewnych nieuniknionych względów ten pan nosi zegar zamiast głowy… ale nie ma nic wspólnego z Federacją Columbii.",
+      "kr_sha256": "6fc5a39ef60131f66a9a4f6552ef91e2b812a58ec504fbb2edcff173a36c4cd9",
+      "en_sha256": "c3ddb12584ef704d3b5fddbbe736eb7d6eb6984e655a4741259dca5b7442644e"
+    },
+    "dataList[id=75].content": {
+      "pl": "<…A to znowu co za miejsce?>",
+      "kr_sha256": "a142a90f68fe5834b0e6841fa13e54d6802ab3af4ed1ed42928458a9c630ff8e",
+      "en_sha256": "3d47666cd39e720f25b6291ffd6a0370fb7f9241a4be7aa813256eded3af0593"
+    },
+    "dataList[id=76].content": {
+      "pl": "Słyszę tylko tykanie. Co to za język?",
+      "kr_sha256": "3ac28ded51d73ad719e5b22afe375d2de495d3c44eade70be73eb6bda24f57f8",
+      "en_sha256": "4cd104f4569991ecb239f640a7a1f6190c6fd0f5d689c324df6c1b136486dd2a"
+    },
+    "dataList[id=77].content": {
+      "pl": "Federacja czy nie… nie jesteście nawet z Iberii, a co dopiero z tej wioski.",
+      "kr_sha256": "fbfbea0adb1a58513097621dee8bd239843a86b9d09f2d54cbb8c61964577efb",
+      "en_sha256": "d8bb92f5eff8c556f9397e13205c022bbf52a978e10515ab8ae04b728c6b495d"
+    },
+    "dataList[id=78].content": {
+      "pl": "T-to prawda, ale… wydaje mi się, że zaszło jakieś nieporozumienie.",
+      "kr_sha256": "77d3782a74f4a283252a9c025fe2e42a60c4e774a1957b3ce1f74f34664bf2a4",
+      "en_sha256": "079a82f48303f46eef0028c06a61e4d8f92be5cd1a72110e479ff4cac7d1f809"
+    },
+    "dataList[id=79].content": {
+      "pl": "Nie wyglądasz, jakbyś znał tych ludzi na tyle dobrze, żeby zastępować drogę sędzi. Ile czasu tu mieszkasz?",
+      "kr_sha256": "33b51b6de3e34117a591df7b9a51b61547d56650472da81955df060546fb5575",
+      "en_sha256": "2a815fd61f5086bdeede1f2955b79b00a1a41d04587a0c4d95e3d764fd341c79"
+    },
+    "dataList[id=7].content": {
+      "pl": "Chyba… ktoś odkrył naszą wioskę.",
+      "kr_sha256": "632f2a54c59e03adb545cc4c97f8d91e7539548faca30bc3adfcfe47d193bbd5",
+      "en_sha256": "7fb419b3ea0487eea229533e9eb64841070c694d1dd8ae283fd168ef919a9add"
+    },
+    "dataList[id=80].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=81].content": {
+      "pl": "Dwa… dni.",
+      "kr_sha256": "226c24d48eed7d74de46e0310525dc6a4aaab3adc1457394aeaa951128632da4",
+      "en_sha256": "fc15eab35c6c084a673f850927ff02afd376f3b54a02f3f1ca666dc301480d76"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ech. Po co tak prosto z mostu…",
+      "kr_sha256": "050ada3900149a3802414b091d2048ef328b702444957d211ec1c77e745cd64b",
+      "en_sha256": "c50c4090a4ab04307829f081e2c7b44b5e3023482457cc0daa320cea58c653bf"
+    },
+    "dataList[id=83].content": {
+      "pl": "Dwa dni? To ma być argument?! Z drogi, obcy.",
+      "kr_sha256": "56593b5f0753e9277b2d5b7579ad8db0aaefcb28566c3bd2d6c03f7b80d4240e",
+      "en_sha256": "b0f7094f4b915f3daaec9874b8fb61c4f43792be0cfe5c04bd9773ae947a91b1"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Argument istotnie był nieco naciągany.",
+      "kr_sha256": "927ca4d199a3ab775ec5302dea2cf97a3f81c49125b7cb3504b80436132ffff4",
+      "en_sha256": "434cceb4821480912386d3452b305d67948a4d7cc32f9be6576541db59c9522e"
+    },
+    "dataList[id=85].content": {
+      "pl": "Chwileczkę. Proszę nas wysłuchać, pani sędzio.",
+      "kr_sha256": "74af9f892c2a32affea8c0a33a7d0fed3fd924194ea73ec6f8310b39ad0e436a",
+      "en_sha256": "07c306d2abbfa75f8be00510aae300190883fb0102c232eaa1e8167ab4fa9300"
+    },
+    "dataList[id=86].content": {
+      "pl": "Nazywam się Amiya, jestem przywódczynią Rhodes Island. Wiem o sytuacji zamkniętej Iberii…",
+      "kr_sha256": "22bb28e680bf830ed10a71aa4a671e9359f237f4ed80544c9d4c9a103a19d013",
+      "en_sha256": "0fbd6d485699ea3caee92d318a9246a401ab66a9be6f52a1c1cf605cb14b5709"
+    },
+    "dataList[id=87].content": {
+      "pl": "W przeciwieństwie do Sinclaira Amiya mówiła z mocą i przez chwilę poczułem przypływ nadziei.",
+      "kr_sha256": "d4bd62523f878eda5e0ecc8bfdddf81e64fc91685eee01b446395b9af33ecedd",
+      "en_sha256": "41a77e7efcc99c14ede704063ade4c9f129b208a4e0d6e82f3c544a522e43f78"
+    },
+    "dataList[id=88].content": {
+      "pl": "Tylko przez chwilę - po słowach sędzi mogłem już tylko złapać się za głowę.",
+      "kr_sha256": "5479c52e6c96f789e0f1612567d8fa42ee20aaedff40c7f2ee408f5469525ee8",
+      "en_sha256": "2318d195a4e46e1e1266a90cd984354bbba5dd56658a77a58f8bba31b2d0db3b"
+    },
+    "dataList[id=89].content": {
+      "pl": "Najpierw obcy, a teraz nielegalni imigranci?",
+      "kr_sha256": "e020a71754ce89bfcdaf7ff6c2853ece96f50d024200fbf296dcd6c29a4818f7",
+      "en_sha256": "d2b0d2ce4800941bb632e22c71d0285c0746680bab09a1c591dcd0fb932540e3"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wzrostu podobnego do Don Quixote, schludnie ubrana, z lampą i szpadą u pasa - zupełnie nie pasowała do tej starej, zapadłej wioski. Wyraźnie była tu obca.",
+      "kr_sha256": "11918fc8df480e2fa4bf3226d24fc00e20d495b5aee898e47ff27ecfd01a87a0",
+      "en_sha256": "7765dfa73a9630594920003e58503c0fbcd78abd34dd2d1f0c9503e93ea7748b"
+    },
+    "dataList[id=90].content": {
+      "pl": "To… sytuacja była nagląca, nie mieliśmy wyboru…",
+      "kr_sha256": "9cb52fcaefae030ab6ff5c7b80f113a724974ccccfa03ec85f1439b9e3b59084",
+      "en_sha256": "50e370d797be4d8eba15da1a618720956d6288b0b3f484fbd7954553a4c2603e"
+    },
+    "dataList[id=91].content": {
+      "pl": "Dostałam raport. Przekroczyliście granicę, i to bezczelnie, prawda?",
+      "kr_sha256": "40d346b19dc67aad8d663a78d72c6de4e564052168a658b0b849100822987a36",
+      "en_sha256": "5799da39d8b5baae7f7f7119f6cc6e75c6354ab6b1b1419e65d1242f70dc6492"
+    },
+    "dataList[id=92].content": {
+      "pl": "Nie wiem, co to za nagląca sytuacja, ale wątpię, by była bardziej nagląca od tej, w której znalazły się Iberia i Inkwizycja.",
+      "kr_sha256": "c2ffeb7fb86c4e2b9c4429761845c812f0ab19a643a7fa09c49cb816cd7afe80",
+      "en_sha256": "4e1516a1de65ca2b9ab79aba9d04c6aa93f1c0a589a13814e109d951f1cd8ee6"
+    },
+    "dataList[id=93].content": {
+      "pl": "Sprawą Rhodes Island zajmuje się Wielki Sędzia. Co z wami będzie, zależy od tego, jak ta gadatliwa pani doktor skończy negocjacje, więc czekajcie grzecznie.",
+      "kr_sha256": "bb4d711e9bbb75a25e799b2987502151a87e5d204bfc02ed4b43e9fca9af40df",
+      "en_sha256": "94c8092a6d0aacb4283af32e483b26d851453346cac5a2c9a309c06c8dd8b9a8"
+    },
+    "dataList[id=94].content": {
+      "pl": "Co do Sołtysa… z tego, co usłyszałam, mniej więcej rozumiem sytuację.",
+      "kr_sha256": "4e9ee9c3b6cf03962eb9ae8991ed72cd52cfa5049c7e842806c6681a2c363804",
+      "en_sha256": "0ffe1a06846ed5802428749ed75ad2630a6ca9647210b26f98a5141016dcb391"
+    },
+    "dataList[id=95].content": {
+      "pl": "Skoro uciekł w trakcie śledztwa i był piratem, to oczywiste, że Inkwizycja go przesłucha.",
+      "kr_sha256": "d98736e47645ffbd5c77cacddb81ea7bee07e0569bf7e160bc1f5560dc86112b",
+      "en_sha256": "50425eb7c0b1ce4ca65c4e45d4849ba1372bfb31faa46fb0281229d7d6730530"
+    },
+    "dataList[id=96].content": {
+      "pl": "Ale… zabieranie także mieszkańców wioski to postępowanie nieludzkie.",
+      "kr_sha256": "588a8269471a01854cf893047f7c405acab94cc8cd168b41b5f13829150b21d5",
+      "en_sha256": "966db84cb85e4785ddf3abcdb25a1d557499ec777cc8712a1c7c6e7a016a74b4"
+    },
+    "dataList[id=97].content": {
+      "pl": "Nieludzkie? To prawomocne korzystanie z uprawnień Inkwizycji.",
+      "kr_sha256": "39851648725410abb56f61ad78b13d6ee14dca695da9c61ff4d536c6dbb923a9",
+      "en_sha256": "c24dbf71b1481c7e029084c002b38cd7a395f0138e1d4c0b0b2ee1cf8a0fb605"
+    },
+    "dataList[id=98].content": {
+      "pl": "Mieszkali latami z tą podejrzaną Ægirką. Inkwizycja musi koniecznie sprawdzić, czy nie dopuścili się zdrady wbrew prawu.",
+      "kr_sha256": "9f03f7f01cd158ab5d17c396073e0282f98912a6a0c23329d810b8e9b0fec607",
+      "en_sha256": "fd14f89905db5f0111668619293416591ca13a35cc96287d5137bb97627ed9d9"
+    },
+    "dataList[id=99].content": {
+      "pl": "…Coś nie możemy się dogadać.",
+      "kr_sha256": "2a7fe62e5e73f1a19cf0d0dd8ea955d50dca877f9b38ade0493be63b5f437ffe",
+      "en_sha256": "9068df7a19c7accebed0d5bba9f33a9b4030aedc4d1b192fbf74497f00a96922"
+    },
+    "dataList[id=9].content": {
+      "pl": "Z wyglądu… mogłaby uchodzić za Fikserkę z Miasta.",
+      "kr_sha256": "ca263e387aea10b783dcf367c55dd1634f180ee02d00304c099089ce935336de",
+      "en_sha256": "c515006c1158d925a9b804f71d15c22ae2b49eedfba2b076376545ec6ff19fec"
+    }
+  }
+}

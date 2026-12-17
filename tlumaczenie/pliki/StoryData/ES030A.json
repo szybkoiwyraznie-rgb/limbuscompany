@@ -1,0 +1,304 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Najpierw: plotki o mieczu podobno zna gospodarz. Co robicie?",
+      "kr_sha256": "9160d16704c7ebd5eb0fa5ef71ce6d1434a6739281d68af8e37f1401c0ed40e6",
+      "en_sha256": "08cbd073cdb55383c9d39dc400097ce5f56581417c2c405bebd47f1ae358060d"
+    },
+    "dataList[id=10].content": {
+      "pl": "A, nie do ciebie, Sinclair. Gospodarz dalej ma cię na oku.",
+      "kr_sha256": "66668ba72f301ea6d7e44477a9eced7bad52ef6bbf7a0ada7b57260b793aa0b9",
+      "en_sha256": "e104e5451ac663fff632fd892d0202f9b780001db6f3c22b539922fdce4ed235"
+    },
+    "dataList[id=11].content": {
+      "pl": "…To ja stanę w kącie i żeby nie zawieść oczekiwań gospodarza, wyjmę broń i będę się nią bawić.",
+      "kr_sha256": "6e68650d4f053fc5845f60397e11cf5dca15e50502f666529d8d6b79b69e5213",
+      "en_sha256": "d2d82e889fdd561801e64b0cc48ba631ba1dc3d332c0c38c9b99e1d4d6b62970"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Przecież to po prostu Heathcliff…>",
+      "kr_sha256": "9097dd90b96e06aebd1a70691711b400e30947437c91864a9c2e4f40f71ddcdf",
+      "en_sha256": "b94b8c841ff6e37675240e35354dacbe11c304d84ff34cad8d057ddda4084ce8"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ekhm… Gospodarz zdradził, co słyszał o mieczu. Mówi, że trzeba iść na północny wschód, na górę Yinzhi.",
+      "kr_sha256": "67a72904c87b5991e21bd9ac497b13e2b8ad97209c0681176afb8fd69fffa2af",
+      "en_sha256": "32f7df9967ee936f52c6bc782d91a743f97b29e360b3431f0cddfee820aa2c46"
+    },
+    "dataList[id=14].content": {
+      "pl": "A, ale… gospodarz pociąga nosem i mówi coś jeszcze.",
+      "kr_sha256": "04146fdd51f4e3281b1d5f91b9e029b6f649f0716172d85d75f578389ef462cb",
+      "en_sha256": "ddcc18f1824783158bba8f5b1cef5b77f7446c9a311cd57081f7013696fbffbc"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jego syn podobno ciężko oberwał. Żołnierz z patrolu sprał go za to, że kręcił się w pobliżu… a gospodarz nie może nigdzie zdobyć lekarstwa na te rany.",
+      "kr_sha256": "d09e45a85865aaf19a4dc9bbc21e5c74adb86169470a89e4653b9c06dbb5e4bb",
+      "en_sha256": "ff2a1a1614c3fc999f75c16e5799989c0ff84679322611c6f7b05b4955551ae3"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jak to…",
+      "kr_sha256": "d0f1c2750545c5c16dc0521157a20b6f6708e325ee7b95da3e8b2d8d6a84dad1",
+      "en_sha256": "b7f171afa1a909261aa1514f0ad7790d41bd32872630743453b56707f5f26fcf"
+    },
+    "dataList[id=17].content": {
+      "pl": "Szkoda go, ale… mamy zadanie.",
+      "kr_sha256": "14086a8a5132ea067bfffc5730d8d02cb06ef20c093cb227ac42d3521a259b4f",
+      "en_sha256": "a84bb0f19cd69a26d496446072ade28f98c46549d0d18754dc389cdf19a19f6c"
+    },
+    "dataList[id=18].content": {
+      "pl": "Zdobyliśmy informacje, więc nie zostaje nic innego, jak ruszyć dalej.",
+      "kr_sha256": "8268a00f4b48b6c4c0a5349111c4e1d8b9d84f670631b6b77be9c44c25b9f9f2",
+      "en_sha256": "03c4a64b6cf77ee8619f9d7f4b75f52b6b5d8fba7e2c4e64c65544a78908aa1b"
+    },
+    "dataList[id=19].content": {
+      "pl": "Mistrz Gry podobno nie powinien wtrącać się w wybory, ale… ja też bym tak zrobiła. Przed wami jeszcze góra przygód…",
+      "kr_sha256": "6ef7c51b1c57b3ab112213b50510d532c6d3065f7e56b967ac86f503ad5c8592",
+      "en_sha256": "6e69b5699b6c117e380a340627458d1b2fd8ee2d18ce4c67859fa587c6b3a576"
+    },
+    "dataList[id=1].content": {
+      "pl": "J-ja… zagadam do gospodarza i spróbuję zdobyć jego zaufanie.",
+      "kr_sha256": "5a95449603293cf032da11a19b1ade4e5a2644129eb87f791944252825f31c5c",
+      "en_sha256": "e1ea8c51f52fdc5437423d927b83ac7c9b34b37392a958fd27896717582cf98d"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie, ja… zdobędę to lekarstwo.",
+      "kr_sha256": "b2e0a0b878996ba3b01da01ae0bbaa2fa358ad094c19950e992ec6434d9f777f",
+      "en_sha256": "25967d94ffcfd8f2fd62bc62793ae8040b6b16eaa1cd19eb0605c62496d14f64"
+    },
+    "dataList[id=21].content": {
+      "pl": "Co…?",
+      "kr_sha256": "4a8fac1b6c652714dd27ba4beb2b28c6474cd398ca1f127295750e4eab95f799",
+      "en_sha256": "1d17b9ac4ee43ee37cd955f6fce3863c89c29198a6763d51043114d817ec7395"
+    },
+    "dataList[id=22].content": {
+      "pl": "Po kilku turach trudów i przeciwności Sinclaira…",
+      "kr_sha256": "703976e98b7a5b352edf3b9a1aa0775daaad7ccf44de3bc061f29a25408d9a0c",
+      "en_sha256": "be5e8fd7485ccfe48e3cfafe0c3cb2b84c1bdef479e2e641d241ad804e464386"
+    },
+    "dataList[id=23].content": {
+      "pl": "…wtedy syn gospodarza, szczęśliwie wyleczony, wysłuchuje waszej opowieści i ostrożnie zdradza, co wie.",
+      "kr_sha256": "6fc8973c4182983c8940bfd6596143fea9466a1afae2a36310792a868bf26852",
+      "en_sha256": "d5bee09cf834a9ed4ecb13460f40e6e74f75b4de2aedf58ad0b78b16170a71b9"
+    },
+    "dataList[id=24].content": {
+      "pl": "Były to wieści o demonie-wróżce, który strzeże Miecza Tianya.",
+      "kr_sha256": "b41546cb132ccbe61bc7707797963557c965d25e2444f5afff38f9ff1082da6d",
+      "en_sha256": "a33db416b9837af12e66cec3494547ed0e9ecb5ad417ddd495a4cb842c659c33"
+    },
+    "dataList[id=25].content": {
+      "pl": "Demon-wróżka podobno jest tym silniejszy, im mocniej świeci księżyc.",
+      "kr_sha256": "21cb87e78d4ef00b222518d0e52e55d06ab6f766984b07e2f726c1a51c15cb00",
+      "en_sha256": "576588b912c4c88084fec93c4bd43a3f10623985f25664b7973820c20574b067"
+    },
+    "dataList[id=26].content": {
+      "pl": "Przecież teraz jest pełnia… T-to trzeba iść w pochmurny dzień!",
+      "kr_sha256": "5403a9ee77d1878cc4d1f54d81b08539c3728cda18496316ec824dce725ebc51",
+      "en_sha256": "964fc20b6f7e573fd36e2b3d6624130e090f5aa0e1de35e0e91cb87836b807e8"
+    },
+    "dataList[id=27].content": {
+      "pl": "Podobno, sądząc po chmurach… za tydzień będzie padać.",
+      "kr_sha256": "a5a8ea349f618fa4a89c39d13d16661872256133603e45f8a502accfbf03f431",
+      "en_sha256": "caed5f4024e3e6d3b689ce49f721704287e02795307ad6d59ba63244346e8d6d"
+    },
+    "dataList[id=28].content": {
+      "pl": "Dobrze, że pomogliśmy…",
+      "kr_sha256": "52413e634bd171e301c5547c0d38d7444c5cf2ee76d24f129f666b580a563b5a",
+      "en_sha256": "a4fc44fed288523b07f0beb9fba68cc9675593b4f32f9eaacc9fedaae378bc18"
+    },
+    "dataList[id=29].content": {
+      "pl": "Uff. Przygotujmy się porządnie.",
+      "kr_sha256": "c67164ff2fd3d12c3dc52ed8239ed43fcf5f17ec2a430051009b0d6e6b821a32",
+      "en_sha256": "f4692d0df7d93b962267f85fd94dd7acde2ecec1a4c1d29c033e41cdfa3d97e8"
+    },
+    "dataList[id=2].content": {
+      "pl": "Eee… Sinclair, twoja Mądrość jest teraz bardzo niska, więc będzie ciężko. Jesteś tak głupi, że ledwie składasz zdania.",
+      "kr_sha256": "1aa9fc9434ae12adc4fe28dfdc90fb3dc4e3dc6e6fc73c04ae9604117f627f64",
+      "en_sha256": "b6233b22bfb7a889cc0213a3ba7895a5205a4dffb16a01332c08cd4d098e2a8a"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ale żeby ten atak wszedł, musi wypaść co najmniej 15…",
+      "kr_sha256": "f1e1d0a644df2513f417f8f57457280dec626015beeb4b086d6b5665e81f2fb0",
+      "en_sha256": "55057fa47fcfb144dd755a017585792e32dc12669faeccd89e9a258dcd37e937"
+    },
+    "dataList[id=31].content": {
+      "pl": "…No przecież się skupiam.",
+      "kr_sha256": "c354e4a31e6f5e080f0795d387383eb49b46847001ea800a2e00dfa919dcba33",
+      "en_sha256": "067b9f3259287faa24d1b42abf841691cdf3e6f9862a316ef4e46ee4b7d3d6bf"
+    },
+    "dataList[id=32].content": {
+      "pl": "O, wypadło 16!",
+      "kr_sha256": "539947277f3ada53dfdf6f3502daa2fd72655e32f5b542ca5cfb1f9fa295e8ba",
+      "en_sha256": "b08b396b8ad86292d34560afce59f5998e6b65ebe4e8e698a0233f719bf60f1e"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Ostatnim ciosem Jia Xichun demon-wróżka wreszcie pada.",
+      "kr_sha256": "53bfdc5251b1cdc9c4bb743024cf25f9c046472a77571369479efcd907017001",
+      "en_sha256": "9017a594be50d5763938dfed128944adfaecc69b0f96ad28f8b5f330f1cc7ad7"
+    },
+    "dataList[id=34].content": {
+      "pl": "Udało się! Teraz zdobędziemy Miecz Tianya!",
+      "kr_sha256": "ba7270c458231f38d0218be20fd55d66318537089941cfa8b34e3c7043e9403d",
+      "en_sha256": "af40c7b652a6cae6efb3f64b4eac9e7fea3b5f325ca356529ee0607a86a13266"
+    },
+    "dataList[id=35].content": {
+      "pl": "Uradowani chwytacie miecz wbity głęboko w ziemię.",
+      "kr_sha256": "5c073430710495e61be9b39a230ad6f2343917c66d39e660fc31dad40512dc73",
+      "en_sha256": "953bdad2e4932c431e05f7f9497952cc76fc9c0cbba311406598d41f70bc6b9c"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ach… Jak z nim wrócimy… wreszcie…!",
+      "kr_sha256": "9969b5f1cee95046b7e42f2f10321e969bf0cc3a8c14a344a13ff2fbcb26fb45",
+      "en_sha256": "98dcb945da4cbfafba7130ecb827fe3dc0d01b2232f453db9a7b2cf582f2201d"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "9da4c08f2c9d94f93f7090740a0b0dcaf087b7532629d6a1968bed765eeadc54"
+    },
+    "dataList[id=38].content": {
+      "pl": "Demon-wróżka, który zdawał się martwy, ostatkiem sił wyciąga szponiastą dłoń w stronę Jia Xichun, która właśnie dobyła miecza.",
+      "kr_sha256": "78bcab218150fe5b00bb405028c9b892ece9743f9ff027c6e68369e69e15d792",
+      "en_sha256": "907be215c8ef0e197d343f8659c51e95021417e8dfa2cffab6832dec1134bcf9"
+    },
+    "dataList[id=39].content": {
+      "pl": "N-nie!",
+      "kr_sha256": "ff32827e196d5c87c4feef7d425220e7bdfdbbb7d58fc61913427cf7479555bf",
+      "en_sha256": "e7011358731d439c1140e071df0d4103585a55b41fddfd7081f2f1239224a467"
+    },
+    "dataList[id=3].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=40].content": {
+      "pl": "J-ja… stanę przed panią, pani Xichun!",
+      "kr_sha256": "e40f29322ccae351b2ef9ff9e7c6c20e1a129dfca00b541c8b696ce0515648bf",
+      "en_sha256": "ddb22048d548df11d23cd83b9218a49a6fb3be75c312ecb3dcc09a32ffb5cb27"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ale… nawet dla ciebie to będzie śmiertelna rana…",
+      "kr_sha256": "0f513770127532eef574cc86f155246b3f534fef3c19549c8006c804e3a3720e",
+      "en_sha256": "bb477180896e856e5e95a4d0a44e5780bc0411f0cc25a92fc2906587948b83d9"
+    },
+    "dataList[id=42].content": {
+      "pl": "Zobaczmy, kości… 1… i znowu 1. Krytyczna porażka uniku…",
+      "kr_sha256": "baf85a44a5a14700ba73e8bd45f54c78ccf85ac83f439249b27e6f069ecb427b",
+      "en_sha256": "aa4cf1067c9db2b883670a4576ce7c1d3f49a909bc374c7c18696f3b4936e0af"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Nic się nie stało.",
+      "kr_sha256": "5bdbd29f8d10a6d335a460de8c4711f32a6cc6f637c6f03c1fc83837fc2086c0",
+      "en_sha256": "72237840d4c4914d79a9e3d428c340c4949a552501ce70ff98e19836ab5ead29"
+    },
+    "dataList[id=44].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=45].content": {
+      "pl": "Sinclair, broczący krwią, pada na ziemię. Demon też, jakby zużył wszystkie siły, już się nie rusza.",
+      "kr_sha256": "e7377a05a3d1cb3170f54747da55efe827f5f8cd68e1bc9528e69b8a75abf62d",
+      "en_sha256": "51c3cdae51f9be3f8c56d79f7971469586d6cb1cefef664c5ca3ad0e74104acc"
+    },
+    "dataList[id=46].content": {
+      "pl": "Sinclair!",
+      "kr_sha256": "09caea29b9afaefe65e47bcd048ae50c58e96a625345c5f3a8a7e01f411401ea",
+      "en_sha256": "3980323ae21042113591a4f30c53563a2a5c5c5082427516f1705a7b48bd18b3"
+    },
+    "dataList[id=47].content": {
+      "pl": "Proszę… mnie zostawić… Niech pani weźmie ten miecz… i zejdzie do wioski… I udowodni… wszystkim… kto jest… prawdziwym przywódcą…",
+      "kr_sha256": "41978d71546f650b77d0dfb244ce711a486c3ef618f862bf6154d032bdd2a542",
+      "en_sha256": "9b463a1eb181fc76982af33776192b28eee7acae8152d6b35f11463130b0cfd0"
+    },
+    "dataList[id=48].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=49].content": {
+      "pl": "Co mi po mieczu… skoro nie ma przy mnie towarzysza, z którym tu doszłam…",
+      "kr_sha256": "d75001b2c7e62b0009b75ddf70fe242ba2a878acc4811ef7d050d8b007ea40fd",
+      "en_sha256": "1297427eaf725efdd892859699f774b978666b013d250f4da6a1c1c8c28209ad"
+    },
+    "dataList[id=4].content": {
+      "pl": "To… może… da się sprawić, żeby gospodarz mi zaufał, bez gadania? Z moją Siłą chyba przekonam go nawet bez składnych zdań.",
+      "kr_sha256": "e0999cdd05da3f8221391c5ee6067456301e0cae5d4f419ed2e19e70572d47a2",
+      "en_sha256": "f0860da082e130b100fef5c5aed9a01bc88cc2bbcabc1f409fe6b4106f9ee842"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ja… opatrzę Sinclaira i pomogę mu iść… Nie zejdę sama…",
+      "kr_sha256": "47f53de0e61c4e985c9fc7a37c7b6171c6ec531361f003b7a9a4ac49c963866a",
+      "en_sha256": "b7aab1c0f071fd9d97a1d8c8a09aed4d520d580ac491cca156eb06a5fe1c718c"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ej, jak wybierasz tak, to…",
+      "kr_sha256": "fb8a0623310e4bc4f877343767588a479ea2953896ab5d0c9ac40b4234d91efd",
+      "en_sha256": "69bc2b43772e8b3d02fcbee0d98c29ba073769d7e88f01bd4edcda68acef3868"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ledwie go opatrzyłaś, krwawienie ustało… Bo jest taki zdrowy… Każdy inny od razu by zginął od takiej rany… ale on szybko doszedł do siebie…",
+      "kr_sha256": "cb8646c36611208ff4b28529e64356633fb6a0a111a81ba9a9b21b7c96d53cb4",
+      "en_sha256": "329563bc3d2f8177534b3f54deb41372751f5c55f0329037c6a4c53da2da2228"
+    },
+    "dataList[id=53].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=54].content": {
+      "pl": "Wstań, Sinclair… Złap się mojego ramienia… Krok po kroku…",
+      "kr_sha256": "6135bab17624f0dbf541714640eb8ebbe7bfe136aa42710dba3151c71d0de510",
+      "en_sha256": "e80478b7c44ccb951fd8fae22572369a07de6687407d9cd477bce0d0fbee0191"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Ach, pani Xichun… Widzi pani…? Tam… wszyscy, którym pomogliśmy… wyszli nas powitać…",
+      "kr_sha256": "e1d424a8ae6f3dc1668a734b0585eea8ea8ebd7f55f126009aa0a223bf6d30dc",
+      "en_sha256": "92e21dcb8e8d79704ff18d8931c4bb2f949f66da06ecdcad4143364faa009e9f"
+    },
+    "dataList[id=56].content": {
+      "pl": "Tak… Sinclair, gdyby nie ty, nie pomyślałabym nawet, żeby wysłuchać historii mieszkańców.",
+      "kr_sha256": "8e4685defe83247c10f02c148e63a4c74e06a963fc464053f5ff965eeeaab480",
+      "en_sha256": "d677802b3d2edd96d7059c2877fdf6a42e674ec6e9c216dcf5013ef534247342"
+    },
+    "dataList[id=57].content": {
+      "pl": "Miecz… był tylko symbolem…",
+      "kr_sha256": "ad5ec8dc9a828536c732c7e774e41a028139bcf9390d67a4d13e92ae1c2df3e0",
+      "en_sha256": "e458f7caab3becbbe9ec864b62632ce8b3e56366964d408ede76ba0cf0b3cdb9"
+    },
+    "dataList[id=58].content": {
+      "pl": "To starania i doświadczenia, które zebraliśmy, szukając miecza… doprowadziły mnie do roli głowy… nie, przywódcy.",
+      "kr_sha256": "b827b3b200cf72d9b999a0f9bd4ff7eb752cb6ed3d36f8492b95a3a10cfc0ca8",
+      "en_sha256": "10d2554b3428331d075e06a81d43434fa7677c94b023eb1beec88178f39ace74"
+    },
+    "dataList[id=59].content": {
+      "pl": "Racja. To starania wszystkich… pozwoliły szczęśliwie zakończyć tę eksplorację.",
+      "kr_sha256": "56e2b9e9572721e59a324ef2c250b9c4f0efe458758c3f3d1df90f099188ffc9",
+      "en_sha256": "544c51952561188a01a407a3ee94f4b975b32c8d7f3cb928fba01216200f439a"
+    },
+    "dataList[id=60].content": {
+      "pl": "<…Czy oni już w ogóle pamiętają o lekcji?>",
+      "kr_sha256": "65cac64636ed925d5044bc47190e793c17f9a1b07789d71c30cf12dca99becf2",
+      "en_sha256": "ca2ee3250d30b04d665e547978982c43d498cf25de852880f029e6880f76ba99"
+    },
+    "dataList[id=6].content": {
+      "pl": "Chwila…",
+      "kr_sha256": "aa8e0b7af375a12ac9cb4fc0e4bdb527521f31c05737bc88637a909be3edc09b",
+      "en_sha256": "1acb86f61631be95f25dddb66396ee986f5cbcffc3aa0f2c6bdeaf3eeb4c72c6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ja spróbuję przekonać gospodarza.",
+      "kr_sha256": "d013f10e64a55886135f9524a79129b5892414419907e1e6958234cdb0da982d",
+      "en_sha256": "e65db551d7972e6e551212e3164a9c7c54f8b1364871e744052aa4eb49b3885f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Mam wysoką Mądrość, więc łatwo mnie posłucha.",
+      "kr_sha256": "86839fcfc9e97935aeef637b77fbbd13c31c801a5b9c5c97127dcfc53cf9f069",
+      "en_sha256": "03671a85f825766f7f63716aebf0640371ca83ac3997092d9c1036253b9d6a7b"
+    },
+    "dataList[id=9].content": {
+      "pl": "Rzut się udał. Gospodarz odwraca się do ciebie.",
+      "kr_sha256": "f0376e00d624c6fcd05f6f9029d790a75b0c375306d5272c65762a341978fbb1",
+      "en_sha256": "3eda327a394bda5140b2d60b60efac06d4302dd53bde916c049ee8bac826a3a6"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=10].content": {
+      "pl": "Cóż oni mówią?",
+      "kr_sha256": "b1955c44b8535060b1817327c7fbbdb30a953fd1d53599d1eb02bf4df94ab2c2",
+      "en_sha256": "2555e7ea317fab9bf39def7aca43980a4b76dfb8f03037e28008c2117b33989d"
+    },
+    "dataList[id=11].content": {
+      "pl": "<color=#ffffa1>Normalne porozumienie się z nimi raczej nie będzie możliwe. To w końcu loch wyobrażeń.</color>",
+      "kr_sha256": "66556d8ffd01e378d1544ccebcf41bfa06bdb6a55f4859c9cde846d19e32927b",
+      "en_sha256": "6359c97a40d39483c47ab058c822e69ce344c8f90b73eff5557869a3e2fbce0f"
+    },
+    "dataList[id=12].content": {
+      "pl": "No to zrób coś z tym!",
+      "kr_sha256": "4ec621f67025057271638bf6165367ca250795341997c9593c432b181a9b5216",
+      "en_sha256": "a2daf9d1404601b043318c2828c8646cf4e05a363eabec9ae5ab9dd00f567950"
+    },
+    "dataList[id=13].content": {
+      "pl": "<color=#ffffa1>Przykro mi, ale gdyby to było możliwe, uczyniłbym to miejsce ciekawszym. Choćby na podobieństwo tamtej Biblioteki, w której ponoć są wszystkie książki…</color>",
+      "kr_sha256": "e2c8067982cd7b1ab2c2063182cbb88d1e4ab5f1e5c75a5e7b0752abdb5a5949",
+      "en_sha256": "d6e562c4b48a2e38e315e874199b0b4d80010982c7c9a3fe81b1f79deec15120"
+    },
+    "dataList[id=14].content": {
+      "pl": "Pan… był kiedyś… w Lobotomy Corporation?",
+      "kr_sha256": "35b693bad1b58d6355b9443dd816a8a0c47820fd3f0a097c0d871621948bcc9c",
+      "en_sha256": "1efa6656a074788fb149eca33eaf8c7f71ed3dc3a937fe71c8e15d3b2353b07e"
+    },
+    "dataList[id=15].content": {
+      "pl": "<color=#ffffa1>To już tylko jeden z rozdziałów minionej kariery.</color>",
+      "kr_sha256": "c14a3dbb3579c179ef50d827dd772793ef1104e5f7721c9a15f970bedf0abbda",
+      "en_sha256": "70c4076a2d4851cc85a8108b9ed6c58da9b8218b728eb6a53fe93fa153a10694"
+    },
+    "dataList[id=16].content": {
+      "pl": "My… nas…",
+      "kr_sha256": "8c9bdcace5fce140954390e5d029bb1ddde7a8d8a241838abedeff2567d1cf5f",
+      "en_sha256": "1f83cee4f953274aeba7d74facae46097610ba847bfcd5f50107242bb314e4cd"
+    },
+    "dataList[id=17].content": {
+      "pl": "Zamiast rozmawiać, ocenzurowani ludzie zaczęli groźnie wymachiwać bronią i zagradzać nam drogę.",
+      "kr_sha256": "af006f8582faba6ffccb9c18b52130a61609448b6dd2d225a6e003422432b0a7",
+      "en_sha256": "48a9064824f6bf0020c3a19c4a8cb478ef61d33cd1ae6164e19d76431570f24c"
+    },
+    "dataList[id=18].content": {
+      "pl": "W takim razie… żeby iść dalej, będziemy musieli ich pokonać.",
+      "kr_sha256": "b591368829f08e6e8f9e77c29072a77d79c200dae713171ca614674fcedd0edf",
+      "en_sha256": "2f781c68375f32781186b84357b78308cfef3dabdfacf3bd3f37c563e2f92243"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Nie ma wyjścia. Trzeba walczyć…>",
+      "kr_sha256": "f430e21d360a2e0e28fae71458948568e90430379d7cc7b7045ea111cbeb3557",
+      "en_sha256": "acf1070fb82dbac6aab2563b4e7d92d544b0404154e61cd8d22cb0f451ced040"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Czemu ci ludzie wyglądają…>",
+      "kr_sha256": "a497987043ae9a0764dcce3adb521ec6a2f1b1d424a1e0dc1fa1d6efdbfd57ca",
+      "en_sha256": "becf534766f4d9dcec5140c91bddd022aad373c50bfdea622514797b90ad5eef"
+    },
+    "dataList[id=3].content": {
+      "pl": "<color=#ffffa1>Na szczęście, jak widać, częściowo mogę sam sprawować cenzurę.</color>",
+      "kr_sha256": "f31a6f05abc95e09070121b88e8c81bed642b3f49f10ae7b76a3de9e1bc5eeeb",
+      "en_sha256": "7d3cfd1d588c50a1f0e3677ee002ccdc0357a67c13b51cef991eca6267a21240"
+    },
+    "dataList[id=4].content": {
+      "pl": "<color=#ffffa1>Waszym celem jest sklasyfikować Zniekształcenie, dotrzeć do końca lochu wyobrażeń i przywrócić mnie do pierwotnej postaci.</color>",
+      "kr_sha256": "4d4dfa5ac572673df1ca1eff303f212601265a9d30be66a0688c51545464846a",
+      "en_sha256": "b9541305eb9ce69c7efba1f05368abd7daa78c5e1a5bd77c10db5b1ad4c81805"
+    },
+    "dataList[id=5].content": {
+      "pl": "<color=#ffffa1>A nie grzebać w mojej przeszłości.</color>",
+      "kr_sha256": "e0bedc047bc2b0062877f20ed41fae91d0659c0ca6ec7f5c31935c7316581d3a",
+      "en_sha256": "553aa5980b28e7b523800a9c117a470977f4da52d3390c6983c8088798b60076"
+    },
+    "dataList[id=7].content": {
+      "pl": "To jest…",
+      "kr_sha256": "2ac45f621824642191d591138f910aefb55d14e33d21977c9dbbe90736419dbf",
+      "en_sha256": "fce7e457e76f19b29dfb34bd8bf5de523658da6e908e00ace861832798043551"
+    },
+    "dataList[id=8].content": {
+      "pl": "Zda się, że… to miejsce jest nam znajome…",
+      "kr_sha256": "1b7d80911f08b02e28bac794b236a5b7589cb11e44b2e0fdd9609daccd7e309c",
+      "en_sha256": "8dd14a726b70078dd00db06c089b2c2bb6293836f0666cee519ffbbba3070c6e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ty… my…",
+      "kr_sha256": "d7f7634116b20c31ea6641c92885a1c4bca0945b9d6a0e87d6c45378cadbe466",
+      "en_sha256": "5f75e805ce99f1705ef9292742bda251cb19f6c4dac866a369714bbca808034e"
+    }
+  }
+}

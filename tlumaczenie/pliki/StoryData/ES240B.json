@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ech, dobrze, że dałem sobie przyszyć głowę z powrotem.",
+      "kr_sha256": "037c563fc815b6f203b0ab9f3f24ce7d0935dddf1bda6f46a1a20203c524f2aa",
+      "en_sha256": "70a3507bfa98948b2265ba0e8136a4f3ae49f0e1cbf23504eb78be37b063b9c5"
+    },
+    "dataList[id=1].content": {
+      "pl": "Choćby po to, żeby popatrzeć, jak wszyscy padają z nóg przez taką dziecinną zabawę.",
+      "kr_sha256": "a9f6572f90a07e567156579ee48d7dbf1e68f76813502f4ed7ee47c6291115de",
+      "en_sha256": "6b778a83f35ce7ccb9c80382d396f08c6d613cc454167bcfbf97c07b7d497d63"
+    },
+    "dataList[id=2].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=3].content": {
+      "pl": "Otwieram oczy w sali pooperacyjnej, a tu same wieści, których szkoda by było przegapić.",
+      "kr_sha256": "e6aaaf5fb8f7480d7f4a51359719f5c0699e884dcfd46c17caf6a573869b4126",
+      "en_sha256": "ec7d65412acb75ef61eb56baba91f24d2d0e99ba606c0b9131db43a9fde8956d"
+    },
+    "dataList[id=4].content": {
+      "pl": "Połowę przywódców rodów wyłapali jednego po drugim, bo niby przyłączyli się do spisku czy coś…",
+      "kr_sha256": "76d8e7c567ce8074f2c20c77eec4a612454dad2faf7a139782dafabe2fc3ff6b",
+      "en_sha256": "137a6d9c01df33caf30fa6f86295d6cf7fd4d78d3a99c4005ccafaa2f557287e"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ha. Stołek głowy rodu przypadł jakiemuś marnemu żółtodziobowi z rodu Jia.",
+      "kr_sha256": "b081858aa2bd1989027dd12f0c915e894a883d34e0b2ea6878386451345ba138",
+      "en_sha256": "4a096d5d648ef39235794378bac2c295ce7aee9eb146d9222e03dcc2a5bd71ee"
+    },
+    "dataList[id=6].content": {
+      "pl": "Zaręczyny mojej kochanej siostrzyczki zerwane. A na dodatek przylepili jej łatkę zdrajczyni rodu.",
+      "kr_sha256": "38299f2a44bd68e4acde902cd4c4da3b4647fad621402cd3cb6fd174e38bbf15",
+      "en_sha256": "06203233725b047ab20df2e55aed39c6add73c9085ca97eff022abd0bbfb95d5"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wszystko, co na świecie najzabawniejsze, dzieje się akurat wtedy, kiedy śpię, co? No?",
+      "kr_sha256": "b1f76c0cb64ed40124cf2c691f0af96df61bea67cf9c4aa281adfbd88c905cd5",
+      "en_sha256": "665b15ed3401066105bd2ff0c03553545fd379d2f7d6747d5ca3c70b53d9d9c9"
+    },
+    "dataList[id=8].content": {
+      "pl": "Na posiedzeniu zwyczajnym się nie pokazałeś, czyli nie masz ochoty mieszać się w sprawy Hongyuan. To po co tu przyszedłeś?",
+      "kr_sha256": "f302729b8569241b7c688cc50fbf805679e143a987b7afcb610acb89c259b52b",
+      "en_sha256": "5297dd2c66ecefdc4aa742a945bd5bd116b75dc09618ee0357b327f69ec6dde4"
+    },
+    "dataList[id=9].content": {
+      "pl": "Bo wygląda zabawnie!",
+      "kr_sha256": "3bc81a5d73001c5c7618324009c75d852b67ffe4bfe49ce79ba93ed27d843102",
+      "en_sha256": "cb4c9d876df6d927120e90086297541aa06fc5198bf67291ab41ceb2e4d4b1b9"
+    }
+  }
+}

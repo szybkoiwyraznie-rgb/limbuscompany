@@ -1328,30 +1328,30 @@ W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Though I may forgive them in Father's stead... he will not find the same clemency within him for my absolution.
-- **Poranne powitanie:** La Manchaland opens soon. How... many of the Family will visit me today, I wonder. How many times will I be forced to tell them 'It's going to be okay' today, I wonder.
-- **Popołudniowe powitanie:** There once was a time when I believed in the greatness of hemobars. Every gnashing of my teeth against this brick reminds me of the foolishness behind that faith.
-- **Wieczorne powitanie:** Did you ever get a good look at the hands of the Brothers who visit me? Their hands, their fingernails are all torn and pulled from digging through the dirt... But I only have one thing to tell them. That they have to just live on, no matter what. That we have to endure this hardship.
-- **Rozmowa 1:** Our only sustenance is blood given to us by humans. Ah, how sweet it is. Yet the happiness of the Family remains buried forever in these grounds...
-- **Rozmowa 2:** Here's something I learned while giving consultations to humans in my attraction. My Family has but one desperate, endlessly repeating question—a wish, even—how can we withstand this thirst? But human concerns are so... varied.
-- **Rozmowa 3:** This too, must be endured... This is a discipline for myself. The retribution Father would have given me... had he not left on his adventure.
-- **Rozmowa po synchronizacji 1:** I know. Any attempts to try to suppress this thirst, to forget it for even a second... it's all pointless. I've tried them all myself. But... what else can I do but feed them these... stock phrases? If you know anything else I can tell them, please... I...! I want to know, too.
-- **Rozmowa po synchronizacji 2:** I want... blood... no. Don't even think about it. Ah... where is Father now, I wonder? Did he find the helm, the Relic?
-- **Bezczynność:** Did you think about blood today? I did. What about yesterday? Yeah, what about yesterday? Did you also think about blood? Of course I did. Then how about tomorrow? Will you think about blood tomorrow? Are you sure? No, we shouldn't. But can we not think about blood? We're Bloodfiends.
-- **Synchronizacja:** Though this shame may be masked... the thirst underneath its surface won't leave me alone.
-- **Wybór do składu:** If that is your wish.
-- **Wejście na etap:** Let reason be with me today.
-- **Wybór w walce:** Can you come back later for the consultation? I'm a bit... occupied at the moment.
-- **Rozpoczęcie ataku:** Are you a sinner as well?
-- **Przełamanie wroga:** This too shall be forgiven...
-- **Przełamanie:** Pain... must be endured...
-- **Pokonanie wroga:** ... so rest now, forevermore.
-- **Własna śmierć:** Hnh. Finally... freed from... the hunger...
-- **Udana próba:** I'm always here... for you. If something ails you... again, feel free to pay a visit any time.
-- **Nieudana próba:** I just... need some time. I can't think about anything other than... blood...
-- **Zwycięstwo:** This is just... a fleeting thirst. I shouldn't let this victory high compel me into quenching it. Of course not.
-- **Zwycięstwo EX CLEAR:** Blood... there is... so much blood... overflowing... Give it to me! A sip— no, even a droplet of blood! Even if Father will never forgive me for it... I need this!!
-- **Porażka:** Not only did I defy my Father... I sought blood... This failure is the humiliation I deserve.
+- **Pozyskanie Tożsamości:** Nawet jeśli wybaczę im w jego zastępstwie… Ojciec mnie nie rozgrzeszy.
+- **Poranne powitanie:** Zaraz otwarcie La Manchalandu. Ilu członków Rodziny przyjdzie dziś do mnie… Ile razy powtórzę, że wszystko będzie dobrze?
+- **Popołudniowe powitanie:** Był czas, kiedy ani przez chwilę nie wątpiłem, że batoniki z krwi to wielka rzecz. Ile była warta ta wiara, przypominam sobie za każdym razem, kiedy żuję tę grudę ziemi.
+- **Wieczorne powitanie:** Widziałeś ręce braci, którzy do mnie przychodzą? Wszyscy co do jednego nie mają paznokci. Bez końca drapią i rozkopują ziemię… A ja zawsze mam dla nich te same słowa. Po prostu… żyjcie. Trzeba wytrwać.
+- **Rozmowa 1:** Nasz jedyny posiłek to krew, którą dają nam ludzie. Ach, jakże jest słodka. A szczęście Rodziny na zawsze pogrzebane pod tą ziemią…
+- **Rozmowa 2:** Rozmawiając z ludźmi w atrakcji, coś zrozumiałem. Rodzina, odchodząc od zmysłów z pragnienia, bez końca pyta tylko o to, czym je przetrwać… a troski ludzi są naprawdę… bardzo różne.
+- **Rozmowa 3:** To też trzeba znieść… Sam wymierzam sobie karę. Tę, której nie może mi wymierzyć Ojciec, bo wyruszył na przygodę.
+- **Rozmowa po synchronizacji 1:** Wiem, że żaden sposób, żeby wytrzymać albo zapomnieć o pragnieniu, nic nie daje. Próbowałem wszystkich. Ale… co mogę im powiedzieć, jeśli nie te wyświechtane słowa? Jeśli znasz jakiś sposób… błagam, ja też…! Ja też chcę wiedzieć.
+- **Rozmowa po synchronizacji 2:** Chcę się napić krwi… Nie. Nie myśl o tym. Ach, gdzie teraz jest Ojciec? Czy w końcu znalazł ten relikt, który wkłada się na głowę?
+- **Bezczynność:** Myślałeś dziś o krwi? Myślałem. A wczoraj? Jak było wczoraj? Wciąż myślisz o krwi? Oczywiście. To jesteś pewien, że jutro też będziesz? Nie, nie wolno. Ale czy my, Krwiopijcy, w ogóle potrafimy nie myśleć?
+- **Synchronizacja:** Choćbym zakrył hańbę maską… pragnienie, które noszę w sobie, wciąż mnie dręczy.
+- **Wybór do składu:** Jeśli taka twoja wola.
+- **Wejście na etap:** Oby i dziś udało mi się nie postradać zmysłów.
+- **Wybór w walce:** Rozmowa później… Teraz… nie mam na to czasu.
+- **Rozpoczęcie ataku:** Ty też jesteś grzesznikiem?
+- **Przełamanie wroga:** I to wybaczę…
+- **Przełamanie:** Ból, który trzeba znieść…
+- **Pokonanie wroga:** …Śpij na wieki.
+- **Własna śmierć:** Ha. Nareszcie… od głodu…
+- **Udana próba:** Jeśli coś ci ciąży… to następnym… razem też przyjdź.
+- **Nieudana próba:** Daj mi… chwilę. W głowie znów mam tylko krew…
+- **Zwycięstwo:** To tylko chwilowe pragnienie. Nie wolno, upojony zwycięstwem, gasić go krwią. Absolutnie nie wolno.
+- **Zwycięstwo EX CLEAR:** Krew… tyle krwi się przelewa… Łyk, nie, choćby kroplę, daj mi! Nawet jeśli Ojciec mi nie wybaczy!!
+- **Porażka:** Nie dość, że sprzeciwiłem się woli Ojca, to jeszcze łaknąłem krwi… Ta żałosna porażka to zasłużona kara.
 
 ### 000 Ocalały z Biura Ognista Pięść — Gregor
 Season 5: Oblivion · Fikserzy, Biuro Ognista Pięść
@@ -1493,30 +1493,30 @@ Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo poko
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** They're... all from our Office. Firefist Office.
-- **Poranne powitanie:** Nothing changes here when the sun rises. A tiny room with rotten air, clammy walls... boxed in without even a ray of sunshine. That we even used to dream of something stupid like hope in this semi-basement coffin... it all feels like a bad joke now.
-- **Popołudniowe powitanie:** Ah, I like getting there early. P Corp. and their joke of a briefing starts around noon, you know. I've sat through it more than enough times to remember every little word of it, but... I always try to pay attention anyway. The dead leave good intel... both for killing and surviving Bloodfiends.
-- **Wieczorne powitanie:** When that wretched amusement park opens, when that music begins to play... I can almost see them again. Wearing the same clothes they wore that day. But it's all just a mirage... And I should stop letting illusions be my only solace.
-- **Rozmowa 1:** I don't want to join the Bloodfiend Hunters. I don't hate those monsters—Bloodfiends—like the hunters do. ... I just want to see La Manchaland burn. It's the least I can do as the last survivor of Firefist Office.
-- **Rozmowa 2:** You want to know which Workshop I got this arm from? Huh. I think it was some Backstreets Workshop that hasn't even been open for a month and was already well on the way to closure. The owner was clearly a new fella in the business with no connections to speak of, but had some talent. Which means that we managed to snag decent gears for cheap.
-- **Rozmowa 3:** Rain... Big sis hated it. Said it makes everything feel clammy and cold, said she can't even spark the fire right when it rains... I didn't mind it then, but now... not so much. The amusement park doesn't open when it rains, you see.
-- **Rozmowa po synchronizacji 1:** I'm not gonna flaunt these middling results to line my pockets with contribution rewards. The dead won't forgive me if I do. Instead, I'm... I'm gonna burn it all down. That disgusting amusement park, and the clothes they forced onto her... all of it.
-- **Rozmowa po synchronizacji 2:** There it is, growling and skittering toward the burnt and congealed blood like the bloodsucking animals you are. Now you're behaving as Bloodfiends should, aren't you? Trembling in fear makes it look as though you're pretending to be human, even if it is water that makes you shudder.
-- **Bezczynność:** ... Care to spare me a cig? I've got light. ... I guess that's all I've got.
-- **Synchronizacja:** It's a cold, cold City, bud… Let’s at least have the decency to serve revenge piping hot.
-- **Wybór do składu:** I've prepped plenty of fuel.
-- **Wejście na etap:** ... They always open with this music.
-- **Wybór w walce:** This conversation can wait... until the park closes.
-- **Rozpoczęcie ataku:** Let's see how much more of this you can take.
-- **Przełamanie wroga:** I don't assume you have any last words?
-- **Przełamanie:** Haah... don't worry. Wound's been cauterized.
-- **Pokonanie wroga:** ... All burnt to ashes.
-- **Własna śmierć:** Haah... isn't it too... early for me to join them...?
-- **Udana próba:** I've done all kinds of odd jobs to make ends meet.
-- **Nieudana próba:** ... I'll do better next time.
-- **Zwycięstwo:** So this is as far as I get this go around, huh... Next time, I'm coming back to burn that wretched parade alive.
-- **Zwycięstwo EX CLEAR:** What'd I say, big sis? I said I'd return to burn it all down.
-- **Porażka:** ... I'll leave nothing but ashes next time. I won't leave even a drop of blood for you to lap on.
+- **Pozyskanie Tożsamości:** To… strój naszego Biura Ognista Pięść.
+- **Poranne powitanie:** Choć słońce wzeszło, tu nic się nie zmienia. Zgniłe powietrze, wilgotne ściany, ciasny pokój, do którego nie wpada ani jeden promyk… Że w takiej suterenie też były czasy, kiedy żywiliśmy jakąś tam nadzieję… teraz wydaje się to żartem.
+- **Popołudniowe powitanie:** A, lepiej wyjść trochę wcześniej. Ta odprawa, na której gadają bzdury w P Corp., zaczyna się w południe. Znam już ją na pamięć, aż mi uszami wychodzi… ale i tak staram się słuchać. Informacje, które zostawili zmarli, się przydają. Czy przy łapaniu Krwiopijców. Czy kiedy trzeba uciec żywym.
+- **Wieczorne powitanie:** Kiedy to przeklęte wesołe miasteczko się otwiera i słychać muzykę… przez chwilę widzę ukochanych ludzi w znajomych strojach. Wiem, że to wszystko przywidzenie, a i tak szukam w nim pociechy… Pora chyba z tym skończyć.
+- **Rozmowa 1:** Nie zamierzam zostać Łowcą Krwiopijców. Nie nienawidzę tych potworów, Krwiopijców, tak jak oni. Chcę po prostu… jako ocalały z Biura Ognista Pięść spalić La Manchaland.
+- **Rozmowa 2:** Z jakiego Warsztatu ta ręka? Ha. To był chyba warsztat w Zaułkach, otwarty niecały miesiąc wcześniej. Właściciel był nowy i chyba bez znajomości, bo nikt tam nie zaglądał… ale talent miał. No, dzięki temu dało się kupić coś porządnego za grosze.
+- **Rozmowa 3:** Pada… Jak sobie przypomnę, szefowa tak nie cierpiała deszczu. Mówiła, że ogień się nie chce palić i człowiek cały przemaka… Wtedy było mi wszystko jedno, ale teraz ja też nie lubię deszczu. Bo jak pada, wesołe miasteczko się nie otwiera.
+- **Rozmowa po synchronizacji 1:** Nie zamierzam się wykazywać byle jakimi zasługami, żeby z premii jakoś wiązać koniec z końcem. Zmarli by mi tego nie wybaczyli. Ja… będę palić do końca. To odrażające wesołe miasteczko, stroje, w które ubrali szefową, wszystko.
+- **Rozmowa po synchronizacji 2:** No, i o to chodzi. Zamiast trząść się jak człowiek ze strachu przed wodą, rzucać się jak zwierzę na widok krwi, której tak łaknęliście, a która zagotowała się w ogniu i przywarła… To bardziej w stylu Krwiopijcy, nie?
+- **Bezczynność:** …Masz papierosa? Bo mi… został już tylko ogień.
+- **Synchronizacja:** Nawet w tym zimnym Mieście… przynajmniej zemsta powinna być gorąca, nie?
+- **Wybór do składu:** Paliwa przygotowałem w bród.
+- **Wejście na etap:** …Słychać muzykę na wejście.
+- **Wybór w walce:** Dokończymy rozmowę… po zamknięciu.
+- **Rozpoczęcie ataku:** Zobaczymy, ile wytrzymasz.
+- **Przełamanie wroga:** Ostatnich słów chyba nie masz?
+- **Przełamanie:** Uff… W porządku. Ranę przypaliłem.
+- **Pokonanie wroga:** …Wszystko spłonęło?
+- **Własna śmierć:** Ech… Chyba trochę za wcześnie… żeby się z nimi spotkać…
+- **Udana próba:** Żeby jakoś przeżyć, robiłem już prawie wszystko.
+- **Nieudana próba:** …Następnym razem pójdzie lepiej.
+- **Zwycięstwo:** I tym razem utknąłem tutaj… Następnym razem i tę przeklętą paradę, która czeka dalej… zamienię w morze ognia.
+- **Zwycięstwo EX CLEAR:** Widzisz, szefowo… Co mówiłem? Mówiłem, że wrócę i wszystko spalę.
+- **Porażka:** …Następnym razem spalę więcej. Nie zostawię wam ani kropli krwi do picia, nic.
 
 ### 000 Wataha Heishou - Gałąź Si — Gregor
 Season 6: Zàng Huā Yín · Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.
@@ -1650,30 +1650,30 @@ Jeżeli ginie w tym spotkaniu: każdej tury na początku walki nakłada 2 [Oddec
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** This is pretty much a human arm alright. I thought they were replacing both of my arms with actual snakes.
-- **Poranne powitanie:** Doesn't this lord have the common decency to let his Heishou relax after an all-nighter...? Not a fan of his morning summons. Eh, guess he's got much to learn, being new in the game and everything~ He'll soon get so stingy with us that he might forget to summon us where we're needed.
-- **Popołudniowe powitanie:** Thought I was losing weight from the stress of going cold turkey on tobacco, but... apparently it's an intended effect of the Si Bolus. Gotta get used to it, I suppose~ This skin and bones body isn't pretty, but it really does come in handy for our missions.
-- **Wieczorne powitanie:** Daguanyuan gets real quiet around this hour. The lords live in such fancy, luxurious homes... but they can't even get a wink of sleep at night. Being a Heishou's no way to live, but these lords have it pretty rough, too.
-- **Rozmowa 1:** Well... Each branch of the Heishou specialize in different jobs, and we snakes benefit from having some flexibility. In both the literal and metaphorical meanings of the word. We're more like covert operatives; can't go rushing into things like roosters in a cockfight, right?
-- **Rozmowa 2:** I bet these stretchy arms makes me a tricky enemy to fight. These arms can blindside them by coming in from any distance, any direction.
-- **Rozmowa 3:** Us Heishou are a step removed from the complicated network of resentments and favors that Hongyuan folks have, which means that we don't have much reason to hesitate when carrying out our missions. Resentment is for someone close to you. It'd be weird to take revenge on a tool that goes away just as quickly as they appeared, right?
-- **Rozmowa po synchronizacji 1:** I've served every damn family in Hongyuan. The Kongs before they were massacred, the Shis during their decline, and the ever-powerful Jias. That makes me realize just how long I've survived in this hole. I can feel death just around the corner, but... I just molt outta my slough and come back like nothing happened...
-- **Rozmowa po synchronizacji 2:** I'm a survivor. Been one for a long, long time... but it's all pointless. Life's grown so dull that I've lost all attachment to life and death. But I know that real death'll come when... the last of my emotions erode away.
-- **Bezczynność:** ... The lord sent out an order? Oh, man... I gotta stop zoning out like this. Let's hurry on.
-- **Synchronizacja:** Hey, no point in looking around for a way out. I'm all coiled up now, ready to strike. You're not getting out of this.
-- **Wybór do składu:** Don't you hear a snake slithering somewhere?
-- **Wejście na etap:** This... is a pretty good infiltration route.
-- **Wybór w walce:** Told you to watch yourself around a coiled-up snake.
-- **Rozpoczęcie ataku:** Now, give it a real good guess. Which direction will my arm strike from?
-- **Przełamanie wroga:** Didn't see that coming, did you?
-- **Przełamanie:** Hup...
-- **Pokonanie wroga:** Clean bite, huh?
-- **Własna śmierć:** Haah... So death can claim me, after all.
-- **Udana próba:** Told you I can handle it, my lord.
-- **Nieudana próba:** Now, ain't that a snake's tail of an ending? A real letdown.
-- **Zwycięstwo:** Let some of 'em get away, but I've already marked them with the Deathrite venom. They won't get very far. Let's head back, the lord'll be satisfied.
-- **Zwycięstwo EX CLEAR:** With this... looks like I'll be saying goodbye to this lord soon. He made sure he got the bang for his buck, though.
-- **Porażka:** Gonna have to keep things low-key for a while. Failing such an easy mission... guess I'll be sticking with this lord for a bit, huh?
+- **Pozyskanie Tożsamości:** No, to jest jeszcze ludzka ręka. A ja myślałem, że po tym zabiegu obie ręce zmienią mi się w węże.
+- **Poranne powitanie:** Jak ktoś cię używa całą noc, to rano powinien dać odpocząć. A ten nowy pan ciągle woła i z rana. No, dopiero co podpisał kontrakt, to może nie wiedzieć~ Później będzie tak oszczędzał, że przegapi, kiedy trzeba użyć.
+- **Popołudniowe powitanie:** Na początku myślałem, że to ze stresu po rzuceniu fajek zostały ze mnie skóra i kości, a to chudzielstwo to działanie pigułki Si. Trzeba przywyknąć~ Wygląda paskudnie, ale na zadaniach takie cienkie ciało się przydaje.
+- **Wieczorne powitanie:** O tej porze w Daguanyuan robi się naprawdę cicho. W takim wygodnym, pięknym domu… nie mogą spokojnie spać, tylko wstrzymują oddech. Heishou Heishou, ale bycie panem też chyba nie jest takie fajne.
+- **Rozmowa 1:** No… każda Gałąź Heishou robi co innego, więc wężom lepiej być giętkimi. I w myśleniu, i w działaniu. My musimy załatwiać sprawy po cichu, a jak będziemy się zachowywać jak te bojowe koguty, co rzucają się w ogień i wodę, to nic z tego nie wyjdzie.
+- **Rozmowa 2:** Ręka, która się tak wydłuża… dla przeciwnika to pewnie spory kłopot. Trudno ocenić odległość, a do tego w ogóle nie wiadomo, kiedy i z której strony spadnie cios.
+- **Rozmowa 3:** Heishou stoją krok z boku krzywd i długów wdzięczności Hongyuan. Dzięki temu nic nas nie krępuje przy zadaniach. Urazę żywi się do kogoś bliskiego. Chować urazę do obcego narzędzia, które na chwilę wyskoczy i zniknie, to chyba dziwne, co?
+- **Rozmowa po synchronizacji 1:** Służyłem już wszystkim rodom w Hongyuan, jakie są. I wytępionym Kongom, i Shi, kiedy pełzali po dnie, i potężnym Jia. Jak o tym pomyśleć, to długo już żyję. Chyba pora umierać, a ja tylko zrzucam skórę i znów wracam żywy…
+- **Rozmowa po synchronizacji 2:** Długo przetrwałem… ale niewiele to znaczy. Życie robi się coraz bardziej obojętne: umrzesz, to umrzesz. Przeżyjesz, to przeżyjesz. A jak już nie zostanie nawet uczucie do zeszlifowania… wtedy stoisz na progu śmierci. Nic innego.
+- **Bezczynność:** …Pan już zdążył wydać rozkaz? O rany… to nie czas się gapić w sufit. Chodźmy szybko.
+- **Synchronizacja:** Nie ma co strzelać oczami. Już się zwinąłem do skoku, jak niby uciekniesz?
+- **Wybór do składu:** Słyszycie, jak gdzieś pełznie wąż?
+- **Wejście na etap:** Ta trasa… jest niezła, żeby się zakraść, owszem.
+- **Wybór w walce:** Mówiłem, żeby nie podchodzić do zwiniętego węża.
+- **Rozpoczęcie ataku:** No, zastanów się dobrze, z której strony.
+- **Przełamanie wroga:** Tego się chyba nie spodziewałeś?
+- **Przełamanie:** Hp…
+- **Pokonanie wroga:** Czyste ukąszenie.
+- **Własna śmierć:** Uff… jednak ten dzień nadszedł.
+- **Udana próba:** Mówiłem, że to nic trudnego, panie.
+- **Nieudana próba:** Smoczy łeb, wężowy ogon.
+- **Zwycięstwo:** Paru się wymknęło… ale skoro trafił ich jad Wyroku, długo nie pożyją. Pan powinien być zadowolony, wracajmy.
+- **Zwycięstwo EX CLEAR:** No to… niedługo rozstanę się z tym panem. Widać do samego końca wyciska ze mnie, co się da, więc żalu nie będzie.
+- **Porażka:** Przez jakiś czas trzeba będzie pełzać z opuszczoną głową. Zawaliłem nie takie znowu trudne zadanie, to chyba długo z tym panem nie pobędę, co?
 
 ### 000 Capitano Nocnych Szydeł — Gregor
 Walpurgisnacht - VII · Syndykat, Nocne szydło
@@ -1888,30 +1888,30 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Gotta leave this alley for good once the rain lets up. *puff* I don’t intend on getting whacked just yet.
-- **Poranne powitanie:** ... Been a while since a Purge ran past dawn. Guess there are a lot more loudmouths these days who don't know when to hold their tongues even with the Finger Bow-Bell hanging overhead.
-- **Popołudniowe powitanie:** ... Got it. Thanks—I'm taking this one to the grave.  A Purge, is it? Well, a small relief that the acquaintances I'd made on the job... weren't completely useless. Now that we got an early warning... let's hope some of us can make it outta here alive.
-- **Wieczorne powitanie:** Ironic after all those nights being in charge of Purges... now we're the ones getting clipped. Night's fallen—time to put that Invitation to use. If we're doomed to walk in the darkness wherever we go... might as well let the Star of the City light our way.
-- **Rozmowa 1:** It's not like I didn't see it coming. I knew the Boss... was too young and rash to let an injustice slide or to remember that curiosity kills the cat. Guess that's why I didn't flip my lid about how it all went down, but that "accident"... it just had to be a damn fool of a question, second-guessing the Padrino’s intentions... *sigh* the more I think about it, the more it blows my mind.
-- **Rozmowa 2:** Standing crooked, talking with their mouth full, sighing, cutting off a superior mid-sentence... I told 'em all, time and again—don't do it. But there are always numbskulls who say they can't kick the habit. Under the Thumb, there's no faster way to dig your own grave than reckless, sloppy "habits."
-- **Rozmowa 3:** Just one of the many Enforcers of the Purge here in the South. That would've been about the top job us Night Awls could've landed—we're not from a particularly well-known Famiglia, and we've never been a part of the more powerful factions either... It doesn't matter now. We clawed like mongrel dogs to carve out a turf of our own in L Corp.'s Backstreets, and... for what?
-- **Rozmowa po synchronizacji 1:** If you're marked to be Purged by the Thumb, best find the Night Awls if you'd rather be spared a painful death. At the very least... we'll strike you where you're sure to die, merciful and quick. In the City, that's about as good a death as you'll get.
-- **Rozmowa po synchronizacji 2:** Greenhorns who manage to get their hands on some decent Workshop-made fabric... they always gotta take a hit in a scrap, see how much it can take. They don't value their lives, if you ask me. Doesn't matter if it's made of steel, or something fresh off the Workshop-floor... if it's not the best out there, clothes are bound to have seams in them.
-- **Bezczynność:** *puff* This quiet... it's not so bad. He who is deaf, blind, and silent will live a hundred years in peace.
-- **Synchronizacja:** The Index, W Corp., Shi Association... They're using all kinds of techniques, just as I've heard. Still, whoever you're up against, there's always a gap to strike through. There's still hope... We might just come out of this alive yet.
-- **Wybór do składu:** Survival matters the most... I'll do anything for it.
-- **Wejście na etap:** No choice but to keep fighting... until the very end.
-- **Wybór w walce:** Stay sharp and focus on the fight if you don't want to snuff it.
-- **Rozpoczęcie ataku:** Let's deal with this quickly.
-- **Przełamanie wroga:** Is this your weak spot?
+- **Pozyskanie Tożsamości:** Kiedy przestanie padać, trzeba będzie na zawsze opuścić ten zaułek. Fuu… bo ja jeszcze chcę żyć.
+- **Poranne powitanie:** …Dawno już czystka nie trwała, aż się niebo rozjaśni. Przed Splataniem Palców pewnie przybyło idiotów, którzy nie umieją trzymać języka za zębami.
+- **Popołudniowe powitanie:** …Dobrze, dzięki. Przysięgam… milczeć o tym aż do śmierci. Czystka, powiadasz. Dobrze, że znajomości z pierwszej linii… do czegoś się przydały. Skoro wiemy zawczasu… kilku z tych, którzy uciekną, przeżyje.
+- **Wieczorne powitanie:** My, którzy zajmowaliśmy się nocnymi czystkami, sami staliśmy się ich celem… Noc już głęboka, czas użyć Zaproszenia. Skoro wszędzie tylko ciemność… lepiej obrać za przewodnika choćby Gwiazdę Miasta.
+- **Rozmowa 1:** Nie powiem, żeby to było nieprzewidziane. Szef… może przez młody wiek, nie umiał przemilczeć niesprawiedliwości ani powstrzymać ciekawości. Może dlatego nie czuję złości. Tylko to, że cała wpadka polegała na… jednym głupim pytaniu o zamysły Ojca Chrzestnego… fuu… jak o tym myślę, ręce opadają.
+- **Rozmowa 2:** Opieranie się na jednej nodze, gadanie przy jedzeniu, wzdychanie, przerywanie. Ile razy mówiłem, żeby tego nie robili… a zawsze było kilku, co twierdzili, że to nawyk, i nie umieli się oduczyć. A pod Kciukiem nie ma groźniejszego dla samego siebie nawyku niż taka lekkomyślna, niefrasobliwa postawa.
+- **Rozmowa 3:** Jeden z czyścicieli Południa. To byłoby najwyższe miejsce, na jakie Nocne Szydła mogły się wspiąć. Nasza organizacja nie wywodzi się z żadnej szanowanej Famiglii ani nie należała do wpływowego stronnictwa. …Pusto mi w środku. Harowaliśmy jak psy, żeby uszczknąć kawałek Zaułków L Corp., i tylko tyle z tego wyszło.
+- **Rozmowa po synchronizacji 1:** Jak już trafisz na listę czystek Kciuka… to zamiast umierać w męczarniach, lepiej poszukaj Nocnych Szydeł. My przynajmniej… litościwie celujemy w czuły punkt i kończymy za jednym razem. Ile jest w Mieście lepszych śmierci od takiej?
+- **Rozmowa po synchronizacji 2:** Żółtodzioby, które zdobędą w Warsztacie porządny materiał… w walce zawsze muszą raz przyjąć cios, zamiast go uniknąć. Nie cenią życia. Jeśli to nie jest naprawdę wysokiej klasy towar, to czy ze stali, czy z tkaniny z Warsztatu… ubranie zawsze ma szwy.
+- **Bezczynność:** Fuu… ta cisza… niezła. Kto zatyka uszy, zasłania oczy i trzyma język za zębami, tego czeka sto lat spokoju.
+- **Synchronizacja:** Wskaziciel, W Corp., Stowarzyszenie Shi… Tak jak mówili, używają przeróżnych technik. Ale… każdy przeciwnik ma lukę, przez którą da się go przebić. Może… widać choć cień nadziei, że przeżyjemy.
+- **Wybór do składu:** Byle tylko wrócić żywym… zrobię wszystko.
+- **Wejście na etap:** Pozostaje szarpać się… do samego końca.
+- **Wybór w walce:** Lepiej skup się na walce. Chyba że chcesz zdechnąć jak pies.
+- **Rozpoczęcie ataku:** Załatwmy to szybko.
+- **Przełamanie wroga:** To tutaj masz słaby punkt?
 - **Przełamanie:** Ugh…
 - **Pokonanie wroga:** Same luki.
-- **Własna śmierć:** I guess running away... did nothing to unseal our fate...
-- **Udana próba:** Anything else left? Let's deal with it fast.
-- **Nieudana próba:** ... If only hard work guaranteed results.
-- **Zwycięstwo:** How many do we have left? Can you all still stand? We should start recruiting more once we make it out of here. Going back to the Thumb with so few of us left... would only make us look worthless in the Capo dei Capi's eyes.
-- **Zwycięstwo EX CLEAR:** We'd better hurry up, or surviving this long will have been for nothing. Book of the Index, eh... Wasn't half bad—we did manage to take care of this right. With this, we won't be Purged at the very least.
-- **Porażka:** The Library, the Backstreets... It was pointless to think about escape routes. *shaky breath* Trying to outrun the Purge... couldn't cheat death... in the end.
+- **Własna śmierć:** Ucieczka… nie zmieniła jednak losu…
+- **Udana próba:** Coś jeszcze? Jak tak, to załatwmy to szybko.
+- **Nieudana próba:** …Gdyby wysiłek wszystko rozwiązywał, byłoby pięknie.
+- **Zwycięstwo:** Ilu nas zostało? Dacie radę iść? …Po powrocie najpierw trzeba zebrać ludzi od nowa. Jak przyjdziemy do Kciuka w takiej garstce… Ojciec Chrzestny może uznać nas za bezużytecznych.
+- **Zwycięstwo EX CLEAR:** Pospieszmy się. Jak się spóźnimy z porządkami, całe to przeżycie pójdzie na marne. Księga Wskaziciela… niezła robota. Dzięki temu unikniemy czystki.
+- **Porażka:** Do Biblioteki czy przez Zaułki… niepotrzebnie się głowiłem… Fuu… choćbym uciekał przed czystką Kciuka… przed wyznaczoną śmiercią… uciec się nie dało.
 
 ### 000 Lobotomy E.G.O:: Lamp — Gregor
 Season 7: Kumo no ito · oti on akA · Sprzęt E.G.O, Limbus Company, LCE

@@ -1,0 +1,264 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Hm, hm…",
+      "kr_sha256": "b01613fc8c317de260562d461f849132e7aec7b20c607de9a620a462a0475181",
+      "en_sha256": "10f5861d563eb0ed4d90f00f0b9cfc71b4e2931e735c28fe79c666c5e5419367"
+    },
+    "dataList[id=10].content": {
+      "pl": "I co z tego?",
+      "kr_sha256": "3d5669b3e5cfb8153127bbed6e5bf1f56bdcfd86761a0280bfc491d911416ce4",
+      "en_sha256": "929a3fc29e08a225e9eba1674d5c4fc125c5573e2ca31ab25ad80716caf3b487"
+    },
+    "dataList[id=11].content": {
+      "pl": "Opowieści o miejscach, które przemierzali Fikserzy, to przecież… historia.",
+      "kr_sha256": "368e2c5131fcad6230e0cd6bbd982820957e240fa1871dd1d486edce5d946690",
+      "en_sha256": "b40cc733bac6037e448ad4123644cfbb2d9b0f303a40cd977b00c68385f6b144"
+    },
+    "dataList[id=12].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=13].content": {
+      "pl": "Eee… zobaczmyż~!",
+      "kr_sha256": "7ea27078f0970f5f654c002e75a25937983ee732e5592c89d50130c382a83f6a",
+      "en_sha256": "ae45f97189973eb0984dc37ab244ba3d75e3e2410bd0f07f3ccf9bcb40037913"
+    },
+    "dataList[id=14].content": {
+      "pl": "Don Quixote oblizała się, jakby czekała tylko na tę chwilę, i zaczęła mówić.",
+      "kr_sha256": "c43fde8f4344e05201f87c927be2f795725271412c0616dd564c5b9bad63c406",
+      "en_sha256": "d51503a76945fe5f83fd74569a0cc8fdb50c361217c0b8ee92a4c2188834675b"
+    },
+    "dataList[id=15].content": {
+      "pl": "Spośród Fikserów, których imiona przetrwają wieki… najlepiej zacząć od opowieści o Fikserze Yue Fei.",
+      "kr_sha256": "ccc114b7a678af5e46df9cc28004205638707df200cbc276991ad428b8e66035",
+      "en_sha256": "2f792afaaa3520a25c245ccdb4d5e1ceb949c118a1419a060576db2d8a0e6338"
+    },
+    "dataList[id=16].content": {
+      "pl": "Było to w czasach…!",
+      "kr_sha256": "6fe2ada19b93478408714d3f3f3a66bc0d01b4438790c81958c2357265fdd867",
+      "en_sha256": "03c6ef9036cc2aa3e6caf7d5f9b229ea8c7e5ff305b7706e7c26b43d9186e3e3"
+    },
+    "dataList[id=17].content": {
+      "pl": "Chwilę później…",
+      "kr_sha256": "9c5caca6999d000a734583f6e8b327450b41bf8d7a71aeaa872eeed7bbcc665c",
+      "en_sha256": "c0bcd8295a0255dfba0f9e19cd6c740dac3d81a33ad07f691042eedab7e6f122"
+    },
+    "dataList[id=18].content": {
+      "pl": "Skoń… czyła pani?",
+      "kr_sha256": "11b0e80ccddc76872704be00bacdc356be854dac7e3011206bdd51f9117173ea",
+      "en_sha256": "199b25552c1499d68860734997e0a255caf67bad790f0566efa8d49dc32d0b23"
+    },
+    "dataList[id=19].content": {
+      "pl": "Jak można gadać tak długo bez chwili przerwy…?",
+      "kr_sha256": "b346c0814cd36442e11d30fb78ab2c7d8400820636326b12c976344ea31c9317",
+      "en_sha256": "1f65256e331cecfca3c964fac48e9eb157c6308354eea1db07543f586faf5d7c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ekhm, hm… gdy tu stoję, ogarnia mnie mimowolna nieśmiałość…",
+      "kr_sha256": "627b1bce681736db8918ff655908c853798cbba2e7466340b454df99126e4529",
+      "en_sha256": "74d4a2da56f311bc0e223293cd84f21bf48039d694338cc2a6e8439aeac79f14"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hm, hm! Teraz zaś, by sprawdzić, czyście dobrze przyswoili me nauki, zadam wam krótki quiiiz.",
+      "kr_sha256": "d972fe8cce0db3bd55570c9a769304731394aff5c9f8f8c0a194b09d4e41df38",
+      "en_sha256": "2e187f130c7e4665a1eadb5877e71d9d8769006584501b2bbd30a4db35463ab2"
+    },
+    "dataList[id=21].content": {
+      "pl": "Kiedy ona zdążyła to przygotować…",
+      "kr_sha256": "08b87fc866ea4ee53579d421362601f0d24d2fa25bf3251c90b0d5e07ff47650",
+      "en_sha256": "838a133ca6585c18e9f313ab43b64819fea1614bc0c13d4d9dcb688a387cc9c3"
+    },
+    "dataList[id=22].content": {
+      "pl": "Pytania są takiej trudności, że kto słuchał mojej lekcji, odpowie bez kłopotu~ Przeto nie trapcie się zanadto!",
+      "kr_sha256": "cee920e30cbf60d69e6195ce5cbd1339cd3a23da088ebdedbe41cb7f86f39c49",
+      "en_sha256": "c34bf4ab607c8ccbe7fe6acbcb2c366c33a8d6b76199ea315881196e2b719bda"
+    },
+    "dataList[id=23].content": {
+      "pl": "A quiz… ma jakieś nagrody?",
+      "kr_sha256": "bb23bb6d6439fa6d4b8dd3d167d6198c602c27c254e2ccfa667df9cce3e55aed",
+      "en_sha256": "bfaba5e2069f202829779052fd1ef2241c137ff6ec3781ab68023f234dc5dd88"
+    },
+    "dataList[id=24].content": {
+      "pl": "Wiedziałam, że o to zapytasz, i już się przygotowałam. Kto odpowie poprawnie, otrzyma z mej skrzyni skarbów…",
+      "kr_sha256": "b7a598caa0f0fcc6e033fd64fbc79004be24aeae14c3f87e10bfcef16a6a60ca",
+      "en_sha256": "7bef2d57a504ec252ce2caedeb6d64432c586ae309319d727c8e2b3a4c285dda"
+    },
+    "dataList[id=25].content": {
+      "pl": "…pieczołowicie strzeżone odznaki Fikserów! Ani dnia nie zaniedbałam polerowania ich trzy razy dziennie, by nie straciły połysku.",
+      "kr_sha256": "7b18b9d58042a8c8802d8e6aa8121c117d2737612084407618fb15f0417f04c4",
+      "en_sha256": "99c9280393de4836aa2ad39e995a8699828c1528274e8574dd0064d36dc11638"
+    },
+    "dataList[id=26].content": {
+      "pl": "Mnie chyba nie są do niczego potrzebne…",
+      "kr_sha256": "67a273fcfe09a396d611505959c9f24927f4b90cd9eca81bba8db07d7361e5e8",
+      "en_sha256": "cec0016ed0cddb7d06c17c682f3e350a6ccc6463fe346a05784e140233b01505"
+    },
+    "dataList[id=27].content": {
+      "pl": "He, he… Dodam jeszcze, że kto zdobędzie najwięcej mych odznak…",
+      "kr_sha256": "ec07137a3b5f8c2569ea2d8aeb6e15ad2dac88b98eb3773cd06175acf9f2cdd2",
+      "en_sha256": "be59393032fd3cb73598e6d185fe5585c9c37cf17cc6c4cc7ff5b63b81e40161"
+    },
+    "dataList[id=28].content": {
+      "pl": "…ten dostanie główną rolę w sztuce mego autorstwa… <Kronika Fiksera Yue Fei>! Druga taka szansa nie trafi się w całym życiu!",
+      "kr_sha256": "c4ca690e3e98d491739414d6abc79932144f64ddf49deb9f1f957244ecd0faa7",
+      "en_sha256": "a86f4e1e7923bebc5815ef94cf5a34553d9bdaf245c60fae5d66822e0c074f8e"
+    },
+    "dataList[id=29].content": {
+      "pl": "Dalej nie widzę w tym dla nas żadnej korzyści…",
+      "kr_sha256": "bfe1613a3df1f5ab9de18cfe21c401c7e72a3e2750739c2d76fccc10fbe5284d",
+      "en_sha256": "d5455422ac7fe761d3c938d1a7b2000d505ebb1972ab560a6627a2d2329b01d5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Sinclair i Xichun również siedzieli nieco spięci.",
+      "kr_sha256": "0710aef8e39450d3233939258d69c210edb4fa46c78fd8b6869f2d84a522c85d",
+      "en_sha256": "1b9ba0204bd5452005d4eb66fa9e772b0ec261d8fe494f25a2faadbcecc48993"
+    },
+    "dataList[id=30].content": {
+      "pl": "No… nagroda jest bezużyteczna, ale skoro to rywalizacja, to nie lubię przegrywać.",
+      "kr_sha256": "c7c92161d4e5510f662e9b5a1e47fa4fe328784b266cc3893afe1aa13f0a9046",
+      "en_sha256": "957cfe2bebfc177d038f6131a1c9b2e96c1dc1498ba5bd7b2d02c92c8e636ba6"
+    },
+    "dataList[id=31].content": {
+      "pl": "Tak nagle…?",
+      "kr_sha256": "fe954da249de35dbe39cc6c52dc8cc7ce5b532fb0691921a771531e3b62a4904",
+      "en_sha256": "b6585faa7774d9529ed5a940c8296ee68e06323e636fa071045bd9f48b7fc876"
+    },
+    "dataList[id=32].content": {
+      "pl": "Co, boisz się przegrać? Nie czujesz się mocny z historii?",
+      "kr_sha256": "25db62d8649522d84ee0569c36a9ab3982d9e78e141195a91372185739e2933c",
+      "en_sha256": "25f6196a7c72ff4932ed73409697cc8cbfcab6badc7d1e705bfa2c2603136346"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ha…! A ja w szkole najwięcej pochwał od nauczycieli dostawałem właśnie z historii, żeby pani wiedziała!",
+      "kr_sha256": "a842cb93fe626b94de70c9329d1e4b44bab8b2a50d67fa6fc0ab650220f677ad",
+      "en_sha256": "2ade412a0bc953f50d776ddc996128afbdb529c48bc08955770db3b9c63a5ba6"
+    },
+    "dataList[id=34].content": {
+      "pl": "Phi, a mnie mistrzowie chwalili nie tylko z historii, ale ze wszystkich przedmiotów.",
+      "kr_sha256": "dc378729f6c70e3d7b2219c2625f996178cd93431625b71cd9b345e8555ff3b7",
+      "en_sha256": "795d10dfe8f796571d66a4e042406606662ffe1cfe53498aa8b998769c2a6772"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Prawdę mówiąc, w innych przedmiotach też się wyróżniałem. Z plastyki też, a z matematyki nie byłem zły. Mówiłem skromnie, żeby pani Xichun nie poczuła się onieśmielona, ale…",
+      "kr_sha256": "881dc833463b604be6c91f6d61b1e8b2d6dffc5dc8ee925a8d7543bfa50b8749",
+      "en_sha256": "67ad03f95fae385eb9e5538afff5aa62bce3179caf520792c330304c2054f90c"
+    },
+    "dataList[id=36].content": {
+      "pl": "…A ja codziennie miałam lekcje z ponad dziesięciu przedmiotów… i raz jeden z mistrzów…",
+      "kr_sha256": "b4899e92e53347441461f491acad6e627be1216cf43a3b3106551a20e11781a3",
+      "en_sha256": "1bda91f61d823626ac465cc15b3ee82cd63bf0f7d86c455dfa22d982779d57c5"
+    },
+    "dataList[id=37].content": {
+      "pl": "Wygląda na to, że pani Jia Xichun, choć późno, przekonuje się, jak to jest zaprzyjaźnić się z rówieśnikiem.",
+      "kr_sha256": "4d21c8fee00151ac0ab22455fd19cc350ec2c417e9f40d2f5b0f4af261786162",
+      "en_sha256": "4dcf436810402aa1a670f820696f401f445dc345808f877a130cfed1b56333f9"
+    },
+    "dataList[id=38].content": {
+      "pl": "I dobrze. Choćby nie wiem jak znakomici byli jej mistrzowie, są doświadczenia, których nie dadzą same ich nauki.",
+      "kr_sha256": "2482778b4059feb59f3e10163ca3110f336d8e90b188d977f563139f1e48cda9",
+      "en_sha256": "21b71cdb21e4d1613afe182cf7046abb6ecf3eb98bfa3c762ae3c731a416e30d"
+    },
+    "dataList[id=39].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=3].content": {
+      "pl": "…I nic dziwnego, bo przed przygotowaniem lekcji Saude coś im powiedziała.",
+      "kr_sha256": "782c84229d082c15c3cf567db92b77c64eff37130e84234de1cdbb460437de98",
+      "en_sha256": "cff694602bc0cba22700c1551629d3fdb8fbb402fa43a7bac06bdb45e532ac92"
+    },
+    "dataList[id=40].content": {
+      "pl": "Odpowiedziałem tykaniem.",
+      "kr_sha256": "7be9f30f3b4b617733aaa35e152906f643ed23251e3aa76c86f5cfedf45a9907",
+      "en_sha256": "10af1b3f0c5ed2790c575837b43207952d7e9bc3939dcd88c2ef593b9ac43cd4"
+    },
+    "dataList[id=41].content": {
+      "pl": "Rok 505! Którą bitwę spośród tych, w których walczył Fikser Yue Fei, uważa się za największą?!",
+      "kr_sha256": "a9aa2da57963fb93eb6d05bd942f4eb3454eb63786bbad814ed72c0e1edc6868",
+      "en_sha256": "b29da09d6932d32658aad8ecea09645b215184df075e8ec5322f417131f0f3a3"
+    },
+    "dataList[id=42].content": {
+      "pl": "Dodam, że jeśli uważnie słuchaliście, gdy na lekcji prawiłam o piątym wielkim grabieżu, związanym z Fikserem Yue Fei, odpowiecie bez trudu.",
+      "kr_sha256": "3c874ac1164819881c096e66c3bc5d2e57dd34a03dee5859039c3cd3924572cd",
+      "en_sha256": "937ef7650e293d8aa7580303200657d0f0356a23a6e1a67534a5e28bb7e9fd1c"
+    },
+    "dataList[id=43].content": {
+      "pl": "Co Fikserka Czystego Nieba, która odniosła wspaniałe zwycięstwo w bitwie pod Nosorożcowym Drzewem w roku 465, uznała za najcięższą próbę, jaka ją spotkała?!",
+      "kr_sha256": "5281290e7b7542cfee1137d3c6d030b87279eb83b664677127e19200fc62c81c",
+      "en_sha256": "52c3549d3cea0b42ef5ae57239ecf0ce735d74f93009a25616f34d9b14c9bfb4"
+    },
+    "dataList[id=44].content": {
+      "pl": "Odpowiedź… to, że musiała iść dalej, zostawiając za sobą towarzyszy, którzy padali na jej oczach w rozpaczliwej walce!",
+      "kr_sha256": "5cc638bc901e25eba4a055bd12756e16dbd1bce46542d249203204eee001a65c",
+      "en_sha256": "018d7366f902714239aed827423be7e8f7c77ad2e8a887ef13bf6dd9b31219f2"
+    },
+    "dataList[id=45].content": {
+      "pl": "Kh… khh! Spóźniłem się o krok…",
+      "kr_sha256": "c6848552706c024075fa6cb43ff0027939d135204cc44a18dd27250962d9c826",
+      "en_sha256": "9b9a98251449e5065febef5529b153808dbf0182ae4b7b736d1596976c6af60e"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ależ, młoda Xichun! Cóż za błędna odpowiedź!!!",
+      "kr_sha256": "268e39434c548afb1d7f7ff02ad77e0f8e4753da57a54c8d9c728b0918255544",
+      "en_sha256": "65b83dc68c50abd519637c3ba68c81eab7b81f401d034c248cfaef04bcb0e7b3"
+    },
+    "dataList[id=47].content": {
+      "pl": "Najcięższą próbą według Fikserki Czystego Nieba było to, że gdy przerwano dostawy, zabrakło jej odżywki do włosów i musiała stanąć przed wrogiem z matowymi włosami! Zaś to, co rzekła młoda Xichun, było podobno jej siedemnastą najcięższą próbą!",
+      "kr_sha256": "753fd6816c8794be4e6a2f1e85ef750b7871e5d512809a399fdadc55fef93529",
+      "en_sha256": "fd22eac8c166f68661788d6c26907a348554727c0ff496ca0d8a222166b7a66a"
+    },
+    "dataList[id=48].content": {
+      "pl": "<Mówi tak, jakby przy tym była…>",
+      "kr_sha256": "b953062b99cd4c1f079286f491d92d2da932dd0ea078edaa6dd915399290c522",
+      "en_sha256": "c8696a410d470e8b93516239e2d2cf14803fd60cb4ef6320265dc4fe219d8d46"
+    },
+    "dataList[id=49].content": {
+      "pl": "Mój sposób opowiadania jest, przyznaję, nader obrazowy! Lecz to jeno rzeczy wyczytane z ksiąg…",
+      "kr_sha256": "bcd21020c678e043ec06fca509a4e7c0577ed9f70f95d22d677864308ee72852",
+      "en_sha256": "8d3f89eb05e7548092481f1992d3479a01826f50bcad30fb3b0883cf2c9db82e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Niedawno…",
+      "kr_sha256": "c783946bff159265355a0ba09630a2b1abfd2314e6557a269e354007ce78cdef",
+      "en_sha256": "1f2065a41642a19362f18b154a576c8186d4a52c3f363246d64db7520d9021d7"
+    },
+    "dataList[id=50].content": {
+      "pl": "Wyglądałam dnia, gdy przyjdzie mi tak opowiadać, przeto uczyłam się sztuki bajarzy!",
+      "kr_sha256": "78850bc68ea089ea04a6177eeb3fcdf50b4ae4f44ffe25abd02929e54871842f",
+      "en_sha256": "75919b529b5e0b4a333ff0d1af2fb56e9e6e9b85729aa84f5ca960fde9b5a812"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Mówiąc to, Don Quixote miała w oczach iskry prawdziwej dumy.",
+      "kr_sha256": "07768abc8587b79e5279e92edbc24ed3431ecb1284f372988174ff6915c41b41",
+      "en_sha256": "4047d4fb0bd409805ccfcf6aeda82b9b2d46557f934cadaab9eab75e85a8d5e6"
+    },
+    "dataList[id=5].content": {
+      "pl": "Outis, która cały czas świdrowała Don Quixote płonącym wzrokiem, zadała Saude pytanie pełne podejrzliwości.",
+      "kr_sha256": "805c1e564f6deabbdf349cf7a3ac111a99a3f52643513b4bdc9e5bae351d33ec",
+      "en_sha256": "fa9c96ba67fd9c6fff29f95466dd697f779a458487b33a531da347c585c383f9"
+    },
+    "dataList[id=6].content": {
+      "pl": "A tak w ogóle, Don Quixote… czego ona właściwie ma uczyć?",
+      "kr_sha256": "7eaed5fd6d9f19135b811a1fb1a17662654a843ba77e3fdf26971be2ff61afc1",
+      "en_sha256": "6865ad797fb98d28d2037a5df4a85ddf167b39a5a721c3cb3fdb38424d3bda4f"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jeśli znowu, tak jak ostatnio, zachowa się lekkomyślnie i spowoduje jakiś nieprzewidziany wypadek…",
+      "kr_sha256": "1d78577b0c827a48bcdc992aec4b8481469e435b1edebd9ecd61767257ddc804",
+      "en_sha256": "c66dbfa6f366a9c2fb983a88a18c18a957dc7e5dae25c3be341cd35a52513966"
+    },
+    "dataList[id=8].content": {
+      "pl": "Za bardzo się pani martwi, pani Outis.",
+      "kr_sha256": "bc5cf1cf1c7c46c661e1a102e8dcf3d583ac597552d3ff77114b05f5c393430d",
+      "en_sha256": "b643af74517c5d1cafdcb498ded9d56554f15f7f70d75156fe5d3dbbe38e3381"
+    },
+    "dataList[id=9].content": {
+      "pl": "Choć na to nie wygląda… pani Don Quixote zna opowieści o bohaterskich czynach lepiej niż ktokolwiek z nas.",
+      "kr_sha256": "11e7bc52bd64b1376afa365a4170f5ca29eed287a71596e67d50772c3c7bfaae",
+      "en_sha256": "b2499b49514efd8f74868d77d451bc980c839a6fa06424d322dbf7f8851e13d8"
+    }
+  }
+}

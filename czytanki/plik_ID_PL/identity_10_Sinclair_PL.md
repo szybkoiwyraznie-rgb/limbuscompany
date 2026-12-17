@@ -1331,30 +1331,30 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** We'll rescue the survivor like you requested, so... can you stop pointing that finger at me...?
-- **Poranne powitanie:** ... I-it's morning already?! I gotta run if I wanna suit up and make it to the morning assembly—
-- **Popołudniowe powitanie:** There's a lot of paperwork to be done. Hopefully we can take care of this process before the sun goes down... Let's hurry.
-- **Wieczorne powitanie:** Can't be too careful when taking on late night rescue contracts. It often ends up putting us in danger, too.
-- **Rozmowa 1:** The Zwei Knights wear these gaudy armors not only because it's our uniform... but also because it draws attention away from our clients when the battle gets messy. And here I was, thinking that this cape was bothersome... I guess everything has a reason.
-- **Rozmowa 2:** There's something I realized whenever I go on joint operations with other Association Fixers... It's that most people don't care about protecting or saving someone. I know that we only move when we're paid to do so, but... our Association's the best when it comes to protecting their clients.
-- **Rozmowa 3:** Sometimes, we receive contracts that are clearly above our pay grade. I hate taking those contracts, but... If they pay enough, us Zwei Fixers have no choice but to do as our Association tells us to do.
-- **Rozmowa po synchronizacji 1:** I hate myself for growing so accustomed to people dying around me. I know, I don't have a choice. But... ... No. I can't be so weak-willed... I can't protect anything like this. Just like that day...
-- **Rozmowa po synchronizacji 2:** I don't think there's anything wrong with wishing safety for everyone. It's just that it's... impossible. It's the City. We can't even protect the people we love.
-- **Bezczynność:** ... Huh? O-oh! Please don't go wandering off on your own!
-- **Synchronizacja:** Don't worry. You're my target... so I'll protect you no matter what.
-- **Wybór do składu:** Quest... confirmed.
-- **Wejście na etap:** Thus becomes your blade and shield, this greatsword...
-- **Wybór w walce:** I thought I submitted everything...? What's wrong?
-- **Rozpoczęcie ataku:** Securing personnel...!
-- **Przełamanie wroga:** Get behind me, now...!
-- **Przełamanie:** Nngh...
-- **Pokonanie wroga:** Excluding high-risk individuals...
-- **Własna śmierć:** I'll be fine... so run... get as far away as you can from here...
-- **Udana próba:** I can protect one more person, yeah... But only this time, okay? I can't do this again.
-- **Nieudana próba:** ... I'm sorry. This was not a part of my contract.
-- **Zwycięstwo:** We suffered some losses, but... I guess it couldn't be helped. There's only so much a shield can protect.
-- **Zwycięstwo EX CLEAR:** We actually rescued everyone. I guess days of hard work does pay off... sometimes.
-- **Porażka:** We... failed the contract. I couldn't protect anyone... They're... all dead...
+- **Pozyskanie Tożsamości:** Ocalałego, o którego pan prosi w zleceniu, przyprowadzę całego, więc… czy mógłby pan przestać celować we mnie palcem…?
+- **Poranne powitanie:** …J-już rano?! Jeśli mam włożyć zbroję i zdążyć na poranny apel, muszę biec od razu…
+- **Popołudniowe powitanie:** Potrzeba sporo dokumentów. Trzeba je wszystkie zebrać za dnia… Muszę się pospieszyć.
+- **Wieczorne powitanie:** Nocne zlecenia ratunkowe lepiej przyjmować ostrożnie. Często sami też wpadamy w tarapaty.
+- **Rozmowa 1:** Krzykliwe stroje to po części mundur rycerzy Zwei, ale… podobno w ogólnym zamęcie wzrok przyciąga nasza rzucająca się w oczy zbroja, więc wróg nie zwraca uwagi na ocalałych. Myślałem, że peleryna tylko zawadza… a to też ma swój powód.
+- **Rozmowa 2:** Czasem, kiedy idę na akcję z ludźmi z innych Stowarzyszeń, czuję, że… większości chyba nie bardzo obchodzi, czy kogoś ochronią albo uratują. To prawda, że ruszamy się tylko za opłatą za zlecenie, ale… rzadko które Stowarzyszenie dba o bezpieczeństwo zleceniodawcy tak jak my.
+- **Rozmowa 3:** Czasem trafiają się zlecenia ponad siły. Bardzo chciałbym odmówić, ale… jeśli ktoś płaci ogromne pieniądze, z woli Stowarzyszenia my, Fikserzy Zwei, nie możemy odmówić.
+- **Rozmowa po synchronizacji 1:** Nie znoszę tego, że coraz bardziej przywykam do śmierci ludzi wokół. Choć wiem, że nic się na to nie poradzi… …Nie. Z takim słabym sercem nie ochronię niczego, tak jak tamtego dnia.
+- **Rozmowa po synchronizacji 2:** Nie sądzę, żeby pragnienie bezpieczeństwa dla wszystkich było czymś złym. Tylko… ochronić wszystkich się nie da. W tym Mieście trudno ochronić choćby tych, których się kocha.
+- **Bezczynność:** …Co? O-o! Niebezpiecznie jest chodzić samemu!
+- **Synchronizacja:** Proszę się nie martwić. Pana, mojego podopiecznego… ochronię za wszelką cenę.
+- **Wybór do składu:** Quest… przyjęty.
+- **Wejście na etap:** Ten wielki miecz stanie się twym mieczem i tarczą…
+- **Wybór w walce:** Złożyłem chyba wszystkie dokumenty… O co chodzi?
+- **Rozpoczęcie ataku:** Zabezpieczam osobę…!
+- **Przełamanie wroga:** Teraz, za mnie…!
+- **Przełamanie:** Ugh…
+- **Pokonanie wroga:** Eliminuję osobę niebezpieczną…
+- **Własna śmierć:** Ze mną wszystko dobrze… więc póki czas… niech pan ucieka jak najdalej…
+- **Udana próba:** Jeszcze jedną osobę… Pomogę tylko ten raz. Więcej się nie da.
+- **Nieudana próba:** …Przepraszam, ale tego nie było w zleceniu.
+- **Zwycięstwo:** Były pewne ofiary, ale… nic się nie dało zrobić. Nie można być tarczą, która ochroni wszystkich.
+- **Zwycięstwo EX CLEAR:** Uratowaliśmy wszystkich ocalałych. Jak się człowiek stara, to i taki dzień… się zdarza.
+- **Porażka:** Zlecenie… nieudane. Nikogo nie ochroniłem… Wszyscy zginęli…
 
 ### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Sinclair
 Standard · Fikserzy, Stowarzyszenie Devyat'
@@ -1519,31 +1519,31 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozerwanie], nakłada 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** I think I can lump this package with that one, and... let's see where this one's gotta go... W-why is the sorting process so complicated this time?
-- **Poranne powitanie:** I haven't been sleeping well, with the recent surge of late-night delivery contracts... I'll try to get some sleep in now.
-- **Popołudniowe powitanie:** Boxed lunches usually end up freezing solid when we're making deliveries through the cold. That's why some Fixers keep their lunches in the Courier Trunks they've been assigned, but... that's a violation of the Devyat' Association rules...
-- **Wieczorne powitanie:** It's dangerous to travel at night, but... I don't have a choice. There's a package that needs to be delivered before the Night in the Backstreets.
-- **Rozmowa 1:** It's important for Fixers of the Devyat' Association to keep themselves up-to-date about cultures of each District. Speed is one thing, but we also have to be careful not to accidentally break a Taboo of a Wing or a Syndicate's rule.
-- **Rozmowa 2:** Why don't I just drive there, you ask? Um... I'm pretty sure going on foot and following Poludnitsa's shortcut directions would get me there much faster than driving would.
-- **Rozmowa 3:** I can survive most risky situations by having Poludnitsa disengage the output threshold. But that'll deduct way too much money from my payout... If it doesn't kill me in the process.
-- **Rozmowa po synchronizacji 1:** *[Possible delivery delay detected: Syndicate altercation 200m ahead. Rerouting.]* Lots of route adjustments today, huh... Left turn, then? *[New route discovered; navigating courier.]* You want me to... *scale* the building?!
-- **Rozmowa po synchronizacji 2:** Only lower-rung Syndicate henchmen who don't know about these dimensional bags are dumb enough to attack us. Courier Trunks are locked by Protection Mode anyway, so... Oh, what about members of the Fingers? They're... we usually meet them as our clients.
-- **Bezczynność:** Poludnitsa, I'm bored. Can you play me a song? *[Poludnitsa does not support the requested functionality.]* Huh? But Miss Rodya said— *[Correction. This AI model does not support the requested functionality.]*
-- **Synchronizacja:** Ugh, I really hoped it wouldn't have to come to this, but I need to get there in time...! Poludnitsa, engage mode conversion! *[Hammer mode engaged. Swing to the undulation of decay particles.]*
-- **Wybór do składu:** Is it a new delivery order?
-- **Wejście na etap:** My next destination is...
-- **Wybór w walce:** Uh... did you call me? Oh, did you order something through the Devyat'?
-- **Rozpoczęcie ataku:** I still have time...
-- **Przełamanie wroga:** Can you clear the way, please...?
-- **Przełamanie:** Nngh...
-- **Pokonanie wroga:** ... I said move!
-- **Własna śmierć 1:** Poludnitsa... help... *[Pathfinding failed. Courier absence detected. Poludnitsa, engaging Protection Mode.]*
-- **Własna śmierć 2:** N-no! Please, please give me another chance! I've never been late bef— *[Update. Delivery failed. The courier will be collected shortly. Thank you for your service. Poludnitsa, engaging Protection Mode.]*
-- **Udana próba:** ... I'm not running an errand like this for you again.
-- **Nieudana próba:** I-I'm busy, okay?
-- **Zwycięstwo:** AAAHHHHH! Your package has been delivered! I'm not late, am I? I'm on time for the delivery, right?
-- **Zwycięstwo EX CLEAR:** This package will be delivered earlier than expected. The client will be happy to hear that.
-- **Porażka:** Pant... pant... I-I'm almost there, Poludnitsa! I just need five more minutes, please...!
+- **Pozyskanie Tożsamości:** To spakuję razem z tym i wyślę… sprawdzę trasę… cz-czemu tym razem przyjmowanie przesyłek jest takie skomplikowane?
+- **Poranne powitanie:** Ostatnio często przydzielają mi nocne dostawy… do rana prawie nie spałem. Ja… muszę się chociaż teraz trochę przespać.
+- **Popołudniowe powitanie:** Jak ktoś przyniesie drugie śniadanie z domu, zwykle zamarza w trakcie dostawy. Niektórzy Fikserzy wkładają je do Delivery Carrier, ale… to w sumie wbrew zasadom Stowarzyszenia Devyat'…
+- **Wieczorne powitanie:** Wiem, że nocą na ulicach jest niebezpiecznie… ale muszę iść. Mam przesyłkę, którą trzeba dostarczyć przed Nocą w Zaułkach.
+- **Rozmowa 1:** Fikser ze Stowarzyszenia Devyat' powinien dobrze znać obyczaje każdego Dystryktu. Szybka dostawa to jedno, ale ważne jest też, żeby nie złamać Tabu Skrzydła ani zakazów Syndykatu w danym Dystrykcie.
+- **Rozmowa 2:** Czemu nie rozwozić paczek samochodem? Hm… Chyba zwykle szybciej jest iść skrótami, które wskazuje Południca.
+- **Rozmowa 3:** Z większości niebezpiecznych sytuacji wyjdę cało, jeśli Południca zdejmie ograniczenie mocy, ale… wtedy z zapłaty za dostawę czasem nie zostaje ani grosz… a przede wszystkim nie zostaje nic z mojego życia.
+- **Rozmowa po synchronizacji 1:** *[200 m przed panem spór między Syndykatami. Ryzyko opóźnienia dostawy. Ponownie wyszukuję trasę.]* Dziś trasa ciągle się zmienia… W lewo? *[Prowadzę nową trasą]* Mam… skakać po dachach?!
+- **Rozmowa po synchronizacji 2:** Zwykle napadają na nas pośledni zbiry z Zaułków, które nic nie wiedzą o teczkach wymiarowych. Rzeczy w Delivery Carrier i tak nie da się zabrać przez tryb zabezpieczenia. A członków Palców… częściej spotyka się jako klientów.
+- **Bezczynność:** …Południco. Nudzę się, nie puściłabyś jakiejś piosenki? *[Południca nie obsługuje tej funkcji.]* Co? Przecież ostatnio pani Rodion… *[Korekta. Ta SI nie obsługuje tej funkcji.]*
+- **Synchronizacja:** Uhh… nie chciałem tego używać… ale żeby zdążyć…! Południco, zmiana trybu! *[Tryb Hammer. Proszę uderzać mocno w rytm drgań cząstek rozpadu.]*
+- **Wybór do składu:** Nowe zlecenie dostawy?
+- **Wejście na etap:** Następny adres dostawy…
+- **Wybór w walce:** Eee… wołał mnie pan? Czy to może przesyłka zamówiona przez Devyat'…
+- **Rozpoczęcie ataku:** Jeszcze zdążę…
+- **Przełamanie wroga:** Czy mogliby państwo się odsunąć…?
+- **Przełamanie:** Ugh…
+- **Pokonanie wroga:** …Przecież prosiłem, żeby się odsunąć!
+- **Własna śmierć 1:** Południco… rat… *[Nie wytyczono drogi ucieczki. Brak kuriera. Południca: tryb zabezpieczenia.]*
+- **Własna śmierć 2:** N-nie! Proszę mi darować ten jeden raz! Do tej pory zawsze… *[Powiadomienie. Dostawa nieudana. Kurier zostanie wkrótce odebrany. Dziękujemy za pański trud. Południca uruchamia tryb zabezpieczenia.]*
+- **Udana próba:** …Następnym razem nie będę panu załatwiał takich spraw.
+- **Nieudana próba:** B-byłem zajęty, nic nie mogłem poradzić.
+- **Zwycięstwo:** Aaaaa! Zamówiona przesyłka dostarczona! Nie spóźniłem się, prawda? Jeszcze nie minęła planowana godzina dostawy, prawda?
+- **Zwycięstwo EX CLEAR:** Zamówioną przesyłkę uda się dostarczyć przed czasem. Zleceniodawca się ucieszy.
+- **Porażka:** Hah… hah… J-już prawie jestem, Południco! Jeszcze kawałek! Proszę poczekać tylko 5 minut…!
 
 ### 000 Młodszy Brat Środkowego Palca — Sinclair
 Standard · Palce, Środkowy Palec
@@ -1703,30 +1703,30 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** We crossed off everyone on the list for today, and... Alright, time to tell Big Brother we’re all set to chase down those hair coupon thieves.
-- **Poranne powitanie:** Uh-huh. Good morning to you, too. ... Hey, just a heads-up, apparently the Great Sister's coming down to join us during mealtime. ... Don't freak out, I'll be right there with you for the prep.
-- **Popołudniowe powitanie:** Sorry, I won't be joining for lunch today. Gotta start getting ready to head east.
-- **Wieczorne powitanie:** All good? Phew... it's sundown already, huh. Looks like the Young Brother's gone out to check on our 'businesses', and... we're... hm. Let's start by taking care of some easier targets in the Book. We'll have to clear our schedule if we want to keep up with the Big Brother.
-- **Rozmowa 1:** It's one of those Restructuring Days at H Corp. soon, isn't it? That'll get all the vermin hiding in the Backstreets maze to come out crawling... Disgusting fugitives of the Book of Vengeance, wastes of paper... Let's take this chance to clear out the trash.
-- **Rozmowa 2:** Normally, this would fall under our eastern family's jurisdiction, but... our Big Brother was dead set on personally handling this specific case.
-- **Rozmowa 3:** Looks like... some District 8 family's Vengeance list has been added to our own. Right, so we take care of these guys, and they'll overlook us starting a ruckus in the east, huh. What was that saying again? We scratch their backs, and they scratch ours, yeah.
-- **Rozmowa po synchronizacji 1:** You're making things hard for both of us. Why don't you just accept your punishment instead of fighting back and making a mess? You know that once your name's in the book, the Middle'll stop at nothing to track you down wherever you go, right?
-- **Rozmowa po synchronizacji 2:** They're really doing us a solid by letting these one or two favors pay for our Big Brother's request. Awfully generous of them. We should gift them some expensive Boluses as thanks, at least...
-- **Bezczynność:** ... Would you like some recommendations on places to visit in District 8, Big Bro?
-- **Synchronizacja:** Aha... Yeah, yeah. Pipe down, one at a time. Where's Big Brother headed to again?
-- **Wybór do składu:** You can count on me to guide your way through H Corp. and District 8.
-- **Wejście na etap:** Let's take care of one Vengeance at a time.
-- **Wybór w walce:** Who meddles in our business?
-- **Rozpoczęcie ataku:** I'll pummel them to dust.
-- **Przełamanie wroga:** Don't resist.
-- **Przełamanie:** You... little... shit!
-- **Pokonanie wroga:** ... Nice, now I can cross that off the book.
-- **Własna śmierć:** Heh... heh. Killing me won't clear your name off the book.
-- **Udana próba:** I am glad you found my guidance helpful, Big Bro.
-- **Nieudana próba:** ... Why don't we just break this thing in half?
-- **Zwycięstwo:** We finally had our vengeance, but many of the family died in the process. Even those that I shared a meal with just a few hours ago... I'll... avenge you, I swear I will.
-- **Zwycięstwo EX CLEAR:** Big Brother gave us some tortoise Boluses as a reward for a job well done. Here's some info for the Brothers and Sisters who've never been to District 8 before—these things are pretty darn rare. So consider yourselves lucky.
-- **Porażka:** ... I don't care that we failed. It's my failure, not the Middle's. And the Middle always pays its debts.
+- **Pozyskanie Tożsamości:** Wszystko, co mieliśmy załatwić, wykreślone… Teraz trzeba powiedzieć Starszemu Bratu, że możemy ruszać na tych złodziejskich gnojów od kuponów do fryzjera, na których tak czekał.
+- **Poranne powitanie:** No. Dzień dobry. …Słuchaj, podobno przy dzisiejszym posiłku zejdzie do nas Wielka Siostra. …Nie trzęś się tak. Pomogę ci.
+- **Popołudniowe powitanie:** Wybaczcie, lepiej zjedzcie obiad beze mnie. Muszę się powoli szykować do drogi na wschód.
+- **Wieczorne powitanie:** Nic się nie działo? Uff… Już zaszło słońce. Średni Brat chyba wyszedł doglądać interesów… a my… hm, może od razu wykonamy wyroki z drobniejszych pozycji w rejestrze? Żeby nadążyć za Starszym Bratem, trzeba to wcześniej pozamykać.
+- **Rozmowa 1:** W H Corp. niedługo Dzień Przebudowy, nie? To całe robactwo zaszyte w Zaułkach wylezie na wierzch… parszywi skazańcy z odroczeniem, co tylko zajmują strony w rejestrze. Załatwmy przy okazji wszystkich.
+- **Rozmowa 2:** Normalnie zajęłaby się tym rodzina ze wschodu… ale Starszy Brat chce osobiście wymierzyć karę, więc nie ma rady.
+- **Rozmowa 3:** W księdze… doszło kilka krzywd, o których mówiła rodzina z Dystryktu 8. No to tak: jak je za nich pomścimy i wykreślimy, rodzina ze wschodu przymknie oko na to, że trochę tu poszalejemy… To się chyba nazywa sąsiedzka pomoc?
+- **Rozmowa po synchronizacji 1:** Ale utrudniasz. Wystarczy przyjąć wyrok, po co się stawiać i robić taki bajzel? Jak już trafisz do księgi, to gdziekolwiek pójdziesz, Środkowy Palec kiedyś cię znajdzie.
+- **Rozmowa po synchronizacji 2:** Za parę takich drobnych przysług odpuszczają nam prośbę naszego Starszego Brata. Szerokie serce, aż za szerokie. W podzięce trzeba by im kupić chociaż parę drogich pigułek…
+- **Bezczynność:** …Polecić coś wartego zobaczenia w Dystrykcie 8, Starszy Bracie?
+- **Synchronizacja:** Aha… dobra, dobra. Nie wrzeszczcie, po kolei. Starszy Brat… dokąd idzie?
+- **Wybór do składu:** Proszę zdać się na mnie, poprowadzę po H Corp. i Dystrykcie 8.
+- **Wejście na etap:** Wykreślajmy po kolei i odpłacajmy, jedno po drugim.
+- **Wybór w walce:** Ktoś inny się wtrącił?
+- **Rozpoczęcie ataku:** Zmiażdżę cię.
+- **Przełamanie wroga:** Nie stawiaj się.
+- **Przełamanie:** Ty… gnoju!
+- **Pokonanie wroga:** …Dobra, wykreślone z księgi.
+- **Własna śmierć:** Khh… khh. Choćbym zginął… ty zostaniesz w księdze.
+- **Udana próba:** Cieszę się, jeśli moje przewodnictwo się przydało. Starszy Bracie.
+- **Nieudana próba:** …Nie można tego po prostu przeciąć na pół?
+- **Zwycięstwo:** W końcu się odpłaciliśmy, ale zginęło wielu z rodziny. Przecież dopiero co jedliśmy razem… Na pewno… pomszczę was.
+- **Zwycięstwo EX CLEAR:** Za wzorowe wykonanie wyroków z księgi Starszy Brat dał nam parę pigułek z żółwia, za trud. Ci, którzy pierwszy raz są w Dystrykcie 8, mają szczęście. Bo to rzadka rzecz.
+- **Porażka:** …Porażka nic nie znaczy. To nie porażka Środkowego Palca, tylko moja. A Środkowy Palec zawsze dopnie swojej zemsty.
 
 ### 000 Soldato II Wschodniego Kciuka — Sinclair
 Season 6: Zàng Huā Yín · Palce, Soldato II, Kciuk
@@ -1916,30 +1916,30 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** I listen carefully to every order I'm given. I... just look to the ground to not risk staring at my superiors straight in their eyes.
-- **Poranne powitanie:** ... Sun's up. Time to collect some protection fees. If I don't get right on it, my superiors might be compelled to act, and that's... well, I wouldn't deserve to be a member of The Thumb if I let that happen.
-- **Popołudniowe powitanie:** Lunch is still a while away for me. Soldato Terzo and Quarto, my superiors, have to finish eating their meals first before I eat dinner.
-- **Wieczorne powitanie:** I usually study other Syndicates at night, trying to learn more about companies and organizations' internal structure to gauge their hierarchy. I have to... try my best to uphold the perfect manners and etiquette.
-- **Rozmowa 1:** Hm. I think I can leave the ammo-cleaning job for the Soldato Primo juniors. I'm a Soldato Secondo, you know...? It's about time I moved away from ammo cleaning duty to something more important, like ammo carrying duty for the esteemed Capos.
-- **Rozmowa 2:** It's important to learn how to think before we speak. Treating punished tongues or jaws can get pretty expensive. Well... sure, replacing them with prosthetics can be a lot cheaper. I don't like it, though...
-- **Rozmowa 3:** ... Anyone in The Thumb has to know how to wield bayonets. Nothing like the sharp blade and the hard stock of a rifle in situations when we can't use ammunition. It's also something The Thumb's eastern branch specializes in, in combination with the usage of propellant rounds... so we're pretty good at it.
-- **Rozmowa po synchronizacji 1:** The Thumb is very gentlemanly. We don't subscribe to the patternless Prescripts, vicious philosophies on art, or a sense of brotherhood that's more akin to chains. There's nothing difficult about what we do, right? It's just a recognition of the accomplishments, and giving them the respect they deserve.
-- **Rozmowa po synchronizacji 2:** Primo, Secondo, Terzo, Quarto. Even within the same ranks there exists distinctly tiered subdivisions. It's those details that allow us to be more... gentlemanly and courteous toward anyone we come across.
-- **Bezczynność:** ... Speaking thoughtlessly is a good way to display bad manners. Even by accident.
-- **Synchronizacja:** Daring to breathe when you haven't even followed the underboss's command? Now that's quite discourteous.
-- **Wybór do składu:** I will await your next command at this spot.
-- **Wejście na etap:** As you command.
-- **Wybór w walce:** Progressing through the mission as commanded.
-- **Rozpoczęcie ataku:** I will follow your command.
-- **Przełamanie wroga:** We all have our lots...
-- **Przełamanie:** So, in this life dedicated to propriety...
-- **Pokonanie wroga:** ... there's no need for sympathy, mutual or otherwise.
-- **Własna śmierć:** I don't think I was discourteous...
-- **Udana próba:** Mission completed as ordered.
-- **Nieudana próba:** ... I failed to complete my duties. This is but a punishment I deserve.
-- **Zwycięstwo:** That wasn't perfect, but I completed every one of your orders! I hope... you like it.
-- **Zwycięstwo EX CLEAR:** I am honored to report that we have achieved a most perfect victory! All credits go to my superiors, including the manager.
-- **Porażka:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
+- **Pozyskanie Tożsamości:** Słucham rozkazów uważnie. Po prostu… patrzę w dół, żeby nie ośmielić się spojrzeć przełożonym w oczy.
+- **Poranne powitanie:** …Wstało słońce, trzeba iść zbierać haracz. Gdybym się guzdrał i zmusił przełożonych, żeby sami się tym zajęli… nie byłbym godny Kciuka.
+- **Popołudniowe powitanie:** Na obiad muszę trochę poczekać. Mogę jeść dopiero wtedy, kiedy państwo Soldato Terzo i Quarto skończą posiłek.
+- **Wieczorne powitanie:** Wieczorami uczę się o innych organizacjach. Badam nowe firmy i grupy i staram się choć z grubsza określić ich rangi. Tylko tak… mogę rzadziej uchybiać etykiecie.
+- **Rozmowa 1:** Hm. Czyszczenie nabojów lepiej zostawić Soldato Primo. Jestem już przecież Soldato Secondo… pora skończyć z czyszczeniem nabojów i przejść do ważnego zadania donoszenia nabojów państwu Capo.
+- **Rozmowa 2:** Warto wyrobić sobie nawyk myślenia przed mówieniem. Leczenie języka albo szczęki ukaranych za niestosowne słowo sporo kosztuje. Oczywiście… wymiana na protezę wychodzi taniej. Mnie się… to nie uśmiecha.
+- **Rozmowa 3:** …Walka bagnetem to podstawowa umiejętność w Kciuku. Kiedy nie można strzelać, nic nie daje takiej pewności jak ostry bagnet i solidna kolba. A że Kciuk Wschodni na co dzień walczy bagnetem z użyciem naboi miotających… jesteśmy w tym wyjątkowo dobrzy.
+- **Rozmowa po synchronizacji 1:** Kciuk jest dżentelmeński. Zupełnie inny niż przypadkowe Nakazy, okrutna estetyka czy lojalność jak kajdany. Uznać to, co ktoś osiągnął, cenić to wysoko i być mu posłusznym, to przecież nic trudnego, prawda?
+- **Rozmowa po synchronizacji 2:** Primo, Secondo, Terzo, Quarto. Nawet w tej samej randze są drobne stopnie wyżej i niżej. Dzięki tym subtelnym różnicom… możemy traktować innych jeszcze bardziej dżentelmeńsko i grzecznie.
+- **Bezczynność:** …Kto mówi bez zastanowienia, ten choćby niechcący popełni nietakt.
+- **Synchronizacja:** Co za brak manier. Nie wykonaliście rozkazu Underbossa, a ośmielacie się jeszcze oddychać.
+- **Wybór do składu:** Będę czekał na miejscu, dopóki pan nie rozkaże.
+- **Wejście na etap:** Rozkaz.
+- **Wybór w walce:** Właśnie wykonuję zadanie, które pan wyznaczył.
+- **Rozpoczęcie ataku:** Wykonam rozkaz.
+- **Przełamanie wroga:** Każdy ma swoje miejsce…
+- **Przełamanie:** Życie oddane etykiecie…
+- **Pokonanie wroga:** Współczucie chyba nie jest nam potrzebne.
+- **Własna śmierć:** Mam nadzieję, że nie popełniłem nietaktu…
+- **Udana próba:** Zadanie, które pan rozkazał, wykonane.
+- **Nieudana próba:** …Nie wywiązałem się z obowiązku, więc proszę o stosowną karę.
+- **Zwycięstwo:** Nie było idealnie, ale wykonałem wszystkie rozkazy. Mam nadzieję… że jest pan zadowolony.
+- **Zwycięstwo EX CLEAR:** To zaszczyt meldować o doskonałym zwycięstwie! To na pewno… zasługa przełożonych, z Kierownikiem na czele.
+- **Porażka:** Nie ma kogo winić, nie spełniłem swojej roli… Muszę zapłacić za swoje braki.
 
 ### 000 Wataha Heishou - Gałąź You — Sinclair
 Season 6: Zàng Huā Yín [Wiosenne Szlify] · Wataha Heishou, Wataha Heishou - Gałąź You, H Corp.
@@ -2100,30 +2100,30 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Oparzenie] albo [Rozerwan
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** The lord has finally permitted the roosters to crow. The time to exterminate the vermin infesting Hongyuan... has come.
-- **Poranne powitanie:** It's so boring to just sit on a perch and doze off... I hope the new lord calls upon us roosters soon.
-- **Popołudniowe powitanie:** Lunch...? I've got to let off some of this steam first. If I'm not getting sent on a mission today, I'm gonna have to go beat up—I mean, spar with a fellow rooster.
-- **Wieczorne powitanie:** Leave it to roosters to count the night(使鷄司夜). The sun's set, but if you don't mind the whole world finding out about the deed, why don't you leave it to us roosters instead of snakes or rabbits?
-- **Rozmowa 1:** From the moment we were infused with the You Boluses, the roosters are cursed with an endless hunger for battle. To find a field of war where blood rains and embers rise, to spread and thrash our wings there! ... And that became our only joy in life.
-- **Rozmowa 2:** Each one of the twelve branches of the Heishou inspire fear in people for different reasons, but most of the average citizenry that're not involved with Hongyuan's politics fear us roosters the most. That's because the sight of our branch walking down the main street in serried ranks usually implies that... an all-out war's about to break out somewhere.
-- **Rozmowa 3:** Once the mission begins, we'll jump and peck at every little thing, every brief passing shadow. So... keep your distance, huh? Unless you're one of us, I won't have the wherewithal to tell whether I'm ripping up an enemy or a friend.
-- **Rozmowa po synchronizacji 1:** You think jumping around all over the place makes me look clownish? I don't care. I don't care as long as I get to cut more of 'em down, as long as I get to enjoy the slaughter a little more... I cut, I cut, I cut, and I cut... that's all there is to it.
-- **Rozmowa po synchronizacji 2:** Xueyan(Bloodflame) Blade, ironically enough, doesn't have a long blade. Instead, there's a special H Corp. oil flowing inside—the kind of oil that sparks into flames from the friction of this weapon hitting blood.
-- **Bezczynność:** ... We're alert even in sleep, so rest easy.
-- **Synchronizacja:** There's nothing unfair about the way you're going out. It's not bad luck or the lord's disfavor that killed you here today. It's your weakness.
-- **Wybór do składu:** The lord has given us feed...
-- **Wejście na etap:** From the perch to the battlefield.
-- **Wybór w walce:** ... Stop gawking around like a chicken in a battlefield. A rooster with a particularly violent streak might just peck you to death.
-- **Rozpoczęcie ataku:** Spread my wings, and bore them with my talons.
-- **Przełamanie wroga:** You're cornered. Nowhere to go.
-- **Przełamanie:** ... **spits**
-- **Pokonanie wroga:** ... Dead. Where to next...
-- **Własna śmierć:** I wanted to see the sun rise... over this battlefield...
-- **Udana próba:** ... That ended even before I had the chance to heat up.
-- **Nieudana próba:** I must've been too drunk on the heat of battle...
-- **Zwycięstwo:** This isn't enough. This isn't enough to achieve my lord's goals. I gotta be wilder, hotter, and puff my feathers up.
-- **Zwycięstwo EX CLEAR:** A family has been reduced to ash(家門一消). Just give us roosters feed... and we'll make sure the sand circle's picked clean of any vermin. Now that you've seen how useful the roosters can be, my lord, command us to our next battlefield, so that we may spread our wings there.
-- **Porażka:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
+- **Pozyskanie Tożsamości:** Nasz pan pozwolił kogutom zapiać. Wreszcie… nadszedł czas, by nadziewać i wydłubywać robactwo, które roi się w Hongyuan.
+- **Poranne powitanie:** Drzemać na grzędzie… to takie nudne. Oby nasz nowy pan jak najprędzej wezwał nas, koguty…
+- **Popołudniowe powitanie:** Zanim zajmę się głodem… muszę ostudzić tę kipiącą wolę walki. Jeśli nie ma zadania, to choćby się pobić z innym kogutem… to znaczy, posparingować…
+- **Wieczorne powitanie:** Kogut niech strzeże nocy. Jeśli nawet nocą nie trzeba niczego ukrywać przed światem… to proszę powierzyć tę noc nam, kogutom. Nie wężom ani zającom.
+- **Rozmowa 1:** Od chwili, gdy w ciało wsiąkła pigułka You, my, koguty, musimy szukać walki. Pole bitwy, gdzie bryzga krew i sypią się iskry, i bicie tam skrzydłami! …Tylko to staje się jedyną radością życia.
+- **Rozmowa 2:** Każda z dwunastu Gałęzi Heishou budzi strach z innego powodu, ale dla zwykłych mieszkańców Hongyuan, dalekich od władzy, najbardziej złowróżbni jesteśmy chyba my, koguty. Bo jeśli idziemy szeregiem główną ulicą, to znak, że gdzieś w Hongyuan zaczęła się otwarta wojna.
+- **Rozmowa 3:** Gdy zaczyna się zadanie, rzucamy się na każdy cichy dźwięk, na każdy złowrogi cień. Niczego nie przepuścimy. Więc… proszę trzymać się z dala. W żarze bitwy nie ma czasu rozróżniać, kto jest kim, chyba że to inny kogut.
+- **Rozmowa po synchronizacji 1:** Moje ruchy wydają się panu lekkomyślne? Jeśli mogę ciąć choć raz więcej, zdobyć choć jedną głowę więcej… nieważne, jak to wygląda. Po prostu wymachuję ręką, żeby szybko ciąć, ciąć i ciąć.
+- **Rozmowa po synchronizacji 2:** Ostrze Krwawego Płomienia nie ma głowni; płynie w nim za to specjalny olej H Corp. Dopiero gdy krew zetknie się z bronią i od tarcia buchnie ogień, Ostrze Krwawego Płomienia nabiera kształtu.
+- **Bezczynność:** …Nawet we śnie nie tracimy czujności, więc proszę spokojnie odpocząć.
+- **Synchronizacja:** Nie ma pan czego żałować. Nie ginie pan tu przez pecha ani przez niełaskę naszego pana. Po prostu byłeś beznadziejnie słaby.
+- **Wybór do składu:** Nasz pan… sypnął ziarnem.
+- **Wejście na etap:** Z grzędy na pole bitwy.
+- **Wybór w walce:** …Proszę uważać. Kto na polu bitwy rozgląda się jak wiejski kurak, tego zadziobie kogut, któremu zawrzała krew.
+- **Rozpoczęcie ataku:** Rozłożyć skrzydła, wbić szpony.
+- **Przełamanie wroga:** Zapędziłem cię w kąt, dalej nie uciekniesz.
+- **Przełamanie:** …Tfu.
+- **Pokonanie wroga:** …Nie żyje. Dokąd teraz…
+- **Własna śmierć:** Chciałem zostać na tym polu bitwy… aż do świtu…
+- **Udana próba:** …Skończyło się, zanim zdążyłem się rozgrzać.
+- **Nieudana próba:** Może za bardzo upił mnie żar bitwy…
+- **Zwycięstwo:** Tyle nie wystarczy, by spełnić wolę naszego pana. Trzeba nacierać mocniej, płonąć goręcej, rozpostrzeć pióra.
+- **Zwycięstwo EX CLEAR:** Jeden ród - wymieciony. Byle nasz pan sypnął ziarnem… my, koguty, nie zostawimy na arenie żadnego robactwa, którym się brzydzi. Dowiedliśmy, na co przydają się koguty. Więc, mój panie… proszę wskazać nam następne pole bitwy, na którym zatrzepoczemy skrzydłami…
+- **Porażka:** Pazury pękają… skrzydła się osmalają… mięso się drze… ale do ostatniego tchu… jeszcze… jeszcze… walczyć…! Khh…
 
 ### 000 Dom Pająków: Uczeń z Małego Palca — Sinclair
 Season 7: Kumo no ito · oti on akA · Dom Pająków
@@ -2230,7 +2230,7 @@ Moneta 1: Zadaje +70% obrażeń przy trafieniu krytycznym
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Krwawienie]  
 Moneta 1: [Krytyk - Trafienie Awersem] Zadaje obrażenia Sieczne równe 25% końcowych obrażeń tej monety
 
-#### Obrona: Obrona
+#### Obrona: Obrona [Strzeż]
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

@@ -1,0 +1,599 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kiedy wysiedliśmy z autobusu…",
+      "kr_sha256": "c3237e49966f48377ef53e3971f74d7caafcc2730c1f29e20b2f98717fc5dcbb",
+      "en_sha256": "4caff93054dff46c840d35d0b84e41b9a1ddef3142ae49adf5b50a4bb38e54e0"
+    },
+    "dataList[id=100].content": {
+      "pl": "Pięść Shan Sana spływała po nim lekko, jakby niesiona przez wietrzyk; ciosy ledwie muskały poły jego szaty, nie czyniąc mu żadnej szkody…",
+      "kr_sha256": "53effa1bd772965497bfd812e84b83893e7ef1403b97171485e2ba56e86b1213",
+      "en_sha256": "f3f3ee83dca8dee7f9be96c04a83ee61577ec8ccf4400c151457375aad882870"
+    },
+    "dataList[id=101].content": {
+      "pl": "I kiedy tak patrzyliśmy na ruchy jego dłoni i stóp, lekkie jak muśnięcia wiatru, Shan San nagle leżał już twarzą na ziemi.",
+      "kr_sha256": "fc68e71270d6eb7b5ef55193bf35a600d6fcb6706f6a804504f9199a25ca71a5",
+      "en_sha256": "9238dedc3209c39916342c6a40afeccb07e6c71f591164962f8db56f88e09039"
+    },
+    "dataList[id=102].content": {
+      "pl": "Ojej? Mości Hong Lu, czyżbyś na co dzień skrywał pełnię swej siły?!",
+      "kr_sha256": "d88c86ce48fa234b8941b896a8939822e9f28f7046fec2bdef32e54c7326645e",
+      "en_sha256": "31074f93b3369d50c58ef577f3702e24ff54943ae5292652febf311b145da208"
+    },
+    "dataList[id=103].content": {
+      "pl": "Wydaje mi się, że zawsze walczę ze wszystkich sił?",
+      "kr_sha256": "3831a2d16f9603ff9a65c33dc851cff21e2eb260a07aa5b8515e59e169417dca",
+      "en_sha256": "991348ffab087c0304171b2e6cab98512985c7a7f9183c084b62855fe79a6daa"
+    },
+    "dataList[id=104].content": {
+      "pl": "A-ale… wygrać, nie przyjąwszy ani jednego ciosu… to zupełnie inna klasa!",
+      "kr_sha256": "58059bc20ea2135d11c66106ec711b29b51608e3a04d8c94e544d408af048897",
+      "en_sha256": "0c1153c96618f922ab43dc927b02e6fb52989b9baeb4c46214fdbccc62122035"
+    },
+    "dataList[id=105].content": {
+      "pl": "Hm… Ale wcześniej, kiedy walczyliśmy, za każdym razem było inne miejsce, broń też… ach, nawet przeciwnicy byli nieprzewidywalni.",
+      "kr_sha256": "c083636885af59ae56547f8d1db88189164cddbe9bc62837c4b0adb057797ad4",
+      "en_sha256": "13ed450c084e93f37824c9c45fd935694dbb51d8fc97d4419dc54687a94f11dc"
+    },
+    "dataList[id=106].content": {
+      "pl": "Rozgryzione.",
+      "kr_sha256": "b1b6a0a530da20265c1916794ca2e7cd38890aeaae10c0ec93e10434380e4ddb",
+      "en_sha256": "6fa2db4b5e62410342c782d74c43326a236baf84814ce6aaca1723245be18b8d"
+    },
+    "dataList[id=107].content": {
+      "pl": "Ty. Znałeś już sztuczki tego tępaka?",
+      "kr_sha256": "37ed6ddbe6de015367d3c99520a457104152b4e0671e9cfb2f5cd370ef1b985b",
+      "en_sha256": "37449d8680ba46e7511d72f8b3ba0988e45737038138637d3862f1874c939eba"
+    },
+    "dataList[id=108].content": {
+      "pl": "Ach~ Tak. Jeden z moich nauczycieli pojedynków stosował podobne techniki.",
+      "kr_sha256": "60155884560be6303f1f7a529600a63137551a2d9e92488ebde6f5322ad75014",
+      "en_sha256": "222851b41934eabf4392a1ba0c720f9c3985ed1b4c1fad9b024ec2d1ee2ec415"
+    },
+    "dataList[id=109].content": {
+      "pl": "Przecież w tym, co trzeba robić codziennie, każdy w końcu nabiera wprawy, prawda? To coś podobnego. Hi, hi.",
+      "kr_sha256": "09d2126b6a50bd1ccbbd7ed1da583c015d3423c54b77f2ba277f1fa1cbf07162",
+      "en_sha256": "d6c78205d8548005c1d98b5f81e1babe3b2f65a028d82975cd7eb0706144c789"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ledwie wysiedliśmy z autobusu, ujrzeliśmy ulicę, do której sączyły się nikłe smugi światła.",
+      "kr_sha256": "3649cd66dec7c4af594682a680ca9829d68aef742562b312d51d4fea438d8544",
+      "en_sha256": "60eab04e17ac144026123f55e98c0bfe712e96a4e15bdfab5a5ffb2a6de9415e"
+    },
+    "dataList[id=110].content": {
+      "pl": "Nie wiem, czy to tak do końca to samo…",
+      "kr_sha256": "fa9bf06f10220cca8310eaf351594a880e2a675af31a57b060d8975f8aa8b5f8",
+      "en_sha256": "a42a36952b0a9e96eb7a335d503206d0900dc2c363da269cf24660abff2d0e90"
+    },
+    "dataList[id=111].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=112].content": {
+      "pl": "No to… chyba przegrałeś pojedynek, więc może nas przepuść.",
+      "kr_sha256": "43032e1ef60049dfc5d3c93599e94150218f8df1a00a4659705aaa2efab257bd",
+      "en_sha256": "e754e49e90c05c1d69b3eec6f7ded5225d173edf09b6747a6c4a581850a151c9"
+    },
+    "dataList[id=113].content": {
+      "pl": "I najlepiej nie rób tego, czego wszyscy się teraz spodziewamy.",
+      "kr_sha256": "0e2e2516d5fdf7dad088d79b57876ad6b376081626f763a98de2e1f162699c9a",
+      "en_sha256": "33ca49d2daa5c8b47e7a3a3406148151d073c86478188453136f40b9ea3b778b"
+    },
+    "dataList[id=114].content": {
+      "pl": "Nie było poświadczenia biura kontraktowego… a jak się teraz wycofamy, zleceniodawca nam nie odpuści…",
+      "kr_sha256": "c27ed8745d1e00e0144a587bf66bc800da42ed41b7d285235812c27a54138eaf",
+      "en_sha256": "3eef05a5c919355cd1818f980de703747ab1b739718418ac157c86f8e3585a0b"
+    },
+    "dataList[id=115].content": {
+      "pl": "Heh… Na co czekacie?! Na nich, wszyscy razem!",
+      "kr_sha256": "63a42855628445c7dfef13a69cfe07cbcd0ba185da069a29a1d3a3a2e9be31b0",
+      "en_sha256": "f79a60b006c2ed81a7449159e4e77ae1e9c1348a6f7a13481b16decc4d2425eb"
+    },
+    "dataList[id=116].content": {
+      "pl": "Żałosna rozsypka.",
+      "kr_sha256": "178dfadb91880251211a50cdc92de3a7fda1f275f9c70e0a3db902c154609240",
+      "en_sha256": "701d4e5f6f565e42820269d5271947aa0c9ab1abcd374afbf6e701a263f7747d"
+    },
+    "dataList[id=117].content": {
+      "pl": "…W takich zaczepkach, co się trafiają codziennie, chyba też człowiek nabiera wprawy.",
+      "kr_sha256": "4a9fc251ad3bf9dfd52c6f769982d39f0390905da69f2f9067e79e4b230528dd",
+      "en_sha256": "536d96cb3396a2a45f4eb09dbc617a13cc25f2f6eff084f1b861884c5296abd6"
+    },
+    "dataList[id=118].content": {
+      "pl": "Rozległ się zdławiony krzyk pokonanego i zbiry rzuciły się na nas.",
+      "kr_sha256": "1de10daf9253eb016e6978deaa43fb1c0f393be1e1b7edb25dd9cf797daddc50",
+      "en_sha256": "2e9c6d1f3bdfc1a3cc6df0e221b6dd83309c6a63a5fa75d739848c4aba338add"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nikt nie musiał nam tłumaczyć, że to Zaułki H Corp.",
+      "kr_sha256": "a6a07b4423f1e90c79473388d8b5f769122eb71394751d04b17f263a73e316b2",
+      "en_sha256": "6ac81454df3a615a82f5f4b97a00f32ed728e31e3768d3e7ca176b3fb3686713"
+    },
+    "dataList[id=12].content": {
+      "pl": "Z zewnątrz wyglądało całkiem okazale… No, ale wszędzie, gdzie żyją ludzie, jest tak samo.",
+      "kr_sha256": "b6a3bbbc88896b228501db25955e157bc54087e3c5e9a192ecaab470565ef17a",
+      "en_sha256": "cd5f4db66d0eb2bfdd333a66e1d84af161f30822b1c0aeed7bd0d1d72f9d88bf"
+    },
+    "dataList[id=13].content": {
+      "pl": "No właśnie. Znajomy widok. Aż do obrzydzenia.",
+      "kr_sha256": "5e1cacdc03768f1d6d6c623146f93de58c8267ab39839a7ccd1f6f2051e6f9f8",
+      "en_sha256": "9a1cd5923825dad0468c779e4eda49ada828ef6e7cd729a016cf8a2ebd411ff2"
+    },
+    "dataList[id=14].content": {
+      "pl": "Czy w tym miejscu nawet Gniazdo tak wygląda…?",
+      "kr_sha256": "7436c2ada6e72081ea59a11e4b9814e309fd426cc5e78f6272303f5e7f334014",
+      "en_sha256": "c9420213538c20c33522c9a5bd7624ae76e5d6f2fb1ffd1c6ab704ad01d079f3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie, trafniej będzie uznać to za widok typowy wyłącznie dla Zaułków Dystryktu 8.",
+      "kr_sha256": "cda74bf984f9fd08a7a9a1d771f674b48badffa5274cd65c5dea8a1e757b21a1",
+      "en_sha256": "5434ffa997c899cfb70dd6f7056b4efb505f5a5c2715ec2d0e3852e37ab4ec7a"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ludzie w Zaułkach niewiele różnili się od tych w innych dystryktach, przez które przejeżdżaliśmy.",
+      "kr_sha256": "d22875c9eb1e1d152cfdeb6a8d9a810981081f975ff84202730ade53bd48b4e7",
+      "en_sha256": "88f7a8c4e5e77de1b78d1da6cac5816c11bc5000677d2adc6eb8d03057b8918f"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ludzi, którzy pędzą przed siebie, jakby ktoś ich gonił, albo wloką się ze wzrokiem wbitym w ziemię i skrzywioną miną, jakby źle się czuli, można chyba spotkać w każdym zakątku Miasta.",
+      "kr_sha256": "8e342d419f982f429639c07d37b16361273cd35e95fd323d61e382b9b5c5a84f",
+      "en_sha256": "84fdc1b3c1c36e2b40f26c37edef19d85c2a01498a6b6bd376818cf350b65032"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jeśli coś szczególnie rzucało się tu w oczy, to…",
+      "kr_sha256": "4cc2281eb4e565806e2337354c5d394dd31e8514863d59b2462d10828c3721e5",
+      "en_sha256": "1aefe1b0690bc14d457131cd756114916c9a0356002cd2d65945d0bc6c996d39"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Są tu ludzie trochę jak… ci dawni żołnierze G Corp., których widzieliśmy w Dystrykcie 4…>",
+      "kr_sha256": "02b922df1d80ad2525f7ffacc9e1b31b5ba0c4337516b788cc34cd31dae3edf6",
+      "en_sha256": "9490c80bfd4fac844a20f948d3f1d756e8d8dbc4d1676c5f66f339a82619a087"
+    },
+    "dataList[id=1].content": {
+      "pl": "O rany… No i jednak przyszło tu wysiadać.",
+      "kr_sha256": "8440c2b0a536b96f75b264bec5db134e959b3ced5de6d18b3b226609419a16e2",
+      "en_sha256": "2e98d2bfec50385892c4c544ef0c1f9a204bbd409428f8c3cee2748402e44677"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Hę? Co? Ci tutaj…?",
+      "kr_sha256": "089705a24f8773833bb15e6f47bb2cf138b8a787c17ed860975e624bf095c06f",
+      "en_sha256": "e83a22e14b0e292e1f00342fcb534c773a29f2f23e5f8a9dfc089f77bf67600e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Zobaczyłem ludzi, którym na skórze coś przyrosło albo wyrosło - coś zbyt organicznego jak na protezę.",
+      "kr_sha256": "dd6eced5991e45a0bd6764f03a615da8a99d5062cf9e93a5f98be12b7e053a41",
+      "en_sha256": "e326a718f845536570b292e9e16b88ba43bda085305eebcdf1e3bcb960ef6701"
+    },
+    "dataList[id=22].content": {
+      "pl": "W ogóle nie. Przecież u nich nie wszystko jest na jedno kopyto, na kształt robaka, szefie…",
+      "kr_sha256": "f2d00d0d40a22b93a676f80692806979f9e8f93109b5f5309de7a9ef566ccfca",
+      "en_sha256": "be5e33c562f4d8c94e6015da4b73479ed836e2ce06a153c8559277a57245137e"
+    },
+    "dataList[id=23].content": {
+      "pl": "No, ale za to, że patrzysz bez uprzedzeń, mogę ci chyba podziękować.",
+      "kr_sha256": "64b845034bee92071dbc1db3bbf3ab8cc82d1920764cae08ea4b36b2ad9b3fcc",
+      "en_sha256": "47635b970c25cedf9299d9866e80fee1c9a784b81c993a381e47031291a16cef"
+    },
+    "dataList[id=24].content": {
+      "pl": "To skutki metody leczenia charakterystycznej dla Dystryktu 8.",
+      "kr_sha256": "9eee4b1f4b4b14daa9184bed4fe3dee35a117f4d0cb2811c92262825758840c4",
+      "en_sha256": "94b13f2be242eecfe79db40c78bacb6f2dad92a4313e2ffb9b4a3ae4b2fdc653"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach…! To stąd się bierze plotka, że jak się posmaruje ranę jakąś tajemniczą, siną maścią i zabandażuje, to rozdarta skóra do rana się goi?",
+      "kr_sha256": "fc630fa84c9843254684883f96bd00bd7df132b263f2e62d0baa0b3bd9bf170e",
+      "en_sha256": "e2996b4ead873f7715dd449ba810a3434f7071177bfec6e7f8b82df0b6e117d3"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Ta wersja może być nieco nieścisła, więc pozwolę sobie dodać.",
+      "kr_sha256": "d5e63ee9a7585645d79534ccd580eea1b94d94600da64f264e8310181f27fc8c",
+      "en_sha256": "91202519e1612d46c578be7badfaa5e393a77a92a915773bdb8c040015c3639c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Wszystko to są sposoby wykorzystania Osobliwości H Corp., czyli “pigułek”.",
+      "kr_sha256": "c856e0c02675a410bc24df50549b4b938e547ef3ecbfd3b7fbad08ae448ddb13",
+      "en_sha256": "d9df37a94f3d5343c9832f7426cd3e1dd81cf0129bb9018ea19dbe7cb1167044"
+    },
+    "dataList[id=28].content": {
+      "pl": "P-pigułek…?",
+      "kr_sha256": "82e0d729ecce4515ff2538f501d64a50e6b315d71882625e3a34469fbd66c30b",
+      "en_sha256": "de8f1943dcbaa37fbe3556ed735a2f9053d7e4fa99b71bfe2424ed4681687d05"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zdaje się, że chodzi o pigułki, czyli leki zrolowane w kulki.",
+      "kr_sha256": "e8c9a7e315bf114056615cfc716e77974e1d22a44cd2998f63c49fd4dca3cb7f",
+      "en_sha256": "f4d87d87816620c7025f01263e229ac9735c91656c8e375fe29ee668115eef50"
+    },
+    "dataList[id=2].content": {
+      "pl": "Uważam, że trzeba złożyć oficjalną skargę do H Corp. Jak można prowadzić takie roboty przy samym wjeździe na autostradę prowadzącą prosto do Gniazda?",
+      "kr_sha256": "e4ef5a5972f6494d7bb75e528f14d1817576f9d7f003eb61620c4f44f917beb3",
+      "en_sha256": "b6f2d8f561c78be9025b1c553f83c1b94be05fc559702ce475dbf50eeb36b0b2"
+    },
+    "dataList[id=30].content": {
+      "pl": "Zgadza się. H Corp.… a ściślej Grupa Bioinżynieryjna Hongyuan wytwarza pigułki zawierające esencję leczenia.",
+      "kr_sha256": "0675b64364a729c7388366eba925593923e596a97978d01e22b86ee0268de6bb",
+      "en_sha256": "fb5ea833d3c5fb9f2a620b628d074fd495ff114eeb76f17ce1d756801750aeda"
+    },
+    "dataList[id=31].content": {
+      "pl": "Można je połknąć, rozrobić z wodą na maść i nałożyć… albo rozcieńczyć jeszcze bardziej, nasączyć bandaże i nimi owinąć.",
+      "kr_sha256": "43e6e6fefc81f7fee8de1f1c0cee8f10083a0b619638d04eb47546f27a37878c",
+      "en_sha256": "c1ecdbe3d3ba557ab921ccfd4761a5d0eacab42e15099707b9ab37f88742eff2"
+    },
+    "dataList[id=32].content": {
+      "pl": "Aha… To tak powstały te plotki.",
+      "kr_sha256": "d1c64053adcc585279157faa0cb5f49ef4580ce50aff5087db490db497c23ab4",
+      "en_sha256": "83f5466c385ce05486cdf9411df30a5860acf89793bc73be1d2a213d08fd0e55"
+    },
+    "dataList[id=33].content": {
+      "pl": "Rozumiem… Kiedy pani powiedziała “metoda leczenia”, przypomniało mi się… K Corp.",
+      "kr_sha256": "cf769bf72a409ebc8eac014a67b48b3e6b11bc7e22aa6f038f68bccc880227bf",
+      "en_sha256": "bfe6d3814136b2ecb1322bc692861891bb1ce36fb4d7b28ecb1457fbf67616f2"
+    },
+    "dataList[id=34].content": {
+      "pl": "K Corp. skupia się na przywracaniu stanu. Kierunek to powrót do stanu pierwotnego.",
+      "kr_sha256": "b70c7e37c1d9f548f25fc17037ef6276a1d8d7521c66bb04b4f19e358408d781",
+      "en_sha256": "8932c5847f69ae28979050b865d61c55e9b85ddddf3c02284fda46e89d7180bc"
+    },
+    "dataList[id=35].content": {
+      "pl": "W Zaułkach Dystryktu 8 mieszkańcy wypracowali na bazie gotowych pigułek własne sekretne techniki, które się tu zakorzeniły. Nie dopasowuje się leczenia do indywidualnego stanu pacjenta; chodzi o poprawę stanu za pomocą posiadanej sekretnej techniki.",
+      "kr_sha256": "7b96b2e24a39996a4301592c0a2501f800d5503d9fddf499a9cabab391843f09",
+      "en_sha256": "363e4ca3c8db9cbbaaf43309b90c397854fda28a90232e3aeed9a017247b17b6"
+    },
+    "dataList[id=36].content": {
+      "pl": "W pewnym sensie bardziej pasowałyby tu słowa… zmiana albo rozwój.",
+      "kr_sha256": "bdfb79d6e1ee0bd8b9a7592a6193a5e120439ef34d35cb4443960eb443b41e9a",
+      "en_sha256": "fdb0fe756b8214da8e52a122f315d04ab21d5f7d07d9d79b49b41df83c243968"
+    },
+    "dataList[id=37].content": {
+      "pl": "To znaczy, że ci ludzie… że to jest stan po wyleczeniu?",
+      "kr_sha256": "68c3ee5d0adb96ec9b46ac71c64bcddb45b16b981652bb596737d26b98e762e2",
+      "en_sha256": "55fca03af553b4962937c8fc04a887a45aabf0ceae4444c4faf81406f509583a"
+    },
+    "dataList[id=38].content": {
+      "pl": "W tłumie, który wskazywał palcem Sinclair, rzeczywiście nikt nie krwawił ani nie kulał, ale…",
+      "kr_sha256": "623087ac7458ada872e234aa407c5331411f4e83de8b623e4739af58cd79a91a",
+      "en_sha256": "154311806621658b80a565219b325ebba00a592025fb47a63281f76d7f5554d4"
+    },
+    "dataList[id=39].content": {
+      "pl": "…wielu wyglądało na otępiałych albo drapało się po zmienionych miejscach.",
+      "kr_sha256": "f85ccfacae3744d9a938707f5a4274b54f85645568850c7294aa7b2c234f79a6",
+      "en_sha256": "61eda7e6b27c0f1d39e08241f624e0ea2dba26f8158d3430db14f7c150ba2a39"
+    },
+    "dataList[id=3].content": {
+      "pl": "Roboty mogą mieć rozmaite przyczyny… lecz czyż nie należało choć z daleka postawić znaku ostrzegawczego… Ugh.",
+      "kr_sha256": "55cbcdfc78280ae8716c82718b29beba930346f7f28dc7939fb8b0500fbc1edc",
+      "en_sha256": "deeef362919dee29eeec8059b9cf6cab29247b3727de13c3b7aeb97f056c93a6"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ach… To są “stali bywalcy”.",
+      "kr_sha256": "3cd063fe36e85db8d040e12e5560cbaf2285e64ccdddd5673608562fc1edeb15",
+      "en_sha256": "a4909a60ad5a5ea0fe561f7d33002b20270b5606c20b4c9bccb8c7da91351cc3"
+    },
+    "dataList[id=41].content": {
+      "pl": "Nieoczekiwanie odpowiedzi udzieliła nie Faust ani Meursault, tylko Hong Lu.",
+      "kr_sha256": "e142358c453576dea966fc26f75829d29deaacab2b5eae74ca2688705598c7a6",
+      "en_sha256": "2e62546d2fdd0b5c8c106b9512b33dd4481062c50b3f22b59ed9c62f61168bcc"
+    },
+    "dataList[id=42].content": {
+      "pl": "<Stali bywalcy?>",
+      "kr_sha256": "6e4052efcecb1f09736e248d51a6d07eff9f9ea2d34367882d97d82fc53dc4f2",
+      "en_sha256": "ff6eede3466f45d838f0097babd38c5e9d039de10c1fb680f47e536b1b244211"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tak. Słyszałem o nich w dzieciństwie. To ludzie, którzy przywykli do cudownych kuracji w lecznicach i chodzą tam, kiedy tylko popadnie.",
+      "kr_sha256": "2eef09c7e116a90593374e554e607bf65a3be3e71444aeb4d37e22343e4e360a",
+      "en_sha256": "8b6df636693f1a2d8cd0bd994cff2fb1fdccc8589dec937a727e100cbafe612b"
+    },
+    "dataList[id=44].content": {
+      "pl": "Stali bywalcy wyglądają na silniejszych od innych, ale podobno skutki uboczne się kumulują i w końcu dziwnie się zmieniają.",
+      "kr_sha256": "4846a444ee531eaa9262df63b5a95c75857bf7625e0a0ef2f9040b0e29438b8a",
+      "en_sha256": "2cc00ed20ce3e40c1d2633be9e04662056656a800667e855f660f057bc37eeec"
+    },
+    "dataList[id=45].content": {
+      "pl": "Hm. Przy stosowaniu wielu zabiegów o zupełnie różnych systemach prawdopodobieństwo konfliktu między nimi musi być wysokie.",
+      "kr_sha256": "c6289636d87e5e83bec490bb9590a0f71925f3dea69ca923a6e23535eeb4f69b",
+      "en_sha256": "1ddce0bb624d0f4228f08d5495108be2393051da182f3a2d76ec7d619aa238dc"
+    },
+    "dataList[id=46].content": {
+      "pl": "Pewnie też często korzystają z tego tanio ci, którzy nie wykupili ubezpieczenia na życie~",
+      "kr_sha256": "19e46c74b57ca68840e3b39eb2916a4f25144d4adf9ef24ff766365cde81b03d",
+      "en_sha256": "742593569a7860b9b3bc223125722b4299e45fd5c2bfc3f7b49d8b3f68ba7068"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ubezpieczenia… na życie, powiadasz?",
+      "kr_sha256": "e98011a9457b35b2d9a48921a3ac78b2b925ef30b297b6e6aeedb6d7cb6d73ab",
+      "en_sha256": "e083040b056a8e17aa6a9c7b185b78177f7af379206054511bf6122175a260cb"
+    },
+    "dataList[id=48].content": {
+      "pl": "Tak, w klauzuli dodatkowej tego ubezpieczenia jest nawet zapis, że po śmierci się ożywa.",
+      "kr_sha256": "d9bdcb552ccf1d2f42286271c9d3a0b92fa0a13385cdf3a1f2cacb4238b53447",
+      "en_sha256": "eb4dd0f73fc4eedab63f14a3da33a7ecd02dd5fdd64bc6234f6b1f09bc702360"
+    },
+    "dataList[id=49].content": {
+      "pl": "<To trochę dziwne, że akurat ja to mówię, ale…>",
+      "kr_sha256": "a8f2dcf5ab3af1c971d21157c7a49fc2d63254a07efdfa0f4d8e0bd7d5df7efc",
+      "en_sha256": "72bfd14f81b983bc06a33e1e3721fa7585aff8c78198e99348a5a072d0485a94"
+    },
+    "dataList[id=4].content": {
+      "pl": "Gdyby nie wspaniały drrryft waćpanny Charon… brr, nawet nie chcę o tym myśleć! Nie wyobrażałam sobie, że przygoda mogłaby się skończyć w ten sposób…",
+      "kr_sha256": "d691652f670416d3730ff0ccda8e8359a68c21fe7767c3dc282a349223235eb3",
+      "en_sha256": "2f9caadb1d328b4979f8d84e1af13676e40d4f8d2c06bad32f55c0eb76615baf"
+    },
+    "dataList[id=50].content": {
+      "pl": "<Czy wskrzeszanie to nie było Tabu Głowy?>",
+      "kr_sha256": "9056744ab1fd4837a0b99aec7f9a2485d5dbe145bee6a9a4bf1e0814cae50393",
+      "en_sha256": "809891d060d4fd8763655675a64926692dcec87ca0f4f11151fc6802306ffcc7"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ożywienie dzięki ubezpieczeniu na życie nie mieści się w zakresie wskrzeszeń objętych Tabu Głowy.",
+      "kr_sha256": "91001e6c386437c6bb0303d464cfd6bb61f56e7b585c3e97b1ead855f5956bc3",
+      "en_sha256": "32bcdaad645dc71d9dcd19837205ad8cd1a91c9ec73580bd64d832238d21b841"
+    },
+    "dataList[id=52].content": {
+      "pl": "Nie pełne wskrzeszenie… lecz reanimacja mózgu z uwzględnieniem degradacji. Tak to zapewne klasyfikują.",
+      "kr_sha256": "c21af118088840d3e95e426c799c629e927e6f0edb20124c986e2b33d640ddae",
+      "en_sha256": "84c0a5e42bdc12ad6b767679ef9f58a9bbee3dd81e3fcbb2a0de9cf89dc6b217"
+    },
+    "dataList[id=53].content": {
+      "pl": "W odróżnieniu od cofania zegara przez Kierownika ubezpieczenie na życie ma fatalną słabość: jeśli mózg nie jest nienaruszony, ożywienie jest niemożliwe. Do tego przy przenoszeniu informacji z mózgu… dochodzi do sporych ubytków.",
+      "kr_sha256": "dfb887f700b6f105b12dc2d168eb10af2f233d3373425e5378d7e900ff1f538b",
+      "en_sha256": "3e4717f967871c299489ab188c7dcdb4e37359d57043df3b01e5e97c4cd2620a"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ubytków… W takim razie wygląd niektórych z nich może wcale nie być skutkiem ubocznym “leczenia”.",
+      "kr_sha256": "78dc62662eb4cb975adc2ea3514ee9cf929bad06d438184746038bdcc8dc109c",
+      "en_sha256": "d50ea79b8155b7bc9ffb1dd9173c552f5cbf471bbed94bb90f807db4dcb465e6"
+    },
+    "dataList[id=55].content": {
+      "pl": "Hm… Może i tak, ale słyszałem, że po jednym czy dwóch zabiegach odtworzenia nikt się tak nie zmienia.",
+      "kr_sha256": "d1ef2ee69b57abf21be6ce600cf88457e8d09394755876b6ff4b27078c6afdef",
+      "en_sha256": "f9dcc82c46703270eeb7282b5abb82cbc8f12d2decfb34436ab22ae8cc4c4b3a"
+    },
+    "dataList[id=56].content": {
+      "pl": "Mówili, że dla mieszkańców Zaułków odnowienie ubezpieczenia kosztuje krocie…",
+      "kr_sha256": "32bb3b7c3c04ee0a8734597ef4a40d1d48e299bce8fd4b5efc9c4c50e7abc906",
+      "en_sha256": "c5a13cb511c765e3b88b5b38270b65b35e875ea1e9010b2c4e16012ec5178542"
+    },
+    "dataList[id=57].content": {
+      "pl": "Gdyby wszyscy ubezpieczeni kończyli w takim opłakanym stanie, nikt by się pewnie nie ubezpieczał, prawda?",
+      "kr_sha256": "b4c16de965521311c8b8cc207997801bb61d2f5089276312aebd30e68b389437",
+      "en_sha256": "ecae5207e3abe649eb1c97a8dfcc503fea5709ca9a01aa0635eafeb9b9e90411"
+    },
+    "dataList[id=58].content": {
+      "pl": "…No tak, jaśniepaństwu pewnie… żal tych biedaków, co?",
+      "kr_sha256": "35c9a11866c8dbcc27ee63e12fe571d5a78014aef168d00aac4b54eb092ad47c",
+      "en_sha256": "8b2f5ecca518260c7adaaed3b49887cdeb505230fc7a80e941cd82dc1af188f5"
+    },
+    "dataList[id=59].content": {
+      "pl": "Niedługo sami skończycie podobnie, więc nie rozczulajcie się za bardzo.",
+      "kr_sha256": "dd50e3a6a679d870a530ad945096bb6e53253019c4cc1f5406bdbd90b1b4a9f4",
+      "en_sha256": "92a3ef0f75503827ccc5cb630e624d0d9427885072776cde9ea7dbd16e43e176"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nic dziwnego, że każdy z Grzeszników miał coś do powiedzenia.",
+      "kr_sha256": "e60359b7d2e14dfff3178309b84023b4be820ddabd1489408b1acaee195d00a3",
+      "en_sha256": "62ee0b4ce952cebebe5256fba7a4536e58fed41d4588d11367ad9b2afc5bd3f2"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Przedstaw się.",
+      "kr_sha256": "fbd1f61eccab85662f63b9f99b21cd7950a3006f49ea10dbb471df7ff57123d7",
+      "en_sha256": "f6bf1ae0792c45eb48b2874a75995c7f1bfe1488283194079f2f0dc2d81dd182"
+    },
+    "dataList[id=61].content": {
+      "pl": "Tam, skąd dobiegł głos, który wtrącił się jak nieproszony gość, stała banda, która - nie trzeba było długo się zastanawiać - miała wobec nas niecne zamiary i wpatrywała się w nas spode łba.",
+      "kr_sha256": "1d75e8f525bfa1c55f903da5b82b80e9193005a8a2587a5798d4494b2163d9df",
+      "en_sha256": "52eb38dd5e28a97eb906560d6c960a9dd3b0ed3b6957304646b190672a6bf6e3"
+    },
+    "dataList[id=62].content": {
+      "pl": "Po tej buźce widać, że to faktycznie panicz z jaśnie wielmożnego rodu Jia.",
+      "kr_sha256": "a5fdb916bd1871ec36486e1541dcc4f4d22e82844d4e9a3f4683ae5c15d13582",
+      "en_sha256": "92d1749735f57ccb21d85f4b82bd8ad1feb54aaf6d0488fa687f10b2e31d19ce"
+    },
+    "dataList[id=63].content": {
+      "pl": "Hong Lu, znasz ich?",
+      "kr_sha256": "d80cc48c615d29bf3cddab5817da98bf32648175562f9f4d677792181cd9f5b0",
+      "en_sha256": "d8639232e453dd1483cbfe6944476315e254fe68d01289661a5dd3474df76545"
+    },
+    "dataList[id=64].content": {
+      "pl": "Eee… Nie. Z mieszkańcami Zaułków jakoś nie miałem okazji się poznać… Wszystkich widzę pierwszy raz~",
+      "kr_sha256": "3103fcd85601b8be08ab7d13828a3bc26c20b8cfa028ef2c5c20401e59ff951d",
+      "en_sha256": "a552d893c54c2bb15b70a8f2d8f601c9c640b754f07b9d3d9de46f232d8904f9"
+    },
+    "dataList[id=65].content": {
+      "pl": "Pewnie, jak się i w domu, i poza nim żyje jak u Pana Boga za piecem, to takich jak my nie trzeba znać.",
+      "kr_sha256": "f08f1cb1ce588f44d32d3ccd53ba297f920884f18a62cdfe686a186871c1dd19",
+      "en_sha256": "213b16827c240f208c92e9742eb5e66637de30505ade9a1a34a47bce52f8f5ec"
+    },
+    "dataList[id=66].content": {
+      "pl": "Zresztą wszystko jedno. Zgodnie ze zleceniem wystarczy odebrać ci to, co masz złożyć na próbie na głowę rodu.",
+      "kr_sha256": "f98dc0b479c42d9408a047f7d6ff064262f85896c1b546c13fe12b6783b4d374",
+      "en_sha256": "bec932a69dbad8aeccfa31f2d507f41684ae5c5dd53e3f6e5ea7522c776b601d"
+    },
+    "dataList[id=67].content": {
+      "pl": "Próba na głowę rodu… Zaszło chyba jakieś nieporozumienie.",
+      "kr_sha256": "18ce466119033d39776e71b69b9eb6f44127793e4cdae17c48529a2be7b5438c",
+      "en_sha256": "6e7afe9f4cadb7f79291e2e0dd7dca297a430d94ff2fde8b4e1a0644d0b779b9"
+    },
+    "dataList[id=68].content": {
+      "pl": "Sporo ich, jak widzę… Ech, ale początek…",
+      "kr_sha256": "83d651426ad0038ed517eb2b012dbb9d0a256c3e7803fd1369a3f060de0217ed",
+      "en_sha256": "67011110c2adde47c4c7e4d491420b8aa17266d859f95348ec2ba72029b41353"
+    },
+    "dataList[id=69].content": {
+      "pl": "Nie.",
+      "kr_sha256": "f05525bb2385ed4397718fde4e64cfb5e0cd4a6ecaaf74e5f1f5f23fdf63599f",
+      "en_sha256": "6048349ade3861d05db97a8be6ef412081d5bf5b9f3720120e18a82f8b3298dc"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kiedy mieliśmy przejechać przez wjazd, okazało się, że zagradzają go byle jak poustawiane stalowe płyty; wszyscy przekoziołkowali po autobusie, kiedy unikaliśmy zderzenia…",
+      "kr_sha256": "30e21ecf7a6b3607580819fd38606a06956fa31f60ac7d90ebdfebcd35d10bc3",
+      "en_sha256": "2251aecf44e8aaf8cce85834ba195c8455ec78d232774e32c002320245090f2c"
+    },
+    "dataList[id=70].content": {
+      "pl": "Napadać całą zgrają i spuszczać łomot to wbrew zasadom naszego Biura.",
+      "kr_sha256": "a2cb0b97382eff45e6447a2fd188b314e3adf99e3d1745a24968cc99f1d10a75",
+      "en_sha256": "6e50db8a0a8a89449ce5d2bcfeb69f5772d05f0bd44866b0246eef6f8988c360"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ja, Shan San, trzeci syn Biura Trzech Toporów, wyzywam na pojedynek Jia Baoyu z rodu Jia.",
+      "kr_sha256": "9ed063842abc404de4b3df24e06c1684c7950df2385efd13cbd4f47f1ae9a21a",
+      "en_sha256": "3543e018df55033e05f80bb653bc86f812889faf2ffaebe6d5d35149ae3ffc16"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zasada: zwycięzca bierze od pokonanego, co zechce.",
+      "kr_sha256": "c968172d52ff9ba75d39eed802d0f804b68ed17fc2d2b5b81122e9f8f839ac58",
+      "en_sha256": "3d0601dc3866b6ed91e5c507e6832e4a11d7ff8a5dea2d4f6285622be52d3b41"
+    },
+    "dataList[id=73].content": {
+      "pl": "Pojedynek…?",
+      "kr_sha256": "526bdb6aaf4a8b31718fe10339c9bae64711a3ce50e4e0dae9ec1af056f86703",
+      "en_sha256": "3697253e8ad9f8099b8c644c4f50913323a436c90f391b03b033bbf4c4a29fb8"
+    },
+    "dataList[id=74].content": {
+      "pl": "P-p-p-pojedynek!",
+      "kr_sha256": "77a66cc87c4592c6239c13f4939b602338844bcfba383fae81fd478e210d6f50",
+      "en_sha256": "247c082bbcd82acbe472017c59d309936e8c2413577605f9b5b9108f38043843"
+    },
+    "dataList[id=75].content": {
+      "pl": "Mości panowie ze Wschodniego oddziału Stowarzyszenia Cinq, jak słyszałam, zamiast rzucać rękawicę, wyzywają na pojedynek, wykrzykując swą przynależność i imię! Biuro Trzech Toporów może i jest płotką wśród płotek, ale bądź co bądź to prawdziwe biuro Fikserów! Oto najprawdziwsze wyzwanie na pojedynek!",
+      "kr_sha256": "5262000e677c11b8a4d6e8f041cb9826c781824661a814b04a32a74e9455b5c1",
+      "en_sha256": "5d3de35b25753dc9e9f56f2f5024f97c7dcc19ca17b390452bffb45c3d1be5c3"
+    },
+    "dataList[id=76].content": {
+      "pl": "…Ech.",
+      "kr_sha256": "78088dd5e8db75048a2ed2234cb5504516ccbf6dc94b0a46e5d49b99e8bc6c64",
+      "en_sha256": "2e58915f1f196bca86efef17e296721ea74c45d2392f3a52514c38b4180ca9f7"
+    },
+    "dataList[id=77].content": {
+      "pl": "Czyli po prostu chce się bić jeden na jednego, tak?",
+      "kr_sha256": "bdc94602b8adc38d4ef431ed4bbf7f3f1f34f8375138289789b85015f4c9f589",
+      "en_sha256": "2bb3e2481cdb1c8c1285846f497dac3d016c8259323c1be915353d728f24e8db"
+    },
+    "dataList[id=78].content": {
+      "pl": "<Nie wygląda na takiego silnego… Faust, co o tym myślisz?>",
+      "kr_sha256": "2832f2e7b46ef3ff0274871f4dc85e528298625476a6dafec4689c13ff033323",
+      "en_sha256": "b2c0c3878c3dd30b82fd644fb70914738d5e509369579e6165866e4ae9b678c9"
+    },
+    "dataList[id=79].content": {
+      "pl": "Tak. Nie wygląda na kogoś na tyle wprawnego, by Hong Lu mógł z nim przegrać.",
+      "kr_sha256": "a2a9348c1f01c04fb12218436c0ac16ed8a6ee53fa34da4d1df656f95ed83452",
+      "en_sha256": "0c61c83ea39cf822d8fa48bc58ee3fbf29356f50fa7a1dad5dbb39bac973f502"
+    },
+    "dataList[id=7].content": {
+      "pl": "Całe szczęście, że był zjazd w głąb~ Inaczej trzeba by odwodzić Charon od cofania aż do początku, co?",
+      "kr_sha256": "d4e65569594b01e23bed656a6b5607a49ada06b6f3e989c474406529c034efb5",
+      "en_sha256": "964da7850fb52c9c9f6887cced98ae995fd99f9d758b96b1d279de6dd147375f"
+    },
+    "dataList[id=80].content": {
+      "pl": "Hm~ Chyba nie będzie problemu. Zaraz wracam, panie Dante.",
+      "kr_sha256": "4db0b6675a1fb134db398659c4f04a09482e44f7c96d800d8d6e1fea5c2d0f9c",
+      "en_sha256": "4da8392b1d33c16dd5e85a9353aa0564ddff7e9f9994c266f05677d3e98485b4"
+    },
+    "dataList[id=81].content": {
+      "pl": "<Eee, na pewno wszystko w porządku? Nie myślę, że jesteś słabszy, ale tak na wszelki wypadek…>",
+      "kr_sha256": "64b2c8006b70b025940c4df86becf2c8d6100fbf527b6d57f71e5457b74468ad",
+      "en_sha256": "185a2e49bb3051f66e1a1c3444be41967417ea0c7058c806532496f8b891dc17"
+    },
+    "dataList[id=82].content": {
+      "pl": "Spokojnie. W dzieciństwie stoczyłem jakieś dziesięć pojedynków.",
+      "kr_sha256": "84e7676ea90246a446afe3bdc6464a753c5164cb9181990e010482b5b505f1f3",
+      "en_sha256": "6a7de7c1c31322fa650df3339f3c4a921805a0e625c29193cd0a273474b65d57"
+    },
+    "dataList[id=83].content": {
+      "pl": "Ha! Jak na panicza z wielkiego rodu, coś tam niby liznąłeś, ale…",
+      "kr_sha256": "fa5c58386cea9104da469ff01e3b82a46cd00635f8d2b3cfaa197fe4e079bcd0",
+      "en_sha256": "4b0932b1500f0a4aebe7c62a9e302b6148ed4d9c4a68133dc02d937111e226a3"
+    },
+    "dataList[id=84].content": {
+      "pl": "Ach… Chyba zaszło nieporozumienie.",
+      "kr_sha256": "ba62647df55caf6fec841176c90841fa8c6329dad23be8372b938c4327a8220b",
+      "en_sha256": "0763f0864ddff2bb2341116c66a53f5b8a6413fa1918c532a905d02ab0fafd47"
+    },
+    "dataList[id=85].content": {
+      "pl": "Dziesięć dziennie, tak się składa. Ach, nie, nie. Babcia czasem mnie zwalniała, więc w praktyce było chyba trochę mniej?",
+      "kr_sha256": "cf091ffa6a5a21e1fbef4176d848ab6d8c19daf09756278c2fcc6dd4a9213f18",
+      "en_sha256": "bb9039653386492df40e8f9beb311984979874875868a4084f699081e51a37f7"
+    },
+    "dataList[id=86].content": {
+      "pl": "Co… takiego?",
+      "kr_sha256": "0c9077e8a8da34ee105683c6ceea3a973163ca3bd5aad69b2d8ab7c61b562435",
+      "en_sha256": "81b08338a6f3d4ab28634d6dc06201e32b51c321ec15a6f44c7c1bda3182ee73"
+    },
+    "dataList[id=87].content": {
+      "pl": "Ja, Hong Lu z Limbus Company… Hm. Nie.",
+      "kr_sha256": "15d122906733e8a397cd8833863385868869f4fc41a03ffa85943efaa10d7da9",
+      "en_sha256": "58a000d08c72d37789062747fc09c87f3dd990bd78e1b6b8221133614957ec59"
+    },
+    "dataList[id=88].content": {
+      "pl": "Ja, Baoyu z rodu Jia, przyjmuję wyzwanie.",
+      "kr_sha256": "e4977bb162796eca0ef95e58ea171b3b72db0d792982d955f24523461d18aeab",
+      "en_sha256": "dfaaae41f9c72964425d4511d2adc9d1cfcec088c71004d79e2794c459552f92"
+    },
+    "dataList[id=89].content": {
+      "pl": "Podczas gdy przeciwnik nie mógł otrząsnąć się po tym, co usłyszał, Hong Lu spokojnie wystąpił naprzód…",
+      "kr_sha256": "ba9df484c1833876a3c0518413c1a13e1712eb7eb67d18e83cd2b42bcfc834b6",
+      "en_sha256": "414e5a886ffd5c3383552ab8dfe45296bda58a0190c684a38f100e62260a42f4"
+    },
+    "dataList[id=8].content": {
+      "pl": "Za to… żeby dojść do Gniazda, będziemy musieli przejść przez te kręte uliczki.",
+      "kr_sha256": "db5f1ece4929bc69efb37162cdc8c419947589676bd76b8107425f0de5896e1b",
+      "en_sha256": "a18a488562ac83964191f408281a5c7acfa94426f5dfd7e70e6f9c6aabd49dd3"
+    },
+    "dataList[id=90].content": {
+      "pl": "Stał w luźnej postawie, daleki od myśli o ataku, a nawet o walce, i po chwili ze zdziwieniem przechylił głowę.",
+      "kr_sha256": "b551c16a72a6d822acb7ea7b3beddc3c6ff0aec0e65cd192bdc84c8b0fc30f35",
+      "en_sha256": "d4ef2ea3526e74dafd15293a4fac95ca5a0ad824b2b712ff99f8deadaaf9098a"
+    },
+    "dataList[id=91].content": {
+      "pl": "Eee… Nie zaczyna pan?",
+      "kr_sha256": "b32799200756a3105a80a0cfd48fd566b4145857a26eba5d8690cf654059cc85",
+      "en_sha256": "c3049c6de04e1ff7b1e7b8a2a4b353ef312e54dc4d15d60868fe9bf479d25f34"
+    },
+    "dataList[id=92].content": {
+      "pl": "Hm?",
+      "kr_sha256": "5fce558f8c08db80d186d657c26436d9d0ea643ee91cc424b96347517d07c262",
+      "en_sha256": "8ec2b243a5008767d03942bc1d59e19792c0b34a8770cfde67ed44734789eeee"
+    },
+    "dataList[id=93].content": {
+      "pl": "Aha… Proszę zaczynać pierwszy, tak się składa. Ja zawsze daję przeciwnikowi dwa ruchy przewagi.",
+      "kr_sha256": "9b98eae5a285b6732e6ac997eb0b0760c8f44b960f1627f1feddda9933ec1bcc",
+      "en_sha256": "43803785203e56f885b910370e4d89785e3795d321c7a2b1b6eb7961d859c884"
+    },
+    "dataList[id=94].content": {
+      "pl": "Przewagi…? Grrr…",
+      "kr_sha256": "329033551b7a0169f1b3c7dd51a8455d158aa8efb37c5d1cbe6bb11a9f8a4623",
+      "en_sha256": "f6a9d084a35bcc2ded0dd65d776b218db5335094bd6a7cee6dd43036b2bd451d"
+    },
+    "dataList[id=95].content": {
+      "pl": "Tch. Ta pycha przyspieszy twój koniec!",
+      "kr_sha256": "52b570735441c64ac5f063ca2de7c6f4f946aca8489b464f0e7d7e090316e8ba",
+      "en_sha256": "5767929cc01db2580463b2305046bb88ff59633aafe143c7d6ad16011b4f7fec"
+    },
+    "dataList[id=96].content": {
+      "pl": "Ów Shan San rzucił się z zawadiackim okrzykiem i minęła może… minuta.",
+      "kr_sha256": "0dd06225e2f8788c2db4128dd58015c42399663b370da9e8b67ad051fcf062e4",
+      "en_sha256": "bdb95160a2139937032a997975860f5be85b31e68b595fc5212e47aef56ae105"
+    },
+    "dataList[id=97].content": {
+      "pl": "To… niemożliwe…",
+      "kr_sha256": "dfa6d33f107e9e941bb25c73ee0cdf9d9ac85b2c17574e873391569d521da88e",
+      "en_sha256": "ae4282b77f30e69a91316fade7861d8c2eaaf2543c719b1c303242db54389539"
+    },
+    "dataList[id=98].content": {
+      "pl": "W odróżnieniu od Shan Sana, który nacierał z zapałem tak gorącym, że aż parzył, Hong Lu wyglądał lekko i swobodnie, jakby wybrał się na piknik.",
+      "kr_sha256": "d2aa2f91436443f06aced217aca74c6066ff52e615e1dcab26a55dfc90cfd7e9",
+      "en_sha256": "476fd9c1d4e41876c192512932bb4d7d7e5eea170200145897bc68ce4229ea31"
+    },
+    "dataList[id=99].content": {
+      "pl": "Tak jak nikt nie spaceruje w napięciu po ogrodzie…",
+      "kr_sha256": "14cf715bc20b2263ae59d4bdbd7d33314383c9a3826ff98ba8d8b1fb2c8ce36b",
+      "en_sha256": "f7ed9d9327b112fafc5b3ce0f217175e1b5b2e0ea294a0ff2a674d2daf697f0b"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Prawie nie dochodzi tu światło…>",
+      "kr_sha256": "f3bc0fe49a0ffbd424b985131928c7883ea24a840fbf08b57003fad974952bec",
+      "en_sha256": "27975c77648e36f1b6e974015693c37d71623ec2aa7d6dc6f154a4aee788738c"
+    }
+  }
+}

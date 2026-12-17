@@ -385,283 +385,283 @@ A także Ishmael, która pilnie wycierała szmatką rysy na swoim wielkim mieczu
 
 ## P10811 — Wicedowódca Klanu Kurokumo
 
-**Podwładny** (*Klan Kurokumo*): Captain, about the— uh...
+**Podwładny** (*Klan Kurokumo*): Pani wicedowódczyni, w sprawie, o którą pani pytała… eee…
 **Ishmael** (*Wicedowódca Klanu Kurokumo*): …
-**Podwładny:** My deepest apologies. I did not realize that you were cleaning the Kokuuntō...
-**Ishmael:** Don't worry about it. You must have something important to report.
-**Ishmael:** ... If you don't, then I suppose I might delay cleaning my blade until later.
-**Podwładny:** I-it's about the Library! The Library, ma'am!
-**Ishmael:** ... You just saved your life. I was just kidding, of course.
-**Podwładny:** Phew...
-I didn't have very high expectations anyway, but... There was nothing new about our former Captain this time either.
-When we first heard the news of her disappearance, we wondered if she'd pissed off the wrong Capo of the Thumb or something... We'd always get so worried about her whenever she had to interact with the Thumb, given her very distinct lack of filters.
-But, when we heard from the Thumb that she hadn't stopped by to pay our tributes, we realized that she'd been done in by that 'Library'.
-**Podwładny:** Captain, the entire City must know about the Library by now. And it's not like the Kurokumo Clan's short on people on the case.
-**Podwładny:** But we haven't been able to hear a peep about that 'Library'... what if it's just a rumor?
-**Ishmael:** Are you implying that the former Captain has abandoned our Syndicate?
-**Ishmael:** I suppose that could also be an explanation. She's not the kind of person to go quietly in some ditch... I can't think of any other reason she might disappear like this without a trace.
-**Podwładny:** We did hear that the site of the former L Corp. had suddenly turned into an empty lot, but...
-**Ishmael:** That is quite the ridiculous news as well... haah.
-**Podwładny:** Captain... I understand that it hasn't been too long since the sakazuki ceremony, but it's not exactly rare for someone to just disappear like that. Especially in our line of work.
-**Podwładny:** I am just as confused as you are as to how this happened, but... you must steel yourself. For our Syndicate.
-**Ishmael:** ... But I can't stop the search now. While I will take your words into account, I—
-**Podwładny:** But *you* are our Captain, now...!
-**Ishmael:** Hm, my blade is still slick with blood. I wonder if I can get some more use out of it before I'll have to clean it fully.
-**Podwładny:** ... Allow me to excuse myself.
-Haah.
-Well, I did think that this position would be mine were it to ever become vacant for whatever reason, but I didn't think it would happen this soon. Or this abruptly, for that matter.
-No instructions on what to do, what my responsibilities are, nothing. When I walked into this room after that hasty and chaotic succession ceremony, this blade alone, marked with four characters signifying 'The Thirty-Fourth', greeted me.
-**Ishmael:** I did sort of look forward to receiving this blade, wondering if I'd be bestowed with one once I rose through the ranks. But...
-**Ishmael:** ... now that I have it in my hands, it just feels like a burdensome sense of duty. Especially without knowing what I'm supposed to be doing here.
-I was curious to learn more about the dark and ruthless world of the Syndicates that low-ranking underlings could never dream of accessing, but... all I'm doing every day is just staring into documents like I'm some middle manager of an office.
-If only some disaster would happen so I can get some fresh air...
-**Ishmael:** Oh.
-The desk calendar came into focus as I sat there, staring blankly at it as my right arm restlessly lamented the lack of action.
-The gathering of Thumb subsidiaries was... in three days.
-**Ishmael:** Looks like I'll at least get to see some blood soon.
-I can't help but grin a little at this news. I suppose I'm not in a Syndicate for nothing—the thrill of battle, the feeling of swinging my blade in a fight is my only outlet for my frustrations.
-Three days later...
-**Heathcliff** (*Klan Kurokumo*): ... Captain.
-**Ishmael:** Didn't you get all giddy and reward yourself another layer of enhancement tattoos when I became a Captain? How come they've already reduced you to this bloodied pile of raggedy flesh, Heathcliff?
-**Heathcliff:** There was a shitload of 'em... Heh, I did quite alright considering the odds, didn't I?
-This same guy who's presently giving me the snark also gave me a ninety-degree bow when he first joined the Syndicate, going on and on about how he'll always worship me as his superior...
-**Ishmael:** Oh, are we past giving a shit about respect, now? This is hardly the time to be facetious.
-**Heathcliff:** Yeah, whatever you say... If I zipped up and acted all serious, you would've scolded me for tryin' too hard to look cool.
-**Ishmael:** True.
-**Heathcliff:** ... Just the same ol' lass, ain't ya.
-I heard him falling and planting his face to the floor, but I don't turn around. I don't look back.
-He might be a dumbass, but he's one tough bastard.
-So, as his Captain, in return for his services...
-**Ishmael:** What, did you think that you no-name rabbles could surpass Kurokumo Clan by making an alliance?
-... I suppose I'll have to make sure my underlings' efforts weren't for nothing. They did clear a path to their Syndicate boss against such overwhelming odds.
-**???** (*Szef syndykatu*): Listen. At the end of the day, we're all just dogs eating from the same bowl the Thumb tosses us. I never wanted things to come to this!
-**???:** But you brought this upon yourselves! You just couldn't resist hoarding all that territory, huh? You said so back at the gathering!
-Fuck off. You've been jumping at every opportunity to bury me.
-**???:** Yo. 'Captain' girl. We've already drawn our swords, haven't we? Let's not waste any more time.
-**???:** It's tradition in this line of business, after all. The 'Showdown'.
-**Ishmael:** Aren't Showdowns supposed to be one-versus-one duels between heads of Syndicates?
-**???:** Oh, ya bet it's gonna be one-versus-one alright. It's just gonna be three consecutive duels, that's what! Ha ha ha!
-**Ishmael:** ... Yeah, I had a feeling that's what you were going for. Oh well.
-**Ishmael:** Come on, I'll take all three of you at once. Let's get this shit over with.
-**???:** You little fuck...!
-**Ishmael:** Alright. Are we having a Showdown, or are you packing for a picnic? Let's go, let's start already so I can cut off your tongue first thing.
-Ah, yes...
-**Ishmael:** My name is Ishmael, thirty-fourth Captain of the Kurokumo Clan.
-**Ishmael:** And I accept your Showdown challenge.
-... *this* is what I was born for.
+**Podwładny:** Przepraszam, nie wiedziałem, że czyści pani Kokuuntō…
+**Ishmael:** Nieważne. Skoro pan wszedł, to pewnie coś pilnego.
+**Ishmael:** …Gdyby się okazało, że to nic takiego, krew to chyba zetrę dopiero po rozmowie.
+**Podwładny:** B-Biblioteka! Chodzi o Bibliotekę!
+**Ishmael:** …Uratował pan sobie życie. Żartowałam, oczywiście.
+**Podwładny:** Uff…
+Nie żebym się czegoś spodziewała, ale i tym razem… nie udało się znaleźć żadnych informacji o poprzedniej wicedowódczyni.
+Kiedy dopiero co zaginęła, myślałam, że trafiła na niewłaściwego capo Kciuka i rozstała się z życiem… Zawsze mówiła, co jej ślina na język przyniosła, więc ciągle drżałam, że jedno nieopatrzne słowo i będzie po niej.
+Dopiero kiedy usłyszałam, że nawet nie przyszła oddać daniny, zrozumiałam, że ją dopadło. To słynne miejsce, ta Biblioteka.
+**Podwładny:** Pani wicedowódczyni, wieść rozeszła się już po całym Mieście. A w Klanie Kurokumo nie jest nas przecież dwóch czy trzech.
+**Podwładny:** Skoro nigdzie nie słychać o Bibliotece ani be, ani me, może te plotki nie są prawdziwe…
+**Ishmael:** Czyli chce pan powiedzieć, że poprzednia wicedowódczyni porzuciła Syndykat?
+**Ishmael:** Nie jest typem, który odszedłby, nie zostawiwszy żadnej wieści… Jeśli się nie ukrywa, to przecież nie mogła tak rozwiać się jak dym.
+**Podwładny:** Mówi się co prawda, że miejsce, gdzie podobno stała siedziba L Corp., w jednej chwili zamieniło się w pusty plac…
+**Ishmael:** To też nie trzyma się kupy… Haa.
+**Podwładny:** Pani wicedowódczyni… Wiem, że niedawno wymieniła pani z nią czarki, ale w tym fachu takie zniknięcia wcale nie są rzadkością.
+**Podwładny:** Ja też tego nie pojmuję… ale musi pani zebrać się w sobie. Dla dobra Syndykatu.
+**Ishmael:** …Mimo to nie mogę od razu przerwać poszukiwań. Rozważę te słowa, więc…
+**Podwładny:** Teraz to pani jest wicedowódczynią…!
+**Ishmael:** Jeszcze nie starłam całej krwi z ostrza.
+**Podwładny:** …Pozwolę sobie się oddalić.
+Haa.
+No, myślałam, że jeśli to miejsce się zwolni, przejmę je ja, to jasne, ale nie myślałam, że stanie się to tak nagle.
+Bez żadnego przekazania obowiązków… Po chaotycznej ceremonii sukcesji weszłam do tego pokoju, a czekał tu na mnie tylko jeden Kokuuntō z wyrytym napisem ‘Trzydziesty Czwarty’.
+**Ishmael:** Liczyłam nawet trochę, że jak wejdę do kierownictwa, to może i ja dostanę taki miecz, ale…
+**Ishmael:** kiedy już go dostałam, a nie mam zielonego pojęcia, co robić, czuję tylko ciężar odpowiedzialności.
+Ciekawiły mnie jakieś mroczne, przerażające tajemnice półświatka, o których nie ma pojęcia ten, kto bije się w grupie albo stoi na samym dole, a tu co? Grzebię w świstkach papieru jak w pierwszym lepszym biurze. Duszno, że nie da się wytrzymać.
+Żeby choć coś grubszego wybuchło…
+**Ishmael:** Ach.
+Kiedy siedziałam, wpatrując się w biurko i myśląc, jak mnie swędzą ręce, w oczy wpadł mi kalendarz.
+Wielka narada organizacji podległych Kciukowi… za trzy dni.
+**Ishmael:** Będzie zadyma, nie ma co.
+Skoro mimowolnie wyrywa mi się pusty śmiech, to chyba koniec końców jestem człowiekiem Syndykatu… takim, któremu ulży dopiero, kiedy pomacha mieczem w bijatyce.
+Trzy dni później.
+**Heathcliff** (*Klan Kurokumo*): …Wicedowódczyni.
+**Ishmael:** Jak na kogoś, kto tak się ucieszył, że zajęłam stołek, aż dorobił sobie tatuaży wzmacniających, zrobił się z ciebie nędzny wór łachmanów, Heathcliff.
+**Heathcliff:** Za dużo ich było… Heh. Nieźle się spisałem, co?
+Kiedy ten człowiek wstępował do Syndykatu, przysięgał, że będzie mi okazywał należny szacunek, i kłaniał się tak nisko, że o mało nie złamał się w pół…
+**Ishmael:** No proszę, już mi wchodzisz na głowę, jak ci się podoba. A sytuacja nie wygląda mi na odpowiednią do żartów.
+**Heathcliff:** Weź nie rozśmieszaj… Jakbym tu teraz zgrywał powagę, to byś mi nagadała… że obciach.
+**Ishmael:** W sumie racja.
+**Heathcliff:** …Nic się nie zmieniasz.
+Za plecami słyszę głuchy łomot, ale się nie odwracam.
+Ten głąb jest twardy jak podeszwa i zawsze jakoś wraca do żywych.
+Więc jeśli jako wicedowódczyni mam choć zachować twarz…
+**Ishmael:** Myśleliście, że jak się zbierze kilka organizacji, z których żadna nie ma nawet porządnych rozmiarów, i wszczęcie bójkę, to przeskoczycie Klan Kurokumo?
+Za to, że we dwóch, trzech przebili się aż do przedstawiciela tamtego Syndykatu, trzeba się odwdzięczyć.
+**???** (*Przedstawiciel Syndykatu*): My też nie mieliśmy zamiaru bić się z ludźmi, którzy jedzą z tej samej miski Kciuka!
+**???:** Trzeba było nie żreć tyle terenu! Na naradzie sami mówiliście, że nie oddacie ani kawałka!
+Pieprzysz. Przy każdej okazji próbowaliście mnie zabić.
+**???:** Ej, świeżo upieczona pani wicedowódczyni. Skoro miecze już dobyte, nie gadajmy za długo.
+**???:** W tym fachu od zawsze taka jest tradycja. ‘Rozstrzygający pojedynek’.
+**Ishmael:** Rozstrzygający pojedynek to pojedynek jeden na jednego między łbami organizacji… czy nie?
+**???:** Jasne, że jeden na jednego! Bo będziemy wychodzić po kolei, jeden po drugim. Ha, ha, ha!
+**Ishmael:** …Powiedziałam to, bo czułam, że tak odpowiesz. Cóż, w sumie wszystko mi jedno.
+**Ishmael:** Wszyscy trzej naraz. Nie chce mi się bawić.
+**???:** Ty gnido…
+**Ishmael:** No, nie przeciągajmy. Chcę wam najpierw poobcinać ozory.
+Ach… no tak.
+**Ishmael:** Trzydziesta czwarta wicedowódczyni Klanu Kurokumo, Ishmael.
+**Ishmael:** Przyjmuję rozstrzygający pojedynek.
+Bijatyka to mój żywioł.
 
 ## P10812 — Kandydat na głowę rodu
 
-**Ishmael** (*Ród Jia*): Ugh... Makes you wonder why they even hold these banquets, doesn't it?
-**Yi Sang** (*Klan Ishmael*): Had they come, they would have done naught but bring displeasure to you; have you not said as such yourself?
-**Ishmael:** I... guess that's true.
-The child walked out of the banquet hall and let out a deep sigh, folding her fan.
-All she got for attending a Daguanyuan banquet for once...
-**Ishmael:** Haah... no one came to the banquet but my big brother with that silly smile, huh?
-... was a nearly empty party. The Family Hierarch and the family elders, whom she actually came to see, apparently all had some business to attend to and only left her letters and notes.
-And the people who were indifferent about her didn't even bother showing their faces...
-So, essentially, there was but a single family member who was there to welcome her.
-**Yi Sang:** This being an inauspicious place, it has already been anticipated that they would not hail your return with open arms...
-**Yi Sang:** ... yet, I sense that aught is certainly awry.
-**Ishmael:** Ow, my head's already starting to hurt just thinking about it...
-**Yi Sang:** However, with all credit to your efforts, we may as well have passed the first round already.
-**Yi Sang:** Protect what you have, collect what intelligence that may be gained, and we shall be able to garner what wisdom there is to be found about the competition. Let not haste taint your wisdom.
-The first round of the Family Hierarch Evaluation was to bring them a clue of immortality.
-Fortunately, after a long and grueling journey, the child was able to find for herself what she sought.
-**Ishmael:** Phew... Can't believe we actually managed to scoop up some of that *** of the deep place from the *** Whale's traces. We were really in luck, huh?
-**Ishmael:** Jeez, I'm still shaking from what a close call that was. First time in the Lakes, almost devoured by the Waves as soon as we sailed out...
-**Yi Sang:** It could not be helped. You are a sc*** of the Jia Family; you must have had no *** *** visit U Corp. even once.
-**Ishmael:** Yeah, I really *** up, sailing out blindly in my *** voyage to the Great Lake in search of the clue for immortality, but...
+**Ishmael** (*Ród Jia*): No naprawdę… W takim razie nie wiem, po co w ogóle wyprawiali tę ucztę.
+**Yi Sang** (*Klan Ishmael*): Czyż panienka sama nie mówiła, że to sami ludzie, na których przykro nawet spojrzeć?
+**Ishmael:** No… niby tak.
+Wyszedłszy z sali biesiadnej, Ishmael ciężko westchnęła i złożyła wachlarz.
+Ledwie wróciła do Daguanyuan, wyprawiono dla niej ucztę, więc znalazła czas i przyszła…
+**Ishmael:** Haa… a jedynym, kto siedział przy stole, był mój brat z tym jego głupkowatym uśmieszkiem.
+Głowa rodu i starszyzna, którym właściwie chciała się pokłonić… zostawili tylko listy, tłumacząc się pilnymi sprawami.
+A ci, z którymi i tak żyła na chłodno, nawet się nie pofatygowali…
+W gruncie rzeczy cieszył się z jej powrotu tylko jeden członek rodziny.
+**Yi Sang:** To miejsce z natury podstępne, więc spodziewałem się, że powrót panienki nie zostanie przyjęty z radością…
+**Yi Sang:** Lecz nawet pomijając to, sytuacja zdaje się niespokojna.
+**Ishmael:** Już mnie głowa boli…
+**Yi Sang:** Mimo to, dzięki wysiłkom panienki, pierwszą rundę mamy właściwie za sobą.
+**Yi Sang:** Strzegąc tego, co mamy, i zbierając wieści, wnet zrozumiemy, jak stoi partia; niechaj panienka się nie niecierpliwi.
+Pierwsza runda próby na głowę rodu: przynieść ślad nieśmiertelności.
+Na szczęście u kresu ciężkiej podróży Ishmael zdołała przywieźć to, czego szukała.
+**Ishmael:** Uff… Dobrze, że ze śladów, które zostawił *** wieloryb, udało się nabrać choć trochę *** z głębin.
+**Ishmael:** Kiedy pomyślę, że na pierwszej wyprawie omal wszyscy nie poszliśmy na żer falom… do dziś mnie trzęsie.
+**Yi Sang:** Nic na to nie można było poradzić. Panienka, *** urodzona w rodzie Jia, nigdy nie przybyła do U Corp***
+**Ishmael:** Wyprawa na Wielkie Jezioro *** w poszukiwaniu śladu nieśmiertelności była ***, ale…
 **Ishmael:** ***
-Oh.
-Too early for that observation, I suppose.
-But it's alright.
-Nothing to worry about.
-That's not what the observer of this possibility is... curious to learn, is it?
-The fact that the child has never been to the Great Lake...
-The fact that the child was born as a scion of the Jia family...
-They're all trivial issues... as long as there was an observer, a wishmaker.
-With the mere act of witnessing, and only witnessing...
-... the world reflected on the mirror will only grow clearer.
-Yes, as it does now.
-♬He who harbors an iridescent light in his eye... O, he who glimmers and showers the world with the gem's shine♬
-♬Yet hidden it remained for long, shadowed for years in his embrace♬
-♬The fell omen shall return, and tears of red shall flow like a great, winding river.♬
-**Ishmael:** What a creepy song to hear as soon as we walk out into the streets.
-**Ishmael:** I guess that's Hongyuan for you.
-**Yi Sang:** What an... egregious song this is.
-**Yi Sang:** The 'gem' of Hongyuan... cannot be referring to anyone else other than young lord Baoyu.
-**Ishmael:** Well... I get how these songs can spread.
-**Ishmael:** He... sure is a frightening foe, I can't deny that.
-The song called him a fell omen... and aptly so. He is feared by every Family Hierarch candidate in the competition.
-At first, what they felt was envy. Envy for the gem of Hongyuan who was praised and loved by the elders...
-... but that envy soon turned to fear when the gem began to ruthlessly wield the favor and love as his power to expand his network and dominate the competition.
-Every move he made was a threat against the other candidates.
-But... what the child fears is something else.
-**Ishmael:** The scariest thing about him is that... none of us have any idea what he's thinking behind that smiling face of his.
-**Yi Sang:** Yet, has he not always shown quite the pleasant degree of gentleness toward you, Miss? He thought it kind to visit your banquet, after all.
-**Yi Sang:** Were you not quite close with him in your youth?
-**Ishmael:** Yeah, we used to be pretty close. I followed him around because he'd always play with me wearing that silly smile of his, but...
-**Ishmael:** ... That smile just feels so... I don't know, it makes my skin crawl.
-**Yi Sang:** Mm.
-**Yi Sang:** ... I understand. For there is aught I could presume.
-**Ishmael:** Yeah... Though I might just be letting my emotions get the better of me.
-**Yi Sang:** However, I have faith that you are not one to suspect without cause.
-**Yi Sang:** Aught of his smile must have given you this perplexing sensation.
-The child shakes her head, trying to clear her mind after sharing her concerns to her right-hand man.
-Analyzing other candidates was all well and good, but she decided that it would be best for her to focus on what she has at this very moment.
-**Ishmael:** I'm just worried that even that concern might be kinda... premature, to be honest.
-**Ishmael:** We gotta focus on protecting what we have until the Evaluation day.
-**Yi Sang:** Then let us return to Nuanxiangwu (Fort of Warm Fragrance).
-**Ishmael:** Been a while since I got to sleep in my own room, huh.
-The same night, the latter edge of Hai hour(亥時).
-Contrary to what she said, the child cannot seem to fall asleep. Well... it's more like she wasn't thinking of going to sleep at all tonight.
-This was her first night back in Hongyuan. She knew that it was pretty much a guarantee that she'd be getting ambushed.
-If she doesn't survive the ambush, even if she were to be revived later... the clue she brought would be gone.
-And she wasn't wrong.
-**Yi Sang:** Miss.
-**Yi Sang:** Shi family's snake-man has released the serpents.
-**Ishmael:** Haah... no place like home, huh?
-**Ishmael:** I would've thought they were underestimating me had tonight been completely peaceful.
-**Yi Sang:** Yet... Strange.
-**Ishmael:** Y... S...? Yi Sang, this is seriously not the time for one of your weird puns—
-The child muttered at her right-hand man, who somehow found it appropriate to make a pun in this tense situation...
-... but he only looked back at her in confusion, as though it was no joke at all.
-**Yi Sang:** I wish also that the situation indeed called for jests, yet...
-**Yi Sang:** ... it seems that I have neglected aught. It is not the Shi family that holds these serpents' leash.
+Ojej.
+Chyba zajrzałam za wcześnie.
+Ale nic się nie stało.
+Nie ma się czym martwić.
+Przecież temu, kto chce zobaczyć tę możliwość, nie o to chodzi, prawda?
+Że Ishmael pierwszy raz płynie po Wielkim Jeziorze.
+Że Ishmael urodziła się w rodzie Jia.
+Skoro ktoś tego pragnął i to zaobserwował, to tylko drobiazgi.
+Wystarczy patrzeć i patrzeć…
+…a świat odbity w lustrze będzie coraz wyraźniejszy.
+O tak, właśnie tak.
+♬W oku światło tęczowe nosił, klejnotem był, co cały świat mieni blaskiem♬
+♬Lecz długie lata krył je w zanadrzu i cień je spowił♬
+♬Rychło przyjdzie zły los i krwawe łzy popłyną rzeką.♬
+**Ishmael:** Swoją drogą… ledwie wyszliśmy na ulicę, a tu takie złowróżbne piosenki.
+**Ishmael:** Powitanie w sam raz w stylu Hongyuan, co?
+**Yi Sang:** Ależ ta pieśń bezczelna.
+**Yi Sang:** Klejnot Hongyuan… któż inny, jeśli nie panicz Baoyu?
+**Ishmael:** No… nie dziwię się, że krążą takie piosenki.
+**Ishmael:** Szczerze mówiąc, to groźny przeciwnik.
+Tak jak mówiła Ishmael, bohater piosenki budzi grozę we wszystkich kandydatach na głowę rodu.
+Z początku zazdrościli klejnotowi Hongyuan, że zagarnął dla siebie całą uwagę i miłość starszyzny…
+…lecz gdy zaczął wymachiwać jak chciał znajomościami, które dzięki temu poszerzył, zazdrość powoli zmieniła się w strach i niepokój.
+Każdy krok klejnotu Hongyuan był dla innych kandydatów czymś groźnym i przerażającym.
+Ale… Ishmael najbardziej boi się czegoś innego.
+**Ishmael:** Najbardziej przeraża mnie w nim to, że kompletnie nie wiem, co on ma w głowie…
+**Yi Sang:** A jednak bywa dla panienki całkiem uprzejmy, czyż nie? Choćby teraz: przyszedł na ucztę i zajął miejsce.
+**Yi Sang:** Słyszałem ponadto, że w dzieciństwie byliście sobie bliscy.
+**Ishmael:** Jak byłam mała, chodziłam za nim jak cień, bo uśmiechał się od ucha do ucha i chętnie się ze mną bawił…
+**Ishmael:** Ale ten jego łagodny uśmiech jest dla mnie ostatnio, jak by to powiedzieć… nieprzyjemny.
+**Yi Sang:** Hm.
+**Yi Sang:** …Rozumiem. Coś mi nawet świta.
+**Ishmael:** Hmm… Choć może to tylko takie wrażenie.
+**Yi Sang:** Nie sądzę, by panienka podejrzewała kogoś bez powodu.
+**Yi Sang:** W tym uśmiechu musiało być coś obcego.
+Zwierzywszy się przybocznemu z drobnego niepokoju, Ishmael pokręciła głową, jakby strząsała natrętne myśli.
+Rozpracowywanie innych kandydatów to dobra rzecz, ale na razie postanowiła skupić się na tym, by obronić to, co przywiozła.
+**Ishmael:** Choć boję się, że nawet na podejrzenia jest jeszcze za wcześnie.
+**Ishmael:** Myślmy tylko o tym, żeby to, co przywieźliśmy… przetrwało do dnia próby.
+**Yi Sang:** W takim razie powinniśmy wrócić do Nuanxiangwu.
+**Ishmael:** Dawno nie spałam we własnym pokoju.
+Tej nocy, pod koniec godziny Świni.
+Mówić mówiła, ale oczywiście nie może zasnąć. A właściwie od początku pewnie nawet nie zamierzała spać.
+Bo tak sobie myśli… pierwsza noc po powrocie do Hongyuan, niemożliwe, żeby nie było napaści…
+…a jeśli jej nie odeprze, to nie przetrwa życie, a już tym bardziej przywieziony ślad.
+I rzeczywiście, nie myliła się ani trochę.
+**Yi Sang:** Panienko.
+**Yi Sang:** Łowca węży z rodu Shi wypuścił węże.
+**Ishmael:** Haa, dopiero teraz czuję, że wróciłam do domu.
+**Ishmael:** Gdyby nic się nie stało, uznałabym raczej, że mnie lekceważą.
+**Yi Sang:** Lecz… w tym właśnie sęk.
+**Ishmael:** Sęk? Choćby nie wiem co, to nie pora na żarty z własnego imienia…
+Ishmael ofuknęła z niedowierzaniem przybocznego, który rzuca dziwaczne żarty…
+…lecz on patrzył na nią z konsternacją, jakby to wcale nie był żart.
+**Yi Sang:** Wolałbym i ja, by był to tylko żart dla panienki…
+**Yi Sang:** Zdaje się, że wyciągnąłem pochopne wnioski. To nie ród Shi trzyma cugle węży.
 **Ishmael:** …!
-There was a sound of several pairs of powerful legs kicking the ground, followed by the terrified screams of her clansmen.
-The child's expression hardened with the realization that she was under even greater danger than she'd thought.
-**Ishmael:** The hares... the rats... No, there's more...?
-**Yi Sang:** Our clan is under attack. They must have allowed the Mao to strike them in the dark... as the rat swarm is coming to overwhelm us.
-**Ishmael:** And here I was, wondering where you'd all gone instead of coming to my banquet.
-**???** (*Ród Jia*): Hm? That is such a heartless thing to say, Ishmael.
-**???:** I was the only one who filled a seat at that barren banquet of yours at Dahuating, wasn't I?
-**Ishmael:** ... Big brother Baoyu?
-**Ishmael:** Huh. So much for trusting anyone in this stupid house.
-**Ishmael:** Looks like you've found a hidden knack for knifing people in the back while I was gone, huh?
-**Jia Baoyu** (*Ród Jia*): Hm~ are you sure 'knack' is the right word? Please, I've learned and studied hard for this.
-**Ishmael:** How did you even get ahold of the snakes' leashes— Ah. I guess all this questioning is kinda pointless, huh.
-**Jia Baoyu:** Hehe...
-He carries himself with the air of an enlightened person, but the child knows that it's all a charade.
-His laid-back attitude wasn't prudence; it was arrogance...
-... and every word that spoke of humanity and righteousness that came out of his mouth was hollow.
-**Ishmael:** I never should've let my guard down, damned be the good memories we shared...
-**Jia Baoyu:** Aw, you're still seeking to gain understanding even in a jam like this? I'm so proud of you.
-**Ishmael:** I'm a Jia. That's pretty much a given quality in us.
-**Jia Baoyu:** But... wouldn't you have to survive tonight first, if you wanted to put that understanding to good use?
-**Jia Baoyu:** And that seems kinda... untenable for you, doesn't it?
-**Yi Sang:** Young lord Baoyu, that is—
-**Ishmael:** Enough talk. Nothing'll come of this conversation anyway.
-**Ishmael:** I'll prove myself by surviving tonight.
-**Jia Baoyu:** So you're not giving up?
-**Jia Baoyu:** Okay, Ishmael. If that is what you want... go ahead.
-**Jia Baoyu:** But I hope... you've left your regrets behind.
-The child prepared for battle, calming herself as the shadowy beasts poured into her room.
-Most other candidates would've folded here out of fear...
-... but she wasn't going down that easy. She was going to put her all into surviving tonight, as she has always done.
-**Ishmael:** Yeah... I'm probably gonna regret this.
-**Ishmael:** But it's really not like me to back down. Not here.
-**Jia Baoyu:** ... Ha ha.
-The struggle against the current, surviving through these deadly, painful circumstances...
-... she was used to it all. Just as she was to the smile the man before her wore.
+Tupot odbijających się od ziemi nóg. Okrzyki ludzi z klanu.
+Ishmael niejasno pojęła, że siła, która na nią poluje, jest większa, niż sobie wyobrażała, i stężała na twarzy.
+**Ishmael:** Zające… szczury…? To nie koniec…
+**Yi Sang:** Ludzie z klanu, którzy odpoczywali, natknęli się na Mao? Mało tego, zdaje się, że nadciąga też stado szczurów.
+**Ishmael:** Na powitalną ucztę żadne nie raczyło przyjść, a tutaj zebrali się wszyscy…
+**???** (*Ród Jia*): Hm? Co za przykre słowa, Ishmael.
+**???:** Przecież tylko ja zająłem miejsce w tym zupełnie pustym Dahuating.
+**Ishmael:** …Brat Baoyu?
+**Ishmael:** Ha. Mówią, że nikomu nie można ufać.
+**Ishmael:** Widzę, że pod moją nieobecność wbijanie ludziom noża w plecy stało się twoim talentem?
+**Jia Baoyu** (*Ród Jia*): Hmm~ Sam talent chyba by tu nie wystarczył? Pomyśl raczej, że to owoc nauki i wysiłku.
+**Ishmael:** Skąd masz cugle węży… Ach. Nie ma sensu o to pytać.
+**Jia Baoyu:** Hi, hi…
+Z pozoru wygląda na oświeconego, ale Ishmael wie, że tak nie jest.
+Jego swoboda to na pewno nie rozwaga, tylko pycha,
+a każde jego słowo o człowieczeństwie i prawości jest puste.
+**Ishmael:** Powinnam była podejrzewać nawet kogoś, z kim mam dobre wspomnienia…
+**Jia Baoyu:** Nawet w takim kłopocie chcesz się czegoś nauczyć? Brawo.
+**Ishmael:** To podstawowa cnota każdego potomka rodu Jia.
+**Jia Baoyu:** Ale… żeby skorzystać z nauki, trzeba najpierw wyjść z tej opresji…
+**Jia Baoyu:** A to chyba dla ciebie… za trudne?
+**Yi Sang:** Paniczu Baoyu, to…
+**Ishmael:** Dość. Po co strzępić język.
+**Ishmael:** Przeżyję i udowodnię.
+**Jia Baoyu:** Widzę, że nie zamierzasz się poddać.
+**Jia Baoyu:** Dobrze, Ishmael. Skoro tak postanowiłaś… niech tak będzie.
+**Jia Baoyu:** Ale… mam nadzieję, że nie będziesz żałować.
+Patrząc na czarne bestie, które zalewały Nuanxiangwu, Ishmael spokojnie chwyciła wachlarz.
+Inny kandydat pewnie by się przeraził i w końcu poddał…
+…ale Ishmael, jak zawsze, chce dać z siebie wszystko.
+**Ishmael:** Chyba… będę jednak żałować.
+**Ishmael:** Ale wycofać się teraz… to naprawdę nie w moim stylu.
+**Jia Baoyu:** …Ha, ha.
+Bo parcie naprzód i cały ten absurdalny trud
+były dla Ishmael równie znajome jak uśmiech mężczyzny, który stał przed nią.
 
 ## P10813 — Szef Biura Jeonga
 
-The presence of observers in a gambling den does not guarantee that games played there will be completely fair and just. It’s not even a moral obligation.
-Sometimes, the rule itself may state that one may freely cheat as long as they manage to avoid the eyes of us observers–or that even if we were to recognize certain sleights-of-hand, as long as no one else on the table calls it out, we’re not necessarily obligated to intervene.
-The rules we were called today to observe were…
-**Hałaśliwy hazardzista** (*Mieszkaniec J Corp.*): Hah! 8 Kkeut! That's 8 points for me!
-**Zrzędliwy hazardzista** (*Mieszkaniec J Corp.*): Oh, dammit! That beats mine by 2 points!
-… "One-Hundred Flowers' Swirl."
-We were called to observe games of Hwatu—an all-out war of flowers like its namesake, if you will—a battlefield wherein the blossoming chaos of sundry petals hides the poison-kissed weeds from plain sight.
-So, while we overlook those who know their place and keep their underhanded tactics low-key…
-*snap*
-**Hałaśliwy hazardzista:** The hell?!
-… if a poisonous flower blooms too large and elaborate, drawing the ire of other flowers… we cut it off by its roots.
-**Zrzędliwy hazardzista:** …?! O-observer? I-is there anything we can help you with…?
-**Ishmael** (*Szef Biura Jeonga*): “Behave yourselves. Overplay your tricks, and we'll catch you.”
-**Ishmael:** Remember? I'm sure I shared that rule with everyone before today's games began.
-**Zrzędliwy hazardzista:** D-dammit, I knew it! I knew that piece of shit’s been cheating all night long!
-**Zrzędliwy hazardzista:** Hot damn! Gold tier sure is on another level! Silver-tier games didn't have these keen-eyed observers to catch them cheaters!
-… These casinos run on a… membership system.
-The said membership system is multi-tiered from Silver to Diamond; of course, higher tiers provide additional benefits to the guests of J Corp.’s gambling dens, but what matters more is…
-… that climbing the ladder grants access to seats in higher-tier games.
-With higher-tier memberships come higher stakes, higher rollers, and higher levels of security against the ever-present cheaters and tricksters in gambling dens.
-So, the gamblers always dream of advancing their placement in the membership tier system.
-Silver-tier games rarely ever hire us observers. We don't come cheap, of course, but the Silver-tier games' smaller scale doesn't really warrant the scrutiny anyway.
-Gold is where people like us start showing up. We are hired to observe these professional-level games, and catch participants with particularly sticky hands... like this one.
-**Hałaśliwy hazardzista:** Come on, man. I know I've been on a roll tonight, but cheating? Really? You're breaking my heart here.
-**Hałaśliwy hazardzista:** You'd better have ironclad evidence to hit the brakes.
-**Ishmael:** And you must be new here. Do you really think your Silver-tier attitude'll fly here? You think you're still at some dingy den where you can get off scot-free from scrutiny by being the loudest person in the room?
-**Ishmael:** Listen. I can't just sit here and watch you use wishpower to blatantly flip one game after another in your favor, okay?
-**Zrzędliwy hazardzista:** Really, wishpower? You little—
-**Hałaśliwy hazardzista:** Seriously, man? Are you talking about this tattoo on my arm? This ain't anything special, it's just a tattoo of a centipede! What, too icky for you?
-**Ishmael:** Hm. That's a funny-looking "centipede" you've got there. Poor thing's only got 10 legs. Seems hardly enough to crawl about, given its size.
-**Zrzędliwy hazardzista:** I knew it! It had more legs earlier!
-**Hałaśliwy hazardzista:** W-what are you suggest—
-Oh boy. Look at him go, spilling water all over his arm.
-**Hałaśliwy hazardzista:** Alrighty! Take a good look at this. If it were a wishpower tattoo sticker, scrubbing it like so... would've erased it, yeah? But—
-**Ishmael:** I suppose that excuse has worked for you before in Silver-tier games.
-**Ishmael:** But anyone who's been in the game for long enough knows about procedures that actually tattoo wishpowers to your skin.
-**Hałaśliwy hazardzista:** I-I...!
-**Zrzędliwy hazardzista:** Heh, serves you right. That's what you get for disrespectin' the observer's presence—
-**Ishmael:** What are you babbling on about, cheater?
-**Zrzędliwy hazardzista:** Uh...?
-Let's see... where did I sense the strongest ripples...?
-It's thanks to him that I managed to snag that wishpower-user, too.
-Ah, bingo.
-**Ishmael:** You've placed a chip inside that Hwatu card, didn't you? That way, you can tell what card it is even with its face down.
-**Zrzędliwy hazardzista:** I'm sorry, I don't—
-**Ishmael:** Listen up, people.
-**Ishmael:** We're in J Corp. The origin of both wishpower and the Singularity capable of "locking anything safely."
-**Ishmael:** I know it's gotten a bit cheaper to lock little things like cards nowadays, but...
-*crack*
-**Ishmael:** ... storing chips inside cards... this is such an obvious cheat, man. I see this exact trick at least twice a week.
-**Zrzędliwy hazardzista:** N-no way... But... but they said these locks are literally impossible to open...?
-**Ishmael:** You've got some nerve thinking that a professional observer like myself wouldn't carry an F Corp. All-purpose Unlocker Fairy with me...
-**Ishmael:** Anyways, as per the rules stipulated, both of you are to give up your hands. Arms out, please—
-**Hałaśliwy hazardzista:** ... O...
-**Hałaśliwy & zrzędliwy hazardzista** (*Mieszkaniec J Corp.*): ... Oh, fuck it!!!
-*sigh* Are these people ever going to accept the consequences of their actions?
-Just admit they got caught cheating, lose their hands, big deal. Why make a mess and end up writhing around with their entrails splayed across the floor?
-**Ishmael:** Nice try...
-**Zrzędliwy hazardzista:** Ngh, that bullet cost me a damn fortune...
-**Ishmael:** ... but I hope you weren't counting on beating us observers.
-Slice the runner from his right shoulder down to his left hip...
-... as for the pipe gun-toting fool, chop off his arms, then cut him horizontally by his abdomen.
-Oh, neat. That's Bright (光) shaped.
-Ironic. This is what they've been chasing all night, huh? I guess they found it.
-**Ishmael:** We apologize for the disturbance, everyone. The trouble has been taken care of, so please return to your games.
-And... they're legging it.
-Oh, well. I suppose I shouldn't expect Gold-tier gamblers to have the guts to return to their games after that.
-Yeah... I'd really like to observe a Diamond-tier game one day.
-**???:** That was quite impressive.
-**Ishmael:** ...?
-What...? How long has this guy been sitting here?
-**Ishmael:** Excuse me, were you playing a game as well?
-**???:** Why, yes. Everyone seemed to be using the J Corp. Singularity and its variations with such abandon that... I thought this was simply the kind of game they were playing.
-**???:** "One-Hundred Flowers' Swirl" rule, was it? I'd decided to cool off and hide, given how it seemed to be getting a little too hot for my tastes.
-**Ishmael:** You hid...?
-**???:** Well, I only stopped by to see how Gold-tier games are played nowadays... I see very little has changed.
-**???:** So, you're the Representative of Jeong's Office, yes?
+Nawet jeśli przy stole siedzi nadzorca, który pilnuje przestrzegania zasad, nie znaczy to, że hazard musi być do końca uczciwy.
+Zasada może brzmieć: wszystko wolno, byle nie przyłapały tego oczy nas, nadzorców. Albo: można przymknąć oko, dopóki nikt przy stole nie zgłosi sprzeciwu.
+Dzisiejsza zasada, reguła nadzoru, brzmiała…
+**Hałaśliwy hazardzista** (*Mieszkaniec J Corp.*): No, osiem oczek!
+**Zrzędliwy hazardzista** (*Mieszkaniec J Corp.*): Co, znowu wygrywasz o dwa oczka?!
+…Sto Kwiatów w Zamęcie.
+To w końcu stół hwatu, bitwa toczona wśród wszelkiego kwiecia, a gdy kwiaty rozsypią się i rozpleniają w nieładzie, domieszka trującego ziela nie rzuca się w oczy.
+Te, które są dyskretnie ukryte, zostawiamy w spokoju…
+Trzask!
+**Hałaśliwy hazardzista:** Co jest?!
+…ale jeśli któreś wybujało krzykliwie i kłuje w oczy inne kwiaty, trzeba ściąć je w zarodku. Taka zasada.
+**Zrzędliwy hazardzista:** …?! Pani nadzorczyni, co panią sprowadza…
+**Ishmael** (*Szef Biura Jeonga*): “Kto przesadzi, tego złapiemy, więc niech każdy sam uważa.”
+**Ishmael:** Mówiłam przecież o tej regule nadzoru przed dzisiejszą grą.
+**Zrzędliwy hazardzista:** N-no to… jednak miałem rację?! Ten gnój od początku był podejrzany!
+**Zrzędliwy hazardzista:** Ha~ Jak się awansuje z członkostwa Silver do Gold, to taka pani nadzorczyni od razu wszystko wyłapie!
+…W kasynach istnieje coś takiego jak członkostwo.
+Dzieli się na poziomy od Silver po Diamond. Jasne, im wyższy poziom, tym więcej udogodnień dla klientów domów gry J Corp., ale tak naprawdę ważniejsze jest…
+prawo do zasiadania przy stołach wyższej rangi.
+Wysokie stawki, gracze, którzy stawiają je bez mrugnięcia okiem, i ochrona przed oszustwem, które zawsze chodzi krok w krok za hazardem.
+Dlatego hazardziści zawsze marzą o wyższym członkostwie.
+Przy członkostwie Silver prawie nikt nie wynajmuje nadzorców. Prywatne zatrudnienie jest drogie, a domy gry są przeważnie małe.
+Ale od Gold wzwyż specjalistyczne domy gry biorą pod opiekę tacy jak nasze Biuro Jeonga i przydzielają nadzorców, więc tego rodzaju kombinatorzy często wpadają.
+**Hałaśliwy hazardzista:** Hej, że niby trochę dziś wygrałem… to od razu oszustwo? Bardzo mnie to boli.
+**Hałaśliwy hazardzista:** Zatrzymała pani grę, bo ma pani porządne dowody, prawda?
+**Ishmael:** Pewnie dlatego, że pan dopiero co przeszedł z Silver. Ten stary nawyk, że jak się bezczelnie wypierać, to się nie wyda.
+**Ishmael:** Co rozdanie używa pan Mocy Życzeń, żeby odwrócić całą grę, a ja mam na to spokojnie patrzeć?
+**Zrzędliwy hazardzista:** Co, Moc Życzeń?! Ty gnoju…
+**Hałaśliwy hazardzista:** Ależ skąd! To mój tatuaż! Hoduję sobie na przedramieniu stonogę, a pani od razu z uprzedzeniami…
+**Ishmael:** Jak na stonogę, to ma dość mało nóg. Na dziesięciu nogach ciężko się chodzi przy takich rozmiarach.
+**Zrzędliwy hazardzista:** Hę? Przedtem miała ich gęsto!
+**Hałaśliwy hazardzista:** C-co to ma…
+Ojej, teraz jeszcze leje sobie wodę na rękę i się tłumaczy.
+**Hałaśliwy hazardzista:** Proszę! Patrzcie. Jakby to była naklejka z tatuażem, to tak, o tak! Jak się mocno potrze, to by zeszła, nie? A tu…
+**Ishmael:** Przy stołach Silver widać oglądało się tylko naklejki, to tam takie coś przechodziło.
+**Ishmael:** Ale każdy, kto długo siedzi w tym fachu, wie, że są zabiegi, którymi tatuaż z Mocą Życzeń wykonuje się prosto na ciele.
+**Hałaśliwy hazardzista:** T-ty…
+**Zrzędliwy hazardzista:** He, dobrze ci tak. Dlatego przy stole, przy którym siedzi pani nadzorczyni, zawsze uczciwie…
+**Ishmael:** A pan czego się tak cieszy? Pana też przyłapałam.
+**Zrzędliwy hazardzista:** Eee…?
+No to gdzie te fale były najsilniejsze…
+Przecież to dzięki temu człowiekowi złapałam i tamtego od Mocy Życzeń.
+O, to.
+**Ishmael:** Wsadził pan chip do karty hwatu? Żeby wiedzieć, co to za karta, nawet kiedy leży koszulką do góry.
+**Zrzędliwy hazardzista:** Nie mam pojęcia, o czym pani…
+**Ishmael:** Proszę państwa, posłuchajcie.
+**Ishmael:** Jesteśmy w J Corp. Tu narodziła się Moc Życzeń i tu jest kolebka Osobliwości J Corp., ‘techniki bezpiecznego zamykania i przechowywania czegokolwiek’.
+**Ishmael:** To, że zamykanie takich drobiazgów ostatnio trochę potaniało…
+Trzask.
+**Ishmael:** nie znaczy, że rozcięcie karty i wsadzenie czegoś takiego do środka się nie wyda. No? To sztuczka, którą widzę co najmniej dwa razy w tygodniu.
+**Zrzędliwy hazardzista:** N-niemożliwe… Mówili, że to się nigdy nie otworzy…
+**Ishmael:** Że też pan pomyślał, że ktoś, kto się bawi w nadzorcę, nie nosi przy sobie choćby małej uniwersalnej Wróżki-Otwieraczki F Corp.…
+**Ishmael:** No to proszę, obaj panowie, zgodnie z regułą, ładnie razem nadgarstki…
+**Hałaśliwy hazardzista:** …O.
+**Hałaśliwy i zrzędliwy hazardzista** (*Mieszkaniec J Corp.*): Przewracaj stół!!!
+Haa. Kiedy wreszcie przestanę oglądać ten repertuar?
+Wystarczyłoby grzecznie przyznać się do sztuczki i dać sobie uciąć nadgarstki, i po sprawie, a oni zawsze muszą zrobić awanturę, aż w końcu trzeba im wypruć flaki.
+**Ishmael:** Jak już tak, to…
+**Zrzędliwy hazardzista:** Kh, ten nabój tyle mnie kosztował…
+**Ishmael:** naprawdę myśleliście, że wygracie z nami, nadzorcami?
+Uciekającego tnę od prawej łopatki po lewe biodro…
+a temu, który chciał się bronić tanią rurową spluwą: obie ręce i brzuch, poziomo.
+O, wyszło zupełnie jak znak na jasnej karcie.
+Tyle kombinowali, żeby ją zdobyć, a w końcu mają ją wyrytą na ciele i giną. Mam to nazwać szczęściem…?
+**Ishmael:** Przepraszamy za zamieszanie. Ten stół jest już uprzątnięty, więc prosimy państwa o kontynuowanie gry.
+…Wszyscy uciekają.
+No cóż, przy odwadze stołów Gold trudno się spodziewać czegoś innego.
+Jednak… chciałabym kiedyś nadzorować grę przy stole Diamond…
+**???:** No, no, zręczna z ciebie panienka.
+**Ishmael:** …?
+Co jest, ten człowiek… od kiedy on tu siedzi?
+**Ishmael:** Pan też grał?
+**???:** A jakże. Wszyscy szastali sztuczkami, które wyrastają z tego samego korzenia co Osobliwość J Corp.… więc pomyślałem, że przy tym stole takie rzeczy są dozwolone.
+**???:** A że zasada brzmi Sto Kwiatów w Zamęcie… uznałem, że robi się trochę za ostro, i na chwilę się ukryłem.
+**Ishmael:** Ukrył się pan…?
+**???:** Ano, wpadłem zobaczyć, jak się teraz gra przy członkostwie Gold… i widzę, że wszystko jak za moich czasów.
+**???:** To ty jesteś szefową Biura Jeonga?
 **Ishmael:** …
-**???:** You still have more techniques to learn to recognize, but... you've got good intuition.
-**???:** But what really stood out to me is how you managed to clean up the mess afterward.
-**???:** Very intriguing.
-**Ishmael:** Uh, hold on. What are you—
-A sudden thought flashed through my head, just as I was about to stop the silvered gentleman from leaving.
-I should've been able to notice him despite the chaos, but I never picked up on his presence even when he stood right in front of me. There's no other explanation. It's gotta be...
-**Ishmael:** The "Veil"...?
-**Ishmael:** Isn't that perception-locking tech exorbitantly expensive...?
-If he was sauntering about with that tech like it's some overcoat, then...
-**Ishmael:** He's gotta be in the Diamond tier... Or even Blue Diamond...
-This is at once an opportunity and a warning.
-Opportunity, in that I've unknowingly managed to give a positive impression to a high-tier player, possibly expanding our clientele...
-... and a warning, in that if I couldn't pick up on those "more techniques to learn to recognize," I'd never survive as an observer in the high-rollers' games.
-**Ishmael:** ... Well, well. Now that's something not even money can buy.
-There's no other way to put it. Looks like the biggest winner in today's games...
-... is me.
+**???:** Nie znasz jeszcze wszystkiego, czego się używa przy stole… ale nosa masz chyba dobrego.
+**???:** A przede wszystkim całkiem zgrabnie sprzątasz po zepsutej grze.
+**???:** Ciekawe.
+**Ishmael:** Eee, chwileczkę. Co pan…
+Chciałam zatrzymać siwowłosego starszego pana, który odwrócił się do mnie plecami i wychodził, gdy przez głowę przemknęła mi pewna myśl.
+Skoro w tym rozgardiaszu nie wiedziałam, że tam jest, nawet gdy stał tuż przede mną…
+**Ishmael:** ‘Zasłona’…?
+**Ishmael:** Podobno to technika, która zamyka nawet postrzeganie, i kosztuje krocie…
+A skoro używa jej jak gdyby nigdy nic…
+**Ishmael:** Diamond… a nawet Blue Diamond…
+To szansa, ale i ostrzeżenie.
+Szansa, bo zrobiłam dobre wrażenie na graczu z wysokim członkostwem i mogą się pojawić zlecenia…
+i ostrzeżenie: jeśli nie nauczę się przejrzeć takich technik, nie przetrwam jako nadzorczyni przy wyższych stołach.
+**Ishmael:** …Kupiłam coś, czego nie kupi się za żadne pieniądze.
+Wygląda na to, że największą wygraną w tym domu gry zgarnęła dziś…
+chyba ja.
 
 ## P10814 — Dom Pająków: Uczeń ze Środkowego Palca
 

@@ -1,14 +1,454 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "P-przecież Daguanyuan ogłosiło, że wojna o schedę rodu się skończyła, nieprawdaż?",
+      "kr_sha256": "f4d7416340f3f9422b369f10f883d8d8cc9ab4c59469a5e3ea2c0bdd4d9a220d",
+      "en_sha256": "82a965a02998209c4308b9b63c2c57ce8158e66b504ff478f091fe526a99f986"
+    },
+    "dataList[id=10].content": {
+      "pl": "Kupcy, którzy mieli właśnie otwierać sklepy, szybko z powrotem zasunęli rygle, a dzieci, które chciały wyjść na dwór, rodzice wciągnęli za rękę z powrotem przez szparę w drzwiach.",
+      "kr_sha256": "532d8d6a5e620af06691562bd7153c4d3fa6e156241623aff70499298e294c31",
+      "en_sha256": "2986b4cf35b9e9707b7a6dca4a36ac0e2edc31009818511045f15036b6f5e03b"
+    },
+    "dataList[id=11].content": {
+      "pl": "Heishou mogą budzić strach, ale sam strach to za mało na taką reakcję.",
+      "kr_sha256": "4328895208b2a103f875e89a19ca500e13d7c6d5987112353e9a0598c3b1e092",
+      "en_sha256": "7f2aedf12d51ae5f6ca7df4ba8faae9deb91288f8cdd006ba30b6dcf92a10641"
+    },
+    "dataList[id=12].content": {
+      "pl": "Zwłaszcza że koguty bojowe nie są ani najsilniejszymi, ani najstraszniejszymi bestiami wśród Heishou.",
+      "kr_sha256": "ab25b442c25d831886752598eda1464b1ba0fcd4ec9d9c4985514dafa6531fd4",
+      "en_sha256": "770435f0307bf13b942beb17b7f3d822e570b9c0209ad7ac162584cc336a7dcd"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ale… w całym Hongyuan nie znalazłby się nikt, komu ich reakcja wydałaby się dziwna.",
+      "kr_sha256": "036a0f414dd1dbf3fd4d3ff7f051995f5b8be31f22119cb8f0a0a795072054af",
+      "en_sha256": "a68f39f0c9903db8dca9b5bee5f6c9c68a44098e005926d19dbf1baf8c54526a"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Bo jeśli koguty bojowe idą ulicą, znaczy to, że gdzieś w Hongyuan wybuchła otwarta wojna.",
+      "kr_sha256": "e8674cfd0a81ea99e0565a4fd6c2ff549600387ed115fc5bd0f6a200664e6f1c",
+      "en_sha256": "261d233d4da55469243f76ac44c48b319d254bb97a793eb1e3931e939c25c76e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Zanim dotrzemy do pokoju Shi Xiaolinga z rodu Shi, zapadnie noc i zaczną gasić światła…",
+      "kr_sha256": "55098e4d491a5c9ec7e5fc359d7cd92b16754526f4f697de3e648686fa8dc45a",
+      "en_sha256": "3a4dc51fedcc7e5f134f2d0611696558fc43edd282375e54f0eacbaf9ef0eec0"
+    },
+    "dataList[id=16].content": {
+      "pl": "Czemu nasz pan wysłał właśnie nas? Przecież to pora, kiedy szaleją tylko węże i zające.",
+      "kr_sha256": "77880ae32dd614a7b8bf40c9e3cab74ff185a2df086adbc096d3458ecbe204a0",
+      "en_sha256": "524f828350a9daeb0f007eabccd7a522ba0f6bb36c7fe1fd892f2c4554416fba"
+    },
+    "dataList[id=17].content": {
+      "pl": "Bo nie trzeba się kryć. Czy to nie dobrze? Już się chyba znudziło bić skrzydłami i ostrzyć pazury tylko między sobą.",
+      "kr_sha256": "5862b8caf0f2a73e6e1233803dacc3f027f4973cacfa23d6cf34210cc6129eed",
+      "en_sha256": "c3689d277e65b2fa03aa4caf6221ec07db8b7111631a1df16797510b034e6631"
+    },
+    "dataList[id=18].content": {
+      "pl": "To… prawda, ale jednak.",
+      "kr_sha256": "9c9df784fa47581601ff9109cfb6f628bbc69d095222583fadf74919e73dfa5a",
+      "en_sha256": "f4228ee504e698400d8633c756ea42dc00e41d346379ba14448cabe491ff35c2"
+    },
+    "dataList[id=19].content": {
+      "pl": "W czasach pokoju koguty bojowe nie mają wiele do roboty.",
+      "kr_sha256": "6b1f6a6575281153eba00683518866b7bbd72365aedb05b7320d47d989936ff0",
+      "en_sha256": "d3e9f4c56e6045b7c5c7bb5da6bcc0d6dea1305a3b4c1eaf05ad86062a3b79d0"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Też słyszałem na własne uszy.",
+      "kr_sha256": "b4a876926d1211bd74746370ccd539b90057b69fba65438f51b40d96f4861d77",
+      "en_sha256": "45c4c668e94b573b32b62f736cd6a7201bd48a02ab0f56c484d03f3caf733b26"
+    },
+    "dataList[id=20].content": {
+      "pl": "W najlepszym razie wzywa się je do ochrony. Prawie nigdy nikt nie urządzał im walki, jakiej pragnęły.",
+      "kr_sha256": "cf6e5b83059b8b85fcf8282e118f6000d3366b7afc790d5666bc0ef9c8adb5c0",
+      "en_sha256": "8f59f58893a7881efb66187ac6608700d3f4731538115d7d6e31088b1cffb139"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ale… ten pan był inny.",
+      "kr_sha256": "3b056bc8851606e015e9835c1044a7bf6bf9992394cb13208831f8fab81a6641",
+      "en_sha256": "0da03abbdbc721c87c137083107bb379d83601bec2f0657d97846b089d00101c"
+    },
+    "dataList[id=22].content": {
+      "pl": "Xiaoling z rodu Shi to członek zarządu H Corp. Inni członkowie zarządu nie będą siedzieć z założonymi rękami…",
+      "kr_sha256": "83e35d993c9c363b207c753cdbd3bcd65643b05ba283ea916e2b676db5f6e9d5",
+      "en_sha256": "55c2cf7f835c9051f730fc4b2f4d4117e87ba6d5fc4a2f2212863219a64e381f"
+    },
+    "dataList[id=23].content": {
+      "pl": "Pewnie ma coś przygotowanego.",
+      "kr_sha256": "425f39068f45c03e0f76b686838ce5668613478a85db2132851d06b9946410df",
+      "en_sha256": "c83333c74ece6a6670078ca24559fd895a5332aa11f77667b34e17a2839daed0"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nawet karta rzucona na stracenie nie ma na co narzekać, jeśli rzuca się ją na pole bitwy… Ale ktoś taki jak nasz obecny pan wykorzysta nas chyba lepiej.",
+      "kr_sha256": "58385c21da122be24cc20406559aec290c952b82b159d44ef6bb11ae5fb8e2bd",
+      "en_sha256": "f03004af4aac8dd8cb9a219f5077477b64e15906c1474167b3789572be337bf1"
+    },
+    "dataList[id=25].content": {
+      "pl": "W sumie… patrząc choćby na to, jak trzyma cugle innych Heishou, nasz nowy pan to nie byle kto.",
+      "kr_sha256": "9b53c804a6a819ea9688738723219ba3db90b5dfcc46a7c542d71d766de6d4ee",
+      "en_sha256": "fbdbe5636c68e2c3f4cd8ab8811062fb34baa3f30f9d1f3dad9efc7e6427356b"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ale skoro już… wolałbym, żeby zarząd nie siedział cicho.",
+      "kr_sha256": "82a78a5c99dab38e9cf43d040d44ce5cd840c027173cd426edf09142ec641cad",
+      "en_sha256": "a90fbec656be622fa271ac351c6054627500e2cf011c964f8c19b60db1a8fe01"
+    },
+    "dataList[id=27].content": {
+      "pl": "Wtedy oni też przyślą swoich żołnierzy, prawda? Walka za walką, bez przerwy… to by było… takie szczęście.",
+      "kr_sha256": "2fc41838c496a7d2942376569e468d4d6b62fabd841a1175f39353fe9a7948bd",
+      "en_sha256": "c01584b22595ff03f77a403818e3bc1fdab4e169618377301eaeaf4b6a88fdac"
+    },
+    "dataList[id=28].content": {
+      "pl": "Jak przystało na siedzibę członka zarządu, pokój, do którego dotarli, był tak rozległy, że aż zapierało dech…",
+      "kr_sha256": "4ce770a4518ce2fa6ef7fb0150c52cd13c1046fbadc32a5b3c5d3388215cb4ff",
+      "en_sha256": "5772e2129e4f4eff0f6e3a28b798849d632469e3c3c1747df732c9a17efa177f"
+    },
+    "dataList[id=29].content": {
+      "pl": "…a bogactwa zgromadzono tu tyle, że choćby zadrzeć głowę do końca, trudno było dojrzeć sufit.",
+      "kr_sha256": "13149b0db32e65d9b86c10679b0f606ded0c258cd3b6712ede050052ff4fde3d",
+      "en_sha256": "d96118480771694dfdb03d13c9ae11fbf8f3621cebcd1c7ffa8ba465229215c0"
+    },
+    "dataList[id=2].content": {
+      "pl": "To czemu… czemu ci tutaj od białego dnia paradują główną ulicą…",
+      "kr_sha256": "72b9eba0318f0bad44cd09eb3ce605745aa4508b0fe1dfd31b567952a924bfd9",
+      "en_sha256": "6de0d49c0be5ad207d6cc21db3fac132c755880bf34a911882248f1e7703b51c"
+    },
+    "dataList[id=30].content": {
+      "pl": "Patrząc na ten widok, który mógłby onieśmielić… Sinclair z radosnym podnieceniem zacisnął dłoń na mieczu i ruszył do środka.",
+      "kr_sha256": "97352c7ccf3c4f36d8f86e3f5bf777a3e67abb2169a011f49edd12aa2be968a1",
+      "en_sha256": "362f100337b40f5a67bcaf61150c1099281c38c76a9b6c5681e89a33805369b2"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nasz pan życzy sobie wybicia wszystkich, więc idźmy od dołu, piętro po piętrze.",
+      "kr_sha256": "8aabb73369dac98b5371c010c18b12f31a47ba43758f613ad448edb97e0a8791",
+      "en_sha256": "2e3ed0efd7e2abb6a412e8c1dcc658bf0c61a1c8e405d62623e3c59e927bf15c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ku czekającej go długiej, radosnej walce.",
+      "kr_sha256": "6c64023719520f9e38f42e3540991111c96e577b5f3f3eaa079b6ddcfd8adb83",
+      "en_sha256": "ecba460ba225714aa12edce8ab4ca1f2bb2b7223925328a6022eae21b489649e"
+    },
+    "dataList[id=34].content": {
+      "pl": "T-to chyba wystarczy, prawda?",
+      "kr_sha256": "ff3b00ecc6792f876d219582ffaaa910fe799cc34d4684a1a98fdb8486a7fc65",
+      "en_sha256": "acfb0b21114efe54d01c07ba65984909f891954e1bb9b368a5a757b5a183f437"
+    },
+    "dataList[id=35].content": {
+      "pl": "Choćby to były węże czy zające, trudno im będzie się dobrać do pokoju tak naszpikowanego pułapkami.",
+      "kr_sha256": "bc9521de9a682acbe8c04fd8bbdc9cfe198e0e91a5bf259fffabbd9860e17241",
+      "en_sha256": "7891deaae3540e7262482cf11ec9f2848e6caee0d058dec23c5ddf773d90eafd"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wystarczy wytrzymać, aż zacznie się głosowanie nad wotum nieufności, a potem uciec przygotowanym przejściem…",
+      "kr_sha256": "cfacca94c5c82a49aaa8da93ee1b833472874d3704ed2d22ab7904dbcc03b80e",
+      "en_sha256": "169d10ef8ef49795f3871d2cf21fe8538d7b0465bf6cf7c624a466780731e4e5"
+    },
+    "dataList[id=37].content": {
+      "pl": "N-nieszczęście! Koguty bojowe! Koguty… idą tu na górę!",
+      "kr_sha256": "21192c9aa536f584ef81372e5d44fba749227042d051773ed959037e0c975a08",
+      "en_sha256": "81292ceba03b4f0e65371ec70773af2009ff8cd36468535f0b3151f70e153374"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Co?",
+      "kr_sha256": "a69190400ff25db9babd62e85a52280f400ca790b9348dd22c067efbb855b249",
+      "en_sha256": "b4073d09df116b624c57fc9e76d807f375ce558a67cb68603a66104bf2510dc9"
+    },
+    "dataList[id=3].content": {
+      "pl": "Godzina, gdy cienie w zaułkach są najkrótsze. Marsz kogutów bojowych z nastroszonymi czerwonymi grzebieniami.",
+      "kr_sha256": "56d718174d125bca723910b4f372a0dd83637383807842e386060f6c5e872d55",
+      "en_sha256": "e05d0c5728f85e12275e0ba7c88e94e94493c2e15166f3e3f7124a22dafdc038"
+    },
+    "dataList[id=40].content": {
+      "pl": "A, wszyscy zebrali się tutaj.",
+      "kr_sha256": "f52517561aea8b5de77dd3f8c0f9b77c2c18be2545cbb627838aa4289256c63e",
+      "en_sha256": "02d7cacfb73eb0a7bed4de74fc2d6b1bf5c3c706c72aa0dac358139d2438a886"
+    },
+    "dataList[id=41].content": {
+      "pl": "Przygotowane pułapki zadziałały jak należy.",
+      "kr_sha256": "54dc8b017b0f975bcebd9cb68141ade508534615e060fc6bfb98e79a8aee3466",
+      "en_sha256": "80ce28b4e1c819293a2df0fc5cde504d6cfcf7a0879819de026adbf5f9c03111"
+    },
+    "dataList[id=42].content": {
+      "pl": "Kogutom bojowym poszarpało ciała, połamało pióra, byli poranieni od stóp do głów.",
+      "kr_sha256": "39e1c4136499679c13152cfd1a9359f1dd3be01ae6e118a8a132e7f61412420d",
+      "en_sha256": "66ebdcbe873a2c83807d726733cc68abf6cdba435b1ccef8b72a3e20eb3214b7"
+    },
+    "dataList[id=43].content": {
+      "pl": "A mimo to… w oczach Sinclaira i kogutów płonęła jeszcze czerwieńsza, jeszcze dziksza żądza.",
+      "kr_sha256": "ff83e3d0d53f7187f213ba9b46ab837eba098cb2b36a2f45f4b3984009a7cd06",
+      "en_sha256": "28ff40b9474e748371f016aab83ab6f748098d7127fafb975bf072ec01735935"
+    },
+    "dataList[id=44].content": {
+      "pl": "Jakby te rany i ta walka jeszcze bardziej ich rozochociły; z każdego ruchu biło gęste podniecenie.",
+      "kr_sha256": "60886c218cbc8040a8f05ee81ffa6fcac36de67353804bee33358ba79901ddbc",
+      "en_sha256": "c199cec5cc2fb4d86ee3086f4b1994414cee486c47dfe1a22144045fb4da583a"
+    },
     "dataList[id=45].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=46].content": {
+      "pl": "Do tych kogutów… żadne słowa nie trafią! Proszę natychmiast uciekać!",
+      "kr_sha256": "973c6753b817c205822815301cd2d2f5f2d5276997ff965974a710c1c98651d0",
+      "en_sha256": "61dc97886bddda600cf20eb1cca295974f247c185f5dad0bd49302d8c9264a4f"
+    },
+    "dataList[id=47].content": {
+      "pl": "Prywatni żołnierze rzucili się do ataku wszyscy naraz, ale nie mogli się równać z rozjuszonymi kogutami.",
+      "kr_sha256": "cddf9055cff467dbae7829f6994f5830ad48cfb0451c0e13c7a779d77c58df3e",
+      "en_sha256": "50355c7ecd44972a16e5a5797be5a550404e1222a7fb2bc28bc74ff532e9ed89"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ci, nawet z ostrzem topora wbitym w ramię, wymachiwali rękami jeszcze zacieklej…",
+      "kr_sha256": "4a8b1a5069784fa1df8d1abdfe9493570c6eb41fae7d7414b7fa8cd34c737a81",
+      "en_sha256": "f5bda8009ea9441422028e07dbafcd7c42102f1d77faec73aa0ad6937454accf"
+    },
+    "dataList[id=49].content": {
+      "pl": "a ze złamanymi nogami czołgali się na łokciach, byle dopaść wroga.",
+      "kr_sha256": "cdeb4c37047da246b4108b982c7cc93bf90d77988172bc418cd0a59481238f2a",
+      "en_sha256": "201644ebc5a71de580191811a0dd607d4a89ab3a4385e1f81ab48709d35df9f9"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie było ani tętentu kopyt, ani bicia w bębny, ale kto mieszkał w Hongyuan, ten na widok ich śmiałego kroku wzdłuż głównej ulicy musiał zawczasu zadrżeć ze strachu.",
+      "kr_sha256": "c6e654582ad5eb3287267a48d8b59f7441e96107bd9949196dbe449526462e0d",
+      "en_sha256": "a3bf8c7f804ebcb19b966cb82cbe3e9712eb6cc8439d1876da82baa1c67835c5"
+    },
+    "dataList[id=50].content": {
+      "pl": "Natarcie kogutów, które siały spustoszenie na wszystkie strony i nie znały umiaru… zatrzymało się dopiero, gdy padła większość żołnierzy.",
+      "kr_sha256": "bf88242016f0bccdd1063825a0143f493516884422dfef4462f36e6945c56e1d",
+      "en_sha256": "72adbd75d266c8f849cce008b664aa7213de9aef53f4981b612335d8ca291cfe"
+    },
+    "dataList[id=51].content": {
+      "pl": "A więc to są te koguty bojowe, o których krążą plotki.",
+      "kr_sha256": "23a516f25ffe07be051d47c2d5dbb7696c604bb1b9a8b1ad7d63e36a0cf6f814",
+      "en_sha256": "338ad23973aeb5d8c01bf6d9dcd5540467838de56d6de32c1c6a51a90c97d857"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ogromny sprzęt z Warsztatu, wykonany chyba za grube pieniądze, przetoczył się przez pokój…",
+      "kr_sha256": "88611639cb262c5280a69c24afd0c70fce63a597e54caef86f49cda88c873cd5",
+      "en_sha256": "f5c4d5fda017a11154b07b8c23b6cb912cb9add580df7397a8c0bcd312aff8c2"
+    },
+    "dataList[id=53].content": {
+      "pl": "…i w mgnieniu oka dwa nacierające koguty zamieniły się w miazgę.",
+      "kr_sha256": "e4b2407758f96704989f17251135fbfb00f7d02f1f533bd815c0fd458ffed9e4",
+      "en_sha256": "b4f92d9fcb0ceeb7490f66392abdff611c685fdb1158c785134dab10938983e9"
+    },
+    "dataList[id=54].content": {
+      "pl": "Czy w tym widoku dostrzegli jakąś nadzieję?",
+      "kr_sha256": "1cd0c6472cbf8c33592c0ddaab0fe9dc8d9bc8ef09b6ab3503ede4a3f8410127",
+      "en_sha256": "f9b676f0287a1f81ce3d573b56c908096d28b4a42dd227b9324470513a036109"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ocaleni szybko schowali się za plecami gościa domu.",
+      "kr_sha256": "6c532f55ff61e3d991fbb179f1c19c041fbc16986c1b2358530aa48f724b4df9",
+      "en_sha256": "3936dd9e29677c30c55a4080f4fc9c8990cbf423c6f5edd9ef44ac214094765f"
+    },
+    "dataList[id=56].content": {
+      "pl": "Czy wojna o schedę rodu się nie skończyła?",
+      "kr_sha256": "124eda32abc3de7ecbfd164f3a38cb8ae3c653b25f3e334e174197a954c809ba",
+      "en_sha256": "df71a003f479b3e34c39bff1fc94eeb28bcc3973803b8645431ccd260345de9e"
+    },
+    "dataList[id=57].content": {
+      "pl": "J-jeśli nas obronisz, nagrodzimy cię sowicie, więc błagam…",
+      "kr_sha256": "99ec2f7c9fa29d5cb174610ac021c85ec49855ee1e7e0250029d64ce6b45dc28",
+      "en_sha256": "956a597f1954dc8d56580dcc8f3ca85c33d1a2081b9f35b6dac0d11195b62f17"
+    },
+    "dataList[id=58].content": {
+      "pl": "Ha… Ale sobie policzę za ochronę w trybie pilnym.",
+      "kr_sha256": "2dc481607032fd6b4f689fe22c5421a0ccb5defeb62d3011f644b38dead57d75",
+      "en_sha256": "009bd19d70dcda2e2fd6165b81e4eaecd6fdb7ca9b783d81c47ab039fc90c1ca"
+    },
     "dataList[id=59].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tamtędy… się idzie do Daguanyuan…",
+      "kr_sha256": "f442ccbaa2be97d31754dd656cb75f514d792e3fc4af2a846a5c871b7749b074",
+      "en_sha256": "f51650317188ac85807f4e045991a05232533389cc12e9577138a42939695c53"
+    },
+    "dataList[id=60].content": {
+      "pl": "No! Dalej… e, hę?!",
+      "kr_sha256": "13eecb6e7d5c2b66828ccc05b099576d3afe2febb14c3f0c123d94d879f72bca",
+      "en_sha256": "f1aa1e0963c57df842ccf7e29c29be9c636999f053d14c9c33297b3ce8162802"
+    },
+    "dataList[id=61].content": {
+      "pl": "Gość pewnie wystąpił naprzód… ale zaraz mina mu stężała.",
+      "kr_sha256": "466462959a56d2607530f99a8b67c2ee76eb93b72f66f24d4833a00b529fce14",
+      "en_sha256": "baed1aad954e4925362362743fc0129bb6b1af0c02ac1ca60fb55836d60abefb"
+    },
+    "dataList[id=62].content": {
+      "pl": "Zrozumiał, że spośród całej masy kogutów żaden nie zamierza z nim walczyć.",
+      "kr_sha256": "d7dbec23a160ed9362b4550f2d8abc5cbf9e7e9eba050f14424eed82b3b212b1",
+      "en_sha256": "eae6ad4d2eeb97b09bc97f67c9ef3f98f001db9d25d93a0272959c40fbc210ba"
+    },
+    "dataList[id=63].content": {
+      "pl": "Nawet gdy w pośpiechu machnął bronią i zmiażdżył nogę przechodzącemu obok kogutowi, ten nawet na niego nie spojrzał.",
+      "kr_sha256": "c9cad78eff6e8c822100f41baf493aef9d0c82dbef6765345b072691517170f1",
+      "en_sha256": "daa6094826781c437e7add103087b844b95948e9247ff9557fa3b681701bfb7e"
+    },
+    "dataList[id=64].content": {
+      "pl": "Koguty nie atakowały gościa… lecz zawzięcie siekły mieczami wyłącznie ludzi rodu i ich żołnierzy.",
+      "kr_sha256": "501e44bc150451a1aacb358dbed179ad5119fc13e4fad70e5e96849472139ec8",
+      "en_sha256": "91d98b2e43cbaddda2e898e3a491107ac158c9d04974daabd8fc53b85c5b3c20"
+    },
+    "dataList[id=65].content": {
+      "pl": "Wy, s-skurczybyki! Tutaj patrzcie!",
+      "kr_sha256": "ec457e03627e4cfa74648d5a89172e948a182e82af4eacb2cf915d3034a33544",
+      "en_sha256": "ec8053ad0fd91a4b64b725ac9e6e8d0a2d076074d2d320bb3752dcdeb5fc3f0c"
+    },
+    "dataList[id=66].content": {
+      "pl": "Koguty bojowe nie szukają walki z silnymi.",
+      "kr_sha256": "2a0e668b56647afbe241f9f49575458a5019b98dd8b274cfbf44bb7ba71b9d5e",
+      "en_sha256": "67b72e90b8d0508a1e29dfbb6d435b945098fcfc82b316e991025ea628770eb4"
+    },
+    "dataList[id=67].content": {
+      "pl": "Szukamy po prostu więcej walk.",
+      "kr_sha256": "0ab6fe9a68b8e2813601093201d30bdf8a65d0a71c442b2372d1911eecb56d3c",
+      "en_sha256": "8b90af15967cae27d16c6b1d35d4c1768f6666f17fbcc85437bdeb3968442a6b"
+    },
+    "dataList[id=68].content": {
+      "pl": "Gość jakimś cudem obronił jedną czy dwie ważne osoby z rodu, ale nie zdołał powstrzymać rzezi, która tymczasem się rozpętała.",
+      "kr_sha256": "02e7ef6e53a8f54bdf3cb3ffcc9de3be74a49836baa5c76de145312d396e9ae4",
+      "en_sha256": "ba94d916a15e3ecc40bff49bdea6df47b6578262b39ec834bcfcd871aa83cd67"
+    },
+    "dataList[id=69].content": {
+      "pl": "Raz, dwa… nie było nawet kiedy liczyć, a dziesiątki żyć zgasły w jednej chwili; płomienie buchające z mieczy kogutów obróciły w perzynę nawet kryjówki.",
+      "kr_sha256": "f761a588d1e0d837aaa13c5b53d86e2bbc6043c9b91e1a6f885ca8a915ea5826",
+      "en_sha256": "0fee28df0ce9a3e4c84064d8cf0c0b63c6b638d521f4fc749b343833977b73b1"
+    },
+    "dataList[id=6].content": {
+      "pl": "C-czyżby wybuchł bunt?",
+      "kr_sha256": "507c0f50113922259b37240cc6350bbee830fc951e9c7b976e9b0fb428468817",
+      "en_sha256": "ca4002577bdde3d2dee467243885fd6b2fee183f5e362586700323abfb0f0b32"
+    },
+    "dataList[id=70].content": {
+      "pl": "Koguty bojowe nie szukają walki z silnymi.",
+      "kr_sha256": "dc4ddc681c86e24e289fed154e16cdf5fa9dd6b7d4095362982f983ce8517687",
+      "en_sha256": "593c0a88d4d56e42f2dbec48089e748c1a8dd1560fda564f8c3479523bf505b7"
+    },
+    "dataList[id=71].content": {
+      "pl": "Szukają więcej walk. Dla nich koguty gotowe są na chwilę odwrócić wzrok od silnego przeciwnika i pognać na inne pole bitwy.",
+      "kr_sha256": "2087cdfb0e32993999b1e421428b4e7e77fb02de0c8050fc8d40b8792b04b0ba",
+      "en_sha256": "5c14d52cfe3300fd004738acccb66681624bfadaf9e379794d7a2a9f5a51bcae"
+    },
+    "dataList[id=72].content": {
+      "pl": "Aż w pewnej chwili Sinclair, który przyglądał się gościowi nieodgadnionym wzrokiem, zaczął powoli zmniejszać dystans.",
+      "kr_sha256": "c5d56965bc3cc9c1c3c2db054d11b726829e0430327c343a993f86ec2e87d7ba",
+      "en_sha256": "f71747b85dd9fc869d72e54ca836c402360043084a4c9197223c848899299172"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ty…",
+      "kr_sha256": "21de7a50ff3ecdc378bf92b1205747e0cdea35ff7a64139bc3010ad9bde35e13",
+      "en_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037"
+    },
+    "dataList[id=74].content": {
+      "pl": "Przyspieszony oddech, zwisające ze zmęczenia ręce, drżące, dygoczące nogi.",
+      "kr_sha256": "b362a8e680442e246ec589744b60e0c1c173bad058e85df2b8abaed05b31a3cf",
+      "en_sha256": "e7c47863274029ef0a5278571e75ec9eda7b5090f02f3669112a1997801318d2"
+    },
+    "dataList[id=75].content": {
+      "pl": "Spojrzenie inne niż na początku… Sinclair wyraźnie widział w gościu zdobycz.",
+      "kr_sha256": "22fa9fdd0bca2823ed8a8120be6721e5abec09a0a867ba46e727274646d090e1",
+      "en_sha256": "5991616b1acbe7e6b67d30fa6edbd6684a1e495cc186c71a5cd7cd035cfe7576"
+    },
+    "dataList[id=76].content": {
+      "pl": "Gdyby pan był naprawdę silny, gdyby był pan wrogiem, którego my, koguty, w żaden sposób nie zdołalibyśmy pokonać… przyszedłby tu tygrys.",
+      "kr_sha256": "4d046cb509eaa707d75d130b0cd9fdea3d71b238e621f966426895c8cd176c24",
+      "en_sha256": "882f44a06f57d1207def48dffffcca05de8eb9faa0bb85f12c9fea5789525de3"
+    },
+    "dataList[id=77].content": {
+      "pl": "Nasz nowy pan… nigdy nie myli się co do tego, do czego nadają się Heishou.",
+      "kr_sha256": "efed8d524584c1e9b774ef847495c2d70f0b333638cb039cb66a3969478f9ea9",
+      "en_sha256": "f943dd5fbc7dffdeb9301a7348cec5d954e09bf706c043b10f36f9c015287066"
+    },
+    "dataList[id=78].content": {
+      "pl": "…Ostrze Krwawego Płomienia, zapłon.",
+      "kr_sha256": "aa5aa9a4da4fbc5c3691b6c07c915febda18d4ca602fda67ef78f58e0162930f",
+      "en_sha256": "517e67a9b03fe17d37a2bd5d18610a2427f4ddd2d07187442853ee7f7a1afae1"
+    },
+    "dataList[id=79].content": {
+      "pl": "Gość odparł cios Sinclaira, ale zrozumiał, że nie poradzi już sobie nawet z jednym kogutem.",
+      "kr_sha256": "61fcc9a5b09a7f8a58727a7021baaa6f4c6227432b10ef8ccd9a412c45c53e14",
+      "en_sha256": "45d7a5ec4efd38457ac0dbaf2e71b4863007631578864913e8dce0ac6b7a9cfd"
+    },
+    "dataList[id=7].content": {
+      "pl": "Niemożliwe… Choć Ishmael z rodu Jia miała słabe siły… sami przecież widzieliście.",
+      "kr_sha256": "0ac418b0f66c46d62db259df2cfe563ffa412cea2155ec120f43eeef4cf19965",
+      "en_sha256": "4ebaf0b3a4ff889ac27420a74f9a992feae1592235cff109e17557e7e8cdd9ac"
+    },
+    "dataList[id=80].content": {
+      "pl": "Próbował porzucić ludzi i uciec, ale kogut, którego przecież zmiażdżył na miazgę, błysnął oczami i chwycił go za kostkę.",
+      "kr_sha256": "320000599aac391c5a3c48342de976f1baf415bb63af9251042d7a6ab4a05fb7",
+      "en_sha256": "8d8dbc31ad93cb88beb19c3cbaa113e07c4a226629b4a467e4352cc21b6b36a1"
+    },
+    "dataList[id=81].content": {
+      "pl": "Puszczaj! Cholera, puszczaj!",
+      "kr_sha256": "cb627d1c727a4c3dfa225315b720fc52638ab9c2be97da2780d22ac8f0583a56",
+      "en_sha256": "39bb88a0008881cdc497509f0a73eb2f505a6436068e6920b7a9df8d012dc32d"
+    },
+    "dataList[id=82].content": {
+      "pl": "Reszta… nie wymagała już udziału Sinclaira.",
+      "kr_sha256": "175e2172d4500ffa14d68b9435c85fe5676ec2aec6755a67991ba766dd42f02e",
+      "en_sha256": "0aacebaa75054a358b7d6281c87f72d5093ad384b3068619f5c79d275429e84f"
+    },
+    "dataList[id=83].content": {
+      "pl": "Spragnione walki koguty, nie bacząc na własne ciała, bez końca siekły wrogów.",
+      "kr_sha256": "42f23e3a0c690dbf36db4c405adc1b0825971c52cbaa2d421a31d3887b2b827a",
+      "en_sha256": "8b3de283dad2476794c2f3e73c9d07e22f0ced383b5b71641ea7ea91d4572fe7"
+    },
+    "dataList[id=84].content": {
+      "pl": "Czekaj, poddaję… poddaję się! Niech mi wasz pan każe połknąć Robaka albo podpisać kontrakt, jak sobie życzy!",
+      "kr_sha256": "b1a4e86df3c59c102c271f2161527a7f472728049cd695384c05ad129cd45da6",
+      "en_sha256": "1ee4cb5cc2dd1ed388cf17b06440f96037fea8fc3cd7b0cbc79245d1766fa469"
+    },
+    "dataList[id=85].content": {
+      "pl": "Nie… nie mogę na to pozwolić. Skoro ogień Ostrza Krwawego Płomienia raz się zajął, nie mogę dać mu teraz zgasnąć.",
+      "kr_sha256": "c36bb794f4ccf216c2feaad9035b41d1c4113c2516e415bb7c0efa17cce30d80",
+      "en_sha256": "7456cb90cef72d46a9a656628794d6fea5fff79408385db054fdd62803d242b6"
+    },
+    "dataList[id=86].content": {
+      "pl": "Wie pan? Im więcej ten miecz tnie, tym więcej spływa krwi, a krew trze o olej i krzesze ogień.",
+      "kr_sha256": "c941b389f1f54b12309404a7e5b731dcc60d08b5f3961e1b559ae626ac164fc7",
+      "en_sha256": "57d6a669beac60fe90c48cb0e727e08318fcb4a7dd72c18da596e89f8e398586"
+    },
+    "dataList[id=87].content": {
+      "pl": "To znaczy, że nie mogę przestać ciąć.",
+      "kr_sha256": "e127dc366f24d310d1b9a62c076814181289a1e74e7f3210108bff158f3e5e64",
+      "en_sha256": "31fec4b20a1e532abd4c7ea958d991c391f1b8152d8ced1c4be23ce290fd7ff4"
+    },
+    "dataList[id=88].content": {
+      "pl": "Kto wie, może pan, któremu służył Sinclair… nie odtrąciłby tak zdolnego gościa.",
+      "kr_sha256": "428ed54b1bdeccdfe5a873d4055311164b63c14b4b94cc5cdb5540d76a04b282",
+      "en_sha256": "c467dd8a3d561778960f2c3790598632617ecdc489d3b79a3ce33f3a07733e73"
+    },
+    "dataList[id=89].content": {
+      "pl": "Ale niestety w głowach Sinclaira i kogutów nie było miejsca na coś takiego jak ‘przyszłość Hongyuan’, której pragnął ich pan.",
+      "kr_sha256": "ee6f05be4afb1f1c73cda006e5cdaa7a442627b28e607e57db04d2f48094a58c",
+      "en_sha256": "bd23c6e6129ece21ba6db597ef1b90143f4b4aaa29aade1cf4e9011e2729501c"
+    },
+    "dataList[id=8].content": {
+      "pl": "…To było zwycięstwo, którego nie sposób podważyć. Ani w zamiarach, ani w przebiegu nie było się do czego przyczepić.",
+      "kr_sha256": "a8077ef27e8a1d8dc1633cc4621189bcbc48021aea52c4dcc1c5200ec88b1f97",
+      "en_sha256": "4a42175ea9bd4ae0cd2ec9baff8cf4fa3ed4bebcc5d6b039f75f98c5b37b503d"
+    },
+    "dataList[id=90].content": {
+      "pl": "Khh…",
+      "kr_sha256": "ba72434d5a064b6354c48027a5a02a57f923c3973e64e3a9913cdb08fc4757c6",
+      "en_sha256": "f095d9c9d4adf60071d0f3e9e92639367e720b071185263a02a98ced5b98618a"
+    },
+    "dataList[id=91].content": {
+      "pl": "Oni po prostu… byli zadowoleni, jeśli mogli ściąć choć jednego więcej.",
+      "kr_sha256": "60518c5e94c9cf70931daca792c019fe7a14ad0c32dc3ddc73aba38ff87ed90b",
+      "en_sha256": "1496b0296268133a77a6344aa10a7cac6b7a9d88c8312a2d80ef9a5274930921"
+    },
+    "dataList[id=9].content": {
+      "pl": "To kim oni, u licha… A, nie, nie czas na to, wracajmy najpierw do pokojów! Jeszcze nas te bestie w coś wciągną…",
+      "kr_sha256": "0c26b2de33ed3cb3719e75aaa76cb7f14b87e65548f9cf581fac2a7d92171851",
+      "en_sha256": "b5f954ac61b46825bbe337210f95243fa5eef30c3525a8eb7ce19386a1e6410c"
     }
   }
 }

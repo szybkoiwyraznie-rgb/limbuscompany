@@ -1,0 +1,59 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Anomalie, tak nagle…>",
+      "kr_sha256": "9dd48a8c79c6eac19e70f94a7726441284f12f403c2b2866428e9e40988f66b4",
+      "en_sha256": "f10aab11b608e900c6af7506aafd0fd9e0ad8e35f31eeac9c058cd6d7279a3a3"
+    },
+    "dataList[id=10].content": {
+      "pl": "Bo Anomalie czy nie, nasze zadanie pozostaje takie samo.",
+      "kr_sha256": "9a591b8eb065dd5c211801b236df901f0641b61a9f7f9b8343086b8eb7a8a56b",
+      "en_sha256": "44f438d802e43ab55567493e73836302cd3f02374786d07fe5ccbd3132702d86"
+    },
+    "dataList[id=1].content": {
+      "pl": "<…Właśnie, skąd w La Manchalandzie logo Lobotomy Corporation?>",
+      "kr_sha256": "b35d135fa7f593d7d9786dd7b0548cfedd76fad73c86f06240898a180ecfc78e",
+      "en_sha256": "9175256436b77e1baed0ed48edf3eb9b6b79b8739a08f7a0a1d002e61b3a3e8a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Czyż…",
+      "kr_sha256": "25baf6834f82ce2e466c6cf752f599db5b29db65969b584d1c200db4a74ff76c",
+      "en_sha256": "94e896fd449de0734a8d2f2565602e235e7af97dbcbcfb8107c880297898799e"
+    },
+    "dataList[id=3].content": {
+      "pl": "Hm. Nie. Za mało jeszcze pewności, by mówić o tym pochopnie.",
+      "kr_sha256": "75d1a88e2115bf1889012a75036eddb9935555a859f0d99bb58c0baf083ead9f",
+      "en_sha256": "2b9e817dfcdb80d58f9070b34d8451b0d9ccd3f25961f665bcf89c1eafcf877d"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Eee, a…>",
+      "kr_sha256": "f81bc9f7400dbd7995087eb8dbbb901952bd8b87adadf5bf5d18e378772195cd",
+      "en_sha256": "af1798d4210aa584aa3703c120ce37b9c1ca8d9756be267e3e66cc3e64eb38db"
+    },
+    "dataList[id=5].content": {
+      "pl": "Chciałem jeszcze o coś dopytać Yi Sanga, który urwał w pół słowa, ale…",
+      "kr_sha256": "12df077567c46796d9904c201b356ce26b4a2764fb8ed9be309cbc692a851a42",
+      "en_sha256": "ad6d31b50d9e639089442f02f0e695e44d76174746fcc80c791b21a0ee5010a7"
+    },
+    "dataList[id=6].content": {
+      "pl": "<…Dobrze. Powiedz mi, kiedy będziesz pewien.>",
+      "kr_sha256": "f32874cfcb9ed7eff8f0869cb20e6609a596d284c31315b802a82a92666ca56b",
+      "en_sha256": "21d158de3cb72db2531e2df104013173addb7b39b9c3908be7b8b90d852e4d73"
+    },
+    "dataList[id=7].content": {
+      "pl": "Skoro nie chce mówić, ma pewnie swoje powody. Tak pomyślałem i skinąłem głową.",
+      "kr_sha256": "1bfbea059389956cc297dc8bbe4cc8f6d14a1660dec810f27329b4ca231d5148",
+      "en_sha256": "5fd798d97327c3d7ab8a9dca760d8e55d6058c0e1b3e5acf99a9335c1328b80b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Hmm. Tak uczynię.",
+      "kr_sha256": "d81640b8ceea53990332800a87354992fc15977ccc6799c6cff47c56a9fcedff",
+      "en_sha256": "704136901caa26a548e7d871479a3589535ab407c8c882d661e3d73e528822a2"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Dobra… To idziemy dalej za Sancho.>",
+      "kr_sha256": "d08ec18678ce432fb349a07e1a56c397af856ec76e401a45012a1e546b73824e",
+      "en_sha256": "a5d0cc6b6782c7110b4ec646adda562d6f921438125428004a219b6c1432ee04"
+    }
+  }
+}

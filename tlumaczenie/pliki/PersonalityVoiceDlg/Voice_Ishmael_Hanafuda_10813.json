@@ -5,121 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10813_1].dlg": {
+      "pl": "Co za parszywe rozdanie…",
+      "kr_sha256": "dcec6ae4461580ad9550178a01ac5f2eb9abbbd7dce25040a29ec0b451124ef5",
+      "en_sha256": "b787b6dba6a9a6637c53617ce4f6add245c3493bb8c91fb9a6b68b85db31639e"
+    },
     "dataList[id=battle_clear_10813_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10813_1].dlg": {
+      "pl": "Trzeba było grzecznie się zabawić i iść, a nie się złościć i robić taki bałagan… Ech, te pieniądze rozliczę zgodnie z regułą nadzoru tej gry. Gdybym wiedziała, wynegocjowałabym w umowie większy procent dla nadzorcy od pieniędzy bez właściciela.",
+      "kr_sha256": "90a4270b1dd2ba0bd4501b150ba6c8bcab9b436a0324d352ef155c2368225d23",
+      "en_sha256": "eb757554338077bf8f6d9369d163f93b1f486dd9b5cf1d0f872ff100760ec7e3"
     },
     "dataList[id=battle_clear_ex_10813_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10813_1].dlg": {
+      "pl": "Myślałam, czemu zlecenie obejmuje cały dom gry… a tu tylu oszustów ciągnących karty spod spodu. Fuu… przez miesiąc możemy nie brać zleceń. Biuro się obłowiło.",
+      "kr_sha256": "0904b2ef607b4313935aebd4c8f625cd46e973e1f85a7ba3fbf936b02e74da99",
+      "en_sha256": "ca7be2ae288d2cb0cd135d3b5bd266afed95314e8644b199a48acca05452bfc8"
+    },
     "dataList[id=battle_dead_10813_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10813_1].dlg": {
+      "pl": "Że też dałam się zapędzić w kąt…",
+      "kr_sha256": "33157497bfeb7b9bc9314bbf4dafa3438da538fdaf42f956056eb90c9427be8c",
+      "en_sha256": "7469dcb2e5fd27c74b96d95b5e340f1a7a6641fc9a800bf1ed7e19992bfa194d"
     },
     "dataList[id=battle_defeat_10813_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10813_1].dlg": {
+      "pl": "Pasuję w tym rozdaniu. W takim stanie nie ma mowy o zleceniu, ledwo własną skórę uratuję… Ha, trzeba będzie ściągnąć więcej ludzi z biura.",
+      "kr_sha256": "217b939c2b6a054a9b9493567f327895e9260064871305382cdc20e442dc5c0f",
+      "en_sha256": "cf26b0c2d5fc1ce5f77e98b8f1aa75a9ac6e0fda668a5632525aa404b875ec0c"
+    },
     "dataList[id=battle_endcommand_10813_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "053b948fd924fe757327e81085b33c9f07fb8cbdc9dd3929b759e8d75248ec53",
-      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
-      "origin": "ai"
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10813_1].dlg": {
+      "pl": "Oho, para!",
+      "kr_sha256": "0fa0d67f34dcdeb0332a5bfea9038eae939a9ef9e2c0c0dc5a3bb759458837fb",
+      "en_sha256": "461ce8baba742c0f2b32d4462c852395b8140c2280674b116655e8758fcc8dc9"
     },
     "dataList[id=battle_enemy_break_10813_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10813_1].dlg": {
+      "pl": "Dobra, koi-koi!",
+      "kr_sha256": "8fa9f60528d1a79a7c13aea8229d8234ea0799bf9a845e4118ada68a3795e134",
+      "en_sha256": "5210c120d60093a5e41f8fa4ac778b594352f315f934080c66af8dd6e7c65f37"
+    },
     "dataList[id=battle_kill_10813_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10813_1].dlg": {
+      "pl": "Hm, wszystko na jedną kartę?",
+      "kr_sha256": "ae303f1d2ef68646bce4a86d569b2ca80e92776682762fb8bda3504dd2f4fb78",
+      "en_sha256": "2d05163a2243b0bc9fae96dbe4333b153419db02422a2a7f7620b1f047ee299e"
     },
     "dataList[id=battle_select_10813_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10813_1].dlg": {
+      "pl": "Już nadzoruję. Zagadywanie mnie to naruszenie zasad.",
+      "kr_sha256": "ef5bd57c13fedb97136e7ee944ed1e416ec138c3d81bf0c1efea5ce9129d68ba",
+      "en_sha256": "b88b63970534fb730edbfb536f3826c9183b8f5c00926b16da8c4238b0c81792"
+    },
     "dataList[id=battleentry_10813_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10813_1].dlg": {
+      "pl": "No, gra się toczy.",
+      "kr_sha256": "bb32230f39cf57507d3a6aa3e483b42bf780dc2f540fc9a575df2c766bafb191",
+      "en_sha256": "bcdb41739672b1c07329d245d8cce6e0b88edf29d7f3a462a56f49d32d4d2a82"
     },
     "dataList[id=choice_fail_n_10813_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10813_1].dlg": {
+      "pl": "…Zero oczek? Jakim cudem…",
+      "kr_sha256": "3aa3b10d5ebf45bbb392033fc0091291dedf0f9fa552e0b3604ef0833788d0e5",
+      "en_sha256": "e541eedecd6161bbd35cc8b403d011b02af4cb38f8e772729c96a3fba0c67957"
+    },
     "dataList[id=choice_success_p_10813_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10813_2].dlg": {
+      "pl": "Hm, para dziesiątek.",
+      "kr_sha256": "36628880cafe57304a96819b1b81418eb7de365084819fa7c225660dc8fde779",
+      "en_sha256": "7307ee5719e624e580778fbb564bcf9f4556fcd210cab52ac2d943a42b740a96"
     },
     "dataList[id=formation_10813_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10813_1].dlg": {
+      "pl": "Chodźmy. Zlecenie na nadzór gry w hwatu?",
+      "kr_sha256": "449fa3837ad6ff7a7fb361c2e0d4f9e235c2fb614a57afbba0f6e30939449899",
+      "en_sha256": "80917fe0e595dc7cb905e05464c6d6201a3b146b47ba6ed2e6a22f2bf4e515ba"
+    },
     "dataList[id=gacksung_10813_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10813_1].dlg": {
+      "pl": "Dość. Karta rzucona, nie ma odwrotu. Raz wyłożonej karty… choćby sytuacja była najgorsza, cofnąć się nie da.",
+      "kr_sha256": "717dc5b02db442dbff45754e88661f2aeaccf8afbe1c4c39adcc37c20b0a9686",
+      "en_sha256": "38fd7c71971265f4a496fac2dd9dc521a71a84d55f0d5be3c7449b02978b0ce8"
     },
     "dataList[id=get_10813_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10813_1].dlg": {
+      "pl": "Podobno człowieka nie wolno uderzyć nawet kwiatkiem… Ha, a nasze kwiatki w biciu ludzi mają niezłą wprawę.",
+      "kr_sha256": "cc78e7d44860dca3fceb1d0e78c6fd2cfe35fe06ef8c449e5db4a803d8e3414a",
+      "en_sha256": "66747fac46019fa34f3ced807e29a69de72c833a842bac444891de754c4a9fb5"
+    },
     "dataList[id=lobby_morning_10813_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10813_1].dlg": {
+      "pl": "Głupio mi to mówić, skoro sama zarabiam przyczepiona do domu gry… ale skąd ci ludzie biorą na stawki, jeśli od bladego świtu siedzą przy stole?\n…No tak, nie mają gdzie zarobić, więc liczą tu na jeden wielki strzał, aż w końcu to my po nich sprzątamy.",
+      "kr_sha256": "841cba255fbcdfabda78df8aa25204369c3be23c3ad8c42083f6183a752f3f46",
+      "en_sha256": "70ea07005b336983a6f33ba62cbabda3bbed00755cda073ce71c0fc4960d24ee"
     },
     "dataList[id=lobby_night_10813_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10813_1].dlg": {
+      "pl": "Czemu pan się tu tak kręci o tej porze? Teraz jest najbardziej nerwowo… więc proszę nie plątać się pod nogami, tylko iść w bezpieczne miejsce.\nA zwłaszcza niech pan nie podchodzi tam… do tego z nieobecnym wzrokiem ani do tego, którego porzucili z odciętą dłonią.",
+      "kr_sha256": "02ad1fd6f1e35a01dc99d7a528948034f896aa650f862394f4b39fc4881e9309",
+      "en_sha256": "125b50e877c8315ef20f00701bdb3da49b2b657715557eea929cc7314e77e732"
+    },
     "dataList[id=lobby_noon_10813_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10813_1].dlg": {
+      "pl": "Specjalizujemy się w nadzorowaniu gier w karty hwatu. Przy pokerze, mahjongu i innych grach, gdzie używa się czegoś innego, proszę zwrócić się do specjalistów od nich.\nNo, nie żebyśmy nie umieli… ale im ważniejsza gra, tym oczywistsze, że siedzi przy niej nadzorca specjalista. Nawet jeśli kartami hwatu gra się w wojnę.",
+      "kr_sha256": "f62c48dc820a32f6b5c8a39c530923a1bc16013dac42a81567e2973e07afbc75",
+      "en_sha256": "e998168cee53fa47e626119acb929352ccdeb77236330600d4400e2b547dec32"
     },
     "dataList[id=neglect_10813_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10813_1].dlg": {
+      "pl": "…Fiu, gokō? I to bez szwindlu.",
+      "kr_sha256": "0922f91f1ae02fa90de475b465113f9f515bad9085000f52c47a8e86401a03ef",
+      "en_sha256": "6a88578f12b2c488dfb131ffe3363a1b1598b42cc0ea19749b1698878f23d0b1"
+    },
     "dataList[id=smalltalk_10813_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10813_1].dlg": {
+      "pl": "Jeśli karta ciągle idzie tylko tobie, warto się raz zastanowić… kto przy tym stole jest frajerem.",
+      "kr_sha256": "2f15da86ae6d43a5a48e9a541f489552eeda6c85c9b25ee0de59f5ad3f53fd70",
+      "en_sha256": "1bfdcf90715ae14ffa0584e0388be687eaa8264b8a6e5b74d7068e457a311379"
     },
     "dataList[id=smalltalk_10813_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10813_2].dlg": {
+      "pl": "No, tacy są wszędzie. Gra rozstrzygnięta, a oni: nie uznaję, tamten oszukiwał… Zwykłe uliczne łachudry. Nasze biuro pilnuje, żeby tacy ludzie nie robili awantur.\nWłaściwie to coś jak poświadczenia Stowarzyszenia Öufi… No, dlatego pracujemy pod skrzydłami Öufi.",
+      "kr_sha256": "41bd7f8b9e25a30a74a2edbb8268aab54aa87e78bcc0b4f5b18f7c100fb91a4c",
+      "en_sha256": "9a686ac04dec3c4d7067e22192b52dc1f9e5e20ba21087db45ba3c01d8948534"
+    },
     "dataList[id=smalltalk_10813_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10813_3].dlg": {
+      "pl": "Kiedyś… chciałabym nadzorować grę Diamond na samym szczycie… a dokładniej Blue Diamond, w której grają tylko ci ponad wszystkimi. No, nie chodzi o to, żeby więcej zarobić… choć to też nieźle.\nW tej branży nie ma lepszego uznania dla kariery. Bez umiejętności nikt by cię tam nie zawołał.",
+      "kr_sha256": "73d49e477e9519c0cbc72bd64fd28c82e0a221593a715f5cc2ae4715afcbabfc",
+      "en_sha256": "111ba89704083ea00d367d4675e0a82f8a0591c38f453026326098f993f029bb"
     },
     "dataList[id=smalltalk_10813_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10813_4].dlg": {
+      "pl": "Tak myślałam. Wiedziałam, że zaraz zrobi się piekło. Ty tam! Stój. Kto od tej chwili odejdzie od stołu, dotknie karty albo choćby kichnie… temu utnę rękę razem z nadgarstkiem.",
+      "kr_sha256": "dfdfe291a71a3851586d5588490ce08ec389e80933fe3afc9cd2a0ce61e10ef7",
+      "en_sha256": "5ee362135e411f5fa0828a9af722a4e2c7e23cf64e9a2ba1dbc53e4980916076"
+    },
     "dataList[id=smalltalk_10813_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10813_5].dlg": {
+      "pl": "‘Za dnia zaczyna dziesiątka, nocą jedynka.’ Od jak dawna już świta, a wy dalej się o to kłócicie? Dość gadania, przegrał pan, więc proszę wypluć pieniądze.\nNo… według reguły nadzoru tej gry może pan też wypluć flaki. Pomóc?",
+      "kr_sha256": "6605a3c48c3b1cb71cfd2e07b756e0175da38afa9ed32bd6fc14b463b62988df",
+      "en_sha256": "7061a802fb4423370e5ef8ed21beec1a7d7347d1147af63c60ea8b0ceef5d3a5"
     }
   }
 }

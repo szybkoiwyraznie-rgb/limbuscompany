@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tak jest~ Czasu zostało już niewiele.",
+      "kr_sha256": "3be801b509b447aa1d14682d559ce7be0d568a74a9971d24d5169f9bc75f3085",
+      "en_sha256": "f72aa0c8edaa4bed745d715a461034704e2d7e3b3c9927076231c1b01986e58c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Liczba kandydatów, którzy jeszcze się trzymają, systematycznie maleje.",
+      "kr_sha256": "7a15dfe94c0482c529c04fcccebaeb661c088cf1c664fbb3554b2f5ba9dbcdec",
+      "en_sha256": "1e345a654bd8bb1fd3e03b86fb909ad95629685c3dfef3be3c76000588942e2c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Musimy tylko dalej zbierać monety. Nie zapominajcie o celu.",
+      "kr_sha256": "7f0c43cfe4dd332ee02faa353870a9086c6a119091c024502552fcc97087b758",
+      "en_sha256": "2a8820a75754f32ba1abd5f563141272fd9ac4fb8b00c12808ec425a432e40d4"
+    },
+    "dataList[id=12].content": {
+      "pl": "Za niezmiennie dopingującą nas Outis przeszliśmy do kolejnego pomieszczenia.",
+      "kr_sha256": "affb69ae4e3a62726ede6eab904acda1f26021a2c7ce46f26b18bfedaf2c7f2d",
+      "en_sha256": "c01a43b68951ca6d6b0b73df0375770c553a48e5bba118e7ec884a6999d62289"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przestrzeń znów zaczyna się kurczyć. Widzę, że niektórym kandydatom bieganie idzie już nieco sprawniej niż przedtem.",
+      "kr_sha256": "25305dfa71afd7b2bea7607868cc6d899ca1033aaf977cb509d9aedb00c0baba",
+      "en_sha256": "28ba982d03f51885c2cbe64cae329cbe6853d79a51d0aa81cb700d36682a9c85"
+    },
+    "dataList[id=2].content": {
+      "pl": "Przestrzeń kurczy się i kurczy… i oto scena przeniosła się piętro niżej, do podziemi!",
+      "kr_sha256": "5fb2d462915a3f2f9f029e0b0f34de97016c6ea95e564d0c3668d80fbe6134bb",
+      "en_sha256": "ca01289d9a86bc0bcb2fe4db5e4c8bb329dd4d38213e64d5f7dd02187abc1664"
+    },
+    "dataList[id=3].content": {
+      "pl": "Robi się ciekawie~ Drodzy widzowie, proszę nie tracić czujności ani na chwilę!",
+      "kr_sha256": "9ffc2a8f6a813fae3e6b10cde8c48ba82c9e6c3ae88dd3a818cd9fdb79465c28",
+      "en_sha256": "4ad678ab676fa375e9c68a611c391264de8f8c6efb96cb661dd18454a035b96a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tutaj… jakoś jeszcze bardziej ponuro niż na górze, co?",
+      "kr_sha256": "7daee842e91ea554f720281a9a1f5c1be0ebc2259b59508f96d6cb844686fed7",
+      "en_sha256": "66cc7b3c27ed3a82ea5bb5ac60597d02aae9c4560c9ca63608e3e677488ea016"
+    },
+    "dataList[id=5].content": {
+      "pl": "To miejsce też wygląda na laboratorium…",
+      "kr_sha256": "7a62d51efbaeaea86664824b94dc40c9e6653ef1ec2028f05b94d8b50559b0a4",
+      "en_sha256": "930ec49ba5acc5108a474cbcde97b3e37528d527a2fcee5e5c712acda6c6296d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ciekawe, co tu robiono.",
+      "kr_sha256": "4a47ead70c5d844a2d1377b7cdbc313ce8d9efaf7ba16f6ee491a6f30791462a",
+      "en_sha256": "2d1ced404d223d50bae46ff95958272d574d1c5df2c454374af064fba35342c3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jedna różnica jest pewna: nie zostało tu absolutnie nic.",
+      "kr_sha256": "31af1e65f75a45f3fbf82101b7fce5fe1e7cbb299751e6257cb5ce099bdaef48",
+      "en_sha256": "61226a781edc90c811dc9895cf71e9d0038c26859692f8de672c903c98057d5c"
+    },
+    "dataList[id=8].content": {
+      "pl": "Tak. Innymi słowy, to tutaj musiało się zacząć.",
+      "kr_sha256": "853b9c376203a50ebf0017a5d4eba8983bc4410d492f6b3b011e799c5c85203d",
+      "en_sha256": "be0dff0a4397bbe0fb2d18c84775e1960e7bea1db679ac4a896ad9bce9899fb2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wszystko, co wiąże się z Tabu.",
+      "kr_sha256": "f15af17e1a714c5c7da1ceacc29a8f23799f6a89cfdf0a572fb11375f2047e96",
+      "en_sha256": "dbdb379ab4eaf4c2afc60067c80f6140edc0b562f6dd80bb13fc38f1d6947c88"
+    }
+  }
+}

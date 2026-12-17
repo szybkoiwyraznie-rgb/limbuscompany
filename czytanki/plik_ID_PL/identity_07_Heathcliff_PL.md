@@ -1681,30 +1681,30 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Locked and loaded. Bullet type... Atelier Logic High Velocity Pulverisation Round. Right, then. Ready to fire.
-- **Poranne powitanie:** Is it... morning outside? I 'spose there's still plenty of time left for the event to start. Haah... ow, my back.
-- **Popołudniowe powitanie:** Already preparin' for dinner at lunchtime? Looks like somethin' big's about to go down for sure. I've got to make sure my bullets are all in fine condition...
-- **Wieczorne powitanie:** I'll take the shot when their leader starts the sermon before the worshippers following the dinner. It only takes one bullet.
-- **Rozmowa 1:** Didn't think it'd be this easy to slip by 'em. Must say, I don't quite get what it is with shoving a gear in your noggin' that leaves 'em slobberin' over your words... Anyway, this'll be easier than I'd expected. Thought a capture mission would be more difficult.
-- **Rozmowa 2:** There ain't that many Workshops out there buildin' guns... and there ain't that many Fixer Officers usin' guns... Well, I suppose that's why we don't have any trouble picking up these contracts.
-- **Rozmowa 3:** I don't like what the Church of Gear does. Of course I don't. But... that's that, and a contract's a contract. No point in gettin' too invested about it, it'll just end up messin' up my aim. Can't get a proper return on the investment if I don't make each shot count, given how expensive they are.
-- **Rozmowa po synchronizacji 1:** Oh bloody hell— I missed! But I had a good shot, straight for the noggin... The hell's goin' on with that 'leader'?!
-- **Rozmowa po synchronizacji 2:** Blimey, we've really got to wrap this up soon... This gun ain't built to last! If the battle gets any longer, it might overheat until the barrel bursts! Oi, got any bright ideas?
-- **Bezczynność:** .... Unh, I must've taken a short kip. ...Tsk. Still waiting for 'em to get started, eh?
-- **Synchronizacja:** Oh bugger, they saw us! Fall back! I'll return fire...!
-- **Wybór do składu:** Uh, how many bullets should I bring for this contract?
-- **Wejście na etap:** Let's try to make each bullet count. One shot, one kill.
-- **Wybór w walce:** ... Don't try to chat me up when I'm holding my breath, yeah?
-- **Rozpoczęcie ataku:** Opening fire!
-- **Przełamanie wroga:** Nice, it's been a breeze so far...!
-- **Przełamanie:** Ngh, dammit...
-- **Pokonanie wroga:** Clean shot to the head. Bullseye.
-- **Własna śmierć:** You're shittin' me... I'm not finished yet...
-- **Udana próba:** Right, all chuffed now? The hell's up with askin' a sniper to do shite like this...?
-- **Nieudana próba:** Like I said, I'm just some bloke who shoots guns, yeah? Why'd anyone...
-- **Zwycięstwo:** 'Nother one down... Hope that did the job. I better not have spent too many bullets on this.
-- **Zwycięstwo EX CLEAR:** Hah, thought you could stop us with that little firepower? C'mon, let's loot the weapons those sods left behind.
-- **Porażka:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
+- **Pozyskanie Tożsamości:** Jedna kula w komorze. Amunicja… szybki pocisk miażdżący z Logic Atelier. Dobra, gotów do strzału.
+- **Poranne powitanie:** Na zewnątrz chyba… już rano? Do początku imprezy jeszcze kupa czasu. Haaa… zaraz mi krzyż pęknie.
+- **Popołudniowe powitanie:** Dopiero pora obiadu, a oni już szykują wieczorną ucztę. Dzisiaj na pewno szykuje się jakieś wielkie zgromadzenie. Trzeba będzie przejrzeć amunicję…
+- **Wieczorne powitanie:** Jak skończy się wieczorna uczta i ten przywódca zacznie przemawiać do wyznawców… to będzie najlepszy moment. Wystarczy jedna kula.
+- **Rozmowa 1:** Kto by pomyślał, że tak łatwo się tu wkraść. Wszyscy zapatrzeni w tego gościa z trybem wbitym w łeb… Najpierw, jak usłyszałem, że trzeba go wziąć żywcem, myślałem, że to będzie paskudne zlecenie, ale chyba nic wielkiego.
+- **Rozmowa 2:** Warsztatów, co robią broń palną, nie ma znowu tak wiele… a biur, które jej używają, jeszcze mniej… No, dzięki temu takie zlecenia zgarniamy sami.
+- **Rozmowa 3:** To, co wyprawia Kościół Trybów, nie jest przyjemne… Ale to jedno, a zlecenie to zlecenie. Jak włożysz w kulę prywatne uczucia, to tylko celownik ci się trzęsie. Kule są cholernie drogie, więc żeby wyjść na swoje, trzeba wpakować je porządnie za pierwszym razem.
+- **Rozmowa po synchronizacji 1:** Cholera… Spudłowałem. To był pewny strzał w łeb… Z czego jest zrobiony ten cały przywódca?!
+- **Rozmowa po synchronizacji 2:** Jak dalej będziemy się tak bić, to po nas… Ta spluwa nie jest stworzona do długiej walki, jeszcze się przegrzeje i lufa pęknie! Ej, macie jakiś pomysł?!
+- **Bezczynność:** …Eee, przysnąłem na chwilę… Tsk. Jeszcze się nie zaczęło?
+- **Synchronizacja:** Wydało się! Wy się najpierw wycofajcie! Ja odpowiem ogniem…!
+- **Wybór do składu:** Ej, ile kul mam wziąć na to zlecenie?
+- **Wejście na etap:** Strzelamy tak, żeby się opłacało. Jedna kula, jeden gość.
+- **Wybór w walce:** …Nie gadaj do mnie, jak wstrzymuję oddech.
+- **Rozpoczęcie ataku:** Ognia!
+- **Przełamanie wroga:** Dobra, idzie gładko…!
+- **Przełamanie:** Ngh, kh…
+- **Pokonanie wroga:** Czysty strzał w głowę. Łeb rozwalony w drobny mak.
+- **Własna śmierć:** Nie rozśmieszaj mnie… To jeszcze nie koniec…
+- **Udana próba:** No, zadowoleni? Nie każcie snajperowi robić takich rzeczy.
+- **Nieudana próba:** No… przecież ja jestem od strzelania, nie? Takie coś…
+- **Zwycięstwo:** Jedno zlecenie z głowy… Oby na tym się skończyło. Martwię się, czy nie zużyłem za dużo kul.
+- **Zwycięstwo EX CLEAR:** Ha, myśleliście, że z taką siłą ognia zatrzymacie nasze biuro? Pozbierajmy jeszcze ich broń i się zwijamy.
+- **Porażka:** Trzeba było tam strzelać ostrożniej…? Nie, może wybrałem złą amunicję… Ha, co za różnica… Prawda jest taka, że byłem za słaby.
 
 ### 000 Wakashu Klanu Kurokumo — Heathcliff
 Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, Klan Kurokumo
@@ -1895,30 +1895,30 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Is chatting politely in a circle all we're doing here? It's a gathering of Syndicates, dammit... When's the showdown anyway?
-- **Poranne powitanie:** Sun's up, time to get off your arses. Think I'll go on a patrol to see if there's anyone stupid enough to loiter around 'our' businesses. Might as well collect some protection money, too.
-- **Popołudniowe powitanie:** Oi, you there. Yeah, you. You've got to be one mad or stupid lad to saunter into our area in the middle of the— Oh, hang on a minute. Were you eyin' my tats? Well, why didn't you say so from the beginning? Fine, take a gander. Just a little bit, though. Now fuck off kindly.
-- **Wieczorne powitanie:** Haah... of course I know how you feel, lads. There ain't nothing wrong with goin' for a few bevvies after work, yeah? But once you do, you better go straight to bed. If any of you lads make a mistake while sloshed, I'll crack your skull open before the Captain even hears of it.
-- **Rozmowa 1:** Didya hear? Apparently three of the Ten Blades of the East'll be showin' up to the meeting. Tsk, our Patriarch would've been one of 'em too if those Thumb fuckers hadn't cut off his wrist.
-- **Rozmowa 2:** Why do I keep one hand in a pocket? Oi, haven't you heard the old Syndicate wisdom? Always keep a trick up your britches, yeah? Wha? It's sleeve, not britches? ... Well, it's all the same to me, ya little nit-pickin' bag of shite.
-- **Rozmowa 3:** That one there's the Teppu Family, the Nekomata Mafia... and... oi, those blokes over there are from the Kyokushin Clan. Huh? How do I know all their names? 'Course I do! Our Captain, that lass, she's been lecturin' me all about them sods since forever.
-- **Rozmowa po synchronizacji 1:** Oi, have a gander at my enhancement tattoos. I just got these thanks to the Captain. Look at the cloud patterns here... and it's bloody good to boot. A strike that would've cut off my arm leaves only a little cut now, ain't that neat?
-- **Rozmowa po synchronizacji 2:** Wha...? Some small fries challenged the Captain to a duel? Hah, those sods must've underestimated Ishmael 'coz she's a new Captain... Well, there ain't nothing for us to worry about. We just need to get ready to clean up some dead bodies.
-- **Bezczynność:** *Yaaaaawn...* Whassit? Wake me up only when something serious happens, yeah?
-- **Synchronizacja:** Hooah...! Anyone else lookin' for a thrashing?
-- **Wybór do składu:** About time!
-- **Wejście na etap:** Let's see their stupid mugs, whichever Syndicate they're from.
-- **Wybór w walce:** Phoo... let me catch my breath.
-- **Rozpoczęcie ataku:** Kill 'em all!
-- **Przełamanie wroga:** This'll hurt like hell.
-- **Przełamanie:** Agh.
-- **Pokonanie wroga:** Next! Chop-chop!
-- **Własna śmierć:** I've cut through enough of 'em... I'll leave the rest to you...
-- **Udana próba:** See? I ain't a Wakashu for nothing.
-- **Nieudana próba:** ... I told you, I'm a bit inexperienced in things other than slicing and dicing.
-- **Zwycięstwo:** Oi, oi. That's enough. Finger bow-bell's comin' up—let's not make things too awkward for the big boys when they meet.
-- **Zwycięstwo EX CLEAR:** Good work, lads. I'll deal with the Captain, so let's all go for a dip at the bathhouse once we're done with the cleanup.
-- **Porażka:** Blimey, this is some embarrassin' shite... Oi, I ain't going back until we deal with this mess. Tell the Captain... that I'll be back before our next meeting.
+- **Pozyskanie Tożsamości:** Zjazd Syndykatów, a tu takie nudne gadanie… Kiedy w końcu będzie rozstrzygający pojedynek?
+- **Poranne powitanie:** Słońce wstało, to można się zbierać. Trzeba obejść okolicę i sprawdzić, czy nikt się nie przyczepia do naszych interesów. A przy okazji zgarnąć trochę haraczu.
+- **Popołudniowe powitanie:** Ej, ty. Tak, ty. W biały dzień włazisz bez pozwolenia na nasz teren? Ale musisz być do reszty… Chwila. Ty się chyba nie gapiłeś na moje tatuaże? Gnojek, trzeba było mówić. Popatrz se chwilę. A potem grzecznie spadaj.
+- **Wieczorne powitanie:** Ech… Myślicie, że nie rozumiem? Nie bronię nikomu wychylić kielicha po robocie, ale! Jak już wypijecie, to grzecznie spać. Kto narozrabia, temu rozwalę łeb, zanim dojdzie to do uszu wicedowódczyni.
+- **Rozmowa 1:** Słyszałeś? Podobno na tę naradę przyjdzie trzech z Dziesięciu Ostrzy Wschodu. Tsk. Gdyby te gnoje z Kciuka nie ucięły mu nadgarstka, nasz dowódca dalej byłby jednym z Dziesięciu Ostrzy.
+- **Rozmowa 2:** Czemu nawet w walce nie wyjmuję ręki z kieszeni? Ej, w Syndykacie nie słyszałeś, że trzy procent siły zawsze trzeba chować? Co? Nie trzy procent, tylko trzydzieści? …Jeden pies. Czego się czepiasz takich pierdół.
+- **Rozmowa 3:** Klan Teppu, Frakcja Nekomata… A tamci to Klan Kyokushin, nie? Co? Skąd tak dobrze wiem? No jasne, że wiem! Wicedowódczyni od zawsze tyle mi o nich truła, że uszy mi od tego spuchły.
+- **Rozmowa po synchronizacji 1:** Ej, widzisz to? Nowy tatuaż wzmacniający, dostałem go dzięki wicedowódczyni. Wzór chmur, a działa… już na sam wygląd inna liga. Kiedyś ręka by mi od tego odpadła, a teraz wychodzi tylko zadrapanie i trzymam się, rozumiesz?
+- **Rozmowa po synchronizacji 2:** Co… Jakieś płotki wyzwały wicedowódczynię na pojedynek jeden na jednego? Pewnie myślą, że skoro Ishmael dopiero co została wicedowódczynią, to łatwo ją ograć… E tam. Mieczem włada tak, że nikomu nie ustąpi, więc nie ma się co martwić… My musimy się tylko przygotować na sprzątnięcie trupa.
+- **Bezczynność:** Aaa… Co jest? Jak to nie jest jakaś grubsza sprawa, to nie budź mnie, jak śpię.
+- **Synchronizacja:** Fuu…! Nikt więcej nie chce się rzucić?
+- **Wybór do składu:** W końcu moja kolej?
+- **Wejście na etap:** Zobaczmy, co za gęby i z jakiego Syndykatu.
+- **Wybór w walce:** Fuu… Dajcie chwilę odsapnąć.
+- **Rozpoczęcie ataku:** Wyrżnąć wszystkich!
+- **Przełamanie wroga:** Boli jak diabli, co?
+- **Przełamanie:** Kh.
+- **Pokonanie wroga:** Następny, wyłaź!
+- **Własna śmierć:** Naciąłem tyle, ile się dało… Resztę zostawiam wam…
+- **Udana próba:** Widziałeś? Dla wakashu to bułka z masłem.
+- **Nieudana próba:** …Mówiłem, że poza cięciem ludzi to jestem trochę niezdarny.
+- **Zwycięstwo:** Ej, ej. Bez przesady. Zapomnieliście, że zaraz Splatanie Palców? Kończymy i się zwijamy, żeby szefostwo nie miało do siebie żalu.
+- **Zwycięstwo EX CLEAR:** Dobra robota. Z wicedowódczynią sam pogadam, więc jak skończymy sprzątać, idziemy do łaźni wymoczyć się w gorącej wodzie.
+- **Porażka:** Szlag… Ale obciach… Ej, nie wracam, choćbym miał zdechnąć, dopóki tego nie ogarnę. Powiedz wicedowódczyni… że wrócę przed następną naradą Syndykatu.
 
 ### 000 Agent porządkowy 4. poziomu W Corp. - CCA — Heathcliff
 Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie] · W Corp.
@@ -2042,7 +2042,7 @@ Moneta 1: [Moneta Niezniszczalna]
 - Za każde łączne zużycie 10 własnego Licznika [Ładunek] podczas walki zyskuje 1 [Ładunek]  
 - Na początku tury zyskuje [Wzrost Poziomu Obrony] równy Mocy własnego [Ładunek] (maks. 6)
 
-#### Pasywka bojowa: Pancerz porządkowy na tłok
+#### Pasywka bojowa: Congestion Cleaning Armor
 
 *od ulepszenia 2; posiadane 5× Zazdrość*
 
@@ -2058,30 +2058,30 @@ Moneta 1: [Moneta Niezniszczalna]
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** And the new lads're all dead... Yeah, had a feelin' soon as I clocked the monitorin' pad. Out of that Congested compartment, you lot—here comes L4 Cleanup Agent.
-- **Poranne powitanie:** District 23's all bluewashed, sure, but it's still got more colour in it than where I used to live. The only colours I ever saw back then were the pricey clobber I wasn't even allowed to wear... and the flowers out in the garden.
-- **Popołudniowe powitanie:** Sometimes, you get these twisted sods comin' all the way to District 23 just to sniff about the Streets of Flavour, but don't be hangin' round there just 'cause it's near HQ. I'm from the Backstreets myself, but just thinkin' about that place... Tch, turns my bloody stomach. Keep your head on straight and don't even glance that way.
-- **Wieczorne powitanie:** So what if there's less cleanup to do? Still heaps left to sort out. See? I'm not even done yet and I've already missed the last train home.
-- **Rozmowa 1:** They should be slashin' the price on First Class, not just chuckin' out Economy Class Discount Vouchers. There's not a soul up 'ere that thinks First Class is worth the brass. That's why all them sods who belong in First Class are fakin' who they are just to squeeze into Economy.
-- **Rozmowa 2:** Got myself a place in the Nest and thought I'd finally made a bit of brass... And for what? Every time I finish a job, I'm covered in all this... filth... degrading. Still, if I'd ended up in some cushy job where all you use is your head, I'd never have made it this far, yeah?
-- **Rozmowa 3:** Oww! Can't you take it off a bit gentler? Argh—bloody hell! I said it hurts! Whew... Are you done? Every time this armour comes off, it just about bloody kills me.
-- **Rozmowa po synchronizacji 1:** You want to know why I've got to fire lasers from the elbow? Heard it was some sort of power output booster at first... Somethin' about bidirectional currents and miniaturisation, all that techy stuff. So yeah, can't just shoot 'em out the front. Bit of a faff, but usable. But, eh... gotta say—looks pretty cool too, dunnit?
-- **Rozmowa po synchronizacji 2:** It's all there in the manual. Normal stuff like folks offin' themselves gets filed under "Unobstructed." Anything agents below Level 3 can't handle's marked "Delayed." "Congested" means it's beyond what W Corp. standard-issue gears can handle, or rare enemy types have emerged. If the threat's Grade 1 Fixer-level, it's classified as "Cancelled." Don't bother memorisin' the next page—"Derailed" means it's the kind of soddin' mess us Cleanup Agents can't fix.
-- **Bezczynność:** The weather was clear... Work ended late... Don't ever take the WARP Train—once I'm home, I should write a lett... Oi! How long've you been standin' there?
-- **Synchronizacja:** Back off to the other compartment... This bastard's a stowaway.
-- **Wybór do składu:** Congestion Cleaning Armour. Estimated time until deployment: 1 minute...
-- **Wejście na etap:** Assessing train status.
-- **Wybór w walce:** Leave the cleanup to the newbies. I'm off to the Congested compartment.
-- **Rozpoczęcie ataku:** Confirming armour activation.
-- **Przełamanie wroga:** Now sit there nice and quiet...
-- **Przełamanie:** Gah...
-- **Pokonanie wroga:** ... Train's done operatin', that's what!
-- **Własna śmierć:** ... So this is the last stop.
-- **Udana próba:** There we are. Had my fill of this shite ages ago when I first joined.
-- **Nieudana próba:** Oi, I did it just like the manual said, all right?
-- **Zwycięstwo:** Whew... Short-circuited, huh. Too many overcharges would do that, I s'pose... This thing's not movin'. Oi, drag me out of here if you're done cleanin' up.
-- **Zwycięstwo EX CLEAR:** ... Cleanup's done. Some of the bits splattered pretty far, so it's goin' to be a pain to tidy up... but just deal with it. I don't get called in for bastards I can go easy on.
-- **Porażka:** Darn it, this isn't the sort of issue that Cleanup Agents can deal with... Ngh! R Corp. or Fixer Association—just reach out to whoever you can! At this rate, everyone here's goin' to be...
+- **Pozyskanie Tożsamości:** Świeżaki też wszystkie pozdychały… No, jak spojrzałem na tablicę sytuacyjną, to coś czułem. Z drogi. Wagon z ‘Tłokiem’, wchodzi 4. poziom.
+- **Poranne powitanie:** Dystrykt 23 jest może trochę siny, ale nie taki bury jak tam, gdzie kiedyś mieszkałem, więc da się wytrzymać. Jedyne wyraźne kolory, jakie tam widywałem, to kolory drogich ciuchów, których nie wolno mi było nosić… i kwiatów w ogrodzie.
+- **Popołudniowe powitanie:** Czasem ktoś przyjeżdża aż do Dystryktu 23, żeby iść do Zaułków Smaku, ale nie kręć się tam tylko dlatego, że blisko do centrali. Sam jestem z Zaułków, ale tam… tsk, aż mnie mdli na samą myśl. W każdym razie, jak masz równo pod sufitem, to nawet tam nie patrz.
+- **Wieczorne powitanie:** I co z tego, że sprzątania w pociągach jest mniej? Roboty zostało od groma. Patrz. Jeszcze nie skończyłem, a ostatni pociąg mi uciekł.
+- **Rozmowa 1:** Zamiast rozdawać bony zniżkowe na drugą klasę, powinni obniżyć ceny pierwszej. Powiedzmy sobie szczerze, kto nie wie, że pierwsza klasa nie jest warta swojej ceny? Ci, co powinni nią jeździć, też to wiedzą, i dlatego ciągle udają kogoś innego i pchają się do drugiej.
+- **Rozmowa 2:** Mam chatę w Gnieździe i niby zarobiłem tyle, ile trzeba… Tylko co z tego. Po każdej robocie jestem taki… brudny… bez krzty godności… Zresztą, gdybym miał porządną robotę, gdzie się tylko myśli, to czy doszedłbym aż tutaj?
+- **Rozmowa 3:** Ał! Chwila, wolniej to zdejmuj… Aaa! Psiakrew! Mówię, że boli! Fuu… Koniec? Za każdym razem, jak zdejmuję ten sprzęt, to człowieka prawie zabija…
+- **Rozmowa po synchronizacji 1:** Czemu z łokcia leci promień? To chyba na początku było urządzenie do podbijania mocy… tak mi się zdaje. Coś tam z prądem w obie strony, coś z miniaturyzacją… i dlatego nie może strzelać do przodu. Ale cóż… niewygodne, ale da się używać. Hm… odjazdowo wygląda, nie?
+- **Rozmowa po synchronizacji 2:** Przecież stoi w regulaminie. Zwykła sytuacja, na przykład typ samobójczy: ‘Płynny ruch’. Agenci poniżej 3. poziomu nie mają wstępu: ‘Opóźnienie’. Rzadki typ albo coś, na co nie wystarczy standardowy sprzęt W Corp.: ‘Tłok’. Zagrożenie na miarę Fiksera 1. stopnia albo podobne: ‘Odwołanie’. Następnej strony nie musisz wkuwać. ‘Wykolejenie’ to taki psi bajzel, z którym my, agenci porządkowi, sobie nie poradzimy.
+- **Bezczynność:** Pogoda była ładna… Robota skończyła się późno… Trzeba napisać do domu, żeby nie jeździli pociągami Warp, w liś… Uaaa! Ty! Od kiedy się gapisz?!
+- **Synchronizacja:** Przejdźcie do innego wagonu. Ten gnój… to gapowicz.
+- **Wybór do składu:** Congestion Cleaning Armor. Do założenia sprzętu jeszcze minuta…
+- **Wejście na etap:** Sprawdzam stan pociągu.
+- **Wybór w walce:** Sprzątanie zostaw świeżakom. Ja idę… do wagonu z tłokiem.
+- **Rozpoczęcie ataku:** Kontrola rozruchu pancerza.
+- **Przełamanie wroga:** Siedź grzecznie…
+- **Przełamanie:** Kh…
+- **Pokonanie wroga:** …Bo kurs się skończył!
+- **Własna śmierć:** …To tu stacja końcowa?
+- **Udana próba:** No i już. Jako świeżak robiłem to do znudzenia.
+- **Nieudana próba:** Ej. Ja zrobiłem wszystko zgodnie z regulaminem, jasne?
+- **Zwycięstwo:** Fuu… Zwarcie? Za dużo przeładowań… i nie chce się ruszyć. Ej, jak już sprzątasz, to mnie też wywlecz na zewnątrz.
+- **Zwycięstwo EX CLEAR:** …Sprzątanie skończone. Kawałki rozprysły się dość daleko, więc będzie ciężko posprzątać… ale zrozumcie. Gdyby się dało przy nim hamować siłę, w ogóle by mnie tu nie wzywali.
+- **Porażka:** Cholera, z tym agenci porządkowi sobie nie poradzą… Kh, każcie natychmiast dzwonić do R Corp. albo do Stowarzyszenia! Inaczej wszyscy tutaj…
 
 ### 000 Wataha Heishou - Przodownik Gałęzi You — Heathcliff
 Season 6: Zàng Huā Yín · Wataha Heishou, Przodownik Watahy Heishou, H Corp., Wataha Heishou - Gałąź You
@@ -2310,30 +2310,30 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Yesss...! Finally! Listen up, gamefowls! Get your talons out! We'll be fightin' the night away tonight, 'till there's no more feed left on the sand circle...!
-- **Poranne powitanie:** Go ahead, kill us, break our necks one after another... But believe me, no matter how much you struggle, you'll be dead as shite when we're through with you. I promise you, that's as sure as the break of dawn every morning.
-- **Popołudniowe powitanie:** Right-o. Next up is between... you, and you there. Only the winner of the spar gets to lunch; same rule as always. ... Ah, and like last time, the last one standin' gets to go a round with me. C'mon, I've got to indulge a little too, don't I? Don't fret, you'll get your feed even if you lose against me.
-- **Wieczorne powitanie:** ... Mmh. Oi, alright? Can't help but crave a kip when it gets dark like this. Need to get some blood pumpin' in my brain, thrash my wings with abandon... It ain't right to leave an Adept like myself sittin' on his arse, waiting around all day... This shite really narks me, mate...
-- **Rozmowa 1:** I reminisce about some things from time to time. What drove me to become a Heishou? And why the You branch, of all things...? You know, questions like those. Somethin' must've driven me to pursue merit, to become a man of quality... Well, I 'spose lordin' over the chickens is a kind of success too, when you really get down to it.
-- **Rozmowa 2:** We ain't complicated. Let us out of our cages, make a nice sand circle for us to go absolutely bonkers over... and we'll fight until someone drops. There ain't anything special about bein' an Adept, either—I just happened to be the best gamefowl out of 'em all. And survived.
-- **Rozmowa 3:** You Bolus has this side effect of turnin' people into battle-crazed lunatics. It affects some of us more than it does others, making 'em berserk out without an explicit order to do so. But those bloody geezers don't even try to upgrade the Bolus. See what I'm on about? To them, we're fodder; they're just happy throwin' us to the grinder and refilling our numbers when the deed's done. "Might as well keep this shite broken if it'll break soon after fixin' it anyway" kinda attitude, know what I mean?
-- **Rozmowa po synchronizacji 1:** Ah... and here I thought I'd manage to keep it cool all day today. Bloody rabbits—I'll take your intrusion into the sand circle as the invitation to make coney skewers out of all of you!
-- **Rozmowa po synchronizacji 2:** 2 down... 6 down...! Huh... is that it? Bollocks, and here I thought I'd get to really thrash my wings and peck some vermin today. Nngh... oi, you lot. Get out of my sight and take your fight elsewhere. Piss me off and I'll peck you, too.
-- **Bezczynność:** *yawn* ... Oi, keep your heads nice and empty when we've got nothin' going on. It's that thinkin' that makes us want to brawl... yeah?
-- **Synchronizacja:** Learn to appreciate our silence in the morning, yeah? Roosters crow only when the lord holding our leash commands us to.
-- **Wybór do składu:** Whassit...? Oh, a calling from our lord?
-- **Wejście na etap:** Hah... Let's fill up!
-- **Wybór w walce:** Sod off or die.
-- **Rozpoczęcie ataku:** Talons out!
-- **Przełamanie wroga:** Wha, you're down already? That's a bit bland, innit?
-- **Przełamanie:** Keheh, yes! I like that!
-- **Pokonanie wroga:** Pecked 'em to death! Next! NEXT!
-- **Własna śmierć:** Hah... I totally lost control, didn't I...? Well... I was always going to end up a carcass... anyway.
-- **Udana próba:** Listen... I did this for you instead of indulgin' my fighting urges. Remember, that, yeah?
-- **Nieudana próba:** Get this shite out of my face! I ain't wastin' time on a battlefield...
-- **Zwycięstwo:** Is that it?! Where are the rest? Where?! I ain't stopping 'till— *inhales* ... Fine... Keep it down. I've got to keep this down... or I won't get to fight another day.
-- **Zwycięstwo EX CLEAR:** Ah, tsk... why'd you have to loiter about in my vicinity? That's how you get yourself killed, faffin' around a You Heishou with nothing left to kill. Hah, what's that? You lot haven't had your fill just yet, either...? Fine! Come and get me!
-- **Porażka:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
+- **Pozyskanie Tożsamości:** Kchhh…! Wreszcie pozwolenie! Koguty, pazury na wierzch! Dzisiaj bijemy się do upadłego! Aż na piachu areny nie zostanie ani ziarnko…!
+- **Poranne powitanie:** Skręcajcie nam karki choćby całe życie. Myślicie, że przez to słońce nie wzejdzie? Choćbyście się nie wiem jak szarpali, zginiecie. To tak pewne jak to, że przyjdzie ranek.
+- **Popołudniowe powitanie:** Następni… ty i ty. Jak zawsze: obiad je tylko ten, kto wygra sparing. Jasne? …A. Jak ostatnio, kto zostanie na końcu, bije się ze mną. Ja też chcę się zabawić. Obiad dostaniesz, nawet jak przegrasz, więc nie ma co się żalić.
+- **Wieczorne powitanie:** …Mmm. O, jesteś. Jak się ściemnia, ciągle mi się chce spać. Gdyby tak gdzieś porządnie załopotać skrzydłami, krew uderzyłaby do łba i od razu bym się rozbudził. Żeby przodownik musiał tak żałośnie tu sterczeć i czekać… Trochę… mnie to wkurza…
+- **Rozmowa 1:** Czasem… myślę o dawnych czasach. Jak to się stało, że postanowiłem zostać Heishou. Czemu z nich wszystkich wybrałem pigułkę You… takie tam. Pewnie chciałem się wybić… No, skoro stanąłem nad kurzymi móżdżkami, to chyba się wybiłem.
+- **Rozmowa 2:** My jesteśmy prości. Otworzyć drzwi kurnika, wysypać piach na arenę i bić się, aż ktoś zdechnie. Przodownik to też nic wielkiego. Po prostu biłem się tam najlepiej. I nie zdechłem.
+- **Rozmowa 3:** Skutek uboczny pigułki You jest taki, że człowiek wariuje z chęci bitki, więc czasem trafia się taki, co wymknie się spod kontroli i pieje bez rozkazu. A te stare dziady nawet nie próbują poprawić pigułki. Łapiesz, o co chodzi? Od początku walczymy ilością, więc wystarczy zużyć i uzupełnić tyle, ile się straciło. Skoro i tak zaraz się popsujemy, po co się wysilać, żeby nas naprawiać.
+- **Rozmowa po synchronizacji 1:** Ach… a myślałem, że całkiem nieźle się trzymam. Wy, zajęcze gnoje… że tak sobie wskakujecie na naszą arenę… To znaczy, że nie macie nic przeciwko, żeby zrobić z was zajęcze szaszłyki?!
+- **Rozmowa po synchronizacji 2:** Dwóch, sześciu…! Co jest… już koniec? A chciałem, jak już łopoczę skrzydłami, na całego się nadziobać…! Kkhhh… ej, nie pokazujcie mi się na oczy. Idźcie się tłuc tam. W tym stanie ze złości wydziobię i was.
+- **Bezczynność:** Uaaach… ej, jak nie ma roboty, to najlepiej mieć pusto w głowie. Jak się niepotrzebnie myśli, to człowieka ciągnie do bitki… Kapujesz?
+- **Synchronizacja:** Ciesz się, że o świcie milczymy… Piać wolno nam tylko na jedno słowo pana z cuglami w ręku: ‘Piej’.
+- **Wybór do składu:** Co jest… nasz pan wzywa?
+- **Wejście na etap:** Ha… to co, napełnimy brzuchy!
+- **Wybór w walce:** Nie stawaj obok. Zabiję.
+- **Rozpoczęcie ataku:** Pazury w górę!
+- **Przełamanie wroga:** Co, już leżysz?! Bez smaku, gnoju…
+- **Przełamanie:** Khihi, dobra. Jest zabawa!
+- **Pokonanie wroga:** Jednego wydziobałem! Następny, następny!
+- **Własna śmierć:** Haa… dziś chyba… za bardzo mi odbiło. No cóż… i tak było mi pisane… paść jak drób.
+- **Udana próba:** Ledwo… powstrzymałem się od bitki. Zapamiętaj to. Co?
+- **Nieudana próba:** Zabierz to! Pierwsze pole bitwy od dawna…
+- **Zwycięstwo:** To już koniec?! Gdzie reszta? Gdzie, pytam?! Muszę zabić więcej, żeby mi ulżyło… Sssp… Dobra… wytrzymam. Muszę wytrzymać… Fuu… będzie przecież następna bitka…
+- **Zwycięstwo EX CLEAR:** Ach… tsk, a po co wyłaziłeś przede mnie? Nie zostało nic do zabicia, to cię ze złości zatłukłem. Ha, co jest? Wam też było mało…? Dobra, dawajcie wszyscy!!
+- **Porażka:** Mój panie!!! To ma być rozkaz, żebyśmy stąd zwiewali?! Teraz, kiedy tym żałosnym kurzym móżdżkom poodpadały łby i wreszcie miałem się zabawić, co?! Aaach, psia… A nie posłuchać się nie da…
 
 ### 000 Starszy Brat Środkowego Palca — Heathcliff
 Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie] · Palce, Środkowy Palec

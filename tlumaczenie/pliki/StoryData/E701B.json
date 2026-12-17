@@ -1,0 +1,114 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Za szybą, w przestronnej sali, Grzesznicy szaleją, ciskając w przeciwnika wszystkim, co mają.",
+      "kr_sha256": "1f9011dabe1fe03406256ec5da01e52d4863aa86412529d10efa53f347059887",
+      "en_sha256": "60318cef822c19635c65ed37c2395525aa156e8f36cfd234f30fe4263754a0e7"
+    },
+    "dataList[id=10].content": {
+      "pl": "Donki!!!",
+      "kr_sha256": "c68e8cf3c9dc718753c0ad217df10a3f67b4144ec1519392d94e93dd84f2b4cd",
+      "en_sha256": "4448688919fe80ac2f8ce5b4acd18cc090e2b2327f5df8ad81b9d0267502f6a0"
+    },
+    "dataList[id=11].content": {
+      "pl": "W końcu Don Quixote nie wytrzymała naporu i padła.",
+      "kr_sha256": "942893505f3d8fc8c63547dc80c7fe205363e03b14c34b8c8cdd21bc0bfb0c34",
+      "en_sha256": "8344ce950581d8d678951348600e31a04778787646c535dd94c827dd0c44143e"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wzbierało we mnie ‘przecież nie tak się to robi…’ i chęć, by im pomóc, ale na razie nie mogłem nic zrobić.",
+      "kr_sha256": "a40a1f5a1690f8ec6609b2ec0cea7603d80fc147e9563ac7c635337487adeb19",
+      "en_sha256": "fb7a2912033df0ae0c1ad0c5d70b887326bf718e87b921867cf699b25d85d0b3"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ten badacz obok na pewno zastąpiłby mi drogę i oznajmił, że zbieranie danych jeszcze się nie skończyło.",
+      "kr_sha256": "d67f6214bc27fb762ef5599dceaf65f3e59f5f4885f74267d363822cfc1c5e95",
+      "en_sha256": "c3571a7a07dfd0b6047d1b89718c68015d6bd58a68efcf0e91818ae886489665"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ten tutaj reaguje na zagrożenie wyjątkowo szybko…",
+      "kr_sha256": "cd644f74a343024ba65c64dae2e509df850f8bf7b1c49b0b635c352f09f8b119",
+      "en_sha256": "20e3637a8430aa48a1b9d4dfffdaefde9ba321377b4f5ccb1348bf48b2e40ef5"
+    },
+    "dataList[id=15].content": {
+      "pl": "<Słuchaj…>",
+      "kr_sha256": "475da1424b20b2413a84db116a1b6857cb4eb30b7c15379717b3c1cd1d29d22f",
+      "en_sha256": "2b969caa539e9b2bfec114994f42bcb4dc97ad1019c1d698a80d67e7446a8098"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Może już mogę im pomóc?>",
+      "kr_sha256": "8b942b918bb8eb4847adbdd8a9137a2c56b3c9d5cc6743941eb1c0d42189f389",
+      "en_sha256": "0cbca0837b18cbee87f42f77a0e38b3d0a3eee09b98f30c37df22dd850f0dcf9"
+    },
+    "dataList[id=17].content": {
+      "pl": "Przestań się miotać i ustój w miejscu. Jesteśmy prawie na ukończeniu.",
+      "kr_sha256": "82e9fc489b72fe90e4f17ce9c5434ec5c2c25a7111f28078712970604b3a7577",
+      "en_sha256": "96812b70246786416b586d55116f8d24a32b6f959e7c5a24113ef91bf471f5f3"
+    },
+    "dataList[id=18].content": {
+      "pl": "Hm. Tyle danych w zupełności wystarczy. Teraz ty dowodź, Kierowniku.",
+      "kr_sha256": "1f08741080daa2b315848bf241a8e42819d352619ce51be7601f3587d47dc7e9",
+      "en_sha256": "711404eb639d7a7c38b3b2d6e0b1a56e77b5351b7bce06d36d45c40b9112651d"
+    },
+    "dataList[id=19].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wy bezmózgie łachmyty! Po co rzucacie się całą zgrają na wroga, który już ledwo dycha?!",
+      "kr_sha256": "1ea4f01497dd5f696cd5724108cb5bbf331724c0d9a03779aefaeb3a95c6bb66",
+      "en_sha256": "49522d2519f466a013a726bd83a4d8f92d0ea4a6137aff30919d249629bc6b4d"
+    },
+    "dataList[id=20].content": {
+      "pl": "Miałem mu do powiedzenia całą górę rzeczy, ale…",
+      "kr_sha256": "37d734a7f85fd9bc176b28640486a94c5882c9822f7e24f74a31218e684be2b7",
+      "en_sha256": "6226bcc5a072987449d0f6ecad4b7c6ff6f095dc950e501882ab3b302bdf283e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Najpierw trzeba pomóc Grzesznikom powalić te Peccatula.",
+      "kr_sha256": "bb0f2e1612460bd4753e1ecbaa7c72cb12e4a5a1ef4d6fc94d7401411bd6f8eb",
+      "en_sha256": "2fe343d9d22e90dc0561f627219e2cb6c453669a859c51a5da73752639f18d2d"
+    },
+    "dataList[id=2].content": {
+      "pl": "To Faust pierwsza zaatakowała ten osobnik. Spóźniony atak to błąd państwa, nie mój.",
+      "kr_sha256": "d1046f2fe325a547c6fe09cf463eeddb01eefc65828d20e27a6ca25bd1adb0b5",
+      "en_sha256": "5807e64eda3486824f6b5df0c1cdeca98c0fe0d287f859bd3bc8c3a4492293b8"
+    },
+    "dataList[id=3].content": {
+      "pl": "W-wybaczcie. Lecz obawiałem się, że jeśli nie rozprawimy się z nim szybko, możemy popaść w kłopoty…",
+      "kr_sha256": "4d35637d08cced0f67d557e65273ad92f97af8a0d498f9d3301da2e3c93c159a",
+      "en_sha256": "2ca7b96a79f29d0d86e31e077c98019d8e1a3009c415bdf21ca49a50c15c4754"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ale się wszyscy zgraliśmy~",
+      "kr_sha256": "0960cdcac270f9139402bc68e454d4267b533a30863b577479c4982e3cef5760",
+      "en_sha256": "ecec32e3ff2eca533425c8f5fe12c02b9b6ad05eb4956681eba79bda49675b49"
+    },
+    "dataList[id=5].content": {
+      "pl": "Walka Grzeszników bez moich poleceń… okazała się straszniejsza, niż mogłem sobie wyobrazić…",
+      "kr_sha256": "14532037bb38645929912e0d47e2fed45c18b7b0341bd98ecd06e75729cda26c",
+      "en_sha256": "0b8a1cd2f2967cca965333a21b94d104c071fcb078cc396ff16cc8ffd697b13c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Cholera… Jak wydaję rozkazy, to macie je pojmować!",
+      "kr_sha256": "74d6c96c7cbf935f0460f01927262116c088bd506fb0ba5c259b11db248af15e",
+      "en_sha256": "816b448852ab1f3dc2e02d66db40db94236afba6471e7a14ff6400f1c4dde518"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ej… a pamiętasz, jak na początku walczyliśmy według twoich rozkazów i jedno z nas wróciło z głową trzymającą się na włosku?!",
+      "kr_sha256": "e0a2813030e74cfbf12b406c3a51df1bc56a93b2f9c5f298b2ad6e65a3f6a1bf",
+      "en_sha256": "1d3ffc16d7158556299336d685530120a7477b1df633d412b3a55eafa40b59be"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ekhm. To była nieunikniona ofiara.",
+      "kr_sha256": "2d256ce497ee9195d6a13b35a6ff5c27f4cfe25f83b87be93d1548b771c02ab0",
+      "en_sha256": "f5ed41153f517621c1f089ca52745f5ae58a3fb51730fc43c21e0c03d0e42e15"
+    },
+    "dataList[id=9].content": {
+      "pl": "N-nic mi nie jest… Wszak przyjęłam na siebie ciosy, które miały spaść na was, i ugh… stąd ten stan… Zaiste, bohaterski to… khe!",
+      "kr_sha256": "2f8fd9b27558b989f38168347eaaeb0de4882080cf0006390a1a9b4930d1800e",
+      "en_sha256": "8f9e43ed61404aa448812e46ea2cfa17a8735853dbaafb5f91a6f8fd0248e1bb"
+    }
+  }
+}

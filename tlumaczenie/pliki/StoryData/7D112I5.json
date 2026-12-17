@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Sancho… czy ten diabelski młyn nie przypomina ci dawnej wojny?",
+      "kr_sha256": "a68cf479e54b153c0950833a7dcec1cef008be030d99c6683599e966e5869184",
+      "en_sha256": "44f7dec7d04e5992302f94f4743eed22072132150dc1f0c43c6cc17dabd0184f"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ma Ojciec na myśli Krwiopijców z tamtej Rodziny, którzy mieli mnóstwo ramion, jak wiatraki?",
+      "kr_sha256": "0d2a1061fdee0971b347c3aedf8cdb1ef27c7f63385cd542cadbd9d40121c07a",
+      "en_sha256": "b24a4833c2ddd18179c8506c4280d6b0b5c1985550ec6532e010d7b5c2bcd956"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tak. Jakże biło mi serce, gdy stawałem do boju z tymi olbrzymami.",
+      "kr_sha256": "513fc5aa64791687a0e9996d910d8c682f37c9942145d0abc410914d8ddcaf22",
+      "en_sha256": "e77ca7cacbe1f1c1940382502940858074d4bb7ab7d607ea0ef06a77a3d89362"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ojciec się zagapił i poleciał hen daleko, a ja musiałam się namęczyć, żeby go ratować…",
+      "kr_sha256": "ebed3ab7f0240f32c8b1c7d3fef3c9d837633ab6e51260aa5ef9ce3186351db7",
+      "en_sha256": "0fb23cfd484e41a8b67990ea50f2a475162b5fe640f4581af860e6b702e62aee"
+    },
+    "dataList[id=4].content": {
+      "pl": "A teraz stoisz nie za mną, lecz przede mną.",
+      "kr_sha256": "0ba9354a935cc5ff56193618c61e07dcd999767b4ae2a240b6cf35b45809bbe7",
+      "en_sha256": "f847922b0c92a5640e766b3da93ea4cb467c04c3207df1d679a501b43ffb8b79"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=7].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=8].content": {
+      "pl": "<W-wszyscy, uciekajcie! N-nie, zasłońcie się!>",
+      "kr_sha256": "0be3338b1f0fa6a5edb1ace5cb0fcec4b75b5a88d72f640ce6f7f5f5001c4df0",
+      "en_sha256": "3985a91721643e9f9142c4092fe56a0f7a3f4aaf7651b6396184d9acf75039ef"
+    }
+  }
+}

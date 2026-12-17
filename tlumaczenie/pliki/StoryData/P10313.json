@@ -1,0 +1,609 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "O, ooo…",
+      "kr_sha256": "0677ec311b12577fd4fde3a04906f6c7b9dd52a959adc7dc3ac8bcaab3d372a8",
+      "en_sha256": "c2603d024aa16a665bb7c8f4b895060bf4af5f02705ede15cda9fac0e93bb391"
+    },
+    "dataList[id=100].content": {
+      "pl": "W takim razie… przekażę edykt naszego pana.",
+      "kr_sha256": "8307682ba9365487f980958a5859e92fe9aeaf883e47121a2873c0e73e397768",
+      "en_sha256": "93af7911e50f28440a6fd6224887155f4b31cce2c9acfa460744bd81b5f49192"
+    },
+    "dataList[id=101].content": {
+      "pl": "Heishou z Gałęzi Wei… słuchając rozkazu tego, kto trzyma cugle, otwórzcie drogę.",
+      "kr_sha256": "2128b36d8c20bfb9d264d843ff3a0cf29a2b425a3cabe52360333fc37f591007",
+      "en_sha256": "3aa7600ffc7b02d49f97fa9681db4d9c502dcb8dee3fc39c8c864fde35aa22c5"
+    },
+    "dataList[id=102].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=103].content": {
+      "pl": "W chwili, gdy padł rozkaz, z przedramion Don Quixote z trzaskiem wyrosły rogi.",
+      "kr_sha256": "a82b3a56b5dc595aa22dbd48044e46ae4c650c13d9e3b3d974cb69a99f3b7ae7",
+      "en_sha256": "237e5a2851b1dbfdd177c83b12d1ffa35e74f89a87249c1911af460cc59d3485"
+    },
+    "dataList[id=104].content": {
+      "pl": "Khh… ugh…",
+      "kr_sha256": "130c7d12b50d5bc0cf0a840f8200f7cfa3a3b64dd20ec19cd9b7770f0a6d3603",
+      "en_sha256": "2bc9f0275dd06c218844c49a0b398c3bfa870993f62f9f0ed69d207712d605b4"
+    },
+    "dataList[id=105].content": {
+      "pl": "Rogi wystrzeliły, jakby wwiercały się w machinę oblężniczą, którą trzymała w obu rękach, i przytwierdziły ją mocno…",
+      "kr_sha256": "d4ba70db81a3ed10a03b914ce115caa1fd19a87868ee300627874bd47e87e81f",
+      "en_sha256": "ab52f09e1f3615bed78cd39715a79ac668e6d8a6421be0f215504abdaf97aaf5"
+    },
+    "dataList[id=106].content": {
+      "pl": "a Don Quixote, choć wykrzywiała twarz z bólu, nerwowo rozglądała się dokoła.",
+      "kr_sha256": "862572413d00f42e411cd8bbefa4a3aa5f91726dfe5e14ef641e2e88e81ee363",
+      "en_sha256": "1a0932d356aa25265d8d8da920606b10adcb102e16f039e20c63049df420e7e5"
+    },
+    "dataList[id=107].content": {
+      "pl": "I tak samo… działo się z innymi Heishou z Gałęzi Wei.",
+      "kr_sha256": "bda659a9497e1ad9218dea86fb3c1fc33345633514a612485ded3db4d679f75a",
+      "en_sha256": "9e13ead07539e792f3c38e3ca8c1f4627ac0c45d8a1d917dca1d9ccd542fb384"
+    },
+    "dataList[id=108].content": {
+      "pl": "Rozkaz naszego pana… nadchodzi.",
+      "kr_sha256": "81fe6cbf7792c9c6c7b7c0ee33a64f5ad3dff9147793b28b764d208aed61b053",
+      "en_sha256": "59cf9660f6080902d963eada2e3be2a12f16b9ddd479932b82ec052cb26917dd"
+    },
+    "dataList[id=109].content": {
+      "pl": "Coraz… coraz bliżej! Ś-śpieszmy się!",
+      "kr_sha256": "4afa7c39e63221a10d65957c70f1c5ccf4db88634049bb733dbc65fc2428a33d",
+      "en_sha256": "153535ccd48b1329e67d61cf8cb5b1c9e687d9ae5c634440826f6adc2e0bd4d6"
+    },
+    "dataList[id=10].content": {
+      "pl": "Skoro ktoś na pokaz wybudował tak ogromny gmach…",
+      "kr_sha256": "d3f51067f5c5686aebdd28558606824be5bb938b1d576b823611f67d758fb67f",
+      "en_sha256": "7519986802dd749ba586b8109a40e1644dedf5a781dcafbcdd158466a5110c67"
+    },
+    "dataList[id=110].content": {
+      "pl": "Gdy pada rozkaz tego, kto trzyma cugle, owce ogarnia… zimne wrażenie, jakby coś goniło je od tyłu.",
+      "kr_sha256": "03e3744ed9a161a12ce7699f2c08e7d33427dcf4eb1c979697c263eb52f0d882",
+      "en_sha256": "8f7534c480eccee725332b79082a968c371937a438c70cfa55d038bdf8143df3"
+    },
+    "dataList[id=111].content": {
+      "pl": "Trzeba wykonać rozkaz, trzeba uciec przed nadciągającą grozą.",
+      "kr_sha256": "9a29716d82f01612d82047d5c52728a5d5b586fa010bc0bcadb767c5b82f7cea",
+      "en_sha256": "b6935f0b01ac5473fe4afa0345027e619cab14cd04c079a1fabe46b2394a9832"
+    },
+    "dataList[id=112].content": {
+      "pl": "Dopiero gdy w głowie zostają tylko te dwie myśli… stado owiec może iść naprzód, krusząc wszystko, co zastępuje mu drogę.",
+      "kr_sha256": "064c552fbcfb78a4273e010239a34200da8cdcf46092e05c3ed1fef7eaa5041a",
+      "en_sha256": "e70448e3fb2f2c19eb51ab29195281c15a5df8b2da3be189c79c7e33836bc515"
+    },
+    "dataList[id=113].content": {
+      "pl": "Taranujące rogi… naprzód!",
+      "kr_sha256": "bd6b17590a5914dac163e20746d9b879dfb04fda4706be332096d4dccb01a75b",
+      "en_sha256": "c3192f7cc31c991bc6901ff42e39dc494a704ec4ac52b9f34b05a000a580bb04"
+    },
+    "dataList[id=114].content": {
+      "pl": "Taranujące rogi… naprzód!",
+      "kr_sha256": "193854ce10d99ffde7d701f9f8a298671146f742bd6ae6882dcecb7bbb853b49",
+      "en_sha256": "2cd296d9b971d7f2f4949f62292743b269f24c657aeca28b83049466166801bd"
+    },
+    "dataList[id=115].content": {
+      "pl": "Miażdżyć…!",
+      "kr_sha256": "96c0d26bc154be2721e2b38e076824f74faa7ae2efa667600ac4c51622d1d255",
+      "en_sha256": "3514be84eba3e180c24d8b9ab2cdf682e12c8bce0de3181aba5f34e6ce1283a3"
+    },
+    "dataList[id=116].content": {
+      "pl": "Kruszyć…!",
+      "kr_sha256": "b3d1c71927f137f97cde35a7f47c2699ea73662669033aba72492541cc596b7b",
+      "en_sha256": "c3fbafe4cc46365981dfe183723489be4d94f70e026d91846b9d7a90edb55a50"
+    },
+    "dataList[id=117].content": {
+      "pl": "Ogromna siła skupiona w jednym punkcie zgniotła i obaliła mur, a Don Quixote, odetchnąwszy głęboko, postawiła następny krok.",
+      "kr_sha256": "e40bbbe40b065d710b1043ea04f66d6a0ad45065b6cbae7ba5f03e7bce7bf681",
+      "en_sha256": "5dc25cb5c90c3f6a5933b08a81a2e6eda5cfe94438fc2297851e77a979d0303b"
+    },
+    "dataList[id=118].content": {
+      "pl": "Powoli… z chrzęstem.",
+      "kr_sha256": "b45021e572c7650d716c4b3ed6f32a3fc136150e506b559ec514677b2fc8651a",
+      "en_sha256": "13e9d19a6a944d4b6bbfb14ed2b5c631a801a1f62d0ab4bc3356f1d5af4ea959"
+    },
+    "dataList[id=119].content": {
+      "pl": "Im mocniejsza zapora, tym większą siłę z siebie dobywają, więc nic nie mogło zastąpić im drogi.",
+      "kr_sha256": "bce4fa9348cd54f9d4a20c8f6fbe4dfdeff1553fc2043796d1be0f5e78fc5037",
+      "en_sha256": "75a1f48a7dec6f3fced9840fa732d8fcb49bbd7edde6fd02e14ba75674c98b22"
+    },
+    "dataList[id=11].content": {
+      "pl": "to sprawiedliwego, którego potrzebuje nasz pan, w tym zamku chyba nie ma, czyż nie?",
+      "kr_sha256": "4028a1af0e12c92129a20c7e5eaf2f645baf7a40254c7cb14877df602365b191",
+      "en_sha256": "98a62fce8bc1a36322c6fdfd6ce4cb6eb918be220bb216df4387b7936e38c9a0"
+    },
+    "dataList[id=120].content": {
+      "pl": "Muszę iść szybko…",
+      "kr_sha256": "2ce979a0fa7914480e02384eacae6f4ab486b52272b456491c97d5deb09a0738",
+      "en_sha256": "64b0e0ff58e7cf7b665ff6b6bb256064844eaf8237d05c704be82357c1594239"
+    },
+    "dataList[id=121].content": {
+      "pl": "Naprzód. Dalej naprzód.",
+      "kr_sha256": "07a41ed26150dab6780c75a0f07f778b4cf030d84cb2e7508175cf6123b08637",
+      "en_sha256": "f52116db8ccf6e2dda56bc206c47d95a697e871f536f97643985066859b2b350"
+    },
+    "dataList[id=12].content": {
+      "pl": "…A co za różnica, czy jest tam sprawiedliwy, czy nie? Przyszedł rozkaz, to się go wykonuje i tyle.",
+      "kr_sha256": "2edf76ff99b338440077506f44a9ddde6fff21cfd3ea69c3d5d8e5d10c57f7ce",
+      "en_sha256": "2af5fef0f84e17765d33e60b4db75c685fb33a1cfa211e8a252368b1752197c4"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nasz pan kazał nam przy tym nieść skarby na trzydzieści dwie lektyki.",
+      "kr_sha256": "4c7a83c41d4abc08b89d8f03d8639c8c85f3f9321ac6357a2ff552719a0e4151",
+      "en_sha256": "40f77340b3087bc921450fc13f570be0e27bce3e2e096040895db6db2d202881"
+    },
+    "dataList[id=14].content": {
+      "pl": "W zamku musi być ktoś wart takiej ceny.",
+      "kr_sha256": "b71847e058e7acee5e160deecab0f3131bb66ae4eeebc9f77b3957d530e322a9",
+      "en_sha256": "e4eaef2502f94f01c4a39ee912d9e856dd7ac5f4646d460f01ee5c9613f19175"
+    },
+    "dataList[id=15].content": {
+      "pl": "Większość Heishou może wątpić w rozkazy tego, kto trzyma cugle, ale nie wątpi w to, że trzeba ich słuchać.",
+      "kr_sha256": "c7a1fdfc164c071e014cff475279aa709aed20a8b899dd205497b1e1ec2d4525",
+      "en_sha256": "b500a9b2a19fab1575148770e3faecfcb5c363ddf506210a3a8f4eef67820608"
+    },
+    "dataList[id=16].content": {
+      "pl": "A skoro nawet we własnej watasze trzymają się na dystans… trudno, by przywykli do serdecznych rozmów z inną.",
+      "kr_sha256": "3bd791c0d2b252ff9a0c3edf94767ae37fa59ab4475ef404e4e0124d21b01565",
+      "en_sha256": "86b612a0bd0b31aaa9d9936b22cf57f4537c1459a8edd58152c35877840f1242"
+    },
+    "dataList[id=17].content": {
+      "pl": "Może dlatego? Pozostali Heishou, którzy z nią przyszli, reagują tylko obojętnymi minami i chłodem.",
+      "kr_sha256": "650131a678ddf27ee3c3f0e7b04ed452cff99d30e1f5e81bb857ae3292e6cb11",
+      "en_sha256": "4284ccdf8d7a66056747f5dd9d45244130e7693e980ecbb14abc3fc4f08cedc5"
+    },
+    "dataList[id=18].content": {
+      "pl": "He, he… Rosynancie. I tym razem liczę na ciebie w tej wyprawie.",
+      "kr_sha256": "a87daa06295cafce5904dafe943522410e5c24b27c4f713449da3567efcb2077",
+      "en_sha256": "f63b1d0c441d9574f63fb55713f916cb3b3b2fe2bf475f2219fadadddcd185aa"
+    },
+    "dataList[id=19].content": {
+      "pl": "Don Quixote, jakby przywykła do tego chłodu, próbowała uciąć wesołą pogawędkę z własnymi butami, ale…",
+      "kr_sha256": "d18fb268b2ec84a77112fccbbb68532a0d4ec5bb981ae8d7cd1738f647cdc71a",
+      "en_sha256": "b2be61f0fa2d144ad68036b852dd98d331ee6b6f17ba87a804d2b39189f10a2f"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zaułki Hongyuan, gdzie budynki przygniatają budynki, a nawet sztuczne niebo trzeba podglądać przez wąskie szpary.",
+      "kr_sha256": "15d849ab1571196dc156fb6ec9d2a84b813cb4ccb52612d0fcfc060433f91c71",
+      "en_sha256": "ae6dddca30c33ef99eef10fbbd092b5db77ac87efcdbbeb328d64e0a21888181"
+    },
+    "dataList[id=20].content": {
+      "pl": "Przodowniczka Gałęzi Mao kilka razy chrząknęła, by dać znać, że tu jest, i odpowiedziała na jej pytanie.",
+      "kr_sha256": "ae852ceaa3a6d7b447a6e44fe5be5dc133369d450cd9fe4491f2ead4d04df1dc",
+      "en_sha256": "9b33d4b2ead1a4ab9a49fc8ee224d3d822eecfc43576c2511b43917e5847ce2e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nawet ktoś niesprawiedliwy, jeśli będzie przy naszym panu, z pewnością pojmie człowieczeństwo i prawość.",
+      "kr_sha256": "5810314a168175d5a84ce4215b188038dca266a496f9ecbf74db0e706c876d0f",
+      "en_sha256": "0dccc0fcc0b5b022a8f33b9db473b57a44aca4211bf130c3121bfa494ffa8dcb"
+    },
+    "dataList[id=22].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=23].content": {
+      "pl": "Mościowie Przodownicy zaiste myślą inaczej! Słyszałam, że kto otrzyma od naszego pana te… nauki? ten staje się sprawiedliwy… Czy to prawda… a…",
+      "kr_sha256": "e1ac8794c2495829fe57faf6b60cde35ab8715b30b536e673463d2e1de4f81ff",
+      "en_sha256": "a6d0749912455dd03c35116e57e68c3bb119b40f0e96517e009ec0ea6db192a7"
+    },
+    "dataList[id=24].content": {
+      "pl": "A… aaa… ech… kichnięcie mi uciekło.",
+      "kr_sha256": "1f65ab9250fd525c7cd048cf8a6c979bf055187ae3f425d259ebdf69432c056b",
+      "en_sha256": "7de21f1bc0d6d24d9aa25cc02e0067e01af3ef1ab9c428eec4709e449261839e"
+    },
+    "dataList[id=25].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=26].content": {
+      "pl": "Tak czy owak, czy to prawda?",
+      "kr_sha256": "2c3a1cafad98f0054be14d082589122506b2bc0faac3d21cdb02aef9a4296dc4",
+      "en_sha256": "eaffa2d8d1a76692aa89b7939febec79615d89ed6c539dd658816cdbdc42d62d"
+    },
+    "dataList[id=27].content": {
+      "pl": "Tak. Kto idzie za cnotą naszego pana, tego droga sama zawiedzie ku sprawiedliwości.",
+      "kr_sha256": "442cff09ce6d93540d48524edf9257ffc9edf21aca870129a17e72473a90616f",
+      "en_sha256": "04fa584077e75e79178f2e899b74966677fa3b2fad66642654a6d4ff13c0ab1b"
+    },
+    "dataList[id=28].content": {
+      "pl": "Hm. Swoją drogą, czy niedawno nasz pan nie zebrał Heishou i nie udzielił im choć krótkich nauk?",
+      "kr_sha256": "2c32af6f552238dbc14204b3d5df7425f8bfd5e3a912f1073f416281aaa63415",
+      "en_sha256": "aa7319c100a427ce9c7277d16a227fc9f1f3d879635b04b8f111738c39bbeda0"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ach… wtedy… my, owce, nic nie usłyszałyśmy…",
+      "kr_sha256": "a8dd88f9e2325998baeb20782e7001d8ca01a7d7bcbada7b29729f1f8a19f665",
+      "en_sha256": "bbd4db961fdb5c9e427ad7f6363d44c6faefeb7425388e20595fa2a8ccc107d7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Don Quixote zadarła głowę i lśniącymi oczami wpatruje się w odległe niebo.",
+      "kr_sha256": "b84f14a37de4dd7b73d1c2b56f6caabf79ae8ef29c8a280e6b64f23d6aaed7b7",
+      "en_sha256": "836f304e018962cb9c456d6c1d40d38763c232178e3464b94ef0b18789026cbc"
+    },
+    "dataList[id=30].content": {
+      "pl": "Było tak zimno, że uszy przemarzły nam na czerwono i ani słowa naszego pana nie dosłyszałyśmy…",
+      "kr_sha256": "fd6e5aebdfde65bd73489c61aa6aa8e83abdde55e12aaafce68e4b5bd696449d",
+      "en_sha256": "aa0c07be78ea9ce11aea2f314f399cc3d16dfc865d51c5add1120203abc4ef3a"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Słyszałam coś niecoś o tym, że owce źle znoszą zimno, ale czy przy tej pogodzie nie jest pani gorąco w tylu warstwach?",
+      "kr_sha256": "786cc4a453b0d3b09eb382d79e9e10553dc221036bccc478a84dfa85b768e6fb",
+      "en_sha256": "bbc7825b9f1078ab9296e0180c7972c210a3429ce68d5aa2529496b373711d47"
+    },
+    "dataList[id=32].content": {
+      "pl": "W Zaułkach Hongyuan uwięziony jest żar ognisk, które rozpala się do wyrobu pigułek, i ciepło tłumu, który płynie uliczkami.",
+      "kr_sha256": "126e85ded1b38f38eadb1ac00b0a879e600a3e6eda336edfdadb56d3e4017710",
+      "en_sha256": "fb4b744382dbdbe3e7a042007ee9f1ff398f4d8bb1db4e38e0f2c81083c5545a"
+    },
+    "dataList[id=33].content": {
+      "pl": "Gdyby zatrzymać stu przechodniów i ich zapytać, nie wszyscy by powiedzieli, że jest gorąco…",
+      "kr_sha256": "6910f6df858eb14cd56e73647bb5dd19f757b692cd49ebf7115e9679de37e3a0",
+      "en_sha256": "b87e19136b66056f49e42bca3650a148d300e0ef11bcc1b6ea204d14f5a8ebc4"
+    },
+    "dataList[id=34].content": {
+      "pl": "ale teraz, kiedy inne owce zaszyły się w kwaterze, jedyną osobą, która twierdzi, że tu zimno, jest pewnie Don Quixote.",
+      "kr_sha256": "300aecc77d48e20bcea7ba3b1805ac2046f68f3a9d900dce0b0eda958f309ae2",
+      "en_sha256": "e9ce817b9ac540aed4eac4e658aefccd48c863d7ee47cb041b5465c62e42c1e8"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ja teraz strasznie, strasznie marznę.",
+      "kr_sha256": "3f6f6a39a2570ff661ffb385f4d8905e24a581ca9f522f6f2ee0d8c73ab57d50",
+      "en_sha256": "93b1741582c0bfef1234458c73071480e1829e219eb4ef3b1cfebeb0a0ee5275"
+    },
+    "dataList[id=36].content": {
+      "pl": "Przenika mnie do szpiku kości… aż się lękam, czy zaraz na kość nie zamarznę…",
+      "kr_sha256": "846a313c0645bd9400a164adc1feb652bb6afe9d72a0d4fd7a34a6d758ae4115",
+      "en_sha256": "bd2bee38623f3f6176aebef6aeeca97df48d311d9a0d376e774033d677f89ebe"
+    },
+    "dataList[id=37].content": {
+      "pl": "A jednak Don Quixote dygocze z zimna, jakby porzucono ją pośród śnieżnej równiny.",
+      "kr_sha256": "3eafcb0181f86cd708433617b4241a54102701975928b9b3e85cd06d400a7157",
+      "en_sha256": "3ae70ff632685e7afd9aa7305705762c778365c844c8630a59664542f639c5da"
+    },
+    "dataList[id=38].content": {
+      "pl": "To… przez pigułkę Wei, którą zjadła, a dokładniej przez cechę pewnego stworzenia z Peryferii, od którego wywodzi się stado owiec z Hongyuan.",
+      "kr_sha256": "9c93e407ea13114a60ee43baf9236431ecb6514f008b5c512133615e1cdf2564",
+      "en_sha256": "b42e4c7d5df429441b3a787f2297806abc051dad3d242160f233c93ddd1e9123"
+    },
+    "dataList[id=39].content": {
+      "pl": "To stworzenie, które potrafi jakby wyrzucić z siebie grube runo, jest bowiem bardzo wrażliwe na zimno.",
+      "kr_sha256": "1dfae6c819312ce49aebdc347dc0a974808fb70c4517ad0056639d20f3b9754e",
+      "en_sha256": "0b48ab0a3de5c1853eca4b6a689b2c708ba1a2c913a86da41e51f0ef0d80a977"
+    },
+    "dataList[id=3].content": {
+      "pl": "A tam wznosi się… ogromny zamek, który pochłonął piętrzące się warstwami pokoje.",
+      "kr_sha256": "d14d03675a3d6db722ab0ca0ee782df6defaebb8918ece80bedc28936a83a8df",
+      "en_sha256": "71c29ebe535b9e18954b6e018526e12c5b4ae922ced28428a176708f258ea049"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ta cecha razem z twardymi rogami owiec przeszła też na pigułkę Wei.",
+      "kr_sha256": "5ba628495b16ef94a2603600d98e9b3235c2fa1cd84ad92eef2006cdf6d9ef74",
+      "en_sha256": "780ac84db9e263a5fe826408509ff3ccf9197114a18510b1f2073b5c5eba8543"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Gorzej, niż się spodziewałam. Dziś też czegoś się nauczyłam.",
+      "kr_sha256": "a1a551be3fba1d43d1facdc40ee335d290d38e980a7e608eff08900f47adf263",
+      "en_sha256": "8588d39ed4674ee85f0a29ca1a83650994ebbdba13d67424f3fedde29ca2a3a2"
+    },
+    "dataList[id=42].content": {
+      "pl": "Dzięki, że to rozumiesz… W taki dzień filiżanka gorącej herbaty choć trochę by pomogła…",
+      "kr_sha256": "0fe1a3880f695556e899de77bcc42f3eeae369b7e0fdc051778a0bad1c6854b8",
+      "en_sha256": "433424ff5dbb71874a4773c849038064e48a5d3ced4dfb540ffec5c801852b78"
+    },
+    "dataList[id=43].content": {
+      "pl": "Don Quixote prędko przebiegała wzrokiem krzykliwe szyldy, aż zatrzymała się przed pewnym sklepem.",
+      "kr_sha256": "2bb7491db0ea0727eec77652c07ffbca96e08af58ef71c35e12c29f270ea20ab",
+      "en_sha256": "4d4fdd96aa7ab145831b19fd41fe0f6b06f512a2d5168bd9688075d9b2f61db1"
+    },
+    "dataList[id=44].content": {
+      "pl": "Może dlatego, że nawet w upał ktoś tu jada?",
+      "kr_sha256": "4c6bb07cce011ca8f5a1ce67f9043a6947d04f414913afd033b9d0a1c0a79142",
+      "en_sha256": "734179794b1f72c41934da0010291f3d4fbd343b361dca06f3a8d055a661ab5d"
+    },
+    "dataList[id=45].content": {
+      "pl": "Jakaś pierogarnia otworzyła drzwi na oścież i wypuszcza na ulicę kłęby pary.",
+      "kr_sha256": "19911792b961a1ea57b07695155463817205f36573b011e3f2d79d9c16d22840",
+      "en_sha256": "ba6b60a71d698f594f2c219e6ac83796c4a6e46b9c77f4f8e1b26d7f34eaa495"
+    },
+    "dataList[id=46].content": {
+      "pl": "Pfff… Ach, toż to…!",
+      "kr_sha256": "496dc9745ef268fca72e9ad4f9adc8de6bb68ef45efaef97f2040ad9e72e83d8",
+      "en_sha256": "1d526b6a9fb3c10d2c41e1464a07447a2723317d66ee72ea5e972fe343193c52"
+    },
+    "dataList[id=47].content": {
+      "pl": "Na widok parowników spiętrzonych wyżej niż człowiek Don Quixote jak urzeczona podreptała w tamtą stronę, ale…",
+      "kr_sha256": "0de0d25943a8d939885d5479cb681a241b76cd31c2cf2bdb789b3233ee993e31",
+      "en_sha256": "3774ba4e1236007fc7b7e64f754298a44f74c7699a6d1189bf09b2fe2939e77d"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ojej… eee…",
+      "kr_sha256": "09c82a9c5b62280fadfad5e48dd75eb890a15ad5596204115aefc6a081b09f3f",
+      "en_sha256": "df47ed80247fd6030f554846dbc9fa8471ae3271fa5e20cd08f921b6d6c5ae70"
+    },
+    "dataList[id=49].content": {
+      "pl": "Przez chwilę poklepywała gruby płaszcz… po czym z rezygnacją wróciła do Heishou.",
+      "kr_sha256": "c3b8e4308d45e1d8ad988052b80ac70afb2fc29f174d11ed9d002286870412f4",
+      "en_sha256": "1f1f804f1f5c51b32996daeed1816b604dd734f03cde3770ec5c945746e86021"
+    },
+    "dataList[id=4].content": {
+      "pl": "Widzisz, mościa Zajęcza Przodowniczko…? Ów wspaniały zamek, o, tam.",
+      "kr_sha256": "4cd8b47534b1435484d4a3f8fa02d33757adacf5c861c061dd99570ecade313e",
+      "en_sha256": "137ab7736c496c3371242bcdc9e8b8e15ee7410cf11ca110d7b775b27aa37817"
+    },
+    "dataList[id=50].content": {
+      "pl": "Cz-czy nie znajdzie się nikt, kto kupiłby mi jeno pięć pierożków…?",
+      "kr_sha256": "608f0ff63caa29525b1880eb688082fd5fdb250d7250c4fbb2a5367fdb880ea0",
+      "en_sha256": "b8f4edb90ac95421a74683b3752cd373c4b823c2ff1fdb6457daac9c3fdca3b8"
+    },
+    "dataList[id=51].content": {
+      "pl": "Proszę kupić sobie samej.",
+      "kr_sha256": "c1eb6733988c99d445845bb4c694d8d6d896dafc3c46a87122251d7928294c0d",
+      "en_sha256": "f2046b89ecfe6e161b4d26bda63d5e1491bb6c2822af7199c8e575f0a3a1b40f"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Tyle na siebie nawdziałam, że nie mogę włożyć ręki do kieszeni.",
+      "kr_sha256": "9e90559722dcd419c494320cf7f07add76ce00880b306a3d35eefa710f2a9d39",
+      "en_sha256": "3ba53aa467ae7353d344add2ca4ac5a6814bf28d1202d95664cf694cf79e1174"
+    },
+    "dataList[id=53].content": {
+      "pl": "Gdybym zdjęła choć jedną warstwę… zamarzłabym na miejscu na śmierć…",
+      "kr_sha256": "aebf852874a25635846bff69952a594e548b7bc5b63e64633ce306370364a8f6",
+      "en_sha256": "abbfde5996fb4621539c8820e4348fa7b5eb083ef27d2a35a81128f3df4bdac0"
+    },
+    "dataList[id=54].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=55].content": {
+      "pl": "Kupić mogę, ale nie sądzę, żeby to przegnało zimno.",
+      "kr_sha256": "c0d0be86e86ef8a789f9d2de146978c4d65a4bf801c8acbdca7bdae02effa426",
+      "en_sha256": "4e22099c6e7abb73b368c050a6a80f8e0b585e074549fabd43cd7987c75a5e4f"
+    },
+    "dataList[id=56].content": {
+      "pl": "Choćby pani chciała rozgrzać się jedzeniem, pigułka Wei pochłonie to ciepło od środka.",
+      "kr_sha256": "c8a201e854a0a30a5e8352f3c33959c75d2c4cf89f65148e6b5b87bf014be111",
+      "en_sha256": "3a86a072a4fa38092d5462985abaa1be9e654e0fee571cb9939b1a9c2c489d95"
+    },
+    "dataList[id=57].content": {
+      "pl": "Brrr… wiem ja to… ale przecież liczy się i nastrój… apsik…",
+      "kr_sha256": "73daa02e2dd6d692763e8ce005a162a953b389bfa1360cad3cbcde83fbcb5e36",
+      "en_sha256": "eabc9876f53d775e609078d639cb8782b7f0669df3131050d4590056c2fc00c2"
+    },
+    "dataList[id=58].content": {
+      "pl": "A dokąd to zmierzasz, mości Kogucie?",
+      "kr_sha256": "2b610f2c51af178ddc72b1ecd524673c406b3e1ced0d490f9b8ff9345c9e680e",
+      "en_sha256": "a29eabaf8576fcac0e398f5d3c7f180efc18c9afec90cf1dafbd9b9e041c35c0"
+    },
+    "dataList[id=59].content": {
+      "pl": "…Będę w kwaterze, zawołajcie mnie, jak zacznie się zadanie.",
+      "kr_sha256": "2034336ec0299401e06247238de2c029f9318fd9de46b83be5636d7bde10ce95",
+      "en_sha256": "8284c03170d5d92b9245efd22032d5c2a5e946d0a01a5b698e6ee6abb847b7f8"
+    },
+    "dataList[id=5].content": {
+      "pl": "Wypisz, wymaluj taki, o jakim prawił nasz pan… Zaiste, to tam musimy iść…!",
+      "kr_sha256": "373dde36ecb7a9cc25c97a73e6be8c82b457f5a2e65bf981cf0c6beea10a8652",
+      "en_sha256": "c86511fdc4ef6abac7b77a3f5c8b5a88aae07e0cf3e6e34d70d31103f35e7aab"
+    },
+    "dataList[id=60].content": {
+      "pl": "I tak włóczenie się nic nie da, nie widzę tu żadnej porządnej bijatyki.",
+      "kr_sha256": "935fde88c16e9392f74f611ec7ded351767874cfe3659365d8ac82f094682432",
+      "en_sha256": "60bd7b929f5113bae33c69d20888b600f1f7e7242e95ec8dd75c485936517448"
+    },
+    "dataList[id=61].content": {
+      "pl": "Choćby zjeść wszystkie pierogi z tej budy… żołądków nas, wołów, i tak by nie zapchały.",
+      "kr_sha256": "86af3829a75e56dba272628301ffbfedab1abcfd2e814ce0ea56ef2b7cb73ba0",
+      "en_sha256": "32f285ed22e1f87aa06acafdb2d5b7bd50d9bda7c8b58497310020986a4b48a5"
+    },
+    "dataList[id=62].content": {
+      "pl": "My zjemy w gospodzie i wrócimy do kwatery.",
+      "kr_sha256": "73bba58a3d42674e1725c0fe8204867a123c70ac1606172332c608dc92b5b809",
+      "en_sha256": "3763c80c75078551a9aa4620bb8648c28415b08c123267c1a435b80fcc98df70"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ehhh… Zimni jak przenikliwy wicher… Mamy wyruszyć, gdy noc zapadnie głęboko, przeto wtedy się spotkamy…!",
+      "kr_sha256": "13222ef426cfdfdb31cdc49cc1217f6ffce3946d8918211dae956fe0a8876b7f",
+      "en_sha256": "8824d555a2a7611a95c2de72bc373d364331be33b4465e8f046bb3d77105863e"
+    },
+    "dataList[id=64].content": {
+      "pl": "Gdy wół i kogut odeszli bez słowa odpowiedzi,",
+      "kr_sha256": "a2e46e45c545e46c28f34d08df56070286b6172503658a23f14f58588c0d5f6a",
+      "en_sha256": "77b846f0116848329e6d7554311a2c3e806818b74ae3faf3ac4442294dba80e1"
+    },
+    "dataList[id=65].content": {
+      "pl": "Don Quixote nieśmiało, a jednak z bezczelną miną poprosiła Przodowniczkę Gałęzi Mao.",
+      "kr_sha256": "abad004d412e11083ba9d7777f138672c729c862df81958d993630c2d72f1819",
+      "en_sha256": "ab004c9705a7292551f55c4fe78b158f6434adfb977a9243a104ac008dc0d171"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Ekhm. Tedy, mościa Zajęcza Przodowniczko… mam prośbę…",
+      "kr_sha256": "d16ec277c3137863647eda26e2b82b1bad1e48b1d864c2da0ea781af36f8108d",
+      "en_sha256": "12671e3c7134baef58b69908048d536470262d0de973a49d982d7e28bce8c719"
+    },
+    "dataList[id=67].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=68].content": {
+      "pl": "…J-jeśli pięć to za dużo, to dwa… n-nie, nie, jeden! Choćbyś kupiła jeden, będzie dobrze…!",
+      "kr_sha256": "8db7a43bb313f9027326c737c9898bec0d8ce315d38f2eacff9175f5a9e7a855",
+      "en_sha256": "8849a4f70dd48c7e5633e8b8804271aa4ba382343f4fe8ac76ab51bf189f17bc"
+    },
+    "dataList[id=69].content": {
+      "pl": "Nie jestem… aż tak skąpa. Proszę zjeść, ile pani zechce.",
+      "kr_sha256": "031fd07adf872b2a69e51a6cc9563028e37e66032d89250876af7594e255de34",
+      "en_sha256": "13a0115371db876b2dbbe3427b93eea47b6f7ddbf474af6fbc0d650c07697bc7"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dobrze, że nie trzeba przeszukiwać okolicy.",
+      "kr_sha256": "34593b2d0d88fc2a03dfeec26267e8f9ee6250fdef47469e77048ba08d4a5038",
+      "en_sha256": "8ebb6e940f0a997cb179ab373113f890b35f59a0f1b6314ed73f075386c8bfb6"
+    },
+    "dataList[id=70].content": {
+      "pl": "Po jakimś czasie…",
+      "kr_sha256": "3efb05e6d1536139459eab8e94315293c5e9b19a0e272b70f213e45d292238b8",
+      "en_sha256": "5dc02509609df8383d2cd24176a0d69a79d1f2c823532d683a970022644e27ae"
+    },
+    "dataList[id=72].content": {
+      "pl": "Z bliska jest większy, niż sądziłam, zaiste.",
+      "kr_sha256": "4e5868cc2287eb899e15793d8cd22ff4bd0a6c7a8fd86278cf8e9391e1568701",
+      "en_sha256": "721d2a37c3cda0e6b13a707adcac34ccd623f021dec57ed8b9e1d94aae696f18"
+    },
+    "dataList[id=73].content": {
+      "pl": "I eee, strasznie tu zimno…!",
+      "kr_sha256": "6340768c7168690bb8077f59c1b8f52adee7232ecd40d6ccb076239b32f0ba01",
+      "en_sha256": "ae22070521d1eb0196dd72eb06ee425f7802a520de8db0d0ae44ce2426b9d519"
+    },
+    "dataList[id=74].content": {
+      "pl": "T-to chyba nie tylko mnie zimno… czyż nie?!",
+      "kr_sha256": "77d357c13461bc54b22e1161c683b057fd0a6298d6e7e52ab446e3bd24a54f76",
+      "en_sha256": "74fe23b50237eeef767415184cdae603a4b6651937bf38871dba34e20458785c"
+    },
+    "dataList[id=75].content": {
+      "pl": "Przy tej pogodzie, kiedy po kilku krokach robi się duszno… pada śnieg.",
+      "kr_sha256": "576310bffa5fe2844e075b2590885c09d0732c8559052781880b7fc94aade9da",
+      "en_sha256": "e4c046b4cf1729ec7398d5919e918c70ff7a3e3a55a773b007ba4993d6d50ca3"
+    },
+    "dataList[id=76].content": {
+      "pl": "Ale… słyszałam, że w nocy, lecz czy naprawdę można o tej porze burzyć zamek?",
+      "kr_sha256": "94c774d7fa4511df18e85bdba3bd50107b15d7d553f2e2c6659617d049519140",
+      "en_sha256": "295d146d4dbb19133ae5c7e5aac900f5edf7c08e35c2f070ae4be8104b13e257"
+    },
+    "dataList[id=77].content": {
+      "pl": "Można. Ten zamek… nie stoi w zatwierdzonej strefie mieszkalnej.",
+      "kr_sha256": "295d45e9784c9e2a0c48fa4f6c306edd1129ec59731598cf2bf32a21ece671a6",
+      "en_sha256": "99e6e43f2853ad017d3f4f7fe80cfeb76343b7d67dbeb3d9f08e954a32a2e362"
+    },
+    "dataList[id=78].content": {
+      "pl": "Nie naruszymy Tabu Głowy.",
+      "kr_sha256": "6468b4f62049b6adffa857883a8e7009663dfc954e4b398f225f8d5400092e8e",
+      "en_sha256": "7cc9de088a1de62212ba22f0d63c7c67616498ceee673a4abbc621bd9258ef4c"
+    },
+    "dataList[id=79].content": {
+      "pl": "Kamień spadł mi z serca, że mości koguty powstrzymają nadciągających Zamiataczy, ale…",
+      "kr_sha256": "e43213af62e83b25b47b9a1c89e0c53530b3f832ba90d6b7776c225c394d38a3",
+      "en_sha256": "d63fb93ea0ba863715aa06136f046ad77dc575d3b3d24e374c7b64e10b40779d"
+    },
+    "dataList[id=7].content": {
+      "pl": "W tym zamku musi być mistyk, którego nasz pan kazał sprowadzić.",
+      "kr_sha256": "090266edb0178e622fba86777da6f2137111640dca2e45b9064ce2298168d5cc",
+      "en_sha256": "d12b4c684844ea01c85b0aec8073d3c250628de52d6d02fc4d0e6d54ba0f345d"
+    },
+    "dataList[id=80].content": {
+      "pl": "Jest za duży. Stadu dziesięciu owiec zejdzie się z nim długo.",
+      "kr_sha256": "4097e774ed6f007f8da93353458667bcb8db07a9bbcd511a348cac8c501f1a1c",
+      "en_sha256": "750e179ca4ab7637739d8c79c8c27ec7bc81d1949dbe5bd4da055a046a68275a"
+    },
+    "dataList[id=81].content": {
+      "pl": "Nie szkodzi. Nie trzeba burzyć wszystkiego, Mao wskażą tylko potrzebną drogę.",
+      "kr_sha256": "7bf626cfccd8f12d0dbdf640d3bc13e9f0213efd76dcc89fa0ad2218af3a3b79",
+      "en_sha256": "e273b502e9edeaf43eb26aac69bcc6ad8f1955f952266cc565740de8102f4845"
+    },
+    "dataList[id=82].content": {
+      "pl": "A w razie potrzeby pomogą Chou, którzy z nami przyszli.",
+      "kr_sha256": "cc89c676574d3d466874724c646b3bb0304c5d6a873411b7f85c0185fd2b5605",
+      "en_sha256": "152407340105f55f74e6d8df9608fed929c2e9da1eb4e52e2b8ae36c4d3abe8e"
+    },
+    "dataList[id=83].content": {
+      "pl": "…Jak się nie przebijemy, nie przeniesiemy lektyk.",
+      "kr_sha256": "ac8489deaf7858c3cc41f399b1e0ecc1d7bea52b0149ac3283e72731c0d08b36",
+      "en_sha256": "f5f105895dc9b4fc44ba11be28c490f2f0ab78e28108d6c3fc99d584a064c7c4"
+    },
+    "dataList[id=84].content": {
+      "pl": "Ale… te mury… pchamy z całej siły, a ani drgną.",
+      "kr_sha256": "15c5cfc6ecd78f62caae30e9cc2d1c8375a5a80dbda7913d0cc398b095212e69",
+      "en_sha256": "0c4c6917db23f91e190b336d43e80ad8b7411303227549a8017c79eed156a4dd"
+    },
+    "dataList[id=85].content": {
+      "pl": "Stop X Corp., architektura P Corp.",
+      "kr_sha256": "3ca72a01edf7144edd0d310ab05d57fef802ae55697bd65ef3678679382ba9c2",
+      "en_sha256": "8d345543758401af525ed6adf5f52ff1180f6aea2613c3937a9c32340c0929f5"
+    },
+    "dataList[id=86].content": {
+      "pl": "W Mieście rozwijano nie tylko technologie niszczenia, ale też, w tym samym stopniu, technologie ochrony.",
+      "kr_sha256": "79f7c448ccbc6a59234f54a309fffe62d2e20795e00ec0b1657b3b7bbe28257f",
+      "en_sha256": "9bb01b7cc6a9909043f39d045104b8b1550a8d7e616527dca70d059c3fee0c6b"
+    },
+    "dataList[id=87].content": {
+      "pl": "Tyle że… żeby korzystać z ich dobrodziejstw, trzeba ogromnych pieniędzy i równie wysokiej pozycji społecznej.",
+      "kr_sha256": "fe1624b21ea8c36780841a50bdf17c381e27197d8328529106ed76b571077cf6",
+      "en_sha256": "a591fd7362fd4c6a62866afbe07f2bd816f3db32fabe8ac748d9a2d28dafa14e"
+    },
+    "dataList[id=88].content": {
+      "pl": "…Wygląda, jakby zbudowano go tylko ze śniegu i skał… a twardy jest niczym niejedna Osobliwość.",
+      "kr_sha256": "ddfc5fb2d3e40ce3ba676cce9f1fb86eed58293472b8e93b40361f10d2fb7530",
+      "en_sha256": "5989bc509013392f775500f502b454919cc527116917859e6d77636447f8bd38"
+    },
+    "dataList[id=89].content": {
+      "pl": "Żeby ktoś, kto nie należy ani do Skrzydła, ani do Syndykatu, zbudował taki zamek, a do tego zmienił pogodę… cz-czy to w ogóle możliwe?",
+      "kr_sha256": "72673b2ec1dd9916e64afb1fcc40db2fa21cdcbdff465694245e596d215dc0be",
+      "en_sha256": "3d006b1feeee4292ce70a194b0bb44ab6513c807fc994a790eafe399078fcae5"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ale toż tu… a… a…",
+      "kr_sha256": "d61cd8990bde542b380d26d93f6420f9288cd14b176c8ed97c1443394c2c4044",
+      "en_sha256": "fc76135dcbf905654ebc9002f36f28d2d485e41de2da3073fa409c98307a9106"
+    },
+    "dataList[id=90].content": {
+      "pl": "Tak. I dlatego właśnie szuka ich nasz pan.",
+      "kr_sha256": "70a85b20fd55c214a1d173ac47dfb5b67a22da9b11d414d8bef4008863b630b8",
+      "en_sha256": "470d7e0b9196cad3d741f845a2a4e8e4d7c0027ddf28f348e1a2f9249c89ab2e"
+    },
+    "dataList[id=91].content": {
+      "pl": "Mistyków.",
+      "kr_sha256": "9bd2a963f6bd58f9b116ffd6ee8e4e2282ef6f794b0ca40624856891e407fb2e",
+      "en_sha256": "fc77cd9777e6959b4bfaa00032637d92a9c778f05d565328d1364e1912bce88b"
+    },
+    "dataList[id=92].content": {
+      "pl": "Dlatego też E.G.O i Zniekształcenia… mogły przynieść Miastu wielkie zmiany.",
+      "kr_sha256": "707720292b224e37dfbefe89834bcc776c6e0bd1adb38d0fbebcae4c014f84b8",
+      "en_sha256": "46f5cd409f6d09b85df370e1bb04c0ffcabb8ece4e4e77925bbd3f152dfa9204"
+    },
+    "dataList[id=93].content": {
+      "pl": "Wystarczyło pójść za głosem serca… by nawet ktoś bez grosza przy duszy zyskał siłę, by się obronić.",
+      "kr_sha256": "5fb6d3e33d73c944f47fa95e6904a976dd37fb0df060d44ab34d3684acb3331a",
+      "en_sha256": "bf0085e11c8195514252192b9e4624e7381b55bbbb4bcdd3911eeb33b81d4a3d"
+    },
+    "dataList[id=94].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=95].content": {
+      "pl": "…Da pani radę?",
+      "kr_sha256": "0da01e9da53067aba5f317f24778f5547d580c6cf71ddbe735db24dfcfa6be0c",
+      "en_sha256": "2fd8ed974616e007c8f0f5f7471c65fea3b673175336b291345e40417382d60d"
+    },
+    "dataList[id=96].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d"
+    },
+    "dataList[id=97].content": {
+      "pl": "Hmmmmm…",
+      "kr_sha256": "9cb65e9367ae120e236e69b584721eb9cf6858e54a127440367a41c27bd792b7",
+      "en_sha256": "d6aba6cbba29f86678eb5976c62088c38633868637e32e5d89b84149724e7b26"
+    },
+    "dataList[id=98].content": {
+      "pl": "Niestety… serce nie zawsze może wyprzedzić technologię.",
+      "kr_sha256": "250bc36edf3bc79abbcfa52ae5522b07b956a8ed32ff2f8d361c7fda3d8988ab",
+      "en_sha256": "109bdcd193fb73b0847f27d8f4415be54afece8a9aa72c131d4f9f45573dc511"
+    },
+    "dataList[id=99].content": {
+      "pl": "…Chyba dam radę. Przekaż rozkaz naszego pana!",
+      "kr_sha256": "c508ae1405eb972e33d36314da267016c95dfae7921dc1d6df1a9d87da0df80f",
+      "en_sha256": "ab24f56eb68d29808077330e0db4df511c4161752fdf2385f2a33d67c761de5a"
+    },
+    "dataList[id=9].content": {
+      "pl": "Apsik! Pfff… toż to Zaułki Hongyuan.",
+      "kr_sha256": "3b567b84a8f138e0816ed304a0c9d8360cb1071cdbd783e9370dfe25fe259f49",
+      "en_sha256": "3dc6449c58f6649bf6a8dcb766cc6d6c02431504f654e6327a556e13758bf44e"
+    }
+  }
+}

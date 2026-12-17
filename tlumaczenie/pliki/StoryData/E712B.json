@@ -1,0 +1,349 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Sytuacja chyba opanowana, więc niech Grzesznicy zbiorą się tutaj.",
+      "kr_sha256": "2479b9c0498f5ba246aba3fe2c04868d20e405861037b428cf64ae7a013e3334",
+      "en_sha256": "94637d6e14a702915124a9e59551acdd4205fb8387d744632271f73b702d5287"
+    },
+    "dataList[id=10].content": {
+      "pl": "<T-takie rzeczy…>",
+      "kr_sha256": "8bd303312ddf588fb237895e1333e96572699a6742e2e00597fb982239bcf15e",
+      "en_sha256": "14ead2bec2a4ff5a61f3992bbd850d0b50880f1533ae5d6f3be2a4ffdc4520be"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie słucham słabszych od siebie.",
+      "kr_sha256": "f0e132d7757122cf3bc06839f3d6b16c3456ce3c8b7863665555b4c83707e71a",
+      "en_sha256": "e471b755f3534d4dd0c5f713cc5c8582473dbb8a66b5f425f6d8a898d8482131"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hm… Może to nie przypadek, że to ja pierwszy się przedstawiałem…",
+      "kr_sha256": "1a517cfd28d690e7fb6a603cae784267163eeb435657957488765aac8bb0be87",
+      "en_sha256": "6b5e358fc8a250d126d9a1a348a23724268edbdd3bfb9991a847ac122077aa7f"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wśród Grzeszników szerzy się nieodparta ciekawość, jak wyglądał prawdziwy ranking.",
+      "kr_sha256": "1030ccaf1fcf80dbd0105360689debba3e8b94512e5da0f9b05b13aad8a996ed",
+      "en_sha256": "a49000734674173e60e9760d03e6f2a71c4fdbcf4c303b82b15197f692705506"
+    },
+    "dataList[id=14].content": {
+      "pl": "<J-ja też, zanim straciłem pamięć, może…>",
+      "kr_sha256": "85df02df1f0b8efacb5b4e000c844eff503d55c616f41daba1925b60f2eda4a2",
+      "en_sha256": "7867115ff9122fb5accacebbd195e9e25e5e2bcfcd4bc0e6b93a885cd8fc3c8c"
+    },
+    "dataList[id=15].content": {
+      "pl": "Proszę się nie dołączać.",
+      "kr_sha256": "b84c99a5312cdda157bc63b282ef7e262df129796defe35ff7bace5f467eb0ce",
+      "en_sha256": "fb82a29ff8278789c36925edd07a14c8a7a6fc6d02ff8d36a4374f0c6136a72b"
+    },
+    "dataList[id=17].content": {
+      "pl": "…W każdej grupie zawsze jest potrzeba, by porównać, kto stoi wyżej, a kto niżej.",
+      "kr_sha256": "954244b507a5125f7b9e35d6cc92bd02d62eb51fa07c18c1db9f2da01974246d",
+      "en_sha256": "03c0c77ebe9a358815b2c1be997095dc16d4b0bf03e15e99b5359cb1ad31957d"
+    },
+    "dataList[id=18].content": {
+      "pl": "Gdy ta potrzeba znajdzie złe ujście, w szkolnych czasach potrafi prowadzić nawet do podjadania cudzych drugich śniadań. Tylko dlatego, że ktoś dostał lepszą ocenę.",
+      "kr_sha256": "9a8133d1964175436bc109c2ace8ca2d1202e49138e82c8a1fe696d878dcafae",
+      "en_sha256": "544fe72efb6769526c225f16b6ddd44105b06cca943ac14b0be0c9483fe355be"
+    },
+    "dataList[id=19].content": {
+      "pl": "Chyba nie mówisz z doświadczenia…?",
+      "kr_sha256": "3382a4b0791ecba1d8daa77a12fff4812af41f77842d7d1f60b0cd03bab11000",
+      "en_sha256": "8c5d839f19c313b904ddb6aaae20082cf8e9bddd1edf429f72db5daca22f086a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Hohenheim ustawił Grzeszników w jednym szeregu i przemówił.",
+      "kr_sha256": "dc4776d47aced1fbd7dc572248b1fd4278bbb7b7fbdae38df84945d000081564",
+      "en_sha256": "e47c04fb2b1683331aa358b5c036a3333c6392504df75f1df8d4eede79b15132"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dlatego uznałem, że ukrywanie przed wami wyników nie ma sensu.",
+      "kr_sha256": "3e9de5012d89f60438c374b850ae8e1f22d69ed7250eeb167605e614216f8be1",
+      "en_sha256": "14d3b18cd66342576cd681036c1b78f0e94dc15478a3aa38cb11d1af00998d89"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nie chce mi się rozwodzić, więc przyjmijcie, że kolejność, w jakiej was ustawiłem, to właśnie ranking.",
+      "kr_sha256": "cf7f05135dfc159504ec37c7d554ac2d24653272599854d51a3f9d3eaf1aecab",
+      "en_sha256": "5376a24112d160796c52ab2f27c6040febb9b14ef77c5acd0d2ca51e7c33e2ae"
+    },
+    "dataList[id=23].content": {
+      "pl": "W jednej chwili nad Grzesznikami stojącymi w szeregu zaległa cisza…",
+      "kr_sha256": "d97d1c68aabf3273c912aba3d736aac2f59634e68d43c070f9bac157203ab474",
+      "en_sha256": "16fde96816d1de164408eae5b8e30592ef421e3e0046171f87689804e2ed92db"
+    },
+    "dataList[id=24].content": {
+      "pl": "…a wszystkie spojrzenia powędrowały ku osobie na samym przedzie.",
+      "kr_sha256": "bea7e53d7a31459aa2f121d2429cdb379a73b367c954aba90efdf99a205aba30",
+      "en_sha256": "0ebf3d556e0dd70eb32d22a283d14ee5abd5ddd1dbba3ace4b53b79fdf0ad3c0"
+    },
+    "dataList[id=25].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=26].content": {
+      "pl": "Mogę z całą pewnością stwierdzić, że ta cisza była najdłuższa i zarazem najcięższa ze wszystkich, jakie dotąd przeżyłem.",
+      "kr_sha256": "07c568beaecc6a3b038f0dbae075ac84073fae55aa9d0ee1c0a48e7cdf963b4a",
+      "en_sha256": "72401993c068149d0518b0d277d87d8567e9cc6e44ef5fe056c0fd51efd38a87"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ekhm, hm…",
+      "kr_sha256": "77d4ce95fb8b62f056c34bc4df0d7abc06b5a75eebd924a1a14a8e08af53f8b3",
+      "en_sha256": "7333b5b606b1315b87883bd66d5ddd10201a129994c95fc6f62eb16e11747450"
+    },
+    "dataList[id=28].content": {
+      "pl": "Starałem się nie odsłaniać zbyt wiele i dać do zrozumienia, że nie wszystko jest tym, czym się wydaje.",
+      "kr_sha256": "efdc636636b2d5d35d2fcc99b6b5b6443c5b0a454856ba5d7321f35632f4bf70",
+      "en_sha256": "608cbfd4a6328605c688aa65da97ff2aef13927259bfd37bfc0a7b9d89177b9c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Mam też w sercu bogactwo… Zda się, że dzisiejsze próby ukazały obie te rzeczy naraz.",
+      "kr_sha256": "09f5519627eccbc98cda2b1cefa12772893b07d334a00bd438bfb211b33507f3",
+      "en_sha256": "2133ef91456bab62fdb229ae427d8a537300bd1ed7a83d646cd14239717731f4"
+    },
+    "dataList[id=2].content": {
+      "pl": "A zatem badania dobiegły końca.",
+      "kr_sha256": "e165c91f69e3856b1ab6855ee735de0cd0c0e9052790eaea75c75773c318735e",
+      "en_sha256": "f40f5137b0615c7f425ae89a45fe6b0771c6dac58f29dadbb379c671ea4387fb"
+    },
+    "dataList[id=30].content": {
+      "pl": "Reszty objaśnień… nie będzie. To cały Yi Sang.",
+      "kr_sha256": "1f367c33ec499e541cd23487afc163e52bbb240d8833374c64c503b0aa639ee7",
+      "en_sha256": "e843e3f628cdb7728092e283152aaebc55dd9ab12d361de2733004223a66c9ce"
+    },
+    "dataList[id=31].content": {
+      "pl": "Eee… panie Yi Sangu…",
+      "kr_sha256": "a5e65ce15eeb3454a37227196dde93f9fa37fb1e5e11fd30deeca31ebda5a287",
+      "en_sha256": "c236fe03698c155307cedabc26cce70b5ba5c609ab17c065d59b28b70b8b24ef"
+    },
+    "dataList[id=32].content": {
+      "pl": "Oby i wy kiedyś… rozwinęli skrzydła.",
+      "kr_sha256": "18fbb99483cbc5809a16721db2ddea88efc2783ebc2fef6b795a27dd84dddcbb",
+      "en_sha256": "85c95d470306950b1811cd51a1218ef97490fafd3fcb7df994ad8eceaeca576b"
+    },
+    "dataList[id=33].content": {
+      "pl": "Panie Yi Sangu… to… chyba jest odwrotna kolejność…",
+      "kr_sha256": "b4522457ae80e0cfae5d81b1fea8d6742ac1e129f2e4207ff462e1266d5bfd87",
+      "en_sha256": "e185e246fd38743de5e134aa0e60112b864b97776a6cc18e22b76e280bdf85f4"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ach, bo ustawiłem was według kolejności z mojego punktu widzenia.",
+      "kr_sha256": "b07948d61ea3e0e83ddace71b0359b3fb0fe51268149afdcbfd23b4a7869e8cd",
+      "en_sha256": "5b7920d3b381ae09efb01af8daced8aa1f9b3370423e9069d3863257db30220d"
+    },
+    "dataList[id=35].content": {
+      "pl": "Patrząc stąd, na samym przodzie widać tę Grzesznicę z wielką lancą.",
+      "kr_sha256": "46fa0900a5fe12ac3ed93a296e124c40c6041dc4963a582486dea0dc5a33935a",
+      "en_sha256": "8f9bc6ec98a7d1eae49b39b4de860988a33460ca0715b64a1491d5c4aa5f69b8"
+    },
+    "dataList[id=36].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ale pięknie pan to powiedział. Dajmy… razem z siebie wszystko, panie Yi Sangu…",
+      "kr_sha256": "c4f0cdfc918292cb88e15cbfa941da67d39476979fef802bbc2f074b67b71787",
+      "en_sha256": "a7d3b0a5d546ecc0cc987a07e8a44acd598964f03ecd94d5baaf7fc13796b6b4"
+    },
+    "dataList[id=38].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=39].content": {
+      "pl": "T-tegoż… wstyd mi doprawdy… ekhm… gdy tylu naraz patrzy na mnie z takim żarem…",
+      "kr_sha256": "0abd669fe51cd77b2c64534b815ee287771fa1983d65617645df9f4a93cab59a",
+      "en_sha256": "98149fe23f3af6e246ab0564b1f92a60e6e3acaa6da9f132ed8c97b052043347"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dzięki temu możemy wreszcie rzetelnie porównać wasze dane sprzed zatrudnienia z obecnym stanem.",
+      "kr_sha256": "e890b875536dc84e1361777d4cb195a682b2ee3ca9480176ea832aaf1524a131",
+      "en_sha256": "e700f9eabfc42b546c0228799fe32b03586fef8e9acec952ae8977d52ea636b9"
+    },
+    "dataList[id=40].content": {
+      "pl": "To nie żar, raczej błaganie… nie?",
+      "kr_sha256": "e35558b461b8e6607c6ba750bcf717df9764b1bf8326465bfe1f3fa6189837d7",
+      "en_sha256": "af886aced842bcf914172ea69f752b9e12f4a4d72d3aed7eeeb2eba4bcb8a2e9"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Będę baczna…",
+      "kr_sha256": "c20d57111bd3f99fc65ba5c6bba72a4d5d32fb8ad595c3948b7a9fe937f7016c",
+      "en_sha256": "9ccf099555be084a4e7d124b90fcd4d85ec96c15ebf139bd0bc2db9657f34d7e"
+    },
+    "dataList[id=42].content": {
+      "pl": "Może przez wcześniejszy incydent, żaden z Grzeszników nie kwestionował już wyniku.",
+      "kr_sha256": "38f5d5d684bcb258cbf02b19b039ceb0b5278b0a15d523d524373cb37512d075",
+      "en_sha256": "c4a2556a3464983ce8d51d8a07dc2fb77f687910020f00fbba01f4cef57e743b"
+    },
+    "dataList[id=43].content": {
+      "pl": "Po namyśle… lepiej chyba, by jak dotąd do-do… wodzenie… powierzyć Ishmael… tamtej.",
+      "kr_sha256": "527026a2272132ada9d4154f5283240076496c1564b3b11245bfda767fa2319c",
+      "en_sha256": "dda44540e09e04dd765fbcaae9027ad38788bc0f449540ce2fc922057f4e48ad"
+    },
+    "dataList[id=44].content": {
+      "pl": "Outis wycedziła to z trudem przez zaciśnięte zęby.",
+      "kr_sha256": "8179ad51a66a57f84ff3efc9ba79b5f80a245936aaaff64af7c3669bd214c9ab",
+      "en_sha256": "618b255261e3536ee2459c1281efe398d3e3a29e7a74407eaeb0a6a0b8e98653"
+    },
+    "dataList[id=47].content": {
+      "pl": "Zgadzam się! I ja wolę być nie wodzem, lecz Fikserem, co wodza strzeże! Taka rola bardziej mi odpowiada! Od dawien dawna takie postaci cieszą się większą popularnością.",
+      "kr_sha256": "dd2305929ed2790ac80e3d0646649477bac7fe77cf03f2e3ec4a24ff2a409b6c",
+      "en_sha256": "9778576080340e9d7051024627b44ed2ee19e78aedfd01cd55bdf5e8568a6281"
+    },
+    "dataList[id=4].content": {
+      "pl": "Czyli…",
+      "kr_sha256": "9b4c986d3f0e518b307bec31e1953690f5702394342e68975a05911eb5fab753",
+      "en_sha256": "94dc32f51df44913795f5acbb09a590e3d4d08694a728e8541c3c6b146d83f2c"
+    },
+    "dataList[id=50].content": {
+      "pl": "Cieszę się, że doszliście do porozumienia polubownie. Przejdźmy zatem do kolejnego etapu.",
+      "kr_sha256": "45b5f6c5afb3275c7c9b7e2eda60ece9cc5649e81c530296277233d8a4488fba",
+      "en_sha256": "18cc24a846af36bad67b049e2a55b410c785e484294396c5b04be757aeb66ee7"
+    },
+    "dataList[id=51].content": {
+      "pl": "Chwila…",
+      "kr_sha256": "4a64707f2a09d336d4a4388fb089e86cab3f4745d835a5699ad4801949becdad",
+      "en_sha256": "b51828d4d3c60f49cd91ebede325e014a1d12b25cb3ce435d1d4d7623fae4f8b"
+    },
+    "dataList[id=52].content": {
+      "pl": "Czy wam wszystkim nie umknęło coś ważnego?",
+      "kr_sha256": "c157d88305d57af195c80ce3350b265219fb96751a9a25ad38ed5794a6016ec4",
+      "en_sha256": "610864d39ab85bc4be081ac3e072f5ab971b26da94767c4ecb54875dba1fa311"
+    },
+    "dataList[id=53].content": {
+      "pl": "Świat pamięta tylko pierwszego i ostatniego, Greg… Ja już nawet nie pamiętam, które miejsce zajęłam…",
+      "kr_sha256": "86e051159c8f1d743884b07f524876dfd7f4f9d229fad23c870d568e6a93fc3a",
+      "en_sha256": "d390cd5fcdafbb82f8161b75a73da869db8109ac9304632c04cc1bbbd644efdc"
+    },
+    "dataList[id=54].content": {
+      "pl": "Nie, nie o to chodzi…",
+      "kr_sha256": "b2251a26a7324cc7c2be9e74cc909a8f77afa78e74675e2b74df78ba85ac29d8",
+      "en_sha256": "ec968eb41aa8c34e7da522afba8aab88c44012a538605fa59c481542f5e8ddf1"
+    },
+    "dataList[id=55].content": {
+      "pl": "Mnie w ogóle nie było w rankingu…",
+      "kr_sha256": "a043731e966b6710703922942e8b49667a15415cb753357d8ea535b2850c769c",
+      "en_sha256": "3681f962ee87e1e1eecd096ab1a2192868af1ff2044de6ca9d9257949d07e543"
+    },
+    "dataList[id=56].content": {
+      "pl": "O, serio?",
+      "kr_sha256": "e5c73088e1699fef66ed44f4b0c1e166b9e688f5e1c313b37940f9795e9c862d",
+      "en_sha256": "3fe6a0973464c422db66f712970a2f6322b36ca4df56291f8423482f950a373d"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jest nas dwunastu, kto by to po kolei rozliczał? Odpuść.",
+      "kr_sha256": "1f43a95e7c54ca62433f2d812d32f05c7292a1a07c83f2384454f071924e272d",
+      "en_sha256": "a2ed4bd826f9623d1f2642679bf8713873eac98777e74724d63715ad8dadb8bc"
+    },
+    "dataList[id=58].content": {
+      "pl": "N-no, ale bez przesady… żeby tak mnie odganiać jak natrętną muchę…",
+      "kr_sha256": "f5543c6bfcc75b4424b4d2e746d0d9b64fd1c90a0095a598c3a242bb3e0ec24b",
+      "en_sha256": "70a28181d927e35e10ac0c3f79eea2f85de08e7762d0bdc34851456a5cd887b4"
+    },
+    "dataList[id=59].content": {
+      "pl": "No, pewnie gdzieś na moim poziomie albo Heathcliffa.",
+      "kr_sha256": "7eeb2cd8c761bb01f7c64480d2324bfb6fe2c95c4eec4d675da5028dd8820b36",
+      "en_sha256": "1237ffcdf3d76e290b761a8e68a08182728736f5bd6e64dec1c21de052fd8782"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tak. Udało się zmierzyć nawet wasze zdolności bojowe sprzed zatrudnienia.",
+      "kr_sha256": "3824ba1e39abc66c1cf3e3aabd52dbd506c6159f8d3f9c7095e0146a3a0dca18",
+      "en_sha256": "4067d9737356c6c8ac54d1238ab9c1183c35d7f0fa8207e4027da8f86ec3f1d5"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ishmael odpowiedziała obojętnie, jakby straciła wszelkie zainteresowanie.",
+      "kr_sha256": "7bbe115cd002281b942ac8af37e5a3c798e1fce94b7dd357ded28c3e00051a7f",
+      "en_sha256": "d7bd45affdcb498553885d3e7d87cebad735c167aa0e38f24a4cd4972896df91"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ach, to ty jesteś tym Grzesznikiem z dziwacznym owadzim ramieniem.",
+      "kr_sha256": "35e5b6a503913c02de81ecc8ad1a74a038076a99b368b2735d137cfdd1b64c2d",
+      "en_sha256": "3717ac0abb6744e17ec119b6a986359761fe92eb7e5025922c77bca0063bf301"
+    },
+    "dataList[id=62].content": {
+      "pl": "W twoim przypadku musieliśmy użyć słowa, którego badacze nienawidzą najbardziej.",
+      "kr_sha256": "c7304acd622c3bd5f82ff732fcc5af6c487e67b342292d79e3a0f66479f0ccd1",
+      "en_sha256": "6406ded12d6d8f65cf1e41fb82fb2ae0c3783e159c95ff0842f77180e9a9accb"
+    },
+    "dataList[id=63].content": {
+      "pl": "Wyjątek.",
+      "kr_sha256": "a9e7c907de2b60573aa63e8930c9aec6853c7ee71c45aeaa9300e808b6c23165",
+      "en_sha256": "930e02c2a1ff47ffa7c73ae3c536766a7dc538ff8a220763a17523b2b30154c3"
+    },
+    "dataList[id=64].content": {
+      "pl": "Uch…",
+      "kr_sha256": "d77446cc87f8c55bae06a71624ad15a218c4ee4adea0b46cad10e46d1e290c6b",
+      "en_sha256": "90cff8da2d996e0f91b2ca97b5f03faf95f8870bf7ca18f0691b989b083704a1"
+    },
+    "dataList[id=65].content": {
+      "pl": "Uuuch…",
+      "kr_sha256": "39686c4adda93ed7d41fdefdfe7fff5a1e3eb0c2f8d39c185db821036ca765a1",
+      "en_sha256": "46cc2a4b92688c1bc110d7c0a0845c4013691c8a953f7401891de67b3c390952"
+    },
+    "dataList[id=66].content": {
+      "pl": "Hmmmm…",
+      "kr_sha256": "f873971c749268a60a3cfdd169650c67237b652bc0906142753c545155a85750",
+      "en_sha256": "06e55e5818af31b28c1ed8b88dc2562d767b4595556d00fc45feb31aca1e995e"
+    },
+    "dataList[id=67].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=68].content": {
+      "pl": "<Naprawdę tego nie znoszą…>",
+      "kr_sha256": "576dd2de2e26bd53b2834194c101376a6c3f972668298f9412552431b4c77f01",
+      "en_sha256": "a6b932b7611704b2a7232da0994a357d195b00e00918bb282dfb7606d0381cf5"
+    },
+    "dataList[id=69].content": {
+      "pl": "Innymi słowy, nie da się ciebie pochopnie sklasyfikować, więc nie umieściliśmy cię w rankingu.",
+      "kr_sha256": "7af9dce3ade625d80ecddcc50c30206e11f1fdfb7abc72d4d2ab9ff3884f29ba",
+      "en_sha256": "f83dbd9b9b7798bc21fb9e90323a894587ea8241ecced245b7a5552f550d395b"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ho, ho… I jakie wyniki?",
+      "kr_sha256": "2f5433dd4036b9cba43ba9260eb94fcb41600b7fe6dc5d8f15eae8cce5392827",
+      "en_sha256": "d53f2c556f1d116672e0a25751768501b4fc0fca4999426fbaa09c18d43fdadd"
+    },
+    "dataList[id=70].content": {
+      "pl": "Powiedzmy, że masz potencjał.",
+      "kr_sha256": "0ebcba2ffc68c385ee86977c48ccaf16e5e19b7316f0468685c5423af6958f80",
+      "en_sha256": "7685168ac30718b59cd294c331def96171598c66ce1d3e1c2dd4a3d9782425a7"
+    },
+    "dataList[id=71].content": {
+      "pl": "Czyli… jak ten potencjał dobrze się ujawni, to mogę być pierwszy?",
+      "kr_sha256": "0c938c6828e3046d4ea417ea2ee572fdacc0347f9595882e2e3934b3b448f462",
+      "en_sha256": "0dffe1ecd63e1718e724d5051595d0619333b9b08fa95d058828233515d0e557"
+    },
+    "dataList[id=72].content": {
+      "pl": "Równie dobrze może być odwrotnie. To w końcu tylko potencjał.",
+      "kr_sha256": "0864e8473e666baf2fc8ceb0dd701a524ccd328884e051990746a2020f967223",
+      "en_sha256": "f3be726c16db86005fdb06c3aae8be674e5f0c71efcd671a8589ecfa5398fb0d"
+    },
+    "dataList[id=73].content": {
+      "pl": "Proszę się tym nie przejmować, panie Gregorze. Czas pański kiedyś nadejdzie.",
+      "kr_sha256": "a461fd10977adb85ae766bf768f51d89b6a139f3355c73c1af490a7b52675e6a",
+      "en_sha256": "1aede1888283c32805086672faef3357d0402ba4a8e7b484431630c1ed70b51e"
+    },
+    "dataList[id=74].content": {
+      "pl": "Jak pociesza mnie akurat ten z ostatniego miejsca, to jakoś tak człowiekowi dziwnie…",
+      "kr_sha256": "83925a46864d909669ebbab7f029cc58ce0af1e98e23b10cc1f932885375b2fd",
+      "en_sha256": "012144103cd55768664a10273745b2eb693b116bc35be832070f99f78b81125b"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zaznaczę od razu, że wyliczanie ich nie ma właściwie większego sensu. Jak wiecie, wszyscy jesteście siłą rzeczy przeciętni…",
+      "kr_sha256": "cacbc424892a6e794f640f4ac712be3c85d173e1414eab3353d8e2a266458ebc",
+      "en_sha256": "d1d2335cf0b5ee4db29d58fcbddc6ea97fe27f504d33e9f7afb29f0162f846c6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ma sens! Trzeba wiedzieć, kto tu jest prawdziwym szefem!",
+      "kr_sha256": "bb2e02eb62a79563db9c0334929ba5c553074ce66af7938e869a641c59a7d28f",
+      "en_sha256": "a11e55ca81bd64dcad459072db1a8fd7cfe1a86b2c062503548a729eeceac244"
+    },
+    "dataList[id=9].content": {
+      "pl": "To wprawdzie tylko hipoteza, ale gdyby z jakichś nieuniknionych przyczyn zabrakło Kierownika, czyż nie powinniśmy wiedzieć, kto ma prawo przewodzić Grzesznikom?!",
+      "kr_sha256": "9192b4b0a0a1f45e8997188f9fd14acaeb8a961604b5b3d4e257ca3d15f654c4",
+      "en_sha256": "13130ffc6cf39489ccbc09fff2dd481abebeca662496abf40cef59505a296f09"
+    }
+  }
+}

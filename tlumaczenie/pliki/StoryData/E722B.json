@@ -1,0 +1,194 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Biegliśmy przed siebie, dokądś.",
+      "kr_sha256": "925957e3ec7c81a650e053b9f2d2f092aad26694f686900564d02a6dd81ce311",
+      "en_sha256": "240c09a466b2f85c820063d0845128e57655519418a649663bc5238958640e14"
+    },
+    "dataList[id=10].content": {
+      "pl": "Mieszkańcy Zaułków zrobili się ostatnio strasznie śmiali. Dawniej, kiedy przechodziliśmy, zawsze leżeli plackiem i trudno było nawet zobaczyć ich twarze… Jak dobrze!",
+      "kr_sha256": "65cd97cb3c0c0766c0ff24ff5cd92754f2c52ecb523af32a8dea7bc47922138a",
+      "en_sha256": "fe1895d2e9123cd97e8cc5526d61be48ad26de05c8e2ffdfc23e7816095e7b14"
+    },
+    "dataList[id=11].content": {
+      "pl": "Gówno, a nie dobrze! Ile jeszcze mamy iść?",
+      "kr_sha256": "5bed44204300317cf22eb7c0ffd6448742f3af8253c277b1b244eb582421ac25",
+      "en_sha256": "55326ca388661335891da899787239ab303fe17de1f4068a10c7e4cffc3b55ea"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Niedługo dotrzemy do gospody, toteż nic się nie stanie.",
+      "kr_sha256": "871b7a2cda161bc8ca385e274c33613fad904af952d82cf3d978ba94f61ea7e4",
+      "en_sha256": "a3a4a70804e79108f876dfa75875f0118aa5b9a3051ace6f5f775a378502aec6"
+    },
+    "dataList[id=13].content": {
+      "pl": "Twarz przewodnika, z początku dość zaniepokojona, chyba się uspokoiła.",
+      "kr_sha256": "a6f15bd9181a2e0d38edc848e22321be9426618673f0af0c6f5b3d4193bc7b3a",
+      "en_sha256": "0954b237314bfe131193d9f88c04fd363f6301214d17867d9f8360f9c68f44ca"
+    },
+    "dataList[id=14].content": {
+      "pl": "Czy to dlatego, że przywykł do napaści, czy może…",
+      "kr_sha256": "79975e17ea4a6e129de112e15db4fa886f75f037f30da1447e638e05da624acd",
+      "en_sha256": "4d32357cf2ed5c344e63d98263032d2412bb534c7989bf868bd940d094c6835c"
+    },
+    "dataList[id=15].content": {
+      "pl": "A właśnie, od dłuższego czasu tylko gospoda i gospoda… Co to w ogóle jest gospoda?",
+      "kr_sha256": "58219c54c73f9f5487fe307ed5727df341e07dc197e902820043d0ab45d26509",
+      "en_sha256": "181f811ee5cbbe560dbf45a637dc8e64572d14db9d50b9042eca68b64706dc92"
+    },
+    "dataList[id=16].content": {
+      "pl": "Pewnego rodzaju przybytek noclegowy.",
+      "kr_sha256": "6c860c74dc29a7fcbab4e6761b864fc80d54f49d3b4bb2752123088084c847af",
+      "en_sha256": "25ff3a971f4be2bb8ca01897d9c89a0ed408e4dc34f99dbe83128413f662ba31"
+    },
+    "dataList[id=17].content": {
+      "pl": "Noclegowy… Czyli hotel?!",
+      "kr_sha256": "5a51b3ae2cccccfa6dfb4b4c54ff7eee31dea3b858c48fb7d52e3df3af0a5f4b",
+      "en_sha256": "2542d2a4f5d3ba2d4b224b2263ca79b4764bba8fe97a40929d46d6fc41b84337"
+    },
+    "dataList[id=18].content": {
+      "pl": "Hi, hi, to pewnie całkiem fajne miejsce? Może nawet dają powitalny poczęstunek jak w pociągu Warp?",
+      "kr_sha256": "31ed89e71f72e13d4f91a22418194eaeac941520a02f1b4bf7a850575fc4ce54",
+      "en_sha256": "12ddd246abd6102a1368b178517cf873df5c94ca477035fbc69c89d57ec76bcf"
+    },
+    "dataList[id=19].content": {
+      "pl": "Tego to nie wiem… ale w gospodach chyba zwykle sprzedają też alkohol i jedzenie, więc może da się coś zjeść.",
+      "kr_sha256": "e5e9da0964d54bdc7521deef874ec305ee319f250d39a4b7de6153e4ed312af2",
+      "en_sha256": "a81d9ea103272c3147980294d3e1b23f59ee228395f344c2e4f2c00b3bc3b2bf"
+    },
+    "dataList[id=1].content": {
+      "pl": "…odpierając po drodze nieprzerwaną paradę wrogów.",
+      "kr_sha256": "ce8eaa2825b094cec8b31a12815cd39e2b4f93ea7dbe368bc0e345689fa06abf",
+      "en_sha256": "3b4716d42e3cf24b05b4224fab3330f333145f7aca468af0b8a44900ce53c177"
+    },
+    "dataList[id=20].content": {
+      "pl": "A tam… uff. Tam nikt się na nas tak nie rzuci?",
+      "kr_sha256": "b1b2aa51561772e16d474a53c8d2a959c5c7d2dabddb2a2be3adaf3d4482b8b2",
+      "en_sha256": "5506c278ca5b665bb83a8d754651177f8a1a701236fac0a28b13cbedddd89061"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nietykalność domostwa. Wiadomo, że bijatyki wewnątrz domostw są Tabu, ale w Hongyuan jedynie w tej strefie i na tym poziomie.",
+      "kr_sha256": "80d6002a9261e7b7d0ea855d62bda832bb9551531763f0fc59453d9501b0bb99",
+      "en_sha256": "3f1aedd1dce2e200331594942aeff97336c5c95b600e2c900dc59e4d0236ee9d"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tabu… Tedy możemy choć nieco odetchnąć.",
+      "kr_sha256": "d4f686a2923db889644ce4e3519e7e0fafa1c92b36077d7b7834ae2cbaff5237",
+      "en_sha256": "88f9ae8f3ec6352697da0e5bc029df053abb494ca8f8d3b5df8ecceb7ddff756"
+    },
+    "dataList[id=23].content": {
+      "pl": "Faust, jakby usłyszała kompletną bzdurę, drgnęła brwią i obejrzała się na mnie, ale… zapytam ją później.",
+      "kr_sha256": "62a909172bd040d5ee9b7710ad84ae5528872ea334012a879e99ee4821e82261",
+      "en_sha256": "6b70bf18aabab4432ea17b0656af37d203fd126dc3905b2c44606c0624226407"
+    },
+    "dataList[id=24].content": {
+      "pl": "Też coś. Skoro mają wybierać głowę rodu czy jakiegoś tam przywódcę klanu, to niech się wtedy tłuką…",
+      "kr_sha256": "d2b6b763e4f5952aa8082174a2dc4fd5cfa711361f3dcd9c61be9f6bfe724401",
+      "en_sha256": "f16832bd7c2ddb13fa0ea03b5825fe452e5064e193119ac819b81d400972969c"
+    },
+    "dataList[id=25].content": {
+      "pl": "Bo wtedy będzie za późno.",
+      "kr_sha256": "97ab4f521eeda0ed5707dd44f66e7130a706687cdf2caed09ea319ab0814b8b7",
+      "en_sha256": "b7d292fd41c1972f69e557b464cf014c6d496002593ea7802139dd60146d09ca"
+    },
+    "dataList[id=26].content": {
+      "pl": "Hm…? Za późno?",
+      "kr_sha256": "b9553d938e8047f4b7cf5b604ef47638be11444a7a0881dced67e3920266909d",
+      "en_sha256": "481c469e17a37bd45ca99e8d8a67abfadfcd773f38b77f49ebd7007b2707d1ee"
+    },
+    "dataList[id=27].content": {
+      "pl": "Tak. Kandydaci na głowę rodu na pewno… przywieźli coś niezwykle cennego.",
+      "kr_sha256": "6dce9d30ee60c91233db5b51c868705684b591989e5bc5994de04e57277307e8",
+      "en_sha256": "014d6f3316a53bb486919e15e6d3f28dbaf8bbd729167ef11e353b83ac635b77"
+    },
+    "dataList[id=28].content": {
+      "pl": "Dobrze by było, gdyby każdy wierzył, że to, co sam przywiózł, jest najcenniejsze, ale…",
+      "kr_sha256": "24e949d3b2bcc16a986493d09fe14cd6a4c963e2da459a2d0ce9cf360b5702d8",
+      "en_sha256": "92d2b98bdfba674284efe52f6fd76775eb42379262fb36458148234853a3eb35"
+    },
+    "dataList[id=29].content": {
+      "pl": "Pewniej jest odebrać to, co przywiózł inny kandydat. Bo może przywiózł coś cenniejszego.",
+      "kr_sha256": "4d323ce54f2b88a4268ce912d3b19a4dc160a4cdbb56d4368b9e2e3b9b78cf8d",
+      "en_sha256": "ec1359b1385eb70549f124acbfdc1a3585011a25e969bdc896ba5cf4cf6da17b"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ej! Mówiłeś, że dalej będzie spokojnie! To co to ma być?!",
+      "kr_sha256": "29bb2b37892149025eccfa37d1449747fcc8d644d47aa7ee51062112d40dd91e",
+      "en_sha256": "191bfa405ff5a42e51e60c180c399eb552d54589b736524264311d50c7098aac"
+    },
+    "dataList[id=30].content": {
+      "pl": "A przy okazji~ pewnie myślą, że wygodniej będzie odebrać mu też życie.",
+      "kr_sha256": "e1e4802dd38f717272674f9f206c6eef519193bda506bdd7feec23582edd527d",
+      "en_sha256": "aeab6ebca5377235f50b2aa92db2ee9b8406c8690859c5a98550bd723491b83f"
+    },
+    "dataList[id=31].content": {
+      "pl": "…U was w rodzie zawsze wszystko kręci się według takiej logiki?",
+      "kr_sha256": "09d17cc7668653f559b57968b39e746e987ac7e7b7e1dd5f26971582e1b58db8",
+      "en_sha256": "f2bf7ad175b28dffc951cbb6869a7edc992004de6e35a572338b2d55769f6356"
+    },
+    "dataList[id=32].content": {
+      "pl": "Hi, hi, w innych domach też chyba nie jest specjalnie inaczej?",
+      "kr_sha256": "fa3d0cd90e20988bd37d1106430774cc05c15ce4c6e9a4089cddccea97596810",
+      "en_sha256": "0645e2805ac3428b926b5bf8515509bddebe5b304ba8dcf28297f0b12397335a"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Tch.",
+      "kr_sha256": "7090064ac0e4cd7bda853958e5aa63e8fbcceed0fa8bcf241497c9dc998df6b4",
+      "en_sha256": "48dc6e6c66b96736621647715227e3fc9f8530e0cf05c420bfa277413c3727ab"
+    },
+    "dataList[id=34].content": {
+      "pl": "Najuniżeniej przepraszam, że uniżony sługa wtrąca się w pogawędkę, lecz…",
+      "kr_sha256": "d0177aa5cb502e1f78e0afc1c6fe05ea2421a9d56ee3ba0065c69e0182af06c0",
+      "en_sha256": "d7a7982920f49c16cef73edb0e22c0ff87e85ebd7bc06561b764b00be36b4daa"
+    },
+    "dataList[id=35].content": {
+      "pl": "…jeśli nie przyspieszymy kroku, państwo mogą mieć kłopot.",
+      "kr_sha256": "f4de07f4bf853753704d235962ba3eb032817547720384b9d0c22611d6be2ac5",
+      "en_sha256": "027eb49cf085208249b1e65b4a29611d889ca326ef3232c1baef8c52be876adf"
+    },
+    "dataList[id=36].content": {
+      "pl": "Mówiąc to, przewodnik wyjął zza pazuchy zegarek i na niego spojrzał.",
+      "kr_sha256": "5f7d61dca0a64ea81715c8695a2ebd359b167f81d9d6a4ec445931c59ab752eb",
+      "en_sha256": "b1b56b35a5efd968e26a36afca85dc7fbe64c461c760907d0947d196c7d72074"
+    },
+    "dataList[id=37].content": {
+      "pl": "Bo na zewnątrz zaraz… zapadnie noc.",
+      "kr_sha256": "8d71535c8e211dcacaaf169adeeaaac467ea3794c9350546225d69bd26709405",
+      "en_sha256": "1ce46499fa41ae0707d96865b45cb00d77e89497524cee27360660e6eb103dd8"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ponieważ poznano jaśniejące oblicze panicza…",
+      "kr_sha256": "632113c4f4c3bf5c13a2088e79ce8237b9b288c7d7995591974662a990334094",
+      "en_sha256": "16fcfc38fac4708e71d6bf65f9f72828dddf62f3a9ba3f4ea0db8ef7bbfb47c7"
+    },
+    "dataList[id=4].content": {
+      "pl": "Czy nie weszliśmy w miejsce, gdzie nie ma żywej duszy? Jakoś ludzi jest więcej niż przy wjeździe!",
+      "kr_sha256": "b0ac55bd212874b4e48fd70a911c637fab8a3dca06d418a410b6c07dd1e8e745",
+      "en_sha256": "509b83b7ccc4ff214f8b1fddccf985af4efadcf90664663f889a5682ba610902"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jak mówiłem… oblicze panicza…",
+      "kr_sha256": "e9fbf40fc58b6787376f3ef20d9bd5c27728eafe75d540fbef83de32fa2f4ce7",
+      "en_sha256": "0a9d00aa1ffdb337091867aa75aa53fe1eb36c72b7db35c69bd3f51047a64347"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jeśli już się pan tłumaczy, to niech pan chociaż urozmaici repertuar…!",
+      "kr_sha256": "9aa70d2192b4f9f106ab45431225a87ca3394496f11646de567fa7e633c8fca5",
+      "en_sha256": "14efdd5e936fe4ba57f6941b2da7bf515fefe5232b2c256d0e5add1bfd373de8"
+    },
+    "dataList[id=7].content": {
+      "pl": "Napastnicy należą do różnych grup, więc ten człowiek chyba nie całkiem kłamie, ale…",
+      "kr_sha256": "fbc5af687a9ecd3011d3e482af9cbd88d77ae87f8b9b7cced656e7fe4a096a96",
+      "en_sha256": "3f5069133b1431a95f1bebf63eac032d7d6e0c05b5fa9d48217bf80f8874e5a5"
+    },
+    "dataList[id=8].content": {
+      "pl": "Outis też zmięła trzymaną broszurę - zakłopotana, ale najwyraźniej nie mogąc znaleźć żadnego sensownego punktu zaczepienia dla podejrzeń.",
+      "kr_sha256": "47b95d8a1b3f7fdd18b5020afd2301d8f7bc8d676ce77a9dc8140dd53f81dda4",
+      "en_sha256": "8d594810e730726c1ce1686df06f6070aa371baac9b384f1ec8b355d6cb99c0a"
+    },
+    "dataList[id=9].content": {
+      "pl": "Żeby ludzie bez żadnej przynależności napadali na członka rodu Jia…",
+      "kr_sha256": "a71643c8722f7aaa9ccf763f6695cffea4db0e2faad546283988d1f810a77852",
+      "en_sha256": "aac8849eef6feebb0d500f3f4e119d545b1ec7b7a7550d10529cc8ac968eb524"
+    }
+  }
+}

@@ -1,9 +1,364 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pewne popołudnie, kiedy do kwater sączy się nikłe światło.",
+      "kr_sha256": "fa2c45062de4abb747cf556b184e0254ccfaa047518b50203188ce358f21e82a",
+      "en_sha256": "efa280b4fd51c5714856fe5457c572d00f173e1e581059895b3c3f4f37c84a6b"
+    },
+    "dataList[id=10].content": {
+      "pl": "Zważywszy na usposobienie Hong Lu, wydarzyło się coś zupełnie nie do pomyślenia.",
+      "kr_sha256": "6f9c5162b2a521ea6b2b285cf70137edc64e0ba806e7316f40dd5b1d1601f9d7",
+      "en_sha256": "12060db0cc7616e05caded2f7871c152781e0a0c13187ba79b9025a417ab5d33"
+    },
+    "dataList[id=11].content": {
+      "pl": "W zwykłych okolicznościach nawet przez myśl by mu nie przeszło, żeby na kogoś warknąć.",
+      "kr_sha256": "7b9afed47c0615c00e68df7ee7afc87be40f29963f2749e05f808babd8b6d1be",
+      "en_sha256": "f8328f7c2eecd97cbff00057f1f373c47d1f1d9e0ee6cbd3be391c97afe95ddc"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tak, kiedyś patrzył na świat z obojętnością, z jaką patrzy się na kamyk przy drodze, ale…",
+      "kr_sha256": "a44809fa09d12dbefeca92e7e10209fe31c94925cfe1879dbc2a1668e1e0816a",
+      "en_sha256": "32b8285ac0b138fb0c7a223bdc998d80b2fcebd651cb3317f5bd98b5761a1ca3"
+    },
+    "dataList[id=13].content": {
+      "pl": "ten Hong Lu jest wyjątkowym dziwakiem nawet pośród niezliczonych Hong Lu.",
+      "kr_sha256": "ec42fc9306d61887505cc0a95fa8e72ddae8c5e044bff6e4df8055a1b06b08db",
+      "en_sha256": "a7b854023df49fec465866ec6845bb4cbc4f9b81f14984f7e67c5ac4916cd835"
+    },
+    "dataList[id=14].content": {
+      "pl": "To jego znikoma możliwość: ten, który nie przyjął śmierci i przeżył, choćby za cenę zabijania innych siebie.",
+      "kr_sha256": "bc72892b2b05a1e702b7b66becbb91703ccc817000ff8acf6f5b49d48b34861d",
+      "en_sha256": "596caa74b3db1802addf66b4c1d95edfbba76b3ece867f66903de307aaf666ce"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Przepraszam. Nie dostałem jeszcze kolejnej porcji leków.",
+      "kr_sha256": "aa9e6b212ed1d91cb8b4403da1c9707bf3fe98d25465c0b2eb93956c6e539423",
+      "en_sha256": "cf1f9f518a58223c904b1255d1c4d40a55b0196dbb3d238a1e5bcf6181f9b56f"
+    },
+    "dataList[id=16].content": {
+      "pl": "A jednak w jego przeprosinach brzmią niezmienne ciepło i łagodność.",
+      "kr_sha256": "c1ea39cc9c1f33da1985c870c82cc75863e7e2a30f5aa27e6c04b7aa9d18c161",
+      "en_sha256": "2e1e6e65c1924b60ff9d3a9f606cde1a9ef4ed3589f6dca247f65ef567cfa08d"
+    },
+    "dataList[id=17].content": {
+      "pl": "Choć dręczy go nieustający ból głowy, z natury wciąż stara się być dla innych uprzejmy.",
+      "kr_sha256": "d1dd851233228bb2715469e72f93a9c9c0ef69de7b01b29ae1b0d5135595a727",
+      "en_sha256": "be354f5bc19686eda7888758e3c7924b4409efb4a9346b2379f0cffe70e770b6"
+    },
+    "dataList[id=18].content": {
+      "pl": "Daj spokój, za co ty przepraszasz?",
+      "kr_sha256": "60612d5d09e99c52b75f1688ba92fb17a4a1ff5ecdd1a2c723019c3c4541209d",
+      "en_sha256": "341c01d2bf406f5e621fc8920599f0eca640a6142540a86f7db4e6c7cfdceb38"
+    },
+    "dataList[id=19].content": {
+      "pl": "My, Renifery, wszyscy wiemy, jak to jest. Też mi coś, że się trochę zirytowałeś.",
+      "kr_sha256": "74de143b62207121c2b5e001b4adba95ff4461b596e2cdbf086b1d3e1775b18f",
+      "en_sha256": "f6be02dc97720064ec6cff200dce84c7e4c4936a57069a718d06ee6431d32a40"
+    },
+    "dataList[id=1].content": {
+      "pl": "Hong Lu w milczeniu czekał na komendanta i spokojnie słuchał paplaniny towarzyszki z Reniferów.",
+      "kr_sha256": "ab217588e5f03b15904ef55538ff164865ab7dc6cf659de85cd87cb336f73662",
+      "en_sha256": "c29119215338f751b6d155d366929e9d0b8daf5bc9455c751fb1a743bf7da2bd"
+    },
+    "dataList[id=20].content": {
+      "pl": "Pustych fiolek po lekach w pokoju przybywa… a ta nerwica ani myśli przejść.",
+      "kr_sha256": "08fe4a19b880c8a63026bd468814c1e3dda922ab01768fb57fda407b340f3ed7",
+      "en_sha256": "d870fdcad0c7b126e9b07c1392c5c5d3fb947a51a73943aab23b04420c99a8aa"
+    },
+    "dataList[id=21].content": {
+      "pl": "Akurat gdy Hong Lu miał lekko skinąć głową na utyskiwania towarzyszki z Reniferów,",
+      "kr_sha256": "4bee5709fadb4dcc5bfdd9e9a7264481db723a4c353210833bf76f1286faab1b",
+      "en_sha256": "09e00f195c0541cd52a718f1969f3506b34f746f14d8e18102cd62776bdeaba5"
+    },
+    "dataList[id=22].content": {
+      "pl": "drzwi kwatery się otworzyły i wszedł komendant Stada.",
+      "kr_sha256": "dccde220caf8939b4bce50037ba43d84d4f7061dcb9e92ce019fbc11a2443da7",
+      "en_sha256": "d3acb7879b2979488cad0ff4406b8862f91e0103faeed04b14a91ef7d8b50a19"
+    },
+    "dataList[id=23].content": {
+      "pl": "Hm. Po minach widzę, że nie dostaliście leków. Dopilnuję, żeby przydział dotarł przed zleceniem.",
+      "kr_sha256": "805c8c1f683b746d0c9f7933044007b51c4f41533f23b0a1d3f9efe300c92a18",
+      "en_sha256": "f9b6e68ca963acab3b3753ec11f2c8df887d30a4d92291e33e0748afa3ea96ce"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ojej~ Dziękuję, Komendancie.",
+      "kr_sha256": "36765e6a6d321e000c126aa2f317f4dd3948296e94148b144aa876117f606d07",
+      "en_sha256": "de42baa11d0b2aeffa39b4d38254efcc9c40abf11df9fb2e40a715cb15adc55c"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Mówiłem chyba, że jak już mówisz takim tonem, to przynajmniej rozchmurz twarz.",
+      "kr_sha256": "7005fc7deeec05950a2360fc2eec712f8f0306eeff732dec11f17f49c6c36cd5",
+      "en_sha256": "2772245c0a9c2cafb24d0443d34af89e28e1c8e98fa6978a14bc7413f55115b6"
+    },
+    "dataList[id=26].content": {
+      "pl": "W każdym razie… zgodnie z zapowiedzią przyjęliśmy zlecenie na wojnę zastępczą.",
+      "kr_sha256": "cf6d0665879447797a998fdc205e09590c4e8cedf9831f9b9e0e4567d257637e",
+      "en_sha256": "045f7676caa68308b47b46f48c950dc5c8c1770eb26ebf783a823254e6148f10"
+    },
+    "dataList[id=27].content": {
+      "pl": "Zapłata jest mniejsza, niż można by oczekiwać przy takim ryzyku, ale…",
+      "kr_sha256": "aaf821b0577b9bc239fab0fb34e78a0fcb2c760c0f2345cd73efed71180c4f16",
+      "en_sha256": "d5e9724715c485010aebdc94488d2edb1dedd0e3d75c64e008cdbca1dc2a7721"
+    },
+    "dataList[id=28].content": {
+      "pl": "Odkąd upadło L Corp., nasz pewny sponsor… 4. Stado nie może przebierać w robocie.",
+      "kr_sha256": "6db31911044f81ddeb0fb2f6d0b5db4ec49a9b88e76841c6842b711987e986fa",
+      "en_sha256": "86fcb91375f6425284abc186730c91993c054da34241b9e98d275c4b8958dc4d"
+    },
+    "dataList[id=29].content": {
+      "pl": "A skoro przyszedł pan najpierw do nas… to znów Renifery idą na pierwszy ogień, prawda?",
+      "kr_sha256": "2157334b993ca236a46a0ac9d332cde68cfd1e5e6d8c9f18319d67e3748a3c70",
+      "en_sha256": "e08f1eae2fe780083a563225aa1081d7483a8afcac16f4fd3158250f6403d572"
+    },
+    "dataList[id=2].content": {
+      "pl": "Podobno jeśli ta wojna zastępcza dojdzie do skutku, odbędzie się w H Corp.",
+      "kr_sha256": "dc03776a493cb22b4ea0bf0045b634adb01203a4064ca1555dab44101ded58f4",
+      "en_sha256": "9b98712bdf0e8de8ddc14984d64da8ea15b87e2d1e92d498461533d171c98166"
+    },
+    "dataList[id=30].content": {
+      "pl": "Tak. Zespół Reniferów wchodzi pierwszy do wyznaczonej strefy i robi porządek z ludźmi.",
+      "kr_sha256": "efad854ccb5a46b3687ebef9afb27f69e213361efcc6eb929a61ea59959204d3",
+      "en_sha256": "d23890078fff861bf46ba5cc6488b4713cc1783396f9b6a0b96fcc95fd9e73bc"
+    },
+    "dataList[id=31].content": {
+      "pl": "Podobno Zespół Reniferów 2. Stada ostatnio wchodził jako drugi.",
+      "kr_sha256": "c473de59079c35abe9ae4112a72d92c17b0bf9a886757bb751ed467d15a3788b",
+      "en_sha256": "abb9a572e2a9aaa608cfffe0935280976dadc065c062f092487a4ac20b44fe43"
+    },
+    "dataList[id=32].content": {
+      "pl": "To… podobni są tylko z wyglądu. Mają inne skłonności i inny sposób walki niż wy.",
+      "kr_sha256": "bec59f1e1a3c0f6df3f08b1a3ed6b0b076db6138369986460a363e3ef6a1f6d1",
+      "en_sha256": "b46fff2b770acd6d495f594390387f64113b50a0f6bee02140a116173f025212"
+    },
+    "dataList[id=33].content": {
+      "pl": "Kiedy ktoś wspomniał Zespół Reniferów z innego Stada, komendant zmienił temat i wrócił do odprawy.",
+      "kr_sha256": "ed3c27720930885ab94c8a183154ccc9bd5be26570460ca58105c551572893cb",
+      "en_sha256": "fcc7e9fa70c5cc7fc959161341f1c6837dc121ec4bbccec7f3ebbce125cea5c3"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nawet jeśli wyglądali podobnie, zespoły z różnych Stad były zupełnie innymi zespołami… więc to naturalna reakcja.",
+      "kr_sha256": "f9d8bcad98b739c23de3c574b154eb0eb14f4a31476898e52cf40c5b3d8382be",
+      "en_sha256": "76937475530806e73fdeb2bdd3de31b2f9ef6ea87e64c262bf91d38062b86644"
+    },
+    "dataList[id=35].content": {
+      "pl": "Potem Nosorożce zajmą się obiektami, a Króliki dokończą robotę.",
+      "kr_sha256": "7a16f6285a7abf126baa9e65f091f416dc1d721b0c8536de86eb92363bee6257",
+      "en_sha256": "0549cb06596ee12eeae733775b6971e881a9b2247534a613390e961cb83fc09e"
+    },
+    "dataList[id=36].content": {
+      "pl": "Czyli wystarczy, że oświetlimy wszystkich jak leci.",
+      "kr_sha256": "0b59872d1e0ff2e8529820e307a2ec63b75cb23649f065ec8ec55f8ce668d2fd",
+      "en_sha256": "f913f71cf877c55dd73977b21784fe72d1ccfeb97eb64ba40b4ec20895168a9c"
+    },
+    "dataList[id=37].content": {
+      "pl": "Udowodnijcie, że jesteście coś warci. Chyba żadne z was nie marzy, żeby trafić do wybicia.",
+      "kr_sha256": "38c3697424b478603a32ecfa15002af1ae450cdc201fbabdb4ce60956f39b149",
+      "en_sha256": "d8da200a1eba6ec2b111ab1a4ef3fc54e33eddb51df1afd1d2b149606772a191"
+    },
+    "dataList[id=38].content": {
+      "pl": "Eksterminacja strefy.",
+      "kr_sha256": "6746028ce04e0194bded442bb9b817fe789bb6ea0d04ffedb0b1e42664433101",
+      "en_sha256": "84bfc607a20bfd7a8f641042a9bc32348d9b1d8aa5d5d50df370215bfe431727"
+    },
+    "dataList[id=39].content": {
+      "pl": "4. Stado, obwieszone wadami i warunkami tak, że nazywa się je kulą u nogi R Corp…",
+      "kr_sha256": "d30c05026d0279886eab41e5308b3686ef4c84d65b7fe6262fbc8a564ce32aa4",
+      "en_sha256": "723deca80c67b71f8d2fd21c0be0645efc7535ce8a95b5d179fc37f3cda2bea7"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mam stamtąd broszurkę… Chcesz poczytać, Hong Lu?",
+      "kr_sha256": "a365b8ffc48d6b94869e62e39dd00318463dfe17ba2c479a49a3d4962c033124",
+      "en_sha256": "330eb4155ecd798956e310eb0252d7de0ada39627b6878a1b1a6a539fb938a19"
+    },
+    "dataList[id=40].content": {
+      "pl": "wciąż jest jednak w cenie w swojej specjalności, czyli eksterminacji.",
+      "kr_sha256": "c7fb14ab6955e892d62b95ab77e14e40a79f1bca8e47cda85944ef349dd3140b",
+      "en_sha256": "c0df8c50004c2c0b420f66fd69152a20948d61029709c45e2a81dd88ecd1f30e"
+    },
+    "dataList[id=41].content": {
+      "pl": "Hiii… N-nie! Nie!",
+      "kr_sha256": "573e58a4a2155cd3afa5f0493c7fefc38e47ee2ed7d31c6b820183e64b8af148",
+      "en_sha256": "82ca8aabf870188410358858f6ee3c25af582b3576959dfae06fe19429bb1710"
+    },
+    "dataList[id=42].content": {
+      "pl": "W głowie gryzie! Ghhhh!!! Zjada! Nerwy! Mózg!",
+      "kr_sha256": "52bd8735f99f6d599c1893e97f1826c89eca35ad2ccbd1af019156f81fdd5da1",
+      "en_sha256": "2aad6d22b3169c3ab9d6428753323d8d8d8abb7b5b3b7d294fac06c4e998727a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Za każdym razem, gdy z laski Hong Lu buchało oślepiające światło, dziesiątki ludzi łapały się za głowy i popadały w obłęd.",
+      "kr_sha256": "9aeaceca7f0e73f3099acc925b460f5c35aa681e7900c6bd0d8c9053809f5296",
+      "en_sha256": "28fdbc5757b4b99cbfd6b3beb630fc4d4c8b1a5c82581c7a543761d3ed56659b"
+    },
+    "dataList[id=44].content": {
+      "pl": "Straszliwe, pełne żalu zawodzenie. Wybuchające krzyki.",
+      "kr_sha256": "07de3f2864deb66ae1d68856ca897d04cab2255287f4bda36970d6cf3d02b384",
+      "en_sha256": "3aedc07cb89e8601049abf895d17ccf0ce59b666959430aadb4b267c8bfe4915"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ale Hong Lu się tym nie przejmował; przetwarzał swoje fale mózgowe i rozsiewał światło na wszystkie strony.",
+      "kr_sha256": "13b7a536bb305b975e212c3b90e964ed154f07b7e97d0e8940d6a040a69d683d",
+      "en_sha256": "4a8adc1c48700661cf1fd72b30e931fa64b1061ad163afbceb335ee987f05989"
+    },
+    "dataList[id=46].content": {
+      "pl": "Aż wszyscy ludzie w strefie eksterminacji postradają zmysły, choćby musiał przy tym znosić nawracający ból głowy.",
+      "kr_sha256": "5c4474047380524286aeae6cc4c7710490c61ed6e60346e9c2b22bbebe728570",
+      "en_sha256": "d251ef0a8a32d41c6228c34cd4ab68cd41da324ef7b125f330d8486e9e985342"
+    },
+    "dataList[id=47].content": {
+      "pl": "Wasze domy zostaną stratowane przez potężną szarżę panów Nosorożców.",
+      "kr_sha256": "eecdf8edefe04037a7ec98652b453bfbec3117edb155a62ad94d4e56b536594b",
+      "en_sha256": "7107af6fbdca1dd67cd0fb7dbde7113aee7ca2858386728904a639be48db8787"
+    },
+    "dataList[id=48].content": {
+      "pl": "A wasze życie pożrą panowie Króliki, aż nie zostanie po was nawet kształt.",
+      "kr_sha256": "636fefe0920de36f35f44e6255a6a95ca54b78a67ee12b864d25eeb292b7400e",
+      "en_sha256": "028aa7d62b20b93758d2ca40c5c0b31352087b07343515f2b0c9e957fcaca135"
+    },
+    "dataList[id=49].content": {
+      "pl": "Więc… zanim do tego dojdzie…",
+      "kr_sha256": "d0d7043bae054ba0f8b08242f28a0bd2e704b2bceb5a8e4053b9d4562c448f78",
+      "en_sha256": "1b356def239594df52d1958ce4591845cc12e10e3d4c99d0ce1a8909384eaf7c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Hm. Dziękuję, nie trzeba.",
+      "kr_sha256": "99d10fc63205459892fd2713315c19fc7da9f21d6e8ffed33f245f60bacb0320",
+      "en_sha256": "2552d4c6bfabbc038d3d5a54fa9d3932b59bb61c98c0ccd1d24cc005108d62ab"
+    },
+    "dataList[id=50].content": {
+      "pl": "Lepiej już dajcie się ogarnąć temu światłu.",
+      "kr_sha256": "bbe1ca28086efd7f6ed9073266ad6ec7c085c758d02c277c59958e5c1f00f3a7",
+      "en_sha256": "ce37241cc5229178063953d2653d9c6e03e1e82dde7834ff66c1a7190c7acdd8"
+    },
+    "dataList[id=51].content": {
+      "pl": "Hong Lu uważa, że dla ludzi w tej strefie lepiej będzie, jeśli po prostu oszaleją.",
+      "kr_sha256": "2268ebaa219b1f16079f9501bbc869cd4c1fe522cbcd130a656a49351d553a1e",
+      "en_sha256": "f7e707ec7d76c4d70dcabaa94847bc712fe07a2cc5a329ce8b54b206a11c6ad0"
+    },
+    "dataList[id=52].content": {
+      "pl": "Że krzyczeć w szaleństwie, aż się samemu rozpadnie…",
+      "kr_sha256": "681c243e881f9f3fa2dacdedfa86ee3473dc7bc9b167d2d6c73c8e3e44baa36d",
+      "en_sha256": "4f46b68e353a7940f7d52a1960ccad4e31f5b1a1891c9882b2df4aba8daf80a1"
+    },
+    "dataList[id=53].content": {
+      "pl": "to mniejsza męka, niż znosić ból bycia okrutnie stratowanym i rozszarpanym.",
+      "kr_sha256": "6efcd3151074b50c3948729a07fe2445f25fbe4d90235fe3754661f8b019427c",
+      "en_sha256": "435141bb3d5f97f479b9a3d46d1075972164bde01570bee807e878fbb5528040"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ugh…",
+      "kr_sha256": "d77446cc87f8c55bae06a71624ad15a218c4ee4adea0b46cad10e46d1e290c6b",
+      "en_sha256": "a4262a81e3cd36e1af6d1fa130b1878e43a41002a4528f343ad55387dc2d7af6"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ale dla Hong Lu, który nie oszalał, szaleństwo sączące się wraz ze światłem jest najwidoczniej ogromną udręką.",
+      "kr_sha256": "0eb3cdba0e99d9ed1667456998725c6c2017a2cafc599f9c34d17ff6ed769536",
+      "en_sha256": "62e039461d5f38d2c7484ee51960ccbca09829168f0439212fe1ea6ea6250b1b"
+    },
+    "dataList[id=56].content": {
+      "pl": "Pośród nieustającego hałasu i krajobrazu, w którym fruwają strzępy mięsa wyrwanego przez tych, co postradali zmysły… Hong Lu z mocno zmarszczonym czołem złapał się za głowę.",
+      "kr_sha256": "c0d96aabd880ebd5f0a80a3ec9cec784e5f8d646e210cff473cd730ffa888e68",
+      "en_sha256": "f7208d260683b518da55004f21986da4f2923a684e1a61a616bfd78c70a6f14e"
+    },
+    "dataList[id=57].content": {
+      "pl": "Nieustające dzwonienie w uszach. Ból głowy, jakby ktoś dłubał szydłem w mózgu.",
+      "kr_sha256": "36f9fe9fa5a44f0c2e88242fb3e5a6f5a8071ec63414237818c63014af3dbd26",
+      "en_sha256": "c10154b8b528ab3ca613ac48bb5fb8977f54d094165be95c7a0c0f4b44109e30"
+    },
+    "dataList[id=58].content": {
+      "pl": "Hong Lu, z którego ust po trochu wymyka się śmiech szaleńca, ma jednak chyba jakąś ostatnią deskę ratunku.",
+      "kr_sha256": "6a523d479fe7340efc5b0217bf9a5325067091ca4e2a3b3ac3178fc9b682b4d6",
+      "en_sha256": "efe73f9bad532ac3bd7705cc6c0e73cbcba87f827382ab59ad76578289b29705"
+    },
+    "dataList[id=59].content": {
+      "pl": "Cholera. Chyba już nadchodzą… Nie wycofujesz się?",
+      "kr_sha256": "f489e30f5322862d2ef121c64d4b7466f57cf07e88a0f86ee01a08b78028bf28",
+      "en_sha256": "5e55ff838dfccde17afabad7be5207473c81a3e7eeabbede7c0adc2f4d1193aa"
+    },
+    "dataList[id=5].content": {
+      "pl": "No weź. Mówią, że H Corp. jest strasznie gęsto zabudowane i łatwo się tam zgubić, więc jak przeczytasz zawczasu, na pewno ci się przyda.",
+      "kr_sha256": "836ae4835ce24af2e9f49d56b6006639049ec6c7dca54998ed26ddba737caaf7",
+      "en_sha256": "a56c52c5669e0102034b4be92a36dd2f175cda0abfee471262b9ae9577329a69"
+    },
+    "dataList[id=60].content": {
+      "pl": "Jak tu… głośno. Lepiej po prostu zostać, tak jak jest.",
+      "kr_sha256": "c814855139cefb25c9ceee5b22cba6f7e4f5e16a29800ab81aea22127f84793e",
+      "en_sha256": "71be2f46651eab7995787daaa9b11972c90c0d738264d0a9930cb2178fd7fc0f"
+    },
+    "dataList[id=61].content": {
+      "pl": "Towarzyszka z Reniferów spojrzała na niego jak na wariata, ale…",
+      "kr_sha256": "1a662c18f9c3f688f8f4413d8e3acab793ff29c9b36baf18355bb4a5b29d458e",
+      "en_sha256": "326e5ccaf3f8de7e41113817c0a88822a8ce47e9cf758ba62d710520d5c216a6"
+    },
+    "dataList[id=62].content": {
+      "pl": "Hong Lu wie, że zaraz nadejdzie cisza, która go pochłonie.",
+      "kr_sha256": "70f39034c7976950ea98419a5f059e7abb1f110a4ec9fea95809255425065ae1",
+      "en_sha256": "68173eb2c1275a6a18b285e72b949d219be8cfadd240c1d05f0f7087e073b66f"
+    },
+    "dataList[id=63].content": {
+      "pl": "Króliki i Nosorożce, które zniszczą wszystko, nie odróżniając swoich od obcych.",
+      "kr_sha256": "3b8b325cf8e188243dda094b9ca7277646f5b2a2865f8dafdbbad70b2e521467",
+      "en_sha256": "c335982453b008c799d7ce5eb1bc210f1149aa0bd97d6bd0c2064f12efc25026"
+    },
+    "dataList[id=64].content": {
+      "pl": "…Uff. Sama już nie wiem. Jak chcę się wreszcie porządnie wyspać, to może faktycznie tak trzeba.",
+      "kr_sha256": "664a50d300d4e46ec9c71443ac02083abb1c13f72b4c960bdd3575058b9209bd",
+      "en_sha256": "6b16d27cd40d874a68072e260d41ce43e07ee4af0bb7f4000972e620f708d6c7"
+    },
     "dataList[id=65].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=66].content": {
+      "pl": "Dla Reniferów, które umierały i budziły się na nowo wiele razy, śmierć nie jest już niczym strasznym.",
+      "kr_sha256": "820b8d218891ec47e18947332d23882fde84b23501a8f336059dc0a475da3275",
+      "en_sha256": "d53ac55356e0f55c084b7ae45fffca3c785564276e6de4e7484d6e8d17d638e9"
+    },
+    "dataList[id=67].content": {
+      "pl": "Przeciwnie, jest bliższa krótkiemu, słodkiemu odpoczynkowi, który uciszy hałas w głowie.",
+      "kr_sha256": "64809846e0d71523184048895c789c070adc422f18606d0521a5f05e0ddecb27",
+      "en_sha256": "0a7f5581c0a816ba51f9a2f443ec9fb740df183539ff6eb0e073200ebc1b67fb"
+    },
+    "dataList[id=68].content": {
+      "pl": "Widzę świeżą trawkę!",
+      "kr_sha256": "12061297dc940d845106372462d5bcaa81806e8c744b34fdd5a25978cf3331ab",
+      "en_sha256": "f2111a1d7dfb87c5e3aeeb0002f19acd06b6ea84e7203316b7df94c0f1b57573"
+    },
+    "dataList[id=69].content": {
+      "pl": "Ciśnienie w kombinezonie… podnoszę.",
+      "kr_sha256": "f267e45c9c819914484891bbceca6fb5edd55701829806ce028de3d47c312f4b",
+      "en_sha256": "2958b5d7af6dcc69a63c676d07e1ebefcc784885ba933891d47082628faa1ef0"
+    },
+    "dataList[id=6].content": {
+      "pl": "Doceniam dobre chęci. Ale nawet bez broszurki co nieco o H Corp. wiem.",
+      "kr_sha256": "bbf9a2dc5b13625243ce2d3f5af8257ad93e932f017e4dfb6a325c6540e16d38",
+      "en_sha256": "578fbb1dd955610eebece933cc34b4a66f81eee296b359bf64fa0077d6dee867"
+    },
+    "dataList[id=70].content": {
+      "pl": "Gdy zaczyna się zniszczenie, które nie odróżnia swoich od obcych, Hong Lu przestaje wymachiwać laską i zamyka oczy.",
+      "kr_sha256": "dd349e155474180c46ff8e4658a8ebbfd9324b003d5721ec73bcca14dc8344ae",
+      "en_sha256": "8e1c53ee8151f177f0d7d03281a06d59bad3c760321831b8f2f8c1c7dd950b79"
+    },
+    "dataList[id=71].content": {
+      "pl": "Niedługo eksterminacja 4. Stada pochłonie także jego, choć jest swój…",
+      "kr_sha256": "8bbb80a562991b610aac44b3397359e9acf72dc4066c5367273112693661d075",
+      "en_sha256": "8dc4e522dea5bc7fc59ef55d50bb0baa9dc6709e8fbb604970a25116982a7035"
+    },
+    "dataList[id=72].content": {
+      "pl": "i Hong Lu będzie mógł spokojnie otworzyć oczy w upragnionej ciszy.",
+      "kr_sha256": "8fd5ecbdd5d6e01e77f2b76f18ea9e122fd7480c241b47350b17b7d7e4238843",
+      "en_sha256": "a5f8762a39973088db654f45d6fc46a0fbddae545c589cefea66d91956c4eaf1"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale mimo wszystko mógłbyś chociaż przejrzeć…",
+      "kr_sha256": "2ff6616f8b63136003fe934525b2078e8835c6a7bd338f09897098531f312506",
+      "en_sha256": "989c93ebc42bc7eaabd043030476591f40710a8bcd99147fa65aa7d522a6cdf4"
+    },
+    "dataList[id=8].content": {
+      "pl": "Mówiłem przecież, że nie trzeba!",
+      "kr_sha256": "de3b95f769b0816cb493b5cb555904c805a16c2e445999c319ba5e21115079b0",
+      "en_sha256": "2091677d3110e718869e853826acff7a92442a3607614d3adeb4007d5c5db266"
     },
     "dataList[id=9].content": {
       "pl": "…",

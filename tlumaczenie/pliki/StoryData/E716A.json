@@ -1,0 +1,259 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No i udało się. Najlepszy Dział Roku.",
+      "kr_sha256": "6ac035a9151fab5bb5924113b8c4ee22d67a94a5d479835c5056e62c4135deed",
+      "en_sha256": "23153a4efd60b1a67fe57c93cdeabdf9a87e40874a379ea2501fee3b7cd3db29"
+    },
+    "dataList[id=10].content": {
+      "pl": "<color=#ffffa1>Upłynęło też kilka nagród dla Najlepszego Działu, awansów i wspólnych projektów badawczych.</color>",
+      "kr_sha256": "f10c7e1f84a9cb55ab603dedf326362eaede2d2e31ea663b90bbb9fac037c87b",
+      "en_sha256": "41dff36c77bc401140ec430c86d036ea16a79853dd65cdaa9623fe11c3777d44"
+    },
+    "dataList[id=11].content": {
+      "pl": "<color=#ffffa1>A wszystko ma swój koniec.</color>",
+      "kr_sha256": "a06ffb45579608e08176835189a9cf4f569e8e58c8ce1291144319e3bb6c1d34",
+      "en_sha256": "170d3f8905b03def9c6a217c07e3bb7c6d0800707ac5529290e61fb61e4688ae"
+    },
+    "dataList[id=12].content": {
+      "pl": "<color=#ffffa1>Koniec Lobotomy Corporation, który wszyscy dobrze znają.</color>",
+      "kr_sha256": "18feb75ef1ab61546329589119fee682043f55e9393e5a8ba779e1c98078f66d",
+      "en_sha256": "b9feb043c8c8ecfb458f28c4ee180281696db1fe45d32c54e4da16f4068947e1"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ty… my…",
+      "kr_sha256": "e81b86280953571bff2342dbf27597e90b57a386358d0ac829401418ce1e1857",
+      "en_sha256": "17466ed59a5269f06a24953ce72c95d4805b90f982388081c66c905e8348c97c"
+    },
+    "dataList[id=14].content": {
+      "pl": "<color=#ffffa1>Toteż nawet jeśli tego nie słychać, łatwo się domyślić, co ci ludzie do mnie wykrzykują.</color>",
+      "kr_sha256": "60a8aa4fbccb26d454045d05d2e8d3439cf3b1243be64dca226e27f65aff2770",
+      "en_sha256": "9ea0292807cb8bdd7516dce568d8201c2db6b5051507c10a03231bd5732c0803"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ty… nas…",
+      "kr_sha256": "e41e1af814dadf6bacf48daf92710e0cc6ffeb089925ab76b8fb1f0783a74916",
+      "en_sha256": "90fe5e27e9202dbe61fa77fdf72f540e1f0fca5772954a150d234b1603207709"
+    },
+    "dataList[id=16].content": {
+      "pl": "<color=#ffffa1>Nic, tylko nieustające wyrzuty.</color>",
+      "kr_sha256": "9157a356ca2d1ddcc4ca3a7d3a9721747205a09e49fd4643ab8177d5dc085eaf",
+      "en_sha256": "91de75dba2938ced0567cc1c4e5ee6960641ffed96e14ba6f59b1a05899256fb"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ty… nas… porzuciłeś…",
+      "kr_sha256": "b2d077bbcc8b3ae64e9a4a74d8a9bcc5d71347febfce0623b5742b3be5e783b9",
+      "en_sha256": "41e386130a6a2a4604c2fe8a2178df5d50a98238ba1e81c3d29858acfe05558e"
+    },
+    "dataList[id=18].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=19].content": {
+      "pl": "Koniec dawnej L Corp.… czyli…",
+      "kr_sha256": "d8b8c943ef4aabdd6f3d961ff13c38c53b7f157df65801b9b7f46addcf1e7b80",
+      "en_sha256": "9989c0ec3e757667e8e92b0b82976c90b8f57aea1b383a236afffa55d0f134d1"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tak, dokonałem tego.",
+      "kr_sha256": "71c79f18dac4d782237eabdc4391ab171e372a8ccf3f9acb0a5c45d1bad83dd5",
+      "en_sha256": "0e3de2ca73c1f27c291a6a7e6584b0b1b7de11fd5370f7395663ba473b95887b"
+    },
+    "dataList[id=20].content": {
+      "pl": "Pani Yuri… tak mówiła.",
+      "kr_sha256": "e4fd3656d5c5a3915e94249724e2fd587571f8a804f747164f1165691a871bfe",
+      "en_sha256": "55f9e2f151b80dab75e8204c82a1b18ca86c198cd99b27dd1e296fed7b90ca99"
+    },
+    "dataList[id=21].content": {
+      "pl": "Że filia zawaliła się w mgnieniu oka, a pracownicy zostali uwięzieni w środku razem z Anomaliami…",
+      "kr_sha256": "932d2bb1434f063b4a0d4775724da94cc17773af03096a3cd5d3555ce39eb1a8",
+      "en_sha256": "b991dd52eef86dbaf661d27a1bb5107f3f5d80a18a7dd1276b2ef1b34e849784"
+    },
+    "dataList[id=22].content": {
+      "pl": "Co… co to za dźwięk?",
+      "kr_sha256": "2304ff331709083ee1cadf48a6b3f3a4eded8ac34fcac5ec0ab72bed4663765c",
+      "en_sha256": "eb75522d13d3de7fcd8ab396dd0e3b0983c74f9c591179e0ab48bb06d9af8c24"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ja…",
+      "kr_sha256": "9a12b830c2e7b71fae9e96f902689bd6a3c133128e36f8b9c867f88a50a2a7cd",
+      "en_sha256": "fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd"
+    },
+    "dataList[id=25].content": {
+      "pl": "Filia się trzęsie. Dlaczego…",
+      "kr_sha256": "7600c74adf82199fb913c4e15c363bc301b75fa195f40f1a97480da8f32b393b",
+      "en_sha256": "f8920bed0d58fe1bcf8595ae30d62b0e34962d74b2e50ca0a6df5c6e857ea6a4"
+    },
+    "dataList[id=26].content": {
+      "pl": "[Za 100 sekund rozpocznie się zasypanie placówki.]",
+      "kr_sha256": "030acd112989b0903011c12f3556575a70d602a29ac7dd1c11df8c647b959bd8",
+      "en_sha256": "4e67e2e732533bd9337789f46c4d51422a2daa9667b0f608ae050756a4af5454"
+    },
+    "dataList[id=27].content": {
+      "pl": "[Pracownicy, którzy nie zdążyli się ewakuować, proszeni są o natychmiastowe opuszczenie budynku.]",
+      "kr_sha256": "d39067f2314343b870d10aa81688e06032b3b79a1bee9f888d17db960cb87ce0",
+      "en_sha256": "9424fea45d938ab151607a962c51708afbbc618e18fa9657ab57b8cfc39ae056"
+    },
+    "dataList[id=28].content": {
+      "pl": "[Rozpoczynam odliczanie. 95… 94…]",
+      "kr_sha256": "b0bb9bceda1b6700a5cc388d28430ce22fd41badd0a6660ae15d99d5892a07fe",
+      "en_sha256": "0d1010c05cb256c53bd30fe6ace95496db1497ca01232523edec55f149f19943"
+    },
+    "dataList[id=29].content": {
+      "pl": "Przyjechała kapsuła ewakuacyjna na powierzchnię, zostało jedno miejsce, a następna będzie… za pięć minut.",
+      "kr_sha256": "88d1a9e2cc349f08ba8d7107f341bf27b5f1b03e7a86d302b76578875fb1397f",
+      "en_sha256": "ecd210dbb91609a3f156e956891a059d5ac98d4149fad93cc776f74037a1a388"
+    },
+    "dataList[id=2].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=30].content": {
+      "pl": "J… ja…",
+      "kr_sha256": "0c323a83da89a770a4b3dd0f919db787d10c559352410ce3f7ed383a55a2a5fd",
+      "en_sha256": "2a1e41707248988fcd96f43c7c8208ada98dee25c6bf23ba01984cb0437941d4"
+    },
+    "dataList[id=31].content": {
+      "pl": "Słuchajcie uważnie.",
+      "kr_sha256": "8d320cd3523b11985ad38ec4df0298d487027de30fc46c79b6b861ad8d235bdc",
+      "en_sha256": "a6844c7abaa5e21d1ab090af68cba68b73409b048e48b58afc6db29d0411e8e8"
+    },
+    "dataList[id=32].content": {
+      "pl": "Może to zabrzmi bezdusznie, ale w takich katastrofach zwykle przeżywa tylko garstka.",
+      "kr_sha256": "95c99532270888400beee4f6f4ca7c39f6ccd5b25f7142175bf7adf8d67675cf",
+      "en_sha256": "d00bf575dbdf3a75a3febe24b747097b278b35abee2c2e1cf7c29b2a0114adec"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ci, którym chodzi wyłącznie o sprawiedliwość, wybraliby zapewne prymitywną metodę w rodzaju losowania…",
+      "kr_sha256": "cf1a0fd4f67207df52d0c85ab84346c425557411fffd54added8ee21e3ba33d5",
+      "en_sha256": "3e2f5ed9183c241f12c8f493638ec3a1ad65f05b99318cfd2a6cd5472d08689b"
+    },
+    "dataList[id=34].content": {
+      "pl": "A w gronie nieco bardziej barbarzyńskim o tym, kto przeżyje, zadecydowałoby wyłącznie prawo silniejszego.",
+      "kr_sha256": "be6f575c49a12b2967b0047c27397b650638886430d6d65a692fdb1716c23d1c",
+      "en_sha256": "97b88be94123bbbddf1f6b38b2ac464f378fa1a7b70b5f76604811d705744968"
+    },
+    "dataList[id=35].content": {
+      "pl": "Na szczęście jednak ten dział zdaje się skupiać ludzi rozumnych, więc coś zaproponuję.",
+      "kr_sha256": "649980c1cf80f390042abac5587363e99db86b505f1783260de8d0d1fd54b5d6",
+      "en_sha256": "8dff9e43aeb85dbc35994d78aecf7a2094d35f1425a4c2a976f105fc73b33214"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jeśli porównać was, bezużytecznych, którzy tułacie się po byle jakich firmach, a za ostateczny cel życia macie spłatę długów…",
+      "kr_sha256": "afde6f0ba5cd754d31cea9c630305c90981f99ee7e2b2e18a2b688c339393b89",
+      "en_sha256": "cd86d626d934cdc2d4ca07e7a64e6ef26e14b22d59a09a4164ab6ecd030b2b14"
+    },
+    "dataList[id=37].content": {
+      "pl": "…ze mną, który w proporcji do przeżytych lat stworzył prace i wyniki badań o wybitnym znaczeniu…",
+      "kr_sha256": "82068f8a7575ca514142e466d4985e1748556bee823aae03386ee7677aa249c6",
+      "en_sha256": "03c2824e439c5a4260ba98b668a17084d7a96a867d2f99fa15a58d5e61720eb6"
+    },
+    "dataList[id=38].content": {
+      "pl": "…kto jest więcej wart?",
+      "kr_sha256": "cc0fec294dafc28e81ca7aa7af10829b5e838453e0b01acfaea906a8c8d849ab",
+      "en_sha256": "925f2ccfecb3e594ca6bd8c52a98f5dd432795acb10984944b31ee77bcd386e3"
+    },
+    "dataList[id=39].content": {
+      "pl": "<color=#ffffa1>Tak, tak się ta historia skończyła.</color>",
+      "kr_sha256": "003dd2a18ff509b81dfef1698d16104dbd978a68fff56e7c14f8e99d35409d7a",
+      "en_sha256": "03385ddf6e22225101d4a6d4a9db96bc479c4f39549b526c81c40546fcdc0750"
+    },
+    "dataList[id=3].content": {
+      "pl": "Oczywiście, trochę w tym i twojej zasługi. I… pozostałych pracowników…",
+      "kr_sha256": "b31af7098fcfb8293e6aa6547b96645ff00d1f0c672845be72c7152b00f569af",
+      "en_sha256": "6b67bbfcbb505c3e444fc9c5129e967bce93fbb27c745f798f2d03b04fe98856"
+    },
+    "dataList[id=40].content": {
+      "pl": "<color=#ffffa1>Po 90 sekundach filia się zawaliła, a ja zostawiłem pracowników działu za sobą, wsiadłem do windy ewakuacyjnej i przeżyłem.</color>",
+      "kr_sha256": "a74c8913dfe9b8c7ec58932e38d813bd8367e133e7d0858565149ebd57132036",
+      "en_sha256": "36de594c80bcc90e18bc4b68cc6ff4b3c4abc53d71daa0cf75f867376ff91610"
+    },
+    "dataList[id=41].content": {
+      "pl": "Jak pan może tak… spokojnie…",
+      "kr_sha256": "850954f8a423212d811cbe2f3d0bf5a82b735c4103861dcd0e672d2baf769d86",
+      "en_sha256": "cbb975855b318bb9e34e367fb8082e76e7f1255352200059ef7f8a55028dd40d"
+    },
+    "dataList[id=42].content": {
+      "pl": "<color=#ffffa1>Gniew to tylko szpetne uczucie.</color>",
+      "kr_sha256": "8c20cf2c2e15801346c20a9f4144bc285480c11e69166675b4edfba57ba7dd11",
+      "en_sha256": "04bb3b375b3e1582d1e9a85fd09f06d7e6ab2a41b39f66742f8a9e5a37e017d9"
+    },
+    "dataList[id=43].content": {
+      "pl": "<color=#ffffa1>To dzięki temu, że zawsze żyłem chłodno i rozumnie, zaszedłem tam, gdzie dziś jestem.</color>",
+      "kr_sha256": "b360d3dfa3aafa5b84a9ccbc0e47519f7d049d38819b81958e616ea7c1d1a086",
+      "en_sha256": "6ba2ab3a546b722c0ffae3ed6f9aefc9b078a530a237730a27d8895183e70a2b"
+    },
+    "dataList[id=44].content": {
+      "pl": "Filia w lochu wyobrażeń Hohenheima również się wali.",
+      "kr_sha256": "5783e48d54784bb68332ab6bedfbdc27ad56e411a9fb7f4e9f9abe730e601e8a",
+      "en_sha256": "23cf41fd4df9cbdd27a6ff0ce5cf1485f6fac2a34c03359f3cc11de0564dba36"
+    },
+    "dataList[id=45].content": {
+      "pl": "Wyglądało mi to tak, jakby waliło się jego serce.",
+      "kr_sha256": "d08f51717e746c46e7e00dbc544fa75f3807f3e53e3261fe3f28945aef5cb493",
+      "en_sha256": "2e532e50971af1b615e76a22a26af6e65eb6199c0de8bc0e08ee244144f917b4"
+    },
+    "dataList[id=46].content": {
+      "pl": "<color=#ffffa1>A teraz przyjdźcie spotkać się ze mną, zniekształconym.</color>",
+      "kr_sha256": "b4c990fba04418301737b9768465de4b0182f521526447ef0bec43207eed8ec7",
+      "en_sha256": "c6833f10b2d1c5d9c06d581e914c7223ba1efcc06c5ecdbd8e38992708370d2d"
+    },
+    "dataList[id=47].content": {
+      "pl": "<color=#ffffa1>Wtedy eksperyment wreszcie dobiegnie końca.</color>",
+      "kr_sha256": "9b307d0fccfbcf311f97243a64357b1104ea9516e9664f7fef79298a4ea16237",
+      "en_sha256": "26cc381b561196d5c200a2610cc7d793e06f85e0130c22f74d4e1518fafd50cb"
+    },
+    "dataList[id=48].content": {
+      "pl": "<Nawet jeśli tak go znajdziemy, zniekształconego, i pokonamy…>",
+      "kr_sha256": "632e338b7d8a51b140c50e35c9b0b1c2fa193a9dabfc0f5928a6da48817a22d6",
+      "en_sha256": "4f9fa4ab7123f3c9125e3594e22f44968ad658ac3eb3849238760328157bb98f"
+    },
+    "dataList[id=49].content": {
+      "pl": "<…nie wróci do siebie. Mam takie przeczucie.>",
+      "kr_sha256": "d623c5f87fcc18de0cffae8e239ebbfdcd5ed42fa9b37cbfcdb3b8fe9e0024cd",
+      "en_sha256": "ca42b449077681be9f3077ff55b00d1ba93036a8d5e2a9696b82c22f7183cbdf"
+    },
+    "dataList[id=4].content": {
+      "pl": "Niech pan przyzna. W firmie miał pan trochę kiepską opinię, a teraz mnóstwo ludzi pierwszych pana pozdrawia. A to wszystko dlatego, że byłem dla pana solidną prawą ręką.",
+      "kr_sha256": "40c09dff9b6a690e3db770ad76dfc42ee1e615a4b8b3408fb9b28fa04916c0c6",
+      "en_sha256": "c65d6ea410225873b6296b7f016154dfe9d7312f2d5cce602df7a9ad33060e1d"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ja… też tak uważam.",
+      "kr_sha256": "fd2b5b88e9a246a0db360504ae02559a3d426ef83bfad80a292d8fb4145af43e",
+      "en_sha256": "ca00f65386885e6f4e9c5b39eb78dab61f78ee1e1817b1a643f88048df0a5703"
+    },
+    "dataList[id=51].content": {
+      "pl": "Coś mi mówi, że… jeszcze nie dotarliśmy do samego dna…",
+      "kr_sha256": "e1abd9ed5e8e957443de1ab5328a5c46120162145f65401268a57e4423a25913",
+      "en_sha256": "4d58c050ef617dfb7b857204e5681b03d7e0c85be6622c1396eb4cfba368ac12"
+    },
+    "dataList[id=5].content": {
+      "pl": "Istotnie… przy obserwacji Anomalii twoje intuicyjne, spontaniczne spojrzenie… okazało się pomocne.",
+      "kr_sha256": "ef876f37c6f44ac2466c9e13e1efed0fb8a05f5813d97b6379e03c583859b6a4",
+      "en_sha256": "c44a5ff295c5505b3b89276fbb5bbddabe135f2489d049c482e03b613f71dd54"
+    },
+    "dataList[id=6].content": {
+      "pl": "To właśnie są możliwości.",
+      "kr_sha256": "7076146e6209e29728be20369d74f3355a6c40ed07b1779b74f7f8eea57592f3",
+      "en_sha256": "0ff7d5d217408876075112a5bd0a67cc48602a0e27b9d47ad416aeecb7b76c5a"
+    },
+    "dataList[id=7].content": {
+      "pl": "To samo, co pan zobaczył, kiedy mnie pan wybrał.",
+      "kr_sha256": "cd73ec565c67101c19a6d0077a6bd9613f589340470f4723e80d613c4e37200a",
+      "en_sha256": "d09ef4ea1ef9479f78c3e4de2768fd8266971a69cc1b9401b36e7508e8aa36f0"
+    },
+    "dataList[id=8].content": {
+      "pl": "<color=#ffffa1>Przykro mi, że psuję tę ciepłą atmosferę, ale…</color>",
+      "kr_sha256": "0268f51451ff7ae0223eff508c7c4bc333311a2ab2ba8d4ec886d90b575c069d",
+      "en_sha256": "4eff99a2bf17ba9405b9776cd2baa495680dadf35eae731279994ea6411ff0bf"
+    },
+    "dataList[id=9].content": {
+      "pl": "<color=#ffffa1>Potem przez kilka lat czas płynął bez przeszkód, w nawale zajęć.</color>",
+      "kr_sha256": "4939408935a2056d9f41139a5509d4670675c2f4549f9df6a2395dde192042c1",
+      "en_sha256": "3a367cd15a2756ad50439aaf053eb7f4925a294023d54a6dfb4bef33c766c1fa"
+    }
+  }
+}

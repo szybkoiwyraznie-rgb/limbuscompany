@@ -6,7 +6,7 @@
 
 ### Etap 1 · Fioletowa Próba
 
-#### Centrala L Corp.?
+#### Siedziba L Corp.?
 
 **Dante:** Dobra… zrobiłem, jak mówiłaś, Faust.
 Słuchając, jak PDA w moich dłoniach grzechocze, osadzając karty Tożsamości na miejscach, podniosłem wzrok na stojącą przede mną Faust.
@@ -27,7 +27,7 @@ W gniazdach kart tkwią Tożsamości z Lobotomy, które wyłowiłem podczas popr
 **Faust:** Khm.
 Może przeczuwając, że rozmowa zaraz popłynie w inną stronę, Faust odchrząknęła i wystąpiła naprzód.
 
-#### Centrala L Corp. - korytarz Zespołu Informacji
+#### Siedziba L Corp. - korytarz Zespołu Informacji
 
 **Faust:** Jesteśmy… w dziale dawnego L Corp. zwanym Zespołem Informacji.
 **Yi Sang:** Zespół Informacji… Zda się, że poprzednio mówiono o Zespole Kontroli.
@@ -94,7 +94,7 @@ Choć przeczuwałem, że… wiele mi to nie da.
 
 Po chwili…
 
-#### Centrala L Corp. - hol Zespołu Szkoleniowego
+#### Siedziba L Corp. - hol Zespołu Szkoleniowego
 
 **Ishmael:** Całe szczęście… przynajmniej rozpada się, jak się w to uderzy.
 U stóp dyszących ciężko Grzeszników piętrzyło się rumowisko kamiennych odłamków.

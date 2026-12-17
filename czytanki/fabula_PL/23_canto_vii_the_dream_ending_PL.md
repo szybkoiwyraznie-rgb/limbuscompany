@@ -7,7 +7,7 @@
 > Ukrywam pewną prawdę,
 > którą zapomniał nawet ten, do kogo należy.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 5 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
@@ -1468,172 +1468,172 @@ W tej osobliwej atmosferze oczy Don Quixote cicho migoczą.
 
 #### Fantasy Blood-shooting
 
-**Don Quixote:** I...
-**???:** Please, hold on a moment. Can't have a good tale without proper backdrop and some music to set the mood, hmm?
-With a quick flick of his staff, the magician rapidly shifts and warps everything around us.
-[EP 1] - 'IN WHICH ARE RECOUNTED THE MOST WONDROUS ADVENTURES OF DON QUIXOTE'
+**Don Quixote:** Ja…
+**???:** Chwileczkę, przy takiej opowieści o przygodach nie może zabraknąć porządnej scenografii i muzyki.
+Gdy postać w stroju sztukmistrza machnęła laską, wszystko wokół w mgnieniu oka zaczęło się zmieniać.
+[EP 1] - ‘O Don Quixote i jej nieziemskich przygodach’
 
 #### Tam, gdzie nikt nie stąpa
 
-**Gregor:** Whuh?! W-what the hell?!
-**Dante:** G-Golden Bough resonance...?!
-**???:** Recall. Recall the days of adventure you once lived!
-**Don Quixote:** ... Indeed. I have faced countless perils and enemies in my tales of adventures.
-**???:** Then how about we share a few select adventures you found particularly memorable?
-**???:** Let everyone see your grand exploits... in plain sight.
-**???:** Oh, how about this tale, then?
-**???:** Let's call it...
-**???:** ... The Hallowed Adventures of Don Quixote...
-**???:** ... and the Knight of the White Moon.
-**Rycerz Białego Księżyca** (*???*): Ta-da.
-**Outis:** The Knight of the White Moon? Is that who you really are?
-**???:** Ha ha, of course not. I must apologize for my delayed introduction.
-**Sansón:** My name is Sansón, and I will be your guide on your visit here at La Manchaland. 'The Knight of the White Moon' is nothing more than a role I play.
-**Don Quixote:** ... The Knight... of the White Moon...
-**Sansón:** How do I look? Close enough, would you say?
-**Sansón:** Mm. You seem quite peeved that such a role would go to someone such as myself.
-**Sansón:** Well, then. We have another actor present here to play this character. A little green, a little incomplete, but still with the sign of great potential.
-**Sansón:** I give this role of the Knight of the White Moon to you.
+**Gregor:** Hę?! C-co jest… tak nagle…
+**Dante:** Re… rezonans Złotej Gałęzi…?!
+**???:** Proszę sobie przypomnieć. Dni przygód, które pani przeżyła!
+**Don Quixote:** …W rzeczy samej, jam przeżyła niezliczone przygody i stoczyła niezliczone pojedynki.
+**???:** W takim razie może wybierzemy kilka, które szczególnie zapadły pani w pamięć?
+**???:** Tak, żeby wszyscy mogli je zobaczyć.
+**???:** Ach, opowiedzmy tę.
+**???:** Opowieść pod tytułem…
+**???:** Rycerz Białego Księżyca.
+**???:** …i pani wzniosła przygoda u jego boku.
+**Rycerz Białego Księżyca** (*???*): Ta-dam.
+**Outis:** Rycerz Białego Księżyca? Tym właśnie jesteś?
+**???:** Ha, ha, skądże. Spóźniłem się z prezentacją i stąd nieporozumienie.
+**Sansón:** Nazywam się Sansón i będę państwa przewodnikiem po La Manchalandzie. Rycerz Białego Księżyca to tylko rola.
+**Don Quixote:** …Rycerz… Białego… Księżyca…
+**Sansón:** Wyszło podobnie?
+**Sansón:** Hm. Po minie widzę, że nie podoba się pani, że to ja gram tę rolę.
+**Sansón:** Tak się składa… że jest tu aktor, który wprawdzie jeszcze do niej nie dorósł, ale ma w sobie potencjał.
+**Sansón:** Rolę Rycerza Białego Księżyca oddaję panu.
 **Sinclair:** …?
-**Sinclair:** M-me?
-Sinclair held his forehead for a moment, then looked at his changed appearance in confusion.
-But that did not last.
+**Sinclair:** J… ja?
+Sinclair na chwilę złapał się za czoło, po czym ze zmieszaniem obejrzał swoją odmienioną postać.
+Ale trwało to tylko chwilę.
 **Sinclair:** …
-**Dante:** Even Sinclair's gotten... quiet. Like something's controlling his mind.
-**Faust:** It appears that they have become like 'actors' on a stage. As long as that individual is talking, they cannot break character.
-**Rodion:** W-woah, is this safe?!
-**Sansón:** The pair sought a certain river, the tales of which have been told only through legends.
-**Sansón:** Only the Knight of the White Moon knew the path to finding it. Don Quixote was merely going as directed by the Knight.
-**Sansón:** Oh, excuse me. 'The Trio'; can't forget our dear Rocinante.
-**Sansón:** Each had a very distinct sound of footsteps as well.
-**Sansón:** The Knight, an experienced yet relaxed gait.
-**Sansón:** Rocinante, a stoic yet powerful stride.
-**Sansón:** And you... stumbling hither and thither.
-**Sansón:** It is a deep, deep place where no one dares tread.
-**Sansón:** The deepest part of the City, once challenged by countless adventurers, Knights, and Fixers...
-**Sansón:** A quiet, terribly tranquil place inhabited only by the floating nebulae...
-**Sinclair:** "We... only have a little further to venture."
-**Sinclair:** “…….”
-**Sinclair:** "Once we find the river..."
-**Sinclair:** "I will guide you to the place that will be your residence henceforth."
-**Sinclair:** "An abandoned lighthouse where no one visits."
-**Sinclair:** "Please, make that place your home."
-**Sansón:** Ahh, the Knight has given our hero a place to live.
-**Sansón:** What a kindly knight. Such loyal friendship brings tears to my eyes.
-**Don Quixote:** "Very well! Then I trust thee to lead the—"
-**Sansón:** No, no. You did not have a line here.
-**Sansón:** Why was that, one must wonder... Was it the excitement, the anticipation that got your tongue?
-**Sansón:** Well, well. Not the most exciting start to an adventure, was it?
-**Sansón:** Let's keep things interesting. Shall we move on?
-[EP 2] - 'WHICH TREATS DON QUIXOTE'S ENCOUNTER WITH THE BANDITS'
-**Heathcliff:** Ah, shite! I can't move!
-**Meursault:** There is no observable method by which we may escape the flow of this stageplay.
-**Dante:** If we don't have a choice in the matter, then... let's at least pay attention to it.
-Thinking back, we've never actually given much attention to Don Quixote's stories before. We considered them to be too ridiculous. Too tiring to listen to. I could think of a thousand different excuses...
-... we came up with to avoid having to listen to her stories.
-**Dante:** Let's pay attention to Don Quixote's story for once, her story we never knew.
-**Sansón:** In this tale, we look at but one of many, many adventures of Don Quixote.
-**Sansón:** Through the journey, the great adventurer Don Quixote visited many villages.
+**Dante:** Sinclair też… ucichł, jakby coś go opętało.
+**Faust:** Najwyraźniej niczym aktorzy na scenie nie mogą przerwać gry, dopóki ten osobnik opowiada.
+**Rodion:** C-czy to aby bezpieczne?!
+**Sansón:** Tych dwoje szukało rzeki, o której słyszy się tylko w legendach.
+**Sansón:** Drogę znał wyłącznie Rycerz Białego Księżyca. Don Quixote po prostu szła za nim.
+**Sansón:** Ach, przepraszam. Ściśle rzecz biorąc, był jeszcze Rosynant, więc było ich troje.
+**Sansón:** Każde z nich stąpało inaczej.
+**Sansón:** Rycerz: człap, człap.
+**Sansón:** Rosynant: dumnie, z fasonem.
+**Sansón:** A pani… chwiej, chwiej.
+**Sansón:** Było to miejsce, gdzie nikt nie stąpa.
+**Sansón:** Leżało w najgłębszym zakątku Miasta; próbowało go zdobyć wielu poszukiwaczy przygód, rycerzy i Fikserów…
+**Sansón:** Ciche, przerażająco spokojne miejsce, gdzie dryfują jedynie gwiezdne obłoki…
+**Sinclair:** “Je… jeszcze kawałek i będziemy na miejscu.”
+**Sinclair:** “…”
+**Sinclair:** “Kiedy już znajdziemy tę rzekę…”
+**Sinclair:** “…zaprowadzę cię też tam, gdzie odtąd zamieszkasz.”
+**Sinclair:** “Do opuszczonej latarni morskiej, do której nikt nie zagląda.”
+**Sinclair:** “Zostań tam, proszę.”
+**Sansón:** Ach. Zapewnił pani nawet dach nad głową.
+**Sansón:** Cóż za wierny przyjaciel. Aż łza się w oku kręci.
+**Don Quixote:** “Dobrze więc! Prowadź, pro…”
+**Sansón:** Nie, nie, pani wtedy nic nie mówiła.
+**Sansón:** Dlaczego… Czyżby z nadmiaru oczekiwań?
+**Sansón:** Ojej, jak na pierwszą ozdobę opowieści o przygodach, wyszło to dość blado.
+**Sansón:** Dodajmy trochę emocji. Przejdziemy do następnej historii?
+[EP 2] - ‘O Don Quixote i bandzie zbójców’
+**Heathcliff:** Cholera! Nie mogę się ruszyć!
+**Meursault:** W obecnym biegu tej sztuki nie ma sposobu, by natychmiast się z niej wyrwać.
+**Dante:** Skoro tak… skorzystajmy z okazji i posłuchajmy.
+Prawdę mówiąc, z tego czy innego powodu - bo to niedorzeczne, bo męczące, a może z jeszcze innego -
+nigdy nie słuchaliśmy uważnie opowieści Don Quixote.
+**Dante:** Historii Don Quixote, której nie znaliśmy.
+**Sansón:** Ta przygoda to tylko jedna z wielu, jakie przeżyła Don Quixote.
+**Sansón:** Wielka poszukiwaczka przygód Don Quixote przemierzyła wiele wiosek. Aż wreszcie…
 
 #### Wioska Owczych Pastwisk
 
-**Sansón:** And, eventually, the adventurer arrived at a village of shepherds.
-**Don Quixote:** A village of shepherds, indeed...
-**Don Quixote:** Upon my arrival I could see plainly that the village was routinely terrorized by a band of highwaymen and raiders. Verily, I could see the palpable fear worn on the faces of the villagers. Thus, I inquired one of them to learn of what plagued them so.
-**Rodion:** "Oh, my...! You must be the brave and famous adventurer Don Quixote! Please, deliver us from pain, milord."
-**Don Quixote:** "Alack for woe! The wicked caitiffs—the bandits—fell upon thy village!"
+**Sansón:** …dotarła do Wioski Owczych Pastwisk.
+**Don Quixote:** Wioska Owczych Pastwisk…
+**Don Quixote:** Wioskę tę srodze gnębiła banda zbójców. Na twarzach mieszkańców malował się sam strach. Spytałam przeto jedną z nich, cóż się dzieje…
+**Rodion:** “Mój Boże… Czyż to nie dzielna poszukiwaczka przygód Don Quixote, słynna w całej okolicy? Błagam, ocal naszą udręczoną wioskę.”
+**Don Quixote:** “Na Boga! Przez tych zbójców cierpi cała wioska!”
 **Don Quixote:** …
-**Don Quixote:** "I, Don Quixote, shan't let pass this plain villainy and bullying unanswered!"
-**Don Quixote:** "Worry thee not, for I promise thee on all that is I, that I shall rout the no-good bandits from thy village!"
-**Rodion:** "But... there's too many for you to defeat all on your own, dear adventurer!"
-**Don Quixote:** "Do not let such fear plague thy mind, for there are no adventures in which I, Don Quixote, have not prevailed! Wouldst thou not agree?"
-**Sansón:** Ah... hold on, hold on a minute. Something feels off, doesn't it?
-**Don Quixote:** ... Aught doth?
-**Sansón:** Who might you be talking to? The Knight of the White Moon? Or... your brave steed, Rocinante?
-**Don Quixote:** Well, plainly...
-**Don Quixote:** ... it must be Rocinante.
-**Don Quixote:** Many adventures have I braved alongside Rocinante. A friend and a compatriot whom I shan't trade for anything in the world!
-**Don Quixote:** "Wouldst thou not agree, dear Rocinante!"
-**Gregor:** "Y-ye, yes, your worship, Don Quixote."
-**Rodion:** Pffft, Greg? Didya just turn into a horse?
-**Sansón:** Now, now. Let's try to focus on this adventure, shall we? Otherwise, Don Quixote, as brave an adventurer this hero may be, cannot fend off this whole horde of bandits all alone.
-**Don Quixote:** Indeed... There were too many of them. 'Twas a battle most difficult, just as the villagers had feared.
-**Gregor:** "Will this plan succeed, your worship?"
-**Don Quixote:** "What better plan dost thou suggest, dear Rocinante?"
-**Gregor:** "Oh, well. I don't have a plan or anything. I don't know as much about the ways of adventuring as you do, Don Quixote."
-**Don Quixote:** "I shall stand as myself that is manifestly myself, Rocinante. That is to say, that I stand without fear!"
-**Gregor:** "Still... can't you see that we are terribly outnumbered? Know that to back down is not to flee; that one must know when to stop their stride when danger outpaces hope..."
-**Sansón:** Shame, it seems that Rocinante was not as brave as Don Quixote. And not very compliant for a horse... or a pair of running shoes.
-**Gregor:** ... Haah.
-**Don Quixote:** "Fie on thee, Rocinante. Hold thy tongue! In all the years I have lived and places I have visited, I am yet to know a pair of running shoes as rebellious as thee! Hast thou not espied enough of my courage to fight them? Then I, Don Quixote, shall prove it to thee this instant, Rocinante!"
-**Don Quixote:** Thus I, Don Quixote leapt into the fray the likes of which hath not been seen before, or thereafter.
-**Don Quixote:** "Flee not, ye devious caitiffs!"
-**Don Quixote:** Shouting so, I stabbed and stabbed and stabbed with all my strength behind the lance.
+**Don Quixote:** “Ja, Don Quixote, nie będę bezczynnie patrzeć na niegodziwość złoczyńców!”
+**Don Quixote:** “Bądź spokojna, przysięgam na wszystko, com ma najdroższego: przepędzę tych zbójów z twej wioski!”
+**Rodion:** “Ale… jest ich za dużo, żeby jedna poszukiwaczka przygód, choćby najdzielniejsza, mogła ich pokonać!”
+**Don Quixote:** “Nie trap się, wszak dotąd nie było przygody, której Don Quixote by nie podołała, czyż nie?”
+**Sansón:** Ach… chwileczkę. Chwileczkę, coś tu chyba nie gra?
+**Don Quixote:** …Cóż takiego?
+**Sansón:** Do kogo pani wciąż się zwraca? Do Rycerza Białego Księżyca? A może… do dzielnego rumaka Rosynanta?
+**Don Quixote:** To… oczywiście…
+**Don Quixote:** …do Rosynanta, a jakże.
+**Don Quixote:** Podróżowałam z Rosynantem. Był mi towarzyszem bezcennym, którego za nic bym nie oddała.
+**Don Quixote:** “Czyż nie, Rosynancie!”
+**Gregor:** “T-ta… tak jest, wasza miłość.”
+**Rodion:** Pfff, Greg? Złotko, zamieniłeś się w konia?
+**Sansón:** No dobrze, proszę wszystkich o skupienie na opowieści. Inaczej zbójców będzie tylu, że nawet dzielna poszukiwaczka przygód Don Quixote sobie nie poradzi.
+**Don Quixote:** Istotnie… zbójców było zbyt wielu. Tak jak się obawiali mieszkańcy, walka nie była łatwa.
+**Gregor:** “Wasza miłość, czy ten plan na pewno się powiedzie?”
+**Don Quixote:** “A masz może lepszy pomysł, Rosynancie?!”
+**Gregor:** “Gdzież mnie tam do pomysłów, przecież nie znam się na przygodach tak jak wasza miłość.”
+**Don Quixote:** “Postąpię, jak mi przystoi, Rosynancie. To znaczy: bez lęku.”
+**Gregor:** “Mimo to… czy wasza miłość nie widzi, że wrogów jest więcej niż nas? Wycofać się to nie to samo, co uciec, a kiedy niebezpieczeństwo przeważa nad nadzieją, trzeba umieć się zatrzymać…”
+**Sansón:** Ojej, najwyraźniej Rosynant nie był tak odważny jak Don Quixote. Na dodatek nie był zbyt pomocny. A przecież to tylko koń, ach nie, para butów.
+**Gregor:** …Ech.
+**Don Quixote:** “Ech, cicho bądź, Rosynancie! Gdzież na tym świecie widziano buty, co by się tak czepiały swej pani?! Czyżbym nie dość ci okazała odwagi, by stawić im czoła? Ja, Don Quixote! Udowodnię to Rosynantowi choćby teraz!”
+**Don Quixote:** Tak oto ja, Don Quixote, stoczyłam bój tak zażarty, jakiego świat nie widział.
+**Don Quixote:** “Nie uciekajcie, podli tchórze!”
+**Don Quixote:** Przeto z całych sił pchnęłam kopią, i znów, i znów.
 
 *— Po walce —*
 
-**Don Quixote:** Eventually, I managed to wholly purge the village of bandits and return the peace to where it belongs!
-**Rodion:** "O Don Quixote, your worship! I thank you for protecting our village. How may we repay this great favor?"
-**Sansón:** The villagers spoke of the reward for this brave adventurer.
-**Sansón:** Of course they did. Expecting a reward for a job done well was a most natural thing, indeed. After all, who would do such difficult work for no pay?
-**Don Quixote:** "No need, my good lady! There is no need at all. I have merely done my duty as a righteous Fixer."
-**Rodion:** "Oh my! For truth?! You helped us... for free? Without expecting any compensation?"
-**Don Quixote:** "Forsooth! For that! Is the duty of a Fixer. Ah, yet... ahem. If thou truly wishest to help, then... I do have aught to ask thee..."
-**Rodion:** "Of course! Anything for you, brave adventurer!"
-**Don Quixote:** "That is...! 'Tis naught of any import, of course. 'Tis... uh..."
-**Don Quixote:** “…….”
-**Rodion:** "... Huh?"
-But, um... how could we repay you...? We don't have much money...
-Your running shoes look like they could fetch a nice price...
-Fie on thee! A... ...doth not dole out justice based on promise of capital!
-Still, if thou truly wishest to help, then...
-**Dante:** This memory... Was that... Don Quixote...?
-**Sansón:** Ah, can't have dead silence on the stage. Let's keep things moving and head on to the next tale, shall we?
+**Don Quixote:** Koniec końców zbójców wybito do nogi, a wioska odzyskała spokój!
+**Rodion:** “Pani Don Quixote, tak bardzo dziękujemy, że obroniła pani naszą wioskę. Jak możemy się odwdzięczyć?”
+**Sansón:** Mieszkańcy zapytali o zapłatę.
+**Sansón:** Nic dziwnego. Zwykle przecież zlecenia przyjmuje się za wynagrodzeniem - któż podjąłby się takiego trudu za darmo?
+**Don Quixote:** “Nie frasuj się, uczyniłam jeno to, co do sprawiedliwego Fiksera należy.”
+**Rodion:** “Co? Pomogła nam pani za darmo, nie oczekując żadnej zapłaty? Ani grosza? Naprawdę?”
+**Don Quixote:** “A jakże! Taki już jest Fikser. Ach, ale jeśli koniecznie chcesz pomóc… jest jedna rzecz…”
+**Rodion:** “Proszę tylko powiedzieć!”
+**Don Quixote:** “Otóż…! Nic wielkiego, zaiste… Chodzi mianowicie o to…”
+**Don Quixote:** “…”
+**Rodion:** “…Hę?”
+Eee, a zapłata… nie wiemy, jak mamy zapłacić… nie mamy pieniędzy…
+Choćby te trampki, które masz na nogach… wyglądają na całkiem drogie…
+Cóż ty pleciesz. …nie czyni dobra za zapłatę!
+Ale cóż, jeśli koniecznie chcesz pomóc…
+**Dante:** To wspomnienie… to Don Quixote…?
+**Sansón:** Ojej, na scenie zapadła cisza. Może przejdziemy do następnej opowieści?
 
 ### Etap 7-18 · O przygodzie zdobycia hełmu Mambryna i o rozdanych rolach
 
 *— Przed walką —*
 
-[EP 3] - 'IN WHICH IS RECOUNTED THE MATTER OF DON QUIXOTE AND THE HELMET'
+[EP 3] - ‘O Don Quixote i hełmie’
 
 #### Wioska Owczych Pastwisk
 
-**Sansón:** Thus continues the adventures of Don Quixote.
-**Gregor:** "That 'Relic' or whatever it is... is it even real? What if those bastards were lying to us?"
-**Don Quixote:** "Nay, such cannot be true, for they would not lie to their very deliverer. I am certain the Relic is near."
-**Sansón:** The pair are clearly searching for something. But pray, what might that be?
-**Don Quixote:** "I beseech thee, fellow traveler of the road. Dost thou know aught about the local tale of 'A Noble and Knightly Helm of the Absolutely and Incandescently Resplendent Mambrino'?"
-**Outis:** “…….”
-**Outis:** "If yer' lookin' for that... absol.. incan... whatever helmet, ye might wanna go up that little hill over yonder, walk along the trail all the way into the cave, and keep goin' deeper 'till ye find the helm. At least that's what folks say out 'ere, milord."
+**Sansón:** Przygody Don Quixote toczyły się dalej.
+**Gregor:** “Czy ten cały Relikt w ogóle tu jest? Te typy mogły przecież nakłamać.”
+**Don Quixote:** “Wykluczone. Nie śmieliby mnie okłamać. Z pewnością jest gdzieś w pobliżu.”
+**Sansón:** Najwyraźniej czegoś szukają. Czegóż to tak gorączkowo wypatrują?
+**Don Quixote:** “Wędrowcze, czy słyszałeś o ‘absolutnym i olśniewająco lśniącym hełmie Mambryna, godnym szlachetnego rycerza’, który ponoć gdzieś tu spoczywa?”
+**Outis:** “…”
+**Outis:** “Jak o ten szlachetny… czy jakiś tam hełm idzie, to tu niedaleko stoi taka niewysoka góra, a jak się pójdzie ścieżką, to będzie jaskinia, i ludziska gadają, że widzieli go na samym jej dnie, proszę łaski.”
 
 #### Przed jaskinią
 
-**Don Quixote:** "Very well! Then I shall march to that cave posthaste!"
+**Don Quixote:** “Wyśmienicie! Tedy ruszam do tej jaskini natychmiast!”
 
 #### Najgłębsze trzewia jaskini
 
-**Don Quixote:** Thus, Rocinante and I journeyed to that cave in search of that legendary helm. 'Twasn't easy, forsooth. One of trials that which dared to stand in our path was a big, scary bear...
-**Heathcliff:** "G-grrr..."
-**Don Quixote:** "Behold, dear Rocinante! That creature there must be the man-eating bear the tales of which we have heard so much of."
-**Heathcliff:** Oi, how long am I gonna be in this getup? It's pissin' me off.
-**Heathcliff:** Listen, you sod. It's— "Grrrr."
-**Gregor:** "I am... beholding it..."
-**Gregor:** "...You can handle it, right? Like you always do?"
-**Don Quixote:** "Verily! A mere beast such as that bear shan't match our strength!"
+**Don Quixote:** Tak oto wyruszyłam z Rosynantem do jaskini, gdzie miał spoczywać legendarny hełm. Przygoda nie była, rzecz jasna, łatwa. Spotkaliśmy tam strasznego niedźwiedzia…
+**Heathcliff:** “Grrr…”
+**Don Quixote:** “Widzisz, Rosynancie? To musi być ten niedźwiedź ludojad, o którym tyle słyszeliśmy.”
+**Heathcliff:** Ej, długo mam to jeszcze robić? Wkurza mnie to.
+**Heathcliff:** No dobra, znaczy… “Grrr.”
+**Gregor:** “Widzę…”
+**Gregor:** “…Tym razem też wasza miłość da radę, prawda?”
+**Don Quixote:** “Oczywiście! Byle niedźwiedź nam nie dorówna.”
 
 *— Po walce —*
 
 #### Fantasy Blood-shooting
 
-**Don Quixote:** Thus, we vanquished the bear and claimed the fabled Helm of Mambrino ours!
-Really, a bear?
-I can obliterate that poor animal in less than three—
-Oh, please. Where is the fun in that? We shall battle this fell beast like... ...from the books!
-**Sinclair:** H-helm...? Do you think these stories are... actual adventures of Don Quixote?
-**Yi Sang:** Miss Don Quixote. Not once have we truly given you chance to regale us with your tales of adventure.
-**Hong Lu:** Mhm. She usually only talked about adventures of other Fixers.
-**Ishmael:** Or she would persistently nag us about our own adventures.
-**Dante:** ... I'm not sure. Let's keep listening.
+**Don Quixote:** Tak oto pokonaliśmy niedźwiedzia i zdobyliśmy legendarny hełm Mambryna!
+Niedźwiedź?
+Jakbym tylko chciała… to szczerze, w trzy sekundy…
+Zamiast kończyć tak nudno, czyż nie lepiej walczyć, jak przystało na …, hm? Jak w tych książkach, wiesz.
+**Sinclair:** H-hełm…? Czy to naprawdę przygody pani Don Quixote?
+**Yi Sang:** Panno Don Quixote, zda się, iż pani własnych przygód słucham po raz pierwszy.
+**Hong Lu:** Zwykle opowiadała o przygodach innych Fikserów.
+**Ishmael:** Albo uparcie wypytywała o nasze.
+**Dante:** …Nie wiem. Ale słuchajmy dalej.
 
 ### Etap 7-19 · O roztropnej rozmowie z Kierownikiem i o sztukmistrzu
 
@@ -1641,134 +1641,134 @@ Oh, please. Where is the fun in that? We shall battle this fell beast like... ..
 
 #### Fantasy Blood-shooting
 
-**Rodion:** W-what just happened? I... I just started saying the lines like I've known them by heart...
-**Gregor:** Y-yeah... it's like... we were almost hypnotized by something. And it felt so real, as though we were really there.
-**Gregor:** I know this sounds absurd, but I clearly remember transforming into a horse. Then, a pair of running shoes, somehow. But I was still myself up here. Strange...
-**Sansón:** Ah, how wonderful was that story, hm? I like this one much more than the juvenile, naive story of peace and happiness between humans and Bloodfiends that this place has to tell.
-**Sansón:** So, where did you place that precious helm? If I had such a priceless artifact myself, I would be wearing it on my head every single day.
+**Rodion:** C-co się stało? Ta historia sama mi się wylewała z głowy…
+**Gregor:** Jakby… coś mnie opętało… jakbym naprawdę był w tej scenie…
+**Gregor:** Pamiętam jak żywo, że zostałem koniem, a potem butami… głowa niby trzeźwa… dziwne uczucie…
+**Sansón:** No proszę, piękna opowieść, prawda? Podoba mi się bardziej niż dziecinna historyjka tego miejsca o ludziach i Krwiopijcach, którzy kiedyś żyli tu szczęśliwie.
+**Sansón:** Ale gdzie jest teraz ten hełm? Gdybym ja miał tak cenny hełm, nosiłbym go codziennie.
 **Don Quixote:** …
-**Don Quixote:** ... Tragically, the helm ill fit my head. I had no choice but to leave it in mine warehouse.
-**Don Quixote:** Most likely...
-**Sansón:** Shame, shame. Why did you not keep a close eye on something so important, something you had to go through so much to claim?
-**Sansón:** You might regret the want of it someday.
-**Sansón:** As much as I would like to hear what comes next... this seems to be where I bid you all adieu.
-**Sansón:** I will open the entrance to Area 2, as promised. I'm sure there aren't any other Bloodfiends who are as honest about their promises as I am.
-**Don Quixote:** Wicked... Bloodfiend, how dare—!
-Don Quixote's rage resumed just as the story ended, but she was still stuck in place as though the tale hadn't left her body just yet.
-**Sansón:** How exciting. What new tales shall greet you in the next Area, I wonder?
-**Sansón:** Well, then... I hope you enjoy La Manchaland's next Area, O righteous adventurer of justice... Don Quixote.
-**Dante:** What... was that...? That wasn't a Golden Bough resonance, was it? It felt... slightly different.
-**Ishmael:** I have no idea what he did to us, but we all helplessly froze in place. As though we were all collectively hypnotized...
-**Sinclair:** It wasn't like this when we entered Yi Sang's fathoms, right?
-**Yi Sang:** Mm. Quite. We could then well tell that it was merely a reenactment of a tale with a pre-written script we read of our own volition.
-**Gregor:** Maybe it has something to do with that Bloodfiend's... special ability?
-**Faust:** It may be that he took advantage of La Manchaland's Golden Bough resonating with a certain Sinner among us... and inserted his own power there to cause this phenomenon.
-**Dante:** We should... probably steer clear of that Bloodfiend...
+**Don Quixote:** …Niestety nie pasował na mą głowę, przeto nie mogłam go nosić. Leży w moim magazynie.
+**Don Quixote:** Chyba…
+**Sansón:** Ojej, im cenniejszy skarb, tym pilniej należało go strzec.
+**Sansón:** Żeby kiedyś pani nie żałowała.
+**Sansón:** Chętnie posłuchałbym kolejnej historii… ale na razie chyba się pożegnamy.
+**Sansón:** Zgodnie z obietnicą otworzę państwu wejście do Strefy 2. Ja akurat dotrzymuję obietnic jak żaden inny Krwiopijca.
+**Don Quixote:** Ty nikczemny… Krwiopijco!
+Gdy opowieść dobiegła końca, Don Quixote zdawała się znów okazywać wrogość, ale nie ruszała się, jakby wciąż była pod urokiem przed chwilą opowiedzianej historii.
+**Sansón:** Ciekawe. Jakaż opowieść czeka państwa w następnej strefie?
+**Sansón:** A zatem… życzę miłej zabawy w kolejnej strefie La Manchalandu. Sprawiedliwa poszukiwaczko przygód… Don Quixote.
+**Dante:** Co to właściwie… było? Jak na rezonans, coś tu nie pasowało.
+**Ishmael:** Nie wiem, jakiej techniki użył… ale nogi nam po prostu przymarzły do ziemi. Jakby nas zahipnotyzował…
+**Sinclair:** Inaczej niż wtedy u pana Yi Sanga, prawda?
+**Yi Sang:** Hm. Wówczas wyraźnie czuło się, iż gramy wedle scenariusza.
+**Gregor:** To jakaś… specjalna zdolność tego Krwiopijcy?
+**Faust:** Wygląda to na zjawisko, które zachodzi, gdy Złota Gałąź w La Manchalandzie rezonuje z określonym Grzesznikiem… i dochodzi do tego własna zdolność tego osobnika.
+**Dante:** Tego Krwiopijcy… chyba lepiej… nie spotkać więcej…
 **Faust:** …
-**Dante:** Faust...
-We can't continue this story. We shouldn't.
-I didn't have the courage to tell them what I've been thinking this whole time.
-That Don Quixote, the hero of the story in which she vanquished the bandits and protected an innocent village...
-That Don Quixote, whose eyes twinkled with sheer excitement at the thought of taking down La Manchaland...
-... will eventually be forced to spill before every Sinner...
-... That she is a Second Kindred, Bloodfiend.
-**Faust:** However, Dante...
-**Don Quixote:** Agh... the Bloodfiend hath given us the slip...!
-**Don Quixote:** Alas! We have dealt a fatal blow against one of them, and managed to activate the device we had intended to access! 'Tis a very successful mission thus far, I say!
-She was back to her usual, energetic self...
-**Faust:** ... there comes a time when one must awaken from their dream.
-... but Faust's answer seemed to be pointing toward something else.
-Once the button was pressed, a low rumble emanated from around us...
-And a large passageway slowly emerged before us, like gargantuan parts of a great machine ponderously clicking into place.
-**Don Quixote:** Ho! Let us hasten to the subsequent canto of this epic!
+**Dante:** Faust…
+Ta opowieść nie mogła toczyć się dalej.
+Nie miałem odwagi powiedzieć na głos tego, o czym przez cały czas myślałem w duchu.
+Bo było jasne, że Don Quixote - która przed chwilą jako bohaterka opowieści rozgromiła zbójców i obroniła wioskę,
+Don Quixote, której oczy błyszczały na myśl o obławie na La Manchaland -
+prędzej czy później wyzna, że jest Krwiopijcą, Drugą krewniaczką…
+…jak urzeczona, na oczach Grzeszników.
+**Faust:** Ale, Dante…
+**Don Quixote:** Ach… Krwiopijca nam uszedł…!
+**Don Quixote:** Lecz! Zadaliśmy niegodziwemu Krwiopijcy śmiertelny cios i uruchomiliśmy urządzenie, o które nam szło - czyż to nie całkiem udana wyprawa?!
+Don Quixote znów tryskała optymizmem i werwą, ale…
+**Faust:** Kiedyś jednak trzeba się obudzić ze snu.
+…odpowiedź Faust z jakiegoś powodu zdawała się zalatywać czymś zupełnie przeciwnym.
+Gdy przycisk został wciśnięty, wokół nas rozszedł się niski, wibrujący dźwięk…
+…i jakby gdzieś w La Manchalandzie ruszyła maszyneria, przed nami zaczęło się powoli wyłaniać wielkie przejście.
+**Don Quixote:** Naprzód! Ku następnemu rozdziałowi!
 
 ### Etap 7-20 · Gdzie Grzesznicy dalej dzielą się wrażeniami z nawiedzonego domu
 
 *— Przed walką —*
 
-Nay, tease me not, jest me not as though my venture is one for fools.
-I have already explained that you do not know of true adventure.
-We shall soon walk a path of suffering, its intensity unprecedented and monumental.
-Do you not see the grand gate of adventure risen, unlatched before us?
-Thus, silence your prattling and resume the preparations; let us leave posthaste.
-…….
-... This is quite odd, however.
-…….
-Since when was Rocinante given the gift of speech?
+Ależ nie drwij ze mnie tak, jakby to było śmieszne.
+Mówiłem ci przecież, że gadasz tak, bo nie wiesz, czym jest przygoda.
+Wyruszamy oto na trud tak zażarty, jakiego świat nie widział.
+Czyż nie widzisz? Wrota wielkiej przygody stoją przed nami otworem.
+Przeto dość gadania, szykuj się prędko i ruszajmy.
+…
+Coś mi tu jednak nie daje spokoju.
+…
+Odkądże to Rosynant umie mówić?
 
 #### La Manchaland, Strefa 2
 
-While we had our reservations, we took the path Sansón opened for us and made it to the next Area.
-**Sinclair:** I'm worried about Xichun and the other Fixers. They were assigned Area 2, right? I hope they're alright...
-**Hong Lu:** Xichun will be okay, I'm sure. Oh, that reminds me... I have a funny family in-joke to share...
-**Gregor:** Oho, let's hear it.
-**Hong Lu:** It goes like this. Any of our siblings who managed to survive on their own up to the age of thirteen in our household will probably be a-okay even if they were to be tossed out to the middle of the Outskirts! Hehe...
-**Gregor:** ... Ahm. Okay, we should hurry. I bet Area 2's just as bad... if not worse, than Area 1. If something bad were to happen to your sister in front your eyes—
-**Hong Lu:** Then I will gather her remains and lay them in her final resting place when I return home, whenever that may be.
-**Hong Lu:** Xichun would have done the same for me.
-**Gregor:** ... Yeah?
-**Gregor:** ... Anyways~ Whew! Ain't this place a bit drafty, fellas?
-This place feels very different from Area 1.
-Unlike Area 1, which was extremely gaudy and overtly decorated...
-... this place is teeming with ominous, depressing silence.
-**Ishmael:** Yeah. This place is... how should I put it... It's eerily quiet. Almost spooky, even...
-**Rodion:** Welp, I hope this is the good kind of quiet~
-**Rodion:** Y'know, what if it's just quiet down here because the Fixers who made it here first already took out all the Bloodfiends?
-**Dante:** It is pretty suffocating to just sit here, not knowing who won the fight... or if there even was a fight.
-**Gregor:** Let's try not to get added to that wall of missing persons posters...
-**Sinclair:** How much time do we have until La Manchaland closes?
-**Yi Sang:** Five hours, by my estimation.
-**Rodion:** Nice, nice. I'd say we're moving at a decent pace. Hey, what if we're the first group that managed to activate their Area's device?
-**Ishmael:** Well, we did suffer some losses...
-**Outis:** Losses? I believe we've only pruned a traitor in our midst.
-**Yi Sang:** Yet... aught sits ill at the back of my mind still.
-**Yi Sang:** It was not as though we passed the first Area by our own will and effort; it was the command of the man in his magician's outfit by which we were 'made' to pass through.
-**Rodion:** Well... he was a pretty weird Bloodfiend.
-**Sinclair:** R-right? And... I couldn't quite tell what it was, but there was something familiar about him...
-**Rodion:** Something familiar? Hm, I guess he did seem kinda similar to Ryōshū, in that artsy-fartsy way.
+Choć coś nas uwierało, przejściem, które otworzył Sansón, dotarliśmy do następnej strefy.
+**Sinclair:** Martwię się. Słyszałem, że do Strefy 2 poszli inni Fikserzy, w tym pani Xichun… Czy wszyscy są cali…
+**Hong Lu:** Xichun sobie poradzi. Ach, skoro o tym mowa, znam taki zabawny żart…
+**Gregor:** Oho, jaki?
+**Hong Lu:** U nas w domu mówi się, że kto z rodzeństwa sam przeżyje do trzynastego roku życia, ten przeżyje nawet rzucony w sam środek Peryferii. Hi, hi…
+**Gregor:** …Ehm, może trochę się pospieszymy? Tu na pewno nie jest lepiej niż w Strefie 1, raczej gorzej. Gdyby tak siostrze coś się stało na twoich oczach…
+**Hong Lu:** Wtedy trzeba będzie chociaż zebrać szczątki i godnie je pochować, kiedy kiedyś wrócę do domu.
+**Hong Lu:** Xichun zrobiłaby dla mnie to samo.
+**Gregor:** …Aha.
+**Gregor:** Eee~ Coś tu… zimno, nie? Wam też?
+…To miejsce sprawia zupełnie inne wrażenie niż Strefa 1.
+W przeciwieństwie do poprzedniego, które ze wszystkich sił stroiło się w przepych…
+…tu rozciąga się posępna ziemia, przytłoczona ponurą ciszą.
+**Ishmael:** Tu jest… jakoś tak upiornie… głucho. Złowieszczo…
+**Rodion:** Oby to była cisza w dobrym znaczeniu~
+**Rodion:** Na przykład taka, że Fikserzy, którzy przyszli tu przed nami, już wszystkich wyczyścili i nie spotkamy żadnego Krwiopijcy…
+**Dante:** Męczy mnie, że nawet nie wiemy, kto przeżył.
+**Gregor:** Módlmy się, żebyśmy sami nie trafili na którąś z tych ulotek…
+**Sinclair:** Ile zostało do zamknięcia La Manchalandu?
+**Yi Sang:** Około pięciu godzin.
+**Rodion:** Dobra, dobra. Idzie gładko. Ej, a może to my najszybciej ze wszystkich wcisnęliśmy przycisk w urządzeniu?
+**Ishmael:** Chociaż ktoś się nam po drodze odłączył…
+**Outis:** Odłączył? Zbyt łaskawe określenie na zdrajcę.
+**Yi Sang:** A jednak trudno o tym nie myśleć.
+**Yi Sang:** Zda się bowiem, iż to nie my przeszliśmy przez Strefę 1… lecz że ów jegomość w stroju kuglarza nas przez nią przepuścił…
+**Rodion:** No… dziwny był z niego Krwiopijca.
+**Sinclair:** P-prawda. I jakiś taki… znajomy…
+**Rodion:** Tak? Pomyślałam tylko, że trochę przypomina Ryōshū, taki z niego artysta.
 **Ryōshū:** …
-Ryōshū quietly let out a cloud of smoke. It briefly lingered midair before turning into a bizarre shape.
-**Sinclair:** T-that's cute... is that a cat-shaped plume?
-**Ryōshū:** Hoo... It's you. Weeping and sniveling.
-**Ryōshū:** An expression of the consequences, should you mistranslate me in the future.
+Ryōshū bez słowa wypuściła długą smugę dymu, która ułożyła się w dziwaczny kształt.
+**Sinclair:** S-słodkie… To kot?
+**Ryōshū:** Hm… To ty, jak się mażesz.
+**Ryōshū:** Obraz tego, co cię czeka, jak źle mnie przetłumaczysz.
 **Dante:** …
-**Gregor:** Ooh...? Huh, this place is pretty neat.
-**Dante:** Ooh, what is it?
-**Gregor:** Look here, on the map. They have an infirmary.
-**Gregor:** 'Guests injured on a ride, guests who need a moment to calm down, or any Bloodfiends who are in urgent need of blood, you can find help here!'...
-**Gregor:** Huh, ain't that awfully nice of them.
-**Sinclair:** They said that La Manchaland was intended to be where Bloodfiends and humans can peacefully, happily coexist.
-**Sinclair:** Maybe... a long, long time ago... it really did work for a while. At least according to the descriptions on this map.
-**Don Quixote:** Nonsense! 'Twould be an impossible task, most evidently!
-**Don Quixote:** An adventure such as this cannot possibly exist in any tale of Don Quixote. A place to coexist with villains...? Pah, absurd...
-**Don Quixote:** Hmm, this subject doth remind me of a case Lord Siegfried had once resolved.
-**Don Quixote:** A battle atop a bridge, it was! Back then, the villains suggested a compromise most devious, not unlike the one suggested by the wicked ones who inhabit this place.
-**Don Quixote:** They sought to seduce him with promises of riches and power, to have him stand with them!
-**Don Quixote:** Yet Lord Siegfried refused to bend his knee!
-**Don Quixote:** He answered their suggestion with but a mighty socking against the villain's jaw...!
-**Ishmael:** Oh, that one-hour edit of the 'battle'? Wasn't it pretty obvious that it was staged—
-**Don Quixote:** ... and declared thusly!
-**Don Quixote:** 'Thou shan't make a purchasable product of I, Siegfried, with thy contemptible money!'
-**Don Quixote:** AND! Fired off his super special laser beam cannon at the villain! ZWAAAAAHHHH—
-**Outis:** Attention, men.
-... A timely intervention from Outis put a stop to Don Quixote's story.
-**Outis:** There are remains of Bloodbags strewn about in close proximity to this attraction.
-**Outis:** It's called... let's see. 'Haunted: Bloody Mary'...
-**Rodion:** Hm. Is this one of those, uh, 'haunted mansion' attractions?
-**Rodion:** Hey, Sinclair. Do ya think these haunted mansions have actual—
-**Sinclair:** S-stop right there! Hey, my parents took me to an amusement park too, okay? S-so don't think you can use this to tease me or scare me like—
-**Rodion:** ... It was a genuine question. I've never been to an amusement park, you know.
-**Yi Sang:** Ahh...
-**Sinclair:** I-I'm sorry.
-**Rodion:** Eh, don'tcha worry about it! So, do these places actually have ghosts or nah?
-**Sinclair:** I-I'm fairly sure they have some pretty cheap-looking animatronics or mannequins at worst.
-**Meursault:** As attractions of that category often admit guests of all ages, including children, they do not place real paranatural entities such as ghosts inside them. However, they often install various tools and visual effects to stimulate fear responses in their guests.
-**Sinclair:** Yeah, these are usually family attractions.
-Where's your family? Your siblings?
-I never had anyone, not even on the day I was born. I've only known... the cold... the loneliness...
-Then let me…
-... grant you the will to live.
-The family I shall grant you will forever be by your side. Come with me.
+**Gregor:** O…? Ciekawe miejsce.
+**Dante:** Ooo, co tam jest?
+**Gregor:** Popatrz. Z mapy wynika, że jest tu nawet izba chorych.
+**Gregor:** Goście, którzy doznali obrażeń na atrakcjach albo zbytnio się przestraszyli, a także Krwiopijcy pilnie potrzebujący krwi otrzymają tu pomo…
+**Gregor:** Ha, ale uprzejmy napis…
+**Sinclair:** La Manchaland… podobno zbudowano jako miejsce, gdzie Krwiopijcy i ludzie mogą żyć szczęśliwie.
+**Sinclair:** Jak się czyta te opisy na mapie… to myślę, że może kiedyś… naprawdę tak było.
+**Don Quixote:** Cóż ty mówisz, to nie mogło się udać!
+**Don Quixote:** Takiej przygody nie ma w słowniku Don Quixote. Miejsce, gdzie żyje się szczęśliwie w zgodzie ze złoczyńcami…
+**Don Quixote:** Hmm, przypomina mi się sprawa, którą rozwiązał niegdyś pan Siegfried.
+**Don Quixote:** Była to bitwa na moście… I wtedy złoczyńcy złożyli mu ponoć nikczemną propozycję.
+**Don Quixote:** Kusili go pieniędzmi i władzą, by stanął po ich stronie!
+**Don Quixote:** Lecz nasz pan Siegfried nie dał się omamić!
+**Don Quixote:** Wymierzył złoczyńcy, co wypluł z siebie tę haniebną propozycję, su-per cios prosto w twarz…!
+**Ishmael:** A, ten film zmontowany do godziny? Przecież od razu widać, że to wyreżyserowane…
+**Don Quixote:** I rzekł tak!
+**Don Quixote:** ‘Myślałeś, że zdołasz kupić mnie, Siegfrieda, za te plugawe pieniądze?!’
+**Don Quixote:** I posłał w niego su-per la-ser, dziaaaaaang…
+**Outis:** Dobrze, wszyscy skupić się tutaj.
+…Outis w samą porę przerwała opowieść Don Quixote.
+**Outis:** Ślady Bukłaków skupiają się przy tej atrakcji.
+**Outis:** Nazywa się… Haunted: Bloody Mary, jak widzę.
+**Rodion:** To chyba coś jak dom strachów.
+**Rodion:** Ach, Sinclair. A w domu strachów to są prawdziwe duchy…
+**Sinclair:** Z-zaraz! Ja też byłem w dzieciństwie z rodziną w parku rozrywki! T-to jak ktoś się ze mnie tak nabija, to ja wcale się nie przestraszę ani…
+**Rodion:** …czy nie, chciałam zapytać. Bo ja jestem w parku rozrywki pierwszy raz…
+**Yi Sang:** Ojej…
+**Sinclair:** P-przepraszam.
+**Rodion:** E tam~ Nic się nie stało. To jak, wychodzą prawdziwe duchy?
+**Sinclair:** Z-zwykle są tam tylko tandetne kukły.
+**Meursault:** Z atrakcji tego typu mogą korzystać także dzieci, dlatego nie umieszcza się w nich prawdziwych duchów. Są tylko urządzenia wywołujące strach.
+**Sinclair:** Tak, chodzi się tam zwykle z rodziną.
+Nie miałaś rodziny ani rodzeństwa?
+Od urodzenia byłam sama. Zawsze było mi zimno i samotnie…
+W takim razie ja…
+sprawię, że nie będziesz już chciała umrzeć.
+Dam ci rodzinę, która będzie z tobą na zawsze. Chodź za mną.
 
 ### Etap 7-21 · O przygodzie Grzeszników, którzy natknęli się na ‘Haunted: Bloody Mary’, nie wiedząc, czy to nawiedzony dom, czy siedziba Krwiopijców
 
@@ -1776,39 +1776,39 @@ The family I shall grant you will forever be by your side. Come with me.
 
 #### Haunted: Bloody Mary
 
-**Sinclair:** It's been so long since I visited one of these haunted mansions... The last time I was at a place like this, I thought when the next time came I'd be here with my family again. Not... all on my own like this...
-**Rodion:** All on your own? C'mon, kiddo... You're here with your coworkers~
-**Heathcliff:** Ahm. Coworkers who are... kinda like family, innit?
+**Sinclair:** Dawno nie byłem w domu strachów… Myślałem, że jak znów przyjdę, to z rodziną… a tu sam…
+**Rodion:** Sam? No wiesz, przykro słuchać… Przecież przyszedłeś z kolegami~
+**Heathcliff:** Ekhm. No, to w sumie jak rodzina, nie?
 **Ryōshū:** …
-**Outis:** Enough chit-chat. Everyone, direct your attention to the floor. There's something there.
-**Outis:** ... Yes, there are numerous signs of battle. Just as I expected.
-**Yi Sang:** A stench, this miasma of rot fills my lungs... it has been some time since the battle took place.
-**Yi Sang:** ... No body here appears to be a Fixer who participated in our ongoing mission.
-... Or maybe they've all been turned into Bloodbags and are shambling through the haunted mansion... but it's probably better to not share that kind of thought here.
-**Dante:** There's blood everywhere...
-Tzzzt... zzzt...
-**Narrator** (*La Manchaland*): I welcome you all with all my heart, dear guests, to Haunted: Bloody Mary.
-The portrait from which the voice was echoing from was torn in half.
-From what we could deduce from the remaining part of the portrait, it was likely a depiction of the king of this castle... or at least, that was the story it tried to convey.
-**Ishmael:** ... It's all torn up.
-**Meursault:** It can be extrapolated from the torn patterns that it was intended to be displayed in its current, tattered, form.
-**Narrator:** You find yourselves in the castle of an ancient, once-prosperous kingdom that has long fallen to ruin.
-**Narrator:** Now, you must explore every corner of this derelict castle to unveil the true secrets of the old kingdom.
-**Narrator:** Please note that there are several installations with the explicit purpose of inducing fear. If you have a heart condition, or cannot handle horror very well, please reconsider partaking in this expedition.
-**Gregor:** So he says.
-**Don Quixote:** W-well! V-v-v-v-verily, I have no such fear in my heart! Pah!
-**Sinclair:** Aagh! Don't squeeze me so tightly, Don Quixote!... Can you let go of my arm, please...?
-**Narrator:** Hm? Sancho, your grace, if you have something you would like to tell me, please come closer and...
-**Narrator:** I missed a line, you say? What... ah, I see.
-**Narrator:** Ahm, ahm. Let the fire of courage light your way in this adventure of cold, bone-chilling fear.
-**Ishmael:** The tour must start somewhere around here... Hm. That mirror's gotta be where the Bloodfiends used to hide to shock their guests. And look, that ceiling panel's slightly ajar. That's probably where—
-**Rozgniewany Krwiopijca** (*La Manchaland*): Keeeeeh! I hate smartasses who can't keep their mouths shut! Stop explaining things!
-**Sinclair:** HEEAAAAGH!!!!!
-**Heathcliff:** Bloody hell!
-**Dante:** Huh, she was right...
-**Rozgniewany Krwiopijca:** Don't you understand that the real fun of Haunted: Bloody Mary is walking into a scare knowing that it's going to happen?! Why can't you just be a good guest?!
-**Ishmael:** Sorry, I'm just not that nice.
-**Rozgniewany Krwiopijca:** We were just going to let you through, but... she's really getting on my nerves!
+**Outis:** Koniec pogaduszek. Na ziemi coś jest, wszyscy się przyjrzeć.
+**Outis:** …Tak jak myślałam, stoczono tu już kilka walk.
+**Yi Sang:** Sądząc po zgniłym odorze, który wypełnia płuca… od tamtej pory upłynęło sporo czasu.
+**Yi Sang:** …Zda się, iż nie ma tu nikogo z Fikserów biorących udział w obecnej obławie.
+…Oczywiście mogli zostać Bukłakami i błąkać się po domu strachów, ale nie ma potrzeby wspominać tu o takiej możliwości.
+**Dante:** Ślady krwi ciągną się dalej…
+Trzsz… trzsz…
+**Narrator** (*La Manchaland*): Drodzy goście, serdecznie witamy w Haunted: Bloody Mary.
+Portret, z którego dobiegał głos, był w połowie rozdarty.
+Sądząc po tym, co z niego zostało, miał chyba przedstawiać króla tego zamku… taki był zamysł.
+**Ishmael:** …Wszystko zniszczone.
+**Meursault:** Z kształtu rozdarcia wynika, że płótno przecięto celowo, zanim tu zawisło.
+**Narrator:** Oto stary zamek królestwa, które dziś leży w ruinie, choć niegdyś przeżywało wspaniały rozkwit.
+**Narrator:** Waszym zadaniem będzie zbadać każdy zakamarek zamku i odkryć tajemnice dawnego królestwa.
+**Narrator:** Znajdziecie tu wiele urządzeń, które mogą przestraszyć, dlatego osoby o słabym sercu lub nerwach powinny może raz jeszcze przemyśleć udział w wyprawie.
+**Gregor:** No to słyszeliście.
+**Don Quixote:** J-j-j-ja się takich rzeczy nie lękam!
+**Sinclair:** Au, jak pani tak mocno ściska, to boli, pani Don Quixote… Proszę puścić moje ramię…
+**Narrator:** Hm? Jaśnie panienko Sancho, jeśli ma panienka coś do powiedzenia, proszę podejść bliżej…
+**Narrator:** Wypadła kwestia? Jak to… A, faktycznie, umknęło.
+**Narrator:** Ekhm. Życzymy wyprawy, w której nawet w lodowatym strachu nie stracicie odwagi.
+**Ishmael:** Chyba stąd się zaczyna… Sądząc po układzie, z tamtego lustra pewnie wyskakiwali znienacka ukryci Krwiopijcy. A skoro to łączenie sufitu jest luźne, to tu pewnie też…
+**Rozgniewany Krwiopijca** (*La Manchaland*): Kjaaach! Najmniej zabawni są tacy, co wszystko tłumaczą! Wiesz o tym?
+**Sinclair:** Aaaaaaaach!!!!
+**Heathcliff:** Cholera! Ale mnie przestraszył!
+**Dante:** Naprawdę tu są…
+**Rozgniewany Krwiopijca:** Cały urok Haunted: Bloody Mary polega na takich gościach, co wrzeszczą, choć wiedzą, co ich czeka!
+**Ishmael:** Ja nie jestem z tych miłych.
+**Rozgniewany Krwiopijca:** Mieliśmy siedzieć cicho w ukryciu, ale ta tutaj tak mnie wkurzyła, że nie wytrzymam…!
 
 ### Etap 7-22 · O ukrytych Krwiopijcach i Fikserach, którzy przeszli tędy przed nami
 
@@ -1816,35 +1816,35 @@ From what we could deduce from the remaining part of the portrait, it was likely
 
 #### Haunted: Bloody Mary
 
-**Heathcliff:** Right, then. Was that the last of the Bloodfiends here?
-**Don Quixote:** Mhm! 'Twas a victory in our favor!
-**Ryōshū:** No. There's more.
-**Ryōshū:** Trembling rats inside that coffin. They lack even a morsel of shame.
-We opened the coffin Ryōshū singled out...
-**Zaskoczony Krwiopijca** (*La Manchaland*): Gah! Holy shit!
-... and several Bloodfiends came tumbling out.
-**Gregor:** L-look who's talking...
-**Dante:** ... Ryōshū, can you see through walls, by any chance?
-**Ryōshū:** I only smelled their dirty cowardice.
-**Zaskoczony Krwiopijca:** ... Did... did they leave?
-**Hong Lu:** Who do you mean by 'they'?
-**Zaskoczony Krwiopijca:** The monsters who came to hunt us... those... bastards going around smashing our rides and attractions...
-**Hong Lu:** Ohh~ I think I know who you're talking about. Did they make it safely past this attraction?
-**Zaskoczony Krwiopijca:** Probably...?
-**Outis:** You didn't get a good look at them?
-**Zaskoczony Krwiopijca:** We had no choice. Our roles were to jump out and scare people during the 'The Banquet with Bloodfiends' scene, but... we stayed put in here because they were even scarier...
-**Zaskoczony Krwiopijca:** Th-the visitors used to scream and run when we'd jump out of these coffins... They really, really loved it... We even took pictures with them once they were done with the attraction...
-**Zaskoczony Krwiopijca:** Hey, guys... wanna know something cool? We're running an event where we'll take a free commemorative picture with you for only 400ml of blood. How's that, how's that? Don't ya wanna leave a picture of this spoooooky experience?
-**Zaskoczony Krwiopijca:** 400ml is nothing, right? It's just a little trickle of blood with no danger to your health. I even heard that you humans have to draw blood once in a while anyway to renew your blood supply and keep things fresh and healthy. You all wanna live long, healthy lives, don't you? I betcha do!
-**Heathcliff:** Mate, you serious...?
-**Zaskoczony Krwiopijca:** Heeugh! No, no. I'm sorry. I won't drink your blood. Not even a drop. I... I didn't want to be a part of that plan anyway... I just wanted to get out of here.
-**Zaskoczony Krwiopijca:** ... That reminds me. I wonder what happened to the one who managed to escape? I should've run away too, when I had the chance...
+**Heathcliff:** No to co, z Krwiopijcami tutaj koniec?
+**Don Quixote:** Hm! Wygląda na to, żeśmy wszystkich pokonali!
+**Ryōshū:** Nie, są jeszcze.
+**Ryōshū:** W tamtej trumnie. Trzęsą się żałośnie. Za grosz godności.
+Gdy zgodnie ze słowami Ryōshū otworzyliśmy wieko trumny…
+**Zaskoczony Krwiopijca** (*La Manchaland*): Aaa! Ale strachu napędziliście!
+…wytoczyli się z niej ukryci Krwiopijcy.
+**Gregor:** T-to raczej my się przestraszyliśmy…
+**Dante:** …Ryōshū, ty widzisz przez ściany?
+**Ryōshū:** Po prostu wyczułam podły smród tych, co żebrzą o życie.
+**Zaskoczony Krwiopijca:** …Tamci… tamci już poszli?
+**Hong Lu:** O kim mowa?
+**Zaskoczony Krwiopijca:** O tych, co przyszli na nas polować… co rozwalali nam wszystkie atrakcje…
+**Hong Lu:** Aa~ Chyba wiem, o kogo chodzi. Czy przeszli dalej cali i zdrowi?
+**Zaskoczony Krwiopijca:** Chyba poszli dalej…
+**Outis:** Nie widzieliście ich dobrze?
+**Zaskoczony Krwiopijca:** Nie było wyjścia, mieliśmy straszyć w scenie ‘Kolacja z Krwiopijcami’, ale tamci byli tak straszni, że cały czas siedzieliśmy w ukryciu…
+**Zaskoczony Krwiopijca:** Normalnie, jak wyskakiwaliśmy z trumny, wszyscy goście z krzykiem uciekali… Wiecie, jacy byliśmy popularni… Na koniec robiliśmy sobie z nimi pamiątkowe zdjęcia…
+**Zaskoczony Krwiopijca:** Ach, wiecie co? Mamy taką promocję: za oddanie zaledwie 400 ml krwi robimy wam zdjęcie za darmo, co wy na to, co? Nie chcecie mieć wspólnej pamiątki, od której krew się mrozi w żyłach?
+**Zaskoczony Krwiopijca:** 400 ml to przecież ilość, która w ogóle nie zagraża życiu. Gdzieś mi się obiło o uszy, że ludzie muszą regularnie upuszczać krew, bo wtedy odnawia się nowa i są zdrowsi. Wszyscy chcecie żyć długo, prawda?
+**Heathcliff:** Co te stwory gadają…
+**Zaskoczony Krwiopijca:** Hiii! Nie, przepraszam. Nigdy nie wypiję krwi. Tak naprawdę wcale mi się nie paliło do tego planu… Chciało mi się stąd wyrwać.
+**Zaskoczony Krwiopijca:** A właśnie, słyszało się, że jeden z nas stąd uciekł. Ciekawe, co się z nim stało? Trzeba było zwiać razem z nim.
 **Dante:** …
-**Faust:** It is likely that he is referring to Cassetti.
-**Zaskoczony Krwiopijca:** But... would outside be any better? How will I live on? Hiding in sewers like rats... hiding from humans...?
-**Zaskoczony Krwiopijca:** I don't want that life... no, but this place is also just... so... ahh...
-**Zaskoczony Krwiopijca:** We're cornered... there's nothing we can do! We have no options left! It's either die or live a life worse than dying...!
-**Zaskoczony Krwiopijca:** This accursed La Manchaland!
+**Faust:** Mowa chyba o Cassettim.
+**Zaskoczony Krwiopijca:** Ale jak wyjdę… to jak będę żyć? Trzeba by się płaszczyć przed ludźmi i gnieździć gdzieś w podziemnych kątach.
+**Zaskoczony Krwiopijca:** Nie chcę tego… Ale tu też… aaach…
+**Zaskoczony Krwiopijca:** Cokolwiek by robić, zostaje albo śmierć, albo życie gorsze od śmierci…!
+**Zaskoczony Krwiopijca:** Przeklęty La Manchaland!
 
 ### Etap 7-23 · Gdzie się opowiada \<O królu, co był samotny, i rodzinie, co była szczęśliwa>
 
@@ -1852,69 +1852,69 @@ We opened the coffin Ryōshū singled out...
 
 #### Haunted: Bloody Mary
 
-**Narrator** (*La Manchaland*): Tzzzt... zzzt...
-**Narrator:** Congratulations, O brave adventurers. You have uncovered every secret of the kingdom.
-**Narrator:** It is time I let you leave. Should you face such terrors in the world beyond, remember your bravery here and triumph over them as you have today.
-**Narrator:** And now, please give a warm welcome to the Bloodfiends of the attraction 'Haunted: Bloody Mary'. They'll be here for the "Spooky Scary Photoshoot with Bloodfiends".
-**Ishmael:** And the narration just stops there, huh. Well, we already took care of the Bloodfiends who were supposed to show up on cue, so... yeah. Makes sense.
-**Ryōshū:** He would've G.U.H.
-**Sinclair:** ... "He would've graced us himself", she says.
-**Narrator:** What misfortune! Every clue that may have shed light on the secrets of this tragic kingdom's history has all been pulverized by the guests who passed through before you.
-**Dante:** ... Did the voice just change? It wasn't just the audio quality this time, right?
-**Don Quixote:** ... 'Tis the voice of that Sansón.
-**Narrator:** And our dear Bloodfiend actors who have put so much effort into giving you a good surprise have all disappeared as well.
-**Don Quixote:** ... We have brought righteous judgment upon those evil wretches.
-**Narrator:** Even the gentleman responsible for that narration...
-**Narrator:** Well, perhaps in place of a photoshoot, we could slot in a brief explanation about the secrets of this kingdom.
-The voice beyond the speaker began with a hint of excitement, as though he'd been expecting this situation all along. Or maybe he's expecting something to come of this.
-**Narrator:** ... Long, Long ago, a lonesome king resided within the towering walls of this great castle.
-**Narrator:** Enduring so many years in such a desolate place... wore him down.
-**Narrator:** Lonely mornings, silent nights. The king's heart forever a hollow void.
-**Narrator:** So, this soul-crushing loneliness drove the king to yearn for… a family.
-**Narrator:** Desperately. Oh, so desperately.
-**Narrator:** So, the king began turning his wish into reality. Forging a family of his own, blood-bound, to spend the rest of their lives together until the end of days.
-**Narrator:** The king's love for his family was bottomless and generous; soon, the cold, desolate castle became a cozy home brimming with warm laughter.
-**Narrator:** Yet, perhaps... happiness simply isn't a thing that lasts.
-**Narrator:** It was on one of those many happy days when a knight, hailing from a faraway kingdom, arrived at the gates of this castle.
-**Narrator:** The knight was a traveler and a wanderer with hundreds of adventures and thousands of tales to tell, collected from hither and thither and yonder beyond the world outside the castle.
-**Narrator:** The king, who had spent his entire life never setting so much as a foot outside the castle, requested that the knight recount tales of those adventures to him.
-**Narrator:** The knight, at want of any reason to refuse this request, said as such: "O honored king! Verily, I shall regale thee with tales of the worlds I've witnessed, the adventures I've undertaken!"
-**Narrator:** Soon, something new, something different, began to fill the castle—tales of thrilling adventures. Some days, they would talk of a long voyage at sea, of heroes braving the relentless waves. Some days, they would whisper the heartbreaking, tragic tale of lovers. Some days, they would sing of a hero's perilous encounter with an unyielding monster... and it kept going, and going, and going, as though 'the end' was an idea alien to them.
-**Narrator:** As the king spent days upon days without sleep or rest, lost in the tales of adventures, he soon came to a grave realization.
-**Narrator:** That his family of blood... this confined happiness locked within the castle... cannot fill that void in his heart.
-**Narrator:** So, the king began to fill that emptiness with tales of adventures the knight regaled him with. And his infinite love for his family started to grow in a different direction. Toward adventure. Toward the knight. And toward the world outside the periphery of his castle.
-**Narrator:** The family thought it wouldn't last. It was all but a fleeting dream, after all—just a brief, silly whim in which he fancied himself as what he was not, donning himself a pair of ragged boots and wielding an iron lance.
-**Narrator:** The family waited. Waited for the king, their creator who not only gave them love... but bequeathed them the same void of the heart, to love them, and only them, again.
-**Narrator:** Yet, for all their waiting, what came thereafter from the king's mouth was bitter to their ears.
-**Narrator:** "Let us bring down the walls of this castle! Let us make friends with those outside!" declared the king.
-**Narrator:** The family was afraid. To bring down the castle meant that their comfortable, familiar, and eternal home and nest was to be no more.
-**Narrator:** But the family loved the lonely king and his will, enough to help him demolish his own castle. So the deed was done, spades in their hands.
-**Narrator:** Yet... those who lived outside the castle were far too different from those who lived within.
-**Narrator:** The king's family had to give up so many things.
-**Narrator:** Happiness. Joy. Ecstasy. Pleasure. Hope. Anticipation...
-**Narrator:** They had to give them all up, because otherwise... they could not become friends with those outside the castle.
-**Narrator:** So the king outlawed happiness from his family.
-**Narrator:** Because he believed that they could be happy merely by watching the happiness of others, of those who lived outside the castle, blossom. That happiness was something that could be shared.
-**Narrator:** Believing that their happiness could be our own, in time.
-**Narrator:** All of our pursuits of happiness... were deigned a sin.
-**Narrator:** So I ask: why must we repent for our happiness?
-**Sinclair:** There were so many mentions of 'family'... What do you suppose he's trying to say?
-**Ryōshū:** A load of shit, that's what.
+**Narrator** (*La Manchaland*): Trzsz… trzsz…
+**Narrator:** Gratulujemy, dzielni odkrywcy. Odkryliście wszystkie tajemnice królestwa.
+**Narrator:** Życzymy, byście i w świecie na zewnątrz, stając twarzą w twarz z lękiem, zawsze dzielnie go pokonywali…
+**Narrator:** A teraz przedstawimy Krwiopijców z Haunted: Bloody Mary, którzy poprowadzą ‘Mrożącą krew w żyłach sesję zdjęciową z Krwiopijcami’.
+**Ishmael:** Narracja się urwała. Cóż, Krwiopijców do przedstawienia już załatwiliśmy.
+**Ryōshū:** Pewnie S.P.
+**Sinclair:** …Mówi, że pewnie sam by to poprowadził.
+**Narrator:** Niestety, wszystkie wskazówki dotyczące tajemnic królestwa zniszczyli goście, którzy byli tu przed wami.
+**Dante:** Tym razem chyba zmieniła się nie tylko jakość dźwięku, ale i głos, nie?
+**Don Quixote:** …To głos tego całego Sansóna.
+**Narrator:** Zniknęli też wszyscy aktorzy-Krwiopijcy, którzy tak wspaniale was straszyli.
+**Don Quixote:** …Wszyscy ci złoczyńcy ponieśli zasłużoną karę.
+**Narrator:** Nawet nasz lektor…
+**Narrator:** Wygląda na to, że zamiast sesji zdjęciowej przyda się raczej objaśnienie tajemnic tego królestwa.
+Głos zza głośnika ciągnął dalej lekko podekscytowanym tonem, jakby przewidział obecną sytuację albo wiązał z nią jakieś nadzieje.
+**Narrator:** …Król przez długie lata mieszkał samotnie w ogromnym zamku.
+**Narrator:** Życie tam, gdzie nie ma nikogo, z pewnością nie było łatwe.
+**Narrator:** Samotne poranki, ciche noce. Serce króla każdego dnia, bez wyjątku, wypełniała pustka.
+**Narrator:** Król był tak bardzo samotny, że zapragnął mieć rodzinę.
+**Narrator:** Żarliwie… bardzo żarliwie.
+**Narrator:** I tak, zgodnie ze swym życzeniem, król zaczął tworzyć rodzinę związaną krwią… która miała być z nim do końca życia.
+**Narrator:** Król obdarzał całą rodzinę hojną miłością. I niebawem zimny zamek stał się domem dla wszystkich, pełnym śmiechu.
+**Narrator:** Ale może szczęście po prostu nie trwa długo.
+**Narrator:** Pewnego szczęśliwego dnia z dalekiego królestwa przybył w odwiedziny pewien rycerz.
+**Narrator:** Rycerz przewędrował świat poza zamkiem wzdłuż i wszerz i nosił w sobie setki przygód i tysiące opowieści.
+**Narrator:** Król, który całe życie spędził w zamku, poprosił rycerza, by opowiadał mu historie.
+**Narrator:** Rycerz nie miał powodu odmówić. Rzekł: “Opowiem królowi o wszystkim: o świecie, który ujrzały me oczy, o przygodach, które mnie spotkały!”
+**Narrator:** Wkrótce zamek wypełniły pasjonujące opowieści o przygodach, od których serce króla biło żywiej. Jednego dnia o żegludze przez wzburzone fale, innego o żarliwej miłości pewnych ludzi, jeszcze innego o śmiertelnym boju z potworem… Opowieściom nie było końca.
+**Narrator:** Król, który całymi dniami i nocami bez snu słuchał opowieści rycerza, pewnego dnia pojął pewną ważną prawdę.
+**Narrator:** Że sama rodzina z krwi… samo szczęście w zamku nie wypełni do końca jego pustki.
+**Narrator:** Zaczął więc wypełniać ją przygodami rycerza. A jego miłość, skierowana dotąd tylko ku rodzinie, z wolna rosła w stronę przygód, w stronę rycerza i w stronę świata za murami.
+**Narrator:** Rodzina myślała, że to nie potrwa długo. Że król w znoszonych butach i z żelazną kopią w dłoni pogrążył się tylko na chwilę w śnie na jawie.
+**Narrator:** Rodzina więc czekała. Aż król, stwórca, który zostawił im w spadku swoją pustkę, znów będzie kochał tylko ich.
+**Narrator:** Ale słowa króla, które usłyszeli na końcu tego czekania, wcale nie były dla nich słodkie.
+**Narrator:** “Zburzmy ten zamek i zaprzyjaźnijmy się ze wszystkimi ludźmi na zewnątrz!” - zawołał król.
+**Narrator:** Rodzina się bała. Zburzyć zamek znaczyło przecież zniszczyć ich przytulną, wieczną siedzibę.
+**Narrator:** Ale rodzina szanowała wolę króla i kochała go, więc wszyscy chwycili za łopaty i zgodnie zaczęli burzyć zamek.
+**Narrator:** Jednak… ludzie spoza zamku żyli zupełnie inaczej niż ci w zamku.
+**Narrator:** Rodzina króla musiała porzucić wiele rzeczy.
+**Narrator:** Radość, wesołość, zachwyt, rozkosz, nadzieję, oczekiwanie…
+**Narrator:** Tylko porzucając to wszystko… mogli się z nimi zaprzyjaźnić.
+**Narrator:** Dlatego król zakazał rodzinie być szczęśliwą.
+**Narrator:** Wierzył, że sam widok szczęśliwych ludzi za murami sprawi, że rodzina dostanie cząstkę ich szczęścia i też będzie szczęśliwa.
+**Narrator:** Wierzył, że ich szczęście kiedyś stanie się naszym szczęściem.
+**Narrator:** I tak wszystkie nasze starania o szczęście stały się grzechem.
+**Narrator:** Dlaczego za nasze szczęście mamy pokutować?
+**Sinclair:** Rodzina… Co właściwie chciał przez to powiedzieć?
+**Ryōshū:** Rozwlekłe brednie.
 **Heathcliff:** …
-**Hong Lu:** How interesting. I wonder if that family ever had real happiness to begin with?
-While everyone else found themselves rendered speechless by this gloomy tale, Hong Lu did not hesitate to share his thoughts as though it was just another lighthearted tale.
-**Hong Lu:** Ah, look; I see the exit sign over there. Looks like this is where the attraction ends?
-**Dante:** ... Y-yeah. It says something under there...
-There was a sign on the wall with instructions written in bolded letters.
-'All Bloodfiends must attend at least one weekly consultation session with the Priest.'
-**Gregor:** Consultation session...
-**Yi Sang:** Consultations of what kind, and on which subject... One must wonder.
-**Rodion:** Hmm... anything, I guess? Or maybe it's like... a confession?
-**Gregor:** Huh. I know it's clearly not true anymore, but...
-**Gregor:** ... La Manchaland must've put in a lot of effort back in the day.
-**Yi Sang:** Indeed. Perhaps... they once dreamed of coexistence.
-**Don Quixote:** ... Nay.
-**Don Quixote:** Nothing but wicked trickery, all.
+**Hong Lu:** Ciekawa historia. Czy ta rodzina w ogóle kiedykolwiek była szczęśliwa?
+Hong Lu mówił zwyczajnie, jakby niezbyt się tym przejmował, ale reszta, może przez ciężar tej opowieści, nie potrafiła wydobyć z siebie słowa.
+**Hong Lu:** Ach, tam widać znak wyjścia. Na tym chyba ta atrakcja się kończy.
+**Dante:** …T-tak. Chyba coś tam jest napisane…
+Na ścianie widniała informacja wypisana grubymi literami.
+‘Wszyscy Krwiopijcy obowiązkowo raz w tygodniu odbywają rozmowę z Proboszczem.’
+**Gregor:** Rozmowę…
+**Yi Sang:** Ciekawe, cóż to za rozmowy…
+**Rodion:** Bo ja wiem… o czymkolwiek? Taka… spowiedź?
+**Gregor:** No, ale kiedyś…
+**Gregor:** …La Manchaland chyba naprawdę się starał…
+**Yi Sang:** Może istotnie marzyli niegdyś o współistnieniu…
+**Don Quixote:** …Nie.
+**Don Quixote:** To niemożliwe. To wszystko niegodziwe sztuczki.
 
 ### Etap 7-24 · O skruszonych Krwiopijcach i dziwacznej ankiecie
 
@@ -1922,54 +1922,54 @@ There was a sign on the wall with instructions written in bolded letters.
 
 #### Konfesjonał
 
-After a short journey, we came upon a quiet and solemn-looking room.
-And in front of it stood...
+Dalej ujrzeliśmy cichy, uroczysty pokój.
+A przed nim, jakby na nas czekali…
 **Modlący się Krwiopijca** (*La Manchaland*): …
-... a group of Bloodfiends, looking at us in anticipation.
-But they all appeared to have gone through their share of battles. Many of them appeared injured and out of breath, clearly exhausted.
-**Modlący się Krwiopijca:** Are you here for the consul... excuse me. For the confession?
-**Outis:** Confession? What are you talking about?
-**Modlący się Krwiopijca:** Within this room is the one who forgives our sins.
-**Modlący się Krwiopijca:** But before you enter... take a deep breath. And please, give an honest answer to my questions.
-**Modlący się Krwiopijca:** First. How intense is your desire for blood today?
-**Modlący się Krwiopijca:** One for "a lot". Two for "mildly". Three for "somewhat". Four for "Intensely, unbearably". Five for "It is driving me insane". Six for "It's killing me".
-**Rodion:** ... This one kinda seems out of it, too.
-**Don Quixote:** Whatever nonsense art thou speaking of? 'Tis none, of course!
-**Modlący się Krwiopijca:** Then here's my second question. Did you consume your hemobar today? One for "yes", and two for "no".
-**Sinclair:** Wai—
-**Modlący się Krwiopijca:** DON'T! Don't Cut me off! You must answer all of these questions to be granted audience with the Priest.
-**Modlący się Krwiopijca:** If you have not consumed a hemobar today, then please explain your reasoning.
-**Modlący się Krwiopijca:** ... Dammit, isn't it obvious?! It tastes like shit! Even sucking blood from an insect would taste better than that! You'd agree, wouldn't you? Huh?!
-**Rodion:** Oh, boy...
-**Dante:** Guys... get ready.
-**Modlący się Krwiopijca:** Last question: did you feel the parchedness in your throat when you looked at a human today? Say yes, no, yes, no, YES, NO. YES, NO. YES YES YES YESYESYESYESSSSS!!!
-**Modlący się Krwiopijca:** YES! ALWAYS! LIKE I'M ABOUT TO GO INSANE! No, actually, not really. Not even for a moment.
+…stali Krwiopijcy, wpatrzeni w naszą stronę.
+Najwyraźniej jednak stoczyli już niejedną walkę: nie dość, że wszędzie było widać zniszczenia, to wszyscy dyszeli ciężko i wyglądali na wyczerpanych.
+**Modlący się Krwiopijca:** Czy i państwo przyszli na rozmowę… nie, by okazać skruchę?
+**Outis:** O czym ty mówisz? Skrucha?
+**Modlący się Krwiopijca:** W tym pokoju jest ten, kto odpuszcza nam grzechy.
+**Modlący się Krwiopijca:** Ale najpierw… proszę głęboko odetchnąć i odpowiedzieć na wszystkie moje pytania.
+**Modlący się Krwiopijca:** Pytanie pierwsze. Jak bardzo myśli się dziś państwu o krwi?
+**Modlący się Krwiopijca:** Jeden - bardzo, dwa - średnio, trzy - umiarkowanie, cztery - nie do wytrzymania, pięć - aż można oszaleć, sześć - aż można umrzeć.
+**Rodion:** …Ten też jest jakiś nie teges?
+**Don Quixote:** Cóż ty pleciesz, rzecz jasna ani razu o niej nie pomyślałam!
+**Modlący się Krwiopijca:** …Zatem pytanie drugie. Czy zjedli dziś państwo batonik z krwi? Jeden - tak, dwa - nie.
+**Sinclair:** Chwileczkę…
+**Modlący się Krwiopijca:** Proszę nie przerywać! Tylko po odpowiedzi na wszystkie pytania można spotkać się z księdzem proboszczem.
+**Modlący się Krwiopijca:** Jeśli nie, to z jakiego powodu?
+**Modlący się Krwiopijca:** Cholera, to chyba oczywiste! Smak ma, psiakrew, żaden. Nawet krew wyssana z robaka byłaby smaczniejsza, prawda? No nie?!
+**Rodion:** Ojej…
+**Dante:** Przygotujcie się…
+**Modlący się Krwiopijca:** Ostatnie pytanie: czy na widok człowieka zaschło dziś państwu w gardle? Tak, nie, tak, nie, tak, nie, tak, nie. Tak tak tak tak tak tak!!!
+**Modlący się Krwiopijca:** Tak, zawsze! Do szaleństwa! Nie… właściwie… ani przez chwilę.
 
 *— Po walce —*
 
 **Modlący się Krwiopijca** (*La Manchaland*): Ach…
-**Modlący się Krwiopijca:** I have sinned. I have sinned once again today, I confess...
-**Modlący się Krwiopijca:** Take... take me to the Priest... They said it's all going to be okay if I visit the Priest when I feel the thirst... They said...
-**Ishmael:** So that Priest is... in there, right?
-**Modlący się Krwiopijca:** You're going to have to wait your turn... the other... ones sought the Priest too... Must've been sinners as well...
-**Modlący się Krwiopijca:** So... there might be a... queue...
-**Modlący się Krwiopijca:** Oh, the Priest... gladly... ...ing the sins in our stead...
-**Dante:** We should probably... check what's behind this door, right?
-**Don Quixote:** I shall take the vanguard, Manager Esquire!
-**Dante:** Woah...
-**Don Quixote:** Villains! I—
+**Modlący się Krwiopijca:** Moja wina. Dziś znowu grzech… Wyznaję…
+**Modlący się Krwiopijca:** Zabierzcie mnie… zabierzcie do księdza proboszcza… Mówili, że jak chce się pić, to trzeba iść do księdza proboszcza… że wtedy wszystko będzie dobrze.
+**Ishmael:** Ten cały Proboszcz… jest tam w środku, tak?
+**Modlący się Krwiopijca:** Trzeba będzie poczekać na swoją kolej… Tamci też poszli przed chwilą do księdza proboszcza, widać zgrzeszyli…
+**Modlący się Krwiopijca:** Więc może będzie… kolejka…
+**Modlący się Krwiopijca:** Ksiądz proboszcz zawsze… za nas wszystkie grzechy chętnie…
+**Dante:** Trzeba będzie… otworzyć drzwi, prawda?
+**Don Quixote:** Mości Kierowniku! Ja pójdę przodem!
+**Dante:** Ej…
+**Don Quixote:** Tych złoczyńców…
 **Dante:** …!
-What I am certain of, is that this intruder will never leave us alone until we open our gates.
-We must put an end to this insolency soon, wouldn't you agree?
-I suppose you will understand me when you create your own ***...
-Worry not. I intend to put an end to this today. I have been planning to do so for a while.
-When we entered, we saw... a dying Bloodfiend, nearing his death.
-His mask was already cloven in half, revealing the pitiful tragedy behind.
-It no longer served as a mask to hide his face.
-**Proboszcz:** Have you... come here... to confess your sins?
-**Proboszcz:** Ah... what joy... Rarely do I receive those who... are so willing to confess...
-**Ryōshū:** This one... He's only a smoldering stub.
-**Ryōshū:** I could snuff out his embers with a gentle stomp.
+Pewne jest jedno: nie odejdą, dopóki im nie otworzymy.
+Czy nie czas już, by Ojciec to rozstrzygnął?
+Gdybyś i ty stworzyła wreszcie… ***, zrozumiałabyś mnie.
+I tak zamierzałem dziś z tym skończyć.
+Przed nami leżał konający Krwiopijca, ledwie łapiący oddech.
+Jego maska była w połowie zdarta… i dawno już przestała cokolwiek zasłaniać.
+Odsłaniała zmasakrowaną twarz.
+**Proboszcz:** Czy i państwo… przyszli wyznać grzechy?
+**Proboszcz:** Ach… jakże się cieszę… Niełatwo przecież… przyjść tu z własnej woli… by okazać skruchę…
+**Ryōshū:** Ten tu… to niedopałek, zostało mu ledwie kilka sztachów.
+**Ryōshū:** Wystarczy lekko przydepnąć, a żar zgaśnie.
 
 ### Etap 7-25 · O tym, jak Sansón zdradza z góry prawdę, którą uważny widz i tak by dostrzegł
 
@@ -1977,128 +1977,128 @@ It no longer served as a mask to hide his face.
 
 #### Konfesjonał
 
-**Jia Xichun** (*???*): Don't touch it. That thing is mine.
-Xichun and her men approached us, appearing to be in pristine condition compared to the Priest.
-**Hong Lu:** ... Xichun.
-**Jia Xichun:** Shut up. I don't want to waste any more time talking to you.
-**Hong Lu:** Ha ha.
-**Gregor:** This one's almost dead. What's the point of keeping him alive?
-**Outis:** ... Isn't it obvious? These are signs of torture.
-**Outis:** It seems that the device in Area 2 has already been activated... So what are you torturing him for? Prying for more information?
-**Jia Xichun:** Yes. Haven't I told you already?
-**Jia Xichun:** My goal isn't the eradication of La Manchaland.
-**Ishmael:** Okay. But I doubt you came all the way out here just to enjoy torturing some Bloodfiend.
-**Jia Xichun:** You're right. We're not like those Bloodfiend Hunters... we don't torture them for sport.
-**Jia Xichun:** The Hunters exist only to inflict as much pain as possible against as many Bloodfiends they can get their hands on, you know? They don't even care about the money.
-**Jia Xichun:** But I don't care about either of those. What I'm looking for is a specific piece of information I came all the way in here for.
-I wanted to know what 'specific piece of information' she was talking about, but I was pretty positive that she wasn't going to answer that question anyway.
-**Jia Xichun:** Well, you arrived just in time. I was just about to crush its skull and brain within it, anyway.
-**Jia Xichun:** No amount of pain could wake it from... whatever this dazed state it's in. As you can see...
-**Jia Xichun:** ... it must've been long driven mad from pain. Reminds you of the Heishou of our family huh, big brother?
-**Hong Lu:** …….
-Jia Xichun asked as she gestured toward the Priest, who was splayed out helplessly on the ground. Her voice was dripping with contempt.
-Despite her viciously threatening words, the look on the Priest's face was serene. He looked at us with eyes that couldn't be more at peace.
-**Proboszcz:** Seeing you and your... friends... reminds me... of one of the visitors to my confessional.
-**Proboszcz:** I don't quite recall when it was, but a Bloodfiend by the name of Lorenzo became a repeat visitor to the confessional. At first, I wasn't sure why he would feel the need to visit me; he simply exuded positivity that much.
-**Proboszcz:** 'Oh, dear Priest. I'm doing great today! These hemobars really are some impressive inventions.'
-**Proboszcz:** 'Oh, I gobbled up one-hundred-and-ten hemobars today. In one sitting... This has to be some record, right?'
-**Proboszcz:** Tragically, Lorenzo's positivity did not last.
-**Proboszcz:** 'Today I... licked a syringe for three hours. There was a droplet of blood on that thing... and ah, I can't forget that blissful taste lingering on the needle.'
-**Proboszcz:** 'I didn't eat a single hemobar today. We've known for a while now that these stupid bricks don't do anything. They do jack shit for us, and you know that.'
-**Proboszcz:** 'How much longer are we... are we going to have to live like this?'
-**Proboszcz:** I knew the answer to his question, so I gave it to him. "You know this already, Lorenzo..."
-**Proboszcz:** "From endless forbearance comes coexistence."
-**Proboszcz:** "So sing and cheer louder! The more pain you feel, bury it, suppress it with laughter! Let laughter never end here, at La Manchaland!"
-**Proboszcz:** However... the last time I saw a true, genuine smile on Lorenzo's face...
-**Proboszcz:** ... was moments before he was buried under this place, his head burst open, his brain spilling.
-**Proboszcz:** It made me curious.
-**Proboszcz:** What is the meaning of burying someone who lives still?
-**Proboszcz:** You and I would never know the answer to that question, would we?
-**Proboszcz:** Did you bury the body of Cassetti yourself as well, hm? That fugitive?
-**Don Quixote:** ...! U-unhand me...!
+**Jia Xichun** (*???*): Nie ruszać. To moja zdobycz.
+Podeszła do nas Xichun ze swoimi ludźmi; w przeciwieństwie do Proboszcza wyglądali na całych, bez jednego zadrapania.
+**Hong Lu:** …Xichun.
+**Jia Xichun:** Nawet nie otwieraj ust. Nie chcę znowu tracić czasu na bzdury.
+**Hong Lu:** Ha, ha.
+**Gregor:** Spokojnie dałoby się go dobić, a wy go tak zostawiacie. Czemu?
+**Outis:** …To chyba oczywiste. Ślady tortur.
+**Outis:** Urządzenie w Strefie 2 ktoś już uruchomił… Skoro i tak można przejść dalej, to co jeszcze chcecie z niego wycisnąć?
+**Jia Xichun:** No. Chyba mówiłam.
+**Jia Xichun:** Obława na La Manchaland to nie mój cel.
+**Ishmael:** Ale nie wyglądacie też na takich, co przyszli tu dla przyjemności z torturowania.
+**Jia Xichun:** Zgadza się. Nie jesteśmy Łowcami Krwiopijców, nie bawią nas takie rzeczy.
+**Jia Xichun:** Tamtym nawet nie chodzi o zarobek… Dla nich liczy się tylko to, żeby zabić jak najwięcej Krwiopijców i jak najboleśniej.
+**Jia Xichun:** Ale ja to co innego. Potrzebuję informacji. Po nią tu weszłam.
+Nawet gdybym zapytał, jakiej informacji, raczej nie doczekałbym się odpowiedzi, więc tylko powtórzyłem to pytanie w myślach.
+**Jia Xichun:** Ale i tak miałam mu zaraz rozwalić mózg.
+**Jia Xichun:** Choćby nie wiem jak go męczyć, nie odzyskuje przytomności umysłu. Jak widać…
+**Jia Xichun:** Pewnie dawno już oszalał z bólu. Nie przypominają ci się Heishou z naszego domu, bracie?
+**Hong Lu:** …
+Jia Xichun wskazała brodą Proboszcza, który leżał w żałosnym stanie, i odezwała się pogardliwie.
+Mimo tak groźnych słów Proboszcz, z trudem łapiąc oddech, patrzył na nas tylko ze spokojem na twarzy.
+**Proboszcz:** Kiedy na państwa patrzę… przypomina mi się… jeden z moich dawnych rozmówców.
+**Proboszcz:** Od pewnego czasu przychodził tu regularnie Krwiopijca imieniem Lorenzo. Z początku był tak pogodnego ducha, że rozmowy w ogóle nie były mu potrzebne.
+**Proboszcz:** ‘Och… proszę księdza, dziś czuję się świetnie, batoniki z krwi to naprawdę wspaniały wynalazek.’
+**Proboszcz:** ‘Proszę księdza, zjadłem dziś aż sto dziesięć batoników z krwi, wszystkie za jednym posiedzeniem… To chyba rekord wśród Krwiopijców.’
+**Proboszcz:** Ale ten nastrój nie trwał długo.
+**Proboszcz:** ‘Proszę księdza, dziś… przez trzy godziny lizałem igłę od pobierania krwi. Była na niej kropla krwi i nie mogę zapomnieć tego smaku.’
+**Proboszcz:** ‘Batoników z krwi dziś… nie zjadłem ani jednego. Wszyscy od dawna o tym wiedzą, nie? Na co nam, do diabła, te cholerne cegły?’
+**Proboszcz:** ‘Jak długo jeszcze… mamy tak nędznie żyć?’
+**Proboszcz:** Znałem odpowiedź, więc jej udzieliłem. “Przecież pan to wie, Lorenzo…”
+**Proboszcz:** “Z nieskończonej cierpliwości rodzi się współistnienie.”
+**Proboszcz:** “Dlatego im ciężej, tym głośniej proszę wiwatować! Niech w La Manchalandzie nigdy nie milknie śmiech!”
+**Proboszcz:** Ale następnym razem, gdy zobaczyłem szczery uśmiech na twarzy Lorenza…
+**Proboszcz:** …miał roztrzaskaną głowę i zaraz miano go pogrzebać tu, pod spodem.
+**Proboszcz:** Zastanawiało mnie to.
+**Proboszcz:** Jaki sens ma grzebanie w ziemi kogoś, kto jeszcze nie umarł.
+**Proboszcz:** Pani i ja nigdy się tego nie dowiemy, prawda?
+**Proboszcz:** Czy zbiegłego Cassettiego też pani własnoręcznie pogrzebała? Hm?
+**Don Quixote:** …! Puść… puść mnie…
 **Dante:** Don Quixote!
-**Jia Xichun:** Yeah, that's enough of this nonsense. Get out of my way.
-Jia Xichun swung her fan toward the Bloodfiend, but...
-... he was nowhere to be seen.
-**Wei** (*???*): Ngh...
+**Jia Xichun:** Za długo go trzymałam przy życiu. Odsuń się.
+Wachlarz Jia Xichun pomknął ku głowie Krwiopijcy, ale…
+…tam, gdzie uderzył, Krwiopijcy już nie było.
+**Wei** (*???*): Ugh…
 **Jia Xichun:** …!
-Wei stepped in at the last second to block the Bloodfiend's strike from behind.
-**Sansón:** The Priest had the most profound faith of them all.
-**Jia Xichun:** When did...?
-**Dante:** ...! The magician...!
-**Sansón:** The faith that everything will be alright. The faith that everything shall be as he willed. The faith that we shall all find happiness at the end of all things.
-**Sansón:** And he was the only one of us who did not turn his back to our suffering.
-**Sansón:** So... when more and more of us began losing grip of our patience, he was the first to reach out to them. Gave them a helping hand.
-**Sansón:** Yet... the one who cares for the hearts of others cannot help but fail to tend to his own.
-**Sansón:** Alone in the corner of this tiny, tiny room... the Priest's heart ailed and withered.
-**Sansón:** How many of us knew this, I wonder.
-**Gregor:** ... Hey. I'm really happy for you that you've mastered your art of butting naturally into conversations like this.
-**Gregor:** But you're sorely mistaken if you think you can just pluck your friend away again, got that?
-**Sansón:** Let us be precise, hm? I am here only to continue the tale.
-**Don Quixote:** Villain! Hast thou come here to distract us once again with thy vile tricks?!
-**Sansón:** No, no. Of course not.
-**Sansón:** My vile tricks...
-**Sansón:** ... are all for you, and none other.
-**Sansón:** Only for you.
-**Don Quixote:** Wh-what...?
-**Sansón:** Well, that's enough misery for a tale, hm?
-**Sansón:** You have so many more riveting tales of adventures to share, don't you?
-**Sansón:** O Don Quixote, the great adventurer.
-**Don Quixote:** ... Many a great adventure have I undertaken, yet I have no tale to tell for one so vile as thee.
-**Sansón:** My... I should have been more mindful. I suppose stepping onto the stage all on your lonesome must be a tad embarrassing, hm?
-**Don Quixote:** That is not what I—
-**Sansón:** I fully understand. It is no easy task to command the entire audience alone on the stage.
-**Sansón:** Allow me to offer you some assistance.
-Halt! Halt, Rocinante...!
-I don't want to leave, I don't! Why do you refuse to obey me...?
-STOP!!!!!
-**Dante:** That... was...
-**Don Quixote:** Wh... What... what was that...?
-**Sansón:** I must've slipped. Please, it has been a while since my last show.
-**Rodion:** Slipped?
-**Sansón:** Sometimes, the order of things go out of whack when the play reaches its crescendo and the swelling emotions sweep you off your feet.
-**Sansón:** I offer my sincere apologies; let us begin anew.
-**Sansón:** From the day of that fateful duel against the Knight of the White Moon.
-**Don Quixote:** That duel... was one of the greatest battles I have ever had the honor of partaking in.
-... Don Quixote's voice falters once again, falling unnaturally quiet.
-Sansón must be working his trickery again...
-**Sansón:** Indeed. That duel was the first meeting of Don Quixote and the Knight of the White Moon.
-**Sansón:** The same Knight who guided our Don Quixote, the adventurer, to the river in the deep... to the River of Oblivion.
-**Jia Xichun:** …….
-**Jia Xichun:** River in the deep...
-**Sinclair:** Manager, I think I know what's going on.
-**Sinclair:** That man is—
-**Sansón:** Now, now. Let's focus on our roles for now, shall we?
-**Sansón:** Let's see here...
-**Sansón:** ... The Knight was the first one ever to match your strength. Correct?
-**Don Quixote:** Verily. The Knight was...
+Wei w ostatniej chwili zablokował atak Krwiopijcy, który nie wiadomo kiedy znalazł się za nimi.
+**Sansón:** Proboszcz miał wiarę głębszą niż ktokolwiek.
+**Jia Xichun:** Od kiedy…
+**Dante:** …! Ten sztukmistrz…
+**Sansón:** Wiarę, że wszystko się ułoży; wiarę, że w końcu stanie się wedle jego woli; wiarę, że ostatecznie wszyscy mogą być szczęśliwi.
+**Sansón:** I był jedynym z nas, który nie odwracał się od cierpiących.
+**Sansón:** Dlatego… gdy wśród nas zaczęli się pojawiać jeden po drugim tacy, którym pękała nić cierpliwości, pierwszy wyciągnął do nich rękę.
+**Sansón:** Ale kto troszczy się o serca innych, ten zwykle zaniedbuje własne.
+**Sansón:** W tym ciasnym pokoiku serce Proboszcza z wolna zapadało na chorobę.
+**Sansón:** Ilu z nas to zauważyło?
+**Gregor:** …Słuchaj, to, że tak sobie naturalnie się wcinasz, już mi nawet nie przeszkadza.
+**Gregor:** Ale jeśli myślisz, że znów tak łatwo zabierzesz nam towarzyszkę, to się grubo mylisz.
+**Sansón:** Ściśle mówiąc, przyszedłem po to, by opowieść toczyła się dalej.
+**Don Quixote:** Ten złoczyńca znów próbuje nas omamić niegodziwymi sztuczkami!
+**Sansón:** Nie, nie. Skądże znowu.
+**Sansón:** Moje niegodziwe sztuczki…
+**Sansón:** …nie są dla ‘was’, lecz dla pani…
+**Sansón:** Tylko i wyłącznie dla pani.
+**Don Quixote:** C… cóż…
+**Sansón:** No dobrze, dość już przygnębiających historii.
+**Sansón:** Czyż nie zostało pani jeszcze mnóstwo przygód do opowiedzenia?
+**Sansón:** Wielka poszukiwaczko przygód, Don Quixote.
+**Don Quixote:** …Choćbym przeżyła nie wiem jak wielkie przygody, dla kogoś takiego jak ty nie mam żadnej opowieści.
+**Sansón:** Ojej… zabrakło mi taktu. Wstydzi się pani występować sama?
+**Don Quixote:** Nie o to mi…!
+**Sansón:** Rozumiem. Prowadzić scenę w pojedynkę to faktycznie nie lada wyzwanie.
+**Sansón:** W takim razie trochę pani pomogę.
+Stój, stój! Rosynancie…!
+Nie chcę odchodzić, czemu idziesz wbrew mej woli…
+Stój natychmiast!!!!!
+**Dante:** Ta scena…
+**Don Quixote:** Co to… było…?
+**Sansón:** Tak się denerwowałem przed pierwszym od dawna występem, że popełniłem błąd.
+**Rodion:** Błąd?
+**Sansón:** Gdy przedstawienie się rozkręca, czasem tak można się zatracić w emocjach, że plącze się kolejność.
+**Sansón:** Najmocniej przepraszam. Zaczynamy od nowa.
+**Sansón:** Od dnia, w którym rozgorzał zażarty bój z Rycerzem Białego Księżyca.
+**Don Quixote:** Bój ów… zaliczam do największych w mym życiu.
+…Głos Don Quixote znów jakby przygasa i się zmienia.
+Czyżby znów dała się wciągnąć w sztuczki tego całego Sansóna…
+**Sansón:** Ten wielki bój był pierwszym spotkaniem Don Quixote z Rycerzem Białego Księżyca.
+**Sansón:** Z tym samym rycerzem, który w końcu zaprowadził naszą poszukiwaczkę przygód Don Quixote gdzieś w głąb… do rzeki zapomnienia.
+**Jia Xichun:** …
+**Jia Xichun:** Rzeka w głębi…
+**Sinclair:** Kierowniku, chyba już rozumiem.
+**Sinclair:** Ten człowiek to…
+**Sansón:** Na razie skupmy się na rolach, dobrze?
+**Sansón:** Jak widzę…
+**Sansón:** Był to pierwszy równy pani przeciwnik.
+**Don Quixote:** Zaiste, ów rycerz…
 
 #### Pewien zamek
 
-**Don Quixote:** ... one of truly impressive might.
-**Heathcliff:** Shite, not again...
+**Don Quixote:** …był naprawdę silny.
+**Heathcliff:** Cholera, znowu…
 **Jia Xichun:** …!
-**Rodion:** Ngh, this is gettin' real annoying...
-**Don Quixote:** The Knight of the White Moon was garbed in the rags of an outfit that appeared rather unfamiliar and ridiculous...
-**Don Quixote:** 'Twas the Knight who challenged me first as well. Forsooth, I was quite impressed by that daring courage.
-**Don Quixote:** Perchance the Knight was curious to test my might, as my name was known far and wide in all corners of the City through mine adventures.
-**Sansón:** ... A great adventurer like you would have accepted that duel with gusto, certainly?
-**Don Quixote:** Indubitably! I replied thusly: "A true adventurer cowers not from a duel once challenged! Let us battle, O brave Knight!"
-**Sansón:** Thus began the storm of blades, as your lance...
-**Sansón:** ... clashed with the Knight of the White Moon's greatsword.
-**Sinclair:** Mm...
-**Sansón:** Yet, with every duel, no matter how great or trivial, comes certain stakes. This historical duel must have been no different.
-**Sinclair:** "I care not whether I am to emerge the victor or the loser of this battle."
-**Sinclair:** "Yet... O Don Quixote, should thee meet my challenge in a fair duel..."
-**Sinclair:** "I promise thee. That in thy hands I shall present what thou seekest most."
-**Sansón:** Boldly and fiercely, the combatants clashed once again...
-**Sansón:** And Rocinante signaled the start of this duel.
-**Sansón:** Because if anyone was watching, it would be Rocinante.
-**Gregor:** …….
-**Gregor:** "Ready... Go!"
-**Don Quixote:** For three suns and three moons, we tested the mights of our blades.
-**Sansón:** Hold on. Weren't you holding a lance, not a bladed sword?
-**Don Quixote:** ... 'Twas but a figure of speech!
+**Rodion:** Yy, ale to irytujące…
+**Don Quixote:** Rycerz Białego Księżyca miał doprawdy fatalne wyczucie mo-dy. Odziany był w strój, jakiego w życiu nie widziałam…
+**Don Quixote:** Ponadto to rycerz pierwszy wyzwał mnie na pojedynek. Godna podziwu odwaga.
+**Don Quixote:** Zapewne chciał sprawdzić mój kunszt, bo sława moja niosła się wówczas po całym Mieście.
+**Sansón:** …Pani, wielka poszukiwaczka przygód, z pewnością nie odmówiła.
+**Don Quixote:** Ma się rozumieć! Zawołałam ochoczo: “Prawdziwa poszukiwaczka przygód nie uchyla się od pojedynku! Do boju, rycerzu!”
+**Sansón:** Pani kopia i wielki miecz Rycerza Białego Księżyca…
+**Sansón:** …zderzyły się z całej siły.
+**Sinclair:** Hmm…
+**Sansón:** Każdy pojedynek ma, jak wiadomo, swoje warunki. Ten wielki pojedynek z pewnością nie był wyjątkiem.
+**Sinclair:** “Nie dbam o to, czy w tym pojedynku zwyciężę, czy polegnę.”
+**Sinclair:** “Lecz jeśli, Don Quixote… zmierzysz się ze mną uczciwie, broń przeciw broni…”
+**Sinclair:** “Przysięgam. Złożę w twe ręce to, czego pragniesz ponad wszystko.”
+**Sansón:** Śmiało i zapalczywie zwarła się broń obojga pojedynkujących…
+**Sansón:** A Rosynant dał sygnał do walki.
+**Sansón:** Bo choćby nikt inny, Rosynant z pewnością przyglądał się temu pojedynkowi.
+**Gregor:** …
+**Gregor:** “Za… czynać!”
+**Don Quixote:** Trzy dni i trzy noce bez wytchnienia krzyżowaliśmy miecze.
+**Sansón:** Chwileczkę. Czy pani nie trzymała kopii, a nie miecza?
+**Don Quixote:** …Tak się tylko mówi!
 
 ### Etap 7-26 · O zaciętym boju Rycerza Białego Księżyca z dzielną Don Quixote
 
@@ -2106,55 +2106,55 @@ Sansón must be working his trickery again...
 
 #### Pewien zamek
 
-**Don Quixote:** The duel, from its first clash to the last, was evenly matched, with no clear winner pulling ahead...
-**Don Quixote:** ... and every spectator's hands began to grow slick with anxious sweat.
-**Don Quixote:** Some had gathered to cheer us on as well.
-**Ryōshū:** "... Yay, Lord Don Quixote... You can do this, your worship..."
-**Heathcliff:** Pahaha! Look at the lass' face! Now that is priceless!
-**Hong Lu:** Well, then, I'll cheer on the Knight of the White Moon. Let's keep things fresh.
-**Hong Lu:** "Wooo~ Brave Knight, you got this~!"
-**Don Quixote:** The tip of my blade hewed deep into the Knight's left shoulder, while the Knight's blade left a slight gash on mine ear.
-**Sansón:** Oh no! The great adventurer Don Quixote, wounded in a duel? Is everything alright?
-**Don Quixote:** Worry not, for all is right indeed! Wounds gained in battle are but seedlings of honor; 'tis no blemish on mine!
-**Don Quixote:** Well, I do believe that my skills were a smidge superior to the Knight's. Perchance, had I decided to put a little more strength behind my strike, I may have dealt a blow most final.
-**Sansón:** ... The combatants charged one another at full speed.
-**Sansón:** To see who shall emerge victorious from this epic duel.
+**Don Quixote:** Pojedynek był tak wyrównany, że żadna ze stron nie mogła przeważyć…
+**Don Quixote:** …a widzom pociły się dłonie z emocji.
+**Don Quixote:** Wkrótce zebrali się nawet tacy, co nam kibicowali.
+**Ryōshū:** “…Don Quixote, do boju… zwyciężaj…”
+**Heathcliff:** Pfha. Patrzcie na jej minę. Bezcenna.
+**Hong Lu:** To ja będę kibicować Rycerzowi Białego Księżyca. Dla odmiany.
+**Hong Lu:** “Hej~ Panie rycerzu, dzielnie~”
+**Don Quixote:** Ostrze moje dosięgło lewego ramienia rycerza, a jego ostrze musnęło mi ucho.
+**Sansón:** Wielka poszukiwaczka przygód Don Quixote ranna w pojedynku? Czy wszystko w porządku?
+**Don Quixote:** W najlepszym! Rany odniesione w pojedynku rodzą jeno chwałę, nigdy zaś nie przynoszą ujmy!
+**Don Quixote:** Rzecz jasna, mój kunszt był odrobineczkę lepszy. Gdybym tylko chciała, zapewne zadałabym cios ostateczny.
+**Sansón:** …Oboje pojedynkujący runęli na siebie pędem, z całych sił.
+**Sansón:** By rozstrzygnąć wreszcie, kto zwycięży.
 
 *— Po walce —*
 
-**Sansón:** And the victor...
-**Sinclair:** …….
-**Sinclair:** ... Who won?
-**Don Quixote:** 'Twas...
-**Don Quixote:** ... neither.
-**Don Quixote:** The duel ended in a draw, a highly irregular occurrence.
-**Sansón:** Then, did you resume your duel then and there?
-**Don Quixote:** Nay. As great as I may have been as an adventurer, in my heart was no such vicious ruthlessness, for I knew the significance of clemency.
-**Don Quixote:** I asked thusly to the Knight.
-**Don Quixote:** "For three suns and three moons have we dueled, and fatigue hath set in for many. Why not lay rest to thy blade for a moment and recover?"
-**Don Quixote:** "Should we continue to duel in this state, the countless spectators shan't get their much-needed rests, no? 'Tis too cruel to force them to forgo sleep only to see the outcome of this duel."
-**Don Quixote:** "Wouldst thou not agree, Rocinante?"
-**Gregor:** ... Um...
-**Sansón:** Rocinante replied.
-**Gregor:** "Y... yes, your worship?"
-**Sansón:** Or...
-**Gregor:** "No response. It's just a pair of shoes..."
-**Sansón:** Or maybe... this is what Rocinante said.
-**Gregor:** "I..."
-**Gregor:** "... was wondering when this dumb, pointless battle would come to an end."
-**Gregor:** "I have prepared some refreshments, so why don't the two of you enjoy them together or something?"
-**Sansón:** Thus the long duel came to an end.
-**Sansón:** So, is it really true that no one claimed victory in this battle? Did it truly end in a draw?
-**Don Quixote:** The duel...
-**Don Quixote:** ... was indeed a draw. Highly irregular in tales of mine adventures. A brief truce, if thou wilt.
-**Don Quixote:** Yet! I must claim that, when it comes to technicalities, the true victor was myself! Upon our final clash, my bla— my lance was pressing forcefully upon the Knight's blade.
-**Don Quixote:** Still, with a heart of boundless generosity, I offered the Knight a chance to parlay with me a truce.
-**Sansón:** So you did.
-**Sansón:** Now that you've compromised on this truce with no promised end date... what happened thereafter?
-**Don Quixote:** We... became friends.
-**Sansón:** Hm. A friendship forged in a clash of blades. It is a clichéd trope, for how rare it is in reality.
-**Sansón:** Then did your wish come true, just as the Knight had so boldly proclaimed?
-**Don Quixote:** P... perchance...?
+**Sansón:** A zwycięzcą okazał się…
+**Sinclair:** …
+**Sinclair:** Kto?
+**Don Quixote:** Wynik był…
+**Don Quixote:** Nie było ani zwycięzcy, ani pokonanego.
+**Don Quixote:** Albowiem… był to remis. Rzecz niebywała.
+**Sansón:** Czy więc pojedynek rozpoczął się na nowo?
+**Don Quixote:** Nie, byłam bowiem wielkoduszną poszukiwaczką przygód, która zna miłosierdzie.
+**Don Quixote:** Przeto rzekłam rycerzowi tak:
+**Don Quixote:** “Trzy dni i trzy noce bijemy się bez wytchnienia, wszyscy jesteśmy zmęczeni. Może odpoczniemy chwilę?”
+**Don Quixote:** “Jeśli będziemy walczyć dalej… niezliczeni widzowie, ciekawi wyniku, nie zmrużą oka, nieprawdaż? Żal ich byłoby.”
+**Don Quixote:** “Czyż nie tak, Rosynancie?”
+**Gregor:** …Hmm…
+**Sansón:** Rosynant odpowiedział:
+**Gregor:** “Ma… macie rację, wasza miłość?”
+**Sansón:** Albo…
+**Gregor:** “Brak odpowiedzi. To tylko para butów…”
+**Sansón:** A może… powiedział to.
+**Gregor:** “Właściwie…”
+**Gregor:** “…już się zastanawiałem, kiedy skończy się ta głupia bitwa.”
+**Gregor:** “Dawno przygotowałem przekąski, może zjecie je razem albo co.”
+**Sansón:** I tak długi bój dobiegł końca.
+**Sansón:** Czy zatem nikt w nim nie zwyciężył? Czy naprawdę skończyło się remisem?
+**Don Quixote:** Ów bój…
+**Don Quixote:** …był remisem, rzeczą w mych przygodach niebywałą. Chwilowym rozejmem.
+**Don Quixote:** Wszelako, ściśle rzecz biorąc, zwyciężyłam ja! Przy ostatnim starciu mój miecz, to jest moja kopia, przeważała!
+**Don Quixote:** Uff… Mimo to, wspaniałomyślna jak zawsze, ochoczo zaproponowałam rozejm.
+**Sansón:** Rozumiem.
+**Sansón:** I co stało się z tą dwójką po zawarciu rozejmu bez terminu?
+**Don Quixote:** Zostaliśmy… przyjaciółmi.
+**Sansón:** Hm, przyjaźń zrodzona w pojedynku. Historia tyleż oklepana, co rzadka.
+**Sansón:** Czy w takim razie spełniło się pani pragnienie, tak jak przysiągł rycerz?
+**Don Quixote:** Chy… chyba tak, choć…
 
 ### Etap 7-27 · O przewidywalnym końcu przedstawienia Sansóna
 
@@ -2162,37 +2162,37 @@ Sansón must be working his trickery again...
 
 #### Konfesjonał
 
-**Jia Xichun** (*???*): ... Do any of you know what technique he's using?
-**Jia Xichun:** I can't... move. Not even an inch.
-**Ishmael:** Yeah, did you think we were all standing here like mannequins for the hell of it?
-**Sansón:** Allow me to interject and posit that... some were likely jealous of that friendship.
-**Sansón:** A friendship so bold, especially between an adventurer and a knight, is bound to invite certain... envious hecklers.
-**Don Quixote:** Y... yes, indeed.
-**Don Quixote:** Many did grow envious of this fellowship between us.
-**Wei** (*???*): Lady Jia Xichun, stay on guard.
-**Jia Xichun:** Wake up. Don't let the words of that man delude you, and—
-**Sansón:** Yes, that is exactly what those hecklers said.
-**Sansón:** You wished to maintain this true friendship for as long as possible, however.
-**Sansón:** So you swung your righteous lance of justice! Against those who dared to attempt to wedge a divide between you two.
-**Don Quixote:** …….
-**Sansón:** You swung your lance.
-**Don Quixote:** Hngh... Agh...
+**Jia Xichun** (*???*): …Wiecie, co to za sztuczka?
+**Jia Xichun:** Nie mogę się ruszyć…
+**Ishmael:** Gdybyśmy wiedzieli, to czy stalibyśmy tu jak słupy?
+**Sansón:** Mnie jednak się zdaje, że znaleźli się i tacy, którzy tej przyjaźni zazdrościli.
+**Sansón:** Serdeczna przyjaźń poszukiwaczki przygód i rycerza musi budzić zawiść.
+**Don Quixote:** T… tak właśnie było.
+**Don Quixote:** Wielu wokół nam tej przyjaźni zazdrościło.
+**Wei** (*???*): Panienko Xichun, proszę uważać.
+**Jia Xichun:** Oprzytomnijcie. Nie dajcie się zwieść jego słowom, tylko…
+**Sansón:** Tak, właśnie tak mówili.
+**Sansón:** Lecz pani, pragnąc za wszelką cenę ocalić prawdziwą przyjaźń…
+**Sansón:** …na tych, którzy chcieli was poróżnić, uniosła pani sprawiedliwą kopię! I zadała cios.
+**Don Quixote:** …
+**Sansón:** Zadała pani cios.
+**Don Quixote:** Y… kh…
 **Jia Xichun:** …!
-**Dante:** No, don't let him!
-**Don Quixote:** Foul... villain...!
-**Don Quixote:** How darest thou employ such vile trickery again...!
-**Sansón:** Oh my.
-**Sansón:** It seems the story was cut short.
-**Sansón:** What tragic sort they are.
-**Sansón:** The Priest had wished to care for them with all his heart, only to fail.
-**Sansón:** All the while the one who created this place did not care for them.
-**Sansón:** Do you hear it, too? Even today, the Parade continues.
-**Sansón:** You do not want to miss out on La Manchaland's Carnival and its Parade.
-**Sansón:** It appears that our story must wait until next time.
-With that, Sansón lightly flicked his staff against Jia Xichun's posse.
-...Most of her men stumbled for a moment before slumping to the floor, unconscious.
-And as the Sinners stood there in shock, he disappeared from our sight.
-Bloodbags and Bloodfiends begin to fill the void Sansón left behind...
+**Dante:** Nie, nie daj się mu!
+**Don Quixote:** Ty… łotrze…
+**Don Quixote:** Znowu śmiesz używać plugawych sztuczek…!
+**Sansón:** Ojej.
+**Sansón:** Opowieść nam się urwała.
+**Sansón:** Biedne istoty.
+**Sansón:** Proboszcz starał się otoczyć je wszystkie troskliwą opieką, ale mu się nie udało.
+**Sansón:** A ten, kto stworzył to miejsce, nawet się nimi porządnie nie zajął.
+**Sansón:** Słyszą państwo? Tam dziś znów parada w pełni.
+**Sansón:** Parady w Karnawale La Manchalandu nie wolno przegapić. To punkt obowiązkowy.
+**Sansón:** Toteż następną opowieść odłożymy na później.
+Sansón rzucił te znaczące słowa i lekko machnął laską w stronę ludzi Xichun.
+…Zachwiali się, a po chwili większość z nich padła nieprzytomna.
+Grzesznicy zamarli na ten widok, a Sansón i tym razem zniknął w mgnieniu oka…
+Miejsce po nim zaczęły wypełniać ukryte dotąd Bukłaki i Krwiopijcy.
 
 ### Etap 7-28 · O wątpliwościach Jia Xichun i byle jakich odpowiedziach Grzeszników
 
@@ -2200,41 +2200,41 @@ Bloodbags and Bloodfiends begin to fill the void Sansón left behind...
 
 #### Konfesjonał
 
-**Jia Xichun** (*???*): ... Who is he? He almost took out my entire faction with a single flick. We... we didn't even stand a chance.
-**Heathcliff:** That's what I'd like to know, lass.
-**Jia Xichun:** By the way, you there.
-**Jia Xichun:** Who are you?
-Xichun pointed at Don Quixote.
-**Jia Xichun:** That guy seemed very interested in her, for whatever reason.
-**Don Quixote:** Forsooth... that scoundrel must have recognized that I am the most dangerous threat against his villainous plan to foment evil...!
-**Jia Xichun:** …….
-As the Sinners gathered themselves, Wei held the line, holding back the endless horde of Bloodfiends and Bloodbags.
-He was protecting his men, yes, but... his primary concern seemed to be with the horde getting in Jia Xichun's way.
-**Wei** (*???*): ... While I do not like this... I must suggest that you accompany your blood relative.
-**Jia Xichun:** Wei, what if he tries to take this opportunity to kill me?
-**Wei:** But this young master is different. Unlike the others, he's...
-**Jia Xichun:** I know. He's not the type to do something like that. Imagine if it was big sister Yuanchun.
-**Wei:** She would have sent her assassins after you the moment you met.
-**Jia Xichun:** ... Right. I guess... if it was anyone else among my siblings, they would have sent their lackeys after us already.
-**Jia Xichun:** ... Or... maybe I'm not even worth that much effort already.
-**Wei:** ... Thus, young master Baoyu is our only hope, my lady. There is no recourse.
-**Wei:** Do you hear it? The endless melodies...
-**Jia Xichun:** ... I know. Something went wrong in Area 3.
-**Hong Lu:** Will you be coming with, Xichun?
-**Jia Xichun:** Just a temporary alliance, that's all.
-**Jia Xichun:** From the looks of it, neither of us are interested in the reward money dividends. Which means that we're both here looking for something else.
-**Jia Xichun:** So, at least until we get what we want, we'll...
-**Hong Lu:** I know. We'll be fighting again once grandmother's snack runs out, right?
-**Outis:** She's quite haughty for someone who should be groveling at us for help.
-**Jia Xichun:** Me and my men cleaned up Area 2 in less than an hour.
-**Jia Xichun:** And you only got here way after we were finished.
-**Rodion:** H-hey, we just forgot to pick something up so we had to backtrack, that's all. I'm tellin' ya, we wiped the floor with 'em in less than thirty min—
-**Jia Xichun:** Great. Then we should have no trouble cleaning this place up once I join you, right?
-**Jia Xichun:** Consider me a useful, first-rate silver sycee, why don't you? I'd say we're on quite the even ground; why would I grovel for help?
-**Heathcliff:** Lass is so shameless that I'm at a loss for words.
-**Heathcliff:** Ohhh... yeah. I see the family resemblance now, mate.
-**Hong Lu:** Is that a compliment? Ha ha.
-**Jia Xichun:** It's an insult.
+**Jia Xichun** (*???*): …Kim on jest? O mało nie wykończył mi całej świty, zanim zdążyliśmy kiwnąć palcem.
+**Heathcliff:** Też chcielibyśmy wiedzieć.
+**Jia Xichun:** I jeszcze ta z waszej drużyny.
+**Jia Xichun:** Kim ona jest?
+Xichun wskazała palcem Don Quixote.
+**Jia Xichun:** Wyjątkowo się nią interesował.
+**Don Quixote:** A zatem… pojął, że to mnie z was wszystkich ma się najbardziej strzec…!
+**Jia Xichun:** …
+Gdy Grzesznicy zbierali siły, Wei w pojedynkę odpierał nieprzerwaną falę Krwiopijców i Bukłaków.
+Pewnie chciał też osłonić leżących ludzi ze świty… ale bardziej wyglądało na to, że nie chce, by przedarli się dalej i zagrodzili drogę Xichun.
+**Wei** (*???*): Nie podoba mi się to… ale niech panienka idzie z bratem.
+**Jia Xichun:** Wei, a jak brat skorzysta z okazji i mnie zabije?
+**Wei:** Ale panicz, inaczej niż reszta, nie byłby do tego zdolny…
+**Jia Xichun:** Wiem. On nie z tych… Gdyby to była siostra Yuanchun…
+**Wei:** Ona od razu spuściłaby ze smyczy swoich skrytobójców.
+**Jia Xichun:** …No właśnie. Reszta rodzeństwa dawno nasłałaby na nas swoje bandy.
+**Jia Xichun:** Albo… nie jestem już nawet tego warta…
+**Wei:** …Dlatego na razie nie ma innego wyjścia niż panicz Baoyu.
+**Wei:** Słyszy panienka? Muzyka gra bez przerwy…
+**Jia Xichun:** …Wiem. W Strefie 3 coś poszło nie tak.
+**Hong Lu:** …Idziesz z nami, Xichun?
+**Jia Xichun:** To tymczasowy sojusz.
+**Jia Xichun:** Żadnemu z nas nie chodzi o dywidendę, każdy chyba szuka tu czegoś swojego.
+**Jia Xichun:** Do tego czasu… na razie…
+**Hong Lu:** Wiem. Jak zjemy wszystkie przekąski od babci… znowu zaczniemy się bić, tak?
+**Outis:** Jak na kogoś, kto prosi, żeby po nim sprzątać, mówi wyjątkowo bezczelnie.
+**Jia Xichun:** …Ja i moi ludzie oczyściliśmy Strefę 2 w niecałą godzinę.
+**Jia Xichun:** A wy dotarliście tu dopiero po długim czasie.
+**Rodion:** B-bo musieliśmy się wrócić po coś, co zostało po drodze, jasne? My w niecałe pół godziny wszystkich…
+**Jia Xichun:** No to jak dołączę, oczyścimy wszystko w mgnieniu oka.
+**Jia Xichun:** Chyba to nie wy po mnie sprzątacie, tylko spadła wam z nieba pierwszorzędna srebrna sztabka, nie sądzicie?
+**Heathcliff:** No nie, taki tupet, że aż brak słów.
+**Heathcliff:** Aaa… no tak, teraz widzę, że jesteście podobni. Ty i ona.
+**Hong Lu:** To komplement? Ha, ha.
+**Jia Xichun:** Obelga.
 
 ### Etap 7-29 · O troskach Emila Sinclaira i złudzeniach Don Quixote
 
@@ -2242,66 +2242,66 @@ He was protecting his men, yes, but... his primary concern seemed to be with the
 
 #### Konfesjonał
 
-**Heathcliff:** So... that bizarre Bloodfiend nabbed the Priest as well, eh?
-**Sinclair:** Considering that he's also the one who took the Barber from Area 1...
-**Heathcliff:** You know what else is naggin' me? It's the way he talks. Saying absolutely bonkers shite with a straight face like he's the only sane man.
-**Faust:** It can be said that the purpose of this behavior is to collect necessary stage props... or... perhaps, the main cast of a stageplay.
-**Faust:** In that case, we must keep our eyes on...
-**Faust:** ... the stageplay he wishes to show us.
-**Faust:** For we are yet to observe the specifics of his intent.
-**Outis:** If only you kept your big mouth shut...
-**Don Quixote:** ... W-well, that is... I simply cannot put a stop to myself when he asketh me to regale thee with mine adventures... B-but they truly are most ingenious tales, I say...! Though I may speak them perforce, driven by villainous compulsion, prithee, listen well!
-**Sinclair:** And like Jia Xichun said, he could've easily taken us out if he wanted to. But he didn't.
-**Ishmael:** Ugh... I hate this. I really don't like how it feels like we're just playthings in the palm of his hand.
-**Sinclair:** Excuse me, manager... I mean, Dante.
-Sinclair carefully calls over to me.
+**Heathcliff:** Tego całego Proboszcza, herszta Krwiopijców, też w końcu zgarnął ten dziwny Krwiopijca.
+**Sinclair:** Skoro zabrał też Balwierz, Krwiopijcę-zarządcę ze Strefy 1…
+**Heathcliff:** Wkurza mnie też, że gada od rzeczy, a zachowuje się, jakby tylko on był przy zdrowych zmysłach.
+**Faust:** Wygląda to na zbieranie rekwizytów… albo obsady głównych ról.
+**Faust:** W takim razie najbardziej powinniśmy uważać na…
+**Faust:** …przedstawienie, które chce nam pokazać.
+**Faust:** Bo wciąż nie wiadomo dokładnie, jaki ma zamiar.
+**Outis:** Gdybyś tylko trzymała język za zębami…
+**Don Quixote:** …B-bo kiedy słyszę, że ktoś chce posłuchać o mych przygodach, słowa same płyną mi z ust… Ach, ale to doprawdy przednie historie…! Choć wymusił je podstęp, słuchajcie ich, proszę, z uwagą!
+**Sinclair:** Jak mówiła pani Xichun, gdyby chciał, mógłby nas spokojnie obezwładnić, a jednak tego nie zrobił.
+**Ishmael:** Uch… Wkurzające. Jakbyśmy tańczyli, jak nam zagra.
+**Sinclair:** Ee… Kierowniku. Znaczy, Dante.
+Sinclair ostrożnie mnie zatrzymuje.
 **Dante:** Hm?
-**Sinclair:** I'm sure you already noticed this, but... I just thought I might mention it. Just in case.
-**Sinclair:** This mission...
-Sinclair hesitated for a while, unsure how he should word this, then looked directly at me with a degree of conviction.
-**Sinclair:** ... it's all about Don Quixote.
-**Sinclair:** And she... is completely oblivious to it.
-**Don Quixote:** Fie! What tragedy, what tragedy to let that abominable Bloodfiend slip away!
-**Rodion:** Yeah, ya looked totally torn up about it when you were excitedly telling us about that duel.
-**Don Quixote:** Nngh... hardly did I know that a request to hear my tale would have such seductive strength! 'Tis one of my dreams, indeed... yet... agh, how could I allow myself to be seduced like this! Once this mission is complete, I shall train my mind to the utmost—
-I stared at Don Quixote, who was chattering away with the other Sinners in her usual blissful cluelessness, then back at Sinclair.
-... Clearly, he was as conflicted about this as I am.
-**Dante:** ... Yeah.
-**Sinclair:** And I'm sure you have a good reason for not telling us what you know about her.
-**Dante:** ... Also... yeah.
-**Sinclair:** Remember?
-**Sinclair:** Back when we all went to my hometown... Don Quixote gave me one real heck of a beatdown.
-I'm sure everyone, including myself, remembered what happened after Guido's death.
-**Sinclair:** Thinking back to it now, it's a bit... embarrassing, but... I remember what Don Quixote said when I was starting to lose control. Told me that I had to return to my senses.
-**Sinclair:** I'm sure it needs a degree of courage and determination to rise to the occasion like that.
-**Sinclair:** But she stepped in without hesitation for my sake.
-**Sinclair:** I want to be like her. And I've been trying my best to be like her... W-well, I probably have a long way to go, but still...
-**Sinclair:** It's not too much for me to hope for, right?
-**Dante:** No, I think that's a good kind of thing to hope for.
-**Don Quixote:** Pray tell! What 'good kind of hope' art thou speaking of?!
-**Sinclair:** AAAUGH?!
-**Don Quixote:** Aught seems to have caught thee off guard! What is it?
-**Dante:** Oh... We were just chatting about this contract.
-**Don Quixote:** Oo!!! Hast thou wised up to it as well, then?!
-... No way.
-**Don Quixote:** Verily, there is no other way to look at this. This mission... it must all be about...
-**Don Quixote:** ... Young Hong Lu! Dost thou see as I do?
-**Dante:** …….
-**Dante:** ... Hong Lu?
-**Don Quixote:** Hmm?! Manager Esquire, I espy a need for thee to improve thy insight! Young Hong Lu's expression hath appeared quite peculiar today, and...
-**Sinclair:** ... I... don't see what's different about him today?
-**Don Quixote:** ... he hath even had a dramatic reunion with a long-lost blood relative!
-**Don Quixote:** Ah, and forget thee not about the sudden onslaught of names of his other kin, and this potent aroma of secret enmities, which may signify a tragic history of familial drama...
-**Don Quixote:** Though I myself have nary a one to call my kindred blood, I must imagine that such confrontations must be quite harrowing.
-**Don Quixote:** Thus! Manager Esquire!
-**Dante:** ... Uh?
-**Don Quixote:** Prithee, take good care of young Hong Lu.
-**Don Quixote:** Verily, from a certain perspective, we are sailing through each of our own adventures, wouldst thou not say?
-**Dante:** That's... true.
-**Don Quixote:** And an adventure is very much like a journey of suffering. 'Tis imperative that thy heart remains steadfast through the trials and tribulations of the quest.
-**Don Quixote:** Allow me to share a tale of my old adventure, to demonstrate. This tale takes place in a tavern like any other, in which I...
-Don Quixote's tale of adventure continued through our entire journey to Area 3.
-... Some Sinners and I did pay some attention to it, but we didn't find much of her story to be of any use.
+**Sinclair:** Pewnie już pan się domyślił, ale… tak na wszelki wypadek…
+**Sinclair:** Ta misja…
+Sinclair długo się wahał, jak zacząć, aż w końcu jakby się zdecydował i spojrzał mi prosto w oczy.
+**Sinclair:** …dotyczy pani Don Quixote.
+**Sinclair:** A ona… nic o tym nie wie…
+**Don Quixote:** Cóż za żałość! Znowu ten podstępny Krwiopijca wymknął mi się sprzed nosa!
+**Rodion:** Jak na kogoś, kto tak żałuje, to coś za chętnie dałaś się wkręcić i opowiadałaś…
+**Don Quixote:** Kh… Nie wiedziałam, że prośba o opowieść o mych przygodach może tak kusić. Wprawdzie to sytuacja z listy mych marzeń, ale… żeby wciąż ulegać… Po powrocie czeka mnie ćwiczenie ducha…
+Patrzę na Don Quixote, która gawędzi z Grzesznikami, jak gdyby nigdy nic, a potem znów na Sinclaira.
+…Miał minę równie niewyraźną jak ja.
+**Dante:** …Tak.
+**Sinclair:** I pewnie ma pan swoje powody, żeby nam tego nie mówić…
+**Dante:** To też prawda…
+**Sinclair:** Pamięta pan?
+**Sinclair:** Jak byliśmy w moich rodzinnych stronach… pani Don Quixote sprała mnie wtedy na kwaśne jabłko…
+Tego, co stało się tuż po śmierci Guida, nikt z nas nie zapomni.
+**Sinclair:** Teraz… jak o tym myślę, trochę mi wstyd, ale… kiedy straciłem głowę i szalałem, pani Don Quixote powiedziała mi, że muszę oprzytomnieć…
+**Sinclair:** W takiej sytuacji wystąpić samemu na pewno nie było łatwo.
+**Sinclair:** A pani Don Quixote bez wahania zrobiła dla mnie ten krok.
+**Sinclair:** Ja też chcę być takim towarzyszem. Staram się… N-no, chyba jeszcze trochę mi brakuje…
+**Sinclair:** Chyba to nie jest zbyt wygórowane pragnienie?
+**Dante:** …Myślę, że to dobre pragnienie.
+**Don Quixote:** Cóż to za dobre pragnienie?!
+**Sinclair:** Aaaa?!
+**Don Quixote:** Czegóż tak się przeląkłeś?
+**Dante:** Ach… rozmawialiśmy o tym zleceniu.
+**Don Quixote:** Ooo!!! Czyżbyś i ty to pojął, Mości Kierowniku?
+…Niemożliwe.
+**Don Quixote:** Bo jakkolwiek by patrzeć, to zlecenie…
+**Don Quixote:** …wiąże się z mości Hong Lu, nieprawdaż?
+**Dante:** …
+**Dante:** Z Hong Lu?
+**Don Quixote:** Ehe?! Mości Kierowniku, bystrości masz mniej, niż by się zdawało. Mości Hong Lu od dawna ma dziwną minę…
+**Sinclair:** …Mnie się wydaje, że taką samą jak zawsze?
+**Don Quixote:** Do tego spotkał niespodzianie krewną!
+**Don Quixote:** A jeszcze mnóstwo imion krewnych, o których nikt nie słyszał, i woń skrytych intryg…
+**Don Quixote:** Choć sama nigdy nie miałam krewnych, myślę, że musi mu być nieswojo.
+**Don Quixote:** Przeto, Mości Kierowniku!
+**Dante:** …Co?
+**Don Quixote:** Zaopiekuj się dobrze mości Hong Lu.
+**Don Quixote:** Wszak każdy z nas przeżywa poniekąd własną przygodę.
+**Dante:** To… prawda.
+**Don Quixote:** Przygoda to istna droga cierpień. Pokonywać jej trudy z niezłomnym sercem - to rzecz niezmiernie ważna.
+**Don Quixote:** Weźmy choćby jedną z mych dawnych przygód… zdarzyło się to w pewnej karczmie…
+Opowieść Don Quixote o przygodach trwała całą drogę do Strefy 3.
+…Słuchałem jej z kilkoma Grzesznikami, ale nie było w niej nic szczególnie pożytecznego.
 
 ### Etap 7-30 · Gdzie się opowiada o tańczących Krwiopijcach i wystawnej paradzie
 
@@ -2309,27 +2309,27 @@ Don Quixote's tale of adventure continued through our entire journey to Area 3.
 
 #### Karnawałowa parada
 
-The long parade, the end of which lay beyond my sight...
-...may have appeared like a real festival, full of joy and celebration from a distance.
-People marching in rows, the singing that knew no end.
-The tune of their music was so hopeful, so cheerful, that...
-... I almost felt myself compelled to join them and dance along to the carnival procession.
-If the parade in question wasn't full of shambling Bloodbags and the terrified sobbing and pleading of its victims, that is.
-**???:** ♬Let us march together, O happy hour♬
-**???:** ♬To the beat of upbeat drums♬
-**???:** ♬Without worries or concerns♬
-**???:** ♬Here at the grand Carnival of La Mancha (La Mancha!)♬
-**Uwięziony człowiek** (*La Manchaland*): H-help me, please...
-**Outis:** ... What lies ahead?
-**Krwiopijca z parasolką:** Aha! We've a new guest! Yes, we've been getting so, so many guests today~
-**Krwiopijca z parasolką:** What lies ahead, you ask? Well, it's Dulcinea the beautiful, the Lady of the Parade!
-**Hong Lu:** Oh, have you met any other Fixers around?
-**Jia Xichun** (*???*): ... Brother, you still haven't learned to read the room? After all this time?
-**Krwiopijca z parasolką** (*La Manchaland*): Only two possibilities here. They are either Bloodbagged and dancing with us here~
-**Krwiopijca z parasolką:** ~ or killed the Bloodbags and made it to the front!
-**Ishmael:** Hm. Sounds like we should keep moving to the front, then.
-**Krwiopijca z parasolką:** No, stay with us.
-**Krwiopijca z parasolką:** Come on, stay with us and dance!
+Ten pochód, ciągnący się bez końca…
+…z daleka mógłby uchodzić za radosną paradę w czasie święta.
+Ludzie maszerujący rzędami, śpiew, który nie milknie.
+Muzyka niosła się echem tak pełnym nadziei…
+…że aż przyszło mi do głowy, czy nie byłoby wesoło wejść w ten Karnawał i iść z nimi krok w krok.
+Gdyby nie kryły się w nim zataczające się szeregi Bukłaków i zawodzących gości.
+**???:** ♬Chodźmy razem, szczęsna chwila♬
+**???:** ♬W rytm wesołych bębnów♬
+**???:** ♬Ani trosk, ani zmartwień♬
+**???:** ♬Wspaniały Karnawał La Mancha (La Mancha!)♬
+**Uwięziony człowiek** (*La Manchaland*): Ra… ratunku…
+**Outis:** …Co jest dalej?
+**Krwiopijca z parasolką:** Aha! Nowi goście! Dziś mamy mnóstwo gości~
+**Krwiopijca z parasolką:** Dalej, rzecz jasna, jest gwiazda parady, piękna pani Dulcynea.
+**Hong Lu:** Ach, a nie widzieli państwo przypadkiem innych Fikserów?
+**Jia Xichun** (*???*): …Bracie, nawet tutaj zadajesz pytania nie w porę?
+**Krwiopijca z parasolką** (*La Manchaland*): Jedno z dwojga. Albo zostali Bukłakami i są tutaj~
+**Krwiopijca z parasolką:** Albo pozabijali Bukłaki i doszli aż na przód!
+**Ishmael:** Hm. To trzeba iść dalej.
+**Krwiopijca z parasolką:** Nie, wy zostajecie tutaj.
+**Krwiopijca z parasolką:** Chodźcie, zatańczmy razem!
 
 ### Etap 7-32 · Gdzie się opowiada o wyrodności Cassettiego i żałosnych słowach piosenki
 
@@ -2337,37 +2337,37 @@ If the parade in question wasn't full of shambling Bloodbags and the terrified s
 
 #### Karnawałowa parada
 
-We finally found a moment of respite from Bloodfiends...
-I looked toward Don Quixote for a moment before turning to Faust.
-I had to know the answer to this question before moving forward.
-**Dante:** ... Faust knows why, doesn't she?
-**Dante:** Why... what caused Don Quixote to transform, back then...
-**Faust:** Yes...
-**Faust:** I suppose there is no reason for this information to remain classified from you any longer, now that we are here.
-**Faust:** ... For Bloodfiends, going against the bloodstream is akin to a Taboo. Back on the WARP train, Cassetti attempted to turn Don Quixote into his Kindred. In other words... a lower Bloodfiend attempted to turn a higher Bloodfiend.
-**Dante:** Didn't Moses say that there's a... psychological barrier that makes it practically impossible for them to do that?
-**Faust:** Yet, there was a variable then, by the name of Rocinante. As long as Rocinante remains on her feet, Don Quixote loses all characteristics and powers of a Bloodfiend save for her desire for blood.
-**Faust:** Then, when Rocinante sensed that Cassetti had broken the Bloodfiend taboo, they slipped off on their own from Don Quixote...
-**Faust:** ... and Don Quixote, her nature as Bloodfiend returned, must have felt a strong level of instinctual revulsion and fury against Cassetti who attempted to break the taboo.
-**Faust:** That would explain her high level of aggression at the time.
-**Dante:** Then...
-**Heathcliff:** Come on, where's the end of this line?!
-**Outis:** There is no time to gripe! Clear the path ahead so that our Executive Manager won't have to suffer these monsters.
-**Dante:** …….
-**Faust:** Will you not inquire further?
-**Dante:** No...
-Of course, I had a whole mountain of questions to ask her.
-But the answers to those questions did not lie with Faust.
-**Dante:** Because what matters now is that we keep forging onward.
-**Krwiopijca trzymający parasolkę:** ♬I'm going insane♬ ♬From this burning thirst♬
-**Krwiopijca trzymający parasolkę:** ♬In the streets♬
-**Krwiopijca trzymający parasolkę:** Saunter SO MANY TASTY MORSELS FOR US!!
-**Krwiopijca trzymający parasolkę:** ♬As it tears♬ (My nails are falling off…!)
-**Krwiopijca trzymający parasolkę:** ♬As it cracks♬ (My hands... my face...!!!)
-**Krwiopijca z parasolką:** ♬Keep smilin'♬ ♬With those lips♬
-**Krwiopijca z parasolką:** I can't... I can't move my lips anymore... Stuck in a smile...
-**Ishmael:** The lyrics are...
-**Outis:** ... Yes. Getting increasingly depressing.
+Gdy walka z Krwiopijcami na chwilę przycichła…
+…zerknąłem w stronę Don Quixote, a potem od razu podszedłem do Faust.
+Zanim ruszymy dalej, muszę usłyszeć odpowiedź.
+**Dante:** …Faust wie, prawda?
+**Dante:** Dlaczego Don Quixote się wtedy zmieniła…
+**Faust:** Tak…
+**Faust:** Skoro zaszliśmy aż tutaj, nie ma powodu, by dłużej to przed panem ukrywać.
+**Faust:** …Dla Krwiopijców wyrodność, która idzie pod prąd krwi, to rzecz zakazana. Wtedy Cassetti próbował uczynić panią Don Quixote swoją krewniaczką. Niższy krewniak próbował wziąć sobie za krewniaka wyższego.
+**Dante:** Ta cała Moses mówiła, że zwykle to niemożliwe…
+**Faust:** To przez Rosynanta. Dopóki pani Don Quixote go nosi, traci wszystkie cechy i siły Krwiopijcy z wyjątkiem żądzy krwi.
+**Faust:** A wtedy Rosynant, reagując na złamanie Tabu przez Cassettiego, sam zsunął się z jej stóp…
+**Faust:** Pani Don Quixote, odzyskawszy naturę Krwiopijcy… musiała poczuć silny wstręt i gniew wobec Cassettiego, który chciał dopuścić się wyrodności.
+**Faust:** Stąd zapewne jej wyjątkowa agresja.
+**Dante:** Czyli…
+**Heathcliff:** Szlag by to, co to za kolejka bez końca!
+**Outis:** Nie ma czasu na narzekanie! Szybko utorować drogę, żeby Kierownik mógł spokojnie przejść na czoło!
+**Dante:** …
+**Faust:** Nie zapyta pan o nic więcej?
+**Dante:** Nie…
+Pytań mam całą górę.
+Ale to nie są pytania, na które odpowie mi Faust.
+**Dante:** Bo teraz najważniejsze to iść dalej…
+**Krwiopijca trzymający parasolkę:** ♬Szaleję♬ ♬z pragnienia♬
+**Krwiopijca trzymający parasolkę:** ♬Na ulicach♬
+**Krwiopijca trzymający parasolkę:** Tyle żarcia się wala!!
+**Krwiopijca trzymający parasolkę:** ♬Choć się drze♬ (Paznokcie mi wypadają…!)
+**Krwiopijca trzymający parasolkę:** ♬Choć pęka♬ (Moje ręce… moja twarz!!!)
+**Krwiopijca z parasolką:** ♬Uśmiechnij♬ ♬się szeroko♬
+**Krwiopijca z parasolką:** Usta… kąciki ust się nie ruszają…
+**Ishmael:** Słowa tej piosenki są jakby coraz bardziej…
+**Outis:** …Tak. Żałosne.
 
 ### Etap 7-34 · O tym, co przytrafiło się pięknej Dulcynei i Don Quixote
 
@@ -2375,75 +2375,75 @@ But the answers to those questions did not lie with Faust.
 
 #### Karnawałowa parada
 
-... The highlight of the Parade must be near. The song changes once again.
-**Krwiopijca trzymający parasolkę:** ♬And we built it♬ ♬Our very own♬ (Happy kingdom!)
-**Krwiopijca trzymający parasolkę:** ♬Say goodbye♬ ♬to pain♬(Rest well, O Father!)
-**Krwiopijca trzymający parasolkę:** ♬All be jolly now♬ ♬At this kingdom of joy♬
-**Krwiopijca trzymający parasolkę:** ♬At La Manchaland♬ (Come one, come all!)
-**Dante:** Is she... Dulcinea...?
-Underneath the garish, violet parasol she stood.
-And under her feet squirmed someone, slowly dying, ensnared in this bizarre spectacle.
-... It's that Bloodfiend Hunter we met back at the empty lot.
-**Jia Xichun** (*???*): ... Even the Hunters...?
-**Don Quixote:** HARK!!! Cease thy villainy this instant!!!
-**Dulcynea:** …….
-The Bloodfiend leading the Parade in a beautiful, extravagant dress...
-... she quietly regarded us from behind her mask, from under her parasol.
-**Dulcynea:** Then speak.
-**Dulcynea:** Why must we stop?
-**Don Quixote:** 'Tis a question with an answer most simple. And obvious.
-**Don Quixote:** Because thy villainy is unjust!
-**Don Quixote:** We are come to rain destruction upon this den of villainy, La Manchaland.
-**Don Quixote:** Thus speak plainly of thy founder's whereabouts and accept thy rightful punishment!
-**Dulcynea:** I see.
-**Dulcynea:** So you're still playing that childish make-believe.
-**Don Quixote:** 'Tis no make-believe! 'Tis a part of mine hallowed adventure.
-**Dulcynea:** Oh, your eyes...
-**Dulcynea:** I have always hated them.
-**Dulcynea:** That look of arrogant disinterest as though nothing before you was worth your concern. As though you were not a part of the world, but only a detached observer.
-**Dulcynea:** Long did I wonder to see when your eyes would twinkle so vividly again...
-**Dulcynea:** ... and now that I finally see them... I find myself hating them still.
-**Dulcynea:** Still as foul, revolting... and hateful, for all that glimmer.
-**Dulcynea:** ... Every day we paraded in a circle, in the very same route, with the very same heart.
-**Dulcynea:** Wishing for a new day to begin...
-**Dulcynea:** Though Cassetti, who played the Prince of the Parade, has left us to build his own kingdom...
-**Dulcynea:** ... a lone Princess should be enough to rouse our guests.
-**Ishmael:** ... Was it you who hypnotized people with this music?
-**Dulcynea:** Wrong question. Because I was also charmed by an illusion.
-**Dulcynea:** All seem to mistake that I am the mistress of this parade, that I lead the path, only because I stand at the forefront of it.
-**Dulcynea:** Because I am Dulcinea, the most beautiful... the most noble... I was given the role of the Carnival's Lady.
-**Dulcynea:** I do not lead it; I am but another attraction of the Parade.
-**Ryōshū:** Hah, I see now.
-**Ryōshū:** This is a parade of broken things, biting one after another in a cycle of infinity.
-**Don Quixote:** …….
-**Dulcynea:** Do you see now?
-**Dulcynea:** That La Manchaland is where we relive our beginnings and ends.
-**Dulcynea:** Because it was said that amusement parks have no place for what isn't happy...
-**Dulcynea:** Fated to repeat our beginnings and ends ad infinitum, the times when we were still happy... When we were still... us.
-**Dulcynea:** Because only then shall our memories become tainted by happiness.
-**Gregor:** ... The Fixers who were assigned to this Area... They're all dead, then?
-**Łowca Krwiopijców:** Gnnnnhhhh...
-**Romero:** ... Hah... ha... funny, isn't it? The other Fixer who was assigned to the same Area as us... stabbed us in the back...
-**Romero:** ... and doomed... us all.
-**Romero:** How... pathetic... All that posturing... just to die here... from some knife in my back...
-**Dulcynea:** Dead? No, they have but joined the Parade. For they were not worthy to have a part in our ending.
-**Dulcynea:** Humans, devoured and driven by hatred, seeking no betterment nor happiness.
-**Dulcynea:** With no other purpose or direction in life other than to slaughter as many of us as possible.
-**Dulcynea:** So hideous, yet so pitiful.
-**Dulcynea:** We had only wished to relive our memories.
-**Don Quixote:** I can hardly contain my disgust at thine excuses.
-Don Quixote boisterously cut through Dulcinea's despondent musings.
-**Don Quixote:** We need not mire ourselves in discussions of worthiness to bring thy deserved judgment!
-**Don Quixote:** Bloodfiends! From what I have heard, it is said that thy kind slay humans and commit all kinds of depraved, heinous immoralities just for a drop of blood.
-**Don Quixote:** Is that all there is to it? For so paltry a reason?
-**Don Quixote:** For something so puerile, so insignificant and trivial?
-**Don Quixote:** How darest thou seek to deprive humans of their right to live, for such trifling gluttony!
-Dulcinea remained silent.
-She looks away into the distance, staring into the times of the far past, then closes her eyes.
-**Dulcynea:** Now that I muse upon it, perhaps this feeling of mine toward you is envy.
-**Dulcynea:** You have everything we've ever wanted... just for claiming that name as your own.
-**Dulcynea:** Those twinkling, innocent eyes.
-**Dulcynea:** I hate them still.
+…To chyba punkt kulminacyjny parady. Piosenka znów się zmienia.
+**Krwiopijca trzymający parasolkę:** ♬Zbudowaliśmy♬ ♬nasze♬ (szczęśliwe królestwo!)
+**Krwiopijca trzymający parasolkę:** ♬Żegnaj nam♬ ♬bólu♬ (Ojcze, odpocznij!)
+**Krwiopijca trzymający parasolkę:** ♬Będzie wesoło♬ ♬w królestwie szczęścia♬
+**Krwiopijca trzymający parasolkę:** ♬W La Manchalandzie♬ (Zapraszamy wszystkich!)
+**Dante:** To… Dulcynea…?
+Pod strojną parasolką o fioletowym odcieniu stało to coś.
+A pod tym czymś, otoczonym dziwaczną aurą, ktoś konał.
+…To Łowca Krwiopijców, którego spotkaliśmy na pustym placu.
+**Jia Xichun** (*???*): …Ich też dopadli?
+**Don Quixote:** Ty tam!!! Natychmiast przestań!!!
+**Dulcynea:** …
+Na samym czele parady Krwiopijca w najstrojniejszej sukni.
+Spod parasolki, zza maski, przyglądała się nam w milczeniu.
+**Dulcynea:** Mów.
+**Dulcynea:** Dlaczego miałabym przestać.
+**Don Quixote:** Odpowiedź jest prosta. I oczywista.
+**Don Quixote:** Bo to niesprawiedliwe!
+**Don Quixote:** Przybyliśmy tu, by rozprawić się z tym niegodziwym La Manchalandem.
+**Don Quixote:** Wyjaw więc grzecznie, gdzie jest twój stwórca, i przyjmij należną karę!
+**Dulcynea:** Rozumiem.
+**Dulcynea:** Ty. Jeszcze ci się nie znudziła ta dziecinna zabawa?
+**Don Quixote:** To nie zabawa. To część wzniosłej przygody.
+**Dulcynea:** Te oczy…
+**Dulcynea:** Zawsze nienawidziłam tych twoich oczu.
+**Dulcynea:** Oczu, które patrzą, jakby nic, co się dzieje, ich nie obchodziło. Jakby chciały tylko przyglądać się z boku.
+**Dulcynea:** Zastanawiałam się, kiedy wreszcie znów zabłysną życiem.
+**Dulcynea:** I proszę, właśnie teraz. A ja wciąż ich nienawidzę.
+**Dulcynea:** Błyszczą, a dalej budzą wstręt… Nie da się ich nie nienawidzić.
+**Dulcynea:** …Codziennie okrążaliśmy to miejsce. To samo okrążenie. Z tym samym sercem.
+**Dulcynea:** Czekając, aż zacznie się nowy dzień…
+**Dulcynea:** Cassetti, który grał księcia, odszedł wprawdzie, by zbudować własne królestwo…
+**Dulcynea:** …ale ludzie będą szaleć i za samotną księżniczką.
+**Ishmael:** …To ty zaczarowałaś ludzi tą muzyką?
+**Dulcynea:** Nie. Mnie też zaczarowała.
+**Dulcynea:** Wszyscy myślą, że skoro idę na czele pochodu, to jestem jego panią.
+**Dulcynea:** Jestem po prostu Dulcyneą, najpiękniejszą i najszlachetniejszą… dlatego zostałam gwiazdą Karnawału.
+**Dulcynea:** Też jestem tylko częścią tego pochodu.
+**Ryōshū:** Ha, więc o to chodzi.
+**Ryōshū:** Połamańcy gryzą się nawzajem w kółko i tak powstała wieczność.
+**Don Quixote:** …
+**Dulcynea:** Teraz rozumiesz?
+**Dulcynea:** La Manchaland to miejsce, gdzie odtwarzamy nasz początek i koniec.
+**Dulcynea:** Bo mówiono, że park rozrywki zawsze musi być wesoły…
+**Dulcynea:** Bez końca powtarzamy początek i koniec, kiedy byliśmy sobą… kiedy byliśmy szczęśliwi.
+**Dulcynea:** Bo wtedy wszystkie wspomnienia staną się wesołe.
+**Gregor:** …Wybici do nogi? Wszyscy Fikserzy, którzy przyszli do tej strefy…
+**Łowca Krwiopijców:** Kheee…
+**Romero:** …Ha… ha… śmieszne, nie? Ten drugi Fikser, który do nas dołączył… zdradził nas…
+**Romero:** Wszyscy… zginęli.
+**Romero:** Najpierw tyle… pozerstwa… a na koniec giniemy od noża w plecy…
+**Dulcynea:** Nie wybici, tylko włączeni do pochodu. Ci tutaj nie są godni, by decydować o naszym końcu.
+**Dulcynea:** Pożarła ich nienawiść, nie dążą już do żadnego lepszego szczęścia.
+**Dulcynea:** Jedynym celem ich życia stało się zabić nas jak najwięcej.
+**Dulcynea:** Odrażający i żałośni.
+**Dulcynea:** A przecież chcieliśmy tylko odtworzyć to, co było.
+**Don Quixote:** Słucham tego i nie mogę znieść odrazy.
+Za żałosnym głosem Dulcynei nagle wdarł się donośny głos Don Quixote.
+**Don Quixote:** Czyż do sądzenia was trzeba jakiejś godności?
+**Don Quixote:** Wy, Krwiopijcy, zabijacie ludzi i czynicie zło, by pić krew.
+**Don Quixote:** I dla takiego powodu zabijacie ludzi?
+**Don Quixote:** Tylko dlatego, że chcecie się napić krwi?
+**Don Quixote:** Jak można odbierać ludziom życie dla tak marnej żądzy!
+Dulcynea milczała.
+Wodzi tylko wzrokiem gdzieś w dal, jakby na chwilę wracała do przeszłości, a potem zamyka oczy.
+**Dulcynea:** Teraz, jak się nad tym zastanawiam, może ci zazdroszczę.
+**Dulcynea:** W zamian za to imię masz wszystko, czego tamci pragną.
+**Dulcynea:** Te oczy, które błyszczą, jakby o niczym nie wiedziały.
+**Dulcynea:** Jednak. Nie podobają mi się.
 
 ### Etap 7-35 · Ciąg dalszy, czyli o wspomnieniu niezbędnym, by ta opowieść o przygodach stała się jasna
 
@@ -2451,1183 +2451,1187 @@ She looks away into the distance, staring into the times of the far past, then c
 
 #### Karnawałowa parada
 
-**Don Quixote:** Answer me now! What is it that thou claimest that I have?
-**Don Quixote:** What weight did my name carry?! Speak!!
-**Don Quixote:** Where— How— Where didst thou...
-**Dulcynea:** ... Everything. Everything that we Bloodfiends of this Area desire.
-**Dulcynea:** To exist in ignorance of the truth that we are but going in circles, not marching toward what lies ahead...
-**Dulcynea:** Something that we all desire but own not, yet you have...
-**Sansón:** Oblivion.
-**Sansón:** That which all who are lost in this Area yearn so desperately for.
-**Sansón:** The privilege to flee from everything. From desires, from shame.
-**Sansón:** The gift of oblivion, the innocence, the naïveté to endure and live through another day.
-**Heathcliff:** No, not again...!
+**Don Quixote:** Odpowiadaj teraz, cóż takiego ja mam?
+**Don Quixote:** Jakąż wagę miało to imię?!
+**Don Quixote:** Skąd wy mnie w ogóle…
+**Dulcynea:** …To, czego pragną wszyscy Krwiopijcy w tej strefie.
+**Dulcynea:** Coś, co pozwala zapomnieć, że nie idziemy naprzód, tylko krążymy w kółko po tym samym miejscu…
+**Dulcynea:** Czego pragną wszyscy w tej strefie, a co masz tylko ty…
+**Sansón:** Zapomnienie.
+**Sansón:** To, czego rozpaczliwie pragnęli wszyscy, którzy błąkają się po tej strefie.
+**Sansón:** Prawo, by uciec od żądzy i od wstydu.
+**Sansón:** Z zapomnieniem mogliby jakoś przetrwać dzień po dniu, choćby z trudem.
+**Heathcliff:** Cholera, znowu…
 **Don Quixote:** …!
-**Sansón:** I thought it was about time you missed me.
-**Sansón:** It is high time you regaled us with that particular tale, isn't it?
-**Sansón:** Tell us how that grand adventure, for which you abandoned us all, ended.
-**Ishmael:** What...?
-**Sansón:** Galloping on, and on...
-**Sansón:** As always, Rocinante was merrily and energetically galloping on with you upon its saddle...
-**Romero:** ... Come on... just die!
-**Romero:** Hngh...
-**Sansón:** ... while leaving us to slowly expire in a most painful death. Just like this poor soul.
-**Don Quixote:** ... Enough.
-**Don Quixote:** Please... Enough...
-**Don Quixote:** Thy strength must surpass mine; thus bound I have become by thy sorcery. Yes...
-**Don Quixote:** So please, I must beseech thee so. I have no choice but to beg, for I cannot turn my tongue into a sharp spear to skewer thee...!
-**Don Quixote:** I will pray unto thee, cower and grovel before thee... to cease this wickedness!
-**Sansón:** Well, why stop now? Don't you just love sharing the stories of your adventures with everyone? Isn't this exactly what you have always wished for?
-**Sansón:** You have such a captive audience before you, listening to your tale more intently than ever. You won't get another opportunity like this.
-**Don Quixote:** ... I don't want to. Not anymore.
-**Sansón:** But you will.
-**Sansón:** You will share your tale.
-**Sansón:** For that is your role in this play.
+**Sansón:** Pomyślałem, że w tym momencie zaczną już państwo za mną tęsknić.
+**Sansón:** A teraz chętnie posłuchałbym wreszcie tamtej opowieści.
+**Sansón:** O tym, jak skończyła się ta wspaniała przygoda, dla której nas pani porzuciła.
+**Ishmael:** Co…
+**Sansón:** Patataj, patataj.
+**Sansón:** Jak zawsze pędziła pani raźno i dziarsko na Rosynancie.
+**Romero:** …Zdychaj… wreszcie!
+**Romero:** Kheee…
+**Sansón:** Zostawiając za sobą tych, którzy tak marnie konali.
+**Don Quixote:** …Dość.
+**Don Quixote:** Proszę, przestań…
+**Don Quixote:** Nie mogę się ruszyć, bom zapewne słabsza od ciebie. Tak…
+**Don Quixote:** Przeto choć cię poproszę. Gdybym mogła zamienić język w ostrze kopii, przebiłabym cię choćby zaraz, lecz nie mogę…!
+**Don Quixote:** Będę się choćby nędznie płaszczyć… byleś przestał czynić zło!
+**Sansón:** Ależ czemu? Czy nie pragnęła pani bardziej niż ktokolwiek opowiadać o swoich przygodach?
+**Sansón:** Tylu widzów zebrało się przed panią, by wysłuchać pani historii z namysłem i uwagą. Czy taka okazja zdarza się często?
+**Don Quixote:** …Nie chcę teraz o tym mówić.
+**Sansón:** Nie.
+**Sansón:** Opowie pani.
+**Sansón:** Taka jest przecież pani rola.
 
 #### Tam, gdzie nikt nie stąpa
 
-**Sansón:** Thus you, Rocinante, and the Knight of the White Moon embark on your final adventure. Or, perhaps, it would be more accurate to say that... you fled.
-**Sinclair:** We saw so many rivers on our way here, didn't we?
-**Don Quixote:** All these rivers... were beneath the City all along?
-**Sinclair:** It is said that when an efflorescent tree comes to blossom, steeped and nurtured in the waters of many rivers since its saplinghood, it becomes imbued with a special power.
-**Sinclair:** I can't even begin to imagine what powers a tree born from that particular river may hold.
-**Don Quixote:** Pray tell, what river is it that we seek?
-**Sinclair:** Well, none of the rivers we've walked by is the one we're looking for.
-**Don Quixote:** ... Not this one either, then?
-**Sinclair:** Regrettably, no. Perhaps we should seek a river that flows even deeper into the abyss.
-**Sinclair:** The depths of the Ruins are certainly dangerous, even for someone who's ventured down here in the past. It's giving even you a run for your money, isn't it?
-**Don Quixote:** ... What river is this...?
-**Sinclair:** Whoever drinks the waters of this river shall be granted a vision of... a certain future. It brings the drinker visions of what is to come, yet blinds them to all things save for those of the future, driving them to insanity.
-**Sinclair:** And to the drinker, only a singular future remains: a vision of their own madness.
-**Sinclair:** I call this the 'Mirae-mirae River'... or the River of Future-future. It must've had a name once, but this is the name I gave it.
-**Don Quixote:** Quite the irony, then.
-**Sinclair:** Though it won't show you the exact moment you wish to see, you may look into the river to catch a glimpse of a certain moment in the future. It may be quite disorienting, but... would you like to try anyway?
-**Don Quixote:** I ill wish to be so close to the waters, but... I shall.
-**Sinclair:** What do you see?
-**Don Quixote:** Chains... a great gate... and... a timepiece... A flaming timepiece...? And... a promise...
-**Don Quixote:** It is as you have said. Visions I have seen, yet I fail to see the sense in each of them.
-**Sinclair:** Right. You won't ever get a clear picture unless you drink the waters yourself.
-**Sinclair:** Still, if you've seen that clock... and the visions of promise...? Hm. Perhaps this has something to do with that promise you made with him.
-**Don Quixote:** The promised timepiece, is it...?
-**Sansón:** After suffering through brutal trials upon trials, you arrive at the place you have been searching so hard for.
-**Sansón:** And here, we return to the very first chapter of this tale.
-**Don Quixote:** This is...?
-**Sansón:** The River of Oblivion.
+**Sansón:** Wyruszyła pani z Rosynantem i Rycerzem Białego Księżyca w ostatnią przygodę. A ściślej mówiąc, w ucieczkę.
+**Sinclair:** Widziałaś po drodze sporo rzek, prawda?
+**Don Quixote:** Że też pod Miastem… płyną takie rzeki.
+**Sinclair:** Mówią, że kwiat, który wchłonął wodę z wielu rzek, i drzewo, na którym zakwitł, mają niezwykłą moc.
+**Sinclair:** Nawet sobie nie wyobrażam, jaką moc miałoby drzewo wyrosłe z wody tamtej rzeki.
+**Don Quixote:** Jakiejż rzeki szukamy?
+**Sinclair:** Znalazłyśmy już wiele rzek, ale jeszcze nie tę, której szukamy.
+**Don Quixote:** …To też nie ta?
+**Sinclair:** Nie. Niestety, to nie tu. Może trzeba szukać jednej rzeki, która płynie jeszcze głębiej.
+**Sinclair:** Nawet jeśli człowiek już raz tu był, głębiny Ruin to zawsze trudna sprawa. Dla ciebie też to nie przelewki, co?
+**Don Quixote:** …A ta rzeka…?
+**Sinclair:** Ta rzeka pokazuje pewną przyszłość. Podobno kto się napije jej wody, ten zobaczy przyszłość, ale patrząc tylko na nią, postrada zmysły.
+**Sinclair:** Czyli w końcu widzi się tylko przyszłość, w której się oszalało.
+**Sinclair:** Nazywam ją rzeką Jutro-Jutro. Może kiedyś miała jakąś prawdziwą nazwę, ale ja tak na nią mówię.
+**Don Quixote:** Ironiczne.
+**Sinclair:** Nie da się zobaczyć chwili, której się chce… ale jeśli zajrzysz w odbicie w wodzie, zobaczysz jakąś jedną chwilę z przyszłości. Trudno to pojąć, ale może zajrzysz?
+**Don Quixote:** Wolałabym nie zbliżać się do wody… ale niech będzie.
+**Sinclair:** Co widzisz?
+**Don Quixote:** Łańcuchy… olbrzymie wrota… i… czy to zegar… płonący zegar…? I obietnica…
+**Don Quixote:** Tak jak mówiłaś, patrzę, a nie wiem, co jest czym.
+**Sinclair:** Póki się nie napijesz, trudno poznać przyszłość wyraźnie.
+**Sinclair:** Ale ten zegar, który zobaczyłaś w wodzie… i obietnica… Może to zegar związany z jakąś obietnicą, którą złożyłaś tamtemu człowiekowi.
+**Don Quixote:** Obiecany zegar…
+**Sansón:** Po ciężkich trudach dotarła pani tam, dokąd zmierzała.
+**Sansón:** Tu łączy się to z pierwszym epizodem.
+**Don Quixote:** To miejsce…
+**Sansón:** Rzeka zapomnienia.
 
 #### Lete, rzeka zapomnienia
 
-**Outis:** Lethe...
+**Outis:** Lete…
 **Jia Xichun** (*???*): …!
-**Sansón:** Thus spake the Knight of the White Moon.
-**Sinclair:** Are you certain?
-**Sinclair:** Drink from this well, and the life you have lived thus far will be no more.
-**Sinclair:** All of it, gone in a sip.
-**Sansón:** You reflexively gulp.
-**Don Quixote:** …….
-**Don Quixote:** I have... decided.
-**Sinclair:** Will you answer me, were I to ask you why?
-**Don Quixote:** I see it still, past the darkness of my eyelids.
-**Don Quixote:** I see a vision of that day. The screaming and shouting, the stench of blood, the...
-**Don Quixote:** …….
-**Don Quixote:** The more I recall, the more I find myself cracking and crumbling like a castle of sand.
-**Don Quixote:** Thus I wish to forget everything that's happened and crawl into a deep slumber.
-**Don Quixote:** Because while I sleep, there will be no fear, no hope, no suffering, and no glory.
-**Sinclair:** But there is an unsavory part to sleep, isn't there? It's...
-**Don Quixote:** Yes. It is much like death. Yet it distinguishes itself in ways that matter.
-**Sinclair:** You want to dream.
-**Don Quixote:** For those mere words which made us leave everything behind, only to shackle us in the end... I long to continue the dream I have been but a mere witness to.
-**Sinclair:** Then...
-**Sinclair:** ... I have no other way to help you, do I?
-**Sansón:** The name of this companion...
-**Sinclair:** Then... before oblivion takes my name away from you, allow me to introduce myself one last time.
-**Sinclair:** I am the flower-seeker, a wanderer, a traveler across the City and the Ruins.
-**Sinclair:** I am the one who marked the final period to this unforgotten adventure of a lifetime with you.
-**Sinclair:** My name is Bari, the Knight of the White Moon.
-**Sinclair:** I will now leave, and return to my search for the river and the flower born from its waters. As I always have.
-**Don Quixote:** ... Even should I drink the waters of this river... will you tell me the tales of Fixers still?
-**Sinclair:** ... I may pass by this area quite often through my journey.
-**Sinclair:** Every chance I get, I'll leave a book or an item behind. Things that may be of help to you.
-**Don Quixote:** ... Thank you.
-**Sansón:** Thus, you lean over the river to drink its water.
-**Sansón:** However valiant a knight Don Quixote was, she cannot help but shudder from an overwhelming sense of terror and omen.
-**Don Quixote:** I... no. I cannot have let such fear touch me. I, who have written such tales of brave adventures...
-**Sansón:** Well, every tale needs a rising action and a climax, doesn't it? It's the ups and downs that keeps things interesting.
-**Don Quixote:** Hgh, nngh...!
-Sansón ignores Don Quixote's struggles and rapidly continues the tale, like he was incanting a spell.
-**Sansón:** Our common, primeval fear of the flowing water. Your body shudders, horripilation of the skin spreading through every inch of your being as your psyche, your consciousness itself, furiously refuses to approach its undulating surface. Our blood, thicker than water, cycles through your system with inhuman rapidity as your heart begins to race like that of a rabid animal.
-**Sansón:** Yet, you must conquer that fear. You had to.
-**Sansón:** Moments before you take a sip of that river's water, a thought flickers through your mind. That to continue this adventure was meaningless.
-**Sansón:** That is how you dismount Rocinante.
-**Sansón:** Rocinante, only borrowed from its original master.
-Don Quixote looks down toward Rocinante.
-I... at least Faust and I know what Sansón's incantation is attempting to accomplish.
-He's trying to draw out her memories from the River of Oblivion...
-**Dante:** Don Quixote! No, don't...!
-**Dante:** Faust! Do someth—
-**Faust:** ... Nothing can be done.
-**Faust:** This flow is destined to be.
-**Heathcliff:** What... what's goin' on? You two look bloody serious all of a sudden.
-**Ishmael:** Wait. If we connect all these tales into one, then...
-**Ishmael:** No way, is she...?
-**Jia Xichun:** ... No. That's impossible.
-**Hong Lu:** Is there something you know, Xichun? Can you let me in on it?
-**Jia Xichun:** Don't get all excited. I'm probably wrong. But...
-**Jia Xichun:** ... if this terrible prediction turns out to be correct, then you'll find out even if you don't want to.
-**Jia Xichun:** ... I'll compliment your nerves, at least.
+**Sansón:** Rycerz Białego Księżyca rzekł:
+**Sinclair:** Na pewno?
+**Sinclair:** Jeśli napijesz się z tej studni, wymażesz całe swoje życie.
+**Sinclair:** Jeden łyk i wszystko się skończy.
+**Sansón:** Przełknęła pani ślinę.
+**Don Quixote:** …
+**Don Quixote:** Postanowi… łam.
+**Sinclair:** Powiesz mi, dlaczego, jeśli zapytam?
+**Don Quixote:** Widzę to nawet z zamkniętymi oczami.
+**Don Quixote:** Wrzawę tamtego dnia, odór krwi tamtego dnia, tamtego dnia…
+**Don Quixote:** …
+**Don Quixote:** Im bardziej wspomnienia wypełzają na wierzch, tym bardziej czuję, że się rozsypię.
+**Don Quixote:** Przeto chcę o wszystkim zapomnieć i zasnąć.
+**Don Quixote:** Bo gdy się śpi, nie ma ani strachu, ani nadziei, ani trudu, ani chwały.
+**Sinclair:** Ale sen ma jedną wadę. Mianowicie…
+**Don Quixote:** Tak, przypomina śmierć. Wszakże różni się od niej w tym, co ważne.
+**Sinclair:** Chcesz śnić.
+**Don Quixote:** Porzucę wszystko, co mam, i dla tego, co stało się mymi kajdanami, będę dalej śnić sen, któremu dotąd się przyglądałam.
+**Sinclair:** W takim razie.
+**Sinclair:** Tylko tak mogę ci pomóc.
+**Sansón:** A ta, która to mówi, nazywa się…
+**Sinclair:** Na koniec… przedstawię się jeszcze raz, choć zaraz zapomnisz moje imię.
+**Sinclair:** Jestem tą, która przemierzała Miasto i Ruiny w poszukiwaniu kwiatu.
+**Sinclair:** A teraz tą, która razem z tobą zakończyła przygodę, jakiej nie zapomni się do końca życia.
+**Sinclair:** Rycerz Białego Księżyca, Bari.
+**Sinclair:** Teraz, jak zawsze, ruszę szukać tamtej rzeki i kwiatu, który zakwitł z jej wody.
+**Don Quixote:** Nawet jeśli napiję się z tej rzeki… czy opowiesz mi jeszcze o Fikserach?
+**Sinclair:** …Może moja droga będzie tędy prowadzić nieraz.
+**Sinclair:** Wtedy za każdym razem zostawię ci po cichu jakąś książkę albo rzecz, która coś ci podpowie.
+**Don Quixote:** …Dziękuję.
+**Sansón:** I tak w końcu napiła się pani z tej rzeki.
+**Sansón:** Lecz nawet dzielny rycerz Don Quixote zaczyna drżeć ze złego przeczucia.
+**Don Quixote:** Ja… ja, która spisałam tyle mężnych przygód, nie mogłam drżeć.
+**Sansón:** Ależ w opowieści muszą być wzloty i upadki, inaczej robi się nudno.
+**Don Quixote:** Y-ygh…
+Sansón, jakby recytował zaklęcie, nie zważa na opór Don Quixote i mówi coraz szybciej.
+**Sansón:** Pierwotny lęk, który budzi w nas płynąca woda. Całe ciało pokrywa się gęsią skórką, a świadomość gwałtownie się wzbrania. Nasza krew, gęstsza od wody, zaczyna krążyć coraz prędzej, a pani serce bije jak oszalałe.
+**Sansón:** A jednak musiała pani to przezwyciężyć.
+**Sansón:** Zanim napiła się pani z rzeki, pomyślała pani, że dalsza przygoda nie ma już sensu.
+**Sansón:** I tak zsiadła pani z Rosynanta.
+**Sansón:** Z Rosynanta, którego pożyczyła pani tylko na chwilę od jego prawdziwego pana.
+Don Quixote spojrzała w dół, na swojego Rosynanta.
+Ja… a przynajmniej ja i Faust dobrze wiemy, czemu ma służyć zaklęcie Sansóna.
+Chce wyłowić wspomnienia… z rzeki zapomnienia.
+**Dante:** Don Quixote, nie… nie rób tego…
+**Dante:** Faust! Zrób coś…
+**Faust:** …Nic nie da się zrobić.
+**Faust:** Tego biegu rzeczy nie da się uniknąć.
+**Heathcliff:** Co jest… z wami? Strasznie poważni się zrobiliście.
+**Ishmael:** Jeśli połączyć wszystko, co do tej pory usłyszeliśmy…
+**Ishmael:** Chyba nie…
+**Jia Xichun:** …Nie, to niemożliwe.
+**Hong Lu:** Xichun, jeśli coś wiesz, powiesz i mnie?
+**Jia Xichun:** Pewnie się mylę, więc siedź cicho. I tak…
+**Jia Xichun:** Jeśli złe przeczucie się sprawdzi, dowiesz się, czy chcesz, czy nie.
+**Jia Xichun:** …Jeśli tak, to przynajmniej pochwalę cię za odwagę, bracie.
 
 #### Karnawałowa parada
 
-Don Quixote's spine slowly bends forward.
-This cannot be stopped. She does not try to stop it, either. Don Quixote moves as though she was destined to, as though this was all but her part in the play.
-For a moment, she appears tranquil, even brave. Like a knight briefly dismounting from a beloved steed.
-Yet once she dismounts, once the repressed memories return...
-The Sinners will come face-to-face with the red glow of her eyes and the metallic stench of blood that surrounds her.
-Once the truth comes out, we... the Sinners... will never be able to see her in the same light again.
-**Rodion:** Dante...?
-**Yi Sang:** ... This must have aught to do with her ragged running shoes...
-What I've been fearing ever since the incident at the WARP train, the fear that has been madly scratching at the back of my mind...
-The fear that the bond between the Sinners will be irrevocably broken.
-Will everyone be accepting of this deception, accidental though it may have been?
-Even if we were to survive, will she return to how she once was, as one of us Sinners?
-How will I appear in their eyes? I, who knowingly hid the truth from them? Can I truly face this Don Quixote, when I trembled from so much fear the last time?
-... Yet...
-As if to render all these raging thoughts in my head void...
-Don Quixote takes off Rocinante...
-and lets her bare feet touch the cold earth.
-All of a sudden, visions of Don Quixote's past begins flooding into me, raw and unfiltered.
-**???:** Flee... for you must live. For you must live and continue my tale.
-**Don Quixote?** (*???*): But I'm a... ... I cannot live among humans. I cannot...
-**???:** Have you forgotten? With my Rocinante, no place shall be beyond your reach.
+Don Quixote powoli się pochyla.
+Nie da się tego zatrzymać. Ona nawet nie próbuje. Jakby w tej opowieści było jej pisane właśnie tak się poruszać.
+Wygląda spokojnie i godnie, jakby myślała, że zsiada tylko na chwilę z ukochanego wierzchowca.
+Ale gdy zsiądzie, a zatopione wspomnienia wypłyną…
+…wszyscy Grzesznicy staną twarzą w twarz z Don Quixote, z której oczu bije czerwony blask, a od której bije woń krwi…
+…i już nigdy nie wrócą do tego, co było między nimi.
+**Rodion:** Dante…?
+**Yi Sang:** …Coś jest w tych zdartych trzewikach…
+…To, nad czym głowiłem się od chwili, gdy wysiedliśmy z pociągu Warp, i czego najbardziej chciałem uniknąć…
+Czyżby nadeszła chwila, w której więzi między Grzesznikami rozpadną się w drobny mak?
+Nawet jeśli to nie było umyślne, czy wszyscy to przyjmą?
+Czy znów będziemy towarzyszami, Grzesznikami jak dawniej?
+Jak wypadnę w ich oczach ja, który wiedziałem i ukrywałem? Czy ja, który drżałem ze strachu na widok odmienionej Don Quixote, zdołam spojrzeć jej w twarz?
+…A jednak.
+Jakby na przekór wszystkim tym obawom i żalom.
+Don Quixote powoli zdejmuje Rosynanta.
+I staje bosą stopą na zimnej ziemi.
+Dopiero teraz po raz pierwszy zaczynam widzieć przeszłość Don Quixote bez żadnych zakłóceń i przeróbek.
+**???:** Uciekaj… Musisz przeżyć i dokończyć moją opowieść.
+**Don Quixote?** (*???*): Ale ja jestem… … Nie mogę żyć wśród ludzi…
+**???:** Zapomniałaś? Z moim Rosynantem zajdziesz wszędzie.
 
 #### ???
 
-**Don Quixote?:** Rocinante, stop! Stop walking, NO!!!
-**Don Quixote?:** I don't want to leave, I don't! Why do you refuse to obey me...?
-**Don Quixote?:** Please, please! I don't want an adventure, stop! Please!
-**Don Quixote?:** Please, Rocinante...
-**Don Quixote?:** Don't take me away from here...
-**???:** There are places called 'amusement parks' in the City.
-**???:** Everyone is happy at amusement parks, merely by being there.
-**???:** It's enough to make everyone dance, sing, and laugh.
-**???:** No wars. No strife of any kind...
+**Don Quixote?:** Rosynancie, stój! Proszę, nie idź! Nie!!!
+**Don Quixote?:** Nie chcę odchodzić, czemu idziesz wbrew mej woli…
+**Don Quixote?:** Nie chcę żadnej przygody, proszę, stój!
+**Don Quixote?:** Proszę… Rosynancie…
+**Don Quixote?:** Nie zabieraj mnie…
+**???:** Gdzieś w Mieście jest kilka miejsc, które nazywają się parkami rozrywki.
+**???:** Wszyscy tam się cieszą. Tylko dlatego, że tam są.
+**???:** Wszyscy tańczą, śpiewają i wybuchają śmiechem.
+**???:** Bez wojen i kłótni…
 
 #### Karnawałowa parada
 
-Red fluid wells in Don Quixote's eyes like it did back on the train. The very same sanguine color I feared so much, the eyes I never wished to see again.
-**Don Quixote?:** …….
-She inhales deeply, then exhales.
-Like she hadn't breathed in forever.
-She turns around and looks at—no, looks *down* at the Bloodfiends surrounding us.
-Reflected in her eyes are things infinitely beneath her.
-**Dulcynea:** ... There you are.
-**Dulcynea:** Finally, the preparations for the Carnival... the scenes... are complete.
-**Dulcynea:** I remember those eyes... those eyes that regarded me as you so mercilessly tore through us. Without even a hint of regret or guilt.
-**Dulcynea:** Bravo. Now every path is opened.
-**Dulcynea:** The Parade is complete at last.
+Oczy Don Quixote stają się czerwone jak wtedy, w pociągu, choć tak pragnąłem, by już nigdy na mnie tak nie spojrzały.
+**Don Quixote?:** …
+Bierze głęboki wdech i wydycha powietrze.
+Jak ktoś, kto od bardzo dawna nie oddychał.
+A potem spogląda na otaczających nas Krwiopijców, nie, patrzy na nich z góry.
+Wzrokiem, jakim patrzy się na coś bezgranicznie nędznego.
+**Dulcynea:** …No proszę.
+**Dulcynea:** Teraz wszystkie sceny potrzebne temu Karnawałowi są… gotowe.
+**Dulcynea:** Wtedy też patrzyłaś na mnie oczami bez cienia wyrzutów sumienia, kiedy rozrywałaś naszych.
+**Dulcynea:** Gratulacje, teraz wszystkie drogi stoją otworem.
+**Dulcynea:** Parada jest wreszcie kompletna.
 
 #### ???
 
-**???:** Sancho, I have come to a decision.
-**Sancho** (*???*): What is it now?
-**???:** I am going to be the best Fixer in the City.
-**???:** I shall protect the weak and punish the wicked.
-**???:** From what I hear, denizens of the City have been making these fellowships called 'Associations' by need.
-**Sancho:** Did you get this idea from that Knight of the Moon or whatever?
-**Sancho:** I am telling you now, this new goal of yours is going to crash and burn in less than three days. Quit stirring trouble and stay put.
-**Sancho:** Remember your last momentary passion with... what was it? Knitting? Embroidery? That lasted a whole two days before you got tired of it. And that was after you sent us out to find all kinds of high-quality yarn for that little passion project.
-**???:** Silence, Sancho. You keep balking at my passions with your chastisements. At this point, I am having a difficult time determining which one of us is the higher Kindred.
-**Sancho:** Right, but you always do whatever you want to do anyway.
-**Sinclair:** Don Quixote...?
-**Sinclair:** S-she IS Don Quixote, right...?
-**Rodion:** Where's she going all on her own...?
-**Sancho:** Will she be coming today? Again?
-**Sancho:** It is high time you put an end to this rivalry, isn't it? Or... Hm. I fear that time may already be long past.
-**???:** Tsk, indeed. But... I have been having a certain thought as of late.
-**???:** Why does it matter whether someone wins or loses?
-**???:** What matters is that I must hear what comes next in her tale. How dare that human cut her story short at its climax!
-**Sancho:** I... have nothing. I don't know why you keep letting that human in here if you are not even going to fight.
-**???:** Yet, Sancho... for all your chiding words of disapproval...
-**???:** Don't think for a moment I haven't noticed you constantly perking your ears in our direction. Especially at the part where the Hana Association Fixer encountered the monster that demanded that they pay a toll with a single rice cake on that winding hill path...
-**Sancho:** I-I most certainly did not.
-**???:** You most certainly did. Ah, speaking of which... do you suppose the Hana Association will eventually come out on top?
-**Sancho:** No. I believe that the Fixer who hails from this 'Zwei' will overtake the—
-**Sancho:** ... Ah.
-**???:** Case in point.
+**???:** Sancho, postanowiłem.
+**Sancho** (*???*): Co tym razem?
+**???:** Zostanę najlepszym Fikserem w Mieście.
+**???:** Będę pomagać słabym i karać wszystkich złych ludzi.
+**???:** Podobno w Mieście powstają nawet tak zwane Stowarzyszenia, zależnie od potrzeb.
+**Sancho:** Czy Ojciec mówi tak przez to, co nagadał ten cały Rycerz Księżyca czy jak mu tam, który był tu ostatnio?
+**Sancho:** Mówię z góry: to postanowienie nie przetrwa nawet trzech dni, więc niech Ojciec nie robi niepotrzebnego zamieszania i siedzi spokojnie.
+**Sancho:** Ostatnio Ojciec tak się wciągnął w… jak to było… haftowanie, a po dwóch dniach rzucił, bo się znudziło. A kazał nam zdobyć najprzedniejsze nici.
+**???:** Cicho bądź, Sancho. Przez ciebie odechciewa mi się wszystkiego. Doprawdy, już nie wiem, kto tu jest wyższym krewniakiem.
+**Sancho:** Ojciec tylko tak mówi, a i tak robi wszystko, na co ma ochotę.
+**Sinclair:** Pani Don Quixote…?
+**Sinclair:** To… to przecież pani Don Quixote, prawda?
+**Rodion:** Dokąd ty idziesz sama…?
+**Sancho:** Czy ta osoba dziś też przyjdzie?
+**Sancho:** Czy nie czas już, by Ojciec to wreszcie rozstrzygnął? A może ten czas już minął…
+**???:** Cmok. No tak… Ale ostatnio coś mi przyszło do głowy.
+**???:** Właściwie co za różnica, kto wygra?
+**???:** A ja jestem strasznie ciekaw, co dalej. Kto by pomyślał, że przerwie akurat w takim miejscu.
+**Sancho:** Ja nie rozumiem. Skoro Ojciec nie zamierza walczyć, po co ciągle wpuszcza tu tego człowieka?
+**???:** Ale, Sancho, ty też tylko tak mówisz…
+**???:** …a ciągle zerkałaś w naszą stronę. Zwłaszcza w tym miejscu, gdzie Fikser ze Stowarzyszenia Hana spotkał na krętej przełęczy potwora, co mówi: “Daj mi ciastko ryżowe, to cię nie zjem”…
+**Sancho:** Wcale nie.
+**???:** Właśnie że tak. Ach… skoro już o tym mowa, na koniec wygra chyba Stowarzyszenie Hana, co?
+**Sancho:** Nie, Fikser z tego całego Zwei w końcu odwróci losy walki i…
+**Sancho:** …Och.
+**???:** No widzisz.
 
 #### Karnawałowa parada
 
 **Dante:** Don Quixote!
-The name that feels so alien now. The ticking sounds of my clock. Neither stops Don Quixote.
+Ani to imię, które stało się jej obce, ani tykanie zegara nie zatrzymują Don Quixote.
 
 #### ???
 
-**Sancho:** But how, pray, will you become a Fixer yourself?
-**Sancho:** Fixers are but a concept constructed by humans.
-**Sancho:** They will try to hunt us the moment we get anywhere near them.
-**???:** Perhaps. For now, at least.
-**???:** But I implore you to think, Sancho. Miss not the forest for the trees. Should we start paving the path for peace now, then...
-**???:** ... one day, we shall find ourselves coexisting with humans, hand-in-hand.
-**???:** And I shall be the first-ever Bloodfiend to become a Fixer. Is that not an idea most wondrous?
-**???:** Maybe they'll even make this 'fan club' in my honor.
-**Sancho:** Certainly, perhaps in that ridiculously grand dream of yours.
-**???:** Yet that is how dreams are meant to be. Ridiculously grand.
-**Sancho:** …….
+**Sancho:** Ale jak Ojciec chce zostać Fikserem?
+**Sancho:** Przecież Fikserów wymyślili ludzie.
+**Sancho:** Gdy tylko pojawimy się w pobliżu, zaczną na nas polować.
+**???:** Cóż, na razie może i tak.
+**???:** Ale pomyśl, Sancho. Patrz na las, nie na drzewa. Jeśli już teraz dobrze utorujemy drogę, to kiedyś…
+**???:** …będziemy mogli żyć z ludźmi w zgodzie.
+**???:** A wtedy zostanę pierwszym w dziejach Krwiopijcą-Fikserem. Czyż to nie wspaniałe?
+**???:** Może nawet powstanie mój fanklub.
+**Sancho:** Wielkie ma Ojciec marzenia. I niedorzeczne.
+**???:** Marzenia z natury powinny być wielkie i niedorzeczne.
+**Sancho:** …
 **Don Quixote?:** …!
-**???:** You have returned to me, my Sancho.
-A voice, foreign yet familiar. The sound of thick wooden doors and heavy chains.
-As soon as the door opened ajar, we could feel the powerful energy of the Golden Bough emanating from within.
-Was this the scent of rusted iron, or the dense, metallic smell of blood?
-The speaker, his body one with the pillar from which the scent emanated...
-... speaks to us through the Golden Bough impaling his torso.
-... Or, perhaps... he speaks to Don Quixote.
-**???:** Now, tell me all about it.
-**???:** That dream of mine... you have dreamed in my stead...
+**???:** Wróciłaś, moja Sancho.
+Głos obcy, a zarazem znajomy. I odgłos szarpanych grubych drewnianych drzwi i łańcuchów.
+Za drzwiami, które w końcu się otworzyły, falowała moc Złotej Gałęzi.
+Czy ta woń to był zapach zardzewiałego żelaza, czy gęsty, mdły zapach krwi?
+Właściciel głosu, zrośnięty z olbrzymim filarem, z którego bije ta woń…
+…zdaje się przemawiać do nas przez Złotą Gałąź wbitą w jego pierś.
+…Nie, może raczej… do Don Quixote.
+**???:** Opowiedz mi teraz.
+**???:** Jak śniłaś… moje marzenie…
 
 ### Etap 7-36 · Opowieść o wielkim Fikserze, który chciał sięgnąć marzenia
 
 *— Przed walką —*
 
-**Sancho:** Yet Aegis, Fixer of the Zwei Association, refuseth to let this destroy his spirits and sails once again to the great sea in a mere raft!
+**Sancho:** Lecz Fikser Stowarzyszenia Zwei, Aegis, nie upada na duchu, buduje tratwę i znów wypływa na bezkresne morze!
 
 #### Wnętrze opuszczonej latarni morskiej
 
-**Sancho:** "My dearest compatriots! This trial is but a stepping stone that will bring us to greater heights! One day, we shall proudly engrave today's suffering upon our shields to remember it in better days!"
-**Sancho:** "Thus, this battle is far from over! Find thy courage! Charge!"
-**Sancho:** Then they looked at one another in the eyes, their determination forged in flames... ooh, what a line.
-**Sancho:** Yet! The scores of enemies, already waiting for them in ambush from the shores, loosen thousands of arrows upon them, the sheer quantity eclipsing the very sun...
-**Sancho:** The arrows rained down their fury upon our heroes, yet they stood their ground with their ironclad shields...!
-**Sancho:** Yet, there is no shield sturdy enough to withstand such unending onslaught; even their iron shields began to crack...
-**Sancho:** And as the shields crack, the mental fortitude of his men began to splinter as well, and many were seen slowly backing away from the battle...!
-**Sancho:** "Nay! We shan't ever give up!"
-**Sancho:** "I shall be thy shield and ward, men! Indeed, our iron shields are but tools that may break and splinter. But upon that moment, I shall be the shield by which thou shalt be protected from our foes' arrows!"
-**Sancho:** "The arrows may break my body, but they shall never pierce my righteous heart of justice!"
-**Sancho:** "Row, row! Leave me and push on, men!"
-**Sancho:** …….
-**Sancho:** No matter what trial may stand in our path... we shan't ever give up...
-**Sancho:** Hm hm! The adventure of to-day was just as exhilarating as it ever was! It hath set fire to the passion in mine heart.
-**Sancho:** Dear... the most valorous Fixer... of the Zwei...
-**Sancho:** How farest thee? 'Tis my hundred-and-thirty-first letter.
-**Sancho:** Prithee, excuse my persistence. 'Tis merely that my passion cannot be well doused.
-**Sancho:** I am soon to be a Fixer myself.
-**Sancho:** And with thy teachings, I shall become a... Fixer most just and persistent who doth not know surrender.
-**Fikser z plakatu** (*Stowarzyszenie Zwei*): Forget not, O Don Quixote! Fixer of the future.
-**Fikser z plakatu:** Forsooth, the foremost virtue of a Fixer must be, and always be the righteous justice. Thou mustn't turn away from the needy, and thou must always put thy entire being into helping them.
-**Sancho** (*???*): I am well aware of that myself!
-**Sancho:** Ah, mine adventure on the morrow shall be alongside the Tres Association.
-**Fikser z plakatu:** The Tres Association? Very well! A relatively fledgling, yet quite prolific, Association indeed. It is said that they specialize in tools and arms for the City-dwellers and its Fixers, as well as the Workshops that fabricate and maintain them.
-**Fikser z plakatu:** Hm... indeed, the Associations are established in the order of need for the City.
-**Fikser z plakatu:** Then I must bid thee farewell, until next time. Our next adventure shall be...
-**Sancho:** ... The adventure at the Levinwastes of the Ruins, in which the heart of a beastly bird was pierced.
-**Fikser z plakatu:** I look forward to hearing thine exploits.
-**Sancho:** Forsooth. This adventure shall be, as all hath been thus far, a glowing victory!
-**Sancho:** …….
-**Fikser z plakatu** (*Stowarzyszenie Hana*): I recommend you stay put inside.
-**Fikser z plakatu:** There is no way to tell what awaits you past that door.
-**Fikser z plakatu:** I am in agreement.
-**Fikser z plakatu:** Recall the tale of the Red Hood, who met an end most unfortunate from the simple folly of welcoming in a stranger.
-**Sancho:** …….
-**Sancho:** Yet... this knocking upon my gates...
-**Sancho:** ... must mean that a soul seeketh mine assistance, wouldst thou not agree?
-**???:** I believe I've afforded you sufficient restraint.
-**???:** The build of this place is quite durable, my lady.
-**???:** It should be able to withstand assaults from any pursuing Bloodfiends... no, even Bloodfiend Hunters.
-**???:** It is an entirely different question if they can make it this far down to this Ruin, of course.
-**Sancho:** ... Whoever... art thou?
-**???:** I...
-**Vergilius:** ... am your guide. The one who will guide your path in your real adventure. Please, call me Vergilius.
-**Vergilius:** My old... friend has told me that you are a Second Kindred...
-**Sancho:** 'Second... Kindred'? Whatever art thou referring to? And... my fellow Fixers here have warned me that I mustn't leave the confines of this chamber...
-**Vergilius:** Mm. Do my eyes not remind you of anything?
-**Sancho:** P-prithee, do not glare at me with such terrifying gaze.
-**Sancho:** And there remains still one-thousand-seven-hundred-and-eight adventures of mine to embark upon. On the morrow I shall depart alongside the Tres Association, and the day after that, with the Hana Association, then—
-**Vergilius:** The Fixers on these posters... They're all from at least several decades ago. It is as my fellow has told me. So much of her slumbers... even her instinctive craving for blood.
-**Vergilius:** Your adventures with them are unimportant. And you won't have to listen to these Fixers anymore. Because...
-**Vergilius:** ... doesn't an adventure guided by me, a Fixer bestowed with the title of a Color... sound much better than any of that?
+**Sancho:** “Towarzysze, zaprawdę powiadam wam, ta próba to jeno stopień, co nas zahartuje! Czyż nie wyryjemy kiedyś naszych trudów z honorem na tej tarczy?!”
+**Sancho:** “Przeto nie poddawajmy się i naprzód!”
+**Sancho:** Spojrzeli sobie w oczy i niezłomnie skinęli głowami… Ooo.
+**Sancho:** Wszelako! Czyż wróg, który rozłożył się obozem przed nimi, nie zasypał ich gradem strzał?!
+**Sancho:** Choć strzały lały się niczym ulewa, ani myśleli się cofać i odpierali atak żelaznymi tarczami…!
+**Sancho:** Lecz choćby najmocniejsza tarcza, pod nawałą wroga w końcu i ona zaczyna pękać…
+**Sancho:** I w chwili, gdy towarzysze, zdjęci trwogą, zaczęli się cofać…!
+**Sancho:** “Nie, nie poddawajcie się!”
+**Sancho:** “Ja będę waszą tarczą! Choćby żelazne tarcze pękły, wystarczy, że ja przyjmę strzały na siebie!”
+**Sancho:** “Niechaj strzały przeszyją me ciało, serca, co bije dla sprawiedliwości, nie przeszyją!”
+**Sancho:** “Wy zaś płyńcie naprzód!”
+**Sancho:** …
+**Sancho:** Cokolwiek się stanie… nie poddawajcie… się…
+**Sancho:** Hm, hm, dzisiejsza przygoda również była zaiste porywająca i rozpalała serce.
+**Sancho:** Do… Fiksera… Stowarzyszenia Zwei…
+**Sancho:** Oto moja sto trzydziesta pierwsza pocztówka.
+**Sancho:** Lecz inaczej nie mogę wyrazić mego żarliwego serca. Choćbym się naprzykrzała, racz mi wybaczyć.
+**Sancho:** Wszak i ja wkrótce zostanę Fikserką.
+**Sancho:** Fikserką, która wedle twych nauk dąży do sprawiedliwości i nie zna słowa “poddaję się”… zostanę nią.
+**Fikser z plakatu** (*Stowarzyszenie Zwei*): Nie zapominaj, przyszła Fikserko, Don Quixote.
+**Fikser z plakatu:** Fikser zawsze winien mieć sprawiedliwość za cnotę, nie wolno mu odwracać wzroku od potrzebujących, lecz pomagać im z całego serca.
+**Sancho** (*???*): Rzecz jasna, dobrze o tym wiem!
+**Sancho:** Ach, jutro wyruszam na przygodę ze Stowarzyszeniem Tres.
+**Fikser z plakatu:** Stowarzyszenie Tres, powiadasz? To nowe Stowarzyszenie, o którym ostatnio głośno. Ponoć nadzoruje sprzęt dla Miasta i Fikserów oraz Warsztaty, które go wytwarzają.
+**Fikser z plakatu:** Hm… Stowarzyszenia Fikserów powstają zaiste w takiej kolejności, w jakiej potrzebuje ich Miasto.
+**Fikser z plakatu:** Przeto spotkajmy się następnym razem. A następna przygoda będzie…
+**Sancho:** …o tym, jak na Gromowej Pustyni w Ruinach przeszyłam serce potwornego ptaszyska!
+**Fikser z plakatu:** Liczę na twe wielkie czyny.
+**Sancho:** Ma się rozumieć. Jak zawsze i ta przygoda zakończy się wielkim sukcesem!
+**Sancho:** …
+**Fikser z plakatu** (*Stowarzyszenie Hana*): Radzę nie wychodzić.
+**Fikser z plakatu:** Nie wiadomo, co czeka na zewnątrz.
+**Fikser z plakatu:** Zgadzam się.
+**Fikser z plakatu:** Pamiętaj o Czerwonym Kapturku, który otworzył drzwi nie wiadomo komu i ściągnął na siebie nieszczęście.
+**Sancho:** …
+**Sancho:** Ale skoro ktoś puka do drzwi…
+**Sancho:** …czyż nie znaczy to, że ktoś mnie szuka?
+**???:** Chyba pukałem już wystarczająco cierpliwie.
+**???:** Zbudowała to pani całkiem solidnie.
+**???:** Taka konstrukcja z łatwością zatrzyma ścigających Krwiopijców, nie, nawet Łowców Krwiopijców.
+**???:** Inna sprawa, czy w ogóle zdołaliby tu dotrzeć, do tych Ruin.
+**Sancho:** …Kim… ty jesteś?
+**???:** Jestem…
+**Vergilius:** …przewodnikiem, który wskaże pani drogę w prawdziwej przygodzie, w którą pani wyruszy. Proszę mówić mi Vergilius.
+**Vergilius:** Mój dawny… druh mówił mi, że jest pani Drugą krewniaczką…
+**Sancho:** Druga krewniaczka? Cóż to znaczy? Poza tym… tutejsi Fikserzy mówili, że lepiej nie wychodzić…
+**Vergilius:** Hm. Nawet patrząc w te oczy, nic sobie pani nie przypomina?
+**Sancho:** N-nie spoglądajże na mnie tak groźnie.
+**Sancho:** A poza tym czeka na mnie jeszcze tysiąc siedemset osiem przygód. Jutro ze Stowarzyszeniem Tres, pojutrze ze Stowarzyszeniem Hana, a następnego dnia…
+**Vergilius:** Te plakaty… to ludzie sprzed kilkudziesięciu lat. Tak jak mówiła, uśpiła w sobie wiele rzeczy. Nawet wrodzoną żądzę krwi…
+**Vergilius:** Przygody z nimi nie są ważne. I nie musi pani słuchać tych Fikserów. Ponieważ…
+**Vergilius:** …czyż przygoda, w którą poprowadzę panią ja, któremu Stowarzyszenie nadało Barwę, nie będzie lepsza?
 **Sancho:** …!
-**Sancho:** T-thou art a Color?! I have heard mention of such a thing from the magazines! That it is a title, an honor given only to the finest Fixers...!!!
-**Sancho:** I have heard tell that only a very, very few Fixers have been granted such extolment, for it hath been but a brief moment since such honor was established!
-**Vergilius:** Haah... I see that you wished to put every little bit of your past to sleep, even that smell of blood. I will respect your decision and treat you accordingly.
-**Vergilius:** Yes.
-**Vergilius:** I am the guide who will bring you all to the right path.
-**Vergilius:** You must come with me, for this journey demands your company. In return...
-**Vergilius:** ... when the time is right, the promised timepiece shall come to be by your side.
-**Sancho:** Promised...?
-**Vergilius:** Yes. You are bound by a promise, just as I am.
-**Vergilius:** So...
-**Sancho:** Gasp...
-**Vergilius:** Remember these eyes.
-**Vergilius:** Remind yourself time and again every time you look into these eyes that hold the blood of a generation higher than your own.
-**Sancho:** I... have nary clue as to whatever it is that—
-**Vergilius:** I speak of the promise that will one day return to you when the time is right.
-**Vergilius:** Remember it, so that the unforgettable promise will one day return to you, so that you may keep it when the time comes. Even as it eludes you now.
-**Vergilius:** That is the condition of your adventure.
-**Vergilius:** If you are willing to accept these terms, then speak your name to me.
-**Sancho:** …….
+**Sancho:** Ba… Barwny Fikser! Czytałam o tym w czasopiśmie…! Ten tytuł dostają tylko najwybitniejsi spośród Fikserów 1. stopnia…!!!
+**Sancho:** Słyszałam, że tytuł jest nowy i dostało go ledwie kilku!
+**Vergilius:** Haa… Skoro chciała pani uśpić nawet woń krwi, przestanę traktować panią wedle dawnej pozycji.
+**Vergilius:** Tak.
+**Vergilius:** Jestem przewodnikiem, który prowadzi wszystkich właściwą drogą.
+**Vergilius:** Ta podróż wymaga twojego towarzystwa, więc pójdziesz ze mną. W zamian…
+**Vergilius:** …gdy nadejdzie czas, przybędzie do ciebie obiecany zegar, o którym kiedyś słyszałaś.
+**Sancho:** Obiecany?
+**Vergilius:** Tak. Ciebie też, tak jak mnie, wiąże obietnica.
+**Vergilius:** Dlatego…
+**Sancho:** Ach…
+**Vergilius:** Zapamiętaj te oczy.
+**Vergilius:** Patrz w moje oczy, w których płynie krew o stopień gęstsza od twojej, i powtarzaj to sobie bez końca.
+**Sancho:** Ja… doprawdy nie wiem, co…
+**Vergilius:** Twoją własną obietnicę, która wróci do ciebie, gdy nadejdzie czas.
+**Vergilius:** Byś tę obietnicę, którą teraz zapomniałaś… której nigdy nie zdołasz zapomnieć, znów sobie uświadomiła i mogła jej dotrzymać.
+**Vergilius:** Taki jest warunek przygody, w którą wyruszysz.
+**Vergilius:** Jeśli zgadzasz się go przyjąć, powiedz mi, jak się nazywasz.
+**Sancho:** …
 **Don Quixote** (*???*): Don Quixote.
-**Don Quixote:** Thou mayest know me as... Don Quixote.
-**Sancho:** No. That is not my name.
-**Sansón:** Indeed, Sancho.
-**Sansón:** For all that passion you joined the adventure with, you were nothing but a pretender with a borrowed name.
-**Sansón:** There was but a singular path in your adventure.
-**Sansón:** The path laid by his teachings.
+**Don Quixote:** Zwę się… Don Quixote…
+**Sancho:** Nie, to nie jest moje imię.
+**Sansón:** Zgadza się, Sancho.
+**Sansón:** Przyłączyła się pani do przygody z wielkim zapałem, ale to imię było tylko pożyczone.
+**Sansón:** Droga, którą wskazywała pani przygoda, była zawsze jedna.
+**Sansón:** Ta, której on nauczał.
 
 #### Pewien zamek: przeszłość
 
-**Don Quixote** (*Ojciec*): Sancho. I have conceived an idea most ingenious.
-**Sancho** (*Rodzina*): Please don't.
-**Don Quixote:** I intend to take part in the Bloodfiend War.
-**Sancho:** You don't mean...
-**Don Quixote:** Indeed. I shall stand with the humans.
-**Sancho:** Not everyone is going to like your 'ingenious idea'.
-**Don Quixote:** ... Odd. You sound rather... unsurprised by my suggestion. Did you know that I would suggest as such?
-**Sancho:** I had a feeling that you'd be saying something like that soon.
-**Don Quixote:** Of course, the other Elders will come to lecture me or try to convince me otherwise.
-**Don Quixote:** Sancho. Expect many, many guests. Thus...
-**Sancho:** ... Yes, I will prepare cookies baked with cinnamon. The venerated Elder of B Corp. can't seem to stop coughing upon ingesting one of those.
-**Don Quixote:** ... I had intended to suggest that you inform all of them of my 'absence' and lock up the castle gates. Yet I find your suggestion more enticing.
-**Sancho:** However, what truly concerns me is the resistance from your Children.
-**Don Quixote:** Ah, you needn't worry, then.
-**Don Quixote:** They are my Family. I am certain they will understand.
-**Don Quixote:** That brings me to a question, however. Sancho, how is it that you are still without Kindreds of your own?
-**Sancho:** I enjoy solitude.
-**Sancho:** I wish to live the rest of my life looking forward and only forward. I would rather not have anyone tag along behind me.
-**Don Quixote:** Speak to me again should that change.
-**Sancho:** It will not. But I will.
-**Sancho:** ... This war will be a long and difficult one.
-**Sancho:** Difficult, because we will have to slay our own kind.
-**Don Quixote:** Indeed it shall be.
-**Don Quixote:** Yet... if we may break their faiths only by breaking their skulls...
-**Don Quixote:** ... then it shall be a war worth fighting for.
-**Don Quixote:** Now that we are discussing this particular subject, Sancho...
-**Don Quixote:** Should the war end—well, in my victory, obviously...
-**Sancho:** Sure, sure.
-**Don Quixote:** Anyway, should the war end...
-**Don Quixote:** ... I intend to build a place in which everyone may be happy.
-**Sancho:** ... Happy?
-**Don Quixote:** What is that expression on your face?
-**Sancho:** It has been eons since that word left my lips.
-**Don Quixote:** Do you recall that place, this 'amusement park' she spoke of? The place where people scream and shudder not from fear, but from joy.
-**Don Quixote:** That is the kind of place I intend to build.
-**Sancho:** I still don't quite understand how one screams from joy...
-**Don Quixote:** In that land, Sancho...
-**Don Quixote:** There won't be any wearisome battles to fight. No constant fear of getting devoured...
-**Don Quixote:** There shall be only laughter.
-**Sancho:** Laughter...
+**Don Quixote** (*Ojciec*): Sancho. Wiesz co, wpadłem na przedni pomysł.
+**Sancho** (*Rodzina*): Niech Ojciec tego nie robi.
+**Don Quixote:** Zamierzam przyłączyć się do Wojny Krwiopijców.
+**Sancho:** Czyli…
+**Don Quixote:** Tak, stanę po stronie ludzi.
+**Sancho:** Będzie spory sprzeciw.
+**Don Quixote:** …Dziwnie jesteś spokojna. Jakbyś się tego spodziewała.
+**Sancho:** Przewidywałam, że Ojciec niedługo to powie.
+**Don Quixote:** Rzecz jasna, inni Starsi będą przychodzić, każdy z kazaniem albo z przeróżnymi namowami.
+**Don Quixote:** Będziemy mieli wielu gości, Sancho. Dlatego…
+**Sancho:** Tak, przygotuję zawczasu ciastka z cynamonem. Czcigodny Starszy z B Corp. po jednym tylko kaszle i zaraz się wycofuje.
+**Don Quixote:** …Chciałem powiedzieć, żeby mówić, że mnie nie ma, i zamknąć bramy zamku, ale twój sposób jest lepszy.
+**Sancho:** Mnie raczej niepokoi sprzeciw Dzieci.
+**Don Quixote:** Ach, tym się nie martw.
+**Don Quixote:** Przecież jesteśmy rodziną. Zrozumieją.
+**Don Quixote:** A właśnie… Sancho, czemu ty nie tworzysz krewniaków?
+**Sancho:** Wolę być sama.
+**Sancho:** Chcę w życiu patrzeć tylko przed siebie, więc lepiej, żeby nikogo za mną nie było.
+**Don Quixote:** Gdybyś zmieniła zdanie, powiedz mi.
+**Sancho:** Nie zmienię, ale dobrze.
+**Sancho:** …To będzie długa i bolesna wojna.
+**Sancho:** Bo trzeba będzie rozbijać głowy własnym pobratymcom.
+**Don Quixote:** Masz rację.
+**Don Quixote:** Ale jeśli to przekonania, które da się złamać tylko rozbijając głowy…
+**Don Quixote:** …to i taka wojna będzie miała swój sens.
+**Don Quixote:** I wiesz co, Sancho…
+**Don Quixote:** Rzecz jasna, wojnę i tak wygram ja…
+**Sancho:** Tak, tak…
+**Don Quixote:** Kiedy wojna się skończy…
+**Don Quixote:** …stworzę miejsce, w którym wszyscy będą mogli być szczęśliwi.
+**Sancho:** …Szczęśliwi?
+**Don Quixote:** Czemu masz taką minę?
+**Sancho:** Bo chyba całe wieki nie wypowiedziałam tego słowa na głos.
+**Don Quixote:** Pamiętasz, opowiadała nam o miejscu, które nazywa się parkiem rozrywki. Tam, gdzie ludzie drżą i krzyczą z radości.
+**Don Quixote:** Ja stworzę takie miejsce.
+**Sancho:** Wciąż nie rozumiem, jak można krzyczeć, kiedy jest wesoło…
+**Don Quixote:** W takim miejscu, Sancho…
+**Don Quixote:** …nie będzie ani męczących walk, ani strachu, że w każdej chwili ktoś cię pożre…
+**Don Quixote:** Będzie tylko śmiech.
+**Sancho:** Śmiech…
 
 #### La Manchaland
 
-**Sansón:** Though I was not a part of your Family, I suppose... I had once looked forward to the realization of his ambitions. As an observer, of course.
-**Sansón:** In this binary world, which has availed us with only two choices, to slaughter humans or to hide underground like rats... he alone was the dreamer who conceived of a third option.
-**Sansón:** Yet...
-**Sansón:** That was no laughter I saw there. They were wailing, wailing so intensely that it had long turned into something that only resembled laughter.
-**Sancho:** …….
-**Wygłodzony Krwiopijca** (*La Manchaland*): Let us...
-**Wygłodzony Krwiopijca:** Let us out of here... Or crush our heads...
-**Sansón:** No. You won't be leaving this place. You won't find death, either.
-**Sansón:** Many, many guests will be lining up to pay a visit to La Manchaland soon.
-**Sansón:** You recall your missions, yes? Though it has been two hundred years, I don't suppose you had a moment go by without remembering them.
-**Krwiopijca łaknący krwi** (*La Manchaland*): Humans... humans...? Here, again?
-**Krwiopijca łaknący krwi:** It's a festival! The festival's not over!
-**Sansón:** …….
-**Sansón:** Can people change?
-**Sancho:** I had once thought they could.
+**Sansón:** Nie należałem do tej rodziny, ale patrząc z boku, chyba trochę na to liczyłem.
+**Sansón:** W świecie, gdzie Krwiopijca może tylko zabijać ludzi albo kryć się niepostrzeżenie w podziemiach, on jeden marzył o czymś innym.
+**Sansón:** Jednak…
+**Sansón:** Tam zobaczyłem tylko krzyk rozpaczy, który przypominał śmiech.
+**Sancho:** …
+**Wygłodzony Krwiopijca** (*La Manchaland*): Błagam, stąd…
+**Wygłodzony Krwiopijca:** Wypuśćcie nas stąd… albo zmiażdżcie nam głowy…
+**Sansón:** Nie. Ani stąd nie wyjdziecie, ani nie umrzecie.
+**Sansón:** Wkrótce La Manchaland odwiedzi wielu gości.
+**Sansón:** Wszyscy chyba pamiętacie, jakie zadanie każdy z was dostał. Choć minęło dwieście lat, ani na chwilę o nim nie zapomnieliście.
+**Krwiopijca łaknący krwi** (*La Manchaland*): Ludzie… ludzie znów przyjdą?
+**Krwiopijca łaknący krwi:** Święto! Święto się nie skończyło!
+**Sansón:** …
+**Sansón:** Czy ludzie mogą się zmienić?
+**Sancho:** Wierzyłam, że mogą.
 
 #### Pradawne pole bitwy
 
-**Don Quixote:** A long, painful battle lies ahead of us.
-**Don Quixote:** The Bloodfiends that will hate and despise us will be countless. Their hatred will be inconceivable.
-**Don Quixote:** They will call us traitors to our own kind.
-**Don Quixote:** They will claim that our nature cannot change; that our existence is destined to prey upon humans, something they accept as an immutable truth.
-**Don Quixote:** We will be forced to sever our bonds with whom we had shared our suffering for centuries. Those who feel the very same disease that ails us.
-**Don Quixote:** Our only kindred spirits in this lonely world.
-**Don Quixote:** Thus, now is your final chance.
-**Don Quixote:** If you do not wish to participate, if you refuse, then I will not stop you.
-**Sancho:** I refuse.
-**Balwierz** (*Rodzina*): Has she gone mad...?
-**Don Quixote:** ... W-wait, really?
-**Sancho:** I know you won't let me go anyway.
-**Sancho:** Just as a child cannot stop being an offspring of their parent, even if they wish they were.
-**Proboszcz** (*Rodzina*): …….
-**Proboszcz:** On that day... when the Machine Purge took place... I was already a dead man.
-**Proboszcz:** The will of the Father is the will of my own.
-**Balwierz:** I haven't had the chance to sharpen my scissors as of late. I'll enjoy this.
-**Don Quixote:** Very well. What of you, dear Dulcinea?
-**Dulcynea** (*Rodzina*): …….
-**Dulcynea:** Do as you will.
-**Don Quixote:** I am very glad to have my Children stand by my side.
-**Don Quixote:** Worry not, for I am the strongest there is. As you must all be well aware.
-**Don Quixote:** Instead, worry about what is to come once the war ends in our victory...
-**Don Quixote:** Worry about our lives thereafter, about how we will live on.
-**Sancho:** Well, how will you live on?
-**Don Quixote:** I do not know as of yet. However... I suppose...
-**Don Quixote:** ... We should be able to lead a more joyous life than we do now.
-**Don Quixote:** To live without our fates bound to murder of a fellow living being... wouldn't you agree that such a life would be a better one?
+**Don Quixote:** Czeka nas długa i ciężka walka.
+**Don Quixote:** Będą Krwiopijcy, którzy nas znienawidzą. Bardzo wielu.
+**Don Quixote:** Będą się prześcigać w nazywaniu nas zdrajcami własnego rodu.
+**Don Quixote:** Będą wykrzykiwać, że jesteśmy istotami, które nie mogą żyć, nie krzywdząc ludzi, i że tak ma być.
+**Don Quixote:** Będziemy musieli zerwać więzi z pobratymcami, którzy cierpią na tę samą chorobę i z którymi spędziliśmy setki lat.
+**Don Quixote:** Własnymi rękami z jedynymi, którzy nas rozumieli.
+**Don Quixote:** Dlatego to naprawdę ostatnia szansa.
+**Don Quixote:** Kto chce zrezygnować, może zrezygnować teraz.
+**Sancho:** W takim razie rezygnuję.
+**Balwierz** (*Rodzina*): Zwariowała…?
+**Don Quixote:** …N-naprawdę?
+**Sancho:** Przecież i tak Ojciec by mnie nie puścił.
+**Sancho:** Tak jak z rodziny nie można odejść tylko dlatego, że się chce.
+**Proboszcz** (*Rodzina*): …
+**Proboszcz:** W dniu Czystki Maszyn byłem już martwy.
+**Proboszcz:** Wola Ojca jest moją wolą.
+**Balwierz:** Akurat ostatnio nie miałam okazji naostrzyć nożyc, więc dobrze się składa.
+**Don Quixote:** Dobrze. A nasza Dulcynea?
+**Dulcynea** (*Rodzina*): …
+**Dulcynea:** Niech będzie.
+**Don Quixote:** Cieszę się, że jesteście ze mną. To co, ruszamy?
+**Don Quixote:** Nie martwcie się tak. I tak jestem najsilniejszy.
+**Don Quixote:** Głowić się więc musimy nad tym, jak po zwycięstwie w wojnie…
+**Don Quixote:** …będziemy żyć. Ot co.
+**Sancho:** A jak Ojciec zamierza żyć?
+**Don Quixote:** Nie wiem dokładnie, ale chyba…
+**Don Quixote:** …radośniej niż teraz.
+**Don Quixote:** Życie, w którym nie trzeba nikogo zabijać… Nie sądzisz, że byłoby właśnie takie?
 
 #### La Manchaland
 
-**Don Quixote:** You have finally returned to me, my Sancho.
-**Don Quixote:** What joyous day this is... to have all my Children by my side, once again.
-**Don Quixote:** Have you said your greetings? You do not know how much we all longed to see you again, Sancho...
-**Sancho:** …….
-**Sancho:** What have they done to you?
-**Don Quixote:** Ah... this...?
-**Don Quixote:** When I could no longer count the number of stakes that have broken my flesh... when the counting itself lost its meaning...
-**Don Quixote:** I saw a light in the sky. And this... melded into my body.
-A light in the sky... could he be talking about a Golden Bough? Then there must've been a Lobotomy Corp. branch here, and the Golden Bough within resonated with his—
+**Don Quixote:** Nareszcie wróciłaś… moja Sancho.
+**Don Quixote:** Dziś doprawdy radosny dzień… Wszystkie moje ukochane Dzieci zebrały się w jednym miejscu.
+**Don Quixote:** Przywitałaś się już? Nawet nie wiesz, jak bardzo wszyscy za tobą tęsknili, Sancho…
+**Sancho:** …
+**Sancho:** Czemu Ojciec jest w takim stanie?
+**Don Quixote:** Ach… mówisz o tym?
+**Don Quixote:** Kiedy w moje ciało zaczęto wbijać niezliczone pale, a liczenie ich straciło sens, pewnego dnia…
+**Don Quixote:** …na niebie ukazało się światło, a to wniknęło we mnie, jakby się we mnie rozpuściło.
+Światło… czyżby chodziło o Złotą Gałąź? Jeśli tak, to w pobliżu rzeczywiście była filia Lobotomy, a on zareagował z tą Złotą Gałęzią…
 
 #### ???
 
-**Dante:** ... Ah!
-Don Quixote slowly walked toward the man who spoke in a sedate voice.
-**Dante:** That's... the Fathoms of Ego. W-we should go after her, now.
-We woke up from our dumbfounded silence at the sudden turn of events and hurriedly followed her inside.
+**Dante:** …Ach!
+Ku mężczyźnie, który mówił cichym głosem, Don… Quixote powoli ruszyła.
+**Dante:** Głębia Jaźni… M-my też musimy za nią iść.
+Zbici na chwilę z tropu tym wstrząsającym widokiem, szybko ruszyliśmy za nią.
 
 *— Po walce —*
 
 #### Głębia Jaźni
 
-**Jia Xichun:** Is... is that really the same girl who embarrassed herself in a duel against the Cinq Fixer? How is she killing so many Bloodfiends with such little effort...?
-Every time a Bloodbag or a Bloodfiend approached anywhere near her, Don Quixote struck them down with a blinding blitz.
-**Rodion:** Was she hiding her strength...? No, that doesn't seem right. But...
-**Rodion:** ... She's a Bloodfiend...?
-**Outis:** How absurd. That creature, who deceived us with the false name Don Quixote, was a Bloodfiend all along?
-**Outis:** Hiding and lurking, pretending to be human...
-**Gregor:** That's enough. Don't you think that's too much?
-**Outis:** I could be much worse if I wanted to be. But I have enough sense to hold myself back in front of the Executive Manager.
-Outis did not hide her disgust. She looked toward Faust with that very same expression.
-**Outis:** The top brass of the company must've already been aware of this, obviously. Of this Bloodfiend, hiding in our ranks like a snake, biding her time for a chance to sink her teeth into us...
-**Rodion:** But... those stories we saw earlier...
-**Rodion:** She wasn't hiding it. She really believed that she was human, that her name was Don Quixote.
-**Outis:** "According to those stories we saw earlier", everything she has told us up to this point was a lie. Everything we've known about her was a lie.
-**Outis:** How many humans do you think this Bloodfiend has killed in the past?
-**Outis:** I understand the duplicitous nature of this company, yes. However, to subject me and the Executive Manager to such a high-risk situation, and to just let it happen is—
-**Faust:** We have never 'just let it happen'.
-**Outis:** Fine. What now, then?
-**Outis:** It seems that we're not here to eradicate La Manchaland; because from where I'm standing, it looks like we're only helping it come together!
-**Sinclair:** Don Quixote...
-**Sancho:** …….
-**Sancho:** That is not my name.
-**Sancho:** That is the name of my Father.
-Don Quixote's red eyes shimmer threateningly at Sinclair.
-... The very same eyes I never wished to see again.
-**Don Quixote:** …….
-**Don Quixote:** Sancho. You...
-**Don Quixote:** …….
-**Don Quixote:** I see...
-**Don Quixote:** ... Not even you could change. Not even a little.
-**Sancho:** No. I haven't.
-**Sancho:** Nothing... nothing changed.
-**Sancho:** Look at me.
-**Sancho:** Your Rocinante has suppressed me for but a passing moment. I am still the same bloodsucking Bloodfiend who cannot survive without bleeding others.
-**Sancho:** Just as how your La Manchaland regressed to nothing but a hunting ground for us to prey on humans.
-**Don Quixote:** ... Yes, it has.
-**Don Quixote:** I was wrong...
-**Don Quixote:** People... can't change.
-**Don Quixote:** We have no choice... but to live shackled onto the path dictated by this *disease*.
-**Don Quixote:** My Family, whom I love so much... have tried to convince me, to turn me to their side...
-**Don Quixote:** ... yet I was too slow. I was the only one who didn't understand, until it was too late.
-**Sancho:** Nicolina, Curiambro, Dulcinea... is this their doing? Have they tortured you so?
-**Don Quixote:** Yes. A throne most fitting for such a pathetic lord, wouldn't you say...?
-**Don Quixote:** Sancho... I thought my heart would well with joy and happiness upon laying my eyes upon you again...
-**Don Quixote:** Yet there is only... sorrow...
-**Sancho:** …….
-**Don Quixote:** I thought you... at least you would have explored the world outside in my stead, experiencing adventures even more wonderful than the ones I've heard...
-**Don Quixote:** But this poor soul I see before me...
-**Don Quixote:** Is no different from me... nor my Family...
+**Jia Xichun:** To… naprawdę ta sama, która tam na zewnątrz przegrała z Fikserem z Cinq i żałośnie padła na ziemię? Tylu Krwiopijców naraz…
+Don Quixote… szła przed siebie, a ilekroć Bukłak Krwi albo Krwiopijca choćby udawał, że zastąpi jej drogę, powalała go w mgnieniu oka.
+**Rodion:** Chyba nie ukrywała… swojej siły. Nie, ważniejsze jest co innego…
+**Rodion:** Krwiopijca…?
+**Outis:** Niebywałe. Ta, którą nazywaliśmy Don Quixote, okazała się Krwiopijcą.
+**Outis:** Ukrywała się wśród nas, udając człowieka…
+**Gregor:** Ej, chwila, nie przesadzasz trochę?
+**Outis:** Mogłabym powiedzieć znacznie więcej, ale powstrzymuję się przez wzgląd na Kierownika.
+Outis nie kryła odrazy. A po chwili to samo uczucie zabarwiło spojrzenie, które skierowała na Faust.
+**Outis:** Góra rzecz jasna musiała o tym wiedzieć… O tym, kim naprawdę jest Krwiopijca, który czaił się wśród nas i tylko czekał, by dobrać się do naszej krwi…
+**Rodion:** Ale z tych opowieści, które przed chwilą widzieliśmy…
+**Rodion:** …wynika, że niczego nie ukrywała celowo. Ona naprawdę wierzyła, że jest… Don Quixote.
+**Outis:** A zarazem wynika z nich, że wszystko, co dotąd opowiadała, było kłamstwem.
+**Outis:** Jak sądzisz, ilu ludzi skrzywdziła, gdy żyła jako Krwiopijca?
+**Outis:** Wiem, że ta firma para się wyłącznie podejrzanymi sprawami, ale bezczynnie patrzeć, jak naraża mnie i Kierownika na takie niebezpieczeństwo…
+**Faust:** Nikt nie patrzył bezczynnie.
+**Outis:** Dobrze. Co zatem teraz?
+**Outis:** Zamiast rozprawić się z La Manchalandem, wychodzi na to, że pomagamy mu się odrodzić.
+**Sinclair:** Pani Don Quixote…
+**Sancho:** …
+**Sancho:** To nie jest moje imię.
+**Sancho:** To imię mojego Ojca.
+Oczy Don Quixote, utkwione w Sinclairze, migocą czerwienią, groźnie.
+…Jak oczy tamtego, którego miałem nadzieję już nigdy w pociągu nie spotkać.
+**Don Quixote:** …
+**Don Quixote:** Sancho, ty…
+**Don Quixote:** …
+**Don Quixote:** Rozumiem…
+**Don Quixote:** …ty także ani trochę się nie zmieniłaś.
+**Sancho:** Tak, nie zmieniłam się.
+**Sancho:** Nic… się nie zmieniło.
+**Sancho:** Niech Ojciec dobrze się przyjrzy.
+**Sancho:** Rosynant Ojca tylko na krótką chwilę mnie powstrzymał. Wciąż jestem Krwiopijcą, który musi żyć z krwi.
+**Sancho:** Tak samo jak ten La Manchaland Ojca w końcu zamienił się w miejsce, gdzie wszyscy myślą tylko o tym, by bez opamiętania pożerać ludzi.
+**Don Quixote:** …Tak.
+**Don Quixote:** Myliłem się…
+**Don Quixote:** Ludzie… się nie zmieniają.
+**Don Quixote:** Nie pozostaje nam nic… prócz życia tak, jak każe ta choroba.
+**Don Quixote:** Moja ukochana rodzina… wiedziała o tym, dlatego wciąż mnie przekonywała i nakłaniała…
+**Don Quixote:** …tylko ja zrozumiałem to o wiele za późno…
+**Sancho:** Nicolina, Curiambro, Dulcynea… To oni… doprowadzili Ojca do takiego stanu?
+**Don Quixote:** Tak, dziecko. To tron w sam raz dla mnie…
+**Don Quixote:** Sancho, myślałem, że kiedy znów cię zobaczę, ucieszę się bez miary…
+**Don Quixote:** A teraz widzę, że nie…
+**Sancho:** …
+**Don Quixote:** Myślałem, że chociaż ty… zamiast mnie będziesz wędrować po świecie i wrócisz z przygodami wspanialszymi niż te, o których słyszałem.
+**Don Quixote:** Ale to, co widzę teraz przed sobą…
+**Don Quixote:** …niczym się nie różni… ode mnie… od mojej rodziny…
 
 #### Głębia Jaźni - Labirynt
 
-**Don Quixote:** ... Just a blood-starved, red-eyed victim of this sickness...
-**Dante:** The space we're in... it's changing...
-**Sinclair:** His emotions must be affecting the Golden Bough...
-**Ishmael:** Inside the body of that Pallid Whale we encountered at the Great Lake...
-**Ishmael:** ... was a Golden Bough, wasn't it?
-**Gregor:** Yeah... burrowed deep into its heart.
-**Meursault:** A form of existence similar to parasitism.
-**Heathcliff:** So... what now?
-**Dante:** …….
-**Outis:** Executive Manager. While that man with a Golden Bough in his torso may have once been a powerful being in the past, he seems to have been severely weakened due to an unknown reason. Just say the word, and I will—
-**Ryōshū:** Foolishness. He's not the problem here. It's her—she smells different.
-Ryōshū pointed her finger toward Don Quixote.
-**Ryōshū:** Give me a heads up if you're going to ask us to fight her, Clock. I'd like a chance to burn a last cig before I go.
-**Dante:** I'm... going to try talking to her first.
-**Ishmael:** I'll go with you, Dante. Guys, this way.
-I slowly approach Don Quixote who regards me with her dark eyes, her usual twinkle seeming like a distant memory.
-**Sancho:** Back off.
-**Sancho:** You have brought me, a Second Kindred, here with an explicit purpose.
-**Sancho:** So that I may punish the Bloodfiends who have committed such sin against my Father. So that I may end his suffocating, meaningless existence.
-**Sinclair:** But we... we had no idea. It wasn't our intention to—
-**Faust:** Yes, that was precisely our intention.
-... Faust takes a step forward.
-**Faust:** Only I and Dante, who remained conscious during the events of the WARP train, were aware of this.
-**Sinclair:** What... did you say?
-**Faust:** ... This omission... could not be helped. Faust is forbidden from being the first to share a Sinner's past.
-**Ryōshū:** S.P.R.
-**Ishmael:** But it wasn't just for Don Quixote. She hid Gregor's past. Sinclair's past. She didn't talk about either of them until they were ready to talk about it themselves... or were made to.
-**Outis:** ... I believe it is false equivalency to compare this to those cases when it is evident that this was a case of subterfuge. She was an enemy in our midst, which makes your comparison moot.
-**Heathcliff:** Bloody hell... can't you see? Your reaction is exactly why they didn't tell us!
-**Jia Xichun:** ... Messy.
-**Hong Lu:** Ahh... it's because we all care so much about each other.
-**Yi Sang:** Please, stop this. I fear that it may become rather untoward should we continue to spiral.
-**Rodion:** Yeah. Hong Lu's little sister's here watching us, guys.
-Don Quixote watched our bickering wordlessly...
-... until the squabble among the Sinners began to subside.
-The entire time they bickered, I wracked my brain trying to come up with something. But...
-**Dante:** ... and come back to our side. To be one of us again.
-... all I managed to express was this pathetic, naive hope I'd been stewing in the back of my mind.
-**Sancho:** To be one of you...?
-**Sancho:** But you do not know of our eons of suffering. You do not know of our battles, our struggles, our agony, our victories. I don't suppose you ever will.
-**Sancho:** I will slowly look into each and every one of those torturous moments and rekindle my buried memories.
-**Sancho:** And with every memory, it'll all rise to the surface once again. The wrath, the hatred, the loathing.
-**Sancho:** Thus...
-**Sancho:** ... I can no longer be one of you again.
+**Don Quixote:** …to tylko chora istota o czerwonych oczach, łaknąca krwi…
+**Dante:** Przestrzeń się zmienia…
+**Sinclair:** Czyżby Złota Gałąź poddawała się jego uczuciom…
+**Ishmael:** Swoją drogą, w ciele Bladego Wieloryba, z którym zmierzyliśmy się na Wielkim Jeziorze…
+**Ishmael:** …też tkwiła Złota Gałąź, prawda?
+**Gregor:** No… wwierciła się bardzo głęboko, aż w samo serce.
+**Meursault:** Przypomina to pasożytnictwo jako sposób przetrwania.
+**Heathcliff:** No to… co robimy?
+**Dante:** …
+**Outis:** Kierowniku. Ten, w którym tkwi Złota Gałąź, mógł niegdyś być potężny, lecz z niewiadomych przyczyn wydaje się podupadły. Jeśli Kierownik podejmie decyzję teraz…
+**Ryōshū:** Bzdura. To nie on jest problemem. Tamta inaczej pachnie.
+Palec Ryōshū wskazywał na Don… Quixote.
+**Ryōshū:** Zegarze. Jeśli mamy walczyć, powiedz zawczasu. Chcę jeszcze zapalić jednego, zanim pójdę.
+**Dante:** Najpierw muszę z nią porozmawiać…
+**Ishmael:** Pójdę z tobą, Dante. Wy też na razie chodźcie tutaj.
+Podchodzę… do Don Quixote, w której oczach nie został już ani jeden błysk.
+**Sancho:** Cofnij się.
+**Sancho:** Przyprowadziliście mnie tu, Drugą krewniaczkę, z rozmysłem.
+**Sancho:** Żebym własnymi rękami ukarała Krwiopijców, którzy doprowadzili mojego Ojca do takiego stanu, i żebym własnoręcznie przerwała jego marne, ciągnące się bez sensu życie.
+**Sinclair:** Ale my naprawdę… nic nie wiedzieliśmy. To nie było celowe…
+**Faust:** Nie. Było celowe.
+…Faust robi krok naprzód.
+**Faust:** Wiedziałam o tym tylko ja i Dante, który w pociągu Warp nie stracił przytomności.
+**Sinclair:** Co… takiego?
+**Faust:** …Faust nie wolno jako pierwszej ujawniać przeszłości Grzesznika… Nie miałam wyboru.
+**Ryōshū:** Z.N.W.
+**Ishmael:** Przecież przeszłość Gregora i Sinclaira też ukrywała… Wszystko trzymała w tajemnicy. Dopóki sami nie powiedzieli.
+**Outis:** …Teraz wyszło na jaw, że wróg przeniknął w nasze szeregi. Porównywanie tego z przypadkami innych uważam za nie na miejscu.
+**Heathcliff:** Szlag… pewnie dlatego nic nie mówiła, że bała się właśnie takiej awantury!
+**Jia Xichun:** …Niezły bajzel.
+**Hong Lu:** Ach~ To dlatego, że wszyscy tak bardzo się lubimy.
+**Yi Sang:** Dość już, proszę. Jeśli to potrwa dłużej, obróci się w żałosne widowisko.
+**Rodion:** No właśnie. Siostra Hong Lu też na nas patrzy, co?
+Aż do chwili, gdy wrzawa wśród Grzeszników stopniowo ucichła,
+Don Quixote bez słowa patrzyła w naszą stronę.
+Długo się zastanawiałem, co powiedzieć, a mimo to, gdy wreszcie otworzyłem usta…
+**Dante:** Liczyłem, że zrozumiesz…
+**Dante:** …a potem wrócisz i znowu będziesz z nami.
+…wyrwała mi się tylko żałosna nadzieja, którą samowolnie w sobie pielęgnowałem.
+**Sancho:** Być z wami, powiadasz…
+**Sancho:** Nie znacie naszych dziejów. Nigdy nie poznacie naszej walki, naszych zmagań, bólu i zwycięstw.
+**Sancho:** Będę powoli wracać do wszystkiego po kolei i odzyskam każde wspomnienie…
+**Sancho:** …a im więcej odzyskam, tym mocniej obudzą się we mnie zapomniany gniew i wstręt.
+**Sancho:** Dlatego…
+**Sancho:** Nie mogę już być jedną z was.
 
 *— Po walce —*
 
-**Don Quixote:** How glad I am to have you back, Sancho... With you by our side, this place shall be even happier.
-**Don Quixote:** My Family... has finally found true happiness.
-**Don Quixote:** Because they have suffered far too long... they deserve this happiness, more so than anyone.
-**Don Quixote:** With your return... to La Manchaland... we shall fill this place with even more laughter.
-**Sancho:** …….
-**Outis:** Laughter? What a joke.
-**Outis:** We are here to exterminate your kind.
-**Don Quixote:** ... We have been through so much together, have we not? Sancho.
-**Don Quixote:** Let us show them what we have lived through... to these ignorant outsiders...
+**Don Quixote:** Sancho… Skoro wróciłaś, będzie tu jeszcze radośniej.
+**Don Quixote:** Moja rodzina… wreszcie mogła odnaleźć prawdziwe szczęście.
+**Don Quixote:** Tak długo zaznawali samego cierpienia… że bardziej niż ktokolwiek zasługują na szczęście.
+**Don Quixote:** Jeśli wrócisz do La Manchalandu… może wypełni się on śmiechem jeszcze bardziej niż teraz.
+**Sancho:** …
+**Outis:** Śmiech, powiadasz. Niedorzeczność.
+**Outis:** Przyszliśmy tu, by was wytępić. Co do jednego.
+**Don Quixote:** …Przeżyliśmy razem tak wiele historii, Sancho.
+**Don Quixote:** Pokażmy je… także tym, którzy nic nie wiedzą…
 
 #### Pradawne pole bitwy
 
-**Sancho:** You were... foolhardy.
-**Don Quixote:** Our foes were... Bloodfiends who had grown to the size of giants. Those who had drunk so much human blood that it was boiling, overflowing out of their bodies.
-**Don Quixote:** They were formidable foes. Our battles were... challenging.
-**Sancho:** Even there, you dreamed.
-**Don Quixote:** A hollow dream... nothing more.
-**Don Quixote** (*Ojciec*): Hark, my dearest compatriots! Art thou ready for this battle?! We shall soon strike the battlefield with our full might; speak, if aught ails thee!
-**Sancho** (*Rodzina*): …….
-**Sancho:** "Aught" ails me.
-**Don Quixote:** Ahem! O Sancho, thou art recognized! Speak thy mind!
-**Sancho:** Why are you talking like that?
-**Don Quixote:** 'Tis only right that a Fixer-to-be must speak in a manner befitting of his stature.
-**Don Quixote:** Ah, and mine heart beats with such volition whenever I speak in such a manner. O Sancho, prithee, why dost thou not speak as I—
-**Krnąbrny Krwiopijca** (*Kuzyn*): KEEAAAGGHHH!
-**Sancho:** Because it's ridiculously juvenile.
-**Don Quixote:** Yet, I cannot help but cherish that day when we ran across the green fields together, tasting the freedom...
-**Sancho:** You were ambushed by Bloodfiends who broke your lance.
-**Don Quixote:** Yes. A lance... you had crafted me of your own blood.
-**Don Quixote:** It was... a mistake. I underestimated my foes; a rather unfortunate yet unshakable habit of mine.
-**Sancho:** I remember telling you to be mindful of them.
-**Don Quixote:** A powerful gust knocked me into the air before smiting me down into the grass...
-**Don Quixote:** ... And you hurried to my side, didn't you? I remember your face, your breathing hastened from worry.
-**Sancho:** I wasn't that desperate.
-**Don Quixote:** As I lay upon my back, gasping at the sky from the shock...
-**Don Quixote:** ... you appeared into that view.
-**Don Quixote:** Perhaps... it was that moment that led us to victory in that war.
-**Sancho:** You were already certain of your own victory even before the war began.
-**Don Quixote:** I must wonder if that was the moment I had begun to think that we could really change.
-**Don Quixote:** Watching you, who hated running all your life, breathlessly sprinting to my side...
-**Don Quixote:** ... I thought perhaps we were all changing, little by little.
-**Sancho:** …….
+**Sancho:** Ojciec był… lekkomyślny.
+**Don Quixote:** Naszymi wrogami byli Krwiopijcy, którzy dzień w dzień pili ludzką krew, aż urośli niczym olbrzymy, a krew w nich kipiała i przelewała się.
+**Don Quixote:** Musieliśmy… stoczyć z nimi zaciekły bój.
+**Sancho:** A Ojciec nawet tam marzył.
+**Don Quixote:** Czcze… marzenie, nic więcej.
+**Don Quixote** (*Ojciec*): Baczność, druhowie moi! Gotowiście do rozstrzygającego boju?! Rychło wyruszamy, przeto jeśli kogo co trapi, niechaj mówi teraz!
+**Sancho** (*Rodzina*): …
+**Sancho:** Mnie trapi.
+**Don Quixote:** Hm! Mów tedy, Sancho!
+**Sancho:** Czemu Ojciec tak dziwnie mówi?
+**Don Quixote:** Wszak temu, kto ma zostać Fikserem, przystoi mowa godna tego stanu.
+**Don Quixote:** A i serce jakoś żywiej mi bije, gdy tak prawię. Sancho, może i ty spróbowałabyś mówić w ten sposób…
+**Krnąbrny Krwiopijca** (*Kuzyn*): Kiaaa!
+**Sancho:** To dziecinne.
+**Don Quixote:** Ale jakże rześko było tamtego dnia pędzić z tobą do woli przez łąki…
+**Sancho:** Krwiopijcy napadli znienacka i złamali Ojcu kopię.
+**Don Quixote:** Kopię… którą ty dla mnie zrobiłaś.
+**Don Quixote:** Zlekceważyłem wroga i straciłem czujność… To jeden z moich starych, złych nawyków.
+**Sancho:** A przecież nieraz prosiłam, żeby Ojciec uważał.
+**Don Quixote:** Kiedy porywisty wiatr wyrzucił mnie w powietrze i cisnął w pole…
+**Don Quixote:** …zaraz do mnie przybiegłaś, prawda? Aż ci tchu… brakowało.
+**Sancho:** Bez przesady.
+**Don Quixote:** Leżałem, patrząc w niebo…
+**Don Quixote:** …i nagle w tym widoku pojawiłaś się ty.
+**Don Quixote:** Teraz myślę… że może właśnie dzięki tej chwili wygraliśmy tamtą wojnę.
+**Sancho:** Przecież już wcześniej Ojciec był pewny zwycięstwa.
+**Don Quixote:** Chyba wtedy przyszło mi do głowy, że możemy się zmienić…
+**Don Quixote:** Skoro ty, która całe życie nie znosiłaś biegać, przybiegłaś do mnie zdyszana…
+**Don Quixote:** …to może i my powoli się zmieniamy? Tak pomyślałem.
+**Sancho:** …
 
 #### Głębia Jaźni - Labirynt
 
-**Don Quixote:** Yet I... we... failed, Sancho.
-**Don Quixote:** And everything around us... is a record, a testament to our failures.
-**Don Quixote:** Look around as you will, Sancho. At our desolation...
+**Don Quixote:** Ale ja, my… ponieśliśmy klęskę, Sancho.
+**Don Quixote:** Tak, wszystko to jest jej zapisem.
+**Don Quixote:** Rozejrzyj się do woli, Sancho… Oto nasza żałosna klęska.
 
 *— Po walce —*
 
-Sancho...
-... walked into the maze that manifested before us, as if to obey Don Quixote's words to observe the desolation.
-**Jia Xichun:** …….
-**Jia Xichun:** So that Bloodfiend... is the same person as that friend of yours who saved my life earlier?
-**Hong Lu:** Yep. Same person.
-**Outis:** Are you insane? Does any of this not register to you? The things she's been saying? This "Don Quixote" is no—
-**Hong Lu:** Mm... but she's still the same person, from where I'm standing.
-Hong Lu replies confidently.
-Or... perhaps that was just how he usually talks. Even when we grew suspicious, even when we found ourselves at a crossroads, his voice would always carry that calm confidence. So much so that it almost seemed silly.
-But... thinking back, he's been more right than wrong.
-... And I hope that is the case again today.
-I try to put my faith in that hope.
-**Outis:** Damn it... damn it all...! Cowards and milksops, all of you...! If that creature suddenly turns violent against us like an unpredictable animal she is, we'll—
+Sancho…
+…jakby chciała usłuchać Don Quixote, który kazał jej się rozejrzeć, powoli ruszyła w głąb labiryntu, który wyrósł przed nami.
+**Jia Xichun:** …
+**Jia Xichun:** Ten Krwiopijca to ta sama osoba co twoja przyjaciółka, która przed chwilą mnie uratowała, tak?
+**Hong Lu:** Tak, ta sama.
+**Outis:** Oszalałeś? Nie słyszałeś, co ta istota mówiła? Ta cała Don Quixote…
+**Hong Lu:** Hm… ale moim zdaniem to wciąż ta sama osoba.
+Hong Lu odpowiada z przekonaniem.
+A może to wcale nie przekonanie, tylko zwykły sposób mówienia Hong Lu. Tam, gdzie każdy by się wahał albo miał wątpliwości, Hong Lu odpowiadał jak gdyby nigdy nic, tak spokojnie, że aż wydawało się to niepoważne.
+A jednak… chyba nieczęsto zdarzało się, żeby te odpowiedzi chybiały.
+Oby i dziś… tak było.
+Staram się w to wierzyć.
+**Outis:** Psia… krew… Czemu otaczają mnie same mięczaki… Jeśli to coś w każdej chwili się odmieni…
 **Dante:** Outis.
-**Outis:** ... Yes.
-Outis straightened up and looked in my direction in her usual militaristic stiffness. But I could see the thinly veiled anxiety and mistrust seeping through her stoic expression.
-It was inevitable. Whatever the reason, I did hide things from the Sinners.
-And Outis is very sensitive to people withholding information, so it's no surprise she's so disgruntled about this.
-However, because it is Outis I am speaking to...
-**Dante:** We're going to follow Don Quixote... I mean, Sancho.
-**Outis:** But that is—
-**Dante:** Sorry, let me finish.
-**Outis:** ... Yes. My apologies.
-**Outis:** …….
-**Dante:** ... I would like for you to trust and follow me through this path, which I believe is our way to victory.
-Outis' grievance probably runs deeper than what's already left her mouth.
-It wasn't just the omission of intelligence that bothered her... What she was really worried about was that omission compromising me, herself, and the operation itself. That's just the kind of Sinner she is.
-Then, the solution must be to address that very thing. To tell her that everything is going according to plan.
-**Dante:** Remember how every mission we have done so far led to me resonating with the Golden Bough? And how that was the key to solving them?
-**Dante:** It won't be different this time, proba— No, it won't be different, I'm sure of it.
-**Outis:** ... If that is your wish...
-**Outis:** ... then it is my command.
-**Dante:** Sorry about forcing you to come along...
-**Outis:** ... Regardless of the outcome of this operation, and regardless of the soundness of your reasoning... I, Outis, did not fold before the authority given to you by your rank.
-**Outis:** My decision to follow you is based on your effort to understand and explain the potential risks I have pointed out to you. That is why... I comply now to your wisdom.
-**Outis:** Or, perhaps the memories of your past are subconsciously affecting your current behavior.
-**Outis:** Don Quixote... Executive Manager... Amnesia has certainly made things difficult for many of us, hasn't it?
-**Hong Lu:** There are so many ways to erase people's memories in the City, after all.
-**Jia Xichun:** ... Yeah. There are plenty of ways to remove people's memories, and that's just counting what's public.
-**Jia Xichun:** The most common method is moving someone's memory into a different object, or a person. Some parts of the City even sell them as local products.
-**Jia Xichun:** Another is to completely destroy the memories. It's cheap, but because it comes with the risk of affecting other memories, only desperate Backstreets dwellers use this method.
-**Jia Xichun:** And... now we know the final method, which has so far been unknown, and remains inaccessible even now.
-**Jia Xichun:** The River of Oblivion... also known as Lethe.
-**Jia Xichun:** Drinking the waters of this River allows one to bury their memories beyond the veil of their consciousness, to the point where they become uncertain, hazy, and dim like the memories from a dream.
-**Hong Lu:** So that's what you've been looking for... Xichun.
-**Jia Xichun:** Not exactly. It's a different stream, somewhere near the River of Oblivion.
-**Jia Xichun:** I suspect that the River I'm searching for has something to do with the immortality of the mind that our elders have been seeking so desperately.
-**Hong Lu:** Ah. To be free from aging and death, right?
-**Jia Xichun:** Yeah, that old, tiresome thing.
-Maybe... that's how my memories were removed.
-I don't even have a dreamy recollection of my memories; it's like they were uprooted straight from my head.
-So it's either been transferred to a different person or an object...
-... or it's been totally destroyed, forever unsalvageable.
-Still, I have no clue as to who, how, or why anyone would do such a thing.
-**Jia Xichun:** …….
-Jia Xichun briefly glanced at me as my clock ticked on before turning her attention back to Hong Lu.
-**Jia Xichun:** That's why these scant traces of this 'Bari' are so important to me.
-**Jia Xichun:** I can't tell you in any greater detail, but I see them. I can see her ancient traces here.
-**Jia Xichun:** Come on, this is important to you too. If we want to survive as heirs, we have to find that thing that our elders seek, that immortali—
-Jia Xichun stops herself midway through her sentence.
-**Hong Lu:** I see. So this is where we have to go our separate ways.
-**Jia Xichun:** Yeah.
-**Rodion:** Leaving us already?
-**Hong Lu:** The path diverges, and we must each take the other trail. It's time to say goodbye.
-**Jia Xichun:** ... If your friend had really lost her memories from drinking the waters of the River of Oblivion...
-**Jia Xichun:** ... then she has to be extremely disoriented. Coming to terms with the realization that those hazy, nightmarish visions were in fact her own memories, that they weren't just dreams, has to be...
-**Hong Lu:** ... Yes. It will be sad. And complex.
-**Hong Lu:** After all, who is the dreamer? Is it myself as I had existed in that dream, or myself who has awakened from it?
-**Hong Lu:** Well. Whichever it may be, whether it is a butterfly or not, I guess it will flutter away once again.
-**Hong Lu:** Thank you for letting me know, Xichun.
-**Jia Xichun:** ... Yeah. I guess you haven't been spending your time chasing the clouds out here, brother.
-**Jia Xichun:** I'll see you around. I have a feeling we'll be seeing each other again very soon.
-**Dante:** ......
-**Hong Lu:** If you say so, Xichun, then it will be so.
-**Jia Xichun:** Don't bother saying goodbye. It'll be a waste of time.
+**Outis:** …Słucham, Kierowniku.
+Outis natychmiast przybrała pełną szacunku postawę i spojrzała na mnie, ale w jej twarzy krył się chyba nieuchwytny niepokój i nieufność.
+Nie dziwię się. Bez względu na powody faktem jest, że ukrywałem coś przed Grzesznikami.
+A Outis, tak na to wyczulona, musi być tym bardziej niezadowolona.
+Ale właśnie dlatego, że to Outis…
+**Dante:** Teraz pójdziemy za Don Quixote… nie, za nią, za Sancho.
+**Outis:** To…
+**Dante:** Przepraszam, wysłuchaj mnie do końca.
+**Outis:** …Tak jest. Proszę o wybaczenie.
+**Dante:** Nie wiem dokładnie, co myślisz, ale widzę, że nie podoba ci się to, co się dzieje.
+**Outis:** …
+**Dante:** Niedługo będę mógł spokojnie wytłumaczyć ci wszystkie powody. Dlatego…
+**Dante:** …chciałbym, żebyś poszła ze mną drogą, która moim zdaniem prowadzi do powodzenia operacji.
+Niezadowolenie Outis ma zapewne głębsze źródło.
+Nie chodzi o samo zatajenie informacji… To Grzesznica, dla której o wiele straszniejsze jest to, że przez nie coś może zagrozić mnie, jej samej, a nawet całej operacji.
+W takim razie najlepiej będzie zapewnić ją, że pod tym względem wszystko jest w porządku.
+**Dante:** W końcu we wszystkich dotychczasowych operacjach kluczem do rozwiązania było znalezienie drogi, na której zrezonuję ze Złotą Gałęzią.
+**Dante:** Tym razem pewnie nie będzie inaczej… Nie. Nie będzie inaczej.
+**Outis:** …Skoro Kierownik tak rozkazuje.
+**Outis:** Usłucham.
+**Dante:** Przepraszam, że cię do tego zmuszam…
+**Outis:** …Bez względu na wynik operacji i na to, czy racje są wystarczające… ja, Outis, nie ugięłam się przed stanowiskiem.
+**Outis:** Kierownik zrozumiał to, co uznałam za zagrożenie, i starał się mi to wyjaśnić… dlatego po prostu postanowiłam zaufać przenikliwości Kierownika.
+**Outis:** A może Kierownik nieświadomie przypomina sobie to, co robił w przeszłości.
+**Dante:** Cóż, niczego nie pamiętam…
+**Outis:** Tamta, Kierownik… Ileż kłopotów przez te utracone wspomnienia…
+**Hong Lu:** W Mieście jest przecież tyle sposobów na wymazanie pamięci.
+**Jia Xichun:** …No właśnie. Nawet jeśli liczyć tylko te znane, sposobów na wymazanie pamięci jest sporo.
+**Jia Xichun:** Najpowszechniejszy to przeniesienie wspomnień do innego przedmiotu albo człowieka, żeby je wydobyć. W niektórych miejscach Miasta wręcz sprzedaje się je jako towar.
+**Jia Xichun:** Drugi to zniszczenie ich na zawsze. Najtańszy. Ale ma poważne skutki uboczne, bo naruszane są też inne wspomnienia, więc korzystają z niego głównie mieszkańcy Zaułków.
+**Jia Xichun:** I… ostatni, nieznany i dla nikogo niedostępny.
+**Jia Xichun:** Wody rzeki zapomnienia, czyli… Lete.
+**Jia Xichun:** Kto się z niej napije, może pogrzebać wspomnienia gdzieś na drugim brzegu świadomości. Stają się odległe i mgliste jak wspomnienia ze snu.
+**Hong Lu:** Xichun, więc tego… szukałaś przez cały ten czas.
+**Jia Xichun:** Ściślej mówiąc, innej rzeki, która płynie gdzieś tam, gdzie Lete.
+**Jia Xichun:** Przypuszczam, że jej wody mają coś wspólnego z nieśmiertelnością umysłu, której tak zawzięcie szuka starszyzna.
+**Hong Lu:** Masz na myśli nieśmiertelność i wieczną młodość?
+**Jia Xichun:** Tak. To, co mi już bokiem wychodzi.
+Może i moje wspomnienia… zniknęły w taki sposób.
+Nie zostało po nich nic mglistego, wyrwano je z korzeniami…
+Czyli albo przeniesiono je do człowieka lub przedmiotu…
+…albo zostały wymazane i nigdy już ich nie odnajdę.
+Oczywiście wciąż nie wiem, kto i dlaczego miałby to zrobić.
+**Jia Xichun:** …
+Jia Xichun zerknęła na mnie, tykającego bez ustanku, i znów zwróciła się do Hong Lu.
+**Jia Xichun:** Dlatego ślady, które zostawiła ta cała Bari, są dla mnie bardzo cenne.
+**Jia Xichun:** Nie mogę powiedzieć więcej, ale ja je widzę. Dawne ślady, które tu po sobie zostawiła.
+**Jia Xichun:** Dla ciebie to też ważne informacje, bracie. Jeśli mamy przetrwać jako następcy, musimy znaleźć tę nieśmiertelność, której pragnie starszyzna…
+Xichun, która chciała jeszcze coś dodać, urywa.
+**Hong Lu:** Tak. Czyli tu musimy się rozstać.
+**Jia Xichun:** Tak.
+**Rodion:** Już idziesz?
+**Hong Lu:** Drogi się rozeszły, więc czas się pożegnać.
+**Jia Xichun:** …Jeśli twoja przyjaciółka naprawdę straciła pamięć, bo napiła się z Lete…
+**Jia Xichun:** …musi być zupełnie zagubiona. Skoro ma uznać za swoją przeszłość mgliste obrazy, które brała za sen…
+**Hong Lu:** Masz rację, to będzie smutne i zawiłe.
+**Hong Lu:** Bo nie będzie wiedziała, czy sobą jest ta ze snu, czy ta przebudzona.
+**Hong Lu:** Ale motyl czy nie motyl, pewnie znów odfrunie.
+**Hong Lu:** Dziękuję, że mi powiedziałaś, Xichun.
+**Jia Xichun:** …No. Może jednak nie tylko bujałeś tu w obłokach, bracie.
+**Jia Xichun:** Do zobaczenia niedługo. Coś mi mówi, że tak właśnie będzie.
+**Dante:** …
+**Hong Lu:** Skoro tak mówisz, Xichun, to tak będzie.
+**Jia Xichun:** Szkoda zachodu, darujmy sobie pożegnania.
 
 *— Po walce —*
 
-**Dante:** Don Quixote...
-**Sancho:** A name that was once my salvation.
-**Sancho:** Our own kind had disowned us. The humans considered us hideous.
-**Sancho:** I'll admit. We were all smiling and laughing when we began laying the foundations of La Manchaland.
-**Sancho:** Because we truly believed in the delusion that we could subsist on smidgeons of blood and some 'hemobars'.
+**Dante:** Don Quixote…
+**Sancho:** To imię było moim ocaleniem.
+**Sancho:** Byliśmy istotami, które własny ród odrzucił, a ludzie uważali za ohydne.
+**Sancho:** Przyznaję. Kiedy budowaliśmy La Manchaland, wszyscy się uśmiechali.
+**Sancho:** Bo myśleliśmy, że może zdołamy przeżyć na odrobinie krwi i batonikach z krwi.
 
 #### Pewien zamek: przeszłość
 
-**Don Quixote:** Gather around, all. We finally have a prototype of that 'thing' me and the Barber have been working on for years.
-**Sancho** (*La Manchaland*): What is this, a brick?
-**Don Quixote:** Coagulated blood.
-**Don Quixote:** It has every nutrient we need to survive.
-**Dulcynea:** …….
-**Dulcynea:** Tastes like... pastel paste.
-**Balwierz:** Flavor is a luxury, Lady Dulcinea!
-**Balwierz:** This is the best we could've done with the flavor.
-**Don Quixote:** As long as we can get a steady supply of a paltry amount of blood voluntarily given by humans, we can continue to mass-produce these hemobars.
-**Proboszcz:** Oh... how splendid.
-**Don Quixote:** I plan to provide a steady supply of this item for our Family here at La Manchaland.
-**Don Quixote:** Remember. As long as La Manchaland survives, we'll be the pride and joy of all Bloodfiends.
-**Don Quixote:** Because we'll be the living proof that... we need not kill—need not consume blood to coexist alongside humans. That we need not be defined by our nature.
-**Don Quixote:** And I guarantee you, we'll be getting plenty of guests around here.
-**Sancho:** How can you be so certain?
-**Don Quixote:** Because the world outside was as dreary and austere as the world I'd been living in.
-**Don Quixote:** I am quite certain that deep inside, even humans...
-**Don Quixote:** ... are desperately waiting for something to bring joy into their lives.
-**Don Quixote:** Which brings me to my subsequent point. What if I were to appear in person at the end of the Parade? What say you?
-**Don Quixote:** That would certainly get the crowd going with the applause and cheers, don't you think?
-**Balwierz:** Of course! I will make you an outfit so dazzling that you may shine brighter than anyone else.
-**Dulcynea:** I doubt you'll surpass my popularity.
-**Dulcynea:** I am second to none when it comes to beauty, after all.
-**Don Quixote:** Of course not, Dulcinea. None shall claim greater beauty before you, who are as incandescent as gold. Even still—
-**Sancho:** If this meeting is about to devolve into frivolity again, I will now take my leave.
+**Don Quixote:** Spójrzcie wszyscy! Mamy prototyp ‘tego’, nad czym latami pracowaliśmy z naszą Balwierz.
+**Sancho** (*La Manchaland*): Co to jest? Cegła?
+**Don Quixote:** Krew w skrzepie.
+**Don Quixote:** Są w niej wszystkie składniki odżywcze, których potrzebujemy do życia.
+**Dulcynea:** …
+**Dulcynea:** Smakuje… jak kredki.
+**Balwierz:** Kto by tu jeszcze grymasił na smak, pani Dulcyneo!
+**Balwierz:** Więcej smaku już się z tego wydobyć nie da!
+**Don Quixote:** Wystarczy odrobina krwi, którą ludzie oddadzą dobrowolnie, a batoniki z krwi da się produkować masowo i bez końca.
+**Proboszcz:** …Och. Wspaniałe.
+**Don Quixote:** Zamierzam stale wydawać je naszej rodzinie w La Manchalandzie.
+**Don Quixote:** Zapamiętajcie wszyscy: jeśli La Manchaland będzie dobrze prosperował, staniemy się dumą wszystkich Krwiopijców.
+**Don Quixote:** Bo udowodnimy, że można żyć z ludźmi bez rzezi… bez krwi.
+**Don Quixote:** I zapewniam was, goście zaraz zaczną walić drzwiami i oknami.
+**Sancho:** Skąd Ojciec ma taką pewność?
+**Don Quixote:** Bo świat na zewnątrz był równie nudny jak ten, w którym sam żyłem.
+**Don Quixote:** Ludzie też gdzieś w głębi serca…
+**Don Quixote:** …na pewno rozpaczliwie czekają na coś, co ich rozweseli.
+**Don Quixote:** Przemyślałem więc sprawę dalej i chyba najlepiej będzie, jeśli na koniec parady wystąpię ja.
+**Don Quixote:** Wtedy ludzie będą wiwatować i klaskać jeszcze głośniej, nie sądzicie?
+**Balwierz:** Oczywiście! Uszyję Ojcu strój, w którym będzie wyglądał wspanialej niż ktokolwiek!
+**Dulcynea:** Najbardziej lubiana i tak będę ja.
+**Dulcynea:** W urodzie nikt mi przecież nie dorówna.
+**Don Quixote:** Któż by śmiał przeczyć, że ty, lśniąca jak złoto, jesteś piękna. A jednak, Dulcyneo…
+**Sancho:** Jeśli mają być same bzdury, to ja już pójdę.
 
 #### Głębia Jaźni - Labirynt
 
-**Sancho:** Yes. Just as he had expected...
-**Sancho:** ... La Manchaland began teeming with human guests.
+**Sancho:** Tak, stało się, jak mówił…
+**Sancho:** …La Manchaland zaroił się od ludzi.
 
 *— Po walce —*
 
-**Dante:** Abnormalities, here...?
-**Dante:** ... Huh, yeah. How come there's a Lobotomy Corp. logo inside La Manchaland?
-**Yi Sang:** Perhaps...
-**Yi Sang:** Mm, now may not be the appropriate time, for too much is still veiled in mysteries to utter with certitude.
-**Dante:** Oh, uh...
-I tried to urge Yi Sang, who trailed off mid-explanation, to speak, but...
-**Dante:** ... Okay. Let me know when you're more certain.
-... I'm sure he has a good reason for not sharing his suspicions at the moment. I nodded.
-**Yi Sang:** Mm, I shall.
-**Dante:** Okay, then... let's get back on track and keep following Sancho.
-Abnormality or not, we still have a job to do.
+**Dante:** Anomalie, tak nagle…
+**Dante:** …Właśnie, skąd w La Manchalandzie logo Lobotomy Corporation?
+**Yi Sang:** Czyż…
+**Yi Sang:** Hm. Nie. Za mało jeszcze pewności, by mówić o tym pochopnie.
+**Dante:** Eee, a…
+Chciałem jeszcze o coś dopytać Yi Sanga, który urwał w pół słowa, ale…
+**Dante:** …Dobrze. Powiedz mi, kiedy będziesz pewien.
+Skoro nie chce mówić, ma pewnie swoje powody. Tak pomyślałem i skinąłem głową.
+**Yi Sang:** Hmm. Tak uczynię.
+**Dante:** Dobra… To idziemy dalej za Sancho.
+Bo Anomalie czy nie, nasze zadanie pozostaje takie samo.
 
 *— Po walce —*
 
 #### La Manchaland: przeszłość
 
-**Sancho** (*La Manchaland*): …….
-**Sancho:** More and more Bloodfiends are starting to suffer.
+**Sancho** (*La Manchaland*): …
+**Sancho:** Coraz więcej Krwiopijców cierpi.
 **Dulcynea:** Sancho.
-**Dulcynea:** How rude of you to attempt to lecture our Father?
-**Sancho:** I am only notifying him of what I am seeing out there.
-**Don Quixote:** Ah, Sancho. I have been discussing with Dulcinea about the pathing of the Parade.
-**Don Quixote:** It seems that your Area is the most popular out of them all, Dulcinea.
-**Dulcynea:** Of course. It is in nature of all things to be helplessly drawn to beauty.
-**Sancho:** …….
-**Dulcynea:** …….
-**Don Quixote:** I don't think I've ever seen the two of you exchange more than three sentences with one another, now that I think about it.
-**Don Quixote:** You're both Second Kindreds of mine, aren't you? Sisters. Would you like to be the 'big sis', Sancho?
-**Sancho:** Absolutely not. I detest this idea.
-**Don Quixote:** Then perhaps I would suggest a 'lil sis'—
-**Dulcynea:** I will now take my leave, O Father.
-**Dulcynea:** ... Also.
-**Dulcynea:** Please, consider our suggestion regarding that Relic.
-**Don Quixote:** Yes, I will.
+**Dulcynea:** Nie wygląda to dobrze, kiedy ośmielasz się pouczać Ojca.
+**Sancho:** Zdaję raport z faktów.
+**Don Quixote:** Ach, Sancho. Właśnie omawialiśmy z Dulcyneą trasę parady.
+**Don Quixote:** Twoja Strefa cieszy się największym powodzeniem, Dulcyneo.
+**Dulcynea:** Oczywiście. Każde stworzenie z natury ciągnie do piękna.
+**Sancho:** …
+**Dulcynea:** …
+**Don Quixote:** Swoją drogą, chyba nigdy nie widziałem, żebyście zamieniły ze sobą więcej niż trzy słowa.
+**Don Quixote:** Przecież obie jesteście moimi Drugimi krewniaczkami. Siostrami. Sancho, chcesz być starszą siostrą?
+**Sancho:** Bardzo nie chcę.
+**Don Quixote:** To może młodszą…
+**Dulcynea:** Pozwolę sobie się oddalić, Ojcze.
+**Dulcynea:** …I jeszcze jedno.
+**Dulcynea:** Niech Ojciec raczy rozważyć naszą propozycję w sprawie tamtego Reliktu.
+**Don Quixote:** Dobrze. Rozumiem.
 
 #### Pewien zamek: przeszłość
 
-**Don Quixote:** You come at the most appropriate hour, Sancho. Behold, for I have found us a Relic yesterday.
-**Sancho:** You're still searching for them...?
-**Sancho:** I thought you had given up on the idea. The Knight of the White Moon identified the last one, which you had gone through considerable lengths to obtain, mind, was but a forgery.
-**Don Quixote:** Yet the merchant claimed that this one was of genuine quality.
-**Don Quixote:** Behold the hatch-pattern here; it is identical to the depiction of the helm worn by the founding Fixer of the Hana Association.
-**Don Quixote:** Compare it next to this illustration. Do you see the resemblance?
-**Sancho:** …….
-**Sancho:** They duped you. Again.
-**Don Quixote:** ... Dammit all, I had a feeling. Damn that peddler to hell.
-**Sancho:** Why are you so desperately seeking these trinkets?
-**Sancho:** You are powerful enough without the crutches these Relics provide.
-**Don Quixote:** It is not for their strength that I seek them. What I truly seek is the body odor of the Fixers who had once worn them, their histories, the tales they have to tell...
-**Don Quixote:** ... You look like you're looking at a nutcase.
-**Sancho:** What a relief. At least your eyesight is in fine health.
-**Don Quixote:** This won't do. I would much earlier have those Relics in my hands by going out there myself.
-**Sancho:** That's all well and good, but did you hear what I had to report earlier? That...
-**Don Quixote:** ... That Bloodfiends are suffering?
-**Don Quixote:** I did not expect this path we walk to be an easy, paved road.
-**Don Quixote:** Yet we will overcome this together, as long as we manage to acclimatize to this.
-**Don Quixote:** You seem to be doing quite well yourself, for one.
-**Sancho:** …….
-**Don Quixote:** Oh, and Sancho... I have conceived an idea most ingenious.
-**Sancho:** What is it this time...?
-**Don Quixote:** It is truly ingenious this time, so I shall allow you to take a deep breath before I say anything. Are you ready?
-**Sancho:** Yep...
-**Don Quixote:** Won't you set off on an adventure by my side?
+**Don Quixote:** Sancho, w samą porę. Spójrz tylko. Wczoraj znów zdobyłem Relikt.
+**Sancho:** Ojciec wciąż je zbiera…
+**Sancho:** Myślałam, że już Ojciec dał spokój. Przecież ostatnio Rycerz Białego Księżyca orzekł, że ten, który z takim trudem Ojciec zdobył, to podróbka.
+**Don Quixote:** Ale tym razem kupiec zapewniał, że to prawdziwy.
+**Don Quixote:** Zwłaszcza te ukośne nacięcia, czyż nie wyglądają zupełnie jak na hełmie pierwszego Fiksera Stowarzyszenia Hana?
+**Don Quixote:** No, porównaj go z rycinką. Taki sam? Prawda, że taki sam?
+**Sancho:** …
+**Sancho:** Znowu dał się Ojciec nabrać.
+**Don Quixote:** …Tak myślałem, przeklęty handlarz.
+**Sancho:** Czemu Ojciec wciąż zbiera takie rzeczy?
+**Sancho:** Ojciec jest dość silny, żeby nie musieć pożyczać mocy od jakichś Reliktów.
+**Don Quixote:** Nie chodzi mi o ich moc. Prawdziwy skarb to zapach Fikserów, który w nich został, ich dzieje, ich opowieści…
+**Don Quixote:** …Patrzysz na mnie jak na jakiegoś dziwoląga.
+**Sancho:** Co za ulga. Przynajmniej wzrok Ojcu dopisuje.
+**Don Quixote:** Nic z tego. Szybciej będzie, jeśli sam ruszę w drogę i poszukam Reliktów.
+**Sancho:** A czy Ojciec w ogóle słuchał, co mówiłam? Ten raport sprzed chwili…
+**Don Quixote:** Że Krwiopijcy cierpią?
+**Don Quixote:** Od początku nie spodziewałem się, że pójdzie gładko.
+**Don Quixote:** Wystarczy przywyknąć, a wkrótce szczęśliwie to przezwyciężymy.
+**Don Quixote:** Przecież ty dobrze to znosisz.
+**Sancho:** …
+**Don Quixote:** A poza tym, Sancho, wpadłem na przedni pomysł.
+**Sancho:** Co znowu…
+**Don Quixote:** Pomysł jest naprawdę niesłychany, więc weź głęboki oddech i słuchaj. Gotowa?
+**Sancho:** Tak…
+**Don Quixote:** Nie wyruszyłabyś ze mną na przygodę?
 
 #### Konfesjonał: przeszłość
 
-**Sancho:** How did the consultations go?
-**Proboszcz:** …….
-**Proboszcz:** All are at peace. Tranquil, as they always are.
-**Proboszcz:** Speaking of which, did you take your daily dose of hemobar today?
-**Sancho:** I did.
-**Proboszcz:** Very good.
-**Proboszcz:** Ah, I heard through the grapevine that you were preparing to embark on an 'adventure' with Father.
-**Proboszcz:** The sheer idea of it...
-**Proboszcz:** ... I can hardly wait.
-**Sancho:** You... No, it's nothing. You may leave me, now.
-**Sancho:** I wasn't so close to him that I could simply call over to him and ask him what he really meant by that pause.
-**Sancho:** So I let him go.
+**Sancho:** Jak przebiegają rozmowy?
+**Proboszcz:** …
+**Proboszcz:** Jak zawsze w spokoju. Wszyscy trwają w ukojeniu.
+**Proboszcz:** A właśnie, czy zjadła pani dziś batonik z krwi?
+**Sancho:** Tak, zjadłam.
+**Proboszcz:** To dobrze.
+**Proboszcz:** Ach, słyszałem, że szykuje się pani z Ojcem na przygodę.
+**Proboszcz:** Już na samą myśl…
+**Proboszcz:** …ogromnie nie mogę się doczekać.
+**Sancho:** Ty… nieważne. Odejdź.
+**Sancho:** Wyglądał, jakby coś ukrywał, ale nie byliśmy sobie na tyle bliscy, żebym go zawołała z powrotem,
+**Sancho:** więc pozwoliłam mu odejść.
 
 #### Głębia Jaźni - Labirynt
 
-**Sancho:** We could never get used to it.
-**Sancho:** The lack of blood... It's incomparable to having one's favorite food taken away from them.
-**Sancho:** It deprived us of everything that made us happy.
-**Sancho:** Drenched in misery, naively hanging onto the belief that everything was going to be okay. Slowly, we...
-**Sancho:** We grew deprived.
-**Ishmael:** So that's...
-**Ishmael:** ... when the two of you left La Manchaland to go on an adventure.
+**Sancho:** Nigdy nie zdołaliśmy do tego przywyknąć.
+**Sancho:** Bo nie odebrano nam po prostu smacznego jedzenia,
+**Sancho:** tylko wszystko, co łączyło się z naszym szczęściem.
+**Sancho:** Wszyscy wierzyliśmy, że będzie lepiej, a nieszczęście nas pożerało.
+**Sancho:** Powoli.
+**Ishmael:** A potem…
+**Ishmael:** …wy dwoje opuściliście La Manchaland i wyruszyliście na przygodę.
 
 *— Po walce —*
 
-**Skorodowany Krwiopijca** (*La Manchaland*): I didn't... I had no idea something could taste so delicious...!
-**Skorodowany Krwiopijca:** How did we even survive for so long without tasting something this delectable? How could we ever forget this sensation?
-**Heathcliff:** Dammit, the Bloodfiends found us.
-**Meursault:** They are corroded by an Abnormality.
-**Skorodowany Krwiopijca:** Y-you... the blood you've spilled thus far... We followed your trail of blood...
-**Skorodowany Krwiopijca:** Oh... I miss it so much...
-**Skorodowany Krwiopijca:** The day when we had our first accident at La Manchaland...
-**Skorodowany Krwiopijca:** The blood dripping from one of our guests...
-**Skorodowany Krwiopijca:** We crawled on all fours on the floor just to have a taste of it...
-**Skorodowany Krwiopijca:** Oh, the elation I felt then...
-**Sancho:** Yes. That's where it all began to fall apart.
+**Skorodowany Krwiopijca** (*La Manchaland*): T… takie pyszności istnieją na świecie…
+**Skorodowany Krwiopijca:** Jak my dotąd żyliśmy? Jak mogliśmy przez cały ten czas o tym wszystkim zapomnieć?
+**Heathcliff:** Cholera, od kiedy ci Krwiopijcy za nami leźli…
+**Meursault:** Wygląda na to, że zawładnęła nimi Anomalia.
+**Skorodowany Krwiopijca:** T-ta krew, którą przelaliście… piliśmy ją i szliśmy za wami…
+**Skorodowany Krwiopijca:** Ach… jak tęsknię…
+**Skorodowany Krwiopijca:** Kiedy w La Manchalandzie zdarzył się pierwszy wypadek…
+**Skorodowany Krwiopijca:** …krew, która pociekła z jednego pasażera…
+**Skorodowany Krwiopijca:** …piliśmy ją, czołgając się po ziemi…
+**Skorodowany Krwiopijca:** Ach… cóż to była za radość…
+**Sancho:** Tak. To był początek.
 
 *— Po walce —*
 
-**Outis:** Which Area are you supposed to be a part of?
-**Skorodowany Krwiopijca:** We... are Bloodfiends who did not laugh... So we are not a part of any Area... We're... exiles!
-**Skorodowany Krwiopijca:** To this prison... an internment for those who could not abandon their desires...
-Prison...? No, this feels... familiar, somehow...
-**Dante:** ... Huh. Doesn't this 'prison'... remind you of the containment units of Lobotomy Corp.?
-**Sinclair:** Really? Then...
-**Yi Sang:** Mm, we have thus far encountered numerous sights of the former L Corp. logos.
-**Yi Sang:** Then, it stands to reason that... a Lobotomy Corp. branch was constructed here, upon La Manchaland's sealing.
-**Dante:** Then... where'd the branch go...?
-**Yi Sang:** It may be that, in the wake of La Manchaland's reopening, it was cast to the earth below; or, perhaps, this park of amusement has devoured it as the Whale of the Great Lake has done.
-**Yi Sang:** Howbeit, this is but a dubitable theory of mine, for we are bereft of further requisite information to be certain.
-**Yi Sang:** Hm. Such is all I have to say, yet it may be rather discouraging to hear words of such little substance after being left in the dark for so long.
-**Faust:** …….
-Faust nodded affirmatively to Yi Sang's suggestion.
-... Then...
-**Skorodowany Krwiopijca:** Ah... Lady Sancho... you have returned to our side... to deliver us...
-**Sancho:** …….
-**Skorodowany Krwiopijca:** Do you not... recognize me?
-**Skorodowany Krwiopijca:** We... fought together in the Bloodfiend War... Together... we massacred multiple Families of Bloodfiends...
-**Sancho:** Yes, I recognize you.
-**Skorodowany Krwiopijca:** When you disappeared from this place with Father...
-**Skorodowany Krwiopijca:** And like always, we started a Parade... like always...
-**Skorodowany Krwiopijca:** A parade full of... many happy, happy humans...
-**Sancho:** …….
-**Skorodowany Krwiopijca:** Father wished to find the perpetrator, but... how could he...
-**Skorodowany Krwiopijca:** ... when we were all in on it?
-**Skorodowany Krwiopijca:** Once we smelled blood... we were blinded to all other things...
-**Skorodowany Krwiopijca:** ... and the Parade continued and continued and continued... and La Manchaland never closed...
-**Skorodowany Krwiopijca:** That's when I finally realized something, Lady Sancho.
-**Skorodowany Krwiopijca:** Even if we were to be punished for a long, long time... for what we have done...
-**Skorodowany Krwiopijca:** ... we were happy at that moment, so much so... that even eons of incarceration couldn't deter us...
-**Skorodowany Krwiopijca:** The second the blood touched our lips, we felt... life.
-**Skorodowany Krwiopijca:** Why... why have you forsaken us...?
-**Sancho:** …….
+**Outis:** Do której Strefy należycie, Krwiopijcy?
+**Skorodowany Krwiopijca:** My… jesteśmy Krwiopijcami, którzy się nie śmiali… Dlatego nie należymy… do żadnej Strefy. Wygnano nas!
+**Skorodowany Krwiopijca:** Tutaj… do miejsca odosobnienia dla tych, którzy nie umieli wyrzec się żądz…
+Miejsce odosobnienia… Nie, to mi się kojarzy z czymś bardziej znajomym…
+**Dante:** …Ach. To ‘miejsce odosobnienia’… przypomina izolatki Lobotomy Corporation.
+**Sinclair:** Co? To znaczy…
+**Yi Sang:** Hm, odkąd ujrzeliśmy je pierwszy raz, wciąż natrafiamy na logo dawnej L Corp.
+**Yi Sang:** Skoro tak… zdaje mi się, że po zapieczętowaniu La Manchalandu wzniesiono na nim filię Lobotomy.
+**Dante:** To co się stało z filią…?
+**Yi Sang:** Albo zapadła się w dół, gdy La Manchaland się otworzył, albo park ją połknął, jak wieloryb z Wielkiego Jeziora.
+**Yi Sang:** Lecz to tylko domysł. Brak nam wieści, by dociec czegoś więcej…
+**Yi Sang:** Hmm. Jak na to, że przedtem ważyłem słowa, niewiele w tym treści.
+**Faust:** …
+Faust skinęła głową, jakby potwierdzając słowa Yi Sanga.
+…Skoro tak.
+**Skorodowany Krwiopijca:** Ach… jaśnie panienka Sancho… wreszcie wróciła… żeby nas ocalić…
+**Sancho:** …
+**Skorodowany Krwiopijca:** Nie… pamięta panienka?
+**Skorodowany Krwiopijca:** Razem walczyliśmy w Wojnie Krwiopijców… Krwiopijców z innych Rodzin… wszystkich… wymordowaliśmy…
+**Sancho:** Tak. Poznaję cię.
+**Skorodowany Krwiopijca:** Kiedy panienka zniknęła razem z Ojcem…
+**Skorodowany Krwiopijca:** …urządziliśmy paradę, jak zawsze. Jak co dzień…
+**Skorodowany Krwiopijca:** Szczęśliwą paradę… pełną bardzo, bardzo wielu uradowanych ludzi…
+**Sancho:** …
+**Skorodowany Krwiopijca:** Ojciec chciał znaleźć winnego, ale… nie mógł.
+**Skorodowany Krwiopijca:** Bo wszyscy, co do jednego, braliśmy w tym udział.
+**Skorodowany Krwiopijca:** Gdy tylko zapachniało krwią, wszystko wymknęło się spod kontroli…
+**Skorodowany Krwiopijca:** …parada trwała dalej… a La Manchaland nigdy nie zamknął bram…
+**Skorodowany Krwiopijca:** I wtedy przyszło mi do głowy, jaśnie panienko,
+**Skorodowany Krwiopijca:** że nawet jeśli kiedyś przyjdzie nam za to… pokutować przez długie, długie lata…
+**Skorodowany Krwiopijca:** …jesteśmy szczęśliwi… bardziej już się nie da…
+**Skorodowany Krwiopijca:** Kiedy piliśmy krew, czuliśmy, że żyjemy.
+**Skorodowany Krwiopijca:** Czemu panienka nas zostawiła…
+**Sancho:** …
 
 *— Po walce —*
 
-As we were in pursuit of Don Quixote, defeating any Bloodfiend that got in our way...
-... A blade flashed from a dark corner, aiming straight for Don Quixote.
-**Sancho:** …….
-But with a flick of her fingers, she blasted the figure away, flinging the attacker to the ground.
-**Rodion:** H-huh? Why are they attacking Don Quixote?
-**Yi Sang:** ... A familiar face we encounter...
-**Camille?:** Hnnnhhhhhh...
-**Heathcliff:** Wha? What's that bastard doin' here?
-**Ishmael:** Huh, right. I thought they were staying away from the three main Areas because they had a different mission from the rest of us?
-**Meursault:** It can be suspected that the change in La Manchaland's structure due to the influence of the Golden Bough has caused them to be swept up among the Bloodfiends.
-**Gregor:** Huh, swept up?
-**Rodion:** Mmh... gotta say, I never liked the guy. But seeing him like this...
+Gdy goniliśmy Don Quixote, powalając po drodze Krwiopijców…
+…zza rogu niczym błyskawica wystrzeliło ostrze.
+**Sancho:** …
+Ale wystarczył jeden drobny ruch dłoni Don Quixote, by napastnik z mieczem odleciał.
+**Rodion:** C-co jest? Przecież Don Quixote nikt tu nie atakuje?
+**Yi Sang:** …Znajomą twarz widzę…
+**Camille?:** Kiiiii…
+**Heathcliff:** Co jest? A ten skąd się tu wziął?
+**Ishmael:** No właśnie. Przecież oni mieli osobny cel zlecenia i w ogóle nie wchodzili do Stref?
+**Meursault:** Przypuszczalnie wciągnęło ich, gdy pod wpływem Złotej Gałęzi zmieniła się struktura La Manchalandu.
+**Gregor:** Ha, wciągnęło, mówisz.
+**Rodion:** No wiesz, miałam go za wrednego typa… ale jak go teraz widzę, to trochę mi go żal…
 **Faust:** Dante.
-**Dante:** ... Yeah. I know what you're about to ask.
-**Dante:** That's... Camille's been corroded. Maybe he resorted to using E.G.O gears or E.G.O Gifts from the Lobotomy Corp. branch...
-**Meursault:** I can confirm the presence of Paula, his companion.
+**Dante:** …Tak. Chyba wiem, o co chcesz zapytać.
+**Dante:** To… skorodowany Camille. Może użył sprzętu E.G.O albo ozdób w rodzaju E.G.O Gift z filii Lobotomy.
+**Meursault:** Potwierdzam też obecność jego towarzyszki, Pauli.
 **Sinclair:** …!
-**Sinclair:** Corroded...? Then... like... back at the basement of my home...
-**Yi Sang:** Mm... I recall a phenomenon of similitude occurring at K Corp. Perhaps he was assimilated into an E.G.O, the powers of which he could not hope to withstand...
-**Faust:** It indeed may have been the case that he resorted to the use of E.G.O to even the odds against the numerical disadvantage against the Bloodfiend horde.
-**Gregor:** ... Sacrificed himself for the battle, huh. Haah...
-**Outis:** It may as well be that he simply tapped into a power he did not understand. However... I must say that he met an honorable death. It must have been a valiant struggle to the end.
-A valiant struggle.
-'Valiant'—that's a word Don Quixote loved to use so much. I looked toward her with some vague hope.
-But she nonchalantly dusted off her clothes and walked away in complete disinterest.
-**Dante:** ... Come on. Let's help them find peace.
+**Sinclair:** Korozja… Jak w piwnicy mojego domu…
+**Yi Sang:** Hm… W K Corp. zdarzyło się coś podobnego. Czyżby stopił się z E.G.O o mocy, której nie zdołał udźwignąć…
+**Faust:** Być może sięgnął po nie, by podołać nieustannym walkom z Krwiopijcami.
+**Gregor:** …Poświęcił się dla walki, co? Haa…
+**Outis:** Możliwe, że po prostu go pochłonęło… ale zgadzam się, że mogła to być chwalebna walka.
+Chwalebna walka.
+Na dźwięk słów, które tak uwielbiała, zerknąłem na Don Quixote, ale…
+…dzisiejsza Don Quixote z twarzą wypraną z wszelkich uczuć otrzepała tylko ubranie i ruszyła dalej.
+**Dante:** …Ulżyjmy im.
 
 *— Po walce —*
 
-**Sancho:** As we created La Manchaland, Father told us that numerous rules would only shackle us. He gave us freedom to enjoy it in any way we wanted.
-**Sancho:** However, there was a singular rule he would never forgive us for breaking.
-**Sancho:** That we mustn't hurt humans.
-**Sancho:** Hemobars can sate our hunger.
-**Sancho:** We can coexist with humans.
-**Sancho:** So stay strong through this period of hardship.
-**Sancho:** We shan't give up. We cannot give up.
+**Sancho:** Kiedy budowaliśmy La Manchaland, Ojciec mówił, że mnóstwo zasad tylko by przeszkadzało, i kazał nam bawić się swobodnie.
+**Sancho:** Jednego tylko nie wybaczał.
+**Sancho:** Mówił, że nigdy nie wolno krzywdzić ludzi.
+**Sancho:** Głód możemy zaspokoić batonikami z krwi.
+**Sancho:** Możemy współistnieć z ludźmi.
+**Sancho:** Dlatego wytrwajcie, musimy przebrnąć przez trudności.
+**Sancho:** Nie wolno się poddawać.
 
 #### Wioska Owczych Pastwisk: przeszłość
 
-**Don Quixote:** No Syndicate shall ever dare invade thy village again after my demonstration of might. Haven't I declared it upon mine arrival that no task is beyond us?
-**Mieszkaniec wioski** (*Owcze Pastwiska*): And you weren't kidding! Thank you so much, Don Quixote and Sancho.
-**Mieszkaniec wioski:** But, um... how could we repay you...? We don't have much money...
-**Sancho** (*La Manchaland*): Your running shoes look like they could fetch a nice price...
-**Don Quixote:** Fie on thee! A Fixer doth not dole out justice based on promise of capital.
-**Don Quixote:** Still, if thou truly wishest to help, then... wouldst thou behold this flyer? Prithee, spread the word, invite thy fellows and families to this place.
-**Don Quixote:** My most loyal squire, Sancho, shall present thee a better explanation.
-**Sancho:** …….
-**Don Quixote:** Ahem, khm...
-**Sancho:** …….
-**Don Quixote:** Don't just stand there, Sancho. Say something.
-**Don Quixote:** You are supposed to be... my loyal assistant of sorts here.
-**Sancho:** I... refuse to speak in that manner.
-**Sancho:** It's ridiculously juvenile.
-**Don Quixote:** It is that very ridiculous juvenility that adds color to life, Sancho.
-**Don Quixote:** Besides, how else will humans truly see us as just and valorous Fixers otherwise?
-**Sancho:** It still eludes me how this embarrassing manner of speech has anything to do with being a Fixer.
-**Don Quixote:** Right, right. Let us try this again. Yes?
-**Don Quixote:** Hearken to me, Sancho! My loyal squire!
-**Sancho:** ... Haaaah...
-**Don Quixote:** Hark, San—
-**Sancho:** V-verily!
-**Sancho:** Thou mustn't relent, no... matter the hardship.
-**Sancho:** Slow not thy running pace until thou arrivest at thy destination; though hidden it may seem, perseverence shall see thee through.
-**Sancho:** Through to t-the L-la... La Manchaland of... uh, dr-dreams... and... hopes...
-**Balwierz:** However... O venerated ancestor, the First Kindred, our Father Don Quixote...
+**Don Quixote:** Odtąd żaden Syndykat nie ośmieli się z tego powodu najechać waszej wioski. Czyżem nie mówił? Nie masz takiej sprawy, której byśmy nie podołali.
+**Mieszkaniec wioski** (*Owcze Pastwiska*): Naprawdę! Dziękujemy, panie Don Quixote, pani Sancho.
+**Mieszkaniec wioski:** Eee, a zapłata… nie wiemy, jak mamy zapłacić… nie mamy pieniędzy…
+**Sancho** (*La Manchaland*): Choćby te trampki, które masz na nogach… wyglądają na całkiem drogie…
+**Don Quixote:** Cóż ty pleciesz. Fikser nie czyni dobra za zapłatę!
+**Don Quixote:** Ale cóż, jeśli koniecznie chcesz pomóc… rzuć okiem na tę ulotkę. I rozpowiadaj wszem wobec, by koniecznie nas odwiedzili.
+**Don Quixote:** Szczegóły wyłoży ci mój wierny giermek, Sancho.
+**Sancho:** …
+**Don Quixote:** Ekhm, ekhm…
+**Sancho:** …
+**Don Quixote:** Nie możesz tak po prostu zamilknąć, Sancho.
+**Don Quixote:** Tutaj jesteś kimś w rodzaju mojego wiernego pomocnika.
+**Sancho:** Ja… nie umiem tak mówić.
+**Sancho:** To przecież dziecinne…
+**Don Quixote:** Życie z natury musi być dziecinne, inaczej nie ma w nim zabawy.
+**Don Quixote:** A poza tym tylko wtedy, gdy tak mówimy, ludzie uwierzą, że jesteśmy sprawiedliwymi Fikserami, nie?
+**Sancho:** Wciąż nie rozumiem, co sposób mówienia ma wspólnego z Fikserami.
+**Don Quixote:** No już, spróbujmy jeszcze raz, dobrze?
+**Don Quixote:** Pojęłaś, mój wierny giermku, Sancho?
+**Sancho:** …Haaa.
+**Don Quixote:** Pojęłaś, San…!
+**Sancho:** Ach…! Pojęłam, zaiste…
+**Sancho:** Cokolwiek się stanie… nie poddawaj się… waćpanie.
+**Sancho:** Kto bez ustanku pędzi naprzód, ten kiedyś dotrze do celu.
+**Sancho:** Do… do La… La Manchalandu… pełnego ma…rzeń i nadziei…
+**Balwierz:** Lecz… o chwalebny Pierwszy krewniaku, Ojcze nasz, Don Quixote…
 
 #### Głębia Jaźni - Labirynt
 
-**Balwierz:** I'm sorry. We couldn't possibly live up to those knights in your tales... haha... ha... ha...!
-**Sancho:** Nicolina, the Barber...
-**Balwierz:** When Father's eyes lingered on us, he wasn't really looking at us. He gazed beyond where we stood, to the faraway lands...
-**Balwierz:** So... so... we told him to go on an adventure he so wished to embark on.
-**Sancho:** We're supposed to love him. More so than anyone.
-**Balwierz:** I know! I loved him, too! I looked up to him, I praised him, I spoke of his greatness between my every breath!
-**Balwierz:** Do you think you're his only Child? I am too! We are! We all are of his noble bloodline!
-**Sancho:** What you've done... is filial impiety.
-**Sancho:** We smelled the carnage upon our return to La Manchaland once our adventure was over.
-**Balwierz:** Yes... Burning with wrath, he descended upon La Manchaland amidst its festival to deliver swift retribution for our transgressions.
-**Balwierz:** Haha... haha...! But it was so much fun. That sense of satisfaction, that fullness...
-**Balwierz:** Father did not find it within himself to forgive us. But we were prepared for that! That was exactly why we told him of the Relic's whereabouts after all.
+**Balwierz:** Przepraszamy, nie mogliśmy stać się rycerzami z opowieści Ojca… Ha, ha… ha… ha…!
+**Sancho:** Balwierz… Nicolina…
+**Balwierz:** Ojciec patrzył na nas, ale jego oczy zawsze były zwrócone gdzieś daleko, poza nas…
+**Balwierz:** Więc… więc… powiedzieliśmy mu, żeby wyruszył na przygodę… której tak pragnął.
+**Sancho:** Mieliśmy go kochać bardziej niż ktokolwiek.
+**Balwierz:** Wiem! Ja też go kochałam! Ze wszystkich sił go czciłam, służyłam mu i kochałam!
+**Balwierz:** Myślisz, że tylko ty? Wszyscy jesteśmy jego szlachetnymi Dziećmi.
+**Sancho:** To, coście zrobili… to wyrodność.
+**Sancho:** Kiedy po przygodzie wróciliśmy do La Manchalandu, poczuliśmy… woń rzezi.
+**Balwierz:** Tak… Ojciec, pełen gniewu… przybył do La Manchalandu w samym środku święta… żeby nas wszystkich ukarać.
+**Balwierz:** Ha, ha… ha, ha…! A było tak wesoło. Pierwszy raz od dawna poczuliśmy się… syci…
+**Balwierz:** Ojciec po powrocie nam nie wybaczył. Nie, tak naprawdę wiedzieliśmy, że nie wybaczy! Dlatego powiedzieliśmy mu, gdzie jest tamten Relikt.
 
 #### Wnętrze jaskini: przeszłość
 
-**Don Quixote:** Behold, Sancho.
-**Don Quixote:** The legendary Relic, Helmet of Mambrino we had so fervently sought is before us. We have the Barber, the Priest, and Dulcinea to thank for telling us of its whereabouts.
-**Don Quixote:** But why...
-**Sancho:** What is it?
-**Don Quixote:** ... It's nothing.
-**Don Quixote:** What is with that expression, Sancho? Is the ending of our adventure so truly disheartening?
-**Sancho:** I must wonder how... our Family at La Manchaland fares.
-**Don Quixote:** They must be faring quite well. They are kinder, gentler souls than most.
-**Don Quixote:** Let us hurry back. Bari must be waiting for our arrival. She has always been a step ahead of us.
+**Don Quixote:** Oto on, Sancho.
+**Don Quixote:** Oto legendarny hełm Mambryna… którego tak długo szukaliśmy. Relikt, o którym powiedzieli nam Balwierz, Proboszcz i Dulcynea.
+**Don Quixote:** Tylko że…
+**Sancho:** Co takiego?
+**Don Quixote:** …Nic.
+**Don Quixote:** A ty czemu masz taką minę, Sancho? Aż tak ci żal, że nasza przygoda się skończyła?
+**Sancho:** Ciekawe… jak się miewa reszta rodziny w La Manchalandzie?
+**Don Quixote:** Na pewno dobrze. To najpoczciwsze i najserdeczniejsze istoty na świecie.
+**Don Quixote:** Wracajmy prędko. Bari pewnie na nas czeka. Ona zawsze była o krok przed nami.
 
 #### Głębia Jaźni - Labirynt
 
-**Balwierz:** Ah, Sancho... you would have understood had you been here with us.
-**Balwierz:** The blissful, nearly ecstatic taste of human blood after such a long drought. Its flavor was madness.
-**Sancho:** No, that was a horrible sight.
-**Balwierz:** How odd, though.
-**Balwierz:** That you, who was our Father's most loyal Child... was the first to flee.
-**Sancho:** …….
-**Sancho:** I did not flee.
-**Sancho:** He forced Rocinante on my feet, and...
+**Balwierz:** Ach, Sancho… Gdybyś była z nami, zrozumiałabyś.
+**Balwierz:** Że ludzka krew po tak długim czasie smakowała obłędnie.
+**Sancho:** Nie. To był straszny widok.
+**Balwierz:** Ale to dziwne.
+**Balwierz:** Przecież to ty, zawsze jego najwierniejsza sługa, uciekłaś pierwsza.
+**Sancho:** …
+**Sancho:** Nie uciekłam.
+**Sancho:** To on włożył mi na nogi Rosynanta…
 
 #### La Manchaland: przeszłość
 
-**Don Quixote:** ... Do you understand? You must continue the adventure in my stead.
-**Sancho:** N-no...
-**Sancho:** Let me fight with you. I will fight by your side, even if—
-**Don Quixote:** Follow Bari. She will lead you away from here.
-**Sancho:** Rocinante, stop! Stop walking, NO!!!
-**Sancho:** I don't want to leave, I don't! Why do you refuse to obey me...?
-**Sancho:** Please, please! I don't want an adventure, stop! Please!
-**Sancho:** Please, Rocinante...
-**Sancho:** Don't take me away from here...
+**Don Quixote:** …Rozumiesz? Teraz ty musisz zamiast mnie dalej ciągnąć przygodę.
+**Sancho:** N… nie…
+**Sancho:** Niech Ojciec pozwoli mi dalej walczyć. Ja też tutaj… razem…
+**Don Quixote:** Idź za Bari. Ona cię poprowadzi.
+**Sancho:** Rosynancie, stój! Proszę, nie idź! Nie!!!
+**Sancho:** Nie chcę odchodzić, czemu idziesz wbrew mej woli…
+**Sancho:** Nie chcę żadnej przygody, proszę, stój!
+**Sancho:** Proszę… Rosynancie…
+**Sancho:** Nie zabieraj mnie…
 
 #### Głębia Jaźni - Labirynt
 
-**Balwierz:** Ha ha... so *that's* what happened! That is why our Father was so weakened, why we could not see even a trace of you anywhere within La Manchaland when the dust settled.
-**Balwierz:** Always stuck to him like glue, glaring at us with that haughty, condescending look whenever we approached...
-**Sancho:** I... never thought to condescend you.
-**Balwierz:** Lies! You never wore the clothes I'd made for you...
-**Sancho:** ......
-**Balwierz:** What... why are you looking at me like that?
-**Balwierz:** It's disgusting, isn't it? We've become so hideous, haven't we?
-**Sancho:** The masks sewn onto every Bloodfiend's face here...
-**Sancho:** Was it your doing?
-**Balwierz:** Hahahaha! Of course it was!
-**Balwierz:** Who else among us could manage such intricate needlework?
-**Balwierz:** I sewed the masks onto their faces, needle by needle! So they can be happier! So they can be more flamboyant!
-**Balwierz:** So they will never... have to take them off again...
-**Sancho:** What I want to know...
-**Sancho:** ... is what happened here at La Manchaland during my two hundred years of absence.
-**Sancho:** What we found at the end of our adventure was no Relic of legends... it was a cursed Relic.
-**Sancho:** That must have been your plan all along.
-**Sancho:** Because defying our Father is so... terrifying and so *unnatural* to us...
-**Sancho:** You needed him to be gone for a while. To suppress that natural revulsion.
-**Sancho:** Was that the only way you could scrounge up the courage to rebel against him?
-**Balwierz:** How long...
-**Balwierz:** ... did you seriously think La Manchaland had left?
-**Balwierz:** Rebellion...? Defiance...? It wasn't something so simple.
-**Balwierz:** While you were daydreaming, prancing around with that Knight of the White Moon...
-**Balwierz:** ...we were dying a slow, painful, unbearable death.
-**Balwierz:** 'Oh no, a Bloodfiend doesn't die so easily,' he would say.
-**Balwierz:** No, we don't. But that existence was no different from death!
-**Balwierz:** There is no meaning to life without human blood! Nothing!
-**Balwierz:** No tomorrow to look forward to, nothing to spark our happiness.
-**Balwierz:** Still, we had to laugh! Because we were bound to love our Father!
-**Balwierz:** For two hundred years we laughed and laughed!!!
-**Balwierz:** When all... when... when all I ever wanted was to live as a Bloodfiend should!
-**Dulcynea:** ... Enough.
-**Dulcynea:** She won't ever understand us.
-**Dulcynea:** Besides, our Father has finally woken up from his delusions and came to his senses.
-**Sancho:** …….
-**Dulcynea:** Clearly, from that look on your face...
-**Dulcynea:** Your adventure wasn't very fulfilling, was it?
-**Dulcynea:** I almost prefer that naive look from earlier.
-**Dulcynea:** I still hated your eyes, twinkling or not, but...
-**Dulcynea:** At least they were bearable to look at.
-**Sancho:** What do you mean... our Father woke up from his delusions?
-**Dulcynea:** When you embarked on your long-awaited journey of dreams, astride Rocinante...
-**Dulcynea:** ... we remained trapped in here with Father.
-**Dulcynea:** Of course, he was furious with us, who failed to see as he did...
-**Sancho:** ... Thus he sealed La Manchaland away.
-**Proboszcz:** And nothing but two-hundred years of darkness remained.
-**Proboszcz:** Even as we used the powers of the Relic to pervert our natural law, to suppress our taboo...
-**Proboszcz:** ... you will never understand our pain of having to stake our own Father's chest.
-**Balwierz:** Do you remember? The Priest, that fool, tried to kill himself! Hahaha!
-**Balwierz:** Tears streaming down his face, bawling... you have no idea how funny that was!
-**Proboszcz:** A punishment we deserved.
-**Proboszcz:** We have not only gone against our Father's wishes, but also committed the capital sin of bringing him harm.
-**Balwierz:** Were we... really that wrong?
-**Balwierz:** For two hundred years, sealed within La Manchaland... we had nothing...
-**Balwierz:** Bloodfiends resorted to digging through dirt for rotting beast carcasses...
-**Balwierz:** I was trapped in here with nothing but their anguished cries, seeking death over this torturous existence...
-**Balwierz:** From cries, to mad laughter, to despondent wailing... hahahahahaha!
-**Sancho:** Get out of my way.
-**Sancho:** I must talk to him myself.
-**Balwierz:** You? You, who abandoned us and fled with Rocinante? Now you wish to talk to him?
+**Balwierz:** Ha, ha… a więc tak było! Dlatego moc Ojca osłabła i dlatego w naszym La Manchalandzie tylko ciebie nigdzie nie było!
+**Balwierz:** Zawsze przyklejona do jego boku… patrzyłaś na nas jak na zawadę, kiedy tylko się do niego zbliżaliśmy…
+**Sancho:** Jak na zawadę… Nigdy tak o was nie myślałam.
+**Balwierz:** Kłamstwo! Ani razu nie włożyłaś stroju, który ci z takim trudem uszyłam…
+**Sancho:** …
+**Balwierz:** Czemu… czemu masz taką minę?
+**Balwierz:** Brzydzisz się nami, bo zrobiliśmy się tacy szpetni? Prawda?
+**Sancho:** Maski, które noszą tutejsi Krwiopijcy…
+**Sancho:** …to ty je wszystkie przyszyłaś?
+**Balwierz:** Ha, ha, ha, ha! A jakże!
+**Balwierz:** Kto inny umiałby szyć tak starannie i tak mocno?
+**Balwierz:** Przyszyłam je ścieg po ściegu. Żeby było weselej! Żeby było wspanialej!
+**Balwierz:** Żeby już nigdy… nie musieli ich zdejmować…
+**Sancho:** Chcę wiedzieć…
+**Sancho:** …co działo się w La Manchalandzie przez dwieście lat, kiedy mnie nie było.
+**Sancho:** Tak, to, co w końcu znaleźliśmy podczas przygody z nim, nie było legendą… tylko Reliktem, w którym tkwi moc klątwy.
+**Sancho:** Dokładnie tak, jak zaplanowaliście.
+**Sancho:** Sprzeciwić się woli Ojca to coś tak przerażającego, coś, przed czym tak wzdraga się instynkt…
+**Sancho:** …że musieliście go stąd wyprawić, żeby jakoś zdusić w sobie ten zakaz…
+**Sancho:** Dopiero wtedy starczyło wam odwagi, by podnieść przeciw niemu bunt?
+**Balwierz:** A ty…
+**Balwierz:** …jak długo, myślałaś, La Manchaland zdoła przetrwać?
+**Balwierz:** Że podnieśliśmy bunt…? To nie takie proste, jak ci się wydaje.
+**Balwierz:** Kiedy wy bujaliście w obłokach z tym całym Rycerzem Białego Księżyca…
+**Balwierz:** …my dzień po dniu… powoli umieraliśmy…
+**Balwierz:** ‘Ależ skąd, od tego Krwiopijca nie umiera.’ Tak by pewnie powiedział.
+**Balwierz:** Tak, nie umieramy. Ale to nic się nie różniło od śmierci!
+**Balwierz:** Bez ludzkiej krwi… życie nie ma żadnego sensu!
+**Balwierz:** Nie czeka się na jutro i nic już nie cieszy.
+**Balwierz:** A mimo to musieliśmy się śmiać, bo musieliśmy kochać Ojca!
+**Balwierz:** Przez dwieście lat śmialiśmy się i śmialiśmy!!!
+**Balwierz:** Ja… ja… chciałam po prostu żyć jak przystało Krwiopijcy!
+**Dulcynea:** …Dość.
+**Dulcynea:** Ta tego nigdy nie zrozumie.
+**Dulcynea:** Zresztą Ojciec też już oprzytomniał, nie widzisz?
+**Sancho:** …
+**Dulcynea:** Sądząc po twojej minie…
+**Dulcynea:** …przygoda chyba nie przyniosła ci satysfakcji.
+**Dulcynea:** Już wolałabym tamtą twoją minę sprzed chwili.
+**Dulcynea:** Te twoje błyszczące oczy też były wstrętne, ale…
+**Dulcynea:** …przynajmniej dało się na nie patrzeć lepiej niż teraz.
+**Sancho:** Co znaczy, że Ojciec oprzytomniał?
+**Dulcynea:** Kiedy ty… wyruszyłaś z Rosynantem na przygodę, o której tak marzyłaś…
+**Dulcynea:** …my zostaliśmy tu uwięzieni razem z Ojcem.
+**Dulcynea:** Oczywiście był bardzo zagniewany na nas, którzy nie pojęliśmy jego woli…
+**Sancho:** …I zamknął… La Manchaland.
+**Proboszcz:** Odtąd trwała już tylko ciemność…
+**Proboszcz:** Choć moc Reliktu zdusiła w nas zakaz…
+**Proboszcz:** …nikt nigdy nie pojmie naszej udręki, gdy wbijaliśmy pal w pierś Ojca.
+**Balwierz:** Pamiętasz? Ten nasz Proboszcz naprawdę chciał umrzeć sam, ha, ha, ha!
+**Balwierz:** Siedział w kącie i zalewał się łzami… Ale to było śmieszne!
+**Proboszcz:** To była kara, na którą zasłużyliśmy.
+**Proboszcz:** Nie dość, że sprzeciwiliśmy się woli Ojca, to jeszcze jako grzesznicy podnieśliśmy na niego rękę.
+**Balwierz:** Czy my… naprawdę aż tak zawiniliśmy?
+**Balwierz:** Przez dwieście lat w zamkniętym La Manchalandzie nie mieliśmy nic do jedzenia…
+**Balwierz:** Widziałam tylko Krwiopijców, którzy rozkopywali ziemię, żeby wygrzebać choćby resztki zwierzęcej padliny…
+**Balwierz:** Słyszałam tylko wrzaski błagające o śmierć…
+**Balwierz:** A wrzaski zmieniały się w śmiech, a śmiech w szloch… Ha, ha, ha, ha, ha!
+**Sancho:** Zejdź mi z drogi.
+**Sancho:** Muszę dokończyć rozmowę z nim.
+**Balwierz:** Ty, która odjechałaś na Rosynancie? Teraz?
 
 *— Po walce —*
 
 #### Gdzieś na Peryferiach: przeszłość
 
-**Bari:** Quiet, huh?
-**Bari:** But it's not such a peaceful place. Even now, they are observing us.
-**Bari:** …….
-**Bari:** There will be more wars. After the war of humans and Bloodfiends, I mean.
-**Bari:** I can see it. The war against the nebulae beyond the Outskirts is all but written.
-**Bari:** Humanity's inability to find satisfaction is the very hunger that leads to war. It is an inevitability.
-**Bari:** ... Look at me. Talking the ear off of someone who's about to forget everything.
-**Sancho** (*La Manchaland*): …….
-**Bari:** I know I said this already, but let me say it again.
-**Bari:** You won't remember anything once you drink from this river.
-**Bari:** Me, your Father, your Family. All the stories we've shared, including this very conversation.
-**Sancho:** I know.
-**Bari:** Once you drink the water... I will lead you to the place where you will reside.
-**Bari:** I saw an abandoned lighthouse not far from here. It's unlikely anyone would find you there.
-**Sancho:** ... Okay.
-**Bari:** So that's it, then?
-**Bari:** But how will you... live on?
-**Sancho:** I don't know.
-**Sancho:** I've lost everything. And now I prepare myself to lose even the remnants of what once was. Do you think that question means anything to me?
-**Sancho:** You ask a question better asked once I slumber.
-**Bari:** …….
-**Sancho:** Once I drink the river's water...
-**Sancho:** Leave me.
-**Sancho:** Thank you, Bari. For everything.
-**Sancho:** But the river merely made me forget my instincts as a Bloodfiend. It did not free me from them forevermore.
+**Bari:** Cicho tu, co?
+**Bari:** Ale wcale nie jest tu tak spokojnie. Nawet teraz nas obserwują.
+**Bari:** …
+**Bari:** Wojna ludzi z Krwiopijcami to pewnie nie koniec.
+**Bari:** Widzę to. Niedługo czeka nas też wojna z tamtymi mgławicami za Peryferiami.
+**Bari:** Ludzie nigdy nie mają dość. Wojna przychodzi sama, jak prawo natury.
+**Bari:** …Co ja tu plotę komuś, kto zaraz straci pamięć.
+**Sancho** (*La Manchaland*): …
+**Bari:** Powiem to jeszcze raz.
+**Bari:** Kiedy napijesz się z rzeki, niczego nie będziesz pamiętać.
+**Bari:** Ani mnie, ani swojego Ojca, ani rodziny. Ani tej naszej opowieści…
+**Sancho:** Wiem.
+**Bari:** Potem… zaprowadzę cię tam, gdzie zamieszkasz.
+**Bari:** Niedaleko stąd wypatrzyłam opuszczoną latarnię morską. Nikt tam nie zajrzy.
+**Sancho:** …Dobrze.
+**Bari:** Tylko tyle?
+**Bari:** Jak zamierzasz… dalej żyć?
+**Sancho:** Kto wie.
+**Sancho:** Czy to ma jakieś znaczenie dla mnie, skoro straciłam wszystko i wszystko zapomnę?
+**Sancho:** Lepiej zadaj to pytanie mnie, kiedy już zasnę.
+**Bari:** …
+**Sancho:** Kiedy napiję się z rzeki…
+**Sancho:** …odejdź.
+**Sancho:** Dziękuję, Bari.
+**Sancho:** Ale rzeka pozwoliła tylko na chwilę zapomnieć o instynkcie Krwiopijcy. Nie wymazała go na zawsze.
 
 #### Głębia Jaźni - Labirynt
 
-**Sancho:** Because we... are forever bound to our base natures.
-**Sancho:** Through my Father's Rocinante, I could hide every aspect of Bloodfiendhood from the rest of the world...
-**Sancho:** ... but it only left me drifting in a ridiculous dream.
-**Sancho:** Now I am awake. Bare of feet.
-**Don Quixote:** Yes. Thus... it reopens...
+**Sancho:** Bo… nie ma sposobu, by na zawsze pozbyć się własnej natury.
+**Sancho:** Dzięki Rosynantowi Ojca… mogłam ukryć wszystko, co czyni mnie Krwiopijcą, ale…
+**Sancho:** …śniłam tylko niedorzeczny sen.
+**Sancho:** Teraz się obudziłam. Bosa.
+**Don Quixote:** Tak, i w ten sposób… La Manchaland…
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Don Quixote:** This ... La Manchaland.
-**Sancho:** What happened here?
-**Don Quixote:** A tale as old as time.
-**Don Quixote:** They could not forgive me... and I could not forgive them in turn.
-**Balwierz:** Open the gates...
-**Balwierz:** Father, Don Quixote... please! Don't leave us here in the dark! Forgive us!
-**Don Quixote:** Still... you refuse to share my will...
-**Don Quixote:** Do you still... fail to understand...? La Manchaland... must remain sealed forever...
-**Balwierz:** Th-then... we... have n-no choice...
-**Balwierz:** I... I want to feel... I want to feel happiness again...
-**Balwierz:** It's... your turn, Priest.
-**Proboszcz:** …….
-**Proboszcz:** Forgive not our sins, O venerated ancestor, our Father in blood.
-**Proboszcz:** And please... please...
-**Balwierz:** Do it now... *STAB HIM!!!!*
-**Dulcynea:** …….
-**Krwiopijca drżący ze strachu** (*La Manchaland*): Ah... ahhh...
-**Krwiopijca drżący ze strachu:** For... forgive us...
-**Krwiopijca drżący ze strachu:** No, please save us...
-**Krwiopijca drżący ze strachu:** If you won't...
-**Krwiopijca drżący ze strachu:** We'll make you suffer... with the rest of us...!
+**Don Quixote:** …znów… otworzył bramy…
+**Sancho:** Co się tu wydarzyło?
+**Don Quixote:** Historia stara jak świat.
+**Don Quixote:** Oni nie wybaczyli mnie… a ja nie umiałem wybaczyć im.
+**Balwierz:** Niech Ojciec otworzy bramy…
+**Balwierz:** Ojcze… Don Quixote… błagam! Niech Ojciec się nad nami zlituje! Wybacz nam!
+**Don Quixote:** Wciąż… nie podzielacie… mojej woli…
+**Don Quixote:** Wciąż… nie rozumiecie… że La Manchalandu… nie wolno… znów otworzyć…
+**Balwierz:** W… w takim razie… n… nie ma wyjścia…
+**Balwierz:** Ja… ja… chcę być szczęśliwa…
+**Balwierz:** Teraz… twoja kolej, Proboszczu.
+**Proboszcz:** …
+**Proboszcz:** Ojcze… nigdy nam tego nie wybaczaj…
+**Proboszcz:** I błagam… błagam…
+**Balwierz:** No już… wbijaj!!!!
+**Dulcynea:** …
+**Krwiopijca drżący ze strachu** (*La Manchaland*): A… a…
+**Krwiopijca drżący ze strachu:** Wybacz… wybacz nam…
+**Krwiopijca drżący ze strachu:** Nie, ratunku…
+**Krwiopijca drżący ze strachu:** A jeśli nie…
+**Krwiopijca drżący ze strachu:** …skoro my cierpimy… to i ty…!
 
 *— Po walce —*
 
-**Sancho:** …….
-**Sancho:** For two hundred years... they tortured you...
-**Sancho:** My Father...
-**Don Quixote:** It is... not their Fault, Sancho.
-**Don Quixote:** The sin is mine to bear. The sin of dreaming an impossible dream...
-**Balwierz:** You won't ever understand our unimaginable suffering. Comfy in that oblivion, which took even your instincts as a Bloodfiend away...
-**Balwierz:** Our pain... of being deprived of blood... for two hundred years...
-**Balwierz:** Our pain of having to stab our own Father with thousands of stakes...
-**Proboszcz:** But then...
-**Proboszcz:** ... an answer to our prayers arrived.
-**Proboszcz:** From the heavens cascaded a light most warm.
-**Dulcynea:** Warmer than the light that was forever taken from us...
-**Dulcynea:** Gentler than my last memory of the sun as a human...
-**Sancho:** …….
+**Sancho:** …
+**Sancho:** I tak przez dwieście lat bez przerwy…
+**Sancho:** …Ojca…
+**Don Quixote:** Nie miej… do nich żalu, Sancho.
+**Don Quixote:** To moja wina. Moje marzenie było zbyt wielkie…
+**Balwierz:** Ty, która zapomniałaś nawet o instynkcie Krwiopijcy, nie wyobrazisz sobie tego.
+**Balwierz:** Przez dwieście lat ani jednego łyka…
+**Balwierz:** …i tysiące razy musieliśmy przebijać Ojca…
+**Proboszcz:** Ale wtedy…
+**Proboszcz:** …niezliczone modlitwy zostały naprawdę wysłuchane.
+**Proboszcz:** Na niebie ukazało się ciepłe światło.
+**Dulcynea:** Światło, jakiego nigdy w życiu nie było nam dane ujrzeć…
+**Dulcynea:** Jaśniejsze i cieplejsze niż słońce, które jako ostatnie zapamiętałam z czasów, gdy byłam człowiekiem…
+**Sancho:** …
 **Sancho:** Sansón.
-**Sancho:** Which Family is he from?
-**Balwierz:** I don't know... Why should any of that matter? Family? Elders? All those meaningless concepts, washed away by two hundred years of pain!
-**Balwierz:** What I do know, is that he saved us from this torturous hell.
-**Balwierz:** That's... when La Manchaland opened once again!
+**Sancho:** Z jakiej Rodziny pochodzi ten Krwiopijca?
+**Balwierz:** Nie wiem… Rodziny, Starsi, takie rzeczy przez dwieście lat dawno zapomniałam!
+**Balwierz:** Pewne jest jedno: wyciągnął nas z tej otchłani.
+**Balwierz:** I wtedy… La Manchaland znów zaczął się otwierać!
 
 #### La Manchaland: przeszłość
 
-**Sansón:** It pains me terribly to see you in such dire states, my Relatives.
-**Sansón:** You all look... absolutely terrible.
-**Balwierz:** Oh... oh...
-**Balwierz:** Light... so warm...
-**Balwierz:** Throat... dry... thirst...
-**Sansón:** Now wake up, everyone. We must prepare to greet our guests.
-**Balwierz:** Gu...guests...?
-**Sansón:** Yes. Guests. Guests who will willingly supply their fresh blood for all of you.
-**Balwierz:** Blood... I yearn for... blood...
-**Sansón:** So get a wardrobe change and freshen up. Let us start a festival louder, more flamboyant than before. Enough to captivate our new guests forever here.
-**Sansón:** Ah. The disgraced First Kindred. The Father of the Manchegan Bloodfiends, Don Quixote.
-**Sansón:** Have you any idea how saddened the other Elders would be to see the state you are in?
-**Don Quixote:** ... Such a warm glow...
-**Don Quixote:** What nature of... light... is this...?
-**Sansón:** It is the light of a Golden Bough.
-**Sansón:** It will take root deep, deep within your heart...
-**Sansón:** ... taking your desires, your subconscious as its nutrient...
-**Don Quixote:** Ah...
-**Don Quixote:** I... hunger...
-**Sansón:** The bough which your last Child will one day come to claim from you.
+**Sansón:** Serce mi się kraje, drodzy kuzyni.
+**Sansón:** Wyglądacie… doprawdy opłakanie, nieprawdaż?
+**Balwierz:** A… a…
+**Balwierz:** Światło… ciepłe…
+**Balwierz:** Pić… się chce…
+**Sansón:** Trzeba się szybko ocknąć. Musimy przecież przygotować się na przyjęcie gości.
+**Balwierz:** Go… ści…?
+**Sansón:** Tak, gości, którzy chętnie ofiarują wam świeżą krew.
+**Balwierz:** Krwi… chcę…
+**Sansón:** Proszę więc szybko się przebrać i przystroić. Głośniej i wspanialej niż dawniej, tak, by goście, którzy raz tu zajrzą, nigdy nie wrócili do domu.
+**Sansón:** Upadły Pierwszy krewniak i Ojciec Krwiopijców z La Manchy, Don Quixote.
+**Sansón:** Jakże ubolewaliby pozostali Starsi, widząc pana w takim stanie…
+**Don Quixote:** …Ciepło…
+**Don Quixote:** Cóż to… za… światło…
+**Sansón:** To coś, co nazywa się Złotą Gałęzią.
+**Sansón:** Wkrótce przeszyje najgłębsze zakamarki pańskiego serca…
+**Sansón:** …i będzie rosła, karmiąc się pańskimi pragnieniami i podświadomością…
+**Don Quixote:** Ach…
+**Don Quixote:** Jestem… głodny…
+**Sansón:** A kiedyś pańskie ostatnie Dziecko powróci i znów ją wyrwie.
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Don Quixote:** I... am now bound forever to this place, Sancho.
-**Don Quixote:** For that is best for La Manchaland, best for my Family. My responsibility as their Father…
-**Sancho:** There once was a time when you rather would choose death over causing harm to humans.
-**Don Quixote:** We... cannot defy our nature, Sancho. This is simply what we are.
-**Don Quixote:** Not even you, who left here to explore the world, an adventurer astride Rocinante...
-**Don Quixote:** ... was fated to return here now as a Bloodfiend...
-**Sancho:** …….
-**Don Quixote:** Many... humans will loathe and abhor our very existence...
-**Don Quixote:** But... my Children must feed on their blood... and find... true happiness...
-**Don Quixote:** Here, at La Manchaland... where there is... only laughter...
-**Don Quixote:** Thus, dear Sancho...
-**Don Quixote:** Why not remain here with the rest of us...? Be with us who are cursed with the same sickness that ails you...?
-**Sancho:** And you're happy with this sorry state you're in?
-**Don Quixote:** Can't you see that... I am no longer the only one with claim to my body? It must be used... for the good of my Children who await salvation, protection amidst this terrifying world of misfortune...
-**Balwierz:** Father. The guests who accompanied Sancho here... are here to lay destruction upon La Manchaland.
-**Balwierz:** We will kill them... and feed you their blood.
-**Balwierz:** You remember well, don't you? Blood untainted by pathetic begging and struggling... The blood of those who so bravely seek to kill us... boils much, much hotter.
-**Don Quixote:** Indeed... my Children.
-**Don Quixote:** You all speak true. Then please, kill them and lead La Manchaland once again into the festival of dreams...
+**Don Quixote:** Stałem się istotą… na zawsze tu przykutą, Sancho.
+**Don Quixote:** Bo tego wymaga dobro La Manchalandu i rodziny, i taka jest moja powinność jako Ojca…
+**Sancho:** Był czas, kiedy Ojciec wolałby umrzeć, niż skrzywdzić człowieka.
+**Don Quixote:** Jesteśmy… istotami, które nie mogą sprzeciwić się instynktowi, Sancho.
+**Don Quixote:** Weź choćby siebie… Wyruszyłaś w świat na Rosynancie, którego ci dałem…
+**Don Quixote:** …a w końcu i tak znów stałaś się Krwiopijcą…
+**Sancho:** …
+**Don Quixote:** Zapewne… wielu ludzi będzie nas nienawidzić… i nami gardzić…
+**Don Quixote:** Ale moje Dzieci… muszą tu dalej… pić coraz więcej krwi… i być szczęśliwe…
+**Don Quixote:** …w La Manchalandzie… gdzie jest tylko śmiech…
+**Don Quixote:** Dlatego, Sancho…
+**Don Quixote:** …czy zostaniesz tu… z nami, którym przypadł los chorych…
+**Sancho:** Ojciec jest zadowolony z tego żałosnego stanu?
+**Don Quixote:** Nie widzisz… Moje ciało nie należy już tylko do mnie. Musi służyć moim Dzieciom, które w nieszczęściu czekają na ocalenie i opiekę…
+**Balwierz:** Ojcze, goście, których ona przyprowadziła… przyszli zniszczyć i zrujnować nasz La Manchaland.
+**Balwierz:** Zabijemy ich… i nakarmimy Ojca ich krwią.
+**Balwierz:** Ojciec przecież wie, że krew ludzi, którzy rzucają się na nas, by nas zabić, jest o wiele gorętsza… niż tych, którzy rozpaczliwie błagają o litość…
+**Don Quixote:** Tak… moje Dzieci.
+**Don Quixote:** Macie rację. Pokonajcie ich i poprowadźcie La Manchaland ku świętu marzeń…
 
 *— Po walce —*
 
-**Sancho:** …….
-**Don Quixote:** Nicolina... Curiambro... Dulcinea....
-**Don Quixote:** ... None have ever loved me as fervently as they have.
-**Don Quixote:** Gallop on, dear Sancho, and strike our foes.
-**Don Quixote:** Like... the days of yore where we vanquished the giants...
-**Don Quixote:** Strike our foes with a heart that knows no fear...
-**Sancho:** …….
-**Sancho:** I... see...
-**Sancho:** I thought I had been galloping onward, toward something...
-**Sancho:** ... but I was only going in circles.
-**Sancho:** I am but a hollow shell, a mere vestige of a thing, trapped on a carousel to nowhere...
-**Sancho:** A madwoman slumbering in a sweet dream of galloping astride a steed across a vast field, feeling the cool breeze against her face...
-**Dante:** Don Quixote...
-**Dante:** You can still hear me, can't you?
-**Dante:** Don't listen to him. Please, you're...
-**Sancho:** No. She is no more. That person you once knew is dead.
-**Dante:** ......
-**Sancho:** Perhaps I wished that... 'Don Quixote' would forget I ever existed.
-**Sancho:** Yet I am returned here.
-**Sancho:** So that I may never forget what I am again.
-**Sancho:** So that I may pronounce the dream ended.
+**Sancho:** …
+**Don Quixote:** Nicolina… Curiambro… Dulcynea…
+**Don Quixote:** Nie wiem, czy ktokolwiek kochał mnie kiedyś z całych sił tak jak oni.
+**Don Quixote:** Sancho, teraz szarżuj.
+**Don Quixote:** Jak dawniej… kiedy pokonaliśmy olbrzymów…
+**Don Quixote:** Atakuj wrogów z sercem, które nie zna strachu…
+**Sancho:** …
+**Sancho:** Ach… rozumiem…
+**Sancho:** Myślałam, że pędzę gdzieś konno…
+**Sancho:** …a ja tylko kręciłam się w miejscu.
+**Sancho:** Jestem tylko śladem. Śladem na drewnianym koniku, który kręci się w kółko…
+**Sancho:** …śladem, który tylko śnił sen o koniu, co odbija się od ziemi i rozcina wiatr…
+**Dante:** Don Quixote…
+**Dante:** Wciąż mnie słyszysz, prawda?
+**Dante:** Nie wolno ci go słuchać, przecież ty…
+**Sancho:** Nie. Tamtej, którą znaliście, już tu nie ma.
+**Dante:** …
+**Sancho:** Może… chciałam, żeby “Don Quixote” o mnie zapomniała.
+**Sancho:** Ale oto wróciłam.
+**Sancho:** Żeby już nigdy nie zapomnieć, kim jestem.
+**Sancho:** Żeby oznajmić, że sen dobiegł końca.
 
 ### Etap 7-9 · Gdzie zapada rozstrzygnięcie w sprawie obławy nieustraszonych Fikserów
 
@@ -3635,322 +3639,324 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Sansón:** …….
-**Sansón:** So what happened to them, you ask?
-**Sansón:** Let us watch how this tale plays out.
-**Ishmael:** She's... really strong... Don— I mean, Sancho, I guess.
-**Outis:** Bloodfiends of La Manchaland have all been significantly weakened due to two-hundred years of imprisonment and the lack of blood.
-**Outis:** But she...
-**Outis:** Looks like... a Second Kindred isn't a foe we can reasonably contend with.
-**Heathcliff:** Well... when have we ever fought anything we can reasonably contend with, eh?
-**Heathcliff:** We'll die, revive, try again, and eventually wear 'er down.
-**Ryōshū:** D.R.D.R. strategy against this one is meaningless.
-**Outis:** ... Even her regeneration is incomparably faster than the one we met aboard the train. We will not win this battle by attrition.
-**Dante:** Are you... going to keep standing in our way?
-**Sancho:** Yes.
-**Sancho:** I will stand in your way.
-**Sinclair:** S-so what? What are you even going to do, huh?
-Sinclair suddenly took a step toward Sancho.
-**Sinclair:** What... do you want to do to La Manchaland...?
-**Sancho:** I will do my Father's bidding and transform it into an image of his design.
-**Sancho:** I'll kill you. Then I'll find more humans to kill. Feed their blood to my Father. Like a good Bloodfiend I am.
+**Sansón:** …
+**Sansón:** I cóż się z nimi stało, zapytają państwo?
+**Sansón:** Przyjrzyjmy się temu w spokoju.
+**Ishmael:** Jest… naprawdę silna… Don… nie, chyba powinnam mówić “Sancho”.
+**Outis:** Tutejsi Krwiopijcy przez dwieście lat nie pili krwi, więc ich siły mocno osłabły.
+**Outis:** Ale tamta…
+**Outis:** Druga krewniaczka… to chyba nie jest przeciwnik na naszą miarę.
+**Heathcliff:** A kiedy to… walczyliśmy z kimś na naszą miarę?
+**Heathcliff:** Zginiemy, ożyjemy, zginiemy, ożyjemy, aż w końcu ją jakoś położymy.
+**Ryōshū:** Z.O.Z.O. tu nic nie da.
+**Outis:** …Regeneruje się o wiele szybciej niż tamten z pociągu. Walka na wyniszczenie niczego tu nie rozstrzygnie.
+**Dante:** Zamierzasz… dalej nas powstrzymywać?
+**Sancho:** Tak, będę…
+**Sancho:** …was powstrzymywać.
+**Sinclair:** T-to… co pani właściwie zamierza?
+Sinclair zrobił krok w stronę Sancho.
+**Sinclair:** Co pani chce zrobić… z tym La Manchalandem…?
+**Sancho:** Poprowadzę go tam, dokąd chce mój Ojciec.
+**Sancho:** Wytępię was, będę zabijać ludzi i karmić Ojca krwią. Jak przystało na Krwiopijcę.
 
 *— W trakcie walki —*
 
-The door is shut.
-Something just occurred to me.
-That a heavy, adamantine door stood between Sancho and I, tightly shut.
-Whatever I said wouldn't reach her, and she had no wish to open the door. We stood there in a stalemate.
-The Sinners would conceal their troubles, shy away from attempts to understand them, but... in the end, they all wanted *something*.
-There was this certain faith that I, as their manager, would be able to do something for them.
-Or at least that they would find their wishes granted at the end of each of their flow.
-Yes. They all had dreams.
-He no longer wanted to be an outcast. She wanted to be special. He wanted to confront his past.
-He wanted to change. She wanted to sail onward, unanchored. He wanted to mend the two hearts broken apart.
-And every time, I reached out. I cried out loud each of their dreams to them, and, with some luck, managed to turn them away from the brink.
-But... to Don Quixote, whose dream has already ended... Only now do I realize that I have nothing to give her, nothing to tell her.
-My role stopped at breaking through each Sinner's barriers to retrieve their lost dreams, squeezing them past the doors to their hearts that remained open still, no matter how narrow the gaps were.
-I have never given them something new to dream about.
-**Dante:** Don... Quixote...
-**Sancho:** I'll tell you again. That is not who I am.
-**Sancho:** That fool who used to twinkle her eyes at you, shoving some ridiculous idea of a dream before you is dead.
-... Has Don Quixote's dream ended?
-Has the dream of the other Don Quixote, who lies there with his body impaled by so many stakes... ended?
-I...
-**Sinclair:** What if the dream still... continues?
+Zamknięte drzwi.
+Nagle przyszło mi to do głowy.
+Że między mną a Sancho, między naszymi słowami, zamknęły się ciężkie, grube drzwi.
+Staliśmy po dwóch stronach drzwi, przez które nie przenikały żadne słowa perswazji i których nikt po drugiej stronie nawet nie myślał otworzyć.
+Dotąd… nawet jeśli Grzesznicy ukrywali swoje sprawy i uciekali przed zrozumieniem… w głębi duszy na coś liczyli.
+Wierzyli, że ja, ich Kierownik, zdołam coś dla nich zrobić.
+Albo że u kresu nurtu spełnią się ich pragnienia.
+Tak, mieli marzenia.
+Gdzieś przynależeć. Stać się kimś wyjątkowym. Zmierzyć się z przeszłością.
+Zmienić się. Nie dać się pogrzebać. Zawrócić serca, które się rozminęły.
+Wykrzykiwałem Grzesznikom te marzenia, przekazywałem im swoje myśli i tak kilka razy… może łutem szczęścia… zdołałem ich zawrócić.
+Ale dopiero teraz pojmuję, że dla Don Quixote, której marzenie już się skończyło, nie mam żadnych słów.
+Bo w gruncie rzeczy tylko wciskałem się w zgubione marzenia Grzeszników i wyciągałem je przez szparę w drzwiach.
+Nigdy sam nie podsunąłem im nowego marzenia.
+**Dante:** Don… Quixote…
+**Sancho:** Powtórzę raz jeszcze… nie jestem nią.
+**Sancho:** Tej, która z błyszczącymi oczami opowiadała ci o swoich niedorzecznych marzeniach, już nie ma.
+…Czy marzenie Don Quixote się skończyło?
+Czy skończyło się też marzenie tamtego Don Quixote, przebitego na wskroś?
+Ja…
+**Sinclair:** Ale… a jeśli to marzenie… wciąż trwa?
 **Dante:** Sinclair…?
-**Sancho:** My dream...
-**Sancho:** It ripened and ripened until the rot set in. Thus it fell to the earth and burst.
-**Sancho:** It is broken. All that remains is the decaying carcass of the dream.
-Sancho's lifeless eyes gaze into the distant hollow, seeing nothing in the futility that extends far beyond the horizon.
-But... Sinclair redirects her gaze toward himself.
-**Sinclair:** La Manchaland manifests to devour humans, yeah... but it eventually disappears again.
-**Sinclair:** Look, on one hand, it's trying to hurt us humans. But on the other hand... it keeps trying to hide away, too.
-**Sinclair:** Even as he lies there, his body torn apart by thousands of stakes... he's been trying.
-**Sinclair:** Perhaps your 'Father'... even he— Maybe he—
-**Sancho:** …….
-**Sinclair:** This... is what I think we must do.
-**Sinclair:** ... We have to go back.
-**Sinclair:** To the birthplace of that dream.
+**Sancho:** Marzenie…
+**Sancho:** Przejrzało i spadło.
+**Sancho:** Nie trwa. Widzę przed sobą tylko szczątki marzenia, które zgniło i pękło.
+Sancho zdaje się wpatrywać mętnymi, martwymi oczami w daleką, bezkresną pustkę.
+Ale… Sinclair znów ściąga jej spojrzenie na siebie.
+**Sinclair:** Jak wiemy, La Manchaland pojawia się przed ludźmi, ale zarazem… znika.
+**Sinclair:** Chce krzywdzić ludzi… ale jednocześnie próbuje się ukryć…
+**Sinclair:** Nawet przebity tymi wszystkimi palami, cały czas… tak robił.
+**Sinclair:** Więc ten pani Ojciec może też…
+**Sancho:** …
+**Sinclair:** To znaczy… ja myślę…
+**Sinclair:** …że musimy tam wrócić.
+**Sinclair:** Do miejsca, w którym zaczęło się całe to marzenie.
 **Dante:** …!
-The tightly shut door suddenly shook.
-And in front of it stood Sinclair.
-A familiar red sign, though incomplete, briefly flickered from his forehead...
-... and a blinding white light surrounded him. Sinclair was...
-**Dante:** The Knight of the White Moon.
-**Sancho:** ... Bari.
-**Don Quixote:** Ba...ri...
-**Don Quixote:** I haven't... uttered that name... in such a long time.
+Nagle odniosłem wrażenie, że szczelnie zamknięte drzwi drgnęły.
+Nie wiadomo kiedy przed drzwiami stanął Sinclair.
+Na jego czole na bardzo krótką chwilę pojawił się niepełny, znajomy czerwony znak…
+…a potem on, promieniejący olśniewająco białym światłem…
+**Dante:** Rycerz Białego Księżyca.
+**Sancho:** …Bari.
+**Don Quixote:** Ba… ri…
+**Don Quixote:** Dawno… nie wymawiałem tego imienia…
 
 #### Pewien zamek: przeszłość
 
-**Don Quixote:** …….
-**Don Quixote** (*Ojciec*): A human. At my mansion.
-**Krwiopijca bijący pokłony** (*Rodzina*): A-apologies, your worship. We should never have let her through, but she... she wields all kinds of fantastical weapons. She demanded to be granted audience with you, Father.
-**Don Quixote:** A Bloodfiend Hunter, are you? And you've managed to break through my Children's vigilance?
-**Don Quixote:** ... I commend your skill, human. It cannot have been easy.
-**Don Quixote:** So, what is it that you seek from this audience?
-**Don Quixote:** Is your wish... to be obliterated without a trace? Or is it to join my Family?
-**Bari:** ... Neither.
-**Bari:** I am here to challenge you to a duel.
-**Don Quixote:** ... A duel.
-**Don Quixote:** I am not like the other Bloodfiends; I have no interest in killing humans for sport.
-**Don Quixote:** However, I am also not so generous a Bloodfiend to let a human who dared to walk into her own doom simply saunter away without consequences.
-**Bari:** Humans and Bloodfiends are at war out there. Did you know that?
-**Don Quixote:** Just a pit fight between unquenchable Bloodfiends and humans who learned to transmute their hatred into delight.
-**Don Quixote:** I care not for such degeneracy.
-**Bari:** Why do you refuse to take a side?
-**Bari:** Should a Family of your might take a side... it would mean the decisive end of the war.
-**Don Quixote:** Haven't I already told you? Or does your fleeting human life require a simpler explanation?
-**Don Quixote:** I would prefer not to dirty my clothes in a pit fight. I refuse to bring myself down to that level.
-**Bari:** ... Is that so.
-**Bari:** I... am here to do one of two things. One, convince you. Or two, should my first option prove unfeasible, slay you.
-**Bari:** Because you are more dangerous than both of them when you're sitting here and doing nothing.
-**Bari:** So, duel me.
-**Bari:** You won't get a chance like this again.
-**Bari:** Because I know exactly what you seek.
-**Don Quixote:** Aha...
-**Don Quixote:** Not even I am privy to that knowledge...
-**Don Quixote:** ... yet a human, who knows me not, who has only met me for the first time today, claims to know that?
-**Bari:** I know you Bloodfiends.
-**Bari:** Those blessed with longer lives than humans, yet cursed to live in greater miseries for every second of that longer life.
-**Don Quixote:** …….
-**Don Quixote:** I just changed the carpets of this hall. I do not wish to dirty it with lowly human blood.
-**Don Quixote:** Leave, and my Children outside this mansion will deal with you.
-**Bari:** Should you employ your Children to kill me...
-**Bari:** You will never learn the source of your suffering. You will remain unchanging, stagnant, steeped in your misery...
-**Bari:** ... until one day, the memory of this moment returns to you as regret.
-**Sancho** (*Rodzina*): ... Father.
-**Sancho:** If you would allow me, I will quietly take care of this interloper.
-**Bari:** Grab your weapon.
-**Bari:** Answer my duel...
-**Bari:** ... and I promise you upon my honor as a Fixer, that I will grant you what you truly seek.
-**Bari:** I can... give you...
-**Don Quixote:** …….
-**Don Quixote:** No human, let alone a Bloodfiend, has ever matched me evenly in strength.
-**Bari:** Then I suppose I shall have the honor of being the first human to do so.
-**Don Quixote:** ... How intriguing.
-**Sancho:** …….
-**Sancho:** The duel continued for three days.
-**Sancho:** Three days without a victor.
-**Sancho:** …….
-**Sancho:** ... Why not take a brief respite?
-**Sancho:** It has been three days.
-**Don Quixote:** ... Three days?
-**Sancho:** Yes, there's been three sunrises and sunsets. I'm quite certain that makes it three days.
-**Don Quixote:** But we are yet to decide a victor.
-**Bari:** ... Too bad.
-**Bari:** At times like these, we must each take enough rest to recover...
-**Bari:** ... and duel again at a later date. I will return.
-**Don Quixote:** You would stop the battle before it ends, allow your enemy to rest... and even promise to reconvene at a later date?
-**Don Quixote:** Who decided that these odd rules would become laws?
-**Bari:** Fixers.
-**Bari:** It's a law of the Fixers.
-**Sancho:** ... Father allowed that human to leave. He did not even sic us Children on her, and that was that.
-**Sancho:** Will you truly let her leave, just like that? A human who so insolently warned *you*, of all Bloodfiends, that she would return?
-**Don Quixote:** …….
-**Don Quixote:** It is their 'law' she says.
+**Don Quixote:** …
+**Don Quixote** (*Ojciec*): Człowiek. W mojej siedzibie.
+**Krwiopijca bijący pokłony** (*Rodzina*): P-przepraszamy… oczywiście to my powinniśmy byli się tym zająć… ale uparła się, że musi stanąć przed samym Ojcem… i przedarła się aż tutaj, wymachując wszelką bronią…
+**Don Quixote:** Łowczyni Krwiopijców? Moje Dzieci nie przepuściłyby cię tak łatwo.
+**Don Quixote:** Chwalę umiejętności, dzięki którym tu dotarłaś, człowieku.
+**Don Quixote:** A zatem, z czym przychodzisz?
+**Don Quixote:** Czyżbyś… chciała zniknąć bez śladu? A może chcesz wstąpić do mojej Rodziny?
+**Bari:** …Ani jedno, ani drugie.
+**Bari:** Przyszłam… wyzwać cię na pojedynek.
+**Don Quixote:** …Pojedynek.
+**Don Quixote:** Nie zabijam ludzi z nudów, jak inni Krwiopijcy.
+**Don Quixote:** Ale nie jestem też Krwiopijcą tak miłosiernym, by puścić wolno człowieka, który sam przyszedł zginąć z mojej ręki.
+**Bari:** Na zewnątrz trwa wojna Krwiopijców z ludźmi. Wiesz o tym?
+**Don Quixote:** To tylko bijatyka w błocie między Krwiopijcami oszalałymi od krwi a tymi, którzy z nienawiści uczynili sobie rozkosz.
+**Don Quixote:** Takie plugastwo mnie nie zajmuje.
+**Bari:** Czemu nie stajesz po żadnej stronie?
+**Bari:** Gdyby Rodzina tak potężna jak twoja opowiedziała się po którejś stronie, losy wojny z pewnością by się przechyliły.
+**Don Quixote:** Przecież mówiłem. Mam ci to wyłożyć prościej, z myślą o krótkim ludzkim żywocie?
+**Don Quixote:** Nie lubię brudzić sobie szat. Nie zamierzam z własnej woli wskakiwać do błotnego dołu.
+**Bari:** …Rozumiem.
+**Bari:** Przyszłam… przeciągnąć cię na swoją stronę albo cię zlikwidować.
+**Bari:** Bo bezczynny… jesteś groźniejszy niż którakolwiek ze stron.
+**Bari:** Więc stań ze mną do pojedynku.
+**Bari:** Szkoda by było odmówić.
+**Bari:** Bo wiem, czego ci trzeba.
+**Don Quixote:** Aha…
+**Don Quixote:** Nawet ja nie wiem, czego mi trzeba…
+**Don Quixote:** …a człowiek, który nigdy mnie nie widział ani nie znał, twierdzi, że wie?
+**Bari:** Znam was, Krwiopijców.
+**Bari:** Istoty, które żyją dłużej niż ludzie, ale są od nich nieszczęśliwsze.
+**Don Quixote:** …
+**Don Quixote:** Dopiero co wymieniłem dywan. Nie chcę go brudzić marną ludzką krwią.
+**Don Quixote:** Zajmą się tobą moje Dzieci, za progiem mojej siedziby.
+**Bari:** Jeśli każesz Krwiopijcom mnie zabić…
+**Bari:** …nigdy się nie dowiesz, skąd bierze się twoje nieszczęście, i przeżyjesz całe życie tak jak teraz…
+**Bari:** …żałując, ilekroć wspomnisz dzień, w którym przyszłam.
+**Sancho** (*Rodzina*): …Ojcze.
+**Sancho:** Ja się nią po cichu zajmę.
+**Bari:** Weź broń.
+**Bari:** Jeśli przyjmiesz moje wyzwanie…
+**Bari:** Przysięgam jako Fikserka, że mogę dać ci to, czego pragnąłeś.
+**Bari:** Ja… mogę ci dać…
+**Don Quixote:** …
+**Don Quixote:** Nie ma człowieka, który zdołałby skrzyżować ze mną broń jak równy z równym. Krwiopijcy, rzecz jasna, też nie.
+**Bari:** W takim razie… będę pierwszym człowiekiem, który ci się przeciwstawił.
+**Don Quixote:** …Robi się ciekawie.
+**Sancho:** …
+**Sancho:** Ta walka trwała trzy dni.
+**Sancho:** I nie wyłoniła zwycięzcy.
+**Sancho:** …
+**Sancho:** …Może Ojciec by już odpoczął?
+**Sancho:** Minęły trzy dni.
+**Don Quixote:** …Minęły trzy dni?
+**Sancho:** Słońce wzeszło i zaszło trzy razy, więc tak.
+**Don Quixote:** Ale zwycięzca jeszcze nie został wyłoniony.
+**Bari:** …Nie ma rady.
+**Bari:** W takich razach obie strony najpierw porządnie odpoczywają…
+**Bari:** …a potem staje się do kolejnego pojedynku. Więc przyjdę jeszcze raz.
+**Don Quixote:** Walka nierozstrzygnięta, a ty dajesz wrogowi odpocząć… i jeszcze umawiasz się na kolejną?
+**Don Quixote:** Dziwne. Kto ustalił takie zasady?
+**Bari:** Fikserzy.
+**Bari:** Takie są zasady Fikserów.
+**Sancho:** …Ojciec naprawdę ją puścił. Nawet nie posłał za nią Dzieci. Po prostu puścił.
+**Sancho:** Naprawdę puści ją Ojciec ot tak? Człowieka, który jeszcze ostrzegł, że wróci?
+**Don Quixote:** …
+**Don Quixote:** Przecież mówi, że takie są zasady.
 
 #### Kilka dni później
 
-**Don Quixote:** Here she is again, Sancho. Go tell her that your Father is indisposed today and has no time to spare for a duel.
-**Sancho:** Go tell her yourself.
-**Sancho:** I am growing tired of this.
-**Don Quixote:** What joy does that woman get out of this altercation? She could have at least had the courtesy to arrive at our gates with hands full of refreshments...
-**Sancho:** How should I know?
-**Sancho:** What I am certain of, is that this intruder will never leave us alone until we open our gates.
-**Don Quixote:** By the... why did I ever agree to something so vexatious?
-**Sancho:** It is about time we put an end to this, Father.
-**Sancho:** I find no joy in telling you this, but...
-**Sancho:** ... It does not befit your reputation to be locked in a duel with a mere human for so long.
-**Sancho:** The other Children are... saying things.
-**Don Quixote:** ... You will understand the pain of dealing with Children when you make Kindreds of your own.
-**Sancho:** How many times have I told you? I refuse to do such a thing.
-**Don Quixote:** How harsh you are.
-**Don Quixote:** Worry not. I intend to put an end to this today. I have been planning to do so for a while.
-**Sancho:** Are you certain that you do not require my assistance?
-**Sancho:** I should be enough to tip the scales in your favor.
-**Don Quixote:** It is all right.
-**Don Quixote:** This is a duel, is it not? A duel must be fair and just.
-**Sancho:** …….
-**Sancho:** Is that not what she said last time, verbatim?
-**Sancho:** Something about the... laws of Fixers.
-**Sancho:** ... So, what exactly are Fixers?
-**Don Quixote:** ... I do not know.
-**Sancho:** That absurd duel continued with no end in sight.
-**Sancho:** And I found myself measuring the time, like some... referee.
+**Don Quixote:** Znowu przyszła, Sancho. Wyjdź i powiedz jej, że Ojciec raczy być zajęty.
+**Sancho:** Czemu Ojciec sam jej tego nie powie?
+**Sancho:** Mnie też to już zbrzydło.
+**Don Quixote:** Co jej się tu tak podoba, że ciągle przyłazi? Jak już ma przychodzić, mogłaby chociaż przynieść pełne ręce przekąsek…
+**Sancho:** A skąd ja mam wiedzieć?
+**Sancho:** Pewne jest jedno: nie odejdą, dopóki im nie otworzymy.
+**Don Quixote:** Ach, cóż za dola mnie spotkała…
+**Sancho:** Czy nie czas już, by Ojciec to rozstrzygnął?
+**Sancho:** Niezręcznie mi to mówić, ale…
+**Sancho:** …nie przystoi Ojcu tak długo mierzyć się z człowiekiem.
+**Sancho:** Inne Dzieci zaczęły szeptać.
+**Don Quixote:** …Gdybyś i ty stworzyła wreszcie rodzinę, zrozumiałabyś mnie. Zrozumiałabyś, jak to jest, kiedy Dzieci przysparzają zmartwień.
+**Sancho:** Ile razy mówiłam? Nie stworzę.
+**Don Quixote:** Okrutna jesteś.
+**Don Quixote:** I tak zamierzałem dziś z tym skończyć.
+**Sancho:** Na pewno nie trzeba Ojcu mojej pomocy?
+**Sancho:** Gdybym stanęła do walki razem z Ojcem, wygralibyśmy bez trudu.
+**Don Quixote:** Nie trzeba.
+**Don Quixote:** Przecież to pojedynek. A pojedynek musi być uczciwy.
+**Sancho:** …
+**Sancho:** Przecież to ona powiedziała ostatnim razem.
+**Sancho:** Kiedy rozprawiała o zasadach Fikserów czy czymś takim…
+**Sancho:** …A właściwie co to jest Fikser?
+**Don Quixote:** …Sam nie wiem.
+**Sancho:** Potem ta głupia walka trwała dalej.
+**Sancho:** W pewnej chwili… przyłapałam się na tym, że mierzę czas. Jak sędzia.
 
 #### Parę dni później
 
-**Sancho:** It is time.
-**Bari:** Phew~ That was close. I thought we'd finally have a victor in this duel.
-**Don Quixote:** ... I would like to ask you something.
-**Bari:** Yeah?
-**Don Quixote:** What, pray... is a Fixer?
-**Don Quixote:** What is this 'Fixer', that has made you so pertinacious and... stubborn?
-**Don Quixote:** You have mentioned their laws on our first bout as well... Is the honor of Fixers so significant that you would wager your life on it?
-**Bari:** ... I can tell you if you want.
-**Sancho:** And they both simultaneously lowered their weapons.
+**Sancho:** Czas minął.
+**Bari:** Fiu~ Niewiele brakowało. Myślałam, że tym razem wreszcie się rozstrzygnie.
+**Don Quixote:** …Chcę cię o coś zapytać.
+**Bari:** O co?
+**Don Quixote:** Czym właściwie jest ten Fikser?
+**Don Quixote:** Nie pojmuję, cóż to takiego, że przez to jesteś taka uparta i natrętna.
+**Don Quixote:** Od początku taka byłaś… Czy bycie Fikserem to tak cenny honor, że przysięgasz na własne życie?
+**Bari:** …Mam ci powiedzieć?
+**Sancho:** A potem oboje jednocześnie odłożyli broń.
 
 #### Znów kilka dni później
 
-**Sancho:** You're looking forward to her arrival now, aren't you? You are *waiting* for her.
-**Don Quixote:** The fault lies with the human. How dare she cut off her story short right at the climax?
-**Don Quixote:** Ah, she's here. She's here! Let her in, will you?
-**Sancho:** …….
-**Sancho:** So what happened to that fool whose rope snapped at that exact moment?
-**Don Quixote:** No, I must know what happened to the siblings first.
-**Bari:** The fool who hung onto a rotten strand of rope fell to the earth, and the siblings lived happily ever after.
-**Don Quixote:** What an exciting tale that was. My hands had grown so sodden from the sheer suspense.
-**Don Quixote:** ... Sancho.
-**Don Quixote:** When did you sidle up so close to our conversation?
+**Sancho:** Teraz to już Ojciec na nią czeka.
+**Don Quixote:** To jej wina. Jak można przerwać opowieść w takim miejscu?
+**Don Quixote:** Jest, jest. Otwórz jej bramę.
+**Sancho:** …
+**Sancho:** To co się w końcu stało z tym, któremu wtedy zerwała się lina?
+**Don Quixote:** Nie, najpierw: co w końcu stało się z rodzeństwem?
+**Bari:** Ten, który chwycił się zgniłej liny, spadł prosto na ziemię, a rodzeństwo żyło długo i szczęśliwie.
+**Don Quixote:** Cóż za pasjonująca opowieść. Aż mi się dłonie spociły.
+**Don Quixote:** Ale, Sancho…
+**Don Quixote:** Od kiedy ty tak blisko stoisz?
 
 #### I znów kilka dni później
 
-**Don Quixote:** Bari, do you recall the place you told me of upon our last meeting?
-**Don Quixote:** This 'amusement park'.
+**Don Quixote:** Bari, pamiętasz to miejsce, o którym mi ostatnio opowiadałaś?
+**Don Quixote:** Park rozrywki.
 **Bari:** Mhm.
-**Don Quixote:** Will you speak to me of it again?
-**Sancho:** Haah... Father, this is the seventh time—
-**Don Quixote:** Yet no books on heroic tales ever mention such a thing as an 'amusement park'.
-**Don Quixote:** Well, then? Tell me, describe the sight.
-**Bari:** Children enter there, holding tightly onto their parents' hands.
-**Don Quixote:** What of their expressions?
-**Bari:** Practically radiant with the happiest, brightest smiles in the world.
-**Bari:** All wear pretty headbands or elaborate masks.
-**Bari:** And they play such catchy, exciting music all year-round.
-**Bari:** People dance to the music, too.
-**Bari:** Its guests are free to do whatever they want.
-**Bari:** Enter a game of marksmanship at the shooting range. Explore a spooky haunted mansion.
-**Sancho:** I... I can't say I get the point of all this.
-**Don Quixote:** What of this... 'ride'?
-**Bari:** This is called a carousel. The visitors each ride upon a steed that goes in circles.
-**Sancho:** They ride on horses only to go in circles? How utterly devoid of meaning.
-**Bari:** And this here is called an 'observation wheel'. Humans use it to view the sights from a higher elevation.
-**Don Quixote:** Not only did they craft a giant, its size thousandfold of humans, but also dare to enter its body? What a splendid method by which one may overcome their fears.
-**Sancho:** You are seriously misunderstanding what this is.
-**Don Quixote:** ... I have conceived an idea most ingenious.
-**Sancho:** ... And this is where you stop listening to him.
-**Bari:** So she says. Should I?
-**Don Quixote:** The pair of you are becoming alike in the worst possible ways.
-**Don Quixote:** ... I wish to build one myself.
-**Don Quixote:** An 'amusement park', where humans and Bloodfiends can happily coexist.
-**Don Quixote:** I shall call it...
+**Don Quixote:** Opowiesz mi o nim jeszcze raz?
+**Sancho:** Haa… To już siódmy raz…
+**Don Quixote:** Ale w żadnej księdze z opowieściami o bohaterach nie ma ani słowa o czymś takim jak park rozrywki.
+**Don Quixote:** No już… opowiadaj, prędko. Jak tam jest.
+**Bari:** Małe dzieci wchodzą tam, trzymając rodziców za ręce.
+**Don Quixote:** A jakie mają miny?
+**Bari:** Oczywiście najszczęśliwsze na świecie.
+**Bari:** Wszyscy chodzą w opaskach na głowach albo w barwnych maskach.
+**Bari:** I przez okrągły rok rozbrzmiewają wesołe piosenki.
+**Bari:** Wszyscy tańczą.
+**Bari:** Każdy może robić, co tylko zechce.
+**Bari:** Strzelać do celu albo wejść do domu strachów.
+**Sancho:** Doprawdy… nie pojmuję tego.
+**Don Quixote:** Opowiedz mi też o tym urządzeniu.
+**Bari:** To karuzela. Każdy siada na koniu i kręci się w kółko.
+**Sancho:** Jaki sens ma kręcenie się w miejscu?
+**Bari:** A to jest diabelski młyn. Wchodzi się do środka i ogląda z góry całą okolicę.
+**Don Quixote:** Nie dość, że zbudowali olbrzyma tysiące razy większego od siebie, to jeszcze własnoręcznie wchodzą do jego wnętrza? Zaiste mądry to sposób na przezwyciężenie strachu.
+**Sancho:** Ojciec chyba grubo się myli.
+**Don Quixote:** Wpadłem na przedni pomysł.
+**Sancho:** …W takich chwilach najlepiej udawać, że się nie słyszy.
+**Bari:** Słyszałeś? To co, udajemy?
+**Don Quixote:** Wy dwie coraz bardziej się do siebie upodabniacie, i to w samych złych nawykach.
+**Don Quixote:** …Ja też chcę taki zbudować.
+**Don Quixote:** Park rozrywki, w którym ludzie i Krwiopijcy mogliby razem być szczęśliwi.
+**Don Quixote:** A nazwę go…
 **Don Quixote:** La Manchaland.
-**Sancho:** Step by step.
-**Sancho:** One.
-**Sancho:** Two.
-**Sancho:** Three. I found myself slowly becoming engrossed in her tales.
-**Sancho:** That is how his dream... became mine...
+**Sancho:** Krok.
+**Sancho:** I krok.
+**Sancho:** I jeszcze krok.
+**Sancho:** Nie wiem kiedy, sama dałam się wciągnąć w te opowieści.
+**Sancho:** Tak marzenie wsiąkło i we mnie…
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Sancho:** But it wasn't long...
-**Sancho:** ... before it was broken and cast aside.
-**Sancho:** Like my Father.
-**Yi Sang:** Yet, there exists an understanding beyond sight.
-**Yi Sang:** Why, why does La Manchaland not exist in perpetuity, but seek to vanish only within hours of its manifestation?
-**Yi Sang:** It can only be your Father's final, lingering conveyance of his will.
-**Sancho:** …….
-**Sancho:** Father gave me Rocinante so that I may embark on an adventure of my own.
-**Sancho:** But none of my tales were real. They were all... fake.
-**Sancho:** Once I drank from the River of Oblivion... once I imprisoned myself in a cell of my own making... I spent day after day immersed in these books of 'Fixers'.
-**Sancho:** And that has tainted my story with vacuous lies and hyperbole.
-**Sancho:** What was it that you have always said to me?
-**Sancho:** That it was about time I woke up from my delusions.
-**Sancho:** Yes. I suppose now is the time I came to my senses.
+**Sancho:** …Ale wkrótce.
+**Sancho:** Zostało złamane i porzucone.
+**Sancho:** Tak jak mój Ojciec.
+**Yi Sang:** Nie wszystko jest takie, jakim się wydaje, mniemam.
+**Yi Sang:** To, że La Manchaland, ledwie się ukaże, zaraz pragnie zniknąć…
+**Yi Sang:** …musi być ostatnią wolą, jaka pozostała twemu Ojcu.
+**Sancho:** …
+**Sancho:** Ojciec dał mi Rosynanta, bym przeżyła przygodę i wróciła.
+**Sancho:** Ale ani jedna z moich opowieści nie była prawdziwa.
+**Sancho:** Kiedy wypiłam wodę z rzeki zapomnienia, zamknęłam się w pokoju, który sama zbudowałam, i bez końca zaczytywałam się w książkach o tak zwanych Fikserach.
+**Sancho:** Dlatego moje opowieści były od początku do końca bzdurą i przechwałkami.
+**Sancho:** Czyż i wy nie powtarzaliście mi zawsze?
+**Sancho:** Żebym się opamiętała.
+**Sancho:** Tak, nadszedł czas, by się opamiętać.
 
 *— W trakcie walki —*
 
-**Sancho:** Why do you persist?
-**Sancho:** You have all told me time and again to come to my senses, have you not?
-**Sancho:** Then why this hypocrisy? Why continue this hopeless, senseless fight?
-**Sancho:** Wake... up... I'm... not the person you once knew.
-I felt as though my clock hands had grown rusted; I couldn't speak. I couldn't say anything.
-What should I do?
-We followed her here to continue her dream, but I don't have anything to offer her. No dreams of my own. No memories of my own. I didn't have anything to share with her.
-Then...
-**Heathcliff:** You were always a right troublemaker, lass... but I always liked your idea of justice, honor... and loyalty. Besides... you'd grown on me...
-**Heathcliff:** ... And now, after all that grandstandin', you're just gonna up and leave us while givin' us that glum, sour-faced look? Think we'll just quietly sit on our arses and accept that?
-**Sancho:** What nonsense are you—
-**Yi Sang:** No more. I do not wish to leave behind any dearest fellow of mine again.
-**Rodion:** Y'know how depressing the bus'll be without you, chiquita? C'mon.
-The Sinners each start chiming in.
-Even though they had already seen her true nature.
-**Sinclair:** Don't you have so many more tales of adventures to share with us?
-**Sinclair:** Come on, tell us more. So many of them got cut short during the bus ride, remember?
-They continue the tale without hesitation, not a trace of fear in their voices.
+**Sancho:** Czemu się nie poddajecie?
+**Sancho:** Przecież to wy kazaliście mi się opamiętać.
+**Sancho:** Czemu ciągniecie tę beznadziejną walkę?
+**Sancho:** Opamiętajcie się. Nie jestem… tą, którą znaliście.
+Jakby wskazówki zegara pokryła rdza, nie mogłem wydobyć z siebie słowa.
+Co robić w takiej chwili?
+Przyszedłem tu za nią, by jej marzenie trwało dalej, ale nie miałem ani marzenia, którym mógłbym się pochwalić, ani wspomnień, którymi mógłbym się podzielić.
+Kiedy tak myślałem…
+**Heathcliff:** Napytałaś nam biedy to tu, to tam… ale to twoje gadanie o sprawiedliwości i lojalności całkiem mi się podobało, mała. No i przywiązałem się…
+**Heathcliff:** A teraz robisz tę paskudną minę i mówisz, że wracasz? Myślisz, że będziemy na to spokojnie patrzeć?
+**Sancho:** Co za bzdury…
+**Yi Sang:** Nie chcę już nigdy odchodzić, zostawiając druha za sobą.
+**Rodion:** Bez Donki w autobusie będzie smętnie i tyle.
+Grzesznicy jeden po drugim zaczynają dorzucać swoje powody.
+Choć widzieli, kim jest Sancho.
+**Sinclair:** Jeszcze… tylu opowieści o przygodach nie słyszeliśmy.
+**Sinclair:** Musi nam pani opowiedzieć więcej. Tyle historii urwała pani w połowie w autobusie.
+Bez cienia strachu podejmują opowieść.
 
 #### Pokład Mephistophelesa: przeszłość
 
-**Don Quixote:** Khaaaa! Quite the thrill this is!!! Now this! Is true adventure!!!
+**Don Quixote:** Kha! Cóż za emocje!!! Czyż to nie jest właśnie przygoda!
 
 #### Wyobrażenie Gregora: przeszłość
 
-**Don Quixote:** There is no cause for hesitation! A true hero succumbs to no hardships!
+**Don Quixote:** Cóż tu rozważać! Prawdziwy bohater nie ugnie się przed żadną przeciwnością!
 
 #### Laboratorium gdzieś w K Corp.: przeszłość
 
-**Don Quixote:** Stop them this instant...! It appalls me greatly to think that one must suffer everlasting sights of despair in captivity for the many...
+**Don Quixote:** Przestańcie… Żeby dla dobra wszystkich ktoś musiał żyć w niewoli, oglądając tylko rozpacz…
 
 #### Lombard: przeszłość
 
-**Don Quixote:** The forces of evil must be uprooted with haste in order to raise the banner of justice high!
+**Don Quixote:** Złe plemię trzeba wyplenić za jednym zamachem, by sprawiedliwość mogła stanąć prosto!
 
 #### Wejście na statek wiertniczy Lobotomy Corp.: przeszłość
 
-**Don Quixote:** Negotiate with a villain such as he...? How...
+**Don Quixote:** Negocjować ze złoczyńcą… jakże to…!
 
 #### Zaułki Dystryktu 10: przeszłość
 
-**Don Quixote:** Hence, onward we travail!
+**Don Quixote:** Zatem naprzód!
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Hong Lu:** Listening to your powerful cries, Don Quixote... they really made me feel like we had the wind at our backs.
-**Heathcliff:** Well, it usually took the wind right outta me, but... oi, I enjoyed a good few of 'em.
-**Ishmael:** You messed up plenty of situations by charging on without looking both ways, but...
-**Ishmael:** ... at least it's better than being wishy-washy about it and constantly flip-flopping your stances.
-**Ryōshū:** I liked your A.C.T.S.
-**Sinclair:** Yeah. You were always the first one to take Actions, Cutting Through the Shit... You'd never let ambiguities stop you.
-**Sinclair:** So this time, shouldn't we...
-**Sinclair:** ... be the ones to take the initiative, to ensure that Don Quixote's adventures don't come to an end...
-**Sinclair:** ... that her tale continues?
-**Meursault:** The question seems to be 'how'.
-**Rodion:** What, are ya gonna beat the sense back into her like back when?
-**Sinclair:** No.
-**Sinclair:** I don't... want Don Quixote to 'come to her senses'.
-**Dante:** ......
-**Outis:** Executive Manager. We... have no way of knowing how many people she has killed in the past merely by existing.
-**Outis:** Will you... embrace her still?
-**Dante:** I'll determine the time to bring her back to her senses.
-**Outis:** No matter what lurks in the pasts of us Sinners...?
-**Outis:** Even... if they have killed hundreds, thousands—no, tens of thousands of innocent people? Will you still... embrace them?
-I looked at Outis.
-She wasn't just talking about Don Quixote. She was—
-**Dante:** As long as they have the will to change, to move forward, I will be there for them.
-**Outis:** …….
-**Outis:** I will remember what you have said here today.
+**Hong Lu:** Kiedy słyszałem te twoje bojowe okrzyki, Don Quixote… sam nie wiem kiedy, przybywało mi sił.
+**Heathcliff:** Mnie tam raczej odbierały siły… ale, no, parę było zabawnych.
+**Ishmael:** Co prawda czasem pchałaś się na oślep i wszystko się plątało…
+**Ishmael:** …ale to i tak lepsze niż ciągłe zmienianie zdania.
+**Ryōshū:** C.Z.S. to coś, co raczej lubię.
+**Sinclair:** Właśnie. Czyny zamiast słów… Zawsze pierwsza wychodziła pani naprzód, kiedy sytuacja była niejasna.
+**Sinclair:** Więc tym razem my…
+**Sinclair:** …żeby przygoda pani Don Quixote jeszcze się nie skończyła…
+**Sinclair:** …żeby opowieść trwała dalej… czy nie powinniśmy wyjść naprzód?
+**Meursault:** Problemem wydaje się to, jak.
+**Rodion:** Co, chcesz ją sprać, aż się opamięta, jak wtedy?
+**Sinclair:** Nie.
+**Sinclair:** Ja wolałbym, żeby pani Don Quixote się nie opamiętała.
+**Dante:** …
+**Outis:** Kierowniku… nie wiemy, ilu ludzi zabiła w przeszłości ta istota.
+**Outis:** Mimo to… Kierownik uważa, że to w porządku?
+**Dante:** Tak.
+**Dante:** Kiedy przyjdzie czas, by się opamiętała… to ja zdecyduję.
+**Outis:** Bez względu na to… jaką przeszłość mają Grzesznicy?
+**Outis:** Nawet jeśli zabili setki, tysiące, dziesiątki tysięcy niewinnych ludzi… Kierownik ich przygarnie?
+Spokojnie przyglądałem się Outis.
+Mówiła nie tylko o Don Quixote, ale…
+**Dante:** Tak.
+**Dante:** Jeśli tylko zdołają iść naprzód, zamierzam to zrobić.
+**Outis:** …
+**Outis:** Zapamiętam to, co Kierownik teraz odpowiedział.
 
 ### Etap 7-36 · Opowieść o wielkim Fikserze, który chciał sięgnąć marzenia
 
@@ -3958,428 +3964,430 @@ She wasn't just talking about Don Quixote. She was—
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Sancho:** The adventure... has ended.
-**Sancho:** And thus, so did my dream.
-**Sinclair:** It's not over yet.
-**Sinclair:** We're pretty major characters in your adventures too, you know?
-**Sinclair:** You can't just... end this story without even asking its cast.
-**Sancho:** So stupid...
-Her words of denial are tinged with something new, something we hadn't heard in what felt like forever.
-Anticipation.
-The door opens ajar.
-A narrow opening, but still an opportunity that Sinclair... and the Sinners gave me.
-I reach out and seize the opportunity through that opening.
-Just as I had always done.
-Just as I had rewound the clock over and over again to not lose them.
-Stage. Narration.
-And La Manchaland with its every move tied to its stage directions.
-I know what to do. The flow I must find, the flow I must hitch myself to.
-**Dante:** However...
-**Dante:** Don Quixote, who despaired that this moment was to be the end of her tale...
-**Dante:** Still refused to give up.
-**Faust:** …….
-**Sancho:** Stop it.
-**Sancho:** I've come back to my senses, woke up from my delusions.
-**Sancho:** You may have once called me Don Quixote... but I am Sancho, now.
-**Sinclair:** ... Don Quixote has never been on an adventure all on her lonesome, however. How could she give up, when she knew they were all counting on her?
-**Rodion:** Yeah! ... Who woulda thunk, that she'd forget something so important—that she had a whopping twelve companions in her story!
-**Gregor:** Well, not every fight ended with a triumphant victory.
-**Ishmael:** But every time they were teetering on the brink of defeat, she'd always shout... 'We shan't ever give up...!'... or something like that, right?
-**Yi Sang:** With every despair, with every moment of dejection from her fellows...
-**Yi Sang:** ... the void of despondency was made whole by Don Quixote's tales of wonder, so that their sights were not to be led astray from their dreamward journeys.
-**Yi Sang:** The tales were so extraordinarily ingenious, and so brilliant that... it gave many the very resolve needed to rise to their feet at their darkest hours.
-**Heathcliff:** …….
-**Heathcliff:** Well... uh... right. And we beat the shite out of countless insane bastards... or 'villains'.
-**Heathcliff:** Fought some poor blokes who were turnin' into bugs... braved all kinds of monsters, too...
-**Ishmael:** Got swallowed by a giant Whale, too.
-**Ryōshū:** A.R.T.
-**Outis:** Yes.
-**Outis:** The adventures aboard that train would also make for quite the tale.
-**Hong Lu:** Oh, and there were bad, no-good people who were trying to take our treasures away from us, too.
-**Hong Lu:** We sure had a lot of close calls.
-**Meursault:** No destination was free of such risks.
-**Rodion:** But hey, in the end, they got their names positively plastered all over the newspaper. Got their names out there like superstars.
-**Faust:** And perhaps... she had more than the twelve companions...
-**Faust:** ... who cheered her on.
+**Sancho:** Przygoda… dobiegła końca…
+**Sancho:** Mój sen też się skończył.
+**Sinclair:** Nie skończył się.
+**Sinclair:** W pani opowieściach o przygodach… my też… jesteśmy ważnymi postaciami.
+**Sinclair:** Bez zgody postaci… opowieść się nie kończy.
+**Sancho:** Bzdury…
+W głosie Sancho, która zaprzecza, pobrzmiewa coś, czego dotąd w nim nie było.
+Oczekiwanie.
+Drzwi się uchyliły.
+Wąska, ale pewna szczelina, którą otworzył Sinclair, którą otworzyli Grzesznicy.
+Wyciągam… rękę i chwytam szansę, która przecisnęła się przez tę szczelinę.
+Tak jak robiłem to zawsze.
+Tak jak cofałem czas… by nie stracić Grzeszników.
+Scena. Narracja.
+I La Manchaland, który poruszał się, jakby im wtórował.
+Wiem, co trzeba zrobić i z jakim nurtem popłynąć.
+**Dante:** Lecz…
+**Dante:** Lecz Don Quixote, która myślała, że to już koniec…
+**Dante:** …nie poddała się.
+**Faust:** …
+**Sancho:** Przestań.
+**Sancho:** Dopiero teraz się opamiętałam.
+**Sancho:** Kiedyś może nazywaliście mnie Don Quixote… ale teraz jestem Sancho.
+**Sinclair:** …Don Quixote nigdy nie wyruszała na przygody sama. Kiedy myślała o towarzyszach, nie mogła się poddać.
+**Rodion:** No właśnie… zapomniała o najważniejszym, wyobrażacie sobie? Że miała aż dwunastu towarzyszy!
+**Gregor:** No… oczywiście nie wygrali wszystkich walk.
+**Ishmael:** A czy nie było takich słów, które wtedy wykrzykiwała najczęściej? “Nie poddawajmy się…!” czy jakoś tak…
+**Yi Sang:** Ilekroć jej przyjaciele tracili ducha…
+**Yi Sang:** …Don Quixote opowiadała im wspaniałe historie, by nie zatracili swych marzeń.
+**Yi Sang:** A historie te były tak wspaniałe i olśniewające… że wielu zdołało znów powstać.
+**Heathcliff:** …
+**Heathcliff:** Ee… no… i jeszcze razem sprali od cholery świrów… znaczy, złoczyńców.
+**Heathcliff:** Bili się z gośćmi, którzy zamieniali się w robale… i z wszelkiej maści potworami…
+**Ishmael:** Byli nawet w brzuchu wieloryba.
+**Ryōshū:** Arcy. Dzieło.
+**Outis:** Tak.
+**Outis:** Nie można też pominąć przygody w pociągu.
+**Hong Lu:** Ach, i… byli nawet źli ludzie, którzy chcieli nam odebrać zebrane skarby.
+**Hong Lu:** Ileż to razy groziło nam niebezpieczeństwo.
+**Meursault:** Nie było celu podróży, na który nie czekałoby niebezpieczeństwo.
+**Rodion:** Ale w końcu… trąbiły o nich wszystkie gazety… zrobili się strasznie sławni.
+**Faust:** Być może… oprócz tych dwunastu towarzyszy…
+**Faust:** …był jeszcze ktoś, kto jej kibicował. Kto wie.
 
 #### Wnętrze opuszczonej latarni morskiej
 
-**Sancho:** To... the most magnificent Fixer... of the Cinq...
-**Sancho:** Thine account was a tale... most moving, a tale that could move mountains...
-**Sancho:** I shall... remember thy tale between every breath... of mine existence...
-**Sancho:** And I... aspire to be... a righteous Fixer of justice... just as thyself.
-**Sancho:** Yes...
-**Sancho:** ... Somehow, I always received replies to my letters... When I didn't even write a proper address on them.
-**Sancho:** Ooooh! Thus cometh a reply!
-**Sancho:** Hm hm, let's see...
-**Sancho:** Dear Don Quixote, who dreameth of becoming a great Fixer.
-**Sancho:** Persevere and enlighten thyself until thou understandest the virtues. Then thou shalt become a Fixer most brave, most magnificent!
-**Sancho:** Thus, thou shalt never give up.
-**Sancho:** For thy dream...
-**Sancho:** ... shall one day be realized, even in the waking world...
+**Sancho:** Do… mości Fiksera… Cinq…
+**Sancho:** Twoja opowieść… prawdziwie… była nadzwyczaj wzruszająca…
+**Sancho:** Ja… wyryję ją sobie w samym szpiku kości… i z nią będę żyć…
+**Sancho:** I ja… tak jak ty… chcę kiedyś… zostać sprawiedliwą Fikserką.
+**Sancho:** Tak…
+**Sancho:** Na te pocztówki… zawsze przychodziła odpowiedź. Choć nawet adresu porządnie nie pisałam.
+**Sancho:** Ooo, przyszła odpowiedź!
+**Sancho:** Hm, hm… zobaczmy…
+**Sancho:** Do Don Quixote, która marzy, by zostać wielką Fikserką.
+**Sancho:** Jeśli będziesz się pilnie doskonalić i pojmiesz, czym są cnoty, pewnego dnia zostaniesz dzielną i wielką Fikserką!
+**Sancho:** Przeto nie poddawaj się.
+**Sancho:** Pewnego dnia… na pewno…
+**Sancho:** …spełnisz swoje marzenie…
 
 #### Na pokładzie Mephistophelesa
 
-**Don Quixote:** Manager Esquire!
-**Don Quixote:** Dost thou carry a dream, Manager Esquire? Verily... I do!!!!!
+**Don Quixote:** Mości Kierowniku!
+**Don Quixote:** Czy ty masz jakieś marzenie, mości Kierowniku? Bo ja… mam!!!!
 
 #### Wnętrze opuszczonej latarni morskiej
 
-**Sancho:** It was you, Bari. All those Fixers who wrote me all those replies... it was you.
-**Sancho:** It was you who delivered all those books to my room.
-**Bari:** Remember? We promised to meet again once each of our adventures are complete...
-**Sancho:** ... and tell one another all about our adventures.
+**Sancho:** To byłaś ty, Bari. Ci wszyscy Fikserzy, którzy wciąż mi odpisywali.
+**Sancho:** I to ty podrzucałaś tu te wszystkie książki.
+**Bari:** Pamiętasz? Kiedy każda z nas skończy swoją przygodę…
+**Sancho:** …znów się spotkamy… i opowiemy sobie nawzajem, co przeżyłyśmy.
 
 #### Pewien zamek: przeszłość
 
-**Bari:** Answer my duel...
-**Bari:** ... and I promise you upon my honor as a Fixer. That I will grant you what you truly seek.
-**Bari:** I can... give you a 'tomorrow'.
-**Don Quixote** (*Ojciec*): You speak in riddles, human.
-**Bari:** Should I consider that a 'yes'?
-**Don Quixote:** Of course not.
-**Don Quixote:** Tomorrow is a promise that does not hinge on your blessing.
-**Bari:** No, no. That's not the tomorrow I'm talking about. I'm talking about the 'tomorrow' you seek.
-**Bari:** You've been living out your days mired in meaninglessness, quietly wasting away inside.
-**Bari:** Drinking human blood, compelled not by your own will but by your sickness. In your countless years of existence...
-**Bari:** ... you've never had any reason to exist, have you?
-**Bari:** But your illness... and this applies to all of your kind... is loneliness.
-**Bari:** It's the kind of suffering you can't weather through by huddling together with your Family in the dark.
-**Bari:** So I offer you this.
-**Bari:** Anticipation for what tomorrow holds.
-**Bari:** In other words... a *dream*.
-**Bari:** I can make you dream.
-**Don Quixote:** …….
-**Bari:** Shout your name out loud if... if you would accept my proposition. Let us give it our all, and may the best warrior claim victory in this singular bout.
-**Don Quixote:** My name... is Don Quixote.
-**Bari:** My name is Bari!
+**Bari:** Jeśli przyjmiesz moje wyzwanie…
+**Bari:** Przysięgam jako Fikserka, że mogę dać ci to, czego pragnąłeś.
+**Bari:** Ja… mogę ci dać jutro.
+**Don Quixote** (*Ojciec*): Mówisz od rzeczy.
+**Bari:** Mogę uznać, że przyjąłeś wyzwanie?
+**Don Quixote:** Gdzieżby.
+**Don Quixote:** Jutro i tak zawsze przychodzi, bez twojej pomocy.
+**Bari:** Nie. Nie mówię o jutrze, które przychodzi, tylko o jutrze, którego szukasz.
+**Bari:** Czułeś, że dzień po dniu żyjesz bez sensu.
+**Bari:** Piłeś ludzką krew, bo tak każe ci choroba, i żyłeś przez niekończące się lata…
+**Bari:** …ale twoje życie nie miało żadnego sensu, prawda?
+**Bari:** Ale wasza choroba to samotność.
+**Bari:** Nie wyleczycie jej, chowając się w ciemności i tuląc się do siebie w rodzinnym gronie.
+**Bari:** Dlatego chcę ci dać…
+**Bari:** …oczekiwanie na jutro, dla którego warto żyć.
+**Bari:** Innymi słowy… sen.
+**Bari:** Mogę sprawić, że znów będziesz śnić.
+**Don Quixote:** …
+**Bari:** Jeśli przyjmujesz moją propozycję… wykrzycz swoje imię, a potem rozstrzygnijmy to jednym ciosem, w który włożymy wszystko.
+**Don Quixote:** Nazywam się… Don Quixote.
+**Bari:** Nazywam się Bari!
 
 #### Wnętrze opuszczonej latarni morskiej
 
-**Vergilius:** You must come with me, for this journey demands your company. In return...
-**Vergilius:** ... when the time is right, the promised timepiece you once heard shall come to be by your side.
-**Vergilius:** Even when you feel like giving up on yourself.
-**Vergilius:** So I promise you this.
-**Vergilius:** That one day, you will return to the beginning of all things...
-**Vergilius:** ... and tell them all about the adventures you've had.
+**Vergilius:** Ta podróż wymaga twojego towarzystwa, więc pójdziesz ze mną. W zamian…
+**Vergilius:** …gdy nadejdzie czas, przybędzie do ciebie obiecany zegar, o którym kiedyś słyszałaś.
+**Vergilius:** Nawet jeśli przyjdzie chwila, gdy zechcesz z siebie zrezygnować.
+**Vergilius:** Obiecuję.
+**Vergilius:** Że pewnego dnia wrócisz do początku…
+**Vergilius:** …i opowiesz o wszystkich przygodach, jakie przeżyłaś, do ostatniej.
 
 #### Na pokładzie Mephistophelesa
 
-**Don Quixote?** (*???*): ... Ah.
-**Don Quixote?:** You are...
+**Don Quixote?** (*???*): …Ach.
+**Don Quixote?:** Ty.
 **Dante:** Don Quixote…
-**Dante:** You call me a 'promised timepiece', then.
-**Don Quixote?:** Indeed... you must be the promised timepiece...
-**Dante:** And I'm here to make good on that promise.
+**Dante:** Wtedy właśnie mnie tak nazwałaś. Obiecanym zegarem.
+**Don Quixote?:** Tak… to ty jesteś obiecanym zegarem…
+**Dante:** Tak, przyszedłem dotrzymać obietnicy.
 **Dante:** Don Quixote…
-**Dante:** That promise to continue your adventure.
-**Don Quixote?:** Has the adventure... ended...?
-**Dante:** No...
-**Sancho:** Is that... true?
-**Sancho:** And the adventure goes on...?
-**Dante:** It goes on.
-**Dante:** Even now, at this very moment.
+**Dante:** Żeby twoja przygoda trwała dalej.
+**Don Quixote?:** Czy przygoda… dobiegła końca…
+**Dante:** Nie…
+**Dante:** Myślę… że jeszcze się nie skończyła…
+**Sancho:** Naprawdę…?
+**Sancho:** Przygoda… się nie skończyła?
+**Dante:** Nie.
+**Dante:** Trwa nawet w tej chwili.
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Don Quixote:** Sancho... why do you return without slaying them...?
-**Sancho:** …….
-**Sancho:** O Father.
-**Don Quixote:** You were always a rebellious Child... unlike my other Children...
-**Don Quixote:** Even before you became my Kindred, you... never once begged me for life. Even... as life began to fade from your eyes...
-**Don Quixote:** And even after I embraced you as my Child... you never once showed me that attachment to life.
-**Sancho:** …….
-**Sancho:** Because... there was nothing to love in that life.
-**Don Quixote:** Then... love this place, won't you?
-**Don Quixote:** They have gone through hell and back, tried all manner of things to break this madman's delusions, to bring me home to where I belong...
-**Don Quixote:** Thus... to me, this woe I suffer is my love, the stakes that impale me are my succor, and the blood of humans they feed me is... my glory.
-**Sancho:** If you were mad, then that very same madness must have taken ahold of me.
-**Sancho:** Your ideas and beliefs, which were indistinguishable from utter insanity at first, slowly took root in the barren, cracked earth that was my heart and began to grow.
-**Sancho:** The times you've spent, the nonsense you've babbled at me as we adventured together only nurtured that hopeless garden.
-**Don Quixote:** Yet my dream... was an abject failure, Sancho.
-**Don Quixote:** You must have seen it yourself, on this journey of yours.
-**Don Quixote:** Was the world you experienced out there... truly righteous, as I had always said? As we had dreamed together?
-**Don Quixote:** Was it as Bari said...? Were Fixers honorable heroes, bastions of justice, willing to sacrifice their lives for the weak and the downtrodden? Was it true, that good eventually triumphs over evil?
-**Sancho:** ... No.
-**Don Quixote:** That is why... all tales are but fabrications.
-**Don Quixote:** I fell off my steed, Sancho. And the shock roused me to the cold waking world...
-**Don Quixote:** And I am... too hurt... too broken... to dream again...
-**Don Quixote:** Thus... my dream... has met its end...
+**Don Quixote:** Sancho… czemu wracasz, nie rozprawiwszy się z nimi…
+**Sancho:** …
+**Sancho:** Ojcze.
+**Don Quixote:** Rzadko kiedy słuchałaś mnie tak, jak mówiłem. Byłaś inna niż reszta Dzieci…
+**Don Quixote:** Nawet zanim stałaś się moją krewniaczką… gdy uchodziło z ciebie życie… ani razu nie błagałaś mnie o ratunek…
+**Don Quixote:** A i potem, gdy przyjąłem cię za swoje Dziecko… ani razu nie okazałaś, że ci zależy na życiu.
+**Sancho:** …
+**Sancho:** Bo w tamtym życiu nie było niczego, co mogłabym kochać.
+**Don Quixote:** W takim razie… pokochaj, proszę, to miejsce.
+**Don Quixote:** Ileż oni się natrudzili, by wyleczyć mnie z obłędu i sprowadzić do domu…
+**Don Quixote:** Dlatego… ten ból mogę uważać za miłość, te pale za pociechę… a krew ludzi, którą mnie karmią… za zaszczyt.
+**Sancho:** Jeśli Ojciec był szaleńcem, to i ja musiałam nim być.
+**Sancho:** Słowa Ojca, jego przekonania, które z początku brzmiały jak brednie… powoli zapuszczały korzenie w moim sercu, wyschniętym na wiór jak spękana ziemia.
+**Sancho:** A czas, gdy Ojciec plótł trzy po trzy podczas naszych przygód, uprawiał tę jałową glebę.
+**Don Quixote:** Moje marzenie… poniosło klęskę, Sancho…
+**Don Quixote:** Przecież sama to widziałaś.
+**Don Quixote:** Czy świat, który poznałaś… był naprawdę sprawiedliwy… taki, jak mówiłem… jak marzyliśmy?
+**Don Quixote:** Czy, jak mówiła Bari… wszyscy Fikserzy chcieli poświęcać się dla słabych, a dobrzy w końcu pokonali złych?
+**Sancho:** …Nie.
+**Don Quixote:** Dlatego… właśnie dlatego wszystkie opowieści są zmyśleniem.
+**Don Quixote:** Spadłem z konia i obudziłem się ze snu, Sancho…
+**Don Quixote:** Jestem zbyt poraniony… by znów marzyć…
+**Don Quixote:** Moje marzenie… dobiegło końca…
 
 ### Etap 7-10 · O sprawie La Manchalandu i niebezpieczeństwach, jakie zrodziło spotkanie z Krwiopijcami
 
 *— W trakcie walki —*
 
-**Don Quixote** (*La Manchaland*): Long have I not set foot upon the earth.
-**Sancho:** Even now, you remain ensnared to your responsibilities, unable to flee!
-**Sancho:** You, who was so free...
-**Don Quixote:** Where must I flee to, then? Enlighten me, Sancho.
-**Don Quixote:** I tipped the scales of that endless war, yet... there was no coexistence to be found at its end.
-**Don Quixote:** With blood, I have created this place, yet no family has found happiness within it.
-**Don Quixote:** I have dreamed, yet the dream only woke me to a heart impaled by stakes and this fetid stench of blood. ***Look at me, Sancho!***
-**Don Quixote:** I am but Don Quixote... La Manchaland's Don Quixote.
+**Don Quixote** (*La Manchaland*): Dawno nie stawiałem kroków.
+**Sancho:** Więc do końca… nie potrafi Ojciec uciec od odpowiedzialności!
+**Sancho:** Ojciec, który był kiedyś tak wolny…
+**Don Quixote:** Sancho, dokąd każesz mi uciekać?
+**Don Quixote:** Przechyliłem szalę wojny, która nie znała końca… lecz współistnienie nie nadeszło.
+**Don Quixote:** Stworzyłem to miejsce z krwi, a jednak żadna rodzina nie zaznała w nim szczęścia.
+**Don Quixote:** Marzyłem, a zostało mi tylko serce przebite palami i gęsta woń krwi. Spójrz na mnie, Sancho!
+**Don Quixote:** Jestem Don Quixote, Don Quixote… z La Manchalandu.
 
 *— W trakcie walki —*
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Sancho:** You've never run from things. You've only had momentary lapses.
-**Sancho:** You, whose very fate is cursed with this sickness...
-**Sancho:** ... were capable of love. Even as your mind ailed from this suffocating, parching thirst...
-**Sancho:** That is why you saved my life from the periphery of death... tried to share your love...
+**Sancho:** Tak. Ojciec nigdy nie uciekał. Tylko na chwilę się potknął.
+**Sancho:** Choć był skazany na życie z chorobą…
+**Sancho:** …nawet w dławiącym pragnieniu myślał o miłości…
+**Sancho:** Dlatego ocalił mnie, gdy umierałam… i chciał dzielić się miłością…
 
 #### Gdzieś pod zgliszczami: przeszłość
 
-**Don Quixote** (*Krwiopijca*): Tell me. Why did you seek death?
-**Sancho** (*???*): Because I wanted to get away from the pain.
-**Don Quixote:** How odd. Don't most humans inflict suffering unto others to be freed from their own?
-**Sancho:** How could hurting others help... when my pain comes from this... endless cold?
-**Don Quixote:** Where's your family? Your siblings?
-**Sancho:** I never had anyone, not even on the day I was born. I've only known... the cold... the loneliness...
-**Sancho:** ... So I want to burn myself to ashes like I was never here.
-**Don Quixote:** Then...
-**Don Quixote:** ... allow me to grant you the will to live.
-**Don Quixote:** The family I shall grant you will forever be by your side. Come with me.
-**Don Quixote:** You may know my name as Quixote.
-**Don Quixote:** Or Don Quixote; 'Don' as the signifier of my nobility.
-**Sancho:** ... and...
-**Sancho:** ... made my heart beat once again...
+**Don Quixote** (*Krwiopijca*): Czemu chciałaś umrzeć?
+**Sancho** (*???*): Bo chciałam uwolnić się od bólu.
+**Don Quixote:** Dziwne. Większość ludzi, żeby uwolnić się od bólu, krzywdzi innych.
+**Sancho:** To niczego nie rozwiąże. Mój ból… bierze się z niekończącego się zimna.
+**Don Quixote:** Nie miałaś rodziny ani rodzeństwa?
+**Sancho:** Od urodzenia byłam sama. Zawsze było mi zimno i samotnie…
+**Sancho:** Dlatego chcę spłonąć, jakby mnie nigdy nie było.
+**Don Quixote:** W takim razie ja…
+**Don Quixote:** sprawię, że nie będziesz już chciała umrzeć.
+**Don Quixote:** Dam ci rodzinę, która będzie z tobą na zawsze. Chodź za mną.
+**Don Quixote:** Nazywam się Quixote.
+**Don Quixote:** A z tytułem na znak szlachectwa: Don Quixote.
+**Sancho:** A także…
+**Sancho:** …sprawił, że moje serce znów zaczęło bić…
 
 #### Wioska Owczych Pastwisk: przeszłość
 
-**Don Quixote:** Sancho. Thus commences our adventure.
-**Don Quixote:** We shall receive no assistance, Bloodfiend or not! This shall be us two against the world.
-**Sancho** (*La Manchaland*): I know.
-**Don Quixote:** I suppose we will encounter many knights on our journey; many of whom shall challenge me to a duel. You will watch my back when the time comes, won't you? You must strike our foes with a heart that knows no fear.
-**Don Quixote:** Ah, and how could I forget? From this moment onward, we must abandon our identities as Bloodfiends as well.
-**Don Quixote:** In other words, we must appear and behave as humans do.
-**Sancho:** ... I know that as well. That is why you have transformed your Rocinante into the shape of a horse, as awkward as it may appear.
-**Don Quixote:** It used to have such a beautiful, flowing mane of blood...
-**Rosynant:** *Whinny*...
-**Don Quixote:** Alas. Even Rocinante finds this appearance unpleasant. Sighing and exhaling, so unlike itself...
-**Sancho:** Do you even know where this elusive 'tavern' is supposed to be?
-**Don Quixote:** Is that not your responsibility to learn of?
-**Sancho:** I've been holed up in that castle for about as long as you have in any meaningful metric. How should I know?
-**Don Quixote:** You are truly impossible. I have not once seen nor heard of a Child who speaks in such an insolent manner to a higher Kindred.
-**Sancho:** I thought we were to appear and behave as humans do? This is supposed to be an adventure, after all.
-**Don Quixote:** Speaking of which, dear Sancho. I have overheard the travelers from earlier, and they say that there is a cave in which a fearsome man-eating bear has made it its home.
-**Sancho:** Really, a *bear*?
-**Sancho:** I can obliterate that poor animal in less than three—
-**Don Quixote:** Oh, please. Where is the fun in that? We shall battle this fell beast like the battles in which the Fixers from the books have struggled so valiantly!
-**Sancho:** Our adventure then... was full of amateurish mistakes and foolhardy confidence, but...
-**Don Quixote:** We shall feast on bear meat as well!
-**Don Quixote:** You have but to imagine the look of shock on Dulcinea's face as we regale her with this tale.
-**Sancho:** A look of disgust would be more accurate.
-**Sancho:** Those were the days when my heart beat more vibrantly than ever before.
+**Don Quixote:** Sancho, oto początek przygody.
+**Don Quixote:** Nikt! Żaden Krwiopijca nam nie pomoże, musimy radzić sobie sami.
+**Sancho** (*La Manchaland*): Wiem.
+**Don Quixote:** Spotkamy wielu rycerzy. Pewnie ktoś wyzwie mnie na pojedynek. Wtedy będziesz osłaniać mi plecy, zrozumiano? Trzeba atakować z sercem, które nie zna strachu.
+**Don Quixote:** I jeszcze jedno: od tej chwili musimy się też wyrzec tego, że jesteśmy Krwiopijcami.
+**Don Quixote:** To znaczy, mamy udawać ludzi.
+**Sancho:** …Wiem. Właśnie dlatego Ojciec zmienił swojego Rosynanta w konia, choć wyszło to dość nieporadnie.
+**Don Quixote:** A przecież kiedyś powiewał taką wspaniałą grzywą z krwi…
+**Rosynant:** Pfrrr…
+**Don Quixote:** Widzisz? Rosynantowi tak się nie podoba jego nowy wygląd, że aż wzdycha…
+**Sancho:** A czy Ojciec w ogóle wie, gdzie jest ta gospoda?
+**Don Quixote:** Czyż to nie ty masz się tego dowiedzieć?
+**Sancho:** Ojciec i ja siedzieliśmy zamknięci w zamku tak samo długo, skąd niby mam wiedzieć?
+**Don Quixote:** Doprawdy… Nie widziałem jeszcze Dziecka, które odzywałoby się tak bezczelnie do wyższego krewniaka.
+**Sancho:** Czy nie kazał mi Ojciec myśleć jak człowiek? Przecież to przygoda.
+**Don Quixote:** Ale, Sancho, słyszałem, co mówili ci przechodnie: podobno przy tamtej jaskini grasuje niedźwiedź ludojad.
+**Sancho:** Niedźwiedź?
+**Sancho:** Coś takiego? Jakbym tylko chciała… to szczerze, w trzy sekundy…
+**Don Quixote:** Zamiast kończyć tak nudno, czyż nie lepiej walczyć, jak przystało na Fiksera, hm? Jak w tych książkach, wiesz.
+**Sancho:** Zaiste, tamte przygody były… nieporadne i lekkomyślne, lecz…
+**Don Quixote:** Spróbujemy też niedźwiedziego mięsa.
+**Don Quixote:** Wyobrażasz sobie, jak się skrzywi Dulcynea, kiedy jej o tym opowiemy?
+**Sancho:** To nie będzie grymas, tylko pogarda.
+**Sancho:** To były dni, w których serce biło mi mocniej niż kiedykolwiek…
 
 #### Pewien zamek: przeszłość
 
-**Don Quixote:** The night approacheth with great haste;
-**Don Quixote:** Yet thou shalt hew open a path, cleaving the shadows in twain.
-**Don Quixote:** With the blessings and approval of our family of which there is no equal,
-**Don Quixote:** Challenge and vanquish all things perilous.
-**Don Quixote:** And at last—reach true happiness.
-**Don Quixote:** Thus how indubitable.
-**Don Quixote:** The magnificence with which mine ingenious adventures of to-day shall shine.
-**Bari:** Which is... our adventure, as well.
-**Bari:** You remember the words, right? A Fixer must maintain a head clear of corruption, speech free of deceit, and conduct guided by clemency.
-**Bari:** Show courage in adventure, and bear pain in suffering.
-**Bari:** And pray, forget not the mercy for the downtrodden...
-**Bari:** ... and last but not least...
-**Don Quixote:** ... Pursue your dream, even if it means wagering your life in the chase.
-**Bari:** And we'll return here and talk all about it, no matter how many moons it takes.
-**Bari:** About all the wonderful adventures we've undertaken.
+**Don Quixote:** Choćby noc nadciągała w pośpiechu,
+**Don Quixote:** przetnę ten mrok i ruszę naprzód,
+**Don Quixote:** z błogosławieństwem i łaskawym przyzwoleniem rodziny, jakiej drugiej nie ma na świecie,
+**Don Quixote:** wszelkie niebezpieczeństwa przemogę
+**Don Quixote:** i szczęścia dosięgnę;
+**Don Quixote:** przeto nie masz wątpliwości,
+**Don Quixote:** że i dziś czeka mnie przygoda nad przygodami.
+**Bari:** I… że to także nasza przygoda.
+**Bari:** Pamiętacie, prawda? Fikser ma mieć czyste myśli, szczerą mowę i wielkoduszne czyny.
+**Bari:** W przygodzie odwagę, w trudach wytrwałość.
+**Bari:** Dla potrzebujących miłosierdzie.
+**Bari:** A na koniec…
+**Don Quixote:** Choćby za cenę życia, gonić za marzeniem.
+**Bari:** A potem wrócić tutaj i opowiedzieć sobie nawzajem wszystko, do ostatka.
+**Bari:** O drodze, którą każde z nas przeszło.
 
 #### Głębia Jaźni - Oko La Manchy
 
-**Sancho:** Even if I were to lose my mind...
-**Sancho:** Even if all this is just a fake steed running in circles on a carousel… I don’t want to stop...
-**Don Quixote:** Even if it means that you must struggle against this incurable disease? Even if you must stand against your own blood, your Father?
+**Sancho:** Choćby mówiono, że postradałam rozum…
+**Sancho:** Choćbym siedziała na koniu, który kręci się w miejscu… chcę pędzić dalej…
+**Don Quixote:** …Nawet wbrew tej nieuleczalnej chorobie i Ojcu, z którym łączy cię krew?
 
 *— W trakcie walki —*
 
-The powerful deluge of blood rips through the Sinners like blades through paper.
-**Sancho:** …….
-**Don Quixote:** What shame.
-**Don Quixote:** You used to make me lances that were much more graceful than this.
-**Don Quixote:** Yet... this holds more than enough power to destroy that feeble timepiece of yours.
-He launches a lance of blood at me with his inhuman strength.
-I instinctively knew that the spear was to be my demise.
-And... I couldn't help but avert my eyes from the impending doom.
-I guess... we never had a chance to begin with...
+Krew porywa Grzeszników i bezradnie ich rozrzuca.
+**Sancho:** …
+**Don Quixote:** Szkoda.
+**Don Quixote:** Kopie, które dla mnie robiłaś, nie były tak toporne.
+**Don Quixote:** Ale… ta wystarczy, by roztrzaskać twój wątły zegar.
+Kopia z krwi mknie prosto na mnie.
+Nie trzeba się zastanawiać, by poczuć, że kryje się w niej niszczycielska siła.
+Przeczuwając koniec, spuściłem głowę.
+Czyli jednak… to był wróg nie do pokonania…
 **Dante:** …!
-**Sancho:** Didst thou not say...
-I look up at the sudden upbeat, cheerful voice.
-There stood Sancho, standing tall even as her body was torn by the brutal, sanguine lance.
-Unbroken and bold, unyielding before the First Kindred's insurmountable might.
-**Sancho:** ... that thou shalt decide the time for me to come to my senses?
-It's the same back I always saw scampering toward inevitable trouble whenever something interesting was happening.
-The same silhouette of the troublemaker who always appeared so small to me.
-But at this very moment, her familiar and reassuring shadow felt so much larger—infinitely larger as she stood in front of me.
-So I call to her in a name I never thought I would get another chance to repeat.
-**Dante:** Don... Quixote.
-**Don Quixote:** It is unfortunate that you now protect them with your back that once shielded me.
-**Don Quixote:** ... But I am proud that you stopped my lance.
-**Don Quixote:** Yet... what will you do now, Sancho?
-**Don Quixote:** Your strength must be spent after such a mighty feat.
-**Sancho:** I intend to fight still. This is not the end.
-**Don Quixote:** ... Even if it is not by my hand, even if it is not this day when your adventure ends...
-**Don Quixote:** ... this sickness will inevitably drag you off that steed.
-I couldn't see Don Quixote's expression from where I was.
-Even still...
-**Sancho:** I know that.
-**Sancho:** Even still.
-**Sancho:** ... though to some, I may only appear to be playing a character...
-**Sancho:** ... though I may never truly reach my destination...
-She was incandescent, like a brilliant star twinkling in the night sky.
-**Sancho:** ... should I persevere to walk the journey of my own choosing...
-**Sancho:** ... and continue this tale...
-That very brilliance compelled me to reach out and hope.
-**Sancho:** Then that shall be my... your dream.
-Let that star...
-... shine ever brighter...
-**Dante:** So don't hesitate. Go—walk the journey of your own choosing.
-**Sancho:** ... I shan't be long.
+**Sancho:** O tym, kiedy czas skończyć…
+Na dźwięk jasnego głosu podniosłem głowę.
+Tam, poharatana do cna, a jednak w niczym nieugięta,
+stała dumnie Sancho, która zatrzymała kopię.
+**Sancho:** …czyż nie rzekłeś, że to ty zdecydujesz…
+Ta, która zawsze pierwsza biegła tam, gdzie działo się coś ciekawego.
+Widzę przed sobą drobniutkie plecy, które wiecznie pakowały się w kłopoty.
+Na ten znajomy, a zarazem bezgranicznie wielki widok
+znów powtórzyłem imię, którego, jak sądziłem, nigdy już nie wymówię.
+**Dante:** Don… Quixote.
+**Don Quixote:** Szkoda, że plecami, które niegdyś osłaniały mnie, osłaniasz teraz innych.
+**Don Quixote:** Ale zatrzymałaś moją kopię. Jestem z ciebie dumny.
+**Don Quixote:** Ale… co teraz zamierzasz, Sancho?
+**Don Quixote:** Nie zostało ci już chyba sił, by mnie powstrzymać.
+**Sancho:** Zamierzam walczyć dalej. Bo to jeszcze nie koniec.
+**Don Quixote:** …Nawet jeśli to nie ja zakończę tu twoją przygodę,
+**Don Quixote:** choroba kiedyś i tak zrzuci cię z konia.
+Nie widziałem, jaką minę miał Don Quixote, gdy to mówił.
+Mimo to…
+**Sancho:** Wiem.
+**Sancho:** Mimo to.
+**Sancho:** Nawet jeśli dla kogoś to tylko przedstawienie…
+**Sancho:** Nawet jeśli nigdy nie dotrę do celu…
+Jej lśniące plecy były jak gwiazda.
+**Sancho:** …jeśli choć tak będę iść w stronę, w którą chcę żyć…
+**Sancho:** …i opowieść potrwa dalej…
+Nie wiedząc kiedy, wyciągam rękę, by jej dosięgnąć, i myślę:
+**Sancho:** To będzie moje… i Ojca marzenie.
+Niech ta gwiazda…
+…świeci jeszcze jaśniej…
+**Dante:** Ja oświetlę ci drogę.
+**Dante:** Więc możesz iść. W stronę, w którą chcesz żyć.
+**Sancho:** …Wrócę rychło.
 
 *— W trakcie walki —*
 
-**Don Quixote:** …….
-**Don Quixote:** Sancho... I have conceived... an idea most ingenious...
-**Sancho:** What... is it this time...?
-**Don Quixote:** Alas, it appears that we are not availed the benevolent, mediating force of Bari to quell our quarrels. Then I suppose we are at an impasse, want of a better mediation...
-**Don Quixote:** … than one wrought by force.
-**Don Quixote:** Let us test our mights in a duel; in a singular bout of our lances.
-**Don Quixote:** Come, now. Let us give it our all...
-**Sancho:** …….
-**Sancho:** ... Is there no other way?
-**Don Quixote:** This momentum, this responsibility of mine to perpetuate the festival, to provide my Family with what they yearn for... it cannot be stopped.
-**Don Quixote:** This carousel by the name of La Manchaland… whirls too swiftly for me to dismount, even as it remains anchored in place.
-**Don Quixote:** Yet, if you could shatter the burden of my nature, my responsibilities... would that not prove your dream mightier than the weight of my duty?
-**Don Quixote:** Show me. Demonstrate before me the strength of thy dream, the grandeur of it.
-**Sancho:** Still... so... ridiculously juvenile...
-**Don Quixote:** How many times must I tell you that it is that very ridiculous juvenility that gives color to life?
-**Sancho:** …….
+**Don Quixote:** …
+**Don Quixote:** Sancho… wpadłem… na przedni pomysł…
+**Sancho:** Co… tym razem…
+**Don Quixote:** Nie ma tu Bari, która by nas rozdzieliła, więc żeby sprawdzić, które z nas ma rację…
+**Don Quixote:** …nie przychodzi mi do głowy nic innego.
+**Don Quixote:** Skrzyżujmy kopie.
+**Don Quixote:** Z całych sił…
+**Sancho:** …
+**Sancho:** Czy naprawdę musimy?
+**Don Quixote:** Za mną stoi rodzina, która mi została… A we mnie wciąż jest dość rozpędu, by dalej urządzać święto, którego tak łakną.
+**Don Quixote:** Karuzela zwana La Manchalandem kręci się tylko w miejscu, ale tak szybko, że niełatwo ją zatrzymać.
+**Don Quixote:** Ale jeśli zdołasz roztrzaskać brzemię mojej natury i powinności, czyż nie dowiedzie to, że twoje marzenie jest silniejsze?
+**Don Quixote:** Pokaż mi, jak potężne i wielkie jest twoje marzenie.
+**Sancho:** Ojciec jest… wciąż… taki dziecinny…
+**Don Quixote:** Czyż nie mówiłem, że im bardziej dziecinne, tym zabawniejsze…
+**Sancho:** …
 
 *— W trakcie walki —*
 
-**Don Quixote:** Does this wheel not remind you of the old war, Sancho?
-**Sancho:** ... The Bloodfiends of the Family with many arms, like windmills?
-**Don Quixote:** Yes, indeed. I remember how hotly my heart beat as I stood against the giantfolk in the field of battle.
-**Sancho:** ... I remember running after you after one of them flung your body far away as a result of you underestimating their might.
-**Don Quixote:** Yet you no longer run after me. Now you stand against me.
-**Sancho:** …….
+**Don Quixote:** Sancho… czy ten diabelski młyn nie przypomina ci dawnej wojny?
+**Sancho:** Ma Ojciec na myśli Krwiopijców z tamtej Rodziny, którzy mieli mnóstwo ramion, jak wiatraki?
+**Don Quixote:** Tak. Jakże biło mi serce, gdy stawałem do boju z tymi olbrzymami.
+**Sancho:** Ojciec się zagapił i poleciał hen daleko, a ja musiałam się namęczyć, żeby go ratować…
+**Don Quixote:** A teraz stoisz nie za mną, lecz przede mną.
+**Sancho:** …
 **Dante:** …!
-**Dante:** D-dodge! O-or raise your guards!
+**Dante:** W-wszyscy, uciekajcie! N-nie, zasłońcie się!
 
 ### Etap 7-36 · Opowieść o wielkim Fikserze, który chciał sięgnąć marzenia
 
 *— Po walce —*
 
-To the shattered ruins of the sanguine lance descends silver-haired Don Quixote.
-**Sancho:** Ahh...
-**Sancho:** Don Quixote...
-In front of him stands Sancho, about to burst into tears.
+Na szczątkach roztrzaskanej kopii z krwi kładzie się Don Quixote o białych włosach.
+**Sancho:** Ach…
+**Sancho:** Panie Don Quixote…
+Naprzeciw stoi Sancho i patrzy na niego z góry, bliska płaczu.
 **Don Quixote:** Quixote.
 **Sancho:** …!
-**Don Quixote:** O Don Quixote...
-**Don Quixote:** You spoke true.
-**Don Quixote:** Your adventures... continue still.
-He grows more faint with every breath. His hand, reaching out toward Sancho, trembles weakly. Death is near.
-Yet his voice, mournful it may be, sounds like it's coming from a happy dream.
-**Don Quixote:** Why don't you take my shoes with you on your adventure...
-**Don Quixote:** And one day, tell me all about it... no matter how many moons it takes...
-**Don Quixote:** Tell me how beautiful, how incandescent it was... The light of your dream, shining from the City skies...
-**Sancho:** The Dream... is ours...
-Don Quixote's eyes close softly upon her reply.
-As though drifting away into a gentle, pleasant dream.
-**Sancho:** ... Thou mayest know my name as Quixote!
-**Sancho:** The righteous Fixer of justice, Don Quixote!
-With that declaration, the lance she had so powerfully raised toward the heavens clatters to the ground.
-**Sancho:** ............
-**Sancho:** Don Quixote...
-Don Quixote falls to her knees and weeps sorrowfully. Red rain falls from the sky, enveloping her.
-**Dante:** La Manchaland... is falling apart...
-She carefully slips her feet into Rocinante.
-... And they fit perfectly onto her feet, like they were made just for her.
-**Sancho:** Allow me to regale thee... that, in this... adventure of mine...
-**Sancho:** Verily, I was blessed with a family of twelve.
-**Sancho:** Together, we have braved and vanquished innumerable foes, our wills entwined as one…
-**Sancho:** We were enactors of justice who have never forsaken hope, not even for a fleeting moment.
-**Sancho:** And at last, I have come to...
-**Sancho:** ... I have come to understand what thou hast dreamed.
-**Sancho** (*La Manchaland*): Thus... I now set off on another adventure to seize that dream that twinkles so far, far above us.
-**Sancho:** 'Tis high time I introduced myself to thee once again.
-**Quixote** (*LCB*): Thou mayest know me... as Quixote.
-**Don Quixote** (*LCB*): Or Don Quixote; 'Don' as a signifier of my nobility.
-**Don Quixote:** I am a Fixer who shall sprint for the dream side by side with thee.
-After some time passed…
+**Don Quixote:** Don Quixote…
+**Don Quixote:** A więc to prawda.
+**Don Quixote:** Twoja przygoda wciąż trwała.
+Gasnący oddech i dłoń, która drży, wyciągnięta ku Sancho, zdają się zwiastować rychłą śmierć, ale…
+…jego głos brzmi, jakby dochodził z rzewnego, a zarazem radosnego snu.
+**Don Quixote:** W butach, które ci zostawiam…
+**Don Quixote:** …opowiedz mi wszystko… do ostatka…
+**Don Quixote:** …jak pięknie… świeciło twoje marzenie na niebie Miasta…
+**Sancho:** To nasze marzenie…
+Słysząc tę odpowiedź, Don Quixote powoli zamyka oczy.
+Jakby śnił piękny sen.
+**Sancho:** Nazywam się… Quixote!
+**Sancho:** Sprawiedliwa Fikserka, Don Quixote!
+Wraz z tym okrzykiem kopia, wzniesiona z całych sił, z brzękiem pada na ziemię.
+**Sancho:** Hyyy… hhh…
+**Sancho:** Panie Don Quixote… hyyy…
+Na Don Quixote, która osunęła się na ziemię i płacze bez cienia godności, zaczyna padać czerwony deszcz.
+**Dante:** La Manchaland… się… rozpada…
+Don Quixote powoli wkłada Rosynanta, którego wcześniej zdjęła.
+…Pasował na nią jak ulał.
+**Sancho:** Jam… na swej drodze…
+**Sancho:** …spotkała rodzinę dwunastu.
+**Sancho:** Razem z nimi… pokonałam niezliczonych wrogów…
+**Sancho:** …czyniłam sprawiedliwość… i ani na chwilę… nie wyzbyłam się nadziei.
+**Sancho:** Aż w końcu…
+**Sancho:** …pojęłam twe marzenie.
+**Sancho** (*La Manchaland*): Teraz… znów wyruszę na przygodę ku temu wzniosłemu, dalekiemu marzeniu.
+**Sancho:** Pozwól, że raz jeszcze się przedstawię.
+**Quixote** (*LCB*): Imię me… Quixote…
+**Don Quixote** (*LCB*): A do tego! Tytuł na znak szlachectwa: Don Quixote.
+**Don Quixote:** Fikserka, która wraz z tobą pogna ku marzeniu.
+Jakiś czas później…
 
 #### Rozpływający się La Manchaland
 
-**Cesara:** Good work, everyone. You certainly did not disappoint.
-**Cesara:** Not only did you successfully destroy La Manchaland...
-**Cesara:** ... you also brought us the carcass of its founder.
-**Vergilius:** …….
-**Vergilius:** You show no wrath. No relief. Or even a look of release.
-**Vergilius:** Do you feel nothing upon the demise of this man who caused the deaths of so many?
-**Cesara:** Hatred... resentment... those emotions will only grow moldy and stuffy. And they'll eventually stand between us and our goals.
-**Cesara:** If I were to make a comparison, I'd say...
-**Cesara:** ... it's more like...
-**Cesara:** ... I'm meeting the protagonist of a fairytale I once read as a child.
-**Vergilius:** ... I'm sure the family of his victims would be very pleased to hear you say that.
-**Cesara:** Oh, didn't I tell you?
-**Cesara:** Two months ago, when La Manchaland suddenly manifested here...
-**Cesara:** I lost one of my closest relatives to the phenomenon.
-**Cesara:** Our family tried all kinds of methods to get them back, but... it was all pointless.
-**Cesara:** Until, one day, I saw a footage of La Manchaland starting to manifest.
-**Cesara:** There's a tale at P Corp. that everyone who's lived here knows. The old, old tale about the Singularity created by P Corp.'s Chief Executive Director.
-**Cesara:** When I watched that video, I suddenly understood that our Singularity is surprisingly similar to La Manchaland.
-**Cesara:** ... I don't suppose any further explanation is necessary.
-**Cesara:** Well, here we are anyway, I suppose.
-**Vergilius:** ... Huh.
-**Cesara:** Anyway... congratulations, mission accomplished. You have your Golden Bough. Let's all celebrate separately, in each of our offices.
-**Faust:** Don Quixote may believe that they are merely collecting Don Quixote's remains, but...
-**Dante:** ... P Corp. isn't going to just stop at collecting his body, are they?
-**Faust:** All further speculation is meaningless, Dante.
-**Faust:** And perhaps, one day, should Don Quixote realize the truth behind the matter, whatever it may be... she may come to resent all those who were involved in the process.
-**Dante:** Do I... have to lie again?
-**Faust:** ... No. I believe that is my weight to bear.
-Just how much...
-... are we sacrificing for the Golden Boughs?
-But...
-I don't want to give up on this adventure just yet.
+**Cesara:** Dobra robota. Nie zawiedli państwo moich oczekiwań.
+**Cesara:** Nie dość, że obława na La Manchaland się powiodła…
+**Cesara:** …to jeszcze z powodzeniem dostarczyli państwo szczątki jego twórcy.
+**Vergilius:** …
+**Vergilius:** Nie widać po pani gniewu ani ulgi, ani choćby odrobiny satysfakcji.
+**Vergilius:** A przecież to on był sprawcą śmierci wielu ludzi w tym Mieście.
+**Cesara:** Gniew, uraza… takie zatęchłe uczucia tylko przeszkadzają w dążeniu do celu.
+**Cesara:** Gdybym miała to do czegoś porównać…
+**Cesara:** …to tak, jakbym spotkała na żywo…
+**Cesara:** …bohatera baśni, o którym słyszałam tylko w dzieciństwie.
+**Vergilius:** …Rodziny ofiar, gdyby to usłyszały, pewnie by oniemiały.
+**Cesara:** Ach, czy nie wspominałam o tym?
+**Cesara:** Dwa miesiące temu… kiedy La Manchaland nagle się pojawił…
+**Cesara:** …jeden z moich bliskich krewnych też był wśród zaginionych.
+**Cesara:** Cała rodzina próbowała go odnaleźć wszelkimi sposobami… ale bez skutku…
+**Cesara:** Aż pewnego dnia zdobyłam nagranie, na którym widać, jak powstaje La Manchaland.
+**Cesara:** Historia, którą zna każdy, kto mieszkał w P Corp. Osobliwość, którą dawno temu stworzył prezes P Corp.
+**Cesara:** Wtedy pojęłam, że ta Osobliwość zdumiewająco przypomina La Manchaland.
+**Cesara:** Resztę chyba nie muszę dopowiadać.
+**Cesara:** Tak czy inaczej, oto jesteśmy.
+**Vergilius:** …Ha.
+**Cesara:** Gratuluję zdobycia Złotej Gałęzi. Toast wzniesiemy każdy u siebie w firmie.
+**Faust:** Don Quixote sądzi, że chodzi tylko o przejęcie szczątków Don Quixote, ale…
+**Dante:** P Corp. pewnie nie poprzestanie na przejęciu szczątków, prawda?
+**Faust:** Dalej zostają już tylko jałowe domysły, Dante.
+**Faust:** A kiedyś, gdy Don Quixote się o tym dowie, może mieć żal do wszystkich, którzy byli w to zamieszani.
+**Dante:** Znowu… będę musiał kłamać?
+**Faust:** …Nie. Uważam, że to brzemię powinnam wziąć na siebie.
+Ile my za te Złote Gałęzie…
+…tak naprawdę oddajemy w zamian?
+Ale…
+Nie chciałem jeszcze rezygnować z tej przygody.
 
 #### Na pokładzie Mephistophelesa
 
-**Don Quixote:** …….
-Don Quixote chose to remain in this stageplay.
-With the knowledge that she is an actor playing a role.
-**Don Quixote:** Prithee, regard me not with such an expression.
-**Dante:** I... don't have a face, let alone an expression.
-**Don Quixote:** All of existence, from the swaying flowers in the meadows to the rolling pebbles in a stream... has expressions.
-What expression did she read from me, I wonder.
-**Don Quixote:** I beseech thee, smile.
-**Don Quixote:** For all of this is but a merry dream.
-No one thinks about what awaits them at the end of the journey when embarking on an adventure.
-But that unknown future, twinkling so tantalizingly...
-... is what inevitably draws us to venture toward them.
-So...
-... I guess I'll smile, like Don Quixote asked me to.
-Smile with anticipation for what tomorrow holds.
+**Don Quixote:** …
+Don Quixote postanowiła zostać w przedstawieniu.
+Tym razem wiedząc, że jest aktorką.
+**Don Quixote:** Nie patrzże na mnie z taką miną.
+**Dante:** Czy ja… w ogóle mam jakąś minę?
+**Don Quixote:** Wszelka rzecz na świecie ma swą minę. I kołysany wiatrem kwiat, i toczący się kamyk.
+Jaką minę dostrzegła u mnie Don Quixote?
+**Don Quixote:** Uśmiechnijże się.
+**Don Quixote:** Wszak wszystko to jeno wesoły sen.
+Kto rusza na przygodę, ten nie myśli o jej końcu.
+Bo to, co niewidzialne i nieznane, lśni tak bardzo…
+…że po prostu nie sposób nie iść naprzód.
+Dlatego…
+Może więc się uśmiechnę, jak prosiła Don Quixote.
+Pełen oczekiwania na to, co przyjdzie.
 
 #### W pobliżu placu po La Manchalandzie
 
-**Sansón** (*???*): Thus ends the tale in which they laid claim to another Golden Bough.
-**Demian** (*???*): Mm, it was an interesting tale.
-**Demian:** So, did they manage to tame the bough?
-**Sansón:** They have indeed. I can't help but look forward to what kind of fruit this Golden Bough, steeped in so much struggle and bloodshed, will bear. And at what cost, too.
-**Sansón:** I intend to enjoy this play for a little longer.
-**Sansón:** For I must gaze into the far horizon...
-**Sansón:** ... and shine a light for the blinded, that I may turn them away from the seas they mustn't seek...
-**Sansón:** I will spark the flame again and again should it go out.
-**Sansón:** So that the fallen nebulae's homeward journey to the star may not be veiled in shadows.
-**Sansón:** Once that is over and done with...
-**Sansón:** ... I suppose I shall also become a sovereign of a star, guided to my promised, eternal respite.
-**Demian:** Mhm. When that time comes... we'll all be able to find joy just by looking up at the skies.
-**Demian:** I'll now wait for the sun to set into the gloaming before nightfall.
-**Demian:** Waiting for the sheep one who fell from the skies will draw me.
+**Sansón** (*???*): …I tak oto zabrali ze sobą jeszcze jedną Złotą Gałąź.
+**Demian** (*???*): Tak, to była ciekawa historia.
+**Demian:** A te dzieci oswoiły gałąź?
+**Sansón:** Owszem. Ciekawe, jaką cenę przyniesie i jakim owocem zakwitnie Złota Gałąź, która nasiąkła walką i krwią.
+**Sansón:** Ja popatrzę jeszcze trochę na to przedstawienie.
+**Sansón:** Wpatrując się w daleki horyzont…
+**Sansón:** …bo trzeba zapalać światło, by ślepcy nie wpłynęli na niewłaściwe morze.
+**Sansón:** Ilekroć zgaśnie, zapalę je znowu i znowu.
+**Sansón:** By nie było ciemno, gdy strącone mgławice będą wracać do gwiazd.
+**Sansón:** A potem…
+**Sansón:** …i ja zostanę panem gwiazdy i, jak mi obiecano, zostanę zaprowadzony do wiecznego odpoczynku.
+**Demian:** Tak. Wtedy wszyscy będą się cieszyć, choćby tylko patrząc w niebo.
+**Demian:** A ja poczekam teraz, aż zajdzie słońce.
+**Demian:** Czekając na baranka, którego kiedyś narysuje mi ten, kto spadł z nieba.

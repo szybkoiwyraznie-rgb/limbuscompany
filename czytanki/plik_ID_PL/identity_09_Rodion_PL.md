@@ -40,7 +40,7 @@
 |      000 | Lobotomy E.G.O:: Miecz Hartowany Łzami           | Walpurgisnacht - VI                                 | Przygnębienie     | Ładunek, Zatonięcie    |
 |      000 | Zespół Reniferów 4. Stada R Corp.                | Standard                                            | Przygnębienie     | Ładunek, Zatonięcie    |
 |      000 | Docent fowizmu Serdecznego Palca                 | Season 7: Kumo no ito · oti on akA [Splatanie Nici] | Obżar.            | Krwawienie, Zatonięcie |
-|      000 | Dom Pająków: Piastun z Kciuka                    | Season 7: Kumo no ito · oti on akA                  | Lenistwo          | Oparzenie, Drżenie     |
+|      000 | Dom Pająków: Ojciec Kciuka                       | Season 7: Kumo no ito · oti on akA                  | Lenistwo          | Oparzenie, Drżenie     |
 |      000 | Haute Couture:: Pracownia przeróbek              | Season 8: Punctum                                   | Pycha             | Ładunek, Drżenie       |
 
 ## Profile
@@ -1544,30 +1544,30 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Welcome to the grand Carnival of La Manchaland. ... Will you join us in this... eternal Parade?
-- **Poranne powitanie:** Mm... it's a bit rude of you to visit me so early in the morning, isn't it? You know how bad sunlight is for the skin. ... Let's talk about that plan a bit later. Thinking of Father this early in the morning is... stressful.
-- **Popołudniowe powitanie:** Yeah, it's about time we got started on the Parade prep. ... No, I'll skip lunch. Another hemobar for lunch and I'll... ... I just can't handle it anymore. That we have to subsist on hemobars just to survive. It's... intolerably bad.
-- **Wieczorne powitanie:** The glory of taking center stage, of getting the limelight in the heat of this night is deservedly mine... for how hollow it is. Because I'm just another doll in the Parade. But... once I commit that capital sin... this endless cycle will come to an end.
-- **Rozmowa 1:** ... Oh, sorry. Just the thought of not being a part of the Parade anymore... that alone is too preposterous to even imagine.  Perhaps it will all end should Father return safely with the helm.
-- **Rozmowa 2:** Before I became a Bloodfiend...? Well, I don't quite recall what my life was like then. Maybe I was glad to know that my beauty was to be everlasting. I must not have known then, that eternity could be anything other than sweet.
-- **Rozmowa 3:** My fear, my worst fear... is losing my elegance to that ghastly ugliness of bloodlust. I agree that hemobars were necessary to feed every Kindred, sure. But the core of this problem is, if only Father didn't— ... Haah, can we talk about something else?
-- **Rozmowa po synchronizacji 1:** Take in the raining blood. It's more ecstatically beautiful than colorful explosions of confetti or bright fireworks illuminating the clouds in the night sky. ... We've saddened our Father, but... we're all happy now, aren't we?
-- **Rozmowa po synchronizacji 2:** The Priest always lectures me that enduring the pain is a virtue, but... my virtue lies in beauty. Thus, I always wish nothing but beauty for my Kindreds... and their Children. So... I'm going to stop, now.
-- **Bezczynność:** In this endlessly, this eternally...♬ ♬Blessed Carnival...♬
-- **Synchronizacja:** The Parade will be... different tonight. The real Carnival begins now.
-- **Wybór do składu:** ... Do as you will.
-- **Wejście na etap:** Time to draw blood.
-- **Wybór w walce:** Talking to me in the middle of a Parade isn't so polite, hm?
-- **Rozpoczęcie ataku:** With grace.
-- **Przełamanie wroga:** ... Hideous.
-- **Przełamanie:** Ah... ha ha.
-- **Pokonanie wroga:** Your fountain of blood... How pretty.
-- **Własna śmierć:** Can we... finally come to a stop...?
-- **Udana próba:** Go ask the Barber or the Priest for these menial chores.
-- **Nieudana próba:** ... Wait. Let me try that again.
-- **Zwycięstwo:** Another day floats by. And tomorrow will, too. No ups or downs at all, just a flat circle, going round and round.
-- **Zwycięstwo EX CLEAR:** The fountain of blood burst high into the air, higher than the soaring fireworks. Ahh, no. I shouldn't guffaw so ungracefully. I must remain beautiful... and maintain my dignity as a Second Kindred.
-- **Porażka:** ... Maybe this is a blessing in disguise. I often wondered if anyone would come along to put an end to the Parade. I suppose... I'll rest a little.
+- **Pozyskanie Tożsamości:** Witamy na Karnawale La Manchalandu. …Czy zechcesz dołączyć do niekończącej się parady?
+- **Poranne powitanie:** Hm… Przychodzić tak wcześnie to nieelegancko. Słońce szkodzi cerze. Wiesz przecież. …O tym planie porozmawiamy trochę później. Myśleć o Ojcu od samego rana to ponad moje siły.
+- **Popołudniowe powitanie:** No tak. Pora szykować się do parady. …Nie, ja nie jem. Jeśli od południa będę skubać batoniki z krwi… nie, sama myśl, że mamy się nimi utrzymywać przy życiu… już tego nie zniosę.
+- **Wieczorne powitanie:** Stać w najjaśniejszym miejscu w żarze tej nocy… to rzecz oczywista, a zarazem pusta. Tak naprawdę ja też jestem tylko uwięziona w szeregu. …Ale kiedy już popełnię ten wielki grzech, i ten niekończący się krąg się skończy.
+- **Rozmowa 1:** …Ach, przepraszam. To tak oczywiste, że nigdy się nad tym nie zastanawiałam. Wyobrazić sobie paradę beze mnie… …Gdyby tylko Ojciec wrócił cały i zdrowy z tym hełmem, może wtedy by się to skończyło.
+- **Rozmowa 2:** Zanim zostałam Krwiopijcą… cóż, nie bardzo pamiętam. …Może trochę się ucieszyłam, że ta uroda będzie moja na wieczność. Wtedy pewnie nie wiedziałam, że słowo “wieczność” może smakować nie tylko słodko.
+- **Rozmowa 3:** Boję się… najbardziej boję się tego, że nie zapanuję nad żądzą krwi i stoczę się w obrzydliwość. Zgadzam się, że bez batoników z krwi nie wykarmimy wszystkich krewniaków, ale gdyby Ojciec od początku… haa, zostawmy ten temat.
+- **Rozmowa po synchronizacji 1:** Spójrz na ten krwawy deszcz, czyż nie jest piękny? Ani wirujące konfetti, ani fajerwerki haftujące nocne niebo nie zachwycą tak jak on. …Zasmuciliśmy Ojca, ale w końcu dzięki temu wszyscy jesteśmy szczęśliwi. Prawda?
+- **Rozmowa po synchronizacji 2:** Proboszcz mówi, że cierpliwe znoszenie bólu to cnota… ale moja cnota to piękno. I chcę, żeby moi krewniacy… i ich dzieci też zawsze byli piękni. Dlatego… mam zamiar z tym skończyć.
+- **Bezczynność:** Trwający wiecznie…♬ karnawał błogosławieństwa…♬
+- **Synchronizacja:** Dzisiejsza parada będzie trochę inna… bo zaczyna się prawdziwy Karnawał.
+- **Wybór do składu:** …Niech będzie.
+- **Wejście na etap:** Pora zakosztować krwi.
+- **Wybór w walce:** W trakcie parady lepiej mnie nie zagadywać, prawda?
+- **Rozpoczęcie ataku:** Z godnością.
+- **Przełamanie wroga:** …Obrzydliwe.
+- **Przełamanie:** Ach… ha, ha.
+- **Pokonanie wroga:** Śliczna ta twoja krwawa fontanna.
+- **Własna śmierć:** Czy to… wreszcie koniec…
+- **Udana próba:** Takie rzeczy zlecaj Balwierzowi albo Proboszczowi.
+- **Nieudana próba:** …Chwileczkę. Spróbuję jeszcze raz.
+- **Zwycięstwo:** Kolejny dzień za nami. Jutro… będzie tak samo. Bez wzlotów i upadków, tylko niekończące się krążenie w kółko… dzień za dniem.
+- **Zwycięstwo EX CLEAR:** Krwawa fontanna wystrzeliła wyżej niż fajerwerki. Ach, nie. Nie wolno się tak głośno śmiać. Nie stracić urody i… godności Drugiej krewniaczki.
+- **Porażka:** …Może to i dobrze. Czasem chciałam, żeby ktoś wreszcie zakończył paradę. Odpocznę… chwilę.
 
 ### 000 Wataha Heishou - Gałąź Si — Rodion
 Season 6: Zàng Huā Yín · Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.
@@ -1696,30 +1696,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozerwanie],
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** I did everything as I was told... I was fiercely loyal... so... why wasn't it me?
-- **Poranne powitanie:** Sun's up, gotta keep m'lord updated. Fuhu, he's gonna love me for it.
-- **Popołudniowe powitanie:** Once I took the Si Bolus, I lost most of my sense of taste... but hey, I can still enjoy the texture.
-- **Wieczorne powitanie:** I like nights. I get tons 'o missions, and there's always a chance an assassin for me to dramatically defeat might sneak in... If I defeat 'em right as the big shots' eyes are on me... Heh, no better way to make a name for myself, right~?
-- **Rozmowa 1:** Ya know something? If these lords have surplus claims to the Heishou, they can either give them up or pay up an equivalent value for a single beast... to release a member of the Pack. It means there’s a chance that I don't have to be this kind of featureless silhouette of an animal anymore.
-- **Rozmowa 2:** A Heishou's loyalty is to the title of the lord, not to the one who wears it. Heard that more times than I can count. But... how could I hope to free myself from this slough and really shine without showing some loyalty to the person who holds my leash? I need 'em to help me molt, after all.
-- **Rozmowa 3:** It's disgusting and ugly, isn't it? It gets worse with time. I'm going to be like the other snakes, like the other beasts of the Heishou Pack... becoming numb to everything.
-- **Rozmowa po synchronizacji 1:** I-I'm okay. I gave it some thought last night, and... I think it's better to stay leashed as a Heishou. I mean, even if I were to be freed, what other prospects do I have? Get killed after getting dragged into some random, unrelated conspiracy? Besides, our last lord wasn't all that, was he? I'm... too good for him.
-- **Rozmowa po synchronizacji 2:** The Family Hierarch candidates are a bunch of drama queens who act like they got dealt the worst possible hand in life. I mean, those rich kids have everything—silken clothes, good food... what more could they want? Backstreets people got dealt the same shitty hand. All the downsides of living here where life is precarious... except, instead of luxuries, they get tattered rags and starving stomachs.
-- **Bezczynność:** That makes it eighty missions... Just a few more, and I won't have to live like some animal anymore.
-- **Synchronizacja:** Didya see that? Doubt ya did... A crooked snake whips faster than the speed of sound, you know.
-- **Wybór do składu:** Wait! I'll take this mission. Is that okay with ya?
-- **Wejście na etap:** You won't find a better snake for this job~
-- **Wybór w walce:** Didya call, m'lord? Feel free to summon me for anything ya need.
-- **Rozpoczęcie ataku:** Let's sink our fangs into that thing.
-- **Przełamanie wroga:** My, did I catch ya off guard?
+- **Pozyskanie Tożsamości:** Zrobiłam każde zadanie… byłam wierna do końca… więc czemu… nie ja?
+- **Poranne powitanie:** Już jasno, trzeba iść z meldunkiem do pana. Hi, hi, znowu mnie pewnie obsypie pochwałami, co?
+- **Popołudniowe powitanie:** Odkąd łyknęłam pigułkę Si, wszystko smakuje jak woda… Ale jedzenie, które fajnie chrupie, chyba dalej mnie cieszy.
+- **Wieczorne powitanie:** Ja tam lubię noc. Zadań jest od groma, a jak jeszcze przypadkiem odeprzesz napaść wroga… nie ma lepszej okazji, żeby wpaść w oko komuś wysoko postawionemu~
+- **Rozmowa 1:** Wiesz co? Jak komuś zostało dużo praw własności do Heishou i się z nich zrzeknie albo zapłaci równowartość… może uwolnić z Heishou jednego członka. Wyrwać go z tej czarnej bestii bez twarzy…
+- **Rozmowa 2:** Heishou są wierni panu, nie człowiekowi. Słyszałam to do znudzenia. Tylko że… żeby zrzucić skórę i bardziej zabłysnąć… trzeba być wiernym człowiekowi. Tylko wtedy ktoś mnie zauważy i wyciągnie.
+- **Rozmowa 3:** Obrzydliwe i szkaradne, co? Z czasem zmieni się jeszcze bardziej. Pomału stanę się jak inne węże, jak inni Heishou, nieczuła na wszystko.
+- **Rozmowa po synchronizacji 1:** N-nic mi nie jest. Przemyślałam to w nocy i lepiej zostać w Heishou. Jak cię wybiorą i odejdziesz, to i tak wplączesz się w jakieś intrygi i umrzesz młodo, mówię ci. Zresztą tamten pan był do niczego. Szkoda mnie było… dla niego.
+- **Rozmowa po synchronizacji 2:** Kandydaci na głowę rodu chyba myślą, że są najnieszczęśliwsi. Urodzili się w wielkich domach, chodzą w jedwabiach, jedzą do syta, co chcą, i co w tym takiego nieszczęśliwego? To, że codziennie ktoś czyha na twoje życie, ludzie z Zaułków w łachmanach i z pustym brzuchem mają tak samo.
+- **Bezczynność:** To osiemdziesiąte… Jeszcze trochę i koniec z życiem bestii.
+- **Synchronizacja:** Widziałeś? Pewnie nie… Wygięty wąż jest szybszy niż dźwięk.
+- **Wybór do składu:** Czekaj! Na to zadanie pójdę ja. Może być?
+- **Wejście na etap:** Do takich zadań z wszystkich węży najlepsza jestem ja~
+- **Wybór w walce:** Wołałeś, panie? Jak czegoś trzeba, mów śmiało.
+- **Rozpoczęcie ataku:** Capnijmy go za gardło.
+- **Przełamanie wroga:** Ojej, zaskoczony?
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** So sloppy.
-- **Własna śmierć:** What... was the point...? All that time... I wasted... for the lord...
-- **Udana próba:** See? I'm better at this than the other snakes.
-- **Nieudana próba:** This... this was just a slip-up, 'kay? I'll do it right next time.
-- **Zwycięstwo:** Great, that's ninety successful missions, fulfilled all their extra requests, too... Maybe my lord'll finally consider me to be his number one gal?
-- **Zwycięstwo EX CLEAR:** Remember the promise ya made, m'lord? Ya know~ ya told me to complete a hundred missions, and you'd... Lord? Don't tell me you already used up all of your claims...? A-are you kidding me...? This isn't what you promised!
-- **Porażka:** ... Looks like this lord's don't got much time left, either. Well, I never expected much from him anyway. I just have to butter up our next lord. And... and one day, I'll...
+- **Pokonanie wroga:** Same dziury w obronie.
+- **Własna śmierć:** Ja… po co… przez cały czas… mojemu panu…
+- **Udana próba:** Widziałeś? Takie rzeczy wychodzą mi lepiej niż innym wężom.
+- **Nieudana próba:** To… drobna pomyłka. Następnym razem na pewno się uda.
+- **Zwycięstwo:** Świetnie. To już ponad dziewięćdziesiąt udanych zadań. Spełniłam też wszystkie dodatkowe prośby… Może teraz pan uzna mnie za ważną zaufaną?
+- **Zwycięstwo EX CLEAR:** Nie zapomniałeś chyba, co mi ostatnio obiecałeś, panie? No wiesz~ że jak wykonam sto zadań… Panie? Chyba nie zużyłeś już wszystkich praw własności…? To niemożliwe… Nie tak się umawialiśmy!
+- **Porażka:** …Ten pan też jest do niczego. No tak. Od początku nie zapowiadał się najlepiej. Wystarczy się podlizać następnemu. A wtedy kiedyś…
 
 ### 000 Lobotomy E.G.O:: Miecz Hartowany Łzami — Rodion
 Walpurgisnacht - VI · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
@@ -2087,30 +2087,30 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** All I had left was the hollow, weathered pride that I was the first one to manage you, and... you'd rather choose that kid...?
-- **Poranne powitanie:** Oh... is it time already? Sorry, I was studying WAW Abnormality management all night, didn't even know it was morning. ... I'll tag in in a minute.
-- **Popołudniowe powitanie:** Welfare team doesn't have any lunch rules. You don't need to ask for my permission to eat, okay? Just go. I'll... just get a sandwich. I've got a lot on my mind and very little appetite.
-- **Wieczorne powitanie:** I look down? Nah, it's gotta be the E.G.O gear... Or, maybe it's just the night getting me all sentimental. Yeah... you know how it is.
-- **Rozmowa 1:** Who's on O-01-73? Um... it's someone else on my team. So they should know better than I do, right? It's just... it's been a while since I managed that Abnormality.
-- **Rozmowa 2:** So about knights. Aren't they kind of depressing? Spending life upholding the laws of God and the pursuit of valor and justice... until one day, this feeling of doubt starts creeping in. What if everything I ever did... didn't actually protect or uphold anything? Then why… why do I even exist?
-- **Rozmowa 3:** I get this idea from time to time. That I got this E.G.O gear not because someone actually acknowledged my skill or anything... but just because I happened to survive long enough. I did everything right. Emotional state analysis, cognitive theory application... everything. If none of that was enough to get her to choose me, then...
-- **Rozmowa po synchronizacji 1:** Yeah... the kid's dead. It probably wasn't your fault. But here you are, wailing with all the despair the world has to offer in your bosom. ... I'm the one who originally managed you, so... I guess you're mine to deal with. Come on... let's go back, O-01-73.
-- **Rozmowa po synchronizacji 2:** All those swords sharpened with your tears... dozens of them... they're hurting everyone. So you don't care if everyone dies, as long as it's not that kid you chose? And you call yourself... a knight? Knights never cry, you said so yourself.
-- **Bezczynność:** ... Mm? O-oh, it's nothing. It's just a thing that happens sometimes. Feeling low over nothing...
-- **Synchronizacja:** I'm going to fight back with those tears and the constellations we extracted from you. It doesn't matter if I was your chosen one or not—I have to carry out the manager's orders.
-- **Wybór do składu:** You need the Welfare Team's help, right?
-- **Wejście na etap:** E.G.O Corrosion rate... acceptable. ... Probably.
-- **Wybór w walce:** Um... can we talk later? I'm feeling a bit low.
-- **Rozpoczęcie ataku:** Keen... and precise.
-- **Przełamanie wroga:** ... Even you must've had someone who cared about you.
-- **Przełamanie:** I swore to protect, but...
-- **Pokonanie wroga:** ... I have a lot to protect, too.
-- **Własna śmierć:** Please... don't wake me up... I... wanna rest.
-- **Udana próba:** See? Trust me... and there'll never be betrayal from me.
-- **Nieudana próba:** Oh... I shouldn't even have tried. Every time I do, it's...
-- **Zwycięstwo:** Nice. Let's clean this place up and go support another hallway that needs our help. Can... somebody else handle the report, please? I just want to rest a little. Ha ha.
-- **Zwycięstwo EX CLEAR:** ... Even I've gotten a lot better than before, I think. Speaking of which, that Abnormality... the kid she blessed is gone, right? ... I wonder if they'll let me manage her again?
-- **Porażka:** I always screw everything up... and in the end, I'll fail to protect anything. Just... just end me, please... So I can't hold a blade ever again.
+- **Pozyskanie Tożsamości:** Została mi tylko nędzna duma, że to ja pierwsza się tobą opiekowałam… a i tak wybierasz… tamtego?
+- **Poranne powitanie:** Ach… to już ta pora? Przepraszam, znowu wkuwałam, jak się opiekować Anomaliami klasy WAW, i nawet nie zauważyłam, że minęła noc. …Zaraz cię zmienię.
+- **Popołudniowe powitanie:** W Zespole Socjalnym każdy je, kiedy chce. Nie musicie mi się meldować, idźcie spokojnie na obiad. Mnie… wystarczy jakaś kanapka. Za dużo myślę, nie mam apetytu.
+- **Wieczorne powitanie:** Wyglądam ostatnio na przygnębioną? Nie. To pewnie dlatego, że na chwilę przesiąkłam tym sprzętem E.G.O… Albo po prostu noc mnie rozkleja. No… pewnie tak.
+- **Rozmowa 1:** Opieka nad O-01-73? Hm… Zajmuje się nią ktoś inny z zespołu. On pewnie wie więcej, nie? Ja… ostatnio w ogóle się tą Anomalią nie zajmowałam.
+- **Rozmowa 2:** Wiesz, ci rycerze. To chyba strasznie smutny fach. Przestrzegać Bożych praw, być mężnym, a przy tym strzec sprawiedliwości… Aż tu nagle przychodzi taka myśl. A jeśli wszystko, co robiłam, tak naprawdę niczego porządnie nie obroniło? To po co ja w ogóle… jestem na tym świecie?
+- **Rozmowa 3:** Czasem tak sobie myślę. Że dostałam ten sprzęt E.G.O nie dlatego, że ktoś docenił moje umiejętności… tylko po prostu dlatego, że długo tu przeżyłam. Analiza stanu emocjonalnego zgodnie z metodą opieki, procedura stosowania teorii poznawczej, wszystko odhaczone. A i tak mnie nie wybrała, więc…
+- **Rozmowa po synchronizacji 1:** No tak… w końcu ten dzieciak zginął. To pewnie nie twoja wina. Ale ty i tak tulisz całą rozpacz świata i tak wyjesz. …To ja się tobą najpierw opiekowałam, więc teraz to ja muszę to załatwić. Chodź… wracamy, O-01-73.
+- **Rozmowa po synchronizacji 2:** Miecze, które wykułaś ze swoich łez, te dziesiątki ostrzy… ranią wszystkich pracowników. Naprawdę… byle nie ten dzieciak, którego wybrałaś, a reszta może zginąć? To ma być… rycerz? Przecież mówiłaś, że rycerz nie płacze.
+- **Bezczynność:** …Hę? A, nie, nic. Czasem tak mam. Niby nic, a chandra…
+- **Synchronizacja:** Stawię ci czoła. Łzami i gwiazdozbiorami, które z ciebie wydobyliśmy. Wszystko jedno, czy mnie wybrałaś, czy nie. Muszę wykonać polecenie Kierownika.
+- **Wybór do składu:** Potrzebna pomoc Zespołu Socjalnego?
+- **Wejście na etap:** Korozja E.G.O… w normie. …Chyba.
+- **Wybór w walce:** Hm… pogadamy później? Teraz mam trochę kiepski nastrój.
+- **Rozpoczęcie ataku:** Ostro… i celnie.
+- **Przełamanie wroga:** …Ciebie też ktoś pewnie kiedyś kochał.
+- **Przełamanie:** Przysięgałam chronić, a…
+- **Pokonanie wroga:** …Ja też mam wiele do obrony.
+- **Własna śmierć:** Nie… budź mnie… Chcę tak… zasnąć.
+- **Udana próba:** No, widzisz? Jak mi zaufasz… nie zawiodę.
+- **Nieudana próba:** Ach… trzeba było w ogóle nie próbować. Znowu tak…
+- **Zwycięstwo:** No i dobrze. Posprzątajmy tu i chodźmy wesprzeć inny korytarz. Raport z tłumienia… zostawiam wam. Ja chcę trochę odpocząć. Ha, ha.
+- **Zwycięstwo EX CLEAR:** …Chyba też jestem dużo lepsza niż kiedyś. A skoro o tym mowa… tamtej Anomalii nie został już nikt, komu dała błogosławieństwo, prawda? …Może znowu dadzą mi się nią opiekować?
+- **Porażka:** Niczego nie umiem zrobić porządnie… w końcu niczego nie obronię. Lepiej już, lepiej… mnie zlikwidujcie… żebym nigdy więcej nie chwyciła miecza.
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Rodion
 Standard · R Corp.
@@ -2257,30 +2257,30 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Uh... Hang on a sec. I just have to top the tree, and... whew, it's done! Isn't it pretty? ... Huh?! We're setting off *now*?
-- **Poranne powitanie:** Days like this, you've gotta be an early reindeer~ We were supposed to go to sleep *after* hanging up the Christmas balls, but with all the sorties and drills... There wasn't even a second to spare. Hey, Ishy, you can start from there and hang the lights~
-- **Popołudniowe powitanie:** Brace your antlers, 'cause we're having the biggest damn turkey for lunch~ Whew, it's the latest gene-jazzed deluxe bird from K Corp., and it costs a whole paycheck~ Man, good thing I wasn't the one who lost that round of rock-paper-scissors. Heheh.
-- **Wieczorne powitanie:** Ugh... Not this again... the turkey I put in the oven is gonna get cold... and now I'll have to peel off all the decos, too...
-- **Rozmowa 1:** Sure, the antlers are killing me, but I'm not gonna take those painkillers 'cause today's the day I uncork that bottle! Believe me~ a nice glass of wine always works better than some stupid pill, okay?
-- **Rozmowa 2:** It's 'cause we look all grumpy, that's why the other packs don't wanna team up with us~ Maybe we can use this chance to cozy up to the others and score a nice friendly dinner too...! ... Oh, so it's not 'cause we're always so sour? They're just scared the mind whip'll zap them...?
-- **Rozmowa 3:** Mmgh, wish they'd let us ditch these battle suits and chill for a bit... This company's no joke with the rules. Well... guess orange and red capes sorta match the holiday mood, huh~
-- **Rozmowa po synchronizacji 1:** Hah~ What. A shit. Show. Why's this stupid bulb flickering now? It's pissing me off! Agh, ngh! How'd these wires get this tangled?! *sigh* Whatever, we gotta go! Mobilize!
-- **Rozmowa po synchronizacji 2:** Ha ha ha. Isn't that convenient? A quick shower with blood, and I don't even need to go out looking for a costume! And with this dangling from my head, we won't even need a tree! And would you look at that! My helmet's all red and glowy! I'm pretty much a holiday reindeer! Ha ha ha...
-- **Bezczynność:** Better not cry, better not cry~ Hah...
-- **Synchronizacja:** ... Yeah, Merry Christmas to us all. Let there be blessings or whatever to all the poor souls working the holy night away.
-- **Wybór do składu:** Condensed electromagnetic wave focus, charged and ready. Ngh.
-- **Wejście na etap:** So it's gonna be cold turkey... for dinner, I mean.
-- **Wybór w walce:** ... Ha ha. Would ya look at that. Everybody's twinkle-twinkle.
-- **Rozpoczęcie ataku:** Why's it gotta be today...? Why's it gotta be just the 4th Pack Reindeer, why's it gotta be *just* me and my roomies for this mission, huh...?
-- **Przełamanie wroga:** Hah, I'll zap you in all the pretty colors. It's the Christmas special.
-- **Przełamanie:** Ngh, nngh...
-- **Pokonanie wroga:** Good kids on the nice list woulda gone easy on you... agh. Too bad we're on the naughty list, huh?
-- **Własna śmierć:** This... is the worst... I'll be one... morbid Christmas tree...
-- **Udana próba:** Bingo! Here's a present for you!
-- **Nieudana próba:** Bzzt! ...Ugh. Yeah, today's not our day, huh?
-- **Zwycięstwo:** 3... 2... 1... And with that, Christmas is officially yesterday... Mission accomplished... and our team's down to 2.
-- **Zwycięstwo EX CLEAR:** Ooh...? Hey, we wrapped that up ahead of schedule! Y-you guys aren't all tuckered out, right? Let's head back for the Christmas feast! We just gotta reheat 'em a little, y'know...! C'mon, move your butts! We still got, like, 3 hours' til Christmas ends!
-- **Porażka:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
+- **Pozyskanie Tożsamości:** Chwi… lę poczekaj. Jeszcze tylko to zawieszę…! Fuu, gotowe. Patrz~ Ładne? …Hę?! Mamy teraz wyruszać?
+- **Poranne powitanie:** W taki dzień trzeba wstać wcześnie~ Właściwie mieliśmy wszystko przystroić wczoraj wieczorem przed snem, ale przez wyjazdy i ćwiczenia nie było czasu, nie? No, Isiu, ty przyczep lampki od tamtej strony~
+- **Popołudniowe powitanie:** Na obiad upieczemy ogromniastego indyka~ Fuu… to ulepszona rasa z K Corp., absolutny luksus, strasznie drogi~ Całe szczęście, że to nie ja przegrałam w kamień, papier, nożyce, hi, hi.
+- **Wieczorne powitanie:** Ach… znowu to samo… Indyk w piekarniku całkiem wystygnie… a ozdoby trzeba będzie pozrywać i wyrzucić…
+- **Rozmowa 1:** Dzisiaj otwieramy wino, więc nie wolno brać tabletek od bólu głowy, nawet jak poroże boli, jasne? Zresztą~ kieliszek dobrego trunku działa lepiej niż takie pigułki, zaufaj mi. Dobra?
+- **Rozmowa 2:** Przez to, że ciągle łazimy z kwaśnymi minami, inne zespoły nie chcą z nami pracować~ Może przy tej okazji pogadamy ze wszystkimi Stadami, zjemy coś razem i…! …To nie przez miny… tylko boją się, że oberwą laserem z poroża…?
+- **Rozmowa 3:** Hmm, fajnie by było, gdyby pozwolili zdjąć ten mundur bojowy… W takich sprawach ta firma jest strasznie sztywna. No… ale pomarańczowy i czerwona peleryna chyba nawet do siebie pasują~
+- **Rozmowa po synchronizacji 1:** Ha~ Co. Za. Bajzel~ …Jestem wściekła, a ta żarówka czemu od dłuższego czasu mruga?! Iii, iii! Jak to się poplątało, że nie chce zejść?! Ha… dobra, wymarsz, wymarsz!
+- **Rozmowa po synchronizacji 2:** Ha, ha, ha. I dobrze, nie? Wystarczy oblać się krwią i już człowiek cały czerwony, kostium niepotrzebny. Patrząc na to, co mi wisi na głowie, choinka też niepotrzebna. Patrz~ Hełm też świeci na czerwono! Normalnie świąteczny renifer. Ha, ha, ha…
+- **Bezczynność:** Lepiej nie płacz~ lepiej nie płacz~ Haa…
+- **Synchronizacja:** …No. Wesołych, Świąt. Niech wam, co wyszliście do roboty w tę błogosławioną noc, i nam… dostanie się choć trochę błogosławieństwa.
+- **Wybór do składu:** Ha… skupienie skondensowanej fali elektrycznej, ładunek gotowy. Uuugh.
+- **Wejście na etap:** Indyk… całkiem wystygnie.
+- **Wybór w walce:** …Ha, ha. Patrz. I oni, i my, wszyscy tak ładnie mrugamy?
+- **Rozpoczęcie ataku:** Czemu akurat dziś… tylko Zespół Reniferów 4. Stada… i to akurat nasza kwatera idzie na tę akcję…?
+- **Przełamanie wroga:** Ha, przysmażę cię na kolorowo, w barwach świątecznych ozdób.
+- **Przełamanie:** Ugh, uuugh…
+- **Pokonanie wroga:** Gdybyśmy byli grzecznymi dziećmi… kh, darowałabym ci. Nie?
+- **Własna śmierć:** Naprawdę… najgorzej… Jak tak zginę… to będę zwykłą choinką.
+- **Udana próba:** Dobra odpowiedź! Masz, jeszcze prezent!
+- **Nieudana próba:** Pudło! …Ech. Dzisiaj to ja też jestem jedno wielkie pudło.
+- **Zwycięstwo:** 3… 2… 1… Koniec tegorocznych Świąt… Akcja udana… z naszego zespołu przeżyły dwie osoby…
+- **Zwycięstwo EX CLEAR:** Oo…? Skończyło się szybciej, niż myślałam? W-wy jeszcze nie jesteście zmęczeni, nie? Jak szybko wrócimy, to podgrzejemy, co trochę wystygło…! W-wracajmy szybko! Do końca Świąt zostały jeszcze trzy godziny!
+- **Porażka:** Kh… ugh… poroże… głowa tak strasznie boli… nikt nie został… cisza… wszyscy nie żyją… chyba nie… nawet nasi z zespołu… to ja… to zrobiłam…? U, uuu…! Aaaaaaa!!!
 
 ### 000 Docent fowizmu Serdecznego Palca — Rodion
 Season 7: Kumo no ito · oti on akA [Splatanie Nici] · Palce, Docent, Serdeczny Palec, Szkoła Fowizmu
@@ -2572,7 +2572,7 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 - **Zwycięstwo EX CLEAR:** Rough, jagged arc... and scars like threads ripped loose from a seam. Hang on, does that mean the House of Spiders actually did it? Okay, this isn't the time to be loitering here... The Maestro needs to hear this. Somewhere in this Corridor... there's a magnum opus that every Finger'll be drooling to get their hands on.
 - **Porażka:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
 
-### 000 Dom Pająków: Piastun z Kciuka — Rodion
+### 000 Dom Pająków: Ojciec Kciuka — Rodion
 Season 7: Kumo no ito · oti on akA · Sottocapo, Palce, Wojna Dymna, Bohater Wojenny, Kciuk, Dom Pająków, Siedem Rodzin
 
 | Parametr                  | Wartość bazowa                                                        |

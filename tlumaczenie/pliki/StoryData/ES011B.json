@@ -1,0 +1,104 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nazywam się Yi Sang… To cały Yi Sang.",
+      "kr_sha256": "980ad8626ff6d35983372a0f203e82dba5f2ce862ecb175d2989a087bf4c0aa4",
+      "en_sha256": "899259cfb111508d5e414889dd333ae6e0f76e97b7168e970f2e10e3ce9333a3"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak. Lecz dla mnie zniszczenie było słowem nazbyt bolesnym. Jedyne, co mogłem uczynić, to porzucić dawnych towarzyszy i nasze dzieło i żałośnie uciec.",
+      "kr_sha256": "455c3321dc1dd72a50be901da3c523afa1c489caeef0631ee223fa33f4d1ee8a",
+      "en_sha256": "6711b59617e38e27139f92c3f5446ff30d5577072994fc69433b8a4d4fc2d3f0"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jak… jak mogłeś to wszystko porzucić?",
+      "kr_sha256": "894c5c7e98ec0de6de278f211b8795b9d4572c7ab3bfcc60c97585051ebe02c1",
+      "en_sha256": "06ac9299887ed599cae233987655230f9b6dcb160f5bcfe98f46afe51043fe88"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "Rozmawiałem.",
+      "kr_sha256": "25e6d0ee04abbc9e6b08b8a6ddf9f58ca52473e2aa71d30c15be51756197ab85",
+      "en_sha256": "ecd00969446e3f3a0c933a9ea8fa5d0f3b9a38d537cbbd9ed2f0ce9407a9bba0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Z kim?",
+      "kr_sha256": "d444f16b610734cbe76dd774389c079316c6f98c11a0f6986331c660b3e5c0df",
+      "en_sha256": "93c5fce5bd4f16f8161ddf29aa44cff505f8a2ab15ecabd98f0e09bc3a216e18"
+    },
+    "dataList[id=15].content": {
+      "pl": "Z sobą… tym, który jest we mnie.",
+      "kr_sha256": "a2b7e04ca6054b611dd18ae04bbf968e42f45e7aec3a941223ce3372c91749e1",
+      "en_sha256": "a0a7b980e6dc640f2235a5fc0366f2fcd2743d410ea54d5b6b9ff9cda3e9486b"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jak wiadomo, Lustro nie tylko odbija naszą rzeczywistość.",
+      "kr_sha256": "186735e5f5c97c65b93817a731d391c919b9e1691875566b4ab25fc8f5d8fac9",
+      "en_sha256": "62fd8738bc7489d32c9a0ec8cd31522a0ea3840155ecd04f0816bfeaf8e3588e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Odbija możliwości, odbija potencjał, odbija świat.",
+      "kr_sha256": "94799468a99260f09471a53f515ee53941c84d6e904e5af7dc6cd2d321d1cbe9",
+      "en_sha256": "e54f1923c8b531cea3b55515e396493a8d83f7c5f94c4221908cbce2896af05f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Lecz najważniejsze jest… własne ja.",
+      "kr_sha256": "29e4520c277b6a8bb91b42ba4326eb74be1ee1d474934e96ca73475a4ba1eac9",
+      "en_sha256": "55e4e9ffd313e531895ea469652d149523baa9324ee6770ee073bfbc104b955f"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ważniejsze niż niezliczone światy zewnętrzne, które mieści Lustro, jest to, by najpierw zgłębić samego siebie.",
+      "kr_sha256": "976fd0d82061c9a280073ca78731d63586cb3af5d65a5854a51957890cc1c57a",
+      "en_sha256": "d29c00f49cf94bb833e0cd9166d6d11565a54dbb675195485f7c5eb08848182d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Lekcja, którą przygotowałem, to…",
+      "kr_sha256": "3e0e81bf8d227ea9eafe0460d08692f13f656dbffa59c88a6ea9c551f6265274",
+      "en_sha256": "b1b22c075fabd401041022b1b56da1fea26c1f751da378c8bfa89ee371844196"
+    },
+    "dataList[id=2].content": {
+      "pl": "A, o tym waszym “Lustrze” sporo już słyszałam.",
+      "kr_sha256": "d75a1b883fe9ed79d41af18d8aded29619173be4b29f8330c421e65fe54ebb71",
+      "en_sha256": "6c9020b13e3c2f3079635f702fc1f7c10cf9c5a68780311769a1fb9eeb603e7f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tylko wiesz co…",
+      "kr_sha256": "3767c908b7208183f1e621cd171a140c990d1bd6209da55377d74b57fe3847b5",
+      "en_sha256": "92add4fae211897deee7bec496a957f16fbe0be152af3d69499fd5f4b5936cfc"
+    },
+    "dataList[id=4].content": {
+      "pl": "Przy takim poziomie technologii dało się chyba podejść do tego inaczej.",
+      "kr_sha256": "5a941bc21498299512c771659738e8244929d8abebc7cc5d9f4e269c0decb7c5",
+      "en_sha256": "37b07f228a06e10a939126e1c5690fc8ad9f1865268b065f01a4ed860018de38"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=6].content": {
+      "pl": "Technologia zwykle tak się toczy. Jak się coś wynajdzie, żeby tworzyć, to prędzej czy później na pewno posłuży do niszczenia.",
+      "kr_sha256": "cbb29539ac751104554b44f49b8fa3abd78529e4783e117b6922918f29e4eae2",
+      "en_sha256": "6855f711ef3a178073fad0db5b59fe8a1af711410628d4f8fd0351f43aa40b7d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zaiste… wyborny z panny talent.",
+      "kr_sha256": "c2254f9e1ddbffd35d0e762bd71774c042ec35fae6e4275f709f0e1c964839aa",
+      "en_sha256": "4a1fec4cdc3d5df9af0e78b1590b32d6b1153877c5b26d1714d954cdfa8706a0"
+    },
+    "dataList[id=8].content": {
+      "pl": "Jak panna rzekła… było i tak, że Lustro miało posłużyć nie odbijaniu możliwości, lecz ich rozbijaniu.",
+      "kr_sha256": "d5f6885a65b4191d82f57ca041611f565647c2961e7d455314ead592b6447f9d",
+      "en_sha256": "f900e4a5e4419a5b7b06618f3735685bcde922a07e96e4d24fcf4a1701e84b18"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Pewnie tego bardziej chcieli ludzie wokół. Usuwanie zagrożeń brzmi o wiele bardziej przekonująco niż jakieś tam możliwości.",
+      "kr_sha256": "71886b3e3c6a9aeff3a47e1dce7b99bb2ee1f92d1215d46b1a8c31e2aaf05fba",
+      "en_sha256": "237ce54554f9eb8f728bae42dc64b8ddad0aedfa971382bf2aa11b0238a447fc"
+    }
+  }
+}

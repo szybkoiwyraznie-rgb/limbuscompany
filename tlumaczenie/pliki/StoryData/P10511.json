@@ -1,9 +1,279 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Szczegółowa odpowiedź na to pytanie znajduje się na stronie 35 oficjalnej broszury promocyjnej Stowarzyszenia Cinq.",
+      "kr_sha256": "3556ff591b733ea98ac13cb7d1b81314ce4786c1cabff1123f2b2961d21ab02e",
+      "en_sha256": "d13f3b6d1702c38057d8c0f7eff18b2456e130aa5576a12a7fc6e80ebe38042e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Słyszałam, że pan, panie Meursault, w trakcie pracy często prowadzi własne transmisje na żywo…",
+      "kr_sha256": "74c8a72fa4cce027eca8648c1440e1bee4c41e67d53d8af758e640c580ba2013",
+      "en_sha256": "8b5f9dd13e983153ddfcc618210c502af0ff8888697259e38e8f16efdb0787b2"
+    },
+    "dataList[id=11].content": {
+      "pl": "Hm. To prawda.",
+      "kr_sha256": "0ffa7cac35f74ecba70febe381958b83aa0e29ba1ea80997020f35661cda971d",
+      "en_sha256": "d4a362e2f39fee9cbc105018ccccb1a6b7860b761f9f24a3b5f4e4f13ef48b9c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Taak, sama nieraz oglądałam zmontowane fragmenty.",
+      "kr_sha256": "845d759be1a418d0b956b3ab80c6dcb9e59585dd7624fc13072d8c5346646a88",
+      "en_sha256": "0966a0c6508b50279206e1af54acb1dfb48b21dcbef29776a975982ac717b0ba"
+    },
+    "dataList[id=13].content": {
+      "pl": "W miarę możliwości zalecam oglądanie zapisu transmisji. Przejrzałem ostatnio filmy zmontowane z moich transmisji i stwierdzam, że przesada i krzykliwe efekty utrudniają dostrzeżenie najważniejszego, czyli dynamiki ruchu…",
+      "kr_sha256": "8f11db118debd9eb9365b23b30ac4d1f24d9a4948bb959c06a7d1c025c8d4dad",
+      "en_sha256": "635dffbcf0818bf5d85cac5a09dd345e35646c1407ddcf6d1884d8c44646215f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ahaha, rozumiem!",
+      "kr_sha256": "11dfc4e4cb7563c73ce957341c1a8b08ac474d4701c96c04f13a29f3ece48cd7",
+      "en_sha256": "906dcabea9798213d22cf2105288f5a1466c7e371a7938041a353138ae847204"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Dziennikarka słynie na północy jako jedna z najbardziej męczących dla rozmówców osób, czyli, mówiąc dosadnie, jako straszna gaduła.",
+      "kr_sha256": "6e82240ce1a84af5a97e5afdb1c17fbbb8cee900d92c9c9b71349984feeb0825",
+      "en_sha256": "8ebadaea9c74e4a892fc4d6d3ca8e064b51f10d1ab1ed288a0622278d5417261"
+    },
+    "dataList[id=16].content": {
+      "pl": "Sama o tym wie i uważa, że jeśli tylko powstanie dobry wywiad, krzywe spojrzenia może znieść, ale…",
+      "kr_sha256": "c83b119b8ae9804fcad7e5dc912e5240781eda2f0f73e281af06ad45fc80779b",
+      "en_sha256": "ddfd541f18dd6fbb8a7607a1862d59fa11d239bf37d5da0ac9d22c8be6de2c51"
+    },
+    "dataList[id=17].content": {
+      "pl": "‘Chyba pierwszy raz widzę kogoś gorszego ode mnie…’",
+      "kr_sha256": "b6ce4192493d813508004b507b9c46019ff7ac20de79fc024ed22ae2c3ea90ab",
+      "en_sha256": "d82775db5ec380ddf872e80a80307006eeb102a6aeac9f743a364ee11c96fb80"
+    },
+    "dataList[id=18].content": {
+      "pl": "Chwiejne litery w notesie zdawały się przesiąknięte głęboką troską.",
+      "kr_sha256": "f110db932b13849b218499239731c60cc629b2ea989e5e2da24411d77b74ddd9",
+      "en_sha256": "2b7149c649745e1935232f642ed68c7d53d0cf93ad043992c38a4910d032bbc9"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ehem. W każdym razie ciekawi mnie, co skłoniło pana do prowadzenia transmisji.",
+      "kr_sha256": "d2b27a5f65fd86f8cbaf6a551bfe0c9f030e80121497ac203893943716ab8392",
+      "en_sha256": "718a4e00dccbd905f1d42376f35f84b8cff9538b306bc2b92d70ca7746a88a5e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Aha… tak…",
+      "kr_sha256": "7e231dfb247bcb02608bea2ce5df2a5610a0397040d00c6d7767dd851f17f965",
+      "en_sha256": "081b248453966b34d7b9c49994bb84630989166b2a899004bf65a698c2005c83"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hm, na to pytanie wielokrotnie odpowiadałem w trakcie transmisji…",
+      "kr_sha256": "1a31b07aa0f81882d000a110c9e5377f1a88feba8e14c96b7ff029060dd986e0",
+      "en_sha256": "f3de9e78e2f15edd1e277647769394613643a94aa609c107e835e62ab69ea990"
+    },
+    "dataList[id=21].content": {
+      "pl": "To nagranie!",
+      "kr_sha256": "3e19d159229fedf1393b172ae91da4de826fbed659df27840c64242bc9d3e693",
+      "en_sha256": "999a28cccceefef0ae1321ed447089ae69e369112677e5f64a683e041c2e2ce1"
+    },
     "dataList[id=22].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=23].content": {
+      "pl": "…mogą obejrzeć osoby, które jeszcze nie znają dobrze Cinq albo pana, panie Meursault~ Ha, ha.",
+      "kr_sha256": "58ebc3f57bf5e09c061f268240a3ecd11bd9d9cc0cf0f68049407afb2e8c793c",
+      "en_sha256": "ccdcb046abd2a88b24769c8dd16fa13e2a5e54062b1e5ce9b16b20416a651ab3"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Rozumiem. Nie przemyślałem tego. Przepraszam.",
+      "kr_sha256": "892f665da0a4c244ae77df1b020f12f248b55d4deaf322d7e38fa5350ab084a5",
+      "en_sha256": "de671412efea501b42543dcebbd245ec15a757db0f97922640658dc48821082c"
+    },
+    "dataList[id=25].content": {
+      "pl": "Meursault skłonił się uprzejmie i powoli zaczął opowiadać.",
+      "kr_sha256": "c5461824647e42eef46a64a25cde7c2b5c2aca352fbac87ab7450c2eff299f3a",
+      "en_sha256": "a93a5b7f99dd7be2a77cc3362e086e8e7a0ee2e6c49da30240f85add06ad26da"
+    },
+    "dataList[id=26].content": {
+      "pl": "Początkowo potrzebowałem anonimowej osoby, która precyzyjnie wskazywałaby błędy w dynamice moich ruchów.",
+      "kr_sha256": "ccb678e6537c6767b5cd892b1a360ae2368b6c69aa4ac4229b36fdda567caf30",
+      "en_sha256": "4a353ae385ce15083a27270e081427cf975df5155b36b1e01b0abba1b46a7ed1"
+    },
+    "dataList[id=27].content": {
+      "pl": "Z niewiadomych przyczyn… członkowie Stowarzyszenia unikali ostrej krytyki pod moim adresem.",
+      "kr_sha256": "04b3e3a5b3f8011c06a042ceddff266ceda912d327346b347501380a55ca55a6",
+      "en_sha256": "03e662416da03b75fb24cd26faae5a97d4e35de24ada5dee711bdcceb98fb3ab"
+    },
+    "dataList[id=28].content": {
+      "pl": "Dziennikarka chyba domyślała się powodu, ale nie dała tego po sobie poznać; z wysiłkiem się uśmiechnęła i potrząsnęła mikrofonem.",
+      "kr_sha256": "4934f6e5e1693c1e888e80f275f9e5ee4483620f8a5474b28396658cf2b1ac8e",
+      "en_sha256": "ef62c748b87c79fc053da5124997ec0a28896b0a4cbbfcacdc8b6bcac7e26bdd"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zgodnie z przewidywaniami anonimowa krytyka znacząco przyczyniła się do mojego rozwoju. Natomiast jako skutek uboczny…",
+      "kr_sha256": "5036b3314228ad87bfc3f3c8b15b52fc0c49b05e54be33290ba56c68bb8233d1",
+      "en_sha256": "340227e350f57ba4e05a7efe80e44aee3d82955a9f1e14a53c37000ce52bcbe1"
+    },
+    "dataList[id=2].content": {
+      "pl": "Mogę osobiście przytoczyć całą jej treść, jednak skoro poświęca pani na ten wywiad swój cenny czas, zaleca się pytać o informacje niedostępne w innych źródłach.",
+      "kr_sha256": "25b7620cd9a0b095d03b030f5ee1e19519f5727fd67327d3c0b378449fdee47e",
+      "en_sha256": "af166550bc56219393b413cf27cafc61272a89ded1352d4a63cbc4a3ed809150"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hm. Dobrze się składa.",
+      "kr_sha256": "e2dd13d3ec979c2e5931c8a5030258915e1621973b97beab69112376aa3277a6",
+      "en_sha256": "ae6b9deda0a09ca1ba76917367fb9d1adf53d16b8f13a51ed18281a21be7059d"
+    },
+    "dataList[id=31].content": {
+      "pl": "Meursault urwał, a jego wzrok powędrował w bok, tam, gdzie…",
+      "kr_sha256": "06029149cb27efbf5a9cb8b59ddb105b139baf67f42c4a06c67e4c5ce751aeb5",
+      "en_sha256": "1f289b41fb0058596d306ad81695692acfa05a3761aa9031f7a75f1e60ded9d3"
+    },
+    "dataList[id=32].content": {
+      "pl": "Zachodnia Sekcja 3 Stowarzyszenia Cinq, Meursault. Nie śniło mi się, że zawędrujesz aż na północ.",
+      "kr_sha256": "c86c885a002c2bea2681192ba69958a0e169ae677fd654de4a313449fbc76afe",
+      "en_sha256": "73d89f5a901b751979fc00eabfaab48fcafce9b48d1e05073d6b322c805ab87c"
+    },
+    "dataList[id=33].content": {
+      "pl": "P-przepraszam… co się dzieje?",
+      "kr_sha256": "1a3ce2af749d67ea0572a6f7f90a8b5511246d278e103386b9f4bb557e86884c",
+      "en_sha256": "05d2069bf721ae0c82029bf1d0b7d605c3535b55c097def80291b0c196616d00"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hm. Gdy wspomniałem kiedyś na transmisji o delegacji na północ, wpłynęło wiele wyzwań na pojedynek.",
+      "kr_sha256": "f0460251f1680b3c7370dd36fc2fe37573ea4fc363d70c79208746f660a28ad2",
+      "en_sha256": "0cf09bde4c058569c306eae39d9531785a81cc77f7aec57b94d35937afb40729"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ze względu na efektywność umówiłem wszystkich na jeden termin. Nie przewidziałem jednak, że nagranie wciąż będzie trwało.",
+      "kr_sha256": "d62fe79f355c0d3af4edcac5688c6ca10708b52546153f17aa5ff78c8080d36c",
+      "en_sha256": "c338de10dc3ea3fca49ff9d3e24cd770f11d9727a791acba3d732cf4ea127cd3"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Ja też nie myślałam, że tak się przeciągnie.",
+      "kr_sha256": "4840cfca88cc2827922f3b1611852df8312cea469374aea24f42895819acce5f",
+      "en_sha256": "43b2b44300a099ebe4cef70b193670e2df9caa5b4767d8a3edbf905b12356ab6"
+    },
+    "dataList[id=37].content": {
+      "pl": "Zalecam przerwać nagranie. Moja transmisja i tak trwa, więc w razie potrzeby proszę obejrzeć ją.",
+      "kr_sha256": "dd2d02b5af26108a1d0fe82404eda3d3a3e736be735c0c65dd536b2f295d33de",
+      "en_sha256": "c53c7f993213dab2fd89dbe75357d6c113b96f5d7c613de289d8d39c044bc7b2"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a"
+    },
+    "dataList[id=39].content": {
+      "pl": "Jak pani wspomniała, z myślą o szerokim gronie widzów ten fragment może okazać się zbyt drastyczny.",
+      "kr_sha256": "a17eec014ff22fb8c207d1dd864b4a2ebbb1fa3a66b611d7c83d7fd0f6b4bd71",
+      "en_sha256": "c1dd780f2c4bb981bc3a1856a900363657d927855de28883d3ecd67518b7da0f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wystarczyłoby krótko odpowiedzieć i można by przejść do następnego pytania.",
+      "kr_sha256": "6dfa4e31671b019e4384f094987211354b0ae0d0d236d6bdbcc70a0b0ec9a0f8",
+      "en_sha256": "f5c67c91d184eddaad19df96b76dd9b5cf330462378b032dca24996cfc4147e4"
+    },
+    "dataList[id=40].content": {
+      "pl": "Po tych słowach Meursault dobył miecza i uniósł go pionowo przed oczami.",
+      "kr_sha256": "ba02296203bd633123d924314954565c02c54690b189d022db063d183f1e5525",
+      "en_sha256": "33fbe045e935edb32caa9f8c7fb277556a50a97bebd5710a56c4904f762264c9"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ustalono, że poświadczenie Stowarzyszenia Öufi zostało już uzyskane.",
+      "kr_sha256": "119cfa646750e8113d33f7c42c9a5109f289cb70f728dfe4eb3deb4086787800",
+      "en_sha256": "5c7672094d9cf93582e6bb366254f58bde7a93091f6f1cffaa0e61eec702c37b"
+    },
+    "dataList[id=42].content": {
+      "pl": "No… Nie mam ochoty umierać. Przegrywa ten, kogo dosięgnie ostrze.",
+      "kr_sha256": "3123bbdf0b8e5e3e39046342e4c4fbb9dac84ad10fd20537dc6dacc63bf2240c",
+      "en_sha256": "4004338a0dbda2d4bbeff3fbf4a151e84b43eca8766dc8bac605f501de3a02f9"
+    },
+    "dataList[id=43].content": {
+      "pl": "Rozsądna decyzja. Zatem.",
+      "kr_sha256": "45f440987b6a23de87c6d715aef45399809d3089326a35305a69ddcef63b1624",
+      "en_sha256": "cf2eed1a809a03bd44e58e425c68cf6cc127d39ceac39ba9ac57d225ed705e40"
+    },
+    "dataList[id=44].content": {
+      "pl": "Chwila ciszy, a potem…",
+      "kr_sha256": "d2aa4b1887030e24ab6ce2690a1bd0ba37b9a1d2716996e63f88ea2362682709",
+      "en_sha256": "63148e58db60bed418ff0e15a72ee6a931efb044952bfb14156cb08d41d4ec09"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ledwie zdawało się, że zerwał się wiatr, a już było po wszystkim.",
+      "kr_sha256": "8721c65ca4a08dc69cc1f9a72fd9ea17be124189c285230bf454a34ef3c0dda2",
+      "en_sha256": "410af29677d33f6683465a43da241b6af55407eb15d211c90b8e02fca1d8df22"
+    },
+    "dataList[id=46].content": {
+      "pl": "Pięciu ludzi stało z mieczami w dłoniach, lecz w okamgnieniu ich broń potoczyła się po ziemi.",
+      "kr_sha256": "d7a54cded7dd74547e8ed4b6787ec99aecfbea2497f6be41294c06f5f76f12f7",
+      "en_sha256": "23c16eb61d6c1a1426ace179217bc256307522d0154680f3529d8d6b651a183f"
+    },
+    "dataList[id=47].content": {
+      "pl": "A z różnych miejsc na ciałach śmiałków, którzy rzucili wyzwanie, trysnęła szkarłatna krew.",
+      "kr_sha256": "7b9021299af6fecc816447faf8a4c3cd8690d97c45b64cb7e057fb35068bab49",
+      "en_sha256": "584e4bc0fbc5ee9d6be9ffe4d409bbf73b1cdb7100e24f3524d5580279e0fcab"
+    },
+    "dataList[id=48].content": {
+      "pl": "Nadgarstek pierwszego, udo drugiego, tułów trzeciego…",
+      "kr_sha256": "814daa1a536c3ab76f71fcf484bd5be30613711e2a9e7d61a6a785d0ccea3de3",
+      "en_sha256": "673d4661e8586e103d4982e5cd3c3c7838c9853b8ba0bd59ec87b656af158ac6"
+    },
+    "dataList[id=49].content": {
+      "pl": "Każdy w innym punkcie witalnym… a ściślej centymetr od niego.",
+      "kr_sha256": "39f4aaa43478c3d66a4d9bf47e76b2594758ee0d899083867cbe1d14d28a8739",
+      "en_sha256": "00967fecdd04f5b9cc1b9e7d451626e780a049c501144edf4e25fd9f4245cbc2"
+    },
+    "dataList[id=4].content": {
+      "pl": "Dziennikarka, dusząc w sobie niewypowiedziane słowa i westchnienia, ściskała tylko kurczowo rączkę Bogu ducha winnego mikrofonu i uśmiechała się niezręcznie.",
+      "kr_sha256": "2aeb0889ef6c7fb91a4d3facc714f12d994f93ede2c2db2fd318c00bd610f69b",
+      "en_sha256": "c0c273800a4111d7a8ba95c115345e31de1bf0767b5d1d983ac9a6b9cede38d2"
+    },
+    "dataList[id=50].content": {
+      "pl": "Słyszałam, że zachodni Cinq mają technikę uporczywego atakowania jednego punktu, ale to przecież…",
+      "kr_sha256": "6ac5603f9f73f30bee8379a68a5931ef23a9a9cbca977f5f7303b15ee991267c",
+      "en_sha256": "dff2f5f7119e839996dc323602e1019b37590e147fe5cdb988569a1745460be2"
+    },
+    "dataList[id=51].content": {
+      "pl": "Osobom oglądającym po raz pierwszy trudno będzie śledzić ruch. Zapis transmisji umożliwia odtwarzanie w zwolnionym tempie…",
+      "kr_sha256": "d5d9d0c9794f4980f34491fdbd9bb21ae52b1e262e5c69d1730791d5a2982dc9",
+      "en_sha256": "e3182b2122cb294b71b8fe60ea137653c9947f2d6a3f35380d6cc6f48965fc2b"
+    },
+    "dataList[id=52].content": {
+      "pl": "Meursault, wycierając miecz, mówił coś jeszcze, ale jego głos już do dziennikarki nie docierał.",
+      "kr_sha256": "a98e253b21e619410b974952a4543938c958c5aa36f9c9960c77792b25dfc2dd",
+      "en_sha256": "71f021213e0c78d181531e543d7f24dd0b195c6f79bb6f6734ea29048c65fd6e"
+    },
+    "dataList[id=53].content": {
+      "pl": "Słuszniej byłoby powiedzieć, że nie czuła już takiej potrzeby.",
+      "kr_sha256": "a0730535126b88eaf161c84bfcf979fd09b556041ad1a28a00f689faacf73cd8",
+      "en_sha256": "ce02cccef18e6fce55ced4491e3b19eca0a67a5c229dbd4e89698dd57086fe38"
+    },
+    "dataList[id=54].content": {
+      "pl": "Zrozumiała bowiem, że z tego wywiadu - już dzięki temu jednemu widokowi - musi powstać niesamowity artykuł.",
+      "kr_sha256": "ad7a7794c0f50953578252f926c4efc3b95fd9cc63f9ec8e8956ec044e0ce5ae",
+      "en_sha256": "6028d29de5bd1939c4d9378abd8b32b4a6cc4fbc608d8a39d2cb77cf96e3f48d"
+    },
+    "dataList[id=5].content": {
+      "pl": "Była przekonana, że dobrze zna ten jego styl, znany każdemu w okolicy - nie, każdemu, kto choć trochę interesuje się Stowarzyszeniem Cinq.",
+      "kr_sha256": "c0f3c5b9b67b6727d12cca6262454b15387c60e1bade89f933729d727a933a83",
+      "en_sha256": "e8f806d8c2a4aa1fa310b766e257ea0481653bb5a7ce6c3706bf89005e8d0ec6"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie przypuszczała jednak, że na żywo będzie aż tak.",
+      "kr_sha256": "bc733cafa6e929ff9f5479aed44505cedb61cc749281e8fd4cc75033dc9f4f5e",
+      "en_sha256": "9cc68c8a99d2eb7b786ac114998f553dace051b7ac8e8f8c2e1e8f114570e706"
+    },
+    "dataList[id=7].content": {
+      "pl": "‘Wolałabym, żeby to była poza na potrzeby nagrania, ale w tym pewnym siebie spojrzeniu nie ma ani krzty fałszu.’",
+      "kr_sha256": "43df3440b1999a8854cd8df996ef3a4d952586583882ebac2b45484bd97e9205",
+      "en_sha256": "4663d7d14c473dc8ddc4ed7c26f81de6dca2adcc519842729f10b3889d879dce"
+    },
+    "dataList[id=8].content": {
+      "pl": "Notując to w notesie, dziennikarka głowiła się… jakie pytanie zadać, żeby nagranie wyszło normalnie.",
+      "kr_sha256": "35fefdbce8de65744af0dd1e71b3521e768bd5a7ed74cbd44dc74502f7dfd0cc",
+      "en_sha256": "53cdff0630c939c0d3663f686c6437840173c6b2e778e26af46e8252481637c7"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ehem. W takim razie następne pytanie.",
+      "kr_sha256": "b1eee532ace4d2738842d9b0067d70cdce8f84709b51365564e4ac682e1d3439",
+      "en_sha256": "32268e358132293be42c5af48e583e4702964a1d879f6fb59cef1aee5d5e7cde"
     }
   }
 }

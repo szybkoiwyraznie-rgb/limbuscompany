@@ -1,0 +1,154 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Brat mi mówił. Że monety, które postawiłeś, trafiły do Qiu… do brata Qiu.",
+      "kr_sha256": "f8ded2eb20cc7eb85f6cc6cf8d3d3efe11e07a25222cac424dbde8a1f8b286f7",
+      "en_sha256": "40b6c8a312ff89690da5d4125373064617ba045c9c1bc4dd9a4d75237ae77cf3"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jeśli siostra Yuanchun chce mnie odsunąć…",
+      "kr_sha256": "19e07334c642c087eda25998e44f9e466fa8fc43db7ad2c24552ec5e39dcd959",
+      "en_sha256": "35face1e6b0423efca26f0ffa7f42cfa7bbee262a55ec90c6310d00a8fa525d4"
+    },
+    "dataList[id=11].content": {
+      "pl": "bo naprawdę nie nadaję się na głowę rodu, to chętnie ustąpię.",
+      "kr_sha256": "84ea6f229ddd242877a77484969486d44ca48867be0eb7adbc72566014298318",
+      "en_sha256": "63d101be31232bab7f875793d34b8236e8cecd64de1a0763271a1654ed032e85"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ale siostra jest teraz człowiekiem Q Corp. Naprawdę wierzysz, że wszystkie interesy i polityki, które szykuje po cichu, są dla dobra Hongyuan?",
+      "kr_sha256": "75f8f7589b1a4531308b0835449fa1af73467d2b794d283dfdb1cfdaa87831e5",
+      "en_sha256": "f08205afb4df30fc87cd3630cc3995323e5cd9bee3c627193f35111ce1fcabbb"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie wierzę.",
+      "kr_sha256": "dbd6780507dada80bd7738d32f83fb1b3e7e54b4db7b4b00a173663570e6e0ce",
+      "en_sha256": "f72dd5625e57ab27b85c0e85c66915ed5a8fdab557f89591d4b902b8c72445c5"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ale żeby uchwycić się głowy rodu, która stoi przede mną, ta lina wygląda jeszcze trochę cienko.",
+      "kr_sha256": "c3f6d03c820e9cf9d221f2d273058ad764b7e55fa921eabf6945d74f4006be48",
+      "en_sha256": "74a2a3f5d98e2c7b2fa7d343fed46af652696e5c37e8c6efe3d351b99352b86d"
+    },
+    "dataList[id=15].content": {
+      "pl": "Połowa głosów zarządu to w praktyce głosy milczące.",
+      "kr_sha256": "770037f7ef7dd74869dcbf3fe7cb8bfe72580205d5e6379b805e0bd0ca3b1dec",
+      "en_sha256": "72cfc0d5107559fbefa64bad6eea0621ff4fe32da8214ef4dd049706494591c9"
+    },
+    "dataList[id=16].content": {
+      "pl": "Boją się zemsty Jia Yuanchun, więc udają posłuszeństwo i trzymają język za zębami.",
+      "kr_sha256": "955f16ece3c96b7d3b54eb7c1dcb01fc74cab69062470dc3484ee74dfa58f46c",
+      "en_sha256": "63b77a774de93d95c7003fe6a5c9be21ec5b8ef9d222694d3a1f5258cdc77365"
+    },
+    "dataList[id=17].content": {
+      "pl": "A twoje zadanie na przyszłość to obrócić to milczenie na swoją stronę.",
+      "kr_sha256": "9a1a297df5c6c715301d6896129d0a74f5c9e61f9b6e455ad75294311089c9be",
+      "en_sha256": "85a28efea6397f0d7bc5cd04626af97db37b267f846743b4e6d4bb50e93329a0"
+    },
+    "dataList[id=18].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=19].content": {
+      "pl": "Oho. Spokojna mina.",
+      "kr_sha256": "bb556c6b2fe5a5bf136fe42d3c9e8cbf642afd34712d26fe13a417d9f89b4c33",
+      "en_sha256": "6de598c2bc1f842cae457f58b14dae0fe73a8eba1f0b7c31386d117bbc9b1419"
+    },
+    "dataList[id=1].content": {
+      "pl": "Każda karta krąży i prędzej czy później wraca do pierwotnego właściciela.",
+      "kr_sha256": "855146e82132d401adef9ada977db3a3c7cca7f79ddf4bfb313f233166dcc15b",
+      "en_sha256": "25fa1f5c964956dfafc0ca990f47b9e9d656e23f3e5ec696c0b41dc7fb76b63a"
+    },
+    "dataList[id=20].content": {
+      "pl": "A pewnie w środku czujesz się zupełnie bezradna…",
+      "kr_sha256": "4dea3ad4263f2e142f08a6d7ac7e43b21c20428026f68dfab99b7fb3eb82d59e",
+      "en_sha256": "d42bf272f1b787ba507ae35216f19d608da694b65e0c83e41920b98f229a8cb6"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tsk… Moja pokerowa twarz jeszcze nie jest doskonała.",
+      "kr_sha256": "d37d171a6df70de0fa893b1489aa947abd0572761085411b97936335c09cf1fa",
+      "en_sha256": "3553c6166a59901db3823803aa59a93b4faa89b3e76be3ed769f575951f3d3c5"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nie, większość niczego by nie zauważyła. Inaczej niż w czasie wojny o schedę.",
+      "kr_sha256": "8fa8032d2e2d2d85ddb5c2a4711e84c0fd750e837a4254bc995cd169b59c7ded",
+      "en_sha256": "a8b91d2d362c2eeb3a14d8b3cc15c54193df7f6ec3b8fcf2c19ef34a154ea839"
+    },
+    "dataList[id=23].content": {
+      "pl": "Szybko rośniesz. No, może dlatego on oddał ci swoje monety.",
+      "kr_sha256": "e24f4dd33e97246692478dd9c0a92aa2960167f0758c958ba7ea232d8f29c03f",
+      "en_sha256": "fe90677d529dbb4b0af72b598b150e170002362e13377841dee872a4b8414221"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nie… chyba nie tylko monety ci oddał.",
+      "kr_sha256": "82f0bafaa9edfb3136d5660b1af29ffdec48740c4c7ca38007d14de945a83d9d",
+      "en_sha256": "08e74f32a3cde14a47e71dec50c61152b181e64fcb03ff95147467e150b62937"
+    },
+    "dataList[id=25].content": {
+      "pl": "Przyszłość Hongyuan…",
+      "kr_sha256": "566163980b3819bad3e107dbbe7a9e55329c42b430678fdf1d52bef95db26df1",
+      "en_sha256": "4b1bfc03965148d55a26f8fbd61e76db1809f6637bd41a3825a89fe2c9382dd5"
+    },
+    "dataList[id=26].content": {
+      "pl": "No, ale ja też muszę zrobić to, co mi kazano, nie?",
+      "kr_sha256": "d00a6708e26669b7e92bb19baade825bd2c423ac9f242fbec5629cd4fedfb944",
+      "en_sha256": "17224641e0a0b74866a71a6109234a035c49561d25ab7203e7b7f522f88c2224"
+    },
+    "dataList[id=27].content": {
+      "pl": "Twoją przeciwniczką będzie moja kuzynka.",
+      "kr_sha256": "c5796f05fc5c5d213bc1e974f8a0de70e231001c0de981382f21dcace1d037be",
+      "en_sha256": "c25e207f42b31ef7994807edec937c3e191b74e565b81b266c2126f9084689c2"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Ja jeszcze nie uznaję cię za głowę rodu.",
+      "kr_sha256": "946be100927540b59f95b3d3dd8c47b02b57507810f4fa7a1b5ce38baeff20a3",
+      "en_sha256": "2c39a6ae75aa06a6a943f8605db83572ba236ac2b3320aaee1580df22e1e2409"
+    },
+    "dataList[id=29].content": {
+      "pl": "Musimy się zmierzyć przynajmniej raz… Uznam cię, jeśli udowodnisz, że jesteś lepsza ode mnie.",
+      "kr_sha256": "6413408dd3d8f238f9d005f497a37341b35d685ba5889d88823f76d2c5b5499e",
+      "en_sha256": "77b421db1d0a26ea3c458e7866388c5367b286344b79776cc88aa9799b6964f3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Słyszałam, że kiedy wypierano obce siły, ród Wang też trochę pomógł.",
+      "kr_sha256": "98e10483cb55c3dc87997e817a50491fa2226128544ba5fa2224dcbb33485767",
+      "en_sha256": "f1492ac16c235d038edef1270f826768fc4b6644c56788e9aae6e39feb090776"
+    },
+    "dataList[id=3].content": {
+      "pl": "Po co to zrobiłeś?",
+      "kr_sha256": "6d7df0fd820fed680bb944c82b84c744c03e25f309903e61de9b78f8add6533f",
+      "en_sha256": "5d8a995a6fa7cf7c577cc9d49ca9e00d4aee4d0bcd5e2ad5caff27e2a8097276"
+    },
+    "dataList[id=4].content": {
+      "pl": "Chciałem tylko, żeby nikt nie obrobił pustego domu. Swojej spiżarni trzeba pilnować.",
+      "kr_sha256": "e5f6a3f80aa451015454202ad097ed45fe59a028a64059b943e145505c705eba",
+      "en_sha256": "d2f1de366287c6f877d3746ac9d7e354b5e82ae28f293c5bb166c3f4d17560f8"
+    },
+    "dataList[id=5].content": {
+      "pl": "To… nie mógłbyś mnie publicznie poprzeć?",
+      "kr_sha256": "9e72ef88882070508a4d0857868d4b2c8b3dbf94a0fb40657c45e9275a7e93e9",
+      "en_sha256": "e143f9c1c2cbccf0396eb8ede3cf9e860c19fb89c78e361393e90c6fc34e5e74"
+    },
+    "dataList[id=6].content": {
+      "pl": "Aha, czyli to jest to “daj palec, a weźmie całą rękę”?",
+      "kr_sha256": "b37ba5990eec63e119c46b5df42fdd40a5ab5a1bca0b7c2e0940b899ded50d22",
+      "en_sha256": "c5b4fcac1e6d51b258f03b06e070f4e13553f1e7846f6ce1f6b092e437bc9d97"
+    },
+    "dataList[id=7].content": {
+      "pl": "Teraz, kiedy wszyscy wiedzą, w czyim ręku leży prawdziwa władza nad Hongyuan, gdybym ja sam z siebie cię poparł…",
+      "kr_sha256": "d58bb954c89480fdfaadb2009379702fb53b44d018bd2baf8580675024541e9f",
+      "en_sha256": "d2062beb959873a8eccb81cd72047f75d80e9fd3ff5ebd6af9b6ba120f039819"
+    },
+    "dataList[id=8].content": {
+      "pl": "czy ta ręka nie zechce mi uciąć języka, żebym już nigdy więcej nie mógł się odezwać?",
+      "kr_sha256": "048254dc2acf45c24fd5e04472f851324e5908b779a722accba2704e38a73f6e",
+      "en_sha256": "99cfb905a5995c55d874e97f5c48e2dc307739f54e9c404d94e61f3959acd557"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    }
+  }
+}

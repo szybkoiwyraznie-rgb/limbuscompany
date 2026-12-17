@@ -1505,30 +1505,30 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** I would like to ask you to save business until later. I'd like to clean my blade in peace.
-- **Poranne powitanie:** Good morning. A bit busy, though... Today, we have the Syndicate gathering to attend and payments to make for the Thumb. Haah, my head's starting to hurt, having to deal with scheduling on top of my other responsibilities. I guess this is what I get for getting shoved into this position last minute.
-- **Popołudniowe powitanie:** Ah... yeah, the former Captain used to enjoy having lunches with the underlings from time to time. I don't, because I don't really agree with that philosophy. It's exhausting that I have to deal with them at all.
-- **Wieczorne powitanie:** If you've got nothing better to do, quit loitering out here and get your ass—oh. Apologies, I thought you were one of my underlings. When they get drunk and make a mess, it can be a real headache to deal with. Especially when I'm already swamped with work...
-- **Rozmowa 1:** Kokuuntō... I didn't think I'd receive it so soon. The last we heard of our former Captain was that she got dragged into some Library or something, and... she's been gone ever since. So... Well, I guess the Patriarch also realized that the Captain's seat shouldn't remain vacant for too long. Makes sense he was so anxious to fill it quick.
-- **Rozmowa 2:** Our Patriarch, he's... well, he's old now and had to replace one of his wrists with a prosthetic, but he used to be someone, you know? One of the Ten Blades of the East. He's a pretty jolly old guy, but when he gets serious... I can feel the chill running down my spine just from looking at him.
-- **Rozmowa 3:** Haaah… this is the pits. I don’t even get to draw my blade often unless it’s for something important, and I always have to babysit my underlings. I miss the good old times, cutting off the tongues of bastards who thought they were hot shit…
-- **Rozmowa po synchronizacji 1:** Please tell me you didn't involve me in this mess just to deal with these small fries. This is no street brawl, know what I mean? This is a Syndicate Showdown. So... ... you should understand that I can't let this go without seeing your boss's mug.
-- **Rozmowa po synchronizacji 2:** You should get familiar with the rules of the Backstreets. And the rules don't take kindly to people trying to sweet-talk their way out of trouble. ...It’s rather infuriating now that I think about it. I'll be taking your arm as well. ... Oh, huh. I guess the former Captain's habits are rubbing off on me.
-- **Synchronizacja:** My name is Ishmael, thirty-fourth Captain of the Kurokumo Clan... And I accept your Showdown challenge.
-- **Bezczynność:** Stop hesitating and say it straight. You're starting to get on my nerves.
-- **Wybór do składu:** You want *me* to make a move?
-- **Wejście na etap:** Nice.
-- **Wybór w walce:** Anything left to say?
-- **Rozpoczęcie ataku:** Here I go.
-- **Przełamanie wroga:** My, didn't you know? You've been cut.
+- **Pozyskanie Tożsamości:** Jeśli ma pan sprawę, proszę przyjść później. Nie chcę, żeby ktoś mi przeszkadzał, kiedy czyszczę ostrze.
+- **Poranne powitanie:** Dzień dobry. Dziś jest narada Syndykatów, a do tego zaplanowano oddanie daniny Kciukowi, więc przedpołudnie zapowiada się pracowicie… Ha, może dlatego, że zajęłam to stanowisko w pośpiechu, ale kiedy jeszcze sama muszę układać grafik, głowa mi pęka…
+- **Popołudniowe powitanie:** Ach… Poprzednia wicedowódczyni dość chętnie jadała obiady z podwładnymi. Ja mam trochę inne zdanie, więc tego nie robię. Przepychanie się z dołem też potrafi zmęczyć…
+- **Wieczorne powitanie:** Nie łaź tu po nocy, jak nie masz nic do roboty, tylko szybko do… Ach, przepraszam. Myślałam, że to któryś z moich ludzi. I tak jest urwanie głowy, a jak się taki upije i narozrabia na mieście, mam tylko kłopot…
+- **Rozmowa 1:** Kokuuntō… Prawdę mówiąc, nie sądziłam, że dostanę go tak wcześnie. Odkąd przyszła wieść, że poprzednią wicedowódczynię wciągnęło nagle jakieś miejsce zwane Biblioteką… już nie wróciła. Cóż, długi wakat na stanowisku wicedowódcy nikomu nie wychodzi na dobre, więc może nic dziwnego, że dowódcy się spieszyło.
+- **Rozmowa 2:** Dowódca… Teraz ma protezę zamiast uciętego nadgarstka, no i swoje lata, ale kiedyś był niesamowitym człowiekiem, jednym z ‘Dziesięciu Ostrzy Wschodu’. Jest bardzo wesoły, ale kiedy podchodzi do czegoś na poważnie… samo patrzenie na niego mrozi całe ciało…
+- **Rozmowa 3:** Haaa… Aż mnie nosi. Jak nie ma grubszej sprawy, to i okazji, żeby wyjść i pomachać mieczem, jest niewiele. Do tego trzeba uważać, czy dół się dobrze sprawuje. …Kiedyś było lepiej, kiedy ucinałam ozory pyskaczom…
+- **Rozmowa po synchronizacji 1:** Mam nadzieję, że nie ściągnęliście mnie tu tylko po to, żebym rozprawiła się z takimi płotkami. To nie jest zaczepka na ulicy. Jeśli Syndykaty z narażeniem życia wołają o ‘rozstrzygający pojedynek’… to chyba oczywiste, że muszę zobaczyć gębę waszego szefa?
+- **Rozmowa po synchronizacji 2:** Takie są reguły Zaułków. Tutaj spraw nie załatwia się ozorem. …Jak tak pomyślę, to bezczelność. Zabiorę też jedną twoją rękę. …Ach, znowu przejęłam sposób mówienia poprzedniej wicedowódczyni.
+- **Synchronizacja:** Trzydziesta czwarta wicedowódczyni Klanu Kurokumo, Ishmael. …Przyjmuję twoje wyzwanie na rozstrzygający pojedynek.
+- **Bezczynność:** Nie działaj mi na nerwy. Jeśli masz coś do powiedzenia, to szybko.
+- **Wybór do składu:** To ja mam się ruszyć?
+- **Wejście na etap:** Doskonale.
+- **Wybór w walce:** Masz jeszcze coś do powiedzenia?
+- **Rozpoczęcie ataku:** Idę.
+- **Przełamanie wroga:** Ojej, nawet nie zauważyłeś, że cię cięłam?
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** How are you keeping up with me this well...?
-- **Własna śmierć:** ... Kuh. So this... is where the thirty-fourth Captain falls...
-- **Udana próba:** Hah. Are you running short on people to do these chores?
-- **Nieudana próba:** ... These cleanups are underlings' jobs anyway.
-- **Zwycięstwo:** Let's go, Heathcliff. Clean up this mess, will you? And cut off their heads—about three would do. We'll need something to report back, after all.
-- **Zwycięstwo EX CLEAR:** That was disappointing... Now that your leader's dead, looks like our Syndicate will be absorbing yours. ... You won't be a part of our family, though, so know your place.
-- **Porażka:** ... Be honest. Which one of you idiots started this ridiculous fight? I *clearly* remember asking all of you not to get into any trouble...
+- **Pokonanie wroga:** Z takimi umiejętnościami krzyżujesz ze mną miecz…?
+- **Własna śmierć:** …Khe. Trzydziesta czwarta… dotarła tylko… tutaj?
+- **Udana próba:** Ha. Nie ma komu tego zlecić…
+- **Nieudana próba:** …Sprzątanie trzeba było zlecić chłopakom.
+- **Zwycięstwo:** Chodźmy. Heathcliff, uprzątnij te śmieci i wracaj. Trzeba zameldować na górze, więc pozbieraj przynajmniej te trzy łby, co się tam walają.
+- **Zwycięstwo EX CLEAR:** Nudy… Wasz szef nie żyje, więc teraz będziecie harować pod naszym Syndykatem. …Za rodzinę nikt was nie będzie uważał, więc znajcie swoje miejsce.
+- **Porażka:** …Kto pierwszy wszczął tę bezsensowną bójkę? Przecież. Mówiłam. Żeby nie rozrabiać na mieście…
 
 ### 000 Kandydat na głowę rodu — Ishmael
 Season 6: Zàng Huā Yín · Kandydat na głowę rodu, Ród Jia, H Corp.
@@ -1724,30 +1724,30 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** No flower ever endures the fall... or so they say. Hongyuan's certainly not changed one bit. Except for its roads, I suppose.
-- **Poranne powitanie:** That was one crazy night... I'm almost surprised to see you in the sun this morning, unharmed. Must've gotten lucky. But you better keep your guard up. Sunshine isn't much of a deterrent for assassins.
-- **Popołudniowe powitanie:** Manners are learned when the storehouses are made abundant. Let's not waste any money on food, okay? The morale and health of my clan is more important than that.
-- **Wieczorne powitanie:** Haah... pitch-black darkness, huh? We should probably say goodbye to proper sleep from here on out. Wonder how many uninvited 'guests' we'll get tonight.
-- **Rozmowa 1:** I am Ishmael of the Jia family, candidate for the seat of Family Hierarch of Hongyuan. I have found my clue, and I have returned to Hongyuan. Uh... what... what do you mean, that's weird...? ... Yeah, no. There isn't anything weird about that. Of course I'm a Jia, I was born and raised by the Jia family.
-- **Rozmowa 2:** They won't even bat an eye at mediocre offerings, but... waters of river Lethe will be sure to get even the venerable Jia Mu's attention. Pretty sure I'm the only candidate who's brought anything from a river in the deep place.
-- **Rozmowa 3:** My motivation for wanting to become a Family Hierarch? Well that's... I... hm. I never gave it much thought, if I'm being honest. But it's what everyone and the family seniors want? Because I'm a Jia family child? Well, hopefully I'll find out by the time the Evaluation is over. My motivation, separate from that of the family.
-- **Rozmowa po synchronizacji 1:** I've been hearing these strange songs from the Backstreets... I suppose it won't be long before he returns. I just hope I won't ever have to run into him, but... It's inevitable that we'd come to blows sooner or later.
-- **Rozmowa po synchronizacji 2:** Heishou Packs will make for really, really powerful hands in the Family Hierarch Evaluation, but... I don't really have any sponsors, which means that I've only held their leash twice in my life. The first time, I relinquished my leashes to free *** ***. And the other time, well... I lost it thanks to some dumbass from a different family.
-- **Synchronizacja:** Didn't even have the courtesy of showing up to my banquet, but now you're here... at my Nuanxiangwu. Itching for a chance to cut off my head, huh?
-- **Bezczynność:** ... If you've got something to say, say it. Don't just stand there spacing out.
-- **Wybór do składu:** Hm. Good eye. I'm a rare talent around here, you know?
-- **Wejście na etap:** Hooh... I just need to do exactly as I prepared...
-- **Wybór w walce:** Please, I don't need any unnecessary fussing. I prefer the silence.
-- **Rozpoczęcie ataku:** Let's take them all out. No need to waste our time here.
-- **Przełamanie wroga:** Hmph. You're open!
-- **Przełamanie:** Agh! What the hell—
-- **Pokonanie wroga:** Nice try.
-- **Własna śmierć:** What a... short-lived spring this is...
-- **Udana próba:** This is easier than pulling something from my pocket.
-- **Nieudana próba:** ... Wait, let me try that again. Come on, I said let me try that again!
-- **Zwycięstwo:** I wouldn't have participated in the Family Hierarch Evaluation if I was someone who'd let this little victory get to my head. Well... why don't you help me out a little more? I'll double, triple, quintuple your rewards should I become the next Hierarch.
-- **Zwycięstwo EX CLEAR:** Huh, didn't think it'd be that easy. Guess I could afford to be a bit more generous with the bonuses for my clan today... Hey, this is what money's for. To celebrate good tidings.
-- **Porażka:** ... My clan... destroyed...? They didn't... even stand a chance... Haah, it's... ngh, it's nothing. This is all my fault. I... should've been better prepared.
+- **Pozyskanie Tożsamości:** Mówią, że żaden kwiat nie przetrwa jesieni, a w Hongyuan, nie wiedzieć czemu, nic się nie zmieniło. Ach, chociaż ulice chyba są już nie te same.
+- **Poranne powitanie:** Noc była dość niespokojna, a pan wychodzi cały w świetle dnia… Widać miał pan szczęście. Ale lepiej uważać. To, że nastał dzień, nie znaczy, że zniknęły zasadzki na pańskie życie.
+- **Popołudniowe powitanie:** Kiedy spichrze są pełne, ludzie znają obyczaje, więc na jedzeniu nie trzeba oszczędzać. Duch i kondycja klanu są dużo ważniejsze niż takie grosze.
+- **Wieczorne powitanie:** Haa… Ciemno choć oko wykol, więc od dziś o spokojnym śnie można zapomnieć. Ciekawe, ilu będzie nocnych nieproszonych gości.
+- **Rozmowa 1:** Kandydatka na głowę rodu Hongyuan, Ishmael z rodu Jia. Wróciłam do Hongyuan ze śladem. Co… że coś tu jest nie tak…? …A co ma być nie tak? Od urodzenia żyję w rodzie Jia, więc to chyba oczywiste, że jestem z Jia.
+- **Rozmowa 2:** Byle jakim wynikiem trudno zwrócić na siebie uwagę, ale wody Lete na pewno zainteresują nawet czcigodną Jia Mu. Bo kandydatka, która przyniosła cokolwiek z rzeki w tamtej głębi, jest na pewno tylko jedna: ja.
+- **Rozmowa 3:** Czemu chcę zostać głową rodu? No przecież… hm. Nigdy się… nad tym nie zastanawiałam. Bo starszyzna tego chciała, odkąd byłam mała? Bo urodziłam się w rodzie Jia? Chciałabym znaleźć, zanim próba się skończy. Własny powód, niezależny od rodu, dla którego chcę zostać głową rodu.
+- **Rozmowa po synchronizacji 1:** Skoro z Zaułków dochodzi podejrzane śpiewanie… on wkrótce wróci. Mam nadzieję, że te złowróżbne kroki nie skierują się w tę stronę… ale skoro jestem kandydatką, prędzej czy później musimy się zderzyć.
+- **Rozmowa po synchronizacji 2:** W próbie na głowę rodu Heishou to bardzo mocna karta… ale nie mam porządnych pleców. Cugle Heishou trzymałam tylko dwa razy. Raz puściłam je, żeby uwolnić ***, a drugi raz… uff… straciłam je głupio przez jakiegoś smarkacza z innego rodu.
+- **Synchronizacja:** Na ucztę nikt nie raczył przyjść… a do Nuanxiangwu zbiegliście się, żeby spróbować ściąć mi głowę.
+- **Bezczynność:** …Jak ma pan coś do powiedzenia, proszę mówić. Zamiast tak stać i milczeć.
+- **Wybór do składu:** Hm. Ma pan oko. Tak zdolne osoby jak ja to tutaj rzadkość.
+- **Wejście na etap:** Uff… wystarczy zrobić wszystko tak, jak przygotowałam…
+- **Wybór w walce:** Dziękuję za zbędne zainteresowanie. Wolę ciszę.
+- **Rozpoczęcie ataku:** Bez przeciągania, sprzątnijmy wszystkich.
+- **Przełamanie wroga:** Hmf. Ale niedbale!
+- **Przełamanie:** Kh! Co to za sztuczki…
+- **Pokonanie wroga:** Niezła próba.
+- **Własna śmierć:** Ta wiosna… taka krótka…
+- **Udana próba:** Coś takiego to łatwiej niż wyjąć coś z kieszeni.
+- **Nieudana próba:** …Chwileczkę. Spróbuję jeszcze raz. No, mówię przecież, jeszcze tylko raz?
+- **Zwycięstwo:** Gdybym miała się cieszyć z tak marnego zwycięstwa, w ogóle nie stawałabym do próby na głowę rodu. No… skoro już tak wyszło, niech pan pomoże jeszcze trochę. Jeśli zostanę głową rodu, odpłacę wielokrotnie.
+- **Zwycięstwo EX CLEAR:** Ha, nie sądziłam, że pójdzie tak łatwo… Trzeba rozdać klanowi trochę srebra. W taki szczęśliwy dzień można trochę poluzować sakiewkę.
+- **Porażka:** …Pokonani, nie kiwnąwszy palcem…? Mój… klan…? …Uff… to, ach… nic. To pewnie… dlatego, że źle… się przygotowałam.
 
 ### 000 Szef Biura Jeonga — Ishmael
 Walpurgisnacht - VII · Fikserzy, Biuro Jeonga, Biuro Współpracujące - Öufi
@@ -1957,30 +1957,30 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** You know what they say—sometimes in life, you gotta stop and smell the flowers. Hah, too bad people we deal with often end up pushing daisies.
-- **Poranne powitanie:** I know it's a strange question for someone working in this line of business to be asking, but... I wonder how they bankroll themselves? I'm talking about gamblers like those guys over there whose asses are parked in gambling dens all day, all night. ... Well, I guess that explains why they spend most of their days chasing after that one life-changing win before people like us deal with them.
-- **Popołudniowe powitanie:** Games played with any of those flower cards—Hwatu, Hanafuda—are our specialty. Find different specialists if you're looking for someone to observe games played with other stuff, like poker or mahjong. Well, I guess we *could* take your contract for those games too, but... it's common sense to have a specialist present for high-roller games. Even if you're just playing ddakji with these cards.
-- **Wieczorne powitanie:** Hey, what are you doing loitering around here at night? Don't get yourself in trouble and go someplace safer—it's like a powder keg in here right now. And especially steer clear of those two over there, got that? Yeah, that guy with dead eyes, and that one over there who's just got a hand chopped off.
-- **Rozmowa 1:** If you feel like you're on a lucky streak that's too good to be true... You might want to pause and see if you're the "sucker" in that game.
-- **Rozmowa 2:** Well, you know the type. People who accuse their opponents of cheating because they can't admit they lost... You know, sore losers. Our Office's job usually entails making sure they don't kick up a fuss. Yeah, kinda like how Öufi oversees contracts... Which is why we're working under their umbrella, I suppose.
-- **Rozmowa 3:** One day, I'd like to oversee a Blue Diamond game that takes place way up on the top floor. You know, the Diamond games where only the highest of high-rollers get to participate. Sure, a good payday's nice, but... sometimes, it's not all about the money. It's just that in this business, there's no better acknowledgment of my career than getting called to oversee a game that only employs the best of the best.
-- **Rozmowa po synchronizacji 1:** Had a feeling this game wasn't going to waste any time turning into a shitshow. Alright, you! Stop right there. Anyone who tries to leave this table, touch a card, or so much as even sneeze... I'll chop off your hands.
-- **Rozmowa po synchronizacji 2:** "Low at Night, High at Day." For night games, the smallest draw goes first; for day games, the highest draw. We've been sitting through the daybreak the whole time, folks. Why are we still arguing about this? You lost, so quit arguing and cough it up. Oh, by the way... according to the rules of this game as observed by us, you can also choose to cough up your entrails. Let me know if you need a hand.
-- **Synchronizacja:** Nope. The card's out in the open... there's no forfeiting once the die is cast. No matter how screwed you are.
-- **Bezczynność:** ... *whistle* Gokō? Hard to believe that wasn't a sleight of hand.
-- **Wybór do składu:** Let's head out. Are we attending as observers to a Hwatu Card game for this contract?
-- **Wejście na etap:** Alright, bets on the table.
-- **Wybór w walce:** I'm already carrying out my duties as an observer. Chatting me up is a rule violation.
-- **Rozpoczęcie ataku:** Hey now, that makes a matching hand!
-- **Przełamanie wroga:** Let's go! Koi-koi!
-- **Przełamanie:** What a shitty hand...
-- **Pokonanie wroga:** Hmph. You went all-in, didn't you?
-- **Własna śmierć:** Never thought I'd be cornered like this...
-- **Udana próba:** Hmm. Jangttaeng.
-- **Nieudana próba:** ... Mangtong? Shit, that's the worst possible hand...
-- **Zwycięstwo:** Couldn't you have just enjoyed the game without losing your cool? Seriously, you only have yourself to blame for this mess... *sigh* These notes will be processed as per the game rules observed by our party. I should've raised the observer's cut for unclaimed cash in the contract... If only I'd known.
-- **Zwycięstwo EX CLEAR:** I see now why they hired us for the whole gambling den... This hole's full of cheating bottom dealers. Whew... we should be set for the next month even if we don't pick up a single contract. Hell yeah.
-- **Porażka:** I think I'll... fold this round. Can't finish the contract if I'm too dead to carry it out, right? Hah, I've got to get reinforcements from the office.
+- **Pozyskanie Tożsamości:** Podobno człowieka nie wolno uderzyć nawet kwiatkiem… Ha, a nasze kwiatki w biciu ludzi mają niezłą wprawę.
+- **Poranne powitanie:** Głupio mi to mówić, skoro sama zarabiam przyczepiona do domu gry… ale skąd ci ludzie biorą na stawki, jeśli od bladego świtu siedzą przy stole? …No tak, nie mają gdzie zarobić, więc liczą tu na jeden wielki strzał, aż w końcu to my po nich sprzątamy.
+- **Popołudniowe powitanie:** Specjalizujemy się w nadzorowaniu gier w karty hwatu. Przy pokerze, mahjongu i innych grach, gdzie używa się czegoś innego, proszę zwrócić się do specjalistów od nich. No, nie żebyśmy nie umieli… ale im ważniejsza gra, tym oczywistsze, że siedzi przy niej nadzorca specjalista. Nawet jeśli kartami hwatu gra się w wojnę.
+- **Wieczorne powitanie:** Czemu pan się tu tak kręci o tej porze? Teraz jest najbardziej nerwowo… więc proszę nie plątać się pod nogami, tylko iść w bezpieczne miejsce. A zwłaszcza niech pan nie podchodzi tam… do tego z nieobecnym wzrokiem ani do tego, którego porzucili z odciętą dłonią.
+- **Rozmowa 1:** Jeśli karta ciągle idzie tylko tobie, warto się raz zastanowić… kto przy tym stole jest frajerem.
+- **Rozmowa 2:** No, tacy są wszędzie. Gra rozstrzygnięta, a oni: nie uznaję, tamten oszukiwał… Zwykłe uliczne łachudry. Nasze biuro pilnuje, żeby tacy ludzie nie robili awantur. Właściwie to coś jak poświadczenia Stowarzyszenia Öufi… No, dlatego pracujemy pod skrzydłami Öufi.
+- **Rozmowa 3:** Kiedyś… chciałabym nadzorować grę Diamond na samym szczycie… a dokładniej Blue Diamond, w której grają tylko ci ponad wszystkimi. No, nie chodzi o to, żeby więcej zarobić… choć to też nieźle. W tej branży nie ma lepszego uznania dla kariery. Bez umiejętności nikt by cię tam nie zawołał.
+- **Rozmowa po synchronizacji 1:** Tak myślałam. Wiedziałam, że zaraz zrobi się piekło. Ty tam! Stój. Kto od tej chwili odejdzie od stołu, dotknie karty albo choćby kichnie… temu utnę rękę razem z nadgarstkiem.
+- **Rozmowa po synchronizacji 2:** ‘Za dnia zaczyna dziesiątka, nocą jedynka.’ Od jak dawna już świta, a wy dalej się o to kłócicie? Dość gadania, przegrał pan, więc proszę wypluć pieniądze. No… według reguły nadzoru tej gry może pan też wypluć flaki. Pomóc?
+- **Synchronizacja:** Dość. Karta rzucona, nie ma odwrotu. Raz wyłożonej karty… choćby sytuacja była najgorsza, cofnąć się nie da.
+- **Bezczynność:** …Fiu, gokō? I to bez szwindlu.
+- **Wybór do składu:** Chodźmy. Zlecenie na nadzór gry w hwatu?
+- **Wejście na etap:** No, gra się toczy.
+- **Wybór w walce:** Już nadzoruję. Zagadywanie mnie to naruszenie zasad.
+- **Rozpoczęcie ataku:** Oho, para!
+- **Przełamanie wroga:** Dobra, koi-koi!
+- **Przełamanie:** Co za parszywe rozdanie…
+- **Pokonanie wroga:** Hm, wszystko na jedną kartę?
+- **Własna śmierć:** Że też dałam się zapędzić w kąt…
+- **Udana próba:** Hm, para dziesiątek.
+- **Nieudana próba:** …Zero oczek? Jakim cudem…
+- **Zwycięstwo:** Trzeba było grzecznie się zabawić i iść, a nie się złościć i robić taki bałagan… Ech, te pieniądze rozliczę zgodnie z regułą nadzoru tej gry. Gdybym wiedziała, wynegocjowałabym w umowie większy procent dla nadzorcy od pieniędzy bez właściciela.
+- **Zwycięstwo EX CLEAR:** Myślałam, czemu zlecenie obejmuje cały dom gry… a tu tylu oszustów ciągnących karty spod spodu. Fuu… przez miesiąc możemy nie brać zleceń. Biuro się obłowiło.
+- **Porażka:** Pasuję w tym rozdaniu. W takim stanie nie ma mowy o zleceniu, ledwo własną skórę uratuję… Ha, trzeba będzie ściągnąć więcej ludzi z biura.
 
 ### 000 Dom Pająków: Uczeń ze Środkowego Palca — Ishmael
 Season 7: Kumo no ito · oti on akA · Palce, Środkowy Palec, Dom Pająków

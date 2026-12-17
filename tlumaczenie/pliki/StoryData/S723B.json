@@ -1,9 +1,319 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Trzsz… trzsz…",
+      "kr_sha256": "40a934f4125bf9195e79a122377669d22848fb1b53be8105f54c183590864265",
+      "en_sha256": "1a36908bdec2386affad420209f5cd06d0c6f5bff34b83ab02b8e9281d362f8a"
+    },
+    "dataList[id=10].content": {
+      "pl": "Zniknęli też wszyscy aktorzy-Krwiopijcy, którzy tak wspaniale was straszyli.",
+      "kr_sha256": "de774aa30bdd8dc4afe8919994fa174818bd840b5a604f3875701a92b818fde8",
+      "en_sha256": "36b78dc32a229618aad2e4d2b0304484607ae994f41f9240803c5c2b60b8730e"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Wszyscy ci złoczyńcy ponieśli zasłużoną karę.",
+      "kr_sha256": "a869e1e3e9b755dcfff7516b8c9771ed3790270f60b345a530bd22977dea1ef2",
+      "en_sha256": "01e82c74e3a432fd12e30c45d1d5c45a6153e59cb57a2870fe2ba510523d167c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nawet nasz lektor…",
+      "kr_sha256": "4827d377827e62558a77b80467391c483ca12f5e37a82e68337dbf7e484fcc41",
+      "en_sha256": "ed3ebd3be55c1f2cd03030f12e17ad4ee1d8d5ce9ebbc61116f11a466e1107d9"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wygląda na to, że zamiast sesji zdjęciowej przyda się raczej objaśnienie tajemnic tego królestwa.",
+      "kr_sha256": "abed7d969b73d519d517e9cf680a3d57650e445f648e5f7ad67ef988f00fc042",
+      "en_sha256": "8ce8d907f813eaab5765bb8c25c39380e82574f8fb2aa69bcae5c17f02c2eede"
+    },
+    "dataList[id=14].content": {
+      "pl": "Głos zza głośnika ciągnął dalej lekko podekscytowanym tonem, jakby przewidział obecną sytuację albo wiązał z nią jakieś nadzieje.",
+      "kr_sha256": "4231162c250ba8adf60bbd7b352e57fb65fd3f43d2ac5f53cb09f248b43e001d",
+      "en_sha256": "1f0f177497702ca1a24a748728bc71e8b7905b17b026ce84986492b20e1d7f31"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Król przez długie lata mieszkał samotnie w ogromnym zamku.",
+      "kr_sha256": "343125bfbed7688362c10a11dfe72b4a7e12cbf17ff23ac0c56be811ea0d21b5",
+      "en_sha256": "1137acebf68325f124c6114bcf533459b3e7ea60fba16220ce3d4d98ab4a4e14"
+    },
+    "dataList[id=16].content": {
+      "pl": "Życie tam, gdzie nie ma nikogo, z pewnością nie było łatwe.",
+      "kr_sha256": "ddb3504834891c843fa1226c3d2c68f2769934b35799caef75f603619886702c",
+      "en_sha256": "2bd7ce6d1c63de95ee50d0ef29de9ab068d77d0767da1d1549e7c9c696cd6d83"
+    },
+    "dataList[id=17].content": {
+      "pl": "Samotne poranki, ciche noce. Serce króla każdego dnia, bez wyjątku, wypełniała pustka.",
+      "kr_sha256": "3fa2d9a2fb9c522af0d13f978e959e5714e948f32e1c0606ff083919ef682872",
+      "en_sha256": "50ebe442a430e1cef022a6341fcb25afce5f251303758d806fd0c6bde99c9e99"
+    },
+    "dataList[id=18].content": {
+      "pl": "Król był tak bardzo samotny, że zapragnął mieć rodzinę.",
+      "kr_sha256": "709a3382bee0bddece3bbfe667e9747fec044111bfe8ce6c92326ae05c935b13",
+      "en_sha256": "c9f0e4f8f5305157847542b714fcf7ab71156336f31b46ae7b96f116824671ab"
+    },
+    "dataList[id=19].content": {
+      "pl": "Żarliwie… bardzo żarliwie.",
+      "kr_sha256": "c991246c4d972e734093c350a0850a777944eb3a14d1c96656ae7e85d66f1588",
+      "en_sha256": "752437952f4872b41738de67b568b4e522f4dd931384fbf3d89c62ef94fb1eba"
+    },
+    "dataList[id=1].content": {
+      "pl": "Gratulujemy, dzielni odkrywcy. Odkryliście wszystkie tajemnice królestwa.",
+      "kr_sha256": "fa728b8055cb369306d322241536c5170fda6aaa18543efaabdfc421bc57cc32",
+      "en_sha256": "3ec0b7e450a4680ff66944f26e6d1ee1a05810decca8aead09edf704c7a4acc8"
+    },
+    "dataList[id=20].content": {
+      "pl": "I tak, zgodnie ze swym życzeniem, król zaczął tworzyć rodzinę związaną krwią… która miała być z nim do końca życia.",
+      "kr_sha256": "a9161dcc4b151f24d5748e057aa4b052a9022a80863a2e8bf986b7f21f6cd905",
+      "en_sha256": "c3a432654f1eb8784f6dff1cc77e983a6554e40e9fac9301ad1910db3f6a532f"
+    },
+    "dataList[id=21].content": {
+      "pl": "Król obdarzał całą rodzinę hojną miłością. I niebawem zimny zamek stał się domem dla wszystkich, pełnym śmiechu.",
+      "kr_sha256": "cc1f4191be9f39fab8c3237e6f602c47cdd3d3b3dbc6b3ebea873cd7ef8dd734",
+      "en_sha256": "3788f3670fd895cb038583d28a48577e206bec420331dd30491d522bf95f1bc1"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ale może szczęście po prostu nie trwa długo.",
+      "kr_sha256": "6f8af24326deae56661c4faa2d4fc13d3ab7a8deabb4ee0345241f2b3450b04c",
+      "en_sha256": "ee5a37c9e735ecde27c769c03fcd0f7cfcf419d110477aff2d2efd7b25a97229"
+    },
+    "dataList[id=23].content": {
+      "pl": "Pewnego szczęśliwego dnia z dalekiego królestwa przybył w odwiedziny pewien rycerz.",
+      "kr_sha256": "6be1ad34a12203cb24aadf8efc35ff6ddada1232dd23f58589e2706b5ee0ed1a",
+      "en_sha256": "be355eb6a29e64c861ffb31a25cf6927f0285476a0f0c4af092ee5124c1a6078"
+    },
+    "dataList[id=24].content": {
+      "pl": "Rycerz przewędrował świat poza zamkiem wzdłuż i wszerz i nosił w sobie setki przygód i tysiące opowieści.",
+      "kr_sha256": "42ded8f310be197e3f4b7733bf9e21686a1a548cd7253ed7b481890929f28b3b",
+      "en_sha256": "e89fe433b378ae898c279575f16b91733cc108b6ec9336bac84209d8fc0fff90"
+    },
+    "dataList[id=25].content": {
+      "pl": "Król, który całe życie spędził w zamku, poprosił rycerza, by opowiadał mu historie.",
+      "kr_sha256": "1b1268749499474baf91d99d45374f813751d61c5b16c09dd25dcc181f67ff4f",
+      "en_sha256": "95a7f5fcf0fade0134e1fa452af3ac3d62db43f83f61c0ee90722932c57e0e57"
+    },
+    "dataList[id=26].content": {
+      "pl": "Rycerz nie miał powodu odmówić. Rzekł: “Opowiem królowi o wszystkim: o świecie, który ujrzały me oczy, o przygodach, które mnie spotkały!”",
+      "kr_sha256": "8b2ead989426f473cab6afbab6b2210bc0708f77973b22dfd366d2b71ac0a6a5",
+      "en_sha256": "cb5e8fb1f372e2cd21ac46a0729932aa5dfef5b70977792e7f13c35a4f40daee"
+    },
+    "dataList[id=27].content": {
+      "pl": "Wkrótce zamek wypełniły pasjonujące opowieści o przygodach, od których serce króla biło żywiej. Jednego dnia o żegludze przez wzburzone fale, innego o żarliwej miłości pewnych ludzi, jeszcze innego o śmiertelnym boju z potworem… Opowieściom nie było końca.",
+      "kr_sha256": "2c4681f4b9f0335846cd6b558a4bf6a5f1b345ee7d2aaf31119b5cdbff445799",
+      "en_sha256": "1283681df85cb7e7542804c0de415f22b575e49a2523d5d3c800d2f2031cb4de"
+    },
+    "dataList[id=28].content": {
+      "pl": "Król, który całymi dniami i nocami bez snu słuchał opowieści rycerza, pewnego dnia pojął pewną ważną prawdę.",
+      "kr_sha256": "51cc65ed9b02c8de79c9757b7a4d40cd14750cf455ebacb2ca465664c53713ab",
+      "en_sha256": "2a6f3e7e51c1cc9f6db7c4a5698539e13e9e60a21809e04d9a932270de2337be"
+    },
+    "dataList[id=29].content": {
+      "pl": "Że sama rodzina z krwi… samo szczęście w zamku nie wypełni do końca jego pustki.",
+      "kr_sha256": "c0795496674f13fe8dd15ff6b879ca78af89369fcde48905bf4531df8c53d5ec",
+      "en_sha256": "830809b68dc8f171697261b6a099fa6d8d798a079bbdbe0b538fef92ae9ea6e5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Życzymy, byście i w świecie na zewnątrz, stając twarzą w twarz z lękiem, zawsze dzielnie go pokonywali…",
+      "kr_sha256": "4468d243bac502cf48ef96875bb41b27ae4f8d19f2fc2568f50106f203ba151e",
+      "en_sha256": "bb4c627b34067da3cd4f6a58750f7bea5f21d3a17b8c8d20567034035e0f56dc"
+    },
+    "dataList[id=30].content": {
+      "pl": "Zaczął więc wypełniać ją przygodami rycerza. A jego miłość, skierowana dotąd tylko ku rodzinie, z wolna rosła w stronę przygód, w stronę rycerza i w stronę świata za murami.",
+      "kr_sha256": "c416a25be7fd1ef1e2f075d0e6a68f1436bc1d048277852b208276e0ad0085df",
+      "en_sha256": "d47be7f5eba9638228ac64a59800d5329c1eae8c316ba38edc61499c1be21bb3"
+    },
+    "dataList[id=31].content": {
+      "pl": "Rodzina myślała, że to nie potrwa długo. Że król w znoszonych butach i z żelazną kopią w dłoni pogrążył się tylko na chwilę w śnie na jawie.",
+      "kr_sha256": "8ae63820f231496fafae448ebcec5121bda71ec89d7cc44e7771ec3eed101b3e",
+      "en_sha256": "aa346e4a382a7c7021ce9eed2b3270ec52a22c1b237a62ecb1e6e72cf3d22411"
+    },
+    "dataList[id=32].content": {
+      "pl": "Rodzina więc czekała. Aż król, stwórca, który zostawił im w spadku swoją pustkę, znów będzie kochał tylko ich.",
+      "kr_sha256": "5ef0da9e968e7272b57b212f9d12de5e3b98fcb36031ea4203285b9903674231",
+      "en_sha256": "cf461c5049b8847e0bdd261f5ee45cbe7ec523dd969ca0e139ddb69d3ab5d79b"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ale słowa króla, które usłyszeli na końcu tego czekania, wcale nie były dla nich słodkie.",
+      "kr_sha256": "0a06b653cf2ecb85b3157e22a099643e2544d77b1f6f841f590b41552c53e710",
+      "en_sha256": "da2956db32f395281f0be39d6900362ce51e620f347ae154204bb55ca61d0e1f"
+    },
+    "dataList[id=34].content": {
+      "pl": "“Zburzmy ten zamek i zaprzyjaźnijmy się ze wszystkimi ludźmi na zewnątrz!” - zawołał król.",
+      "kr_sha256": "939dc640629406e43c5f80034201727bf8902d4052f4110698236093ef75caea",
+      "en_sha256": "ecf7811984329e1f4d1f9f82b01f7e11df165d7b70379c5b80aeb0c0795e24fb"
+    },
+    "dataList[id=35].content": {
+      "pl": "Rodzina się bała. Zburzyć zamek znaczyło przecież zniszczyć ich przytulną, wieczną siedzibę.",
+      "kr_sha256": "4558a8e9d92beb49e22c1efe72d0c495f80d6a0ab5677e7473592665580b6d09",
+      "en_sha256": "f56b713ec99c2f5174761ae191a9a2610e40a620036ca86885fe2af6462f51b3"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ale rodzina szanowała wolę króla i kochała go, więc wszyscy chwycili za łopaty i zgodnie zaczęli burzyć zamek.",
+      "kr_sha256": "ceeb5bb2a473f2e7f9caab5f7b6e63bf5393fe9c0baaa1d3d90850efd7a65b08",
+      "en_sha256": "e8b82293266429255f1e30376587f30aa4fe0770ef725600910f46424e6281e4"
+    },
+    "dataList[id=37].content": {
+      "pl": "Jednak… ludzie spoza zamku żyli zupełnie inaczej niż ci w zamku.",
+      "kr_sha256": "f16da65d1a4e9481021df86b470cff6c5b7e0f356c91a389251e141df7413066",
+      "en_sha256": "a28e00df01d2e6d300c36f1ab662ac2893ff57a31a7e76797ef56f20fc95fd43"
+    },
+    "dataList[id=38].content": {
+      "pl": "Rodzina króla musiała porzucić wiele rzeczy.",
+      "kr_sha256": "4c4282240ecf308e498608e48c942b67e5d8a19630e44b0c6e53a30abeb995d8",
+      "en_sha256": "1869e7b7e8247d629c957033b0834a024ccddf1341e9a1709359035d3d4474c7"
+    },
+    "dataList[id=39].content": {
+      "pl": "Radość, wesołość, zachwyt, rozkosz, nadzieję, oczekiwanie…",
+      "kr_sha256": "c3388f8f56cefd581e9a6adc4284642dae4ef7dade567e617d6401cb63a8ed3b",
+      "en_sha256": "81979ac7d86a9bf8f7b90f42d22441e8ff24a1b923aa64ced66b9f36c6227db2"
+    },
+    "dataList[id=3].content": {
+      "pl": "A teraz przedstawimy Krwiopijców z Haunted: Bloody Mary, którzy poprowadzą ‘Mrożącą krew w żyłach sesję zdjęciową z Krwiopijcami’.",
+      "kr_sha256": "55c2c0f964f46d55021dc121df7578da9d5084a3f03c6735a3bb7fbffa5c7c7b",
+      "en_sha256": "a650d9542df98c2acaf7f6fd3fa3993be53231827c99628f21af7073cf14e0e9"
+    },
+    "dataList[id=40].content": {
+      "pl": "Tylko porzucając to wszystko… mogli się z nimi zaprzyjaźnić.",
+      "kr_sha256": "36ab89ab043dd32c0c1fd906017924b3ff8aa1b77177b2cf1c5f4a298a5a3e14",
+      "en_sha256": "60187dfc3a49bcbb7623f69b6d606f15c9b66455005a8c2b038119c53986d916"
+    },
+    "dataList[id=41].content": {
+      "pl": "Dlatego król zakazał rodzinie być szczęśliwą.",
+      "kr_sha256": "0b091ce8ca0fd42593be69fe17121246c045e1db7ec7feb6fab5e43b58d64cb1",
+      "en_sha256": "03a20549180a606b92bb52c703595eccd50486dec1b1be92fba2c46b478f7bf3"
+    },
+    "dataList[id=42].content": {
+      "pl": "Wierzył, że sam widok szczęśliwych ludzi za murami sprawi, że rodzina dostanie cząstkę ich szczęścia i też będzie szczęśliwa.",
+      "kr_sha256": "f301a8ad55ee9f325afca0fbd4922fdc0ba9509a305d0127bcaaf5edd9e49bdf",
+      "en_sha256": "900ae4e0fda7a5eb789c49cc4d5f7f10a1760d5950b5fc5e89ae21b5dd2b785a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Wierzył, że ich szczęście kiedyś stanie się naszym szczęściem.",
+      "kr_sha256": "0f1c885163d10baa1367cc2cc6217d471cce602b953389b58664675057a1df6a",
+      "en_sha256": "b86c7fd727f3d5903699396d460e1758eb49367ef4ef2dfa848c09b51c68c86e"
+    },
+    "dataList[id=44].content": {
+      "pl": "I tak wszystkie nasze starania o szczęście stały się grzechem.",
+      "kr_sha256": "6bbeb5d65f25527681b42399678d947334b5965ea2277cbcaf5feaddf139f91d",
+      "en_sha256": "7528a9afc5cf8df4bf6980693004d83113a207a0232e0a317744cffe055c1fcb"
+    },
+    "dataList[id=45].content": {
+      "pl": "Dlaczego za nasze szczęście mamy pokutować?",
+      "kr_sha256": "6bc22fa84c825f87c242f4f1c60649868439f1e0204c47762b9081d6b7d549f8",
+      "en_sha256": "1a12b03e52cf2072328b73f5eb0264722507e00adc1b93b2304dc083badeffc9"
+    },
+    "dataList[id=46].content": {
+      "pl": "Rodzina… Co właściwie chciał przez to powiedzieć?",
+      "kr_sha256": "47dc3e3d50dd5c31f801979efe1cbc4da8729fd793d284c9ae3bdf3e4697dc82",
+      "en_sha256": "9037a45a5685d82824d287d8dc533ebad670b3b6bd2b1ab666565ddc0692a87c"
+    },
+    "dataList[id=47].content": {
+      "pl": "Rozwlekłe brednie.",
+      "kr_sha256": "9b2c36d3d1550991207a35e9bf10e8bbcbcc3c0c947437d6249b9b95bf3ccef2",
+      "en_sha256": "41b887e2672ca0ccbbf516b4fcd3b6599b202486df964a040f79076dada89e2b"
+    },
     "dataList[id=48].content": {
       "pl": "…",
       "kr_sha256": "cfa2e6b92b5d31c782f1460a8e84987f0b691365c78abb833a3df136983ca942",
       "en_sha256": "d30fb8e0aab87e094c3f16a72f856185f459b62aa786dac63adaae27c82c31c4"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ciekawa historia. Czy ta rodzina w ogóle kiedykolwiek była szczęśliwa?",
+      "kr_sha256": "43176441de17ec974966679cd843a75ee391edd066e3d84a89b92ec3559e8aa3",
+      "en_sha256": "0cad430c10343dd9fe014155d9fc51fd53e7edf9fe34f8fa9d56f9c8b37e0f10"
+    },
+    "dataList[id=4].content": {
+      "pl": "Narracja się urwała. Cóż, Krwiopijców do przedstawienia już załatwiliśmy.",
+      "kr_sha256": "5178f4d49da8d00a7638944ea0d8aec610aeb3fb662034673873c7b9d2b09d36",
+      "en_sha256": "913edf434dc8fe27543237503fdbb71b970b061f55ae7d33fbce74bd0853ef0e"
+    },
+    "dataList[id=50].content": {
+      "pl": "Hong Lu mówił zwyczajnie, jakby niezbyt się tym przejmował, ale reszta, może przez ciężar tej opowieści, nie potrafiła wydobyć z siebie słowa.",
+      "kr_sha256": "8d514bdfb37b3a020f5a05c6be3328fdc58778711c0891207ce3588abfbc3abe",
+      "en_sha256": "5ff01483753820db3582a1d5d2ec6460ec5a561a340e8a122fbb7f793bb1d00d"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ach, tam widać znak wyjścia. Na tym chyba ta atrakcja się kończy.",
+      "kr_sha256": "d76fc40b3a0a36ebe2f49e388d47541e71523dcc1be66d1c4ad33764bf985758",
+      "en_sha256": "620574bca1ee2d292012d44e057adbfc0e93d19cc73bfe4d21b54d4bb14e6b3e"
+    },
+    "dataList[id=52].content": {
+      "pl": "<…T-tak. Chyba coś tam jest napisane…>",
+      "kr_sha256": "35fbbff6cdaed68011429f72868c285456b79c4021365884e349d2ac3a0ad9a6",
+      "en_sha256": "57755beb19d2c2a31018e858b8025bea71fcb5d0f272ef9e96521a80727a9bce"
+    },
+    "dataList[id=53].content": {
+      "pl": "Na ścianie widniała informacja wypisana grubymi literami.",
+      "kr_sha256": "02e7f33a0b0f5f1d75f3db7de40ccccb32e77659fe3c195621100a8fb000a0ae",
+      "en_sha256": "b98211e59790ef7325a5bc221fef9323c158694280f6de1783265eb114e0b546"
+    },
+    "dataList[id=54].content": {
+      "pl": "‘Wszyscy Krwiopijcy obowiązkowo raz w tygodniu odbywają rozmowę z Proboszczem.’",
+      "kr_sha256": "7c5ab9ce48a89a6d69094964e1c79579e794ca109bdda6ba314cdda2d7db391f",
+      "en_sha256": "91135d30082092db44f1a69ba522dd0991cf8dd28ecf2f25f0d4636dd046ec06"
+    },
+    "dataList[id=55].content": {
+      "pl": "Rozmowę…",
+      "kr_sha256": "53e698d32a0e0566de8d2b25ee3c6073a94d525c6bddf83a8836cc22f850227a",
+      "en_sha256": "8c686e74f1f13099194347ec6368e65367a1c0aa8178d9e5a9c9e0bb4462be87"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ciekawe, cóż to za rozmowy…",
+      "kr_sha256": "3aa210f68e30a30cbcdd8da2c13e5cbfc621e2a7bbf05b82af5e277b55b3c469",
+      "en_sha256": "8cfcf856af050c3a96083f88cd85a39e8da8f50d9b291840ab7d7423f1780a57"
+    },
+    "dataList[id=57].content": {
+      "pl": "Bo ja wiem… o czymkolwiek? Taka… spowiedź?",
+      "kr_sha256": "59dd91450fd59ccea68a127a63570e44b01357eedf7f7ca5c654f2bfb35ee664",
+      "en_sha256": "e559c8d19ebd0b2013d6a87d785dd44d9d80c6a5625d8ee5aa31e3f150921d9b"
+    },
+    "dataList[id=58].content": {
+      "pl": "No, ale kiedyś…",
+      "kr_sha256": "a3df6ef28e872d9a54af1adf4cd9a8d6effab021c2424f51a1fbbbb56f60fb42",
+      "en_sha256": "7643b69f86c6047a1e4cc390ba5393bab65023bab90dc777b6b8c041f4d893cf"
+    },
+    "dataList[id=59].content": {
+      "pl": "…La Manchaland chyba naprawdę się starał…",
+      "kr_sha256": "9b0ab5171aec34fae07dd6e2fa555de3d74c3713f61a17a9c32c5e928f2f03b5",
+      "en_sha256": "3b617982f8a45152de4c51c4ff04dc02f0d1e60b9dc1658beca3ee31dadb98ba"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pewnie S.P.",
+      "kr_sha256": "22034ac7051ce535d5540303e4c7ecf6ca74da24c0a21b6a96c58cf6eee210e9",
+      "en_sha256": "a06b87f3f63ba346327ebc5d67496799fcd91cb9ba426e65e90320572ec7b70f"
+    },
+    "dataList[id=60].content": {
+      "pl": "Może istotnie marzyli niegdyś o współistnieniu…",
+      "kr_sha256": "0d70fa3b7429f19cb6759bbac02af2c17c77e045063e00acfdc6fc403d1dbdbb",
+      "en_sha256": "3ab917191d646725ac90f2d551d76f55afa6ceacb9ec4d4e12aa83985593ff90"
+    },
+    "dataList[id=61].content": {
+      "pl": "…Nie.",
+      "kr_sha256": "d8470e91dcca7b8635c64904659026298918dbdda679ebfb0842ff7797d2c1ca",
+      "en_sha256": "73da71646690d70c32215674d09cb0244be5f17f27d10edef30812ce82cc75e2"
+    },
+    "dataList[id=62].content": {
+      "pl": "To niemożliwe. To wszystko niegodziwe sztuczki.",
+      "kr_sha256": "f42bf68f95f7a9454b1f51dffc74e3105ba99fe998213de1434f99596eaf3cab",
+      "en_sha256": "e1cf181ca730435cf137e9214986aa2745b8fae2ce5ae5c0c7c461116a8a2790"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Mówi, że pewnie sam by to poprowadził.",
+      "kr_sha256": "581754764bc902757e9bdde0e35f6ab01ebde52d15f755db51f153531e487386",
+      "en_sha256": "258c9d28757775af46d420c45a7072375c373f7e01e98411aa93e5b7b4aa7231"
+    },
+    "dataList[id=7].content": {
+      "pl": "Niestety, wszystkie wskazówki dotyczące tajemnic królestwa zniszczyli goście, którzy byli tu przed wami.",
+      "kr_sha256": "2264d3b3ef01607472d76d5d37756305dd1a3f3d969b1295c38bff384aca0ef7",
+      "en_sha256": "544df481d985eb44d4ccabc72c8b18b335095f28c9ec5283b1846edfc8314d8d"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Tym razem chyba zmieniła się nie tylko jakość dźwięku, ale i głos, nie?>",
+      "kr_sha256": "898c4fb1bdc283b5a4a33eb67c65b375c00ff9de673af783e4fa181e9c429676",
+      "en_sha256": "2c486222f347be198f18af13fe0ceb7df1876d406b669c6a24b6d0ba2d80c170"
+    },
+    "dataList[id=9].content": {
+      "pl": "…To głos tego całego Sansóna.",
+      "kr_sha256": "7dfeec8b38c4b8bb76cba841d8e24afbefa4470ec39922cdf9aa7f13c6088cb5",
+      "en_sha256": "14bb1d2d089689d2d06cadabf6992d0fa00d22d910b0e4e079807334b7deffbf"
     }
   }
 }

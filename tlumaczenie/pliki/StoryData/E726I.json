@@ -1,0 +1,254 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Hę?!",
+      "kr_sha256": "9667069074f135940798d41e837bc8def2bb839e2dd18264c410356be2687494",
+      "en_sha256": "fdd7862c09c730ab2f8fec4c09d216424ea4ce842c99c8631719e1931ea0d631"
+    },
+    "dataList[id=10].content": {
+      "pl": "C-co to znowu jest?! Trzecia frakcja?",
+      "kr_sha256": "1b9b141e4c4bc4ce21ccf7040ea83c929144665afe614bb9f34fafca249c77e2",
+      "en_sha256": "56f1db07946274ff1eeeffebe9f37d9eba73c5cca2e470bf5fc5d3688de9c7cc"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Gdzie wy sobie, do diabła, robicie wszędzie wrogów…?!",
+      "kr_sha256": "814338777509487ac20cd96e296a4739a123b07459c42b130c60e783246619f6",
+      "en_sha256": "d02c6c63152d265c09ae6301621ccea540eab4ddcf4626c00e3dd4f16ad9d8ca"
+    },
+    "dataList[id=12].content": {
+      "pl": "Zilu, tych też załatw!",
+      "kr_sha256": "2df422ecb58250f673d3696f4befa58aa218905f99f531c8a4f6fbc694a84039",
+      "en_sha256": "fad705eec41f7ef34c1dc4f9293b179570653f25803651d5651fd1b81f4fc1c8"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Kompletnie nie orientuje się pan w sytuacji.",
+      "kr_sha256": "66582efd441e7d94753309c54e83f7ccb80c14a2562d3459f25db87267a132d7",
+      "en_sha256": "6aa40568dd29137db63a8a49618ea7b0d1d30aabbcfdd78c92df63bba9cf18a2"
+    },
+    "dataList[id=14].content": {
+      "pl": "Co?!",
+      "kr_sha256": "59b77b3169d2d5bba7da3425812f24beea200b992f7ba60f4735a3d777ea37b3",
+      "en_sha256": "152fdaeac6362348262120812db7a537717e1525ed4741655b3eb9fc6da6eddd"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie wie pan? Ten tam…",
+      "kr_sha256": "46aaf446a32ef903e396bb08a06866f9b0938c4452b262c93fc96783fed0128c",
+      "en_sha256": "0ccf78a3b7f590b2e88efa02a900aa33c3a16f16652dcabb3798b72318f20ca6"
+    },
+    "dataList[id=16].content": {
+      "pl": "Co tu, do licha, robi Środkowy Palec?!",
+      "kr_sha256": "15b22f29cf32739ca5e0fea8c4efc292e97d54ed1bf5c15b593fca9cd4f02259",
+      "en_sha256": "76391569e2ed1e77c65626ce87c8ba52b4ff4af0ca5185e9342ef7847729508b"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Ricardo, Starszy Brat Środkowego Palca.",
+      "kr_sha256": "fa9d7a6badef04334ceeccd2438032e9455769fea0675ef1d90b0e085438f7d2",
+      "en_sha256": "f4ab7e51d673e272583036589353e377b7480e96827193c3717f358a3ad948f4"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ten, który nie dość, że wybił wszystkich Grzeszników, to omal nie wysadził mi głowy.",
+      "kr_sha256": "589315ba30f924f3d8e4089339ac6e1c8c2c218e5bff8c8ba4fc99e8715de8eb",
+      "en_sha256": "89241b28399a1f77c4955c54a129e4af5ac51371ad70d6af5693e847afa4aeff"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Faust… chyba znowu nie będę musiał tego robić…?>",
+      "kr_sha256": "4d4ea391a80789fe33de385db1f080fa92e93cc7573f64edbfceff5e0124dd54",
+      "en_sha256": "4f948fb579b84e395f5386d5b9ce080606b70c4f86e85996dd264cd5fc80394b"
+    },
+    "dataList[id=1].content": {
+      "pl": "W ferworze zaciętej walki… rozlega się nieprzystająca do niej muzyka.",
+      "kr_sha256": "a41a7713c0b242e7e9da3fb40f6b7b8e2370440387ba1f64af336409b97cd553",
+      "en_sha256": "2891d3dc59ec4489c1ac845c865381dbaf071f5576de2955021201e2a90efb03"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Nie. Przynajmniej na razie nie.",
+      "kr_sha256": "e9c88119668c815bebba268afb458ad8b38ea859b03d465dfacedf39d8832ad4",
+      "en_sha256": "39dbc8fe605b5b13f012046b75e8569700114890c8773e78b2debe6095161268"
+    },
+    "dataList[id=21].content": {
+      "pl": "Według oceny LCE siła bojowa Grzeszników wzrosła w porównaniu z tym, co było w zeszłym roku na Wielkim Jeziorze.",
+      "kr_sha256": "20a399446a9d739716831da025277d8a4ff3ad5de65564045b1f72853a87a80d",
+      "en_sha256": "946794c93c6a59ca2bc49dc95de02d2aa1afb9ff00c5bfcdf2fc6550da398c73"
+    },
+    "dataList[id=22].content": {
+      "pl": "Szansa na zwycięstwo wzrosła na tyle znacząco, że nie warto oddawać walki bez próby.",
+      "kr_sha256": "0519db96fc640c2db4c81954b5329a53d9d1c88d961341647e3467b2359ef275",
+      "en_sha256": "1349fed4bf2254a72686ca67ac264dba8101020a74fad420d01b0b06c12e3735"
+    },
+    "dataList[id=23].content": {
+      "pl": "J-jak bardzo…?",
+      "kr_sha256": "af61e3c4a4514555d1e72c1baeabfaa8ec9bc40e4b1901741ed345a292b51f8f",
+      "en_sha256": "ba3a0baab5f033f9e2c8882050aec4e09beb648f417c19a167107cdca2054042"
+    },
+    "dataList[id=24].content": {
+      "pl": "Mamy… niepewność, w którą warto uwierzyć.",
+      "kr_sha256": "b6180c5e80e0b03d0fec92833d775bcf3499df89ae01909d6e22e85d2c44a8f1",
+      "en_sha256": "6fdf894415989ab03cc4fbd08f23071c6d6357503fb4c453ba4075089f70a6fe"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach… dość tych szeptanek na boku.",
+      "kr_sha256": "460cbdfe83ed38f876f65186649870382b84abfcc4764c0a2427f09f35b3d822",
+      "en_sha256": "28bb8eb8260df2a61b1beef1c41adb77f0125c56c68fad43549a9dae89aae16d"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie wiem, o co się tu żrecie…",
+      "kr_sha256": "00b0016e689b65ad17ef3e351e134b564086da5e60f18066c5f9bbf1a78ab108",
+      "en_sha256": "7c3ba1fb1ad4b1ff076982261918d6edfcd8df8bc6aed5cdd2e2683565bc9dfa"
+    },
+    "dataList[id=27].content": {
+      "pl": "…ale przybyłem osobiście aż na Wschód po to, by własnoręcznie wykonać na nim wyrok.",
+      "kr_sha256": "1a4fd6b7d164fd4a4fdb72c10265de0546568f861dd484fbda01cc859fbb92db",
+      "en_sha256": "df9a2407f11b3a8566d93dbd40c6900e0f90d4e240dbe614a8a0796ba91941a7"
+    },
+    "dataList[id=28].content": {
+      "pl": "Mogłem to zlecić tym, co działają na Wschodzie… ale nie, poprosiłem nawet o to Wielkiego Brata ze Wschodu.",
+      "kr_sha256": "41e06d7a888b495226fd005d8e2b796db465a9c51466f3625b37fff816b6f70c",
+      "en_sha256": "5abff80d8ebf4381e547c910f5c7df79f6f776b1d19106e4ede6dc33b38aa211"
+    },
+    "dataList[id=29].content": {
+      "pl": "Więc wy tam, kurduple, wynocha. Egzekucja z księgi Środkowego Palca ma pierwszeństwo.",
+      "kr_sha256": "be121726e73de510fae1e66b026f385a33ba37bc75fc5eb1dc74950ecc62399e",
+      "en_sha256": "9762beb7ff239c90f78eb0b60f2c1d67dd0a2cea9a55bf09faf1d45585c5b1d2"
+    },
+    "dataList[id=2].content": {
+      "pl": "Kiedyś już ją słyszałem… muzyka elektroniczna.",
+      "kr_sha256": "56784efc88906147ec1d020f726a48fb4b94e94170b476aeaca702f67675f0ac",
+      "en_sha256": "10de95c163b5c59c7bfc3d0c0f58c86c077ac818b51bda07d3cb7fb2f2635ef6"
+    },
+    "dataList[id=30].content": {
+      "pl": "Kurdupel?! Ha! Zamknij się, palcowy pachołku z jaskrawo ufarbowanym łbem! To teren H Corp.! J-ja, Yihua…",
+      "kr_sha256": "95b753add1d43f0a702d77ed75102a55c861db409c38da308e0ab56419f1d185",
+      "en_sha256": "e09918fc164b6afec9b39a70e2dd191fabe307e6c489f725ced8cc0a6beffe78"
+    },
+    "dataList[id=31].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Ło. Tu się nic innego nie da powiedzieć, tylko “ło”.",
+      "kr_sha256": "55db62e79f671615aacf2f923e49db539d4aaf9c00949d3fcd52d70cdb959438",
+      "en_sha256": "14e8a55d190d49ea9c3d6a6664c6e62a9cfbb733acfa5aa46ba1c7dc16fecf34"
+    },
+    "dataList[id=33].content": {
+      "pl": "Głupota go pożarła… Naprawdę nie widzi, co ma przed nosem.",
+      "kr_sha256": "5cd178d7a5359110c34a1d1280bcb2a9dafd4219fef34a27df806e676ef24849",
+      "en_sha256": "9d59c6cc9b44ddcf48d27b59e588a05e5001b25d6d6c3134a915c36e6cc8029d"
+    },
+    "dataList[id=34].content": {
+      "pl": "Na twarzy Ricarda pojawiło się raczej zdumienie niż gniew. Zamyślił się na chwilę…",
+      "kr_sha256": "bb087fdd892c90afc487a470f8c4d3e56676845f815f18c38ee94dc04a71150b",
+      "en_sha256": "839fd0f8d164c0069b735b4bf195f2a9ea5e6887ed309a6183d74dfcdd51dbae"
+    },
+    "dataList[id=35].content": {
+      "pl": "Fiu… Imponujące. Nowy rekord.",
+      "kr_sha256": "6290348224cd5576a48cb3c5351ef228b934a37dbd6262a833cbfa49c76ce73f",
+      "en_sha256": "efa4f4bcf0ba2328fa39a807d76bc7e60d9b1aeaee10a8a4bc7227083905e1d5"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jesteś pierwszy, który trafił do mojej księgi po 15 sekundach znajomości, smarkaczu.",
+      "kr_sha256": "d757f287f6a5339d87efbbb1af90b8ec3b160e9cf24fa5cadfe1bbe10d4731f0",
+      "en_sha256": "d7c1be4ad376dd62ba2de78ec83817d40efbb56daf2852d902b7f3a61d8aecb6"
+    },
+    "dataList[id=37].content": {
+      "pl": "Drżącymi rękami chwycił księgę i zaczął pisać, wciskając każdą literę w papier.",
+      "kr_sha256": "46f8335bba84baa1bfab929fd770cd03b38d46814c24d50473f670c05df82f3b",
+      "en_sha256": "1ba07172f6d361312bba047b37a5b9643408accec80e8446a9a6e240f55e3230"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ogłady to ci wyraźnie brakuje… Za karę osobiście rozedrę ci gębę.",
+      "kr_sha256": "c82cb23751faddb1624c0ef601c74bb6479151ca4b80b71bc843ed00d7d5bc65",
+      "en_sha256": "9abfc12b4759f994ca6d525206f60203799d294e6191c5ee80b105b7eca42cb7"
+    },
+    "dataList[id=39].content": {
+      "pl": "Chłopaki, zajmijcie się tymi złodziejaszkami!",
+      "kr_sha256": "79316ea386c5e3d32ecb77ccfde17ffdbf992998bd5318ac1421fb9d4a098082",
+      "en_sha256": "96e423e8934dbb2a7e0eb6b18b983acef21224f7025ea72f9e0a9fa507045c6b"
+    },
+    "dataList[id=3].content": {
+      "pl": "Haa… Nareszcie.",
+      "kr_sha256": "9da8f90e20b09d9724315928a72b3463dac6498951c14f15e3f56515bf605b90",
+      "en_sha256": "439a0cc579bd804e5d0c5624d4fc760ae5c5317295336caa51cb65f46bf53cc5"
+    },
+    "dataList[id=40].content": {
+      "pl": "C-co on gada?! Zilu!",
+      "kr_sha256": "c210e6e0112fd4cfe39954a0b2247d9bf5604eb3778658128f2daf4f09bd5f75",
+      "en_sha256": "3692ea3f962934e62963d6223631c0b01bc9417061e4babe4ff8b242b031b47e"
+    },
+    "dataList[id=41].content": {
+      "pl": "Haa…",
+      "kr_sha256": "33d4c4b997d92b28e5bafa94d16aa51cc08d4e0028b5e39753d1d3cf11a2b6a0",
+      "en_sha256": "c17e4405d2d871250fc2e228bcbcd01b74592f6e2d132399a7d3068fe05c2ee4"
+    },
+    "dataList[id=42].content": {
+      "pl": "A ty… nie, nieważne. Spróbuj mnie zatrzymać.",
+      "kr_sha256": "bb2c3a293eecb16b8538b9e808dacc2d5ba8ac5ef60ab6b099b02cb486e1a715",
+      "en_sha256": "e9c97b3bc7bf32ea0a7b6f92d945ae0761420c4bd5c9dc216ab8a72dc9aba201"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ty też i wszyscy, którzy tu są… egzekucja na miejscu!",
+      "kr_sha256": "95ec940245ae65125543f681396487304ee3d286016c53bc240856c17b725611",
+      "en_sha256": "8c5eadf33efe38576617bd4c310755ee61f228f527d1728fb80ecbde4e5d89b7"
+    },
+    "dataList[id=44].content": {
+      "pl": "M-może uciekniemy w tym zamieszaniu…?",
+      "kr_sha256": "3e43ed43a5d6edadc623a0ef9d191d39291701c21e73739933006608278886af",
+      "en_sha256": "01a423c115dca289313496991d021408aaf6ecece17b4b3064736bf052e2ba21"
+    },
+    "dataList[id=45].content": {
+      "pl": "<Hm… nie ma mowy, chyba…>",
+      "kr_sha256": "c7fff1fb73b43484debe982f77f1a90699053333fd46317d062a3ad1c95396e7",
+      "en_sha256": "4792add0428a83b1368eec68730acb3691bbfa1c68f12168cb94a66e708eba7e"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ricardo pognał z przerażającą prędkością tam, gdzie stali Zilu i Shi Yihua, ale…",
+      "kr_sha256": "f6610c5998f1bf46bd2ca75c2afd1739365a735cc9c19ae63bf33eaeeba8f712",
+      "en_sha256": "42108df62e90670c300f27d953e50f5fdfd1ffe43d58f9c599bb51fb124ed98e"
+    },
+    "dataList[id=47].content": {
+      "pl": "…jakby wypełniając pozostawiony przez niego rozkaz, jego ludzie powoli nas otoczyli.",
+      "kr_sha256": "a08d91eeca496b0fe900ec0e443fad4abdf7b54f3f70926207554dc09e10565a",
+      "en_sha256": "681021ab68de5595c53fe578ec0bd963e90d8a04064aa2bdb2082df2fd0f4627"
+    },
+    "dataList[id=48].content": {
+      "pl": "Broń w dłoń, wszyscy. Przy okazji odegramy się za Wielkie Jezioro… Walczmy.",
+      "kr_sha256": "9b912052170b272d10a27dc465054e9fa1c232458f0b79c4193bb11dde4de42a",
+      "en_sha256": "6bb91857570aae3104459466a6d376c0dd0e70630859dfd11573486ab993b9de"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ja też mam u tego drania… mały dług.",
+      "kr_sha256": "10de51e545148511f07b089911032e328101c86ecabf94edd4f5cf776b17fcc4",
+      "en_sha256": "df5230b556735907d8746d536234532caa544a487f8398b0ef2bf3877290e32a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Przez to, że was szukałem, moje włosy przesunęły się odrobinę w stronę siana.",
+      "kr_sha256": "b5e8e615f98f69d4ab2606480379685b14ebdd384a40beb0d7f3e9d78ad26207",
+      "en_sha256": "44f0ea122281dcc36e94cf9c13bdf86ee296a96269be13cc50d05522bfcd2ce0"
+    },
+    "dataList[id=5].content": {
+      "pl": "Artykuł 2, ustęp 11… wiersz C. Tych, którzy uchylali się od egzekucji z księgi, karze się najsurowiej, poczynając od rozerwania nóg.",
+      "kr_sha256": "0beddc0f73e39bfe8d3e098a1a00d90fbddd4685c7a32ce49a1336d444870d7b",
+      "en_sha256": "f2187473f1297a0423a31ca2a942fff5a199bb5c8237c31d8bf64b81a6db658c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ile czasu zmarnowałem… tyle bólu wam wyryję.",
+      "kr_sha256": "b2702dcfca158c669824c2eb4fed44968658a71868286510743344566b44b8a7",
+      "en_sha256": "373e7fc29eed6042616cabe632587ae77fa0b463a0d8812ffb23cd0443512de3"
+    },
+    "dataList[id=7].content": {
+      "pl": "C-co ten gnój tu robi?!",
+      "kr_sha256": "d71f11c45b857000b4cbb4e3f69bd29027e5691ec7bbcc5fb469538595977337",
+      "en_sha256": "bbd6fa4f4f8b86987859a36ea02858b6a1515b8b77fd4d325f63b2bad5522c51"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ty co, prześladowca jakiś?! Łaziłeś za nami cały czas?!",
+      "kr_sha256": "7d1444af861b58e592175e7b7660ebe5d8f91be13e46ed0500fe147cfb599a2a",
+      "en_sha256": "80634afca8df91696a7536b4388a8c7667e9709e5948084a7ecd9eb81549b482"
+    },
+    "dataList[id=9].content": {
+      "pl": "Od kiedy to ściganie złodzieja się tak nazywa? Przez ciebie wciąż nie mogę odzyskać puchu…!",
+      "kr_sha256": "8fdbcc1dee41d77c018caf70076301a0b6fb15a5103b6792cb1ea85e29cfa5a5",
+      "en_sha256": "8e878369a273cf9107ed6b93bf3fc9b133a69928a6a1d325e95941598f44efd8"
+    }
+  }
+}

@@ -1,0 +1,604 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<i><color=#5bffde>Gdy kwiaty opadają i płatki wirują, zasnuwając niebo,</i></color>",
+      "kr_sha256": "be99e630bcf069f96e2766cd50aabf84dea0a8143e607d35e689d36d50bcc9fa",
+      "en_sha256": "e56aac584611992b20f3fed680647f6c6f2d9538dac74b1a178e13e9a9955617"
+    },
+    "dataList[id=100].content": {
+      "pl": "Czy po prostu robisz, co tamci ci każą?",
+      "kr_sha256": "37c7b35d1bcbf08af8af38b564bdddadc2203821fac10ddb89de6cc3fe89b035",
+      "en_sha256": "81a5988b3f9e348c2aa1b2d29b54a9446b3cdedb9c074ce84e0508c725379a8b"
+    },
+    "dataList[id=101].content": {
+      "pl": "Jia Xichun wskazała nas ruchem głowy.",
+      "kr_sha256": "d80240f89fc80d77d5c1f4e522244cafd355f0368fa52072268bc6853a4ba6ce",
+      "en_sha256": "ad26e9a7fe5ec83e5d313aef7b1d2e36e7a79b2a356fae6c196dc651c847f679"
+    },
+    "dataList[id=102].content": {
+      "pl": "Hm… To, że biorę udział w wojnie o schedę, jest chyba już przesądzone. Jeśli o to pytasz…",
+      "kr_sha256": "eece6aa2aeb64d0cf2ebb0114c4f03c04ef966a44f6c91ea55617aa939ad84dc",
+      "en_sha256": "a2f61b95a4ae38cc013e54f26d5bde5e6c971fca0d67c9a482d29533a2aee4b0"
+    },
+    "dataList[id=103].content": {
+      "pl": "Xichun. Uważasz, że to, co ja wybiorę, ma jakieś większe znaczenie?",
+      "kr_sha256": "cc654a2a35c1ecbe2e84f4397ea1e754772fbae01f2e9e80ad005c605b8055a8",
+      "en_sha256": "5b095306365ee7658407359b743b82a61b89293aa5f8ba05af2c5f05d07533b4"
+    },
+    "dataList[id=104].content": {
+      "pl": "…Aha. Znowu ta sama śpiewka.",
+      "kr_sha256": "5b9c67681dff4fd670bdfe40f4920325aefb9379e488635f2ef534ab722f3ec5",
+      "en_sha256": "d7e538fdb66927c4aa3bea0c0e6eca8c4310c98235d2d7353dd8dbb23206cf72"
+    },
+    "dataList[id=105].content": {
+      "pl": "Wiesz, co znaczy wojna o schedę rodu, a nie wiesz, czemu o to pytam?",
+      "kr_sha256": "05338747c15b9cff4f9ee7c90d38e6ed9b8186d8f6287ad6dc86d4aea519b7cd",
+      "en_sha256": "9c9e7aabe1ed4be2382aeed1fc9fc693e36b90b634b637aa1add7168fac35df7"
+    },
+    "dataList[id=106].content": {
+      "pl": "Wystarczy mi ta odpowiedź. Nie ma o czym gadać.",
+      "kr_sha256": "6ef25b69743fb047e71279a24475c960d96764f468f44abe004c6f7b25f64faa",
+      "en_sha256": "99462124587d138aab72cd98c30d40addd5b0a4dd27e32f2896a9ca389733a44"
+    },
+    "dataList[id=107].content": {
+      "pl": "Ciekawie będzie popatrzeć, jak daleko zajdziesz z takim płytkim, pustym podejściem.",
+      "kr_sha256": "68a628f0ebde7b3701d6561114e9f3685f73aba94d11f3ea4825738a127ea8be",
+      "en_sha256": "c2fafc94092ef971790a27bbba7d5b25b916f0c65fdc3855e5ffc54607a57ed6"
+    },
+    "dataList[id=108].content": {
+      "pl": "<Ach, słuchaj…>",
+      "kr_sha256": "52a30d94e0c44a3b2d0f81a259d8a2426d5f6ef3d6dd766461fc7b85da1952a4",
+      "en_sha256": "93a52e5e758e803cbac536ada8aacde356d5e0f3bd7b3ef0e915f83080934cfb"
+    },
+    "dataList[id=109].content": {
+      "pl": "Właśnie chciałem coś powiedzieć urażonej Jia Xichun, kiedy Pilot, który za plecami Saude majstrował przy krótkofalówce, zaczął gorączkowo wołać.",
+      "kr_sha256": "c4cfdddd9190001b56f65b9d13bbd3957f7239a58e450c5f046e21fb38dab826",
+      "en_sha256": "51aa771fdb4ef4e182c6741f1a7affd02ebca060c3071fe0fe8ea3e7540cfa48"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ech… O czym oni tam w ogóle rozmawiają?",
+      "kr_sha256": "ac6fc8db302ff03fae71327490341a4685594c1f8beaedb38acdefe89f9c5aa3",
+      "en_sha256": "32d9303a07817bfb18ade42c1c644fdfeb1a7f3152f8f88f39f7304b9b2fd225"
+    },
+    "dataList[id=110].content": {
+      "pl": "Ach! Pani kierownik! Melduję, że zaraz podjedzie lektyka!",
+      "kr_sha256": "0474857799787730da6f9f568b4f74e6b2a1feb9d70a7510a8231f573226e975",
+      "en_sha256": "81dc45daff14cdce4d243267a1dd4c6d6bccc1ad430095bc4c6b45650b650e5f"
+    },
+    "dataList[id=111].content": {
+      "pl": "Uch… Po wczorajszym to dzisiaj chcę jechać i porządnie odpocząć. No to szybko wsiadamy…",
+      "kr_sha256": "fb78ad24ecce610316e9fde0ec0819ff90b95649db1939c184fc815b7daa3e43",
+      "en_sha256": "4bf9b62e6a6485a96f09ccd1a8bf059aaf485ee3b6be6e3e90655e644e845604"
+    },
+    "dataList[id=112].content": {
+      "pl": "O nie. Tą, która przyjechała, jedziemy my.",
+      "kr_sha256": "22f053663956ccdaf1ce9b1bd16223c5d2931249f70680c3c0bca0893d8a39f9",
+      "en_sha256": "629fca964291c954d88da28cc002b552f0b3eb0c9b5fa618fb6e1de1f663d065"
+    },
+    "dataList[id=113].content": {
+      "pl": "W ustępowaniu innym i tak jesteś mistrzem, nie? Bracie.",
+      "kr_sha256": "3de647c245f0a75aa02bd186eece606a1a7cc719b4c51ab777a96cdef26f37de",
+      "en_sha256": "699fce23a4b448bc1a0b1e731cf13dc2250fa4efefa1921a1bdcae512d00b016"
+    },
+    "dataList[id=114].content": {
+      "pl": "Hę? Tak nie można! Uczciwie… no wiesz, papier, kamień, nożyce?",
+      "kr_sha256": "a4df370c5da47315d67ab9fd2ec534bc39544e84b84d919a33da53494c8552ad",
+      "en_sha256": "36ee7358fa3da9a1c86c9d74baffe9e6445e3e16240599c7d1fee7773ac4c3f2"
+    },
+    "dataList[id=115].content": {
+      "pl": "Ojej, to może od razu wojnę o schedę rodu też rozstrzygnijmy w papier, kamień, nożyce?",
+      "kr_sha256": "b763bcd1ed91f10a36c9588354878ae774deee6a7834a6fc327e59b91a8f8731",
+      "en_sha256": "10e3734417fa086b5351d4feb04ba3044364aca21ca7a05ea6fb456a31abe033"
+    },
+    "dataList[id=116].content": {
+      "pl": "Jia Xichun uśmiechnęła się krzywo i odjechała pierwsza, razem z Wei.",
+      "kr_sha256": "da78d0c09e10b78536e4eecfe1309933c3047a1963b2cd180844ec0b506c3bcd",
+      "en_sha256": "0b45c601c33f33542762c82806e768136c95fd688ec8680f0faee9a979a2a605"
+    },
+    "dataList[id=117].content": {
+      "pl": "Ech… a już myślałem, że się trochę zaprzyjaźniliśmy…",
+      "kr_sha256": "889f6458164fb26832a4ebe598824c90d0e9c5f86d77ab9c6294c9c4dc7ac159",
+      "en_sha256": "bd7f3fe091dc66ce38adaf6608feb9fc504366f38c21296e28f0d8703575ba82"
+    },
+    "dataList[id=119].content": {
+      "pl": "Tam są! Czekają na lektykę, czyli to na pewno kandydat, o którym mówił zleceniodawca!",
+      "kr_sha256": "c0e1b6c4849383cedc0ceee41778453b88d9cfd8f434e6714854bc445dc08059",
+      "en_sha256": "0a1df1c12dedc94be742a644df52fef8cdaad17578ed7c6d056049d449c96c1d"
+    },
+    "dataList[id=11].content": {
+      "pl": "Stół jest tak wielki, że nic nie słychać… Zresztą czy to się w ogóle da nazwać stołem? Stąd nawet nie widać, gdzie się kończy…",
+      "kr_sha256": "b99f7d04643217f4b959e772d4354538adf3fe5c5fa8b516961303289d4fbf14",
+      "en_sha256": "2ef11095f67f09260d3cf4d410ae744c07904a30e4ca5afb1824b23701cf0ed9"
+    },
+    "dataList[id=121].content": {
+      "pl": "T-tam, od tamtej strony nadciągają jacyś podejrzani ludzie…",
+      "kr_sha256": "07b3afe4c9e90dbe81cab1e8eeca60282ac917080fcfef0f75dc94d5435e3d57",
+      "en_sha256": "f149a3b797af07dacc447f652009c046e0b890debb02c39b3d7a2ac9c5e9ea96"
+    },
+    "dataList[id=122].content": {
+      "pl": "Shi Yihua nie mógł być jedynym, który zlecił napaść na kandydatów… Kierowniku. Proponuję rozprawić się z tą hołotą przed przyjazdem następnej lektyki.",
+      "kr_sha256": "65d9018644c05f4e12b6405a104f187f7f83a2966c6697d66d5da742ab397fa0",
+      "en_sha256": "f2536cc1e59fb7023c4799b93a1db846e7cbd8c727e66f219eeaef471665c283"
+    },
+    "dataList[id=123].content": {
+      "pl": "<…Dobra. Nie ma innego wyjścia.>",
+      "kr_sha256": "90ca2315819a79ecff5e012ade1cfddeb507fe7807993684302149dcf896b364",
+      "en_sha256": "01d140b11fdd8f368221c4f842c16a5d4b0bc88595fcc7928b1f66487e19556c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Czy coś państwu doskwiera? Jeśli uniżony sługa może w czymś pomóc…",
+      "kr_sha256": "3dbfc01b30c77c2c962f3aa58e93800afcc2df1f7b7a6719fcd0f40e0349d47d",
+      "en_sha256": "d9590e63f3b977484c5ce33ef643a974dbdf911cf8101fe56c24c8e6149eb0c4"
+    },
+    "dataList[id=13].content": {
+      "pl": "Doskwiera? No pewnie, najbardziej doskwiera, jak ktoś się kręci w tę i we w tę, kiedy człowiek je…",
+      "kr_sha256": "c26e7566a8cd5456b3664ce7b821ba4a6e4d97f3b6426690d8eb41514f6b3331",
+      "en_sha256": "790fb60211818f90e22b76a9298d1c9a19de36a4b80cdd8d9411943a225ff840"
+    },
+    "dataList[id=14].content": {
+      "pl": "Aaa! Nie, nie…! Nic nam nie doskwiera.",
+      "kr_sha256": "0bbb9bd38526f8191861c4b61e94913a024c36024d51211c22f7c33dec65c96a",
+      "en_sha256": "09f740507cb6d585c036f91da2f06d72f0d1007ea78b8424015ce7367f0e14e3"
+    },
+    "dataList[id=15].content": {
+      "pl": "A zatem… Baoyu, przedstawisz nam swoich przyjaciół?",
+      "kr_sha256": "3fd101b1512d3e59157f14e4d27e792b5aee22f35764d3ca54762be910765d5b",
+      "en_sha256": "1356388b975b7f11196059709f93511595038b1209a27e00ad4c5b792a1e1ab6"
+    },
+    "dataList[id=16].content": {
+      "pl": "…No ładnie. Nigdy nie wiem, jak się zachować przy cudzych rodzicach… Gdzie ja mam patrzeć? Tak… się uśmiechać wystarczy? Chyba nie wyglądam zbyt lekkomyślnie…",
+      "kr_sha256": "455f8817389685e8bc064be4ca955ac1a57cdc4b91e5a948dc580012556fcdca",
+      "en_sha256": "8441359adf2e57eb929556ed3b7d79d35ac1c4fc98fd9aaf2f7809d42e8f6d71"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ha, ha. Nie ma takiej potrzeby. Czujcie się jak u siebie w domu~",
+      "kr_sha256": "c487076a5f2d3ab4dc08a7d74f5ff9973b184b39c7d0a76fb387fa8d874a2b52",
+      "en_sha256": "34d395f8621b9d41d900b3e213d6cc2d48db722032db56f832af47ca35656d2a"
+    },
+    "dataList[id=18].content": {
+      "pl": "Hura~ Thank you!",
+      "kr_sha256": "bc1dffc236cbaece83911a43e993c2c223ce3512fc11d6ffc45b35e67101b6e5",
+      "en_sha256": "ce0ac9650d6906b9561eff03d5da40c13a74fb362627ad4a208f859f8835b448"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Tyle że ten dom jest za-a-a duży, żeby się czuć jak u siebie. Jeszcze się zgubię w drodze po szklankę wody.",
+      "kr_sha256": "97ee9594071de31498e0bf39345ebd9ff09183fa2350c6aed4be5071eae0f263",
+      "en_sha256": "3c9da4bdcf021525499d3117cfd15991696f2d0ccfb97dab6d8ec119243cf918"
+    },
+    "dataList[id=1].content": {
+      "pl": "<i><color=#5bffde>kto zapłacze, że zbladły ich barwy i zgasła ich woń?</i></color>",
+      "kr_sha256": "8d2523967518aa8907dc7a7c8cd00585023273e78b0f914c226da9d237cfbc75",
+      "en_sha256": "a50f2b1d5e0489bbff8d32e9984ecd9f1006266515a0966b1e8fe03e041ac1c5"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ach, tym się nie martw~ W pokojach są porozmieszczane przytułki dla zabłąkanych. Raz w miesiącu służba je obchodzi i ratuje tych, którzy się zgubili. O ile, rzecz jasna, dożyją~",
+      "kr_sha256": "f752e6a4f0b9db61db05e138e5b1ba84dd86ec0165841d4c39b831d6a8fa2c4e",
+      "en_sha256": "67864763a3e2f5089239b8e9c736ab6a7ad62ef6be9b8a635bbcd75b3fb3915c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ha, ha… Panie Hong Lu, to najzabawniejszy żart, jaki dotąd od pana słyszałem, ha, ha, ha…",
+      "kr_sha256": "a6c97bd7c1b6b505953c54cfe514a865026949327fed92a66d2c4013e413a8af",
+      "en_sha256": "5a29601ad1ba5a23583545bdb4758ff7fe0317d4f60f0d7d4f3903e90284cdd0"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ha, ha, wcale nie chciałem żartować, ale skoro cię to rozbawiło, to się cieszę~",
+      "kr_sha256": "a8947aaf12be3ac860511244206e7436fce372a394dcbbe2bf89ed9ed19a0db0",
+      "en_sha256": "9987b3f1f1b08cb727e648dba7f1c4116d61417d5e2b10e34e490ce5f3c2886e"
+    },
+    "dataList[id=23].content": {
+      "pl": "A właśnie, panie Hong Lu, gdzież jest reszta pańskiego rodzeństwa? Słyszałem, że to przyjęcie powitalne na pańską cześć…",
+      "kr_sha256": "26099800a11b64e2cccee809ee6e0efb8780b54878e3ded6675d5fb443e817ba",
+      "en_sha256": "9c4de02b3a891dd24e513bde3f7d91b2d913466df40e856e465c76db030cda16"
+    },
+    "dataList[id=24].content": {
+      "pl": "Na moją też, wiesz?",
+      "kr_sha256": "f7f005258dbf0f3b9275b71cbb3519392182c0b855128317bc8df14e6b9b16e0",
+      "en_sha256": "0af9c51bc989ccfd1eb7bfb09644d8a72bd48aeff8da5fa8b4e245ab8de55de5"
+    },
+    "dataList[id=25].content": {
+      "pl": "Zresztą po co oglądać gęby, na których widok człowiek się krzywi?",
+      "kr_sha256": "1180b46cc7b3704fccf014d2f3beef641ac8bff8f0b72363ce8466b9202aa9c7",
+      "en_sha256": "e1f2c515eb92d081bf1f961a4bed281375900d8cdc949b5925482f72d241f0d5"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ostatni raz siedzieliśmy przy jednym stole jakieś dziesięć lat temu.",
+      "kr_sha256": "2e4954bc8dd2f2dfd41400c3df15b156efbe6b9e46442f33040605abcc08573c",
+      "en_sha256": "db6809abc352b3c079c0b969ba0d66fa1368617a567aea2992f2ef4c1c01209d"
+    },
+    "dataList[id=27].content": {
+      "pl": "I… nie gadajcie do mnie. Zapomnieliście, co mówiłam? Teraz jestem z wami na noże.",
+      "kr_sha256": "79f78e8b6cdd4f3bbcf1a2a9a820ec91d95710b109740b0328e4f8a5f1ddecdf",
+      "en_sha256": "40a1e0e373e99d7191b547db9526e4f2947fb53e4ca23a0d1751582b211ec691"
+    },
+    "dataList[id=28].content": {
+      "pl": "Hm… A to my zaczęliśmy rozmowę?",
+      "kr_sha256": "a6a2bc5a22161a0ecfe31490318d1e6c52eb052f2b956e28da2b8c2c229a306b",
+      "en_sha256": "fb2f9537db2db22436c36339a5ae8b90159e5e9de6a3bbba2e25f3b001e30e1b"
+    },
+    "dataList[id=2].content": {
+      "pl": "<i><color=#5bffde>Z grabkami do kwiatów w dłoni idę do ogrodu,</i></color>",
+      "kr_sha256": "feb9a14c080c7b8bcef86ca8a700091c8f936eb553b18ecb5014c5b8f8dedfdc",
+      "en_sha256": "c9d7d8acd7e07a1f42d2ac772b76dc005b6e5e4250615aca33361e43882efc24"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ja… mój Baoyu…",
+      "kr_sha256": "b20a7a3f9892bceae1ce89545de0db3883ee96f981fdb9369955f2d2546ec929",
+      "en_sha256": "4edfcbef6e0ec293d8a347d4a5eaaec5c93bd3c930f9f6e4c1d8a3aa35c2d72c"
+    },
+    "dataList[id=31].content": {
+      "pl": "…wrócił jako mężczyzna, który umie sprostać swoim powinnościom, i to cały i zdrowy… Niczego więcej mi nie trzeba…",
+      "kr_sha256": "b11d286acf4d298cd4fb72ffe2714e289101e917bea5d34b227d6185e7ec61f3",
+      "en_sha256": "cbbd10568c21d77e41fd9f1167eccd451a38d504170b0477ad6b5b81e995d633"
+    },
+    "dataList[id=32].content": {
+      "pl": "Dlatego, Baoyu…",
+      "kr_sha256": "4c49a38971a07cace7c6e1863a564dce2258e39ad0408b1744f8bf825b577073",
+      "en_sha256": "3b03455a05d30a8622337ee2fda61744917cbaa60a478f92136f35c96da2b1a8"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nie chcę cię poganiać… ale kiedy znowu wyjeżdżasz?",
+      "kr_sha256": "7af698fa1667d23c945b92064f29ce8b8b81c44a628148831e8adc819b7afaa8",
+      "en_sha256": "a2dc138d0b7c606e319a0cacb9ad5c486d4ae4de06242e4755c0455855fc0472"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nic jeszcze nie postanowiłem, matko.",
+      "kr_sha256": "1a593af9a0179f6cf76921cc837d21914b34168ab98beb0dbe22673571bc990f",
+      "en_sha256": "d97bc7029ccadb9f4f9d6d2665093b10ae2c6e1ad06cdd46ce58ce63bc5cfe54"
+    },
+    "dataList[id=35].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=36].content": {
+      "pl": "Rozumiem… J-ja tylko się martwię, że jeśli zostaniesz tu na dłużej, zgaśniesz, nie wypełniwszy swojego zadania.",
+      "kr_sha256": "0e7128e9f854b3d24db157908de262c93a1e4fcf2168df1bc422deb327b75e90",
+      "en_sha256": "3bc5d507eae641ec3a65a91f06fd7d843845175b994b069240ff1e61fcc1244c"
+    },
+    "dataList[id=37].content": {
+      "pl": "C-czy czcigodna Jia Mu… nie jest tego samego zdania?",
+      "kr_sha256": "f6954e5413c2401e29b3daa2dacb4635897bfa7e4a5a5336b3e0b915acdb01ad",
+      "en_sha256": "f73d46ce7912c3c33783e9aa9d461a6d0d6dc1cede57580cd3f5308975170bdc"
+    },
+    "dataList[id=38].content": {
+      "pl": "Owszem.",
+      "kr_sha256": "47dd1707211c7354d813fcd6c66319369aef44dca3d28aedf2278035f5fb055c",
+      "en_sha256": "f3c093c166d451bbdbe09c96841e9991d4e39241aa4f8c0b33551c37b0dbf6b7"
+    },
+    "dataList[id=39].content": {
+      "pl": "Nasz jedyny, bezcenny skarbie, nie zabawiaj długo w tym doczesnym świecie. Gdy nadejdzie pora, wyrusz znowu i dopełnij swojej wartości.",
+      "kr_sha256": "5c21dd868f36938adc45c34e7ce46b9309fc044492d9713f81e4105020d8c240",
+      "en_sha256": "f41d6a64fde8196ed0168eceb254433739b08885ba8598bd966aaf54d14df9d2"
+    },
+    "dataList[id=3].content": {
+      "pl": "<i><color=#5bffde>lecz tylko krążę, by nie zdeptać opadłych płatków.</i></color>",
+      "kr_sha256": "54eb325a5d7e70e773b3a1a89f3734ed8a37c944eaaa2406b50ff360c27fc81b",
+      "en_sha256": "e33bf7f42cfb364ba11c25adac10ecca602d32ff6d4ffe45f1e0ff74f8a16281"
+    },
+    "dataList[id=40].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=41].content": {
+      "pl": "Dobrze, babciu. Matko.",
+      "kr_sha256": "8590f07b34212d328c0f00615e332b92cc393076d1c889b9c2f39970e51863a3",
+      "en_sha256": "a5bef0758052f1f2723ab1272061faf2befb19bce71a076b9418ed06018f0f5e"
+    },
+    "dataList[id=42].content": {
+      "pl": "Kiedy Hong Lu rozmawiał z rodziną, z jego twarzy ani na chwilę nie schodził łagodny, spokojny uśmiech.",
+      "kr_sha256": "b2a94622d5b5be54080da73e729a01616e45bf05483c84d88840c057862f4dc1",
+      "en_sha256": "740c609a78cd3f4470cb62f541467d09738c4187b846d1584f1d60c22b2207bd"
+    },
+    "dataList[id=43].content": {
+      "pl": "Choć wrócił do rodzinnej siedziby po latach. Choć patrzył, jak bliscy gorliwie ponaglają go do wyjazdu.",
+      "kr_sha256": "ff5f1151a0307fbcb2c941177deb9a8afaa95929be6e1a057d26d71f86af34ac",
+      "en_sha256": "a2f4ba40466e1cb9a4dc026e0994d07ca9e8313f818b13915e9cf7120ee910f9"
+    },
+    "dataList[id=44].content": {
+      "pl": "Stał niewzruszony, jakby to puste z pozoru przyjęcie było mu znajome jak nic innego…",
+      "kr_sha256": "2240608f5526045a1d3f3b304441573e2dc4cd58410e1d74af58da00091a406d",
+      "en_sha256": "cd2aa533e2a1229fa01b386ec355f8cdd640be84b4c5bded76c48a9d7e242cd3"
+    },
+    "dataList[id=45].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=46].content": {
+      "pl": "I mnie nie pozostawało nic innego, jak tylko patrzeć.",
+      "kr_sha256": "f33addd9b21d94e23a8521c719db9a8af3b85a16dceb815fad90cfc96a6e09bc",
+      "en_sha256": "bc1f1eafe29c8dbbb66a1214923445e06bf6cc6a0988d60212d04e2c37cc57d0"
+    },
+    "dataList[id=47].content": {
+      "pl": "Kilka godzin wcześniej…",
+      "kr_sha256": "3c37f39187581eb0ebd73cfcf51fb82ac552b3eed5bf65402b82dfdecb948506",
+      "en_sha256": "1018a3f7ea4f9d9f042f07e997c977a7360cf2465cd806b85b25a5a259f4dc02"
+    },
+    "dataList[id=48].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=49].content": {
+      "pl": "…Lektyka zaraz powinna przyjechać.",
+      "kr_sha256": "ac0c5c4044442a3f63dd0f8dafb84bb7849b206c9714d6a228ad333b0686f3a1",
+      "en_sha256": "d152a9e109fb0162347f46e32fe0697be4ad70c81ea1da1725e9cc5488afa021"
+    },
+    "dataList[id=4].content": {
+      "pl": "<i><color=#5bffde>Bo przecież z tego świata wiatru i pyłu,</i></color>",
+      "kr_sha256": "35ee2c330278d8fb329b2660db3bf8fac81e8c640ba7a77e3767958eeae62837",
+      "en_sha256": "4f806af9817f39f75fa48a11a1f3a7f3f08daaa170ca4ef0041f74fb3228103e"
+    },
+    "dataList[id=50].content": {
+      "pl": "…L-lektyka! Ojej~ To tutaj się jeździ lektykami?! Nie, Greg?!",
+      "kr_sha256": "da56cd3cf7b42f85bf6cdcdf14d69624c35db62aa00614e9722df9c071016d83",
+      "en_sha256": "149a0a494452be8a4e06d575d71f22067da132e2e794e965925bb1663aea1d78"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ooo! No właśnie, Saude! Pojedziemy tą całą lektyką, tak? P-prawda?",
+      "kr_sha256": "f2937251dfa2f55b854b681bb24185fa362670866a8311812fe5c66a7b509ef9",
+      "en_sha256": "c3fb175571af3b44dc6960448bbf8ad5f8884b57bbb86066aa5e225a8a3d7494"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Wobec tego żałosnego duetu, który za wszelką cenę próbuje rozładować ciężką, niezręczną atmosferę, czuję się dziś wyjątkowo winny.",
+      "kr_sha256": "5b4d6c8e343ef6d7aabeac0df6f2865274549fe726755b435d5a1d34acfd1ac0",
+      "en_sha256": "6fbf3f9e0244df572381c795bb8891b689a0bc7146399fe573aab9a5b59870a6"
+    },
+    "dataList[id=53].content": {
+      "pl": "Tak. Państwo i pani Jia Xichun pojadą do Daguanyuan, gdzie mieszkają członkowie jednego z głównych rodów H Corp.",
+      "kr_sha256": "93880051bd875015fec2c8b4e5162e98a5edd601a822502d21a795d00dd397cc",
+      "en_sha256": "b7892dc8014d4ce4589648f68cec7cbc403da46817978bfa7a6a76636231eb13"
+    },
+    "dataList[id=54].content": {
+      "pl": "<Skoro przysłali lektykę… to może ród Hong Lu już wie, że Hong Lu staje do wojny o schedę rodu?>",
+      "kr_sha256": "7665dbbaf8cc1cc653195b03173af9a0813e06e54b9fadcb9176ffeb6444285b",
+      "en_sha256": "e1e88b213c7da5de57f28b2106732c778278e6532548727cac537807dff81288"
+    },
+    "dataList[id=55].content": {
+      "pl": "Nie, tamta strona najpewniej jeszcze o tym nie wie. Firma przekazała nam tę informację dopiero teraz, by zapobiec przeciekowi.",
+      "kr_sha256": "eaaaa9a64dc7c58b81be460a38a8cc1e92cc18f44555837da233922d9e8613e3",
+      "en_sha256": "7d2cc57db3b00301c6518bf0b191062516baabdd5b4534a3ac14bf135fe8e31b"
+    },
+    "dataList[id=56].content": {
+      "pl": "Lektykę przysłano zapewne jedynie po to, by godnie powitać powracających do domu pana Hong Lu i panią Jia Xichun.",
+      "kr_sha256": "405678cdbe99d087ed0efe9b24ee60a48072c203da5da747c3edbe2824647705",
+      "en_sha256": "b0360a6032031b5c8061364079f045583b7ead3cef8dd3aac75c8376589b6317"
+    },
+    "dataList[id=57].content": {
+      "pl": "A skoro tak, lektyką mogą pojechać tylko zaproszeni, czyli obecni tu pan Hong Lu i pani Jia Xichun, oraz frakcje, które za nimi stoją.",
+      "kr_sha256": "924f2400017eb214eaaae0687796812a015e64e6bc610b9ff523ac3642e02f95",
+      "en_sha256": "e2e19cc4e76f93851797f23cbcb235e087c31381981d654ff31305ec92464c9e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Zespół LCCB, pan Vergilius i Charon nie mogą państwu towarzyszyć. Niestety.",
+      "kr_sha256": "13baf4fc38e7a6c13c1b19547eb49487c6ca2d40823a28c363a1d91906d5a403",
+      "en_sha256": "e6b7179569aa87328f8686feba0c1c2eba6d5ad9f7d60fa1c1ae69881f671836"
+    },
+    "dataList[id=59].content": {
+      "pl": "Szkoda. Byłoby miło pojechać razem.",
+      "kr_sha256": "2e892a89b73686794e15fd7a565eb148495c644b75debc2ffc6d94c28c4d1c8d",
+      "en_sha256": "6dddc8ad986edb121d19a9f979495bbc97045d3e988e3d435b0851d278185146"
+    },
+    "dataList[id=5].content": {
+      "pl": "<i><color=#5bffde>jeśli nie zamknę oczu,</i></color>",
+      "kr_sha256": "efeaf66a65feb3ec0efc523d97f06113150d5e7bf240eb9a9d32065d84c9fa8a",
+      "en_sha256": "694c23e3446db4903e7d857684d0970a90878fa64a9ea52e3bb22b0e2f8b5d07"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Zawsze to samo z tymi naszymi szanownymi krewnymi. A dom mają tak wielki, że można by przenocować wszystkich tu obecnych i nikt by nawet nie zauważył.",
+      "kr_sha256": "6e6ab8df8de4bd3f1d49a4b748b3bbf429c6679f4d7e975b20d32904ff96a6ef",
+      "en_sha256": "78c3d0dcd564f5c76439e8c6912356e158ac4bb30fea26f2526e165adbfbd9b3"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ojej, to doprawdy wzruszające. Pani Jia Xichun też żal się z nami rozstawać, jak widać.",
+      "kr_sha256": "ff6e8e34641b443d32b3ddb92ac0894013c3e03e184da41a80ccfd48acde7bad",
+      "en_sha256": "7635f398612ecc98df3d380c75f34f5ea0eac1c63ba66335483b1ad103606ff9"
+    },
+    "dataList[id=62].content": {
+      "pl": "Dopiero co wbiłaś mi nóż w plecy, a teraz jeszcze takie gadki. Aż się niedobrze robi.",
+      "kr_sha256": "61265d1f6b9d3e5beed4424460a3e88887214346e5baf5fcb5ad9a510f5bae1c",
+      "en_sha256": "341641fbbb2ebfc91e2ecfbdd4c1519cf248efd30dcf5c64a43e3f243da72350"
+    },
+    "dataList[id=63].content": {
+      "pl": "A ha, ha…",
+      "kr_sha256": "a988d280b8729dcd7f19683ed9e9277649ddad89cc65cbc684dbd992a84341b0",
+      "en_sha256": "48f770c14b34b996ee81f6db86c63c76404a5d3ebfcbbcd6216f14b5e354a156"
+    },
+    "dataList[id=64].content": {
+      "pl": "W ogóle zgodziliście się, wiedząc, co to znaczy stanąć do wojny o schedę rodu?",
+      "kr_sha256": "ba58bf8598860a69fe9b2ebb4a15301d2bdf71eafd5145643e5cbffbfcb00904",
+      "en_sha256": "8f5e7cc8c4e9db878511d9c66136a71614369824763123f7912df9fcbceab532"
+    },
+    "dataList[id=65].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=66].content": {
+      "pl": "Jak myślicie, czemu mówimy na to “wojna”, skoro jest porządna nazwa “próba na głowę rodu”?",
+      "kr_sha256": "1862570c3bf9e32e9c87096d20d43ed3bd2ecbfa116a35e09944868ae4787323",
+      "en_sha256": "05412f3970b66dbef4f1d91ec4a9bad4b37e9d2e96a33fa10bcdcaea54659688"
+    },
+    "dataList[id=67].content": {
+      "pl": "Od teraz wchodzicie tam, gdzie w każdej chwili ktoś może czyhać na wasze życie.",
+      "kr_sha256": "68109551be8b657a1aa1fd98522599374711482d642321c59b6ffb2b4da94137",
+      "en_sha256": "78e1518f05626648665b2b0ad4e501f4bf7a3567678448e6b0c1e003d6b10bfc"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ja, rzecz jasna, też.",
+      "kr_sha256": "911963ee50e07d01af2a4e0153f08b386288ea3e1d7bfc86c1baf5c3eceb5b39",
+      "en_sha256": "b06388a27e6484963b51f54d7391104f1a339b7697ad46b1d3a19d44f07a72c2"
+    },
+    "dataList[id=69].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=6].content": {
+      "pl": "<i><color=#5bffde>nie ma ucieczki.</i></color>",
+      "kr_sha256": "ef277716bf127db6efe37b041b8748fd9e1a6f97c8343eef295a4b1440dad224",
+      "en_sha256": "676e84d3d1dadfb591992d3c16fc18882b513624b91156fa8bf913db27f3dbf1"
+    },
+    "dataList[id=70].content": {
+      "pl": "Zapomnieliście już, co było w gospodzie? Wtedy Wei osłaniał twoje życie, ale teraz może przyjść nocą jako skrytobójca i sam je przeciąć.",
+      "kr_sha256": "9d853b52131730bd43f0f7f0e1879d6bc74b74a2b52fdab76b6342acf5377b46",
+      "en_sha256": "a8f41e7bb86eac6f87efa04a21dea3c53ffc5686d542b1091775940b3c502ee8"
+    },
+    "dataList[id=71].content": {
+      "pl": "Wolę już teraz wyrazić ubolewanie. Nie chciałem zwracać ostrza przeciwko wam, ale…",
+      "kr_sha256": "87e5fdb58b623c4e88ccf3f0cb4fba69ccfc6e4352b50780afa115b0fff1a90a",
+      "en_sha256": "95220af97d266d8d184a2bbdec3c766b5fc89c704e4841f7d758124b2a748f92"
+    },
+    "dataList[id=72].content": {
+      "pl": "Wei patrzył na nas oczami, jakich jeszcze u niego nie widziałem: lodowatymi, a zarazem dziwnie błyszczącymi.",
+      "kr_sha256": "e03d688bc742d8a42ec5c8ff2e0be8cc2b25c135f5cb85e68bf921872554062d",
+      "en_sha256": "2451af47f34e517d6237749d79650f536d922c5a4e265c7d35c6457b76fa8c9a"
+    },
+    "dataList[id=73].content": {
+      "pl": "T-to… my też… tak samo… Jednomyślność, prawda… Ha… ha, ha…",
+      "kr_sha256": "d117ae296ae6eb262b80f62011b9422344f38f5dbd5e4e07048a70891087393b",
+      "en_sha256": "4d927de4ab7b16ecfdebc5245d737f725e71e08a1014f485e36ebb4d1bf2d35b"
+    },
+    "dataList[id=74].content": {
+      "pl": "I na odwrót: wy też w każdej chwili możecie mnie dźgnąć.",
+      "kr_sha256": "d7369f407cb561e77384d9e978481f480df12959ce3b80e3ab646c742a198394",
+      "en_sha256": "da76bf8bd7ab263656ea01a4beca027dcbbef578234c99b0838a8260508443fe"
+    },
+    "dataList[id=75].content": {
+      "pl": "Eee… nie, wcale nie zamierzamy…",
+      "kr_sha256": "547bb9b0abe97c9a0b449c21a783c532d5be1432d4206e68c85ffff82eb9e5d1",
+      "en_sha256": "e3956ee158f0f504e7955750984719c029c65cf50159725f2cdba964e9aa4105"
+    },
+    "dataList[id=76].content": {
+      "pl": "Nie poświęcając zmieszanemu Sinclairowi ani jednego spojrzenia, Jia Xichun patrzyła prosto na Hong Lu.",
+      "kr_sha256": "cfdc84a20cb49b14008847035ec2a68648f3a24003af014d89e5d768b56d745e",
+      "en_sha256": "a2c9d667d828a4cc80170ddfe95a791c472c063b739966a706c1bcd863f661c0"
+    },
+    "dataList[id=77].content": {
+      "pl": "To może być… ostatnia szansa, żeby zmienić zdanie, bracie.",
+      "kr_sha256": "212420fd9557f55e3c4ba2651a0edff3f4f7650840df08d27aa21e55e905e25c",
+      "en_sha256": "3c18d121563cc25be6e811b355ab4c7d812a770e325e542ff787dea70d40b063"
+    },
+    "dataList[id=78].content": {
+      "pl": "Nie proponowałam ci wstąpienia do mojej frakcji ot tak, lekką ręką.",
+      "kr_sha256": "6345079c69d520960b580b6d1dda8c60a8bd2b8fa9920ff848c7c9814519f971",
+      "en_sha256": "e96cb2bdef62d526d74cbf08adb6406c4c2bd37c50d691b48c84ef8f000053c7"
+    },
+    "dataList[id=79].content": {
+      "pl": "A już tym bardziej wojna o schedę rodu… To nie jest coś, o czym można tak łatwo zdecydować, biorę udział czy nie…",
+      "kr_sha256": "b22789775da48ffaf813e5551bc4507cebf20690b7e06b4f781b3a35cbb96a67",
+      "en_sha256": "e587a233d0d43791367b1691c6fed7c0ef9d1174c29b19f53bdd295b03d4b100"
+    },
+    "dataList[id=7].content": {
+      "pl": "Mój mały Baoyu. Ileż trudów i przeciwności przyniosła ci ta droga?",
+      "kr_sha256": "4ff35dbe54ff4c7e96aa9543d5610cf8c01c88e061367b3b219ba6f81d1ed44f",
+      "en_sha256": "e3f64b7e89d35178550b341792944bfed71a355bc9cd1fbf9fe5cc06e9159f5f"
+    },
+    "dataList[id=80].content": {
+      "pl": "Tak jak ty, Xichun…",
+      "kr_sha256": "804303a12d60e059bb08c979c25a2f92f22a57e9dfec233a102a716889c70ea1",
+      "en_sha256": "e3f6edfd33156ac143abf7bb5e2c5d95f76f50862e0f53c85fc4a9bc9ee982f7"
+    },
+    "dataList[id=81].content": {
+      "pl": "ja też od dziecka słuchałem niezliczonych opowieści o wojnie o schedę rodu, prawda?",
+      "kr_sha256": "2c74553d49cd95918be64f6c4624af3f7c9e220c0cd376fbcc00428a30a1f238",
+      "en_sha256": "43ea75963fc88c4330a8155efd9eb1aba8867188fc685923f2f99fbfd153d698"
+    },
+    "dataList[id=82].content": {
+      "pl": "Więc oboje czujemy ten sam ciężar.",
+      "kr_sha256": "780953d2b2bd7831efc267a0436edf3814742132ef36bc6df7173287703c2a12",
+      "en_sha256": "34837e21c602006123a3f89e8bbb44fabe8db7c889fdf6f03a172f7c4697dbf0"
+    },
+    "dataList[id=83].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=84].content": {
+      "pl": "Jasne. Czyli to koniec tej naszej wątłej współpracy.",
+      "kr_sha256": "e785dce1cc1d0bdb47eb3550a41c594a5bf237c71e95356a9df735672cded7a6",
+      "en_sha256": "cd251b01ecc9d9b6f6de19c668b04c79032e78ed601bda96c85a6aceb70a1436"
+    },
+    "dataList[id=85].content": {
+      "pl": "Zresztą wszystko mi jedno. Jak na doraźny sojusz z konieczności i tak trwał za długo.",
+      "kr_sha256": "315d45e6f1617e1ad21ff18705399fe56181f7a7f9abbbd71f92f296ccf3ddd3",
+      "en_sha256": "8afb9e418ffaaf93ca2d70f2f85925d5f1789db0929b0dea1e2805a097606e32"
+    },
+    "dataList[id=86].content": {
+      "pl": "…Po prostu wracamy do tego, co było.",
+      "kr_sha256": "32435d81a1301c3336f40abb0147d98833afde81825b7be9103cafefbd652c7b",
+      "en_sha256": "acda8b5d454a029e154c9304ec284aa7e0d5c55a2d43bde38f66fa4202a01657"
+    },
+    "dataList[id=87].content": {
+      "pl": "No to koniec z tymi beztroskimi pogaduszkami.",
+      "kr_sha256": "ca1d11bebc50f2d9265497c82e64300bb3e56a80ed392924e5e28a21d46b69ae",
+      "en_sha256": "f269802c7fd8cebc0b2b31af72ed8430825e9c46cc3a0229bbf55b4de7a4455b"
+    },
+    "dataList[id=88].content": {
+      "pl": "Dobrze, skoro tego chcesz.",
+      "kr_sha256": "5567c90a6a2b3a257392895f9a6ba8ee9fef94a307b01c6c135c9806d80f9145",
+      "en_sha256": "cacba8375bc1218f9e9b8f0bbb5f35261827e4265b043d55cbabfd497db704ed"
+    },
+    "dataList[id=89].content": {
+      "pl": "…Ach, Xichun.",
+      "kr_sha256": "37113ad79de92bb9257fb07bc57ce35eaad3597565382fad6c83b6eb89230f69",
+      "en_sha256": "f5806cd90ef022002f54a5aaeeeeb00532046b21b3df4d6cc6ca088eb27ecc91"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie była ciężka. Każdy dzień był pełen nowych, zadziwiających rzeczy, babciu.",
+      "kr_sha256": "cc7518a93d4e25435d1d517d2e16c81583cd6e165cbb231fa0acea707c5f55c6",
+      "en_sha256": "41445200057e9d51665ebca1e020e421e39eaf7646308123a115f924cd82002c"
+    },
+    "dataList[id=90].content": {
+      "pl": "…Co.",
+      "kr_sha256": "94441fa8d92b4ce77584ce40f886fc20b2a5e17057bc4a9d9bf3e355cea1bf70",
+      "en_sha256": "305a9cf074e092da7eaf1704776c9220822e441fa89ff7ff3a6a924c1bd79bff"
+    },
+    "dataList[id=91].content": {
+      "pl": "…Mogłabyś nie mówić rodzinie, że biorę udział?",
+      "kr_sha256": "e7cc01ef7e4f01b93d4d2f6a760252881aea03ccc81b8836f5c83fd9fcf58d88",
+      "en_sha256": "35fe5b988fd5b67a9826cbc2cd547bc3fec9d7cd9cc7181d418ed760c60a5395"
+    },
+    "dataList[id=92].content": {
+      "pl": "Podobno na razie lepiej utrzymać to w tajemnicy.",
+      "kr_sha256": "5a897d5f8e9fafa624270cbfb46bb9f1a915941a80a7bb425765750846b65e0f",
+      "en_sha256": "a4fbeb991c74cb671936bdbdafc4e224f6c356c74415505712296fa9a05fa81c"
+    },
+    "dataList[id=93].content": {
+      "pl": "…Ha.",
+      "kr_sha256": "99d3df3e9d3dc42998572851bcffbb2a7a345117408e467fd42fea4c94a94e80",
+      "en_sha256": "5ac661d06e2f813b8a6eeaa812ceea664216fdf011b34ae4582692233679a7bd"
+    },
+    "dataList[id=94].content": {
+      "pl": "A jest jakiś powód, żebym teraz spełniała takie prośby?",
+      "kr_sha256": "e788446b1c038cdfe2679a75c20a6c5804200242fe0f3561cf14d92f7c3fe31c",
+      "en_sha256": "d07ae259cf4632647fd171ebd529cc6fda6c2f87976994c9d2de2f5d20aa6f6f"
+    },
+    "dataList[id=95].content": {
+      "pl": "Wbrew temu, co mówiła przed chwilą, Jia Xichun wyglądała na mocno dotkniętą. Zagryzła wargi i mierzyła Hong Lu ostrym spojrzeniem, aż…",
+      "kr_sha256": "4cc850d198e40ccccc130c2d94e0b890392251981beef0bbdbca20a06d733270",
+      "en_sha256": "6624a90b8a7d78654c26aa10da29900d29bb7a7cf7357f3ccd754913b4318252"
+    },
+    "dataList[id=96].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=97].content": {
+      "pl": "…znów podeszła do niego, stawiając ciężkie kroki.",
+      "kr_sha256": "bb3b462ab73434b8daedb7965431531676680ca055944440058eaa3a326c5587",
+      "en_sha256": "2d953461e5ae34ebbea0fdd66d8777b7ab8bf9d2b0f514d9b83b4a3a7dea5383"
+    },
+    "dataList[id=98].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=99].content": {
+      "pl": "Czy to naprawdę twój wybór, bracie?",
+      "kr_sha256": "aedbfc2b8cbb3314ccbef4cc2fca6144adbdccdf9578356fbb6e4b2f457574d6",
+      "en_sha256": "4513c4fe7bdf82ae00e735808c99ef7300773c6e21f24f68c507e209d42ccac0"
+    }
+  }
+}

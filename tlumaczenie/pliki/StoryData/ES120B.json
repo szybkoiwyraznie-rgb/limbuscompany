@@ -1,0 +1,104 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Słyszałem, że pokonałaś Shi Huazhena.",
+      "kr_sha256": "eecf24754ac76c7dd42d486e716f2ba2121ebfb7d2a4d86638574f3afd3256d7",
+      "en_sha256": "6531756828db26e0d54c159557bef2170331ce1fd6dae75a6b0dcc837f3f5211"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak. Zrobiłam, jak mnie uczono, i poszło łatwiej niż na lekcji.",
+      "kr_sha256": "e635b57a14b7b1fc84e5fdfaf0c1db98f2108b4fb240d9f55f4622f0b8ea4ef3",
+      "en_sha256": "53520f776f5801647cd40a1abc6ff872e209e0c1bd5f122d0ee2a3baffd7f71c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Słyszałem plotki, że się zmieniłaś, że się zmieniłaś… ale że stałaś się kimś tak bezwstydnym!",
+      "kr_sha256": "15ae16b1e99fab10c9b2a7e258f5f695408c9e8383070e011d8402cad1e9b607",
+      "en_sha256": "a4ed290deb8f3440bce3c56920af59c5d57b805bb71ef3021e1ea2ccf5b150b8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hmm.",
+      "kr_sha256": "e451aab85b1a83319999674a68c37baee72ab58737dc88c64e6c463723fff9d1",
+      "en_sha256": "6e72d95cb4b4fe164ee677f8ddce4bde2e5af04e9e282ccd4a2a17fa6ec71d81"
+    },
+    "dataList[id=13].content": {
+      "pl": "Czemu nic nie mówisz?! Z taką miną, jakby nic się nie stało…",
+      "kr_sha256": "dbdcda43a216cd7034fec5ab2d73de6128184c1a370eb1f4611c614f64b64de4",
+      "en_sha256": "6b00987da625bcbe5555bc3d5253461d94660870d16bb9178d609efe60de0b98"
+    },
+    "dataList[id=14].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
+    },
+    "dataList[id=15].content": {
+      "pl": "Takie błahostki tobą nie wstrząsną, tak?",
+      "kr_sha256": "cf544568e162b60cc4b86bd0d02d2c17ed8cd0e181c639a0a665bb60b138609d",
+      "en_sha256": "a84ae368e8d980d36e0fd193cd59b7a335df0071441f0a1a312dbabdb77f9ab3"
+    },
+    "dataList[id=16].content": {
+      "pl": "Mhm.",
+      "kr_sha256": "eefe3a196beb3a3a28ded80c8d6412ebb5730075c8320238133517ab4c77dac3",
+      "en_sha256": "d7f97a4ba7f9ed53e55261b90ef184fd65e1e754eca780c7a30c7a2ddedb2c36"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Może taka postawa przystoi głowie rodu. Ale.",
+      "kr_sha256": "c12b0157cfe160089f0eb716599e929667e7a5ab6e3680106aa7e1b439c01e46",
+      "en_sha256": "cd77c9881bf3651049bdf2469098b23ba8fdaf2a9ea23ed9d61ebc19ed8f7b3f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Przywódca, który milczy wobec podwładnych i uważa ich za narzędzia, które łatwo zużyć i wyrzucić, w końcu zgnije!",
+      "kr_sha256": "0d4a5a7b181994543e318f11f4c615fe0472e4f89d1487fa730e6b7c5d05c99f",
+      "en_sha256": "52b4b2d5badd090643877c8fde1d60c31029da094f946533ea6e2896117aa0ff"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ja, Shi Sijing, nie pozwolę, by niegodny zachował władzę!",
+      "kr_sha256": "157bdf29d93bbfb3f7b34c3a7e232ae6f80959e3d49081166ef7fdcde4f3ca82",
+      "en_sha256": "20f784c6695bba40308ad52649633aca4f1309c398078865a6581f6f42d91d0a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Lepiej się tym nie pysznić. Ten chłopak od zawsze był hańbą naszego rodu.",
+      "kr_sha256": "2729eda05a84aae14270a8d55098e2adae1466c918714ea1cb00c2382873cf78",
+      "en_sha256": "89ff8fad0810101b1ae8d018a29972d3dbc61fc71400f18634bd136d5a52f3ba"
+    },
+    "dataList[id=2].content": {
+      "pl": "Uważaj. Nie wiesz, że właśnie wyrzutków rodziny nie wolno lekceważyć?",
+      "kr_sha256": "fafb71da576cf43eaafeb6ca672a373092ab02cdcb52f62312970be5318eadfd",
+      "en_sha256": "94db4f5661db9c2705dee52681363cc9502af2869532d7a33d9075ea93fff965"
+    },
+    "dataList[id=3].content": {
+      "pl": "Co takiego…?",
+      "kr_sha256": "4b85bb703343257dc9fda639d31c2d85ec81375da2109a3754b6ae71d5852baa",
+      "en_sha256": "1d17b9ac4ee43ee37cd955f6fce3863c89c29198a6763d51043114d817ec7395"
+    },
+    "dataList[id=4].content": {
+      "pl": "Naprawdę jeszcze nie słyszałeś…? Shi Huazhen pomógł mi dotrzeć do twojego domu…",
+      "kr_sha256": "65ae0718edaa872f0d0f6cf0658c9a50977ec119698c421c1c7e21ce45b9a1ba",
+      "en_sha256": "92a62fe8fafaaa207628e9b8f26fd9238b571bcc40b82ba5b2b568d96ab414ef"
+    },
+    "dataList[id=5].content": {
+      "pl": "C-coś ty zrobiła? Chyba nie tam, gdzie są moi rodzice…",
+      "kr_sha256": "2f5de6dd1c0d32bf03fed6d9faf4a283640cabef59bd4b83c957f082aa9d609f",
+      "en_sha256": "48a65a21850e050ba60c836e336e3925c53951c930745b05a70f75c6e977ee76"
+    },
+    "dataList[id=6].content": {
+      "pl": "Hm… Moi ludzie już tam dotarli.",
+      "kr_sha256": "1df9971348bb7fec1246d156ba1ed55f583591d9c0bcc87d5e23738a4129e6e6",
+      "en_sha256": "a609ab167a0ffd4bc58272c708d0be5234d5532b145a304482f7f0ad9569d592"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ugh…! Tyle się namęczyłem, żeby ukryć ich w Bloku 32…",
+      "kr_sha256": "22bade4b4df6b2dd549aaeb698da19657c65e23d35efce149f8606e17ebbbf39",
+      "en_sha256": "42b07809e2aeaa2703ee43cdb9182f58036eab8492a1d43b76c8d877ce158b9f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Aha, czyli tam.",
+      "kr_sha256": "8f35682d77e1d7a03d8746ed5661132bb017bc53f4485f34397b310296b4ba92",
+      "en_sha256": "83d1a0064a47200fe746c27b75dbed4e1083ef8e27b3cd43d44fe932dee1f4b2"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Chcesz powiedzieć, że wyciągnęłaś to ze mnie podstępem?",
+      "kr_sha256": "9dca7db7e5961f8d09ba4ddb2fe85c6c9510d8f40371b291627418552d0f9fb2",
+      "en_sha256": "ff9ddbb152d65bfe823c5b5ab4b79c2a7d3a3ec731967e6d172056757dbaf3d0"
+    }
+  }
+}

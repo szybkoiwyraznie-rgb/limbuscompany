@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10412_1].dlg": {
+      "pl": "Kh.",
+      "kr_sha256": "d4531478d4083431bf3767813714bc51c0fdba26aafde86b75e8d5ee06df02de",
+      "en_sha256": "4f14d2b8796d3e8ff272982f9a47793b5cbe65c1ac7d51a1728b1d60da1224c4"
+    },
     "dataList[id=battle_clear_10412_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10412_1].dlg": {
+      "pl": "Teraz ta nudna dyrektorka nie wytknie mi, że się obijam. Nie obchodzi mnie, za czym gonią szychy z N Corp. Byle tylko móc z nim ciąć i przeszywać.",
+      "kr_sha256": "c2391780c8ba4abb9128ec12ccf59bb249469e661674a354a583c228a4ab71e3",
+      "en_sha256": "34364e531fce0e641039ec8d8b6c86115acf695022a05394e88bf185936e4eee"
     },
     "dataList[id=battle_clear_ex_10412_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10412_1].dlg": {
+      "pl": "Czujcie bojaźń. Albo przecierajcie oczy. Taka jest przepaść między zwyczajnym a niezwyczajnym. …Ha. Nie jestem kimś, kto spocznie na laurach w byle Skrzydle.\nAle chcę jeszcze zobaczyć wyniki tych eksperymentów, więc może trochę wytrzymam.",
+      "kr_sha256": "111eb6f4f6e8b8afa05d28df830054f0f4fc67088ffa4011f7ad6aface6989ec",
+      "en_sha256": "d0e4cae17fc51ea18fb978b6f2ca4dcc52afa66e6759f74188d47739c2dabe9d"
+    },
     "dataList[id=battle_dead_10412_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10412_1].dlg": {
+      "pl": "Hah… nawet spojrzenie… które mnie otulało… gardzi mną… Dreszczyk.",
+      "kr_sha256": "056c2332b69c9920672ddd269e1e1321e076961efe962cd0ddc5e3e12a7d53f4",
+      "en_sha256": "dea677fc2f9104f79a0b759504ed8df237586086cfea11fea9398548cf8df88e"
     },
     "dataList[id=battle_defeat_10412_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10412_1].dlg": {
+      "pl": "Żałosne… Że też przyjdzie mi tak szpetnie uciekać. Jakby do pleców przylepiało mi się… irytujące spojrzenie. Tsk. Cholera…",
+      "kr_sha256": "16b1a9c835fd1d47f86afe4ba35bfdb5480bea34e471375479c8f6231b8eec58",
+      "en_sha256": "5f216cc7dce74fb8904ea23fde1b5264b268d95ee1b336174b608504bb4d2d5e"
+    },
     "dataList[id=battle_endcommand_10412_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10412_1].dlg": {
+      "pl": "Ze spirali nie ma ucieczki.",
+      "kr_sha256": "54420a645744adf3b91411125a93b6d7222f836c0d99295cd6b9b67380f477e2",
+      "en_sha256": "50b2c05f5c7c4f08c5edf3f9807e1d72e83020663897044282dd4200b1ee6eb2"
     },
     "dataList[id=battle_enemy_break_10412_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10412_1].dlg": {
+      "pl": "To spojrzenie… godne pogardy.",
+      "kr_sha256": "9eeb039e22cc7fc8e1a1e6c1f3889de4b9c4e4b70c4dd5a15095550135fa01ce",
+      "en_sha256": "eb4b32c333a38e0b5c687a8a887e9e0f41c0a8c7065719b63ea47a9643da1dba"
+    },
     "dataList[id=battle_kill_10412_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10412_1].dlg": {
+      "pl": "Myślałeś, że uciekniesz?",
+      "kr_sha256": "54b27abc6a8cec78373e731b065add40efecdefa2473475f85d2da8f7532d2ce",
+      "en_sha256": "f702c8e446ada2dc8e2d7adba78990f2568a9b58d782cecaadb9e24faf2c9dcf"
     },
     "dataList[id=battle_select_10412_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10412_1].dlg": {
+      "pl": "Wiesz, do kogo mówisz?",
+      "kr_sha256": "c5e687dec57aa7689ddbdff247f97125f9ca6e0017b242d96e41da0804b80c63",
+      "en_sha256": "3855da4a3cdec967b4c6e7900552c74dd414ce8eaaaf974ac5166e76b4a6f175"
+    },
     "dataList[id=battleentry_10412_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10412_1].dlg": {
+      "pl": "Uważaj, żeby nie oślepnąć.",
+      "kr_sha256": "b16b9cf69d9fd16b33c6a3e558fd5588616f8a61892bfd70cebceae957f86e2c",
+      "en_sha256": "0f05f8663b08ea68d66323bfc4323290b6488c657baf0c32a3576080226f6dea"
     },
     "dataList[id=choice_fail_n_10412_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10412_1].dlg": {
+      "pl": "Nie mam nic przeciwko temu. Pogardliwemu spojrzeniu na mnie.",
+      "kr_sha256": "66cd4a3c156ee4f474d88dd4c6f0d7463559cd5f05a8d4aa6a048fc517765114",
+      "en_sha256": "d1a7438a10bc42546d6319f27c48c21fd318e60836d009e34161b19ca302e72e"
+    },
     "dataList[id=choice_success_p_10412_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10412_2].dlg": {
+      "pl": "Nawet takiej rzeczy nie umieją… Tsk.",
+      "kr_sha256": "1a434b276010c35232323eeeb75e3942ea754a690bafcba9c885653b837b6851",
+      "en_sha256": "549f5f641cfcdc627a58dc5b37296c645aafa49823fcea576bb1ed83cdd2b433"
     },
     "dataList[id=formation_10412_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10412_1].dlg": {
+      "pl": "Spojrzenia. Na mnie.",
+      "kr_sha256": "f8c2e50199c0bfb00de36c04be56f1219595ab78149d20f581e6123bd588699e",
+      "en_sha256": "38a698b7fc537fca0cc1246ead6eaa191c00f66174d6f142158679de1919e0f3"
+    },
     "dataList[id=gacksung_10412_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10412_1].dlg": {
+      "pl": "Plugastwo. Bez mojej ręki nie umiesz ani zmienić, ani ukryć tej obrzydliwej gęby. Lepiej… rozprysnij się.",
+      "kr_sha256": "cf23d1f1a481b9ed91f1b073e160b011569d86329e17525ac261b22c692e7b21",
+      "en_sha256": "29424b65e572b47ae3255b9a522d29b8a72bd98886591f5c48d76288674abf87"
     },
     "dataList[id=get_10412_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10412_1].dlg": {
+      "pl": "Lepiej umrzyj na stojąco. Świeżość tego twojego szpetnego spojrzenia… spada z każdą chwilą.",
+      "kr_sha256": "7169cc05c947b334bf3270b8b320e356b8dcd569ddaf04bbd59b5022af38b52c",
+      "en_sha256": "157945f7635abeec15da10d83094fce046385e91884eaa09ed025f8ea54e6ec8"
+    },
     "dataList[id=lobby_morning_10412_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10412_1].dlg": {
+      "pl": "Duszny świt… Stężenie kurzu w sam raz. Hm… Oby tylko te niedorobione indywidua, co się mienią badaczami, nie zagęściły go jeszcze tym swoim odprawianiem czarów.",
+      "kr_sha256": "c44336a7dfa83a0a423dc701a1278fdd5daa767312573543c6eef9e9ae1c14fe",
+      "en_sha256": "7b8baa3e84a29132cff5a342099db5602505d19e3eff38c18f3bb85c0edf1688"
     },
     "dataList[id=lobby_night_10412_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10412_1].dlg": {
+      "pl": "Te tak zwane Młoty tego Skrzydła zawsze o tej porze mają urwanie głowy. Znowu poleźli na jakieś bezużyteczne wieczorne uwielbienie? A ledwie co ci jacyś Inkwizytorzy narobili bałaganu…",
+      "kr_sha256": "e8b03984d7b64d2f4445a1db7a8e820a5f662bcdb0b76932826f5f0147fdab2a",
+      "en_sha256": "649d52890205b4faeec73a62aeb2defed373a2f26396f6ede8a256329b233876"
+    },
     "dataList[id=lobby_noon_10412_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10412_1].dlg": {
+      "pl": "Czasem tak sobie myślę. Słońce, które praży z samego czubka nieba. Że jego światło gardzi wszystkim, co pod nim.\nPaskudne… uczucie.",
+      "kr_sha256": "5ef324c96a65d536e44ee5c2939ac17dc41039108c4583e3434ef6c607bc70c8",
+      "en_sha256": "f87fd724d993b9b7a96f7e31f008f0ad5857a0ec8369a9b5e6a356a1e37f0ae1"
     },
     "dataList[id=neglect_10412_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10412_1].dlg": {
+      "pl": "Jeśli masz rzucić tylko marne spojrzenie, lepiej w ogóle tu nie zerkaj.\nA jeśli już raz spojrzałeś, to nie odwracaj wzroku.",
+      "kr_sha256": "674911b93285d5906d173ccb2e578a6667d72b7bad5cade6da18daf110bdddd1",
+      "en_sha256": "7f14622e20bb7769238251d745258ecc81510e9f7d687e06dda1a1b615056341"
+    },
     "dataList[id=smalltalk_10412_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10412_1].dlg": {
+      "pl": "N.I. Czemu mam się wtrącać w te wasze podziały na gwoździe i młoty? Obchodzi mnie tylko, co tnę swoim mieczem. Reszta won.",
+      "kr_sha256": "19d8ae06a7d23079840fecedaf7fb885f0d6b2da7e6af12556461f2dc5ea46b5",
+      "en_sha256": "7d719c5073edf96a687b8d165bd6d5e777d83d9d70e40349ec347322392ee703"
     },
     "dataList[id=smalltalk_10412_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10412_2].dlg": {
+      "pl": "Ach… Yi Sang. Jedyna rozrywka wśród tych płotek. Sam jeden ściska w objęciach wszelkie możliwe udręki, a w końcu pakuje kulę w plecy towarzysza. W tym jest piękno tragedii.\nJak będzie okazja, trochę mu pomogę. Ech, niech strzela i do mnie.",
+      "kr_sha256": "4ab24fa2fcad4c34bac7271077e89eb18d713df599515fae0c5b8d91011df7bd",
+      "en_sha256": "470b648f3f3dd563f8005902ec1fdfb738d803b0479d845c15002008069779f6"
+    },
     "dataList[id=smalltalk_10412_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10412_3].dlg": {
+      "pl": "Tożsamości nakładane warstwami…? Ciekawa próba. Czyli to, co pełzało w podziemiach firmy jak ciasto, to nieudane egzemplarze.\nMyślałam, że to niezła sztuka abstrakcyjna, a oni szykują coś wybitniejszego… Warto będzie jeszcze trochę posiedzieć w tej firmie.",
+      "kr_sha256": "75c2e71fe08db2ac480a6fe7a7486c3beed22bf960e4dc74bb1fc17700ba26f4",
+      "en_sha256": "4454adf0464e321397322d2d4ea5db5d0a7b6c131b353978cdf64647fb305cbd"
     },
     "dataList[id=smalltalk_10412_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10412_4].dlg": {
+      "pl": "Dzierżąca… Ha, kto dzierży młot i wbija gwoździe, ten wyższy… Tak wykoncypowali ten tytuł? Jak na grę słów… niezła.\nZ mojej wysokości… i gwoździe, i młoty wyglądają tak samo: jak przegniłe sługusy.",
+      "kr_sha256": "122a70e5bfc244b267da75b34f98fed4b2f312ca58672bca986958bf93be7ba4",
+      "en_sha256": "12e87dbc3a71fe8d7c804b1ca6a9620e3b4f23879a4561d163fd1370ac99f270"
+    },
     "dataList[id=smalltalk_10412_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10412_5].dlg": {
+      "pl": "Patrz, jak z plugawych tworów tryska czarniawa struga. To nie po prostu flaki i krew… to dzieło, które jego pędzel i mój wykreśliły razem. Wzgarda.",
+      "kr_sha256": "c6ae96ce60b5b7a57abd8fd60de5d44b7245cd1076b6e94b440cc51c07f9968b",
+      "en_sha256": "6911b16459bf8f1787c99506c07f33664fdd57111e55fa0326a4cc353dc82153"
     }
   }
 }

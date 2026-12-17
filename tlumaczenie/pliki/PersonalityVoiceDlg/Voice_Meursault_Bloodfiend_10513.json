@@ -3,146 +3,242 @@
     "dataList[id=battle_break_10513_1].desc": {
       "pl": "Przełamanie",
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
-      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
-      "origin": "ai"
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_10513_1].dlg": {
+      "pl": "…Hu. Krwi… więcej…!",
+      "kr_sha256": "52a83735227d4d4b4e4671647cfc5e4252a1ad0ad9de019901b8623d432c9b38",
+      "en_sha256": "c039d2541f835145a5d1d45e812055831811b458d5755729f8ad017c4166cf8a"
     },
     "dataList[id=battle_clear_10513_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
-      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
-      "origin": "ai"
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10513_1].dlg": {
+      "pl": "Jak na próbę generalną, marsz nie był zły.\nRodzino moja i poddani, szykujcie następną paradę. Następna będzie jeszcze wspanialsza.",
+      "kr_sha256": "67fa7495f51ae3c6411be2b00f281ef9a5d30a7c99aca15bfa94a3eb36d35df1",
+      "en_sha256": "1154011beab84b84508d015f9340f6a1743ff62e8d8dcdfcce3686be9d959003"
     },
     "dataList[id=battle_clear_ex_10513_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
-      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a",
-      "origin": "ai"
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10513_1].dlg": {
+      "pl": "Nie zatrzymujcie marszu. Póki nie wyjdziemy poza to ciasne królestwo i nie wrócimy do tamtej zgładzonej ziemi.\nPatrzcie. Jak oni podziwiają nas z dołu…",
+      "kr_sha256": "9156a10a48ae944cc96234506b97987016d9783854c41a78429af91b76e176b2",
+      "en_sha256": "e42808260b0e98ded36e15ff8e61a7f8f58368da39711b24d497caaf8ed1fd4f"
     },
     "dataList[id=battle_dead_10513_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10513_1].dlg": {
+      "pl": "W końcu… i nasza Rodzina idzie ku zagładzie…",
+      "kr_sha256": "9e495debac8c59c06a66afbd39a58c720c20eac8ac8372f44b6f8d855328e233",
+      "en_sha256": "baddbe99904a271726b54f6d2b2a58ff8bb378a4c05f8a6b7cea98a3743d7e3f"
     },
     "dataList[id=battle_defeat_10513_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
-      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
-      "origin": "ai"
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10513_1].dlg": {
+      "pl": "…Za mało krwi…! Khh… Ukryjcie się… Wystarczy zacząć znowu, od początku.\nI tak… wszystko jedno.",
+      "kr_sha256": "a214568715f3a460a957e17c13d33ac4b1fd0ae2487a36ebaaf75cd02b28e2f4",
+      "en_sha256": "920b97951244c590a0c00e8da1749c47b75eaf9dc5326c7c258b71cd7d3d9924"
     },
     "dataList[id=battle_endcommand_10513_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
-      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
-      "origin": "ai"
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10513_1].dlg": {
+      "pl": "Parada i finał.",
+      "kr_sha256": "771db15f17440c21fb9a790d4dee51543226b8e233619626306b23a1386984f3",
+      "en_sha256": "6fe0b45a459c5b423e0e2c9b02c8346d490f2b2221bfdf2c56aa0aed0c9689b8"
     },
     "dataList[id=battle_enemy_break_10513_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
-      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0",
-      "origin": "ai"
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10513_1].dlg": {
+      "pl": "Tak. Zniż wzrok.",
+      "kr_sha256": "fe333824b6109baa7b21e304f95099941b0f59ecc1c07674ae229748a0831d63",
+      "en_sha256": "155ed59e14887c72a9f4883cb09d47647a2c631044ff6f6985e5ec2f7941650f"
     },
     "dataList[id=battle_kill_10513_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
-      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2",
-      "origin": "ai"
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10513_1].dlg": {
+      "pl": "Ty… jesteś za słaby, by zostać Rodziną.",
+      "kr_sha256": "29bc00c93d1ef2a96178b579113aa070675479b089ae8c85d9ab2fe3298fd77c",
+      "en_sha256": "7d02436c2c914a4f779b7343c0dfa92ac2aad939dbfccc5cc297ba60f127403a"
     },
     "dataList[id=battle_select_10513_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
-      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b",
-      "origin": "ai"
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10513_1].dlg": {
+      "pl": "Smakuje ci posiłek?",
+      "kr_sha256": "da80dc6aa34a6d160288dc1ba236511d31ae91f12e0291591c9b97620752f14d",
+      "en_sha256": "dbb5f8482679670bd249ce00497ce1eda73ad3e54c8be87c8d248ffce6acd7b0"
     },
     "dataList[id=battleentry_10513_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
-      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
-      "origin": "ai"
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10513_1].dlg": {
+      "pl": "Oto marsz króla.",
+      "kr_sha256": "17726db59915604b42b2668e6278ec5ad171e919725adce83586b42f176f4419",
+      "en_sha256": "efbc3fa8fd159871fb89d6ecd81094eaaba7181399f0e1784e3bdce33f244cfe"
     },
     "dataList[id=choice_fail_n_10513_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
-      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
-      "origin": "ai"
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10513_1].dlg": {
+      "pl": "Nie chcę więcej smakować porażki… ale i to zniosę.",
+      "kr_sha256": "6fdd0a9d85dc59a0f8f725b5c92c607730804a286f10fa3357941bcd9f3e29ea",
+      "en_sha256": "b57a66db22c2a1f86233a098428651077336a4f7cf6ce1d78483906a69919785"
     },
     "dataList[id=choice_success_p_10513_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
-      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
-      "origin": "ai"
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10513_2].dlg": {
+      "pl": "Teraz łatwiej będzie urządzić paradę.",
+      "kr_sha256": "7a06460c0c0c3e1fb373b5c83bace7b57faab816a28fb865256f212b1c16ab39",
+      "en_sha256": "45ca44d7849074444073de3ee24487520deebe7b4a980d33eafe57fae4e30944"
     },
     "dataList[id=formation_10513_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
-      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
-      "origin": "ai"
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10513_1].dlg": {
+      "pl": "Czas otworzyć bramy.",
+      "kr_sha256": "3d0ef661db6f68e752f4dc1a52d8e701ad71d5780fa6bd0df2d9e0bdda90183e",
+      "en_sha256": "de41fab98145675bdfcce100f1eb7c5f2ae5ceaecb570c969d27591260503a7c"
     },
     "dataList[id=gacksung_10513_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
-      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
-      "origin": "ai"
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10513_1].dlg": {
+      "pl": "Parada się zaczyna. Otwórzcie bramy pałacu i ruszajcie z wojskiem na czele.\nWieczny karnawał błogosławieństwa… bawcie się dobrze.",
+      "kr_sha256": "aa41618d9903db0207977d4cd9657a2d95fab1a96806f932a61993ad18e3b04b",
+      "en_sha256": "8616dac43b48e5da88761851049056c5c8849fc88b61e29375105262545bf1a6"
     },
     "dataList[id=get_10513_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
-      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
-      "origin": "ai"
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10513_1].dlg": {
+      "pl": "W pokonanym królestwie nie ma miejsca dla księcia. …Teraz trzeba samemu zostać królem i poprowadzić kraj.",
+      "kr_sha256": "2431b2628bafb0a00cb0e71ff1b98445b0b0b54864d18aac2cd74896fee6a318",
+      "en_sha256": "78dbd3f725e497c9095f1c1801d5400943dc28e948d1e803c7dcf255666b049c"
     },
     "dataList[id=lobby_morning_10513_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
-      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
-      "origin": "ai"
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10513_1].dlg": {
+      "pl": "Że co rano stawiasz się na audiencję nawet w tym ciasnym pałacu, to wierność godna pochwały. Liczę na twoją dalszą współpracę przy budowie nowej Rodziny.",
+      "kr_sha256": "710dce908d341403656190dd12aabcc14cda0026cb9a5be031044cfca2c438da",
+      "en_sha256": "bfc6390f6fb37eafaafa9939d9bf26a16341b76f4448cd0f94092017a311c1a6"
     },
     "dataList[id=lobby_night_10513_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
-      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
-      "origin": "ai"
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10513_1].dlg": {
+      "pl": "Do tego królestwa noc nie przychodzi. …Ale instynktownie wiem, że to ta godzina, gdy odbywała się parada.\nKąciki ust drgają… muszę… się uśmiechać.",
+      "kr_sha256": "ecabacd655ea001116a7565e379bdeb3e9eed477e1920189f663758669d911b3",
+      "en_sha256": "1628c8a5fd8e16833bc54f38ce41a5a4ec0823a1b8bf7136921ce97dc7833395"
     },
     "dataList[id=lobby_noon_10513_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
-      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
-      "origin": "ai"
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10513_1].dlg": {
+      "pl": "Południe… pora, gdy wsiadają pasażerowie pociągu do P Corp. Gdy przybędą… poczuję nieodparty nacisk krwi.\nObowiązek odbudowy Rodziny, nałożony na mnie, odkąd zostałem Trzecim krewniakiem.",
+      "kr_sha256": "7eaa5ea1dad8fbe9e1daee558bb76935a4e0e6d0f873027fffa82ecabe6c8cf0",
+      "en_sha256": "2aafc8136339f3588eff295fec678988aea59cc5594db1b7f890935f4e835e42"
     },
     "dataList[id=neglect_10513_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
-      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
-      "origin": "ai"
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10513_1].dlg": {
+      "pl": "Rola nadana mi przy narodzinach i rola w marszu, którą otrzymałem jako Krwiopijca, niczym się nie różnią. Ja tylko spełniam oczekiwania.",
+      "kr_sha256": "5469a0b812b1b8c40be52dae2e8874a4ab23b16289db9094b0209555df07cf06",
+      "en_sha256": "6dccedc60796461a0b34c3d49af4deb3456d7829735fbe58815a950fd6bea254"
     },
     "dataList[id=smalltalk_10513_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
-      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
-      "origin": "ai"
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10513_1].dlg": {
+      "pl": "Matka mówiła, że parada się nie skończy…\nMuszę tylko z powodzeniem wypełnić swoją rolę w tym marszu, który jeszcze trwa.",
+      "kr_sha256": "3686d1c8acc60d5b27b901346bc59c7ecbaf30fcf5dcd1917cc1eee58661d0b4",
+      "en_sha256": "49b7e450d814f6be06fa97682d26b09a7bf862467b401876d08c0f14daaba0aa"
     },
     "dataList[id=smalltalk_10513_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
-      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
-      "origin": "ai"
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10513_2].dlg": {
+      "pl": "Przez pierwszy miesiąc jedzcie powoli. Nie róbcie więcej niż jednego Bukłaka Krwi dziennie. Niech się zmęczą i w końcu pobiją między sobą.\nNajlepsi z nich zostaną naszą nową Rodziną.",
+      "kr_sha256": "e574869a3fe7b5ae3cdd5e6303b5718fe2201e3837c257f7c31c84b5aafce412",
+      "en_sha256": "8997a0b83fad1228bc2ef1c2b493aae01cd832075c37e8e18a9ab62d3b83850f"
     },
     "dataList[id=smalltalk_10513_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
-      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
-      "origin": "ai"
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10513_3].dlg": {
+      "pl": "Dość. Tyle wystarczy. Jeśli zrobi się ich za dużo, królestwo w końcu zostanie odkryte. Wracajcie do królestwa i zapadnijcie w sen. Aż minie wieczność i przygotuje się następny marsz…",
+      "kr_sha256": "b13f329c5ea8a9140b0e799f571342502b7d0caea85edbb7145a7ca6302f31dd",
+      "en_sha256": "5fd62040029c4bb9ab904ebe76ba051948cbc5b0218eee8484dde050d67c7c0f"
     },
     "dataList[id=smalltalk_10513_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
-      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
-      "origin": "ai"
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_10513_4].dlg": {
+      "pl": "Uklęknij i okaż należny szacunek. Nie musisz chylić głowy. Chcę zapamiętać twarze tych, którzy mi służą.",
+      "kr_sha256": "9126130ac69927d6d6f185c1c116b5125ef9e2825d0318cfed8db4690fb9d1aa",
+      "en_sha256": "52e91e8992332460c46751b11ffd683b4b6819ad4a2ecc3d384092c854a8af77"
     },
     "dataList[id=smalltalk_10513_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
-      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
-      "origin": "ai"
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10513_5].dlg": {
+      "pl": "Głowy do góry, maszerujcie raźno. Zamieńcie miny widzów w uśmiechy.\nNiech marsz pokaże, jak radośnie jest żyć razem z królestwem.",
+      "kr_sha256": "217824bbe7af78e2d83220f3b78f65dedb47c747bdb94c7ba47950d12aaa1a84",
+      "en_sha256": "8638339a6b4a9e5f9a6764b53c2c4e3d53515ba41ba4c9933f11807d9ecad552"
     }
   }
 }

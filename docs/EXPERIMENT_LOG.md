@@ -3451,3 +3451,52 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
   indeksu); CI: „Kontrole repozytorium” zielone, „Wydanie” buduje się
   (`--sprawdz-czytanki` po przebudowie).
+
+## E-133 · 2026-12-17 · Zwrotka Tłumacza LC_PL10 — Magazyn, patch v53 i Czytanki v57
+
+- **Rodzaj dowodu:** **fakt na rzeczywistej zwrotce Tłumacza** + testy
+  syntetyczne (141/141). Wejście: `LC_PL10.zip` z Dysku (10 889 758 B,
+  SHA-256 `6eab2639…cb20`; 122 pliki `PL/sceny` + `PL/widoki`).
+- **Zakres zwrotki:** w repozytorium **57 plików** — 15 nowych scen fabuły
+  (Canto VII „The Dream-Ending” b–c, opowiadanie Walpurgisnacht 5, Intervallo V
+  „LCB Regular Check-Up” i „Nocturnal Sweeping”, Canto VIII „The Surrendered
+  Witnessing” a–d, opowiadanie Walpurgisnacht 6, Intervallo VI „Spring
+  Cultivation” a–b, 8.5 Ex „Pilgrimage of Compassion” a–b, Canto IX „The
+  Unsevering” a) i 42 zmienionych (Canto VII a, historie wszystkich 12
+  Grzeszników, mówcy i miejsca, widoki Tożsamości, jednostki wsparcia,
+  wydarzenia Anomalii, komentatorzy bitwy, Notatki Dantego i teatr,
+  rozdziały/etapy/zdolności Dantego, mówcy RPG i Anomalii); 65 plików
+  identycznych ze zwrotkami LC_PL1…LC_PL9 — pominięte.
+- **Rejestr:** wpis `LC_PL10` (`"pochodzenie": "tlumacz"`, `"starszy_pakiet":
+  true` — jak LC_PL1…LC_PL9 po aktualizacji gry, WORKFLOW). Bez flagi import
+  odrzucał **40 elementów**: 28 ze zmienionym KR (głównie hanja dopisane przez
+  grę w nazwach umiejętności i pasywek Tożsamości), 11 ze zmienioną linią EN,
+  1 ze zmienionym KR sceny (E812B).
+- **Import (`rebuild_store --write`, potem `--check` bajt w bajt):** 57 plików,
+  56 794 elementy — przetłumaczonych 36 761 + 6 585 odziedziczonych powtórzeń,
+  bez przekładu 11 149, **zaktualizowanych 43 204 adresy**, 1 272 pozycje
+  słownika scen, **1 149 adresów AI zastąpionych przekładem Tłumacza**.
+  28 ostrzeżeń: 23 elementy pominięte z PL — 21 z nich to wyłącznie hanja
+  (magazyn ma tekst Tłumacza + `[漢字]`, bez straty), 2 bez pokrycia
+  w magazynie i do uzupełnienia z pakietu przyrostowego (`Skills_Assist`
+  `40000103` — zmieniona tylko kolejność hanja w źródle; scena `E812B` el. 105 —
+  gra zmieniła honorifik), 1 zmiana referencji EN (ES280A — PL przyjęty,
+  zgodny ze świeżym źródłem), 3 ruby `<ruby=…>Chachihu/Meizhelan</ruby>`
+  (hangul w znaczniku), 1 limit (tytuł Gregora 43/40 — jak w E-106).
+- **Magazyn:** +266 nowych plików (17 379 adresów — głównie nowe sceny
+  `StoryData/`), 130 zmodyfikowanych (+3 719 nowych adresów, 154 zmienionych,
+  117 ai→tlumacz). MANIFEST: przetłumaczonych **130 917 → 152 015** (+21 098),
+  Tłumacz **56 752 → 78 878** (+22 126), AI **74 165 → 73 137** (−1 028);
+  `rebuild_store --check` zgodny bajt w bajt.
+- **Paczka do gry:** `dist/LCB_PL_Polski_27436545_v53.zip` (`7 625 632` B,
+  SHA-256 `0652f5be…94fc`): 2 443 pliki JSON, **176 224 / 195 421 = 90,18%**
+  liści po polsku (Tłumacz 100 608, AI 75 616, EN 19 197; na tym buildzie
+  przed zwrotką 153 223 = +23 001), fabuła Tłumacz 68 692 / 87 976,
+  0 znaczników diagnostycznych; na Dysku w folderze kanału.
+- **Czytanki:** przebudowane, wydanie **v57** —
+  `dist/LCB_Czytanki_PL_2026-12-17_v57.zip` (112 plików MD, `3 051 672` B,
+  SHA-256 `6f8f05d9…f077`): 46 plików — fabuła od Intervallo V (m.in. 21 scen
+  Intervallo V wcześniej po angielsku), historie wszystkich 12 Grzeszników,
+  pliki ID/E.G.O, deploymenty, spis META; na Dysku w folderze kanału.
+- **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
+  indeksu), `rebuild_store.py --check` bajt w bajt.

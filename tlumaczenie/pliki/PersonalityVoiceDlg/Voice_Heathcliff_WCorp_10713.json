@@ -3,146 +3,242 @@
     "dataList[id=battle_break_10713_1].desc": {
       "pl": "Przełamanie",
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
-      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
-      "origin": "ai"
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_10713_1].dlg": {
+      "pl": "Kh…",
+      "kr_sha256": "838384a0d1b765f8ed31a4172fd6fb547fcbd1b44e805df3957de939ef8f06a1",
+      "en_sha256": "69b7046d238a757c7e4659faae9431b22418983ad24963d073a93a29669d221f"
     },
     "dataList[id=battle_clear_10713_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
-      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
-      "origin": "ai"
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10713_1].dlg": {
+      "pl": "Fuu… Zwarcie? Za dużo przeładowań… i nie chce się ruszyć. Ej, jak już sprzątasz, to mnie też wywlecz na zewnątrz.",
+      "kr_sha256": "c557a70c9448b7542e0456a3505f4ec2bca35185818d5dbade6217f54937bc38",
+      "en_sha256": "a997c171443a80a6ea58060653e08e16788b53a78a76bc75782f9f4210708971"
     },
     "dataList[id=battle_clear_ex_10713_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
-      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a",
-      "origin": "ai"
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10713_1].dlg": {
+      "pl": "…Sprzątanie skończone. Kawałki rozprysły się dość daleko, więc będzie ciężko posprzątać… ale zrozumcie.\nGdyby się dało przy nim hamować siłę, w ogóle by mnie tu nie wzywali.",
+      "kr_sha256": "1f97ad0704c66e585466c8b03d1e4efb3403f38f7ec03b83da08d58930c46ce3",
+      "en_sha256": "8f28a6863561eca71d7c8de5913b92cff1f4158a7078a7b1e06c2c47e1b45f82"
     },
     "dataList[id=battle_dead_10713_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10713_1].dlg": {
+      "pl": "…To tu stacja końcowa?",
+      "kr_sha256": "d1bda42e6ccbdb414aa375aed91e3637ebe5a393cdee608014007919a90b1307",
+      "en_sha256": "e051a6c2fbfe3a1dd9db40461be5665dd39ae5cd648d4d7c3cde0ca05b729af9"
     },
     "dataList[id=battle_defeat_10713_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
-      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
-      "origin": "ai"
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10713_1].dlg": {
+      "pl": "Cholera, z tym agenci porządkowi sobie nie poradzą…\nKh, każcie natychmiast dzwonić do R Corp. albo do Stowarzyszenia! Inaczej wszyscy tutaj…",
+      "kr_sha256": "30959a29f09cf0b654ed4f04dc45f69f2db14cc9b82760835cc0bc177bda52e1",
+      "en_sha256": "d082847ea2b4f559692303a6911bc483393ffa22ed5ff810432a06dc8172a5ee"
     },
     "dataList[id=battle_endcommand_10713_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
-      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
-      "origin": "ai"
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10713_1].dlg": {
+      "pl": "Kontrola rozruchu pancerza.",
+      "kr_sha256": "b024bcb010723dd7ae6b00145e5f0bf4dda070406817251f11428f6cdf56504b",
+      "en_sha256": "9b330b973260a49e26502555777dd9469558d12e2f953a5e808c30b0d46525e6"
     },
     "dataList[id=battle_enemy_break_10713_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
-      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0",
-      "origin": "ai"
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10713_1].dlg": {
+      "pl": "Siedź grzecznie…",
+      "kr_sha256": "4ddb85d54de87cffd10454bb7fd45ffa448e050fde961f47a04fd0b2f6a42ec3",
+      "en_sha256": "0277157acbddda213f5c988c7943394bc3d56c2ae594ba4828cd46314d1d914b"
     },
     "dataList[id=battle_kill_10713_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
-      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2",
-      "origin": "ai"
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10713_1].dlg": {
+      "pl": "…Bo kurs się skończył!",
+      "kr_sha256": "f35ddb460e75f04c051dc3d17f14683fe223742340886698c36711788976ae1d",
+      "en_sha256": "c26ea3c3c8dc85ac6d7f52a224a9365db2f07969f8ab498c6a9bf2f33fcbf05b"
     },
     "dataList[id=battle_select_10713_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
-      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b",
-      "origin": "ai"
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10713_1].dlg": {
+      "pl": "Sprzątanie zostaw świeżakom. Ja idę… do wagonu z tłokiem.",
+      "kr_sha256": "96cac5dfa5759e6f56a65f673e71a68a5faa5d15818ff4147df165bef9c5b71c",
+      "en_sha256": "ea9e69d271fe2196e5005f9abaa3b9ab53cd7ba698c529e4476785d246a756e6"
     },
     "dataList[id=battleentry_10713_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
-      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
-      "origin": "ai"
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10713_1].dlg": {
+      "pl": "Sprawdzam stan pociągu.",
+      "kr_sha256": "79c2bdab5b3ce76a33f2ed68fbe32ef3536277bf2a1560f4d025a6d4bb736c8e",
+      "en_sha256": "e33df97be4d857ef735ceef19b360c9d9adb1f09e410e30040850b0170314380"
     },
     "dataList[id=choice_fail_n_10713_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
-      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
-      "origin": "ai"
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10713_1].dlg": {
+      "pl": "Ej. Ja zrobiłem wszystko zgodnie z regulaminem, jasne?",
+      "kr_sha256": "c6bab25c03a8c1b5edf46800efef14f7141c0da43d6c2d3170ce1ecd523d7816",
+      "en_sha256": "c2000bf69e0a5da1fe048f041c5797ec0d04b432b2622db7bad8d295100630e9"
     },
     "dataList[id=choice_success_p_10713_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
-      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
-      "origin": "ai"
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10713_2].dlg": {
+      "pl": "No i już. Jako świeżak robiłem to do znudzenia.",
+      "kr_sha256": "3422538a86e87151c230e8874f2318f071fa7a30a548b14c27e3901e4e87e1ba",
+      "en_sha256": "bb386cebc0b84acf946cdd78cbeadfc7b506b2e64b23e9423f6a9be83afd81fe"
     },
     "dataList[id=formation_10713_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
-      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
-      "origin": "ai"
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10713_1].dlg": {
+      "pl": "Congestion Cleaning Armor. Do założenia sprzętu jeszcze minuta…",
+      "kr_sha256": "d4cf9fe0c6c8417d561207d21fa670aca625b3149a395eacc43aece8a491314f",
+      "en_sha256": "b287db092b38f7be84ee0a112fc19edf176b0ade880c673994cf3749d4550152"
     },
     "dataList[id=gacksung_10713_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
-      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
-      "origin": "ai"
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10713_1].dlg": {
+      "pl": "Przejdźcie do innego wagonu. Ten gnój… to gapowicz.",
+      "kr_sha256": "f42f6a85667b473ac5b2947d7c4b0953d9355639525e1e94d15c02afade5f552",
+      "en_sha256": "3cbe39b539743c224f617d8f857f177ed641c786f7a216e15d121329e90dba6a"
     },
     "dataList[id=get_10713_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
-      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
-      "origin": "ai"
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10713_1].dlg": {
+      "pl": "Świeżaki też wszystkie pozdychały… No, jak spojrzałem na tablicę sytuacyjną, to coś czułem. Z drogi. Wagon z ‘Tłokiem’, wchodzi 4. poziom.",
+      "kr_sha256": "e86d6f184aa57593b12e41dceda4de774e9fa52f5d3ea6054fb4a50d4f154d0c",
+      "en_sha256": "feaead8ff65e8b73818191ebec157ff9064ba72f77d63e6b9366db74e3689386"
     },
     "dataList[id=lobby_morning_10713_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
-      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
-      "origin": "ai"
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10713_1].dlg": {
+      "pl": "Dystrykt 23 jest może trochę siny, ale nie taki bury jak tam, gdzie kiedyś mieszkałem, więc da się wytrzymać.\nJedyne wyraźne kolory, jakie tam widywałem, to kolory drogich ciuchów, których nie wolno mi było nosić… i kwiatów w ogrodzie.",
+      "kr_sha256": "9abeece004c115459619a5fe8d8660bb6274084c08369bd98ea29410e55277fe",
+      "en_sha256": "2964aa85093825defa2181fd2027ab14eea82e16e19fae6bb1fd5f0d6165767c"
     },
     "dataList[id=lobby_night_10713_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
-      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
-      "origin": "ai"
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10713_1].dlg": {
+      "pl": "I co z tego, że sprzątania w pociągach jest mniej? Roboty zostało od groma.\nPatrz. Jeszcze nie skończyłem, a ostatni pociąg mi uciekł.",
+      "kr_sha256": "edd950382419c5d31c6e6b4fc61dc73cdc8b2addf6620a466ecce51a7a704edc",
+      "en_sha256": "f9c4a97e027d809e999891a9eec8c77f1b15de14bc6ca4abb33877aa964fb3d6"
     },
     "dataList[id=lobby_noon_10713_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
-      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
-      "origin": "ai"
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10713_1].dlg": {
+      "pl": "Czasem ktoś przyjeżdża aż do Dystryktu 23, żeby iść do Zaułków Smaku, ale nie kręć się tam tylko dlatego, że blisko do centrali.\nSam jestem z Zaułków, ale tam… tsk, aż mnie mdli na samą myśl. W każdym razie, jak masz równo pod sufitem, to nawet tam nie patrz.",
+      "kr_sha256": "8f221dbb3a97f889e6c592f17f1ef7f49bfa380f8601a558bee8786a0e24b0ee",
+      "en_sha256": "e10194314d0e2c4275ef41caf7be370100ab7c129dcc6a53baebe5337113b9ae"
     },
     "dataList[id=neglect_10713_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
-      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
-      "origin": "ai"
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10713_1].dlg": {
+      "pl": "Pogoda była ładna… Robota skończyła się późno… Trzeba napisać do domu, żeby nie jeździli pociągami Warp, w liś… Uaaa! Ty! Od kiedy się gapisz?!",
+      "kr_sha256": "ad191d80d678713a68b93c46a9848b75a1e288146acd44146a26fb16f859f330",
+      "en_sha256": "6acc0c4af91528443d9b6d8c2029ac312cce4cf5c59fdeb78975a40728c0e899"
     },
     "dataList[id=smalltalk_10713_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
-      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
-      "origin": "ai"
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10713_1].dlg": {
+      "pl": "Zamiast rozdawać bony zniżkowe na drugą klasę, powinni obniżyć ceny pierwszej.\nPowiedzmy sobie szczerze, kto nie wie, że pierwsza klasa nie jest warta swojej ceny? Ci, co powinni nią jeździć, też to wiedzą, i dlatego ciągle udają kogoś innego i pchają się do drugiej.",
+      "kr_sha256": "a5e5adb3576726b813cb589b446e4791859a3d9b594b6dee14e67a2e98657fbf",
+      "en_sha256": "ef5596ebd1e08758623c8abd3eb4ebdae291c6900e6a0250f06ccbb3fe4980d1"
     },
     "dataList[id=smalltalk_10713_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
-      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
-      "origin": "ai"
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10713_2].dlg": {
+      "pl": "Mam chatę w Gnieździe i niby zarobiłem tyle, ile trzeba… Tylko co z tego. Po każdej robocie jestem taki… brudny… bez krzty godności…\nZresztą, gdybym miał porządną robotę, gdzie się tylko myśli, to czy doszedłbym aż tutaj?",
+      "kr_sha256": "dcc1686550878269d82ba0576342de1d6a67bd80edee2aaa45f85f18244d1952",
+      "en_sha256": "b0f64e67460efef83bbdd62e45d2dc3ec7849e4a98eded6b031fbdc875153110"
     },
     "dataList[id=smalltalk_10713_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
-      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
-      "origin": "ai"
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10713_3].dlg": {
+      "pl": "Ał! Chwila, wolniej to zdejmuj… Aaa! Psiakrew! Mówię, że boli!\nFuu… Koniec? Za każdym razem, jak zdejmuję ten sprzęt, to człowieka prawie zabija…",
+      "kr_sha256": "ac70ec3a145d03d476b4f2fd15f6dbff45f356258038afbb8adae542ee85f936",
+      "en_sha256": "9d0e9ac0d41dd737a81bff960cc662d671ba915af739d142a6001b8326b38525"
     },
     "dataList[id=smalltalk_10713_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
-      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
-      "origin": "ai"
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_10713_4].dlg": {
+      "pl": "Czemu z łokcia leci promień? To chyba na początku było urządzenie do podbijania mocy… tak mi się zdaje.\nCoś tam z prądem w obie strony, coś z miniaturyzacją… i dlatego nie może strzelać do przodu. Ale cóż… niewygodne, ale da się używać. Hm… odjazdowo wygląda, nie?",
+      "kr_sha256": "43c0f1fa044aa723472ac8e8368f6db770f1e626c2e584413234fb7a602db3ae",
+      "en_sha256": "f6f317fba87400e883f80d4f15b3308567f783beafa9a754980457b48cde620d"
     },
     "dataList[id=smalltalk_10713_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
-      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
-      "origin": "ai"
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10713_5].dlg": {
+      "pl": "Przecież stoi w regulaminie. Zwykła sytuacja, na przykład typ samobójczy: ‘Płynny ruch’. Agenci poniżej 3. poziomu nie mają wstępu: ‘Opóźnienie’. Rzadki typ albo coś, na co nie wystarczy standardowy sprzęt W Corp.: ‘Tłok’. Zagrożenie na miarę Fiksera 1. stopnia albo podobne: ‘Odwołanie’. Następnej strony nie musisz wkuwać. ‘Wykolejenie’ to taki psi bajzel, z którym my, agenci porządkowi, sobie nie poradzimy.",
+      "kr_sha256": "e7cb94185bba064caecc69f9a26ed78a35395c17473e2892ec74007d205487f3",
+      "en_sha256": "bebb9b83ac5ce78fa8aa566b46a203041d75ebe764a13bed72c535aa9484d8c2"
     }
   }
 }

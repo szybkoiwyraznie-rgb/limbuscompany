@@ -1,9 +1,324 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pani wicedowódczyni, w sprawie, o którą pani pytała… eee…",
+      "kr_sha256": "da87576b51b6dc9256fdc3a59365dd8f860f648e62c531d6f5b6df45c6f8b137",
+      "en_sha256": "85f4fc4f3e60e733a9da9f4b4e4f231b3f837f1993d210afffe7820047e04000"
+    },
+    "dataList[id=10].content": {
+      "pl": "Dopiero kiedy usłyszałam, że nawet nie przyszła oddać daniny, zrozumiałam, że ją dopadło. To słynne miejsce, ta Biblioteka.",
+      "kr_sha256": "22ee69c41494045e1b517fa0b19c73382d7c15d767c681bc9d078db15ba10fda",
+      "en_sha256": "c8e9a5e8c6f09eb3c328ffa190872851b8831feaeba10f925039b362b431efed"
+    },
+    "dataList[id=11].content": {
+      "pl": "Pani wicedowódczyni, wieść rozeszła się już po całym Mieście. A w Klanie Kurokumo nie jest nas przecież dwóch czy trzech.",
+      "kr_sha256": "bb062e72d64b6af532a5ce2ec5035ccbc87e004c86ce9911bbba71080e257cde",
+      "en_sha256": "5eed8f88de2dc692806cfc9c7f0a976d9d0f7b395ae245f2446eea82e9c33e0b"
+    },
+    "dataList[id=12].content": {
+      "pl": "Skoro nigdzie nie słychać o Bibliotece ani be, ani me, może te plotki nie są prawdziwe…",
+      "kr_sha256": "e63d1b7db0c84123f18cf29959bfb96ffcf8b8db913a3cb8a8162fb2ea5290de",
+      "en_sha256": "d42ca225675abdaeae4a7d84ddf3cbb07114819a1f6ce3b70bd871afa363af84"
+    },
+    "dataList[id=13].content": {
+      "pl": "Czyli chce pan powiedzieć, że poprzednia wicedowódczyni porzuciła Syndykat?",
+      "kr_sha256": "f2e1c644bad190303ee95d1127e9ab68e475eea986b6f8e03ddbf30f22bc0599",
+      "en_sha256": "97f99677d6c8190e165532623b84f6d4ed36c9797dcf2a6baf21b51fda314a79"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nie jest typem, który odszedłby, nie zostawiwszy żadnej wieści… Jeśli się nie ukrywa, to przecież nie mogła tak rozwiać się jak dym.",
+      "kr_sha256": "7d2ceb90399008929fb6100a1a221a468f5b1ad7339c0fb24f62b35050c475ef",
+      "en_sha256": "894a610b6ff2dddca1d80b837008980676fdf769508dd02a1e7fed35b2ea5084"
+    },
+    "dataList[id=15].content": {
+      "pl": "Mówi się co prawda, że miejsce, gdzie podobno stała siedziba L Corp., w jednej chwili zamieniło się w pusty plac…",
+      "kr_sha256": "b310f8c470e42103ba9856eb9e167687ac1b3ebeb219fbefcffe16dcae1d4436",
+      "en_sha256": "3fc9b8cfb1b55bd63f0545f3b75cccafbad9310fed2df129fb372aaa0585d27f"
+    },
+    "dataList[id=16].content": {
+      "pl": "To też nie trzyma się kupy… Haa.",
+      "kr_sha256": "5aca1371a6ee67e423b8d67dde93612524a0d8e976453f7c79e64dcfc021a3dc",
+      "en_sha256": "742f576636b194c20fcb17bb765a3ff35fbf1f654017d6dfad73e142a3a9d29c"
+    },
+    "dataList[id=17].content": {
+      "pl": "Pani wicedowódczyni… Wiem, że niedawno wymieniła pani z nią czarki, ale w tym fachu takie zniknięcia wcale nie są rzadkością.",
+      "kr_sha256": "c3a6a2c8f42a4b079e12fa11abc8e2a463c1ec420ee9403f8f77899230c5ad40",
+      "en_sha256": "821b5c25d9f02130f4cf75389a0fd9b24c2b753a510827c695d7a92eca6eacfe"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ja też tego nie pojmuję… ale musi pani zebrać się w sobie. Dla dobra Syndykatu.",
+      "kr_sha256": "39c4f3a24364c94635238ec2ce3bc1fd8ed7ec47967060854f915ad38d7d65b8",
+      "en_sha256": "692eade6d8c95cafaab4f7eb35ec2006c087a2feeec5602889e386d0fbfcca38"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Mimo to nie mogę od razu przerwać poszukiwań. Rozważę te słowa, więc…",
+      "kr_sha256": "51080d27ee06e36751250b2220988d9d950a0c091d22e71b98828a8246aae30b",
+      "en_sha256": "1ac4fc20966c4697f64d596d9e2fb0fd23e58942ddfd9bfec6a4468be7f7670b"
+    },
     "dataList[id=1].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=20].content": {
+      "pl": "Teraz to pani jest wicedowódczynią…!",
+      "kr_sha256": "69d24610ee0da2b7478ff9d6eea11855c85e2468fe64241c524ca22bbafe9e9a",
+      "en_sha256": "0b8018b4733ef1e9d2c35e38d8004e3154d0c2b63315367046da812b9e8e9c16"
+    },
+    "dataList[id=21].content": {
+      "pl": "Jeszcze nie starłam całej krwi z ostrza.",
+      "kr_sha256": "e13244d94e261f675584f1920fe5f91f651fdc028980e8ea3aa7bcca17b80cf7",
+      "en_sha256": "31e3bd9e27684463fc6ca654f0889575ee91736179dca402532837353ab54cf6"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Pozwolę sobie się oddalić.",
+      "kr_sha256": "5541a2a16d9d242189ba8b39d223c54d04c6d84e0720518fa8e0089909184b74",
+      "en_sha256": "14238690e005325b16047873bda8763717870e17991f3ada078404096ace67af"
+    },
+    "dataList[id=23].content": {
+      "pl": "Haa.",
+      "kr_sha256": "6f310a5fd379fc7b1a79508cec4e26b1a58fd76632feb6da3d615135d8c5317c",
+      "en_sha256": "b607117441213a53a12dd97c39b0e424f34443be627489724143559616d38aef"
+    },
+    "dataList[id=24].content": {
+      "pl": "No, myślałam, że jeśli to miejsce się zwolni, przejmę je ja, to jasne, ale nie myślałam, że stanie się to tak nagle.",
+      "kr_sha256": "a64a2529cdd0c279a5e366136204d35f5462749f061ef7755d86db2c72848b0e",
+      "en_sha256": "e483bd355e9f248e731eb3b28be5b738a8af478784cadaff52a8a68986a39844"
+    },
+    "dataList[id=25].content": {
+      "pl": "Bez żadnego przekazania obowiązków… Po chaotycznej ceremonii sukcesji weszłam do tego pokoju, a czekał tu na mnie tylko jeden Kokuuntō z wyrytym napisem ‘Trzydziesty Czwarty’.",
+      "kr_sha256": "5adf090521d5d359dfe9f2d5a17370e55c3aff4bfc1fb65ab8679acb8d89c6fe",
+      "en_sha256": "750d27f28118fe893968614eb88393684cf8c52e80ba7f0c8799478bb4499a37"
+    },
+    "dataList[id=26].content": {
+      "pl": "Liczyłam nawet trochę, że jak wejdę do kierownictwa, to może i ja dostanę taki miecz, ale…",
+      "kr_sha256": "c46f47f2104421f8a4ce71a5b2ac3ef37ac7d4c3fbe36bb610dfeb4630cb5080",
+      "en_sha256": "340682bc0da2045fdbe96d8623f74bc7611afc139b1c726eea120620571419c3"
+    },
+    "dataList[id=27].content": {
+      "pl": "kiedy już go dostałam, a nie mam zielonego pojęcia, co robić, czuję tylko ciężar odpowiedzialności.",
+      "kr_sha256": "5537d012bad2afce4fa5989b2d322359d1ba73cf04c40f58734a1280317700a8",
+      "en_sha256": "d2fed6bfc75fd69d04905f5030de09305fad2bbbdbaffeb798632a4e84cc6484"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ciekawiły mnie jakieś mroczne, przerażające tajemnice półświatka, o których nie ma pojęcia ten, kto bije się w grupie albo stoi na samym dole, a tu co? Grzebię w świstkach papieru jak w pierwszym lepszym biurze. Duszno, że nie da się wytrzymać.",
+      "kr_sha256": "cdbe065579afc7d398471f1834f0e5ebc0268efbed198c2a671d2f503baa509f",
+      "en_sha256": "6137c427498a521d367eb54f81ed25af36e7e12af9d202f133203724a31a5da3"
+    },
+    "dataList[id=29].content": {
+      "pl": "Żeby choć coś grubszego wybuchło…",
+      "kr_sha256": "67f72796bee51249c0555ea0cc85e987707724f61c6ff813a55d1af4b2228b2a",
+      "en_sha256": "65ed2cfabb28fe63c350f62627d2263e800c0375785b8f285b2db3b60e00c652"
+    },
+    "dataList[id=2].content": {
+      "pl": "Przepraszam, nie wiedziałem, że czyści pani Kokuuntō…",
+      "kr_sha256": "ba82fcdf39fede7d8205c3104bdaa90a12b254cf19952ea516ed5c05a6f3fc92",
+      "en_sha256": "b786c0afe67ee5ccaab83ca5d9b7668245613cae83aacd1b04a8cf4029ea458e"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ach.",
+      "kr_sha256": "df2132c55e071020e61238c28e57da03164d821b974da358cb7f6b6d12170127",
+      "en_sha256": "b356a126e4318643dbf54db33635cfdeb6f432960fe14752ab6caeec04b5dbfe"
+    },
+    "dataList[id=31].content": {
+      "pl": "Kiedy siedziałam, wpatrując się w biurko i myśląc, jak mnie swędzą ręce, w oczy wpadł mi kalendarz.",
+      "kr_sha256": "004569feb85e50070ec386aeb2b26ebbe762484c41084bfa6c2ec9cc577914d3",
+      "en_sha256": "1f8f0bbdd1abde8adf37fb4666296f8ecdb5a67ef6082dd9a58df08151495d45"
+    },
+    "dataList[id=32].content": {
+      "pl": "Wielka narada organizacji podległych Kciukowi… za trzy dni.",
+      "kr_sha256": "98459a7281aec448f2bd5359675ccdd5132e2780bf356e4587ad218adfdfe94a",
+      "en_sha256": "73fc73f25ef0412064154519a78cb8fcbf642551f752d1a0128e5536253a5979"
+    },
+    "dataList[id=33].content": {
+      "pl": "Będzie zadyma, nie ma co.",
+      "kr_sha256": "02315bb962faaf2769df8c4b8311989976039cedb98c8558b242891c0c976b38",
+      "en_sha256": "9ba6a404da718d48b1adbb4d5cfd0caeeff9b623f018a4ff2905ac9a42e18e08"
+    },
+    "dataList[id=34].content": {
+      "pl": "Skoro mimowolnie wyrywa mi się pusty śmiech, to chyba koniec końców jestem człowiekiem Syndykatu… takim, któremu ulży dopiero, kiedy pomacha mieczem w bijatyce.",
+      "kr_sha256": "09de6186f81cc0a67fff28fafd096b8cce982a59aa190313f8c151d692df5c5a",
+      "en_sha256": "1a67d924d3e1f9a2b1866e0c9064f832cc9860cbc891a4944dd44d97ec855e4a"
+    },
+    "dataList[id=35].content": {
+      "pl": "Trzy dni później.",
+      "kr_sha256": "f01416c6532825f818ea7e5395e54f63f95b36f74d156c2f599ab6da9e81a060",
+      "en_sha256": "e97a622cc40682ae33c25888d50fe53e5480652a6584422bd626d2c9b8f22633"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Wicedowódczyni.",
+      "kr_sha256": "febadcb64f81f47140ae69b7fafd85d1829982e66e39deeadc0276e8392237c2",
+      "en_sha256": "ec62463e752f81c3bbbccb3a3862e170bfdf4ebaec03e67bd886345e5a6d9a96"
+    },
+    "dataList[id=37].content": {
+      "pl": "Jak na kogoś, kto tak się ucieszył, że zajęłam stołek, aż dorobił sobie tatuaży wzmacniających, zrobił się z ciebie nędzny wór łachmanów, Heathcliff.",
+      "kr_sha256": "8f80334e6ef69366bfc8a6ec41d659910d86b5e1fb22ae8a3893a08c4b662e2b",
+      "en_sha256": "1c443e7da6880aec12161bdf4a5eaf259148d9ba76a7b7e150b87e7df3fb1fd6"
+    },
+    "dataList[id=38].content": {
+      "pl": "Za dużo ich było… Heh. Nieźle się spisałem, co?",
+      "kr_sha256": "1c6afb0d252eee8d8e998dada07551298a5af45345c01c588122881ecb980390",
+      "en_sha256": "d6ef6a7a92fdcd0b074afdb8119f9a1e158f3c374acd7f614ea7f366f661aca8"
+    },
+    "dataList[id=39].content": {
+      "pl": "Kiedy ten człowiek wstępował do Syndykatu, przysięgał, że będzie mi okazywał należny szacunek, i kłaniał się tak nisko, że o mało nie złamał się w pół…",
+      "kr_sha256": "1c20859e0ec28b942ece35e3fdfb2aa178c0640032cf0a5840f786fbd79d6c86",
+      "en_sha256": "57f289da1da4b4d9a1c49fc5847c0b5955c80be90b982faf493634b926f07d7c"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nieważne. Skoro pan wszedł, to pewnie coś pilnego.",
+      "kr_sha256": "93ccb2d5272b13f9448df27d53174ce483b0b7eca463c47489f847b9fb6a528c",
+      "en_sha256": "c3de78bbddd3dce0c4cd6bbfde4ba4c113766844b9116c682861015d043c04fa"
+    },
+    "dataList[id=40].content": {
+      "pl": "No proszę, już mi wchodzisz na głowę, jak ci się podoba. A sytuacja nie wygląda mi na odpowiednią do żartów.",
+      "kr_sha256": "2325b92717d5be08c7142b8b25cffbdd8a1bc5895377b8bcbfb9b710d4200665",
+      "en_sha256": "4624b16950a3de739568d2092f445f68620f840162d4e46d483f84a01687d2e5"
+    },
+    "dataList[id=41].content": {
+      "pl": "Weź nie rozśmieszaj… Jakbym tu teraz zgrywał powagę, to byś mi nagadała… że obciach.",
+      "kr_sha256": "aa9ab07252dbb440d505f75768ce6e1eb38497d720af1e90ed524cf0a653c515",
+      "en_sha256": "14ed4d6560c2aac328965eaa1406f7091b4fe752fa9f5e13f217b21edd01a0b4"
+    },
+    "dataList[id=42].content": {
+      "pl": "W sumie racja.",
+      "kr_sha256": "c4bee19259de69ea32573d419f7dc7271e98464e8432379f78c6d883e96102dc",
+      "en_sha256": "ca3dd92f2c462da9aab26d1bca54a7de0e6048f16c3da6e12d523d73ef0fe94f"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Nic się nie zmieniasz.",
+      "kr_sha256": "4cb2066b8f101208f09aa547664ec659db64159fcfc69a5d3f91e7addc44a6ec",
+      "en_sha256": "6c4cb3a31ebe3e30d62c1ad42fed3a4e8baa3bcb2b64e69a99064c6557de2ad5"
+    },
+    "dataList[id=44].content": {
+      "pl": "Za plecami słyszę głuchy łomot, ale się nie odwracam.",
+      "kr_sha256": "0d9c33aac70fa0b8163012809eecce190a8420f3c26f2b6d4f10cb8163cffdb2",
+      "en_sha256": "7b3d40f766c59bedeb44778bc9993e0ace3150f9bb3c55636ee89830f3daac4b"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ten głąb jest twardy jak podeszwa i zawsze jakoś wraca do żywych.",
+      "kr_sha256": "5ee3d2fed3ce0c6d6787a3b487bbd06feefa2aea70c253dace25a8ea1187ffba",
+      "en_sha256": "45f5f53ccce499c6523b1e1bceb60f0a1eae70f089d8017b099bc024024e6d28"
+    },
+    "dataList[id=46].content": {
+      "pl": "Więc jeśli jako wicedowódczyni mam choć zachować twarz…",
+      "kr_sha256": "d7f1e70eff5fa49d25f559978f2b97abc8e6cab3e702c5585c69e72288a7faa7",
+      "en_sha256": "54cc6b12a8b4aca4068793dfb703262f6d59863b32321675321e72c6410c8a0b"
+    },
+    "dataList[id=47].content": {
+      "pl": "Myśleliście, że jak się zbierze kilka organizacji, z których żadna nie ma nawet porządnych rozmiarów, i wszczęcie bójkę, to przeskoczycie Klan Kurokumo?",
+      "kr_sha256": "1b10eeeb666d4c13cd0dafba24506c6f064bbdc7c1e2a680c671687409837714",
+      "en_sha256": "f013b2bdd6b7b21fe1643cbc91f7ed8ecb5edfd0ada64d38a92e8625fec9ce3d"
+    },
+    "dataList[id=48].content": {
+      "pl": "Za to, że we dwóch, trzech przebili się aż do przedstawiciela tamtego Syndykatu, trzeba się odwdzięczyć.",
+      "kr_sha256": "94fbe83b339dadd783fe8e18a29c8700fd6d3bbf58aa1b3676676131f17c1c95",
+      "en_sha256": "44e366e6c1572fbbae941ec23181ae071ecab578d9558bd3c6560da765d6c6a2"
+    },
+    "dataList[id=49].content": {
+      "pl": "My też nie mieliśmy zamiaru bić się z ludźmi, którzy jedzą z tej samej miski Kciuka!",
+      "kr_sha256": "0e60a4de23dc3f30795e87e5df1d0b34b0da40c3174abc7f6195e58ae382b9b2",
+      "en_sha256": "5f5bc6673ddaa990a9cd0be1c360b8015c8cc38237115e4cd76231c3fcc17b8f"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Gdyby się okazało, że to nic takiego, krew to chyba zetrę dopiero po rozmowie.",
+      "kr_sha256": "334ad74afdb2611efeacc8d69c63f891a29b5af26d145d3911790ac32132b7d9",
+      "en_sha256": "3859e0f9d728700c2334fc0004a1c9932a7c608ab847da1a9f16ee9d5704aec6"
+    },
+    "dataList[id=50].content": {
+      "pl": "Trzeba było nie żreć tyle terenu! Na naradzie sami mówiliście, że nie oddacie ani kawałka!",
+      "kr_sha256": "fd430b31a361c19a634d193d448a60c0da60a6e95b2905415fb1e4a00793809b",
+      "en_sha256": "9b911d93078fe37fbb8a8242b22eb13478591de5f4bed924e788dcb301ad8a8d"
+    },
+    "dataList[id=51].content": {
+      "pl": "Pieprzysz. Przy każdej okazji próbowaliście mnie zabić.",
+      "kr_sha256": "d56cacd4bfad6e4bef145c70b9575d150ff503c6249b1eaaadc1fa88867f4c75",
+      "en_sha256": "cbfa3ce9467e571656505125764d9f0ed0c1e9cf56fc15f8d175b3ec53f41413"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ej, świeżo upieczona pani wicedowódczyni. Skoro miecze już dobyte, nie gadajmy za długo.",
+      "kr_sha256": "779a52b1c9f18a484d0977cf630f490528109dafa94d7b32616d6c4f808fc137",
+      "en_sha256": "5684290a276fbc2bef2c47c1e3692c97cc7f2ffaacd22b01c56019d7292a2719"
+    },
+    "dataList[id=53].content": {
+      "pl": "W tym fachu od zawsze taka jest tradycja. ‘Rozstrzygający pojedynek’.",
+      "kr_sha256": "eef1019e9353a782fadaededc94906e725ecc17824627b20ec356da5052df0d3",
+      "en_sha256": "edda9ea2642335fd399a7017a8ee2bfb74166264333df33108512515ac2ac6e8"
+    },
+    "dataList[id=54].content": {
+      "pl": "Rozstrzygający pojedynek to pojedynek jeden na jednego między łbami organizacji… czy nie?",
+      "kr_sha256": "0f8215dc4a1ac66e1b2ad2a488c0e3380e838d446fd99c21969fa4a1ecfc2ffb",
+      "en_sha256": "56c96186ba84f87116c59af464d6305f3aa6e0432b524c64025b04a6027c872a"
+    },
+    "dataList[id=55].content": {
+      "pl": "Jasne, że jeden na jednego! Bo będziemy wychodzić po kolei, jeden po drugim. Ha, ha, ha!",
+      "kr_sha256": "8229a9aabadd6d4d6dfbf519f2bc23e24389cf89a814021734bf2b0aa2448994",
+      "en_sha256": "624d0c820f76d784c62e7ed0decb970a6209fdf66da42191040eaead3e7678ae"
+    },
+    "dataList[id=56].content": {
+      "pl": "…Powiedziałam to, bo czułam, że tak odpowiesz. Cóż, w sumie wszystko mi jedno.",
+      "kr_sha256": "65754e18b6cc073e2680e4066e0789b7276b79eb96a504126d6381c56ede7978",
+      "en_sha256": "d7f990db1b1ead19c64749ea56b40aa218a9291a80412fe7b73c930d34ca750a"
+    },
+    "dataList[id=57].content": {
+      "pl": "Wszyscy trzej naraz. Nie chce mi się bawić.",
+      "kr_sha256": "572c94c0293167e9360423f36cba1fb93304958167a5a9b80500b0b38b713708",
+      "en_sha256": "8728e18d6e6eadfed994df35e8854c88f725760ad0bff5055bc09938afe2ff2a"
+    },
+    "dataList[id=58].content": {
+      "pl": "Ty gnido…",
+      "kr_sha256": "29011518d4d75152774b77f982b128d3a09767d4fdf45c69acc63647feb9d82e",
+      "en_sha256": "e1d25ae98004431f81d40136ef38030dd2d57e8cf9ba71bb7fa83ebedb151298"
+    },
+    "dataList[id=59].content": {
+      "pl": "No, nie przeciągajmy. Chcę wam najpierw poobcinać ozory.",
+      "kr_sha256": "ad04b415f7512c40524e454c60d5a7120ee134b356d07ffdc70958f11bd2622d",
+      "en_sha256": "d6659a70bc0c8efa73d26a2fa330f528d8d9af16298d0b3511c8748fa5722fb8"
+    },
+    "dataList[id=5].content": {
+      "pl": "B-Biblioteka! Chodzi o Bibliotekę!",
+      "kr_sha256": "8194d8562f0ddfe7c993060c3ce81660cfe3532fc82891a95bb8154fbb4791f7",
+      "en_sha256": "09055a688ba17bb601f4e3bab75958255e03dc5ecfa1ed56c08c11ab5afc613d"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ach… no tak.",
+      "kr_sha256": "62217e5c752d2e72f2ed32a0a4eaf8269d05b40a2a51d6dc9f79a6f8932e2f54",
+      "en_sha256": "6b409344bb2e0fdbc67d896df00a39e1209b1d4591aafeee8c221a36fd12c1b8"
+    },
+    "dataList[id=61].content": {
+      "pl": "Trzydziesta czwarta wicedowódczyni Klanu Kurokumo, Ishmael.",
+      "kr_sha256": "019e88eca34507dbd23ee7e9d358e01bb383edbef6b10855c72be2ad2a29f523",
+      "en_sha256": "265a81d643274d2eb92415e5e1e6d0fb91c385f844fef25e13dac84926f74ab6"
+    },
+    "dataList[id=62].content": {
+      "pl": "Przyjmuję rozstrzygający pojedynek.",
+      "kr_sha256": "3952120c4dc375efb7b0ed69e48ed8115524dffaf8e496af79ccf5bb5045198f",
+      "en_sha256": "0d2115908d291bc4b79fecd26c01dd454bc43eb1754e5bf2c3b79681e11a0b67"
+    },
+    "dataList[id=63].content": {
+      "pl": "Bijatyka to mój żywioł.",
+      "kr_sha256": "8c0c5a899fcbbafeaac6fa868467ee0539ce219801dc6985363ede156387817f",
+      "en_sha256": "62c160c4fabada068317be0531c13b7d19e0a6cdeee691ff188947635d2b4833"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Uratował pan sobie życie. Żartowałam, oczywiście.",
+      "kr_sha256": "14dcbcc830e49552e0b1b8928c62fb07e57f90b46be9d7d88cdb79256ce3e2f4",
+      "en_sha256": "1374ab3e966c78aa02f154a74c267f3cdccfbd823439e8479f55bfe0d332b6ba"
+    },
+    "dataList[id=7].content": {
+      "pl": "Uff…",
+      "kr_sha256": "c316bdd0b9af7df65ea1a6a45fb410bfeedea73b9b0b98a1f5219d517737ab14",
+      "en_sha256": "effad40793fa6e5975437006899a6b955c44f5637a171256b576591db7353277"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie żebym się czegoś spodziewała, ale i tym razem… nie udało się znaleźć żadnych informacji o poprzedniej wicedowódczyni.",
+      "kr_sha256": "dcf48a7caf99764f5b37283355cf3da14b5c26585831839dc3835da93f42a311",
+      "en_sha256": "03e5aae1226eb4d85ef713bb688faa7c16dc16b27984ea5f7d26d9dd581b136e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Kiedy dopiero co zaginęła, myślałam, że trafiła na niewłaściwego capo Kciuka i rozstała się z życiem… Zawsze mówiła, co jej ślina na język przyniosła, więc ciągle drżałam, że jedno nieopatrzne słowo i będzie po niej.",
+      "kr_sha256": "db7fed0e5aef5c256242b3682fd72a1b5a24402594b1a3f9c0898f340517999f",
+      "en_sha256": "f42e4a890ddf71d5ca7dd0e3a4c356ed52e9ab9eeec90c5ba0975b1b4b2cb006"
     }
   }
 }

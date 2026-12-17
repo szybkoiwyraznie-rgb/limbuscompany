@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Bum!",
+      "kr_sha256": "aad32bec55edb0fafd1d66fffbbe3b2282c6990340431e008f580ecba304c09c",
+      "en_sha256": "0a4628c5ae0771b1d27ac71e2d2574dec4174f35fa0a6c5e7e0f98871fbcc657"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przyniosłam część elementów, z których zbudowano gmach H Corp.",
+      "kr_sha256": "1f688a0099a0f86d0d785906e4a4446641d4f4764db1dadab520435ff658aca3",
+      "en_sha256": "f2adbd834d19d1e4c8ffe2d1bcced6b082f2d932091064c00971a2e2da5fac58"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dzięki temu będzie można przeprowadzić szczegółową analizę Osobliwości dawnej H Corp., która istnieje od dawna.",
+      "kr_sha256": "11e62fd4b10296d22f473c34c20a3f2c4b3c64236f8069c917869fb0805d7ddf",
+      "en_sha256": "949d1acc741d14f4aaee2aacbe5ac9d9be57869fa10d935ca5ea48f2f5cc652f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ee… pani Faust, ma pani chyba dziś dobry humor?",
+      "kr_sha256": "449b52fb5808eb3483474cb3d2d8fa99af762d06b414f1110c9da3d2a6589828",
+      "en_sha256": "2c4b4f1e80caac1e5ed5673dda8a5f776be78714259a2c790e75e40cec6700f0"
+    },
+    "dataList[id=4].content": {
+      "pl": "Owszem. Okazja do analizy Osobliwości dawnej H Corp. nie trafia się często.",
+      "kr_sha256": "8adbda9fc19d9269958186a088be50923643f56d9356d833664c9bab43e92ab0",
+      "en_sha256": "52024d340737c4973a1afefbe88d4e3b2d88f631cde490327902a1d9abd09991"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ponieważ można by rozważyć fuzję technologii, poprosiłam też o pozwolenie na rozmontowanie części silnika Mephistophelesa… lecz odmówiono. Szkoda.",
+      "kr_sha256": "1334447ebe672fcd4e08c11ed0969c89af066381106e8fa3ab327c40f714361e",
+      "en_sha256": "cb1719b8c4ebb48297387c194e8ad401b20dfebc7b4e8ddc841d72a06fee698b"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ee… ale czy to nie pani zbudowała Mephistophelesa?",
+      "kr_sha256": "5ee93a5330ff2004a1076749b18080f5b060eb321d00983b059a097268fcf60f",
+      "en_sha256": "5d488d0db4d7d98108e51c7cb85f1f2637e2d025f58efdb2547060f8e7c45c5d"
+    },
+    "dataList[id=7].content": {
+      "pl": "To dzieło Faust, ale nie ja zrobiłam wszystko. Istnieje też całkiem realna możliwość, że Faust nie ujawni wszystkiego.",
+      "kr_sha256": "d020caf7d1e829dd82e09e327eadcd735c294c19326aff474580a79e2583fd83",
+      "en_sha256": "6faed1f4f43496eca8a6485e03341095cbb70ac603262fd4c0766050084e62f3"
+    },
+    "dataList[id=8].content": {
+      "pl": "Byłoby dobrze, gdyby kiedyś nadarzyła się okazja rozebrać wszystko, łącznie z silnikiem, i złożyć to z powrotem własnymi rękami.",
+      "kr_sha256": "7a9ed36b99f9bcab63bfe44eb54bf4f1ab577430fde7048fc9f5d976bd66ad30",
+      "en_sha256": "065768f3a801e588b4cae64f19063b7ee9a9edcf021d9481b2ab160af60caf01"
+    },
+    "dataList[id=9].content": {
+      "pl": "N… no tak…",
+      "kr_sha256": "525a0681c1b9c8fbfa4cbb6b4a80bd50459773301d10efff0c192879a92ba9f6",
+      "en_sha256": "b2b080b7834c74115612f24bac7bd400c6db537cb48b32a49ae0aa0bc344fcdb"
+    }
+  }
+}

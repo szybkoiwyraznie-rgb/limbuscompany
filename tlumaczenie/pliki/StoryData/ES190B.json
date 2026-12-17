@@ -1,0 +1,84 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tak dla jasności, to nie będzie żadna z tych pierdołowatych lekcji, których słuchaliście przy biurkach.",
+      "kr_sha256": "5c5b6fb0a507efb3e1d92e267149f668c333ba1d739a98088942e17e5b2b8467",
+      "en_sha256": "c62fe8deb376c7ada2f6e32c22127814275c67cff62e1ed5d5373261eaf0f44f"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ten cały Wei powiedział, że jak wymachuję pałką, to wygląda zbyt groźnie… i mi ją zabrał.",
+      "kr_sha256": "eb8b32cb69fe2b2aa4a568b34571cfcfe10bd1d4ef46308bfb86b03820eb9bd9",
+      "en_sha256": "514f079f318cb5f4d26717ecba6a8f79f958c0134d69972fdab90aca836af1c8"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ta nowa broń, kiedy kogoś trafi, robi “pi-pip”.",
+      "kr_sha256": "6c3b0d2f2f2b1fe8954d54a403449ba1840a2d9d1934909b7093a3c4672f4c26",
+      "en_sha256": "a3659063c9b3b31c8767639b9e13defca99005b523d2737c5c29968298a46f2e"
+    },
+    "dataList[id=12].content": {
+      "pl": "A… aha…",
+      "kr_sha256": "a8d18df15d4b855f1a43260228a34093cfa30ea97e02425bdd7202172192ec7e",
+      "en_sha256": "1907da237f136a54b83eba62f2494d9660b3af23ee5611610d6dd02860ca0d6d"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ej, jak myślicie, że możecie mnie olewać, bo zmieniła mi się broń, to grubo się mylicie.",
+      "kr_sha256": "168864d360a576f63475106173ff86b10b100a90c5df00859ca34ef548284efc",
+      "en_sha256": "99e08fab73c11a6cd6b065176dab71bb8740fa238507cbd828412df5beca68aa"
+    },
+    "dataList[id=14].content": {
+      "pl": "Barki prosto, wdech, gały wytrzeszczone! Zaczynamy, jasne?!",
+      "kr_sha256": "cd9920ed67dc88718600c6da17c2a7cf96a4fbb47ad15f35a05de814757e4285",
+      "en_sha256": "e75abd2265dbceaa02434afc11bdbdfd0b51a8b8daf5aa5f817b9c317085137e"
+    },
+    "dataList[id=15].content": {
+      "pl": "…powiedziawszy to, Heathcliff uniósł swoją nową broń, która cichutko zrobiła “pi-pip”.",
+      "kr_sha256": "35f188aeb4ac13bac598d0a04b90c59834b15658f5019148133d2e8a23c98a99",
+      "en_sha256": "d5b30f605c39ead7d44419b3cfc26910eab86626f6d6230aa7d32f2d8f1a712b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Porządna nauka to nie siedzenie na tyłku i już.",
+      "kr_sha256": "8de2f93fd84b252cd6750e928d1b477e1227f65fcbf870facb0a78b8158643d2",
+      "en_sha256": "f85d6a5f5be1509e76b9c9301164171007ca46114e49cbf4397e29091ddc5918"
+    },
+    "dataList[id=2].content": {
+      "pl": "W bitce najważniejsze jest to, żeby od razu wziąć przeciwnika pod but.",
+      "kr_sha256": "ff555daac278fd39f68553ebc28e3e6f2d9ad6c11d2b27afd57450a5c444f019",
+      "en_sha256": "a21d64593bc31412c8c3e408954d65b296c8f6fd284ac9ffcf868cbb57f8a8d0"
+    },
+    "dataList[id=3].content": {
+      "pl": "…W bitce?",
+      "kr_sha256": "c901b85cec329072db8de77803c3cfdbfe3154cb9d001439c33df042afa2b92d",
+      "en_sha256": "6fa7a641d66c9134c6b882157f3741a2a8e5ccdaff5c746c2246f69d47e7bcef"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jak dobrze opanujecie ten numer, możecie spuścić łomot każdemu gnojowi, który się stawia.",
+      "kr_sha256": "cd3c7236856798b40625d6c68746c192beff1aac73d3f95eadcc1d816eb6dacb",
+      "en_sha256": "0b749560c4b98a811d9209c55b88658fb0dc9106d448eed62ed1632fe9148f0e"
+    },
+    "dataList[id=5].content": {
+      "pl": "To… nie jest umiejętność, której szukałam…",
+      "kr_sha256": "5d2b1f3653bd2acfdfa4b6913957e8e738c6eabdf740b7e39dd546fdb12925f0",
+      "en_sha256": "7930de0956c21aa1129dca992009537c9d223a3443831f558adfbdf5a55529e4"
+    },
+    "dataList[id=6].content": {
+      "pl": "Eee… panie Heathcliffie… mam pytanie…",
+      "kr_sha256": "6cef6af12706f03c4dc2f5446166a2971f5f54f3505a916a6da3003bb1e7ab9e",
+      "en_sha256": "0fc97bb170f0df242618c624d2fb6a58771b255eafdbf2a31ee6ff651c12ef35"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czemu… ta pałka, którą pan trzyma… ma jakby trochę inny kształt?",
+      "kr_sha256": "6bdf3bfcfb0eb65da9427d24d3186ce6a90159a294c25b491c5b1288a7bcfef3",
+      "en_sha256": "d7d022a65a97775a751e418f924b46559faf01efdcd9d5fce64ed95690a40f88"
+    },
+    "dataList[id=8].content": {
+      "pl": "I kolor… jakby bardziej jaskrawy…",
+      "kr_sha256": "3bb59c4466eb04fbfac227c1b204207f49f31830251daab7830d0f4a62fa721f",
+      "en_sha256": "ec91ee9949e50ebe970e94c301d3e0a5a3e82bfb8a9714f9139bd3a2051221c0"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Cholera, jednak się wydało…",
+      "kr_sha256": "2991f8a12fee054a5a5bb68ce3a30838660b36dddfd2690d085a5bf0b16cc080",
+      "en_sha256": "c8c82248ffbc779c6ead8fd933bfc704166a4a1c1602a74633c54716411e2e86"
+    }
+  }
+}

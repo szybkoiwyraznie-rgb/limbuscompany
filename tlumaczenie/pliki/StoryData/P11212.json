@@ -1,0 +1,364 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No proszę.",
+      "kr_sha256": "25a7b8872ac21ec80080a840f9f9bbf074d79b46a701179f91be254f9d39d15f",
+      "en_sha256": "d01f3d20c3d39ea47e772af9423565090377ecdae05d3b8dc25cac2132c3c0d5"
+    },
+    "dataList[id=10].content": {
+      "pl": "Do tego przyszło z nimi mnóstwo takich, którzy wyglądali na przyszłe węże…",
+      "kr_sha256": "aa1a255b4aa9fb19d5744d4eaff0d878ffe332f5d7dd53764696329945142f4b",
+      "en_sha256": "2185fa250cc94a951ccf17f9058256541c8c3572fb4901f563de34d3cb7bcac0"
+    },
+    "dataList[id=11].content": {
+      "pl": "Co jest? Już pora zamarynować nowicjuszy?",
+      "kr_sha256": "9b44af08a3815fd36da345c64adaa2bb7ec8f5afb411bdc78c4bc40186098c9d",
+      "en_sha256": "10b2c6fe57ea9b8eb9dbdb158196a1a16c6e495d7ce9ec69848992b1517aae90"
+    },
+    "dataList[id=12].content": {
+      "pl": "Po krótkim namyśle Gregor bez trudu odgadł przyczynę.",
+      "kr_sha256": "b1587f5fe190ab774e8f5b4b2fadd1353f7db9b5ef27eb07b062ee158d1d370c",
+      "en_sha256": "c2aa760e7180f4d725398dc577c859be97aa538065b243eff427e0c214f934c9"
+    },
+    "dataList[id=13].content": {
+      "pl": "W sumie, jak próbowaliśmy spełnić widzimisię poprzedniego pana, zginęło sporo węży.",
+      "kr_sha256": "60ede07162fa9cf591c4d8a73f57808e03da0a1ebb4fcacaa93213671b30b817",
+      "en_sha256": "bd5a62daeade0bcb7e069402d236378d1fb54f437740197d3a7f38fdb2ad1556"
+    },
+    "dataList[id=14].content": {
+      "pl": "Po całym Hongyuan krążyły szepty, że wkrótce zacznie się próba na głowę rodu.",
+      "kr_sha256": "37667fc369529829a000b4a142c0dd7afeacb4b653b2f06f0644314620d2c50b",
+      "en_sha256": "f1e4a83617fea282f52fa056d53393907157e45f18e85a9790d82f39fe270b40"
+    },
+    "dataList[id=15].content": {
+      "pl": "Co mocniejsi kandydaci używali Heishou, każdy według własnej strategii i rozgrywki…",
+      "kr_sha256": "b6e235a3ea0801d9887304730832e4f378534ab74cfdc71ce3e3804848eb0d7d",
+      "en_sha256": "67fae71f650e6766a55639b0353e4cb5722cdc6973bb30698e32a4e84c48d75a"
+    },
+    "dataList[id=16].content": {
+      "pl": "…ale paru panów, którzy w zamieszaniu przypadkiem dorwali cugle, zrobiło z Heishou bałagan.",
+      "kr_sha256": "6b6a86cd212112bffc5a2f1694916b6b83a6b71ddcafb0f169e692b6597ce412",
+      "en_sha256": "d0e806d5af60fca57e30d5e751d2a0c95a5b76e2540ee729d5d6dfb4bcc4a861"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jak chciał się bić w otwartym polu z oddziałem zbrojnych, to trzeba było zdobyć cugle tych bojowych kogutów…",
+      "kr_sha256": "76136fec81bd99e57abd21225a0e26ce4b5e682142f6e35555c0713f6c72bd5b",
+      "en_sha256": "12e8fff1d9c0399c892005eea4361205dc4f36a88865c81df61b4ac3a2f6a541"
+    },
+    "dataList[id=18].content": {
+      "pl": "Uff… jak każesz wężom taplać się w zwykłej bijatyce w błocie, to jak mają przeżyć?",
+      "kr_sha256": "d3dc47e28e79b413967ad924a3c673a09f6193ad57bdb1bb65efbc88ed8a0e7a",
+      "en_sha256": "017d19fe3fa510e6a39ae926212956e90029e04b200a7eca1104a747214a2300"
+    },
+    "dataList[id=19].content": {
+      "pl": "Heishou nie może odmówić rozkazowi swojego pana.",
+      "kr_sha256": "e7b6fbd2ac1bff88f13ebd9e111e2144cbb0d92a421e5183405263a8077a3434",
+      "en_sha256": "249214ef2e851574e0b455e615904092a48182f526f23fa293c267291402b1ea"
+    },
+    "dataList[id=1].content": {
+      "pl": "Mówili, że po tym zabiegu ręka zmieni się w węża… a to wszystko bujda była.",
+      "kr_sha256": "2d94efa32a922093d24593dffe8551afd462f5893db82baf5ba82261705d8382",
+      "en_sha256": "a98a82b6528c9bbec4c294e907bf0f59c32bf21015ac4950874bbb5ca1cb7ff5"
+    },
+    "dataList[id=20].content": {
+      "pl": "Choćby ten poprzedni: kazał wężom, wyspecjalizowanym w zasadzkach i skrytobójstwie, wykonać zadanie ponad siły.",
+      "kr_sha256": "0a8637abc8cf6f42f3cf7515a312b494d531e8eeb48c947c201f4c1301098b99",
+      "en_sha256": "519dffc763d399c96efa88ad2b1efd6e07de137c77c6c111ab017033f1bd33de"
+    },
+    "dataList[id=21].content": {
+      "pl": "Oczywiście dorwać cugle Heishou to nie byle wyczyn… więc niedorzeczne rozkazy nie zdarzają się często.",
+      "kr_sha256": "45ae328f43118862e7b73ecc9587a62bcff601752188c0bc4475fa6ba31b7a72",
+      "en_sha256": "d01977dbd00395d03122692a23d3982ef8366f34d814e1c5bed3937d01605af2"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ale od każdej reguły są wyjątki.",
+      "kr_sha256": "f5bc83d6dc7940f2f4855c135551aeb9f97c94819c9a76ebd25eda2c00a34263",
+      "en_sha256": "2bae92e44ec4761a714818d3aa1a4337a89ad1ef85f24173806bd359bedc13c0"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ech… co jest, co znowu?",
+      "kr_sha256": "821ad1ce55bb74459f5386e42f0f094193347fb74e49f30ebda70e63b922a26a",
+      "en_sha256": "00135941b8980827dcf7a3c642e74bf00aaedabec8857c934f159e355c71c7e5"
+    },
+    "dataList[id=24].content": {
+      "pl": "Taki piękny dzień, dostajecie pigułki w darze, a wy co za miny?",
+      "kr_sha256": "30c55a8e0b09c9f0c9ee49a40da10ed14d1d19234c6b5fb77597764f2369fda3",
+      "en_sha256": "fceeb612bd8f737a820d136651b04bbc01160315d2ab025a413ba753504a3ad1"
+    },
+    "dataList[id=25].content": {
+      "pl": "Kilka węży, które pojęły, co kryje się w tej wymianie zdań, stężało na twarzach…",
+      "kr_sha256": "0c5d8155621ac0e6424f7e8a1b9e2cfa0313cb50c03a01b79efafe479367281f",
+      "en_sha256": "a9255fc83329c4c51ce69787bd5106ae609f2c599f7801eef70da35d1d106c2a"
+    },
+    "dataList[id=26].content": {
+      "pl": "…a Gregor, jakby chciał choć trochę rozładować atmosferę, zastanowił się i odezwał.",
+      "kr_sha256": "969ebc6339eae2ab885c1a992691391c6bf82ea4790f44a822d23bdbac6dbac5",
+      "en_sha256": "5405273a86f5de7da5c2c772613aa40faedf263386ceb9d8ee7dec463a34b9ac"
+    },
+    "dataList[id=27].content": {
+      "pl": "To może dam wam parę rad… Hm.",
+      "kr_sha256": "81f280773d2b00d003cf9041988261ba115e7fc72fc335931c4849ec0326ef24",
+      "en_sha256": "d63aa561226adfe3eb3149d8608a826d9f3c7231d84b984c5a8d8d11eb8ccb2a"
+    },
+    "dataList[id=28].content": {
+      "pl": "Nie wiem jak z innymi pigułkami Heishou, ale wody z rozpuszczoną pigułką Si za nic nie pijcie.",
+      "kr_sha256": "e22f2ec5dc4e21f2c969c9b43906195975eebc4832dd2a88a054b5424d59f9d3",
+      "en_sha256": "0b44a3aa6d89eb5ccd255b50d8509e6673f672914291951fa8b5dfd818febf79"
+    },
+    "dataList[id=29].content": {
+      "pl": "Był kiedyś taki jeden, chciał, żeby szybciej weszło w krew, to wypił… i tak go zmieniło, że już się do niczego nie nadawał.",
+      "kr_sha256": "e2cef81d264431bede90cbd65cf8e4678dc6bf78584fe82df603990ed6512482",
+      "en_sha256": "da3c5fa9b40e447f587a2c91c9cde9c0bdf42135635c87900cb1d1f8f7fb20c7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Właśnie dlatego nie można wierzyć jegomościom, którzy odeszli przede mną.",
+      "kr_sha256": "7d60856ac9afa8d0156a866cd7a1b58cf9a96eabc7e0a358d6d2e29eb43e56f7",
+      "en_sha256": "d390a889ba284ab75f41c93b57886cecd0679b7aceceef009f9f7714d3ed6081"
+    },
+    "dataList[id=30].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=31].content": {
+      "pl": "Po prostu się w tym porządnie wymoczcie. Wygodnie jak nic. Nie trzeba niczego odrywać ani przyszywać.",
+      "kr_sha256": "0c76bebc3bd73c89e60e550b6384858c396fe4c020b576368fcd83991760cff9",
+      "en_sha256": "1eb94a3c9cde496d040a8d7155d6a944d6b5559510823e2867b1663da85885a0"
+    },
+    "dataList[id=32].content": {
+      "pl": "Aha. Tylko uważajcie, bo na początku ciężko się przyzwyczaić. Potem to różnie, ale jak po pierwszym zabiegu ręka się zaplącze, to jest z tym niezła udręka.",
+      "kr_sha256": "c32b1e380921bd2194e6186e8f5b97d19ca36a23f3f980d0f217b47ec20a2266",
+      "en_sha256": "e3f186c52a7af47c058cb7575725994a9bec779a29de0aa9fc077fd2250a3703"
+    },
+    "dataList[id=33].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=34].content": {
+      "pl": "Rady były przydatne, ale brzmiały jakoś chłodno i wszyscy zamilkli.",
+      "kr_sha256": "4d0e09710302a4d6332548d2ec7cd99ad1583cb90b09b2cb973da04e06b3bcce",
+      "en_sha256": "67d45fca8edcf490812542da4be1b171102181067c9de95085d377a8a6988f1b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Gregor podrapał się po głowie i ukradkiem zagadnął węża, który siedział obok, o coś innego.",
+      "kr_sha256": "6a18a6816a3b3dd41fb3e04e10426a50430fb94b2be199b530283b613147e20d",
+      "en_sha256": "068eb5bbae6b680a8942340c76c1d81650b5a9cf97609878b28279e18e0c0b49"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ej, a nasz pan nie zlecił ci dziś przypadkiem jakiejś roboty?",
+      "kr_sha256": "1c779369a8b6db6a03cd0e2dd3c890e3c1ff1393b7ce74817681129037f94859",
+      "en_sha256": "26b867d2c1c7662e15ab97adcbefade89479912f393b45894d71d476ded86230"
+    },
+    "dataList[id=37].content": {
+      "pl": "…Jedna żmija zgłosiła się, że to zrobi, i czeka w gotowości. Pan się zgodził.",
+      "kr_sha256": "af08a79b5643402a09e95642b1e412aaf577d6db0b021df277ce4bafb47ba06f",
+      "en_sha256": "b2cf98804ba867807a161e994375748b8904769209d33e2fa1db0837f485e2aa"
+    },
+    "dataList[id=38].content": {
+      "pl": "Hm. Chyba mniej więcej wiem, która to żmija.",
+      "kr_sha256": "cad6f018cb5ba23d949e1687a8b269fe9c26b49a3de69472c0287f5c32b2b04e",
+      "en_sha256": "a60a8d2bead76e2e8c43c61095e38c78bd557a8f55fb40f19b01523b22eb85da"
+    },
+    "dataList[id=39].content": {
+      "pl": "Na wszelki wypadek też pójdę. Ród Jia może i podupadł, ale pazury ma; może chować w zanadrzu jakiś atut na jednego węża.",
+      "kr_sha256": "a2d2e63e3c1a0f684ee62711353040419beaffdd40d7ab8fb9f6bcd3ab96beec",
+      "en_sha256": "3e7861d00aeeebbf0febfb1dcc8d3352b58fc9978c0dfdd625320b2e8ec0e725"
+    },
+    "dataList[id=3].content": {
+      "pl": "Gregor przyglądał się swojej ręce obojętnym wzrokiem, zginał zmienione ramię to w tę, to w tamtą stronę i pogrążył się w myślach.",
+      "kr_sha256": "2e5650395dccc35e28606d2cdcc0e1a695485b99de02ccbf3b4a782b46ab7c59",
+      "en_sha256": "92903aeefb8e6fe6aa0f7403da1f2bb5a2eceb589e6148e37258aa8a53b22438"
+    },
+    "dataList[id=40].content": {
+      "pl": "…Tak myślałem.",
+      "kr_sha256": "cb189bc7d2bb3bf684ef03662661d5768102981913eb286b19c2d12c4df45a2f",
+      "en_sha256": "6a802b439ef9540c7ec406abad0b14f8a0b786c3b2da9d31eb10670dd9d4860d"
+    },
+    "dataList[id=41].content": {
+      "pl": "Zawsze te świeżo przyjęte węże nie znają swojego miejsca.",
+      "kr_sha256": "89b8ce9c9125b288abc381989ef8f442f77f33dd08d4a5a4a30c0477b183549e",
+      "en_sha256": "6659991a7c808f97f100e0d92203d74b9ff4ac5a5815466fdb6201cec6714fdd"
+    },
+    "dataList[id=42].content": {
+      "pl": "Gregor uważnie przeczytał rozkaz zapisany na bambusowej tabliczce i parsknął z niedowierzaniem.",
+      "kr_sha256": "417d0648f83fcddd28cc62eb99600de9159d8b564bce263d8d557ebe4145fb0b",
+      "en_sha256": "f71637d3ee888c2fa065a8907184325b9575eaa3214451e0bb0a42322df7996a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Zadanie: udać się do małej pustelni zwanej Sosnową i ściąć wszystkich z listy.",
+      "kr_sha256": "addb0670b0b729bf8f6c893c6aa7b759fc55ede5f12a9f2ad246b5a58f3f7584",
+      "en_sha256": "5bb0741a4e1ecf8058b655c5a81cc0931676482593234b253706d9dfaa7223e1"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ale zdaniem Gregora najważniejsza była klauzula wyjątku dopisana drobnym pismem na dole.",
+      "kr_sha256": "c69aabb0128d1f952b8f8240a8b93c7cf000369325d4facacdc40be955a9ad48",
+      "en_sha256": "21aa28f35c729bbad768761e19f10514e72400fb6ac60dde225713b70f479e87"
+    },
+    "dataList[id=45].content": {
+      "pl": "Jeśli trafi się ktoś, kogo portretu nie ma, rozwalić mu łeb.",
+      "kr_sha256": "77b2f733f69061bbb50803ab2fd58fc667e6d627cbede9d825a391aae5f5ebfe",
+      "en_sha256": "ad513048fabf361fc37b693877b6d025770493d679259e5b591aa24ccab4dc7b"
+    },
+    "dataList[id=46].content": {
+      "pl": "Chlipiący mały kandydat i wahająca się przed nim żmija.",
+      "kr_sha256": "02f55e1a0c148e08246415582a0f7f30e2f35c9ec268569719ef9247bd00fd83",
+      "en_sha256": "aeead1c84f448ca0b3f7e2c0dadff7ea7aafb0ce979fc2345c0173383845f72c"
+    },
+    "dataList[id=47].content": {
+      "pl": "Gregor przez chwilę się temu przyglądał, a gdy wzrok żmii w końcu skierował się na szyję kandydata, wyciągnął rękę.",
+      "kr_sha256": "3bba12dc83bba1f5ad36ae6b1409b9af4abc682dbcef6168bf5c65fc5062b050",
+      "en_sha256": "33bfd5d4d1b7b7ccad929d19ab3c37b4523b4a08650b8704ae88dee15061e7ad"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ręka spłynęła po podłodze, pełznąc jak wąż, i bezszelestnie zaszła kandydata od tyłu.",
+      "kr_sha256": "6d678bef91ce8c98efda58b89a09ed44b17bb2c8d54e81d777d41bc64010ea43",
+      "en_sha256": "24b71cc30fe05ec8dfec0c86f380334c914a7fc2c2fe97b4862aa77bc0b429c5"
+    },
+    "dataList[id=49].content": {
+      "pl": "Pod tym kątem… ciąłem w dół?",
+      "kr_sha256": "98340bb7f0e7d081a64f376614349ecb5f083b4690b7b9f35e7ecef65bc036d4",
+      "en_sha256": "1f8b1cfb3617a8d2441921852a6683671b69c0603688fea60f4b7ffc5ac93295"
+    },
+    "dataList[id=4].content": {
+      "pl": "Może dlatego, że był to już siódmy zabieg, a zmiana nie była taka, jakiej się spodziewał?",
+      "kr_sha256": "155ea9047723ae5d1fa2aed22b92e56326c3947c26642fa433d7180a3a668798",
+      "en_sha256": "7f7f09c12bab9771c39c38eb56d272966b98c7f9c4ffd3df7e61a40bb36513f2"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nie, chyba w prawo.",
+      "kr_sha256": "6a93383fe13160dd0e3add8933175d4cccc60b9e5ab428d183d291b0cface728",
+      "en_sha256": "c12a0ce48a23d854d3e95a916f95b3252d02952fcf95395b9a7a38becd7d1d1d"
+    },
+    "dataList[id=51].content": {
+      "pl": "W mgnieniu oka włócznia Gregora mignęła tak szybko, że wzrok nie nadążał.",
+      "kr_sha256": "7a845c9b192b2fa44a9dad60805e2233b3a4580adb9f4d2b836492921586240a",
+      "en_sha256": "6fcc84066f9e4172fbf98ec95686252ada07dad19d71c4079b10f9791486320a"
+    },
+    "dataList[id=52].content": {
+      "pl": "I jak gdyby rozłupywała jabłko, przebiła dokładnie głowę małego kandydata.",
+      "kr_sha256": "44b94a37ce21ad2a18578e8de53a318b741ff140bfea61212b1a4373310d4f99",
+      "en_sha256": "e61ecacee360f71e8ca3c3c4025af0b111321388f86bb30b53db1b1385848b52"
+    },
+    "dataList[id=53].content": {
+      "pl": "Suchy, cichy cios, bez cienia uczucia.",
+      "kr_sha256": "f12ce10f25885498a4539f74c290eebbb24c5ba9b632c8caac4f61e388b31823",
+      "en_sha256": "b1b782220810398b39b154f1ab677b9c653860e4393e5eb4caf2acae78d5986c"
+    },
+    "dataList[id=54].content": {
+      "pl": "Do żmii, która w szoku drżała źrenicami, Gregor odezwał się bezczelnie, jakby nic się nie stało.",
+      "kr_sha256": "99940209fc7650b6cc0c9d4fa867c5e10e5d8d238d084c6af693bc1f6375ab0d",
+      "en_sha256": "aa1c242ead62aa9ba0c03a4253e87893ebe598477ccd3b11de70939e6e92f338"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ojej. Już prawie po wszystkim, jak widzę.",
+      "kr_sha256": "49999439f8e0dc3b433fb1a19ee27ea70a42a9a891d926a2ef117c002b75cd33",
+      "en_sha256": "0b1cd913977123107920f16d5670376e00e8ecb92911007f6a0697ce5f7f6c36"
+    },
+    "dataList[id=56].content": {
+      "pl": "…",
+      "kr_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=57].content": {
+      "pl": "Chyba ci się nie wpraszałem na gotowe, co? Jeśli tak, to przepraszam.",
+      "kr_sha256": "f8ef10fdd4923335f9c2cf83cdb9016a78d7369a90aa8350b7047d2e4cacd435",
+      "en_sha256": "fe575d46b5fe2a07d14d739623ccb61fafe8a5ade8e281cef15794074e6d2563"
+    },
+    "dataList[id=58].content": {
+      "pl": "Nie żeby Gregor nie rozumiał, co czuje żmija.",
+      "kr_sha256": "5e2363ebfcedc6417aa85a75957f126ae0c491b8a455db7a90238b2413c277df",
+      "en_sha256": "b965be9000d063aaeb7fba000bb013b76ff90abae5ec1aee519a414758d9a5be"
+    },
+    "dataList[id=59].content": {
+      "pl": "Po tylu latach w Heishou poznanie, czego chce nowicjusz, było dla niego dziecinnie proste.",
+      "kr_sha256": "93d9d0ebf927a777441b9c5501d2aa38fe483df9bf1f1d150621f61648610766",
+      "en_sha256": "eca003a408eaa99b7211417907e23462a6441967001d3cc0faf05db6a7f7ca8c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ręka zrobiła się trochę giętsza, a jad płynący we krwi groźniejszy…",
+      "kr_sha256": "9e972b73c8b63bca88f5494fcf6587b801f319fef204e305e9cca9c4f984ff96",
+      "en_sha256": "4f9b59d92f2ebc4dc8e42db2cf30e58bc64b06b2589724252eaa5b1808fcbb7b"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tyle że nie mógł ani trochę podzielać tego uczucia, więc załatwił sprawę, zanim coś poszło nie tak.",
+      "kr_sha256": "793367006229727a8b062b3db7a4b895100f6cc01f4b1dced29421e9dd48bcf2",
+      "en_sha256": "b1971314edb5832bd95504e8a4cd91dba113f8862b4a7634dae3b7ca9dd2cba0"
+    },
+    "dataList[id=61].content": {
+      "pl": "Potem… prześlizgnął się nad tym, co widział, jak wąż przez płot…",
+      "kr_sha256": "d741f2c4f4e43e54440732a1e3123cc036e2a6e1e68f137db239b5970550b152",
+      "en_sha256": "84caa34d8972305cfeac8dbe0b0c4f1d76f1b01870706e6293934e3c95428562"
+    },
+    "dataList[id=62].content": {
+      "pl": "…i odesłał żmiję wykonującą zadanie, mówiąc, że sam złoży meldunek.",
+      "kr_sha256": "39c32f22ea2ecbbd15483cd0efc5eb5b866d7814610a1eb8b8d71e09238e903f",
+      "en_sha256": "b1b6b34289c60405cc5a57890ec0534f89e8e4629a662763e740beea10ce7de7"
+    },
+    "dataList[id=63].content": {
+      "pl": "Nie zrobił tego z troski o nią.",
+      "kr_sha256": "2e14245761dfbd3a1e27d3f7896f44ee0071f50cf89c911285d6704467d9b1a6",
+      "en_sha256": "f11780dfecc9ce6edc7724033356bc692eb08da225cc6e8d78dcb2bae5f45a8f"
+    },
+    "dataList[id=64].content": {
+      "pl": "Po prostu… nie miał powodu tego wytykać.",
+      "kr_sha256": "4ae404bad80475214fbe8a4abf6f2362f87a4dabe79c5f15ac2b9f9865d5a98a",
+      "en_sha256": "b2c71dbda9f09ad2d1f7c03f15d14511ba8098dccc6f8ca8499a016f6fe5bf60"
+    },
+    "dataList[id=65].content": {
+      "pl": "Może dlatego, że miała dopiero jeden zabieg…",
+      "kr_sha256": "b830f1493919c74c7243a448fbe04d8c977154f3d424353a2c2e5735e902e122",
+      "en_sha256": "234b20971551e0156c8625bcf7ad59553f12ab51be9368ae1ecba1ad5ccdbff9"
+    },
+    "dataList[id=66].content": {
+      "pl": "Hm. No, po następnym zabiegu się przyzwyczai.",
+      "kr_sha256": "a6045ebd2e3f29d5b52991beaa42ea16e03d374f2431a3405e204908dd1b52d2",
+      "en_sha256": "83634d537a0a57155a496aa6ae8ca7478f179b326f8f74ef832eb6fb81eddd3e"
+    },
+    "dataList[id=67].content": {
+      "pl": "Hop…",
+      "kr_sha256": "689764b011263bbeb2c40fc7529a4d198f39334b87bdf4a3876b9261715daacf",
+      "en_sha256": "6168b3992edc1e7b41e9f296e75f3a310f47ecb39c21bebfae065ce500f985b8"
+    },
+    "dataList[id=68].content": {
+      "pl": "Mimo próżniaczego tonu na końcu języka Gregora gęsto osiadał chłód.",
+      "kr_sha256": "0ac372e6f7ebb9330a31703d5e9b5a673bdd05c9959f18a2ede626ca2f44dc41",
+      "en_sha256": "1daf0f38c5ce0d21f77c2e1c663d52c9cb5176c79e0b6ccbd4180bd0fb0b14f5"
+    },
+    "dataList[id=69].content": {
+      "pl": "A jednak minę miał zupełnie suchą, a krok spokojny jak nigdy.",
+      "kr_sha256": "5667ef4c06315c58dbb5be80343c430be2a4765c0be7e6e028755751325f8e2d",
+      "en_sha256": "a511512990430ea6b63c1a3f40ab545425a17362380aae961953809b17f47bb4"
+    },
+    "dataList[id=6].content": {
+      "pl": "…ale Gregora, któremu pigułki Heishou stępiły uczucia, takie zmiany specjalnie nie poruszały.",
+      "kr_sha256": "e549b8c9c6a2f70d1752ef6785ecf674c07b061a15f9280901c21d062a37907b",
+      "en_sha256": "daaa54ea7795f6d3dd437feb19fa69c11c78ebdd51c6cbb506e20035c0269b36"
+    },
+    "dataList[id=70].content": {
+      "pl": "Może Gregor przetrwał siedem zabiegów właśnie dlatego…",
+      "kr_sha256": "e61bbf73712a60faa8b87566b861c5c7b36315d97d7ef73559881632133822be",
+      "en_sha256": "1f2f576385913aa07b948202b03c23962d16efb973f4fe04a0c87963fbe32e33"
+    },
+    "dataList[id=71].content": {
+      "pl": "…że wiernie trzymał się roli narzędzia.",
+      "kr_sha256": "b479b47611be723ba75416ad05801207a9f749ac669d85710f0d5118e6a939f0",
+      "en_sha256": "219d3eb316934f0a5262e3b1e408a72869157ea75e6eee19118b47b591605969"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wybacz na chwilę. Niebiański Starszy Heishou zesłał pigułki.",
+      "kr_sha256": "1ddff9258e0f9c06484c60982012687dbe28ed8ea8957a7e1fb92ebc9a466c43",
+      "en_sha256": "316cd192f2be4ccb07676112ecddaf03fc0c3225ca455627845a1c62dd20da54"
+    },
+    "dataList[id=8].content": {
+      "pl": "Gregor, wciąż oglądając rękę, ze zdziwieniem spojrzał na innych Heishou, którzy weszli zażyć pigułki.",
+      "kr_sha256": "c1d5f560ae3c21e65385a23975fb31d6c1a5fe9ba6dd826cf33e6dd856c7f95f",
+      "en_sha256": "5e9064f49c4721fb9c7c5d783c086fd074f913fefed3a4073dca8c25c95c2d99"
+    },
+    "dataList[id=9].content": {
+      "pl": "Bo od ostatniej dostawy pigułek nie minęło wiele czasu, a już przyszła kolejna.",
+      "kr_sha256": "da6415409343f6e23cea83f02a058a9ba6b545ae33618fe9eefcf6f19f686a68",
+      "en_sha256": "20d6c0d3d240ba32a51d57e9bf786d3fd20877061dec6a30a28fedb122cfdfe2"
+    }
+  }
+}

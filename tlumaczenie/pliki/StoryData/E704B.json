@@ -1,0 +1,334 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=10].content": {
+      "pl": "A najściślej mówiąc, głównie dlatego, że ja i pan Yi Sang, jako Grzesznicy, zostaliśmy wykreśleni z grona badaczy.",
+      "kr_sha256": "2ac80f574ececab9ba3fd3a89e1c438795d0e4e07a70c6d2a5a808e1987ac63f",
+      "en_sha256": "a528e5be1b5c24bf4e2e9216035eb4de9f902924dbbbe3f3faf3d1fe1dda8b31"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ktoś musiał zostać i prowadzić badania.",
+      "kr_sha256": "9546c72821ef542921821e7fc9097f835fb7c88792d3e56158b7c59450d2e660",
+      "en_sha256": "10ea2535491438a1dfe1b90a429d536711138f019b8bfa67e91504e00c14e268"
+    },
+    "dataList[id=12].content": {
+      "pl": "Czyli jesteście przyjaciółmi?",
+      "kr_sha256": "07aa85f57962c369f75a3eb7b5237275b28891b5346b614e8ab7fa83be10e043",
+      "en_sha256": "fc243ab1087d98e98178e0fda057547e7b209fdc3aba52a145793aa90b663033"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie zamierzam definiować tej relacji, ale gdybym musiała, powiedziałabym, że to relacja, w której wbrew woli, lecz z konieczności, regularnie utrzymuje się kontakt.",
+      "kr_sha256": "94d1a521071a6e541a269d6f5524ca76e1e727e3d0c7c7b575fbe46a690b90e6",
+      "en_sha256": "caa371e02f3f91d54d427ab58b1f3f4e25828d3ee8ff27c60334f5e7a8654015"
+    },
+    "dataList[id=14].content": {
+      "pl": "Pierwsza zgodność opinii, odkąd się znamy.",
+      "kr_sha256": "b6944b3919aaa737cc555f680ce04bfd65ef3a3aa89cabd8320a7f80928c35bb",
+      "en_sha256": "91dee302f7a9ec6ce7c3bd76dbff1054a47b26cfb1d09f47c1d0474a9a19138d"
+    },
+    "dataList[id=15].content": {
+      "pl": "Słyszałem, że nasz dział kilkakrotnie próbował się z wami skontaktować. W sprawie tych właśnie badań okresowych.",
+      "kr_sha256": "873f9f149c0a08a2a07260682cec56ff1548309b2ed87c5df8ca8951e3b06e0e",
+      "en_sha256": "483d6aadd249913634e38cdc9ca4082ce01a17392b60916dffe0596aadfb8fcc"
+    },
+    "dataList[id=16].content": {
+      "pl": "Sądziłam, że pan wie: nasz dział LCB ze swej natury musi nieustannie krążyć po Mieście. Nie mieliśmy dość swobody, by od razu odpowiadać.",
+      "kr_sha256": "7616a9ceaaef71ce6bb3a25abc9263e35c744896d80acb84de93b596811bac78",
+      "en_sha256": "016d7b535464870fc5ed90c25957c62c8ca7e23f2bc4e770ea40161e5558df3e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Owszem, wiedziałem. Tak samo jak wiedziałem, że odpowiadaliście w kółko tym samym zdaniem, niczym automatyczna sekretarka.",
+      "kr_sha256": "8f13e38d319a9f83edf941bb7d61dd760bd6a038bf475dbe729ae6525e0952ab",
+      "en_sha256": "6c1b435d817c3999bc90998e6435601fd864a21fa6bf1dd67f2ce3fef920575c"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "50732cdb1f59ef04cd9aa22565c8e4fabffb45b049d4232fd1fe4a97c10f48a5"
+    },
+    "dataList[id=19].content": {
+      "pl": "Hm, w takim razie to musi być Dante, który piastuje stanowisko Kierownika Grzeszników Limbus Company.",
+      "kr_sha256": "7dac803a6ef2b632bb9bf4347d1eec9eb654073c9c97f8b92b4c053ddd8df98d",
+      "en_sha256": "1aa05d36f4165665136219cdf07c2cc918fc62b213cda14d5ba62d7a49df7a39"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Miło mi… mógłbym powiedzieć, ale i tak usłyszy tylko tykanie.>",
+      "kr_sha256": "af5a4a404e5d3d48eea3ee956752fb22350967f643d973b9aab21ac141280d3a",
+      "en_sha256": "b3cd95312319d616f58392f4d2bb5786f832d69bfcf4835cfe936a7d5144cc75"
+    },
+    "dataList[id=21].content": {
+      "pl": "Kierownik mówi, że jest mu miło.",
+      "kr_sha256": "30fdd865b096f393adeb8c6caf512e9c6a1da647388cc6bad2751a5dece66ddc",
+      "en_sha256": "131ec2db81a41dc7f138208756b72f0210065faf6ef794bfb8e8ac5caeb7c13d"
+    },
+    "dataList[id=22].content": {
+      "pl": "Mnie również miło. Przewodzenie innym zawsze jest męką. Zwłaszcza gdy pracuje się z ludźmi, z którymi trudno się dogadać.",
+      "kr_sha256": "d7b2b980f75afc8509a99c4289f679723fa3cef7ba551b0c61325b6c451ca129",
+      "en_sha256": "399ed055b12f8cba740ddc94d2f2e279e9ecff1c97b74e9ee9e6737641a928d1"
+    },
+    "dataList[id=23].content": {
+      "pl": "Gdy rozmawiam z badaczami z mojego działu, nieraz zaczynam wątpić, czy aby na pewno posługujemy się tym samym językiem.",
+      "kr_sha256": "d615120f914abdcb88e4248a7ebb90bc56b3e0777bccfc4a7d9c018571bef720",
+      "en_sha256": "8995ce4f971fb90b358c87f913ca1a6446a9b5c3d2fdf1ea98886f0d3b3da4ee"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ale… to dość osobliwe. Ubrania tych ludzi…",
+      "kr_sha256": "bf5249105fc9cc0d547788ad94f335a09842228e68f5488e52f0449fe6fc89a2",
+      "en_sha256": "082c50b3a07c6760aa4c667045605917b98fcdafa737f6806241cb2a3658c59b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach, przedstawię ich od razu. Oto Marton i Alyssa. Jedni z nielicznych badaczy pod moją pieczą.",
+      "kr_sha256": "dabeef007465c4c74a5812b2a0ad23d33768b0798da7d488ca48fdd484a22600",
+      "en_sha256": "3e4e614564d53c5599d568b5417909323f81d2ddd06fc217d616ca89832d8956"
+    },
+    "dataList[id=26].content": {
+      "pl": "Czy to zostało wydobyte z Anomalii? Ale jak…",
+      "kr_sha256": "4eaa29dabcbc099b4430d3be20668bdd51126e07d976eb54a8977ec93bc029fb",
+      "en_sha256": "ad4d7bd1f3c0315e5d5bc0e471f6cd9cb7bad6761ac720d7b151b718c3822754"
+    },
+    "dataList[id=27].content": {
+      "pl": "Miło, że ktoś to rozpoznał.",
+      "kr_sha256": "db85fcd482691dd89ed229b04bbe777a71e3322963f38edc4ba78cf88c2e6753",
+      "en_sha256": "04238f2a5482a26ecb61ce9ad99cd98ae226628a2ca050f58d374c42ba6077e3"
+    },
+    "dataList[id=28].content": {
+      "pl": "To… sprzęt dawnej L Corp.?",
+      "kr_sha256": "4e5c6b7d2df8d2c1a10ba17ccd570ad3c73fdc15e2923967e74f52ded9546f54",
+      "en_sha256": "1163ae39dd4955e69b42e3c2b1be3c648628da7796a14728f23e66ef656d76ed"
+    },
+    "dataList[id=29].content": {
+      "pl": "Stwierdza się częściowe podobieństwa, lecz nie wydaje się to obiekt całkowicie identyczny.",
+      "kr_sha256": "631ccef58f91aae8ea55a35b3912301eaed12d288d1da094038def0635e34ba7",
+      "en_sha256": "5bef2c84ddfb7f8741e253df4dfa4723b6204dad13be99978e071a9133c05523"
+    },
+    "dataList[id=2].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=30].content": {
+      "pl": "Istotnie. Chcieliśmy wydobyć je po swojemu, metodą Limbus Company. Jak widać, z powodzeniem.",
+      "kr_sha256": "d5405e54966cc385841e2a0b455602cf780da910ae1cb4e2bd0d3c0df719b247",
+      "en_sha256": "52f9d44273e895834380d168f52da74ed91680c2a378212e38a768d486eff065"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Słyszałam, że wyprodukowano sprzęt E.G.O metodą Limbus Company, ale widzę go na własne oczy po raz pierwszy.",
+      "kr_sha256": "98a6a979b37972214efd585c3b5005237c48c98c8391476a569a24a908ec189a",
+      "en_sha256": "d5d3af283b5da9b065505c4103a5708b7f69947f4aaa30afa4af7c16ca13750a"
+    },
+    "dataList[id=32].content": {
+      "pl": "Czyli… trzymacie tu w izolacji Anomalie.",
+      "kr_sha256": "ac06eeb3914f94f3d509d59eea2e449758a0b7707ee2f6ccf7b1ead92d258bdb",
+      "en_sha256": "63e53112da164e3d04be146dfa03f194454e9baa2f4649e6b0c86f96c5d3e7df"
+    },
+    "dataList[id=33].content": {
+      "pl": "<To dlatego od początku wyczuwałem obecność Anomalii…>",
+      "kr_sha256": "4bcc1008bd73e1b2d54a3496c49979088160105d9a68b97229815ed99e30797f",
+      "en_sha256": "b003d4084755da0380b94b5ec22f7b8803c23348b2929ff7c80868cc9be06d1c"
+    },
+    "dataList[id=34].content": {
+      "pl": "<…Ej, chwila. Wyczuwam też Zniekształcenia i Peccatula…>",
+      "kr_sha256": "74341d2efa013e7197d9b720d52f43ecef3c3dac704af209f0e029848f494e8f",
+      "en_sha256": "9b71ab6c00881073c90374c37aa412973f321e923bacdc0f3d24563940d33a33"
+    },
+    "dataList[id=35].content": {
+      "pl": "Tak, one również są dla działu LCE obiektami izolacji i badań.",
+      "kr_sha256": "4586e82304652f84189be5acb69c742d2fb0a5a10ab6878106a8a09e5698bea8",
+      "en_sha256": "de27470b2145901aea72ab02d8d9200a81fdfb047a3a65b9e9ff11a72bce7fc7"
+    },
+    "dataList[id=36].content": {
+      "pl": "Hmm…",
+      "kr_sha256": "8169db713eb952d2ad1706eb72a5c4fc4445500d6bd9465c3d7d1a4bdfc8bf42",
+      "en_sha256": "4fd8eab97238ba7aee430becb1fd9207997737c6fce6192c5ff492c1866c6caf"
+    },
+    "dataList[id=37].content": {
+      "pl": "Faust w milczeniu przyglądała się sprzętowi E.G.O na Hohenheimie z miną surowego jurora.",
+      "kr_sha256": "e9411549216c74d4951dba1de73ef394b79d76029a447b472414d885f861ad53",
+      "en_sha256": "fcd13b82a16589141571913182b1711b7718a911e621d10476356bb4318ed63e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "accaeacc729c9eccb77ef53c2dc557bf389133c10a9334fde1dc910f7f269dd0"
+    },
+    "dataList[id=39].content": {
+      "pl": "Pomijając drobne niedociągnięcia wykończenia, ogólna jakość wydobycia E.G.O jest niezła.",
+      "kr_sha256": "45b8810cb355a4996a7c000e8aa74d5d3c796a1302e781d918239938a5a9e656",
+      "en_sha256": "7b435b13b57169144ce098044f52e05f3a54aa1074eba990254da1f30dd5f18a"
+    },
+    "dataList[id=3].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=40].content": {
+      "pl": "Dziękuję za opinię.",
+      "kr_sha256": "02dc9a6bb0bece1e9fc562223065fe937f3343cda8388e4e5979869e9d32a8cf",
+      "en_sha256": "b63351e2db7d023a49176d606a5d2ffb0c51f789d5cd967bb7ce6b0e77b7b954"
+    },
+    "dataList[id=41].content": {
+      "pl": "By wydobyć je w nienaruszonym stanie, potrzeba było tysięcy powtórzonych eksperymentów i porażek.",
+      "kr_sha256": "54a7400d101baf4143220dba1a71e572d2312ccd59fe8bbbb3b64f079fecb5de",
+      "en_sha256": "a8e8256de9049f5a347e35fa1142ba0bd1a785d62e5c5eb51d6ca460d9654c16"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ale w końcu dokonałem tego. Jak zawsze.",
+      "kr_sha256": "2b57b629fb2ef2bfd6cb246e387fc2c60399e5ac14515221f86f6894dbe1be94",
+      "en_sha256": "38d2a0b159cf1b6b63a58e2fb2300b667d100201a72a93381999600adf204332"
+    },
+    "dataList[id=43].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=44].content": {
+      "pl": "Pańscy pracownicy stoją tuż za panem i wszystko słyszą, a pan tak bez ogródek mówi ‘ja’?",
+      "kr_sha256": "ec448af08fdfe4ee6ac2f99d757a63ce5cfa0ca408c7dba35110154162a0c21d",
+      "en_sha256": "75e021ca3a82f199903bba327252fab8a51cfe06bbe5b8fcdbcab6e0468a65e5"
+    },
+    "dataList[id=45].content": {
+      "pl": "Przywykliśmy…",
+      "kr_sha256": "571de1cedaddcde47fd7935c1ff4df0f99fbc39d824748b322e19ce4c67d731d",
+      "en_sha256": "5d70dcd9c40f628611315ccd8cb47f1d411538f6408561b6e6fe7cbcfb952083"
+    },
+    "dataList[id=46].content": {
+      "pl": "Można zwariować… Tu czy tam, same zadufane w sobie typy.",
+      "kr_sha256": "5d6e00240279a6eb03dee61e564bc2ead6c8c9f83fca5deb027f43f1c637b1c9",
+      "en_sha256": "a3d40d7fac527a3979646910d1072790d33eee964c067df3903d6dd5ed2e02a3"
+    },
+    "dataList[id=47].content": {
+      "pl": "Zaraz komuś na serio przyłożę, więc może skończmy szybko i wracajmy do autobusu, co?",
+      "kr_sha256": "8500ae5166100b7fa6596cb4c6e953b9c5996f7f2884a561f4c86fdf5faffc70",
+      "en_sha256": "d1c350b360f0f76ef6d2752ab3753022584e1d4bed090fb5fe430c0f3499397c"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ja również nie marzę o niczym innym.",
+      "kr_sha256": "1aa64fa4d5b939e444bbaebd44bdf118f8754a16c1ddbe43c29f40cfbc2e16b1",
+      "en_sha256": "66f18773a44c57d687e5a747cb9cc54eac875d547da4e62ca33031c3b18cea49"
+    },
+    "dataList[id=49].content": {
+      "pl": "Jako że to pierwsze grupowe badanie od waszego zatrudnienia, zaległości jest niemało… moi drodzy.",
+      "kr_sha256": "83b27c02ed8538493a5470df31ba0e4666bbefe58dac7594a54c46dfcb7d004e",
+      "en_sha256": "a69e55ca58da85038ec17cb3aa1895f8c8b3710134c7368568df100905f58135"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=50].content": {
+      "pl": "Faust również nie chce trwonić tu czasu na próżno. Zaczynajmy.",
+      "kr_sha256": "876ed59013e9466f89eb30018e083e7c34a0ca8e19c92839035d359f0cf242b8",
+      "en_sha256": "74de0c7b7f170104a5a839c04f4309737c2968b114e75dda496bb9ee2f59b8fd"
+    },
+    "dataList[id=51].content": {
+      "pl": "Zatem… pierwszy punkt to test reagowania na zagrożenie.",
+      "kr_sha256": "69a04a31dfd8cb5e354c0cfb035b7b06b05c94a502aa72d45ab84db74655d5fc",
+      "en_sha256": "850e733c582062613384b7a8d178f71be005c192434cc1710cee88e802302ded"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ej, chyba właśnie coś wcisnął…",
+      "kr_sha256": "e84eef129447ce110895292c1f2620c428e2eefe56cec03c8614bf77fca38be8",
+      "en_sha256": "b0b585e14334da451ed3d90aed889118face43a27c56531e21c9521cbe6bc647"
+    },
+    "dataList[id=53].content": {
+      "pl": "<Reagowania na zagrożenie…?>",
+      "kr_sha256": "a5402ba22a10fd3c48cf6caaeefc2ae92a45a3210de25fc1729af115e3f6f9ac",
+      "en_sha256": "fafe24f2f521268825ec9d7cfb3374345686c8c90e79bb7839c25a62283c649d"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ledwie Hohenheim skończył mówić, grodzie laboratorium ze szczękiem drgnęły i zamknęły w środku wszystkich Grzeszników, oprócz mnie, Vergiliusa i Charona.",
+      "kr_sha256": "dba88071c0a7ba7c5d851c2cb8f0fd53c832dd7c2e2ad7c5530ffe3786b25d78",
+      "en_sha256": "db7bc9938c76fbfee427ccd28d20f674b625183e26225b2ce10e17d8dbc47106"
+    },
+    "dataList[id=55].content": {
+      "pl": "Przecież to zwykła zasadzka?!",
+      "kr_sha256": "c38764eddc491afb6cfe78e137a75f36dff826026d1a25fbf73c5aef24c6a5f5",
+      "en_sha256": "c349de17347e39fe9e7aa2f8531d22221522dd117c3547db7bdc53c58f846d8e"
+    },
+    "dataList[id=56].content": {
+      "pl": "Cóż, to w końcu test, który bada zachowanie i umiejętność reagowania w razie zasadzki.",
+      "kr_sha256": "453353467826a3b187b6032a5fb3c651ee767a89214f4063521e95e456252709",
+      "en_sha256": "7d1916557f374ed58daceb18868f942fb88c5b2ae514ac1e6dffbc831957c95d"
+    },
+    "dataList[id=57].content": {
+      "pl": "<Na to też była zgoda, Vergiliusie?!>",
+      "kr_sha256": "cdab4981040b649c1384fb5c55741fcc5cb304e9cf697872810e90577f937699",
+      "en_sha256": "184f7dd911e2e08d91a2ffae2d263cb96f9302b3dd8197a6796667a758692c50"
+    },
+    "dataList[id=58].content": {
+      "pl": "Wygląda pan na zdenerwowanego… Dante. Cóż, tego nie przewidzieliśmy, ani pan, ani ja.",
+      "kr_sha256": "53aed051d87bcab15168268c3719a226c3d811f24362189d0023549cd790f84d",
+      "en_sha256": "d66a0922dba029572dcd5199d99a81299acb22df83dcbbe3e8c81b7ca239dc22"
+    },
+    "dataList[id=59].content": {
+      "pl": "W takich chwilach wystarczy pomyśleć, zgodnie z ich zamysłem: ‘widocznie tak ma być’.",
+      "kr_sha256": "f20ca69d16476e15397e7336909f64fca8802274a432784f75fead4047dd6290",
+      "en_sha256": "6c8cf61bf960b28823470d49f1642d654b7e72e277938a758d1627cae35560da"
+    },
+    "dataList[id=5].content": {
+      "pl": "Długo jeszcze będziecie tak stać z gębami na kłódkę?! Niech go ktoś chociaż przedstawi!",
+      "kr_sha256": "09080d1b77f63cd1f99fb0f9c26abd6b2bb4e54a9ed3780946b723f5efe4e6d0",
+      "en_sha256": "e740b6d9e8b28643b7bf50240f2ab9e43693ad96aad444debebabd308c980d1b"
+    },
+    "dataList[id=60].content": {
+      "pl": "Pójdę z Charonem do jakiegoś biura na filiżankę herbaty… Gdy skończycie, proszę przyjść po mnie razem z panią Faust.",
+      "kr_sha256": "b244d3d3cbdda5ae54be287bbfcbbe76007eba40a7fc65d76ac74ef3b4f84958",
+      "en_sha256": "de1fadd6a5a3cccad4587fc950243be796cc66aa30d440e369c5459d71703f87"
+    },
+    "dataList[id=61].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=62].content": {
+      "pl": "Charon. Też chce zjeść tort.",
+      "kr_sha256": "f4d85bf3330899bbfbac529e845440b40cea52fb63a6e3e589b6579bc92bf66d",
+      "en_sha256": "d4a83a32dab0f2f47b2b6682cee7adba719437d5eb981b3a7fec5b77900a050e"
+    },
+    "dataList[id=63].content": {
+      "pl": "O. Powinno coś zostać z ostatniego przyjęcia. Proszę tędy.",
+      "kr_sha256": "c9f5b921c38a65652d744f0c8eca7e1b56e4860c1fb1d117d36142a696941274",
+      "en_sha256": "cd40e69c303c434020a33625f53968de27eed5d49984792e427866801add296a"
+    },
+    "dataList[id=64].content": {
+      "pl": "Pracownik zaprowadził Vergiliusa i Charona do pobliskiego biura.",
+      "kr_sha256": "5faa0f5414033a2647e817f7292185d3f11ed94872400c038340501a899dfd7f",
+      "en_sha256": "ce95d47c4217063d5924eb4505e3bd0e9357167c9ba8ee61e594404eccef2768"
+    },
+    "dataList[id=65].content": {
+      "pl": "<…Skoro to badania. Najpierw miejmy to z głowy.>",
+      "kr_sha256": "51af3a67758b63f4e8813a1f227c409f62dd4aee79209d39ac682d4b05ca219d",
+      "en_sha256": "dddf5a1f18fdcb447615f7ebc42486b2c031a958760844295f6983abf654e0c1"
+    },
+    "dataList[id=6].content": {
+      "pl": "Skoro nikt nie kwapi się, by mnie przedstawić, przedstawię się sam.",
+      "kr_sha256": "d04ce8c6d444f80271c4b372a0ed8e88fe95433e145d293dc2e62717a70e2431",
+      "en_sha256": "6b7405b5b755375747e650ef738cfd9a8928a83e371ac91693d307585c970430"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jestem głównym badaczem tej firmy. Hohenheim.",
+      "kr_sha256": "bbd9379b5b59484d1244e6a732fd82cf18e8b78b6fbd816cf8b7d3c676e695fc",
+      "en_sha256": "53077293b566e3d8258622d302f012a3b7101831e36d5a866b30e2f32c319334"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ściślej mówiąc, głównym badaczem działu LCE.",
+      "kr_sha256": "ee88e85094b9684fbd7eb1ae5eae662fed82ae38599a13edd66404cc377e9f84",
+      "en_sha256": "c09b35d9c6329726f4440bca52f18578ad27af98af9c2dc4f94a93c28ad7cc75"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jeszcze ściślej mówiąc, mam pod swoją pieczą całą Limbus Company.",
+      "kr_sha256": "b28ac5e742165a0d449af0d05c81ab1ac9bcdca7fa7174e122355f396894726c",
+      "en_sha256": "d3306dfdb397ad76b17cac3dd2ec07171153fdbcc47497bd6457eb8044d8bb58"
+    }
+  }
+}

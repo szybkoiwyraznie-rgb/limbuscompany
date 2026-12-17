@@ -1,9 +1,474 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nawet jeśli przy stole siedzi nadzorca, który pilnuje przestrzegania zasad, nie znaczy to, że hazard musi być do końca uczciwy.",
+      "kr_sha256": "ba74095c52953df0af5328b9057dc4b461753d43aa3735884dfd1ce90a16468d",
+      "en_sha256": "999971c5f24caa98702b2b1d3ea81d5567a2b6e1399768bec3cc67f6a01b0776"
+    },
+    "dataList[id=10].content": {
+      "pl": "…ale jeśli któreś wybujało krzykliwie i kłuje w oczy inne kwiaty, trzeba ściąć je w zarodku. Taka zasada.",
+      "kr_sha256": "694ce027bb32eefbbe995397c83e4a1b0a7bab8a3641231a7423fff49e3a5913",
+      "en_sha256": "aa4c9f0ba6a3da4c0f8ab676a97dfd2d63dc051db4a631e9b49dff37f93fa627"
+    },
+    "dataList[id=11].content": {
+      "pl": "…?! Pani nadzorczyni, co panią sprowadza…",
+      "kr_sha256": "bf2bee98be78ea8d74c6f75dc5a46671224ac24115001f183589dd5ad946f513",
+      "en_sha256": "0235dd1bbbfe404e4b297357dfa56a18b270ad5d88d6799b108e8b8ee262e776"
+    },
+    "dataList[id=12].content": {
+      "pl": "“Kto przesadzi, tego złapiemy, więc niech każdy sam uważa.”",
+      "kr_sha256": "685e24684f6fafaf6f1bed3597c7795c1519b477067e620ab7b905752593a07a",
+      "en_sha256": "8fc20977215e86036105e029b156a7d22bfffe40c8f2aa9eef74c678b9b7f7c7"
+    },
+    "dataList[id=13].content": {
+      "pl": "Mówiłam przecież o tej regule nadzoru przed dzisiejszą grą.",
+      "kr_sha256": "66b100b5ab7b76ae0b94feda11526f3bb5cb7cb1e8e63b1c07187047d1d59c91",
+      "en_sha256": "8fe0e02e752fb41c160f074a0443774efee270cc7296429be6997c95dd68e4e4"
+    },
+    "dataList[id=14].content": {
+      "pl": "N-no to… jednak miałem rację?! Ten gnój od początku był podejrzany!",
+      "kr_sha256": "d20eba6f487cd90b038f6d6d56a245ea6ce557f8c44df99bc41e1d82078fd57c",
+      "en_sha256": "803a31c1185aecec3e430299eccedead75cc26d655d55d809cc8a341e40376be"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ha~ Jak się awansuje z członkostwa Silver do Gold, to taka pani nadzorczyni od razu wszystko wyłapie!",
+      "kr_sha256": "e44d592821daaece6abae4305231ca7a08646de8102b129e2b6ccc47c4136ed8",
+      "en_sha256": "b20b038055c1c0ba1e0c9b2eb49cfd95b0fb2b46f2f7289affdb5814c7763978"
+    },
+    "dataList[id=16].content": {
+      "pl": "…W kasynach istnieje coś takiego jak członkostwo.",
+      "kr_sha256": "37c24f27035ab02824f7cbd3e547bd6caaaa4de8d01bd3c1dba9c875069cf13e",
+      "en_sha256": "48c8ce912594afc878fc8ec807c02a45521c39bde6f8afdbd1a31d9c5a07682d"
+    },
+    "dataList[id=17].content": {
+      "pl": "Dzieli się na poziomy od Silver po Diamond. Jasne, im wyższy poziom, tym więcej udogodnień dla klientów domów gry J Corp., ale tak naprawdę ważniejsze jest…",
+      "kr_sha256": "330afed67a15dad52b76e705bece4d1dd7d9afc2d7c3bec2d28dece325357b8b",
+      "en_sha256": "54dbc99bca3b49a2a3245c1f35c8584891ec06e6813e3ec00d9b74f89e237d60"
+    },
+    "dataList[id=18].content": {
+      "pl": "prawo do zasiadania przy stołach wyższej rangi.",
+      "kr_sha256": "8edf0266a042ceece44002eaa431934465022809f47a29bc782a061badae4b13",
+      "en_sha256": "77209a6323f4ac241553f44eb7cad4b4479f6b12bfb3e53de2aad4af9ff1b854"
+    },
+    "dataList[id=19].content": {
+      "pl": "Wysokie stawki, gracze, którzy stawiają je bez mrugnięcia okiem, i ochrona przed oszustwem, które zawsze chodzi krok w krok za hazardem.",
+      "kr_sha256": "bb3791d7fa63ae325d638ae21043a3b55d2cc6b9dce9676f229943c7479eb542",
+      "en_sha256": "fe60729a57668cc2e68be3dcdbdba3503e768197b62d00e44cf36e3b11e5f649"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zasada może brzmieć: wszystko wolno, byle nie przyłapały tego oczy nas, nadzorców. Albo: można przymknąć oko, dopóki nikt przy stole nie zgłosi sprzeciwu.",
+      "kr_sha256": "c8b5b4e752a0fbbcb6300763afa02c312c4b2380a9b1af9ea437ec947aa6ea57",
+      "en_sha256": "b4b9d9c25717f5a01a813eba605018a6316beb5b0cff8b3dcfa6160501c78473"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dlatego hazardziści zawsze marzą o wyższym członkostwie.",
+      "kr_sha256": "27705fbdc0711de12a3089c5f6be2dffe50e280ab8a5afde779a5c3ab39eb40d",
+      "en_sha256": "1f16a0722c6710920323e0cb963e6c3e3f77576aaa2e8af8b92b2bd8f56949b1"
+    },
+    "dataList[id=21].content": {
+      "pl": "Przy członkostwie Silver prawie nikt nie wynajmuje nadzorców. Prywatne zatrudnienie jest drogie, a domy gry są przeważnie małe.",
+      "kr_sha256": "f5684a843f167ab0bf9d52036b64731185d1aabed12e5fd4c0b7fd9b779f6bbd",
+      "en_sha256": "bd90a5721739435b929346800ecfa6848cd0e85018251c10e3f69a03d6c07361"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ale od Gold wzwyż specjalistyczne domy gry biorą pod opiekę tacy jak nasze Biuro Jeonga i przydzielają nadzorców, więc tego rodzaju kombinatorzy często wpadają.",
+      "kr_sha256": "9ec8ac5e1eef63ab411e0806b0f803d822614de28cfade2e2678ca524f7f0359",
+      "en_sha256": "79069d0c3a9b408c776e1c2efa639df6d86d135b3a263b5e6669773e899ab245"
+    },
+    "dataList[id=23].content": {
+      "pl": "Hej, że niby trochę dziś wygrałem… to od razu oszustwo? Bardzo mnie to boli.",
+      "kr_sha256": "267dbb2638318cb2b90a1ec3ee2f8de608dc7ea76b79813f17d49f24d2b80ec1",
+      "en_sha256": "6b844378839a6c91a59d959443ee00ead32aa164f68172afec840426290199a9"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zatrzymała pani grę, bo ma pani porządne dowody, prawda?",
+      "kr_sha256": "3efe3019ceb556500b76e08676513d68de21d880c8a6dbb8df44cd8b553f1cc3",
+      "en_sha256": "bb8e09713af749d5ee5cd473bfda92899c136bfd5caa4f85746822b0beb2f2a3"
+    },
+    "dataList[id=25].content": {
+      "pl": "Pewnie dlatego, że pan dopiero co przeszedł z Silver. Ten stary nawyk, że jak się bezczelnie wypierać, to się nie wyda.",
+      "kr_sha256": "86461b7b0c2cf735adb6ece01d6e38674856548cb867c7d2774b57bc2da56bda",
+      "en_sha256": "b52f16a8b8d72f9eebee9b0b8dffdd4ae8247233fdb0976f0e34c277af4b490e"
+    },
+    "dataList[id=26].content": {
+      "pl": "Co rozdanie używa pan Mocy Życzeń, żeby odwrócić całą grę, a ja mam na to spokojnie patrzeć?",
+      "kr_sha256": "d1fc3db68d666d3545a8b9a3ac5fd1b5a7e8a8350f6963cf7018b274d235710b",
+      "en_sha256": "b80dd4fac559737aa521f5af915f9f1ff7d53eb7da893d2aaa0fd70ab6f5fd44"
+    },
+    "dataList[id=27].content": {
+      "pl": "Co, Moc Życzeń?! Ty gnoju…",
+      "kr_sha256": "0515a986a5068f31efd5bcec6de23e9ac876cfff32c39111ca7f32079c9fd10f",
+      "en_sha256": "111a04891cd504ec13da639af38c4b5806c822e8d17ba45af5385ceef583c29b"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ależ skąd! To mój tatuaż! Hoduję sobie na przedramieniu stonogę, a pani od razu z uprzedzeniami…",
+      "kr_sha256": "cf09998f6c597fc7438ec5dc398c9c112a890af69e19fb96e312c7a17aa6afc5",
+      "en_sha256": "8e5d4548bf614ae207b107b2f80ecdd60f760626c284486411cc502ab2fcf89a"
+    },
+    "dataList[id=29].content": {
+      "pl": "Jak na stonogę, to ma dość mało nóg. Na dziesięciu nogach ciężko się chodzi przy takich rozmiarach.",
+      "kr_sha256": "ee76d69643e39a1d6fdd03ff0a5fcf97eb7e7f7f6b4dcab69a419c10422f315b",
+      "en_sha256": "a15f0c747ea612c953fac2c5cfc9e81cc8f1a63572938c7fa7cae38d5374ad6c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dzisiejsza zasada, reguła nadzoru, brzmiała…",
+      "kr_sha256": "416b20defcabdb1cd321f0de5ff68273be200dcbb9818abb5ee502f2a42fdc2b",
+      "en_sha256": "dc94d16ddda6a7b1924527848c6caedbba61896859b60a966ee939384d766060"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hę? Przedtem miała ich gęsto!",
+      "kr_sha256": "e5f58afbc129335fdaefe6a033794ac316247b745774da01ae8d8c3147010d9a",
+      "en_sha256": "cb38f32cb0169e719aba56380e00f731a0c1b1e5d4effae2fff12ca20eaa2fbd"
+    },
+    "dataList[id=31].content": {
+      "pl": "C-co to ma…",
+      "kr_sha256": "4daa03ce68298fdfd7322b2631b64f28153852f04f8eccf82bbf6ba06fdcb47c",
+      "en_sha256": "ff72daae057790824559519baa38f30bf3bdf250e82ec8728181d307fe66683c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ojej, teraz jeszcze leje sobie wodę na rękę i się tłumaczy.",
+      "kr_sha256": "e538637c224dcf503cb5b5e8f162ff93c65a012f07732da86c933e5b7621300d",
+      "en_sha256": "62414cd6a3d7a2277d36e8aba0386e369044e632023599c515c900589ba7d30f"
+    },
+    "dataList[id=33].content": {
+      "pl": "Proszę! Patrzcie. Jakby to była naklejka z tatuażem, to tak, o tak! Jak się mocno potrze, to by zeszła, nie? A tu…",
+      "kr_sha256": "994bb4906c22d0a39dd77ba5540cdc2b20cb01ca3acfeea8773b17c7bf55a410",
+      "en_sha256": "1bf3378f323a905171cd817363352727da10198c05c07c03d1bcbe38498526d4"
+    },
+    "dataList[id=34].content": {
+      "pl": "Przy stołach Silver widać oglądało się tylko naklejki, to tam takie coś przechodziło.",
+      "kr_sha256": "98bfc8413fc1b5fb72398f1979959a586dac3e5d599b7c11bc08b33ab94edaad",
+      "en_sha256": "dfa15c3e213d28b360962976b533ea518021aaf3efdfde5f2cb5c302a19a9a57"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ale każdy, kto długo siedzi w tym fachu, wie, że są zabiegi, którymi tatuaż z Mocą Życzeń wykonuje się prosto na ciele.",
+      "kr_sha256": "f404e8cf574760a8fdef678df444c2cea02795c0af5002b640ba0e61dce4dce0",
+      "en_sha256": "cdada2c6490ed3a1f30ba0fc99d1ca086d613e34078a8a3c0ecd1b54c64b8ad0"
+    },
+    "dataList[id=36].content": {
+      "pl": "T-ty…",
+      "kr_sha256": "4501b40bc37c6270212e8633765e73856e1186722a9ac3dfd2c0eb19456bef80",
+      "en_sha256": "6d7295143fcbf4d5a6db809861e87b4abe3310b21703fec9345d73d4d10a47be"
+    },
+    "dataList[id=37].content": {
+      "pl": "He, dobrze ci tak. Dlatego przy stole, przy którym siedzi pani nadzorczyni, zawsze uczciwie…",
+      "kr_sha256": "24792f840f958a2a5edca3334c50a0781f33c30110deb5243ad9bef5a5f68973",
+      "en_sha256": "0314600205b5b94dfce74dc53288e5b86b7060bb7bb88b4a328265c440bf7cfa"
+    },
+    "dataList[id=38].content": {
+      "pl": "A pan czego się tak cieszy? Pana też przyłapałam.",
+      "kr_sha256": "261a64a0124e704e8a5f52fffb61b3a5945d5aecbc966dc2ae68346e7734ec92",
+      "en_sha256": "0c5908b3f7e831c0b78c54f1a5f77ac485e3db6c2e7f7eadd47ad70837ef5e9f"
+    },
+    "dataList[id=39].content": {
+      "pl": "Eee…?",
+      "kr_sha256": "9ea23b31f4a3bc63a592e5c49dce2cdc61858b8f842a57ac4cc3dd93cb58f0b0",
+      "en_sha256": "0caea5e2bfd026272577663fc94041a98b12a0cd0a0c3169aeb7336ff5aff9ee"
+    },
+    "dataList[id=3].content": {
+      "pl": "No, osiem oczek!",
+      "kr_sha256": "7e1c8f58a16cde7ee2029df6f0bf7206fbbedfc8bab8b2ae9a1afdfffb0a34f0",
+      "en_sha256": "799d63bffc826926eed0b12c6f4085ac1f70db73ebfddbc9b85b32f30aa7af26"
+    },
+    "dataList[id=40].content": {
+      "pl": "No to gdzie te fale były najsilniejsze…",
+      "kr_sha256": "85353f90c69799ca783043460835d9e0d1057a4c12d7bda1ab6efa0fccc32c3c",
+      "en_sha256": "409dc2bd895c051cbea7dbf6794a3b7ee8bfcd1e91ea6a6ae7aeefcc1d0232a2"
+    },
+    "dataList[id=41].content": {
+      "pl": "Przecież to dzięki temu człowiekowi złapałam i tamtego od Mocy Życzeń.",
+      "kr_sha256": "acbe94cbc05ad16be419d2ad27678ed3e4f318082c0acb2576bef0022080cfdd",
+      "en_sha256": "c52427fff8cbb04a5892c3cf4f3dd96af207f3a9fee3e49b4df2755185b23b58"
+    },
+    "dataList[id=42].content": {
+      "pl": "O, to.",
+      "kr_sha256": "1c1f758ae0fab370dcb1577b71591a3707e10aa4258163b829e9d6e2a9fea97f",
+      "en_sha256": "ee0c16f8b589e6caa717a1984709f5333c05b3edd73b0d2465ca60d1487fda43"
+    },
+    "dataList[id=43].content": {
+      "pl": "Wsadził pan chip do karty hwatu? Żeby wiedzieć, co to za karta, nawet kiedy leży koszulką do góry.",
+      "kr_sha256": "fd9a8c92680c7d3dc9a7fcd43ee645cb6a6cb6417aeb3530e161eb9de7b30ed9",
+      "en_sha256": "f5fb88d8807c3edc5cadfeced694bf7b3d7bd64d26ead453d6460abedcc046f2"
+    },
+    "dataList[id=44].content": {
+      "pl": "Nie mam pojęcia, o czym pani…",
+      "kr_sha256": "e4c86ee0e5c51ccac5ad1d24ed4667a2c54f55f01e84e3fa746a4fcd6e9616b2",
+      "en_sha256": "00f5c2d1e4737320b849c5a313f263199e136d4cb48110618984cffce6b3953d"
+    },
+    "dataList[id=45].content": {
+      "pl": "Proszę państwa, posłuchajcie.",
+      "kr_sha256": "ee7c9006d193d53dccd45cfa5eadf94ba56b5ec488cd01cc06e0c3dd4f002850",
+      "en_sha256": "c125db2770430ba95ae8a3db3a508438fe7ca888ff8f7f2d016a11cf94ec5791"
+    },
+    "dataList[id=46].content": {
+      "pl": "Jesteśmy w J Corp. Tu narodziła się Moc Życzeń i tu jest kolebka Osobliwości J Corp., ‘techniki bezpiecznego zamykania i przechowywania czegokolwiek’.",
+      "kr_sha256": "6d834235e147aab56135098491b1e23131be55e10bec6f4f79e7ee95619bf058",
+      "en_sha256": "3ca0907465794171da1c8b53a7a4a04857ca410a61665a923e3168078e3a9c60"
+    },
+    "dataList[id=47].content": {
+      "pl": "To, że zamykanie takich drobiazgów ostatnio trochę potaniało…",
+      "kr_sha256": "d62f37f0cafb7504c527ea3eeef91c6fab1f0619aba4a94ab9348d20d80be4ef",
+      "en_sha256": "331b3b2fe92342ede05b9b458b1a66ade37b8dd5ebf3a6230fabeba85f88f5b2"
+    },
+    "dataList[id=48].content": {
+      "pl": "Trzask.",
+      "kr_sha256": "94e327547d3c9f49c00b4760f1a69d7af02a86b7e1600ab8d19ec4291a2c0544",
+      "en_sha256": "75dc2b0b0fa2825d3eea7b7d6d16037e7be9a7fc4ff0fde719732e58c69019cb"
+    },
+    "dataList[id=49].content": {
+      "pl": "nie znaczy, że rozcięcie karty i wsadzenie czegoś takiego do środka się nie wyda. No? To sztuczka, którą widzę co najmniej dwa razy w tygodniu.",
+      "kr_sha256": "1790cd9772a044e2a6689377bd9602ed3c17ab23aa56350aead74fa395e6ad22",
+      "en_sha256": "392545f3d41ebb7cb719ff3cf7e7e49936d25a2342916ed04e1a9085ce737b10"
+    },
+    "dataList[id=4].content": {
+      "pl": "Co, znowu wygrywasz o dwa oczka?!",
+      "kr_sha256": "5494408a756723177df9e08332583269217bcaa34ae194f10276467a7ac97047",
+      "en_sha256": "210b638aad5cb3624f87160456e86808742186fd89248d5de449acb9039d0da6"
+    },
+    "dataList[id=50].content": {
+      "pl": "N-niemożliwe… Mówili, że to się nigdy nie otworzy…",
+      "kr_sha256": "3f48c175fb386d8621fbc493d562cb7f179310ea2ef65c31692a82b5ebcb10f8",
+      "en_sha256": "3c11fa89a549ed4661aa2c5e7a07ef94424b43e3d41bfabd6aad7675ba4e8059"
+    },
+    "dataList[id=51].content": {
+      "pl": "Że też pan pomyślał, że ktoś, kto się bawi w nadzorcę, nie nosi przy sobie choćby małej uniwersalnej Wróżki-Otwieraczki F Corp.…",
+      "kr_sha256": "44a5e1fd8dc4eb14bfcf8d2334c8c1bbd4817cfc92f529d85dad53c9dcb3e127",
+      "en_sha256": "9157ba5b0a69361b6085420e04b84d1781ad6c80ce1a745122195ec0f763870a"
+    },
+    "dataList[id=52].content": {
+      "pl": "No to proszę, obaj panowie, zgodnie z regułą, ładnie razem nadgarstki…",
+      "kr_sha256": "107a5e8d0799ae9b736aae32617a0d38937bd112610e7b195a57b4f01e0cd462",
+      "en_sha256": "3aaab7beaca033cfa7c8dab95729ce1f7e29a4df4f286c42e489dfe96c8a9d0c"
+    },
+    "dataList[id=53].content": {
+      "pl": "…O.",
+      "kr_sha256": "3d6c02f1ea3a83e218a96e87f31eb5df2ecbc34f1f9fa043520838122e9211eb",
+      "en_sha256": "89728247c538de7fa89798bffdc4cfe19b625c0682b00383607c12795bc986ae"
+    },
+    "dataList[id=54].content": {
+      "pl": "Przewracaj stół!!!",
+      "kr_sha256": "609f91ffff4604f17705eb9e91fc66ad5094a0ae4184bba5a198ad485edbacbf",
+      "en_sha256": "0de577ea3d3fc7d813b5e8a92e156bb937bb2f71876a9e139fcf5a003567d8bb"
+    },
+    "dataList[id=56].content": {
+      "pl": "Haa. Kiedy wreszcie przestanę oglądać ten repertuar?",
+      "kr_sha256": "d7bf7c9d1a29c8415a15c17885813f12c377353f03304a2a2f37087e31a59d2e",
+      "en_sha256": "a9d57a6e2993e484897fdf8aaf538f41fea0823c5c58e537086ddd71faaaf14b"
+    },
+    "dataList[id=57].content": {
+      "pl": "Wystarczyłoby grzecznie przyznać się do sztuczki i dać sobie uciąć nadgarstki, i po sprawie, a oni zawsze muszą zrobić awanturę, aż w końcu trzeba im wypruć flaki.",
+      "kr_sha256": "780d7a6f2550f91dc9a3d073247759d62d2918a0867e2117b97edcaa515d06ed",
+      "en_sha256": "cbcfd91706e65d51e790b248c76390bbc1bf33258e27d12f9b697328c26f91cf"
+    },
+    "dataList[id=58].content": {
+      "pl": "Jak już tak, to…",
+      "kr_sha256": "76b57acd8665452f13c925d3798a3f90a72b7b9ecb79682f4d942be586dc8e21",
+      "en_sha256": "4ca3ec63e15d6edf802e67909331af9aff9bca7fa878f8dfed662e9cda148d15"
+    },
+    "dataList[id=59].content": {
+      "pl": "Kh, ten nabój tyle mnie kosztował…",
+      "kr_sha256": "31ee4f5aef1b242f022144c91f018c9d7d929c58a78da70514c7855ded331222",
+      "en_sha256": "4bfd75abf5b227611be12f76beef1e03eae94c349df091a08ce8be7598a7758e"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Sto Kwiatów w Zamęcie.",
+      "kr_sha256": "0f4e72f26e44c19e88961ec09a186396008e72678bf053e4306b5ec08523065c",
+      "en_sha256": "911ed73460d7ff58770aa78adad7a175575c84da6368b75602cf7a208ed4d55e"
+    },
+    "dataList[id=60].content": {
+      "pl": "naprawdę myśleliście, że wygracie z nami, nadzorcami?",
+      "kr_sha256": "e79b02e7bfa6ae79969572d05181c2e1782e4e46e7aaccf0c84f5d69937746ae",
+      "en_sha256": "179780864e895022194f300c2fd33819aa476f91ad86bb1e664306ae300d00e5"
+    },
+    "dataList[id=61].content": {
+      "pl": "Uciekającego tnę od prawej łopatki po lewe biodro…",
+      "kr_sha256": "c953680a51453c3d03046c284a45841afbb0b0b9cc0f1aa53ca85fc7d85d0e2c",
+      "en_sha256": "bfa62471cfd50ed365d0b2853cf0896e87a144cc899d21077ebeb3f30334c58b"
+    },
+    "dataList[id=62].content": {
+      "pl": "a temu, który chciał się bronić tanią rurową spluwą: obie ręce i brzuch, poziomo.",
+      "kr_sha256": "0854731a213bd654d563332e6db678897b3d1e2cab94394d4ab49ab746381d32",
+      "en_sha256": "243e697a3c5e80e377f2bbd01f8dd6bd13ff14720e6fbe290042c2cbfebee41d"
+    },
+    "dataList[id=63].content": {
+      "pl": "O, wyszło zupełnie jak znak na jasnej karcie.",
+      "kr_sha256": "33eac4be313b3a07e2d4e046b388df866c4a1965f6f471ab99e5dd9eccd1cab7",
+      "en_sha256": "5b7d910b43594a9e07dce26c60bafc19ee9e3984feb0e4bb9e5061363aef59a5"
+    },
+    "dataList[id=64].content": {
+      "pl": "Tyle kombinowali, żeby ją zdobyć, a w końcu mają ją wyrytą na ciele i giną. Mam to nazwać szczęściem…?",
+      "kr_sha256": "cb9d87a7b9297076c363f397e9ca029d90678f6534e677f894661a757e2683f6",
+      "en_sha256": "a31c4f4c3f439df9221992affdfaefad56677f755cf89822d7a41d141d488b54"
+    },
+    "dataList[id=66].content": {
+      "pl": "Przepraszamy za zamieszanie. Ten stół jest już uprzątnięty, więc prosimy państwa o kontynuowanie gry.",
+      "kr_sha256": "a9ef2e5c0a65cf287221f4891cd7172fb9e5bc1eccaa2a142cd34f01c5a91e2e",
+      "en_sha256": "b79ac85e186bc13044f15afdb0ec39391cd328ed5ab22fede72319da74602545"
+    },
+    "dataList[id=67].content": {
+      "pl": "…Wszyscy uciekają.",
+      "kr_sha256": "36a7a29ed6880f5c6cb80eaf449fd4d09c8e71946650e566e1be560b44f2cf33",
+      "en_sha256": "f1d9819cf777ed82d7a0f2e8f7d093336f2aad88d54430dbc3987185ad44b5fd"
+    },
+    "dataList[id=68].content": {
+      "pl": "No cóż, przy odwadze stołów Gold trudno się spodziewać czegoś innego.",
+      "kr_sha256": "d1142e444539df3b00b1dd95a2d17597d601bc929d4caa7ef2a24bb35c319e4f",
+      "en_sha256": "dd2d26a2dc2b0d17e4fa0dcc05be4e29d6e227ad71ae54af78027b4e5f5bd3bb"
+    },
+    "dataList[id=69].content": {
+      "pl": "Jednak… chciałabym kiedyś nadzorować grę przy stole Diamond…",
+      "kr_sha256": "519b5c90ba2fcd51dfb2f27486dcc57027c8df7c1c7d212fa388cc844bca77a2",
+      "en_sha256": "603c0a61403b44f0103e8dbb31cf5ce0cefe73eccd7ca85f3e8df2d1f102bfe3"
+    },
+    "dataList[id=6].content": {
+      "pl": "To w końcu stół hwatu, bitwa toczona wśród wszelkiego kwiecia, a gdy kwiaty rozsypią się i rozpleniają w nieładzie, domieszka trującego ziela nie rzuca się w oczy.",
+      "kr_sha256": "f5fe6413093dc98eb983d149c7330776fa39190950bc5f7c7745a54e75382d03",
+      "en_sha256": "d5037655661f45cb4d2449b91c1d37abf11ea80636d2c6ec5441efc239cecf43"
+    },
+    "dataList[id=70].content": {
+      "pl": "No, no, zręczna z ciebie panienka.",
+      "kr_sha256": "92efca9d882f5c84e0da0247faf59d7869fbb14555ed8a905f3719d5d57d0590",
+      "en_sha256": "b9228cb199dbd54d70db9b39bc92a5883cc0b97bb69d702b4aa2a9323037be01"
+    },
+    "dataList[id=71].content": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "8169830f63907329bbd1b0996f91032b9e9c08b44d0f6194fc3f224de7aa5b7e"
+    },
+    "dataList[id=72].content": {
+      "pl": "Co jest, ten człowiek… od kiedy on tu siedzi?",
+      "kr_sha256": "a4009433524d6bae1e6f0cfc8a27d4aae8cc7f7260c69b69c0ffdf86a9960e69",
+      "en_sha256": "a289686564b99569c070ccd9a1b868b7beae0f42d5b42634fa8b41fc41ebb37f"
+    },
+    "dataList[id=73].content": {
+      "pl": "Pan też grał?",
+      "kr_sha256": "cf0748072f1cde4477b0ec65b642d057a1652bb9652b3da4e07fc27779bf8aed",
+      "en_sha256": "7ce80bf5c55c5051f3d7bbaa81c9651069cb211f81f3e5f6d8f04300e04b7ec6"
+    },
+    "dataList[id=74].content": {
+      "pl": "A jakże. Wszyscy szastali sztuczkami, które wyrastają z tego samego korzenia co Osobliwość J Corp.… więc pomyślałem, że przy tym stole takie rzeczy są dozwolone.",
+      "kr_sha256": "af75eb7d5f6d9f19d025a9b484e474f822b98ca9eb4949c06ccb417a00f1a8f9",
+      "en_sha256": "091081c06c376436919a7ae7d46a7b0bfe20e0ca42eda3f258bff3f256bac965"
+    },
+    "dataList[id=75].content": {
+      "pl": "A że zasada brzmi Sto Kwiatów w Zamęcie… uznałem, że robi się trochę za ostro, i na chwilę się ukryłem.",
+      "kr_sha256": "156227b92078a4d5984c2e6ecf2601f0131561a99725b35f7ddaf668b14350cd",
+      "en_sha256": "5fd857b8722fc447ca354538bbc1fc0c892131222f38e56611b30e66d97ad5ec"
+    },
+    "dataList[id=76].content": {
+      "pl": "Ukrył się pan…?",
+      "kr_sha256": "a49e315167a620b1c9ef332729c09218e854053395551de9d6963727c335b11e",
+      "en_sha256": "228e67293d6e762e42ca3286ff782a91ff27c0340f56d675a05740ce7ec3a776"
+    },
+    "dataList[id=77].content": {
+      "pl": "Ano, wpadłem zobaczyć, jak się teraz gra przy członkostwie Gold… i widzę, że wszystko jak za moich czasów.",
+      "kr_sha256": "82cb31c5f01939ca7e33093c48ee4250faa56917f3a45b487165554a36599e18",
+      "en_sha256": "addff3bfed54eda4a337813f9ddf43f5f79f0e55bfdb7b7ba3e86b79c700cfef"
+    },
+    "dataList[id=78].content": {
+      "pl": "To ty jesteś szefową Biura Jeonga?",
+      "kr_sha256": "3a43c900ecc36120457caaf8d4e021e422ba0e4a86620b979c06a5620a68d230",
+      "en_sha256": "234d132642e888161c5212d1f1914dffaa57db9a56b8c1cfd128fddb859ceac7"
+    },
     "dataList[id=79].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=7].content": {
+      "pl": "Te, które są dyskretnie ukryte, zostawiamy w spokoju…",
+      "kr_sha256": "c4945f628421379c6918cebfa40c091c9b34d9469c48b9c5280de0c2ed05a98d",
+      "en_sha256": "a717eaa9715f74852813567fc46385e4aba07d38651e1c964f1753a6c99eac0d"
+    },
+    "dataList[id=80].content": {
+      "pl": "Nie znasz jeszcze wszystkiego, czego się używa przy stole… ale nosa masz chyba dobrego.",
+      "kr_sha256": "d1f61946bb2e56271b8ef03e3ca310e3581ab22706dac9fbc40f9a3218384eff",
+      "en_sha256": "5afaba7cf3e5c97a432ec82c94079257f0818c0aa59ea94e3c28437a8e18ca79"
+    },
+    "dataList[id=81].content": {
+      "pl": "A przede wszystkim całkiem zgrabnie sprzątasz po zepsutej grze.",
+      "kr_sha256": "8281f27780845dd4d68c5c1e05db60e0624b606b74bb8f3fa553ff6f42e8d6c4",
+      "en_sha256": "4d069005d0fdd0e3ad3dae5d0f43f35459ee9e64c1e509850124303e3b86647a"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ciekawe.",
+      "kr_sha256": "d8321ad34afa26e836f83899bb761cea1f63fba57d408010a9004506234c2b40",
+      "en_sha256": "614239d7215d77c2fbe82e19be03bdb723aef5919d9a6717f069675098bafca4"
+    },
+    "dataList[id=83].content": {
+      "pl": "Eee, chwileczkę. Co pan…",
+      "kr_sha256": "376cc623ebe259aee05f0b3a208e328cdf84ff95e84dee337c7546203c278877",
+      "en_sha256": "552ca0d79a20948e3cb44612e08ed2821bea89be72f5cdcdac38c25242db6697"
+    },
+    "dataList[id=84].content": {
+      "pl": "Chciałam zatrzymać siwowłosego starszego pana, który odwrócił się do mnie plecami i wychodził, gdy przez głowę przemknęła mi pewna myśl.",
+      "kr_sha256": "2ae04836f29cea7b54334afe8b823d64000dc151216b8f51533f025f0f6fc7fb",
+      "en_sha256": "f8bdf23ed1e5a6556cf6d3bb198d24c50fd20230320618ebfd22d1ec2fe9beff"
+    },
+    "dataList[id=85].content": {
+      "pl": "Skoro w tym rozgardiaszu nie wiedziałam, że tam jest, nawet gdy stał tuż przede mną…",
+      "kr_sha256": "b8844d97b82bafcb43866b4595af276973deb757c8ef0559b77f3407f60e1a9e",
+      "en_sha256": "138a13ab2debc9121b14d3c2cfa9dcfadda49f23d58cc23888d3f4a289712b47"
+    },
+    "dataList[id=86].content": {
+      "pl": "‘Zasłona’…?",
+      "kr_sha256": "13932ee8678c6df85f29b2704a9d7d8f5b96ae392b66879b779b804a2c8ac963",
+      "en_sha256": "2d34f2fd75c269169773d783c1c2fdcc08067803c80adb56f64a61c63bb00324"
+    },
+    "dataList[id=87].content": {
+      "pl": "Podobno to technika, która zamyka nawet postrzeganie, i kosztuje krocie…",
+      "kr_sha256": "e6cfd34e5cdc7341313963f3c55e59248d647be399be7fdcbcaa737d34bf3cc7",
+      "en_sha256": "84a924129dd8e7a38958d35e70f3dab63161d0464c1696c3f6bfa99c4835dd47"
+    },
+    "dataList[id=88].content": {
+      "pl": "A skoro używa jej jak gdyby nigdy nic…",
+      "kr_sha256": "68b0048a6472cda4dd5a3b42d92ff5696b4d585dbd4e0cfaa0e7973266482aa1",
+      "en_sha256": "036865ea4416f94fb0006ccc04457a2e7675177cd8eb284fe57e2b2be1bfbc09"
+    },
+    "dataList[id=89].content": {
+      "pl": "Diamond… a nawet Blue Diamond…",
+      "kr_sha256": "01c2104956046887e54eaa07a3a02478014f0769c5f11aef1931ddf72cffc82a",
+      "en_sha256": "2bc0eb05e34f7f9d3ad295dd4ba98f4c6a05aaa52685f64b8489fe1e242c390e"
+    },
+    "dataList[id=8].content": {
+      "pl": "Trzask!",
+      "kr_sha256": "7ae9b1b9db2b73ea3f667cd0142c93252a8bf701425f989ae7e9f67265179a6e",
+      "en_sha256": "204d82f3d76193e2b699b6b93940dcb5cfffd9f6ac8173b76b9a9447f989b384"
+    },
+    "dataList[id=90].content": {
+      "pl": "To szansa, ale i ostrzeżenie.",
+      "kr_sha256": "b3f7b8c54d670cc32d84fb6d8a8d05361ed63f21911286ba987f6c3532516e3f",
+      "en_sha256": "64d348bbe84989de70344e221e2806868334c9abae015e49026edbbe60e2697c"
+    },
+    "dataList[id=91].content": {
+      "pl": "Szansa, bo zrobiłam dobre wrażenie na graczu z wysokim członkostwem i mogą się pojawić zlecenia…",
+      "kr_sha256": "9a3052c6be3e67aa084b1d9a3975525d27f5538ae8e5b72c737ee3467818bc38",
+      "en_sha256": "08ce22eab3b1e656dc64b0d4afd16bec1ac7548eeb188a3c17ff6563f528503e"
+    },
+    "dataList[id=92].content": {
+      "pl": "i ostrzeżenie: jeśli nie nauczę się przejrzeć takich technik, nie przetrwam jako nadzorczyni przy wyższych stołach.",
+      "kr_sha256": "793a147168c08a5f3ba438a93152a4cf9f7b525adc8df87240c7a25ae555ea32",
+      "en_sha256": "d437ae1f378a728a554030b25045c0d250591318256bcb95e084c2311acdefef"
+    },
+    "dataList[id=93].content": {
+      "pl": "…Kupiłam coś, czego nie kupi się za żadne pieniądze.",
+      "kr_sha256": "6a84a0b7db51c267dd09483f587fe048fd33f713de0b06ccb7dc90d7da72a69c",
+      "en_sha256": "bd17aa53ab9c12aa34a700c08a295839a2722d5dc7aba8cc625c1da71911e468"
+    },
+    "dataList[id=94].content": {
+      "pl": "Wygląda na to, że największą wygraną w tym domu gry zgarnęła dziś…",
+      "kr_sha256": "003ecfb5191e794918fa98785b9ac0c90a21867fb18e1dba1f209ae7797dfc2c",
+      "en_sha256": "a586715af2a07b27f03c7ee56da25ba2b5c0046c2698a59d8731c9aa2f103245"
+    },
+    "dataList[id=95].content": {
+      "pl": "chyba ja.",
+      "kr_sha256": "af24c76c6f325f1e8d36bb4859ff94082ce19bae43bf81c47dd1c4c0a94e4433",
+      "en_sha256": "71398f43838743d96752fc2b0213dcfb2072ecdd428bc070445f6190a366c91d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Co jest?!",
+      "kr_sha256": "3d9fc74f8d07221c2984b3f7b441fe863c63c3a735d207d0f48f2ce590746c8b",
+      "en_sha256": "900673274186a942e26f0d1c88c6a0b6830b2f76be64b1d1aa48421e46c85c57"
     }
   }
 }

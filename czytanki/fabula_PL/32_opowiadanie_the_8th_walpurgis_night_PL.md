@@ -1,6 +1,6 @@
 # Limbus Company — Opowiadanie: 8. Noc Walpurgii
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 2 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
@@ -8,7 +8,7 @@
 
 *— Przed walką —*
 
-#### LCE Research Team Lab. Sector
+#### Pawilon laboratoryjny zespołu badawczego LCE
 
 **Ishmael:** Can I get 7 number 3 bolts?
 **Sinclair:** Uh... number 3 bolts... ah, bingo. Be right there!
@@ -37,7 +37,7 @@ Though... I wasn't sure what exactly we were doing here with the Facility Manage
 **Rodion:** ... We're in.
 **Heathcliff:** Oi, who do you think you are to tell us what to do?
 
-#### LCE Research Team Lab. Sector
+#### Pawilon laboratoryjny zespołu badawczego LCE
 
 Still, there was no point in arguing with Hohenheim when he was right. No need to needlessly drag out restoring the facility and let those Abnormalities loose again.
 Besides, Gregor was still... down for the count.
@@ -218,7 +218,7 @@ The container of BunBun's so-called "vesicles"... or pulp.
 **Dante:** Rodya!!
 We watched Rodya unravel, eyes quaking as she muttered to herself; the next instant, the world went dark as though the candle that had been lighting our path was snuffed out.
 
-#### LCE Research Team Lab. Sector
+#### Pawilon laboratoryjny zespołu badawczego LCE
 
 We found ourselves back in a familiar place.
 **Hohenheim:** Ah, you're back—just in time. Manager, I found the Gustation Simulator for you.

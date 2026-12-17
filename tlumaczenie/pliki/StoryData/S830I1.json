@@ -1,0 +1,354 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ehe, ino tyle umiecie?",
+      "kr_sha256": "a0cd9f99b50573dc425ebf332fd08b4e4e5e9839f1bc94b3a56578869b86a65b",
+      "en_sha256": "eda2d483722050180b26f0faa801bafd970bba15ba253c7f808c053d7ee94593"
+    },
+    "dataList[id=10].content": {
+      "pl": "zamiar, by zabić nas ze wszystkich sił, był szczery.",
+      "kr_sha256": "83b17167b95b9bdd4bfb4d02e1468d9d567477dacbf0aed46da932d31d3a665e",
+      "en_sha256": "3fe27b2f1849568a6d162324fff2229bcd5340511f406a897e66bbd72006e4ae"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie miałem pojęcia, że różnica w nastawieniu może aż tyle znaczyć.",
+      "kr_sha256": "faa84b64eb5807806ab834563b39779b4ae93e034d87f77d31f6ab33470ee5f7",
+      "en_sha256": "78d9ce31c61853b27f818fd176ab0cf4b6e8d28093922e914de9523a436b5ba0"
+    },
+    "dataList[id=12].content": {
+      "pl": "Zasadnicza różnica w sile fizycznej, latami szlifowane umiejętności, doskonały pancerz, sławna broń.",
+      "kr_sha256": "5728abef38ca22c688c91dc24dec670fc127232263845c165600cdd9b8571338",
+      "en_sha256": "8ca56bfb3473ba9deba932b652daa19be07dccd8fe77b53ebb0d5d83ef689475"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wszystko to razem tworzy pewnie… ogromny mur.",
+      "kr_sha256": "ed5c21b6726d377169a62547e3000005546a2dee6780c74ba6637581e3eb5390",
+      "en_sha256": "194d37d2d0fca4bb0e8b4b1607f5c95e455183e01b1ffec5980fb835a02457be"
+    },
+    "dataList[id=14].content": {
+      "pl": "Gdybyśmy chociaż.",
+      "kr_sha256": "26d002eaa82a0c1ef4893b3734cbf110b31e4e306497e588950c2841263488b0",
+      "en_sha256": "8c49fcbb342eb9115f6119de17f6f53991872b9ea61da50cb6d953bed5cebfd9"
+    },
+    "dataList[id=15].content": {
+      "pl": "Gdybyśmy chociaż… mogli się z nim zmierzyć jak równy z równym…",
+      "kr_sha256": "f1d27e5b0f683b3d2bd404fe2e56442d3b2e689579f88d622470de54d54bcfef",
+      "en_sha256": "03c81cbb5e346ba6aa7c7a08890f9c5ea5cf7bf562b5198e1f1cd8b827e1416e"
+    },
+    "dataList[id=16].content": {
+      "pl": "Panie… Dante. Czego teraz spróbujemy?",
+      "kr_sha256": "42c9e95152c40669d90b07a6e9615eaa443249e0e9b089059d92641ed3ce7340",
+      "en_sha256": "8f6c3086a4ff7b7edd7326c042b9dd762e04336b306d39279f84aaeeee4b0b7c"
+    },
+    "dataList[id=17].content": {
+      "pl": "Hong Lu wydawał się zmęczony, z jego głosu uszło trochę siły, ale…",
+      "kr_sha256": "b462c1ab71ddd355225126e63f35cf65b15e4798d9891cdceee251f86c57f78c",
+      "en_sha256": "fa921d723397351df90803a9fae1aace30b7cb276d8fd0e7ba359b9d5ee023a9"
+    },
+    "dataList[id=18].content": {
+      "pl": "nie przestając się uśmiechać, pyta mnie cicho.",
+      "kr_sha256": "f95c2eec51eed44463e7998d19c95ff250bc1a16f83e7c1e35c2305fa646cbd1",
+      "en_sha256": "b6914b7402afcbe0dff771e73a1bb590e237f8873d3e4b7cf403a629950cb535"
+    },
+    "dataList[id=19].content": {
+      "pl": "Dziwna rzecz.",
+      "kr_sha256": "58c09047f71e671b8125feed386f12585c2585ba53f2bd4a5e20148227866ec1",
+      "en_sha256": "630424dc6cef34ad36a4a84564954a15838b326759e18847177e6b29c9eadb2a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przytłaczająca siła.",
+      "kr_sha256": "0661a3c263c872f558a7535ddd635e7786021215914101ac4662354e0d0774c2",
+      "en_sha256": "bff52761447dc4b03fb3e1774d729bce8162337864d9ede49cb0d379a2fc5373"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hong Lu, z którym dotąd szliśmy razem, nigdy sam z siebie o nic nie pytał ani niczego nie proponował.",
+      "kr_sha256": "9d995be0a468ac6521b585021e30bdb0a0f63f70c9c8989cbb28977dfca5df7d",
+      "en_sha256": "05b175cc2969304b56c0c76367991f97a2496d55edc411a9de5f408fe0aca8f6"
+    },
+    "dataList[id=21].content": {
+      "pl": "Odpowiadał, gdy ktoś go zapytał, czasem wtrącał słowo czy dwa, kiedy utknęliśmy w martwym punkcie, ale…",
+      "kr_sha256": "914bf1bfdbbc44946b4aa698854e9b4cde627a3e789fb5963e2c0fbf8847bddd",
+      "en_sha256": "e8effafa812dcf8089cfcaeccf3ba49096459cded7be0c5cbf25a8a9d5979d4d"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Hong Lu.>",
+      "kr_sha256": "16296b4f0c37cd1126936b09235764daedd706c3be1d84f0c2d1455b38e62f40",
+      "en_sha256": "dc84e52671b7ced5c6aa82460471dff9c1f507cebd792e79f9b1123e725da2d7"
+    },
+    "dataList[id=23].content": {
+      "pl": "Nie wiem, czy w chwili, gdy wszystko wisi na włosku, wypada pytać o takie rzeczy.",
+      "kr_sha256": "917869d10e3a6dc184cae2d36b540780e89bd45eb1763191683102f84abf8353",
+      "en_sha256": "d16c002aeb7eedaf4586a0165e5632e35b42ac2d6df4446aa18adac8909d7bdc"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ale chciałem go zapytać.",
+      "kr_sha256": "8c44d13c0c8c9e023b2569a0d86f2b263788df64484bde931bcff804f952ac03",
+      "en_sha256": "44411e431d781af3c54839bbb16848b99c72789ab9ddf05c1c28fa50d26cf48b"
+    },
+    "dataList[id=25].content": {
+      "pl": "<Czemu… zapytałeś?>",
+      "kr_sha256": "aa970e92f4213fd13a3a3dc62b632a0a13158a81d4c069a62cb22354afa1a2d6",
+      "en_sha256": "71fa6656ba7a891c72eef0cad4824cfa35611b4580c043e2a21664ea54f6f1a9"
+    },
+    "dataList[id=26].content": {
+      "pl": "<Nie, nie chodzi mi o nic złego… hm.>",
+      "kr_sha256": "f08287e65a92e8d97846835587af91e587dba74e552484dcde8f7ebb107472cf",
+      "en_sha256": "f35363172a0ba719a4a615306a3ccb12d45ce07cbe479e8004a903ccf890d7d0"
+    },
+    "dataList[id=27].content": {
+      "pl": "<Wiesz, moje dowodzenie nie bardzo działa. Mogę was dalej wskrzeszać, ale…>",
+      "kr_sha256": "a7d40b03311aa2db02b826858a4ce1383ce25f9862230665edfab9cb6b943980",
+      "en_sha256": "d7c20d1c93207e2614f2c9453f515c9779006442249a36a696bb39bdae2b7654"
+    },
+    "dataList[id=28].content": {
+      "pl": "Chyba wiem. Co pan… ma na myśli.",
+      "kr_sha256": "06ed3ab33892eaf33b1e4d1364251c700536d741d6011be4e30c968e9b0553cc",
+      "en_sha256": "a5014532ab4205a0e2eff08f8bc596249c05cc6cce2241904a338b99bf9d9837"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale… sam dobrze nie wiem.",
+      "kr_sha256": "779fbf5dcb57373a00b42616c703a316b572de379643d0863d9a7f8f485c469a",
+      "en_sha256": "8e484e380d5b6b261e21be8f75c2a5efc065ed321eced49dbdd146601b3bf291"
+    },
+    "dataList[id=2].content": {
+      "pl": "Oto Capo Kciuka… jeden z Dziesięciu Ostrzy Wschodu.",
+      "kr_sha256": "7a79d0264ca68f871d411ad233e480e27b48bb4f3ffa39647b4b53fe254c60a0",
+      "en_sha256": "786ef5ab795f2c693181d6b54721352f091f3dbca6db17d7160c58a504136543"
+    },
+    "dataList[id=30].content": {
+      "pl": "Zabrzmiało to zagadkowo, ale twarz Hong Lu wcale nie wyglądała na zatroskaną.",
+      "kr_sha256": "adfd9f20670ba065ccac2fec864cab2a2fc53797cbc26494ff4ee2fc1d1e0453",
+      "en_sha256": "565413e98fd3857c76cc42d1d911ee41a9471911895fd1a69bfdc47b9a86343c"
+    },
+    "dataList[id=31].content": {
+      "pl": "W jego oczach było coś pogodnego… jakby patrzyły gdzieś w dal.",
+      "kr_sha256": "777b9ec23eadb347ee033f2d44d8d5d870492f7b864d5d27004a5b175d753e75",
+      "en_sha256": "a518a244c91adb6839c85b40af800f85fe42f5f5e3dc5504cc5cb20b352faf65"
+    },
+    "dataList[id=32].content": {
+      "pl": "Jakby w szczelnie zamkniętym pokoju odrobinę uchyliło się okno.",
+      "kr_sha256": "b8431479fc4b7f36b6f03afe95da29d4f6cd30342252cce087365b173506dbdc",
+      "en_sha256": "799f112f31b7a0caafe71937f339a130499f3f7988f5640e5b521a893ce81650"
+    },
+    "dataList[id=33].content": {
+      "pl": "Głuche dźwięki łagodnie się rozplatają, skądś wpada przyjemny wiatr…",
+      "kr_sha256": "7c74615e4c82b8464784cac9469b7c2c130c2a6cc6a3a3977e2bb57cf2cf53d7",
+      "en_sha256": "7e1e9cdbc741e4dd73fb8e2f095bb2101c6b4a2535faacd9ac7ac571c5d842b3"
+    },
+    "dataList[id=34].content": {
+      "pl": "i ten wiatr chyba niepostrzeżenie zaczął mnie z wolna nieść.",
+      "kr_sha256": "2d4ed99a13f140b89bfe233775ffe56e1220d6a59de499b77aa61107f67b1725",
+      "en_sha256": "d2c08c0947d48d8d6e26a703d967f01c7f6e94c81a7a96ed4add48d7a11cd70d"
+    },
+    "dataList[id=35].content": {
+      "pl": "Jego oczy powoli skupiają się na mnie.",
+      "kr_sha256": "28ea9786d5fa1073c164fe07ec4726cd4580606b3c656701bbc3fd5ce3f265a1",
+      "en_sha256": "fff0df31abe7883d50ac8bd6db22fe2ace6f9cea4ff79bbe23ec04fd4077045e"
+    },
+    "dataList[id=36].content": {
+      "pl": "Więc to, że zaciekawiło mnie, co pan myśli, że zechciałem zapytać… to chyba sprawka tego wiatru.",
+      "kr_sha256": "cda4e93ef4a94c906fbd8d6eca626c2b7bebbf1a8d9faba540a424667c6abbf0",
+      "en_sha256": "5c1079dfc1d23536c81c8b2836a2efffe37e9f9d1445e0c362eff676c6298222"
+    },
+    "dataList[id=37].content": {
+      "pl": "<…Ale.>",
+      "kr_sha256": "69ed44c642742e979c1db5bf590b38a150d71ab2d47ac8681b51e7f06a5069e5",
+      "en_sha256": "cbd2ccb1665a1742123098283ed6fd07b3176bcf467eb4136b1aaceef8e7da2e"
+    },
+    "dataList[id=38].content": {
+      "pl": "<Szczerze mówiąc, sam nie wiem. Co jeszcze możemy tu zrobić, żeby go pokonać…>",
+      "kr_sha256": "b4953f2562c59fb0d4001ff21e603e243fb42087e2e53c5ba48a6fcc04551260",
+      "en_sha256": "aea93e3599ed295fb8403c17ea29f547d921427837e09ee1af8b938360ab61ac"
+    },
+    "dataList[id=39].content": {
+      "pl": "Panie Dante.",
+      "kr_sha256": "4753085a32387b024f1db2cfe3389f62525089e8c66ed280e27cecafaeef2a7f",
+      "en_sha256": "07ca28a6406c422a07c7dc76b404adc1ccbe91f0e5ce4f24e84198d3865133f3"
+    },
+    "dataList[id=3].content": {
+      "pl": "Musiałem przyznać. Z obecną siłą brakuje nam bardzo wiele, by pokonać kogoś, kto ze wszystkich sił stara się nas zabić.",
+      "kr_sha256": "e3709c7831954a2891ac5d9654670c2281ca497b45ea3829700e05012c98534a",
+      "en_sha256": "9c70853f5a600e74be52cfff017bbbb1af541f9a779184bb80501909dc1099fc"
+    },
+    "dataList[id=40].content": {
+      "pl": "Kiedy powiedział pan, że zostawia mi decyzję w tej sprawie…",
+      "kr_sha256": "a570d7d701358f29be3e106046d8845e8b8524ca5387f510507f47149b400241",
+      "en_sha256": "3bf74fb845fe0b9960100d1de1c54eab1461b90e199e7f5206d920b5820f6f50"
+    },
+    "dataList[id=41].content": {
+      "pl": "przewidział pan takie trudności?",
+      "kr_sha256": "1353d3d64869770613e2690b94cd2d5436802a9683ec044a2808aed0913a7bcc",
+      "en_sha256": "ace293ac67dd4e6540acf462faa079c6965a78b8814b44483be5c950df9f6b7f"
+    },
+    "dataList[id=42].content": {
+      "pl": "<…Nie, nie przypuszczałem, że będzie aż tak.>",
+      "kr_sha256": "fa4ded2ae8ec38f8de9517528152c37840b658c613ddfa5b2f03f527b8f07aa0",
+      "en_sha256": "29a54a580d3e7548a93c3ec3c275d4525978e06e8d5585c8bffbcb61fc803b00"
+    },
+    "dataList[id=43].content": {
+      "pl": "A może myślał pan, że wszystko gładko załatwię?",
+      "kr_sha256": "145213055ce304996e91b2c736c6841aff419df2c8c48c8ace772660ef9e23b4",
+      "en_sha256": "ce48d5d388e3e8ec81f51ac083a4dc53c2434ae70dd04cd7cfd2d5f00af1cb9e"
+    },
+    "dataList[id=44].content": {
+      "pl": "<…Skądże.>",
+      "kr_sha256": "f4419c6a026ddefec8432981c2b008d5374a53401399ee3521febb22b3e1d3bc",
+      "en_sha256": "651cb6b2b1593d2e617b316eb7445f3790d554070874f9abce620ace030e479d"
+    },
+    "dataList[id=45].content": {
+      "pl": "A jednak dał mi pan szansę wyboru.",
+      "kr_sha256": "76a34b2092d291532ca8744565f772f7e36ccc086f4996847649d54b3f605e89",
+      "en_sha256": "d32c196c754f97b11da34efa71879c020a6c94ada93f9888630758c057f846d2"
+    },
+    "dataList[id=46].content": {
+      "pl": "<To…>",
+      "kr_sha256": "850ad13bc06926e91b3499e0e5060381ad43c65b2d3c81250809db12ef91f915",
+      "en_sha256": "542a1eb2339249c737ad5a5946e15b18f3744a4812f927b8ab0405167068ba64"
+    },
+    "dataList[id=47].content": {
+      "pl": "<Bo wierzyłem, że tak trzeba.>",
+      "kr_sha256": "f0c1284b13a5c884cc74f573efaf455ed2f216d73c950da1dc282c92baa44380",
+      "en_sha256": "f47393fd3ac7f81f335553a04936f85bb0da645e58f1695ef18845f1363d168c"
+    },
+    "dataList[id=48].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=49].content": {
+      "pl": "Hi, hi.",
+      "kr_sha256": "dfc4062db286c6e8c0faa6d31a4a59dd548d129129bc38dc2e07eddc3d2dc825",
+      "en_sha256": "9d323231029090e4bf897f2540085115f8be6c56183cfdca9a2603af102fb1b4"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ten jego miecz… zawsze mnie kusi.",
+      "kr_sha256": "2510883f1582d038556e68be9c9c0eb86dcf3e5eaa6f3b52af968a0ab64da140",
+      "en_sha256": "5568652585250e9a80d64f8bfe69c8796668b855c05b0a5f514e8e1582f20158"
+    },
+    "dataList[id=50].content": {
+      "pl": "Pan już wie, prawda?",
+      "kr_sha256": "e1fbe3720c80eb7bb9f76d338f9025822e464f717309be311fa38b17ac14ab59",
+      "en_sha256": "381b5a53216cbfbb0792a854dd0031e8d99fb57de6f733e9cfe6634ca830cb8d"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie przewidywałem, jak Hong Lu sobie poradzi…",
+      "kr_sha256": "e7444ae43a34febfc9c6e1cf05bf5e4065383c796e0346d3a39a92b4226e78f0",
+      "en_sha256": "708da8c7d1be811059fba48a65c86319425e9d8e0598f97a255aa9a1a3a889ab"
+    },
+    "dataList[id=52].content": {
+      "pl": "ale wierzyłem, że jego decyzja będzie słuszna.",
+      "kr_sha256": "844ac0c02c3d6049b197e7f8ce39dd47427f210664b5d3d837191eb1435d2d12",
+      "en_sha256": "f866ed4f4db7696a5e55fe485d0282b6b821265178e668518223f5eafaa32a1d"
+    },
+    "dataList[id=53].content": {
+      "pl": "I dlatego Hong Lu też…",
+      "kr_sha256": "34f43193572e4173e7a002854f31b72556237fd3025cfffc998bb60ff92a797f",
+      "en_sha256": "adf740e2547d3fa0165c03b22dc5c1be0a463b1d45e51118be7406d3509ed118"
+    },
+    "dataList[id=54].content": {
+      "pl": "Nawet jeśli mówi pan, że nie wie, co teraz zrobić…",
+      "kr_sha256": "5d4539c4c5dc30e0160bbeabe8569bdba0d6b942ef002da642a93c6319391c51",
+      "en_sha256": "680c83e415c67cb12f7a759e64ddd984aa013328ca803769412e28446fc48efe"
+    },
+    "dataList[id=55].content": {
+      "pl": "ja wierzę, że na pewno wpadnie pan na inny sposób.",
+      "kr_sha256": "a4deed029275c7d13ea52e32226c79d7290169f16db87e1f5bd14aedc768c2d7",
+      "en_sha256": "00a9bd01b29043c2a59f3f18e95c27b14b43da7366bde5a9e3eb4d54858ebc67"
+    },
+    "dataList[id=56].content": {
+      "pl": "Bo wiatr, który do mnie płynie, łaskocze mnie w plecy, popychając w tamtą stronę.",
+      "kr_sha256": "917dddf1b4ec827e70fe270651ae9bfab83dc16878dc559af1b65dd24e4c6b76",
+      "en_sha256": "e1143a584c56c19e8a3312f0ee67052f5332eeeef70a60aefe43f58e5b799d00"
+    },
+    "dataList[id=57].content": {
+      "pl": "Hong Lu… też mi zaufał.",
+      "kr_sha256": "51bbd34f2f1f4726726e16b3e0ba7b179a14ccd967699a2de2f47b87eb8389f3",
+      "en_sha256": "5646ca7072e9934098440b2ba27f304a35933568426d8b5d35a6549cd142bb99"
+    },
+    "dataList[id=58].content": {
+      "pl": "Skoro tak… z ochotą.",
+      "kr_sha256": "b193e6e5be99e18d8fed90cb05f25d3ac0c909ed2aa86c8fedf56010cdfd8c95",
+      "en_sha256": "6fab2979a6346055f0c45dc86831165a4d5fd44eddb6756862dcbcd64edff4d7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Don Quixote z La Manchalandu, z którym walczyliśmy wcześniej, był bez wątpienia silniejszy od Lei Henga.",
+      "kr_sha256": "ec5cf9cba454c4e52a07ffab2b467d21ebfb4c8decdcf742992de6fa831424ae",
+      "en_sha256": "257b56db3a34ce0f65ea50e7c025e70dd1b98168b4804fc8ec9c1679ebe02b65"
+    },
+    "dataList[id=60].content": {
+      "pl": "<Wobec miłosierdzia wszyscy staną się równi…>",
+      "kr_sha256": "a4d769bf8cbfa0630aedca1151c24a0e003ae346be1af55bc80229ae7dc9b2bf",
+      "en_sha256": "61d3c6b7f21d510d693151342f3352a0be7b7bcbea80e2fdce8440f35cefb30b"
+    },
+    "dataList[id=61].content": {
+      "pl": "Hę…? Co jest…",
+      "kr_sha256": "46ce23510e98699c2521710bb1ee8a27d5fc78fc59d866d6917de8b45e245a4e",
+      "en_sha256": "36ad1e5fe5454737a8bd0801244af3b8d43143005e40445667c1fa38e5216a5d"
+    },
+    "dataList[id=62].content": {
+      "pl": "<Siła Grzeszników była bardzo różna… ale kiedy związali się ze mną kontraktem, wszyscy się zrównali.>",
+      "kr_sha256": "9288ee345cfd37f90227860a6e25b00af2cf8987577eb6d7b28f5ea82ad5c62c",
+      "en_sha256": "22c4cd774a99878a2f1b6bd880173093b78554092e23a031c84d5eda84055cad"
+    },
+    "dataList[id=63].content": {
+      "pl": "<Jeśli siła przeciwnika jest niesprawiedliwa… wystarczy się z nią zrównać.>",
+      "kr_sha256": "0139dfe538d73c57d75db3ad35c4ffb3d6c64ad3e61df2b8a42edc81b79e9058",
+      "en_sha256": "c7fffa928d6534308f17be1bc5de3a8fae97369efc7731b8b139aedaed753283"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ha! Nie wiem, coście za cholerstwo wyprawili, ale zrobiło się ciekawie.",
+      "kr_sha256": "ba254013b1773dbe333c35038ff27f9b8a1372b818b10086bd0db5fff713c299",
+      "en_sha256": "3aedc3d893fa1053eeb6b2d16c728335855065a1d30e8712dabed3433f353cd5"
+    },
+    "dataList[id=65].content": {
+      "pl": "Wygląda, żeście moją i waszą siłę wyrównali, co?",
+      "kr_sha256": "598ad8fe7ddbe6156215b6b2cad14e034f6dadc605f7c0fe9f5b7dfd5ef39ea4",
+      "en_sha256": "a8aa6fff24e0ff5b4ec0115b063276867f01796c2b3a988aaa3ebc03a1009217"
+    },
+    "dataList[id=66].content": {
+      "pl": "Troszkę to podłe, ale kiej kogoś przypierają, to trza brać, co się ma pod ręką, nie?",
+      "kr_sha256": "7c7e2e7eb5fd18ed00aa4b581609c68f9e249600c108ca8f1c9fccfc9288fc23",
+      "en_sha256": "93ac87b64cd2b5d6d0d082fa3278f6d3b7753b2feb563ccd5fe44581fb46c1ed"
+    },
+    "dataList[id=67].content": {
+      "pl": "No, dalej, ruszać się, ano.",
+      "kr_sha256": "a812bd3a436b37f09bb9bef93c5b80b5be17b2ef918aafac79da8f6aae616fcc",
+      "en_sha256": "ff3febca9ffcc5695b73ad19a4b32a669c4e23e91ce074de6c87e9925220f42c"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Więc, panie Dante, postanowił pan już, co dalej?",
+      "kr_sha256": "77b333b520e1a6768ef50e628a33b2b88d1be18a39861db26346b3deb6d3b58f",
+      "en_sha256": "9d8ea4c7675fa25e2db205bae1f3934bb2b83593645294f0db3766a825bc8e02"
+    },
+    "dataList[id=69].content": {
+      "pl": "<Tak.>",
+      "kr_sha256": "1e66dd2b6e0f6b7634aa10f15ca0d49baa2963096729269345bf0bec27fdd099",
+      "en_sha256": "a63399cf0b52209533c18bc9cc0f98c1dd2530107be4b6276d302f0885abbc42"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wyraźnie czuję różnicę między nimi.",
+      "kr_sha256": "a3c1d4c912365633ae6987e579e2e984e6d58c7608a975a0c393a51f8b10ea34",
+      "en_sha256": "3b9b780193d7fe4c1f08f2c66e122a3ab278d672ffba67362c36c2aeb9feb843"
+    },
+    "dataList[id=70].content": {
+      "pl": "<Zawalczymy jeszcze raz.>",
+      "kr_sha256": "f269e92f0f69a7761159f8d6b28690bcd63e4187b75e56aadce2fe5d735348e7",
+      "en_sha256": "07ee419f2fe9d9d2953a1a1a80ef43e6674c41bc5712522c74e2a6654e05999f"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale największy powód, dla którego tak bardzo ustępujemy…",
+      "kr_sha256": "3cd5aaa8b71c511d113a668bb9587842b70e66a70d5a52c071d412fc3380f88e",
+      "en_sha256": "b63ae10c9beb2668bb6cdad631564a095e9982cd2621d0f39c95b6d2811c305c"
+    },
+    "dataList[id=8].content": {
+      "pl": "to fakt, że on naprawdę chce nas zabić.",
+      "kr_sha256": "33318e500865c6df7086c97c640fc1d4ca1140d7891e0795ade75cdf4c3be00a",
+      "en_sha256": "822dad27efb5b8eae05989d2c6decee0cd0ed5632226d4ffd9a20e448e48260b"
+    },
+    "dataList[id=9].content": {
+      "pl": "Choć żartuje i zachowuje się lekko, jakby to było jedno z wielu błahych zleceń…",
+      "kr_sha256": "a3fc770fa9c1543cd20e5e2018d24da7877ed0be8efdbe5e8c83bc6fcf7e232d",
+      "en_sha256": "e5aa93ae3979050eabfb39c970bfda7e0d00f86aa448216ab920886d32061136"
+    }
+  }
+}

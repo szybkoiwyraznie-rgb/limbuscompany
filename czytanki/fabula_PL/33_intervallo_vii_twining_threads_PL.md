@@ -2,7 +2,7 @@
 
 *rok 985-02 · ?? · ??*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 11 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 10 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -538,9 +538,9 @@ Fighting them off with just the Sinners I have at my side would not be the best 
 In that case...
 **Dante:** Guys. I assume you're all available right now?
 As soon as I call out to the Sinners, their voices come through Hohenheim's radio one after another.
-**Ishmael** (*Radio*): Huh? Uh... I guess so?
-**Outis** (*Radio*): Ready for your order, Executive Manager! I, Outis, am prepared to answer your call whenever and wherever—
-**Rodia** (*Radio*): Eh?! H-hang on, I just need to finish this bite...!
+**Ishmael** (*Krótkofalówka*): Huh? Uh... I guess so?
+**Outis** (*Krótkofalówka*): Ready for your order, Executive Manager! I, Outis, am prepared to answer your call whenever and wherever—
+**Rodia** (*Krótkofalówka*): Eh?! H-hang on, I just need to finish this bite...!
 **Dante:** Everyone to me.
 
 *— Po walce —*
@@ -1921,7 +1921,7 @@ Must've been pretty damn bad, huh...
 **Ryōshū:** I.F.
 **Ryōshū:** Didn't you know? There's nothing like a school lunchbox rivalry.
 
-#### Ryōshū's Room, Past
+#### Pokój Ryōshū: przeszłość
 
 ***: So I want octopus sausages, tamagoyaki, and...
 **Yoshihide:** ... Why are we making sausages out of an octopus?

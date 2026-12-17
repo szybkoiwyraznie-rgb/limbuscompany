@@ -1,0 +1,1049 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Minęliśmy kilka budynków, zawalonych do szczętu albo ciasnych, aż znaleźliśmy przestronne pomieszczenie, w którym zmieściłoby się kilkanaście osób.",
+      "kr_sha256": "d4ab989c2ea2fb6f15c646dd11f1c353ba9cda8bc22e97ca4a0838cc3197dde9",
+      "en_sha256": "b2166493691a4bcfbecb9fa8bc4e6ca0e2b179573ca9685f5549e6ac4656eaf8"
+    },
+    "dataList[id=100].content": {
+      "pl": "Jakże to… Przecież od wieków opowieści wygłasza się gromko, na samym środku…",
+      "kr_sha256": "d1f336cde38d905a13a60199ddd63e541715ddeb93ce138b921641690c0ee07c",
+      "en_sha256": "5ea0e2f909636c27c3c046bddb036cbdb19074c2d53c3fa6f2f09a5dc6030455"
+    },
+    "dataList[id=101].content": {
+      "pl": "Ja też wolę, jak to robią bajarze na placu. Ale racja, najpierw trzeba się przedstawić.",
+      "kr_sha256": "007faedabbac5b1698bb0f438d7087c8e4c78b95282ba87bc1708e9107bc97b4",
+      "en_sha256": "a534151b4cb57f9047d5b640d1b911f178346889162f624c91fc10d1437a937a"
+    },
+    "dataList[id=102].content": {
+      "pl": "Jestem Mayors. Hm, a żeby to jaśniej wyjaśnić… jak by tu powiedzieć…",
+      "kr_sha256": "a7da8a53581ed5d57b12b0bdc7cf17315cb73c7a02130653b10d85fab4a55673",
+      "en_sha256": "ebd9dd95a5d67b94136b1281d257a96a65b8c3dda775c3860a02452e1d3387b6"
+    },
+    "dataList[id=103].content": {
+      "pl": "A! Widzieliście za dnia Sołtysa? To mój dziadek.",
+      "kr_sha256": "478586209f3ca049e4dcf4c5447eefec0ebf41b7df9312f7f62ccca5d4202922",
+      "en_sha256": "c76f61c33bb0542abfc9f2b7b88e620297f550e56a22ac182a1ee4a3115a0f44"
+    },
+    "dataList[id=104].content": {
+      "pl": "Aaa, on? Czyli ma wnuczkę.",
+      "kr_sha256": "70cf968e8032208f98190620fd0c5f95c01e5420804c28b0f8c172e90324591e",
+      "en_sha256": "907ba4150c44153d23e1f2fd9ae90ae31c2898c988c23b2fdaa550a090318290"
+    },
+    "dataList[id=105].content": {
+      "pl": "Wszelako… zda się, że ani razu nie widziałem panny Mayors na zewnątrz.",
+      "kr_sha256": "235567d8de937f7a4fc2adce181ea48e71cdd3c20b9c5445dfe8bc51ed9330d5",
+      "en_sha256": "91a42e01b5beafd9ef1386366f21e419b594cc7ac949a337721ab6ca1c928a20"
+    },
+    "dataList[id=106].content": {
+      "pl": "Ojej, faktycznie. A ja myślałam, że w tej wiosce nie ma ani jednej młodej osoby~",
+      "kr_sha256": "038b65d3b75c77e096997f45f7eeffe7516b37d69d5396bd26bdf415c7c4f615",
+      "en_sha256": "6307e0aad4cd3d855840fee7eebb90dd82bda50ea94af22d19812bbc285c3830"
+    },
+    "dataList[id=107].content": {
+      "pl": "Rodion miała rację: nie dość, że nie widzieliśmy Mayors, to w całej wiosce nie było nikogo, kogo dałoby się nazwać młodym.",
+      "kr_sha256": "74462973f1e862be626a743d91b76a67ae23efbf9656d386361bc8cbab79104b",
+      "en_sha256": "eb1582e5bd24c9be44cc30ab2582478c797ea886c1289d2fe78f235cf814f26d"
+    },
+    "dataList[id=108].content": {
+      "pl": "Nawet nie mów. Dziadek się martwi o byle co i nie pozwalał mi wychodzić.",
+      "kr_sha256": "9fce83c964d660c53504672b9175af41f3f5aac20201f576fbc83378873dde6a",
+      "en_sha256": "6af71a7bc762ed247c2a807318e369191b00217eb519c415c6007fcd5fd39924"
+    },
+    "dataList[id=109].content": {
+      "pl": "“Obcy są niebezpieczni, na wszelki wypadek się schowaj~” I tak w kółko, nie uwierzycie, jak zrzędził.",
+      "kr_sha256": "c540c4543e538c38bfdbdaa8ae9d9385f5cdcff1ce513255b4d3ac3e5a8905bb",
+      "en_sha256": "a9234de2e2d1361b03713dabd14905cca948c960d44ffd2d5831f17032410e11"
+    },
+    "dataList[id=10].content": {
+      "pl": "N-no właśnie~ Przecież ustaliliśmy, że jak w takiej sytuacji ktoś będzie musiał gotować, to Meur albo Outi, nie?",
+      "kr_sha256": "7734bfe9dff57069fe134573a8c5933dd1891d9d3a7d2968e1460b2121981cb1",
+      "en_sha256": "c6fe557ffa51b0a65a669bbfc6ae8a6a4179c3c10ac026b580c69fe4cfef1c63"
+    },
+    "dataList[id=110].content": {
+      "pl": "Choć zwano nas wybawczyniami, pełnego zaufania najwyraźniej nie zdobyłyśmy.",
+      "kr_sha256": "7597c4123193962cbf943dd9b0856c04c0e6a81b177a0ab42dafa3c4a49d3392",
+      "en_sha256": "b9d5a8200bb9bd193638dfb6c7dceb42a028b15988c233ad56d3a0379d1e0bfd"
+    },
+    "dataList[id=111].content": {
+      "pl": "Nawet temu, komu się ufa, nie mówi się wszystkiego. Choć ciekawi mnie… dlaczego.",
+      "kr_sha256": "cca582282950ce5f71428f0878b297e2a2a9d202b94f2fa0aa9e5b158b4fbdd9",
+      "en_sha256": "9b7dabbeaaf9437b88ae3540816196000a0d92b57e6e5952b7513ffa47218dbc"
+    },
+    "dataList[id=112].content": {
+      "pl": "Ojej. To inne dzieciaki też siedzą zamknięte w domach?",
+      "kr_sha256": "a4c535affb884e59eb7426ce1c47e6d7e0764aca5473c4f204316629457686c9",
+      "en_sha256": "67ca49d31f9cda56e4fa1c2c58c1254d924290f7a278d7bd53b84272efd9193f"
+    },
+    "dataList[id=113].content": {
+      "pl": "No… nie. W tej wiosce w ogóle nie ma nikogo w moim wieku.",
+      "kr_sha256": "8de69f3cecdb4e840a9cf9b0e705bac5da8fda26f47dcd78d73166e34fb26b31",
+      "en_sha256": "5cd0133336f53d37a769e99cd4a3fecb6b7ce149732cd7f61c3bb883a1814024"
+    },
+    "dataList[id=114].content": {
+      "pl": "Skoro tak… to rozumiem, czemu pani dziadek jest taki nadopiekuńczy.",
+      "kr_sha256": "263c199bab869bf11773ba3b62753c902674dcb5c9273118c65c448127b17634",
+      "en_sha256": "16a28ca7184418de6c9643448f5fcbe742e6cc8cfb80c5aef09e053333ad8361"
+    },
+    "dataList[id=115].content": {
+      "pl": "To my też się przedstawimy! Jesteśmy~",
+      "kr_sha256": "0a86009cc7c83292de0846d2ae94a4573e59506d52a52f1c5b123c63a660ce95",
+      "en_sha256": "cc4b2bcc38d30706e0abb2229bbcb12e8bf9ca9fc5ab99df4f6798fe8cc137cc"
+    },
+    "dataList[id=116].content": {
+      "pl": "A, nie trzeba. Mniej więcej wszystko słyszałam.",
+      "kr_sha256": "96cb157a9bab5218ec64f257907a676273b407c29ea6531864ff00ae0d39c8f3",
+      "en_sha256": "1fa738bb9c1e2331442a27fd0b4097a15ee1a2e81158d7643a63394f59640411"
+    },
+    "dataList[id=117].content": {
+      "pl": "Słyszałaś…?",
+      "kr_sha256": "8eb24f20707fa83d96ceb823cebff65094349e09a06f9ab164ed68cd6839af6a",
+      "en_sha256": "ad2a12c9acf5cc7641d0958d957b05364d31a764599ff4d8b8b35edcef69b4a9"
+    },
+    "dataList[id=118].content": {
+      "pl": "Hę? Jakże to słyszałaś? C-czyżby w tej komnacie był podsłuch…?!",
+      "kr_sha256": "15e3277a76f0b21a4df689488b15f00ad688dfc105f5b8e0f1ccb19647e3808a",
+      "en_sha256": "a910809175f606e92b7e7714228334dd7f6ace7d6735ed7b07bde56c4fefabbd"
+    },
+    "dataList[id=119].content": {
+      "pl": "Mayors postukała w ocalały kawałek ściany i uśmiechnęła się krzywo.",
+      "kr_sha256": "346d439b486c2abaeae0fe92668d0c23ba6861615d031fb9d8b58161485e6a1b",
+      "en_sha256": "b6e5bf3df037428bda2f6dd3e86d42267b2beb9f4d8499d95c9bdc4b751d4027"
+    },
+    "dataList[id=11].content": {
+      "pl": "<Ustaliliśmy coś takiego?>",
+      "kr_sha256": "248ada36b640ae4f358e34041ed06f62d25b250c5f7b47ff8497d2b1c56e1d52",
+      "en_sha256": "41cc01e81bacb1c8b468d1bd2397c82c4eaf16941373caa4bba892f9506b4ef4"
+    },
+    "dataList[id=120].content": {
+      "pl": "Ta ściana nic nie tłumi. Dlatego słyszałam za dnia wszystko, co… hm, Don Quixote, tak? Co ona tak gromko opowiadała.",
+      "kr_sha256": "5d11d27e4da48bf6ba2f262f6ef16b0f7cb54ea1cc73b149a72a46bb57bc2a5b",
+      "en_sha256": "bc265b7aa8b89b4b33c070c0bc8aace53f8f046038c3e25f5c02202c26b7fafc"
+    },
+    "dataList[id=121].content": {
+      "pl": "Ehe, he, he… A, t-to tak!",
+      "kr_sha256": "b3167ae8150babb476d9fed28602e97dcd951e8d84233db44d730fbb5732a898",
+      "en_sha256": "2003272ef7541d6e9d78be95ee0436ff559474c71cdb35b92c8a97d2ae95169e"
+    },
+    "dataList[id=122].content": {
+      "pl": "Mogłabyś się chociaż trochę zawstydzić…",
+      "kr_sha256": "441a0245b10810a227d300d9b965d44c4d27b02b735530d184a737800f093c1b",
+      "en_sha256": "b10578be50745024902adb8d5527666e8760fa7aba013a61f4e8efdfad86bad6"
+    },
+    "dataList[id=123].content": {
+      "pl": "No. To przedstawiliśmy się już chyba wszyscy…",
+      "kr_sha256": "1c57251802627939817d75fc03b81b6493a244d78ee4c2d5b446222f66037427",
+      "en_sha256": "ef09f3091cd4b506abb553e462f82accb07e3a2745b3bc10b143319f6b80f3a6"
+    },
+    "dataList[id=124].content": {
+      "pl": "Opowieść o Fikserach, którzy karzą zło Miasta. Mogę posłuchać?",
+      "kr_sha256": "99a4fba6102a10bd2344aa40bc6780e5da80ff3cf8b85009930de6a9ad4a52c9",
+      "en_sha256": "dcf89bc5358601aa908f070bd2e10253811a78922d464979ce05eec6c920c4b1"
+    },
+    "dataList[id=125].content": {
+      "pl": "He, he, he… Ależ oczywiście! To może… ta będzie dobra! Zacznę od opowieści o najpotężniejszej, legendarnej Fikserce, Szkarłatnej Mgle…",
+      "kr_sha256": "8a21e51db7975d49723aeaaecce3527dcab989955ed467cf909440d1de1bba7e",
+      "en_sha256": "313a7a7b240547fe084e2aa8c64d38c05abb97800e905a51eae853282dfdf068"
+    },
+    "dataList[id=126].content": {
+      "pl": "Tsk… Ze spokojnego spania nici.",
+      "kr_sha256": "40f1f1cd7b34d2637f22dc50caf3b6dce13b34439d3f05231520562464bf1f9a",
+      "en_sha256": "a5377c6a4e955a8b882e75eb38f04a84b4f65248fc1fa46181c7bdcf28b856be"
+    },
+    "dataList[id=127].content": {
+      "pl": "Eee… przecież pan, panie Heathcliffie, czy hałas, czy nie, zasypia pan w niecałą minutę.",
+      "kr_sha256": "785adf5fa522cbfc5b0d12846789bd6b9c3e81c9eb0ea6c4f615505acbe79e0b",
+      "en_sha256": "1b50d66652fa61083a0f1559148cd34b5a68984a78ee62539c4f52e449bc8f06"
+    },
+    "dataList[id=128].content": {
+      "pl": "Co ty… Za jakiego tępego misia mnie masz? Jak jest głośno, to nawet ja…",
+      "kr_sha256": "81803901600725e99a1c791409e9bc2cb9b0eb7fe526c0b085329ba937977012",
+      "en_sha256": "7c51376e95ae7c8c680d7f4c6224842368a0aad053c26ca12d64bdaf7b20dd11"
+    },
+    "dataList[id=129].content": {
+      "pl": "Chrrr…",
+      "kr_sha256": "cf3475cb7b5d1ae041a9383db1c12e327a84f0d7fe4c0008bfc2bf4906a6b6e2",
+      "en_sha256": "0b72692db082ce219c3c5da3609cdab0f40dfb34f460b0cc434838fb4ea6b4fe"
+    },
+    "dataList[id=12].content": {
+      "pl": "Niepisana zasada… Po paru przykrych przejściach chyba wszyscy tak uznali.",
+      "kr_sha256": "11442e1d2b79dca8ce91ab2853859ef69aa34abcdd1b99d56fbded64b477e607",
+      "en_sha256": "fc88e2c112bfc2a69292c4b5edb2881deb32e0701c8efd09068e5bfb1cce5f05"
+    },
+    "dataList[id=130].content": {
+      "pl": "No i co tu jest nie tak? Toż to tępota we własnej osobie.",
+      "kr_sha256": "8e5e0a1aa248261d2b49c7b60aacc90ce318571661aa6a9fd736fb7e99574c8c",
+      "en_sha256": "2070273b461a1d67cc5948ded95d1d18e86c92ec620c2b60e4c7e79a3122f21a"
+    },
+    "dataList[id=131].content": {
+      "pl": "Tak się złościł… a zasnął pierwszy.",
+      "kr_sha256": "0b0bf33db74984ebf345fcaf282ffbeebb7feb6ac84f9ca2490e7fdff472219d",
+      "en_sha256": "2cc9714c5561ee8225496995745ff8f15550b7d1288a28c0ba711d6394941fd5"
+    },
+    "dataList[id=132].content": {
+      "pl": "Poza Heathcliffem, który zasnął, ledwo przyłożył głowę do podłogi, twardym snem zasnęło też kilkoro innych Grzeszników.",
+      "kr_sha256": "4a27f9429d3ed177b7573cfb6d95373cc5cee506cd19e9be3d64594448f2eca5",
+      "en_sha256": "b905718d72c7a6bcee7c16115effb0c79ab49be5141e84e1bea413fe3e3aa7c6"
+    },
+    "dataList[id=133].content": {
+      "pl": "Meursault, który zasnął zgodnie z rutyną. Faust, która po zatwierdzeniu odpoczynku zajęła jeden z nielicznych materiałowych koców.",
+      "kr_sha256": "d60ea5e6919f2d3d1ad1c696faa94b3509e6e9723a2a7436e16c193c7b9f0653",
+      "en_sha256": "bd3267e187c6dfef0358aebcdc524bf9b2813a3f58f0f01628f528eb629ad630"
+    },
+    "dataList[id=134].content": {
+      "pl": "Powoli zasypiają też pozostali Grzesznicy, którzy od wczoraj krążyli przez całą noc, szukając mnie.",
+      "kr_sha256": "5c9d1c03dce08aaea74ad988efe3eae068bd5d9ff388a9730feef0e566be003f",
+      "en_sha256": "5ed6ccfe32fc79f59e123387e8779c512594245a978e96e4a2bec31d2df4cb39"
+    },
+    "dataList[id=135].content": {
+      "pl": "Tymczasem! Fikser z Sekcji 1 Stowarzyszenia Zwei…",
+      "kr_sha256": "fe9a2f11596b67cd9597f1e41550041208d1226f3f76dae1df0f282b30fcefe6",
+      "en_sha256": "ee2f83849a03508d5053aa6e53ae6fb45fe7c0af70d18e414226aa77b7229262"
+    },
+    "dataList[id=136].content": {
+      "pl": "…Ale choć noc robiła się coraz głębsza, Don Quixote nie zdradzała najmniejszych oznak senności.",
+      "kr_sha256": "c1b8c595ae0e83332f29ce10d69faf968fdb8f14087e820bd613b1385c578f7c",
+      "en_sha256": "7cd3597046dd8eec5e155d46ba57f732696882e5db99833fc224ff4d8c176434"
+    },
+    "dataList[id=137].content": {
+      "pl": "Chyba nie zamierza siedzieć tak do rana?",
+      "kr_sha256": "13a5382983a8612cbb73dcc3153d17c18490b9b6f46ab9463ac7a13bee2cd632",
+      "en_sha256": "806c071cf9b1ff3af3db858af89663fbe5295df6cbe10aa9719296f9c196cc72"
+    },
+    "dataList[id=138].content": {
+      "pl": "Ooo…",
+      "kr_sha256": "decb39717c7903a3930dfe3f1237ec9ec04a6440dc8ac71c7d8ce64509901544",
+      "en_sha256": "58a31a14773e6889c6560a2d8eb31908f9513f0278bc774d76bc2c2e9b0fc8c1"
+    },
+    "dataList[id=139].content": {
+      "pl": "Mayors chyba słucha z przyjemnością, więc może to nic złego, ale…",
+      "kr_sha256": "d03bf6ac26d8928bf3025e6f98c6ef8a8c0352d12305bfbc6493810bcca1c2e7",
+      "en_sha256": "7a363213898ec2b3b667bcf2a6ae66ebda54363e2f62dd563249cc3650f52cb9"
+    },
+    "dataList[id=13].content": {
+      "pl": "Pamiętasz, w zeszłym roku, na pojedynku kulinarnym w K Corp.? Dobre recenzje zebrała tylko ta dwójka.",
+      "kr_sha256": "00819908d86f2170c3e9a927d96149ca7dfa0efe86ba12bdbccf4388fc7eb37f",
+      "en_sha256": "2376793d0b7994ead628658b252627fbe8f7772c3d0f74bd542cbf6be4e49239"
+    },
+    "dataList[id=140].content": {
+      "pl": "Kiedy przyglądałem się tej dwójce, zastanawiając się, czy wszystko w porządku, podeszła do mnie Amiya, która jeszcze nie spała.",
+      "kr_sha256": "5a597c1b4a9912f0f12a38a14bae78f453c21ccade56e851ee92f0ee30136cc0",
+      "en_sha256": "f557d89cd5fb4ecb1f48bba3ffc544935a869ff47a0621c51a2ad12646370355"
+    },
+    "dataList[id=141].content": {
+      "pl": "Miasto, o którym opowiada pani Don Quixote… jest pełne Sprawiedliwych Fikserów i porywających przygód.",
+      "kr_sha256": "6111a6ead38a95c0339f85f318e080d7924af3fed5adb737e6f2c7b1b484f51c",
+      "en_sha256": "355bb481849963b1f84d3970e4b0b23e31518d2b392cfd15b49b275b6d46f8af"
+    },
+    "dataList[id=142].content": {
+      "pl": "Przeżyliście to wszystko sami?",
+      "kr_sha256": "4bc16434ee2d60741c7b754578cbf48242c23449f0a74c4d7f87136efb32b081",
+      "en_sha256": "fbe822643a3d025b4afc7e302212d1fd4b7cc296960db7af669aed3b79cabcb3"
+    },
+    "dataList[id=143].content": {
+      "pl": "Nie, skąd. Opowieści Don Quixote to przeważnie historie innych sławnych ludzi.",
+      "kr_sha256": "eae26c10f41ed1cc157f486b449fc7c1248f55356fcf1c7140370821d18100c0",
+      "en_sha256": "0b0f5bc02ff842b68a09d7619c6b51f19ff73bbae00b677a4bf66503c900325e"
+    },
+    "dataList[id=144].content": {
+      "pl": "Ale opowiada tak żywo, jakby sama to przeżyła…",
+      "kr_sha256": "fe6ec7d705b4c4f270ce9fba302e83c975d2357a4f16d7033ee0de07fba3c180",
+      "en_sha256": "84498fa459387cdb43f009a23006e4b2f89b1e0226b0941be1185fbf21e6ee1d"
+    },
+    "dataList[id=145].content": {
+      "pl": "…Choć nie powiem, że wszystkie są cudze. Pewnie trafiają się w nich też rzeczy, które Don Quixote przeżyła sama.",
+      "kr_sha256": "a0d6fe37dd7dff9dc05063080c391eb8c20f17f9a26a602f3db41f5137b02bd7",
+      "en_sha256": "f54f3f12e436bf3c443434a776f2c21f29ffead05af9122d53c1283719bd473c"
+    },
+    "dataList[id=146].content": {
+      "pl": "Może Ishmael przypomniały się przedstawienia, które oglądaliśmy w La Manchalandzie, bo odpowiedziała Amiyi z niejednoznaczną miną.",
+      "kr_sha256": "a6a4b3ccbb3df69b2c2dfe4c04980ebde0079661e5e4f93a92c75a0a6cbea5a6",
+      "en_sha256": "80887ba4d7cdc722464221a92ce044c709bc6d25a7ed0e7728eaeb604489a31f"
+    },
+    "dataList[id=147].content": {
+      "pl": "No…",
+      "kr_sha256": "42234a60ee08e2aa11e600650f2fd37680d206799092e83718eb501a8a7c75fa",
+      "en_sha256": "5af35db6f8fe39ad7419a02803f002172cf4eb9530b21188e2c81497136783d2"
+    },
+    "dataList[id=148].content": {
+      "pl": "Ile tam musi być problemów, skoro takich opowieści jest cała góra.",
+      "kr_sha256": "4a29fe800905916960c44f04d3ece908e799d5acba748359e006efa69ea19463",
+      "en_sha256": "25d52da3e140777004aa9e32a5dfafdf32e4ff896043d3ef649d66eee8a45991"
+    },
+    "dataList[id=149].content": {
+      "pl": "Sprawiedliwi Fikserzy i tak dalej… Naprawdę spokojny i pokojowy świat to taki, w którym nikt taki nie jest potrzebny.",
+      "kr_sha256": "4d188cb878c42c537ca2af9c11d3b8b867af631c221d278c2358077b89b521e7",
+      "en_sha256": "e475bf08a6e38683ba82569712b2c843bb56b0406fcc6955162f4c55c3ba4fbe"
+    },
+    "dataList[id=14].content": {
+      "pl": "Eee… to może tym razem znów będziemy mogli skosztować potraw pani Outis…",
+      "kr_sha256": "f1650b1f74a1702ed6dc6f5953c087e58224869bf220c74cc079355b40b35cb8",
+      "en_sha256": "9748c8879e32eaa333d70c99daeb70c3c9db6c30a9c691cadfdc0feceff784d6"
+    },
+    "dataList[id=150].content": {
+      "pl": "Hi, hi. Może i tak.",
+      "kr_sha256": "3863ba26799133ea08170aad6cb416d59e6d6b59560b1e63ef98ce69fe4384f4",
+      "en_sha256": "ec8b2924a0851c80e114fb9c8abe40d6ee8f556395fdb3c256e72791439e2538"
+    },
+    "dataList[id=151].content": {
+      "pl": "Chciałabym… żeby kiedyś nadszedł dzień, w którym Rhodes Island będzie mogła być zwyczajną firmą farmaceutyczną.",
+      "kr_sha256": "732b83a1501d4023fdec5c3b67c363df9395cc7b1ebbd95198850184c6918da8",
+      "en_sha256": "85c591410ebd410cbfe633eaa3a15d1c9ef2f039a786e413e9f5d253377d17f6"
+    },
+    "dataList[id=152].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=153].content": {
+      "pl": "Hm?",
+      "kr_sha256": "5fce558f8c08db80d186d657c26436d9d0ea643ee91cc424b96347517d07c262",
+      "en_sha256": "b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228"
+    },
+    "dataList[id=154].content": {
+      "pl": "<Co jest?>",
+      "kr_sha256": "87cbd346b27a3c2d612e61ff1f8d37f94ebc06cfc872f8a52e36cec37489a478",
+      "en_sha256": "f0a8f55edce85efc1dd588d3336b592e6399cc1aa9b2998b447483fe54445bf5"
+    },
+    "dataList[id=155].content": {
+      "pl": "Nic… Tylko chyba na chwilę spotkałem się wzrokiem z Mayors.",
+      "kr_sha256": "ee5c522b55503bc20314dcd08d4ac684cf97b18b90fabf3c896e488f28a508cf",
+      "en_sha256": "68864d37897173fef709b9cde19ea412cf107e84c368f6015c14a548e3cf5c3b"
+    },
+    "dataList[id=156].content": {
+      "pl": "Czyżby słuchała?",
+      "kr_sha256": "2721ea803901f7f47eb35b50c5d24b1427c3d50a36e0e81eca53247ff61cd5cb",
+      "en_sha256": "fbebf81fa1645ba4101597b632506925465333449b1bc8533b805f73c714cd28"
+    },
+    "dataList[id=157].content": {
+      "pl": "Kiedy z opóźnieniem spojrzałem w tamtą stronę, zobaczyłem tylko Mayors żywo reagującą na opowieść Don Quixote.",
+      "kr_sha256": "42c462a388612eacf44b5a03090e1695e1cd150127de57da40804db14826ca54",
+      "en_sha256": "e228c2cfe99184705ee22c6e4a47b1bf0a7ea78d9f5e4d0589b1e725238aa077"
+    },
+    "dataList[id=158].content": {
+      "pl": "A dalej… co było dalej?",
+      "kr_sha256": "43d28f7c2650c4b9afddf9151a866880d0669ddbc95e9e44362019d5eab9b224",
+      "en_sha256": "a1c95d4a0eb962c7369283d1ea5c486d818c4a63de9f1f4d1afdc306080ec219"
+    },
+    "dataList[id=159].content": {
+      "pl": "Patrząc na żołnierzy, co zagradzali nam drogę, mościa pani Outis rzekła…",
+      "kr_sha256": "19fbeb2ee758a34a6dd1c5dbacc534b651deb88e51be73289514813690afe7ea",
+      "en_sha256": "7edcac2d2061a66b8792e05e80411c5cec2a430bde91cafe85720385928a8ac4"
+    },
+    "dataList[id=15].content": {
+      "pl": "Odrzucam. Mamy jeszcze wysokokaloryczną żywność, ciastka i żelki. Po co marnować siły na coś tak nieefektywnego?",
+      "kr_sha256": "9828927657efdc443f06923908be00f0b27062a9c9fb9932063414602bbcd570",
+      "en_sha256": "f3b0875683e282a0017333b09a42dcb62e76a19a0ee3ae1ac5c4cd24b10b5d26"
+    },
+    "dataList[id=160].content": {
+      "pl": "“Śmiecie zagradzać nam drogę na rozkaz pana tak marnego formatu?! Ja, Outis, nauczę was zaraz dobrych manier…”",
+      "kr_sha256": "6a012e9ea2dc653dacdc316113c9dd4e20f7e873ffd0c4bf2e015c9e8925e1b4",
+      "en_sha256": "928741d42f2ff113da08018ae0ae85c593dbc71df874998a251e4c70d086c493"
+    },
+    "dataList[id=161].content": {
+      "pl": "Ani się obejrzałem, a opowieść przeskoczyła do naszych przygód w Hongyuan…",
+      "kr_sha256": "2a8434e3c79ebfe62c0156fedbb907672c73ae1bea7ca665b3459a86f1ca65ed",
+      "en_sha256": "86e330f87a7d9116fd4b27622670e9e817bd16bce688338e20eb085f432d188b"
+    },
+    "dataList[id=162].content": {
+      "pl": "Outis, która siedziała z zamkniętymi oczami, najwyraźniej nie zniosła mimowolnych zmyśleń Don Quixote, bo zerwała się na równe nogi i wrzasnęła.",
+      "kr_sha256": "e8e91b480c201d821777aaac4a43c9272b64ec2bcca69bacff56a285977e88f8",
+      "en_sha256": "3e6fe8e105a33e68987729c9fdc89ed5d7abc9e4e9c81ae09472b80ac008ea69"
+    },
+    "dataList[id=163].content": {
+      "pl": "Cholera! Co ty za brednie opowiadasz… Kiedy ja niby coś takiego powiedziałam!",
+      "kr_sha256": "d368a1adb6e4110b6d2359402205a5d2217d7111a662e9be0e2402106d96f971",
+      "en_sha256": "ad608fba5d0d6ac9d669af0bf1b7a2de1671101e459b9b55d24580abe7ceb49c"
+    },
+    "dataList[id=164].content": {
+      "pl": "Ekhm… Może i jest tu ździebko przesady…",
+      "kr_sha256": "cf18760f9fd698754a3347549afcd8fedb0ca9df22cd9e2263f0f5aed6de04e3",
+      "en_sha256": "6bd29687df543b04e97a6cc40ee0dbd5cf747f4abefc778894536f2c3c5e8ca0"
+    },
+    "dataList[id=165].content": {
+      "pl": "Ha, ha. Takie już są opowieści o przygodach. Zbyt realistyczne historie są takie jałowe.",
+      "kr_sha256": "d15e7bf5823fd0168b79da37551bf9a851adf68751dfc68ee53cee08b10fb5d9",
+      "en_sha256": "b0831b89b95bbbfc356aff8eaeff16142655992ddf6a7023162d9a989c185964"
+    },
+    "dataList[id=166].content": {
+      "pl": "W tej wiosce, przez którą przeszła ‘Cisza’… nie ostały się żadne porządne zapiski ani książki.",
+      "kr_sha256": "1b187322ded75531706533f529b1ccf4a4867a4d8d1a5466582481d445e6bdd0",
+      "en_sha256": "c767eb638d3df11620e6d0e96af2e47c612cd0fc75d4a5e97736513826f2d3bd"
+    },
+    "dataList[id=167].content": {
+      "pl": "A ja zawsze chciałam usłyszeć takie historie.",
+      "kr_sha256": "5de970dbeb582e0f3ffd1577be853f33687ec1c7dfbd785996893dd66f0ed925",
+      "en_sha256": "c2afcb2d692e3874072c960cae9861057dcb227c6efb3f434221797e04e1aee1"
+    },
+    "dataList[id=168].content": {
+      "pl": "Iberia ściśle zamyka wjazd, ale Iberyjczyków, którzy chcą wyjechać, nie zatrzymuje.",
+      "kr_sha256": "8d035a48148b17a336a8ae7276b94df75e36dc3e3baecdbe8dfbe9be04453221",
+      "en_sha256": "c83b71f54c8f3ae595cc56a3d3bc66de0b16d8c94f4a58097823d14d6aea03ca"
+    },
+    "dataList[id=169].content": {
+      "pl": "Może… myślała pani, żeby stąd wyjechać…",
+      "kr_sha256": "6b3db1ba198d810c20e550a21afdfc76f53a69bdf706f6d417da0f5dfb5efbd8",
+      "en_sha256": "586aea61220ea7e27780bfdafb0d6f04d4b7d08e673288871bbf3a323518a17f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Musiało wam być ciężko, kiedy nagle trafiliście w obce miejsce, więc cieszę się, że wszyscy mają tyle energii.",
+      "kr_sha256": "e162516fbe236755121eac5c01107a6d1ba5f86b40893e66b6d58a38e28c6542",
+      "en_sha256": "eb8d30d4a733e000014ac6ad87bf3215a8c9f3f2e25c4bba4051f2df7ec1273b"
+    },
+    "dataList[id=170].content": {
+      "pl": "Przekroczenie granicy to nie byle co… Po drodze trzeba by przejść przez duże miasta pod nadzorem Inkwizycji.",
+      "kr_sha256": "11e3e9ba7a35b15f89c990a9bf75633789c873cd91333eede2850f3e614f22c9",
+      "en_sha256": "328abc9fdc61c2f2257551202693bb455052bd38fe9b0725f3098e2030bd4cb0"
+    },
+    "dataList[id=171].content": {
+      "pl": "…Najwyraźniej niezbyt pani w smak ta cała Inkwizycja. Dlaczego?",
+      "kr_sha256": "fe099b91775ba1e38269cf99b6a32f6744ae2253dff7d954a74268085d7c7535",
+      "en_sha256": "600524b57668ebfbb71159f9936d9a2a81b64ff1859110e8e61f31618f0bcbe4"
+    },
+    "dataList[id=172].content": {
+      "pl": "Bo ta wioska… to miejsce, gdzie zebrali się ludzie, którzy mieli dość Inkwizycji i uciekli.",
+      "kr_sha256": "e7ff0c8fe46d1596ab25a3cd14830b168990fc8b86201533090aa651e2739b60",
+      "en_sha256": "21fabecd19ca52cf05dc1b6551b1c9863deb0ed758af3748d7ee31cd5b8cf7f2"
+    },
+    "dataList[id=173].content": {
+      "pl": "Przepraszam… a czym właściwie jest ta Inkwizycja?",
+      "kr_sha256": "7de1789c7265444a3ceb03b554a553dd4642f04053b8a4d191943b946862bba4",
+      "en_sha256": "50bf26b83ae9a8523339486485c644d8384506146fd40324a36cd93aa3045c9f"
+    },
+    "dataList[id=174].content": {
+      "pl": "Sinclair zadał to pytanie z zastygłą twarzą, jakby słowo “Inkwizycja” i to, że ludzie przed nią uciekli, coś mu przypomniały.",
+      "kr_sha256": "807fa1c749b2675f3e01a43804fd5f1438a937f7853c5a2ead99dbd4f952d6ef",
+      "en_sha256": "83bcc32e976bea1244feee926c4936bb0fbe8fff23a4f1e89cb137b77078ce1a"
+    },
+    "dataList[id=175].content": {
+      "pl": "Pewnie przypomina sobie Nagel und Hammer z miasteczka Calw…",
+      "kr_sha256": "cdc5978a79d11275c3dc32fde53b165f7b58aaf9c3f46cea297c936a55a670d2",
+      "en_sha256": "dda9d397dddc8cc203187bc594227c4b81bef66cb667a10c53343c22c3982296"
+    },
+    "dataList[id=176].content": {
+      "pl": "Doktor Kal'tsit mówiła, że Inkwizycja przejęła władzę, kiedy Iberia pogrążyła się w chaosie.",
+      "kr_sha256": "4d6f7e61d42728fb279b43b704c2db196c100e5429cd1c3199274a7e5eacda42",
+      "en_sha256": "af9432e377185c86870ae18f5299254fec8b4efa38c44beb28299fade9e0424b"
+    },
+    "dataList[id=177].content": {
+      "pl": "Że jej sędziowie to obrońcy Iberii, którzy z mieczem i lampą w dłoni strzegą iberyjskich miast, gdzie nie ma już prawa ani porządku…",
+      "kr_sha256": "4d1765f2d1ea51c1823ea63315d967abee8fa677105f852f88c490acf7428491",
+      "en_sha256": "107444a81059b71d1247555234dafa6d858a1787fa1087cd0c0bb8b236e2b249"
+    },
+    "dataList[id=178].content": {
+      "pl": "Eee… to chyba dobrzy ludzie?",
+      "kr_sha256": "e12e24ed8fb7416cd476a8e314576fc4d447348cc0b0b80674b5f82121dffd5a",
+      "en_sha256": "d41b9b2d3f709fa05b3c7ccdb9fdf9f72bd6e6b42c86e431876dd3f337aefee9"
+    },
+    "dataList[id=179].content": {
+      "pl": "Tak. Dobrzy ludzie, ale…",
+      "kr_sha256": "4158d766d1a1c934a5244ed709ab3a33489811d477b986fba7b369c4acd00220",
+      "en_sha256": "9553256da76f8c2f25c9d3409b732690476162ee9358f4f12f626c3f0208e773"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Pewnie po prostu przywykliśmy. Nie pierwszy raz lądujemy nie wiadomo gdzie.>",
+      "kr_sha256": "d58c54559901efc45371ed979e3efcba883eb101a3cb834baaa8e6e060418c4d",
+      "en_sha256": "1f93e71da671957bec82168a20bd1cf82cfd99616b145d96e391bd2efd66a148"
+    },
+    "dataList[id=180].content": {
+      "pl": "Kościół Głębin.",
+      "kr_sha256": "bb9a921bb87293cdd6f867610d1035ee1f44f27cd6c216a4a14c265e03505ecd",
+      "en_sha256": "4c30c91bf09688ec2a623eed27295b38c0831811c094d9ce319358af14d75701"
+    },
+    "dataList[id=181].content": {
+      "pl": "Jeśli chodzi o tę organizację, która czci Seaborny… Inkwizycja nie przebiera w środkach.",
+      "kr_sha256": "7146c03851b276d691c2bf6fcafbb0ccb02f897b6920daf246d6994ec6670f0c",
+      "en_sha256": "bef8c3932f9c520ba0088b33ecc0ff15cf0caecd633311b2ffe352a7b22df018"
+    },
+    "dataList[id=182].content": {
+      "pl": "Cóż takiego! Istnieje zgromadzenie, które czci te potwory?!",
+      "kr_sha256": "8d7552caf696bcd790bf6e32f3d7e6c0a7962bd200a09caea2d88e45c58bceb0",
+      "en_sha256": "748132e084f32cf2e65f2235a85ea5dbd86715a1f7fa300e4cc7dbf8366173d4"
+    },
+    "dataList[id=183].content": {
+      "pl": "Sekciarze wszędzie są tak samo gorliwi.",
+      "kr_sha256": "9931ff540fc481eb4fe16b608bea2304c8fb8187ab2ec204c4f91db38930cff3",
+      "en_sha256": "4684015f545d2cb983a89b718a129a6c6a2fa7b09c77d30e729b1f399b8bc797"
+    },
+    "dataList[id=184].content": {
+      "pl": "Ludzi, którzy wierzą w złe rzeczy… chyba wszędzie jest wielu.",
+      "kr_sha256": "c255f1649a122e374c400c0b8aaf6942c0e9416ac51e3b96c9e553c0830a7b8d",
+      "en_sha256": "ad10bdf09720525e0dc881d33725cde90a08c6c7e5ac0258a884d7953325403b"
+    },
+    "dataList[id=185].content": {
+      "pl": "Bo to przez Seaborny Iberia tak wygląda. Dlatego zabierają każdego, kto choć trochę budzi podejrzenia.",
+      "kr_sha256": "42eb49e8888b939230eb0b263a354c6b92f2d35c80d3eaae858d3426cbfffecb",
+      "en_sha256": "accce393f7da0db557b616f75082f27da3fa1069aa0d8807ccb2f84ce16f37af"
+    },
+    "dataList[id=186].content": {
+      "pl": "To z powodu… Seabornów Iberia jest w takim stanie?",
+      "kr_sha256": "eccb60b1fa9559ebec46aeb2b6ba8d540ba2958fd726c5d552fd16eaaa440726",
+      "en_sha256": "bb204995afe2d851437a5ea530cdbc461c7ad994c2d346306e0ef9ffc372db53"
+    },
+    "dataList[id=187].content": {
+      "pl": "Przez nie…? Kłopotliwe były, ale… nie wyglądały na aż tak silne…",
+      "kr_sha256": "e28054a235c5d8e396fdc3bcf89d3d5321ff530971ab92dde91635f2add4d3f0",
+      "en_sha256": "7e26daebd9b2f32cd34379c598b9a0b13497a0f88cf5e5d16463b1eb49cef013"
+    },
+    "dataList[id=188].content": {
+      "pl": "…W każdym razie, to też wiem tylko od dziadka… ale podobno Inkwizycja, tropiąc Kościół Głębin, straciła wielu niewinnych ludzi.",
+      "kr_sha256": "f370d68d0fa532d9771904df29139dc2e76e5756424eb706b005f9aabc453d2b",
+      "en_sha256": "ec1da8229a992f6402ef1026ea6957f3ce7e302d68da9bc81a14995581e29dd7"
+    },
+    "dataList[id=189].content": {
+      "pl": "Jakże ci, którzy winni być sprawiedliwi, mogą dopuszczać się tak niegodziwych…!",
+      "kr_sha256": "3beeba0c06d9fc348ed4edd1f31fa212ec58fd826d1d0a23c2d7eae855ee93d8",
+      "en_sha256": "7a66322434e1eec3a5c118df27eee6c087ec453f4dc7d7d8e9fc0b1062472d25"
+    },
+    "dataList[id=18].content": {
+      "pl": "<A, właśnie… Amiya, udało ci się skontaktować z twoimi ludźmi? Mówiłaś, że się rozproszyliście.>",
+      "kr_sha256": "43be60d180e5133edbcd26bc9cafd4e97f9b283669d660dcad703851bf132eba",
+      "en_sha256": "f42dc64bfc24ee58f9ecbe858018965ce75dda4a9dc82978e11e0622aa1ecbb6"
+    },
+    "dataList[id=190].content": {
+      "pl": "Racjonalny wybór.",
+      "kr_sha256": "f99b8f067fe5315d50243e29197539f9bd97dcd7f07bc25a9bdaa9cffec45c81",
+      "en_sha256": "51f5c09fb82450c2206bb771b88dae0415088ea0c730ed9e90d81d4bc464a3c4"
+    },
+    "dataList[id=191].content": {
+      "pl": "Ale… dla życia mieszkańców musiał to być oczywisty czynnik ryzyka.",
+      "kr_sha256": "f892fafe6b9cb68482bf779786561f0de2bf3e61c990e9fe71fb713fd529a37c",
+      "en_sha256": "e9c50056c5af97bbcf21e62641baaddf9617a8cfd436a6b0d47abff44b9ba19e"
+    },
+    "dataList[id=192].content": {
+      "pl": "Tak. Słyszałam, że zginęła wtedy cała moja rodzina, oprócz mnie.",
+      "kr_sha256": "341dd813b4d1b59e69332cb865f48ad1fe6a42c2507f6887836cf8ab47e6e7d7",
+      "en_sha256": "031c99c664eea27f5344df7839f7ae608aef7be2c12aa055a06be96c61a850db"
+    },
+    "dataList[id=193].content": {
+      "pl": "Zanim mogła pani mówić o tym tak spokojnie jak teraz…",
+      "kr_sha256": "15dc9e39b8f05cd8c1fadc678dbccb8804ff9b9ac375c82cef5bcade649465dd",
+      "en_sha256": "de90f1504baa10aa2a94fc67f4fe066c50adcbe3aa6f91937648b25bdcdec269"
+    },
+    "dataList[id=194].content": {
+      "pl": "musiała pani przejść naprawdę ciężkie chwile.",
+      "kr_sha256": "53b949d37a054331dbad8d2f4e492de37b5db7ab87b203453c9dadc56f18b400",
+      "en_sha256": "b543de7db00b25afaee32d1dca36db96e0dd37287fc3c86d9ce845bd371a2bdd"
+    },
+    "dataList[id=195].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=196].content": {
+      "pl": "Dla Iberii Inkwizycja to bohaterowie, którzy przywrócą jej dawną chwałę, ale dla dziadka byli po prostu kimś, kto uprzykrza życie.",
+      "kr_sha256": "8b466977d4daa9fef13605301ee968d9088a9987325f90de9c6b7d3e1bfdeb0b",
+      "en_sha256": "112e6989f75121f2cd2a091982a03875ee076238fe05054627e90f96aed0e111"
+    },
+    "dataList[id=197].content": {
+      "pl": "Dlatego uciekł aż do tej wioski. Daleko, gdzie nie sięga wzrok Inkwizycji.",
+      "kr_sha256": "f281aaace42094dff95b0455918126de1f437a4ac5bc532315ab469427a59386",
+      "en_sha256": "59aeba8909b325df521d2824b5039453d789fbb5e1f606ebba8fbd5b724c45da"
+    },
+    "dataList[id=198].content": {
+      "pl": "…A-ale miejsce, do którego tak rozpaczliwie uciekliście, jest takie… hm… że tak rzeknę…",
+      "kr_sha256": "f4d38cd5077288fe65632a92061028aff4a762417867d0925b883210f29ea3be",
+      "en_sha256": "b0dad187e0c5d310131281ad5dcfcefc479b4dccee20816ab1ebc734d275c55d"
+    },
+    "dataList[id=199].content": {
+      "pl": "Nędzne?",
+      "kr_sha256": "4de53c1e1a20f01056bbab339690c93ff5e2a5e39c86c1804a2973e23d4804e9",
+      "en_sha256": "134f74bd2863f9f0ebedf75b3462df79684d51d9420c564c79fe345c534182e5"
+    },
+    "dataList[id=19].content": {
+      "pl": "Amiya pokręciła głową z niepokojem.",
+      "kr_sha256": "85154525540b85b7baf181d2afaca69accba205fb5df012d6fbf606801d3e1b9",
+      "en_sha256": "7f9044302db3b3f3f8d2fb528fcdcefb8efc11999be51967c291b6e5bd30c971"
+    },
+    "dataList[id=1].content": {
+      "pl": "No… gotowe. Zdjęłam materiał z okna, więc dym będzie miał którędy uchodzić.",
+      "kr_sha256": "2e06281a4cf99c58810a7a4809dd466762727bd0b5980e336548606dd9e74fa1",
+      "en_sha256": "18b3d0a9b9c9ace6b06181ffecca538e479ea0ef8b38a802aaa94a353e8e86d7"
+    },
+    "dataList[id=200].content": {
+      "pl": "Czyż nie jest…",
+      "kr_sha256": "a9444f1856ec855e404027e19e849c918c52c5a65d2e51dd42374a58d675fb28",
+      "en_sha256": "7076b482e8216246451c8ca32f9f738cf218de141ed87e6f3a2f0803c14ae8c7"
+    },
+    "dataList[id=201].content": {
+      "pl": "Wiem. Ale jak się tu trochę pomieszka, da się żyć. A dzięki wam otworzyła się też nowa droga.",
+      "kr_sha256": "f872e1c7dab2464caf29e48b4377d00fb2cd47eff56d7243455b7aa751b09b24",
+      "en_sha256": "48bdb19d2d64487acf7d472662e3b9a6bf341ec6e3d479fd34d4f4709af3a755"
+    },
+    "dataList[id=202].content": {
+      "pl": "<Nowa droga…?>",
+      "kr_sha256": "0b74d050928a9c7f396a58c00c269add1805603f7b98c0b0fc86cec6fc5cd5a1",
+      "en_sha256": "85d91a588e9fdaa654d0399e3cd4456e8b3a19705bf985726c5250531a96ce94"
+    },
+    "dataList[id=203].content": {
+      "pl": "…Robię się śpiąca, pójdę spać. Jutro idziecie naprawiać statek, nie?",
+      "kr_sha256": "341d18b96a65604130cc842863b989413b85a5ac5f1337947d714a621cbe068b",
+      "en_sha256": "3cc7bbf8b7bc98de6266d15db3538ca852f0799ef01a5deddf61ff21e273ec4f"
+    },
+    "dataList[id=204].content": {
+      "pl": "<Ta ściana naprawdę nic nie tłumi…>",
+      "kr_sha256": "d5a9c245a767c74ef67587e425a011ee7d54b5551d327a9340d3ac4be6178568",
+      "en_sha256": "d79742ba836fc65319a9c9fc4f9ba5b6fea2cdbc1c9d2bcd7e5f18d8c730e8e7"
+    },
+    "dataList[id=205].content": {
+      "pl": "Fajnie się słuchało. Chciałabym jutro też z wami pogadać!",
+      "kr_sha256": "884e816848e97c18badf0906b2a00e37491d8e691d353f33eba7d36c51674c1c",
+      "en_sha256": "f29efc9949c4b86f39e40f4b3194ea8a0d8b99837dc37fd9ac86100e90564148"
+    },
+    "dataList[id=206].content": {
+      "pl": "Odprowadziłem wzrokiem Mayors idącą do innego pokoju i razem z Grzesznikami, którzy jeszcze nie spali, położyłem się na cienkim materiale rozłożonym na twardej kamiennej podłodze.",
+      "kr_sha256": "513ce588523f73a21f6dc0992cc133a7479ac4941387666b38c2570703ea08d7",
+      "en_sha256": "209bd08d03765eb73e57eb7d945f4d122043edd25e1ce541a39692bc7cae09df"
+    },
+    "dataList[id=207].content": {
+      "pl": "Zagadkowy świat, który może nie być ani Miastem, ani nawet Peryferiami.",
+      "kr_sha256": "8184b0842e8a344541caee3e21498cbc09990e00c112620c04e0e1acec4968de",
+      "en_sha256": "d6f9f5c68a155ab3b69738878ac2b189f3fe9482a1c15530425867070490a7d3"
+    },
+    "dataList[id=208].content": {
+      "pl": "A jednak… ciężkie życie, jak się zdaje, wszędzie wygląda tak samo.",
+      "kr_sha256": "20b7ce18e03b3e2361dcec4ac456092ed9917b5577d70ff7164945967bbd61e9",
+      "en_sha256": "4bc5679b6e8ea3e8c1b0f70fa943567baa7fa4e87b9725da04f98448a2a61e53"
+    },
+    "dataList[id=20].content": {
+      "pl": "Może zgubili sprzęt łączności albo stało się coś innego…",
+      "kr_sha256": "805becde83a90fd8a32cd2d370e92ee43a320fda6bdf40bd6731e18a1d9e2ea1",
+      "en_sha256": "7368cbe52a7de7796ab27543d504504209e7c3649c06d0bcef2828c015911893"
+    },
+    "dataList[id=21].content": {
+      "pl": "<Mogą być w niebezpieczeństwie?>",
+      "kr_sha256": "fda21a1a264fa057d0917a2596040b1dc29cbceca2be3e6c2fd832423fdf34e9",
+      "en_sha256": "11049ed98c077a4161964aac738bf8562f7b9940661f191aa65df34313ae802a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tego nie wiem, ale… na pewno nic im nie jest. Ani Doktor, ani doktor Kal'tsit nie dadzą się łatwo złapać.",
+      "kr_sha256": "d5f3fd8c5e08b615d6d20b4fe65650203fc34807d6fe41a9430b8219b5c42f9c",
+      "en_sha256": "bd270bfeb35ee9aee5b2e1d51906d33ed00490d8a3973af9415ef63e606cf871"
+    },
+    "dataList[id=23].content": {
+      "pl": "Hm… od dawna nurtuje mnie pewna kwestia.",
+      "kr_sha256": "d4a71a7d764b59ef8516c76e523d1e0d83758f6f97a355126e16d043fa904160",
+      "en_sha256": "b4d84b84d668867c31a824a997b6dc972e6d1fa763241a884172b6ca780ec89e"
+    },
+    "dataList[id=24].content": {
+      "pl": "Firma to z natury rzeczy zbiorowość goniąca za zyskiem.",
+      "kr_sha256": "8c84e3dff5309947bc7d17f200273a678c9ed20f8125a0aedbba8356202b5cd1",
+      "en_sha256": "f750d6b5ce8389537144d444fc722b59e7a5144a62524c51300454d0a01d0d5e"
+    },
+    "dataList[id=25].content": {
+      "pl": "A jednak to, czym zajmuje się firma panny Amiyi, zda się bliższe organizacji dobroczynnej niż firmie farmaceutycznej. Kryje się za tym jakaś historia?",
+      "kr_sha256": "64d438b98dd8084cd084c046ed85bd68713b28f3f1492346687ac9193bc2dde4",
+      "en_sha256": "0d668fba1633ace6c6dbbafce48e5a193154d66302f267a3a993a08b250228d9"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ach! Mnie też to ciekawiło.",
+      "kr_sha256": "67af011c39c1201f5e642bc08cc06c08474fc2c646387b91a6f269ae59fe74b9",
+      "en_sha256": "67ed85adbffce8e39a09f4c8042b221e9cb1ccb654d846eb3ffa007180a68012"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jak to się stało, że firma farmaceutyczna Rhodes Island zaczęła pomagać ludziom.",
+      "kr_sha256": "cb85627c27ca8859a26c5d0248a8c0f444fc2d12242e9190a6f31675fcd5f7b1",
+      "en_sha256": "94a97e353aa50a9a567106f45ad2d1774173ce2a95c77fb735e50bb12e12ad3c"
+    },
+    "dataList[id=28].content": {
+      "pl": "Na słowa Hong Lu przychodzą mi na myśl niezbyt przyjemne rzeczy.",
+      "kr_sha256": "72e3291fcaf33258b8cfd0c8e470642c6f1d827d946d3def38c822a985a99e52",
+      "en_sha256": "f9499a948b66dcd512342fe1596487d1f1f711dbc3ae02b723b03069804901f9"
+    },
+    "dataList[id=29].content": {
+      "pl": "Łzy wylewane bez końca w obliczu nieszczęścia i okropne eksperymenty, splamione chciwością, które utkwiły w wyobrażeniach Hong Lu.",
+      "kr_sha256": "017ab069c48bf492173e6cd70a2538832ee2c522b92b90d3c7eab2a2f786aeac",
+      "en_sha256": "c95b98528128e7ce87fc26c8744fb3c5633f2c80655bf4b40e770160320abf1e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ale numer! Drewno było mokre, więc myślałam, że będziemy dygotać całą noc, a tu proszę, pali się!",
+      "kr_sha256": "e69f3c9b37ec4566084b32138dbc183ebf16ee1ce9dacba760665d8c0275650f",
+      "en_sha256": "f4a351a9d87f60f934977503a5d1e3c20632c851caaf0c128eed6044b48e78ec"
+    },
+    "dataList[id=30].content": {
+      "pl": "Firmy farmaceutyczne, które widziałem, zawsze bardziej niż na leczeniu zależało na zysku, jaki można z niego wycisnąć.",
+      "kr_sha256": "9c75ee0b097a61a4607972b7c529aac180acd83895e239da9bdbeead99ed8f0a",
+      "en_sha256": "f55243b43a2a9858af61050b1860568e3a3f947f8d23411fba8031510bee1d40"
+    },
+    "dataList[id=31].content": {
+      "pl": "Wielu ludzi żyjących w Terze… choruje.",
+      "kr_sha256": "ec0db3000d5da4eb401e0e732964f77b3d54c0cfb9b1d194fa15b00c5fc1ef81",
+      "en_sha256": "56a51c77f61823bcf9aa447f08e64bde83a7773a89f07af724610402aef9f84f"
+    },
+    "dataList[id=32].content": {
+      "pl": "To choroba, w której kryształy powoli zżerają narządy wewnętrzne i w końcu prowadzą do śmierci.",
+      "kr_sha256": "a1802f389d61409f490f1115d99089a9f84a80a1b096ff76416366f89b18435b",
+      "en_sha256": "dd773e2659b1cf753a0d156b59ff2f396c4317550f93f968b68456a3d2b399c8"
+    },
+    "dataList[id=33].content": {
+      "pl": "Choroba kruszcowa.",
+      "kr_sha256": "3c0985ba1ca064449f7225fbdd238b7743f1b428952f7e0801972c09225d5e72",
+      "en_sha256": "61765733ef015b80ebd54110f2218c0fbc80037b578966a9a942525952339f38"
+    },
+    "dataList[id=34].content": {
+      "pl": "Amiya pokazała mi wierzch prawej dłoni, do którego przylegało coś na kształt czarnych kryształów.",
+      "kr_sha256": "f90e510c9ed826c57d58e17286731a5678dfa70ca5c93f745704aeb72394eb4f",
+      "en_sha256": "cd9e2216877f8ea01308f4377512a73c673e445e99645414383ceb4d70724c40"
+    },
+    "dataList[id=35].content": {
+      "pl": "Przywodziły na myśl wszczepy, jakie robi się w Zaułkach H Corp.… a jednak w odróżnieniu od nich było w nich coś złowrogiego.",
+      "kr_sha256": "9f7186b1fa5059480a992df89199bbadcac730dac0f2f8292f503e6b8551a3a4",
+      "en_sha256": "e126bae760533cde6e4ede9b04d58b415049ad85a8fab959ea11cd755164f288"
+    },
+    "dataList[id=36].content": {
+      "pl": "To okropna, bolesna choroba… i wciąż nie ma na nią lekarstwa.",
+      "kr_sha256": "69760d03a92a5eb0778ef6bdcfcd6f699461d487222d897ea120810975dd72f0",
+      "en_sha256": "c05966c9f29ad3c224d60597f54f75c0e0a95614a0e9e6a24e3faa40bf77946a"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ale… największy problem leży gdzie indziej.",
+      "kr_sha256": "78f5762014dcb48caf3789404ad370a83fb415cfe073f1f6f62e98db45cca390",
+      "en_sha256": "6cffc3bfecbe4f1e4206e8d6885a0d27e5b73bd83d3702f41dd0ba797c22ae05"
+    },
+    "dataList[id=38].content": {
+      "pl": "Istnieje problem większy niż nieuleczalna, śmiertelna choroba?",
+      "kr_sha256": "806a84fde38bead71567dabbbd061ffe58591234028c937e5b61dfce521d4bb1",
+      "en_sha256": "3c0af442edc630c86c3e7b8b5b6458c034389bac3785e0b584a391ed0c204971"
+    },
+    "dataList[id=39].content": {
+      "pl": "Tak. W zależności od regionu wygląda to trochę inaczej… ale w całej Terze zarażeni są powszechnie dyskryminowani.",
+      "kr_sha256": "8c4bf322cb691a5b43f1c6e0856086020f321cda9b10341eec5bf7743c7cf700",
+      "en_sha256": "d2a70cd0cf3952b547dcddba02ce3f7cf87385d0ffd041f84e775a7b50392ba8"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jak się pod spodem podtrzymuje mały ogień, aż drewno wyschnie, to w końcu się zajmie. Tyle że trochę przy tym dymi…",
+      "kr_sha256": "a70ef9dd72f4cabf2b952dbe10684c89fb7423b61ce4339d805f27aa2efccc43",
+      "en_sha256": "bfaa87ec6066d3c18d263d124d0fcc232b21ce71fd02135e4a87c58328d2687f"
+    },
+    "dataList[id=40].content": {
+      "pl": "Zda się, że spotyka ich niesprawiedliwe traktowanie.",
+      "kr_sha256": "d1a8ecfca34bb6de12b140d0350298ab1463f84dc75dee86a3a7704cd7f578fb",
+      "en_sha256": "e37c42c7668a4cba5e30a61790beed99c32b193d9a8a393cb984cef85ddf15d8"
+    },
+    "dataList[id=41].content": {
+      "pl": "Yi Sang odezwał się ostrożnie, z posępną twarzą.",
+      "kr_sha256": "bd6044b65e689c259c17cd7f9198cd6ce787b2c58db88328ac84b7f44b925b84",
+      "en_sha256": "c89537e31bdd30acf3d12a2b840e929753038b5ca0f37111ae379b9a00be9db4"
+    },
+    "dataList[id=42].content": {
+      "pl": "Żyją w zapuszczonych strefach izolacji… a czasem padają ofiarą rzezi.",
+      "kr_sha256": "6177d73aab0cbd965d81c256be85d119364962a4cb742a3a808aa3e7ef584321",
+      "en_sha256": "380eedbc9f54f6705e9254a7e9f60cea4d98c77effc826b587d5224b10e9f74b"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Proszę wybaczyć śmiałe pytanie, ale czy ta choroba jest bardzo zaraźliwa?",
+      "kr_sha256": "c759345df417e68ed61f9ecc2e194cf091c737c87261ee9d54460e1ba8ad1bde",
+      "en_sha256": "047166ac0ed968b4b22b7e171a34703e6d75c195f8c7ec4db70a1ffdbb5b2e03"
+    },
+    "dataList[id=44].content": {
+      "pl": "W przypadku żywych organizmów, przynajmniej jak dotąd… nie odnotowano zarażenia przez kontakt.",
+      "kr_sha256": "0f622b32abe8155e02511ba75678888e5bb11f9ce1543ab7b8a6803a7f1fedb4",
+      "en_sha256": "81f89765f8d10c49c8a8b70cd1027578262af8cb0e1d5cda02f37f43287a4540"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ale… kiedy zarażony umiera, kryształy na jego ciele się rozpadają, a unoszący się pył, o ile wiem, wywołuje zakażenie.",
+      "kr_sha256": "960f8da5acf261c1bf6aaa1fbda1afcf2f2dbff20dfd10ba6306baca23dad7fc",
+      "en_sha256": "f035c5207c31a923be5bad0dd86aaad733a0c6831a06f23c55062f1cf17963cb"
+    },
+    "dataList[id=46].content": {
+      "pl": "W takim razie ktoś, kto prowadzi zwyczajne życie, nie musi się chyba obawiać zarażenia. O ile nie przebywa na polu bitwy, gdzie ludzie padają jak muchy…",
+      "kr_sha256": "90de882b4a82ebfcc68942582d9c7b35cb5da8039c953120e6928879f79ded7e",
+      "en_sha256": "9a19f301900e2b22068732fd6e3f396e61686021bab05a87d013729c46e2dc4c"
+    },
+    "dataList[id=47].content": {
+      "pl": "Eee… to chyba w zwykłych warunkach nie ma problemu?",
+      "kr_sha256": "7282c4fff15276e54de0c7ea656b0f9cf015336571e6eb26c1cf35a1f4ea5d65",
+      "en_sha256": "928487ff488a2ba8da099436290739a0efe7113381e6201debdc49676e7125ab"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Na takie rozważania jest już za późno.",
+      "kr_sha256": "f91205e4c117063f33e2a7e11cae1f739c244ff0939c7ccede1c6aef6293c874",
+      "en_sha256": "47454d59decd0f7505bcd339bdc9273e7a23b1d006dd4326f8b345f66b32858a"
+    },
+    "dataList[id=49].content": {
+      "pl": "Jak ludzie raz nabiorą odrazy, to dla logiki nie ma już miejsca.",
+      "kr_sha256": "729626981656ec40d057dca2bfee84163683d509e32a35da32410d2476557085",
+      "en_sha256": "0e3f397e3e13480605debd2cc12ebbed18073e4bf19e6a895f03a29574dde532"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Widać, że w przeciwieństwie do pewnych tępaków przeprowadzała już operacje w terenie.",
+      "kr_sha256": "099a0c0d9d5d18b4a7091bc2e40971e5b9d9fd673bbe256ea8150df1e342c8dc",
+      "en_sha256": "b2dc63a7dafe88f4b2c776a69eb97f6f866345278d27b51aed465ad5cd6d395e"
+    },
+    "dataList[id=50].content": {
+      "pl": "<Czyli celem Rhodes Island jest…>",
+      "kr_sha256": "b20f36ad1e50be816259a12561113b7bd1fefa3e368195aa63a3f4ff1f723f57",
+      "en_sha256": "7c3240c4d8ca73fc237f55fbdc2142267814830f7e0acc5069974ece2ab0b0a7"
+    },
+    "dataList[id=51].content": {
+      "pl": "Tak. Opracowanie lekarstwa na chorobę kruszcową to jeden z naszych głównych celów, ale…",
+      "kr_sha256": "34faba7fe31753928d4bc1814ae4500ad5914cf57daceb08d2e8ffce205a9358",
+      "en_sha256": "c591d1c1bdf52669d099b3a33789fd64fbc40fffea9e62de86a75399b5d24603"
+    },
+    "dataList[id=52].content": {
+      "pl": "Myślę, że ważniejsze jest, żeby zmienić położenie zarażonych.",
+      "kr_sha256": "00be637ec4bb5a75d5d91391f0860bef3189c836d9eaebc7e71637bd6f5c15d4",
+      "en_sha256": "527b6ac76ff77ff64160848a6ba96a85595de59f58f07a1560ae30291f9fc840"
+    },
+    "dataList[id=53].content": {
+      "pl": "To będzie ciężka droga. Ale właśnie dlatego… tym więcej ma sensu.",
+      "kr_sha256": "7c9af025a21e6b4eb1e8fa0ac42a690bd288709e79f1149f583973611e387f39",
+      "en_sha256": "fde878591de6a0fd0339de07577fb32c42d2b6d996611c0ca5c9a608d7d63e4b"
+    },
+    "dataList[id=54].content": {
+      "pl": "…Bardzo bym chciał, żeby cel pani Amiyi kiedyś się spełnił.",
+      "kr_sha256": "3fec15d5eadd37395a828c0b0fa6772f1b9a52f15534d75e7a8d9b3d6f32cb56",
+      "en_sha256": "8dce661bc1bec087b6643be050f056a473147229647025b3218f84e96c06f24e"
+    },
+    "dataList[id=55].content": {
+      "pl": "Chlip, chlip… Słuszna to mowa…",
+      "kr_sha256": "ad49c6f8d275837f6e2862e5556ca585af00fa27653db1049499627b007e5b12",
+      "en_sha256": "34a378fc96995813b4c7872233763ba883cc2cc68d07021b7166001232294439"
+    },
+    "dataList[id=56].content": {
+      "pl": "…I w Mieście, i tutaj dzieją się różne dziwne rzeczy.",
+      "kr_sha256": "2a7a0c84a8c6983be796d82b6e0fda0e19146afec96056b4a3e7d96392fd92a8",
+      "en_sha256": "1f1ae95b9d1d094c01848bcc89537c0e8bef5871223dc73cd522548ef0d1556f"
+    },
+    "dataList[id=57].content": {
+      "pl": "A wasz świat… to całe Miasto, jakie jest?",
+      "kr_sha256": "c7c1fa2a018fc4f763380520eb3a2464d16a873ac71afd9e31fe0b441b6c1b62",
+      "en_sha256": "0a1d4ed1513d9768d3789823eed2a33fadd5963643230f74a2f54c4e186f143a"
+    },
+    "dataList[id=58].content": {
+      "pl": "Jakie właściwie jest Miasto…",
+      "kr_sha256": "229677ee3f67ef7f8c1e606386c5864486ebcb89dd68c86d94a38cc6ffc452c7",
+      "en_sha256": "5ff1e7caba01ca8fe89ed07dc0fb4aee0366c43750966de02b06a7d92bab9fcc"
+    },
+    "dataList[id=59].content": {
+      "pl": "Miejsce, gdzie trzeba przestrzegać mnóstwa niepotrzebnych zasad…",
+      "kr_sha256": "76db8475b362f278823e58f7ee7c2ed58fde21c890fd89a9fc5b6568cf3bc946",
+      "en_sha256": "3f3540621d51b8617d877aec4cf5d480555cbc0104047ba2c7b472962bf686bf"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nie godzi się tylko korzystać z cudzej pomocy! Z żelek i ciastek waćpanny Rodion przyrządzę wyborną specjalną zupę Fikserską!",
+      "kr_sha256": "a65835ccf13da51035d11140a52a7723e40a9b04d5f7a2e573fa54891d58be4a",
+      "en_sha256": "2afd9c26a3ff311cd9bbf0539e4dd9a0ab54ac0457c2001d030e04aeed251aeb"
+    },
+    "dataList[id=60].content": {
+      "pl": "Miejsce, gdzie za każdym razem, kiedy myślisz “No, to już przesada”, widzisz coś jeszcze gorszego…",
+      "kr_sha256": "fecc097a798b1b7d1f4112b2a46870c36cd0df82ecff259bb3da0a584a58f4aa",
+      "en_sha256": "0848ee108c8c6bc22533f5ee4145d926a84eaf465cb4caefd84b51703aed22da"
+    },
+    "dataList[id=61].content": {
+      "pl": "Miejsce, w którym choćbym się nie wiem jak starał… nie znajdę ani jednej dobrej strony.",
+      "kr_sha256": "1ada659af6f02d0dbfb0177e69baa2981a1ae2952005e530385ad7d1a59e73d5",
+      "en_sha256": "2ce002ff0c983bdd882100fc4be9ea76b6e5a4f291b3776284935d5006f90c64"
+    },
+    "dataList[id=62].content": {
+      "pl": "Grzesznicy najwyraźniej myśleli podobnie, bo jeden po drugim zaczęli rzucać niepochlebne uwagi.",
+      "kr_sha256": "1ca885cddf02e64b7b07fb3e2fa6d34126225f65e47320269dd3ff91979e69d6",
+      "en_sha256": "2072c7df52a4906bc9dafbd43cadfb86b2cd3bdb56ba778db94ff5ea9d5d78c3"
+    },
+    "dataList[id=63].content": {
+      "pl": "To miejsce, gdzie jak ktoś żyje z takimi miękkimi uczuciami jak życzliwość czy współczucie, łatwo dostaje nóż w plecy. Dobre uczynki w Mieście zwykle nie kończą się dobrze.",
+      "kr_sha256": "535336466a7b16fe6c6c0d6169a05df810b4ad88662b32bf9a0c6cd3557b5ffb",
+      "en_sha256": "8004cbc83690cbd7b5300f00a25f36368d73284bc45fbae854f81cd387731496"
+    },
+    "dataList[id=64].content": {
+      "pl": "Zasrana dziura i tyle.",
+      "kr_sha256": "9a81046c6b476a34334d93bcd64f411281dc241a240b8978479e01a09a63700e",
+      "en_sha256": "5f318239e3b4b9b11276c52509167729ae8473efbe8dfd422d28deaa85d40d9e"
+    },
+    "dataList[id=65].content": {
+      "pl": "…Myślę, że to absurdalne i niesprawiedliwe miejsce.",
+      "kr_sha256": "d00e4dd1d20f2951cd71ff76742603935c36c8c3b01fb53d8c000c1f6559f942",
+      "en_sha256": "67827b03bd93698d0ef0609570e98791cb59ac667102521e05441f28c8f511cb"
+    },
+    "dataList[id=66].content": {
+      "pl": "Absurd jest wszechobecny.",
+      "kr_sha256": "38fb0accdc4e99af0d26a6967dcfcbce2435c9390fc370e6d352057b39dcf6c1",
+      "en_sha256": "7a08414e121470e63af8f0e2a502dcf2b1e597136e846d292d5094e6d7a2c409"
+    },
+    "dataList[id=67].content": {
+      "pl": "Toteż nie jest powodem do narzekań.",
+      "kr_sha256": "d3fe8b0cd2e3da309ff1624ad6fb2f35fd0f6408a3616497c66884601c07f31d",
+      "en_sha256": "51001e9ba2e7ed20effe6edeb79214fdf6527627337123f6ad09b36c124ffc7f"
+    },
+    "dataList[id=68].content": {
+      "pl": "Chociaż ponarzekać trzeba. Jak nie to, to co nam zostaje?",
+      "kr_sha256": "c29165b9f8e972f907eeac5881c3074ed6679b14b94e8bad7bad92699dca7134",
+      "en_sha256": "c10e00faa8db5ee5906377484f0de0ddf71148626c303d93f5a175bdad365841"
+    },
+    "dataList[id=69].content": {
+      "pl": "Zamiast narzekać, należy doświadczać i przywyknąć.",
+      "kr_sha256": "199ce36d046b864d167074214c8efe593f51034def2d0edfddc0e0e556c2d315",
+      "en_sha256": "53241d51b4b4a8dae4d39f3ccc11830fb1149163cbdca6b34063d2873c28d72e"
+    },
+    "dataList[id=6].content": {
+      "pl": "Zupę z ciastek i żelek…?",
+      "kr_sha256": "95c269236cff81c23e07e5c98b4ceb2fddad088eb19c1b8c766d3518e3382f51",
+      "en_sha256": "3537b5ddcb4573354157a1d940307a4e16e57c1953651a9fbba755de2656e150"
+    },
+    "dataList[id=70].content": {
+      "pl": "…Ostatnio też mi pan to powiedział.",
+      "kr_sha256": "3790d3e4c3264bdf6c890d8fba4bbb6a5cd736481b6843a93f549186a716c2c4",
+      "en_sha256": "b534bf222caa3a1529f2431e227d0c7997a4b8b19fcf748ef3c53b79436fa3bd"
+    },
+    "dataList[id=71].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "7355c015a1317966a57c2eb6ca0760890c7c6ec1dea744dfe95cd792b18c97e0"
+    },
+    "dataList[id=72].content": {
+      "pl": "Niezręczną atmosferę przerwał donośny głos Don Quixote.",
+      "kr_sha256": "6a3995a3d65715e9d903360aa53cf22888191a86e0eb1f726ef4638d8a7c67bf",
+      "en_sha256": "3f4bdf8a1970ed99c7bd5ad1cf22f366df1ef9bac51ba2e8a139eb48bba93ee6"
+    },
+    "dataList[id=73].content": {
+      "pl": "Zaiste, to zimne miejsce, w którym roi się od złoczyńców.",
+      "kr_sha256": "b5a45ada5be68f011c2a1a14b03045ad2cf9f2505eb66e49c8703e6c93b61080",
+      "en_sha256": "0e2db1d6fb3a34a31624b313024fad65c5a1f81958e087bb1f0257c9eea59f47"
+    },
+    "dataList[id=74].content": {
+      "pl": "Lecz! Aby osądzić owo zło, Sprawiedliwi Fikserzy…!",
+      "kr_sha256": "1276e32e558ef708f826e882ac1812a2f781069ae2dc21ff4873c969f65f8ee3",
+      "en_sha256": "6111ab7a5901f56ddf29e9097fb5a3cce9702078d762af028f8afcb89ed4f02c"
+    },
+    "dataList[id=75].content": {
+      "pl": "Don Quixote zerwała się z miejsca i nie mogąc opanować zapału, zamachnęła się pięścią…",
+      "kr_sha256": "0e0992c854006ad27c652b1c80c99fd63fa5dcea82ff795b98b8eb428e5203bd",
+      "en_sha256": "d2dac45d74195cf433c5e93df12fac7b21812ce682048341c88732798cbc899e"
+    },
+    "dataList[id=76].content": {
+      "pl": "Rozległ się huk, coś się pokruszyło, a drobne kamyki posypały się z grzechotem…",
+      "kr_sha256": "157f8409a28f1458a97baa4c172fa675bc420699999ec25c0722a8ea22fb986c",
+      "en_sha256": "a7ac9d7b36e22affc41573027de297a300783dbbc4bb0772cec8d1ecc52c950e"
+    },
+    "dataList[id=77].content": {
+      "pl": "Pani Don Quixote! Uwaga!",
+      "kr_sha256": "9677832bdace51192bb86c4863bdda3015b93aaec578f9bc65e388adb8217787",
+      "en_sha256": "51d4792667ff14e727cb53736e8a0ef9deef7331e456a907ca61c62151d207c3"
+    },
+    "dataList[id=78].content": {
+      "pl": "O, ojej?!",
+      "kr_sha256": "06110fa1d9dad7b51e02499b723f660c6d3d06fa99e2c1e1136fdfef50cf7f61",
+      "en_sha256": "28920f27cf42645d3df51daf6c55270802aa846d298590ba38f8965b4599ed22"
+    },
+    "dataList[id=79].content": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704"
+    },
+    "dataList[id=7].content": {
+      "pl": "Aaaaa! Nie ma mowy! Znowu jakieś dziwactwo pani wymyśliła!",
+      "kr_sha256": "fda602a2113a74ab77a1706997391a89b5f6e3fd0ae507441937e5c4352e8c49",
+      "en_sha256": "e088be3c0cbc220e6b3f960db1d7eadaf73f4900ba69c8119d516e3753ab0789"
+    },
+    "dataList[id=80].content": {
+      "pl": "Zza rozwalonej ściany Don Quixote spojrzała prosto w oczy nieznajomej mieszkance, która jadła coś z puszki i czytała książkę.",
+      "kr_sha256": "a4f438da3ade0a58eb214e623e2dd042ec23a2d75122dc4fe9b5162d630ac7d1",
+      "en_sha256": "7806d72b271ce6221dcc1a82ea786a98de41e290e59349cb19ad8e63a4613a14"
+    },
+    "dataList[id=81].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=82].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=83].content": {
+      "pl": "W-witaj!",
+      "kr_sha256": "4b11ce70e82db5f2eb34c655c8452f71f6c93b3d6e8b65dc1ebf4adbd66a945a",
+      "en_sha256": "b171b00c53eecc2defe7069ef862327d7ceca6c6f1954de6264c69836310397d"
+    },
+    "dataList[id=84].content": {
+      "pl": "Jakie znowu “witaj”! Najpierw przeproś!",
+      "kr_sha256": "c00d6b55daf8011d496203ebf2208c02bb06e5d3b6cc1856e2785fa57c276cbc",
+      "en_sha256": "3f58e15e3e4419d3ee1482dd96ae4fa9f2a1ba2171a5bb11bf9e835ab7feb8f2"
+    },
+    "dataList[id=85].content": {
+      "pl": "Ech… wiedziałem, że jak się tak dziś nakręciła, to coś wywinie.",
+      "kr_sha256": "6e97b1ad4a17001ac4fce68b6999dcb1f0f26ea7099e9b6c1707febad7711a3b",
+      "en_sha256": "211e1b84637c7d0cbb429863e652b3225b7fbcbbde80e06cc8e87b7d2810c196"
+    },
+    "dataList[id=86].content": {
+      "pl": "Agh… P-przepraszam! Nie sądziłam, że ściana tak łatwo się rozsypie…",
+      "kr_sha256": "9e89768fb969edacaa3989c49e6b1fbdbbcd5989a06253aab5cf2b23963f2248",
+      "en_sha256": "1aa67e0e2fbc7409d513b85ca393984316bb8e96448210d4c418829fdfac028b"
+    },
+    "dataList[id=87].content": {
+      "pl": "Nic ci nie jest? Nie zraniłaś się…",
+      "kr_sha256": "85d6333caab61c5b317b15e1a78b5bc767044fe47b693e9bb36eda0d5481d4e1",
+      "en_sha256": "3a6760fd163be445ef216160fee1f0a60c4be0e29d2aaaa5050474700eac9a69"
+    },
+    "dataList[id=88].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=89].content": {
+      "pl": "A dalej?",
+      "kr_sha256": "3cd042d32d53eadc3b3a8e86ce54e417068b474558209f53dd3453b14967cd08",
+      "en_sha256": "b22dcc1e9e89e0ee3385319258d0e85f48709312258fd04e7d7d99d2df84c621"
+    },
+    "dataList[id=8].content": {
+      "pl": "Przyznam, że mnie to dość zaciekawia…",
+      "kr_sha256": "c598bc46cb0514c4286a61e44ce74ff84c24aaab8be2e31f5c35a160fef9ae99",
+      "en_sha256": "2a4d9e56927a86bb73cc5a46bd1acb2fcbfcc719a07cd33faba8dc854aa9b892"
+    },
+    "dataList[id=90].content": {
+      "pl": "D-dalej? Cóż… takiego?",
+      "kr_sha256": "37d1f2d526530725a849cc0f7d19776411b660a2091c2dab559b804da24edb6a",
+      "en_sha256": "095af74f4b821952c1ca875e546fff460505bdc23273c0113a5f550051d0c4a7"
+    },
+    "dataList[id=91].content": {
+      "pl": "Przeprosiny nieważne, chodzi mi o to, co dalej. Co zrobili Sprawiedliwi Fikserzy?",
+      "kr_sha256": "de8df415298937a0c47c83675b5d18b5791787ce840cd00e8c42bc130a38378b",
+      "en_sha256": "a186ebc6744e3fa8c9679f471be478f32d604a267deed01d6c7915483cdc531c"
+    },
+    "dataList[id=92].content": {
+      "pl": "Ooo…",
+      "kr_sha256": "decb39717c7903a3930dfe3f1237ec9ec04a6440dc8ac71c7d8ce64509901544",
+      "en_sha256": "58a31a14773e6889c6560a2d8eb31908f9513f0278bc774d76bc2c2e9b0fc8c1"
+    },
+    "dataList[id=93].content": {
+      "pl": "Ooooo!!! Przybyłaś tu, by posłuchać opowieści o Fikserach?!",
+      "kr_sha256": "01415bc815a0e6de9f6cd28e39d012fbdcf71049e404c3194d09d083245c1444",
+      "en_sha256": "7fe4cb45baf169878753ef5771f816eebacb1eed4624deba0ff9c2fc9fb039b9"
+    },
+    "dataList[id=94].content": {
+      "pl": "T-to chyba raczej pani Don Quixote do niej przyszła, rozbijając ścianę…?",
+      "kr_sha256": "94ea3d82bf8cb71f554fe38067dfd0b3ff3ad0704b4577ba6d67ef1871962ec0",
+      "en_sha256": "1f8991184f3f5f538e9a32337bbe18cb197c455cbc0b3a8b9b4243cac8c7fc86"
+    },
+    "dataList[id=95].content": {
+      "pl": "…Ekhm.",
+      "kr_sha256": "80a612ea7ae745ff1c04ba3791b5347a0d09d6fc178431e1573fc13ad416741c",
+      "en_sha256": "a0ae040a632c60e68e188931d5b8ca189eb2dc04a4b7bba136ef84dd63cbbffc"
+    },
+    "dataList[id=96].content": {
+      "pl": "Może już za późno? Mogę posłuchać jutro rano…",
+      "kr_sha256": "8ab0c31c4f42561b9d9c337e5b22610f678c68893ad7257551b9273e298eac88",
+      "en_sha256": "d34486bbd1c3bf1e44cd2e9082283ff5ad131ba579d01b59b90c90f5277d4863"
+    },
+    "dataList[id=97].content": {
+      "pl": "Nie! Ani trochę! Ani troszeczkę nie jest za późno! Siadajże tu prędko!",
+      "kr_sha256": "78d166e79352cf850d79c14def7792ac486186957acda8a634f90c7cfa084bd4",
+      "en_sha256": "8bbbd00669e6c98b16df07c13a384b2f4719ed0f3ff5f05ff516918b2339cd63"
+    },
+    "dataList[id=98].content": {
+      "pl": "Cisza! Najpierw trzeba się dowiedzieć, kim ona jest.",
+      "kr_sha256": "1b4b4a6defe39aa7ef1d8d5a5036fd7acae96d58f74b6037c764d367ffb07d98",
+      "en_sha256": "82492231ba204a880b4ebe5c45a8e6e9b0568f27b84287974acd0493c4cfbb85"
+    },
+    "dataList[id=99].content": {
+      "pl": "A te opowieści o Fikserach snuj w kącie, żeby nie przeszkadzać potem w spaniu.",
+      "kr_sha256": "83dee034948bfa76122bb979faefd95d01e4bd175744b58d289d6d9a0f04a13d",
+      "en_sha256": "f7aad3ae65979ecd7068d562f1a6d992220f95227cd48e844c8f9884575334d1"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wszelako skoro tylu naszych towarzyszy cierpi po potrawach panny Don Quixote okrutne katusze trzewi… tym razem lepiej by się powstrzymać…",
+      "kr_sha256": "939552a3ad39704429020452984c99ac741bf5f6193e0473f8c4196552e1e847",
+      "en_sha256": "9d9ce2615444a4952d754008a06d029b338d7aad5bae8c7f8f695bf5000f560f"
+    }
+  }
+}

@@ -5,10 +5,115 @@
       "kr_sha256": "402ab7bc5694b6338fcabc47098ab649d9a4852978acb1fa803f2614fb429577",
       "en_sha256": "1ba3ef51dc98bea7e87d2daa73283c55dd005c8c9ec414162e921bac9b9ad0dd"
     },
+    "dataList[id=10].content": {
+      "pl": "Tych złoczyńców…",
+      "kr_sha256": "f704dfc1b3172dc0a01b4c86acde5cb5b8fe90f9ce5f5cc50314daa1c1235860",
+      "en_sha256": "db5adfcb00ea6e36d3b3ccb09e3aa9dcd9475cc21fe9cb2ae7be3fb6960ae97a"
+    },
     "dataList[id=11].content": {
       "pl": "<…!>",
       "kr_sha256": "28660ffb9120e67eb6384c34f600f71ef60e9ceefa5316c58f5a43d583ab618c",
       "en_sha256": "739eda908ab2cd598389f055bde3d56e15e144a65058e20fa3b1fb8d04f9ae3c"
+    },
+    "dataList[id=12].content": {
+      "pl": "<color=#ffef23>Pewne jest jedno: nie odejdą, dopóki im nie otworzymy.</color>",
+      "kr_sha256": "dfcff963b71f95cf29131e5552877ea62bd8ac11b7c2887b3c49b8e4f1a98dd7",
+      "en_sha256": "58eed85eced07619f6f2512f8fd0aa9a3a4d68768fe6678d2ecc2f740142f182"
+    },
+    "dataList[id=13].content": {
+      "pl": "<color=#ffef23>Czy nie czas już, by Ojciec to rozstrzygnął?</color>",
+      "kr_sha256": "37ab55b1d71619425a2d3cd9fd0ca6f5f3a12e3de455d6fd61f76ad3db409ef0",
+      "en_sha256": "10b0ada7cd4557225de11e67d974c9f2026d7f6249a557535d5d93e6d05a47a0"
+    },
+    "dataList[id=14].content": {
+      "pl": "<color=#cc2424>Gdybyś i ty stworzyła wreszcie… ■■, zrozumiałabyś mnie. </color>",
+      "kr_sha256": "f22d72589ed27ed0507bb95b11fbaa78d9841eb54835edddbd863ef044ae7656",
+      "en_sha256": "864d4c9cde488b76660c7da04a60bef5efcd4a8dc06db9c123d495a180f03ae7"
+    },
+    "dataList[id=15].content": {
+      "pl": "<color=#cc2424>I tak zamierzałem dziś z tym skończyć.</color>",
+      "kr_sha256": "d320ddca79906b7f619e5f0acd37f6c25a18bc7e759c19756209c10e217f86ff",
+      "en_sha256": "0b3dde634d363032b019429e605db1680cc0284161f1a6f0bca8769c7314f7e6"
+    },
+    "dataList[id=16].content": {
+      "pl": "Przed nami leżał konający Krwiopijca, ledwie łapiący oddech.",
+      "kr_sha256": "f5fa2fe268ad51b806450c91957ff233c118e6a2bb01caf35c23508e432d72fd",
+      "en_sha256": "23f869a3b2b56f6497241869ff45f87dc88bf37db41b4108a950dda15764a620"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jego maska była w połowie zdarta… i dawno już przestała cokolwiek zasłaniać.",
+      "kr_sha256": "18db2031e0b3a7e20d0868f21ce56b15943961ba1ca7d80af4ccf9a485e76573",
+      "en_sha256": "c92ff9face2aa4c69d58e6cffc2066d6852b845eabd3a19492658a33fb60537e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Odsłaniała zmasakrowaną twarz.",
+      "kr_sha256": "4f48004d1e6b450cf98364a81aa0033524aab4b7b2e9dbd40640f9c7ec584f58",
+      "en_sha256": "f0e2ddc52e8a512f5fe4e1b696f1809bff2daf8f157d0a1e17a19e983ac714d1"
+    },
+    "dataList[id=19].content": {
+      "pl": "Czy i państwo… przyszli wyznać grzechy?",
+      "kr_sha256": "7cb872be0d1ce1a2e49d197b499caf3c65769da5be6a52bdc5cf41b1eea56a68",
+      "en_sha256": "931f73461f3471f349916f3a52b99f3bdf83f4a58021680c34165f1ae43301cc"
+    },
+    "dataList[id=1].content": {
+      "pl": "Moja wina. Dziś znowu grzech… Wyznaję…",
+      "kr_sha256": "fdd0cddb40f68743de005c80212f83d84635083c585f26f1f1df7885b77de155",
+      "en_sha256": "ec4bc4d93ad04783bcd50cb7fc08758d607068ad99114c74661d9c817c1ef7b7"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ach… jakże się cieszę… Niełatwo przecież… przyjść tu z własnej woli… by okazać skruchę…",
+      "kr_sha256": "729c5626f890577579f7bdca23ff65fbd0c5c631b24d7349e9115d045839c7d0",
+      "en_sha256": "db28b895ce116fe52185d673d5a7ab469979a196277c113f125b8a7727b1d022"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ten tu… to niedopałek, zostało mu ledwie kilka sztachów.",
+      "kr_sha256": "64b82e286845ac2042636b285f3d57d77306ddb15c3f0804a9e3d931ab2fb2a4",
+      "en_sha256": "9e2db8b445da62b857fa2ee9a4f8ff7f183b78ea5426aa86d976c03e21a0b427"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wystarczy lekko przydepnąć, a żar zgaśnie.",
+      "kr_sha256": "bd6d257a8a6b71b8579ef070964b62edcb6cb40cbc14834b1d7a70bfeb64437d",
+      "en_sha256": "05835d762d51a19bf326735747dec1ac44f2ea822aa669927a33a00ee09b861c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zabierzcie mnie… zabierzcie do księdza proboszcza… Mówili, że jak chce się pić, to trzeba iść do księdza proboszcza… że wtedy wszystko będzie dobrze.",
+      "kr_sha256": "cbe7a3cdb4e1e48e408f23c15e5371ccbe2f2af4b116e141e7da7e95255f164a",
+      "en_sha256": "ec93bd3466c543838f55d3f00e7a6aa64416d60a6d90f4f96b7feb1622e31cca"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ten cały Proboszcz… jest tam w środku, tak?",
+      "kr_sha256": "da9b7d13287a6059a43ed12296f85a9a6ed90e6eaea07d458d60569bc596ab7a",
+      "en_sha256": "ce9e6e5a85817cd2897ad308dc4249842121e679e4e97d786629108faa051831"
+    },
+    "dataList[id=4].content": {
+      "pl": "Trzeba będzie poczekać na swoją kolej… Tamci też poszli przed chwilą do księdza proboszcza, widać zgrzeszyli…",
+      "kr_sha256": "455eefadd1b037a89fe577e1548d27eea045fe1de9eb023ffd7bc57e2063efdb",
+      "en_sha256": "a777387d7748a32f6db686ed7fe066eb890fac6ccae3ce079c6f24d3219e8441"
+    },
+    "dataList[id=5].content": {
+      "pl": "Więc może będzie… kolejka…",
+      "kr_sha256": "b48e48ee1590c7725d660f1b024c0ee8e25c3b6b19fa8846a1c6792c6521e857",
+      "en_sha256": "73dd90bee3d3cb9a66578b51a30708189d79922ea7b4dea309903e5938014e2d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ksiądz proboszcz zawsze… za nas wszystkie grzechy chętnie…",
+      "kr_sha256": "36252aad6dd424d870d056ef6f6e729c398f5484ce338e0d31b9ee5023036cfe",
+      "en_sha256": "e35930b39732e9edecbfec8d6f3a49589d4b6236d019ddbf98a47ce6774f8f60"
+    },
+    "dataList[id=7].content": {
+      "pl": "<Trzeba będzie… otworzyć drzwi, prawda?>",
+      "kr_sha256": "32cf52064d198157b9e3ee21f7e6974f7e537e054c0aba024e18c59bc45fe374",
+      "en_sha256": "4bfbfaa83dcdcc75ac9c24e39bb4951c3790750969123be6f4390f87ada572d9"
+    },
+    "dataList[id=8].content": {
+      "pl": "Mości Kierowniku! Ja pójdę przodem!",
+      "kr_sha256": "e2ce6a9291a1aa7471d60e6f2172f87db65244573e20ee288465f5f2f45295d7",
+      "en_sha256": "e1b54db148dd3dbc3b96a6012769a0721af08f6ba0abaee7a685b841f60b5c79"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Ej…>",
+      "kr_sha256": "bd461f2e22e5b37d0a8b1253693d10683d5d223de07473444a5374a66fb42ec4",
+      "en_sha256": "c669d38c486b021a7aeb5bb9eff0a66d98b39b7bb8c628f1f77cae9c203dd844"
     }
   }
 }

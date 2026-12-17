@@ -1,5 +1,515 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Jest tu kto?",
+      "kr_sha256": "3b8956120d846c8ddd47427e6c15361824f5fe8a36a2b19c21c0de40bcb73022",
+      "en_sha256": "c7deaf3e4d60748ec0da082de5f5bcc5055f02caf57bd896e606871c9bacbbbd"
+    },
+    "dataList[id=100].content": {
+      "pl": "Może trochę odpocznie… ale do dnia, w którym zazna prawdziwego spokoju, zapewne upłynie jeszcze wiele czasu.",
+      "kr_sha256": "2d7c69c657c19c4a5b449dce497794f0b90961e71f1d9c575432c49b15632daa",
+      "en_sha256": "0b90c04a0013983bf78d8ee209d96177018a4dae13becd4bbfa5e4129dfe45c5"
+    },
+    "dataList[id=101].content": {
+      "pl": "Choć mało kto o tym wie, w Mieście wciąż pełno jest ofiar Krwiopijców i ukrywających się Krwiopijców…",
+      "kr_sha256": "c13706aa982c78345e9a1a0135ca5b7878dd094fdf006538d0acaf932d03632f",
+      "en_sha256": "dc8f90c038d5ae530f39c010f7d63eb7e9ed953d79985be1fb73e975af58fa1e"
+    },
+    "dataList[id=102].content": {
+      "pl": "a w jego oku, mieniącym się innym blaskiem niż oczy Krwiopijców, chcąc nie chcąc będzie musiało się odbić jeszcze wiele o nich.",
+      "kr_sha256": "f46e6fe27644500defd3fbad28f78d298aeac0e8bf72596f61206b37d0906a42",
+      "en_sha256": "e601d278ce7d7a7b8739501b8fc797177e61bd40616867efbf2c6aabb677f0c1"
+    },
+    "dataList[id=10].content": {
+      "pl": "Na krótką chwilę zza drzwi dobiegł ledwie słyszalny oddech.",
+      "kr_sha256": "36ced6524f6767ddc232ccf27ccd3362d723237d84415b0c6eb11ed2cd6b5d03",
+      "en_sha256": "d551c118de3d72022e5e17c7809672255c53b4e26ccbaa974481303c3cf35179"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jeden lekki, urywany oddech.",
+      "kr_sha256": "7753fc8ad9916943c3004a8ce537f6dbfdd9910cf6c9f2babc3a94956348a2fb",
+      "en_sha256": "5699941e33963c0b060530d7c5f2e2e44cfc845f0af33208b73bfe8339b80aaa"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hong Lu jednak wyczuł w nim gęsty strach i nie zdołał powstrzymać uśmiechu, który wygiął mu wargi w łuk.",
+      "kr_sha256": "35d45a12ffead49dcf65abc2a1c59749a74e48ff66ff494192c128fbd589bf3e",
+      "en_sha256": "9de1d921af08318a49e8c6dc9083b8410b6d776481cb3005b2a633ea844b60fc"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ach! Czyżby… udawał pan, że nikogo nie ma?",
+      "kr_sha256": "085f0031e54270972377f2df00c8a3257033e37f687af7cb236f18257fe0f8c0",
+      "en_sha256": "01ccad618e60151abf984fae0747e27c8b0b0b3d2c357565812cc554aafa9f54"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ha, ha! Słychać, jak pan oddycha~ Jeśli nie zamierza pan otworzyć…",
+      "kr_sha256": "9914fa21c2a70f5bc7b50103158216e2c6a50f6f94e1682ae23a8f7c60bf32d4",
+      "en_sha256": "c69c26c3360e5151a9251cb9a05e0c2bf2b5cb7d1b4952e5849143ac41ea8037"
+    },
+    "dataList[id=15].content": {
+      "pl": "Wciąż nie padło ani słowo, ale Hong Lu nabrał chyba tylko pewności.",
+      "kr_sha256": "937faf7f6315576e629a95756e666e7308257624b96158d97ba60fea901c379c",
+      "en_sha256": "efcf202e93185e9ba11d009b3294c6ddc324aeef07fa960f712bd7f9e8181063"
+    },
+    "dataList[id=16].content": {
+      "pl": "Niespiesznie, ze swobodą uniósł nogę…",
+      "kr_sha256": "d78f935151086196ed4b1f0c95b658f8845ef30cb7eacfc1cc9838437b2fad68",
+      "en_sha256": "f9acb4d2ff75f2d6589f2e2484d416a064a3d7fd316aefff6787dfaaeb9454eb"
+    },
+    "dataList[id=17].content": {
+      "pl": "i jednym kopnięciem wyważył drzwi.",
+      "kr_sha256": "0e3978a3558aeb915a2ed3014abc23c43d9c91ab7171f9009f3086a50c21690b",
+      "en_sha256": "0ca96684fbdc11e3bf531294655853a3f5fbebb449144e984d8b569dfee381df"
+    },
+    "dataList[id=18].content": {
+      "pl": "…będę musiał otworzyć sobie sam!",
+      "kr_sha256": "438a6a30a349bac9d25e33a03ba2419dcf7600821eefcfb1f3c8f5bfe0119b0a",
+      "en_sha256": "29b902d4b489625b84c3aa060daa994f496aa684376d86f86c7a67b2e92bc326"
+    },
+    "dataList[id=19].content": {
+      "pl": "Kh!",
+      "kr_sha256": "6963a0ec96aaa067b9b290a685612c76ed79e670e3475a24b028bdba9cb54c48",
+      "en_sha256": "6f8975c7db2511399b6d11802c1e72b3a1edd9170736352fb7b3a508565615a9"
+    },
+    "dataList[id=1].content": {
+      "pl": "Hm~ Mówili mi przecież, że pan tu mieszka… Czemu nikt nie odpowiada…",
+      "kr_sha256": "ede26aa15914ed1044895bd77b4bb5dded29084e3d7fc53edc29054406c1b731",
+      "en_sha256": "948e30deddf993c9acfa47d6f9935049191edef5ca2b3862ff350aec8ddf6940"
+    },
+    "dataList[id=20].content": {
+      "pl": "Rozległ się trzask roztrzaskiwanych drzwi…",
+      "kr_sha256": "d5c1e7224d461ca9487c02575ef4df4f739da1715a600c3dfe01eddcef5f8104",
+      "en_sha256": "e5867c5374910e9ca237f45fc6e43637af6e67f275be185d62e80b49454a8821"
+    },
+    "dataList[id=21].content": {
+      "pl": "a Krwiopijca, który czaił się za nimi, wstrzymując oddech, runął do tyłu razem z nimi.",
+      "kr_sha256": "a1dc0da86c257485bfd5fc4a76c7d8162ef960d3d982505a71aa8c946b0ceb23",
+      "en_sha256": "bb3f2307e9448b9326f402e901f476e165c56ac4f87498f18024f09bf0c4d53f"
+    },
+    "dataList[id=22].content": {
+      "pl": "Hong Lu z promiennym uśmiechem przyglądał się Krwiopijcy leżącemu na podłodze.",
+      "kr_sha256": "5788cc4b6371f97c02c3048e20111c8597d51fa46e996597089c264c40444f70",
+      "en_sha256": "ecd4506715f21376938b95c99b42f7251d0b2b6d123f41163d976b9ff940ee71"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ojej. Gdyby pan otworzył, kiedy pukałem, drzwi byłyby całe.",
+      "kr_sha256": "1ccf0d1c7bb7042ba3cad4ae9947fee59f73a1da4fc091aff36247089ebe7e0f",
+      "en_sha256": "496be2b6589c57a1b7ee5791d10350a343bb651e61ff916553f2c5c91fa676f5"
+    },
+    "dataList[id=24].content": {
+      "pl": "Przecież to, że chowa się pan tu jak szczur, nie znaczy, że o panu nie wiemy~",
+      "kr_sha256": "5d66b1f3c697f03425ae048554cf50750fa184736cdf270b75ea7605db48e544",
+      "en_sha256": "9fc3a64cbdbb5db784f7f4d0c2cd06b9d4d64c12a611284e9b4a58ac65c46a9b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Skąd… wiesz o tym miejscu…",
+      "kr_sha256": "46214a6f3d006fdcabdcef58ef0ef740bc11edbfa78040b66b754d194678d89b",
+      "en_sha256": "5cacd4951166417a9dfbae43bdc9671aa1de7483c9afa4caf654404fca876d41"
+    },
+    "dataList[id=26].content": {
+      "pl": "Pańska Rodzina jest bardzo zżyta~ Wszyscy wiedzą, kto gdzie mieszka…",
+      "kr_sha256": "ea930d7276c948f075927538d11dde2cedd7f712b1eba434df6e32ec8d1669c1",
+      "en_sha256": "e9236e0b34948d55c8049002620a539c7d086dd28aa4b6a4f790db75864fab8c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Hong Lu postukał młotem w zdjęcie wiszące na ścianie i powiódł wzrokiem po pokoju.",
+      "kr_sha256": "9cafbd4309ea89c43b2a38d85327eeef341e866acb277de639cf504439afc67f",
+      "en_sha256": "6ba048441fed187d235c0244effc5fdea1295c6e4c4beab1fdc2f1d7e4733554"
+    },
+    "dataList[id=28].content": {
+      "pl": "Zdjęcia z innymi Krwiopijcami i sterta listów, którymi najwyraźniej się wymieniali.",
+      "kr_sha256": "ba9fba75fb9a0fdf400791d4930ed091a8e7f1561eeab8f736739fca54efdb20",
+      "en_sha256": "1686bd94f22ffbeda454c75dee98f80696e197b871d51d67f2a80d4887fa88be"
+    },
+    "dataList[id=29].content": {
+      "pl": "Na ten widok Krwiopijca od razu pojął, że jego Rodzinie coś się stało.",
+      "kr_sha256": "62896a94d522cc1a3071792f625ed6534eb507e436fbca4c47d0b431f8153fe7",
+      "en_sha256": "e0abdb46665c4383e8e01782a3b51433398687b226de42bf204c0f7f9674a50b"
+    },
+    "dataList[id=2].content": {
+      "pl": "Hong Lu przemierza długimi krokami grożący zawaleniem korytarz starego budynku.",
+      "kr_sha256": "0f91170215f4445301a800ebb6ce772f29eb3d9e6fa21af26ee9e9003291a63e",
+      "en_sha256": "27f8fe4731ca1b4b09de7452618b8a7ea2d3a2f1d522063504fe014f3bc05880"
+    },
+    "dataList[id=30].content": {
+      "pl": "A zaraz potem przyszła myśl, że skoro wyjawili, gdzie się ukrywa, musiało ich spotkać coś strasznego.",
+      "kr_sha256": "0c9488f3566d2b00f75e90f0013afb23d257e7891d0bd96f6b86e235dc0916c4",
+      "en_sha256": "d6901e47d2d91812d2753ac1c77b123980bc17e153c4e473382da8e07fabd052"
+    },
+    "dataList[id=31].content": {
+      "pl": "Z-zaczekaj! T-to jakieś nieporozumienie. Najpierw odłóż ten młot…",
+      "kr_sha256": "e4485635660661664c7e838974b13ab25b0906eacba7bf4150ed0a9e01b9f67f",
+      "en_sha256": "9edc8f12407e740ce1f787c4a089435553a3b7ee3a65990b6ccbbd8ad01af015"
+    },
+    "dataList[id=32].content": {
+      "pl": "Nieporozumienie… tak?",
+      "kr_sha256": "1530f9e174f14433120d0670dac6ce326f2867ea4fa0387307f0342efe0d6c6a",
+      "en_sha256": "84b7feadc64c4d8df070be362a92461235a49be74c0d8f7e9936bd93b94c0376"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tak, nieporozumienie! Ja… ja nigdy nie skrzywdziłem człowieka!",
+      "kr_sha256": "beaee9ff3170a201de9d69fa61b5d981a6e85bb3c8f2df6b3ef281cc9d1e57e6",
+      "en_sha256": "d89ecea825146bbd5eba88903b68f76e50fd9e04323714bb08289223f721f270"
+    },
+    "dataList[id=34].content": {
+      "pl": "Żyłem w ukryciu i piłem tylko krew zmarłych ludzi!",
+      "kr_sha256": "3b201b8c6726b21c212ebc421699f1d8f1ed03d563b8ca03deab3a16893d7b73",
+      "en_sha256": "77ce2076327c12ec2a7d9f2603e7cd64c3edd9d2e807cdee6682c846ad5f807b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Krwiopijca mówi prawdę.",
+      "kr_sha256": "b18c2cd90870088b73427afbd62f4e55c1d62401ae82ef13c1018050b40e82ab",
+      "en_sha256": "3e2bc22b926de9dc41d48ba6657d8b26fedb58eb9b2900aa9c19f3c27acd1647"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ten, który się tu ukrywa, jeszcze nigdy nie skrzywdził człowieka.",
+      "kr_sha256": "abddc2baccce916ec48e80ad17977c487c2e0cad5913e70718b9238723fb9d0a",
+      "en_sha256": "31ee83ff30bf90522b77e9c121cbdc19490bef1ce857c70ae5ec67d1f2e57773"
+    },
+    "dataList[id=37].content": {
+      "pl": "Tułał się po Zaułkach, przynosił stamtąd trupy i pił nieświeżą krew.",
+      "kr_sha256": "74d03ded9b7d33efdf19eb36cafacd3deb6171d7510b67ff89c2858104a49a28",
+      "en_sha256": "168b5f5014fd9ea2427d15b998638d64e3ca4c7c55826ae0019b144aa8e9a901"
+    },
+    "dataList[id=38].content": {
+      "pl": "Fikser, który dopiero zaczyna polować na Krwiopijców, zawahałby się, gdyby się o tym dowiedział, ale…",
+      "kr_sha256": "45f907f939485149b8e880370df67010953eb811dfb71515dcd6b9bdb818fecd",
+      "en_sha256": "58148d581f1e05f07c2a2ff45700e3925cdb5d4cb1676763b295035bc0717a2b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Hong Lu, który poluje na nich od dawna, wcale to nie obchodzi.",
+      "kr_sha256": "db81377388b709aad28f57374388f98169d7126401b7b2d3e45f5bd6dae33077",
+      "en_sha256": "e8dd2ad993b00735611ba276ccd144ba766fdea39d377ddb037402afe80269a7"
+    },
+    "dataList[id=3].content": {
+      "pl": "Aż wtem, poczuwszy delikatną, mdłą woń krwi, przystanął przed małymi drzwiami.",
+      "kr_sha256": "3011fc248a0c649f015e2eb0aa5d5397daf4dcb83e71ccadcc8cf173f36ae0ee",
+      "en_sha256": "8c03ad6e0d5e1b2a6bc62c02645e456fc8818c9fa406de4cd85119a4bcc252fb"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ach~ Przypominam sobie! Pańska Rodzina też mi o tym opowiadała.",
+      "kr_sha256": "9de71a55a320777920ebf4fa56bfbd6b013b5c42d5ac2c96d5dd631e5a931495",
+      "en_sha256": "a1f735e95c89e4ea736a708432b092318a0eaf00f6de47ff3e54c57a2f48e55f"
+    },
+    "dataList[id=41].content": {
+      "pl": "M-moje Dzieci nie wydałyby mnie… Co ty zrobiłeś mojej Rodzinie…",
+      "kr_sha256": "84e9a63ec10e80cc08c714b81cf75de6a2f409c80d98ea90ebda3921fbaa1441",
+      "en_sha256": "3367bb0fdc490cbe36d66695f30e87aa3f722b27df16097f17b83f22edbac0ed"
+    },
+    "dataList[id=42].content": {
+      "pl": "Próbowali gryźć ludzi~ Bardzo nieładnie, prawda? Więc trochę się nimi zająłem, tak jak uczył mnie dziadek.",
+      "kr_sha256": "131104847ce2f7b38d5da98e9dc7a31e812968157c0e26238a4b53cbda163453",
+      "en_sha256": "94fe2b89adde7aedac7f1e524c5d345f3fd51c33f849596fc4daee2edd17dc3c"
+    },
+    "dataList[id=43].content": {
+      "pl": "A potem chyba nabrali ochoty do rozmowy, bo naopowiadali mi to i owo.",
+      "kr_sha256": "efa855c61368e476fa20b49e7048dacbd06e89b41aa6e1db4377566c1b90ee60",
+      "en_sha256": "01cadbf82916f75c406ac9c2640afd78e5336d96e818ceeb8f65808885737e9d"
+    },
+    "dataList[id=44].content": {
+      "pl": "Do rozmowy…? T-ty ich po prostu torturowałeś!",
+      "kr_sha256": "9daf86acbde9491f9e1162ffb094eede355001b85c9bd3f9347d468538fc8671",
+      "en_sha256": "a6d451eedc091850a9acb2f2dc82349a2555fe250e5215f2df9e14fc9e180423"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ależ skąd. Nie sądzę, żeby to zasługiwało na miano tortur.",
+      "kr_sha256": "ea6f8f81d70ff7fefcc111dbed603d54975fdaaa85829f1e29577703a5d88195",
+      "en_sha256": "c333951e709cf966052d05f14ce8bbeb208cb91a9f0db6596fb497360ad028f4"
+    },
+    "dataList[id=46].content": {
+      "pl": "Czemu, czemu nam to robisz?! Nie zrobiliśmy ani jednego Bukłaka Krwi!",
+      "kr_sha256": "ac94cc696ae0acfcef3f66f129837c559fa802a7cfc2355349341045b707ce14",
+      "en_sha256": "320cad59cb23e536da2a0fda3f333c83b5c2956030051830e77bd71ab3f283f6"
+    },
+    "dataList[id=47].content": {
+      "pl": "Chcieliśmy tylko… żyć wolno, tam, na zewnątrz! Czemu posuwasz się aż do tego?!",
+      "kr_sha256": "2b02e7f27021ca9057cbaab21ee7ce7ece69270fadf9ca959feb034591214598",
+      "en_sha256": "289f01d65d8ba9f7411fb9f59d8567312c61c0b2b602552475dcd7fdb155288c"
+    },
+    "dataList[id=48].content": {
+      "pl": "Słucham? No przecież…",
+      "kr_sha256": "f5b6ffb40559b13e95322a7373437d15c05200dff1d0988e4c20fdf47e4bc4d8",
+      "en_sha256": "c4d73d9e53844c537afc4fda5ba5168b69d8172d9d8d6e8e82d645b161bd3dda"
+    },
+    "dataList[id=49].content": {
+      "pl": "Hong Lu już miał coś powiedzieć, ale parsknął śmiechem i przełknął słowa.",
+      "kr_sha256": "fc05898e3f9fdf473ac6e95e9a4bb593b0d4f21d4cf1a669ec759f3574f9fc83",
+      "en_sha256": "afc7ad4ffa0b7c0462742082a5718f23b7557a865be292688c591e67ec24c92e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Uniósł delikatną dłoń, która nie pasowała do jego stroju, i namacał klamkę.",
+      "kr_sha256": "651dd0edd22994b043269d71a22c56647aa7a158182a06d4120dadf6829bc35a",
+      "en_sha256": "cecc5d41b8af9f563af797a8a6230621f85dc3a3d7dd01786d9c0360265d7d82"
+    },
+    "dataList[id=50].content": {
+      "pl": "Może uznał, że mówienie tego nie ma żadnego sensu?",
+      "kr_sha256": "5f014fff7277dca91ae35ad4ecaae5c342ba756ab46ee4df043340c47cb771c3",
+      "en_sha256": "fa61f82ddc4e69852c857cd9b8eed3515347e0a1566726179e4a14286672c55f"
+    },
+    "dataList[id=51].content": {
+      "pl": "Odpowiedź, jaką dał Krwiopijcy, nie miała w sobie krzty logiki… była zupełnie dowolna.",
+      "kr_sha256": "410f225e1af3387119176460d899d515a6e28379f3911ee74c57af956f2744ca",
+      "en_sha256": "fe165bb7dc8f8189daeb9c69b8d60ba9a82603d0d9f6c2526752b3d2c1e8e990"
+    },
+    "dataList[id=52].content": {
+      "pl": "Bo jest pan Krwiopijcą. Potrzeba innego powodu?",
+      "kr_sha256": "1708daf84c96e459e911a43f46d6aa702217ed1ddb80ba50e439456323eb9524",
+      "en_sha256": "907088d9ad5237a20499ff1844e16df0ebdf47538c1ccdf2ec2a28ebf1308938"
+    },
+    "dataList[id=53].content": {
+      "pl": "C-co…",
+      "kr_sha256": "b5a8a162649df18ae4a8ee5a0afc5dfc22ad4ed4878d3ac5785470fdcaeac93d",
+      "en_sha256": "74aaa72be055d160dbd8e1880d008e8e277750a903c7fdc021a9b4cc859b86b4"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ojej…! Już późno, zaczynamy? Mam nadzieję, że i od pana…",
+      "kr_sha256": "bbb6bc7a39f636d86878686f19b71bc3d155e687b5fac4601faf3cdb89ba3925",
+      "en_sha256": "191c3072b3a09c7e5009949fe4f40b74fab73498bc5a62e2ec0251d04c797d6e"
+    },
+    "dataList[id=55].content": {
+      "pl": "usłyszę mnóstwo opowieści.",
+      "kr_sha256": "a0738c3a655226219bf95069bc1caf0b8159510d8741db05225cfff88c6c5784",
+      "en_sha256": "5fe87f750b15f5eec882bc095f45f6097df2013b2bce98548b0d1c8f285ef86f"
+    },
+    "dataList[id=56].content": {
+      "pl": "O Rodzinie.",
+      "kr_sha256": "2e0eb1af2d5a351d8110455f4644bea68a9767bdd9fcdcdb266c64afecbb525d",
+      "en_sha256": "216d28839752ca479d8e53e0f2682e4cd1aa5fa1247e1994e9c5757a03448e94"
+    },
+    "dataList[id=57].content": {
+      "pl": "Hong Lu wyjął zza pazuchy srebrną buteleczkę i nią potrząsnął.",
+      "kr_sha256": "322fdedd329178b3aadc5d48d1a82b03c1eb0bbe018a4bb63aec40da72c23b99",
+      "en_sha256": "ea0b5dabbdb07d6aa32bec3b71140f0a5f11424023f58efabec953c6c7945dc9"
+    },
+    "dataList[id=58].content": {
+      "pl": "A potem…",
+      "kr_sha256": "4625faf22545999e0a37cea230352018f8e6c1a242845126429bba5d12185996",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=59].content": {
+      "pl": "Hy-hyyy! Zabierz to! Zabierz to ode mnie!",
+      "kr_sha256": "01260687f8c67145a5363417c6716680dda3710aa3e87163982d60326920c38b",
+      "en_sha256": "5905e7ce7a4a2f14c2d815548e453706ce330ba7662d0e4c74cbf746fc51b875"
+    },
+    "dataList[id=5].content": {
+      "pl": "Mogę wejść?",
+      "kr_sha256": "44ea3f3dd3a50152a5080d9ca3242263512f48c50f45c26d9f1f9de42d8f19ed",
+      "en_sha256": "b3e1ee08d3aaf5b1ce1b866fa24565407d2ca25956b0e35e1bf30112de72f17c"
+    },
+    "dataList[id=60].content": {
+      "pl": "Aż tak boi się pan tej wody? Ha, ha.",
+      "kr_sha256": "ef5a77f0513657249b50b22c2c7d1d65dd80fb139e001c5fc687dc2d25bebad2",
+      "en_sha256": "f693095d47bb152d988311a60481646a43763fa0725beec1acde0cff5992eb18"
+    },
+    "dataList[id=61].content": {
+      "pl": "Przez pęknięcie w szkle spada kropla wody.",
+      "kr_sha256": "bd8bc414e0313e7680f8aee6d1f277c91bf95a304b450b5d05226c4e0c8dd832",
+      "en_sha256": "241f8e93bff90caa389d20ebc5c6410d0e8aff4cecd7cdb25045d98810ce34f0"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ledwie dotknęła ciała, Krwiopijca zatrząsł się w konwulsjach i zaczął wydawać straszliwe krzyki.",
+      "kr_sha256": "5fb0380226ad09ff45dfad51b08562b593d453bf9a40cb7d20e2bd80d13d8f42",
+      "en_sha256": "b50a60d39940a1ab5c4f78abc0e99cc3d3a962ccf8bb26e1e210af2ad984e0f9"
+    },
+    "dataList[id=63].content": {
+      "pl": "Hong Lu kołysał buteleczką z chlupoczącą wodą przed oczami Krwiopijcy…",
+      "kr_sha256": "407883819e819c10a7c44a229e40dc882dd73e82c72c60c0247836db48712475",
+      "en_sha256": "12f7105b12c516b076222dddb16e081ecb01db0ca65695ca286af71770dae4b0"
+    },
+    "dataList[id=64].content": {
+      "pl": "i dopiero gdy ten ochrypł od krzyku, podniósł młot.",
+      "kr_sha256": "b79730b5b80c0f3f8e23934437646133f3a938cbf87dd9f55682ca097d570933",
+      "en_sha256": "671f2202af3bc99bba745f1ed7ac5c928f52dcbb42fd95f85fc4ae20dbab2705"
+    },
+    "dataList[id=65].content": {
+      "pl": "Bardzo się pan bał, prawda? Proszę się nie martwić. Już czas uwolnić się od tego strachu.",
+      "kr_sha256": "128b4230eccd69a01d0a0a44440093962f73275c6439324f3684503cbb502247",
+      "en_sha256": "6f619c9b5eb621a2d18dfa16af56e07f8417358eded100118c1fd96b5df414bc"
+    },
+    "dataList[id=66].content": {
+      "pl": "Gdy Krwiopijca dygotał ze strachu wyrytego w instynkcie, Hong Lu najpierw zmiażdżył mu młotem nogi.",
+      "kr_sha256": "64df90580d43082ff79e659ee3069175adb0d1f7e5576e35a5794f16cdb2256a",
+      "en_sha256": "06d1a79d0e7c9c9d4a39c199e824bb3d96a72c51c47d3acb5d5f90f74bc34df9"
+    },
+    "dataList[id=67].content": {
+      "pl": "Aaaaach!",
+      "kr_sha256": "a43e2edd285a14053fe1d5ea9cb3e99ae051ae49d51537b751b5eebb16dae687",
+      "en_sha256": "0ee4aac36f398d8baf8f3812c252fa469c788def26f2202e0717be03d08dc825"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ojej~ Zmiażdżyłem panu nogi na miazgę, a one znów odrastają? Ale z pana uparciuch~",
+      "kr_sha256": "7418833e6b9ae8e01a211d321ea09020e1923497dafe30080116323acccc9751",
+      "en_sha256": "c3d887adc2979d3891fbc95fd4a18756c136cd88ad203d48efd7688b5c13ce0c"
+    },
+    "dataList[id=69].content": {
+      "pl": "Pokruszył wszystkie kości, żeby Krwiopijca nie mógł już ścigać ludzi… ani uciec przed nim, łowcą.",
+      "kr_sha256": "9baecd57d2bac2f497eab4bff99370b96158559e3147f9c3ef83d2af117493a7",
+      "en_sha256": "6ff04dbebd4a13cbeeff2000dfc07bc646f14820c2db7691ad1368393052c0cb"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jasny, wesoły ton.",
+      "kr_sha256": "2715977894fec0d6b00620d343431f549904e658d35d3794837e39bd376645c0",
+      "en_sha256": "7d4147d03769ce07c7a36bb032d30550ad29ea5e5d7fdd1e3c53d28f0f58dd0a"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ileż.",
+      "kr_sha256": "8f8894665fbe2b2e3eea902a6b8c9f2ec0cb87f86f6f22ed67ce8791ace1109f",
+      "en_sha256": "dd082c367379b61e84a292df8bd9587319cb8bef07f35f3ab4c771c9adf21f9f"
+    },
+    "dataList[id=71].content": {
+      "pl": "Potem wdeptał mu ręce w pył, żeby nie mógł już chwytać ludzi.",
+      "kr_sha256": "e380688e187d9c47e7445fe4a79c65848a60b8b59095de259c410f13a228b8ec",
+      "en_sha256": "b5f6eeed7c8c595b99598fd46da71d09242f4a96a47cb695f87a06227fb350ac"
+    },
+    "dataList[id=72].content": {
+      "pl": "To.",
+      "kr_sha256": "6ec1747f9b49903b5d2cbb958fe341925c1ec6ab31bd7cdcda196c4361dbd17d",
+      "en_sha256": "889149ff2abd3846fc24246580aa63ba5b6fe99869dac883b2be0a2f54d42645"
+    },
+    "dataList[id=73].content": {
+      "pl": "I własnoręcznie wyrwał mu ząb po zębie, żeby nie mógł już gryźć ludzi.",
+      "kr_sha256": "54680cb99a7e6b527eab25a338d0c6b70b9cb620847e0add3d39ec616a0079dc",
+      "en_sha256": "987952215430fcbd15a7652d312fa94c67805c111cc2e17f66958a6dd5f5235e"
+    },
+    "dataList[id=74].content": {
+      "pl": "Krwi pan wyssał z ludzi,",
+      "kr_sha256": "5a2709587d610c4692ad6262135b8bd17f88e078de33b55bb4a8c83e21802048",
+      "en_sha256": "34edf545c59160bdf6eadfeb0fbf0ea2540cbd03cdbce90efc8e6b1abfda44b9"
+    },
+    "dataList[id=75].content": {
+      "pl": "że tak bez końca się pan regeneruje?",
+      "kr_sha256": "a0ec2177fd10791404286ddadfa75c50d9a37e75f45aaef484e47511197f5e3e",
+      "en_sha256": "0691809dea5095f5bf165075ba4e8732dd5da663f757918a7a09d65eabb6127f"
+    },
+    "dataList[id=76].content": {
+      "pl": "Potem była już tylko jednostronna przemoc.",
+      "kr_sha256": "8b963de86b89a7b8d91dbea8b5a2849af5fe7c120e3eafa79348966bd78864f4",
+      "en_sha256": "5c0b8430f928ab8e63d661e069ef605d5419ffa3dd5b691b6fe1c0071c20d650"
+    },
+    "dataList[id=77].content": {
+      "pl": "Ten Krwiopijca wytrzymał całkiem długo.",
+      "kr_sha256": "edf17711a03c4482c968c867c19e86dc0eccfacd02fc670ef758b4758c9f7aba",
+      "en_sha256": "0638a382a06007ab8596c9630b9c4372bcee32781be313431d8d6c8dbdaad08d"
+    },
+    "dataList[id=78].content": {
+      "pl": "Choćby się pan tak szamotał, i tak nic się nie zmieni.",
+      "kr_sha256": "4fa746879ced09607eed7e9a93c6ed954cf82de379a8a92f5d47daa3c0df14f2",
+      "en_sha256": "38a4c538255049d53bb8fe7170081d5891f1ae87d962dcd462ebd73d0af2f0dc"
+    },
+    "dataList[id=79].content": {
+      "pl": "Czemu wy… posuwacie się aż do tego…",
+      "kr_sha256": "ebe76f61ae9cd8cac72de4ff38d7fb4329b5fa0a40dd0c30bb482a85accc5896",
+      "en_sha256": "0760c17164add8251b83618666dd5d34a9efbb37f430dc97ca923e9ebbdd261a"
+    },
+    "dataList[id=7].content": {
+      "pl": "…A jednak w głosie pukającego Hong Lu czai się złowroga żądza mordu, której nie sposób ukryć.",
+      "kr_sha256": "3a3c296087cc5617ad8de8b59eb4dcf863595f98197b2cdae6ffc29fb47cb3b8",
+      "en_sha256": "b637acd1ab198e9373784f91e6095205280f558a5cca567f317e7a9840a5a9dd"
+    },
+    "dataList[id=80].content": {
+      "pl": "Ja… nigdy nie napadłem na człowieka… żyłem tak samo jak ludzie…",
+      "kr_sha256": "242f819e317dbe61ea2b880957db18124f62e190ac9da0b09d8f99e73a64693e",
+      "en_sha256": "ead1921781518d809fcf9aa0913810c1a161a804578ad98d92845d017fe17523"
+    },
+    "dataList[id=81].content": {
+      "pl": "Słysząc, jak Krwiopijca bełkotliwie się broni, Hong Lu przekrzywił głowę z niedowierzaniem.",
+      "kr_sha256": "75f34fd91bc5dad5e8d0cad3818b90da3589106ec9e5f841ef4b93de3436c5ca",
+      "en_sha256": "1927abe2f37a363e6db18ee301a028d3f1293763c0198969887adb9162cb4f42"
+    },
+    "dataList[id=82].content": {
+      "pl": "Słucham? Ha… ha, ha, pan żartuje, prawda?",
+      "kr_sha256": "e936f03b77a2f3b2528fc2e499382f59e0d0bbe1462763245117c9c01794a77c",
+      "en_sha256": "1b17a923cf23706ac624ff249a395a7d500a9fbef9a63fc64bcd554dec19d763"
+    },
+    "dataList[id=83].content": {
+      "pl": "Jest pan potworem. Potworem przepełnionym żądzą krwi. To, że zachowuje się pan jak człowiek, nie zmieni pańskiej natury.",
+      "kr_sha256": "5577aaa10a2cc276d8742310775bca460b3bb10d2f511a471ad2d22b48c9fb21",
+      "en_sha256": "964c435bb15652e79145034882641ad785d93b4d19181b761266c88648217eb2"
+    },
+    "dataList[id=84].content": {
+      "pl": "Na razie wystarczy panu kilka trupów. Ale w końcu nie wytrzyma pan tego głodu. A poza tym to nie jedyny pański grzech, prawda?",
+      "kr_sha256": "b77cc1d896efe9b340a329498d29e5553e315f80923c6982571a24aec3d08791",
+      "en_sha256": "9b7e92a731006c2cb9fff9fbffe574477cb37c68464c4b077dbb9bb5eaf34448"
+    },
+    "dataList[id=85].content": {
+      "pl": "Grzech…? Ja… chciałem tylko… spokojnie żyć… z Rodziną…",
+      "kr_sha256": "fe9c63339fa426e679730512a8c4ed3a803ebd76f480ea8d7d3e08e2cad14da4",
+      "en_sha256": "70b1973d709a08e158a36bbbbc703fc1542f490f213fba0b04e987212101ab88"
+    },
+    "dataList[id=86].content": {
+      "pl": "Ojej. To już ta godzina? Pora kończyć.",
+      "kr_sha256": "24c8bbf3c07164d021e0f41ecf74581ebcc5643c75c6195ec1681a6c39525525",
+      "en_sha256": "118139fbba2f60b27c027b653fe7c7ddd963d1a3c4f601df58974a7fa3621a7c"
+    },
+    "dataList[id=87].content": {
+      "pl": "Z tymi słowami Hong Lu uniósł młot i raz po raz uderzał Krwiopijcę w głowę.",
+      "kr_sha256": "3c913bfd118ae948f388e0815a7266da19c3d0a7fa2d6316b158b0d72e4aacbf",
+      "en_sha256": "1b1b326a2e587ffeacc53f87559a176d50d2ec59ca96c14a41f463a9271c7ff7"
+    },
+    "dataList[id=88].content": {
+      "pl": "Niezliczone razy, aż ten nie mógł się już zregenerować… Młot opadał, dopóki nie wzeszło słońce.",
+      "kr_sha256": "00ea31a27ee2d4c41c4f75eb5cad2aa09491294424a5623a0b9c244749c77e70",
+      "en_sha256": "948e9786e50c4b446d20d371cd725ec1c013f49f88fd84704b3e09c0a9cb8493"
+    },
+    "dataList[id=89].content": {
+      "pl": "Dopiero gdy Krwiopijca nie poruszał już nawet palcem, Hong Lu wstał z pustym uśmiechem.",
+      "kr_sha256": "adb470d7ba25640b26a1e29c1486247abff3801d72abe3a089985cd63e7dcbb7",
+      "en_sha256": "643889ba15861cf2eba839d3fd0d72af5101787c5c9a2cab5db2c21b20db9b91"
+    },
+    "dataList[id=8].content": {
+      "pl": "Czy ktoś za drzwiami ją wyczuł?",
+      "kr_sha256": "208705863d3e5c8592e1bb848a4e6729bd148fccb914866f104f8ae7de9256fd",
+      "en_sha256": "7f2abed18a162797e0f0124892aef5fd0e3143eab7da187536b31851cf20bdc7"
+    },
+    "dataList[id=90].content": {
+      "pl": "Rodzina, powiada…",
+      "kr_sha256": "b74a0bf870d222d62f84a4e6d490f17611a4fe574383b89d9f7b0704e247c5dd",
+      "en_sha256": "a44eccb90400d0d4e2872f7033a1f7499fa364597ae379be94472c2f321aafa8"
+    },
+    "dataList[id=91].content": {
+      "pl": "Ha, ha… Mówił tak pewnie dlatego, że nie wiedział, kto mi zlecił to zadanie, ale to zabawne.",
+      "kr_sha256": "19dfc238b1c588be50f16bddb5b11627df614c854b601d8ec87ab4bfaf26b2ff",
+      "en_sha256": "68b0ae5ac1d086caeb1fcd169fb096ee47e43cf38e5704911c6787b6a1cca2a0"
+    },
+    "dataList[id=92].content": {
+      "pl": "Hong Lu rozłożył pomiętą kartkę, zamoczył palec w krwi na podłodze i narysował na niej kółko.",
+      "kr_sha256": "40c5ab79a3c6dffdcd836140449eb58d27aa38f0c732fb7392019f3d29a74db8",
+      "en_sha256": "f27edf0fdcff5a8025ded85838b748e427da1ec5af02e8606b299c8d4129e07a"
+    },
+    "dataList[id=93].content": {
+      "pl": "Na kartce czyjaś rozpaczliwa ręka prosiła o schwytanie Krwiopijcy, który nagle uczynił członka jej rodziny swoim krewniakiem i uciekł.",
+      "kr_sha256": "a7b75a0e6b03e0e0f03a6ba57e817612104f42a526526de7cfb8a9ace64ed773",
+      "en_sha256": "65fcb963454bc219845e46d865e312a9de299c0bc17a1830684b6439dc778398"
+    },
+    "dataList[id=94].content": {
+      "pl": "Czy kto zostanie krewniakiem Krwiopijcy, przestaje należeć do dawnej rodziny?",
+      "kr_sha256": "4b87f34ed30cf10a0fb1fc40a0ffc85d6c520b436ddbd6d030253d321a2d9a30",
+      "en_sha256": "74ee57b34681c4893255403b4439fbb02aad39ea67916273147927462aacb6af"
+    },
+    "dataList[id=95].content": {
+      "pl": "Tak właśnie myślał, i dlatego do końca upierał się, że jest niewinny, ale…",
+      "kr_sha256": "0cadfd6e2a399b3a0bdf7be3020cacb73fc33f3cddbd0f513efbe635d7d53640",
+      "en_sha256": "c6202027730c2f43d24c1174408ae0e9b896da5c60aae36ae3a7015fb35d33fe"
+    },
+    "dataList[id=96].content": {
+      "pl": "Hong Lu wyjął zza pazuchy kilka innych kartek, na których nie było jeszcze kółek.",
+      "kr_sha256": "bb41adac76c29f239bca517b420469cc822bed5bb87ea918f1e74f8da6be8b7b",
+      "en_sha256": "7c6457499269830444850c370d4948f7767b21e958043ee4df3b3729fd156b5c"
+    },
+    "dataList[id=97].content": {
+      "pl": "Potem rozłożył tę, która jego zdaniem wiązała się z tym, co Krwiopijca powiedział przed śmiercią.",
+      "kr_sha256": "d0c3d753f97e8347570e2a34ebdad62aaedcb02717de59dead3be5cccce644b4",
+      "en_sha256": "4a25d00c6112e7dad444751f94025bdab8cabf76818c59378c48c36ca98fb0c9"
+    },
+    "dataList[id=98].content": {
+      "pl": "Krwiopijcy są po prostu źli od urodzenia.",
+      "kr_sha256": "7cf342283b956398556ea934a516a739fdeb5b03a34d3eb4a652707de39f7c0a",
+      "en_sha256": "f68d85889d7a815d62a977276a0295a2ddc2074c3a48197fd2341852bb509242"
+    },
+    "dataList[id=99].content": {
+      "pl": "Plecami do wschodzącego słońca Hong Lu cicho opuścił budynek.",
+      "kr_sha256": "5531aab9bb69069279c6d4be027189307a76d46fc232e1ebfbd6dab4bede457c",
+      "en_sha256": "01a63540504ad9330a965a64210ea6c95c7364be736f9e0b3dfac9f60e2c5109"
+    },
     "dataList[id=9].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",

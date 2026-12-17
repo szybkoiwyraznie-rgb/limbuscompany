@@ -1,0 +1,369 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Poważny…?",
+      "kr_sha256": "90265baa63c5cbb2ff327df79e9284afa4c8b068258b29258c7af2886a9dd9da",
+      "en_sha256": "1f35479facc4bb0f6fd7279ec14e748953afcc8d4d0c9f558613b17d348af11c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Panie Yihua…?",
+      "kr_sha256": "30559a3cf0b4138551f28bb73c3a1a6b216663a2ba6b24472e1e73254eb8030c",
+      "en_sha256": "9d678fca7d760cbb62674c3f94113b5452af7b8def768c272cb092c2a924673b"
+    },
+    "dataList[id=11].content": {
+      "pl": "<Chyba… ten, kto za tym stał, wcale nie jest taką grubą rybą, jak myślałem…>",
+      "kr_sha256": "9dd46ed427c5da2bd15a7a572aced14e5ee985f6f403d3306dfa43c89973a460",
+      "en_sha256": "3a1f220dfbd6a65086931cc12a34c6d36f84bcc75735de2b812c8a1487f2a566"
+    },
+    "dataList[id=12].content": {
+      "pl": "Sądząc po tym, jak zmieszał się ten zdrajca o podłej fizjonomii, chyba tak.",
+      "kr_sha256": "9abeb3e1dab1bdf4a6c5240bd2a344b226e0bff7d1aedea2b4b519edad513f4f",
+      "en_sha256": "6b6d7b24cbd34ff1a52e0b6e2132e8055121ad67c52c08b48de6f7e9627b1e27"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie da się z wami gadać. Ej, Zilu! Wyrżnij ich wszystkich!",
+      "kr_sha256": "307bca431c0bb8323056a30e3de5436f761c4cf0422fa5d7f4811b61d79fc062",
+      "en_sha256": "6bae5f56d7d5362cf751c34f866001f4345497043e781202b23296eeda326dfe"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Pierwotny rozkaz brzmiał: zamach.",
+      "kr_sha256": "a0ebdcc144ac9e0d8923030a1d8940750b775d6854440df551a274a8d93af735",
+      "en_sha256": "d3cfd236f827c524f2953ee409a901c19ea18ff2bba8656579b23e3dab52bb67"
+    },
+    "dataList[id=15].content": {
+      "pl": "Przebijanie się przez nich i ścinanie głów kandydatów… nie było częścią umowy.",
+      "kr_sha256": "9ece0707ba2267a6dfb296d6f1410c9f7e951cf7b819e09363960451c985b9a7",
+      "en_sha256": "5193429577c3a3c413fe4c9408267f371ff2008a05d5adb49c8bb7f1b4be4fd6"
+    },
+    "dataList[id=16].content": {
+      "pl": "Cholera…! Co ty tyle gadasz! Masz robić, co się każe!",
+      "kr_sha256": "952530e6072306d1defcf2dc185550fa9640bb51810510189bd40acb1784cfd1",
+      "en_sha256": "9d9181f44a491b2246eb4a79de63fcdd684ca1cd3ee8d51d2e8d741afa576c4b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Mogę walczyć w pana obronie, ale nic ponad to.",
+      "kr_sha256": "66bdb6fa6275fe3a1142013e68518bea795f1863d9afe6a182b1aac8b6740abe",
+      "en_sha256": "f0179f0a77980dd35b3aa786683dbd25fe5bfb601ecaadee6defba43b0efe388"
+    },
+    "dataList[id=18].content": {
+      "pl": "Heishou słuchają tylko tego, kto trzyma smycz.",
+      "kr_sha256": "52e81a8484af836708bbe15c0b60baee8374593f9787d6e54a4bcd54b55ef4d3",
+      "en_sha256": "bb345f371270d1abe30812cce4b078a4e699e810ab3c6c067023135f7819a436"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Wygląda na to, że to wcale nie ten cały Shi Yihua wydaje im rozkazy.>",
+      "kr_sha256": "8afdd408b16694db76b906acfa1416178cd8e5fb60c4b6b1e74b26bff6773edf",
+      "en_sha256": "2867ec2853b9300124b4c637db119c43346a3896210971c47e725e358284ecf9"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tak. Ja, mając za sobą Heishou, naprawdę jestem poważnym kandydatem.",
+      "kr_sha256": "e5ecbf2dd0b2f6b297bf03b2d162f175447c17f2e9b75c15c78b2bb67a632ae5",
+      "en_sha256": "7b520f20a2028864e8a72a73dab7c9b528a32c168d1ddaf31c34bcfbd1419ff2"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jest na Wschodzie takie powiedzenie: lis, co straszy grozą tygrysa. Zdaje się, że mamy tu lisa z tygrysem za plecami.",
+      "kr_sha256": "0bf35a69385475fec3b17c9eae992e7e9475ac2e874d943290d39506dd12e7ab",
+      "en_sha256": "d678b54468a3a46d1f44966a07f6476662ba1ca4868216152bee5a7f01fd52c2"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ty tam też zamknij jadaczkę!",
+      "kr_sha256": "9f13c24918e1e57c4cedc0ccc371978e170c8f418fe41862dc00bc2e89c9498f",
+      "en_sha256": "a977265e0a695c251ccf318f820755211c904be33211b5fc8d75be29e24502cd"
+    },
+    "dataList[id=22].content": {
+      "pl": "Cholera… Te Heishou nawet jednej rzeczy nie umieją porządnie załatwić…",
+      "kr_sha256": "bd032804a837c3b329c380bc0461913945a23e96d076a3fb6b8ebaf4780f8510",
+      "en_sha256": "2eb9d49ae43478f044f74d95615740366c0f6cf33dc803699b9e93eddf3f431e"
+    },
+    "dataList[id=23].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=24].content": {
+      "pl": "Panie Yihua, Heishou były i tak tylko zabezpieczeniem planu. Bo prawdziwy…",
+      "kr_sha256": "c7f6fc54c847b01fb99485cc831da9e7e86e33432e60fb7a39accb8cd41b882f",
+      "en_sha256": "9a2ccb64986e0abe091a82737731991fd142dc623edb38498614c0dbdc9fa958"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ekhm, właśnie.",
+      "kr_sha256": "164bbee2a717386865cd5ed25cad21f7ab9b915ec615140c52abfe7b6d3b5143",
+      "en_sha256": "902bdd91f1984e85e83d350b317b137163cc84400c5a13316f15b10857600c25"
+    },
+    "dataList[id=26].content": {
+      "pl": "I tak zamiecie was ktoś inny…!",
+      "kr_sha256": "5f3138aacaa2af01f44979f3254b85dcfb8cba67924d4ca87f25d93534e37a45",
+      "en_sha256": "46600164f52898dd335801306a02d4ea56b8b833307d5129b4c37c3fff040575"
+    },
+    "dataList[id=27].content": {
+      "pl": "Często wspomina o zamiataniu.",
+      "kr_sha256": "a8b9471afb22dfc51a07afe8ff01d325f5655c583d7d8b49b6bb425eb708828a",
+      "en_sha256": "121a76f0c40ede24fdc3f0aaa8a87a6593967c270597b18c502c6025ea0e336c"
+    },
+    "dataList[id=28].content": {
+      "pl": "Co, przekupił Zamiataczy czy jak?",
+      "kr_sha256": "66d9e7f6b0bb8d1695f4c44018fbb55c0f9a0caacd53606168e911a5740a4d03",
+      "en_sha256": "4602479763fa2dc8dec4df28e6f0636c2eec23718303c9eccf6a2c5d54d3a0ce"
+    },
+    "dataList[id=29].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=2].content": {
+      "pl": "To chyba odróżnia mnie od ciebie, która marnujesz czas gdzieś na zewnątrz, szukając rzeki nieśmiertelności?",
+      "kr_sha256": "74db7ff51f324ca27499e910d56aa2344577a6b613d1c6a917ffbdcb35a6dcae",
+      "en_sha256": "a2c1a41784b610c55f5a9277cf13d02b79a220a6e4c348a0c4944cb8e94f9bc6"
+    },
+    "dataList[id=30].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Reakcja jest bardzo podejrzana, ale prawdopodobieństwo tego dąży do zera.",
+      "kr_sha256": "ca27cc41dbabc6d486da1663724d4aba4e96d616fd257a8463d064d0a1a7119d",
+      "en_sha256": "030e603d9b684ca126d4e08ae279308c3df2344fb67a41451462b7a7b45f469b"
+    },
+    "dataList[id=32].content": {
+      "pl": "Na szczycie ich łańcucha dowodzenia stoi Głowa. Innymi słowy, nikt poza Głową nie może im rozkazywać.",
+      "kr_sha256": "7c9cb5be2af643c99fc445bba21eef6af97e4cab0bb90793e68036eb1038694f",
+      "en_sha256": "a08a61a220b6191f4185a1ff7129d9793e3f27b2225849310a6c2485904d3f5e"
+    },
+    "dataList[id=33].content": {
+      "pl": "No tak… To przecież nie ma sensu.",
+      "kr_sha256": "48477d0f3a5482cb9aa2ed6b03e40cbccb1942c05c0b642debe605432174f3ee",
+      "en_sha256": "35acfa51c711116f6a053237603f4cf18400474ada900e8f2e92c8a6692bb2d4"
+    },
+    "dataList[id=34].content": {
+      "pl": "Do tego w czasie Nocy w Zaułkach nie wolno im tknąć miejsc wyznaczonych jako przestrzeń mieszkalna.",
+      "kr_sha256": "c8b6a0cb4b77d156060cbf04ba89cd1f9e1540a261838e2f0f66f4a20dee8b96",
+      "en_sha256": "325c57f551ee470cb51bab348e1b20fc476c6352099716dd5bf70bda72a61a92"
+    },
+    "dataList[id=35].content": {
+      "pl": "To niezmienne Tabu, które Głowa kontroluje od samego początku.",
+      "kr_sha256": "bd4390588878e3cf9d53e9ded9897e0f6c50dbfddbc9cf6c2b4ce9c4ea9a12be",
+      "en_sha256": "83663cb72c84c0f548a9e966e02af09ddcf4c21d02fbe3f17d1b4e8efd485daf"
+    },
+    "dataList[id=36].content": {
+      "pl": "Cały wysiłek z przepchnięciem stosu dokumentów, by Mephistophelesa uznano za ruchomą przestrzeń mieszkalną, miał przecież na celu właśnie wykorzystanie tego Tabu.",
+      "kr_sha256": "d3f5934ee6ed23552a86fd728ebb2b52d675e1edb2f4e1db221d180cace873a3",
+      "en_sha256": "cf26969d7b47b66d7ce0560092fab06ce3b857797f5a6a4c18ca7df161499143"
+    },
+    "dataList[id=37].content": {
+      "pl": "Tak, właśnie tak jest.",
+      "kr_sha256": "cc77b14f0caf7f0a8cf91d8882806fe70ae09b67a212b7b7c9d3c7bb9d994293",
+      "en_sha256": "4615990159bdedf3c9d66fc3f23a22709b8c88fe74b87b333481dab146cddb5e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Niepotrzebnie człowieka niepokoić takim gadaniem… tsk, zepsuł mi się humor.",
+      "kr_sha256": "ea190a7d0434212d30c3812c6ae00dc36fdf8ff5e6c1598ebf2365f20070f486",
+      "en_sha256": "ffcdba4093d8f7fd8a94266602ee74561ff0e570625006a24bfaf6e926c7475f"
+    },
+    "dataList[id=39].content": {
+      "pl": "Na tym się wycofujemy. Chciałem się wam tylko pokazać.",
+      "kr_sha256": "8f545ee26874ffe386e346aecea91d4509f0d559f36675c100f503e8fd71d66d",
+      "en_sha256": "bdaf75824f8c1dd15996250fe9c15ea5706370ed656b280ede995865e587d477"
+    },
+    "dataList[id=3].content": {
+      "pl": "…No i bądź tu mądra, od czego zacząć się czepiać.",
+      "kr_sha256": "a6b60befababd826c3bcea883a15e63b7eb68ca31e0f55cc013a16994755a005",
+      "en_sha256": "b3678f5b8ad21b3fb0d715146b6e2bade6ea2d1b42bdc07714434d578c5a10f2"
+    },
+    "dataList[id=40].content": {
+      "pl": "Niedługo i tak was zmiecie, więc pewnie nawet nie zapamiętacie, ha, ha, ha!",
+      "kr_sha256": "c6bb68102a64410010b0f466dc8e043c89a311bcd4b6e2a4237f7992a59a7f13",
+      "en_sha256": "8e8adff86d74eb5f98123eda6c49174875a891cc084aef787a845125f7f83d22"
+    },
+    "dataList[id=41].content": {
+      "pl": "Panie Yihua…?",
+      "kr_sha256": "30559a3cf0b4138551f28bb73c3a1a6b216663a2ba6b24472e1e73254eb8030c",
+      "en_sha256": "9d678fca7d760cbb62674c3f94113b5452af7b8def768c272cb092c2a924673b"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Lepiej się ulotnić, zanim powie pan coś jeszcze niepotrzebnego.",
+      "kr_sha256": "ae0bd097ced3e08f3f5c001cea70f9b98a0c9961e569435848867afeb7a5d87b",
+      "en_sha256": "a9d75b34e8da7179284394b5eeb60fe7e06ccc8f3319e100c2064b66e46ca8ec"
+    },
+    "dataList[id=43].content": {
+      "pl": "Faust ma rację: oni są zbyt podejrzani.",
+      "kr_sha256": "c50c6a188119b6ca06bcaad51d86a58b4daeef0fff762b761ad816d7d6ebe266",
+      "en_sha256": "5dce7ea1541e56537c816d7dda8048b48065f08958939cdcfe46697818d97ef2"
+    },
+    "dataList[id=44].content": {
+      "pl": "Roztaczają taką aurę podejrzliwości, że aż się zastanawiam, czy to nie jakaś wyrafinowana pułapka.",
+      "kr_sha256": "4a46e8dbc35a69c9e3fff64b4b55002ab1fdbc600a59cb96ff50ffdae1253b99",
+      "en_sha256": "b130d95ef6acc96bc791b7078893e778140f73650cd8b8eecfbd3233eebac965"
+    },
+    "dataList[id=45].content": {
+      "pl": "…A kiedy nic nie jest pewne, sposób jest chyba tylko jeden.",
+      "kr_sha256": "368c8904f972cd76495075a2db91df62248c920a4ae5172e3c378a7c7b70204b",
+      "en_sha256": "8f1d551e6b06bf71a9f8ae6551d284432adaf889866c8d1a7b870deaa5aadd3d"
+    },
+    "dataList[id=46].content": {
+      "pl": "<Faust.>",
+      "kr_sha256": "a9f662191b9682390a592389c18328c1a61a17e24316224404a8a5023c3a3d23",
+      "en_sha256": "946020ef9151a3e1bbce1f05c823523251edf960d4ef7d306453bdecb76b239e"
+    },
+    "dataList[id=47].content": {
+      "pl": "Faust zamierzała zaproponować to pierwsza… ale wygląda na to, że myśli pan to samo.",
+      "kr_sha256": "3fb83360b469968d629d9a21a014005545470649f4da8c4fc6d4388145fe0c11",
+      "en_sha256": "6b67a8f0200c5c8aa30cb4cfed6557796b1e0bfe99be85c24b8499a5df89489f"
+    },
+    "dataList[id=48].content": {
+      "pl": "<Tak. To… Outis.>",
+      "kr_sha256": "314cb770bed7acd16e7ecdb5bb5e489ee1f25d49440775812b6440fe49f3cc45",
+      "en_sha256": "3eb4c29669f49425d483a8986edaf8423df19447c4b8f1b3fc73abdecfcb8e3e"
+    },
+    "dataList[id=49].content": {
+      "pl": "Tak.",
+      "kr_sha256": "4011389a2cd3c3315b1b1c54bcad9f475093031aab0df8dad804f9e881cf22bb",
+      "en_sha256": "af59aa16c8473f040d1dae7fd30eab15cc057faf7dd4f2340a5150110802faac"
+    },
+    "dataList[id=4].content": {
+      "pl": "Haa, nawet nie chce mi się gadać. Nie mam też ochoty nazywać cię bratem.",
+      "kr_sha256": "ff790fd0889aa26726fb784312f55d835895f359a3697835ab344c8b7b791fd8",
+      "en_sha256": "ddaba3192305fcfb062769d1609dbbf80a6a3d27f21b9778b9a83a9c1ab5d77e"
+    },
+    "dataList[id=50].content": {
+      "pl": "<Mamy dwanaściorga Grzeszników i sojuszników: Jia Xichun i Wei.>",
+      "kr_sha256": "7f0e26562145b83b3efe75a3d3651ac358db50db239e913132c4225f0bac85a6",
+      "en_sha256": "d164b837670a96e138c987b4287fcf7ceaca24fe73fd87b72e85612438418f14"
+    },
+    "dataList[id=51].content": {
+      "pl": "<Ta cała Mao chyba się nie wtrąca…>",
+      "kr_sha256": "90de2dc6abf8bc873da2be24cf61d8c31f1c322fdb6e0e9d8bc3fe1fd3e3f0a4",
+      "en_sha256": "753bc39814711a28d16c24f42cd36b84e977ca4e95a4ee2a15c7ced95c077350"
+    },
+    "dataList[id=52].content": {
+      "pl": "<Czyli naszymi wrogami są tylko ten cały Shi Yihua, nasz przewodnik i zabójca… o imieniu Zilu.>",
+      "kr_sha256": "c7af1b4fd0d7f948ceacdd98e2b91c982afc3ea600abd2cf21114c4ea2e5686b",
+      "en_sha256": "03a3b62cb82f3cd569eafa574d763de45509f480e35777b0f610a924d3371eb5"
+    },
+    "dataList[id=53].content": {
+      "pl": "<Przewaga liczebna… zgadza się?>",
+      "kr_sha256": "c899cd90eb7499641c75a3ede252a41e6c8a9f0e978a3b592d0e5487e1481d61",
+      "en_sha256": "52b7ac27fe93ab01f0c623bba233f1218ce5371f7b479985f48add45fe2131fa"
+    },
+    "dataList[id=54].content": {
+      "pl": "Trafna ocena sytuacji na polu bitwy.",
+      "kr_sha256": "68a6a4dce77d9b2424f76085def7c4b2f6388ac0ae73ae6978b1f36792829a50",
+      "en_sha256": "735302630a9a3069d023b78d8267e3fed346aecbb431cbbdc14bef9b2a044b74"
+    },
+    "dataList[id=55].content": {
+      "pl": "Co jest, o czym wy gadacie…? Co tak ciągle tykasz…",
+      "kr_sha256": "de8c27dbe49cf6a30b27aa8086a8e1f3592257f7513c9af06df9f47b2c29c305",
+      "en_sha256": "b2a3c9f2bbc49e3aa5425af9b20454af7df167964705b3e24bbe85a3142f4fcc"
+    },
+    "dataList[id=56].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=57].content": {
+      "pl": "Przewodnik chyba się w porę zorientował, bo oddalił się nawet od Shi Yihuy i rzucił się do ucieczki.",
+      "kr_sha256": "71e537cc94419c6193d10fdeee861ee71cf8fe8810275acb582e1c558dc7ba6e",
+      "en_sha256": "aee23941db232d0bbb5ff2ccb9df6a95a07b5c6bffadcc6c3d39e87059f0e376"
+    },
+    "dataList[id=58].content": {
+      "pl": "Myślałem o tym już za dnia, ale uciekać to on naprawdę potrafi szybko.",
+      "kr_sha256": "5e53c238fd087dbaa546b07330aaac64bf094fac3a2fb7070ecd888e0772f949",
+      "en_sha256": "551b3b88a730922acfc3a63632180c158c7e1025756715fe00427dd20828a6e8"
+    },
+    "dataList[id=59].content": {
+      "pl": "…Ach!",
+      "kr_sha256": "f6ccbac7e693c9fa474b5f9befc73af98c052dbcc4ed8b5a9d68675b9bee0009",
+      "en_sha256": "8b19ba01fd3cf923497fe94daf8f1329b62b05d18e32234d0833067b6b92cf24"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kto to? …Brat Huan? Nie, nie wyobrażam sobie, żeby brat Huan w ogóle się do kogoś takiego jak ty odezwał.",
+      "kr_sha256": "ee03e78026c97686c72f06e6d366728b145c749bda814ade34c0c323641dc253",
+      "en_sha256": "2589f0fca8a731017ebb6344da1d34c4dd08ab62cb56a6bea664eda7706a84cc"
+    },
+    "dataList[id=60].content": {
+      "pl": "<Hong Lu? Coś ci się przypomniało?>",
+      "kr_sha256": "50904599995a15c79259e8c4f06f66e98c8ab93dc8e8caf093f75ef65a9de2cf",
+      "en_sha256": "a49e698e340a30ebe89cdf8ac4d09b20da82221f8d3402d2d81cd6b76b1adb8b"
+    },
+    "dataList[id=61].content": {
+      "pl": "Tak. Nie jest z mojego rodu, więc trudno mi było sobie przypomnieć~",
+      "kr_sha256": "bc67dbc9974cbc3c35e070671b2c46a4159535af68600c1b47d5b2960c7b1894",
+      "en_sha256": "ac681d03277e100205879e0645680590bd120a36fab4879ad62d8174b5f7a010"
+    },
+    "dataList[id=62].content": {
+      "pl": "To ty, bracie Yihua z rodu Shi?",
+      "kr_sha256": "8b26894e216a6bbae06e71fed96d08ac5382cdb4af0d9e0828f345170b7e9c61",
+      "en_sha256": "7236af9ef9df2fab89dc267343b6cac231dcfeac4129a6f97eb955aa52d685e9"
+    },
+    "dataList[id=63].content": {
+      "pl": "…Przecież on sam to przed chwilą powiedział?",
+      "kr_sha256": "a698173d6154b9a14ec0a462aee93b34c2e967dd2d35e9b4620a26e281e609cf",
+      "en_sha256": "1a3aa1d5dcd506a4c9d711602dd46ebf9e732b8546f2f82fd2e3eccff4524bbf"
+    },
+    "dataList[id=64].content": {
+      "pl": "<W każdym razie… Hong Lu, teraz chcemy go złapać i wypytać, co knuł… Nie masz nic przeciwko?>",
+      "kr_sha256": "4a017360dce56ca9a5a18cbe5f3e1a96b1c92e893470a3966c14fe4d6a294d1a",
+      "en_sha256": "ccb003f0f97216da06fcf98a73ac1e46c97e92faf69620830fec87118e7cebe8"
+    },
+    "dataList[id=65].content": {
+      "pl": "Hm~ On nie jest z naszego rodu, ale… brat Yihua pewnie też nie miałby nic przeciwko~",
+      "kr_sha256": "bfb337d60e02959ce86c55f805ba37ce254430f6dab0ace41ba34abd8923ed77",
+      "en_sha256": "4046e24ea41a4f39b0779785c71e032b2668e5aecc9e6c6dd715e91ede794698"
+    },
+    "dataList[id=66].content": {
+      "pl": "<To jeszcze jedno…>",
+      "kr_sha256": "16fd16a4dafc1c66890790e4d2dfd22044129fed0744ea37fe9ecaf070d152a0",
+      "en_sha256": "0c435df3b9bf37cf71878e765617676851900fb78a5189a83621ceb1c4b5c1c3"
+    },
+    "dataList[id=67].content": {
+      "pl": "<W takiej chwili temu, kto wydaje rozkazy, wypadałoby powiedzieć coś efektownego, nie?>",
+      "kr_sha256": "6412b6ac35eeef650ecd5302b050be9f3fa564b648474d17b3d74fa7e7016f11",
+      "en_sha256": "ad079481d2267687611387fdd9dfc7a5b40bbe7ddad45232f4f6b6c46543847d"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ojej, to byłaby wspaniała scena, jak z jakiejś opowieści!",
+      "kr_sha256": "bde6ed7149612afbb447d2436f097bc81929aba4d4d34638b8aa5599f88cfce5",
+      "en_sha256": "45b8708a3aef303ef0dfd0afee7d8ff0423fd82af12cd8ff637923e0939ea643"
+    },
+    "dataList[id=69].content": {
+      "pl": "…Outis kiedyś mówiła.",
+      "kr_sha256": "9fa42bd6d39f17a17ef9d5376bfb053bfaf22b9a9e87c2c35f30cc2a332c4be2",
+      "en_sha256": "891370887e94121a94562be48131e8115303307ab90fa9168cd4729641690bce"
+    },
+    "dataList[id=6].content": {
+      "pl": "O czym ty mówisz…?",
+      "kr_sha256": "6b93f1fa33af509c33cc7294ba1dfa7e7473e591530ea96ff61edafc7f2c48e6",
+      "en_sha256": "13ead2b0adeddb67d0d2aa71ba86066b046273d6714a5efdfa06b77879cb6274"
+    },
+    "dataList[id=70].content": {
+      "pl": "Że nawet w bitwie, w której ma się wyraźną przewagę, od jednego słowa dowódcy podnoszącego morale zależy powodzenie operacji.",
+      "kr_sha256": "08b7c0dff9b5a5f3afdce9d47c5e0aadc93eabad4f3d98d68c4b41c9850a438d",
+      "en_sha256": "ccac743bf606ce1bcfc49f3a835b6017939654b7d2251f95461c2af7cf84f7f4"
+    },
+    "dataList[id=71].content": {
+      "pl": "Dlatego postanowiłem zacytować słowa wodza z książki, którą kiedyś pożyczył mi Hong Lu.",
+      "kr_sha256": "46051452436836f748961c8ea183924593cf9cfe93bf4673c7478cc4cd8fa7cb",
+      "en_sha256": "22988471ac95b2b9feb612748ab46f6668effa84024e74404ebdc9b129650ca1"
+    },
+    "dataList[id=72].content": {
+      "pl": "<…Bić!>",
+      "kr_sha256": "4d71fb2bb003c51f78bd11bcfc39618a59ee12cf9b093dd792a4622efa872a93",
+      "en_sha256": "7da642db3fa95c42f45a473c36febb7520c0e5d2ce503ba871e0b66dc5d79e30"
+    },
+    "dataList[id=7].content": {
+      "pl": "Pytam, pod czyje skrzydła się wkręciłeś. Kto rządzi Mao? Przecież to nie jest twoja liga, prawda?",
+      "kr_sha256": "0f986b4f880718e2eb348bf5ada46c2094552ddd7641ff2f0d47f92838b8551e",
+      "en_sha256": "9c1b04f895aa189a17f0975f8c1ae652183ebab1d92a3c129fad48fa627c7e3e"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ty mała kruszyno…!",
+      "kr_sha256": "5b46696a10fdc28f20cde1d8171add0352c3ec747c504a48e62d9a35f9cf940d",
+      "en_sha256": "6476ee766f714be8677c55f87aa272b8acb6834bf45e69a990fd1711d690f5b0"
+    },
+    "dataList[id=9].content": {
+      "pl": "Akurat ty to mówisz… Pff.",
+      "kr_sha256": "ae6919a5c461e6c44da3f3445c6ab6aae943b91f612611d6a21ba436e9d2ae58",
+      "en_sha256": "75a12352f3ca5fdbc77408e2b7a2670012e80ff51d60b1d3ea681129a4366975"
+    }
+  }
+}

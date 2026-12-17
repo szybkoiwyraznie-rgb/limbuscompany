@@ -1,0 +1,49 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tak oto pokonaliśmy niedźwiedzia i zdobyliśmy legendarny hełm Mambryna!",
+      "kr_sha256": "d0cd24f57bee681261d316af01a68bf80e029ae673acbfda2cf572f4dac04ef5",
+      "en_sha256": "5c076c5e03b36eb1bbcb5207d2f056200456826af4cafc77bf94e22d18d3f576"
+    },
+    "dataList[id=1].content": {
+      "pl": "<color=#ffef23>Niedźwiedź?</color>",
+      "kr_sha256": "e66e720ae5e8b3cc139ad34ce41b499758f44ef5cdb29bac39d628540626b6b5",
+      "en_sha256": "c9f33cc59f31afe3aeed5e2532ef49c22539961d5289620eba8b4975e9cdf967"
+    },
+    "dataList[id=2].content": {
+      "pl": "<color=#ffef23>Jakbym tylko chciała… to szczerze, w trzy sekundy…</color>",
+      "kr_sha256": "b0081ebacaa6aa9755c24a4749ffc8e89f7e276ce4807e687118c0349e858f40",
+      "en_sha256": "4a8aff8e15b06db678ef2c2888b9e59b0b1c047d90c4f0fb125a1826fea590b6"
+    },
+    "dataList[id=3].content": {
+      "pl": "<color=#cc2424>Zamiast kończyć tak nudno, czyż nie lepiej walczyć, jak przystało na …, hm? Jak w tych książkach, wiesz.</color>",
+      "kr_sha256": "89f063f5f5601faefe57ca3de31536bbdb6006e4cc710dae5f24e868178028c5",
+      "en_sha256": "2e58a25c7b7ffc201e399df7f82b209e5fa11c4eeb1aef1cb33c79afb7684f4a"
+    },
+    "dataList[id=4].content": {
+      "pl": "H-hełm…? Czy to naprawdę przygody pani Don Quixote?",
+      "kr_sha256": "ae0f52af33e57bc68f3db5a686777f699433a64a13ae8b6fdc49f8a6c3f6c098",
+      "en_sha256": "1758d4d764bffbe04b9b23629dcf3d3f4e8f8d07875372bcbe04dcd4cdf62a4c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Panno Don Quixote, zda się, iż pani własnych przygód słucham po raz pierwszy.",
+      "kr_sha256": "7dde9455e93837f48a51ec7f52925a28d52787ff270897c370d5a7f9c745102f",
+      "en_sha256": "22fae31d8d1f8810e66ef2756a646dff0d797350becae25ca226a63df416aee6"
+    },
+    "dataList[id=6].content": {
+      "pl": "Zwykle opowiadała o przygodach innych Fikserów.",
+      "kr_sha256": "3f92cbbfb1892c29df9d5813ddb37b94938d3873612fe6970185bf6569fb3f21",
+      "en_sha256": "965e1546c7c320df58d1c1623a64e01c54bf6ce77398ac61ca3a0390af57ab38"
+    },
+    "dataList[id=7].content": {
+      "pl": "Albo uparcie wypytywała o nasze.",
+      "kr_sha256": "98e1880957e9989832cf68c73d155f14f3728a92afc3687a2a5b8f6a2e134061",
+      "en_sha256": "b38afbf7ccb5484dea4d050efd73772993644a64c2013aefe24937dec316c6a3"
+    },
+    "dataList[id=8].content": {
+      "pl": "<…Nie wiem. Ale słuchajmy dalej.>",
+      "kr_sha256": "750b9e38ef230452646bc6ae8e7da10eac2380f19c5c8e6fc947577aa2ae1305",
+      "en_sha256": "65499d65d436544900e6f4a57f018a608a8a0246c6f3153e99aeeaf6b3884eb0"
+    }
+  }
+}

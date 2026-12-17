@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "A ja chcę się bawić w robienie pigułek!",
+      "kr_sha256": "541a7ec49133f0cf839feb880681a56cb9059755d985e8f30b4f6a6f85757aaf",
+      "en_sha256": "0421c64762dc189e953c6499d6c54a16e9e1d4160bbe8c1144a17f2a44b69ace"
+    },
+    "dataList[id=10].content": {
+      "pl": "Może naprawdę by mu się udało.",
+      "kr_sha256": "cecdc5cdb37ac71308a19fc37f2d42147cfe11e5bf5cd5ace54b482d3278b75a",
+      "en_sha256": "0b36b8d84535f77a67d3e2de18ffe7a84f03ed24619582546f5e61023fce73c4"
+    },
+    "dataList[id=1].content": {
+      "pl": "Mieszamy piasek, kamyki, liście i nasiona, a wygrywa ten, kto zrobi najlepszą pigułkę!",
+      "kr_sha256": "3f1fc91e18af36606349cd25e1abeeff38ace23128162a02a1b1f016b79ef982",
+      "en_sha256": "d240a6398869d80d3b1a673a288a7dd3f1dcdd1e64c872fc94adc3f287c67465"
+    },
+    "dataList[id=2].content": {
+      "pl": "Uciecha.",
+      "kr_sha256": "103945960507743d941a878c0797ff4c60b890407973ff63055dc6bb66767ef7",
+      "en_sha256": "799e75b38165c2854962adf204ac1ddef1af746da72e8a82ac9551f23e9cb75a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Huan ciągle za mną chodził. Pewnie chciał, żeby babcia go doceniła.",
+      "kr_sha256": "f76cd162795ba018cf1ac90f58057ad044e10aa7d0eec04a1ea8a4b04c4e0fc5",
+      "en_sha256": "b280c70cae5c5be3c9424cd4e7a35b6ce3d30aa00328c026ab9826e832f2ba4c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Huan od małego miał coś takiego jak marzenie.",
+      "kr_sha256": "ae20c3a423e267edecfd50e2278a7fa1cc1a6724411070afe59182b51fa915b0",
+      "en_sha256": "d3462a48b585798ed6fa2bde6f0499c31ba945b1010e3da3c5e76c6511d62eed"
+    },
+    "dataList[id=6].content": {
+      "pl": "Chciał zostać jednym z najlepszych twórców pigułek w Mieście.",
+      "kr_sha256": "582d1e79bf670df4045af7e978edb2104261cf77ee64e635f10f12dadb75dbc1",
+      "en_sha256": "26ef5ef5c7f2675e53f979165c30fe799ccd2febba55adecf2f874a513ffc3da"
+    },
+    "dataList[id=7].content": {
+      "pl": "Przepraszam… że cię nie posłuchałem, bracie…",
+      "kr_sha256": "57de625f2de8bee7ddc0d5ddcf48a143eb277b7fc5be648d57e570ca38bf64f8",
+      "en_sha256": "5bd4826053d5ba8b1e63439d5cb4ffee190ba065f708d58e6e2e87fee9490761"
+    },
+    "dataList[id=8].content": {
+      "pl": "Tak ci… zazdrościłem… chciałem zobaczyć… co tam… pokażą…",
+      "kr_sha256": "f07ec88ebfc98f8be926a722a5d97c928764d30c2f5d6735d4bd9fb7ee225c26",
+      "en_sha256": "9d4b0a5215b61e60627bdf1c86768f461cc6bd98217468b168e888374d96b8ca"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    }
+  }
+}

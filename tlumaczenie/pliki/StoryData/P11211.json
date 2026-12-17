@@ -1,0 +1,474 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Biuro Ognista Pięść! To strój naszego Biura Ognista Pięść!",
+      "kr_sha256": "5eff933fc15e60fb5d1b408d66971ab246faa6fd6278d25679fedead43e6ef99",
+      "en_sha256": "6a200c78ef9455b7a33022bacb5d7511e6b4b7f3fc3e6da834321e8e40bbc4ea"
+    },
+    "dataList[id=10].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=11].content": {
+      "pl": "Wszystko w porządku? Nagle stanął pan jak wryty i nie odpowiadał.",
+      "kr_sha256": "7c8b6c05f0ce30da24fe4d07e89e11307ac88de9038f6eea4f1b63649585951d",
+      "en_sha256": "a548f985e5b7cfa0cd465f776accb19b796bdbfe15bc97b5cd2f7157debbc35b"
+    },
+    "dataList[id=12].content": {
+      "pl": "…W porządku. Tylko na chwilę zakręciło mi się w głowie. Ważniejsze…",
+      "kr_sha256": "81d02bcfc97d17f0fd1717fce06e35ee41641620b9b7c664bc92517de3ad09b3",
+      "en_sha256": "b6e3da48143fd452bb499afac8c1eb7ace3af7f729a815c3a2cb66cdac816e47"
+    },
+    "dataList[id=13].content": {
+      "pl": "Dzisiaj też… nie otwierają?",
+      "kr_sha256": "68ddf25f1fdcaafa2c093b36d4d5cfb6c0b5ce7f66173ca2759b0c5fbd8eb9d5",
+      "en_sha256": "3fd814705c654922bf5abfe8e582f14e5341de40e8252d4a6a390c042f525b25"
+    },
+    "dataList[id=14].content": {
+      "pl": "Wesołe miasteczko, na które tak rozpaczliwie czekałem, nie otworzyło bram.",
+      "kr_sha256": "f7be8cc50dfe9dcd2e0af0d0c831dc07befc2fc6545c4b69482642aa24fd5416",
+      "en_sha256": "5743ecb1c51c8278ff7a5c8217aa0e9d3ee7abf6f7fa460ec07d219e6e13e991"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ostatnio pada bez przerwy, może dlatego w ogóle nie otwierają.",
+      "kr_sha256": "6c7ec01007009d982861417ee3062fc1b584cf5c9cd0854d12e3080cadebece1",
+      "en_sha256": "3ebd5cf39c19edcf97a35082cce3219b6e41f61eee49af59107ec4a58f12c2f4"
+    },
+    "dataList[id=16].content": {
+      "pl": "Powód był prosty. Deszcz nie przestawał padać.",
+      "kr_sha256": "d9c0fc5c6113cf3427538302c31909da39f102c22dc50ce0f24dc464c590166c",
+      "en_sha256": "6e6ec25dd954847065d12ee9d02379b09205f807cbe498bbb652bdd4939199c0"
+    },
+    "dataList[id=17].content": {
+      "pl": "Nie mam też dokąd zawrócić.",
+      "kr_sha256": "7ff46fe8a47f9cec8c89cc882d2c67bea2cb9f292085d8dc717c2a39eb95f68e",
+      "en_sha256": "c174e81af573c90f234fbc596cfe6b5e4ea141c613f642f03ee911c1ce7fa859"
+    },
+    "dataList[id=18].content": {
+      "pl": "W Biurze Ognista Pięść zostały mi tylko pokój, ciasny, choć pusty, i listy ponaglające do zapłaty czynszu.",
+      "kr_sha256": "2c08dbcdd040c661e9330cd4ce3baf123ebd71a6cf92c145d2503ae2796ba7b7",
+      "en_sha256": "9494c8993ab03f418e52ebd52d2400c9d05ef84bdc82fdaf3fc6937a3c42f3e0"
+    },
+    "dataList[id=19].content": {
+      "pl": "Chciałbym… na chwilę wejść.",
+      "kr_sha256": "6479e472fa2181332b67cede9e158b22e838f7f23cc006267d7355d77f8b4f52",
+      "en_sha256": "a020f2350451b3354c47752a437c218c4c1cc40ceefd0949043b5727ca6348fe"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=20].content": {
+      "pl": "Byle nie do namiotu operacyjnego.",
+      "kr_sha256": "535fd5a5f08b460e361857040bf23dfba37445f2640082994bcf576a8fcd3c0d",
+      "en_sha256": "9ebb8b7b53daf2dd9bd172b28dd5250d567539b3cbe317f0695776fa3bcfc75c"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Chce pan odszukać rzeczy po zmarłych?",
+      "kr_sha256": "0012b9c253da9982688b0e63a8882fe6eb8b75a0c3fe82d05c934f58eb225a9a",
+      "en_sha256": "457de88d242f4fc8bb12d582f13bfda8db4be99ab19cfb493eee843087e2b05a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nie o to chodzi, ale… Nie, w sumie lepiej je odszukać.",
+      "kr_sha256": "dad8a6019fd9abcb82fde628ba727d7b55545baebef488738a344cd8414553ac",
+      "en_sha256": "cc078c399f4170651395252aaaf5d3b8ba53583c97413ab77902ce501160e245"
+    },
+    "dataList[id=23].content": {
+      "pl": "Plac był rozległy, ale nietrudno było rozpoznać, gdzie było otwarte wejście.",
+      "kr_sha256": "ded48cab4784c5d87dd96ef84c6217eb8cce0304d1e701f8ce085a8a94f56153",
+      "en_sha256": "8e5f8558c0bb87baa87fa0686df69db60608c008ebe9063d9d19419cdf156c1c"
+    },
+    "dataList[id=24].content": {
+      "pl": "Bo w przeciwieństwie do krwi olej, który wyciekł z kanistra, niełatwo się zmywa.",
+      "kr_sha256": "98f17ea45798d712baa677881c53ce47584e41b07ef10486b55aa6db9ebe2ce2",
+      "en_sha256": "2a88515e93d3a30a936d7d5a6e7531c4b33254a5522ebbb6c5f63f8ed4994da8"
+    },
+    "dataList[id=25].content": {
+      "pl": "Na końcu tęczowej smugi wyraźnie widać było rozbity kanister i porzuconą samotnie maskę przeciwgazową.",
+      "kr_sha256": "d4c44970a59656af25fd5a8bf376df9e258981d5b85820084d06d90a0ecca396",
+      "en_sha256": "03063b2769cb7ae8ce2756b2234fc2344db837b7f707fb739029e3cf3f8cd7c9"
+    },
+    "dataList[id=26].content": {
+      "pl": "Pół miesiąca temu.",
+      "kr_sha256": "151d733dea6f1bd123d6c86a11e772d0c07bfd9191b8a4f6cfe0393625b38cb2",
+      "en_sha256": "b32d11185405d0ef188230c381ed6aa7874a806c33460e3fc8c23642fa5deded"
+    },
+    "dataList[id=27].content": {
+      "pl": "Szefowa zwołała wszystkich z biura i otworzyła okno na oścież.",
+      "kr_sha256": "bcbd58996aa8c3dcac81c22182fc0fef09927d68c3c29e5a3f3b12a604eda2b4",
+      "en_sha256": "69483f804928c6235839eb3cbd3f1687126ce8478aa846c49165c5735773e71e"
+    },
+    "dataList[id=28].content": {
+      "pl": "No, popatrzcie.",
+      "kr_sha256": "393f67025f2686b9c6715fe9ba97698239f04d989b85a1588f275d7e970ad0da",
+      "en_sha256": "ad61f2a6c21212624e50b87c2980bb85491c37b59283a6e9274e0d704d76f5da"
+    },
+    "dataList[id=29].content": {
+      "pl": "Za oknem rozlewało się mętne światło wysokich, wysokich budynków P Corp.",
+      "kr_sha256": "7ce7c08b6384d6a62bea28b643574a23751d9e1bf23f5af317d0572889c3e670",
+      "en_sha256": "dd1ac55363e15133e63435ffa725f226ab7cba427c306fdb7a612154e841341f"
+    },
+    "dataList[id=2].content": {
+      "pl": "No proszę… Wiedziałem, że tak będzie. Szefowo. Skoro żyjesz, mogłaś chociaż dać znać.",
+      "kr_sha256": "0c46316dfeada3ab7d44a21fff4647061c5876b56a1a5a73c8adfc9c1df4a6bf",
+      "en_sha256": "d13f3027eb418b97b29f230ceb08141dfab85b00b9570f7cc97dff65dc133e81"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jak tylko dobrze załatwimy to zlecenie, dostaniemy premię i też zamieszkamy w takim porządnym budynku, mówię wam!",
+      "kr_sha256": "8a9b4b58458f4caf4189700ed3c6221f9cbc7e64273134e1b23164dea5c0d0ae",
+      "en_sha256": "4b3b24febc3da7d2651bcd330a8916def59695d3fe224d366abb032804a624b9"
+    },
+    "dataList[id=31].content": {
+      "pl": "Jak dostaniemy premię, najpierw się przeprowadzimy. A potem wymienimy sprzęt na taki, co mniej pali.",
+      "kr_sha256": "0a4307e1bcb83f86b9e0e3716b0c6e133e08dd765789663fc267f26abe5c5545",
+      "en_sha256": "ba629aa1818a11985023686a50a934149b1b8d57c68d3ce5b9696a60f68aeed3"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ojej, ale marzenia. Takie podrzędne biuro Fikserów jak my ma zgarnąć premię? Dobrze będzie, jak po drodze nie zrobią z nas żywych tarcz.",
+      "kr_sha256": "ad2e891744469a9d54b50f175e796e9964e06a0eb911ec682bc13613bbf9fb75",
+      "en_sha256": "a9aca83597b8b13a5ce38993764807010e7cfbf71f9c971bb70463b53b471926"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ech. Mówię przecież, że to nie takie zlecenie! Nawet nie musimy likwidować tych całych Krwiopijców czy jak im tam!",
+      "kr_sha256": "53d731cef34ae18670a4d277b3a521ce91110afa4ab3f924fb2ea6a1d946b7ff",
+      "en_sha256": "151e824e02835533e267b21bd7b73836d16aac8d66b1b4340ca701935473d1fe"
+    },
+    "dataList[id=34].content": {
+      "pl": "T-tak jest. Słyszałem, że wystarczy wejść do środka i przeżyć. Zdobyć tylko informacje na zeznania, równo piętnaście minut…",
+      "kr_sha256": "3f88e233ebd73a220cd23c8981cabf2f33c280f1af8c0b73dcfa07b4be28cde7",
+      "en_sha256": "e08a43b94cca69fd805a54405ab813bd0a8c62e98a297b142b828d2e440a09cc"
+    },
+    "dataList[id=35].content": {
+      "pl": "Sss. Coś mi się to nie podoba…",
+      "kr_sha256": "c260c03e016319a83b99c633e3822817535edc0a76b9c5872d4f51a20d590d3a",
+      "en_sha256": "ffb49c3eb66333ab3062c8abdb3c4fdbbb7e9124fd1611bc7bf322bb3071ec15"
+    },
+    "dataList[id=36].content": {
+      "pl": "To przecież zlecenie otwarte od Skrzydła. Podobno bierze w nim udział mnóstwo Fikserów ze Stowarzyszeń, więc co ci się tu nie podoba?!",
+      "kr_sha256": "052fe9b9ac5318eb235cf53233a9b9646fee15fb98151db19d58bd8a23e82105",
+      "en_sha256": "3ad65c5218da5babce546118e1bb2de1eb8910d3a1cb0a76f4077e61cbbb3726"
+    },
+    "dataList[id=37].content": {
+      "pl": "A! Właśnie mi przyszło do głowy: może przy okazji zerwiemy parę ulotek o ratowaniu ocalałych? Na stacji całe mnóstwo wisi. Wyobraź sobie, ile kasy będzie, jak uratujemy choćby jednego!",
+      "kr_sha256": "0a6a366b16ff90de59b970f69ff41cee2a485d3ac086a37085b71358d672f8df",
+      "en_sha256": "9bf2b2c9ec8890591400a1f7c6c88d05854a8ddc0651f508d8878e2d358b526b"
+    },
+    "dataList[id=38].content": {
+      "pl": "W głowie kłębiły mi się bez ustanku wątpliwości.",
+      "kr_sha256": "6be5939361070fea2fd19587282de134abaec8438491cc554ccb2908faa6bc1f",
+      "en_sha256": "9e24f68f1e36059681418b383c8bf991f2fce071ca3556d1ba24cf24d340c714"
+    },
+    "dataList[id=39].content": {
+      "pl": "Po co przy obławie na La Manchaland, uznany za Koszmar Miasta, takie biuro z peryferii jak nasze.",
+      "kr_sha256": "80887d9d4fe453c73cc3afe15dc04257c56e0c2a17d4620da1cb0a4cde6cadd0",
+      "en_sha256": "41d2ee1afeb6212055548d2af34c304b1be210528a9adaa1f378c677a79d4d7f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Do krainy… marzeń i…",
+      "kr_sha256": "0f908929988abadcbcb1a06ef56d8e0ff38eeade1857a38f24488ee2843d9d00",
+      "en_sha256": "573ea4c7b3f88ac0f29664b5b4e20e1b56ce7cffdcd892312ef982cc05dd543a"
+    },
+    "dataList[id=40].content": {
+      "pl": "Widziałem, że biorą w niej udział niektóre biura, które zdobyły sobie w P Corp. niezłą sławę, czemu więc jeszcze go nie zlikwidowano.",
+      "kr_sha256": "b3ea75e283ad55cf59f52634d563d10f7dd8e594333f58a352414a43c1598ff2",
+      "en_sha256": "d07fca58092a9ad24034180aea5b296a77db71503533ee03db18b79a1c2e2380"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ale patrząc w błyszczące oczy szefowej, nie potrafiłem wypowiedzieć tych wątpliwości na głos.",
+      "kr_sha256": "d47fb00c6cab5b911cfb05ebe3fb1923b3b0716a675bb6b983b806b7b0624f19",
+      "en_sha256": "75543182911564478af3bc4aa4ca6e6668f2c8520f6cacfdf7a9f92fd0387c29"
+    },
+    "dataList[id=42].content": {
+      "pl": "Musimy się stąd wyrwać. Nie możemy wiecznie mieszkać w takiej norze i brać byle jakich zleceń.",
+      "kr_sha256": "9ee305d120130b9598b5049476c7b1384cc0d327dfe3d43074e5d3faff9d93b5",
+      "en_sha256": "773f33df0e03bf2fb36d8efc43addd620a30cdf82ddf453a0be86a1f6d45ee12"
+    },
+    "dataList[id=43].content": {
+      "pl": "Bo ja też chciałem się stąd wyrwać.",
+      "kr_sha256": "933e7b0f853c95d3bcf5d1f4a5158c7c6ff86d45f28b7c2b70c06e659c42ba1d",
+      "en_sha256": "b994bbf4fbdf11a3fde7fa036d1d7acfdff59fc8df4569ce74aff7ff92f91604"
+    },
+    "dataList[id=44].content": {
+      "pl": "Nie chciałem wylewać kubła zimnej wody na nadzieję, która rozprzestrzeniała się jak ogień.",
+      "kr_sha256": "80487ba945047fecf03b0c8755aa79e2064ef3a9676bf78be8008bf18ab99534",
+      "en_sha256": "ce8998f4b9a0c3dc6a614378b605504488fe2281421f44cfd015a0628e6f28a7"
+    },
+    "dataList[id=45].content": {
+      "pl": "Wszyscy chcieliśmy uciec od tego posępnego życia, wilgotnego jak suterena, w którym nie było nawet dnia ze słońcem.",
+      "kr_sha256": "6ab11c4cd2253159a648d3db9608149b0e3b3441d044cfefe2c322b9e3233d6a",
+      "en_sha256": "903bb7da3dd9f92fc4e18db30a398a0ec875425de70bdea847f720362274776d"
+    },
+    "dataList[id=46].content": {
+      "pl": "Przyjęliśmy zlecenie z resztki optymizmu, która jeszcze tliła się nam w sercach…",
+      "kr_sha256": "233dde950db16e65eba6f1566f8f24a1888e4c38c1346f50ea48a38b67274d3c",
+      "en_sha256": "dcfed24ddadd608d94e1b31a0be1f6dbac8804f40aea14966540c27bda7ffe4a"
+    },
+    "dataList[id=47].content": {
+      "pl": "a zarazem była to nasza słaba ucieczka, bo chcieliśmy się oddalić od tego, w jakim położeniu byliśmy.",
+      "kr_sha256": "00ff0f3b654d41c9589c3f2a535d52eba65359a24fb483a1d24386d019cf6f62",
+      "en_sha256": "e6123b5fd12627675cfad2de4b35b0fd6a5af28451edee18935bd4d51df5bf3b"
+    },
+    "dataList[id=48].content": {
+      "pl": "Mówiłem przecież, że w deszczowe dni nie otwierają…",
+      "kr_sha256": "5b283b0a01822c0c278fde85e03b7713a152e66c808a0d35a7e07171e5ed14af",
+      "en_sha256": "e8b11e87ba9d6b25116006fb143e4828d83e05c310a6e998e82036a7fb002531"
+    },
+    "dataList[id=49].content": {
+      "pl": "Rzeczy po zmarłych też już pan ostatnio wszystkie zabrał.",
+      "kr_sha256": "3e0ec3f2c95d7e4fbde1e4766ce288f9228599123d30ae53cc365fdfe595986f",
+      "en_sha256": "491ca3d722208ad5e632412397dd3c5dcbc73d69525bcdefdcc1c555c06f517e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Opamiętaj się, człowieku! Gdzie ty tu widzisz strój waszego biura?!",
+      "kr_sha256": "d73e131c69eeb3189413b607b7e39d9bdf9ccb585bb42ee54462b97b808748f0",
+      "en_sha256": "63576f545c671fefa905ccfa6f1ed1a30f4165b9067f421cf8cc8797901a31fd"
+    },
+    "dataList[id=50].content": {
+      "pl": "Także później przychodziłem na plac codziennie.",
+      "kr_sha256": "4d6a84cc31d3d0e32504560b590cefe8918ea5468c035976f86ddf8655799eaa",
+      "en_sha256": "3d6db61fa702571afcf88ecffc203f3b99ca8c02aa060a11773e70e08b55f1bd"
+    },
+    "dataList[id=51].content": {
+      "pl": "Sam nie potrafiłem powiedzieć, czy to przyzwyczajenie, poczucie winy, czy zwykła obsesja.",
+      "kr_sha256": "9cf70a29de469b7c96c4e7ed1deabf497e6bb2d1a0369f66b187c218e6838677",
+      "en_sha256": "a443092d5726a3ce1d41334ab3afa81e71a54f267a906a72f084e4ee36801f08"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Muszę wracać, ale nie wiem, dokąd mam iść.",
+      "kr_sha256": "7485422ce52805c1c837881ead91f8871e0a786f12d7d9e3eb2ff96385684faa",
+      "en_sha256": "fa7fb9fbf8d55c86f417e18e518ab28fba75b4945b71fee5a46a10dd8275a13c"
+    },
+    "dataList[id=53].content": {
+      "pl": "Choć gęste strugi deszczu zagłuszały zgiełk Miasta, w uszach wciąż krążyło mi echo muzyki.",
+      "kr_sha256": "267d567ca09c17907c33226dfc1ee48cd31061620e726fb8d6aa88efa3468484",
+      "en_sha256": "89d305f98d92976f4cf1f67634f6014725e7e347848fff49ba60ba872fc458d7"
+    },
+    "dataList[id=54].content": {
+      "pl": "Wyśnione marzenia i przyszłość, w którą wierzyliśmy, zostawiłem w La Manchalandzie, a wracać mogłem koniec końców tylko tutaj.",
+      "kr_sha256": "4844f35d74036a24b858ff8a27715ea9c311350375730017f295a3df6ca2a0ed",
+      "en_sha256": "03d8ceb7264712adb02d125ce49da71c37e1c5e4d395965907909d750c7aa63d"
+    },
+    "dataList[id=55].content": {
+      "pl": "Cze-czemu posuwasz się aż tak daleko…",
+      "kr_sha256": "48856ca705cd1eb9f76d6fb60b20da8c83965620f0b8b56e57e3387a9fbcf1bd",
+      "en_sha256": "86a95d7a29a53dd3cf0882232902aeaecf2bacbb336233e2bb0cfc5abc213ff1"
+    },
+    "dataList[id=56].content": {
+      "pl": "Informacje, o które pytałeś, wyśpiewałem ci ostatnio wszystkie, jakie były i jakich nie było! To czemu znowu tu przylazłeś?!",
+      "kr_sha256": "51399d579b43e3c30bc550808832d191d7db5087aa56b4da569f3bfd047d4305",
+      "en_sha256": "b6516ef4973e10e1bac6d0a9335288ae6adf1f01e06da3c07b58f43e3ffa67e8"
+    },
+    "dataList[id=57].content": {
+      "pl": "Uff…",
+      "kr_sha256": "771f35799c1662e8aebbdcad72eb8dae76afd87996d06c21c02752532f06871a",
+      "en_sha256": "cbfccd52d8c040fd2d38ed55a6c0db7723fe60368c70e55c5dbf6ede13774808"
+    },
+    "dataList[id=58].content": {
+      "pl": "Nie mam dokąd wracać, tylko tutaj.",
+      "kr_sha256": "3f1f67e6c5c086aef3b84eed32ce53c765c06d9b7cb40f28b082165295325ecb",
+      "en_sha256": "0abc2281a6ce756c7d754a70a08dca4d4a514d0cac51b2866ae4e844154824e1"
+    },
+    "dataList[id=59].content": {
+      "pl": "Wszyscy moi ludzie nie żyją, nie mogę się przecież zaszyć w tej zimnej suterenie.",
+      "kr_sha256": "659f0f28fe1c46c9427031516c0ced13469305f95a28e84715d523aa79b9bede",
+      "en_sha256": "2c486eee0bc9ee3e00446ea238db6338ffce8154ece29184bac31da399d5e21d"
+    },
+    "dataList[id=5].content": {
+      "pl": "O czym… ty gadasz? Przecież to. Strój naszego Biura Ognista Pięść.",
+      "kr_sha256": "29861a6722863635e9229593b8f0943aa0ed78c0f9d43d8dfe4a06dfe7530c8f",
+      "en_sha256": "a41c840bed196cb4133d9f0e095efffc2c95cf847aac69b155f3ce69d61c239f"
+    },
+    "dataList[id=60].content": {
+      "pl": "Wydałem wszystkie grosze, które odłożyłem.",
+      "kr_sha256": "50e1750d3c3e4e52815b89a8ac10a9b590474aa6bc187fdf16e21e5dfa3f0ed4",
+      "en_sha256": "2e3ec3835b0e01895d7f6b86fdc27051ab8afc5f1f8af6c78bdb558359c49c2c"
+    },
+    "dataList[id=61].content": {
+      "pl": "Najpierw kupiłem tyle paliwa, żeby spokojnie wystarczyło na miesiąc,",
+      "kr_sha256": "0e086faab755307054b6fde18c6440257c3e48acbc0079ccc74e1a18c0624109",
+      "en_sha256": "aae24a876dad213b4ee5ea5e78cab13438b960a8f39b586d29bbd4fcdb95f190"
+    },
+    "dataList[id=62].content": {
+      "pl": "a potem kupiłem informacje o La Manchalandzie od tych, którzy zbierali się na odprawach P Corp.",
+      "kr_sha256": "9e5b6b004812473caaaae0590af1ee0fdc58d0558efb9cb4287749a8cdf820a3",
+      "en_sha256": "2a84126d7ac95c7883c1828669f03c11b7b5becd588c136868a57d13b1369a0d"
+    },
+    "dataList[id=63].content": {
+      "pl": "To było chyba przy szóstej obławie. Dowiedziałem się, kiedy gadałem z Łowcą Krwiopijców. Że dla was krew to… całe życie.",
+      "kr_sha256": "1653b6d16895286e7cc6424df13fd6ef84015d52e47fdf16c935776797f7b311",
+      "en_sha256": "ec5072ae0bb16b56a8a42717d9d2f2ab146d0bd5d4b7cf80e3bbbf00771a4099"
+    },
+    "dataList[id=64].content": {
+      "pl": "Pomyślałem: co za szczęście. Przecież mogę to spalić. Nie wiesz, jaka to ulga, że jest życie, które mogę wam rozwalić na waszych oczach.",
+      "kr_sha256": "894026a46860f0e5e1d7f05dd6b86bd2b76b727cd085123b99cb31c9b2f0c4f3",
+      "en_sha256": "4cc7c0c3b559bc6169e6f97d54421f82273a241de940064c1f696eed7d720566"
+    },
+    "dataList[id=65].content": {
+      "pl": "N-nie… Nie rób tego! Krew… zostaw choć trochę krwi! Choćby jedną kroplę!",
+      "kr_sha256": "9050c8ef16e38751af32462fc3dda27283e8b87f6cc367aead665963bba0fdec",
+      "en_sha256": "afc7f36584a9a10f115fb40a4eaf27adc8a3b5da17c9b170913362aefc863313"
+    },
+    "dataList[id=66].content": {
+      "pl": "Gwałtowne płomienie zaczęły trawić wszystko. Budynki, trupy i ten odrażający strój, który nosiła szefowa.",
+      "kr_sha256": "d1132eb9aec1518ca444295b46a4cfc9aebba8f3785defd4b8673309ca6e2a2b",
+      "en_sha256": "977b65277f0dc842bd16dbd1320e5fa348ebabd5d197d7bd71d11f4ed978a295"
+    },
+    "dataList[id=67].content": {
+      "pl": "I krew, której tak łaknęli.",
+      "kr_sha256": "af6538b6369473a43fde288d7482b87a64122ba9ca37780bd56a67c72021ab68",
+      "en_sha256": "abb2068d97ef6aa11a36fa91145432703168b594ae9de3458cbde219bb613b1b"
+    },
+    "dataList[id=68].content": {
+      "pl": "Krwiopijcy, widząc krew, która topi się, przywiera i w końcu paruje, reagowali za każdym razem tak samo.",
+      "kr_sha256": "cfa7003802cc623d035f57418bead9d2472ccb5ff3e09844861b31fec289dda5",
+      "en_sha256": "aa7cae442cf91e0c06ee920f065180605e3c70a8f6fd6baa9d63d6373827c3cf"
+    },
+    "dataList[id=69].content": {
+      "pl": "Najpierw zaprzeczali, potem wpadali w gniew, aż w końcu błagali mnie, żebym przestał.",
+      "kr_sha256": "642a032465b8d52d30d32b18f885d934ba868a4249b6b248c4dff7e2b015b1b5",
+      "en_sha256": "d703458c6324efab0c46530d7dcb3487b6e1d9176256fb4be296895806919aec"
+    },
+    "dataList[id=6].content": {
+      "pl": "nadziei… do La Manchalandu…",
+      "kr_sha256": "e0416c2a2c0704115b403fb07a7c706b2798c97ef4062007dc0035ae803b21bc",
+      "en_sha256": "880450a541ef2fd30645c20310fa4c1ddae5ea6e68f09f0595f5bf12999925b8"
+    },
+    "dataList[id=70].content": {
+      "pl": "Wyglądali niewiele inaczej niż ja tamtego dnia, kiedy zobaczyłem, że szefowa stała się Bukłakiem Krwi, więc wyrwał mi się pusty śmiech.",
+      "kr_sha256": "4f3531dfd752078dc41db076b14a9d3426ca7c555860223d4db6d89f31a7b976",
+      "en_sha256": "61c16fa49193a7ae2453f7470e5c870bfbf8d9bb9593498bc0a08830fb9ea354"
+    },
+    "dataList[id=71].content": {
+      "pl": "Proszę. Z-zrobię wszystko! Co jeszcze zostało… A! Strefa 2! Choćby sposób, jak przejść przez Strefę 2…",
+      "kr_sha256": "615e54997a42602c9d2dc4621e50a212d62166ffe133d829b7986309795c63ea",
+      "en_sha256": "408cce4f297c195cac8b437d2ec31f06848a5edd350597d50038815552d623c1"
+    },
+    "dataList[id=72].content": {
+      "pl": "To… całkiem kusząca propozycja. Trzeba było tak od razu.",
+      "kr_sha256": "3d705fcc0f4f842c351c647e7485c2cef35d950f1fd05a01b0907d7e0b25ad6f",
+      "en_sha256": "24ec38084e853aa37c59456d7f2f8d7cded13892776a4930c6f5b094031eaeb5"
+    },
+    "dataList[id=73].content": {
+      "pl": "Kiedy wyłączyłem zapłon, Krwiopijca pospiesznie wszystko wyśpiewał.",
+      "kr_sha256": "692bda833620cea0e0a0685710054ac25498319ec264f5ff426b7068e1581134",
+      "en_sha256": "14cde655dc489966223ddddedb49038513e2d3fc0c932fd44677e7dc2c6decd0"
+    },
+    "dataList[id=74].content": {
+      "pl": "Co jest w Strefie 2, gdzie ukrywają się Krwiopijcy, jaki Krwiopijca jest tam zarządcą.",
+      "kr_sha256": "f168176626e0e82c8d99c043dcdc188420d7b6b3edf28bae6ff827edf6436811",
+      "en_sha256": "950e7b2514c8ede05ce6134c821e533da6bff0803f7fa24cd11cd928efadd22f"
+    },
+    "dataList[id=75].content": {
+      "pl": "Może dlatego, że poprzednim razem zbliżała się pora zamknięcia, więc tylko wysłuchałem informacji i się wycofałem.",
+      "kr_sha256": "116e9c1327722ad21a0ef263a9cf22b50edf73f3a565e9c8cad4c64bce9e8de5",
+      "en_sha256": "37833f81a92f28135df34c743c55ead0050445c8647c25319b29b66714f0a4d2"
+    },
+    "dataList[id=76].content": {
+      "pl": "W oczach Krwiopijcy, który przez dłuższą chwilę wyrzucał z siebie informacje, aż mu tchu zabrakło, czaiło się oczekiwanie.",
+      "kr_sha256": "7a962e21ea0394616042b7f8b6e2abdf58638af41d1e9e786ac2edd44557d727",
+      "en_sha256": "5e841674cf8b776b9b8f80b88b799e7810c8d4489021f7b1bc2c939112952d50"
+    },
+    "dataList[id=77].content": {
+      "pl": "Oczekiwanie, że na tym poprzestanę.",
+      "kr_sha256": "4ce87e12b9321362177af1f29cc0bd7c553a9944c55981764983974f85b6b277",
+      "en_sha256": "79ed7ae119a92ba049b26d6426fbf2063f0affa7ac52e02a3e14c0af9e188f51"
+    },
+    "dataList[id=78].content": {
+      "pl": "…No. Da się to sprzedać za niezłą cenę. Na odprawach nikt o tym nie mówił.",
+      "kr_sha256": "04d3be19f21a6ae04f6f61f6f92c80e2a354d376d39fcd00f0d56eed8bbb89bc",
+      "en_sha256": "e53266f4a4a5f2bc064f10ff1193ef2dead5870b8c33f14e918be712d6a9fb6f"
+    },
+    "dataList[id=79].content": {
+      "pl": "To znaczy… Aaaaaach!!",
+      "kr_sha256": "252bd5bac9f667889ac6911aaaa97018ec35d5cd7aa4baf7926196b284389a7a",
+      "en_sha256": "0158e3dce5b6350f47e87a903b544021fbb1845060455447ec40ba82697085d6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Mówię, żebyś nie podchodził! To Bukłak Krwi! Jeszcze sam zginiesz!",
+      "kr_sha256": "0e28daefd834943e4f771488adfc8ea46e3b1008715ebf5a72334bd222b65f5f",
+      "en_sha256": "c512c2f3720b8ae966d0f75bd027cc6d8da70445bf65a8f7f51ae5cb710c9e7b"
+    },
+    "dataList[id=80].content": {
+      "pl": "Krwiopijca podniósł się, chwiejąc się na nogach, a ja znów bluznąłem na niego ogniem.",
+      "kr_sha256": "128ab629826fa1262336973bef3d474795e4e86555cb9d2c37d182e419779097",
+      "en_sha256": "c811ce5a71396cf99cbd6f19e705d7bde7468cdfc5ee656fb64038791eede2c3"
+    },
+    "dataList[id=81].content": {
+      "pl": "Wrzeszcząc i tarzając się po ziemi, Krwiopijca patrzył na mnie z dołu z wyrazem kompletnego niezrozumienia.",
+      "kr_sha256": "3fa52810c9d58e0c3962a32e353e54824c98c8652795d9c1c9566619c500e2c0",
+      "en_sha256": "28339f64f756c9ce4e8c26d4a449b11e9f51b311b22f0e8ecf2befea5f1f46ee"
+    },
+    "dataList[id=82].content": {
+      "pl": "Bo widzisz. Taka już jest zemsta.",
+      "kr_sha256": "f46a67fc17330a1c544c2db666502d04761c8f4d5a870075dd419963cbbfe03e",
+      "en_sha256": "6aa46cce08a931ef1c80e4ff9968b83e6dbe0c2b81ae123ca33ce1b1a20e2284"
+    },
+    "dataList[id=83].content": {
+      "pl": "Nie robię tego, żeby mnie się dobrze wiodło.",
+      "kr_sha256": "d3aa70ce544e15a9b838483a4ba327edd120247284ce189a456ef28d789577cf",
+      "en_sha256": "f4f8fcacb9411cdb0a7a31489ed2237384ed4994a03d7670aa09ebdbfacce2a5"
+    },
+    "dataList[id=84].content": {
+      "pl": "Chcę tylko, żeby wasze życie było piekłem.",
+      "kr_sha256": "4645718367215568754e9d23ebf8ff84cf5f79a6dfee4e33253b16a4447401d3",
+      "en_sha256": "2452b34ee6c2a8a82d8ce1ba30985373cf694a859ea0f23ef578e326ace33f80"
+    },
+    "dataList[id=85].content": {
+      "pl": "Gdy płomienie przygasły, a spłonął nawet krzyk…",
+      "kr_sha256": "443f5592be80f925b61c168e916131a9f38574dcde0d677e144fab29de9a42b9",
+      "en_sha256": "20f53b9d5bb0f22fbd7dc660ef1a2390dc7a6a8fc5bc73a42f24c9141d15c00a"
+    },
+    "dataList[id=86].content": {
+      "pl": "widać zbliżała się pora zamknięcia, bo Fikserzy, którzy byli w środku, jeden po drugim opuszczali La Manchaland.",
+      "kr_sha256": "8a41513e12bb20ddb4e836b7fad3a95324df3755afa6b469322d480417e9494d",
+      "en_sha256": "1396e3d8eb261212b35e622de3a2c8f5893beb079270f219710ad81179d45ee2"
+    },
+    "dataList[id=87].content": {
+      "pl": "Ja też po cichu zawróciłem za nimi.",
+      "kr_sha256": "d8d9f1900271e352c0ff4783eba3f0c5d913709023f08398694d701a58e49a4b",
+      "en_sha256": "0ce384474f1ca4c4596c04ba5a10793717b55bb6af56de897f606670e31690cc"
+    },
+    "dataList[id=88].content": {
+      "pl": "Choć spaliłem tak wiele, to wesołe miasteczko wciąż jest pełne rzeczy, które trzeba spalić.",
+      "kr_sha256": "360a17fad362ffc0e5e2186be2fb72411c291c49dc57b84c24c39d1088fcf768",
+      "en_sha256": "b7371c0859c9e4aa418e8e7964f17cfb0006117beb31a15d40b9f1eb7222457e"
+    },
+    "dataList[id=89].content": {
+      "pl": "W jedną wizytę nie dało się spalić wszystkiego.",
+      "kr_sha256": "2acbe3f3f26930f9ee14a743bc55c262dac8fba7e812aeb7a1ac994da7a62600",
+      "en_sha256": "9276f1bc80bc76a24dce43065429cbb59cabdea10740e5886e0da66348fe1596"
+    },
+    "dataList[id=8].content": {
+      "pl": "Puszczaj! Tam. Tam jest szefowa!",
+      "kr_sha256": "a5ffe1e9b97f803185db879cc0b10f5816e8de250303fc308196cbaa1d3d7f49",
+      "en_sha256": "ecb77d3f5af8c0afdf9d46bb641cff086b8c32e76b49eb3e3cab534de5de82f1"
+    },
+    "dataList[id=90].content": {
+      "pl": "Jeśli nie dziś, to jutro. Jeśli nie jutro, to choćby pojutrze.",
+      "kr_sha256": "62aa125e580f400add2e1785df61ec4f027935da0d56a43d65de20c695e776c5",
+      "en_sha256": "7ebbb25173c8bc605530abe952c22d8b83b33b0b0692897ce2548b17ada4fb5e"
+    },
+    "dataList[id=91].content": {
+      "pl": "Następnym razem muszę wziąć więcej paliwa.",
+      "kr_sha256": "8c6d187906b86a2ce351b29da6c7d93edc89156ae86a575640d2a935bac678af",
+      "en_sha256": "a7780893d9765cc5d0366516c345f2df40f37e77b023c5f2f29152375c0b0e04"
+    },
+    "dataList[id=92].content": {
+      "pl": "I tę przeklętą pracownię krawiecką, i ten odrażający konfesjonał, i tę idiotyczną procesję.",
+      "kr_sha256": "4be3ab69968bed9cd57a5be8159f59ba35d7630378d9a5750a990b0507e7bded",
+      "en_sha256": "e7b6982bfb03df0d618c0ba81adcdc760c56b7256d453d8be3339f6d60fa7e2d"
+    },
+    "dataList[id=93].content": {
+      "pl": "Wszystko… trzeba spalić.",
+      "kr_sha256": "57fb60215a655caa43e7256c703681ab42b938bea91a51004cd9f75affdd0d1b",
+      "en_sha256": "f45731c762028540f2beed6b25d39b2cd601839d48539c9d580327437d30c3a2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nie podchodź!!!",
+      "kr_sha256": "5e42050721cbc962a984175d71400c79b2357db4dc1c26db37974c8a73b2876b",
+      "en_sha256": "4d2d42c8ec24fe44a122e401d8f75aa8e46ca67dc9f96fcd4a4a6fa081869659"
+    }
+  }
+}

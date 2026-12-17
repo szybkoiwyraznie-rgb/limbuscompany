@@ -1,9 +1,114 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dalej ujrzeliśmy cichy, uroczysty pokój.",
+      "kr_sha256": "c499c8f27876543d1d91f41ff8b246b4e34c915e42456887a8d951ff378e834b",
+      "en_sha256": "33314d115e3ae21d4270dc43fee75c22b5cf4eec74c82c794bb6983c92653251"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jeden - bardzo, dwa - średnio, trzy - umiarkowanie, cztery - nie do wytrzymania, pięć - aż można oszaleć, sześć - aż można umrzeć.",
+      "kr_sha256": "65027adba4d8581da6fbebc68dcdd85db2b1117e08ab955613ac039a6b481073",
+      "en_sha256": "120393a2d9bbe3dabec1246ab862067a274827a531f635b4ae52bcf853fb242e"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Ten też jest jakiś nie teges?",
+      "kr_sha256": "73c9a4e7b5592f560e8d484de92dc16f4a5a008a823c3deb855f77f5617133c8",
+      "en_sha256": "95b3365e848303b222155c239886f9a57655a2bb7a5765c5bb8795cf7db2cc84"
+    },
+    "dataList[id=12].content": {
+      "pl": "Cóż ty pleciesz, rzecz jasna ani razu o niej nie pomyślałam!",
+      "kr_sha256": "cd689ea2ffb7d5d9bb3ec800444069ae6e4f067db2dd3695d9bde87e5ab02b9b",
+      "en_sha256": "1d18e31154d24ef580fd0d3b6d76aa684a37417f3c800f94230220544cd4d989"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Zatem pytanie drugie. Czy zjedli dziś państwo batonik z krwi? Jeden - tak, dwa - nie.",
+      "kr_sha256": "98198ec14a4854d53981fdbf4d5ccd88fbe3b3eba8c47f34d3990d0e92d0719e",
+      "en_sha256": "69f8d09ae3a2513154125c49f25f5b1a7b0df3614061bb7c588cf8afc092e907"
+    },
+    "dataList[id=14].content": {
+      "pl": "Chwileczkę…",
+      "kr_sha256": "c3e6472c9dfb855bdb218d39d44325edd3387a0be265f07fc4b37f16172def49",
+      "en_sha256": "2846c210c292146a02548abd1ec4543af6eebd585e1e11810c9dd45d8ca8ee20"
+    },
+    "dataList[id=15].content": {
+      "pl": "Proszę nie przerywać! Tylko po odpowiedzi na wszystkie pytania można spotkać się z księdzem proboszczem.",
+      "kr_sha256": "022a25da583b41171181c02989965357a10bf2794af6197d018d5fabe672dc8a",
+      "en_sha256": "9c446534af455584304595e08bc696eafff2dbd61f3e5710e56bdc232a5d7146"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jeśli nie, to z jakiego powodu?",
+      "kr_sha256": "2961c839651b6b2e3df18987fc222c15bcb42c9cc1d586a7120040b9909d8da9",
+      "en_sha256": "a314f076e45b2ecf40e97845fefe30d59500b6dc228a131e4c8a628c869bdbec"
+    },
+    "dataList[id=17].content": {
+      "pl": "Cholera, to chyba oczywiste! Smak ma, psiakrew, żaden. Nawet krew wyssana z robaka byłaby smaczniejsza, prawda? No nie?!",
+      "kr_sha256": "b28f7586f07d3ad3a718c8930c04d56e1df903ff9714236d76ffd8564763aa8e",
+      "en_sha256": "1cd4a359c888bd39efc95d5297bf289253c5bc65495834a0b1012398e4227575"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ojej…",
+      "kr_sha256": "1b5dbf78aa0710c0dd34f5c79f653d68c2bafad1dd3202016e14650f238179ad",
+      "en_sha256": "261292b59676491a1722cb98ca498d4fc13d7fa819cc9ee5371f628370627995"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Przygotujcie się…>",
+      "kr_sha256": "8efd6ee6deaada31134f7fcca61a70368067ab37544747eba02632ea4f6cd110",
+      "en_sha256": "10874fb5d981c03794540cc59a532c867f1885b60064e8bbedb382fc3c1ed43b"
+    },
+    "dataList[id=1].content": {
+      "pl": "A przed nim, jakby na nas czekali…",
+      "kr_sha256": "8a50a6495868594d05bf35ab3b0030fd0444a2021252491e33328949652bcb9b",
+      "en_sha256": "e3cf42032c83c48682a30d884ff90674a52f437a2b5f14b233ca4bb3bd27ca4a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ostatnie pytanie: czy na widok człowieka zaschło dziś państwu w gardle? Tak, nie, tak, nie, tak, nie, tak, nie. Tak tak tak tak tak tak!!!",
+      "kr_sha256": "f3fa32560a45e4cb092308968df1a39054ee911f5f76c3841f316566359c8033",
+      "en_sha256": "05ae6831834adbcfbb7a22219be8951dfed3d9d67278dee06eba232e2e6ac448"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tak, zawsze! Do szaleństwa! Nie… właściwie… ani przez chwilę.",
+      "kr_sha256": "88eadcbc4c63644fb4459c052fa8bbc89f4f2b795dfc4bade63595a88e023a3e",
+      "en_sha256": "790addde3433a4cf285a38c1bc9ff7d02daccb30fdf7caf99be432531628b877"
+    },
     "dataList[id=2].content": {
       "pl": "…",
       "kr_sha256": "cfa2e6b92b5d31c782f1460a8e84987f0b691365c78abb833a3df136983ca942",
       "en_sha256": "d30fb8e0aab87e094c3f16a72f856185f459b62aa786dac63adaae27c82c31c4"
+    },
+    "dataList[id=3].content": {
+      "pl": "…stali Krwiopijcy, wpatrzeni w naszą stronę.",
+      "kr_sha256": "881b1b3bc5fb4156619a00babebc87e80a046702ce7e222dddcbd7c207e1483b",
+      "en_sha256": "f4196a32cc93447363fae6cbc5e793ad6f958b2cb1d7c1b2ad18e395ba99053c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Najwyraźniej jednak stoczyli już niejedną walkę: nie dość, że wszędzie było widać zniszczenia, to wszyscy dyszeli ciężko i wyglądali na wyczerpanych.",
+      "kr_sha256": "3698541e6e6d28aca954fc5bccbc79b27c323aa09cee1d5d38d5c1f0162fa2d0",
+      "en_sha256": "2c78762e3768209746fc59ed3ffea5bfa9e51ced511d99d32e74d2d2b42978ad"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czy i państwo przyszli na rozmowę… nie, by okazać skruchę?",
+      "kr_sha256": "5de2c9a052245a969a60ad2f3d676c8630171c3ebe3fdfcf46d26da7f8cedea3",
+      "en_sha256": "3c563c781af608ce454feb4486f54688678a023c4c5ac75d1b31ccfd2a11d2d7"
+    },
+    "dataList[id=6].content": {
+      "pl": "O czym ty mówisz? Skrucha?",
+      "kr_sha256": "f9d5cf3304abc702e700172580354c42f5740c3e41a9ebe5c33d741431f986a8",
+      "en_sha256": "28f74b09c71d51710ece640731969f1c0c1eacf86fcb54f8fecb31f6f200f40b"
+    },
+    "dataList[id=7].content": {
+      "pl": "W tym pokoju jest ten, kto odpuszcza nam grzechy.",
+      "kr_sha256": "8db2c29ea952e094174132c5756807bf58cdc596557187fe740393da4eadab93",
+      "en_sha256": "5af3e4c28cf025d740fc048e33f0471cac0eb113300f6853045a8440931d4c7a"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ale najpierw… proszę głęboko odetchnąć i odpowiedzieć na wszystkie moje pytania.",
+      "kr_sha256": "1fafdd36e8c2299d9bc5c853c613c50f547f118e214605aa92bdfe589f5b16b3",
+      "en_sha256": "8ce502450fc5005c7876fc43bb74cae31eb07c6adf457f89680360982438f3b8"
+    },
+    "dataList[id=9].content": {
+      "pl": "Pytanie pierwsze. Jak bardzo myśli się dziś państwu o krwi?",
+      "kr_sha256": "45d7a46cd8132c5fd317d9352efee6dccccf15293c5b303ee2a2c1f38c559625",
+      "en_sha256": "97553f3d20f4358078808788c432769be589920f58f9a43adc8c8141f5cc8555"
     }
   }
 }

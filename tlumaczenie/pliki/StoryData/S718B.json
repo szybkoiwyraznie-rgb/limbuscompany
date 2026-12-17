@@ -1,0 +1,89 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<color=#3e7fed>[EP 3] - ‘O Don Quixote i hełmie’</color>",
+      "kr_sha256": "dfeae0c55cd82cdf237de0772969754f76a786095120efea8a602a89ee7bcdd4",
+      "en_sha256": "30c8f6a297fbd5bf3673d86c4d10f7d371dcbe2340857c1c5a42686179fae94f"
+    },
+    "dataList[id=10].content": {
+      "pl": "“Grrr…”",
+      "kr_sha256": "1efb50b2a4a49a99600396fdfcddefb608b8e7c204989951b7a5e282c3a76fcb",
+      "en_sha256": "961c65e746dd987f53f13864e7bb582279ab38bbea56482ece531e5e43d6fdd8"
+    },
+    "dataList[id=11].content": {
+      "pl": "“Widzisz, Rosynancie? To musi być ten niedźwiedź ludojad, o którym tyle słyszeliśmy.”",
+      "kr_sha256": "8acce66b4add70ff943fae66402326a5e5c56a0e380b1b23489cf4702a040317",
+      "en_sha256": "b1b35bcea9d3db7207a20a9e7527cf0758124751428fe28383a2086679cf7a44"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ej, długo mam to jeszcze robić? Wkurza mnie to.",
+      "kr_sha256": "b592bb1e3d4a698cce1f288423aa95947385342b0cc6db383eafb07b7e79f796",
+      "en_sha256": "e559a900caec492ff96c2a1507d43da0351a50fb353f0703b4da4f31f275a76e"
+    },
+    "dataList[id=13].content": {
+      "pl": "No dobra, znaczy… “Grrr.”",
+      "kr_sha256": "c43759a12ec35f5510d698bacaa4ffbfc13f5ad319909d074c8dd73aa4635663",
+      "en_sha256": "24ec13542bf01a673a6a3d09a9434cb360d867f8ff66ecb4169cdc4d49b71b13"
+    },
+    "dataList[id=14].content": {
+      "pl": "“Widzę…”",
+      "kr_sha256": "7e1541f6b4324cdda88c0868c3e4183a36c2072d1caedf5a6ba4a5d6c00cb85d",
+      "en_sha256": "c254a2b80c92be419478e0bc99541da51a39f31262a9850f0d4c20c6588b73d2"
+    },
+    "dataList[id=15].content": {
+      "pl": "“…Tym razem też wasza miłość da radę, prawda?”",
+      "kr_sha256": "26a5d208ac58dd11bbefa40fffce2ae5feda6db70e5ebfb85e4f2837d58ffe9a",
+      "en_sha256": "b1fe1f853c5e85a22dd0b3d58725ae8939b8107efdec419715bb01a239c770a8"
+    },
+    "dataList[id=16].content": {
+      "pl": "“Oczywiście! Byle niedźwiedź nam nie dorówna.”",
+      "kr_sha256": "89e062dd27ee0da0d82586fed734d91e1bc07575642aeff8287ea3f754e964d7",
+      "en_sha256": "c996c25bcc5516e72183cf7ba8624e5db29df1bcee57d5ec5d3df0877d4a92e6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przygody Don Quixote toczyły się dalej.",
+      "kr_sha256": "f049722ad04b59e12af8a95bc9795209b40dbbf0be033335ec8eb4fd4c3d87e3",
+      "en_sha256": "d99c78708b957fc97e5150ae87f4cfb733ee25fba8d762017905c4d08d27aebb"
+    },
+    "dataList[id=2].content": {
+      "pl": "“Czy ten cały Relikt w ogóle tu jest? Te typy mogły przecież nakłamać.”",
+      "kr_sha256": "90d8fec6f79e0ff2bb11c7aa00d0c4f73339680f983f442a70d30f0a21a1a414",
+      "en_sha256": "08c6d52a3c45d0a0ad3437739ccf32feb25073ed693c03db7de4be73641f96b4"
+    },
+    "dataList[id=3].content": {
+      "pl": "“Wykluczone. Nie śmieliby mnie okłamać. Z pewnością jest gdzieś w pobliżu.”",
+      "kr_sha256": "63a74dc21c0df76a763d7177d564cccde488bf8eb73f670fd99b9f4006855d71",
+      "en_sha256": "2841829bdd432cec56a8bd2d7643ccef7813868783989d5f14eddc73739a9729"
+    },
+    "dataList[id=4].content": {
+      "pl": "Najwyraźniej czegoś szukają. Czegóż to tak gorączkowo wypatrują?",
+      "kr_sha256": "0ccf4f84dd7eec36094d60d613f51c541803b9cdd2c96fcc8f18206a9d91b710",
+      "en_sha256": "d18593ae41561d8a4f45756c9bf9bb413114dad73cd9e6880e4b44ffc6d7ac83"
+    },
+    "dataList[id=5].content": {
+      "pl": "“Wędrowcze, czy słyszałeś o ‘absolutnym i olśniewająco lśniącym hełmie Mambryna, godnym szlachetnego rycerza’, który ponoć gdzieś tu spoczywa?”",
+      "kr_sha256": "fbcbf1ec0505e7be17407c285feddb8ca2ab985956928fe2f2af8dcf711636d4",
+      "en_sha256": "787643b7e91953fbf6eee51cfa184cfcf8cccc8d416b9af7afda8da310fcb90e"
+    },
+    "dataList[id=6].content": {
+      "pl": "“…”",
+      "kr_sha256": "3ac068b8c931bc71cfc6e16d0f84600864f8b11d5a5f1e3fabaeb5f2a3c644da",
+      "en_sha256": "3ac068b8c931bc71cfc6e16d0f84600864f8b11d5a5f1e3fabaeb5f2a3c644da"
+    },
+    "dataList[id=7].content": {
+      "pl": "“Jak o ten szlachetny… czy jakiś tam hełm idzie, to tu niedaleko stoi taka niewysoka góra, a jak się pójdzie ścieżką, to będzie jaskinia, i ludziska gadają, że widzieli go na samym jej dnie, proszę łaski.”",
+      "kr_sha256": "67bcc377a0387e851d329dd069b8cb0794b9a2124586d4adab92670c7f9d9b1f",
+      "en_sha256": "1f34a93d52fd74eccb2be2966533190c83b8a29016678febbf86eb736d1e4750"
+    },
+    "dataList[id=8].content": {
+      "pl": "“Wyśmienicie! Tedy ruszam do tej jaskini natychmiast!”",
+      "kr_sha256": "e49016af6cec2fd9ec105f0bec04cd6c56f544fbc884f2f54f1795ffdad9d5dc",
+      "en_sha256": "78be163706dc629d1b39532f27801f25984d124f555b86e85a8f89afc71ee950"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tak oto wyruszyłam z Rosynantem do jaskini, gdzie miał spoczywać legendarny hełm. Przygoda nie była, rzecz jasna, łatwa. Spotkaliśmy tam strasznego niedźwiedzia…",
+      "kr_sha256": "97dd5207549b4e194dc5994d22ca6004cf547169e9363722c83b9fc04f513734",
+      "en_sha256": "55e461a17fd739a2ea5533877c1d98f7dd6021d31fea32778146b585ff5b6f58"
+    }
+  }
+}

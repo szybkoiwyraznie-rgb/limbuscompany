@@ -1,0 +1,114 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Fikser Lysander miał sekretną technikę, której użył, by rozwiązać sprawę Lasu Elfów. Jak się nazywała?!",
+      "kr_sha256": "46994ebc0175b54bb8e32a7af05ad80a15e498bbb533854997ef9f99f8a6d7db",
+      "en_sha256": "22e5174134180c5e30429d8cfc3220bbb6936a379997c11d7536f241e875592c"
+    },
+    "dataList[id=10].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mam już tego dość… Jak długo zamierzasz ciągnąć te bzdury?",
+      "kr_sha256": "85408b5d94729c7ed0471e0b2b05e805b0b0e0fd171eac0ce3fcda0787e12549",
+      "en_sha256": "8cdcc798fa5d512518f9628d9c09d1d07baa055435d8053c69daa6d56a88bc0a"
+    },
+    "dataList[id=12].content": {
+      "pl": "…rzekłszy to, zawołał: “Rozgromię tę niegodziwą burzę i własnoręcznie wbiję ci miecz w pierś!”",
+      "kr_sha256": "a3c56a0363b538cd5d3a0291423cdebdec72183fdc6b80a472ad159606529d17",
+      "en_sha256": "fb59a2d55e6410b9d9715628ede54fc6614c754345e4ecb489e0b4f9d4b0f499"
+    },
+    "dataList[id=13].content": {
+      "pl": "Panie Dante! Teraz trzeba zapalić lewy reflektor!",
+      "kr_sha256": "e9190f195542127c622f86827d68953121980ee52a0c2a3966d20cc147315297",
+      "en_sha256": "667ba8e819283a9a4d204a24922cd801ecf1760175d62da45aa174941ea34cee"
+    },
+    "dataList[id=14].content": {
+      "pl": "<D… dobra…!>",
+      "kr_sha256": "463db1c91512ad444c0d5efe38f52b2ff89946fe7040ff045f9f6ca1604d70b0",
+      "en_sha256": "c607b0dc88ada89f921aaf90f84b2455af3ef3d6a162f8d48d1c3ea829e4c2de"
+    },
+    "dataList[id=15].content": {
+      "pl": "Don Quixote, oglądając przedstawienie Sinclaira i Jia Xichun, ani się obejrzała, a już ocierała łzy chusteczką.",
+      "kr_sha256": "b36fb8369463252b227392975270aa983798f975d02968224d89c86862d93b00",
+      "en_sha256": "c48c2e8d97fb07db4becd1e9108663b5e08f7a55f5ac8ebfb03190bfb7f99443"
+    },
+    "dataList[id=16].content": {
+      "pl": "Przedstawienie doskonałe… Szkoda jeno, że umknęło wam, iż Fikser Yue Fei był leworęczny i przed każdym pojedynkiem miał zwyczaj obracać w palcach zapalniczkę w lewej kieszeni… lecz w całości nie mam nic do zarzucenia.",
+      "kr_sha256": "42fb75b24f40bf9d7fb02c98935878c917810a5df95ca884c807db265bbcd888",
+      "en_sha256": "c94f57ee620bc98a792da4718370870b910d111a9b09d3f9e971681e0665d8ad"
+    },
+    "dataList[id=17].content": {
+      "pl": "Gdy przyjdą na was przeciwności, wspominajcie ostatni pojedynek Fiksera Yue Fei…",
+      "kr_sha256": "d16bb659fdedda7c5422fa7411ae1b9f3e0f168db60831aa595fbe286528c62f",
+      "en_sha256": "33df4817255699534295142c3c7a1eb3952b46c941e1ebd277f424886d99468c"
+    },
+    "dataList[id=18].content": {
+      "pl": "Na dziś dość nauk…",
+      "kr_sha256": "234d0df03060686cb092fe6748142c6b2a197477db359bd3b393a385733441b0",
+      "en_sha256": "5ea16ff0408ad96561a9d99438483b22404e669814896c4a367f32cd44b8b67b"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ja… choć tylko przez chwilę, chyba zrozumiałam.",
+      "kr_sha256": "99405c264e98b6718e0c9486036f5e01d00c6ff45888489e9c5bd64d18e8a9d1",
+      "en_sha256": "340924339810c2301ad6f272f3743a20d1422c41556daab4c0f357cd5b35902f"
+    },
+    "dataList[id=1].content": {
+      "pl": "J… ja wiem! S… Summer Night Fantasia!",
+      "kr_sha256": "74b709f02576b6dfaa26a6f2ad1e57b9249ceaf7b630559d402068d0c79c6e8c",
+      "en_sha256": "a9820fb2e1da0ad731b3590ec85a618c18880f6a89fb172a141fcf9e100bb0c8"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dlaczego ona tak na serio traktuje tych Fikserów…",
+      "kr_sha256": "f84cc12bfc023ce3417e1ce1034602c2d2bacf9483c229d40f797e2b09381b11",
+      "en_sha256": "16d54295560ee8d2fc3013576fe770d306fd174bc3566b7df48ebb3defed8d9d"
+    },
+    "dataList[id=21].content": {
+      "pl": "W pewnej chwili Jia Xichun zacisnęła w dłoni odznaki od Don Quixote.",
+      "kr_sha256": "2ffab5b9792024181e714bbe7a255616d8f436572dc83f162283f8d6b20870ff",
+      "en_sha256": "2d51253ef365088b3fd7f81d8e346f29a5ebef5639397b3375165c7d1ce4dd85"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zaliczam jeno wtedy, gdy postawa i wymowa ciosu ostatecznego będą wiernie odtworzone! Samym wykuciem nazwy techniki nie przyswoi się szlachetnego ducha Fikserów.",
+      "kr_sha256": "e6afdb65445045e16f60aff67c4d45a2f823010d67f2a02b273051106c77c386",
+      "en_sha256": "e0d6768ba71c968cc4395eb5640a601f4d63bd27b4683c1c1b155eea09b66e02"
+    },
+    "dataList[id=3].content": {
+      "pl": "C… co takiego…!",
+      "kr_sha256": "532143e160c68f12a30390ae8864297dacee0d2e062c097a095476c6b049b94b",
+      "en_sha256": "64720e0a4e027c4eb0ed42e0b1cf855e62865c9b9dd8233ba78352a486947cc8"
+    },
+    "dataList[id=4].content": {
+      "pl": "Uff…",
+      "kr_sha256": "56d7494563ddd2bac8ad16e16d0c4d95b188b9440b057d82536ec48a28b3a06c",
+      "en_sha256": "ee32e64614e1a73c60d2c341fcd829518ec61f20a1360a06c4e76d1fcf178467"
+    },
+    "dataList[id=5].content": {
+      "pl": "Dasz radę, Jia Xichun… Takie przeciwności to nic takiego…",
+      "kr_sha256": "841285dfb4d5a79f340285fd2382cfd55549315d2d4bcabd3cff13b60fa0003e",
+      "en_sha256": "ccba21841d7d40616d0898739f507ddc5b34731673392d8b04beffca4deb835e"
+    },
+    "dataList[id=6].content": {
+      "pl": "U-ułudo snu nocy letniej… pochłoń ich wszystkich…",
+      "kr_sha256": "3f006782979dbd015be73c1ba16c989cc09ee63750dec1e872eb5070d0082296",
+      "en_sha256": "45039476047f934346f2c15f67b795735c2cc05997cc25283a688b61d3deaced"
+    },
+    "dataList[id=7].content": {
+      "pl": "Summer, Night~ Fantasia!",
+      "kr_sha256": "871ba850373e86aebfa0dc48b999c7532bf70c55405121c14b2159d24969b224",
+      "en_sha256": "d855003816a9a683e26fda4ebeb8faf89ecfdecd183d99b6c4a6ef460280bfd6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Przy “ułudo” trza było nieco mocniej zaakcentować, lecz…",
+      "kr_sha256": "e41fac7febc4ee4048c304e4d43b6f919d0e076480d175bda6e4bc6572de91ac",
+      "en_sha256": "d2a6066a33276705cec5a7694326010fed626d91e9ad8e475274cffba18094eb"
+    },
+    "dataList[id=9].content": {
+      "pl": "Hm. I tak ducha wykazałaś dość. Ta odznaka jest twoja.",
+      "kr_sha256": "2e5f74fdb24d57bacdc612c83d00f5bc6bffffce4c386097e62fbbf547739658",
+      "en_sha256": "fdeaac405d4aa5abbf5fee7f60fb962ec7c970724e8ba347a09171328d9ef627"
+    }
+  }
+}

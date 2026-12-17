@@ -361,494 +361,494 @@ Ile czasu ten dłużnik będzie musiał jeszcze wydać, żeby naprawić drzwi we
 ## P10310 — Zarządca La Manchalandu
 
 **Sancho** (*Zarządca La Manchalandu*): …
-What are you thinking, Father?
-**Outis** (*Balwierz La Manchalandu*): What are you doing?! Stab him!
-**Gregor** (*Proboszcz La Manchalandu*): Ah... ahh...
-What are you thinking now, at this precise moment...
-... as the family who once loved you so much impales you, who once loved us in return, with these brutal stakes?
-**Outis:** Stab him now!!!
-**Gregor:** *Gah, aaaaargh!!!*
-**Rodion** (*Księżniczka La Manchalandu*): ... Know that you were the one who wronged us. You abandoned all of us—you abandoned the whole Family.
-What are you thinking, Father?
-What are the thoughts swirling in your mind as the outpouring of curses and condemnation, stained by both wrath and hatred, strike your ears?
-**Sancho:** Rouse yourself from the dream, O Father.
-The reply you gave me was silence.
-Was it your fury against us that had sealed your lips?
-No, it was not.
-For you merely cast down your gaze as a staked sinner does out of guilt.
-Like a felon who has no words left to say in their defense.
-What happened to us?
-Where did this all begin?
-Both are questions with answers in plain sight.
-The day when a stranger knocked forcefully upon our gates.
-The day when Father's eyes began to twinkle with interest.
-The day when, during one Family gathering, we collectively agreed that we would help our beloved Father achieve his dream as the Knight's tales of adventure began to pull him in.
-Every little change brought on by each new day has shaped and molded the bed of this penultimate moment.
-**Sancho:** You built this insurmountable wall of disconnect between yourself and the rest of us. The responsibility is yours, and yours alone.
-**Sancho:** *You* abandoned us.
-I can hear the echoes of Father's jovial laughter all the way from here, at the end of this hallway.
-Next to the Father stood the Knight of the White Moon, having taken my place.
-I hide behind a pillar, peering at the pair.
-I recall the words of my Father. I recall the words you used to impale my heart like a stake.
-'I am no longer in need of your company. Please, divert your care to La Manchaland and the rest of the Family. Look after them.'
-Your language was plain. Not a singular pretense, deception, or intentional embellishments veiled those words.
-Your words, shared casually over the breakfast table one morning, were as gentle and affectionate as your every other word.
-So I wished to have faith.
-That Father sent me away because he cared for me.
-A tale in which Bloodfiends are no longer bound by their yearning for blood.
-A tale in which a clement, selfless hero protects all.
-A tale in which humans and Bloodfiends coexist, smiles abound, in paradise.
-A tale in which we must embrace the dream to seek and reclaim our lost tomorrows.
-... He must have sent me away, because I clearly did not show an iota of interest in these laughably absurd tales. Because He valued my time.
-Yes, it had to be a decision he made in his love for the Family, despite the Knight's silver tongue infecting his mind.
-That... was the faith I hoped to instill within myself.
-Yet, as I peered from behind the pillar as they bantered, I could not perish the thought that I was simply making excuses for him.
-Little chuckles peppered in between lighthearted chatter. Both of them, swirling happily inside a little world of their own.
-**Sancho:** Do you truly find the tales regaled by the human that riveting?
-Father was dreaming a new dream.
-Having discarded the old dream that he had imbued in us as he saved us from the gutters.
-I cannot imagine the euphoria brought upon by your newfound dream, Father...
-... but for me—
-... No, for us, our Family... it was nothing more than a culmination of our worst nightmares.
-How much longer can our sanity endure this exitless nightmare?
-I see it still, past the darkness of my eyelids. A vision of a past I lived not so long ago.
-Memories of our own Family members who had gone mad from long-suppressed instincts.
-I remember the day when Father deemed their sin unforgivable. Their sin of seeking happiness as Bloodfiends should—by bringing harm to humans.
-In my hand that wielded the lance, which was commanded there by Father's orders, lingered a foreign and unfamiliar sensation.
-My very own thoughts then are alien to me. How did I feel as I buried their still living bodies into the earth? How did I feel as I so mercilessly tore through their skulls?
-I open my eyes and look at my hands, sodden with sweat. I wipe them dry.
-Then my gaze focuses on the Priest's Area, still lit so bright at such a late hour.
-Our Father's dream isn't what sustains our Family now.
-It's the Priest's desperate words of consolation in the face of endless pain.
-The halls still echo with Father and the Knight's laughter.
-Now, more than ever, I feel an intense hatred for that noise.
-I felt my own feet moving on their own toward the confessional as though they were possessed.
-**Sancho:** How did the consultations go?
+O czym Ojciec teraz myśli?
+**Outis** (*Balwierz La Manchalandu*): Co ty wyprawiasz?! Wbijaj!
+**Gregor** (*Proboszcz La Manchalandu*): Uhh…
+Rodzina, która tak bardzo go kochała,
+wbija kołek w niego, który tak bardzo kochał Rodzinę.
+**Outis:** Wbijaj!!!
+**Gregor:** Aaaaaa!
+**Rodion** (*Księżniczka La Manchalandu*): …To twoja wina. To ty zgrzeszyłeś, porzucając całą naszą Rodzinę.
+Słuchając przekleństw splamionych nienawiścią i gniewem,
+o czym Ojciec myśli?
+**Sancho:** Czas obudzić się ze snu, Ojcze.
+Na te słowa Ojciec nie odpowiedział nic.
+Czy zamilkł z gniewu na nas?
+Nie, nie o to chodziło.
+Po prostu… jakby uważał, że nie ma prawa wydusić choćby słowa na swoją obronę,
+przybity kołkiem zwiesił głowę jak skazaniec.
+Co nas do tego doprowadziło?
+Od czego to wszystko zaczęło się psuć?
+Nie ma nikogo, kto nie znałby odpowiedzi.
+Od dnia, gdy ktoś załomotał do bram.
+Od dnia, gdy w oczach Ojca zapaliła się ciekawość.
+Od dnia, gdy Rodzina, patrząc, jak Ojciec zatraca się w rycerskich opowieściach o przygodach, gawędziła, że trzeba go wspierać w marzeniu.
+Wszystkie te dni nawarstwiały się, aż złożyły się na tę chwilę.
+**Sancho:** Za ten wysoki mur, który wyrósł między Ojcem a nami, odpowiada wyłącznie Ojciec.
+**Sancho:** To Ojciec nas porzucił.
+Śmiech Ojca niesie się aż na koniec korytarza.
+U boku rozbawionego Ojca było miejsce nie dla mnie, lecz dla Rycerza Białego Księżyca.
+A ja, patrząc na tych dwoje, wstrzymuję oddech za kolumną.
+I wspominam słowa, które Ojciec wbił mi w serce.
+‘Nie potrzebuję już ochrony. Zajmij się La Manchalandem i Rodziną, dobrze?’
+Nie było w nich ani udawania, ani kłamstwa.
+Ojciec rzucił je przecież mimochodem przy śniadaniu, łagodnie i serdecznie.
+Dlatego chciałam wierzyć.
+Że Ojciec zrobił to przez wzgląd na mnie.
+Opowieść, w której Krwiopijcy nie łakną krwi,
+miłosierny bohater pomaga innym i chroni wszystkich,
+a ludzie i Krwiopijcy śmieją się razem w raju.
+Opowieść, która każe nosić w sercu marzenie, by odnaleźć utracone jutro…
+Że zrobił to przez wzgląd na mnie, bo ta niedorzeczna bajka przestała mnie zajmować.
+Że choć dał się omotać przebiegłemu językowi rycerza, podjął tę decyzję z troski o Rodzinę.
+Tak… chciałam wierzyć.
+Lecz gdy zza kolumny patrzę, jak Ojciec gawędzi, wszystko to brzmi mi jak wymówki.
+Ciche śmiechy, niezobowiązująca rozmowa, ich własny świat.
+**Sancho:** Czy opowieści tego człowieka naprawdę aż tak Ojca bawią?
+Ojciec śnił nowy sen.
+Porzuciwszy ten, którym kazał nam śnić, kiedy zbierał nas z ulicy, jedno po drugim.
+Nie wiem, jak bardzo ten sen Ojca zachwyca…
+ale przynajmniej dla mnie…
+Nie, dla całej naszej Rodziny… ten sen jest najgorszym z koszmarów.
+Jak długo jeszcze zdołamy zachować zdrowe zmysły w tym koszmarze bez końca?
+Ilekroć zamykam oczy, wraca wspomnienie z niedawnej przeszłości.
+Krewni z Rodziny, którzy oszaleli od tłumienia instynktu.
+I tamten czas, gdy Ojciec nie wybaczył im… że jak przystało Krwiopijcom chcieli zaznać szczęścia, krzywdząc ludzi.
+W dłoni, która na rozkaz Ojca chwyciła włócznię, zostało obce uczucie.
+Co czułam, grzebiąc w ziemi tych, którzy jeszcze żyli, rozłupując głowy własnej Rodzinie?
+Otworzyłam oczy, otarłam pot, którym przesiąkły dłonie,
+i spojrzałam na Strefę Proboszcza, gdzie mimo późnej pory paliło się światło.
+Dziś Rodzinę trzyma przy życiu nie marzenie Ojca,
+lecz słowa pociechy Proboszcza, które niczego nie obiecują.
+Korytarz wciąż odbija echem śmiech Ojca i rycerza.
+Dziś ten dźwięk jest mi bardziej niemiły niż kiedykolwiek.
+Jak urzeczona ruszyłam ku konfesjonałowi, który mignął mi przed oczami.
+**Sancho:** Jak dziś poszły rozmowy?
 **Gregor:** …
-**Gregor:** Well, it's no different from the usual. All are at peace, tranquil, as they always are, and all that.
-**Sancho:** You lie. Do you take me for such a fool that I would fail to pick up on what really is happening?
-Splatters of blood marred his room. His back was rough and torn with fresh wounds.
-There was a whip on his desk, surrounded by dozens of uneaten hemobars.
-I knew that something was starting to fester within all of us, but... it affected the Priest most severely.
-For he stood alone before the flood, taking the outpouring pain, suffering, and hatred of the Family in our Father's stead...
-... rotting inside more than anyone else.
-**Sancho:** Cancel some of your consultation appointments.
-**Gregor:** But—
-**Sancho:** Send them to me instead. I will lend my ear to their troubles.
-**Gregor:** ... You will?
-**Sancho:** At this rate, taking on this responsibility alone will break you before long, before anyone else.
-His eyes wavered on me with a look of unmistakable distrust...
-**Gregor:** ... Please do not hesitate to ask me for assistance, should any questions or difficulties arise.
-... but he did not refuse my help.
+**Gregor:** Cóż. Jak zawsze spokojnie, wszyscy zaznają ukojenia.
+**Sancho:** Kłamiesz. Myślałeś, że tego nie zauważę?
+Krew rozbryzgana na wszystkie strony i plecy pokryte ranami.
+Bicz na biurku i dziesiątki batoników z krwi.
+Wiedziałam, że Rodzina ropieje i gnije od środka, ale z Proboszczem było najgorzej.
+Bo sam dźwigał zmartwienia i gniew Rodziny, których Ojciec nie wziął na siebie.
+Ropiał bardziej niż ktokolwiek.
+**Sancho:** Część rozmów odwołuję.
+**Gregor:** To…
+**Sancho:** Odwołane rozmowy przejmę sama.
+**Gregor:** …Pani?
+**Sancho:** Jeśli będziesz to wszystko dźwigał sam, załamiesz się pierwszy.
+Gregor patrzył na mnie z jawną nieufnością, ale…
+**Gregor:** Gdyby coś było niejasne albo trudne, proszę dać znać.
+nie sprzeciwił się, gdy powiedziałam, że przejmę rozmowy.
 **Sancho:** …
 **Gregor:** …
-What words must be said to alleviate one such absence of exchange?
-I stood there for what felt like an eternity, trying to come up with something to talk about, but there was nothing. When I turned to leave, Gregor called to me in a peculiar tone.
-**Gregor:** That... reminds me.
-**Gregor:** I heard through the grapevine that Father was preparing to leave on an adventure.
-**Sancho:** Yes. All on his own, too. Once again, it seems that the human is responsible for this.
-**Gregor:** I hear that this adventure will be a quest for a legendary helm. The sheer idea of it... I can hardly wait.
+Co powiedzieć, gdy zapada takie milczenie?
+Nic nie przychodziło mi do głowy, więc już miałam wyjść z pokoju, gdy Gregor rzucił coś dwuznacznego.
+**Gregor:** A… właśnie.
+**Gregor:** Podobno Ojciec szykuje się na przygodę.
+**Sancho:** Chce wyruszyć sam. Znów ten człowiek mu nagadał.
+**Gregor:** Podobno wyrusza po legendarny hełm… Czyż to nie ekscytujące?
 **Sancho:** …
-**Sancho:** You... What do you know about that adventure?
-The Priest is acting overtly secretive.
-I looked straight into his nervously wandering eyes and asked in an interrogative tone.
-We weren't that close, but I knew him well enough to ask him what he really meant there.
-**Sancho:** ... A plan, you say?
-**Gregor:** I don't know if it is wise of me to share such a thing with you, but... yes. Lady Rodion is the one masterminding this plan.
-**Gregor:** Well... I suppose there is no harm in sharing this with you, now.
-How could I have ever imagined?
-That this despicable plot of filial impiety, so horrible that anyone hearing it would have intensely hated the idea...
-**Gregor:** ... It's all for the happiness of the Family.
-... was shared to me by none other than the Priest.
-My instincts are screaming at me to immediately take this matter to Father.
+**Sancho:** Ty… coś wiesz? O tej przygodzie?
+Proboszcz zachowuje się, jakby coś ukrywał.
+Patrząc w jego niespokojnie drżące źrenice, zapytałam tonem przesłuchania.
+Nie byliśmy sobie bliscy, ale uważałam, że na takie pytanie mogę sobie pozwolić.
+**Sancho:** Plan?
+**Gregor:** Chyba przygotowała go pani Rodion. Nie wiem, czy słusznie robię, mówiąc o tym pani.
+**Gregor:** Cóż… pani w obecnym stanie chyba można powiedzieć.
+Czy mogłam to sobie choćby wyobrazić?
+Że o planie tak strasznej wyrodności, że każdy, komu by go wyjawić, pokręciłby głową ze zgrozą, usłyszę nie od kogo innego, jak…
+**Gregor:** To decyzja dla szczęścia Rodziny.
+…od Proboszcza.
+Instynkt krzyczy, by donieść o tym Ojcu, ale…
 **Sancho:** …
-The confessional, it alone a sight of madness manifest, cuts through my heart.
-When the Priest succumbs to madness—which is only a matter of time—another Bloodfiend will have to sit in that small room, all alone, to shoulder the burden of anxiety from the entire Family.
-It need not be said that the same fate awaits all who shall take his place.
-And when, one by one, more and more of the Family loses their grip on their sanity...
-Should I again be made to bury my own Family, my own Blood? Will my hands be once again forced to crush their skulls?
-Is this... the horrid future our Father dreamed of?
-No, it cannot be.
-Father was changed. Changed and twisted by the silver-tongued wiles of the Knight.
-Even as the Family that had promised to withstand the thirst, that had promised to dream together, crumbles...
-... our irresponsible Father still seeks to go on an adventure in such a blithe display of his naïveté. This alone is proof enough.
-**Sancho:** She conspires a sin of filial impiety. An unthinkable transgression.
-**Sancho:** But... I must hear her out first.
-**Gregor:** Lady Rodion is currently in the process of wrapping up the last Parade of the day.
-I knew where to go to put an end to this chaos.
-To the Parade Area, where my only sister resides.
-**Rodion:** Oh, your eyes... you already know everything, don't you?
-**Rodion:** Was it the Priest who let you in on this?
-An elaborate Parade...
-Surrounding the procession's path are humans, laughing and clapping delightedly at the Parade.
-Their eyes hold no trace of the fear that we once instilled in them.
-I only saw... polite and innocent affability, at worst.
-Even the hunters, who once hated us enough to the point where they would willingly throw their lives away just to kill a single one of us... now make an exception for us.
-Our sacrifice was all it took to perpetuate this idyllic reality.
-... Yes. Our sacrifice, and only our sacrifice.
-**Sancho:** Father's ridiculously juvenile dream, it's... becoming real. They're starting to acknowledge it.
-**Rodion:** You mean the dream that made our every waking moment a nightmare?
+widok konfesjonału, w którym szaleństwo nikogo by już nie zdziwiło, wwierca się we mnie udręką.
+Gdy Proboszcz oszaleje, niepokój Rodziny będzie musiał dźwigać inny Krwiopijca.
+A i on wkrótce oszaleje.
+I tak, jedno po drugim… gdy Rodzina straci rozum…
+czy znów będę musiała własnymi rękami grzebać ich i rozłupywać im głowy?
+Czy Ojciec… naprawdę pragnął tak okrutnej przyszłości?
+Nie, to niemożliwe.
+Ojciec się zmienił. Dał się omotać gadaniu tego przebiegłego rycerza i się zmienił.
+Rodzina, która tłumiła pragnienie i dzieliła z nim marzenie, już się rozsypała,
+a on beztrosko oznajmia, że wyrusza na przygodę. Jego nieodpowiedzialność, jego głos - oto dowód.
+**Sancho:** To wyrodność. Rzecz zakazana.
+**Sancho:** Ale… muszę z nią porozmawiać.
+**Gregor:** Pani Rodion prowadzi właśnie ostatnią dzisiejszą paradę.
+Wiem, dokąd iść, by uciszyć ten zamęt.
+Do Strefy Parady, gdzie jest moja jedyna siostra.
+**Rodion:** Te oczy… Już wszystko wiesz.
+**Rodion:** A powiedział ci… pewnie Proboszcz.
+Wspaniała parada.
+W dole mnóstwo ludzi śmieje się i klaszcze.
+W ich oczach nie ma już strachu przed nami.
+Została chyba tylko naiwna życzliwość.
+Nawet łowcy, którzy kiedyś pragnęli zabić choć jednego z nas więcej, dziś przymykają oczy i zostawiają nas w spokoju.
+Wydawało się, że jeśli tylko my się poświęcimy, ten szczęśliwy obraz będzie trwał wiecznie.
+Tak, to szczęście, które się spełni, jeśli tylko my się poświęcimy.
+**Sancho:** Dziecinne marzenie Ojca… zyskuje uznanie.
+**Rodion:** To marzenie, które dla nas jest tylko koszmarem.
 **Sancho:** …
-**Rodion:** Haah... I guess it is my fault for expecting you to have changed at all. You'd always agree with Father no matter—
-**Sancho:** Do as you will.
-What meaning is there to happiness if I... if we are all excluded from its blessing?
-I know the answer now.
-The happiness our Father saw in his ideals is meaningless to us.
-What glory is there in gazing upon the happiness of humans, if we stand upon the ground in which our Family lies buried—made into corpses by our own hands to free them from their madness?
-**Rodion:** What?
-**Sancho:** I said go ahead. Do it.
-At my confident reply, an odd light begins to shimmer in my sister's eyes. The eyes that had completely lost any semblance of light, the eyes that had seen too much fatigue to glimmer anymore.
-**Rodion:** ... But it's filial impiety. I thought you'd be more... opposed to this.
-**Sancho:** It is Father who has abandoned us.
-**Sancho:** And that plan...
-**Sancho:** ... comes from none other than you, who had to look after the entire Family while our absent Father was chasing his hollow dreams.
+**Rodion:** Haa… No tak, sama sobie jestem winna, że miałam nadzieję. Ty zawsze, gdy tylko Ojciec coś powie…
+**Sancho:** Rób, co chcesz.
+Jaki sens ma szczęście beze mnie, bez nas?
+Chyba już znam odpowiedź.
+Szczęście z ideału Ojca nic dla nas nie znaczy.
+Cóż to za chwała, podziwiać ludzkie szczęście ze stosu trupów oszalałej Rodziny?
+**Rodion:** Co?
+**Sancho:** Przeprowadź ten plan.
+Gdy padły te słowa, pełne przekonania, w zgasłych ze zmęczenia oczach siostry zapalił się dziwny blask.
+**Rodion:** …Przecież to wyrodność. Myślałam, że raczej każesz mi przestać.
+**Sancho:** To Ojciec pierwszy nas porzucił.
+**Sancho:** A ten plan…
+**Sancho:** …wymyśliłaś ty, która opiekowałaś się Rodziną, kiedy Ojciec pogrążał się w urojeniach.
 **Rodion:** …
-**Sancho:** Focus on the plan, and leave it to me to take care of the Family in the meantime.
-**Rodion:** I thought you were still so... disinterested in everything happening before your eyes.
-**Rodion:** Hey, I kinda... like the new you.
-**Rodion:** Go to the Barber, and she will explain everything. That Child was the architect of the more intricate parts of the plan, after all.
-**Rodion:** ... No, actually, I'll go with you. It would be easier for you to have me there to smooth things out... right?
-**Sancho:** ... Yes.
-**Rodion:** Sancho is in.
-**Outis:** Lady Sancho... will take part in our plan...?
-**Outis:** Hm. Very well, your grace. This will certainly reduce the risks involved in my strategy.
-**Outis:** Your involvement... in this particular manner... certainly was unexpected.
-**Rodion:** Well, she can pretend all she wants about how little she cares about us, but... I guess she kept her eye on the rest of the Family in her own way.
-**Outis:** Indeed. Then perhaps it is possible that your apparent disinterest in that perfect dress I had once crafted for you was but a mask to hide your deep interest in the sartorial arts.
-**Sancho:** That's—
-**Outis:** A lighthearted jest. I merely thought to break the ice, given that you have remained entirely silent since the moment you stepped into this room. Please don't concern yourself with my comments.
-**Sancho:** I will try on your dress... next time. For now, I would like you to elaborate on your 'plan'.
+**Sancho:** Na razie zarządzanie Rodziną biorę na siebie, a ty skup się na planie.
+**Rodion:** Myślałam, że wciąż… nic cię nie obchodzi, cokolwiek dzieje się przed twoimi oczami.
+**Rodion:** Tym razem… nawet mi się podobasz.
+**Rodion:** O plan zapytaj Balwierza. Szczegóły to jej robota.
+**Rodion:** Nie, lepiej pójdę z tobą. Rozmowa we dwie… nie, tobie też tak będzie łatwiej, prawda?
+**Sancho:** …Tak.
+**Rodion:** Sancho też przystępuje do planu.
+**Outis:** Pani Sancho… również?
+**Outis:** Hm. Doskonale. Dzięki temu plan będzie jeszcze lepiej dopracowany.
+**Outis:** Nie przewidziałam, że pani poprze plan…
+**Rodion:** Udaje, że nic jej do nas… ale chyba w rzeczywistości dość uważnie przyglądała się Rodzinie.
+**Outis:** Doskonałą suknią, którą uszyłam, też się pani nie zainteresowała, ale możliwe, że w rzeczywistości przyglądała się jej pani uważnie.
+**Sancho:** To…
+**Outis:** …Żart. Milczała pani, odkąd tu weszła, więc tak tylko rzuciłam. Proszę się nie przejmować.
+**Sancho:** Twoją suknię… przymierzę innym razem. Najpierw posłucham szczegółów tego planu.
 **Outis:** …
-**Outis:** We plan to place the Helm of Mambrino over Father's head.
-**Rodion:** We received this intelligence from that Relic peddler who kept swindling our Father.
-**Outis:** The Relic's function is as follows: whosoever wears the helm shall be viewed as an equal in the eyes of the beholder.
-**Sancho:** Viewed as an equal by the beholder... Does that mean the taboo, our revulsion for hurting a higher Kindred can be... nullified?
-**Outis:** Precisely, your grace. Were I to look at an individual wearing the helm, I will perceive them as a Third Kindred. And if Lady Sancho or Lady Rodion were to look at them, they would appear as a Second Kindred.
-**Rodion:** It is said to have a similar effect on humans as well. A king shall see the helm-wearer as a king, and a knight shall see the helm-wearer as a knight.
-The plan was more solid than I had expected, but the risks were still immense.
-Though Father had expended much of his strength when he created Rocinante, his might remains nigh-insurmountable.
-Even with the crutch provided by the mask, the knowledge that he is still our Father will stay the hands of many of our Family members.
-**Sancho:** But...
-**Rodion:** ... Yes. But this the best chance we've got.
-For us to be released from the binding saddles of this nightmare...
-... we must drag our Father, who gallops onward at the vanguard of this procession, from his steed.
-**Sancho:** ... That is why we have turned against you.
-**Sancho:** Because in the dark, invisible corners of La Manchaland, we were there. Suffering silently as our instinct strangled us.
-**Sancho:** Just as you forsook our happiness, we forsake your ideals!
-**Sancho:** We will seek blood! Slaughter every human we see!
-**Sancho:** ... And the Knight who corrupted your mind shall be found and torn limb from limb.
-Was it your lingering attachment to the dream? That it could still be realized?
-Or was it the resentment toward us who ruined your dream of coexistence? Your retribution for our transgressions?
-Even as your gaze remains downcast, weighed down by the guilt of abandoning your own Family, you raise an arm toward us.
-As though the dream continues still.
-**Sancho:** ……
-All of a sudden, I was struck by a terrible premonition.
-Our preparations were immaculate, ready for every possibility. But... should Father unleash his full might, determined to exterminate his entire Family...
-... He will kill us all. Even if we manage to defeat him, as impossible as that sounds, none of us will survive the battle. And that was the best case scenario.
-Yet why, I wonder.
-Yet why did I see, from your trembling hands, a clear sign of hesitation that could not be disguised...?
-I quickly motion the Family to stop materializing their weapons out of panic.
-**Sancho:** He isn't trying to fight us. This is...
-A great shadow, more vast than even the darkest clouds, begins to devour the sky over us.
-A wall of blood begins to materialize around La Manchaland.
-**Outis:** I-is Father sealing La Manchaland? He's trapping us in here!
-**Gregor:** ... This is the retribution we deserve.
-**Rodion:** ... Everyone, let's remain calm. We're going to be okay. I know we're going to be okay.
-The Family panics. My sister gives me an odd look. I push harder on my lance impaling Father's chest.
-They—and I—have committed the sin of filial impiety.
-But for the Family to be confined here in La Manchaland again for another eternity of suffering...
-**Sancho:** Stop this.
-**Sancho:** If you ever loved us as much as we once loved you...
-**Sancho:** ... you will do nothing. I beseech you.
-**Sancho:** For that is your final responsibility to us as our Father.
-The shadow that had begun to shroud the sky slowly withdraws, growing thinner.
-As if to say that his love for us hasn't changed.
-Father's arm slowly falls back to his side.
-The Family begins to sob. I can see their tears from the corner of my eyes.
-From relief that the plan was a success. From the dawning of the terrifying reality that we are now without a Father.
-Indeed, someone new must lead them from the vanguard.
-This mass of responsibility is bloody and heavy as it rests ponderously upon my shoulders.
-**Sancho:** Should someone come seeking the whereabouts of our Father, give them this answer.
-**Sancho:** That our Father, who galloped toward a hollow dream, dragging his Family through brutal suffering, eventually met his end in the dirt.
-**Sancho:** And should someone ask you the question "how will you live on"...
-**Sancho:** Assert boldly that you will live on as a Bloodfiend should.
-**Sancho:** Then...
-**Sancho:** While I bear the responsibility and the guilt...
-**Sancho:** ... go seek the happiness that you lost.
-It's raining red.
-Father gasps his final breath, and the red droplets continue to pelt over our heads with no end in sight.
-**Sancho:** ... Thus marks the end of the dreaming.
-La Manchaland is falling apart.
-**Sancho:** For everyone. For you. And me...
-Because this crimson rain falls from the cumulus of broken things...
-... the blood overflows, flooding the land before the earth can claim it.
+**Outis:** Włożymy Ojcu na głowę hełm Mambryna.
+**Rodion:** Wiem o nim od tego handlarzyny reliktami, który ciągle naciągał Ojca.
+**Outis:** To Relikt, przez który patrzący widzi w noszącym hełm kogoś równego sobie.
+**Sancho:** Widzi równego sobie… Czyli może zatrzeć tę… rzecz zakazaną, że nie wolno skrzywdzić wyższego krewniaka… tę odrazę?
+**Outis:** Właśnie tak. Ja widziałabym w noszącym hełm Krwiopijcę Trzeciego krewniaka, a pani Sancho i pani Rodion - Drugiego krewniaka.
+**Rodion:** Na ludzi działa to podobno podobnie. Król widzi w noszącym hełm króla, a rycerz - rycerza.
+Plan był staranniejszy, niż sądziłam, ale nie bez skazy.
+Choć Ojciec stworzył Rosynanta, jego moc wciąż będzie ogromna.
+A nawet w masce - skoro wiadomo, że to Ojciec - część Rodziny się zawaha.
+**Sancho:** Ale…
+**Rodion:** Tak. To najlepsze, co mamy.
+Jeśli chcemy zsiąść z koszmaru, który nigdy się nie zatrzyma…
+jedyny sposób to zrzucić z siodła snu Ojca, który galopuje na samym przedzie.
+**Sancho:** …Dlatego i my porzuciliśmy Ojca.
+**Sancho:** Bo cała Rodzina, na widoku i z dala od oczu, cierpiała, dławiąc się instynktem.
+**Sancho:** Jak Ojciec odrzucił nasze szczęście, tak my odrzucimy jego ideał.
+**Sancho:** Będziemy łaknąć krwi, krzywdzić ludzi!
+**Sancho:** …A tego rycerza, który Ojca zgubił, odnajdziemy i rozszarpiemy na strzępy.
+Czy do końca nie umie się wyzbyć przywiązania do snu?
+Czy też ma nam za złe, że zniszczyliśmy współistnienie, i chce nas ukarać?
+Choć zwiesił głowę z poczucia winy, że odwrócił się od Rodziny, jakby sen wcale się nie skończył,
+Ojciec wyciągnął ku nam bezwładnie zwisającą rękę.
+**Sancho:** …
+Ogarnął mnie niepokój.
+Przygotowaliśmy się najlepiej, jak się dało, ale jeśli Ojciec naprawdę zechce zabić Rodzinę…
+nawet za cenę życia najwyżej pociągniemy go za sobą w śmierć.
+A jednak, czemu…
+w jego lekko drżącej dłoni widać wahanie, którego nie sposób ukryć…
+Powstrzymałam Rodzinę, która w panice zaczęła tworzyć broń.
+**Sancho:** On nie chce walczyć. To…
+Na gest Ojca niebo przesłania olbrzymi cień.
+La Manchaland powoli się zamyka.
+**Outis:** C-czy Ojciec chce teraz zamknąć La Manchaland? Żebyśmy nie mogli wyjść?
+**Gregor:** Nadchodzi kara, na którą zasłużyliśmy.
+**Rodion:** …Spokojnie, wszyscy. Będzie dobrze. Jakoś tak czuję.
+Patrząc na wylęknioną Rodzinę i siostrę, która posyła mi dziwne spojrzenie, wbiłam włócznię głębiej.
+To prawda, że oni - i ja - popełniliśmy grzech wyrodności.
+Ale… żeby Rodzina znów cierpiała, uwięziona w La Manchalandzie…
+**Sancho:** Niech Ojciec przestanie.
+**Sancho:** Jeśli Ojciec kochał nas tak, jak my kochaliśmy jego…
+**Sancho:** niech, błagam, nic nie robi.
+**Sancho:** Bo to ostatni obowiązek, który Ojciec musi udźwignąć jako Ojciec.
+Zapadający cień blednie, jakby się wahał.
+Jakby mówił, że jedno się nie zmieniło: że nas kochał.
+Ręka Ojca, wyciągnięta ku nam, powoli opada.
+Kątem oka widziałam, że Rodzina płacze.
+Z ulgi, że plan się powiódł, i z lęku przed życiem bez Ojca.
+Tak. Ktoś musi ich teraz poprowadzić.
+Spada na mnie ciężki, nabrzmiały obowiązek utkany z krwi.
+**Sancho:** Jeśli ktoś zapyta o Ojca,
+**Sancho:** powiedzcie, że porzucił Rodzinę, gonił za urojeniem i w końcu spadł z konia.
+**Sancho:** Jeśli ktoś zapyta, jak będziecie dalej żyć,
+**Sancho:** odpowiedzcie śmiało, że będziecie żyć, jak przystało Krwiopijcom.
+**Sancho:** A potem…
+**Sancho:** resztę odpowiedzialności, a nawet poczucie winy, wezmę na siebie,
+**Sancho:** a wy… odzyskacie utracone szczęście.
+Pada czerwony deszcz.
+Ojciec przestaje oddychać, a szkarłatne krople leją się bez końca.
+**Sancho:** …Wreszcie skończył się sen.
+La Manchaland się wali.
+**Sancho:** Sen nas wszystkich, Ojca i mój…
+Wszystko, co runęło, przez całą noc spadało czerwonym deszczem, więc…
+krew wezbrała i spływała, nie zdążywszy wsiąknąć w ziemię.
 
 ## P10311 — Wschodnia Sekcja 3 Stowarzyszenia Cinq
 
-**Don Quixote** (*Wschodnia Sekcja 3 Stowarzyszenia Cinq*): Mm~ Prithee, dost thou truly find this acceptable? For I am in midst of a meal...
-**Dziennikarka** (*???*): Well, we both know how busy you Association Fixers are. Actually, I hope I'm not taking up too much of your lunchtime.
-**Don Quixote:** Pah, worry thee not! Only the most heartless few shall refuse thee in spite of thy manners!
-The child fixed her grip on the chopsticks as she reassured the interviewer.
-Then, she grabbed a large bundle of noodles and veggies with her chopsticks and raised them before her excited eyes...
-**???:** Get your ass back here!
-... all the while chairs, utensils, and all kinds of miscellaneous sundries were being flung about in the background.
-**Don Quixote:** Hm. Meal is a meal indeed, yet I worry that thou mayest be putting thyself in unnecessary risk in this kezhan—that is, a tavern.
-**Dziennikarka:** Eh, don't worry about it. It's not the rarest sight for interviewers like me.
-**Dziennikarka:** I worked out a lot at the Association gym when I was growing up, so I'm not really unfamiliar with this kinda stuff.
-**Don Quixote:** Oho... thou'rt quite the brave one. Ah! Watch thy head!
-**Dziennikarka:** Whoops. Phew, thanks for the heads-up.
-**Don Quixote:** Good, good... Very good! I shall answer earnestly to whatever question thou wouldst like to ask. Proceed!
-To a passing viewer, who might only catch a glimpse of the child's composed discussion with the reporter, this may appear to be nothing more than a peaceful interview over lunch...
-... but the pair of them were surrounded by utter destruction wrought by an ongoing tavern brawl, regardless of their seeming lack of involvement.
-... If they weren't moving out of the way from unfortunate projectiles, one could almost forget that the entire kezhan was embroiled in violent fisticuffs.
-**Dziennikarka:** So, our magazine's trying to run a special on the Cinq Association...
-**Dziennikarka:** ... and we intend to focus on comparing the Cinq Association branches to one another.
-**Don Quixote:** Mmhm! 'Tis true, 'tis true that the Cinq of the west and the south have gained certain notoriety among the press.
-**Dziennikarka:** Ah, I see that you always try to keep up-to-date with the news?
-**Don Quixote:** Forsooth! 'Tis an indispensable quality of a true Fixer to remain acutely aware of the goings-on of the world.
-The child thought for a moment about mentioning how she only reads the sections discussing Fixer businesses, but... she did not feel it necessary to mention that.
-She's had enough worldly experience to know that sometimes, some things were better left unsaid.
-**Dziennikarka:** So cool... Now, let's get to the questions, shall we?
-**Dziennikarka:** I heard that Cinq west, which is where your headquarters is, and Cinq east, the branch you work for, operate very differently. What differences might there be?
-**Don Quixote:** Hm~ while I was never availed the opportunity to visit the Association headquarters, I have indeed heard much.
-**Don Quixote:** It is said that they always carry a sword with them. Verily, it appeared that they were bound by countless rules such as traditions on how one must wield their bladed instrument.
-**Don Quixote:** In contrast, I might say that our eastern branch is relatively free to do as we will. We may, indeed, wield weapons should we choose to do so; yet we are free all the same to not. Ah, of course, 'tis true that we prefer a much more intimate distance than the one that might be availed by the use of swords.
-With that, the child raised her wrist.
-She was wearing a thick luminescent bangle or a bracelet of sorts there; it appeared as though it had been carved straight from solid jade.
-**Dziennikarka:** Ahh...! So that's what you guys call... virescent pyrojade, right?
-**Don Quixote:** Ah, so thou'rt a learned one! Verily, this bangle is what superheats my gloves; most material melts simply before its heat.
-**Dziennikarka:** So that's why you don't throw your gloves...
-**Don Quixote:** Aha, thou must be speaking of the tradition by which my colleagues in the headquarters declare an intent to duel?
-**Don Quixote:** Indeed, the east operates differently in that matter as well. Instead of chucking an object, we prefer to politely state one's name and affiliation afore engaging in combat.
-**Dziennikarka:** Hm, yeah. I've seen a lot more of that around here, now that I think about it.
-**Don Quixote:** Yet, forsooth, I do find a certain charm in the methods of the west or the south...
-**Dziennikarka:** ... So this isn't exactly relevant, but...
-**Don Quixote:** Hyaah... What a delicacy this is... Hm? Do speak thy mind.
-**Dziennikarka:** You've been shaking your leg like, a lot this entire time... Is there something wrong?
-**Don Quixote:** Thou asketh if aught is wrong? N-nay, verily! Ha ha, 'tis but an unshakable habit of mine!
-**Dziennikarka:** You're looking a bit... anxious...
-**Don Quixote:** Ah... ahaha, ahem...
-The child was indeed anxious.
-Perhaps it was frustration, not anxiety.
-The fight she had no choice but to sit on her hands and watch was rather one-sided...
-... Were she free to do as her heart commands, she would not hesitate a moment to enact her version of 'justice' and leap into the fray in defense of the losing side.
-But the core of the Cinq Association was to be a proxy in duels, nothing more.
-**Don Quixote:** W-well... I had thought that I should be contracted to duel in their stead about now...
-**Don Quixote:** It... uh. This particular client appeareth quite delayed in making a request...
-**Dziennikarka:** ... What?
-**Don Quixote:** Ah, allow me to put it this way. To be in audience of such an unfairly one-sided battle maketh one's blood boil, no?
-**Dziennikarka:** Ohh... You can't wait to duke it out with that guy, huh?
-**Don Quixote:** Fie! Thou shan't speak so lightly of this matter; there is no justice to be found in battles without balance.
-**Don Quixote:** Yet... as a member of the Association, I cannot act in lieu of a contract...
-The child's voice crawls to a stop.
-And in her words, the interviewer senses a familiar story from long past.
-**Dziennikarka:** Huh, you're reminding me of another story from a few years ago, where a complete newcomer to the Cinq Association went around making a ruckus like she was some kind of vigilante...
-**Don Quixote:** Ahem, ahemm! Ahhem! V-verily, thou mustn't compare my present self to that naive past!
-**Don Quixote:** For I am a changed person! I leap not into the fray at the first sight of injustice, and I have learned the art of pah-patience!
-Clang!
-This was no less a mistake than it was when the brawler accidentally flung a household item in her direction.
-The brawler, now certain of his victory, had unsheathed his blade... and tripped on an errant piece of wood on the ground.
-Unfortunately for him, he began to fall toward the child...
-**Don Quixote:** Aha, now behold mine utter impeccable poise and nonchalance in this circumstance that is, by all accounts, quite *pointy*!
-... and the child grabbed the sword in a practiced motion.
-**???:** What the— Huh?! A C-Cinq Fixer...!
-The virescent pyrojade emits a bright glow, and the blade melts like candy on a hot day.
-**Don Quixote:** Now that I have thine attention— indeed I am!
-The spectacle was more than sufficient to have every patron recognize her presence; the man who was on the losing side of this heavily skewed battle quickly ran up to the child and pleaded.
-**???:** L-lady of the Cinq! Please, accept my contract!
-**Don Quixote:** Mhm! Very well. Yet I must warn thee—we are behooved to take double the fee for 'emergency contracts', such as the one thou requireth from me now.
-**???:** I'll pay you triple as long as you can take care of that—
-**Don Quixote:** SAY NO MORE!! Consider it done! We shall discuss the matters of coin later.
-The child jumped from her seat with the look of someone who just found out that they were to receive a Christmas gift.
-**Don Quixote:** I hail from the third Section of the Cinq Association in the east!
-**Don Quixote:** I, Don Quixote, hereupon inherit this duel!
+**Don Quixote** (*Wschodnia Sekcja 3 Stowarzyszenia Cinq*): Hmm~ Doprawdy ci to nie przeszkadza? Wszak jestem w trakcie posiłku…
+**Dziennikarka** (*???*): Państwo ze Stowarzyszenia są przecież tacy zajęci. Raczej to ja się martwię, że przez mój wywiad zabieram pani czas na posiłek.
+**Don Quixote:** E tam, nic to! Rzadko kto odprawiłby kogoś tak nienagannie uprzejmego jak ty!
+Don Quixote, sypiąc żartami, poprawiła chwyt pałeczek.
+Pod jej pełnym oczekiwania spojrzeniem unosił się kłąb makaronu i warzyw buchający gorącą parą…
+**???:** Stój, mówię!
+a w tle drewniane krzesła i sprzęty fruwały gdzieś w powietrzu.
+**Don Quixote:** Hmm. Posiłek posiłkiem, lecz w tak rozgardiaszowej gospodzie lękam się też, czy nie stanie ci się krzywda.
+**Dziennikarka:** Ależ skąd, to nie pierwszy ani nie drugi raz. Dla dziennikarki to chleb powszedni.
+**Dziennikarka:** Jako dziecko też ćwiczyłam w sali gimnastycznej przy Stowarzyszeniu, więc takie rzeczy specjalnie mnie nie przerażają.
+**Don Quixote:** Oho… Śmiała z ciebie niewiasta, nieprawdaż? Ach! Uważaj, tam, na głowę!
+**Dziennikarka:** Hop. Uff, dziękuję.
+**Don Quixote:** Przednio… Podobasz mi się! Odpowiem na wszystko, na co tylko mogę. Pytaj śmiało!
+Gdyby patrzeć tylko na Don Quixote i dziennikarkę spokojnie rozmawiających przy stole, można by pomyśleć, że to jakieś spokojne miejsce, ale…
+one po prostu nie zwracają na to uwagi, a dokoła aż huczy od trzasku łamanych sprzętów i odgłosów bijatyki.
+…Gdyby nie to, że od czasu do czasu uchylały się przed lecącymi w nie przedmiotami, trudno byłoby się domyślić, że gospoda tonie w zbiorowej bójce.
+**Dziennikarka:** Nasze czasopismo chce tym razem przygotować numer specjalny o Stowarzyszeniu Cinq…
+**Dziennikarka:** a w szczególności skupić się na tym, czym różni się Cinq w poszczególnych oddziałach.
+**Don Quixote:** Ooo! Zaiste, ostatnimi czasy prasa zdaje się zwracać uwagę na Cinq z zachodu i z południa.
+**Dziennikarka:** Ach, czyli zwykle też chętnie czyta pani czasopisma i gazety?
+**Don Quixote:** Rzecz jasna! Wszak prawy Fikser winien mieć baczenie na to, jak toczy się świat!
+W duchu Don Quixote pomyślała co prawda, że czyta tylko części o Fikserach, a resztę odkłada… ale postanowiła nie mówić tego na głos.
+Teraz, gdy już nieco okrzepła w zawodzie, wiedziała, że mówienie rzeczy, których mówić nie trzeba, na nic się nie zdaje.
+**Dziennikarka:** Wspaniale… No to pytanie.
+**Dziennikarka:** Słyszałam, że zachód, gdzie mieści się siedziba główna Stowarzyszenia Cinq, i wschód działają dość odmiennie. Jakie dokładnie różnice pani dostrzega?
+**Don Quixote:** Hmm~ Do samej siedziby głównej nie przyszło mi jeszcze zawitać, lecz… cóż, wieści dochodzą tu niemało.
+**Don Quixote:** Słyszałam, że tam miecz nosić trzeba obowiązkowo. Krępuje ich zaiste mnóstwo reguł, choćby etykieta władania mieczem.
+**Don Quixote:** Wschód jest wszak swobodniejszy. Można używać broni albo i nie… Ach, choć my wolimy raczej zderzać się ciałami niż szczękać mieczami, ot co.
+Mówiąc to, Don Quixote uniosła nadgarstek.
+Na nadgarstku lśniła migotliwie gruba bransoleta, jakby wyrzeźbiona z nefrytu.
+**Dziennikarka:** Ach…! To jest ten słynny Zielonopłomienny nefryt?
+**Don Quixote:** Wszystko wiesz! Tak jest, ta bransoleta rozgrzewa me rękawice do czerwoności. Wystarczy, że chwycę, a stopię niemal wszystko.
+**Dziennikarka:** Więc dlatego nie rzucacie rękawic…
+**Don Quixote:** Aha, mówisz o tym, jak w siedzibie głównej wyzywa się na pojedynek?
+**Don Quixote:** Wschód działa nieco inaczej. Zamiast czymś ciskać, uprzejmie podajemy swe imię i przynależność i przyjmujemy postawę, tak zaczyna się pojedynek.
+**Dziennikarka:** Faktycznie, chyba częściej widywałam właśnie to.
+**Don Quixote:** Choć i obyczaje zachodu czy południa mają, jak sądzę, swój urok~ ot co.
+**Dziennikarka:** …A tak przy okazji.
+**Don Quixote:** Ha, cóż za przysmak… Hm? O co chodzi?
+**Dziennikarka:** Od dłuższej chwili cały czas pani tupie nogą, więc… pomyślałam, że może coś jest nie tak.
+**Don Quixote:** Nie tak? A, n-nic a nic! Ha, ha, takie tam me przyzwyczajenie!
+**Dziennikarka:** Wygląda pani na trochę zdenerwowaną…
+**Don Quixote:** Ach… ha, ha… khm.
+Don Quixote rzeczywiście była trochę zdenerwowana.
+A ściślej mówiąc, pewnie raczej zniecierpliwiona.
+Wybuchła bójka, Don Quixote widziała, jak ktoś dostaje cięgi bez szans na obronę… a sama musiała tylko siedzieć na miejscu.
+Gdyby słuchała swej prawdziwej natury… chciałaby ‘sprawiedliwie’ stanąć do walki w obronie bitego, ale…
+Istotą Stowarzyszenia Cinq jest wszak tylko i wyłącznie stawanie do pojedynków w czyimś zastępstwie.
+**Don Quixote:** B-bo widzisz… pora już chyba… byłam pewna, że wnet poproszą o pojedynek zastępczy…
+**Don Quixote:** Trochę… rozumiesz? Coś długo to trwa, ot co.
+**Dziennikarka:** …Słucham?
+**Don Quixote:** Nie, chodzi mi o to, rozumiesz? Gdy widzi się tak jednostronną bijatykę, to aż człeka świerzbi, nieprawdaż?
+**Dziennikarka:** Ach… Ma pani ochotę się bić?
+**Don Quixote:** Jakże możesz mówić o tym tak lekko! Walka bez równowagi nie jest sprawiedliwa, nieprawdaż?
+**Don Quixote:** Lecz jako członkini Stowarzyszenia bez żadnego zlecenia… nie mogę użyć siły…
+Głos Don Quixote zdaje się przechodzić w szept.
+A dziennikarce w tych słowach chyba coś zawiało znajomą nutą.
+**Dziennikarka:** Właśnie, kilka lat temu chodziły słuchy, że ktoś, kto niedawno wstąpił do Stowarzyszenia Cinq, bawił się w samozwańczą straż…
+**Don Quixote:** Ehem, ehem! Khm… T-to było co innego niż teraz!
+**Don Quixote:** Zmieniłam się! Teraz nie rzucam się już na oślep na każdą niesprawiedliwość, umiem też tak d… dostojnie czekać!
+Brzdęk!
+I tak jak sprzęty, przed którymi wcześniej się uchylała… i to stało się zapewne niechcący.
+Awanturnik, przekonany, że ma przewagę, dobył miecza, a potem potknął się o kawałek drewna, który wpadł mu pod nogi.
+Tyle że, jak na złość, upadał akurat w stronę Don Quixote…
+**Don Quixote:** A ponadto! Choć leci na mnie ostrze, zachowuję zimną krew, nieprawdaż?!
+Don Quixote wprawnym ruchem chwyciła klingę.
+**???:** Co… Ha?! C-Cinq…
+Zielonopłomienny nefryt rozbłysnął, a ostrze spłynęło, jakby było z topniejącego cukierka.
+**Don Quixote:** No, skoro sprawy zaszły aż tak daleko, to zaraz… o, właśnie!
+Wszystkie spojrzenia zwróciły się na to widowisko, a ten, który od dłuższej chwili dostawał cięgi, przybiegł pędem do Don Quixote i krzyknął.
+**???:** M-mościa pani z Cinq! Zlecenie, proszę przyjąć zlecenie!
+**Don Quixote:** Ooo! Zgoda. Tyle że za takie ‘zlecenie pilne’ bierzemy podwójnie?
+**???:** Może być i potrójnie! Tego drania…
+**Don Quixote:** Zgoda!! Załatwione! Resztę omówimy później.
+Don Quixote zerwała się z miejsca, nie mogąc ukryć rozpromienionej twarzy, jakby właśnie dostała prezent pod choinkę.
+**Don Quixote:** Wschodnia Sekcja 3 Stowarzyszenia Cinq!
+**Don Quixote:** Ja, Don Quixote… przejmuję ten pojedynek!
 
 ## P10312 — Lobotomy E.G.O:: W Imię Miłości i Nienawiści
 
-'Tis Day 26!
-What a merry, fantastic day it was once again!
-For today was the day upon which I was availed a chance to, with our dearest fellow Magical Maiden...
-... explore the tales of Fixers of the northern regions, whose conveyance of justice was most valiant!
-Oh, how tedious it must all have been for the maiden to be incarcerated in such a barren, claustrophobic chamber, bereft of even a morsel of stimulation! She who deserveth to breathe the free air, fighting evil by moonli—
-Mm... nay, nay. One must always remain wary of the truth that she is but an Abnormality. Not to mention that I, as a Captain, must set a proper example for the other employees.
-Hmm... I must best categorize this under the label of 'Attachment Work'.
-Aha, but of course! all of mine efforts—preparing various props that align with the Abnormality's preferences, conversing for long hours with her—were all but honest toil to prevent Abnormality O-01-04's Qliphoth Counter from decreasing! It must be emphasized that any suggestions or allegations that I~
-did all this for the sake of mine entertainment~
-or that I voluntarily stayed past work hours just to obtain her E.G.O Gift~
-... are most preposterous accusations, which I do protest with vehemence! Let this record be the witness of mine earnestness!
-Um, this is quite bizarre, that my handwriting hath become so squiggly and anxious. Hm. Afore I am to proceed, some deep breaths, deep breaths.
-Thus, I shall heretofore transcribe the lore of this 'Arcana' she explained to me!
-From what I hear, she is one of the veritable 'Magical Girls' who are destined to battle villains!
-A great will, in need of observers of justice to stand tall before the overwhelmingly powerful might of villains, be it Minor or Major Arcana...
-... hath chosen them and transformed them into 'Magical Girls'!
-As Arcana itself is but a neutral force of magic, it can be possessed and molded by both good and evil; only those who are free from the corrupting allures of its power, only those with a steadfast vision for justice... may be hailed Magical Girls.
-She claimeth to have other 'senpai',—meaning that she is the least experienced or perhaps the youngest out of them all—and hath explained that one moment, she simply found herself arising in this facility.
-As I was the one to enter her chamber in the moment of her awakening, she mistook me to be an agent of the Arcana.
-She was quite hostile to me then... 'twas quite troublesome to resolve that misunderstanding.
-'Magical Girls'... 'The Arcana'... Much did she befuddle me with words I found so peculiar and unfamiliar...
-... until I espied a common theme.
-All these stories she shared were... none too dissimilar from the tales of the Fixers... of the City!
-Though following my employment here at Lobo-tommy Corpo-ration, I was behooved to relinquish this old dream of mine, of becoming a Fixer...
-If only I could dream again...! By donning the identity of a Magical Maiden of Justice...!
-Ahh, what joy, what joy that would indeed be...
-I inquired with haste—"prithee, how doth one become subject to this 'choosing'?!"
-A great tragedy it was, for she explained that she knew not why she had been chosen, or how one goes about becoming a chosen one...
-... yet I came to a revelation, upon observing the E.G.O gear extracted from her.
-Were I to be equipped with the staff and outfit, the very essences of love and justice...!
-... I may be a Magical Maiden of Justice just as well!
-She could not find it within herself to believe it at first. Outfit is hardly what maketh a Magical Girl, she vociferated!
-Yet... she soon came to see eye-to-eye. Mine most honest-hearted thirst toward justice, this burning, righteous wrath against evil!
-Moreover... when she witnessed my battle against breached Abnormalities when she came out to assist our suppression efforts, she...!
-Verily, 'twas the moment of revelation for her as well, that I am, forsooth, a veritable and excellent Magical Maiden just as herself!
-We are now together protectors of justice at this company.
-Though the Sephirot always diminish us, admonishing us as more trouble than help, though other colleagues, who have experienced loss at the hands of Abnormalities may impart resentful sentiments against us...
-... I know this to be the truth.
-... That true Magical Girls are stubborn strugglers, survivors weathering whatever terrible adversity that cometh their way!
-'Tis no wild, naive ramblings of a dream-consumed one.
-In fact, ever since my transfer to this Central Command Team, to manage this Magical Maiden, I have persevered and conducted repeated Attachment Work on her...
-... and that hath lifted me to the position of a Captain!
-And, as Manager Esquire hath found this development, the lowered containment breach rate for the Magical Mai— ahem, O-01-04, most satisfying. Both Tiphereth, Sir and Lady, have both spoken thusly, indeed!
-Heh heh...
-... Hoh?
-Perplexing... is that supposed to imply that she used to breach containment?
-Hmm... yet... in my recollections, I was her one-and-only manager ever since she was first contained in the Central Command...
-... Yet... I have no memory of her breaching containment.
-Hm. Well.
-Nothing to concern myself with!
-Truthfully, I am quite bubbling with excitement for what tomorrow holds!
-And it shan't be peace that awaits me... Nay, it shan't be!
-For that is a detriment to the worth of mine existence!
-... Hm? Is it?
-How strange... 'tis almost as if her sentiments are rubbing off on me... Verily, the existence of peace hath no business with my usefulness.
-Ahem, this must be fatigue speaking!
-Ah, I must also visit this 'Welfare Team', for it hath opened anew today!
-In today's management session, she claimed that there was a strange stir in the air! Perchance, one of her elusive 'senpai' hath arrived here as an Abnormality... I must go meet the employee responsible for her management posthaste.
-Well... with jolly anticipation for what tomorrow holds...
+Dzień 26!
+I dziś był to szczęśliwy i radosny dzień!
+Albowiem dziś był dzień, w którym naszej przyjaciółce, Magicznej Dziewczynie~
+…opowiadałam o Fikserach z Północy, którzy wykazali się niezwykłym poczuciem sprawiedliwości!
+Jakież musiało być jej nudno w tej ciasnej, ponurej celi! Jej, która winna przemierzać nocne ulice, by dawać nauczkę niegodziwym łotrom…
+Hm… Nie, nie. Mimo wszystko muszę pamiętać, czym jest w istocie: Anomalią. Jako szefowa zespołu winnam teraz także dawać przykład innym pracownikom.
+Hm… Należałoby rzec, że wykonywałam pracę Przywiązania.
+Rzecz jasna? Jam jeno przygotowywała rekwizyty po myśli Anomalii i prowadziła z nią rozmowy, by licznik Qliphoth Anomalii O-01-04 nie malał…
+Nigdy w życiu~ nie czyniłam tego dla zabawy~
+Ani też nie zostawałam po godzinach, bo chciałam dostać od niej w podarunku E.G.O Gift~
+Niechaj ten zapis poświadczy, że nic takiego nie miało miejsca!
+Hmm, czemuż to pismo tak mi się trzęsie, hm. Trzeba wziąć głęboki oddech i dopiero pisać.
+Tu lepiej będzie zapisać, co od niej usłyszałam o tak zwanych Arcana!
+Jak słyszę, one z natury są “Magicznymi Dziewczynami”, które walczą z łotrami!
+Od Minor po Major Arcana… Zda się, że jakaś potężna wola, która potrzebowała apostołów sprawiedliwości zdolnych stawić czoła łotrom o niezmierzonej mocy…
+…wybrała je wreszcie i uczyniła Magicznymi Dziewczynami!
+Arcana same w sobie dają magiczną moc, a tę moc może posiąść każdy, dobry czy zły… przeto Magiczną Dziewczyną zostają tylko ci, którzy nie upiją się mocą i patrzą jeno na sprawiedliwość.
+Rzekła, że jest wśród nich najmłodsza stażem… Zda się, że ma też kilka starszych koleżanek, ale w pewnej chwili ocknęła się i była już tutaj.
+A że to właśnie ja otworzyłam wtedy drzwi i weszłam… zrazu, zdaje się, wzięła mnie za jednego z dowódców Arcana.
+Ileż było w niej wrogości… Wielce się natrudziłam, nim wyjaśniłam to nieporozumienie.
+Magiczne Dziewczyny, Arcana… Słyszałam te słowa pierwszy raz, przeto nim pojęłam, o czym mówi, upłynęła chwila, ale…
+…im dłużej słuchałam, tym bardziej mi to coś przypominało!
+Miejskich… Fikserów!
+Choć wstąpiwszy na służbę tutaj, w Lo-bo-to-my Kor-po-rej-szyn, musiałam porzucić wymarzony od dawna fach Fiksera…
+…gdybym mogła na nowo śnić ten sen, zostając Magiczną Dziewczyną sprawiedliwości…!
+Ach, pomyślałam, jakaż byłabym szczęśliwa…
+Natychmiast spytałam, jak można dostąpić owego “wybrania”!
+Niestety, odrzekła, że sama nie wie, czemu ją wybrano ani jak można zostać wybraną, ale…
+…kiedy ujrzałam wydobyty z niej sprzęt E.G.O, doznałam olśnienia.
+Jeśli przywdzieję tę różdżkę i strój, w których zawarte są miłość i sprawiedliwość…!
+…i ja mogę zostać Magiczną Dziewczyną sprawiedliwości!
+Zrazu nie mogła w to uwierzyć. Że takimi sposobami nie da się zostać Magiczną Dziewczyną!
+Ale… moje szczere pragnienie sprawiedliwości, mój gniew na zło!
+A nade wszystko… gdy wyszła, by pomóc w tłumieniu zbiegłych Anomalii, i ujrzała, jak walczę!
+Nawet ona pojęła… że i ja jestem wspaniałą Magiczną Dziewczyną!
+Teraz razem strzeżemy sprawiedliwości w firmie.
+Choć Sephirot zarzucają nam, że zjawiamy się w złym momencie, a pracownicy, którzy stracili kogoś przez Anomalie, krzyczą na nas z żalem…
+…ja wiem swoje.
+Prawdziwa Magiczna Dziewczyna to ta, która pośród takich udręk w milczeniu walczy dalej za sprawiedliwość!
+Nie są to bynajmniej rojenia rozmarzonej głowy.
+Odkąd w istocie przeniesiono mnie do Centrali, bym opiekowała się tą Magiczną Dziewczyną, i odkąd nieustannie wykonuję wyłącznie ja pracę Przywiązania…
+…doszłam nawet do stanowiska szefowej zespołu!
+A Tiphereth rzekli, że i Mości Kierownik był rad, iż dzięki mojej opiece spadł wskaźnik ucieczek Magicznej Dzie… nie, nie, O-01-04!
+Hm, hm…
+Ojej.
+Zaraz… Czyżby to znaczyło, że ta przyjaciółka dawniej uciekała?
+O ile pamiętam… od dnia, w którym po raz pierwszy umieszczono ją w izolatce w Centrali, opiekowałam się nią wyłącznie ja.
+Nie pamiętam… by kiedykolwiek uciekła.
+Hmm, cóż.
+To zapewne nic takiego!
+Ważniejsze, że już nie mogę się doczekać, co czeka mnie jutro!
+Nie będzie spokojnie… Ano, to nie może się zdarzyć!
+Wtedy bowiem i ja byłabym mniej warta!
+…Hmm? Czyżby?
+Mam wrażenie, że ostatnio udzielają mi się powiedzonka tej przyjaciółki… Przecież to, że panuje pokój, nie znaczy, że przestaje się być potrzebnym.
+Ekhm, trzeba się wziąć w garść! To pewnie ze zmęczenia!
+Ach, prawda, jutro trzeba też odwiedzić dział zwany Zespołem Socjalnym, który dziś otwarto!
+Moja przyjaciółka mówiła dziś podczas opieki, że wyczuwa jakieś dziwne poruszenie! Kto wie… może przybyła jako Anomalia któraś ze starszych Magicznych Dziewczyn, o których mówiła, przeto trzeba się spotkać z pracownikiem, który się nią zajmuje.
+A zatem… znów z niecierpliwością czekam na jutro!
 Na tym kończę dzisiejszy dziennik!
 
 ## P10313 — Wataha Heishou - Gałąź Wei
 
-**Don Quixote** (*Wataha Heishou - Gałąź Wei*): Oh, ooh...!
-The Backstreets of Hongyuan, where buildings crowd and cave into one another, leaving only the narrowest gaps through which the artificial sky above can be glimpsed.
-The child turned her gaze upward, locking her twinkling eyes on the distant firmament.
-However, in her vision entered not only the sky, but also a towering castle that had devoured countless stacks of rooms and walls to amass its bulk.
-**Don Quixote:** Dost thou see that, O Adept of Hares? The castle yonder, how glorious it is!
-**Don Quixote:** Verily, 'tis the semblance of the bourne our lord hath spoken of... Thither we must make our way...!
-**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): Then it is a relief there is no need for us to search the perimeters to find it.
-**Faust:** The Psychoment user our lord commanded to retrieve must be located inside the castle.
-**Don Quixote:** Yet 'tis... 'tis... Aaah...
-**Don Quixote:** Achoo! *snuffle* 'tis none other than the Backstreets of Hongyuan.
-**Don Quixote:** The castle that standeth before us—'tis built so broad and high, meant to make a show of its magnificence!
-**Don Quixote:** Verily, I misdoubt the champion of justice our lord doth seek would dwell in an abode so sumptuous!
-**Kogut bojowy** (*Wataha Heishou - Gałąź You*): ... What does it matter if they are just or not? Our lord has spoken. We but obey.
-**Pan Wół** (*Wataha Heishou - Gałąź Chou*): Our lord also commands that we bear 32 palanquins full of treasure there.
-**Pan Wół:** Surely there is someone in that castle whose worth matches the weight of the burden on our backs.
-The Heishou might, from time to time, question their leash-holder's orders, but the idea of disobedience is the one thing they would never entertain. This applies to the vast majority of them.
-They also tend to be indifferent to their own Packmates, much less inclined to engage in a friendly conversation with other Heishou Packs.
-Perhaps that is why these cold-eyed Heishou were so aloof and unresponsive to one another even though they were tasked to travel together.
-**Don Quixote:** Hehe... Rocinante, yet again do I place my faith in thee on this adventure!
-The child, who seemed used to the attitude of the other Heishou, started chatting up her shoes instead...
-Until the Mao Branch Adept, who cleared her throat lightly to draw the child's attention, chose to grace her with an explanation.
-**Faust:** Even those who have never walked in justice will be enlightened in the Way of humanity and righteousness under the banner of our lord.
-**Don Quixote:** ...!
-**Don Quixote:** By my troth, ye noble Adepts see farther than the rest of us! Prithee, I have heard tell that all who heed our lord's teachings are tempered into paragons of justice... Is this, in sooth, the tru—aaah... aaah...
-**Don Quixote:** Aeee... aaah... *sniff* that sneeze got stuck.
-**Faust:** .......
-**Don Quixote:** Anyhow... didst thou speak the truth?
-**Faust:** Yes. Follow our lord's Way, and justice will be found in due course.
-**Faust:** Hmm... I recall that our lord assembled the Heishou and delivered his teachings the other day, albeit in simpler language.
-**Don Quixote:** Oh... Thou speakest of that time... when we of the Wei heard naught.
-**Don Quixote:** The bitter frost of that day did freeze our ears red, and not a word did we manage to hear...
-**Faust:** ... I am aware that sheep are vulnerable to cold, but with so many layers of clothing in this weather, don't you feel overheated?
-The Backstreets of Hongyuan trap the heat of the great fires that are lit to produce the Boluses, as well as the body warmth of the passersby that walk through the alleys.
-Of course, asking a hundred people on the street won't all yield the same answer, as what counts as hot or cold varies depending on the person, after all.
-But here where the heat gathers, the child would probably be the only one to say it's freezing cold—like her Packmates who were all cooped up in their quarters.
-**Don Quixote:** 'Tis cold... 'Tis so, so very cold.
-**Don Quixote:** The chill doth seize my bones... Verily, I fear I shall be turned to a frozen statue ere long...
-The child continued to shiver as though she were dropped in the middle of a snow field.
-And that... is one of the effects of the Wei Bolus, the same trait shared by an enigmatic Outskirts creature that Hongyuan's Pack of Sheep stems from.
-The creature in question, you see, can suddenly grow—or rather, *burst out*—heavy layers of fleece from its skin due to its sensitivity to the cold.
-And along with that trait, another of its physical features was woven into the effect of the Wei Bolus: the tough, sturdy horns that the child and her Packmates possess.
-**Faust:** ... I have come to discover that the Wei's tolerance for cold is far lower than I had expected. I am learning something new every day.
-**Don Quixote:** I give thanks for thy fellowship in my misery... Oh, I would not deny a warm cup of tea on a day such as this...
-The child, busily surveying the flashy signboards along the Backstreets, paused in her tracks when one of the shops caught her eye.
-There had to be patrons coming in despite the hot weather,
-because the dumpling joint was adding to the heat with steam rolling from its wide-open doors.
-**Don Quixote:** *sniff* Ooh! That's...!
-Entranced by the sight of steamers stacked above head height, the child happily skipped across the road...
-**Don Quixote:** Uh... Um...
-... only to trudge back looking dejected, her hand awkwardly fumbling over her padded clothes.
-**Don Quixote:** P-pray, might any soul here purchase for me but five dumplings...? Only five...
-**Faust:** Purchase them yourself.
-**Don Quixote:** ... These clothes bind me so. I am unable to reach my pocket.
-**Don Quixote:** Verily, should I cast off but a single layer... I shall perish of the bitter cold forthwith...
-**Faust:** .......
-**Faust:** I can buy some for you, but I doubt it will help you feel any warmer.
-**Faust:** Any heat your meal provides will immediately be extinguished by the effect of the Wei Bolus.
-**Don Quixote:** *shiver* Aye, I know... yet my spirits will surely... Achoo!
-**Don Quixote:** By the way, whither goest thou, Sir Rooster?
-**Kogut bojowy:** ... I'm goin' back to the inn. Call me when the mission starts.
-**Kogut bojowy:** There's no fun where there's no fight.
-**Pan Wół:** I don't think all the dumplings the shop has to offer could sate the hunger of us oxlords.
-**Pan Wół:** We'll get our own dinner at a kezhan somewhere and return to the inn.
-**Don Quixote:** Ehhh...? Cold as winter's breath, every one of you... Our quest beginneth in the dark hours of the night. We shall meet then...!
-The ox and the rooster left without an answer.
-As soon as the two were out of sight, the child, timid as she was, shamelessly begged the Mao Branch Adept:
-**Don Quixote:** ... Ahem. Lady Adept... I beseech thee this favor, then...
-**Faust:** .......
-**Don Quixote:** If... if five be too many, then perchance two...? N-nay, one! Buy me but a single dumpling, and my thanks are thine!
-**Faust:** I... am not a cheapskate. Please have as many dumplings as you like.
-After some time...
-**Don Quixote:** Ooh, the castle! It doth exceed mine expectation!
-**Don Quixote:** A-and 'tis yet too cold, forsooth...
-**Don Quixote:** P-pray tell, am I alone in feeling this... chill?
-**Faust:** The weather is so hot that even a short walk feels suffocating... and then it's suddenly snowing now.
-**Don Quixote:** I know our venture doth begin at nightfall... but is it wise to bring down the castle *now*?
-**Faust:** It should be fine. This castle... is not an approved residential area.
-**Faust:** It won't be considered a breach of the City's Taboo.
-**Don Quixote:** Verily, 'tis a comfort that the roosters shall keep the Sweepers at bay...
-**Don Quixote:** Yet such a mighty castle as this... 10 sheep alone cannot hope to cast it down apace.
-**Faust:** Not to worry. You don't need to destroy the entire castle. The Mao Branch will guide you to the walls that need breaking.
-**Faust:** And, should the need arise, the Chou Branch will assist you with your task.
-**Pan Wół:** ... Can't deliver the palanquins without a way ahead.
-**Pan Wół:** These walls... we're pushing, but they won't budge.
-X Corp.'s alloys and P Corp.'s construction technology.
-The City's protective technologies have progressed in tandem with its destructive ones.
-However... only those in the uppermost echelons of the society, with enormous wealth and influence to match, can enjoy the benefits of these technologies.
-**Don Quixote:** ... 'Tis fashioned merely of snow and rock... yet it withstandeth our blow like structures shielded by Singularities.
-**Don Quixote:** To think that one with no station in any Wing nor companies should own such a castle and bend weathers to their will... How is such a thing possible?
-**Faust:** Precisely. That is why our lord has need of them—
-**Faust:** Psychoment users.
-And that is also why E.G.O and Distortions were able to cause such a sweeping change in the City.
-Simply by heeding the call of their hearts... even those without a single coin to their name could gain the strength to protect themselves.
-But...
-**Faust:** ... Will you be able to handle this?
-**Don Quixote:** Hmm...
-**Don Quixote:** Hmmmm...
-Unfortunately, the human will cannot always overcome the heights of technology.
-**Don Quixote:** ... I think so. Prithee, let us hear our lord's commandment!
-**Faust:** Very well... This is the decree of our lord.
-**Faust:** "The Heishou of the Wei Branch... are to submit to the leash-holder's command and open the way."
-**Don Quixote:** ...!
-No sooner had the words fallen on the child's ears than horns started to force their way out of her arms with a sickening crack.
-**Don Quixote:** Hrrk... Gah...!
-The horns then extended, spiraling and digging into the siege weapon in the child's hands, binding it tightly to her arms.
-Even as her face twisted in pain, the child's eyes darted restlessly around her...
-The same way her Packmates' did.
-**Don Quixote:** Our lord's commandment... approacheth.
-**Don Quixote:** H-hark...! It draweth nigh! W-we must hasten!
-When the leash-holder issues a command, the sheep are gripped by the sense that something is chasing them from behind.
-The command *must* be obeyed. The approaching terror *must* be eluded.
-Only when those two thoughts alone remain to drive their minds can the pack of sheep finally stampede ahead to crush and shatter all that stands in their path.
-**Don Quixote:** Forth... Battering Ram Horns(衝破角)!
-**Stado owiec** (*Wataha Heishou - Gałąź Wei*): Battering Ram Horns! Forth!
-**Don Quixote:** Shatter...! *slam*
-**Don Quixote:** Crush...! *slam*
-A tremendous force focused on one spot brought the wall crashing down. With heavy breaths, the child advanced slowly...
-While her horns continued to snake under her skin.
-The tougher the obstacle, the more their strength surged. Nothing could impede the march of the Wei.
-**Don Quixote:** I must hurry onward...
-**Don Quixote:** Farther, farther onward.
+**Don Quixote** (*Wataha Heishou - Gałąź Wei*): O, ooo…
+Zaułki Hongyuan, gdzie budynki przygniatają budynki, a nawet sztuczne niebo trzeba podglądać przez wąskie szpary.
+Don Quixote zadarła głowę i lśniącymi oczami wpatruje się w odległe niebo.
+A tam wznosi się… ogromny zamek, który pochłonął piętrzące się warstwami pokoje.
+**Don Quixote:** Widzisz, mościa Zajęcza Przodowniczko…? Ów wspaniały zamek, o, tam.
+**Don Quixote:** Wypisz, wymaluj taki, o jakim prawił nasz pan… Zaiste, to tam musimy iść…!
+**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): Dobrze, że nie trzeba przeszukiwać okolicy.
+**Faust:** W tym zamku musi być mistyk, którego nasz pan kazał sprowadzić.
+**Don Quixote:** Ale toż tu… a… a…
+**Don Quixote:** Apsik! Pfff… toż to Zaułki Hongyuan.
+**Don Quixote:** Skoro ktoś na pokaz wybudował tak ogromny gmach…
+**Don Quixote:** to sprawiedliwego, którego potrzebuje nasz pan, w tym zamku chyba nie ma, czyż nie?
+**Kogut bojowy** (*Wataha Heishou - Gałąź You*): …A co za różnica, czy jest tam sprawiedliwy, czy nie? Przyszedł rozkaz, to się go wykonuje i tyle.
+**Pan Wół** (*Wataha Heishou - Gałąź Chou*): Nasz pan kazał nam przy tym nieść skarby na trzydzieści dwie lektyki.
+**Pan Wół:** W zamku musi być ktoś wart takiej ceny.
+Większość Heishou może wątpić w rozkazy tego, kto trzyma cugle, ale nie wątpi w to, że trzeba ich słuchać.
+A skoro nawet we własnej watasze trzymają się na dystans… trudno, by przywykli do serdecznych rozmów z inną.
+Może dlatego? Pozostali Heishou, którzy z nią przyszli, reagują tylko obojętnymi minami i chłodem.
+**Don Quixote:** He, he… Rosynancie. I tym razem liczę na ciebie w tej wyprawie.
+Don Quixote, jakby przywykła do tego chłodu, próbowała uciąć wesołą pogawędkę z własnymi butami, ale…
+Przodowniczka Gałęzi Mao kilka razy chrząknęła, by dać znać, że tu jest, i odpowiedziała na jej pytanie.
+**Faust:** Nawet ktoś niesprawiedliwy, jeśli będzie przy naszym panu, z pewnością pojmie człowieczeństwo i prawość.
+**Don Quixote:** …!
+**Don Quixote:** Mościowie Przodownicy zaiste myślą inaczej! Słyszałam, że kto otrzyma od naszego pana te… nauki? ten staje się sprawiedliwy… Czy to prawda… a…
+**Don Quixote:** A… aaa… ech… kichnięcie mi uciekło.
+**Faust:** …
+**Don Quixote:** Tak czy owak, czy to prawda?
+**Faust:** Tak. Kto idzie za cnotą naszego pana, tego droga sama zawiedzie ku sprawiedliwości.
+**Faust:** Hm. Swoją drogą, czy niedawno nasz pan nie zebrał Heishou i nie udzielił im choć krótkich nauk?
+**Don Quixote:** Ach… wtedy… my, owce, nic nie usłyszałyśmy…
+**Don Quixote:** Było tak zimno, że uszy przemarzły nam na czerwono i ani słowa naszego pana nie dosłyszałyśmy…
+**Faust:** …Słyszałam coś niecoś o tym, że owce źle znoszą zimno, ale czy przy tej pogodzie nie jest pani gorąco w tylu warstwach?
+W Zaułkach Hongyuan uwięziony jest żar ognisk, które rozpala się do wyrobu pigułek, i ciepło tłumu, który płynie uliczkami.
+Gdyby zatrzymać stu przechodniów i ich zapytać, nie wszyscy by powiedzieli, że jest gorąco…
+ale teraz, kiedy inne owce zaszyły się w kwaterze, jedyną osobą, która twierdzi, że tu zimno, jest pewnie Don Quixote.
+**Don Quixote:** Ja teraz strasznie, strasznie marznę.
+**Don Quixote:** Przenika mnie do szpiku kości… aż się lękam, czy zaraz na kość nie zamarznę…
+A jednak Don Quixote dygocze z zimna, jakby porzucono ją pośród śnieżnej równiny.
+To… przez pigułkę Wei, którą zjadła, a dokładniej przez cechę pewnego stworzenia z Peryferii, od którego wywodzi się stado owiec z Hongyuan.
+To stworzenie, które potrafi jakby wyrzucić z siebie grube runo, jest bowiem bardzo wrażliwe na zimno.
+Ta cecha razem z twardymi rogami owiec przeszła też na pigułkę Wei.
+**Faust:** …Gorzej, niż się spodziewałam. Dziś też czegoś się nauczyłam.
+**Don Quixote:** Dzięki, że to rozumiesz… W taki dzień filiżanka gorącej herbaty choć trochę by pomogła…
+Don Quixote prędko przebiegała wzrokiem krzykliwe szyldy, aż zatrzymała się przed pewnym sklepem.
+Może dlatego, że nawet w upał ktoś tu jada?
+Jakaś pierogarnia otworzyła drzwi na oścież i wypuszcza na ulicę kłęby pary.
+**Don Quixote:** Pfff… Ach, toż to…!
+Na widok parowników spiętrzonych wyżej niż człowiek Don Quixote jak urzeczona podreptała w tamtą stronę, ale…
+**Don Quixote:** Ojej… eee…
+Przez chwilę poklepywała gruby płaszcz… po czym z rezygnacją wróciła do Heishou.
+**Don Quixote:** Cz-czy nie znajdzie się nikt, kto kupiłby mi jeno pięć pierożków…?
+**Faust:** Proszę kupić sobie samej.
+**Don Quixote:** …Tyle na siebie nawdziałam, że nie mogę włożyć ręki do kieszeni.
+**Don Quixote:** Gdybym zdjęła choć jedną warstwę… zamarzłabym na miejscu na śmierć…
+**Faust:** …
+**Faust:** Kupić mogę, ale nie sądzę, żeby to przegnało zimno.
+**Faust:** Choćby pani chciała rozgrzać się jedzeniem, pigułka Wei pochłonie to ciepło od środka.
+**Don Quixote:** Brrr… wiem ja to… ale przecież liczy się i nastrój… apsik…
+**Don Quixote:** A dokąd to zmierzasz, mości Kogucie?
+**Kogut bojowy:** …Będę w kwaterze, zawołajcie mnie, jak zacznie się zadanie.
+**Kogut bojowy:** I tak włóczenie się nic nie da, nie widzę tu żadnej porządnej bijatyki.
+**Pan Wół:** Choćby zjeść wszystkie pierogi z tej budy… żołądków nas, wołów, i tak by nie zapchały.
+**Pan Wół:** My zjemy w gospodzie i wrócimy do kwatery.
+**Don Quixote:** Ehhh… Zimni jak przenikliwy wicher… Mamy wyruszyć, gdy noc zapadnie głęboko, przeto wtedy się spotkamy…!
+Gdy wół i kogut odeszli bez słowa odpowiedzi,
+Don Quixote nieśmiało, a jednak z bezczelną miną poprosiła Przodowniczkę Gałęzi Mao.
+**Don Quixote:** …Ekhm. Tedy, mościa Zajęcza Przodowniczko… mam prośbę…
+**Faust:** …
+**Don Quixote:** …J-jeśli pięć to za dużo, to dwa… n-nie, nie, jeden! Choćbyś kupiła jeden, będzie dobrze…!
+**Faust:** Nie jestem… aż tak skąpa. Proszę zjeść, ile pani zechce.
+Po jakimś czasie…
+**Don Quixote:** Z bliska jest większy, niż sądziłam, zaiste.
+**Don Quixote:** I eee, strasznie tu zimno…!
+**Don Quixote:** T-to chyba nie tylko mnie zimno… czyż nie?!
+**Faust:** Przy tej pogodzie, kiedy po kilku krokach robi się duszno… pada śnieg.
+**Don Quixote:** Ale… słyszałam, że w nocy, lecz czy naprawdę można o tej porze burzyć zamek?
+**Faust:** Można. Ten zamek… nie stoi w zatwierdzonej strefie mieszkalnej.
+**Faust:** Nie naruszymy Tabu Głowy.
+**Don Quixote:** Kamień spadł mi z serca, że mości koguty powstrzymają nadciągających Zamiataczy, ale…
+**Don Quixote:** Jest za duży. Stadu dziesięciu owiec zejdzie się z nim długo.
+**Faust:** Nie szkodzi. Nie trzeba burzyć wszystkiego, Mao wskażą tylko potrzebną drogę.
+**Faust:** A w razie potrzeby pomogą Chou, którzy z nami przyszli.
+**Pan Wół:** …Jak się nie przebijemy, nie przeniesiemy lektyk.
+**Pan Wół:** Ale… te mury… pchamy z całej siły, a ani drgną.
+Stop X Corp., architektura P Corp.
+W Mieście rozwijano nie tylko technologie niszczenia, ale też, w tym samym stopniu, technologie ochrony.
+Tyle że… żeby korzystać z ich dobrodziejstw, trzeba ogromnych pieniędzy i równie wysokiej pozycji społecznej.
+**Don Quixote:** …Wygląda, jakby zbudowano go tylko ze śniegu i skał… a twardy jest niczym niejedna Osobliwość.
+**Don Quixote:** Żeby ktoś, kto nie należy ani do Skrzydła, ani do Syndykatu, zbudował taki zamek, a do tego zmienił pogodę… cz-czy to w ogóle możliwe?
+**Faust:** Tak. I dlatego właśnie szuka ich nasz pan.
+**Faust:** Mistyków.
+Dlatego też E.G.O i Zniekształcenia… mogły przynieść Miastu wielkie zmiany.
+Wystarczyło pójść za głosem serca… by nawet ktoś bez grosza przy duszy zyskał siłę, by się obronić.
+Ale…
+**Faust:** …Da pani radę?
+**Don Quixote:** Hm…
+**Don Quixote:** Hmmmmm…
+Niestety… serce nie zawsze może wyprzedzić technologię.
+**Don Quixote:** …Chyba dam radę. Przekaż rozkaz naszego pana!
+**Faust:** W takim razie… przekażę edykt naszego pana.
+**Faust:** Heishou z Gałęzi Wei… słuchając rozkazu tego, kto trzyma cugle, otwórzcie drogę.
+**Don Quixote:** …!
+W chwili, gdy padł rozkaz, z przedramion Don Quixote z trzaskiem wyrosły rogi.
+**Don Quixote:** Khh… ugh…
+Rogi wystrzeliły, jakby wwiercały się w machinę oblężniczą, którą trzymała w obu rękach, i przytwierdziły ją mocno…
+a Don Quixote, choć wykrzywiała twarz z bólu, nerwowo rozglądała się dokoła.
+I tak samo… działo się z innymi Heishou z Gałęzi Wei.
+**Don Quixote:** Rozkaz naszego pana… nadchodzi.
+**Don Quixote:** Coraz… coraz bliżej! Ś-śpieszmy się!
+Gdy pada rozkaz tego, kto trzyma cugle, owce ogarnia… zimne wrażenie, jakby coś goniło je od tyłu.
+Trzeba wykonać rozkaz, trzeba uciec przed nadciągającą grozą.
+Dopiero gdy w głowie zostają tylko te dwie myśli… stado owiec może iść naprzód, krusząc wszystko, co zastępuje mu drogę.
+**Don Quixote:** Taranujące rogi… naprzód!
+**Stado owiec** (*Wataha Heishou - Gałąź Wei*): Taranujące rogi… naprzód!
+**Don Quixote:** Miażdżyć…!
+**Don Quixote:** Kruszyć…!
+Ogromna siła skupiona w jednym punkcie zgniotła i obaliła mur, a Don Quixote, odetchnąwszy głęboko, postawiła następny krok.
+Powoli… z chrzęstem.
+Im mocniejsza zapora, tym większą siłę z siebie dobywają, więc nic nie mogło zastąpić im drogi.
+**Don Quixote:** Muszę iść szybko…
+**Don Quixote:** Naprzód. Dalej naprzód.
 
 ## P10314 — Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo
 
@@ -968,7 +968,7 @@ The child takes the E.G.O gear off the dead researcher for herself before lookin
 She has come across a fork in the road: a choice must be made.
 **Don Quixote:** U-uhm. To sally forth, or to r-retreat...
 **Don Quixote:** I would much prefer to s-sally forth, yet...
-**Don Quixote:** ...!
+**Don Quixote:** …!
 **Don Quixote:** Th-The Great Magicked Beeper hath spoken! I am to sally forth!
 **Don Quixote:** Hee hee. H-hast thou borne witness to it, O Rocinante?
 **Don Quixote:** Once again, the Will of the P-Prescript did align with mine own.
@@ -1006,7 +1006,7 @@ The two colors might clash in the same outfit. They might not blend well togethe
 **Dubois:** I just wanna see all sorts of things that exist here—hear about them, try them for myself... and use all that to make beautiful clothes.
 **Don Quixote:** Much as thy present attire maketh no distinction between Noir and Rouge?
 **Dubois:** ... Yeah.
-**Don Quixote:** .......
+**Don Quixote:** …
 **Don Quixote:** The more thou dost shop, and shop again for all eternity within the Grand Magasin, the finer a designer thou shalt become.
 **Dubois:** I... I think so too. I could become a really great one someday.
 **Dubois:** And I mean... good enough that even the models on 6F would ask for my brand!
@@ -1027,8 +1027,8 @@ As we were heading to the escalator, the Manager suddenly came to a halt before 
 **Don Quixote:** for the Obsidian God to me speaketh.
 Just when the Manager closed her eyes and knelt down as though to pray...
 ... a familiar silhouette came into view, past the dormant wallets littering the corridor.
-**???:** .......
-**Dubois:** ...!
+**???:** …
+**Dubois:** …!
 Last season, I had no idea who he was—but I've had the time to learn more about him since then.
 The false god of Le Rouge, their new "Voice."
 I didn't realize it then, but back at the Alteration Shop, his appearance was what indicated that the Rouges' assault was imminent.
@@ -1036,7 +1036,7 @@ I didn't realize it then, but back at the Alteration Shop, his appearance was wh
 And wouldn't you know it—Le Rouge sales associates, wearing pincer-like bracelets, began marching across the corridor toward us...
 ... but the Manager's eyes remained shut, focused entirely on hearing the Voice.
 I cursed under my breath. I really didn't want to use it here, but there wasn't much else I could do... So I swallowed back the tears and brought out the fabric I'd picked up on the third floor.
-**Don Quixote:** .......
+**Don Quixote:** …
 As my fabric managed to briefly repel the first wave of the Rouges...
 The Brand Manager slowly opened her eyes and raised her greathammer, her audience with the Voice concluded.
 **Don Quixote:** I proclaim this land a hallowed sanctum.
@@ -1117,7 +1117,7 @@ The Office rep was going to rendezvous with them here anyway, so he wasn't in an
 **Don Quixote:** I see little reason for thee to concern thyself with him until thy temper frayeth so.
 **Don Quixote:** He is but a transient stranger, to be out of our sights and minds once this task is behind us. So long as he bringeth us no grief, it would be of no concern nor consequence to us whether he perisheth or thriveth.
 **Don Quixote:** And if he doth bring us grief... Well, the lady shall stab him dead afore either of us even grabeth our spears.
-**Sinclair:** .......
+**Sinclair:** …
 **Don Quixote:** Ah, now I reminisce upon my past, in which I harbored naught but blind adoration for the Fixers. I had once believed Fixers to be paragons of justice, armed with the virtue of loyalty... Alas, I was quickly dispelled of that notion.
 **Don Quixote:** I had never once imagined I would be—as you put it—nickel-and-diming my share.
 **Don Quixote:** ... All that once seemed noble was but a façade, every act of justice weighed upon the scales of profit margins. In the end, no "professional" Fixer is driven by such emotional fervor.
@@ -1143,7 +1143,7 @@ Closely following is another figure, this one wearing a gray jacket and an expre
 **Sinclair:** Again, what the hell's wrong with your math?! It's 2.5 each!
 **Outis:** You two don't ever get tired of this squabbling, do you?
 **Sinclair:** ... Hey, someone shit on your breakfast? Stop frowning already, would you?
-**???:** .......
+**???:** …
 **Don Quixote:** He recovereth still. Prithee, give the boy quarter.
 **Don Quixote:** Forsooth, thou needst not latch onto another opportunity to change the subject.
 **Sinclair:** ... I swear, once we're back in the Office...

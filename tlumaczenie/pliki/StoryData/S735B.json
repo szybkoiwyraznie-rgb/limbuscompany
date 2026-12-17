@@ -1,0 +1,349 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…To chyba punkt kulminacyjny parady. Piosenka znów się zmienia.",
+      "kr_sha256": "1237a0b35a4d8530c5a325c79eec19e4346fe636835838301a52d4c78542b42a",
+      "en_sha256": "c3c6b7eeda8c4eed822457f651140a1c406a4227d73506634d4b530078ac7110"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ty tam!!! Natychmiast przestań!!!",
+      "kr_sha256": "b5e1e73b0bf40738ef7b3cbc5cc99609965912e0513b06219d0819649a6a7715",
+      "en_sha256": "9695a3f158613cae224b8903364769b526ca1012778c0e5978244528d82af984"
+    },
+    "dataList[id=11].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=12].content": {
+      "pl": "Na samym czele parady Krwiopijca w najstrojniejszej sukni.",
+      "kr_sha256": "90fdc28a63ed98bf88f85896ffc2a880cfc76d54c0b321bdbaa1c0f97bbf0fd7",
+      "en_sha256": "899622c9e73a9dfc6f099b039a61274dbfc52d3c249bf6f43ad3c4cf7b64c877"
+    },
+    "dataList[id=13].content": {
+      "pl": "Spod parasolki, zza maski, przyglądała się nam w milczeniu.",
+      "kr_sha256": "659353d84fe6bec1854870f4b92d88f5ac2519daf1b6f6ac47e0b71a909339d2",
+      "en_sha256": "cda097502b4c58f1997b10f79f331812e7e19af3991f5e97c017abfd7be8fb3f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Mów.",
+      "kr_sha256": "1cc90f1a52bc47268c7e788faa956fb3c6760148ba1eba33814eb8fb459772d6",
+      "en_sha256": "97ec2f4a8c2b394765a49c649547a2d8821c955dfa01f0cccd450b53bbd484f2"
+    },
+    "dataList[id=15].content": {
+      "pl": "Dlaczego miałabym przestać.",
+      "kr_sha256": "719381005bd81741c37374ed66fde41c253239d812a105d99217b00964e72d4e",
+      "en_sha256": "e462a778dfb8f35515b5779601190c5d354f4e9595d062fa1a9745b8a9c26f24"
+    },
+    "dataList[id=16].content": {
+      "pl": "Odpowiedź jest prosta. I oczywista.",
+      "kr_sha256": "31ed5bb16f25342641b6fdbf7269607c6534abdb9cd912df1373a48986bca6bb",
+      "en_sha256": "c7b65dcfe4ed2ca6c8d2ffd5db150f6dcd9c4c548c4f92558651d5c630d2e070"
+    },
+    "dataList[id=17].content": {
+      "pl": "Bo to niesprawiedliwe!",
+      "kr_sha256": "7c26bb016b599ef434e647f8d03cfe1ceb03841406500f2de2e9c6426eecbb19",
+      "en_sha256": "fc515a32bab5e37ba2eb5d522e7a945917b25c80f80d7c40bcbc6663172bc5f9"
+    },
+    "dataList[id=18].content": {
+      "pl": "Przybyliśmy tu, by rozprawić się z tym niegodziwym La Manchalandem.",
+      "kr_sha256": "070c0bcbed0796901dffd8a80d30ad1898eb2d27787928967214abcbc7c516d0",
+      "en_sha256": "9124316818b3531091ce70eb605e8dd52b4e84c5fa9a0642fbbfa98dec2914dc"
+    },
+    "dataList[id=19].content": {
+      "pl": "Wyjaw więc grzecznie, gdzie jest twój stwórca, i przyjmij należną karę!",
+      "kr_sha256": "056837afd44f37cbaf5472fc19ff3ec83d1c6ed160e8499effbd047e7235c51d",
+      "en_sha256": "1bd332049dfc8b2c83eff373fe57ef408666cecafb8814a8964eb213d6f5986a"
+    },
+    "dataList[id=1].content": {
+      "pl": "♬Zbudowaliśmy♬ ♬nasze♬ (szczęśliwe królestwo!)",
+      "kr_sha256": "9b3cf16ffb895b799c279bda8a5d57bae1ae024e4870f65059b4635731157e45",
+      "en_sha256": "55f767991cb1266e66c7036b053e4c14b108b305f2649b7687368b88a0f0362c"
+    },
+    "dataList[id=20].content": {
+      "pl": "Rozumiem.",
+      "kr_sha256": "a100eecfda50878d57d9e4c6356e29f83fd247bcddb7c193726f896e609018e8",
+      "en_sha256": "420c703b11610f7b7a8e910dc406505b7bda360bb628955d4625a5a8d7c3005c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ty. Jeszcze ci się nie znudziła ta dziecinna zabawa?",
+      "kr_sha256": "ab92dc99b17306a55eeaad1187d525af18bfefcb65cb6d50ae96304aae42adfe",
+      "en_sha256": "85ed19c982810e96d32bcc7ce80e7accc844f5951ffca50e0f307294034ac6a9"
+    },
+    "dataList[id=22].content": {
+      "pl": "To nie zabawa. To część wzniosłej przygody.",
+      "kr_sha256": "daa809fc7191751f5f0384db3817b1457ee1d4b75edd58bad32e9156f23bfa09",
+      "en_sha256": "2cdbd6f14325ea68e8525ad62c440e1249fa02c79eb5fc9be42ad59103dacc6b"
+    },
+    "dataList[id=23].content": {
+      "pl": "Te oczy…",
+      "kr_sha256": "645907d057a7183918fafebb72fee24cd2c88e111aa4e129dfc9496c08ad9967",
+      "en_sha256": "97a32226db56d45db14e790c933e76dba2700dc38062aacab04b5a3347d9e2af"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zawsze nienawidziłam tych twoich oczu.",
+      "kr_sha256": "1ea9983db937a5f308fb0e7515078da36629d07c3307097e76527fac3387ca2b",
+      "en_sha256": "a58635050140eec7b4aa677f9200d6ab6e1fa407fd8bead7a0aead1c7c59aec8"
+    },
+    "dataList[id=25].content": {
+      "pl": "Oczu, które patrzą, jakby nic, co się dzieje, ich nie obchodziło. Jakby chciały tylko przyglądać się z boku.",
+      "kr_sha256": "370a8dcbe2ac0ad9b251731e6bd21e49b7a7c2bf6caf451978f6fa8aaa9045d2",
+      "en_sha256": "aa892b2e9cb127028bcd1e140a6d0fee4c6bbbf70d8a6975b0d5bb2417b6377f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Zastanawiałam się, kiedy wreszcie znów zabłysną życiem.",
+      "kr_sha256": "c364c4351df12642ac1da60f95e3ce191545ec6a53ea5bb7e74bd57f3320e604",
+      "en_sha256": "b8126bdd0977aaaf3c25d636a11441be85c6bef1e05bb335b84aecdb833de9a5"
+    },
+    "dataList[id=27].content": {
+      "pl": "I proszę, właśnie teraz. A ja wciąż ich nienawidzę.",
+      "kr_sha256": "476400f0e1b61236cb744a3c8625c3c4ff03dbe8b0de3ad5cdee7464eb78aeb0",
+      "en_sha256": "9ddcc8dc93e2abbcc239822c721834df5170216ac2f82608eedb8cf2eb92aac0"
+    },
+    "dataList[id=28].content": {
+      "pl": "Błyszczą, a dalej budzą wstręt… Nie da się ich nie nienawidzić.",
+      "kr_sha256": "0dc7b6a8756764ba054a68918c9f2e794231d37fd76ae098a431832e2aea9c49",
+      "en_sha256": "2f80c053533638004924aeece4f1c8db1a53b931bc963d7a2aa9c3df8c48f332"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Codziennie okrążaliśmy to miejsce. To samo okrążenie. Z tym samym sercem.",
+      "kr_sha256": "db227ec89b89eee663878daaef3c8e00d3c88d775f2e3039ee9bade6e20ef61c",
+      "en_sha256": "305ca341a9bafc00d9de12b54aaf3808c68e0dfdd692a247134703f1065468a1"
+    },
+    "dataList[id=2].content": {
+      "pl": "♬Żegnaj nam♬ ♬bólu♬ (Ojcze, odpocznij!)",
+      "kr_sha256": "42d8e04904ce34a07ed0bcceea21b89f8dc3200647c25e73409ffe46bbb9bad5",
+      "en_sha256": "38f9b7872d35a2bad01baee3b0ba74ee0b0ba47841fbdc48b6979fe3bd6b072e"
+    },
+    "dataList[id=30].content": {
+      "pl": "Czekając, aż zacznie się nowy dzień…",
+      "kr_sha256": "6759c8faa1f540fe6c36ab3fb04b57a6653662245b4609669682755433bc6ea5",
+      "en_sha256": "09c9a7bcdd80a3d4fbd9a4c8d39fb90445a37dcd1feb03a9da86c9a2c15f5de8"
+    },
+    "dataList[id=31].content": {
+      "pl": "Cassetti, który grał księcia, odszedł wprawdzie, by zbudować własne królestwo…",
+      "kr_sha256": "71774ba6d9e243daf9a647be535c6cea86db2e392817cd9c71ff5ead54d4c8cb",
+      "en_sha256": "7ed8c2894e1230fbafefd8f87847b7f36bd233385dd97b572ae3062742d8f017"
+    },
+    "dataList[id=32].content": {
+      "pl": "…ale ludzie będą szaleć i za samotną księżniczką.",
+      "kr_sha256": "73389eeeaa40b59072ff981a858ba73431f93baf34d9830225913ef5a4e3e8e9",
+      "en_sha256": "34f29c5837fc2e6ad9f678f6575a409f99f6ea895affbeb26d36fa64f17ce658"
+    },
+    "dataList[id=33].content": {
+      "pl": "…To ty zaczarowałaś ludzi tą muzyką?",
+      "kr_sha256": "7e272c1e2e63655cb7c933d710a11f669e94a27758052a158770e62c5f0cb842",
+      "en_sha256": "91332ce95fb48f530749a77bd78587f2411bf154de9666da6b41dff3be6fa977"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie. Mnie też zaczarowała.",
+      "kr_sha256": "2cca1d9ff747f586944811479696e567fe7416d766b1b9859c3761ace3e64690",
+      "en_sha256": "4070ed463efd830f8f7e677f9e3a31a5be07e5fae583e52efb45bfbda68e3571"
+    },
+    "dataList[id=35].content": {
+      "pl": "Wszyscy myślą, że skoro idę na czele pochodu, to jestem jego panią.",
+      "kr_sha256": "e4688a3e01224a9ae2b8575eac7095884b616e2f1b32f3122ddd9735cbc8cc27",
+      "en_sha256": "a130451b618a3df05acd6b8c280198e7b01396ce4a8e11f4bba87d710f01cbb0"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jestem po prostu Dulcyneą, najpiękniejszą i najszlachetniejszą… dlatego zostałam gwiazdą Karnawału.",
+      "kr_sha256": "89994c60151c5d9a3ac2a5cc20e69c3eff0f4b03b3698f7b6632b11b93b332b9",
+      "en_sha256": "f5ce7a8c4134a70b49b60f1c215a7a9f2a9d9efd947103d59979fef0df925652"
+    },
+    "dataList[id=37].content": {
+      "pl": "Też jestem tylko częścią tego pochodu.",
+      "kr_sha256": "b3ca317fc6daacc6f123c7bbbfb206b98fe49d335d667b7c82ec3ffcfaa5c200",
+      "en_sha256": "ab45c5ff0ed523d6ab435afc07f7c939b91d4e6d684964080b37fe32ed3e7da5"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ha, więc o to chodzi.",
+      "kr_sha256": "c32bed2494611bf30065f311df65ab9c42c7fcbce5cbb2eadda77012a731d47c",
+      "en_sha256": "1c6ecc50fd3bd530ef071431cb02a425e29ea7b73d083b831004c88927914d64"
+    },
+    "dataList[id=39].content": {
+      "pl": "Połamańcy gryzą się nawzajem w kółko i tak powstała wieczność.",
+      "kr_sha256": "f5209cc5c1ba7a0e9725a965c3983f996192ad19a7bc679f2ed4cda456cf3317",
+      "en_sha256": "1921ba23db46eb8cc7ac92b143dd2748bd0b23690523d94c42f845578c62b8f5"
+    },
+    "dataList[id=3].content": {
+      "pl": "♬Będzie wesoło♬ ♬w królestwie szczęścia♬",
+      "kr_sha256": "3ba2ad156eeeba3e278b7caa6dbada982fdb461c49f65a9ef1d4fa45d6a1b5af",
+      "en_sha256": "d83f44705606abb58315948858bf24a21c03a7b53d42031b241581854ed99a3c"
+    },
+    "dataList[id=40].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=41].content": {
+      "pl": "Teraz rozumiesz?",
+      "kr_sha256": "60f46f6fc8d572671612ddce33ec5d6fc8de3d34b35eb04624d2257a0ff7cc94",
+      "en_sha256": "af8cc01faf5fa341ab14affcd490fe050c448e97755e5b3164fa665e75b18195"
+    },
+    "dataList[id=42].content": {
+      "pl": "La Manchaland to miejsce, gdzie odtwarzamy nasz początek i koniec.",
+      "kr_sha256": "28a68eb3b24abc64e81a384d10c76594e4f0efe6d8bdbd8bdb062366141f5ec4",
+      "en_sha256": "8d3fa1b133159f38f3a671000dc59c0b5dd23c26312c5d19620f8782db83a9bd"
+    },
+    "dataList[id=43].content": {
+      "pl": "Bo mówiono, że park rozrywki zawsze musi być wesoły…",
+      "kr_sha256": "bf7a9a0766744e4ad8aaa675b27de661d0ccbe7f48ec1f12dbbb1c4b0aa5c3e2",
+      "en_sha256": "0050bc3a46139a40c643bfddba292525bd54368d33905edaa924c93bca70cfb9"
+    },
+    "dataList[id=44].content": {
+      "pl": "Bez końca powtarzamy początek i koniec, kiedy byliśmy sobą… kiedy byliśmy szczęśliwi.",
+      "kr_sha256": "21000bd8e989da6727cefbc0acf24aa288ffa273e37445efc21c13ab96d9d1d6",
+      "en_sha256": "328b44e6480920ebaed6afa6d6c673f658ceafe99ac27985c8253273282ecd8d"
+    },
+    "dataList[id=45].content": {
+      "pl": "Bo wtedy wszystkie wspomnienia staną się wesołe.",
+      "kr_sha256": "ff0f4d3867975a38d83498c251f5f09e7e84bebb276d0311b3330306c65f671e",
+      "en_sha256": "8d6f03ed1ad19154c368786bbf6906712717095c8a02e57ea78bb1d462a8a3e7"
+    },
+    "dataList[id=46].content": {
+      "pl": "…Wybici do nogi? Wszyscy Fikserzy, którzy przyszli do tej strefy…",
+      "kr_sha256": "dfa0c801bb9ebaf4f8e50a8c57600f8d836db0b442dcc74f9ca70ba881e363b6",
+      "en_sha256": "58c57f26f4bee1efb139131dad3441340649ea6e619f9282db37f6d0e951cb8f"
+    },
+    "dataList[id=47].content": {
+      "pl": "Kheee…",
+      "kr_sha256": "bf866d908d97d2a2608280279de12a81d3ec92b5d22e714b1003df6f1b9c635b",
+      "en_sha256": "2bf076b83aecc91f1c8b2559ba57f3303185ad1ea738f56195fdfdfff7632ba9"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Ha… ha… śmieszne, nie? Ten drugi Fikser, który do nas dołączył… zdradził nas…",
+      "kr_sha256": "3d13a03417dc579591f65fce31cb97264477b68c1fc16043d07ec37616bf09f7",
+      "en_sha256": "6cc6b2dd35c2d921ea2a216b6b1becfdefa905ec732914f3c736777e1c246cef"
+    },
+    "dataList[id=49].content": {
+      "pl": "Wszyscy… zginęli.",
+      "kr_sha256": "87e81b469d447e11e8bd7d76931adc2124eb2637e8e22e33f8571dd73cd3a3df",
+      "en_sha256": "407cf6fde9fe891e165ccd6c4fbbe8f43c8aa3d5a01e3d935effa153bf455655"
+    },
+    "dataList[id=4].content": {
+      "pl": "♬W La Manchalandzie♬ (Zapraszamy wszystkich!)",
+      "kr_sha256": "de0aa5a9f45389ff773a223e8d844e4be42c5d542f6599b382491634f895ac24",
+      "en_sha256": "d16f82131fbd4375beb01ca5e64cb02596205c1d181c2a27ecf84270b02b8338"
+    },
+    "dataList[id=50].content": {
+      "pl": "Najpierw tyle… pozerstwa… a na koniec giniemy od noża w plecy…",
+      "kr_sha256": "d5314762d4c95e3f5f574328edef96304d210642a745d0b0f5a06b0707c4e7ef",
+      "en_sha256": "27078a18a3f65fe52c98d97bf6aa001a94ad4d076cf3114de979012bfb5c3acc"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie wybici, tylko włączeni do pochodu. Ci tutaj nie są godni, by decydować o naszym końcu.",
+      "kr_sha256": "c4d99bd49c72b581d2f6feda0d14f188d01f3af81b18c02ec710b5aabe211be9",
+      "en_sha256": "d0d5f25ecc9e2deb68df050fc0013060177170ef55ee5bb92d5728a51f0e2ee8"
+    },
+    "dataList[id=52].content": {
+      "pl": "Pożarła ich nienawiść, nie dążą już do żadnego lepszego szczęścia.",
+      "kr_sha256": "6565ddd06c2ee81eea7d176e6cac704895a7e0b8a9f197b73c88a4843c8bca03",
+      "en_sha256": "f500ddfba1270c1afbcb745fb657ca47a313d24de4824382fa60a56883859d22"
+    },
+    "dataList[id=53].content": {
+      "pl": "Jedynym celem ich życia stało się zabić nas jak najwięcej.",
+      "kr_sha256": "67cd74b6727ecc32f45ee38fc642e67afbf6932981779f3bfcb1a375215c6cf8",
+      "en_sha256": "32a638caf25fb87acc6958c9568d9882f537197e8ea41214bf6e106a3d21440d"
+    },
+    "dataList[id=54].content": {
+      "pl": "Odrażający i żałośni.",
+      "kr_sha256": "ed3dcfdd893bd380aa9f8acd3fe50636ce56bc46e1be794bac354687313e4a68",
+      "en_sha256": "6b7e2dfe09a6925b90aecce65e884edacaba10d0e97257f94cb2849a03614b00"
+    },
+    "dataList[id=55].content": {
+      "pl": "A przecież chcieliśmy tylko odtworzyć to, co było.",
+      "kr_sha256": "135f2d14c4d794b74715fbe6d0567374d8584dbf4eaa57b30dd89e95d74c69d4",
+      "en_sha256": "7e23ea4ce4b15a0c235da231be42c470e482da21a90043adfcdcb7a5ad9fe5d2"
+    },
+    "dataList[id=56].content": {
+      "pl": "Słucham tego i nie mogę znieść odrazy.",
+      "kr_sha256": "979b304e8c057509aeee46938a526b6fa4527754c3ae3bb0067db125c3bf8415",
+      "en_sha256": "1088ac7240a0823e639d9a3756aa310d01147bdcb3905810ef5fee9aa692db80"
+    },
+    "dataList[id=57].content": {
+      "pl": "Za żałosnym głosem Dulcynei nagle wdarł się donośny głos Don Quixote.",
+      "kr_sha256": "589071924d4b275938d3425561d2767c43afaecaebecf956ef284ddbfba51a8e",
+      "en_sha256": "0bba1f2fe6fc7c9400e1b6faf0d56b32f8f91d655da5066f7df3101aa8af7be9"
+    },
+    "dataList[id=58].content": {
+      "pl": "Czyż do sądzenia was trzeba jakiejś godności?",
+      "kr_sha256": "4634664b803549b2417d4e86c0af635ef9742ac9416dcdcf6817aeb9bf636ad7",
+      "en_sha256": "8679c7337b3aad7c203280934adaee854709745a02583f8ec3d439cbc0189020"
+    },
+    "dataList[id=59].content": {
+      "pl": "Wy, Krwiopijcy, zabijacie ludzi i czynicie zło, by pić krew.",
+      "kr_sha256": "83367e9dd2178df1b624a967f44a0d88f21b3a181c77b5ef1cb0fd553086dabf",
+      "en_sha256": "5be65d44b206380def23df822c667b0abd1d99df25643e8a1349a52b9a3486cc"
+    },
+    "dataList[id=5].content": {
+      "pl": "<To… Dulcynea…?>",
+      "kr_sha256": "55b4d54355582935f2241d71dc11e6e8774f28dfc0169253e8a15601e83bd9be",
+      "en_sha256": "7f2afe702471d488afee58a7518fd6f3352b0d49d96f8569ec3045cf26d5340d"
+    },
+    "dataList[id=60].content": {
+      "pl": "I dla takiego powodu zabijacie ludzi?",
+      "kr_sha256": "6013937a907dc71faf7ff16938d583ed153716e1a1e5b29b7dfdd4b06a5a3df5",
+      "en_sha256": "d6a989fbd4b19e73d340e8d20f74c0f42fbb11adc110dec7982d8c849b726515"
+    },
+    "dataList[id=61].content": {
+      "pl": "Tylko dlatego, że chcecie się napić krwi?",
+      "kr_sha256": "8a962ea9e79b3d15754433c03a58a09281feaf10788d8a59e387fb618fece0ee",
+      "en_sha256": "486f461612501d8f5446ba0ecc30148c4f398b344549f86806093bd31163cd6c"
+    },
+    "dataList[id=62].content": {
+      "pl": "Jak można odbierać ludziom życie dla tak marnej żądzy!",
+      "kr_sha256": "4578e0b52befb765b32d3eddfab0ca2da7bd3ee4ba4eceed977e37540f6ba360",
+      "en_sha256": "cdadab650b850b42451fedba34317db4379f0aa970621040cc7137c8b8761975"
+    },
+    "dataList[id=63].content": {
+      "pl": "Dulcynea milczała.",
+      "kr_sha256": "efdf271e03ec0666a8524877763ded787d9e9ad6381c5d829d7427a2ccc16600",
+      "en_sha256": "fb5b0f896349154b7b83325acde40ffc33ab0269a8d2537f9efb684b914fc553"
+    },
+    "dataList[id=64].content": {
+      "pl": "Wodzi tylko wzrokiem gdzieś w dal, jakby na chwilę wracała do przeszłości, a potem zamyka oczy.",
+      "kr_sha256": "e26cef5f3fac60eafeb9228b176201842a4783e893a15507c9aba1a01f09f726",
+      "en_sha256": "496ccc056b98a98686eb357d4738be72da2083e7d6786899be5039caa72ffda5"
+    },
+    "dataList[id=65].content": {
+      "pl": "Teraz, jak się nad tym zastanawiam, może ci zazdroszczę.",
+      "kr_sha256": "f210fa8ae80828eee4c6168979fb1a0111ea78384e92339748b3962e980b2ecc",
+      "en_sha256": "238366ac3d4ea7b3340aa7f31ed3475bd4a1043a8a5a26dd3a02758eb560606b"
+    },
+    "dataList[id=66].content": {
+      "pl": "W zamian za to imię masz wszystko, czego tamci pragną.",
+      "kr_sha256": "dd0179fc2f1909bbc8db31b98c7c0934a767a2b4ee1639b5154afb7e99141c01",
+      "en_sha256": "eb58def87df4f97b31a9532313c8ce57dc362887a53eb56c9a1e1f149e9c9620"
+    },
+    "dataList[id=67].content": {
+      "pl": "Te oczy, które błyszczą, jakby o niczym nie wiedziały.",
+      "kr_sha256": "20bd59474c95e6c62f4ebdcf62740e10d5cce47ee504f1bec291664efa882baa",
+      "en_sha256": "9f3cbb93a8d1799e0e571263780fae2b56f19fb7fb1a2810e1fd2f9be2b2ebd3"
+    },
+    "dataList[id=68].content": {
+      "pl": "Jednak. Nie podobają mi się.",
+      "kr_sha256": "4722b981ab588c8c504e3e295ee69e160438e86ef1affe3acd8c7613c7c5b0f6",
+      "en_sha256": "8f93c8dff29a8916495f5c4cbaf22cb3cf800a7dcacf6db6c80ac4f84de30533"
+    },
+    "dataList[id=6].content": {
+      "pl": "Pod strojną parasolką o fioletowym odcieniu stało to coś.",
+      "kr_sha256": "c7d745ffb195fcc2793a753cbae1621fe3a62a0ecb9497067a3d84835faade75",
+      "en_sha256": "1d486167e649b235ed17aaa8cc8c21994bb250eeea396201283063ff89cfd41d"
+    },
+    "dataList[id=7].content": {
+      "pl": "A pod tym czymś, otoczonym dziwaczną aurą, ktoś konał.",
+      "kr_sha256": "f510b9472688ff80bffc981e3d950dbf6fd988ef05b6c12906de96b63813fd49",
+      "en_sha256": "0ea235cb35ce687e8cd2e2454af3d0b3207005b0fdb96e97ff0cb3279c3466b8"
+    },
+    "dataList[id=8].content": {
+      "pl": "…To Łowca Krwiopijców, którego spotkaliśmy na pustym placu.",
+      "kr_sha256": "982d79feec158b98512f920cf750161709871a8bc029517d4f38a5c5db370a32",
+      "en_sha256": "c09ac2bbc9508ff58ef5ad78912c804e8cde8f6977cd0850b20c5509d5da7bfd"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Ich też dopadli?",
+      "kr_sha256": "661b6f7e17f50bc64821f51875590900dac33575a49b946f03a7a49358088516",
+      "en_sha256": "14207049415ed12c557d90cc6530dafb71b421960c2c87c93ab882bce3e7c5f8"
+    }
+  }
+}

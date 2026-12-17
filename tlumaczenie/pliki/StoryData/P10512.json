@@ -1,14 +1,524 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Jak widzisz, trochę tu nieporządnie, ale proszę, siadaj.",
+      "kr_sha256": "03d9f86974b674229c20159bbf3f383caee34f6122a811e3e9b70e5c5c146cee",
+      "en_sha256": "f735081cda56eca9e68bf03cad2104f1fe315e90d315fdbd5602af4dab38fd8f"
+    },
+    "dataList[id=100].content": {
+      "pl": "Ach… spóźnili się.",
+      "kr_sha256": "61340606551dfc14b960161b461639c232b8c38bbcace2d9f1c19e995109b3b5",
+      "en_sha256": "0dee67f96a0971e56b4d2969d6a9d04d58ae302fe48edb6d68852f701982d501"
+    },
+    "dataList[id=101].content": {
+      "pl": "Czy Meursault o tym wiedział?",
+      "kr_sha256": "884cbeae465c7ea5de8ae36d5ce9de0c626950373e606af7df66eaf463d7ac0c",
+      "en_sha256": "cd1da858c92d35f65b89a1eb33a88a4046adba18fcb700c1c5330dcb60bb4d44"
+    },
+    "dataList[id=102].content": {
+      "pl": "Znudziłem się… i na chwilę oddałem się zabawie.",
+      "kr_sha256": "de24c0bce0decb7f95a9e489a2dfe621422990ed5fa6f840043d6437f7a18896",
+      "en_sha256": "c0c0db7cbb22831a4b20379cbeb59fe66266574b660f8fd39a1231b719b9eaa8"
+    },
+    "dataList[id=103].content": {
+      "pl": "Że sam o tym nie wiedząc, uśmiechał się.",
+      "kr_sha256": "ad20816b989b3077ba7bea98f0104a19adf91102d11d84b1d931fe3c6e4ffe88",
+      "en_sha256": "365d155060b3dcef2c9b43256db194d3f2ca75afbc31cee75a81cadc1e700b93"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Hm.",
+      "kr_sha256": "b5b89112c81759fac65af960b3e347d9a7f449c6f1250c37291f666dda8da4ff",
+      "en_sha256": "15629bffe719d71654e5edd29ff80b14205833f85bfd953a1ee2bebadda14f80"
+    },
+    "dataList[id=11].content": {
+      "pl": "Skoro chciałaś rozmawiać ze mną w cztery oczy, przypuszczałem, że nie jesteś byle kim.",
+      "kr_sha256": "d609231e27642ad637480f12d00fedd15213234057f706a833af1a9e03d0e8ce",
+      "en_sha256": "230eca02cfa3b88dda39d493d2b5ef1717151244dc7e8e6fbad3500bf6745927"
+    },
+    "dataList[id=12].content": {
+      "pl": "Będę się do pani zwracał z szacunkiem. Wygląda na to, że ma pani odpowiednią pozycję w hierarchii.",
+      "kr_sha256": "c160b564a2667ca145e1950b0f9e0499b2d0972c08bd931a3a1720129fcc5787",
+      "en_sha256": "935b9617e72be6cd26668fd532876c84e451f30239046c7cb22b5dabbe53e927"
+    },
+    "dataList[id=13].content": {
+      "pl": "Przepraszam za dotychczasową poufałość. Jeśli wciąż jest pani urażona, okaleczę się zgodnie z obyczajem Kciuka w takim stopniu, jakiego pani zażąda.",
+      "kr_sha256": "623c64605c5eaa9afe6450cd9a8704eb13b70e1e8aa8e775f1a50e3e9b82afb1",
+      "en_sha256": "5300eac41007eaf8c13fa324e0dd12418384cf8a3cc849830d7404e7b314f1f0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Kartonik okazał się chyba wizytówką, bo Meursault ostrożnie ujął go z powrotem i schował troskliwie do wytwornego złotego etui.",
+      "kr_sha256": "aae2c460de03fe3022b21b5ad5d67f02179f05bcc2582bbbaff729a2f788c767",
+      "en_sha256": "8dc67352345b1267e7adbb9df6c892d1ee56cb8cc781a89ad015027f16f3e483"
+    },
+    "dataList[id=15].content": {
+      "pl": "Mnie tam wszystko jedno, co pan zrobi…",
+      "kr_sha256": "c1a042143e595b8216ffa9cf2ab50fce33612038033a58c3c1f5d9dfbee5e08a",
+      "en_sha256": "e34d7140b3821cc50aa11dbf2def5179e88c5f397995f55ac69ae28409a49aee"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ale gdybym panu zabroniła, też miałby pan kłopot. Jak pan uważa.",
+      "kr_sha256": "863f44dd269cf34cfc885df2245cb6059e43cf6e103e43d3c256174a33049d71",
+      "en_sha256": "d157712eb14bc8aa477b8a912516795585a39305caa5f2ede27412d1cebcb836"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ach, tylko że świeża krew, w przeciwieństwie do zaschniętej, potrafi poplamić ubranie… więc wolałabym, żeby obył się pan bez samobiczowania.",
+      "kr_sha256": "3ac91a5f523a85cfad4bfcff692c89e940ef65637327e759c95789c67bc2c70a",
+      "en_sha256": "ed08d10bbed73b68ab50111e3042df2e7d2f0d1bbc72159f42baa3cf90496d94"
+    },
+    "dataList[id=18].content": {
+      "pl": "Robi na mnie wrażenie pani troskliwość w słowach i czynach, bez oglądania się na hierarchię. Zaiste, zasługuje pani na szacunek.",
+      "kr_sha256": "98c7635d4e51d4845b7e02bdbee8fa728ecf8f793c9dc733bb8515c4aa8fbb6d",
+      "en_sha256": "00e2e0baf1c9166e9fe76eac132e10c8a5faaebfabedc092febc883077a980a8"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ależ skąd, to drobiazg w porównaniu z tym, o co zaraz poproszę.",
+      "kr_sha256": "d28afac5304c1a4a07997a254dd865ca8a5843c09caa577dd9dfb0cd6048a3f2",
+      "en_sha256": "a28080de6a9a4196d03a8b7bad156e516f438db3601ce6397f035d38832acc78"
+    },
+    "dataList[id=1].content": {
+      "pl": "Pfffuuu.",
+      "kr_sha256": "d7c2f35f7ef501125fdfcb35b0e3e3757c9538fba0a965af71c9e6106d80920c",
+      "en_sha256": "63426a3973ef0ee408274c5299f6950a15981239e3658c20f132545a2484c762"
+    },
+    "dataList[id=20].content": {
+      "pl": "Meursault zdawał się wyrażać głęboką wdzięczność, ale ani w jego głosie, ani w twarzy nie dało się wyczuć żadnego uczucia…",
+      "kr_sha256": "b7f5a04b330c81894475f2dab2d4cb64c2c53fd17700e894935169b58cbc85bf",
+      "en_sha256": "aa44f824688bae2ad10e241339a17b7e1ed7a1f97a26c453ba3edae6e9a93006"
+    },
+    "dataList[id=21].content": {
+      "pl": "…a naprzeciwko niego ta druga, zawsze z chłodnym uśmiechem i wyrozumiałymi słowami, za którymi nie sposób było odgadnąć jej zamiarów.",
+      "kr_sha256": "53a80b061b31153602d8a051db5bc11bbc767f04dd4b19b3722ef7cc201aa6d7",
+      "en_sha256": "6a1685cc1451515e3953fa88081fc8f50c4147e917a052ce54da6709ccdf7478"
+    },
+    "dataList[id=22].content": {
+      "pl": "W tym dziwnym miejscu jej spokojny głos wykładał jakiś plan, a pod koniec nawet Meursault, który rzadko na cokolwiek reagował, lekko zmarszczył brwi.",
+      "kr_sha256": "c02379537613192a672d1b85de1f1d989927fa734b6a617fa014ae1a230c8e34",
+      "en_sha256": "21f1e33f697ec7c51e2712011b0ab8dadea78c5963d6d29eba1f78885f4a6a97"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Może to nietakt, ale to mój gabinet, więc sądzę, że nie będzie to sprzeczne z zasadami.",
+      "kr_sha256": "6217c35287aa3710981dea234d9cad824f7be380a4bb4627bfd51f60cee678cc",
+      "en_sha256": "eb5ee036713347c39fe2cd32084f9c49d92f4d6173e4001932970b4a901128cc"
+    },
+    "dataList[id=24].content": {
+      "pl": "Chciałbym zapalić. Czy pani pozwoli?",
+      "kr_sha256": "08fa776820dfb8cb3d07387f8ee695d34d9a4c6aa0caf020a3ea8aafcdb8a77f",
+      "en_sha256": "c1be1641f17ab50bf7adabd461e908dc378cbbfdd8c7dd8eaeb5a2e34f46a7a6"
+    },
+    "dataList[id=25].content": {
+      "pl": "Proszę bardzo. Wystarczy rzut oka, by poznać cygaro z najprzedniejszego liścia; najwyżej będzie pachnieć, a gorzej na pewno nie.",
+      "kr_sha256": "1cca4573677e7b5b3366f58902c905cd9cdba6a09de57ed5d753d15ef85bd1cc",
+      "en_sha256": "f0fc37b7acb3ff6a138bc179d6d7d5a2afd28d99347e928d385e234696b7f6c4"
+    },
+    "dataList[id=26].content": {
+      "pl": "W takim razie dziękuję.",
+      "kr_sha256": "2298c6f546a4b378619b0f31c3b477236fedadf1b2e5d1a4f0d29fad3bb18154",
+      "en_sha256": "ccba27ebd73704e7287c7ca3bb237ce3c9d21c4157d941d5cafa302e41cf30d7"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ostra gilotynka przecięła koniec grubego cygara, a nad nim powoli rozżarzył się tlący płomyczek.",
+      "kr_sha256": "f0b0f495d67234ad8ebd6a3041e76a96644117856eb3017814b22fb176ed509f",
+      "en_sha256": "9fc87738283fed3754f079db1a8464a9495cd3418355c6719de0e9efe58af484"
+    },
+    "dataList[id=28].content": {
+      "pl": "Meursault wypuścił długi wydech, prawie westchnienie, i rozmowa potoczyła się dalej.",
+      "kr_sha256": "c6ed5c23f308cf2314a73d2fbc79c310ae584ffa5b9c27a7fc5b056a82e3c576",
+      "en_sha256": "c5c5cc1b2ce39a5008e180e0dab4cb5dbc1d74a2721e2d2c0306f4b7133c18a1"
+    },
+    "dataList[id=29].content": {
+      "pl": "Podsumowując pani słowa: chce pani, żebyśmy działali jako klan rodu Shi w ‘wojnie o schedę rodu’, która wkrótce wybuchnie w Hongyuan.",
+      "kr_sha256": "474cbce53a76a6dbb3fcc0c4a8fea1fdb6ba38d1b15943c25b6277dd410b5626",
+      "en_sha256": "ae230145db2b12be787127f67763ef93054a3fc0e7f835d96d912e636e9e90c9"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ciężkie zapadnięcie się wielkiej skórzanej sofy brzmi dostojnie, a zarazem tchnie duszącą grozą w tym głuchym pomieszczeniu.",
+      "kr_sha256": "174f9545d006882e06550c266d3b44e7452666e3044437a28748f584f4146301",
+      "en_sha256": "fa53861982552b20d56249e0d4e7b98986b15c555d22d1b527badc3b18d523fd"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ona tylko bezgłośnie skinęła głową, więc Meursault mówił dalej.",
+      "kr_sha256": "512142064abb9386b52c8bb3a45df5f8c0956df0b7a113ede8badff1b45e688b",
+      "en_sha256": "3884b5131e0d629f9f071e9f2d97768f590561ee9e7840a1a9c30f3bf1619286"
+    },
+    "dataList[id=31].content": {
+      "pl": "A ponadto… jeśli głowa rodu nie zostanie wybrana z rodu Shi… mamy ściąć tego, kogo wybiorą, i pogrążyć Hongyuan… w chaosie.",
+      "kr_sha256": "2daf68440245ecb952115b0fb708cf5e0804c4fcdc034644c69f489e257462a4",
+      "en_sha256": "71f21bdf3e01377a45269642842ea8684300f29a000615983011c40065d92080"
+    },
+    "dataList[id=32].content": {
+      "pl": "Sądzę, że pani o tym wie, ale ta sprawa nie skończy się na zwykłej walce politycznej między rodami.",
+      "kr_sha256": "cc37b99755c31e93570980a3e3e2009a662885c461f7f0a9703448538410188f",
+      "en_sha256": "b753285d050f8a6ec64e299a84bf4119f0ad6b24ac79b31e4d3a56f2a1d9d82e"
+    },
+    "dataList[id=33].content": {
+      "pl": "To tak, jakby kazała nam pani wystrzelić racę, która da sygnał do wojny Skrzydeł. Czyż nie?",
+      "kr_sha256": "6b299376b9cf0be36a04fc90ab960caa6533fef641f99561a231369292491b9a",
+      "en_sha256": "45ef49ab4ab385b7b2c5478a3060ced9355b1dc4e2cbe55c7eaa65e378c59073"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie powiedziałam tego wprost.",
+      "kr_sha256": "eacdf1bf85740403bb2afe7be6f148d55402ed4ba92ff8506fe9a7e01cd1a62a",
+      "en_sha256": "5196f68db92b163e8d9ebb42fb5ef61fed48f60eac81f5b81ba338340f203a98"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ale nawet jeśli, to co z tego? Chyba że… taka rzecz jest dla was nie do wykonania?",
+      "kr_sha256": "fb9518c99ca8af96693c4f5a1a7cca5fbdbd701200dda42f0672c39da560ee72",
+      "en_sha256": "a3fc4341815b36a7ae445101e74528f8da2982414524a9c6e919815d1d826aa8"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Zamiast od razu odpowiedzieć, Meursault odczekał chwilę i głęboko zaciągnął się cygarem.",
+      "kr_sha256": "11395729a0172f5e971741f4b92b4c09639799bb24e50709971afe1b5f2ac67c",
+      "en_sha256": "8d63d860d96581b5f5b8bf9981e38d764c9ca9646d84a622c8f8e4944ff9f9d1"
+    },
+    "dataList[id=37].content": {
+      "pl": "…Fuu.",
+      "kr_sha256": "b76c63b2fd7a4bfae2d91106a959e6df5ab717357ba918e4ae79a4b16bfc9967",
+      "en_sha256": "6191fd70066217061ed9c142a70252ba453175dba286cbdb77e077b33f4f183f"
+    },
+    "dataList[id=38].content": {
+      "pl": "Pewnie w tym jednym wdechu i wydechu zdążył już wszystko oszacować i przeliczyć.",
+      "kr_sha256": "d6445c89de084b1e16ab6964cdaf8164ce7c371db4379d3d2faecedaa6d91013",
+      "en_sha256": "e88fc934a008274eac5e4cb20b22a7b264c8b5e91eb89e3ac0536d02eac1a92a"
+    },
+    "dataList[id=39].content": {
+      "pl": "To, że stoi pani w hierarchii wyżej ode mnie, nie znaczy, że wolno pani mówić, co się pani podoba.",
+      "kr_sha256": "54c340c682bcc1990b3cdd4da8ed8762c151a3deedfbb093ec4be7d800d3aff3",
+      "en_sha256": "7a3070db1387366fe54ba387cfead82e618939c62f88f18aaca1af208af1f38d"
+    },
+    "dataList[id=3].content": {
+      "pl": "A w samym środku tego dźwięku Meursault zakłada nogę na nogę, jakby to było oczywiste.",
+      "kr_sha256": "0e6f8bedec9f146a712ec4dd9dd465c4df142179bcef84ca6d6acf4ab2e8aeb0",
+      "en_sha256": "0d75995efa5b0ebb4e0876d31007e17db11c8493b8adb960a2d8d1832276d153"
+    },
+    "dataList[id=40].content": {
+      "pl": "Dla Kciuka nie istnieją rzeczy nie do wykonania. Pani słowa można też zrozumieć jako lekceważenie samej organizacji.",
+      "kr_sha256": "7e6fc9ec7b10b168bb1ef9e858b2a6c9ac2f4d111f833e2395ca3c2496830240",
+      "en_sha256": "523943bc4357f665b8c4eb831035cde9e4d278f760465934d6d2bdc944b69c39"
+    },
+    "dataList[id=41].content": {
+      "pl": "To zaś oznacza lekceważenie Underbossa. Gdybym od razu panią ukarał, nasz regulamin nie miałby nic przeciwko.",
+      "kr_sha256": "bb0e465bf4eb01103a266f3a2c6d5856a9bf90295a83a97e0588a5c907f9d150",
+      "en_sha256": "5aa7a00a3e7b0b4a2ec0e2040850f86531e90d094b785ba886728f05c7b7a64f"
+    },
+    "dataList[id=42].content": {
+      "pl": "Daję pani sposobność potwierdzenia, że źle panią zrozumiałem.",
+      "kr_sha256": "d66faa57dda00ee95f55d3433fb07921ad4c4ab0761154332b7ac02fce571915",
+      "en_sha256": "6a963f7679d2298534241b2d1aab3c089305ecaf3c3065eaae034dccfa94fc77"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Ależ oczywiście, to nieporozumienie.",
+      "kr_sha256": "2aa1c8ec2766a04897e5fdb5c4972e0a930ef8d6d4195136109778fcde91ef99",
+      "en_sha256": "6da38f56eac0908db3bd4bf38590f9c36cb959963a65bbde5bae86f6098cc0c1"
+    },
+    "dataList[id=44].content": {
+      "pl": "Tę wojnę nerwów wygrał chyba Meursault.",
+      "kr_sha256": "b1729348bfdde9068dc89a78535bf701cc15e0454baa199bfd299a1ae090c883",
+      "en_sha256": "331e97c493543326d110b0695d4dcb70337c683cb0ec981b8a05483212c57437"
+    },
+    "dataList[id=45].content": {
+      "pl": "Bo pierwszy raz drgnęła jej powieka.",
+      "kr_sha256": "09c5b034c17a75d904909ae6a5549359447ec993b3160806eb7078306cce3a7b",
+      "en_sha256": "86eb1e29db2663a1834b6e3f818924002760a1a3d62febc42cccf27adc3ee085"
+    },
+    "dataList[id=46].content": {
+      "pl": "Na razie przyjmę pani słowa dosłownie.",
+      "kr_sha256": "a79d69e9da99caf0ec079e9b54d39ac2418f23b4286705f858c7ab8513f13839",
+      "en_sha256": "4bc2de7645a046af6f4cf0f6273eadf25390c95c63082292e5cc7bf6edfbd0d0"
+    },
+    "dataList[id=47].content": {
+      "pl": "W takim razie… czy jest pani odpowiednio ‘przygotowana’?",
+      "kr_sha256": "b9ca382090cb80d1a20bca5a1b4e1a7b272dd097cd5e23d67280a7d15f538dcf",
+      "en_sha256": "ab852f2e0db78bb61c7384c56a212ff2528e66216613dc7eedae838e5fa7b6b4"
+    },
+    "dataList[id=48].content": {
+      "pl": "Meursault nie mógł przeoczyć tej oznaki. Przygryzając lekko cygaro, wstał, zgarnął z pasa garść gęsto zatkniętych nabojów i rozsypał je na stole.",
+      "kr_sha256": "720209d4d9a0375c50ce2a07de6eea933da4d7912136b3bffe4d0e4a048b1110",
+      "en_sha256": "a0790614284d65033c32c76e57a434407069e4ddc94be2611a6e6cc004bbc936"
+    },
+    "dataList[id=49].content": {
+      "pl": "Nazywamy je nabojami Tygrysiego Znaku. W Mieście naboje są drogie, to oczywiste, ale te kosztują znacznie więcej.",
+      "kr_sha256": "42131aa71f49e788cf9a961940359cd0158f282f8fea814dd6931152fd8f6611",
+      "en_sha256": "cbf5bc9f52071b58f25b03a326646b6ecc3edaa43d78497679320a1d831e71f9"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jakby nie obchodziły go trupy porozrzucane dookoła ani plamy krwi, rozsmarowane wszędzie tak starannie, że aż pedantycznie.",
+      "kr_sha256": "7500aa6b7a1defa49971fc519e1d8b7bd6c60f25bc5b74258075255e5a3c76b1",
+      "en_sha256": "51d758a3b8bba0242b14942ec64be8b90979930cdb8e03c1b1116f5faa18dbbf"
+    },
+    "dataList[id=50].content": {
+      "pl": "Do tego naboje miotające moich podwładnych, każdy z osobna wymaga nakładów.",
+      "kr_sha256": "848b5de561abf05110a452a3636b0efe81f62c3086f444f0d2879003ec9d59c9",
+      "en_sha256": "24505aee23a0e4a421c7fd5bb782bea1e3ffd9f69846c494f4c791b0f0434330"
+    },
+    "dataList[id=51].content": {
+      "pl": "Pytam, czy jest pani gotowa dorzucić do tego jeszcze cenę za to, żeby ‘ja’ mógł się wyszaleć.",
+      "kr_sha256": "76ef183fbaa28694ad18ad2ee229205be0ecb5a7ca94008978af59099d80607a",
+      "en_sha256": "c51693a02670a42c1f606b7204e885d6f1f9880e08a550e78356b5b1bb8176d8"
+    },
     "dataList[id=52].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=53].content": {
+      "pl": "Uprzedzam od razu… kiedy już przystępuję do roboty, nie oszczędzam nabojów. Proszę to wziąć pod uwagę.",
+      "kr_sha256": "0c1a207830ecd414ebf6ce28a9e2db8e1ea84593eea28060e82ee72b313f5bfb",
+      "en_sha256": "c1246b4673851789b4bca58fa6001ff8863028b81d424abb41158e11278ef988"
+    },
+    "dataList[id=54].content": {
+      "pl": "Że też pan przypuszcza, iż ród Shi, jeden z czterech wielkich rodów, martwiłby się o pieniądze.",
+      "kr_sha256": "d86868f01bb1915ba5164437c88b0ce96523e09f79e2c4a8a351306950ad191a",
+      "en_sha256": "32c59d2cc9d4543d42e7abf22c53c9ee468e758abbe4186afe6e82a14e5e22a2"
+    },
+    "dataList[id=55].content": {
+      "pl": "Nie o to się martwię.",
+      "kr_sha256": "6b62bed4c85ff07ba342dd51b50465c8e8dec123279a72ca9554950ad9a3346d",
+      "en_sha256": "38f104e7303cd515d0b0f4bfdf15953ed2d9e35bc0cd1e6b59862847133ff429"
+    },
+    "dataList[id=56].content": {
+      "pl": "Pytam, czy pani, która nie należy do rodu Shi, może obracać takimi środkami.",
+      "kr_sha256": "8f57bef60ec0207471cbf32fb88096a746a6cc091aa03faee41ee4a843c65185",
+      "en_sha256": "1ab18b796f3877dee4e4287bfabd4dd05f158d8d742196483cac4c66497faa0a"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ho, ho. A przecież na wizytówce wyraźnie widnieje nazwisko Shi.",
+      "kr_sha256": "f60be78ac3445c90639d713f3b7f62e90ed91158705502ec6574e9af94bcd98d",
+      "en_sha256": "7ea2b79e02d10a4eea4a3056075b81e3c75ec5ec271892c7e2adac56387f38e2"
+    },
+    "dataList[id=58].content": {
+      "pl": "Tytułu Capo nie zdobywa się, siedząc na tyłku.",
+      "kr_sha256": "2ed77e3a95704f7c1181c8994693c7a4940fe31518441cdc9b1ae5272c247d31",
+      "en_sha256": "bc197f617f387f6d94e7fed32fb087a567504d805a6f3ae1c375195531604d40"
+    },
+    "dataList[id=59].content": {
+      "pl": "…No cóż, a nawet jeśli, to co z tego?",
+      "kr_sha256": "32c4140870e65fa358396e0790523baa77e0eb70dcbe0789767cae2c5b490989",
+      "en_sha256": "4a2293591696c6cad24fdf2ad69c18c27a0a896548b68550920a0fcd7fe4b128"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ufam, że wybaczysz bałagan. W Kciuku nauka dobrych manier jest ważna.",
+      "kr_sha256": "3945899b7edefdfc0245598f47e8a282eff282dc33e40f428ad601ecec90851b",
+      "en_sha256": "93de943d64839a286e2358f815aba129a1243de8494b3ea7546705404e80ad80"
+    },
+    "dataList[id=60].content": {
+      "pl": "Żeby zajmować się ważnymi sprawami, wcale nie trzeba należeć do danego rodu.",
+      "kr_sha256": "0d2cbe4c3887299c5a20fcdec780b3c91876dd170b820a267ba437c5a6dc9b61",
+      "en_sha256": "915cdf2f57538e684c99af96243398ba8bef8f7a94de27ca6f96861c4f98cf43"
+    },
+    "dataList[id=61].content": {
+      "pl": "Pan… powinien to wiedzieć najlepiej.",
+      "kr_sha256": "b8050675f136cc20a4bd16cdf911b74fc26dba9fb98d5f87a1cfd2cb3a309cf5",
+      "en_sha256": "dba21e57d9423f560aaa9976b6df27ce98119c2d175fbe400fac46da285e2d7c"
+    },
     "dataList[id=62].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=63].content": {
+      "pl": "To ostrze… zmieniło się we wspaniałe podao.",
+      "kr_sha256": "ca10a78474d8482e2b1e4864948afc87eb857084ff0a2be0ae07747474e72cee",
+      "en_sha256": "05275e1fb2b841243fc5505d604be28c379ded04d0c607552b62a7944d87001d"
+    },
+    "dataList[id=64].content": {
+      "pl": "…Przyjmuję zlecenie.",
+      "kr_sha256": "8cc7390765d3ec01f820d293a51f0e3627d6ba0ba1f68542e3e53a5575d9c58b",
+      "en_sha256": "24847b7accd8338473166171eac5c87f6a8db20091ad96ce844c3a95161b8424"
+    },
+    "dataList[id=65].content": {
+      "pl": "Och, jak dobrze.",
+      "kr_sha256": "f241a3b42e46a3851b0d57a967caff7f2ed757dd7779b012d493e9e1474ab6c2",
+      "en_sha256": "0f5f845d1be84dfc906f47cfaf101dbeffb5ef68f2ad3427033ab63c1d15c2e5"
+    },
+    "dataList[id=66].content": {
+      "pl": "Zatem… po szczegóły przyślę później kogoś z podwładnych, a my może już wstańmy.",
+      "kr_sha256": "706314bea6bcc67a39c94f284576ce8f5f2ce8d85fc879b64031502fdf5ebdae",
+      "en_sha256": "c39ab428bfde1a9002274d2627878f0f290a931225fb1245c18319d4026d945d"
+    },
+    "dataList[id=67].content": {
+      "pl": "Wojnę nerwów wygrał przecież Meursault…",
+      "kr_sha256": "e013db5262ee0c2a1612f7749ee3c36fdb05ac5042fddf2577ff4d490d9c45c3",
+      "en_sha256": "12f64f0007e82335190daaa62184676740044ca34841e27015844a0b977c5c53"
+    },
+    "dataList[id=68].content": {
+      "pl": "Kiedy więc karta się odwróciła?",
+      "kr_sha256": "7f5378edcf898d6b75613f3bc3b4440148019f35a56b1c4ad58daaa400c9650c",
+      "en_sha256": "0b2234f986c5cf59b84c46e5e20d4ec46c8ddf513343c9e9a9b8c078773bbe1a"
+    },
+    "dataList[id=69].content": {
+      "pl": "Właściwie nic dziwnego.",
+      "kr_sha256": "60c5f4ba0a6348c35db7da6281f0bea96f18bf330fb818e4b451b733a8ed103a",
+      "en_sha256": "7a8a9ac70fee8026456a78bf0833ca6dc9f931309d70db1136953b43cfbf8cb0"
+    },
+    "dataList[id=6].content": {
+      "pl": "Słyszałam to i owo, więc to żadna trudna prośba.",
+      "kr_sha256": "c313b7d5023a362cf907f9a181b232e9792a80a0b7cb84b7e69a61240f64156f",
+      "en_sha256": "836bc615f23e910c37ff646f9532796457097151418a116d5bd3e3e42e563008"
+    },
+    "dataList[id=70].content": {
+      "pl": "Nikt by się nie spodziewał, że ona zna nawet jego tajemnice.",
+      "kr_sha256": "9937ac61245a0d20cbc5d0317214bc8d795955fa9aae99c788f8a5ea9c6b19d4",
+      "en_sha256": "225161bad735be7ca1a951ae48f005dbea7d88fc23c98aec98f2389b20babe74"
+    },
+    "dataList[id=71].content": {
+      "pl": "Kiedy gość wyszedł, w gabinecie znów zapadła cisza.",
+      "kr_sha256": "521651c0376a56086ae2ec9e4fa0032e8b1db8d9c1bf743e3359bc2efd1a6c3b",
+      "en_sha256": "b716efb3caa385c604f2f5d0a996e0d9971fbf9217e8c534c91041175cfd39d0"
+    },
+    "dataList[id=72].content": {
+      "pl": "Tylko co jakiś czas rozlegał się miarowy dźwięk wydmuchiwanego dymu, dochodzący od zasiedziałego w środku Meursaulta.",
+      "kr_sha256": "1b6a9111e94565a23f0976d7e0b25946e8d06f9931ba9c5b79533d5f07ff13ca",
+      "en_sha256": "fb8ad31134822a1d641089d47fe626cc4008c727f006cfba69256a213cde03d0"
+    },
+    "dataList[id=73].content": {
+      "pl": "Zna pochodzenie ostrza Gwiazdy Odwrotu Niebios.",
+      "kr_sha256": "27e6697100769f5fdfde50ab9793e53f4a3d9f24866fb982d09a0e3d20b25784",
+      "en_sha256": "52d42a7de6b0a520339a67b98e1eae3f2d13a2c9d28e823503b2a90464085478"
+    },
+    "dataList[id=74].content": {
+      "pl": "Czyżby więc… też Mały Palec?",
+      "kr_sha256": "119f4240eecf5080f346178acf268000a27d398ca596c5797bb264cadccea0b7",
+      "en_sha256": "abae7c71a887eec7025e31ef9878506ad6c07f8a20eb654b640975f1add8d899"
+    },
+    "dataList[id=75].content": {
+      "pl": "Nie, ktoś o takiej pozycji… mógł, choć rzadko się to zdarza, zasłyszeć coś, co naprowadza na Mały Palec.",
+      "kr_sha256": "ad38e0e128686b075cc4df3d36f35bc7a08a1c238364201f20bca962478dd8a9",
+      "en_sha256": "9efbb079c4978a7bc12649fdc973e958315c3be72c1ce5ba16c1c3d6ee4c8cbd"
+    },
+    "dataList[id=76].content": {
+      "pl": "…Zresztą wszystko jedno.",
+      "kr_sha256": "c6d81f587956ab4805d180cb5f35c1dc6dc5206c267693d90dc982c380de4869",
+      "en_sha256": "89f21925978c475b1b6a82a3b8f226c73c52baa0650b9efc04f3c43e7b09806c"
+    },
+    "dataList[id=77].content": {
+      "pl": "Jeśli jest tak blisko, kiedyś, gdy piętno rozżarzy się do czerwoności, samo przez się dojdzie do spotkania.",
+      "kr_sha256": "0c92e4c9fd397e1cb5c5ff4404423d1ca698df51efb774e0957e593b08020367",
+      "en_sha256": "3534b0700fb941ad2d9dce0251f2734d59ad17384fe53c86c44f3d331841b89c"
+    },
+    "dataList[id=78].content": {
+      "pl": "Mały Palec, zwołując swoich, musi wzywać tych z najbliższej okolicy.",
+      "kr_sha256": "b7654e7f185ac3b2f82ca20556d43209d8f9e5eb7273596f606648021bb536e3",
+      "en_sha256": "aee1beab917e85a0f50978cbdc6967c5f4e530f1c3377d0412c341c2467083ea"
+    },
+    "dataList[id=79].content": {
+      "pl": "Dla Kciuka to też dobra robota… racjonalne.",
+      "kr_sha256": "e4fa0f055f2423976d9730d4e6820c774d4d48ee725c964ee31c219b4edcf02e",
+      "en_sha256": "3e377e4e570d128538d63becf3bab2e5cfc2cd8eb83d8c7a0334cc81c530da6d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Choć przychodzi mi też do głowy, że to może być zamierzona inscenizacja.",
+      "kr_sha256": "76edea22b1f04c941d943230e4cb73fbee6da3b3b8396ad725d2716557f7588f",
+      "en_sha256": "5d7b70c367f6809eb9a45d38894d42c604a239228e8e25f339f7e777f5443118"
+    },
+    "dataList[id=80].content": {
+      "pl": "A przede wszystkim…",
+      "kr_sha256": "9c757954c0756af097f851dfe468c253aaec1d74cd2b7294f88f781b5377ce8b",
+      "en_sha256": "4b828f18196415b0347e7fe6f5dd12f95dc482f011fea95630265f506b803e85"
+    },
+    "dataList[id=81].content": {
+      "pl": "Rzadka rzecz, mam przeczucie, że będzie przyjemnie.",
+      "kr_sha256": "ba241e8e263383a2fc2f9f6bda9e66af786ebd8c6748f2f1c8519b48c9830765",
+      "en_sha256": "9ba66b0f08dca3c2d06fa8dcf4264813acbc6c4629ff88f52bfd2468ef69d43b"
+    },
+    "dataList[id=82].content": {
+      "pl": "Z metalicznym brzękiem z ostrza Meursaulta wysypały się zużyte łuski.",
+      "kr_sha256": "548893a148fab52f2d29f739209cdf02422f21172075dc0d11e8e5055ea8932a",
+      "en_sha256": "6bf675898ddecfd1ff64c989399d8e16ec65f0491cad5f418a2b9338b339bc1d"
+    },
+    "dataList[id=83].content": {
+      "pl": "A po krótkiej chwili rozległ się odgłos jego lądowania.",
+      "kr_sha256": "312a5fc8a0139af395b306c2c8a7a2132da51a85a0830c63ac72489c123de6cf",
+      "en_sha256": "957d807539d460f95a7dae5f036822c274993384a2f289b529066a1ea2af82ea"
+    },
+    "dataList[id=84].content": {
+      "pl": "Zużyte naboje Tygrysiego Znaku: 18…",
+      "kr_sha256": "c9ab21ebf03d0f3b6428174b2746baec9c6087b4ee30f518788a014e3f7ab467",
+      "en_sha256": "5db838214dfa71fffd3848e3d28279f07cd85af62c6b527ba4e1bc2234b7b2ef"
+    },
+    "dataList[id=85].content": {
+      "pl": "Meursault przesunął dłonią po pasie i nad czymś się zastanawiał.",
+      "kr_sha256": "78100b1936f66ead950d307b27b2a66e36d8e549a24c9eaf24e62e92d8a4fabc",
+      "en_sha256": "4c3a75a2d3a6df55e09aea34852c816a1f65a6bcb2599c2c377a24920f229538"
+    },
+    "dataList[id=86].content": {
+      "pl": "Pewnie nad tym, czy nie użyć nabojów Srogiego Tygrysiego Znaku, potężniejszych od zwykłych.",
+      "kr_sha256": "3285fa9a3b4090b04b6ddfd98185c942a9236917987fe896b50f3e75941742e7",
+      "en_sha256": "2ebd259324eb6a6e61ce097f5a131a6143589c8420875eb62d62fddc851f32ed"
+    },
+    "dataList[id=87].content": {
+      "pl": "Oczywiście sama zmiana naboju, choćby na potężniejszy, nikogo nie czyni nagle silniejszym.",
+      "kr_sha256": "886e876e4756759bd9cd7f7687a5f9ec09a49869af53f02cfa57230a974a55c7",
+      "en_sha256": "47e316a173ecf11ad560fbe87c5bb377b8722fd9ebdd66fa5f8cb9ab9a27e6fb"
+    },
+    "dataList[id=88].content": {
+      "pl": "Bo siła ostrza Gwiazdy Odwrotu Niebios bierze się raczej z tego, w którym ułamku chwili podczas cięcia użyje się naboju.",
+      "kr_sha256": "0ff014ca10b5d47c13c6b9706aede052f23cb8607b605a00144f6de702708c31",
+      "en_sha256": "4a00808e02adf3e4ec5c9b05280b0c598335847c676d7531c6f62846a6f248cc"
+    },
+    "dataList[id=89].content": {
+      "pl": "Indygowa Gwardia Jia, tak to się nazywało?",
+      "kr_sha256": "890f18f8a31dec2fcedceaaf91c97b1a782c924327691533c80c98923534dfba",
+      "en_sha256": "1250958d866b4db333d6f9879123593c20cbc0f5db2de4b2a70b46805062e43c"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ale ta, która siedzi naprzeciwko, chyba też nie jest byle kim.",
+      "kr_sha256": "eb498a3d6c705c8dc86a425aebe79456e1c34fc1637f736eee5b20dc00648927",
+      "en_sha256": "5558a8e9b562be410f6544906530f7be7010dda7ec43bc28145522c2511de6f3"
+    },
+    "dataList[id=90].content": {
+      "pl": "Niby strzegą szacownego rodu Jia… a zadanie okazało się niezbyt trudne.",
+      "kr_sha256": "0ebd943df84aade1728466a143c235fb109032a3cc2d63e8b5116dc867da95dc",
+      "en_sha256": "7dcf180d4566c378cdd7c45847964702375a0d9dd251000d7cda3004f185ed20"
+    },
+    "dataList[id=91].content": {
+      "pl": "Przy jego umiejętnościach pewnie wystarczyłyby naboje Tygrysiego Znaku, a może nawet samo machanie ostrzem.",
+      "kr_sha256": "209607528dbe18bbddd62990eca034c3902d20745e36fc6c6ec45fe4aaf51b59",
+      "en_sha256": "7580d4af8a5fc29b9573365c2b8d70557145bd08faee9caa0aa48474e5ee8ce7"
+    },
+    "dataList[id=92].content": {
+      "pl": "Mimo to Meursault wsunął naboje Srogiego Tygrysiego Znaku do magazynka przy ostrzu.",
+      "kr_sha256": "f8fe4517b094ba71588ed88e704544c2f4ef866ce16e89350a97b6d3fb40164e",
+      "en_sha256": "1721ecc7f0f094516bc20d7f08127e127585aabb6e03f488cec6115de2f44e5b"
+    },
+    "dataList[id=93].content": {
+      "pl": "…Jeśli tylko tyle mają do zaoferowania, przyjemności trzeba raczej szukać w samym wymachiwaniu ostrzem.",
+      "kr_sha256": "3b352aa064286209ccb6f0a3130d8e9dd99cf80b7ae20f8438edae02ef375eeb",
+      "en_sha256": "539986caa94b02b232fcf2afd54efce3cd3e6dd26b32d79b938c6ece27368e15"
+    },
+    "dataList[id=94].content": {
+      "pl": "…Skoro i tak cały koszt nabojów pokrywa zleceniodawca, widać woli wybrać to, co przyjemniejsze.",
+      "kr_sha256": "efe28b457d16c6c79547cb22accc83de85b06d5921e05e23195dc890a6e9ba12",
+      "en_sha256": "ac9bfb5fd5f0a03f1086f5bc03af6f3b8aa7399f65d790111bcda7c748c75bb4"
+    },
+    "dataList[id=95].content": {
+      "pl": "Zleceniodawczyni przyniosła niemałą sumę, a przeciwnik jak na to dość mdły… Czyżby źle oszacowała wartość?",
+      "kr_sha256": "de772f174e4c241ec0bb68bf4d016e7e18e3bbdb0ee75e4ab274209f02461325",
+      "en_sha256": "345308cdf457ac430b30ff5f2fb5e4e57d92f15ee3f42360703fd67c3be38113"
+    },
+    "dataList[id=96].content": {
+      "pl": "A jeśli nie…",
+      "kr_sha256": "06eb770e03fe8651afbd872ce2dae97fee022602eefacf48df4c58a1533fe4a9",
+      "en_sha256": "a022d2815122077124e5a53facf890cbf67389314a64f0614c2576b8b39d46fb"
+    },
+    "dataList[id=97].content": {
+      "pl": "Meursault urwał w pół słowa i spojrzał w stronę kroków dochodzących z oddali.",
+      "kr_sha256": "b0af009c9b94cf0aaf30c8370f1555ce04dedf604cd16281adf8e1be8cf2f6eb",
+      "en_sha256": "406b2bbe9c1fc5167057cd2a0b1c5bb0d79a4af32c28dd6705a84bcadcc4c669"
+    },
+    "dataList[id=98].content": {
+      "pl": "Nie były to kroki jednej czy dwóch osób i Meursault od razu wyczuł z atmosfery…",
+      "kr_sha256": "c90931c700e3cfda901389a679f8a22d089993300f0e07a3769f143daab42e5c",
+      "en_sha256": "8aff1b8e0a352f569f4ded592f650f4719867f2e1a551ce64540a0c5e851a776"
+    },
+    "dataList[id=99].content": {
+      "pl": "…że naprawdę był potrzebny właśnie na tę chwilę.",
+      "kr_sha256": "a771ae6def3cc0a6683df702a2e453a21355b18aaca97f1e2e3ab6f20f978d9a",
+      "en_sha256": "04517848df05af1acca5eb3d346efa45fe713576d67967662504af60d349b7c8"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jakby ten upiorny wystrój nie robił na niej żadnego wrażenia, uśmiechnęła się tylko lekko, wyjęła zza pazuchy mały kartonik i mu go podała.",
+      "kr_sha256": "633af4aa0eab9f667d2bab90e6435d82657ffe1e69f789a65a4711df074de7f5",
+      "en_sha256": "13c40831476c94769c425d84d1a8a407035d753b29c75158585e5c839300c122"
     }
   }
 }

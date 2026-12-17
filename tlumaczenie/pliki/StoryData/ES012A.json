@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Hm… czyli tak to działa. Chyba rozumiem.",
+      "kr_sha256": "aed683dac8895c25906dba5b4939c2cc7d144343a7f3a710182848f25a38a9e9",
+      "en_sha256": "ec163031d6a519fe2957c4ee381394c2517f27539535adfe8bedb701c232a7ac"
+    },
+    "dataList[id=10].content": {
+      "pl": "Hm, chyba za wysokie napięcie. W takim razie wymienię bezpiecznik i przewody i jeszcze raz…",
+      "kr_sha256": "ded02d58f0d401b85b2d69e7c1eb060f53a86bea49241f274ad08e349f062e78",
+      "en_sha256": "dcc32067e02de630e0d59da9d3de0ed9fd34c4e6e8316dbd3793b8a54af1a684"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Ona nas przecież uczyła, prawda?",
+      "kr_sha256": "01cca8cb1b04a325b2d83e6072926974b1b0811cf31061ae197ea7d89ac8a544",
+      "en_sha256": "ceed07712719eb9ba324e74f3f447f52e1dc952c3f7ba886781e45d1843bc283"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tak się dowiaduję o dawnej H Corp. rzeczy, o których nie miałam pojęcia.",
+      "kr_sha256": "78d950ffeb1750bd3cb2c4ac4b72d6e495e3d41c9cc7fed92d81231313900dca",
+      "en_sha256": "54961eca6ec668f218f1ed8483b5ef4fcbcaa6cf0bb9b94bfa60906824e83bcb"
+    },
+    "dataList[id=2].content": {
+      "pl": "Co prawda z Dniem Przebudowy niewiele mogę zrobić od razu…",
+      "kr_sha256": "6277b09a643093de96e5354727da4ecfacfbf32069858684e474db2d71241aea",
+      "en_sha256": "e3ab7d362c5fe9e6b010c81b907db95e1d79f3a472545e004c187771de000c2c"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ale chcę, opierając się na takiej wiedzy, krok po kroku… zmienić i tę niedorzeczność.",
+      "kr_sha256": "4220297ab162bbcf6d50720dabb4ff27362bb9aee69ac86d9d1659786f53a661",
+      "en_sha256": "69f68647d9e01b02ba8e8cad71cf83a8fe3a4c446515d1d142db45a1ea54b933"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wtedy kiedyś ludzie przestaną się bać życia w Hongyuan.",
+      "kr_sha256": "d3cbf18cbaa03f4f8d2e3da1079b9217168a0c0ef0b56c2e7f14997c3160ab65",
+      "en_sha256": "0982f90dffd8737be32e98fd9fd5bca865b5fcad07d6ffdf61e18130b5391d3f"
+    },
+    "dataList[id=5].content": {
+      "pl": "Żeby stało się miejscem, gdzie nie dusisz się na myśl o zbliżającym się Dniu Przebudowy… gdzie nie musisz z drżeniem liczyć metrażu w strachu przed spadkiem… gdzie jutro przychodzi spokojnie…",
+      "kr_sha256": "ff491561be068bcf0c5fcfd9961c49df7009756487d481885e473c51e26d8727",
+      "en_sha256": "3462ec4ed23cba6cddcb0bf62cabcf5d1188da8162f7be067586e7081f401e37"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Tak, na pewno tak będzie.",
+      "kr_sha256": "7ae76b11764fc97f8865d7e14c61a65f3b3a9238a101484bb45db16ccce45cb5",
+      "en_sha256": "99dcdaf44499910e60ffef0d449ecf6fd0eeeea5b54cd3fa5aa1175cf40aeafd"
+    },
+    "dataList[id=7].content": {
+      "pl": "A, ja też dzięki pani Faust wiele…",
+      "kr_sha256": "d44a365c2f6f8638bbf0e32e1ada10d80b2d8d4e7f834d6bf825937b57b22ee3",
+      "en_sha256": "908cbe5abd460f11218916cee67a28cffd49863228381fbf1655a4e5f732fbd4"
+    },
+    "dataList[id=8].content": {
+      "pl": "BUM!!!",
+      "kr_sha256": "f1c27cf3aaeac3656cb822af42ef0fb08e86251904ecce6018eacefa2f3b5b5a",
+      "en_sha256": "6176e8ab27ac7b4c9f248c27a57ce7c7df1e04b21d8136ed291472f83ecd7bda"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "b30dd9c0d5669af9b2fb3a42359f396349738434b86d973e1678ae2263eedff7",
+      "en_sha256": "b30dd9c0d5669af9b2fb3a42359f396349738434b86d973e1678ae2263eedff7"
+    }
+  }
+}

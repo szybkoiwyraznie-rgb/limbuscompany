@@ -8942,7 +8942,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Etap 4 · Zasadzka
+### Etap 4 · Napaść
 
 - **Fala 1:** Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie)
 
@@ -9032,13 +9032,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          5 |         +3 |      1 |    1 |
 
-### Etap 5 · Kezhan
+### Etap 5 · Gospoda
 
 - **Fala 1:** Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zamachowiec o ostrym spojrzeniu, Zamachowiec o zawziętej minie.*
 
-### Etap 8 · Wataha Heishou
+### Etap 8 · Heishou
 
 - **Fala 1:** Wataha Heishou - Gałąź Mao : Cios Pióra ×3 (poz. 60); Wataha Heishou - Gałąź Mao : Cios Mroku ×2 (poz. 60)
 
@@ -9138,7 +9138,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis przy wcześniejszym spotkaniu: Wataha Heishou - Gałąź Mao : Cios Pióra, Wataha Heishou - Gałąź Mao : Cios Mroku.*
 
-### Etap 10 · Niespodziewany Wróg
+### Etap 10 · Nieoczekiwany wróg
 
 - **Fala 1:** Zilu ×1 (poz. 75)
 - **Fala 2:** Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40)

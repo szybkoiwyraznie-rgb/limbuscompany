@@ -446,262 +446,262 @@ Ryōshū, władając bezbłędnie dwoma E.G.O Weapon, roztrzaskała ogromną fio
 
 ## P10411 — Wataha Heishou - Gałąź Mao
 
-**Ryōshū** (*Wataha Heishou - Gałąź Mao*): ... S.H.H.
-**Inny Królik** (*Wataha Heishou - Gałąź Mao*): I... doubt you're telling me to shush.
-**Inny Królik:** Haven't I told you that your contractions are causing communication difficulties?
-**Ryōshū:** Haah... I meant to say "Secret Handover, Here".
-The child sighed deeply, frustrated at the other's lack of comprehension, and tossed a small piece of dried bamboo scroll at them.
-There was something scrawled on the scroll with a brush.
-**Inny Królik:** Our next assignment, I see.
-**Ryōshū:** Summarize it for me. Though I doubt it's anything more than another mindless slaughter.
-**Inny Królik:** ... What's that?
-Perhaps the child's behavior was already infamous among them.
-The other beast of this Heishou Pack has never met this child before, but they don't seem at all surprised by this child's apparent extra-mission obsession with finding entertainment in assassinations.
-In fact, they appear rather fascinated as the child continues to draw something in her own bamboo scroll.
-**Ryōshū:** Hmph, none of your business.
-**Inny Królik:** …
-The Heishou goes back to reading the mission scroll without question. A silent accord.
-While the other one reads and summarizes the mission scroll, let's see what this child is writing.
-[How unbelievably dull. It is somehow more entertaining to write a record about myself.]
-[No one will be reading this art, but one day, perhaps my future self shall read it to look back and reminisce.]
-[Hm... let's describe the stage.]
-[I am surrounded by a mountain of bodies, everything around me marred and gory, scarred by cuts, drowned in guts.]
-**Ryōshū:** Heh... that rhymes.
-**Inny Królik:** What?
-**Ryōshū:** Nothing.
-[I should make a record of this before my memories grow faint.]
-[Yes. Suddenly, one moment... I had become a beast.]
-[I'm certain there were moments lost to the fog that could have become radiant masterpieces, yet all have been burned away—to my chagrin.]
-[... I have memories of having served a lord, once... yet it was not like this. Maybe.]
-[I don't care for my current lord, anyway... Well, like always, the only change is the hand that holds the leash.]
-[Only follow the tug of the leash, and cut down whomever, whatever lies in that path.]
-[That was today... and, well. That mission scroll won't have anything new.]
-[My only joy scavenged from the ephemeral moments of blossom, no more.]
-[Ah, yes. I remember testing my strength against a different beast of the Heishou as well.]
-[There are eleven more branches to Heishou Packs other than us hares, after all...]
-[Perhaps my present lord was in a conflict with another. Not that I'm complaining. I'd love for the lord to keep making new enemies like a little bitch.]
-[At least that will bring me a scintilla of joy.]
-[I wonder—what if my current lord feuds with my former lord...? Hm. It would make for a tired old cliché, but experiencing it firsthand could also—]
-**Inny Królik:** Hey.
-**Ryōshū:** ... You're intent on ruining my fun tonight.
-**Ryōshū:** This better be important.
-The child glared at the other beast as though she was ready to stab them with her brush, but...
-... they only returned her a cold glare, wagging the mission scroll in her face.
-**Inny Królik:** Time to hop on to our next job, that's all.
-**Ryōshū:** Tch.
-The child wished to record a scene of her fights, perhaps.
-As beasts of the Heishou Pack have no need for unnecessary recollections, the memories can wither away at any moment.
-But having the time to write anything at all was a luxury these missions could not provide.
-**???:** Beasts of the Heishou Pack are here! They sent the M-Mao branch?!
-... But maybe we can get a first-hand account this time.
-**Ryōshū:** ... Oho.
-Her eyes widen slightly, becoming oval-shaped.
-Then her lips curl upward, noticing something that caught her interest.
-**Ryōshū:** You're wearing a nice fabric.
-**Ryōshū:** Have I seen it somewhere before?
-**???:** Ahh, ahhh!
-**???:** Wait, y-you're...!
-**Ryōshū:** Me? I'm Ryō—
-**Inny Królik:** Get your shit together.
-**Inny Królik:** We're hares.
-**Ryōshū:** ... Tch.
-**Inny Królik:** We don't ask each other questions.
-**Inny Królik:** We do not know where we each reside.
-**Inny Królik:** But once called to a mission, we gather and become a husk of hares.
-**Inny Królik:** Together, we complete the mission, and scatter once again.
-**???:** Dammit... if only I still had Heishou Packs of my own...!
-**???:** I shouldn't have made that stupid bet... I shouldn't have wagered my own beasts... The Mao branch was mine...!
-**Ryōshū:** ... Aha.
-The child lets out a brief cry of what sounded like joy, realizing what it was that has been tickling her mind this whole time.
-**Ryōshū:** I remember now, from a passing memory... So maybe this one's one of my past lords.
-**Ryōshū:** This cliché is playing it a bit too safe.
-**???:** W-wait! You... we... if we know each other...!
-**Inny Królik:** Haah... no, she doesn't.
-The target crawled towards the child, about to plead at her feet, but the other beast stepped in.
-They knew that this child wasn't stupid enough to jeopardize this mission, but... a Heishou has a line they mustn't cross.
-**Inny Królik:** We don't need to know, nor should we know, who you are.
-**Inny Królik:** We are but beasts, our fur black as midnight.
-**Inny Królik:** We do not remember the faces of those who must be forgotten.
-**Ryōshū:** Ahh... yes, of course.
-Surprisingly, the child does not appear to be upset by this sudden interjection.
-In fact, she appears... rather content by this turn of events.
-... Yes. So that's what it's been building up to.
-**Ryōshū:** We splatter, before we scatter.
-She could see it already, this clichéd scene rising to its climax with a one-liner for her to finish off this scene.
-**Ryōshū:** ... Never should've trusted a beast that is black of fur, right?
-... And that is why she laughs with such joy.
+**Ryōshū** (*Wataha Heishou - Gałąź Mao*): …P. S. T.
+**Inny zając** (*Wataha Heishou - Gałąź Mao*): Chyba nie każesz mi… siedzieć cicho.
+**Inny zając:** Zdaje się, że już mówiłem: przez te skróty się nie dogadamy.
+**Ryōshū:** Haa… Przekazuję Sekretną Tabliczkę.
+Ryōshū westchnęła ciężko, jakby gadała do ściany, i niedbale rzuciła małą drewnianą tabliczkę temu, kto stał za nią.
+Na tabliczce, chyba z wysuszonego i wygładzonego bambusa, ktoś nabazgrał coś pędzlem.
+**Inny zając:** Kolejne polecenie, jak widzę.
+**Ryōshū:** Streść mi to sam. Pewnie znowu jakaś zwyczajna rzeź bez krzty zabawy.
+**Inny zając:** …A to co?
+Może o tych jej zwyczajach od dawna krążyły plotki.
+Tamten Heishou spotkał ją dziś po raz pierwszy, a jednak słowa o tym, że przy zabijaniu celów szuka zabawy, zamiast trzymać się poleceń, nie wzbudziły w nim żadnego zdziwienia.
+Bardziej ciekawiło go chyba, że Ryōshū trzyma w jednej ręce drewnianą tabliczkę i coś na niej zapisuje.
+**Ryōshū:** Hm. Nie twoja sprawa.
+**Inny zając:** …
+Jakby przyznając jej rację, Heishou szybko przestał się tym interesować i uważnie przyjrzał się temu, co mu rzuciła.
+Kiedy on będzie streszczał… my możemy zajrzeć, co też Ryōshū tam zapisuje.
+[Co za nuda. Już zabawniej jest pisać kronikę samej siebie.]
+[Dziełem sztuki, które ktoś przeczyta, to nie zostanie, ale któregoś dnia sama mogę do tego zajrzeć i powspominać.]
+[Hm… Najpierw opis tła.]
+[Wokół mnie trupy zwalone w góry. Wszędzie ślady cięć i krwi purpury.]
+**Ryōshū:** Hm… Rym.
+**Inny zając:** Co mówiłaś?
+**Ryōshū:** Nieważne.
+[Dobrze byłoby spisać to otoczenie, zanim obecne wspomnienia wyblakną.]
+[Tak. W pewnej chwili… stałam się bestią.]
+[Na pewno nieraz trafiały się chwile jak lśniące dzieła sztuki, a gdzieś mi się ulotniły. Złości mnie to niepomiernie.]
+[…Zdaje się, że pamiętam też, jak służyłam jakiemuś panu, ale chyba nie było to takie jak teraz.]
+[Obecny pan też mnie nie obchodzi… Zresztą, kiedykolwiek by to było, zmienia się tylko ten, kto trzyma moje cugle.]
+[Idę po prostu tam, dokąd prowadzą mnie cugle, i siekę albo odcinam to, co stoi mi na drodze.]
+[Dziś też tak było… i to, co napisano na tamtym strzępie bambusa, pewnie niczym się nie różni.]
+[Jedyną radością jest chyba szukanie przyjemności w ulotnym pięknie, które rozkwita w danej chwili.]
+[Ach, właśnie. Niedawno skrzyżowałam też miecz z innym Heishou.]
+[Poza nami, zającami, Heishou mają przecież jeszcze jedenaście gałęzi…]
+[Może obecny pan znów pokłócił się z jakimś innym panem. Tym lepiej. Niech szaleje dalej jak rozwydrzony gówniarz.]
+[Wtedy będzie choć odrobinę zabawniej.]
+[A gdyby tak tym, z którym się pokłócił, okazał się mój dawny pan… Hm. Trochę wyświechtana klisza, ale przeżyć to na własnej skórze, to znowu…]
+**Inny zając:** Ej.
+**Ryōshū:** …Akurat robiło się zabawnie, a ty wszystko psujesz.
+**Ryōshū:** Jeśli zatrzymałeś mój pędzel dla jakiejś bzdury…
+Najwyraźniej mocno się zezłościła; spojrzała na Heishou tak, jakby zaraz miała chwycić pędzel inaczej i wbić mu go w ciało, ale…
+tamten tylko obojętnie odwzajemnił jej zimne spojrzenie i pomachał tabliczką.
+**Inny zając:** Po prostu czas na skoki.
+**Ryōshū:** Tsk.
+Ryōshū może chciała zapisać także to, jak walczy.
+Bo Heishou nie potrzebują zbędnych wspomnień, które w każdej chwili mogą zwietrzeć.
+Ale w ferworze zadania nie da się spokojnie maczać pędzla w tuszu i pisać po tabliczce.
+**???:** Heishou! Wysłali Mao, Gałąź Mao!
+…Dlatego tym razem lepiej chyba popatrzeć na to na własne oczy.
+**Ryōshū:** …Oho.
+Oczy Ryōshū rozszerzają się, jakby zobaczyła coś osobliwego.
+A zaraz potem kąciki jej ust unoszą się w szelmowskim, rozbawionym uśmiechu.
+**Ryōshū:** Masz na sobie wytworne szaty.
+**Ryōshū:** Gdzieś już je widziałam?
+**???:** Hi, hiii!
+**???:** T-ty… ty jesteś…
+**Ryōshū:** Ja? Jestem Ryō…
+**Inny zając:** Rozum ci odjęło?
+**Inny zając:** Jesteśmy zającami.
+**Ryōshū:** …Tsk.
+**Inny zając:** Nie zadajemy sobie nawzajem pytań.
+**Inny zając:** Nie wiemy nawet, gdzie które z nas mieszka.
+**Inny zając:** Ale kiedy nadejdzie pora wyznaczona w poleceniu, zawsze zbiegamy się stadem.
+**Inny zając:** Zbieramy się, wykonujemy polecenie i rozpierzchamy się.
+**???:** Cholera… Gdybym tylko nie stracił prawa własności do wszystkich moich Heishou…
+**???:** Że też dałem się skusić na ten dziwny zakład i postawiłem nawet Heishou… Przecież Mao powinni…!
+**Ryōshū:** …Aha.
+Ryōshū krzyknęła krótko z radości, jakby dopiero teraz zrozumiała, co ją tak bawiło.
+**Ryōshū:** Coś mi świta we wspomnieniach… Był i taki pan, co?
+**Ryōshū:** Bez ryzyka… taka klisza.
+**???:** Z-zaraz! Ty… jeśli ty mnie znasz…!
+**Inny zając:** Haa… Nie. Nie zna cię.
+Gdy tamten chciał uczepić się jej nogawek, towarzysz Ryōshū westchnął i zastąpił mu drogę.
+Wiedział, że nie jest na tyle głupia, by zaprzepaścić zadanie… ale Heishou mają zasady, których muszą przestrzegać.
+**Inny zając:** Nie musimy wiedzieć ani nie wolno nam wiedzieć.
+**Inny zając:** Jesteśmy czarnymi bestiami.
+**Inny zając:** Nie znamy twarzy tych, których trzeba zapomnieć.
+**Ryōshū:** Ach… No tak, racja. Właśnie.
+Ktoś jej przerwał, kiedy się świetnie bawiła, a jednak zachowuje zaskakujący spokój.
+Wręcz… wygląda, jakby tak było nawet lepiej.
+…Tak, to pewnie dlatego.
+**Ryōshū:** My tylko rozbryzgujemy krew i rozpierzchamy się.
+Bo jej klisza dostaje właśnie kwestię, która ozdobi finał.
+**Ryōshū:** Ot… to głównie twoja wina, że zaufałeś bestii o czarnym łbie. Prawda?
+…Dlatego śmieje się tak radośnie.
 
 ## P10412 — N Corp. E.G.O:: Pogarda, Bojaźń
 
-**Komunikat** (*N Corp.*): *Simulation #66 Complete. All participating subjects, please stand by.*
-**Ryōshū** (*Nowe Koło Dziewięciu N Corp.*): Puff...
-The child draws a swift trace with her keen sword, flings the blood splatter from its blade, and pulls out a cigarette in a single, connecting motion that was just as honed and polished.
-Before her eyes lies a hill of torn flesh, an amalgamation of things once separate that has become completely unrecognizable as a whole.
-The gruesome sight is enough to make those with weak stomachs gag, but it does not seem to bother the child one bit.
-**Ryōshū:** A bit hackneyed, isn't it. The way it's stacked.
-... Perhaps she is critiquing it.
-**Yi Sang** (*Nowe Koło Dziewięciu N Corp.*): Hmmh. What a grisly vision this is.
-Footsteps approach from behind her.
-**Ryōshū:** What? Are you here for the T.S?
-**Yi Sang:** If, by T.S, you are referring to 'Training Simulation', then yes—I have indeed received an order. Yet, I must ask...
-**Yi Sang:** If the task is complete, why linger instead of activating the cleaning machine?
-**Ryōshū:** Need to let it rest and enjoy the luxury of taking in the results after the work is done.
-**Ryōshū:** Though, I guess one could argue that the process of creation isn't done until the machine has scrubbed it clean.
-**Yi Sang:** Harangue I will not on your perspective on art, yet I would prefer if you did not force viewership upon the unwilling.
+**Komunikat** (*N Corp.*): *Sześćdziesiąty szósty trening symulacyjny zakończony. Uprasza się obiekt badań o chwilę oczekiwania.*
+**Ryōshū** (*Nowe Koło Dziewięciu N Corp.*): Fuu…
+Strząsnąwszy z ostrza lepką krew, Ryōshū płynnym ruchem wyjęła papierosa i wsunęła go do ust.
+Przed nią piętrzył się stos mięsa, porozrywanego na tyle kawałków, że nie dało się już poznać, czym było.
+Komuś o słabszym żołądku na sam ten widok podeszłoby do gardła, ale ona w ogóle się tym nie przejmowała.
+**Ryōshū:** Ułożone trochę banalnie, co?
+…Może nawet podziwiała ten widok.
+**Yi Sang** (*Nowe Koło Dziewięciu N Corp.*): Hm. Ponury to krajobraz.
+Wtedy za jej plecami rozległy się kroki.
+**Ryōshū:** Co jest. Ty też jesteś obiektem T.S.?
+**Yi Sang:** Jeśli masz na myśli trening symulacyjny, to i ja przybyłem tu na polecenie…
+**Yi Sang:** Skoro się skończyło, czemu nie uruchomić od razu maszyny sprzątającej? Masz jakiś powód, by zwlekać?
+**Ryōshū:** Kiedy kończę pracę twórczą, uważam, że należy mi się chwila, by na nią spokojnie popatrzeć.
+**Ryōshū:** No, choć zwykle w takich rzeczach częścią dzieła jest też to, jak maszyna je rozkłada.
+**Yi Sang:** Nie zamierzam podważać twoich poglądów na sztukę… lecz czy mogłabyś nie zmuszać do oglądania kogoś, kogo to niezbyt bawi?
 **Ryōshū:** Hmf.
-The child... instead of dropping the cigarette and snuffing it out, she sizzled its tip on the red button on a wall, pushing it inward.
-Then, a large machine that resembled a vacuum came down and siphoned up the haphazardly stacked hill of flesh.
-**Ryōshū:** I had high hopes you'd be someone who's artistically inclined when I saw you put lead behind the backs of your comrades, but... you've been S.A.D.
-**Yi Sang:** ... Side effects of E.G.O Gear Corrosion, nothing more.
-The child shook her head with a disappointed sigh, but the other child only gave an unfazed response as he put down the old firearm that hung from his shoulder. Clearly, this wasn't the first time an interaction of this nature had occurred.
-The pair had been in more than a dozen battles together ever since they joined N Corp., but their relationship was mostly one-sided and aloof.
-The only times when they'd ever exchange words with one another was when the sword-carrying child would chat up the other.
-**Ryōshū:** Don't let it eat you up and spoil the fun. I'd like to taste it for as long as I can, heh.
-... Of course, it hardly seems that she's chatting him up as a friendly gesture.
-**Yi Sang:** The minced flesh tells a tale of an experiment beginning to take shape.
-**Ryōshū:** Ahh, that. The director's... flour dough experiment.
-**Yi Sang:** An experiment on Identities... to force upon the subjected person their counterpart from a different, parallel world.
-**Ryōshū:** Person? Hah, so those things were once human?
-**Yi Sang:** They must be.
-**Yi Sang:** The director would rather see me excluded from the experiment exploring the field of my own expertise... Learning is prohibited from me, even if I were to seek it. Of course, such things have long fallen out of my interest.
-**Ryōshū:** Whatever it ends up becoming... I hope they won't proudly present some unimaginative metamorphosis as their idea of a final product.
-**Ryōshū:** I'd like to see them try and make things like rats and mutts, non-human subjects, wear them. Yes, that'd make for a passable sight.
-**Yi Sang:** Hm... indeed, if Identities could be projected upon organisms with a high population and very little individual value... they could be utilized as weapons. Perhaps that is the director's vision.
+Zamiast zgasić papierosa o podłogę, Ryōshū zdusiła go, wkręcając w czerwony przycisk na ścianie.
+Zaraz potem pojawiło się coś w rodzaju olbrzymiego odkurzacza i wessało byle jak spiętrzone mięso.
+**Ryōshū:** Kiedy patrzyłam, jak pakujesz ołów w plecy swoich, myślałam, że masz choć trochę wyczucia. W.Z.
+**Yi Sang:** …To tylko Korozja od ekwipunku E.G.O.
+Ryōshū westchnęła i pokręciła głową, jakby spotkał ją wielki zawód, ale Yi Sang odpowiedział lekko, jak ktoś, kto słyszał to już do znudzenia, i ostrożnie oparł o podłogę stary karabin, który niósł na ramieniu.
+Odkąd trafili do N Corp., walczyli ramię w ramię już dobre kilkadziesiąt razy, a jednak, poza jedną stroną, wciąż trzymali się na dystans.
+Właściwie w ogóle ze sobą nie rozmawiali, chyba że to ona, ta z mieczem, zagadnęła pierwsza.
+**Ryōshū:** Uważaj, żeby cię nie pożarło, i zachowuj się rozsądnie. Tylko wtedy będę się mogła długo tą zabawą delektować. Heh.
+…Choć zagadywała go raczej nie po to, żeby się zaprzyjaźnić.
+**Yi Sang:** Sądząc po oddzielonych kawałkach mięsa, zaczynało to już nabierać jakiegoś kształtu.
+**Ryōshū:** Aaa. To. Ten eksperyment z ciastem, który prowadzi dyrektorka…
+**Yi Sang:** Eksperyment z Tożsamościami… Sprowadza się postać tej osoby z innego, równoległego świata i siłą nakłada ją na kogoś.
+**Ryōshū:** Osoby? Ha, czyli to były kiedyś ludzie?
+**Yi Sang:** Zapewne.
+**Yi Sang:** Choć niegdyś to była moja specjalność, dyrektorka odsunęła mnie od tego eksperymentu… Cóż. Choćbym chciał wiedzieć więcej, nie mam skąd się dowiedzieć. Teraz już mnie to nie interesuje.
+**Ryōshū:** Tak czy owak… Oby tylko nie wciskali mi jakiejś banalnej przemiany jako dzieła skończonego.
+**Ryōshū:** Żeby było na co popatrzeć, musieliby to nałożyć przynajmniej na szczury albo psy… na coś, co w ogóle nie przypomina człowieka.
+**Yi Sang:** Hm… Gdyby dało się to nałożyć na liczne i tanie stworzenia… można by tego użyć jako broni. Czy o to chodzi dyrektorce?
 …
-**Ryōshū:** So much for your "I.D.C" attitude. Your mind's racing.
-**Yi Sang:** ... A drivel, no more.
-**Yi Sang:** Were military enhancement the purpose of this endeavor, would not one find the use of mass-produced N Corp. armors and augmentations... or prosthetics significantly more practical?
-**Ryōshū:** Do you really think the director would employ imitative machine bodies like those? Just look at the kind of people we are assisting in battle.
-**Yi Sang:** ... I suppose they were quite happily hammering nails into all those who wore prosthetics. With greater intensity as of late...
-**Ryōshū:** Of course, the only reason I'm still here is that I can't get enough of carving beauty out of the vulgar, this awesome weapon and garb as my vestments.
-**Ryōshū:** I would've sliced this contemptuous building in half and left long ago had they tried to indoctrinate me into those clichéd fanatics' uninspired massacres.
-**Yi Sang:** ... An overbearing color has seeped into your verbiage.
-**Ryōshū:** Nonsense. I was always like this.
-**Yi Sang:** Hm. Remain wary of Corrosion, still.
-**Ryōshū:** Says you.
-A sharp alarm cuts through their dry exchange.
-**Komunikat:** *Commencing Training Simulation #67. Subjects of this training are Ryōshū, Yi Sang. This training will test the simultaneous participation of...*
-**Yi Sang:** ... The coinciding of our attendance is thus explained.
-**Ryōshū:** Time to get moving. Walk & cut.
-After the brief announcement, several lumps of flesh thudded to the ground from all directions.
-In some ways, they resembled unfinished, wet clay... and in others, melted half-puddles of humans. They quickly began to pursue the two children the moment their flesh hit the training room floor.
-They are results of utter, utter brutality... it wouldn't do any good to look too closely at them.
-**Yi Sang:** Remain wary of my... Corrosion. Nngh.
-**Yi Sang:** As you are my only ally in this chamber, it may be but an inevitable eventuality that my bullets shall fire at you.
-**Ryōshū:** Hah, you'd dare?
-The child leaped between each blast of gunfire, between shambling mounds of flesh as her golden sword sliced through them one by one.
-**Ryōshū:** Then... you're welcome to try. Pierce me if you can.
-**Yi Sang:** Ngh... I... I gave you fair warning of the... Corrosion.
-**Ryōshū:** I am unrivaled, unparalleled; every gaze that falls upon me trembles with awe.
-**Ryōshū:** Should you pierce me anyway... that would also constitute a certain aesthetic.
+**Ryōshū:** Niby N.I., a całkiem sprytnie kombinujesz.
+**Yi Sang:** …Bredziłem.
+**Yi Sang:** Przede wszystkim, jeśli chodzi o zwykłe zwiększenie liczebności wojska, wydajniej byłoby użyć masowo produkowanych zbroi N Corp., zabiegów wzmacniających… albo protez.
+**Ryōshū:** Przynajmniej takiego podrabianego mechanicznego ciała by nie użyli. Popatrz tylko, co wyprawiają ci, którzy nas wzywają do pomocy w walce.
+**Yi Sang:** …Wszystkich z protezami nabijali na gwoździe, w rzeczy samej. Ostatnio, zda się, coraz zajadlej…
+**Ryōshū:** No, ja tu siedzę dla przyjemności tworzenia czegoś pięknego z rzeczy nikczemnych za pomocą tej budzącej bojaźń broni i stroju.
+**Ryōshū:** Gdyby kazali mi duchem współuczestniczyć w rzezi urządzanej przez banalnych fanatyków, dawno bym przecięła ten pogardy godny budynek na pół i odeszła.
+**Yi Sang:** …Twój sposób mówienia stał się nieco władczy.
+**Ryōshū:** Śmieszne. Zawsze taka byłam.
+**Yi Sang:** Hm. Uważaj na Korozję.
+**Ryōshū:** Nie twoja sprawa.
+Pośród tej suchej wymiany zdań rozległ się ostry sygnał ostrzegawczy: piiip.
+**Komunikat:** *Rozpoczyna się sześćdziesiąty siódmy trening symulacyjny. Tym razem jednoczesna walka dwóch osób: Yi Sang, Ryōshū…*
+**Yi Sang:** …Dlatego wezwano nas o tej samej porze.
+**Ryōshū:** Czas się ruszyć, więc pogadamy przy cięciu.
+Ledwie komunikat się skończył, ze wszystkich stron z mlaskiem wyskoczyło coś jakby bryły mięsa.
+Coś jakby nie do końca ulepiona glina… a może raczej rozpuszczeni ludzie. Ledwie opadły na podłogę sali treningowej, rzuciły się na tych dwoje.
+Rezultaty były okrutne… więc lepiej nie przyglądać się im zbyt dokładnie.
+**Yi Sang:** Na moją Korozję też… uważaj. Kh.
+**Yi Sang:** Jesteś tu moją jedyną sojuszniczką, więc koniec końców… mogę cię zastrzelić.
+**Ryōshū:** Ha, ty?
+Pośród rozbrzmiewających raz po raz wystrzałów Ryōshū, z mieczem lśniącym złotem, zwinnie ścinała jedną bryłę mięsa po drugiej i mówiła:
+**Ryōshū:** Śmiałbyś… przebić mnie? No, spróbuj.
+**Yi Sang:** Na Korozję… kh, mówiłem przecież, uważaj.
+**Ryōshū:** Pośród wszystkich tych spojrzeń ja, otoczona bojaźnią, jestem jedyna w swoim rodzaju.
+**Ryōshū:** Gdybyś mnie przeszył… to też byłoby piękne.
 **Yi Sang:** …!
-The firearm-wielding child suddenly whips around and fires.
-The bullet flies true, aiming straight at the golden-garbed child's back.
-**Ryōshū:** ... Huh.
-But it fails to punch through.
-**Yi Sang:** This is...?
-The bullet was deflected by a translucent sphere that surrounded the sword-wielding child.
-**Yi Sang:** A defensive field of sorts... little did I know that this E.G.O gear carried such functions.
-**Ryōshū:** No idea. Never seen it before.
-**Yi Sang:** ... This may explain why we were to train together.
-**Ryōshū:** Knowing that this function exists is enough. Boring.
-**Ryōshū:** Shoot me again. I'm going to deflect your bullet right into that shithead over there.
-**Yi Sang:** The director must be once again deploying new technology to these gear... or, perhaps this is simply the consequence of our increased synchronization with them.
-**Ryōshū:** ... He's lost himself in his own world again. Hah.
-But she cared very little for such things. She continued to flurry and cut through the particularly aggressive flesh mounds, as the other child had put his gun down in favor of daydreaming.
-Maybe this wasn't the first time something like this has happened. Or, maybe she was simply glad to cut more; the child's sword did not come to a stop, and she did not complain.
-**Yi Sang:** The director's thoughts are difficult to parse... hm. Do you recall our visit to a village they called Calw?
-**Ryōshū:** ... Oh, the computer-obsessed little shit?
-**Ryōshū:** Sitting in her room in front of a computer for days on end... until the director showed her *something* to spark that fervor, I believe.
-**Yi Sang:** Indeed. She behaved as one Corroded, despite not having been assigned an E.G.O gear at all.
-**Yi Sang:** If this be not the consequences of Corrosion, then...
-**Yi Sang:** ... we would do well to be cautious. It is entirely possible that the director harbors a certain ulterior motive as we are cultivated like livestock.
-**Ryōshū:** Hah!
-The child cuts down another massive lump of flesh, the size of three people put together, and scoffs.
-**Ryōshū:** Hmph, and I'll welcome the attempt.
-Then, she continued...
-**Ryōshū:** It better be one creative betrayal. I deserve something more...
-**Ryōshū:** ... than a tired, clichéd backstabbing. Should I not be presented with one such demonstration, the director'll have to pay for such pathetic lack of originality.
-... her eyes glistening with both excitement and contempt.
+W tej samej chwili lufa karabinu Yi Sanga obróciła się gwałtownie i plunęła ogniem.
+Kula pomknęła prosto w plecy tej odzianej w złoto.
+**Ryōshū:** …Hę.
+Lecz nie przebiła jej ciała.
+**Yi Sang:** To…
+Bo nagle Ryōshū otoczyła półprzezroczysta kula i zatrzymała pocisk.
+**Yi Sang:** Jakaś tarcza… Ten ekwipunek E.G.O ma i taką funkcję?
+**Ryōshū:** Nie wiem. Też widzę to pierwszy raz.
+**Yi Sang:** …Czyżby po to kazano nam ćwiczyć razem?
+**Ryōshū:** Wiem już, że taka funkcja istnieje, i wystarczy. Nuda.
+**Ryōshū:** Strzelaj jeszcze. Następnym razem odbiję kulę i spróbuję zabić tamtego skurczybyka.
+**Yi Sang:** Czy to dyrektorka wciąż wypróbowuje na ekwipunku nowe techniki, czy też dzieje się tak, bo rośnie nasze zestrojenie z ekwipunkiem?
+**Ryōshū:** …Znowu się zamyśliłeś i bujasz w obłokach. Ha.
+“Co mnie to obchodzi”, rzuciła, wymachując mieczem, i dalej ścinała rzucające się na nich bryły mięsa, krążąc wokół zamyślonego Yi Sanga, który odłożył karabin.
+Może nie pierwszy raz się to zdarzało, a może po prostu cieszyła się, że będzie mogła ciąć więcej. Bez słowa skargi dalej wywijała mieczem.
+**Yi Sang:** Trudno pojąć zamysły dyrektorki… Hm. Pamiętasz, jak kiedyś pojechaliśmy do miasteczka Calw?
+**Ryōshū:** …Ach. Ten gnojek, co miał obsesję na punkcie szpikulców?
+**Ryōshū:** Całymi dniami siedział przed komputerem i nosa nie wyściubiał, a ledwie dyrektorka coś mu pokazała, dostał amoku i wybiegł, czy jakoś tak.
+**Yi Sang:** Choć nie dostał ekwipunku E.G.O, poruszał się, jakby dopadła go Korozja.
+**Yi Sang:** A jeśli to nie jest po prostu skutek Korozji…
+**Yi Sang:** Trzeba się mieć na baczności. Może dyrektorka hoduje nas w jakimś innym celu.
+**Ryōshū:** Ha!
+Ryōshū, która właśnie przecięła nawet wielką bryłę mięsa, sklejoną chyba z trzech ludzi, na te słowa prychnęła głośno, jakby to nie miało żadnego znaczenia.
+**Ryōshū:** Hmf, niech tylko spróbuje.
+I dodała:
+**Ryōshū:** To musi być świeży sposób. Skoro śmie zdradzić mnie samą…
+**Ryōshū:** Za marną zdradę będzie musiała osobno zapłacić za to, że pokazała mi się w tak nikczemnym świetle.
+Mówiąc to, błyskała oczami pełnymi żarliwego oczekiwania i pogardy.
 
 ## P10413 — Wędrowny szermierz z Hongyuan
 
-**Ryōshū** (*Hongyuan*): Start talking.
-**???** (*Ród Shi*): Mmph! Mmmmf!
-**Ryōshū:** ... Can't spill with your trap covered?
-**???:** *huff* What do you expect?! You taped my mouth shut—how was I supposed to talk?!
-**Ryōshū:** Beats me. Here in Hongyuan, you see it at least every 3 or 4 days—Folk who can make their voice heard without even using their mouths.
-**???:** That's because they've consumed Boluses!
-**Ryōshū:** You Shi sure are a bunch of talk-too-much bastards.
-**???:** Eeek?!
-**???:** I-I'm begging you, spare me! Just this once...
-**???:** I... I'll do anything. Anything! Please just don't kill me... I've already been resuscitated twice through the Life Insurance. Th-the third time might really melt my brain beyond the point of no return!
-**Ryōshū:** Hah... One of the most eminent families of Hongyuan, reduced to a pile of dogshit milksops...
-**Ryōshū:** S.Y.M.... Unless asked.
-**???:** ... Huh? Wha—
-**???:** That peculiar way of speech... Y-you... you're that Lin woman, aren't you?!
-**???:** That tramp from some inconsequential family who curried up favor with Daguanyuan a few years back, serving as a bodyguard even though you're not from any of the Four Great Houses.
-**Ryōshū:** ... Kitschy.
-**Ryōshū:** Even with a blade poised to slit your throat... still you run your tongue as if you've got a death wish.
-**Ryōshū:** But your words ring true. Can't say you're a complete fool.
-**Ryōshū:** You're not without aesthetic merit... Would be a waste to S.Y.N.C.
-**???:** S.Y.N—I... I've heard that one! It's something about snapping necks... W-wait, does that mean you're sparing me...?
-**???:** Gaaah!!
-**Ryōshū:** Your arms are flailing about. Disgusting.
-**Ryōshū:** Now spill—everything you know about the new Family Hierarch.
-**???:** *sob* ... What? H-how would *I* know...? She's not even from my family!
-**Ryōshū:** But you do know.
-**Ryōshū:** The Shi, Wang, Xue... All of you joined hands and threw your weight behind that scum in the Family Hierarch war.
-**???:** How did you—
-**Ryōshū:** You're not the only one who sings like a canary when *persuaded*.
-**???:** Khh... W-we had no other choice!
-**???:** The Jia Family would've seized the Hierarch's seat had we sat on our hands...! How could we possibly allow such a disgrace?!
-**???:** Besides... we were victims, too!
-**???:** True, we had a hand in her ascension, and yes, she did become the Hierarch in the end... But the moment she claimed the seat, she ignored every request we made!
-**Ryōshū:** ...?
-**???:** We only supported her because she'd promised to defer the land dues on our Hongyuan property... Yet as soon as the first Restructuring Day came after she became the Hierarch, she simply wiped the place out down to the last stone!
-**Ryōshū:** You people distrusted your own family and thought things would work out if you backed another. Serves you right.
-**???:** No, no! That's not it...
-**???:** I... I'm bound by the contract. I can't go into too much detail... But she was supposed to keep her word!
-**???:** For her to stab us behind our backs with such impunity... I'm certain it's more than just a simple change of heart...
-**???:** Th-this looks suspicious to me. E-even that soft-hearted fool you were a bodyguard to... yes, him!
-**???:** Even if he had become the Family Hierarch with his cloud-chasing daydream of "a peaceful Hongyuan," he wouldn't have been any diff—
-**Ryōshū:** Excessive pursuit of the kitsch... becomes grotesque and repulsive.
-**Ryōshū:** ... Since it's come to this... perhaps the Xue should be next on the list.
-**Ryōshū:** It's a risk, walking right into a tiger den to catch a tiger... But with what that blabbermouth said, I doubt they can turn a blind eye to this much longer.
-With no clues gained, I came down to the market square. Every structure around me creaked and cracked, shuffling about and rearranging themselves like building blocks.
-It seems the Restructuring Days are getting more frequent.
-The last Restructuring was but 3 days ago—not a week has passed and people are already free-falling through the air.
-Now there aren't even the telltale tremors anymore. Forget escape—everything just snaps into motion in a heartbeat.
-... So, the drizzle of people grew into a downpour.
-I'd heard for sure that Restructuring Days were a remnant of the old H Corp., locked in automated cycles. But not long after the new Family Hierarch ascended to the coveted seat, its behavior changed...
-... as though someone's hands were behind the wheel.
-Then that fool's idea may not have been a fool's errand, after all.
-The young master of the Jia Family who proclaimed that he would see the Restructuring Day gone the moment he ascends to the seat of the Family Hierarch.
-Back then, I'd brushed it off as the naive delusion of a sheltered young master...
-But in hindsight... it may be so that I did not entirely dislike the idea.
-Perhaps I saw an aesthetic quality within it.
-The upper class of Hongyuan, the so-called leaders of Daguanyuan, are expected to take lives with impunity and deploy whatever underhanded tactic they could conjure to come out on top...
-But he harbored this innocent, dreamy idea of saving those who'd fall to their meaningless deaths.
-I still don't understand it, but...
-... the way his memory keeps resurfacing... I suppose he left his mark on me. Must've been a rather fine work of art I'd kept by my side, that one.
-... I should've trained him harder, taught him how to defend himself better back when we were traveling to prepare for the first round of the Evaluation.
-I look up at Hongyuan's artificial sky with a hollow chuckle, catching glimpses of black bamboo hats amidst the pelting rain of people.
-Someone's sent the Zi branch after me.
-It seems that the leash-holding bluebloods have taken notice of the trail of bodies I've left behind in my search for the thread of clues. The thread that will bring me to the Family Hierarch.
-No one but that girl is of any interest to me in Hongyuan. Hmph, it is indeed true that those who care overmuch for their own lives tend to jump at their own shadows.
-Nevertheless, this is a decent opportunity. If I can trace this back to whoever it is that sent the Rats... maybe I can leverage the fact they came for my life to find another thread that should lead me to the Family Hierarch.
-That single thread is all I need.
-I have no wish to follow that fool's will, nor do I wish to become a blade of rebellion...
-... but Hongyuan's degradation has mutated it into a thing of such hideousness that it harbors not even a trace of beauty in its filth.
-Well...
-... going no further than to add another layer of critique to the pile with this long brush should be more to my temperament, anyway.
+**Ryōshū** (*Hongyuan*): Gadaj.
+**???** (*Ród Shi*): Mmm!!! Mmmhmm!!!
+**Ryōshū:** …Z zaklejoną gębą gadać nie umiesz, co?
+**???:** Puah! No pewnie, że nie!! Jak mam mówić, jak mi zakleiłaś usta taśmą?!
+**Ryōshū:** Bo ja wiem. W Hongyuan co trzy, cztery dni widuje się takich, co mówią bez otwierania ust.
+**???:** To ci, co łyknęli takie pigułki…
+**Ryōshū:** Wszyscy z rodu Shi mają długie jęzory…
+**???:** Hiii?!
+**???:** Ł-łaski, błagam. Łaski! Daruj mi ten jeden raz…
+**???:** Z-zrobię wszystko, tylko mnie nie zabijaj… Już dwa razy umarłem i mnie wskrzeszono. Za t-trzecim razem nie wiadomo, ile mózgu mi się roztopi!!!
+**Ryōshū:** Ha… Jak to się stało, że ród, który nieźle sobie radził, zszedł na takie psy?
+**Ryōshū:** O. N. P.… B. P. Z. G.
+**???:** …Co ty gadasz, co?
+**???:** Te dziwne skróty… T-ty… jesteś ta z rodu Lin?
+**???:** Ta, co parę lat temu przyczepiła się do Daguanyuan, niby jako straż przyboczna, choć jej klan nie należy nawet do czterech wielkich rodów…
+**Ryōshū:** …Kicz.
+**Ryōshū:** Ktoś stoi przed tobą z mieczem i mógłby poderżnąć ci gardło, a ty jak gdyby nigdy nic pleciesz rzeczy, za które łatwo zginąć…
+**Ryōshū:** Ale mówisz do rzeczy, więc trudno cię uznać za skończonego głupca.
+**Ryōshū:** Ma to wartość estetyczną… Szkoda by było na U. K.
+**???:** U… t-to to, prawda? Ukręcić kark… Czyli d-darujesz mi…
+**???:** Aaagh!
+**Ryōshū:** Jak tak wymachujesz rękami, to mnie mdli.
+**Ryōshū:** Wyśpiewaj wszystko, co wiesz o nowej głowie rodu.
+**???:** Hyyy… Co? S-skąd mam to wiedzieć… Ona nawet nie jest z mojego rodu…
+**Ryōshū:** Wiesz.
+**Ryōshū:** Wy. Ród Shi, ród Wang, ród Xue. W wojnie o schedę rodu wszyscy razem podaliście sobie ręce i wynieśliście jedną osobę.
+**???:** Skąd ty…?
+**Ryōshū:** Nie ty jeden jesteś papla.
+**???:** Khh… N-no, nie mieliśmy wyjścia!
+**???:** Jakbyśmy siedzieli z założonymi rękami, ród Jia znowu bez trudu zgarnąłby stołek głowy rodu… Jak mieliśmy na to patrzeć?
+**???:** A poza tym… my też zostaliśmy wykiwani.
+**???:** Owszem, to my ją wynieśliśmy na stołek głowy rodu i tak się faktycznie stało, ale ledwo na nim usiadła, przestała nas w ogóle słuchać!
+**Ryōshū:** …?
+**???:** Pomogliśmy jej tylko dlatego, że obiecała odroczyć spłatę za grunt pod nasze zakłady w Hongyuan… a ona, ledwo przyszedł Dzień Przebudowy, po prostu wszystko zrównała z ziemią, rozumiesz?
+**Ryōshū:** Sami sobie we własnych domach nie ufacie, a pchacie na górę kogoś z obcego rodu. Nic dziwnego, że tak to się kończy.
+**???:** Nie, nie! To nie tak…
+**???:** S-szczegółów nie mogę zdradzić, bo jest kontrakt… ale ona musiała dotrzymać danego nam słowa.
+**???:** Skoro tak się zachowuje, to nie może być zwykła zmiana zdania…
+**???:** C-coś mi tu śmierdzi. No właśnie, ten… ten mięczak, którego pilnowałaś!
+**???:** Gdyby nawet ten, co bredził o jakimś dziwacznym ‘spokojnym Hongyuan’, został głową rodu, to pewnie-
+**Ryōshū:** Przesadna pogoń za kiczem w pewnej chwili… staje się niesmaczna.
+**Ryōshū:** …Skoro tak, to chyba pora przyjrzeć się rodowi Xue.
+**Ryōshū:** To jak wchodzić do tygrysiej jamy, żeby złapać tygrysa… ale sądząc po tym, co wypaplał ten gaduła, oni też nie mogą dłużej udawać, że nic nie wiedzą.
+Gdy bez większego łupu zeszłam na targowisko, budynki dookoła trzeszczały i przesuwały się to tu, to tam.
+Dni Przebudowy zdarzają się coraz częściej.
+Zdaje się, że pokoje przestawiano zaledwie trzy dni temu, a nie minął nawet tydzień i znów z nieba spadają ludzie.
+Teraz nie ma już nawet żadnych zwiastunów, wszystko w mgnieniu oka rusza z łoskotem, więc nie zostaje ani chwila na ucieczkę.
+…Dzięki temu deszcz ludzi z kapuśniaczka zmienił się w ulewę.
+Wyraźnie słyszałam, że Dni Przebudowy to pozostałość po dawnej H Corp. i działają same z siebie, a skoro ledwo nastała nowa głowa rodu, zrobiło się tak…
+To chyba w pełni zamierzone.
+W takim razie to, o czym mówił tamten, mogło być naprawdę wykonalne.
+Ten romantyk z rodu Jia, który mówił, że jeśli zostanie głową rodu, najpierw chciałby sprawić, żeby Dni Przebudowy zniknęły.
+Myślałam wtedy, że to paniczowi odbiło od tych urojeń, ale…
+Teraz, gdy o tym myślę, chyba nie było mi to tak całkiem nie w smak.
+Może odnalazłam w tym coś estetycznego.
+Wysoko postawieni w Hongyuan, w Daguanyuan, mają przecież zabijać jak gdyby nigdy nic i bezczelnie uciekać się do wszelkich intryg i podstępów…
+A on zamiast tego miał romantyczne marzenie, żeby ratować tych, którzy spadają na złamanie karku.
+Choć wciąż tego nie rozumiem.
+Skoro ciągle mi się to przypomina, chyba jednak się tym zaraziłam. Najwyraźniej miałam przy sobie całkiem niezłe dzieło.
+…Trzeba go było jednak lepiej nauczyć walki, kiedy krążyliśmy po mieście, szykując się do pierwszego etapu próby.
+Kiedy z pustym śmiechem spoglądam w ciasne sztuczne niebo Hongyuan, między rozpryskującymi się kroplami ludzkiego deszczu widzę czarne słomkowe kapelusze.
+Wypuścili Gałąź Zi.
+Zabijam jednego po drugim, szukając nici, która zaprowadzi mnie do głowy rodu, więc dostojni państwo, którzy trzymają cugle, chyba też zaczęli mnie zauważać.
+W całym tym Hongyuan obchodzi mnie tylko jedna osoba, ale cóż, kto trzęsie się o własną skórę, ten najwyraźniej sam się zdradza.
+Niezła okazja. Jeśli pójdę w górę po śladach tego, kto spuścił na mnie Heishou, to pod pretekstem, że czyhano na moje życie, może zdobędę kolejną nić prowadzącą do głowy rodu.
+Wystarczy jedna taka nić.
+Nie mam ochoty ani podejmować jego ostatniej woli, ani zostać ostrzem przewrotu, ale…
+dzisiejszy Hongyuan stał się marnym gniotem, w którego szpetocie nie da się nawet znaleźć piękna.
+Cóż…
+Bardziej w moim stylu będzie chyba dorzucać krytyczne uwagi do tego dzieła tym długim pędzlem.
 
 ## P10414 — Lobotomy E.G.O:: Ulotna Woń i Samotność
 
 It was an unremarkable sort of day—if one could call it that—when even the Agents of the Upper Layer had been mobilized to suppress and return Alriune to its containment unit.
 With the Control Team left hollowed out, the child had been saddled with managing the Abnormalities assigned to the department.
-**Ryōshū** (*Pracownik Zespołu Socjalnego*): P.M.P.C.
+**Ryōshū** (*Agent Zespołu Socjalnego*): P.M.P.C.
 As soon as she stepped into the Old Lady's containment unit, the child sat reclining in a chair and crossed her legs, unfiltered complaints spilling out of her mouth.
 All day long, she'd been tasked with doing Managerial Work on Alriune to extract its E.G.O gear...
 ... and she failed. That's three times already—seven, actually, by the manager's yardstick—that she'd allowed Alriune to escape under her watch today alone.
@@ -723,7 +723,7 @@ It goes without saying that her troves of tales also include the secret stories 
 Just a coincidence, perhaps. Or is it inevitability?
 For the first time, the Old Lady brought up a tale of an Abnormality—an entity that the child knew all too well.
 **Stara kobieta:** *Oh, Alriune, the lovely one; a doll who yearned to be human.*
-**Ryōshū:** ...?
+**Ryōshū:** …?
 **Ryōshū:** Know something about that rabid thing?
 A flicker of surprise crosses the child's face as she voices her question, but the answer, in all likelihood, won't be hers to hear.
 The Old Lady, you see, doesn't speak *to you*. She merely speaks, spinning her tales and making her loneliness known.
@@ -1019,7 +1019,7 @@ Every so often, a shockwave erupted amid her kicks and tore through the store. I
 **Dubois:** Uh... well, I was going by the fact that you work here at Grand Magasin Sisyphe... You're one of the staff, aren't you?
 **Dubois:** So I figured your equipment would use N Corp.'s Singularity... or at least have some patented tech worked into it. That's why I asked...
 **Ryōshū:** S.O.D.A.
-**Dubois:** ...?
+**Dubois:** …?
 **Ryōshū:** "Such outlandish drivel, astonishing," N.C.
 **Ryōshū:** But enough of that. Stop being a nuisance and move out of the way.
 **Ryōshū:** Need to land a proper kick to take them out—the reds have hides as tough as old boots.

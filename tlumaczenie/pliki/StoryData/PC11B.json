@@ -1,0 +1,159 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wokół latarni było więcej Sea Terrorów, niż się spodziewaliśmy, ale…",
+      "kr_sha256": "271944e247b11c6009b023695ea595eefee96d793ef8710e1f377492ef837602",
+      "en_sha256": "2023014ce347fe5534d524876ca68e6d67276e7a2981c1984d949f371b496a28"
+    },
+    "dataList[id=10].content": {
+      "pl": "Aaaaa! Podłoga, podłoga się zawaliła!",
+      "kr_sha256": "c60af7e7c9832b24d0b5cb81a16626b79a20dff8e856b72c5c1f3967b4c11af0",
+      "en_sha256": "86f774ba0b6d022b9a5d25c8c08cb87ac4f938024f77fea27708564a26ceace4"
+    },
+    "dataList[id=11].content": {
+      "pl": "<C-co się dzieje?>",
+      "kr_sha256": "7cdf0701f92af94e7b27e6d56c24ebaddddc8918e14d7fe501abf8e2a6e5c9ed",
+      "en_sha256": "44c57a19a4346d78c8019be4ee9311e66ee2dccfc778f1728d24aa6c709dcf3a"
+    },
+    "dataList[id=12].content": {
+      "pl": "Coś… uderzyło w Oko Iberii…",
+      "kr_sha256": "2bb25421a01a9fbf4e41c179b2a418f20c98f3e778d6b4bef99849337cbf7aa6",
+      "en_sha256": "c510b4bb99b69ea592a9e5d7445643fc42338cc1c31ee7b38d274fa804640ff9"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Zdaje się, że to, co wzbija tam w dole pióropusze piany.",
+      "kr_sha256": "1412d93fa92176c9d1c7344f62d3fa56fcd8a98df90c4f1d98ed21ece7f4becb",
+      "en_sha256": "f48f558feb1c9ed23adc6f5f8b205719bd87a0f59178560d7d19da40ac400d3e"
+    },
+    "dataList[id=14].content": {
+      "pl": "I… znowu nadciąga.",
+      "kr_sha256": "a8cfaed08e8b7b3cbfb1005de61e87eef277f2fe05a04ab9c6d5393d7650b2fd",
+      "en_sha256": "3762dec106de45371f54b746f23e47ac2cd0b639849a3943a7729d75fa813091"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tak jak mówił Yi Sang, przez wyrwę w zewnętrznym murze widać było kogoś, kto na czymś czarnym jak smoła pędził prosto na latarnię.",
+      "kr_sha256": "4632accc4db4921a5bd42549d182f0d6176bc7952ccd679dad756e051cd224cb",
+      "en_sha256": "7cac4ccbc3955e8cfc2b435138605b442bdd03c4627e430482505a76a80a6636"
+    },
+    "dataList[id=16].content": {
+      "pl": "Wyglądał… zupełnie jak ci rycerze z zachodniej części Miasta, o których Don Quixote nam opowiadała, aż uszy więdły.",
+      "kr_sha256": "0aca1fff0ef2fbc251e44ec64b4056775434a496754d45d6280da6c5b7bf285b",
+      "en_sha256": "917918c48bb68de90ba54dd7f77a2c86a8010ecfdcf4f62cb1a9277ce735dd15"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jeśli tak dalej pójdzie, latarnia się zawali.",
+      "kr_sha256": "3ee8b13430848ef643f30beea344c0d88b3e53f0b3a8cf67d38a6d20eaac7ef7",
+      "en_sha256": "7eef2faa6653394489c8ba9070d474e7728867b7480b6d0e4ac5582c6c52f254"
+    },
+    "dataList[id=18].content": {
+      "pl": "<…Nie ma wyjścia. Trzeba go powstrzymać.>",
+      "kr_sha256": "fc8854adbff7423aae65b5cf314178c40b494bfc01c2ce3f8f65081586c1d6e7",
+      "en_sha256": "ec6905f62eb112988f1687712db0a09b60c4c5a1ba2237a5b33bb7cde06b9f20"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Faust zostaje, a reszta schodzi ze mną na dół i…>",
+      "kr_sha256": "c921f43b539a3e80b77be1fd5da4612cfda3fadfc023e175eb8ae1de200b9254",
+      "en_sha256": "552972b50f656e498024c5f2a5fade70dab1e7a2b7ca12da419a7cdd20bf4f6f"
+    },
+    "dataList[id=1].content": {
+      "pl": "dzięki wąskim przejściom i lampie Irene, która podobno paraliżuje ich układ nerwowy, poszło nam z nimi nieco łatwiej.",
+      "kr_sha256": "379a58e86c01981480cafd85c10513059566ab395154c949f280238a1f9d1c7a",
+      "en_sha256": "0ed035d5e12cae5907464b16ea6aea0f85cb5d40c4a9228ce2c023275db32025"
+    },
+    "dataList[id=20].content": {
+      "pl": "Naprawa latarni… jest prawie skończona. Wystarczy trochę poprawek i znowu zaświeci.",
+      "kr_sha256": "e87a29a872d37340f7e0c41a5d281b96e52e40123e9cc7a3a831cfcef11c77e4",
+      "en_sha256": "69d9b3713a79d95fe5a124e480cbd7255875544c4d8b15e9d960befdb77f130e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Z tym sama sobie poradzę. Ja zostanę.",
+      "kr_sha256": "ec79d6228029f35b6f25a26bec86c8f1a73376023a1e30f8c5f1916dd05a91d1",
+      "en_sha256": "65d996c493a37e1042f9650786a73f6d2d9dcbfe665c74624668bb602a7f3c12"
+    },
+    "dataList[id=22].content": {
+      "pl": "Czy nie lepiej jednak zostawić to w rękach specjalistki? Właściwych ludzi, takich jak Faust, należy rozmieszczać na właściwych miejscach…",
+      "kr_sha256": "635b7095c9451c7fb38fe8a6bc69028c1ab15f686443ac82a5f1208119fcbff7",
+      "en_sha256": "a239dec0f4c9285cebeb5cefa67722118754a3d0deb9375d4ffb282d41b12b4f"
+    },
+    "dataList[id=23].content": {
+      "pl": "Czytałam o tym Seabornie w książkach.",
+      "kr_sha256": "b227ee369db551a4aca11a5937320e6e575c32deb058bb669fe735704eb57af0",
+      "en_sha256": "90bb2ab8850cb95763f6dbf2d83377ddda5be643d02065aa347283c8d4a1beaf"
+    },
+    "dataList[id=24].content": {
+      "pl": "W pewnej baśni, w pewnej legendzie zwą go Ostatnim Rycerzem. Jeśli te opowieści są prawdziwe… będziecie musieli walczyć ze wszystkich sił.",
+      "kr_sha256": "20cf632d01d24fad129a1ebda330b64f75b47a619f884f583cde303f929c2f33",
+      "en_sha256": "e64df879f638181638557972d855b09df91ad652022370f539f02a6fdfab0ab1"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ty naprawdę… Jak trafisz do Inkwizycji, to przez parę dni stamtąd nie wyjdziesz, zapamiętaj.",
+      "kr_sha256": "dbb911dedd75e6d59c9ea59a1dbe6994163320b774eb541310731dc003fd0684",
+      "en_sha256": "453803ca4ce17fdcbac69e736598bb29c1a01c25ba72b5cae7dd72459c61b2b9"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Co pan postanowi, Kierowniku?",
+      "kr_sha256": "431c41060c6607009260e9f7245f5611b8d578f113782b8e154aa80e11d616c0",
+      "en_sha256": "6c6eb3e54fb9d1c24d37841e54cc593143e08a5b6bf7c90b4edb2622ab54292b"
+    },
+    "dataList[id=27].content": {
+      "pl": "<Latarnię zostawiamy Mayors, a my idziemy wszystkimi siłami. Teraz najważniejsze, żeby powstrzymać tego rycerza.>",
+      "kr_sha256": "118ebc4f1e971fed3747f06ca6882c3d97eb5909a84e191f9c4668ceece50e34",
+      "en_sha256": "3c811619010e728823d4add72576b92ce0a845913d1d3fe5c412ebeb63aff6c0"
+    },
+    "dataList[id=28].content": {
+      "pl": "Za rycerzem, który wzniósł włócznię, piętrzą się fale.",
+      "kr_sha256": "86aef121dc6dc127a6acab4c3c024784b9ff37edd8e3885f86b78b783675e04e",
+      "en_sha256": "83ddfa03a2091435b74df5222ea55cb46c439f79380655be451fcd26dd9678df"
+    },
+    "dataList[id=29].content": {
+      "pl": "Bronić mamy latarni, która lada chwila może się zawalić.",
+      "kr_sha256": "3f05fcf5e87fd9f494d6c3ed46c2cd00d736ac6857ede289120040c6ec12e854",
+      "en_sha256": "e7e7458716f133e75c6dff9cfab2b75549ca434992b2cc2ebfa7a42d0f99143a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Sterownia, do której dotarliśmy, w przeciwieństwie do zewnętrznych murów nie była poważnie zniszczona…",
+      "kr_sha256": "e25ca0d18cf6c364e6e9d51b9239def68019b55878de86f21c601ded089998ce",
+      "en_sha256": "968d0183a76f7202f9e873c7305e9a6c51f3dfe1db01bdae2d3e68dcbf2a6b5b"
+    },
+    "dataList[id=30].content": {
+      "pl": "Przeczuwam, że to będzie ciężka walka, a koń rycerza tnie morze i zbliża się na wyciągnięcie ręki.",
+      "kr_sha256": "c56580236e5285361d6d027e1fb8758a1fa180cbe98238cbd618800cd133ab26",
+      "en_sha256": "10559bb5c22cdabb6ec3e5596b9a0017c1060a29468c4ded83a1cb0e67939757"
+    },
+    "dataList[id=3].content": {
+      "pl": "i wkrótce usłyszeliśmy od Faust dobrą wieść, że naprawa nie potrwa długo.",
+      "kr_sha256": "1cb57552e58dac87a38c0bc214c81adb53e6ef14720bfc71860f74e21834185e",
+      "en_sha256": "026e1ec27c437bcfad0fd5dbb4ee6b8b1314d55e41d5e96a5cd4e64fc419889b"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tak jak mówił pan Yi Sang, w środku prawie nic nie jest uszkodzone. Całe szczęście.",
+      "kr_sha256": "988c9d9ac5ba51214743d63e10983ca708a411f7b1cc39f276ae72d9fee811eb",
+      "en_sha256": "2c1781098525d1a70390cde6b2bfd0569e5adc52ac66659b7fd4bb91988544aa"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jak postępy, panno Faust?",
+      "kr_sha256": "a0a752cd63d75e32543d992aa1bd4c7046d5af287c68eff8269adb34e4181748",
+      "en_sha256": "f91b1b1ef76d0a2b14e6fa5cdd4102414744002f53ed2998365ef34daf4553d3"
+    },
+    "dataList[id=6].content": {
+      "pl": "To już ostatni etap. Lepiej zacząć szykować się do wyjścia.",
+      "kr_sha256": "0b1f71c5205a2de8f28a847b7d988969b44e0b0fb5847e889c5098b83810473d",
+      "en_sha256": "d3d2dba314e8880232baa325a9f0648bc895c5d4407f588c715db2915ed07b64"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wyślę wiadomość do Doktora! W takim razie… ach!",
+      "kr_sha256": "780dc7c2b125c4f2720bed44908cca7c7bdab980314140e568f4e577cf72de5c",
+      "en_sha256": "69d6d493eb392ac35fc9ca79ade14abcf8be4d45599caa2bb6872afef02b96d0"
+    },
+    "dataList[id=8].content": {
+      "pl": "Huk, wstrząs i lawina sypiących się odłamków.",
+      "kr_sha256": "6daf2ae60a53d6dd5c582e6cd1e2ec8a264e2e64ff37e76894a32d11d1e7bdaa",
+      "en_sha256": "26200e921a903adfe3b61a6d6f61c81fc2eb1a3d86f90c3853fc23656df04b19"
+    },
+    "dataList[id=9].content": {
+      "pl": "Od tego potężnego uderzenia podłoga w i tak już starej latarni nagle się zapadła.",
+      "kr_sha256": "00a98fd11d0b6b6007ab935d62197960b8a160f84709135cc9ed3a10bf680035",
+      "en_sha256": "e19b19a0191f7de357609c4aa4cb46add89d5a43a0f1a59c2e8c201744150be0"
+    }
+  }
+}

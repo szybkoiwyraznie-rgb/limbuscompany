@@ -1,0 +1,124 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Cholera… Niewiele brakowało…",
+      "kr_sha256": "7f08040f9520b05fab2e74ce59ea971c6a5036de6173bc91f54f209adf836263",
+      "en_sha256": "f6ab5bf5cb8cc231db4f291fc92a36a1b35545b8c00907d2cf3bfd3d64962f50"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Matko… Ojcze…",
+      "kr_sha256": "18a33b189a355b39ee9c3a01c093cac12bded83d9f83211b702bb6dbcc111493",
+      "en_sha256": "8c21f6747c5ef054a0c7a465e57c7dd710a09b1fd288ffc38fe4750c53eb29e4"
+    },
+    "dataList[id=11].content": {
+      "pl": "I czy w Daguanyuan, które w ten sposób zbuduje Jia Yuanchun, będzie więcej ludzi z H Corp.… czy z Q Corp.?",
+      "kr_sha256": "51927476be910957dc8f3cb38bec8133bd1f70acf740291eff43e7ee29f4dbb2",
+      "en_sha256": "f31832364202d7615ce71bca73206d2c84118a03fe281a506f6c9cfa7cbf25b3"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Rozumiem, co chcesz powiedzieć.",
+      "kr_sha256": "19e5acd3cc881b695da27c2614710931e415da099c3d38f0986d40760c809ab8",
+      "en_sha256": "64ea955991a2f1381a95511e53e916644aa20ae7887cf861fe10953925bdf438"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ale skąd mam wiedzieć, że mogę ci ufać? Czy ty nie zechcesz nas wykorzystać tak samo jak ona?",
+      "kr_sha256": "1175c345aa6c364a3e0cb646b514e79c39ca78c3e5743489584895673b6faabe",
+      "en_sha256": "ad9d0d7d645983842d1dcec01e89a20f09193b2e5c7ae05ef5b16e2999c20a7b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Co do tego miejsca, gdzie są twoi rodzice, które ci się przed chwilą wymknęło.",
+      "kr_sha256": "56ef1257acef29f6e18b1188b0ac9a27e6be424a8642dd4b61b31bdc519aafff",
+      "en_sha256": "8effd8b7f6bbf0a380887bee84ce4bd746e48fd6e3d3d06be908eef70b765114"
+    },
+    "dataList[id=15].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak naprawdę już dawno wysłałam Heishou i znam całe położenie. Tylko nie było śladu, że twoi rodzice brali w tym udział, więc zostawiłam ich w spokoju.",
+      "kr_sha256": "22c216814930e82257889fe89d5190324f81600a34320f3aece3a757754c7b34",
+      "en_sha256": "155efb73de133ea236cea7549fd136421ac01a46d91cfd050367824ea9df784b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Czy to… naprawdę prawda?",
+      "kr_sha256": "755c601c48f191a1820124e8b2214c5cbb81c08ec4e9b2422254625025317368",
+      "en_sha256": "c0c9747975a5169b5aead2cc630ca2629c28d34fba241a388e179f4a0dbde9ff"
+    },
+    "dataList[id=18].content": {
+      "pl": "Za kogo ty masz głowę rodu? Choćby siostra Yuanchun nie wiem jak mnie przytłaczała, rozkazywanie Heishou to moje wyłączne prawo.",
+      "kr_sha256": "ba17355eb5c8921f70c0ae49cdca471ccd12a2b7f1106bc880797d0f3c2b9955",
+      "en_sha256": "5561329ad0053e4b8a39cd977a77aabf2ed728d44d780cbb7278e345343dda22"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ja… myślałem, że zabierasz każdego, kto nosi nazwisko Shi, bez względu na wszystko…",
+      "kr_sha256": "7a0e64dc74433e2ca5b4304ce51de1327d77c05fda2fd5258c95029e076a5e86",
+      "en_sha256": "a94de871386649a2e196fd7296e6d8b4a4ddfe4584587bae7100339ac742cd02"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Wyobrażałeś sobie kiedyś, co będzie, jeśli siostra Yuanchun przejmie dowodzenie nad Hongyuan?",
+      "kr_sha256": "fec7cfa542a4dec7e7bca159f73df78a089968573493073b94f13858499e794b",
+      "en_sha256": "6b8773cb635bb627394fe8f638929a157943d3db62f04fc75dfafd09f7b3a938"
+    },
+    "dataList[id=20].content": {
+      "pl": "Sam przecież przed chwilą mówiłeś. Że trzeba dbać o tych, którzy są z tobą.",
+      "kr_sha256": "c645bd6c828168773c0941b1f7702cfe7217a379a837fb57a94de4ba4e225758",
+      "en_sha256": "9e1679c8590de45fd42bf97dab5779197b92e9e9632b41b6ccb2095658510877"
+    },
+    "dataList[id=21].content": {
+      "pl": "I tak nie mam w tej H Corp. wielu sprzymierzeńców, po co miałabym gnębić jeszcze niewinnych i sama ich sobie odbierać?",
+      "kr_sha256": "1b5799e0fa97f8373ca2dc30f887682abe843fd8841cd1cc8c5b07581dce8c5b",
+      "en_sha256": "c9cfa1624a90e5d42f2970f8669594e24456c84d9f4385b7cdf4d03cb576b5d4"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ja przynajmniej nie mam takiego zamiaru.",
+      "kr_sha256": "731111ed9de7ec1dda8499fa5b2498359d386a6f50745c8b3012333e09673c07",
+      "en_sha256": "d0016dd9a8de38f59a0ef383725573ad2afb1af44f8d966d7d8313d9d28f0612"
+    },
+    "dataList[id=23].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=2].content": {
+      "pl": "Teraz dla pozoru uzna tarcia z zarządem i będzie chciała je wynagrodzić…",
+      "kr_sha256": "4ce96095d31c47380809a1f559c8b93366c5285b92e99b33435f5ef06a40ac5a",
+      "en_sha256": "de41a4aefb169f6b9656669986bdcf013817f9dbd953dc2ca45304814f0c9018"
+    },
+    "dataList[id=3].content": {
+      "pl": "ale wkrótce ludzie z różnych Gniazd jeden po drugim zajmą stanowiska pod pozorem doradztwa.",
+      "kr_sha256": "405d1c17294272eef19058ca94be86770322c17ae2ef836e7fdbb6d130a8e6ed",
+      "en_sha256": "49a01a73a9965cdcd6da0ee27f4f87f79e93414942786824909908b6e0c79850"
+    },
+    "dataList[id=4].content": {
+      "pl": "Najpierw po kolei wyrzucą z miejsc małe rody i klany…",
+      "kr_sha256": "4b4dc2a8d65c41d25f99fd7947f0c47d41d0f88403550ca0aea83ecdd6011c3a",
+      "en_sha256": "fd794f95d549e2c1a63cf8e7ca697552df804bc994643562d403b78c7ebff9ff"
+    },
+    "dataList[id=5].content": {
+      "pl": "A ty wtedy też powiesz to samo.",
+      "kr_sha256": "1ae83d6ab5a83003a06db43d170669938cccbc3cc4c54970b1e8118bfbb45606",
+      "en_sha256": "2e2ac672106c115f78a6f89c4f4fd8388d42c7345f33b60b72a1566535e0cd79"
+    },
+    "dataList[id=6].content": {
+      "pl": "“Niewiele brakowało”.",
+      "kr_sha256": "4dd9e83c3e1fe053284eee45f833aed87eed2775c9d860e9fa700530cc6f7162",
+      "en_sha256": "5d12aec3e20b969c458d33a49e04deeaf7a236448b4c9d4a2b2ae2d2070260ea"
+    },
+    "dataList[id=7].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Sam dobrze wiesz. Twojej rodziny szybko nie wypuszczą.",
+      "kr_sha256": "db627a43f478778ee5a11458d793bfd185668636a93fbfeb09d3aed0b03f91bd",
+      "en_sha256": "28d5e9986ce8b3b6fcdfdde0c7ffce8615e42fc4465e0944a9c6d1dcdc62e5a7"
+    },
+    "dataList[id=9].content": {
+      "pl": "Pewnie narozrabiali, licząc na siostrę Yuanchun, ale ona już dawno obcięła wszystkie ogony, które dałoby się powiązać ze zdradą.",
+      "kr_sha256": "b85b74d0b5540e7b3cc942857ccbab1c42ac6d38b1b49a8a726c192e19794b02",
+      "en_sha256": "766a63fa24252ee116460986f1f35fec82b33ff56f41b36736bb157f280ae2e2"
+    }
+  }
+}

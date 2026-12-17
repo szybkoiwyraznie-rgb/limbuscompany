@@ -1,0 +1,114 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Najszybciej do świątyni Tiekan dojdziemy właśnie tędy.",
+      "kr_sha256": "9826b0b067a665004e1528151c93d31eaedc3dd949045b2be9aea56481ba2b1e",
+      "en_sha256": "3b6243aeece107e062342a74ce171efe71a44f69587b44edacd9ed7c33db8b38"
+    },
+    "dataList[id=10].content": {
+      "pl": "Naiwna.",
+      "kr_sha256": "8888afe4da57e51883e40691c01a8c1c49c8541e1e5c8f6a498f9bf47700735c",
+      "en_sha256": "09bfdc5c1dc9f1d5759ab1cc462a8d4aae5f21e599ee2f65a90dee1b79ae1876"
+    },
+    "dataList[id=11].content": {
+      "pl": "Do Daguanyuan ciągną już na wyścigi niezliczone frakcje.",
+      "kr_sha256": "585a08a6687e4fce4efc0fbb44599eca2fd02a2e4fd715f458a129ec1797e6b6",
+      "en_sha256": "0bd0f6289c630bec20e1e07a402987796406322e18edb5828f0e0319f7baea10"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hmf… A ta smarkula, która się puszy, że zostanie głową rodu, pewnie nawet nie stanęła przed Niebiańskimi Starszymi, tylko wykrwawia się gdzieś na drodze.",
+      "kr_sha256": "a280be6cad724428c1d3d3fcc8889119ea5d03b45256a353f47480a9c8b55a12",
+      "en_sha256": "21f888ed11b1635c8ed1938442e782fdde216c576fe98a39181c16846f389710"
+    },
+    "dataList[id=13].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=14].content": {
+      "pl": "Widać płotki zwarły szyki, ale…",
+      "kr_sha256": "7ff23fb189606afcf5fe3b88375fe1cfb7b07041b04bb3c13b72a35ef59336a3",
+      "en_sha256": "b3479a1276fe183491d0f95c1a3812df3997c4185c31769057042ed8bd5f4a87"
+    },
+    "dataList[id=15].content": {
+      "pl": "Naprawdę myślicie, że z tak marnymi siłami odbijecie nam głowę rodu?",
+      "kr_sha256": "4cbfe301fdb917ee1f348d09104f15138247c6fbb4796addbd50df3beca14cd5",
+      "en_sha256": "aec4531ebe825f8eb00f3279edd3db06b370316ef7831be0909289985bab21bb"
+    },
+    "dataList[id=16].content": {
+      "pl": "Sami nie umiecie przyjąć rozstrzygniętego wyniku i samowolnie dopuszczacie się zdrady…",
+      "kr_sha256": "36e0d2b1973fb2c59be837a3a16519f3975c5eff2450ec35cb546684899714dc",
+      "en_sha256": "6d5572d94e1483eba9805e3147c1254b05ec11646ddf3ddde97e43de4b4f191d"
+    },
+    "dataList[id=17].content": {
+      "pl": "Co niby mamy odbijać? Przecież nikt nam jej nigdy nie odebrał.",
+      "kr_sha256": "0e649542f2975f22345c6744bca66136c075f3eafdf59326bf30af3a71060f09",
+      "en_sha256": "0151c5e0612cdbfb93c61f56a7c6bb030ae81fb32a1c9ce6b563e28ea66911e1"
+    },
+    "dataList[id=18].content": {
+      "pl": "Na dodatek nie potraficie nawet podać imienia swego pana.",
+      "kr_sha256": "1ec1a916d9e793c86c88fdd6bb2404d50d525cef20b01467f51fd9e943333e0d",
+      "en_sha256": "5816a12e1cbc4d7f3d2c73dcadcdd2f61e6bebba793487087f908e34f746559a"
+    },
+    "dataList[id=19].content": {
+      "pl": "Gdyby wasza sprawa była słuszna, wykrzyczelibyście je sami, bez pytania. Najwyraźniej i wy uważacie to za złodziejski uczynek.",
+      "kr_sha256": "2ae0d723d4ec3614895bcb8305734f87017fa2c875677d4431dd11c713d71cea",
+      "en_sha256": "ec5014c1a5542e0cf6efe57ad5ff9f0cf17ce50dd836bf74e9c766a91edccb8d"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Chyba trzeba będzie zejść pod ziemię…>",
+      "kr_sha256": "d436f814d2b3acb8e0d215c334fa469b7a4872f19d6248ee61bb2af90ad1305b",
+      "en_sha256": "24d78f3c3ae6e8cc91fe3bb6ec597262db99d88acb855994b6e758297419f86f"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Ha. A czemu mielibyśmy się wam tłumaczyć ze swoich racji?",
+      "kr_sha256": "92c8cf40756e862b019ea6ffd4a26e574c630a9d6c457d42eb98a7292bbad7c4",
+      "en_sha256": "2b470cf3ad2765f37a8915035a60007229853b4b78c84ef5f82a62de7a5397f6"
+    },
+    "dataList[id=21].content": {
+      "pl": "Na nich!",
+      "kr_sha256": "d545db571fa4483c43d625b910552a7b6665be3288835a0f5034334a904e4ba7",
+      "en_sha256": "b3f6230cff934b97c41660ac4f71213537014bf4503627b4720b060da41e07c8"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ojej… na pewno najszybsza? A to tam co znowu?",
+      "kr_sha256": "fb9f0b096b59f2c747b29e2a01d64e2eb10a4b8ccfadf61449d7da951f5b3246",
+      "en_sha256": "5a496542c78a9838e57ba87aa562086fb4b0613467adeb0db1d82d84f43dc700"
+    },
+    "dataList[id=3].content": {
+      "pl": "Skoro to najszybsza droga, to jasne, że zablokują ją w pierwszej kolejności.",
+      "kr_sha256": "594f1d7bf9d0be6bf1c83a95e4f64b2fc6b659f00360fc4d0a40bbf78f01ca0b",
+      "en_sha256": "64ac5e14db326d8565c55859a6b22542043de806694a0e284af1d795859e4c21"
+    },
+    "dataList[id=4].content": {
+      "pl": "No cóż, spodziewałem się tego, ale…",
+      "kr_sha256": "cb025f043798013741dffd60cffc065375f74fa373a9dfbc09ae3d3226c17744",
+      "en_sha256": "37bfdc62e3264aecf1dbafbb0266c8f52b9116fd691ae34d79c6e1c3777cb681"
+    },
+    "dataList[id=5].content": {
+      "pl": "od samego początku nie idzie gładko.",
+      "kr_sha256": "58591ef8002c85ed1a0be2409aae3ce9c150f513935ca7e6ec7bd009ac6c61fd",
+      "en_sha256": "cda312141c3c69a0c3f75b1976fa220ce422ab16e5cd5c94d52a25f21bcc590f"
+    },
+    "dataList[id=6].content": {
+      "pl": "Proponuję, żebyście zawrócili i poszli tam, skąd przyszliście.",
+      "kr_sha256": "4a23e1b5fb22791341690862b3faca9bb4d19b0e16c18149a378bcd85ebc0825",
+      "en_sha256": "64735422f6419cce9ea80fd55673cf3c54901a04beb59ee92813882073b9d50e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Hojniejszej propozycji nie usłyszycie. Bez gadania, wykonać.",
+      "kr_sha256": "5c35395f19652b19468474027e924d2d1830afd1e989627e5abfcd07920b3f79",
+      "en_sha256": "bd317b81117de1e234907776d2f46b545b281355d97c6ce045df21af04d3c4ee"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Wojna o schedę rodu już się skończyła, a wyniki ogłoszono wszystkim.",
+      "kr_sha256": "013ae382a44666966b89b64591a939bb101f8e65bc1393dbf9dba84daabc4f8c",
+      "en_sha256": "8003892584268b62b4d998793ed203eaaaf576230456f62e17f9a99d38f4f8bd"
+    },
+    "dataList[id=9].content": {
+      "pl": "Na czyj rozkaz chcecie nas zaatakować?",
+      "kr_sha256": "18eddade7b1bacb2349815b2c4ea12cbd8d254ebbcf2ced958fcd7bc8635dbe7",
+      "en_sha256": "e2895528630c06ed4f97c0c7ad432ea6627a1d56171849604feff09d84c8749a"
+    }
+  }
+}

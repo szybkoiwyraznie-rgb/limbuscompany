@@ -1,14 +1,609 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Może błędem było to, że wyrwał się z ręką w górze, gdy usłyszał, że ktoś jest potrzebny, by poprowadzić samochód.",
+      "kr_sha256": "b4e371cbe2c24a1639e4b655cb6d6236c92c8cf559a58b11463cb3ce033639f1",
+      "en_sha256": "cbf6c5438bfa06279f1c4d37d69b06d5e33230b68ac8e32261528732552bae3f"
+    },
+    "dataList[id=100].content": {
+      "pl": "Egzoszkielet, który nie wiadomo kiedy się pojawił, okrył już górną część jej ramienia.",
+      "kr_sha256": "2f055a3ffcb22f4b665e3ba6f63663281b9d77ef20e6869c671bf2b28f99bbef",
+      "en_sha256": "c16349dbc4d36ec2936a2d1133a21cef916c54f4ac1b8075cb17af0d4f1a9ecd"
+    },
+    "dataList[id=101].content": {
+      "pl": "W tej samej chwili laska w jej dłoni z gwałtownym, mechanicznym zgrzytem zaczęła się rozkładać i rozrastać.",
+      "kr_sha256": "c19aa05a94a590d370cb63ab813ca59435c0b031bb9a6cb0086ce5b206e9a7f6",
+      "en_sha256": "1d33c73346b7779b9d1502ed71ac5a235401671db6bcd25ca52719bf6870dc87"
+    },
+    "dataList[id=102].content": {
+      "pl": "Nielegalny wynalazek, niezgłoszony do Agencji Patentowej T Corp. W dodatku zegarek zrobiony bez uprawnień.",
+      "kr_sha256": "2003fd3cb4a94f8b0fc275660ce0f5bea1b5655fc5fe81659bef97251fefde96",
+      "en_sha256": "ce411fc843f52459ded87b9f8ec494d41c9d8c7ab87266b689bf8a2dda4c5c42"
+    },
+    "dataList[id=103].content": {
+      "pl": "Przyspieszenie było nawet znośne, ale…",
+      "kr_sha256": "546671abafb137e34203c2270022cc5f5e4288d527248e7b8702c656849bd585",
+      "en_sha256": "6e337dc38cbf138932de97e6869a34a4d05a73f375f08a61145c8866a6499734"
+    },
+    "dataList[id=104].content": {
+      "pl": "Ee… eee…!",
+      "kr_sha256": "b2cdf29e90e0c5fa413203fa731570cd30d8fee5755f4522ba04595facb9ca49",
+      "en_sha256": "bb56565d7ced6acf042f05037a738be0b7ca989dffa7d25ecbce91987cfea2a0"
+    },
+    "dataList[id=105].content": {
+      "pl": "…to bubel, który w ogóle nie przewiduje poboru czasu.",
+      "kr_sha256": "80366988b4af77f88b52ecc9a1c1728528e004f44ee67e40b514e70de62cd186",
+      "en_sha256": "20c8400c6a73f555c0d3a8753dce091640bf1ab777a7643a80445e76030b9f6a"
+    },
+    "dataList[id=106].content": {
+      "pl": "Choć nie było tego widać, czas uchodzący z zegarków zbirów wsączał się z szelestem w broń Outis.",
+      "kr_sha256": "06ecfa69460c73a43b87f7e762e01d2dc04c0cdf2642a8ed03a08a6d08b3df23",
+      "en_sha256": "38e908ec316fc0ef53538da5ea5334bc1f38892860fa8d0511ab461c1df364f8"
+    },
+    "dataList[id=107].content": {
+      "pl": "Ograbieni naraz z ogromnej ilości czasu, mogli tylko powoli zmieniać wyraz osłupienia w gniew…",
+      "kr_sha256": "52e07b50d07af10ab464fe6b0818c70ec5515d29647e6aa79c46b6af3f8b8e4c",
+      "en_sha256": "af2a4b0aa7b9d8b90f8d378faa5498fc3a4e673d5c78910e8d055ef4607911bc"
+    },
+    "dataList[id=108].content": {
+      "pl": "…a Outis, nie przepuszczając okazji, jeszcze raz zmieniła kształt laski.",
+      "kr_sha256": "223bb51cf583f489056fae717b382ee11f99df9fbf28b510f2ab0bdeff7aaac4",
+      "en_sha256": "185e9ebe950047d53b301ec4a12c892bbd831e18c087b81fe7591f6929073038"
+    },
+    "dataList[id=109].content": {
+      "pl": "Nie… mo… żesz…",
+      "kr_sha256": "e6c2601d335273433a188618538fc202962c9627b6e9336d056cf38b88d9f639",
+      "en_sha256": "58e54ad459183abb831ea0e0c6fe898c2c196d55c2d9d489c3f3da0d6f74cc9c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Pracownik sam nie był pewien, co właściwie mówi.",
+      "kr_sha256": "b500577f0cd15143b55e9788e32dd4f041ef3cc2afe01ad19e1fd19ca040b051",
+      "en_sha256": "ab975bb1b5fc0b3038944e12f509aa148e826eda4bd3b6bc86c5da4db24f88af"
+    },
+    "dataList[id=110].content": {
+      "pl": "W T Corp. wiele rzeczy jest niewybaczalnych, ale jest jedna, którą uważam za najcięższą zbrodnię.",
+      "kr_sha256": "83e9e74d215c866503953233d696e8fe7999694bd5d802bd6592859eab7ee19a",
+      "en_sha256": "b55dd242de0ef82c869aa0c270ab833de1e4f06f89ed3c5dc3103ea44935b2cf"
+    },
+    "dataList[id=111].content": {
+      "pl": "Przemyt czasu… a wy jesteście właśnie tymi, którzy przemycają czas, i to w zorganizowanej grupie.",
+      "kr_sha256": "21d2191c99383a81e537eb37ad39d9b19b6bffc3ad65826783e97d1dc7e897d4",
+      "en_sha256": "19997e47946ebd1609472a59600660eaf04abd5b423e467de019fcc277d85a3e"
+    },
+    "dataList[id=112].content": {
+      "pl": "Dlatego zajmuje się tym pobór siłowy.",
+      "kr_sha256": "4f2b9d21145b2d87845dd9d51875f84378283bbc81c00d9531953cf4c52414dc",
+      "en_sha256": "faff41fd8f083d0bd4797aea26222648d17905e9c8f474e35e960555801b69cd"
+    },
+    "dataList[id=113].content": {
+      "pl": "Regulacja współczynnika przyspieszenia. Buława poborcza, pełne rozłożenie.",
+      "kr_sha256": "7ea8cb2c00bce3c691ccf2112a6882b31130f91f09066192a1c84c6131c0000a",
+      "en_sha256": "4b310bc1fbb103139e7fe1040b01ae9c509fbd9aafed2ea783cbc2f6f8225f23"
+    },
+    "dataList[id=114].content": {
+      "pl": "Ale zbiry nigdy nie zobaczyły, jak wygląda broń po przemianie.",
+      "kr_sha256": "2a7d9c0edc1e2e073e695cbec60771ef629f0c91fd39b0f2e69b327848e3ecd5",
+      "en_sha256": "22a7ca24361ace327b4ee16e0ba634693e19347468d56edd5af9f4c315fbfca6"
+    },
+    "dataList[id=115].content": {
+      "pl": "W ich pamięci został tylko jej środkowy etap, jak urwany kawałek taśmy filmowej.",
+      "kr_sha256": "be19e226e110ee24d1a71d2c9278a554659111c39e4f2985397073b9c20b1491",
+      "en_sha256": "6dc5230050e0a63b55d5d42829543a0adee9890439e66cecb55bf3521d5f8137"
+    },
     "dataList[id=116].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=117].content": {
+      "pl": "Zbiry trafione buławą Outis już się nie ruszają.",
+      "kr_sha256": "fc98ce86debb2b77843aa7907e88acf2f6aa5896592d96ff2d88da6d49352323",
+      "en_sha256": "e81af68129e3601395e9a55fe5a03c9ad45d6c74680f9fe2b3c52695e47e59e3"
+    },
+    "dataList[id=118].content": {
+      "pl": "Wyznaczone zadanie wykonane. Outis skreśla jedno słowo w notesie i… o, już jej nie ma.",
+      "kr_sha256": "3bfff487924d702099d4dfc9a2fc84dd8a4c206ea395ce369bee4e6826ec57f9",
+      "en_sha256": "1fb45a9035dee3c14c9d8406911e368fc09a8b6b13e1eb05014a75496800c830"
+    },
+    "dataList[id=119].content": {
+      "pl": "W magazynie, który opuściła bez żalu, została tylko powoli zbliżająca się zawieszona przeszłość.",
+      "kr_sha256": "1a0e71b950967466eccfcc150d160d4363ca0eb630c0c343da0912752174eac0",
+      "en_sha256": "a57463ca0bf1fa9285bd584637e0a38a502d9ea3310a2cf0f1cf4474a386d84a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Na szczęście… była to schludna odprawa, która mieściła się w normach Outis.",
+      "kr_sha256": "ab1de1f3614bea1441c767a8e172c461a881bd0e8ec51a4009feecda25618b84",
+      "en_sha256": "91abd2f6021b7c6a7f645825b12208616cc736223b7319041d214a78dee74438"
+    },
+    "dataList[id=120].content": {
+      "pl": "I chyba już tylko ponura przyszłość organizacji przestępczej, którą wkrótce zlikwidują.",
+      "kr_sha256": "5c022423453d9e3dc1c837f0745c7dbf39d8e651fcfecff6eaaa52e8047e27d9",
+      "en_sha256": "edc62d0686b3727666b41a1a7a142e9d3656c0bdeb51ca4c5589155b394e0ffc"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hm. A jeśli wynieśli z magazynu sam sejf czasowy i uciekli?",
+      "kr_sha256": "f0b9531bb74346e1b6d8cc63fbf16fabf834d95480e78c057ab13c0b13271b42",
+      "en_sha256": "adf0d0143a107c2f9f9caa0e74348c5a4b156e60069f2193463b9b26982b2610"
+    },
+    "dataList[id=13].content": {
+      "pl": "W odróżnieniu od skrzynek konserwujących U Corp. sejfy czasowe T Corp. jako główną zaletę reklamują nie transport w stanie zamrożonym, lecz konserwację i zarządzanie przez regulację czasu wewnątrz.",
+      "kr_sha256": "6f3566fedbae2428c890d0cba2278f7a70b49bcfe59e264ce32f43876f6c8e9b",
+      "en_sha256": "cb84e9558484682e6fd2fadcef97f8b5acaaee80e605785a4cfe05c068419719"
+    },
+    "dataList[id=14].content": {
+      "pl": "Sprawcy, którzy w nieskończoność odkładają nawet zapłatę podatku od czasu, cierpią na bezwzględny brak czasu… dlatego prawdopodobieństwo ucieczki jest niewielkie.",
+      "kr_sha256": "11ca10bed5171182989c45ca5d023f59da4c4d303d9a3596b6c0469d3c7b7efb",
+      "en_sha256": "91278946559e4563502b5d043a88dca9a72f45faba17bff4325ac30958b81786"
+    },
+    "dataList[id=15].content": {
+      "pl": "To wszystko.",
+      "kr_sha256": "666dde96b9018fc5398e37f90af2e3f4302a93bb1813bf3b25a5cef4d9978ad2",
+      "en_sha256": "5c7367ee369043f31ab02fb8e0367275cd2a566f7c61324737a830a2478744ee"
+    },
+    "dataList[id=16].content": {
+      "pl": "…Jak myślisz, od kiedy jeżdżę tym autem?",
+      "kr_sha256": "d6287f2a0443dada131ae8cda690b020a87b01da3cee82b7b3600718ff942afb",
+      "en_sha256": "8512839aaee5132af83bccfe08d7114199c79a04bbc43a17378ccb409408a852"
+    },
+    "dataList[id=17].content": {
+      "pl": "Pracownik, który z trudem uporał się z dodatkowym zadaniem, dostał pytanie, którego intencji nie sposób było odgadnąć.",
+      "kr_sha256": "3bf72be3b66f49e7682e844f54b39809f92041187bb890962f906c590c6025c9",
+      "en_sha256": "f67e428ad4bde8ccc760fe185d6c54b76c8aaed7769ec512133ba391a7650a15"
+    },
+    "dataList[id=18].content": {
+      "pl": "Widząc, że milczy, nie wiedząc, co powiedzieć, Outis… uniosła kąciki ust i mówiła dalej.",
+      "kr_sha256": "4cb3899f02eb755d556e9c66ce91d66b11f4ee4413d863b18880e6528a781c88",
+      "en_sha256": "c6f4a1377c97fe6e39d3e77be257a008851f0d1044547a9dc7cc0e9ddc2f9b14"
+    },
+    "dataList[id=19].content": {
+      "pl": "Pracownik pewnie się spinał, czy nie dostanie bury za to, że nie wie czegoś takiego, ale…",
+      "kr_sha256": "f14b2e8dc30c86fd4075b09617dc5af64f9d04d41c440cf75482f448c2374e0b",
+      "en_sha256": "436e651dd7960288d42483cb00cf1f3efb81d25503bad7f57e2c2b4566d0474c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Świeżo skierowany do pracy w terenie Poborca 1. klasy… stoi przed przełożoną z zastygłą twarzą, sztywny jak kij.",
+      "kr_sha256": "49bccae6de4ebc1476e0352554b3d349688a0324d1af09666ad75d97b84906aa",
+      "en_sha256": "52f26c7fc5f155a6c4a0d65c91f9df0c6ca76d5bd08d4557f60256ed7bad060e"
+    },
+    "dataList[id=20].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=21].content": {
+      "pl": "Kupiłam je, kiedy zostałam Poborcą 2. klasy. Po długim namyśle. To był pierwszy samochód, jaki kupiłam w T Corp.",
+      "kr_sha256": "5d23371cc7bc9769de723f29b5b1f034998973515ce2da9f06d16814b41fb491",
+      "en_sha256": "8b7e97701c51ea17afaf2f7e789af8558f33181e735bc60b2d1a4f256aa51619"
+    },
+    "dataList[id=22].content": {
+      "pl": "Kiedy popracowałam trochę, coś mi zaświtało. Że jeśli będę pracować sumiennie, przyjdzie dzień, w którym nie będę mogła jeździć autem z dachem.",
+      "kr_sha256": "c1e332ba7edfd4de6219cbcccf00aca19adc58d089cd24f8010e2b8780d6d0cf",
+      "en_sha256": "37f3f6a59063e0e0e27964cdb95f9d08368660771a3268465dbfbebd1ff8c517"
+    },
+    "dataList[id=23].content": {
+      "pl": "…w oczach Outis jego milczenie urosło do rangi dobrych manier kogoś, kto umie wyczuć nastrój przełożonej, milczeć i słuchać.",
+      "kr_sha256": "7b9a94fe8fd034fd8ddd37aa337911e16c11905b0935ec41601288e906569828",
+      "en_sha256": "64a399bd8d714fa86a3b2d943e97b14424adca82faca117ea4b40f0ee0e61170"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zrozumiałeś, co mówię?",
+      "kr_sha256": "a9a13f3c5e451b90c6102999c1dd3161cbb32790c51b428aa854611e0bda85dc",
+      "en_sha256": "7be1fdee4242164fe0c7a55ab7f44413def10682ec3587f372e83a77b54f3a1e"
+    },
+    "dataList[id=25].content": {
+      "pl": "Z wysokim kapeluszem nie wsiądzie się do auta z dachem… i trzeba myśleć o przyszłości… Tak?",
+      "kr_sha256": "d86574234839f4e3c0289c13307fdb9e5807980dc5e51e2ce8dc69b2b8c2ef78",
+      "en_sha256": "29985ca91506a0f56baa80a7ff7d9a9c924d192057c3b00d26279b70f262640c"
+    },
+    "dataList[id=26].content": {
+      "pl": "Osiemdziesiąt pięć punktów. Ściśle mówiąc: jeśli chcesz wydawać czas, musisz mieć wyraźną wizję.",
+      "kr_sha256": "bd4f733b28b58950af63d7b9854f9c970ae0199a6eca9a2455cf413c5d68ea76",
+      "en_sha256": "0007b15e65cf1d27f045060f9b2f48b1c2b684930c761d5e39dafc17a1e4642a"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jak na kogoś z T Corp. masz niezłe oko do kolorów. Ten różowy krawat, barwa nie jest zła.",
+      "kr_sha256": "323a44e1e032c74c8dfd70b7561cba62a26dd1d0fa5f5e2ac42b6e911d3c4975",
+      "en_sha256": "19782c4818192cbaef8dc3f291821c16c2d8465dce550b530c1c2a2f21885dd4"
+    },
+    "dataList[id=28].content": {
+      "pl": "To jest, eee…",
+      "kr_sha256": "724088f2656fc5bef82dca9e5b75a41869bb30d7daf377486825d76d5538ba5a",
+      "en_sha256": "6fd1a62751f282ce32684379d744d288c66f4ff0a3891f9b3d771a67ce264f76"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale do tej koszuli, która straciła kolor i zżółkła… nie pasuje.",
+      "kr_sha256": "f93f719ff53cd97aa92aa6f4edb1cc6507149ca300fa9f762b50bbf8d76d02fa",
+      "en_sha256": "df33ee85b5fd81f2ba2a2382198cf6a51c94b6639a33201498e66f65ca8149c8"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nic dziwnego, skoro ledwie otworzył drzwi auta, usłyszał…",
+      "kr_sha256": "65e47dfa2702455640cf4dbdece5d1b6ee5438a0089c2cd4ae09333e70d658eb",
+      "en_sha256": "238b349526a4084c1902f8cc4b7e5cc9d4df0845746bd7788d374326d337020e"
+    },
+    "dataList[id=30].content": {
+      "pl": "Pracownik pewnie chciał powiedzieć, że ten kolorowy krawat kupiła mu matka w prezencie na rozpoczęcie pracy.",
+      "kr_sha256": "13468d0ea370cf38a6a5bc15ae8d7ce5c6923a4ac54332260bdf6d2491c0a470",
+      "en_sha256": "1f8a2fe34ca6e6f7372586638681c29c19d0752e0166cd72bb3ade53ff44602c"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ale skoro przegapił właściwy moment, niewiele mu zostało do powiedzenia.",
+      "kr_sha256": "0171381f7cee7aa891e1680e03babf9cdb96cbca8189f856ef6947feca27d3ff",
+      "en_sha256": "dc748942de8a41a035b6e39129f1ddf8961ce168ce99d214806556a7729bb907"
+    },
+    "dataList[id=32].content": {
+      "pl": "Rozumiem.",
+      "kr_sha256": "82d66d1a00ed68e70f726dcfe88c7d0cfd5e76185e42030f6aa3efc718ce77d7",
+      "en_sha256": "bf438fc2db7b1b0d1a3beb1ce8a093aae4e5e2446aecd9986c127fad5c57ab93"
+    },
+    "dataList[id=33].content": {
+      "pl": "Gdybyś nadał kolor także koszuli, to co innego, ale sam różowy krawat sprawia tylko wrażenie nieporadnej elegancji.",
+      "kr_sha256": "20f51f3d362179f6650f12858f807f3e948558c56e3b2da79ad3aa6ad19631c8",
+      "en_sha256": "debe8709b3ee13880e2d7853b29dad523f44ec8999b4c916672c9836af157ad4"
+    },
+    "dataList[id=34].content": {
+      "pl": "Wyglądasz jak dorobkiewicz, jakich czasem widać na ulicy… Innymi słowy, zmarnowałeś czas.",
+      "kr_sha256": "2a9728aad82a8448d65279592a1f4e17a9df46af8bb7445b004f25d20d350a1b",
+      "en_sha256": "6ac1dddd709a6e2c0a7e01f5d48d09f6e87c30c9676acb340f3c7dd46655d250"
+    },
+    "dataList[id=35].content": {
+      "pl": "Więc tak to wyglądało. Mój strój…!",
+      "kr_sha256": "0bd5e607f58429a0e5abf2d6ed1ba81ab2d8ce62ea5af719a6ebc61cf83ab32f",
+      "en_sha256": "ea4230b19a4c325134a558132738e7524e8a1edfb23b1b52d806aec0a844e2d5"
+    },
+    "dataList[id=36].content": {
+      "pl": "Następnym razem nie noś żadnych kolorów.",
+      "kr_sha256": "f78f3fd9df0c9f497ad71841feb57462185badc39be61fbb3928b0776b3f109d",
+      "en_sha256": "f74fbabcad00f45e24527ce14fc72fa738176cae405ea80c5886108c2f5571e0"
+    },
+    "dataList[id=37].content": {
+      "pl": "A jeśli przyjdzie ci iść tam, gdzie trzeba się wystroić, nadaj kolor także koszuli, wtedy będzie na czym oko zawiesić.",
+      "kr_sha256": "ac01b8e00a830e515a351c5ec4a2505aa16f84ad2004798df25483c0eb6fa0ac",
+      "en_sha256": "64d0c0b6ccd0a6c9cc1f1be14ecb73194b0b255d9f57862b88885715e5754c5c"
+    },
+    "dataList[id=38].content": {
+      "pl": "Za… pamiętam.",
+      "kr_sha256": "018ecad91b390903d0201624f007b93a291039d7d2b8faa4491e67bb74516ea1",
+      "en_sha256": "c4db39a4e30047114411f1dc02bc34d6c4bf2033cb2727fb4a247db101703ca6"
+    },
+    "dataList[id=39].content": {
+      "pl": "Hm. Nie marnuję czasu na ludzi bez wartości.",
+      "kr_sha256": "d9ad19969a7bf85121d37ca2bd80fde61cd79cd25aa7118f16624054082cd912",
+      "en_sha256": "e64cb15ee887cf366c68545dc6a3151a844b949bc3b97fdc76fcda33c83431e3"
+    },
+    "dataList[id=3].content": {
+      "pl": "Trzydzieści sekund. Proszę o krótką odprawę z dzisiejszego zadania.",
+      "kr_sha256": "91ff1333e2726912d0f05031d6262033d25e191e231762860d42944812f77eff",
+      "en_sha256": "ed9ca683ef70a6e6b3b672491bbb147468749ef47c0902ac2e86d7bb8510f3b8"
+    },
+    "dataList[id=40].content": {
+      "pl": "Więc mam nadzieję, że czas, który przed chwilą wydałam, nie okaże się zmarnowany.",
+      "kr_sha256": "7784c2d821c53b651122adb174949debfd4f029810636bfcf2dd0abd1e02447b",
+      "en_sha256": "24482d9c1ced0f4e2acfc7e35c1c2c7004ff829114bb4c54bf7dfa172581ad45"
+    },
+    "dataList[id=41].content": {
+      "pl": "Zgodnie ze swoimi słowami Outis nigdy nie trwoni czasu, gdy idzie o cel, który chce osiągnąć.",
+      "kr_sha256": "24853386a69e413441e09a8f70ed233cd770d9a1e6e1dd2eef682958cd21c7d6",
+      "en_sha256": "f6bf142fdeb3922ce16bece3beb7dd7a8974250217b659a218efaf83de755244"
+    },
+    "dataList[id=42].content": {
+      "pl": "Choć na jej zegarku uzbierało się już sporo czasu, wciąż goni ją czas.",
+      "kr_sha256": "0f3a2ae3cd51f6fd69de23d806028ee8e45d09c89172a72c04846907f7d1c47c",
+      "en_sha256": "7798c172b09044e150c30abee401a87c5a10896ff159ee4001669cd4ab9165c2"
+    },
+    "dataList[id=43].content": {
+      "pl": "Wciąż myśli, że zbliża się jej… ‘kiedyś’.",
+      "kr_sha256": "a3cc12888aa5dbb108584102191d32fc905d87067e22da196484ec4066d0f9af",
+      "en_sha256": "dfa5702153e7ff39147e902d263a5b082b334c4b22fd3727126b6a95cda789ac"
+    },
+    "dataList[id=44].content": {
+      "pl": "Tak jest, to też zapamię… Poszła.",
+      "kr_sha256": "865605c0a3a88fdf9e498d3f86dbf7e973f69449d50bb507551bf3a74208036e",
+      "en_sha256": "06d8afc569a60bf454dd7acdc6ff65891cc2e3a25e52c50d33b9cdc3f5c94826"
+    },
+    "dataList[id=45].content": {
+      "pl": "W chwili, gdy postawiła stopę w magazynie…",
+      "kr_sha256": "62f8134889930758dcb33fdd5ff62fc5772a4b328ea3fa160e29507616a83ebf",
+      "en_sha256": "5744f9817ec58338ba99a7ffdce74c99a7ac9d8feb78cb444ed86c8a237ba611"
+    },
+    "dataList[id=46].content": {
+      "pl": "…Outis zaczęła ogłaszać komunikat, zanim zbiry w środku zdążyły sklecić choćby jedno zdanie.",
+      "kr_sha256": "5f8d23fb7f97d4f5a224dc3f0a4e0cb2c50a05bbec43a3c0317a0f5b5ab3259e",
+      "en_sha256": "ccbc2c47725b285b7d14c427987273cf8d468f2483da47706ae66c74ecbe0e87"
+    },
+    "dataList[id=47].content": {
+      "pl": "Jeśli dorzucanie zbędnych słów pracownikowi, w którym widać potencjał, było inwestycją… to długie rozmowy ze zbirami byłyby czystym trwonieniem czasu.",
+      "kr_sha256": "358d977437f6d31a4e7c52ee3556785390a9951d9cbe7cf99580d5570218a04d",
+      "en_sha256": "dc06b478d2b320c3fa681bfc5c6634ef25ed4fd6b6aae1dd26f8445eefa0e4a7"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ty…",
+      "kr_sha256": "f14ae0da954d29a2df5624726fc202417b1364c5b474b2ab0fedb647a7c67fc8",
+      "en_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037"
+    },
+    "dataList[id=49].content": {
+      "pl": "Trzydzieści jeden sekund według centralnej wieży zegarowej T Corp.",
+      "kr_sha256": "9e9472e11285e1185f30198a313a05ba84a8c9b3beeb67b7327fe09076a926e8",
+      "en_sha256": "ca412e72c88e82c782304036160f0f169ff325cc7b9ea8fe4376193a6b2db634"
+    },
+    "dataList[id=4].content": {
+      "pl": "Trzydzie…",
+      "kr_sha256": "ac35767c7aeb58b10aed54a95b975a777a77328f4332b7c995e191fc466d0074",
+      "en_sha256": "2cc82cddeb7453435e9fdce0103dbc57c8824a8bb24879a2e2de3974d16f76b1"
+    },
+    "dataList[id=50].content": {
+      "pl": "Jeśli macie czas na banalne sentymenty, w tym czasie zakończcie mowę obrończą.",
+      "kr_sha256": "8f86b3da99e9d9af80983b7060420655dd508afe15d083de932e2fddeb075e61",
+      "en_sha256": "dde05123d12d64e31dfa3ea4ebedf2d9b57a03edd19a4f739f003d744d6682b3"
+    },
+    "dataList[id=51].content": {
+      "pl": "Zbiry chyba wyczuły tę stanowczość, bo zerkając na Outis, zaczęły się naradzać.",
+      "kr_sha256": "03d623d983919d963997d788c02067997d30e54cade4c11a4ead9d966a57caa8",
+      "en_sha256": "213804d5480701e28628295b107a7e469d0e8c3a31383c74813f0a868cd0f61b"
+    },
+    "dataList[id=52].content": {
+      "pl": "Uciekajmy, poddajmy się.",
+      "kr_sha256": "d024266c7013fc81d83cb2c2ae13cf52237fdedc91723a418afafbdded672cf4",
+      "en_sha256": "6a30f30177eeaa588e728f1f4dadcf13e5a4094e2b5bf64484b12ae92d5e080f"
+    },
+    "dataList[id=53].content": {
+      "pl": "Padło wiele propozycji, ale było jasne, na czym się skończy.",
+      "kr_sha256": "0787ea21432a9bc60de993ae4258e2f6002d267f9bf28e9eef69076ad07dd64a",
+      "en_sha256": "0e40434e71582a1076cb3d29694264afcebfabb7a93de1db1e1dd25bb9777390"
+    },
+    "dataList[id=54].content": {
+      "pl": "…Zapomniałeś, co zrobiliśmy, żeby zdobyć ten czas?",
+      "kr_sha256": "62860bbd999edc679f9a6ea5d5abde58de890c0d5a153a8676e8d552ecaddb2f",
+      "en_sha256": "1f77ca5b6e84e99e9f81c86e06554dc6a0be641953e508a4747100772dcaa5d3"
+    },
+    "dataList[id=55].content": {
+      "pl": "No… Nie wrócę do życia, w którym kładziesz się spać, a budzisz po dwóch dniach.",
+      "kr_sha256": "e4a9a2282abd460ab0dde12267e2420a7327fc07995debbc7124a985518d24d3",
+      "en_sha256": "47f32eafd297fbfbfe2d70607dbc817287c083a5053dda870aa9a4ed35120903"
+    },
+    "dataList[id=56].content": {
+      "pl": "Minęło pięć sekund. Bezmyślnie wyrzucacie cenny czas.",
+      "kr_sha256": "e6bef026f011b87a522000f6f39108f9b35481a564fd23fc831bdf0b36126f35",
+      "en_sha256": "0f414af4acc40773e67531d5d2c6621703ba6c1019ace40ea2830fa6bb1cfbc8"
+    },
+    "dataList[id=57].content": {
+      "pl": "Co tak stoicie? Jest sama, brać ją!",
+      "kr_sha256": "d14da4607fbb1f46bb184fcf0a2daa96925876e25db542db6b77971ecb98646f",
+      "en_sha256": "8932cd582a50ebacd16c136f40f50ee312b536aa69baad2a05bf1fb3cf26e0aa"
+    },
+    "dataList[id=58].content": {
+      "pl": "Outis nie mogła powstrzymać uśmiechu na widok wniosku tak oczywistego, jak to tylko możliwe.",
+      "kr_sha256": "704b40df5332b18fb116694260fb6ac634de7e46d818a290ac5579c4634136d2",
+      "en_sha256": "2f0d9231be26ddc034e4bc6bb9699910c1593fbde887dbcd5d694abe10c3a58d"
+    },
+    "dataList[id=59].content": {
+      "pl": "Ich głupi wybór nie był najlepszym, na jaki liczyła.",
+      "kr_sha256": "0070f1ccb6dc99cde6281381ac52982d392a03081647001bc740de1623ac29bc",
+      "en_sha256": "bae7a9a20f629e510becf3980a80d8fa710fbedab44455ef84c21b36665e40e1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jeśli to dla ciebie za trudne, zamelduj od razu. Nie mam czasu słuchać żałosnej odprawy, w której się jąkasz.",
+      "kr_sha256": "1b4fef21f04a86ca10698eff3840a252f0f2655eb13c922cfc5d9b1e6b03684d",
+      "en_sha256": "a1a997db3b5f901a17a747bfaf31d22aeff56115e158af4d75255742bfb4a645"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ale to, że rzucili się na nią bez zwłoki, w zupełności jej odpowiadało.",
+      "kr_sha256": "59313ecbbbbcaa93e5748ec6583c413051107f6f8bf48d077ce298d8e6ad9caf",
+      "en_sha256": "ae943785fb0ac6a69ce1746f7337b63ad31652e1311e85e5d97a1612578fa8e3"
+    },
+    "dataList[id=61].content": {
+      "pl": "Najszybszym i najmądrzejszym rozwiązaniem byłoby poddanie się.",
+      "kr_sha256": "2e5de0a9b9284f879182df5e86c56b48aee919d7744fcf5e81dfe5a74dbd08d5",
+      "en_sha256": "c24df5d3a0da79a5b0f7992039b178d84b6e3d88ed869d1e6ebe6a5913721fa2"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ale nie ma co za bardzo rozpaczać, że to nie najlepsze wyjście. Wybrany przez was atak z zaskoczenia…",
+      "kr_sha256": "4162a122e7bf87962a12809c732b12e49276f672bb020f07283ab65b13b3c5b7",
+      "en_sha256": "6b25b082fcf4aea77ccb9a3b1d48c29373cc6ed965ad04cc69d9b2072fb892d9"
+    },
+    "dataList[id=63].content": {
+      "pl": "…wydaje mi się bardzo dobrym drugim wyborem.",
+      "kr_sha256": "9e0a85648b5000b950d0aa04f6c5af03b85ef770ce93a04ceac5cbfa8dcc8897",
+      "en_sha256": "5e3faff840f09129ec3a930a8c5b411369bbb0d72e27a88f0deb0535fbe5c8f1"
+    },
+    "dataList[id=64].content": {
+      "pl": "Odmowę poboru stwierdzono. Od tej chwili… %&!&@",
+      "kr_sha256": "ab5225d21fa64f9055e78759fb2fbdb6e40afc7b43f6a59f552d73fbcf761eb4",
+      "en_sha256": "d5654c9513e981178f49033cec6c8f1b1162d73fedfbfc44592c4b12b939f05d"
+    },
+    "dataList[id=65].content": {
+      "pl": "Co ona właśnie powiedzia…",
+      "kr_sha256": "063f91e2a4f93ef63d25568f582b02354230b1d3dfb79899311f657e5ceeb32b",
+      "en_sha256": "fc2cfc4c7b45ade4853391e6627dd96c36868350ebdc3abe62114f7df1a5d608"
+    },
+    "dataList[id=66].content": {
+      "pl": "Wokół Outis rozbłysła feeria kolorów i zgasła.",
+      "kr_sha256": "e7a13acfb425067e868b8d459f912a55f04aa7704e08ae9527325f981e7e2d40",
+      "en_sha256": "14175c6e5fdb8526ded6f6564f8d5a704c89412836587a2069346957c5789668"
+    },
+    "dataList[id=67].content": {
+      "pl": "Znaczyło to, że Outis weszła w inny czas.",
+      "kr_sha256": "6a8ea722b4b342bc6bab66224ef3f1084f9fef7ee007360de9d822926375d829",
+      "en_sha256": "0b0f5b9fd305ba10e1c35c0cc7943fd4dd1e2e2177a4bd74f3224af0a2d7b39a"
+    },
+    "dataList[id=68].content": {
+      "pl": "…",
+      "kr_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=69].content": {
+      "pl": "Pięciu zbirów padło, każdy na swój sposób, nie zdążywszy się ruszyć ani wydać ostatniego jęku.",
+      "kr_sha256": "8c4c408c3a73e1c28e1690b9a9041cf573b759b7bfc5842b9f9099cdbd6454db",
+      "en_sha256": "4315150aa255107adc35b10e1e689503c4f4cb7569aca8121f28272ee2ac9bf5"
+    },
+    "dataList[id=6].content": {
+      "pl": "…dodatkowe zadanie o absurdalnym stopniu trudności.",
+      "kr_sha256": "84c3f258bac67c7203da4d143901074c7abd671559f1f74e7509d3ce6c92fb0c",
+      "en_sha256": "045787f4c40454b2bd7379771f608c61cbf9c76c2cb884d5fd0276d267cde90e"
+    },
+    "dataList[id=70].content": {
+      "pl": "Jeden oberwał własną bronią, inny przewrócił się i mocno rozbił sobie głowę.",
+      "kr_sha256": "eb4b7f83b63aba56a434aa7f3c27cb0f8ac27c860e977e02acfac43b410e2fee",
+      "en_sha256": "ba9a9990ac368049454d21e3812d7cfb676d9ca29794a0da1a6d1ee86bf0abbe"
+    },
+    "dataList[id=71].content": {
+      "pl": "Widok kompana, który w mgnieniu oka zawisł, dyndając, pod sufitem…",
+      "kr_sha256": "f011aace542e022e2d35d07483e14607e9f3055402903a5265b4d3cd3ab05e9f",
+      "en_sha256": "c08ebaadcc87a8d5f40d44c120e8cb65127d22083f03e258e6fde743e9dcbb31"
+    },
+    "dataList[id=72].content": {
+      "pl": "…był pewnie planem Outis, by kosztem odrobiny więcej czasu wpoić im strach i szybko skończyć robotę.",
+      "kr_sha256": "c5703d3c218925b9134f613b01117531c2de0267b433806a5cd38c385a76c77a",
+      "en_sha256": "dbd9b07d9d7ea24a129a0f813758dadd8998590e74991f904dca2ac9a18cbeaa"
+    },
+    "dataList[id=73].content": {
+      "pl": "Z-zaczekaj! Pogadajmy. Załatwmy to rozmową.",
+      "kr_sha256": "4fb425cddf7e97a351a523c6fb22f3ae475c62d52aea29b11f75d445ffb27743",
+      "en_sha256": "d46d6f66026f7d3b55ed4c4277632bdc51306149442f6a8dd8fe1ab6971f8acb"
+    },
+    "dataList[id=74].content": {
+      "pl": "Jak się pożycza tyle czasu… to wiem, że i tobie nie ujdzie to na sucho.",
+      "kr_sha256": "2edb241ca401039309a66441241e5bfd6b11625a171e1757b0b9eb0e9be4a1b1",
+      "en_sha256": "1de9b09886f40554f401e6ed36f75fc1863d200cf17d96324b2c2bfd10a78efe"
+    },
+    "dataList[id=75].content": {
+      "pl": "Bynajm#*%$zaufaniefirmy&!dowó@^#mnie.",
+      "kr_sha256": "083b9f0609ddd0c6ca2ad71f7fede5b93b0ad6af36eca0b8d0c900779e4183ae",
+      "en_sha256": "9f2d7817c66f3461aa02bd891a6926315ff0e6b37b07424d9187d4bcd2b81bbb"
+    },
+    "dataList[id=76].content": {
+      "pl": "Odpocz$tkuwierci%##sięjakniez#gr#*^",
+      "kr_sha256": "b545f1351053622473abc68d25934f6c0fc9c47859392fa11db7f159ca8f5dec",
+      "en_sha256": "1c3027a0bc3a6e842e28eedf44741c92076557be18a759e0e180c9544f01fcc6"
+    },
+    "dataList[id=77].content": {
+      "pl": "Kiedy kolejne zbiry padały jak muchy, jeden z nich próbował zagadać ją ugodowo, ale…",
+      "kr_sha256": "f1488248d5d59af1aacbcf958d634fb70fdd22fe8f5e7cfa4cc6d6f78c4cd4f8",
+      "en_sha256": "b0b8a709428dfed17c49b5953b4ec1f27eeb4da841b639cb322515842cf25b90"
+    },
+    "dataList[id=78].content": {
+      "pl": "…Outis przejrzała już ten oczywisty zamiar i przerwała przyspieszenie, trzymając coś w ręce.",
+      "kr_sha256": "efc1d865659a9e3bb6d8f9dd246fbb0b21a1e9b506c3e0f8d6cb638b375b444e",
+      "en_sha256": "6a5168b7810c2f24257e50c4040ab08211864c823c591a3e2c1b57cbf4983ce0"
+    },
+    "dataList[id=79].content": {
+      "pl": "Nie musicie się tak starać grać na zwłokę.",
+      "kr_sha256": "5d77c9f1df05a2f6f64056b707e9bb41ad54a0d7cb1e04e3ae5c315f62d1a025",
+      "en_sha256": "0bdc8d390324ec7aea7121c631e8306deed2a953cb2ca742c2d5fb84c0735df7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Pracownik był przy Outis spięty i roztrzęsiony, ale może właśnie dzięki temu?",
+      "kr_sha256": "d1bd658f4d68950231d93ba59078f965ddca2d588a33ba024bc81dbeb32e5bcf",
+      "en_sha256": "d1c5bea4105b267ad4087df87a621353b937737f4776642b5c94e22e5c636916"
+    },
+    "dataList[id=80].content": {
+      "pl": "Bo rzecz, którą chcieliście wynieść, jest tutaj.",
+      "kr_sha256": "023b3cd4f7c03c20f93b5185c1a81162106de48a981894a4d239d6ca7d588788",
+      "en_sha256": "ad77f74e05ccacc5f58817b88f064eb4dc9a828ad37e53e64c7bd0c7895428bd"
+    },
+    "dataList[id=81].content": {
+      "pl": "Kiedy Outis potrząsnęła z dumą małym sejfem, jakby na sygnał ciała zbirów, które przetrząsały pustą już skrzynię, wygięły się pod najróżniejszymi kątami.",
+      "kr_sha256": "113dce374f8c30cb85b73572e1cf29a650717d86158cce6250c2fdd245fb042e",
+      "en_sha256": "b96c7cb9dbb639376116a870fb6d9a559f9c93d20308201fd24dfb0050ee5c8c"
+    },
+    "dataList[id=82].content": {
+      "pl": "Przez kilka sekund nie padały, tylko łamały się na boki albo w górę i w dół.",
+      "kr_sha256": "57c1c4bedf6288f12b05e44ec9a7df75187be27d8b2fb912a3a514b6e1402415",
+      "en_sha256": "c5b567892350c0f3f69066c2290fe6cdb345d9af534b1942ecf713a3fb77be15"
+    },
+    "dataList[id=83].content": {
+      "pl": "Gdy zawieszony czas runął na nich naraz, w magazynie zostało na nogach tylko tylu, że dałoby się ich policzyć na palcach.",
+      "kr_sha256": "269891fbd6bc8a0cf7a32bd170d06dfc396b8ece9de169a64602da4aeea9e1b0",
+      "en_sha256": "49e31437eb44efe47e3330f8dc528154d148ebab38e97d2ac365a8c7c6121acb"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Jak tak dalej pójdzie, wszystkich nas zgarną. Jak zabiorą nam cały czas, już nigdy nie spróbujemy czegoś takiego.",
+      "kr_sha256": "78625bd69d38a5beb8fe6d555e42ad4709d95e4bd9f98a96c229c435f4746bcc",
+      "en_sha256": "bab22bc4421625641519a033de4d4c7dc44d984f8f7b627e3dbefca9c79211de"
+    },
+    "dataList[id=85].content": {
+      "pl": "Wszyscy, włączyć zegarki, które rozdałem.",
+      "kr_sha256": "5e2583adc4d218d646c6caa800eb95ba823ef05925f2bc5fe168b32e5ac22666",
+      "en_sha256": "74306d7f1e4449376b433fcd1f8a45ed082221e1739d2c02734f05d27796ffd6"
+    },
     "dataList[id=86].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=87].content": {
+      "pl": "To nie są zegarki, jakie wydaje się poborcom.",
+      "kr_sha256": "22aa2ffbc6101ecc1a60f8861936b5bf16a5f89249b78180adb09d57d39a0cb8",
+      "en_sha256": "3a7ab12fe862b32ec0c6c30e23a47f2065cb63f3711c01aeb223e32c145b4f10"
+    },
+    "dataList[id=88].content": {
+      "pl": "Ale przecież to…",
+      "kr_sha256": "37b5501269651f90cbd35152b8788fe60dae89936f92e7c088270f00443da8f9",
+      "en_sha256": "6c1b4f5d3e1e497e5b0efb60f5f71ea5451eae0ddbe7da699e2cf4badf7d35e3"
+    },
+    "dataList[id=89].content": {
+      "pl": "A żeby przechwycić bieg czasu T Corp.… to już na pierwszy rzut oka konstrukcja jest prymitywna.",
+      "kr_sha256": "68dd0a80e3611774954c238bc4290bb39df0bb92448940901a5a7487d477ae8d",
+      "en_sha256": "83883479d5b06b9469def444ea0982ad6949118bb53cb6dd374a96b17e8c8421"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie przyszły mu do głowy ani ozdobniki, ani grzecznościowe formułki, więc od razu wyrecytował zarys dzisiejszego zadania, który przeczytał już do znudzenia.",
+      "kr_sha256": "a3d66fc950d07e56e2d71bc8506339161b9e94fdb1ff0408622ccab2b2685ad4",
+      "en_sha256": "fbb92c21e54c8add8353d167593a3d9bc93982bf9ed9ab215dd4122842010241"
+    },
+    "dataList[id=90].content": {
+      "pl": "Kh, i tak włączcie!",
+      "kr_sha256": "442614abc4a33b1280ad3335334dba7076cd0e0cd45c9183e9b26ae285b9c443",
+      "en_sha256": "1e8efb923819f62bb5a12259c3f400bcf386204ff46068f297679e79fc56b18d"
+    },
+    "dataList[id=91].content": {
+      "pl": "Zanim rozwiała wątpliwości, Outis położyła dłoń na zegarku u pasa…",
+      "kr_sha256": "a76b40bb2ceded53036cc69a4a6819305a1a0d3306fdf6735f19c5f3dfd29781",
+      "en_sha256": "c871bcfc413b12a7be9a1446f7793c04d45f49bea718f076ca3567efc8abd5bb"
+    },
+    "dataList[id=92].content": {
+      "pl": "…a zbiry, widząc to, też gorączkowo przekręciły zegarki i przyspieszyły.",
+      "kr_sha256": "5ac412c8df44be3613cc796f5513c3629c22b10f66c7d41f5259b49194beaa9d",
+      "en_sha256": "934152a547bcd7b4ae31477c8bc7ce18ff3710c74f3cbedb5a8e79831da4f6fb"
+    },
+    "dataList[id=93].content": {
+      "pl": "I po tym, jak spadał kapelusz Outis, wyczuli…",
+      "kr_sha256": "097c19a129da7204021713a6937b80d5a54da69eb6f1c94c1aa322a3871b5fe0",
+      "en_sha256": "06e5650e6611e0c93fadacac1e1d81a1b84d83480513350d6c9dae622e6997cf"
+    },
+    "dataList[id=94].content": {
+      "pl": "…że przynajmniej w tej chwili… żyją w tym samym czasie co ona.",
+      "kr_sha256": "cf8471941f3a7bd1034452a24abef58393327292d9ce058fc884a220a5afcffe",
+      "en_sha256": "02219813ab22f308243a83eaf7c1c6a7f0998782ae2c10c3a121a8dde9423834"
+    },
+    "dataList[id=95].content": {
+      "pl": "…Działa. Działa! Z takim czasem rozprawimy się z tą poborczynią!",
+      "kr_sha256": "7fd112b4d86542adb5f23a02e30efdc1d6e705507d7a4a83914ec5bf22abfef8",
+      "en_sha256": "d69dafa6258c9d45173ebe5154c96a70a7ef5765fe98c626474b5fd70877920a"
+    },
+    "dataList[id=96].content": {
+      "pl": "…Spadł mi kapelusz?",
+      "kr_sha256": "71bf03fe7d5e1c9f2384c552127c091048cb3e59bc140931786a03c6e878124b",
+      "en_sha256": "979e929b9b45b60017c0125f9948dcd196d2de49240289c63f4071e817c2b9c7"
+    },
+    "dataList[id=97].content": {
+      "pl": "Zbiry, nie kryjąc radości, rozochocone rzuciły się na Outis, ale…",
+      "kr_sha256": "70af887ccd6f01009383c9cca2d1b1bf2ca14c1df825ced07e40aea220f96c91",
+      "en_sha256": "9e10c8a8cd7657df2d7c352eabb5bb573d8498b867c3318b609d14ed103a036e"
+    },
+    "dataList[id=98].content": {
+      "pl": "Dobrze. Dłużnicy, którzy nadążają aż do tego tempa czasu, w zupełności podbiją mi wyniki.",
+      "kr_sha256": "720689b59b820caf37b76a1ca726798a655391012e8dc7627efd5119c04cd4d2",
+      "en_sha256": "1f52ace12f4ec7f09527136fa390b2b380f475bfc9da772dba342b52c1959859"
+    },
+    "dataList[id=99].content": {
+      "pl": "Egzoszkielet? Kiedy ona…",
+      "kr_sha256": "b7ca9656a24a9544e201213794c92e1e0dc4cdcc31a65eb261a3ca836eedada0",
+      "en_sha256": "15061b7e43c06e22a7f221162982e060457e81843efed4daaf5cb065a5eb4c2c"
+    },
+    "dataList[id=9].content": {
+      "pl": "Trzy dni temu pan Charlie, wysoki rangą urzędnik fabryki zegarków, stracił na rzecz Syndykatu z Zaułków magazyn, w którym zainstalował sejf czasowy. Pan Charlie przez trzydzieści cztery godziny na dobę…",
+      "kr_sha256": "a2e60a0d2eff80290eb64e0bc15d9f09d2c999d99974a4948ffb606f54dedf17",
+      "en_sha256": "a81c7d23f65f13639726bc55499a2563b838236ad57173967c400cdda205d7d4"
     }
   }
 }

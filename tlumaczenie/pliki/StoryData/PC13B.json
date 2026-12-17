@@ -1,0 +1,1134 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Tańczyliśmy, jak nam zagrała.",
+      "kr_sha256": "c37778246f0d5a7371694de58bc71bc04984d2d6cd7c09754c8f543dbfa25a60",
+      "en_sha256": "b0e7ff5b887fb68f23fca4bf12573bc86f759d61649a5c1badba820d483cfa51"
+    },
+    "dataList[id=100].content": {
+      "pl": "Czyli… i tak trzeba będzie zmienić się w potwora.",
+      "kr_sha256": "4281272b9101a35edb20a492a2eb442e81abb821b7e70a40f2bb9e75afb9dcbd",
+      "en_sha256": "c6d0b0a8d8612be495a01ff457a0c16b789c1d944a4a767f2eb25fd613499f70"
+    },
+    "dataList[id=101].content": {
+      "pl": "Ludzie odrzucają to, co inne.",
+      "kr_sha256": "cf3eb3110b83883d872b2e6b288ebf5f624fc66c3626d6ebc51901e193ae3ef5",
+      "en_sha256": "e4cd448ccdc88345fa99b9c73c37b592ff5a0d22f9aef9a213a8b03787f851a9"
+    },
+    "dataList[id=102].content": {
+      "pl": "To, co różni się ode mnie, co różni się od tego, co znam.",
+      "kr_sha256": "2ef92bc03311f5797d4b9fe5484ef4a77abd4616b208ea5afc9e29641dbe8afa",
+      "en_sha256": "5001d9573b2ce5bf76b36f82b2d4ea8fbf2fa83ec2e1fdd4212a536c742bf5d6"
+    },
+    "dataList[id=103].content": {
+      "pl": "Dlatego… poczujecie opór. Seaborny… są przecież inne niż ludzie.",
+      "kr_sha256": "198792584346ac26bfd4e3649ea11cee55b1fd42b1a54f5059dd1e94a03e16a5",
+      "en_sha256": "c6006dceb501665741a37807375bd587abd6b5bbdbb26a3c7d735e60c3dd933c"
+    },
+    "dataList[id=104].content": {
+      "pl": "Ale… wystarczy raz przełamać ten opór.",
+      "kr_sha256": "d403173a8d62d722ad31e89c3d943e5ffdcc916dc0c5aa542711eebe0b447eaa",
+      "en_sha256": "d217223fbbac44a081a7c08c46d0eede4a1a77fcda875a1ae9cfbcd4bf559ec8"
+    },
+    "dataList[id=105].content": {
+      "pl": "Pani Mayors… uważa pani, że natura człowieka jest zła?",
+      "kr_sha256": "fdddc77678ed3194831d9a405f48ed360fc2996993d310cf201202347f3abaf8",
+      "en_sha256": "fb14338217843dd9654fa59712b7a6222668d8173a5eb0b3b2dc7042e9e2c4b1"
+    },
+    "dataList[id=106].content": {
+      "pl": "Ludzie… są samolubni, ale to nic złego. Z tego samolubstwa wynika przecież wiele dobrego, kiedy na siebie oddziałują.",
+      "kr_sha256": "036b4c432f21c6e8c3c8715a6b65531a715db217bb7a89fd296c6fe1eec3e90e",
+      "en_sha256": "7e6b79bd6fe40b8125c825c0c9e33032d7f104975521a5e10dd090434c8a3c60"
+    },
+    "dataList[id=107].content": {
+      "pl": "Tylko że… skutki uboczne za bardzo się rozlewają.",
+      "kr_sha256": "2d16543e704316e3c8f9b7969965f811475b6e986a60cf982a00b56cbd7db82b",
+      "en_sha256": "57cef7b118388012741d4ce3288695774ef0d11b17bd928563c2aae868e42bf4"
+    },
+    "dataList[id=108].content": {
+      "pl": "Doktorze. Na niezliczonych polach bitew walczyliście w Rhodes Island o prawa zarażonych. I co… świat stał się spokojniejszy?",
+      "kr_sha256": "1f8308d147668e742d2ad4eaa34391ef945db191dc167aa90fd0894919cb738c",
+      "en_sha256": "5b32ebe4b7631a5f023044d8c304a2e6eadcdb957d43dbfc2a6d945c77cc5d69"
+    },
+    "dataList[id=109].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=10].content": {
+      "pl": "Myślałam, że jak zbliżę się do was w ten sposób, będzie wam łatwiej, ale rozumiem, że mogło to wyglądać na oszustwo.",
+      "kr_sha256": "c1c4b2e1bd5620be2d12e88434b06d5ed7f32f930a60ce688e20cce15275800b",
+      "en_sha256": "f1e52edd293b76341ec0ffd55cf43ab061c18cc5e5d2df5faa68640a6a01cfa5"
+    },
+    "dataList[id=110].content": {
+      "pl": "…Nie. Nic się nie zmieniło.",
+      "kr_sha256": "3cc829ebbdd4d64ba6606d6a327167090524d55a3ad8c3390534ee85612d5cea",
+      "en_sha256": "ee5b21f90173bb23c28caf78e27edd74f8a13e8e903000c3e3005fed4dc261c4"
+    },
+    "dataList[id=111].content": {
+      "pl": "Ale… mimo to wszyscy po trochu idziemy naprzód.",
+      "kr_sha256": "ed4ae1fe80e3563ba7af70b10e46776ab31d842f33120d0095245c052fce6d37",
+      "en_sha256": "4a8f7a2c6bb471a4ec62a15cc74db0878ade9bf8bb565d93b36b57c500e01c96"
+    },
+    "dataList[id=112].content": {
+      "pl": "…Nie zarzucam wam, że takie małe kroki nic nie znaczą. Wierzę, że nawet jeśli to potrwa, wasze starania staną się kagankiem, który poprowadzi ludzkość ku lepszemu.",
+      "kr_sha256": "4664b41b7ca9d90d4c8792723644ae2364efb60a84d1cd862c5f6860a78c5318",
+      "en_sha256": "2318a2bec73fdecc9eb1dc5c6b2ca05096db8a124ce228da756262f942d71620"
+    },
+    "dataList[id=113].content": {
+      "pl": "Ale wiesz co? Czy, kiedy tak idziecie po trochu, nie pociąga to za sobą zbyt wielu ofiar?",
+      "kr_sha256": "b5f65fe0904e60dec9149ae54ffd1488e0fcf0493f2d80082d14c505c9bc686f",
+      "en_sha256": "220d49ff13ba13d40a05c6902220d0a101f9c526c2798bbc3ec126083cf78fc7"
+    },
+    "dataList[id=114].content": {
+      "pl": "Każdego dnia mnóstwo ludzi ginie bez sensu. Niektórzy stają się niewolnikami tylko dlatego, że czymś się różnią, i żyją w beznadziejnej rozpaczy.",
+      "kr_sha256": "1fbc9812f4801c3b1992cbe6c98b3059ded47b485b84dd48809b519c17ea3d5b",
+      "en_sha256": "1221b5a4c348f0a72645e7bf43b4924bc93f856e3840c4b7746bc7d4d97d1870"
+    },
+    "dataList[id=115].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=116].content": {
+      "pl": "Zgadzam się z głosem, który zesłało mi światło.",
+      "kr_sha256": "63f103ed2d346d958159819e3f7e16188d60a3bf0354426b83a90039d7270c1f",
+      "en_sha256": "2839c861bb679425f92adbbc2e892c05d4be748d3ca6a6ffc56859213935e4d1"
+    },
+    "dataList[id=117].content": {
+      "pl": "Ludzie są ciężko chorzy… Nawet w bardzo, bardzo dalekiej przyszłości, nawet w dniu, w którym nadejdzie zagłada, będą bez końca szukać różnic między sobą.",
+      "kr_sha256": "2407ad9221201595c4ec6a20311436a91e18c86887430fb5816b8bb141b010b7",
+      "en_sha256": "1c7e198c7dfbb20a63ad2b930fe5110fed571e47ca12709f424c31e52decdb71"
+    },
+    "dataList[id=118].content": {
+      "pl": "Nawet jeśli wszyscy Ægirczycy wrócą do morza, ktoś zobaczy człowieka ze spiczastymi uszami, nazwie go Ægirczykiem, zelży i znienawidzi.",
+      "kr_sha256": "0f2d102b37490c82b0072b4ff0bb2a8d3c7f4bbbc0edfd1fe5c6969e81f6815b",
+      "en_sha256": "5620af5e363044a30cdd152cc5130ec525b5db4fb582b647280db0fbd1791c03"
+    },
+    "dataList[id=119].content": {
+      "pl": "Nawet jeśli choroba kruszcowa zniknie, ktoś będzie podejrzewał innych, że są zarażeni, i ich prześladował.",
+      "kr_sha256": "642f3520abbb030b04538f9222e5bb862a5403dd40d258e5dbd30d44ce39b871",
+      "en_sha256": "4f6c6094b6579de89c5dbfa4137c95b2b171a1b7b74dd7cc8ac4d2a513ff942d"
+    },
+    "dataList[id=11].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=120].content": {
+      "pl": "Ludzie są niedoskonali.",
+      "kr_sha256": "4642c68a2306236d5d257542066ac3a1d0da566bd55995fa0f0392d3adb46c48",
+      "en_sha256": "752ccb5c3be13c1e64a77ccae5045d27de10450265f7251561e50079ae29d6d8"
+    },
+    "dataList[id=121].content": {
+      "pl": "Tak. Masz rację, ludzi, którzy potrafiliby szczerze poświęcić się dla kogoś… pewnie nie ma.",
+      "kr_sha256": "2ca0a14318f0a465cec893bec2da8fcde089c859a7254b05980e579e7c7e2903",
+      "en_sha256": "b655bc4b8834a910f3e3bf70b4838b9b2a38a75e1651712aab21ed4d153c5e5c"
+    },
+    "dataList[id=122].content": {
+      "pl": "Ale Seaborny są inne niż ludzie.",
+      "kr_sha256": "2efdd8bf447bf2c4b15f74ffcc45c3b3877760ba5a02f9e0b8eb5b8eb1b51138",
+      "en_sha256": "418e3b65010b0f0a9515a3f500706382d306a0cdd01cb2b7f46c3cf06bdc2e65"
+    },
+    "dataList[id=123].content": {
+      "pl": "U nich nie ma bezsensownych, niechcianych ofiar. To gatunek, który ma siłę budować lepszy świat na wzajemnym zrozumieniu.",
+      "kr_sha256": "6eb922b7195d3732fde3006d68e23af2b34fa4eeccf8b48616a7c64543f8bc66",
+      "en_sha256": "ef8708469bd005eef4f8ccc439dc3f136c11a10147e60fd977b4090d0dff0e3a"
+    },
+    "dataList[id=124].content": {
+      "pl": "Bo to istoty, które szukają nie różnic, ale podobieństw.",
+      "kr_sha256": "169ccbf976e84a4dced45c2d6304e972554d6e27bfe9d62d55d3108bef20a209",
+      "en_sha256": "8b1dce646732bd8b5d148aad2ec7f182d5c405afec5abd121715dc942b78b234"
+    },
+    "dataList[id=125].content": {
+      "pl": "Ten dźwięk dzwonu…",
+      "kr_sha256": "fc9d07dc63c6fe509d71dfe149133b9aa81f9488cbe18f73bb807f5ddec1d8cb",
+      "en_sha256": "70c9d39823c8b91af882033cdbb7f123c21bdf59abda900ef65c8a51d3d02e10"
+    },
+    "dataList[id=126].content": {
+      "pl": "Przed Mayors coś zafalowało i zaczęło przybierać obcy kształt.",
+      "kr_sha256": "5fe11c69cfebeb788f25394f0f5b4b60fdb3dab3e7d6ef1516303edc3b8121b8",
+      "en_sha256": "7e213e96e3f6375e151df63ec44f4dc646b4fd97b73753839d5d47c01fcfb170"
+    },
+    "dataList[id=127].content": {
+      "pl": "Nie wiedziałem jeszcze, co to jest, ale to okrągłe coś wyglądało mi na ‘narzędzie’.",
+      "kr_sha256": "9ce25a212899f40a3714fceae025f9885fedf78153d2d041c95854b4691649b2",
+      "en_sha256": "35a07d984108ab35505ce70de6e6cdcc57e738d760904b2d5528813905708416"
+    },
+    "dataList[id=128].content": {
+      "pl": "…Najprawdopodobniej warunki do rozkwitu spełniała już wcześniej.",
+      "kr_sha256": "a5cad4cb2b69f036d0704ae9f401f6651734c752d7c24f8d349d99a0e56aff73",
+      "en_sha256": "52ad1f888699c31b19197bdebbd31bb6698bbdac16e5b327b12ff2ad00765e2d"
+    },
+    "dataList[id=129].content": {
+      "pl": "Brakowało jedynie siły, która by to wydobyła, a w tym świecie takiej siły nie ma albo jest znikoma.",
+      "kr_sha256": "80f2d68a4bcd0ac46a3e05c403de7974560406159d7e4ea1bdc24ad815c93c91",
+      "en_sha256": "d9f5ef16819ebd4f0ca18a53a2d1f5683a6181bb24360e87e08eb6ac6c2f7ac7"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Przepraszasz…? Dlaczego…?>",
+      "kr_sha256": "e6f9bbaf2743d0fc4615b40477e59f53ce45bc0bca9a7fb5cae9301c01fda806",
+      "en_sha256": "3cadd3206a0c60aeca31ae4dc14ffdb8e959e2eaa739e998bd4d1812b9c2e13a"
+    },
+    "dataList[id=130].content": {
+      "pl": "To… zupełnie co innego niż Arts. To, co powstaje przed panią Mayors… co to w ogóle…",
+      "kr_sha256": "db4ff2c8165d098a722b89c2624c2a8c0101562f803b0bac692e322cf95c601d",
+      "en_sha256": "4307027aa9de72860750a96065e7c42482d79dfa1a5a0808c2feb69227c43cf4"
+    },
+    "dataList[id=131].content": {
+      "pl": "…Jesteśmy bliżej wrót, więc silniej działa na nią miejsce zwane ‘Miastem’, z którego przybyli ludzie z Limbus Company?",
+      "kr_sha256": "265b3774c046b1ea92904f6fe21859e66b8344e07eeab5cdbcb56fe22dca1f33",
+      "en_sha256": "d66495e23c5e24a0cfe33b8ca706b4f58e45f513cde9ea620d7f35e3d646401c"
+    },
+    "dataList[id=132].content": {
+      "pl": "…Dokładnie.",
+      "kr_sha256": "9be0d8b20109719b4119945e1495d6b13e96d60b8a96fc0af79b81454357656b",
+      "en_sha256": "9c5e3b1931f722a3e38dff0d03e147ffe687992ebc572a9958d1aabb392f1ece"
+    },
+    "dataList[id=133].content": {
+      "pl": "Skoro połączenie z Faust… wraca do normy, nie ma co do tego wątpliwości.",
+      "kr_sha256": "c5711a0f59dbc5a91c0d046e33fc6aad9b92fc94e5f8373291ac4f2046b2678d",
+      "en_sha256": "9e391768602802610ed54850ac97c86fd32cc236b5ae516123a4748477ca9db2"
+    },
+    "dataList[id=134].content": {
+      "pl": "<C-czyżby ludzie z innego świata też… Mayors też może przejawić E.G.O?>",
+      "kr_sha256": "7d9acd99e87060a08c503e0ef544d0b4e5033cacfc449157dfb07def0c3b6293",
+      "en_sha256": "5f94f9dd7e7360bd3d67b0523746f557cc6818bce0e85e06f28472f3ed137d87"
+    },
+    "dataList[id=135].content": {
+      "pl": "Nawet jeśli to nie mieszkańcy Miasta, każda istota rozumna przeżywa rozterki i konflikty… Tak, Faust również uznaje tę możliwość za realną.",
+      "kr_sha256": "11e4b8a583a23d858b16311c3dff9c6dc5a5f97a64bf37db5e3e8ed314882d40",
+      "en_sha256": "ff92a4382d3bb50b9a4a403135b8ce86ad403f5bfbf0294d29781b9245b43b0c"
+    },
+    "dataList[id=136].content": {
+      "pl": "…Jednak.",
+      "kr_sha256": "17bd131cdab14c7424c922fef403485566d9bfdcbc397a8ff489870ef4a5a8ec",
+      "en_sha256": "0afb9ea3e25ffeb350a47c245646dfb4c908c969c970c45a4a109d7c10292953"
+    },
+    "dataList[id=137].content": {
+      "pl": "Co? Co to znaczy…?",
+      "kr_sha256": "bb642c8c6607cc5a42e25e865a9dd4a35957a5bf625452251ce506fcf8e5e6de",
+      "en_sha256": "5a951763e276aca9841967355b2a796956421cd3a5d721b1cdea230b0f25ec16"
+    },
+    "dataList[id=138].content": {
+      "pl": "Jeśli może rozkwitnąć E.G.O, to i na odwrót…",
+      "kr_sha256": "d659012f1e0f233a14ddbd393e8acf5fc693e7f30e4a6ebfc2f529af3b288331",
+      "en_sha256": "cad4bfd9a472daf6ab018b9a197ca666715c506d0d92773be7f1349d61b2c508"
+    },
+    "dataList[id=139].content": {
+      "pl": "…oznacza to, że może też się zniekształcić.",
+      "kr_sha256": "9a79722703e260136eb66a2cd561a1abc981460ddfe3c9b4d67963cb2b192f60",
+      "en_sha256": "98633385c3b3626417d30fa459680c71c3c92161ce966cc9153a5e9dd911497b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Pan Dante chyba chciałby wiedzieć, za co pani przeprasza.",
+      "kr_sha256": "0932faac623e8b90ffe81eab93c28c0539f954f7ca683578a8e7d26d0b2164d8",
+      "en_sha256": "60565119b4731d0e25851dead87e8082474294ecdf654766f3db5b791d421a7e"
+    },
+    "dataList[id=140].content": {
+      "pl": "<color=#dc3531>Mayors. Długo śniłaś i wymalowałaś sobie idealny świat.</color>",
+      "kr_sha256": "6efebbb43673c8cf4bb69bda148afc5bb195407a95c5de4652b0a2fb2d648f3d",
+      "en_sha256": "04ee33aaa48a3860c1d9e0ca11e27868f1260c8468a52c097dfd48063cc67012"
+    },
+    "dataList[id=141].content": {
+      "pl": "<color=#dc3531>A za drogę do niego obrałaś morze.</color>",
+      "kr_sha256": "6e7a17c7060a8cd5b343c7a7882b2d98f7bb383b8d0a7bd97eea9e68e136c823",
+      "en_sha256": "7ddea5e5f02a90d598486c974fe1abf5f437fd3f613e0ef1d1894fc5618ff971"
+    },
+    "dataList[id=142].content": {
+      "pl": "<color=#dc3531>Dlaczego więc… nie zdołałaś postawić kroku?</color>",
+      "kr_sha256": "55925e69c92c778348e208309ebcdb06635f4e8afec612149277dc94c0ca6bf5",
+      "en_sha256": "2e50463d2aef269fbd7ff8a510174ee159a62251027b9e25735ef0a085fafe94"
+    },
+    "dataList[id=143].content": {
+      "pl": "…Musiałam się do wielu rzeczy przygotować.",
+      "kr_sha256": "ae9b5c8220bc11a948418d83834f6dedda4526e29413d41cc7cca5444d98dc26",
+      "en_sha256": "5db5f31ec4b81c0bd648989a955a5f5f9c91c187fd328b08a8bf56b59c60b617"
+    },
+    "dataList[id=144].content": {
+      "pl": "Seaborny są piękne, bez dwóch zdań, ale żeby osiągnąć to, czego pragnę, potrzebowałam czegoś więcej.",
+      "kr_sha256": "413eeb59e1a1c70fc801d2e8f36dce2c20443445642868220ff27cdf80fa9650",
+      "en_sha256": "5725d9ca7d106f247ca369175b352c0b138831133ee436a8c7f1cd7bfb6b464e"
+    },
+    "dataList[id=145].content": {
+      "pl": "<color=#dc3531>Nie jesteś ze sobą szczera.</color>",
+      "kr_sha256": "6abc55c474b520eb706cb954b08a2f37b75e589006bcf08738e01a2a92261802",
+      "en_sha256": "d2c897ca3f85b049e3b45244ee04bca1c2909377ca9e01e8b5a0407fc8c7b8cd"
+    },
+    "dataList[id=146].content": {
+      "pl": "<color=#dc3531>Ja wiem. Ty też bałaś się stać jedną z nich.</color>",
+      "kr_sha256": "02ed5eada2665586cfaf7d3b1e35ddbcca5e60a8fa55712bb5df178bf3ca354d",
+      "en_sha256": "47c2ace8d168b3eb69b1c2a0c077ed7ad88c84d3e8b36e6e4822c55a6191ff57"
+    },
+    "dataList[id=147].content": {
+      "pl": "<color=#dc3531>Bałaś się, że stracisz jaźń, a twoje przekonania runą.</color>",
+      "kr_sha256": "b9ce9691b652778bc552d3c2ff6f4dd920216a42c3e796a7798f86487f841bd9",
+      "en_sha256": "b268c9ba12054f1ca4e6c1181c4a06ab04b5e05d65396b7cbacbea9fe59a85ad"
+    },
+    "dataList[id=148].content": {
+      "pl": "<color=#dc3531>Że porwie cię ogromna wola i staniesz się czymś pospolitym, jedną z wielu.</color>",
+      "kr_sha256": "031bd2f70bfcf96c007c0b82d32b1681e02f58f85aa258afa70d2c9faff9b7fc",
+      "en_sha256": "a89ff528f15480856aa4883ca2db091ac7b150d0f137f2107d4e844ca762e642"
+    },
+    "dataList[id=149].content": {
+      "pl": "…To przecież straszne, że wymarzone pragnienie może w jednej chwili zniknąć.",
+      "kr_sha256": "46e79130fcd55a8b4b5012d962444b722ff2548703ff3d226b699394baccccdc",
+      "en_sha256": "32898ed37f9661d6fe6b7303ce31518ddc01548d6a84021219ea4e844db4a2cc"
+    },
+    "dataList[id=14].content": {
+      "pl": "Hm? No… przepraszam, bo zrobiłam źle.",
+      "kr_sha256": "095a79e1c7677f942f3d9edd342affa8ab8c3a7f1dd564ba04995f9419996b1b",
+      "en_sha256": "3a827aca41175b660b8fcf465d2fa395ab4ac7145e72fe75893e55140179e530"
+    },
+    "dataList[id=150].content": {
+      "pl": "Z kim ona rozmawia?",
+      "kr_sha256": "f2606f6e71088a2587f7c7e3fd76cee75d1ea948d3e8de1b1c8ae84d68033a7f",
+      "en_sha256": "2649fbbbd675b2a0e206e9517d552f694720fc66e159c1e315febcb56ab4a9e1"
+    },
+    "dataList[id=151].content": {
+      "pl": "…Jeśli to zjawisko znane w Limbus Company, możecie mi je wyjaśnić?",
+      "kr_sha256": "30506e281f330258811d996facabd73fb9eba4813552eec08358302fc37a2ed8",
+      "en_sha256": "257a56ada2e618553e4fd6c2e7a03eb4e2066785bf95036028a1fc18277c90dc"
+    },
+    "dataList[id=152].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=153].content": {
+      "pl": "…Ona słyszy ten głos.",
+      "kr_sha256": "4d8ecb963f27e9a6f6b5a25d8b539ff6fd067575d275bb200bf2e0784cb35047",
+      "en_sha256": "beff0d16d064e797ffc83383784d49f9e239d3150e8b852b51a28f4daf26cad0"
+    },
+    "dataList[id=154].content": {
+      "pl": "Kiedy wiara, co do której człowiek był pewien, że się nie zmieni… runie w jednej chwili, kiedy straci niezłomną wolę…",
+      "kr_sha256": "ac27ac2145015ca3fe2da2d91b28035024fe9c2e9885fb9d2426c4ef4e5d69c1",
+      "en_sha256": "794ba35412ba8278fcb7c2f00a6ae2016923553dbdb42a11453c3b52d95a552e"
+    },
+    "dataList[id=155].content": {
+      "pl": "mieszkaniec Miasta może w każdej chwili zniekształcić się w potworną postać.",
+      "kr_sha256": "bde073acdd353cf907cb6b0d29c94e4a3b8e4bd5939843a3c621683b439557b6",
+      "en_sha256": "97f431fb4b1579cd786526df5f050042b1600e2b2d4614edb7cee1b6c6846d49"
+    },
+    "dataList[id=156].content": {
+      "pl": "Podobno w takich chwilach… najczęściej słyszy się czyjś głos.",
+      "kr_sha256": "8597501f7ad13c1a4c33669fd443d1fa32b63a279547a4ec11b2a90cb7191fd5",
+      "en_sha256": "c951bb64c5f7884c6d0a1eafa9aa66303311053c604bb4fc201305fb0b8ed553"
+    },
+    "dataList[id=157].content": {
+      "pl": "Zaiste, ci, co się zniekształcali, mówili przeważnie tak, jakby z kimś rozmawiali. Choć tak samo bywało i z tymi, co przebudzali E.G.O…",
+      "kr_sha256": "cf3d39717a2bc56cfebef897df87fda1c2198162adb143dcaf2e966fde47506f",
+      "en_sha256": "23323082bba70063cf6b11363b46d58707cced4de4b64af3e60c3a53f9c697c2"
+    },
+    "dataList[id=158].content": {
+      "pl": "…Na początku myślałem, że to głos Cathy, ale nie.",
+      "kr_sha256": "ea73656c3fe78fa3b5975b1da55ea151fdb0d92403d2d5df6be45e5b62dbd467",
+      "en_sha256": "4c8b85922822927b601a76a235fd406df84fd53c1ed406199836aef6e2693dd6"
+    },
+    "dataList[id=159].content": {
+      "pl": "Piękny głos… jakiś taki otulający, przytulny. Tak kojący, że nie chciało się głębiej zastanawiać… i ciepły…",
+      "kr_sha256": "ce3ec5cdea7e104d869d346221b13f55411ec2b3aa8c79be7c76b4c0b8b68f4c",
+      "en_sha256": "9209c479af12f0bd1aa2a751781a63080a2323c5a6ae010ef1efdec94b4f4a7d"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie… nie, chwileczkę.",
+      "kr_sha256": "5a60fe0a097bb54bf2389885fc692c02ae460349e6d6d8be48fe045a908a85c2",
+      "en_sha256": "6317c38e942ae525a650b42c9c8c29d2e5a715343514fe4d7fc534d68dd38003"
+    },
+    "dataList[id=160].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=161].content": {
+      "pl": "Ono… nie. Słońce nie tylko grzeje.",
+      "kr_sha256": "4f1948f342a658615a62441a7380a3810523f63bf85d2e246a1769d07f198542",
+      "en_sha256": "200f75baecc09513731f64a833939e6006e3a49420d2926fba047f0a7d94712b"
+    },
+    "dataList[id=162].content": {
+      "pl": "<Słońce…?>",
+      "kr_sha256": "728c79594029e8ccdfe637eec212874aa3278c4c87bd2bf3623eab43ed08b002",
+      "en_sha256": "c07dcb9ebd9394f1b345d43aac0eff4ac68944c9aa2cf33dae0860a642bcd315"
+    },
+    "dataList[id=163].content": {
+      "pl": "<color=#dc3531>Przecież nie obchodzi cię ‘przetrwanie’, o którym mówią inni wyznawcy, prawda?</color>",
+      "kr_sha256": "4057dfad4932df6a5cd55742ca9d8213a01664677c01bad72ba3577569ff535d",
+      "en_sha256": "17e3e1926fee959df4009600ba1b1793acf05e30ff7485d8f85dc847794223a6"
+    },
+    "dataList[id=164].content": {
+      "pl": "<color=#dc3531>Pragniesz tylko, żeby wszyscy choć przez chwilę pożyli w ciepłym świecie.</color>",
+      "kr_sha256": "d61bba5b70b50e670333b5722ffb199776c145b67f8892db8857b9aef67fa908",
+      "en_sha256": "1fde553ba9794f50c95ca6f2614450e52f9ac404b5d317390739e629d22dff84"
+    },
+    "dataList[id=165].content": {
+      "pl": "Tak. Nie można widzieć sensu w samym przetrwaniu.",
+      "kr_sha256": "d8558c3d6ddb19dcee94d50d5f9556d3da34f195af38446256fe745f28420fee",
+      "en_sha256": "bb2935da7d47c7ada60a8316887ae756e0692e8a801beee0003006424798aaf4"
+    },
+    "dataList[id=166].content": {
+      "pl": "Nie liczy się trwanie. Liczy się ślad, który zostanie dla przyszłości.",
+      "kr_sha256": "65fc9c6941bfb321282fda7381fce7f340eb9bc4d9372dcf07777ed426cdb089",
+      "en_sha256": "cab00228b3e536c8383ae2ed5b76343b36c83f6311c8f6346c858715315827de"
+    },
+    "dataList[id=167].content": {
+      "pl": "Gdybym tylko miała pewność, że światło potrafi ochronić jaźń… namowy, żeby zostać Seabornem, nabrałyby wielkiej mocy.",
+      "kr_sha256": "280c2746169c016db1e7a2370b7ac73cd4c9e0ebd7c03d39f52f1a7240802c64",
+      "en_sha256": "4ed1009c35dc8411df6ed55d65309be47593933b2ba7933c1f214cfa5ad3ad26"
+    },
+    "dataList[id=168].content": {
+      "pl": "<color=#dc3531>Nie musisz tak bardzo przejmować się zdaniem innych, Mayors.</color>",
+      "kr_sha256": "1430a0ea0fa89753729dd0dfe3728816e61dc865344fd25aca3cdc177b2da6c0",
+      "en_sha256": "9513901f5bb98bd19d899618decb3981826a417660c06c067e1d95d7d8b9a00c"
+    },
+    "dataList[id=169].content": {
+      "pl": "…Ludzie też mają własne pragnienia.",
+      "kr_sha256": "09af5c78296fab8b0dc8b410e88968a0e479eac21d72add38ea55ff0da460a53",
+      "en_sha256": "5044f821f1a057a63b8abecb17ce36258a90cb1201bc9873b08e93a7948f73e1"
+    },
+    "dataList[id=16].content": {
+      "pl": "Pani Mayors, najpierw nas pani oszukała, a teraz…",
+      "kr_sha256": "82674999f90f914372b245c0f438a5b3e6361a26b6725a0f9143d72a4177aa23",
+      "en_sha256": "d4caa9062f30eec3294998f15023f06c48e51bc81a0c6270713b60d76cd53d5d"
+    },
+    "dataList[id=170].content": {
+      "pl": "Nie wolno ich lekceważyć tylko po to, żeby spełnić własne.",
+      "kr_sha256": "3b33b27154d61b06ca2760ce397cdc9c61480b16f8894cc618a6b7ceca116f09",
+      "en_sha256": "066c1bcc43e9d2bd30735ccc84d42155620d8aa65f4fe731316b8f5a2475ded3"
+    },
+    "dataList[id=171].content": {
+      "pl": "<color=#dc3531>Sama wiesz, że wcale tak nie myślisz.</color>",
+      "kr_sha256": "6df165c1012b7daa7c20f25b755a6e1df33c8d1b7b09141d3c7aa8b4998358a6",
+      "en_sha256": "b309c71e8e1e6e62d45a6614847279e178c8fdfc312490ad2e37af449f3e2ab5"
+    },
+    "dataList[id=172].content": {
+      "pl": "<color=#dc3531>Kiedy ty tracisz czas, niezliczeni ludzie cierpią w okowach, których nie da się zerwać.</color>",
+      "kr_sha256": "4c2607830f45a6e1d149af44f2352c8f73b4a699bdd8e651b4d3810dca914c38",
+      "en_sha256": "765c0b0472e7b3292f7e636fa30386e4484e20cb9778c8931cfbb5305a644706"
+    },
+    "dataList[id=173].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=174].content": {
+      "pl": "To… niby tak, ale…",
+      "kr_sha256": "7d41854fc3f416a18a7c5c5fd12dc39f523735b8317267e9d9e22dd385fe1059",
+      "en_sha256": "a1514d4433ee08ad82e6502c89069241958ad35b5547b0e3a8987b7a7f501a97"
+    },
+    "dataList[id=175].content": {
+      "pl": "<color=#dc3531>Nie musisz ukrywać kształtu i barwy swojego serca.</color>",
+      "kr_sha256": "fe7547801637abeeaa010957541c0e674506809d389f6688907b6175ae9f2a57",
+      "en_sha256": "ed673304c927af6a2e7853ec2540ffaccf3892535ac2a0ea60a3097c81cac9f4"
+    },
+    "dataList[id=176].content": {
+      "pl": "<color=#dc3531>Wystarczy, że poprowadzisz ludzi z Miasta, a potem tych, którzy żyją w Terze…</color>",
+      "kr_sha256": "daafe985d380e65d002d92a1a7f9a5d42c2140a0d87b2c1156a92152941009b0",
+      "en_sha256": "d16c7f117e0b98ddf22a9bc8b47776c4d598e496b580628b5a192f661aba7ddb"
+    },
+    "dataList[id=177].content": {
+      "pl": "Nie możemy tego tak zostawić. Najpierw ściągnijmy tu operatorów…",
+      "kr_sha256": "90cc61d8870fa7dfb83b9a34fc9ce7cf37d3a1d6f1ce8dfd9a19ab9ac5026098",
+      "en_sha256": "9539138f44351ea02b1f530f5d228dc97c4735e76c431f9a6f2cfcddec47066f"
+    },
+    "dataList[id=178].content": {
+      "pl": "Niezidentyfikowane fale uniemożliwiają operatorom podejście! Doktorze!",
+      "kr_sha256": "2009ada6d58b3a5a00b0c29a691997abe3349f1905815d114140dca4c0d06dbd",
+      "en_sha256": "ee715fc6226632df584595b1f1aaba71a1639ba75671cbc4e11db8ce8e97aa7e"
+    },
+    "dataList[id=179].content": {
+      "pl": "Kiedy ktoś zniekształcał się nie za sprawą Monolithu… dziwny nacisk zawsze odpychał nas, jakby kazał nie przeszkadzać.",
+      "kr_sha256": "d8db240c4f72978190e95290ee48ac2d5aa71e88ef0b1cef7badf93adcf35279",
+      "en_sha256": "845d16c13e5dce02e4f9a49da88c18a2e1fa26b2f4a4ca868a238d31f011ea40"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=180].content": {
+      "pl": "Wyglądało na to, że… tutaj, w innym świecie, działa to tak samo.",
+      "kr_sha256": "89600763eda5943cfb879baaf096f15df909f1b994cef16a5b6ad7670a2c097a",
+      "en_sha256": "b615ff5ba531c65924f764d3a22fd6503d718645436886ae33b612dced84faa8"
+    },
+    "dataList[id=181].content": {
+      "pl": "<color=#dc3531>Bo przecież wszyscy w końcu… zmierzamy tylko ku miłości…</color>",
+      "kr_sha256": "6dbaf3a18122208e483fa092f9654e38e8b9bc309b762a8f789cef6d1ee07692",
+      "en_sha256": "c629327e839dd74f3185436952da5b376106002f838f37ff8bd34d4ca7e99c5a"
+    },
+    "dataList[id=182].content": {
+      "pl": "<color=#dc3531>Odłóżmy więc… to narzędzie, które może złamać nawet twoje serce.</color>",
+      "kr_sha256": "e9855186c7f3ce87228ce7646758a0a7133cddbc6fdd36b44f21ca2502a30670",
+      "en_sha256": "d17c2a3e5decd31e6bee90fba5ca822c88e68765a4a178e0e6671c19cc259675"
+    },
+    "dataList[id=183].content": {
+      "pl": "<color=#dc3531>Nie musisz kroczyć ciernistą drogą. Nie musisz pielgrzymować przez trudy.</color>",
+      "kr_sha256": "301c94adabdc53305dcffb52dc59871f6e31a4a478c06b6475978ba33524693a",
+      "en_sha256": "e2fb442bb57d3bd169967593ced07e01f58b7f101121b66643cd34961a6634d1"
+    },
+    "dataList[id=184].content": {
+      "pl": "Nie… ale ja i tak…",
+      "kr_sha256": "d1bde254c9e7de3621e65118e94d18145982c18c498570962cde184fcebb7b35",
+      "en_sha256": "eedb603fffb02564a6f9d5d7187c97577c9059d309193e8129e5a7ca63a5de41"
+    },
+    "dataList[id=185].content": {
+      "pl": "<color=#dc3531>Przecież sama uważasz, że… poza tym nie zostało ci żadne inne rozwiązanie.</color>",
+      "kr_sha256": "cc0495c82901ef21d3bdfe493aed99c415f403d96567ce5e2d43d3a212abc6db",
+      "en_sha256": "96839c0b5e1155f9590793bb903d0b27cd8384c6e45ffb566ac5f30b48aa3903"
+    },
+    "dataList[id=186].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=187].content": {
+      "pl": "<color=#dc3531>Zanim ludzie poranią się nawzajem złą wolą, czy nie lepiej pójść łatwiejszą i szybszą drogą?</color>",
+      "kr_sha256": "6796c73b4b27346b7155025850e9288550d864fa4ee63a9a048e36e01f2fb58d",
+      "en_sha256": "5382f819fb863a7f486b14a0554ac682683f42573bf513317d906c74a8dd0c8a"
+    },
+    "dataList[id=188].content": {
+      "pl": "Tak… masz rację.",
+      "kr_sha256": "344448830aaf7d9e88f0d6e4ac2f730a353a00a2c127c294e4cfde17021c65ac",
+      "en_sha256": "9ca286b407845f22bdc57249afd2171a944a81390f28ad64fbb22307aaf632d9"
+    },
+    "dataList[id=189].content": {
+      "pl": "Jeśli nie ma innego sposobu… trzeba iść naprzód… choć trochę szybciej.",
+      "kr_sha256": "0b657b0b0f640fe9907b4bb7a4b1dd6ace32ee85aa6b60227de0aad1b8a06606",
+      "en_sha256": "2177385f9bc0cf6407484df715c4b4d1c4ba06853a587d9e9727f3c73f9c9bfb"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ty… czego ty chcesz?",
+      "kr_sha256": "6929f0d6d2ce05c3c2607cc06f4b53dbdf238505ddbee543d957feebbac7bf52",
+      "en_sha256": "2aff2bd9e0b7c0283ba2f9936f93f9c2ae19746eacd9106530a1dc5c25f8b6b9"
+    },
+    "dataList[id=190].content": {
+      "pl": "<color=#dc3531>Tak, jak pragniesz, tak, jak pożądasz…</color>",
+      "kr_sha256": "1e165d199cfd78e98df6f9d6912a54a6c35e10617e9bce53e5da6fd4de828c92",
+      "en_sha256": "f8825529649dd604e5750d50542111a73b34ae20dc600a9fcfa17daf43199d05"
+    },
+    "dataList[id=191].content": {
+      "pl": "<color=#dc3531>Chodź, namalujmy i pokażmy im. Świat, który widzisz.</color>",
+      "kr_sha256": "f25b7e58fe0e99681dd656ea34eda89d8e9ca16c8c11dd8f8b76e4c35f79b1fc",
+      "en_sha256": "47da536f99741e0d5a66809860a7f7041f89c8f3dca486d67d99dfa7511e8e07"
+    },
+    "dataList[id=192].content": {
+      "pl": "Zanim dobra wola, w którą wierzą, stanie się zupełnie bezwartościowa.",
+      "kr_sha256": "7c5f40d191cded25fbc8a8c7f0ea5d820915c922e6d2c03c65439ea62c94bdfa",
+      "en_sha256": "6b7d078bdd866f2de5f24a7562b46dfc8a241d07d174a94f674bc50763a655cc"
+    },
+    "dataList[id=193].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=194].content": {
+      "pl": "<…Rozumiem, co masz w sercu i dlaczego chcesz przyjść do Miasta.>",
+      "kr_sha256": "bee0a314c52ea446f076c39f33685bb5dfe5728ddcf09bb3b9d78e0333fb928a",
+      "en_sha256": "5c55ffd2e3f68a0483e548be260b05f67d1e3db6f235d40ccf18a3e1272c30d3"
+    },
+    "dataList[id=195].content": {
+      "pl": "<Ale wciąż niewiele wiemy o stworzeniach zwanych Seabornami, o Terze i o Iberii.>",
+      "kr_sha256": "16d1e2bac6a380bd3e45c9c99358371c9aeec94bb66264a82be826d8d1ffe07f",
+      "en_sha256": "559807db7b2551e4ee94cc96a9eb7107f31216179556eb9bc256e3db056df2da"
+    },
+    "dataList[id=196].content": {
+      "pl": "<Nie wiem, co sprawiło, że tak ci się spieszy…>",
+      "kr_sha256": "6c1dea80f8aaf547a0825b9cc37ab99897ff8396b4fea06bf6603d96a7fecfe9",
+      "en_sha256": "533bd97073ed6a739b88ced0d3bc1d53be7a6994401319fd1a621cb6a1bc7324"
+    },
+    "dataList[id=197].content": {
+      "pl": "<…ale nie możemy zabrać cię do Miasta taką, jaka jesteś teraz.>",
+      "kr_sha256": "8f1afa63d72ab68bda9ebdbf606026bfee820f65dfbca82f502c7c0d0cca1929",
+      "en_sha256": "f4396db8536b4d1712227bf50656b63b2fc349c1c2b0997fcb354cc0978ab073"
+    },
+    "dataList[id=198].content": {
+      "pl": "Zanim Grzesznicy zdążyli przetłumaczyć moje słowa, Mayors, jakby zrozumiała moje tykanie, powoli przeniosła na mnie wzrok.",
+      "kr_sha256": "5f7b67826aa754aaadc51c88c294ebf6fcf2b1969276cfa34fa0524332190135",
+      "en_sha256": "f13f2f72fe2a2e914590e6224859d3ba22973a0eefda65e214e95f5cdd02e50a"
+    },
+    "dataList[id=199].content": {
+      "pl": "Mimo to muszę iść, Dante.",
+      "kr_sha256": "5c6f661fbc6376aeda2d71bf622733fda4d46768843995e021705ccb3924aae4",
+      "en_sha256": "654bbe55ed552a99353c4c13ceff2ea3d9af88c57825e2710f6085be4ded4df1"
+    },
+    "dataList[id=19].content": {
+      "pl": "Pewnie zaraz będziesz gadać to samo, co tamten dziad? Że chciał, żebyśmy byli pobratymcami, że to dla naszego dobra, i nie wiadomo jakie jeszcze dziwne wymówki, byle tylko zrobić z nas potwory…!",
+      "kr_sha256": "11ede6034999290677e9402470bf103587acafc4ea726e53118c8c8c9f21ec78",
+      "en_sha256": "d339ff75c2ced6954808f2a214b89766c5c42d65777f9f9d1041bc412e3f38ce"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ale… to my mamy przewagę.",
+      "kr_sha256": "683ad2a2a161aee612594ccf859eec395cb0b2bb51d629b788569f9244193932",
+      "en_sha256": "558f024e8c96673b001356a2d6d367dde1d278333e9af4dfe1bb422593f02b8f"
+    },
+    "dataList[id=200].content": {
+      "pl": "Wasze przygody były pełne porywających opowieści, a wasze słowa i czyny pełne życzliwości, ale…",
+      "kr_sha256": "49844ccd9eae638d25cc4ced54c4007a87778734f2f5f692cefbfb22cfe6a47c",
+      "en_sha256": "b88857a3e6ffa65f13d80019417a195aae3309a9d81380e26f4248a1eb3b1250"
+    },
+    "dataList[id=201].content": {
+      "pl": "to nie wystarczy.",
+      "kr_sha256": "a07eddc9fcea2a759713cfd32b5c5ee6db73f1287646d0b4b432f394a95228a0",
+      "en_sha256": "0da9823e328f1da304161b1def2a288ec91ce6f632f11aefdf1a425da3163306"
+    },
+    "dataList[id=202].content": {
+      "pl": "Uważa pani… że oni się nie zmienią?",
+      "kr_sha256": "ce394363f534066de3af8f81fc5baec7e05059ac975e3f5e01bdf1815dba4f54",
+      "en_sha256": "361ded86233729b29ab8de33869a6e77e8df8068fa5c23e19dce15a9143d4ccc"
+    },
+    "dataList[id=203].content": {
+      "pl": "Nie, zmienią się.",
+      "kr_sha256": "2ece15f322e4aba7375953d97224f5df5625dbb110f3beff5c415d3492d57275",
+      "en_sha256": "2695545098697a9e8094da1e93d7ba687df69a82c66c79ac82d0ef832049573f"
+    },
+    "dataList[id=204].content": {
+      "pl": "W bardzo, bardzo dalekiej przyszłości.",
+      "kr_sha256": "bbf64d8ea9eafa1d3ff5128557ee20641ba8f2f3d3f89bb64a93fb4266a78934",
+      "en_sha256": "e535670dad1920e70113fdc04c29ace2e8a8ddb0886bee8aeba240e59241657a"
+    },
+    "dataList[id=205].content": {
+      "pl": "Przed Mayors na moment rozlał się olśniewający blask.",
+      "kr_sha256": "443a26af7f206d07354c356e3b57ccf857737977cddeb154a8dbde785638357e",
+      "en_sha256": "74a13233b7cf48ef7363815acfb5cb5e036daf89121603d2f3159020e2cd4da0"
+    },
+    "dataList[id=206].content": {
+      "pl": "W głębi tego światła widać było morze.",
+      "kr_sha256": "ec93c4b62d41a9f76659adfbda7c199328c9946f3046e401b1163f1c945bb92c",
+      "en_sha256": "264a67514a923cd9bfbe33fd1d914ffec49213e075a774473198db38f3123b76"
+    },
+    "dataList[id=207].content": {
+      "pl": "Szum łagodnie rozbijających się fal, ogromna, złota poświata.",
+      "kr_sha256": "5798542b885d9eeb5a4aa73ca6fd86b27dbd23f526effc360f4bb1a7d7dc9c19",
+      "en_sha256": "379c8b16ca123f5580804b1d9cb6fdb4547453e498191e105394e9b0ee1a75f6"
+    },
+    "dataList[id=208].content": {
+      "pl": "Portal…? Skąd on się nagle wziął?",
+      "kr_sha256": "7d24a4e94eb18ba2bea8cf4ef5c729ad3d22344879cf40a18f66fac2265ca5a4",
+      "en_sha256": "c4138e018778270e907a1b622e9857c7a5ffe41dc8be495cf557ee10eabbd8b1"
+    },
+    "dataList[id=209].content": {
+      "pl": "<…Otworzył się loch wyobrażeń.>",
+      "kr_sha256": "a18ed88147689a3381eeb20607b8349c840bea00d5cb560fbe9554405ca344a8",
+      "en_sha256": "7933079cbac1c03d5eb5c01fc333eeac73bff7510a355221c77673eb0d7d280d"
+    },
+    "dataList[id=20].content": {
+      "pl": "Owszem, chciałabym, żebyście zostali Seabornami.",
+      "kr_sha256": "eed75e48b8b18d0072b2ddee57f0763ba894dbc8dc73c3bdd0b68a30b445d4b8",
+      "en_sha256": "1c7f1a8ccda026e65481b64f3d6f453c1b6b764430c8cc56b659411ef88513b0"
+    },
+    "dataList[id=210].content": {
+      "pl": "…Brama prowadząca do serca?",
+      "kr_sha256": "55f3406f9e8552779fc0d717cc301ab605ca1425a6f4f3e45580ff6bfb8d0633",
+      "en_sha256": "42f75e16d6954c22a17c0a7d6c8d3380ebd5b407c1df79e535c7f13cfd40b6e4"
+    },
+    "dataList[id=211].content": {
+      "pl": "Od tego miejsca… zaczyna się praca działu LCB z Limbus Company. Czyli to, czym zajmujemy się zawodowo.",
+      "kr_sha256": "0fc48b156120c1996e249e500b7d54a4d82b7a001fc130c5950853d00944ad34",
+      "en_sha256": "d6144619683585bac3437091bee9d936990cbf782e23925bf0e673c339c02e85"
+    },
+    "dataList[id=212].content": {
+      "pl": "…W tym, co nastąpi dalej, Rhodes Island nie musi nam koniecznie towarzyszyć, jednak…",
+      "kr_sha256": "1890f1aa85f5bf19d14b6f9472013c52def5ef60a4808d5992e46bfff4c654c3",
+      "en_sha256": "d13e29831f1b112ad2d4b53d1a40d09446c0fd73601cdb65d765f6a1cac54817"
+    },
+    "dataList[id=213].content": {
+      "pl": "<Pomożecie nam? Nie wiem, jakie wyobrażenia tam na nas czekają… ale chyba będziemy potrzebować waszej pomocy.>",
+      "kr_sha256": "ba1608cad08268552bc94dfa63d4d8f3911ab63266ac26d226867d0b3293bdf2",
+      "en_sha256": "7772e68a19406c15248f7fa52dc90fa4ec2f5a2574ad7703ee3a6facd247739c"
+    },
+    "dataList[id=214].content": {
+      "pl": "Doktorze. Doktor Kal'tsit.",
+      "kr_sha256": "a1ebcbd569e4b33a27cb3b0bdff1c2ef16d243373e05f636feccf74939488b97",
+      "en_sha256": "9051136fb5df7ca31033322239f0ab08ab0ffe3ccb853116bf2f9d14cce6f0a2"
+    },
+    "dataList[id=215].content": {
+      "pl": "…Przybyliśmy tu, żeby zbadać wrota, ale… nie chcę odwracać się od ludzi, którym możemy pomóc.",
+      "kr_sha256": "c1c79b741fb4e91407c77bbccba05d9d3966bfc89104ef3221c876de9ca9b182",
+      "en_sha256": "9bf448ea40b902896b45839c9aa609d53bcffea7432e6f85b321b96b6328e766"
+    },
+    "dataList[id=216].content": {
+      "pl": "Rhodes Island… przyjmuje prośbę Limbus Company o współpracę.",
+      "kr_sha256": "0331665c0ea0b262d2365c785df77db7c34c25ee7ee4d9b4b66be0d409ec5193",
+      "en_sha256": "3fa90ea98169f248b1e27f3d924667d7c04b709f9c531266db6a0f3303de6c67"
+    },
+    "dataList[id=217].content": {
+      "pl": "Ja też wchodzę.",
+      "kr_sha256": "3e090f71833b5d523155bd68dcf2e2812f5dae647a8aa4628c7f2da99d0e5a81",
+      "en_sha256": "8b73df0b245b59ff4767483ee7ace19417e2919a71b19575337ed62fb01d7fc7"
+    },
+    "dataList[id=218].content": {
+      "pl": "To jest Iberia. Nie mogę zostawić tego, co się tu dzieje, i to jeszcze sprawy związanej z Kościołem Głębin, samym obcym.",
+      "kr_sha256": "cff299bce18d71c07e61516eb6a5867a2cab4d0f25657572acd42a3b51f6745c",
+      "en_sha256": "09e79b80614644b0e3a64bb0779308ec5f5d70ae2e7c3359ea2de6a39781b260"
+    },
+    "dataList[id=219].content": {
+      "pl": "Proszę się nie martwić. Nie pierwszy raz wpuszczamy obcych do lochu wyobrażeń… I tym razem wyjdziemy cało.",
+      "kr_sha256": "db0e0baa37260fff7fd9c8cf06af9ab382af582a5f000a1de74918963481d972",
+      "en_sha256": "77c5d40e11d96e53e80834e65efd28ac5ca16959c68a84a56aa96934de97aac0"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ale… nie od razu. Wy też potrzebujecie czasu, żeby się z tym oswoić.",
+      "kr_sha256": "93323a9561136bc9fa5caaca228bf96a499a23f51011f75b4b8bb20c4de099e4",
+      "en_sha256": "35a402c4f2c382d321511dc3afc3715df918096a21f1b131f599fa79c86ebaae"
+    },
+    "dataList[id=220].content": {
+      "pl": "…Znowu nadciągają Sea Terrory.",
+      "kr_sha256": "7d0254a80267ba40756cf8c77989ccb1693ee471b1b30ead73fdd918a92cba08",
+      "en_sha256": "cd1982422af0d4065a03e471eaceca9e1a515d1f60a1f73fe769af7c31f4590e"
+    },
+    "dataList[id=221].content": {
+      "pl": "Skoro tak, ściągną tu pewnie i te Sea Terrory, które szły na latarnię. Wezwę Skadi.",
+      "kr_sha256": "1458d9f95dff8581dd66e9583c8374ee54bf5106c43b9bb333c15711b299843c",
+      "en_sha256": "b90da7ccdf67d79ac38e90ecc4c3ea0ee24e944d0edfd3b2920ff4afb64197b5"
+    },
+    "dataList[id=222].content": {
+      "pl": "Czyli zostajesz.",
+      "kr_sha256": "19cf61e16805e0367e61f6e539d6bde0735f923fd8be9e85deecdd0924cb96f9",
+      "en_sha256": "414a918e0797bb105a7a0fea3153a77e42e53bf8ca27aae9b632369a55d3ea65"
+    },
+    "dataList[id=223].content": {
+      "pl": "Zaopiekuj się Amiyą, Doktorze.",
+      "kr_sha256": "922971fded468d0e0fd0f8e0995f8c4e1f529bdf2a311e6a3f58bf6bdb4ffb03",
+      "en_sha256": "d1562dcb6dce140137ec6c06fefcbb4c0242083dd6f985cb02b3668d6a8caf32"
+    },
+    "dataList[id=224].content": {
+      "pl": "Za Mayors, która tymczasem zniknęła w portalu…",
+      "kr_sha256": "ac8ec6bea6dc99a39693b25a13a3615045910e9cb2e48d814f11d10b39aa8fba",
+      "en_sha256": "4f36f626f11c13f8e76a2eb1c9e1add8d42e19bb9068e902fd26b796bc3332fd"
+    },
+    "dataList[id=225].content": {
+      "pl": "…wkroczyliśmy w krajobraz, który wyglądał jak utopia.",
+      "kr_sha256": "0a2bc2ccfa80eb326e9bcd878806060bf858e105889786ed6ebc7056b2fdca2c",
+      "en_sha256": "122c700e4a862189579c095b4f11fd61ef0276bf7fc0b21a7633197bd5bf58b7"
+    },
+    "dataList[id=22].content": {
+      "pl": "Jeżeli nie zechcemy… czy możemy rozumieć, iż panna nie uknuje przeciw nam podstępu?",
+      "kr_sha256": "e650e41d34cf54a6e2057948014b9aacba328fcac97e1f04b5f7e6ad261e6af1",
+      "en_sha256": "9e6aa3e538e38d438255cfa0d1bf4b55d621a0e9088cdbdfcd352593c65ebcd7"
+    },
+    "dataList[id=23].content": {
+      "pl": "Mhm. Wpychać komuś znienacka komórki Sea Terrorów, jak Fabius, byłoby niegrzecznie.",
+      "kr_sha256": "2ec5f1fece95df305969bdb68ac15c512b58bbb915f1d7a5fffb8afa06825c5b",
+      "en_sha256": "df390505c3e070d1954340f7ef69d2926c834119fa51f79e0f25a8783fb7b200"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ha. Niegrzecznie…",
+      "kr_sha256": "2c2f9d21158ebe3db882267ec8595e20bc39bb19ecd288390e7155afea837799",
+      "en_sha256": "9dc0ea0d748dce37cb8e6dabec5263ba4168f8244c2da495c258e6d7a70c68dd"
+    },
+    "dataList[id=25].content": {
+      "pl": "Zaskoczyło mnie, że Mayors jest Biskupem Głębin, ale…",
+      "kr_sha256": "f3ab3b420158be92f3d2cb2e0bde635783fdc75954910658c5706ad63991984a",
+      "en_sha256": "4c02ff2ce0fd57a3f7557d765fa7b20b9947dbcc3db3391932c62713d6f23c2c"
+    },
+    "dataList[id=26].content": {
+      "pl": "w przeciwieństwie do Fabiusa, który zaatakował Grzeszników wprost, Mayors nigdy nie próbowała nas skrzywdzić.",
+      "kr_sha256": "e74ed978f4b6c9cd57ed5e62f46780bf458320f9921873b6247d4db6f592b694",
+      "en_sha256": "4d31c586c7f5a2f91e63bb038dcc56a8b63ff0d7bfd2bd0c3ecf7afc09cc47b9"
+    },
+    "dataList[id=27].content": {
+      "pl": "Co prawda, kiedy tłumaczyła nam to, czego nie wiedzieliśmy, o mało nie wpakowaliśmy się w poważne kłopoty z Irene…",
+      "kr_sha256": "c356a40b63c45611c3cb4b51c70112ccc64a9dbf205634fed313b331adcef6bc",
+      "en_sha256": "59c84ee9886fd77458adbf44d2d35a91529e3bdbcf2d6d93ccfe94dacb1da241"
+    },
+    "dataList[id=28].content": {
+      "pl": "ale to Mayors wskazała nam latarnię i to ona do końca ją naprawiała, mimo ataku rycerza.",
+      "kr_sha256": "1e1ad699685f4732f713898b98e56b064e95b56642a89165001f728161fa64cf",
+      "en_sha256": "d039a82e5ade2da24d89e8362566a19138133a3d4f4993305ccf1815b500f80b"
+    },
+    "dataList[id=29].content": {
+      "pl": "<Co cię łączyło z Fabiusem?>",
+      "kr_sha256": "9fe1de175bf7d0ddece2bc20e1dfbfe28bee50f49065ea67a396d037f3b64eb0",
+      "en_sha256": "44b98d39097b7d40bf78c23ddc1f69c2a60c3dda87ca3f195f734de302e6c205"
+    },
+    "dataList[id=2].content": {
+      "pl": "Fabius i wszyscy wyznawcy Kościoła Głębin padli, a nawet jeśli wezwie więcej Sea Terrorów, mamy dość sił, żeby sobie z nimi poradzić.",
+      "kr_sha256": "04cc3f1f334acb728f0d0f656b13d8bf42579589e1dbc33b68ad9b7b1d2ebc8f",
+      "en_sha256": "34ad07a630b56f7ef45f2494a0d2f9937b6e7260770f5ae20c748411dba49585"
+    },
+    "dataList[id=30].content": {
+      "pl": "Oboje staraliśmy się o świat, jakiego każde z nas pragnęło. Na początku biegliśmy w tym samym kierunku… ale teraz już nie.",
+      "kr_sha256": "888624bfce01fd57cbe4f5b0b58795647ae305bc72be35fd16e2dc4c67bf5400",
+      "en_sha256": "95162a5568193e899a2891d8d13c59a173ec1ffcbf3989d8c4aeb9463e508a76"
+    },
+    "dataList[id=31].content": {
+      "pl": "Kiedy zaatakowali was w wiosce, sama byłam zaskoczona. Pewnie… kiedy zobaczył, jak Faust i Outis naprawiają statek… nabrał na was apetytu.",
+      "kr_sha256": "f81abb68fd2fc142e2aa062bd9338d71326c17e8289360131be692de14001aff",
+      "en_sha256": "6fe73e0bb6eebda8203586d4e406a4ea0c92d826db0c10a738857ec4a9f7e06f"
+    },
+    "dataList[id=32].content": {
+      "pl": "Nabrał… apetytu?",
+      "kr_sha256": "1b38e1186347da3fdd88ba6d3426fd24792b05331c64c1219a835f9ba7dcb2c2",
+      "en_sha256": "56f06e7ecb46c366db39a89f0848cabc71a569fcf3854e7f9c05d72cbfd0993b"
+    },
+    "dataList[id=33].content": {
+      "pl": "Fabius uważał, że jeśli zdolni ludzie staną się pobratymcami… Seaborny będą szybciej ewoluować.",
+      "kr_sha256": "9fcf579f7cf5703632185c01ddbdf2e67c52267d05e3e479b59f3938b17441d6",
+      "en_sha256": "598ea59bc74471be9f430f493fb492d0cc7882dea06fa379ff331dd5224ea6b5"
+    },
+    "dataList[id=34].content": {
+      "pl": "Jesteś biskupem jakiejś sekty, ale nie chcesz z nami walczyć… No to czego właściwie chciałaś, pomagając nam?",
+      "kr_sha256": "bd12bbce957da690067ecb6d3873e6c59745a9ac7d56d1664baf223057fa201b",
+      "en_sha256": "4f327f2b3d96ab4cb5149b5184df55484e4080a7ae8abe740308738e078f9e92"
+    },
+    "dataList[id=35].content": {
+      "pl": "Chcę się dostać do Miasta, które leży po drugiej stronie wrót międzywymiarowych.",
+      "kr_sha256": "f5f58ebac1a8a6834ffe3dadc2d2ef6f27c5991f996c74e82cf71bb3f3d6eb9f",
+      "en_sha256": "4a1ecdec4f90d9c450c65f6e2fe1f0c39ca001998663db6a7b907051df4270d8"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Chcesz uciec przed wyrokiem Inkwizycji do innego świata?",
+      "kr_sha256": "b211e0b94b1e6efe18530c5145dc4f71781fc7f3911e0fb51585da5247cf0be2",
+      "en_sha256": "70c58f113abebcea30067d2a5d11d856d262f98be2f22e8cd01258d74401aaa9"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nie uciekam.",
+      "kr_sha256": "221f46f0007f558ede9189f00b87fada18e251cf8b8bff28c5d506b162f9718a",
+      "en_sha256": "129a7e5517f33007f8a36b4820bf308f1b7f2373c143eacbd6ca470347299423"
+    },
+    "dataList[id=38].content": {
+      "pl": "Po prostu chcę pomóc tym, którzy żyją w Mieście.",
+      "kr_sha256": "5f1d9244d9ab886ef564e79ef4af8b2504286eb89dd3ca21f91e45a7a3a5e29e",
+      "en_sha256": "39ccbd22dc44dfd08b46059712799ac2580fcc568d1e2464815d7140563411f3"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ja… zabiorę Seaborny do Miasta, z którego przyszliście.",
+      "kr_sha256": "16f213dde9753dba917a43adc7907a6f56448d3a1c13a020e38b900eb704e222",
+      "en_sha256": "ec5fb6d54102604256f4414b9bd3a05bfc6ecd7ac895fb179189bf256b23888d"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Słuchaj, Ægirko. Co ty sobie myślałaś, oszukując nas przez cały ten czas?",
+      "kr_sha256": "b3aadd17c95470edc2fd7910d5d34e0123c677f52e63bcb298c2f26785c8055e",
+      "en_sha256": "d4fe749f4887aee3e2a3f3f7b9921a2ec95da4201b181f4534754e9172bae9a0"
+    },
+    "dataList[id=40].content": {
+      "pl": "Chyba nie… zamierzasz najechać Miasta razem z tymi potworami…?",
+      "kr_sha256": "ed2db3a8a68408e5b1c53a225dc61d9216fc71bf9edb464dc7c17a5eb76e54a2",
+      "en_sha256": "1e881895bbb0b7749faeb1edef60bd77e63f8e010f1695d8063cb99d006c2603"
+    },
+    "dataList[id=41].content": {
+      "pl": "W tej chwili statkiem szarpnęło i nad pokładem rozległ się przeciągły ryk syreny okrętowej.",
+      "kr_sha256": "ee77117cae9b95e3d44f7904cbe55a9db8c276669aec9f09e8c623a43e612452",
+      "en_sha256": "ab1dfcd7edacfc427df5e4cdbe3efa18c20b83ced103723560a388df26c86f77"
+    },
+    "dataList[id=42].content": {
+      "pl": "…?!",
+      "kr_sha256": "69687a5f2624df38bca4380ad899858cd80e9b03ba8aaba7410c0930337b26f9",
+      "en_sha256": "69687a5f2624df38bca4380ad899858cd80e9b03ba8aaba7410c0930337b26f9"
+    },
+    "dataList[id=43].content": {
+      "pl": "Masas… płynie…",
+      "kr_sha256": "769ccc822ade056a30e270df3f08f4db5e42d3f73df5bea8434b3669538c9a02",
+      "en_sha256": "48485615442a548bbef804e039bdd4876e29b64acf35a3a46bd4bfa88cf0603e"
+    },
+    "dataList[id=44].content": {
+      "pl": "To… program automatycznej żeglugi?",
+      "kr_sha256": "b80c9c597ad98f6dd7c6e87b79307c1efe1dd01370cf0c3a183b27f72ee86532",
+      "en_sha256": "466a6d50e6037d6df7ee31e3d48a1bad24736e10694b3b08eb5c3542f00b5da6"
+    },
+    "dataList[id=45].content": {
+      "pl": "Od teraz Masas płynie do wrót międzywymiarowych.",
+      "kr_sha256": "78cda971435a3345e278544b22f54833660aa9f6c71ea9bb4c994b9e35300024",
+      "en_sha256": "62796cd81b54bf731e890d5b240df70a9c1bae4c1fefa3a01fb7607be91f60d3"
+    },
+    "dataList[id=46].content": {
+      "pl": "Rhodes Island i Irene wysadzę przed wrotami, więc nie musicie się martwić.",
+      "kr_sha256": "3ee17a1b9f90d89ceb462b580f24fc47f68c3b5d10904e2811fe6b7963733082",
+      "en_sha256": "3f36f249d52b0a668e4adb3d322f839dae3986f028e3aaa029a905e2aae461f9"
+    },
+    "dataList[id=47].content": {
+      "pl": "…I mam się nie martwić?",
+      "kr_sha256": "d09c55e19df8a4a237c23e1ca3be83b450638dfd5ed01d5d3c5388cfb99c6d53",
+      "en_sha256": "0f8917b27c6b50a3d4b235cdaa54f4262b06faf742cc9bd411feb5d5194e4376"
+    },
+    "dataList[id=48].content": {
+      "pl": "<Faust…!>",
+      "kr_sha256": "1686392f7cbaa22f61ed00260f2808519ff12b6be602d95be01961b08c2d9c5a",
+      "en_sha256": "2fa010d870747d2fb9633e273dde67b95350fcdb65dfff3b737a01fe8b82f9ae"
+    },
+    "dataList[id=49].content": {
+      "pl": "Proszę się uspokoić, Dante. Wciąż nie ustalono ponad wszelką wątpliwość, że te wrota prowadzą prosto do Miasta.",
+      "kr_sha256": "ee6c995b96ccaac8d85da84b2d701daf3f3f2cdc47443232ec18b621ae79527c",
+      "en_sha256": "d2a91cc5dcc71b587e972bee9222f934fd49ca66c72e0671bba453837d77abc3"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nie, na pewno prowadzą.",
+      "kr_sha256": "ddeae75f45bd909d200319bf222e217e96f71ef668d89cb9774caad64e663583",
+      "en_sha256": "38ec9c60f29ab208bf7dcdb1821ad1b4e8f0f6378aaca78958d93d0584fc2e45"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ciepłe światło i głos, który stamtąd dochodzi, są coraz wyraźniejsze.",
+      "kr_sha256": "d0c246c5dcd6ff568d11e69f40c83f06ebc56663a67771bbce8101962eeac39f",
+      "en_sha256": "03a3e59acc528a9a82c0ec83304a798262bf7dae6ca5f156f8e364a4cde037d7"
+    },
+    "dataList[id=52].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=53].content": {
+      "pl": "…A gdyby tak zabrać ją do Miasta? Czy to byłby problem?",
+      "kr_sha256": "3e92931e7eb4d3e9003089cffed3220366acdfcf702034c68d6dff3403bc2409",
+      "en_sha256": "2e1f5669d72e0ded3b958ad4a23f121b2b5b0fb9da02c024ae939765d118eb2e"
+    },
+    "dataList[id=54].content": {
+      "pl": "Z dotychczasowych walk wiem, że te stworzenia, Seaborny, są niebezpieczne. Ale nawet jeśli dotrą do Miasta, niewiele zdołają nabroić.",
+      "kr_sha256": "97972aba34ebb8bf6b7db58dd086481eb08d8aa91cd30394f88e331bd6750975",
+      "en_sha256": "31f5b5058ba55a30aa551db6ac455f551ac476d890756a239e058fa2c58b048a"
+    },
+    "dataList[id=55].content": {
+      "pl": "W Hongyuan wszyscy to widzieliśmy. Gdy tylko w Mieście pojawi się rozumna istota nieludzka… wkroczy Głowa.",
+      "kr_sha256": "da341e1768c3866134b9cd80c72e42b1d809b1065357991d8a6ba9ca94f92132",
+      "en_sha256": "3e72859d2f83be185931bcb9caa82678244d2d6ede1e53c34f5262b48bae8e35"
+    },
+    "dataList[id=56].content": {
+      "pl": "Rzecz jasna, gdy wyjdą na jaw okoliczności, Limbus Company może zostać pociągnięte do odpowiedzialności, ale… sądząc po wspomnieniach z Dnia Zagłady… najpewniej jej unikniemy.",
+      "kr_sha256": "fafb63302caec173bb1016dda3f939f7ae07c0ca136147c6c78a8809b97a71b5",
+      "en_sha256": "a99c57d43cf033e764baeea185cea6f07f29793ce83717020aa69da2230210c9"
+    },
+    "dataList[id=57].content": {
+      "pl": "<…Co o tym myślisz, Faust?>",
+      "kr_sha256": "8f9c4b665f07cfd16526f23dd3cb70d99ad44b61e464dcd3db51e0c5a5e37402",
+      "en_sha256": "65e6dcfaef76e0e7c8ea430439ceca2f9aac439afc159b70633718f7f718bad1"
+    },
+    "dataList[id=58].content": {
+      "pl": "Koszmar Miasta… Jednak zważywszy na ich właściwości, droga do Gwiazdy Miasta nie zajmie im wiele czasu.",
+      "kr_sha256": "dbf08c9d644376ddf39110bafd25964293363f370fd02747f4afbee07b5bc694",
+      "en_sha256": "daa7871a230fc04d556f53f66844279967ad898a41ffce6640ff1c4c4d8f5aa7"
+    },
+    "dataList[id=59].content": {
+      "pl": "…Nie byłoby też niczym dziwnym, gdyby uznano je za Nieczystość Miasta.",
+      "kr_sha256": "5fb87b80b9f806caa7195d4ee8bf2d9a0b9bedb1c6b20393d3530c1038a0e82a",
+      "en_sha256": "4c9eb7e7bc3f293c1151c33c5c21197f30a616c7ff254f05121b548875b52fcf"
+    },
+    "dataList[id=5].content": {
+      "pl": "Mniej więcej się domyślałem, co odpowie na pytanie Irene.",
+      "kr_sha256": "a2e63d3b4d6b11289c08afb82c30d01586b990e13dddd3e003246024fc2fd48e",
+      "en_sha256": "1d71ab9666d89d8e351ff32c3682d5043930b4ee02afeeb055cbf27fbbf8378a"
+    },
+    "dataList[id=60].content": {
+      "pl": "Nawet jeśli… czy to nie do przyjęcia? Jeśli nie Głowa, to Skrzydło. Gdy wkroczy osobiście, nie ma katastrofy, z którą by sobie nie…",
+      "kr_sha256": "ac68dbb5698d2fc774623d811af535c82c3568a3ca361b6e5dd9f172b0631b81",
+      "en_sha256": "77e760c14d52a45d8db27824e9c7ffe00194b787a1b9a12359c9cc426df1729a"
+    },
+    "dataList[id=61].content": {
+      "pl": "Kal'tsit, która słuchała Outis, stanowczo pokręciła głową.",
+      "kr_sha256": "21133b4077f964c4836ef79e8d5194317a0d726d8a3a49cfec8c388a29948eb1",
+      "en_sha256": "2917052d245695c8ac04328bc9f96dfe253da2896472720fa1cf7d4e5fcb1d60"
+    },
+    "dataList[id=62].content": {
+      "pl": "Nie.",
+      "kr_sha256": "8c6e35f1500682e012a4314a410e6c5e49257cb6b41c64b550b5ed0ab5b96e9d",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=63].content": {
+      "pl": "Technologia, którą się posługujecie, wygląda na odrębną dziedzinę, niezwiązaną z Originium.",
+      "kr_sha256": "6889e1e774e7e3a350a99698d8f546c58338bf59c1c6d842a57fb15e82886c2b",
+      "en_sha256": "63a32d2a0815421e6c856c553ca26d516e2dede93af516cdac442edd23305311"
+    },
+    "dataList[id=64].content": {
+      "pl": "Właśnie dlatego będziecie wobec Seabornów jeszcze bardziej bezbronni.",
+      "kr_sha256": "7b8eb41ced16598d4fb517e649b8fd6334909feb48a581d06955c987bbf213dc",
+      "en_sha256": "c797cf49805f71a1ee2772891c7b8e60d6f1847d64669092b5ce79c8514096ff"
+    },
+    "dataList[id=65].content": {
+      "pl": "Bo się uczą?",
+      "kr_sha256": "70faf469f67d4c4b3df1838091c0dd573a142405e77c8e0eb60bbd00a1927862",
+      "en_sha256": "cb766d77c5ffdb6505e3528bd8d3d1c3deba84e93f68acf6e5fa07cfebb986b8"
+    },
+    "dataList[id=66].content": {
+      "pl": "Tak. Ci, którzy dziś walczą z Seabornami na pierwszej linii, uparcie trzymają się ‘broni białej’.",
+      "kr_sha256": "3f278da55960980db876a8e967bac5ad581fa8497edd5da1c6b47482918d9e56",
+      "en_sha256": "83d33cb52c0b1adcc6cee07d996a4bc5ff706dbb9cfbeb6df8f2a3a0297fd4c2"
+    },
+    "dataList[id=67].content": {
+      "pl": "Kto sięgnie po zaawansowaną technologię albo potężną broń, najpewniej skończy jako ich pożywienie.",
+      "kr_sha256": "b73e077f5c21247543a9707edf9c0fd36481ac159017d00e5c0f6af3c59aab1b",
+      "en_sha256": "b8eb593a35ed8fba7bf2de9acf80f4d5debf627efda3b245ce0877e6761ae093"
+    },
+    "dataList[id=68].content": {
+      "pl": "To jak się uprzedzi to Skrzydło, które będzie z nimi walczyć…",
+      "kr_sha256": "90bf37188f1818744ad6610af95fb6b002686c8bfdefed6cf399213f9cb991a7",
+      "en_sha256": "c75b0ffcf1ad9f957c1df4c0d9cd1c25fe0b9dd1401e153bcb1562d8ce497259"
+    },
+    "dataList[id=69].content": {
+      "pl": "…Zdobycie zaufania zajęłoby wiele czasu. A i tak znajdą się tacy, którzy nie uwierzą i sięgną po inne środki.",
+      "kr_sha256": "e33d97aedd95ea2c6eacbc75150634b2032cbcf4291970c4890d125cb4e39167",
+      "en_sha256": "44675bfe8136c744e1b7f4c49ac79c5a5513da23c6346900e277cc466faffabe"
+    },
+    "dataList[id=6].content": {
+      "pl": "Albo powie, że to żadne oszustwo, że wszystko robiła dla naszego dobra.",
+      "kr_sha256": "b1c105142860b638554e1354ce920d73cccc8714f0f28937ab5cf716c988397e",
+      "en_sha256": "4dab44b3b26b2228869777bec3f9a99eb505fdd4d89e22a6ab6d67f834bf968e"
+    },
+    "dataList[id=70].content": {
+      "pl": "Jeśli wmieszają się Syndykaty z Zaułków albo Fikserzy, kontrola stanie się praktycznie niemożliwa. Chyba że Głowa od razu ogłosi ‘Tabu’, ale nawet wtedy… biorąc pod uwagę jej słowa…",
+      "kr_sha256": "072fa49eca8a467c6402bf30977ba626502ad28c3884fdde1ddb810ec3970659",
+      "en_sha256": "344149ed3c88a46a7fb3dfdc953e5b46fe5d13dd30283ebeac339bce2e058ed9"
+    },
+    "dataList[id=71].content": {
+      "pl": "Trzeba też wziąć pod uwagę, że niektóre osobniki mogą przyswoić sobie technologię Głowy, zanim zostaną z Miasta wydalone.",
+      "kr_sha256": "c03c8bba13daf2e7e795893b3e8eab23094c4f45b7d72891a42c3ae8e76d1057",
+      "en_sha256": "eafb52a632a6cc7eb0161e67a572c677ffb04db7f30e8e9f016e8eae8414faf2"
+    },
+    "dataList[id=72].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=73].content": {
+      "pl": "Jak zamierza pani pomóc Miastu, pani Mayors?",
+      "kr_sha256": "0ad25ccfc292000460a9b8ea54a46595adb11b451a1f081213671205e28cb332",
+      "en_sha256": "c50520fe6b90d289b43bcf62dde1d0ad952c0a5e75dca78c305c29fec96879a8"
+    },
+    "dataList[id=74].content": {
+      "pl": "Dam ludziom z Miasta szansę, żeby stali się Seabornami.",
+      "kr_sha256": "7bfec4717e8665a5132373253fbe7efa485084b1e0cbc9b46ab54c07cd62b6df",
+      "en_sha256": "fd0962c115218744b95141876b8b7bff84fd02697face1c373efcc484221d0d2"
+    },
+    "dataList[id=75].content": {
+      "pl": "C-co ty wygadujesz? Seabornami… co?",
+      "kr_sha256": "57405ad9a0261ad030b25517917eeb41e5dc6d6a8a52685149ae3631f3445ce2",
+      "en_sha256": "a1da8c33f4e9c216d2a77275cd59eef788ceedb180d925d1239fa88cf07440d9"
+    },
+    "dataList[id=76].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=77].content": {
+      "pl": "Ta gówniara też ma kompletnie odbite…? Co to niby za pomoc?!",
+      "kr_sha256": "442500277db8e9fa84dad4a99eb0616a173dbb9e4d91e7c6dca2f402ad5819d7",
+      "en_sha256": "40d899facb70ac4573056ddd0a0fd53b10c70e806fb7ff7e8ae20b0fe3c11f9b"
+    },
+    "dataList[id=78].content": {
+      "pl": "To… niczym się nie różni od tego, co robi tu Kościół Głębin, pani Mayors.",
+      "kr_sha256": "9cf0a240d30732c2c1b1e62a66daa09695f5677adb99de23ab5a317625e83070",
+      "en_sha256": "d1e9779e094ab8b305997e00f7054e75c4b2afe866a7b4bbc2ab7b26e61a1fa4"
+    },
+    "dataList[id=79].content": {
+      "pl": "Nie, to co innego.",
+      "kr_sha256": "fcf3ee26155e555fa455d885eb4f4237a8cd2e59f7c3df03303e24a37e9b9aa7",
+      "en_sha256": "dafb278323d1f586d8aaeab3f4de5df1a43f563e4130fb742186bcebbb95e3f9"
+    },
+    "dataList[id=7].content": {
+      "pl": "Albo wyśmieje nas na całego.",
+      "kr_sha256": "98723e29f385d027f0680172578960539a4df1f24844db7b3f2efb9dd7aedb2a",
+      "en_sha256": "c0f2220dbab69993330aebd8c8b38328bac156455527704e14723456c6620972"
+    },
+    "dataList[id=80].content": {
+      "pl": "Bo… w Mieście jest ‘światło’, które ktoś rozsiał.",
+      "kr_sha256": "189ddb83a452ed9b3490f2dd91243bc4c4e9bbec4ad1d7e7463b83f9eef60536",
+      "en_sha256": "1e0874f18c3504c7ca06d24863fc246befc8849314dcc3e79b415b15c1ed499c"
+    },
+    "dataList[id=81].content": {
+      "pl": "<Światło…?>",
+      "kr_sha256": "33b91c721f8af7706babe3041a2c1f8d7cc0bbac6b503811f875d24413ee0bf6",
+      "en_sha256": "b192d80e7a35e25aa7ed0df0c8b172b8d1630121865bcd2c5c77839778ba0340"
+    },
+    "dataList[id=82].content": {
+      "pl": "Białe Noce i Ciemne Dni. Światło, które wtedy wystrzeliło w górę. Skąd pani o tym…",
+      "kr_sha256": "1b85701f0df1cfe97d23929b48dcdf6995b7d4f09d9421d1f759055ae057ca6d",
+      "en_sha256": "d2d5a44d7942056f9667c766ef89750d303af79379d04134e23599cfd9cc5975"
+    },
+    "dataList[id=83].content": {
+      "pl": "Czyżby.",
+      "kr_sha256": "6845f26daeb67b4c39b48218ead6c05b2285110828eda85dd2f35604e7afb2d0",
+      "en_sha256": "33e9cbc67004ec24f77f7f6079d1fbfdebe26fc04606a8d3cdb5fbf7f4cdfc6a"
+    },
+    "dataList[id=84].content": {
+      "pl": "Stać się Seabornem… to dać się ponieść potężnej woli zwanej We Many.",
+      "kr_sha256": "4d83d8b3e918afbfe51cd5934b8b6779b2aefb066b56c4d57434e0efc881c48e",
+      "en_sha256": "15ebe0c85bc9a4dec9e1dde284a436ad7cddc669341a83b1393eeb7bf9f2d4b2"
+    },
+    "dataList[id=85].content": {
+      "pl": "W jednej chwili odradzasz się jako istota altruistyczna, ale większość traci przy tym jaźń.",
+      "kr_sha256": "13accdfd52df4f59b1ab26f967e887124ac01c29db9b817b44795837e01cb053",
+      "en_sha256": "c5d7c3a8118e3907442a208ccc48722617bd5ca8669be8bc3556a269f3107ca6"
+    },
+    "dataList[id=86].content": {
+      "pl": "To zawsze mnie gryzło.",
+      "kr_sha256": "0f7dd140bbc39ce74515a3e9e5841f39efe342d4e1b963a2b9ef37fd8c839129",
+      "en_sha256": "bc4b7277df62a274647cee31f96a9d3f3fae1ebf99569c2d2f70cfd434358614"
+    },
+    "dataList[id=87].content": {
+      "pl": "Każdy ma przecież własne przekonania i marzenia… Stracić wszystko razem z jaźnią tylko dlatego, że zostało się Seabornem, to zbyt bezsensowne.",
+      "kr_sha256": "ed95a55ebf602d07cf538484a1cfb976e85950742b949671d20404ee8c5bedc6",
+      "en_sha256": "892459e27b2090d50c9585759a5376617ee28c45ff28eb03bcd30baf2c14ae24"
+    },
+    "dataList[id=88].content": {
+      "pl": "Chciałabym, żeby każdy ‘Seaborn’ miał własne pragnienia.",
+      "kr_sha256": "9b587164fa6540e9078bfc7c2800df9efa2e5a02b5890a7097aef90f2badedd1",
+      "en_sha256": "583ea1e16b1cf3784507e65e9ea6f35dac3c8d9e66d2c6055ab3e92cadd9d7d5"
+    },
+    "dataList[id=89].content": {
+      "pl": "Ale… żeby popchnąć je ku takiej ewolucji, światło, które dociera tutaj przez wrota… jest zbyt słabe.",
+      "kr_sha256": "cce3dc305ea913057a1446a2b184aa7cb1b28bab8c658e2ae75d66b19be9cf1d",
+      "en_sha256": "b463e2ad9000d008a519be8b9487940051f79cb93f2ac81674916e073f257c88"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ale odpowiedź, którą Mayors wybrała, patrząc na dalekie morze… była czymś, czego nikt z nas się nie spodziewał.",
+      "kr_sha256": "b2ebc0fe11f000821b5866517aa1194bcb5151d67f606f93a66ed78076d9a5d6",
+      "en_sha256": "4fbc1d522c3b6c9b11b08baf4727773b701d598ccbac44b886082f154a3e1283"
+    },
+    "dataList[id=90].content": {
+      "pl": "Gdyby było światło Miasta, światło bardziej bezpośrednie… może dałoby się obdarzyć każdego Seaborna jaźnią, indywidualnością.",
+      "kr_sha256": "b2bed11283013d2935fd0e9380681bc83f94c89530f6f80174a043e01a790192",
+      "en_sha256": "ffaf3935e1733fcf1c89c99395ca543f0aa82a524744465630ddd50014a9155e"
+    },
+    "dataList[id=91].content": {
+      "pl": "Skoro tak, czemuż panna, miast zbadać jeno światło i tu powrócić… namawia mieszkańców Miasta, by stali się Seabornami?",
+      "kr_sha256": "fcc98a92c53873c4ebc01372b037faa4b5814e76cb695481b868a15769330749",
+      "en_sha256": "b120ebcb40105d2f028dafd28e6d0b90bff9193d1219d743f14d88fe92a6a02e"
+    },
+    "dataList[id=92].content": {
+      "pl": "Na początku myślałam, że wystarczy mi trop prowadzący do ewolucji. Ale zmieniłam zdanie, kiedy usłyszałam opowieści Don Quixote o przygodach.",
+      "kr_sha256": "cfc797ae0f942a81e96631ee68c9a25cfe57b38cbbece9bca3600160d5d8fa46",
+      "en_sha256": "9c92d1e964997c3b3f2d962e23c4415a9997504413332903281178c58842b937"
+    },
+    "dataList[id=93].content": {
+      "pl": "Moje… opowieści…?",
+      "kr_sha256": "543fc7a5b5bd63d13ae2ee803bea99ce91fea3e06a58adead884539202c3e195",
+      "en_sha256": "9a1cc02c82b3bfec1ef9f8c1f6c3da35051f9238e93bfa101cc1a559e9597843"
+    },
+    "dataList[id=94].content": {
+      "pl": "Nie wiecie, jak niebezpieczne jest wasze położenie.",
+      "kr_sha256": "0a8b3f9cd7a5a24294502c284a5598adc06c1a94a0f5658611b0f977de2e0955",
+      "en_sha256": "42f16845830e61a5ea6730aec5f9cc45e57049a58a9cb8e29509f57c59a73fb0"
+    },
+    "dataList[id=95].content": {
+      "pl": "Bo… od początku to był wasz dom.",
+      "kr_sha256": "c710d9e9277484d8bd28debc37d11cb8cb2844161e69a27786edee3abe918329",
+      "en_sha256": "6dd29236ed2819cfd8c5d2e973298bd0760e99b0f2029994e0ce8a69599f8783"
+    },
+    "dataList[id=96].content": {
+      "pl": "Bo światem, w którym żyliście, jest to Miasto, gdzie życie stało się marnym towarem na zużycie, a złoto jedną z nielicznych wiar.",
+      "kr_sha256": "c57808687201e3b471ff77e01ac6221bc04f02159a7717c9871587ef03f05b29",
+      "en_sha256": "83f2273e44e5529ea66baa14b70b85ce9e1c0a89fc85d49f130a1f6005bacc24"
+    },
+    "dataList[id=97].content": {
+      "pl": "Miasto, żeby przeżyć dzisiejszy dzień, odwraca się od przeszłości i rezygnuje z jutra.",
+      "kr_sha256": "28ee1911b1f2e7a70979803197eb1441379a6939da346b5eca1e80aa78698a4c",
+      "en_sha256": "a1b1543bead718098e99afe47b54a1954ebac69e447f63b88566e8ef6df86304"
+    },
+    "dataList[id=98].content": {
+      "pl": "Tak jak ja potrzebowałam światła, Miasto potrzebuje Seabornów.",
+      "kr_sha256": "c46bd881dbd04e5e9a729743ec74a96851848b691ac489395f544856ca7ced47",
+      "en_sha256": "5875b477eec89c0097eaff923251d694163e1698e086f21cbb2e548f2f326b37"
+    },
+    "dataList[id=99].content": {
+      "pl": "Ich nieustępliwej siły życia, która chroni przed śmiercią, i bezwarunkowego altruizmu.",
+      "kr_sha256": "6a15bc7d5ea74fda5db2f4db4638f8a389aa95f95e008abdf0946c59d109ceaf",
+      "en_sha256": "af738772bd76a5e8ebdd4daef84c910e1414cbf002f16f073e1d6532aee56ee2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Przepraszam.",
+      "kr_sha256": "b6b3f5e7797db189a945d349d837155ee3f9773843a8cdfb341d699b02029372",
+      "en_sha256": "e2e046944cce02d63bd8b1d3eb640135dd2c957f2087d5604536b7ab2b19a07d"
+    }
+  }
+}

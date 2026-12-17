@@ -40,7 +40,7 @@
 |      000 | Wataha Heishou - Gałąź Mao                         | Season 5: Oblivion [Nocne Zamiatanie]                         | Lenistwo          | Rozerwanie            |
 |      000 | Poborca siłowy 3. klasy T Corp.                    | Season 6: Zàng Huā Yín [Czas Zabijania Czasu]                 | Pycha             | Drżenie               |
 |      000 | Dowódca Zespołu 3 Awangardy Udjat LCA              | Season 7: Kumo no ito · oti on akA                            | Pycha             | Drżenie, Zatonięcie   |
-|      000 | Dom Pająków: Piastun ze Środkowego Palca           | Season 7: Kumo no ito · oti on akA                            | Żądza             | Oparzenie, Krwawienie |
+|      000 | Dom Pająków: Ojciec Środkowego Palca               | Season 7: Kumo no ito · oti on akA                            | Żądza             | Oparzenie, Krwawienie |
 |      000 | Szef Biura Klin                                    | Walpurgisnacht - X                                            | Żądza             | Drżenie, Oddech       |
 
 ## Profile
@@ -1501,30 +1501,30 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Welcome. I'll show you what it means to really 'dress up'... You may look forward to it.
-- **Poranne powitanie:** Don't laze around just because the Parade doesn't start until nightfall. You there, your seams are tearing. Stand still and I'll fix you right up—and you're skipping breakfast today.
-- **Popołudniowe powitanie:** Hemobars... I'd rather starve than chew on that piece of cardboard. Ah! Why don't you help me test the shooting range? No one's managed to best my score just yet.
-- **Wieczorne powitanie:** Mm... very well. Positively dashing. Feasting my eyes on the costumes and the masks of my creation walking the night streets does wonders for alleviating my fatigue. ... Hold on, that fool's worn his outfit inside-out again...
-- **Rozmowa 1:** I'm not THE Barber for nothing. Though I am but a Third Kindred, my skill with the art of cutting is second to none in our Familia... ... This is not a challenge against the Father, so I would prefer if you didn't misconstrue my claims.
-- **Rozmowa 2:** I need sturdy, durable string to sew these onto the skin... hm, no. I suppose leather straps would work better for that purpose. Haah... I suppose I can't use just any leather. I'll go find it myself.
-- **Rozmowa 3:** Wait... which one of you was responsible for the attraction maintenance yesterday?! You saw me hit the target, yes? Did you see it go down? No! Don't tell me you're slacking because Father isn't here to watch your every move!
-- **Rozmowa po synchronizacji 1:** Snip, snip. Every thread of fabric hanging like hangnails must be snipped off. Same goes for guests who do not mesh so well with the Carnival, those lesser than even my scraps of leftover fabric.
-- **Rozmowa po synchronizacji 2:** Ha! Hahahaha! The sheer audacity makes me laugh! How dare you saunter in here with clothes so unbecoming of my attraction?! I'll kill— No. Sit still, and I'll cut you up and teach you what it means to dress for the occasion!
-- **Bezczynność:** This is my home. I was on my journey home, when— no. This is where my Family is. This is where my Father and Children are.
-- **Synchronizacja:** How are the preparations for the Parade going? Costumes? Stage prop? Haah... you lazy bums. I will take over the final review of the preparations!
-- **Wybór do składu:** You called?
-- **Wejście na etap:** Carnival time.
-- **Wybór w walce:** Hm? Did the strap for your mask fall off?
-- **Rozpoczęcie ataku:** I'll snip off the carbage!
-- **Przełamanie wroga:** Huh. Did the seams burst?
-- **Przełamanie:** Tsk...
-- **Pokonanie wroga:** Not even worth a patchwork. Fall apart where you stand.
-- **Własna śmierć:** A-at least let me keep the mask on...! ... Then... kill me...
-- **Udana próba:** Heh. I knew I'd be coming first.
-- **Nieudana próba:** ... Why won't this ride start?
-- **Zwycięstwo:** The Parade itself went off without a hitch... but I saw some of you wearing outfits not up to my uniform regulations. Haven't I told you that I will not tolerate anyone wearing the clothes of my own making in such slovenly manners?
-- **Zwycięstwo EX CLEAR:** That was a Parade worthy of the Carnival... Heh. The Lady of the Parade wears a particularly dazzling dress... I needn't tell you whose design it is, must I?
-- **Porażka:** Are! You! Seeing! This! Mess! I'm almost ashamed to return home in this state... Oh... But... to what home will I return? Is it even there, still?
+- **Pozyskanie Tożsamości:** Dobrze, że jesteś. Teraz pokażę ci osobiście, czym jest prawdziwy strój… Możesz się cieszyć.
+- **Poranne powitanie:** Nie rozleniwiajcie się tylko dlatego, że parada jest w nocy. Ty tam, pruje ci się szew. Zaraz zaszyję, więc stój i nigdzie nie odchodź. Śniadania nie będzie.
+- **Popołudniowe powitanie:** Batoniki z krwi… Wolę głodować, niż żuć tę tekturę. Ach! Lepiej sprawdź ze mną stanowisko strzeleckie. Jeszcze nie widziałam nikogo, kto by pobił mój wynik.
+- **Wieczorne powitanie:** Hm… Dobrze. Bardzo pięknie. Kiedy widzę moje kostiumy i maski przechadzające się nocnymi ulicami, całe zmęczenie znika. …Chwila, tamten znowu założył ubranie na lewą stronę…
+- **Rozmowa 1:** Stanowisko pierwszego balwierza zajmuję, bo mam wybitne umiejętności. Jestem tylko Trzecią krewniaczką, ale pod względem kunsztu nikt w tej Rodzinie mi nie dorówna… Ach, to nie jest wyzwanie rzucone Ojcu, proszę nie zrozumieć mnie źle.
+- **Rozmowa 2:** Żeby przyszyć to bezpośrednio do skóry, potrzeba mocnej, wytrzymałej nici… nie, lepiej od razu rzemienia. Haa… A nie można użyć byle jakiej skóry. Będę musiała sama jej poszukać.
+- **Rozmowa 3:** Chwila… Kto wczoraj doglądał atrakcji?! Trafiłam, a tarcza się nie przewraca! Myślicie, że skoro Ojciec nie patrzy, można się obijać?!
+- **Rozmowa po synchronizacji 1:** Ciach, ciach. Każdy strzępek materiału, który odstaje jak zadziorek, trzeba odciąć. Tak samo gości, którzy nie pasują do Karnawału. Nie są warci nawet ścinka.
+- **Rozmowa po synchronizacji 2:** Ha! Ha, ha, ha, ha! Aż mnie śmiech bierze! W takim niestosownym stroju chcieć się bawić w atrakcji, którą stworzyłam?! Zabiję… nie. Stój spokojnie. Sama cię przytnę i nauczę, czym jest etykieta!
+- **Bezczynność:** To jest mój dom. Byłam w drodze do domu… nie, tu jest moja Rodzina, tu są Ojciec i Dzieci.
+- **Synchronizacja:** Przygotowania do parady skończone? Kostiumy? Dekoracje sceny? Ha… Mięczaki. Ostatni przegląd robię ja!
+- **Wybór do składu:** Wołałeś mnie?
+- **Wejście na etap:** Czas na Karnawał.
+- **Wybór w walce:** Hm? Odpadł rzemień, którym przyszyłam ci maskę?
+- **Rozpoczęcie ataku:** Hołotę się odcina!
+- **Przełamanie wroga:** Ha. Szew puścił?
+- **Przełamanie:** Tsk…
+- **Pokonanie wroga:** Nie warto cię cerować. Rozleć się.
+- **Własna śmierć:** Z-zostawcie mi maskę…! Zabij… cie mnie…
+- **Udana próba:** Hm. Oczywiście najlepszy wynik jest mój.
+- **Nieudana próba:** …Czemu ta atrakcja nie działa?
+- **Zwycięstwo:** Parada przebiegła bez zakłóceń, ale… widziałam kilka niechlujnych strojów. Chyba mówiłam, że nie pozwolę, by moje kostiumy tak się prezentowały…!
+- **Zwycięstwo EX CLEAR:** Parada godna samego Karnawału… Hm. Kostium gwiazdy wieczoru prezentuje się dziś wyjątkowo okazale. Ciekawe, czyje to dzieło?
+- **Porażka:** Wszystko! Kompletnie! Do niczego! Wstyd mi wracać do domu… Ach… czy w ogóle został mi jeszcze dom, do którego mogę wrócić?
 
 ### 000 Wataha Heishou - Gałąź Mao — Outis
 Season 5: Oblivion [Nocne Zamiatanie] · Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.
@@ -1648,30 +1648,30 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** The hare has no name. I am nothing but an animal lurking in the shadows.
-- **Poranne powitanie:** Without your calling, the shadow dissipates under the sun. You may focus on your business of the day, my lord.
-- **Popołudniowe powitanie:** Your luncheon is prepared. Now, I retreat into the shadows to ready myself for the assault you foresaw would unfold over this meal.
-- **Wieczorne powitanie:** All in position. Give us but the smallest signal, and this husk of hares shall descend and blot out the very moon—the very last light your foes shall ever see.
-- **Rozmowa 1:** Impertinent as it may be, I must impart to you a word of advice. Hold us close as tools in your hands, my lord, but never close to your heart. The loyalty of beasts lurking in the umbra lies with the title, not the one who wears it.
-- **Rozmowa 2:** Where a shadow falls, two shall spring from whence it fell. Were we to be captured, we will dissipate like the traceless dust; we will have never heard nor seen of you, my lord.
-- **Rozmowa 3:** I have no interest in the other Heishou, for I already know all that I must know about them. You needn't inform me of which Pack you wield, or the individualities of whom you wield. Were you to regale me of them nonetheless, it shall be but the ephemeral play of shadows, to be forgotten soon since.
-- **Rozmowa po synchronizacji 1:** There is no more to be done here, my lord. The other hares are scouring the building in search of more to graze on. If you have no remaining commands, I will excuse myself... but I will remain vigilant of other lurking beasts.
-- **Rozmowa po synchronizacji 2:** The cover of darkness provides a great advantage to the beasts... Do you understand? Your life was forfeit the moment this hare locked its eyes upon you.
+- **Pozyskanie Tożsamości:** Zając nie potrzebuje imienia. Jestem tylko bestią w cieniu, niczym więcej.
+- **Poranne powitanie:** Jeśli mnie nie wezwiesz, póki świeci słońce, jest tak, jakby mnie nie było. Racz, mój panie, oddać się swoim sprawom.
+- **Popołudniowe powitanie:** Powiadają, że obiad podany. Zgodnie z twoim słowem, by przygotować się na starcie w trakcie posiłku, skryję się w cieniu.
+- **Wieczorne powitanie:** Wszyscy na pozycjach. Wystarczy najmniejszy znak, a stado zajęcy przesłoni cały blask księżyca. I będzie to ostatnie światło, jakie ujrzą oczy wrogów.
+- **Rozmowa 1:** Ośmielę się udzielić ci rady, mój panie: trzymaj nas blisko jako narzędzia, lecz z dala od serca. Bestie żyjące w cieniu są wierne jedynie temu, kogo ustanowiono panem, nie człowiekowi.
+- **Rozmowa 2:** Gdy padnie jeden, w jego miejsce stanie dwóch. A nawet pojmani, po prostu znikamy; nigdy nie słyszeliśmy twoich słów, panie, i nigdy nie widzieliśmy twoich czynów.
+- **Rozmowa 3:** Inni Heishou mnie nie obchodzą. Wszystko, co trzeba, już o nich wiem. Ile watah Heishou trzymasz, mój panie, i kim każdy z nich jest… nie musisz mi mówić. Nawet gdybym usłyszała, będzie to tylko chwilowy teatr cieni, a ja znów stanę się tą, która nic nie wie.
+- **Rozmowa po synchronizacji 1:** Mój panie, zdaje się, że tu już skończone. Inne zające krążą po budynku, sprawdzając, czy zostało jeszcze coś do rozszarpania. Jeśli nie masz więcej rozkazów, oddalę się… lecz będę uważnie wypatrywać, czy nie kryje się gdzieś jeszcze jakaś bestia.
+- **Rozmowa po synchronizacji 2:** W mroku nocy przewagę mają bestie. …Rozumiesz? Od chwili, gdy zając na ciebie spojrzał, nić twojego życia była przecięta.
 - **Bezczynność:** …
-- **Synchronizacja:** Your foe has been eliminated. To where must I hop next?
-- **Wybór do składu:** I accept your command.
-- **Wejście na etap:** Through the dead of night.
-- **Wybór w walce:** My lord, to be present here in your person is— No, my lord. Please, do speak your will.
-- **Rozpoczęcie ataku:** I will cut them down.
-- **Przełamanie wroga:** What a pathetic cry.
-- **Przełamanie:** ... Kah.
-- **Pokonanie wroga:** You're finished.
-- **Własna śmierć:** I may die here... but... the Mao branch shall...
-- **Udana próba:** Effortlessly handled.
-- **Nieudana próba:** ... Let us find a hare better suited to handle this.
-- **Zwycięstwo:** I have carried out your command. The Mao branch has suffered significant losses, yet it is not for you to worry. More of us shall appear to fill the void.
-- **Zwycięstwo EX CLEAR:** They are now in the shadows. Once the Sweepers finish their night's labor, once the day breaks anew, those seeking traces of the departed shall leave empty-handed. The umbra dissipates in the sun's light.
-- **Porażka:** My failure is not the failure of our Heishou Pack. I am but one of many beasts... for I am nobody, nothing at all. More will arrive in droves to erase this failure.
+- **Synchronizacja:** Wskazany wróg został zgładzony. Czy wskażesz mi, dokąd mam skoczyć teraz?
+- **Wybór do składu:** Przyjmuję rozkaz.
+- **Wejście na etap:** Pod osłoną nocy.
+- **Wybór w walce:** Mój pan raczył tu przybyć… Nie, mów, panie.
+- **Rozpoczęcie ataku:** Zetnę.
+- **Przełamanie wroga:** Żałośnie skowyczy.
+- **Przełamanie:** …Khh.
+- **Pokonanie wroga:** Pora z tym skończyć.
+- **Własna śmierć:** Choćbym… zginęła… Mao…
+- **Udana próba:** Prosty rozkaz.
+- **Nieudana próba:** …Poszukajmy zająca, który lepiej się do tego nada.
+- **Zwycięstwo:** Rozkaz wykonany. Gałąź Mao poniosła ciężkie straty, ale nie musisz się tym kłopotać, mój panie. Ilu ubyło, tylu znów pokaże twarz w Mao.
+- **Zwycięstwo EX CLEAR:** Cień ich okrył. Gdy przejdą Zamiatacze i nastanie dzień, ci, którzy zechcą szukać śladów zmarłych, niczego nie znajdą. Bo gdy zaświeci słońce, cień się cofa.
+- **Porażka:** Moja porażka nie jest porażką Heishou. Ja także jestem tylko jedną z wielu bestii, nikim. Wkrótce zjawi się kolejne stado bestii, by przykryć tę porażkę.
 
 ### 000 Poborca siłowy 3. klasy T Corp. — Outis
 Season 6: Zàng Huā Yín [Czas Zabijania Czasu] · T Corp.
@@ -1815,30 +1815,30 @@ Jeżeli ma [Pożyczony czas], jej Umiejętności zyskują Moc Końcowa +1
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** You have thirty-one T Corp. central clock tower seconds to present your defense. No additional time will be allocated.
-- **Poranne powitanie:** It's pointless to divide your days into mornings, days, and afternoons. My morning has to be longer than the sum of all of you significant defaulters' days anyway.
-- **Popołudniowe powitanie:** Part of the reason I enjoy a three-hour-and-twenty-minute lunch is to give myself a minimum allotted socializing time in midst of this busy hustle of a life. Though, for some, it could be breakfast while it may be dinnertime for others.
-- **Wieczorne powitanie:** Don't worry. I have long nights. Coming out on the wrong side of the nighttime wealth disparity in a meritocracy is a personal failure. Learn to be frugal.
-- **Rozmowa 1:** Hey. Have you been keeping up with deposits into an installment savings account like I told you to? Don't waste your time on insignificant fancies like sleeping in, am I understood? There is never enough time when you need it.
-- **Rozmowa 2:** Organized time trafficking efforts require a more specialized collection methodology. That is why the Violent Defaulter Collections Unit exists. Elite Collection Staff who can handily withstand and wipe the floor with whoever dares to come at us with their ill-gotten time... that's us.
-- **Rozmowa 3:** This hat's a status symbol... the higher we rise in the employee Class hierarchy, the taller the hat gets, just like our statuses. Of course, therein exists a double meaning—that higher-ranking employees with proper class possess the finesse to conduct their collection efforts without losing their hats.
-- **Rozmowa po synchronizacji 1:** ... Indeed. This could only mean that I do have some room for improvement. I'm far from struggling, but... to drop my hat? At least this mission'll make it worth my time.
-- **Rozmowa po synchronizacji 2:** Hah, time vault? Did you really think that behind a picture frame was an inconspicuous place to hide it? I didn't even need to break out the Time-space Counter. And using such a cheap, shoddy vault for precious time...? I suppose it's that same *extraordinary* intellect that led them to break Taboos.
-- **Bezczynność:** Pay no mind. I'm still working on various responsibilities even in lieu of your commentary. Hm. Tally's already at four collections.
-- **Synchronizacja:** You made me drop my hat... impressive. T-3 Repossessor Model - Mace, engage max activation.
-- **Wybór do składu:** Let's leave right away. We're wasting time milling around.
-- **Wejście na etap:** Collection time.
-- **Wybór w walce:** *It'sHardToCommunicateWhenI'mInAcceleratedTime.*
-- **Rozpoczęcie ataku:** This is a warranted execution of official duties.
-- **Przełamanie wroga:** Slowed to a crawl already?
-- **Przełamanie:** Hnngh... The time...
-- **Pokonanie wroga:** Hmmm, came to a full stop, did you? No matter. Your time debt's been collected.
-- **Własna śmierć:** Impossible... But... I saved up so much time... for that day... I never got... to...
-- **Udana próba:** You know how to work smart. I saved some time thanks to you.
-- **Nieudana próba:** What a waste of time... If only it could be rewound.
-- **Zwycięstwo:** All necessary time has been collected. Ah, I'm off to my next collection. Oh, forgot to tell you this earlier, but I'll leave the report to you. No, never mind. Here's the report. I thought the time wasted worrying about whether you'd write a good report was better used for writing the report myself.
-- **Zwycięstwo EX CLEAR:** Success is all about time management; winners wisely manage their time, while losers get pushed around by time. Read it in the morning paper I picked up on the way to work. I certainly lived up to it, didn't I?
-- **Porażka:** You... don't have a tomorrow... When the Class 4 Future Severance Unit arrives... they'll rip your tomorrows away...!
+- **Pozyskanie Tożsamości:** Na mowę obrończą macie trzydzieści jeden sekund. Według centralnej wieży zegarowej T Corp. Ani chwili dłużej.
+- **Poranne powitanie:** Nie ma nic bardziej bezsensownego niż dzielenie dnia na ranek, południe i wieczór. I tak… mój ranek jest dłuższy niż wasze dni razem wzięte, wy dłużnicy z grubymi zaległościami.
+- **Popołudniowe powitanie:** Moja przerwa obiadowa trwa trzy godziny i dwadzieścia minut, żeby w tym zabieganym życiu zapewnić mi minimum czasu na kontakty towarzyskie. Choć dla kogoś to może być śniadanie, a dla kogoś kolacja.
+- **Wieczorne powitanie:** Bez obaw. Moja noc jest długa. W społeczeństwie, w którym czas jest kapitałem, to, że noce mają różną długość, to nie niczyja wina, tylko twoja. Żyj pracowiciej.
+- **Rozmowa 1:** Ej, odkładasz regularnie na lokatę czasową, jak mówiłam? Nie wydawaj czasu na żałosne wylegiwanie się. Jasne? Czasu nigdy nie ma wtedy, kiedy jest potrzebny.
+- **Rozmowa 2:** Ci, którzy w zorganizowany sposób nielegalnie obracają czasem, wymagają szczególnego poboru… Dlatego istnieje pobór siłowy. Poborcy, którzy z łatwością poskromią nawet całą bandę napierającą zrabowanym czasem. To… właśnie my.
+- **Rozmowa 3:** Ten kapelusz to oznaka statusu… Im wyższa klasa pracownika, tym wyższy i dłuższy kapelusz, tak jak rośnie jego pozycja. Jest w tym rzecz jasna i głębszy sens: wytworny pracownik wysokiej klasy potrafi przeprowadzić pobór, nie gubiąc kapelusza.
+- **Rozmowa po synchronizacji 1:** …No tak. To znaczy, że wciąż mam braki. Niby się nie męczę, a zgubiłam kapelusz. Przynajmniej to zadanie… nie okaże się stratą czasu.
+- **Rozmowa po synchronizacji 2:** Ha, sejf czasowy? Myśleliście, że jak schowacie go za ramą obrazu, to nikt nie zauważy? Widać to bez czasoprzestrzennego miernika. Trzymać przemycone zegarki w takim tanim sejfie… To pewnie dlatego, że łamią Tabu. Wyjątkowi głupcy.
+- **Bezczynność:** Nie zwracaj na mnie uwagi. Nawet teraz, kiedy nic nie mówisz, cały czas załatwiam sprawy. Hm, mam już za sobą cztery pobory.
+- **Synchronizacja:** Sprawić, żebym zgubiła kapelusz… Brawo. Poborca model T3 - buława, pełne rozłożenie.
+- **Wybór do składu:** Ruszamy od razu. Nawet w tej chwili czas przecieka.
+- **Wejście na etap:** Pora poboru.
+- **Wybór w walce:** WTrakciePrzyspieszeniaRozmowaNaNicSięNieZda.
+- **Rozpoczęcie ataku:** Uprawnione wykonywanie czynności służbowych.
+- **Przełamanie wroga:** Już się zacinasz?
+- **Przełamanie:** Kh, czas…
+- **Pokonanie wroga:** Hm… całkiem stanąłeś? Zaległy czas pobrany w całości, więc bez znaczenia.
+- **Własna śmierć:** To niemożliwe… Czas, który odkładałam… na tamten dzień… nawet go nie wydałam…
+- **Udana próba:** Mądre polecenie służbowe. Zaoszczędziłam dzięki niemu czas, więc wyrażam wdzięczność.
+- **Nieudana próba:** Najbardziej szkoda czasu na coś takiego… Chciałoby się tylko przewinąć.
+- **Zwycięstwo:** Cały potrzebny czas został pobrany. Ach, mam kolejne zadanie poboru. Ach, zapomniałam powiedzieć. Raport zostawiam tobie. Nie, proszę, już jest. Uznałam, że zamiast tracić czas na martwienie się, czy napiszesz go porządnie, lepiej napisać go samej.
+- **Zwycięstwo EX CLEAR:** Zwycięzca zarządza czasem, a przegrany daje się czasowi wlec. To zdanie z porannej gazety, którą czytałam w drodze do pracy. Hm, czyż nie w samą porę?
+- **Porażka:** Dla was… jutro nie nadejdzie… Kiedy przyjdą Odcinacze przyszłości 4. klasy… wasze jutro na pewno zostanie rozdarte…!
 
 ### 000 Dowódca Zespołu 3 Awangardy Udjat LCA — Outis
 Season 7: Kumo no ito · oti on akA · Limbus Company, LCA
@@ -2044,7 +2044,7 @@ Na początku walki nakłada 1 [Ochrona] w następnej turze na 1 Sojusznika z naj
 - **Zwycięstwo EX CLEAR:** Once, a terrifying officer of a Finger and a Star of the City... Now, nothing but an embarrassing has-been. ... This is LCA Vanguard Team, Udjat. Objective completed. Will retrieve the target's remains for handover to the research department.
 - **Porażka:** But I checked every piece of equipment for failure... How did these—dammit! We can't handle these targets with faulty equipment! Alerting all Udjat stations! Obstacle insurmountable! Extract, extract now!
 
-### 000 Dom Pająków: Piastun ze Środkowego Palca — Outis
+### 000 Dom Pająków: Ojciec Środkowego Palca — Outis
 Season 7: Kumo no ito · oti on akA · Palce, Wielka Siostra, Dom Pająków, Środkowy Palec
 
 | Parametr                  | Wartość bazowa                                                        |

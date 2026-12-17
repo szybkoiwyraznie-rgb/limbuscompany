@@ -1,0 +1,34 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=1].content": {
+      "pl": "Z przeciwnej strony rozległ się jakiś potężny huk, a zaraz potem wyłonił się Ricardo.",
+      "kr_sha256": "1caf4401207381bcce5566e80cd9e284b6c9f41a68c1cb2320b630f265c77776",
+      "en_sha256": "49a3e25b06408c89ad3da05fbfecce9bf59ac95f86a036183d9aba526e07f116"
+    },
+    "dataList[id=2].content": {
+      "pl": "Słyszałem, że te Heishou ze Wschodu są zawzięte… ale to była wyjątkowo twarda sztuka.",
+      "kr_sha256": "d51e818e507e8f03b9f90be4d1410d6c4d4ea38054883a9c97e0fed422fb4b4d",
+      "en_sha256": "fe9c94c8cac7a8e5ae50b6d61fc801187021231730b04961e44e84840ae6c5a0"
+    },
+    "dataList[id=3].content": {
+      "pl": "A taka sztuka nagle bierze i znika… czemu?",
+      "kr_sha256": "9e819c7e7056b1288244011023ed614793c38fb9e820cf2f7fd31b9024faa5a3",
+      "en_sha256": "47cef109e909dece4f1e779c0761d7b1372d319ef9683b8d6931b55e09b5b60d"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nieważne… tsk, zapiszę to w księdze.",
+      "kr_sha256": "06b2f8f40abc286eb18b87a8da01bba22a2dd8c5b070ba6f1c554a5bf3336200",
+      "en_sha256": "e224853fa0d1b621d6071e5ec46e420cdbac7a963967ebb3d08e8473c070b8f4"
+    },
+    "dataList[id=5].content": {
+      "pl": "Wracając do pierwotnego celu… najpierw rozprawię się ze złodziejami kuponów do fryzjera!",
+      "kr_sha256": "b43fad83591e995754e2dc9bad65c4c6734763997137de3c464094fbf73a3880",
+      "en_sha256": "2934750f151b9da8c6b60dd4f6c50d5822f0df16db116c4b1f03028434f78326"
+    }
+  }
+}

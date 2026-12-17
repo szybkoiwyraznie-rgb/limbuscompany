@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dawno nie stawiałem kroków.",
+      "kr_sha256": "dbf96c411e34e55cfa2c339b8ec8e89ce15d642ee2bff9d41e902c6bc919d324",
+      "en_sha256": "e33874f4650b2690c5afaf066b5eb77616f37a639f0b3079f464e827b707d0e7"
+    },
+    "dataList[id=1].content": {
+      "pl": "Więc do końca… nie potrafi Ojciec uciec od odpowiedzialności!",
+      "kr_sha256": "8ae20c8864c7a0865de87b41a2151b9914a24893a559dc25709f365b2dd91853",
+      "en_sha256": "5c6cb9dfa9c2d907c2a5486cf2c5541b24afe9b53d70505e322c06fc42e6fee6"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ojciec, który był kiedyś tak wolny…",
+      "kr_sha256": "fbaf817d8272c5d8b0ec790bee5ecb6941afb6d30e24acf07de37b0976f2d763",
+      "en_sha256": "4c0836328f6e9eb07808852aca925fc9a6b9737db0020f781ba45b4b1aecfbad"
+    },
+    "dataList[id=3].content": {
+      "pl": "Sancho, dokąd każesz mi uciekać?",
+      "kr_sha256": "2c5698f9c326ec3aecb859f370a21a5661e284bebc8eaa9e9d72f0ea58c691ad",
+      "en_sha256": "348329777664661567d79198c94047f2e7f8755e376f56b787807fd5b43f1fbe"
+    },
+    "dataList[id=4].content": {
+      "pl": "Przechyliłem szalę wojny, która nie znała końca… lecz współistnienie nie nadeszło.",
+      "kr_sha256": "4302b1cebe6d71e6f2efee189afd79b91f3dcd1ed7060f95237566a9b67c80c0",
+      "en_sha256": "81d0c755146361e90f866419f295911870541f88fdfbe1a14fc8a361bbd4c94c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Stworzyłem to miejsce z krwi, a jednak żadna rodzina nie zaznała w nim szczęścia.",
+      "kr_sha256": "a170aa6528346dcd98a6b1d62ac50732b554d74dabcc6961b9394953add001a7",
+      "en_sha256": "5d6dcfcb15273d221aad48d21872357ddf8288f96c005f248373b9412ad3d06e"
+    },
+    "dataList[id=6].content": {
+      "pl": "Marzyłem, a zostało mi tylko serce przebite palami i gęsta woń krwi. Spójrz na mnie, Sancho!",
+      "kr_sha256": "b349651b7bb9119f665240b82075dfa0cbbe3201287d642c8d1f690017f0b4b8",
+      "en_sha256": "18bb25948956b41b3384efe921bea9d8ecb08b5fb35cb2937507af4c278959b3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jestem Don Quixote, Don Quixote… z La Manchalandu.",
+      "kr_sha256": "37cc882e31ff11a25737124a851a3ce27d9b5540cdd4f3cec3112148f64ab283",
+      "en_sha256": "67ee5df0439b7181079a18ec2bd409e71f28ac92f66763094ad632c68eda2909"
+    }
+  }
+}

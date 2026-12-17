@@ -1,9 +1,344 @@
 {
   "entries": {
+    "dataList[#19].content": {
+      "pl": "i istota tak wyjątkowa, że bez względu na to, czy surowiec był szlachetny, czy podły, liczy się je nie jak przedmioty, lecz jak ludzi.",
+      "kr_sha256": "1ea181a24361e4c21a9f8a4ad9f93b863f7130cbd688bf5b7d5c159cc9483552",
+      "en_sha256": "17cd4e3c7fff5d7a344007679b3375b44668b0534001ed02cc043d6baeba48cb"
+    },
+    "dataList[id=0].content": {
+      "pl": "Noc w Hongyuan, wciąż jasna w sztucznym świetle, choć już zapadł zmrok.",
+      "kr_sha256": "cb4bd34faff51384109a954db770c0fd0e9fed4bf8b1bf60781904222318ff2f",
+      "en_sha256": "1f7f296176c6ea273e0ca22c0ff6add47c7516ebd209eb73f37595e82d39d7fd"
+    },
+    "dataList[id=10].content": {
+      "pl": "W garści złodzieja wije się długi, tłusty robak.",
+      "kr_sha256": "146cd73013afe4e00aebf30331c962b0c0b0df42ee5415ca96426a8dcb7f0321",
+      "en_sha256": "ed87ef472366dcd136e33ec3eaa8985fa72fe62d63bdb0f12a1189df520ddac3"
+    },
+    "dataList[id=11].content": {
+      "pl": "Już śliska skóra i miękkie cielsko, które porusza się nienaturalnie, budzą odrazę…",
+      "kr_sha256": "6dd91590e7992f30e784da508fb31fff1ba41a6e25d73e530bb3a0bec1f75067",
+      "en_sha256": "1879a5875072965368146261e58f1796a0f6e74af22d2781c0666870d79a07f4"
+    },
+    "dataList[id=12].content": {
+      "pl": "ale najstraszniejsza jest głowa tego stworzenia, zwanego Robakiem.",
+      "kr_sha256": "f5da84a095198d6f1624a7cfaa171f85f877cfb51fe2c65d1e2ecfe4ddc9dfb4",
+      "en_sha256": "8a2ad02a3efcbff5f6c853bf7434a07e15a657a284147db1c37eae2b75025b83"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wygląda zupełnie jak ludzka, lecz skóra jest blada i obwisła, a zapadnięte oczodoły wpatrują się w pustkę, bez śladu ostrości. Potworność.",
+      "kr_sha256": "a2e13b67e72bb59f7b5b01069012e246507c80559d8ca76e8765036a71dba929",
+      "en_sha256": "09c9724a75b872f15602f4a001b0f9f794d74b64b0560601403e24fd9ce3429b"
+    },
+    "dataList[id=14].content": {
+      "pl": "A mimo to złodziej ostrożnie obejmował go obiema dłońmi, jakby trzymał drogocenny skarb.",
+      "kr_sha256": "120276a815c33686e7ca65ef4a953e8ea50bcf21dd4ee67f915cb6961071d1fb",
+      "en_sha256": "11499fc045004b82ad0c466d62e5d80361a01a9bc89f3e28dcaed6bf64be6d69"
+    },
+    "dataList[id=15].content": {
+      "pl": "Za kradzież Robaka zrobionego z dostojnej osoby nawet natychmiastowe ścięcie byłoby karą w sam raz, ale…",
+      "kr_sha256": "0725d9ac4da5ebf45b1de78c0c113edfc77e2d7037165fa5901881fcd37a5a5d",
+      "en_sha256": "0ea6cc23fe9d47ae858c5e1a4a31c1f6ed09f049d0dbba06129705adf4462f9f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Mieszkańcy innych regionów, choćby zachodu czy południa, mogą się dziwić, co komu po jednym robaku, ale…",
+      "kr_sha256": "7beca12f6f724349e343b33d79e44ef8c01ccafa670953cf7449a4a034f7a485",
+      "en_sha256": "438a2662dff4c0b7b00ccc4922c8cdf27cd8916f01f4adeb4814545a7a004d5c"
+    },
+    "dataList[id=17].content": {
+      "pl": "Robak w rękach złodzieja nie jest zwyczajnym robakiem.",
+      "kr_sha256": "c9573a305c7cd16d57e17c699d4e253bb7937cca38607fd2fbed0b3ad49cab1d",
+      "en_sha256": "ff5929c70416ca82a5170e9a74cdcd79efded06ca700773cff0eb94230df4e67"
+    },
+    "dataList[id=18].content": {
+      "pl": "To szczególny robak: kto umieści go w swoim ciele, posiądzie wspomnienia człowieka, z którego go zrobiono,",
+      "kr_sha256": "35c73848552a4f35489cfe82af24c738f699e0ed35ff3c623c7bdcb53c65a60f",
+      "en_sha256": "68f8ce3d8cc895ecdc2bb835306741c4cd522e1f71ccfb661f7bd16808adad70"
+    },
+    "dataList[id=19].content": {
+      "pl": "A Robak, którego ukradł złodziej, był w dodatku cennością zrobioną z dostojnego mieszkańca Hongyuan, znającego wiele sekretów rodu.",
+      "kr_sha256": "e47c4a5e860c590498e82cababdb8318c1f057ddda92f6a144cf3b29035bed0c",
+      "en_sha256": "1e6d58a8b81fa8534d0d99fa47bfbdcb45122863997a0bfc5a79db4eb8b56ceb"
+    },
+    "dataList[id=1].content": {
+      "pl": "Outis, a jej żółte oczy płonęły złowrogim blaskiem, spoglądała z góry na bezczelnego złodzieja.",
+      "kr_sha256": "cd2c6bc641a755bcda3030c9b962b60ab475e7edaa845e7a97fac8dad3a77272",
+      "en_sha256": "25ac85dab4b7d9b820238103104dd0a1b87d4eeb9427251400aa8337e5c9815e"
+    },
+    "dataList[id=20].content": {
+      "pl": "Zawarte w nim w postaci wspomnień byłyby rozmaite informacje o rodzie związane z panem, któremu służy Outis…",
+      "kr_sha256": "d2c3acb43a673c11b6f045aa984256bff53f81fad423a53d60c50347f0493a09",
+      "en_sha256": "c94437c20b2141572bd9d178681a3b48c684a922607374c1433eec42f8fb2efb"
+    },
+    "dataList[id=21].content": {
+      "pl": "A gdyby kandydat wrogiego rodu zdobył Robaka i umieścił go w sobie, pan Outis w mgnieniu oka zostałby ograbiony z wielu rodowych tajemnic.",
+      "kr_sha256": "6dcbc04c5df1e7968473df75c2ff73d9e6837d8754976b79bfd3be77de843562",
+      "en_sha256": "7bd8a8818733bb72abce57af28597c5288b6d7bae0349f0fad94794161348e44"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wysłucham, czemu połakomiłeś się na Robaka.",
+      "kr_sha256": "ecc6f970e1737aa66866378178578bfbe0cd6b24fdf55e17355742f15ab09ec6",
+      "en_sha256": "f30b6065087a6fab517e8fea52d5080d24cab8baab13cec7aacd623553b9061f"
+    },
+    "dataList[id=23].content": {
+      "pl": "Mimo to Outis postanowiła najpierw zapytać o powody, zamiast od razu ściąć złodzieja.",
+      "kr_sha256": "485d436a14aafc19f43af4b11745aaaee27b3a3f5ac506551a20f394d0fb6a76",
+      "en_sha256": "f04abf4a705e39f0c0aaa49f5d449e3b2ff5a3d32b79ba026ab7ec880b89bfc3"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nie z litości.",
+      "kr_sha256": "f18648393aa1d530f6dcfff2a5bb1f61150f99d45000ad73c08691adfe82bcd2",
+      "en_sha256": "556e76a6722b275e972bc61e60bc350ba1dbb92b387735ffd159795fd730925c"
+    },
+    "dataList[id=25].content": {
+      "pl": "Po prostu tego życzył sobie jej pan.",
+      "kr_sha256": "4027d24b2bd9d317c6787d3b78d8ab56ff5f25412530f7c46e27f431e0557c75",
+      "en_sha256": "82d1b91d13aa3efc26acae2da0e3b880c4f3200378091c63922a29d74ce3339e"
+    },
+    "dataList[id=26].content": {
+      "pl": "Czyżby nawet w jej lodowatym tonie złodziej wyczytał szansę, którą dał mu wydający rozkazy?",
+      "kr_sha256": "7e8d2e867d703011593e787ed1023a6d881be0edd8c1a4aca46f196bbac89546",
+      "en_sha256": "963153673b9a2d99928238b0448f380c36e2405492c52be6d566edd62d718732"
+    },
+    "dataList[id=27].content": {
+      "pl": "Natychmiast padł na kolana i żałosnym głosem zaczął opowiadać swoją historię.",
+      "kr_sha256": "85e333059d351efbc3063de48a333290454f52677c55a38edd63ace8d5c22841",
+      "en_sha256": "ee4a977d254567a98aa55eb3f9782c8ae95bcb32b4396d93070557502e1772c2"
+    },
+    "dataList[id=28].content": {
+      "pl": "P-potrzebowałem tylko pieniędzy, ot co.",
+      "kr_sha256": "a4f49a8ccb332e9223b5ef734c5d06d6482df816818697a671bd7366ad0e3b41",
+      "en_sha256": "c09459a31b78c62812a4056f583d50abfe2fd8c6d189a1095d5bde8a20e850b2"
+    },
+    "dataList[id=29].content": {
+      "pl": "I-inny ród obiecał, że jeśli tylko przyniosę mu Robaka, dostanę majątek, za który przeżyję do końca życia.",
+      "kr_sha256": "5d169a5818117770314755c10590e005d79fd2e868fbd73a811f0a846d1d6614",
+      "en_sha256": "ec50719d8da733eb2a600ad48e19a7a2733c5003b7737247d119cb0a475306c2"
+    },
+    "dataList[id=2].content": {
+      "pl": "Skończyłeś już tę żałosną bieganinę?",
+      "kr_sha256": "223c5d8a0c6393d522e2361d9ff95fab00ecc29beea7a11df7849fd43aa81411",
+      "en_sha256": "3394ddc2a09f443611c7a2802eed53f4037584dd07f7351285fbb1cd4cf9c121"
+    },
+    "dataList[id=30].content": {
+      "pl": "Musiałem, by opiekować się chorą starą matką…",
+      "kr_sha256": "577ffe379f164a3ffa00111e2ad7301b44400e309288f0cb78de8d52446b501f",
+      "en_sha256": "1eb03f59133581b23f24d2fa6380deda4071fc30e9cd1fa6e759dfad12d461d7"
+    },
+    "dataList[id=31].content": {
+      "pl": "Kłamstwo. Myślisz, że Heishou przyszedłby tu, nie sprawdziwszy nawet tego?",
+      "kr_sha256": "689dc28a2a07f2973fcbe85f935b5b5ab12771be6e699a24f5b2258d7c239b32",
+      "en_sha256": "a2400c010fc69505f16b0da8bc10ba1e10966beed16c722f7c59c927ea087729"
+    },
+    "dataList[id=32].content": {
+      "pl": "Chora stara matka… Ha. Twoja matka zmarła już trzy lata temu.",
+      "kr_sha256": "d91546a03bfb5ef72c287a335e775686a520746b7be8fe02b5cdfa078f47cf8f",
+      "en_sha256": "482215fa5e0da79c78b523a651f8e20171ce0a966981e529e9826cb21072432a"
+    },
+    "dataList[id=33].content": {
+      "pl": "W tak krótkim czasie zdążyłaś…",
+      "kr_sha256": "b19441b52b508feeda47557dc7ce59d79065c0180cfbf9f3cc0439d47af48960",
+      "en_sha256": "c8c84f15923d44fde9a9db9db0079aeb6bf6678e309f0172c73d8730ab33214d"
+    },
+    "dataList[id=34].content": {
+      "pl": "Mów szczerze.",
+      "kr_sha256": "50b1f9430f1e6a9a41b45704c37305a7396e55d19a8ad5fb20f7c5711259b965",
+      "en_sha256": "0dc1d9ac3f3409d49c5ad33eb92bb982f569d2c7f6f5f5a898f11e70863ee328"
+    },
+    "dataList[id=35].content": {
+      "pl": "Lina, którą podał ci mój pan, nie jest zbyt długa.",
+      "kr_sha256": "5c7e680e7be94c816bad2e836080eeaca5bc2d4e4fc00bd3b70ac29068934dea",
+      "en_sha256": "1a7313199a1f52cfa95a2b1bde62af9bf3d6bb083263d0f73573a5142c66ea5b"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jeśli będziesz dalej wydłużał język kłamstwami…",
+      "kr_sha256": "b79fc5723174d07b73f98a5c500d2f09102e0d29939fbd910fe1ac010108a449",
+      "en_sha256": "ef6a1a28f601c63e76ec4e4967456ec438da0450c64ae1f179c5dd4727703c19"
+    },
+    "dataList[id=37].content": {
+      "pl": "Wobec jej stanowczości złodziej długo się wahał, nim wreszcie otworzył usta.",
+      "kr_sha256": "0ca3366e31a0c783ae61b9eefa1628a88ae89c591d7dc9990519aa36f8cc3d40",
+      "en_sha256": "d3b5e41fbad4026d7f65c807b29e344000184117f91b8febfb5ede9cc6ef8e96"
+    },
     "dataList[id=38].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=39].content": {
+      "pl": "Nie chciałem już żyć w ciągłym strachu, czy przy następnym Dniu Przebudowy nie spadnę na dno.",
+      "kr_sha256": "c73a39defbfdf270e0ab440f9c2ac506eef788a04be935eb3d3bd2cd2e108824",
+      "en_sha256": "70ad0fcbdec9b2ef6e6d7b83464524bd2028c3e63a1a18f463bbdfb31264dd2a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Słyszałem, że Mao są szybcy, ale… to…",
+      "kr_sha256": "d02e0a2606c8a1bdc5a1fcb683f88a5960447815bc18bded37ec48f8de5f6fec",
+      "en_sha256": "27a84100ed84d1407feecb463cb18a8f51519319f738d2365e1509d50f7a8e03"
+    },
+    "dataList[id=40].content": {
+      "pl": "Większość budynków w Hongyuan co jakiś czas się przemieszcza.",
+      "kr_sha256": "8687cac8a762a1a4f057aa202452482885213e09da53bd2e6c0f89cb6578db29",
+      "en_sha256": "885c0d4ff6eb8c9387f75ee16402cab1bb2a8d4ee2239c133f74ab0f2950029e"
+    },
+    "dataList[id=41].content": {
+      "pl": "To proces, który rozdziela przestrzeń na nowo, stosownie do majątku każdego mieszkańca.",
+      "kr_sha256": "9bd41fe2e730c34ea3b0243690287662675e86a9bdd23d022935ea63f651e556",
+      "en_sha256": "7f3ee844bfb6fe3894df0820c5564aa881b57681c18db30438aa2da56d447061"
+    },
+    "dataList[id=42].content": {
+      "pl": "Przestrzeń, w której żyją biedni, będzie się stopniowo kurczyć, a we własnym domu, który powinien być schronieniem, nie zaznają spokoju.",
+      "kr_sha256": "0011bba335e616e26776537fcdd81d26b79ffda6108a23eb488c6b45daebc8a0",
+      "en_sha256": "aa14d8df9f9a48a94d8bc06dadc50e86775046671e1f944d4b370ec8a2e504e1"
+    },
+    "dataList[id=43].content": {
+      "pl": "Przykra to historia, jeśli ktoś chce ją za taką uznać… ale do Outis, która jest Heishou, zdaje się wcale nie przemawiać.",
+      "kr_sha256": "2b10eba728c0aeb112e8151f1e6e4f765c87e47ff624a72093edbacc0a5a0ca9",
+      "en_sha256": "cb85a7fa0be66f5d847741713d78086c9979e2829841a87f1e0acd93078b7fd8"
+    },
+    "dataList[id=44].content": {
+      "pl": "Czyli zaślepiła cię chciwość.",
+      "kr_sha256": "e4866dbc2915183be15f02b51c1756e15827376bb1a8e6e434e65349b0754a00",
+      "en_sha256": "5a26effbd02635ada89d16917063dcc4abcc5a3393feaa516ac796438b2a727b"
+    },
+    "dataList[id=45].content": {
+      "pl": "Jeśli to wszystko… nasza rozmowa dobiega końca.",
+      "kr_sha256": "c77cce5f5ceb49c78f867c23ca52831a9ddf9abed8f2e980b93ed8549c9e4534",
+      "en_sha256": "958bea52a9b68c0c9cb813aaa5ade3f0b00972e8e27ca09f5a7267c71b894ebd"
+    },
+    "dataList[id=46].content": {
+      "pl": "J-jeśli podejdziesz albo zobaczę, że nogi ci się zmieniają… od razu włożę sobie tego Robaka do ucha!",
+      "kr_sha256": "7dbdc783add5740eba1599dc1ea3bc50f116083d3be8915d4dccb57b2cf68130",
+      "en_sha256": "c0198972ce21ed8be6a047f85ac1563aa8dc5759ae7b3ee087a56fed35667848"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Sam przyspieszasz swój koniec. To nie są wspomnienia, które zdołałbyś udźwignąć. Tym bardziej…",
+      "kr_sha256": "d620fe30f070eaeb5dcd49f31d934000bf9f03665b92f4ea3ecf6a888b556307",
+      "en_sha256": "ff549937953804cccc33e38635e3893e466150b8ce0a7f625600641ac6d70d99"
+    },
+    "dataList[id=48].content": {
+      "pl": "Z-zaczekaj!!!",
+      "kr_sha256": "5d9ca945c2c33488b810212de5aca944cc3cef7f46f129696324c76a1fe3d899",
+      "en_sha256": "8b98566281bd1f78d455edb6f0c60a4961633c4db7d718933448cffe8658568b"
+    },
+    "dataList[id=49].content": {
+      "pl": "Nie. Ta rozmowa już wystarczy.",
+      "kr_sha256": "24b22b2e7fa47b4b283bbc22ba91c54f9c686032ebcdb77f81380d727926d758",
+      "en_sha256": "5efbdc83469fd3f1488167935a03924f8e90e42c54573625f2f4500d18278e78"
+    },
+    "dataList[id=4].content": {
+      "pl": "Myślałeś, że takim ślimaczym krokiem uciekniesz zającowi… Głupiec.",
+      "kr_sha256": "dd90938a355f10213e02786462b26335299388ba593a6d806c99191997a2ad9c",
+      "en_sha256": "c2be7ff30b30d7fc54849df7c6562c82deeb0994418d4a0b292e5441c8ef4634"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nim złodziej skończył mówić, miecz zawieszony na plecach Outis zaczął lśnić złowieszczym blaskiem.",
+      "kr_sha256": "cb6cd96fd69d5acb26ef8c071a55775f851a669b019f3cf91b23999d1028c9db",
+      "en_sha256": "7be46d77e85a90cc2a738ddf47d880bf1d20cffd5e7f53965949b9023bc9d1d9"
+    },
+    "dataList[id=51].content": {
+      "pl": "Niesamowite znaki wyryte na mieczu dzięki technologii Q Corp. ujawniają pełnię mocy dopiero po spełnieniu określonego warunku.",
+      "kr_sha256": "c7b60ff5d07437f25fc63732d321b0fcb3bbee605254bcd36fd3604050abeae4",
+      "en_sha256": "eb83b23ce8280d27b06579fed443b8c27545b4ba5ef45cfc783b127534b74eb3"
+    },
+    "dataList[id=52].content": {
+      "pl": "Warunkiem, by Outis mogła w tym zadaniu użyć mocy, było zapewne to, że złodziej Robaka odrzuci łaskę jej pana.",
+      "kr_sha256": "f722f89d2485012eb0ec0e1a855edcc1d54d672c0e6a6b206d9fbb7d31a260e2",
+      "en_sha256": "8904111df3354ae71e064b970a1e32bdfbd34e9e8266e76315a0c3daeb7803d6"
+    },
+    "dataList[id=53].content": {
+      "pl": "Nogi Outis, która wymierzyła w niego miecz, w okamgnieniu wygięły się stawami do tyłu, jak u zająca, gotowe wystrzelić w stronę złodzieja…",
+      "kr_sha256": "973f25df07f4cf6b976b3a644016743536e912904681a2e78d9dc688dacd0685",
+      "en_sha256": "42a6a0207ff251f14f5ea02786c038c2e14f298deab8488c3044c66d566ca1da"
+    },
+    "dataList[id=54].content": {
+      "pl": "Złodziej, przeczuwając przyszłość, choć wiedział, że to na nic, z całych sił rzucił się do tyłu.",
+      "kr_sha256": "4a233bf3cfca08134e39b1d13ce0d6dbc179a720ff2b0355ae0fd9f1d79d186a",
+      "en_sha256": "4dda686c1ecaaaa9bc8c2ccacc8248ce666c6623755524a25add131c56980206"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ghhh… Cholera!",
+      "kr_sha256": "f238fd8a06dccfe3e407c0d8f7139f4fca6ade270c8214f58f7eb13181a4ae12",
+      "en_sha256": "eb1e1248a0348deaad13131cfddad239958e6727586701b8d3bc6d290c32b040"
+    },
+    "dataList[id=56].content": {
+      "pl": "W ostateczności złodziej w pośpiechu wepchnął Robaka do ucha, ale…",
+      "kr_sha256": "483b470b6fada8002b5e8321e08b749de5d4e7a604faf03bedc06e97590179a2",
+      "en_sha256": "ce5e764ab2dfe7890a353a9ff978ac85db8546af358d052c5390a87d3fccc8ad"
+    },
+    "dataList[id=57].content": {
+      "pl": "Khhh…",
+      "kr_sha256": "e9836eb39fcb44831d125be3ef731fba2e4b7ea1c057501f91ae880f0e92a499",
+      "en_sha256": "c2853889372d4943bdfb86dc41ba64d8bba43f697b7eec26a07c48aabd4d5ec8"
+    },
+    "dataList[id=58].content": {
+      "pl": "Nawet jeśli Robak trafi do ciała, gdy odbierze się życie natychmiast… można go wyjąć całego, zanim zdąży się zespolić.",
+      "kr_sha256": "3b645f105663c93e87ba6a239b7040faf880fa3d2b5a4aeef49d1350c810f75a",
+      "en_sha256": "835174f886af14da0875ff1958663fbdc8c866141d1f9e90f8bae7c3df697e82"
+    },
+    "dataList[id=59].content": {
+      "pl": "Przeoczyłeś to.",
+      "kr_sha256": "d2f90865a1eb456617476bf44093d505649199c056606d614f6d873f8ce5e012",
+      "en_sha256": "e1228cb7328e8ce1ebe32b3a889bf2b46572c1c6a8412b0503fce85db737bbb2"
+    },
+    "dataList[id=5].content": {
+      "pl": "Złodziej przechwycił ważną przesyłkę, którą miał otrzymać jej pan, i zniknął.",
+      "kr_sha256": "36f3333c8a874e3097636ad43dad0eef72b2b432b04312ece958cdbb642b6748",
+      "en_sha256": "488f8ce096dfc6259da443e21b88b16fd77c8a6ff8180f4d994fd957864e7657"
+    },
+    "dataList[id=60].content": {
+      "pl": "Outis skoczyła tak szybko, że złodziej zginął od jej miecza, nie zdążywszy nawet krzyknąć.",
+      "kr_sha256": "27891ffc19c9e3b6a36ccb98007288bcdf4213bd7848f92cff737cc47a07c4fc",
+      "en_sha256": "47554d76c902dd3671ce0fa3c58df7a4a237f0fb9e4863cb8e24d4874a43be84"
+    },
+    "dataList[id=61].content": {
+      "pl": "Gdyby minęło jeszcze trochę czasu, Robak zespoliłby się z ciałem złodzieja… i żadnym sposobem nie dałoby się go wyjąć, dopóki nie spełniłby się warunek wyryty przy jego tworzeniu, ale…",
+      "kr_sha256": "8ae7140b7d3c4bb10c7e004a09e42b5ff421676c221214ebdb5352c491676df1",
+      "en_sha256": "4dc782fa9f6bd689dca1629e5973a65d14f560ffbc8f37b0b7fd3afe322a1c11"
+    },
+    "dataList[id=62].content": {
+      "pl": "skoro odebrała mu życie przed zespoleniem, Outis bez trudu odzyskała Robaka.",
+      "kr_sha256": "ebd751896be9e9eede9d92c50a144aee1fe679002faa63aefd3501ae5d8bf107",
+      "en_sha256": "1bfb6ff243edc7d1781611dfb78dacb1378c6de42fde982d280c4e1d7090033a"
+    },
+    "dataList[id=63].content": {
+      "pl": "Następne zadanie…",
+      "kr_sha256": "e52cee33ef971d199baf2b19f199021fa1d7411f99f45ee880a2d89f5c836f5d",
+      "en_sha256": "1061a0be2dbbb6ece07e20b17154e7fa365e02d078726a84379e4e3157411727"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ale jej noc nie kończy się na jednym zadaniu.",
+      "kr_sha256": "d2da7556ffe7fedfb58bedd6cdf993c887585dcf43ea7c3178ebfcdc8802eda7",
+      "en_sha256": "15e2a881f8e81563a82d0149593ad6e7d6b412aa3f5c1ef5f706e825f6786d9a"
+    },
+    "dataList[id=65].content": {
+      "pl": "W Hongyuan toczyło się mnóstwo ukrytych walk, a Outis, Heishou postawiona w ich samym środku…",
+      "kr_sha256": "1fb6a9e4de6a47156c8618d7dbab629095def679b74fb8957b7df20ef98d927c",
+      "en_sha256": "f7359da965c7b5dfd81bfb821880181e1486b98590d440560610274aa18efbe1"
+    },
+    "dataList[id=66].content": {
+      "pl": "będzie wciąż skakać tam, dokąd wskaże kolejny rozkaz jej pana.",
+      "kr_sha256": "e9fb1c9abde7aef1d45b88a0f07d28de6006304b2ac63ad81e72dbbf2429bd2f",
+      "en_sha256": "1fb4f1614d8b7cbeb014e6fa3b19ae82f77416866271e0784784d2bb685b7d3c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Rozkaz schwytania go dotarł do Outis dopiero dwie godziny po jego ucieczce, ale…",
+      "kr_sha256": "a33041673563b6efaa76f0bd99303635e82e11269c25c6f343f17c7401222862",
+      "en_sha256": "e09242fb475ac0678e11322154782934f514fc6f59fb220f4ba2edc989ee1036"
+    },
+    "dataList[id=7].content": {
+      "pl": "jakby na przekór tej różnicy, dogonienie go zajęło jej niespełna pół godziny.",
+      "kr_sha256": "989deef53fa0c5e8f87d79a29b9d9a2ba9a89edb5fea147a9eaa9b860eeb91e6",
+      "en_sha256": "42cf98f0114b7d2f9de7a2c386a84464f2b43a348b2432219fcd23c5e023272b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Zaułki Hongyuan są splątane przez gęstą zabudowę, ale dla Heishou, który co noc toczy w Hongyuan ukryte walki, droga ucieczki tego człowieka była jak na dłoni.",
+      "kr_sha256": "b770c370e8cc04c9e88f71905d8d8a9b1b1d2eaa8890dc3221caf1aa20c9d215",
+      "en_sha256": "c07f72e09e8c82a75e0f0746e10b0f1fd79bb38633ab949460d384b65d04d347"
+    },
+    "dataList[id=9].content": {
+      "pl": "Robak jest cały.",
+      "kr_sha256": "f99f7d42ac7593a20e6c7c97d7a4bd00366fb8aacb87025f125b3ddd637a75ee",
+      "en_sha256": "b02e2c6b441523b9772a6e7e939f6c770cf47d51a48708c2a8a2ce295d7baec7"
     }
   }
 }

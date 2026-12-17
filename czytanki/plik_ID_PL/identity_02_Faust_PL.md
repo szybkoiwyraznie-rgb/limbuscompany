@@ -1478,30 +1478,30 @@ Gdy 1 Sojusznik z najniższą Poczytalnością nakłada [Oparzenie] efektem traf
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Subject's engagement threat level: moderately high. However, considering its self-destructive nature under specific circumstances... Ardor Blossom Moth final designation: WAW-5.
-- **Poranne powitanie:** The following tasks must be completed this morning: Distortion progression rate check, Peccatula population inspection, and Abnormality containment work. There is much to be done today.
-- **Popołudniowe powitanie:** The After Team of the Clearance department has captured a new Abnormality, which is currently en route to this facility. It may be best that we replace today's allotted lunchtime with... research time for the new Abnormality.
-- **Wieczorne powitanie:** Yi Sang. Your passion is admirable, but delayed bedtime may adversely affect the efficacy of your research contributions. LCE promotes the timely departure of its employees— ... Well, I don't suppose mere words will make him budge. J-just a moment, I implore you to leave the lights on for now. There is still much—
-- **Rozmowa 1:** Mm. If merit were to be the sole criterion by which one's aptitude for the LCE Chief researcher position may be measured, then that role would have rightly gone to Faust. Yet... that is simply not my place to be as I am now.
-- **Rozmowa 2:** Unless one is a genius of Faust's caliber, one mustn't approach Distortions and Abnormalities equipped with only basic statistics and theories. The other ingredients include intuition to be able to identify and read the trends, passion for the academics, and... some luck.
-- **Rozmowa 3:** LCE extracts Enkephalin in PE-Box forms and even employs a former L Corp. branch researcher... It would be no hyperbole to say that LCE has, in every way that matters, succeeded Lobotomy Corporation. Though we are still quite busy playing catch-up, we will one day surpass them.
-- **Rozmowa po synchronizacji 1:** Given that wings were not originally a part of the human set of limbs, the very first attempts at flight with this E.G.O gear resulted in several... trials and errors. Using this experience as a lesson, perhaps it would be wise to raise the ceilings of the experiment sector somewhat.
-- **Rozmowa po synchronizacji 2:** Most researchers here at the LCE were enticed by the promise of new knowledge—like moths drawn to a flicker of flame. So was Faust. Perhaps that explains the assignment of this E.G.O.
-- **Bezczynność:** ... If you have completed your observation, it is recommended that you turn off the device.
-- **Synchronizacja:** Those enticed by the lapping flames will be incinerated without a trace.
-- **Wybór do składu:** What kind of experiment is it, this time?
-- **Wejście na etap:** Subject type identified.
-- **Wybór w walce:** Keep your distance. This flame spreads far.
-- **Rozpoczęcie ataku:** Proceeding with subject repression.
-- **Przełamanie wroga:** Structural integrity collapse confirmed.
-- **Przełamanie:** Hngh...
-- **Pokonanie wroga:** Subject incinerated.
-- **Własna śmierć:** This experiment... will be a failure...
-- **Udana próba:** Experiment success. As expected.
-- **Nieudana próba:** ... New variable identified. The hypothesis will have to be updated.
-- **Zwycięstwo:** Experiment complete. No progress from the preceding research data. Not a failure, but this can hardly be deemed a success.
-- **Zwycięstwo EX CLEAR:** E.G.O Synchronization rate normal. Subject behavior pattern extraction complete. Progressing to the next research seems viable at this level of success.
-- **Porażka:** ... E.G.O:Ardor Blossom Star damage level at 70%. Experiment continuation is infeasible. ... Further preparation seems necessary before the continuation of this experiment.
+- **Pozyskanie Tożsamości:** Zagrożenie bojowe ze strony obiektu dość wysokie, jednak z uwzględnieniem skłonności do samozniszczenia w określonych sytuacjach… Ćma Szkarłatnego Płomienia, ostateczna klasyfikacja: WAW-5.
+- **Poranne powitanie:** Na przedpołudnie zaplanowano sprawdzenie skali postępu Zniekształceń, kontrolę liczebności Peccatula i prace przy izolacji Anomalii. Dzisiejszy dzień również zapowiada się dość pracowicie.
+- **Popołudniowe powitanie:** Zespół After z Działu Sprzątania pochwycił nową Anomalię. Jest w drodze. Porę obiadową… lepiej będzie przeznaczyć na badania nad nową Anomalią.
+- **Wieczorne powitanie:** Panie Yi Sangu, zapał jest godny pochwały, ale zbyt późne kładzenie się spać źle wpływa na efektywność badań. LCE stawia na to, by badacze wychodzili o czasie… Cóż. Najwyraźniej to i tak na nic. C-chwileczkę, proszę nie gasić światła. Jeszcze…
+- **Rozmowa 1:** Hm. Gdyby kryterium były kompetencje, głównym badaczem LCE powinna być Faust. Po prostu… to nie jest miejsce dla mnie takiej, jaka jestem teraz.
+- **Rozmowa 2:** Do Zniekształceń czy Anomalii, o ile nie jest się geniuszem miary Faust, nie należy podchodzić z samą statystyką i teorią. Potrzeba intuicji, która odczytuje prądy czasu, zapału do nauki… i odrobiny szczęścia.
+- **Rozmowa 3:** Od Enkefaliny pozyskiwanej w postaci PE-Boxów po badaczy wywodzących się z upadłych filii… Śmiało można rzec, że LCE jest faktycznym spadkobiercą Lobotomy Corporation. Na razie mamy dość pracy z podążaniem jej śladem, ale niebawem nadejdzie dzień, gdy ją wyprzedzimy.
+- **Rozmowa po synchronizacji 1:** Skrzydła nie są częścią ludzkiego ciała, więc przy pierwszych lotach w tym E.G.O nie obyło się bez wielu prób i błędów. Gdy o tym myślę… sufit w sektorze eksperymentalnym mógłby być nieco wyżej.
+- **Rozmowa po synchronizacji 2:** Badacze, którzy zebrali się w LCE, w większości przybyli w pogoni za nową wiedzą. Niczym rój ciem zwabionych światłem. Faust też. Może i to E.G.O przydzielono jej z tego samego powodu.
+- **Bezczynność:** …Jeśli zakończył pan obserwację, zalecam wyłączyć terminal.
+- **Synchronizacja:** Kto, zwabiony migotliwym ogniem, podejdzie bliżej, spłonie bez śladu.
+- **Wybór do składu:** Jaki to eksperyment tym razem?
+- **Wejście na etap:** Typ obiektu potwierdzony.
+- **Wybór w walce:** Proszę nie podchodzić. Ten płomień może się rozprzestrzenić dowolnie daleko.
+- **Rozpoczęcie ataku:** Przystępuję do represji obiektu.
+- **Przełamanie wroga:** Rozpad formy potwierdzony.
+- **Przełamanie:** Hn…
+- **Pokonanie wroga:** Obiekt. Spopielony.
+- **Własna śmierć:** Ten eksperyment… się nie powiedzie…
+- **Udana próba:** Eksperyment udany. Wynik zgodny z przewidywaniami.
+- **Nieudana próba:** …Wykryto zmienną. Potrzebna będzie nowa hipoteza.
+- **Zwycięstwo:** Koniec eksperymentu. Brak postępu względem wcześniejszych badań. To nie porażka, ale nie można też mówić o sukcesie.
+- **Zwycięstwo EX CLEAR:** Stopień zespolenia z E.G.O w normie. Wyodrębnianie wzorców zachowań obiektu zakończone. Przy takim wyniku można przejść do kolejnych badań.
+- **Porażka:** …Uszkodzenie E.G.O::Gwiazda Płomiennego Kwiatu: 70%. Dalsze prowadzenie eksperymentu niemożliwe. Ten eksperyment… wymaga nieco więcej przygotowań.
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Mao — Faust
 Season 6: Zàng Huā Yín · Wataha Heishou, Przodownik Watahy Heishou, Wataha Heishou - Gałąź Mao, H Corp.
@@ -1738,30 +1738,30 @@ Gdy sojusznik z najwyższą Szybkością zadaje obrażenia [Rozerwanie], zyskuje
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** That answer will suffice, my lord.
-- **Poranne powitanie:** The outcome of the night's assignment can be reviewed here. All has been done as willed.
-- **Popołudniowe powitanie:** Though there is no immediate path toward learning all of my lord's teachings, I will attempt to acquire them in full while the sun shines. It is Faust's expertise.
-- **Wieczorne powitanie:** My purpose is to fade with the night's glint of the moon. Yet, should I be summoned, I shall stand by my lord as the moon shelters behind the clouds.
-- **Rozmowa 1:** What use is there to learning, to questioning...? A conundrum that had once harrowed my mind. Were it not for my lord... I would have been a mere ordinary human, not Faust.
-- **Rozmowa 2:** A Heishou may be but a tool... but Faust is different. As a beast of the Heishou - Mao Branch... as a Pinky... I am, with my name restored, a loyal blade and a devoted disciple of my lord.
-- **Rozmowa 3:** Accessing the Gesellschaft is... necessary, but I do so with reluctance. They attempt again and again to instruct and enlighten me, but gaining an understanding of my lord's teachings already consumes a majority of my days. ... Yet, one must face their disinclinations for the pursuit of learning.
-- **Rozmowa po synchronizacji 1:** Cloudsplitting Manifestation(雲解顯現). Beasts of the Mao must follow in my wake, for my lord has bestowed me the leash.
-- **Rozmowa po synchronizacji 2:** My lord has impressed upon us many times that the righteous do not make weapons of their might. Yet... even I, a brute whose blade swings before her lips speak, persevere toward righteousness... perhaps that is a road, a way(道) for one to walk down.
-- **Bezczynność:** I must be one of the great humans as well, as I have no resentment or covetousness in me. ... My lord, do not laugh.
-- **Synchronizacja:** Your will is understood; that vision of righteousness shall swiftly be realized.
-- **Wybór do składu:** To restore the righteousness that was lost.
-- **Wejście na etap:** Adept Heishou, into the fray.
-- **Wybór w walce:** Command without hesitation.
-- **Rozpoczęcie ataku:** Futility inheres in impossibility(不可違也). I will not be restrained.
-- **Przełamanie wroga:** Futile.
-- **Przełamanie:** ... Indeed.
-- **Pokonanie wroga:** Find your enlightenment, now.
-- **Własna śmierć:** ... Please straighten my bamboo hat. Yes. That is... enough...
-- **Udana próba:** There are times when a blade has the makings of a solution.
-- **Nieudana próba:** Failed to read the situation at hand.
-- **Zwycięstwo:** Perpetual flawlessness is an impossibility. Yet, perseverance in that infinite approach to perfection makes this a non-issue.
-- **Zwycięstwo EX CLEAR:** Today was a day of no shame, for I have made my contributions to bringing about righteousness. I shall face tomorrow with pride.
-- **Porażka:** ... The rising sun brings me shame. ... My display of incompetence today was no different from my years as an ordinary human.
+- **Pozyskanie Tożsamości:** Ta odpowiedź wystarczy, mój panie.
+- **Poranne powitanie:** Oto wynik zadania powierzonego ubiegłej nocy. Wszystko spełniło się zgodnie z wolą.
+- **Popołudniowe powitanie:** Nie od razu pojmę wszystkie nauki mojego pana, lecz zanim zajdzie słońce, uczynię je swoimi. Faust jest w tym biegła.
+- **Wieczorne powitanie:** Moja racja bytu to znikać wraz z nocnym blaskiem księżyca. Lecz jeśli mój pan mnie wezwie, stanę przy nim, gdy księżyc skryje się za chmurą.
+- **Rozmowa 1:** Na cóż się zdaje uczenie się i pytanie? Był czas, gdy się nad tym głowiłam. Gdyby nie mój pan… wciąż żyłabym nie jako Faust, lecz jako zwykły pospolity człowiek.
+- **Rozmowa 2:** Heishou może być tylko narzędziem, ale Faust nie. I jako Heishou z Gałęzi Mao, i jako członkini Małego Palca… odzyskawszy imię, jestem wiernym mieczem mojego pana i pilną uczennicą.
+- **Rozmowa 3:** Łączenie się z Gesellschaft jest… konieczne, lecz niechętnie to czynię. Oni wciąż chcą mi coś przekazać, a mnie i tak trzeba czasu, by przetrawić nauki mojego pana. Lecz w imię nauki trzeba znieść i odrobinę niechęci.
+- **Rozmowa po synchronizacji 1:** Rozstąpienie chmur, objawienie. Mój pan powierzył mi cugle, więc Mao mają natychmiast iść za mną.
+- **Rozmowa po synchronizacji 2:** Mój pan wielokrotnie powtarzał, że prawy człowiek nie stawia siły na pierwszym miejscu. Ale… jeśli nawet ja, u której miecz wyprzedza słowa, zmierzam ku prawości, czyż i to nie jest Drogą?
+- **Bezczynność:** Nie żywię urazy ani pożądliwości, więc i ja jestem chyba jedną ze szlachetnych osób. Mój panie… proszę się nie śmiać.
+- **Synchronizacja:** Pojęłam, jaką wolę mój pan chce spełnić. Teraz pozostaje tylko szybko wcielić tę prawość w czyn.
+- **Wybór do składu:** Jeśli to dla ustanowienia prawości.
+- **Wejście na etap:** Przodowniczka wyrusza.
+- **Wybór w walce:** Proszę rozkazywać bez wahania.
+- **Rozpoczęcie ataku:** Nie można się sprzeciwić. Nie powstrzymacie mnie.
+- **Przełamanie wroga:** Daremne.
+- **Przełamanie:** …Doprawdy.
+- **Pokonanie wroga:** Teraz się opamiętaj.
+- **Własna śmierć:** …Proszę poprawić mi kapelusz. Tak. To… wystarczy…
+- **Udana próba:** Czasem miecz rozwiązuje problem.
+- **Nieudana próba:** Nie rozpoznałam układu sił.
+- **Zwycięstwo:** Nigdy nie ma końca bez jednej skazy. Lecz jeśli dąży się, by się do niego zbliżyć, problemu też nie będzie.
+- **Zwycięstwo EX CLEAR:** Dziś nie miałam się czego wstydzić. Przyłożyłam rękę do ustanowienia prawości, więc jutro będę mogła żyć z podniesionym czołem.
+- **Porażka:** …Czym to się różni od dawnych dni, gdy byłam pospolitym człowiekiem? …Wstyd mi przed wschodzącym słońcem.
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Shi — Faust
 Standard · Fikserzy, Stowarzyszenie Shi
@@ -1981,31 +1981,31 @@ Na koniec tury nakłada w następnej turze 1 [Wzrost Obrażeń Przebicia] na soj
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Rain pelts awake hearts, Alleyways puddle with steps; The rest is silence.
-- **Poranne powitanie:** It is an unfounded rumor that the Association operates only at night; there is no specific time during which we carry out our operations, as they are practicality-based decisions that vary for each target. We also exist in the liminal space between the first light and the early scent of dawn.
-- **Popołudniowe powitanie:** Will you not take a moment to imbibe a cup of tea? One must never forget to take breaks, even when swamped by continuous work. By disregarding this simple fact, one may even be forced to let live a life that was not supposed to see tomorrow.
-- **Wieczorne powitanie:** The hour is late. Rest, and do not unnecessarily expose yourself to the night air. ... Faust prefers to see only one type of life at this hour: moving targets.
-- **Rozmowa 1:** There is no single correct answer to assassinations. Anything—a sword, an arrow, or even a pebble on the ground—can be an effective tool for the task. Each branch has simply chosen different weapons that fit their environs better. And for us, it happens to be the bowblade.
-- **Rozmowa 2:** One may wonder if the supply is far behind demand in this business... and so does Faust, to a degree. Resentment floods the City like this pouring rain, after all. ... Which is why... it cannot be helped that only a few can carry out the deed.
-- **Rozmowa 3:** A straight shot will always strike true. If it hasn't, there can be only one explanation: an excessive, unnecessary attachment to the target. The target has no face, no history, no family or friends. Those who see them have no place in this business.
-- **Rozmowa po synchronizacji 1:** Even in the City of inequities, one thing remains fair: death. Fairness for the beggar who kneels over the wet pavement... and for the loan shark who disparages him from above. ... Both contracts completed.
-- **Rozmowa po synchronizacji 2:** Bows are not universally applicable tools, of course, and that is why it has a blade as well. An assassin equipped for both ranged and melee combat makes for a rather... formidable opponent.
-- **Bezczynność:** ... Will you listen to the rain, together?
-- **Synchronizacja:** Nock the arrow, pull, loose—it punches through the target, felling it. It is simple, manual labor with very little chance of error.
-- **Wybór do składu:** Has the target been designated?
+- **Pozyskanie Tożsamości:** Deszcz zacina, zamęt; w zaułkach śpieszne kroki. …I one już ucichły.
+- **Poranne powitanie:** Że Stowarzyszenie pracuje wyłącznie nocą, to tylko plotka. Szukamy po prostu pory stosownej dla celu. Istniejemy także pomiędzy wątłym światłem a zapachem świtu.
+- **Popołudniowe powitanie:** Może zrobi pan sobie chwilę przerwy na herbatę? Nawet w natłoku pracy odpoczynek jest ważny. Kto przeoczy tę drobną prawdę… prędzej czy później chybi życia, którego chybić nie powinien.
+- **Wieczorne powitanie:** Noc zapadła głęboko. Proszę bez potrzeby nie wychodzić i odpocząć. …O tej porze Faust wolałaby spotykać tylko jeden rodzaj istot. Ruchome cele.
+- **Rozmowa 1:** Na skrytobójstwo nie ma jednej właściwej recepty. Miecz, strzała, a nawet kamień leżący na ziemi mogą być znakomitym narzędziem. Każdy oddział dobiera i stosuje broń stosownie do swoich warunków. U nas tak się składa, że jest to łukomiecz.
+- **Rozmowa 2:** Czy podaż nie jest zbyt mała wobec popytu… Faust myśli podobnie. W Mieście, niczym ta ulewa, sypie się gradem uraz. …Tym bardziej nic nie poradzić na to, że tych, którzy potrafią wykonać tę pracę, jest niewielu.
+- **Rozmowa 3:** Strzała wypuszczona prawidłowo zawsze trafia. Jeśli nie trafiła, znaczy to, że strzelec żywił wobec celu zbędne uczucia. Cel nie ma twarzy, wspomnień, rodziny ani przyjaciół. Kto by to wszystko w nim dostrzegał, ten do tej pracy się nie nadaje.
+- **Rozmowa po synchronizacji 1:** W Mieście pełnym wszelkich nierówności jedno jest pewne: śmierć przychodzi do wszystkich po równo. Do żebraka klęczącego na mokrej ziemi… i do lichwiarza, który patrzy na niego z góry i wrzeszczy na całe gardło. …Dwa zlecenia wykonane.
+- **Rozmowa po synchronizacji 2:** Są oczywiście miejsca, gdzie łuk się nie sprawdza. Wtedy po prostu tnę tym ostrzem. Z zabójcą, który swobodnie walczy i z bliska, i z daleka… trudno sobie poradzić.
+- **Bezczynność:** …Posłucha pan razem ze mną?
+- **Synchronizacja:** Nałożyć strzałę, wypuścić. Wtedy w celu powstaje dziura i cel wkrótce pada. Prosta praca, nic więcej. Pudło nie może się zdarzyć.
+- **Wybór do składu:** Wyznaczono cel?
 - **Wejście na etap:** Uchiokoshi.
-- **Wybór w walce 1:** Waiting for the right moment.
-- **Wybór w walce 2:** ... Target locked.
-- **Rozpoczęcie ataku:** Let the pelting rain bury you.
-- **Przełamanie wroga:** Clean shot through the lung.
+- **Wybór w walce 1:** Czekam na właściwą chwilę.
+- **Wybór w walce 2:** …Celuję.
+- **Rozpoczęcie ataku:** Niech pochłonie cię szum deszczu.
+- **Przełamanie wroga:** Przeszyte płuco.
 - **Przełamanie:** Hm…
-- **Pokonanie wroga:** Bullseye.
-- **Własna śmierć:** Again, fairness is simply a universal concept—even... for me.
-- **Udana próba:** Elementary work for an assassin.
-- **Nieudana próba:** ... Aimed too high.
-- **Zwycięstwo:** Contract fulfilled. While having to resort to melee was regrettable... as always, there were no witnesses.
-- **Zwycięstwo EX CLEAR:** The pelting raindrops shroud the falling arrows, and they will die in the downpour without knowing what killed them. This is how the eastern branch kills.
-- **Porażka:** Though I infused this bow with my very own blood... neither opportunity nor luck were on my side. As a failure to complete a contract results in death... this shall be my end, for I have slipped to the wrong side of the boundary of death.
+- **Pokonanie wroga:** Trafiony.
+- **Własna śmierć:** Równość dosięgła… i mnie. Nic więcej.
+- **Udana próba:** Dla zabójcy to zbyt elementarne.
+- **Nieudana próba:** …Za wysoko trzymałam łuk.
+- **Zwycięstwo:** Zlecenie wykonane. Szkoda, że na koniec musiałam przejść do walki wręcz… ale jak zawsze obyło się bez świadków.
+- **Zwycięstwo EX CLEAR:** Wśród strug ulewy spadającej z nieba kryły się strzały. Zginęli, nie wiedząc nawet, skąd spadł na nich ten grad. Taka jest sztuka zabijania Wschodu.
+- **Porażka:** Walczyłam, karmiąc cięciwę własną krwią… lecz nie sprzyjała mi ani okazja, ani szczęście. Niewykonane zlecenie to śmierć… Poślizgnęłam się na granicy śmierci, więc tu dokonam żywota…
 
 ### 000 Prozelita Wskaziciela: [Karteczka] — Faust
 Season 7: Kumo no ito · oti on akA · Palce, Wskaziciel

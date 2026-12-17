@@ -1,9 +1,389 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wiesz zresztą równie dobrze jak ja, że kto długo nosi sprzęt E.G.O, ten z wolna upodabnia się do natury jego Anomalii.",
+      "kr_sha256": "5db6a0438f45491ed8f7d0e428d2e639d4bddaa3e425e03aacc017c363f06e81",
+      "en_sha256": "4438a3eefc2abba35006792f785b54899aff1232d24572f708f0442992ee4dd6"
+    },
+    "dataList[id=11].content": {
+      "pl": "A ten sprzęt zaprojektowano przecież tak, by zmieniał się proporcjonalnie do dostrojenia…",
+      "kr_sha256": "f86d1881842fc7bd1ccd43db351ec7b547e5f3aab8c9019da2820c494088a6dd",
+      "en_sha256": "05ad16eb83e645c72d40b8e3fe8bdd2dae68680021603c02d058c72d0d89669d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie leży więc w mej naturze zwodzić ludzi, ulegam jedynie wpływowi tego sprzętu…",
+      "kr_sha256": "1f9caa4e564a23dad9cf44d41e9cd17f165da14c4953182c3395c5a655e13a6e",
+      "en_sha256": "fe2481974ca58754ac5d766db8137d73c17b7a308889f7a5a79ab02e36f88d27"
+    },
+    "dataList[id=13].content": {
+      "pl": "To niech go pan na co dzień zdejmuje!",
+      "kr_sha256": "f666e76b7fddcbe32a67ceb7451616d8a6544a1d0eaea8d6e7ada68651459659",
+      "en_sha256": "602bbdd1977b4aa1388577f23c390ee38aa9b980660dcd78fb6ff207c40b5f12"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jakżeż badacz miałby…",
+      "kr_sha256": "240daacde4f172de919198242a500db7d4a8ba20f455ae1e22ee4cf98a5f03b3",
+      "en_sha256": "ccbe4b1eee632f69dffb4259ab159c9f25f510f5b1455c280c5e6858a938d22e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Dział Limbus Company, który bada Anomalie i Zniekształcenia, a zarazem odpowiada za pozyskiwanie Enkefaliny.",
+      "kr_sha256": "069f209c7585f54a512fbc046bf413379adbfe9362baa22127e371cdebd61f13",
+      "en_sha256": "6fd9d364245dbc03ed1ebf5892a662c77baa59034bc2779728f0eed271fef4ad"
+    },
+    "dataList[id=16].content": {
+      "pl": "LCE.",
+      "kr_sha256": "a3beed196fd71da27912c86c13dbba0aa2900d3979a77f72cf00e5eff54e8625",
+      "en_sha256": "64d45240b1dabfb7975e9ed90459ed0adea54813119188981f56b37a6021d17e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Może to i oczywiste, że ludzie, którzy zawodowo badają coś niewiele różniącego się od potworów, to przeważnie dziwacy, ale w tym dziale było ich wyjątkowo dużo.",
+      "kr_sha256": "5179c449e91cf2f712f452ba5af179e18d601d0edf7bff5f2f01084d54dea6c1",
+      "en_sha256": "a1bbe1703c9514277ca948621cb503fc659346333a6da6b91aa13bbf13f262b7"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jeśli prawdziwy badacz to tylko taki, który bada, zżerając sam siebie, to ja chyba odpadam, co?",
+      "kr_sha256": "773b1187789c95a94a9885606884a6f9159ae10f63a8b3e59b5dcf2c5a6ce0a3",
+      "en_sha256": "9e0007037ede31e8085b58a5c51127a5a00e8f729da3b18c95adb30e758ddb36"
+    },
+    "dataList[id=19].content": {
+      "pl": "N-nie to miałem na myśli.",
+      "kr_sha256": "d88a796ad667a4d0e70071bb99823570cd608b0247b3b6309120d38794a491f8",
+      "en_sha256": "4555dbaf08b07995e7a9acf1fa2ad2ddd60d55dc096972dd7c5e3234a34a8a6f"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wydawało mu się, że gdzieś fruwa błękitna wróżka, zanosząc się chichotem, więc poszedł za nią, a tu nagle wokół zupełnie inne miejsce.",
+      "kr_sha256": "d022fccd14011ea4a45d36ea161db50c0b6787dacdc159b695976cafb2490f0b",
+      "en_sha256": "2e85b8d3906d5e821a899e5c9649133340c52afb307bd0523165742074b1f3d6"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie ma co owijać w bawełnę: Yi Sang też był jednym z tych dziwaków.",
+      "kr_sha256": "2339098d18c6347b2741a7ecf3b1984269a1bace72d200bf2b0633245027cfb8",
+      "en_sha256": "2a6d745a4d5f6e9292309732443b0868f797e6c24b4221dae4ed72a9baa11e28"
+    },
+    "dataList[id=21].content": {
+      "pl": "Przychodził do firmy nawet w dni wolne, sam wkładał sprzęt E.G.O i prowadził badania… Dziwak nad dziwakami.",
+      "kr_sha256": "8e01fe32e7c2860fd20a0579a90447bb2c7c820c3bbc1eea5d45d225248dd35e",
+      "en_sha256": "87b3bb7c95ff30c520dce5e33a88e037d149dd199d65b662fcff944e510fb821"
+    },
+    "dataList[id=22].content": {
+      "pl": "Skoro przedmiotem badań w najbliższym głównym raporcie jest ten oto przyjaciel, nie mam wyboru… A poza tym czasem da się go spożytkować i w ten sposób…",
+      "kr_sha256": "0429a2996f7e118ec6a4d8f44edeafbe0076403e9615589a6fc5f42e683e06b7",
+      "en_sha256": "3336c618d828c6002098dcabebcc3d7940d35873a3c8d672b37ba6728dfcf2e6"
+    },
+    "dataList[id=23].content": {
+      "pl": "…No pięknie. Chyba poproszę o przeniesienie na inny odcinek.",
+      "kr_sha256": "63eaed94bb3a25c28193c268d8b9c0782c7d825a6cd68f9958b79f58b9a6eb92",
+      "en_sha256": "fe883883a8eb465f16022ff33a434b61b216db81970e0e40dd51016286d7d6a3"
+    },
+    "dataList[id=24].content": {
+      "pl": "Tylko niech pan wie, że jak dostanę swój sprzęt E.G.O, oddam panu pięknym za nadobne.",
+      "kr_sha256": "de825716b7ee336f910d1d1b7594bce79878db0a4b09ef3458f0062c1480938b",
+      "en_sha256": "4d264c64c35e7d3d3b61e07dc95e5221642e4ade250a2e0d6d0275cc4e3aadb5"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Śmiało. Niebawem i ty pojmiesz, co ja… czuję.",
+      "kr_sha256": "9620d996f1e50ce957c40da6d4d671a70c061f0c59311c276e93cab316caa3b4",
+      "en_sha256": "8793cf372e13163abaaaab77cc1a6f370f607b4216160d65c7a97e4ed11db63a"
+    },
+    "dataList[id=26].content": {
+      "pl": "Dobra, dobra, niech pan lepiej powie, co mam robić.",
+      "kr_sha256": "6068a91830d3c340b32473a5cbbeded421cadef7b71c4f51cd44710bb28a7585",
+      "en_sha256": "6e651821efc36933b08d50cecb693cd97a076b1729cff6e09d43b3a6b4eda780"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Skoro samowola Yi Sanga tak mu nie odpowiadała, mógł po prostu odwrócić się i wyjść, ale badacz tego nie zrobił.",
+      "kr_sha256": "e3536d1b1f174811ae1d3b066a160c6f664dd32b61ede19eaa4c02ed61a26513",
+      "en_sha256": "3b7220b4789b5b22eb9f293086aa73addac05f3d9c4e2af06180f4c3d69f76c0"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ściśle biorąc, nie mógł tego zrobić, ale…",
+      "kr_sha256": "997ce2be7e6261157409bea2762d7f7849e7fcb7666ebb26aa7a4b03f4c32bd5",
+      "en_sha256": "e76cd70a86a5da6fdcb2877632c15372dc47ba53216df920843de024712c97c6"
+    },
+    "dataList[id=29].content": {
+      "pl": "Wystarczy uporządkować od AFQ15564 do 30000, lecz…",
+      "kr_sha256": "cd6bc71e5caaac243a12edc14869ccb0b4d4d10a40bf6d69cedcb48f32457f89",
+      "en_sha256": "2f58e21d83161f7dcfe4fb816c5d09cc3cb8b130fb5569d03bce02ddc139b5c7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Kiedy badacz zorientował się, że coś jest nie tak, drzwi gabinetu za jego plecami już zamknęły się z cichym szczękiem.",
+      "kr_sha256": "c3f08eb7bb9783e1932796c57593428e3f2a680070cdaea2a36d2bdeaed0f71b",
+      "en_sha256": "9a89bbd2145eb971bd00c8251d43dacedf6c214657b2b49b34a733acabfd9312"
+    },
+    "dataList[id=30].content": {
+      "pl": "Na pewno da się to skończyć w jeden dzień?",
+      "kr_sha256": "512a6c3d0077d9115d960f449feb94132771519ba1c4edff3c957795ac6ec962",
+      "en_sha256": "52ea4ab2d9ad1f338be975cc4f2851fd806a4f4b2d5277a4625b1e7338fb61d2"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Czyż jest coś, czego nie można dokonać, jeśli się tylko chce?",
+      "kr_sha256": "69819ab5687674c89c399efc71d3e3ea6ffb08f55d94dd4abac4c63505841870",
+      "en_sha256": "7ab8662e8470c10710158983d189c3ed30b21dda562b183bbb48dc309fa275d9"
+    },
+    "dataList[id=32].content": {
+      "pl": "Fizycznie! Się! Nie da!",
+      "kr_sha256": "cf46993f030f965b91b6ccc8d45ea708b80434f57c17a30c7321f410adb4b7ae",
+      "en_sha256": "a3d0a7f9336acb415eace13d324b66d14b5cf44e6579dbcbac85895af1710b3e"
+    },
+    "dataList[id=33].content": {
+      "pl": "Badacz, który długo tłumił złość, w końcu wybuchnął i krzyknął na Yi Sanga.",
+      "kr_sha256": "a165ec83534982ad61d403278a3b84189739128c24311935eb0e2d860ca5b68c",
+      "en_sha256": "faa0fd9aef58f54e5fb3dcb37af12cd55e881ed80d56908a59969aee813afb71"
+    },
+    "dataList[id=34].content": {
+      "pl": "I w ogóle! Po co pan zrobił taki zamek?! Po co komu drzwi, które zamykają się od środka i nie otwierają, dopóki nie skończy się roboty?",
+      "kr_sha256": "e8ac837ef67640766ac987c4032255d3b2dfe589977964ed3f640df10ea86a89",
+      "en_sha256": "5c23cd8aa7b20c9b7bbe649e28b1108d71c52bb2207b078935cf727fe0536cfd"
+    },
+    "dataList[id=35].content": {
+      "pl": "Hm. Skoro przyszliśmy na świat jako ludzie, zdarza się, że stajemy przed wysokim murem i serce się w nas łamie.",
+      "kr_sha256": "16b92861f1ec18a5531f06e0a2ae804c2f624bd5943b277bc4ca0fa773aca31a",
+      "en_sha256": "25369ac5bc66c58525311f03e956361510a5e753e44902d413875efefe76a613"
+    },
+    "dataList[id=36].content": {
+      "pl": "Lecz jeśli od początku nie ma ucieczki, tym mocniej trzeba się zebrać w sobie i…",
+      "kr_sha256": "aca5cd86b6268e63c7fac2fe16104d4f0ce50020cdf300d6e420914281be7b37",
+      "en_sha256": "69b3da5ab4941816b5b7ee681f719f9a5e9a6664154877c9d518325ee8021c9f"
+    },
+    "dataList[id=37].content": {
+      "pl": "Jak już pan musi się tak zapędzać w kozi róg, to sam! Bez innych!",
+      "kr_sha256": "225d86d9d91632784ed924525d50f60295af47dadf4d91dbfae56e926b90f556",
+      "en_sha256": "2a3929697594567fedb35866b1691d9037fad0972ed9f68a701acb1452a1948b"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ja też mam dziś pewnie swoją robotę, więc…",
+      "kr_sha256": "c80b26cc79f5fd0dd0fb9457758ca0a99246243df9a5c351fd76f467858571d0",
+      "en_sha256": "2727bb7da3d6aaf0e28d8e47f9cdba2381214e09c5ef9e8324dc2d5f74d692b4"
+    },
+    "dataList[id=39].content": {
+      "pl": "Hm… nie.",
+      "kr_sha256": "1349075e66b5018f750fae677ff81d8a43ab6e3871e45501c88cd3df44323492",
+      "en_sha256": "8c141d71b8a2d0862e47ae25f4f797fa0848206a59ea27859f962198b21fabbb"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ojej… zamknęło się.",
+      "kr_sha256": "08d827788b1c38e75a19a837e2eb3c440d5c77f53ad5f58c654338a4aee2e3e7",
+      "en_sha256": "f22020f19bf196799c22d1233ea813ddf9bce52b11d479b074deeb9133c6d857"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ty nie miałeś żadnej roboty.",
+      "kr_sha256": "2752c3c52ffb71af9c9a09a85eef04805282c7af52674b9e0cc87075eaa735ca",
+      "en_sha256": "a2aec4d90d7f6cb79bf9499c984adcdf19530575fd2c8dcce3eedd83aee3f267"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Słucham?",
+      "kr_sha256": "ea526e1a24a4a95f6709c73b3b4048e03b65f2cc9384603eef727b42d6147d57",
+      "en_sha256": "b4073d09df116b624c57fc9e76d807f375ce558a67cb68603a66104bf2510dc9"
+    },
+    "dataList[id=42].content": {
+      "pl": "Stuk.",
+      "kr_sha256": "f9d2a7977bbb47b0de2b1b35b0597c7569a8df5336ef463fd91c5829e10e73db",
+      "en_sha256": "ca3c5adb3bcb0082ad1af33c894b7c65f3d48d989907145e402385b6ac641aba"
+    },
+    "dataList[id=43].content": {
+      "pl": "W tej chwili w gabinecie jakby nagle zgasło światło…",
+      "kr_sha256": "5ece8ed06b9b02d8f4e780a49260b5e73bec829d8b4a1104f16806cffa1c0723",
+      "en_sha256": "ba7649d98438e016863b56aadfbf6ced5eb33171e6444e5ebd3bdb1ab9b71b17"
+    },
+    "dataList[id=44].content": {
+      "pl": "i znienacka wszystko zalała czerwona poświata.",
+      "kr_sha256": "8ffdce1c3991c6670fdce8d2e7b4283ad3a94ca1fc5a69889552ae57aa1509e2",
+      "en_sha256": "14644894f26d3863a9e7324077c7f52730d7ea2f135d5629a7b7120f1ef51ddc"
+    },
+    "dataList[id=45].content": {
+      "pl": "[Uwaga. Ucieczka Anomalii, kod czerwony. Skrzydło biurowe, pas C…]",
+      "kr_sha256": "a3e54dbfbd66779bd6461fb9ddba6071fb51ff5ff4d69dfeda83d936a5a2b586",
+      "en_sha256": "2852bbca2ed05ec1aa2ef73f172bcd3d0db236538ce436f93ff954e2440a5b25"
+    },
+    "dataList[id=46].content": {
+      "pl": "Co…? Ten dźwięk to…",
+      "kr_sha256": "14cfbe1dfe5db4b60be7a984261053aeaed78e11e050d00cb864a46b2b80eb62",
+      "en_sha256": "50eab53118af2347d7de415e91ede070a4c5d44a5cfd78ab1b1369328fbfb181"
+    },
+    "dataList[id=47].content": {
+      "pl": "Sygnał ostrzegawczy rozlegający się, gdy w placówce dochodzi do szkód, na przykład do ucieczki Anomalii. Trumpet.",
+      "kr_sha256": "80541dcca6f869002aee690adb1141251cab1f2ba57fd0305a24a6999e08c648",
+      "en_sha256": "80750d774ada147de323b46a5cef1706211ca1ac93ba30052f9c1ac6a82aae56"
+    },
+    "dataList[id=48].content": {
+      "pl": "Dział LCE, który przejął wiele z Lobotomy Corporation… także i tu stosuje podobny system.",
+      "kr_sha256": "609ddcd6c40cf422d9c32aa31fbe90db6675f457ac3a7c0b860ecdf593881f51",
+      "en_sha256": "9e3e40ee4446f9afa9eb05a00c7319d3dd39609c26fe629e1adaafd796120a58"
+    },
+    "dataList[id=49].content": {
+      "pl": "Choć dźwięk jest chyba trochę inny.",
+      "kr_sha256": "0c89a6f5976584c835f554baf390492da095be1ee9aeb33130e527a023a68097",
+      "en_sha256": "6210261a02c77a88ab9ac8359d03d3ad80e4227096ff13f21e4607889252419c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Znowu dałeś się nabrać.",
+      "kr_sha256": "c16b0a44f354fd20d251259a62a8da0e531a2b0da492f8b194abcd46513280b9",
+      "en_sha256": "0ce7589413787b3048cc0bc396f3f934714861f9801dd6d60cf13e697bda7df3"
+    },
+    "dataList[id=50].content": {
+      "pl": "Czy to… First Trumpet?",
+      "kr_sha256": "d2b5f0a50cce23d50175f732714a6058bb6efde3771ac668ea32c1f083c0eb74",
+      "en_sha256": "cb5f484f17d4d69e248b25d65d4c17400473927972114985c1668327f940e60d"
+    },
+    "dataList[id=51].content": {
+      "pl": "Badacz, wyraźnie zbity z tropu, rozejrzał się dookoła z niepokojem.",
+      "kr_sha256": "f2df398073254ac90aff8b0889bfde870028dfad33a258b279a205e3cf5e422c",
+      "en_sha256": "3f008bdff1d67590a6d502067866b5c82216d4651593ea9d1ad46dc1a1e9d8de"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ale Yi Sang, jakby zdarzyło się tylko to, co zdarzyć się musiało, bez cienia poruszenia, ciężko otworzył usta.",
+      "kr_sha256": "c9eaa792d38af8446c45a186bf1fa77d65b67735295bdbdc2e83049ee6ba565c",
+      "en_sha256": "a5ab21c1f239b70fe8c39d3597e9cd46b82e112f289340a8a16a931ce2000792"
+    },
+    "dataList[id=53].content": {
+      "pl": "I ty byłeś wybornym badaczem, przychodziłeś więc nawet w dni wolne i pilnie pisałeś raporty z eksperymentów na Anomaliach.",
+      "kr_sha256": "96fddd7c5a501bdb4eb15a35563f20ad14c0c191c18b4d586004d5f3c2118fa4",
+      "en_sha256": "db41154c7a00b9a37d8ed7f0ef4a4c04e8b9d8b813d4b996ac87b889703107be"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ponieważ pozwolono ci nosić prototyp sprzętu E.G.O tej Anomalii, musiałeś być bardzo… podekscytowany.",
+      "kr_sha256": "73d1e56e6afef35d7b05a7534c681c16d4227960a43d118580b915e578739c25",
+      "en_sha256": "5e71c2be3aabf98a7dbfa6d308d9463beffdbb60566e2a31c3aa73a2be1ad6a9"
+    },
+    "dataList[id=55].content": {
+      "pl": "Jedna część sprzętu E.G.O Yi Sanga zaczęła się wić i rozrastać, aż w końcu przybrała kształt czegoś w rodzaju olbrzymiego młota.",
+      "kr_sha256": "6c6f0390cd7cd3077d9df14ed4bf652c5cdafb437d841873c1f5730f9f72d06c",
+      "en_sha256": "da9a9a7fb05642d1b599961a9c52c12c7d65d574dba396deded3bfd3f831830f"
+    },
+    "dataList[id=56].content": {
+      "pl": "A potem, z miną nieokreśloną, smutną, a może pełną determinacji… Yi Sang zastąpił drogę zdezorientowanemu badaczowi.",
+      "kr_sha256": "d8b339315b7f132d56604016cf742ae28627466d0675b298a3ee30e21a0712e9",
+      "en_sha256": "9ebd2f14307f5266bd279643168a3362d03195f03135f489b5ff40757bf67245"
+    },
+    "dataList[id=57].content": {
+      "pl": "O czym… pan mówi? Nie, ważniejsze…",
+      "kr_sha256": "5f556da73a38ada52ee76ad5a993c4689735f2aa56727770cba3535922c7d3f8",
+      "en_sha256": "cb2a14ef165676165922ded43364fa005461854bdcc667a33ca47e3990bce455"
+    },
+    "dataList[id=58].content": {
+      "pl": "Przecież uciekła Anomalia?! Przez ten pana zamek n-nie możemy się nawet stawić na wezwanie alarmowe!",
+      "kr_sha256": "29b84de8c52a7b095d003dd18e2a5620fa7cb25254f202c05c09ef347b338786",
+      "en_sha256": "ea8f6047a4e050a235d6466aa493bd979d0b1ed65f25252b0639601ec272cbae"
+    },
+    "dataList[id=59].content": {
+      "pl": "Mój zamek otwiera się w dwóch sytuacjach.",
+      "kr_sha256": "a7f3f4fd53f7bfb841dd23684b09373b68d3459a50a58f592926a017b68588ec",
+      "en_sha256": "952064ceabc81d7aed2104622f38b356b537b6de56de0b819454ab57062826b7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Yi Sang zachichotał cicho i zwrócił się do badacza, którego zwabił za sobą swój sprzęt E.G.O.",
+      "kr_sha256": "819949fd049ed287ea63849f3d7b85426b78a1a0e4b42cefbb3a17f029b777bd",
+      "en_sha256": "e257bdc88da1cd287d16f15d910440b91b83c6f50cbd9406eb15a70e94773218"
+    },
+    "dataList[id=60].content": {
+      "pl": "Pierwsza: gdy praca zostanie ukończona… Druga: gdy w gabinecie ustąpi zjawisko anomalne.",
+      "kr_sha256": "50f929be03f25d0c723006935fbd61bd7eb9fd6fdf08bf697d27fbaa1f947c83",
+      "en_sha256": "6e0525ec522d95f3630447cc74d21a30e8cd0dd47983df35108ebed07f0a0ac3"
+    },
+    "dataList[id=61].content": {
+      "pl": "Teraz zachodzi ta druga.",
+      "kr_sha256": "0a214ab71b5615ab46b6b1d188c3dad691fd062659caee79da477f0466b5faed",
+      "en_sha256": "db07e1c55f3cfabaa10e4269288e16307f800d06cc7ff5caa9b9c16873720cab"
+    },
     "dataList[id=62].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=63].content": {
+      "pl": "Mija już pół miesiąca, odkąd twoje dane wymazano z akt.",
+      "kr_sha256": "bf5e4c6b7981ea1cf21096aaa8a2792a7a3598f0a4b789bb28e2e7eba0aece5f",
+      "en_sha256": "3879aba36b5927d19f1329e41b41fc69a132403859b4d001adbe6df529203101"
+    },
+    "dataList[id=64].content": {
+      "pl": "Kiedy dla potrzeb raportu podnosiłeś dostrojenie… twój rezonans ze sprzętem się załamał, aż w końcu zostałeś pochłonięty i sam stałeś się ‘przynętą’.",
+      "kr_sha256": "7e92c3b1d893516d5e6cc7f4f191e0ad7fce6bf782730b937bc5a2b925c2206a",
+      "en_sha256": "5b9ac79601a572b26906bb468f45abe9abcc267c8a454009229a2bbba5e31408"
+    },
+    "dataList[id=65].content": {
+      "pl": "Od tamtej pory jako cząstka Anomalii błąkasz się po wnętrzu działu.",
+      "kr_sha256": "7bdce024e81ef8de818c010e0b824b3cc3b2780fd6157e0b87560ee62f3ad1c5",
+      "en_sha256": "1c04d967460e499db4891d06a99bcdabc3f55664cf151a4f09325af2a3dfa8ae"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Ja?",
+      "kr_sha256": "4104a373847d8cc719f3b5c9d41af99de330ee9ade7bd2b1731814bc148bd8cb",
+      "en_sha256": "e2828eb6affcc75c33f57e7a5e3d471b4a5b70fc7fa85fdac5e84ee965f9875b"
+    },
+    "dataList[id=67].content": {
+      "pl": "Yi Sang ciężko skinął głową.",
+      "kr_sha256": "0222fc81061d52960796268e80b36ada6889769755473b31a0f09684e9bef9fb",
+      "en_sha256": "9d555e5be8be060ad00cea651a40e2693159c4d221796af544e2fa4785f5447a"
+    },
+    "dataList[id=68].content": {
+      "pl": "Trudno się dziwić.",
+      "kr_sha256": "e5626355495b8d7122b29d9fdddc3736562225d7fb99efaf9941b59463f7f5fb",
+      "en_sha256": "d6c88e980e5f79132a0b84a9487c358d18c3576a05af2101996cc354c283554b"
+    },
+    "dataList[id=69].content": {
+      "pl": "Był to bowiem młodszy kolega, który wyjątkowo przypadł Yi Sangowi do serca i którego Yi Sang wychowywał na badacza.",
+      "kr_sha256": "d8b906d4df83f8fffe600409711f13d725fa17cabe42488d58e60a801f32e60a",
+      "en_sha256": "6f73e32565f49ef784942c8ab611e91944494df03b92b002fcc4913e784fb8ae"
+    },
+    "dataList[id=6].content": {
+      "pl": "To już siedemnasty raz… panie Yi Sangu.",
+      "kr_sha256": "d737fdb3d31151c9e649c90987f0e2f1dbe308db845824bff98c6dffb78cca98",
+      "en_sha256": "2915a2124e89abe57bfadde4242a7eed2250e2722528a7f93f0b9e5e73d3c269"
+    },
+    "dataList[id=70].content": {
+      "pl": "Od początku nie byłeś zbyt dobrze zestrojony z tym sprzętem… Cóż cię tak poruszyło, że niczym dziecko domagałeś się, by ci go wydano?",
+      "kr_sha256": "b9c23bc6a1e90b9b9f5b72591bc7c2b9f7d2ac8fa3fff5f6c9e319ca5db95481",
+      "en_sha256": "d576bb56715e12751259da3ab49789724e3e09fe6acb638cb428ae3317f20ac7"
+    },
+    "dataList[id=71].content": {
+      "pl": "…Toteż nie pozostaje mi nic innego, jak każdą wolną chwilę poświęcić na zgłębienie tego E.G.O i tej Anomalii.",
+      "kr_sha256": "1f341e996ad85d574df7df5cc6a63c40a6b123a341695ed58c0b116122620490",
+      "en_sha256": "dba63606302fd7572ed4665fcd68597f647a31fe4162c1b3a45e60098a01ab86"
+    },
+    "dataList[id=72].content": {
+      "pl": "Czyż nie pora, byś wreszcie mógł spocząć w spokoju?",
+      "kr_sha256": "fa7e392e863dc5c46859159ec6a0b6b2a560373e1a999a7444328f846172af6d",
+      "en_sha256": "5922f649b87deddfa674b8f4a1bf63ae224b81c4da2462d644fb9635884c9f1a"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Ach.",
+      "kr_sha256": "69a52d6452685e9d4a2590df9b0cd4f074465a5a8e6e347d0b4bc10652bfd80a",
+      "en_sha256": "cef3928f35425675a780289885db86bb0d44bb09eed95edff272fcd6f1c28bc3"
+    },
+    "dataList[id=74].content": {
+      "pl": "Młot spadł, a ze środka wystrzeliła zbiegła Anomalia, jakby wytrysnęła spod ziemi.",
+      "kr_sha256": "fe14ddb8f3fbd55d5471be78f0a6eec5d737655495fff099633feee94c59d0d4",
+      "en_sha256": "569e16d02eec8a4fc64e63cd0c682a65291be0785484c9475002a8f11eb7ee26"
+    },
+    "dataList[id=75].content": {
+      "pl": "Yi Sang bez słowa bierze zamach raz za razem, raz za razem.",
+      "kr_sha256": "80a8928e075c71b8087d769690b7883704192d2642f79e66b701f2a5d3431b44",
+      "en_sha256": "ac86a8507567ee42356becc6efb2b9d007efa78ddefb765cc6d9c4912da488f6"
+    },
+    "dataList[id=76].content": {
+      "pl": "By dokończyć tłumienie Anomalii, tak żałosne, jak to tylko możliwe, i aż nazbyt powszednie w firmach, które mają do czynienia z Anomaliami.",
+      "kr_sha256": "706aea3d0ca1e981e8a1ca90276e27cbceb50288e9180bbf51a54a610623e639",
+      "en_sha256": "abe00dba4684ca98c12590d778f00e6312705e56d33bc81bdebc6df2eb5c5731"
+    },
+    "dataList[id=7].content": {
+      "pl": "Niech pan przestanie wreszcie używać sprzętu E.G.O do takich numerów… Za każdym razem robi mi się słabo na myśl, że gdyby to była prawdziwa Anomalia, zjadłaby mnie żywcem.",
+      "kr_sha256": "9c2be99f4e577dec96278f986a16e1071dbf09bbe55fdffe049f4a8b8afc0533",
+      "en_sha256": "0cc7966e9a5a7380422b86b46ab7176b8bcd174cb838ba7a96188594621b7e83"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Wybacz. Raport muszę uporządkować najpóźniej dziś, a tak się nieszczęśliwie składa, że rąk mam tylko dwie.",
+      "kr_sha256": "75394ef3a37b599bb164a99eec7221ee0a02433633a712f0ba3d0f458fe0a1c4",
+      "en_sha256": "4e181e65b495922b278bfb96182fb595549915e88ffe33c7b2161082a9e55ef8"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ja też mam tylko dwie…",
+      "kr_sha256": "26fbae85b49aa816281f5438ff99383c9c11fc65f55674c415efe41fc3c0716b",
+      "en_sha256": "83f12970c7c32ad3220b8a6bf4e96d910dcc807fa6b761734bcd451e7a0d4e93"
     }
   }
 }

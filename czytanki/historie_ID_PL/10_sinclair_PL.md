@@ -332,387 +332,387 @@ Teraz nie sposób tego wiedzieć, ale jeśli roztopią się i nadejdzie dzień u
 
 ## P11010 — Zachodnia Sekcja 3 Stowarzyszenia Zwei
 
-**Elegancko ubrany obywatel** (*Zleceniodawczyni*): I heard the Zwei's western branch is quite skilled at rescue operations, thanks to their experience rescuing people from X Corp. excavation sites.
-The voice is at once expectant and dependent.
-The child is walking through the streets alongside the Client as he details the contract.
-**Elegancko ubrany obywatel:** I understand that this is your first time up here in the north, but it's a rescue operation all the same. I have faith in you.
-**Sinclair** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): ... I'll try my best. As far as my abilities will allow.
-Some may find this reply casual, but the child's expression remains conflicted.
-His eyes are nervously scanning the various flyers posted all over the street.
-**Sinclair:** ... I see that there are a lot of flyers around here.
-**Elegancko ubrany obywatel:** Yeah, thanks to all those Syndicates that have started popping up these days. I heard that you came up here for that precise reason, Sir Knight?
-**Sinclair:** ... For a contract, yeah.
-**Sinclair:** But I'm also seeing flyers looking for missing people among bounties for eradicating Syndicates.
-**Elegancko ubrany obywatel:** Many of those upstart Syndicates are small-scale operations trying to cash in on the chaos by kidnapping people for ransom.
-**Elegancko ubrany obywatel:** ... And one of them managed to grab my son.
-**Elegancko ubrany obywatel:** Please, save my son. I promise to reward you handsomely should you succeed.
-Just as the child was about to nod affirmatively, one of the Fixers who was listening to the Client suddenly blurted out a complaint.
-**Fikser z Południa** (*???*): Are you sure we can trust him, president? This one's clearly inexperienced.
-**Fikser z Południa:** We came all the way up here from the south only to work with this... rookie?
-**Fikser z Południa:** And look at that ridiculous outfit he's wearing. We'll be more than enough to rescue your son.
-**Sinclair:** W-well, this is just how we dress in the west...
-It is unclear whether that comment was borne out of spite or ignorance.
-The child found the Fixer's antagonistic attitude confusing, but he did not walk away from the contract.
-**Sinclair:** I'll visit my Association and... submit the documents needed for the contract.
-**Fikser z Południa:** Hah.
-Instead, he put his foot down and left to seal the deal.
-Sounds of metal clashing against metal and the air-shredding sound of projectiles echo in the warehouse.
-The child had built a formation with the other Fixers to hold back the Syndicate that kidnapped the missing people.
-**Sinclair:** T-there's our target!
-The child managed to locate the rescue target, but the situation was not in his favor.
-The Syndicate was fighting tooth and nail against the Fixers; running off on his own to rescue the target would leave the other Fixers in jeopardy.
-That is why the child cannot bring himself to break formation.
-As the battle continues in its stalemate...
-**Fikser z Południa:** N-no!
-How unlucky...
-Arrows that had been intended for the Fixers were flying straight toward the child's rescue target.
-The child no longer had any reason to hesitate.
-**Fikser z Południa:** W-wait! You can't leave the vanguard—
-**Sinclair:** ... I'm sorry.
-**Sinclair:** But today, I promised my client that I would protect this child.
-**Sinclair:** And given the circumstances... I don't think I can protect you, too.
-The child bit his lips with determination and broke formation, leaping between his rescue target and the onslaught of attacks.
-Other Fixers tried to fill the child's place, but...
-... the child was the one taking most of the fire in the vanguard; his absence left a large hole in the formation.
-**Fikser z Południa:** C-crap! Hold the line!
-**Fikser z Północy** (*???*): The entire vanguard crumbles without that one guy...?!
-Without the child, it wasn't long before the line completely fell apart.
-**Fikser z Południa:** Hnngh...
-One by one, the Syndicate slaughtered the Fixers...
-**Obywatel w niebezpieczeństwie** (*P Corp.*): H-help me!
-Even as other civilians who were kidnapped called out for help,
-the child did not budge an inch from his position.
-**Przerażone dziecko** (*Osoba chroniona*): O-over there, people are—
-**Sinclair:** I can't protect everyone.
-**Sinclair:** I don't have the strength or the wisdom to do it.
-Some called the Zwei greedy, selfish shields who only protect those who pay them to.
-Still, the child had already accepted that dishonorable title.
-**Sinclair:** But I made a promise... So I will bring you home safely.
-**Sinclair:** No matter what.
-Because that dishonorable title... at least implied that these shields would defend their clients with their lives.
-The child hauled his protection target from the ground and hurriedly escaped the warehouse, leaving the desperate screams of terror behind.
-Because he had to protect those that he could. Those that he promised to protect.
+**Elegancki obywatel** (*Zleceniodawczyni*): Podobno zachodnie Stowarzyszenie Zwei… dzięki obszarom wydobycia X Corp. ma wprawę w zleceniach ratunkowych.
+Głos pełen nadziei i zdania się na innych.
+Sinclair idzie ulicą ze zleceniodawcą, który go odszukał, i słucha objaśnień zlecenia.
+**Elegancki obywatel:** Wiem, że na północy jest pan pierwszy raz, ale to takie samo zlecenie ratunkowe, więc wierzę, że dobrze się pan spisze.
+**Sinclair** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): …Zamierzam zrobić wszystko, co w mojej mocy.
+Odpowiedź, można by rzec, lekka, ale mina Sinclaira nie jest wcale taka pogodna.
+Niespokojnym wzrokiem omiata ulotki rozlepione na każdym kroku.
+**Sinclair:** …Dużo tu ulotek.
+**Elegancki obywatel:** Ostatnio rozbestwiło się wiele Syndykatów. Słyszałem, że i pan, panie rycerzu, przyjechał na północ z tego powodu…
+**Sinclair:** Tak… Dostałem zlecenie.
+**Sinclair:** Ale kiedy się rozejrzeć, oprócz listów gończych za Syndykatami widać sporo ulotek o zaginionych.
+**Elegancki obywatel:** To przez małe Syndykaty, które korzystają z zamętu, żeby się obłowić na okupach.
+**Elegancki obywatel:** …Tak porwano mojego syna.
+**Elegancki obywatel:** Bardzo pana proszę. Wynagrodzenie będzie takie, że nie pożałuje pan.
+Sinclair już miał kiwnąć głową, gdy jeden z Fikserów, którzy dotąd w milczeniu słuchali zleceniodawcy, wybuchnął niezadowoleniem.
+**Fikser z Południa** (*???*): Panie prezesie, na pewno wszystko w porządku? Ten tu wygląda na strasznie nierozgarniętego.
+**Fikser z Południa:** Przejechaliśmy kawał drogi z południa, a tu mamy pracować z żółtodziobem…
+**Fikser z Południa:** Jeszcze w takim dziwnym przebraniu… Do uratowania pańskiego syna nam samym wystarczy.
+**Sinclair:** N-na zachodzie wszyscy się tak ubierają…
+Czepia się dla zasady czy naprawdę nie zna zachodnich strojów?
+Sinclair, zbity z tropu zaczepką o niejasnych intencjach, nie mówi jednak, że rezygnuje.
+**Sinclair:** Złożę w Stowarzyszeniu… dokumenty potrzebne do zlecenia.
+**Fikser z Południa:** Ha.
+Wręcz przeciwnie, odszedł, jakby dawał do zrozumienia, że na pewno weźmie to zlecenie.
+Magazyn rozbrzmiewa szczękiem zderzającej się broni i świstem wystrzeliwanych pocisków.
+Sinclair w szyku z innymi Fikserami stawia czoła Syndykatowi, który porwał zaginionych.
+**Sinclair:** T-tam jest!
+Na szczęście Sinclair odnalazł chronionego, ale sytuacja nie wygląda najlepiej.
+Członkowie Syndykatu, którzy żądali okupu, bronią się zaciekle, a gdyby rzucił się ratować chronionego… narazi pozostałych Fikserów.
+Sinclair to wie, więc nie może go uratować.
+Impas trwa, aż w pewnej chwili…
+**Fikser z Południa:** Ej, ej?!
+Na nieszczęście…
+strzały, które chybiły Fikserów, poleciały prosto w tego, kogo mieli ratować.
+W takiej sytuacji Sinclair nie wahał się długo.
+**Fikser z Południa:** Z-zaczekaj! Jeśli ty, co trzymasz pierwszą linię, odejdziesz…!
+**Sinclair:** …Przepraszam. Ale.
+**Sinclair:** Obiecałem dziś zleceniodawcy, że będę chronił to dziecko.
+**Sinclair:** Ochrona państwa w tej sytuacji… przekracza moje możliwości.
+Z determinacją na twarzy Sinclair wystąpił z szyku i wbił się między ataki, które spadały na chronionego.
+Fikserzy próbowali zapełnić lukę po nim, ale…
+niełatwo zastąpić kogoś, kto z przodu przyjmował na siebie większość ataków.
+**Fikser z Południa:** N-nie! Zatkajcie front!
+**Fikser z Północy** (*???*): Jak jednego zabraknie, to cała pierwsza linia nie wytrzyma…
+Wkrótce szyk nieuchronnie się załamał.
+**Fikser z Południa:** Khhh…
+Fikserzy, którzy razem z nim wzięli zlecenie, giną jeden po drugim.
+**Obywatel w opałach** (*P Corp.*): R-ratunku!
+Nawet gdy obywatel, który też się w to wplątał, woła o pomoc,
+Sinclair nie rusza się ani o krok sprzed tego, kogo ma chronić.
+**Przerażone dziecko** (*Podopieczny*): P-proszę pana… ci ludzie…
+**Sinclair:** Nie zdołam ochronić ich wszystkich.
+**Sinclair:** Nie mam ani takiej siły, ani strategii.
+Przyziemna tarcza, która chroni tylko zleceniodawców.
+Tak bywa nazywane Zwei, ale Sinclair postanowił przyjąć nawet tę hańbę.
+**Sinclair:** Ale obiecałem… więc przynajmniej ciebie odprowadzę do domu.
+**Sinclair:** Na pewno.
+…Bo za tą złą sławą kryje się też to, że to tarcza, która zleceniodawców chroni zawsze.
+Zostawiając za sobą krzyki, Sinclair zabrał chronionego i szybko wymknął się z magazynu.
+By ocalić życie tych, których może ochronić. Tych, którym to obiecał.
 
 ## P11011 — Północna Sekcja 3 Stowarzyszenia Devyat'
 
-Devyat' Association's warehouse is, as always, brimming with beeps of electronics and harsh noises of metal.
-The child's heart swells with excitement as he returns from the delivery mission.
-The obvious elation made some of his coworkers wonder if something good's happened to the child, but...
-... what he was really excited about was the payout for this delivery.
-**Południca** (*Kufer kurierski*): [Shipping fee calculated. Please confirm the balance and sign here.]
-He was just returning from delivering a fairly valuable item.
-There was a little mistake in calculating the delivery schedule, but that mistake came around to be a pretty nice boon for the child as it motivated him to make the delivery a day before the deadline.
-Besides, he had to cover a rather long distance, even though he never strayed from Poludnitsa's route.
-**Sinclair** (*Północna Sekcja 3 Stowarzyszenia Devyat'*): This is gonna be good...
-Yet... one must never count their chickens before they hatch.
-**Sinclair:** W-wait a minute, this figure doesn't make sense.
-**Sinclair:** It has to be like twice this number—
-**Południca:** [Verifying balance.]
+Magazyn logistyczny Stowarzyszenia Devyat', pełen elektronicznych pisków i szczęku żelaza.
+Sinclair wrócił z dostawy pełen nadziei.
+Fikserzy wokół myślą, że spotkało go coś miłego w życiu prywatnym, ale…
+tak naprawdę Sinclair czeka na zapłatę za tę dostawę.
+**Południca** (*Delivery Carrier*): [Rozliczenie opłaty przewozowej zakończone. Proszę sprawdzić kwotę i złożyć podpis.]
+Sinclair dostarczył całkiem cenną przesyłkę.
+Co prawda pomylił się w rachunku terminów, ale nie ma tego złego: przez to doręczył ją zleceniodawcy dzień wcześniej.
+A choć ani razu nie zboczył z trasy wyznaczonej przez Południcę, droga była naprawdę długa.
+**Sinclair** (*Północna Sekcja 3 Stowarzyszenia Devyat'*): Może sporo zarobię…
+Ale… takie nadzieje najwyraźniej łatwo zawodzą.
+**Sinclair:** Z-zaraz. Ta opłata się zgadza?
+**Sinclair:** Powinno być przynajmniej dwa razy tyle…
+**Południca:** [Ponowne obliczanie opłaty przewozowej.]
 **Sinclair:** …
-**Południca:** [Verification complete. The given shipping fee is correct.]
-Poludnitsa's calculations were right, despite the child's reservations.
-For humans, the urban geography of the City is so complicated to the point where measuring the real distance between two points is very difficult. For humans, that is.
-Because calculations done by AIs are rarely incorrect.
-**Południca:** [Please note that the cost of activating decay particles and mode conversion has been reflected in this final balance.]
-**Sinclair:** Wh-what? Really?
-**Sinclair:** But the Courier Trunk I used last time didn't charge me this much! And I used that one at a much higher output level!
-**Południca:** [Return process initiated.]
-**Sinclair:** And other Poludnitsas too, like... I don't think I've ever been charged this much...
-**Południca:** [Courier Trunk return accepted. We here at the Devyat' Association always appreciate the hard work of our Fixers.]
-**Sinclair:** Come on, a-at least answer my question!
-Some other Fixers of the Devyat' Association began crowding around the child as he began to raise his voice out of frustration.
-One of them, who was munching on an energy bar, approached him and looked at the monitor and his Courier Trunk.
-**Rodia** (*Północna Sekcja 3 Stowarzyszenia Devyat'*): Heyo~ What's up with all the racket, huh?
-**Sinclair:** Miss Rodya! It's—
-**Sinclair:** ... The payout was really small this time, for some reason...
-**Rodia:** Ohh, messin' with your payout? Now that's a big deal. Let's see~
-**Rodia:** Oh? What'd ya encounter here that forced ya to bring out the big guns like the hammer mode?
-**Sinclair:** Uh, it's a bit of a long story...
-**Południca:** [Syndicate strife detected on the current route. Rerouting.]
-**Sinclair:** W-wait! How are we doing on time, then?
-**Południca:** [Prediction: three-hour delay. This route change leaves twenty-four—]
-BOOM!
-**Sinclair:** Agh, aaagh! Jeez...
-**Południca:** [... ten minutes.]
-**Sinclair:** ... Ten minutes!? T-that can't be right. Yesterday, I had—
-**Południca:** [Re-assessing analysis. Please note that this AI's navigation system has already passed the system integrity verification process.]
-**Sinclair:** Th— Wh— Actually, nevermind. There's no time...!
-**Sinclair:** Reset to the previous route! I'm gonna go straight through the Syndicate strife!
-**Południca:** [Forcing route reset as per the user's request.]
-Changing back to the previous route would leave the child twenty-four hours and ten minutes.
-But the explosion going off in the distance buried the "twenty-four hours" part of Poludnitsa's voice.
-The child only heard the second half—"ten minutes".
-It might be more than enough time for *a certain someone* to even grab a snack on the way, but... for this child, this was enough to convince him to jump headfirst into a strife between Syndicates.
-... Which he did with no hesitation.
-**Sinclair:** Clear the way, please!
-**Spanikowany pirat** (*???*): Unidentified Fixer on the rooftops, there!
-**Spokojny zbir** (*???*): That bag he's carryin'... that's gotta be a Devyat' Fixer!
-**Spanikowany pirat:** You... you shitheads, you dragged a goddamn Association into this?!
-**Sinclair:** I-I have no idea what you're talking abou— Agh, nevermind all that! Just clear the way, please!
-**Spokojny zbir:** Put that bag down! Back off!
-**Spanikowany pirat:** The hell's an Association Fixer doin' in a strife?! What, did those assholes hire you or somethin'?!
-Both Syndicates appeared to be rather disturbed by the child's sudden intrusion into this battle.
-But the child was even more disturbed than either of them.
-**Sinclair:** Agh...! Don't say I didn't warn you!
-**Sinclair:** Poludnitsa, r-raise the output threshold...!
-**Południca:** [Output threshold raised. Multiple hostiles detected in the surrounding area. Mode conversion recommended.]
-**Sinclair:** Ugh... do I really need to do that?
-**Południca:** [Engaging in combat without mode conversion reduces the chance of victory by 10.2%—]
-**Sinclair:** Fine, I'll use it! I'll use it, okay?! Engage m-mode conversion!
-The Syndicates both jumped the child, but he was much stronger than he looked.
-His body was enhanced with augmentations purchased with the money he made as a Fixer.
-This meant that he could easily control even the Courier Trunk's high output mode.
-He'd swing the trunk in somewhat amateurish moves, but every enemy struck by the Courier Trunk flopped to the ground, horribly mangled.
-The child's face grew pale at the gruesome sight, and he began to gag. But he still had enough sense to break through walls and doors standing in his way.
-His goal wasn't to win this fight, after all. It was to safely make it through the strife to get to his destination.
-**Sinclair:** ... and that's what happened... Whew.
-**Rodia:** Wow... And here I was, thinkin' you were some smartass kid from a rich fam. Didn't know ya could be like that~
-**Sinclair:** Ugh, don't tease me...
-**Rodia:** Can ya tell me more about the Courier Trunk you used for the contract?
-**Sinclair:** A bit different from the one I used last time, but it was very strong.
-**Sinclair:** I guess that's what got me through this delivery so fast.
-**Rodia:** Boy, oh boy... I think I know what went wrong, Sinc.
-**Sinclair:** Huh?
-**Rodia:** That Polu ya just returned...? Activating it covers its large surface area with decay energy.
-**Rodia:** Which means that the energy efficiency is a bit... What am I saying? It's a real energy hog, y'know?
-**Sinclair:** No way, that's why the payout was so...
-The child looks back at the balance with a despondent expression.
-It wasn't anything to scoff at, but... it was much less than the rosy image of the balance he imagined on his way back.
-Perhaps she felt bad for the child.
-The other child with an energy bar in her mouth slapped his back with an open palm.
-It was a strike that came out of nowhere for him; the child jolted and whipped around to give her a reproachful look.
-**Sinclair:** O-ow!
-**Rodia:** Hey, that ain't nothing to scoff at, y'know? What's done is done, you still got paid at the end of the day, so chin up, okay?
-**Rodia:** Heh, some days I end up with no money at all 'cuz I used it all up on the trip~
-**Sinclair:** ... I guess it can't be helped. Thank you for cheering me up, though.
-**Rodia:** Well, now that you've made some dough, wanna go out for a meal together?
-**Sinclair:** Uh... I was going to pick up my next contract.
-**Rodia:** That's all fine and good, but don't skip meals to do 'em, 'kay? Hey, look! It's lunchtime anyway!
-**Rodia:** Any good places around to grab some tasty grub, Polu~?
-**Południca:** [Search complete. Navigating.]
-**Sinclair:** Huuh?! I had no idea Poludnitsa could do that, too!
-**Rodia:** Eh, some of 'em do, some of 'em don't. Most of 'em are the latter, but looks like we got lucky this time~
-**Sinclair:** But I've never gotten a Poludnitsa that...
-Maybe the oddly kinder tone of her Poludnitsa made him feel a bit left out.
-The entire time they walked to the eatery, sat down, and ate their meal... he incessantly complained to his coworker about the Poludnitsa that returned itself without even asking him.
-Even worse, the place suggested by his coworker's Poludnitsa was absolutely delectable.
+**Południca:** [Obliczenia zakończone. Opłata przewozowa jest prawidłowa.]
+Wbrew podejrzeniom Sinclaira obliczenia Południcy były bezbłędne.
+Geografia Miasta jest tak zawiła, że trudno zmierzyć odległość, ale to tylko ludzka miara.
+Obliczenia SI… na ogół się nie mylą.
+**Południca:** [Odliczono koszty aktywacji cząstek rozpadu i zmiany trybu.]
+**Sinclair:** Co, co? To przez to?
+**Sinclair:** Poprzednia Delivery Carrier walczyła o wiele dłużej, na dużo większej mocy, a nie naliczała takich kosztów!
+**Południca:** [Trwa zwrot.]
+**Sinclair:** Nie tylko tamta Południca, większość tak…
+**Południca:** [Zwrot Delivery Carrier zakończony. Stowarzyszenie Devyat' zawsze docenia pańskie trudy.]
+**Sinclair:** P-przynajmniej proszę odpowiedzieć!
+Gdy Sinclair z rozżaleniem podniósł głos, podeszło kilku Fikserów ze Stowarzyszenia Devyat'.
+Jedna z nich, przeżuwając baton energetyczny, przyjrzała się monitorowi i torbie.
+**Rodia** (*Północna Sekcja 3 Stowarzyszenia Devyat'*): Co jest~ Czemu tak krzyczysz w magazynie?
+**Sinclair:** Pani Rodion! Bo…
+**Sinclair:** Dostałem strasznie niską zapłatę…
+**Rodia:** Hmm~ Kasa to naprawdę ważna sprawa. Niech zerknę~
+**Rodia:** Ojej? Co ty wyprawiałeś, że na tej trasie odpaliłeś aż tryb Hammer?
+**Sinclair:** B-bo widzi pani, było tak…
+**Południca:** [Na trasie wykryto walkę między Syndykatami. Zmieniam trasę.]
+**Sinclair:** Z-zaraz! A zdążymy?
+**Południca:** [Przewidywane opóźnienie: 3 godziny. W takim wypadku do planowanej godziny doręczenia pozostanie 24…]
+BUM!
+**Sinclair:** A-aaa! Ale się przestraszyłem…
+**Południca:** […10 minut zapasu.]
+**Sinclair:** …10 minut?! T-to chyba jakaś pomyłka? Jeszcze wczoraj zapasu było…
+**Południca:** [Ponowna weryfikacja analizy. Informuję, że nawigacja tej SI przeszła test integralności.]
+**Sinclair:** Ale… n-nie, nieważne. Nie ma na to czasu…!
+**Sinclair:** Proszę wrócić do poprzedniej trasy! Przebiję się!
+**Południca:** [Wymuszam zmianę trasy na żądanie użytkownika.]
+Po zmianie trasy zapas czasu wyniósłby 24 godziny i 10 minut.
+Ale przez huk eksplozji Sinclair nie usłyszał, jak Południca mówi o 24 godzinach.
+Dotarło do niego tylko to, że zapasu jest raptem 10 minut.
+Dla kogoś innego to dość czasu, żeby po drodze przekąsić coś i wrócić, ale Sinclair uznał chyba, że to strasznie mało.
+Bez namysłu rzucił się więc w sam środek walki.
+**Sinclair:** Proszę się odsunąć!
+**Spanikowany pirat** (*???*): Niezidentyfikowany Fikser na dachu!
+**Opanowany zbir** (*???*): Ta torba… to chyba ktoś ze Stowarzyszenia Devyat'?
+**Spanikowany pirat:** T-te gnoje… wciągnęły w to nawet Stowarzyszenie?!
+**Sinclair:** N-nie wiem, o czym pan mówi… z-znaczy, nieważne, szybko, z drogi!
+**Opanowany zbir:** Odłóż torbę i cofnij się!
+**Spanikowany pirat:** Czemu Fikser ze Stowarzyszenia miesza się do walki Syndykatów? Co cię łączy z tamtymi?
+Członkowie Syndykatów zdębieli, gdy Sinclair zeskoczył z budynku w sam środek walki.
+Ale spieszący się Sinclair był zdezorientowany dwa razy bardziej niż oni.
+**Sinclair:** Yyy…! Przecież mówiłem, żeby się odsunąć!
+**Sinclair:** P-proszę podnieść moc…! Południco!
+**Południca:** [Moc zwiększona. W pobliżu znajduje się wiele osób. Zalecam również zmianę trybu.]
+**Sinclair:** Uhh… To też jest konieczne?
+**Południca:** [W przypadku rezygnacji szansa na zwycięstwo w walce spada o 10,2%…]
+**Sinclair:** Użyję! No przecież użyję! Z… zmiana trybu!
+Członkowie Syndykatów rzucili się na niego wszyscy naraz, ale choć Sinclair wygląda jak gogusiowaty mól książkowy, jest całkiem silny.
+Augmentacje ciała opłacone pieniędzmi z pracy Fiksera.
+A dzięki nim panowanie nad trybem wysokiej mocy Delivery Carrier.
+Choć Sinclair wymachiwał torbą niezgrabnie, trafieni nią członkowie Syndykatów padali w okropnym stanie.
+Na ten widok Sinclair, blady jak ściana, dostał odruchów wymiotnych, ale szybko roztrzaskiwał torbą ściany i drzwi, które zagradzały mu drogę.
+Nie zapominał przecież, że celem nie jest pokonanie wszystkich, tylko szybkie przebicie się przez walkę.
+**Sinclair:** …No i tak to… było. Uff…
+**Rodia:** No, no… wyglądałeś na wykształconego panicza, a jesteś większą ofermą, niż myślałam~
+**Sinclair:** Uhh… Proszę się nie nabijać…
+**Rodia:** A jak się sprawowała Delivery Carrier?
+**Sinclair:** Trochę się różniła od torby, której używałem ostatnio, więc byłem zaskoczony, ale moc miała świetną.
+**Sinclair:** Dzięki niej szybko się przebiłem.
+**Rodia:** Ojej… No to wszystko jasne, Sinclairku.
+**Sinclair:** Słucham?
+**Rodia:** Ta Polu, którą przed chwilą oddałeś… to torba, która owija energią rozpadu dużą powierzchnię, o tak, wrrr!
+**Rodia:** Więc spalanie ma troszkę… nie, strasznie kiepskie~
+**Sinclair:** Czyżby dlatego…
+Sinclair z rezygnacją patrzy na rozliczoną kwotę.
+To nie są małe pieniądze, ale w porównaniu z tym, na co liczył, to żałośnie mało, więc nic dziwnego, że czuje pustkę.
+Może zrobiło się jej go żal.
+Rodion z batonem energetycznym w zębach klepnęła go otwartą dłonią w plecy.
+Osłupiały Sinclair dostał w plecy zupełnie bezbronny i obejrzał się z urażoną miną.
+**Sinclair:** A-ała!
+**Rodia:** I tak sporo wpadło! Co było, minęło, kasę dostałeś, więc głowa do góry~
+**Rodia:** Ja czasem przejadam całą zapłatę po drodze~
+**Sinclair:** …Nie ma rady. Dziękuję za pocieszenie.
+**Rodia:** Skoro zarobiłeś, to może skoczymy razem coś zjeść?
+**Sinclair:** Eee… Miałem od razu wziąć następne zlecenie.
+**Rodia:** Zjeść możesz przecież przed robotą~ No? Akurat pora obiadowa!
+**Rodia:** Polu~ Znajdź jakąś fajną knajpkę w okolicy~
+**Południca:** [Wyszukiwanie zakończone. Rozpoczynam nawigację.]
+**Sinclair:** Hę?! Południca i to potrafi?
+**Rodia:** Niektóre Polu potrafią, a inne nie. Zwykle nie potrafią~ Masz szczęście, co?
+**Sinclair:** Moja Południca ani razu…
+Może zrobiło mu się przykro, że Południca koleżanki jest jakaś uprzejmiejsza.
+W drodze i przy jedzeniu… Sinclair wciąż żalił się koleżance na Południcę, która przed chwilą bez pytania o zdanie zwróciła torbę.
+Tym bardziej rozżalony, że jedzenie w lokalu poleconym przez Południcę koleżanki… było przepyszne.
 
 ## P11012 — Młodszy Brat Środkowego Palca
 
-**Meursault** (*Środkowy Palec*): Title 125, Section 79, Row P, east-exclusive clause: clean decapitation of the offending party using a weapon. Resolved.
-**Sinclair** (*Środkowy Palec*): You sure like to go into details, don't you... Great work. Let's move on to the next right away.
-**Meursault:** Mm. Understood.
-**Don Quixote** (*Środkowy Palec*): Brother Sinclair! This cur hath insulted the Big Brother before my presence!
-**Sinclair:** Wha-what? That's it. Rotate his ankles four more times.
-**Don Quixote:** Then 'tis decided! Let this judgment most fair smite thee!
-**Skazany w zawieszeniu** (*Dystrykt 8*): Hnnnnngh!!
-Thanks to the untimely visit from the Middle, the Backstreets of District 8 are in complete disarray.
-Now that the Middle of the east have been away from District 8 for a while due to certain issues...
-Most fugitives who were either able to escape from the Middle, or had their sentences delayed for whatever reasons, were all preparing to make themselves scarce.
-**Skazany w zawieszeniu:** B-but I heard that you'd all left District 8...!
-**Sinclair:** You're lucky that we caught you before you fled. If you'd given us the slip this time, the punishment would've been doubled by the time we inevitably caught up to you.
-And they could have really escaped too, were it not for the Big Brother and his Little Brothers from the south.
-But... thanks to a certain someone who decided to steal the Big Brother's hair coupons at U Corp., the Middle of the south had traveled all the way to the eastern part of the City.
-It might seem foolish and frivolous to some, but... to the child, and the Middle as a whole, this was serious business.
-**Sinclair:** He'll be back soon.
-Thinking back to his conversation with the Big Brother, the child checked the time, perhaps out of anxiety.
-The Big Brother had left the other Little Brothers in his care, and the child wanted to deal with this business before he returned.
-**Starszy Brat** (*Środkowy Palec*): Haah. Normally, I would've left our siblings in District 8 to deal with this, but... Mm, I suppose my overenthusiasm has been giving you all undue trouble.
-**Sinclair:** We're family, Big Bro. There's no such thing.
-**Starszy Brat:** I simply can not bring myself to forgive them. Not only did they *dare* to leave my cute and adorable diary discarded on the ground, they also dared to nick my hair coupons.
-**Sinclair:** We'll take care of the small tasks, so why don't you go do some sightseeing now that we're in H Corp. anyway?
-**Sinclair:** This place is pretty popular for uh... yeah, medical tours. You should get yourself some of those famous Boluses so you can avenge your hair coupons with real vigor.
-**Sinclair:** Don't worry about us, okay? You told me you had to visit the senior Brothers and Sisters of the east, too.
-**Starszy Brat:** Tch, then I'll leave them to you while I'm gone. I'll be back in about four hours.
-A loud, dramatic voice broke through the child's ruminations to earlier on this trip.
-**Don Quixote:** Hark, Brother Sinclair! A news I must relay unto thee; both acts of vengeance shared to us in the book have been paid for!
-**Meursault:** Precisely calculated. Among the retributions that have been synchronized to our Books of Vengeance, five of them that have been highlighted by our seniors in the east are now complete.
-**Sinclair:** We've still got about twenty minutes until Big Bro returns... Hey, nice work. There's still a lot of time left.
-**Sinclair:** ... I'm sure this'll satisfy our eastern siblings.
-After taking care of a few lines of Vengeance...
-The child from the south and the other Little Brothers were having a discussion in a circle.
-**Sinclair:** Alright, shut up. One question at a time.
-**Sinclair:** Do I have any restaurant recommendations in District 8? If this is for treating Big Bro, I already have a reservation for a pretty damn good roast duck place, so don't worry about it. Next question.
-**Nieporadny Młodszy Brat** (*Środkowy Palec*): So uh... I wore this all the way from the port, is that gonna be okay? Outfit-wise?
-**Sinclair:** You thought to ask this now? Really...?
-**Sinclair:** Anyways, it's not like we have a uniform policy like we're some legit Association. Just gotta be able to blend in with each other, so don't worry about it too much.
-What should we expect in the east? What are some Taboos we should watch out for?
-How can we make sure that the Big Brother has the best possible time while he's here?
-Despite the barrage of questions, the child was able to answer most of them.
-**Don Quixote:** I ask thee, Brother Sinclair. However art thou so knowledgeable in the matters of the east? Dost thou hail from this region, perchance...?
-**Sinclair:** Nah, but... I just happened to live here for a while due to... certain events.
-**Sinclair:** Hm. Anything more we can add on to their sins? We should throw the whole book at 'em to make sure that our Big Brother is happy.
-**Sinclair:** Meursault. Remind me what the punishment for stealing hair coupons is?
-**Meursault:** Title 8, Section 20, Row A, Line 6. Complete and total extermination of all involved parties.
-**Sinclair:** Well, can't get much worse than that for them, huh.
-**Meursault:** Mm. If certain impudent behaviors are observed after our encounter, it may be possible to apply a few more articles to punish them further.
-**Sinclair:** Perfect. We should be able to make sure that Big Bro has a good time here.
-After staring at its texts for a while, the child shuts the Book of Vengeance and brings the other siblings to attention.
-He's lording over them like he's their boss, but the Little Brothers don't mind.
-They know that the child's been a part of the Middle for a long time despite his young age, and there were even rumors that the child was to be promoted to Young Brother soon.
-They also know that he's been on several Vengeance hunts alongside the Big Brother, some of them pretty significant.
-**Starszy Brat:** All set?
-**Sinclair:** Oh, of course. But I see that you've returned early.
-**Starszy Brat:** Sightseeing's great and all, but I just couldn't focus on anything else other than those damn hair coupons they stole from me. Oh, and take this. And don't forget to share it between you boys.
-**Sinclair:** Are these Boluses...? But these tortoise Boluses must've cost you a fortune...
-**Starszy Brat:** Our siblings in the east were selling them at a discounted price, so I picked some of 'em up.
-**Starszy Brat:** Anyways... You've really grown since we've met, huh?
-**Starszy Brat:** I can remember it just like yesterday, kid. Bawling and trembling, terrified of even throwing the meekest punch... And look at you now. You're getting promoted to Young Brother soon, aren't you?
-**Sinclair:** B-Big Bro, can we please not talk about my early days...?
-Perhaps the Big Brother's description of the child was too different from the way he presently carried himself.
-The other Little Brothers all looked at the child with apparent disbelief.
-The child could not wait to move on from this discussion; he turned away and changed the subject.
-**Sinclair:** A-anyways.
-**Sinclair:** Big Brother's given us Boluses for our troubles. Now we really have to get those bastards, otherwise the folks will start to think that the Middle's all bark and no bite.
-**Sinclair:** Let's go show them what it means to mess with the Middle in the City.
-The child and the Little Brothers began to march behind the Big Brother.
-Perhaps these chains may one day become shackles to hold the child back...
-... But for now, they are his unbreakable and trustworthy bonds.
+**Meursault** (*Środkowy Palec*): Artykuł 125, ustęp 79, kolumna P, wschodnia klauzula szczególna. Czyste odcięcie głowy przy użyciu broni. Załatwione.
+**Sinclair** (*Środkowy Palec*): Ale ty wszystko wyłapujesz, nawet takie szczegóły… Dobra, to od razu następny.
+**Meursault:** Hm. Zrozumiałem.
+**Don Quixote** (*Środkowy Palec*): Mości Sinclairze! Ten oto nędznik przed chwilą w mej obecności znieważył Starszego Brata!
+**Sinclair:** C-co takiego? Natychmiast przekręć mu kostkę jeszcze cztery razy.
+**Don Quixote:** Słyszałeś! Przyjmij zatem sprawiedliwy wyrok!
+**Skazaniec z odroczeniem** (*Dystrykt 8*): Ghhhhh!!
+W Zaułkach Dystryktu 8 istne urwanie głowy przez niespodziewaną wizytę Środkowego Palca.
+Teraz, gdy Środkowy Palec ze wschodu z różnych przyczyn na jakiś czas opuścił Dystrykt 8…
+skazańcy z odroczeniem, którzy się ukryli albo z tych czy innych powodów uniknęli kary, szykowali się do ucieczki.
+**Skazaniec z odroczeniem:** P-przecież mówili, że opuściliście Dystrykt 8…
+**Sinclair:** Ciesz się, że dostajesz karę teraz. Gdybyś tym razem uciekł, to jak byśmy cię znowu złapali, kara byłaby dwa razy większa.
+Gdyby nie Starszy Brat, który przybył z południa, i Młodsi Bracia, w tym Sinclair, może naprawdę udałoby im się uciec.
+Ale… przez kogoś, kto w U Corp. ukradł Starszemu Bratu kupony do fryzjera, Środkowy Palec z południa zawędrował aż na wschód.
+Dla kogoś to może niedorzeczny powód… ale dla Sinclaira i całego Środkowego Palca to była całkiem poważna sprawa.
+**Sinclair:** Zaraz pora, żeby wrócił.
+Sinclair przypomniał sobie rozmowę ze Starszym Bratem i nerwowo zerknął na zegarek.
+Starszy Brat z zaufaniem powierzył mu Młodszych Braci, więc Sinclair chce skończyć robotę, zanim ten będzie musiał sam się do niej wziąć.
+**Starszy Brat** (*Środkowy Palec*): Ha. Normalnie… zostawiłbym to rodzinie z Dystryktu 8, a tak przez moje widzimisię macie niepotrzebny kłopot.
+**Sinclair:** W rodzinie nie ma czegoś takiego jak kłopot, Starszy Bracie.
+**Starszy Brat:** Nie umiem tego darować. Nie dość, że rzucili byle jak na ziemię mój petit pamiętniczek, to jeszcze ukradli kupony do fryzjera.
+**Sinclair:** Drobiazgami zajmiemy się sami, a Starszy Brat niech przy okazji, skoro już jesteśmy w H Corp., trochę pozwiedza.
+**Sinclair:** To miejsce jest podobno, jak to szło… znane z turystyki medycznej. Niech Starszy Brat podreperuje się pigułkami, to z nowymi siłami odpłaci się temu gnojowi.
+**Sinclair:** Proszę się nami nie przejmować. Starszy Brat mówił przecież, że musi też złożyć wizytę starszym braciom i siostrom ze wschodu.
+**Starszy Brat:** Tsk. To liczę na was. Wrócę za jakieś cztery godziny.
+Gdy Sinclair tak przetrawiał w myślach, co było wcześniej, jego zadumę przerwał donośny głos.
+**Don Quixote:** Hejże! Mości Sinclairze! Obie przekazane nam w księdze krzywdy zostały pomszczone!
+**Meursault:** Rachunek się zgadza. Spośród krzywd zsynchronizowanych w Księdze zemsty pomściliśmy wszystkie pięć wskazanych przez starszych braci i siostry ze wschodu.
+**Sinclair:** Do powrotu Starszego Brata dwadzieścia minut… Skończyliśmy z zapasem.
+**Sinclair:** …Teraz rodzina ze wschodu też powinna być zadowolona.
+Kilka krzywd z listy pomszczonych.
+Sinclair, który przybył z południa, i pozostali Młodsi Bracia stanęli w kółku i zasypują się pytaniami.
+**Sinclair:** Cisza. Po kolei.
+**Sinclair:** Czy znam jakąś dobrą knajpę w Dystrykcie 8? Jeśli chodzi o ugoszczenie Starszego Brata, to już zarezerwowałem stolik w porządnej restauracji z pieczoną kaczką, więc spokojnie. Następne pytanie.
+**Niezdarny Młodszy Brat** (*Środkowy Palec*): Eee… ja w tych łachach, co w porcie chodziłem, przyjechał… Może tak być, czy jak?
+**Sinclair:** Że też dopiero teraz o to pytasz…
+**Sinclair:** Przecież to nie Stowarzyszenie, mundurów nam nie wydają. Wystarczy z grubsza dopasować kolory, więc nie ma sprawy.
+Co jest na wschodzie, jakich Tabu trzeba się wystrzegać.
+A nawet takie drobiazgi, jak najlepiej usłużyć Starszemu Bratu.
+Pośród gradu pytań Sinclair głównie odpowiadał i rozwiewał wątpliwości.
+**Don Quixote:** Ale skądże to, mości Sinclairze, tak wiele wiesz o wschodzie?! Może stamtąd pochodzisz…
+**Sinclair:** Nie, nie pochodzę stamtąd… po prostu mieszkałem tu przez jakiś czas, tak wyszło.
+**Sinclair:** Hm. Nie da się im jeszcze czegoś dopisać? Im porządniej się odpłacimy, tym lepszy będzie humor Starszego Brata.
+**Sinclair:** Meursault. Jaka jest kara za kradzież kuponów do fryzjera?
+**Meursault:** Artykuł 8, ustęp 20, wiersz A, pozycja szósta. Natychmiastowa egzekucja wszystkich zamieszanych.
+**Sinclair:** To chyba nie ma już czego dokładać.
+**Meursault:** Hm. Jeśli po spotkaniu okażą brak szacunku, warto będzie zastosować kilka dodatkowych przepisów.
+**Sinclair:** Dobra. Tyle wystarczy, żeby Starszy Brat nie miał powodów do niewygody.
+Sinclair zamknął Księgę zemsty, w którą długo się wpatrywał, i skupił na sobie uwagę pozostałych Młodszych Braci.
+Wydaje polecenia i zachowuje się jak przełożony, ale żaden z Młodszych Braci nie ma mu tego za złe.
+Wszyscy wiedzą, że jak na swój wiek jest w Środkowym Palcu od dawna, do tego stopnia, że mówi się, że niedługo zostanie Średnim Bratem…
+i że razem ze Starszym Bratem pomścił niejedną naprawdę grubą krzywdę.
+**Starszy Brat:** Gotowi?
+**Sinclair:** Ach, tak. Ale Starszy Brat szybko wrócił.
+**Starszy Brat:** Zwiedzanie zwiedzaniem, ale jak sobie pomyślę o kuponach, które ten gnój zabrał, to nie mogę się na niczym skupić. I to podzielcie między siebie.
+**Sinclair:** Pigułki…? Pigułki z żółwia musiały sporo kosztować…
+**Starszy Brat:** Rodzina ze wschodu sprzedawała tanio, to wziąłem trochę.
+**Starszy Brat:** A tak w ogóle… wyrosłeś, co?
+**Starszy Brat:** Kiedy cię pierwszy raz zobaczyłem, ryczałeś i trząsłeś się, że boisz się kogoś uderzyć, a teraz masz już na wyciągnięcie ręki awans na Średniego Brata.
+**Sinclair:** S-Starszy Bracie, może nie wracajmy do tamtych czasów…
+Może dlatego, że ta przeszłość tak bardzo nie pasuje do dzisiejszego Sinclaira?
+Na słowa Starszego Brata Młodsi Bracia spojrzeli na Sinclaira z niedowierzaniem.
+A on, najwyraźniej nie chcąc o tym mówić, uciekł wzrokiem i zmienił temat.
+**Sinclair:** W-w każdym razie.
+**Sinclair:** Starszy Brat w podzięce za trud dał nam nawet pigułki… Jak nie złapiemy tego gnoja, Środkowy Palec straci twarz.
+**Sinclair:** Chodźmy i pokażmy wyraźnie, co się dzieje, kiedy ktoś w Mieście zadziera ze Środkowym Palcem.
+Sinclair i Bracia ruszyli za Starszym Bratem.
+Łańcuch, z którego nie sposób się wyrwać, może kiedyś stanie się kajdanami u jego kostek…
+ale teraz wydaje się mocnym łańcuchem, który się nie zerwie.
 
 ## P11013 — Soldato II Wschodniego Kciuka
 
-※ Tales from the Promoted ※
-New promotee assignment: express your honest and plain feelings regarding your promotion below.
-Excellent, remarkable essays will be selected and published in the next month's "Monthly Thumb-through" issue, and will be positively reflected upon your next promotion review.
-Note) Above instructions were designed with reference to page 1,271 of 'The Thumb Introductory Manual', section 'How to Encourage Your Juniors'.
-**1. I love listening to the pre-training lectures from our superiors.**
-I always make sure to stand in the frontmost row whenever we line up for inspection to hear combat tips and etiquette lectures from the esteemed Capo Primos.
-Low-ranking Soldatos like us are always prone to making so many mistakes, since we're still in the learning stage.
-But thankfully to the higher-ups who have taught us really well, I've not made a single mistake ever since I joined The Thumb.
-Oh! Earlier, the reputable and respected Capo Quarto— ah, I don't dare write his esteemed name down here.
-Anyway—he gave us some excellent pointers and words of encouragement, so I think we can attribute much of our own growth to him.
-Unfortunately, I could not get a very good look at his face, because it would be against etiquette to stare directly at a superior's face, but... I think he really is a great person, with the cool cigar and all.
-**2. I enjoy getting my meals according to my station.**
-It's very convenient how we get regularly rationed food at designated hours every single day.
-When my rank was just a Primo, our designated meal hours were so much later than everyone else's that I felt like I was starving, but... hey, I got used to it by my third day here!
-I don't even feel hunger before it's my time to eat.
-When I was a kid, I always had access to food whenever, wherever I wanted. So, sometimes I'd overeat or skip meals, which was probably not great for my health.
-But I've really been building some muscle thanks to the regimented life here... so that's pretty awesome, huh?
-**3. I enjoy the feeling of moving forward, step by step.**
-Not long ago, I used to spend most of my time with the propellant rounds cleaning duty, but I'm finally bestowed with a super important role!
-I'm finally on the ammo delivery duty for the esteemed Capos, *in the field!*
-Some of my comrades worry about getting dragged into a fight way above our pay grade and killed by some stray blade out of nowhere, but...
-... I don't quite agree with that sentiment.
-... Wouldn't it be such a wonderful honor to get caught up in those legendary battles between people who are way above my station? Doesn't that just sound extremely lucky?
-I think I'd consider it a great honor even as I die.
-**4. I'm happy here, learning how to use a bayonet, familiarizing myself with the weapon alongside my comrades.**
-It's a lot of fun being able to really use the actual, genuine propellant rounds as I train myself how to use them. Just a few days ago, our training sessions consisted of shouting "bang!" and moving a bit forward instead of firing live propellant bullets.
-Oh, of course, all of those trainings were extremely necessary. The booster jerked me forward really hard when I used it for the first time, that it almost slammed me to the floor. Took me a while to get used to the sudden acceleration.
-Actually using the propulsion from the gun is vastly different from pretending there's a propulsion.
-It's kinda interesting how I can change the output mode to "slashing", too. I had no idea it was a thing back when I was a Primo!
-The Thumb of the other regions apparently don't use weapons like these... so I guess these propelled slashes or powerful stabs are exclusive to us?
-These are the moments when I feel so lucky to be a part of The Thumb in the east.
-**5. I get so excited when we get to chop the rude and discourteous people to pieces. The kind of people who don't understand their place.**
-Whenever I go out on a mission, we always seem to run into so many disrespectful people.
-At first, I was kind of concerned and scared of having to hurt other people. But then, I thought...
-... if these people were a part of our organization, they would've long lost their jaws and tongues and what have you with that attitude. How dare they raise their voices at us?
-This realization sunk this 'empathy' thing deep into the depths of my heart, and that allowed me to just carry out the missions as I'm told.
-I think this makes the Thumb the organization composed of the most upstanding people in the City, don't you agree?
-Bawling their eyes out, snot and all, hanging so pathetically onto our trousers and begging for their lives...
-I mean, that's just plain rude, isn't it?
-**6. I love following orders and doing things according to the proper procedures. It's what differentiates The Thumb from the other Fingers.**
-This kinda has to do with my fifth point. See, I really don't understand the other Fingers whenever I get a chance to talk to them.
-I won't get too into it, in case I accidentally come across as though I'm disrespecting the esteemed officers of other Fingers, but...
-Well...
-... I just want to say that I'm very excited for the Finger Bow-Bell.
-And one last thing, hmm...
-... The Thumb is where I can be special. And I am going to become someone special. A bigwig, an officer of The Thumb!
-I just need to put in honest work, diligently climb the ladder... and in a few years, I know I'm going to become someone really awesome!
-And that's everything, thanks for reading!
-- Soldato II Sinclair
+※ Opowieści awansowanych ※
+Nowo awansowani mają poniżej szczerze i bez ogródek opisać swoje wrażenia z awansu.
+Teksty najlepszych autorów zostaną opublikowane w przyszłym miesiącu w wewnętrznym czasopiśmie organizacji ‘Miesięcznik Kciuka’ i będą brane pod uwagę przy kolejnych awansach.
+Uwaga) Powyższą treść opracowano na podstawie Podstawowego regulaminu Kciuka, s. 1271, ‘Zachęcanie niższych rangą’.
+**Po pierwsze. Lubię czas, kiedy przed treningiem słuchamy pouczeń.**
+Zawsze staję w pierwszym szeregu i pilnie słucham bojowych wskazówek i zasad etykiety, które przekazują nam państwo Capo Primo.
+Jest mnóstwo drobnych zasad, więc tacy niżsi rangą Soldati jak my mogą się pomylić w każdej chwili.
+Ale tylu wysoko postawionych mimo nawału zajęć poświęca nam uwagę, że odkąd wstąpiłem do Kciuka, ani razu się nie pomyliłem.
+Ach! Ostatnio sam słynny Capo Quarto… ach, nie godzi się przecież pisać jego imienia byle jak.
+On osobiście powiedział nam kilka dobrych słów i chyba dzięki temu jeszcze bardziej się rozwinęliśmy.
+Niestety bałem się, że samo patrzenie będzie nietaktem, więc nie przyjrzałem się jego twarzy… ale skoro pali takie wspaniałe cygara, to musi być wspaniały człowiek.
+**Po drugie. Lubię jeść zgodnie z rangą i porządkiem.**
+Codziennie dostajemy wyznaczoną porcję o wyznaczonej porze, to bardzo wygodne.
+Na początku, kiedy byłem Primo, posiłki były tak późno, że bywałem głodny… ale po trzech dniach można przywyknąć!
+Teraz przed wyznaczoną porą nawet nie jestem głodny.
+W dzieciństwie w domu mogłem sięgnąć po jedzenie, kiedy tylko chciałem, więc czasem się przejadałem albo opuszczałem posiłki i chyba przez to byłem cherlawy.
+Odkąd żyję tu według regulaminu, mięśnie szybko mi rosną… naprawdę świetnie się złożyło!
+**Po trzecie. Cieszy mnie uczucie, że krok po kroku idę naprzód.**
+Jeszcze niedawno tylko czyściłem po kolei nasze naboje miotające, a teraz wreszcie powierzono mi ważne zadanie!
+Proszę sobie wyobrazić: donoszę naboje państwu Capo w prawdziwej walce!
+Oczywiście niektórzy koledzy się boją, że wplączemy się w walkę i zginiemy…
+Ale ja myślę inaczej.
+Móc się wplątać w walkę ludzi, od których dzieli mnie przepaść rang? Czy to nie byłoby niesamowite szczęście?
+Chyba nawet umierając, powiedziałbym, że to zaszczyt.
+**Po czwarte. Cieszę się, że razem z kolegami uczę się walki bagnetem i coraz lepiej mi idzie.**
+To bardzo ekscytujące, że uczę się walki bagnetem, sam używając naboi miotających. Jeszcze kilka dni temu musieliśmy wołać ustami ‘bach!’ i sami podbiegać…
+Ach, ale bez tamtego treningu byłoby krucho. Kiedy pierwszy raz naprawdę wystrzeliłem, tak mną szarpnęło do przodu, że kilka razy omal się nie przewróciłem.
+Jednak co innego biec samemu, a co innego, kiedy pcha cię broń.
+Ciekawy jest też tryb zmiany mocy, przeznaczony do cięcia. Jako Primo tego nie przerabiałem!
+Podobno Kciuki z innych regionów nie używają takiej broni… Pewnie nie zaznają takich potężnych cięć i pchnięć z całej siły, prawda?
+Cieszę się, że jestem z Kciuka Wschodniego.
+**Po piąte. Robi mi się radośnie, kiedy siekamy na kawałki ludzi bez manier, którzy nie znają swojego miejsca.**
+Na misjach zawsze, ale to zawsze trafiamy głównie na ludzi niewychowanych.
+Na początku bałem się i martwiłem, że muszę atakować innych…
+Ale przecież ci ludzie, którym w naszej organizacji już dawno odleciałyby szczęka i język, panoszą się i tylko głośno krzyczą, prawda?
+Wtedy to, co nazywa się współczuciem, opada mi gdzieś na dno i po prostu wykonuję misję zgodnie z procedurą.
+Jak się tak zastanowić, czy Kciuk nie jest najbardziej prawą grupą ludzi w Mieście?
+Czemu oni tak błagają, czepiając się cudzych nogawek, żeby ich oszczędzić, żeby przymknąć oko ten jeden raz…
+Przecież to nietakt, prawda?
+**Po szóste. Wykonywanie procedur według rozkazów sprawia mi radość. Tym różnimy się od innych Palców.**
+To się łączy z punktem piątym, ale kiedy słucham, co mówią inne Palce, kompletnie tego nie rozumiem.
+Gdybym napisał zbyt szczegółowo… można by uznać, że lekceważę członków innych Palców wyższych ode mnie rangą, więc przez wzgląd na etykietę nie napiszę, ale…
+Po prostu…
+Chciałbym napisać, że nie mogę się doczekać Splatania Palców.
+Gdybym mógł dodać jeszcze tylko jedno słowo na koniec…
+Kciuk to miejsce, gdzie mogę stać się wyjątkowy. I ja stanę się wyjątkowy. Zostanę godnym zaufania członkiem wyższych szczebli Kciuka!
+Wierzę, że jeśli dalej będę tak zbierał zasługi, za kilka lat będę jeszcze wspanialszy!
+Na tym kończę mój tekst!
+- Soldato Secondo Sinclair
 
 ## P11014 — Wataha Heishou - Gałąź You
 
-**Przerażony mieszkaniec** (*Hongyuan*): B-but did Daguanyuan not declare the end of the Family Hierarch war?
-**Niespokojny mieszkaniec** (*Hongyuan*): ... As far as I know.
-**Przerażony mieszkaniec:** Then... what are they doing, marching down the main street in broad daylight...?
-Red-crested gamefowls march grimly under the sun, at the hour when shadows are short.
-There weren't any stomping of hooves or beating of drums, but anyone who'd been living in Hongyuan couldn't help but shrink with terror at the sight of this flock.
-**Przerażony mieszkaniec:** They... they seem to be marching toward Daguanyuan...
-**Niespokojny mieszkaniec:** C-could it be treason?
-**Przerażony mieszkaniec:** Impossible... Ishmael of the Jia family may have had a relatively weak force, but... we've all seen it, haven't we?
-**Niespokojny mieszkaniec:** ... Yes, the victory was... uncontestable. She was bold, ambitious, and more importantly... legitimate.
-**Przerażony mieszkaniec:** Then just what in the world are they—? N-no, let's not linger on it. We best head back and lock ourselves inside. We do not want to get caught outside when those violent beasts do their thing...!
-Merchants who were getting ready to open their stalls closed back up and locked themselves inside, while children who were about to leave were quickly ushered indoors by their parents.
-The Heishou may indeed wield terrifying power, but it almost seems as though they are somewhat overreacting.
-It need not be mentioned that the roosters were hardly the most powerful nor the most fear-inducing beasts of the Heishou Packs.
-But no resident of Hongyuan found this behavior odd.
-... Everyone in Hongyuan knew that, if roosters walk the streets, an all-out war must've broken out somewhere in Hongyuan.
-**Sinclair** (*Wataha Heishou - Gałąź You*): By the time we get to Shi Xiaoling's room, they'll probably start turning the lights off in Hongyuan...
-**Sinclair:** ... so why'd the lord choose us for this mission, I wonder? Nighttime's usually for snakes and hares, isn't it?
-**Kogut bojowy** (*Wataha Heishou - Gałąź You*): No reason to hide and be all covert, that's why. I'm not complaining. Haven't you been getting tired of fighting amongst ourselves, sinking our claws into our own?
-**Sinclair:** That's... I guess that's true.
-Roosters have very little to do in times of peace.
-At most they'd be summoned as guards, but even then, no one would really aim to give them an excuse to actually go all out.
-But... not this master.
-**Kogut bojowy:** Xiaoling of the Shi family, huh... isn't he a member of the H Corp. board? The other board members won't be happy to hear this, I'm sure...
-**Sinclair:** Maybe our lord's planning something big.
-**Sinclair:** I wouldn't mind being used and discarded as pawns as long as I get discarded in a battlefield... but I'm pretty sure our current lord wouldn't waste us like that.
-**Kogut bojowy:** I guess so... he sure is something, I'll give him that. The way he wields the other branches is certainly a sight to behold.
-**Sinclair:** Still... I hope the board of directors fights back.
-**Sinclair:** If they do, they'll be sending soldiers of their own, right? Ah, it's so exciting! I've always wanted to be in fight after fight after fight...
-Befitting the station of a member of the board, the room we walked into was awe-inspiringly wide...
-... and impossibly tall, to the point where they could hardly gauge the distance between ground level and the top.
-But none of it deterred the child; he giddily grabbed his weapon and marched on.
-**Sinclair:** The lord commanded that this was to be an extermination, so let's sweep from floor to floor.
-Toward the absolute joy of battling that awaited him.
-**Panicz z pewnego rodu** (*???*): T-this should be more than enough defenses, right?
-**Inżynier budownictwa** (*Hongyuan*): Sir, your room is filled from top to bottom with all kinds of deadly traps. Not even serpents or hares would find it easy to infiltrate.
-**Inżynier budownictwa:** You only have to survive until the motion of no confidence is put to vote, and flee through the secret exit—
-**Sługa** (*???*): S-sir, it's an emergency! It's the roosters! The gamefowls are rising to this floor!
-**Inżynier budownictwa:** ... What?
-**Sinclair:** Oh look, everyone's here.
-Indeed, it seemed that they triggered every trap on their way up here.
-The flock of roosters standing by the door were practically torn to shreds, their skin and flesh cut to ribbons and hanging loose, their feathers broken and bloodied...
-... But their bloodshot eyes only burned with mad ferocity.
-The pain and struggle only seemed to invigorate them, as their every move seemed to be practically vibrating with excitement.
+**Przerażony mieszkaniec** (*Hongyuan*): P-przecież Daguanyuan ogłosiło, że wojna o schedę rodu się skończyła, nieprawdaż?
+**Zaniepokojony mieszkaniec** (*Hongyuan*): …Też słyszałem na własne uszy.
+**Przerażony mieszkaniec:** To czemu… czemu ci tutaj od białego dnia paradują główną ulicą…
+Godzina, gdy cienie w zaułkach są najkrótsze. Marsz kogutów bojowych z nastroszonymi czerwonymi grzebieniami.
+Nie było ani tętentu kopyt, ani bicia w bębny, ale kto mieszkał w Hongyuan, ten na widok ich śmiałego kroku wzdłuż głównej ulicy musiał zawczasu zadrżeć ze strachu.
+**Przerażony mieszkaniec:** Tamtędy… się idzie do Daguanyuan…
+**Zaniepokojony mieszkaniec:** C-czyżby wybuchł bunt?
+**Przerażony mieszkaniec:** Niemożliwe… Choć Ishmael z rodu Jia miała słabe siły… sami przecież widzieliście.
+**Zaniepokojony mieszkaniec:** …To było zwycięstwo, którego nie sposób podważyć. Ani w zamiarach, ani w przebiegu nie było się do czego przyczepić.
+**Przerażony mieszkaniec:** To kim oni, u licha… A, nie, nie czas na to, wracajmy najpierw do pokojów! Jeszcze nas te bestie w coś wciągną…
+Kupcy, którzy mieli właśnie otwierać sklepy, szybko z powrotem zasunęli rygle, a dzieci, które chciały wyjść na dwór, rodzice wciągnęli za rękę z powrotem przez szparę w drzwiach.
+Heishou mogą budzić strach, ale sam strach to za mało na taką reakcję.
+Zwłaszcza że koguty bojowe nie są ani najsilniejszymi, ani najstraszniejszymi bestiami wśród Heishou.
+Ale… w całym Hongyuan nie znalazłby się nikt, komu ich reakcja wydałaby się dziwna.
+…Bo jeśli koguty bojowe idą ulicą, znaczy to, że gdzieś w Hongyuan wybuchła otwarta wojna.
+**Sinclair** (*Wataha Heishou - Gałąź You*): Zanim dotrzemy do pokoju Shi Xiaolinga z rodu Shi, zapadnie noc i zaczną gasić światła…
+**Sinclair:** Czemu nasz pan wysłał właśnie nas? Przecież to pora, kiedy szaleją tylko węże i zające.
+**Kogut bojowy** (*Wataha Heishou - Gałąź You*): Bo nie trzeba się kryć. Czy to nie dobrze? Już się chyba znudziło bić skrzydłami i ostrzyć pazury tylko między sobą.
+**Sinclair:** To… prawda, ale jednak.
+W czasach pokoju koguty bojowe nie mają wiele do roboty.
+W najlepszym razie wzywa się je do ochrony. Prawie nigdy nikt nie urządzał im walki, jakiej pragnęły.
+Ale… ten pan był inny.
+**Kogut bojowy:** Xiaoling z rodu Shi to członek zarządu H Corp. Inni członkowie zarządu nie będą siedzieć z założonymi rękami…
+**Sinclair:** Pewnie ma coś przygotowanego.
+**Sinclair:** Nawet karta rzucona na stracenie nie ma na co narzekać, jeśli rzuca się ją na pole bitwy… Ale ktoś taki jak nasz obecny pan wykorzysta nas chyba lepiej.
+**Kogut bojowy:** W sumie… patrząc choćby na to, jak trzyma cugle innych Heishou, nasz nowy pan to nie byle kto.
+**Sinclair:** Ale skoro już… wolałbym, żeby zarząd nie siedział cicho.
+**Sinclair:** Wtedy oni też przyślą swoich żołnierzy, prawda? Walka za walką, bez przerwy… to by było… takie szczęście.
+Jak przystało na siedzibę członka zarządu, pokój, do którego dotarli, był tak rozległy, że aż zapierało dech…
+…a bogactwa zgromadzono tu tyle, że choćby zadrzeć głowę do końca, trudno było dojrzeć sufit.
+Patrząc na ten widok, który mógłby onieśmielić… Sinclair z radosnym podnieceniem zacisnął dłoń na mieczu i ruszył do środka.
+**Sinclair:** Nasz pan życzy sobie wybicia wszystkich, więc idźmy od dołu, piętro po piętrze.
+Ku czekającej go długiej, radosnej walce.
+**Potomek pewnego rodu** (*???*): T-to chyba wystarczy, prawda?
+**Inżynier budowlany** (*Hongyuan*): Choćby to były węże czy zające, trudno im będzie się dobrać do pokoju tak naszpikowanego pułapkami.
+**Inżynier budowlany:** Wystarczy wytrzymać, aż zacznie się głosowanie nad wotum nieufności, a potem uciec przygotowanym przejściem…
+**Sługa** (*???*): N-nieszczęście! Koguty bojowe! Koguty… idą tu na górę!
+**Inżynier budowlany:** …Co?
+**Sinclair:** A, wszyscy zebrali się tutaj.
+Przygotowane pułapki zadziałały jak należy.
+Kogutom bojowym poszarpało ciała, połamało pióra, byli poranieni od stóp do głów.
+A mimo to… w oczach Sinclaira i kogutów płonęła jeszcze czerwieńsza, jeszcze dziksza żądza.
+Jakby te rany i ta walka jeszcze bardziej ich rozochociły; z każdego ruchu biło gęste podniecenie.
 **Sinclair:** …
-**Najemnik** (*???*): Those mad roosters can't be negotiated with, sir! You have to run!
-The soldiers moved to attack, but they were no match for the battle-high roosters.
-Even when they were somehow able to lodge a battle axe in their shoulders, their thrashing only grew wilder...
-And when their legs were broken, they would drag themselves across the floor with their arms just to get another hit in.
-The mad dance of roosters finally met their match... only after most of the soldiers were wiped out.
-**Dostojny gość** (*???*): So they're the fabled roosters, eh?
-A sizable, rather expensive-looking workshop gear swept the room...
-... and in a blitz, turned two overzealous roosters to mush.
-Perhaps they saw a glimmer of hope...
-The survivors all ran to hide behind the honored guest of the house.
-**Dostojny gość:** I thought the Family Hierarch war was over. Or am I a little behind on news?
-**Panicz z pewnego rodu:** J-just protect us! Save us, and we will make it worth your while... Please...
-**Dostojny gość:** Haah... looks like I'll be pulling some emergency contract fees tonight.
+**Prywatny żołnierz** (*???*): Do tych kogutów… żadne słowa nie trafią! Proszę natychmiast uciekać!
+Prywatni żołnierze rzucili się do ataku wszyscy naraz, ale nie mogli się równać z rozjuszonymi kogutami.
+Ci, nawet z ostrzem topora wbitym w ramię, wymachiwali rękami jeszcze zacieklej…
+a ze złamanymi nogami czołgali się na łokciach, byle dopaść wroga.
+Natarcie kogutów, które siały spustoszenie na wszystkie strony i nie znały umiaru… zatrzymało się dopiero, gdy padła większość żołnierzy.
+**Gość domu** (*???*): A więc to są te koguty bojowe, o których krążą plotki.
+Ogromny sprzęt z Warsztatu, wykonany chyba za grube pieniądze, przetoczył się przez pokój…
+…i w mgnieniu oka dwa nacierające koguty zamieniły się w miazgę.
+Czy w tym widoku dostrzegli jakąś nadzieję?
+Ocaleni szybko schowali się za plecami gościa domu.
+**Gość domu:** Czy wojna o schedę rodu się nie skończyła?
+**Potomek pewnego rodu:** J-jeśli nas obronisz, nagrodzimy cię sowicie, więc błagam…
+**Gość domu:** Ha… Ale sobie policzę za ochronę w trybie pilnym.
 **Sinclair:** …
-**Dostojny gość:** Alright! Come get m—uh? Huh?!
-He confidently stepped forward... only to be flabbergasted.
-None of the roosters were going after him.
-He swings his weapon, crushes a rooster's leg, but none of them even bat an eye in his direction.
-The roosters weren't going after him... they were obsessively going after the family and their soldiers.
-**Dostojny gość:** Y-you damn chickenshits, come here! Fight me!
-**Sinclair:** I'm sorry, we roosters don't want a good fight.
-**Sinclair:** We're just looking for more fights, that's all.
-The guest, despite his efforts, was only able to protect just one or two major members of the family... but he could not stop the massacre that took place.
-In a chaotic storm of blades, dozens of lives were lost; and the flaming swords of the roosters burned up any hiding places to ash.
-Indeed, the roosters weren't looking for a good fight.
-They were looking to get into as many as they could. And to drench themselves in the hottest clashes, the fighting roosters would turn away from the mighty, and instead go off to seek different battlefields.
-But one of them, the child, was staring quietly into the guest's eyes with an indiscernible look... before slowly walking up to him.
-**Dostojny gość:** You...
-By this point, the guest was hyperventilating, his arms tired and hanging by his side. The trembling in his legs seemed to suggest that he was barely standing.
-And he realized that the look in the child's eye had changed to that of a hunter's, eyeing his prey.
-**Sinclair:** If you really were strong... so strong that you would prove too much for the roosters... then you wouldn't have been staring at our flock. You would've been met by a tiger.
-**Sinclair:** Our new lord's... particularly good with wielding the Heishou.
-**Sinclair:** ... Let's spark the Bloodflame blade.
-The guest barely manages to parry the child's strike away, but that single clash was enough for him to realize that he was spent, that he couldn't handle even a single rooster.
-He turned tail, abandoning those he agreed to protect, but one of the roosters on the ground, whom he had thrashed to mulch earlier, suddenly came to and grabbed his ankle.
-**Dostojny gość:** Let go, dammit! Let go!
-As for the rest... the child barely had to do anything.
-The roosters, high on blood and battle, were dancing in an endless party of death.
-**Dostojny gość:** Hold on, I... I surrender! Feed me an Anamnaworm, make me write a contract... whatever your lord wants!
-**Sinclair:** Oh, but we can't do that. Once the Bloodflame blade begins to burn... I can hardly let it go out.
-**Sinclair:** Wanna know something? The sword keeps itself burning via the friction of blood against oil.
-**Sinclair:** Which means... we can't stop the bloodshed.
-Perhaps the child's master would've taken the guest under his wing. He was rather capable, after all.
-But unfortunately for him, the child and his flock of roosters weren't thinking about something so grand as 'the future of Hongyuan'.
-**Dostojny gość:** Knngh...
-... They were just happy to kill.
+**Gość domu:** No! Dalej… e, hę?!
+Gość pewnie wystąpił naprzód… ale zaraz mina mu stężała.
+Zrozumiał, że spośród całej masy kogutów żaden nie zamierza z nim walczyć.
+Nawet gdy w pośpiechu machnął bronią i zmiażdżył nogę przechodzącemu obok kogutowi, ten nawet na niego nie spojrzał.
+Koguty nie atakowały gościa… lecz zawzięcie siekły mieczami wyłącznie ludzi rodu i ich żołnierzy.
+**Gość domu:** Wy, s-skurczybyki! Tutaj patrzcie!
+**Sinclair:** Koguty bojowe nie szukają walki z silnymi.
+**Sinclair:** Szukamy po prostu więcej walk.
+Gość jakimś cudem obronił jedną czy dwie ważne osoby z rodu, ale nie zdołał powstrzymać rzezi, która tymczasem się rozpętała.
+Raz, dwa… nie było nawet kiedy liczyć, a dziesiątki żyć zgasły w jednej chwili; płomienie buchające z mieczy kogutów obróciły w perzynę nawet kryjówki.
+Koguty bojowe nie szukają walki z silnymi.
+Szukają więcej walk. Dla nich koguty gotowe są na chwilę odwrócić wzrok od silnego przeciwnika i pognać na inne pole bitwy.
+Aż w pewnej chwili Sinclair, który przyglądał się gościowi nieodgadnionym wzrokiem, zaczął powoli zmniejszać dystans.
+**Gość domu:** Ty…
+Przyspieszony oddech, zwisające ze zmęczenia ręce, drżące, dygoczące nogi.
+Spojrzenie inne niż na początku… Sinclair wyraźnie widział w gościu zdobycz.
+**Sinclair:** Gdyby pan był naprawdę silny, gdyby był pan wrogiem, którego my, koguty, w żaden sposób nie zdołalibyśmy pokonać… przyszedłby tu tygrys.
+**Sinclair:** Nasz nowy pan… nigdy nie myli się co do tego, do czego nadają się Heishou.
+**Sinclair:** …Ostrze Krwawego Płomienia, zapłon.
+Gość odparł cios Sinclaira, ale zrozumiał, że nie poradzi już sobie nawet z jednym kogutem.
+Próbował porzucić ludzi i uciec, ale kogut, którego przecież zmiażdżył na miazgę, błysnął oczami i chwycił go za kostkę.
+**Gość domu:** Puszczaj! Cholera, puszczaj!
+Reszta… nie wymagała już udziału Sinclaira.
+Spragnione walki koguty, nie bacząc na własne ciała, bez końca siekły wrogów.
+**Gość domu:** Czekaj, poddaję… poddaję się! Niech mi wasz pan każe połknąć Robaka albo podpisać kontrakt, jak sobie życzy!
+**Sinclair:** Nie… nie mogę na to pozwolić. Skoro ogień Ostrza Krwawego Płomienia raz się zajął, nie mogę dać mu teraz zgasnąć.
+**Sinclair:** Wie pan? Im więcej ten miecz tnie, tym więcej spływa krwi, a krew trze o olej i krzesze ogień.
+**Sinclair:** To znaczy, że nie mogę przestać ciąć.
+Kto wie, może pan, któremu służył Sinclair… nie odtrąciłby tak zdolnego gościa.
+Ale niestety w głowach Sinclaira i kogutów nie było miejsca na coś takiego jak ‘przyszłość Hongyuan’, której pragnął ich pan.
+**Gość domu:** Khh…
+Oni po prostu… byli zadowoleni, jeśli mogli ściąć choć jednego więcej.
 
 ## P11015 — Dom Pająków: Uczeń z Małego Palca
 
@@ -1043,7 +1043,7 @@ And so I shove the bumbling whippersnapper away, far enough to send her a good w
 | 11010 | P11010 | PL |
 | 11011 | P11011 | PL |
 | 11012 | P11012 | PL |
-| 11013 | P11013 | EN (fallback) |
+| 11013 | P11013 | PL |
 | 11014 | P11014 | PL |
 | 11015 | P11015 | EN (fallback) |
 | 11016 | P11016 | PL |

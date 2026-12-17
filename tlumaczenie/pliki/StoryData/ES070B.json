@@ -1,0 +1,154 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "W każdym działaniu wyrażanie zbędnych emocji i ocen jest wyłącznie marnotrawstwem.",
+      "kr_sha256": "203d605360662f6f39d441f2a6781f8b39ff8d94ef42587f4e6dd8e1d0b3c090",
+      "en_sha256": "3c1acc7c045a62dbd86d28ca5336c0b92473dbcbf30f79ac8a631f2402f75bae"
+    },
+    "dataList[id=10].content": {
+      "pl": "W tamtej rozmowie wystarczyłyby dwa słowa.",
+      "kr_sha256": "294ac91de3041314df337904dd4d25494c9c07f742c7e9e34a9419afe9a08f47",
+      "en_sha256": "ff431358dc087855f698fbfdc3589de053a9a84929a85ec8a0ae374cf87595a8"
+    },
+    "dataList[id=11].content": {
+      "pl": "“Ponieśliśmy porażkę.”",
+      "kr_sha256": "8c65bed285f71047a8a26349738ab60884dc5b624d37dd160dca835730923314",
+      "en_sha256": "0a7940a0f2e3fb9625225bb07967ba0a4c9f1d6d0b1b1ab37a97255964204afe"
+    },
+    "dataList[id=12].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=13].content": {
+      "pl": "Przechodzimy do ćwiczeń praktycznych.",
+      "kr_sha256": "e65b340e61268d1a873cf9b81baef55dd83a643869e87a7918fbcbf46e484895",
+      "en_sha256": "c53bc48b08dbafb9729422d0b23ac4f032005c2afa37f5d055fab4019808cab8"
+    },
+    "dataList[id=14].content": {
+      "pl": "Przez najbliższe około 5 minut nie zadawajcie mi żadnych pytań.",
+      "kr_sha256": "0e346615ffa140bdbaf602f9ef54ae1ed2b9956015d644dc96a3a79d01e62119",
+      "en_sha256": "020e6cb3281a6b58c7f3339b311be39d07efd59d0f7407c94b70ad212a935bf3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Hm…? A, dobrze. To nic takiego…",
+      "kr_sha256": "6a9da644fd5142df5ce19747c1c19971b3d1c3a1db9eff278ea78a96f0008e97",
+      "en_sha256": "974d245e976f93820a046e54e2c4a83c4fb929fd19f174a41ec89b43aa85c27c"
+    },
+    "dataList[id=16].content": {
+      "pl": "Khh…!",
+      "kr_sha256": "8028d84a3a44dc4869ea51eeb1eb86d78e155b6b120485d520d98f850cd0d1d2",
+      "en_sha256": "0d45c2c496af1b83843a269609546f58c40ae122f094a828c077d4c1e03c9225"
+    },
+    "dataList[id=17].content": {
+      "pl": "Meursault nagle złapał się za pierś i runął na ziemię.",
+      "kr_sha256": "3fdb009f4db69f0dead7fdced00c3962de6ddfbbc28e0055ea12af4f59d54b41",
+      "en_sha256": "a4f230b4763ce7913a46f8a5f0f281d3c095f19b59f258f01bb3b0d30da437db"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nic… nic panu nie jest?!",
+      "kr_sha256": "5cf93ad510e5b50dff971d323d97cd7e7ca124b9745547ac721bac1b10cb05e3",
+      "en_sha256": "16d6b34a2ce0da35cf8cab88744457a1635c72f2c054030b73a7910610c98bf1"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Meursault, nic ci nie jest?>",
+      "kr_sha256": "974b634ecb9108f0e65778501407a04ef769b50331f78076765f128a91c01b08",
+      "en_sha256": "750db45cbc4cf7ebe60fd42868169ea339920e96dcb5578ad5c0d7a9b0bdc457"
+    },
+    "dataList[id=1].content": {
+      "pl": "Hm… Same słowa niewiele mi mówią.",
+      "kr_sha256": "3029e0acb809abddbc62c31aeb51d2c9e4c3bc4b22db018bbd204e90729e22b3",
+      "en_sha256": "b9ae7d2c9b48c9affb11f60bf9b9b57f522c56d10a8716f18447fedf50d57ee1"
+    },
+    "dataList[id=20].content": {
+      "pl": "Meursault gwałtownie otworzył oczy.",
+      "kr_sha256": "3aa3564850d54fe89d878425c4fbdd7f47f6216a76d0b049e4c6901a38a83994",
+      "en_sha256": "2c45debef7d951ce0d74465a2fddb9a1ec7c6786320279999d5c9aedfc5c90e4"
+    },
+    "dataList[id=21].content": {
+      "pl": "Odpadasz. Nie minęło 5 minut.",
+      "kr_sha256": "ec92a9af163d3dec1f199b099c678e77557aa7c177c5af98da31254880bd2956",
+      "en_sha256": "5cb716f8b18894505a474525efb27d1b0df2cb77b67f91f0ae99942d5b84f59b"
+    },
+    "dataList[id=22].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=23].content": {
+      "pl": "…To nie fair…",
+      "kr_sha256": "3ea72b75c109c35cf41ba520fd8ef9d7e6fe1a3cf2bde2953407f33d3cd6e4db",
+      "en_sha256": "6c16fc9282360af80d615a063689014499e837ed8e02ea20e56f0031655727ee"
+    },
+    "dataList[id=24].content": {
+      "pl": "Skoro o tym mowa.",
+      "kr_sha256": "5ecb3c7c6f97e7bd51640e642eec3c8fb094d4acba6f37fd22cc25e4104e346b",
+      "en_sha256": "950c168019fcf14e0059a36abd84853b7cdc0767210da44660f52ac33100a77f"
+    },
+    "dataList[id=25].content": {
+      "pl": "Przypomina mi się sprawa, którą Sinclair ostatnio rozpaczliwie chciał ukryć.",
+      "kr_sha256": "973ee7fe30e760d59a82023a9cf744c9d90c2f2722b0e2c76069078906702081",
+      "en_sha256": "ba9880c458624bf8fafb300b12c2fc6752572ddbf24182eaa19ebd9f044e1f72"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Co?! Co znowu?!",
+      "kr_sha256": "0faa6b6a09ccde274d8731dfbd54fc8248e87a354c117dc68752225f4ab4fb69",
+      "en_sha256": "0ea614766b1b628ede12f8a83e16371376b31f5415bdd17e3b116d7a50d64c0e"
+    },
+    "dataList[id=27].content": {
+      "pl": "Myślałeś, że nikt się nie dowie, ale w rzeczywistości jedna osoba zna prawdę.",
+      "kr_sha256": "aa709a2b7b47587c3a2e1fb669f2478bd981e13c266e794265fc30d7ac2a632f",
+      "en_sha256": "842440e19be885364c9cd7f767b8aab4c983be637bcfff91a83ccfd4c51d03c2"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ale co pan właściwie widział…!",
+      "kr_sha256": "c8bfe1b90d5115b4819d9e8634320c0b64469fc03bf0070a2e12029521df6ec3",
+      "en_sha256": "f3603160c2280ee39d2b0caa7fa2693efbdf9afb2cc8b0fa694c7ec948724d60"
+    },
+    "dataList[id=29].content": {
+      "pl": "Odpadasz.",
+      "kr_sha256": "c00c97a39c13e6c1545706ac610eb22c6fb46b1079f7e74bf0bc5e595e5d041e",
+      "en_sha256": "c33b8c0b80ed4648b8d45e1739ba0514c60240d1df4a5862f46cfd246b227e72"
+    },
+    "dataList[id=2].content": {
+      "pl": "Na przykład przytoczę fragment rozmowy Sinclaira z Kierownikiem sprzed 32 dni.",
+      "kr_sha256": "7d1653c522791fb0a9bbe2f6145f449d8333a3a0e96ff99a5c2eda8350ee0452",
+      "en_sha256": "7f64bbf55918bbb11b041e480f29a18681548723f672231b2de9b77a98c8c250"
+    },
+    "dataList[id=3].content": {
+      "pl": "Słucham? Sprzed 32… dni? Co to wtedy…",
+      "kr_sha256": "aaba2c8437c81031e6d41f46e565cedbb6f3f7078ff13eeb0d724176c38c2e21",
+      "en_sha256": "3c40faa190f7b6c101a0a1ddcaf7bf55784db88d20d1ce8d491f0fb461c4e37a"
+    },
+    "dataList[id=4].content": {
+      "pl": "“Eee… bo, panie Dante… przepraszam, że muszę to powiedzieć… ale większość z nas odniosła śmiertelne rany… czy mógłby pan jeszcze raz cofnąć zegar?”",
+      "kr_sha256": "c01494bbc3e43cf1efefe71ba6330eb24999b0465561ab3e34bd168eb74b6c50",
+      "en_sha256": "63bd0560481af9b6cb15b3c158cf617b49a92daf803c6307a0476f1939275b26"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tak powiedziałeś.",
+      "kr_sha256": "0b4f846e8fd5532abaed9442321ffa778fd99f4e1af435d42754f8f022770110",
+      "en_sha256": "ea9c743221bc8dce5567d500243d431fd1947aad89186a1392cfac47d4dd6295"
+    },
+    "dataList[id=6].content": {
+      "pl": "To był zbędny balast słów.",
+      "kr_sha256": "eb7ba71ce5f600f3fccbad24b3e4657e831efc4c26b0660e9074f922f35f86ad",
+      "en_sha256": "6c9706a9542d0d8d9f56bf38234ee1f4aa9ea4f68f7346c302c304bcfa76e510"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Rzeczywiście kiepsko.",
+      "kr_sha256": "8b038f5f2c0b56ea76b5938a9012a3291f31e2f14509df852839f2b96530c4db",
+      "en_sha256": "749733ee3ff650bbe5e8ddf612243a607b8acf6f89dcc5973deddd61db84e521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Co, j-ja tak się jąkałem?",
+      "kr_sha256": "aaf593a1dd26473696a653af660288d0f7a11fd12822c4cc39ca7986f8eb86e3",
+      "en_sha256": "d3914af8d9520772d2e4642f7cce325eff0ae143e039d602e9a6c3782357ab3d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Mieszanie emocji przy przekazywaniu złych wieści jest stratą czasu.",
+      "kr_sha256": "a86821a07b1eda3222d7fdae8037519d2b22f907f929bed5351f5639afc52cc5",
+      "en_sha256": "105bde3d19e61b180cc422e1d813a4a87a0183ac205fbcc276c02b99b6bde511"
+    }
+  }
+}

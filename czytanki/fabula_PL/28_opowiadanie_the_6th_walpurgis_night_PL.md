@@ -2,242 +2,242 @@
 
 *rok 985-01 · H Corp. · Dystrykt 8*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 3 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
 ### Etap 1 · A jednak noc nadchodzi
 
-#### Daguanyuan Pavilion
+#### Daguanyuan - pawilon
 
-**Dante:** How's the taste? Said they brewed it with the tea leaves Xichun gave us. It's called Baihao Yinzhen... or something, I think?
-**Hong Lu:** Mm~ It's a nice cup of tea that goes down easily. Not as good as Xiren's, though.
-**Dante:** ... Yeah?
-Cool wind of Daguanyuan blows under this pavilion.
-Now that we've survived another huge incident, I was planning to hold some consultation sessions with the Sinners like I always do. But...
-... I wasn't sure when Mephistopheles was coming back, so I decided to conduct them outdoors.
-Well... a change of scenery can be nice from time to time.
-**Dante:** As much as I'd love to be a part of that discussion... this thing didn't come with a mouth.
-**Hong Lu:** Ah... that must be a sore spot, Dante.
-**Hong Lu:** You've expressed that feeling before, remember? Whenever we were snacking together, you'd say things like that.
-**Hong Lu:** You gave up the complimentary food from the WARP train to Rodya too, and... hm, you must've been curious of its taste back then.
-**Dante:** W-well, you know... it's not all that bad.
-**Hong Lu:** I think I'd feel regret and sadness. It's kind of tragic, almost...
-Ever since Hong Lu severed the cycle that bound the Hierarchs of Daguanyuan, and sealed the Xianren in their temple...
-... he's been making a lot of expressions that I hadn't seen before.
-Moreover, lately, I've been getting the impression that he's actively been trying to express his feelings and thoughts, even for things his past self would have simply accepted as-is.
-Like an old dam breaking, its fresh spring water surging to freedom...
-**Hong Lu:** I can't give you a mouth, but you can trust me to give you a very detailed explanation of flavors. So feel free to ask me any time~
-**Dante:** Yeah, thanks.
-And honestly, I think that's a good thing. Especially because, more so than anything, I could sense that Hong Lu was gently enjoying these moments.
-I think I can safely mark him down as experiencing 'very positive changes' in my consultation notes—
-**Hong Lu:** Though I'm not sure if any of that'll get through to you... given that you probably don't even remember the taste of food anyway~
-... let me change that to 'started on a path to achieving some very positive changes'.
-**Sinclair:** E-excuse me! Manager!
-That's when Sinclair suddenly rushed up to us on the pavilion.
-**Dante:** ... What's going on?
-**Sinclair:** I-I know you're in the middle of a consultation, but, uh... there's this huge, big as a house truck by the entrance that's...
-**Sinclair:** The point is, I think you might have to come see this!
+**Hong Lu:** Mmm~ Lekka i bardzo przyjemna. Choć do herbaty, którą podaje Xiren, jej daleko.
+**Dante:** …Tak?
+Jeden z pawilonów Daguanyuan, owiewany chłodnym wiatrem.
+Skoro przetrwaliśmy kolejne wielkie zdarzenie, chciałem jak zwykle przeprowadzić rozmowy z Grzesznikami, ale…
+Mephistopheles wciąż nie zdradzał oznak powrotu, więc wyjątkowo tym razem postanowiłem rozmawiać na dworze.
+No cóż… czasem coś takiego nie jest wcale takie złe.
+**Dante:** Też chciałbym porównać smak… W takich chwilach strasznie żałuję, że nie mam ust.
+**Hong Lu:** Ach… To musi być dla pana bardzo przykre, panie Dante.
+**Hong Lu:** Mówił pan tak już wcześniej, prawda? Ilekroć urządzaliśmy sobie małą herbatkę, chyba często pan to powtarzał.
+**Hong Lu:** W pociągu Warp też oddał pan Rodion cały powitalny poczęstunek… Hm, a przecież na pewno był pan ciekaw, jak smakuje.
+**Dante:** Ach, nie, no… aż tak to nie.
+**Hong Lu:** Chyba w takich chwilach czuję żal i smutek. Można by powiedzieć, że mi pana szkoda…
+Odkąd Hong Lu zerwał z tradycją głów rodu Daguanyuan i zapieczętował Niebiańskich Starszych…
+…chyba co jakiś czas widuję na jego twarzy miny, których nigdy wcześniej u niego nie było.
+Co więcej, nawet przy sprawach, które dawniej skwitowałby pogodnym “Ach, tak~”, dokłada teraz do każdej swoją myśl i sam z siebie mówi, co poczuł.
+Jakby w starej tamie pojawiła się wyrwa i uwięzione przez lata czyste źródło wytrysnęło na zewnątrz.
+**Hong Lu:** Ust panu nie wyczaruję, ale mogę wszystko szczegółowo opisać, więc proszę śmiało pytać~
+**Dante:** Dobrze, dzięki.
+Za każdym razem, gdy mówi coś takiego, czuję, że sprawia mu to cichą radość, i myślę, że to wcale nie jest złe.
+“Zmienił się na lepsze” - tak chyba zapiszę w notatkach z rozmowy…
+**Hong Lu:** Chociaż skoro zniknęły panu wspomnienia o tym, jak się cokolwiek jadło… to może pan w ogóle nie zrozumieć~
+…“Zaczyna się zmieniać”, tak będzie chyba trafniej.
+**Sinclair:** P-proszę pana! Kierowniku!
+W tej samej chwili z zewnątrz wpadł zdyszany Sinclair.
+**Dante:** …Co się stało?
+**Sinclair:** W-wiem, że trwa rozmowa… ale przy wejściu stoi taka ciężarówka wielka jak dom…
+**Sinclair:** W każdym razie lepiej, żeby pan szybko przyszedł zobaczyć!
 
-#### Daguanyuan Front Gates
+#### Daguanyuan - główna brama
 
-**Heathcliff:** Oi, Clockhead.
-**Dante:** Is that...?
-The truck was, indeed, massive—it certainly did live up to all the fuss Sinclair kicked up. But...
-**Gregor:** Hyah... ain't that something, huh?
-... it didn't seem to me that the other Sinners were all that concerned about it.
-**Dante:** Is everything okay here...? Hope it's not another attack on Daguanyuan...
-**Heathcliff:** Huh? Nah, it ain't. Well... we did suspect that at first, but it's all right.
-**Ishmael:** It's because no one on the bus knows how to observe. It's all about the details, get it?
-**Ishmael:** Look, it's right there. The company logo.
-**Dante:** ... Where?
-**Ishmael:** Seriously? It's right there, in that corner over there.
-Ishmael pointed at something on the vehicle, irritation clear in her voice. I stared really hard at whatever she was pointing at...
-... and managed to find Limbus Company's logo painted on the vehicle.
-It was the size of a palm.
-**Ishmael:** They were *this* close to chopping that truck into a million pieces when I pointed that out.
-**Gregor:** Gotta say, I'm impressed you even managed to make out what that is... Doesn't look like anything other than a smudge to me. I guess eyesight's really the first thing that goes with age.
-**Rodion:** I meaaaan~ it's kinda their fault for making it so small and inconspicuous, ya know?
-**Saude:** That's because it's not a public-facing vehicle.
-Saude walked into our circle, dusting her hands and brushing past a few disgruntled words.
-**Saude:** This is a research vehicle used by the LCE Department. You've used this once before, remember?
-**Meursault:** ... Mm. Extrapolating from the material and the color of the truck's cover panel, it can be determined that it is the same transportation device used for the regular check-up.
-**Saude:** Right on.
-**Saude:** Ever since you used it safely to arrive at LCE, we've been using it to move the LCC base around.
-**Heathcliff:** ... Hang on, does that mean that we were your guinea pigs?
-**Saude:** AND, guess what! Just today, when we opened the truck to transport a different team...
-**Heathcliff:** Oi, don't ignore me!
-Instead of answering Heathcliff's question...
-... Saude walked up to the truck and swung open its rear doors.
+**Heathcliff:** O, jesteś, Zegarowy Łbie.
+**Dante:** To jest…
+Gigantyczna ciężarówka rzeczywiście była zdumiewająco wielka, zgodnie z tym, co z takim przejęciem opowiadał Sinclair, ale…
+**Gregor:** Ech… No, kawał bydlaka, nie powiem.
+…jak na coś takiego pozostali Grzesznicy wyglądali na dziwnie spokojnych.
+**Dante:** Wszystko w porządku…? Może to znowu jakiś napad na Daguanyuan…
+**Heathcliff:** Hę? Nie, nic z tych rzeczy. No… fakt, jak zobaczyliśmy to pierwszy raz, też myśleliśmy, że coś się kroi, i się spięliśmy.
+**Ishmael:** To dlatego, że wszystkim brak spostrzegawczości. Spostrzegawczości.
+**Ishmael:** O, tam jest. Logo firmy.
+**Dante:** …Gdzie?
+**Ishmael:** Naprawdę pan nie widzi? Tam, w rogu.
+Powiodłem wzrokiem za palcem Ishmael, która szorstko wskazywała jakiś punkt…
+…i rzeczywiście było tam logo Limbus Company.
+…Wielkości ludzkiej dłoni.
+**Ishmael:** Gdybym, kiedy wszyscy wpadli w panikę, nie wytłumaczyła, co to jest, pewnie już by poszli z bronią i pocięli tę ciężarówkę na kilkaset kawałków.
+**Gregor:** Aż dziw, że w ogóle to dostrzegłaś… Mnie już chyba wzrok siada ze starości, myślałem, że to jakaś plama.
+**Rodion:** Nooo~ Jak firmowe auto, to logo powinno być takie wieeelkie, czemu je zrobili tak, że go nie widać?
+**Saude:** To dlatego~ że nie jest to pojazd do celów reprezentacyjnych.
+Pośród kilku nadąsanych uwag do kręgu weszła Saude, otrzepując dłonie.
+**Saude:** To pojazd badawczy, z którego korzysta dział LCE. O ile wiem, proszę państwa, już raz z niego korzystaliście?
+**Meursault:** …Hm. Wnioskując z materiału i barwy poszycia ciężarówki, jest to ten sam pojazd transportowy, którego użyto podczas badań okresowych.
+**Saude:** Prawidłowa odpowiedź, o tak.
+**Saude:** Odkąd bezpiecznie dotarliście nim do LCE, często używaliśmy go do przenoszenia bazy LCC.
+**Heathcliff:** …Czyli robiliśmy za króliki doświadczalne?
+**Saude:** Ale~ dzisiaj, nagle! Kiedy otworzyliśmy drzwi ciężarówki, żeby przewieźć inny zespół…
+**Heathcliff:** Ej! Odpowiadaj!
+Jakby w ogóle nie słyszała, co tam wykrzykuje Heathcliff…
+…Saude podeszła z powrotem do ciężarówki i otworzyła na oścież tylne drzwi.
 
-#### LCE Research Vehicle
+#### Pojazd badawczy LCE
 
-In it, we saw the same mess of machines we saw back then, and...
-**Dante:** Hey, this light...
-... the now-familiar green light.
-**Faust:** ... I see.
-**Faust:** Saude, has there been any further modifications to this vehicle since then?
-**Saude:** Hm... well, I'm not certain on the details, but LCE's chief resear—
-**Faust:** Hohenheim.
-**Saude:** Yes, him. Are you two... well acquainted?
-**Faust:** Not very well. But I do make an effort to remember his minor yet numerous mistakes.
-... She sounds oddly happy.
-**Saude:** Anyways, according to the research report he gave us, the vehicle's been modified to allow for universal use across other departments of Limbus Company.
-**Saude:** LCB's bus—Mephistopheles, right? The report said something about using the Backdoor of that bus as a reference to equip this vehicle with various functions. And...
-**Faust:** That explains why this phenomenon is taking place here...
-**Faust:** Walpurgis Night.
-**Don Quixote:** Yet... how is this possible when we sit not astride the bus seats?
-**Faust:** It is not a theoretical impossibility.
-**Faust:** Certain major parts of the technology forming its engine have been shared with Hohenheim; it is within the realm of possibility that the engine's influence may be transferred there as well.
-**Faust:** ... However, the means by which it has affected this vehicle has to be studied.
-**Yi Sang:** It seems to comprehend our absence and the subsequent separation from the bus...
-**Yi Sang:** Could it, mayhap, be reacting to the presence of a Golden Bough...?
-**Faust:** At this moment, Mephistopheles is currently boarded by Vergilius, Charon, and various other members of LCCB including Pilot. Therefore...
-**Faust:** ... if they have traveled far, your conjecture may be true.
-**Faust:** Or... There exists a flow that ensures our encounter with the Walpurgis Night regardless of the environment surrounding us... perhaps.
-Faust talked to herself, staring pensively into the distance, before turning toward us again with mild resignation.
-**Faust:** Lead the way, Dante.
-**Faust:** If it has found us, then it must rightly be observed.
+W środku była przestrzeń, w której bezładnie stały różne maszyny widziane już przez nas wcześniej, i…
+**Dante:** To światło…
+…znajomy zielony blask.
+**Faust:** …Rozumiem.
+**Faust:** Saude, czy od tamtej pory w pojeździe wprowadzano jakieś zmiany?
+**Saude:** Hm… Szczegółów nie znam, ale główny badacz LCE-
+**Faust:** Hohenheim, jak sądzę.
+**Saude:** Tak, zgadza się. …Zna go pani?
+**Faust:** Nie znam go dobrze. Ale pamiętam kilka jego drobnych pomyłek.
+…Faust chyba z jakiegoś powodu się z tego cieszy.
+**Saude:** W raporcie z badań, który nam przekazał… napisano, że pojazd przystosowano do powszechnego użytku przez inne działy Limbus Company.
+**Saude:** Autobus LCB, to był Mephistopheles, tak? Wzorując się na Tylnych Drzwiach tego autobusu, zamontowano w nim podobno różne technologie, i…
+**Faust:** To by wyjaśniało, czemu przyszła właśnie tutaj.
+**Faust:** Noc Walpurgii.
+**Don Quixote:** Ona… nadchodzi nawet wtedy, gdy nie siedzimy w autobusie?
+**Faust:** Teoretycznie nie jest to niemożliwe.
+**Faust:** Część kluczowych technologii silnika udostępniono Hohenheimowi, więc i wpływ silnika mógł się przenieść.
+**Faust:** …Należałoby jednak zbadać, jakim mechanizmem oddziałuje on na ten pojazd.
+**Yi Sang:** Zupełnie jakby wiedziała, że Dantego i nas nie ma w tamtym autobusie…
+**Yi Sang:** A jeśli reaguje ona na Złotą Gałąź…
+**Faust:** Mephistophelesem jeżdżą teraz Vergilius, Charon i część personelu LCCB, w tym Pilot.
+**Faust:** Jeśli odjechali bardzo daleko, ma to sens.
+**Faust:** Albo… gdy nadchodzi Noc Walpurgii, istnieje bieg rzeczy, który sprawia, że bez względu na okoliczności musimy się z nią zetknąć… Kto wie.
+Faust mruczała coś pod nosem, wpatrzona w dal, jakby się nad czymś zastanawiała, po czym odwróciła się do nas, jakby uznała, że i tak nie ma innego wyjścia.
+**Faust:** Proszę prowadzić, Dante.
+**Faust:** Skoro po nas przyszła, trzeba to sprawdzić.
 
-#### L Corp. HQ Hallway
+#### Siedziba L Corp. - jakiś korytarz
 
-**Hong Lu:** Aha, I knew it. It's the former L Corp.'s turn!
-**Dante:** Huh? What do you mean "knew it"?
-**Hong Lu:** Ah, Heathcliff opened up a betting pool about where our next Walpurgis Night location's going to be.
-**Dante:** ... A betting pool?
-**Heathcliff:** Alright, alright! What'd I say? Pay up, ya gits.
-**Sinclair:** Nngh... you told me it was just about time the patterns changed!
-**Rodion:** No way... but it was just the right time to bet against the odds!
-**Dante:** …….
-By the looks of it, the bet seemed to have been about whether this Walpurgis Night would take us to the Library or the Lobotomy Corp. Headquarters.
-**Dante:** Hey... something about this place seems a bit different from the other former L Corp. hallways we saw in the past.
-**Don Quixote:** Didst thou sense it as well, Manager Esquire? Hoh... 'tis familiar yet... unfamiliar, indeed.
-**Yi Sang:** A stage for a play, almost...
-**Ishmael:** Seems it's gotten wider, too... It's still the same long and narrow hallway, but it's slightly wider.
-**Faust:** While it is unknown as to how many days have passed in these Headquarters...
-**Don Quixote:** Mm? Prithee, repeat what you have said?
-**Faust:** Ah... no. This subject can be discussed later, when its veracity becomes clearer.
-**Faust:** Sharing the current circumstances of this place...
+**Hong Lu:** Aha, czyli tym razem jednak dawna L Corp.?
+**Dante:** Hę? Jak to “jednak”?
+**Hong Lu:** Ostatnio Heathcliff zorganizował zakłady o to, dokąd zaprowadzi nas następna Noc Walpurgii.
+**Dante:** …Zakłady?
+**Heathcliff:** Ej! Mówiłem? No to dawać, co do grosza.
+**Sinclair:** Uch… Przecież mówił pan, że już najwyższa pora, żeby się to zmieniło!
+**Rodion:** No nie… Przecież w takiej chwili zawsze wygrywa się, stawiając przeciwko?
+**Dante:** …
+Wygląda na to, że Grzesznicy zakładali się, czy następna będzie Biblioteka, czy siedziba L Corp.
+**Dante:** Ale… to miejsce chyba trochę różni się od korytarzy dawnej L Corp., które widzieliśmy wcześniej.
+**Don Quixote:** I ty to poczułeś, Mości Kierowniku? Hm… Niby podobnie, a jednak…? Jakaś inna tu, zda się, atmosfera.
+**Yi Sang:** Ta przestrzeń wygląda niczym scena, na której zaraz zacznie się przedstawienie…
+**Ishmael:** Chyba też jest tu trochę szerzej… Niby to ten sam długi, wąski korytarz, ale jakby odrobinę szerszy?
+**Faust:** Nie wiem, który dzień trwa w tej siedzibie, ale…
+**Don Quixote:** Hm? Cóżeś rzekła?
+**Faust:** Ach… nie, nic. Jeszcze nie mam pewności, powiem przy innej okazji.
+**Faust:** Przedstawię, jak wygląda tu sytuacja.
 
-#### L Corp. HQ Central Command Hallway
+#### Siedziba L Corp. - korytarz Centrali
 
-**Faust:** ... We find ourselves at the Lobotomy Corp. Headquarters of a certain day... at its Central Command, to be exact.
-**Faust:** The very center of the middle layer.
-**Ishmael:** Then the ones we've visited so far must've been in the upper layer.
-**Faust:** Correct. It is said that the departments of Lobotomy Corporation Headquarters were progressively unlocked with the passage of time.
-**Outis:** ... Hm. According to the reports, when the Headquarters crumbled and fired that skyward light, it was...
-**Faust:** ... Indeed. It appears that with every visit, we find ourselves at a further point in time here. As soon as the current 'day' can be pinpointed...
-**Outis:** ... we might even be able to experience that day.
-**Faust:** Perhaps. Then—
-BEEP—BEEP—BEEP—
-**Gregor:** Well... that didn't take long. We're here to take care of some 'Ordeal' or something again, aren't we?
-**Ishmael:** Hey, I'm not complaining. We've kind of been loafing around and doing nothing while Jia Xichun left for that grand conference to decide the future of Daguanyuan or something.
-**Outis:** Tsk, but we have so little time... I must prepare a more intense training regimen to make up for lost time.
-**Ryōshū:** Whichever it is... heh. It'll be F.U.N.
-**???:** What's everyone waffling on about?
-**Rodion:** Cue the Sephirah... It's an angry one this time.
-**Tiphereth** (*Central Command Sephirah*): Yeah! What, did you expect some other voice speaking through the Central Command PA system other than Tiphereth's?
-**Tiphereth:** Tiphereth, the employees are confused. Please explain the situation to them.
-**Rodion:** Huh...? There's two of them?
-**Tiphereth:** Yes, I'm also Tiphereth.
-**Faust:** The Central Command, unlike other departments, boasts a rather significant size; it is large enough to have to be managed in two areas: A and B. It is said that this is why they have two separate Sephirot managing this department.
-**Tiphereth:** Yeah, and it's a lot, even between the both of us... Which is why it's up to you to be more thorough!
-**Heathcliff:** Yeah, yeah... bring out the Ordeal already. What are we destroyin' this time?
-**Tiphereth:** Like I said, what are you all waffling on about?!
-**Tiphereth:** There's been an Abnormality containment breach...! The whole company's about to go belly-up because everyone else is off trying to suppress the mess on the other side!
-Then, the alarm that was blaring all throughout the company suddenly went quiet...
-**Tiphereth:** ... Oh no. The Second Warning.
-**Tiphereth:** Ugh... Great, look what you did, you bunch of slackers! Get to our headquarters, now! Deal with the blue entity!
+**Faust:** To siedziba L Corp. któregoś dnia… a dokładniej jej Centrala.
+**Faust:** Serce Środkowej Warstwy.
+**Ishmael:** Czyli wszystko, co odwiedzaliśmy do tej pory… to była Górna Warstwa.
+**Faust:** Zgadza się. W ówczesnej siedzibie L Corp. podobno z upływem czasu otwierano kolejne działy, coraz niżej.
+**Outis:** …Hm. Jeśli wierzyć raportom, dzień, w którym siedziba się zawaliła, a w niebo wystrzeliło światło…
+**Faust:** Tak. Wygląda na to, że za każdą wizytą upłynęło tu nieco więcej czasu, więc jeśli tylko ustalimy dokładną dzisiejszą datę…
+**Outis:** …to może kiedyś przeżyjemy… i tamten dzień.
+**Faust:** Może. A wtedy…
+Pi- pi- pi-
+**Gregor:** No… jasne. Skoro tu trafiliśmy, to wiadomo, że znowu każą nam załatwić jakąś Próbę czy inne licho.
+**Ishmael:** I dobrze. Odkąd Jia Xichun poszła na wielką naradę o przyszłości Daguanyuan, nie mieliśmy co ze sobą zrobić, dopóki nie wróci.
+**Outis:** Tsk, a liczy się każda chwila… Po powrocie trzeba będzie za stracony czas zaserwować im ostrzejszy program ćwiczeń.
+**Ryōshū:** Tak czy siak… heh, odtąd będzie. Za. Ba. Wa.
+**???:** Co wy za bzdury wygadujecie?
+**Rodion:** Czyli ten głosik z charakterkiem to pewnie Sephirah…
+**Tiphereth** (*Sephirah Centrali*): No pewnie! A kto inny miałby się odzywać w Centrali, jak nie Tiphereth?
+**Tiphereth:** Tiphereth, pracownicy nic nie rozumieją. Lepiej będzie wyjaśnić im sytuację.
+**Rodion:** Hę…? Jest tu ktoś jeszcze?
+**Tiphereth:** Zgadza się. Ja też jestem Tiphereth.
+**Faust:** Centrala, w przeciwieństwie do innych działów, jest tak ogromna, że zarządza się nią w dwóch częściach, A i B. Z tego powodu podobno ma dwie Sephirot.
+**Tiphereth:** I nawet we dwoje ledwo dajemy radę… Dlatego musicie pracować dokładniej!
+**Heathcliff:** Dobra… To jaka to Próba tym razem? I tak trzeba będzie wszystko rozwalić, nie?
+**Tiphereth:** No właśnie… o czym wy cały czas bredzicie?!
+**Tiphereth:** Anomalia uciekła… Wszyscy są zajęci tłumieniem po drugiej stronie, brakuje rąk i firma lada chwila padnie!
+Wtedy alarm, który przed chwilą rozbrzmiewał w całej firmie, na moment ucichł, a potem…
+**Tiphereth:** …No nie, włącza się drugi alarm.
+**Tiphereth:** Ugh… Proszę, co się stało, bo staliście jak kołki! Biegiem do naszego działu! Najpierw rozprawcie się z tym sinym obiektem!
 
 ### Etap 2 · Rycerz Rozpaczy
 
-#### L Corp. HQ Central Command
+#### Siedziba L Corp. - Centrala
 
-**Gregor:** Ah... tsk, this one's uh... this one's kinda elaborate, huh.
-**Sinclair:** Her floating swords are... so... hard to parry. It's got such a long reach, and it's so thin that I can hardly see where it's— aagh!
-As if to prove Sinclair's words, the azure Abnormality fired another volley of thrusting swords in our direction.
-Just as we braced...
-**???:** Hiyah!
-... rays of pink light coalesced before Sinclair, materializing... before someone rushed onto the scene and parried away the flying swords.
-**Tiphereth** (*Central Command Sephirah*): Haah... her again? Leaping right into the action the moment the Second Warning goes off...
-**Sinclair:** Huh...? You're...?
-**???:** Sorry I'm late.
-**Magical Girl?** (*???*): Here comes~ Magical Girl!
+**Gregor:** Ach… tsk, jak by to ująć… Trudny z niej przeciwnik.
+**Sinclair:** Te ataki, jakby strzelała mieczami, tak trudno… odeprzeć. Lecą z bardzo daleka, a same miecze są tak cienkie, że kiedy stoję naprzeciw, nawet nie widzę, gdzie wiszą w powietrzu… Uaa!
+Jakby dla potwierdzenia słów Sinclaira, lśniąca błękitem Anomalia znów wystrzeliła w nas z daleka cienkie rapiery.
+I w tej właśnie chwili…
+**???:** Hop!
+…przed Sinclairem zebrało się coś jak różowa poświata, a zaraz potem coś z niej wyskoczyło i odbiło lecące miecze.
+**Tiphereth** (*Sephirah Centrali*): Ha… Ta znowu, ledwo zawył drugi alarm, a ona już wyskakuje…
+**Sinclair:** Hę…? Pani jest…?
+**???:** Przepraszam za spóźnienie.
+**Magiczna Dziewczyna?** (*???*): Oto nadchodzi Magiczna Dziewczyna!
 
 ### Etap 3 · Magiczna dziewczyna
 
-#### L Corp. HQ Central Command
+#### Siedziba L Corp. - Centrala
 
-**Magical Girl** (*???*): Puff... puff...
-**Magical Girl:** I feel so bad, but... she won't be a threat to you, now.
-**Don Quixote:** Uh...
-**Magical Girl:** Hmm?
-**Don Quixote:** Art thou... verily, a... veritable Magical... Maiden?
-**Magical Girl:** Heh, of course I am~ I'm a Magical Girl, fighting to vanquish these evil Arcana!
-**Don Quixote:** *UOOOOOHHHHH!!!*
-**Don Quixote:** T-then this 'magic' in the legendary codices does exist, for truth? A-and thy most fashionable cos-tume must be, forsooth, to gather the magical powers—
-**Faust:** Don Quixote. Calm yourself.
-**Magical Girl:** Huh? Where are you guys going~?
-Faust somehow managed to precisely snatch Don Quixote's wildly flapping arms mid-motion and dragged her away from the 'Magical Girl' and back to our group.
-**Don Quixote:** W-wherefore didst thou drag me from this consultation of great significance? I have mountains of questions to ask her—
-**Faust:** That thing is no 'Magical Girl'.
-**Don Quixote:** What is with thy conspiratorily low voice, and this— hoh?
-**Faust:** O-01-04, Risk Level WAW. It is a veritable Abnormality... dubbed 'The Queen of Hatred' for recording purposes.
-**Don Quixote:** Fie...?! T-that maiden there is an Abnormality?! Yet she speaketh, and... appeareth just like a human.
-**Don Quixote:** And to label someone whose sheer appearance exudes justice, Queen of *Hatred*...?
-**Faust:** I believe that it has been impressed upon you many times in the past that Abnormalities should not be judged by their exteriors.
-**Faust:** ... Indeed, they possess the sense of self; they think, and they feel.
-**Faust:** Perhaps, by the Head's standards, they may meet the criteria of what is considered a human.
-**Faust:** However, that is... an Abnormality, no more, no less.
-We slowly turn around to look at the blue-haired... thing, compelled by Faust's stern tone.
-**The Queen of Hatred** (*O-01-04*): Hm~ Hm hm~
-But it was just there, humming a light tune, swinging that staff around...
-**Dante:** ... Oh, the lights.
-**The Queen of Hatred:** Wonderful~ Looks like I managed to protect the peace once again!
-And when the red lights turned off, and the alarm stopped blaring in our ears...
-... it puffed away with the same pink swirl of light she first appeared with.
-**Tiphereth** (*Central Command Sephirah*): Phew... this is annoying. Why did that Abnormality have to be contained at our department?
-**Tiphereth:** It couldn't be helped, Tiphereth. Not even the manager knows which Abnormality will appear at the Headquarters.
-**Tiphereth:** ... Yeah, that's true.
-**Tiphereth:** But she just gets on my nerves, you know? Always showing up at the tail end of a huge mess like the Second Warning, barely doing anything to help, leaving the scene like she did something...
-**Tiphereth:** ... And you know how she completely loses it unless we baby her all the time, right?
-**Tiphereth:** Tiphereth? The mic is still on.
-**Tiphereth:** Yeah, so? Let them listen! The employees have to know, that this—
-*Bzzt.*
-**Dante:** ... Abnormality is still an Abnormality at the end of the day, I guess.
-**Yi Sang:** Her management appears to be quite the source of stress, it seems...
-**Don Quixote:** Yet aught is odd here! The maiden hath assisted us dearly in our battle, did she not? To suggest that she is hardly of any help is preposterous!
-**Faust:** Please review this document. It is a consolidation of management reports for that Abnormality from the former L Corp. Fortunately, it seems that an extended period of management experience has left quite a detailed report behind.
-**Don Quixote:** Hup...
-**Gregor:** Oh, damn...
-**Ishmael:** She wasn't kidding about having to baby this one, huh...
-The Sinners' expressions all start to turn rather sour the further they read along the report.
-**Rodion:** She grows more and more 'hysterical' the longer a peaceful period lasts…? What is her problem...?
-**Heathcliff:** Got anything to say to that, O great scholar of Fixers?
-**Don Quixote:** ... Ahem. Indeed, 'tis quite... different from what I anticipated.
-**Faust:** As fortune should have it, we did not encounter the mutated form of the Queen of Hatred today.
-**Faust:** However, as they also possess such a thing as psychological stability, or... 'Sanity'...
-**Faust:** ... it seems that employees assigned to this Abnormality had the responsibility to keep it at higher levels at all times.
-**Outis:** It cannot have been... easy to put up with humoring a monster in human skin.
-**Faust:** ... At least 'humoring them' is the extent of the required effort at this point.
+**Magiczna Dziewczyna** (*???*): Uff… uff…
+**Magiczna Dziewczyna:** Serce mnie boli, ale… teraz już nie będzie dla was zagrożeniem.
+**Don Quixote:** Racz wybaczyć…
+**Magiczna Dziewczyna:** Tak?
+**Don Quixote:** Czyżbyś ty naprawdę była… magiczną… dziewczyną?
+**Magiczna Dziewczyna:** Heh, oczywiście~ Magiczną Dziewczyną, która walczy, by pokonać niegodziwe Arcana!
+**Don Quixote:** Uoooooooch!!!
+**Don Quixote:** W-w-wobec tego magia, o której prawią owe legendarne księgi, istnieje naprawdę, a ten twój prze-wspa-nia-ły ko-stium służy zapewne do gro-gromadzenia magicznej mocy-
+**Faust:** Don Quixote, proszę się uspokoić.
+**Magiczna Dziewczyna:** Hm? Ach, przecież rozmawiamy, dokąd idziecie~
+Faust chwyciła wymachującą rękami Don Quixote za ramię, wyciągnęła ją stamtąd siłą i stanęła z nią z powrotem przy nas.
+**Don Quixote:** Cz-czemuż mnie odciągasz? Ja-jam jeszcze miała tyle pytań…
+**Faust:** To nie jest żadna magiczna dziewczyna.
+**Don Quixote:** I czemuż ściszasz głos… Hę?
+**Faust:** O-01-04. Klasa zagrożenia WAW. Bez najmniejszych wątpliwości Anomalia… W dziennikach pracy figuruje jako Królowa Nienawiści.
+**Don Quixote:** Cóż…?! A-Anomalia, powiadasz? Przecież mówi jak człowiek… i wy-wygląda jak człowiek.
+**Don Quixote:** I ktoś, kto wygląda na takiego obrońcę sprawiedliwości… miałby się zwać Nienawiścią?
+**Faust:** Zdaje się, że już wiele razy mówiłam, iż Anomalii nie wolno oceniać po wyglądzie.
+**Faust:** …Oczywiście, one mają świadomość, myślą, czują.
+**Faust:** Być może według kryteriów Głowy uznano by je za ludzi.
+**Faust:** Ale… to jest bez wątpienia Anomalia.
+Stanowczy ton Faust sprawia, że wraz z Grzesznikami patrzę na stojącą nieco dalej… istotę o błękitnych włosach.
+**Królowa Nienawiści** (*O-01-04*): Hm, hm-hm~
+Ona tymczasem nuciła tylko beztrosko, wymachując trzymaną różdżką.
+**Dante:** …O, światła.
+**Królowa Nienawiści:** Świetnie~ Chyba i dziś udało mi się obronić pokój!
+A kiedy czerwone światło nagle zgasło, a alarm, jak mi się wydało, ucichł…
+…zniknęła gdzieś w różowej poświacie, tak samo jak się pojawiła.
+**Tiphereth** (*Sephirah Centrali*): Uff… Co za utrapienie. Czemu akurat w naszym dziale musi siedzieć w izolatce ta Anomalia?
+**Tiphereth:** Nic się nie poradzi, Tiphereth. Nawet Kierownik nie wie, jaka Anomalia pojawi się danego dnia w siedzibie.
+**Tiphereth:** …No tak, wiem.
+**Tiphereth:** Ale żeby pojawiać się dopiero przy drugim alarmie, kiedy i tak jest już kiepsko… i wychodzić dumna jak paw, choć nic właściwie nie pomogła… Patrzeć się na to nie da.
+**Tiphereth:** A jak się jej nie pogłaszcze po główce, to zaraz jej odbija. Prawda?
+**Tiphereth:** Tiphereth? Mikrofon nadal nadaje.
+**Tiphereth:** No i co z tego! Pracownicy też powinni wiedzieć, że to-
+Trzask.
+**Dante:** …Wygląda na to, że Anomalia to jednak Anomalia.
+**Yi Sang:** Opieka nad nią najwyraźniej przysparza niemało stresu…
+**Don Quixote:** Coś mi tu nie gra! Wszak przed chwilą pomogła nam w walce i biła się dzielnie, czemuż więc mówi się, że nic nie pomaga?!
+**Faust:** Ten dokument to zebrane przez dawną L Corp. zapiski z opieki nad tą Anomalią. Na szczęście, jak widać, zajmowano się nią już wiele razy i zachowały się szczegółowe notatki.
+**Don Quixote:** Ehm…
+**Gregor:** Rany…
+**Ishmael:** Czyli to naprawdę Anomalia, przy której robi się poważnie, jak się jej nie dogadza…
+Twarze Grzeszników czytających rozdany przez Faust dokument powoli chmurnieją.
+**Dante:** Przejrzałem tylko kilka zdań… Ma chyba obsesję, że musi zawsze stać po stronie sprawiedliwości.
+**Rodion:** Jak pokój trwa za długo, to robi się histeryczna…? Co jest z nią nie tak…
+**Heathcliff:** No i co, powiesz coś jeszcze? Pani profesor od Fikserów.
+**Don Quixote:** …Ekhm, nie tego… się spodziewałam.
+**Faust:** Na szczęście tym razem nie spotkaliśmy opisanej w zapiskach przemienionej Królowej Nienawiści.
+**Faust:** Ponieważ one także mają coś, co odpowiada naszej równowadze psychicznej… lepiej będzie nazwać to Poczytalnością…
+**Faust:** …pracownicy wyznaczeni do opieki nad nią musieli najwyraźniej stale utrzymywać tę Poczytalność na wysokim poziomie.
+**Outis:** Dogadzać potworowi w ludzkiej skórze… to z pewnością nie było łatwe.
+**Faust:** …Choć na razie wystarczy jej tylko tyle dogadzać.
 **Outis:** Hm?
-**Meursault:** You are implying that the management of Abnormalities entail something far more complicated than simply calibrating their sanity at a reasonable level.
-**Faust:** Yes, that is correct.
-**Faust:** It seems that this Headquarters is yet to extract a larger quantity of Abnormalities.
-**Yi Sang:** A moment, if you will. To say that they extract...
-Yi Sang furrowed his brows and started, noticing a strangeness in her choice of words, but...
+**Meursault:** Rozumiem z tego, że w przyszłości zarządzania Anomaliami nie da się sprowadzić do samego regulowania ich Poczytalności.
+**Faust:** Tak, zgadza się.
+**Faust:** Sądzę, że na razie… w tej siedzibie wydobyto jeszcze niewiele Anomalii.
+**Yi Sang:** Chwileczkę, czy powiedziała pani “wydobyto”…
+Yi Sang, jakby uznał to słowo za podejrzane, zmarszczył lekko brwi i chciał zapytać Faust, ale…
 
-#### LCE Research Vehicle
+#### Pojazd badawczy LCE
 
-... we already found ourselves returned to the mess of machinery that was LCE's vehicle.
-**Faust:** ... Ah, it seems that this is where this 'scenario' ends.
-**Faust:** Dante. As there may be further information that can be garnered from this experience, repeated visits to this Walpurgis Night is also recommended.
-**Dante:** ... Okay, got it.
-Yi Sang approached Faust to continue his earlier question, but Faust only shook her head in response, as if to say...
-... that she wasn't certain, or... that she couldn't tell him just yet.
-To me, someone who doesn't even know what's going on with the company they're working for, all these stories from the former L Corp. and the Library are filled with nothing but confusing mysteries.
-But... something about it makes me feel as though everything that happened in those two places are at once foundations and clues to what we are going through.
-Maybe... maybe I can even use these moments to understand the stories I've forgotten, the purpose of this company I work for.
-So...
-**Dante:** Well, who's up for a second run?
-Let's, like Faust, focus on looking for those clues left behind.
+…nim się obejrzeliśmy, wróciliśmy do pojazdu LCE pełnego maszyn.
+**Faust:** …Ach. Wygląda na to, że ten scenariusz skończył się tutaj.
+**Faust:** Dante, ponieważ być może da się wydobyć jeszcze jakieś informacje, i tym razem zalecam regularne odwiedzanie Nocy Walpurgii.
+**Dante:** …Dobrze, rozumiem.
+Yi Sang podszedł do Faust, jakby chciał wrócić do przerwanego pytania, ale Faust, jakby czegoś nie była pewna… albo jakby nie mogła jeszcze o tym mówić…
+…tylko lekko pokręciła głową.
+Dla mnie, który nie zna jeszcze nawet wszystkich kulis Limbus Company, opowieści o dawnej L Corp. i Bibliotece są pełne samych zawiłości i zagadek.
+Ale powoli… zaczynam myśleć, że to, co działo się w tych dwóch miejscach, może być zaczątkiem i tropem wszystkiego, co teraz przeżywamy.
+Może… właśnie dzięki tym chwilom zdołam od drugiej strony zrozumieć zapomniane przeze mnie historie i cel tej firmy.
+Dlatego…
+**Dante:** Dobra, to może od razu jeszcze raz?
+Ja też, tak jak Faust, spróbuję skupić się na śladach, które gdzieś muszą być.

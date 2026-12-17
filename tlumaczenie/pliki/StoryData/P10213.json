@@ -1,14 +1,484 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dziękuję. Że zgodziła się pani na ten wywiad…",
+      "kr_sha256": "8a306c1e7d9454e7e70b7a165565d8e08be5f1466165d539191ad0039c2802bd",
+      "en_sha256": "c7153207e622769fa089bc9e9be267b848336e5ae24487494c645ffa5b07134c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Do picia może być hōjicha?",
+      "kr_sha256": "c68d8713a49070dd7e9ca9f502c60e729d9248b32e5f6f4c993b73bc9b995aa0",
+      "en_sha256": "292ef780654c45d16cdd5ac6f886976eeb6113a7b3a879b96bfd6b0726f6fa9a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Tak! Chętnie, dziękuję.",
+      "kr_sha256": "e85ba0548d480f02bb4b092141df56abb3e60a830be5dd377445b41c2a4fd76d",
+      "en_sha256": "112298db98ddfd4fbb21b118e54b903c708fb60f8ef90e38b0165f8b1d376d31"
+    },
+    "dataList[id=12].content": {
+      "pl": "To tylko tymczasowe lokum, a herbata się znalazła?",
+      "kr_sha256": "8306d2cb34285772304f28b379b98339dbe901896fc559eab3bc0447fbc45bdc",
+      "en_sha256": "8d35719217d7718b24a4370edd6bc7b6228ca119c319e69c54b5995bc473cffd"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nic tak nie uspokaja serca jak ciepła herbata. Kto bierze do ręki łuk, musi zawsze pilnować, by serce nie wzbierało.",
+      "kr_sha256": "03441b033ced30decb7e014f471233b7661681755c378c71eeb4a359f0c1daa9",
+      "en_sha256": "4a058aff50348d6b6a0cfe884d6c7176ef50ab428d67ad6d88adf27791edbd9b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ach…!",
+      "kr_sha256": "99a78e10c7f40095ed15da9089ae1116fa46502125528590411d86a847f9af75",
+      "en_sha256": "2954dd0273f1554dc2c0ffc9d441510779151e085e24b43ef349237ccb08f64b"
+    },
+    "dataList[id=15].content": {
+      "pl": "Dziennikarka ukradkiem wyjęła notes i przewróciła kilka kartek.",
+      "kr_sha256": "d6c7df73421e97f696d09c91ba71349864da4afe44d78f641877701c5b3baf00",
+      "en_sha256": "44a702385b0ade274d283b90ff1c55463bac038037727106e2cd7b4bc506f1bc"
+    },
+    "dataList[id=16].content": {
+      "pl": "‘Główny temat dzisiejszego wywiadu: dowiedzieć się czegoś o broni, którą ma tylko Wschodni oddział Stowarzyszenia Shi, i o sposobie walki!’",
+      "kr_sha256": "193642740a066040b8be8593b39a5ff0ec3536933eb4c68539dddf73f6e17e13",
+      "en_sha256": "1d0afb2e614b262247d96feee7807f8b9774d4c690b90b917e18b462ca4508db"
+    },
+    "dataList[id=17].content": {
+      "pl": "Teraz albo nigdy, pomyślała dziennikarka i, odbierając herbatę, ciągnęła dalej.",
+      "kr_sha256": "e86d8a88ba896bd38372393fab5c39fd66aadd85e48b52f093bf8d2b97570407",
+      "en_sha256": "fd6a1d077c3587847d7b26076606b013ecd88632616526f4ed39fb59591ad2fb"
+    },
+    "dataList[id=18].content": {
+      "pl": "Skoro o tym mowa, łuk to przecież znak rozpoznawczy właśnie Wschodniego oddziału Stowarzyszenia Shi?",
+      "kr_sha256": "b4d8c83387a8fc7c01cad90a9f740c9490fcc1b4f0370999b5c81d3a347894ab",
+      "en_sha256": "f818ce6d7d8260d7e2f542061a1f61a49d94886ffe63edafef7690456b843b12"
+    },
+    "dataList[id=19].content": {
+      "pl": "Biorąc pod uwagę liczne biura Fikserów i inne Stowarzyszenia, trudno mówić o wyjątkowości… Ale tak, w obrębie Stowarzyszenia Shi jesteśmy jedyni.",
+      "kr_sha256": "054d762dd3dbf47729ee19d9e35ce8bb0a82e4cce07246e6fe8ece4095934821",
+      "en_sha256": "6d9f082a8cf5b974dd07ac5d7d697ee943e2ff4377f3cb0688225dd92c39eedf"
+    },
+    "dataList[id=1].content": {
+      "pl": "Proszę się nie przejmować. To ja przepraszam, że przy moim napiętym grafiku musiałam panią wezwać w taką słotę.",
+      "kr_sha256": "c7550f4306c793b2786cdb7c58f3055ddea1d0eaf096fe98e5db7a4acb8210fa",
+      "en_sha256": "647fa27c1812166eca3ece5c144db10467ba65345c98000cd815026a8052e899"
+    },
+    "dataList[id=20].content": {
+      "pl": "W Mieście kipi od najrozmaitszych potrzeb… ale największy popyt jest bez wątpienia na ‘skrytobójstwo’.",
+      "kr_sha256": "a2c112ed7a7be27edd29770c8ba43b444cc46b1b6c84da2b4984a132542a4816",
+      "en_sha256": "30e7f5113f2f98a27a5d500c97c8209b080de01856251b8058ab8dd59d3ac1a8"
+    },
+    "dataList[id=21].content": {
+      "pl": "Od zleceń na zwykłą zemstę… po zlecenia, które mają przypieczętować interes albo zgładzić wierchuszkę wrogiej organizacji.",
+      "kr_sha256": "fcf587f9f248b3bf62afa73bc3bc78444dbe6543f2870ada3fa151ea21c06320",
+      "en_sha256": "858f5c36c2ae82c171e0cf0b7b96a0702218c5830988b38132dc9802d6d98b2d"
+    },
+    "dataList[id=22].content": {
+      "pl": "To czystsze niż robienie hałasu i pozwala zleceniodawcy umyć ręce, a więc ludzi, którzy potrafią doprowadzić rzecz do końca bez jednego błędu, jest naprawdę niewielu.",
+      "kr_sha256": "f8c6d29998940873f5124b4e07c9e871b26d37231eecae1dfc96a7bfabdb83c4",
+      "en_sha256": "7ed3cc0e388edeaa2573a13985e718f168a77706fdfa5763a187eb7e25fdf9f7"
+    },
+    "dataList[id=23].content": {
+      "pl": "Dlatego wielu zwraca się do Stowarzyszenia Shi i jego biur partnerskich…",
+      "kr_sha256": "32501bc3fbb29859c0791696e7d88a4796f3497eec3cd6619898bcf2b351532e",
+      "en_sha256": "17312ff2afbde8201b6c02688b48593c4c211001f707bf6fb4672e13657de971"
+    },
+    "dataList[id=24].content": {
+      "pl": "Stowarzyszenie Shi słynie przecież z ciągłego braku ludzi… Czemu w takim razie używacie łuku, który tak trudno opanować?",
+      "kr_sha256": "457566580b5be08e5b6ce648e3844b6c5f5708b02fb51c25d552ab649e3e9673",
+      "en_sha256": "d897750c7b9cc78ce5618c95eb732706792798ffb2e848ebecd044ba9bd15c3c"
+    },
+    "dataList[id=25].content": {
+      "pl": "Podobno Południowy oddział, który kiedyś poniósł druzgocące straty, do dziś nie może się odbudować…",
+      "kr_sha256": "8a191db3d15442ba1df0e1203d0a4154ed265c3fbe1523c1ad654b97b8f79697",
+      "en_sha256": "f77ec17233d12981310ebea07b111d79751f24cc2b1387ead016921f49d3919f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Prawda jest taka, że przy zalewie zleceń Fikserów brakuje rozpaczliwie.",
+      "kr_sha256": "ef87712535b0fa6cd50da97c94148b4f6e65de6416b4241ef3d9b44324ef87a1",
+      "en_sha256": "3fac7c5934f3994c386dc2502262d67fb4846b8129a49201e5717ba128e5a18c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Sporo pani pyta.",
+      "kr_sha256": "a97427307a5902f50b900f4bdfe66350a3cec154595e681593bc880f50d6af01",
+      "en_sha256": "5768ea133c6497289fb4ebf2d86db3ee80cbfe3228e2b2c9f0cc15ab11eb8d84"
+    },
+    "dataList[id=28].content": {
+      "pl": "Odpowiedziała krótko i podeszła do tarasu, którego okno było otwarte na oścież.",
+      "kr_sha256": "20e43443c9dd5465f8d69ff3f42a47bfc85e4245f037d8594b12dbe5b46a05cb",
+      "en_sha256": "285c4ea729ed14331555602a3ef5f853f38b95575a7d97ed9c706a721b998889"
+    },
+    "dataList[id=29].content": {
+      "pl": "Na zewnątrz lało bezlitośnie, jeszcze mocniej niż na początku.",
+      "kr_sha256": "519b6257ad87aaee449b0cfaf0f5acfc69294c23c8bb543ec6c7961bafb9151c",
+      "en_sha256": "790d9d15c037c478637721c0113422bb5d9161bda93c234ab41c9cef4aef1cc2"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ależ skąd… Jak mnie wysłali na Północ, to codziennie myślałam, że zamarznę na śmierć. To tutaj to mżawka.",
+      "kr_sha256": "7e808c0451b44cd599486b0621d9410a4ba3fac876d0e384e2f2ee9ae82cc075",
+      "en_sha256": "ded6403e29ad1b874b165e75aea99d4dee9fc2967227807cb2c26c517bad0484"
+    },
+    "dataList[id=30].content": {
+      "pl": "Wiem, co się stało na Południu. Że wielu zamieniła w księgi Biblioteka i że cały oddział rozpadał się od środka z powodów, których nie da się opisać w artykule.",
+      "kr_sha256": "b476afb87054cafd4228398f5d0159601c06d6241acb69729853999a0dc18c2c",
+      "en_sha256": "3fe9ddd9138a6d534756f43f25b20db85e56fcc35de2fc30dd4252330f2be537"
+    },
     "dataList[id=31].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=32].content": {
+      "pl": "Pozwolę sobie zmienić temat.",
+      "kr_sha256": "d73f150fdca20b16528932a96695582c2a31b441bc2cfdd5fd44e4deb80d230f",
+      "en_sha256": "5c8c08164a055535d3777244ab5838638733d0fb4bf4c8daedb3d5680a5ff140"
+    },
+    "dataList[id=33].content": {
+      "pl": "Co pani myśli, kiedy słyszy… ten szum deszczu?",
+      "kr_sha256": "626e96bca449a139000a3fa30d86932a51aa15e199f23da1b4c55e56b0d4390d",
+      "en_sha256": "67f327725b69d9312d36ac57dffffeb54ae562989152b967137d579f131b4d94"
+    },
+    "dataList[id=34].content": {
+      "pl": "Słucham? Deszczu?",
+      "kr_sha256": "f9ae4b2c294e45c6dd3e6b03bf3a0d3c19c65fd5c883e44ebc44157d30113497",
+      "en_sha256": "50d485b6f5f3d320c7a05756a9405049a7062f108e2ae3516ec393c5e2ba22b4"
+    },
+    "dataList[id=35].content": {
+      "pl": "Dziennikarka odstawiła na chwilę filiżankę i stanęła obok Faust.",
+      "kr_sha256": "2bcc73025decfb58f2e3eca8d8e446ab0d58e3a7506a992ea25e912261798e44",
+      "en_sha256": "7f3c179e9f48b8ab5a08df5e70f6268a8f0ac4c4ff91b05d7e1dd5d287404154"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jest… dość głośno. Tutejsze uliczki to sama handlowa ulica, powinno być gwarno, a poza deszczem nic nie słychać.",
+      "kr_sha256": "0770fb72989f63e5ab9d9b05aeecd817137a3686897b42e022b4e1efd66e93a9",
+      "en_sha256": "50191a45f2f432b7228aff5cdf821535181e64face2f32f4a706fc4232f20e25"
+    },
+    "dataList[id=37].content": {
+      "pl": "Tak jest zazwyczaj.",
+      "kr_sha256": "b34348d127bdfa06c5088650a6eeb8c54c454a106a7fbf4e5ac0cef15d929e89",
+      "en_sha256": "d99ed9ac802feefdef472f05df9ebdd967fee5463e498542ad9ba35a44d940f3"
+    },
+    "dataList[id=38].content": {
+      "pl": "Proszę skupić się nieco bardziej. Czy nie wydaje się pani, że szum deszczu zlewa się w jedno?",
+      "kr_sha256": "4d9a0c1f41d45a078250240f9b8ec054f7d9f35f3ac070b3f8b7c35c9f8abdcc",
+      "en_sha256": "702ff4baa07a0be55c11fadd1b6364688c29d987bb87f2e83315e051d38f12c3"
+    },
+    "dataList[id=39].content": {
+      "pl": "Słucham…? W jedno…?",
+      "kr_sha256": "fc160413fac295ee89ab4b90a9d9cc763e1ebb643c5ebfa01a852084147b86b9",
+      "en_sha256": "af2fe1d5d9714cae75d23c9335043d14e5d73f38b2a5b70da77d184086396851"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dziennikarka zażartowała swobodnie i usiadła.",
+      "kr_sha256": "082db32ea47dbc88f157750cfb801e7fb9572c08fd510f427f2668ffba28ff84",
+      "en_sha256": "36e7b03e490ba9768f2d12f80058550c2f4d023c58de06fa33224287ee616259"
+    },
+    "dataList[id=40].content": {
+      "pl": "Wydaje się, że krople spadają byle jak, ale strugi deszczu zawsze mają swoje prawidła. Wystarczy łączyć te o tych samych prawidłach, a wtedy… w końcu zlewają się w jeden dźwięk.",
+      "kr_sha256": "e511e41bdcf223f1234fb59fd70024c159f861967ce1f5e3e197a85559a68854",
+      "en_sha256": "63aa8c0bfe13f5f3022010d59fedcd91d8e2d301aba70e13b585205e0fae6c34"
+    },
+    "dataList[id=41].content": {
+      "pl": "Eee…",
+      "kr_sha256": "a8fe219b81666c2bef996dd75552f7e55f656eee1f09e94a5390265075fc5e37",
+      "en_sha256": "cb76fc640d2ede2be006cc18dcd3c1f22febc0b826ff06a55bee9f7ad73ee5d2"
+    },
+    "dataList[id=42].content": {
+      "pl": "A wtedy zostaje tylko tupot kogoś, kto biegnie w pośpiechu przed deszczem, szelest rozkładanego parasola, pijak, który na kogoś wrzeszczy…",
+      "kr_sha256": "9d70858bd17c21caad1b712ad41c803a88d5d2af75e20c691d6cc3b47293fe64",
+      "en_sha256": "400ab9be58eea2af9d506f2a5e79fbc9fd5a2a9647f5abe2ccf3257eb47992d8"
+    },
+    "dataList[id=43].content": {
+      "pl": "Dziennikarka nie rozumiała nawet połowy z tego, co mówi Faust, ale widziała wyraźnie, że jej spojrzenie stało się nagle chłodne.",
+      "kr_sha256": "fa5599943bc52d68628bd9eb1aade85891f0829465b8d473ff4738416f7b4d78",
+      "en_sha256": "102e3a8b7b44dca8268361662b33afa6454f32e4de70b8cb0624fbbaf6918815"
+    },
+    "dataList[id=44].content": {
+      "pl": "I jeszcze…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "f0a99ca0e4e02d297b61f1debeaf5620053f2adbaabcb442dd315cd37ebfdc43"
+    },
+    "dataList[id=45].content": {
+      "pl": "że zanim się zorientowała, Faust już mocno naciągała cięciwę ogromnego łuku.",
+      "kr_sha256": "e06d30958416d33af3d4b1e11f0988dc76bcc5366fa7c641ecd0e0ad9a855ded",
+      "en_sha256": "61950f7f960a423e9d5176996a6428272bef011e87fb2e8fbe75794b193bea66"
+    },
+    "dataList[id=46].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=47].content": {
+      "pl": "Pełny naciąg.",
+      "kr_sha256": "e156f7a09ce673b6ca6f9910d4c8c76d7d2676f8cbb0dbc435921da73c8278f1",
+      "en_sha256": "f9a08d049c006c836d8fdaf96a856b50cf4fa2ec3672130d034b127dc26ddf60"
+    },
+    "dataList[id=48].content": {
+      "pl": "Przez moment wydawało się, że słychać cichy świst, ale na zewnątrz nic się nie zmieniło.",
+      "kr_sha256": "e2d57910a34c4a37736c7ffafa14ca1c3307328f5c5aba617a786c3b1e76e3e2",
+      "en_sha256": "b14e2cc718eec792bce9bdcc270836679b690e764251088b63efbff0aba05967"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ulewa szumiała coraz gwałtowniej, a gwaru wcale nie przybyło.",
+      "kr_sha256": "e6781d2b116bb90d54d963671c052c43847651886133f784f2de25c07f4c6f66",
+      "en_sha256": "81540d2437b19de9cf19f7949e1656e5bf6490809342e0d4b5adc2ce647e4678"
+    },
+    "dataList[id=4].content": {
+      "pl": "Było tu duszno i stęchle, w powietrzu wisiał kurz, a światło było zgaszone, ale według wstępnego rozeznania Faust zawsze wynajmowała takie miejsca, więc dziennikarka nie bardzo miała prawo narzekać.",
+      "kr_sha256": "1a900bbdb593432c1303464e7404ebedd4c7468b87ab9dd2c60af576a0a6be4a",
+      "en_sha256": "7eeeb33178d28317c03f66f4ae5ed7d4ad3a039bdfcad3a461ca52d6c5e07eda"
+    },
+    "dataList[id=50].content": {
+      "pl": "Zmieniło się tylko to, że w dłoni, w której Faust trzymała strzałę, nic już nie zostało.",
+      "kr_sha256": "4bfbb8e03e0b584c37deae6449386459e2aa5a97dd97913be3a74f9c0e9ea65e",
+      "en_sha256": "ba68e0ab1c4a354b568df11b706d40f69407543b2eef450b8d298e0119c7d7e3"
+    },
+    "dataList[id=51].content": {
+      "pl": "Jedno zlecenie wykonane.",
+      "kr_sha256": "436c8766e0212b2a701e74ae95300cd9ad4cfee48813c2dfda176924cdc4025b",
+      "en_sha256": "ff13263e78021441e3adf9d29a52b5e025ed2813c0d6e8dd680338539dec443e"
+    },
+    "dataList[id=52].content": {
+      "pl": "To znaczy, że przed chwilą… ktoś zginął?",
+      "kr_sha256": "d73cdd18d74aac4069cd54c5a02c3f12ac91f6937d3773d1b2f79da623236d28",
+      "en_sha256": "ff36834925ed0e5134f6d0322e3bcb92efc326e640dee9dbfb73579c9a66750f"
+    },
+    "dataList[id=53].content": {
+      "pl": "Tak. Cel zlecenia z całą pewnością przestał oddychać.",
+      "kr_sha256": "21e37cdd25ba89b6cf4e33dc20c86e45ce07e264ed582712898ab3c2b4d2f092",
+      "en_sha256": "e640fd136c1527792a9efd0ef2eb470769090fefa9dcb0d3eed1370d144a884c"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ale… eee, ja nic nie widzę? Ojej, herbata…",
+      "kr_sha256": "b995b75e84f7042e935abb04a1a25b222869ab80cd64ec468cbe9ab21e8ac36b",
+      "en_sha256": "43262ef9ae3ce08d1a18cc6a405b66ad319f650db470a3675bcd957cc3dbe8c0"
+    },
+    "dataList[id=55].content": {
+      "pl": "Dziennikarka wychyla się daleko na zewnątrz, moknąc w ulewie, rozgląda się na wszystkie strony, ale niczego nie dostrzega.",
+      "kr_sha256": "01416f05492aaa7e84926a274f6a2def800453933cefe8e389a168474a895a7c",
+      "en_sha256": "4cebc9828643fded2d7d3936a744862614d5b3876d456fcab4b3ba37bc06b018"
+    },
+    "dataList[id=56].content": {
+      "pl": "Między budynkiem a budynkiem… bardzo wąska szczelina.",
+      "kr_sha256": "7f182ced0d2ab8ecab38befe3c3627eeb434e69fbbe3b166e39a373183ba2798",
+      "en_sha256": "d29f8ecb1d3d7fbcb6860facc30bf646039c07af7757535d6fc8549ee2b93867"
+    },
+    "dataList[id=57].content": {
+      "pl": "Tam, wstrzymując oddech, klęczał cel.",
+      "kr_sha256": "e28105bb1b1907827643d492255e90846e2695eb8e4fc732c737ccbfb63067d7",
+      "en_sha256": "fa7d9e74ed8b2b5eff6a2ba96d596d2d89aa65786772ecc0b3b57fda85743c32"
+    },
+    "dataList[id=58].content": {
+      "pl": "Znalazła go pani… i trafiła?",
+      "kr_sha256": "e7baff9df588bed504c011a6011dd9274bb01c3f68d354421e301c7470f77872",
+      "en_sha256": "bad578a9e709fb9cccf32f1ecb513db647e825590de8fa48a576d99c6132bd31"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nie zważając na osłupiałą dziennikarkę, która się do niej odwróciła, Faust podniosła do ust lekko wystygłą filiżankę.",
+      "kr_sha256": "3ffa1882fe9634099a2e06e7da311ae8c164a7978c16e36f58d2cc11b0026def",
+      "en_sha256": "a1da684cf468b505e4fd4084e2dad9d4dddebd2436833e8c6ae48a911c1e4c2a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kiedy zleceń jest kilka naraz, często korzystniej jest czekać w takim małym budynku. Siedziba jest za daleko.",
+      "kr_sha256": "cffd480777db3a5941d8f0dd58556a8bf29578a567b235e638edb218bdc0e8c0",
+      "en_sha256": "bcd6d0fe7f5b1f1cc155629601f40388e80639511042c8520c9bf260ba8d53e5"
+    },
+    "dataList[id=60].content": {
+      "pl": "Łuk jest bez wątpienia trudną bronią.",
+      "kr_sha256": "1d9f0c76a3cb75c4657e656916b0e931fc4e7fa3f57ef1f579b47cca90eb65ea",
+      "en_sha256": "393c89d21621e9d363feb23e2b8d40ef06470fea69819ed879cc6d50c876c6e4"
+    },
+    "dataList[id=61].content": {
+      "pl": "Tak jak trudno przejść daleko z pełną filiżanką, nie roniąc ani kropli…",
+      "kr_sha256": "8b539b24c140023bffa2ec51f95d263bee034a4b7ce6ac647ebca4b0227813ac",
+      "en_sha256": "a866ed8dbc6007e5532f4874bdc7dee348f338fa54ef9923465892022c4fb5f0"
+    },
+    "dataList[id=62].content": {
+      "pl": "Dlatego ludzie nie wybierają takiej drogi z własnej woli. Najczęściej w ogóle nie biorą jej pod uwagę.",
+      "kr_sha256": "c8058694df313bbe84fa0c841aa86f29fcb5e97e7391f10b52b585ca0c790801",
+      "en_sha256": "e5ffac28623047751939fa01cf88f7d2997fd260a358dad107fceafe54b1ccbe"
+    },
+    "dataList[id=63].content": {
+      "pl": "I właśnie w tę lukę w wyobraźni wchodzi Stowarzyszenie Shi.",
+      "kr_sha256": "61230d13d6802ec83544efb88d98db20cf683b166b461cdac33cf4a8ce952801",
+      "en_sha256": "39d838d11a588b4dec77673270d2bdb5f1ce2aa856eed68194e7e02a784d7727"
+    },
     "dataList[id=64].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=65].content": {
+      "pl": "Dziennikarka wciąż wpatrywała się w plecy Faust z nabożnym podziwem.",
+      "kr_sha256": "0063dd442aba53021b5ed3138855939f4c07c570d79e82c8fac6aab385038fce",
+      "en_sha256": "131694b1d061a03ba8cce56aa1475181e088b5df4cf2cc3fa811cecb84c413e7"
+    },
+    "dataList[id=66].content": {
+      "pl": "W kołczanie tkwiło wiele strzał. Krążyły słuchy, że Fikserzy niższych stopni dostają ich niewiele, więc ta osoba musiała być znakomitą Fikserką, docenianą nawet w Stowarzyszeniu.",
+      "kr_sha256": "28f49a67990d377d8c1d3d6a935b5804504810ab19d4ca16c040f15122c532fb",
+      "en_sha256": "393724e0aa3d18a802efa9e3c48347254e01838ea1387b37945e00fd7932821f"
+    },
+    "dataList[id=67].content": {
+      "pl": "Trudno go opanować, ale kto go opanuje, ten wykona każde zlecenie.",
+      "kr_sha256": "74a00e7a5e1a8128051ac53a1c65ab05095bc39c7fe5214d1e6d894d5ee3f681",
+      "en_sha256": "5b8346a7ac10e57a94bd4c30fe76ea06e8eb97e9319d6f03464e953d4c0cbe0c"
+    },
+    "dataList[id=68].content": {
+      "pl": "Właśnie dlatego Stowarzyszenie Shi ma tak mało Fikserów.",
+      "kr_sha256": "e5c1fe83b2b2dbcea8d342ee6b63cd9194c4ab3d9c410af84d2656705664108f",
+      "en_sha256": "83bc8d0d8f0827875cbd73b5c37159eb402fcf790600a6b4c68d5e0107e3b455"
+    },
+    "dataList[id=69].content": {
+      "pl": "Bo zostać w nim mogą tylko ci, którzy opanują trudną sztukę.",
+      "kr_sha256": "ae5ab3d8dfb9b3ae2cbfa3780082dd9906a50a2677cf96a51c3b3538b7224fc2",
+      "en_sha256": "b0bb44d112e2df1c297924179a0bc11b8f97a336c63ca0af467d2a9ecda3b640"
+    },
+    "dataList[id=6].content": {
+      "pl": "Och, to znaczy, że gdzieś w pobliżu…",
+      "kr_sha256": "16e3ab000d21fb53004cd2a4d331981a900cbd508453cab3d340f7c588e4939c",
+      "en_sha256": "49c1aa76a39a3be90d6d8862ecbb6826071f1f6b4dbf548b89883169aecfe0ec"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ręka dziennikarki zaczęła śmigać po kartce.",
+      "kr_sha256": "600452863f4881f2cbe469a34e38956f722b7fabb666b5d486b34f10d2d6e824",
+      "en_sha256": "76c580d0480f7a768c0867b54006c14dad1e8177b56eed3bac5b06c89fdcb9cb"
+    },
+    "dataList[id=71].content": {
+      "pl": "Fiu…! Że też jedną strzałą można tak efektownie obezwładnić.",
+      "kr_sha256": "77f5b78a2f4d1edf36dc1ad5146381a6dca881d82c7137306310656e9c3240e7",
+      "en_sha256": "5a9f12931d8af6c58577a76c3c208b045f0185abc42847573f83d4b4377f5bdc"
+    },
+    "dataList[id=72].content": {
+      "pl": "Swoją drogą, słyszałam plotki, że jest ktoś legendarny, kto chodzi na zlecenia z jedną jedyną strzałą!",
+      "kr_sha256": "962cc15ec369d3a0f10daddf8f898dd9d7e6846a797dcb3cc0abfc3700fa505f",
+      "en_sha256": "1d70d4292ea8a0ffde93e066335c67cd185cc39ec3c0a23b4a6e7ce17ede1d24"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Faust także chętnie by się dowiedziała, ile w tej historii prawdy.",
+      "kr_sha256": "3a6a721fb60c5de258cf552a86c28c50fba9d86d26f6b5abd482401bc3d1b593",
+      "en_sha256": "4cad2218ef747ffa81862b726a227ca8f31b60899ae2c84a18c35e11bf706c4e"
+    },
+    "dataList[id=74].content": {
+      "pl": "To, co Faust mówiła wcześniej, też świetnie nadawało się do zapisania, owszem… ale dziennikarce chodziło przede wszystkim o to, by co do joty opisać niemal cyrkowy popis wykonania zlecenia, który rozegrał się przed chwilą na jej oczach.",
+      "kr_sha256": "4dab7b060aff2551a698c56dd2f317fff675888bcb6ebc4ce43ec3393cb91fcf",
+      "en_sha256": "58b1323ea314b55c741f1ea8371614907cc4f50e623193069ecf521e8536b8ca"
+    },
+    "dataList[id=75].content": {
+      "pl": "Ech… Nie do wiary. Że też trafi mi się taki świetny materiał na artykuł prosto przed nosem…",
+      "kr_sha256": "36358abfa6af28e07284c3f8dbe037c69acbc2c9cf33ea1e6f7a3519e3e8761f",
+      "en_sha256": "13f7506dcd9c25fe4a68d70d41cf02f69dac2a778b4b5ea487e9dc74aa370e8d"
+    },
+    "dataList[id=76].content": {
+      "pl": "Szczegółowy opis mi nie przeszkadza, natomiast podawanie miejsca, czasu, ruchów…",
+      "kr_sha256": "114e1867957891a43c1b31a1b29cd7574de435617c5bc05624204050ea6cdf53",
+      "en_sha256": "b39cc7d059c6bbbdf80a61c929e1ef180ea16e6acb22442edaae0b6afb1df0fa"
+    },
+    "dataList[id=77].content": {
+      "pl": "Ach, oczywiście, wiem! Że to tabu, tyle to ja wiem.",
+      "kr_sha256": "070e621d9e6aaf102f13697cd75ef5750271e2a0f0fb6153990687c4ae39a9b7",
+      "en_sha256": "36a3d49de7237a085d4ca5a02adae6fbe78bcbf9c37e3e6aa538fff0e76d5160"
+    },
+    "dataList[id=78].content": {
+      "pl": "…Dobrze.",
+      "kr_sha256": "e17de536ba09e1ad896ead9042aeff41ed3b54756eefa5ce0a3057ef9420dd4b",
+      "en_sha256": "f87733a3238bf7c7821ccd577566463a9a349b5426d207822dc3c47b347b621a"
+    },
+    "dataList[id=79].content": {
+      "pl": "Wschodni oddział Stowarzyszenia Shi ćwiczy za pomocą łuku równowagę ducha i wykorzystuje ją w praktyce.",
+      "kr_sha256": "fc89aa70b866f08fb5e3afcc54130010bb4bc158d0f83f07344765c94eaee535",
+      "en_sha256": "e0463ebbb1e736b04fd92cc31acf83904a1c454a0bae37bbbaf96e0a93893231"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Faust pamięta, że umawiałyśmy się, iż szczegółów zleceń w wywiadzie nie będzie.",
+      "kr_sha256": "3cda16a9c6b6cd3d084bb4135f9a3bc9fc61c0a747c2bd448f29d63dda89ee46",
+      "en_sha256": "bb966bb89104543ef67aca5fdb84f1d7f58e615008a9d1ff10773d98eed607bf"
+    },
+    "dataList[id=80].content": {
+      "pl": "Kto nie umie utrzymać równowagi, ten ulega emocjom. A wtedy w każdej chwili może popełnić błąd i zginąć.",
+      "kr_sha256": "ba03fa2c256317b2b28019ab896002e8351b28a075171529344fe3d14f3f6555",
+      "en_sha256": "5c7545763c53827cc5462a3d53137150b7c94bafedd47eae7e1570dc4c268528"
+    },
+    "dataList[id=81].content": {
+      "pl": "Chodzi o to, by do tego nie doszło.",
+      "kr_sha256": "9ff2ec3a0f742335263195cf0a3109b18ea76166b811139516ebdb60a11b96d8",
+      "en_sha256": "0bd5fc00b12f7c49d67db3c2473830d9edf911fbc4a7b2a0243882306d12c00e"
+    },
+    "dataList[id=82].content": {
+      "pl": "Mhm, mhm, tak…",
+      "kr_sha256": "402645e6b87a371873ed120b1d609096da1fb593f8223499b623633eb759324e",
+      "en_sha256": "6a1c7d63a268a360e74021772d825ba0a473d1b2c3ed01b653efbbd3f4626d9c"
+    },
+    "dataList[id=83].content": {
+      "pl": "Poza tym płacą nam nieco więcej niż innym Fikserom.",
+      "kr_sha256": "19b156ddb750f972b2830a254aa56ffd0a6b481b07eae6d81d25abd732cf7051",
+      "en_sha256": "616a3631dd3ccdef21b9afef4be2174954531b006d0d39e0af45225b3ca96c1c"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Słucham?",
+      "kr_sha256": "ea526e1a24a4a95f6709c73b3b4048e03b65f2cc9384603eef727b42d6147d57",
+      "en_sha256": "23162a065ab2a3119ea33fcab55da7b023c8750eacc620c246bbd58d0779b8c6"
+    },
+    "dataList[id=85].content": {
+      "pl": "Proszę napisać dobry artykuł, żeby zgłosiło się do nas jak najwięcej chętnych.",
+      "kr_sha256": "ebf11f20305cb2df8ce7ff010523f9d3efb2068cc205e8fb7e74b28ed3499709",
+      "en_sha256": "120960fcfd0c3aca2fb7644450403482b06ef4a28ffc26c425307d141d5b3f7d"
+    },
+    "dataList[id=86].content": {
+      "pl": "E-e, dokąd pani idzie?",
+      "kr_sha256": "ade6e46f7a709ec372c474a7eb8cdd8801cfc5f5c68a63c3d505fce0753431db",
+      "en_sha256": "a6d127bf38162b9c0d7f3d15fb11b1ed4b549c287d802ac475adc4d70ce0e09a"
+    },
+    "dataList[id=87].content": {
+      "pl": "Po strzałę. Przy okazji trzeba też porządnie sprawdzić stan celu.",
+      "kr_sha256": "47301270eaca14da18dc0990d0dfcfd7631475d1a844a52dabeae2e653978c76",
+      "en_sha256": "cf6d1cae76f98e1ad81c87423a7c8954ee8fec27c35382e056fb63d3191fb57b"
+    },
+    "dataList[id=88].content": {
+      "pl": "Ceny strzał do łukomiecza nie da się lekceważyć.",
+      "kr_sha256": "d03d6e8454be62461617f9279175df12ae38ea6270a10dc1228bd8ab65b1e6ad",
+      "en_sha256": "a11d5bb3a3520c98ad9076df1b50f0e0559af53dfc3c2b50befba4ec4756dc2b"
+    },
+    "dataList[id=89].content": {
+      "pl": "…Tylko tyle Faust rzuciła od niechcenia i, w ogóle nie przejmując się tą, która została w środku, wyszła z budynku.",
+      "kr_sha256": "7fea3a007c510c6f37b67d748fe1bebe82fba3a3c37941b4fbb27b313d5a6ff6",
+      "en_sha256": "fd6391ee76732ca94a22e3e50e36904ae40de0ec1064ba0d5edd62413825ce85"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach, przepraszam…",
+      "kr_sha256": "f63efc9368cf0f515f8ab10eb4f4becf401143730297f0a65820a38e3ebdd728",
+      "en_sha256": "6fdc316af07267156894672e663a56157accf4922807021d26b59374ce1d3fff"
+    },
+    "dataList[id=90].content": {
+      "pl": "…Od początku chodziło jej o reklamę?!",
+      "kr_sha256": "389d4bc9ce7680d2422ed7a44b43ba1a38f2e13d4a275a59e542a1419675d754",
+      "en_sha256": "1d77bf7c1e5a3481ef4d2020e8bb3b20d9f4b428d161f55c03a3cbdc027fc85b"
+    },
+    "dataList[id=91].content": {
+      "pl": "Dziennikarka, która z opóźnieniem zrozumiała, po co ją wezwano, burknęła z pretensją, ale zaraz westchnęła ciężko i spojrzała w notes.",
+      "kr_sha256": "83afe42cedd9907b45be176a383de811eaf8dae92e137403431816503f76502c",
+      "en_sha256": "e36bea5d78ef71db0da500d490777166ae44457f73117b911abd82528a858f92"
+    },
+    "dataList[id=92].content": {
+      "pl": "Dała się wykorzystać… ale prawdą było, że zobaczyła coś naprawdę cennego.",
+      "kr_sha256": "709263863bdb0f4b2b9091c9ffe27903a12e20d03543e7705552e92e6987cd9b",
+      "en_sha256": "9fdb3eed913d327e79be09831c29cfca0fb5258c1ea086c63b8cc6611a40479e"
+    },
+    "dataList[id=93].content": {
+      "pl": "Trzeba to uznać za opłatę za bilet, i tyle…",
+      "kr_sha256": "d8dde395da7d2a486c8da83fe44db943c3823a66bbbbf06b67a5e88a936ae541",
+      "en_sha256": "57d96cce293cdb998a096cb4c54cb6b0019cff9845d04206f235e460e40c4e48"
+    },
+    "dataList[id=94].content": {
+      "pl": "Uśmiechając się krzywo, dziennikarka wychyliła resztę herbaty jednym haustem.",
+      "kr_sha256": "f789f90f8b01f17a025d8d0a56152da6b9806a32fe11e2bf3b8023661990c461",
+      "en_sha256": "ad341537f048549d8fb91130ac983a75275cccb95117fc80abf26ed96f811669"
+    },
+    "dataList[id=95].content": {
+      "pl": "I już układała w głowie pierwsze zdanie artykułu.",
+      "kr_sha256": "f6656531d7201d5db2e29c404673c2772990462b5f8914419d972aaab8e034fc",
+      "en_sha256": "a5415ad5cc5fb0b9e375077c282ab684757d0b723b803ad7a054b98e891fa99a"
+    },
+    "dataList[id=9].content": {
+      "pl": "Faust wiedziała, że dziennikarka nie miała w tym żadnych ukrytych zamiarów. Poprzestała więc na krótkim ostrzeżeniu i zaczęła grzebać w małej półce, aż zastukało.",
+      "kr_sha256": "7bb7f942b0ec73e0b6f392b6008530a709ac00b9e1caf4652db8836c7ad43c6f",
+      "en_sha256": "4ec9e570e7cebbd6d603f95d66c536d2a3e2ec3d29df36685a6057f1084d8c72"
     }
   }
 }

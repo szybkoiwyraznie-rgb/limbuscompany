@@ -1,0 +1,359 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Uff… uff…",
+      "kr_sha256": "ef3cbca24b994aeb4313c1b9cac7aa1d6321c1614ecbbb017a96d733db3b6484",
+      "en_sha256": "ad6da954d9d02a1a57597b7579af38d4c5f61a9b13f6a1407c949d97a6e00152"
+    },
+    "dataList[id=10].content": {
+      "pl": "Faust chwyciła wymachującą rękami Don Quixote za ramię, wyciągnęła ją stamtąd siłą i stanęła z nią z powrotem przy nas.",
+      "kr_sha256": "6bea25156c88514b12552132280b1e1de1fe70cbd1f2410ec1034938cb66ed3d",
+      "en_sha256": "a5fd7fd6d52c24e32cdd0e0eae4c56b26bbeaf1ddafbe0f88c4798eabdf37a11"
+    },
+    "dataList[id=11].content": {
+      "pl": "Cz-czemuż mnie odciągasz? Ja-jam jeszcze miała tyle pytań…",
+      "kr_sha256": "f20ec587aa5b99d1856128571c74527976232ecbc4ceeaa1668154a3f34e0ddb",
+      "en_sha256": "c553916cdeefca7998fab9ecf587fbe82b024becda7fcd568b87af8e9f00316e"
+    },
+    "dataList[id=12].content": {
+      "pl": "To nie jest żadna magiczna dziewczyna.",
+      "kr_sha256": "36cb5b86e5b4928c6989def632f69a0d8f0058737290f411f101980bec54cc52",
+      "en_sha256": "b6898e0c472b4e45e4d76715e713c9fb1b2ab9d6c96e911e0ebbbe0dd82d7b40"
+    },
+    "dataList[id=13].content": {
+      "pl": "I czemuż ściszasz głos… Hę?",
+      "kr_sha256": "1ce1e45970e22b5cb5ded07b6c434939361f1e51b2be7147795a2f9bca13ab3d",
+      "en_sha256": "a8cd69423f19cc0a642cb85d243c3bc70efc5c341ae96fc6d305dff70c457cd1"
+    },
+    "dataList[id=14].content": {
+      "pl": "O-01-04. Klasa zagrożenia WAW. Bez najmniejszych wątpliwości Anomalia… W dziennikach pracy figuruje jako Królowa Nienawiści.",
+      "kr_sha256": "eb2b5119350a88dd9e40c30dbc99ab8d584fe16b291852283acc9c9483ef20eb",
+      "en_sha256": "d7e185c76a09f2343e202a88147355be77925d063f8a137a238b9f5cbdeecfea"
+    },
+    "dataList[id=15].content": {
+      "pl": "Cóż…?! A-Anomalia, powiadasz? Przecież mówi jak człowiek… i wy-wygląda jak człowiek.",
+      "kr_sha256": "32b5e2938d9b8739782f370a6c58faba57bbf221c5920bb925843293d7bc3514",
+      "en_sha256": "bcf530b78de18bac0dfb9e11d8caf8e61d8feb6628d92dbcfdd430d2c150bb3e"
+    },
+    "dataList[id=16].content": {
+      "pl": "I ktoś, kto wygląda na takiego obrońcę sprawiedliwości… miałby się zwać Nienawiścią?",
+      "kr_sha256": "8317dbd444ab52e2657753f2d912a85036e7cd690a470f2527b38e83fdb3b3ec",
+      "en_sha256": "6c513d94cb13b5de2521c415fc0ea4204582a14e7f0eb3ae6130688249887379"
+    },
+    "dataList[id=17].content": {
+      "pl": "Zdaje się, że już wiele razy mówiłam, iż Anomalii nie wolno oceniać po wyglądzie.",
+      "kr_sha256": "3f13dfb76b3665ae989cfdb149b7ea870102fa1d6170358ebf0ca3954c70d497",
+      "en_sha256": "4605ecd86e56ec236d0d6cd8b06fcee4b6840825033b6f6fd7332d7b371c9f9e"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Oczywiście, one mają świadomość, myślą, czują.",
+      "kr_sha256": "dc9e03aabd53d807e8c22945f4b43bf32a0e3fd2470d0f9148b3db4b0df40658",
+      "en_sha256": "2a2dca77f08840365ff72872754e99a26893e5a7757ff6621dfe665e1e8f3cdf"
+    },
+    "dataList[id=19].content": {
+      "pl": "Być może według kryteriów Głowy uznano by je za ludzi.",
+      "kr_sha256": "ac10f4285f9130d2ba2748e8ce8ea7b95e482029b80d19dbea69d63922157646",
+      "en_sha256": "960d6c1bba33e791ff91291d1efa731d0e5fcb02f0dc0785f2b092fe3ba2f15a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Serce mnie boli, ale… teraz już nie będzie dla was zagrożeniem.",
+      "kr_sha256": "d83f5b8352dbaac1a1c4e46ca0cf9feb404fcc1730a803a5c7a5a2742b865ba3",
+      "en_sha256": "3470f7ffdd192b55a17048236ed3cd1005c2e8caf0c87459342bf4800b67a83c"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ale… to jest bez wątpienia Anomalia.",
+      "kr_sha256": "1452558439e8cfecdb167b8a8b4f1852e2b5b837785160bdf3b0751a800cbd17",
+      "en_sha256": "b66ac90f1655d4d8c351a37a13b7269f74ff9b0a94c21a5005a98abc15afb156"
+    },
+    "dataList[id=21].content": {
+      "pl": "Stanowczy ton Faust sprawia, że wraz z Grzesznikami patrzę na stojącą nieco dalej… istotę o błękitnych włosach.",
+      "kr_sha256": "9f01cc069bf567963ea09bbdb10977d10f7d54b8b196d13b8940337405e64b0a",
+      "en_sha256": "54692344c623930428c020962c76bdfef83b2c0a215e548ce0b3eb66c62997c1"
+    },
+    "dataList[id=22].content": {
+      "pl": "Hm, hm-hm~",
+      "kr_sha256": "3cf03cb893e944b68a9e13af71bc0477e4899f9df84412f418970a6ddd0f393f",
+      "en_sha256": "5f728137139138b787e81c587d984db53e8c1b115024e89e8a827b86d6a52bdd"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ona tymczasem nuciła tylko beztrosko, wymachując trzymaną różdżką.",
+      "kr_sha256": "f7b17379362732b9d4175a542288c5a53dd12f6a48d95dbb35c14c64a0cc417e",
+      "en_sha256": "a9edf5cd29f604a955cc1b430206692ba6d1112d7e8cc9f2f68364f8a125dfee"
+    },
+    "dataList[id=24].content": {
+      "pl": "<…O, światła.>",
+      "kr_sha256": "839b16e9120aedc0683b1c87c5943cab841a9322a4e45e6946214ed5eabda9be",
+      "en_sha256": "9141d264736ede23aa9560b732ebe8ee9654b9c88f7393bd72032c967f3f4d4c"
+    },
+    "dataList[id=25].content": {
+      "pl": "Świetnie~ Chyba i dziś udało mi się obronić pokój!",
+      "kr_sha256": "32bb981702cb7cf87de62ee9c277a477860c089366e530ca42cbe537222026e1",
+      "en_sha256": "883b6080332bb5f562051c5c278a8cced08227bd9e75cd8807ed87eecca7eef3"
+    },
+    "dataList[id=26].content": {
+      "pl": "A kiedy czerwone światło nagle zgasło, a alarm, jak mi się wydało, ucichł…",
+      "kr_sha256": "c237dda0d378c3bcfdff07490110f40a8e3eee247f25c0780164bea8702e2df7",
+      "en_sha256": "637923e695e0bb02b476ca8ac989f1b6f462550f5b371bb2bafdf04b1407bb61"
+    },
+    "dataList[id=27].content": {
+      "pl": "…zniknęła gdzieś w różowej poświacie, tak samo jak się pojawiła.",
+      "kr_sha256": "c8c6dacda3de79a5970f5bc5ee7655595e945e90bd239fe08b23d5fae14548bb",
+      "en_sha256": "0fbd615cd4ce077bbfaba34bd1d223edb895b3801a997744883294276914c33d"
+    },
+    "dataList[id=28].content": {
+      "pl": "Uff… Co za utrapienie. Czemu akurat w naszym dziale musi siedzieć w izolatce ta Anomalia?",
+      "kr_sha256": "f974cb5e48cb03584e4022a07be3890051383fc117735b56a407ddce6d9aab1e",
+      "en_sha256": "62e617b18121bbbd25dea8c429bbadc42e91d4364d8c26451e6df94aa1a67b44"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nic się nie poradzi, Tiphereth. Nawet Kierownik nie wie, jaka Anomalia pojawi się danego dnia w siedzibie.",
+      "kr_sha256": "474b356bdc30034e17dc955114133e20bdfd1d6fb7c854cd049459ca4e18b737",
+      "en_sha256": "53151d7c44505e7a0ad74ec4b420d622c4b5e29d4532b4752545f95e52788012"
+    },
+    "dataList[id=2].content": {
+      "pl": "Racz wybaczyć…",
+      "kr_sha256": "213b1e1a86a2eb9a0926a18b228443abd7af7925ce4674826dba9de750773c0b",
+      "en_sha256": "9c03c6089b3ed5a6bfff340b60826a957b808a15452255efad5d9bb4702bdb47"
+    },
+    "dataList[id=30].content": {
+      "pl": "…No tak, wiem.",
+      "kr_sha256": "d0ebf176bb8a18e698ba3deba5a6111fdcf2de7fba671c01a5025c4852ce6e79",
+      "en_sha256": "d287c58f15bd5823182c8939fe0e71d2b8485e1fb2bf605d111ac8f9be490334"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ale żeby pojawiać się dopiero przy drugim alarmie, kiedy i tak jest już kiepsko… i wychodzić dumna jak paw, choć nic właściwie nie pomogła… Patrzeć się na to nie da.",
+      "kr_sha256": "7acb44155ac8c87352124cf83a4071be910fcfbbdae2c839a014f24f428a15e0",
+      "en_sha256": "e27eb961fa5f40067280312578783c732578fb2e31c8666aa74cb8fda4a22fca"
+    },
+    "dataList[id=32].content": {
+      "pl": "A jak się jej nie pogłaszcze po główce, to zaraz jej odbija. Prawda?",
+      "kr_sha256": "88825c571133360bee033996354cde0c6bd69f40e71875c67d60a4be6eb6218a",
+      "en_sha256": "026038de19518e2ee08e6ff2f4f5e3874794cbcca632391cb6e64b4b04e69a01"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tiphereth? Mikrofon nadal nadaje.",
+      "kr_sha256": "e1a5bb41f69d78d1a5f6ef73c070851419eb20f8ae03a748ec781f78f9174728",
+      "en_sha256": "fcee4baf024b8f236240f496847b0ec41aaa43d9fe60f9f47ab7e2027f7c63ef"
+    },
+    "dataList[id=34].content": {
+      "pl": "No i co z tego! Pracownicy też powinni wiedzieć, że to-",
+      "kr_sha256": "6d4b64d8798724f6a12e8426f950a54f44ef4d6f02a76f80e246869ed366a480",
+      "en_sha256": "9f1d1b910bb5141d197ccbfa0c6cf0094f6987d532e02643f20f86e9878bbeb7"
+    },
+    "dataList[id=35].content": {
+      "pl": "Trzask.",
+      "kr_sha256": "94e327547d3c9f49c00b4760f1a69d7af02a86b7e1600ab8d19ec4291a2c0544",
+      "en_sha256": "5347d707c9adacb29285af39180d2f8f278f2bedacf98b9536872d882185576d"
+    },
+    "dataList[id=36].content": {
+      "pl": "<…Wygląda na to, że Anomalia to jednak Anomalia.>",
+      "kr_sha256": "8ba9e0b965597c973c38b4245d9ea7083c677b23db18202faf7a6c31df31e46c",
+      "en_sha256": "2f6d491f05875c8dcf72949ec9b830eaa16e4fb73a2ca90ef35cb297a0d841e5"
+    },
+    "dataList[id=37].content": {
+      "pl": "Opieka nad nią najwyraźniej przysparza niemało stresu…",
+      "kr_sha256": "beaab4bc20b01ff270c1e59d85921ecb23cd4225325adcaf09c87463496db324",
+      "en_sha256": "896eac047252c69d46085f7663063b1fe151cfb91ded97a8c53bab8184fca47e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Coś mi tu nie gra! Wszak przed chwilą pomogła nam w walce i biła się dzielnie, czemuż więc mówi się, że nic nie pomaga?!",
+      "kr_sha256": "aeb1bcd2d53b8e4c44b0302347ba907455565d50f12f3b7925789757b9499d13",
+      "en_sha256": "38aaf362c9d018fb3f803ab4587bdc18340f64b480d2affbc1d16827532a3927"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ten dokument to zebrane przez dawną L Corp. zapiski z opieki nad tą Anomalią. Na szczęście, jak widać, zajmowano się nią już wiele razy i zachowały się szczegółowe notatki.",
+      "kr_sha256": "2179c1b9676c0c3f8c3d7860162dc0f7f2ffda5f3181a17dd4b73c355fa8ce83",
+      "en_sha256": "618e3fea533b2fc4a84d04c86b26c12231e3b8754a6b8b040d752ce4f180f176"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak?",
+      "kr_sha256": "9e383e50edc25d45588acfd6a29404b6bbb5233e1ec9fba7b28d5cde3f84b734",
+      "en_sha256": "6b8aa4fb552217286e4e8d989c58de40a6a011eb96dc2f175ee6de08baea1ad5"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ehm…",
+      "kr_sha256": "7f8a6b32c12e9036bde50b67152e7dfa851778f86a180867d6dbe032b0fe721f",
+      "en_sha256": "6168b3992edc1e7b41e9f296e75f3a310f47ecb39c21bebfae065ce500f985b8"
+    },
+    "dataList[id=41].content": {
+      "pl": "Rany…",
+      "kr_sha256": "a3d0790a3dc1c4904e8d7eb5853a1d5f11cbc9f0ce197bbdd1500c2fdd384547",
+      "en_sha256": "ebaf6361accc802e5b5d07fd4191d701429860f1a3fed60fc2e0f8136dc8f15d"
+    },
+    "dataList[id=42].content": {
+      "pl": "Czyli to naprawdę Anomalia, przy której robi się poważnie, jak się jej nie dogadza…",
+      "kr_sha256": "59ca41b13be246a93ba115f1277a4edd39cea9deb120690f794ae31cc6dae3f3",
+      "en_sha256": "7a303d5c06ea624934951382a4b28dac67fb81ea302f72cf45c682cfe0b7bf4f"
+    },
+    "dataList[id=43].content": {
+      "pl": "Twarze Grzeszników czytających rozdany przez Faust dokument powoli chmurnieją.",
+      "kr_sha256": "60d19ea1751402058b89701e1cc54ae3c1c84f7c1d9936e84f541f12498d122b",
+      "en_sha256": "39b8f97044716ea4143d1a5305ff77aa0906b9840ae113bbc3d8922f8816fd08"
+    },
+    "dataList[id=44].content": {
+      "pl": "<Przejrzałem tylko kilka zdań… Ma chyba obsesję, że musi zawsze stać po stronie sprawiedliwości.>",
+      "kr_sha256": "ad4fbb6c5534b2053a0d1b230198a7692566681436e8c45b4db0e1eb34d5935f",
+      "en_sha256": "efabc6ab2db091ce2013c72a14103eba85929365410f6a78d9682be8df5bf6d9"
+    },
+    "dataList[id=45].content": {
+      "pl": "Jak pokój trwa za długo, to robi się histeryczna…? Co jest z nią nie tak…",
+      "kr_sha256": "03d24875e2c2e4129cf2c33e5f0f38043e3d91c45a406993aa47b71af604d002",
+      "en_sha256": "0ac85ef2eb640d04d0e997fcf6eeab6725323689e271b2d7a1d418c58214825d"
+    },
+    "dataList[id=46].content": {
+      "pl": "No i co, powiesz coś jeszcze? Pani profesor od Fikserów.",
+      "kr_sha256": "c5d383493539ee4391fbcba320dd634da0fafd8183d5410a2b5397a968d4a7df",
+      "en_sha256": "30d4bff900da980d2ce0bbeeb1f794c41f29c0b82fee3e1720a8596e919813e8"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Ekhm, nie tego… się spodziewałam.",
+      "kr_sha256": "8559a7e457cfcdba9de736ef10a66b1e60beef279eac5dc8ef21f92e0940005c",
+      "en_sha256": "82cb820e41826570497ea97cc077bc50f4a4f2a329282de5f90df23ae97a4aae"
+    },
+    "dataList[id=48].content": {
+      "pl": "Na szczęście tym razem nie spotkaliśmy opisanej w zapiskach przemienionej Królowej Nienawiści.",
+      "kr_sha256": "ec6a25e2da9778c1bb18b3cb679f513e881d71f9117a5fc35e5cc5c3ee29334a",
+      "en_sha256": "c93b66fe7dcf6040c0be035e7f85054a6af6e9d03dce2f04d13d71a867db0c11"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ponieważ one także mają coś, co odpowiada naszej równowadze psychicznej… lepiej będzie nazwać to Poczytalnością…",
+      "kr_sha256": "d4f9686c6bea0fc28f6a6443c8c8adad99929949dee16952d43e68c5c9d647a8",
+      "en_sha256": "755dcb827330228f33b11fa6f334ad22725ead421652aa1a21094459c45db1d8"
+    },
+    "dataList[id=4].content": {
+      "pl": "Czyżbyś ty naprawdę była… magiczną… dziewczyną?",
+      "kr_sha256": "8a0158d80806b7846c311caa437be55f9e27f86201fdcffe33f8843ae83b6d33",
+      "en_sha256": "aa0497ffe05bdd27367347c4e581e027cfd6ce71d18fe2fec0a50ebdd8963783"
+    },
+    "dataList[id=50].content": {
+      "pl": "…pracownicy wyznaczeni do opieki nad nią musieli najwyraźniej stale utrzymywać tę Poczytalność na wysokim poziomie.",
+      "kr_sha256": "c317cac0c6494744c6dc75aa1a2b5b3f05bd000b158ad3af9e462803ef4e3158",
+      "en_sha256": "758ab28cf952ed02c1f05723da344d271314bff4f39ab28cc596b184c626be02"
+    },
+    "dataList[id=51].content": {
+      "pl": "Dogadzać potworowi w ludzkiej skórze… to z pewnością nie było łatwe.",
+      "kr_sha256": "6b3b7342ef38775fcd570ba93bec367d2fca0f3be6c99569724bc7765934677c",
+      "en_sha256": "d0fd992c14880de0fcab3adac69373bd6a15b9b2f2fe4d12b26c709b3c68d57b"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Choć na razie wystarczy jej tylko tyle dogadzać.",
+      "kr_sha256": "ce9aabb448c4f76c43959f2f2ddfa4c2bbef9c119c819ff8b25876255f2e0d23",
+      "en_sha256": "ad355da32007273168de2773e9a8eae1aef489934d2e148cb3c3dea80826d758"
+    },
+    "dataList[id=53].content": {
+      "pl": "Hm?",
+      "kr_sha256": "5fce558f8c08db80d186d657c26436d9d0ea643ee91cc424b96347517d07c262",
+      "en_sha256": "b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228"
+    },
+    "dataList[id=54].content": {
+      "pl": "Rozumiem z tego, że w przyszłości zarządzania Anomaliami nie da się sprowadzić do samego regulowania ich Poczytalności.",
+      "kr_sha256": "4e0bebad51a211063b069875ec7627948f1b91e7d951b0073a4551e3d1afdf6e",
+      "en_sha256": "e51dfa30a7d03d9f6de20f7e8cfab2289803203ce04d258e00bf5b01d79f4fdd"
+    },
+    "dataList[id=55].content": {
+      "pl": "Tak, zgadza się.",
+      "kr_sha256": "14c95b13b8bbc34444e9920fa33916df3fd10fd8e9b1ea1c3cfc55c2d360d286",
+      "en_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae"
+    },
+    "dataList[id=56].content": {
+      "pl": "Sądzę, że na razie… w tej siedzibie wydobyto jeszcze niewiele Anomalii.",
+      "kr_sha256": "1932a0d78755c1b06433554e557587805879e32ad5612b5647780004638cf371",
+      "en_sha256": "b9f951b87ec60785398fd1bcc12f62cf01249f96804945e96c018ca874a937b0"
+    },
+    "dataList[id=57].content": {
+      "pl": "Chwileczkę, czy powiedziała pani “wydobyto”…",
+      "kr_sha256": "f0f1d40441b5af74444694b21c536e1d98043d0712164c75c5bc8a99dd114b8f",
+      "en_sha256": "2286296bf76f169a1d90c3394d8b980467de2b9615b76c9812265cd08810ab89"
+    },
+    "dataList[id=58].content": {
+      "pl": "Yi Sang, jakby uznał to słowo za podejrzane, zmarszczył lekko brwi i chciał zapytać Faust, ale…",
+      "kr_sha256": "118187b4d091307dd19aac339c936c92bf3592b10bd9c82e87e337717da6bf07",
+      "en_sha256": "f590cc6908c4225b5f8baaa438ec4b80c40764ae0eec2e5c0e64aea1416ea7e6"
+    },
+    "dataList[id=59].content": {
+      "pl": "…nim się obejrzeliśmy, wróciliśmy do pojazdu LCE pełnego maszyn.",
+      "kr_sha256": "517aab616a7cad85ee20e29c287ec73218e3d86243d08e8326be72f245862e95",
+      "en_sha256": "9174872465cf773d8936b615bb7af7c23f7a39888119d5c78ab3ba6dc0e99bd2"
+    },
+    "dataList[id=5].content": {
+      "pl": "Heh, oczywiście~ Magiczną Dziewczyną, która walczy, by pokonać niegodziwe Arcana!",
+      "kr_sha256": "5b46b79fd701630a4cab8ac7551284f256de70c0edfc2ba67d92d685e984b36f",
+      "en_sha256": "439e9e5d0cc7a1d9bf6909ef1bc3a98f02222516e16c69f0b6a94f3d14f02202"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Ach. Wygląda na to, że ten scenariusz skończył się tutaj.",
+      "kr_sha256": "4579881b0879a51d5d52c36d5806b90c9f58f86a9767d8993f1491bf7bbbde81",
+      "en_sha256": "0aeb4a2cfd43e8861fc89eb7a67280adae8518e33d0af3a6cdb9c2277a86cd5a"
+    },
+    "dataList[id=61].content": {
+      "pl": "Dante, ponieważ być może da się wydobyć jeszcze jakieś informacje, i tym razem zalecam regularne odwiedzanie Nocy Walpurgii.",
+      "kr_sha256": "d4e3ded53426df86f6dda7b2fcda4e486ef430e81a6a1c30d3c3f29593e0ab1a",
+      "en_sha256": "6f9a9132dd27fb6180ccb9f94bf16b022cf62d7efad4dfdf648f83003b760714"
+    },
+    "dataList[id=62].content": {
+      "pl": "<…Dobrze, rozumiem.>",
+      "kr_sha256": "777896f1b468564351f1bdb90d9cfa0629713a9722bca0475718d92ef4fb31ec",
+      "en_sha256": "f4de46d1b3326fead5b7299131fac5ff8b18a35debf88938c6cff369059c69e1"
+    },
+    "dataList[id=63].content": {
+      "pl": "Yi Sang podszedł do Faust, jakby chciał wrócić do przerwanego pytania, ale Faust, jakby czegoś nie była pewna… albo jakby nie mogła jeszcze o tym mówić…",
+      "kr_sha256": "ba67bbee1a53f6eaa7f57a648f92d90c47cddd62fc3067381b422e0d5b810472",
+      "en_sha256": "9c94469982c42cc6a98958242b3c7581c23f216777923f89eb71ccf805e3bda7"
+    },
+    "dataList[id=64].content": {
+      "pl": "…tylko lekko pokręciła głową.",
+      "kr_sha256": "642c9e9ee38696701bf355f39e4766d33890090b538898d89fba155b56c09777",
+      "en_sha256": "44b055913cf7bdf343a8e3c71bc34106623cb7cc1b2db96cee1adb93660f8d57"
+    },
+    "dataList[id=65].content": {
+      "pl": "Dla mnie, który nie zna jeszcze nawet wszystkich kulis Limbus Company, opowieści o dawnej L Corp. i Bibliotece są pełne samych zawiłości i zagadek.",
+      "kr_sha256": "087d8e762e03e372d93121fd8aad6f2101e1fc5bacbd0c6886ebfe147a929e25",
+      "en_sha256": "1825cf399ff2e512cdd5058664f9ffb82d97c815294c9c2d3fa07b2160411dac"
+    },
+    "dataList[id=66].content": {
+      "pl": "Ale powoli… zaczynam myśleć, że to, co działo się w tych dwóch miejscach, może być zaczątkiem i tropem wszystkiego, co teraz przeżywamy.",
+      "kr_sha256": "4ee8500ae7de23c1829d92ff6bd44c7260fd8b04c83b8f0ce15478137d4b5ce9",
+      "en_sha256": "84e37deeb181d5f84d4ec72b6a4a8d14d0ec6fd7c5a462503d9c78cb56a88e18"
+    },
+    "dataList[id=67].content": {
+      "pl": "Może… właśnie dzięki tym chwilom zdołam od drugiej strony zrozumieć zapomniane przeze mnie historie i cel tej firmy.",
+      "kr_sha256": "40d6d1c2ffe236105d4f44f9aff20e9e05145ac257db82690a4db722f0f4e2de",
+      "en_sha256": "cbf9ba3ca49826ffe245c97184bdd67aaef62ceb7ffd2449c7c662ea6a956872"
+    },
+    "dataList[id=68].content": {
+      "pl": "Dlatego…",
+      "kr_sha256": "ed5ae45678467412d7fda8a99abd09aff4358666a9ad1716b63eec69b937e89d",
+      "en_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe"
+    },
+    "dataList[id=69].content": {
+      "pl": "<Dobra, to może od razu jeszcze raz?>",
+      "kr_sha256": "060386a616febe70fea041d76973bc88884998673a0f1fce37b399a72169d6a0",
+      "en_sha256": "7242227cebd6d5556e7f76656d593f2f27f5c24c0b9e0801c873e5ba9d9c543c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Uoooooooch!!!",
+      "kr_sha256": "ddfa07b7be741b747a526d5843f065d3bddd38eb31ca287c7bb93860a9c7461f",
+      "en_sha256": "59078c2e9d6b712a98c299a46aa8fda9824e7285721d851f985777a3ebd28635"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ja też, tak jak Faust, spróbuję skupić się na śladach, które gdzieś muszą być.",
+      "kr_sha256": "3380c004d8ebf57e92e80ddc89b2c7bcfa2a267cd9a6fc4f10f8f584174c3224",
+      "en_sha256": "4f77d3d7d484aa585d444261c3215e6aa32d7a5f17ac582987a2bad19729f367"
+    },
+    "dataList[id=7].content": {
+      "pl": "W-w-wobec tego magia, o której prawią owe legendarne księgi, istnieje naprawdę, a ten twój prze-wspa-nia-ły ko-stium służy zapewne do gro-gromadzenia magicznej mocy-",
+      "kr_sha256": "099e29a8c64c744fde5e7c89af95b5d9218046ef6d2d571748160b16fbb83842",
+      "en_sha256": "0a38e50d096f848870611b8965a3f3b59070b3ff06e460ebe15ae43b8e52b50e"
+    },
+    "dataList[id=8].content": {
+      "pl": "Don Quixote, proszę się uspokoić.",
+      "kr_sha256": "78390227f594555b8884e44a0c6e27cb0b00986b6a3621c2f6c9cefcd4a776e7",
+      "en_sha256": "07936c484d02516a7bc830bc64abfd862ade44ab1b0db8dafad1cdeb664c72c5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Hm? Ach, przecież rozmawiamy, dokąd idziecie~",
+      "kr_sha256": "7e973ad82dc7f904d7b9682638626f2b6c88bc00d62ecfb5b0c2d1534f28d976",
+      "en_sha256": "cab8d02dd9edff585ef40d8111d458f2ba10a335c4224203c1bc1addcb3a23d0"
+    }
+  }
+}

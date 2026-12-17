@@ -92,7 +92,7 @@ I z tą samą miną, jakby coś nie dawało jej spokoju, patrząc gdzieś w dal�
 **Ishmael:** Czyli to jest…
 **Sinclair:** To złamane Skrzydło…
 
-#### Centrala L Corp. - korytarz Zespołu Kontroli
+#### Siedziba L Corp. - korytarz Zespołu Kontroli
 
 **Faust:** Tak. To dawne L Corp. Korytarz, z którego korzystał niegdyś Zespół Kontroli.
 Grzesznicy szemrzą, zbici z tropu.
@@ -126,7 +126,7 @@ Ale Faust zamiast tego poprawiła chwyt na Zweihanderze i ruszyła naprzód.
 
 ### Etap 2 · Próba
 
-#### Centrala L Corp. - korytarz Zespołu Kontroli
+#### Siedziba L Corp. - korytarz Zespołu Kontroli
 
 W końcu wszystkie maszyny legły na podłodze w kawałkach.
 **Gregor:** …Uff. No to, pani Faust. Skoro tak się z nimi męczyliśmy, to chyba był jakiś powód?

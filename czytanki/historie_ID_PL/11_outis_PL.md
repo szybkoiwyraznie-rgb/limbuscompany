@@ -421,256 +421,256 @@ Nasunęła głęboko czapkę, podniosła ulotkę, położyła ją na siedzeniu i
 
 ## P11111 — Balwierz La Manchalandu
 
-The child is already so busy, so early in the morning.
-Browsing through several layers of fabric, cutting them into shapes, and sewing them in various elaborate patterns with a needle as thick as her fingers.
-And after the busyness passes, she stands in one spot and stares intently at something.
-**Outis** (*Balwierz La Manchalandu*): Hm... This seems slightly off-balance.
-The child quickly sewed together a whole party dress and placed it on a mannequin.
-It looked downright dazzling from a glance, but... perhaps there was something that the child found unsatisfying.
-**???** (*Księżniczka La Manchalandu*): On a block again?
-A high-pitched click-clack of heels cuts into the quiet, heavy atmosphere of the tailor's room...
-... and a large shadow comes up to the child before coming to a stop.
-**Outis:** Must you keep that parasol unfurled indoors as well? It blurs the colors on my artwork.
-**???:** Didn't ya know? Sunlight is not the only enemy of maintaining smooth skin. Your harsh lighting doesn't help.
-The other child was garbed in a garish purple dress and carried a large parasol with her. She replies, but doesn't look terribly interested.
-She did not raise her head even once from her nails to look at the child, clearly uninterested in anything else that wasn't her.
-**Outis:** ... Hmph. I won't deny that.
-**Outis:** So, what brings you to the tailor's room? Isn't the Parade beginning soon?
-**???:** Well, that's exactly why I'm here.
-**Outis:** Okay, which still does not answer my question.
-**???:** You're gonna start moping and getting mad if I tell ya that I've been having some... problems with the dress you made.
-**Outis:** Problems?!
-**???:** Haah.
-The child, with her nails painted purple as well, let out a small sigh. She could already see how the rest of this conversation was going to go.
-... But she could hardly bring herself to attend the Parade in an imperfect costume, so unfit for the occasion.
-So, unfortunately, she was left without a choice. She had to visit the tailor's room.
-**Outis:** That is simply impossible! I measure and review every single thread that passes through my hands; not to mention that your costume was the one I put my utmost—
-**???:** It's gotten loose down here.
-**???:** I lost weight. Not your fault, okay?
-**Outis:** Wha—
-The child hurriedly approached her with a tape measure.
-**Outis:** It's... true? Have you been skipping your meals...?
-**???:** If by 'meals' you're referring to hemobars that taste like bricks... then no. 'Course not.
-**Outis:** ... Well, on the brighter side, this may be a chance to give a stylistic lift to that dress.
-**Outis:** But I worry that your beautiful face may grow sunken.
-**???:** Then I'll leave that up for you to deal with. It's your job to make me look cute, after all.
-**???:** How about a beautiful mask for me?
-**Outis:** ... I suppose I can do that.
-**Outis:** I agree that it is getting increasingly difficult to subsist on hemobars, given our recent... meal.
-The child thinks back to the 'banquet', muttering to herself.
-The child and her Family... hadn't had a real meal like that in a long, long time.
-They had to convince a human, a guest here at La Manchaland...
-**Outis:** Long did I assume that we were cursed to look hideous without masks... It seems that I was wrong.
-**Outis:** The sheer flavor was one thing, but... I could hardly believe how we managed to go so long without a proper meal.
-**???:** Mm... it certainly was a pleasant banquet.
-**???:** I see that your tailor's scissors have grown as well, thanks to the blood.
-**Outis:** Heh, that's why these scissors work so well now.
-For a moment, the pair seemed to be reminiscing a certain shared memory together...
-... before gritting their teeth.
-**Outis:** I don't suppose... Father will be returning anytime soon.
-**Outis:** From that adventure... for the helm.
-**???:** Well, his powers are unparalleled and ineffable. Let's try not to make any hasty guesses.
-**???:** Still, I guess the whole point in his eyes was that he wanted to go on an adventure like humans do, without his powers as a Bloodfiend, I suppose...
-**Outis:** ... At least for now, yes.
-**???:** Yeah. And once he returns... you know what to do, right?
+Outis od wczesnego rana ma pełne ręce roboty.
+Wybiera tkaniny, rozkłada je i kroi. Grubą jak palec igłą zszywa i wiąże raz tu, raz tam.
+Ledwie zdawało się, że krząta się bez chwili wytchnienia, a już stoi wyprostowana w miejscu i wpatruje się w jeden punkt.
+**Outis** (*Balwierz La Manchalandu*): Hm… Tu chyba coś się przekrzywiło.
+Na manekinie, w który się wpatrywała, wisiała suknia balowa uszyta w mgnieniu oka.
+Na pierwszy rzut oka była piękna… ale może coś w niej nie zadowalało Outis.
+**???** (*Księżniczka La Manchalandu*): Znowu tak stoisz w miejscu?
+W pracowni krawieckiej, gdzie słychać było tylko ciężki oddech kogoś pogrążonego w myślach, rozległ się stukot obcasów…
+i zaraz przed Outis zatrzymał się wielki cień.
+**Outis:** Czy musi pani nosić tę parasolkę nawet w środku? Przez nią barwy mojego dzieła wydają się wyblakłe.
+**???:** Nie wiedziałaś? Nie tylko słońce jest wrogiem skóry. Twoje ostre lampy też są zabójcze.
+Ta druga, wystrojona w fioletową suknię i z parasolką, odpowiada na pytanie, ale wyraźnie bez entuzjazmu.
+Nie patrzy nawet na rozmówczynię, tylko na koniuszki paznokci… jakby poza nią samą nic jej nie obchodziło.
+**Outis:** …Hmf. Cóż, nie mogę zaprzeczyć.
+**Outis:** To z czym przychodzi pani do pracowni krawieckiej? Zaraz zacznie się parada…
+**???:** Przyszłam, bo zaraz zacznie się parada.
+**Outis:** To nie jest odpowiedź na moje pytanie…
+**???:** Przecież się wściekniesz, jeśli powiem, że z twoją suknią jest problem.
+**Outis:** Problem?!
+**???:** Haa.
+Ta druga, z paznokciami pomalowanymi na fioletowo, cicho westchnęła. Doskonale wiedziała, że rozmowa potoczy się właśnie tak.
+…Ale wystąpić na paradzie w niedoskonałym stroju byłoby nie do pomyślenia.
+Nie miała więc wyjścia: musiała przyjść do pracowni, choć wiedziała, że zrobi się głośno.
+**Outis:** Niemożliwe! Każda suknia, która przechodzi przez moje ręce, jest owocem ogromnego trudu, ale pani strój bardziej niż jakikolwiek inny…
+**???:** Tutaj. Luźno.
+**???:** Schudłam. To nie twoja wina.
+**Outis:** Co…
+Outis w pośpiechu rozwinęła centymetr krawiecki i rzuciła się do niej.
+**Outis:** Naprawdę… No proszę. Czy pani ostatnio w ogóle je…
+**???:** Jeśli pytasz, czy jadłam te ohydne batoniki z krwi, twarde jak cegła, to oczywiście nawet ich nie tknęłam.
+**Outis:** …Cóż, dzięki temu suknia może nawet piękniej się prezentować.
+**Outis:** Ale co będzie, jeśli ta piękna twarz zupełnie się zapadnie?
+**???:** Za to ty odpowiadasz. Strojenie mnie to twoja robota.
+**???:** Może przygotujesz mi jakąś piękną maskę?
+**Outis:** …Ostatecznie można i tak.
+**Outis:** Prawdę mówiąc, kiedy pomyśleć o ostatnim posiłku, coraz trudniej sięgnąć po batonik z krwi…
+Mrucząc tak do siebie, Outis wspomina niedawną ‘ucztę’.
+Był to bowiem dla niej i dla jej Rodziny… pierwszy od bardzo dawna prawdziwy posiłek.
+Zwabili człowieka, który przyszedł do La Manchalandu jako gość…
+**Outis:** Kto by pomyślał, że nawet bez maski będę mogła nie budzić odrazy.
+**Outis:** Smak smakiem, ale najbardziej wstrząsające jest chyba to… że nawet nie pamiętam, jak mogliśmy to wszystko tak długo znosić.
+**???:** Tak… Było przyjemnie.
+**???:** Twoje krawieckie nożyce też po raz pierwszy od dawna napiły się krwi i urosły.
+**Outis:** Hu, hu, dzięki temu wciąż tak świetnie tną.
+Przez chwilę obie z przyjemnością wspominały ten sam dzień…
+po czym jednocześnie zacisnęły usta.
+**Outis:** Ojciec… zapewne nieprędko wróci.
+**Outis:** Z tej… przygody, na którą wyruszył po hełm.
+**???:** Cóż… ma przecież moc, o jakiej trudno nawet pomyśleć. Trudno przesądzać.
+**???:** Tyle że powiedział, że chce przeżyć przygodę jak człowiek, bez mocy Krwiopijcy…
+**Outis:** …Przynajmniej przez jakiś czas.
+**???:** Tak. A kiedy już wróci… sama wiesz.
 **Outis:** …
-Heavy silence fell upon them, but they both read in the eyes of one another a certain agreement.
-A certain agreement to enact a plan... a plan so terrifying, that they couldn't even bring themselves to speak of it.
+Między obiema zapadło ciężkie milczenie, ale ich oczy, gdy się spotkały, mówiły “tak”.
+Spojrzenia potwierdzające pewien plan, o którym strach było powiedzieć na głos… i postanowienie.
 
 ## P11112 — Wataha Heishou - Gałąź Mao
 
-One night in Hongyuan, brightly lit under its artificial light.
-The child's yellow eyes glimmer menacingly in the shadows as she stares down at the thief.
-**Outis** (*Wataha Heishou - Gałąź Mao*): Done running? It was embarrassing to watch.
-**Złodziej** (*???*): I knew that the Mao branch were supposed to be fast, but... this is...
-**Outis:** Did you really think you could outrun a hare? Foolish.
-The thief had snatched a rather important shipment as it was en route to the child's lord.
-She received the command to capture the thief a whole two hours after he'd already made off with the shipment, but...
-... it took her less than thirty minutes to catch up to him.
-The Backstreets of Hongyuan teems with a chaotic jumble of buildings, but to a Heishou like herself—who roamed its alleys nightly and fought in every corner of the District—it was easy to anticipate the thief’s escape route.
-**Outis:** I see that the Anamnaworm is still intact.
-There was a long and fat worm-like creature writhing in the thief's palm.
-It was a truly hideous thing, its surface slick and its body wriggling in an unnatural and unpleasant motion... but that wasn't the worst of it.
-The worst of it was its face.
-Its features are arranged like those of a human face—yet its sallow flesh hangs loose, its hollow eyes staring into the distant void. A monstrosity.
-Yet, the thief was holding this hideous thing as if it was the most precious thing in the world.
-**Outis:** I must cut off your head here and now for stealing an Anamnaworm made from a noble one...
-People from different regions, like the west or the south, might wonder what the purpose of this curious monstrosity might be...
-... but an Anamnaworm wasn't like any other grub.
-Anyone can gain the memories of the person who was used to make the grub by inserting it into their body,
-and even once they have been mutated into this worm-like form, they are counted as people, not tools.
-This particular Anamnaworm, currently held in the thief's palms, was created from someone of high prestige in Hongyuan with deep knowledge of the secrets of the family.
-Various familial secrets of the lord were preserved within it in the form of a memory...
-So letting a hostile candidate from a rival family obtain this Anamnaworm would amount to giving them a significant intelligence advantage.
-**Outis:** Explain what motivated you to steal the worm.
-Despite the thief's grave crimes, the child decided to ask what drove him to steal the worm.
-Not out of pity, of course.
-She was simply carrying out the will of her lord.
-Perhaps the thief saw the slimmest chance for life through the child's cold, cold words?
-He dropped to his knees and began to share a tearful tale of his own.
-**Złodziej:** I-I only needed some money, that's all.
-**Złodziej:** O-one of the other families approached me first, offering me enough riches to live the rest of my life without concern as long as I brought this to them.
-**Złodziej:** Please, I had no choice but to accept the offer. My mother is very sick, and, and with her old age—
-**Outis:** You lie. Do you take me, a beast of a Heishou Pack, for a fool?
-**Outis:** Your "sick and old" mother died three years ago.
-**Złodziej:** How do you already know so much about me...?
-**Outis:** Now, the truth.
-**Outis:** My lord has given you a way out of this hole you've dug yourself into, but know that the path is extremely narrow.
-**Outis:** Should you lie any further...
-The thief hesitated for a long time, sensing that he was likely walking on very thin ice.
+Noc w Hongyuan, wciąż jasna w sztucznym świetle, choć już zapadł zmrok.
+Outis, a jej żółte oczy płonęły złowrogim blaskiem, spoglądała z góry na bezczelnego złodzieja.
+**Outis** (*Wataha Heishou - Gałąź Mao*): Skończyłeś już tę żałosną bieganinę?
+**Złodziej** (*???*): Słyszałem, że Mao są szybcy, ale… to…
+**Outis:** Myślałeś, że takim ślimaczym krokiem uciekniesz zającowi… Głupiec.
+Złodziej przechwycił ważną przesyłkę, którą miał otrzymać jej pan, i zniknął.
+Rozkaz schwytania go dotarł do Outis dopiero dwie godziny po jego ucieczce, ale…
+jakby na przekór tej różnicy, dogonienie go zajęło jej niespełna pół godziny.
+Zaułki Hongyuan są splątane przez gęstą zabudowę, ale dla Heishou, który co noc toczy w Hongyuan ukryte walki, droga ucieczki tego człowieka była jak na dłoni.
+**Outis:** Robak jest cały.
+W garści złodzieja wije się długi, tłusty robak.
+Już śliska skóra i miękkie cielsko, które porusza się nienaturalnie, budzą odrazę…
+ale najstraszniejsza jest głowa tego stworzenia, zwanego Robakiem.
+Wygląda zupełnie jak ludzka, lecz skóra jest blada i obwisła, a zapadnięte oczodoły wpatrują się w pustkę, bez śladu ostrości. Potworność.
+A mimo to złodziej ostrożnie obejmował go obiema dłońmi, jakby trzymał drogocenny skarb.
+**Outis:** Za kradzież Robaka zrobionego z dostojnej osoby nawet natychmiastowe ścięcie byłoby karą w sam raz, ale…
+Mieszkańcy innych regionów, choćby zachodu czy południa, mogą się dziwić, co komu po jednym robaku, ale…
+Robak w rękach złodzieja nie jest zwyczajnym robakiem.
+To szczególny robak: kto umieści go w swoim ciele, posiądzie wspomnienia człowieka, z którego go zrobiono,
+i istota tak wyjątkowa, że bez względu na to, czy surowiec był szlachetny, czy podły, liczy się je nie jak przedmioty, lecz jak ludzi.
+A Robak, którego ukradł złodziej, był w dodatku cennością zrobioną z dostojnego mieszkańca Hongyuan, znającego wiele sekretów rodu.
+Zawarte w nim w postaci wspomnień byłyby rozmaite informacje o rodzie związane z panem, któremu służy Outis…
+A gdyby kandydat wrogiego rodu zdobył Robaka i umieścił go w sobie, pan Outis w mgnieniu oka zostałby ograbiony z wielu rodowych tajemnic.
+**Outis:** Wysłucham, czemu połakomiłeś się na Robaka.
+Mimo to Outis postanowiła najpierw zapytać o powody, zamiast od razu ściąć złodzieja.
+Nie z litości.
+Po prostu tego życzył sobie jej pan.
+Czyżby nawet w jej lodowatym tonie złodziej wyczytał szansę, którą dał mu wydający rozkazy?
+Natychmiast padł na kolana i żałosnym głosem zaczął opowiadać swoją historię.
+**Złodziej:** P-potrzebowałem tylko pieniędzy, ot co.
+**Złodziej:** I-inny ród obiecał, że jeśli tylko przyniosę mu Robaka, dostanę majątek, za który przeżyję do końca życia.
+**Złodziej:** Musiałem, by opiekować się chorą starą matką…
+**Outis:** Kłamstwo. Myślisz, że Heishou przyszedłby tu, nie sprawdziwszy nawet tego?
+**Outis:** Chora stara matka… Ha. Twoja matka zmarła już trzy lata temu.
+**Złodziej:** W tak krótkim czasie zdążyłaś…
+**Outis:** Mów szczerze.
+**Outis:** Lina, którą podał ci mój pan, nie jest zbyt długa.
+**Outis:** Jeśli będziesz dalej wydłużał język kłamstwami…
+Wobec jej stanowczości złodziej długo się wahał, nim wreszcie otworzył usta.
 **Złodziej:** …
-**Złodziej:** I... I was tired and scared of waiting for the Restructuring Days to come. That I might tumble down a hole I could never come back from.
-The buildings within Hongyuan shift after every set interval.
-The process is called 'restructuring', a redistribution of living spaces based on each individual's net worth.
-The poor are fated to live in their ever-shrinking homes, feeling unsafe even where they should feel the safest.
-It is unfortunate, yes... but to the child, a beast of a Heishou Pack, it mattered very little.
-**Outis:** So it was greed, after all.
-**Outis:** If that's all there was to it, then... we have nothing more to discuss.
-**Złodziej:** T-take a single step, or if I see signs of your heels transforming... I'm inserting the Anamnaworm into my ear!
-**Outis:** ... You must have a death wish. Those memories aren't for the faint of heart. Besides—
-**Złodziej:** W-wait, stop!!!
-**Outis:** No, we've talked enough.
-The sword hanging from the child's back began to shimmer with a sinister glow.
-The glyphs were inscribed onto the sword using Q Corp.'s technology, and they activate and bestow power when a specific trigger is met.
-And for this mission, the condition was... the Anamnaworm thief refusing her lord's mercy.
-The child unsheathes her sword as her feet begin to crack and twist, transforming into digitigrade limbs—strikingly similar to those of a hare. Standing on her toes alone, she braces to lunge at the thief.
-At this point, he realizes that his efforts were most likely for nothing. But as a last ditch effort, he leaped backward, and—
-**Złodziej:** Agh... Dammit!
-—hurriedly shoved the Anamnaworm into his ear.
-**Złodziej:** Guhhh...
-**Outis:** You can try inserting the Anamnaworm into your body... but I can get it back fully intact as long as I cut you down immediately.
-**Outis:** You seem to have missed that part.
-The child, who leaped forward in an explosive burst of speed, had killed the thief before he even had a chance to let out his final cry.
-Normally, if one lingers too much after inserting the Anamnaworm into their body, the grub would assimilate with the host, unable to be removed until the conditions prescribed upon its creation are met...
-... But the child managed to retrieve it without much trouble by killing the thief before the assimilation began.
-**Outis:** My next mission...
-The night is yet young for the child. There were more missions for her on the horizon.
-To live in Hongyuan is to be mired in a constant vortex of dark conspiracies and battles. And as a beast of a Heishou Pack, the child...
-... would have no rest and continue to hop between mission after mission bestowed upon her by her lord.
+**Złodziej:** Nie chciałem już żyć w ciągłym strachu, czy przy następnym Dniu Przebudowy nie spadnę na dno.
+Większość budynków w Hongyuan co jakiś czas się przemieszcza.
+To proces, który rozdziela przestrzeń na nowo, stosownie do majątku każdego mieszkańca.
+Przestrzeń, w której żyją biedni, będzie się stopniowo kurczyć, a we własnym domu, który powinien być schronieniem, nie zaznają spokoju.
+Przykra to historia, jeśli ktoś chce ją za taką uznać… ale do Outis, która jest Heishou, zdaje się wcale nie przemawiać.
+**Outis:** Czyli zaślepiła cię chciwość.
+**Outis:** Jeśli to wszystko… nasza rozmowa dobiega końca.
+**Złodziej:** J-jeśli podejdziesz albo zobaczę, że nogi ci się zmieniają… od razu włożę sobie tego Robaka do ucha!
+**Outis:** …Sam przyspieszasz swój koniec. To nie są wspomnienia, które zdołałbyś udźwignąć. Tym bardziej…
+**Złodziej:** Z-zaczekaj!!!
+**Outis:** Nie. Ta rozmowa już wystarczy.
+Nim złodziej skończył mówić, miecz zawieszony na plecach Outis zaczął lśnić złowieszczym blaskiem.
+Niesamowite znaki wyryte na mieczu dzięki technologii Q Corp. ujawniają pełnię mocy dopiero po spełnieniu określonego warunku.
+Warunkiem, by Outis mogła w tym zadaniu użyć mocy, było zapewne to, że złodziej Robaka odrzuci łaskę jej pana.
+Nogi Outis, która wymierzyła w niego miecz, w okamgnieniu wygięły się stawami do tyłu, jak u zająca, gotowe wystrzelić w stronę złodzieja…
+Złodziej, przeczuwając przyszłość, choć wiedział, że to na nic, z całych sił rzucił się do tyłu.
+**Złodziej:** Ghhh… Cholera!
+W ostateczności złodziej w pośpiechu wepchnął Robaka do ucha, ale…
+**Złodziej:** Khhh…
+**Outis:** Nawet jeśli Robak trafi do ciała, gdy odbierze się życie natychmiast… można go wyjąć całego, zanim zdąży się zespolić.
+**Outis:** Przeoczyłeś to.
+Outis skoczyła tak szybko, że złodziej zginął od jej miecza, nie zdążywszy nawet krzyknąć.
+Gdyby minęło jeszcze trochę czasu, Robak zespoliłby się z ciałem złodzieja… i żadnym sposobem nie dałoby się go wyjąć, dopóki nie spełniłby się warunek wyryty przy jego tworzeniu, ale…
+skoro odebrała mu życie przed zespoleniem, Outis bez trudu odzyskała Robaka.
+**Outis:** Następne zadanie…
+Ale jej noc nie kończy się na jednym zadaniu.
+W Hongyuan toczyło się mnóstwo ukrytych walk, a Outis, Heishou postawiona w ich samym środku…
+będzie wciąż skakać tam, dokąd wskaże kolejny rozkaz jej pana.
 
 ## P11113 — Poborca siłowy 3. klasy T Corp.
 
-Perhaps it was a mistake to have reflexively volunteered the moment he heard that a superior officer was looking for someone to drive her car.
-The Class 1 Collection Staff employee, who was fresh in the field... greeted his boss with the rigidity of a stone, his expression frozen with anxiety.
-Such panic was understandable, given that the first thing he heard the moment he opened the door was...
-**Outis** (*T Corp.*): Commence mission briefing. You have thirty seconds—keep it concise.
-**Poborca 1. klasy** (*T Corp.*): Thir...ty...
-**Outis:** If you don't have the competency for it, now's your time to fess up. I don't have the time to listen to you stutter through a half-baked briefing.
-... was something of incredibly high difficulty, something he never knew to be a part of his job description.
-The employee was anxious before the child, but... perhaps anxiety helped.
-Not a single social nicety to dress up the briefing came to mind; instead, his mind instantly wandered to the mission brief he had read over and over again today, and his mouth was on autopilot from that moment onward.
-**Poborca 1. klasy:** Three days ago, there was a break-in by a Backstreets Syndicate at a warehouse with a time vault, the ownership of which belongs to an individual by the surname Charlie, a high-ranking clerical staff member at the timepiece factory. With his thirty-four-hour days, Mister Charlie...
-He wasn't entirely familiar with the words coming out of his mouth.
-But it seems that the briefing's succinctness and clarity were up to the child's standards.
-**Outis:** Hm. Any chance they already managed to flee the scene after extracting the time vault from the warehouse?
-**Poborca 1. klasy:** Unlike U Corp.'s stasis preservation packaging, which advertises primarily based on completely static transportation, T Corp.'s time vaults boast their stationary preservative and management qualities based on internal time scale adjustments.
-**Poborca 1. klasy:** Given that the perpetrators are defaulters who are unable to make even their time tax payments, it can be assumed that they are still at the scene, having failed to procure a getaway method.
-**Poborca 1. klasy:** That is all.
-**Outis:** ... How long do you think I've had this car for?
-As the child was internally sighing with relief at completing that sudden extra assignment, the child surprises him with an odd question.
-The employee stares silently, not knowing what to say. The child continues with a slight smile.
-He was mentally preparing himself for the scolding of a lifetime for failing to answer such a 'simple' question, but...
-**Poborca 1. klasy:** ......
-**Outis:** I purchased it when I joined the ranks of the Class 2 Collection Staff. The first automotive vehicle I ever purchased here at T Corp.
-**Outis:** I had a feeling that, as I continued to put in serious, honest work here... one day, I would no longer be able to ride in a car with a roof.
-... the child has misunderstood the employee's nervous silence as nothing more than a show of deference and readiness to listen to the words of a senior officer.
-**Outis:** Do you understand what I am saying?
-**Poborca 1. klasy:** It's hard to get into a car with a tall top hat... and... I should think of my future...?
-**Outis:** I'll give you 85 out of 100 for that answer. What I'm saying is that if you intend to use your time, you must have a clear sight of your purpose.
-**Outis:** For someone born in T Corp., you have a halfway decent sense of color fashion. That pink necktie—not a bad choice.
-**Poborca 1. klasy:** Ma'am, this is, uhm—
-**Outis:** But it doesn't mesh very well with your shirt, which is sepia and deprived of color.
-The employee must've wanted to tell her that the necktie was a gift from his mother, who purchased this color necktie to celebrate his employment at T Corp.
-But the moment to correct the child had already passed; the rookie had no choice but to maintain his silence now.
-**Poborca 1. klasy:** Of course, ma'am.
-**Outis:** Giving a color to nothing else but your necktie—it only gives the impression that you're a half-measure kind of employee. It may have helped if you had colored your shirt as well.
-**Outis:** In other words, you are dressed like a common nouveau riche... A time waster.
-**Poborca 1. klasy:** I see, ma'am. I never knew my outfit could imply such a thing...!
-**Outis:** Next time, just don't wear any color.
-**Outis:** If you're heading to a function where being tidily dressed is important, be sure to color in your shirt as well.
-**Poborca 1. klasy:** I will... keep that in mind, ma'am.
-**Outis:** Hmph. I don't waste my time on worthless fools.
-**Outis:** So, I trust you will make the time I just spent on you worthwhile.
-And like she said, she never wastes time in pursuit of her goal.
-While the child has already accumulated a fair bit of time in her watch, she's always being chased by time.
-Pursued by the idea that... her 'time' is always approaching.
-**Poborca 1. klasy:** Yes, ma'am. I'll—and she's gone.
-She steps one foot into the warehouse...
-... and announces toward the hostiles before they have the time to react with a full sentence.
-That unnecessary chat with the employee, in whom she saw a smidgen of potential, was an investment. But to engage in an extended parlay with these Syndicate henchmen was an unwise use of her time.
-**Spanikowany pirat** (*???*): You...
-**Outis:** Thirty-one T Corp. Central Clock Tower seconds.
-**Outis:** That is how much time you have to present your defense. Let's get right to the point and avoid beating around the bush.
-It seemed that she managed to communicate her firm stance on the matter; the henchmen began to discuss their next course of action.
-"We should run", "let's surrender"...
-A multitude of opinions were offered, but this was a foregone conclusion.
-**Spanikowany pirat:** ... Don't forget the kind of shite we had to do to get this much time.
-**Zdeterminowany zbir** (*???*): Yeah... I ain't going back to the kind of life where I lose two bloody days a sleep.
-**Outis:** Five seconds have passed. You're wasting precious time.
-**Brutalny zbir** (*???*): What are you lot doin'?! Get 'er 'fore she gets reinforcements!
-The child could not help but grin at this rather predictable outcome.
-This foolish choice wasn't exactly what she hoped they'd go for...
-... but at least they were quick to act, which she did appreciate.
-**Outis:** The quickest and the wisest solution to the present predicament would have been to surrender.
-**Outis:** But don't you fret for missing the best option. Your preemptive attack...
-**Outis:** ... is certainly a wonderful, if second-best, option.
-**Outis:** Refusal to comply with collections logged. From *ThisMomentForth—%&!&@*
-**Spanikowany pirat:** What'd she just—
-Prismatic aura exudes from her briefly before fading away.
-She just stepped into a different time.
-**Zdeterminowany zbir:** ……
-In the blink of an eye, before they could even flinch a finger, five of the Syndicate henchmen almost simultaneously hit the ground.
-One of them hit himself with his own weapon, while some fell and hurt their heads.
-And one of them was hanging from the ceiling, and no one but the child knew how he got up there.
-The child was trying to use fear as her weapon, to compel them to surrender and end this battle early.
-**Spanikowany pirat:** W-wait! Let's talk. We can talk this out, can't we?
-**Spanikowany pirat:** Listen, I know that, by the way you're moving, you're spending too much time. Even for you.
-**Outis:** *OhIsThat#*%$YouThink?YetThisIsButTheEv@^#nceOfTheCompany'sFai&!InMe.*
-**Outis:** *INotice$YouFromEarlier,Look$##AroundLike#*^Idiot.*
-One of them tried talking to her, watching his comrades fall like blades of grass to a scythe, but...
-... the child already saw through his shallow trick. When she decelerated, there was something in her hand.
-**Outis:** Don't concern yourselves with buying time.
-**Outis:** Your contraband's right here.
-She shakes the small vault in her hands as if to flaunt—and as if on cue, bodies of the Syndicate henchmen who were searching the emptied box suddenly contort in all the wrong ways.
-They continue falling for what seems seconds, their bodies twisting left and right, up and down.
-Once the time in moratorium rushed back all at once, there was only a handful of them left standing.
-**Brutalny zbir:** ... We'll all be arrested at this rate. She takes the rest of our time, and we won't even get a chance to try anything like this again.
-**Brutalny zbir:** Remember the watches I handed out? Now's the time to activate them.
+Może błędem było to, że wyrwał się z ręką w górze, gdy usłyszał, że ktoś jest potrzebny, by poprowadzić samochód.
+Świeżo skierowany do pracy w terenie Poborca 1. klasy… stoi przed przełożoną z zastygłą twarzą, sztywny jak kij.
+Nic dziwnego, skoro ledwie otworzył drzwi auta, usłyszał…
+**Outis** (*T Corp.*): Trzydzieści sekund. Proszę o krótką odprawę z dzisiejszego zadania.
+**Poborca 1. klasy** (*T Corp.*): Trzydzie…
+**Outis:** Jeśli to dla ciebie za trudne, zamelduj od razu. Nie mam czasu słuchać żałosnej odprawy, w której się jąkasz.
+…dodatkowe zadanie o absurdalnym stopniu trudności.
+Pracownik był przy Outis spięty i roztrzęsiony, ale może właśnie dzięki temu?
+Nie przyszły mu do głowy ani ozdobniki, ani grzecznościowe formułki, więc od razu wyrecytował zarys dzisiejszego zadania, który przeczytał już do znudzenia.
+**Poborca 1. klasy:** Trzy dni temu pan Charlie, wysoki rangą urzędnik fabryki zegarków, stracił na rzecz Syndykatu z Zaułków magazyn, w którym zainstalował sejf czasowy. Pan Charlie przez trzydzieści cztery godziny na dobę…
+Pracownik sam nie był pewien, co właściwie mówi.
+Na szczęście… była to schludna odprawa, która mieściła się w normach Outis.
+**Outis:** Hm. A jeśli wynieśli z magazynu sam sejf czasowy i uciekli?
+**Poborca 1. klasy:** W odróżnieniu od skrzynek konserwujących U Corp. sejfy czasowe T Corp. jako główną zaletę reklamują nie transport w stanie zamrożonym, lecz konserwację i zarządzanie przez regulację czasu wewnątrz.
+**Poborca 1. klasy:** Sprawcy, którzy w nieskończoność odkładają nawet zapłatę podatku od czasu, cierpią na bezwzględny brak czasu… dlatego prawdopodobieństwo ucieczki jest niewielkie.
+**Poborca 1. klasy:** To wszystko.
+**Outis:** …Jak myślisz, od kiedy jeżdżę tym autem?
+Pracownik, który z trudem uporał się z dodatkowym zadaniem, dostał pytanie, którego intencji nie sposób było odgadnąć.
+Widząc, że milczy, nie wiedząc, co powiedzieć, Outis… uniosła kąciki ust i mówiła dalej.
+Pracownik pewnie się spinał, czy nie dostanie bury za to, że nie wie czegoś takiego, ale…
+**Poborca 1. klasy:** …
+**Outis:** Kupiłam je, kiedy zostałam Poborcą 2. klasy. Po długim namyśle. To był pierwszy samochód, jaki kupiłam w T Corp.
+**Outis:** Kiedy popracowałam trochę, coś mi zaświtało. Że jeśli będę pracować sumiennie, przyjdzie dzień, w którym nie będę mogła jeździć autem z dachem.
+…w oczach Outis jego milczenie urosło do rangi dobrych manier kogoś, kto umie wyczuć nastrój przełożonej, milczeć i słuchać.
+**Outis:** Zrozumiałeś, co mówię?
+**Poborca 1. klasy:** Z wysokim kapeluszem nie wsiądzie się do auta z dachem… i trzeba myśleć o przyszłości… Tak?
+**Outis:** Osiemdziesiąt pięć punktów. Ściśle mówiąc: jeśli chcesz wydawać czas, musisz mieć wyraźną wizję.
+**Outis:** Jak na kogoś z T Corp. masz niezłe oko do kolorów. Ten różowy krawat, barwa nie jest zła.
+**Poborca 1. klasy:** To jest, eee…
+**Outis:** Ale do tej koszuli, która straciła kolor i zżółkła… nie pasuje.
+Pracownik pewnie chciał powiedzieć, że ten kolorowy krawat kupiła mu matka w prezencie na rozpoczęcie pracy.
+Ale skoro przegapił właściwy moment, niewiele mu zostało do powiedzenia.
+**Poborca 1. klasy:** Rozumiem.
+**Outis:** Gdybyś nadał kolor także koszuli, to co innego, ale sam różowy krawat sprawia tylko wrażenie nieporadnej elegancji.
+**Outis:** Wyglądasz jak dorobkiewicz, jakich czasem widać na ulicy… Innymi słowy, zmarnowałeś czas.
+**Poborca 1. klasy:** Więc tak to wyglądało. Mój strój…!
+**Outis:** Następnym razem nie noś żadnych kolorów.
+**Outis:** A jeśli przyjdzie ci iść tam, gdzie trzeba się wystroić, nadaj kolor także koszuli, wtedy będzie na czym oko zawiesić.
+**Poborca 1. klasy:** Za… pamiętam.
+**Outis:** Hm. Nie marnuję czasu na ludzi bez wartości.
+**Outis:** Więc mam nadzieję, że czas, który przed chwilą wydałam, nie okaże się zmarnowany.
+Zgodnie ze swoimi słowami Outis nigdy nie trwoni czasu, gdy idzie o cel, który chce osiągnąć.
+Choć na jej zegarku uzbierało się już sporo czasu, wciąż goni ją czas.
+Wciąż myśli, że zbliża się jej… ‘kiedyś’.
+**Poborca 1. klasy:** Tak jest, to też zapamię… Poszła.
+W chwili, gdy postawiła stopę w magazynie…
+…Outis zaczęła ogłaszać komunikat, zanim zbiry w środku zdążyły sklecić choćby jedno zdanie.
+Jeśli dorzucanie zbędnych słów pracownikowi, w którym widać potencjał, było inwestycją… to długie rozmowy ze zbirami byłyby czystym trwonieniem czasu.
+**Spanikowany pirat** (*???*): Ty…
+**Outis:** Trzydzieści jeden sekund według centralnej wieży zegarowej T Corp.
+**Outis:** Jeśli macie czas na banalne sentymenty, w tym czasie zakończcie mowę obrończą.
+Zbiry chyba wyczuły tę stanowczość, bo zerkając na Outis, zaczęły się naradzać.
+Uciekajmy, poddajmy się.
+Padło wiele propozycji, ale było jasne, na czym się skończy.
+**Spanikowany pirat:** …Zapomniałeś, co zrobiliśmy, żeby zdobyć ten czas?
+**Zdeterminowany zbir** (*???*): No… Nie wrócę do życia, w którym kładziesz się spać, a budzisz po dwóch dniach.
+**Outis:** Minęło pięć sekund. Bezmyślnie wyrzucacie cenny czas.
+**Brutalny zbir** (*???*): Co tak stoicie? Jest sama, brać ją!
+Outis nie mogła powstrzymać uśmiechu na widok wniosku tak oczywistego, jak to tylko możliwe.
+Ich głupi wybór nie był najlepszym, na jaki liczyła.
+Ale to, że rzucili się na nią bez zwłoki, w zupełności jej odpowiadało.
+**Outis:** Najszybszym i najmądrzejszym rozwiązaniem byłoby poddanie się.
+**Outis:** Ale nie ma co za bardzo rozpaczać, że to nie najlepsze wyjście. Wybrany przez was atak z zaskoczenia…
+**Outis:** …wydaje mi się bardzo dobrym drugim wyborem.
+**Outis:** Odmowę poboru stwierdzono. Od tej chwili… %&!&@
+**Spanikowany pirat:** Co ona właśnie powiedzia…
+Wokół Outis rozbłysła feeria kolorów i zgasła.
+Znaczyło to, że Outis weszła w inny czas.
+**Zdeterminowany zbir:** …
+Pięciu zbirów padło, każdy na swój sposób, nie zdążywszy się ruszyć ani wydać ostatniego jęku.
+Jeden oberwał własną bronią, inny przewrócił się i mocno rozbił sobie głowę.
+Widok kompana, który w mgnieniu oka zawisł, dyndając, pod sufitem…
+…był pewnie planem Outis, by kosztem odrobiny więcej czasu wpoić im strach i szybko skończyć robotę.
+**Spanikowany pirat:** Z-zaczekaj! Pogadajmy. Załatwmy to rozmową.
+**Spanikowany pirat:** Jak się pożycza tyle czasu… to wiem, że i tobie nie ujdzie to na sucho.
+**Outis:** Bynajm#*%$zaufaniefirmy&!dowó@^#mnie.
+**Outis:** Odpocz$tkuwierci%##sięjakniez#gr#*^
+Kiedy kolejne zbiry padały jak muchy, jeden z nich próbował zagadać ją ugodowo, ale…
+…Outis przejrzała już ten oczywisty zamiar i przerwała przyspieszenie, trzymając coś w ręce.
+**Outis:** Nie musicie się tak starać grać na zwłokę.
+**Outis:** Bo rzecz, którą chcieliście wynieść, jest tutaj.
+Kiedy Outis potrząsnęła z dumą małym sejfem, jakby na sygnał ciała zbirów, które przetrząsały pustą już skrzynię, wygięły się pod najróżniejszymi kątami.
+Przez kilka sekund nie padały, tylko łamały się na boki albo w górę i w dół.
+Gdy zawieszony czas runął na nich naraz, w magazynie zostało na nogach tylko tylu, że dałoby się ich policzyć na palcach.
+**Brutalny zbir:** …Jak tak dalej pójdzie, wszystkich nas zgarną. Jak zabiorą nam cały czas, już nigdy nie spróbujemy czegoś takiego.
+**Brutalny zbir:** Wszyscy, włączyć zegarki, które rozdałem.
 **Outis:** …
-**Outis:** They're not standard-issue watches for Collectors.
-**Zdeterminowany zbir:** But that's—
-**Outis:** And it looks too thrown together to properly latch onto T Corp.'s timestream.
-**Zbir** (*???*): Dammit, activate them anyway!
-The child activated the watch on her waist without finishing her thought.
-Seeing that, the Syndicate henchmen hurriedly fumbled with their watches, doing the same.
-And once they perceived the hat falling from her head...
-... they realized that, at this very moment at least, they were living in the same time as the child's.
-**Zbir:** ... It works. It works! With this, we can take on a Collector, lads!
-**Outis:** ... I dropped my hat?
-The henchmen excitedly rushed at the child, but...
-**Outis:** Very good. If we're dealing with defaulters who can keep up with this much time... this should register positively on my performance review.
-**Brutalny zbir:** Exoskeleton? When'd she...?
-A piece of exoskeleton armor appeared in a blink, and clicked onto her upper arm.
-And with that, the staff she held began to separate and expand with a violent mechanical noise.
-**Outis:** Illegal inventions from unqualified individuals. Unregistered with the T Corp. Patents Agency, I assume?
-**Outis:** The acceleration was indeed impressive, but...
-**Brutalny zbir:** H...u...u...u...h...?...!
-**Outis:** ... your watches are defective. They've got no safeguards against time collection at all.
-The child's weapon siphoned the invisible time from their watches.
-The henchmen, who just had a large sum of time siphoned by the child, grew furious. Very, very slowly.
-The child took this chance to transform her staff once again.
-**Brutalny zbir:** N...o...o...o... Y...o...u... C...a...n...'t... D...o...
-**Outis:** There are many unforgivable crimes here at T Corp. But the most heinous of them all...
-**Outis:** ... is time trafficking. Organized time trafficking, smuggling rackets.
-**Outis:** And that's why a Violent Defaulter Collections Unit Staff member such as myself handles these cases.
-**Outis:** Acceleration ratio adjusted. Max activate collection mace.
-But they never got the chance to witness the final form of her weapon.
-Only a brief glimpse of the transforming weapon etched itself in their brains like a severed piece of film.
+**Outis:** To nie są zegarki, jakie wydaje się poborcom.
+**Zdeterminowany zbir:** Ale przecież to…
+**Outis:** A żeby przechwycić bieg czasu T Corp.… to już na pierwszy rzut oka konstrukcja jest prymitywna.
+**Zbir** (*???*): Kh, i tak włączcie!
+Zanim rozwiała wątpliwości, Outis położyła dłoń na zegarku u pasa…
+…a zbiry, widząc to, też gorączkowo przekręciły zegarki i przyspieszyły.
+I po tym, jak spadał kapelusz Outis, wyczuli…
+…że przynajmniej w tej chwili… żyją w tym samym czasie co ona.
+**Zbir:** …Działa. Działa! Z takim czasem rozprawimy się z tą poborczynią!
+**Outis:** …Spadł mi kapelusz?
+Zbiry, nie kryjąc radości, rozochocone rzuciły się na Outis, ale…
+**Outis:** Dobrze. Dłużnicy, którzy nadążają aż do tego tempa czasu, w zupełności podbiją mi wyniki.
+**Brutalny zbir:** Egzoszkielet? Kiedy ona…
+Egzoszkielet, który nie wiadomo kiedy się pojawił, okrył już górną część jej ramienia.
+W tej samej chwili laska w jej dłoni z gwałtownym, mechanicznym zgrzytem zaczęła się rozkładać i rozrastać.
+**Outis:** Nielegalny wynalazek, niezgłoszony do Agencji Patentowej T Corp. W dodatku zegarek zrobiony bez uprawnień.
+**Outis:** Przyspieszenie było nawet znośne, ale…
+**Brutalny zbir:** Ee… eee…!
+**Outis:** …to bubel, który w ogóle nie przewiduje poboru czasu.
+Choć nie było tego widać, czas uchodzący z zegarków zbirów wsączał się z szelestem w broń Outis.
+Ograbieni naraz z ogromnej ilości czasu, mogli tylko powoli zmieniać wyraz osłupienia w gniew…
+…a Outis, nie przepuszczając okazji, jeszcze raz zmieniła kształt laski.
+**Brutalny zbir:** Nie… mo… żesz…
+**Outis:** W T Corp. wiele rzeczy jest niewybaczalnych, ale jest jedna, którą uważam za najcięższą zbrodnię.
+**Outis:** Przemyt czasu… a wy jesteście właśnie tymi, którzy przemycają czas, i to w zorganizowanej grupie.
+**Outis:** Dlatego zajmuje się tym pobór siłowy.
+**Outis:** Regulacja współczynnika przyspieszenia. Buława poborcza, pełne rozłożenie.
+Ale zbiry nigdy nie zobaczyły, jak wygląda broń po przemianie.
+W ich pamięci został tylko jej środkowy etap, jak urwany kawałek taśmy filmowej.
 **Zbiry** (*???*): …
-Those struck by the child's mace can no longer move.
-Assigned task completed. The child crosses off an entry in her notepad, then—ah, and she's gone.
-What remains in the child's wake is the impending doom, slowly approaching from the delayed time.
-And there lies the hopeless future—or the lack thereof—of the criminal Syndicate.
+Zbiry trafione buławą Outis już się nie ruszają.
+Wyznaczone zadanie wykonane. Outis skreśla jedno słowo w notesie i… o, już jej nie ma.
+W magazynie, który opuściła bez żalu, została tylko powoli zbliżająca się zawieszona przeszłość.
+I chyba już tylko ponura przyszłość organizacji przestępczej, którą wkrótce zlikwidują.
 
 ## P11114 — Dowódca Zespołu 3 Awangardy Udjat LCA
 
@@ -777,7 +777,7 @@ There were many questions to be explored upon my return, but...
 ... at this moment, I had only one answer to mutter back into the radio.
 **Outis:** ... Understood.
 
-## P11115 — Dom Pająków: Piastun ze Środkowego Palca
+## P11115 — Dom Pająków: Ojciec Środkowego Palca
 
 **Outis** (*Ojciec Środkowego Palca*): Buddy...?
 **Outis:** Buddy, is that you? It's you, right?

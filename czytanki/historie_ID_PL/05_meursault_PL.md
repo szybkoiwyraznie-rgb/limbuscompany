@@ -207,7 +207,7 @@ Ale światło pełnego księżyca, który wzeszedł wysoko, było tak jasne, że
 że wyraźnie widać było miejsca obu mężczyzn i planszę, na której leżały białe i czarne kamienie.
 Lewy Kanclerz i jego przyboczny prowadzili nad ciężką partią go cichą, poufną rozmowę.
 **Lewy Kanclerz** (*S Corp.*): Wybacz. Zamyśliłem się.
-**Meursault** (*Ochroniarz*): Nic nie szkodzi. W tej partii nie liczymy czasu.
+**Meursault** (*Straż przyboczna*): Nic nie szkodzi. W tej partii nie liczymy czasu.
 **Lewy Kanclerz:** Ha, ha, ha.
 Starzec uśmiechnął się dobrotliwie.
 Potem długo, bez słowa, przesypywał w palcach czarne kamienie w miseczce.
@@ -402,257 +402,257 @@ Zbiry po prostu nie wiedziały,
 
 ## P10511 — Zachodnia Sekcja 3 Stowarzyszenia Cinq
 
-**Meursault** (*Zachodnia Sekcja 3 Stowarzyszenia Cinq*): A detailed answer to that question can be found on page thirty-five of Cinq Association's official promotion booklet.
-**Dziennikarka** (*???*): Uh huh... okay...
-**Meursault:** While I can verbally relay that information to you, consider that you are making use of your own precious time to conduct this interview; it is recommended that you ask questions that cannot be answered by external means.
-Why won't you just give me a straight answer so I can move on to the next question?
-So thought the interviewer as she bit her tongue to hold back that very question. She smiled awkwardly, tightly gripping onto her poor microphone.
-Any local—anyone who has even a passing interest in the Cinq, actually—would tell her that that's just his style, and the interviewer thought that she knew what to expect from interviewing someone like him.
-... But nothing could prepare her for just how intense he was.
-'I wish he was just playing things up for the show... But that's confidence in his eyes. He totally believes in everything he's saying.'
-As she scribbled in her notepad, the interviewer began to wrack her brain for what questions she could use to redirect this into a normal interview.
-**Dziennikarka:** Hm hm. Then let's move onto the next question.
-**Dziennikarka:** I've heard that you often broadcast or livestream yourself during work, Meursault...
-**Meursault:** That is a true statement, yes.
-**Dziennikarka:** Right. And I've watched a few edits of your streams before.
-**Meursault:** Ah, it would be preferable to rewatch the recording of my broadcasts instead of the 'edits'. I have watched several stream compilations of my broadcasts and determined that the various visual effects and exaggerated edits make it difficult to observe the form and the movement, both of which are of paramount importance—
-**Dziennikarka:** Ahaha! I see, I see!
-... This interviewer was infamous in the north for annoying her interviewees. In other, slightly more crass words, she was a chatterbox.
-She knew her own reputation, and was willing to run with it if it meant that she could get an even better interview out of her subjects, but...
-'This guy's way worse than I am..."
-The conflicted writing in her notepad was starting to slant from the sheer pressure.
-**Dziennikarka:** Hm, hm. Anyways, I wanted to ask what got you into the world of livestreaming.
-**Meursault:** Mm. That is a question that has been answered numerous times during my broadc—
-**Dziennikarka:** Yes, however!
+**Meursault** (*Zachodnia Sekcja 3 Stowarzyszenia Cinq*): Szczegółowa odpowiedź na to pytanie znajduje się na stronie 35 oficjalnej broszury promocyjnej Stowarzyszenia Cinq.
+**Dziennikarka** (*???*): Aha… tak…
+**Meursault:** Mogę osobiście przytoczyć całą jej treść, jednak skoro poświęca pani na ten wywiad swój cenny czas, zaleca się pytać o informacje niedostępne w innych źródłach.
+Wystarczyłoby krótko odpowiedzieć i można by przejść do następnego pytania.
+Dziennikarka, dusząc w sobie niewypowiedziane słowa i westchnienia, ściskała tylko kurczowo rączkę Bogu ducha winnego mikrofonu i uśmiechała się niezręcznie.
+Była przekonana, że dobrze zna ten jego styl, znany każdemu w okolicy - nie, każdemu, kto choć trochę interesuje się Stowarzyszeniem Cinq.
+Nie przypuszczała jednak, że na żywo będzie aż tak.
+‘Wolałabym, żeby to była poza na potrzeby nagrania, ale w tym pewnym siebie spojrzeniu nie ma ani krzty fałszu.’
+Notując to w notesie, dziennikarka głowiła się… jakie pytanie zadać, żeby nagranie wyszło normalnie.
+**Dziennikarka:** Ehem. W takim razie następne pytanie.
+**Dziennikarka:** Słyszałam, że pan, panie Meursault, w trakcie pracy często prowadzi własne transmisje na żywo…
+**Meursault:** Hm. To prawda.
+**Dziennikarka:** Taak, sama nieraz oglądałam zmontowane fragmenty.
+**Meursault:** W miarę możliwości zalecam oglądanie zapisu transmisji. Przejrzałem ostatnio filmy zmontowane z moich transmisji i stwierdzam, że przesada i krzykliwe efekty utrudniają dostrzeżenie najważniejszego, czyli dynamiki ruchu…
+**Dziennikarka:** Ahaha, rozumiem!
+…Dziennikarka słynie na północy jako jedna z najbardziej męczących dla rozmówców osób, czyli, mówiąc dosadnie, jako straszna gaduła.
+Sama o tym wie i uważa, że jeśli tylko powstanie dobry wywiad, krzywe spojrzenia może znieść, ale…
+‘Chyba pierwszy raz widzę kogoś gorszego ode mnie…’
+Chwiejne litery w notesie zdawały się przesiąknięte głęboką troską.
+**Dziennikarka:** Ehem. W każdym razie ciekawi mnie, co skłoniło pana do prowadzenia transmisji.
+**Meursault:** Hm, na to pytanie wielokrotnie odpowiadałem w trakcie transmisji…
+**Dziennikarka:** To nagranie!
 **Meursault:** …
-**Dziennikarka:** ... This particular recording is for viewers who are not necessarily familiar with the Cinq or you, Meursault. Ha ha.
-**Meursault:** ... I see, I did not think of that. My apologies.
-The child bowed politely, then began.
-**Meursault:** It began with the need for anonymous critiques of my form.
-**Meursault:** For reasons that I am unaware of... my colleagues within the Association seemed unwilling to make honest criticisms for me.
-The interviewer had a good idea why, but she did not show it. Instead, she grinned politely and held the microphone closer.
-**Meursault:** As expected, critiques from anonymous sources have been very beneficial to the improvement of my skills. Incidental benefits of this practice were—
-**Meursault:** ... Mm. This is quite the timely opportunity.
-The child stopped and looked to the side.
-**Pretendent do pojedynku** (*???*): Cinq Association West Section 3, Meursault. Didn't expect to see you this far up north.
-**Dziennikarka:** U-um, excuse me. What's going on?
-**Meursault:** Mm. I mentioned in passing in one of my broadcasts that I am going on an expedition in the northern regions. Thereafter, I received several, simultaneous challenges to a duel.
-**Meursault:** I made an appointment with all of them, scheduled to occur at the same time, for the sake of efficiency. However, it seems that I have underestimated the duration of this interview.
-**Dziennikarka:** ... Same here. Didn't think it'd go on for this long.
-**Meursault:** It may be wise to stop the recording for a moment. If you would like to analyze my form, then I refer you to my currently live broadcast.
-**Dziennikarka:** Oh...
-**Meursault:** The following scene may be too violent for a majority of your viewers, as you have stated earlier.
-With that, the child unsheathed his sword and raised it vertically in front of his eyes.
-**Meursault:** I believe that the Öufi Association has already notarized this activity.
-**Pretendent do pojedynku:** Yeah... This won't be a duel to the death. Let the one who allows the other's blade to touch their body first be the loser.
-**Meursault:** Very wise. Well, then.
-A moment of silence, then...
-... A gust of wind blasts the field, then... it was all over.
-The five challengers, who had been holding their swords just a moment ago, found their weapons clattering to the ground in the blink of an eye.
-Then blood, bright-red, suddenly spurted from various parts of their bodies.
-The first challenger, the wrist. The second, the thigh. The third, the torso.
-He had struck each of them in their vitals... or, to be more precise, at spots that were approximately a centimeter away from being fatal.
-**Dziennikarka:** I knew that the western Cinq specialized in focused attacks against their opponents' weaknesses, but this is something else...
-**Meursault:** It may be difficult for first-time viewers to follow my movement. Viewers who would prefer to review the video may re-watch this stream at a slower speed—
-The child muttered on as he wiped the blood off his sword, but the interviewer was barely listening.
-Or, perhaps, she realized that there was no need for her to listen anymore.
-This interviewer had already gotten her time's worth by watching that impressive duel in person; it would make for a hell of an article.
+**Dziennikarka:** …mogą obejrzeć osoby, które jeszcze nie znają dobrze Cinq albo pana, panie Meursault~ Ha, ha.
+**Meursault:** …Rozumiem. Nie przemyślałem tego. Przepraszam.
+Meursault skłonił się uprzejmie i powoli zaczął opowiadać.
+**Meursault:** Początkowo potrzebowałem anonimowej osoby, która precyzyjnie wskazywałaby błędy w dynamice moich ruchów.
+**Meursault:** Z niewiadomych przyczyn… członkowie Stowarzyszenia unikali ostrej krytyki pod moim adresem.
+Dziennikarka chyba domyślała się powodu, ale nie dała tego po sobie poznać; z wysiłkiem się uśmiechnęła i potrząsnęła mikrofonem.
+**Meursault:** Zgodnie z przewidywaniami anonimowa krytyka znacząco przyczyniła się do mojego rozwoju. Natomiast jako skutek uboczny…
+**Meursault:** Hm. Dobrze się składa.
+Meursault urwał, a jego wzrok powędrował w bok, tam, gdzie…
+**Pretendent** (*???*): Zachodnia Sekcja 3 Stowarzyszenia Cinq, Meursault. Nie śniło mi się, że zawędrujesz aż na północ.
+**Dziennikarka:** P-przepraszam… co się dzieje?
+**Meursault:** Hm. Gdy wspomniałem kiedyś na transmisji o delegacji na północ, wpłynęło wiele wyzwań na pojedynek.
+**Meursault:** Ze względu na efektywność umówiłem wszystkich na jeden termin. Nie przewidziałem jednak, że nagranie wciąż będzie trwało.
+**Dziennikarka:** …Ja też nie myślałam, że tak się przeciągnie.
+**Meursault:** Zalecam przerwać nagranie. Moja transmisja i tak trwa, więc w razie potrzeby proszę obejrzeć ją.
+**Dziennikarka:** Ach…
+**Meursault:** Jak pani wspomniała, z myślą o szerokim gronie widzów ten fragment może okazać się zbyt drastyczny.
+Po tych słowach Meursault dobył miecza i uniósł go pionowo przed oczami.
+**Meursault:** Ustalono, że poświadczenie Stowarzyszenia Öufi zostało już uzyskane.
+**Pretendent:** No… Nie mam ochoty umierać. Przegrywa ten, kogo dosięgnie ostrze.
+**Meursault:** Rozsądna decyzja. Zatem.
+Chwila ciszy, a potem…
+Ledwie zdawało się, że zerwał się wiatr, a już było po wszystkim.
+Pięciu ludzi stało z mieczami w dłoniach, lecz w okamgnieniu ich broń potoczyła się po ziemi.
+A z różnych miejsc na ciałach śmiałków, którzy rzucili wyzwanie, trysnęła szkarłatna krew.
+Nadgarstek pierwszego, udo drugiego, tułów trzeciego…
+Każdy w innym punkcie witalnym… a ściślej centymetr od niego.
+**Dziennikarka:** Słyszałam, że zachodni Cinq mają technikę uporczywego atakowania jednego punktu, ale to przecież…
+**Meursault:** Osobom oglądającym po raz pierwszy trudno będzie śledzić ruch. Zapis transmisji umożliwia odtwarzanie w zwolnionym tempie…
+Meursault, wycierając miecz, mówił coś jeszcze, ale jego głos już do dziennikarki nie docierał.
+Słuszniej byłoby powiedzieć, że nie czuła już takiej potrzeby.
+Zrozumiała bowiem, że z tego wywiadu - już dzięki temu jednemu widokowi - musi powstać niesamowity artykuł.
 
 ## P10512 — Capo IIII Wschodniego Kciuka
 
-**Meursault** (*Capo IIII Kciuka*): ... I understand that the room may be disorderly. But I insist that you sit anyway.
-Puffffff.
-Air rushes out of the leather chair. Its sound fills the empty, quiet room with its at once sophisticated and suffocating momentousness.
-At the center of it all is the child, sitting with one leg over the other in an overbearingly assured manner.
-The room is practically decorated with mutilated bodies and disturbingly thorough splatters of blood, but he does not seem to mind it one bit.
-**Meursault:** I trust you would find the present state of my office acceptable. The Thumb treats lessons in manners with utmost seriousness.
-**???:** I have heard the stories, indeed. I understand your request very well.
-**???:** Or perhaps... one might assume that this is also a prepared 'scene' drawn with intent.
-But the person sitting opposite of him also cannot be underestimated.
-She simply smiles before producing a small piece of paper as though she were sitting in a normal, average room that was not painted top to bottom with remnants of vicious violence.
-**Meursault:** ... Mm.
-**Meursault:** I did expect someone of higher station given the private one-to-one meeting request, but...
-**Meursault:** ... Allow me to treat you with better manners. It seems that your station deserves as much.
-**Meursault:** Apologies for my earlier effrontery, my lady. I am willing to self-mutilate according to The Thumb's rules of respect as much as you would like.
-The paper she handed him seemed to have been a business card of sorts; the child gently took it from her hand and placed it in a fancy, golden card-holder with reverent care.
-**???:** Well, it is of no interest to me whatever you would choose to do with yourself. But...
-**???:** ... I understand that stopping you would also cause you some undue trouble. Do as you will.
-**???:** Oh, actually. Fresh blood can really stain the clothes, unlike dried blood, so... I would prefer if you didn't engage in self-inflicted corporal punishments.
-**Meursault:** I am highly impressed by your lack of concern for the rigidity of hierarchy, and your considerate behavior befitting your nobility. You are someone deserving of proper respect indeed.
-**???:** It's nothing. Nothing compared to what I am about to ask of you.
-The child's words convey a deep, emotional gratitude, but his tone is flat and emotionless as a stone.
-And the person sitting opposite him speaks words that are gentle, but it is clear that they shroud certain inscrutable intents.
-In this bizarre juxtaposition, the person continued to explain a plan of sorts, and by the time she was wrapping up her elaboration, even the ever-stoic child could not help but furrow his brows at an almost-imperceptible angle.
-**Meursault:** ... While it may be discourteous, this is, after all, my office; I do not believe that my subsequent request would go against reason.
-**Meursault:** May I have your permission to light a cigar?
-**???:** I don't mind. It's obviously a very premium cigar rolled from fine leaves... it should smell fragrant enough.
-**Meursault:** Thank you. I appreciate your understanding, my lady.
-He trims off the tip of the cigar with a cutter, the sharp blade slicing through with ease. A smoldering, faint ember lights up at its end.
-The child puffs out a plume of smoke in an exhalation that was more like a deep sigh. The conversation continues.
-**Meursault:** So... to summarize your offer, you would like for me to serve the role of a clan member in this 'Family Hierarch war' of Hongyuan on the side of the Shi family.
-She nods wordlessly. The child continues.
-**Meursault:** And, if... the next Hierarch is not one from the Shi family, decapitate the Hierarch-to-be, and plummet Hongyuan into... chaos.
-**Meursault:** I am certain that my lady is discerning enough to understand that the ramifications of such an incident will inevitably spread beyond the political conflict between the families.
-**Meursault:** Your request is that we are to become the blast of firepower signaling the start to a Wing War. Please illuminate me if my assessment is incorrect.
-**???:** That is not what I said.
-**???:** But, even if such were the case, what about it? Or... don't tell me, is this too much for your organization to handle?
-... The child waits a moment before inhaling deeply from his cigar.
-**Meursault:** ... Puff.
-In that brief moment, the child most likely completed any and all calculations and simulations of what this situation entailed.
-**Meursault:** Your higher placement on the hierarchy does not grant you the right to say to my face whatever comes to your mind.
-**Meursault:** There is no such thing as 'too much' for The Thumb. Your statement has room to be interpreted as an expression of disrespect to the Syndicate itself.
-**Meursault:** And to do so would be to disrespect the esteemed underboss—meaning, to punish you would not go against the tenets of our organization.
-**Meursault:** I will now present before you an opportunity to claim that my interpretation was but a misunderstanding.
-**???:** ... Of course. Of course, it was but a simple misunderstanding.
-The child seems to have won this bout of subtle yet palpable psychological warfare.
-He managed to make the opponent's eyelids flinch, for the first time.
-**Meursault:** Very well. Then I will understand your proposition in a more literal manner.
-**Meursault:** Then... please, allow me to inquire about your... 'preparation' for the task at hand.
-And the child did not let this brief moment of weakness pass. Biting lightly onto his cigar, the child rose from his seat and grabbed a fistful of ammunition from his belt and placed them on the table between them.
-**Meursault:** We call them Tigermark Rounds(虎標彈). The City makes it rather difficult to make liberal use of ammunition, but these are quite special, even among them.
-**Meursault:** Not to mention the cost for my subordinates' propellant ammo.
-**Meursault:** In addition, I must also ask if you really are prepared to pay the price of letting *me* loose.
+**Meursault** (*Capo ⅠⅠⅠⅠ Kciuka*): …Jak widzisz, trochę tu nieporządnie, ale proszę, siadaj.
+Pfffuuu.
+Ciężkie zapadnięcie się wielkiej skórzanej sofy brzmi dostojnie, a zarazem tchnie duszącą grozą w tym głuchym pomieszczeniu.
+A w samym środku tego dźwięku Meursault zakłada nogę na nogę, jakby to było oczywiste.
+Jakby nie obchodziły go trupy porozrzucane dookoła ani plamy krwi, rozsmarowane wszędzie tak starannie, że aż pedantycznie.
+**Meursault:** Ufam, że wybaczysz bałagan. W Kciuku nauka dobrych manier jest ważna.
+**???:** Słyszałam to i owo, więc to żadna trudna prośba.
+**???:** Choć przychodzi mi też do głowy, że to może być zamierzona inscenizacja.
+Ale ta, która siedzi naprzeciwko, chyba też nie jest byle kim.
+Jakby ten upiorny wystrój nie robił na niej żadnego wrażenia, uśmiechnęła się tylko lekko, wyjęła zza pazuchy mały kartonik i mu go podała.
+**Meursault:** …Hm.
+**Meursault:** Skoro chciałaś rozmawiać ze mną w cztery oczy, przypuszczałem, że nie jesteś byle kim.
+**Meursault:** Będę się do pani zwracał z szacunkiem. Wygląda na to, że ma pani odpowiednią pozycję w hierarchii.
+**Meursault:** Przepraszam za dotychczasową poufałość. Jeśli wciąż jest pani urażona, okaleczę się zgodnie z obyczajem Kciuka w takim stopniu, jakiego pani zażąda.
+Kartonik okazał się chyba wizytówką, bo Meursault ostrożnie ujął go z powrotem i schował troskliwie do wytwornego złotego etui.
+**???:** Mnie tam wszystko jedno, co pan zrobi…
+**???:** Ale gdybym panu zabroniła, też miałby pan kłopot. Jak pan uważa.
+**???:** Ach, tylko że świeża krew, w przeciwieństwie do zaschniętej, potrafi poplamić ubranie… więc wolałabym, żeby obył się pan bez samobiczowania.
+**Meursault:** Robi na mnie wrażenie pani troskliwość w słowach i czynach, bez oglądania się na hierarchię. Zaiste, zasługuje pani na szacunek.
+**???:** Ależ skąd, to drobiazg w porównaniu z tym, o co zaraz poproszę.
+Meursault zdawał się wyrażać głęboką wdzięczność, ale ani w jego głosie, ani w twarzy nie dało się wyczuć żadnego uczucia…
+…a naprzeciwko niego ta druga, zawsze z chłodnym uśmiechem i wyrozumiałymi słowami, za którymi nie sposób było odgadnąć jej zamiarów.
+W tym dziwnym miejscu jej spokojny głos wykładał jakiś plan, a pod koniec nawet Meursault, który rzadko na cokolwiek reagował, lekko zmarszczył brwi.
+**Meursault:** …Może to nietakt, ale to mój gabinet, więc sądzę, że nie będzie to sprzeczne z zasadami.
+**Meursault:** Chciałbym zapalić. Czy pani pozwoli?
+**???:** Proszę bardzo. Wystarczy rzut oka, by poznać cygaro z najprzedniejszego liścia; najwyżej będzie pachnieć, a gorzej na pewno nie.
+**Meursault:** W takim razie dziękuję.
+Ostra gilotynka przecięła koniec grubego cygara, a nad nim powoli rozżarzył się tlący płomyczek.
+Meursault wypuścił długi wydech, prawie westchnienie, i rozmowa potoczyła się dalej.
+**Meursault:** Podsumowując pani słowa: chce pani, żebyśmy działali jako klan rodu Shi w ‘wojnie o schedę rodu’, która wkrótce wybuchnie w Hongyuan.
+Ona tylko bezgłośnie skinęła głową, więc Meursault mówił dalej.
+**Meursault:** A ponadto… jeśli głowa rodu nie zostanie wybrana z rodu Shi… mamy ściąć tego, kogo wybiorą, i pogrążyć Hongyuan… w chaosie.
+**Meursault:** Sądzę, że pani o tym wie, ale ta sprawa nie skończy się na zwykłej walce politycznej między rodami.
+**Meursault:** To tak, jakby kazała nam pani wystrzelić racę, która da sygnał do wojny Skrzydeł. Czyż nie?
+**???:** Nie powiedziałam tego wprost.
+**???:** Ale nawet jeśli, to co z tego? Chyba że… taka rzecz jest dla was nie do wykonania?
+…Zamiast od razu odpowiedzieć, Meursault odczekał chwilę i głęboko zaciągnął się cygarem.
+**Meursault:** …Fuu.
+Pewnie w tym jednym wdechu i wydechu zdążył już wszystko oszacować i przeliczyć.
+**Meursault:** To, że stoi pani w hierarchii wyżej ode mnie, nie znaczy, że wolno pani mówić, co się pani podoba.
+**Meursault:** Dla Kciuka nie istnieją rzeczy nie do wykonania. Pani słowa można też zrozumieć jako lekceważenie samej organizacji.
+**Meursault:** To zaś oznacza lekceważenie Underbossa. Gdybym od razu panią ukarał, nasz regulamin nie miałby nic przeciwko.
+**Meursault:** Daję pani sposobność potwierdzenia, że źle panią zrozumiałem.
+**???:** …Ależ oczywiście, to nieporozumienie.
+Tę wojnę nerwów wygrał chyba Meursault.
+Bo pierwszy raz drgnęła jej powieka.
+**Meursault:** Na razie przyjmę pani słowa dosłownie.
+**Meursault:** W takim razie… czy jest pani odpowiednio ‘przygotowana’?
+Meursault nie mógł przeoczyć tej oznaki. Przygryzając lekko cygaro, wstał, zgarnął z pasa garść gęsto zatkniętych nabojów i rozsypał je na stole.
+**Meursault:** Nazywamy je nabojami Tygrysiego Znaku. W Mieście naboje są drogie, to oczywiste, ale te kosztują znacznie więcej.
+**Meursault:** Do tego naboje miotające moich podwładnych, każdy z osobna wymaga nakładów.
+**Meursault:** Pytam, czy jest pani gotowa dorzucić do tego jeszcze cenę za to, żeby ‘ja’ mógł się wyszaleć.
 **???:** …
-**Meursault:** Be assured, however, that... once we are committed to a mission, we do make liberal use of ammunition. Take this into your consideration.
-**???:** Do you really think that the Shi family, one of the four great houses, has such a thing as monetary concerns?
-**Meursault:** That is not the concern that I am speaking of.
-**Meursault:** My concern is about how you, someone who's not even from the Shi family, can mobilize such a significant amount of capital.
-**???:** Fuhu, doesn't my business card clearly state the name of the Shi family?
-**Meursault:** It takes more than sitting around to earn the title of a Capo.
-**???:** ... Well, okay. But what of it?
-**???:** Must I actually be a part of the family to meddle in their affairs?
-**???:** I'm sure *you*, of all people, should know.
+**Meursault:** Uprzedzam od razu… kiedy już przystępuję do roboty, nie oszczędzam nabojów. Proszę to wziąć pod uwagę.
+**???:** Że też pan przypuszcza, iż ród Shi, jeden z czterech wielkich rodów, martwiłby się o pieniądze.
+**Meursault:** Nie o to się martwię.
+**Meursault:** Pytam, czy pani, która nie należy do rodu Shi, może obracać takimi środkami.
+**???:** Ho, ho. A przecież na wizytówce wyraźnie widnieje nazwisko Shi.
+**Meursault:** Tytułu Capo nie zdobywa się, siedząc na tyłku.
+**???:** …No cóż, a nawet jeśli, to co z tego?
+**???:** Żeby zajmować się ważnymi sprawami, wcale nie trzeba należeć do danego rodu.
+**???:** Pan… powinien to wiedzieć najlepiej.
 **Meursault:** …
-**???:** Ah, that blade... It has been forged into a rather fancy podao, hasn't it?
-**Meursault:** ... We will take the contract.
-**???:** Oh my. That's good news.
-**???:** I will send my underlings to share further details at a later date. Let us part this meeting for now.
-The child had clearly won that invisible fight, so...
-... what was it that turned the tables on him so easily?
-It is no surprise, of course.
-No one could've expected that she knew so much about the child, even down to his deepest secrets.
-Once the guest left, the office was silent again.
-Save for the sound of the child exhaling plumes upon plumes of smoke at a uniform interval.
-**Meursault:** She knows the origin of the Tiantui Star's blade.
-**Meursault:** Then... is she also a Pinky?
-**Meursault:** No. It is possible that someone of her station could have heard hints or vague tales about the Pinky.
-**Meursault:** ... It doesn't matter.
-**Meursault:** If someone is this close by, I suppose I shall encounter them when the stigma burns hot.
-**Meursault:** The Pinky cannot help but summon only those who are nearby.
-**Meursault:** Besides, this is good work for The Thumb, and... reasonable.
-**Meursault:** More than anything, however...
-**Meursault:** ... I think this will be fun. What a rare sense of anticipation.
-With clear, high-pitched noise of clinking metal, the spent bullet casings popped out of the child's blade.
-And a few seconds later, he lands.
-**Meursault:** 18 Tigermark rounds spent...
-The child sweeps his belt and contemplates.
-Contemplating if he should use the Savage Tigermark rounds, the powers of which are greater than the Tigermark rounds.
-Of course, simply changing to a different type of ammunition doesn't immediately make him stronger.
-The power of the Tiantui Star's Blade comes from the user, and his judgment call on when he must use which bullet.
-**Meursault:** The Jialan Guards(賈藍隊)...
-**Meursault:** So much for the protectors of the noble Jia family... They made for quite the disappointing task.
-The child probably didn't even have to use the Tigermark rounds to defeat them.
-But he reloaded the blade with Savage Tigermark rounds anyway.
-**Meursault:** ... If this is all the fun they have to offer, I suppose I must find entertainment in the freedom of getting to swing this blade with abandon.
-... The cost of his ammunition was coming from the client's pocket anyway. He would rather choose excitement over frugality.
-**Meursault:** For the sum that the client brought, the foes I have faced thus far have been so... tasteless. Perhaps she miscalculated.
-**Meursault:** If she did not, then—
-Something stops the child. He looks toward the sound of the footsteps approaching from a distance.
-The approaching footsteps belonged to a rather large group. The child instinctively sensed that...
-... *this* was the moment he was hired for.
-**Meursault:** Ah... they were running late.
-Does the child know, one wonders.
-**Meursault:** The ennui drove me to... relish this dance, for but a moment.
-That, unbeknownst to him, his lips were twisted into a grin.
+**???:** To ostrze… zmieniło się we wspaniałe podao.
+**Meursault:** …Przyjmuję zlecenie.
+**???:** Och, jak dobrze.
+**???:** Zatem… po szczegóły przyślę później kogoś z podwładnych, a my może już wstańmy.
+Wojnę nerwów wygrał przecież Meursault…
+Kiedy więc karta się odwróciła?
+Właściwie nic dziwnego.
+Nikt by się nie spodziewał, że ona zna nawet jego tajemnice.
+Kiedy gość wyszedł, w gabinecie znów zapadła cisza.
+Tylko co jakiś czas rozlegał się miarowy dźwięk wydmuchiwanego dymu, dochodzący od zasiedziałego w środku Meursaulta.
+**Meursault:** Zna pochodzenie ostrza Gwiazdy Odwrotu Niebios.
+**Meursault:** Czyżby więc… też Mały Palec?
+**Meursault:** Nie, ktoś o takiej pozycji… mógł, choć rzadko się to zdarza, zasłyszeć coś, co naprowadza na Mały Palec.
+**Meursault:** …Zresztą wszystko jedno.
+**Meursault:** Jeśli jest tak blisko, kiedyś, gdy piętno rozżarzy się do czerwoności, samo przez się dojdzie do spotkania.
+**Meursault:** Mały Palec, zwołując swoich, musi wzywać tych z najbliższej okolicy.
+**Meursault:** Dla Kciuka to też dobra robota… racjonalne.
+**Meursault:** A przede wszystkim…
+**Meursault:** Rzadka rzecz, mam przeczucie, że będzie przyjemnie.
+Z metalicznym brzękiem z ostrza Meursaulta wysypały się zużyte łuski.
+A po krótkiej chwili rozległ się odgłos jego lądowania.
+**Meursault:** Zużyte naboje Tygrysiego Znaku: 18…
+Meursault przesunął dłonią po pasie i nad czymś się zastanawiał.
+Pewnie nad tym, czy nie użyć nabojów Srogiego Tygrysiego Znaku, potężniejszych od zwykłych.
+Oczywiście sama zmiana naboju, choćby na potężniejszy, nikogo nie czyni nagle silniejszym.
+Bo siła ostrza Gwiazdy Odwrotu Niebios bierze się raczej z tego, w którym ułamku chwili podczas cięcia użyje się naboju.
+**Meursault:** Indygowa Gwardia Jia, tak to się nazywało?
+**Meursault:** Niby strzegą szacownego rodu Jia… a zadanie okazało się niezbyt trudne.
+Przy jego umiejętnościach pewnie wystarczyłyby naboje Tygrysiego Znaku, a może nawet samo machanie ostrzem.
+Mimo to Meursault wsunął naboje Srogiego Tygrysiego Znaku do magazynka przy ostrzu.
+**Meursault:** …Jeśli tylko tyle mają do zaoferowania, przyjemności trzeba raczej szukać w samym wymachiwaniu ostrzem.
+…Skoro i tak cały koszt nabojów pokrywa zleceniodawca, widać woli wybrać to, co przyjemniejsze.
+**Meursault:** Zleceniodawczyni przyniosła niemałą sumę, a przeciwnik jak na to dość mdły… Czyżby źle oszacowała wartość?
+**Meursault:** A jeśli nie…
+Meursault urwał w pół słowa i spojrzał w stronę kroków dochodzących z oddali.
+Nie były to kroki jednej czy dwóch osób i Meursault od razu wyczuł z atmosfery…
+…że naprawdę był potrzebny właśnie na tę chwilę.
+**Meursault:** Ach… spóźnili się.
+Czy Meursault o tym wiedział?
+**Meursault:** Znudziłem się… i na chwilę oddałem się zabawie.
+Że sam o tym nie wiedząc, uśmiechał się.
 
 ## P10513 — Książę La Manchalandu
 
-Sometimes, I dream.
-I dream of the burning confessional.
-Of the Kindreds' dismembered bodies and the crumbling rides of the amusement park.
-**???** (*Łowca Krwiopijców*): Die...! Filthy, disgusting beasts...
-**???:** Look, I've brought water! You need water to put out the fire burning your home to the ground, don't you? Too bad you're too scared to go anywhere near your own salvation... hah!
-Raiders yell at the top of their lungs as they trample our land.
-**???** (*Rodzina*): W-we... we wanted to live, too...!
-**???:** Do you have even an inkling of the suffering we'd endured day after day while your kind blissfully frolicked across La Manchaland...?
-My Family protests, their voices trembling with fear.
-Some beg for their lives, too.
-**???** (*Biuro Ognista Pięść*): Today... today's the day I finally reduce this damned place to a pile of ashes.
-**???:** Big sis... rest easy now. I'll get you that proper office building you'd always dreamed of.
-But my Family never survive this dream.
-Just as they failed to in the waking world.
-131 rounds of expeditions.
-79 attempts at arson, 21 attempts at hosing us down, 3 volleys of trebuchet strikes, 17 total counts of sniper shots and assassination attempts. And 10 all-out battles.
-671 Kindreds killed. 3,449 Bloodbags burned.
-Visions of this dream are as precise as the clarity of my memory. I recall them with the same vividness of that day, recalling the varied ways in which they were killed and the accompanying cries that became their last words.
-And I do nothing but witness it all from the Parade's vanguard.
-For the first time, the Parade comes to a stop, and my vantage point presents me with a vision of a massacre inflamed by mania...
-... which is reminiscent of the crowd of humans who once cheered happily at our Parade.
-So, standing still like a stone, I observe them.
-**Matka** (*Trzeci krewniak*): ... Meursault. Listen to me.
-... The dream is nearing its end.
-At this moment, with mere minutes separating this dream and the waking world, maman always grabs me by my shoulders and calls my name.
+Czasem mam sen.
+Płonący konfesjonał.
+Okrutnie ćwiartowani członkowie Rodziny i walące się karuzele.
+**???** (*Łowca Krwiopijców*): Po prostu… zdychajcie! Plugawe potwory…
+**???:** No, patrzcie… Woda, której tak się boicie! I co teraz? Żeby ugasić ten ogień, potrzebna wam przecież woda… Ha!
+Najeźdźcy, którzy stoją na tratowanej ziemi, wrzeszczą na całe gardło.
+**???** (*Rodzina*): My też, my też… chcieliśmy żyć…!
+**???:** Wiecie w ogóle, co znosiliśmy, kiedy wy chichotaliście, spacerując po La Manchalandzie…?
+Członkowie Rodziny drżącymi ze strachu głosami wyrzekają na swój los.
+Ktoś inny rozpaczliwie błaga o litość.
+**???** (*Biuro Ognista Pięść*): Wreszcie… mogę spalić całą tę przeklętą ziemię.
+**???:** Siostrzyczko… odpocznij teraz w spokoju. Ten porządny budynek, o którym tak marzyłaś… postawię ci go.
+Ale w tym śnie członkowie mojej Rodziny nigdy nie przeżywają.
+Tak jak nie przeżyli poza snem.
+Sto trzydzieści jeden wypraw obławy.
+Siedemdziesiąt dziewięć podpaleń i dwadzieścia dwa ataki wodą, trzy ostrzały z katapult i siedemnaście strzałów snajperskich i zamachów. I dziesięć otwartych bitew.
+Zginęło sześciuset siedemdziesięciu jeden członków Rodziny, spłonęło trzy tysiące czterysta czterdzieści cztery Bukłaki Krwi.
+Ponieważ pamiętam wszystko w całości, mój sen wyświetla wyraźnie, na jak różne sposoby umierali i jak gwałtownymi słowami wydawali ostatnie krzyki.
+Ja tylko patrzę na to z samego czoła parady.
+Widok z czoła marszu, który po raz pierwszy stanął, przypominał miejsce szału, ale…
+nie wydaje mi się zbyt odmienny od ludzi, którzy wiwatowali na widok parady.
+Dlatego nadal stoję bez ruchu i obserwuję ten widok.
+**Matka** (*Trzeci krewniak*): …Meursault, oprzytomnij.
+…Koniec snu.
+Zostawiając kilka minut zapasu, Matka zawsze chwyta mnie za ramiona i mówi.
 **Meursault** (*Czwarty krewniak*): …
-But I do not answer her.
-Because there is no "Meursault" in the procession. As that is the rule as written, I follow it.
-**Matka:** ... Haah. In moments like this, I begin to wonder how I understand so little of my own Child.
-**Księżniczka** (*La Manchaland*): ... O, noble Prince.
-**Meursault:** Have you aught to say, Princess?
-**Księżniczka:** We now stand upon the last vestiges of our kingdom. Those who are green with envy have looted and plundered our land bare.
-**Księżniczka:** You are the first prince. Its fate now lies solely in your hands; thus—
-**Meursault:** Are you suggesting that I flee, Princess?
-**Księżniczka:** What other recourse have I to suggest?
-**Meursault:** A royal prince must rightly stand his ground, no matter what is to come. He shall fight to the bitter end...
-**Matka:** ... I see. If that is your rule, then I suppose no words, regardless of its speaker, would sway you from here.
-**Księżniczka:** Allow me to rephrase that, noble Prince.
-**Księżniczka:** You are aware of the rule that this march must never stop, correct?
-**Meursault:** Indeed. For this is the endlessly, eternally blessed Carnival.
-**Księżniczka:** My Prince, you are the vanguard of the procession. Should you stop, you will reave it of its eternity.
-**Księżniczka:** Thus, I implore you to march on, dear Prince. March over the ruins of this kingdom and go forward—found a new kingdom, reborn and rewritten by your hands.
-**Meursault:** ... You mean...?
-**Księżniczka:** Become King, my Prince.
-**Meursault:** ... If that is your will, Princess, the fairest and the wisest of the kingdom, then...
-That was the new rule bestowed upon me.
-When the request behind a rule is reasonable, I carry it out—no more, no less.
-**Matka:** ... Live.
-I turn away from the lingering whisper of maman's last words. I feel the pressure of the Bloodfiend hierarchy, the very essence of which has infused my blood, intensify a degree higher—
-**Giermek** (*Czwarty krewniak*): O Third Kindred, now...
-**Meursault** (*Trzeci krewniak*): ... Mm.
-... Then, I wake.
-**Meursault:** Report.
-**Giermek:** We have marched to the halfway point of the economy class section, as per Your Majesty's command.
-**Giermek:** The procession's end is near... and so is the time for Your Majesty to join it at its rear.
-**Meursault:** Mm.
-As maman had commanded me, I fled La Manchaland to build my own kingdom.
-**Meursault:** How many new Bloodbags have we gained?
-**Giermek:** A total of six today and not one more. I have relayed that no more than that is to be made, as per Your Majesty's decree.
-**Giermek:** And... as the time for you to create a new Kindred is nigh, I have set aside a few prospective passengers who may receive that honor.
-**Meursault:** Well done. I commend your efforts.
-**Giermek:** ... Anything for the kingdom and the Family's prosperity.
-It was rather convenient how the rules perfectly dovetailed with instinct.
-The moment maman ceased to exist, my very instincts alerted to my ascension in the hierarchy.
-And with it, a sudden pressure sliced through me—the inescapable responsibility to propagate the Family, as I had no Children of my own.
-Indeed, I required a place where propagation of the Family was guaranteed, a furtive place that could hide our growth from foreign forces...
-... making it a most reasonable decision to hide myself within the WARP train to escape P Corp.
-No other place has so perfectly met the needs of my purpose, and none shall ever again.
-**Przerażony człowiek** (*???*): P-please, please don't kill me... Aagh!
-The squire leads me to a room with a passenger, who is terrified out of his mind.
-Terrified as he may be, and despite the considerable amount of time this train must have spent in stasis, there is a spark of life within him, desperately clawing to prolong its existence... And that makes him a prime candidate to join my Family.
-**Meursault:** You need not be afraid.
-**Meursault:** For I too, was once human.
-**Meursault:** Hm. However, considering the City's standards of what constitutes a human and what does not, I still belong in the former category. Therefore, upon adjusting the distinction to "before Bloodfiend characteristics became apparent" and "after"...
+Nie odpowiadam.
+Ponieważ w marszu nie ma Meursaulta. Taka jest ustalona reguła, więc ją wykonuję.
+**Matka:** …Haa. Choć to moje Dziecko, za każdym razem naprawdę nie umiem go zrozumieć.
+**Księżniczka** (*La Manchaland*): …Mój książę.
+**Meursault:** Czy księżniczka ma mi coś do powiedzenia?
+**Księżniczka:** Jak widzisz, najazd tych, którzy zazdrościli królestwu… sprowadził je na drogę zagłady.
+**Księżniczka:** Losy królestwa spoczywają teraz wyłącznie w twoich rękach, pierwszy książę, przeto…
+**Meursault:** Czyżby księżniczka namawiała mnie do ucieczki?
+**Księżniczka:** Cóż innego miałabym rzec?
+**Meursault:** Książę kraju powinien stawić czoła wrogom królestwa i walczyć do końca…
+**Matka:** …Tak. Skoro masz taką regułę, to tutaj nie drgniesz, cokolwiek kto powie.
+**Księżniczka:** Ujmę to inaczej, mój książę.
+**Księżniczka:** Wierzę, że dobrze znasz regułę, iż ten marsz… nie może ustać.
+**Meursault:** Bo to wieczny karnawał błogosławieństwa.
+**Księżniczka:** Ty, książę, jesteś na samym czele kolumny… Jeśli ty staniesz, ten pochód także utraci wieczność.
+**Księżniczka:** Idź więc dalej… ponad to królestwo, aż dotrzesz do królestwa, które sam spiszesz od nowa.
+**Meursault:** …To znaczy.
+**Księżniczka:** To znaczy, że masz zostać królem.
+**Meursault:** …Skoro taka jest wola księżniczki, najmądrzejszej i najpiękniejszej w królestwie.
+Była to nowa reguła, którą mi nadano.
+W tej prośbie nie było nic nierozsądnego, więc po prostu ją wykonuję.
+**Matka:** …Przeżyj.
+Kiedy czuję za plecami ostatni szept Matki, a wyryty we krwi porządek Krwiopijców w pewnej chwili uciska mnie mocniej, jakby wzniósł się o jeden stopień…
+**Giermek** (*Czwarty krewniak*): Trzeci krewniaku… Już…
+**Meursault** (*Trzeci krewniak*): …Hm.
+wreszcie budzę się ze snu.
+**Meursault:** Jakie postępy.
+**Giermek:** Zgodnie z rozkazem marsz doszedł do połowy drugiej klasy.
+**Giermek:** Wkrótce będzie koniec pochodu… nadszedł czas, by Najjaśniejszy Pan stanął na jego tyłach.
+**Meursault:** Hm.
+Zgodnie z rozkazem Matki porzuciłem La Manchaland, uciekłem i postanowiłem stworzyć własne królestwo.
+**Meursault:** Ilu przybyło Bukłaków Krwi?
+**Giermek:** Dziś łącznie sześciu. Przekazałem, zgodnie z poleceniem, by nie robić więcej.
+**Giermek:** Poza tym… nadszedł czas na stworzenie nowego krewniaka, więc wybrałem kilku pasażerów, którzy mogą być kandydatami.
+**Meursault:** Dobrze. Doceniam twój trud.
+**Giermek:** …Wszystko dla pomyślności królestwa i Rodziny.
+To dość wygodne, gdy reguły i instynkt są zgodne.
+W chwili, gdy Matka przestała istnieć, instynktownie poczułem, że wzrosła moja pozycja w hierarchii.
+Do tego nikt nie stał się jeszcze moim Dzieckiem, więc napadła mnie presja, że nie wolno mi zawieść w odrodzeniu Rodziny.
+Potrzebne było miejsce, gdzie z pewnością da się powiększać Rodzinę… a zarazem tak bezpieczne przed obcymi siłami, by tropiciele nie mogli go łatwo wykryć.
+…Ukrycie się w pociągu Warp, by wyrwać się spod P Corp., było najbardziej racjonalnym wyborem.
+Bo miejsca tak doskonale dopasowanego do celu nie było nigdy przedtem i nie będzie nigdy potem.
+**Przerażony człowiek** (*???*): Litości, litości… Hiii!
+Kiedy idę tam, dokąd prowadzi giermek, zastaję przerażonego pasażera.
+A jednak w pociągu, który musiał długo stać w bezruchu, wciąż zachował zmysły i nadal łaknie życia… To materiał wysokiej wartości na członka Rodziny.
+**Meursault:** Nie musisz się bać.
+**Meursault:** Ja także byłem kiedyś człowiekiem.
+**Meursault:** Hm. Według granicy, którą wyznacza Miasto, czy wciąż jestem człowiekiem? W takim razie przy podziale na czas przed nabyciem właściwości Krwiopijcy i po nim.
 **Przerażony człowiek:** …!
-**Meursault:** But to me, the human existence and the princely existence...
-**Meursault:** ... were indistinguishable from one another.
-**Meursault:** Thus, the same shall be true to thee.
-**Przerażony człowiek:** W-wait... what does that even mean?! That doesn't make any sense—!!!
-I do not wait for him to finish his reply and sink my teeth into his jugular.
-Warm blood... spreads to every corner of my body.
-Some may say that subjects of the King deserve to be heard. But that would be inefficient.
-I was given but two rules.
-One, the march must never end.
-Two, I must raise my kingdom.
-... And no more.
+**Meursault:** Dla mnie… czas, gdy byłem człowiekiem, i czas, gdy byłem księciem…
+**Meursault:** nie różniły się niczym.
+**Meursault:** Toteż i ty… taki się staniesz.
+**Przerażony człowiek:** Z-zaraz… co to ma znaczyć, przecież to bez sensu!!!
+Nie czekam na jego odpowiedź i po prostu wgryzam mu się w szyję.
+Czuję, jak ciepła, płynąca krew… rozchodzi się po całym moim ciele.
+Ktoś może powie, że należy słuchać, co mówią poddani królestwa, ale to nie byłoby efektywne.
+Reguły, które mi nadano, są tylko dwie.
+Nie zatrzymuj marszu.
+Stwórz swoje królestwo.
+…Tylko tyle.
 
 ## P10514 — Lobotomy E.G.O:: Hornet [Modyfikacja]
 
@@ -705,8 +705,8 @@ Two, I must raise my kingdom.
 **Meursault:** Reporting test results of conducting an interview near T-04-50's containment unit. While no variance in the interval between contraction and the late stage of infection has been observed, it can be said that the subject perceives the "Queen" at a relatively earlier point.
 **Meursault:** Recording an observation of note: the entity spoke through the victim immediately before eclosion, suggesting that it has the capability to seize the victim's nervous system.
 **Meursault:** And...
-**Ryōshū** (*Pracownik Zespołu Socjalnego*): Hey, Captain.
-**Meursault:** Mm.
+**Ryōshū** (*Agent Zespołu Socjalnego*): Hey, Captain.
+**Meursault:** Hm.
 **Ryōshū:** You know W.I.H.
 **Meursault:** Another containment breach.
 **Ryōshū:** Don't fault me, Captain.
@@ -720,7 +720,7 @@ Two, I must raise my kingdom.
 **Ryōshū:** Well... not that I mind. The more they laze about, the more opportunities for art appreciation time I get.
 **Meursault:** ... The Dusk Ordeal is still in progress. Search for other hallways to assist.
 **Ryōshū:** You're B.A.H. as always, Captain.
-**Meursault:** Mm.
+**Meursault:** Hm.
 **Meursault:** ... Welfare Team hallways are clear.
 **Meursault:** As for the interview subject's corpse— Hm.
 **Meursault:** ... It will be cremated alongside victim Jacob's cadaver.
@@ -751,7 +751,7 @@ The Docent has advised that I could perhaps use the desire to coil the ring twic
 Other points of feedback from the Docent were likewise executed without issue. I have watched 62 videos of dog fighting pits, paid 7 visits to the Fauvist animal conservatory, watched 71 documentaries on predatory animals, and spent 284 hours living alongside the primary material candidate. However, none of these advised activities has led to observable improvements in the evaluations of my work.
 The purpose of this assignment is to "feel" what it is to be Fauve (wild, beastly), to be impulsive in a way that only animals can.
 However, as the instruction manual did not include any references to how the aforementioned "feel" could be applied to artwork, I have been unable to identify a measurable means by which it may be translated to the physical medium.
-... Mm.
+…Hm.
 I have punctured the transfusion bag. Blood prepared for curatorial staging is leaking out.
 Revisiting these memories must have made me somewhat emotional—the touch of my fingertips has become too rough.
 In such a case, temporarily seal the perforation with a large gauze sheet. According to instructions, materials with this level of thinness require #21 ultrafine needles and 6-times-delaminated nerve fiber thread to handle.
@@ -777,7 +777,7 @@ My submissions have consistently scored a series of B-, which can evince that th
 ... However...
 ... I have been unable to address the feedback that my work "lacks punch," which is an evaluation that has little to do with the artwork's functionalities.
 Just what am I supposed to—
-Mm.
+Hm.
 Injection needles inside the helmet have been activated.
 The paint enters my bloodstream, reinforcing the connection between me and my work,
 and myofibers—the material used to carefully construct the artwork's interior—firmly wrap around my hand, allowing me to wield this tool as if it were a part of me.

@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ty… jesteś jednym z dzieci rodu Shi.",
+      "kr_sha256": "963c14c1adab2e8dfa5fe6d47238d0a0ba0c6f17969238d9f7df055cbf65f96a",
+      "en_sha256": "9ebf36f64777a78bf0c78e063d665ddf4d3f30b8d7351a261e347b36c0f44ed8"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Bo o tym nie mówi się tak, jakby się żartowało.",
+      "kr_sha256": "546f2f97d02cb734c6bf4ea4fbb2fb99c7ba6518ba95c8fbd6c584449d13e60d",
+      "en_sha256": "02d632a07da5df728c6fd1b9578e44c3646e468b8e5b2c910befc1d580df51f8"
+    },
+    "dataList[id=11].content": {
+      "pl": "Twoich krewnych podejrzewa się o zdradę Daguanyuan. Jeśli to nieprawda, wkrótce ich wypuszczą.",
+      "kr_sha256": "89920bbe8eb971c91f369e94cf759c3eb7b429ed045776a6b675efaf9ad5a0fc",
+      "en_sha256": "dd799ff2fcd6832e39b8de4241e576f785e9f4a3bb70b2f735142b4cba2248b7"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tsk, tak mówisz, a i tak wszystkich uznacie za winnych, nie? Areszt też schowaliście gdzieś w Hongyuan, więc rodzina nie może nawet ich odwiedzić!",
+      "kr_sha256": "a42589738e0d9eecfab2bd06ad695489821f47a395647eab12b929aa3d818bc6",
+      "en_sha256": "cf2d4179bba5ec2154e8af72f3a6167bdf090535888c5927173a660ce8e3d125"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nikt go nie schował. Wszystkie cele w Hongyuan od dawna są zaprojektowane tak, żeby co jakiś czas zmieniały położenie.",
+      "kr_sha256": "1e1e3bd4fdb1ed9d5d2c6a768e037658c10484d641d526befb0b45b79302535f",
+      "en_sha256": "5988d358463004748df57c1e5b2dd00fb8c91e0e04fa7cce6d0eefd48c666191"
+    },
+    "dataList[id=14].content": {
+      "pl": "Sama przyznaję… że taki projekt łatwo może wywołać nieporozumienie. No, pewnie chodziło o to, żeby zapobiegać ucieczkom.",
+      "kr_sha256": "9866d1604c389c8a1ce27e761178d48f87fb2d9354abe9c894ec6e67d1870404",
+      "en_sha256": "be4aa8dccd9391115a7b3d7c6e4ee78c03d8894b822b43c25cf81d4629be29dd"
+    },
+    "dataList[id=15].content": {
+      "pl": "Rozpracowałam już większość tej konstrukcji, więc niedługo przerobię ją tak, żeby cele tymczasowo aresztowanych miały stałe miejsce.",
+      "kr_sha256": "358f8e3cc7d12faaac0303f1529c91c4083ec6c42683729d34cf247b1b584dac",
+      "en_sha256": "f515aa5908e732f1744d397f23c22616fead323653958104697063b8cd0a9035"
+    },
+    "dataList[id=16].content": {
+      "pl": "…Serio? Skąd ty takie…",
+      "kr_sha256": "1b13d8e22b14ef1472c0a354aa3d9e99d3440bbc98586a59b0711579abe8d0e0",
+      "en_sha256": "ad93922210b2b7dff3d0e55ede59525c07aa32609b0d50256e1ac5c6d5752967"
+    },
+    "dataList[id=17].content": {
+      "pl": "Trafiłam na dobre lekcje.",
+      "kr_sha256": "de56928d136b1a0f8074e0f3d605f6a7c2e8d0d006d83724c43eb7e9db97fe1f",
+      "en_sha256": "ed45e9b7417bd2b5d97a35fdd5024b830a0391b5de96f1c828dc63e5932078ed"
+    },
+    "dataList[id=18].content": {
+      "pl": "Dzięki nim mogłam też trochę spojrzeć na siebie.",
+      "kr_sha256": "4fd351e0551c0ba0a7762deec65ed3529343b50a2c4dcc752d57acb931c92a6a",
+      "en_sha256": "1e024a98c54302a3255232cbcfab7c0473196ccd65016e253cbd8b8876a0d205"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ty… trochę się zmieniłaś.",
+      "kr_sha256": "cef56c3e29979847289ab00879250f7542634c75e680baef398437063fcbf328",
+      "en_sha256": "d2bdabf3453e629509e138a23480c55d57025e250ee3aeaf8eaed8308fe60e92"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Hmf! I tak żałowałem, że nie trafiłem na ciebie w wojnie o schedę rodu. Świetnie się składa.",
+      "kr_sha256": "dd7123ba14b97dc4b06ff51f81fc325a467ee90bec5f85bb593795bc5aba90d5",
+      "en_sha256": "46fe1a65d90c4c4396d736b8ef1c00192775dea17b4799c4e21f39709d496707"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ale ja też mam swoje stanowisko… Nie licz na to, że cię oszczędzę!",
+      "kr_sha256": "5e39082287fca6a249edd774a3731d9c853ba2b91a232be41329dee872f75dd9",
+      "en_sha256": "db5fb2647172d32646948ae85057a4743a818b4580b4754f73eb4c93263d9c80"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tym lepiej.",
+      "kr_sha256": "fb3ee81a626f8e0febb821cea7e228fa328f5b3b525c4a421e2ac6868c8a6071",
+      "en_sha256": "1a56e875461526676814b72e6721c1cbe544ae35f1ac85b93181854cd3a67617"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wielcy Fikserzy podobno mawiali… że zwycięstwo zdobyte w nieuczciwej walce przynosi tylko gwizdy!",
+      "kr_sha256": "a5ea09a6b49307eaacfaf96f555562f9deeaa9bf4d415d46819b7bdda3e73090",
+      "en_sha256": "2c573a3a5c639976ab0a1b17296c0def78803439f16d84261aaa427254f78ff0"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gdybym cię wtedy dorwał…",
+      "kr_sha256": "35fbd9492447affcddc740deb98923642db4ef21379ba0e7db2b45b6ab0eab4f",
+      "en_sha256": "77ad80abf9dbb1393470cc608516b22016a040dfb4c9e267d52120e6ef18e81b"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mówisz, jakbyś miał do mnie jakąś urazę, a nie przyszedł na sparing. Czemu?",
+      "kr_sha256": "44be9fb82ce086815d801ed49b029a1d17dd7790a47e1e962e1dbab10f9904ec",
+      "en_sha256": "35d3a0f23a3be77aa14ead218a674ca87ce82a9b645921a08b13ee6fda633501"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wydaje ci się, wydaje~ Za co miałbym mieć do ciebie żal?",
+      "kr_sha256": "ffd42648245dd132899bd13483314281d75256f0d290fcc1b44f191f4bf00455",
+      "en_sha256": "d892e68fd4414b46c13d32d41ba28fb87669609e76007e491d02b93a72fb8222"
+    },
+    "dataList[id=5].content": {
+      "pl": "Wynik wojny o schedę rodu jest jasny, a wszystkich zamieszanych w ten zamęt drobiazgowo przesłuchują.",
+      "kr_sha256": "2d756af4883b553aef9d1f219455de1c72c83d71724802e58e2b8f1d2570fe8f",
+      "en_sha256": "89417fcb12074c7b7963f5849bd4d5597b808558085956104e808727e68ce9d8"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dzięki temu połowę mojej rodziny zabrali i zrobiło się bardzo przestronnie… Powinienem ci raczej dziękować. Nie?",
+      "kr_sha256": "062a647eeddbed6b01558ab60c1e0b3dedc0b2a95d16bd36556e45c2ca6b9bbd",
+      "en_sha256": "9a0dd359969adae898ff4f4e0f38051adb8b467cd71ad9c5be17ea0b8e0cee8c"
+    },
+    "dataList[id=7].content": {
+      "pl": "No to czemu nie wypowiesz rodowi Shi otwarcie wojny? Wygodniej niż wsadzać po kolei wszystkich, których nie lubisz, nie?",
+      "kr_sha256": "27cfb0d43cd30f35dc49fb4ad15eea529e97409c5e49fbe9a2448a5b994ebe69",
+      "en_sha256": "79efda881b72a13abf3e53ae02c8e6ee936b7ab9394e9f45c5d78667b5f45001"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie mów tak lekko o wojnie.",
+      "kr_sha256": "61a0eb18e51ed83d924f2f45a1b509299d8acb516d73eddff99b64392251feda",
+      "en_sha256": "ffdecd15e79ed12ed9121261ab3f27970823c82936b4c603538a6f04e3e0c8f7"
+    },
+    "dataList[id=9].content": {
+      "pl": "C-co? Co to za poważna mina nagle…",
+      "kr_sha256": "d003b2707a047d530e4948d22f3c91b705c3573cfde67439038cfd6749334f27",
+      "en_sha256": "64522d1583415004ea816c985e5041f9a8ef0374eb7b5c509d2b7b6fd5fd58df"
+    }
+  }
+}

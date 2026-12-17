@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "A potem…",
+      "kr_sha256": "11186392a7228c1e8726e515d123a4dd122030f9bbabafb70f0830569e6ce98a",
+      "en_sha256": "561a78ca1f748334157e86304f4775931f7faee240345112deb7c2308d333bed"
+    },
+    "dataList[id=1].content": {
+      "pl": "Chwila.",
+      "kr_sha256": "cf320d0747153955dcc3517a0ba119101cf4b5719ff2d3920afd7a5d0bc41c43",
+      "en_sha256": "b0c879abe018f5ce14617021b5cf0452b6ddeba1b8f0da2382bed52c872bbca0"
+    },
+    "dataList[id=2].content": {
+      "pl": "Na zewnątrz coś się dzieje.",
+      "kr_sha256": "14849eb86282c1b2fba3dff107fcf7d539657e46ffa63b0e7ff2686922129906",
+      "en_sha256": "0b9d2238d80288ea118a655f71f29049fcbe72ac75d4502f035b071b23391162"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ledwie Saude urwała, rozległ się nagły pisk; najwyraźniej w środku zamontowano głośnik.",
+      "kr_sha256": "aaf602f517749de73a89ece4134de1c1c1102b81689cfd6d6c38ef3fabf3c167",
+      "en_sha256": "46e715e07d9a8137fc51ca1bd69a9f99668e7d8896b520d2f4add5228a29d8ba"
+    },
+    "dataList[id=4].content": {
+      "pl": "N-napad!",
+      "kr_sha256": "ebeb257a787a8a336346f67a66eecb8338f7070c8b74341a851f5fcdb96e5f74",
+      "en_sha256": "b0035b1616ad4e682f1e5cd3e552dd7a98d44cd0222fe99a5adb5c065ad9c594"
+    },
+    "dataList[id=5].content": {
+      "pl": "Hm~ Tak gładko szło, że aż dziw. Najwyraźniej jest sporo kandydatów, którzy chcieliby państwu przeszkodzić.",
+      "kr_sha256": "460d9318db43d1f5288778182b20a9f14b27499cee2e59bd3689e15550b73622",
+      "en_sha256": "f9d2172aaa911b43fe1379bdc1dd44abda125326db082713e4db625c47e5ed80"
+    },
+    "dataList[id=6].content": {
+      "pl": "<Mnie to już nawet nie dziwi…>",
+      "kr_sha256": "0fdfa97f170278e9a26c2d77f9e1f52921971fd3b3503af3e52f925320f7970e",
+      "en_sha256": "191f225f9b7ce556f2caccd3b8384ef13fc0459b1356bb51a66ff8d86096f2a2"
+    }
+  }
+}

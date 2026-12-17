@@ -1,9 +1,169 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dawno nie byłem w domu strachów… Myślałem, że jak znów przyjdę, to z rodziną… a tu sam…",
+      "kr_sha256": "2a4f1be4b20c4d7a9a139ae7ab1ac0aab665389a73b2be519425537d7c4b4eb0",
+      "en_sha256": "26bd982b6768b572b01904019c5e98183636ee8f96051dca21900a784131ce71"
+    },
+    "dataList[id=10].content": {
+      "pl": "Trzsz… trzsz…",
+      "kr_sha256": "5ed3b25f511dd685cd6afce8703e549555732d119898b6716ad7d7e6c5d012dd",
+      "en_sha256": "1a36908bdec2386affad420209f5cd06d0c6f5bff34b83ab02b8e9281d362f8a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Drodzy goście, serdecznie witamy w Haunted: Bloody Mary.",
+      "kr_sha256": "628ca32049eabbf84b1413bfc786b03bf497c69d737f44ae0495ef52c9ec275f",
+      "en_sha256": "92406c30ecbf22ce56abbcfd02a12e14b29b1c7e892355791e6f7c978ee2d21e"
+    },
+    "dataList[id=12].content": {
+      "pl": "Portret, z którego dobiegał głos, był w połowie rozdarty.",
+      "kr_sha256": "c642f493297ee1fe653b0c71e4540926be83c3202005d6f3291cc91603a0ad4e",
+      "en_sha256": "d35562b17f62b9e33aa43c9117eab424a2122e3f858646308847d720b2e9cc31"
+    },
+    "dataList[id=13].content": {
+      "pl": "Sądząc po tym, co z niego zostało, miał chyba przedstawiać króla tego zamku… taki był zamysł.",
+      "kr_sha256": "0d0d993d1718f602c678cfd72823a335a4a0d19d01a8bfb31977ffa286458fb7",
+      "en_sha256": "e139e4082e00b996a40e7ceb6ab0f219c0664b59485c9b9b579717c71beed4b1"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Wszystko zniszczone.",
+      "kr_sha256": "328a8fe81f11cdf08761cca11fb5b059b7903aa2460ab15eb5b3230ad8579d51",
+      "en_sha256": "6a4d2a81d6787187dab2495b47c7d44b93d7bef756de739dc4e1d9c61f842707"
+    },
+    "dataList[id=15].content": {
+      "pl": "Z kształtu rozdarcia wynika, że płótno przecięto celowo, zanim tu zawisło.",
+      "kr_sha256": "4a0340704249780f9c42f61aa192ce6507cfa13a1e9c6bde12533a82c53e6ed6",
+      "en_sha256": "fbaf513c2e22ad2253723bd616976c2b21939e099d54f1bd98733365aeaf9306"
+    },
+    "dataList[id=16].content": {
+      "pl": "Oto stary zamek królestwa, które dziś leży w ruinie, choć niegdyś przeżywało wspaniały rozkwit.",
+      "kr_sha256": "856bf94700952b23df32e33fdd1548c60c32eda40a69a1c57719852fa3531319",
+      "en_sha256": "312cae1edfd9fe15bae7cd3a995add08f59db21343b724f51fb831515d3caa87"
+    },
+    "dataList[id=17].content": {
+      "pl": "Waszym zadaniem będzie zbadać każdy zakamarek zamku i odkryć tajemnice dawnego królestwa.",
+      "kr_sha256": "2fbf825280f8bb62926dd946b3500c614e9a9e02150e6ba0618717a0a3d37109",
+      "en_sha256": "6e46ad2b3db08a8781453928a8e3b0c73be35a0c7856e2aac53052bca330af76"
+    },
+    "dataList[id=18].content": {
+      "pl": "Znajdziecie tu wiele urządzeń, które mogą przestraszyć, dlatego osoby o słabym sercu lub nerwach powinny może raz jeszcze przemyśleć udział w wyprawie.",
+      "kr_sha256": "a358e32814bfd41fa922c106656bcf3100a97a0e0f58e6e5de932d011822e86e",
+      "en_sha256": "d2f5e718eb47d2e5f123fcd75dfbf5b9a403dc4b2977aea89f737b6f8324b1d5"
+    },
+    "dataList[id=19].content": {
+      "pl": "No to słyszeliście.",
+      "kr_sha256": "9064fb5744f781b30fe3fa1c9d6d4aa4af84c5afc61a9ffa26d8fd59153d1adc",
+      "en_sha256": "bd38d0d633c8ee5bf50b1fff4bc125c0386c9bab6320f2326f7083db06d1b512"
+    },
+    "dataList[id=1].content": {
+      "pl": "Sam? No wiesz, przykro słuchać… Przecież przyszedłeś z kolegami~",
+      "kr_sha256": "be19a52a8b68e5ee20998b34bb5ea0bac0c81710ff4229f03bd30b734a97dd48",
+      "en_sha256": "dc424f6a5f08a1d6b0040069c225cbb7fa35792de492ef6002fd64344a53d169"
+    },
+    "dataList[id=20].content": {
+      "pl": "J-j-j-ja się takich rzeczy nie lękam!",
+      "kr_sha256": "cf955613477e733f0cce127ac9cfad7b432e230faca4f91208792d301af6dba0",
+      "en_sha256": "750f19669e7ea36b5c5ce131a89e2ea52eb86f8dd68822df4caae0e2aa57da49"
+    },
+    "dataList[id=21].content": {
+      "pl": "Au, jak pani tak mocno ściska, to boli, pani Don Quixote… Proszę puścić moje ramię…",
+      "kr_sha256": "d314075adfa5933455dc681f310684fe679a7c90c3fa9abb49a49c4b34a5372a",
+      "en_sha256": "5a59158c28ec19bf888baef24d8942e201674c6015c8302227d6249fba566ebe"
+    },
+    "dataList[id=22].content": {
+      "pl": "Hm? Jaśnie panienko Sancho, jeśli ma panienka coś do powiedzenia, proszę podejść bliżej…",
+      "kr_sha256": "9fe957d5909a032b31a9927bf0c604a63aa03de17920924bcb9f75b18414401c",
+      "en_sha256": "17063ba2e5026d69835a18a7bd357a1ebebe3f1515fb4118b5dbc5d43f6b88dc"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wypadła kwestia? Jak to… A, faktycznie, umknęło.",
+      "kr_sha256": "5d8362b696b84f132281b16de89fc77667b6b7a33e3bf0bab71da99b2b7aadf3",
+      "en_sha256": "56cd64012feb7487ed1f57afa29c5117b7f0ef37387070ce8ca91dafca24dcd8"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ekhm. Życzymy wyprawy, w której nawet w lodowatym strachu nie stracicie odwagi.",
+      "kr_sha256": "17f4d2026465159627ff8a2edb1660f25e0f5e046ac681a6094e707d84cfb49f",
+      "en_sha256": "4ba654b4b5921ea5a2701feb5da763b39d59af52ec319841cb5232194004dfaa"
+    },
+    "dataList[id=25].content": {
+      "pl": "Chyba stąd się zaczyna… Sądząc po układzie, z tamtego lustra pewnie wyskakiwali znienacka ukryci Krwiopijcy. A skoro to łączenie sufitu jest luźne, to tu pewnie też…",
+      "kr_sha256": "e1567f330d2d20c4410c055f675d622961a7a3b8fa903b78d947570bcac89a70",
+      "en_sha256": "8890397ca706c94431e07ba33305f6377bb0363f83cef5f4a1e383a7a70b21a3"
+    },
+    "dataList[id=26].content": {
+      "pl": "Kjaaach! Najmniej zabawni są tacy, co wszystko tłumaczą! Wiesz o tym?",
+      "kr_sha256": "9ff606553e99378bef6c370a02ab8f433d4488da68f1826a5e8ca8c3a6e5f8ea",
+      "en_sha256": "24daf24a1434aebcac1791b8672b42c2ed62d349e95defe0a14c05be32c776d7"
+    },
+    "dataList[id=27].content": {
+      "pl": "Aaaaaaaach!!!!",
+      "kr_sha256": "9000ac473adf4388f144a7b2867682350a449db652d1457d6eca2557ddfe4d2b",
+      "en_sha256": "51f5f99b090ae7fa92ea1940656e13d335dd22995fd8f1b7df83c77658dc6dbc"
+    },
+    "dataList[id=28].content": {
+      "pl": "Cholera! Ale mnie przestraszył!",
+      "kr_sha256": "d73114843c8d7cde2783a436ebfcde51462b5c5b373cb6ea7279a361b02ef573",
+      "en_sha256": "5fa9ccc3b65708f640a033d4c4eff47cfae4a3f6023e60a9b0d7a100aae0f985"
+    },
+    "dataList[id=29].content": {
+      "pl": "<Naprawdę tu są…>",
+      "kr_sha256": "da520d63303895ce97ca286857d0afe97ddfb6134eb467ef1442b301bb9a1c76",
+      "en_sha256": "4f92ede9b6c0d1d714ffb26baab15ddcc13ea9e01c0f3067dc493adb502af211"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ekhm. No, to w sumie jak rodzina, nie?",
+      "kr_sha256": "4992ff15afa86eecf029b349c130e998b3f0d125c75e4673284f451712af3562",
+      "en_sha256": "c3a7619e56a917af8128db19a223adcf99749f0ccf3783b5cafe5aac8ca911e8"
+    },
+    "dataList[id=30].content": {
+      "pl": "Cały urok Haunted: Bloody Mary polega na takich gościach, co wrzeszczą, choć wiedzą, co ich czeka!",
+      "kr_sha256": "094f79ba869bb6f19d62e0293dd510356790a638a867ee85a4b876844902ed7f",
+      "en_sha256": "fdcdeddb381ae0e2e4d61f4058cf6adb3bb5eda99608b866b4b27529c117281c"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ja nie jestem z tych miłych.",
+      "kr_sha256": "d251b199a9a94f1fef3228836a57ad4346a672ae50db66c6853a15e1473ec416",
+      "en_sha256": "24b14c4edc2f77e3d7bc4fb188636cc0b9c66fe74be2aa01933805dd95bde929"
+    },
+    "dataList[id=32].content": {
+      "pl": "Mieliśmy siedzieć cicho w ukryciu, ale ta tutaj tak mnie wkurzyła, że nie wytrzymam…!",
+      "kr_sha256": "00e2bed2ef84ae0a28e9d986415c075638f70f9997d45b29d090e2be2bd289c3",
+      "en_sha256": "1d191625e899e35c6510edcce35e4a57466b3e8ce37007ead5b976fd37875437"
+    },
     "dataList[id=3].content": {
       "pl": "…",
       "kr_sha256": "cfa2e6b92b5d31c782f1460a8e84987f0b691365c78abb833a3df136983ca942",
       "en_sha256": "d30fb8e0aab87e094c3f16a72f856185f459b62aa786dac63adaae27c82c31c4"
+    },
+    "dataList[id=4].content": {
+      "pl": "Koniec pogaduszek. Na ziemi coś jest, wszyscy się przyjrzeć.",
+      "kr_sha256": "d4773de999f6709d9b8e9138984aaee3b9ee9e27d9d3ff258d18dcb0e6945036",
+      "en_sha256": "807d03a87f6a95d0a301ee3d93b02be08c253aa4b8cd062281d8de38c71ad777"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Tak jak myślałam, stoczono tu już kilka walk.",
+      "kr_sha256": "5f0d20c7bbba287903c1f9a1a2f3b4ce02af680cf1f3ca8261ec46e9b922354d",
+      "en_sha256": "be66c07a5934a54d311ca5ddfd496144597a77282d7d793564b0ec418591b068"
+    },
+    "dataList[id=6].content": {
+      "pl": "Sądząc po zgniłym odorze, który wypełnia płuca… od tamtej pory upłynęło sporo czasu.",
+      "kr_sha256": "99011b125123a47cca6e0cac0ff83776d5defb62a62b57c04dfb55d2c246be6e",
+      "en_sha256": "e163f58e7aeaac0a04d9e16669dc655eb0aacd05fa96f012803ee948f4bc4145"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Zda się, iż nie ma tu nikogo z Fikserów biorących udział w obecnej obławie.",
+      "kr_sha256": "e9f389cd7bddad66b0f47f0ad4896b8e06dc776f48ac5bc9f437ca29fadcc476",
+      "en_sha256": "8af0c30ad5c6d5be65fb0af6267b733de225a23998b5e990bf2553b007d39229"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Oczywiście mogli zostać Bukłakami i błąkać się po domu strachów, ale nie ma potrzeby wspominać tu o takiej możliwości.",
+      "kr_sha256": "f5a33fd34e6b3149a412cdbff423aed04839c8b7b3e2c2c7b4515e56f8af8e05",
+      "en_sha256": "01d0f952e692d76d295318f9cbd50d5781229ede499bc2961b9f4fa4744dc14e"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Ślady krwi ciągną się dalej…>",
+      "kr_sha256": "4ffb5369aa7d3a1e1586aeace3ee6f33ca5c7e2f1ac5f42e142ba58d1e99f00e",
+      "en_sha256": "9a4f259ef934231241bd0a13030716222328029ddceacb50a4a0d02ddcb57783"
     }
   }
 }

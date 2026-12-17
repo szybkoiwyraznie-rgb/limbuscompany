@@ -1,0 +1,809 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<To… to raczej ruiny niż wioska, nie?>",
+      "kr_sha256": "d3174bfd7148ed202791e1889fee21e3992c6f255879501b22c0bd22523b7de6",
+      "en_sha256": "05b2ded48d298182bf071abb76a89c8edbd9364346a982c93901cb6e1868cb86"
+    },
+    "dataList[id=100].content": {
+      "pl": "<To trzeba będzie tu jakoś przenocować i się wyżywić. Jak spędziliście ostatnią noc?>",
+      "kr_sha256": "773187e287a42052c19d71031c220573b60cd257286113e51e8100f56ad71a67",
+      "en_sha256": "9caf9ec0837bd32e37c93762e734df29a801d8f2feff8c6d4cd15675654562e3"
+    },
+    "dataList[id=101].content": {
+      "pl": "No… jak mówiłem, całą noc szukaliśmy cię jak szaleni. Na zmianę pomagaliśmy przy statku albo trochę odpoczywaliśmy, ale… chyba nikt porządnie nie zmrużył oka.",
+      "kr_sha256": "3d67bb4f768a65156c0d186f4dcfb0649989251ecb339485f3d8261aa7f5026f",
+      "en_sha256": "96d8e9d6a13beea4aabbed0e3ad3d87bc15b31ba5994d9d1e25f26f1bd0dc7b2"
+    },
+    "dataList[id=102].content": {
+      "pl": "Ale… mieszkańcy rozpalili nam ognisko, więc przynajmniej nie marzliśmy w nocy.",
+      "kr_sha256": "cd695439e0043a53606d54412ca7f31f605904d25afe7091ab9d05166621a41d",
+      "en_sha256": "cb555a0988da2f93cc5d4a744d211cc7ddf669345a11259c27a72e5748f19524"
+    },
+    "dataList[id=103].content": {
+      "pl": "Dali nam nawet szkic okolicy, więc nie błądziliśmy. A, właśnie, Sołtys przyszedł i dał nam coś takiego. Do czego to służy?",
+      "kr_sha256": "008b462f7637f4f829fb19ccef197e6dfaec5f617266f047f64f56b3a8954455",
+      "en_sha256": "ffc2a813a4889f78e85c9fd3d32083add6752b9fb3cce2469c0f7db9b749bc32"
+    },
+    "dataList[id=104].content": {
+      "pl": "Ach… to chyba worek do łapania deszczówki. Daj, pójdę go zawiesić.",
+      "kr_sha256": "fa9bfdd63b5a27ec23e92e303cfc8c375578bd9a279a986f0158a651cad9febe",
+      "en_sha256": "81b7b667ef02e6f2cbc82005e80f36963c168f8c1965b5d9515830b51a5f113e"
+    },
+    "dataList[id=105].content": {
+      "pl": "Zapewne to dzięki temu, że panna Faust i panna Outis naprawiają im statek… lecz nawet zważywszy na to, okazują nam niemałą życzliwość.",
+      "kr_sha256": "66977e7a1c21971503f1e4643cf58b60c4b56a27eaf02a31d27d33b1010a0087",
+      "en_sha256": "433904885663c483256fae759f2eb0b82a04addf073562162dbceece7e887889"
+    },
+    "dataList[id=106].content": {
+      "pl": "<Naprawdę traktują was jak wybawców…>",
+      "kr_sha256": "714b1cdbf1021bc0fce293027567331b580d8db0c671bcaa78759b5357fa6e3b",
+      "en_sha256": "b6630bfb1e424feef83515b641c6554dfdfbfc08dbe950550978c8e0bd9db17c"
+    },
+    "dataList[id=107].content": {
+      "pl": "Jedzenie załatwiamy ciastkami i bułkami, które pani Rodion nosi w kieszeniach. Widać, że im się nie przelewa… Głupio by było objadać tych ludzi.",
+      "kr_sha256": "807c29029b21c8daec92a4a85d614f070991cd25475ad845e8936248c84ae244",
+      "en_sha256": "a0e4f7f68bd9d62af7d9fec1233f03e4e35a36a2700da27e894592496d6c5939"
+    },
+    "dataList[id=108].content": {
+      "pl": "…Nosiła przy sobie tyle, że starczy dla dwunastu osób?",
+      "kr_sha256": "14dce7d601167e2befcc9657ff17fdc06afe207cab45862526bcd9692ffcdc50",
+      "en_sha256": "ca74fc414b71436ba42f3b74544575cfa7d686f9eb9a0ecaa6e04cc65cf2273b"
+    },
+    "dataList[id=109].content": {
+      "pl": "Przynieśli nam jakąś suszoną rybę, ale… jakoś się wykręciłem. Prędzej bym żebrakowi z miski wyjadł…",
+      "kr_sha256": "d8941e802673cc7b844d12e79e87f5463fc2410c8c68e74a300227a76b00e019",
+      "en_sha256": "009e780a476e8c39c2cc453ce00614f24f4771f6d532d91c9eca0054b112e917"
+    },
+    "dataList[id=10].content": {
+      "pl": "Dwa ogromne okręty zaciskają kleszcze, a wicher dmie!",
+      "kr_sha256": "0edf9134cd7daff9a47ad834a7a2aa925716821f51ea4b72d0ce077cd789cf6d",
+      "en_sha256": "4f50340a1076cc6f76036dc3472450b10bb5e03e0f2b1622b8e5a551f09d8faa"
+    },
+    "dataList[id=110].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=111].content": {
+      "pl": "Nie ma potrzeby tak myśleć…",
+      "kr_sha256": "34ac4b81d0637b96e729eda30dbae80f9a54f2f213c559d4abd859bc50e72fe0",
+      "en_sha256": "9f31b932996b40f46ebc6312f95e1e492fcb53b07e7e6662955b6686f2e5164a"
+    },
+    "dataList[id=112].content": {
+      "pl": "Odpracowaliście swój chleb z nawiązką.",
+      "kr_sha256": "30da908cee24f2806440671e14386e16949621fe9e10fe7d5946165e3b0b4a25",
+      "en_sha256": "460d62818dad6521dc96d2d22f1f80e18c95eddd1723c391558e7a378f1a23d6"
+    },
+    "dataList[id=113].content": {
+      "pl": "Usłyszałem dostojny głos i odwróciłem się. Zobaczyłem starca ubranego nieco inaczej niż reszta mieszkańców.",
+      "kr_sha256": "e99a5bcc5e7246cd8abf90d58907430dbe1795198305c2dfef2dbfc3f8917805",
+      "en_sha256": "ec86dd959f322cc3d6d62008e02bc2eed0a6e9246ef48662721add09fddae73e"
+    },
+    "dataList[id=114].content": {
+      "pl": "W samą porę, Sołtysie. Jeśli ma pan wolne izby, chętnie byśmy z nich skorzystali.",
+      "kr_sha256": "4cbd5e8e97b089b41fedf2a3494e352c24afbe035773928a34fecb7a9c40b39c",
+      "en_sha256": "54d44e238e61eec6be3819ccfba827a14e6739ddff40bb0dcd627c7ef121c459"
+    },
+    "dataList[id=115].content": {
+      "pl": "Hm… Kąt, w którym można się skryć przed wilgocią mgły, się znajdzie.",
+      "kr_sha256": "831a9e737da6047faac7cb10efa7a9e39334b3871c1971bcf155466876f9eac6",
+      "en_sha256": "0ac473a462a8de6bb10754751ed91fef7bdbd8c94e730fae29561639aad32132"
+    },
+    "dataList[id=116].content": {
+      "pl": "Jest tam pusty budynek. Śpijcie w nim.",
+      "kr_sha256": "5dc53a8010f7a180fb7fe039e7b7df2d0f623a6784be35fa748896078f31be59",
+      "en_sha256": "e271546bc727cb298252392173e1257236060ba652777baba4e81e50942a92bb"
+    },
+    "dataList[id=117].content": {
+      "pl": "O…! Naprawdę można? Ekhm, właściwie możemy spać i pod gołym niebem…",
+      "kr_sha256": "fc4873ec951ff5fad5864c21bf6d358592901a42d3cb3aa21acc8a69fb9ffa49",
+      "en_sha256": "acce11394010860be95d48a2fc21cbf6c5e59b1bc2b4110524a2264957bd4d95"
+    },
+    "dataList[id=118].content": {
+      "pl": "Ojej. A kto powiedział, że możemy? Ja od wczoraj marzę o dachu nad głową.",
+      "kr_sha256": "30c773046c6227ed15b97c2b9c61cfedeb40641dd56977a180c767bf1709ec56",
+      "en_sha256": "42e83f5f7a760bb9fdc4bf8c1dd5ea705e59ee69ea2f1fa2b336341ff9d292ea"
+    },
+    "dataList[id=119].content": {
+      "pl": "Śpiąc pod gołym niebem w takich warunkach, łatwo się przeziębić. Wy jakoś byście przeżyli, ale co, jeśli przeziębi się Kierownik albo nasze dostojne gościnie?",
+      "kr_sha256": "8c9e97d2aad00abf666cf3637050f49876990a1b5f8f5d6d432dfeb375938aa4",
+      "en_sha256": "9e4855f30d134e1ac4dc58eece5533dc82251d1e1f1181c80d71920e248d557f"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ooo…!",
+      "kr_sha256": "c09b285189bd4774b42e6c1001276bd85e5a8ac0f7edf135008a5d65a6aedf5b",
+      "en_sha256": "3c15cb330dcf7aec6479da882c2abb6135cdb7f173bd6d03598fbc4d8c4cca16"
+    },
+    "dataList[id=120].content": {
+      "pl": "D-dostojne gościnie?!",
+      "kr_sha256": "fcc485208cc69bb790d94f8552b17d5b4c7d2e68876ca92bf4dbb776fe264044",
+      "en_sha256": "9cba949b818a0a357fc4704e5c9564befd6e0f5692908b22d692b91760c6bc23"
+    },
+    "dataList[id=121].content": {
+      "pl": "Hm. O wszystkim opowiedziała mi czwórka, która wyruszyła szukać Kierownika, pani Amiyo.",
+      "kr_sha256": "6e9ac99ae6e3c633c7fed3e5ab06b487173a3c223ca5d04df00db1a56a9f0b57",
+      "en_sha256": "43062550994880f5af4f6c7e93c21762f601b32d5612c8c9aff1e273bc3bee8e"
+    },
+    "dataList[id=122].content": {
+      "pl": "Za odnalezienie i uratowanie Kierownika wyrażam pani bezgraniczną wdzięczność.",
+      "kr_sha256": "c59a63c3dded8d28bc864637e4a52c02784e178a2298657c131b1f065bb4e7d2",
+      "en_sha256": "fb7b7eb4e35e2fc173aebaef23d54842e58ad2935b463f1ea4d5cc069046e6b6"
+    },
+    "dataList[id=123].content": {
+      "pl": "A skoro jest pani przywódczynią firmy farmaceutycznej, w razie dłuższego pobytu będzie z pani wielki pożytek. Ha, ha!",
+      "kr_sha256": "cdc37ad9f84ac963cf6bde3c58c86bcdca7b072cd622c34784e12aed337ecc3e",
+      "en_sha256": "ade3cf4fe79466c4b898b44ea50a546b2b337d26b49ef3535481dd1f306b31f1"
+    },
+    "dataList[id=124].content": {
+      "pl": "Mówić coś tak wyrachowanego przy samej zainteresowanej…",
+      "kr_sha256": "222013af948d560e4b558e501f07900764175bd4887162d194094c1525ab243d",
+      "en_sha256": "ac8f8242c182e0c3b10eed75f768589c5b9519d0f170ed3ec2616af7ec6b2d79"
+    },
+    "dataList[id=125].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=126].content": {
+      "pl": "Sołtysie, czy ja też mogę zostać w wiosce?",
+      "kr_sha256": "6bd06331497c340a30aa5e1bf11258f8048934904ceee2d60893eab89c2b34f2",
+      "en_sha256": "1f72a2bdeed4565a1cb141686b194b120ade639ba2eac734676aa294d6750752"
+    },
+    "dataList[id=127].content": {
+      "pl": "Ten, którego nazywano Sołtysem, zerknął na prawy rękaw Amiyi, po czym ochoczo skinął głową.",
+      "kr_sha256": "42ae4d03842242a697cfaf6e0b9a25d5060128f08ab16bd70a403ef67e65df9c",
+      "en_sha256": "2439023efec5256392e19c0faab68a4d468be25c75d6ca253d7ef6e0759d3e6a"
+    },
+    "dataList[id=128].content": {
+      "pl": "…Witaj w Faro Muerto. Zostań, jak długo zechcesz.",
+      "kr_sha256": "7041aa37e5c6f0c627154e6363be76f31fe502745e170392d1ef99150ca5f29b",
+      "en_sha256": "4829cbd80c0df34460567806db5506d2ecf355bf3debadb7f17085e72ad73c49"
+    },
+    "dataList[id=129].content": {
+      "pl": "Gdyby zabrakło wam jedzenia, koniecznie powiedzcie. Nie przelewa się nam… ale na poczęstunek dla wybawców, którzy naprawili statek, starczy.",
+      "kr_sha256": "651cb3fa3d2b9a8873ddec748f4498c89b257f86642970981c7eb979138cb9ce",
+      "en_sha256": "e1b51cd42827c363e55fc61d92c965d685a638c69ed2e255230d67c17e6fa932"
+    },
+    "dataList[id=12].content": {
+      "pl": "A pośród tego waćpanna Ishmael… rzekła tak!",
+      "kr_sha256": "c41eca3974899ab547acbd21c8207b41bee49494d8d1916dc3153e029bde5b86",
+      "en_sha256": "01c363a2e25e6794ee64d16a37369b65c5fd8c66609d489f1827a0ba70317fc4"
+    },
+    "dataList[id=130].content": {
+      "pl": "Och… Tylko potem się nie wycofywać, co? Hi, hi… Ciekawe, jaki tu jest miejscowy przysmak… Widziałam, że wszyscy jedzą suszoną rybę…",
+      "kr_sha256": "d41b39b304ef1b1b2cf3ef43f2add42a5c9af3dd2d89979f9ebd46007d6db477",
+      "en_sha256": "031e981592d7cfcae6db07b96db5abe9c3deed72b11724d942dd56bc327f9d54"
+    },
+    "dataList[id=131].content": {
+      "pl": "Hej, Sołtysie.",
+      "kr_sha256": "e01cdf1ce20a35cc41e84166014c79242e95f764482380aaf4c851d1e9ada21a",
+      "en_sha256": "05359816d55d1b093d4030777ad1b6405f6458efdad2e5acd6f5370f65eccb28"
+    },
+    "dataList[id=132].content": {
+      "pl": "Co takiego?",
+      "kr_sha256": "f37f400a0430b40588b3e7e99d59633063008f294a611d413d33e825c793653b",
+      "en_sha256": "bbff7b98d6da70612cb94badd2dde68a4dbe1107104b55f330a2225c8ebf55b2"
+    },
+    "dataList[id=133].content": {
+      "pl": "Jak wy w ogóle przeżywacie tu, ‘na wybrzeżu’?",
+      "kr_sha256": "6e85354c835e76f4e5fc215a80cd91d98931eac86fab3fb70c1acebc0acd8b44",
+      "en_sha256": "76ba3678189ed4b3bca181ab6228939a8785faf0cdc87fbff0f8b8f84e346b48"
+    },
+    "dataList[id=134].content": {
+      "pl": "Hm… Pytanie, jak tu przeżywamy, jest trochę chybione.",
+      "kr_sha256": "7dd75835a70db172be409206bba0d45e2d38b85e47e520f18d9ca3437a0d5a05",
+      "en_sha256": "5657670c9eaac3557168832e0805943504871209090c653b6bfe8cc49d9ea2ee"
+    },
+    "dataList[id=135].content": {
+      "pl": "Raczej próbujemy wszystkiego, bo przeżyć musimy.",
+      "kr_sha256": "94be31206f1211997bf65a7b0aa50bee83e036357932eaf8f21d372eb04f541e",
+      "en_sha256": "740e5f9b997784f67a874278f9aeff75ee897198509aa804531efe536224a78b"
+    },
+    "dataList[id=136].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=137].content": {
+      "pl": "Sołtys odpowiedział na chłodne słowa Skadi dobrodusznym uśmiechem, zostawił nam drewno na ognisko i odszedł.",
+      "kr_sha256": "880fd6d87489cecf0d8d8da982d8e266be25809ba87dc32af0e9185984e5b196",
+      "en_sha256": "c32fccbdd50e6d778c3604bda2c1c9e5fb1e7080bea40fd43f8c80f53233889a"
+    },
+    "dataList[id=138].content": {
+      "pl": "Idę. Tu się niczego nie dowiem.",
+      "kr_sha256": "252601d1e62dbb6278ea32a141645c0656ff329a08a50b49cf5f22229cdb236c",
+      "en_sha256": "4de05eaf46ea4f0cfb7ce670bf61152aba8efaa93cba253c24022cfa0de83215"
+    },
+    "dataList[id=139].content": {
+      "pl": "Hm? Dokąd o tej porze?",
+      "kr_sha256": "2ee62797528231944dff5596a4048e2789da3447f48c9eb633517cf39256ef91",
+      "en_sha256": "26d25ce06f6737e4e1a71bb5258e004ede6bc65144ff57c0ff59fc21451e55a1"
+    },
+    "dataList[id=13].content": {
+      "pl": "<…Już wiem, gdzie są.>",
+      "kr_sha256": "d641edeb147ce891932ff9d3a54f72226ff1c7fd439b137f6ddcd71aa5ef7350",
+      "en_sha256": "420986eef1afd4b0dd88e542c22e27f47121dfd5296435bee5fa81a61825531a"
+    },
+    "dataList[id=140].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=141].content": {
+      "pl": "<Skadi, czy to ma coś wspólnego z wybrzeżem…?>",
+      "kr_sha256": "053690998f770d8d49ae5530670d0b1ba9d497f2f92c6fa47201e5ce6e7a53fb",
+      "en_sha256": "b94ae5c3bdc120b2e6e595c7326e82ff76a55decec2dc50ca454821d2e138c7d"
+    },
+    "dataList[id=142].content": {
+      "pl": "<Mówiłaś to, zanim przyszliśmy do wioski. Że wybrzeże to nie jest dobre miejsce do życia.>",
+      "kr_sha256": "a058a394b0383ed5d36fc30e8450ffe1c937b9a2100d28a6dc2f08d2f25c0bd7",
+      "en_sha256": "2211621a3263dcbf8da66ea914257e56747f87419f7d0aeb7a8c19e0264eb5b9"
+    },
+    "dataList[id=143].content": {
+      "pl": "Dante chyba pyta… czy to ma związek z wybrzeżem.",
+      "kr_sha256": "f7328726f98199d7e3a5864d25cd1c6a39992e2ae2b0ae5ced8bd92224b86ef8",
+      "en_sha256": "3805a2139eddcd9386f24ccd3cddc8ff4ed9d69bc8cc53e5451b5572be7d1f42"
+    },
+    "dataList[id=144].content": {
+      "pl": "…Ty.",
+      "kr_sha256": "764f40059a857d949d573a1f684bfa06899cb0e38dcb4b904edfbb617128a0e7",
+      "en_sha256": "dc23cfae24e83df90b185d602f9b45d99810e1d9ce3eddaed9106e939c20b376"
+    },
+    "dataList[id=145].content": {
+      "pl": "Znasz ægirski?",
+      "kr_sha256": "c8eccb93f4869e9db841f129261e2bef44c688361157ab32831e414c4a7484d9",
+      "en_sha256": "cdff14f30144f007904e40824b46a4b18caf426bd0a66b24e677953a15652619"
+    },
+    "dataList[id=146].content": {
+      "pl": "<Ægirski…? Nie, nie znam…>",
+      "kr_sha256": "0926a772b20c92e285503857c12a63d502a6bc4033759993d2ac5c4d7b99b2ad",
+      "en_sha256": "c14001333eb8dc22825516ecc2f1d0bea54fc4b6c6669a53458c134b8ee4324c"
+    },
+    "dataList[id=147].content": {
+      "pl": "Panie Dante, to, co przed chwilą powiedziała pani Skadi, było po ægirsku.",
+      "kr_sha256": "bbb809c2b7a5067b954a4476a3138048df12e7a5d7fddcb1b89815d44ee13289",
+      "en_sha256": "b5be71f36adad19b77857234edb935cdb0611e920423034eaefbee632c5c1338"
+    },
+    "dataList[id=148].content": {
+      "pl": "Kiedy pani Skadi rozmawiała wcześniej z Sołtysem, nic nie rozumiałam. Nie znam ægirskiego.",
+      "kr_sha256": "ae487a8eade89850828793ac8da833342fc5231332bcdff5090d20be1553a327",
+      "en_sha256": "8ab3ca343590719cb6a43d26b1007419639c5e84da47be5c26695bf69b994818"
+    },
+    "dataList[id=149].content": {
+      "pl": "…Po prostu jeden z języków używanych w Mieście ma coś wspólnego z językiem, którym przemówiła pani Skadi.",
+      "kr_sha256": "bf86fa0322a110b2133f2f259b1f60170d60d07ead05b76f0d5b72e5029546aa",
+      "en_sha256": "1d101be15fa3f2d7fb735c01a78d224b0e89b26a51ad0b0bd2329af3d40bc3bf"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nie trzeba było nawet szukać. Po pustej wiosce rozlegał się gromko aż nazbyt znajomy głos.",
+      "kr_sha256": "3fab09fa074f061722aa0ad7c76d93a2ea88dbd5712cb0d396a22041970eb89e",
+      "en_sha256": "5b3f8d8a5ca81960ad2ed3016777d47fb4223c8466cb4ebdc7ba0210625ba5d8"
+    },
+    "dataList[id=150].content": {
+      "pl": "…Absurdalny zbieg okoliczności.",
+      "kr_sha256": "64cd44bca9400902ae68083332364b9bbbbf4abb471047dd739e4cc449cfe473",
+      "en_sha256": "8a97ecc479603b7dd4c37ea76bd646f5ee805532d6d4785108c77e4e5edc519c"
+    },
+    "dataList[id=151].content": {
+      "pl": "W każdym razie muszę coś sprawdzić. Z wami, takimi powolnymi, się nie da.",
+      "kr_sha256": "bbc3f9fcdc5f9d708addb145a7497fe755242fa719f83767573c6f888e8c6fa3",
+      "en_sha256": "0060c44c9d788668c8734bdc33bbbdfaa99fd7030ee5461d3ab3f5189b3d256a"
+    },
+    "dataList[id=152].content": {
+      "pl": "…Jak pani wróci, musi pani koniecznie wyjaśnić, o co chodziło.",
+      "kr_sha256": "8743d5d5b3ca05492bbe40c8ce2ef2fa25e7cf402ca055ea95d1cb0108e82fb9",
+      "en_sha256": "6770b528b4fb6ac80eb9d3c711ebb91000ee2c5d23af51916180227a705ae79d"
+    },
+    "dataList[id=153].content": {
+      "pl": "To nie jest pani samodzielna operacja, tylko wspólna misja zespołu Rhodes Island.",
+      "kr_sha256": "3b47ad879d4c75ead373b7478ef99a82205a8011d6c07cc0539fe98a5527b34b",
+      "en_sha256": "b7bc1dc8725e51fb099ce059f6e7e7c7bc040f08ea26a4fe1ac8db0863bd8615"
+    },
+    "dataList[id=154].content": {
+      "pl": "…Dobrze.",
+      "kr_sha256": "02189530a21ffeea2f1a641fdfc61c8e8d31f0844d82cef9d250f7262c11827c",
+      "en_sha256": "78d7551bcd9f84180fd318694387f41341fe0113608e9d0bb923297d6ce3fe54"
+    },
+    "dataList[id=155].content": {
+      "pl": "Skadi lekko skinęła głową, odbiła się od ziemi i w mgnieniu oka zniknęła nam z oczu.",
+      "kr_sha256": "fe718f8df9ac840ece95d3d55f7ce2ba97512be9d3ace9647e8eb6a0604394e5",
+      "en_sha256": "d8d2d7f04d9dcf21491b66b9380867fd72ca2a8a5ef352a4878ec4359d1d9378"
+    },
+    "dataList[id=156].content": {
+      "pl": "<Trochę się martwię…>",
+      "kr_sha256": "1fcd5c01d35321a39f8c3748fb6e1690cf92e3e1e4144c811afc84a74ac5c66d",
+      "en_sha256": "33d39dba60acf0b455862ce799c060eeb8a21f3c6331b617f5f722c9e90c1b7a"
+    },
+    "dataList[id=157].content": {
+      "pl": "Słabo jej idzie dogadywanie się z ludźmi, ale to rozważna osoba, nic jej nie będzie.",
+      "kr_sha256": "0c8dc701bd2a42c5723fc48e97e1916c5b83cc99ee138fbf81bb87a86b0f37c1",
+      "en_sha256": "e1de4fb4d9d6a47f3e7e80a705ab778814b927eee411c1456c9e5bf4ad4d5cf2"
+    },
+    "dataList[id=158].content": {
+      "pl": "…Ach! Słońce już zachodzi. Może wejdziemy do budynku?",
+      "kr_sha256": "8bcbded65d33754a07f12064c4080e21bb851347e9a1bf0629eb6bb2c3e65b29",
+      "en_sha256": "51110747c98a35f6f86cebe2ad473ad347ee9a19f2b4cd22f9584027902d284b"
+    },
+    "dataList[id=159].content": {
+      "pl": "<N-no tak. Wystarczy wejść do któregoś, w którym nie pali się światło, prawda?>",
+      "kr_sha256": "e2dccd425c752585a02a85b15dba29f67113a7da74640f2d004916608fdc69e6",
+      "en_sha256": "d851a030f93a9f9c6c7387cf8e84a4808ecf377e242e84e9a799f298e65c8c03"
+    },
+    "dataList[id=15].content": {
+      "pl": "Głos Don Quixote, która snuła opowieść o przygodach.",
+      "kr_sha256": "55f40217e3a88bc85b92c99e5f074298c7bf6d980c0dccfbc0cbdeab8f27a26e",
+      "en_sha256": "afd61b5a3b31b52c7d6bf717308633b8c7f53683b88f5c645a7bc161edf4815a"
+    },
+    "dataList[id=160].content": {
+      "pl": "Udając, że nie zauważamy, jak atmosfera robi się trochę niezręczna, weszliśmy do jednego z pustych budynków w pobliżu.",
+      "kr_sha256": "540ad152f9e715cd8332cf2033acbe75ed103aa07968a5a899f9beea23c6fd5a",
+      "en_sha256": "4aee8f07bb714bcbd239247f14df75bfda16da139fa83771c1ec01a28bd90a38"
+    },
+    "dataList[id=16].content": {
+      "pl": "Na niskim podwyższeniu, wokół którego tłoczyli się ludzie owinięci w stare szmaty, Don Quixote niemal stała się aktorką.",
+      "kr_sha256": "1e9ef7032f132337562e6eb25d207b423425de7426a5afd73594d8f43547787a",
+      "en_sha256": "7814bc538fda13670daeaebd3151ceb982135b615c4c0b5bda0adf5b28ef6e5f"
+    },
+    "dataList[id=17].content": {
+      "pl": "Odpowiadać!! Wioślarze!!! Oto pierwszy oficer statku Mephistopheles, Ishmael, obejmuje ster i… mmmpf!",
+      "kr_sha256": "c15326b80d74578081a8c6026c26706114e7815c023fa13abf8c876269902721",
+      "en_sha256": "6f6ba700c54d5e1d406df7cc2224e4243c3b7a57e89822469c3a570681c66616"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nie! Ch-chwila! Co ty tu opowiadasz?!",
+      "kr_sha256": "0e4d2cde474f83401cebddd029c22905da7095d39d2e2e5de61cbf597222b432",
+      "en_sha256": "f20bc01483bc3703485bf83c40b18b877e9342d838373ce24a85b4dde7d24dd9"
+    },
+    "dataList[id=19].content": {
+      "pl": "Mmpf, waćpanno Ishmael! Nie zatykajże mi ust! Właśnie snułam opowieść o wielkiej wyprawie na Wielkie Jezioro… Ach! Mości Kierowniku!!!",
+      "kr_sha256": "d8c161063d6bd983d8fb864020ab40f1cfae9ba167ba4b8f6da30a5e05c0f09d",
+      "en_sha256": "0206bd8bf57c09600797269841ce815a8207afb43de16ab392a148bb41930283"
+    },
+    "dataList[id=1].content": {
+      "pl": "Chyba od dawna nikt porządnie tu niczego nie remontował.",
+      "kr_sha256": "7cc791fa3bd61ff49f637b0beffb9f4dd34fb3cd0f8f8a66f4de8e669acabd4c",
+      "en_sha256": "eee29db3c23c2ad7713fb96629acdcc8f191e7f44b2652fdb8c513654388390a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Waćpanno Ishmael! Azaliż przywiodłaś Mości Kierownika całego i zdrowego?!",
+      "kr_sha256": "5f00c6eceefcccae56bda7ee77c8921e8886b06ff8bae26796f4499e68cf7e41",
+      "en_sha256": "3b3ebbb9a22c445a361c03d7a5cec4803518792db387e91847c7d559573bdf1e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Co? Znaleźli Zegarowego Łba?!",
+      "kr_sha256": "9e2910fb42f2dfc41897fcef05b84ae408fe7514816bf491dc365d0f9e7c8634",
+      "en_sha256": "59d113b43dc127241b36d7cf736d0c3e76e9a6fff4c5bd0e309acbff32d102f7"
+    },
+    "dataList[id=22].content": {
+      "pl": "Z-z głowy… płonący zegar…",
+      "kr_sha256": "a55c3c2490ca9c8d61441da0b9b7efe3c1c64a18dbf8736f6c04dc8680d79941",
+      "en_sha256": "5ff8b3519fae4f260fb0525225a1f99bab9121fe3c1bb99008c8ee8d3c629553"
+    },
+    "dataList[id=23].content": {
+      "pl": "Słyszałem o tym jako dziecko. Że wśród legendarnych Sarkazów był jeden z płonącą głową…",
+      "kr_sha256": "0bcaa9ff97ac621250dd79c3f9cfbaa06802e7a14cbedb621f22e429af1a832c",
+      "en_sha256": "126db749821033189443dcfbdef14aa9b63d210717a67742356179e12372f24e"
+    },
+    "dataList[id=24].content": {
+      "pl": "Co ktoś taki robi w naszej wiosce…",
+      "kr_sha256": "b28da399c4c59ebdf4eb9b6363563eca32249996ea5f6a7607baacbb25bd0800",
+      "en_sha256": "7407bb64fbdd39a501af2e91d8542cc1943ae2d5fee9d7e0052ef729ae7e2840"
+    },
+    "dataList[id=25].content": {
+      "pl": "Hm. Wygląd może z pozoru budzić lęk, ale nie ma powodu do obaw.",
+      "kr_sha256": "e546f4a9bfdff3882b194a64b0bfbab01e2d094745684e4c5762ec6214d5a54d",
+      "en_sha256": "1ec8381bd56db4cacf1f3501404a1bc89d9db34217a881161c176599e5bc086b"
+    },
+    "dataList[id=26].content": {
+      "pl": "T-tak. Choć tak wygląda, to nasz Kierownik, pan Dante. A te panie to…",
+      "kr_sha256": "d41bc1801c40a0fa87c4a58fb0f9353a67ecf72f9e63f801077901306f710654",
+      "en_sha256": "38c1ac44811e04681c191eabf4d8ff2dc8832678f1dcfe9ba31f0848906bc2c5"
+    },
+    "dataList[id=27].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=28].content": {
+      "pl": "A… dzień dobry.",
+      "kr_sha256": "5556c36a54de6fdcf837ce883fb45d63c16d14c258f6eab9da4332f643479f2c",
+      "en_sha256": "ec5f58a1a57a13b8d6b722794e4ee37b3065a74218bf7c7fd05fc6feeb26e5c8"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Kim panie są?!",
+      "kr_sha256": "375cb11e426210fe94446e0ae01228244a48ca13938149f4058e4b577ebd3e5c",
+      "en_sha256": "20d547450b75351604041cf8143da19811f4cb16d7c69f39fb2dfd954d987bed"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Naprawdę żyją tu razem.",
+      "kr_sha256": "6e7ef6aa995fe612c573eae36498f2d4155dc4fdd15b7a8c4a42d79290fba5ce",
+      "en_sha256": "872ef06d42d0a63e62e2bd89e29bf33e51b2a8a123f677ca693db761f3e4e832"
+    },
+    "dataList[id=30].content": {
+      "pl": "To miłe osoby, które pomogły nam znaleźć pana Dantego. To pani Amiya, przywódczyni Rhodes Island, przez jakiś czas będzie nam towarzyszyć.",
+      "kr_sha256": "24ef3589fc8070e62dcdca3d91ab291a930b134d36dd8b4c25ea540864b6f355",
+      "en_sha256": "3e07a45910dd570c58bf778f5bf0229dfb1794e9c5ad5c94483ca0de25738ee4"
+    },
+    "dataList[id=31].content": {
+      "pl": "A to pani Skadi, ich operatorka~",
+      "kr_sha256": "57377fad887740b47ae552ba83440ff4bee350a2b09f53172a1fd6c538f40cc1",
+      "en_sha256": "fd98bc6d5b6f20169e21e4e55dd3787fdba5ae68cdb9efa1b464d50ad2a80dc9"
+    },
+    "dataList[id=32].content": {
+      "pl": "Hę? Towarzyszyć?",
+      "kr_sha256": "593bf65c4ecee1d875b93d937f2bd2f49bc7a18120bfd1b31b7087a95e271e45",
+      "en_sha256": "c8a3b4a82c6421a3e5fe4de0b2b41f60ceabbf97020e4afcb68762dff5bbe278"
+    },
+    "dataList[id=33].content": {
+      "pl": "Wrota międzywymiarowe, które bada Rhodes Island, chyba mają związek z tym, że nagle trafiliście do Iberii…",
+      "kr_sha256": "f456d8a5f388d378c7306360f3b814c3478c30ecc95c394ce06e5efb9c430ec1",
+      "en_sha256": "0acd9f4d3b269595e89a095da5bd5a1c2f7022e0d2dc696ca865fe0ba7ada28f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Kiedy Amiya i Ishmael wprowadzali Grzeszników w sytuację…",
+      "kr_sha256": "63af2f31124c163af361c615e9523c56e5b934c08d28f1e033d47af614c8afae",
+      "en_sha256": "f8169245fc7270592e699850fe98f6e6858f1ccd2038b554012585afd1324a46"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "1ba3ef51dc98bea7e87d2daa73283c55dd005c8c9ec414162e921bac9b9ad0dd"
+    },
+    "dataList[id=36].content": {
+      "pl": "Mieszkańcy, którzy dotąd gapili się na nas bezradnie, podeszli bliżej.",
+      "kr_sha256": "dd4b973404c70eb202cf1c7ada9728438a77dfb05c73e26acab3d7b13a879894",
+      "en_sha256": "31655379912b31ed28c4e519fd39247ab77e9b83130f229d70b72e0e1c91b4e7"
+    },
+    "dataList[id=37].content": {
+      "pl": "Może po tej rozmowie przestali się nas bać? Byłoby dobrze.",
+      "kr_sha256": "114f52ec5a9261c81d5dc5626dcce5a1c7805d01dce4a295a40f3d02a8f64238",
+      "en_sha256": "3ba3866140095583f9fc28e640836c8685ae7003354d760085d927a807d528dd"
+    },
+    "dataList[id=38].content": {
+      "pl": "Więc państwo należą do drużyny naszych wybawców.",
+      "kr_sha256": "04b9cde609ac696741c5197edb451a67805b0d9d393bde3a30fa5010469be993",
+      "en_sha256": "7703a1448b6b63fed60ae09acd03beeb2181ada5b26922596d6800bbc3c5f60a"
+    },
+    "dataList[id=39].content": {
+      "pl": "Wybawców?",
+      "kr_sha256": "8ffc18c86bc12757c3555550d0243cb52f9040bb3c7e51210efc39735964715c",
+      "en_sha256": "3f5c1c3b513427b1a3e1e964c374f6b487b91776f110e790a644e1574913fd12"
+    },
+    "dataList[id=3].content": {
+      "pl": "Budynki o dziwnej konstrukcji, które kiedyś musiały tętnić życiem.",
+      "kr_sha256": "cb6bb40cbf82de8ff916e7573a6f82dfccb58e891ab1210560843b91a2a527ed",
+      "en_sha256": "91a416c7224100d7d99845ead5b0a0825384ac815d3a1cc6211a5bcebab32635"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ekhm! Zbyt zaszczytne to miano, lecz tak nas zowią!",
+      "kr_sha256": "e311b452435581dc2888c52690c295154720afdb072c314d69ebb8b74af997d3",
+      "en_sha256": "8085066b08d265226d6b7a67308c33461722eecc99526a824623ae0488c3419d"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ściśle mówiąc, za wybawczynie uważają Faust i Outis.",
+      "kr_sha256": "7d0564a131eec6c52a33ce09f27c11abd0d5d65c6d594d68cfce4da045924c59",
+      "en_sha256": "790373c9a62486f691642e6f703bdd262dd76ff2b49529a07c6118d8fa08f76a"
+    },
+    "dataList[id=42].content": {
+      "pl": "Kiedy nasze spojrzenia się spotkały, Faust lekko skinęła głową, a kąciki jej ust… minimalnie, ale wyraźnie się uniosły.",
+      "kr_sha256": "81803f4e00909b46fa4dd3fdb9bfc2d90acb852c60f4e50df9cb30790d8d76bd",
+      "en_sha256": "bf9a2b1a812b9f3818ec9b508ed89d4a94e1e7cd5c17a1b3a431a55422072f35"
+    },
+    "dataList[id=43].content": {
+      "pl": "<Widzę, że… coś tu się działo.>",
+      "kr_sha256": "90e58b03cac119534032dc6521fe05ddedd57dd72e4e09a90ec3e21de43031b6",
+      "en_sha256": "aee31a05f81774efc4c0cf76b3d312a4653bd1e1877fc558b7420287505f2fde"
+    },
+    "dataList[id=44].content": {
+      "pl": "Kiedy przybyliśmy do tej wioski, wszyscy spoglądali na nas nieufnie.",
+      "kr_sha256": "5d383fb282004f62dc57cfd13c83dad1553a4dcca45961bbfa248dd8c6c7be40",
+      "en_sha256": "0b15f84a9e5e7a5b47ac52cee18319074bedf028f3b2cfc565c99dc6e8f19478"
+    },
+    "dataList[id=45].content": {
+      "pl": "Co sprowadza tu obcych?",
+      "kr_sha256": "4b237b16db06c4ca5e9761e69ce2e5638f818641048c8af37a9619fa12ea7517",
+      "en_sha256": "f5e5b8dfd6f53bbc2af3dd22bb645f3834c8b588ef63fb495f0d071d942f4b7e"
+    },
+    "dataList[id=46].content": {
+      "pl": "C-czy to aby nie ludzie z Inkwizycji?",
+      "kr_sha256": "9ef923d2d55410cca3fcad1099a64cbf55760f278181a30d4c43ae4256a184b3",
+      "en_sha256": "00cf882255dce1a7a40e9f658061653fffc38ad1446e095d55465159e997ffee"
+    },
+    "dataList[id=47].content": {
+      "pl": "C-co robić? Tyle przeszliśmy, żeby tu dotrzeć…",
+      "kr_sha256": "25344453dbf5cf1b4cc02fa794aaae5ba1136f040a5a2b00bc7cc128d50880a0",
+      "en_sha256": "30db89851960fc922af9040be35f0ee0a7dde381fc2426966515d04d16bea76a"
+    },
+    "dataList[id=48].content": {
+      "pl": "Spokojnie, moi drodzy. Nie mają ani lamp, ani ksiąg… najpierw trzeba zapytać, kim są.",
+      "kr_sha256": "aa8e5b7d98ef59034c0d83d4f8a9859ea278687a1d6e86b44bc4c178655abe5a",
+      "en_sha256": "6cccb06fbdc737c6a4a6cfc798e55f811d2f8a7ec5ee44ecd5008934d0ba3208"
+    },
+    "dataList[id=49].content": {
+      "pl": "…Ale nas tu podejrzewają.",
+      "kr_sha256": "8968f65d3f7528277da0d25c61cce0d38ac303dabe11010093798cd4c61a2f6f",
+      "en_sha256": "107701f2d79f2527fdb4995e7e913e2f5541f70053fa600b7740d2827f846b27"
+    },
+    "dataList[id=4].content": {
+      "pl": "Rozmokła, błotnista ziemia bez śladów stóp i spróchniała tablica z napisem: Faro Muerto.",
+      "kr_sha256": "4d943c6dc832053fe1deb3b8fae6550f9916e0307862a3e5267e04158007384c",
+      "en_sha256": "bfbb5f8dd2b8fd11476ed6bec1ddb6dd028e0a38b81cf770fb12c83a582fa4fc"
+    },
+    "dataList[id=50].content": {
+      "pl": "Same dziady. W.Z. Potem G.Z.",
+      "kr_sha256": "f4d3dfb32460aea811d4666255bb2abdd49c4ef9b5d531c794623a53829e3257",
+      "en_sha256": "f3c15c652b519d4891f65f26af513e77eee921a3f2dc73983f4223dc77feed66"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie wolno, pani Ryōshū! Ci ludzie i tak wyglądają marnie, a jeszcze grabić im zapasy…",
+      "kr_sha256": "231d7dcc579d12199c8ceb4308bb6b93fe5cd2b5a88bcaf52b47b97c141a7ada",
+      "en_sha256": "86a7427171a5dd668a0ef930190f1a5dc19c4027639af79814d5f7ad72f48ebb"
+    },
+    "dataList[id=52].content": {
+      "pl": "W.Z. też nie wolno.",
+      "kr_sha256": "f3ce17aafab953efdc0b17cdbadb9f10870e8450e0f05555536c0dae26f1e91a",
+      "en_sha256": "ff60ac00b474337234a00347d40d4827e90a167f8cd049824e2e5ff3f0307f99"
+    },
+    "dataList[id=53].content": {
+      "pl": "Może poszukamy gdzie indziej? Spójrzcie na te chude ręce.",
+      "kr_sha256": "05766c012390bed0f4761449e1719da34fb5081a481ecc97fbc893b199ee37b9",
+      "en_sha256": "e2519e195d4143a78422766b87214fab3738ee2e3963c65550e0a9cdc72da79b"
+    },
+    "dataList[id=54].content": {
+      "pl": "Od razu widać, że ledwo wiążą koniec z końcem. Nie ma co liczyć na ich pomoc.",
+      "kr_sha256": "e33e5ebbfdcc6914be3d80f24a3d95c161b039ec0cb22805de5fa1c55a39a306",
+      "en_sha256": "1e6c88fabdf60dcc2e21c478cc223a8340fb70fd1034abf8837fe098c7b0669c"
+    },
+    "dataList[id=55].content": {
+      "pl": "Zanim postanowimy, dokąd się udać, warto by choć zapytać, gdzie jesteśmy.",
+      "kr_sha256": "8e59fff83991df735928cfe8942021629a825a57a42c1482e31fdba911eba4dd",
+      "en_sha256": "796cd6be6847e11de69b847ddc94b07ea4a0f7a55986995a4e362c0005c85cfd"
+    },
+    "dataList[id=56].content": {
+      "pl": "Z widoku morza wnosząc, mogłoby to być U Corp., zda się…",
+      "kr_sha256": "b15e030dceab18ea1b3c41695ef0e27df45459f64cd9dc5401a27516d03e53a2",
+      "en_sha256": "619ad644741b43b155afee7c89d75b663561f52a3587c84db9e5858a9a0950cf"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jak na U Corp., to niepodobne do żadnego miejsca, które pamiętam. Choć oczywiście nie byłam we wszystkich zakątkach U Corp.",
+      "kr_sha256": "a10155917283484e59e5065340a54fa8f88f72017ab39340587640114653c16b",
+      "en_sha256": "97972813ef90d5386120887a80451fd243309901eaf108c9cd9e76c5ee87f7c2"
+    },
+    "dataList[id=58].content": {
+      "pl": "Pytam raz jeszcze. Co sprowadza tu obcych?",
+      "kr_sha256": "eeca1dbec306dc92e6738c479d1b3c9921d0b59ebe601d9a24f25be97d22d982",
+      "en_sha256": "564d452e453e53375619069caee032c000d55c7f9d8f5254e86efd8edc27a580"
+    },
+    "dataList[id=59].content": {
+      "pl": "Zaciskają dłonie na broni. Jeśli szybko nie odpowiemy, sytuacja najpewniej przerodzi się w walkę.",
+      "kr_sha256": "dfe0b2a90f6d7025fa1ef6c5219bc6b621bb595175928cd675077ff63dd9e0f9",
+      "en_sha256": "ee3b25d3c844957be37d3b760b5503073cf4b2a03e33a65db27d25e8161314c1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Wszystko, na co padał wzrok, mówiło, jak długo ta wioska trwała zapomniana w ciszy.",
+      "kr_sha256": "bc9d6ef6337290d262c7e96b61557a3d8ea6035e709e25ce1f4faa28de70cfc1",
+      "en_sha256": "8e7df7809b3a5103759e6fd7600734f7a32e6e90a42b9f49f7211cc6408f3f5a"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tylko nie to! M-my jesteśmy z Limbus Company…",
+      "kr_sha256": "9037fcecb203ca1c2d7d58b00eee456266f9ab49ddf0c23e4582f37319e14453",
+      "en_sha256": "003908d31324117428a579c92b9f5665afb0d35ad38cd2e75ad025aad1f6d998"
+    },
+    "dataList[id=61].content": {
+      "pl": "SPRAWIEDLIWI FIKSERZY!!!",
+      "kr_sha256": "c68118086e1be5df53530203163f3d45690a93a69657852bb4dee154bb205828",
+      "en_sha256": "b44c16f36667048dc6bc0991acdd1059cda2b61f60ab4814ee8876ec0b2ab739"
+    },
+    "dataList[id=62].content": {
+      "pl": "No, Sprawiedliwi Fik… Ej! Mogłabyś w takiej chwili siedzieć cicho!",
+      "kr_sha256": "90730bbd7d1e81eeb39318b50754aac3fd0a0b7b3da009db909342d59c3c780e",
+      "en_sha256": "4cd0f8da17a93dc19cf90a396c2d2de2023c400dcd1e14724c0e8408c3eea37a"
+    },
+    "dataList[id=63].content": {
+      "pl": "Fikserzy…?",
+      "kr_sha256": "3a48f308640374e91e709e54c1da1be0fb8788fce04c2fe57832ca5834707c10",
+      "en_sha256": "9b0bb22388d3a8599868483b96bab2b78232458d001489301adcd377739170d8"
+    },
+    "dataList[id=64].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=65].content": {
+      "pl": "To plan statku. Sądząc po materiałach dookoła, macie statek do naprawy?",
+      "kr_sha256": "cc129fc9721cfd2d0765ec3fbe879f29536fe9092b173b44bcb983f67cf1f1b6",
+      "en_sha256": "7ef72ce59c55d6ce0916b437fdb305dded8c7f5cd49fe2ababae6f51c983c0c4"
+    },
+    "dataList[id=66].content": {
+      "pl": "Sołtysie…!",
+      "kr_sha256": "3ea71c3e43987550f0375c51842bb48ba24e2b7520ae4f0671cfb7fa61a636d5",
+      "en_sha256": "76b1c7565585d6b979309614757b02b9b5705248e298f3cba1b0b6319296fb20"
+    },
+    "dataList[id=67].content": {
+      "pl": "…To nic takiego. Zresztą obcy i tak by tego nie zrozumieli…",
+      "kr_sha256": "6aaab32688b552ed47b3b15d663988373bf5b00c2e8aa477e03536ce10ab709d",
+      "en_sha256": "2a0206aa6e6ed5437980dcf4db0745d5068d3c03c198ba14f2c689ad93e4cc64"
+    },
+    "dataList[id=68].content": {
+      "pl": "Nieznane źródło napędu. Sprawdziliście stabilność tego źródła energii, zanim zaczęliście go używać?",
+      "kr_sha256": "a7ae56ab1a4d87bfd71371c0efb9ee51ab313df665ecce0d12f14f4f70fa6f10",
+      "en_sha256": "c673a372f33c744335a22c53a83524d85a844df0a367c787c9f54c6d74eec663"
+    },
+    "dataList[id=69].content": {
+      "pl": "Hm… zda się, że wymiennik ciepła napędza się tu sposobem zbliżonym do tego, jak ujarzmia się energię syntezy. Co panna Faust o tym sądzi?",
+      "kr_sha256": "5761264bb1e4f1bb6df7cf3fe827c443cd199ae3388b7060035975522c2e8e6d",
+      "en_sha256": "20bf134c21d49495ae9092f0c92fc5f653e3d68adf39d0c83e24c2e693e07d06"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nawet w Mieście trudno o ruiny tak długo pozostawione samym sobie.",
+      "kr_sha256": "fba6b5038a149180820aa052c249b3af501de70ab8ac5f6f04e7d7c2fefa053f",
+      "en_sha256": "0252d2d221db510fe3884e36ece4f7b176ca5aa169e99c6d904b18374cd91126"
+    },
+    "dataList[id=70].content": {
+      "pl": "Konstrukcja przestarzała, ale sposób wykorzystania źródła energii pomysłowy. Stabilność wymaga dalszego zbadania… lecz zużycie energii wydaje się znacznie ograniczone.",
+      "kr_sha256": "98aa2e32251b8354bef58be7d80cf0317a37c1bd06bbd8664117eb8e6a901bb5",
+      "en_sha256": "5ce2ab8de5c61bbd50be6639cb9581e2faba44c00e1ea64247f39a973c1c4d5f"
+    },
+    "dataList[id=71].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=72].content": {
+      "pl": "Mo-moi drodzy. Wyczytaliście to wszystko z samego planu naprawy?",
+      "kr_sha256": "0c2a68d21f73a5d9017b8efd22ca990a0a5ec39afd0c395f427a0ee7d46fb7af",
+      "en_sha256": "00e9a277e2ba54f8b04d359930c6a938f583cc119aa28e4251b4578c3ec783ec"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Jak widzę, to pan przewodzi tej wiosce.",
+      "kr_sha256": "64898f6bbe5d5a551751320b863ede8e27ec39641aedeaef1e54c8fa20b6842e",
+      "en_sha256": "0a4c01597f48a0cc6f4b40a82e06e7712e562ae4c343ba7bd52bb6fe4ebc1f79"
+    },
+    "dataList[id=74].content": {
+      "pl": "Mam pewną propozycję.",
+      "kr_sha256": "761f5c2ea758d8175c2c3677b54dae062918aa802e0e141b284579488873f125",
+      "en_sha256": "bac6e0da24b2d42f1010c76129ef9a93653d73ee639fd83dc79fc63198858ad7"
+    },
+    "dataList[id=75].content": {
+      "pl": "W zamian za naprawę statku mają nas zabrać, gdy wypłyną w morze. Panna Faust twierdzi, że na morzu może się znaleźć droga powrotu…",
+      "kr_sha256": "5c8d7da8006c4a5a4bd70c0e2aad2d0fb46481d59491aba7f7347ae6adf32e28",
+      "en_sha256": "783b851afe9bd883135241e9866590f88c0b132bd2d597e6e491da2beb20c6d0"
+    },
+    "dataList[id=76].content": {
+      "pl": "<…! Na morzu znajdziemy sposób, żeby wrócić?>",
+      "kr_sha256": "da9f00211d8cccc7abec420139aec061237bcddcb5728f0c6af4496506c16336",
+      "en_sha256": "11efbef8b8aa409d58d12b1003f1015ea3c45c698d84bcf506e3e418c818f4a8"
+    },
+    "dataList[id=77].content": {
+      "pl": "Nic jeszcze nie jest pewne, Dante.",
+      "kr_sha256": "6ffaee1c626a73385e1a41a16fcbf8144a43b6bd934f708be39216561223f17b",
+      "en_sha256": "791245a1a16a30e269fbfb1b877f4dbe821d4ae56d61403f470b5594568444af"
+    },
+    "dataList[id=78].content": {
+      "pl": "Na razie to tylko… przeczucie.",
+      "kr_sha256": "2c2fb0bbd0b84cc46eb0ed01366528a2ba90a4068d36c9200be3e6aef29906ae",
+      "en_sha256": "30c8e8c22c8b8ef6de07c75043d16920eaef2d616984e7646ec46e8ce20b1e78"
+    },
+    "dataList[id=79].content": {
+      "pl": "<Przeczucie?>",
+      "kr_sha256": "17b98cee7219a01d9b162e7da38ac28744183a10824c73a92094391ca729d422",
+      "en_sha256": "171e1517a9b92c25272aaa7b9ff8cd0530a7dcf91f00a5ca075c22fa1ce120f7"
+    },
+    "dataList[id=7].content": {
+      "pl": "No, fakt. Czy wejdzie Syndykat, czy firma… wyremontowaliby to porządniej.",
+      "kr_sha256": "c4a77f7941b02aaa840a592ee735e15c845411cf8b1ecef49ad84367085bb2be",
+      "en_sha256": "9ca6878367119bcd6ab4d6f9bc7f3ecf63118fc9f66ec7c7aaf60e955bc90a9a"
+    },
+    "dataList[id=80].content": {
+      "pl": "Słowo zabrzmiało niepokojąco. Spojrzałem na Faust, a ona lekko mi przytaknęła.",
+      "kr_sha256": "b108440e7fdb17e632b62f83aafffa810624b839ad5082c53b31568e07ca6f15",
+      "en_sha256": "dd8f484d7db60769f5c68908319df33971fa92893a6bf457a5147bfbf261b6da"
+    },
+    "dataList[id=81].content": {
+      "pl": "…Jeśli to inny świat niż nasz, to i Gesellschaft…",
+      "kr_sha256": "1ad4c2a0109a7b820ade374d289f4d40fdda144ace9f8a7baa385701b71610be",
+      "en_sha256": "0c24e9e0d7854e486b3cd7e3a12648380db17d5b2688dd8a8afe5179254c9a46"
+    },
+    "dataList[id=82].content": {
+      "pl": "…Naprawa szła bez przeszkód.",
+      "kr_sha256": "082d7266385e12df33b63914971340588d461b5b0cbbe2553d79eec4eda2c773",
+      "en_sha256": "bf29b50c6198a0a2ba23735302cb022eec160e7b874368fc594590cebe78b456"
+    },
+    "dataList[id=83].content": {
+      "pl": "Faust uśmiechnęła się przelotnie, rozejrzała dookoła, po czym pociągnęła mnie za rękaw i ściszyła głos.",
+      "kr_sha256": "b6b6b4be9b6fc25d0352cbb9bef364302f799a9c973bf94223cb9a620d6df026",
+      "en_sha256": "149eda5bb68066d72c574d45f0d6101b5427363010ea7a7f103700c45a03dfe6"
+    },
+    "dataList[id=84].content": {
+      "pl": "Dante, w tej chwili nie mogę sprawnie komunikować się z Gesellschaft.",
+      "kr_sha256": "83c2e1d67962d0aa0488a19d47641a8905a7c3b11d4881a526740f9b62f6034b",
+      "en_sha256": "da3c0aefdce68a9d2364e7f5410a54abb6787ab22d18523aa6c299d77f6c63a2"
+    },
+    "dataList[id=85].content": {
+      "pl": "<Czyli… łączność nie urwała się zupełnie?>",
+      "kr_sha256": "b5e62da4dbd0dc95981296270eb98822c86b1773143122e321c9a35359c46d7b",
+      "en_sha256": "9280ec619ee71692ddd507f9220f2192d86a220fd38a7907f78945e50540c356"
+    },
+    "dataList[id=86].content": {
+      "pl": "Tak. Ale wymiana nawet prostych informacji zajmuje dziesiątki godzin. Wysoce nieefektywne.",
+      "kr_sha256": "2257a9e5eb89aa41d67601b2f5253536ebd78a206051091cabe1f0270466a56f",
+      "en_sha256": "a578e8f3e9a6355829b963984ffcfb0619e9fab8251a071d1abe970e8ea4bf2f"
+    },
+    "dataList[id=87].content": {
+      "pl": "<Bo jesteśmy w innym wymiarze, jak wtedy w pociągu Warp?>",
+      "kr_sha256": "8a00bc481e8df369025ea0c03166bb67c334f11bdeff9d44699d48fab7bca067",
+      "en_sha256": "b74587fe1aba662c17bb0c321350b1ab045aa4a0b8cec6a30e17327654490204"
+    },
+    "dataList[id=88].content": {
+      "pl": "Przyczyna jest zapewne ta sama. Połączyliśmy się z nieprzewidywalnym wymiarem.",
+      "kr_sha256": "58a5dcf191a1b4ea4d419cee7704f3acab89fa4af25c3609d983e769f5c6b3ab",
+      "en_sha256": "4057c36cbab26f6c9e6da19f5d077051f7d4e2e3aaa8bc2881dafb64457e83cc"
+    },
+    "dataList[id=89].content": {
+      "pl": "Tyle że… w przeciwieństwie do tamtej sytuacji przejście łączące nas z pierwotnym wymiarem jeszcze się nie zamknęło. Faust to wie.",
+      "kr_sha256": "536b6c1383fe4720ae7096580a2185e2b7804f248341ab99ef19e0d9f133c20c",
+      "en_sha256": "dec9f01616bc9504dc5aa9aaf9b7be0220ac1034d22acc1c68e0af8246520e7e"
+    },
+    "dataList[id=8].content": {
+      "pl": "<A gdzie są pozostali Grzesznicy?>",
+      "kr_sha256": "5e76bc4a6e6fa7f04455049d57ec4c4d2394b2d7757f2cfc2ac9fed35665b14b",
+      "en_sha256": "59f043365b896b9636ae5ad25f1ef16a6791f199c66a99d75b04e13fe03dd2ef"
+    },
+    "dataList[id=90].content": {
+      "pl": "<Czyli żeby wrócić tam, skąd przyszliśmy…>",
+      "kr_sha256": "090809beab89bb3cee34f7e155ae4dacfa854a90c5cfe826980f972669dd4eaa",
+      "en_sha256": "d5f35af9f490086e8a87d89686abc6894e51303061828f5c2fe978a49a355122"
+    },
+    "dataList[id=91].content": {
+      "pl": "Najlepiej przejść przez to przejście.",
+      "kr_sha256": "ab9dffaaf94b192e9179a59ac3bb420c66e984c80ad691ba5f141a6d0f1f36c6",
+      "en_sha256": "186d8ad95e9ae20fc35f9040a3d8f14b041e9dfaa3573a620ae2a034fb75fb58"
+    },
+    "dataList[id=92].content": {
+      "pl": "<I dlatego wymyśliłyście, żeby naprawić statek i wypłynąć na morze?>",
+      "kr_sha256": "b8b94fb89f485be6252c71f9e61233a4ffa999a5f0f4388cbf25fc3dfa2c40c7",
+      "en_sha256": "db560c3f7c72da9adef3d7646f7287f9651ecb65e16cec0f0e6709ddd91398ee"
+    },
+    "dataList[id=93].content": {
+      "pl": "Tak, cóż. Jestem przecież geniuszem.",
+      "kr_sha256": "c778da0c926c462bd2de6572007ae3f2153de0fc18d345b594ea328286b70c5d",
+      "en_sha256": "3736f294cd6fcf0cca74ff6fa8aab416878302c16c36c9eaa264d22b4cd941db"
+    },
+    "dataList[id=94].content": {
+      "pl": "<Amiya podejrzewała, że przeszliśmy przez wrota międzywymiarowe… Może to przejście, o którym mówisz, to właśnie te wrota.>",
+      "kr_sha256": "0d63106e1a295203efe55fd1b07e781294cb2cb5666f0a841b900a91154c98a5",
+      "en_sha256": "758cddf9cb92257ea04144c1969d06a3be41af9091cb9e7282a3b8f7d813c607"
+    },
+    "dataList[id=95].content": {
+      "pl": "Z dużym prawdopodobieństwem to jedno i to samo.",
+      "kr_sha256": "abd08a265d3850fb86efde9262f1f2349000b6394810129031bc9ffbf3a1d6d4",
+      "en_sha256": "4fad1b00a186c8a453b1e19cd7d616e58f00041da5f3d2f173813983fceac4ea"
+    },
+    "dataList[id=96].content": {
+      "pl": "…Dobrze chociaż wiedzieć, że jest jakaś droga powrotu. Trochę mi ulżyło.",
+      "kr_sha256": "05f55194cfe70386eec4ecee81d3a6301d401a48edee96feefe37887b2cde12e",
+      "en_sha256": "357d811401bf8b6bea44fd78077f9130ba17476045de2f1851aec1bfa61fda5a"
+    },
+    "dataList[id=97].content": {
+      "pl": "<A! Kiedy skończycie naprawę?>",
+      "kr_sha256": "cd451e99de5a74e62b13019e094b07d5cf417b47d5829a193d80be682362d8b1",
+      "en_sha256": "111eef3135537c2ef06a2aea0b19fe80fb9a6493297923e8319fcfefe153c641"
+    },
+    "dataList[id=98].content": {
+      "pl": "Na szczęście najbardziej czasochłonne prace mieszkańcy wykonali już sami.",
+      "kr_sha256": "dc7ef3c79a640148b3dfcccd100cbc9bc1e52e91a603c9a255b67412b68330a5",
+      "en_sha256": "250c95d9e9e75eebffb6b7e85c80e115e4e6a93cff96e000f3b42df001abcead"
+    },
+    "dataList[id=99].content": {
+      "pl": "Wystarczy skupić się na kilku kluczowych częściach, więc dzień, dwa powinny wystarczyć, Kierowniku.",
+      "kr_sha256": "c105e4af291219580aed0fc2ce2cb6082138743fe92ccda9ccc0755a04f41835",
+      "en_sha256": "7655e146766dc7da5f7751c097748e945f855b99a8ced843f1a1336d1bd1b469"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ach~ Tam dalej jest plac, i…",
+      "kr_sha256": "236d19a176a9e4a448c6d93b6c72c9d2aa1a676082fda0c4da4d1c0fc53929b6",
+      "en_sha256": "81752c503478e2f23288bb06ca95b0fed7e097545ff1646ccb36e8a4f1509df0"
+    }
+  }
+}

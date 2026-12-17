@@ -1,0 +1,524 @@
+{
+  "entries": {
+    "dataList[#0].content": {
+      "pl": "…Burdel na kółkach.",
+      "kr_sha256": "61710d88a48813496ff1a4a8aa92d0fdc9f564abc7f93adda9bde25f47142faf",
+      "en_sha256": "49eca0a7154ef29dba138a89adefc68b2bc0df3c093e9c7f7d9cc0df7087e35c"
+    },
+    "dataList[#100].content": {
+      "pl": "Pole widzenia pociemniało, jakby zasnuło je chmurami, ale głos, który dociera do uszu Heathcliffa, jest wciąż wyraźny.",
+      "kr_sha256": "5658bfd24230f46d9a1b05dc8f921f60769e862f0c74be878b5f13a91ed2b0d0",
+      "en_sha256": "6cc4238f44af8a2708f1e22538ab427ed85b5b2d65f20b1f79530ea7e48341bc"
+    },
+    "dataList[#101].content": {
+      "pl": "Trzydziesta czwarta wicedowódczyni Klanu Kurokumo, Ishmael.",
+      "kr_sha256": "019e88eca34507dbd23ee7e9d358e01bb383edbef6b10855c72be2ad2a29f523",
+      "en_sha256": "265a81d643274d2eb92415e5e1e6d0fb91c385f844fef25e13dac84926f74ab6"
+    },
+    "dataList[#102].content": {
+      "pl": "Jego wicedowódczyni, która zaczęła od tych słów, ani razu nie przegrała.",
+      "kr_sha256": "ea62cfa78d1aff759101fb6cdca82656db7225ee486cfed5b37dbfd7a0a8b4ea",
+      "en_sha256": "1c2704fe1fde13fcbaa7fc3dcfacc2899abe04e810e1a8d282b244370edf4964"
+    },
+    "dataList[#103].content": {
+      "pl": "Dlatego Heathcliff nawet w chwili upadku uniósł kąciki ust z ulgą.",
+      "kr_sha256": "a863b2b5830a3288f127f8e8c7904e4654eb277c5fb24ca1c5f8b50a687f3459",
+      "en_sha256": "cb2d0fd9d795491dbc97f529587abf33fad6c758f76ddf87ace010145cd87cc1"
+    },
+    "dataList[#10].content": {
+      "pl": "Podzielam twoje zdanie, ale to oficjalne spotkanie, więc trzymaj język za zębami.",
+      "kr_sha256": "a7264d1ddd0449ca6be38dda6a1afa1aeb1e9ef72302cd471443d2fbb702f3ef",
+      "en_sha256": "590985da4192aea62545e27069df635ba784164e5c278d8e6852446deb75e25c"
+    },
+    "dataList[#11].content": {
+      "pl": "I tak żrą się między sobą, nawet nas nie słyszą.",
+      "kr_sha256": "329141ec61cb54e0609805b2ffd40dc4117d30eeb95c1f49089dbd480ef58736",
+      "en_sha256": "833a64b93486da7e010d1c536d37f90e8a71f5289d34acd0f71ac01ca3d4fa87"
+    },
+    "dataList[#12].content": {
+      "pl": "…Nie mam pojęcia, jak mogło do tego dojść.",
+      "kr_sha256": "57309d0885596e6a6b033c0c3b5972aab826fc39005f0160a20f7905398e1d0d",
+      "en_sha256": "6a1136423ec0d4ebbc9ef6434769557d667cea7ff96dd2229f143a8d2ccad1f2"
+    },
+    "dataList[#13].content": {
+      "pl": "Jak cię tak skręca, to idź i coś powiedz.",
+      "kr_sha256": "ec0b7e9ebd81d353862c8ee0b4eaf4c7ed7f1e7b268f2f42470a27440687d12c",
+      "en_sha256": "a5ef4ef5f1f765bfd821834a41c765618055944e79faf6dec216741b1fb4821b"
+    },
+    "dataList[#14].content": {
+      "pl": "Zapomniałeś, że większość zebranych tu organizacji podlega Kciukowi?",
+      "kr_sha256": "966d22db821c42a17ca2b20bd6ab24609e0296b9b0bc790fe2ea945ddec24079",
+      "en_sha256": "74d3a5900e14f3175ff94c4494091be69383137e0803a5189c44aab67d881b92"
+    },
+    "dataList[#15].content": {
+      "pl": "Dopóki ktoś nie przekaże mi władzy, ja, zwykła wakashu, nie mam tu nic do gadania.",
+      "kr_sha256": "8a6972f3c79a40cf87df27f988414051bab4b703364e38b65c5daebe7c73855c",
+      "en_sha256": "a9fe6a587ae17b8309439c1be71746eaef9242558ec0bfb31c93db318383a06b"
+    },
+    "dataList[#16].content": {
+      "pl": "Wicedowódczyni Ishmael też… nie wygląda, żeby na razie zamierzała się wtrącać.",
+      "kr_sha256": "8a3d3308bcd73a1940e9c4f3f6e30206d82c1b08e7fa43353e2773bcf0031cf7",
+      "en_sha256": "5649a1ba8af904463e3331814153f907ecb520a8bde79be49dc990210c2cfb64"
+    },
+    "dataList[#17].content": {
+      "pl": "Pozycja Klanu Kurokumo, do którego należy Heathcliff, nie jest na tych rozmowach szczególnie mocna.",
+      "kr_sha256": "c6916991467163ed70d1fda5e6dd1ce59d2112913de9c9e27212aaea7b7adae4",
+      "en_sha256": "29852ba331889977ddf97d67f116375c34c0f93bfb735dbd87949886ece27350"
+    },
+    "dataList[#18].content": {
+      "pl": "Dowódca przez niefortunny wypadek na jakiś czas opuścił stanowisko, a poprzednia wicedowódczyni po wejściu do Biblioteki przepadła bez wieści.",
+      "kr_sha256": "4796b304e36ca722bd2c9c8ceb4888926e91565f1fe92fa94869f3a49f86f441",
+      "en_sha256": "76b0eb0ac60ea4a28715bbe0d5ef9cfe2c999eecfd8cb3d876fbc0425e8a2a93"
+    },
+    "dataList[#19].content": {
+      "pl": "Została tylko nowa wicedowódczyni, która w pośpiechu zajęła wolne miejsce.",
+      "kr_sha256": "fd09b84c17481b808282c440f49861d89dfc17f947496ff75c8c7629a7fce3e7",
+      "en_sha256": "547c76427cc4bf067e215eaf913dba1c00fc327cc24f0ebcb0d5f8776359320e"
+    },
+    "dataList[#1].content": {
+      "pl": "Rozmowy to z założenia okazja, by wymienić poglądy i coś wspólnie rozwiązać, ale…",
+      "kr_sha256": "0a0d44a3b2b3f0d570cd16cf4c7f38a534c9a8b58ef2bb0ef1679c727ed2838b",
+      "en_sha256": "bde7e4b46d3e5bf54f8626a5d3db134e84f2beb2e7e29636df48185ec40d1615"
+    },
+    "dataList[#20].content": {
+      "pl": "Choćby i przejęła władzę dowódcy… inne organizacje mogą uznać, że łatwo nią pomiatać.",
+      "kr_sha256": "9d9b8b99f4e7b334fbc12999675cc1817e9258fac0cf2c3453e0e8e739568722",
+      "en_sha256": "a5b4deff80943c18fad188d8e44bc000586011761c814db730102b586cc15590"
+    },
+    "dataList[#21].content": {
+      "pl": "Ech. Pewnie ma jakiś plan.",
+      "kr_sha256": "0e93bd314383a68c3944c69a6e00df204e44e6879875e80fdbb011ebb7350fda",
+      "en_sha256": "5bef4980205031aa23d52533814c189270bb8b66a64f09bfd80935a2006924a0"
+    },
+    "dataList[#22].content": {
+      "pl": "…Nie było mnie trochę, a tobie przybyło zaufania do wicedowódczyni.",
+      "kr_sha256": "3880a247e0ee52b47733f8370bedd73a19f9b47361d7eadee8112227c8421e3d",
+      "en_sha256": "615a36a2aec22188946f0c9a85cf02113abeac4143be489c654717fc0f9d08e0"
+    },
+    "dataList[#23].content": {
+      "pl": "Na ostatnich rozmowach wyglądaliście na mocno skłóconych.",
+      "kr_sha256": "7b053e7db1ff2f47213f1097e46769dbc4db8cccf5beeb60a9a65cf2f3e2229d",
+      "en_sha256": "077014951baa0602105a078e5c8f0b4ee011b619963ffd2aadc6a84926bced6f"
+    },
+    "dataList[#24].content": {
+      "pl": "Teraz też nie jest jakoś różowo. Ciągle się kłócimy, czasem wypijemy po kielichu, i tak jakoś doszło do tego, że przynajmniej ją rozumiem.",
+      "kr_sha256": "4d54ecbb97f9f13b13933716fb57f010b954b98f793361744ebb427faca15775",
+      "en_sha256": "f3af8bd6f5c7a5d98a32530b767daaa20a7f41e5f5ca663108843a357c96d0e4"
+    },
+    "dataList[#25].content": {
+      "pl": "Też trafiła do Syndykatu, jak się tu i tam szwendała… też ma gnojów, na których musi się zemścić… No, czuję, że jesteśmy z jednej gliny.",
+      "kr_sha256": "20043e690800b6545e5ab32068b59f43c6ae27f56e525e1ce60efa5e3cdfacfc",
+      "en_sha256": "af2c619676dab5e0e79de2b02540fed0e7b383a1e8eb6c4c218fd64a4723d98c"
+    },
+    "dataList[#26].content": {
+      "pl": "Ale to też już chyba koniec. Jedno z was poszło wysoko w górę.",
+      "kr_sha256": "7afd48b49074a4e28186ab5c2a77b6cbef121455947a8f94e33570ce7e1647ca",
+      "en_sha256": "7d4807d5133027444292a3c7a109308624eea933f7bf692bb1a538d5f1a353b8"
+    },
+    "dataList[#27].content": {
+      "pl": "Ale z ciebie pyskata… tsk.",
+      "kr_sha256": "bdfcd909292994f4bc599cba3afb4d6e8528160a3ee7307fd0552a5c18038941",
+      "en_sha256": "269cf4c0787c93fba5aa3c7295f3a9c26ef6be01604dea7270b50c02737f024a"
+    },
+    "dataList[#28].content": {
+      "pl": "Ech. Ale i tak myślę, że w górę poszedł ten, kto miał pójść.",
+      "kr_sha256": "1e4c71a0700e7106045dbabeabcbe3d9a95be0ab31d4cb89da520629f952f8d6",
+      "en_sha256": "430734fca49172876dd97c322f645652d0ff19051bb5b3fe86cb574cca17f181"
+    },
+    "dataList[#29].content": {
+      "pl": "Bo ja już nie wiem. Kiedyś twardo sobie postanowiłem: dojdę do czegoś i wrócę, niech wszyscy widzą… A teraz nie wiem. Po co tak bardzo chciałem tam wracać.",
+      "kr_sha256": "e705257bc7ec24b4bb05cc0aaca69ee7c0ff5b9a963ead914aa1152b69f5f2a5",
+      "en_sha256": "711b77a886ca418389829f89cfc2f815fd157cdc70c0a07bd999a5a645fc0d6c"
+    },
+    "dataList[#2].content": {
+      "pl": "niestety w tym Mieście rzetelnych rozmów prawie się nie spotyka.",
+      "kr_sha256": "cb045d55837fa10fdeeea20e73283e214ad436b25ea15a5df9abfd4d9db789cc",
+      "en_sha256": "d6c9acb8e100e40503cf239038e347fc3fdca455c9c75171908552897723d517"
+    },
+    "dataList[#30].content": {
+      "pl": "Ktoś mi kiedyś powiedział… że w górę idą ludzie, którzy mają jasny cel. Tacy jak ona.",
+      "kr_sha256": "99bd8448ed448230bd82c5c9bc03016c322ba6ab28d1a68d7eb81182ea71c10e",
+      "en_sha256": "8c91e6901183591b29e1948535a6b04513b355e497929db7d40a6c79130ecda8"
+    },
+    "dataList[#31].content": {
+      "pl": "Nie wiem, kto to był, ale całkiem rozsądnie gadał.",
+      "kr_sha256": "4b4ab3b3d5b46b362278374105dbe14a1dbab87868ae4842e1f8365f7644693a",
+      "en_sha256": "90ddd77133793f1411f72f43088026dc282f04eceb19b35b413dd657c2c4f1db"
+    },
+    "dataList[#32].content": {
+      "pl": "Jest taki jeden, szef Matthew. Trochę mi pomógł, jak byłem w T Corp.",
+      "kr_sha256": "fabdc5d4dfc87c8e254b51d639941f95f2c4bfba13940bf22aa4a4f8821791a2",
+      "en_sha256": "d8a6fc653284718fb4a3d08f1427232344eb098929456731ff111a5babe21da9"
+    },
+    "dataList[#33].content": {
+      "pl": "O, rozmowy się chyba skończyły?",
+      "kr_sha256": "3ee7aac6d89c50930b608e48cc64a682af4a0acbed18d3c9db61b227072fe88f",
+      "en_sha256": "2a9c1a71811af29b30f1b559ae725c059d0e248f4709e5547e9ee784d44faf35"
+    },
+    "dataList[#34].content": {
+      "pl": "Najwyraźniej trudno będzie dojść do porozumienia. Dokończymy naradę jutro.",
+      "kr_sha256": "e14e1fd7388b76b13005057efda7178d13e656d29eaf30a781bab63e812b1a57",
+      "en_sha256": "b8401032c3fa26616bc68e1beaea7dc1e660f90ddec50c65cdd137b8ecf43c59"
+    },
+    "dataList[#35].content": {
+      "pl": "…Zgoda. Tak to się nigdy nie skończy.",
+      "kr_sha256": "d506f886c25587b0761daac38098ec26f5ca49a60dd11c62b7381765daad7038",
+      "en_sha256": "808942aea8dabb26669a12b20f68d4ad5179118c7a5ce586d4cfaec957e1ca47"
+    },
+    "dataList[#36].content": {
+      "pl": "Dobrze, niech tak będzie.",
+      "kr_sha256": "4f80f58cc603f79169ac27b6dfaed743097ceff03e6b6a24841f003c4efb6b50",
+      "en_sha256": "add576ec5409ab0e1c9963ebd40dee3e0fcb57d8144c25d4bbc153028cb48124"
+    },
+    "dataList[#37].content": {
+      "pl": "Heathcliff.",
+      "kr_sha256": "7fe5acb7e796f03b24a52f8421319930b799945dcf0332d00d3d2de883a4e785",
+      "en_sha256": "33f63f8f5f3c17b838c972a52d988077ed188688db302d612e2761a565b89e20"
+    },
+    "dataList[#38].content": {
+      "pl": "Hę? Co jest? Czemu szepczesz…",
+      "kr_sha256": "91f8f44759eb26744fc6b6452adc7ffbc546f29a877f17f89917234bbd072a09",
+      "en_sha256": "ed0fdedbf5e9d5446eff3f8bb44e2de7054ae2af9add59a33bc2e5495ca68fa5"
+    },
+    "dataList[#39].content": {
+      "pl": "Przygotuj się, żeby nasi chłopcy nie rozleźli się w nocy. Coś mi się wydaje, że nie obejdzie się bez hałasu.",
+      "kr_sha256": "db67c479173b641955f208b1eb73920365414dfe86bbaa6a50d305bc67597a15",
+      "en_sha256": "3eecf8936667cb909838b12a282b2d5f5059f07fe0cb44ef5b024b614c5fc04f"
+    },
+    "dataList[#3].content": {
+      "pl": "Daleko szukać nie trzeba: takie właśnie są rozmowy, którym przygląda się Heathcliff.",
+      "kr_sha256": "c6263f77ab69648eb0d298c321523225fbb3d0e7a4e671b08c8c65bb1553bc92",
+      "en_sha256": "b1180034f5de9afd39d5ab0dc5db8be275ebb7ca658c1763f862b5ac0f5d3814"
+    },
+    "dataList[#40].content": {
+      "pl": "…Serio?",
+      "kr_sha256": "6e5c1f585b1ad39551abadc4a36f3392485131808fd743916e6c10f4309beac2",
+      "en_sha256": "83412a7a67208ecb187c7bff5b73ad91571fc4b2de9dec93d3a95af344e639f3"
+    },
+    "dataList[#41].content": {
+      "pl": "Musieliby być do reszty pomyleni, żeby napadać na Klan Kurokumo na naszym terenie.",
+      "kr_sha256": "87803c65b6449ee24f0a16401d64227a33529625426db4030e9c38e349fb2757",
+      "en_sha256": "75a9f7389ff43311d44f6a18a6012039d3849b3b1469c5d83a96f9d066e289fe"
+    },
+    "dataList[#42].content": {
+      "pl": "…Mam wrażenie, że parę organizacji ostrzy sobie zęby na nasze interesy. Podejrzane jest też to, jak natrętnie wypytywali o naszą kwaterę.",
+      "kr_sha256": "59cbe96105a863ad2925412d5209f4a2e7034fe16bec3b55c6b2b86a110d63fd",
+      "en_sha256": "c4c9e4a318dcc49659aae5f53fa0cedf390ab4d7b6fea5c61b1e2652fae400db"
+    },
+    "dataList[#43].content": {
+      "pl": "Ha. Popaprańcy. Jak ich dorwę, wszystkim łby…",
+      "kr_sha256": "af8bca7d31a38203c41de7770d5d8124c8bf6cc64608ee6c852bf31d5d504144",
+      "en_sha256": "1d4f48a8b869bf92c4401796bd616f42e174616c389a66ea27e03402499e7d86"
+    },
+    "dataList[#44].content": {
+      "pl": "Na razie to tylko podejrzenie, więc nie gorączkuj się za bardzo. W każdym razie… tę sprawę zostawiam tobie.",
+      "kr_sha256": "3d8a1ef19606be9e2195661a232882368de79521cbaea1f522d691a3b5acb51b",
+      "en_sha256": "56ceb3e79ae345404523a4dc29030ba32afe466f7277e51ac04003cb087702c3"
+    },
+    "dataList[#45].content": {
+      "pl": "Czas mija. Nastaje czarna noc, niebo szczelnie zasnute chmurami.",
+      "kr_sha256": "2a5feeb05548df12adefa5efca1dac3e81117650841f792fa043df634e2edce5",
+      "en_sha256": "18e92356ede575fcfde49a1cdfa44d594133813ebc27bdaef834c15c98a91cde"
+    },
+    "dataList[#46].content": {
+      "pl": "Czy podejrzenie Ishmael się sprawdziło…?",
+      "kr_sha256": "770e3335619c10664d4c799d375e67bf6e4d37352f638df3a8677f3e70f3fd3e",
+      "en_sha256": "3fcf60d0c8be6c2ddf8d083311fab6418f56008d4c6108897e10e3f96163bf47"
+    },
+    "dataList[#47].content": {
+      "pl": "Kilka podejrzanych typów cichym krokiem zakradło się do sypialni Heathcliffa.",
+      "kr_sha256": "a3a016a23677936d32af310b4dce060645641fd9e561b56cfff09d0b3ce7a9ac",
+      "en_sha256": "42b14d6a324be87b4cfd94f69dc3d04d763a7760b5c27d99896c133caddcb0ef"
+    },
+    "dataList[#48].content": {
+      "pl": "Przyjrzeli mu się przez chwilę, wyciągnęli zza pazuchy noże…",
+      "kr_sha256": "a99f0039a852b8ab3b141d76121acaa94a8a52cc729928b95ed5602c0cbe1d09",
+      "en_sha256": "f314646d517de35215ecce52f27838f837e9873ca2dc5d085ea30bcc6cffd740"
+    },
+    "dataList[#49].content": {
+      "pl": "i z całej siły dźgnęli w szyję, tam, gdzie nie było tatuażu.",
+      "kr_sha256": "5e4eed9ade102f16f5d8b455dd25af558e9e0c4106e9f02ca5f103a910818180",
+      "en_sha256": "091b77cf321e26f3c732cb1d8c5717bb011c813dfac3b59228345bcbb6cd85a0"
+    },
+    "dataList[#4].content": {
+      "pl": "Powiedzmy sobie szczerze, czy problemem nie jest to, że okoliczni kupcy uciekli przez partactwo Klanu Teppu?",
+      "kr_sha256": "768f8b7ca832c94de7ffe002e20069df51bedf134f2f91e4bcb4e7817938c270",
+      "en_sha256": "8479f05850dc4a20b12aa1e09d55e25a2b6a60bef7f558b17a0402d76ddd39f0"
+    },
+    "dataList[#50].content": {
+      "pl": "…Ha.",
+      "kr_sha256": "73a9629fee734b9c8248c58b74a9495c2e03d2982ede4a3af1b7bece1f02cdfa",
+      "en_sha256": "d352289e8a81ce6033bba2b96cd3070ab7069151ae32c3296024761de84067c6"
+    },
+    "dataList[#51].content": {
+      "pl": "Serio przyleźli?",
+      "kr_sha256": "77b2cd494ce7bbe30171ff0304a8bb6c9023bb77ced722dccf8b9d4aa5739f56",
+      "en_sha256": "d937e948922184be6f058fdaf0b7cf03c5f0da5b8bb787dc83707b7757d4457c"
+    },
+    "dataList[#52].content": {
+      "pl": "Ale nóż nie przebił szyi Heathcliffa.",
+      "kr_sha256": "4577c3db52048fe6c58defb172c8560b4220eea0e69e081d512c8297053fb675",
+      "en_sha256": "6966e787766979015e07ebc7f1366bcefb92d7e7e82d3e954a75a6b0750a34d4"
+    },
+    "dataList[#53].content": {
+      "pl": "Czarne tatuaże rozsiane po całym jego ciele w okamgnieniu zebrały się na szyi niczym chmura…",
+      "kr_sha256": "768fff7758955c8bbf4d901bc1c67b49966113c9c73922c068185e7bc3f0366f",
+      "en_sha256": "d9ce7e7f73cf98d8993192e32c2253b0958f63101b8643ed3bbcaa26a61617a3"
+    },
+    "dataList[#54].content": {
+      "pl": "a nóż odbił się od nich z brzękiem.",
+      "kr_sha256": "7b93fca00490b40547f8e35fd085e84163b8f1e5a6c178f6d116d2cb0797aaae",
+      "en_sha256": "9e96535e26755fca5ab7ed3ec676918ad676acf3bed769bdeda073e0beea3ba3"
+    },
+    "dataList[#55].content": {
+      "pl": "Chłopców pilnuję tak czy owak za każdym razem, ale jakoś tak… czułem, że na tym się nie skończy.",
+      "kr_sha256": "d5eb966c4e6dea30e43902cea0920490e62b78abdf692325515f608d67ac0d48",
+      "en_sha256": "ec96148b3d088b6635e2372ce75bd28963888223b242712af82d01299e48c0f4"
+    },
+    "dataList[#56].content": {
+      "pl": "Co jest, w informacjach nic o tym nie było…",
+      "kr_sha256": "10e48126cf583ceb8d90dd0a06103789affc2c40ad08c9012e37df7c16069b0a",
+      "en_sha256": "41161a12b0b51bfad06de4fca16a867f0b638e2a068ccfb4e9a532c35b6e0b88"
+    },
+    "dataList[#57].content": {
+      "pl": "W tatuaże naszego Klanu Kurokumo taki nożyk nie wejdzie.",
+      "kr_sha256": "d653bc497c6be40b182ac9ecb91dae2c99dffabfc43b0467fb7e5b042ac3634f",
+      "en_sha256": "6e067c3d5f92b83e6e375f47f12888a146490d137f71922474e38649c38abb83"
+    },
+    "dataList[#58].content": {
+      "pl": "Chyba że wasze tatuaże nawet się nie ruszają, co?",
+      "kr_sha256": "5ce6df524e6f9a79abcebcfa90dac4441c2ceed00e281cd149aa656fd429aaed",
+      "en_sha256": "cfff7d8fce4d4bf897f3120944f467a46085a8cecdddb22eb674586c530a6c1a"
+    },
+    "dataList[#59].content": {
+      "pl": "Heathcliff znienacka dobył miecza i kontratakował, a skonsternowany napastnik bezradnie nadstawił szyję.",
+      "kr_sha256": "74ea7d361f9eed08230a3a4115581b5510eff577b4b971dfd4117196f30f846a",
+      "en_sha256": "97a3779149be03e91e6bf4d3719cce9b0ae972b671dda10db438fd7436d7a968"
+    },
+    "dataList[#5].content": {
+      "pl": "Na razie to Klan Kurokumo, który zebrał najwięcej haraczu, powinien wziąć na siebie większą część daniny…",
+      "kr_sha256": "47641c7ad3028487285a176077f8eaa0dcab04d5944873cb33b4e59a7d0e260c",
+      "en_sha256": "70e78879465ede51b2d0cbbea5e22f6b27218aac60e03630877a3b1fc5655627"
+    },
+    "dataList[#60].content": {
+      "pl": "Ściąwszy napastnika, Heathcliff od razu wybiegł na ulicę razem z resztą Syndykatu.",
+      "kr_sha256": "3502b0cbbfd11f86758bd1d6f735583846743fafb5e0a27f66bd2ecad9871408",
+      "en_sha256": "162623b8b1c279a667d8bf7f336c65d278bff477c2c13bf990a911a57029fbc2"
+    },
+    "dataList[#61].content": {
+      "pl": "A tam…",
+      "kr_sha256": "40be901a69bbd26fe5897d25216f4a5b0b0c6615f41dc740e173b3e24da41d09",
+      "en_sha256": "5b95de8f87fd0b8719d8d0fa217d856ec88b7a951bf07d0094ecaf9d67ed291a"
+    },
+    "dataList[#62].content": {
+      "pl": "Sam kazałeś nam czekać w gotowości, a wychodzisz ostatni.",
+      "kr_sha256": "2cc11bbecc518219605adf80deb0b9fab092251627df5e15b68dade8a856abc0",
+      "en_sha256": "6718b10702c7097b6e4dcd513750bba21091306af1188dafa0b475b3e481de35"
+    },
+    "dataList[#63].content": {
+      "pl": "Bo robiłem za przynętę, a ty mi tu… A, nieważne. Mniejsza z tym…",
+      "kr_sha256": "8265662fbf734078b3fe31a53ce8a5391a7827a2ba609d2e4266a151bff21521",
+      "en_sha256": "78982a9b12eb4f7a18fb5595c4ca516958799acf9556ad3cfc0c86c46a14f11c"
+    },
+    "dataList[#64].content": {
+      "pl": "Ilu tu jest tych gnojów?",
+      "kr_sha256": "47386cc2c66c7ff7c87fc673e861a8d1d508bece1171ae784b6c8d95440238fd",
+      "en_sha256": "ca01d080101e7d3cdde8d630206d7c88c329bc3194f8d90b813c756fa53490bd"
+    },
+    "dataList[#65].content": {
+      "pl": "…Sprzymierzonych organizacji jest więcej, niż sądziłam.",
+      "kr_sha256": "d294a9649f1676bbe730370f969a74cd71bddcc4da3f1da425ba23b98df4a268",
+      "en_sha256": "50a58d6c885032d3871cff17d7b867dd00d6ce75edd727b609712276d848b114"
+    },
+    "dataList[#66].content": {
+      "pl": "Mnóstwo organizacji wyległo na ulice, by dobrać się do Klanu Kurokumo.",
+      "kr_sha256": "32f63db238e9d2c7317ed07b10ad3c8010bf9518274254067f1bc7aa3f06921f",
+      "en_sha256": "11ac43f92bde93d8942a7010fa1db44e350cd1f001fc3d07057adf2b6164884f"
+    },
+    "dataList[#67].content": {
+      "pl": "Za kogo oni mają nasz Klan Kurokumo…!",
+      "kr_sha256": "1f52d5d7970f5903392f13e6fd2e78e4b4d872949a1f1b6a27638daa7fce3f15",
+      "en_sha256": "594114de44fceeecbf93b237df63e9a6a29552a979c324e4311f821917b0b049"
+    },
+    "dataList[#68].content": {
+      "pl": "Wicedowódczyni zaraz tu będzie.",
+      "kr_sha256": "3a5850eb76770ddd07708cacfe7a8a50e76e8cbe6dcf33b4088f5bd30e97e525",
+      "en_sha256": "0834639af22e8b46c0f2c67c8fafe33631c0f1859047279fc0b48fa827cf835f"
+    },
+    "dataList[#69].content": {
+      "pl": "Do tego czasu… jeśli się tu utrzymamy…",
+      "kr_sha256": "5a32008f8328c17c87aaaeb8f14d1390670a45b32fdde3fe8fc975aa75eac009",
+      "en_sha256": "4af737cd0d18bdf712e66de3220cd84dc0d9a8e93f4fdac977815ada7fdfc37b"
+    },
+    "dataList[#6].content": {
+      "pl": "Frakcja Węzła się z tego wyłącza.",
+      "kr_sha256": "ba8f492b9a7373d1b9a3bc68c1076ad0347714f0947ff35e9eee4277c150cd34",
+      "en_sha256": "81b1a6b98f33dc59863ec05fdfbbf99264f35aefda40db5b6d7d4cc097c41d10"
+    },
+    "dataList[#70].content": {
+      "pl": "Nie.",
+      "kr_sha256": "f05525bb2385ed4397718fde4e64cfb5e0cd4a6ecaaf74e5f1f5f23fdf63599f",
+      "en_sha256": "3d08b37cdf5c2183bc5d33dda0ba25815d4430bcfee0340f1f5bc1eb3adff06f"
+    },
+    "dataList[#71].content": {
+      "pl": "Bronienie się to nie w stylu wicedowódczyni… Trzeba się przebić.",
+      "kr_sha256": "6ffe327ee657e7072ea15dd483f4f2c63e88421bf0118d096e544fbab9bf6a14",
+      "en_sha256": "e56d48d0ce9ec4a12aa061fe0bb9f74abecaa23e3da2707cc9aebadc380735b4"
+    },
+    "dataList[#72].content": {
+      "pl": "I tak będzie chciała załatwić wszystko za jednym zamachem, ‘rozstrzygającym pojedynkiem’.",
+      "kr_sha256": "e7f7f24406c859a63ff79c730a32523573f0f2c6dd0e64ca7cddd850b767c1ff",
+      "en_sha256": "529e4680839fb70b85236dc8dff0527667ab4006cfbd5a8b1765fedecd8c2cf4"
+    },
+    "dataList[#73].content": {
+      "pl": "Rozstrzygający pojedynek.",
+      "kr_sha256": "c1d9a5f7af128d18cd239eae762f66221f503ae5ed8017c39d87b044f22dfa66",
+      "en_sha256": "a30c8a71cd3f12386a0d4301e86faf777f2e391c92d49d9dd61fa69ae04db5a3"
+    },
+    "dataList[#74].content": {
+      "pl": "Pojedynek jeden na jednego, do którego wiele organizacji ze Wschodu często się ucieka, kiedy rozstrzyga ważne i mniej ważne sprawy.",
+      "kr_sha256": "3ca424c3778873aa0bc854b7903b2341d5e6517fb48e21236d4c011e4b53f0ff",
+      "en_sha256": "01468a48e47a53b9f22d2023ba05567f0b3f82cf9386ebe6f7643615847d610e"
+    },
+    "dataList[#75].content": {
+      "pl": "Rzecz jasna porażka czy odmowa nie pociągają za sobą żadnych ‘oficjalnych’ konsekwencji, ale…",
+      "kr_sha256": "b81220f08e685621a732ab5b46ad7748187bfc9936426fc012d0cf71a37b53a0",
+      "en_sha256": "3b2fb08557655c122f1aef8eddea2e9ca1f5214cbe3ba3c1d307eb03d035785f"
+    },
+    "dataList[#76].content": {
+      "pl": "na Wschodzie, gdzie rozstrzygający pojedynek wrósł w obyczaj, taki wybór musi mocno podkopać morale własnych ludzi.",
+      "kr_sha256": "884b9242c12f0a4671a16150f6608b5370e4fa6f1370265fdde1356881e1fc9d",
+      "en_sha256": "7c90975e5ebb1e81dd3767e5c4b8a210adefa899e5e7769b4f54f7298ed45176"
+    },
+    "dataList[#77].content": {
+      "pl": "A w walce, w której bierze udział wielu ludzi, morale to bardzo ważny czynnik.",
+      "kr_sha256": "5918e20aa2aaf27b8227d59e1dcd28548c09ff138af6f5c5f0319c919b8488d7",
+      "en_sha256": "36a1ca73e297279822972e396c1a466fb95a7c3a7dad0cd36543fe7684024b9f"
+    },
+    "dataList[#78].content": {
+      "pl": "Więc trzeba się przebić aż do miejsca, gdzie stoi ich herszt!",
+      "kr_sha256": "ce200290a767bf11b4fec68aee051e0fd832c782f5aaca7ed10a5e4672e56aa8",
+      "en_sha256": "4329949f43b7235eb4ab68a3eb2635c41cf4e1e75684f1eb77e8225bc49a0ad5"
+    },
+    "dataList[#79].content": {
+      "pl": "Heathcliff ścisnął miecz i rzucił się naprzód.",
+      "kr_sha256": "61b459ccd181415d516af8654e4fc05d46e0c73361859884d9dda1c70e888041",
+      "en_sha256": "5fea59429df5f85c06e9f594fd6f6d8acf0d2786a3129351b37e144b4927e2a7"
+    },
+    "dataList[#7].content": {
+      "pl": "Ten zawinił. Tamten ma dopłacić.",
+      "kr_sha256": "879b9bbae9f4dd139ae02d04b127eda2923575b2a3a1e68b039350f9076ddb45",
+      "en_sha256": "3af9e9db42d0a53ef597e717d6615a57c17c08103f098f3338794e4869fbec74"
+    },
+    "dataList[#80].content": {
+      "pl": "Drobne ciosy przepuszczał, ufając tatuażom wzmacniającym,",
+      "kr_sha256": "297a540b797b83fc7db4360030eddd42097ee0ae6cd5d765371716468fbdd509",
+      "en_sha256": "e8f20a63982c533582793f2e0a658a44e46f5d491103334fa2a8c815fa91b944"
+    },
+    "dataList[#81].content": {
+      "pl": "i parł naprzód, bez ustanku tnąc wrogów.",
+      "kr_sha256": "4642c7371d6331e635ef3ea731b3749ae0445d070441d6393c8840fbe31f2410",
+      "en_sha256": "0ed934302b3d77bcc532368f6070dc59c7d6a54660b1762599eddfe44541dd38"
+    },
+    "dataList[#82].content": {
+      "pl": "Ale ten zawzięty marsz nie trwał długo.",
+      "kr_sha256": "ad3de7d84a9c0541e491e43a4dd9865d00e69010bba2bba3253156e53f67b30c",
+      "en_sha256": "f56e69765e92850be76ba1ce2031bb60747629e7a6d72f4f18a64862b9470bb0"
+    },
+    "dataList[#83].content": {
+      "pl": "Bo drogę zastąpił mu ktoś, kto wyglądał na herszta napastników.",
+      "kr_sha256": "6d1124307f09c66a13a9c8f3d255aaf039d0eb5252c50b11c056dbc08e1fa9b5",
+      "en_sha256": "2ca201884f9e042094ec00c781c57cc8a2a0517fdf548995e49a36c52d88039b"
+    },
+    "dataList[#84].content": {
+      "pl": "Kh!",
+      "kr_sha256": "6963a0ec96aaa067b9b290a685612c76ed79e670e3475a24b028bdba9cb54c48",
+      "en_sha256": "d895a9b0ef257a8ea18ff1dff17452fced8ab6131413b50e648198c770914d22"
+    },
+    "dataList[#85].content": {
+      "pl": "Heathcliff walczył ze wszystkich sił, ale wycieńczonemu do cna nie było łatwo wyciąć w pień tylu wrogów.",
+      "kr_sha256": "cd2a8799815ceead1be915ff65db6828e571ddb197961fd2b874ab9ae78464eb",
+      "en_sha256": "0fe70f68c4833ea69c12afb0eaa907bdc70e66b38303ce96bce41157eab85990"
+    },
+    "dataList[#86].content": {
+      "pl": "Raz, dwa, trzy.",
+      "kr_sha256": "7a0533071f8c56d84c9d2c697d24fada3f147df57440bc6436676bcb38e545a4",
+      "en_sha256": "a8db19f2ee4707812db67e59473f91f26b3201fb93ac4d8865e95c513cdb47d7"
+    },
+    "dataList[#87].content": {
+      "pl": "Z każdym kolejnym cięciem jego postawa powoli się rozsypywała…",
+      "kr_sha256": "7f671b0f20dd66aaff57b084a1a7cb47927bf5a9607293eefdd0ffd52f6cca4e",
+      "en_sha256": "94d8de6c34f2a2e7b7aea747f1c2f13b2b53742e6aadc7bc623abc3a2ffc964a"
+    },
+    "dataList[#88].content": {
+      "pl": "a kiedy przybywało ran, przed którymi nie osłoniły go nawet tatuaże wzmacniające, w końcu padł.",
+      "kr_sha256": "e15a900f789a7b866d342a4a39d927b45f36b5a334bed0bd02c182418c36994f",
+      "en_sha256": "f3bad7dccd01f679f3713d3adce29e572c6473b0e31686040ee40bdfa8e6abb3"
+    },
+    "dataList[#89].content": {
+      "pl": "Ha…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "78a1e3610b0c72cf60d6dcccc947521c8909a38b6292013949c9b52a197180d9"
+    },
+    "dataList[#8].content": {
+      "pl": "Ludzie, którzy kopcą papierosy i drą się wyłącznie o rzeczy, które w niczym nie pomagają.",
+      "kr_sha256": "e9f5cc08ee864d89d8436bfc21e1f8ae008057b9aa48962ab2503afa0fec468f",
+      "en_sha256": "b5025d0a6481f5272983b3f7a2cc2867183dc40e02bf5fc7dd63edf6fffa16b8"
+    },
+    "dataList[#90].content": {
+      "pl": "Prawie się przebiłem…",
+      "kr_sha256": "53db79867cf63af165eecbfa1cd66cd82c62a236296d67445ee38e35a68004ad",
+      "en_sha256": "a014e766692243897ea748d6ed0cd0c2c3e7eebc4cf3a751b1a0e9a4f8a4ee83"
+    },
+    "dataList[#91].content": {
+      "pl": "I wtedy.",
+      "kr_sha256": "5cd433c6e7885b7ee9524e6a73b91030fd36349a0e72685e42b2b1cbdccbc946",
+      "en_sha256": "77d31538785ac76a5774695bf4eb993f4017c63c6975e08d0022d81028ce3903"
+    },
+    "dataList[#92].content": {
+      "pl": "Trzeba było raczej poczekać. Żałosny widok.",
+      "kr_sha256": "5ecc8aee899dac5e58a0299bcb3d0c1f38b98dfb1858683c29475e1f413d5bb3",
+      "en_sha256": "d6b28abbe188a8982d99cd733679e8aafaad1e5d333ca9a5dadb3b65635fdf50"
+    },
+    "dataList[#93].content": {
+      "pl": "Z tyłu zbliżył się odgłos lekkich kroków.",
+      "kr_sha256": "484dedeb7bb2bee5aec33b62669e18a12c1d1ebedff5a22a13fd251d34fa411e",
+      "en_sha256": "5c8ef64fe2fdfc00c6a4125fd1f6ed9fd7b7bf3be01496f160626ad764fcd850"
+    },
+    "dataList[#94].content": {
+      "pl": "…Wicedowódczyni.",
+      "kr_sha256": "febadcb64f81f47140ae69b7fafd85d1829982e66e39deeadc0276e8392237c2",
+      "en_sha256": "9c4591e55b138add9b381d941f10f9eaa8b0a96285cafa802c1ede9c6c724775"
+    },
+    "dataList[#95].content": {
+      "pl": "Za dużo ich było… Heh. Nieźle się spisałem, co?",
+      "kr_sha256": "1c6afb0d252eee8d8e998dada07551298a5af45345c01c588122881ecb980390",
+      "en_sha256": "d6ef6a7a92fdcd0b074afdb8119f9a1e158f3c374acd7f614ea7f366f661aca8"
+    },
+    "dataList[#96].content": {
+      "pl": "No proszę, już mi wchodzisz na głowę, jak ci się podoba. A sytuacja nie wygląda mi na odpowiednią do żartów.",
+      "kr_sha256": "2325b92717d5be08c7142b8b25cffbdd8a1bc5895377b8bcbfb9b710d4200665",
+      "en_sha256": "4624b16950a3de739568d2092f445f68620f840162d4e46d483f84a01687d2e5"
+    },
+    "dataList[#97].content": {
+      "pl": "Weź nie rozśmieszaj… Jakbym tu teraz zgrywał powagę, to byś mi nagadała… że obciach.",
+      "kr_sha256": "aa9ab07252dbb440d505f75768ce6e1eb38497d720af1e90ed524cf0a653c515",
+      "en_sha256": "14ed4d6560c2aac328965eaa1406f7091b4fe752fa9f5e13f217b21edd01a0b4"
+    },
+    "dataList[#98].content": {
+      "pl": "W sumie racja.",
+      "kr_sha256": "c4bee19259de69ea32573d419f7dc7271e98464e8432379f78c6d883e96102dc",
+      "en_sha256": "ca3dd92f2c462da9aab26d1bca54a7de0e6048f16c3da6e12d523d73ef0fe94f"
+    },
+    "dataList[#99].content": {
+      "pl": "…Nic się nie zmieniasz.",
+      "kr_sha256": "4cb2066b8f101208f09aa547664ec659db64159fcfc69a5d3f91e7addc44a6ec",
+      "en_sha256": "6c4cb3a31ebe3e30d62c1ad42fed3a4e8baa3bcb2b64e69a99064c6557de2ad5"
+    },
+    "dataList[#9].content": {
+      "pl": "Heathcliff patrzy na nich z miną kogoś, komu to już bokiem wychodzi.",
+      "kr_sha256": "428dd408d20e101f630e9c798b5671b32b0bb6b1c82fb7cd5cda27d845db2eb4",
+      "en_sha256": "3af4cbc43328f9c03a5cee80459fdef268e9c34cc4817f8d1402c159c9f42616"
+    }
+  }
+}

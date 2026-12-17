@@ -1,0 +1,89 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Koniec końców zbójców wybito do nogi, a wioska odzyskała spokój!",
+      "kr_sha256": "bb878f47a08113950ec9831d226211c5add4a9c9617f3c9234eabc12bb7b55a7",
+      "en_sha256": "4722d68814ac8b7a2477da4486bbf7eae6be1e5914f243b1c951d9228523eef9"
+    },
+    "dataList[id=10].content": {
+      "pl": "“…Hę?”",
+      "kr_sha256": "b82d638542dc1272a79372c7109b608a867b362ef931ed1827ff4ca0b66bfdd3",
+      "en_sha256": "c6474d3ff1cce6ca89fbd193c5546b574289ca4be5ddc3ce429291ab7d523de0"
+    },
+    "dataList[id=11].content": {
+      "pl": "<color=#ebcaa2>Eee, a zapłata… nie wiemy, jak mamy zapłacić… nie mamy pieniędzy…</color>",
+      "kr_sha256": "53d4c58e1f0450dab72a4e0d6da3329d0a677f514d68336b234e61a21bdfdd13",
+      "en_sha256": "459febc98fe7507cb1ef1ef945d6b8e2930a9b6a76fcca86f909f3bc9e4a3ec6"
+    },
+    "dataList[id=12].content": {
+      "pl": "<color=#ffef23>Choćby te trampki, które masz na nogach… wyglądają na całkiem drogie…</color>",
+      "kr_sha256": "f2deac7a1bcdc7c756b58bea075b719a7b2af3c6047428b2ba8b3c346e1422ec",
+      "en_sha256": "b3af6b7bac7455b8f53f0cff2a686170ea31323b0b9baef68ffe4394cbb364c5"
+    },
+    "dataList[id=13].content": {
+      "pl": "<color=#cc2424>Cóż ty pleciesz. …nie czyni dobra za zapłatę!</color>",
+      "kr_sha256": "ae92e37e7c9eeadc5de75407b858d860c0d557559af8af6554115ccf71fbc63b",
+      "en_sha256": "55e747ab5fb99bb0c58dc31e23dced9a7b0cd91a87205f49b61d666a84535e91"
+    },
+    "dataList[id=14].content": {
+      "pl": "<color=#cc2424>Ale cóż, jeśli koniecznie chcesz pomóc…</color>",
+      "kr_sha256": "9ddb34abf94562630a56455cb6937623e9758e77dc756fefae1e67b7adf2ee69",
+      "en_sha256": "73d1f0735d016dba1b3ce297465f18718eee5a18705254ee088ae5320f17eac2"
+    },
+    "dataList[id=15].content": {
+      "pl": "<To wspomnienie… to Don Quixote…?>",
+      "kr_sha256": "26845a80fafdb083702e7172bfa386021ffd9eb76367e9bdd3c7bd24a4eefd26",
+      "en_sha256": "407833064b2fcbd878b7b69d8b428b5e4eb5fbf03c148b7a76182932a48976a0"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ojej, na scenie zapadła cisza. Może przejdziemy do następnej opowieści?",
+      "kr_sha256": "504fc9072953bc5b24ffdf7ca329d24bbb5786b9954c701ffe62be7c7369c232",
+      "en_sha256": "f0438ad54a79fcdf7ddc0ba53d5c6ac3b4ea264fb5699a50d5042f4b686e5775"
+    },
+    "dataList[id=1].content": {
+      "pl": "“Pani Don Quixote, tak bardzo dziękujemy, że obroniła pani naszą wioskę. Jak możemy się odwdzięczyć?”",
+      "kr_sha256": "748a64478507df6c070651ccea51ad72895118321ba1c04f4d3edfaf855b8c28",
+      "en_sha256": "8c98851e9a7a93838ae74c69d859fcb6692ba93b2991234bacf0170a79d81df3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Mieszkańcy zapytali o zapłatę.",
+      "kr_sha256": "7468801c972cc5bef4ed60060cb36dcb80902efec5042d0a3c46863e973e634c",
+      "en_sha256": "7a6a2946eb0b92c21c54ba8d61ce9fd026e666869295aca97c3e630367e69b74"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nic dziwnego. Zwykle przecież zlecenia przyjmuje się za wynagrodzeniem - któż podjąłby się takiego trudu za darmo?",
+      "kr_sha256": "d6f3c45d74d2798fef8bc9dc2410fb3fd84b83a15e660c8226fed08affe1bc59",
+      "en_sha256": "abdec6b55a7fa2590bc688633d7d9abf2eb346d1a93abef910385eb29797c0d5"
+    },
+    "dataList[id=4].content": {
+      "pl": "“Nie frasuj się, uczyniłam jeno to, co do sprawiedliwego Fiksera należy.”",
+      "kr_sha256": "96280a93641584960470d6a882e1d3f530f47f67049014a341fb5e2fd3d7e8dc",
+      "en_sha256": "35a8c2fe75c1153590743ca7f4cb1b4d60e125d060f51728fd5df7ee0f82862a"
+    },
+    "dataList[id=5].content": {
+      "pl": "“Co? Pomogła nam pani za darmo, nie oczekując żadnej zapłaty? Ani grosza? Naprawdę?”",
+      "kr_sha256": "06ba6eb5158a695a1d16d3935d37cde0b2abae03d41f00eb094e8aea658e91eb",
+      "en_sha256": "b55342d62a5d5df0c9bb3c99f83f337aa50579edb26279d72771e044af451332"
+    },
+    "dataList[id=6].content": {
+      "pl": "“A jakże! Taki już jest Fikser. Ach, ale jeśli koniecznie chcesz pomóc… jest jedna rzecz…”",
+      "kr_sha256": "aaed2e02f59e818d935109df73ed0ddc3b98fcbb30fbc4006bdcf5172c8df9e0",
+      "en_sha256": "b06330d9bed5bce98ea12566599713c37ba236abf9461b1896c60dedf29a47e1"
+    },
+    "dataList[id=7].content": {
+      "pl": "“Proszę tylko powiedzieć!”",
+      "kr_sha256": "26b114ad616d10ec4cf1e4600215eb3800125021c6919f11007692ddab0907cd",
+      "en_sha256": "f6428ae5193b3d1ba8a80fb58f8bf7dfbd0116f5962b6ec8688c2ac5b2498c01"
+    },
+    "dataList[id=8].content": {
+      "pl": "“Otóż…! Nic wielkiego, zaiste… Chodzi mianowicie o to…”",
+      "kr_sha256": "4cb4c55ca296a3a73269fe1ef405af8492ae4191744a7f1d03e451cf671bb626",
+      "en_sha256": "d5e433e482cce9fe5ac8c09b48c4fe780425cf8e7450ec49f909d7b6dfe158d1"
+    },
+    "dataList[id=9].content": {
+      "pl": "“…”",
+      "kr_sha256": "3ac068b8c931bc71cfc6e16d0f84600864f8b11d5a5f1e3fabaeb5f2a3c644da",
+      "en_sha256": "3ac068b8c931bc71cfc6e16d0f84600864f8b11d5a5f1e3fabaeb5f2a3c644da"
+    }
+  }
+}

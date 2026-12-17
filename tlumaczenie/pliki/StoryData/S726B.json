@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pojedynek był tak wyrównany, że żadna ze stron nie mogła przeważyć…",
+      "kr_sha256": "a59028a068b21cbb70e084984067c267143964374f5043bb295acf6c75d8e194",
+      "en_sha256": "71f82af17adb1a8054470b3bb128f2d1ea29422490f55c5ff8c70a06790a8015"
+    },
+    "dataList[id=10].content": {
+      "pl": "Rzecz jasna, mój kunszt był odrobineczkę lepszy. Gdybym tylko chciała, zapewne zadałabym cios ostateczny.",
+      "kr_sha256": "e33dd03e58429ca6fada2cfb4ed4ed1a0c76b51165082a9386cebd903a1bdbee",
+      "en_sha256": "5aaeabf16d9906784d74e030e3311ed48305f8215f3eda2a800b67060a2e2a9c"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Oboje pojedynkujący runęli na siebie pędem, z całych sił.",
+      "kr_sha256": "9c50f5b77526d37c0e837a8c7e25e1af02efa147bb323537a06a1bc9e4a50872",
+      "en_sha256": "9d52a90468301309e8b87edb604525cbd801ba824b6b42b55754f25f76652f26"
+    },
+    "dataList[id=12].content": {
+      "pl": "By rozstrzygnąć wreszcie, kto zwycięży.",
+      "kr_sha256": "37d85355673e7a74b12824a4a14795b1179fe3bae7ac541f895a7ffc80558a3e",
+      "en_sha256": "449756cffbcceb4ffe28b0a58f0a784f189d8d6b4363d2b1522b55aae78d590f"
+    },
+    "dataList[id=1].content": {
+      "pl": "…a widzom pociły się dłonie z emocji.",
+      "kr_sha256": "02055cc769e83eae4fd997a8dd727798399171155a64c331f5e926852d4545ab",
+      "en_sha256": "6da234b942b5328144be7bce4282704eacb567ecf75c0b9af94f93eb96dbb185"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wkrótce zebrali się nawet tacy, co nam kibicowali.",
+      "kr_sha256": "3fe9d970492f7930ecc975220fbc5085d3042dd5f5f69b30e3812df9cd3b440f",
+      "en_sha256": "1f0d9e3569e92aa9df6dcf6bd6cf9df87aa25faff82c209614d534ca558f5300"
+    },
+    "dataList[id=3].content": {
+      "pl": "“…Don Quixote, do boju… zwyciężaj…”",
+      "kr_sha256": "1d5904ece3c3fd7fdfa8780d501cee7bba1de53edd6fd908bd7694ca3a047d3b",
+      "en_sha256": "3303b33510f331259600515ac02d81402a59a18c7e6ea40dfe0fb400bd16abe2"
+    },
+    "dataList[id=4].content": {
+      "pl": "Pfha. Patrzcie na jej minę. Bezcenna.",
+      "kr_sha256": "7fef03da1ce59bfe5379c6cf3fe2f82bd6726598c4f36e184f1bcdd6cd36e118",
+      "en_sha256": "8902cc985bb116cb25b08d6b64b7e822f12a49cf8efc4e49f0c7358048475561"
+    },
+    "dataList[id=5].content": {
+      "pl": "To ja będę kibicować Rycerzowi Białego Księżyca. Dla odmiany.",
+      "kr_sha256": "1c2c08e5f64b389706afccaf95f572110d3e66ef795ba500b303fdc8f81c90c6",
+      "en_sha256": "5fdad249f05f75d80548602b6cdd5ddb8bdb45ea88d0f39787f710d6bcf6763c"
+    },
+    "dataList[id=6].content": {
+      "pl": "“Hej~ Panie rycerzu, dzielnie~”",
+      "kr_sha256": "6f0527bebc6c84d9950c40938702be2274a259ebaff6d50aa7a6b6310eb59ddc",
+      "en_sha256": "7f8ea7b07978c979a595e4464b64ddcd24d5086bd76b29d0ebc853810eb14680"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ostrze moje dosięgło lewego ramienia rycerza, a jego ostrze musnęło mi ucho.",
+      "kr_sha256": "8b77b3b6563e68e6ac87e3372ace89a193208c7474b8771c8ccde7422dcfdd70",
+      "en_sha256": "5f0dac1c45ff7fbe1c12cd7225d162c2166650b5b405350c0b31a2114b168437"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wielka poszukiwaczka przygód Don Quixote ranna w pojedynku? Czy wszystko w porządku?",
+      "kr_sha256": "8cfe2f0ab2d2c5994422bc09381731f2026e8402a2f496af52311dfd16d4bde5",
+      "en_sha256": "4be68dc59fff93ab2fc6ae2bc6b5f0a5af3dcd50cf702d767d49e6f98fd47316"
+    },
+    "dataList[id=9].content": {
+      "pl": "W najlepszym! Rany odniesione w pojedynku rodzą jeno chwałę, nigdy zaś nie przynoszą ujmy!",
+      "kr_sha256": "54e7eb4e333e39051a25c2d76a570558ef4523329e1f8562cf3de0ff8aa931fa",
+      "en_sha256": "336d2396777b80c7a91e5168b605c0a8e7ed8466b17ca0f5bd22f5012d598487"
+    }
+  }
+}

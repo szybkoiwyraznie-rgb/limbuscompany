@@ -1,0 +1,424 @@
+{
+  "entries": {
+    "dataList[#0].content": {
+      "pl": "Zrozumiałam.",
+      "kr_sha256": "1da1f343f3e087e5afb18f56f66a2974e33c45b0d25d65e8bd9635271b229765",
+      "en_sha256": "fca369100ba405df1f4738939a1d0def226dd065dfd449c310ca3760da7dcf10"
+    },
+    "dataList[#10].content": {
+      "pl": "Mówiono, że “Faust” wie wszystko. Zatem i to, czemu tak postępuję…",
+      "kr_sha256": "c787790bb69e002ac505b6d6a55481e7e66bbe89f180a04403dd73a7c3751539",
+      "en_sha256": "0621bd3343a1fd6a71a260e02f8c42527a39ca34906feba196dab3556a946d17"
+    },
+    "dataList[#11].content": {
+      "pl": "Hm. Czyżby tego akurat nie wiedziała?",
+      "kr_sha256": "38e9382b7883898affd588b4114ce03d157fc952f79a89fe548b6f757c940abc",
+      "en_sha256": "e25bbf710b9a2c8f18bd0d77ebf5be4d48e9bb88774d61ae47bc5ded87f0275d"
+    },
+    "dataList[#12].content": {
+      "pl": "Wiedzieć wszystko, co się wie, a nie wiedzieć tego, czego się nie wie. To samo powiedziałby pierwszy lepszy przechodzień złapany na ulicy Hongyuan.",
+      "kr_sha256": "227eabf5fe11ee2f13061d19edb53c9b62ea608a6fa0ac304525f835f74d64a0",
+      "en_sha256": "77c8423320fb18ebad4a22d5e20096cbbdf0e3c4f448071f505f9763113e41d6"
+    },
+    "dataList[#13].content": {
+      "pl": "…Wygląda na to, że to ja, uczennica znakomitego nauczyciela, muszę naprowadzić na odpowiedź.",
+      "kr_sha256": "6c7545de6ec4566256d4366149dd589e47bf1e4a6aca16d5f85ea0cb6fd97215",
+      "en_sha256": "3692478ee26175499bd54d2b2b08a90605c3f750e59f5f1cf30d2e4322ccf8c1"
+    },
+    "dataList[#14].content": {
+      "pl": "Była to pewna noc. Lampy jaśniały olśniewająco jak księżyc.",
+      "kr_sha256": "448a459573ca6a24d4927099487152d7c2f62c5bd3239a476231d0c4658bee5d",
+      "en_sha256": "2117eefe819921c73e3480d70f575339d7d35be5b28e5145fcc27275106c243a"
+    },
+    "dataList[#15].content": {
+      "pl": "Szczerze mówiąc, wtedy byłam pewna, że z jednym mieczem w ręku przebrnę przez każdą przeciwność.",
+      "kr_sha256": "da3cd9178cb282dbd071388e827ee956ddc6eedc19544b7a21b71059aa143542",
+      "en_sha256": "c1fb2d548ec97250dfa039beebee9939ec295cd39b758d703edc07f6ad771ff8"
+    },
+    "dataList[#16].content": {
+      "pl": "Toteż nie miałam szczególnej ochoty zbliżać się do Gesellschaft ani się czegokolwiek uczyć.",
+      "kr_sha256": "6de82a32e343b1b21c6e3adb59644804f99da59fc6f764b216cbd4bb609d9fee",
+      "en_sha256": "a37c7a580191e2837f65feda65edf329026f487e9428b5ed5c934faa8eca7267"
+    },
+    "dataList[#17].content": {
+      "pl": "I wtedy spotkałam mojego pana.",
+      "kr_sha256": "f81bd7d3dff8873aeed8f3a674049cbab6d4b73e5d12c052dcc6646d19eaeabc",
+      "en_sha256": "b881407a4da9c4986d4ef61c958895856b2c9b040a53c670b8adf05f14f38bbe"
+    },
+    "dataList[#18].content": {
+      "pl": "Ojej! Kiedy ktoś tak zajadle wywija mieczem, ciężko się rozmawia~",
+      "kr_sha256": "f569002f867d7e1d9158a8d1da655218ba729ddeb3d1eb67a26005423606e1d2",
+      "en_sha256": "7865fc063d28da2017c7030915421fe3ee814016dd6fea154e1ee51c9137a6f5"
+    },
+    "dataList[#19].content": {
+      "pl": "Jak na kogoś, kto tak swobodnie paruje, żartuje pan zbyt wiele.",
+      "kr_sha256": "c854e77593d984f0565edd6cf853d5c44e2bab2473e54aa4fd7fc2a912a1a12b",
+      "en_sha256": "72a75647313422d8e7095a49d0b2def9374554d5992bd0a27c95a3e5c3b45df3"
+    },
+    "dataList[#1].content": {
+      "pl": "Czy Faust z kierownictwa chce przez to powiedzieć, że jestem niepiśmienną siepaczką, która nie potrafi zmienić zdania?",
+      "kr_sha256": "e62efa44dc2502a4397681f571c831d30de546317367833c67b415a237f65df8",
+      "en_sha256": "4fd41960dfed2d11f1dc82aff486dca1d476365a38edce59708e6f84f40d8ce8"
+    },
+    "dataList[#20].content": {
+      "pl": "Ha, ha… To nie żart, naprawdę trudno mi znaleźć chwilę na słowo.",
+      "kr_sha256": "c9672faab6ed96c69a133f51802cfadfac0b1bb11707a1e59087003186939016",
+      "en_sha256": "fde5197009c4937e266bf511bc8b39b8f50028651c2c04832a75883e6641dd73"
+    },
+    "dataList[#21].content": {
+      "pl": "Skoro to nie żart… lepiej przy okazji zamilknąć.",
+      "kr_sha256": "ca1969b744b6d04f624e12dbb323fdc85a6816aaa0fe4baf60545d0d23087e17",
+      "en_sha256": "5d220d2ce29807e241ac286afe676fda3e8d34241affa3eabec27278f71a4d92"
+    },
+    "dataList[#22].content": {
+      "pl": "Hmm~ To byłoby kłopotliwe, bo bardzo chcę o coś zapytać.",
+      "kr_sha256": "b3266fa94d7854104b37706b1ff885a78e21ad652677263fd832eeb043308975",
+      "en_sha256": "48deb25279bc894b12acdbccc6da1ff1476724bc8e21d270c421c479a2172b51"
+    },
+    "dataList[#23].content": {
+      "pl": "Haa… Proszę mówić.",
+      "kr_sha256": "abb2d3402c544d1cce5270f9ec8b8d836914180b0aa80751ccd88a58df5ebdc7",
+      "en_sha256": "68705ce7572b04cba9fe6318c06fe24eb1537b3ba13bae70acbd69ee437c5a8b"
+    },
+    "dataList[#24].content": {
+      "pl": "Co pani lubi, pani Faust?",
+      "kr_sha256": "ea8027778be456a7cacf74ff0177bd16f6428e6d266c4d6e51e23008914f46cb",
+      "en_sha256": "f911cdcf303340a7628f7fb6ed6b74c6faa7ef68144174316da7ec7236bc22d5"
+    },
+    "dataList[#25].content": {
+      "pl": "Nie jest to temat rozmowy z kimś napotkanym na polu bitwy.",
+      "kr_sha256": "274339cf02ebd999e9ab026756ced3d37f45c22bb4a9f68a2742822b2914fb14",
+      "en_sha256": "278de52c57350e9207f8e753ed8ddc9abe702347ecdd3ab0c124d7185fdf3c71"
+    },
+    "dataList[#26].content": {
+      "pl": "Chyba że chce pan zyskać na czasie.",
+      "kr_sha256": "f2e112aecdf6f20c0e99cda4e228b93030cd25661d458d773366b84c7654224b",
+      "en_sha256": "9f6a4f45a128b83bf77bb22c3277dcbaf9827c7694b01e1721058902bc69ff9c"
+    },
+    "dataList[#27].content": {
+      "pl": "Ha, ha… A po cóż miałbym zyskiwać na czasie?",
+      "kr_sha256": "2bb4a65dbbd5f1f0d005d5ef4103983820d920589c90eff58033b443fc9a180b",
+      "en_sha256": "d252ee86e106505a391084b48eb20fb285ae415b32f23f37a8d6895983bc92fb"
+    },
+    "dataList[#28].content": {
+      "pl": "Przecież pani pan i tak już zginął z mojej ręki.",
+      "kr_sha256": "46c93c4e851a21188646857785750c6bc7d9fb3a97996daad7029f8297f72de1",
+      "en_sha256": "4fa0c043ee02e62acd00463c21ba37d5078af64bf1cd9c8d032ed7f389cb672d"
+    },
+    "dataList[#29].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[#2].content": {
+      "pl": "Nie? Hm.",
+      "kr_sha256": "f9a4b399937554be50ab4e849abece724ff26fdd2bb525879890f2df11f2d965",
+      "en_sha256": "5dbba18d3d409e7130d7fb34cb6b64df6e3a6d1210fb0a318d200353c58d424e"
+    },
+    "dataList[#30].content": {
+      "pl": "Im dłużej myślę o pani, przodowniczce Mao, która co noc przychodzi do Yihongyuan i zabiera głowy moich cennych podwładnych…",
+      "kr_sha256": "0a326d6cd98a660ceb0a63b33192601c08c3819de0a0b709e82529271f016246",
+      "en_sha256": "5325eca334987715a5b449033cc0ccbd30c7a2f8cf20a8bbbc01b74611ca0dee"
+    },
+    "dataList[#31].content": {
+      "pl": "…tym bardziej wydaje mi się, że nic o pani nie wiem.",
+      "kr_sha256": "c2ea382e628aa9ec2776c3d4598806383c768575769510b4f8ce65fd7b2e2459",
+      "en_sha256": "729868f1ea63b5853a94bcbaadee423432a0ae17fd2cdb4ca862f04714a87e33"
+    },
+    "dataList[#32].content": {
+      "pl": "A nie, jedno jednak wiem.",
+      "kr_sha256": "9a08650f8bb9fc4ccbd39a3374b3b92fb70557a7122ee5391cecb8fbfa061235",
+      "en_sha256": "efea505c39c2d62ca8e52d52ff34c517c527e31c20ae8f11197fe57e30f78535"
+    },
+    "dataList[#33].content": {
+      "pl": "Skoro wciąż żyje pani jak bestia… widać na rozmowy z Małym Palcem wciąż nie ma ani warunków, ani pory, pani Faust.",
+      "kr_sha256": "e2bf6d666ed128bd2d0656288333020ccecfd38739ad1b729462732ef901d82d",
+      "en_sha256": "8250a38d2afb34d4e97f1b64fa86e6f96c048c4615acce57503edd5ee303514e"
+    },
+    "dataList[#34].content": {
+      "pl": "A może powinienem mówić: Gwiazdo Dociekań Niebios?",
+      "kr_sha256": "39adc334d70ed67e919b4e960bab3a37196f6ea039feec82e2c4099c33980021",
+      "en_sha256": "63653392845014a143c7cbbf8512d292b182bc98eead255945f56d7f92b42266"
+    },
+    "dataList[#35].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[#36].content": {
+      "pl": "Miecz się zatrzymał. Zaskoczyłem panią?",
+      "kr_sha256": "b31205b0924d1210f02af6f20f7cde68db3a772e00514a0f8332250c19520bf8",
+      "en_sha256": "853e19c2794c707a8ddb79ea73c8429832077889338c673f7d974c3944cdff12"
+    },
+    "dataList[#37].content": {
+      "pl": "Jeśli ten temat pani nie odpowiada, wolałbym, żeby odpowiedziała pani na moje pierwsze pytanie.",
+      "kr_sha256": "2e73610de9cf8b20889a3d6bb0f052adfeb201d5e70c08d13e80164e40d76de0",
+      "en_sha256": "9b11600ce3f06ac01993a5d369ebb5a56c6e47e36bf5813f3eab218ae49ea425"
+    },
+    "dataList[#38].content": {
+      "pl": "Co pani lubi, pani Faust?",
+      "kr_sha256": "ea8027778be456a7cacf74ff0177bd16f6428e6d266c4d6e51e23008914f46cb",
+      "en_sha256": "f911cdcf303340a7628f7fb6ed6b74c6faa7ef68144174316da7ec7236bc22d5"
+    },
+    "dataList[#39].content": {
+      "pl": "…Miecz. Najlepiej taki, który wygląda na mocny.",
+      "kr_sha256": "5f87ea13018878fb7bc134109533a2b515eba7cf8963730ba7b48954f170d5d4",
+      "en_sha256": "bba74a1e04834104068bf42d71ed6baed88d31a07057dd2d5c3650a7211a7f92"
+    },
+    "dataList[#3].content": {
+      "pl": "Kwiecista oprawa nie sprawi, że zniknie właściwy sens słów, które odczytałam.",
+      "kr_sha256": "8b8db8713a591cdd54eb522fdf3136d771aab7c51a1e15bddbcb408a251ba611",
+      "en_sha256": "e4e73e9c25a290cb6833d2732588a01054247a864cb5da605e2b92583005be5a"
+    },
+    "dataList[#40].content": {
+      "pl": "Och~ Upodobanie w sam raz dla pani~",
+      "kr_sha256": "250af9ba957dddff3cc668e30eb7410483eb4a1163085ca9139f4154bf8503d5",
+      "en_sha256": "b911d7ad3212c2306ca7ef049ae02168e21722e241f635edf6296cc91208189f"
+    },
+    "dataList[#41].content": {
+      "pl": "Ale… nie o to pytałem. Zapytałem, bo nie mogę patrzeć, jak oddaje się pani tylko temu, w czym jest dobra, i nie chce się niczego nauczyć.",
+      "kr_sha256": "8c2f89740254d8ce99b763aa5ee9c4eefeacb5df9db8b10ccd600d8b5decfe4a",
+      "en_sha256": "b617f1722928268e4bbd1c9af2db3609612268eb553b604015cafccb528f24c2"
+    },
+    "dataList[#42].content": {
+      "pl": "Gdyby tylko pani się uczyła, mogłaby pani pójść drogą, na której nikt by pani nie dogonił.",
+      "kr_sha256": "1175563b762be4f1608e1921e465fb628da657b46a6a3afcde472fee4586e28d",
+      "en_sha256": "0a4a837c900c55810ab54bb911d58945f8de9ea31aa32bc97a71e83aee871847"
+    },
+    "dataList[#43].content": {
+      "pl": "Czy uczenie się i pytanie są tyle warte?",
+      "kr_sha256": "a672a80b0262ef383ac610c1fec453dc1d3069cac6243b2f5eafe1c6f1408fb0",
+      "en_sha256": "e03537c945011b126db5c4735a3a677c19529c4ad8155e64590f82eaa31efd3a"
+    },
+    "dataList[#44].content": {
+      "pl": "Ależ oczywiście.",
+      "kr_sha256": "a51746ddd0e6965e81f9fe72a157a649f938454b13afc2a115058c30e58a3d03",
+      "en_sha256": "f1dae863ecc46320fac5a742fa2af58e3916a5baee5a116f60401d4376143b51"
+    },
+    "dataList[#45].content": {
+      "pl": "Nigdy się nie uczyłam, a jednak na drodze, którą chciałam iść, nic mnie nie zatrzymało.",
+      "kr_sha256": "b319174a4c7c3141e6c3c96a1e471585a09374f748453fb5db566197c6b155e5",
+      "en_sha256": "32afe97043f6d967e118d68e4e659fbd0bb35e91f26ad3f642d7523b581aad74"
+    },
+    "dataList[#46].content": {
+      "pl": "Hi, hi… Widać była pani równie nie do zatrzymania jak pani przydomek.",
+      "kr_sha256": "5a2aee422a7781cc88082df67274fb5fbe1f5cded663581d8e013db3c33b3e16",
+      "en_sha256": "dfa80729123a44b2f9e2204edfae544ed47d80ed5337b8a5dc3594279d083183"
+    },
+    "dataList[#47].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[#48].content": {
+      "pl": "Tylko że kłopot, gdy bez wahania idzie się także drogą, którą iść nie należy.",
+      "kr_sha256": "a1e6b43c67896b68c57ba23b9bb7c25e9625b20e9f6d2733c37cb3900919d167",
+      "en_sha256": "f4ca1a60580b2a0eb937d40ddd29153edd9978a628d2ed0573a92dded3c66ef3"
+    },
+    "dataList[#49].content": {
+      "pl": "Proszę przejść na moją służbę, pani Faust.",
+      "kr_sha256": "b94609bb900862fe07ec68d4a261466c97db3db9705070bfea795a8f9822555e",
+      "en_sha256": "9d36059ac0f169f1a3790d8c9bc62b83af1943ede0f538a1010fe4de46580ad6"
+    },
+    "dataList[#4].content": {
+      "pl": "Tak czy inaczej, rozumiem, dlaczego Gesellschaft uważa, że powinnam przejrzeć dodatkowe informacje i rozważyć sprawę ponownie.",
+      "kr_sha256": "2fef7aa7be97d7e734a539cc6c98f1280d8348f0e67ed95ebe967207f17df950",
+      "en_sha256": "ddf61774ad862fa9a6c892e72465ec6092e11784a424a725edcb6a47a29d0c77"
+    },
+    "dataList[#50].content": {
+      "pl": "Mogę panią wiele nauczyć.",
+      "kr_sha256": "5dfae4710ec6bfe9c06eb7fa1997542665e371f37fa230a7738b35bf51b6cff5",
+      "en_sha256": "4d84d0a2d311cc08a94b5339cf61c256ba2cc62ba7f9b7f0d1c9fb57218558a5"
+    },
+    "dataList[#51].content": {
+      "pl": "Prawego uzasadnienia, miejsca, w którym trzeba walczyć, i tego, jak wykorzystać to, co się ma.",
+      "kr_sha256": "0a4d8319df29e02b7d419aabb76a5bf5c94df249b84788e8a622cb9509a37e06",
+      "en_sha256": "1dcd9a285c19819e3c99615837c28d79879fe8ba42113122b6534785bfc0d9bd"
+    },
+    "dataList[#52].content": {
+      "pl": "Czego pan… chce dokonać w Hongyuan?",
+      "kr_sha256": "ca1160e44b1591234d047cf85164eabd36bcc4048df10d23269f329c84d242ab",
+      "en_sha256": "57c500faaab00b323fc068df0fbebb51d54118071f6ba87cbc0a9ce7dfaa2aa2"
+    },
+    "dataList[#53].content": {
+      "pl": "W Hongyuan, gdzie głowa rodu nie jest godna miana głowy rodu, a rody nie są godne miana rodów…",
+      "kr_sha256": "78daa85dcc7245fabac0df9242e19503b4ef70fc8f8b4dba0d1aaeb5f8ea3ede",
+      "en_sha256": "3a7c8101bd338cd7a8c46756efcb51c5c49b4388af998ab3164c1c3cc5bfe1ae"
+    },
+    "dataList[#54].content": {
+      "pl": "…zamierzam wszystko naprostować.",
+      "kr_sha256": "7851dd1fe2d56d5e9a314cf7f386b37daabf30afc78fab5d00251865400f9084",
+      "en_sha256": "09f37d7f74eb1f7413da30d047e093832f656387bffb24f57c0bebe69ab1f378"
+    },
+    "dataList[#55].content": {
+      "pl": "Najbardziej Hongyuan potrzeba…",
+      "kr_sha256": "178ec21787109f58320805800faf14f392499dcd1da4198a490c2a95cf75f86c",
+      "en_sha256": "b1b483c8113a36e6160163c97587bf6b0c1dbb96401207003c5296df3f299066"
+    },
+    "dataList[#56].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[#57].content": {
+      "pl": "Gdy usłyszałam odpowiedź, postanowiłam pójść za moim panem.",
+      "kr_sha256": "efa1b2af7ab42ead2418462eeb4bc951f1be98fce450f5ab3df8604896a18158",
+      "en_sha256": "73c85cf7d353a4c7a23aa9d1e216f189f52d4d88c7cfd89d2b6a8fd8bf91edf6"
+    },
+    "dataList[#58].content": {
+      "pl": "…Dość, dość pytań. Ile razy mam tłumaczyć, że nie chodzi o to, że nie wiem?",
+      "kr_sha256": "ea23f2d0c4baa9b0a7a2e6ceb9e1602d5ab06dceea9f5645f63c837f22221a57",
+      "en_sha256": "41c511b4c85e242965ba1b2a51c1c5dadaa2cadf8d2580e95fbc1c658ad436f8"
+    },
+    "dataList[#59].content": {
+      "pl": "Dobrze wiem o podejrzanych postępkach mojego pana. I o tym, że na próbę na głowę rodu szykuje wielki plan.",
+      "kr_sha256": "75b747f47865243463e2e23bbfa5e902285b9bf5af6ea6174acf7e4263aa5bd9",
+      "en_sha256": "26a3dd4cb318077a03c3cd8a3f44e8a991b482f8626625c360e5501aaf72e6eb"
+    },
+    "dataList[#5].content": {
+      "pl": "Ale odmawiam.",
+      "kr_sha256": "2a4d8ece221594751e40721dda3c84c3702c88388f653b325958c01f1b801a33",
+      "en_sha256": "9da1a121090e1b3d9702bef10a280e5198f516a59196ebcc12afd96ef3f17ab0"
+    },
+    "dataList[#60].content": {
+      "pl": "Cenny nefryt Daguanyuan, klejnot rodu Jia. Wiem, że miłością, którą zagarnął dla siebie, wymachuje jak władzą i jedną po drugiej zdobywa rzeczy, których pragnie.",
+      "kr_sha256": "989693a338cdb778434abc3d95fac66c46873d978f3b9a6bf915e45360ca657c",
+      "en_sha256": "948a67e5dbc5aa7b816c767d3308c28fce46dd6f51eb01dc4d38a45927144f22"
+    },
+    "dataList[#61].content": {
+      "pl": "Że uwiódł córkę rodu Xue, choć nic do niej nie czuje, i wyciągnął z niej mnóstwo tajemnic.",
+      "kr_sha256": "1f0571b47b26909d091b45fef64dad1d6eb4c0a0ae20feb1c2ba7936d07a64c1",
+      "en_sha256": "da74b37c83af22c6153eaca0cd3c8bdd9e6fd539aa9ea429320e93b0d8a2a892"
+    },
+    "dataList[#62].content": {
+      "pl": "Że opiekuje się mną, by mieć sposób na wyciąganie informacji z Gesellschaft.",
+      "kr_sha256": "7ac7cb78c717a644af8b2b7d8d197d492006b141957441fa68f55866e4c04340",
+      "en_sha256": "7892d52ccf0e787ab6b5ced4d1f56fcf972f77f5dd68921975b45f0699dc0f4b"
+    },
+    "dataList[#63].content": {
+      "pl": "Nie trzeba, by “Faust” mi to mówiła. Wiem.",
+      "kr_sha256": "e33aed8d70f21d3cd9e5fe1508a29bda5643b6393ad0b76e07ed439f8750479e",
+      "en_sha256": "af34fa2a075e7ead979e4f6511233637cd80893cc2494b9db67c80ed9d31bff0"
+    },
+    "dataList[#64].content": {
+      "pl": "Pod sztandarem naprostowania imion raz po raz postępuje okrutnie.",
+      "kr_sha256": "d00a36d21f72dcd5e5d7280c8a721c1328d137c1c042eeb046d01555a2e014a9",
+      "en_sha256": "0f05df110f1d97f56c2fefffc6e9b5ce21f103b8005ba8d868f6af519d07d10c"
+    },
+    "dataList[#65].content": {
+      "pl": "Ale… nie mogę go porzucić.",
+      "kr_sha256": "55ab29fcde21b5c5ab7ba5f927e98bf937cceea4c2448cb858a5430051b5648f",
+      "en_sha256": "f9087be012cf5f24c6408664e14d6629e03088c2a61060d7e5d437dad9d0aaa4"
+    },
+    "dataList[#66].content": {
+      "pl": "Bo nawet jeśli to była obłuda, dzięki niej mogłam się zmienić.",
+      "kr_sha256": "ed95e79ae512d376b9bab3546a639deb1682c746ee0246872b48759aeff19c2a",
+      "en_sha256": "b05dfffeaa990de8d5d6ac6d6b95e0edae83bc1c14936952f06595b20ad3b281"
+    },
+    "dataList[#67].content": {
+      "pl": "W tym Mieście, gdzie rzadko kto daje choćby na pokaz, mojemu panu można się przyglądać i uczyć się od niego bez końca.",
+      "kr_sha256": "42a6b6f805242c106925fec8027191a33290c969c796fe24db8825774c8a4206",
+      "en_sha256": "cd7ebf4f079b2758f70222e253c217719422006b5054c291bc17e694d0fc1a75"
+    },
+    "dataList[#68].content": {
+      "pl": "Pani Faust. Czy mogłaby pani na chwilę podejść?",
+      "kr_sha256": "422b953cb33605e664f71582114bbb05283b0a4b02a9cf8a7e0e69f1f0f5c9f1",
+      "en_sha256": "33ddd964f92e1ef86edbd518e57162608da5d2e519677c038269e9a2928b7efb"
+    },
+    "dataList[#69].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "f6d7ce3b9d88cdc6f9dc336ac821aea94886282176aeb5b17de11461d4ca684e",
+      "en_sha256": "4a623ff1e6d49d6d225c6e949b95091a833d1c1b1935501e9267909f04dd2132"
+    },
+    "dataList[#6].content": {
+      "pl": "Powody są mniej więcej dwa…",
+      "kr_sha256": "4458a94b40592061451dfbd31a85db900ed17b2300a34a9c21465f08d51ce5f8",
+      "en_sha256": "fe9b9d4d80f27194dc650e5cbfe53c29ba1d601656c0a35a0f6b443eab5d4065"
+    },
+    "dataList[#70].content": {
+      "pl": "Przed chwilą rozmawiałem z tym panem. Mówi, że ktoś nieprawy jedzie do Hongyuan z rzeczą, na którą nie zasługuje.",
+      "kr_sha256": "4a98f349c9cfc85bc8b0f088c66c32dd2227aacbf367e94b206ae32f30cb87bd",
+      "en_sha256": "f6473b65f0d9951e9eabb91958c33346db59f2a5b9c91fe57f8e8c88fca2c59b"
+    },
+    "dataList[#71].content": {
+      "pl": "A rzecz nie na miarę naczynia zawsze wywołuje zamęt, prawda?",
+      "kr_sha256": "2097acfc63013bcebed2e51c3cb6d6ef7f2eb2f078fdbc1b3e06a7905f05de95",
+      "en_sha256": "5862d0b8631e0926c72abaa6090a12b4352fc1ed2c0cb7c1d9007ee5b03a6a41"
+    },
+    "dataList[#72].content": {
+      "pl": "Dlatego chciałbym, żeby pani pojechała i go ostrzegła. W sposób prawy.",
+      "kr_sha256": "b081ec6e374678a0b887ea1a6bbf2b3f10c9b3ca24f75553c7d48092a92a4165",
+      "en_sha256": "a461dac9d9ef737821f3bc72bbeced8b3af416676c124643385d1fb005c2d6ca"
+    },
+    "dataList[#73].content": {
+      "pl": "…I droga przemocy jest drogą, i udawana słuszna sprawa jest prawością.",
+      "kr_sha256": "ad852f097429e9f1d81e303f00f2223f951b93f8db647def275510997f84e96c",
+      "en_sha256": "707f3941a446b2c5efc5e5a417c1376e3f9ea8bf6ebaf13e057bef678daa6ee2"
+    },
+    "dataList[#74].content": {
+      "pl": "Hm?",
+      "kr_sha256": "5fce558f8c08db80d186d657c26436d9d0ea643ee91cc424b96347517d07c262",
+      "en_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e"
+    },
+    "dataList[#75].content": {
+      "pl": "Nic takiego. Zaraz wyruszam. Proszę mi to powierzyć.",
+      "kr_sha256": "75bb60e04e634d26edbe464c9f97d72257e553c37b3b08cf127d2e2215b42f65",
+      "en_sha256": "c875cb49466c3a6506c96268e2f72fbe3ae29f0d2f45bc06281ad633d24239ad"
+    },
+    "dataList[#76].content": {
+      "pl": "Może pani dokończyć to, co pani robiła. Ja też mam coś do zrobienia, więc proszę się mną nie przejmować.",
+      "kr_sha256": "1e2cef4b5432286f73be383c04743ac509cc5518caf1b21e3d34a39480039c20",
+      "en_sha256": "f03ab61ab9a171d1bb55865ff96ce1736725ff08549db9b3062989a842ec9a1a"
+    },
+    "dataList[#77].content": {
+      "pl": "I proszę pozdrowić ode mnie inne Faust~",
+      "kr_sha256": "59dcc347899600b2d2a74b3a1310da3f767dbe7f4f445e644dc485c3408faa60",
+      "en_sha256": "f4b48e2a0ed6ec9f7459f23af245f7dbdaf6b70123d154270a39f20cbef410e8"
+    },
+    "dataList[#78].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[#79].content": {
+      "pl": "Odszedł, nie czekając na odpowiedź.",
+      "kr_sha256": "358afecaa7e5647dc674464f884feec58906d75d5cc18b911434f9a994b81fce",
+      "en_sha256": "c88a7ba38ff2cb0f8c4ece799abfd43860d0245df07315bb5792ba7046330a50"
+    },
+    "dataList[#7].content": {
+      "pl": "Po pierwsze, Gesellschaft dostarcza informacji w nadmiarze. Mnie, która wciąż z trudem pojmuje nauki mojego pana, niewiele by przyniosły pożytku.",
+      "kr_sha256": "93f11cf9cf94b91ace263c778c9adf997db4c8d42640522880ecd6c1e071e601",
+      "en_sha256": "dcf23530530ff8f58ac7a8b59be0022863f318992ae448df15fee418154ff799"
+    },
+    "dataList[#80].content": {
+      "pl": "Nie zakładać z góry. Nie upierać się.",
+      "kr_sha256": "b15a4f726dc455cf453a62a1780834e987a18cf0d18ebddc3d3338e69f4c2c03",
+      "en_sha256": "567eab844feeae19baf385947a2defc03eaa12a00abf6c2aed8b8973efe70a95"
+    },
+    "dataList[#81].content": {
+      "pl": "Nawet jeśli naprawdę ma w sercu truciznę, szlachetny człowiek nie snuje domysłów.",
+      "kr_sha256": "d97638083fa0bb69451c8a04793a31a95ff612eb26bb976360fe2d035e82c84a",
+      "en_sha256": "abf9f0cd494655dc4bb03fdde434cb23c8a8d75135e731d8e10551d495d5b131"
+    },
+    "dataList[#82].content": {
+      "pl": "Pozdrowień… nie przekażę. “Faust” też by tego chciała.",
+      "kr_sha256": "7475f1998efddf49d8ba5cc4f28deb8ccd391e3730ba6e3cb7a656fd1509916f",
+      "en_sha256": "220d749a117821a37c14f2f72fc600634143c841236b0788ebac21e5a6fc26d5"
+    },
+    "dataList[#83].content": {
+      "pl": "Na tym kończę zapis.",
+      "kr_sha256": "9833751d770cf73ae051271a4be8d351b09051c6d918d99bb0f21ae0962a05ba",
+      "en_sha256": "08f6d169d692d4861b3484332ef3e712fa352248fb2e0dcb1f92fb5cb4cc3b4b"
+    },
+    "dataList[#8].content": {
+      "pl": "A przede wszystkim w wiedzy “Faust” nie ma prawości, jest tylko korzyść. Gdybym wciąż się na niej opierała, zbłądziłabym jak inne Faust… a do tego dopuścić nie można.",
+      "kr_sha256": "269bf06a8e44563956e07dcaeb1a0df1d2b50cac65336d38d619b1116fe1780b",
+      "en_sha256": "cfe544c4aa8975b8743dd3f4f80a0e1dc3ed6f1c0a398071dd6a0c8c3bd5f5ff"
+    },
+    "dataList[#9].content": {
+      "pl": "Po drugie, jakichkolwiek informacji by mi nie dano, nie mam powodu zmieniać osądu.",
+      "kr_sha256": "e75dfdcd0c6e1ac0cb592d6f05e1ed7f2fd5df4e35f30f384d64b997f89d925c",
+      "en_sha256": "d12e113803ed16b1fe1cbf5c9c3d5873ed3bc3c5ac007bdeb7382e9a8cddb0dc"
+    }
+  }
+}

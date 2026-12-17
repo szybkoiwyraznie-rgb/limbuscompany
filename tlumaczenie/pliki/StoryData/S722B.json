@@ -1,9 +1,149 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "No to co, z Krwiopijcami tutaj koniec?",
+      "kr_sha256": "2e409a261c73f0c0f8c366515aff935b08c5268edeee2f91434fc68a2133a771",
+      "en_sha256": "56fd90a457728f80410bee694960e0f3262acce82d6cf29b2d81df1a6e431315"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Tamci… tamci już poszli?",
+      "kr_sha256": "0addf068d288a8d26c323d32ca7c8c5512ee3836c5de3483e55e68d4394ca4d9",
+      "en_sha256": "8b2def46538fb6ddf2e5fd92bedec928310c91b57342954fbed94e55875c0095"
+    },
+    "dataList[id=11].content": {
+      "pl": "O kim mowa?",
+      "kr_sha256": "ac905403e062895b6e68d5c664f922960252300db9c8f440301d6c830d20ce91",
+      "en_sha256": "37e122d494e178797f8eb5c5c59d642ae0c0eac6d40291365f31984d5a30885d"
+    },
+    "dataList[id=12].content": {
+      "pl": "O tych, co przyszli na nas polować… co rozwalali nam wszystkie atrakcje…",
+      "kr_sha256": "b8ea3c1a05550fb1df6ef79429788c3817ddf0cc066b274ee05046376c844172",
+      "en_sha256": "253b839054e2cf4b25f8f353a99389237aa389faef6cafd416313de63ed26a6e"
+    },
+    "dataList[id=13].content": {
+      "pl": "Aa~ Chyba wiem, o kogo chodzi. Czy przeszli dalej cali i zdrowi?",
+      "kr_sha256": "c13517b1d601da5c2cf8b7d838d737a2046a75ae4fba5d18635c83750ee18bb8",
+      "en_sha256": "af2e43f83ee608425efe9ef132123a0ada1c9016b69e3c292b648bc679135c60"
+    },
+    "dataList[id=14].content": {
+      "pl": "Chyba poszli dalej…",
+      "kr_sha256": "59cfdf202059dbc67b2db94fc91f2c52dddc262906ac8e583de6a3ef6f06dd6a",
+      "en_sha256": "1589f5fc08759089c8d55152ad5f2204037372b8ea9cc9a60bfc51a3c2f214b2"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie widzieliście ich dobrze?",
+      "kr_sha256": "8a49abc41d40ab99ebfb3e692f5c4e4628baed882411d82dbea5b09be1a4e5f4",
+      "en_sha256": "552fdeb9c59276500220021d8026cb7f078b7af07ba7f5943a9dc88cbe639e8a"
+    },
+    "dataList[id=16].content": {
+      "pl": "Nie było wyjścia, mieliśmy straszyć w scenie ‘Kolacja z Krwiopijcami’, ale tamci byli tak straszni, że cały czas siedzieliśmy w ukryciu…",
+      "kr_sha256": "fb7b58b89822cf4adeb4845dd52302bcfc446ae55d7ee6dd28fceaa90d8495b8",
+      "en_sha256": "ef54195ebbd024c8f073fdf4c9991a9b1744cd6261c661c0f713ab91e9eae032"
+    },
+    "dataList[id=17].content": {
+      "pl": "Normalnie, jak wyskakiwaliśmy z trumny, wszyscy goście z krzykiem uciekali… Wiecie, jacy byliśmy popularni… Na koniec robiliśmy sobie z nimi pamiątkowe zdjęcia…",
+      "kr_sha256": "5dcb6f13a9dbd6a382e9b57117ee10a171e7e149cb0d8a274c92278ae4c02bf6",
+      "en_sha256": "89477587fd64003e08b60b3532911625d723daef4159d723f8d0b6157eaa3665"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ach, wiecie co? Mamy taką promocję: za oddanie zaledwie 400 ml krwi robimy wam zdjęcie za darmo, co wy na to, co? Nie chcecie mieć wspólnej pamiątki, od której krew się mrozi w żyłach?",
+      "kr_sha256": "ffc47e132275f3bcedc012855142aef573ec5a97b92f399e02dd78e1d006a40a",
+      "en_sha256": "3f976922984a9c246eba78dadfc4893052d3699022d1716372df74fa71d0b3bd"
+    },
+    "dataList[id=19].content": {
+      "pl": "400 ml to przecież ilość, która w ogóle nie zagraża życiu. Gdzieś mi się obiło o uszy, że ludzie muszą regularnie upuszczać krew, bo wtedy odnawia się nowa i są zdrowsi. Wszyscy chcecie żyć długo, prawda?",
+      "kr_sha256": "75d273b75eafd78f51f39a47e5f143d34c90828dd82ed5bd05ad2641f13a8ce2",
+      "en_sha256": "221874e74380cc4f4f6b47a58d25b11df3455ff29aeceb592766e2cb65b9b5a6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Hm! Wygląda na to, żeśmy wszystkich pokonali!",
+      "kr_sha256": "69639fa7ec4a0d6a7e3e13e29aa1fcb3f00811d4320b1f51802dde082b82ddfb",
+      "en_sha256": "0dbd6e7e11635b28f3f5593e54e6aa606ee6e0c79b9feaddc686cead0d3279e6"
+    },
+    "dataList[id=20].content": {
+      "pl": "Co te stwory gadają…",
+      "kr_sha256": "e70f59fbe405879ff25529a12a4df55c0487792d02f8e899fe5ead529dedc708",
+      "en_sha256": "f10e600d750948556ab9ae1bf9f02a58fc742a5870811016d84731af9f77189b"
+    },
+    "dataList[id=21].content": {
+      "pl": "Hiii! Nie, przepraszam. Nigdy nie wypiję krwi. Tak naprawdę wcale mi się nie paliło do tego planu… Chciało mi się stąd wyrwać.",
+      "kr_sha256": "50b23051e93c8017ce8f169896b04e0627f31cd5a3b2a0ac0c957f8e292d4bfe",
+      "en_sha256": "19f924902664cc6bd8182807628afbccd6844838ede29ca65114f52fa16b6a00"
+    },
+    "dataList[id=22].content": {
+      "pl": "A właśnie, słyszało się, że jeden z nas stąd uciekł. Ciekawe, co się z nim stało? Trzeba było zwiać razem z nim.",
+      "kr_sha256": "931f8fed0606f7e8c8d1ba14225cfef32c760bb9e9bdc99538c1c0bfcf76252a",
+      "en_sha256": "00e6506800cd42d88227a0fa99d1c167c24ce6155bf1234920dfb074ec73a365"
+    },
     "dataList[id=23].content": {
       "pl": "<…>",
       "kr_sha256": "cda01f4ec0795f56ad8cb961441d40deb7aa45aaa997c6c65168890fc11cd089",
       "en_sha256": "033ce15fe2d2d2f3a320b80674444c02f0f8041dce3537af4ababf5d1f3f9674"
+    },
+    "dataList[id=24].content": {
+      "pl": "Mowa chyba o Cassettim.",
+      "kr_sha256": "6a4915e03ff9e06278d82440858dc53eddab6cffbe8f4f2762e88d0b8814054d",
+      "en_sha256": "dfed6913c4507a0d0f11200fee3f4a3cb7858aabe525b2e745294ecef41271db"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ale jak wyjdę… to jak będę żyć? Trzeba by się płaszczyć przed ludźmi i gnieździć gdzieś w podziemnych kątach.",
+      "kr_sha256": "8d1c82624542355a19eaa6b70441a71b45e9a14e069c7873a7ac83a5bee139b4",
+      "en_sha256": "770a40d008c5a565ec758df9518789ca625b2aae2a9d5fa63e192661f6a758ae"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie chcę tego… Ale tu też… aaach…",
+      "kr_sha256": "8788444ec5037e7cb8f5a086253d5465aaa2afff2c740bd5e9a6534875c30c84",
+      "en_sha256": "1bd3fa7206ee25b1a48c482a366d5f10d0bf9fea2f21fb0436d956de38a5f662"
+    },
+    "dataList[id=27].content": {
+      "pl": "Cokolwiek by robić, zostaje albo śmierć, albo życie gorsze od śmierci…!",
+      "kr_sha256": "d9862fb64e84a10581ced73e0c8987cf4ff1af093eb9ac4254ef14055d4df5aa",
+      "en_sha256": "b60280666127b247a270733a222d057b19181380df182476b031820ff4894a84"
+    },
+    "dataList[id=28].content": {
+      "pl": "Przeklęty La Manchaland!",
+      "kr_sha256": "12432ba400cab3a97e6abc2b43006863e56ef663d100903bc93f11fdb9576d6a",
+      "en_sha256": "7eb8de22e3c6804e182a4d8c99566a6a9af02556d34ee9b694983fae5023edd0"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie, są jeszcze.",
+      "kr_sha256": "ff06166af3fd984cc30f4180851eba9716dad3261936f2fa939bedadf5595e1f",
+      "en_sha256": "ba8de4259e91eec3c4a4cd901c194664e31392c409fad5d2a9ba9a2446f78e9b"
+    },
+    "dataList[id=3].content": {
+      "pl": "W tamtej trumnie. Trzęsą się żałośnie. Za grosz godności.",
+      "kr_sha256": "dde59409a43d9e60cd73e03cb0f7a4b019a72021902c1d2b500df2efe0272195",
+      "en_sha256": "e83706237384f5f8290a065d2ddd38d6824c6512e9b090ae2761f7df3506ad92"
+    },
+    "dataList[id=4].content": {
+      "pl": "Gdy zgodnie ze słowami Ryōshū otworzyliśmy wieko trumny…",
+      "kr_sha256": "31f506d9dd204642bf5e410baf04118758259c27a9942335704870ac0966a6f4",
+      "en_sha256": "44ae0b92504d80a0206cbb0bfda4c6f264c8c50b545db6885882b9969fb54c4e"
+    },
+    "dataList[id=5].content": {
+      "pl": "Aaa! Ale strachu napędziliście!",
+      "kr_sha256": "e7227b7938db31fc255d6b1ca5103e7ca21e97e8b4467246acd1143dc520f315",
+      "en_sha256": "efa6aef1b8848604e9145c1736d08166d40a848fcbb8f718077d5151f2e8faaa"
+    },
+    "dataList[id=6].content": {
+      "pl": "…wytoczyli się z niej ukryci Krwiopijcy.",
+      "kr_sha256": "9e49685f1d53d675b82cc0f4c40d221f3572503ec28d65c599157de4970d4f99",
+      "en_sha256": "b9444278ca85f3c82ee84b7de2ad859e90b0015f89da7a14f48cc5bf9870671c"
+    },
+    "dataList[id=7].content": {
+      "pl": "T-to raczej my się przestraszyliśmy…",
+      "kr_sha256": "bd791f2d6c1b4b45df2bc3bba13dc88e2e22680d24fc956183458465bc54095d",
+      "en_sha256": "75fa474363593824559ab013b4dfdb32baf0d35a9054202191333d34e5ed23e8"
+    },
+    "dataList[id=8].content": {
+      "pl": "<…Ryōshū, ty widzisz przez ściany?>",
+      "kr_sha256": "ca5c74623a5b84693bf15ed5eee99552399c66e7205f598c88d1b54718c82db8",
+      "en_sha256": "60811b3b12ca3ee25136b0326dbae73ff0de9eeaa63272e96ea5befc05d5b798"
+    },
+    "dataList[id=9].content": {
+      "pl": "Po prostu wyczułam podły smród tych, co żebrzą o życie.",
+      "kr_sha256": "cfe7f6b6f69274040cf3d1e25999a2a80f26879a6f8e340f1f805a963cd7fb64",
+      "en_sha256": "f7443ed30be9c5ceed95f960229d635a6df38ae30e0ed7d9652227832639c4de"
     }
   }
 }

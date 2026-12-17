@@ -1,0 +1,74 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Agh…",
+      "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
+      "en_sha256": "a4262a81e3cd36e1af6d1fa130b1878e43a41002a4528f343ad55387dc2d7af6"
+    },
+    "dataList[id=10].content": {
+      "pl": "może byłaby teraz… o wiele wyżej…",
+      "kr_sha256": "85a511d151fc246e5dd8a2ecd8a0b120b8980d99dcc43716568d3389766ebd94",
+      "en_sha256": "9574aa2661c225b693ee2c70c9c31b6425e873fa899d925c63846190b0080be6"
+    },
+    "dataList[id=11].content": {
+      "pl": "Wzrok Wei wciąż drżał niespokojnie, jakby błądził gdzieś po przeszłości.",
+      "kr_sha256": "af120278c165d0688c40d5b5717aee76a08b7e8ce4fc6a2fcc3aa795a4369ff1",
+      "en_sha256": "3bb3b63dd15b9841dfb14b4e2fbbbe4538bb7b339afbd118b5e663817d308da2"
+    },
+    "dataList[id=12].content": {
+      "pl": "Przecież pan wie, panie Wei.",
+      "kr_sha256": "0bc99b24e74d27af7ca05e60c59228f31adc09bd4962d7cb26901811ca4a861c",
+      "en_sha256": "f711ea290f5ff8357c37ae574f1404fa01ee90159704051ed3c67c9d521bc66b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Pani Xichun została głową rodu, żeby zrobić z Hongyuan Gniazdo dla tych, którzy są niżej.",
+      "kr_sha256": "f545f89263122784b1fe37b96147e5396ee644c5d4bb7ae959b7d73cf4dd0265",
+      "en_sha256": "b9843322c06e4def3414173eb15b99dabb5eeb1cf4a87f5d00b9a26b0c191730"
+    },
+    "dataList[id=1].content": {
+      "pl": "Hej! …Wszystko w porządku?",
+      "kr_sha256": "920f7b660bef7f86c651fabd2bf8fc7b423b591b1c949e771e9fe418774a79d2",
+      "en_sha256": "a373ad89771fd351e76ae400c9a5c4dde1a5843491cc0714a1112694d9d96bdd"
+    },
+    "dataList[id=2].content": {
+      "pl": "Panienka jest w środku.",
+      "kr_sha256": "dd8d0a4383cf8ad50d63b8e67b253a40b54391c46a98020cecce21864b67cbee",
+      "en_sha256": "e80f62bfeff8bea1958275ee56c4667fc941ae19de7cffa3c09287ba81ac7398"
+    },
+    "dataList[id=3].content": {
+      "pl": "Prędko… do środka…",
+      "kr_sha256": "14e1a6600a48b7e284fc713da743f0e9cafda44033ebc36f1b7939cb9a8d208b",
+      "en_sha256": "bada07aa53942394216d2bdc71f1409e49ff8f2f050c5d06293e65b86e2fa056"
+    },
+    "dataList[id=4].content": {
+      "pl": "Słuchaj no, jesteś w ciężkim stanie. Rana od Lei Henga znowu się otwiera.",
+      "kr_sha256": "bd2e3c8ee2bc566ede12dbff64993d19ca7ed252c4621388ebbe85b0492d4608",
+      "en_sha256": "b3c2cd43dc000837abd2aa49d5d87c752a00107f58f99e07bfdd4dc193c69bed"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zaraz przybędą tu Heishou Jia Xichun. Zostań i zaczekaj na nich.",
+      "kr_sha256": "ed269ac938f59e5ff70d355e0bd4976d0b0e9709292466a886de80fb51f830ac",
+      "en_sha256": "66b88faf2fab28e4d579598bfc404a0758101c820887daf67fcf5002f54a22fa"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Proszę się nie martwić, pani Xichun nic się nie stanie.",
+      "kr_sha256": "85c51b46aa9193dde1da77f4f048306fbae299ac211679e8be92492f08ff9ef6",
+      "en_sha256": "7cae812da26bb1ece4860f3ea812e15181b98f4a3c7da98b9c30214fd5af044e"
+    },
+    "dataList[id=7].content": {
+      "pl": "No właśnie, kto ją uczył, co?",
+      "kr_sha256": "e3b0973e6811dc2d64a14e366fa487f6f443c2a173aff36d23d943060e3c65d0",
+      "en_sha256": "fd3e02c155ee4e83aaa28a1302d32b1ef87318d79e32ad3addeb0703d636f2b5"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=9].content": {
+      "pl": "Gdyby panienka wtedy… nie wybrała mnie…",
+      "kr_sha256": "0ad530b77c7a36d621a8e0c1dee9e56aad9f4d4d67045bffa3b468ecaac59ada",
+      "en_sha256": "a4b85e19856dcfb21f2bc24892b7079f23c9f7be4e6fc07af02671352ebeac8e"
+    }
+  }
+}

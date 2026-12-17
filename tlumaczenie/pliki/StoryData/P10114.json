@@ -1,0 +1,449 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czy panienka zażywa spokoju?",
+      "kr_sha256": "88d46069b1ce12e33fc699ce0fea78c108e3a8f62a1494b78992131ef0779caa",
+      "en_sha256": "cb60bf52a8736adc65391f636ea2d0efaf8e16591a6ab87290dd03caccc61e44"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ująłem dziś pędzel, by przywołać wspomnienia o panience, przejdę więc do tej opowieści.",
+      "kr_sha256": "d36ab86d0546640d69a89cb6f88ae80ae1bc1eac1fa77cde4f827da243de7e70",
+      "en_sha256": "f94831b469e52da4f9b8600d738def17f28c1bbe4b7a54047dec37d5c1d9fbd7"
+    },
+    "dataList[id=11].content": {
+      "pl": "Rozległa… równina.",
+      "kr_sha256": "b396d260468169fe14cdc52b32bcbfeb83bf30f129e95079774c44dfdc21acdb",
+      "en_sha256": "88eb4ef4cace0f78ec7299c47e74296e65ff8ecda09d037850842ef342d403e0"
+    },
+    "dataList[id=12].content": {
+      "pl": "Zda się, że biegłem.",
+      "kr_sha256": "3c63a7d1f9e2a9d154f79f71b527ceeec44425d317b0fcd47a69742bb62195af",
+      "en_sha256": "b50646d0250e8d26885e2872f3d777c9f40a1770a54465445cd89e92565329f4"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie pamiętam dokładnie, kiedy ten bieg się zaczął.",
+      "kr_sha256": "e062fb44486353cd8b3b915ce9b22c5eb23204af9b2961cde8742722fc5736bc",
+      "en_sha256": "5860dda65a25c91cf6a5b21cc500c0150874f2cc4de9c2e02ed2724a64dc4c9d"
+    },
+    "dataList[id=14].content": {
+      "pl": "W pewnej chwili byłem już koniem pędzącym na czterech nogach i tętniłem kopytami ku jakiemuś celowi, dla sprawy pana, który trzymał lejce zwane cuglami.",
+      "kr_sha256": "651760fe9c965e5a29515f8d04ab6d2fea484ec425422450bcd2ca5fa885354b",
+      "en_sha256": "f23ff020f067174bd745b1c90e9bb0eeb3e06d8d7757e0f6d253187acdb3b58a"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tak bywa z większością Heishou.",
+      "kr_sha256": "b543b181617685ff21c2a298a2c5908d2695b815f21e3964a53cbce4cd7ec82e",
+      "en_sha256": "c2eedf3bc77b345811efd556eca667c8fe82a0d6765c32f4970005aef3558183"
+    },
+    "dataList[id=16].content": {
+      "pl": "Mocniej niż to, co skłoniło nas do wstąpienia, pamiętamy chwilę, gdy ciało przemienia się po raz pierwszy.",
+      "kr_sha256": "6bd199ec0bfa70386d58b781d8889bee8201b70a403ae218d2a534b426c743a9",
+      "en_sha256": "aade17c2edbe68377dcfd00299dccd49adbc770e7968c0bc4f53e10be6df5759"
+    },
+    "dataList[id=17].content": {
+      "pl": "Wrażenie, że obie nogi topnieją i się rozpadają. Mięso i skóra, jakby nie moje, które oplatają i chwytają trzewia, gotowe wyciec przez szczelinę… I ja, dopełniony na czterech nogach.",
+      "kr_sha256": "3cdae0622df2f065371d1a8acc35fed6dfbc7c05bf3b616d885cdf802a43c43b",
+      "en_sha256": "9a389ad9987634e8f584bb15eff88c9e1e334023df00e4d40b816936cca64eba"
+    },
+    "dataList[id=18].content": {
+      "pl": "Gdy raz wypełni się to pierwsze wspomnienie, reszta jest dość jednostajna.",
+      "kr_sha256": "ba32324196543779ee2f9b986955f957f8710767d9efead48685a5cc0286bf2e",
+      "en_sha256": "0e24d4a55c440478dcf5532f254b2a3509c6ca5d57d5a11fa4de7926b5487d92"
+    },
+    "dataList[id=19].content": {
+      "pl": "Idzie się tylko tam, dokąd prowadzą lejce…",
+      "kr_sha256": "edb35a63f5f01f71d2cd40d289cfe09f00d3cf64b3ade1ef7e8646efc8b177d8",
+      "en_sha256": "d48a0fa2eb14d17eef9871d54ac7ff3f9fe5ca3c13f888bcc141f8c218ce0405"
+    },
+    "dataList[id=1].content": {
+      "pl": "Skoro wyruszyła w długą podróż, dokąd nie sięgają pozdrowienia, pytam choć w tym liście, który nigdy nie dotrze.",
+      "kr_sha256": "9ac6ecf0b9a670ece917aaf11c0c2dabd5475aa5683f787e60655134f964509a",
+      "en_sha256": "886924427f86730d5ee117dab8b3a52d684c1f1f94b8f13e67e0d7d164d9ba4f"
+    },
+    "dataList[id=20].content": {
+      "pl": "Aż pewnego dnia okazało się, że biegnę na czele wszystkich koni.",
+      "kr_sha256": "b514ef8025a8100a47d5729e8b5be715b36e32891912d3e12cb4e5af456459f4",
+      "en_sha256": "340eeb8b941b4c0d513acf89091e16fd2086ad84b9a85d753d1e483153533c7c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Choćbym nie wiem jak długo rozmyślał, nie przypomnę sobie, w czym byłem lepszy od innych.",
+      "kr_sha256": "67449e9ec9b70c146b4851b20959ac46ad5d5a6ede00bdee8d9b400e2119de22",
+      "en_sha256": "456d0d0b8a05d74db7579c17dee006150835aabc8bf8b749425c478c89f230cb"
+    },
+    "dataList[id=22].content": {
+      "pl": "Zda się, że niegdyś jeden z niezliczonych panów, którzy trzymali moje cugle, rzekł tak:",
+      "kr_sha256": "da5485d47cd199baf75a62b2e1e0db90fc865e969a9ad43fc619ecd96b40961a",
+      "en_sha256": "6f9d307062bb093a9cf055af874e22a104308b1e1df17a2c6b31ac436e7e0867"
+    },
+    "dataList[id=23].content": {
+      "pl": "Że spośród wszystkich koni ja jestem najczarniejszy… najciemniejszy i nie zdradzam żadnych uczuć.",
+      "kr_sha256": "c670a70f889f86c6476eb5e1e31192384038efaab12e93ce4ee040951737c29f",
+      "en_sha256": "272965397bc2bff8677afeba972b27ce2bbdada59b3cb47a7aba52b9be3fe41e"
+    },
+    "dataList[id=24].content": {
+      "pl": "Że do czegokolwiek byłbym puszczony, by staranować i zniszczyć, gryzie go wtedy najmniej sumienie.",
+      "kr_sha256": "376c3cb76b75f47554fdd4c836c769d1ee03f608f06f1962e3fd503edb9edb0d",
+      "en_sha256": "0e6f23db3e32598da23cbbf22796d31096f38d2f60bc4224d75aab9f3edb1e15"
+    },
+    "dataList[id=25].content": {
+      "pl": "Rzekł podobno: “Czyż trzeba się wyrzucać czegoś, co jedynie przeszło jak klęska żywiołowa?”",
+      "kr_sha256": "e582f416a23bd4fbda0664c4355bc940aa5ea659b795f4067e4137de28fd3913",
+      "en_sha256": "5cfd6cdee4006bcb84d8c9ef52673f30dcee078cf58511f2178b9a04e7b04ee0"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ocena dość wstydliwa… ale wtedy nie znałem jeszcze wstydu.",
+      "kr_sha256": "ec41ffe7322e8c0f6381c7c942e42c7706bf1daa8a1352905bea79ec74dd3042",
+      "en_sha256": "aef0f6896d82d932ffd884f5bf12e83f90d19eb1b7a568fd1890adfd0853b891"
+    },
+    "dataList[id=27].content": {
+      "pl": "A z drugiej strony… właśnie dzięki temu wybrała mnie moja panienka, więc nie myślę o tym źle.",
+      "kr_sha256": "3b3f1338e5cfaa8a8f1a5ec97e4375c69ba871c9209cb89d8d3f7fe89751a14b",
+      "en_sha256": "f8463d635f82a644c5dd2d4df3048b34aab09718d1e2d48c036619961f11f2a3"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tak, to właśnie wtedy panienka ujęła moje cugle.",
+      "kr_sha256": "a5d1719b71eeaf7ded1e8146a8e819024ecb05b6d5c31b43476dfc8a9c9af79c",
+      "en_sha256": "cc54c6e6269e717e289c69f1b87c2ada45a5649d469d1e32af62954b46356f2a"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nawet dziś myślę, że była osobliwą osobą.",
+      "kr_sha256": "a5e8dd05d4594919229827645f07be0c1d9efe04d9392648ad7a6e6580fdf20c",
+      "en_sha256": "7df94637018507546e5f39c3fd103f9cf416b504a20c6660bd8f5b3ce8827f49"
+    },
+    "dataList[id=2].content": {
+      "pl": "Panienka przez całe życie pragnęła porzucić Daguanyuan i ruszyć na przygodę w nowe strony, więc może teraz jej serce zaznało ukojenia.",
+      "kr_sha256": "de3ee87113dc0624bff9f52020581a97280c8059aef6d5587465b56e329ffefb",
+      "en_sha256": "24ee66274d09c0440bb54a31e86d710082c6a044935a8483b769e732ff84c26a"
+    },
+    "dataList[id=30].content": {
+      "pl": "Konia, którym się przełamuje szyki, używać do odpierania cudzych ataków?",
+      "kr_sha256": "eb0a5a921b27a112a4bd16a260e2f56a46ea4683f4a37fb21e28495e3af050db",
+      "en_sha256": "c6c98a83b496594fd734a10fcf6f055fd5aeab57aebabae2250358e9df1e035e"
+    },
+    "dataList[id=31].content": {
+      "pl": "Po kilku dniach nabrałem przekonania: moja pani jest zbyt słaba, by powiększyć swój klan.",
+      "kr_sha256": "0ebc98c7a1bd937fcdc23b21aeeadefff8874d2cdaa2dc0a7a785c1db39f8b07",
+      "en_sha256": "8a77f1a653d74803fab325cf8666efe654d267bf0ae895c60dfc9e5f38d9eeca"
+    },
+    "dataList[id=32].content": {
+      "pl": "A po kilku następnych przyszła i druga myśl: moja pani nie ma takiej pozycji, by mogła sobie wybierać Heishou.",
+      "kr_sha256": "925cbcfc6c07977989ce8c6374f3fc7b994b959c4cccc4c6e697a360dfbbdeef",
+      "en_sha256": "4e7e543872b1637629d0d0c297f35b977ea99135231a7f471a531310acdae994"
+    },
+    "dataList[id=33].content": {
+      "pl": "Te cugle też niedługo przejdą w czyjeś ręce.",
+      "kr_sha256": "87cb5a136369d8d639490026b1fc3bcb546e3ebe96d6eb9b41f62d68e68690cf",
+      "en_sha256": "511122aa111e655b3ccad89bb6b50a865dcb4b3106941eff7a00942c6ae4039c"
+    },
+    "dataList[id=34].content": {
+      "pl": "Tak sobie myślałem.",
+      "kr_sha256": "a93b34bf2a0a04239bbcd2591fc7b955d4b7adcbb0deb942fced4a497d77aee6",
+      "en_sha256": "e5df7ab2df6802ba7b9db05bbe6171773708c2f94819808848852c7dba077834"
+    },
+    "dataList[id=35].content": {
+      "pl": "Po dwóch, trzech miesiącach myśl znów się odmieniła. Nie, raczej powinienem rzec, że się wyklarowała i oczyściła.",
+      "kr_sha256": "26a84875a5308c7830f31cc952ee59b9410663710537283f69f7c493ad8ec916",
+      "en_sha256": "1650a5ede4825c3c6f043296c7eff1659256447cb0d0662c45de54d7c5d2b30d"
+    },
+    "dataList[id=36].content": {
+      "pl": "Że ta osoba nie szukała przedmiotu, którego łatwo się używa i lekko porzuca, lecz towarzysza na drogę, którą sama zmierza… na szlak swojej przygody.",
+      "kr_sha256": "79df09a2a6d3d0f32155bf16db734b2a4eeb0d7975d8bb3eb8292e7532efeeb3",
+      "en_sha256": "5e1bf84d8758256234f9a367636a7e43521e4f931e718647daaf87a52bd612a7"
+    },
+    "dataList[id=37].content": {
+      "pl": "Wtedy cała reszta stała się jasna.",
+      "kr_sha256": "8a15cc4da5f4ba39e3f5757538180b516facd21c16119e9739d9a007213c6ea8",
+      "en_sha256": "7899f6241f64960cc79a827ad16142944469b6ee5da7760fe64bb56acd57dbc0"
+    },
+    "dataList[id=38].content": {
+      "pl": "Że brać na przygodę kilkusetosobowe wojsko to tylko ciężar, a łatwo porzucać towarzyszy, z którymi się wędrowało, to głupota.",
+      "kr_sha256": "d0316a2c3a2111d5f51c1d3e3d4d8e934d6b04c32aa13fb05f234a37ed6b9d4a",
+      "en_sha256": "cc8e136c5342029af78ad83f4e5a8cd2b238201bd36da079c19bc78f6203a536"
+    },
+    "dataList[id=39].content": {
+      "pl": "Że postanowiła cenić to, co zdobyła.",
+      "kr_sha256": "519cb30281314cf19bb681ee471cf16d57df2d0d160e4959690c7d0f57daf744",
+      "en_sha256": "c355950225d99070c79f0b304a3cd807b4128db471849df666e47387b05a5c12"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Mnie nie wiodło się najlepiej.",
+      "kr_sha256": "72e9864ce595467643d0416f0692cf812021665bfaeb83d1bcac98464dc3e535",
+      "en_sha256": "7615ccb27ff58cd65a3dd19dcd9e418fc31178ee7ff3960ed27b74c785ce3d98"
+    },
+    "dataList[id=40].content": {
+      "pl": "Bodaj właśnie wtedy zacząłem nazywać swoją panią panienką.",
+      "kr_sha256": "c8be6e2f5784550a3c856112f350c9907985ac88617a68fa360c2036a28a9bd5",
+      "en_sha256": "84ee0390d5e4faf4edfebbdb5a140e034ae5d338ac0efc9f3d38f3e14e71ac5f"
+    },
+    "dataList[id=41].content": {
+      "pl": "Czemu panienka wybrała wtedy właśnie mnie? Głowiłem się nad tym aż do dziś.",
+      "kr_sha256": "07f2104248bab3ce7b064d1d2f49b07af09e33e97a4bedc9b978922c5a6992ac",
+      "en_sha256": "f1f518a4d597b148539136473498748ee001a1f493d99badc5719ae6b6d0c448"
+    },
+    "dataList[id=42].content": {
+      "pl": "Albowiem kto raz został Heishou… a cóż dopiero Przodownik, tego wydobyć i uczynić swym zaufanym można tylko wielkim kosztem.",
+      "kr_sha256": "646456f4d1ea2674546cc3db1cf7257733b404a525cc87920be72a28e61cca40",
+      "en_sha256": "27c59d5a37622112d8db63d5641a2caeabe8bf066c537cd4650760fc294b12ff"
+    },
+    "dataList[id=43].content": {
+      "pl": "Nie skończyło się zapewne na tym, że popuściła cugli innym koniom…",
+      "kr_sha256": "828461c72425f6ed87eff46896a72b4565463879e978da679b232194d8539f6c",
+      "en_sha256": "53254425e9284a3ff492ef6790deeb38b0e6c2fb6489ac2af29a4572bc23802e"
+    },
+    "dataList[id=44].content": {
+      "pl": "Przywołałem więc w pamięci nasze dawne rozmowy. Spisywałem je, a czego nie pamiętałem, przypominałem sobie z przedmiotów, na których zostały ślady tamtych chwil.",
+      "kr_sha256": "b1de7a3945b26e16b9c454a3c862aa874556016b75cb5d9bbeaf8ba1510ac777",
+      "en_sha256": "09de7d2d5deb721bfdbffea54d8057253a937f6218b5c2e2b18526cd1a51ae5b"
+    },
+    "dataList[id=45].content": {
+      "pl": "Pozwolę sobie… coś tu wskazać.",
+      "kr_sha256": "bfd2f562c41d2038ef2e4051d085ced6e4e0d6b988111ce19137c578fb452904",
+      "en_sha256": "7c08b44f63a773ee04aee6411de478b900bf789196cb1866bc31392a19ca7815"
+    },
+    "dataList[id=46].content": {
+      "pl": "Była taka chwila, gdy panienka, która miała ruszyć do wojny o schedę rodu, utyskiwała, że wciąż nie wie, czemu właściwie miałaby zostać głową rodu.",
+      "kr_sha256": "a72669e9917a2e75f58849375dd9c43348830e0f474d0a4d0024511b1d6ccc4a",
+      "en_sha256": "acf3fedf896449d693ebb64fda48fdc5877b31ac66c985e73e9f38d784b952b2"
+    },
+    "dataList[id=47].content": {
+      "pl": "Panienka zwykła mówić tonem utyskiwania nawet o drobiazgach, więc i ja odpowiedziałem leniwie, bez większego namysłu.",
+      "kr_sha256": "f765be12c1cad08d4124524e9fdb2b62a85c1f4aee8664b9c1c0358005f89b29",
+      "en_sha256": "d639a86d0a6c88b6d31f8d526a6196099024144a0a158695c505d8ab4646a6c9"
+    },
+    "dataList[id=48].content": {
+      "pl": "Kiedy panienka zaznaje w Hongyuan najwięcej radości?",
+      "kr_sha256": "380fd669091e323db0f568c63fe9be345ce7d95116a8205d56ac8e8b06a02282",
+      "en_sha256": "94be3403e5b6830ade94fce88d6947cc801035677e51f61b4fe807bd3b081113"
+    },
+    "dataList[id=49].content": {
+      "pl": "Odpowiedź brzmiała… hm. Bodaj: “A jest tu w ogóle coś radosnego?”",
+      "kr_sha256": "84cbaf2815f4ff98abac0a987ee075ca21ec85a25b72c0728828bea1ba3eeb4a",
+      "en_sha256": "5a674fbd1e411e7e8ec15efbf68cfd41183713126d5de96340cb4fd8983d97f3"
+    },
+    "dataList[id=4].content": {
+      "pl": "Odkąd odeszła panienka, która wyciągnęła mnie z szeregów Heishou, moje miejsce w Daguanyuan zawisło, zda się, w próżni.",
+      "kr_sha256": "de6cb7a29b86435cdcbfbaeb7a93c453fb5822dcaa87e4014f303d081625a2ea",
+      "en_sha256": "e3f44d3b1adfaa5540cc9faf21b73d7510da7fa2ea3dd7fa25611e4fb207e0cc"
+    },
+    "dataList[id=50].content": {
+      "pl": "Rzekłem więc… że w takim razie, by w Hongyuan było coś radosnego, może lepiej zostać głową rodu…",
+      "kr_sha256": "e714e00ff6b9a1297c76b8052919f544ed4caa4ceb04297a683c899b820d513b",
+      "en_sha256": "96a7a8d91539efa54865dee2dba9ea45c554536c84880e640e0b9ff6779c5936"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Prawdę mówiąc, dopóki nie skończyłem dziś tych rozważań, nie wiedziałem, jaki sens miała ta wymiana zdań.",
+      "kr_sha256": "e1d2a55e23cd264cae65fe24ee73b44edfa3c123bbb36f8cdd30d1e0288284b6",
+      "en_sha256": "d50dc247b2b07e7e287a81442ac82bd1310e12adffc1beeec2a466d9c60d5726"
+    },
+    "dataList[id=52].content": {
+      "pl": "Panienka jak zwykle kazała mi przestać pleść bzdury. A ja po prostu zamilkłem.",
+      "kr_sha256": "c307d8db9e862a3b6ed7c6b33a238fed713e956a88f5f93c45bbe72a033178fe",
+      "en_sha256": "3ed399a664f6d2977ea978134110aa00aaac3d0633f9943830e5de5b2e1b39be"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ale… gdy stanąłem z nim twarzą w twarz i wysłuchałem go, chyba coś zrozumiałem.",
+      "kr_sha256": "402833cb90dca6d9d56bd06fb8749b5af361d4aa244e751191748e448db465f4",
+      "en_sha256": "4528decd4fc88f8d852ec7f8169f75dcc2e707bb4e32a2a2d10aa8afb647fcc9"
+    },
+    "dataList[id=54].content": {
+      "pl": "Tak, z nim.",
+      "kr_sha256": "c591032f034af767953627857fe7c3fd9f00ddd1a8e57dbace069175b12503d6",
+      "en_sha256": "5abfc227ef7d8acc778a595590aed89cd3b72efc25578ca7b78e6a005e514b3e"
+    },
+    "dataList[id=55].content": {
+      "pl": "Z tym, który zabił… panienkę.",
+      "kr_sha256": "8f759691e6f6c4d94c094a2cb39f2099493325070d20c7b506a4d35d46313ce0",
+      "en_sha256": "4f8d32c2b360c8eaa5a5708411a9de7da52f7080929b32f06d8940e89eb0fe27"
+    },
+    "dataList[id=56].content": {
+      "pl": "Gdy włóczyłem się bez celu po zaułkach Hongyuan, wyszedł do mnie z ciemności.",
+      "kr_sha256": "755d7a2d4db2627419074e1aba3b5b3c4161a1f9dddd100c61fda8771afe89f5",
+      "en_sha256": "ecdbe98c90d4aa8f868d7923e59d6f131c6b462d77928f2279094aef72fbb4b0"
+    },
+    "dataList[id=57].content": {
+      "pl": "Rzekł podobno, że wśród przodowników rączych koni brakuje mu jednego, którego szuka.",
+      "kr_sha256": "8ff541ecf37f20b77480decb9c445d6bc74f8b0dbf66797f31220cc584889041",
+      "en_sha256": "002cffd6376e8d4d0bde62ef2f8d44dd9508df65781f50ecd2952593a650a2a4"
+    },
+    "dataList[id=58].content": {
+      "pl": "Odparłem, że dawno już porzuciłem Heishou i że znajdzie się inny Przodownik.",
+      "kr_sha256": "ee3a071ce9251b8ae04c655c6acded7003f3bb7af2b43a0eadbae22dea62468b",
+      "en_sha256": "2c6942dcc9cb75746f89b095c2e22728d46dc6f33b470a00a47f8ef44ae354e8"
+    },
+    "dataList[id=59].content": {
+      "pl": "On jednak pokręcił głową.",
+      "kr_sha256": "09239c34946a41891c505128832d0bdf49da3806215828be7665b77d025509aa",
+      "en_sha256": "f6af9330bcc08258b52c1dc42a9609f22cd8297a09ff9b31e1f93f712d72bf2c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Odesłać mnie tam, skąd przyszedłem? Moja wolność była już spłacona co do grosza. Zostawić w Nuanxiangwu? Nie należałem przecież do rodziny Jia…",
+      "kr_sha256": "6c4fd0a385c0fcd0aecd0fbfd7141ee9142f1c90f3e0622c2559e0dd62bd467b",
+      "en_sha256": "b5df883f81352ad5cf5a7039c5c887df44e02ed2bcf768de31e69b67a1485fb8"
+    },
+    "dataList[id=60].content": {
+      "pl": "Rzekł, że o ile wie, od wieków i wszędzie jedynym Przodownikiem, który mógłby stanąć na czele jego koni, jest ten koń, który służył jego młodszej siostrze.",
+      "kr_sha256": "f79e2743aae1ac0b85f80b6afee53a014c77ff820313c98af61caccee6bc47bf",
+      "en_sha256": "debce0c87345072fbf325e3cc67b7f084512fe4b15ca08edc41086256620258c"
+    },
+    "dataList[id=61].content": {
+      "pl": "Nie mogłem powstrzymać ciekawości, więc zapytałem.",
+      "kr_sha256": "f43d5b75a03898bf918f036147e46c779c0fa64f6b8450eb5fc010373c1883c8",
+      "en_sha256": "e4641e243032bace8f5d5c7197f0003456586e1002115825a5662a55b1046f70"
+    },
+    "dataList[id=62].content": {
+      "pl": "Biorę pod uwagę, że wyzwolił pan panienkę, która omamiona przez dziwy spod Daguanyuan omal nie stała się marionetką. Lecz tego, że uniósł pan półksiężycowe ostrze i przywiódł do śmierci moją panią, wybaczyć nie mogę…",
+      "kr_sha256": "cc7f25380ca9bfe99c6853cc63b7d3a0e1dff40823b6c5aa0cba5204e52389ea",
+      "en_sha256": "fb49469848d8cd2394bf5f38b3fcd847f93f387a83e02e8b9e9588cc9ef50eb2"
+    },
+    "dataList[id=63].content": {
+      "pl": "Jakiż więc ma pan zamiar, przychodząc do mnie, który powinienem stać się ostrzem zemsty, i każąc mi znów przyjąć wędzidło?",
+      "kr_sha256": "f950eabff66628b8d44e18095ef3d8b1ef49b2ae2eb32bf567a74eb63a243275",
+      "en_sha256": "db48c4c0c2a84e7adde38ad6f437101a781ab4c41cf84c39f3d8bca224b48cfe"
+    },
+    "dataList[id=64].content": {
+      "pl": "Na to on odpowiedział…",
+      "kr_sha256": "12a974c8cf45c1ad77481a13c28b50e1924c0bf9defc1bd9f78d0886ea40e66d",
+      "en_sha256": "8055c3f39f8ec76558a7fac6baba10295e782207cc5bf65e53ecd0160d7ab4dd"
+    },
+    "dataList[id=65].content": {
+      "pl": "Że aby w dolnych dzielnicach zagościł śmiech dzieci i gwar kupieckich straganów, trzeba mieć za swego konia najlepszego z najlepszych.",
+      "kr_sha256": "c764cd146af6ca0cc20baf03499c761a38117e1dcc7bfba1120e8b5e81cc65a4",
+      "en_sha256": "9511bbb3ae86de26f17cd5ab9a6e14e23d057c6598c0cf24e842561e958fb5f9"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Bodaj mówił, że niegdyś często z nią rozmawiał i chadzali razem. W istocie, jego cel niewiele różnił się od zamysłu panienki.",
+      "kr_sha256": "75d1329489bf23cef9c38d46e29aef6ec2c17c54eca114271c8db12f9d129a5c",
+      "en_sha256": "6e4bded1dcc4d2e5be6fc9d7ec3a35ac704aa94796bd710b9a156a24731cd352"
+    },
+    "dataList[id=67].content": {
+      "pl": "Różnica tylko w tym, czy w chwili, gdy trzeba przelać krew, waha się, czy nie.",
+      "kr_sha256": "8607af45c4d8d9ac5a7b984ac9cb9eb4aec4c04d4f21142fc55d846688a5ce3d",
+      "en_sha256": "7e37da7eb53e6b2e2d8c8affc8c851dfb19904a36d88daf76e1ff0ceecf388fa"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Czy dobry wynik usprawiedliwia każdą drogę?",
+      "kr_sha256": "336c84d08ea6dd2347bc148de05f48cba0e52b300b7ff0b3dacdefa93e91f7bd",
+      "en_sha256": "d84adeafb17cd4405a257018ffadbd5fa32056b07b3b5ddcb5df8d237fb06633"
+    },
+    "dataList[id=69].content": {
+      "pl": "I ja nie potrafię łatwo na to odpowiedzieć.",
+      "kr_sha256": "975269671383dc5ad03a0bb04e6b3fe06ef38f5d8c8ecf57991533a5dc80211b",
+      "en_sha256": "9d97879cd1c8748f8b8e6bdc33a55883c366eb36465a0282747523711690a688"
+    },
+    "dataList[id=6].content": {
+      "pl": "Tak oto, jako wolny człowiek, lecz nie całkiem, zacząłem się błąkać po Hongyuan.",
+      "kr_sha256": "bd45af1aa709d315b2d0ec98b8ffdbf00c3138674e4625ef4f478554ed10d931",
+      "en_sha256": "0c2ac00449e0292cd8f34e85e782785a3988b8ab14cc51e03928510fb50a28e8"
+    },
+    "dataList[id=70].content": {
+      "pl": "Wystarczyło spojrzeć na jego zakrwawione bandaże.",
+      "kr_sha256": "f464c14725c6d677e67d7b664c98ccb487cbdc69d34e49438d3a9cac2e6d604a",
+      "en_sha256": "5a9efbb05d394010438151b955d2ad56b2003843f7938c8d4d808b58dbd6e0fb"
+    },
+    "dataList[id=71].content": {
+      "pl": "Jaka krwawa zawierucha musi przejść, i przejdzie, przez świat ciemności, by zbudować takie Hongyuan.",
+      "kr_sha256": "3e61e35b664cb424e71093fd7462c5a6b6ea13da432899d2ccfbb44e0054dd09",
+      "en_sha256": "484f930f94422e6869e40ca4dbc1c4f24e08808d0d98cc705307aad2b6a3b135"
+    },
+    "dataList[id=72].content": {
+      "pl": "Ja jednak postanowiłem myśleć tak:",
+      "kr_sha256": "2a6410db8687a0b29ae5d7b029d0e6a929ab55e6e7355f8ed6d74e8f5108ff98",
+      "en_sha256": "80c8c771293420193c7c9a60ba3a8738b26ac90f95edd584f8848dd55ddae529"
+    },
+    "dataList[id=73].content": {
+      "pl": "skoro droga i tak już się zepsuła…",
+      "kr_sha256": "7606071995747bc8bd49b466c4fc4e298b292046c093e145f4709f2d4dc7178d",
+      "en_sha256": "a82b789ab2512638eae5fab7270496e453243a4a3fa5348770afdf78cbe8305c"
+    },
+    "dataList[id=74].content": {
+      "pl": "to niechże przynajmniej wynik będzie dobry.",
+      "kr_sha256": "4b090a4988581454330b6a4a7178924700244b50d1f8e9c30a4d7f4359d2b564",
+      "en_sha256": "84d59d0e07e54d12717d538eb8c8fe971f95028b99f29a802e5c252190a8dc79"
+    },
+    "dataList[id=75].content": {
+      "pl": "Dziś nie zażyłem pigułki tłumiącej od panienki.",
+      "kr_sha256": "c102d73d4b580959578d4d38da34feaa6ebb6cfbb5ddf40186f527471df98f8a",
+      "en_sha256": "abe8f1bad6d3c62a285fc3cf302e3a39279e748e1153bf99d911159d8e0f10b0"
+    },
+    "dataList[id=76].content": {
+      "pl": "Natura Heishou będzie teraz wracać po trochu… Ciała, które raz zanurzono w pigułce Heishou, nie da się już nigdy przywrócić do dawnego stanu.",
+      "kr_sha256": "a1a7973798bc6782c31efa10a5645cc1d5c464afce056da83a5b656d9582a49d",
+      "en_sha256": "75848329e21ed8f51e543198b9e353e91f9e6af722ad62b78428a07759b37aa8"
+    },
+    "dataList[id=77].content": {
+      "pl": "Wydobyłem też maskę, którą schowałem głęboko.",
+      "kr_sha256": "b765f2710210c0aeef1842776d3319907ec6c0e30d314fb4f81cfeee46a00ec3",
+      "en_sha256": "6092f35c92173e32d8317d9b020f660552e0da353625700aaba7268709fc4454"
+    },
+    "dataList[id=78].content": {
+      "pl": "Tę maskę, którą zrobiła dla mnie panienka… z odłamków pancerza, który mi narastał, ilekroć przybierałem postać konia.",
+      "kr_sha256": "687fb249b78aadc777289aa437a38ee8ffb3b1bd4ed1353fc5828c17582afb6b",
+      "en_sha256": "021dd416a34de2c2ef195fc4f27b98ccde2a9a685c563eaaf1380cf7f60305f7"
+    },
+    "dataList[id=79].content": {
+      "pl": "A gdy przyjdzie czas, znów wezmę wędzidło w zęby i oddam lejce.",
+      "kr_sha256": "78582f2c8ad46b04d2f5ab2ea15bf8e85169cc85ee7ff36cf6219a61d1e08f04",
+      "en_sha256": "b6157910158c953814d70ecbaaa69f9b6d96fba0464ce16ebb80e5ead95774ba"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ciało, które ponad pół życia przeżyło na uwięzi, z wolnością czuje się, zda się, nad wyraz nieswojo.",
+      "kr_sha256": "b34a62c80e7dbadf33c208c5d8fb898c110eca32f6a527fc6d70aa39bbd3cf92",
+      "en_sha256": "d16cc4bc83185419e2678ae969cb23b00c253255b2978296d6b6ca356a3c7777"
+    },
+    "dataList[id=80].content": {
+      "pl": "Nie wiem… jak bardzo znów wyblakną moje wspomnienia.",
+      "kr_sha256": "2defdffaf197219c2b26995683c8cddd18ea0b5871a59052cf3f5ee9c954882a",
+      "en_sha256": "8f75ae3486397fd8ea5c31b212d9aee7069460d627dd01e3b6e93e948270b1f1"
+    },
+    "dataList[id=81].content": {
+      "pl": "Lecz będę ten nigdy niewysłany list pisał na nowo, poprawiał i odczytywał… by pamiętać panienkę.",
+      "kr_sha256": "ac51708582e71a9740d232997225eae038fec2e42ecaab5e4f99b63ce49d8492",
+      "en_sha256": "34da905696ead4f585a897a0371306e3138eed44fffc80a630a9d05c132f3dc4"
+    },
+    "dataList[id=82].content": {
+      "pl": "Tylko tak będę mógł dalej snuć marzenie, którego panienka nie zdążyła spełnić.",
+      "kr_sha256": "bdc3b516f4e59f67321f70bf666e8cfdce8fe967048ab0f3800c390777572fe4",
+      "en_sha256": "e1de6fb9ca5283da7a7d5d5cccc2a125d9eb69ed590c7c8369ad356ecc1ffad9"
+    },
+    "dataList[id=83].content": {
+      "pl": "Cóż, teraz znów ruszę naprzód na czterech nogach.",
+      "kr_sha256": "dd43a2342b1538082bfab93a76f99edc53b70da9adab5723b7034d75b5b712ba",
+      "en_sha256": "78a5cd3642e14e17658561fc4743d309ffa696d2e5838e8729b47dd2db2d989a"
+    },
+    "dataList[id=84].content": {
+      "pl": "A jeśli coś będzie panience nie w smak, niechaj jak zawsze zbeszta mnie burkliwie.",
+      "kr_sha256": "aed400b895a5235c67dbd7159c4e3a8fa06e5a7fddb22f6519467fa8dcb72969",
+      "en_sha256": "60b7442121a4fa4af3e9c94639ca0a6bfddc7987a342d4312ba00487b31f124b"
+    },
+    "dataList[id=85].content": {
+      "pl": "Chętnie tego wysłucham.",
+      "kr_sha256": "4b17dace9d436f8e6769a2520425c5fab4426c241a56cda38457a6ca7181d4d5",
+      "en_sha256": "20cf2014175ee01a10248ac52fc715fad085bc62a28fb644405c5da06b1b1f22"
+    },
+    "dataList[id=86].content": {
+      "pl": "Zapewne nie będzie to zbyt późno.",
+      "kr_sha256": "8e978dc223b465318411c8a6924bbd4b2d3b0edc761607f91025a250b36c3545",
+      "en_sha256": "3ec3980f7243f6161cb86ec1a05bdca65ba7240d350e09e24720e6098c716375"
+    },
+    "dataList[id=87].content": {
+      "pl": "Mój krok jest bowiem szybszy niż czyjkolwiek w Hongyuan…",
+      "kr_sha256": "6ba30fb7d8d5b2b43f6a2da878b934c56d63cc2619a342678fb445be13b01fe3",
+      "en_sha256": "4fcfe43d59f6b83613961223762af2c28af303c3848f6db9f65d833f76b69f5d"
+    },
+    "dataList[id=88].content": {
+      "pl": "więc i droga na spotkanie z panienką nie będzie zbyt daleka.",
+      "kr_sha256": "e7eb2f389f578705c27a333c3e4ba34b00e67f4f43f25d662302eb94599be112",
+      "en_sha256": "96005c06de70bd3fb6fe9d024c479c86d4511a220432582baad1aedfd77d2c6f"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Ślady po postronku jakby wciąż swędziały, skoro bez potrzeby rozdrapuję wspomnienia.",
+      "kr_sha256": "f89eacea8a0f52725c0f99d1340ea63887d55647a73d1457ec4258d8faa88205",
+      "en_sha256": "7c84daaff8098952772d5a766530c2782daf9b8c08ca5cff6737aed9e583503d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wstęp, widzę, wyszedł przydługi.",
+      "kr_sha256": "96b8e366e036c8c25f1f463b6c6cc95785e67f2166b05d7355fe3961712e7296",
+      "en_sha256": "6d9382c331ee4e454dda18ac279224bf778c5704596c19af4e696d27798ff50b"
+    }
+  }
+}

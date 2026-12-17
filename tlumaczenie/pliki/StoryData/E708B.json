@@ -1,0 +1,179 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Następne jest Obżarstwo.",
+      "kr_sha256": "baa00cc8f0165eaa637c587660e3b110ff7b4eba797c75cb6527229cefa1b106",
+      "en_sha256": "0b391d2a88987b6f57770e762217f79155b3fc2569586ed90e7b31fef9f5bf65"
+    },
+    "dataList[id=10].content": {
+      "pl": "Istotnie, przy tak napiętym harmonogramie nie ma potrzeby walczyć z każdym Peccatulum z osobna. Przychylę się do zdania pomocnika.",
+      "kr_sha256": "263e351b3d33d8af6725d1de458d5281250e048c619f7d8e53820ea55adf0c74",
+      "en_sha256": "1cf2978b6fc1ca34d50be63b84634b8e6f6e14571d5cf9cea86168ac1af9e747"
+    },
+    "dataList[id=11].content": {
+      "pl": "E, co? Serio?",
+      "kr_sha256": "e40504fa89f4c9759d1f41cc982b7f9072a79e961daff79a81ad484c86e14eaf",
+      "en_sha256": "6423718455edcd13f1e37612c14b5ed7b2c8834c880aa48b382c8d3148732985"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Sam to zaproponowałeś, to czemu się dziwisz…>",
+      "kr_sha256": "bea3fa7f0939b53d356bb7524fccdb3b52dc4c110ec68719771d1f58026af457",
+      "en_sha256": "1f4a99627319261a3fa06c5c2e8ae95ce9802207e0530c82e1a1c3a5b99ba471"
+    },
+    "dataList[id=13].content": {
+      "pl": "Skoro nie trzeba było walczyć z nimi po kolei, czemu nie połączono ich od początku?",
+      "kr_sha256": "00da18eee2352d7b645b2419cd10c5115d3f58ea61741c755de1d6b74ecedab7",
+      "en_sha256": "a004f9f152ee27554e462b5f1a3219dc5de486474bb424ea1ce15c6e444deee8"
+    },
+    "dataList[id=14].content": {
+      "pl": "Bo test na pojedynczych osobnikach jest dokładniejszy.",
+      "kr_sha256": "d375d0bce868cb0aa2b245bfc40483efb8e9473d5fb34ae5e4dd5958db277728",
+      "en_sha256": "582941880b463abf8ea6942b1b747dd5a72c534e756e808732d50c91147a3df9"
+    },
+    "dataList[id=15].content": {
+      "pl": "Według badań przy testowaniu kilku osobników naraz błąd wzrasta o plus minus 0,06%.",
+      "kr_sha256": "a169efae3d12a7fa2cb86ea55b83e2c72562787ce20eb433d6920281282c1913",
+      "en_sha256": "58871971f72b23daf9e52724c8f6c6ee8153aea8ac10db55d4abd7f39369b411"
+    },
+    "dataList[id=16].content": {
+      "pl": "Im mniejszy błąd, tym lepiej. Czy nie lepiej trzymać się planu?",
+      "kr_sha256": "e4c8870b8b0729991cf2950cfd574e5fab812d74c66024adc05c90366cb69c13",
+      "en_sha256": "9b8ad36ef24f4a3c0b3a573c2495107b00e6125af31560fe1a958075fc19f42e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Cholera, odpuść już!",
+      "kr_sha256": "36929140b3df50c9a571dd902d6119e110ee86f964dccab583b2e5f965fea226",
+      "en_sha256": "be13f7f72980a0806acdfc791f63e79700287634ed8bf97a6e3a4f657fdcbe19"
+    },
+    "dataList[id=18].content": {
+      "pl": "No~ Niech Outis odpuści, dobra?",
+      "kr_sha256": "78cb5ff8b6d68448c8ea3e6adebce98690d90238153e27281567c4c516f006d8",
+      "en_sha256": "0447cf0fe875c9d13399155876bcd485f802b7a058cb93bd97549d121d94d7ac"
+    },
+    "dataList[id=19].content": {
+      "pl": "Tsk. Właśnie przez takie niefrasobliwe podejście…",
+      "kr_sha256": "fac98c6c0cdf01dfa5c77960f9e88f9f2c8e4e3b9f8157d537dfe43c421f1f8a",
+      "en_sha256": "3ac96be7776fa3faac4bf82b4b01445e9d14c62612b5168a01936934728df216"
+    },
+    "dataList[id=1].content": {
+      "pl": "Korzenie roślin wgryzają się w ziemię, by nasycić się pokarmem.",
+      "kr_sha256": "232a82b6c687ac07691959413c966e9caf075704e1408e93bb5cfcf852267149",
+      "en_sha256": "41aae99aed746d7d1e41ddbc62450a298dc2dd01c777ae84066e745bd248e9f6"
+    },
+    "dataList[id=20].content": {
+      "pl": "<0,06%… to chyba nic takiego?>",
+      "kr_sha256": "3aa2bad0592e4e8ea7981a749bbd32ffc3c92a775f79afc9db88ed74195f5f69",
+      "en_sha256": "752fe28214dce3a9b90aad821cec1664af766e6044baeb0e4b55704e9c62a7d1"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Dążenie do wydajności nawet kosztem drobnego błędu to niezbędna decyzja. Podporządkuję się osądowi Kierownika.",
+      "kr_sha256": "c79fc21dc2bbded20a5500df80910e8f72429a99954716a8323c5a50f70ab5b1",
+      "en_sha256": "bb72df02cb09790045b6aa1872e6998e25a347d43520456100d30984ee04c3d5"
+    },
+    "dataList[id=22].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=23].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zatem omówię od razu także Przygnębienie.",
+      "kr_sha256": "f2947261d94fa7f3dc25289a4ff2650e83e9de2cbd523253c7a8af12460ab92f",
+      "en_sha256": "5646f4f32def690190da438a2d336f61bb9a50f2523c0698221ce2910b0526b2"
+    },
+    "dataList[id=25].content": {
+      "pl": "Zanurzaliście się kiedyś w głęboką wodę? Pójść na dno nie jest trudno.",
+      "kr_sha256": "f6592c2e407f92a8ccbb335812d3d13a247480a77587ead69bde624649f0ff46",
+      "en_sha256": "0c0071a2fa2936d44fa232f4ca4aa9fd6d0c257a2c7b39b2983a1640d04c7985"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ale… im głębiej się schodzi, tym trudniej wypłynąć. Ucisk, który miażdży całe ciało. Pustka, gdy człowiek się miota, a nie ma czego się uchwycić. Tym jest przygnębienie.",
+      "kr_sha256": "99933db10610a4eec4c33165657ac43c0809ded3b339b506c61b650da07f46a3",
+      "en_sha256": "aeae877ae37b7063ec1bda48e078de00aa6bb05c077f376d73bfc4e8c0b3234f"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jedną z nielicznych zalet tej firmy jest pewnie to, że ciągle prze naprzód i nie daje czasu, by w takich uczuciach tonąć. Zyskałam też pewną pewność, że dotrzyma umowy.",
+      "kr_sha256": "306897fc5ae05b7f68c7a12978e628643712ffa4159099188e12f778aafe38f7",
+      "en_sha256": "643c588194f2f8d8a391d4dcdefc572221a88dc28ba43e71a976ae41c28a0bbd"
+    },
+    "dataList[id=28].content": {
+      "pl": "A ja myślę inaczej~ Odkąd wsiadłam do autobusu, dalej czuję się, jakbym siedziała na dnie głębokiego bagna. Oczywiście siedzę tam z własnej woli.",
+      "kr_sha256": "51ec640a227b453cc1b146171584d18499a1706c51f5ccab43a42657a3478a84",
+      "en_sha256": "4f9e9159b0cd9ea8be5b5157b156145bbe3ca3b4cb64ab7c8ea87a921f90a0a3"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Może wcale nie poszłaś na dno z własnej woli, tylko po prostu nie wiesz, jak wypłynąć?",
+      "kr_sha256": "474fabf67019e7426b4e9f394436ac2e1bff8e71596733a0d5504175ee75bd5b",
+      "en_sha256": "06bcdd43bd7786c4d7b9407e4dac06ffde7e66d47278c44ff15078ff4ee6e2bf"
+    },
+    "dataList[id=2].content": {
+      "pl": "Rzecz w tym, że zdobyty pokarm ich nie zadowala. Im więcej go mają, tym szerzej się rozrastają. Po to, by zdobyć go jeszcze więcej.",
+      "kr_sha256": "4499dbcfe9027431acd6467d3e36cc77c519599890f45076e0eaaf7c1fb53f33",
+      "en_sha256": "facebb55f9d1174d94e8323e376c95a5dcf21cc8da51de4c4d5a9ad8479031b3"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ha, ha… Nie lubię słuchać takich rzeczy od kogoś, kto nie ma pojęcia o mojej sytuacji.",
+      "kr_sha256": "ff2a542a00fd7f6beec0be6d041af5d4eccb70a574a6776a5ca9ea07f6201ef9",
+      "en_sha256": "d8cd2961c44a27a275ffc3fec5661e49d589b856aa3e350fa10565fa5aea6377"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Ekhm. No, wszystko gotowe, to może już wejdziecie?",
+      "kr_sha256": "df504b9ab4d5d6f343b3663f72731e01434f7fd5461f63011625d018a72e729a",
+      "en_sha256": "a457c2e1e40b775bc94394e66ca082363d9c146f492a29b9fe12120c475d4b2c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Pomocniku, ty również wchodzisz. Badanie przecież musisz przejść.",
+      "kr_sha256": "55724264e971fc827acbd62f4df28baefcfa4dc59076d34c21b72aed0b3c3fa8",
+      "en_sha256": "8a44edfc8e1554efc4c594a30d433265764e92a83ae45f39f9e18a188be67500"
+    },
+    "dataList[id=33].content": {
+      "pl": "Co? Ja też?",
+      "kr_sha256": "5b184681539530f5f163ce219a61159272bf4db36356bff4ab966e6a83c3f683",
+      "en_sha256": "4f4d02d147effa812cdb36be0ab4a5253014c19cdd948e36512628730f23df07"
+    },
+    "dataList[id=34].content": {
+      "pl": "Dobra… Od tego myślenia aż mnie nosiło. Zaraz to załatwię!",
+      "kr_sha256": "ed872f59b105d5aa7e9c81b6f9fba563c80e7cf9816f5d6e983b3139840b4372",
+      "en_sha256": "168ae2a233b5178f4baa842824c560992a5ad982dae2ed6143826dde837f0282"
+    },
+    "dataList[id=3].content": {
+      "pl": "Chwila. A to co?",
+      "kr_sha256": "92f12ea6fbbbb82272949b5853c7e074e066f0dff8e122588b3a81825709e837",
+      "en_sha256": "9e1e787291aeab06d57f27906c9fd96bf0f2ab946ba045d07eb2e548d93f74c8"
+    },
+    "dataList[id=4].content": {
+      "pl": "Heathcliff, który znów zaczął przewracać kartki, przejrzał kilka kolejnych i krzyknął do Hohenheima.",
+      "kr_sha256": "29533c4a69cf072a25627dd6d1df8a3f10d7bc397055e0f876c8ca9707bbb5e2",
+      "en_sha256": "51a2adb8c7b477f88879f7efc2c319ceb8d400e4c0d028a3d8c5f746e1b9929b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Do kiedy mamy tłuc te Peccatula po jednym? Nie można ich po prostu połączyć, tak jak połączyłeś tamtych w pary?",
+      "kr_sha256": "98876a1d26cf9e6ab78a809be81412e4b24fe29582555f56436f9ea9939ad9f8",
+      "en_sha256": "8a32a395aa890495e32ae59ef79906e2a02d7b1e46d2460a40c1d9639dbbb638"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ha! Już widać dno? Zadawać tak prostackie pytania.",
+      "kr_sha256": "a180f1d746bcfc15c8c73db35ff4cda92e8756a6c24cde55d137de9e1900f1e9",
+      "en_sha256": "7bac90f1e5c7646adba9710b8f6c5728c1a00d31a33ce17c483f55e3fc236de7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie wiesz, że do wszystkiego jest procedura? Mnie też nie podoba się ta cała kolejność, ale dla rzetelnych badań trzeba to znieść.",
+      "kr_sha256": "8c94907ed075baf42a27503c632a0a8f10682da08c79a0722ccf1d2630276f33",
+      "en_sha256": "bf7ae15a2465f6c99871094e5c3c70cf8c232a2aa745f97791c1b754492514f5"
+    },
+    "dataList[id=8].content": {
+      "pl": "Hm. Niezła propozycja.",
+      "kr_sha256": "6d3253b4ee1f1cec9512dfe816efa602e5c0c12830e8e4bdbaf5154318b38116",
+      "en_sha256": "d660c555d93391be5be93df02de44738fa11f512418db45ce28d3a96bdcfff3e"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Co?",
+      "kr_sha256": "5db4be44158490b9313888764efd569410362c3f53aa403a7c35520464d295aa",
+      "en_sha256": "b4073d09df116b624c57fc9e76d807f375ce558a67cb68603a66104bf2510dc9"
+    }
+  }
+}

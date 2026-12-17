@@ -1,0 +1,499 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kh. Nie da się złapać jakiejkolwiek łajby i ruszyć w pościg?",
+      "kr_sha256": "89cc33df000caaf5b5696a28222bf7701ee376aaf1f24d9b0e13756fe7fd8c60",
+      "en_sha256": "ac94c9d897726051d27ee08445932a30b53802562d6194c67d415d88eeb7f9f5"
+    },
+    "dataList[id=10].content": {
+      "pl": "Z tej latarni nie można teraz skorzystać.",
+      "kr_sha256": "758324195b3f8b0d398558967cd9db8166ec8dcecfb9ab8832cf8102c1bbaf97",
+      "en_sha256": "3bb2d15ffbfdefc056c8e43b7a051628ec18dc4ad53d573900398adbbef6b5ee"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Jest.",
+      "kr_sha256": "371582a037b2ef94077363dcdb5069c4dc572ea527e4171471ee8dcc17122cff",
+      "en_sha256": "6eb1f2f12db2b0af4fffcf9c535f49a1087e681cb5a39f16f8e3d2256c862a62"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jest latarnia, z której można skorzystać.",
+      "kr_sha256": "f5050dba970c864dd9ba3da7b8471c4ddbd19624d05e16d42d8be983d5b741fe",
+      "en_sha256": "ad9caa1a2e34373be7fb6474f2f13428406eea6231e5de9c7768de4db7f855b4"
+    },
+    "dataList[id=13].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=14].content": {
+      "pl": "To prawda?",
+      "kr_sha256": "2469b34da02bbfa6209c5625e00848a4b9cbf033acd0f868cb12178abdc9a228",
+      "en_sha256": "9eb8cd756595cf24e67f7f24fe58246e94fad2f10e6a957b65e61995c883a71e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ha… Po tym wszystkim wierzycie komuś z tej wioski?",
+      "kr_sha256": "b81abb6495244f33948e191176698aaf6f36e23694ba9342f90ef43d853327e4",
+      "en_sha256": "21e42b56bf73c8b9971d617df17b4953da63cd6e26a54fe3f9045f023450dcd1"
+    },
+    "dataList[id=16].content": {
+      "pl": "A-ale… waćpanna Skadi przecież za nią poręczyła.",
+      "kr_sha256": "b71bc18f8006e1828920533e29c9f2d564acf323a05f878f3c7528badbcfabb3",
+      "en_sha256": "5315cfabba5ecc2688faa6fae93107b50d20afe653c997acfbe84cc1a761cfe0"
+    },
+    "dataList[id=17].content": {
+      "pl": "Poręczyłam tylko za to, czy jest Seabornem, czy nie. Czy jest wyznawczynią, nie wiem.",
+      "kr_sha256": "6269e310665b6dba6607d806968306fa2b2de74e275b671dd9be929b6c48e198",
+      "en_sha256": "52d6495edfcc2f7a1383aa544f8a8bedb4dc43a6185f33f5c08e7d6c7a9cb340"
+    },
+    "dataList[id=18].content": {
+      "pl": "To… prawda, lecz…",
+      "kr_sha256": "a3ea6e4dffaf3df7ecfaa5c63611e0de4ae05044450fc95936474eb0b2e03699",
+      "en_sha256": "80b4565beed86f809277b9d5dde7638cb2034787144601b512865260d7263913"
+    },
+    "dataList[id=19].content": {
+      "pl": "Co do pozostawionej samej Mayors… postanowiliśmy, że będzie nam stale towarzyszyć, tak żeby Irene nie spuszczała jej z oka.",
+      "kr_sha256": "050b0323c4f2391fb388b1636e5bf5a326ebfae96bd076068c3e8b306cf8dcfb",
+      "en_sha256": "90e687914d59afe321526484699defc13be6a637bd0c881100064af5c459aa4b"
+    },
+    "dataList[id=1].content": {
+      "pl": "To był statek badawczy. Raczej nie rozwija dużej prędkości…",
+      "kr_sha256": "1ed77377a02aacc7e54ff34074a395227d3e5281bf39bb7753e526513e129e93",
+      "en_sha256": "fe007bae82f435c726332ac267ddb4c953a4ea99598113396d0a18081a25bf02"
+    },
+    "dataList[id=20].content": {
+      "pl": "Trudno było ją o cokolwiek obwiniać… jak powiedziała Skadi, nie miała nic wspólnego z morskimi potworami, a do tego wszyscy uciekli, zostawiając ją samą.",
+      "kr_sha256": "d94bd72abd3558709b19ab39cbbe74a41ed0ac9abf2d082d2cf09f545aab04f6",
+      "en_sha256": "ee96ce8df0c0667b935f8adf224a6cd074cad9b185c05ab668f4caf6fb7494d9"
+    },
+    "dataList[id=21].content": {
+      "pl": "Irene jednak najwyraźniej wciąż nie potrafiła porzucić podejrzeń.",
+      "kr_sha256": "86fe5f8f2aee3eff2da944636a5c911a7254dfcec5524dd1fd205b99baa946a7",
+      "en_sha256": "bb71350f7704059827c3d3296b4780b6a417ba071da2ed298429de7bdc12a716"
+    },
+    "dataList[id=22].content": {
+      "pl": "Największy problem z tą Ægirką polega na tym, że wie za dużo. Skąd ona w ogóle bierze takie informacje?",
+      "kr_sha256": "4d1192b4550f5e4a8f26ad2624f70cdc68568f8eb7b55afba357a1b0168f3ea3",
+      "en_sha256": "323665dfedb3aefa1819d6a13517a39832a8c25e1541b1798d0dacbd54498075"
+    },
+    "dataList[id=23].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=24].content": {
+      "pl": "Widzicie? Na to pytanie nawet nie odpowiada.",
+      "kr_sha256": "b2e199e5b9a571aa31db5e0ba90a0244e7e525cd8e6b49f638e6bed072c02962",
+      "en_sha256": "3f9b1506b88bbf355bf326ec5ed70018ef3f6ca0609a3c8c0724cfffd6cb467a"
+    },
+    "dataList[id=25].content": {
+      "pl": "<…Ale jak spojrzeć na to z innej strony, możemy ją zapytać o to, czego nie wiemy.>",
+      "kr_sha256": "692972871abed7dbce9d9830233944b515a6dd6ca4bdc0970e80f9e39c5b25a1",
+      "en_sha256": "6c8d18536a3ce5f5933eb887144638b57a8edb163b37247c5ac102625df7d4bc"
+    },
+    "dataList[id=26].content": {
+      "pl": "<Na przykład o położenie tej latarni, o której przed chwilą mówiła.>",
+      "kr_sha256": "b7c2736483a4f7c9231e417cc483af872ca01b6158d0f49153b0609fa7a17264",
+      "en_sha256": "bd6188982b375d6f87e2eb5724e54d732d68c37f26ac112440e061b30804b3e7"
+    },
+    "dataList[id=27].content": {
+      "pl": "Szybko tyka. Chyba znowu coś powiedział.",
+      "kr_sha256": "633767c207cff45066d37545faa09e66204c95f55ff0aa92826d592e8f1a335e",
+      "en_sha256": "ab3040e24ffe27ffe0282aff636646903527904bb79e86f6a0184210fabb1093"
+    },
+    "dataList[id=28].content": {
+      "pl": "Pan Dante… mówi, że jak spojrzeć na to z innej strony, możemy zapytać panią Mayors o to, czego nie wiemy. Na przykład o położenie latarni…",
+      "kr_sha256": "371f0779ee727535bf9e50f5818343e5dea479e956744f3d748ae8b10eacb73f",
+      "en_sha256": "4b66b7fd9b80cbb40fedb705b113942da4c3e867809b4c7d07799fd8dcccca05"
+    },
+    "dataList[id=29].content": {
+      "pl": "Czyż to nie rozsądny pomysł? A może… sędzia wpadła na inne rozwiązanie? Chętnie posłucham.",
+      "kr_sha256": "24558466833f80f790b20bae549f9cc721dc287099e1ba3b0a3cc5343f9e9187",
+      "en_sha256": "961ecfe0c474d72cee950192b9f52173d043665b8c90ad559de623f9bae883ba"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie da rady.",
+      "kr_sha256": "5ae864acf61e530b2abf075ef1b9b302871594c9e2f0ce5011147e6cabe0702d",
+      "en_sha256": "27154d0dcb21d99118d27b77517df9364b82b17f27814000c5bf628b9a1f31f7"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ugh… Nie, ale…",
+      "kr_sha256": "13b4ef6847e2857fbe4c4ca35ca7a9729ba56769afc7ef3002f609879316bea1",
+      "en_sha256": "75d95b7872f1818e7c8fbfb6bbf99e684402d1d4ff13f4e40b138710f9f81307"
+    },
+    "dataList[id=31].content": {
+      "pl": "Dobrze, posłuchajmy. Na razie nie będę pytać, skąd wiesz coś, czego nie wie nawet sędzia.",
+      "kr_sha256": "dcf0eff880b72b6d657be4c010627f54a072c91c79d0485b693061b15963fb3d",
+      "en_sha256": "ea91892038b78af0c8deba6865ae7003c5d52b01b3692ec55f29aa29f58d64b9"
+    },
+    "dataList[id=32].content": {
+      "pl": "Faro Muerto, ‘martwa latarnia’. Tak się nazywa nasza wioska.",
+      "kr_sha256": "191027b7c88a7677cf97d32e248d48b50b143b79f9a9be9d62951cbbd45651cc",
+      "en_sha256": "d637939e47cf95a4fdc07ad091800b2a58bccf8b767d51245540037991071a64"
+    },
+    "dataList[id=33].content": {
+      "pl": "Po ‘Ciszy’ prawie cała się zawaliła, ale… kawałek od brzegu, na morzu, stoi Oko Iberii.",
+      "kr_sha256": "ad06d24467d7bfd2bcd523b57cdce903a11355aaff09b1405da259f0fa3b0e02",
+      "en_sha256": "0269910882d4e58c8401e611de88f7b1d16e9c8e877df31a1501f1259911ed45"
+    },
+    "dataList[id=34].content": {
+      "pl": "Na morzu…? Nie jest połączona z lądem?",
+      "kr_sha256": "d7a03076ac1bedcf95b288d408badc732114570c5922a3a5a88a65f3cc6d1b5e",
+      "en_sha256": "98544909f08b70e748500015474b3bfa327fcb01b6e23acc2b67990e9b422ed6"
+    },
+    "dataList[id=35].content": {
+      "pl": "Chyba kiedyś była. Teraz po prostu zatonęło to, co ją łączyło.",
+      "kr_sha256": "a65d1a471f9f86a0c7ae45bcba21afa84fc48860d2a73d3df311306733b87580",
+      "en_sha256": "e494c95e26290e8428e103efcf63c247c43a821987aec2396852e622eb80a53b"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jeśli zbierzemy drewno z wioski, zbudujemy przynajmniej przyzwoitą tratwę.",
+      "kr_sha256": "283521e63cb2cce242c3b78e3b899cecf5f205db6155be46db0ab13f7a816ea8",
+      "en_sha256": "a242a9a0ed37db2383c36b44d2696cfaabf7a296ff1f9f2137c3dfc3117aa2aa"
+    },
+    "dataList[id=37].content": {
+      "pl": "Czy tratwą da się tam dopłynąć?",
+      "kr_sha256": "06ebae0c54633675d9b3f11c34c7a8a4daad030f7ea75e2d19f6c7c48538d674",
+      "en_sha256": "e6514e4abf4118aa0dbb3882a14f00be1c3c2413030926374eb8aaa7aabc8865"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Dziś pogoda nie jest najlepsza, ale powinno się udać. To naprawdę blisko.",
+      "kr_sha256": "c61bf23a8c26b9fc6589d29acabfaa6406a7ccc492f44dd9128b46743f336115",
+      "en_sha256": "1ddecd0edea24ff0c44d7a1dfd9dda4e9bf9821a13c2ec1a6ef6dcc7c4e97d38"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ty też zamierzasz wierzyć tej Ægirce?",
+      "kr_sha256": "a8ada8f1e3f3d678b35cab061ffa7f0895d11f11e03e4460a2a08da0dad1a211",
+      "en_sha256": "62c20af7c16d36fd98b9b2a5d7d252b88c8f0ba3589a4bc1a5137b08a5facc46"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nawet jeśli to naprawdę statek badawczy, na pewno zbudowano go w złotym wieku Iberii. Zwykły statek go nie dogoni.",
+      "kr_sha256": "0d9540e139f3f6faee9a32084d5b54b483a264307e5f815e39379aea4da520fe",
+      "en_sha256": "04fe064e27bfc98fd10a526669611a0605b341ba3072aa3114109cda85c3d931"
+    },
+    "dataList[id=40].content": {
+      "pl": "Nie widzę powodu, by jej nie ufać. Rozumiem, że nieufność Iberii wobec Ægirczyków jest głęboka, ale dla nas to puste przekonanie.",
+      "kr_sha256": "428d8a8162a0af9607ca9915d755d193bbcdf23faf7cc9d82514ccd562429ff6",
+      "en_sha256": "e86bc72a2be2455b20d29a0ba2d0e01296e2440cdc73f2335cd63fbdfd79bae0"
+    },
+    "dataList[id=41].content": {
+      "pl": "Sędzio Irene. Co poczułaś, gdy zobaczyłaś operatorkę Rhodes Island?",
+      "kr_sha256": "186f38cdd5213899b1658dd657247c30cbdd030457f7f8cf792e288067848f99",
+      "en_sha256": "c493160a9aedcc044ee9b19efed1de8a7d61a5ffbee2ca6ce95dae2cf8480833"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Jeśli mówisz o tej Cautus, to nic szczególnego. Choć to “nieludzkie” trochę mnie zirytowało.",
+      "kr_sha256": "d85059901434348464bf309ccc7dc544165c9c01275e01bd0d9d0b2dfa70509e",
+      "en_sha256": "32900ea43a518a5e8ee558c51bdea354a481da30c6e5667aa7bccf9e0931db09"
+    },
+    "dataList[id=43].content": {
+      "pl": "Nie czułaś wrogości ani odrazy. Oczywiście nie czułaś też współczucia ani poczucia wspólnoty.",
+      "kr_sha256": "bc37da01478e1afbc788e80e11cbf50344dd196dbf4469965422d105fe544266",
+      "en_sha256": "0f462c6987b4c464199349c6d2889afdf263ac012d8948440a1cb36fd9c46597"
+    },
+    "dataList[id=44].content": {
+      "pl": "To…",
+      "kr_sha256": "cef635a32c13a24926971986165c309301257093846a9ec26397a80680611bf9",
+      "en_sha256": "8cae7b59814230cb00d27daa6b0761b97d3f70f7a160f5f5c6a2d8628788e19b"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ja nie mam wobec Ægirczyków żadnych nawarstwionych uczuć. Ci przybysze zapewne też nie.",
+      "kr_sha256": "2e5cc5a2f3aa14970235ae79a702473fe9b8af0eaa1999a4ba777f33420a8a00",
+      "en_sha256": "b259f68db67907ad4d291cb3bf8b7282ccd264a29968f35cf931f5279d3459a1"
+    },
+    "dataList[id=46].content": {
+      "pl": "…Co ona gada?",
+      "kr_sha256": "702f4681527b2bcdc0424dbe8d5003b1314467226e1ef627af1ae6d9ef6089f9",
+      "en_sha256": "ae857598770f5e29b145344450350ef37c3035e37ca6f50354bd7bd2b3d67532"
+    },
+    "dataList[id=47].content": {
+      "pl": "Mówi, że w sprawach dotyczących pani Mayors nasze zdanie jest bardziej obiektywne od zdania pani Irene.",
+      "kr_sha256": "08d4a76aa628112351a2682da89ce814edb2130702e9ffdb0c66e487825589d1",
+      "en_sha256": "e30d926ee52cd565fc1baa8c7e737a64c377dd4e763c038629f056de63a97620"
+    },
+    "dataList[id=48].content": {
+      "pl": "Odnalezienie statku Masas, który przejął Fabius, leży w interesie wszystkich.",
+      "kr_sha256": "835e404cb06325ef0790e5028f83cf6e6e429508e40f746cb8839e474bfcb379",
+      "en_sha256": "f2ebaa0fdfcbb5bdc9594ba7a0b3227064be3e829cbaa102b87ddff8cd5efb3a"
+    },
+    "dataList[id=49].content": {
+      "pl": "Limbus Company może spróbować wrócić do Miasta przez wrota międzywymiarowe, a Rhodes Island zbadać wrota z bliska.",
+      "kr_sha256": "4239cd617f6f521c440a928607d8b53633703fc5db7c8c936d55430977841a40",
+      "en_sha256": "db881e43c2c081dcccf2d89420d44d59056f88e87b2a31bfe516faf45abddaa2"
+    },
+    "dataList[id=4].content": {
+      "pl": "Haa… Zresztą problem w tym, czy w ogóle jakiś statek znajdziemy. W Iberii zostało tylko kilka małych łodzi. I to zacumowanych bardzo daleko stąd.",
+      "kr_sha256": "04a925a3fd4d37329329161cb81b27196a7e4f48f1f86367bd04cd20e0f9113a",
+      "en_sha256": "0b9ddab445d98693dfb5da83832894b8fd3f1b245859aa7352624bb75b1b61b0"
+    },
+    "dataList[id=50].content": {
+      "pl": "A Inkwizycja może zabrać ten statek, w którym przetrwała technologia złotego wieku Iberii.",
+      "kr_sha256": "30d3d32876fae7e5fe7f1e61fc11bc0b73fb16ff3aded1c8bdf667e895b97d52",
+      "en_sha256": "6e27e37eabbc07425a2e19eb0842393d179cc5e1b822282c882f2c7b483b9f0d"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Co? Chcesz go oddać Inkwizycji, tak po prostu, bez żadnych negocjacji?",
+      "kr_sha256": "ef5bf1348ee8e895d5bdb833c992f9283f8c077c5eefbd125a590d655cf7b86a",
+      "en_sha256": "c74e00f97b5c5776e05f6cdc3de7a340019ab9d0daa64f7985c43868dccd9535"
+    },
+    "dataList[id=52].content": {
+      "pl": "Nie ma powodu pożądać czegoś, co od początku należało do Iberii.",
+      "kr_sha256": "dfd8d672596c4c0d0411bdad0e334a1d4cd0bd67b97a31c9ea1b7d397a6b6796",
+      "en_sha256": "96e1b8d01f9094fc337b79f7c9451d4eeedd3d7d26b7630156f2fe0ba8ebaacb"
+    },
+    "dataList[id=53].content": {
+      "pl": "…Nie twierdzę, że nie ma w nim nic interesującego, ale ja mam już swoje wiekopomne dzieło, Mephistophelesa.",
+      "kr_sha256": "efc4b6f710d7b2924d40b10c830d25e2e235f8aeb5696113f0e5dbd2f9932846",
+      "en_sha256": "eeef58b525b0e170223dbeee08c2c5917bf766d26307f7ffa961a9741c861489"
+    },
+    "dataList[id=54].content": {
+      "pl": "…Jeśli to zagwarantujecie, nie mam powodu odmawiać.",
+      "kr_sha256": "2d9aa9e835355dee12bbd60f7dd7a8021c99673785de9ed7ee9a479f35e2ba22",
+      "en_sha256": "8ae7740f5757fd39a24013bb285ed4011cd39e04e59d135fe4930418d7b0d957"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ostatecznie Irene zgodziła się zaufać słowom Mayors.",
+      "kr_sha256": "2992dc9d97fc6c1dc876d2ee867671327990769a1242c12401a84cf39757aae6",
+      "en_sha256": "a591b663ec7100f14c89a7c56f339ad03c9e095a21355f436f088729625b3e1c"
+    },
+    "dataList[id=56].content": {
+      "pl": "Mieliśmy szczęście, Kierowniku. Interesy pierwszych stronnictw, jakie napotkaliśmy w tej krainie, idealnie się pokrywają.",
+      "kr_sha256": "583126d79a37a4f8caba7cf8b6bd2315d8a25f3a83692c3e07fb3627f607dcf1",
+      "en_sha256": "dc84d3cea88abe22af0e8265bdd2955e7da00060dae612c41e42cf20aab61aeb"
+    },
+    "dataList[id=57].content": {
+      "pl": "<Szczęście, nie ma co… Gdyby to było Miasto, na pewno kazaliby nam najpierw załatwić ze trzy, cztery Zniekształcenia.>",
+      "kr_sha256": "18fedb0eb86c8934ff333623c05f9e800dc55441abb6069de8e7d416a354a6ef",
+      "en_sha256": "6a952f34fa97edc62a6e157cdb788cd84d4b5630ef2d11df033d3c0aef521b03"
+    },
+    "dataList[id=58].content": {
+      "pl": "Przepraszam, że w takim zamieszaniu proszę panią o coś takiego, pani Mayors. Proszę zaprowadzić nas do latarni.",
+      "kr_sha256": "5cd61b93a19e59a180672b8d86d514beececc97342db84c7bfe8b98ee05385a4",
+      "en_sha256": "a9f5211ff3a8d6bc56bfc7af2de1f306c7bd9f00907cc514e900ac03d9c90870"
+    },
+    "dataList[id=59].content": {
+      "pl": "Jasne. Z przyjemnością.",
+      "kr_sha256": "c08dbf54898ebcde0bb9536cb614aa28ac8f74429c4dcc4b237c5905c1a261f9",
+      "en_sha256": "91047e7cbc476d391f3fbe1218c08eee2d4cfa3dedd9adf636bc7eb23caad882"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czy jest jakiś inny sposób?",
+      "kr_sha256": "f966e642a39712be66874cd5acd1628c9133c3300c379d9a4e4c67ac4de5f731",
+      "en_sha256": "0759b9a260d032fbc5437ee94b82bb3d7e80b401fa86ed6992cf8a3fe71ace59"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ale mówiłaś, że ta latarnia się zawaliła. Jak bardzo?",
+      "kr_sha256": "769a2c5f84b77fd8fec51c689d9dbc59968b2535681184308390707f130775a4",
+      "en_sha256": "22f3ff22ebaf89983caf3d238e1601afadabb5fcc4c204b4bf97ee30799a8335"
+    },
+    "dataList[id=61].content": {
+      "pl": "Podobno światło zgasło w niej bardzo dawno temu. Ale budynek stał. Przynajmniej kiedy widziałam go ostatni raz, parę miesięcy temu.",
+      "kr_sha256": "2fe59a564e17ba35f783530af5b57aa968cfbaefffba9b65d6815bf1628072c1",
+      "en_sha256": "45713d281911a831ce1c695599320eb2381e4b9283a2085a7db38587b84b1103"
+    },
+    "dataList[id=62].content": {
+      "pl": "Jeśli latarnia przestała działać… nikt poza prawdziwym specjalistą jej nie naprawi.",
+      "kr_sha256": "04cc52b3a0a403e41e0cab6c06b2356bede62ce3854e997e431ec2ab0333be34",
+      "en_sha256": "c17e1cc4807e6ad38524fb2676a1f8841bf79703a8f763d24d75efabede7c8ff"
+    },
+    "dataList[id=63].content": {
+      "pl": "To technologia zupełnie odmienna od zwykłej technologii Originium, więc specjalistów pewnie już nie ma. W takim razie…",
+      "kr_sha256": "f608cb14976df2b93cf2a60acda7772da30e6495af6ca0fdf2899d0a42bb421c",
+      "en_sha256": "0d8e463cf78706ff86c839b4503f000ff2f4d54feff8c202a660093def84ea60"
+    },
+    "dataList[id=64].content": {
+      "pl": "Tym się nie przejmuj.",
+      "kr_sha256": "a4e8d114886a0bdf3f084dbde9a0c1558730aec6437debb4c4445176c4ce0112",
+      "en_sha256": "1f883464025df5bb7d07bfbfb9a58aa1b78a1d9a11c4e43e233bef49f365028e"
+    },
+    "dataList[id=65].content": {
+      "pl": "Mamy inżynierkę i badacza, których nawet w Mieście nazywano geniuszami, więc z większością awarii poradzimy sobie po swojemu.",
+      "kr_sha256": "9659f4017b2fd1ebf7e2a7f366916efceb25a53b2dc16b424222033d5ffdd9bc",
+      "en_sha256": "b39999edd42e9ed0ee4bc7100d7e88ffebcf0e5e5b3224d49021fa75ad359126"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Ile jeszcze niewiarygodnych rzeczy dziś usłyszę?",
+      "kr_sha256": "d278f9ffc5cc83a7b60fda16771a870964edc7956d5b74456444c153ad0c7210",
+      "en_sha256": "dd69740b74601bb783811c08a4e8c3ae3c02ec9d29efc584e614efe82f325cd7"
+    },
+    "dataList[id=67].content": {
+      "pl": "Ręczę za umiejętności ludzi z Limbus Company.",
+      "kr_sha256": "84ea5f63751f25c2c55a70eaa324f678d8170ac1ad1005b5a34735dc7b07e942",
+      "en_sha256": "efca9536d2317433d3afe9ac43ec539103568cabeaf02d6014328e7502ee1216"
+    },
+    "dataList[id=68].content": {
+      "pl": "A… z prostymi rzeczami sama też sobie poradzę. Do niedawna pomagałam dziadkowi i trochę się nauczyłam. No wiesz, o latarniach, o statkach.",
+      "kr_sha256": "b6ee7a91f47f92d8445b66a399a64b93ee89bc489c3ae6f8a3e3e7ddfd483c52",
+      "en_sha256": "29285a4945bc1c121314966c94874c2512fa510d5cc64397f13af6f6a99d1a23"
+    },
+    "dataList[id=69].content": {
+      "pl": "T-to co, idziemy teraz wszyscy razem do latarni?",
+      "kr_sha256": "1e894add4efdc3990eb372f931f35c510c280af3f6b9517fefc5bca0c27b3421",
+      "en_sha256": "314e1f8242284142a82607d899c129e9042ba060413fecc8bdfbbdf449981dea"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dopóki nie ustalimy położenia statku, chyba żadnego.",
+      "kr_sha256": "a4dcf1370696d584cf302309006d1a2045447e0adb92129014bc9206334a89ac",
+      "en_sha256": "a066ffc94d5774d719c465d2711801cbc1374503ecb1c0a00d2e931210b9953e"
+    },
+    "dataList[id=70].content": {
+      "pl": "Nie. Ja na chwilę się odłączę. Z wami pójdzie Amiya.",
+      "kr_sha256": "696b69c902f2b08e6542cc6355b8126beed580233e2835bd18229e66e32a46cb",
+      "en_sha256": "157eb02f97e92881d255f8e44eefc535825d4f3be573b437d9943e221588a21e"
+    },
+    "dataList[id=71].content": {
+      "pl": "Co?! Nagadałaś się do woli, a teraz dokąd się wybierasz?",
+      "kr_sha256": "b63d1925c6866657794507f31c919c2c2333166dc8c2cded0ff149de8581a6e0",
+      "en_sha256": "ed46af68b3a34eb3db9cc3fe89a5737eb70e395d5ec16cf65cc2c35f221785f7"
+    },
+    "dataList[id=72].content": {
+      "pl": "Dołączę do Doktora. Powiedzmy, że to konieczne, by operacja się powiodła.",
+      "kr_sha256": "92be83f7ab9f65031105924e855e22c4d98acd87fc1d955bb81177a632ea3efe",
+      "en_sha256": "7cd37a2088a539c12ce95cf2a67eed46b85dfac13e6ab3ca2cc4b3bf39172978"
+    },
+    "dataList[id=73].content": {
+      "pl": "Oczywiście przy założeniu, że Amiya i Skadi zostaną tu i wam pomogą.",
+      "kr_sha256": "861fadc3568cb4ac63ae431b101d5e4d2b308843cb51e96b7fc634349ae4684a",
+      "en_sha256": "6fd4c2d98b683f5694c2d9881f45cb327dc5e68bd4ec8e20ccbc81c47836c8c3"
+    },
+    "dataList[id=74].content": {
+      "pl": "Odbicie Oka Iberii, latarni, zostawiam wam.",
+      "kr_sha256": "4b94c0bdd01a6961e6d362e236eeb69c2ab8f4ed95d987cb116a9ee9b759d3c8",
+      "en_sha256": "7264616c29af7eee765fe2313c3aa7836784dee63dc69d20cafa1295ddb59432"
+    },
+    "dataList[id=75].content": {
+      "pl": "<…Ale latarnię też trzeba odbić?>",
+      "kr_sha256": "bbd3ee0badbd25ee4ed65cd83eadc7dd4a36f23b05096c6520d4e5687d55f3ac",
+      "en_sha256": "1a002039a53cdd3a167b8b390a8b263e188b82e5d1f9a7e9dd4a7fe0df58d933"
+    },
+    "dataList[id=76].content": {
+      "pl": "<Czyli to Oko Iberii też zostało przez coś zajęte…>",
+      "kr_sha256": "5d11fc2948050e1286af58d6e4e0c0d496259ad43ccc3d2dfc68b7441eb03339",
+      "en_sha256": "8c8a5bf18f8f5586b45e71409ec1483cde3dd22f744416188b4a129b48d46eec"
+    },
+    "dataList[id=77].content": {
+      "pl": "Prawdopodobne przypuszczenie.",
+      "kr_sha256": "918b6fae17c112a9501c5ec988acc46e13b262904e3c83122ea233784a1b293f",
+      "en_sha256": "c96f6a5da17523239edfda64ca33dc9d184a432716cae36ffe5f55b43596eead"
+    },
+    "dataList[id=78].content": {
+      "pl": "Amiyo. Co mówi Kierownik Limbus Company?",
+      "kr_sha256": "ca8a6dc494b028bc6e7a4e1fc4ee021ab79d2d1a6d5728469a8e13ea7518f0c9",
+      "en_sha256": "d6ea932fd3657a2187bd92929110bbe5f62edc20ac9b56c18e99315af43c78e3"
+    },
+    "dataList[id=79].content": {
+      "pl": "Pan Dante pyta, czy latarnia została przez coś zajęta.",
+      "kr_sha256": "7b230e36bf5fe634495e8f41b4c77202f1c0fcba374b1d032a887e3e9447a1cf",
+      "en_sha256": "6fcaf28068dd52c2e26ea5f4a255dd2ec9badcc1142233bbc9544b60159ab88a"
+    },
+    "dataList[id=7].content": {
+      "pl": "To jeszcze trudniejsze. Statek się znajdzie, ale… Oczy Iberii, czyli latarnie morskie, w większości przepadły podczas ‘Ciszy’.",
+      "kr_sha256": "9d417329761bf87a782024f076c924c33f3d609b0f911428c81dd9a347f11024",
+      "en_sha256": "163ac12f9a5137a3364514dba19d0e01625eba6e5f7a56e6be271ab0cf72e1b4"
+    },
+    "dataList[id=80].content": {
+      "pl": "Przenikliwość… niezła.",
+      "kr_sha256": "58a1c3949a9bf8e87186d363d1054dfe3a52d48b18f0ec7a218702b854eca671",
+      "en_sha256": "33c5030219e73d0e3713b760b2ff7cffe42a5f1b35d08b0605cd16fa91b88194"
+    },
+    "dataList[id=81].content": {
+      "pl": "Tak, najpewniej opanowały ją już Sea Terrory.",
+      "kr_sha256": "73ba3fa6a355df189fc71f0d3f15779f28cc43f044f48cfc2ae2e587d4d6eea6",
+      "en_sha256": "d70bf0bab549b4f5ee00c69619ab2db3149cc68fb046a4b36cbdbf4a2a3fdf9c"
+    },
+    "dataList[id=82].content": {
+      "pl": "Czy opanowały… nie wiem, ale kiedy podpływałam bliżej, kilka razy na nie trafiłam.",
+      "kr_sha256": "4d118741754dbecc91f8e88f412db9b741364eb3dead5a5d6a55e59d2cdc5c50",
+      "en_sha256": "91c4ea7ea07c87cde28d6bca588061283ee6dd156e66a4597c9ef08079ad3af3"
+    },
+    "dataList[id=83].content": {
+      "pl": "Normalnie próba odbicia latarni tak nielicznym oddziałem byłaby złym pomysłem, ale…",
+      "kr_sha256": "e457ade9b52c0ae1482fb120a33987db4110b94e90fc8f00e6ed529eca991221",
+      "en_sha256": "ebaf87962cff0841eab19d946854c938572dcdfb393b93c7ad37f733db333fc2"
+    },
+    "dataList[id=84].content": {
+      "pl": "Jedno pytanie. Czy to przywracanie do życia ma jakieś ograniczenia?",
+      "kr_sha256": "15ab99bda3c37167dbd1baebe2df17772a33c70f50715cc4d7bda75bb678ea91",
+      "en_sha256": "b79fb043301f6c9ab39c9c55b615f690d30e94c7aa9b6ecfd2e64dc1f475fe2e"
+    },
+    "dataList[id=85].content": {
+      "pl": "Dopóki Kierownik Dante żyje, żadnych. Jednak zbyt długa walka prowadzi do wyczerpania psychicznego Kierownika. Skuteczność wtedy mocno spada.",
+      "kr_sha256": "328291cce35468bad377332d3602c3cb8425e8edac409af8daf73e991efaf02b",
+      "en_sha256": "c9d53068858e65b8aca8a8c107b15c40271ef8e8425832bfbc88af9bfd3dc607"
+    },
+    "dataList[id=86].content": {
+      "pl": "Wobec tego nie trzeba zmieniać planu.",
+      "kr_sha256": "4b113fac2f597c11977ddb917d091da4e33999215fd375bfb7222af717a31996",
+      "en_sha256": "3996de9c79c8e79aef1b18e7a108aceb6e163b9eec2b46b631eea873e84c93dd"
+    },
+    "dataList[id=87].content": {
+      "pl": "Amiyo. Gdy z latarni ustalicie położenie statku, powiadom mnie przez ten komunikator.",
+      "kr_sha256": "fcbb8733ec755afa39a3ab5de32b1940a89c991261c370ba5bfc06d06fec42f3",
+      "en_sha256": "1d57f099013659f6987e7bd8f3acf918cb866562cd8e580e015dd32bf0d1d563"
+    },
+    "dataList[id=88].content": {
+      "pl": "Przy odrobinie szczęścia znacznie skrócimy czas operacji odzyskania.",
+      "kr_sha256": "4ffc6847c986230aadf3928f0eda2bcc5cb77b8937dc8a2bb2fe458128647dce",
+      "en_sha256": "b4dd53d5af8de0d5c45f3ff767b56451808ec96e9d2f3a331403a9f2409f7252"
+    },
+    "dataList[id=89].content": {
+      "pl": "…Skoro nie zabierasz ze sobą wszystkich, a odchodzi tylko ona, nic się nie zmienia. Niech będzie.",
+      "kr_sha256": "89c0c55fb6b70614373d94f3492fb561f3e9cdb6871c297b858a776e62da9340",
+      "en_sha256": "7af9b14c8be6519cd6ffc1a1ce0f6291bb480e92ae9f4b1c639a041be1e52c1d"
+    },
+    "dataList[id=8].content": {
+      "pl": "W większości… czyli niektóre latarnie się zachowały?",
+      "kr_sha256": "45a3815b448daa6ab4f54d85bdeff4b17cbb769b1e198fe6366c7d24b0f82ed8",
+      "en_sha256": "5f8a1f75e94f378d7ffacfb4c2eda17d1584c70814cdf4ad778ff1cb3ab08b82"
+    },
+    "dataList[id=90].content": {
+      "pl": "<Mnie też to pasuje.>",
+      "kr_sha256": "74c555c937aa2a2cfbe2c78c2ac866a3038f376c4d3b1bad721a2d37071b42e9",
+      "en_sha256": "dffdb100c8f42fcbf8ce64990906d6f7e850596c0696572df6ec405d7c522596"
+    },
+    "dataList[id=91].content": {
+      "pl": "W takim razie… rozpoczynamy operację odzyskania statku Masas.",
+      "kr_sha256": "5e3291d10b7d616deaaec2f1c11022a4fa4f0d54de7b68c3ff0e4bab0534967f",
+      "en_sha256": "2230e0eaff3a820709a014c94ae3e9b46c39b95d9e0106cdda64bd6d2b3fc43c"
+    },
+    "dataList[id=92].content": {
+      "pl": "To co… najpierw budujemy tę tratwę?",
+      "kr_sha256": "ff673c4250ce63867ec06c09604a8577030a5b73ad3e40198c5acae295a9c34f",
+      "en_sha256": "00f797766d2b8d3abfbcfd5750c6ba6e1b8e3f10d4d1ed1557eb841ea1470b48"
+    },
+    "dataList[id=93].content": {
+      "pl": "Już zbudowałam. Chodźmy.",
+      "kr_sha256": "8b14025609b957378886387f7388342980b7fb190debe2329ae67ef042c52b0a",
+      "en_sha256": "24a040f92eb6b805a641301229770c04d973d61440ec13f5f973e596e2721335"
+    },
+    "dataList[id=94].content": {
+      "pl": "Hmm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "2b86eb03f69ec730d0e22385af9114e96b6f3f6600a0a6482719b3fe7476ebb2"
+    },
+    "dataList[id=95].content": {
+      "pl": "Czemu pani patrzy na nas z takim niezadowoleniem?",
+      "kr_sha256": "8d18e8f572b66d95ace82505aa70044e1fe08decf6dbcfc2e9ba9dd7a4306aee",
+      "en_sha256": "866b76633baad7eab08b8107a1592061ad4ef7a4ef427519f9b7bf76d1014024"
+    },
+    "dataList[id=96].content": {
+      "pl": "Jeszcze pytasz? Spójrz, jaka sprawna i rzutka. Pracownik wielkiej firmy to jednak zupełnie inna klasa.",
+      "kr_sha256": "bc779043a87a6d6e1a5438e8d965bb49e80d73cedbebf970bf71a56c053d3890",
+      "en_sha256": "eb6302379e6f446ab8d274d09e3c99f620fb94555fed21e72b8227068282df8c"
+    },
+    "dataList[id=97].content": {
+      "pl": "D-dziękuję, że tak pani to widzi, pani Outis.",
+      "kr_sha256": "9967ff92012c193ec4f21344f59ce0aeb4bd11b8b266ea995e73f7f616342618",
+      "en_sha256": "1310bb92c2ef07bc4f9aea68a3082f121a0c7d433de9bd24842dd101fc24e77a"
+    },
+    "dataList[id=98].content": {
+      "pl": "…Dzięki Skadi, która już wszystko zrobiła, mogliśmy szybko przejść do kolejnego etapu.",
+      "kr_sha256": "342bb1c1db78865bd43899e73d556f537ebdd174cf8496d2756ab2a1190f01f8",
+      "en_sha256": "3a7f5dc4b939a126b18aed1e83225f29fff78dc7434808a6acf68d961707ea7a"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wiem tylko o jednej latarni, w Gran Faro. Ale…",
+      "kr_sha256": "0b5fd39eef9aef5d0c952b6b5f62c1891b39d58b05a9963c0a5872037d6f92dd",
+      "en_sha256": "e57c6c9fe32b9e5fb1844fd0807ad0cb156de07b33c60132eb8de3e614080a02"
+    }
+  }
+}

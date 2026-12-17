@@ -1,0 +1,869 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Ja…>",
+      "kr_sha256": "696b142792b214af05d2bf69152b2037ee7233c8f2ab35edf1c176daa049bacd",
+      "en_sha256": "863285e48dec011918c963888f1bcad253c76728ccadb7320d22f8aa9e9387d3"
+    },
+    "dataList[id=100].content": {
+      "pl": "Podobno te wrota łączą się z jakimś bardzo odległym miejscem. Takim, którego nigdy nie obserwowaliśmy. Więc może…",
+      "kr_sha256": "25792c31d03ce361846f1ccb3fa7ce9e03fd9e4e960a6c03beab08b727787eff",
+      "en_sha256": "edd5af98507825375200fbddfb7422827589b6ade823c86740ab988425221314"
+    },
+    "dataList[id=101].content": {
+      "pl": "<Może przeszliśmy tutaj przez te wrota międzywymiarowe.>",
+      "kr_sha256": "d472ab09ba6899f097002408a7797e668059f12badd059c1f4ce6e868e01ba8c",
+      "en_sha256": "5b3c96b62a0cce59917d34e49dc99ec7d8f3ca0e92880ca6020a5423e16d8e3e"
+    },
+    "dataList[id=102].content": {
+      "pl": "W takiej chwili chętnie posłuchałbym, co ma do powiedzenia Faust…",
+      "kr_sha256": "f5f717adade4682b610843cad4d16cea366b6ea28f62697cff4f71743c613f01",
+      "en_sha256": "0c95f345cebe05e7dc2ac19c2f19dbd746fa37635b895e6168476b4fbf4329d2"
+    },
+    "dataList[id=103].content": {
+      "pl": "…No właśnie, a gdzie są pozostali Grzesznicy?",
+      "kr_sha256": "642db6cf119657fc95598325b2d1b98fea6cea423c3abf7ec60ed51d9720ea5b",
+      "en_sha256": "fa106ced0f10d7a2b92c7852c56f416de1d9edd982eadc7cebff032a2081b0e0"
+    },
+    "dataList[id=104].content": {
+      "pl": "Nie uważasz, że trochę za późno na to rozglądanie się na wszystkie strony, szefie…?",
+      "kr_sha256": "81496ad32d6c8a4a2ccda4efeef33f7790d46fdef2ae83cb009a6d63bd9739ba",
+      "en_sha256": "705d294ce0227ba73f819907e1574192099742721cb2d4002555e1d1b103e70a"
+    },
+    "dataList[id=105].content": {
+      "pl": "Pozostali zatrzymali się w pobliskiej wiosce. Podzieliliśmy się zadaniami… jedni szukali pana, inni pomagali w wiosce~",
+      "kr_sha256": "b1b8e38c6fcb7e1b3fd5788252c8315c481d56e87cf26908dd76fced7c8338ba",
+      "en_sha256": "1a665fc2f82f78d604facf3fc521b96e2cbd50846c3e01d6fe0c91960a60f1dc"
+    },
+    "dataList[id=106].content": {
+      "pl": "Szukanie człowieka w obcym miejscu to ciężka sprawa… Od wczoraj nie zmrużyłem oka… Aaach.",
+      "kr_sha256": "780262a6f6c5896dcefc1aa7c67e8e2f9926a4336fba7429a2e8eb4413804e7d",
+      "en_sha256": "053be3a28ea317d6b4ac5d666f60f38fb99cb76ec4d6cdd3cbc48c98f6643858"
+    },
+    "dataList[id=107].content": {
+      "pl": "<Musieliście się nieźle namęczyć przez całą noc… To teraz wyszliście tylko we dwóch?>",
+      "kr_sha256": "f33a3a056c58e480cb25212f8bd117c68eb0dc89da504427b7b97cbc7a15d4d4",
+      "en_sha256": "3337fe3d7566d9d66747b39685720644a6364e7386514f0c4c763644fbfa97f5"
+    },
+    "dataList[id=108].content": {
+      "pl": "Nie, Ishmael i Yi Sang też wyszli. Byliśmy ostatnią ekipą. Rozdzielili się i pewnie każde szuka cię gdzie indziej, szefie.",
+      "kr_sha256": "af1acf0b51b9ec7239b8f6c6c0d653d2123f565a67c06c1d591101fb6bd4dd9b",
+      "en_sha256": "645b388690a8ac1332ed0e3b429344e3faa8265ac8ad67de4ff5a26bac2eca63"
+    },
+    "dataList[id=109].content": {
+      "pl": "Hi, hi… My szybko się zebraliśmy dzięki sprzętowi łączności od pani Amiyi, ale oni go nie mają.",
+      "kr_sha256": "2e13f85102fa34fcbb078be88dbdefbe2fd13eb5ba4e5fee04461873c54f0bd0",
+      "en_sha256": "6dd078eefdcffae6beacbc80117936e29af3eb641adda824162b50268b270c96"
+    },
+    "dataList[id=10].content": {
+      "pl": "W chwili, gdy próbowałem ją sobie przypomnieć…",
+      "kr_sha256": "a6b549db31694710e60bfd6534038a938b59e719a47233321a858a0083d2d3eb",
+      "en_sha256": "06fe7cb9b41c0a7a01b18ff15a8f7c9c33a90d8c53d73b4c31c6569ab79418a2"
+    },
+    "dataList[id=110].content": {
+      "pl": "No, nam się poszczęściło. Z tamtymi nie ma jak się skontaktować… pewnie będą się męczyć do umówionej pory powrotu.",
+      "kr_sha256": "c20c225b5ecacb12249ca8d296fc7c4fd55b6173fd9cf49506b5820d6b956a06",
+      "en_sha256": "49bad4128455281ca4f5d3d735838713c2a16ed5fba564c570e461150e992c2d"
+    },
+    "dataList[id=111].content": {
+      "pl": "Mówicie o tej wiosce, o której była mowa wcześniej?",
+      "kr_sha256": "1b9b3b201863a6ac6f05c09026c7d6d27b7dc69febb0b6b9f1def675178de4f6",
+      "en_sha256": "c224f68619b6b1a1c35e706228235e63dc1e70f5db8f6895f579d3000931c6f1"
+    },
+    "dataList[id=112].content": {
+      "pl": "Aha, mówiłaś, że jej nie widziałaś, nie? No… leży trochę na uboczu.",
+      "kr_sha256": "303381d1d88029a6473b300d2ec8e93cbb499c2cb2846c857f316d2fc6c8ddb6",
+      "en_sha256": "fdd4fe91da17bf802564188c495ef48a26acf2aefd00f81b376c00a738a99cb4"
+    },
+    "dataList[id=113].content": {
+      "pl": "<I tak musimy się spotkać z pozostałymi Grzesznikami… Najlepiej pójdźmy do wioski i do nich dołączmy.>",
+      "kr_sha256": "444cc712d982d3775785b31139f62eef1a281815c9e8e35ec36f3007a950ddb2",
+      "en_sha256": "fd4e39032ece15a14dd40d3d8916c90b4da1fee82b454df990c5645b653a0761"
+    },
+    "dataList[id=114].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=115].content": {
+      "pl": "Amiya zamyśliła się nad czymś głęboko, a potem ostrożnie się odezwała.",
+      "kr_sha256": "475e1a6ba90f08ec6903ba52ffa0dca9576b166c3691058aa20753fa1be545e6",
+      "en_sha256": "cfb11800c1363b378e9de4ff2306cfd4cadb1a100c1efd96d3479dc4b5996377"
+    },
+    "dataList[id=116].content": {
+      "pl": "Pójdę z wami.",
+      "kr_sha256": "a56260acdd5c976be38fee72d8b54f6ae2b7e2288f8bb5c80f252c21e4ba5484",
+      "en_sha256": "baf5cc6eac4460f1022929865cedd84bd9464b4f1ad99f45f69a30e2bbf2cd00"
+    },
+    "dataList[id=117].content": {
+      "pl": "Czemu nie? Pomogłaś znaleźć szefa, a i okolicę pewnie znasz dużo lepiej od nas…",
+      "kr_sha256": "eddbb5c80ebaf3d2f42c9641a9fe0275e392f91dd4c24393af3f4dfb2dbbbaf9",
+      "en_sha256": "9802edac787c483974bb127db2e29205f7bdd9be996ca12079b35852aed3a5d7"
+    },
+    "dataList[id=118].content": {
+      "pl": "Ha, ha… Ja też niezbyt dobrze znam Iberię, ale chyba mimo wszystko mogę wam w czymś pomóc.",
+      "kr_sha256": "4880cd44106a92c7696d58d674ba988a794257fbeab694d88dfe238fbf18783d",
+      "en_sha256": "582c9daf64452fef811a074422d4541769f1074eea783bba97b5814a6aa96646"
+    },
+    "dataList[id=119].content": {
+      "pl": "Iberia zamknęła granice i nie dopuszcza żadnej ingerencji z zewnątrz, ale… przed misją dostałam krótką odprawę.",
+      "kr_sha256": "10a2aadf69cc889e0531635a23a72608c6e2132dd8db36a1a30b616e240270f2",
+      "en_sha256": "522296656f9d3065e0ff0c43c913c21be6c5a155506257ad07e8f36da9c71301"
+    },
+    "dataList[id=11].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=120].content": {
+      "pl": "Zamknięte granice… To jak ty się tu dostałaś?",
+      "kr_sha256": "0db6551eba99832968b710f75317a77172bdd53a1a1ee2f3d098c393c0e0efcb",
+      "en_sha256": "4d76c786c8a092b022d92578cb2c2282290562fc6746727a33617fe37ad4e962"
+    },
+    "dataList[id=121].content": {
+      "pl": "Zgodnie z planem doktor Kal'tsit przekroczyliśmy granicę nielegalnie…",
+      "kr_sha256": "202ed33988ff3510490d24caf8bf98f2952e9ea1ef7467f87f79c6439fa3debd",
+      "en_sha256": "9b0edf2d8f1bd5a64be4aa252e72d17579ce56f423109fef76662b2e61af5f95"
+    },
+    "dataList[id=122].content": {
+      "pl": "<N-nielegalnie?!>",
+      "kr_sha256": "f331475a57488612711c0e75e25f4cbaff265b6ef4270784255934d4a7bacc68",
+      "en_sha256": "56dcc6c1b2a7a527f97582cf82b355ca23330ee2881c288838db6c7f5d15fb4d"
+    },
+    "dataList[id=123].content": {
+      "pl": "Ojej? Czyli pani Amiya weszła tu bez pozwolenia?",
+      "kr_sha256": "0d9669186abe5511a9ac7bf9980dcac8eeacd65d21c6325d1b0d2209745bec0f",
+      "en_sha256": "dc3e5a625c35aa777e524941e158eb35c0720b257936cf150de7df3f039b9ce7"
+    },
+    "dataList[id=124].content": {
+      "pl": "Żeby ustalić, skąd się wzięły wrota międzywymiarowe, musieliśmy przekroczyć granicę Iberii.",
+      "kr_sha256": "1590a6172bc96f57e01558ecbe5e1ddf69858ad3b0f775a8e406e2e95fa0983c",
+      "en_sha256": "ca000f81ef9dbc3e60166712d0f29ee65ff136afe398c50b3b5aa116c053340e"
+    },
+    "dataList[id=125].content": {
+      "pl": "<Firmy farmaceutyczne robią takie rzeczy?>",
+      "kr_sha256": "ee3b9f902932b905cf7f917a135d95923e3e1f59951ebf43c4900ddef9d315a8",
+      "en_sha256": "8f9feb74c94ebebf4c7321a85e6c209a1bdc6b90add776a4b2534a02c884acea"
+    },
+    "dataList[id=126].content": {
+      "pl": "Duże firmy farmaceutyczne często wysyłają ludzi na misje.",
+      "kr_sha256": "708d4630a43a8256f509caeda2462548ae0c1d236d69d7b6575fecddff974608",
+      "en_sha256": "ccbda6f6072aa4d1fe5051a6be0619ca29aaf74a8047d1e6a42558fe303fcb22"
+    },
+    "dataList[id=127].content": {
+      "pl": "Tak. Rhodes Island to firma farmaceutyczna, która bada metody leczenia zarażonych chorobą kruszcową, ale też opracowuje środki zaradcze i pomaga przy różnych zdarzeniach na obszarach wysokiego ryzyka.",
+      "kr_sha256": "66d33b8d28f38c21e4e5213a22bf3f71ccc0a5eb4c25f85b641ad0d76f71a791",
+      "en_sha256": "34f2459c97bd9f5de1ee2593a9155348c3f1aec4a84ecad529213b0d68f67a40"
+    },
+    "dataList[id=128].content": {
+      "pl": "<Obszarach wysokiego ryzyka…>",
+      "kr_sha256": "34b34f945315a431da9d1352ae075d8dc08f4d07f4af4c01c0a537f3f90dd686",
+      "en_sha256": "565d22a45e88d3165977fc94b1d536528a51e9e905fa0feda40ef48d910f7397"
+    },
+    "dataList[id=129].content": {
+      "pl": "Hm? A gdzie reszta twoich ludzi? Chyba nie przyszłaś sama, panienko.",
+      "kr_sha256": "202b6b9870900ac2fe0653d5968a09fb112dbe49205f98a456e0ccd63ce4cb71",
+      "en_sha256": "9b8bb3175fd0c7691125abc282e1cc175c47eb6d7d21410e45de21359c3aabd9"
+    },
+    "dataList[id=12].content": {
+      "pl": "Niezliczone pejzaże i myśli wlewają mi się do głowy jak przypływ i uciekają, zanim zdążę którąkolwiek pochwycić.",
+      "kr_sha256": "ea0f16a2886425b9bccffef729d5e00d72f97821d9d3993ae22d7096b15d1cf3",
+      "en_sha256": "832930454cfb3f517777d0f3fa5d439c4664fb8347596ad3e40a72b775c2c4ac"
+    },
+    "dataList[id=130].content": {
+      "pl": "No bo… na granicy nas ścigano i rozproszyliśmy się… Ach! Proszę się na chwilę zatrzymać!",
+      "kr_sha256": "19aa9030325fd05a403ab67dca3c4ef0d752774c3a1bb8879aa2452380155441",
+      "en_sha256": "9431b0dc3752ce09070da2b5dae471db9245954ceeca21581d9dcf749e009b5d"
+    },
+    "dataList[id=131].content": {
+      "pl": "Idąca przodem Amiya nastawiła uszu i czujnie rozejrzała się wokół, jakby czegoś szukała.",
+      "kr_sha256": "24323e9c4992422d415bf53851825f7ac6e2b95f3ab15ebb927fab2a96ded14c",
+      "en_sha256": "1dd28d0833dd700df3291f31ea77f53e4eb7fcb5883c48d43123e747c26e4944"
+    },
+    "dataList[id=132].content": {
+      "pl": "A potem…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=133].content": {
+      "pl": "…Tam!",
+      "kr_sha256": "e006648bb95de70e4af3b6c41df66691f80e632c3816d143f88439b5d4aca838",
+      "en_sha256": "8dbf58ef049e68703aa1f2e0196cef674b9a57617053ac5b144fb43fd3fdf62b"
+    },
+    "dataList[id=134].content": {
+      "pl": "Wskazała palcem jakieś miejsce na brzegu, ledwo widoczne zza skały.",
+      "kr_sha256": "27f3c665502a37ec2446f843b2b46b3fcef357ba18b0ada2cea4e168adaea3cf",
+      "en_sha256": "dbdbb62ce364ae1452e68525fcb8ee72ef8ccec63f96e06301ef2be2b099f5d0"
+    },
+    "dataList[id=135].content": {
+      "pl": "<Co tam niby… Hę?>",
+      "kr_sha256": "762a7f14a8ec995bc6e97231f0e3d64e10c933025cc4f3334279a9ba41691fc2",
+      "en_sha256": "8c248b7a6f9a6568766df91f0aa5cdfb77274f84ec54f56450b5a0c3d599e587"
+    },
+    "dataList[id=136].content": {
+      "pl": "Stała tam osoba z długim mieczem oburęcznym…",
+      "kr_sha256": "353443b7dee579ff077381e3957f4752d9cc61b95987a744883271e92d027e4c",
+      "en_sha256": "b6d1b6d3436cd68c7e8653f7abdd1c205b54cbb3f1a7f0287823f2c37e49a00b"
+    },
+    "dataList[id=137].content": {
+      "pl": "a z nią dwie znajome postaci, które zdawały się z nią kłócić.",
+      "kr_sha256": "6f5a19dca2bb4e516d3193e4b9421c27c94fd44eb91a803f2f2fa6bab2a3add0",
+      "en_sha256": "d2fce82d3d1bfbc503b20755c72265e7b4cd4182d43f30d167679ab8157c555b"
+    },
+    "dataList[id=138].content": {
+      "pl": "Powtórzę. Zejdźcie mi z drogi. Przeszkadzacie.",
+      "kr_sha256": "87c77a900b9496cf8a751926d965b9eddd83f0d2264bd9ebdc647d165997c8be",
+      "en_sha256": "da276cd9d641ac16fe77b2f94fb6795674b2fe705f2817ab12742d528a282218"
+    },
+    "dataList[id=139].content": {
+      "pl": "Nie musi się pani tak martwić.",
+      "kr_sha256": "5fedfc2c082ca6c33f435a19fa6e296bf506fecf54a11561c0ca37250ba8b32d",
+      "en_sha256": "b074a7c23c4f087bca995b5a4779eaf7ad10a379dab41f17af236b72bd64d543"
+    },
+    "dataList[id=13].content": {
+      "pl": "Kiedy to sobie uświadomiłem, dryfowałem już gdzieś w głębi własnej świadomości.",
+      "kr_sha256": "94ae6f62994712aab3cb54778819670c2bb341d2e26ca8bb95ad3355393194cf",
+      "en_sha256": "400eff995b604bc90823ffd1dce50f25c95a90343a5f50787d3ff6ded79ebc75"
+    },
+    "dataList[id=140].content": {
+      "pl": "Albowiem walka z takimi potworami nie jest nam obca…",
+      "kr_sha256": "ca4e38b951cda512c6f71b33c3d8ff324a8385a75ebb56b1f7f99d2600ed9312",
+      "en_sha256": "692054a69383619497f981c67f2e5d8f1c9cebfe16e3e140500b980b6b60f49f"
+    },
+    "dataList[id=141].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=142].content": {
+      "pl": "Nie, nie martwię się, tylko…",
+      "kr_sha256": "178190f913505812454d826ef2ae323f6bf51f91289387f291061b6c03ec6453",
+      "en_sha256": "a23939bc5b4cd7cdff884653acd66581893cdd734db0b0e1349faa53884e8c1a"
+    },
+    "dataList[id=143].content": {
+      "pl": "We trójkę chyba lepiej niż w pojedynkę, prawda?",
+      "kr_sha256": "6947a4ce7ab3cdaad025c3a4c00d7a9a81c08e5c7e19e305115300de32d1f11f",
+      "en_sha256": "a0072da2dd625d69c307423d42664b0cea459aa2d1cbb44a28df365ff8c33220"
+    },
+    "dataList[id=144].content": {
+      "pl": "Poza tym jest pani pierwszą osobą, jaką spotkaliśmy, odkąd tu wyszliśmy… Mamy sporo pytań, więc nie chcemy tak po prostu odejść.",
+      "kr_sha256": "35dcd9c6cf286248d4d5d3c2d7c58a19301750837aeadc6fbef3630e610f8e5e",
+      "en_sha256": "7404373fd6296499db1dac2001af975c340930e0c7cb9861ed8aab64894e322e"
+    },
+    "dataList[id=145].content": {
+      "pl": "<Yi Sang! Ishmael!>",
+      "kr_sha256": "403b6a5bbb82fba8518d72130a0116c893f56f76f4f39643b9709bc9370aa1d8",
+      "en_sha256": "7f47c5fb8a2f6d9ede7bd450ff4af15f2eac5ed81844200c8594e882bd4f6e75"
+    },
+    "dataList[id=146].content": {
+      "pl": "Dante…! Cały pan?",
+      "kr_sha256": "c6e4c5abd1ce523e5193a3093dab0ad623738caf4431fa57425c4d574d755dab",
+      "en_sha256": "7cb9ee9b6923d47ff78287169fe5d847a360dee9cb7e45143728beb1f753f6fb"
+    },
+    "dataList[id=147].content": {
+      "pl": "A myślałam, że czekają nas trzy pełne dni szukania…",
+      "kr_sha256": "71b72bba3a349b4a1b4de8a71d5479d918dc3b126f918dcd46d568bf9d935e45",
+      "en_sha256": "ed731cdb4f0e3a240dad02a4cca9e9d561ac8bd985ba47062264b5015edd13ed"
+    },
+    "dataList[id=148].content": {
+      "pl": "Co za ulga… Nie miałam pojęcia, co robić, gdybyśmy pana naprawdę nie znaleźli.",
+      "kr_sha256": "3d9a2872b9073f85fa1550a340e5073adc297858bf2a0ff84e5d36e3daa6c43f",
+      "en_sha256": "a06305506bbdecc769b526678c6f276ec1710208ccd114ad1e0efc96ba2b1fbf"
+    },
+    "dataList[id=149].content": {
+      "pl": "Hi, hi. Pani Amiya bardzo nam pomogła, więc szybko się udało.",
+      "kr_sha256": "5ff1422a25b8d6113e58ed6139444ae50bce39445da9fb74e3e08cedefa0451f",
+      "en_sha256": "21260db767f1e32d418a8590863a6cbbca1d3523152e20f5936188c9af8b816f"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Jak długo… będzie mnie tak znosić…?>",
+      "kr_sha256": "b713e31fb8698c5908435ba7a40b3a855076e907afdf1e0da473f3eb9c1b0fee",
+      "en_sha256": "9807a355b2bb6007de293f1df773ee6a0f055b1dd63fd0fdabb1651de9e40aec"
+    },
+    "dataList[id=150].content": {
+      "pl": "Amiya?",
+      "kr_sha256": "4abddcdf49af58df295d629db043efc25b81c692e4c7672cdef814cb29d14aad",
+      "en_sha256": "710a0b03b5d2c68dc0d86944d5baa7f63a948645a10151309ccfa014b65aa8f7"
+    },
+    "dataList[id=151].content": {
+      "pl": "Hm? Panie się znają?",
+      "kr_sha256": "6196bf24b3453e3165b7cd96c827594df1e8d42cf31c9745f3fed960842e2498",
+      "en_sha256": "760712a24776f4fd3f21605b2bbc6233c5c61164f09737c4d8fa5d63c2320abc"
+    },
+    "dataList[id=152].content": {
+      "pl": "…Nie czas na powitania. Na powitanie… przyjdzie pora, kiedy wybijemy te morskie potwory.",
+      "kr_sha256": "a7713822f655c52c83bfe7b6911d1903bb9c7dc755d05d6d1b9f8c4c94c28a03",
+      "en_sha256": "8afa4a2fd8bf9c76207a4553b70956002aa378485e48c7bb02836085b1f6806a"
+    },
+    "dataList[id=153].content": {
+      "pl": "Pani Skadi. Czy to te… “Seaborny”, o których mówiła doktor Kal'tsit?",
+      "kr_sha256": "b5b15ffcb7c4f461dd99c3cb2a53adf47062f4d4c996bcdb0dd012b0e134eb84",
+      "en_sha256": "8d355bcccae2bee8e3c8b60f5c3bfd274628c056f9358ee6762cff6ee65bd332"
+    },
+    "dataList[id=154].content": {
+      "pl": "Ściśle mówiąc, to niższe osobniki. “Sea Terrory”.",
+      "kr_sha256": "76e4e9fcc94b3db04ef5b4f56454486f8d16092931f71107d0380051ee8bed51",
+      "en_sha256": "9ea94258febcd228cd6336b5e877829715036e4bca44e229fba708ee9b594a0c"
+    },
+    "dataList[id=155].content": {
+      "pl": "Pewnie przyszły tu po mnie.",
+      "kr_sha256": "6bc5eba9c92768d1333d797ae93380989b198bd548fe0d72f5403bdcc9361a43",
+      "en_sha256": "79380645a3f6e9d2d0adc37a36026fa4725345586986d98945e06f0cf779502c"
+    },
+    "dataList[id=156].content": {
+      "pl": "<Sea Terrory?>",
+      "kr_sha256": "d7373c436dc66219c64c303afce547255ccb4e51abf6d74a06aa1170b168f977",
+      "en_sha256": "c69454d95e3d5e1c04d53694eba041c1341467594a20d518a292eae191745705"
+    },
+    "dataList[id=157].content": {
+      "pl": "Słychać, jak coś lepkiego szoruje po skałach.",
+      "kr_sha256": "2b79188fa3e405f14eb535fbcff353d656c788cd2a46f8730cc8fa6da3971851",
+      "en_sha256": "01cf232c7061f7dfd3a4d7b6c4be1bbfdbcde00f1c90223ece8e3cd78c44c654"
+    },
+    "dataList[id=158].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=159].content": {
+      "pl": "Kiedy odwracam głowę za złowrogim odgłosem, owiewa mnie wilgotny, przesiąknięty solą zapach.",
+      "kr_sha256": "1fc731c0a1ad4ee004c44a6a32bad750fd48deb8b49819dd002119d9732a12af",
+      "en_sha256": "e6db5cabafbd413a65a6ce5c30229798b1e7939174624db54f50d502d6f788a6"
+    },
+    "dataList[id=15].content": {
+      "pl": "Świadomość porwana gdzieś daleko… Obce uczucie.",
+      "kr_sha256": "25d42c42efe7f9bded7ff762fc9f1aa954b775560f21eb4f2cdb241cc4fc37d4",
+      "en_sha256": "01b0a1aec2a35233c086ee3fe0195f5f1b8bacca33073c261db530a4e3b61024"
+    },
+    "dataList[id=160].content": {
+      "pl": "Tam, gdzie pada mój wzrok, widzę obce potwory… niepodobne ani do Zniekształceń, ani do Anomalii.",
+      "kr_sha256": "c2695f0e46c64f7d003097ea93ebc0762e7d4dcad9a2aced81720db011360d6d",
+      "en_sha256": "e776b892bec0a49aba298fa85bee55f407afca8ad017d5fcc7b25c8408da54a2"
+    },
+    "dataList[id=161].content": {
+      "pl": "Jakby morze… samo morze napierało na ląd…",
+      "kr_sha256": "feb9ed69deace5336fd22d84329dddd842af3286ce0566a58fd8209bd06021df",
+      "en_sha256": "54d75c6bca2103df0c53d52686379dcf76939058690d61674712bdbc4b2971b4"
+    },
+    "dataList[id=162].content": {
+      "pl": "Byłam pewna, że to nie Wielkie Jezioro… ale jak na nie patrzę, przypominają mi się Wieloryby i już nie jestem taka pewna.",
+      "kr_sha256": "cb813691c2b10587321f9560177d55554e613b598afdf9198708f47d4e4e200f",
+      "en_sha256": "68cf47c211a75a978cd827b325910601b9d368cc523590f5fac2e81d2932c11b"
+    },
+    "dataList[id=163].content": {
+      "pl": "Może to przez gęsty, słony zapach, który znała z Wielkiego Jeziora…",
+      "kr_sha256": "be3b88d3bd144efe869a92167f4b3dc78641925c1e10e064d2d184661a3a6b70",
+      "en_sha256": "313eab8719885229fd628eb4fd9eb28055718dc184d233e6496f5f8f2a0ecd41"
+    },
+    "dataList[id=164].content": {
+      "pl": "Ishmael wydawała się bardzo czujna wobec tych potworów.",
+      "kr_sha256": "c4335bd7662cdaea7a46b249b9cea932b01390ac87ba4cf6c171bf295366de5b",
+      "en_sha256": "f95fdc884956e4d9a088887674b06d7fa20741f143c1a0f325a50f8eee8c4d31"
+    },
+    "dataList[id=165].content": {
+      "pl": "<Myślisz, że to Wieloryby… albo syreny?>",
+      "kr_sha256": "cd5313c0b009e30ed7980c95329a4966419e59fa3eb457860be7dc834cccf5eb",
+      "en_sha256": "05a1bbe7927c84532b546268234d2aacfe3cb540d82d9db91c1e0410b793a3ea"
+    },
+    "dataList[id=166].content": {
+      "pl": "Nie wiem. Wielkie Jezioro i całe Peryferie są pełne rzeczy, o których nic nie wiemy.",
+      "kr_sha256": "a5cd63101eccabbabba1a8dcb0fc86c459a4173e9bfc93ffcfa7f36c7b9f6389",
+      "en_sha256": "ce69f332aab49bc5431ca71d7f1dedc7fe11343f2d087641a0704b1cd02cbca3"
+    },
+    "dataList[id=167].content": {
+      "pl": "Hmm… Dante, cóż podpowiadają panu zmysły?",
+      "kr_sha256": "cc0d3e7fe64b578271b366baaaf180f9a349e6375d8f7db4311897897440db27",
+      "en_sha256": "8a69d76151ca81671001d673ff1bffd434e79486eac94e1367c2262a52bc5838"
+    },
+    "dataList[id=168].content": {
+      "pl": "<Nie wiem. Jeśli już porównywać, to przypominają Wieloryby, ale… coś jest nie tak.>",
+      "kr_sha256": "f50a8121737629d3e1aa9e3b51db5c389074884d00b6a7525cc8bbda46432d72",
+      "en_sha256": "9edbd34b72ec112033176a39d640d83cba9beda6f78362fec343cd47509e4236"
+    },
+    "dataList[id=169].content": {
+      "pl": "Hm…",
+      "kr_sha256": "2c02df4ecb4bdf989c9f284989920d982386b9a31a5ac0ccd4d962d95ac22e06",
+      "en_sha256": "5e4d57f3c2c4a3d35cfead50b9baf6cb7102d36bfcbb697e7f9e2dee7e64d815"
+    },
+    "dataList[id=16].content": {
+      "pl": "Błąkałem się tak przez dłuższy czas, aż w pewnej chwili…",
+      "kr_sha256": "c9db0010ebaea2b7904a72683c154619d4c59b6088a42a5457af80e443d5e6ca",
+      "en_sha256": "99a07d009935e656ea766d221b7d5924927bbc662fc8e39fdcfc4649662d37bc"
+    },
+    "dataList[id=170].content": {
+      "pl": "Nadciąga ich więcej! Natychmiast przygotujmy się do walki…!",
+      "kr_sha256": "7bc928a3bb0e46ffe9350658fd77d5a3af3c8585976200c07d75bdc7b11dfb7a",
+      "en_sha256": "27507d63525b9859358c1923ed01d9ad3dd9b729823e3ae0a34138f3dbde31aa"
+    },
+    "dataList[id=171].content": {
+      "pl": "<Jedno jest pewne: z nimi się nie dogadamy.>",
+      "kr_sha256": "e23e20466f1ddfaa405b00b185baa11fa986ee149f96b6c5f9fd9629a6b7e762",
+      "en_sha256": "1968aad3443e432e9612b69496d697b5e040f134ed1ba5dc4bd9f6d00c84e35b"
+    },
+    "dataList[id=172].content": {
+      "pl": "<Najpierw… wykończmy je!>",
+      "kr_sha256": "0ea66ef0e65d8e64fe22657a77883859d059bbf385f4d718e6ed598973a2d2ba",
+      "en_sha256": "f71a64481a4568be35b549dbe4cec6f55190165d88f61bde0e705349258a49ae"
+    },
+    "dataList[id=17].content": {
+      "pl": "…proszę pana?",
+      "kr_sha256": "e42ae644dd57eb43e020178029db71fee1af68d9f205270adc8bbddb34c25880",
+      "en_sha256": "68694e57621cb65d91756bd2d4f1a21d3830a6cf8d056c9af893e6f3ea983300"
+    },
+    "dataList[id=18].content": {
+      "pl": "Mnie, dryfującego bez celu, chwyta nieznajomy głos.",
+      "kr_sha256": "bdee422678a492bbb4d62603336df50dac48bd26d3e663b9281190a74d2ed8d5",
+      "en_sha256": "8478da54dd4cf8a9febd292e26c3fcfdf42647b5580ea188e95da73cf695fcf3"
+    },
+    "dataList[id=19].content": {
+      "pl": "Panie Dante… to pan?",
+      "kr_sha256": "1100b3837969c53a0fc5a072e21c58b365832f6ff1d1dd3b71c46edab5853005",
+      "en_sha256": "38083e0cd6c7add354e591d453d83f48de83063515d1a3e6b764287b8f887846"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Badaliśmy filię Lobotomy…>",
+      "kr_sha256": "ef253f2bdb1deadc1e8052006fa6a7e66384788bffcf18281a4d4d0ce9dcbbb4",
+      "en_sha256": "25f8386065ccddd629442ce415b1d8508755b9a7b73314b0f22a0502fe8f45f8"
+    },
+    "dataList[id=20].content": {
+      "pl": "<…?>",
+      "kr_sha256": "86d0264b54e7504b9e9824df099f99c732336870ea4e3b04497d0c88cc9c608c",
+      "en_sha256": "86d0264b54e7504b9e9824df099f99c732336870ea4e3b04497d0c88cc9c608c"
+    },
+    "dataList[id=21].content": {
+      "pl": "W rytm tego głosu zamglony obraz powoli się przejaśnia.",
+      "kr_sha256": "fe8fc169bfcf3d7b9d500534a693fa987a6f5cab1efbd1d027ff17b19e69b411",
+      "en_sha256": "b72e8bc4af89797ba4fc9f89e18d192e1b4701ad4119bd8c853c5e2a2a8adf75"
+    },
+    "dataList[id=22].content": {
+      "pl": "Na końcu mojego spojrzenia ktoś przygląda mi się z troską.",
+      "kr_sha256": "3f16b6fb9fc19ca1b880be6f688c8e491e8c0da2ea56886252106e358eca7fdd",
+      "en_sha256": "5ff987d7a37c44860efe2ad3562751b520264caf540eab00cf8bf96404d8892b"
+    },
+    "dataList[id=23].content": {
+      "pl": "<No… tak, to ja.>",
+      "kr_sha256": "2aaec41259757bf4076567ace767cf5161275070a1f31d3281cf3c729dc5b83d",
+      "en_sha256": "967d0b22edf84e5c4048af3f138f24e9a0fdaed80f7d3504c4c708b0f109f93f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ach…! Co za ulga…",
+      "kr_sha256": "d5f7d365d11e14908a33892fee38fd7ba8acf2f524ec5234d9395af985fcc597",
+      "en_sha256": "781f4e86a2403e06d0b84ebd848d1041bcbc6a98a7414c8b13b2afa90f1ece88"
+    },
+    "dataList[id=25].content": {
+      "pl": "Panie Gregorze! Chyba znalazłam pana Dantego na brzegu!",
+      "kr_sha256": "0d9d0ac1c3eadf31ce76e298aa771ba1e92b2a30762849639713665f4fc5baf6",
+      "en_sha256": "6461802866410e104cc8f559deca06f770a8bb11de6d8d2b5d1b1b29ca006143"
+    },
+    "dataList[id=26].content": {
+      "pl": "<A ty kim…>",
+      "kr_sha256": "62aed41798b36d32ce5fe8a99e8c7d5594e7f6d034383c984fe94a17f425f017",
+      "en_sha256": "a73f4cbe1955d04bceb4e5e829dca4f7d4377fc944c04ae76bfcc986f923dac6"
+    },
+    "dataList[id=27].content": {
+      "pl": "Chciałem zapytać o coś jeszcze nieznajomą, której nad głową sterczały uszy, chyba zwierzęce, ale…",
+      "kr_sha256": "9c00d3b783c223a1f18924f32cd08dbcb6025ced8f0ac852890aa250551c5217",
+      "en_sha256": "ce59f0e0b0394b19d439ba254bb7bf6da074674bca385837c631b1ce2fd584b3"
+    },
+    "dataList[id=28].content": {
+      "pl": "<Agh… ach…>",
+      "kr_sha256": "f20a4699336195e619ec5abd3dca855d0dd890ad075d0f02e97d7875a2a5908c",
+      "en_sha256": "d624da6ae1a020a0617ac24504c80ba577a54d0dd09a9cb6f0545d7e0a3de99e"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zamiast słów naszła mnie senność, a z nią wspomnienie przyprawiającego o zawrót głowy snu.",
+      "kr_sha256": "aade63cd85e4ebb21791f68a3dee349787de460d9e087cdd2cecc496741655c7",
+      "en_sha256": "15aa5839fe313e4e99acfba30fdf96ffe38744a20a2964bd78816aca9c8ae108"
+    },
+    "dataList[id=2].content": {
+      "pl": "Świadomość opada coraz niżej.",
+      "kr_sha256": "819becf49eea50c3c3314d24aaa470f9ac9321f5274f41d0057ed4d5981ec481",
+      "en_sha256": "344ef942e791403677c76bebbbe5d1ef10af24c62a96fed0c825659bb715feb8"
+    },
+    "dataList[id=30].content": {
+      "pl": "Muszę… znowu się ocknąć…",
+      "kr_sha256": "c3c686c70310df9b095119f087bfa55aadee63a17f629aa01c43c5620ae897f7",
+      "en_sha256": "7b6a7ef2065cbcf4ae170ab608f2d28346630da7f5016ab6ad8ad0cd6c96bb96"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ile jeszcze czasu minęło?",
+      "kr_sha256": "778e42cbb613059b03e54636cd2c3276d35bcc7b97f6280642db63362bf6d078",
+      "en_sha256": "f886b60166fd8ea41bf51698cbf2403f766a350f2d906aa50ed211de1d981d87"
+    },
+    "dataList[id=32].content": {
+      "pl": "Kiedy z trudem pozbierałem otępiałe myśli i rozejrzałem się wokół, ujrzałem obcy krajobraz, nie wiadomo gdzie.",
+      "kr_sha256": "76985e5c55d563f5a7e3d5fcd27d9360993eec4bbb0c6bf3f0166cb5c39529c6",
+      "en_sha256": "d079b13e0796cdc7181b50da8e201a22eaa9d6fbd31e1be740d6684398d5746b"
+    },
+    "dataList[id=33].content": {
+      "pl": "A na skale siedziała nieznajoma dziewczyna, w milczeniu patrząc na ten widok. Pewnie to ona mnie uratowała.",
+      "kr_sha256": "b1531e9d49af19200f482a5de46f891855741025e8f3ef9ade6707e556f3d2ba",
+      "en_sha256": "13d0375560b50287ddf42970f538a4bad64831c235953b8e9019ef41eaddf4bc"
+    },
+    "dataList[id=34].content": {
+      "pl": "Jak się dobrze przyjrzeć… to naprawdę zwierzęce uszy?",
+      "kr_sha256": "3b7dea39c00454e56717a2402ed159c7fd4dc33446cdac315271340d854b9144",
+      "en_sha256": "2282ec5d78fe837e7f8a2866d6bfd01b6b18579221a8bea8c9a7476dc6f93776"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Mniejsza z tym. Najpierw muszę się dowiedzieć, gdzie właściwie jestem.",
+      "kr_sha256": "5f2bf0179a300c8e457ea8d6dcc2aa9a6c4d7f5683ee9230543d4eaf0a05077d",
+      "en_sha256": "5c50308c61823fba810ef15af4d54ba9ff8e190e38fb5f0e3de1edba0c065285"
+    },
+    "dataList[id=36].content": {
+      "pl": "<Co to w ogóle za…>",
+      "kr_sha256": "c31583f9ed28bd0fb4b951b779b831e97211b984cb7679ed44744041ce0d0a51",
+      "en_sha256": "32d4896cf6252acf0163b1ffbb9086d1814430a592e411d0c6db7a472f16f35a"
+    },
+    "dataList[id=37].content": {
+      "pl": "To wybrzeże Iberii. Jak pan się czuje?",
+      "kr_sha256": "f8734bc09c1de38ee4fa338d09f491fcf293662cf20f3ce8705d5632a2ad90c1",
+      "en_sha256": "f0ccb74a1131170e3b5d23009715a2b1a9229c21e45ab18bf5fb6df7e7b34388"
+    },
+    "dataList[id=38].content": {
+      "pl": "<Trochę mnie zamroczyło, ale jest dobrze. Tylko… Iberii?>",
+      "kr_sha256": "9394d790bf1e9cc79fbf33fedd0aabc046a5ae975fea1e25c40514dd125dddf4",
+      "en_sha256": "04e0921c98ab46a0c79b8a38fe439a5b37ef53a8d53d7206f624a775d6bb2d1e"
+    },
+    "dataList[id=39].content": {
+      "pl": "Tak, Iberii.",
+      "kr_sha256": "31472fe911fa6fb5788f91440553983ceac14386657771555c80f4bd5758a405",
+      "en_sha256": "a54da2e4aad75fc40b25787856be98978bdb573e9183568636ebfe53b8cd3ffa"
+    },
+    "dataList[id=3].content": {
+      "pl": "Bezkształtne postrzeganie wpływa w coraz szerszą rzekę i nieustannie porywane dryfuje donikąd.",
+      "kr_sha256": "475cce98cd6251a4d1f0890ccb216b772fc4f66886cc7804310d0fae3a2b0d8d",
+      "en_sha256": "0144e1b90d73f96d3b1a78510bd9c7219686fa6ae408f4c206cc7b9d7e62639e"
+    },
+    "dataList[id=40].content": {
+      "pl": "Skoro widać morze… to Wielkie Jezioro? Gdzieś koło U Corp.?",
+      "kr_sha256": "43974638b624f07bf4a6b581792c18c248b097f977ef566e020d98228eae4600",
+      "en_sha256": "3acb839725c4d119ca99ec45a5dbac556d7d0bfdd60c9006a95aed368705973a"
+    },
+    "dataList[id=41].content": {
+      "pl": "W U Corp. nigdy nie słyszałem takiej nazwy… ale o Mieście wciąż wiedziałem mniej, niż nie wiedziałem, więc nie mogłem z niczego wysnuć sensownych wniosków.",
+      "kr_sha256": "4f5a79b07e50b413ee197ce3069441f350380918548e89ffa4a5988f8292d818",
+      "en_sha256": "6e2f01ae05535d8d90547cf11073092453cefd9c1125adecf09f60e3dd524173"
+    },
+    "dataList[id=42].content": {
+      "pl": "Kiedy na chwilę się pan ocknął, dałam znać przez radio pańskim towarzyszom. Zaraz tu będą.",
+      "kr_sha256": "873382ea1cff6f9e21a92b0ed14fb2aee58b2ac7d96931cab72e0d769763ae13",
+      "en_sha256": "43f06a43ca7b6053de0bfb341d69fabf4be438425cfc05cb67b1bf6d4c4db680"
+    },
+    "dataList[id=43].content": {
+      "pl": "<Rozumiem…>",
+      "kr_sha256": "b9dc13314275f001802173767676081b2e6be009ea159661485e35decb18bcfc",
+      "en_sha256": "5a0c0287ddfe1289eb4fd0a995c8956097c1e778277d34dec58b0f575fd304ec"
+    },
+    "dataList[id=44].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=45].content": {
+      "pl": "<Towarzyszom?! Spotkałaś Grzeszników?>",
+      "kr_sha256": "5aaa24145cb27160001fbfcaa4cae98812854882771ffb3aead7e797f9724fea",
+      "en_sha256": "a277ba1d37af124a2f5957de5b0ea08fc9bd2e0105c22c6afe86288a5a20a5e7"
+    },
+    "dataList[id=46].content": {
+      "pl": "Od razu mi się rozjaśniło w głowie. No właśnie, nigdzie nie widać ani jednego Grzesznika!",
+      "kr_sha256": "a1377c431f2f60ea055c239fdaad024eca276e9fec432f7cfa4e541f12c4f59a",
+      "en_sha256": "a9bd7c6da083ada9d60c8496963cc3a196961b5c2ffbcb551287d4112c4c03a9"
+    },
+    "dataList[id=47].content": {
+      "pl": "Grzeszników…?",
+      "kr_sha256": "d53881e52aee39cf16a9802a89d218c1105c7d8e37a8aedaa72653e2e4821308",
+      "en_sha256": "e5ac99b4ae9f929e8fe1197fc252208d6286d59080c6693670dcb68390b7dc8c"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Chyba tak. Gorączkowo szukali kogoś, kto zamiast głowy ma zegar.",
+      "kr_sha256": "9f86f577ef69fc54a6b4e9e4a095d05b048babd62dd050b0aad5b50ebe2d32f6",
+      "en_sha256": "4b004b41915b606bece93916fddf69255e37b21f2c498378e8129703fba82600"
+    },
+    "dataList[id=49].content": {
+      "pl": "Dlatego kiedy zobaczyłam pana nieprzytomnego na brzegu… od razu wiedziałam, że to pana szukają.",
+      "kr_sha256": "5b69af9eb715efbac2ab7d5a63a99e5b92bb9ea566d01ab5a59bdcdaf0a9ede0",
+      "en_sha256": "2463fd90911944ade76f2ae2e173d07ac8cfdc5a7d48da7db714327271af5379"
+    },
+    "dataList[id=4].content": {
+      "pl": "<…i trafiliśmy na Anomalię.>",
+      "kr_sha256": "8277ffa1ba1c94521e1e70cf7320eddc34fb59feeaa27385223da58c87d0b8be",
+      "en_sha256": "9006635db764db2277c6ded86f8dbb80aea56f6d8521e455040147f74c5903ed"
+    },
+    "dataList[id=50].content": {
+      "pl": "<No proszę, i z tej zegarowej głowy bywa pożytek…>",
+      "kr_sha256": "6a383b051dfa1d796403228b3127bd1e23785ad6b6470b67cefa79afa2c150b7",
+      "en_sha256": "d42509d79594f375c54f508b472fde927322cc038499ccfb93ecb36973e887b6"
+    },
+    "dataList[id=51].content": {
+      "pl": "Uff, uch… O! Szefie!",
+      "kr_sha256": "4d18e2bd4bd7469a78e417eb7f755a1c54cc244b78cf26f6f5bae86c3fbf16f8",
+      "en_sha256": "bd5593a011b3400fca89776aa55cd26a00b0f0c77924ac2c7e143bf7396c01b0"
+    },
+    "dataList[id=52].content": {
+      "pl": "Panie Dante!",
+      "kr_sha256": "fadee5b60abd9a20814bd03192220b4f80594f46db65b47768a304079df3633e",
+      "en_sha256": "73834f40cb14c1ae44d71023f384a6e385c35f9b06d96996979cb0a5f112ec81"
+    },
+    "dataList[id=53].content": {
+      "pl": "Obcy krajobraz. Nieznajoma osoba. A pośród całej tej obcości nagle wyskoczyły znajome twarze.",
+      "kr_sha256": "473be24f060f46de2ecc12b110770ad06a3f3973f678fb5f7f14fc946138c3a8",
+      "en_sha256": "24d4ff6229a96c1f10b1f1038b5d109914270ff742c37782d5468b00e50ebb81"
+    },
+    "dataList[id=54].content": {
+      "pl": "<Gregor! Hong Lu!>",
+      "kr_sha256": "56109420cc183e60ad1dc1218e1f227209e0a5d4a226b7feb26dc177bfd7cf77",
+      "en_sha256": "232fdbb325fd07f90b232ae09c2afb30c00707489b7337208b29d7edafaa7243"
+    },
+    "dataList[id=55].content": {
+      "pl": "Jak usłyszałem, że leżysz na brzegu, uff… pomyślałem, że stało się coś złego, i przybiegłem na złamanie karku… Ech… Dobrze, że wyglądasz na całego.",
+      "kr_sha256": "ebb1d5865f62d45b0f23d2ce0c97003e9b148c2f260546c06c25168129e8ce35",
+      "en_sha256": "583e2e1fdf3bc30d89bc1ceff5489ee61a4feee82899868da23b173736bb39c4"
+    },
+    "dataList[id=56].content": {
+      "pl": "Wpadł pan do morza?",
+      "kr_sha256": "1815ae14a493f32f5fc2af2b70ac565fef8d5974dced314923d7767502d456e6",
+      "en_sha256": "d9e79191c86253a3cbada0ac6f4cb6a0a1b17cfa641eec5cf83683b660339c00"
+    },
+    "dataList[id=57].content": {
+      "pl": "<Nie wiem…>",
+      "kr_sha256": "8668cc3a7a146b9decc8235865214fd4d466974963857e3228ddc4fe95bfab8c",
+      "en_sha256": "ad3537b1605a16d6f65504755f45538e68c8a1f7196187ceb61e6d96baa0f4c7"
+    },
+    "dataList[id=58].content": {
+      "pl": "<No, przy takiej głowie chyba nic mi nie groziło. To, że nie mogę pić wody, też się na coś przydaje.>",
+      "kr_sha256": "9a9ce4d68835fbe3770a822b6a42e5074af3a5e9afd5f3aa0224fd0230fa073c",
+      "en_sha256": "2bb030ba548bac170ac30862a2a065c750898a92202f8352307435aac8cf7613"
+    },
+    "dataList[id=59].content": {
+      "pl": "Ale na wszelki wypadek daj się potem przejrzeć. Ta głowa… jest wodoodporna, prawda?",
+      "kr_sha256": "5206a07f53fed154268db9789cdc0f299af4bb1cd51eca7c9cba7aaae7b5da5f",
+      "en_sha256": "1205031df596ea904d17b77da0938dc11d81d4349e8f7256ca0345e3b4b30b38"
+    },
+    "dataList[id=5].content": {
+      "pl": "<W filii Lobotomy, którą badaliśmy w Hongyuan…>",
+      "kr_sha256": "067f88ca0f28066002a3f6572647703889425c317a9bcb3b8c3190ef7a1a5b91",
+      "en_sha256": "30ec06baf8f38263f7ce3f6afd216b7f7caa80b95c57fbf0288a781b7d1f3c25"
+    },
+    "dataList[id=60].content": {
+      "pl": "Gregor, który przed chwilą ciężko dyszał, rzucił żartem i zapalił papierosa.",
+      "kr_sha256": "4f4b67215fee25907beca41cbef6eaee679dd62e04b939fd44c357cee4241d3b",
+      "en_sha256": "6beebd30fa8ea1d8420ebe63dfa0ddc3393326f1aa6ce6113717b7b83f60c89d"
+    },
+    "dataList[id=61].content": {
+      "pl": "Skoro stać go na taki luz… może sytuacja nie jest aż tak groźna, jak myślałem.",
+      "kr_sha256": "69ac7d01f00c8b41efec069445e92f386b3094dd24253867e9a7b8b761e08204",
+      "en_sha256": "9691d76bdb0c5205dcfbe231ef51ca9371399361214250d87b03d8756d6f08fe"
+    },
+    "dataList[id=62].content": {
+      "pl": "<Ale… co się właściwie stało? Gdzie my jesteśmy…>",
+      "kr_sha256": "ac7bc4d507ff03e624a26fa4f2cb49fd9144e7b2799e79dccee0558c3a5897b7",
+      "en_sha256": "007e1dae227fee596ceec374b3926f3139e8d6816599ea2fbf7d0d36c73d147d"
+    },
+    "dataList[id=63].content": {
+      "pl": "Pamięta pan, jak weszliśmy przeszukać filię Lobotomy, którą wskazała nam Xichun?",
+      "kr_sha256": "19da5af48321371c9700c9bc0511d097a86c8353362e0b457bc3a449842be493",
+      "en_sha256": "89e3d7c5376921b7415a5e84c6770f9108e54f57b5f73cb8801e851d96cc8156"
+    },
+    "dataList[id=64].content": {
+      "pl": "<Ach… tak.>",
+      "kr_sha256": "b10aaabf1230ab75a68564a71bc57533e745aa0cb4c0020326b1996c40592fbf",
+      "en_sha256": "78e50ff662c867111f04ce0ef59d7070ef41fb324b3b6106631843ef904bc67c"
+    },
+    "dataList[id=65].content": {
+      "pl": "<No właśnie, natknęliśmy się na nieznaną Anomalię i…>",
+      "kr_sha256": "9f1b2530bc0592065ca297f35eb138d6a7289d19092bf9e935efed24a9613434",
+      "en_sha256": "712345ffb07d84605bc15098d2e821389b3acdcb139cb92401e0f3774fedfc51"
+    },
+    "dataList[id=66].content": {
+      "pl": "I zanim zdążyliśmy cokolwiek zrobić, wessała nas.",
+      "kr_sha256": "2b9125c0c4e45cdb87819ef89f1c5c5f8d24e24977318f50b625276e4d393dea",
+      "en_sha256": "dc4eb96df5a6e4eed4e5cdc35e15bb2b028201746e812ce100eb83538f9638e4"
+    },
+    "dataList[id=67].content": {
+      "pl": "Uff, byłem pewien, że to już koniec, wiesz? Jak jeszcze ciebie wciągnęło, szefie… pomyślałem, że po nas.",
+      "kr_sha256": "d5e195e8edc401960f1173abca7e761ec5260288563b7cf0c9133f533d587728",
+      "en_sha256": "330a21c5ba76d365da23ac5eb4c58a1af89c035dbbd9d141f4eaf7f68248d8c3"
+    },
+    "dataList[id=68].content": {
+      "pl": "Na szczęście jak się ocknęliśmy, wszyscy tarzali się po ziemi, ale cali i zdrowi. Tylko jak zobaczyliśmy, że ciebie nie ma, zrobiło się niezłe zamieszanie.",
+      "kr_sha256": "ac4e4fe7064e33b2514404db2821169874e02b4127b54759ec488648cbf04e74",
+      "en_sha256": "0b04ef74fab81ca9d4f87c4e0b502613be58b2c69ab91a45e0f4a3690165f08a"
+    },
+    "dataList[id=69].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=6].content": {
+      "pl": "<miało nie być żadnych Anomalii… tak mówiła Saude…>",
+      "kr_sha256": "5b93798179bd0ff3a7b40b5167e15af0f7de84f19c7f68788e07252b974c138d",
+      "en_sha256": "315527121000cfe32497f00e160aacf5fb315da7a48b493ac135522073428db1"
+    },
+    "dataList[id=70].content": {
+      "pl": "Chcieliśmy od razu pana szukać, ale… nikt nie wiedział, gdzie jesteśmy, więc trochę to trwało.",
+      "kr_sha256": "813177cc84644c5ec5a426e1ebed0af701f4848efb59961048956b373f8f324d",
+      "en_sha256": "b9a8da550d17c743575c95afc140f4b60c297bae5f9c7d5968cc1cf7e62239f6"
+    },
+    "dataList[id=71].content": {
+      "pl": "<Eee… to nie jest Wielkie Jezioro U Corp.?>",
+      "kr_sha256": "2cfffbd404a6a010194fbee7084decf05802533b374fe851c17b2225a2c31400",
+      "en_sha256": "29e775a667b94592f568bc112a089e50fa6807d322fd7850dd29720927f4ef25"
+    },
+    "dataList[id=72].content": {
+      "pl": "Hm… inni też tak przypuszczali, ale raczej nie. Pani Ishmael powiedziała, że to na pewno nie Dystrykt 21.",
+      "kr_sha256": "bfdb06359ab286099ada398bae1d46e87b73b7c1bc1cf9328a1f1ceeaa6b1aeb",
+      "en_sha256": "da27b50c8269312b36e6d35af10402443b0195efce4be255685ab6f7c62b7c0a"
+    },
+    "dataList[id=73].content": {
+      "pl": "Zastrzegła, że to może być jakaś nieznana część Wielkiego Jeziora na Peryferiach… ale jak posłuchać panienki z króliczymi uszami, to chyba też nie.",
+      "kr_sha256": "17bcac54a057924b3f91d61fbd88efd6b9ac240f9c7e314d1c7100c7965bf00c",
+      "en_sha256": "2cef0074381bb6c82fb794f367477b60e8e5e4dcc392d2d65effd9b222df7df0"
+    },
+    "dataList[id=74].content": {
+      "pl": "Poznałam wielu ludzi z różnych zakątków Terry, ale nigdy nie słyszałam, żeby ktoś tak nazywał morze Iberii.",
+      "kr_sha256": "1c990466d9bfb1cdc71aba82e6d8bd22d81a071e29422fca1b2c54c6aa0f85bd",
+      "en_sha256": "3e75f86f1089a9c4e6a13c8c30493a4667f75ab100f94025a469bf16a0dcf7fc"
+    },
+    "dataList[id=75].content": {
+      "pl": "<Terry? Iberii?>",
+      "kr_sha256": "bab1367df0f8cb34d9e139983a3c221480da6539686cf92986d44140f568e072",
+      "en_sha256": "4775655b395494b752744ccb016c88457e565a003907bbacfd4c848635322b2a"
+    },
+    "dataList[id=76].content": {
+      "pl": "Kiedy głowiłem się nad tymi obcymi słowami, przez głowę przemknęło mi nagle najbardziej podstawowe pytanie.",
+      "kr_sha256": "b56f62f44c49859b2a414ec402706a3ac89118b725d978e56a3359e8b874f6bc",
+      "en_sha256": "aa78e4d1d28dc38d213f52848cee3130ced1439a2e55d2718fe99c08b57e6b9e"
+    },
+    "dataList[id=77].content": {
+      "pl": "<A w-właściwie kim ty jesteś?>",
+      "kr_sha256": "147045ad81fa95283522a6a836daea593512e8bc53169264dbf4c3dc71018744",
+      "en_sha256": "40c413240cfa57a9537e734f685e22e12603e3fb2ab21fff0ffbb2a97e3aaa06"
+    },
+    "dataList[id=78].content": {
+      "pl": "Eee, co jest? Dopiero teraz?",
+      "kr_sha256": "0c04d2dcba67f98001b7d3ad97c4dcaf72e433004e45952b4dad06bdf38727b2",
+      "en_sha256": "2eb3d99d44ee2ed1108888d7e52f819149d1ad77c745b9a41b7f18ce787aeddb"
+    },
+    "dataList[id=79].content": {
+      "pl": "<Wszystko działo się tak szybko…>",
+      "kr_sha256": "ff0289e900e4f21d889b289fd847187fa4f2efd8f958ec6d67c58d959bd5539e",
+      "en_sha256": "87ac1ffb5aa4d8cefdb60fb157d34257b860633157abf3933ffe028ec3c06c0a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Anomalia, która pojawiła się znikąd, była obca bardziej niż jakakolwiek, z którą dotąd mieliśmy do czynienia…",
+      "kr_sha256": "bef6b4a2300c952fbd03ab953ba65c602108107f7e8d3c96cc17e954f774f658",
+      "en_sha256": "df1c1f33309b6e3da45e5c570daf0b35ff1fc553003e47b8acdc0345da4ad3a7"
+    },
+    "dataList[id=80].content": {
+      "pl": "Hi, hi… Dopiero się pan ocknął, to zrozumiałe. To jest… a, może pani sama się przedstawi?",
+      "kr_sha256": "da357ddbd1309ff56d513fd4d7ee6fb25747d53fe3bb2890d6cbf30b0aa88ea7",
+      "en_sha256": "a737da7d95b4efa90d69880d424fd2b876b6ea32121914fc3eaa59a92bf65785"
+    },
+    "dataList[id=81].content": {
+      "pl": "Jestem Amiya, przywódczyni Rhodes Island. Proszę mówić mi po prostu Amiya.",
+      "kr_sha256": "1979fd846493d9020d901dbf1a4702b19b5541251e735fdcf228fa374bbcd7ec",
+      "en_sha256": "c6be04550bbd2d419e896f0d003e7276c3978327ce44c226ed928db98700c97e"
+    },
+    "dataList[id=82].content": {
+      "pl": "<Jestem Dante, Kierownik Limbus Company. Trochę późno, ale… dzięki, że mnie uratowałaś.>",
+      "kr_sha256": "9de261811c9c029de57d9b2a7e1b89440fd78d8af6d4f3a426d17518c7f52bd2",
+      "en_sha256": "8d68d22cbfe586a3fc850a3b1d731c2350af42ea629022ff5d67b059659a1445"
+    },
+    "dataList[id=83].content": {
+      "pl": "No i z tego, co mówi, ta Lotos Island to całkiem spora firma farmaceutyczna. Tylko że…",
+      "kr_sha256": "e813ce5ead2abf241b5b4b649b3724552781b3e26baad64692cebdb2d31e885e",
+      "en_sha256": "1fc4ce8c835b7f76b192ffdb5500b105e9dbf0f8960982c23a8cd3bc9f0704f1"
+    },
+    "dataList[id=84].content": {
+      "pl": "Gregor niespokojnie zawiesił głos, podrapał się po głowie i ciągnął tonem pełnym mieszanych uczuć.",
+      "kr_sha256": "b893cdfea183a1d0abc0ea56837f401b1974f4bc67ca53572b8ba731a9a14b7b",
+      "en_sha256": "ffa284a2adf7e6da56dd40c708a16dbc55b77b8869929e3a0dbb4f60c1dacd9f"
+    },
+    "dataList[id=85].content": {
+      "pl": "Panienka z króliczymi uszami w ogóle nie wie, co to Głowa.",
+      "kr_sha256": "d327b7de5d12b94c15ebd46fe3722714f46ae757153a07f219516eff65957d05",
+      "en_sha256": "1c7e8ce263d48cd92b17ba58ad126c8ec3461a33710a2f1c08958a61ebfb214c"
+    },
+    "dataList[id=86].content": {
+      "pl": "Organizacja, która miałaby cechy opisane przez pana Gregora i nazywałaby się “Głowa”… o ile wiem, w Terze nie istnieje.",
+      "kr_sha256": "01431ee10114663678697bdc8c5be82397181ec3a5e1eb9c32ef8078a5c5349f",
+      "en_sha256": "2cf35e8d51421d710be394684562d2c2646d10a77ddfe507ea0aecd1af2c412b"
+    },
+    "dataList[id=87].content": {
+      "pl": "I jeszcze… nie Lotos, tylko Rhodes.",
+      "kr_sha256": "cc4f60e0542ec4a1b6a22e004b7ede4976e80e34ee381ec574027ffc226b0208",
+      "en_sha256": "f72aff39337162a869271270848c135bc52d6e91cccf5f2048f12073dd2f22f9"
+    },
+    "dataList[id=88].content": {
+      "pl": "<Wybacz, Gregor nie ma pamięci do nazw…>",
+      "kr_sha256": "b8ee232a0fda821f15b9ac58ef54a325d28653d7a7aaa1d3118283b5eb33ac8d",
+      "en_sha256": "30c4d33c0ac130eba23a946db1a2b8d060a9ba9a82c25eeb1898dbb131975a03"
+    },
+    "dataList[id=89].content": {
+      "pl": "<Chwila… czyli to może wcale nie być Miasto?>",
+      "kr_sha256": "afcf591edb9b3e8ef78d35504970d3539fa01cdb880d7cd61b8cb7c943f4a87c",
+      "en_sha256": "896d64d38672098f7d85bc3e94a97b013d230fde43963ef508cd47b43cd98c3f"
+    },
+    "dataList[id=8].content": {
+      "pl": "i wypełniał ją głęboki błękit.",
+      "kr_sha256": "9419d18a91ddb63aa03f873ca4522142d3e9983a029014b874ebaec4c8863e5e",
+      "en_sha256": "7d59fa679ca68ad685e0271f2c7037b97266dbb7f1108852ebb3c08d13a522e4"
+    },
+    "dataList[id=90].content": {
+      "pl": "Ważni ludzie z dużej firmy wiedzieliby o Głowie raczej więcej niż my, a już na pewno nie mogliby nie wiedzieć nic.",
+      "kr_sha256": "54ad9e2aa35dacaae3799ee808313c4632defe6c60c1692b860b7c78037ccb89",
+      "en_sha256": "e1915ee0786eaa2d9e96720d2bb02ef7decb4418e31364068396dede61247d6c"
+    },
+    "dataList[id=91].content": {
+      "pl": "No, pewnie to jakieś nieznane Peryferie albo Ruiny. Chyba.",
+      "kr_sha256": "dd3e15edae6c14810dd858d9813c44140e8b9adbecd65e676f705896f00d5eaa",
+      "en_sha256": "4d55cd8d72cdd3862659b3b475b838d0ce41aed862a637e2f747fa16b15672e9"
+    },
+    "dataList[id=92].content": {
+      "pl": "A może… naprawdę trafiliśmy do zupełnie innego świata.",
+      "kr_sha256": "0106f8e69922febfda9699141154c880deba8b77f0be64903ec12baa5b474f90",
+      "en_sha256": "479657dab97ca51ff1e4c7419d93c670e26dd12ab1bfa3f371d6e6a3920db54e"
+    },
+    "dataList[id=93].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=94].content": {
+      "pl": "To, co mówili… brzmiało tak odlegle, że aż beznadziejnie.",
+      "kr_sha256": "6d2fd5ab23b027e7e84e6136b12a8f5959712bee06595a2dd350f63a3689e4ab",
+      "en_sha256": "8bb6eac790f7320650b7f1e61791d39c3a00bc2894474994d9eebebfe7be2668"
+    },
+    "dataList[id=95].content": {
+      "pl": "To zupełnie co innego niż wtedy, gdy przez drzwi w korytarzu trafiliśmy na Peryferie.",
+      "kr_sha256": "9cb2e9e22c6263eced4d8829fede97d928e927c1a6674bfcd09f2f4be84a8313",
+      "en_sha256": "9673628471a6e6f3963f2c57bfc1f2b28a14062e64e93bd4185279874a9e11b9"
+    },
+    "dataList[id=96].content": {
+      "pl": "Może Amiya wyczuła mój ponury nastrój, bo przyglądała mi się z troską.",
+      "kr_sha256": "47b5ec63bf414e45b75cb2dd7f1fe2f191fb4bd09ce4d225c2dc3026834d458c",
+      "en_sha256": "8036996a32b86a8e052d779e886955e85b10404d2de5cac608d4dcbf2e13a84c"
+    },
+    "dataList[id=97].content": {
+      "pl": "Mam pewne przypuszczenie.",
+      "kr_sha256": "dba84575e0ce85f8402ff26d5e648785d8d9229bde47b745695c1cf54cc1d2dc",
+      "en_sha256": "f8d4e4b0982bc520c2d0cfb33620c50b3903d4953f89b0b1c7d33268803da91e"
+    },
+    "dataList[id=98].content": {
+      "pl": "<Naprawdę?!>",
+      "kr_sha256": "29555f528f2fb1222c1e43064a2c937a97a57c8f3cb0c6e02736a04a7720b874",
+      "en_sha256": "3f8dfd172e5c808e4f9a018b36fb0e6e1d1f8bda7b44664b9462626f4eecdbbf"
+    },
+    "dataList[id=99].content": {
+      "pl": "Tak. Odkąd niedawno na morzu pojawiły się tajemnicze wrota międzywymiarowe, w Iberii dzieje się wiele dziwnych rzeczy.",
+      "kr_sha256": "de5d13fe1170347e41e642c7c4f91acfb68d6b287de056bfb623752f9e47b548",
+      "en_sha256": "f83633398da8ee00b7979235d502644af364b1efb519c8f9d470f1377f3e5b18"
+    },
+    "dataList[id=9].content": {
+      "pl": "Bezkresnie błękitna, przyciągająca bez końca, nieznana Anomalia.",
+      "kr_sha256": "0580329c1683e224765e45738c3bf91ca97d5c04baa5d0d0c7d2455475834e6a",
+      "en_sha256": "9a7d5f30d7cc36c6c4b840404a131ac4af06e02cb46717980583f7f18871e6c4"
+    }
+  }
+}

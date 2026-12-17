@@ -1493,30 +1493,30 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** The Family will be well-cared for. ... After all, the onus always fell on me to provide for what you abandoned.
-- **Poranne powitanie:** The sun rises... Humans will be arriving soon. Abound with smiles and laughter, their ignorance buried in happiness. All the while the Family is reduced to laughingstocks and forced to endure this burning thirst, clutching their parched throats...
-- **Popołudniowe powitanie:** I don't suppose locking the castle gates will do aught to deter the Knight from relentlessly knocking upon them. Father will command us to let the Knight in, with that familiar twinkle in his eyes, and... Haah... this hour alone has become a cause for headaches.
-- **Wieczorne powitanie:** The ever-lit lights of the confessional, the ceaseless sounds of the sewing machine from the tailor's room, the tired footsteps echoing from the Parade training hall...  I can no longer abide by this charade as the family starves, suffering and gaoled in Father's dream.
-- **Rozmowa 1:** Father's strength and will are greater than those of anyone. ... That is precisely why he shall never discern the fathoms of our suffering and our yearning for blood. He will never understand how death encroaches upon us.
-- **Rozmowa 2:** I did not sire my own Kindreds because... I enjoyed solitude, at first. Then, my reasoning became that I did not wish for my responsibility to be expanded beyond what there was. And now... because I already have my hands full protecting my little sister's Children while Father has absconded from his responsibilities in favor of a futile dream.
-- **Rozmowa 3:** 'The righteous Fixer of justice'? It is only an illusion. Courage, clemency, and humility that the Knight of the White Moon preached of are all but concepts conjured from a human mind. Let us see if humans can continue to insist on such 'righteousness' were they plagued by the same yearning that ails us.
-- **Rozmowa po synchronizacji 1:** At the end of the road paved by your gilded dream of coexistence lies the ruin of an irresponsible Father who's cast his Children from the sanctuary of their home. Where was your concern for our suffering? Why—why was the burden of sacrifice always ours?!
-- **Rozmowa po synchronizacji 2:** Coexistence is no more; let the hour of the banquet commence. Slaughter them, kill every human you see. Bathe in their blood and break the levees of your repressed emotions. We shall then return to the stake that has impaled the heart, mantled in this stench of blood... and declare with our voices bridled no more. That we shall, henceforth, live as Bloodfiends should.
-- **Bezczynność:** ... Hold your tongue; I will no longer tolerate any more ingenious ideas. I've wasted enough time entertaining those cloud-chasing ruminations.
-- **Synchronizacja:** Was it sweet, your hollow, juvenile dream? It is about time you awakened from it. Take responsibility for those you had once abandoned in the hands of others. Resent us, O Father. For we shall resent you in return.
-- **Wybór do składu:** I shall bear the responsibility for everything.
-- **Wejście na etap:** Rebellion comes to La Manchaland.
-- **Wybór w walce:** I... cannot speak a word.
-- **Rozpoczęcie ataku:** For the Family...
-- **Przełamanie wroga:** From this impalement...
-- **Przełamanie:** This is nothing.
-- **Pokonanie wroga:** ... shall it cascade.
-- **Własna śmierć:** Is this... 'the retribution' you spoke of, Priest...?
-- **Udana próba:** We triumphed for now, yet I do not know what lies in our future.
-- **Nieudana próba:** ... Your mistake was putting your faith in an impossibility. It was destined for failure.
-- **Zwycięstwo:** I did not commit the sin of filial impiety for this meager outcome. Blood must continue to flow, to sate more of my family...
-- **Zwycięstwo EX CLEAR:** When the blood wets our throats, we shall be liberated from the deep thirst and the guilt toward our Father. So drink, drink with abandon, for that is the only dream this existence has permitted us.
-- **Porażka:** This was to be expected, for we do not possess the strength that our Father wields. Thus we retreat for now, but should more blood spill...
+- **Pozyskanie Tożsamości:** Rodzina będzie zarządzana bez zarzutu. …Doglądanie tego, co Ojciec porzucił, i tak zawsze spadało na mnie.
+- **Poranne powitanie:** Słońce… wschodzi. Zaraz zjawią się tłumy ludzi. Uśmiechnięci, niczego nieświadomi. A Rodzina, wystawiona na pośmiewisko, ściska się za gardła w palącym pragnieniu…
+- **Popołudniowe powitanie:** Choćby zaryglować bramy zamku, ten rycerz znów będzie w nie łomotał, aż wypadną z zawiasów. A Ojciec z błyskiem w oku każe go natychmiast wpuścić. Uff… Co dzień o tej porze zaczyna mi pękać głowa.
+- **Wieczorne powitanie:** Wiecznie płonące światło konfesjonału. Stukot maszyny do szycia w pracowni krawieckiej. Dudnienie ziemi w sali prób parady. Nie mogę dłużej na to patrzeć. Na głodną Rodzinę… uwięzioną w śnie Ojca.
+- **Rozmowa 1:** Ojciec… ma moc i hart ducha większe niż ktokolwiek. …Dlatego nigdy nas nie zrozumie. Jak rozpaczliwie potrzebujemy krwi. Jak umieramy.
+- **Rozmowa 2:** Czemu nie stworzyłam własnych krewniaków… Najpierw, bo wolałam być sama. Potem, bo nie chciałam więcej odpowiedzialności. A teraz… bo samo chronienie Dzieci mojej siostry, w zastępstwie Ojca upojonego mrzonką, ledwie mi się udaje.
+- **Rozmowa 3:** Sprawiedliwy Fikser? Nie ma czegoś takiego. Odwaga, miłosierdzie, pokora, o których prawił Rycerz Białego Księżyca… to tylko pomysły skrojone na ludzką miarę. Gdyby ludzie mieli to samo pragnienie co my, czy mogliby rozprawiać o takiej sprawiedliwości?
+- **Rozmowa po synchronizacji 1:** Koniec końców piękny sen Ojca o współistnieniu… kończy się nieodpowiedzialnym Ojcem, który wyrzucił Rodzinę za płot. Czemu nasze cierpienie nic Ojca nie obchodziło? Czemu to zawsze nas zmuszano do poświęceń?!
+- **Rozmowa po synchronizacji 2:** Współistnienie się skończyło, czas na ucztę. Zabijajcie ludzi, skąpcie się w ich krwi, idźcie za tłumionymi uczuciami. A potem… wróćcie przed serce przebite kołkiem i stłumioną woń krwi i krzyczcie na całe gardło. Że odtąd będziemy żyć jak Krwiopijcy.
+- **Bezczynność:** …Nawet jeśli wpadniesz na przedni pomysł, zachowaj go dla siebie. Mam już dość wysłuchiwania mrzonek.
+- **Synchronizacja:** Czy ten mrzonkowaty, dziecinny sen sprawił Ojcu przyjemność? Czas się obudzić. I wypełnić wszystkie obowiązki, od których Ojciec się odwrócił i które zrzucił na innych. …Niech Ojciec nas przeklina. My też będziemy przeklinać Ojca.
+- **Wybór do składu:** Całą odpowiedzialność biorę na siebie.
+- **Wejście na etap:** Wywracam La Manchaland do góry nogami.
+- **Wybór w walce:** Ja… nie mogę nic powiedzieć.
+- **Rozpoczęcie ataku:** Dla Rodziny…
+- **Przełamanie wroga:** Przebić…
+- **Przełamanie:** To tylko draśnięcie.
+- **Pokonanie wroga:** …i niech tryśnie.
+- **Własna śmierć:** Proboszczu… to jest ta kara… o której mówiłeś?
+- **Udana próba:** Tym razem się udało, ale co będzie dalej?
+- **Nieudana próba:** …Pokładało się nadzieję w czymś niemożliwym. Od początku nie miało się udać.
+- **Zwycięstwo:** Nie popełniłam grzechu wyrodności, żeby zadowolić się tak marnym łupem. Żeby więcej krewnych mogło się najeść do syta… krew nie może przestać płynąć.
+- **Zwycięstwo EX CLEAR:** Ani dawne pragnienie, ani wina wobec Ojca… nie przyjdą do głowy, kiedy będziemy pić krew. Więc pijcie do woli, nie przebierając. To jedyny sen, jaki możemy spełnić.
+- **Porażka:** …Tego się spodziewałam. W przeciwieństwie do Ojca jesteśmy słabi. Teraz się wycofujemy, ale kiedy popłynie więcej krwi…
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Don Quixote
 Standard · Fikserzy, Stowarzyszenie Cinq
@@ -1670,30 +1670,30 @@ Zadaje +(Moc [Oparzenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Aha, so this explaineth the slight blandness of thy banquet! To prepare such spicy condiments in the form of a brawl... Forsooth, 'twas most unexpected!
-- **Poranne powitanie:** Slumbering through such an exciting morn would have been a most tragic affair! Hooie, to launch that chair from such a distance—'tis as dramatic as an episode of a soap opera in the morn!!
-- **Popołudniowe powitanie:** The eastern branch doth not spend the lunch idly on their behinds. I have heard tell that the western branch enjoyeth a rather lengthy tea-time, yet... Hm, alas. 'Tis one way to lose potential clientele that may be roaming the streets at that very moment.
-- **Wieczorne powitanie:** Ah~ Verily, the eastern branch of the Cinq Association doth hold late-night assignments in disdain! Prithee, might there not be worthier Associations to which thou couldst call for matters of the night? Duels, forsooth, ought to be carried out under the high-noon sun in the audience of countless spectators!
-- **Rozmowa 1:** Troublemakers such as those cur make my blood run hot... yet we are but Fixers whose subsistence dependeth on our trade. Wouldst thou not say that, thus, we mustn't act without compensation? H-how doest thou know of mine olden foolishness...! Ahem, 'twas but the manifestation of mine inexperience as a newcomer to this Association...!
-- **Rozmowa 2:** Ahem... Aha! They shalt recognize me in no time, after I remain seated here awhile, and request me to duel in their stead. 'Twould be like striking two birds with one pebble! I shall attain both the completion of a contract, and the silence of those raucous rascals!
-- **Rozmowa 3:** Ooh... this bowl of biangbiang noodles is... ah, what an utter excellence this is! The crunchi— ack?! Hark! Thou hast cast specks of thy side dishes unto my plates! Keep thy violent parley out of my bowl, pah!
-- **Rozmowa po synchronizacji 1:** Thy bladed instrument poseth little threat to me, amigo. Mine virescent pyrojade shall melt it to nothingness ere it doth me harm!
-- **Rozmowa po synchronizacji 2:** 'Twas a mistake to stir trouble in a tavern afore observing its clientele, amigo. 'Tis a rather spacious establishment—thou should have imagined that there would be a hidden dragon lurking somewhere amongst the shadows, hm?
-- **Bezczynność:** Ooh! Verily, the present yet subtle crunchiness of the noodles maketh quite the perfection!
-- **Synchronizacja:** Oof, apologies to thee. The gentleman there hath requested an 'emergency duel proxy' contract. I shall return in no time!
-- **Wybór do składu:** Aha, a contract!
-- **Wejście na etap:** Thou mayest know me as Don Quixote, Fixer of the third Section of Cinq Association East!
-- **Wybór w walce:** 'Tis an emergency, hm? Do know that it shall cost thee a tad more!
-- **Rozpoczęcie ataku:** The virescent pyrojade burneth.
-- **Przełamanie wroga:** This duel!
-- **Przełamanie:** Hup?!
-- **Pokonanie wroga:** Endeth with my victory!
-- **Własna śmierć:** Ahaaa... 'twas... quite education...al...
-- **Udana próba:** Mm, the conundrum hath been resolved, no?
-- **Nieudana próba:** Hohh... Ack, should I not have melted that?!
-- **Zwycięstwo:** Forsooth, this contract was a tad complicated, yet... No task shall remain undone before me, for all that standeth before me scattereth!
-- **Zwycięstwo EX CLEAR:** Was it not a decision most wise to employ mine emergency services, though more expensive it may have been? Heh heh... oh? Ah, nay. Close thy wallet; thou didst not truly believe that I would charge thee double, hm? To do so~ would be to stray from the way of justice!
-- **Porażka:** Ne'er did I once imagine that I would be defeated, despite the complicatedness of this contract... F-fie... they are to discover that I have absconded from training in favor of roaming the streets...! Agh, what must I do...?!
+- **Pozyskanie Tożsamości:** A jam myślała, że strawa nieco mdła~ Nie wiedziałam, że przygotowano przyprawę w postaci takiej rozróby!
+- **Poranne powitanie:** Gdybym przespała cały ranek, byłoby mi żal! Ojej! Krzesłem rzucić stamtąd?! Ho, ho… Czyż to nie najprzedniejszy po-ran-ny se-rial, w sam raz na rzadki dzień wolny?
+- **Popołudniowe powitanie:** Na wschodzie nawet w porze obiadowej nikt się nie obija. Słyszałam, że Stowarzyszenie na zachodzie raczy się dość długą her-bat-ką~ Hm, kto tak się ociąga, ten wszak przepuści cel zlecenia, co się szwenda po ulicach.
+- **Wieczorne powitanie:** Ach~ Nasz wschodni oddział Cinq stroni od pracy po nocy, ot co! Czyż do spraw, co dzieją się nocą, nie ma Stowarzyszeń stosowniejszych od nas? Pojedynek wszak godzi się toczyć w biały dzień, pośród tłumu gapiów!
+- **Rozmowa 1:** Ano, gdy w pobliżu są tacy hałaśliwcy, aż człeka nosi… lecz my, Fikserzy, żyjemy ze zleceń. Nie możemy wszak działać bez zapłaty, nieprawdaż? …T-ty… skąd wiesz o mych dawnych dziejach…! Khm, to było, kiedym dopiero wstąpiła do Stowarzyszenia i była żółtodziobem…
+- **Rozmowa 2:** Khm… A ponadto! Gdy tak sobie siedzę, w końcu mnie rozpoznają i poproszą o pojedynek zastępczy. Wówczas stanę do walki: zlecenie wykonane, a zuchwali zbóje uciszeni! Czyż to nie dwie pieczenie na jednym ogniu?
+- **Rozmowa 3:** A swoją drogą… ten makaron polany gorącym olejem jest wyśmienity! Jak chrupie… hm?! Hej, ty! Twoje przystawki pryskają aż tutaj! Jak już się bijesz, to bij się tak, by nie przeszkadzać w posiłku!
+- **Rozmowa po synchronizacji 1:** Takie ostrze nie jest dla mnie żadnym zagrożeniem, przyjacielu. Nim mnie tknie, mój Zielonopłomienny nefryt stopi je do cna!
+- **Rozmowa po synchronizacji 2:** Któż to widział rozrabiać w gospodzie? Trzeba było najpierw dobrze się przyjrzeć, kto tu siedzi, przyjacielu. W tak przestronnej jadłodajni zwykle trafi się choć jeden mistrz, nieprawdaż?
+- **Bezczynność:** Ooo, ta lekka chrupkość jest przednia!
+- **Synchronizacja:** Ojej, wybacz. Tamten szlachetny pan zlecił mi ‘pilny pojedynek zastępczy’. Oddalę się na chwileczkę!
+- **Wybór do składu:** A więc, zlecenie!
+- **Wejście na etap:** Wschodnia Sekcja 3 Cinq, Don Quixote!
+- **Wybór w walce:** Pilna sprawa? Zlecenie będzie nieco droższe!
+- **Rozpoczęcie ataku:** Rozgrzejmy Zielonopłomienny nefryt.
+- **Przełamanie wroga:** Ten pojedynek!
+- **Przełamanie:** Ha?!
+- **Pokonanie wroga:** Zwycięstwo moje!
+- **Własna śmierć:** Aha… dałeś mi… lekcję…
+- **Udana próba:** Hm, i załatwione, nieprawdaż?
+- **Nieudana próba:** Hmmm… Ach, nie trzeba było tego topić?!
+- **Zwycięstwo:** Zlecenie było nieco zawiłe, lecz… nie ma rzeczy, z którą bym sobie nie poradziła! Wszelkie przeszkody rozpędzam w proch.
+- **Zwycięstwo EX CLEAR:** Choć to drożej kosztowało, dobrze było wybrać tryb pilny, nieprawdaż? Hi, hi, co? Nie. Schowaj to. Myślałeś, że naprawdę wezmę podwójnie? Byłoby to~ niesprawiedliwe!
+- **Porażka:** Choć pojedynek był zawiły… nie wyobrażałam sobie, że przegram… T-teraz wyjdzie na jaw, że wymykałam się z ćwiczeń i włóczyłam po ulicach…! Uch, co czynić…?!
 
 ### 000 Lobotomy E.G.O:: W Imię Miłości i Nienawiści — Don Quixote
 Walpurgisnacht - VI · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
@@ -1980,36 +1980,36 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładunek] wśród zyskujących Liczni
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Behold! Herein are chronicled the tales of protectors of love and peace! Heh heh, verily, they are quite like us Magical Maidens! Oooh...! So that's what Fixers do, huh?
-- **Poranne powitanie:** Ahhh~ Such early hours of the morn are cause for struggle for Magical Maidens. How is it that the unjust have such predilection for the wee hours of the night? As such, we are always sleep-deprived...
-- **Popołudniowe powitanie:** Fie, fie! It appeareth that the time for mine luncheon hath arrived already! I hardly noticed the time pass by, for I was engrossed in tales of thine heroism! Hey, hold on! I've got an even more exciting story for you. It's about the time I was ambushed by Arcana... Hm?! That's, uh... v-verily, I shall forgo the midday meal to hear thy tale, then!!!
-- **Wieczorne powitanie:** The hour is late, yet my work continueth... for Lady Magical Girl, my responsibility and a dear friend, hath deigned to enact justice at this hour! Forsooth, as an employee, 'tis mine obligation to assist her. Yaaaawn... Nngh, yet I am quite weary still...
-- **Rozmowa 1:** Peace and quiet are good qualities to have, are they not? 'Tis a place in which absurd horrors occur with such prevalence, thus... Hm? Ah, verily. 'Tis true that we are having a brief pocket of leisure at this moment. Ah, dost thou, perchance, find thyself mired in boredom? Then I have a remedy for thee! Behold, another issue of Fixers Monthly!
-- **Rozmowa 2:** In truth, I... ahem. I have been feeling quite indebted to thee. I heard in passing that I owe mine transfer and promotion to a Captain of the Central Command Team to my performance in managing thee... Thou hast not once broken containment succeeding thine assignment to my care, indeed? Hmm... ah, didst thou suppress thyself for my sake?!
-- **Rozmowa 3:** Nay! We live not in a binary world with a clear-cut demarcation of 'good' and 'evil'! We are all amalgamations that exist in precarious and complicated balance of both. Thus, I implore thee—harbor no such sad sentiments, for the existence of evil is not the sole measure of thine worth.
-- **Rozmowa po synchronizacji 1:** The Second Warning... hm! 'Tis evident! Now is the time for thee to deliver unto them the smiting of justice! Ho! With this hairpin and E.G.O Gear, thy most gracious gift... and do away with this chaos!
-- **Rozmowa po synchronizacji 2:** Even if my life be made forfeit... I shall protect the employees of this establishment and the people of the City! Ho! Arcana... Beats!
-- **Bezczynność:** Hmm... no warnings today, I must wonder... hup! Perish the thought... Nay, nay! I have definitely not harbored thoughts of boredom induced by the lack of eventful action, nay!!
-- **Synchronizacja:** Hark, one and all! Cease thy panicking, for I am here! Cast upon me any task thou seest fit: Abnormality containment breach suppression, containment unit management, insane employee suppression, anything shall do! Prithee, do summon me, as I shall doubtless be of assistance!
-- **Wybór do składu:** Prithee, leave it in my care!
-- **Wejście na etap:** W imię miłości i sprawiedliwości~ zjawiam się tu i teraz!
-- **Wybór w walce 1:** Gasp! Doth aught requireth mine assistance?
-- **Wybór w walce 2:** Wyjdź mi z głowy...
-- **Rozpoczęcie ataku 1:** 'Tis evident this foe shall pose a challenge... allow me!
-- **Rozpoczęcie ataku 2:** If I am to be of any use...
-- **Przełamanie wroga 1:** Heh heh, 'tis light work!
-- **Przełamanie wroga 2:** Arcana scum...
-- **Przełamanie 1:** Ngh, this cannot be...
-- **Przełamanie 2:** Is it time to pay the price...?
-- **Pokonanie wroga 1:** Behold, for evil hath been cleansed thus!
-- **Pokonanie wroga 2:** Ha ha... now peace shall reign, and...?
-- **Własna śmierć 1:** I... swore I would... protect thee all... to the bitter...
-- **Własna śmierć 2:** I failed to protect them... just like she failed...
-- **Udana próba:** Hm! Handily managed! Prithee, count on mine assistance next time as well!
-- **Nieudana próba:** ... I failed. Hast thou no need of me any longer?
-- **Zwycięstwo:** Heh heh, justice, served! Now... I must forthwith make haste and return to her to regale her with the haaaaai-lights of this suppression!
-- **Zwycięstwo EX CLEAR:** Dost thou know of the glory of victory and the beauty of the world therein? Nay? All good! For what we behold now, at this very moment... is just that.
-- **Porażka:** So... this is what it hath all come to. I'm just like them. I failed the suppression, I'm a useless— Nngh, get out of my head... The voices, make it stop...!
+- **Pozyskanie Tożsamości:** Patrzaj! Spisano tu dzieje tych, co strzegli miłości i pokoju… Hi, hi, zupełnie jak my, Magiczne Dziewczyny! Ooo…! To tak wyglądają Fikserzy?
+- **Poranne powitanie:** Ach~ Dla Magicznej Dziewczyny ranek to męka. Czemuż ci, co sprawiedliwości nie znają, upodobali sobie zawsze późną noc?! Przeto wiecznie brak nam snu…
+- **Popołudniowe powitanie:** O rety, cóż to! Zasłuchałam się w opowieści o bohaterskich czynach tej przyjaciółki, a tu już pora obiadu?! Nawet głodu nie czułam… Słuchaj, słuchaj! Teraz opowiem ci coś jeszcze ciekawszego. Jak to ostatnio Arcana zaatakowały mnie z zasadzki… Hmm?! Eee… o-obiad pominę! Pominę go!!!
+- **Wieczorne powitanie:** Nastała noc, a ja nie mogę wrócić do domu… Bo dla Magicznej Dziewczyny, mej podopiecznej i przyjaciółki, właśnie teraz zaczyna się prawdziwe wymierzanie sprawiedliwości! Czyż jako pracownica nie winnam jej pomóc? Uaaach… Uuu, choć zmęczona jestem.
+- **Rozmowa 1:** Czyż to nie dobrze, że panuje pokój i cisza? Tu przecież, jak tylko zrobi się nudno, okropności sypią się jedna po drugiej… Hm? Ach, ostatnio czas płynął dość leniwie, zaiste. Ach, nudzisz się? Wtedy nie ma nic lepszego niż miesięcznik dla Fikserów!
+- **Rozmowa 2:** Prawdę rzekłszy… ekhm, jestem ci wielce wdzięczna. Słyszałam, że przeniesiono mnie na szefową zespołu w Centrali, bo doceniono, jak się tobą opiekuję… Podobno odkąd się tobą zajmuję, ani razu nie uciekłaś, hm… Czyżbyś wstrzymywała się dla mnie?!
+- **Rozmowa 3:** Nie! Świat nie dzieli się jeno na dobro i zło! Każdy nosi w sobie pomieszane dobro i zło. Przeto nie mów tak smutnych rzeczy… że bez zła twoje istnienie straciłoby sens.
+- **Rozmowa po synchronizacji 1:** Drugi alarm znaczy… Hm! Że pora, byś wyruszyła i wydała wyrok sprawiedliwości! Hej, i ja z tą spinką do włosów od ciebie i sprzętem E.G.O… sama zaprowadzę porządek w tym chaosie!
+- **Rozmowa po synchronizacji 2:** Choćbym miała oddać życie… obronię pracowników tego miejsca i ludzi Miasta! Hej, Arcana… Beats!
+- **Bezczynność:** Hmm… Czyżby dziś nie miał zawyć alarm… Ach! Cóż za straszna myśl… Nie, nie! Wcale nie myślałam, że nudno, bo nic się nie dzieje!!
+- **Synchronizacja:** Hej, uspokójcie się! Oto jestem! Tłumienie zbiegłych Anomalii, opieka nad izolatkami, poskramianie pracowników, którym odbiło, cokolwiek! Ja! Z pewnością się przydam, przeto wołajcie śmiało!
+- **Wybór do składu:** Zdaj się na mnie!
+- **Wejście na etap:** W imię miłości i sprawiedliwości~ Oto jestem!
+- **Wybór w walce 1:** Ach! Znów ktoś potrzebuje pomocy?
+- **Wybór w walce 2:** Wynoś się z mojej głowy…
+- **Rozpoczęcie ataku 1:** Twardy orzech, ja się tym zajmę!
+- **Rozpoczęcie ataku 2:** Jeśli mam być do czegoś potrzebna…
+- **Przełamanie wroga 1:** Hi, hi. Bułka z masłem!
+- **Przełamanie wroga 2:** Te śmieci z Arcana…
+- **Przełamanie 1:** Kh, to niemożliwe…
+- **Przełamanie 2:** Czy przyszła pora zapłacić…?
+- **Pokonanie wroga 1:** Patrzaj, oto zło oczyszczone!
+- **Pokonanie wroga 2:** Ha, ha… A kiedy teraz… nastanie pokój…?
+- **Własna śmierć 1:** Do… końca. Ja… wszystkich… obronię…
+- **Własna śmierć 2:** Ja też, tak jak ona… w końcu nikogo nie obroniłam…
+- **Udana próba:** Hm, udało się! Następnym razem też zdaj się na mnie!
+- **Nieudana próba:** …Nie udało się. Czyżbym już… nie była potrzebna?
+- **Zwycięstwo:** Hi, hi. Sprawiedliwość, wymierzona! A teraz… skoro alarm ucichł, czym prędzej wracam do przyjaciółki opowiedzieć jej o naj-cie-kaw-szych mo-men-tach tego tłumienia!
+- **Zwycięstwo EX CLEAR:** Słyszałeś kiedy o chwale zwycięstwa i pięknie świata? Jeśli nie, nic nie szkodzi! Widok, na który teraz patrzymy… to właśnie to.
+- **Porażka:** Więc… tak to się kończy. Jestem taka sama. Nie stłumiłam Anomalii, jestem bezużyteczna… Uuu, wynoś się z mojej głowy… niech ten głos wreszcie ucichnie…!
 
 ### 000 Wataha Heishou - Gałąź Wei — Don Quixote
 Season 6: Zàng Huā Yín · Wataha Heishou, Wataha Heishou - Gałąź Wei, H Corp.
@@ -2188,30 +2188,30 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ye jest, surely... how can ye speak of heat...? By my troth, *groan* I could perish of cold this very moment... Achoo!
-- **Poranne powitanie:** Knowest thou this, perchance...? Cold as the dark of night may be... *shiver* 'tis this very moment when the first light breaketh, that the chill is the fiercest... I had hoped 'twould have warmed by now, but alas! *groan*
-- **Popołudniowe powitanie:** Wherefore doth every shop about sell naught but cold food? ... Aah! That scent, could it be...?! Even in this season and weather, a whale-bread merchant maketh trade! C-c-coin, coin... Ho, friend... Hast thou any coin to spare, perchance?
-- **Wieczorne powitanie:** Nngh... the night air chilleth to the bone... At times such as this, naught beats curling beneath a toasty blanket and drifting to slumber... Ahh... must I head out...? V-very well... I shall prepare... But this blanket hath been warmed to such perfection... Prithee, just 5 minutes more... might we tarry but so long?
-- **Rozmowa 1:** Hearken to me. In days of yore, I, too, traversed lands afar and wide. I beheld sights unseen... and faced beasts most fearsome... Nngh! Ever since the Wei Bolus hath wrought these horns upon me, oft do I find my mind in a haze—how had I ever the mettle for such feats?
-- **Rozmowa 2:** Our worth lieth in shattering all that blocketh the path ahead, *sigh* but alas, who among us could perform such frightful toil with a sound mind? When our lord hath need of us, he draweth the leash tight. Then, forsooth, a fretful disquiet taketh hold, as though some unseen burden driveth us onward... and naught doth seem too fearsome anymore.
-- **Rozmowa 3:** ... Eep?! A-apologies... Whenever my mind wandereth, I am seized with the urge to ram whatever standeth nigh... Pray, I have a favor to ask of thee. Couldst thou fetch me a sack stuffed with straw? Th-this habit of mine... Once I begin, 'tis nigh impossible to cease... I would fain not ram thee, lest thy shinbone be broken. P-prithee, make speed!
-- **Rozmowa po synchronizacji 1:** A chill... creepeth up my back... Haste ye...! We must break through their ranks and press onward! Come! Forth, Battering Ram Horns(衝破角)!
-- **Rozmowa po synchronizacji 2:** Haah... Mine eyes oft grow dim amidst the heat of battle. Be warned and thrash not thus before me, lest I, peradventure, fail to resist the urge to ram thee!
-- **Bezczynność:** Ho, ye... Whither have ye gone to...? Nngh... To be alone, devoid of company, doth trouble me... Rocinante...? Prithee, spin now a tale most wondrous that mine heart may find solace...
-- **Synchronizacja:** Turn back not, I say! There, forward ye charge! The pack of sheep shall break and shatter all that standeth before ye!
-- **Wybór do składu:** Hmm, time for the Wei to join the fray... *groan* 'tis cold...
-- **Wejście na etap:** Whew... Let us go forth!
-- **Wybór w walce:** Charge!!
-- **Rozpoczęcie ataku:** Topple them ere the battle is afoot!
-- **Przełamanie wroga:** Doth not thy brainpan rattle from within?
-- **Przełamanie:** Khh…
-- **Pokonanie wroga:** Down they crumble!
-- **Własna śmierć:** Gah?! Aah... Is... is this... mine end?
-- **Udana próba:** Oh... W-was that... a success, perchance?
-- **Nieudana próba:** Eeek?! F-f-forgive me...!
-- **Zwycięstwo:** *pant* *pant* Is it safe to halt here? A-are there yet more upon my heels...? Whew, my shoulders ache grievously... Let's see... Lo! It seemeth I have swept past these wretches!
-- **Zwycięstwo EX CLEAR:** Hark, fellow herd of mine! Tarry not in your tracks, lest the jaws of our enemies close on us! Put your trust in your mighty horns, and charge forth!
-- **Porażka:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
+- **Pozyskanie Tożsamości:** Wam… zaprawdę jest gorąco…? Ja zaś, brrr, zaraz chyba zamarznę na śmierć… Apsik!
+- **Poranne powitanie:** Czy wiesz…? Nie czarna noc… fuuu… lecz ta oto chwila, gdy wschodzi słońce, jest najzimniejsza… A myślałam, że wreszcie się ociepli, brrr…
+- **Popołudniowe powitanie:** Czemuż gdzie nie spojrzeć, wszędzie sprzedają jeno zimne jadło? …Ojej! Ten zapach…?! Nie może być, w tej porze roku, w tę pogodę wyszedł handlarz wielorybich wafelków! P-p-pieniążki… T-ty. Masz może zbędną monetę?
+- **Wieczorne powitanie:** Hmm… noc jest zimna… W taką porę najlepiej owinąć się ciepłą kołdrą i spać w kąciku… Ach… muszę wyjść…? D-dobrze… już się szykuję… Tylko że kołdra nagrzała się w sam raz… Czy nie mogłabym zostać… jeszcze pięć minut?
+- **Rozmowa 1:** Wiesz, dawniej…? Zdaje się, że i ja przemierzałam różne strony, podróżując. Byłam w miejscach, których nigdy nie widziałam… a straszliwe bestie… Brrr! Odkąd pigułka Wei wypuściła mi rogi, ciągle tak mam. Jakimże cudem robiłam tak straszne rzeczy?
+- **Rozmowa 2:** Nasza przydatność polega na tym, by kruszyć wszystko, co zastępuje drogę, i ją otwierać, ale ojej… któż by robił tak straszne rzeczy na trzeźwo? Gdy jesteśmy potrzebne, nasz pan, który trzyma cugle, ściąga nam obroże. Wtedy ogarnia nas niepokój, jakby coś nas goniło… i przestajemy się bać tego, co przed nami.
+- **Rozmowa 3:** …Ojej?! P-przepraszam… Gdy na chwilę odpłynę, mam ochotę wziąć na rogi tego, kto stoi obok… T-to, tego… mam prośbę. Mógłbyś przynieść wielki wór wypchany słomą? T-to… jak raz się zacznie, trudno przestać… Jeszcze cię staranuję i połamię ci kości nóg. P-proszę cię!
+- **Rozmowa po synchronizacji 1:** Za plecami… chłód… Szybko, szybko…! Trzeba się przez nich przebić i iść naprzód! Nuże! Taranujące rogi, naprzód!
+- **Rozmowa po synchronizacji 2:** Haa… W walce słabo widzę, co przede mną. Jak będziesz się tak przede mną szamotać, będę mieć coraz większą ochotę cię staranować, przeto uważaj!
+- **Bezczynność:** Gdzież wszyscy się podziali…? Hmm… Samej mi niespokojnie… Rosynancie…? Opowiedz mi choć jakąś zabawną historię…
+- **Synchronizacja:** Nie trzeba zawracać! Nuże, biegnijcie naprzód! Stado owiec rozbije w drzazgi wszystko, co zastępuje wam drogę!
+- **Wybór do składu:** Hmm, Wei wyruszają do boju… Uch, zimno…
+- **Wejście na etap:** Fuu… W drogę!
+- **Wybór w walce:** Naprzód!!!
+- **Rozpoczęcie ataku:** Od razu, w drzazgi!
+- **Przełamanie wroga:** Pewnie ci się w głowie kręci!
+- **Przełamanie:** Khh…!
+- **Pokonanie wroga:** Wali się z łoskotem!
+- **Własna śmierć:** Hę?! A, a… czyżbym… umierała?
+- **Udana próba:** Ojej… u-udało się?
+- **Nieudana próba:** Hiii?! P-p-przepraszam…
+- **Zwycięstwo:** Fuu, fuu… Mogę już stać w miejscu? N-nie gonią mnie już…? Uff, ramiona mnie pieką… Zobaczmy… Ojej?! T-toż ja ich wszystkich zmiotłam po drodze…!
+- **Zwycięstwo EX CLEAR:** Nuże! Owce, stado moje! Nie stawajcie! Kto stanie, tego rozszarpią! Zaufajcie swoim i moim grubym rogom i pędźmy dalej naprzód!
+- **Porażka:** Słuchaj… wzrok jeszcze mi nie wrócił, więc pytam: te trupy, co leżą tam stosem, to wrogowie, czy… Ach… tak. To… smutne i straszne, zaiste…
 
 ### 000 Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo — Don Quixote
 Season 7: Kumo no ito · oti on akA · Palce, Wskaziciel, Dom Pająków

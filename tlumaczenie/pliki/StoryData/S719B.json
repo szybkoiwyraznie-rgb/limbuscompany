@@ -1,14 +1,204 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "C-co się stało? Ta historia sama mi się wylewała z głowy…",
+      "kr_sha256": "64a42b1a6afa64d7298428ecdf85764e66ffe6cef3502304e49afd527840d0e2",
+      "en_sha256": "32f205402eac8e982da9ee651211f83981c77bfac7acdcb77d0e246933a9faf1"
+    },
+    "dataList[id=10].content": {
+      "pl": "Chętnie posłuchałbym kolejnej historii… ale na razie chyba się pożegnamy.",
+      "kr_sha256": "850707e01783910d47a24b28bcf54d5ad0432a4fa8f0d9b0b51b978a5812682d",
+      "en_sha256": "12bd1373e48ec69d8159fb27597c1503ef398ecee9fb5801da88c0278ff58f5d"
+    },
+    "dataList[id=11].content": {
+      "pl": "Zgodnie z obietnicą otworzę państwu wejście do Strefy 2. Ja akurat dotrzymuję obietnic jak żaden inny Krwiopijca.",
+      "kr_sha256": "5f0a160e91e4286327674c2b849f83f5cc39f8bc86396aa8bcc0f30f492559da",
+      "en_sha256": "5c30ca9f6cbe758a6102f2bc8d9abecabb5ad38f0d4e73379dc5d8721469a28a"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ty nikczemny… Krwiopijco!",
+      "kr_sha256": "e4379db68b2add5333e6fe9713933a79bbacf2c938f83ed8a7874995e836c072",
+      "en_sha256": "f3019c0472cd2aa76c8c6c84f7e0c3af73722af79b8eec96244a2827c720304c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Gdy opowieść dobiegła końca, Don Quixote zdawała się znów okazywać wrogość, ale nie ruszała się, jakby wciąż była pod urokiem przed chwilą opowiedzianej historii.",
+      "kr_sha256": "47f5edddad45b2bb169196c55d6df13d31ecfd170627b2ce4eb2b40ac2bfe6cf",
+      "en_sha256": "b8fb426935d29d2f61c800426327bfbd29629ad7cd13523994855c3244a53ce9"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ciekawe. Jakaż opowieść czeka państwa w następnej strefie?",
+      "kr_sha256": "71c27663b84b0ffc737da4d8fe1c47158f494c185138f9e826fa34fcf598d15d",
+      "en_sha256": "fc0a197acc8165994c074020c0716beb52402790f04100c5d14fcc6d2f23097b"
+    },
+    "dataList[id=15].content": {
+      "pl": "A zatem… życzę miłej zabawy w kolejnej strefie La Manchalandu. Sprawiedliwa poszukiwaczko przygód… Don Quixote.",
+      "kr_sha256": "de965cb30c75903be8ec7af5710411c3c1b3fa6785734f6e370cb0d31640e903",
+      "en_sha256": "69228015a33f9d792319e64b00eff83c62f380b39adf7ae047052ec69e682c88"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Co to właściwie… było? Jak na rezonans, coś tu nie pasowało.>",
+      "kr_sha256": "75a3d2519f771c3148290712a7d629348b895b17762d3c8db8208f66d37d82c5",
+      "en_sha256": "b1e240faa705dea9d4df0dffee74463c7a3cb964c5a31976208552fb3e55d2ca"
+    },
+    "dataList[id=17].content": {
+      "pl": "Nie wiem, jakiej techniki użył… ale nogi nam po prostu przymarzły do ziemi. Jakby nas zahipnotyzował…",
+      "kr_sha256": "05603fcd21bc00d29b1df139ca38ef7a7f25a79c9e52c55f507ba571fae9fb2a",
+      "en_sha256": "ed872972adc70859645c619aa73e296e18b54c7016fa38e8b8d750e0b0944fcd"
+    },
+    "dataList[id=18].content": {
+      "pl": "Inaczej niż wtedy u pana Yi Sanga, prawda?",
+      "kr_sha256": "928c53b58f2836f654eb3fba4f20da6262a74e1b6a7fcbd0af771d246368de3e",
+      "en_sha256": "375d51acf0ecf81582b49d365fc137d39564ce21efbcee1208413de8fd091243"
+    },
+    "dataList[id=19].content": {
+      "pl": "Hm. Wówczas wyraźnie czuło się, iż gramy wedle scenariusza.",
+      "kr_sha256": "8026e0fbf7deaf8dc04c01c9464f80cfbbe4d07682b48ce7b39020494076cf2f",
+      "en_sha256": "52685b62c6adc605b260762a91740a9e69505765b8287e5745b01340349f0012"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jakby… coś mnie opętało… jakbym naprawdę był w tej scenie…",
+      "kr_sha256": "7c16934a971b0053235afef0acb8b95726c6a7d7de0773e4f8b8ea3bbea5f7f3",
+      "en_sha256": "3414883f89497ff6286adbcdf1c896167b2be65acde080ee193982c5b715958e"
+    },
+    "dataList[id=20].content": {
+      "pl": "To jakaś… specjalna zdolność tego Krwiopijcy?",
+      "kr_sha256": "129137aa2efd97f2b465717588fde8498f98aa3a46757377000b3ec971eff6a6",
+      "en_sha256": "560455969f126e486635b037fe5a70d926b60922bf7e80cf1fbe9bbf0b7b225c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Wygląda to na zjawisko, które zachodzi, gdy Złota Gałąź w La Manchalandzie rezonuje z określonym Grzesznikiem… i dochodzi do tego własna zdolność tego osobnika.",
+      "kr_sha256": "1405d9d592ba3bf30b77e7d68b6f3ca2b0e03658f557c45e6872ea07099a5a93",
+      "en_sha256": "eb54b14696d54b9446a3592c90fffd1fa9a623df3f7f1d6e60d9fdffba4c5ede"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Tego Krwiopijcy… chyba lepiej… nie spotkać więcej…>",
+      "kr_sha256": "d0ac6b8a4a803c49936217912172dd84d09033e6f35c72f72c1a579bdcb0304c",
+      "en_sha256": "4ea2fb73fd6e23b74de0b45f7120bb023518eb346de19e393020f951607135ea"
+    },
     "dataList[id=23].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=24].content": {
+      "pl": "<Faust…>",
+      "kr_sha256": "3ad0b0f353e3d3e77b07e7fab61dd5419a5fa4f222b461eb56741dfb371977d1",
+      "en_sha256": "003bfa5ad96ab96d8ea962bff40a0d6ee087d0283704358d1b3540961a05929c"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ta opowieść nie mogła toczyć się dalej.",
+      "kr_sha256": "a9c6bbd7419cd05104f37a271d76b9d2f4826317a0fe3492596187fc67c52801",
+      "en_sha256": "d87c4cb1139c2e3a988d6f53100be55c8768be8203acfe006756c22396ae3f38"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie miałem odwagi powiedzieć na głos tego, o czym przez cały czas myślałem w duchu.",
+      "kr_sha256": "902c4165a397ef35f4b93bd3fdf1a547da57688d1db94fdaa7020113a6eb05c6",
+      "en_sha256": "2ab631e103e970cf5ece2e6a157e8854058ee2882d6902b0200b2881cc6bdd04"
+    },
+    "dataList[id=27].content": {
+      "pl": "Bo było jasne, że Don Quixote - która przed chwilą jako bohaterka opowieści rozgromiła zbójców i obroniła wioskę,",
+      "kr_sha256": "4b4a3e286bd46d452f3cd849cd62c38def13823f956fd231149620f1b2bc8983",
+      "en_sha256": "761297fcfe001467c93ba6b2c66e4ce342379120396b780657e3739c8ed34738"
+    },
+    "dataList[id=28].content": {
+      "pl": "Don Quixote, której oczy błyszczały na myśl o obławie na La Manchaland -",
+      "kr_sha256": "e7df90f25bc719b3300719b84d28e009de2aa632cf30d7088da29dca36e42771",
+      "en_sha256": "ca64324455cfe7a3a983e5c2c156c1d095b064c7a37ac3df2083b67213ec373a"
+    },
+    "dataList[id=29].content": {
+      "pl": "prędzej czy później wyzna, że jest Krwiopijcą, Drugą krewniaczką…",
+      "kr_sha256": "c15da13d577308368658dc3f44cdb698ff86871410cfcb72624d8a3253fe3a0e",
+      "en_sha256": "9ae70ec1380b3bee534bb6c016a4b96a4db2182b1522571be378b9c858c05f51"
+    },
+    "dataList[id=2].content": {
+      "pl": "Pamiętam jak żywo, że zostałem koniem, a potem butami… głowa niby trzeźwa… dziwne uczucie…",
+      "kr_sha256": "3e190303be8d5703ebf5189fb8af9beb3f87f70c403ff58850a70f46bd6808ce",
+      "en_sha256": "5e5aa98193186d8954433e5a020d8f136d39cb7482a31771655e583b7c3492db"
+    },
+    "dataList[id=30].content": {
+      "pl": "…jak urzeczona, na oczach Grzeszników.",
+      "kr_sha256": "38ecbd1c58051e8fd2a6121100fd001ab36ee87ff421fc34792245659b3abbcd",
+      "en_sha256": "b3c90884004b6bd14f95037fe975f72fccb12c29b71493592ced745c3939172a"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ale, Dante…",
+      "kr_sha256": "cccbe4deae330a61408fc76e0ba5862786be151eb1164f15bcd58d16504c8588",
+      "en_sha256": "d6a05ff4ad6313eda731116a0236614abad4decd3777c3c8b9fc624980467d7b"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ach… Krwiopijca nam uszedł…!",
+      "kr_sha256": "91fa1a9ca4dfecd89ad1602c7f80235e0577cddd42074a5a04f3b807a4245354",
+      "en_sha256": "346362a72c6a3badf702fbf1374258f3dcddbf406b10527d6aaa79b5d8782f86"
+    },
+    "dataList[id=33].content": {
+      "pl": "Lecz! Zadaliśmy niegodziwemu Krwiopijcy śmiertelny cios i uruchomiliśmy urządzenie, o które nam szło - czyż to nie całkiem udana wyprawa?!",
+      "kr_sha256": "37889340d4d8391fc0c8b2d677e4fac2098708326a4d90e524c3e59539417518",
+      "en_sha256": "55c613399a70255fe00bb05fd181d49daecbcc4e2b5967c11ba3820fe26b042a"
+    },
+    "dataList[id=34].content": {
+      "pl": "Don Quixote znów tryskała optymizmem i werwą, ale…",
+      "kr_sha256": "97cacd41fd377bf640d45cf328f638bf3780fe0a93f4f9071ec2f7c1218a1860",
+      "en_sha256": "618c12d99eeb096918fd2f10a1576cbe10d795758f937c8706b8e42902418049"
+    },
+    "dataList[id=35].content": {
+      "pl": "Kiedyś jednak trzeba się obudzić ze snu.",
+      "kr_sha256": "3d739241ab44b55bf7e2996340d5d8104214c350735762112b2b4a732417616a",
+      "en_sha256": "b6bb9a9b95893a9cf2b97f3da08014ad93ba4b76a2c81d9f34136b2fb38d6e79"
+    },
+    "dataList[id=36].content": {
+      "pl": "…odpowiedź Faust z jakiegoś powodu zdawała się zalatywać czymś zupełnie przeciwnym.",
+      "kr_sha256": "3489ce41b9ffdc0a4070051366ee00c0394d552413b2a52cdd6a727f63472ffe",
+      "en_sha256": "60c0cd266734118101093ef7d51853e94191313284264f9bdb4d88db1e6656e0"
+    },
+    "dataList[id=37].content": {
+      "pl": "Gdy przycisk został wciśnięty, wokół nas rozszedł się niski, wibrujący dźwięk…",
+      "kr_sha256": "d537773e6e91af3fc5de870ae87f4d724d0603f4ea7e668ab30cbfa904447fe0",
+      "en_sha256": "c80bcf27928995fdd2eaf6f4672144feb79ce928c86b8d36cc2b7dc4e7bb6192"
+    },
+    "dataList[id=38].content": {
+      "pl": "…i jakby gdzieś w La Manchalandzie ruszyła maszyneria, przed nami zaczęło się powoli wyłaniać wielkie przejście.",
+      "kr_sha256": "293f24f07b6f96abd91ac650c988334dbe94bb5f589c731dbf09ca47620d20d5",
+      "en_sha256": "0d039ecaaa37a611ecb57073d99a973c30fe38b4d8e17c587ae18fcd4d5f1d70"
+    },
+    "dataList[id=39].content": {
+      "pl": "Naprzód! Ku następnemu rozdziałowi!",
+      "kr_sha256": "027d947c557e03883e8d9a89363ee027f7b77e1cd6363595ba80f1d3a6c2484b",
+      "en_sha256": "d807ac4f88e52b72183ec042f2a290c41d4caec697b47bbb4f4695581f48279f"
+    },
+    "dataList[id=3].content": {
+      "pl": "No proszę, piękna opowieść, prawda? Podoba mi się bardziej niż dziecinna historyjka tego miejsca o ludziach i Krwiopijcach, którzy kiedyś żyli tu szczęśliwie.",
+      "kr_sha256": "a9b3726e8bbb1b60181d57e47aaf2f892899ef6d5fc140b86df8745233996dcf",
+      "en_sha256": "713b8e431ee2b4bcc0b681d6adc7219bb313894eb27b3ce9d1943e1079041331"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ale gdzie jest teraz ten hełm? Gdybym ja miał tak cenny hełm, nosiłbym go codziennie.",
+      "kr_sha256": "f309a962a267ca568129a0f749b2c1c006b4313dd7c1020abbc70be94d564e77",
+      "en_sha256": "bf2a65491aab46db46dac11d31477739898058468c148201619580b29f4bdfb3"
+    },
     "dataList[id=5].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Niestety nie pasował na mą głowę, przeto nie mogłam go nosić. Leży w moim magazynie.",
+      "kr_sha256": "f632963dce3c9b0e2d49f6f9c22bc15dde205d5787eb5e3d099235e7e1f22331",
+      "en_sha256": "95788444ce150a701c2322e8c81a630d68649fcf9593ca2d768497c267d2c548"
+    },
+    "dataList[id=7].content": {
+      "pl": "Chyba…",
+      "kr_sha256": "ac71a1db3a9b7f1ebbf01ba68d8a8b08f1313aea63395b391594cd1a6660b363",
+      "en_sha256": "2b521dd45ff5b11d7847008c5c728b7611200f27dc7d5d855306b74c8ac9ecec"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ojej, im cenniejszy skarb, tym pilniej należało go strzec.",
+      "kr_sha256": "27ac09e7ca2217528bd6eea6c2d7e98b45bc532c961285614f44898ea17a5219",
+      "en_sha256": "06a74a21a0c61c65df4b79bcbe49d9faed10c59625a98b65bcdfa6be375df4ca"
+    },
+    "dataList[id=9].content": {
+      "pl": "Żeby kiedyś pani nie żałowała.",
+      "kr_sha256": "b01e2929f720e265236a8455b1d29d778defb294950e14742c642fa52c978acd",
+      "en_sha256": "09904c841b3500408a664d442ef00a90556c8a333039c937a87a1416e88f7178"
     }
   }
 }

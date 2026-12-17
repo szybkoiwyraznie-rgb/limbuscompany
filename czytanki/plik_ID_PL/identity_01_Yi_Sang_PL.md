@@ -39,7 +39,7 @@
 |      000 | Południowa Sekcja 3 Stowarzyszenia Liu   | Standard                                                      | Lenistwo          | Oparzenie           |
 |      000 | N Corp. E.G.O:: Złowieszcza Kula         | Season 6: Zàng Huā Yín                                        | Gniew             | Krwawienie, Oddech  |
 |      000 | Wataha Heishou - Przodownik Gałęzi Wu    | Season 6: Zàng Huā Yín [Wiosenne Szlify]                      | Lenistwo          | Rozerwanie, Drżenie |
-|      000 | Dom Pająków: Piastun ze Wskaziciela      | Season 7: Kumo no ito · oti on akA                            | Obżar.            | Zatonięcie, Oddech  |
+|      000 | Dom Pająków: Ojciec Wskaziciela          | Season 7: Kumo no ito · oti on akA                            | Obżar.            | Zatonięcie, Oddech  |
 |      000 | LCE E.G.O:: Rozdzieracz Wymiarów         | Season 7: Kumo no ito · oti on akA                            | Pycha             | Ładunek, Rozerwanie |
 |      000 | Haute Couture:: Le Noir B3F Suszarnia    | Season 8: Punctum                                             | Obżar.            | Ładunek, Drżenie    |
 
@@ -1570,30 +1570,30 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ah, rest awhile here, dear fellow. ... And now that you are indeed here, will you assist me in organizing this experiment data? Ah! Abscond from here you will not, for there is no escape until this work is complete.
-- **Poranne powitanie:** I have no significant misgivings about working for the department of Enkephalin... yet a small wish I do maintain, that a tiny terrace to enjoy the morning sun may be built.
-- **Popołudniowe powitanie:** I partook in a rather simple lunch today, for I am quite busy with experiments with the news of a new Abnormality's arrival in the containment chamber. To be truthful, any amount of hunger I once had has long been quashed by the stimulation from fresh experimentation subjects...
-- **Wieczorne powitanie:** Indeed, it is said that the former L Corp. Headquarters and Branches oft engaged in late shifts... but the Enkephalin department prides itself on unconditional adherence to the official office closing hour schedules. Ah... yet, the researchers, including myself, remain here still at such late an hour. We are, however, bound not by policy but by our very own passions for experimentation.
-- **Rozmowa 1:** I had not the experience of laboring for the former L Corp., yet I hear that some researchers employed here at LCE were employed there, once. The bizarre tales of their employment are quite... Mm, they certainly do conjure all kinds of peculiar emotions.
-- **Rozmowa 2:** Ah, you would like to know more of this gear? It is the product of our most recent E.G.O extraction efforts. There were some difficulties in the extraction process, given that this Abnormality was not once observed even within the records of former L Corp., but... as it is plain to see, we have yielded a rather promising result.
-- **Rozmowa 3:** The research to resolve the emergence of emotional instability when equipped with an extracted gear is currently underway. Yet... given that I have acquired quite the taste for entrapping the fellow researchers in jokes of practical nature, perhaps this research need not take precedence over the others.
-- **Rozmowa po synchronizacji 1:** ... Abnormality containment breaches are a rather commonplace occurrence here. It may perhaps be more frequent than it was at the former L Corp., given that the application for Abnormalities here is more for tasks rather than simple energy generation. Distortion subjects, however, may exhibit signs of calming upon engagement in dialogues. Perhaps this is an indicator that they may indeed be reverted to their human forms—no matter how slim the chance may be.
-- **Rozmowa po synchronizacji 2:** The apparition by the tail-like apparatus of this gear... Indeed, it appears to exhibit the ability to 'lure' the target, regardless of whether it is an Abnormality or a Distortion that they choose. The core lies elsewhere, indubitably... yet, its bewitching form may lead one to the delusion that the apparition is, indeed, the core.
-- **Bezczynność:** Ah, this chance meeting is quite the fortunate one. Come, take a seat. ... Ah, worry not, for there is no trap waiting for you this time.
-- **Synchronizacja:** Ah, may I ask you to continue this pretense that you are yet to spy my location? The escaped Abnormality will soon find interest in me and approach... and I shall smite it with a single swing of this hammer.
-- **Wybór do składu:** Is this a research briefing session, or... has there been a containment breach?
-- **Wejście na etap:** A chance to test its merits.
-- **Wybór w walce:** … It would be deeply appreciated if the exclusion category were not to be necessitated here…
-- **Rozpoczęcie ataku:** Subject suppressed.
-- **Przełamanie wroga:** Hm. Thus I leave a recording of this weakness.
+- **Pozyskanie Tożsamości:** Ach, pan. Czy nie zechce pan chwilę odpocząć? …A skoro już pan tu jest, pomoże mi pan uporządkować wyniki tego eksperymentu. Dopóki nie skończymy, nie da się wyjść, proszę więc porzucić myśl o ucieczce.
+- **Poranne powitanie:** Na pracę w tym dziale Enkefaliny zbytnio nie narzekam… lecz marzy mi się choćby maleńki taras, na którym można by łapać poranne słońce.
+- **Popołudniowe powitanie:** Obiad zjadłem naprędce. Wieść, że do izolatki trafiła nowa Anomalia, zaprząta mnie najrozmaitszymi próbami… A prawdę rzekłszy, na głód nie ma już miejsca, gdy samo to świeże tworzywo badawcze dostarcza takich podniet…
+- **Wieczorne powitanie:** Słyszałem, że w siedzibie głównej i filiach dawnego L Corp. nadgodziny zdarzały się nader często… lecz nasz dział Enkefaliny bezwzględnie stawia na wychodzenie z pracy o czasie. Ach… to, że ja i tamci badacze wciąż tu jesteśmy, wynika jedynie z tego, że podniecenie eksperymentami nie mija i nie potrafimy przerwać pracy.
+- **Rozmowa 1:** W dawnym L Corp. nigdy nie pracowałem, lecz kilku badaczy, którzy wstąpili do LCE, pochodzi podobno z filii. Gdy słucham najprzeróżniejszych dziwnych historii, które tam przeżyli, …hmm. Rzekłbym, że ogarniają mnie mieszane uczucia.
+- **Rozmowa 2:** Ach, pyta pan o ten sprzęt? To wynik niedawnego pozyskania E.G.O. Pozyskiwano je z Anomalii, której nie znaleziono nawet w aktach dawnego L Corp., więc było niełatwo… lecz jak pan widzi, rezultat jest niezgorszy.
+- **Rozmowa 3:** Nad tym, że noszenie pozyskanego sprzętu wywołuje niejakie wahania emocji, wciąż trwają badania. Tyle że… skoro i ja zasmakowałem w zastawianiu pułapek na badaczy, zda się, że badania te mogłyby postępować nieco wolniej.
+- **Rozmowa po synchronizacji 1:** …Ucieczki Anomalii zdarzają się tu dość często. Nie wykorzystujemy Anomalii jedynie do wytwarzania energii, jak dawne L Corp., więc kto wie, może jest nawet gorzej niż wtedy. Zniekształcone osobniki zachowują jednak choćby niewielką szansę na powrót do człowieczeństwa i być może dlatego w miarę rozmowy zdają się uspokajać.
+- **Rozmowa po synchronizacji 2:** Ta zjawa, która podąża za ogonopodobną częścią sprzętu… Istotnie, zdaje się, że potrafi ‘wabić’ cel, czy to Anomalię, czy Zniekształcenie. Prawdziwe ciało jest z pewnością… czym innym, lecz gdy się widzi, jak tamta mami, można by pomyśleć, że to ona jest prawdziwa.
+- **Bezczynność:** Skoro nasze spojrzenia się spotkały, proszę tu usiąść. Pogawędzimy chwilę. …Ach. Tym razem to nie pułapka, naprawdę.
+- **Synchronizacja:** Ach, proszę udawać, że mnie pan nie widzi. Gdy tylko zbiegła Anomalia zainteresuje się tym miejscem… zdławię ją jednym uderzeniem tego młota.
+- **Wybór do składu:** Zebranie sprawozdawcze z badań? Czy może… ucieczka?
+- **Wejście na etap:** Okazja, by to wypróbować.
+- **Wybór w walce:** …Proszę tylko nie mówić, że mam zostać wyjątkiem…
+- **Rozpoczęcie ataku:** Tłumienie obiektu.
+- **Przełamanie wroga:** Hm, odnotuję tę słabość.
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** Obezwładnienie zakończone.
-- **Własna śmierć:** Haah... yet... there is so much of the unknown... in this world... to be learned...
-- **Udana próba:** A clear, crisp vision of a solution appeared before me.
-- **Nieudana próba:** Perchance this issue may be set aside as a long-term research goal...?
-- **Zwycięstwo:** Thus completed is the suppression. Yet this effort has caused us quite the delay... We are not availed much time until the deadline for this report. ... Ah, ha ha. Perhaps I must cast another lure to my fellow colleagues.
-- **Zwycięstwo EX CLEAR:** Let the records state that this was a resounding success. Exceptional coordination with the equipment, and... Mm, this report must be completed elsewhere, for there isn't much room here to write the full chronicling of the events.
-- **Porażka:** Worry not. To researchers, failure is like a shadow—one may not exist without it. Thus, all manner of failures are acceptable as long as they are used as building blocks to forge a path to a singular success.
+- **Pokonanie wroga:** Tłumienie zakończone.
+- **Własna śmierć:** Haa… Na świecie jest jeszcze… tyle… rzeczy, których jestem ciekaw…
+- **Udana próba:** Ujrzałem jasne rozwiązanie.
+- **Nieudana próba:** To chyba należałoby odłożyć jako długofalowy temat badawczy…
+- **Zwycięstwo:** Stłumione. Zdaje się jednak, że nieco się to przeciągnęło… do terminu złożenia raportu zostało niewiele czasu… Ach, chyba pora znów zarzucić przynętę na kolegów.
+- **Zwycięstwo EX CLEAR:** Należy odnotować znakomity wynik. Współdziałanie z noszonym sprzętem było wyborne, a także… hm, na tym marginesie brakuje miejsca, opiszę to porządnie gdzie indziej.
+- **Porażka:** Nic nie szkodzi. Porażka towarzyszy badaczowi jak cień. Jeśli tylko uda się choć raz odnieść sukces, można przyjąć dowolnie wiele porażek.
 
 ### 000 Południowa Sekcja 3 Stowarzyszenia Liu — Yi Sang
 Standard · Fikserzy, Stowarzyszenie Liu
@@ -1734,30 +1734,30 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Such bustle and busyness this place harbors... Haah, why is it that my fellows find it to be of great difficulty to leave me be in my room?
-- **Poranne powitanie:** To walk the streets and find so many pedestrians at such an early hour... quite the busy lives they must lead. Hm... though the blue sky under which I amble is but a facsimile, to behold it after long hours in the archives makes it a rather... unfamiliar activity.
-- **Popołudniowe powitanie:** At noon... I partake in a simple meal and ask how my Association fellows are faring. Yet the flow of their dialogue oft burns too rapidly for me to find the room to utter a word, it is... mm. It is my intent to familiarize myself further.
-- **Wieczorne powitanie:** At night, information obtained from the training grounds should be put to the test. Merely reading the texts is but a poor method by which one may learn the techniques of the Liu.
-- **Rozmowa 1:** Since I made the ascent the third Section, Thrice have I perused the books of the Association's archives. Were I to be granted volumes of other Sections, I may return them there following my perusal, pristine as though they had not once been removed from their rightful... Ahem. Worry not.
-- **Rozmowa 2:** The sword feels quite unfamiliar in my hand, as thus far I have primarily utilized punches(拳) and kicks(脚) as the means of battle. Knifehand(手刀) techniques learned in Section 4 may have been instrumental steps to familiarize oneself with the blade, one thinks.
-- **Rozmowa 3:** Hm... it seems that my dispatch would find me eastward; perhaps this should be an opportune time to learn of their training methods and combat techniques. Ah, please, do not speak of this to my Association fellows. I prefer not to hurt their feelings, be it not my intention or otherwise.
-- **Rozmowa po synchronizacji 1:** To put a crowd of enemies at bay by setting alight the air with the sword... Much doubt did I have in the abilities of the sword beyond dueling a single enemy; clearly, my thoughts were yet to have matured then.
-- **Rozmowa po synchronizacji 2:** It would be best to be in the vanguard, should I find myself on a battlefield. There, I shall have opportunities aplenty to make use of the techniques I have learned; I could be of great assistance to those who follow as I set the embers alight.
-- **Bezczynność:** Hm... so these are the fundamental forms of Liu South Section 3. I wonder what the weapons and forms of other branches have to offer?
-- **Synchronizacja:** It is unpleasant business to have noise compounded with bustle; I shall bring calm and silence to my presence.
-- **Wybór do składu:** An opportunity to test my sword.
-- **Wejście na etap:** To forge the flame itself.
-- **Wybór w walce:** Ah, be wary of the embers.
-- **Rozpoczęcie ataku:** Flamestrike sword.
-- **Przełamanie wroga:** Cremation...
+- **Pozyskanie Tożsamości:** Wciąż doprawdy nie sposób nie nazwać tego miejsca gwarnym… Haa, czemuż to koledzy nie chcą zostawić mnie w moim pokoju?
+- **Poranne powitanie:** Ileż ludzi wstaje tak wcześnie i zapełnia ulice; doprawdy, pracowicie żyją. Hm… Choć to czyste niebo jest sztucznie wytworzone, po wyjściu z czytelni, w której ślęczałem, wydaje mi się ono nader obce.
+- **Popołudniowe powitanie:** W południe… zwykle jem coś skromnego i pytam kolegów ze Stowarzyszenia, jak się mają. Tyle że rozmowa ludzi z naszego Stowarzyszenia płonie tak żywo, że trudno się do niej wtrącić, …hm. Staram się do tego przywyknąć.
+- **Wieczorne powitanie:** Nocą dobrze jest samemu wypróbować wiedzę zdobytą na placu ćwiczeń. Z samego druku, który przebiegło się wzrokiem, niełatwo przyswoić techniki Liu.
+- **Rozmowa 1:** Odkąd awansowałem do Sekcji 3, przeczytałem księgi z czytelni Stowarzyszenia chyba już trzy razy… Hm… Gdybym miał księgi innych sekcji, mógłbym je przeczytać i oddać tak czyste, jakby nikt ich nawet nie otwierał… Khm, nie. Proszę o tym zapomnieć…
+- **Rozmowa 2:** Skoro dotąd cały czas walczyłem pięściami i nogami, władanie mieczem jest dla mnie dość świeże. Teraz myślę, że cięcie dłonią, którego nauczyłem się w Sekcji 4, było może stopniem, by się z tym oswoić.
+- **Rozmowa 3:** Hm… Zdaje się, że zostanę oddelegowany na wschód. Byłoby ciekawie przy tej sposobności poznać tamtejszy trening i sposób walki. …Ach, czy zachowa pan to w tajemnicy przed kolegami ze Stowarzyszenia? Obawiam się, że zrobiłoby im się przykro…
+- **Rozmowa po synchronizacji 1:** Mierzyć się z wielką liczbą wrogów, paląc przestrzeń cięciami miecza… Nim sam spróbowałem, sądziłem, że szermierka skuteczna jest jedynie przeciw pojedynczemu przeciwnikowi. Myśl to była dość niedojrzała.
+- **Rozmowa po synchronizacji 2:** Skoro już stawać na froncie, to na czele. Najlepiej na pierwszej linii. Będzie więcej okazji, by wykorzystać nowo poznane techniki, a jeśli rozniecę żar, łatwiej będzie walczyć i towarzyszom, którzy pójdą za mną.
+- **Bezczynność:** Hmm… Więc to formy szermierki Południowej Sekcji 3 Liu. Zaczynam być ciekaw oręża i form innych oddziałów.
+- **Synchronizacja:** Gdy do gwaru dochodzi hałas, nie jest to przyjemne. Niechaj więc przy tej okazji zapanuje tu cisza.
+- **Wybór do składu:** Okazja, by to wypróbować.
+- **Wejście na etap:** Wykuję płomień.
+- **Wybór w walce:** Ach, proszę uważać na żar.
+- **Rozpoczęcie ataku:** Ogniste cięcie.
+- **Przełamanie wroga:** W pełnym rozkwicie.
 - **Przełamanie:** Hm…
-- **Pokonanie wroga:** ... like a blossom.
-- **Własna śmierć:** What a shame it is... that I... must depart this world... with the void of knowledge... so vast...
-- **Udana próba:** Thus reignited was the spark of resolution to this riddle.
-- **Nieudana próba:** Mm. This task must not have been of any critical significance...
-- **Zwycięstwo:** A manageable task, handled in the most practicable fashion. Yet, it is regrettable that it did not allow for much chance to spark new flames.
-- **Zwycięstwo EX CLEAR:** I regret not, the choice of taking the forefront of the assault; I have burned hotter than I ever have. This blade-form feels more familiar in the hand as well.
-- **Porażka:** Ah... an overreliance on text over practice, is it? I must expand my trainings. Should such failures continue, I shan't be selected for dispatches to different regions, let alone claim promotion to Section 2...
+- **Pokonanie wroga:** Zapłoń.
+- **Własna śmierć:** Że odchodzę… nie nauczywszy się więcej… to doprawdy… nie w smak…
+- **Udana próba:** Oto właściwy wzór zapłonu.
+- **Nieudana próba:** Hmm, to zapewne było coś zbędnego…
+- **Zwycięstwo:** Rzecz warta próby rozwiązana zgrabnie. Szkoda tylko, że było mało okazji, by rozniecić nowy żar.
+- **Zwycięstwo EX CLEAR:** Warto było wystąpić naprzód. Zapłonąłem goręcej niż kiedykolwiek. I ta szermierka zdaje się już leżeć mi w dłoni.
+- **Porażka:** Ach… Czyżbym ostatnio za bardzo polegał na samym druku? Należałoby zwiększyć ilość ćwiczeń. W ten sposób, nie mówiąc już o Sekcji 2, trudno będzie choćby marzyć o oddelegowaniu do innego regionu…
 
 ### 000 N Corp. E.G.O:: Złowieszcza Kula — Yi Sang
 Season 6: Zàng Huā Yín · Sprzęt E.G.O, N Corp.
@@ -1950,30 +1950,30 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** They would point and jeer at the rags splattered with the blood of fellowship. The fools; only I can grasp the highest degree of tragedy upon this earth.
-- **Poranne powitanie:** Rays of the risen sun prickle my skin. I prefer the moon, the light of which is but a reflection softened. Quite the fitting preference for me, who rains fire by striking my comrades, is it not?
-- **Popołudniowe powitanie:** I do not partake in midday meals. Its absence does not affect me much, and the bloodsteeped scent, I must say, makes it rather unsavory.
-- **Wieczorne powitanie:** ... Ah, you've seen me. Pretend you have seen nothing here, and pass on by. The Director has disallowed me from partaking in studies regarding E.G.O; I thought to use the nocturnal umbra to sift through their research material.
-- **Rozmowa 1:** Ahh... you would like to know more of my old wounds? Yet my memories have all but scattered away now, for I have not deigned to recall it in some time. My fellows have, save for one, all turned from— Thus, I have worked with N Corp. to establish this new League of the Nine, for they understand the technology that deserves to harbor my value. ... Is aught odd about this assessment?
-- **Rozmowa 2:** This E.G.O was simply bestowed upon me by the Director, the choice hardly mine. Does your reason truly dictate that I would have readily accepted the manner of occupation that has me shooting my own comrades to fire at our foes? ... It does? Then it must have been... but a Corrosion.
-- **Rozmowa 3:** One needn't lament for those who are dying. Once we discover the... it shall all... in the end. My fellow and I are toiling incessantly for it; thus, even the comrades whom I have pierced shall soon...
-- **Rozmowa po synchronizacji 1:** Obsidian shards of blood shatter with echoes of glass; the perforating bullet scatters to a thousand pellets to bore into them all. Thus worthy has it become, the sacrifice of my comrades... no, I can scarcely recall if they were comrades of mine at all!
-- **Rozmowa po synchronizacji 2:** It whispers to me incessantly, the voice of the rifle, or the ragged cloak... that I am to aim not for my enemies, but for those who still remember love. Destroy it, fire, I shall fi— ... Remind me, where was I?
-- **Bezczynność:** Hold the pendant in sight I may, but I shan't ever peer into it. A fellow of mine has once spoken thusly to me—*too late, too late*...
-- **Synchronizacja:** Are we to embark on a mission? How many shall accompany us? Mm. I ask, for I must count my bullets ere it begins.
-- **Wybór do składu:** I am preoccupied.
-- **Wejście na etap:** They will shiver with frisson.
-- **Wybór w walce:** Heh heh... mm. Forget you heard the laughter. What is your business here?
-- **Rozpoczęcie ataku:** To pierce and scatter.
-- **Przełamanie wroga:** Become a porous thing—
-- **Przełamanie:** ... Oh.
-- **Pokonanie wroga:** Thus, you sink into a bottomless slumber.
-- **Własna śmierć:** The heart that wished to die... has finally found a knife.
-- **Udana próba:** Behold, for it has transpired exactly as I had planned.
-- **Nieudana próba:** ... In my defense, this is not my area of expertise.
-- **Zwycięstwo:** Hm, the desired purpose has been accomplished; this will suffice. Our return journey should be quite comfortable, given the reduced population of our team. Wouldn't you agree?
-- **Zwycięstwo EX CLEAR:** This taste of salt—ah, blood of my departed comrade must have splattered there. Hmh... so, this is how it tastes.
-- **Porażka:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
+- **Pozyskanie Tożsamości:** Wytykają palcami łachmany zbroczone krwią druhów? Głupcy. Najwyższą tragedię na tej ziemi tylko ja jeden mogę odczuć do głębi.
+- **Poranne powitanie:** Światło wschodzącego słońca nieco mnie kłuje. Wolę księżyc. Odbite, przygaszone światło pasuje do mnie. Czyż nie licuje ze mną, który strzela, przeszywając towarzyszy?
+- **Popołudniowe powitanie:** Obiadów nie jadam. Opuszczenie jednego niewiele mi szkodzi, a przylgnęła do mnie lepka woń krwi, dość odrażająca.
+- **Wieczorne powitanie:** …Przyłapano mnie? Proszę udać, że pan nic nie widział. Pani dyrektor nie pozwala mi badać E.G.O, więc pod osłoną nocy chciałem choć przejrzeć materiały.
+- **Rozmowa 1:** Haa… Pyta pan o dawne bóle? Nie chciałem ich wspominać, więc pamięć się rozpierzchła. Hm, wszyscy moi druhowie prócz jednego odwrócili się… a ja z N Corp., które docenia technikę zdolną pomieścić moją wartość, wyniosłem to Nowe Koło Dziewięciu. …Coś tu jest nie tak?
+- **Rozmowa 2:** To E.G.O po prostu nadała mi pani dyrektor. Wyboru nie miałem. Czy pan sądzi, że z ochotą przyjąłem strzelanie przez ciała towarzyszy? …Tak to wyglądało? W takim razie to… Korozja, zapewne.
+- **Rozmowa 3:** Nie ma co żałować umierających. …Kiedy znajdziemy, i tak … Mój druh i ja trudzimy się dla tego, więc wkrótce i towarzysze, których przeszyłem…
+- **Rozmowa po synchronizacji 1:** Czarne odłamki krwi rozpękną się z brzękiem. Kula, co przeszyła, rozdzieli się na wiele i wgryzie we wszystkich. Tak ofiara towarzyszy nabrała wartości, nie… dziś już nie pamiętam nawet, czy od początku byli towarzyszami!
+- **Rozmowa po synchronizacji 2:** Ta broń czy te łachmany… szepczą do mnie bez ustanku. Nie celuj we wrogów, celuj w tych, którzy pamiętają miłość. Zniszcz to, strzelaj, strze… …Na czym to ja skończyłem?
+- **Bezczynność:** Wyjmuję medalion, lecz za nic nie chcę go otworzyć. Druh mi mówił. Za późno, za późno…
+- **Synchronizacja:** Wyruszamy na misję? Ilu towarzyszy idzie z nami? Hm, pytam, bo muszę policzyć kule.
+- **Wybór do składu:** Mam zajęcie.
+- **Wejście na etap:** Przejdzie ich dreszcz.
+- **Wybór w walce:** He, he… Hm, proszę zapomnieć o tym śmiechu. Cóż za sprawa?
+- **Rozpoczęcie ataku:** Przeszyć i rozproszyć.
+- **Przełamanie wroga:** Niech będzie z ciebie sito-
+- **Przełamanie:** …Ojej.
+- **Pokonanie wroga:** Zapadasz wreszcie w głęboki sen?
+- **Własna śmierć:** Serce, które pragnęło śmierci… nareszcie znalazło nóż?
+- **Udana próba:** Proszę spojrzeć, czyż nie poszło tak, jak zaplanowałem?
+- **Nieudana próba:** …Ściśle biorąc, to nie moja dziedzina.
+- **Zwycięstwo:** Hm, to wystarczy. Zamierzony cel zdaje się osiągnięty. W drodze powrotnej nie będzie tłoku, wygodnie będzie. Nie sądzi pan?
+- **Zwycięstwo EX CLEAR:** W ustach czuję słony smak… Ach, to krew towarzysza, który się rozprysnął. Hm… a więc taki ma smak.
+- **Porażka:** Tsk… Trzeba szybko uciekać. Hm, w sam raz przybyli ci, którzy osłonią odwrót. Proszę, za mną!
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Wu — Yi Sang
 Season 6: Zàng Huā Yín [Wiosenne Szlify] · Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp.
@@ -2237,32 +2237,32 @@ Nakłada następujący efekt na 1 sojusznika z najwyższym Maks. HP
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** His Majesty's Hongyuan converges with your vision for Hongyuan at its culmination, young Miss. I intend to realize your dream that has failed to bloom, though his path be riddled with bloodshed. Thus, young Miss... please... never forgive this wretched guard of yours.
-- **Poranne powitanie:** Dawn breaks, and beyond the scarlet gates of Nuanxiangwu does the light shimmer. I can hardly avert my eyes from it every morn, for its radiance is too much like the young Miss.
-- **Popołudniowe powitanie:** Now is the time when young Miss would give me a repression Bolus to suppress the powers of a Heishou. Not once did I ingest it since I returned as an Adept following the loss of my master... yet something arrests my suspiration, as though to suggest a congestion of my trachea.
-- **Wieczorne powitanie:** Silent are the nights of Daguanyuan under His Majesty's rule. Welcome do I the peace, yet the oddity of such a muted world troubles my heart deeply.
-- **Rozmowa 1:** My resentment for Lord Hong Lu simmers still. Yet... neither myself nor young Miss knew of the horrid truth that revealed itself as the Xianhuang Worm. Though he deigned not to inform us of that in advance, what blame can I impart on a man who was once an enemy of ours?
-- **Rozmowa 2:** I ruminate and ruminate upon the fragments of the incident to learn of what I could have done that the young Miss might have lived. A fruitless effort, indeed. Regrets and fleeing to the past cannot bring back the dead. Even still... this contemplation refuses to die.
-- **Rozmowa 3:** I am not... *wearing* armor. The Wu Bolus has mutated my flesh... an exoskeleton of some kind has grown over me like a layer of barding.
-- **Rozmowa po synchronizacji 1:** Well-known are the mighty bovine horns; yet, in protracted battles on open plains, one must learn to put their faith in steeds. Give us enough distance to gallop on, and the acceleration of our hoofbeats shall change the very outcome of war.
-- **Rozmowa po synchronizacji 2:** Thus, the flame of war burns in Hongyuan. To let slip the lessons of the rotten and the festering, to forget the kindness of his ideality, is what has started the fire. His Majesty promises Hongyuan's rectification, yet... hard do I find to harbor trust in one bereft of faith in humanity, one who sees naught but evil in the nature of men.
-- **Bezczynność:** ... If today is to be respite in its entirety, I will remain in Nuanxiangwu. Come thither, if you have any need of me.
-- **Synchronizacja:** Ride, beating of hooves. Rise, grains of sand. Ring, cries of war. Rest, for your flight shall meet a dead end. Thus I felled the rogue rebel as His Majesty has commanded—then, Hongyuan, march on... without fear.
-- **Wybór do składu:** Adept of Wu, Heishou Yi Sang. That is all.
-- **Wejście na etap:** Ichargethroughtheparabolicstraightline.
-- **Wybór w walce:** Let us return to the task at hand(閑話休題). Obsess not over the individual; avert your focus toward the battlefield.
-- **Rozpoczęcie ataku:** A single cavalry carries the might of a thousand men...! (一騎當千)
-- **Przełamanie wroga:** Open wide with the heart unburdened...
-- **Przełamanie:** ... Twisted.
-- **Pokonanie wroga:** ... and let the gale guide your trampling.
-- **Własna śmierć:** Swift were my hooves... They brought me to you before my time, young Miss...
-- **Udana próba:** The steed marches forth.
-- **Nieudana próba:** ... I simply did not wish to trot. That is all.
-- **Zwycięstwo:** Cometh the victorious news, yet the elation is not for steeds; calibrate your happiness. For we shall be deployed to another battlefield ere long.
-- **Zwycięstwo EX CLEAR:** One of many cycles is now broken. The Hongyuan you had dreamed of, young Miss... a land where its inhabitants may thrive without fear is a step nearer to fruition. So, upon the day of our reunion, do exercise generosity and hold a banquet for me. I gallop on endlessly through bloodsplattered fields for that singular goal.
-- **Porażka:** ... The efforts have failed to bear fruit. It will take far too many years to reach the young Miss's ideal. I shall hold until His Majesty makes the next move. There lies too much fear in my heart to gallop on alone.
+- **Pozyskanie Tożsamości:** Hongyuan, którego pragnie Władca, i Hongyuan, którego pragnęła panienka, stykają się, choćby na samym końcu. Nawet jeśli ta droga usiana jest krwią… spełnię za panienkę marzenie, które nie zdążyło rozkwitnąć. Dlatego, panienko… temu nędznemu strażnikowi… proszę nigdy nie wybaczać.
+- **Poranne powitanie:** O świcie za szkarłatną bramą Nuanxiangwu faluje światło. Tak bardzo przypomina panienkę, że co rano trudno mi oderwać od niego wzrok.
+- **Popołudniowe powitanie:** Zbliża się godzina, o której zażywałem pigułkę tłumiącą moc Heishou, zawsze podawaną przez panienkę. Odkąd straciłem panią i wróciłem jako Przodownik, nie wziąłem jej do ust… a jednak o tej porze wciąż zamiera mi oddech, jakby coś utkwiło w gardle.
+- **Wieczorne powitanie:** Noce w Daguanyuan pod rządami Władcy są bezgłośne. Rad jestem temu spokojowi, lecz tak cichy świat jest dziwny i niepokoi mi serce.
+- **Rozmowa 1:** Nie wycofałem bynajmniej żalu do pana Hong Lu. Tyle że… Nieśmiertelny Robak. O tym podłym spisku nie wiedziałem ani ja, ani panienka. Choćby nam o nim nie powiedział, czyż można winić za to mężczyznę, który był naszym wrogiem?
+- **Rozmowa 2:** Przeżuwam odłamki myśli: co powinienem był uczynić, by panienka żyła. Wiem, rzecz jasna, że to daremne. Choćby uciec w przeszłość i żałować, umarli nie wracają. A jednak… nie umiem zdusić tych skojarzeń.
+- **Rozmowa 3:** Tej zbroi… nie wkładam. To tylko moja skóra, przemieniona przez pigułkę Wu… Słuszniej rzec, że wyrosła na mnie twarda okrywa, niczym pancerz.
+- **Rozmowa po synchronizacji 1:** Wiem, że bycze rogi są mocne, lecz długą bitwę na otwartym szlaku słuszniej powierzyć rączym koniom. Byle starczyło miejsca na galop, a losy bitwy rozstrzygną się niechybnie pod kopytami rozpędzonych koni.
+- **Rozmowa po synchronizacji 2:** Wojenna pożoga wreszcie ogarnia Hongyuan. Zapewne dlatego, że zapomniano o zgniliźnie i ropie, a porzucono dobry ideał. Władca ogłasza, że naprawi Hongyuan, lecz czy mogę ufać komuś, kto nie ufa ludziom i twierdzi, że ich natura jest zła?
+- **Bezczynność:** …Jeśli dziś ma być dzień odpoczynku, będę czekał w Nuanxiangwu. Gdyby Kierownik miał sprawę, niech się tam pofatyguje.
+- **Synchronizacja:** Niech dudnią kopyta. Niech wzbija się piach. Niech niesie się echo okrzyków. Niech to będzie przesmyk bez ucieczki. Wedle słowa Władcy ściąłem buntownika o złym sercu. Niechże więc Hongyuan… idzie naprzód bez strachu.
+- **Wybór do składu:** Wataha Heishou - Przodownik Gałęzi Wu. To cały Yi Sang.
+- **Wejście na etap:** Pognamprostopozakrzywionejprostej.
+- **Wybór w walce:** Dość czczej gadaniny. Nie zaprzątajcie sobie głowy jednostką. Skupcie się na polu bitwy.
+- **Rozpoczęcie ataku:** Jeden jeździec za tysiąc…!
+- **Przełamanie wroga:** Śmiało, na oścież…
+- **Przełamanie:** …Zwichnąłem?
+- **Pokonanie wroga:** …Tratuj, dokąd wiatr poniesie.
+- **Własna śmierć:** Zbyt rączy… był mój krok… przybyłem… za wcześnie…
+- **Udana próba:** Oto marsz konia.
+- **Nieudana próba:** …Nie chciało mi się iść. Ot, i wszystko.
+- **Zwycięstwo:** Rozbrzmiała wieść o zwycięstwie. Mimo to, konie, zapomnijcie o radości. Oszczędzajcie uciechę. Władca zaraz wskaże nam kolejne pole bitwy.
+- **Zwycięstwo EX CLEAR:** Wreszcie zerwałem jedną z uprzęży. Hongyuan, w którym można iść naprzód bez strachu, to wymarzone przez panienkę, jest o krok bliżej. Tak więc… w dniu, gdy się znów spotkamy, niechaj panienka hojnie sypnie srebrem i dla mnie. Tylko dla tego pędzę bez wytchnienia, cały zbroczony krwią.
+- **Porażka:** …Nie przyniosło to owoców? Przy takim obrocie nie sposób zgadnąć, ile lat trzeba, by sięgnąć ideału panienki. Poczekam na ruch Władcy. Na razie nie mam śmiałości pędzić dalej.
 
-### 000 Dom Pająków: Piastun ze Wskaziciela — Yi Sang
+### 000 Dom Pająków: Ojciec Wskaziciela — Yi Sang
 Season 7: Kumo no ito · oti on akA · Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków
 
 | Parametr                  | Wartość bazowa                                                        |

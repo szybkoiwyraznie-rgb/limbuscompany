@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Zostało już naprawdę niewiele.",
+      "kr_sha256": "db0b7eadd062c4810a4563d5703c84cc5cf6f5511bc6dc6a719ebfc103236fb8",
+      "en_sha256": "94b15eb9e16f182cbb97e3cc226fab44d929884e88134444f1bdd7a85cf080fd"
+    },
+    "dataList[id=1].content": {
+      "pl": "W czasie gdy mówię, odpadło dwóch kandydatów, jeden po drugim!",
+      "kr_sha256": "0a46a9159ae6489c4b5f4b634aa7c28e8470eefb75f2a787d7465707a57b9fff",
+      "en_sha256": "2bbec80f01477c653b2207a9da7449225520f85b65c57c189901d9df951214ed"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ledwie kandydat rodu Wang stracił monety, kandydat rodu Shi z miejsca rozbił mu głowę. Polegli razem, cóż za widowisko!",
+      "kr_sha256": "df23385d59201bb266dc45941e6aa876a4dc3981f4d854ba119123401883ee4c",
+      "en_sha256": "adbde2daa6f825b4f570e840aae4eae4a9bf2476c0e372953115646bf0a7b445"
+    },
+    "dataList[id=3].content": {
+      "pl": "A na pierwszym miejscu wciąż… Jia Qiu z rodu Jia!",
+      "kr_sha256": "53e77f6c4d0c48f5cbdf545a4eb9ab73abfd81e5be40ade44064891d6a69fd76",
+      "en_sha256": "b7b79424fd620cbb60b485cdcc051d4c1e54afc26f8559975c40042aa752a7e8"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tam jest, łapać!",
+      "kr_sha256": "db55d2ecf58e286870ff2a48f5912b625731a603cf302e191b93c738acd14841",
+      "en_sha256": "8c5561e89f50b70b1ca4ca6b0b4eaa9ede26c7f8823c6cd4b0d6ca7528555c95"
+    },
+    "dataList[id=5].content": {
+      "pl": "K-kto to? Czy to nie ktoś z rodu Jia…?",
+      "kr_sha256": "1ebc554f61e2943749e0e6dd4f786011e8336131dbadda5385d538b4bf6fd05a",
+      "en_sha256": "5558c2fea11c9f2d9459c4c3dffd0cf9fd0d5a68cda1093cada58340efffdf81"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jia Qiu i tak nie damy rady, to chociaż Jia Baoyu dorwijmy!",
+      "kr_sha256": "847bed89edd30a7e8e454aca1c32cf0aed87fc035eec114598a5fe831e406873",
+      "en_sha256": "50c6116cee54ed33b8a275a4c29218dff6ec1fc66008294a58997b35c8265b38"
+    }
+  }
+}
