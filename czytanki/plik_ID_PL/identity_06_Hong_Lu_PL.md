@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -23,33 +23,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                      | Sezon                              | Grzech wyróżniony | Tagi                                      | Słowa kluczowe         |
-| -------: | --------------------------------------------- | ---------------------------------- | ----------------- | ----------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                                 | Standard                           | Pycha             | Limbus Company, LCB                       | Zatonięcie, Rozerwanie |
-|       00 | Wakashu Klanu Kurokumo                        | Standard                           | Żądza             | Syndykat, Klan Kurokumo                   | Krwawienie             |
-|      000 | Szef gangu Tingtang                           | Season 1: Orientation              | Zazdrość          | Syndykat, Zaułki, Gang Tingtang           | Krwawienie             |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        | Standard                           | Przygnębienie     | Fikserzy, Stowarzyszenie Liu              | Oparzenie              |
-|      000 | Pracownik ekscyzji 3. klasy K Corp.           | Season 2: Reminiscence             | Obżar.            | K Corp.                                   | Rozerwanie             |
-|       00 | Agent porządkowy 2. poziomu W Corp.           | Standard                           | Pycha             | W Corp.                                   | Rozerwanie, Ładunek    |
-|       00 | Fikser Biura Hak                              | Walpurgisnacht - I                 | Żądza             | Fikserzy, Zaułki, Biuro Hak               | Krwawienie             |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      | Standard                           | Lenistwo          | Fikserzy, Stowarzyszenie Dieci            | Zatonięcie             |
-|      000 | Jurodiwy z Dystryktu 20                       | Season 4: Clear All Cathy [Czas    | Przygnębienie     | Syndykat, Jurodiwi                        | Drżenie                |
-|          |                                               |   Zabijania Czasu]                 |                   |                                           |                        |
-|       00 | Fikser Biura Łowców Kłów                      | Season 5: Oblivion                 | Obżar.            | Fikserzy, Biuro Łowców Kłów               | Rozerwanie             |
-|      000 | Szef Biura Kropka                             | Walpurgisnacht - V                 | Lenistwo          | Fikserzy, Biuro Kropka                    | Oddech                 |
-|      000 | Zespół Reniferów 4. Stada R Corp.             | Standard                           | Obżar.            | R Corp.                                   | Ładunek, Zatonięcie    |
-|      000 | Władca Hongyuan                               | Season 6: Zàng Huā Yín             | Przygnębienie     | H Corp., Ród Jia                          | Rozerwanie, Oddech     |
-|      000 | Dom Pająków: Piastun z Serdecznego Palca      | Season 7: Kumo no ito · oti on akA | Pycha             | Mechaniczny Amalgamat, Palce, Maestro,    | Krwawienie, Ładunek    |
-|          |                                               |                                    |                   |   Korporyzm, Serdeczny Palec, Dom Pająków |                        |
-|      000 | Łowca zbiegów S Corp.                         | Season 7: Kumo no ito · oti on akA | Obżar.            | Fikserzy, S Corp.                         | Krwawienie, Oddech     |
-|          |                                               |   [Pamięć Doświadczeń]             |                   |                                           |                        |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        | Standard                           | Przygnębienie     | Fikserzy, Stowarzyszenie Cinq             | Oddech, Oparzenie      |
-|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro | Season 8: Punctum                  | Przygnębienie     | Le Noir, Sisyphe                          | Ładunek, Drżenie       |
+| Rzadkość | Identity                                      | Sezon                                                   | Grzech wyróżniony | Słowa kluczowe         |
+| -------: | --------------------------------------------- | ------------------------------------------------------- | ----------------- | ---------------------- |
+|        0 | Grzesznik LCB                                 | Standard                                                | Pycha             | Zatonięcie, Rozerwanie |
+|       00 | Wakashu Klanu Kurokumo                        | Standard                                                | Żądza             | Krwawienie             |
+|      000 | Szef gangu Tingtang                           | Season 1: Orientation                                   | Zazdrość          | Krwawienie             |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        | Standard                                                | Przygnębienie     | Oparzenie              |
+|      000 | Pracownik ekscyzji 3. klasy K Corp.           | Season 2: Reminiscence                                  | Obżar.            | Rozerwanie             |
+|       00 | Agent porządkowy 2. poziomu W Corp.           | Standard                                                | Pycha             | Rozerwanie, Ładunek    |
+|       00 | Fikser Biura Hak                              | Walpurgisnacht - I                                      | Żądza             | Krwawienie             |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      | Standard                                                | Lenistwo          | Zatonięcie             |
+|      000 | Jurodiwy z Dystryktu 20                       | Season 4: Clear All Cathy [Czas Zabijania Czasu]        | Przygnębienie     | Drżenie                |
+|       00 | Fikser Biura Łowców Kłów                      | Season 5: Oblivion                                      | Obżar.            | Rozerwanie             |
+|      000 | Szef Biura Kropka                             | Walpurgisnacht - V                                      | Lenistwo          | Oddech                 |
+|      000 | Zespół Reniferów 4. Stada R Corp.             | Standard                                                | Obżar.            | Ładunek, Zatonięcie    |
+|      000 | Władca Hongyuan                               | Season 6: Zàng Huā Yín                                  | Przygnębienie     | Rozerwanie, Oddech     |
+|      000 | Dom Pająków: Piastun z Serdecznego Palca      | Season 7: Kumo no ito · oti on akA                      | Pycha             | Krwawienie, Ładunek    |
+|      000 | Łowca zbiegów S Corp.                         | Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń] | Obżar.            | Krwawienie, Oddech     |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        | Standard                                                | Przygnębienie     | Oddech, Oparzenie      |
+|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro | Season 8: Punctum                                       | Przygnębienie     | Ładunek, Drżenie       |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Hong Lu
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -61,7 +58,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Zatonięcie, Rozerwanie                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -154,7 +150,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 - **Porażka:** Tak bywa, prawda? Głowa do góry~
 
 ### 00 Wakashu Klanu Kurokumo — Hong Lu
-Standard
+Standard · Syndykat, Klan Kurokumo
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -166,7 +162,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -261,7 +256,7 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 - **Porażka:** Ostrze chyba trochę się stępiło~
 
 ### 000 Szef gangu Tingtang — Hong Lu
-Season 1: Orientation
+Season 1: Orientation · Syndykat, Zaułki, Gang Tingtang
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -273,7 +268,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Syndykat, Zaułki, Gang Tingtang                                       |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -377,7 +371,7 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 - **Porażka:** To… niemożliwe~?
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Liu — Hong Lu
-Standard
+Standard · Fikserzy, Stowarzyszenie Liu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -389,7 +383,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230406                                                              |
 
@@ -484,7 +477,7 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 - **Porażka:** No, chodźmy na herbatę. Czasem tak bywa, prawda?
 
 ### 000 Pracownik ekscyzji 3. klasy K Corp. — Hong Lu
-Season 2: Reminiscence
+Season 2: Reminiscence · K Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -496,7 +489,6 @@ Season 2: Reminiscence
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | K Corp.                                                               |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230629                                                              |
 
@@ -605,7 +597,7 @@ Na początku walki daje 2 Ampułki K Corp. 1 Sojusznikowi z najniższym procente
 - **Porażka:** Ojej… Chyba jednak trzeba było wezwać posiłki.
 
 ### 00 Agent porządkowy 2. poziomu W Corp. — Hong Lu
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -617,7 +609,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Rozerwanie, Ładunek                                                   |
 | Data aktualizacji         | 20230824                                                              |
 
@@ -734,7 +725,7 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 - **Porażka:** Tym razem pasażerowie trochę za bardzo szaleli…
 
 ### 00 Fikser Biura Hak — Hong Lu
-Walpurgisnacht - I
+Walpurgisnacht - I · Fikserzy, Zaułki, Biuro Hak
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -746,7 +737,6 @@ Walpurgisnacht - I
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Zaułki, Biuro Hak                                           |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20231026                                                              |
 
@@ -860,7 +850,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 - **Porażka:** Co…? Fikserowi wręcz trudniej zabijać ludzi…? Oszukali mnie…
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Hong Lu
-Standard
+Standard · Fikserzy, Stowarzyszenie Dieci
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -872,7 +862,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Stowarzyszenie Dieci                                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240125                                                              |
 
@@ -988,7 +977,7 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na 
 - **Porażka:** Może trzeba się było uczyć wszystkiego po trochu… Chyba nie powinienem tak bardzo zatapiać się w jednym temacie.
 
 ### 000 Jurodiwy z Dystryktu 20 — Hong Lu
-Season 4: Clear All Cathy [Czas Zabijania Czasu]
+Season 4: Clear All Cathy [Czas Zabijania Czasu] · Syndykat, Jurodiwi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1000,7 +989,6 @@ Season 4: Clear All Cathy [Czas Zabijania Czasu]
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Syndykat, Jurodiwi                                                    |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240613                                                              |
 
@@ -1123,7 +1111,7 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Drżenia] efektami
 - **Porażka:** No cóż… Nic się nie stało. Jurodiwi lepiej znają porażki niż zwycięstwa. Za to, by odnieść wielkie zwycięstwo, próbujemy uparcie, raz za razem!
 
 ### 00 Fikser Biura Łowców Kłów — Hong Lu
-Season 5: Oblivion
+Season 5: Oblivion · Fikserzy, Biuro Łowców Kłów
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1135,7 +1123,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Biuro Łowców Kłów                                           |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20241017                                                              |
 
@@ -1260,7 +1247,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozerwanie], nakłada
 - **Porażka:** Ha ha... we lost, huh? For all that big talk I did... it's a bit embarrassing. But next time, I'll...
 
 ### 000 Szef Biura Kropka — Hong Lu
-Walpurgisnacht - V
+Walpurgisnacht - V · Fikserzy, Biuro Kropka
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1272,7 +1259,6 @@ Walpurgisnacht - V
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Biuro Kropka                                                |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20250109                                                              |
 
@@ -1557,7 +1543,7 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 - **Porażka:** Abort contract. Everyone, fall back! What's that in your hand? Oh. Like I said, we can always buy new guns. Just discard it, it'll only slow you down.
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Hong Lu
-Standard
+Standard · R Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1569,7 +1555,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Zatonięcie                                                   |
 | Data aktualizacji         | 20250430                                                              |
 
@@ -1738,7 +1723,7 @@ Gdy 1 Sojusznik z najwyższym [Ładunek] użyje podstawowej Umiejętności ataku
 - **Porażka:** Huh? No headache...? And... am I back at the Hatchery...? Looks like 'I' failed the mission, huh?
 
 ### 000 Władca Hongyuan — Hong Lu
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · H Corp., Ród Jia
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1750,7 +1735,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | H Corp., Ród Jia                                                      |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250814                                                              |
 
@@ -2013,21 +1997,20 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 - **Porażka:** When has the first attempt ever perfected anything? Never, not once since I departed Daguanyuan. I need only bleed and struggle until it is over. ... I have more than enough venom to see it through, after all.
 
 ### 000 Dom Pająków: Piastun z Serdecznego Palca — Hong Lu
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Mechaniczny Amalgamat, Palce, Maestro, Korporyzm, Serdeczny Palec, Dom Pająków
 
-| Parametr                  | Wartość bazowa                                                                 |
-| ------------------------- | ------------------------------------------------------------------------------ |
-| Rzadkość                  | 000                                                                            |
-| Sezon                     | Season 7: Kumo no ito · oti on akA                                             |
-| HP                        | 66 (+3,03 za poziom)                                                           |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                          |
-| Poziom obrony             | poziom +2                                                                      |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza)          |
-| Progi Przełamania (HP)    | 50%                                                                            |
-| Grzech wyróżniony         | Pycha                                                                          |
-| Tagi                      | Mechaniczny Amalgamat, Palce, Maestro, Korporyzm, Serdeczny Palec, Dom Pająków |
-| Słowa kluczowe            | Krwawienie, Ładunek                                                            |
-| Data aktualizacji         | 20260402                                                                       |
+| Parametr                  | Wartość bazowa                                                        |
+| ------------------------- | --------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                   |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
+| HP                        | 66 (+3,03 za poziom)                                                  |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                 |
+| Poziom obrony             | poziom +2                                                             |
+| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
+| Progi Przełamania (HP)    | 50%                                                                   |
+| Grzech wyróżniony         | Pycha                                                                 |
+| Słowa kluczowe            | Krwawienie, Ładunek                                                   |
+| Data aktualizacji         | 20260402                                                              |
 
 #### Umiejętność 1 (×3): Rozbiór
 
@@ -2439,7 +2422,7 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 - **Porażka:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
 
 ### 000 Łowca zbiegów S Corp. — Hong Lu
-Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
+Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń] · Fikserzy, S Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2451,7 +2434,6 @@ Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, S Corp.                                                     |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20260611                                                              |
 
@@ -2637,7 +2619,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 - **Porażka:** Oh, my... There they go, scattering like beans again. Hmm... We can't afford to waste too much time in a District controlled by another Wing. Shall we withdraw before the venture turns sour? As for the Nobis who have escaped here... Well, other Ch'unokkuns should come hunting for them if they're slaves worth their rope.
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Hong Lu
-Standard
+Standard · Fikserzy, Stowarzyszenie Cinq
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2649,7 +2631,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech, Oparzenie                                                     |
 | Data aktualizacji         | 20260820                                                              |
 
@@ -2855,7 +2836,7 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Opa
 - **Porażka:** I'm sorry. I hadn't imagined the request could fail... Yes, of course. I'll cover the failure compensation in full. It's just that... I simply can't understand what a person of such skill is doing in a place like this... Oh, I... never mind what I said!
 
 ### 000 Haute Couture:: Radiowęzeł Le Noir, 3. piętro — Hong Lu
-Season 8: Punctum
+Season 8: Punctum · Le Noir, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2867,7 +2848,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 45%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20261029                                                              |
 

@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -59,7 +59,7 @@ na początku tury, przy HP niższym niż 25%, odzyskuje 15 HP i zyskuje 2 [Ochro
 gdy ten efekt się uruchomi, nakłada +2 [Wydajność Spadku Poczytalności] na 1 innego losowego sojusznika i 1 losowego wroga
 
 ### Mydlenie Oczu
-ZAYIN · Season 1: Orientation
+ZAYIN · Złote Jabłko · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -115,7 +115,7 @@ Moneta 1: [Przy Trafieniu] nakłada 6 [Czerwie]
 przy trafieniu nakłada 5 [Czerwie] z szansą (Rezonans Absolutny Obżarstwa x 8)%
 
 ### Latarnia
-TETH · Standard
+TETH · Wróżkowa Latarnia · Standard
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -159,7 +159,7 @@ Moneta 1: [Trafienie Awersem] Nakłada 5 Rozerwania
 po pokonaniu wroga posiadającego [Rozerwanie], odzyskuje HP równe (Rezonans Absolutny Obżarstwa)% Maks. HP.
 
 ### AEDD
-HE · Season 2: Reminiscence
+HE · Skolopendra Porażająca · Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -212,7 +212,7 @@ Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu] i +7 Licznika [Ład
 przy trafieniu Orłem zużywa 2 Licznika [Ładunek], by nakładać +1 Licznika [Ładunek] na sojusznika posiadającego [Ładunek] z najniższym Licznikiem [Ładunek]
 
 ### Ogród Cierni
-WAW · Season 3: Bon Voyage
+WAW · Znak Róż · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -284,7 +284,7 @@ na początku tury nakłada 2 Siły [Rozerwanie] na 1 losowego wroga.(w walkach s
 jeżeli wywołano Rezonans Absolutny, na początku walki nakłada 2 Siły [Rozerwanie] na wszystkich wrogów.
 
 ### Minione Dni
-TETH · Season 4: Clear All Cathy
+TETH · Portret Pewnego Dnia · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -343,7 +343,7 @@ dodatkowo zyskuje 1 zasobu za każde 5 (Siła [Zatonięcie] celu + Licznik) (mak
 (jeżeli najmniej posiadanych Atrybutów E.G.O jest 2 lub więcej, zyskuje losowo zasób 1 z nich)
 
 ### Uroczysta Żałoba
-HE · Walpurgisnacht - IV
+HE · Pogrzeb Martwych Motyli · Walpurgisnacht - IV
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -430,7 +430,7 @@ na koniec tury, jeżeli ta jednostka ma negatywny efekt, następnej tury zyskuje
 przy atakowaniu celów w panice lub w erosji E.G.O, zadaje +15% obrażeń
 
 ### Świąteczny Koszmar
-HE · Season 5: Oblivion [Cud w Dystrykcie 20]
+HE · Przytulne Łóżko · Season 5: Oblivion [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -510,7 +510,7 @@ na początku walki nakłada na wszystkich wrogów po 1 [Spadek Poziomu Ataku] lu
 - nie kumuluje się z Prezentami E.G.O o tym samym efekcie.
 
 ### Nieolśniewająca Chwała
-WAW · Collaboration - Limited
+WAW · Młynar · Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -709,7 +709,7 @@ zyskuje [Człowiek w Pochwie] przy spełnieniu jednego z poniższych warunków
 na początku tury, jeżeli ta jednostka jest Przełamana przez obrażenia i ma 40+ [Człowiek w Pochwie], na czas tej tury ustala wartość wszystkich jej Odporności na 2 i zdejmuje z siebie Przełamanie (1 raz na walkę; z wyłączeniem wymuszonego Przełamania)
 
 ### Zameldowanie
-TETH · Season 7: Kumo no ito · oti on akA
+TETH · Kqe-1j-23 · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Gregor*
 

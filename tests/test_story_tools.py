@@ -250,13 +250,16 @@ class StoryToolsTests(unittest.TestCase):
         self.assertIn("### 00 Synthetic Office en — Hero en", text)
         self.assertIn("| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 |", text)
         self.assertIn("Slash ×0,5 (Endured)", text)
-        # przydział w grze bezpośrednio pod tytułem profilu (E-121)
-        self.assertIn("### 00 Synthetic Office en — Hero en\nWalpurgisnacht - IV\n", text)
+        # przydział w grze i tagi bezpośrednio pod tytułem profilu (E-121, E-131)
+        self.assertIn("### 00 Synthetic Office en — Hero en\n"
+                      "Walpurgisnacht - IV · The Fingers, Synth Office, Q Corp.\n", text)
         self.assertIn("| Sezon | Walpurgisnacht - IV |", text)
-        # tagi jak w grze: unitKeywordList + associationList; SMALL (bez nazwy) pomijany (E-117)
-        self.assertIn("| Tagi | The Fingers, Synth Office, Q Corp. |", text)
+        # tagi jak w grze: unitKeywordList + associationList; SMALL (bez nazwy) pomijany (E-117);
+        # po E-131 stoją tylko pod tytułem — bez wiersza w parametrach i kolumny w katalogu
+        self.assertNotIn("| Tagi |", text)
         self.assertNotIn("Small", text)
-        self.assertIn("| Wrath | The Fingers, Synth Office, Q Corp. | Burn |", text)
+        self.assertIn("| Rzadkość | Identity | Sezon | Grzech wyróżniony | Słowa kluczowe |", text)
+        self.assertIn("| Wrath | Burn |", text)
         self.assertIn("| 1 | Wrath | Slash | 4 | +2 | 2 | +0 | 1 |", text)
         self.assertIn("| 3 | Wrath | Slash | 5 | +2 | 2 | +0 | 1 |", text)
         self.assertIn("[On Use] Inflict 1 [Burn]", text)

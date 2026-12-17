@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,35 +24,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                                         | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
-| -------: | ---------------------------------------- | --------------------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
-|        0 | Grzesznik LCB                            | Standard                                      | Lenistwo          | Limbus Company, LCB                         | Rozerwanie            |
-|       00 | Zabójca Rodu Ostrza                      | Standard                                      | Gniew             | Syndykat, Ród Ostrza                        | Oddech                |
-|       00 | Dyrektor G Corp.                         | Season 1: Orientation                         | Lenistwo          | G Corp.                                     | Zatonięcie            |
-|      000 | Dyrektor Południowej Sekcji 6            | Standard                                      | Obżar.            | Fikserzy, Stowarzyszenie Seven              | Rozerwanie            |
-|          |   Stowarzyszenia Seven                   |                                               |                   |                                             |                       |
-|      000 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Specjalne Wydarzenie  | Lenistwo          | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
-|          |                                          |   Listy Obecności]                            |                   |                                             |                       |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Cinq  | Standard                                      | Pycha             | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
-|      000 | Lobotomy E.G.O:: Zaczarowana Kula        | Walpurgisnacht - II                           | Pycha             | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Oparzenie             |
-|          |                                          |                                               |                   |   Corp.                                     |                       |
-|      000 | Chief Butler Wuthering Heights           | Season 4: Clear All Cathy                     | Pycha             | Fikserzy, Wuthering Heights                 | Zatonięcie            |
-|       00 | Student pointylizmu Serdecznego Palca    | Standard                                      | Żądza             | Palce, Student, Szkoła Pointylizmu,         | Krwawienie            |
-|          |                                          |                                               |                   |   Serdeczny Palec                           |                       |
-|      000 | Szef porządkowych 3. poziomu W Corp.     | Standard                                      | Pycha             | W Corp.                                     | Ładunek, Rozerwanie   |
-|      000 | Balwierz La Manchalandu                  | Season 5: Oblivion                            | Obżar.            | Krwiopijca, Trzeci krewniak, La Manchaland  | Krwawienie            |
-|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocne Zamiatanie]         | Lenistwo          | Wataha Heishou, Wataha Heishou - Gałąź Mao, | Rozerwanie            |
-|          |                                          |                                               |                   |   H Corp.                                   |                       |
-|      000 | Poborca siłowy 3. klasy T Corp.          | Season 6: Zàng Huā Yín [Czas Zabijania Czasu] | Pycha             | T Corp.                                     | Drżenie               |
-|      000 | Dowódca Zespołu 3 Awangardy Udjat LCA    | Season 7: Kumo no ito · oti on akA            | Pycha             | Limbus Company, LCA                         | Drżenie, Zatonięcie   |
-|      000 | Dom Pająków: Piastun ze Środkowego Palca | Season 7: Kumo no ito · oti on akA            | Żądza             | Palce, Wielka Siostra, Dom Pająków,         | Oparzenie, Krwawienie |
-|          |                                          |                                               |                   |   Środkowy Palec                            |                       |
-|      000 | Szef Biura Klin                          | Walpurgisnacht - X                            | Żądza             | Fikserzy, Biuro Klin                        | Drżenie, Oddech       |
+| Rzadkość | Identity                                           | Sezon                                                         | Grzech wyróżniony | Słowa kluczowe        |
+| -------: | -------------------------------------------------- | ------------------------------------------------------------- | ----------------- | --------------------- |
+|        0 | Grzesznik LCB                                      | Standard                                                      | Lenistwo          | Rozerwanie            |
+|       00 | Zabójca Rodu Ostrza                                | Standard                                                      | Gniew             | Oddech                |
+|       00 | Dyrektor G Corp.                                   | Season 1: Orientation                                         | Lenistwo          | Zatonięcie            |
+|      000 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven | Standard                                                      | Obżar.            | Rozerwanie            |
+|      000 | Fikser Biura Trzonowiec                            | Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności] | Lenistwo          | Drżenie               |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Cinq            | Standard                                                      | Pycha             | Oddech                |
+|      000 | Lobotomy E.G.O:: Zaczarowana Kula                  | Walpurgisnacht - II                                           | Pycha             | Oparzenie             |
+|      000 | Chief Butler Wuthering Heights                     | Season 4: Clear All Cathy                                     | Pycha             | Zatonięcie            |
+|       00 | Student pointylizmu Serdecznego Palca              | Standard                                                      | Żądza             | Krwawienie            |
+|      000 | Szef porządkowych 3. poziomu W Corp.               | Standard                                                      | Pycha             | Ładunek, Rozerwanie   |
+|      000 | Balwierz La Manchalandu                            | Season 5: Oblivion                                            | Obżar.            | Krwawienie            |
+|      000 | Wataha Heishou - Gałąź Mao                         | Season 5: Oblivion [Nocne Zamiatanie]                         | Lenistwo          | Rozerwanie            |
+|      000 | Poborca siłowy 3. klasy T Corp.                    | Season 6: Zàng Huā Yín [Czas Zabijania Czasu]                 | Pycha             | Drżenie               |
+|      000 | Dowódca Zespołu 3 Awangardy Udjat LCA              | Season 7: Kumo no ito · oti on akA                            | Pycha             | Drżenie, Zatonięcie   |
+|      000 | Dom Pająków: Piastun ze Środkowego Palca           | Season 7: Kumo no ito · oti on akA                            | Żądza             | Oparzenie, Krwawienie |
+|      000 | Szef Biura Klin                                    | Walpurgisnacht - X                                            | Żądza             | Drżenie, Oddech       |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Outis
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -64,7 +58,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -152,7 +145,7 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 - **Porażka:** Jakkolwiek było, to nie jest wina ani pana, ani moja.
 
 ### 00 Zabójca Rodu Ostrza — Outis
-Standard
+Standard · Syndykat, Ród Ostrza
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -164,7 +157,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -258,7 +250,7 @@ Zadaje +20% obrażeń celom z HP poniżej 25%
 - **Porażka:** Niczego nie żałuję.
 
 ### 00 Dyrektor G Corp. — Outis
-Season 1: Orientation
+Season 1: Orientation · G Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -270,7 +262,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | G Corp.                                                               |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -364,7 +355,7 @@ W następnej turze nakłada 2 [Pośpiech] na siebie i Sojuszników przylegający
 - **Porażka:** Gdybym tylko miała naczelne dowództwo…
 
 ### 000 Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven — Outis
-Standard
+Standard · Fikserzy, Stowarzyszenie Seven
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -376,7 +367,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230406                                                              |
 
@@ -488,7 +478,7 @@ Przy ataku słabą lub śmiertelną dla celu stroną zadaje +10% obrażeń
 - **Porażka:** Tsk… Już… tak zardzewiałam.
 
 ### 000 Fikser Biura Trzonowiec — Outis
-Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]
+Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności] · Fikserzy, Biuro Trzonowiec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -500,7 +490,6 @@ Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Biuro Trzonowiec                                            |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20231004                                                              |
 
@@ -621,7 +610,7 @@ Przy wywołaniu Wybuchu Drżenia u wroga zadaje obrażenia Lenistwa równe 30% P
 - **Porażka:** To niemożliwe… Ha, przeze mnie?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Cinq — Outis
-Standard
+Standard · Fikserzy, Stowarzyszenie Cinq
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -633,7 +622,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20231221                                                              |
 
@@ -765,7 +753,7 @@ Jeżeli ten sojusznik jest Fikserem Stowarzyszenia Cinq, zadaje +10% obrażeń P
 - **Porażka:** Przyjęcie wyniku z godnością to także etykieta pojedynkującego się… prawda?
 
 ### 000 Lobotomy E.G.O:: Zaczarowana Kula — Outis
-Walpurgisnacht - II
+Walpurgisnacht - II · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -777,7 +765,6 @@ Walpurgisnacht - II
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20240111                                                              |
 
@@ -911,7 +898,7 @@ Jeżeli Umiejętność E.G.O zużywa 7+ zasobów E.G.O, zadaje dodatkowo +5% obr
 - **Porażka:** Widać w mojej lufie wciąż zostało jakieś niewytłumaczalne wahanie.
 
 ### 000 Chief Butler Wuthering Heights — Outis
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Fikserzy, Wuthering Heights
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -923,7 +910,6 @@ Season 4: Clear All Cathy
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Wuthering Heights                                           |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240328                                                              |
 
@@ -1038,7 +1024,7 @@ Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Echa Rezydencji], zadaje obrażenia P
 - **Porażka:** Zabrakło… szkolenia i przygotowania. Przepraszam, jaśnie pani.
 
 ### 00 Student pointylizmu Serdecznego Palca — Outis
-Standard
+Standard · Palce, Student, Szkoła Pointylizmu, Serdeczny Palec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1050,7 +1036,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec                   |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20240516                                                              |
 
@@ -1197,7 +1182,7 @@ Odzyskuje dodatkowo 1 za każdy rodzaj negatywnego efektu posiadanego przez cel.
 - **Porażka:** …Jeśli to dowodzenie uznać za dzieło, to jest oblane.
 
 ### 000 Szef porządkowych 3. poziomu W Corp. — Outis
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1209,7 +1194,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20240725                                                              |
 
@@ -1343,7 +1327,7 @@ Na koniec tury nakłada 1 [Wzrost Mocy Starcia] w następnej turze na ([Ładunek
 - **Porażka:** …Sprzątanie nieudane, ładunek sprzętu na zerze. Nie ma… jak wrócić…
 
 ### 000 Balwierz La Manchalandu — Outis
-Season 5: Oblivion
+Season 5: Oblivion · Krwiopijca, Trzeci krewniak, La Manchaland
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1355,7 +1339,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Krwiopijca, Trzeci krewniak, La Manchaland                            |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20241017                                                              |
 
@@ -1544,7 +1527,7 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 - **Porażka:** Are! You! Seeing! This! Mess! I'm almost ashamed to return home in this state... Oh... But... to what home will I return? Is it even there, still?
 
 ### 000 Wataha Heishou - Gałąź Mao — Outis
-Season 5: Oblivion [Nocne Zamiatanie]
+Season 5: Oblivion [Nocne Zamiatanie] · Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1556,7 +1539,6 @@ Season 5: Oblivion [Nocne Zamiatanie]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20250320                                                              |
 
@@ -1692,7 +1674,7 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 - **Porażka:** My failure is not the failure of our Heishou Pack. I am but one of many beasts... for I am nobody, nothing at all. More will arrive in droves to erase this failure.
 
 ### 000 Poborca siłowy 3. klasy T Corp. — Outis
-Season 6: Zàng Huā Yín [Czas Zabijania Czasu]
+Season 6: Zàng Huā Yín [Czas Zabijania Czasu] · T Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1704,7 +1686,6 @@ Season 6: Zàng Huā Yín [Czas Zabijania Czasu]
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | T Corp.                                                               |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20250731                                                              |
 
@@ -1860,7 +1841,7 @@ Jeżeli ma [Pożyczony czas], jej Umiejętności zyskują Moc Końcowa +1
 - **Porażka:** You... don't have a tomorrow... When the Class 4 Future Severance Unit arrives... they'll rip your tomorrows away...!
 
 ### 000 Dowódca Zespołu 3 Awangardy Udjat LCA — Outis
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Limbus Company, LCA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1872,7 +1853,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Limbus Company, LCA                                                   |
 | Słowa kluczowe            | Drżenie, Zatonięcie                                                   |
 | Data aktualizacji         | 20251231                                                              |
 
@@ -2065,7 +2045,7 @@ Na początku walki nakłada 1 [Ochrona] w następnej turze na 1 Sojusznika z naj
 - **Porażka:** But I checked every piece of equipment for failure... How did these—dammit! We can't handle these targets with faulty equipment! Alerting all Udjat stations! Obstacle insurmountable! Extract, extract now!
 
 ### 000 Dom Pająków: Piastun ze Środkowego Palca — Outis
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Palce, Wielka Siostra, Dom Pająków, Środkowy Palec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2077,7 +2057,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 75%                                                                   |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Palce, Wielka Siostra, Dom Pająków, Środkowy Palec                    |
 | Słowa kluczowe            | Oparzenie, Krwawienie                                                 |
 | Data aktualizacji         | 20260528                                                              |
 
@@ -2622,7 +2601,7 @@ Na początku walki nakłada 1 [Wzrost Obrażeń] i 1 [Ochrona] na sojuszników w
 - **Porażka:** That's one cheap shot of a gimmick! Tsk. Got my hands full right now, so I'll make a note in the Book and come back to it. Don't think you've gotten away with this.
 
 ### 000 Szef Biura Klin — Outis
-Walpurgisnacht - X
+Walpurgisnacht - X · Fikserzy, Biuro Klin
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2634,7 +2613,6 @@ Walpurgisnacht - X
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                                   |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Biuro Klin                                                  |
 | Słowa kluczowe            | Drżenie, Oddech                                                       |
 | Data aktualizacji         | 20261112                                                              |
 

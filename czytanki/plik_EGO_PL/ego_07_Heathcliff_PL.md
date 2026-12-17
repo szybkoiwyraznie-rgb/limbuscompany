@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -66,7 +66,7 @@ Moneta 1: [Przy Zabiciu] następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 jeżeli inny sojusznik pokonuje wroga, na początku następnej tury zyskuje 1 [Wzrost Mocy Ataku] i 1 [Pośpiech] (maks. 3)
 
 ### Słup Telegraficzny
-HE · Season 1: Orientation
+HE · Zaułkowy Pies Stróżujący · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -121,7 +121,7 @@ Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
 przy pokonaniu wroga zyskuje (Absolutnego Rezonansu Zazdrości w tej turze / 2) Licznika [Ładunek]
 
 ### AEDD
-TETH · Season 2: Reminiscence
+TETH · Skolopendra Porażająca · Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -181,7 +181,7 @@ przy trafieniu zużywa 1 Licznika [Ładunek], by odzyskać 2,5% HP
 przy trafieniu przy HP niższym niż 40% najpierw zyskuje +1 Licznika [Ładunek], a następnie uruchamia efekt leczenia (Licznik [Ładunek] może wzrosnąć maks. o 10 na turę)
 
 ### Pustka jest formą
-HE · Standard
+HE · Moja Postać Się Opróżnia · Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -245,7 +245,7 @@ następnie odzyskuje 15% aktualnych Maks. HP; przy HP niższym niż 30% aktualny
 (uruchamia się maks. 3 razy na walkę. na koniec walki Maks. HP wraca do wartości bazowej, a aktualne HP zostaje dostosowane do procentowego HP z chwili zakończenia walki.)
 
 ### Holiday
-ZAYIN · Season 3: Bon Voyage [Cud w Dystrykcie 20]
+ZAYIN · Sandolph · Season 3: Bon Voyage [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -299,7 +299,7 @@ gdy ta jednostka ma stan lub negatywny efekt, a główny cel ataku lub atakując
 - efekty Umiejętności i Monety dają +1 więcej Licznika [Oddech] i [Ładunek] tej jednostce
 
 ### Więzy
-WAW · Season 4: Clear All Cathy
+WAW · Spętany Król · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -378,7 +378,7 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
 - jeżeli ten Rezonans był Rezonansem Absolutnym, nakłada dodatkowo po 2 [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
 
 ### Złowieszcza Kula
-TETH · Standard
+TETH · Strzelec Złowieszczej Kuli · Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -468,7 +468,7 @@ Moneta 1: [Przy Trafieniu] nakłada 3 [Krwawienie] i 3 [Zatonięcie]
 Początek walki: przy najwyższym Rezonansie 3+ zyskuje 3 [Oddech].
 
 ### Przechylona Bezwładność
-HE · Standard
+HE · Nakręcany Ważek Czasu · Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -559,7 +559,7 @@ Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżeni
 - nie kumuluje się z Prezentami E.G.O nakładającymi [Wrażliwość] przy wyzwoleniu [Wybuch Drżenia]. (jeżeli ten Prezent jest w stanie wzmocnionym, jego wartość jest najpierw odejmowana od nakładanej wartości.)
 
 ### Zameldowanie
-TETH · Season 7: Kumo no ito · oti on akA
+TETH · Kqe-1j-23 · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 

@@ -47,11 +47,14 @@ def _localize() -> dict[str, bytes]:
             {"id": 201011, "name": "Synthetic staged card", "desc": "Synthetic staged gear"},
         ]),
         "Skills_Ego.json": _doc([
+            # abName karty podstawowej = imię Grzesznika → bez tagu (E-131)
             {"id": 2010111, "levelList": [{"level": 1, "name": "Synthetic awaken", "desc": "",
+                                            "abName": "Synthetic Sinner",
                                             "coinlist": [{"coindescs": [{"desc": "Synthetic coin awake"}]}]}]},
             {"id": 2010112, "levelList": [{"level": 1, "name": "Synthetic staged", "desc": "",
                                             "coinlist": [{"coindescs": [{"desc": "Synthetic coin staged"}]}]}]},
             {"id": 2010211, "levelList": [{"level": 1, "name": "Synthetic swapped awaken", "desc": "",
+                                            "abName": "Synthetic Teddy",
                                             "coinlist": [{"coindescs": [{"desc": "Synthetic coin base"}]}]}]},
             {"id": 2010212, "levelList": [{"level": 1, "name": "Synthetic swapped skill", "desc": "",
                                             "coinlist": [{"coindescs": [{"desc": "Synthetic coin swapped"}]}]}]},
@@ -174,10 +177,12 @@ class BuildEgoTests(unittest.TestCase):
 
     def test_card_type_sits_on_the_line_under_the_title(self) -> None:
         # typ karty = klasa zagrożenia z pola ``egoType`` tabeli ``ego`` (E-130),
-        # zapis grą, wersaliki; przydzielenie sezonowe zostaje na tej samej linii
+        # zapis grą, wersaliki; tag = ``abName`` (źródło karty) tuż przy typie (E-131);
+        # przydzielenie sezonowe zostaje na tej samej linii
         text = self._file()
+        # karta podstawowa: ``abName`` = imię Grzesznika, więc tagu nie ma
         self.assertIn("### Synthetic base card\nZAYIN · Standard", text)
-        self.assertIn("### Synthetic swapped card\nTETH · Standard", text)
+        self.assertIn("### Synthetic swapped card\nTETH · Synthetic Teddy · Standard", text)
         # karta spoza lustra StaticData nie ma ani typu, ani przydziału → „—”
         self.assertIn("### Synthetic unknown card\n— · —", text)
 

@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -18,33 +18,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               | Sezon                                     | Grzech wyróżniony | Tagi                                    | Słowa kluczowe         |
-| -------: | -------------------------------------- | ----------------------------------------- | ----------------- | --------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                          | Standard                                  | Lenistwo          | Limbus Company, LCB                     | Drżenie                |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu | Standard                                  | Żądza             | Fikserzy, Stowarzyszenie Liu            | Oparzenie              |
-|      000 | Agent porządkowy 2. poziomu W Corp.    | Standard                                  | Zazdrość          | W Corp.                                 | Ładunek, Rozerwanie    |
-|      000 | Wielki Młot N Corp.                    | Season 1: Orientation                     | Gniew             | N Corp., Fanatyk N Corp.                | Krwawienie             |
-|       00 | Fikser Warsztatu Różany Klucz          | Season 2: Reminiscence                    | Przygnębienie     | Fikserzy, Warsztat Różany Klucz         | Drżenie, Ładunek       |
-|      000 | Zespół Nosorożców 4. Stada R Corp.     | Standard                                  | Zazdrość          | R Corp.                                 | Ładunek, Krwawienie    |
-|       00 | Młodszy Brat Środkowego Palca          | Season 3: Bon Voyage                      | Zazdrość          | Palce, Środkowy Palec                   | Krwawienie             |
-|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Poświęcić Ciało, by | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
-|          |                                        |   Zmiażdżyć Kości]                        |                   |                                         |                        |
-|       00 | Szef Dead Rabbits                      | Season 4: Clear All Cathy                 | Obżar.            | Syndykat, Dead Rabbits                  | Rozerwanie             |
-|      000 | Dyrektor Południowej Sekcji 4          | Standard                                  | Obżar.            | Fikserzy, Stowarzyszenie Dieci          | Zatonięcie             |
-|          |   Stowarzyszenia Dieci                 |                                           |                   |                                         |                        |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq | Season 5: Oblivion                        | Pycha             | Fikserzy, Stowarzyszenie Cinq           | Rozerwanie, Oddech     |
-|      000 | Capo IIII Wschodniego Kciuka           | Season 6: Zàng Huā Yín                    | Lenistwo          | Palce, Capo IIII, Kciuk                 | Oparzenie, Drżenie     |
-|      000 | Książę La Manchalandu                  | Season 6: Zàng Huā Yín [Morderstwo w Warp | Gniew             | Krwiopijca, Trzeci krewniak, La         | Krwawienie, Rozerwanie |
-|          |                                        |   Expressie]                              |                   |   Manchaland                            |                        |
-|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]  | Walpurgisnacht - VIII                     | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O,  | Oparzenie, Krwawienie  |
-|          |                                        |                                           |                   |   L Corp.                               |                        |
-|      000 | Student fowizmu Serdecznego Palca      | Season 7: Kumo no ito · oti on akA        | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła | Krwawienie, Zatonięcie |
-|          |                                        |   [Splatanie Nici]                        |                   |   Fowizmu                               |                        |
+| Rzadkość | Identity                                           | Sezon                                                      | Grzech wyróżniony | Słowa kluczowe         |
+| -------: | -------------------------------------------------- | ---------------------------------------------------------- | ----------------- | ---------------------- |
+|        0 | Grzesznik LCB                                      | Standard                                                   | Lenistwo          | Drżenie                |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu             | Standard                                                   | Żądza             | Oparzenie              |
+|      000 | Agent porządkowy 2. poziomu W Corp.                | Standard                                                   | Zazdrość          | Ładunek, Rozerwanie    |
+|      000 | Wielki Młot N Corp.                                | Season 1: Orientation                                      | Gniew             | Krwawienie             |
+|       00 | Fikser Warsztatu Różany Klucz                      | Season 2: Reminiscence                                     | Przygnębienie     | Drżenie, Ładunek       |
+|      000 | Zespół Nosorożców 4. Stada R Corp.                 | Standard                                                   | Zazdrość          | Ładunek, Krwawienie    |
+|       00 | Młodszy Brat Środkowego Palca                      | Season 3: Bon Voyage                                       | Zazdrość          | Krwawienie             |
+|      000 | Przywódca Rodu Ostrza                              | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] | Pycha             | Oddech                 |
+|       00 | Szef Dead Rabbits                                  | Season 4: Clear All Cathy                                  | Obżar.            | Rozerwanie             |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci | Standard                                                   | Obżar.            | Zatonięcie             |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq             | Season 5: Oblivion                                         | Pycha             | Rozerwanie, Oddech     |
+|      000 | Capo IIII Wschodniego Kciuka                       | Season 6: Zàng Huā Yín                                     | Lenistwo          | Oparzenie, Drżenie     |
+|      000 | Książę La Manchalandu                              | Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]       | Gniew             | Krwawienie, Rozerwanie |
+|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]              | Walpurgisnacht - VIII                                      | Żądza             | Oparzenie, Krwawienie  |
+|      000 | Student fowizmu Serdecznego Palca                  | Season 7: Kumo no ito · oti on akA [Splatanie Nici]        | Przygnębienie     | Krwawienie, Zatonięcie |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Meursault
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -56,7 +51,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -147,7 +141,7 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 - **Porażka:** Proszę ponownie przemyśleć strategię.
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Meursault
-Standard
+Standard · Fikserzy, Stowarzyszenie Liu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -159,7 +153,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -260,7 +253,7 @@ Przy trafieniu nakłada 1 Oparzenia na losowego wroga. (maks. 4 razy)
 - **Porażka:** Nic się nie stało. Problem został zidentyfikowany.
 
 ### 000 Agent porządkowy 2. poziomu W Corp. — Meursault
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -272,7 +265,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -388,7 +380,7 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładunku. (do 6 razy, liczone niezal
 - **Porażka:** To jedynie etap przyzwyczajania się.
 
 ### 000 Wielki Młot N Corp. — Meursault
-Season 1: Orientation
+Season 1: Orientation · N Corp., Fanatyk N Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -400,7 +392,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230309                                                              |
 
@@ -504,7 +495,7 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 - **Porażka:** Wszystko… to wina mojej słabości…
 
 ### 00 Fikser Warsztatu Różany Klucz — Meursault
-Season 2: Reminiscence
+Season 2: Reminiscence · Fikserzy, Warsztat Różany Klucz
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -516,7 +507,6 @@ Season 2: Reminiscence
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Warsztat Różany Klucz                                       |
 | Słowa kluczowe            | Drżenie, Ładunek                                                      |
 | Data aktualizacji         | 20230601                                                              |
 
@@ -628,7 +618,7 @@ Gdy wydobywa się z Przełamania, odzyskuje 5% Maks. HP.
 - **Porażka:** Sprawy… się skomplikowały.
 
 ### 000 Zespół Nosorożców 4. Stada R Corp. — Meursault
-Standard
+Standard · R Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -640,7 +630,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Krwawienie                                                   |
 | Data aktualizacji         | 20230713                                                              |
 
@@ -766,7 +755,7 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładunku zyskuje Maks. Szybk
 - **Porażka:** Za mało… doświadczenia bojowego… Odeślą mnie z powrotem do Wylęgarni…
 
 ### 00 Młodszy Brat Środkowego Palca — Meursault
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Palce, Środkowy Palec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -778,7 +767,6 @@ Season 3: Bon Voyage
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20231123                                                              |
 
@@ -898,7 +886,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 - **Porażka:** Nic się nie stało. Ich zbrodnie zapisano w księdze… Środkowy Palec pamięta. Rodzina z pewnością wkroczy.
 
 ### 000 Przywódca Rodu Ostrza — Meursault
-Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
+Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, Ród Ostrza
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -910,7 +898,6 @@ Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 80% / 20%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20240222                                                              |
 
@@ -1132,7 +1119,7 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 - **Porażka:** Był przegrywający ruch. I tak na ciele przybywa mi kolejna blizna po ostrzu.
 
 ### 00 Szef Dead Rabbits — Meursault
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Syndykat, Dead Rabbits
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1144,7 +1131,6 @@ Season 4: Clear All Cathy
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Syndykat, Dead Rabbits                                                |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20240328                                                              |
 
@@ -1263,7 +1249,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozerwanie], nakła
 - **Porażka:** Nie można tylko zarabiać czasu. Czasem się go traci. …W porządku. Byle nie stracić całego czasu z zegarka.
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci — Meursault
-Standard
+Standard · Fikserzy, Stowarzyszenie Dieci
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1275,7 +1261,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Dieci                                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240711                                                              |
 
@@ -1398,7 +1383,7 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 - **Porażka:** Porażka, lecz i z niej można zdobyć wiedzę. Pozostaje tylko zwyciężyć w oparciu o nią.
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Cinq — Meursault
-Season 5: Oblivion
+Season 5: Oblivion · Fikserzy, Stowarzyszenie Cinq
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1410,7 +1395,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20241010                                                              |
 
@@ -1569,7 +1553,7 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 - **Porażka:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
 
 ### 000 Capo IIII Wschodniego Kciuka — Meursault
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Palce, Capo IIII, Kciuk
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1581,7 +1565,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65%                                                                   |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Palce, Capo IIII, Kciuk                                               |
 | Słowa kluczowe            | Oparzenie, Drżenie                                                    |
 | Data aktualizacji         | 20250619                                                              |
 
@@ -1847,7 +1830,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 - **Porażka:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 Książę La Manchalandu — Meursault
-Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]
+Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie] · Krwiopijca, Trzeci krewniak, La Manchaland
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1859,7 +1842,6 @@ Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Krwiopijca, Trzeci krewniak, La Manchaland                            |
 | Słowa kluczowe            | Krwawienie, Rozerwanie                                                |
 | Data aktualizacji         | 20251030                                                              |
 
@@ -2135,7 +2117,7 @@ W tej turze [Krwawa uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 - **Porażka:** ... Was that not enough blood...?! Nngh... Return to the shadows... we need only begin anew. It's... all the same, anyway.
 
 ### 000 Lobotomy E.G.O:: Hornet [Modyfikacja] — Meursault
-Walpurgisnacht - VIII
+Walpurgisnacht - VIII · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2147,7 +2129,6 @@ Walpurgisnacht - VIII
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Oparzenie, Krwawienie                                                 |
 | Data aktualizacji         | 20260305                                                              |
 
@@ -2389,7 +2370,7 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 - **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 Student fowizmu Serdecznego Palca — Meursault
-Season 7: Kumo no ito · oti on akA [Splatanie Nici]
+Season 7: Kumo no ito · oti on akA [Splatanie Nici] · Palce, Student, Serdeczny Palec, Szkoła Fowizmu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2401,7 +2382,6 @@ Season 7: Kumo no ito · oti on akA [Splatanie Nici]
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                       |
 | Słowa kluczowe            | Krwawienie, Zatonięcie                                                |
 | Data aktualizacji         | 20260416                                                              |
 

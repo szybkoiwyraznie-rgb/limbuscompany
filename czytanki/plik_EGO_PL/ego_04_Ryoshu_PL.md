@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -62,7 +62,7 @@ Moneta 1: [Trafienie Awersem] nakłada 1 [Wrażliwość] następnej tury
 zadaje i otrzymuje +5% obrażeń za każdego wroga pokonanego przez tę jednostkę w poprzedniej turze
 
 ### Płomień Czwartej Zapałki
-HE · Season 1: Orientation
+HE · Spalona Dziewczynka · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -155,7 +155,7 @@ Każda 4. użyta Umiejętność tej jednostki zyskuje +4 do Mocy Końcowej i nak
 · jeżeli to Moneta Minus, traci 15 SP (ten efekt nie obniża SP tej jednostki poniżej -40)
 
 ### Czerwone Oczy
-TETH · Standard
+TETH · Pąk Pająka · Standard
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -207,7 +207,7 @@ Moneta 1: [Przy Trafieniu] jeżeli Prędkość celu jest niższa niż użytkowni
 Po wygranym Starciu nakłada 1 [Spętanie] następnej tury (maks. 3 razy na turę)
 
 ### Czerwone Oczy (Otwarte)
-HE · Standard
+HE · Pąk Pająka · Standard
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -263,7 +263,7 @@ Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, 
 Jeżeli ta jednostka odzyskała w tej turze więcej niż 10% Maks. HP, następnej tury zyskuje 1 [Wzrost Mocy Ataku].
 
 ### Soda
-ZAYIN · Season 2: Reminiscence [M.O.R.Z.E.]
+ZAYIN · Wellcheers · Season 2: Reminiscence [M.O.R.Z.E.]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -344,7 +344,7 @@ Przy trafieniu jeżeli cel ma 5+ [Zatonięcie], nakłada 1 [Spadek Mocy Obrony] 
 Przy trafieniu wroga w stanie Przełamania lub Paniki następnej tury zyskuje 1 [Wzrost Poziomu Ataku] (3 razy na turę; w walkach skupionych liczone per Rdzeń)
 
 ### Ślepa Obsesja
-TETH · Season 3: Bon Voyage
+TETH · Mętny Nurt Pożerający Sny · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -407,7 +407,7 @@ Moneta 1: [Trafienie Krytyczne] przy 10+ [Oddech] zyskuje +30% obrażeń krytycz
 Przy trafieniu krytycznym Umiejętnością Grzechu Pychy zyskuje 1 Licznika [Oddech] (maks. 3 razy na turę)
 
 ### Pogarda, Bojaźń
-WAW · Season 4: Clear All Cathy
+WAW · Spirala Pogardy · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -473,7 +473,7 @@ Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Krwawienie]
 Za każdym razem gdy ta jednostka używa Umiejętności Podstawowego Ataku na wrogu, dodatkowo zyskuje 1 zasób E.G.O losowego, najmniej posiadanego Grzechu nieodpowiadającego Grzechowi użytej Umiejętności Ataku (2 razy na turę)
 
 ### Ból w Piersi
-HE · Season 5: Oblivion [Okresowe Badania LCB]
+HE · Śpiwór Minionych Dni · Season 5: Oblivion [Okresowe Badania LCB]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -566,7 +566,7 @@ Początek tury następnej po użyciu tej Umiejętności E.G.O: zyskuje 1 [Nebuli
 - ta wartość kumuluje się przez czas trwania tej walki
 
 ### Wielki Trzytysięczny Świat
-WAW · Season 7: Kumo no ito · oti on akA
+WAW · Motyl Splątanych Żywotów [羅生蝶] · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 

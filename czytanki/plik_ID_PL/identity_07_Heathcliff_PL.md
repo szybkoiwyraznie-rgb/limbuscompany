@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,35 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                  | Sezon                                   | Grzech wyróżniony | Tagi                                         | Słowa kluczowe                  |
-| -------: | ----------------------------------------- | --------------------------------------- | ----------------- | -------------------------------------------- | ------------------------------- |
-|        0 | Grzesznik LCB                             | Standard                                | Zazdrość          | Limbus Company, LCB                          | Drżenie                         |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Shi    | Standard                                | Żądza             | Fikserzy, Stowarzyszenie Shi                 | Oddech                          |
-|      000 | Zespół Królików 4. Stada R Corp.          | Standard                                | Gniew             | R Corp.                                      | Ładunek, Krwawienie, Rozerwanie |
-|       00 | Mały Młot N Corp.                         | Season 1: Orientation                   | Gniew             | N Corp., Fanatyk N Corp.                     | Krwawienie                      |
-|      000 | Lobotomy E.G.O:: Ślepy Deszcz             | Season 2: Reminiscence                  | Zazdrość          | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki     | Zatonięcie, Rozerwanie          |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Seven  | Standard                                | Obżar.            | Fikserzy, Stowarzyszenie Seven               | Rozerwanie                      |
-|      000 | Harpunnik Pequoda                         | Season 3: Bon Voyage                    | Zazdrość          | Pequod                                       | Oddech, Krwawienie              |
-|      000 | Południowa Sekcja 3 Stowarzyszenia Öufi   | Standard                                | Zazdrość          | Fikserzy, Stowarzyszenie Öufi                | Drżenie                         |
-|       00 | Fikser Biura MultiCrack                   | Season 4: Clear All Cathy [Morderstwo w | Zazdrość          | Fikserzy, Mechaniczny Amalgamat, Biuro       | Ładunek                         |
-|          |                                           |   Warp Expressie]                       |                   |   MultiCrack                                 |                                 |
-|      000 | Wild Hunt                                 | Season 4: Clear All Cathy               | Zazdrość          | Wild Hunt, Wuthering Heights                 | Zatonięcie                      |
-|      000 | Fikser Biura Kropka                       | Walpurgisnacht - V                      | Przygnębienie     | Fikserzy, Biuro Kropka                       | Oddech                          |
-|      000 | Wakashu Klanu Kurokumo                    | Season 5: Oblivion [Poświęcić Ciało, by | Gniew             | Syndykat, Klan Kurokumo                      | Krwawienie                      |
-|          |                                           |   Zmiażdżyć Kości]                      |                   |                                              |                                 |
-|      000 | Agent porządkowy 4. poziomu W Corp. - CCA | Season 6: Zàng Huā Yín [Morderstwo w    | Obżar.            | W Corp.                                      | Ładunek, Rozerwanie             |
-|          |                                           |   Warp Expressie]                       |                   |                                              |                                 |
-|      000 | Wataha Heishou - Przodownik Gałęzi You    | Season 6: Zàng Huā Yín                  | Gniew             | Wataha Heishou, Przodownik Watahy Heishou, H | Rozerwanie, Oparzenie           |
-|          |                                           |                                         |                   |   Corp., Wataha Heishou - Gałąź You          |                                 |
-|      000 | Starszy Brat Środkowego Palca             | Season 7: Kumo no ito · oti on akA      | Zazdrość          | Palce, Środkowy Palec                        | Krwawienie, Oparzenie           |
-|          |                                           |   [Nocne Zamiatanie]                    |                   |                                              |                                 |
-|      000 | Dom Pająków: Uczeń z Kciuka               | Season 7: Kumo no ito · oti on akA      | Gniew             | Palce, Kciuk, Dom Pająków                    | Drżenie, Oparzenie              |
-|      000 | Haute Couture:: Król Szycia Le Rouge      | Season 8: Punctum                       | Żądza             | Le Rouge, Sisyphe                            | Krwawienie, Ładunek             |
+| Rzadkość | Identity                                  | Sezon                                                    | Grzech wyróżniony | Słowa kluczowe                  |
+| -------: | ----------------------------------------- | -------------------------------------------------------- | ----------------- | ------------------------------- |
+|        0 | Grzesznik LCB                             | Standard                                                 | Zazdrość          | Drżenie                         |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi    | Standard                                                 | Żądza             | Oddech                          |
+|      000 | Zespół Królików 4. Stada R Corp.          | Standard                                                 | Gniew             | Ładunek, Krwawienie, Rozerwanie |
+|       00 | Mały Młot N Corp.                         | Season 1: Orientation                                    | Gniew             | Krwawienie                      |
+|      000 | Lobotomy E.G.O:: Ślepy Deszcz             | Season 2: Reminiscence                                   | Zazdrość          | Zatonięcie, Rozerwanie          |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Seven  | Standard                                                 | Obżar.            | Rozerwanie                      |
+|      000 | Harpunnik Pequoda                         | Season 3: Bon Voyage                                     | Zazdrość          | Oddech, Krwawienie              |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Öufi   | Standard                                                 | Zazdrość          | Drżenie                         |
+|       00 | Fikser Biura MultiCrack                   | Season 4: Clear All Cathy [Morderstwo w Warp Expressie]  | Zazdrość          | Ładunek                         |
+|      000 | Wild Hunt                                 | Season 4: Clear All Cathy                                | Zazdrość          | Zatonięcie                      |
+|      000 | Fikser Biura Kropka                       | Walpurgisnacht - V                                       | Przygnębienie     | Oddech                          |
+|      000 | Wakashu Klanu Kurokumo                    | Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości] | Gniew             | Krwawienie                      |
+|      000 | Agent porządkowy 4. poziomu W Corp. - CCA | Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]     | Obżar.            | Ładunek, Rozerwanie             |
+|      000 | Wataha Heishou - Przodownik Gałęzi You    | Season 6: Zàng Huā Yín                                   | Gniew             | Rozerwanie, Oparzenie           |
+|      000 | Starszy Brat Środkowego Palca             | Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie]    | Zazdrość          | Krwawienie, Oparzenie           |
+|      000 | Dom Pająków: Uczeń z Kciuka               | Season 7: Kumo no ito · oti on akA                       | Gniew             | Drżenie, Oparzenie              |
+|      000 | Haute Couture:: Król Szycia Le Rouge      | Season 8: Punctum                                        | Żądza             | Krwawienie, Ładunek             |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Heathcliff
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -64,7 +59,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -147,7 +141,7 @@ Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 - **Porażka:** Cholera, ale mnie to wkurza! Kolego, chyba na tym nie skończymy, co?
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Shi — Heathcliff
-Standard
+Standard · Fikserzy, Stowarzyszenie Shi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -159,7 +153,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Shi                                          |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -255,7 +248,7 @@ Gdy w tej turze otrzyma obrażenia od ataku, zadaje +10% obrażeń.
 - **Porażka:** Moje ostrze jeszcze nie skończyło! Kolego, idziemy jeszcze raz!
 
 ### 000 Zespół Królików 4. Stada R Corp. — Heathcliff
-Standard
+Standard · R Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -267,7 +260,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Krwawienie, Rozerwanie                                       |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -381,7 +373,7 @@ Zawsze aktywne: na początku etapu, zyskuje +3 Amunicji.
 - **Porażka:** Nie ma czasu na odpoczynek. Wracamy od razu!
 
 ### 00 Mały Młot N Corp. — Heathcliff
-Season 1: Orientation
+Season 1: Orientation · N Corp., Fanatyk N Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -393,7 +385,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230323                                                              |
 
@@ -493,7 +484,7 @@ jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyk
 - **Porażka:** Nie, nie! J-jak tak wrócę… Ugh!
 
 ### 000 Lobotomy E.G.O:: Ślepy Deszcz — Heathcliff
-Season 2: Reminiscence
+Season 2: Reminiscence · Sprzęt E.G.O, Sojusz Wyzwolenia Techniki
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -505,7 +496,6 @@ Season 2: Reminiscence
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                              |
 | Słowa kluczowe            | Zatonięcie, Rozerwanie                                                |
 | Data aktualizacji         | 20230608                                                              |
 
@@ -623,7 +613,7 @@ Przy trafieniu zyskuje 1 Wzrostu Obrażeń Uderzenia w następnej turze (maks. 3
 - **Porażka:** Tsk… Znowu nie wyszło. Wyrzucisz mnie?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Seven — Heathcliff
-Standard
+Standard · Fikserzy, Stowarzyszenie Seven
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -635,7 +625,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230907                                                              |
 
@@ -756,7 +745,7 @@ Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nak
 - **Porażka:** Nie myślałem, że polegniemy przy rozliczeniu… Nie taki wniosek miałem w głowie.
 
 ### 000 Harpunnik Pequoda — Heathcliff
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Pequod
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -768,7 +757,6 @@ Season 3: Bon Voyage
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Pequod                                                                |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20231207                                                              |
 
@@ -905,7 +893,7 @@ Zadaje więcej obrażeń w zależności od brakującego HP.
 - **Porażka:** Trumnę, trzeba zbić. … Odeślij mnie. Włóż do trumny. Choć ciało. Do Cathy. Kiedyś…
 
 ### 000 Południowa Sekcja 3 Stowarzyszenia Öufi — Heathcliff
-Standard
+Standard · Fikserzy, Stowarzyszenie Öufi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -917,7 +905,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Fikserzy, Stowarzyszenie Öufi                                         |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240321                                                              |
 
@@ -1028,7 +1015,7 @@ Gdy przekształca [Drżenie] w [Drżenie - Rozpad] efektami własnych Umiejętno
 - **Porażka:** Znowu jedna umowa zerwana. Ha… Tego nawet nie wpiszą do wyników. Tsk, trzeba lecieć do następnej sprawy.
 
 ### 00 Fikser Biura MultiCrack — Heathcliff
-Season 4: Clear All Cathy [Morderstwo w Warp Expressie]
+Season 4: Clear All Cathy [Morderstwo w Warp Expressie] · Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1040,7 +1027,6 @@ Season 4: Clear All Cathy [Morderstwo w Warp Expressie]
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack                     |
 | Słowa kluczowe            | Ładunek                                                               |
 | Data aktualizacji         | 20240808                                                              |
 
@@ -1166,7 +1152,7 @@ Licznik [Ładunek] Sojusznika przydzielonego na 1. pozycji +5
 - **Porażka:** Nie dorzucaj gadania, bez którego można się obejść, bo mnie tylko wkurzasz. I bez tego wkurza mnie, że zawaliliśmy zlecenie…
 
 ### 000 Wild Hunt — Heathcliff
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Wild Hunt, Wuthering Heights
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1178,7 +1164,6 @@ Season 4: Clear All Cathy
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 20%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Wild Hunt, Wuthering Heights                                          |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240822                                                              |
 
@@ -1465,7 +1450,7 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 - **Porażka:** Żałosny widok… Nieważne. Wrócę. Aż nadejdzie chwila, w której przeżuję całe Wuthering Heights.
 
 ### 000 Fikser Biura Kropka — Heathcliff
-Walpurgisnacht - V
+Walpurgisnacht - V · Fikserzy, Biuro Kropka
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1477,7 +1462,6 @@ Walpurgisnacht - V
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Biuro Kropka                                                |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20250109                                                              |
 
@@ -1723,7 +1707,7 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 - **Porażka:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
 
 ### 000 Wakashu Klanu Kurokumo — Heathcliff
-Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości]
+Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, Klan Kurokumo
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1735,7 +1719,6 @@ Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20250206                                                              |
 
@@ -1938,7 +1921,7 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 - **Porażka:** Blimey, this is some embarrassin' shite... Oi, I ain't going back until we deal with this mess. Tell the Captain... that I'll be back before our next meeting.
 
 ### 000 Agent porządkowy 4. poziomu W Corp. - CCA — Heathcliff
-Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]
+Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie] · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1950,7 +1933,6 @@ Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20251023                                                              |
 
@@ -2102,21 +2084,20 @@ Moneta 1: [Moneta Niezniszczalna]
 - **Porażka:** Darn it, this isn't the sort of issue that Cleanup Agents can deal with... Ngh! R Corp. or Fixer Association—just reach out to whoever you can! At this rate, everyone here's goin' to be...
 
 ### 000 Wataha Heishou - Przodownik Gałęzi You — Heathcliff
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Wataha Heishou, Przodownik Watahy Heishou, H Corp., Wataha Heishou - Gałąź You
 
-| Parametr                  | Wartość bazowa                                                                 |
-| ------------------------- | ------------------------------------------------------------------------------ |
-| Rzadkość                  | 000                                                                            |
-| Sezon                     | Season 6: Zàng Huā Yín                                                         |
-| HP                        | 92 (+2,51 za poziom)                                                           |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                          |
-| Poziom obrony             | poziom −1                                                                      |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza)          |
-| Progi Przełamania (HP)    | 70%                                                                            |
-| Grzech wyróżniony         | Gniew                                                                          |
-| Tagi                      | Wataha Heishou, Przodownik Watahy Heishou, H Corp., Wataha Heishou - Gałąź You |
-| Słowa kluczowe            | Rozerwanie, Oparzenie                                                          |
-| Data aktualizacji         | 20251120                                                                       |
+| Parametr                  | Wartość bazowa                                                        |
+| ------------------------- | --------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                   |
+| Sezon                     | Season 6: Zàng Huā Yín                                                |
+| HP                        | 92 (+2,51 za poziom)                                                  |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
+| Poziom obrony             | poziom −1                                                             |
+| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
+| Progi Przełamania (HP)    | 70%                                                                   |
+| Grzech wyróżniony         | Gniew                                                                 |
+| Słowa kluczowe            | Rozerwanie, Oparzenie                                                 |
+| Data aktualizacji         | 20251120                                                              |
 
 #### Umiejętność 1 (×3): Wydziobię
 
@@ -2355,7 +2336,7 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 - **Porażka:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
 
 ### 000 Starszy Brat Środkowego Palca — Heathcliff
-Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie]
+Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie] · Palce, Środkowy Palec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2367,7 +2348,6 @@ Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie]
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie, Oparzenie                                                 |
 | Data aktualizacji         | 20260430                                                              |
 
@@ -2626,7 +2606,7 @@ Gdy Tożsamość sojusznika frakcji Środkowego ginie podczas walki, wszystkie T
 - **Porażka:** ... Cut the music. *fume* Hah... Breathe, me... Fine, they got us this time. But this ain't the end of it—still got pages full o' Vengeances to settle with that lot. 'Least we'll get to go after those tossers again and again 'till we're satisfied. Let's make it a proper game next time, yeah?
 
 ### 000 Dom Pająków: Uczeń z Kciuka — Heathcliff
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Palce, Kciuk, Dom Pająków
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2638,7 +2618,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Palce, Kciuk, Dom Pająków                                             |
 | Słowa kluczowe            | Drżenie, Oparzenie                                                    |
 | Data aktualizacji         | 20260625                                                              |
 
@@ -2905,7 +2884,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wygrywa starcie podstawową Umiejętn
 - **Porażka:** Should've at least taken a stab at it 'fore I bit the dust like this...
 
 ### 000 Haute Couture:: Król Szycia Le Rouge — Heathcliff
-Season 8: Punctum
+Season 8: Punctum · Le Rouge, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2917,7 +2896,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Le Rouge, Sisyphe                                                     |
 | Słowa kluczowe            | Krwawienie, Ładunek                                                   |
 | Data aktualizacji         | 20261029                                                              |
 

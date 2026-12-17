@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,32 +24,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               | Sezon                                      | Grzech wyróżniony | Tagi                                      | Słowa kluczowe                |
-| -------: | -------------------------------------- | ------------------------------------------ | ----------------- | ----------------------------------------- | ----------------------------- |
-|        0 | Grzesznik LCB                          | Standard                                   | Gniew             | Limbus Company, LCB                       | Drżenie                       |
-|      000 | Zespół Reniferów 4. Stada R Corp.      | Standard                                   | Przygnębienie     | R Corp.                                   | Ładunek, Zatonięcie           |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Shi | Standard                                   | Zazdrość          | Fikserzy, Stowarzyszenie Shi              | Oddech                        |
-|       00 | Zastępca kierownika LCCB               | Season 1: Orientation                      | Obżar.            | Limbus Company, LCC                       | Drżenie, Rozerwanie           |
-|       00 | Lobotomy E.G.O:: Chlupot               | Season 2: Reminiscence                     | Obżar.            | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki  | Drżenie, Rozerwanie           |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Liu | Standard                                   | Żądza             | Fikserzy, Stowarzyszenie Liu              | Oparzenie                     |
-|      000 | Fikser Stoczni Trzonowiec              | Season 2: Reminiscence [M.O.R.Z.E.]        | Lenistwo          | Fikserzy, Biuro Trzonowiec                | Zatonięcie, Drżenie           |
-|      000 | Kapitan Pequoda                        | Season 3: Bon Voyage                       | Pycha             | Pequod                                    | Krwawienie, Oparzenie, Oddech |
-|       00 | Butler Rodu Edgarów                    | Season 4: Clear All Cathy                  | Pycha             | Fikserzy, Ród Edgarów                     | Oddech, Zatonięcie            |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei | Standard                                   | Pycha             | Fikserzy, Stowarzyszenie Zwei             | Drżenie                       |
-|      000 | Wicedowódca Klanu Kurokumo             | Season 5: Oblivion [Poświęcić Ciało, by    | Zazdrość          | Syndykat, Klan Kurokumo                   | Krwawienie                    |
-|          |                                        |   Zmiażdżyć Kości]                         |                   |                                           |                               |
-|      000 | Kandydat na głowę rodu                 | Season 6: Zàng Huā Yín                     | Przygnębienie     | Kandydat na głowę rodu, Ród Jia, H Corp.  | Rozerwanie, Oddech            |
-|      000 | Szef Biura Jeonga                      | Walpurgisnacht - VII                       | Gniew             | Fikserzy, Biuro Jeonga, Biuro             | Drżenie, Zatonięcie           |
-|          |                                        |                                            |                   |   Współpracujące - Öufi                   |                               |
-|      000 | Dom Pająków: Uczeń ze Środkowego Palca | Season 7: Kumo no ito · oti on akA         | Żądza             | Palce, Środkowy Palec, Dom Pająków        | Krwawienie, Oparzenie         |
-|      000 | Zespół Dedukcji Terenowej LCD          | Season 7: Kumo no ito · oti on akA [Pamięć | Gniew             | Syndykat, Limbus Company, LCD, Ród Ostrza | Krwawienie, Oddech            |
-|          |                                        |   Doświadczeń]                             |                   |                                           |                               |
-|      000 | Haute Couture:: Boutique du Rouge      | Season 8: Punctum                          | Gniew             | Le Rouge, Sisyphe                         | Krwawienie, Ładunek           |
+| Rzadkość | Identity                               | Sezon                                                    | Grzech wyróżniony | Słowa kluczowe                |
+| -------: | -------------------------------------- | -------------------------------------------------------- | ----------------- | ----------------------------- |
+|        0 | Grzesznik LCB                          | Standard                                                 | Gniew             | Drżenie                       |
+|      000 | Zespół Reniferów 4. Stada R Corp.      | Standard                                                 | Przygnębienie     | Ładunek, Zatonięcie           |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi | Standard                                                 | Zazdrość          | Oddech                        |
+|       00 | Zastępca kierownika LCCB               | Season 1: Orientation                                    | Obżar.            | Drżenie, Rozerwanie           |
+|       00 | Lobotomy E.G.O:: Chlupot               | Season 2: Reminiscence                                   | Obżar.            | Drżenie, Rozerwanie           |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Liu | Standard                                                 | Żądza             | Oparzenie                     |
+|      000 | Fikser Stoczni Trzonowiec              | Season 2: Reminiscence [M.O.R.Z.E.]                      | Lenistwo          | Zatonięcie, Drżenie           |
+|      000 | Kapitan Pequoda                        | Season 3: Bon Voyage                                     | Pycha             | Krwawienie, Oparzenie, Oddech |
+|       00 | Butler Rodu Edgarów                    | Season 4: Clear All Cathy                                | Pycha             | Oddech, Zatonięcie            |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei | Standard                                                 | Pycha             | Drżenie                       |
+|      000 | Wicedowódca Klanu Kurokumo             | Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości] | Zazdrość          | Krwawienie                    |
+|      000 | Kandydat na głowę rodu                 | Season 6: Zàng Huā Yín                                   | Przygnębienie     | Rozerwanie, Oddech            |
+|      000 | Szef Biura Jeonga                      | Walpurgisnacht - VII                                     | Gniew             | Drżenie, Zatonięcie           |
+|      000 | Dom Pająków: Uczeń ze Środkowego Palca | Season 7: Kumo no ito · oti on akA                       | Żądza             | Krwawienie, Oparzenie         |
+|      000 | Zespół Dedukcji Terenowej LCD          | Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]  | Gniew             | Krwawienie, Oddech            |
+|      000 | Haute Couture:: Boutique du Rouge      | Season 8: Punctum                                        | Gniew             | Krwawienie, Ładunek           |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Ishmael
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -61,7 +58,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -147,7 +143,7 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 - **Porażka:** …Kto zignorował, co mówiłam, i rzucił się prosto przed siebie?
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Ishmael
-Standard
+Standard · R Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -159,7 +155,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Zatonięcie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -287,7 +282,7 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 - **Porażka:** Kh… Moja głowa… Czy wszyscy inni są przy zdrowych zmysłach?
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Shi — Ishmael
-Standard
+Standard · Fikserzy, Stowarzyszenie Shi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -299,7 +294,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Fikserzy, Stowarzyszenie Shi                                          |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -400,7 +394,7 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 - **Porażka:** Czyżbym była za szybka?
 
 ### 00 Zastępca kierownika LCCB — Ishmael
-Season 1: Orientation
+Season 1: Orientation · Limbus Company, LCC
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -412,7 +406,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Limbus Company, LCC                                                   |
 | Słowa kluczowe            | Drżenie, Rozerwanie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -523,7 +516,7 @@ Po wygranej w starciu każde trafienie nakłada 1 Drżenia
 - **Porażka:** Moja metoda była perfekcyjna. Przyczyny proszę szukać gdzie indziej.
 
 ### 00 Lobotomy E.G.O:: Chlupot — Ishmael
-Season 2: Reminiscence
+Season 2: Reminiscence · Sprzęt E.G.O, Sojusz Wyzwolenia Techniki
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -535,7 +528,6 @@ Season 2: Reminiscence
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                              |
 | Słowa kluczowe            | Drżenie, Rozerwanie                                                   |
 | Data aktualizacji         | 20230615                                                              |
 
@@ -643,7 +635,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Drżenia], nakłada
 - **Porażka:** Cholera… Nie udało nam się niczego wyzwolić. Nic nie wychodzi.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Liu — Ishmael
-Standard
+Standard · Fikserzy, Stowarzyszenie Liu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -655,7 +647,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230706                                                              |
 
@@ -764,7 +755,7 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 30%)
 - **Porażka:** Chyba potrzeba mi… więcej ćwiczeń i doświadczenia…
 
 ### 000 Fikser Stoczni Trzonowiec — Ishmael
-Season 2: Reminiscence [M.O.R.Z.E.]
+Season 2: Reminiscence [M.O.R.Z.E.] · Fikserzy, Biuro Trzonowiec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -776,7 +767,6 @@ Season 2: Reminiscence [M.O.R.Z.E.]
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Biuro Trzonowiec                                            |
 | Słowa kluczowe            | Zatonięcie, Drżenie                                                   |
 | Data aktualizacji         | 20230727                                                              |
 
@@ -892,7 +882,7 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 - **Porażka:** Ech… Czy teraz nie będziemy musieli zapłacić kary umownej?
 
 ### 000 Kapitan Pequoda — Ishmael
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Pequod
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -904,7 +894,6 @@ Season 3: Bon Voyage
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Pequod                                                                |
 | Słowa kluczowe            | Krwawienie, Oparzenie, Oddech                                         |
 | Data aktualizacji         | 20240208                                                              |
 
@@ -1057,7 +1046,7 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 - **Porażka:** Wy niedołęgi! Paść w takim miejscu! Czy ja wam rozkazałam przegrać?!
 
 ### 00 Butler Rodu Edgarów — Ishmael
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Fikserzy, Ród Edgarów
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1069,7 +1058,6 @@ Season 4: Clear All Cathy
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Ród Edgarów                                                 |
 | Słowa kluczowe            | Oddech, Zatonięcie                                                    |
 | Data aktualizacji         | 20240418                                                              |
 
@@ -1195,7 +1183,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 - **Porażka:** Znów usłyszę parę słów od pani Ryōshū. Trudno.
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Ishmael
-Standard
+Standard · Fikserzy, Stowarzyszenie Zwei
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1207,7 +1195,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55%                                                                   |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20241003                                                              |
 
@@ -1371,7 +1358,7 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 - **Porażka:** Ochrona terenu nieudana… Haa… Przez mój błąd honor Zwei legnie w gruzach…
 
 ### 000 Wicedowódca Klanu Kurokumo — Ishmael
-Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości]
+Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, Klan Kurokumo
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1383,7 +1370,6 @@ Season 5: Oblivion [Poświęcić Ciało, by Zmiażdżyć Kości]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20250206                                                              |
 
@@ -1545,7 +1531,7 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 - **Porażka:** ... Be honest. Which one of you idiots started this ridiculous fight? I *clearly* remember asking all of you not to get into any trouble...
 
 ### 000 Kandydat na głowę rodu — Ishmael
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Kandydat na głowę rodu, Ród Jia, H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1557,7 +1543,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Kandydat na głowę rodu, Ród Jia, H Corp.                              |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250605                                                              |
 
@@ -1765,7 +1750,7 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 - **Porażka:** ... My clan... destroyed...? They didn't... even stand a chance... Haah, it's... ngh, it's nothing. This is all my fault. I... should've been better prepared.
 
 ### 000 Szef Biura Jeonga — Ishmael
-Walpurgisnacht - VII
+Walpurgisnacht - VII · Fikserzy, Biuro Jeonga, Biuro Współpracujące - Öufi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1777,7 +1762,6 @@ Walpurgisnacht - VII
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Fikserzy, Biuro Jeonga, Biuro Współpracujące - Öufi                   |
 | Słowa kluczowe            | Drżenie, Zatonięcie                                                   |
 | Data aktualizacji         | 20251106                                                              |
 
@@ -1999,7 +1983,7 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 - **Porażka:** I think I'll... fold this round. Can't finish the contract if I'm too dead to carry it out, right? Hah, I've got to get reinforcements from the office.
 
 ### 000 Dom Pająków: Uczeń ze Środkowego Palca — Ishmael
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Palce, Środkowy Palec, Dom Pająków
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2011,7 +1995,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Palce, Środkowy Palec, Dom Pająków                                    |
 | Słowa kluczowe            | Krwawienie, Oparzenie                                                 |
 | Data aktualizacji         | 20260122                                                              |
 
@@ -2195,7 +2178,7 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 - **Porażka:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
 ### 000 Zespół Dedukcji Terenowej LCD — Ishmael
-Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
+Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń] · Syndykat, Limbus Company, LCD, Ród Ostrza
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2207,7 +2190,6 @@ Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Syndykat, Limbus Company, LCD, Ród Ostrza                             |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20260611                                                              |
 
@@ -2532,7 +2514,7 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 - **Porażka:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
 
 ### 000 Haute Couture:: Boutique du Rouge — Ishmael
-Season 8: Punctum
+Season 8: Punctum · Le Rouge, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2544,7 +2526,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Le Rouge, Sisyphe                                                     |
 | Słowa kluczowe            | Krwawienie, Ładunek                                                   |
 | Data aktualizacji         | 20260917                                                              |
 

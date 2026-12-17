@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,32 +24,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                                  | Grzech wyróżniony | Tagi                                           | Słowa kluczowe                |
-| -------: | ---------------------------------------- | -------------------------------------- | ----------------- | ---------------------------------------------- | ----------------------------- |
-|        0 | Grzesznik LCB                            | Standard                               | Obżar.            | Limbus Company, LCB                            | Oddech                        |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                               | Lenistwo          | Fikserzy, Stowarzyszenie Seven                 | Rozerwanie                    |
-|      000 | Wakashu Klanu Kurokumo                   | Standard                               | Obżar.            | Syndykat, Klan Kurokumo                        | Krwawienie                    |
-|      000 | Szef kuchni R.P.M.                       | Season 1: Orientation [Hell’s Chicken] | Żądza             | Syndykat, Zaułki, R.P.M.                       | Krwawienie                    |
-|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                               | Pycha             | W Corp.                                        | Ładunek                       |
-|       00 | Zastępca kierownika LCCB                 | Season 3: Bon Voyage                   | Żądza             | Limbus Company, LCC                            | Oddech, Drżenie, Rozerwanie   |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   | Standard                               | Obżar.            | Fikserzy, Stowarzyszenie Liu                   | Oparzenie                     |
-|      000 | Chief Butler Rodu Edgarów                | Season 4: Clear All Cathy              | Pycha             | Fikserzy, Ród Edgarów                          | Oddech                        |
-|       00 | Jurodiwy z Dystryktu 20                  | Season 4: Clear All Cathy [Czas        | Żądza             | Syndykat, Jurodiwi                             | Drżenie                       |
-|          |                                          |   Zabijania Czasu]                     |                   |                                                |                               |
-|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | Walpurgisnacht - IV                    | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp. | Ładunek, Krwawienie           |
-|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocne Zamiatanie]  | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H  | Rozerwanie                    |
-|          |                                          |                                        |                   |   Corp.                                        |                               |
-|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          | Season 6: Zàng Huā Yín                 | Zazdrość          | Sprzęt E.G.O, N Corp.                          | Krwawienie, Drżenie           |
-|      000 | Wędrowny szermierz z Hongyuan            | Season 6: Zàng Huā Yín                 | Przygnębienie     | H Corp.                                        | Oddech, Rozerwanie            |
-|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | Walpurgisnacht - VIII                  | Lenistwo          | Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp. | Zatonięcie, Drżenie           |
-|      000 | Ostrze Domu Pająków                      | Season 7: Kumo no ito · oti on akA     | Obżar.            | Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom | Oparzenie, Krwawienie, Oddech |
-|          |                                          |                                        |                   |   Pająków                                      |                               |
-|      000 | Haute Couture:: Dział obuwia Le Noir     | Season 8: Punctum                      | Lenistwo          | Le Noir, Sisyphe                               | Ładunek, Drżenie              |
+| Rzadkość | Identity                                 | Sezon                                            | Grzech wyróżniony | Słowa kluczowe                |
+| -------: | ---------------------------------------- | ------------------------------------------------ | ----------------- | ----------------------------- |
+|        0 | Grzesznik LCB                            | Standard                                         | Obżar.            | Oddech                        |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                                         | Lenistwo          | Rozerwanie                    |
+|      000 | Wakashu Klanu Kurokumo                   | Standard                                         | Obżar.            | Krwawienie                    |
+|      000 | Szef kuchni R.P.M.                       | Season 1: Orientation [Hell’s Chicken]           | Żądza             | Krwawienie                    |
+|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                                         | Pycha             | Ładunek                       |
+|       00 | Zastępca kierownika LCCB                 | Season 3: Bon Voyage                             | Żądza             | Oddech, Drżenie, Rozerwanie   |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   | Standard                                         | Obżar.            | Oparzenie                     |
+|      000 | Chief Butler Rodu Edgarów                | Season 4: Clear All Cathy                        | Pycha             | Oddech                        |
+|       00 | Jurodiwy z Dystryktu 20                  | Season 4: Clear All Cathy [Czas Zabijania Czasu] | Żądza             | Drżenie                       |
+|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | Walpurgisnacht - IV                              | Przygnębienie     | Ładunek, Krwawienie           |
+|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocne Zamiatanie]            | Żądza             | Rozerwanie                    |
+|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          | Season 6: Zàng Huā Yín                           | Zazdrość          | Krwawienie, Drżenie           |
+|      000 | Wędrowny szermierz z Hongyuan            | Season 6: Zàng Huā Yín                           | Przygnębienie     | Oddech, Rozerwanie            |
+|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | Walpurgisnacht - VIII                            | Lenistwo          | Zatonięcie, Drżenie           |
+|      000 | Ostrze Domu Pająków                      | Season 7: Kumo no ito · oti on akA               | Obżar.            | Oparzenie, Krwawienie, Oddech |
+|      000 | Haute Couture:: Dział obuwia Le Noir     | Season 8: Punctum                                | Lenistwo          | Ładunek, Drżenie              |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Ryōshū
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -61,7 +58,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -147,7 +143,7 @@ Zadaje i otrzymuje +25% obrażeń.
 - **Porażka:** S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie.
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Seven — Ryōshū
-Standard
+Standard · Fikserzy, Stowarzyszenie Seven
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -159,7 +155,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -247,7 +242,7 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 - **Porażka:** To dzieło… chyba było nieudane.
 
 ### 000 Wakashu Klanu Kurokumo — Ryōshū
-Standard
+Standard · Syndykat, Klan Kurokumo
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -259,7 +254,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -358,7 +352,7 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 - **Porażka:** Sama skończyłabym to już dawno.
 
 ### 000 Szef kuchni R.P.M. — Ryōshū
-Season 1: Orientation [Hell’s Chicken]
+Season 1: Orientation [Hell’s Chicken] · Syndykat, Zaułki, R.P.M.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -370,7 +364,6 @@ Season 1: Orientation [Hell’s Chicken]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Zaułki, R.P.M.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230420                                                              |
 
@@ -471,7 +464,7 @@ Gdy wróg ginie, 1 Sojusznik z najmniejszym HP odzyskuje 15 HP. (1 raz na turę.
 - **Porażka:** Tch… Nic to. Składniki zawsze można znaleźć.
 
 ### 000 Agent porządkowy 3. poziomu W Corp. — Ryōshū
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -483,7 +476,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek                                                               |
 | Data aktualizacji         | 20230824                                                              |
 
@@ -617,7 +609,7 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładun
 - **Porażka:** Okropne. …Chwila, jak mnie zdegradują, to częściej trafię w teren?
 
 ### 00 Zastępca kierownika LCCB — Ryōshū
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Limbus Company, LCC
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -629,7 +621,6 @@ Season 3: Bon Voyage
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Limbus Company, LCC                                                   |
 | Słowa kluczowe            | Oddech, Drżenie, Rozerwanie                                           |
 | Data aktualizacji         | 20231116                                                              |
 
@@ -766,7 +757,7 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 - **Porażka:** Akcja nieudana. Wszyscy wykitowali i nic z tego nie wyszło. Tsk, to wspaniałe LCCA jakoś to załatwi.
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Liu — Ryōshū
-Standard
+Standard · Fikserzy, Stowarzyszenie Liu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -778,7 +769,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20240307                                                              |
 
@@ -903,7 +893,7 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Oparzenie], nakład
 - **Porażka:** Przegrałam…? N. D. W. Przegrać z takimi miękkimi klockami. Moja metoda treningu jest zła…?
 
 ### 000 Chief Butler Rodu Edgarów — Ryōshū
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Fikserzy, Ród Edgarów
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -915,7 +905,6 @@ Season 4: Clear All Cathy
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Ród Edgarów                                                 |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20240418                                                              |
 
@@ -1053,7 +1042,7 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 - **Porażka:** Polowanie się nie udało… Wiele trzeba poprawić. Haa, Butlerzy to jedno, ale… ten nasz jaśniepanek wymaga gruntownego przeszkolenia.
 
 ### 00 Jurodiwy z Dystryktu 20 — Ryōshū
-Season 4: Clear All Cathy [Czas Zabijania Czasu]
+Season 4: Clear All Cathy [Czas Zabijania Czasu] · Syndykat, Jurodiwi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1065,7 +1054,6 @@ Season 4: Clear All Cathy [Czas Zabijania Czasu]
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Jurodiwi                                                    |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240613                                                              |
 
@@ -1184,7 +1172,7 @@ Sojusznik przydzielony na 1. pozycji zyskuje o 1 więcej Licznika [Drżenie] z e
 - **Porażka:** Tym razem DAN.TE. nie wyszła? DANina TErroru… Mniejsza z tym. Póki się dycha, czas zawsze da się zarobić.
 
 ### 000 Lobotomy E.G.O:: Czerwone Oczy i Skrucha — Ryōshū
-Walpurgisnacht - IV
+Walpurgisnacht - IV · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1196,7 +1184,6 @@ Walpurgisnacht - IV
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Ładunek, Krwawienie                                                   |
 | Data aktualizacji         | 20240905                                                              |
 
@@ -1411,7 +1398,7 @@ Na początku walki:
 - **Porażka:** Zaraz będzie słychać słodki alarm trąbek i wrzaski. Ten wielce szanowny gnojek Kierownik znów będzie się miotał, żeby to ogarnąć. Niezłe będzie przedstawienie… hm.
 
 ### 000 Wataha Heishou - Gałąź Mao — Ryōshū
-Season 5: Oblivion [Nocne Zamiatanie]
+Season 5: Oblivion [Nocne Zamiatanie] · Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1423,7 +1410,6 @@ Season 5: Oblivion [Nocne Zamiatanie]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20250320                                                              |
 
@@ -1574,7 +1560,7 @@ Na koniec tury 1 Sojusznik z najwyższą Szybkością zyskuje w następnej turze
 - **Porażka:** The hunter becomes the hunted... I don't hate a good paradox, but it is... unpleasant.
 
 ### 000 N Corp. E.G.O:: Pogarda, Bojaźń — Ryōshū
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Sprzęt E.G.O, N Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1586,7 +1572,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Sprzęt E.G.O, N Corp.                                                 |
 | Słowa kluczowe            | Krwawienie, Drżenie                                                   |
 | Data aktualizacji         | 20250911                                                              |
 
@@ -1894,7 +1879,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej zostaje trafiona przez wroga, nakład
 - **Porażka:** Pathetic... Didn't think I'd ever turn tail like a disgusting coward. I can... almost feel the irritating gaze coming from behind me. Tsk, dammit...
 
 ### 000 Wędrowny szermierz z Hongyuan — Ryōshū
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1906,7 +1891,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 30%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | H Corp.                                                               |
 | Słowa kluczowe            | Oddech, Rozerwanie                                                    |
 | Data aktualizacji         | 20251204                                                              |
 
@@ -2076,7 +2060,7 @@ Na początku walki 1 Sojusznik przydzielony najwcześniej zyskuje 1 Tarczy za ka
 - **Porażka:** Looks like... my spear's lost its bite. Makes sense I failed him that day too... Hah. Be seeing you soon, my foolish lord.
 
 ### 000 Lobotomy E.G.O:: Ulotna Woń i Samotność — Ryōshū
-Walpurgisnacht - VIII
+Walpurgisnacht - VIII · Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2088,7 +2072,6 @@ Walpurgisnacht - VIII
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp.                        |
 | Słowa kluczowe            | Zatonięcie, Drżenie                                                   |
 | Data aktualizacji         | 20260305                                                              |
 
@@ -2297,7 +2280,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga Umiejętnością nakład
 - **Porażka:** Heh. So this is the day I finally get to see that Dusk Ordeal... with my own eyes. ... This unpleasant feeling... It's starting again. Time is being rewound once more...
 
 ### 000 Ostrze Domu Pająków — Ryōshū
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom Pająków
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2309,7 +2292,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom Pająków                |
 | Słowa kluczowe            | Oparzenie, Krwawienie, Oddech                                         |
 | Data aktualizacji         | 20260514                                                              |
 
@@ -2701,7 +2683,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej użyje podstawowej Umiejętności, zy
 - **Porażka:** It's... not... over yet. Soon... soon, I'll become the bottomless well *just* like you wished in your deepest desires—the abyss where everything and anything can be ground beyond the veil of oblivion. And when I do, you'll be the first in line to be cast into me, all of you in the House of Spiders... Yes, you, the rejects of your own homes... Your own families want nothing more than to forget about you... Haha... Hahaha...
 
 ### 000 Haute Couture:: Dział obuwia Le Noir — Ryōshū
-Season 8: Punctum
+Season 8: Punctum · Le Noir, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2713,7 +2695,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20260917                                                              |
 

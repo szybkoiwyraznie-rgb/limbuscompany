@@ -42,6 +42,14 @@ Stan na **2026-12-12** (E-125, E-126).
   (31 Tożsamości, 15 E.G.O), 23 pliki PL; wersje EN/KR bez zmian. Testy
   `test_event_titles_follow_the_translator` i `test_title_case_of_event_names`;
   Czytanki przebudowane i wydane jako **v53**.
+- **E-131 (2026-12-12): tagi w wierszu pod tytułem** — E.G.O dostają tag
+  (źródło, `abName`) obok typu (`TETH · Spalona Dziewczynka · Season 1:
+  Orientation`; karty podstawowe bez tagu), a tagi Identity stoją przy
+  przydziale (`Standard · Limbus Company, LCB`) i znikają z tabel (wiersz
+  „Tagi” parametrów, kolumna katalogu); testy 141/141; wydanie **v55**.
+- **Czytanki PL v55:** `LCB_Czytanki_PL_2026-12-12_v55.zip` (na Dysku, obok
+  v54; `3 120 565` B, SHA-256 `505b718b…1829`) — 112 plików MD w 6 seriach;
+  wobec v54: tagi kart E.G.O i Tożsamości w wierszu pod tytułem (E-131).
 - **E-130 (2026-12-12): typ karty E.G.O** w wierszu pod tytułem każdej karty
   `ego_*` (`ZAYIN · Standard`, `WAW · Season 4: …`), z `egoType` StaticData,
   zapis grą; katalog bez zmian; test +1 → 141/141; wydanie **v54**.

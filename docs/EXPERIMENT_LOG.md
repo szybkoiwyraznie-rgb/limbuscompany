@@ -3377,3 +3377,28 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki PL **v54** — `dist/LCB_Czytanki_PL_2026-12-12_v54.zip`
   (112 plików MD, `3 121 707` B, SHA-256 `76db905d…eeae1`), ZIP na Dysku
   w folderze kanału. Wersji gry i patcha bez zmian.
+
+## E-131 · 2026-12-12 · Tagi kart E.G.O i Tożsamości w wierszu pod tytułem — Czytanki v55
+
+- **Prośba właściciela:** w plikach `ego_*` brakuje haseł kart E.G.O
+  (Płomień Czwartej Zapałki → „Spalona Dziewczynka”, Gwóźdź Klątwy →
+  „Obolały Miś”, Dożywotni Gulasz → „Bazylizupa”), a w `identity_*` tagi mają
+  stać przy sezonie, nie w tabeli.
+- **E.G.O:** tag = `abName` skillów karty — nazwa anomalii-źródła z danych gry
+  (`Skills_Ego*`), tuż po typie: `TETH · Spalona Dziewczynka · Season 1:
+  Orientation`, `TETH · Obolały Miś · Standard`. Karty podstawowe mają
+  w `abName` nazwę Grzesznika — to nie jest tag, więc linia zostaje
+  `ZAYIN · Standard`. Wynik: 106 kart z tagiem, 12 podstawowych bez.
+  Uwaga: polskie `abName` pochodzą z tłumaczenia AI (`origin: ai` w
+  `tlumaczenie/pliki/Skills_Ego*`) — do przeglądu przez Tłumacza.
+- **Identity:** tagi (`unitKeywordList` + `associationList`, E-117) przeniesione
+  do wiersza pod tytułem, po przydziale — `Standard · Limbus Company, LCB`,
+  `Standard · Fikserzy, Stowarzyszenie Seven`; usunięte z wiersza „Tagi”
+  tabeli parametrów i z kolumny „Katalogu Identity” (kolumny: Rzadkość,
+  Identity, Sezon, Grzech wyróżniony, Słowa kluczowe). 197 profili.
+- **Testy:** `test_profile` (wiersz pod tytułem z tagami, brak `| Tagi |`,
+  nagłówek katalogu bez kolumny), `test_card_type_sits_on_the_line_under_the_title`
+  (tag `Synthetic Teddy` przy typie; karta podstawowa bez tagu); 141/141.
+- **Wydanie:** Czytanki PL **v55** — `dist/LCB_Czytanki_PL_2026-12-12_v55.zip`
+  (112 plików MD, `3 120 565` B, SHA-256 `505b718b…1829`), ZIP na Dysku
+  w folderze kanału. Wersji gry i patcha bez zmian.

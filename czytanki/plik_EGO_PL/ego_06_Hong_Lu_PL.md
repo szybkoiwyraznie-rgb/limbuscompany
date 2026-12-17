@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -78,7 +78,7 @@ Początek walki: sojusznik z najniższym SP odzyskuje SP równe najwyższemu Abs
 - z wyłączeniem sojuszników w Panice
 
 ### Różowe Pożądanie
-TETH · Season 1: Orientation
+TETH · Różowe Trzewiki · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -136,7 +136,7 @@ na cel lewej Umiejętności Panelu Sterowania, na koniec ataku tej Umiejętnośc
 nakłada (Absolutnego Rezonansu Żądzy / 4) zwiększenia otrzymywanych obrażeń od Żądzy następnej tury
 
 ### Rozdzieracz Wymiarów
-HE · Standard
+HE · Zabłąkany Pasażer · Standard
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -191,7 +191,7 @@ przy trafieniu wroga posiadającego negatywne efekty zyskuje +1 Licznika [Ładun
 przy spadku HP do 0 zużywa wszystkie Liczniki [Ładunek], lecąc HP proporcjonalnie do zużytych Liczników (1 raz na walkę; maks. 25% HP)
 
 ### Soda
-TETH · Season 2: Reminiscence [M.O.R.Z.E.]
+TETH · Wellcheers · Season 2: Reminiscence [M.O.R.Z.E.]
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -249,7 +249,7 @@ za każde pokonanie wroga wartość leczenia rośnie o 2 (maks. 9)
 rosnąca wartość resetuje się na początku fali
 
 ### Wrząca Korozja
-HE · Season 3: Bon Voyage
+HE · Wędrowna Perła · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -310,7 +310,7 @@ Moneta 1: [Przy Trafieniu] nakłada 2 Więzy następnej tury
 przy trafieniu tej jednostki jeżeli HP niższe niż 50% Maks. HP nakłada 1 [Rozerwanie] na atakującego. (uruchamia się (Absolutny Rezonans Obżarstwa) razy na turę)
 
 ### Głuche Zawodzenie
-TETH · Standard
+TETH · Zapłakana Ropucha · Standard
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -377,7 +377,7 @@ Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 przy wywołaniu [Wybuch Drżenia] na wrogu Umiejętnością tej jednostki nakłada na wroga 1 [Spadek Poziomu Ataku] i 2 [Spadek Poziomu Obrony] następnej tury. (3 razy na turę, wliczając Umiejętności E.G.O)
 
 ### Pętla
-TETH · Season 5: Oblivion
+TETH · Łowczyni Róż · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -461,7 +461,7 @@ Moneta 3: [Przy Trafieniu] zadaje +1% obrażeń za każde [Rozerwanie] celu (mak
 jeżeli [Rozerwanie] lub [Krwawienie] pokonuje wroga lub sojusznika, nakłada 2 [Pętla] na losowego wroga i zyskuje 1 [Pośpiech] następnej tury (1 raz na turę)
 
 ### Łzy Skażonej Krwi
-WAW · Season 6: Zàng Huā Yín
+WAW · Yinglong · Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -603,7 +603,7 @@ przy śmierci tej jednostki
 - następnej tury nakłada 1 [Spadek Mocy Ataku] na wszystkich wrogów (1 raz na turę)
 
 ### Wolę Być Sobą
-HE · Collaboration - Limited
+HE · Ling · Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -713,7 +713,7 @@ Koniec tury: spośród zasobów E.G.O zużywanych przy użyciu To Remain Oneself
 zadaje +1% obrażeń za każde 1 skumulowane zużycie lub utratę [Thunderer] lub [Wyższy Thunderer] w tej walce (maks. 15%)
 
 ### Odrzucenie
-ZAYIN · Season 8: Punctum
+ZAYIN · Mieszkaniec Metropolaris · Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -800,7 +800,7 @@ Koniec tury: jeżeli ta jednostka nie była trafiona w tej turze, odzyskuje 4 SP
 - jeżeli ta jednostka ma 2+ Podstawowe Umiejętności Ataku z Monetą Minus, zamiast tego traci 4 SP (nie obniża SP tej jednostki poniżej -40)
 
 ### Miecz Hartowany Łzami
-HE · Walpurgisnacht - X
+HE · Rycerz Rozpaczy · Walpurgisnacht - X
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 

@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,36 +24,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               | Sezon                                     | Grzech wyróżniony | Tagi                                        | Słowa kluczowe                  |
-| -------: | -------------------------------------- | ----------------------------------------- | ----------------- | ------------------------------------------- | ------------------------------- |
-|        0 | Grzesznik LCB                          | Standard                                  | Żądza             | Limbus Company, LCB                         | Krwawienie                      |
-|      000 | Agent porządkowy 3. poziomu W Corp.    | Standard                                  | Lenistwo          | W Corp.                                     | Ładunek, Rozerwanie             |
-|       00 | Dyrektor Południowej Sekcji 5          | Standard                                  | Gniew             | Fikserzy, Stowarzyszenie Shi                | Oddech                          |
-|          |   Stowarzyszenia Shi                   |                                           |                   |                                             |                                 |
-|       00 | Średni Młot N Corp.                    | Season 1: Orientation                     | Gniew             | N Corp., Fanatyk N Corp.                    | Drżenie, Krwawienie             |
-|      000 | Dyrektor Południowej Sekcji 5          | Standard                                  | Pycha             | Fikserzy, Stowarzyszenie Cinq               | —                               |
-|          |   Stowarzyszenia Cinq                  |                                           |                   |                                             |                                 |
-|      000 | Młodsza Siostra Środkowego Palca       | Season 3: Bon Voyage                      | Zazdrość          | Palce, Środkowy Palec                       | Krwawienie                      |
-|       00 | Lobotomy E.G.O:: Latarnia              | Walpurgisnacht - II                       | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Rozerwanie                      |
-|          |                                        |                                           |                   |   Corp.                                     |                                 |
-|       00 | Zabójca Rodu Ostrza                    | Season 3: Bon Voyage [Poświęcić Ciało, by | Lenistwo          | Syndykat, Ród Ostrza                        | Oddech                          |
-|          |                                        |   Zmiażdżyć Kości]                        |                   |                                             |                                 |
-|      000 | Poborca 3. klasy T Corp.               | Standard                                  | Obżar.            | T Corp.                                     | Drżenie                         |
-|      000 | Zarządca La Manchalandu                | Season 5: Oblivion                        | Gniew             | Krwiopijca, Drugi krewniak, La Manchaland   | Krwawienie                      |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq | Standard                                  | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech, Oparzenie               |
-|      000 | Lobotomy E.G.O:: W Imię Miłości i      | Walpurgisnacht - VI                       | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Ładunek, Rozerwanie, Zatonięcie |
-|          |   Nienawiści                           |                                           |                   |   Corp.                                     |                                 |
-|      000 | Wataha Heishou - Gałąź Wei             | Season 6: Zàng Huā Yín                    | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Wei, | Rozerwanie, Zatonięcie          |
-|          |                                        |                                           |                   |   H Corp.                                   |                                 |
-|      000 | Pełnomocnik Wskaziciela - Rozkwitłe    | Season 7: Kumo no ito · oti on akA        | Żądza             | Palce, Wskaziciel, Dom Pająków              | Oddech, Zatonięcie              |
-|          |   E.G.O:: Pełnomocnictwo               |                                           |                   |                                             |                                 |
-|      000 | Haute Couture:: Le Noir Menedżer marki | Season 8: Punctum                         | Pycha             | Le Noir, Sisyphe                            | Ładunek, Drżenie                |
-|      000 | Fikser Biura Klin                      | Walpurgisnacht - X                        | Lenistwo          | Fikserzy, Biuro Klin                        | Oddech, Drżenie                 |
+| Rzadkość | Identity                                                   | Sezon                                                      | Grzech wyróżniony | Słowa kluczowe                  |
+| -------: | ---------------------------------------------------------- | ---------------------------------------------------------- | ----------------- | ------------------------------- |
+|        0 | Grzesznik LCB                                              | Standard                                                   | Żądza             | Krwawienie                      |
+|      000 | Agent porządkowy 3. poziomu W Corp.                        | Standard                                                   | Lenistwo          | Ładunek, Rozerwanie             |
+|       00 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi           | Standard                                                   | Gniew             | Oddech                          |
+|       00 | Średni Młot N Corp.                                        | Season 1: Orientation                                      | Gniew             | Drżenie, Krwawienie             |
+|      000 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq          | Standard                                                   | Pycha             | —                               |
+|      000 | Młodsza Siostra Środkowego Palca                           | Season 3: Bon Voyage                                       | Zazdrość          | Krwawienie                      |
+|       00 | Lobotomy E.G.O:: Latarnia                                  | Walpurgisnacht - II                                        | Zazdrość          | Rozerwanie                      |
+|       00 | Zabójca Rodu Ostrza                                        | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] | Lenistwo          | Oddech                          |
+|      000 | Poborca 3. klasy T Corp.                                   | Standard                                                   | Obżar.            | Drżenie                         |
+|      000 | Zarządca La Manchalandu                                    | Season 5: Oblivion                                         | Gniew             | Krwawienie                      |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq                     | Standard                                                   | Obżar.            | Oddech, Oparzenie               |
+|      000 | Lobotomy E.G.O:: W Imię Miłości i Nienawiści               | Walpurgisnacht - VI                                        | Zazdrość          | Ładunek, Rozerwanie, Zatonięcie |
+|      000 | Wataha Heishou - Gałąź Wei                                 | Season 6: Zàng Huā Yín                                     | Żądza             | Rozerwanie, Zatonięcie          |
+|      000 | Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo | Season 7: Kumo no ito · oti on akA                         | Żądza             | Oddech, Zatonięcie              |
+|      000 | Haute Couture:: Le Noir Menedżer marki                     | Season 8: Punctum                                          | Pycha             | Ładunek, Drżenie                |
+|      000 | Fikser Biura Klin                                          | Walpurgisnacht - X                                         | Lenistwo          | Oddech, Drżenie                 |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Don Quixote
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -65,7 +58,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -153,7 +145,7 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 - **Porażka:** Kch… Zapłacą… za to… zapłacą…
 
 ### 000 Agent porządkowy 3. poziomu W Corp. — Don Quixote
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -165,7 +157,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -260,7 +251,7 @@ Na początku walki zwiększa w tej turze Licznik Ładunku o (Rezonans Przygnębi
 - **Porażka:** Ja… nigdy się nie poddam…
 
 ### 00 Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi — Don Quixote
-Standard
+Standard · Fikserzy, Stowarzyszenie Shi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -272,7 +263,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Shi                                          |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -366,7 +356,7 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 - **Porażka:** Już nie wiem. Księżyc zachodzi… Czy sprawiedliwość naprawdę kiedyś się dokona?
 
 ### 00 Średni Młot N Corp. — Don Quixote
-Season 1: Orientation
+Season 1: Orientation · N Corp., Fanatyk N Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -378,7 +368,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Drżenie, Krwawienie                                                   |
 | Data aktualizacji         | 20230504                                                              |
 
@@ -485,7 +474,7 @@ Sojusznik z najniższą Poczytalnością wśród posiadających Fanatyzm zadaje 
 - **Porażka:** I-hi-hi-hi… Byłam… bezsilna… by oczyścić zło.
 
 ### 000 Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq — Don Quixote
-Standard
+Standard · Fikserzy, Stowarzyszenie Cinq
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -497,7 +486,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | —                                                                     |
 | Data aktualizacji         | 20230720                                                              |
 
@@ -602,7 +590,7 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 - **Porażka:** Kh… cóż za hańba…
 
 ### 000 Młodsza Siostra Środkowego Palca — Don Quixote
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Palce, Środkowy Palec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -614,7 +602,6 @@ Season 3: Bon Voyage
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20231123                                                              |
 
@@ -766,7 +753,7 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 - **Porażka:** Nie zapominaj… że Środkowy Palec pamięta… zapisuje… i odpłaca.
 
 ### 00 Lobotomy E.G.O:: Latarnia — Don Quixote
-Walpurgisnacht - II
+Walpurgisnacht - II · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -778,7 +765,6 @@ Walpurgisnacht - II
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20240111                                                              |
 
@@ -907,7 +893,7 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 - **Porażka:** Snadź to ja… miałam zostać schrupana przez te zęby.
 
 ### 00 Zabójca Rodu Ostrza — Don Quixote
-Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
+Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, Ród Ostrza
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -919,7 +905,6 @@ Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20240222                                                              |
 
@@ -1044,7 +1029,7 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 - **Porażka:** Widać szermierka ma skazę… Musiałam się bardzo rozleniwić. Będę ćwiczyć pilniej…
 
 ### 000 Poborca 3. klasy T Corp. — Don Quixote
-Standard
+Standard · T Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1056,7 +1041,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | T Corp.                                                               |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240627                                                              |
 
@@ -1186,7 +1170,7 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Dr
 - **Porażka:** Wskaźnik odzysku czasu poniżej normy… Źle spożytkowałam czas i oto zawiodłam…
 
 ### 000 Zarządca La Manchalandu — Don Quixote
-Season 5: Oblivion
+Season 5: Oblivion · Krwiopijca, Drugi krewniak, La Manchaland
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1198,7 +1182,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Krwiopijca, Drugi krewniak, La Manchaland                             |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20241212                                                              |
 
@@ -1536,7 +1519,7 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 - **Porażka:** This was to be expected, for we do not possess the strength that our Father wields. Thus we retreat for now, but should more blood spill...
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Don Quixote
-Standard
+Standard · Fikserzy, Stowarzyszenie Cinq
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1548,7 +1531,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech, Oparzenie                                                     |
 | Data aktualizacji         | 20250306                                                              |
 
@@ -1714,7 +1696,7 @@ Zadaje +(Moc [Oparzenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 - **Porażka:** Ne'er did I once imagine that I would be defeated, despite the complicatedness of this contract... F-fie... they are to discover that I have absconded from training in favor of roaming the streets...! Agh, what must I do...?!
 
 ### 000 Lobotomy E.G.O:: W Imię Miłości i Nienawiści — Don Quixote
-Walpurgisnacht - VI
+Walpurgisnacht - VI · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1726,7 +1708,6 @@ Walpurgisnacht - VI
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 15%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Ładunek, Rozerwanie, Zatonięcie                                       |
 | Data aktualizacji         | 20250717                                                              |
 
@@ -2031,7 +2012,7 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładunek] wśród zyskujących Liczni
 - **Porażka:** So... this is what it hath all come to. I'm just like them. I failed the suppression, I'm a useless— Nngh, get out of my head... The voices, make it stop...!
 
 ### 000 Wataha Heishou - Gałąź Wei — Don Quixote
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Wataha Heishou, Wataha Heishou - Gałąź Wei, H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2043,7 +2024,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Wei, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie, Zatonięcie                                                |
 | Data aktualizacji         | 20251120                                                              |
 
@@ -2234,7 +2214,7 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 - **Porażka:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
 
 ### 000 Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo — Don Quixote
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Palce, Wskaziciel, Dom Pająków
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2246,7 +2226,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Palce, Wskaziciel, Dom Pająków                                        |
 | Słowa kluczowe            | Oddech, Zatonięcie                                                    |
 | Data aktualizacji         | 20260108                                                              |
 
@@ -2607,7 +2586,7 @@ Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytal
 - **Porażka:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
 
 ### 000 Haute Couture:: Le Noir Menedżer marki — Don Quixote
-Season 8: Punctum
+Season 8: Punctum · Le Noir, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2619,7 +2598,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20261001                                                              |
 
@@ -2986,7 +2964,7 @@ Na początku walki za każdego 1 Sojusznika [Tożsamość Ładunku] na polu wszy
 - **Porażka:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
 
 ### 000 Fikser Biura Klin — Don Quixote
-Walpurgisnacht - X
+Walpurgisnacht - X · Fikserzy, Biuro Klin
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2998,7 +2976,6 @@ Walpurgisnacht - X
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Biuro Klin                                                  |
 | Słowa kluczowe            | Oddech, Drżenie                                                       |
 | Data aktualizacji         | 20261112                                                              |
 

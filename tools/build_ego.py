@@ -14,8 +14,10 @@ Identity profile files (``tools/build_profiles.py``):
   story-only gear ``Egos-a1c9p3`` that ``build_ego`` used to fold into the
   base card as a bare „Wariant”);
 * per card: the risk class (``egoType`` — ``ZAYIN``/``TETH``/``HE``/``WAW``/
-  ``ALEPH``, on the line under the title next to the in-game assignment), the
-  subtitle, the Awakening skill with power per Uptie and its
+  ``ALEPH``) and the card's source (``abName`` — the abnormality it was cut
+  from, shown as the card's tag; the starting cards carry the Sinner's name
+  there and get no tag) on the line under the title, next to the in-game
+  assignment, the subtitle, the Awakening skill with power per Uptie and its
   coin texts, the Erosion skill when the card has one, the swapped skill of a
   card that trades its Awakening for another one (``additionalList``), the
   passives bound to the card (``awakeningPassiveList``, with their awakening
@@ -87,6 +89,19 @@ class Library:
         self.events = event_names("ego")
         self.event_labels = event_titles(texts, lang=texts.lang)
         self.characters = texts.by_id("Characters")
+        # źródło karty — tag przy typie karty (E-131): pole ``abName`` skillów E.G.O
+        # (w grze nazwa anomalii, z której karta powstała: „Spalona Dziewczynka”).
+        # Karty podstawowe mają tu nazwę Grzesznika — to nie jest tag (patrz card()).
+        self.card_abnormality: dict[int, str] = {}
+        for key in sorted((k for k in self.skill_texts if str(k).isdigit()), key=int):
+            card = int(key) // 100
+            if card in self.card_abnormality:
+                continue
+            for level in self.skill_texts[key].get("levelList") or []:
+                source = one_line(to_markdown(level.get("abName")))
+                if source:
+                    self.card_abnormality[card] = source
+                    break
         self.sins = {k: one_line(to_markdown(v.get("name"))) for k, v in texts.by_id("AttributeText").items()}
         self.ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
         # E.G.O voice lines: EGOVoiceDig/Voice_EGO_<Name>_<char>.json, one row per card
@@ -263,7 +278,13 @@ class Library:
         # typ karty = klasa zagrożenia E.G.O (E-130): wartość ``egoType`` z tabeli
         # ``StaticData`` ``ego``, dokładnie zapisana w grze (ZAYIN/TETH/HE/WAW/ALEPH)
         kind = row.get("egoType") or "—"
-        out += [f"### {name}", f"{kind} · {assignment}", ""]
+        # tag = źródło karty (E-131), tuż przy typie; karty podstawowe mają
+        # w ``abName`` nazwę Grzesznika — to nie jest tag, więc pomijamy
+        sinner = one_line(to_markdown(self.characters.get(str(self.character), {}).get("name")))
+        source = self.card_abnormality.get(card_id, "")
+        source = "" if not source or source == sinner else source
+        line = f"{kind} · {source} · {assignment}" if source else f"{kind} · {assignment}"
+        out += [f"### {name}", line, ""]
         if subtitle:
             out += [f"*{subtitle}*", ""]
         self.voice_block(card_id, out)
@@ -358,7 +379,8 @@ class Library:
                "bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).",
                "- **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.",
                "- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, "
-               "`WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, "
+               "`WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty "
+               "podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, "
                "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.",
                "- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel "
                "`EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym "

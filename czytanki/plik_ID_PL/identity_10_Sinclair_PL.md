@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,32 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                                    | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
-| -------: | ---------------------------------------- | ---------------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
-|        0 | Grzesznik LCB                            | Standard                                 | Pycha             | Limbus Company, LCB                         | Rozerwanie            |
-|      000 | Zabójca Rodu Ostrza                      | Standard                                 | Obżar.            | Syndykat, Ród Ostrza                        | Oddech, Krwawienie    |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei  | Standard                                 | Przygnębienie     | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
-|       00 | Szef Los Mariachis                       | Season 1: Orientation                    | Lenistwo          | Syndykat, Zaułki, Los Mariachis             | Oddech, Zatonięcie    |
-|      000 | Ten, który będzie dzierżył               | Season 1: Orientation                    | Gniew             | N Corp., Fanatyk N Corp.                    | Krwawienie, Oparzenie |
-|       00 | Lobotomy E.G.O:: Czerwony Arkusz         | Season 2: Reminiscence                   | Żądza             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki    | Rozerwanie            |
-|       00 | Fikser Stoczni Trzonowiec                | Season 2: Reminiscence [M.O.R.Z.E.]      | Przygnębienie     | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
-|      000 | Dyrektor Południowej Sekcji 4            | Standard                                 | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
-|          |   Stowarzyszenia Cinq                    |                                          |                   |                                             |                       |
-|      000 | Fikser Biura Jutrzenka                   | Walpurgisnacht - III                     | Przygnębienie     | Fikserzy, Biuro Jutrzenka                   | Oparzenie             |
-|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei   | Season 5: Oblivion                       | Żądza             | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
-|      000 | Północna Sekcja 3 Stowarzyszenia Devyat' | Standard                                 | Obżar.            | Fikserzy, Stowarzyszenie Devyat'            | Rozerwanie            |
-|      000 | Młodszy Brat Środkowego Palca            | Standard                                 | Obżar.            | Palce, Środkowy Palec                       | Krwawienie            |
-|      000 | Soldato II Wschodniego Kciuka            | Season 6: Zàng Huā Yín                   | Gniew             | Palce, Soldato II, Kciuk                    | Oparzenie, Drżenie    |
-|      000 | Wataha Heishou - Gałąź You               | Season 6: Zàng Huā Yín [Wiosenne Szlify] | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, | Rozerwanie, Oparzenie |
-|          |                                          |                                          |                   |   H Corp.                                   |                       |
-|      000 | Dom Pająków: Uczeń z Małego Palca        | Season 7: Kumo no ito · oti on akA       | Przygnębienie     | Dom Pająków                                 | Oddech, Krwawienie    |
-|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge  | Season 8: Punctum                        | Obżar.            | Le Rouge, Sisyphe                           | Ładunek, Krwawienie   |
-|      000 | Fikser Biura Klin                        | Walpurgisnacht - X                       | Obżar.            | Fikserzy, Biuro Klin                        | Oddech, Drżenie       |
+| Rzadkość | Identity                                          | Sezon                                    | Grzech wyróżniony | Słowa kluczowe        |
+| -------: | ------------------------------------------------- | ---------------------------------------- | ----------------- | --------------------- |
+|        0 | Grzesznik LCB                                     | Standard                                 | Pycha             | Rozerwanie            |
+|      000 | Zabójca Rodu Ostrza                               | Standard                                 | Obżar.            | Oddech, Krwawienie    |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei           | Standard                                 | Przygnębienie     | Drżenie               |
+|       00 | Szef Los Mariachis                                | Season 1: Orientation                    | Lenistwo          | Oddech, Zatonięcie    |
+|      000 | Ten, który będzie dzierżył                        | Season 1: Orientation                    | Gniew             | Krwawienie, Oparzenie |
+|       00 | Lobotomy E.G.O:: Czerwony Arkusz                  | Season 2: Reminiscence                   | Żądza             | Rozerwanie            |
+|       00 | Fikser Stoczni Trzonowiec                         | Season 2: Reminiscence [M.O.R.Z.E.]      | Przygnębienie     | Drżenie               |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq | Standard                                 | Obżar.            | Oddech                |
+|      000 | Fikser Biura Jutrzenka                            | Walpurgisnacht - III                     | Przygnębienie     | Oparzenie             |
+|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei            | Season 5: Oblivion                       | Żądza             | Drżenie               |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'          | Standard                                 | Obżar.            | Rozerwanie            |
+|      000 | Młodszy Brat Środkowego Palca                     | Standard                                 | Obżar.            | Krwawienie            |
+|      000 | Soldato II Wschodniego Kciuka                     | Season 6: Zàng Huā Yín                   | Gniew             | Oparzenie, Drżenie    |
+|      000 | Wataha Heishou - Gałąź You                        | Season 6: Zàng Huā Yín [Wiosenne Szlify] | Żądza             | Rozerwanie, Oparzenie |
+|      000 | Dom Pająków: Uczeń z Małego Palca                 | Season 7: Kumo no ito · oti on akA       | Przygnębienie     | Oddech, Krwawienie    |
+|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge           | Season 8: Punctum                        | Obżar.            | Ładunek, Krwawienie   |
+|      000 | Fikser Biura Klin                                 | Walpurgisnacht - X                       | Obżar.            | Oddech, Drżenie       |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Sinclair
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -61,7 +59,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -147,7 +144,7 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 - **Porażka:** Przepraszam. Powinienem był się bardziej postarać… Chyba wciąż jeszcze dużo mi brakuje.
 
 ### 000 Zabójca Rodu Ostrza — Sinclair
-Standard
+Standard · Syndykat, Ród Ostrza
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -159,7 +156,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -273,7 +269,7 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 - **Porażka:** W decydującej chwili się zawahałem. To moja wina…
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Zwei — Sinclair
-Standard
+Standard · Fikserzy, Stowarzyszenie Zwei
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -285,7 +281,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -387,7 +382,7 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 - **Porażka:** Nie udało mi się was ochronić. Myślałem, że tym razem będzie inaczej…
 
 ### 00 Szef Los Mariachis — Sinclair
-Season 1: Orientation
+Season 1: Orientation · Syndykat, Zaułki, Los Mariachis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -399,7 +394,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Syndykat, Zaułki, Los Mariachis                                       |
 | Słowa kluczowe            | Oddech, Zatonięcie                                                    |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -503,7 +497,7 @@ Po skutecznym uniku, z szansą (Rezonans Przygnębienia x 5)%, Obniża Próg Prz
 - **Porażka:** Będzie jeszcze okazja. Wystarczy znów potrząsnąć.
 
 ### 000 Ten, który będzie dzierżył — Sinclair
-Season 1: Orientation
+Season 1: Orientation · N Corp., Fanatyk N Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -515,7 +509,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie, Oparzenie                                                 |
 | Data aktualizacji         | 20230504                                                              |
 
@@ -635,7 +628,7 @@ Jeżeli Poczytalność tego sojusznika jest poniżej 0, im niższa Poczytalnoś�
 - **Porażka:** Cholera, dlaczego? Grrr…
 
 ### 00 Lobotomy E.G.O:: Czerwony Arkusz — Sinclair
-Season 2: Reminiscence
+Season 2: Reminiscence · Sprzęt E.G.O, Sojusz Wyzwolenia Techniki
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -647,7 +640,6 @@ Season 2: Reminiscence
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                              |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230629                                                              |
 
@@ -750,7 +742,7 @@ Przy trafieniu, jeżeli cel ma [Rozerwanie], zyskuje 1 Talizmanu
 - **Porażka:** Czyżby… przeklęty nie nadawał się nawet do tego, by przeklinać innych…
 
 ### 00 Fikser Stoczni Trzonowiec — Sinclair
-Season 2: Reminiscence [M.O.R.Z.E.]
+Season 2: Reminiscence [M.O.R.Z.E.] · Fikserzy, Biuro Trzonowiec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -762,7 +754,6 @@ Season 2: Reminiscence [M.O.R.Z.E.]
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Biuro Trzonowiec                                            |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230727                                                              |
 
@@ -867,7 +858,7 @@ Przy trafieniu awersem przy 10+ Licznika Drżenia, efekty monet nakładają o 1 
 - **Porażka:** Nie… nie myślałem, że tak będzie… Czegoś zabrakło?
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq — Sinclair
-Standard
+Standard · Fikserzy, Stowarzyszenie Cinq
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -879,7 +870,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20231221                                                              |
 
@@ -996,7 +986,7 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 - **Porażka:** To nie może się tak skończyć. Mogę jeszcze, jeszcze lepiej!
 
 ### 000 Fikser Biura Jutrzenka — Sinclair
-Walpurgisnacht - III
+Walpurgisnacht - III · Fikserzy, Biuro Jutrzenka
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1008,7 +998,6 @@ Walpurgisnacht - III
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Biuro Jutrzenka                                             |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20240502                                                              |
 
@@ -1224,7 +1213,7 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Opa
 - **Porażka:** To jeszcze nie czas… Muszę wezwać pomoc…
 
 ### 00 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Sinclair
-Season 5: Oblivion
+Season 5: Oblivion · Fikserzy, Stowarzyszenie Zwei
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1236,7 +1225,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60%                                                                   |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20241010                                                              |
 
@@ -1369,7 +1357,7 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 - **Porażka:** We... failed the contract. I couldn't protect anyone... They're... all dead...
 
 ### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Sinclair
-Standard
+Standard · Fikserzy, Stowarzyszenie Devyat'
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1381,7 +1369,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Devyat'                                      |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20241128                                                              |
 
@@ -1559,7 +1546,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozerwanie], nakłada 
 - **Porażka:** Pant... pant... I-I'm almost there, Poludnitsa! I just need five more minutes, please...!
 
 ### 000 Młodszy Brat Środkowego Palca — Sinclair
-Standard
+Standard · Palce, Środkowy Palec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1571,7 +1558,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20250403                                                              |
 
@@ -1743,7 +1729,7 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 - **Porażka:** ... I don't care that we failed. It's my failure, not the Middle's. And the Middle always pays its debts.
 
 ### 000 Soldato II Wschodniego Kciuka — Sinclair
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Palce, Soldato II, Kciuk
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1755,7 +1741,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Palce, Soldato II, Kciuk                                              |
 | Słowa kluczowe            | Oparzenie, Drżenie                                                    |
 | Data aktualizacji         | 20250619                                                              |
 
@@ -1957,7 +1942,7 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 - **Porażka:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
 
 ### 000 Wataha Heishou - Gałąź You — Sinclair
-Season 6: Zàng Huā Yín [Wiosenne Szlify]
+Season 6: Zàng Huā Yín [Wiosenne Szlify] · Wataha Heishou, Wataha Heishou - Gałąź You, H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1969,7 +1954,6 @@ Season 6: Zàng Huā Yín [Wiosenne Szlify]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź You, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie, Oparzenie                                                 |
 | Data aktualizacji         | 20250828                                                              |
 
@@ -2142,7 +2126,7 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Oparzenie] albo [Rozerwan
 - **Porażka:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
 
 ### 000 Dom Pająków: Uczeń z Małego Palca — Sinclair
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Dom Pająków
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2154,7 +2138,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Dom Pająków                                                           |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20260205                                                              |
 
@@ -2340,7 +2323,7 @@ Na koniec walki, przy Mocy [Oddech] 20+, zwiększa własny Licznik [Oddech] o 1
 - **Porażka:** It seems my lowly self's usefulness... has run its course here. This sword of mine is still soft and dull—unable to safeguard the fragile, delicate master I serve, nor attain the uttermost height of the Way of the Blade. In the end, I have achieved nothing of worth...
 
 ### 000 Haute Couture:: Szkarłatny Bóg Le Rouge — Sinclair
-Season 8: Punctum
+Season 8: Punctum · Le Rouge, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2352,7 +2335,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Le Rouge, Sisyphe                                                     |
 | Słowa kluczowe            | Ładunek, Krwawienie                                                   |
 | Data aktualizacji         | 20261015                                                              |
 
@@ -2929,7 +2911,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 - **Porażka:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
 
 ### 000 Fikser Biura Klin — Sinclair
-Walpurgisnacht - X
+Walpurgisnacht - X · Fikserzy, Biuro Klin
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2941,7 +2923,6 @@ Walpurgisnacht - X
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Biuro Klin                                                  |
 | Słowa kluczowe            | Oddech, Drżenie                                                       |
 | Data aktualizacji         | 20261112                                                              |
 

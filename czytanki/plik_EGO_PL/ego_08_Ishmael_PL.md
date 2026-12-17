@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -67,7 +67,7 @@ Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 jeżeli szansa wygranej Walki jest korzystna lub lepsza, Moc Walce +2. jeżeli szansa wygranej Walki jest niekorzystna lub gorsza, Moc Walce -2
 
 ### Różowe Pożądanie
-TETH · Season 1: Orientation
+TETH · Różowe Trzewiki · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -126,7 +126,7 @@ Moneta 1: [Przy Trafieniu] nakłada 5 [Spętanie] następnej tury
 przy wygranej Walce nakłada 1 [Różowe wstążki]
 
 ### Gwiazda Płomiennego Kwiatu
-HE · Standard
+HE · Ćma Płomiennego Kwiatu · Standard
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -187,7 +187,7 @@ Moneta 1: [Przy Trafieniu] podnosi Próg Przełamania o wartość 60% zadanych o
 przy trafieniu, jeżeli cel ma [Oparzenie], nakłada 1 Oparzenia na 3 losowych wrogów
 
 ### Capote
-TETH · Season 2: Reminiscence
+TETH · Spiżowy Byk · Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -239,7 +239,7 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik 
 przy atakowaniu celu z HP niższym niż 30% Umiejętności Grzechu Gniewu zadają +20% obrażeń
 
 ### Ślepa Obsesja
-WAW · Season 3: Bon Voyage
+WAW · Mętny Nurt Pożerający Sny · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -300,7 +300,7 @@ Moneta 1: [Koniec Ataku] nakłada 2 zwiększenia zadawanych obrażeń w tej i na
 na koniec tury nakłada 5 Zatonięcia na 1 innego sojusznika z najniższym HP, a następnej tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Ataku]
 
 ### Trzepot Skrzydeł
-HE · Walpurgisnacht - III
+HE · Święto Wróżek · Walpurgisnacht - III
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -385,7 +385,7 @@ przy trafieniu
 (7 razy na turę)
 
 ### Minione Dni
-TETH · Standard
+TETH · Portret Pewnego Dnia · Standard
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -468,7 +468,7 @@ jeżeli cel ma [Nieproszony Gość] lub efekt zmiany typu Paniki, Moc Walce +1.
 przy trafieniu w ten cel odzyskuje 5 SP dla 1 sojusznika z najniższym SP. (1 raz na turę)
 
 ### Świąteczny Koszmar
-HE · Season 5: Oblivion [Cud w Dystrykcie 20]
+HE · Przytulne Łóżko · Season 5: Oblivion [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -550,7 +550,7 @@ sojusznicy zyskują +1 więcej Licznika [Drżenie] z efektów Umiejętności lub
 - nie kumuluje się z Prezentem E.G.O o identycznym efekcie.
 
 ### Śmiertelna Stonoga
-ZAYIN · Season 6: Zàng Huā Yín
+ZAYIN · Apostoł Stonogi · Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -613,7 +613,7 @@ za każdym razem, gdy ta jednostka nakłada Siłę [Zatonięcie], Licznik [Zaton
 - przy Rezonansie Absolutnym 3+ przy tym samym warunku zamiast tego zyskuje 1 [Wzrost Poziomu Ataku] (maks. 3)
 
 ### Elegia Fal
-HE · Collaboration - Limited
+HE · Skadi · Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -728,7 +728,7 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 - w turach, w których ta jednostka Wróciła na pole lub Zastąpiła inną jednostkę: Min. i Maks. Szybkość +1, Moc Walce +1
 
 ### Łzy Skażonej Krwi
-— · —
+— · Yinglong · —
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 

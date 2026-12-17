@@ -9,7 +9,7 @@
 - **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -86,7 +86,7 @@ Moneta 1: [Przy Trafieniu] zyskuje 2 [Ochrona] następnej tury
 Początek walki: przy 3+ Umiejętnościach skierowanych na tę jednostkę zyskuje 3 Ochrony
 
 ### Cios bez Piątej Klepki
-TETH · Season 1: Orientation
+TETH · Chcesz oberwać? Boleśnie? · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -130,7 +130,7 @@ Moneta 1: podnosi Próg Przełamania o wartość 30% zadanych obrażeń
 przy HP niższym niż 25% użycie Umiejętności E.G.O \<Cios bez Piątej Klepki> daje tej jednostce co turę 3 zwiększenia Mocy Umiejętności, Wytrzymałości i Szybkości, ale umiera ona po 3 turach
 
 ### Egzekucja
-HE · Standard
+HE · Skribe Niebiańskiego Wykonawcy · Standard
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -175,7 +175,7 @@ Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 po wygranej Walce lewym Umiejętnością Panelu Sterowania nakłada 1 [Wzrost Mocy Ataku] lub [Wzrost Mocy Obrony] na losowego sojusznika następnej tury
 
 ### Capote
-HE · Season 2: Reminiscence
+HE · Spiżowy Byk · Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -245,7 +245,7 @@ Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Liczni
 Początek walki: przy 2+ Umiejętnościach skierowanych na tę jednostkę Moc Bazowa Umiejętności tej jednostki +1; przy trafieniu nakłada 1 [Oparzenie] na atakującego (5 razy na turę)
 
 ### Żal
-TETH · Walpurgisnacht - I
+TETH · Porzucony Morderca · Walpurgisnacht - I
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -316,7 +316,7 @@ Moc Bazowa lewej Umiejętności Panelu Sterowania tej jednostki -1, Moc Monety +
 Początek tury: przy Szybkości 4- zyskuje 1 zwiększenia Mocy Uderzenia
 
 ### Elektryczny Wrzask
-TETH · Season 4: Clear All Cathy
+TETH · Śniąca Elektryczna Owca · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -382,7 +382,7 @@ Początek walki: przy Rezonansie 4+ zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost
 jeżeli ten Rezonans był Rezonansem Zazdrości, nakłada powyższe efekty także na 2 sojuszników sąsiadujących z tą jednostką przy Panelu Sterowania
 
 ### Pragnienie-Mircalla
-WAW · Season 5: Oblivion
+WAW · Czterysta Róż · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -489,7 +489,7 @@ przy zadawaniu lub otrzymywaniu obrażeń [Krwawienie] leczy HP równe obrażeni
 - przy uruchomieniu efektu Umiejętności/Monety nakładającej [Krwawienie], jeżeli cel ma [Klin Róży], nakłada na cel 1 [Krwawienie] (2 razy na turę)
 
 ### Przeszłość na Przemiał
-WAW · Season 6: Zàng Huā Yín [Czas Zabijania Czasu]
+WAW · Parowa Maszyna Transportowa · Season 6: Zàng Huā Yín [Czas Zabijania Czasu]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -602,7 +602,7 @@ przy użyciu Umiejętności E.G.O zyskuje 1 [Zakumulowana Przeszłość] następ
 - po tym zyskuje 1 [Zakumulowana Przeszłość] przy każdym kolejnym zakończeniu tury
 
 ### Ostrze Spowite Cieniem
-HE · Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
+HE · Geseundae · Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -747,7 +747,7 @@ jeżeli ta jednostka ma [Trunek Pamięci] i otrzymuje obrażenia sprowadzające 
 - w stanie Przełamania dochodzi do siebie (poza wymuszonym Przełamaniem)
 
 ### Dziura
-WAW · Season 8: Punctum
+WAW · Wydrążony Człowiek · Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 

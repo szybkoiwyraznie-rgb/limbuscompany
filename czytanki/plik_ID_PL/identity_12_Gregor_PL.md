@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,33 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                       | Sezon                                     | Grzech wyróżniony | Tagi                                       | Słowa kluczowe               |
-| -------: | ---------------------------------------------- | ----------------------------------------- | ----------------- | ------------------------------------------ | ---------------------------- |
-|        0 | Grzesznik LCB                                  | Standard                                  | Przygnębienie     | Limbus Company, LCB                        | Rozerwanie                   |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         | Standard                                  | Gniew             | Fikserzy, Stowarzyszenie Liu               | Oparzenie                    |
-|      000 | Zastępca kierownika pierwszej klasy G Corp.    | Season 1: Orientation                     | Obżar.            | G Corp.                                    | Rozerwanie                   |
-|       00 | Pomoc kuchenna R.P.M.                          | Season 1: Orientation [Hell’s Chicken]    | Żądza             | Syndykat, Zaułki, R.P.M.                   | Krwawienie                   |
-|       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                    | Obżar.            | Fikserzy, Warsztat Różany Klucz            | Ładunek, Drżenie, Rozerwanie |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        | Standard                                  | Lenistwo          | Fikserzy, Stowarzyszenie Zwei              | —                            |
-|      000 | Zastępca kapitana Piratów Dwóch Haków          | Season 3: Bon Voyage                      | Żądza             | Syndykat, Piraci Dwóch Haków               | Oddech, Krwawienie           |
-|       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Poświęcić Ciało, by | Żądza             | Syndykat, Klan Kurokumo                    | Krwawienie                   |
-|          |                                                |   Zmiażdżyć Kości]                        |                   |                                            |                              |
-|      000 | Dziedzic Rodu Edgarów                          | Season 4: Clear All Cathy                 | Przygnębienie     | Ród Edgarów                                | Zatonięcie                   |
-|      000 | Proboszcz La Manchalandu                       | Season 5: Oblivion                        | Przygnębienie     | Krwiopijca, Trzeci krewniak, La Manchaland | Krwawienie, Rozerwanie       |
-|      000 | Ocalały z Biura Ognista Pięść                  | Season 5: Oblivion                        | Żądza             | Fikserzy, Biuro Ognista Pięść              | Oparzenie                    |
-|      000 | Wataha Heishou - Gałąź Si                      | Season 6: Zàng Huā Yín                    | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź Si, | Rozerwanie, Oddech           |
-|          |                                                |                                           |                   |   H Corp.                                  |                              |
-|      000 | Capitano Nocnych Szydeł                        | Walpurgisnacht - VII                      | Lenistwo          | Syndykat, Nocne szydło                     | Drżenie, Krwawienie          |
-|      000 | Lobotomy E.G.O:: Lamp                          | Season 7: Kumo no ito · oti on akA        | Przygnębienie     | Sprzęt E.G.O, Limbus Company, LCE          | Zatonięcie, Oparzenie        |
-|      000 | LCE E.G.O:: AEDD                               | Season 7: Kumo no ito · oti on akA        | Zazdrość          | Sprzęt E.G.O, Limbus Company, LCE          | Ładunek, Rozerwanie          |
-|          |                                                |   [Okresowe Badania LCB]                  |                   |                                            |                              |
-|      000 | Szef Biura Jutrzenka                           | Walpurgisnacht - IX                       | Gniew             | Fikserzy, Biuro Jutrzenka                  | Oparzenie, Drżenie           |
-|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                         | Obżar.            | Le Rouge, Sisyphe                          | Krwawienie, Ładunek          |
+| Rzadkość | Identity                                       | Sezon                                                      | Grzech wyróżniony | Słowa kluczowe               |
+| -------: | ---------------------------------------------- | ---------------------------------------------------------- | ----------------- | ---------------------------- |
+|        0 | Grzesznik LCB                                  | Standard                                                   | Przygnębienie     | Rozerwanie                   |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         | Standard                                                   | Gniew             | Oparzenie                    |
+|      000 | Zastępca kierownika pierwszej klasy G Corp.    | Season 1: Orientation                                      | Obżar.            | Rozerwanie                   |
+|       00 | Pomoc kuchenna R.P.M.                          | Season 1: Orientation [Hell’s Chicken]                     | Żądza             | Krwawienie                   |
+|       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                                     | Obżar.            | Ładunek, Drżenie, Rozerwanie |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        | Standard                                                   | Lenistwo          | —                            |
+|      000 | Zastępca kapitana Piratów Dwóch Haków          | Season 3: Bon Voyage                                       | Żądza             | Oddech, Krwawienie           |
+|       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] | Żądza             | Krwawienie                   |
+|      000 | Dziedzic Rodu Edgarów                          | Season 4: Clear All Cathy                                  | Przygnębienie     | Zatonięcie                   |
+|      000 | Proboszcz La Manchalandu                       | Season 5: Oblivion                                         | Przygnębienie     | Krwawienie, Rozerwanie       |
+|      000 | Ocalały z Biura Ognista Pięść                  | Season 5: Oblivion                                         | Żądza             | Oparzenie                    |
+|      000 | Wataha Heishou - Gałąź Si                      | Season 6: Zàng Huā Yín                                     | Pycha             | Rozerwanie, Oddech           |
+|      000 | Capitano Nocnych Szydeł                        | Walpurgisnacht - VII                                       | Lenistwo          | Drżenie, Krwawienie          |
+|      000 | Lobotomy E.G.O:: Lamp                          | Season 7: Kumo no ito · oti on akA                         | Przygnębienie     | Zatonięcie, Oparzenie        |
+|      000 | LCE E.G.O:: AEDD                               | Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]  | Zazdrość          | Ładunek, Rozerwanie          |
+|      000 | Szef Biura Jutrzenka                           | Walpurgisnacht - IX                                        | Gniew             | Oparzenie, Drżenie           |
+|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                                          | Obżar.            | Krwawienie, Ładunek          |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Gregor
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -62,7 +59,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -152,7 +148,7 @@ Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
 - **Porażka:** Przepraszam. Dziś jakoś nie mogłem się skupić. Bywają takie dni, nie?
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Gregor
-Standard
+Standard · Fikserzy, Stowarzyszenie Liu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -164,7 +160,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -272,7 +267,7 @@ Monety od 3. włącznie nakładają 1 Oparzenia przy trafieniu
 - **Porażka:** Coś dziś nie chce zapłonąć…
 
 ### 000 Zastępca kierownika pierwszej klasy G Corp. — Gregor
-Season 1: Orientation
+Season 1: Orientation · G Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -284,7 +279,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | G Corp.                                                               |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -385,7 +379,7 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 - **Porażka:** Więc… tak wygląda wojna. Nie nadawałem się.
 
 ### 00 Pomoc kuchenna R.P.M. — Gregor
-Season 1: Orientation [Hell’s Chicken]
+Season 1: Orientation [Hell’s Chicken] · Syndykat, Zaułki, R.P.M.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -397,7 +391,6 @@ Season 1: Orientation [Hell’s Chicken]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Zaułki, R.P.M.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230420                                                              |
 
@@ -497,7 +490,7 @@ Zwiększa leczenie pasywki „Improwizacja w kuchni” Szef Kuchni Ryōshū R.B.
 - **Porażka:** Ugh… To pewnie było niesmaczne mięso.
 
 ### 00 Fikser Warsztatu Różany Klucz — Gregor
-Season 2: Reminiscence
+Season 2: Reminiscence · Fikserzy, Warsztat Różany Klucz
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -509,7 +502,6 @@ Season 2: Reminiscence
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Warsztat Różany Klucz                                       |
 | Słowa kluczowe            | Ładunek, Drżenie, Rozerwanie                                          |
 | Data aktualizacji         | 20230608                                                              |
 
@@ -617,7 +609,7 @@ Nakłada +1 Rozerwania na cele posiadające [Drżenie]
 - **Porażka:** Ech, psiakość… Smar w ręce nie chciał chwycić… Trochę skrzypiała.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Zwei — Gregor
-Standard
+Standard · Fikserzy, Stowarzyszenie Zwei
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -629,7 +621,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | —                                                                     |
 | Data aktualizacji         | 20230810                                                              |
 
@@ -745,7 +736,7 @@ Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zys
 - **Porażka:** Sss… Misja nieudana… Tsk. Zapłaty nie będzie… Przyjdzie mi przy okazji rzucić palenie na siłę.
 
 ### 000 Zastępca kapitana Piratów Dwóch Haków — Gregor
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Syndykat, Piraci Dwóch Haków
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -757,7 +748,6 @@ Season 3: Bon Voyage
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Piraci Dwóch Haków                                          |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20231116                                                              |
 
@@ -889,7 +879,7 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 - **Porażka:** Ha… Wszystko zapamiętałem. Twarze, imiona… Jak wkroczy Starsza Siostra, będzie po was.
 
 ### 00 Wicedowódca Klanu Kurokumo — Gregor
-Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
+Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, Klan Kurokumo
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -901,7 +891,6 @@ Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20240222                                                              |
 
@@ -1023,7 +1012,7 @@ Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 7+ [Krwawienie], nakła
 - **Porażka:** …Nasz oddział. Dziś nikt nie je. Wszyscy do biura i czekać. Dziś wyduszę z was krew do ostatniej kropli…!
 
 ### 000 Dziedzic Rodu Edgarów — Gregor
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Ród Edgarów
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1035,7 +1024,6 @@ Season 4: Clear All Cathy
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Ród Edgarów                                                           |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240404                                                              |
 
@@ -1164,7 +1152,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 5 Poczytalno
 - **Porażka:** Widać to jeszcze nie był ten czas.
 
 ### 000 Proboszcz La Manchalandu — Gregor
-Season 5: Oblivion
+Season 5: Oblivion · Krwiopijca, Trzeci krewniak, La Manchaland
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1176,7 +1164,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 80%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Krwiopijca, Trzeci krewniak, La Manchaland                            |
 | Słowa kluczowe            | Krwawienie, Rozerwanie                                                |
 | Data aktualizacji         | 20241031                                                              |
 
@@ -1367,7 +1354,7 @@ W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje 
 - **Porażka:** Not only did I defy my Father... I sought blood... This failure is the humiliation I deserve.
 
 ### 000 Ocalały z Biura Ognista Pięść — Gregor
-Season 5: Oblivion
+Season 5: Oblivion · Fikserzy, Biuro Ognista Pięść
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1379,7 +1366,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 0%                                                              |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Biuro Ognista Pięść                                         |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20250306                                                              |
 
@@ -1533,7 +1519,7 @@ Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo poko
 - **Porażka:** ... I'll leave nothing but ashes next time. I won't leave even a drop of blood for you to lap on.
 
 ### 000 Wataha Heishou - Gałąź Si — Gregor
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1545,7 +1531,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.                    |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250515                                                              |
 
@@ -1691,7 +1676,7 @@ Jeżeli ginie w tym spotkaniu: każdej tury na początku walki nakłada 2 [Oddec
 - **Porażka:** Gonna have to keep things low-key for a while. Failing such an easy mission... guess I'll be sticking with this lord for a bit, huh?
 
 ### 000 Capitano Nocnych Szydeł — Gregor
-Walpurgisnacht - VII
+Walpurgisnacht - VII · Syndykat, Nocne szydło
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1703,7 +1688,6 @@ Walpurgisnacht - VII
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Syndykat, Nocne szydło                                                |
 | Słowa kluczowe            | Drżenie, Krwawienie                                                   |
 | Data aktualizacji         | 20251106                                                              |
 
@@ -1930,7 +1914,7 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 - **Porażka:** The Library, the Backstreets... It was pointless to think about escape routes. *shaky breath* Trying to outrun the Purge... couldn't cheat death... in the end.
 
 ### 000 Lobotomy E.G.O:: Lamp — Gregor
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Sprzęt E.G.O, Limbus Company, LCE
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1942,7 +1926,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Sprzęt E.G.O, Limbus Company, LCE                                     |
 | Słowa kluczowe            | Zatonięcie, Oparzenie                                                 |
 | Data aktualizacji         | 20260205                                                              |
 
@@ -2181,7 +2164,7 @@ Na koniec tury stosuje poniższe efekty na sojusznika z najwcześniejszą kolejn
 - **Porażka:** Hah... I see. There never was any beast... in this forest...
 
 ### 000 LCE E.G.O:: AEDD — Gregor
-Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]
+Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB] · Sprzęt E.G.O, Limbus Company, LCE
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2193,7 +2176,6 @@ Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Sprzęt E.G.O, Limbus Company, LCE                                     |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20260319                                                              |
 
@@ -2469,7 +2451,7 @@ Na koniec tury 3 sojuszników z najwcześniejszą kolejnością Przydziału każ
 - **Porażka:** Wrath is but a hideous emotion, nothing more. Still... emotional fluctuations may inevitably occur in such recreations of the past. *puff*
 
 ### 000 Szef Biura Jutrzenka — Gregor
-Walpurgisnacht - IX
+Walpurgisnacht - IX · Fikserzy, Biuro Jutrzenka
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2481,7 +2463,6 @@ Walpurgisnacht - IX
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Fikserzy, Biuro Jutrzenka                                             |
 | Słowa kluczowe            | Oparzenie, Drżenie                                                    |
 | Data aktualizacji         | 20260709                                                              |
 
@@ -2815,7 +2796,7 @@ Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodat
 - **Porażka:** I always knew... it would end this way. I've no attachment to life, but... I'm simply worried about the kid's future...
 
 ### 000 Haute Couture:: Le Rouge B2F Kłębowisko Kłębek — Gregor
-Season 8: Punctum
+Season 8: Punctum · Le Rouge, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2827,7 +2808,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Le Rouge, Sisyphe                                                     |
 | Słowa kluczowe            | Krwawienie, Ładunek                                                   |
 | Data aktualizacji         | 20261126                                                              |
 

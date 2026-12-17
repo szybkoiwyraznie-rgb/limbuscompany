@@ -351,7 +351,11 @@ class Library:
     def profile(self, pid: int, out: list[str]) -> None:
         row = self.personalities[pid]
         title, name = self.identity_name(pid)
-        out += [f"### {RANK.get(row.get('rank'), '?')} {title} — {name}", self.season(row), ""]
+        # wiersz pod tytułem: przydział w grze + tagi Tożsamości (E-131)
+        season = self.season(row)
+        tags = self.tags(row)
+        out += [f"### {RANK.get(row.get('rank'), '?')} {title} — {name}",
+                season if tags == "—" else f"{season} · {tags}", ""]
         # Pole `desc` w Personalities to tylko licznik („Druga Tożsamość Ryōshū”);
         # pomijane na prośbę Właściciela (E-115).
         hp = row.get("hp", {}) or {}
@@ -368,7 +372,6 @@ class Library:
             ("Odporności", resist or "—"),
             ("Progi Przełamania (HP)", stagger or "—"),
             ("Grzech wyróżniony", self.sin(row.get("uniqueAttribute"))),
-            ("Tagi", self.tags(row)),
             ("Słowa kluczowe", ", ".join(self.texts.keywords.get(k, k) for k in row.get("skillKeywordList", []))
              or "—"),
             ("Data aktualizacji", str(row.get("updatedDate", "—"))),
@@ -409,9 +412,11 @@ class Library:
                "coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.",
                "- **Poziom ataku/obrony** to korekta względem poziomu postaci.",
                "- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, "
-               "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.",
+               "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` "
+               "— a po „·” tagi Tożsamości (E-131).",
                "- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); "
-               "warunki niektórych umiejętności i pasywek odwołują się do nich.",
+               "warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, "
+               "po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.",
                f"- **Odporności**: mnożnik obrażeń danego typu (×2 = {resist_name(2.0, self.resists)}, "
                f"×0,5 = {resist_name(0.5, self.resists)}).",
                "- Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.", ""]
@@ -419,13 +424,15 @@ class Library:
         if intro.get("description"):
             out += ["## Akta więźnia", "", "\n".join("> " + l if l.strip() else ">"
                                                      for l in to_markdown(intro["description"]).splitlines()), ""]
-        out += ["## Katalog Identity", "", "| Rzadkość | Identity | Sezon | Grzech wyróżniony | Tagi | Słowa kluczowe |",
-                "|---:|---|---|---|---|---|"]
+        # kolumna „Tagi” usunięta z katalogu: tagi stoją w wierszu pod tytułem
+        # profilu, po przydziale (E-131)
+        out += ["## Katalog Identity", "", "| Rzadkość | Identity | Sezon | Grzech wyróżniony | Słowa kluczowe |",
+                "|---:|---|---|---|---|"]
         for pid in ids:
             row = self.personalities[pid]
             title, _ = self.identity_name(pid)
             out.append(f"| {RANK.get(row.get('rank'), '?')} | {title} | {self.season(row)} | "
-                       f"{self.sin(row.get('uniqueAttribute'))} | {self.tags(row)} | "
+                       f"{self.sin(row.get('uniqueAttribute'))} | "
                        f"{', '.join(self.texts.keywords.get(k, k) for k in row.get('skillKeywordList', [])) or '—'} |")
         out += ["", "## Profile", ""]
         for pid in ids:
