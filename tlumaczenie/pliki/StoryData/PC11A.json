@@ -1,0 +1,394 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Skończyła mi się amunicja. Lampa też już długo nie…",
+      "kr_sha256": "e5a9570e2c1c7b2e6de5866555985744dfe92722d5e412c166edff25e0f4fdbf",
+      "en_sha256": "2438e7aaceda31e6d7e4811e6e377c512550636a4c01ef73168a7e656681f050"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wyciągam rękę i w przeciwieństwie do poprzedniego razu, gdy z mocą odbiła się w nim jedna osoba, Skadi… wyłania się obraz wspomnień o krainie zwanej ‘Kazimierz’.",
+      "kr_sha256": "6e11b856f1632e4dd387d36dea34ddc79aa071c6871b2be3ffa51af550d7c9d1",
+      "en_sha256": "c78fe67b6c4410785148dbefddbf40eccee6b7285baf30783de3236966e4d17c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Rycerze z niezliczonymi fanami, areny, na których rycerze mierzą się ze sobą… w tym obrazie pełnym rzeczy, które spodobałyby się Don Quixote… przemyka mnóstwo wszystkiego, ale…",
+      "kr_sha256": "58b58664b725906bfc64e42380488b68fa7397b20a10ba7cd4cdfc5b4cf1177a",
+      "en_sha256": "a89f1dccd739a7b8b0aed0b0e488fb3b9ff8f2c0b2f5bc98900623da908fc61c"
+    },
+    "dataList[id=12].content": {
+      "pl": "osoba, o której myśli Amiya, siedzi daleko od tego wszystkiego, w zupełnie zwyczajnym biurze.",
+      "kr_sha256": "0f566f311ee402a761f2dbf34c345dae2f96c61f49eaf8ff17efc6cb94559ad5",
+      "en_sha256": "a6a219c3583fc3bd11ea4803718db7492d5938def4e463a9ae4a8667d3031e67"
+    },
+    "dataList[id=13].content": {
+      "pl": "Schludne ubranie. Zmrużone oczy nad gazetą.",
+      "kr_sha256": "46706f36c8049665653be013dae1d69f6a6a7bdc8807d71bd99e0d0d0381e6c9",
+      "en_sha256": "5dba633e572a23cbcebb6cd3d0d02d9336121fba39ded31fd5327018ffce051c"
+    },
+    "dataList[id=14].content": {
+      "pl": "Bardziej pasowało do niego miano urzędnika niż rycerza… ale najjaśniej w tym miejscu lśniły zawieszone na ścianie proporzec i miecz.",
+      "kr_sha256": "8b7dd2645fc00ad131ee1fb97772f5f4d56bad8fd5966e8df5bd23f92f3f9111",
+      "en_sha256": "78218e3cb5c98ff8f29c4e83a49da144f1b73a0be4f3ffec21ac6c66cb7ebae4"
+    },
+    "dataList[id=15].content": {
+      "pl": "Pierwsza przychodzi mi do głowy Don Quixote. Czy ona, wielbicielka rycerzy, która goni za chwałą… zdoła pojąć jego cięcie?",
+      "kr_sha256": "0ebe138db18cd4bf4221365fd98b4f160c62cd63c8272a5ee13af4e9e0cef588",
+      "en_sha256": "e6150873cf8002696d3906cb488fd7852a67de376acedc4435dd739a83f61c88"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Nie… to trochę co innego. On…>",
+      "kr_sha256": "8f6bfe19aedfb4033f2875a35e99a4bd4f9308aa6d0ca878f6ed6ff10e0d054d",
+      "en_sha256": "c21d9716a70a544413ca05eb6080ddd16130e9fa4bda9f86af20f9550757bd59"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ktoś, kto nie pragnie chwały i komu nie przeszkadza, gdy ta blaknie.",
+      "kr_sha256": "70aed03acb94cfd4749bb5a790b17344bd1585f0b1cb2fc89afa8d2bda52a5f5",
+      "en_sha256": "9494da7ff550c5476419f4280d07c7a03d38beaf8a4f555ce7c8cc44c83d6997"
+    },
+    "dataList[id=18].content": {
+      "pl": "Grzesznik, który najobojętniej potrafi władać całym dawnym honorem…",
+      "kr_sha256": "68a786746141deeb48bcb132194e81727350079cd996f66188ef0fb3bc33e5c4",
+      "en_sha256": "e8f4c32b8366e7311d3aa97d2c9f4b86cb7265e3cec3a77fc4297176fa343e5f"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ja przynajmniej widzę tylko jednego.",
+      "kr_sha256": "9dc5d1e56fd88c9b54312def7f59fcd5f4f9189339b6078bfd1efa43e9327203",
+      "en_sha256": "2850f34be4acffd81c136bd0dd95e95776e527d7d3d9576a5b363eb5fc17adbc"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jakoś go powstrzymujemy, ale długo nie wytrzymamy.",
+      "kr_sha256": "9c9e995cc7851a2b614ab2dfbc2f10e655812f00f0547516d7389b28e30deb1b",
+      "en_sha256": "27e9988b0c659969614b7db5e7b620a68af21fe853de12f5cc48a974fbc07096"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Liczę na ciebie, Gregor.>",
+      "kr_sha256": "bcf81751c1f8a8dadb88ea623d75ccc0509fbc9fddab00be11a464d707d063c0",
+      "en_sha256": "2b6a313212af1aeae269d2352d27f81296b8dbdae9fb3bc131bebb44faef3c45"
+    },
+    "dataList[id=21].content": {
+      "pl": "<Przetnij tym E.G.O tę szarżę, tę falę.>",
+      "kr_sha256": "71ab81b685637d0b87aa8dac4ad31a87943354ecae2ee0b5e1bc6de8f6dc74a9",
+      "en_sha256": "465aad3b004e4639ee5d0fe34bdf78510579f6f51437fefb3b6a9952060bc8f6"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Przeciąć światłem, co?",
+      "kr_sha256": "d237f6069ab9f8322cae488ede033c4778e0031e8e2a75e7263e9cb44eca9156",
+      "en_sha256": "e620dde0808c5a49604067155fe059d0088a8af7ca1d7ec43e5f955db25fbc70"
+    },
+    "dataList[id=23].content": {
+      "pl": "Dobra, spróbujmy, szefie.",
+      "kr_sha256": "134630e031910ab382a796a7df0322faead9e92d63687d4d3956e234593497d0",
+      "en_sha256": "be643dd7cdf8244de1d691ee5864e8b20b05fc462392b08771a40ef73cc7a2ee"
+    },
+    "dataList[id=25].content": {
+      "pl": "Lśniące złote cięcia spadają lawiną i rozcinają ciemne morze.",
+      "kr_sha256": "90e7c0d2f8d13c9f53079442bedb56fded48bda2eb1750637fad181b05f63560",
+      "en_sha256": "3fb5d71623b37c62b8ec2b74a018e61e4d2c96870668e40a19e2c459e85948b0"
+    },
+    "dataList[id=26].content": {
+      "pl": "Rycerz przyjmuje olśniewające cięcia jedno po drugim, a gdy ostatni złoty błysk rozcina fale… przerywa szarżę i patrzy na nas, jakby podziwiał widok.",
+      "kr_sha256": "149cf9383f6fcedd9e21a1341d1cccacb594efa2ec4a87415807e85478868ed8",
+      "en_sha256": "89f2703e27343625b4eb6025d246eef939a19e918efe4f6da71b0fa162456434"
+    },
+    "dataList[id=27].content": {
+      "pl": "I wreszcie…",
+      "kr_sha256": "942214cb36c5e6f0f82ac7668406cb83ae61c06f4f13e4a70889fa9a06fa6c04",
+      "en_sha256": "55b1977d2c9fbf57010e3f830a581951a63c4acfd0580f0b53e5ac8f256fd0f4"
+    },
+    "dataList[id=28].content": {
+      "pl": "latarnia, skrzypiąc, jakby wydawała z siebie niski jęk, za jednym zamachem posyła snop światła daleko na morze.",
+      "kr_sha256": "9c37803774fa60c307baaaf3c173fb49ac05d2c880306d6fa48ed4a266e45c77",
+      "en_sha256": "4b9120e3c59a01584014b38ef08c2dfefd24f6c1bdebcf30ab335fbbbbd12c79"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zdaje się, że pani Mayors dokończyła naprawę.",
+      "kr_sha256": "41f64884b85716c47554513ea37dc935d8b94e82fdd1210dddfbcf9dba58814f",
+      "en_sha256": "0f320b18e86634ad077672917257bbafd1fa150cca7dcd817884c757de0f5b65"
+    },
+    "dataList[id=2].content": {
+      "pl": "M.W. Ja wytrzymam. Nie wytrzyma ta latarnia.",
+      "kr_sha256": "33d97591460636baf2eb8326a2104e4a8e322d25e7111aecd17f8d3bc35fbbc4",
+      "en_sha256": "1b0e2378a5e7feb24da3ea02e1f642f84f8e66031ab710b4f25e2406b045be15"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ooooch! Latarnia znów świeci!",
+      "kr_sha256": "68fd3545c31246fda705523441bd03e5520f6eae6c8cb55855da80854888e1ef",
+      "en_sha256": "9e1ff23951a696d2e9a8ea0036d17ddcf08fa3baa954ad71686eca01ca16e5b4"
+    },
+    "dataList[id=31].content": {
+      "pl": "Wszyscy cicho! Ktoś coś krzyczy na górze.",
+      "kr_sha256": "c2c3c518b8b72f4b62190a074e1b6fa18755e5d276e1241b8c02326898c955c1",
+      "en_sha256": "8f52504e4613d153d01b7a84a052993a4b531d5ba30eec14089e147875a050cd"
+    },
+    "dataList[id=32].content": {
+      "pl": "Tak jak mówiła Outis, Mayors wychylała się z góry i coś do nas krzyczała.",
+      "kr_sha256": "6b82e10b0810ea39ad28cb251ceac578a126f025bcb37ef27d93ae7468e4e862",
+      "en_sha256": "cb310f496b794449d39fbce50367f91f558f250944e53a19f34e042eea98b5a9"
+    },
+    "dataList[id=33].content": {
+      "pl": "Masas nie wypłynął na pełne morze! Chyba krążył po przybrzeżnych wodach i zacumował przy brzegu daleko od wioski!",
+      "kr_sha256": "393faeaf0bad77272fd680bafc2f037b90350bb58619fd9fb3e418414661caf6",
+      "en_sha256": "e74b9d4313711414badf33e2d08e7545ba58777048243f28e30537820f3a6fba"
+    },
+    "dataList[id=34].content": {
+      "pl": "Przyjęłam! Zaraz przekażę wiadomość doktor Kal'tsit.",
+      "kr_sha256": "dbbe5a8bed4caee9a0d4ccf45dade112d49dedba4d5c83c2288a28125389ec6a",
+      "en_sha256": "5d2fa979fc0749ca8b37b767b17499107c5f6cc1fd31b13e9e1be7e7141ed9b1"
+    },
+    "dataList[id=35].content": {
+      "pl": "Fuu… to dobrze, ale… możemy tak zostawić tego potwora?",
+      "kr_sha256": "676b3a32d73f9c6a0240935705942475434051f7410422639cf4ed2b27d49e34",
+      "en_sha256": "9a45a8c8ca4f62671c4652ea970727a1892c6ccc01d49c47b2b9994fb3f990e2"
+    },
+    "dataList[id=36].content": {
+      "pl": "N-no właśnie. Jak znowu się rozpędzi i rozbije latarnię…",
+      "kr_sha256": "ccd499956d2107c9a587d0151da68ed28dd55a167802917f290c454320daf0ac",
+      "en_sha256": "7e1a4da807d232c063c5cba28ba63578857744691ccdf2940e036cedf386bba2"
+    },
+    "dataList[id=37].content": {
+      "pl": "Z tego, co widziałam w walce… umie mówić, ale normalnie się z nim nie porozumiesz. Tsk… kłopot.",
+      "kr_sha256": "5835756bb63376ec70f1eed4161ffeef4172276dfd055366c061470ff08d384a",
+      "en_sha256": "b1de7161f623096acf8fc45e2729f9292f0fdf61232ed999776fded05032dbc7"
+    },
+    "dataList[id=38].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=39].content": {
+      "pl": "Pani Don Quixote? Tam jest niebezpiecznie!",
+      "kr_sha256": "770769c4c4f002d5cb3cb1734e096c52d1db7c785d84f077d998ca1b53d1c718",
+      "en_sha256": "6ac21e59aa1b2fffcb80c66af38bbeef456139b28ac297fcad37d6959ee6eaf8"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ugh… czyli koniec końców i tak nie wytrzymamy!",
+      "kr_sha256": "c37af9c0ef471a3606430e0c6521e33bb41777f56134e55999499bda1aa9bf1f",
+      "en_sha256": "56171b0ffce6ab5bfb29328d509ef96aab0184d1b807dd4d8dc9566df38df807"
+    },
+    "dataList[id=40].content": {
+      "pl": "Don Quixote, z błyskiem w oku, nie wiadomo kiedy stanęła przed Seabornem.",
+      "kr_sha256": "a1f269177e6e8c0561c1af4279034e4bc4ca15099a252fa71b960668f6ef7722",
+      "en_sha256": "ce50333f13fbe6629f44236e6ee9ce4140ee33659a88288ab7ade68c8afcdb71"
+    },
+    "dataList[id=41].content": {
+      "pl": "Przyjrzała się w milczeniu rycerzowi i jego koniowi, po czym zapytała żywo:",
+      "kr_sha256": "7697124191496a2cec95f39108bc907602011757044169383c0b01aea339e848",
+      "en_sha256": "660437ca2d237c72be569ac8aedb64b26cf367ce4e6f3b85fdfad1bd0e219509"
+    },
+    "dataList[id=42].content": {
+      "pl": "Panie rycerzu! Jak zwie się twój wspaniały rumak?",
+      "kr_sha256": "5a948157a4fb2f1fef09e9054eb0d84cfa736955915db3ef18390abccffd8726",
+      "en_sha256": "8732895f77777e2f7408ef01e454a621937a7720cb9326e1080bb7594e394f3a"
+    },
+    "dataList[id=43].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=44].content": {
+      "pl": "Rosy… nant…",
+      "kr_sha256": "f2fc9c46f1cfd0dbf1edc36ca897bd2596c9174b226e03afa6aa707659323bb9",
+      "en_sha256": "8e3098351c2ab241b2bc5044e0dc1baa1594091cf9b0da3e1492a1613a87c2e7"
+    },
+    "dataList[id=45].content": {
+      "pl": "<Udało się… porozumieć?>",
+      "kr_sha256": "2fb5a8c47ca5b520175e76df0d69e7a2bd8944c1de36d67f884b2d70dee49237",
+      "en_sha256": "ec7bd9db43eb0d011b9c0ad342079e38a7f305628f0a31b4f05ef55a71210641"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ooooch!!! Toż to przedziwny zbieg okoliczności! Mój rumak też zwie się Rosynant!",
+      "kr_sha256": "0a60ed0bda992bf95c34e41c7a239de48d55c56db4be8aab2e37bc97ac1daf99",
+      "en_sha256": "3e3602b1183fc80c3f91b1429d9156e562a73bf7608ac6ef0705d16093a61114"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ty, który nie jesteś… pobratymcem… zwiesz to… rumakiem…?",
+      "kr_sha256": "84ca34fdf3e8e59e4d4f28ddf23407168905e25bd89cc88d7934553e328cb4c7",
+      "en_sha256": "715df503c0901f42d638b6517624e068f80519bda82baa7b9cc38aa32297cb32"
+    },
+    "dataList[id=48].content": {
+      "pl": "A jakże! Choć na takiego nie wygląda, to dzielny wierzchowiec, który towarzyszył mi w długiej wędrówce!",
+      "kr_sha256": "84970d5ee20c0bf21a7ba40c4478a87c2410d448d09e7c852ea4ca9c1cbd0ce9",
+      "en_sha256": "2ad7613fbe39ed55d8624358ef67357099f55a0bcd3f2873aeba779d018543d7"
+    },
+    "dataList[id=49].content": {
+      "pl": "Czemuż atakujesz tę latarnię?",
+      "kr_sha256": "13f70d39bff05a4f2819c5ab55e2b0538767e09b6a223900a7490243654b299b",
+      "en_sha256": "f2f246adfa19abaa2c1159ac0efbd5a374502d884bbb298a01c2e6ff1bb63943"
+    },
+    "dataList[id=4].content": {
+      "pl": "To już nie potężny wróg… Grzesznicy kręcą głowami, jakby mierzyli się z samą naturą.",
+      "kr_sha256": "07f3b6a63b29f7ba2ca0dd82c902112c648a58b8425238f444f1083eb8cf003e",
+      "en_sha256": "b3ef5916181325fc0a53ae24660d243eb188693e24b10535e026e11b0abe4f9d"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ishar… mla…",
+      "kr_sha256": "262e806cba95e9d23769137c0314981e57c86582ecc8b8ec5e0681a1e7437750",
+      "en_sha256": "2d74a1545977b94740f701905913c601fb1b29b4317203af909194529a53c7e8"
+    },
+    "dataList[id=51].content": {
+      "pl": "To nie były fale… Fale są… ciemniejsze… głośniejsze…",
+      "kr_sha256": "be98831269f72d257b56569f219f8fa67b969784d3e141ab39f1df655b88a025",
+      "en_sha256": "157cf763a512ef3aa1478c10023cd9b8a8c94f947fac7ad7c6b3a9ec5f9e5d99"
+    },
+    "dataList[id=52].content": {
+      "pl": "Hm, hm. Zdaje się, że zaszło drobne nieporozumienie!",
+      "kr_sha256": "e37767b80fc23cd1f2f8e3a1ffc8a418c12c9c068e3bdefc3927a3ec4ffa8f62",
+      "en_sha256": "bd76ae6282d8059dd6e839dd578a829a708d539c597067aaf0534497836ed5d7"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ja i moi kompani wyruszamy właśnie na baaardzo ważną przygodę. Wszelako jeśli zastępujesz nam drogę, panie rycerzu, ruszyć nie możemy.",
+      "kr_sha256": "0f5b521d2263055bef22bcd0d88d138c63602d9b4a374ef39dd3c2ae3a48a909",
+      "en_sha256": "f7bcddde54ae3aed473b301ff62e708a017b9ee999823e3557a69328af77dab7"
+    },
+    "dataList[id=54].content": {
+      "pl": "Toteż… czy zechciałbyś zawrócić?",
+      "kr_sha256": "cc9cbd877d2213516b81bbdac8a804cf8d734c90b013802c9f0a327eed4bbf6e",
+      "en_sha256": "422abe8ad6b3df3597e167516f5bb048d60dbfec6545924cf1e3f887697931d5"
+    },
+    "dataList[id=55].content": {
+      "pl": "Don Quixote patrzyła na rycerza z kurtuazyjną, dumną postawą…",
+      "kr_sha256": "9dd451057a4cc60a0b8e6867755f1f44327b67655b511349bd2f20c01a6d6765",
+      "en_sha256": "ec7709b6ff2e34bcc07a3ff09f936b5cd260bb0463bb2d329b07a40ec6fce4b5"
+    },
+    "dataList[id=56].content": {
+      "pl": "a rycerz i koń, zwany Rosynantem… w milczeniu odwzajemniali jej spojrzenie.",
+      "kr_sha256": "64a98d8df91df99c446302a24a91e9e0fe7f72a72669fe469b6fa9c7e44f96b5",
+      "en_sha256": "84ae9667c6c11e7b797790fee44500a6a4b44b88adf50848d8938f1d1d989aa2"
+    },
+    "dataList[id=57].content": {
+      "pl": "Nie wiem, czy przekonała go jej mowa, czy po prostu stracił zainteresowanie, ale…",
+      "kr_sha256": "14affaf74cad744c0dac0d2c8a4cca98fb984c61a869f9c9fdcf84212a46c7da",
+      "en_sha256": "1750bda1592f2d6ff8ddb616e9305622566bd839c49cf300f2d2058614653e02"
+    },
+    "dataList[id=58].content": {
+      "pl": "zapatrzyli się gdzieś w dal i odjechali.",
+      "kr_sha256": "009c7d09b4031449f21973ad987faf5d539d5b6a921fea1a6e93d713f4187433",
+      "en_sha256": "434690acf0b8e3aae77a0d7508741120509e6992e5a5ca982ddd64a01bff6435"
+    },
+    "dataList[id=59].content": {
+      "pl": "…A więc istnieją. Seaborny, które pragną czegoś więcej niż przetrwania.",
+      "kr_sha256": "3d361b942b5e2ed07fe239bf4b234c960e8f21616ce15be85c9dc2e7fc0bf160",
+      "en_sha256": "de263c467cfc4a13924af93f218674060a20362ce99bfac9d0174813fe4a24aa"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nie dając nam nawet chwili, by wymyślić jakiś sposób, rycerz, bez śladu zmęczenia, chwyta włócznię i znów na nas szarżuje.",
+      "kr_sha256": "d2ebbe63c75b3c5bfdc7ce1f04bfc681d6c3396a90c07c40e4e4e00f9bb433ef",
+      "en_sha256": "ad510e5656b9dafb272bad032c3a6f07deb555f683ba982a6721035339330001"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tak potężne Seaborny w morzu…",
+      "kr_sha256": "50c6340da58f75580880db02d3c0833f8a632cee8214b7c9ac23363570f40fd1",
+      "en_sha256": "39f27ad8cad82e346a805e0020e742c3f1bf797dbd077c51498b8893a8e1ba15"
+    },
+    "dataList[id=61].content": {
+      "pl": "W-wszystko gra? Donki…",
+      "kr_sha256": "e56f5d5176386b37a798be662da700250f742ce17c2676701ae8a8f099caf165",
+      "en_sha256": "9202c261940795fc7f82042eb01e77e3c1d7e33744fadc57168f2f4302c55d56"
+    },
+    "dataList[id=62].content": {
+      "pl": "Dobrze, że się udało, ale ten twój zwyczaj, żeby rzucać się naprzód bez zastanowienia, jak długo jeszcze…",
+      "kr_sha256": "4affbc786ad54f92b7c6828d9a37cf24601131f0fd9adb59bb94128527ff0503",
+      "en_sha256": "07f1a906456842e171dc58c03e8c47723da8ed24783ee6c06be8bdbd036a2b58"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ekhm. Wybaczcie…",
+      "kr_sha256": "cb4c4dc337c4cf8fb3a818b2fddb98633918ff42302c63d5b73c8cdfdf21ee05",
+      "en_sha256": "77e8a99632b92f05c06ac6858ccab3e4cbf2672a67079a1a6cb17a652ffb99c5"
+    },
+    "dataList[id=64].content": {
+      "pl": "Kiedy Don Quixote odprawiała rycerza tą przedziwną rozmową, rozległ się radosny głos Amiyi, która chyba dostała przez radio dobre wieści.",
+      "kr_sha256": "0dcd57c70fe9c78b172c8f4a15083a1f6c85f4068c43ad96d8375e80d7a37f31",
+      "en_sha256": "aaac46b58a630fe9396825af4a94f6891eae6890d9c5b574b741d053358c54ae"
+    },
+    "dataList[id=65].content": {
+      "pl": "Co?! Pani doktor, to prawda?",
+      "kr_sha256": "0246671176cdee5e41cb91bfa85aa8ac9b0a255c7f094e6b011b508d6b165d42",
+      "en_sha256": "78f01f057b7f8442d30f50c8f3fb37ae7aa12970d15b52106faa51728d6d64c2"
+    },
+    "dataList[id=66].content": {
+      "pl": "<Co się stało?>",
+      "kr_sha256": "004ca44c483d2c5676fa0ca07eafcf147e707b53f2c519ca8216540bbbb7be88",
+      "en_sha256": "8347e70f87e123d15470c40d7006f19ef3db80086bb002372b981ba73cab94fd"
+    },
+    "dataList[id=67].content": {
+      "pl": "Doktorowi udało się przeniknąć na statek Masas. Pokład już oczyszczony i Doktor na nas czeka.",
+      "kr_sha256": "da08458911dd5cf807293612d85282774476e7aef88841c0a5840fa5e329391a",
+      "en_sha256": "99cea2f97977fb15b9f781709e488cf7b7ac776a25865e202b548434079116a4"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Od zapalenia latarni nie minęło nawet dziesięć minut.",
+      "kr_sha256": "5cbb98ac82b3b7ce8268dce2705b27354fda673843fcef94a1a8da8c701470f6",
+      "en_sha256": "8636b075acf6268343b7fd87f8ab37ede9994272c555426bd479a8492315bd9f"
+    },
+    "dataList[id=69].content": {
+      "pl": "Doktor to wybitny strateg. A biorąc pod uwagę, co mówiła nam doktor Kal'tsit… chyba jeszcze przed zapaleniem latarni wszystko było przygotowane.",
+      "kr_sha256": "6a63d83a60845b2bb5c5714c68e496cf63b708075320b1c30bfa6b5a2fa827d4",
+      "en_sha256": "0b96a841685d19890a7b28811784f79c924111ea950e866b692dd4c3f32156f5"
+    },
+    "dataList[id=6].content": {
+      "pl": "Sytuacja jest napięta. Gorączkowo zastanawiam się, co mogę zrobić, gdy nagle…",
+      "kr_sha256": "c346be854f58cfcb0f0192689503d839a35da7bf09ea8feca34c57d7468c33bf",
+      "en_sha256": "6e616a46003df4efd0b0f591316bb392b3a89a633f093901c8595494e0e87e14"
+    },
+    "dataList[id=70].content": {
+      "pl": "<Świetnie. To wracajmy do Skadi i dołączmy do nich.>",
+      "kr_sha256": "accc733c19f19578b0937338eb82b84bf19bdb4db20e149817956859c8e7dbf0",
+      "en_sha256": "96af56d2e61218743563b5356f453bb4a0061336e50cb9617bddc7c88c83c0d2"
+    },
+    "dataList[id=71].content": {
+      "pl": "Wróciliśmy na tratwę i opowiedzieliśmy, co zaszło w latarni…",
+      "kr_sha256": "ed11d22db92b5a2b4bcdd556edd46ab75c889d80aa909290e39e8266ab078506",
+      "en_sha256": "c900ec6148b8847f5edb43db0b11b78a8165383663c977337978ba7a26ec7f91"
+    },
+    "dataList[id=72].content": {
+      "pl": "Skadi wysłuchała tego w milczeniu, po czym rzuciła od niechcenia:",
+      "kr_sha256": "222cd79cba28905dd5daa4ac722e1b90c72417b68e14c3fa8c71440cff0ec673",
+      "en_sha256": "e22582bf1caad1480bfbf9a653a16398a81662f30ffa7794feded0804ac02bc1"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ktoś będzie musiał tu zostać.",
+      "kr_sha256": "7b032da37f9c68fefa335a1d68f870eb61a39346893916890b302df4396b3632",
+      "en_sha256": "326bd267f39bae21429986b59b61f90bd2397113b7db7033f22eca6ef2521236"
+    },
+    "dataList[id=74].content": {
+      "pl": "Ja zostanę. Płyńcie na Masas.",
+      "kr_sha256": "b88ad148a6c2c5b2c930553608e759bd0b5fd6dea644b949f116293a5820db55",
+      "en_sha256": "51172019ed86610d03e321a614773b8cc4f326d0065e3aeb0b939f1cdeff9dca"
+    },
+    "dataList[id=75].content": {
+      "pl": "Jak zaproponujemy pomoc, znowu powiesz, że nie potrzebujesz, co?",
+      "kr_sha256": "1945f07d7b616f8e8ade3a99f1cd21f607bde7787019ee1bba46c8a790dbeecd",
+      "en_sha256": "ab70158556d3d55f8cc0867538a531f411294c29b3f05306bf54878c9ef0f2d8"
+    },
+    "dataList[id=76].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "bf95067d41a3bf9bcfa7375816ef3b0b91fb0bb46cf8696e23866f0e96b33e71",
+      "en_sha256": "4a623ff1e6d49d6d225c6e949b95091a833d1c1b1935501e9267909f04dd2132"
+    },
+    "dataList[id=77].content": {
+      "pl": "To do zobaczenia po odzyskaniu statku Masas. Wszystko dobrze wyjaśnię Doktorowi.",
+      "kr_sha256": "9715f12c291aa20ac2b578ae67b9bd61d0c6f5af9181233d8305045db4ef4a47",
+      "en_sha256": "8fa1793497fb9f665dd306c05871a974b59b40873b1edd470cd90fc96d299aff"
+    },
+    "dataList[id=78].content": {
+      "pl": "Ale dziwaczka, naprawdę.",
+      "kr_sha256": "48629ed577848d3740483500a07424a1b7772f068fc35fba3d2cb25c2e0b36bd",
+      "en_sha256": "be9c702c4ee97fb635b4cdc27c193428a33a7ceff802f1b17aa665692432db54"
+    },
+    "dataList[id=7].content": {
+      "pl": "przez mgłę czarna przestrzeń znów zaczyna wypełniać mi pole widzenia.",
+      "kr_sha256": "4fb4c9ccb82e38d6439ca32db9b04240571e1f07311e90feeeb188070479291d",
+      "en_sha256": "015142d5a5088b563048a34de646eeb29febc1e8f6143ebe659c0343c7d4ff5f"
+    },
+    "dataList[id=8].content": {
+      "pl": "<To… tak samo jak przedtem…>",
+      "kr_sha256": "2b1bb111200592011a78d97230ef0a7866e0cf5129ef360d6eef1271bd282dff",
+      "en_sha256": "0082097aec6b249fdc0c43c42897fc975d6c4d3aa7bff5bec511a40dfac7653d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Przez szczelinę znów widać światło.",
+      "kr_sha256": "296d8e25c461f6935cf7b43237fa34bdcddb8e38c66ac5cdb4a15c40e2e191cd",
+      "en_sha256": "2c7f54c4d0142e07cd0e18cb52fbee77079e0d222d2f6cc28f89e75a3468f6f4"
+    }
+  }
+}

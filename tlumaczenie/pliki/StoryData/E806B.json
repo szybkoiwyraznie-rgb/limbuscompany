@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pędziliśmy krętymi ścieżkami Hongyuan.",
+      "kr_sha256": "1d1108bc5a35b758ddaf4a73d5a54382fd7832e420c6af80296b6cf24811af02",
+      "en_sha256": "cb25304b51b45d57070124e58ced1d2bc77b9e629075ef0b3061d49b82952811"
+    },
+    "dataList[id=10].content": {
+      "pl": "Przebijmy się jak najszybciej. Razem.",
+      "kr_sha256": "54fd29d8715d58547e4a35f22f6628d3709039f5ab9f8d259008fe78bf8c28ea",
+      "en_sha256": "d4e8e72d636131a012ee96ef0e27923e6f4ac67ddfa46b9febe28e81d736358d"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Coś mi się zdaje, że zamieniliśmy się sposobem gadania, co?",
+      "kr_sha256": "0b94254e71cc12efdcce01b3c1982b0b3df9f48fa62b3a427bb72a2355ea877d",
+      "en_sha256": "a73f7363e9d87c59e52d163c71fcb99ccb0a49d7c2249b994c58eea9001db45f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Bitka to… impet. Heh.",
+      "kr_sha256": "b349257d8f374980f3e9810021ed48a76658cdb01e48405587392c8ad234e6f9",
+      "en_sha256": "5ab4c00a526654dacf4c3f9dcb5a100e2e383e5b3c9b40b90bae15fb77e7c724"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Najwyraźniej dzięki lekcjom Sinclair też nauczył się mówić stanowczej.",
+      "kr_sha256": "fdabe063a7652b985d840dafadac2d9a928d2c1fd532d7dfdae4989a31297acc",
+      "en_sha256": "662a2120b722b32cbf4fd893a850022097de93416ed7fa61b08d5fea61dea48b"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Sinclair ma rację. Nie ma czasu do stracenia.>",
+      "kr_sha256": "a504fb54d5b61ab370fc65c0cb34b042179d86b17d0a65716c6936bc1a50dccc",
+      "en_sha256": "fa6c0532458854b22ed837a9a2fa368aa76613fa86b79aadea2cba1592c497d8"
+    },
+    "dataList[id=1].content": {
+      "pl": "Pomyślałem, że z Mephistophelesem byłoby szybciej… ale przypomniałem sobie, że właśnie przez taki teren w Hongyuan jeździ się lektykami, i łatwo zrozumiałem, że nic by to nie dało.",
+      "kr_sha256": "1937712edaac7169edd38ed4a8c75d1e25892ea6f6313dfc4c41e2c1816168cf",
+      "en_sha256": "f9a6479b173c8d0cd5efa7f1e591aaa488e8e916f3a5375a9c79856da132fe30"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Ach, już…>",
+      "kr_sha256": "b438809f023aad373ec8c567056a8de805b7e5379c8759c1ac4f9713cb90aca3",
+      "en_sha256": "b9f00b9334ac2c08d00bf68d068b89359032c3f7d98808648ef7b4a5270e5471"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ledwie dotarliśmy do miejsca, które wskazała Zigong, z ciemności coś wyszło.",
+      "kr_sha256": "da813d213a9ce83968cbd90e03b12f914cb2049ae37cd66b9765fad82e8d03e4",
+      "en_sha256": "1936903925275c75943e408aece68daf2c7ae43aee4ef69baf28acfc96e05ea7"
+    },
+    "dataList[id=4].content": {
+      "pl": "Najpierw wydawało się jedno, potem dwa, cztery… coraz więcej.",
+      "kr_sha256": "d71b02d3f64bf9247f5ec7b4cde3b86a448ee961defa2cf262d34bcc3a7082c6",
+      "en_sha256": "a192d18c04a8bc980213bb84e41bee0ab752d42ef7f5f5f593963e88639094e2"
+    },
+    "dataList[id=5].content": {
+      "pl": "Cholera… przecież to okrążenie.",
+      "kr_sha256": "2c24f748ee929d4bc2079e45036f77a9ba1da23578340346243e4c103b263e30",
+      "en_sha256": "99387bb26fbfe0acef5b2fba6726d53aae36c0a73b3346c72a9281ea0298e7a6"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie wiadomo kiedy przybrały ludzkie kształty i wysuwały ku nam fioletowe ramiona.",
+      "kr_sha256": "e1c38bc01b7df68f8771d32ddd41974727bcc8b6a5d3a4ac4010e3389d6699fa",
+      "en_sha256": "add32a831ce9f7118c48cdf0997fdb56800fb7ba2840f719337479291c6f7bbd"
+    },
+    "dataList[id=7].content": {
+      "pl": "Heishou, Gałąź Si… To Heishou, którzy nie należą do głowy rodu.",
+      "kr_sha256": "156e5455a2717bdf4c174e77efee015f0c12904f90ad8711f586fbe0156cf80d",
+      "en_sha256": "25a1d33e388320533ee603ef1a3d2fb390cbf0a10aee39dcc616e687b800bad4"
+    },
+    "dataList[id=8].content": {
+      "pl": "Tsk… Ej, to co robimy?",
+      "kr_sha256": "c3d933e4eb11df78cc246bf41fc2cbfbdba22244b837b2c6b1fe015fdb3d8787",
+      "en_sha256": "2497112743cef832593e76e2aabde7a7aa25af67ae8afc72fe18c21a251f61bc"
+    },
+    "dataList[id=9].content": {
+      "pl": "Co tu jest do robienia? Jak będziemy zwlekać… nic nie zdziałamy.",
+      "kr_sha256": "aed2da82151b3efe03eaa75360b816779a932bac76612e58b25fe32c4899bc15",
+      "en_sha256": "b63d5c01cde5c01c426b9edbd5209fba298a90d807b0530efc95597434497636"
+    }
+  }
+}

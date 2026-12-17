@@ -1,0 +1,19 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Od chwiejącego się Wędrowca biła ciężka, cierpka woń wina.",
+      "kr_sha256": "0128df7c0b516278a35de8082ea27f5f56937fd27417a0790759995f5602940c",
+      "en_sha256": "4446ce75b7a6dff5261ed4c453732f36eb5065fd6016c5d62cf1abf124726a70"
+    },
+    "dataList[id=1].content": {
+      "pl": "Stare, mocne mętne wino. Kiedy opadnie osad, którego nie przecedzono…",
+      "kr_sha256": "0bdbf2789642673b244c6e13b1df4a2f372fea7659144b704ab6de73e96c6952",
+      "en_sha256": "9c1fc28591374dad6dd7ffedc19defa4e952ccdc6df8ac57beb41b2e86ad4038"
+    },
+    "dataList[id=2].content": {
+      "pl": "za gorzkim życiem czysta woda… wypłynie w słońcu.",
+      "kr_sha256": "b8d57e4b739c295c405203f1bc3384c0b5acb64482bee48c1fe1181ff3731da6",
+      "en_sha256": "4f450805327e366d6ce455851724911bc6744dfa5115af3e17b04039cfb23777"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Powiedział ogólnikowo “przeczucie”, ale… po prostu odruchowo wyczuwa niebezpieczeństwo z atmosfery i z dotychczasowych doświadczeń.",
+      "kr_sha256": "c80b9af6692d14c339c511f4ff8416f2bbc2fe3236dac668e2dfbb4f96735c6b",
+      "en_sha256": "a48326ff8a4d0e90df8fd1a0591a65333dec2a9910973b611bd4941ee8381e30"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wcześniej wskazówką był też nerwowy oddech pani Lin Daiyu…",
+      "kr_sha256": "348752737a8dfa0e2e04de3faf2aa92a10f479db9f190345388d3c28550c542e",
+      "en_sha256": "a65c52a22c092bc70a8ea716f0d5430c5e8ff701db145a0f45d46d837bdba492"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Tak właśnie przetrwałeś, bracie.",
+      "kr_sha256": "fa7411a2d2ac346be88982f7e23c1af11d2b8a87c2b64b7d7143e862df41a59c",
+      "en_sha256": "b85d38d2de5f0c0dacf42d5dfa16c0d76a9b3aa9ffa830ef716e6779079e706c"
+    },
+    "dataList[id=3].content": {
+      "pl": "Xichun, wystarczy, że skiniesz ręką, a Przodownicy Heishou staną przy tobie.",
+      "kr_sha256": "1210fec8056ab2d66be773632b4d3052f1a9cd7a598a10ee1c158206ce2b8463",
+      "en_sha256": "2ab913b319ffbeb29af86a68fb89138ff101d4762d3643ee59ddbeb9b40453c1"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nuanxiangwu, w którym mieszkałaś, najlepsi rzemieślnicy zamienią w bezpieczne miejsce, a dla twojego bezpieczeństwa zawsze będą gotowe całe stosy pigułek.",
+      "kr_sha256": "ffb8f03e5106a12c50351d831c06c7929405dafec0c4eeb2e650b78187205c94",
+      "en_sha256": "8b109922c88ff59e916982a80304651c13508ba86a5eefb6f90ce77022fdea22"
+    },
+    "dataList[id=5].content": {
+      "pl": "A mimo to przyjdzie dzień, kiedy nawiedzi cię niepokój, którego przyczyny nie będziesz znać. Wtedy… nie zbywaj go, myśląc, że to tylko takie uczucie.",
+      "kr_sha256": "b4dec17c39da6c1f1193aad31feb00fa0424c8da6b8b5a03e8569fcfc475980d",
+      "en_sha256": "48ffc6a8ab9118cbf05943fdc8559006e8da2077f81afe81036cd0df17ff3d4d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Hmf. Niepotrzebnie się martwisz.",
+      "kr_sha256": "a14f892fd854e7ecccb14785bbaef1f482b20d0141a3d35a49df4e9afc69b340",
+      "en_sha256": "213d9824603b4faf6c29e117229f3beec522f6a7aae7c54c2852b3634ce3ac48"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jia Xichun gwałtownie odwróciła głowę od Hong Lu, jakby coś jej się nie podobało…",
+      "kr_sha256": "e13043ae14c9b88421611a0a2c67cfd05069792ab3118aba3058170a9b6c00c9",
+      "en_sha256": "8462f326fbf04b01a2e80e660f8fd6b3f655b9ff609fd76d8b7354b0a1d7d717"
+    },
+    "dataList[id=8].content": {
+      "pl": "ale twarz chyba jej złagodniała, jakby ta troska sprawiła jej radość.",
+      "kr_sha256": "e4f5b62032e8e74dfc14d137fee11bbcfdf142684aa9fc92306dcd5632c580c1",
+      "en_sha256": "0634de6505d4dd512ecdeebd4fe0862693bd9f8e6c0af5c2402dc7a0f3a8ed5d"
+    }
+  }
+}

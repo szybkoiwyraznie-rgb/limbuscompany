@@ -1,0 +1,314 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ale się rozgadał, naprawdę.",
+      "kr_sha256": "ac2813fd9308acbf4158598f1d947d956fac014226ad27b9b3bb92037afd2868",
+      "en_sha256": "6bac147faf453062614e16842376ea8f2f96a2eb0d2fda84713ec1b24c3850da"
+    },
+    "dataList[id=10].content": {
+      "pl": "No, w swoje umiejętności nie wątpiłem… więc to, że mnie ściągnęli, jeszcze dawało się zrozumieć.",
+      "kr_sha256": "2bfc0898c6beaf58343ba175a9e568a761cf6b6cd392153bca06a3ad0fce7fc0",
+      "en_sha256": "7c28e298345e1033ad795417715ec4b0c97081847c26db3cd6b92a07a8cfb558"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ale żeby tak nagle kazać mi strzelać z takiej drogiej spluwy? Siłą rzeczy człowiek zaczyna podejrzewać, że coś w tym śmierdzi.",
+      "kr_sha256": "a57f18174f3da4bc9e53004a4487ea4f5dc4e58efa31f0c33b1e2e34a73015c8",
+      "en_sha256": "06ddc29ffb7b95bd1a20f4eb655794659aa0f9bdb20eea4a9ec6c2fa066966a8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Aha, pewnie to taki szwindel: podsuną mi zepsutą spluwę, a potem zwalą na mnie, że ją rozwaliłem, i każą bulić… Więc już miałem rozwalić biuro na kawałki, kiedy…",
+      "kr_sha256": "a9972a32670ce5c22ed5f62b1f6c5fa2243da4f93f8789b7c8297bce1ab7e276",
+      "en_sha256": "4549453e93543395de36676e5ff6cfa5cd79a70fa5e299068c3a4c8faa2f167d"
+    },
+    "dataList[id=13].content": {
+      "pl": "szef pokazał mi pudło wielkie jak łeb, wypchane po brzegi amunicją…",
+      "kr_sha256": "36aa3bec5359013251706aa7b2747c1cae0fbf8a8c69a44a2ab37263bd14bd70",
+      "en_sha256": "6c1af4a6f65da4187fcae87d64d2719f2ae1636f3531ddc3c19dc19fea0adcba"
+    },
+    "dataList[id=14].content": {
+      "pl": "Kto by pomyślał, że szef po prostu ma kupę forsy… No, postraszył, że za każdą zmarnowaną kulę nie dostaniemy miesięcznej pensji.",
+      "kr_sha256": "c06b0f9e3e5b283b73b9c29f95c24ea1dfb0993b0a9211936a64f52e21584ddd",
+      "en_sha256": "a5644a26a018d0da860e50fc3d96b4d6e4789f96cf9936ccdb170d089dfb0c15"
+    },
+    "dataList[id=15].content": {
+      "pl": "Skoro tak, to zamiast walić jak leci, lepszy będzie karabin snajperski, z którego strzela się po jednej kuli… tak sobie pomyślałem.",
+      "kr_sha256": "68f1e45269ab7b75db389bad8ad2212bcb9a4f32e24d465d92eda7001798f22f",
+      "en_sha256": "a7127724143e19cc6b4ec2a96f7def510df0000ff1082c8212fb0b11b8a46e45"
+    },
+    "dataList[id=16].content": {
+      "pl": "I z tą spluwą przeszedłem już razem i dobre, i złe.",
+      "kr_sha256": "2198834d912f8cfe452d8b80c58a92e3f072da0dd0c0a9c27574a7683dcfe4c0",
+      "en_sha256": "4456e4001c635d03cdd132e3bee8b26d42fc918493f2d8a1502025c5db4b7603"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ochota, żeby zwyczajnie wszystko rozwalić, mi nie przeszła… ale, no, z czasem i to zaczęło mi jakoś pasować.",
+      "kr_sha256": "985b076c34582f6bda444e745e12087bd6587e9066553c488f197abe8ba4658b",
+      "en_sha256": "4417f86ac24bad20d798bfebd15d71fade65604dc896b3a60dd267491bd6caff"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jak trzeba załatwić takich gości… z którymi samo gadanie podniosłoby mi ciśnienie, to w sumie też nie jest źle, więc można powiedzieć, że jestem zadowolony.",
+      "kr_sha256": "c31e3db5f00d156eafb6b87e52a65a1a86e922954c235fc84aca96c53b853e0b",
+      "en_sha256": "3937f8e58539af3164b2e217a8ca4ce015c362d65ca026dbf95f10c7430a19a3"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Heathcliff, gotowy?",
+      "kr_sha256": "c88d4739f7b451d95848e9a519d2a5727878a6d1eaeb3f6f09a6e8a17a5c60b5",
+      "en_sha256": "91e19e5711df6c0bf9f4151346fc3ae4329dd4998917cd87400b668dbceb283e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Dyndają mu z łba jakieś dziwaczne tryby, a ten jeszcze kogoś pociesza.",
+      "kr_sha256": "d6aedcb5282568bae4e0cd7c7fe5bb660658c1c08c76354bd6bf16c9704770ed",
+      "en_sha256": "87e28db68e1dbdcfac1d75560c040d56d473865153c54f93427a7287b8d4e11c"
+    },
+    "dataList[id=20].content": {
+      "pl": "…No.",
+      "kr_sha256": "3d6c02f1ea3a83e218a96e87f31eb5df2ecbc34f1f9fa043520838122e9211eb",
+      "en_sha256": "09b05f6b055fce417faa2146ce1c0ce4512fcfa5dcec5252e4731ad22062183f"
+    },
+    "dataList[id=21].content": {
+      "pl": "Dobrze. Kiedy będziesz miał wyznawców na widoku… załaduj i czekaj na mój sygnał.",
+      "kr_sha256": "fd38a38558ce954bf72200d1bf975f9f1004c7aa2803abbe9f375d6f8d86e31a",
+      "en_sha256": "f8befb5cccea69d37bcd0d2abb8c8773a34221225c10cb7bcf4f7915d6249fd8"
+    },
+    "dataList[id=22].content": {
+      "pl": "Dzisiaj chyba wezmę coś droższego… Może być?",
+      "kr_sha256": "6b750afa6c8bc776796be07c0f7fa78fb3a048a4024f78f0ac29243ebd63b1aa",
+      "en_sha256": "d62fce8f8ebb6c35a81b672d9c7d227b6251792939a258a26c67e7f9b9cbd2c8"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ach~ Mówisz o szybkim pocisku miażdżącym z Logic Atelier?",
+      "kr_sha256": "a5f32667a3628a7de8adb4ec03eb934231f905b862d0458e94a98aba71f037bd",
+      "en_sha256": "68566dbba74072ffa1e5952365f8988ae0af4a74de6bf2d2f722b367b7eed72f"
+    },
+    "dataList[id=24].content": {
+      "pl": "No. Jak widzę, co oni mają wbite w łby, to jak kula trafi w tryb, tylko ją zmarnuję. Nie przebije przecież. Lepiej taki, co zmiele i rozwali to w drobny mak.",
+      "kr_sha256": "6b5a071dc4f7c504b09b028def76bcab593fce0c236e5e23bf54008a3fa5e235",
+      "en_sha256": "5865f27a8ca0c0ebd33cd9823c8e0563962f6fd8c241cc5b5c857d6a3a3be995"
+    },
+    "dataList[id=25].content": {
+      "pl": "Hmm… Masz rację.",
+      "kr_sha256": "41b06865899d3b55f342312193df0e3196c6027cdb02d7eba90bfc6d27a9670f",
+      "en_sha256": "42820787d84471bdd3cd9f454791a8c21210685e1431e822e9801fe40e93e81e"
+    },
+    "dataList[id=26].content": {
+      "pl": "Tylko jak zużyjesz więcej niż jeden na głowę, obcinam pensję~",
+      "kr_sha256": "1737c041a6b55fad7d61d2f877c84dbe68b6d2ea9cf62d3ff4ab0adf48c2215f",
+      "en_sha256": "e4b5ea1ef6e6c63867cfc72382113af26c6b54440213ea4d6ffc5e6fda55b798"
+    },
+    "dataList[id=27].content": {
+      "pl": "Przymknij się… Nawet jakbym strzelał najtańszymi kulami, gadałbyś to samo.",
+      "kr_sha256": "4b046a0df59bdeb5ca36301e89880745571b46c6cf18b0837e425bfb373cc775",
+      "en_sha256": "daef61753bed643edef0ed754c0b2e19e753b846f0baf07b56c86f5be18d3977"
+    },
+    "dataList[id=28].content": {
+      "pl": "Bo te pociski są strasznie drogie~ Za te z Logic Atelier nawet ja nie płacę ot tak.",
+      "kr_sha256": "595b23cdc16b9ddb9b8ffb0c038044d6ffc3ad26a826a355af16e062f860cbfc",
+      "en_sha256": "05c931055eaa95b0398cb132fbf1d80471c3d9b9fc0ee45a93cb6edc76bfa893"
+    },
+    "dataList[id=29].content": {
+      "pl": "Haa... Dobra.",
+      "kr_sha256": "4d9f60f310198ec081e110319f3af23b4cc8663f124740fbbab53bfc81231b39",
+      "en_sha256": "41a424425788f3eab4ea411298f46c5197d4beb71aae6917e3b7b0024081301e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie przyszłoby mi do głowy, że są ludzie, którzy w takie coś uwierzą i sami dadzą się przerobić na kawałki mięsa w kole zębatym.",
+      "kr_sha256": "d5d346a2e5c8089ce543f3ec4bd7b622f4ce4385afb3c9dfeee5985326dbe96b",
+      "en_sha256": "aa8d297e44e04cc7fbbcb21f82da4e86f6d69e39522ccadc4f32cc38aeb4ed24"
+    },
+    "dataList[id=30].content": {
+      "pl": "Kiedy pchnę celownik do przodu, widać ukrytą pod nim komorę na amunicję.",
+      "kr_sha256": "2ee070a2fac9ce35c92613b604a3232404b3094ea860313e506f09a52c8e66c5",
+      "en_sha256": "74eb1bf142e29a41e259484e676e9a26b213218973c508e43e94c9f3de300ac6"
+    },
+    "dataList[id=31].content": {
+      "pl": "Wyjmuję z niej najwyższą… kulę, która miała zaraz pójść w ruch, a na jej miejsce wsuwam jedną, okutą srebrem… zdobioną pięknym grawerunkiem.",
+      "kr_sha256": "fe2470516ac0f5e2db78404b7aef911019ed29b652fac0b2196f797f6dcb5307",
+      "en_sha256": "3a2787ccc5746ac91ec8de02c6f94ef2c9b02895ba798e4769dd8a28d4da3c15"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Zmiana amunicji zakończona. Gotów do strzału.",
+      "kr_sha256": "2748d2924638128762f013e030095d83fc3e1a5ab5a2c1de7f683610323bf3b2",
+      "en_sha256": "21dd643ad69e673801bca16a609cfd479298051e44c1e4d45b911df9e70ed303"
+    },
+    "dataList[id=33].content": {
+      "pl": "Pip. Pip.",
+      "kr_sha256": "0c09dc5da7952a45637c105927dbfad288a8127d7c30340f9ca5a04f050b4f25",
+      "en_sha256": "f2e20c2615d6d626fc9976ec0cbe5d3c8b027784c2f08969f010b1494ee42ac2"
+    },
+    "dataList[id=34].content": {
+      "pl": "Zamiast odpowiedzi dwa razy słychać, jak łącze się otwiera i zamyka.",
+      "kr_sha256": "e0668411d9f48a38ee1fe853ebce1570424ef994cc81aad471dd6916717f43d0",
+      "en_sha256": "7b135ed892db5d7ad29b05ea864bc2d55db699c5b047c51532865822fda7785f"
+    },
+    "dataList[id=35].content": {
+      "pl": "Skoro zamiast słowa “zrozumiałem” odpowiedział tym szyfrem, to pewnie jest już tak blisko wrogów, że jakby głos się wymknął, toby go nakryli.",
+      "kr_sha256": "30d4a9695354631743464ee2fceee4fe51faa30e9054c7b003644ac277340f33",
+      "en_sha256": "6783cdefbf40a3fd14f68c48ad450f560eac69592f4d3070d0938609b05f9c93"
+    },
+    "dataList[id=36].content": {
+      "pl": "To znaczy… zaraz.",
+      "kr_sha256": "a6534b104a3819a31a613d3779280d9fd7a48a96b2296641821f8e0360a7db0b",
+      "en_sha256": "0cc858592c565e81f8bc25d6ec4f0ab7d6f1f87e67a867676d1c8a634e99ffd5"
+    },
+    "dataList[id=37].content": {
+      "pl": "Piii-",
+      "kr_sha256": "53a25a39f666368b71cfc89b29efb2d5a66ca595e63bda82c493dcdc1fc7f9b9",
+      "en_sha256": "804da683eda87239af1f00761e490c259d32958f946a4a14ca1f16b50ad1a6fd"
+    },
+    "dataList[id=38].content": {
+      "pl": "Szyna magnetyczna wydaje dziwny, przeciągły jęk,",
+      "kr_sha256": "aea5b9831505772988e735c55bc498b6274dc91e45d1f69edb56462b97496bc5",
+      "en_sha256": "c33f53cf1e007fb41ddef46bd2516e082d5ec03b030605ff55a0366c19da1f22"
+    },
+    "dataList[id=39].content": {
+      "pl": "Mierzę w jeden punkt…",
+      "kr_sha256": "ead0d72900b073ceebfdbc922c5348ab5e6dc861adbd32ba885608a482c74d07",
+      "en_sha256": "286f1999c14e359923364abc967e09c05d8e21115679b9b3e2bd05fc845b91e1"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mięsne Tryby, Tryby Myśli… Wbijesz sobie taki tryb w mózg, zakręcisz i niby zmądrzejesz?",
+      "kr_sha256": "8bfb77b9ad2b7f10e9708664cae8317cb46f30190ecedae2006652e71e20d1bd",
+      "en_sha256": "a8b23f582eba839d3924fcedc6b7c256e5d0e04d036a6f69d37e431c57f8b790"
+    },
+    "dataList[id=40].content": {
+      "pl": "a huk prochu wspomagającego ciąg i odrzut w całości przechodzą mi na bark.",
+      "kr_sha256": "f2027f969f5545bc46792dd2745a301bd1893f9017afef2dcddb9bac3cc7d0c1",
+      "en_sha256": "40a721b1e36f60ede69b2bc25ebf0b4e2c12f842329fd5a528a0f8d1f44f3c4b"
+    },
+    "dataList[id=41].content": {
+      "pl": "Fuu…",
+      "kr_sha256": "771f35799c1662e8aebbdcad72eb8dae76afd87996d06c21c02752532f06871a",
+      "en_sha256": "cbfccd52d8c040fd2d38ed55a6c0db7723fe60368c70e55c5dbf6ede13774808"
+    },
+    "dataList[id=42].content": {
+      "pl": "Karabin snajperski, co jedzie na dwóch napędach naraz? Na takie coś nie wpadłaby większość Warsztatów.",
+      "kr_sha256": "9e3cc7e1dab96b94eeab8b23e041a5111bdaf8cf46d301322c1212f5e878a30b",
+      "en_sha256": "f51a0354578b40e2c27ef24f6f0b5fabcafa7b830089c837609bb8ff7f3a94f3"
+    },
+    "dataList[id=43].content": {
+      "pl": "Jasne… Warsztaty klasy S może robią jeszcze lepsze cuda, ale to takie legendarne bronie, że w Mieście chyba nie ma nawet trzech takich Warsztatów…",
+      "kr_sha256": "558e89e3956811f5034992941c7e384f2904998faa21dd2344511e28995d8cda",
+      "en_sha256": "3efe4e8f61d4f53d0c47b1a902983cba2131bb14d3ce628e7bb0fa11909d6392"
+    },
+    "dataList[id=44].content": {
+      "pl": "i ceny mają takie kosmiczne, że nawet nasz szef macha na nie ręką.",
+      "kr_sha256": "680ec4da566882035c01141f0b66b8620402364ec0f7e203e6f049155d8ec455",
+      "en_sha256": "fd72ac91fa7a7a7589cb114a3dcc4fdc84e2da9400e10255d1258803bb8814ae"
+    },
+    "dataList[id=45].content": {
+      "pl": "Więc jak pominąć tamte, to ta spluwa jest chyba najlepsza…",
+      "kr_sha256": "d7daf11d6f8175e5179eeaa8e1e50ef683850d0776d0374a1b62ca3f1bbce67a",
+      "en_sha256": "4c1e061916639478f354ae30bd05b81102d8f9fcc93385f2233adfcc3eb7d172"
+    },
+    "dataList[id=46].content": {
+      "pl": "C-co jest…?",
+      "kr_sha256": "b5e146cfd0711438287572c97e215d761ce90efb3bb51742997e5a8963879202",
+      "en_sha256": "a950ad5fc99950cab3f32ee317ce4ce9275f5e3bb436d0dc9e4f647c4367c512"
+    },
+    "dataList[id=47].content": {
+      "pl": "Heathcliff? Właśnie chybiłeś…?",
+      "kr_sha256": "5d2b92f11ad23c8691ae0831aac013fc4c1643feb1dd9a097f6af39c89ea7754",
+      "en_sha256": "6ade4a3e91c73dd9a037e0ed1c4d7225cac2e2931b5eb380e6ae92062f6eaec5"
+    },
+    "dataList[id=48].content": {
+      "pl": "Nie, to niemożliwe… Jak on przewidział kulę i zrobił unik?!",
+      "kr_sha256": "63661c19e319f742ecba25a8c3100ee0cdc70f3cb6686dc5b93a7aa795591f11",
+      "en_sha256": "4012b1574dd3499b4e8df5c80d046751d2c9d251a27dcd5ba3558de1ba90abd3"
+    },
+    "dataList[id=49].content": {
+      "pl": "W Mieście jest przecież tyle dziwnych rzeczy~",
+      "kr_sha256": "4535c9cb1baaecc432183d3c3c2fa5bea1a9513bd06d477562fa373224744a71",
+      "en_sha256": "d90c4c9f71fa22952430925daf0c3e509fb6eec4fc4a0dfcb82c9306e6eeab38"
+    },
+    "dataList[id=4].content": {
+      "pl": "Brednie… Nie, nawet jeśli to prawda, nie mieści mi się w głowie, że ktoś może uznać, że jego prawdziwe miejsce to tkwić wbitym w cudzy łeb.",
+      "kr_sha256": "8dc496e08d6dba76d0c1d20bf5807a82c7266fbe11b719a038d39f5046cd00f2",
+      "en_sha256": "ac911ef5eef1b5918525359c690de877b8b6660ea535858b875fbe8243bbeb2b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Jak ten cały szef może się szczerzyć nawet w takiej sytuacji, naprawdę tego nie kapuję!",
+      "kr_sha256": "6697c46a0871e76c51cb28700a098c072a838083d9c9dc7749b5fd3c2249ea79",
+      "en_sha256": "a6f002f2dc3e1865b85820f9bf704ace2aa4a506ebb9bba7de38cdd588f7e5d0"
+    },
+    "dataList[id=51].content": {
+      "pl": "A niech to, zmieniam stanowisko. Namierzyli mnie!",
+      "kr_sha256": "092b9f60ccb1f3ba98b8e13c5065712d17cd8618a57e2fbdabdae02adc17ab92",
+      "en_sha256": "e26956333f0e3d824afdffff9931bb5f38ea15f09810ec93f88c5131823883fd"
+    },
+    "dataList[id=52].content": {
+      "pl": "Dobrze~ To robimy to, co zawsze?",
+      "kr_sha256": "f7148e226b7d9d3f3f00cda8631bfe64cc9330437aca9f8ec6385e0aec738de7",
+      "en_sha256": "b2097b2c6125d04f0fd16f4151bb98ad4b10ed6e14925e93d596e6fba2a967b7"
+    },
+    "dataList[id=53].content": {
+      "pl": "…Liczę na ciebie, Hong Lu!",
+      "kr_sha256": "03b78194ddfee07a4a8ce18da073437b411b9c81edd45aa9287b781d02cec575",
+      "en_sha256": "e861d8028a312ce18a2baeef0e0942339734b836b20f17e75108481ab49fd2b7"
+    },
+    "dataList[id=54].content": {
+      "pl": "Zostaw to mnie~",
+      "kr_sha256": "9912ec53a4e1cc09ec5649c5f5a20b8eae864e1adbc27ccd0e263eb1ebf00a83",
+      "en_sha256": "7438aa57746d581252ffa489534be3c8c6687a49b07b6bfa2bc48fa608f1eaf8"
+    },
+    "dataList[id=55].content": {
+      "pl": "Kiedy zmieniam stanowisko, szef wychodzi naprzód i trzyma wroga w szachu.",
+      "kr_sha256": "2444f007cb1f76c35a9354989eb92edea493841ff4a88ab0c46672222f97e9f8",
+      "en_sha256": "e54e5f3c6eb7cf0c75050d6657e5e19ae2d035c445736521fd6c37236223e3fb"
+    },
+    "dataList[id=56].content": {
+      "pl": "A kiedy szef zostaje zepchnięty do obrony, to ja strzelam w odsłonięte miejsce.",
+      "kr_sha256": "7c796e4cdda6402cf62a2ec4afc72a14b3ddc997e75b012711f34378cc4b2b91",
+      "en_sha256": "74a2a1ced16f4e4411b11697d7569d02e92871a92777c220d9e9a1696df3462e"
+    },
+    "dataList[id=57].content": {
+      "pl": "Zgrywaliśmy się tak przy zleceniach już nie raz, więc o pomyłce nie ma mowy.",
+      "kr_sha256": "8974f992b3b6c9347f8e46aecaa9dd572e07ed29aa2e2d8be38f416253b62d4d",
+      "en_sha256": "554fc44989494b96ff2397193a07c5385c233d5d208fed600971a9e537282e7b"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Chyba że wróg to ktoś spoza wszelkiej skali, wtedy nic się nie poradzi.",
+      "kr_sha256": "3386e2db4cb519f74d7626bb59b9360846e97b5746d548649c3909c66e3f8567",
+      "en_sha256": "1734648dfa437faf26da35f34bed306d39b6d2a79e05fdb63d89b21dcd087049"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nawet z daleka widać, jak walczy, szczerząc się głupkowato, więc, no… jakoś to będzie.",
+      "kr_sha256": "d5bd3298f91d3b90c0aa4292f4d784d1735d4ddce0bf36a2e2178a87a1913d3c",
+      "en_sha256": "bbe525e966f4ef89ed1251ce5fe5ad945f39408c8440ce9550e7a722d9c9f5e1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nie… dość. Skupmy się na robocie.",
+      "kr_sha256": "32dcba2c26d66dfee3cd9dc4d37ac7a0f635e3cc47a0a5442eb36aaefbca84c6",
+      "en_sha256": "017dbc488d9384334e9c19d3d757d9f4ebeabb483136a9aeaeda7d1a1fe26191"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ach, i jeszcze jedno: nie trafiłeś za pierwszym razem, więc w tym miesiącu obcinam ci pensję, dobrze?",
+      "kr_sha256": "216b1b180962b3a59ea3068c6289829423e9ee69c69f1dc41b1fe6d463d79787",
+      "en_sha256": "e86c9301ade6047dbd5b47d90f1d432d0a0654570907766346541bd2c8ca336d"
+    },
+    "dataList[id=61].content": {
+      "pl": "…Skoro wygaduje takie rzeczy, choć to my jesteśmy na straconej pozycji, to znaczy, że na swój sposób to też niezły bydlak.",
+      "kr_sha256": "3a4da917bc4212da2cb6e25cbdc5bb819166388618d182960d73d2d08d5e74c7",
+      "en_sha256": "b4b2d89a692adc82fd6811efd324e29cd41539ff4aefd5eda1f0ecdfba355065"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jak mówił ten cały Hong Lu, to będzie zarobek, jaki nie trafia się co dzień.",
+      "kr_sha256": "1db7887be983e82bc03a7e523f07c46d5fc5aa53689d5094d5be3ef5d3c1b102",
+      "en_sha256": "b82a62787bc03c0c6edc0f98a50d9280843ee82e5a2dfa6248677095776971c9"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Ta spluwa.",
+      "kr_sha256": "cf495795a6324962a86147d452cc4decc4cb2c73eb8dc4d706a1e0974f6f2970",
+      "en_sha256": "022b71df65de8f853bfe84cb6046eb4db95585021e329deda0072fddc64eaa69"
+    },
+    "dataList[id=8].content": {
+      "pl": "Kiedy na początku biuro oznajmiło, że ją kupi, pomyślałem, że im odbiło.",
+      "kr_sha256": "b304b09141a32025f2e319df341b268d535f9d753d8eeadcd91ce94cc12f57ff",
+      "en_sha256": "2f4be96a38eea7eb7292a37feb3211b83fa69e25348e78d35d8470d9bb6937a4"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wtedy nie miałem jeszcze porządnego zarobku, a do zespołu ściągnęli mnie jak bezpańskie zwierzę, które ktoś przygarnął, kiedy co najwyżej obijałem się po innych nędznych biurach, gdzie nikt mnie porządnie nie traktował, i w końcu mnie wywalili.",
+      "kr_sha256": "254416304eccd60a2d1fc44e2aa240f3a1f6db30c9401546bcfd081a417c8eea",
+      "en_sha256": "2f1ce97340888afc3d9f50d1ad51f96cdcb4408420f2b8ba16b2f583fd8e3b1c"
+    }
+  }
+}

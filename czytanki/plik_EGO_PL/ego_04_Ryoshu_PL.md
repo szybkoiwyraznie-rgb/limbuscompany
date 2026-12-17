@@ -6,8 +6,11 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -28,9 +31,14 @@
 ## Karty
 
 ### Wszechświat w Płomieniach
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla artyzmu.)
+- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla Arai.)
 
 #### Przebudzenie: Wszechświat w Płomieniach
 
@@ -49,10 +57,19 @@ Moneta 1: [Trafienie Awersem] nakłada 1 [Wrażliwość] następnej tury
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 Wrażliwości  
 Moneta 1: [Trafienie Awersem] nakłada 1 [Wrażliwość] następnej tury
 
+#### Pasywka: Sztuka
+
+zadaje i otrzymuje +5% obrażeń za każdego wroga pokonanego przez tę jednostkę w poprzedniej turze
+
 ### Płomień Czwartej Zapałki
-Season 1: Orientation
+HE · Spalona Dziewczynka · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** I ten ogień to artystyczna ekstaza.
+- **Erozja E.G.O:** Tym, co spala wszystko, jest…
 
 #### Przebudzenie: Płomień Czwartej Zapałki
 
@@ -123,10 +140,29 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] zadaje ((Siła [Oparzenie] celu x 3)% końcowych obrażeń tej Monety) obrażeń Gniewu (maks. 30%)  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]
 
+#### Pasywka: Płomień Czwartej Zapałki
+
+Każda 4. użyta Umiejętność tej jednostki zyskuje +4 do Mocy Końcowej i nakłada 4 [Oparzenie] przy trafieniu
+
+#### Pasywka: Płomień Czwartej Zapałki (wersja rozszerzona)
+
+*Skrót: Każda 4. użyta Umiejętność jest wzmocniona*
+
+Każda 4. użyta Umiejętność tej jednostki zyskuje +4 do Mocy Końcowej i nakłada 4 [Oparzenie] przy trafieniu  
+- jeżeli to Umiejętność Gniewu, dodatkowo zadaje +(Siła [Oparzenie] wszystkich celów ataku / 2)% obrażeń (maks. 20%)  
+- jeżeli to Umiejętność E.G.O, na początku pierwszej Monety stosuje poniższe efekty:  
+· jeżeli to Moneta Plus, odzyskuje 10 SP  
+· jeżeli to Moneta Minus, traci 15 SP (ten efekt nie obniża SP tej jednostki poniżej -40)
+
 ### Czerwone Oczy
-Standard
+TETH · Pąk Pająka · Standard
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No. Czas skosztować.
+- **Erozja E.G.O:** Czas zostać pożywką… Hm.
 
 #### Przebudzenie: Czerwone Oczy
 
@@ -166,10 +202,19 @@ Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 3 Spętania
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], nakłada 2 Osłabienia Monety Plus następnej tury  
 Moneta 1: [Przy Trafieniu] jeżeli Prędkość celu jest niższa niż użytkownika, nakłada 1-3 Kruchości Cięcia następnej tury
 
+#### Pasywka: Pajęczyny
+
+Po wygranym Starciu nakłada 1 [Spętanie] następnej tury (maks. 3 razy na turę)
+
 ### Czerwone Oczy (Otwarte)
-Standard
+HE · Pąk Pająka · Standard
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zawsze… cię obserwowałam.
+- **Erozja E.G.O:** Jakoś nikt nie kwapi się, żeby cię ratować… Chi, chi, chi.
 
 #### Przebudzenie: Czerwone Oczy (Otwarte)
 
@@ -213,10 +258,20 @@ jeżeli Prędkość głównego celu ataku jest niższa niż użytkownika o 3 lub
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +50% obrażeń  
 Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
 
+#### Pasywka: Pożeranie
+
+Jeżeli ta jednostka odzyskała w tej turze więcej niż 10% Maks. HP, następnej tury zyskuje 1 [Wzrost Mocy Ataku].
+
 ### Soda
-Season 2: Reminiscence [S.E.A]
+ZAYIN · Wellcheers · Season 2: Reminiscence [M.O.R.Z.E.]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby. Chlejcie śmiało, bez obaw. Hm, hm.
+- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby.
+- **Erozja E.G.O:** Robi ci się coraz bardziej sennie… co?
 
 #### Przebudzenie: Soda
 
@@ -278,10 +333,25 @@ Moneta 1: [Przy Trafieniu] nakłada 6 [Zatonięcie]
 Moneta 1: [Koniec Ataku] wszyscy sojusznicy zyskują 1 [Zysk Zasobów E.G.O +] i 1 [Pośpiech] następnej tury  
 Moneta 1: [Koniec Ataku Rewersem] wszyscy sojusznicy zyskują 1 [Zysk Zasobów E.G.O +] następnej tury (1 raz na turę)
 
+#### Pasywka: Otwarta puszka
+
+Przy trafieniu jeżeli cel ma 5+ [Zatonięcie], nakłada 1 [Spadek Mocy Obrony] (maks. 5 razy na turę)
+
+#### Pasywka: Otwarta puszka
+
+Przy trafieniu jeżeli cel ma 5+ [Zatonięcie], nakłada 1 [Spadek Mocy Obrony] (maks. 5 razy na turę)  
+  
+Przy trafieniu wroga w stanie Przełamania lub Paniki następnej tury zyskuje 1 [Wzrost Poziomu Ataku] (3 razy na turę; w walkach skupionych liczone per Rdzeń)
+
 ### Ślepa Obsesja
-Season 3: Bon Voyage
+TETH · Mętny Nurt Pożerający Sny · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** W tych falach poruszać się mogę tylko ja. …Pęknij.
+- **Erozja E.G.O:** Nie ruszaj się… nadzieję cię na tę migoczącą lampę!
 
 #### Przebudzenie: Ślepa Obsesja
 
@@ -332,10 +402,19 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Oddech] o 1  
 Moneta 1: [Trafienie Krytyczne] przy 10+ [Oddech] zyskuje +30% obrażeń krytycznych
 
+#### Pasywka: Pożeranie snów
+
+Przy trafieniu krytycznym Umiejętnością Grzechu Pychy zyskuje 1 Licznika [Oddech] (maks. 3 razy na turę)
+
 ### Pogarda, Bojaźń
-Season 4: Clear All Cathy
+WAW · Spirala Pogardy · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Rozprysnąć się. Niechaj ohyda przyciągnie każde spojrzenie.
+- **Erozja E.G.O:** Gardźcie…! Wylejcie gorącą odrazę, co przeszywa na wylot!
 
 #### Przebudzenie: Pogarda, Bojaźń
 
@@ -389,10 +468,19 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma [Krwawienie], zadaje +(Siła [Krwawien
 Moneta 1: [Przy Trafieniu] nakłada (10 + (najwyższy Rezonans x 2,5)) [Krwawienie] (maks. 25, zaokrąglone w dół)  
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Krwawienie]
 
+#### Pasywka: Ślad spojrzenia
+
+Za każdym razem gdy ta jednostka używa Umiejętności Podstawowego Ataku na wrogu, dodatkowo zyskuje 1 zasób E.G.O losowego, najmniej posiadanego Grzechu nieodpowiadającego Grzechowi użytej Umiejętności Ataku (2 razy na turę)
+
 ### Ból w Piersi
-Season 5: Oblivion [LCB Regular Check-Up]
+HE · Śpiwór Minionych Dni · Season 5: Oblivion [Okresowe Badania LCB]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Na nic żal i skrucha. Chciałam tylko czegoś się uchwycić.
+- **Erozja E.G.O:** Wdech… wydech… a ten ból nie mija…
 
 #### Przebudzenie: Ból w Piersi
 
@@ -470,10 +558,29 @@ jeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń
 Moneta 2: +(Siła [Oddech] + Licznik)% obrażeń krytycznych (maks. 40%)  
 Moneta 2: [Przy Trafieniu] zyskuje 7 [Głęboki wdech] (1 raz na turę)
 
+#### Pasywka: Oddech
+
+Początek tury następnej po użyciu tej Umiejętności E.G.O: zyskuje 1 [Nebulizer β] (1 raz na turę)  
+- jeżeli ta Umiejętność pokonała wrogów, dodatkowo tyle [Nebulizer β], ile celów pokonano  
+- jeżeli ta Umiejętność pokonała sojuszników, dodatkowo (pokonane cele x 2) [Nebulizer β]  
+- ta wartość kumuluje się przez czas trwania tej walki
+
 ### Wielki Trzytysięczny Świat
-Season 7: Kumo no ito · oti on akA
+WAW · Motyl Splątanych Żywotów [羅生蝶] · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Trzy cięcia. Przekuć przeszłość tysiąc razy i ją przeciąć, tysiąc razy rozedrzeć przyszłość pod prąd, w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
+- **Aktywacja E.G.O:** Trzy cięcia.
+- **Aktywacja E.G.O:** Przekuć przeszłość tysiąc razy i ją przeciąć,
+- **Aktywacja E.G.O:** tysiąc razy rozedrzeć przyszłość pod prąd,
+- **Aktywacja E.G.O:** w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
+- **Erozja E.G.O:** Zniszczyć przyszłą Kalpę Gwiazd,
+- **Erozja E.G.O:** trwać w przeszłej Kalpie Chwały.
+- **Erozja E.G.O:** Jednym błyskiem Szczęsnej Kalpy rozbić w drobny mak.
+- **Erozja E.G.O:** Wielki Trzytysięczny Świat.
 
 #### Przebudzenie: Wielki Trzytysięczny Świat
 
@@ -597,31 +704,6 @@ Moneta 3: [Początek Monety] +1 do Mocy Końcowej za każde 10 (Licznik [Oparzen
 Moneta 3: [Początek Monety] zużywa wszystkie [Splecione Życie [羅生]] i zadaje +1,25% (maks. 248%) obrażeń za każde 5 zużytych [Splecione Życie [羅生]]  
 - przy ataku na tylko 1 cel powyższy modyfikator obrażeń działa z wartością x 2 (w walkach skupionych rozpatrywane na podstawie Rdzenia)
 
-## Kwestie E.G.O
+#### Pasywka: Trzy Ścieżki
 
-- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla artyzmu.)
-- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla Arai.)
-- **Aktywacja E.G.O:** I ten ogień to artystyczna ekstaza.
-- **Aktywacja E.G.O:** No. Czas skosztować.
-- **Aktywacja E.G.O:** Zawsze… cię obserwowałam.
-- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby. Chlejcie śmiało, bez obaw. Hm, hm.
-- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby.
-- **Aktywacja E.G.O:** W tych falach poruszać się mogę tylko ja. …Pęknij.
-- **Aktywacja E.G.O:** Rozprysnąć się. Niechaj ohyda przyciągnie każde spojrzenie.
-- **Aktywacja E.G.O:** Na nic żal i skrucha. Chciałam tylko czegoś się uchwycić.
-- **Aktywacja E.G.O:** Trzy cięcia. Przekuć przeszłość tysiąc razy i ją przeciąć, tysiąc razy rozedrzeć przyszłość pod prąd, w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
-- **Aktywacja E.G.O:** Trzy cięcia.
-- **Aktywacja E.G.O:** Przekuć przeszłość tysiąc razy i ją przeciąć,
-- **Aktywacja E.G.O:** tysiąc razy rozedrzeć przyszłość pod prąd,
-- **Aktywacja E.G.O:** w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
-- **Korozja E.G.O:** Tym, co spala wszystko, jest…
-- **Korozja E.G.O:** Czas zostać pożywką… Hm.
-- **Korozja E.G.O:** Jakoś nikt nie kwapi się, żeby cię ratować… Chi, chi, chi.
-- **Korozja E.G.O:** Robi ci się coraz bardziej sennie… co?
-- **Korozja E.G.O:** Nie ruszaj się… nadzieję cię na tę migoczącą lampę!
-- **Korozja E.G.O:** Gardźcie…! Wylejcie gorącą odrazę, co przeszywa na wylot!
-- **Korozja E.G.O:** Wdech… wydech… a ten ból nie mija…
-- **Korozja E.G.O:** Zniszczyć przyszłą Kalpę Gwiazd,
-- **Korozja E.G.O:** trwać w przeszłej Kalpie Chwały.
-- **Korozja E.G.O:** Jednym błyskiem Szczęsnej Kalpy rozbić w drobny mak.
-- **Korozja E.G.O:** Wielki Trzytysięczny Świat.
+[Przy Trafieniu] jeżeli cel wpada w Przełamanie lub ginie, następnej tury zyskuje 1 [Wzrost Obrażeń Krytycznych] (3 razy na turę)

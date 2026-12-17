@@ -6,8 +6,11 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -29,9 +32,15 @@
 ## Karty
 
 ### La Sangre de Sancho
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Oto sposobność, by służyć mości Barwnemu Fikserowi! Naprzó-ód! Rosynancie!!!
+- **Aktywacja E.G.O:** Gnaj, Rosynancie! Sprawiedliwość zwycięży!
+- **Aktywacja E.G.O:** Gnajmy, Rosynancie! Raz za razem, aż sięgniemy marzenia!
 
 #### Przebudzenie: La Sangre de Sancho
 
@@ -48,7 +57,9 @@ Moneta 1: [Trafienie Awersem] Odzyskuje HP równy 50% zadanych obrażeń
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 8 Krwawienia  
 Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
-#### Wariant: La Sangre de Sancho
+#### Wariant inscenizacyjny: La Sangre de Sancho
+
+*Wersja inscenizacyjna z karty „La Sangre de Sancho” — sprzęt wyłącznie do scen, ta sama Pasywka.*
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -58,10 +69,19 @@ Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 Moneta 1: [Przy Trafieniu] nakłada 8 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
+#### Pasywka: Nadmierna pasja
+
+Przy trafieniu jeżeli cel ma [Krwawienie], odzyskuje 3 HP
+
 ### Wodny Pęcherz
-Season 1: Orientation
+HE · Bezgłowa Ryba · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Przyjmijże i to!
+- **Erozja E.G.O:** …Zmiażdżyć.
 
 #### Przebudzenie: Wodny Pęcherz
 
@@ -108,10 +128,19 @@ Moneta 1: [Przy Trafieniu] nakłada 10 [Drżenie]
 Moneta 1: [Przy Trafieniu] nakłada 10 [Zatonięcie]  
 Moneta 1: jeżeli cel NIE jest Przełamany, w Niskim Moralu ani w Panice, zadaje dodatkowe obrażenia równe 50% zadanych obrażeń
 
+#### Pasywka: Fala przygnębienia
+
+Cel najbardziej prawej Umiejętności na panelu sterowania traci na koniec Ataku tej Umiejętności (2 x Rezonans Absolutny Przygnębienia) SP  
+(celami bez SP są jednostki otrzymujące zamiast tego obrażenia Przygnębienia)
+
 ### Słup Telegraficzny
-Standard
+HE · Zaułkowy Pies Stróżujący · Standard
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ha! Wszystkich przypiekę piorunem!!!
 
 #### Przebudzenie: Słup Telegraficzny
 
@@ -145,10 +174,19 @@ Moneta 1: [Trafienie Awersem] daje wszystkim sojusznikom +10 Licznika [Ładunek]
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] zyskuje +10 Licznika [Ładunek] i 10 [Rozerwanie]  
 Moneta 1: [Koniec Ataku] daje wszystkim sojusznikom 5 [Wrażliwość], 10 [Rozerwanie] i +12 Licznika [Ładunek]
 
+#### Pasywka: Chaotyczne wyładowanie
+
+Początek walki: losowy sojusznik posiadający [Ładunek] zyskuje +(Rezonans Absolutny Zazdrości / 2) Licznika [Ładunek]
+
 ### Dożywotni Gulasz
-Season 1: Orientation [Hell's Chicken]
+TETH · Bazylizupa · Season 1: Orientation [Hell’s Chicken]
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Hej, ty!!!!!! Skosztujże zupy, nim odejdziesz!!!!
+- **Erozja E.G.O:** Bleee… z-zjedz…
 
 #### Przebudzenie: Dożywotni Gulasz
 
@@ -215,10 +253,26 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] nakłada +4 Licznika [Oparzenie]  
 Moneta 1: [Przy Trafieniu] nakłada +4 Licznika [Krwawienie]
 
+#### Pasywka: Kocioł obżarstwa
+
+Na początku tury zamienia 2 losowe zasoby E.G.O innego Grzechu niż Żądza na 1 zasób E.G.O Żądzy
+
+#### Pasywka: Kocioł obżarstwa
+
+Na początku tury zamienia 1 losowy zasób E.G.O innego Grzechu niż Żądza na 1 zasób E.G.O Żądzy  
+- przy 20+ zasobach E.G.O Żądzy ten efekt się nie uruchamia; zamiast tego ta jednostka zyskuje 1 [Wzrost Mocy Żądzy]  
+  
+Umiejętności Podstawowe Żądzy zadają +1% obrażeń za każdy posiadany zasób Żądzy przed atakiem (maks. 10%)
+
 ### Kamień Życzeń
-Standard
+TETH · Układanie Pagodek · Standard
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nuże, pomódlmy się! Niechaj ten kamień ochoczo w ciebie trafi!
+- **Erozja E.G.O:** Żarliwie… módl się… bo inaczej… spotka cię nieszczęście…
 
 #### Przebudzenie: Kamień Życzeń
 
@@ -265,10 +319,19 @@ Moneta 1: [Trafienie Krytyczne] nakłada 8 [Krwawienie]
 Moneta 1: [Trafienie Rewersem] wyzwala [Wybuch Drżenia]  
 Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]; następnie zmniejsza Licznik [Drżenie] celu o 2
 
+#### Pasywka: Rozwalona kamienna wieża
+
+zyskuje 2 [Oddech] i +2 Licznika [Oddech] przy pokonaniu wroga posiadającego [Krwawienie] (maks. 3 razy na turę)
+
 ### Elektryczny Wrzask
-Season 4: Clear All Cathy
+TETH · Śniąca Elektryczna Owca · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Jakiej barwy jest ta elektryczna iskra… w twych oczach?!
+- **Erozja E.G.O:** Nie odbieraj mi… już niczego…
 
 #### Przebudzenie: Elektryczny Wrzask
 
@@ -324,10 +387,19 @@ Atakuje losowy cel
 [Przed Atakiem] zużywa do 20 Liczników [Ładunek], zadając +5% obrażeń za każdy zużyty Licznik [Ładunek] (maks. 100%)  
 Moneta 1: [Przy Zabiciu] zyskuje +3 Licznika [Ładunek]
 
+#### Pasywka: Wrzask niczym burza
+
+Jeżeli cel ginie na koniec Umiejętności Cięcia lub Grzechu Zazdrości tej jednostki, następnej tury zyskuje 1 [Wzrost Mocy Ataku] (1 raz na turę)
+
 ### Pragnienie-Mircalla
-Season 5: Oblivion
+WAW · Czterysta Róż · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Chłonąc bez końca wszelką krew… tak…! Kwitnij w zachwycie, kwitnij, kwitnij!
+- **Erozja E.G.O:** Nie znacie naszego pragnienia! Spiję choćby waszą krew… i rozkwitnę… jeszcze… jeszcze czerwieniej!
 
 #### Przebudzenie: Pragnienie - Mircalla
 
@@ -425,10 +497,19 @@ Moneta 2: zadaje +20% obrażeń za każde 100 [Krwawa uczta (wspólna)] (maks. 1
 Moneta 2: [Trafienie po Wygranym Starciu] nakłada [Spragniona Róża] proporcjonalnie do najwyższego Rezonansu Absolutnego Żądzy (maks. 5)  
 Moneta 2: [Trafienie po Wygranym Starciu] leczy 50% zadanych obrażeń HP (maks. 10)
 
+#### Pasywka: Strzelisty szkarłatny kwiat
+
+Za każdym razem gdy wystąpi 10+ obrażeń od [Krwawienie], odzyskuje 1 SP (maks. 10 na turę)
+
 ### Czerwony Arkusz
-Season 6: Zàng Huā Yín
+HE · Aby Nikt Nie Płakał · Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Hu, hu! Spośród tych niezliczonych życzeń… któreż pragniesz spełnić?!
+- **Erozja E.G.O:** Uff… Nadzieje, żądze, wszelkie strapienia skruszę…! I wyzwolę cię!
 
 #### Przebudzenie: Czerwony Arkusz
 
@@ -477,10 +558,30 @@ Moneta 2: zadaje +10% obrażeń za każdy [Spleciony Talizman Klątwy] celu (mak
 Moneta 2: [Przy Trafieniu] nakłada ([Spleciony Talizman Klątwy] celu / 2) [Rozerwanie] (maks. 4, zaokrąglone w dół)  
 Moneta 2: [Przy Trafieniu] nakłada +([Spleciony Talizman Klątwy] celu / 3) Licznika [Rozerwanie] (maks. 2, zaokrąglone w dół)
 
+#### Pasywka: Talizman osłabienia
+
+Przy trafieniu Umiejętnościami tej jednostki: jeżeli cel ma 15+ [Rozerwanie] albo ta jednostka zadała Trafienie Krytyczne, nakłada 1 [Spadek Poziomu Obrony] (maks. 6)  
+- gdy ten efekt Pasywnego się uruchamia, nie kumuluje się z efektem E.G.O Gift „Stara Drewniana Lalka”.
+
 ### W Imię Miłości i Nienawiści
-Walpurgisnacht - VI
+WAW · Królowa Nienawiści · Walpurgisnacht - VI
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Arcana Slave!
+- **Aktywacja E.G.O:** Ty, coś błękitniejszy nad sprawiedliwość, ty, coś czerwieńszy nad miłość,
+- **Aktywacja E.G.O:** na imię twe, w przeznaczeniu pogrzebane,
+- **Aktywacja E.G.O:** przysięgam tu oto na światło:
+- **Aktywacja E.G.O:** tym nienawistnym bytom, co drogę nam zastępują,
+- **Aktywacja E.G.O:** złączywszy moc moją i twoją, ukażemy wielką potęgę miłości…
+- **Erozja E.G.O:** O nienawistny bycie, co drogę mi zastępujesz…
+- **Erozja E.G.O:** Kh… Ty, coś ni dobrem, ni złem, co zniknąć winno…
+- **Erozja E.G.O:** Wielką potęgę miłości…
+- **Erozja E.G.O:** Ha. Po co to wszystko.
+- **Erozja E.G.O:** Ktoś musi być czarnym charakterem. I tym kimś jesteś ty.
+- **Erozja E.G.O:** Zostałam wybrana… Nie jestem taka jak wy, jestem inna!!!
 
 #### Przebudzenie: W Imię Miłości i Nienawiści - Major Arcana Slave!!!
 
@@ -599,10 +700,23 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze [Znak Złoczyńcy] na gł
 Moneta 2: [Przy Trafieniu] nakłada ([Ładunek] - 1) [Zatonięcie] (maks. 4)  
 Moneta 2: - jeżeli ta jednostka ma [Transformacja Wsteczna - Odwrócona], nakłada +1 Licznika [Zatonięcie]
 
+#### Pasywka: Obwód predyspozycji Arcana
+
+zyskuje 1 [Ładunek] za każde skumulowane zużycie 10 Liczników [Ładunek]  
+- jeżeli ta jednostka już zyskuje [Ładunek] zużywając własne Liczniki [Ładunek], ten efekt nie kumuluje się z tamtym  
+- Umiejętności Podstawowego Ataku tej jednostki zużywające Liczniki [Ładunek]: zadają +5% obrażeń za każde własne [Ładunek] (maks. 25%)  
+  
+Jeżeli ta jednostka to Lobotomy E.G.O::W Imię Miłości i Nienawiści Don Quixote, zyskuje 1 dodatkowe użycie Umiejętności 3
+
 ### Ja pokażę nożyce, a ty?
-Season 7: Kumo no ito · oti on akA
+ZAYIN · Pobawisz się ze mną? · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Przegrałeś! Reguły to reguły… nuże, dawajże tu to ramię!
+- **Erozja E.G.O:** Przyjaciel! Przyjaciel przyszedł! No, to… p-pokażę nożyce…! A ty co pokażesz?!
 
 #### Przebudzenie: Ja pokażę nożyce, a ty?
 
@@ -673,34 +787,11 @@ Moneta 3: [Moneta Niezniszczalna]
 Moneta 3: [Przy Trafieniu] nakłada 1 [Spadek Mocy] następnej tury (1 raz na turę na cel)  
 Moneta 3: [Przy Trafieniu] Nakłada 6 [Krwawienie]
 
-## Kwestie E.G.O
+#### Pasywka: Teraz kolej waćpana połknąć igłę…!
 
-- **Aktywacja E.G.O:** Gnaj, Rosynancie! Sprawiedliwość zwycięży!
-- **Aktywacja E.G.O:** Gnajmy, Rosynancie! Raz za razem, aż sięgniemy marzenia!
-- **Aktywacja E.G.O:** Przyjmijże i to!
-- **Aktywacja E.G.O:** Ha! Wszystkich przypiekę piorunem!!!
-- **Aktywacja E.G.O:** Hej, ty!!!!!! Skosztujże zupy, nim odejdziesz!!!!
-- **Aktywacja E.G.O:** Nuże, pomódlmy się! Niechaj ten kamień ochoczo w ciebie trafi!
-- **Aktywacja E.G.O:** Jakiej barwy jest ta elektryczna iskra… w twych oczach?!
-- **Aktywacja E.G.O:** Chłonąc bez końca wszelką krew… tak…! Kwitnij w zachwycie, kwitnij, kwitnij!
-- **Aktywacja E.G.O:** Hu, hu! Spośród tych niezliczonych życzeń… któreż pragniesz spełnić?!
-- **Aktywacja E.G.O:** Arcana Slave!
-- **Aktywacja E.G.O:** Ty, coś błękitniejszy nad sprawiedliwość, ty, coś czerwieńszy nad miłość,
-- **Aktywacja E.G.O:** na imię twe, w przeznaczeniu pogrzebane,
-- **Aktywacja E.G.O:** przysięgam tu oto na światło:
-- **Aktywacja E.G.O:** tym nienawistnym bytom, co drogę nam zastępują,
-- **Aktywacja E.G.O:** złączywszy moc moją i twoją, ukażemy wielką potęgę miłości…
-- **Aktywacja E.G.O:** Przegrałeś! Reguły to reguły… nuże, dawajże tu to ramię!
-- **Korozja E.G.O:** …Zmiażdżyć.
-- **Korozja E.G.O:** Bleee… z-zjedz…
-- **Korozja E.G.O:** Żarliwie… módl się… bo inaczej… spotka cię nieszczęście…
-- **Korozja E.G.O:** Nie odbieraj mi… już niczego…
-- **Korozja E.G.O:** Nie znacie naszego pragnienia! Spiję choćby waszą krew… i rozkwitnę… jeszcze… jeszcze czerwieniej!
-- **Korozja E.G.O:** Uff… Nadzieje, żądze, wszelkie strapienia skruszę…! I wyzwolę cię!
-- **Korozja E.G.O:** O nienawistny bycie, co drogę mi zastępujesz…
-- **Korozja E.G.O:** Kh… Ty, coś ni dobrem, ni złem, co zniknąć winno…
-- **Korozja E.G.O:** Wielką potęgę miłości…
-- **Korozja E.G.O:** Ha. Po co to wszystko.
-- **Korozja E.G.O:** Ktoś musi być czarnym charakterem. I tym kimś jesteś ty.
-- **Korozja E.G.O:** Zostałam wybrana… Nie jestem taka jak wy, jestem inna!!!
-- **Korozja E.G.O:** Przyjaciel! Przyjaciel przyszedł! No, to… p-pokażę nożyce…! A ty co pokażesz?!
+Umiejętności Zazdrości zadają +10% obrażeń  
+- te Umiejętności zadają +1% więcej obrażeń za każdy 1 Rezonans Zazdrości (maks. 7%)  
+  
+Na początku tury zyskuje [Wzrost Poziomu Ataku] równy (skumulowane obrażenia HP otrzymane przez tę jednostkę w tej walce (wliczając obrażenia Tarczy) / 20) (maks. 3)  
+  
+Początek walki: przy Rezonansie Absolutnym Zazdrości nakłada 1 [Igła] na wszystkich wrogów (w walkach skupionych na wszystkich Częściach)

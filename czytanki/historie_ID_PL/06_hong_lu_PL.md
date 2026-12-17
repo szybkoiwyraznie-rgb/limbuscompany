@@ -304,438 +304,438 @@ Bo wierzyć, że w świecie, który zmienia się jak w kalejdoskopie, wszystko p
 
 ## P10610 — Fikser Biura Łowców Kłów
 
-**Hong Lu** (*Biuro Łowców Kłów*): Hello! Anyone home?
-**Hong Lu:** Hmm~ I heard on good authority that this was your hideout... So I wonder why you're ignoring me?
-The child strode confidently through the dilapidated, run-down hallway of an old building.
-He comes to a sudden stop in front of a small door at the metallic stench of blood.
-The child raises his hand, soft and clean, unlike his outfit and the brutish manner in which he carried himself. He gently places it on the doorhandle.
-**Hong Lu:** Excuse me, may I enter?
-His voice is bright and upbeat.
-... But between every knock, his voice drips with murderous intent so intense that it couldn't be masked.
-Perhaps whoever was in hiding could sense it, too.
+**Hong Lu** (*Biuro Łowców Kłów*): Jest tu kto?
+**Hong Lu:** Hm~ Mówili mi przecież, że pan tu mieszka… Czemu nikt nie odpowiada…
+Hong Lu przemierza długimi krokami grożący zawaleniem korytarz starego budynku.
+Aż wtem, poczuwszy delikatną, mdłą woń krwi, przystanął przed małymi drzwiami.
+Uniósł delikatną dłoń, która nie pasowała do jego stroju, i namacał klamkę.
+**Hong Lu:** Mogę wejść?
+Jasny, wesoły ton.
+…A jednak w głosie pukającego Hong Lu czai się złowroga żądza mordu, której nie sposób ukryć.
+Czy ktoś za drzwiami ją wyczuł?
 **???:** …
-A barely-noticeable sound of breathing seeped past the doorframe.
-Barely noticeable.
-But that hint of profound terror carried by that slightest exhale... brought a grin to the child's lips. He simply could not help it.
-**Hong Lu:** Aha! Are we playing hide-and-seek? Pretending to be... unavailable?
-**Hong Lu:** Ha ha! I can hear your breathing, you know~ If you won't open up, then...
-Still, there was no reply. But this silence seemed to have only emboldened the child.
-He slowly and casually lifts his leg, then...
-... kicked the door down.
-**Hong Lu:** ... you leave me no choice but to let myself in!
-**Krwiopijca** (*???*): Agh!
-The door splinters open, and...
-... the Bloodfiend, who'd been hiding and listening from behind the door, gets flung across the room.
-The child smiles cheerfully at the Bloodfiend on the ground.
-**Hong Lu:** Aww. Why didn't you just open up when I asked you nicely? You gave me no option, you know.
-**Hong Lu:** It's not like we'll turn a blind eye and walk away just because you're holed up in here like a dirty little rat~
-**Krwiopijca:** How... did you find this place...?
-**Hong Lu:** I'm impressed by the bond between you and your Family. They knew the addresses of every single one of their relatives, including yours...
-The child lightly tapped a photograph framed on a wall with his hammer and took a slow look around the room.
-There was a whole mound of letters on the table, while framed group photos with other Bloodfiends were placed about the room.
-The Bloodfiend realized that something must've happened to his Family.
-Something... awful. If they were forced to spill even his location, then...
-**Krwiopijca:** W-wait! There's— There's been a misunderstanding. Can we talk first? Without waving that hammer in my face...?
-**Hong Lu:** A... misunderstanding?
-**Krwiopijca:** Yeah! A misunderstanding! I've never... I've never hurt a human before!
-**Krwiopijca:** I always kept to myself, drinking blood only from humans who were already dead!
-The Bloodfiend wasn't lying.
-Bloodfiends hiding out in this area were yet to hurt a human.
-They've been stalking the Backstreets, subsisting on stale blood from corpses.
-An inexperienced Fixer on their first Bloodfiend hunt might hesitate upon hearing this, but...
-... it didn't matter to this child, who's been in the business for a while.
-**Hong Lu:** Ah~ Yep, I remember! That's exactly what your Family told me.
-**Krwiopijca:** M-my Children would never spill the beans on me... Unless you— What have you done to my Family...?
-**Hong Lu:** They had the audacity to bite a human. How... uncivilized, hm? So, I employed a little ice-breaking trick grandfather taught me.
-**Hong Lu:** And it worked! It really was a chatterbox; it started sharing all kinds of fun stories with me.
-**Krwiopijca:** Broke the ice...? Y-you just tortured my Family!
-**Hong Lu:** Oh, don't be overdramatic. I don't think it was *that* bad. At least, not enough to be called 'torture'.
-**Krwiopijca:** Why... why are you doing this to us?! We've never even made a Bloodbag! Not one!
-**Krwiopijca:** We just wanted to live! We just wanted to live a life like anyone else! Why are you doing this?!
-**Hong Lu:** What? Oh, that's...
-The child started, then stopped himself with a scoff.
-Maybe he thought whatever he said wouldn't matter.
-So, the child's answer to the Bloodfiend's cries was far from logical... almost flippant.
-**Hong Lu:** Because you're a Bloodfiend. What other reason do I need?
-**Krwiopijca:** What... what the hell...
-**Hong Lu:** Oops...! We've wasted enough time. Shall we begin? I hope to hear...
-**Hong Lu:** ... many, many stories from you tonight, too.
-**Hong Lu:** Stories about your family.
-The child produced a silver bottle and swished it in front of the Bloodfiend.
-Then...
-**Krwiopijca:** Ahh-aghhhhhhh! Go away! Get that thing away from me!
-**Hong Lu:** What's so scary about this little vial of water? Ha ha.
-A drop of water falls through a small crack in the vial.
-As soon as the drop lands on his skin, the Bloodfiend begins to convulse, an inhuman scream escaping his mouth.
-The child continued to swish the vial in front of the Bloodfiend, until...
-... he grew so exhausted that he couldn't even scream anymore. Then, the child picked up the hammer.
-**Hong Lu:** That sure was scary, huh? Don't worry. I'll help you forget this horror soon enough.
-As the Bloodfiend shuddered helplessly from the sheer horror engraved in his instincts, the child suddenly raised the hammer and brought it down upon his leg.
-**Krwiopijca:** Gahhh!
-**Hong Lu:** Wow~ You can regenerate from a crushed leg? Your kind sure are persistent~
-He continued to pummel the Bloodfiend's legs with the hammer until they were nothing more than shards of bone amidst a sludge of meat. So that he may never pursue a human again... so that he may never flee from hunters such as himself again.
-**Hong Lu:** Just...
-Then, the child crushed his arms so that he may never grab a human.
-**Hong Lu:** How...
-Then, he held the Bloodfiend's jaws open and pulled his teeth out one by one, so that he may never bite a human.
-**Hong Lu:** Much blood have you drunk...
-**Hong Lu:** To keep regenerating like this?
-What followed was a brutal, one-sided beatdown.
-**Hong Lu:** You're holding out for longer than I expected.
-**Hong Lu:** But struggling won't change anything.
-**Krwiopijca:** Why... but... why... are you so... cruel...
-**Krwiopijca:** I... never attack... a human... I live just like... humans do... a normal life...
-The child shook his head in exasperation, watching the Bloodfiend trying to speak through his mangled gums and lips.
-**Hong Lu:** What? Ha... haha. Wait, you're serious?
-**Hong Lu:** You are a monster. A beast, filled with nothing but yearning for blood. You can act like a human, but your nature... doesn't change.
-**Hong Lu:** Sure, a few corpses might fill you up for now. But sooner or later, you won't be able to stand that yearning. Besides... you have other sins to answer for, don't you?
-**Krwiopijca:** What... sins...? I just... I just want to live a quiet life... with my Family...
-**Hong Lu:** Whoa, would you look at the time! Let's wrap this up, okay?
-With that, the child raised the hammer over his head, and slammed it onto the Bloodfiend's head.
-Then again. And again. And again, until he could no longer regenerate. Until the sun began to rise over the horizon.
-Only when even the Bloodfiend's fingers stopped twitching did the child rise from his position with a hollow smile.
-**Hong Lu:** Family, huh...
-**Hong Lu:** Ha ha... that's a good one. I'm sure it mentioned the Family only because it didn't know who contracted me for this job, but... that's really funny.
-The child unfolded a tiny piece of paper, dipped his fingers in the pool of blood that filled the room, and drew a red circle.
-On the paper was a heartfelt request. A contract on the life of a Bloodfiend that turned one of their family into a Kindred before fleeing.
-**Hong Lu:** Will your real family no longer be your own after you get turned into a Kindred?
-**Hong Lu:** I suppose that's why he protested his innocence to the end, but...
-The child produced several other pieces of paper, all yet to be circled, and read them.
-He found one of them that seemed particularly relevant to what the Bloodfiend said and unfolded it.
-**Hong Lu:** ... Bloodfiends are, at the end of the day, evil from the moment they are born. It's their nature.
-The child quietly left the building, red sun rising behind him.
-He may rest for a short while, but... it will be long before he finds true respite.
-Beneath the surface of the City, Bloodfiends and their victims still skulked within...
-And whether he wished to or not, the child had to behold so many more things about Bloodfiends in his shimmering eye before he would be able to return.
+Na krótką chwilę zza drzwi dobiegł ledwie słyszalny oddech.
+Jeden lekki, urywany oddech.
+Hong Lu jednak wyczuł w nim gęsty strach i nie zdołał powstrzymać uśmiechu, który wygiął mu wargi w łuk.
+**Hong Lu:** Ach! Czyżby… udawał pan, że nikogo nie ma?
+**Hong Lu:** Ha, ha! Słychać, jak pan oddycha~ Jeśli nie zamierza pan otworzyć…
+Wciąż nie padło ani słowo, ale Hong Lu nabrał chyba tylko pewności.
+Niespiesznie, ze swobodą uniósł nogę…
+i jednym kopnięciem wyważył drzwi.
+**Hong Lu:** …będę musiał otworzyć sobie sam!
+**Krwiopijca** (*???*): Kh!
+Rozległ się trzask roztrzaskiwanych drzwi…
+a Krwiopijca, który czaił się za nimi, wstrzymując oddech, runął do tyłu razem z nimi.
+Hong Lu z promiennym uśmiechem przyglądał się Krwiopijcy leżącemu na podłodze.
+**Hong Lu:** Ojej. Gdyby pan otworzył, kiedy pukałem, drzwi byłyby całe.
+**Hong Lu:** Przecież to, że chowa się pan tu jak szczur, nie znaczy, że o panu nie wiemy~
+**Krwiopijca:** Skąd… wiesz o tym miejscu…
+**Hong Lu:** Pańska Rodzina jest bardzo zżyta~ Wszyscy wiedzą, kto gdzie mieszka…
+Hong Lu postukał młotem w zdjęcie wiszące na ścianie i powiódł wzrokiem po pokoju.
+Zdjęcia z innymi Krwiopijcami i sterta listów, którymi najwyraźniej się wymieniali.
+Na ten widok Krwiopijca od razu pojął, że jego Rodzinie coś się stało.
+A zaraz potem przyszła myśl, że skoro wyjawili, gdzie się ukrywa, musiało ich spotkać coś strasznego.
+**Krwiopijca:** Z-zaczekaj! T-to jakieś nieporozumienie. Najpierw odłóż ten młot…
+**Hong Lu:** Nieporozumienie… tak?
+**Krwiopijca:** Tak, nieporozumienie! Ja… ja nigdy nie skrzywdziłem człowieka!
+**Krwiopijca:** Żyłem w ukryciu i piłem tylko krew zmarłych ludzi!
+Krwiopijca mówi prawdę.
+Ten, który się tu ukrywa, jeszcze nigdy nie skrzywdził człowieka.
+Tułał się po Zaułkach, przynosił stamtąd trupy i pił nieświeżą krew.
+Fikser, który dopiero zaczyna polować na Krwiopijców, zawahałby się, gdyby się o tym dowiedział, ale…
+Hong Lu, który poluje na nich od dawna, wcale to nie obchodzi.
+**Hong Lu:** Ach~ Przypominam sobie! Pańska Rodzina też mi o tym opowiadała.
+**Krwiopijca:** M-moje Dzieci nie wydałyby mnie… Co ty zrobiłeś mojej Rodzinie…
+**Hong Lu:** Próbowali gryźć ludzi~ Bardzo nieładnie, prawda? Więc trochę się nimi zająłem, tak jak uczył mnie dziadek.
+**Hong Lu:** A potem chyba nabrali ochoty do rozmowy, bo naopowiadali mi to i owo.
+**Krwiopijca:** Do rozmowy…? T-ty ich po prostu torturowałeś!
+**Hong Lu:** Ależ skąd. Nie sądzę, żeby to zasługiwało na miano tortur.
+**Krwiopijca:** Czemu, czemu nam to robisz?! Nie zrobiliśmy ani jednego Bukłaka Krwi!
+**Krwiopijca:** Chcieliśmy tylko… żyć wolno, tam, na zewnątrz! Czemu posuwasz się aż do tego?!
+**Hong Lu:** Słucham? No przecież…
+Hong Lu już miał coś powiedzieć, ale parsknął śmiechem i przełknął słowa.
+Może uznał, że mówienie tego nie ma żadnego sensu?
+Odpowiedź, jaką dał Krwiopijcy, nie miała w sobie krzty logiki… była zupełnie dowolna.
+**Hong Lu:** Bo jest pan Krwiopijcą. Potrzeba innego powodu?
+**Krwiopijca:** C-co…
+**Hong Lu:** Ojej…! Już późno, zaczynamy? Mam nadzieję, że i od pana…
+**Hong Lu:** usłyszę mnóstwo opowieści.
+**Hong Lu:** O Rodzinie.
+Hong Lu wyjął zza pazuchy srebrną buteleczkę i nią potrząsnął.
+A potem…
+**Krwiopijca:** Hy-hyyy! Zabierz to! Zabierz to ode mnie!
+**Hong Lu:** Aż tak boi się pan tej wody? Ha, ha.
+Przez pęknięcie w szkle spada kropla wody.
+Ledwie dotknęła ciała, Krwiopijca zatrząsł się w konwulsjach i zaczął wydawać straszliwe krzyki.
+Hong Lu kołysał buteleczką z chlupoczącą wodą przed oczami Krwiopijcy…
+i dopiero gdy ten ochrypł od krzyku, podniósł młot.
+**Hong Lu:** Bardzo się pan bał, prawda? Proszę się nie martwić. Już czas uwolnić się od tego strachu.
+Gdy Krwiopijca dygotał ze strachu wyrytego w instynkcie, Hong Lu najpierw zmiażdżył mu młotem nogi.
+**Krwiopijca:** Aaaaach!
+**Hong Lu:** Ojej~ Zmiażdżyłem panu nogi na miazgę, a one znów odrastają? Ale z pana uparciuch~
+Pokruszył wszystkie kości, żeby Krwiopijca nie mógł już ścigać ludzi… ani uciec przed nim, łowcą.
+**Hong Lu:** Ileż.
+Potem wdeptał mu ręce w pył, żeby nie mógł już chwytać ludzi.
+**Hong Lu:** To.
+I własnoręcznie wyrwał mu ząb po zębie, żeby nie mógł już gryźć ludzi.
+**Hong Lu:** Krwi pan wyssał z ludzi,
+**Hong Lu:** że tak bez końca się pan regeneruje?
+Potem była już tylko jednostronna przemoc.
+**Hong Lu:** Ten Krwiopijca wytrzymał całkiem długo.
+**Hong Lu:** Choćby się pan tak szamotał, i tak nic się nie zmieni.
+**Krwiopijca:** Czemu wy… posuwacie się aż do tego…
+**Krwiopijca:** Ja… nigdy nie napadłem na człowieka… żyłem tak samo jak ludzie…
+Słysząc, jak Krwiopijca bełkotliwie się broni, Hong Lu przekrzywił głowę z niedowierzaniem.
+**Hong Lu:** Słucham? Ha… ha, ha, pan żartuje, prawda?
+**Hong Lu:** Jest pan potworem. Potworem przepełnionym żądzą krwi. To, że zachowuje się pan jak człowiek, nie zmieni pańskiej natury.
+**Hong Lu:** Na razie wystarczy panu kilka trupów. Ale w końcu nie wytrzyma pan tego głodu. A poza tym to nie jedyny pański grzech, prawda?
+**Krwiopijca:** Grzech…? Ja… chciałem tylko… spokojnie żyć… z Rodziną…
+**Hong Lu:** Ojej. To już ta godzina? Pora kończyć.
+Z tymi słowami Hong Lu uniósł młot i raz po raz uderzał Krwiopijcę w głowę.
+Niezliczone razy, aż ten nie mógł się już zregenerować… Młot opadał, dopóki nie wzeszło słońce.
+Dopiero gdy Krwiopijca nie poruszał już nawet palcem, Hong Lu wstał z pustym uśmiechem.
+**Hong Lu:** Rodzina, powiada…
+**Hong Lu:** Ha, ha… Mówił tak pewnie dlatego, że nie wiedział, kto mi zlecił to zadanie, ale to zabawne.
+Hong Lu rozłożył pomiętą kartkę, zamoczył palec w krwi na podłodze i narysował na niej kółko.
+Na kartce czyjaś rozpaczliwa ręka prosiła o schwytanie Krwiopijcy, który nagle uczynił członka jej rodziny swoim krewniakiem i uciekł.
+**Hong Lu:** Czy kto zostanie krewniakiem Krwiopijcy, przestaje należeć do dawnej rodziny?
+**Hong Lu:** Tak właśnie myślał, i dlatego do końca upierał się, że jest niewinny, ale…
+Hong Lu wyjął zza pazuchy kilka innych kartek, na których nie było jeszcze kółek.
+Potem rozłożył tę, która jego zdaniem wiązała się z tym, co Krwiopijca powiedział przed śmiercią.
+**Hong Lu:** Krwiopijcy są po prostu źli od urodzenia.
+Plecami do wschodzącego słońca Hong Lu cicho opuścił budynek.
+Może trochę odpocznie… ale do dnia, w którym zazna prawdziwego spokoju, zapewne upłynie jeszcze wiele czasu.
+Choć mało kto o tym wie, w Mieście wciąż pełno jest ofiar Krwiopijców i ukrywających się Krwiopijców…
+a w jego oku, mieniącym się innym blaskiem niż oczy Krwiopijców, chcąc nie chcąc będzie musiało się odbić jeszcze wiele o nich.
 
 ## P10611 — Szef Biura Kropka
 
-**Hong Lu** (*Biuro Kropka*): Hold your fire.
-**Sinclair** (*Biuro Kropka*): Uagh, aaaagh!
-**Heathcliff** (*Biuro Kropka*): Oi! Hold your fire, lad! Low ready, now!
-**Hong Lu:** Ha ha, thanks for repeating after me. Can't see too well through all this smoke.
-A battlefield thick with the smoke of war...
-The chaotic cacophony of gunfire and grinding gears came to a sudden stop at the child's hand sign.
-They were contracted by the Association for the eradication of the Church of Gears.
-The child accepted the contract with gusto, but things weren't quite going according to plan, thanks to certain unexpected variables.
-**Hong Lu:** Doesn't seem like they'll be closing the distance any time soon, right?
-**Sinclair:** Yeah, but I don't know if it's a good idea for us to shoot first. Not to mention how we've already wasted a lot of bullets.
-**Hong Lu:** This contract is a bit more troublesome than I'd expected. I guess that's what you get for picking up a Shi Association contract~
-Despite already having spent quite a lot of bullets, the child and his colleagues were having some trouble making much headway.
-There was the hot steam—a byproduct of boosting their powers—and the smoke coming out of the grinding gears. But the worst of them all was...
-... the erratically moving Gear Worshippers, the very targets of their contract.
-**Heathcliff:** Haah... Not only are they constantly moving, but their movements are all so bloody offbeat. I'm havin' some difficulty gettin' a good shot in, lads.
-**Heathcliff:** Got any bright ideas?
-The worshippers were sliding out of the bullets' trajectories in bizarrely fluent motions, as though they could tell where their guns were aiming.
-Benefits of installing 'Thought Gears', a calculation unit made from humans.
-**Sinclair:** Hm... should we just start blasting and hope for the best?
-**Heathcliff:** I don't hate that idea, but... tsk. The budget for the bullets wasted's gonna be comin' straight out of bossman's pockets again, even if we were to finish the contract.
-The colleagues glanced anxiously at the child as the prospect of having to dip into their boss's personal funds became increasingly likely.
-However, the child's expression was as calm and casual as always, and he'd even begun humming a pleasant tune.
-**Hong Lu:** Hmhm~ I think my budget can handle a volley, unless you're looking to shoot Atelier Logic ammunition full auto... Now that'll bankrupt even me, ha ha.
-It's true. It wasn't that big of a deal for this child to pay for the bullets, as long as they made each one count.
-He could handle it, even if the Office funds were about to be completely depleted.
-All he had to do was to say the word, and the family would send him some pocket money...
-... That 'pocket money', being the equivalent of the Office's yearly budget, could fill their warehouse to the brim with ammunition. It wouldn't leave them much, of course, but still.
-But not everyone found this attitude to be pleasant.
-**Heathcliff:** Blimey, I just don't like it!
-**Heathcliff:** It makes us feel like parasites every time we gotta ask your family for favours.
-**Sinclair:** W-well, what other choice have we got? We can break down their cover with impact rounds, but they're hiding in that smoke...
-**Hong Lu:** Alright, everyone~ Let's all relax and get it done like we always do.
-**Hong Lu:** I'll take the vanguard, so please cover me.
-**Heathcliff:** Right, I gotta take care of any buggers that get too close to you, yeah? No need to tell me how to do my job.
-**Hong Lu:** Hm, that's great and all, but how about this?
-**Hong Lu:** I think I just came up with a plan.
-The child's voice was as gentle as always, but there was a certain confidence and decisiveness in it as he explained the new strategy.
-After listening to the new plan, quickly described over the brief lull of battle, the two colleagues nodded affirmatively.
-**Hong Lu:** Okay, then... I'm going in!
-With that, the child leapt into the thick miasma of smoke without hesitation.
-He could barely see what was ahead, and the smoke was suffocating, but the child did not stop.
-He began pulling the trigger with abandon the moment he ventured into the smoke.
-Most of them flew fruitlessly toward nothing, but he wasn't planning to hit the worshippers anyway.
-**Heathcliff:** Huff... phoo...
-**Hong Lu:** Heathcliff, now!
-A thunderous gunshot rings out, even before the child says his full name through the receiver.
-The bullet, fired at a moment's notice, lands a direct hit into the worshipper's brain.
-He'd drawn them to the perfect angle for his sniper colleague to line up his shot.
-Once he confirmed that the Thought Gear inside the worshipper had come to a complete stop, the child did not waste a second and gave his next order.
-**Hong Lu:** I'll draw them out, so start blasting on my count of three.
-**Sinclair:** Yessir!
-**Hong Lu:** One... two... three!
-Bullets mustn't possess the firepower to penetrate building walls or steel.
-The child knew well about the Head's Taboo involving firearms; and with that knowledge twisted these disadvantages to his own advantage.
-Drawing a worshipper next to a building wall, taking cover on the other side of the wall himself, then ordering his colleague to fire a penetrator round would be an example of one such strategy.
-Another would be forcing the enemies to take cover behind a wall, requesting his colleagues to fire an impact round, and demolishing the wall to bury them in the rubble.
-The child soon realized that there was but a single worshipper remaining, having survived the slow but methodical takedown of the other worshippers.
-**Hong Lu:** Looks like their leader... escaped.
-**Hong Lu:** So you're the last one of this group. Seeing as you have two gears, may I assume that you are in a higher position than the others?
-A mere addition of one extra gear provided the lone worshipper a tremendous advantage in their final resistance.
-The worshipper nimbly wiggled out of bullet trajectories even after the child drew them to an open position, and any penetration rounds that hit it bounced off impotently against its steel armor.
-**Heathcliff:** Oi, you alright over there? I don't got a clear shot anymore! You're in my dead angle!
-His colleagues, realizing that this was not a foe to be underestimated, hollered worriedly in the child's direction.
-**Hong Lu:** I think you two have done a great job supporting me so far.
-**Hong Lu:** But it's time to end this.
-It doesn't seem that the child agrees with their concerns.
-The child steps forward, beaming with a casual smile.
-A sturdy breastplate made of steel.
-Some would purchase impact rounds to destroy the metal without penetrating it...
-Some would purchase micro bullets to shoot through any visible holes in the armor...
-... but the child sought a much simpler approach.
-**Hong Lu:** To this life of yours...
-There was nothing stopping him from cutting through metal with his dagger, after all.
-The Workshop-made dagger in the child's hand cut through the worshipper's armor like a knife through butter, and...
-... he aimed the barrel into this newly created gap in the worshipper's armor.
-By the time the echoes of the three gunshots had dissipated into thin air, the worshipper's gears had already stopped turning.
-**Hong Lu:** ... I place the final Full-Stop.
+**Hong Lu** (*Biuro Kropka*): Wstrzymać ogień.
+**Sinclair** (*Biuro Kropka*): U-uaaaa!
+**Heathcliff** (*Biuro Kropka*): Ej, mówi, żeby wstrzymać ogień! Lufa w dół!
+**Hong Lu:** Ha, ha, dzięki za powtórzenie. Przez ten dym nic nie widać…
+Pole bitwy spowite gęstym dymem.
+Nieustanne strzały i zgrzyt obracających się trybów ucichły za jednym ruchem dłoni Hong Lu.
+Stowarzyszenie zleciło im rozprawę z Kościołem Trybów.
+Hong Lu przyjął to zlecenie pewny siebie, ale przez nieprzewidziane okoliczności robota szła jak po grudzie.
+**Hong Lu:** Chyba nie mają zamiaru podejść pierwsi, co?
+**Sinclair:** Ale my też chyba nie możemy strzelać pierwsi. Zresztą już się sporo nastrzelaliśmy.
+**Hong Lu:** Może dlatego, że to zlecenie od Stowarzyszenia Shi, ale jest trudniejsze, niż myślałem~
+Hong Lu i jego koledzy wystrzelali już sporo amunicji, a wciąż nie mogli się pochwalić porządnym wynikiem.
+Częściowo przez gorącą parę, która bucha przy zwiększaniu siły rażenia, i dym, który wyrzucają obracające się tryby, ale…
+największą przeszkodą były nieregularne ruchy samych celów zlecenia, wyznawców Trybów.
+**Heathcliff:** Ech… Już samo to, że trzeba strzelać z wyprzedzeniem, mnie wkurza, a oni jeszcze w kółko dziwacznie się ruszają, nie idzie wycelować.
+**Heathcliff:** Ktokolwiek, macie jakiś pomysł?
+Wyznawcy, jakby przewidywali tor pocisków, zwinnymi ruchami wymykali się z pola ostrzału.
+Wszystko dzięki urządzeniu liczącemu zrobionemu z ludzi, które nazywają Trybem Myśli.
+**Sinclair:** Hm… To może po prostu walić na oślep?
+**Heathcliff:** Najchętniej bym tak zrobił… tsk. Tylko że wtedy, nawet jak zlecenie się uda, będziemy musieli wytrząsać kieszenie szefa.
+Na myśl, że trzeba będzie sięgnąć nie tylko do budżetu biura, ale i do prywatnych pieniędzy szefa, koledzy zerknęli ukradkiem na Hong Lu.
+Hong Lu jednak wcale się tym nie przejmował: z beztroską miną nucił coś pod nosem.
+**Hong Lu:** Hmm~ Raz chyba nie zaszkodzi? Gdybyście chcieli strzelać na oślep pociskami z Logic Atelier... to by nawet mnie zrujnowało, więc tego nie wolno. Ha, ha.
+Byle nie marnować amunicji, zapłacenie za nią nie stanowiło dla Hong Lu większego problemu.
+Nawet gdyby nadciągał wielki kryzys, który pochłonąłby cały budżet biura.
+Wystarczyłoby, żeby Hong Lu powiedział słowo, a ród przysłałby mu skromne kieszonkowe…
+a za to kieszonkowe, równe rocznemu budżetowi biura, dałoby się za każdym razem, choć na styk, uzupełnić amunicję.
+Ale nie wszystkim podobała się taka postawa.
+**Heathcliff:** A niech to. Coś mi to nie pasuje!
+**Heathcliff:** Za każdym razem, jak tak przynosisz forsę… czuję się, jakbyśmy byli darmozjadami, i paskudnie mi z tym.
+**Sinclair:** T-to co mamy zrobić? Jak chowają się za ścianą, wystarczy ją rozwalić pociskiem udarowym, ale… jak tak się schowają w dymie…
+**Hong Lu:** No już, już~ Spokojnie, zróbmy to jak zawsze.
+**Hong Lu:** Ja pójdę na czoło, a wy mnie osłaniajcie.
+**Heathcliff:** Czyli mam strącać płotki, co ci się uczepią boków, tak? Tyle to wiem i bez gadania.
+**Hong Lu:** Hmm. To też dobry pomysł, ale może spróbujemy trochę inaczej?
+**Hong Lu:** Bo przyszedł mi do głowy pewien plan.
+Głos Hong Lu był łagodny, ale jego wyjaśnienia planu tchnęły stanowczością i pewnością siebie.
+Obaj koledzy, słuchając planu w chwili, gdy walka przycichła, pokiwali głowami…
+**Hong Lu:** To… idę!
+Hong Lu bez wahania rzucił się w gęsty dym, w którym nie było widać nic na krok.
+Było ciemno, a gryzący dym utrudniał oddychanie, ale Hong Lu nie zwalniał kroku.
+Ledwie wdarł się w dym, zaczął bez przerwy pociągać za spust.
+Większość strzałów chybiła, ale Hong Lu wcale nie chodziło o to, żeby sam rozprawić się z wyznawcami.
+**Heathcliff:** Hhhh… Fuuu…
+**Hong Lu:** Heathcliff!
+Wezwanie przez nadajnik jeszcze nie przebrzmiało, a już rozległ się krótki huk.
+Pocisk kolegi, wystrzelony na rozkaz, rozsadził mózg wyznawcy, który dotąd wykonywał zawrotne ruchy.
+Hong Lu rozgryzł przewidywania i ruchy wyznawców, i zwabił ich tam, gdzie łatwo było trafić koledze, który prowadził ostrzał snajperski.
+Upewniwszy się, że Tryb Myśli wyznawcy z przestrzelonym mózgiem już się nie obraca, Hong Lu bez chwili przerwy zaczął wydawać kolejne polecenia.
+**Hong Lu:** Zwabię ich, a wy na trzy walcie bez opamiętania.
+**Sinclair:** Jest!
+**Hong Lu:** Raz… dwa… trzy!
+Pocisk nie może przebijać budynków ani stali.
+Hong Lu dobrze znał ograniczenia broni palnej, które Głowa objęła Tabu, i korzystał z tej wiedzy, ile się dało.
+Na przykład zwabiał wyznawcę pod ścianę budynku, sam się chował i kazał strzelać pociskiem penetrującym.
+Albo potem zmuszał ich, by schowali się za ścianą, i kazał strzelać pociskiem udarowym, żeby wyznawców przygniotły walące się gruzy.
+Tak, jednego po drugim, kładł wyznawców, aż zorientował się, że został już tylko jeden.
+**Hong Lu:** Pan przywódca… chyba już uciekł.
+**Hong Lu:** Wygląda na to, że został pan ostatni. Skoro ma pan dwa tryby, to pewnie stał pan wyżej niż reszta wyznawców?
+Choć przybył mu zaledwie jeden tryb, ostatni wyznawca bronił się zacieklej, niż można było sobie wyobrazić.
+Choćby go zwabiać pod strzał snajpera, ten rzadko trafiał… a kiedy ostrzeliwali go pociskami penetrującymi, wytrzymały stalowy napierśnik zatrzymywał kule.
+**Heathcliff:** Hej! Dasz sobie radę? Tam mam martwe pole, nie strzelę, słyszysz?
+Uznali chyba, że to trudny przeciwnik, bo do uszu Hong Lu dobiegło kilka zaniepokojonych okrzyków, ale…
+**Hong Lu:** Tyle wsparcia mi wystarczy.
+**Hong Lu:** Pora to zakończyć.
+Hong Lu najwyraźniej był innego zdania.
+Z beztroskim uśmiechem na ustach postąpił naprzód.
+Wytrzymały stalowy napierśnik.
+Jedni kupują pociski udarowe, które zniszczą taki napierśnik, nie przebijając go.
+Inni szykują mikropociski, żeby wcisnąć się w szczeliny napierśnika, ale…
+Hong Lu woli sposób o wiele prostszy.
+**Hong Lu:** Pańskiemu życiu…
+Bo cięcie stali sztyletem nie podlega żadnym ograniczeniom.
+Sztylet z Warsztatu w ręku Hong Lu bez większego trudu rozciął napierśnik wyznawcy.
+W mgnieniu oka w szczelinę wymierzona została lufa…
+a kiedy ucichły trzy strzały, tryby wyznawcy już dawno przestały się obracać.
+**Hong Lu:** …stawiam kropkę.
 
 ## P10612 — Zespół Reniferów 4. Stada R Corp.
 
-The faint glow of the afternoon light shines on into the living quarters.
-The child sits quietly, waiting for the commander to arrive, as his fellow Reindeer continues to chatter on.
-**Ishmael** (*Zespół Reniferów 4. Stada R Corp.*): Apparently, if this proxy war deal goes through, it's gonna be at H Corp.
-**Ishmael:** I got myself a pamphlet from there... wanna take a look, Hong Lu?
-**Hong Lu** (*Zespół Reniferów 4. Stada R Corp.*): Mm, I'm good.
-**Ishmael:** I mean, H Corp.'s a real maze of a place, you know? I bet the knowledge'll come in pretty handy even if you just skim through the whole thing.
-**Hong Lu:** Thank you, but I'm good. I don't really need the pamphlet—I already know a little about H Corp.
-**Ishmael:** Why don't you at least take a quick—
-**Hong Lu:** How many times do I have to repeat myself?!
+Pewne popołudnie, kiedy do kwater sączy się nikłe światło.
+Hong Lu w milczeniu czekał na komendanta i spokojnie słuchał paplaniny towarzyszki z Reniferów.
+**Ishmael** (*Zespół Reniferów 4. Stada R Corp.*): Podobno jeśli ta wojna zastępcza dojdzie do skutku, odbędzie się w H Corp.
+**Ishmael:** Mam stamtąd broszurkę… Chcesz poczytać, Hong Lu?
+**Hong Lu** (*Zespół Reniferów 4. Stada R Corp.*): Hm. Dziękuję, nie trzeba.
+**Ishmael:** No weź. Mówią, że H Corp. jest strasznie gęsto zabudowane i łatwo się tam zgubić, więc jak przeczytasz zawczasu, na pewno ci się przyda.
+**Hong Lu:** Doceniam dobre chęci. Ale nawet bez broszurki co nieco o H Corp. wiem.
+**Ishmael:** Ale mimo wszystko mógłbyś chociaż przejrzeć…
+**Hong Lu:** Mówiłem przecież, że nie trzeba!
 **Ishmael:** …
-Now that is certainly surprising, given whose mouth that sudden outburst came from.
-Normally, he would never even entertain the thought of speaking so harshly to someone else.
-Indeed, this child once beheld the world with the detached eyes of one gazing at a mere stone...
-... but now, this child has become an odd one out, even among many.
-This child refused to accept his death and clawed his way to survival, climbing over countless corpses of his other selves... This is an exceptionally rare potentiality for this child.
-**Hong Lu:** ... Sorry about that. I'm still waiting for my next batch of pills to arrive.
-Even still, he apologizes with the same warmth and kindness.
-His nature constantly pushes him to be polite, despite the interminable migraine making it difficult.
-**Ishmael:** Hey, no need to apologize or anything.
-**Ishmael:** We all know how it is. It's fine, don't worry about it.
-**Ishmael:** No matter how many pill bottles we empty... this damn neurosis just won't end.
-As the child was about to nod weakly at the fellow Reindeer's griping...
-... the Pack commander marched into their living quarters.
-**Dowódca** (*4. Stado R Corp.*): Hm. You look terrible—the medicine distribution must've missed a spot. I'll make sure that you receive your supply before the contract begins.
-**Hong Lu:** Wowsers~ Thank you, commander.
-**Dowódca:** ... At least wipe that scowl off your face if you're going to dial up the sweet talk.
-**Dowódca:** Anyways... like I shared earlier, we decided to accept the proxy war contract.
-**Dowódca:** The compensation is quite... meagre, for the risks involved with the mission...
-**Ishmael:** But without the regular supply of cash from L Corp., the 4th Pack doesn't have the luxury of picking our battles.
-**Hong Lu:** And given that you've come to visit us first... the Reindeer are the advance team again, aren't we?
-**Dowódca:** Correct. Reindeer team will enter the zone first and eliminate any human resistance.
-**Ishmael:** I heard the Reindeer team of the 2nd Pack went in second.
-**Dowódca:** That's... Well, the only similarity between this team and the one in the 2nd Pack is that you share certain outward characteristics. They have different attack strategies, different dispositions...
-The commander changed the subject as soon as one of them brought up the other Pack's Reindeer team.
-The commander wasn't wrong—even if they looked similar, those in different Packs were more or less completely different.
-**Dowódca:** Once you're finished, Rhinos will go in and destroy whatever facilities there are. After that, it's the Rabbits—they'll be putting down any remaining resistance.
-**Hong Lu:** So just go in there and light'em all up, okay.
-**Dowódca:** Now, do whatever it takes to prove your worth in this mission. I'm sure nobody here wants to get culled.
-Zone Extermination.
-Some called the 4th Pack R Corp.'s white elephant with all of its conditions and downsides, but...
-... they were still the go-to option for extermination missions, which is their specialty.
-**Popadający w obłęd mieszkaniec Zaułków** (*Dystrykt 8*): Hnnngh... N-no, please stop!
-**Obłąkany mieszkaniec Zaułków** (*Dystrykt 8*): Gnawing! Ahhnnngghh!!! At my mind! The nerves... my brain...!
-Every burst of the blinding light exploding from his staff drove dozens of people caught in its radius insane; they dropped to their knees, clutching their heads in their palms.
-Such hatred and resentment from those who were helpless to do anything but let out the anguished screams.
-But that doesn't stop the child. He transforms his brainwaves through the staff, radiating the light to all corners.
-Gritting his teeth through the agonizing migraine, driving everyone in the extermination zone raving mad.
-**Hong Lu:** The Rhinos will raze your homes to the ground and crush their ruins under their heavy, merciless stampede.
-**Hong Lu:** The Rabbits will rip you apart to the point where your bodies will be unrecognizable by the time they're done.
-**Hong Lu:** Wouldn't it be much... better, if your minds didn't have to be here for that...?
-**Hong Lu:** So please, surrender to the light. Let it take you away from here.
-The child believes that he is giving an out to the people caught in the extermination zone. That letting madness take their mind was the kindest outcome he could grant them.
-It'll be far less frightening, far less painful for them to be driven mad...
-... than to be crushed under metal boots or to be torn to shreds by knives and bullets.
-**Hong Lu:** Nngh...
-But the sinister tendrils of the light's madness was too much for the child, because he was still sane.
-The child grabbed his head, grimacing at the endless din and visions of torn flesh of the victims who were ripping into their own skin, driven by madness.
-The endless ringing in his ears, the ice pick headache twisting and stabbing away at his brain...
-Mad giggles slip from his lips, but it seems that the child knows a way out of this.
-**Ishmael:** Crap. I think they're already here... Hey, aren't you gonna retreat?
-**Hong Lu:** Can't you shut— ... It's so loud here. Let's just sit down and wait for it.
-She looked at him like he was crazy, but...
-... the child knew that the great silence would soon come to take him away from here.
-The great silence that was the indiscriminately destructive force of the Rabbits and the Rhinos.
-**Ishmael:** ... Huff. I don't know. Maybe I'll do that, too. I'd give anything for a good night's sleep.
+Zważywszy na usposobienie Hong Lu, wydarzyło się coś zupełnie nie do pomyślenia.
+W zwykłych okolicznościach nawet przez myśl by mu nie przeszło, żeby na kogoś warknąć.
+Tak, kiedyś patrzył na świat z obojętnością, z jaką patrzy się na kamyk przy drodze, ale…
+ten Hong Lu jest wyjątkowym dziwakiem nawet pośród niezliczonych Hong Lu.
+To jego znikoma możliwość: ten, który nie przyjął śmierci i przeżył, choćby za cenę zabijania innych siebie.
+**Hong Lu:** …Przepraszam. Nie dostałem jeszcze kolejnej porcji leków.
+A jednak w jego przeprosinach brzmią niezmienne ciepło i łagodność.
+Choć dręczy go nieustający ból głowy, z natury wciąż stara się być dla innych uprzejmy.
+**Ishmael:** Daj spokój, za co ty przepraszasz?
+**Ishmael:** My, Renifery, wszyscy wiemy, jak to jest. Też mi coś, że się trochę zirytowałeś.
+**Ishmael:** Pustych fiolek po lekach w pokoju przybywa… a ta nerwica ani myśli przejść.
+Akurat gdy Hong Lu miał lekko skinąć głową na utyskiwania towarzyszki z Reniferów,
+drzwi kwatery się otworzyły i wszedł komendant Stada.
+**Komendant** (*4. Stado R Corp.*): Hm. Po minach widzę, że nie dostaliście leków. Dopilnuję, żeby przydział dotarł przed zleceniem.
+**Hong Lu:** Ojej~ Dziękuję, Komendancie.
+**Komendant:** …Mówiłem chyba, że jak już mówisz takim tonem, to przynajmniej rozchmurz twarz.
+**Komendant:** W każdym razie… zgodnie z zapowiedzią przyjęliśmy zlecenie na wojnę zastępczą.
+**Komendant:** Zapłata jest mniejsza, niż można by oczekiwać przy takim ryzyku, ale…
+**Ishmael:** Odkąd upadło L Corp., nasz pewny sponsor… 4. Stado nie może przebierać w robocie.
+**Hong Lu:** A skoro przyszedł pan najpierw do nas… to znów Renifery idą na pierwszy ogień, prawda?
+**Komendant:** Tak. Zespół Reniferów wchodzi pierwszy do wyznaczonej strefy i robi porządek z ludźmi.
+**Ishmael:** Podobno Zespół Reniferów 2. Stada ostatnio wchodził jako drugi.
+**Komendant:** To… podobni są tylko z wyglądu. Mają inne skłonności i inny sposób walki niż wy.
+Kiedy ktoś wspomniał Zespół Reniferów z innego Stada, komendant zmienił temat i wrócił do odprawy.
+Nawet jeśli wyglądali podobnie, zespoły z różnych Stad były zupełnie innymi zespołami… więc to naturalna reakcja.
+**Komendant:** Potem Nosorożce zajmą się obiektami, a Króliki dokończą robotę.
+**Hong Lu:** Czyli wystarczy, że oświetlimy wszystkich jak leci.
+**Komendant:** Udowodnijcie, że jesteście coś warci. Chyba żadne z was nie marzy, żeby trafić do wybicia.
+Eksterminacja strefy.
+4. Stado, obwieszone wadami i warunkami tak, że nazywa się je kulą u nogi R Corp…
+wciąż jest jednak w cenie w swojej specjalności, czyli eksterminacji.
+**Popadający w obłęd mieszkaniec Zaułków** (*Dystrykt 8*): Hiii… N-nie! Nie!
+**Obłąkany mieszkaniec Zaułków** (*Dystrykt 8*): W głowie gryzie! Ghhhh!!! Zjada! Nerwy! Mózg!
+Za każdym razem, gdy z laski Hong Lu buchało oślepiające światło, dziesiątki ludzi łapały się za głowy i popadały w obłęd.
+Straszliwe, pełne żalu zawodzenie. Wybuchające krzyki.
+Ale Hong Lu się tym nie przejmował; przetwarzał swoje fale mózgowe i rozsiewał światło na wszystkie strony.
+Aż wszyscy ludzie w strefie eksterminacji postradają zmysły, choćby musiał przy tym znosić nawracający ból głowy.
+**Hong Lu:** Wasze domy zostaną stratowane przez potężną szarżę panów Nosorożców.
+**Hong Lu:** A wasze życie pożrą panowie Króliki, aż nie zostanie po was nawet kształt.
+**Hong Lu:** Więc… zanim do tego dojdzie…
+**Hong Lu:** Lepiej już dajcie się ogarnąć temu światłu.
+Hong Lu uważa, że dla ludzi w tej strefie lepiej będzie, jeśli po prostu oszaleją.
+Że krzyczeć w szaleństwie, aż się samemu rozpadnie…
+to mniejsza męka, niż znosić ból bycia okrutnie stratowanym i rozszarpanym.
+**Hong Lu:** Ugh…
+Ale dla Hong Lu, który nie oszalał, szaleństwo sączące się wraz ze światłem jest najwidoczniej ogromną udręką.
+Pośród nieustającego hałasu i krajobrazu, w którym fruwają strzępy mięsa wyrwanego przez tych, co postradali zmysły… Hong Lu z mocno zmarszczonym czołem złapał się za głowę.
+Nieustające dzwonienie w uszach. Ból głowy, jakby ktoś dłubał szydłem w mózgu.
+Hong Lu, z którego ust po trochu wymyka się śmiech szaleńca, ma jednak chyba jakąś ostatnią deskę ratunku.
+**Ishmael:** Cholera. Chyba już nadchodzą… Nie wycofujesz się?
+**Hong Lu:** Jak tu… głośno. Lepiej po prostu zostać, tak jak jest.
+Towarzyszka z Reniferów spojrzała na niego jak na wariata, ale…
+Hong Lu wie, że zaraz nadejdzie cisza, która go pochłonie.
+Króliki i Nosorożce, które zniszczą wszystko, nie odróżniając swoich od obcych.
+**Ishmael:** …Uff. Sama już nie wiem. Jak chcę się wreszcie porządnie wyspać, to może faktycznie tak trzeba.
 **Hong Lu:** …
-Death was cheap for these Reindeers who had already experienced multiple deaths and rebirths.
-It was more of a nap, a brief respite from the constant, excruciating noises in their heads.
-**Heathcliff** (*Zespół Królików 4. Stada R Corp.*): I spy with my eyes a fresh patch of grass!
-**Meursault** (*Zespół Nosorożców 4. Stada R Corp.*): Commencing... suit pressurization.
-When the blind destruction comes to shore, the child puts his staff down and shuts his eyes.
-Soon, the child will be just another casualty in the devastating, indiscriminate wave that was the extermination operation of the 4th Pack...
-... and he will open his eyes again in peace, in the welcome silence.
+Dla Reniferów, które umierały i budziły się na nowo wiele razy, śmierć nie jest już niczym strasznym.
+Przeciwnie, jest bliższa krótkiemu, słodkiemu odpoczynkowi, który uciszy hałas w głowie.
+**Heathcliff** (*Zespół Królików 4. Stada R Corp.*): Widzę świeżą trawkę!
+**Meursault** (*Zespół Nosorożców 4. Stada R Corp.*): Ciśnienie w kombinezonie… podnoszę.
+Gdy zaczyna się zniszczenie, które nie odróżnia swoich od obcych, Hong Lu przestaje wymachiwać laską i zamyka oczy.
+Niedługo eksterminacja 4. Stada pochłonie także jego, choć jest swój…
+i Hong Lu będzie mógł spokojnie otworzyć oczy w upragnionej ciszy.
 
 ## P10613 — Władca Hongyuan
 
-*He implores, red tears streaming down,*
-*Yet who lends their ear to folly?*
-*As there was but a single dream...*
-*Vacuous ones, heed this warning:*
-*Beware the dragon's ascending.*
-*52 hours have passed since the commencement of the Family Hierarch's ascension was made known to Daguanyuan.*
-Rumors and tales harrow the tongues of newsmongers, and the Garden teems with tales of conflicting accounts, yet none return to the throne of the Family Hierarch.
-Only news of a fantastical nature seems to break through the suffocating chaos.
-Four great houses lie in ruins, their former glory tarnished. Complete, permanent shutdown of Tiekan Temple.
-Family Hierarch Evaluations abolished. Quarterly Amnesty policy revoked.
-Complete and absolute monopoly over rooms declared. Pursuit of immortality designated a Taboo.
-The ancient, innumerably multitudinous rules and laws fade beyond the veils of history, and new rules in service of Hongyuan fill their void.
-The land transforms as blue sea becomes a forest of mulberry trees with passage of time(滄海桑田); the fell practices that had come to be accepted as laws are swept away by waves upon waves of obsidian beasts.
-Jia Baoyu, the precious gem of Daguanyuan.
-Cool as the morning dew and icy enough to make a man shiver, his gaze pierces Daguanyuan. Yet this presence is utterly departed from his former, gentle temperament.
-**Jia Baoyu** (*Pan Hongyuan*): You seem busy with your brush, amidst others who dare not raise their heads in my presence.
-**Kronikarz** (*Daguanyuan*): A great tide has struck Hongyuan, my lord; though I know not whether it be for the better or worse, history must rightly be passed down in these records.
-To that, the zenith of Hongyuan replied thusly:
-**Jia Baoyu:** There was very little fear in your heart despite the chaos; I see that you have accompanied me from Tiekan Temple to here in service of your duties.  Very well. Let your records henceforth be known as Zheng Cheng Lu(正承錄) (Chronicles of the Rightful Inheritance).
-**Kronikarz:** It will be done, my lord.
-**Jia Baoyu:** Your insolence is forgiven, for it was in service of Hongyuan; yet, I find myself growing curious of its contents.
-**Jia Baoyu:** Bring it before me. I will not ask you to correct it.
-**Kronikarz:** ... Yes, my lord.
-**Ishmael** (*Głowa rodu Hongyuan*): ... Big brother Baoyu?
-**Ishmael:** How... lucky I am... To see the precious jade of... Daguanyuan the moment I woke...
+*Choćby wołał, roniąc krwawe łzy,*
+*któż wysłucha czczych słów?*
+*Sen bowiem od początku był tylko jeden.*
+*Głupcy,*
+*nie zastępujcie drogi wznoszącemu się smokowi.*
+*Minęły pięćdziesiąt dwie godziny, odkąd ogłoszono w Daguanyuan sukcesję głowy rodu.*
+Krążą sprzeczne wieści, plotki w ogrodzie nie ustają, a godność głowy rodu wciąż pozostaje pusta.
+W duszącym zamęcie słychać jedynie wieści, w które trudno uwierzyć.
+Cztery wielkie rody rozgromione. Świątynia Tiekan zamknięta.
+Próba na głowę rodu zniesiona. Kwartalna amnestia uchylona.
+Ogłoszono monopol na pokoje. Nieśmiertelność uznana za Tabu.
+Stare prawa, których nie sposób wyliczyć, znikają, a ich miejsce zajmują nowe zasady, służące Hongyuan.
+Zaiste, morze zamienia się w morwowe pola. Odwieczne niegodziwe obyczaje, zakorzenione w Hongyuan, porywa nurt czarnych bestii.
+Klejnot Daguanyuan, Jia Baoyu.
+Z jego twarzy znikła dawna pogodna łagodność, a na Daguanyuan spoczywa spojrzenie chłodne jak poranna rosa.
+**Jia Baoyu** (*Pan Hongyuan*): Wszyscy na wyścigi bijecie czołem o ziemię, a ty, jak widzę, zajęty jesteś pędzlem.
+**Kronikarz** (*Daguanyuan*): W Hongyuan wydarzyło się coś wielkiego. Choć nie sposób przepowiedzieć, czy wyjdzie to na dobre, czy na złe, należy spisać kronikę, by przekazać wszystko wiernie.
+Na tę odpowiedź ten, który zasiadał na najwyższym tronie Hongyuan, rzekł:
+**Jia Baoyu:** Nie zląkłeś się zamętu i od świątyni Tiekan dreptałeś za mną krok w krok, wypełniając swoją powinność. Niech więc twoja kronika nosi miano Kroniki Prawowitej Sukcesji.
+**Kronikarz:** Tak się stanie.
+**Jia Baoyu:** Twoje zuchwalstwo wybaczam, bo służy ono Hongyuan, ale jestem ciekaw, co zawiera.
+**Jia Baoyu:** Przynieś ją. Nie każę ci poprawiać tego, co napisałeś.
+**Kronikarz:** …Tak, panie.
+**Ishmael** (*Głowa rodu Hongyuan*): …Bracie Baoyu?
+**Ishmael:** Mam… szczęście… Ledwie się ocknęłam… a już widzę… uroczy klejnot… Daguanyuan.
 **Jia Baoyu** (*???*): …
-**Jia Baoyu:** The worm has tarnished my little sister's tongue and spirit both.
-**Ishmael:** I have finally... become one...
-**Ishmael:** ... with the fathomless history of Hong—hnrk...!
-**Jia Baoyu:** It is said that the sights of spring seldom stay.
-**Jia Baoyu:** Indeed, it blooms and wilts with the selfsame futility of blossoms.
-Thus, Ishmael of the Jia family met her demise, ere she ascended to her rightful seat of the Family Hierarch.
-It transpired within the hour of Baoyu, of the Jia family's name, departing for the Tiekan Temple accompanied only by an Adept of the Mao Branch.
-*That was 23 hours after the commencement of the Family Hierarch Ascension, by the count of both sun and moon.*
-**Jia Baoyu:** I'm glad we were able to finish the job before they were fully assimilated.
-**Jia Baoyu:** Retrieve the Xianhuang Worm, dissect it down to its every tissue, and please extract everything it's got to offer. Do whatever you need to do to get the job done—I won't ask any questions.
-**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): Your wish is my command.
-**Faust:** Yet, my lord...
-**Faust:** ... what of those within?
-Those who have done a great deal of service to Hongyuan shall learn the secrets of immortality and gain the right to ascend to a higher plane of existence.
-So sang the song of the revered Xianren, known well to the denizens of Daguanyuan.
-Yet none of them could have foreseen the terrible, twisted, bizarre truth that awaited within the walls of Tiekan Temple.
-**Starszy w Słoju:** L-little Baoyu...! What is the meaning of this?! How could you, of all people?!
-Grotesque figures, their forms mutated beyond recognition, sit amidst earth riddled with human remains, testimony to their predilection for cannibalism.
-The vision before this chronicler was much like a congregation of malevolent ghosts and ghouls(魑魅魍魎), physical manifestations of the supernatural, strength, chaos, and spirits(怪力亂神).
-**Jia Baoyu:** Ha, ha ha. That's a good one, grandpa.
-**Jia Baoyu:** "Of all people"? ... Really, who else did you expect?
-**Starszy w Mnisiej Szacie:** Not even a stray bitch roaming the streets would have the audacity to show such disrespect against those who raised it! Thankless rat, that's what you are! How dare—!
-**Starszy w Maszynie:** How dare you brandish such crude steel at Tiekan Temple, the heart of Hongyuan's history! Mark my words; your transgressions shall beget severe consequences!
-The Xianren, an elder of the Xue family, casts vulgar curses toward Jia Baoyu.
-Yet, without even a scant trace of wrath, he replies placidly—
-**Jia Baoyu:** A misunderstanding, perhaps born out of my steady adherence to the path. This is untrue.
-**Jia Baoyu:** No, I did not let their vulgarities linger overlong in my heart. Yet... the hollow eye-socket ached still.
+**Jia Baoyu:** Ten plugawy robak skalał nawet słowa i wolę mojej siostry.
+**Ishmael:** Ja… stałam się jednym…
+**Ishmael:** …z historią Hongyuan… Kh…
+**Jia Baoyu:** Powiadają, że wiosenne widoki są ulotne.
+**Jia Baoyu:** Zaiste, kwiaty kwitną i więdną w marności.
+Ishmael z rodu Jia, która miała objąć godność głowy rodu, wyzionęła ducha.
+Stało się to w godzinę po tym, jak Baoyu z rodu Jia wyruszył do świątyni Tiekan w towarzystwie jedynie Przodownika Gałęzi Mao.
+*Licząc dni i noce, dwadzieścia trzy godziny po ogłoszeniu sukcesji głowy rodu.*
+**Jia Baoyu:** Dobrze, że udało się z tym skończyć, nim całkiem się zespolili.
+**Jia Baoyu:** Nieśmiertelnego Robaka, którego odzyskaliśmy, choćby za późno, poćwiartujcie najdokładniej, jak się da, i wydobądźcie z niego wszystkie informacje. Jakichkolwiek metod użyjecie, nie będę o nic pytał.
+**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): Wedle twej woli.
+**Faust:** Jednak…
+**Faust:** …co zamierzasz zrobić z tymi w środku?
+Kto odda Hongyuan wielkie zasługi, ten pozna prawo nieśmiertelności i wzniesie się w niebiańskie wyżyny.
+Tę pieśń o Niebiańskich Starszych każdy mieszkaniec Daguanyuan słyszał choć raz w życiu.
+Któż więc mógł się spodziewać tego upiornego widoku w świątyni Tiekan?
+**Starszy w słoju:** Ba-Baoyu…! Cóż to ma znaczyć?! Jak mogłeś, właśnie ty?!
+Ich kształty przeistoczyły się w coś upiornego, a ziemię zaściełały okruchy ludzkich kości, jakby z lubością pożerali ludzkie mięso.
+Ten widok przywodził na myśl zastęp upiorów i straszydeł, cuda, przemoc, zamęt i duchy, o których mędrzec nie chciał mówić.
+**Jia Baoyu:** Ha, ha, ha. Ten żart był nawet zabawny, dziadku.
+**Jia Baoyu:** Robię to właśnie dlatego, że to ja… a nie kto inny, prawda?
+**Starszy w mniszej szacie:** Nawet pies z targowiska pamięta, kto go wykarmił! A ten bezwstydny bękart do samego końca…!
+**Starszy w maszynie:** Myślisz, że ujdzie ci na sucho wymachiwanie żelazem w świątyni Tiekan, która jest samą historią Hongyuan?!
+Niebiański Starszy, niegdyś wielki senior rodu Xue, miotał na Jia Baoyu plugawe obelgi.
+Jia Baoyu jednak bez cienia gniewu spokojnie…
+**Jia Baoyu:** Kto statecznie kroczy swoją drogą, temu i takie nieporozumienia się przytrafiają. To niezgodne z faktami.
+**Jia Baoyu:** To prawda, że puściłem te szpetne obelgi mimo uszu, ale pusty oczodół nie przestawał piec i ziębić.
 **Kronikarz:** …
-**Jia Baoyu:** Cease. You needn't rise. Records often fail to speak the truth, even when honesty has guided the brush.
-Then, the new master of Hongyuan shut his eye, deep in thought.
-He rubbed his chin contemplatively, then spoke again only after enough time to imbibe a cup of tea had passed.
-**Jia Baoyu:** You there, kowtowing one, with your head buried between your hands—speak. Regale us with the tale of the Kong family, and how they came to be annihilated.
-**Drżący pracownik** (*Członek zarządu H Corp.*): T-the Kong family has, in their greed, violated the laws of Hongyuan...
-**Drżący pracownik:** ... and for that, they were annihilated... my lord.
-**Jia Baoyu:** Hmmh. See how he is made a liar, though earnestly he read from the records?
-**Jia Baoyu:** Yet, returning the Kongs' honor shan't be of any benefit to Hongyuan just yet.
-**Jia Baoyu:** Let us continue this perusal.
-**Starszy w Maszynie:** How dare you defy our will, the will of Hongyuan's venerable ancestors... Have you no shame, have you not enjoyed the precious blessings we have bestowed upon—
-**Jia Baoyu:** Oh... Is that what you call those things you granted me in your endeavor to sate your puerile need for entertainment? "Blessings"?
-**Jia Baoyu:** I was made to witness the ruin that destroyed the Kong family, all for the sake of the Xianren's entertainment.
-**Jia Baoyu:** Black-feathered cuckoos pecking humans apart, seizing their nests, forcing their eggs inside... and newborns, tearing their way out to the world through their stomachs, and... and the people... ha... ha ha!
-**Jia Baoyu:** What abominable cycle, what terrible screams, what awful sights... I plucked my eye out, for I could bear it no longer.
-**Jia Baoyu:** Was it because I was seized by the horror of that moment which etched itself into my psyche?
-**Jia Baoyu:** No, no.
-**Jia Baoyu:** It was simple, unbearable disgust. Knowing that the old and odious worms, the ailing vermin of Hongyuan, lurked behind the eye, how their voracious jaws coveted my emotions... I had to remove it, lest I vomited.
-**Jia Baoyu:** They weren't *blessings*. All you've given me is a curse.
-**Starszy w Słoju:** D-dear child, only time stands between you and understanding the joy of that entertainment... with time, you too shall know!
-**Starszy w Słoju:** Do you not recall, child...? We never spared any expenses for anything you had ever sought, anything you ever desired!
-**Jia Baoyu:** Oh... *that*.
-**Jia Baoyu:** I remember still. It was only after a week, a week with that eye locked in my room that you could not bear the tedium and sent someone for me.
-**Jia Baoyu:** A billion ahn did I ask for travel expenses with the jade, for I knew not by what other means I might dissuade you. And... not long after, Shi Miyin sent Devyat' Fixers to deliver all kinds of precious riches before me.
-**Jia Baoyu:** But all that gold, all that treasure you have given me were just... transactions, were they not?
-**Jia Baoyu:** You sought me to provide you with entertainment, with something to assuage the tedium of your overlong existences, and I received gold and treasures in return.
-**Jia Baoyu:** What is this, if not a mere exchange of goods and services? Our relationship, if you can call it that, was simply... business.
-**Starszy w Mnisiej Szacie:** Enough! We shan't suffer your insolence any longer... what an awful brute you have become! Worry not, this foolish attempt at a rebellion shall soon come to an end. Now, with the Tiekan Temple opened, the Jialan Guards shall be here any minute!
-Jialan Guards, the protectors of the Jia family.
-Unlike the Heishou, whose loyalty changes with the hand that wields their leashes, the Jialan Guards have sworn utter loyalty to the Family Hierarch and Daguanyuan.
-Due to the nature of their publicity, many who are known for their martial strength have deigned to join the Jialan Guards...
-Thus, the Xianren seemed to be of the belief that once their full force makes their way to Tiekan Temple, they would bring a swift end to Jia Baoyu.
-**Starszy w Słoju:** No matter what childish trickery you have prepared outside, Hongyuan shall—
-**Jia Baoyu:** ... The years in this claustrophobic chamber have clearly rotted your brains.
-**Jia Baoyu:** Ishmael is dead; without the next Family Hierarch to fill the seat, the ascension is null, ending the beasts' respite.
-**Starszy w Mnisiej Szacie:** …!
-**Jia Baoyu:** I wield the leashes of every house and the beasts who were wandering without a Family Hierarch to serve.
-**Jia Baoyu:** ... The twelve beasts are all mine.
-**Starszy w Słoju:** That... that cannot... Baoyu, how?! You control them all?!
-**Starszy w Maszynie:** N-no...! How has this come to be?! O revered Heishou-Xianren... why... why Jia Baoyu...?
-My lord, by "Heishou-Xianren"...
-**Kronikarz:** ... might that be another name for their Adepts?
-**Jia Baoyu:** No. Adepts may be mighty, yet they are animals of the pack still.
-**Jia Baoyu:** To wield the full might of Hongyuan, I needed the approval of the twelve Heishou-Xianren.
-**Jia Baoyu:** I would have loved nothing more than to borrow the true strength of each Branch as well, alas... they were adamant that such forces cannot be deployed unless the need was to battle forces foreign to this land.
+**Jia Baoyu:** Dość. Nie musisz wstawać. Kronika często bywa prawdziwa, a mimo to niezgodna z faktami.
+Nowy pan Hongyuan zamknął oko i bez słowa pogrążył się w głębokiej zadumie.
+Gładził podbródek, ważąc myśli, i odezwał się znowu dopiero po czasie, w jakim można wypić filiżankę herbaty.
+**Jia Baoyu:** Ty, który leżysz tam twarzą do ziemi. Wyrecytuj, jak zginął ród Kong.
+**Drżący pracownik** (*Członek zarządu H Corp.*): R-ród Kong z chciwości nie przestrzegał praw Hongyuan…
+**Drżący pracownik:** …a jego wina była tak bezmierna, że go wytępiono, czyż nie, panie?
+**Jia Baoyu:** Hm, hm. Patrzcie. Wyrecytował kronikę, a i tak wyszedł na kłamcę.
+**Jia Baoyu:** Lecz przywrócenie czci rodowi Kong nie przyniesie jeszcze Hongyuan pożytku.
+**Jia Baoyu:** Czytaj dalej.
+**Starszy w maszynie:** Jak śmiesz sprzeciwiać się woli wielkich przodków Hongyuan… Ile to łask, cennych jak nefryt, ci daliśmy…!
+**Jia Baoyu:** Och… Nazywasz teraz łaską to, co we mnie włożyliście, by zaspokoić swoją marną uciechę?
+**Jia Baoyu:** W dniu, w którym ginął ród Kong, musiałem patrzeć dla rozrywki Niebiańskich Starszych.
+**Jia Baoyu:** Rodziły się czarne kukułki, zadziobywały ludzi na śmierć, kradły gniazda i wpychały w nie jaja… a te rozrywały brzuchy, rodziły się i znów ludzi… Ha, ha, ha!
+**Jia Baoyu:** Tego ohydnego kręgu, tych krzyków i tej rzezi… nie mogłem dłużej znieść, więc wyłupiłem sobie oko.
+**Jia Baoyu:** Bo widok wyryty w pamięci był straszny?
+**Jia Baoyu:** Nie.
+**Jia Baoyu:** Wyłupiłem je, bo zbierało mi się na wymioty na myśl, że za tą gałką stare, schorowane robaki Hongyuan rozwierają paszcze… i łakną tego, co widziałem i czułem.
+**Jia Baoyu:** To, co mi daliście, nie miało nic wspólnego z łaską. Jeśli już coś od was dostałem, to wyłącznie klątwę.
+**Starszy w słoju:** D-dziecko…! Nie rozumiesz tej uciechy tylko dlatego, że mało jeszcze przeżyłeś… Z czasem nas zrozumiesz!
+**Starszy w słoju:** A przede wszystkim… czy nie kupowaliśmy ci wszystkiego, czego zapragnąłeś, bo tak cię kochaliśmy?!
+**Jia Baoyu:** Ach… O to chodzi.
+**Jia Baoyu:** Pamiętam do dziś. Ledwie na tydzień zostawiłem oko w pokoju, a już nie wytrzymaliście i przysłaliście kogoś.
+**Jia Baoyu:** Miałem już tego dość, więc zbyłem was, że gdybym miał miliard ahn, mógłbym wyruszyć w podróż z nefrytem… A Fikserzy z Devyat' wysypali przede mną górę złota i kosztowności przysłanych przez Shi Miyin.
+**Jia Baoyu:** Czyż złoto i kosztowności, które mi daliście, nie były po prostu zapłatą w transakcji?
+**Jia Baoyu:** Chcieliście, żebym dostarczał wam widowisk i rozpraszał nudę długiego życia… a ja w zamian dostawałem od was złoto i kosztowności.
+**Jia Baoyu:** Czy można sobie wyobrazić bardziej wyrachowany związek? To, co łączyło mnie z wami, starymi upiorami… było tylko transakcją.
+**Starszy w mniszej szacie:** Dosyć! Ty zepsuty do szpiku… Wyrosłeś na podłego łajdaka! Tak czy inaczej, ten żałosny bunt zaraz się skończy. Świątynię Tiekan otwarto, więc przybędzie tu Indygowa Gwardia Jia!
+Indygowa Gwardia Jia to straż strzegąca rodu Jia.
+W przeciwieństwie do Heishou, które idą tam, dokąd szarpnie je wędzidło, ślubowali oni wierność głowie rodu i Daguanyuan.
+Gwardia nie działa w ukryciu, więc wstąpiło do niej wielu słynnych w Hongyuan wojowników…
+Niebiańscy Starsi najwyraźniej sądzili, że jeśli te zastępy wyczują niebezpieczeństwo w świątyni Tiekan i nadciągną, będą dla Jia Baoyu wielkim zagrożeniem.
+**Starszy w słoju:** Choćbyś obmyślił na zewnątrz nie wiedzieć jakie sztuczki i rozstawił pionki… Hongyuan…
+**Jia Baoyu:** …Gnijąc w tej ciasnej świątyni, najwidoczniej zdziecinniałeś.
+**Jia Baoyu:** Ishmael nie żyje. Następczyni głowy rodu zgasła. Sukcesja nie doszła do skutku. Bestie skończyły odpoczynek.
+**Starszy w mniszej szacie:** …!
+**Jia Baoyu:** Mam wszystkie wędzidła, i te, które trzymały rody, i te bestii, które błąkały się bez głowy rodu.
+**Jia Baoyu:** …Dwanaście Bestii jest w moim ręku.
+**Starszy w słoju:** Ty… chcesz… powiedzieć… Baoyu, ty! Że trzymasz wszystkie ich wędzidła?
+**Starszy w maszynie:** N-nie! Jak to możliwe?! Niebiańscy Starsi Heishou… czemuż Jia Baoyu…
+Niebiańscy Starsi Heishou, czyli…
+**Kronikarz:** …czy chodzi o Przodowników?
+**Jia Baoyu:** Nie. Choćby Przodownicy byli nie wiem jak sprawni, to tylko kilka najsilniejszych osobników w stadzie.
+**Jia Baoyu:** By siłą objąć pełnię władzy w Hongyuan… potrzebowałem uznania wszystkich dwunastu Niebiańskich Starszych Heishou.
+**Jia Baoyu:** Wolałbym przy okazji pożyczyć też prawdziwą siłę każdej z Gałęzi, ale… podobno wysyłają ją tylko na wojnę z obcymi siłami.
 **Kronikarz:** …
-**Faust:** Everything you have heard thus far is classified information. You will not record them.
-... Thus spoke the Adept of Mao, and impressed upon this chronicler that he mustn't leave any record of exchanges concerning the Heishou-Xianren, and the negotiations that were had with those of whose existence we hitherto knew nothing.
-The Adept of Mao, upon realizing that this chronicler had been making a transcript of her entire speech, drew her hand close to the hilt of her blade, doubtless contemplating the untimely departure of his head from the torso, until the new master of Hongyuan laughed and spoke thusly:
-"There are no rules against records in new Hongyuan—record as you will!" said he, and permitted this record to be made.
-**Jia Baoyu** (*Pan Dwunastu Bestii*): Heed me, twelve beasts.
-**Jia Baoyu:** Plunge these parasites working against the prosperity of Hongyuan into the gutters of Avīci.
-They were availed not even a moment of respite, their existences now eternally condemned.
-Screeches tainted by hatred and drenched in suffering echoes endlessly betwixt the walls of Tiekan Temple.
-Jia Baoyu gently beholds the inferno in his eye.
-Once outside, this chronicler saw that there was nothing but hollowness reflected in his eye—no happiness, no wrath, no sorrow, no joy... only a void of emotions.
-Perhaps there was satisfaction, however, for he has cut down the former Hierarch—once called the venerable Jia Mu, or Shi Taijun—and some of the Xianren...
-... for his gait departing Tiekan Temple was light.
-**Jia Baoyu:** It is said that, to observe the heavenly rules, one must rise closer to it.
-**Jia Baoyu:** Yet I see it plainly still, the tall sky, from the abyss of Tiekan Temple.
-No soul dares stand in Jia Baoyu's heavenward ascension.
-No Jialan Guards, no soldiers of the four families.
-**Faust:** It may be tall, but this sky is only a simulacrum, my lord.
-**Jia Baoyu:** When false becomes truth, so too does truth become false; where nonexistence becomes existence, so too is existence nonexistence.
-**Jia Baoyu:** To Shi Miyin, that sky was real. Thus, a sky it was.
-**Jia Baoyu:** It appears as a sky to me as well—thus, a sky it shall remain.
+**Faust:** To informacje poufne. Proszę ich nie zapisywać.
+…Tak oto Przodownik Gałęzi Mao nakazał nie zapisywać rozmów i układów z każdym z Niebiańskich Starszych Heishou ani żadnych pertraktacji z tymi, o których istnieniu nikt nawet nie wiedział.
+Widząc, że spisałem i te słowa, Przodownik Gałęzi Mao, gładząc rękojeść miecza, rozważała już, czy darować mi życie, lecz wtem nowy pan Hongyuan wybuchnął śmiechem…
+…i pozwolił spisać kronikę, mówiąc: ‘W nowym Hongyuan żadne prawo nie zakazuje kronik, pisz, co chcesz’.
+**Jia Baoyu** (*Pan Dwunastu Bestii*): Dwanaście Bestii.
+**Jia Baoyu:** Te roje szkodników, które toczą pomyślność Hongyuan… strąćcie w piekło nieustającej męki.
+Bez chwili wytchnienia i bez nadziei na zbawienie.
+Dzikie, przesiąknięte złością i bólem krzyki odbijały się echem w świątyni Tiekan.
+Jia Baoyu przyglądał się temu piekłu spokojnym okiem.
+Gdy Jia Baoyu wyszedł na zewnątrz, w jego oku nie odbijała się ani radość, ani gniew, ani smutek, ani uciecha… nic.
+Wyglądał jedynie na zadowolonego, że ściął poprzednią głowę rodu, tę, którą nazywano Jia Mu i Shi Taijun, oraz kilku Niebiańskich Starszych.
+Opuszczał świątynię Tiekan lekkim krokiem.
+**Jia Baoyu:** Powiadają, że kto chce sięgnąć wzrokiem na tysiąc li, musi wspiąć się wyżej.
+**Jia Baoyu:** A przecież nawet stąd, z tej świątyni Tiekan głęboko pod ziemią, niebo jest wysokie.
+Na drodze ku niebu nikt nie zastępuje Jia Baoyu drogi.
+Ani Indygowa Gwardia Jia, ani żołnierze czterech wielkich rodów nawet nie pokazali nosa.
+**Faust:** Może jest wysokie, ale to sztuczna podróbka, mój panie.
+**Jia Baoyu:** Gdy fałsz staje się prawdą, prawda też jest fałszem; gdzie niebyt staje się bytem, byt też jest niebytem.
+**Jia Baoyu:** Shi Miyin uważała tamto niebo za prawdziwe. Dlatego było niebem.
+**Jia Baoyu:** Dla mnie też wygląda jak niebo, więc i odtąd będzie niebem.
 **Faust:** …
-**Jia Baoyu:** It is not a difficult concept; shift your focus away from distinguishing truth from falsehood, and instead determine the perspective by which you view the world.
-**Jia Baoyu:** To speak on your level... ah, yes. From my perspective, the Jialan Guards are not the shields of Hongyuan.
-**Jia Baoyu:** From where I stand, they are rebellious impurities who dare stand against the new master of Hongyuan.
-**Faust:** ... Then the purge has already begun.
-*Xu hour, thirty-two hours after the commencement of the Family Hierarch Evaluation.*
-Jialan Guards make their last stand, barricading every pathway that connects Tiekan Temple to the board of directors,
-but are eradicated ere the Xu hour's end, at the claws of the Heishou whose reach have conquered every corner of Daguanyuan.
-**Jia Baoyu:** Thereafter, Jia Baoyu overpowered the four families and the board of directors with his sheer might, and—ah, it seems that I am all caught up.
-**Jia Baoyu:** Enough entertainment has been had. The fools who have convened to discuss a thing as equally benighted as them—the "*vote of no confidence*" was it?—must all have been dealt with.
-Those who once used to rule over Hongyuan from its highest peaks dared not look up from the ground in his presence.
-The new master of Hongyuan sits higher than all, observing the obsequious masses before him.
-When the bell tolls to tell the time...
-He speaks, his voice echoing in every corner of Hongyuan.
-The tone was low, but its reverberations were deep and bone-chilling...
-... thus, none in Hongyuan were spared from his speech.
-**Jia Baoyu:** Heed my voice, residents of Daguanyuan.
-**Jia Baoyu:** The Jia lie as easily as they breathe, and the Wang are bereft of even a small room to lie in.
-**Jia Baoyu:** Even in years of great harvest, the Xue are blinded in their pursuit of gold, and not even a single engraving welcomes the Shi in ten steps.
-**Jia Baoyu:** The four great houses are in decline. Only bloodstains remain in the path of history Hongyuan has taken.
-**Jia Baoyu:** Thus, Hongyuan shall no longer suffer the Hierarchs.
-**Jia Baoyu:** Its master needs a name still, however... a new title.
-**Jia Baoyu** (*Władca*): The Lord of Hongyuan.
-**Hong Lu** (*Władca*): All shall henceforth address me as Hong Lu(紅露) (Crimson Dew), the Lord of Hongyuan.
+**Jia Baoyu:** Nie ma w tym nic trudnego. Najważniejsze to nie odróżniać prawdę od fałszu, lecz wybrać, w którą stronę patrzeć.
+**Jia Baoyu:** Mówiąc na twoją miarę… Otóż to, w moich oczach Indygowa Gwardia Jia wcale nie jest tarczą Hongyuan.
+**Jia Baoyu:** To tylko wywrotowcy, którzy śmieli dobyć miecza przeciwko nowemu panu Hongyuan.
+**Faust:** …Czyli rozprawa z nimi już się zaczęła.
+*Godzina Psa, trzydzieści dwie godziny od rozpoczęcia próby na głowę rodu.*
+Indygowa Gwardia Jia, gotowa na śmierć, zatarasowała wszystkie drogi wiodące ze świątyni Tiekan do zarządu, lecz…
+…zanim minęła godzina Psa, w pień wybiły ją Heishou, które opanowały wszystkie zakątki Daguanyuan.
+**Jia Baoyu:** Następnie Jia Baoyu siłą poskromił cztery wielkie rody i zarząd… Ach. Dalej nie trzeba czytać.
+**Jia Baoyu:** Pewnie spadły już też głowy tych, którzy knuli coś tak niedorzecznego jak prawo do wotum nieufności, więc na tym skończmy zabawę.
+Ci, którzy niegdyś beztrosko hulali na wyżynach Hongyuan… teraz nie śmieli podnieść głów.
+Nowy pan Hongyuan spoglądał z góry na ich pochylone karki.
+Gdy rozległ się dzwon wybijający godzinę…
+…przemówił, a jego głos rozszedł się po całym Hongyuan.
+Był niski, lecz jego pogłos przenikał do szpiku kości…
+…więc nie było w Hongyuan nikogo, kto by go nie usłyszał.
+**Jia Baoyu:** Słuchajcie, mieszkańcy Daguanyuan.
+**Jia Baoyu:** Jia żyją z kłamstwa, a Wangowie nie znaleźli nawet miejsca, by złożyć głowę.
+**Jia Baoyu:** Nawet w urodzajny rok Xue zajęci są gonieniem za złotem, a Shi nie witają przyjaźnie żadne komnaty, choćby przeszli dziesięć kroków.
+**Jia Baoyu:** Cztery wielkie rody dotknął upadek. Po drodze, którą kroczyła historia Hongyuan, zostały tylko plamy krwi.
+**Jia Baoyu:** Dlatego Hongyuan nie będzie już miało głowy rodu.
+**Jia Baoyu:** Ma jednak jednego pana, a ten potrzebuje nowego, godnego go miana.
+**Jia Baoyu** (*Władca*): Władca.
+**Hong Lu** (*Władca*): Odtąd macie mnie nazywać Władcą Hong Lu.
 …
 …
 .
-Much blood had been spilled already, yet red dew stained every dawn of Hongyuan crimson.
-No forgiveness did His Majesty bestow upon those who dared pursue selfish ends.
-As the sun transformed, as the moon waned, banners of Daguanyuan fell one by one...
-... and while its night was bright still, nary a human cast a shadow in the light.
-Some decry him as a tyrant and a despot, for the metallic stench of blood was ever-present in His Majesty's wake;
-yet, the morning could have never come without the cost of bloodshed.
-His Majesty did not expel those who spoke honestly before him, and bestowed government posts to those who gave him sincere advice.
-The alleys were calm, yet no longer plagued by chill...
-... and children's laughter echoed betwixt the narrow streets of the machine jungle.
-Thus, some exalt him as a merciful lord of benevolence, for glory and brilliance illuminated his forward-path.
-Hong Lu(紅露), the Lord of Hongyuan.
-Though the muddy currents of the City may one day wash away his great deeds...
-... what blessed Hongyuan during his brief existence was much like a dream.
-Thus, this chronicler shall rectify the name of this title, hitherto called Zheng Cheng Lu as per His Majesty's orders...
-... and title it Hong Lu Meng(紅露夢) (Dream of the Red Dewdrops).
-**???:** Your Majesty, now that you have the throne, it is high time your health took precedence.
-**Hong Lu:** You grasp at hollow dreams. I have no time to spare for myself, with this responsibility I have claimed.
-**Hong Lu:** I have made good use of what I have learned thus far. I must seek wider, cast my eye toward new teachings.
-**Hong Lu:** ... Shin, Mang, and the Psychoments...
-**Hong Lu:** You will seek the masters of these techniques and bring them before me.
-**???:** Your Majesty, you mean...
-**Hong Lu:** Prepare for a War of the Wings.
+Choć przelano już morze krwi, ziemię Hongyuan o świcie zawsze pokrywała czerwona rosa.
+Władca nie wybaczał nikomu, kto śmiał mówić o własnym zysku.
+W miarę jak mijały lata i zachodziły księżyce, tabliczki z nazwami Daguanyuan znikały jedna po drugiej…
+Noce w Daguanyuan wciąż były jasne, lecz cienie ludzi wyblakły.
+Drogę, którą przeszedł Władca, wypełniał odór krwi, toteż niektórzy gardzili nim jako okrutnym tyranem.
+A jednak to dlatego, że przelano tyle krwi, wreszcie wstał świt.
+Władca nie odtrącał tych, którzy mówili prawdę, a tym, którzy szczerze mu doradzali, nadawał godne urzędy.
+Uliczki były ciche, lecz nie zimne…
+…a śmiech dzieci krążył echem w gęstym lesie budynków.
+Dlatego, że drogę Władcy wypełniały wyłącznie świetliste rządy, niektórzy sławili go jako miłosiernego, mądrego monarchę.
+Władca Hongyuan. Hong Lu.
+Choćby jego dokonania porwał i rozmył mętny nurt Miasta,
+to, co wydarzyło się w Hongyuan za jego krótkiego żywota, było jak sen.
+Dlatego, zgodnie z rozkazem Władcy, zmieniam tytuł kroniki, zwanej dotąd Kroniką Prawowitej Sukcesji.
+Odtąd nosi ona tytuł: Sen o Czerwonej Rosie.
+**???:** Skoro zasiadłeś już na tronie, Najjaśniejszy Panie, pora odetchnąć i zadbać o swoje dostojne zdrowie.
+**Hong Lu:** To brzmi jak sen. Skoro zasiadłem na tym miejscu… skąd miałbym na to wziąć czas?
+**Hong Lu:** Dobrze wykorzystałem to, czego się nauczyłem, więc teraz pora poprosić o nową naukę.
+**Hong Lu:** …Shin i Mang. A także mistyka.
+**Hong Lu:** Sprowadź przede mnie tych, którzy potrafią nimi władać.
+**???:** Czy to znaczy…
+**Hong Lu:** Przygotuję wojnę Skrzydeł.
 
-## P10614 — Dom Pająków: Piastun z Serdecznego Palca
+## P10614 — Dom Pająków: Ojciec Serdecznego Palca
 
 **Hong Lu** (*Ojciec Serdecznego Palca*): Such vibrant freshness, even after an entire day outside the storage.
 **Hong Lu:** In a mere month, you've absorbed the finer points of this technique like a sponge—down to the microscopic subtleties only relentless obsession can hope to capture.

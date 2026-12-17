@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jestem tylko śladem. Śladem na drewnianym koniku, który kręci się w kółko…",
+      "kr_sha256": "89b97941b3d5376757ad158fc9a7bd3f659de6b1682c7d655319590c5dd02cf3",
+      "en_sha256": "8619d8808defa462dd2806aa4dc27b73799df0019fa0c49f7be250f179040dcb"
+    },
+    "dataList[id=11].content": {
+      "pl": "…śladem, który tylko śnił sen o koniu, co odbija się od ziemi i rozcina wiatr…",
+      "kr_sha256": "17f5662bd867fe7d75b796834ff56876985a7f785f3e2a5485343cfb96d9c13f",
+      "en_sha256": "0b032f738a546229e8b34cc39a3df3477dd1cccd59d6ae2acb3ff3dd6d26a11c"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Don Quixote…>",
+      "kr_sha256": "ca9f52d23589f61254437995dc506532151dd2653d5ea4513c12891840ba5485",
+      "en_sha256": "f90b8efe6db080f40ab7323110a626490d123e6fe2bce1c767802fb1d0c9004b"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Wciąż mnie słyszysz, prawda?>",
+      "kr_sha256": "0b3f79cb2006de8e23d377fbd45430956f13d5e2702879777713f5cd86083a0c",
+      "en_sha256": "c3bfdb6e7fa342b7a9b23ddf8af84d3ca8c169149d71110d26854acd8bf889c3"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Nie wolno ci go słuchać, przecież ty…>",
+      "kr_sha256": "46b2b5e96a5fa440c4ddcfe72286b1ddfac65b81fe427b0f0a6beff8eabc3725",
+      "en_sha256": "59c316dbd9242760b13a0a67b807fdbe6d8ddc488193ebd8107416cff1636328"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie. Tamtej, którą znaliście, już tu nie ma.",
+      "kr_sha256": "596455b17c60262d2dc55218985cd4d3f1a9516c764e6d8714d1619e39974381",
+      "en_sha256": "a1f2421505841719b03cddea366a8dc74786dc2cca7cfc13b84fb93fdf9cd403"
+    },
+    "dataList[id=16].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "56d6f745e008c0e3b5a72e6a9fca9cbc4a7fecc66c1677a2eb2f902e7d38604f"
+    },
+    "dataList[id=17].content": {
+      "pl": "Może… chciałam, żeby “Don Quixote” o mnie zapomniała.",
+      "kr_sha256": "05b13c9262eea28c68171c10d630d85be3928b6be63bc3ae2350c4a4a8e64235",
+      "en_sha256": "b87afb97e3d41d2f17c08742ac8c8f5dd08d94341085e08536d024106b6a08a1"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ale oto wróciłam.",
+      "kr_sha256": "f2072726f2f3f7542d1eace630355a7ee363b15f9cd063ce4ad1b5daac4b9f50",
+      "en_sha256": "719e80f44d41eb795faa319f494511195d674865e2dc9e7d5f5ff8a4a453b5c5"
+    },
+    "dataList[id=19].content": {
+      "pl": "Żeby już nigdy nie zapomnieć, kim jestem.",
+      "kr_sha256": "bee94416dbf201d2628df6fe06ec01685fa2431584503beb7ffc89c413d2dc90",
+      "en_sha256": "4817977a8dc2ab8b45c0062f6ff5080b7df921f7d0b32435d191125e814d4416"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nicolina… Curiambro… Dulcynea…",
+      "kr_sha256": "3714721eb36871151421485b8cc17b5949f0f16d1f69a8f461f9ff420e6dbbdf",
+      "en_sha256": "221c1406da3230e2e138622ab7608b53b7623b879e441a3191ab6b5b87bc71dd"
+    },
+    "dataList[id=20].content": {
+      "pl": "Żeby oznajmić, że sen dobiegł końca.",
+      "kr_sha256": "eb8164d009b63dea6d5ef6ae9e85f0e033a61e09055eab47644199d794ed38c5",
+      "en_sha256": "18d4bda4c412bcb3946c341cc54004c7c1b1010be0f345fca6627994ab0d8077"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie wiem, czy ktokolwiek kochał mnie kiedyś z całych sił tak jak oni.",
+      "kr_sha256": "6cacd2aad354db277a7e7ed6f359eb3fd2cd5172ab00fd7b2127ce595ce488a5",
+      "en_sha256": "437e91697b6a6edcf5d244d349363db51f3d3ed8eb8910983ef0419313fcf520"
+    },
+    "dataList[id=3].content": {
+      "pl": "Sancho, teraz szarżuj.",
+      "kr_sha256": "132e837b9fae03e9fdbbd69e16584f8ba553ce151cb33003b2c6725484439f78",
+      "en_sha256": "33620d096e83a0f0d460a50bbedda939335e0638fac5049132913238c6e75160"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jak dawniej… kiedy pokonaliśmy olbrzymów…",
+      "kr_sha256": "3b79cbc5cdc9508756d66a7dc284ee6a505795a39ff87a1f418113cb2c1e5ab9",
+      "en_sha256": "47de1ca14eb4feb0c25469331b777bcbf6fd9831b5ee5fc6a18b99b35857e4ea"
+    },
+    "dataList[id=5].content": {
+      "pl": "Atakuj wrogów z sercem, które nie zna strachu…",
+      "kr_sha256": "8be67101c8f34f2d5de8193c5521ed73448950a13087bc21b876095dba192ba7",
+      "en_sha256": "7be79d1af9a9464e6806a06b3b845e91d1e5fbfd8442c71a3cdb7e68857af9b0"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ach… rozumiem…",
+      "kr_sha256": "0c00b45be8b62142f5ce4181be7b8899017bc4f44e981f37894b49114d3b1bcb",
+      "en_sha256": "bfac751a07b7f5aaf71bcca76aaf9ae01e2efba3d19781d97c30d235602f878b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Myślałam, że pędzę gdzieś konno…",
+      "kr_sha256": "8d899716b44f951b6ff25c67335c1c3cb0e948c7198b6d547e58fb4d6a8af4fa",
+      "en_sha256": "ac51f02361fc2f26856114521f0664f10fc8cbbc676839c78e412a7fc2809a62"
+    },
+    "dataList[id=9].content": {
+      "pl": "…a ja tylko kręciłam się w miejscu.",
+      "kr_sha256": "b19938929647f7413487d7097e12017ce7b2a53f17d21f0db8ad6af855d88892",
+      "en_sha256": "ae936d8f4eb0f022871a928a9b356fbdb6ddcdd4b1a7ebec4bc6b8ba3e233fc6"
+    }
+  }
+}

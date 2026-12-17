@@ -327,6 +327,34 @@ immersja i duch oryginału).
 - Dysk Google pozostaje kanałem roboczym właściciela; wydania nie zawierają
   identyfikatorów Dysku.
 
+### D-18 · 2026-12-12 · Nazwa wydarzenia w przydziale ID/E.G.O po przekładzie Tłumacza
+
+Uzupełnienie D-16 (właściciel, po pytaniu o „Season 2: Reminiscence [S.E.A]”):
+nazwa wydarzenia w nawiasie ma być **polskim tytułem rozdziału Tłumacza**, a nie
+nazwą z angielskiego ogłoszenia. Źródło: `StageChapterText` — tabela EN daje
+powiązanie wydarzenia z rozdziałem, tabela w języku czytanki jego tytuł
+(`S.E.A` → `M.O.R.Z.E.`, `Timekilling Time` → `Czas zabijania czasu`). Nazwy
+sezonów (`SeasonTitle`) zostają po angielsku jak w grze.
+- **Powtórki (BokGak):** bez wyróżnika — tytuł rozdziału jest ten sam, więc obie
+  edycje czytają się tak samo, jak lista rozdziałów w grze.
+- **Wydarzenie bez rozdziału** (Special Attendance Check Event): nazwa z
+  magazynu (`Specjalne wydarzenie listy obecności`, wpis `origin: ai`) zapisana
+  w `wiedza/wydarzenia_event.json` jako `nazwa_pl` z podanym źródłem — do
+  potwierdzenia przez Tłumacza; jego wpisów nie zmieniano.
+- **Kod i test:** `build_profiles.event_titles(texts, lang)` + argument
+  `event_labels` w `season_label()`; test `test_event_titles_follow_the_translator`.
+
+### D-19 · 2026-12-12 · Nazwy wydarzeń w zapisie tytułowym
+
+Właściciel (po E-128): nazwy wydarzeń w przydziale ID/E.G.O mają być pisane
+wielkimi literami — `Season 2: Reminiscence [Specjalne Wydarzenie Listy
+Obecności]`. Zapis tytułowy: wielka litera na początku każdego słowa, mała na
+spójnikach i przyimkach (`w`, `by`, `z`, `na`, `on`, `the`, `of`…), jak na
+banerach Limbus Pass; zmieniana jest tylko pierwsza litera wyrazu, więc skróty
+i wersaliki zostają (`Okresowe Badania LCB`, `M.O.R.Z.E.`, `Morderstwo w Warp
+Expressie`). Reguła w `build_profiles.title_case()`, wspólna dla PL i EN;
+wpis w [CZYTANKI.md](CZYTANKI.md) (E-129).
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

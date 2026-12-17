@@ -1,24 +1,844 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "<i><color=#5bffde>Choćby wołał, roniąc krwawe łzy,</i></color>",
+      "kr_sha256": "4b0a6442ba3a48043278da651257f6a3196de553b281201f486a8f3825dfb978",
+      "en_sha256": "9df75f6b2923c137e8cdff3c77d3b2fba47a550c20dbf60528c4e962af219d0f"
+    },
+    "dataList[id=100].content": {
+      "pl": "…Tak oto Przodownik Gałęzi Mao nakazał nie zapisywać rozmów i układów z każdym z Niebiańskich Starszych Heishou ani żadnych pertraktacji z tymi, o których istnieniu nikt nawet nie wiedział.",
+      "kr_sha256": "e0685e5a4153cc2cc04d2c7c88d67bd51fddb6cb8d3f9c2a07723ecedecea2a9",
+      "en_sha256": "88880713d1b3ae8576f0ac3267716c5b8cb62ffb18516c5de1ea67cdbc347863"
+    },
+    "dataList[id=101].content": {
+      "pl": "Widząc, że spisałem i te słowa, Przodownik Gałęzi Mao, gładząc rękojeść miecza, rozważała już, czy darować mi życie, lecz wtem nowy pan Hongyuan wybuchnął śmiechem…",
+      "kr_sha256": "2bd9803df6580d1ce58a7d35395dc23b38bca2e18c82e060004668b2290a406f",
+      "en_sha256": "e19945029e9276f5ab6b8a230cdf3587f45b61185c7a62a0317dfaf694fcce08"
+    },
+    "dataList[id=102].content": {
+      "pl": "…i pozwolił spisać kronikę, mówiąc: ‘W nowym Hongyuan żadne prawo nie zakazuje kronik, pisz, co chcesz’.",
+      "kr_sha256": "c937039fc8b0919f35b7dd359833754d749108f02a95c6bba20b5b6ec8199030",
+      "en_sha256": "f51b677cb756bf96bb0754b0e8257462e606a042110f13fa88c75dc3fedd9bc9"
+    },
+    "dataList[id=103].content": {
+      "pl": "Dwanaście Bestii.",
+      "kr_sha256": "97ff60cc3b3bd813f12a1bc84924343354a0bd3cd9a520a6a3742ca125ba9896",
+      "en_sha256": "de4022319e69251eaab04f1ef7f3701f017831d962316a0f398a1f7310f723b2"
+    },
+    "dataList[id=104].content": {
+      "pl": "Te roje szkodników, które toczą pomyślność Hongyuan… strąćcie w piekło nieustającej męki.",
+      "kr_sha256": "9097b0159e7ea08e669c062a6402143cfeee6d83e4d6a7c8794333e10af4bd70",
+      "en_sha256": "0d73978496ecf68152c20d40f3e963ca3de32367abc67c23433ab87550552ad9"
+    },
+    "dataList[id=105].content": {
+      "pl": "Bez chwili wytchnienia i bez nadziei na zbawienie.",
+      "kr_sha256": "2bc5050a9403236e1d8b9245e6fed39236facbc78589d0e3f75f5fb3f2296446",
+      "en_sha256": "c84d299045aced8d101f89b8c576c97979b061a50834276927449491ba71c5ce"
+    },
+    "dataList[id=106].content": {
+      "pl": "Dzikie, przesiąknięte złością i bólem krzyki odbijały się echem w świątyni Tiekan.",
+      "kr_sha256": "c01d2711719df4404b4b7ec8d7fc0fca22e03f3df0a69695e898c30348a1c289",
+      "en_sha256": "2ee246fef79117f981835067a99d3fe701428274b9f4b68c01edbb7eb25e46b7"
+    },
+    "dataList[id=107].content": {
+      "pl": "Jia Baoyu przyglądał się temu piekłu spokojnym okiem.",
+      "kr_sha256": "1e71b00024ee5f3e0377312f63e1f0e955984825f0a5fb4f0d2fb7ef4c02af60",
+      "en_sha256": "e71453f39edb27803242c16933ade870992eefd27bc13565a1b41431c35ae24a"
+    },
+    "dataList[id=108].content": {
+      "pl": "Gdy Jia Baoyu wyszedł na zewnątrz, w jego oku nie odbijała się ani radość, ani gniew, ani smutek, ani uciecha… nic.",
+      "kr_sha256": "11e5e45873649873c9efb02fe3780b9129e83df47a51a0f5da7710030d09ee72",
+      "en_sha256": "87f877e9a9f93b4873a5cdf84ea1e05e4ef5a100e5961255e5e1a753cfae26eb"
+    },
+    "dataList[id=109].content": {
+      "pl": "Wyglądał jedynie na zadowolonego, że ściął poprzednią głowę rodu, tę, którą nazywano Jia Mu i Shi Taijun, oraz kilku Niebiańskich Starszych.",
+      "kr_sha256": "2b5a865018f2f0731ac675745ea3f1bdd6e013cf113bcc0d8f0e9e5a69921754",
+      "en_sha256": "5ef601933d2c6a2437e55a7e23cae88c40c9fd427d5227763eefb803377eadf3"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ogłoszono monopol na pokoje. Nieśmiertelność uznana za Tabu.",
+      "kr_sha256": "d78c742c5e61dc285c2d75f54891997f7c571f6d9d9c2de26621cdbaf01bf235",
+      "en_sha256": "83fc34f55f65ea83b9d96aba840cc9fd4fe8eb896987c8d1c5a323a48b942f43"
+    },
+    "dataList[id=110].content": {
+      "pl": "Opuszczał świątynię Tiekan lekkim krokiem.",
+      "kr_sha256": "faf9d874ed267b02385a1d087605b990d04286fa0d65185ee3f6e9a2d2674d4f",
+      "en_sha256": "e0d34fe5998a9934800b1e0ea40203aae932a43357beda399e7ff34df59cdb5c"
+    },
+    "dataList[id=111].content": {
+      "pl": "Powiadają, że kto chce sięgnąć wzrokiem na tysiąc li, musi wspiąć się wyżej.",
+      "kr_sha256": "a775e5a5fbc3f6be1a97dcff91bbfa6489e413fa88af670f4c53907a526ca935",
+      "en_sha256": "80de6f55653edc5cb3b8b6d45850d9cbf022b7079f5515b1ad1edabf69f53134"
+    },
+    "dataList[id=112].content": {
+      "pl": "A przecież nawet stąd, z tej świątyni Tiekan głęboko pod ziemią, niebo jest wysokie.",
+      "kr_sha256": "a11c85bafee57a099c625956bdf68216571a302d53e72266c859a3506f417574",
+      "en_sha256": "6d123ca34edd40afef1bdcd160fab6aa84c5ac32cb1da5f31ec916f86c3687c4"
+    },
+    "dataList[id=113].content": {
+      "pl": "Na drodze ku niebu nikt nie zastępuje Jia Baoyu drogi.",
+      "kr_sha256": "98c8c783d4d82d08eae10a021ced8e338b4fc447813e165a5c1b139704f4fd31",
+      "en_sha256": "755609352d809a14cbae21e81f3f858e88d48dbc6bdeb567555712c310f5c877"
+    },
+    "dataList[id=114].content": {
+      "pl": "Ani Indygowa Gwardia Jia, ani żołnierze czterech wielkich rodów nawet nie pokazali nosa.",
+      "kr_sha256": "e84b1fe9d122384d494926820964d2894a851389a3e983d1f32338477d8784c3",
+      "en_sha256": "647e5edd84c9d8744133049641e23d2d8ad5dbd6ce82469d071a203b3cd7c7c4"
+    },
+    "dataList[id=115].content": {
+      "pl": "Może jest wysokie, ale to sztuczna podróbka, mój panie.",
+      "kr_sha256": "f12796983557fbf3fe817ab5ff51b3af97c4a5e2c76770d75a903dcd5638c75b",
+      "en_sha256": "8c922da9beaef4347c2f91872262b4d3e0a332751754e17f430e8117e3f6bb8c"
+    },
+    "dataList[id=116].content": {
+      "pl": "Gdy fałsz staje się prawdą, prawda też jest fałszem; gdzie niebyt staje się bytem, byt też jest niebytem.",
+      "kr_sha256": "c450925f6cc4df4657793cad491ea434139f028f48fa0f4b3a54114072e5efd3",
+      "en_sha256": "f703bebd2f9a351ec2d28939fad3813c21a7820e254ed6f2a75d2d674643d369"
+    },
+    "dataList[id=117].content": {
+      "pl": "Shi Miyin uważała tamto niebo za prawdziwe. Dlatego było niebem.",
+      "kr_sha256": "a1ce3188955577defb30aeef7ac5a735ecc784416ce6e94fddd157a0dd45d143",
+      "en_sha256": "926f95c9d52dabbd80e108d82ceb71da9f0a81545b22cd1511a83950ec94d41d"
+    },
+    "dataList[id=118].content": {
+      "pl": "Dla mnie też wygląda jak niebo, więc i odtąd będzie niebem.",
+      "kr_sha256": "8f3ef3ea28be1823c2b3cd852e0508a8c2005291b1332585cb1f6d57265e3230",
+      "en_sha256": "e6ed3648ae0454f2c42a17281d152c1105ea359c6be6cd3b04beccf7d7a48057"
+    },
     "dataList[id=119].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Stare prawa, których nie sposób wyliczyć, znikają, a ich miejsce zajmują nowe zasady, służące Hongyuan.",
+      "kr_sha256": "f9cbd2b066d6becd69cb4236eba1ebe572546d48a4253598d72ddccda120ed19",
+      "en_sha256": "61da29247ceff0cd0d9b8aa500555c2df3a4dde61f26b83fae3135c54e4657d9"
+    },
+    "dataList[id=120].content": {
+      "pl": "Nie ma w tym nic trudnego. Najważniejsze to nie odróżniać prawdę od fałszu, lecz wybrać, w którą stronę patrzeć.",
+      "kr_sha256": "c8e3e0477d46bd1c947f5d0a4d5df6fae674f1a5eeecca8a12a081daaba71df1",
+      "en_sha256": "d3576b9bb51adfab4a725642c97f2fcadfe57d3bc3e8d02352f74f39a34c311b"
+    },
+    "dataList[id=121].content": {
+      "pl": "Mówiąc na twoją miarę… Otóż to, w moich oczach Indygowa Gwardia Jia wcale nie jest tarczą Hongyuan.",
+      "kr_sha256": "038d00c6b41996afc7ac727209d392b41d5579f04bddd10673456f58c85acb2a",
+      "en_sha256": "ded64d9ef99a81c40881f66068b3d7f48bee56e3bb9654f50a9a408cdc8ecb56"
+    },
+    "dataList[id=122].content": {
+      "pl": "To tylko wywrotowcy, którzy śmieli dobyć miecza przeciwko nowemu panu Hongyuan.",
+      "kr_sha256": "ab8567aca9b84ee3d3f8c92177ab973aac6be81b3be05e88cdc4ec1cd63c09e7",
+      "en_sha256": "efc6c8f3fed7b393e65efeb1da9ae46b0862d4d97dbf615986099db10a93e05f"
+    },
+    "dataList[id=123].content": {
+      "pl": "…Czyli rozprawa z nimi już się zaczęła.",
+      "kr_sha256": "683e570849ed0d69e51b1652b9042b01101ac1b02831d29aec7be51eee682af1",
+      "en_sha256": "2b9ac8c9639e5c117c09b8cee1fe24fd0e6ff58b2f85e3987f94152324de167b"
+    },
+    "dataList[id=124].content": {
+      "pl": "<i>Godzina Psa, trzydzieści dwie godziny od rozpoczęcia próby na głowę rodu.</i>",
+      "kr_sha256": "c32b45e54c402f97f1ef409576c5f0a74aaddb3ed6f7ac2dc0b768f71e3c133e",
+      "en_sha256": "c9064776bd40cf82ad159aa1216669ca773bc70541dcfcb9351cda1b2fe772ca"
+    },
+    "dataList[id=125].content": {
+      "pl": "Indygowa Gwardia Jia, gotowa na śmierć, zatarasowała wszystkie drogi wiodące ze świątyni Tiekan do zarządu, lecz…",
+      "kr_sha256": "c0843a09131e7584dc7fc86555b61dc804db27862c39e3309b50290a1c4d01cf",
+      "en_sha256": "cd0208e743039136f3c3d2fc51de8064f946854b0a6ecfb3a8bd947567acd698"
+    },
+    "dataList[id=126].content": {
+      "pl": "…zanim minęła godzina Psa, w pień wybiły ją Heishou, które opanowały wszystkie zakątki Daguanyuan.",
+      "kr_sha256": "e0d4468bdb701e17a6d50cecd8e162287e47d5ef10abd7a0b2e10d274eb8705e",
+      "en_sha256": "cd2bb766de95d908f7bf79a627e04fe15be41eb0c08fef41ebdb1df7790acd61"
+    },
+    "dataList[id=127].content": {
+      "pl": "Następnie Jia Baoyu siłą poskromił cztery wielkie rody i zarząd… Ach. Dalej nie trzeba czytać.",
+      "kr_sha256": "36e0f66e5ab0b95da104766a613e68a22b00580ad6497d1296984b0c5a850cdd",
+      "en_sha256": "dfa5ce44b816c88651637687bc91aef4644680115b15ab767ccca0b7d2577ac4"
+    },
+    "dataList[id=128].content": {
+      "pl": "Pewnie spadły już też głowy tych, którzy knuli coś tak niedorzecznego jak prawo do wotum nieufności, więc na tym skończmy zabawę.",
+      "kr_sha256": "cc96bcee4b622c6c74415e3bb84048e84480946c9d6546f102bb4b739e9891c3",
+      "en_sha256": "3c28e06eb43962d881054a375189229252254c3f21ad1c7a25fb90e4e20316b3"
+    },
+    "dataList[id=129].content": {
+      "pl": "Ci, którzy niegdyś beztrosko hulali na wyżynach Hongyuan… teraz nie śmieli podnieść głów.",
+      "kr_sha256": "426b4e80509430740c9357fd35d48a4683c31a12e8f8047fa8ffa1979cef9182",
+      "en_sha256": "675cd803ca20e13a7c6d2f410f601e6b95b014baadd5f4d91f5b19457b140f93"
+    },
+    "dataList[id=12].content": {
+      "pl": "Zaiste, morze zamienia się w morwowe pola. Odwieczne niegodziwe obyczaje, zakorzenione w Hongyuan, porywa nurt czarnych bestii.",
+      "kr_sha256": "3cf9933b00fe47a2f2f80b983c615c8306edb25f1cfccda97bc5306e7268cad3",
+      "en_sha256": "3feb9e9268ba706ef29e7ba42e3ca9c098fd9761776558e38a12d002a7dadc60"
+    },
+    "dataList[id=130].content": {
+      "pl": "Nowy pan Hongyuan spoglądał z góry na ich pochylone karki.",
+      "kr_sha256": "81e4ff0b8df7def3aa9ff1ea4fedae12306a1be07d5adf034ab4d3d3e7394740",
+      "en_sha256": "016a60b1cfadf05146b39f8c7ddc01f219cbfbc5e359f78bf20d5d37e8c6a2a0"
+    },
+    "dataList[id=131].content": {
+      "pl": "Gdy rozległ się dzwon wybijający godzinę…",
+      "kr_sha256": "7732ae3ae33782144381b9eb086d53dd89cae31ef16e38b20bbfff2d56cceaf0",
+      "en_sha256": "f5bda7210532ed347e50ce812b88bcb8c4f7b2389da0f01939247ff53a5c5912"
+    },
+    "dataList[id=132].content": {
+      "pl": "…przemówił, a jego głos rozszedł się po całym Hongyuan.",
+      "kr_sha256": "42f49ecf99ae19e64f33acefbec2749521030365fece0d98b27a50ef978fb9f6",
+      "en_sha256": "5fff7246a1bb7c9a5209d3f1ec8dd2af47b4a24163eccbd202d143e0018beb00"
+    },
+    "dataList[id=133].content": {
+      "pl": "Był niski, lecz jego pogłos przenikał do szpiku kości…",
+      "kr_sha256": "4e1accab12b1930779e460b0eb7ff9797c97547bbcffd20026ae3d44c6a78180",
+      "en_sha256": "965ad7b836c2e8737f1821171d90f9e0e28cf5643e729b07cf6488824d5e768c"
+    },
+    "dataList[id=134].content": {
+      "pl": "…więc nie było w Hongyuan nikogo, kto by go nie usłyszał.",
+      "kr_sha256": "1a62ac62fc5b8aaa3a8c6fb2b46ad00dae0cdee0864811277baf32ab9e5dd981",
+      "en_sha256": "6a2a6c7a410030b6bc804410b2171da432a3d5c04e03793069c9195402ceb9fd"
+    },
+    "dataList[id=135].content": {
+      "pl": "Słuchajcie, mieszkańcy Daguanyuan.",
+      "kr_sha256": "41f419e1d5e3e287a2f144a8573cf18c319b56cbc7b5f1e8f1664d287b122f4d",
+      "en_sha256": "5e4092efe11728364331b360d412e87555194fe480d3ac8cd6f5d3a58b0b3b7a"
+    },
+    "dataList[id=136].content": {
+      "pl": "Jia żyją z kłamstwa, a Wangowie nie znaleźli nawet miejsca, by złożyć głowę.",
+      "kr_sha256": "95e230f5a98885ede07cdd421f07843f34e8fe96b8906aecf0dee7794f7795bc",
+      "en_sha256": "5906c1e0ed2b0f4d81db0f019fed4f6e3bb13abe9a3a09a09f4477676d514ad5"
+    },
+    "dataList[id=137].content": {
+      "pl": "Nawet w urodzajny rok Xue zajęci są gonieniem za złotem, a Shi nie witają przyjaźnie żadne komnaty, choćby przeszli dziesięć kroków.",
+      "kr_sha256": "28db106bcff1e9e04746f57eb8abd5afc8bc56c20892f0995e03d99a21e4dce4",
+      "en_sha256": "7c9ffa6d45d9025910145cfe62e0cb5b8cad54fc1318af98b791cb8225ee999d"
+    },
+    "dataList[id=138].content": {
+      "pl": "Cztery wielkie rody dotknął upadek. Po drodze, którą kroczyła historia Hongyuan, zostały tylko plamy krwi.",
+      "kr_sha256": "c3373e7ca6764d56603541034bb496f1fb23816799302451935ea65f0a3ecabf",
+      "en_sha256": "f50c9572b6ccaf30a352d24a3b33c34602ef987d399e21c4d12d360f9f4055f4"
+    },
+    "dataList[id=139].content": {
+      "pl": "Dlatego Hongyuan nie będzie już miało głowy rodu.",
+      "kr_sha256": "e7e6cc7c638c153fa52675e24374367de4fb6b9189fcc22792492be8bb016654",
+      "en_sha256": "8526f26f268322f5a402d4a803cbfc172841af91984d3a93b708465029326abe"
+    },
+    "dataList[id=13].content": {
+      "pl": "Klejnot Daguanyuan, Jia Baoyu.",
+      "kr_sha256": "830c8802f3322776be7f1734d8b2e1177fef1ce515662ea9c486f5cd1d418fe1",
+      "en_sha256": "b53629e441d27f24e32f0a596008315e96e9befc080b841d2cc07957483994b9"
+    },
+    "dataList[id=140].content": {
+      "pl": "Ma jednak jednego pana, a ten potrzebuje nowego, godnego go miana.",
+      "kr_sha256": "1be5a72c305fba2844bc55bb3bc4fd928a9ee064162d8bd9416755912f2d1f10",
+      "en_sha256": "f6696b495fd81f098c00118ec47cb0fb452f1474bed902d064c451dae419b188"
+    },
+    "dataList[id=141].content": {
+      "pl": "Władca.",
+      "kr_sha256": "db4d62a3202f6a3b9a802fa624c12b586ec6e4f037c1fcdde1c6a19d8163dcf6",
+      "en_sha256": "35d675e87965bf5db5c9167261f704999dc721e251570184921caeebeb62df24"
+    },
+    "dataList[id=142].content": {
+      "pl": "Odtąd macie mnie nazywać Władcą Hong Lu.",
+      "kr_sha256": "ab889f8b3b6be42bec6992716703596c68bdd5013996ccf839815fed6bbf84aa",
+      "en_sha256": "62d743cde0fdeb1c601f164302f4e39f1d94af6eac3d8b134d1801a4f4a6fa58"
+    },
+    "dataList[id=143].content": {
+      "pl": "…",
+      "kr_sha256": "b4935894c8ce16bde67bbffc672428b1533c4f1e1e8b1ce21a2933183db6bfa5",
+      "en_sha256": "b4935894c8ce16bde67bbffc672428b1533c4f1e1e8b1ce21a2933183db6bfa5"
+    },
+    "dataList[id=144].content": {
+      "pl": "…",
+      "kr_sha256": "b4935894c8ce16bde67bbffc672428b1533c4f1e1e8b1ce21a2933183db6bfa5",
+      "en_sha256": "b4935894c8ce16bde67bbffc672428b1533c4f1e1e8b1ce21a2933183db6bfa5"
+    },
+    "dataList[id=145].content": {
+      "pl": ".",
+      "kr_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
+      "en_sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+    },
+    "dataList[id=146].content": {
+      "pl": "Choć przelano już morze krwi, ziemię Hongyuan o świcie zawsze pokrywała czerwona rosa.",
+      "kr_sha256": "5fe202cbfde05e080921c346fbd5e14c35c45db6cde8b7066a98ef9e3e3432d0",
+      "en_sha256": "4234feb6c5d06336b48ef8cfc55a740034c1557ca3faf9f4409bd9a6f439310d"
+    },
+    "dataList[id=147].content": {
+      "pl": "Władca nie wybaczał nikomu, kto śmiał mówić o własnym zysku.",
+      "kr_sha256": "d7e469da8fc991c8c7d9ef520149b3e11bacd02e587943cf48663aae22be9bc8",
+      "en_sha256": "348bd3245b8391d43981f82022fc0743d86c3c0625093f4f37a697b75c78550d"
+    },
+    "dataList[id=148].content": {
+      "pl": "W miarę jak mijały lata i zachodziły księżyce, tabliczki z nazwami Daguanyuan znikały jedna po drugiej…",
+      "kr_sha256": "a868cfbf7cf56a5f8b81ea357161ea07ae9ea72a2defd4a419b56b511d41e023",
+      "en_sha256": "7f5fabf94b47c65a2ed3d18267fbaabbde72337b797a369aeb0133e5ca4c98b7"
+    },
+    "dataList[id=149].content": {
+      "pl": "Noce w Daguanyuan wciąż były jasne, lecz cienie ludzi wyblakły.",
+      "kr_sha256": "20a4cd9b5bf70f5cd7ab63011876e2e2d51e46afac0c7eff455cce7abde824f7",
+      "en_sha256": "444464b89efcc6de8f9c497fbf5cf75741559e07a6fbba0739c76cc9841aff01"
+    },
+    "dataList[id=14].content": {
+      "pl": "Z jego twarzy znikła dawna pogodna łagodność, a na Daguanyuan spoczywa spojrzenie chłodne jak poranna rosa.",
+      "kr_sha256": "79ccdd884300330d73b16a20476a4b35b23c4a78b6ee3d97063e97bfc76b7fc9",
+      "en_sha256": "2f8b42cc33c791470262aa52dd9b08289ea0c56ec00c55a10419bc3cb843f64c"
+    },
+    "dataList[id=150].content": {
+      "pl": "Drogę, którą przeszedł Władca, wypełniał odór krwi, toteż niektórzy gardzili nim jako okrutnym tyranem.",
+      "kr_sha256": "79d6bd3b2f80d90f5cb1f2652b1c16d8499a1cd35b1aeafcf3e66232fbd9367d",
+      "en_sha256": "c841719963e92d62c0bf14d27d0e7e29c908c9767eb08f3facf202f3afc30254"
+    },
+    "dataList[id=151].content": {
+      "pl": "A jednak to dlatego, że przelano tyle krwi, wreszcie wstał świt.",
+      "kr_sha256": "d40c083dce84765fbfbe11f468b1c0feac51be7105aba3136fa05c45e025e9f1",
+      "en_sha256": "e29b0ad9825137638737864b8746edd2edcab75d6ac8f29fb1318b4a3baf0675"
+    },
+    "dataList[id=152].content": {
+      "pl": "Władca nie odtrącał tych, którzy mówili prawdę, a tym, którzy szczerze mu doradzali, nadawał godne urzędy.",
+      "kr_sha256": "d34056eef6a7350e3684a4e710b38bca7248b1ffa1a0fcecedee9a72fb98adc2",
+      "en_sha256": "d40565c2d586322bc3cc3d5c803c735f8fc275ebafe38ca25cda884ad472d90c"
+    },
+    "dataList[id=153].content": {
+      "pl": "Uliczki były ciche, lecz nie zimne…",
+      "kr_sha256": "51d1f3fd5d16843566f6376c19ad73e86ece2b22ace9115ce3d9326536b37b97",
+      "en_sha256": "6bba488062bf484d49c045cf9ebd4955164fd90929fcf93a6f6afa4e6366fb5c"
+    },
+    "dataList[id=154].content": {
+      "pl": "…a śmiech dzieci krążył echem w gęstym lesie budynków.",
+      "kr_sha256": "dcd0d23e55de2f293b2c4009d40ddb3b6f2732e1c8d65ee3b8d36fd091476667",
+      "en_sha256": "ab4511a96b5187c079afebf47683b4d74dd7f0d2fdbe9bcff88008c618d9602b"
+    },
+    "dataList[id=155].content": {
+      "pl": "Dlatego, że drogę Władcy wypełniały wyłącznie świetliste rządy, niektórzy sławili go jako miłosiernego, mądrego monarchę.",
+      "kr_sha256": "7ff673e44f5bc3a398b3a7aa0d07729e2a6d622c4be03ab9a58b35d53e4d3b82",
+      "en_sha256": "3d5cb785953205ce792db62157b8763223af5c4b9da4f85abee5795c9d7630fc"
+    },
+    "dataList[id=156].content": {
+      "pl": "Władca Hongyuan. Hong Lu.",
+      "kr_sha256": "202825f9c8ccfa303900c139029e77ff6527e212ad6aa8e5d7271dbfdb17979f",
+      "en_sha256": "643bbeb0a9878ece7b8a6f01808de7167cee8ee88a99a11ebd779060377b9300"
+    },
+    "dataList[id=157].content": {
+      "pl": "Choćby jego dokonania porwał i rozmył mętny nurt Miasta,",
+      "kr_sha256": "e84b4a38f90901f742d6d9b706e08abf127e0339544c91158e16e9a685277536",
+      "en_sha256": "0d333dfd5ae57067c329f2b7d3c0e4e24dab2ead461886ee6bea5a2b90037de1"
+    },
+    "dataList[id=158].content": {
+      "pl": "to, co wydarzyło się w Hongyuan za jego krótkiego żywota, było jak sen.",
+      "kr_sha256": "f4c51a6cd404f8e693caa1d109991283b17b4483d42bfd068608661a3206a237",
+      "en_sha256": "3219306f405e72a352925e1ed4b8d61fd10c2bbe54613127bf329756cb316e2f"
+    },
+    "dataList[id=159].content": {
+      "pl": "Dlatego, zgodnie z rozkazem Władcy, zmieniam tytuł kroniki, zwanej dotąd Kroniką Prawowitej Sukcesji.",
+      "kr_sha256": "ef8933617ba90963debc93847662f3a7e80ac8e75ff1b16c133c9ab1066fe44e",
+      "en_sha256": "61ea818c84a5541136f4139531c78f7deff86ce4b9801f706c5ee5c6fd74e572"
+    },
+    "dataList[id=15].content": {
+      "pl": "Wszyscy na wyścigi bijecie czołem o ziemię, a ty, jak widzę, zajęty jesteś pędzlem.",
+      "kr_sha256": "fb862eb5ba430c81ad531af39e5d70dd492220a121eacf4e8aa9deab2a8b0602",
+      "en_sha256": "d3da5dac586ee7a7b49c3dfb57e8e641af22067d17b19a25d059f69aeb608ef6"
+    },
+    "dataList[id=160].content": {
+      "pl": "Odtąd nosi ona tytuł: Sen o Czerwonej Rosie.",
+      "kr_sha256": "f7e59bc39691b2c8c8a26b6f7c52ff5f6e4fa311d619d5e0a88f85ae2064c765",
+      "en_sha256": "3c08affd0f4a4ae85e701e88b09c39a870cb7436c65c4801014537face7f35bb"
+    },
+    "dataList[id=164].content": {
+      "pl": "Skoro zasiadłeś już na tronie, Najjaśniejszy Panie, pora odetchnąć i zadbać o swoje dostojne zdrowie.",
+      "kr_sha256": "dd664eb14f5c21a47773623e8df61f3d028a4e59111fc4386418cf9e544b33af",
+      "en_sha256": "92c6616583401f19f6188eb517960dd0b3c6d526aaad9c2dad2aabd1cd2225fd"
+    },
+    "dataList[id=165].content": {
+      "pl": "To brzmi jak sen. Skoro zasiadłem na tym miejscu… skąd miałbym na to wziąć czas?",
+      "kr_sha256": "0743036ed763c2b40c763e636e328358f4c17dd98cd5422865fec8803f8fd8be",
+      "en_sha256": "5d8c085a25ac1275dbc67e3deccda8803529b981446e5cbec30f0654ba725e3d"
+    },
+    "dataList[id=166].content": {
+      "pl": "Dobrze wykorzystałem to, czego się nauczyłem, więc teraz pora poprosić o nową naukę.",
+      "kr_sha256": "708b37f928acd785209ee35786fd3b928eabd2453d339fbe1471b98b0e23c965",
+      "en_sha256": "fd63af4e23cddf1b5b5e3f6817a07fb938d8e8d1d4079f589145e08bda6cdff5"
+    },
+    "dataList[id=167].content": {
+      "pl": "…Shin i Mang. A także mistyka.",
+      "kr_sha256": "712508626be3b8e06892db5ea74b1e118f9afe9f824fdf12fb8fba96e619b026",
+      "en_sha256": "17bef8400e87dc3f8d2a0e3ae436b8ccde80cbcb9631f4d0b6db88484cbb3228"
+    },
+    "dataList[id=168].content": {
+      "pl": "Sprowadź przede mnie tych, którzy potrafią nimi władać.",
+      "kr_sha256": "46e6cf7b119a3a7d325d811ed13ac599efd9bed2da6d73c42e2919c50db49d2e",
+      "en_sha256": "13224121aa0f8f1087234a696fe7794d2db10729fdb059abf666af34e48aeb4b"
+    },
+    "dataList[id=169].content": {
+      "pl": "Czy to znaczy…",
+      "kr_sha256": "2afed2d3d93a656d5bd70e4c0c92142ea85868bdb572d81e8de2e82dd38c8ce6",
+      "en_sha256": "76e106315f2c9bd573f4c65f6992b9b00baba3c23b3ea289f6c6aa0880037840"
+    },
+    "dataList[id=16].content": {
+      "pl": "W Hongyuan wydarzyło się coś wielkiego. Choć nie sposób przepowiedzieć, czy wyjdzie to na dobre, czy na złe, należy spisać kronikę, by przekazać wszystko wiernie.",
+      "kr_sha256": "2745abd8326aa1b9047131a7f0df2f7195ff891eb5a8c02c03cdd026fd026aac",
+      "en_sha256": "dd5eb11aa2f0b39bcc5c6bacae4b2efa5baf9812e239670814602d81593cec05"
+    },
+    "dataList[id=170].content": {
+      "pl": "Przygotuję wojnę Skrzydeł.",
+      "kr_sha256": "3df0ee81660b5c34de1aca1e7b55b87b19f715133f68bc6f163ac039a7c5f3dc",
+      "en_sha256": "38cdaba7102e564a5357ad3e02358c40b66d06592f45eaf63c632c6ed1d0a572"
+    },
+    "dataList[id=17].content": {
+      "pl": "Na tę odpowiedź ten, który zasiadał na najwyższym tronie Hongyuan, rzekł:",
+      "kr_sha256": "1f644222f07f7fa98cd354c1e1d841676e4e51380982b421fb4a79851d735324",
+      "en_sha256": "20f48ab6db962e2daa24e55a286478429501af0868c61093c9911931a8b31495"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nie zląkłeś się zamętu i od świątyni Tiekan dreptałeś za mną krok w krok, wypełniając swoją powinność. Niech więc twoja kronika nosi miano Kroniki Prawowitej Sukcesji.",
+      "kr_sha256": "c68ffe35ede8b30923322ee86401986f79f70e1b447201ec5cbda53f3225ebbd",
+      "en_sha256": "c94cd15991749e3f89e961ebcb955923145cb656fb64fa7b9db6c84518bf3238"
+    },
+    "dataList[id=19].content": {
+      "pl": "Tak się stanie.",
+      "kr_sha256": "b178b2b134e6f78340e7342c74b1fb314db86df50e47fb43e3fadbe8ba16d69f",
+      "en_sha256": "e322d0a846532cc0c108b10080814d79628532f39f752ee84e2159f1cbf83872"
+    },
+    "dataList[id=1].content": {
+      "pl": "<i><color=#5bffde>któż wysłucha czczych słów?</i></color>",
+      "kr_sha256": "ca0f49d6f04b465ab73255fdba357ce925e33ed6eb28f1f3b57c8f2761dbdfb7",
+      "en_sha256": "e0300dde769d43a4c011617ef8c26025d0401d89d4c971afb10872c7677854a7"
+    },
+    "dataList[id=20].content": {
+      "pl": "Twoje zuchwalstwo wybaczam, bo służy ono Hongyuan, ale jestem ciekaw, co zawiera.",
+      "kr_sha256": "264c10e76256dccb929a997f238b1486f9dcbdc720607d2b311a561f00eefbc1",
+      "en_sha256": "1e1a9f8d0f4473240b3d000e51fa35453c9d215d98b8155f6e91dc323252ff47"
+    },
+    "dataList[id=21].content": {
+      "pl": "Przynieś ją. Nie każę ci poprawiać tego, co napisałeś.",
+      "kr_sha256": "88f69e069157de89cb1d6329c4460625bbd32facebc61bb4ba70b825455d4fc9",
+      "en_sha256": "7327dc53785998c4d81c83408752f7e2b87b6194b948d1225e0fbd27c7b3f445"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Tak, panie.",
+      "kr_sha256": "da5bf484f5d576935f71c61738c10ab4a33a0c56be32b0c5561b5bf33558af7b",
+      "en_sha256": "43612fabd430268cc5d815872d5887abf94c5f7426b3506af02ed8d593d8dfaa"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Bracie Baoyu?",
+      "kr_sha256": "5020e00eb91f95a4ec1be187c77d998526df28dc9c2ed13d07d64829df5248ee",
+      "en_sha256": "6545c11cc1e949bbb4b53470039ec44250ee3c5158f045daf39e86b04925394b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Mam… szczęście… Ledwie się ocknęłam… a już widzę… uroczy klejnot… Daguanyuan.",
+      "kr_sha256": "7f9f7a6c93584fba9ea25298e3e0731ece00ef16adcc9b6a966b2fbbe255cf44",
+      "en_sha256": "1e41fa6ae8a6d3674dc31fb87bac7d28dcabd4b6ba616176f251cb2109ceb1d6"
     },
     "dataList[id=25].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=26].content": {
+      "pl": "Ten plugawy robak skalał nawet słowa i wolę mojej siostry.",
+      "kr_sha256": "167a6a9a5cd61a7c17ff5fc823e02968e8d8d48878b903d38b6bbbb20f73fb15",
+      "en_sha256": "19547a7c0984808bd3adad02f0871f6e443b2d2ed008768be72dfa8b9f1ec235"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ja… stałam się jednym…",
+      "kr_sha256": "20c7842ac4df87860b1d93fb78a2994526b57ec1b29b44e5b56299c2b21fc1d6",
+      "en_sha256": "1d9d0fbf076ad783f4c87d7215b52c954c93b50edd3b2aba7386c394d6823c87"
+    },
+    "dataList[id=28].content": {
+      "pl": "…z historią Hongyuan… Kh…",
+      "kr_sha256": "2b9d830f3f6ad6b19c02f15c42799c037775705c3012339a5e3e38d3748d29f5",
+      "en_sha256": "d16162e8dfe6d989e027ce446f7e533160756cb258c2251af4d3f4f33df96a4f"
+    },
+    "dataList[id=29].content": {
+      "pl": "Powiadają, że wiosenne widoki są ulotne.",
+      "kr_sha256": "42efdcdc1c6b84049bdab667d86ddcf1ce1292de2ae38689237eb8928140fffa",
+      "en_sha256": "0240967d46db0b6da3def7167b9419918fa1271c4fa293ef5171153573f286d6"
+    },
+    "dataList[id=2].content": {
+      "pl": "<i><color=#5bffde>Sen bowiem od początku był tylko jeden.</i></color>",
+      "kr_sha256": "a5f58b20d4074c880b89d535979fcfe012fba22f21a4fb10f5a35f882d725b28",
+      "en_sha256": "62a04cb9886c80f3f57e46d744c48014eb3c7d1c8757290dca11ea58bf0fa6ed"
+    },
+    "dataList[id=30].content": {
+      "pl": "Zaiste, kwiaty kwitną i więdną w marności.",
+      "kr_sha256": "a6c87306471c7997af381b09d74e5e982b67046e54295bff94c08b8d3c0bef88",
+      "en_sha256": "b7a6ee8010d0fd42f3d0a32a65e6f4092ee2c0a73849c2cdc61ee16fac975266"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ishmael z rodu Jia, która miała objąć godność głowy rodu, wyzionęła ducha.",
+      "kr_sha256": "992f83f47ca4f0b27bcb15de14eea42935666f480f97eab0cdf525319cb6f0ae",
+      "en_sha256": "90e90a201039ad7f9a11f5d54006272e9c4eb2efb7f1f28120d0026467f14226"
+    },
+    "dataList[id=32].content": {
+      "pl": "Stało się to w godzinę po tym, jak Baoyu z rodu Jia wyruszył do świątyni Tiekan w towarzystwie jedynie Przodownika Gałęzi Mao.",
+      "kr_sha256": "31f7c9a07c2570518d55c97b85fa2feff7a8f3e62b543c3d960855565818f717",
+      "en_sha256": "3969cb2a0669e46ec94966cfd2257a688bbc5d57ef48285e113da23a283801ec"
+    },
+    "dataList[id=33].content": {
+      "pl": "<i>Licząc dni i noce, dwadzieścia trzy godziny po ogłoszeniu sukcesji głowy rodu.</i>",
+      "kr_sha256": "2f53d55afc56edf3b1403ed02c75bb9d143866fefbd6598ef79e2f2f137e0369",
+      "en_sha256": "2dc6470e22146a36ab55662db9c8a1db048a3baf5c621972846d23301ce4333a"
+    },
+    "dataList[id=34].content": {
+      "pl": "Dobrze, że udało się z tym skończyć, nim całkiem się zespolili.",
+      "kr_sha256": "55d55a07d2048a1f21f74370eb03549fadd478b2ba9cd54c6af33cefbff1de40",
+      "en_sha256": "d6940170d2475a9561df2b638f0ffae2eef2bc3addf6800c1f1c9ee0154b9d42"
+    },
+    "dataList[id=35].content": {
+      "pl": "Nieśmiertelnego Robaka, którego odzyskaliśmy, choćby za późno, poćwiartujcie najdokładniej, jak się da, i wydobądźcie z niego wszystkie informacje. Jakichkolwiek metod użyjecie, nie będę o nic pytał.",
+      "kr_sha256": "a382525ea4da34e5af2a602e0abdd1ec047a6279d5e49b8c264e63db254960ff",
+      "en_sha256": "d69e84bedb7f2ad8148d7c55b24a19244bace808c40ea95834ad95bb676a31ad"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wedle twej woli.",
+      "kr_sha256": "05a4646d842797a5a100fcf4efe68ddff4d4857a113f3129da930595bce708a0",
+      "en_sha256": "111b00e407aa97821ce74aeb088e371a5abb301c3004cb9bd1c5f2c5c43da744"
+    },
+    "dataList[id=37].content": {
+      "pl": "Jednak…",
+      "kr_sha256": "699a6e734601d551933fd6fbb9fbf3f55679ea4bbba25572f3c1370f92d38bc0",
+      "en_sha256": "e8afb3213abbd234d26c4b462faef7415f23df30a928f479a6b186b3a7858040"
+    },
+    "dataList[id=38].content": {
+      "pl": "…co zamierzasz zrobić z tymi w środku?",
+      "kr_sha256": "2ef7258d14e33ce148c1da7df1b0386257d040ba12f79834be024d055503dd16",
+      "en_sha256": "f03765c78381bbe65a5302f15e81f4ccef494025da31bc23118ff5470f7600b8"
+    },
+    "dataList[id=39].content": {
+      "pl": "Kto odda Hongyuan wielkie zasługi, ten pozna prawo nieśmiertelności i wzniesie się w niebiańskie wyżyny.",
+      "kr_sha256": "cb8d826556a0f6226f96eed6a0670b4d9c5636043b818ecabbe6fecd1618725f",
+      "en_sha256": "e1bea753d51b35afd9dc6f05aff8a86c05b779f37a96897de128db3f0c0b5dd5"
+    },
+    "dataList[id=3].content": {
+      "pl": "<i><color=#5bffde>Głupcy,</i></color>",
+      "kr_sha256": "57176eaa845e523f99d5dc4999a3e75bf44902899993423ce0733571ff5af04b",
+      "en_sha256": "b9dc51cf3af042e60bedc2eb958ab7e73b2448907d29182b483e08b9469d8e84"
+    },
+    "dataList[id=40].content": {
+      "pl": "Tę pieśń o Niebiańskich Starszych każdy mieszkaniec Daguanyuan słyszał choć raz w życiu.",
+      "kr_sha256": "bb020b683e70dcad3f7621e2827390fdb62fa23ffacc93f881018ec1ccbefddd",
+      "en_sha256": "45f6da417a6843eebb80a1d96181189793bd6ba0c1a04a98cd00fc14a3cbaaa3"
+    },
+    "dataList[id=41].content": {
+      "pl": "Któż więc mógł się spodziewać tego upiornego widoku w świątyni Tiekan?",
+      "kr_sha256": "dae26c2e75a7b76a3e17ca6a1a9df7d5a440e0713bbbc8aa1f44d9924e9f1b70",
+      "en_sha256": "8597b6e99ad7987c6909e7d446afe3bb4d54fd2c89119197abbda41f18b12e60"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ba-Baoyu…! Cóż to ma znaczyć?! Jak mogłeś, właśnie ty?!",
+      "kr_sha256": "58e747039c0b886f75f3940e2c22fae05d6a92a4dd1cd6b7a767940feedbffbe",
+      "en_sha256": "76839ec82b588abccb496a4d5e6b8759942856bb305a059e79f83502d3f87ad8"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ich kształty przeistoczyły się w coś upiornego, a ziemię zaściełały okruchy ludzkich kości, jakby z lubością pożerali ludzkie mięso.",
+      "kr_sha256": "2e176d6dc1a10596a748d8f839e0d89bcb0994020b2043d5dd0f2cc4b7c8b737",
+      "en_sha256": "648e8d92e7093faca050deddc1c82d6261b69aedbcce3621aded37f8a5b280cf"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ten widok przywodził na myśl zastęp upiorów i straszydeł, cuda, przemoc, zamęt i duchy, o których mędrzec nie chciał mówić.",
+      "kr_sha256": "101368e1720c2688834e5a4e0ec033c7fb512e5be8150f1b58ead43587fd47f9",
+      "en_sha256": "d5e3bd30a8a2055fc7e6b82fac3ade0d8818649be81604d7c22514a551ccb32f"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ha, ha, ha. Ten żart był nawet zabawny, dziadku.",
+      "kr_sha256": "9c4a6282f8991da02cf8e6b14578726c68eca81227326a3165e337c25563741a",
+      "en_sha256": "0500919fa07d1ffb23eb9143a5f67380520338a12b010969cf70d804d4da2463"
+    },
+    "dataList[id=46].content": {
+      "pl": "Robię to właśnie dlatego, że to ja… a nie kto inny, prawda?",
+      "kr_sha256": "37afa4b7a2a43f8e897be60bd788b7c6c21f17ebf61559a81caf82a581ee9860",
+      "en_sha256": "38c28745689bf4814f81da2328666005c97b62044f5f1065500782bf3867f718"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nawet pies z targowiska pamięta, kto go wykarmił! A ten bezwstydny bękart do samego końca…!",
+      "kr_sha256": "7fd36aea3191495c58ad3bf6427317b5addd5e2d87d0571ba737e111c2cc4812",
+      "en_sha256": "8ee65a324764477da3c792a9e903b670766a399d4ba6fbcda38872b7e38c2565"
+    },
+    "dataList[id=48].content": {
+      "pl": "Myślisz, że ujdzie ci na sucho wymachiwanie żelazem w świątyni Tiekan, która jest samą historią Hongyuan?!",
+      "kr_sha256": "a1eb14971225c22c5419090ce4b8412b35c44ad00303a1895bf9e11b6c8becc0",
+      "en_sha256": "c615fd6060434321ccf06f115d610af895a5e8d0affa09798695948ea71d2f22"
+    },
+    "dataList[id=49].content": {
+      "pl": "Niebiański Starszy, niegdyś wielki senior rodu Xue, miotał na Jia Baoyu plugawe obelgi.",
+      "kr_sha256": "159283edbdd602b87b3ec1c7378f4fc401c35564c6eb466e8f92c8b1f727849a",
+      "en_sha256": "c79cbd0fd1f1d5afd9a5f23335ced0fabe7c7bcc4debe8cf0054bd66d874769d"
+    },
+    "dataList[id=4].content": {
+      "pl": "<i><color=#5bffde>nie zastępujcie drogi wznoszącemu się smokowi.</i></color>",
+      "kr_sha256": "02d5bd0535bef52f659612e64b6a0efad0e698ea2af9f40fbf94ea8e42b681c4",
+      "en_sha256": "60c82bd8784d33f0d98bd4eb74dae964a18df3f2cab38c98079c43d3613b33c7"
+    },
+    "dataList[id=50].content": {
+      "pl": "Jia Baoyu jednak bez cienia gniewu spokojnie…",
+      "kr_sha256": "59129eec95faaf65f6ee770201d298d4d04b39b13479da60e5f44cba1d3817ef",
+      "en_sha256": "2175dc913b6da33c5a11d975c10b4f35554a80ac8f096605f3efed2869c318ae"
+    },
+    "dataList[id=51].content": {
+      "pl": "Kto statecznie kroczy swoją drogą, temu i takie nieporozumienia się przytrafiają. To niezgodne z faktami.",
+      "kr_sha256": "50138434cbe37148fc908ea6f5aa47479618f0c3f0b072e4f4493a4cbd371908",
+      "en_sha256": "81a12156fbe6e4f95beeb6a43beec9e618881b7b8fab817bfb95c80a917550df"
+    },
+    "dataList[id=52].content": {
+      "pl": "To prawda, że puściłem te szpetne obelgi mimo uszu, ale pusty oczodół nie przestawał piec i ziębić.",
+      "kr_sha256": "4afea0b43dfd8444bfeefd22b803771192ee35d2e574a0771b1b8afd0d667f3c",
+      "en_sha256": "c0f4ae0da15be79f25a2a8be27a0bdd00a5e84f6a644ba1d5d3c711e3afb1f85"
+    },
     "dataList[id=53].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=54].content": {
+      "pl": "Dość. Nie musisz wstawać. Kronika często bywa prawdziwa, a mimo to niezgodna z faktami.",
+      "kr_sha256": "670d295e17a54bd476435ac2bd17ed3b2f4d34de396e47244ebe500f93994be2",
+      "en_sha256": "46820832e758dd953db0d7231a4e91a65ffa744c5a176c3e6c6b6fba8417fe65"
+    },
+    "dataList[id=55].content": {
+      "pl": "Nowy pan Hongyuan zamknął oko i bez słowa pogrążył się w głębokiej zadumie.",
+      "kr_sha256": "e77ed334d4cb844291c510ab6aa510d9d9d683fff184ef1a6c33d2e0c1a900a6",
+      "en_sha256": "f619fd2b03b6d4f4a7e4043fad027f2d2245af84c6380ec43a54f98dad381369"
+    },
+    "dataList[id=56].content": {
+      "pl": "Gładził podbródek, ważąc myśli, i odezwał się znowu dopiero po czasie, w jakim można wypić filiżankę herbaty.",
+      "kr_sha256": "825778913c1572cec4986c7b2b8b4bdef19945f1ce37ac84845888fbdfdc2a1a",
+      "en_sha256": "a490b04c3fd89e7469a9d9491392c7e47945559d133461a146d346230dafad31"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ty, który leżysz tam twarzą do ziemi. Wyrecytuj, jak zginął ród Kong.",
+      "kr_sha256": "286ad801b5ece0cd2997b5cfec8ef3276dbc232f73a340075421c7d4757a13e2",
+      "en_sha256": "f1ae55afd3a9d1bfa5a9c36d81e87a65995f32379f481c4af866be8b603d6e20"
+    },
+    "dataList[id=58].content": {
+      "pl": "R-ród Kong z chciwości nie przestrzegał praw Hongyuan…",
+      "kr_sha256": "6c9d8189626f24e13643639a3b0b5676f5d83f6a7938d2ddcddff7ccfca7ef64",
+      "en_sha256": "6558cdfd903b41c81980fc2ff888a09dd9463a3b6263d14133de3c4b6c523302"
+    },
+    "dataList[id=59].content": {
+      "pl": "…a jego wina była tak bezmierna, że go wytępiono, czyż nie, panie?",
+      "kr_sha256": "4871e437ab403a83055372c4ab75da2f7df2bfe9fac191445c31f5183f3cd4f2",
+      "en_sha256": "6ea4380bb3574a811b03e6bc1b294b2976490f35ad2986007020e0382e606925"
+    },
+    "dataList[id=5].content": {
+      "pl": "<i>Minęły pięćdziesiąt dwie godziny, odkąd ogłoszono w Daguanyuan sukcesję głowy rodu.</i>",
+      "kr_sha256": "393ab20a3aed41124faceea1e62f882016d985cec1fe70105b18f59183475f70",
+      "en_sha256": "edc313f266a96ae376beefa9c500f7647dffca95a8148fb8fc031e23bb33fb47"
+    },
+    "dataList[id=60].content": {
+      "pl": "Hm, hm. Patrzcie. Wyrecytował kronikę, a i tak wyszedł na kłamcę.",
+      "kr_sha256": "42d9843301756fc0edb016a342d9b4bb6f0a813f510f79fc9e959b5675545d73",
+      "en_sha256": "a258aec7448dd1e49bfd60c2f61de0d90aea9a286f8a4f81760b637386c84296"
+    },
+    "dataList[id=61].content": {
+      "pl": "Lecz przywrócenie czci rodowi Kong nie przyniesie jeszcze Hongyuan pożytku.",
+      "kr_sha256": "37f39309c9859f148c74b938a2e01947884d5a81c4b872645905594c1f65c8fc",
+      "en_sha256": "8106cfaf8f80136beed8c8cecd6229c1baa8d8f3f323959df18b6105ee7be23d"
+    },
+    "dataList[id=62].content": {
+      "pl": "Czytaj dalej.",
+      "kr_sha256": "bc09cbb685a17377cd91261c7415fb9fbda18eb1cf1ad75ed30bf6479d9ea64f",
+      "en_sha256": "6d10bb5f9d1f758e6d605b82f88f11222fa794f18793f3e9536243a66df9ac96"
+    },
+    "dataList[id=63].content": {
+      "pl": "Jak śmiesz sprzeciwiać się woli wielkich przodków Hongyuan… Ile to łask, cennych jak nefryt, ci daliśmy…!",
+      "kr_sha256": "df58430daa98c7e2fcf4f82546b1c2337c59b24fd70c1842faae6825b26d706f",
+      "en_sha256": "ec8a80a6210950b7efcdff16dc3fdbbbde196a002797bca0844b7140f1dfffbb"
+    },
+    "dataList[id=64].content": {
+      "pl": "Och… Nazywasz teraz łaską to, co we mnie włożyliście, by zaspokoić swoją marną uciechę?",
+      "kr_sha256": "8ec757b87590b6526e776da615416b5dfa97eac31bde307145e942373c0fd338",
+      "en_sha256": "ea81ae38af2d0e25462fd6647c86e6acb0c42c22d59581a518cac29ae4d920b1"
+    },
+    "dataList[id=65].content": {
+      "pl": "W dniu, w którym ginął ród Kong, musiałem patrzeć dla rozrywki Niebiańskich Starszych.",
+      "kr_sha256": "003105556838de92d43cdf76bcb10b250746bb4a7803f16e6354a5c628d9ef82",
+      "en_sha256": "2145400519a66fcf00a67876f339eba23f30906126d86cc05c95db18bd67ee99"
+    },
+    "dataList[id=66].content": {
+      "pl": "Rodziły się czarne kukułki, zadziobywały ludzi na śmierć, kradły gniazda i wpychały w nie jaja… a te rozrywały brzuchy, rodziły się i znów ludzi… Ha, ha, ha!",
+      "kr_sha256": "82991afd545cb24243dbe17bcac6ad2b1a0e330cf0047f533efff8b222479b9c",
+      "en_sha256": "3a6177a336b41a88376bddb00c1effbff1f2538e47d06fa6fcde1842c0fbefdb"
+    },
+    "dataList[id=67].content": {
+      "pl": "Tego ohydnego kręgu, tych krzyków i tej rzezi… nie mogłem dłużej znieść, więc wyłupiłem sobie oko.",
+      "kr_sha256": "00404065e793c3d8da66ac8aad0058946997f9aa71c42b5a7a638cc6ac063490",
+      "en_sha256": "07b36a0065d8a2f41cd524bfdb8b2becfa3638ad5c6eba2eefb49ca3c6b666fd"
+    },
+    "dataList[id=68].content": {
+      "pl": "Bo widok wyryty w pamięci był straszny?",
+      "kr_sha256": "710af1f2a5947919455d738b12eb3b74146d0e823264d863c65b0e1fd5f09418",
+      "en_sha256": "8867585f5cb5eaa2145c724d9b2f2a561eaf72f15280715b7a0070bf843d9e5a"
+    },
+    "dataList[id=69].content": {
+      "pl": "Nie.",
+      "kr_sha256": "d2c923192ea641eaffa6908f73bbbaf7130158071af1778ad98bc4a5b1f09180",
+      "en_sha256": "932d32167d2d997f1f9cf43b268dddabd0b4fbb0114dfaf1f7ffe2d4bc3e0d7c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Krążą sprzeczne wieści, plotki w ogrodzie nie ustają, a godność głowy rodu wciąż pozostaje pusta.",
+      "kr_sha256": "2da31fbd4fd6e043baf58a1d3a70abd3284b641df01407a1e342241d1820cee0",
+      "en_sha256": "676f9b56070c6b8fc5674028e08f8ecbaa5e2b4cec79e7d02da88d35d4be28a2"
+    },
+    "dataList[id=70].content": {
+      "pl": "Wyłupiłem je, bo zbierało mi się na wymioty na myśl, że za tą gałką stare, schorowane robaki Hongyuan rozwierają paszcze… i łakną tego, co widziałem i czułem.",
+      "kr_sha256": "d46b8ade6df04fc5e5a04908f114b085edafdfd20c543a51b3d128096448e70f",
+      "en_sha256": "a6bc3a510c241266cf23f2e73ecf6e6be550268bb334ec79977842a59b1b4d3d"
+    },
+    "dataList[id=71].content": {
+      "pl": "To, co mi daliście, nie miało nic wspólnego z łaską. Jeśli już coś od was dostałem, to wyłącznie klątwę.",
+      "kr_sha256": "32c8663a42aa68a5710cf4d37fde38503ef693260c91f572cafad89696b2c009",
+      "en_sha256": "bbfd062e2f56f58ff1ee1a97a70c4bb3fbdc62045063662dceaea5279075d0fd"
+    },
+    "dataList[id=72].content": {
+      "pl": "D-dziecko…! Nie rozumiesz tej uciechy tylko dlatego, że mało jeszcze przeżyłeś… Z czasem nas zrozumiesz!",
+      "kr_sha256": "c454485dbe0b188909698a9b2b32cc546e8eafc497a51a136e64e148f53f485f",
+      "en_sha256": "ccc1dbcd7ae0519ab6d8764ec07eece644f3271d81a925f53540a8995784e348"
+    },
+    "dataList[id=73].content": {
+      "pl": "A przede wszystkim… czy nie kupowaliśmy ci wszystkiego, czego zapragnąłeś, bo tak cię kochaliśmy?!",
+      "kr_sha256": "538500d36972cd9400c5391d2055c3fc4e7618f96b6f6c1e794f97517f2453e5",
+      "en_sha256": "5eb566f5932b77caaa39322465cb749757e7586ddc50aee3631476afa6b5a7df"
+    },
+    "dataList[id=74].content": {
+      "pl": "Ach… O to chodzi.",
+      "kr_sha256": "5fd1ecffd1811010a21be83c00714a31bc942c12ede7460ef875c10509e51418",
+      "en_sha256": "326910d59fefc254b680e70f8bbe3215221682b1c3145e6a5817dcf4290f4e18"
+    },
+    "dataList[id=75].content": {
+      "pl": "Pamiętam do dziś. Ledwie na tydzień zostawiłem oko w pokoju, a już nie wytrzymaliście i przysłaliście kogoś.",
+      "kr_sha256": "ae185a163adcc79bb9b5aede441a0408450030355353a3d190b802d44db836a2",
+      "en_sha256": "20bd10ec9974585d3ac1464d79cec8d0bd2103bbbe9f97d9a54b37bfcf04898d"
+    },
+    "dataList[id=76].content": {
+      "pl": "Miałem już tego dość, więc zbyłem was, że gdybym miał miliard ahn, mógłbym wyruszyć w podróż z nefrytem… A Fikserzy z Devyat' wysypali przede mną górę złota i kosztowności przysłanych przez Shi Miyin.",
+      "kr_sha256": "22e02cdaeb02b113f974eb87bda0112100635e7748f3f1f4b0235d936bc00ae7",
+      "en_sha256": "a269624edd750214603481e879e16fc9f7118f1bf81b89f0da7cce5bc7690521"
+    },
+    "dataList[id=77].content": {
+      "pl": "Czyż złoto i kosztowności, które mi daliście, nie były po prostu zapłatą w transakcji?",
+      "kr_sha256": "ec7ac47048cc186dcc48ddea88af1e25ad8afe34a6b7609b183ee14e8594ac1a",
+      "en_sha256": "035fd155830cb6118ffed8d976927fba5e717cfba637d376876773d36fbafe5b"
+    },
+    "dataList[id=78].content": {
+      "pl": "Chcieliście, żebym dostarczał wam widowisk i rozpraszał nudę długiego życia… a ja w zamian dostawałem od was złoto i kosztowności.",
+      "kr_sha256": "b7ab535c7c8597541eddcf698c6cc5560d5bf0d07b18c09d7352b5e6a09d0279",
+      "en_sha256": "672d7a9334085db5947f5bcd19ff9db13437d7101e4f9a1c11133465ecede8f1"
+    },
+    "dataList[id=79].content": {
+      "pl": "Czy można sobie wyobrazić bardziej wyrachowany związek? To, co łączyło mnie z wami, starymi upiorami… było tylko transakcją.",
+      "kr_sha256": "677ec327714ce1fb41c229a7ce7263894e0622f92c085d5b14abf16acb79354a",
+      "en_sha256": "28321438616b8327c52d170b5633ae9762466fbec17efd950a2c948aa6c86847"
+    },
+    "dataList[id=7].content": {
+      "pl": "W duszącym zamęcie słychać jedynie wieści, w które trudno uwierzyć.",
+      "kr_sha256": "e76b4ca3cc87da3d8d13d18a4894dffee4ae637692688a55809d157cbdfefefb",
+      "en_sha256": "706424fb0b0e0af0e4cd9972dd446dd37531a6ba5e6b25ce0dcc65d0c75e442f"
+    },
+    "dataList[id=80].content": {
+      "pl": "Dosyć! Ty zepsuty do szpiku… Wyrosłeś na podłego łajdaka! Tak czy inaczej, ten żałosny bunt zaraz się skończy. Świątynię Tiekan otwarto, więc przybędzie tu Indygowa Gwardia Jia!",
+      "kr_sha256": "76e77e74f86f368a090973fd191eb78c4c43bbdae5606255a6cd8ffd421e4646",
+      "en_sha256": "b333bc3d953d0bcedbf606d8b1e7e0368dbde03cb60fe0a1e6a5064c50764413"
+    },
+    "dataList[id=81].content": {
+      "pl": "Indygowa Gwardia Jia to straż strzegąca rodu Jia.",
+      "kr_sha256": "7b462230b88ca8b94053d815369f61c0885dea1d975c965c4a740312611a7d3b",
+      "en_sha256": "1342e674491fdb174ed27f31d44a141a62db2f0544ec7da443c456ed651be911"
+    },
+    "dataList[id=82].content": {
+      "pl": "W przeciwieństwie do Heishou, które idą tam, dokąd szarpnie je wędzidło, ślubowali oni wierność głowie rodu i Daguanyuan.",
+      "kr_sha256": "4b560daa9cbae028b772e776217eaaa8db8f9378d490190cca3cc5fb9d436642",
+      "en_sha256": "4a500df0d0eb553c4122062e085cf987c64c032accdacc4afeb88f9dacd6ab90"
+    },
+    "dataList[id=83].content": {
+      "pl": "Gwardia nie działa w ukryciu, więc wstąpiło do niej wielu słynnych w Hongyuan wojowników…",
+      "kr_sha256": "5f3d2c91a343dcb5a70524025afe437de0ad070fb83f926a75f43f2ddafa28ba",
+      "en_sha256": "68591b79bec76228db2974e6cb197682a1230909dae4d4854719f2f74ebbe187"
+    },
+    "dataList[id=84].content": {
+      "pl": "Niebiańscy Starsi najwyraźniej sądzili, że jeśli te zastępy wyczują niebezpieczeństwo w świątyni Tiekan i nadciągną, będą dla Jia Baoyu wielkim zagrożeniem.",
+      "kr_sha256": "1e2fa30bd7f3f1b11fb12b2bc27644ddeb05b92cb275e6beb346885b9aca6636",
+      "en_sha256": "256dbb466920d2a72c105a343df36dbde008ed880da49a29024a40d7bee84727"
+    },
+    "dataList[id=85].content": {
+      "pl": "Choćbyś obmyślił na zewnątrz nie wiedzieć jakie sztuczki i rozstawił pionki… Hongyuan…",
+      "kr_sha256": "37905a0ddb7c68023e9d17eb3a1734ddec82ae78dbdcea183b31bd7a0fc9defe",
+      "en_sha256": "83ed8f3fbac996fb50ad1d9600032f9897e2bb9cdccb1915f7edaaac761df24f"
+    },
+    "dataList[id=86].content": {
+      "pl": "…Gnijąc w tej ciasnej świątyni, najwidoczniej zdziecinniałeś.",
+      "kr_sha256": "dfe2644042a6389cea8cbc89da7451b6e0e4630b4960a51b4d7ba710d84403af",
+      "en_sha256": "4986530c80572703841eecfcdde965e0ccd2052ea8cb832649d70d07a88fb013"
+    },
+    "dataList[id=87].content": {
+      "pl": "Ishmael nie żyje. Następczyni głowy rodu zgasła. Sukcesja nie doszła do skutku. Bestie skończyły odpoczynek.",
+      "kr_sha256": "a6caccb62ac1ec16875eec0265172167a310fdd5d3ead55b49bf850688a6fd92",
+      "en_sha256": "ba00f1238f3ba00e0a907281d38008fb07455cc6a405aa2ab401915e1ce63d3e"
+    },
+    "dataList[id=88].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=89].content": {
+      "pl": "Mam wszystkie wędzidła, i te, które trzymały rody, i te bestii, które błąkały się bez głowy rodu.",
+      "kr_sha256": "22a94cef2ec7afbc70247aa1fbc741da00a2199919f5d8c3a80898bdfa3254c9",
+      "en_sha256": "33c3e193d6c93c3f59892c627b50995c8e3b64c872ad0df5d332a30cb17df9cf"
+    },
+    "dataList[id=8].content": {
+      "pl": "Cztery wielkie rody rozgromione. Świątynia Tiekan zamknięta.",
+      "kr_sha256": "aacc409e08cf43c8eba43d951195890f46e45d4f0d8e213fe24a33bfe0c31bcf",
+      "en_sha256": "21b5a72e763a5591b0c416a3136cfb95c44c48bac8bbfbedd7ea134156c6d313"
+    },
+    "dataList[id=90].content": {
+      "pl": "…Dwanaście Bestii jest w moim ręku.",
+      "kr_sha256": "a140a925744d5e5cbd5bbd5f1480c94adfe2dddec8263ded6fa7084615580211",
+      "en_sha256": "bae17b70f0800958ba2ffd6344e82bdd7d9ad39cb595a7a4252e46e89e4401cc"
+    },
+    "dataList[id=91].content": {
+      "pl": "Ty… chcesz… powiedzieć… Baoyu, ty! Że trzymasz wszystkie ich wędzidła?",
+      "kr_sha256": "f6a6e9ca3f4e0e3a29a11f847586aedb58203acddf56c8768b30545616c0ad09",
+      "en_sha256": "31d31050b6fde6faba3d68cb3a8fec97b0b89134e978f87409ec4a8261670e3f"
+    },
+    "dataList[id=92].content": {
+      "pl": "N-nie! Jak to możliwe?! Niebiańscy Starsi Heishou… czemuż Jia Baoyu…",
+      "kr_sha256": "87323412f8003ed2e203642ad82c7657624a52eb278a7bd88b73c18b14bc60c5",
+      "en_sha256": "2b24d249ebfb67b875d086744a13d66ef111b4bb93cc299e5c6bc65639beb8fc"
+    },
+    "dataList[id=93].content": {
+      "pl": "Niebiańscy Starsi Heishou, czyli…",
+      "kr_sha256": "fe351d72cee7da65a2299779d4005a0a2b94402ee51d6f610688bd475b1a52a5",
+      "en_sha256": "f777cec9f574d2b74ece7213e6f68e9efcef761b8fe08626afc7eca4bbb46110"
+    },
+    "dataList[id=94].content": {
+      "pl": "…czy chodzi o Przodowników?",
+      "kr_sha256": "ecb36bfd04dd0f70ed587588642ccdaebddc582fedb2b3275d62fc58cb1f0e15",
+      "en_sha256": "2c7e0348b48908243d03f9073c1f220185f8b9a2429e9655aca0e96e519a81e1"
+    },
+    "dataList[id=95].content": {
+      "pl": "Nie. Choćby Przodownicy byli nie wiem jak sprawni, to tylko kilka najsilniejszych osobników w stadzie.",
+      "kr_sha256": "7cc6c497ff4928218653cb6a19991fe0d30bc1e31a8ce2d755c0abe07b373b00",
+      "en_sha256": "0a4e1493f6451895d3ce1c39e2350527e15066aa578c1267fb9ca3188c3b2f65"
+    },
+    "dataList[id=96].content": {
+      "pl": "By siłą objąć pełnię władzy w Hongyuan… potrzebowałem uznania wszystkich dwunastu Niebiańskich Starszych Heishou.",
+      "kr_sha256": "59a2964a4c3ba82e94a04260a55793d8bc5c26fa10ea758668397918d3fc1d9d",
+      "en_sha256": "064414d7488d42f0d6e205bd5788a4f0e240d9a6a93f1526c6d9f23cd7c611c1"
+    },
+    "dataList[id=97].content": {
+      "pl": "Wolałbym przy okazji pożyczyć też prawdziwą siłę każdej z Gałęzi, ale… podobno wysyłają ją tylko na wojnę z obcymi siłami.",
+      "kr_sha256": "a89c1dceb7c566e61ba27b18b27885ae038ebdf16f2eb817e089a8bcea6d6759",
+      "en_sha256": "1992b3362965e7874b4d81d918421a6557bb200ab41a33d92b9ea66265c52452"
+    },
     "dataList[id=98].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=99].content": {
+      "pl": "To informacje poufne. Proszę ich nie zapisywać.",
+      "kr_sha256": "0ce60fb4ef4aa1a5de5d782ae17dc4c0a002c5b2e0469ff1d0f9cb58828b7765",
+      "en_sha256": "5dc255fedfd1032578e728ee015645a12388e2cff03c5df296bbb360eee78e56"
+    },
+    "dataList[id=9].content": {
+      "pl": "Próba na głowę rodu zniesiona. Kwartalna amnestia uchylona.",
+      "kr_sha256": "41f66dda52014ba037e4f4ddb4a4500fe207a6530b5ab6417ef987875f3f9fa8",
+      "en_sha256": "8eec7f1678a18da0fe896e2233d8f2b07e90743ddba8d0d0546e901184f0a996"
     }
   }
 }

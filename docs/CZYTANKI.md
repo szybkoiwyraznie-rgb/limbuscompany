@@ -11,7 +11,7 @@ Decyzja o układzie: [DECYZJE.md](DECYZJE.md) D-07.
 |---|---|---|---|
 | **Fabuła** | `tools/build_reading.py` | jeden plik na rozdział (Prolog, Canto, Intervallo, opowiadania) w kolejności gry | **prototyp** — [`czytanki/fabula_EN`](../czytanki/fabula_EN/00_spis_EN.md), [`czytanki/fabula_KR`](../czytanki/fabula_KR/00_spis_KR.md) (po 36 rozdziałów), [`czytanki/fabula_PL`](../czytanki/fabula_PL/00_spis_PL.md) (PL + fallback EN) |
 | **Plik ID (Identity)** | `tools/build_profiles.py` | jeden plik na Grzesznika: akta, katalog Identity, profile z liczbami, umiejętnościami, pasywkami i kwestiami | **prototyp** — `czytanki/plik_ID_EN`, `czytanki/plik_ID_KR`, `czytanki/plik_ID_PL` (PL + fallback EN) |
-| **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (Przebudzenie/Erozja/warianty sezonowe, statystyki per Uptie, opisy monet), pasywki z wymaganiami, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
+| **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (typ karty, tag — źródło, Przebudzenie / Erozja / Wariant inscenizacyjny / Wymiana umiejętności, statystyki per Uptie, opisy monet), pasywki z wymaganiami i wersją rozszerzoną, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
 | **Historie Grzeszników (ID Stories)** | `tools/build_idstories.py` | jeden plik na Grzesznika: wszystkie Historie Tożsamości (`StoryData/P*`, Teatr Opowieści) jako dialog w układzie fabuły | **prototyp** — `czytanki/historie_ID_PL` (PL + fallback EN, 12 plików + spis) |
 | **Plik META** | `tools/build_meta.py` | elementy spoza głównych grup: Dary E.G.O, Notatki Dantego, piosenki, samouczki… (E-020) | `czytanki/plik_META_PL` (6 plików) |
 | **Deploymenty** | `tools/build_deployments.py` | przeciwnicy etapów: fale i karty jednostek (E-021) | `czytanki/deployment_PL` (32 pliki) |
@@ -59,13 +59,16 @@ The chatter was what finally got me to open my eyes.      ← narracja: zwykły 
 # Limbus Company — Yi Sang: Identity
 ## Zakres i zasady odczytu        ← co znaczą liczby, czego nie ma (E.G.O, bonusy)
 ## Akta więźnia                   ← IntroduceCharacter
-## Katalog Identity               ← tabela: rzadkość, Identity, sezon, grzech, tagi, słowa kluczowe
+## Katalog Identity               ← tabela: rzadkość, Identity, sezon, grzech, słowa kluczowe
 ## Profile
 ### 00 Molar Office Fixer — Yi Sang
-Season 2: Reminiscence [Special Attendance Check Event]  ← przydział w grze (E-121, E-122): Standard / Season N: nazwa [wydarzenie] / Walpurgisnacht - N
+Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności] · Fikserzy, Biuro Trzonowiec
+                                    ← przydział w grze (E-121, E-122, E-128, E-129): Standard /
+                                    Season N: nazwa [wydarzenie] / Walpurgisnacht - N,
+                                    a po „·” tagi Tożsamości (E-131)
 | Parametr | Wartość bazowa |     ← rzadkość, sezon, HP (+za poziom), szybkość per ulepszenie,
                                     poziom obrony, odporności (×0,5 Endured…), progi Stagger,
-                                    grzech wyróżniony, tagi, słowa kluczowe
+                                    grzech wyróżniony, słowa kluczowe (tagów tu nie ma — E-131)
 #### Umiejętność 1 (×3): Stay Calm
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 *Od ulepszenia 2:* opis ze słowami kluczowymi ([Tremor], [On Use]) i opisy monet
@@ -82,8 +85,9 @@ zmienia.
 `associationList` po nazwach z `UnitKeyword_<KOD>` (np. Meursault, Młodszy Brat
 Środkowego Palca: Palce, Środkowy Palec). Kody bez nazwy w plikach gry (`SMALL`,
 `SALSOO`, `BASE_APPEARANCE`…) są techniczne i gra ich nie pokazuje — pomijane;
-przynależność bez wpisu `X_CORP` → „X Corp.” (E-101, E-117). Tagi są też
-kolumną „Katalogu Identity”.
+przynależność bez wpisu `X_CORP` → „X Corp.” (E-101, E-117). Tagi stoją
+w wierszu pod tytułem profilu, po przydziale (`Standard · Limbus Company, LCB`;
+E-131) — w tabelach (parametry profilu, katalog) ich nie ma.
 
 **Przydział w grze (E-121, D-16)** — wiersz bezpośrednio pod tytułem każdego
 profilu Identity i karty E.G.O, po angielsku jak w grze: pole `season` z
@@ -91,14 +95,39 @@ profilu Identity i karty E.G.O, po angielsku jak w grze: pole `season` z
 pola — klient czyta je jako 0) → `Standard`; `1`–`8` → `Season N: <nazwa>` z
 `SeasonTitle` (nazwy pisane wersalikami w zapisie tytułowym, jak na banerach
 Limbus Pass: `Season 4: Clear All Cathy`), przy `EVENT` z nazwą wydarzenia w
-nawiasie, bez numeru rozdziału (`Season 3: Bon Voyage [Yield My Flesh to Claim
-Their Bones]`; E-122) — dane gry tego powiązania nie zawierają, tabela
+nawiasie, bez numeru rozdziału (`Season 3: Bon Voyage [Poświęcić Ciało, by
+Zmiażdżyć Kości]`; E-122) — dane gry tego powiązania nie zawierają, tabela
 `wiedza/wydarzenia_event.json` pochodzi z oficjalnych ogłoszeń (każda pozycja z
-odnośnikiem do ogłoszenia; „BokGak” = powtórka wydarzenia); jednostka `EVENT`
-spoza tabeli → `[Event]`, test pilnuje kompletności;
+odnośnikiem do ogłoszenia; „BokGak” = powtórka wydarzenia, czytana tym samym
+tytułem co pierwsza edycja). **Nazwa wydarzenia idzie za Tłumaczem (E-128,
+D-18):** tabela EN daje powiązanie wydarzenia z rozdziałem, a `StageChapterText`
+w języku czytanki — jego tytuł (`[M.O.R.Z.E.]`, `[Czas zabijania czasu]`,
+`[Nocne Zamiatanie]`); wydarzenie bez rozdziału ma w tabeli pole `nazwa_pl`
+(Special Attendance Check Event → `[Specjalne Wydarzenie Listy Obecności]`,
+wpis AI do potwierdzenia). **Zapis tytułowy (E-129):** w nazwie wydarzenia każde
+słowo zaczyna się wielką literą, a spójniki i przyimki (`w`, `by`, `z`, `na`,
+`on`, `the`, `of`…) zostają małą — tak jak na banerach Limbus Pass. Zmieniana
+jest tylko pierwsza litera wyrazu, więc skróty i wersaliki zostają
+(`[Okresowe Badania LCB]`, `[M.O.R.Z.E.]`, `[Morderstwo w Warp Expressie]`). Jednostka `EVENT` spoza tabeli → `[Event]`, test
+pilnuje kompletności; tytuł brakujący w języku czytanki zostaje angielski
+(fallback), jak reszta Czytanek;
 `9101`–`9110` → `Walpurgisnacht - I`…`X`; `8000` → `Collaboration - Limited`.
 Karta bez wiersza w tabeli `ego` (nowsza niż lustro StaticData) → „—”. Ta sama
 etykieta jest w wierszu „Sezon” i w kolumnie „Sezon” katalogu.
+
+**Typ karty (E-130)** — wiersz pod tytułem karty E.G.O zaczyna się od jej typu,
+czyli klasy zagrożenia z pola `egoType` tabeli `ego`: `ZAYIN`, `TETH`, `HE`,
+`WAW`, `ALEPH` — dokładnie tak, jak zapisuje je gra (wersalikami, jak w
+Notatkach Dantego i dialogach o klasyfikacji). Typ i przydział idą na jednej
+linii, rozdzielone „·”: `ZAYIN · Standard`, `WAW · Season 4: Clear All Cathy
+[Czas Zabijania Czasu]`. Karta bez wiersza w tabeli `ego` nie ma ani typu,
+ani przydziału → `— · —`. Katalog E.G.O bez zmian (karta, podtytuł).
+
+**Tag karty (E-131)** — ta sama linia zawiera też tag karty, czyli jej źródło:
+nazwa anomalii z pola `abName` skillów E.G.O (`TETH · Spalona Dziewczynka ·
+Season 1: Orientation`, `TETH · Obolały Miś · Standard`), dokładnie jak w grze.
+Karty podstawowe mają w `abName` nazwę Grzesznika — to nie jest tag, więc
+linia zostaje bez niego (`ZAYIN · Standard`).
 
 ## Układ pliku E.G.O
 
@@ -108,18 +137,70 @@ etykieta jest w wierszu „Sezon” i w kolumnie „Sezon” katalogu.
 ## Katalog E.G.O                  ← tabela: karta, podtytuł („Podstawowe/Wyłączny…”)
 ## Karty
 ### 4. Płomyk Zapałki
-Season 1: Orientation                                     ← przydział w grze (E-121), tabela StaticData `ego`
+TETH · Spalona Dziewczynka · Season 1: Orientation         ← typ (E-130) + tag/źródło (E-131) + przydział w grze (E-121), StaticData `ego`
 *Wyłączny Sprzęt E.G.O Yi Sanga*                          ← podtytuł z tabeli `Egos`
+*Kwestie bojowe tej karty:*                               ← EGOVoiceDig: linie TEJ karty (E-127)
+- **Aktywacja E.G.O:** …                                   ← `battle_awaken_<karta>_<n>`
+- **Erozja E.G.O:** …                                      ← `battle_erosion_<karta>_<n>`
 #### Przebudzenie: 4. Płomyk Zapałki                      ← `skillType` = EGO_AWAKEN
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | … |  ← Uptie 1/3/4, zmienne wiersze
 *Od ulepszenia N:* opis + opisy monet
 #### Erozja: …                                            ← `skillType` = EGO_EROSION, gdy karta ją ma
-#### Wariant: …                                           ← sezonowe warianty danych (np. a1c9p3)
+#### Wariant inscenizacyjny: …                            ← skille „…12” kart 연출 전용 (Egos-a1c9p3)
+#### Wymiana umiejętności: …                              ← drugi skill bojowy karty (`additionalList`)
 #### Pasywka: <nazwa>
-*Wymagania: przebudzenie E.G.O na poziomie 2*             ← `passive-ego` requireIDList
+*Wymagania: przebudzenie E.G.O na poziomie 2*             ← requireIDList skilla Przebudzenia
 opis pasywki
-## Kwestie E.G.O                  ← EGOVoiceDig: sytuacja + kwestia (per Grzesznik)
+*<flavor>*                                               ← pole `flavor` (są 2 w całej grze)
+#### Pasywka: <nazwa> (wersja rozszerzona)                ← druga pasywka karty; `summary` jako *Skrót:*
+## Kwestie E.G.O bez przypisania do karty   ← tylko wiersze 999 (wrogowie) bez id karty
 ```
+
+Wiersz „Zakres i zasady odczytu” mówi też, że **Przeciążenie E.G.O** (Stabilne /
+Niestabilne) nie ma własnych statystyk — gra uruchamia wtedy umiejętność Erozji za
+1,5× zasobów, więc liczby należy czytać z sekcji Erozja (E-126).
+
+**Skąd bierze się podział sekcji (E-126).** Końcówka id skilla mówi, czym on jest:
+`…11` = `EGO_AWAKEN` (Przebudzenie), `…21` = `EGO_EROSION` (Erozja), `…12` =
+`EGO_AWAKEN`, ale jego rola zależy od karty:
+
+* karta ma `additionalList` → `…12` to **druga umiejętność bojowa**, którą gra
+  podmienia za Przebudzenie (21209 Młynar, 20211 Faust, 20608 Hong Lu; każda ma
+  własne liczby);
+* karta jest sprzętem wyłącznie do scen (`Egos-a1c9p3`, id 6-cyfrowe, podtytuł
+  „… 연출 전용 EGO 장비”, `season: 9`, bez progu Erozji) → jej
+  `awakeningSkillId` wskazuje na `…12` karty bazowej, więc skill jest **wersją
+  inscenizacyjną** i stoi pod kartą bazową z adnotacją; taka karta nie jest
+  drugą pozycją katalogu (ta sama nazwa i ta sama pasywka).
+
+**Kwestie bojowe (E-127).** Każda karta E.G.O ma w grze własne linie wypowiadane
+w walce; leżą w tabelach `EGOVoiceDig/Voice_EGO_<Grzesznik>_<1..12>.json`, w wierszach
+o id `battle_<sytuacja>_<karta>_<n>`. Blok `*Kwestie bojowe tej karty:*` stoi **pod
+nazwą i podtytułem karty**, przed sekcjami Przebudzenia/Erozji, żeby było widać, które
+kwestie padają przy użyciu właśnie tej karty:
+
+| sytuacja w id | etykieta PL | `desc` w grze |
+|---|---|---|
+| `awaken` | Aktywacja E.G.O | E.G.O 발동 / E.G.O Activation |
+| `erosion` | Erozja E.G.O | E.G.O 침식 / E.G.O Corrosion |
+| `upgrade` | Wyzwolenie E.G.O | E.G.O 해방 / E.G.O Liberation |
+| `overdrive` | E.G.O w szale | E.G.O 폭주 발동 / Frenzied E.G.O Activation |
+
+Liczba po karcie (`_1`, `_2`, `_1-1`) to **wariant kwestii**, nie id karty — id karty
+ma zawsze 5–6 cyfr (`20101`, `201011`). Wiersze powtarzające ten sam tekst pod dwoma
+wariantami są scalane. Karty spoza gry (sceniczne, `Egos-a1c9p3`) dziedziczą id karty
+bazowej, więc ich kwestia stoi pod kartą bazową i liczy się raz. Tabela
+`Voice_EGO_Common_998` to linie wspólne z przerywnikami — należą do Grzesznika
+z id karty (`203011` → Don Quixote), więc trafiają pod jego kartę, a nie do osobnej
+sekcji. Wiersze `Voice_EGO_Enemy_999` bez id karty (wrogowie, anomalie) lądują
+w sekcji „Kwestie E.G.O bez przypisania do karty”. Razem: 118 kart z kwestiami,
+321 linii w 12 plikach PL/EN (6 wierszy źródła ma puste `dlg`).
+
+**Pasywki** (`awakeningPassiveList`): `Passive_Ego` kluczuje je **7-cyfrowym id
+pasywki** (`2010111`), nie id karty (`20101`) — dlatego karta musi wskazać je
+swoją listą. Pasywkę ma 122 z 123 kart (129 sekcji): 115 kart po jednej, 7 po dwie
+(podstawowa + rozszerzona z polem `summary`, tytuł z dopiskiem „(wersja
+rozszerzona)”). Karta `201011` (Yi Sang, sceniczna) dzieli pasywkę z kartą bazową.
 
 ## Wersja PL (fallback EN)
 

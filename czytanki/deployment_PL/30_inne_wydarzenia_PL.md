@@ -1966,13 +1966,14 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 - **Owoce nauki** — Przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
 
 Obrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)
-- **Gdy wsłucham się w siebie…** — Po Przełamaniu aktywuje następujące efekty:
-- w tej turze nie otrzymuje obrażeń HP
-- usuwa wszystkie własne usuwalne negatywne efekty
-- kończy turę
+- **Gdy wsłucham się w siebie…** — At 70% HP, activate the following effects
+- Does not take HP damage for this turn
+- Remove all removable negative effect on self
+- End the turn
 
-Na początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [Pewien Znak] (raz na walkę)
-- każda później użyta Umiejętność ma Niezniszczalne Monety
+Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain [Pewien Znak] (once per Encounter)
+- If this unit has remaining Stagger Thresholds, remove them
+- Every Skill used after this activates becomes Unbreakable Coins
 - **Koniec sparingu** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ## Pula Część `cultivation` — jednostki bez przypisanego etapu
@@ -2202,13 +2203,14 @@ Szybkość w następnej turze jest ustalona na 10
 - **Owoce nauki** — Przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
 
 Obrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)
-- **Gdy wsłucham się w siebie…** — Po Przełamaniu aktywuje następujące efekty:
-- w tej turze nie otrzymuje obrażeń HP
-- usuwa wszystkie własne usuwalne negatywne efekty
-- kończy turę
+- **Gdy wsłucham się w siebie…** — At 70% HP, activate the following effects
+- Does not take HP damage for this turn
+- Remove all removable negative effect on self
+- End the turn
 
-Na początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [Pewien Znak] (raz na walkę)
-- każda później użyta Umiejętność ma Niezniszczalne Monety
+Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain [Pewien Znak] (once per Encounter)
+- If this unit has remaining Stagger Thresholds, remove them
+- Every Skill used after this activates becomes Unbreakable Coins
 
 ## Część: Część `event1`
 
@@ -7992,7 +7994,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozerwanie] i 1 Licznika [Rozerw
 
 - **Konstrukcja Schematów** — stosuje efekt [Stała panika]
 Poczytalność nie spada poniżej -15
-przy -15 Poczytalności zamiast tracić Poczytalność od [Zatonięcie] otrzymuje obrażenia Posępności
+przy -15 Poczytalności zamiast tracić Poczytalność od [Zatonięcie] otrzymuje obrażenia Przygnębienia
 
 w tej walce stosuje następujące efekty na Mine, Patriarchę Trzeciej Rodziny Klanu Kurokumo:
 - **w Starciu przeciwko Umiejętnościom E.G.O atrybutu Cięcia, Moc Starcia -5**
@@ -8940,7 +8942,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Etap 4 · Zasadzka
+### Etap 4 · Napaść
 
 - **Fala 1:** Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie)
 
@@ -9030,13 +9032,13 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          5 |         +3 |      1 |    1 |
 
-### Etap 5 · Kezhan
+### Etap 5 · Gospoda
 
 - **Fala 1:** Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o zawziętej minie ×1 (poz. 43); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o ostrym spojrzeniu ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie); Zamachowiec o zawziętej minie ×1 (poz. 43) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zamachowiec o ostrym spojrzeniu, Zamachowiec o zawziętej minie.*
 
-### Etap 8 · Wataha Heishou
+### Etap 8 · Heishou
 
 - **Fala 1:** Wataha Heishou - Gałąź Mao : Cios Pióra ×3 (poz. 60); Wataha Heishou - Gałąź Mao : Cios Mroku ×2 (poz. 60)
 
@@ -9136,7 +9138,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 *Opis przy wcześniejszym spotkaniu: Wataha Heishou - Gałąź Mao : Cios Pióra, Wataha Heishou - Gałąź Mao : Cios Mroku.*
 
-### Etap 10 · Niespodziewany Wróg
+### Etap 10 · Nieoczekiwany wróg
 
 - **Fala 1:** Zilu ×1 (poz. 75)
 - **Fala 2:** Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40); Surowy Młodszy Brat Środkowego Palca ×1 (poz. 40); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40); Krzepki Młodszy Brat Środkowego Palca ×1 (poz. 40)

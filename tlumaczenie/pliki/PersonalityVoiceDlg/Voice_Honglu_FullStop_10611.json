@@ -8,123 +8,237 @@
     "dataList[id=battle_break_10611_1].dlg": {
       "pl": "Ugh…",
       "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
-      "en_sha256": "c9596e7d3f6dda6016d216e6d02180269f1b8fdb871557ae7423801b1e203a8d",
-      "origin": "ai"
+      "en_sha256": "c9596e7d3f6dda6016d216e6d02180269f1b8fdb871557ae7423801b1e203a8d"
     },
     "dataList[id=battle_clear_10611_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
+    "dataList[id=battle_clear_10611_1].dlg": {
+      "pl": "Zasłużone zwycięstwo. Nikomu nic się nie stało?",
+      "kr_sha256": "4eabe6215ef5a1e32fd500a845bdb63a1f6936435f11b6005f9d68c940d58659",
+      "en_sha256": "7720ba9877ba368d03c107fb18fe2c59b154780e31174988817f96493d1e37f0"
+    },
     "dataList[id=battle_clear_ex_10611_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10611_1].dlg": {
+      "pl": "Zapłata za zlecenie plus dodatek za ochronę… minus koszt pocisków… Ojej~ Dzisiaj nie muszę pokrywać strat z własnej kieszeni!",
+      "kr_sha256": "34f1a505709339bec63503da79c014a2ada50ec3225a9586f9bc31b02d9b6c5e",
+      "en_sha256": "e218262859c3c6569577d9e267f36917c8f8fdc417189b1c40ecb696396369b3"
     },
     "dataList[id=battle_dead_10611_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
+    "dataList[id=battle_dead_10611_1].dlg": {
+      "pl": "To ja… kogoś zlekceważyłem…",
+      "kr_sha256": "06afa1a8a40f8982b6e8ff2447d47b9f9ea8a88437f4228bd78b7521f211979d",
+      "en_sha256": "4e74601751c29e1f835a8d56d0f61e4bee9158519aa7a61cfea07161acfc6270"
+    },
     "dataList[id=battle_defeat_10611_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10611_1].dlg": {
+      "pl": "Przerywamy zlecenie. Wszyscy się wycofać!\n…Co tam pan ściska? Hm. Mówiłem przecież, że broń można kupić nową. Przeszkadza w ucieczce, proszę ją szybko wyrzucić.",
+      "kr_sha256": "642a7915f7801b729f3f77f26456d01c77692e2fde33254c9060ef09fd33daea",
+      "en_sha256": "e7d72aea36052be2bbf349829c8f04900c7602fd7927e99b17e19911c493e6c5"
     },
     "dataList[id=battle_endcommand_10611_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
+    "dataList[id=battle_endcommand_10611_1].dlg": {
+      "pl": "Cel namierzony, godzina pierwsza.",
+      "kr_sha256": "208b9184f00dd68be622ac08dabb39afa540549413e2e7da95d2685f38ebc4c6",
+      "en_sha256": "ce6ceff978cf78baf73143313ccb29502aeceb259f53f1f822a7e8576eb70f5a"
+    },
     "dataList[id=battle_enemy_break_10611_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10611_1].dlg": {
+      "pl": "Niezgrabnie się ruszasz~",
+      "kr_sha256": "4788c035c54e6ce3a2486bd671dda51fb3e5896147bf239d7cd8d4a5bc19103e",
+      "en_sha256": "eda301e68b2bf2958731a926e6bf3194f8d5e98d191d6b19b876c1de3ddc1b66"
     },
     "dataList[id=battle_kill_10611_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
+    "dataList[id=battle_kill_10611_1].dlg": {
+      "pl": "Następny cel.",
+      "kr_sha256": "d1f6f8ac135fbc62c348670fbfc3f040a1c6bcf2cfdede1fe3c44d9ffc0cbcdc",
+      "en_sha256": "5d2117e3539dfae28aeed800a322bbb6115d4938ae30890f12d1dee72a771e44"
+    },
     "dataList[id=battle_select_10611_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10611_1].dlg": {
+      "pl": "Denerwuje się pan? W takiej chwili pomaga głęboki oddech.",
+      "kr_sha256": "d18d3e38db69b67f201ee4b5e602e6d8e8317f2d06a19b62a0c06feb67ee872c",
+      "en_sha256": "b3236e20d5208c6befe3550eaa87b1fc1a1c94242daec700ee81d50521229676"
     },
     "dataList[id=battleentry_10611_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
+    "dataList[id=battleentry_10611_1].dlg": {
+      "pl": "Proszę mnie osłaniać~",
+      "kr_sha256": "6435f3304c10863998d205afa676786964814b744ac6cd452e7e69a8d5e07087",
+      "en_sha256": "ed30331395de46b6c4365d9c89c26ee00cb57211e9ed70c4037051172ae3d015"
+    },
     "dataList[id=choice_fail_n_10611_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10611_1].dlg": {
+      "pl": "Hm~ Nie wyszło. Co teraz będzie?",
+      "kr_sha256": "98b26d01bff95d04ceda18c1c4a3690986fdc89ee2f180b3bd061cb516ee818d",
+      "en_sha256": "b48541ad490d9f0f1b0801b53881a35609d221be1d6d45c2a639addf202a0029"
     },
     "dataList[id=choice_success_p_10611_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
+    "dataList[id=choice_success_p_10611_2].dlg": {
+      "pl": "Kiedy ma się plan, nawet takie rzeczy nie są trudne.",
+      "kr_sha256": "2ad34a920ee716cfd434c9352075e4d97c20767fd6f8cbd1e845170f8e3e3fd3",
+      "en_sha256": "13ab88d95fa950bfb52024eabf7c5ef06ae9854af7ad18c2c6282a696f42f476"
+    },
     "dataList[id=formation_10611_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10611_1].dlg": {
+      "pl": "Dawno nie byłem pod czyimś dowództwem.",
+      "kr_sha256": "2eeede440b694bc72a192b33691570f9e38663e10515d4006506a36a876686e1",
+      "en_sha256": "f9330cd774c3cca0286aae48a7e4aebfa4454bda227934234bcbefbc24c79fc7"
     },
     "dataList[id=gacksung_10611_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
+    "dataList[id=gacksung_10611_1].dlg": {
+      "pl": "Trzy strzały w pierś. A w głowę… chyba nie ma nawet potrzeby.",
+      "kr_sha256": "b71abb47e3cc729b3c7e117fd212af286593aedab8eab5f2546e78585267c7e6",
+      "en_sha256": "0eaf21e3d24c34e5006eeb2fbfa83bffdba67b72fa064ab939bb6e7e9bb92846"
+    },
     "dataList[id=get_10611_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10611_1].dlg": {
+      "pl": "No dobrze, wstrzymać ogień. Jak tylko z przodu się przejaśni… ruszymy za nimi w pościg.",
+      "kr_sha256": "ed9ab89d05619c85d8cd1e839b21fa6c7b5061bfdd793ad9ad2c8057c30baf02",
+      "en_sha256": "8728ff763e38739ede62409107654b8eb70a347aec5e8baca730f0c82bcf98a7"
     },
     "dataList[id=lobby_morning_10611_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
+    "dataList[id=lobby_morning_10611_1].dlg": {
+      "pl": "Skoro już pan wstał, najpierw trzeba wyczyścić broń~ Jak się jej nie czyści codziennie, to jeszcze się zatnie w trakcie strzelania, prawda?",
+      "kr_sha256": "6af6cc57ed0c841ea0d13856257706f047e1c2027832c87a27b51ba48d55a35e",
+      "en_sha256": "6a280e0e2ec4688852d630ee2aafda576fe18c44cff84b6c8f44489ea587876a"
+    },
     "dataList[id=lobby_night_10611_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10611_1].dlg": {
+      "pl": "Ściemnia się, więc niedługo zacznie się przemowa~\nPrzywódcę zostawiamy Heathcliffowi… a my mamy tylko zatrzymać wyznawców, którzy potem się na nas rzucą. Nie zapomniał pan chyba?",
+      "kr_sha256": "ef55d4ca455ffc4870c30d2a53bb0a1892ab6e3dc1106e197a1d83bfcc001cad",
+      "en_sha256": "bf4f37576fc478f7b26a8ef71f28c879812254c43d54ff3419f7d843b5cd320f"
     },
     "dataList[id=lobby_noon_10611_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
+    "dataList[id=lobby_noon_10611_1].dlg": {
+      "pl": "Może po obiedzie poćwiczymy strzelanie? Pociski są drogie, ale chyba nie droższe niż życie?\nEee, naprawdę wydają się panu aż tak drogie? Ojej… ciekawe. Ja byłem zaskoczony, że są o wiele tańsze, niż myślałem.",
+      "kr_sha256": "a89375b7afdf78853b1b473d44c369ae67292a747fc919c22c6c8694b385d406",
+      "en_sha256": "0b80647cf432aa741bdc8ebe31a09832b85c84d609329ab9eab79e71b74e800a"
+    },
     "dataList[id=neglect_10611_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10611_1].dlg": {
+      "pl": "Hm? Pieniędzy nie ma, a amunicja znowu się skończyła? Ha, ha… Muszę zadzwonić do rodu~",
+      "kr_sha256": "472522419fe10d543f27dd1f6b96c444fa8835e0e0d840b4fd982da598ece0e3",
+      "en_sha256": "1b869fee8d77fee812ad26076c2abb64757e662191eb617978517b91139bd3c6"
     },
     "dataList[id=smalltalk_10611_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
+    "dataList[id=smalltalk_10611_1].dlg": {
+      "pl": "Logic Atelier to też niezły Warsztat, ale do Warsztatów klasy S mu daleko.\nWidziałem kiedyś broń z Warsztatu klasy S, którą z trudem zdobył najstarszy brat… Była nieporównanie lepsza od tej, której używamy.",
+      "kr_sha256": "a525bef909567f48d262936a472fe7595dac6739f5d46febbed386bb3845e800",
+      "en_sha256": "5fc17bf624b344f00af4d5a44294f6e3ed9246837c4631303f396e3b01e9af1d"
+    },
     "dataList[id=smalltalk_10611_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10611_2].dlg": {
+      "pl": "Atutem naszego biura jest to, że błyskawicznie zmiatamy przeciętniaków, którzy nie nadążają za prędkością pocisku.\nA co, jeśli trafimy na mocarzy, którzy nadążają? No jak to, trzeba uciekać~",
+      "kr_sha256": "9990da7acca6630e0f51bf303bc0bdb961ab099f624767d5835e5853d487d9e0",
+      "en_sha256": "1fa2fd43e9bc0085d99a35634b2834c682eed414af5e8c99f888167a52fbb71f"
     },
     "dataList[id=smalltalk_10611_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
+    "dataList[id=smalltalk_10611_3].dlg": {
+      "pl": "Głowa raczej nie chce, żeby ludzie ginęli byle jak. Ale czym właściwie jest byle jaka śmierć?\nMożna przypisywać śmierci mnóstwo znaczeń, a i tak w końcu się umiera.",
+      "kr_sha256": "256498122f6a4b1c662bd858ecf3eaff08243464a6ddf7b243398981c4d9c586",
+      "en_sha256": "b0ad8db59334189cf7286aaa656c8f929feaa3e24ddabf7c5c563923a8c82565"
+    },
     "dataList[id=smalltalk_10611_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10611_4].dlg": {
+      "pl": "Ha, ha. Myśleliście, że jesteście bezpieczni, bo pocisk nie przebije stali?\nPrzykro mi to mówić… ale rozbicie stali pociskiem wcale nie narusza Tabu Głowy~",
+      "kr_sha256": "9a4092ac53d8bb07c038e18e6f1b98dc295f0165197084ddf83ef8994cd48282",
+      "en_sha256": "83b052d329c19bb4b1ac1a2daab1a8f5c10ebc5cb0e09898ad20008f687b9ac9"
+    },
     "dataList[id=smalltalk_10611_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10611_5].dlg": {
+      "pl": "Nawet w nieszczęściu są takie miejsca, z których nie wolno się wyrywać. Jak ktoś zmienia pozycję i dostaje tak w koło zębate… szkoda, prawda?",
+      "kr_sha256": "5772769dcafae1c43faf0a400df2a717c6059fb5e7832dc701d96e579d85ed24",
+      "en_sha256": "41c449c42c7958ec172d18c1c23a3655f9a8c384a56f2a95aff32cc7d1953c2c"
     }
   }
 }

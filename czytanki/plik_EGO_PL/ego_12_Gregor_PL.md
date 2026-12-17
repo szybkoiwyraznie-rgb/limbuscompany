@@ -6,8 +6,11 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -29,9 +32,13 @@
 ## Karty
 
 ### Pewnego dnia, nagle
-Standard
+ZAYIN · Standard
 
 *Podstawowy Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Moja ręka… zmieniła się.
 
 #### Przebudzenie: Pewnego dnia, nagle
 
@@ -46,10 +53,20 @@ Standard
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 10 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
 
+#### Pasywka: Niekontrolowana przemiana
+
+na początku tury, przy HP niższym niż 25%, odzyskuje 15 HP i zyskuje 2 [Ochrona]  
+gdy ten efekt się uruchomi, nakłada +2 [Wydajność Spadku Poczytalności] na 1 innego losowego sojusznika i 1 losowego wroga
+
 ### Mydlenie Oczu
-Season 1: Orientation
+ZAYIN · Złote Jabłko · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ej. Pewny jesteś, że wytrzymasz?
+- **Erozja E.G.O:** Razem… będziemy gnić.
 
 #### Przebudzenie: Mydlenie Oczu
 
@@ -93,10 +110,19 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 Krwawienia
 Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]  
 Moneta 1: [Przy Trafieniu] nakłada 6 [Czerwie]
 
+#### Pasywka: Czerwie
+
+przy trafieniu nakłada 5 [Czerwie] z szansą (Rezonans Absolutny Obżarstwa x 8)%
+
 ### Latarnia
-Standard
+TETH · Wróżkowa Latarnia · Standard
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Przeczytać ci bajkę?
+- **Erozja E.G.O:** Już wszyscy… dali się omamić.
 
 #### Przebudzenie: Latarnia
 
@@ -128,10 +154,19 @@ Atakuje cel z najwyższym HP
 Moneta 1: [Przy Trafieniu] leczy własne HP o 30% zadanych obrażeń  
 Moneta 1: [Trafienie Awersem] Nakłada 5 Rozerwania
 
+#### Pasywka: Wchłanianie składników odżywczych
+
+po pokonaniu wroga posiadającego [Rozerwanie], odzyskuje HP równe (Rezonans Absolutny Obżarstwa)% Maks. HP.
+
 ### AEDD
-Season 2: Reminiscence
+HE · Skolopendra Porażająca · Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No, spróbuj wytrzymać… Usmaży cię akurat na śmierć.
+- **Erozja E.G.O:** Uhuhuhu… Ty jesteś nowym obiektem doświadczalnym?
 
 #### Przebudzenie: AEDD
 
@@ -172,10 +207,19 @@ priorytetowo atakuje jednostki posiadające [Ładunek]
 [Przed Atakiem] zyskuje +10 Licznika [Ładunek]  
 Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu] i +7 Licznika [Ładunek] celu
 
+#### Pasywka: Wyładowanie przemienne
+
+przy trafieniu Orłem zużywa 2 Licznika [Ładunek], by nakładać +1 Licznika [Ładunek] na sojusznika posiadającego [Ładunek] z najniższym Licznikiem [Ładunek]
+
 ### Ogród Cierni
-Season 3: Bon Voyage
+WAW · Znak Róż · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Prezentu nie przyniosłem… Masz! Niech będzie to!
+- **Erozja E.G.O:** Nie dotykaj! …Nie próbuj rozplątywać tych pnączy. Tak… to jest pomoc.
 
 #### Przebudzenie: Ogród Cierni
 
@@ -234,10 +278,20 @@ Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadając
 - przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej temu Atrybutowi  
 - przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury
 
+#### Pasywka: Korona z róż
+
+na początku tury nakłada 2 Siły [Rozerwanie] na 1 losowego wroga.(w walkach skupionych na wszystkie Części)  
+jeżeli wywołano Rezonans Absolutny, na początku walki nakłada 2 Siły [Rozerwanie] na wszystkich wrogów.
+
 ### Minione Dni
-Season 4: Clear All Cathy
+TETH · Portret Pewnego Dnia · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Oprowadzę cię… po rezydencji…
+- **Erozja E.G.O:** Lokaje… gdzie są kamerdynerzy? Ty przecież wiesz… prowadź natychmiast!
 
 #### Przebudzenie: Minione Dni
 
@@ -282,10 +336,21 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Przygnębienie]. dodatko
 Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Klątwa]
 
+#### Pasywka: Gdybym mógł cofnąć czas…
+
+na koniec ataku tej jednostki, jeżeli cel został pokonany, zyskuje 1 zasobu najmniej posiadanego Atrybutu E.G.O.  
+dodatkowo zyskuje 1 zasobu za każde 5 (Siła [Zatonięcie] celu + Licznik) (maks. 3)  
+(jeżeli najmniej posiadanych Atrybutów E.G.O jest 2 lub więcej, zyskuje losowo zasób 1 z nich)
+
 ### Uroczysta Żałoba
-Walpurgisnacht - IV
+HE · Pogrzeb Martwych Motyli · Walpurgisnacht - IV
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Biedne, smutne dzieci… mogę tylko złożyć wyrazy żalu.
+- **Erozja E.G.O:** Ta wiara to tylko próżne pragnienie, prawda…? Odpuść i po prostu zaśnijmy spokojnie.
 
 #### Przebudzenie: Uroczysta Żałoba
 
@@ -359,10 +424,20 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
 Moneta 1: [Przy Trafieniu] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażenia Przygnębienia równe wszystkim wartościom [Motyl] na celu  
 - obliczane jako suma Żywych i Odeszłych
 
+#### Pasywka: Żałoba
+
+na koniec tury, jeżeli ta jednostka ma negatywny efekt, następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
+przy atakowaniu celów w panice lub w erosji E.G.O, zadaje +15% obrażeń
+
 ### Świąteczny Koszmar
-Season 5: Oblivion [Miracle in District 20 BokGak]
+HE · Przytulne Łóżko · Season 5: Oblivion [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Mówisz, że widziałeś potwora…? Czy przypadkiem nie wyglądał tak?!
+- **Erozja E.G.O:** Strach, groza, niepokój. Pod ciemnym łóżkiem… mieszka potwór!!
 
 #### Przebudzenie: Świąteczny Koszmar
 
@@ -429,10 +504,27 @@ Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonan
 Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
 
+#### Pasywka: Bezsenna noc
+
+na początku walki nakłada na wszystkich wrogów po 1 [Spadek Poziomu Ataku] lub 1 [Spadek Poziomu Obrony] (tyle razy, ile wynosi liczba wrogów Przełamanych, w Niskim Moralu lub w Panice). (maks. 2 razy na turę)  
+- nie kumuluje się z Prezentami E.G.O o tym samym efekcie.
+
 ### Nieolśniewająca Chwała
-Collaboration - Limited
+WAW · Młynar · Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nie bój się tego, że nie olśniewa.
+- **Aktywacja E.G.O:** Ten miecz!
+- **Aktywacja E.G.O:** Ten honor!
+- **Aktywacja E.G.O:** Ta chwała!
+- **Aktywacja E.G.O:** …nie wyblakną.
+- **Erozja E.G.O:** W tej epoce niewartej tęsknoty,
+- **Erozja E.G.O:** w śnie,
+- **Erozja E.G.O:** w pustej sławie.
+- **Erozja E.G.O:** choćby zabłysło światło, nikogo nie oślepi…
 
 #### Przebudzenie: Nieolśniewająca Chwała - Nurt
 
@@ -464,7 +556,7 @@ ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zew
 [Koniec Ataku] odzyskuje 25 SP  
 [Koniec Ataku] następnej tury zyskuje 2 [Wzrost Poziomu Ataku] i 1 [Wzrost Obrażeń]
 
-#### Wariant: Nieolśniewająca Chwała - Blask
+#### Wymiana umiejętności: Nieolśniewająca Chwała - Blask
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -606,10 +698,25 @@ Moneta 4: [Przy Trafieniu] Nakłada 5 [Oparzenie]
 Moneta 4: [Przy Trafieniu] nakłada 5 [Drżenie]  
 Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
 
+#### Pasywka: Rycerski wojownik
+
+zyskuje [Człowiek w Pochwie] przy spełnieniu jednego z poniższych warunków  
+- zyskuje 1 za każde 3 otrzymanych obrażeń HP  
+- zyskuje 1 za każde 5 otrzymanych obrażeń Tarczy  
+- zyskuje 10 za każdego sojusznika innego niż ta jednostka, który zostaje Przełamany  
+- zyskuje 20 za każdego sojusznika innego niż ta jednostka, który zostaje pokonany  
+  
+na początku tury, jeżeli ta jednostka jest Przełamana przez obrażenia i ma 40+ [Człowiek w Pochwie], na czas tej tury ustala wartość wszystkich jej Odporności na 2 i zdejmuje z siebie Przełamanie (1 raz na walkę; z wyłączeniem wymuszonego Przełamania)
+
 ### Zameldowanie
-Season 7: Kumo no ito · oti on akA
+TETH · Kqe-1j-23 · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** …Ha! Dobra, porządnie wyciągnięty! Zwiedzający, który nie współpracuje…! Egzekwuję przepis A62GBFE1!
+- **Erozja E.G.O:** Wezwanie administratora… nieudane, nieudane. Restart… odmowa, odmowa! Kontynuować procedurę schwytania, kontynuować! Kontynuować!!!
 
 #### Przebudzenie: Zameldowanie
 
@@ -707,31 +814,10 @@ Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 Moneta 2: [Początek Monety] zużywa maks. 8 Licznika [Ładunek]  
 Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładunek], zadaje obrażenia Zazdrości równe (zużyty Licznik [Ładunek] x 5)% końcowych obrażeń tej Monety (min. 5%, maks. 40%)
 
-## Kwestie E.G.O
+#### Pasywka: Rozpatrzenie zgłoszenia meldunkowego
 
-- **Aktywacja E.G.O:** Moja ręka… zmieniła się.
-- **Aktywacja E.G.O:** Ej. Pewny jesteś, że wytrzymasz?
-- **Aktywacja E.G.O:** Przeczytać ci bajkę?
-- **Aktywacja E.G.O:** No, spróbuj wytrzymać… Usmaży cię akurat na śmierć.
-- **Aktywacja E.G.O:** Prezentu nie przyniosłem… Masz! Niech będzie to!
-- **Aktywacja E.G.O:** Oprowadzę cię… po rezydencji…
-- **Aktywacja E.G.O:** Biedne, smutne dzieci… mogę tylko złożyć wyrazy żalu.
-- **Aktywacja E.G.O:** Mówisz, że widziałeś potwora…? Czy przypadkiem nie wyglądał tak?!
-- **Aktywacja E.G.O:** Nie bój się tego, że nie olśniewa.
-- **Aktywacja E.G.O:** Ten miecz!
-- **Aktywacja E.G.O:** Ten honor!
-- **Aktywacja E.G.O:** Ta chwała!
-- **Aktywacja E.G.O:** …nie wyblakną.
-- **Aktywacja E.G.O:** …Ha! Dobra, porządnie wyciągnięty! Zwiedzający, który nie współpracuje…! Egzekwuję przepis A62GBFE1!
-- **Korozja E.G.O:** Razem… będziemy gnić.
-- **Korozja E.G.O:** Już wszyscy… dali się omamić.
-- **Korozja E.G.O:** Uhuhuhu… Ty jesteś nowym obiektem doświadczalnym?
-- **Korozja E.G.O:** Nie dotykaj! …Nie próbuj rozplątywać tych pnączy. Tak… to jest pomoc.
-- **Korozja E.G.O:** Lokaje… gdzie są kamerdynerzy? Ty przecież wiesz… prowadź natychmiast!
-- **Korozja E.G.O:** Ta wiara to tylko próżne pragnienie, prawda…? Odpuść i po prostu zaśnijmy spokojnie.
-- **Korozja E.G.O:** Strach, groza, niepokój. Pod ciemnym łóżkiem… mieszka potwór!!
-- **Korozja E.G.O:** W tej epoce niewartej tęsknoty,
-- **Korozja E.G.O:** w śnie,
-- **Korozja E.G.O:** w pustej sławie.
-- **Korozja E.G.O:** choćby zabłysło światło, nikogo nie oślepi…
-- **Korozja E.G.O:** Wezwanie administratora… nieudane, nieudane. Restart… odmowa, odmowa! Kontynuować procedurę schwytania, kontynuować! Kontynuować!!!
+przy najwyższym Rezonansie 3+: przy trafieniu Umiejętnością, następnej tury nakłada 1 [Spętanie] na cel główny (1 raz na turę)  
+  
+przy 3+ Siły [Ładunek] następujące Podstawowe Umiejętności zadają +10% obrażeń:  
+- Podstawowe Umiejętności zyskujące lub zużywające Licznik [Ładunek]  
+- Podstawowe Umiejętności nakładające Siłę lub Licznik [Oparzenie] na wrogów

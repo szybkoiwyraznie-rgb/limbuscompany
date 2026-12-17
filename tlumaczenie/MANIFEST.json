@@ -1,16 +1,16 @@
 {
   "format_version": 1,
-  "steam_buildid": "27283367",
-  "zrodlo_localize": "zbieracz LCB_DANE_20261210_112353_a5f8c2.zip (build Steam 27283367, SHA-256 4e48c0e1885aab6ee2bf0d6076a7bf9ff9a8c61397b55969164770b93e7dc28c)",
-  "localize_kr_sha256": "1eefdad0b43f76a6a51bedf923f11b8c51e7ee08fe73f9198bc3cd51b9a397c6",
-  "localize_en_sha256": "45d9d45d6b6b5e98c7b11c4a033553ade7d9647526dd7a0cd4b87e70a14f3884",
-  "translated_files": 1975,
-  "translated_addresses": 130933,
-  "human_addresses": 56753,
-  "ai_addresses": 74180,
-  "story_glossary_entries": 1040,
-  "ai_story_glossary_entries": 232,
+  "steam_buildid": "27436545",
+  "zrodlo_localize": "zbieracz LCB_DANE_20261217_102744_b7e9a2.zip (build Steam 27436545, SHA-256 e6d81a238e654bfed48dcafb01e895f2fbc843fa117b6ceab359ae14d3aa4704)",
+  "localize_kr_sha256": "7f9a036d1ad35fe047639d983689dc3c242570e998629345c9e11b1495793059",
+  "localize_en_sha256": "095678c52b0a3fcf1a9951d6157feaf4729e57aaaa105b094011dee0ce969cb4",
+  "translated_files": 2241,
+  "translated_addresses": 152015,
+  "human_addresses": 78878,
+  "ai_addresses": 73137,
+  "story_glossary_entries": 1383,
+  "ai_story_glossary_entries": 111,
   "view_glossary_entries": 0,
   "ai_view_glossary_entries": 0,
-  "story_repeat_links": 1125
+  "story_repeat_links": 1992
 }

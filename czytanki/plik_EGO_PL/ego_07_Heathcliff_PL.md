@@ -6,8 +6,11 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -28,9 +31,18 @@
 ## Karty
 
 ### Worek na Zwłoki
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ty też… wylądujesz w tym worku!
+- **Aktywacja E.G.O:** Muszę… spotkać Catherine. A wszystko, co mi stanie na drodze…
+- **Aktywacja E.G.O:** Choćby wszyscy o tobie zapomnieli… odzyskam cię.
+- **E.G.O w szale:** Ciebie… i wszystko, co mnie deptało i w końcu oderwało mnie od Cathy…
+- **E.G.O w szale:** wpakuję do tego worka… i będę wlókł wszędzie, aż na koniec piekła…
+- **E.G.O w szale:** i będę walił z całej siły.
 
 #### Przebudzenie: Worek na Zwłoki
 
@@ -49,10 +61,18 @@ Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Pośpiechu
 Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Pośpiechu  
 Moneta 1: [Przy Zabiciu] następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 
+#### Pasywka: Przekora
+
+jeżeli inny sojusznik pokonuje wroga, na początku następnej tury zyskuje 1 [Wzrost Mocy Ataku] i 1 [Pośpiech] (maks. 3)
+
 ### Słup Telegraficzny
-Season 1: Orientation
+HE · Zaułkowy Pies Stróżujący · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Dobra, usmażę cię aż do bebechów!
 
 #### Przebudzenie: Słup Telegraficzny
 
@@ -96,10 +116,19 @@ Atakuje losowy cel
 zużywa wszystkie Liczniki [Ładunek], by zyskać +15 Mocy Umiejętności  
 Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
 
+#### Pasywka: Ryk
+
+przy pokonaniu wroga zyskuje (Absolutnego Rezonansu Zazdrości w tej turze / 2) Licznika [Ładunek]
+
 ### AEDD
-Season 2: Reminiscence
+TETH · Skolopendra Porażająca · Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Kha, ha, ha! Usmażę cię… razem z sercem!
+- **Erozja E.G.O:** Teraz ja cię pomęczę… Komu tu trzeba prądu, co?!
 
 #### Przebudzenie: AEDD
 
@@ -146,10 +175,20 @@ Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładunek], zadając dodat
 Moneta 1: [Koniec Ataku] zużywa wszystkie Liczniki [Ładunek]  
 Moneta 1: [Koniec Ataku Rewersem] zużywa 10% Maks. HP, zyskując +10 Licznika [Ładunek]
 
+#### Pasywka: Nerwowe wyładowanie
+
+przy trafieniu zużywa 1 Licznika [Ładunek], by odzyskać 2,5% HP  
+przy trafieniu przy HP niższym niż 40% najpierw zyskuje +1 Licznika [Ładunek], a następnie uruchamia efekt leczenia (Licznik [Ładunek] może wzrosnąć maks. o 10 na turę)
+
 ### Pustka jest formą
-Standard
+HE · Moja Postać Się Opróżnia · Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Raz, dwa. Z każdym drżeniem ziemi wspominaj swoją karmę.
+- **Erozja E.G.O:** Koło przemian obraca się raz. Przepadniesz w mgnieniu oka. Taki jest świat. A świat… to właśnie ja.
 
 #### Przebudzenie: Pustka jest formą
 
@@ -199,10 +238,21 @@ Moneta 1: [Przy Trafieniu] następnej tury zyskuje 1 zwiększenia zadawanych obr
 Moneta 1: [Trafienie Rewersem] odzyskuje 4 SP  
 Moneta 1: [Trafienie Rewersem] nakłada 1 [Wrażliwość]
 
+#### Pasywka: Medytacja zen
+
+przy dochodzeniu do siebie z Przełamania Maks. HP tej jednostki rośnie o 15% bazowych Maks. HP Tożsamości.  
+następnie odzyskuje 15% aktualnych Maks. HP; przy HP niższym niż 30% aktualnych Maks. HP odzyskuje zamiast tego 25%.  
+(uruchamia się maks. 3 razy na walkę. na koniec walki Maks. HP wraca do wartości bazowej, a aktualne HP zostaje dostosowane do procentowego HP z chwili zakończenia walki.)
+
 ### Holiday
-Season 3: Bon Voyage [Miracle in District 20]
+ZAYIN · Sandolph · Season 3: Bon Voyage [Cud w Dystrykcie 20]
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ha, będzie z ciebie niezły prezent!
+- **Erozja E.G.O:** Szczęśliwe! Dzieci! Zasługują! Na prezenty!
 
 #### Przebudzenie: Holiday
 
@@ -242,10 +292,21 @@ jeżeli SP głównego celu ataku wynosi 15+, Waga Ataku +1
 [Przed Atakiem] zadaje celowi 10 obrażeń SP  
 Moneta 1: [Przy Trafieniu] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)
 
+#### Pasywka: Nieskończona nienawiść
+
+gdy ta jednostka ma stan lub negatywny efekt, a główny cel ataku lub atakujący tę jednostkę ma pozytywny efekt:  
+- efekty Umiejętności i Monety nakładają +1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia na tę jednostkę i wrogów  
+- efekty Umiejętności i Monety dają +1 więcej Licznika [Oddech] i [Ładunek] tej jednostce
+
 ### Więzy
-Season 4: Clear All Cathy
+WAW · Spętany Król · Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Oto ja, przykuty do tego tronu, by władać w samotności…
+- **Erozja E.G.O:** Te więzy to bandaże i kajdany… Kiedy ty mnie wreszcie puścisz?!!
 
 #### Przebudzenie: Więzy
 
@@ -311,10 +372,20 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]
 Moneta 1: [Przy Trafieniu] Nakłada 4 [Drżenie]  
 Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
 
+#### Pasywka: Łańcuchy więzów
+
+- Początek walki: przy 4+ najwyższego Rezonansu, w którym uczestniczyły Umiejętności tej jednostki, nakłada 3 [Wzrost Poziomu Ataku] i 3 [Wzrost Poziomu Obrony] na tę jednostkę i wszystkich sojuszników uczestniczących w tym Rezonansie  
+- jeżeli ten Rezonans był Rezonansem Absolutnym, nakłada dodatkowo po 2 [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+
 ### Złowieszcza Kula
-Standard
+TETH · Strzelec Złowieszczej Kuli · Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Uciekaj, ile chcesz, na nic to. Rozproszone kule i tak efektownie rozwalą ci łeb, gdziekolwiek będziesz.
+- **Erozja E.G.O:** Jedna kula to za mało… Aż huk wystrzałów i dym pogrzebią wszystkie wspomnienia…!
 
 #### Przebudzenie: Złowieszcza Kula
 
@@ -392,10 +463,19 @@ Atakuje losowy cel
 [Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
 Moneta 1: [Przy Trafieniu] nakłada 3 [Krwawienie] i 3 [Zatonięcie]
 
+#### Pasywka: Zgnieciony wisiorek
+
+Początek walki: przy najwyższym Rezonansie 3+ zyskuje 3 [Oddech].
+
 ### Przechylona Bezwładność
-Standard
+HE · Nakręcany Ważek Czasu · Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Wcale nie straciłem równowagi. Przechyliłem się, żeby mocniej przywalić!
+- **Erozja E.G.O:** Mogłeś mi pomóc… zanim się tak rozsypałem…!
 
 #### Przebudzenie: Przechylona Bezwładność
 
@@ -472,10 +552,21 @@ Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżeni
 - przy wyzwoleniu Drżenia nakłada 2 [Wrażliwość na Lenistwo] w tej turze  
 - jeżeli najwyższy Rezonans był Rezonansem Nieczułości 3+, nakłada 2 [Wrażliwość na Lenistwo] także następnej tury
 
+#### Pasywka: Pęknięty dzwon
+
+[Wrażliwość] nakłada się w tej turze na wrogów, na których [Wybuch Drżenia] został wyzwolony przez efekty Umiejętności, Monety lub Pasywu.  
+(1 raz na turę na wroga)  
+- nie kumuluje się z Prezentami E.G.O nakładającymi [Wrażliwość] przy wyzwoleniu [Wybuch Drżenia]. (jeżeli ten Prezent jest w stanie wzmocnionym, jego wartość jest najpierw odejmowana od nakładanej wartości.)
+
 ### Zameldowanie
-Season 7: Kumo no ito · oti on akA
+TETH · Kqe-1j-23 · Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Chwila, stój. Ty… zostawiłeś pamiątkę, nie? Nie ruszaj się… zaraz ci wsadzę pamiątkę z wycieczki!!!
+- **Erozja E.G.O:** Czy wycieczka po miasteczku przypadła panu… ci do gustu?! Do widzenia, żegnaj. Żegnaj. Żegnaj żegnaj żegnaj żegnaj… Spadaj!!!
 
 #### Przebudzenie: Zameldowanie
 
@@ -565,26 +656,7 @@ Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]
 Moneta 3: [Przy Trafieniu] zyskuje +1~3 Licznika [Ładunek]  
 Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładunek]
 
-## Kwestie E.G.O
+#### Pasywka: Okablowanie obwodu
 
-- **Aktywacja E.G.O:** Ty też… wylądujesz w tym worku!
-- **Aktywacja E.G.O:** Muszę… spotkać Catherine. A wszystko, co mi stanie na drodze…
-- **Aktywacja E.G.O:** Choćby wszyscy o tobie zapomnieli… odzyskam cię.
-- **Aktywacja E.G.O:** Dobra, usmażę cię aż do bebechów!
-- **Aktywacja E.G.O:** Kha, ha, ha! Usmażę cię… razem z sercem!
-- **Aktywacja E.G.O:** Raz, dwa. Z każdym drżeniem ziemi wspominaj swoją karmę.
-- **Aktywacja E.G.O:** Ha, będzie z ciebie niezły prezent!
-- **Aktywacja E.G.O:** Oto ja, przykuty do tego tronu, by władać w samotności…
-- **Aktywacja E.G.O:** Uciekaj, ile chcesz, na nic to. Rozproszone kule i tak efektownie rozwalą ci łeb, gdziekolwiek będziesz.
-- **Aktywacja E.G.O:** Wcale nie straciłem równowagi. Przechyliłem się, żeby mocniej przywalić!
-- **Aktywacja E.G.O:** Chwila, stój. Ty… zostawiłeś pamiątkę, nie? Nie ruszaj się… zaraz ci wsadzę pamiątkę z wycieczki!!!
-- **Korozja E.G.O:** Teraz ja cię pomęczę… Komu tu trzeba prądu, co?!
-- **Korozja E.G.O:** Koło przemian obraca się raz. Przepadniesz w mgnieniu oka. Taki jest świat. A świat… to właśnie ja.
-- **Korozja E.G.O:** Szczęśliwe! Dzieci! Zasługują! Na prezenty!
-- **Korozja E.G.O:** Te więzy to bandaże i kajdany… Kiedy ty mnie wreszcie puścisz?!!
-- **Korozja E.G.O:** Jedna kula to za mało… Aż huk wystrzałów i dym pogrzebią wszystkie wspomnienia…!
-- **Korozja E.G.O:** Mogłeś mi pomóc… zanim się tak rozsypałem…!
-- **Korozja E.G.O:** Czy wycieczka po miasteczku przypadła panu… ci do gustu?! Do widzenia, żegnaj. Żegnaj. Żegnaj żegnaj żegnaj żegnaj… Spadaj!!!
-- **Aktywacja E.G.O w szale:** Ciebie… i wszystko, co mnie deptało i w końcu oderwało mnie od Cathy…
-- **Aktywacja E.G.O w szale:** wpakuję do tego worka… i będę wlókł wszędzie, aż na koniec piekła…
-- **Aktywacja E.G.O w szale:** i będę walił z całej siły.
+przy trafieniu wroga Umiejętnością nakładającą Siłę [Oparzenie] lub Szczególne Oparzenie albo Umiejętnością Grzechu Zazdrości, nakłada dodatkowo Siłę [Oparzenie] równą połowie liczby Monet tej Umiejętności na cel  
+(zaokrąglone w górę, 3 razy na turę)

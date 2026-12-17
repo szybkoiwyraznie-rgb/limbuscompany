@@ -8,38 +8,67 @@
     "dataList[id=battle_break_10111_1].dlg": {
       "pl": "Ugh…",
       "kr_sha256": "d77446cc87f8c55bae06a71624ad15a218c4ee4adea0b46cad10e46d1e290c6b",
-      "en_sha256": "47018c07a29d6b658259a3e555c1d653359142941cb8b7fc8335341523f60b99",
-      "origin": "ai"
+      "en_sha256": "47018c07a29d6b658259a3e555c1d653359142941cb8b7fc8335341523f60b99"
     },
     "dataList[id=battle_clear_10111_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
+    "dataList[id=battle_clear_10111_1].dlg": {
+      "pl": "Stłumione. Zdaje się jednak, że nieco się to przeciągnęło… do terminu złożenia raportu zostało niewiele czasu…\nAch, chyba pora znów zarzucić przynętę na kolegów.",
+      "kr_sha256": "b7460fc42c990394ce7c2da48a0411d3ef79f62347e2ec39311963ed7eac7629",
+      "en_sha256": "33258507cd4d3293a5304a2d76d085af6e784144801f6a3d8b0c51bc97334b18"
+    },
     "dataList[id=battle_clear_ex_10111_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10111_1].dlg": {
+      "pl": "Należy odnotować znakomity wynik. Współdziałanie z noszonym sprzętem było wyborne, a także… hm, na tym marginesie brakuje miejsca, opiszę to porządnie gdzie indziej.",
+      "kr_sha256": "025e6ccaef35a33e250323098889165834339600c4dfb356836c454825b49a69",
+      "en_sha256": "00aabfe0a1bc227b245596b4b2610dc72870a2da7ada74ded5567f93dc07e176"
     },
     "dataList[id=battle_dead_10111_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
+    "dataList[id=battle_dead_10111_1].dlg": {
+      "pl": "Haa… Na świecie jest jeszcze… tyle… rzeczy, których jestem ciekaw…",
+      "kr_sha256": "40655dd89953a6f2d13d21a09f0133840fdede9a27858ce711ed6b4446ef7566",
+      "en_sha256": "b1bc902750926cbef30beb719b921a9fedf6d52a6e27bc83bdf67588e10eae80"
+    },
     "dataList[id=battle_defeat_10111_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10111_1].dlg": {
+      "pl": "Nic nie szkodzi. Porażka towarzyszy badaczowi jak cień. Jeśli tylko uda się choć raz odnieść sukces, można przyjąć dowolnie wiele porażek.",
+      "kr_sha256": "40a60e28e6294f35822955b9ca7a5bad8ed8e2acfa9ea8a45deaf56a094a026a",
+      "en_sha256": "c49b760784c591ebe4c8564a1880641fbb4b7806167d83d9e44d2d1de491ebc6"
     },
     "dataList[id=battle_endcommand_10111_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
+    "dataList[id=battle_endcommand_10111_1].dlg": {
+      "pl": "Tłumienie obiektu.",
+      "kr_sha256": "1ed2ce9788176e72065e2b74bafae1223695d706b39c045d092f2b3c1f60d0f1",
+      "en_sha256": "c5748cc04d2d8b0fb68ed82d85ca64eb804bdfcd5bed978b57813c79c8999216"
+    },
     "dataList[id=battle_enemy_break_10111_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10111_1].dlg": {
+      "pl": "Hm, odnotuję tę słabość.",
+      "kr_sha256": "91df9f9e5135528477fe17888d22df33f21feadc30bca5c61bbbcb206cbee071",
+      "en_sha256": "662339eca3204d84396771ef71fe0abde5c842c246ae005d732b0158406d36b1"
     },
     "dataList[id=battle_kill_10111_1].desc": {
       "pl": "Pokonanie wroga",
@@ -47,90 +76,169 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10111_1].dlg": {
-      "pl": "Obezwładnienie zakończone.",
+      "pl": "Tłumienie zakończone.",
       "kr_sha256": "316df963aaec8da0c7797720555d5b0fe513e985351976845901f57ae0b27b25",
-      "en_sha256": "bde106263050e849ef6a5013135b4b54cb4ec7f65430d23d8f44070f22f967b3",
-      "origin": "ai"
+      "en_sha256": "bde106263050e849ef6a5013135b4b54cb4ec7f65430d23d8f44070f22f967b3"
     },
     "dataList[id=battle_select_10111_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10111_1].dlg": {
+      "pl": "…Proszę tylko nie mówić, że mam zostać wyjątkiem…",
+      "kr_sha256": "b85cc348552e071da3f2b7b5b37ba1e861da6ebd004de42438040b10fe8f8efb",
+      "en_sha256": "27210a4627d1653d01b20c41246ac724d7fcea5a80ae1eae1131ddf1cdc56911"
+    },
     "dataList[id=battleentry_10111_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10111_1].dlg": {
+      "pl": "Okazja, by to wypróbować.",
+      "kr_sha256": "aa8d65dde144e86cf41df93484635e54b73123586b0068e83d53faf3d862bb6e",
+      "en_sha256": "fa2bebf802382cfd0e30233676ccf0222e36affadd3c0f0648c202a3d35ff688"
     },
     "dataList[id=choice_fail_n_10111_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10111_1].dlg": {
+      "pl": "To chyba należałoby odłożyć jako długofalowy temat badawczy…",
+      "kr_sha256": "f8f6137d0c9a19cec029eea3cfa4dbd8c2e674bd36a268814b92bcd6195fe3b9",
+      "en_sha256": "1ce7f1fd16c609d82e9589871120d1f8320c620c1b9d553e07c141557887ff97"
+    },
     "dataList[id=choice_success_p_10111_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10111_2].dlg": {
+      "pl": "Ujrzałem jasne rozwiązanie.",
+      "kr_sha256": "e4d5c471d25b636e058ae40f44618ddad46c03a151025092ffe6fc8d11d02483",
+      "en_sha256": "065c2789ca75e42b308868b953fff386db52768e7c03e6bd14805cde10128b1d"
     },
     "dataList[id=formation_10111_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10111_1].dlg": {
+      "pl": "Zebranie sprawozdawcze z badań? Czy może… ucieczka?",
+      "kr_sha256": "38dad0b908a01730bca0015ce2db197863113e073c01cc92cbc101c227968583",
+      "en_sha256": "0d57c2a319b1ac127a72fd7f19c64dd60a29c8827c4fcd456a968773abbfb57f"
+    },
     "dataList[id=gacksung_10111_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10111_1].dlg": {
+      "pl": "Ach, proszę udawać, że mnie pan nie widzi. Gdy tylko zbiegła Anomalia zainteresuje się tym miejscem… zdławię ją jednym uderzeniem tego młota.",
+      "kr_sha256": "922708fe9a3d3b65f16dd05630e70aeacaffa4ef21c01e547959d9db5cb8a769",
+      "en_sha256": "6d657c19ce577097e0ef4579ee263d283c86f257b7cef3e209f151e496f2bbd8"
     },
     "dataList[id=get_10111_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10111_1].dlg": {
+      "pl": "Ach, pan. Czy nie zechce pan chwilę odpocząć? …A skoro już pan tu jest,\npomoże mi pan uporządkować wyniki tego eksperymentu. Dopóki nie skończymy, nie da się wyjść, proszę więc porzucić myśl o ucieczce.",
+      "kr_sha256": "d2f3076edaa5e00defef3ac3c7bd5633479430aab8e5afd30bb122f2ec438426",
+      "en_sha256": "36a96a4f4b92429740664de4ddd69e297a9ae2fef0f72a8a45cb62f4ad89ff25"
+    },
     "dataList[id=lobby_morning_10111_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10111_1].dlg": {
+      "pl": "Na pracę w tym dziale Enkefaliny zbytnio nie narzekam… lecz marzy mi się choćby maleńki taras, na którym można by łapać poranne słońce.",
+      "kr_sha256": "fc69228f7760caab323c1bf4862afc9dfc73e749241b7bdebff127c4718e7a11",
+      "en_sha256": "bf3c0684948d199273d774957c6a8edea16e62c3d4e6b8b125748be4b13a6fe8"
     },
     "dataList[id=lobby_night_10111_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10111_1].dlg": {
+      "pl": "Słyszałem, że w siedzibie głównej i filiach dawnego L Corp. nadgodziny zdarzały się nader często… lecz nasz dział Enkefaliny bezwzględnie stawia na wychodzenie z pracy o czasie.\nAch… to, że ja i tamci badacze wciąż tu jesteśmy, wynika jedynie z tego, że podniecenie eksperymentami nie mija i nie potrafimy przerwać pracy.",
+      "kr_sha256": "e6a11846a35c8ed7c668e5a49d8b20e413d930eec359e35657a6a7231be59bb4",
+      "en_sha256": "666c88ac29f1e1429f4574096ef8a38d6cd483f2e9a9d05f42a721c35048d131"
+    },
     "dataList[id=lobby_noon_10111_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10111_1].dlg": {
+      "pl": "Obiad zjadłem naprędce. Wieść, że do izolatki trafiła nowa Anomalia, zaprząta mnie najrozmaitszymi próbami…\nA prawdę rzekłszy, na głód nie ma już miejsca, gdy samo to świeże tworzywo badawcze dostarcza takich podniet…",
+      "kr_sha256": "32018fa173d4ef335ee8bdcdada388a2521cf81f55b5693fe2023934c93c4022",
+      "en_sha256": "9c1982e64bcad9b8584157b71371a2c16d6dab380fc5aa2b68fad5eca7c03d3d"
     },
     "dataList[id=neglect_10111_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10111_1].dlg": {
+      "pl": "Skoro nasze spojrzenia się spotkały, proszę tu usiąść. Pogawędzimy chwilę. …Ach. Tym razem to nie pułapka, naprawdę.",
+      "kr_sha256": "22d4814e6f0daaa575fc38c8c582941194e54489edbed33a8ca9e51dbc122c6e",
+      "en_sha256": "bfcac18f28f9f5070b3f11d852f2f27007547ee22fa1430936bd87045bcc745a"
+    },
     "dataList[id=smalltalk_10111_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10111_1].dlg": {
+      "pl": "W dawnym L Corp. nigdy nie pracowałem, lecz kilku badaczy, którzy wstąpili do LCE, pochodzi podobno z filii.\nGdy słucham najprzeróżniejszych dziwnych historii, które tam przeżyli, …hmm. Rzekłbym, że ogarniają mnie mieszane uczucia.",
+      "kr_sha256": "542c179ab778bbc82113aa8f50725d4c52da5b761262ee4b86794eec2c84ddcb",
+      "en_sha256": "e5468e20ca7aae1361944aac8e3f0a7897238b7d38abbd6a958a2cea50a26be2"
     },
     "dataList[id=smalltalk_10111_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10111_2].dlg": {
+      "pl": "Ach, pyta pan o ten sprzęt? To wynik niedawnego pozyskania E.G.O. Pozyskiwano je z Anomalii, której nie znaleziono nawet w aktach dawnego L Corp., więc było niełatwo… lecz jak pan widzi, rezultat jest niezgorszy.",
+      "kr_sha256": "051e3e629f2b711ca8edd4afba7cac2996837120c42ae8ceddebb2cdb83fe804",
+      "en_sha256": "113910445ab06e06f307f7cb61ed012a6e8678122470e237bb49bceedfde1e60"
+    },
     "dataList[id=smalltalk_10111_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10111_3].dlg": {
+      "pl": "Nad tym, że noszenie pozyskanego sprzętu wywołuje niejakie wahania emocji, wciąż trwają badania.\nTyle że… skoro i ja zasmakowałem w zastawianiu pułapek na badaczy, zda się, że badania te mogłyby postępować nieco wolniej.",
+      "kr_sha256": "806b5f74258bd2350f329798a098367b331cb3588aab86a10b9a2016d53f97e5",
+      "en_sha256": "840a6ffdbb42ae2a190cbf3e266a0c1868f2e2f79a23151d3ac0446f770ec7e8"
     },
     "dataList[id=smalltalk_10111_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10111_4].dlg": {
+      "pl": "…Ucieczki Anomalii zdarzają się tu dość często. Nie wykorzystujemy Anomalii jedynie do wytwarzania energii, jak dawne L Corp., więc kto wie, może jest nawet gorzej niż wtedy.\nZniekształcone osobniki zachowują jednak choćby niewielką szansę na powrót do człowieczeństwa i być może dlatego w miarę rozmowy zdają się uspokajać.",
+      "kr_sha256": "f1a70cdc1046e6e0ad255338197f68b35d2e8d7fc4cdd8d3f0a089d3f47a7923",
+      "en_sha256": "9d9d40fdb604574ca4ebd6fe9988e69fa4743534f604aa62a647f4b3f025bca3"
+    },
     "dataList[id=smalltalk_10111_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10111_5].dlg": {
+      "pl": "Ta zjawa, która podąża za ogonopodobną częścią sprzętu… Istotnie, zdaje się, że potrafi ‘wabić’ cel, czy to Anomalię, czy Zniekształcenie.\nPrawdziwe ciało jest z pewnością… czym innym, lecz gdy się widzi, jak tamta mami, można by pomyśleć, że to ona jest prawdziwa.",
+      "kr_sha256": "1a74643546ccb01d8127f4b62b00da127e9facf98c241eace564bc3884cdd60d",
+      "en_sha256": "d641c31286f58505f28eb5160cfeff339f4a94d392b81cb29c5966b72150ecb7"
     }
   }
 }

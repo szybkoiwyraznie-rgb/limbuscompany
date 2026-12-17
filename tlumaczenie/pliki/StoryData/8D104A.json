@@ -1,0 +1,589 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No… oddaj wszystkie monety, co do jednej. Choć i tak nie ma tego wiele, żeby mówić “co do jednej”.",
+      "kr_sha256": "f8a6f37b12e6d33d9824312f8e84b43f265e57bb0936bb1b03811f1b5ebafeab",
+      "en_sha256": "f6c1f97623bb7be369a400b41a49b5b22e944e5942f2d9f3334b38d20f794a2f"
+    },
+    "dataList[id=100].content": {
+      "pl": "Oby każdy z nas dostał to, czego chce, gdy wojna dobiegnie końca.",
+      "kr_sha256": "6df95677ca9396180e85b2b5873eefde8f7e3ddc594305caf53600e4e831f22f",
+      "en_sha256": "48b3ef247b7a980477ea9acc1254fc7076df2de8446b793a2bacd5ad7c1f2955"
+    },
+    "dataList[id=101].content": {
+      "pl": "Od początku miał z nami iść tylko kawałek drogi, ale…",
+      "kr_sha256": "8a28f8bb374a5fce43894da41b879bbf6eb51e51a55a29f55fa7abe11683f30e",
+      "en_sha256": "c4e1d9ae1a00d746917cff55711e8eaabd41e837de4fd5be0016ea457eb42cb1"
+    },
+    "dataList[id=102].content": {
+      "pl": "Trochę to nagłe… No ale lepsze to niż nóż w plecy.",
+      "kr_sha256": "6cea11ad19633e618a04b699fdc1229884d7df8c778cab549db162893c171e72",
+      "en_sha256": "0e24699e1f2c1340e1c347d57d29f03421c3df1eb0838d4ca24a9362535878d7"
+    },
+    "dataList[id=103].content": {
+      "pl": "C-czy możemy tak po prostu się rozstać?",
+      "kr_sha256": "ce32081cc7e40c0a1d32da10119f1d2f088bcbadf4c704bae5cb41c7211787b8",
+      "en_sha256": "2a73e96c029e5e0240192396190e3d3d6b445f5c99588ee8b0122e5df6be57a8"
+    },
+    "dataList[id=104].content": {
+      "pl": "…Wygląda na to, że nie będzie czasu się nim przejmować.",
+      "kr_sha256": "2d96df3868801abe08d2b3c55b0f82072365eff7d05a7354653284a1a49867f5",
+      "en_sha256": "fc3e6da4d8543cbf69ca7c5461286a4eab6e923a42715e53d7b82b6843a1873e"
+    },
+    "dataList[id=105].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=106].content": {
+      "pl": "Wszyscy! Biegiem, ile sił, na godzinę trzecią!",
+      "kr_sha256": "fec02a9d3ef3df4f63429fbd90a8c877e16d87db72e6cb7dc50d6d075bc606b9",
+      "en_sha256": "11233116b62855287c8ea67b097818f8a8aa9d455d945703b3d3fd5cba8893b4"
+    },
+    "dataList[id=107].content": {
+      "pl": "Co? C-co jest! Powiedz chociaż, czemu mamy biec!",
+      "kr_sha256": "92ae59558de688914b540fd7df60795627661509073ec95f312e45f9520a8d94",
+      "en_sha256": "041b6a204a1de84f94d3cc8dba04188b0594f15474b00df61c808182f3906ac7"
+    },
+    "dataList[id=108].content": {
+      "pl": "Patrzcie przed siebie! Z podłogi… wyrastają ściany!",
+      "kr_sha256": "5bd404499cca4e1fd97ac2d745d6076a8bd2adf4bb41cc61a801ab846aa33b12",
+      "en_sha256": "3babaca93f59df32ebaf5c0433dad972fb0d7a9a6dcb10d1a8230d5f4790e62c"
+    },
+    "dataList[id=109].content": {
+      "pl": "Jakby dopiero teraz chciał nam wyjaśnić, co się dzieje, rozległ się rozgorączkowany głos prowadzącej.",
+      "kr_sha256": "f954f26a912f419f04375ad05ab88f7f9431304ff8f89f1e32fe0a88dc4a0edd",
+      "en_sha256": "c6949bc3732513638cde1a029665385052698377e6794a3ab26bbfd04f6068fb"
+    },
+    "dataList[id=10].content": {
+      "pl": "C-co to ma być!",
+      "kr_sha256": "440c353ce522de6b3ae7dacf3ba58f44244634b17544a44c649e0257b2853a9b",
+      "en_sha256": "e10a83c6f873a5c447821efe89cbbbee49c19f8f60d7909d325910c275ee4144"
+    },
+    "dataList[id=110].content": {
+      "pl": "A teraz~ nowa zasada!",
+      "kr_sha256": "7271c84f71249f38bb03ab0b1e4f4bbaac658db1943e461bf2dd6413fd515a47",
+      "en_sha256": "3c5520e923517d2fcb6ad5f4a708e8e9457bfe04e101ada196ba50831391b42e"
+    },
+    "dataList[id=111].content": {
+      "pl": "Dla drogich widzów, którzy pewnie się nudzili, bo kandydaci poruszają się zbyt ostrożnie… od tej chwili co jakiś czas przestrzeń, w której mogą przebywać kandydaci, będzie się kurczyć!",
+      "kr_sha256": "1a687df5b6815fde2f06a94b26fc27eb7ee7cd081b2428befcf39e5ec073f5d3",
+      "en_sha256": "fcbaaa43a6695ae8747a7dba490c9fa2640bd8effc68c347e8a13ecff0e58c2e"
+    },
+    "dataList[id=112].content": {
+      "pl": "A jeśli ktoś nie zdąży wejść do zmniejszonej przestrzeni i zostanie po drugiej stronie ściany…? Oczywiście zostaje zdyskwalifikowany!",
+      "kr_sha256": "6392457116fddf55943219393b60af12cbc3d545a3951a18a0452441d0364e42",
+      "en_sha256": "f5172c4b5061b724f9aa35f4472de7f52eaa0216397d180f97beb981f2eedfda"
+    },
+    "dataList[id=113].content": {
+      "pl": "Tak myślałam…",
+      "kr_sha256": "719db776106f6cb72dc113142e3d60fbb1291582685c44b19de42f31089f2d21",
+      "en_sha256": "a4ef0f2cb184600ff02f8a37d439a571dc699c03f058596f51a2b893e20931f1"
+    },
+    "dataList[id=114].content": {
+      "pl": "Ach~ Kandydaci wpadają właśnie w popłoch! Jeśli ktoś niepotrzebnie zaryzykuje i zginie zgnieciony ścianą, trudno będzie posprzątać, więc lepiej się pospieszyć!",
+      "kr_sha256": "2354f501615733622f9b9e1ff3d1b542eebf223c5f779ffa8679b5f80885d491",
+      "en_sha256": "b8f0c05eb945f34fc80c446cb8a42557b08e72d47f0f41ca9ca0e2a99c729a30"
+    },
+    "dataList[id=115].content": {
+      "pl": "Przy wtórze drwin prowadzącej biegliśmy z całych sił ku miejscu, gdzie z wolna wyrastały ściany.",
+      "kr_sha256": "c89c113faffed2b4c6f64f518095fd4ce364c01d40fec12c5762e0ce502a84dd",
+      "en_sha256": "5918d9827ac13917e4a1e44c5891b4c538188ed6df27846c15ac983ec40854ea"
+    },
+    "dataList[id=116].content": {
+      "pl": "Ojej, jeden z kandydatów potknął się o włos od celu i nie zdążył przejść za ścianę. Oho… Jest też kandydatka, która została sama, bo jej klan rozpierzchł się na wszystkie strony. Ojoj, proszę pilnować monet, żeby nie wypadły!",
+      "kr_sha256": "bcbe48ac3ab123a42657c656f36c8f725f6dc9da4674cbd2884b63fbc0a45a56",
+      "en_sha256": "7b43e427bfd86c98edfbb31acc8d6b7f0e3dcf3f8eeabac00de8339298b07b1c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Oczywiście jeśli ktoś straci nie tylko monety, ale i życie… pomożemy w wyjściu jego zwłokom, ha, ha, ha!",
+      "kr_sha256": "6de6f9a934443c551082d8da5b4868322e8bd112ee84b51b55a56d578eee0ca1",
+      "en_sha256": "2e98d047f1b07934dff0db1185f03cc3af52252aa92049ec8b2d97eb4b45ea88"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Słyszałeś. Wolisz wyjść jako trup czy wolisz zachować choć to cielsko w całości?",
+      "kr_sha256": "ffd58d9916b3ca5ec54164ff67be12aef83a1bd66a8837f71a423684801e3721",
+      "en_sha256": "3d302403d48201f9c0ec5917dcb5954ceb807e07d8aff13f20cbc576fb229a5f"
+    },
+    "dataList[id=13].content": {
+      "pl": "Oddam… wszystko… Bierzcie, ile dusza zapragnie…",
+      "kr_sha256": "93dc6e57f0601847c2ccbe7884388703114f7a2a1cd7a741011da30424e9c6dc",
+      "en_sha256": "b004c40a6d46d9c9ffe5de9e7faadb8ab2cd8a5e01e078e2fd56b23af6bf775c"
+    },
+    "dataList[id=14].content": {
+      "pl": "Oto jeden z kandydatów rodu Shi odpada. Przytłoczył go impet klanu rywala.",
+      "kr_sha256": "dc42ede536de8a8b165e083b05a166dfc9a52b10cadd4595ec5454eddc9f2a9b",
+      "en_sha256": "0fbf8dc92ec056793bd90d32de2a254c6ca8cd049510082ed4b0bd5d81c44f98"
+    },
+    "dataList[id=15].content": {
+      "pl": "Wyeliminowanych prosimy o wyjście na korytarz, złożenie broni i oczekiwanie. Wyeliminowany kandydat traci wszelkie szanse i prawa w próbie na głowę rodu…",
+      "kr_sha256": "af1bcb28b189a07dacd94458c7569f8e5655416b53e61d6a554b862e939b7b1b",
+      "en_sha256": "5244570b091d44a5111fee198d3a415ed05ac0e9788e94cb615642837d79bf7d"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ach, przypomniałem sobie, to był Shi Huazhen~",
+      "kr_sha256": "a12688b732e7169a5598d12225e1508e609658158d77580843575bad225efa27",
+      "en_sha256": "2072eaa23636ad95cd6702432e2e8cd0a4a159ad2a3f0fd07c8276107d0d5d78"
+    },
+    "dataList[id=17].content": {
+      "pl": "Czyli mamy już siedem monet?",
+      "kr_sha256": "121fbdc5f72aee0a934253c941f43a1a4c6460b6bebe4ab20dad6afcbde1eca8",
+      "en_sha256": "79fb525415af829a256424d415a0bf424f2eaa66062342820bd12dd744bcc3c7"
+    },
+    "dataList[id=18].content": {
+      "pl": "Niezłe żniwa, co? Oby szybko się skończyło i obyśmy wyszli z tego paskudnego miejsca~",
+      "kr_sha256": "a165d19f40e08fe8ce788638daf91fd655324d5fed4f113209e51ceaf1ace886",
+      "en_sha256": "5005d901e5109b17631a82169faeebcc92db34582c884bf23d0e31d850980eed"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ponurość zalega tu gęsto ze wszech stron. Zda się, że urządzono tu jakieś laboratorium…",
+      "kr_sha256": "9769c57b8e682882109b90c5fc67f06d3f7330e3c6bcdd11f4e1da49e5406e22",
+      "en_sha256": "2579e912a857ae82babfc73d054124e6e1eb8f53a6fc1a44faf0fc2209c04251"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ugh… Ale jak mi zabierzecie wszystkie… to od razu odpadnę…",
+      "kr_sha256": "190f32b44139b886121be4d818439229e041e59abbdcd11eaaab041d906ada0e",
+      "en_sha256": "b4f9c688d225da7eb3ae2beb58b7cd1317b6a9c7d4932cadda82e1c96e02da8e"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wzrok Yi Sanga powędrował ku rozmaitym przyrządom porozrzucanym bezładnie dokoła.",
+      "kr_sha256": "e8f9affa8b98b7489cf36cf3df2d18faff91c43fda91797ab5ad476364b697db",
+      "en_sha256": "cb6626703e3840a4eea6eecb01c573586a8d9cec9cc36a8cdd36424d678900e4"
+    },
+    "dataList[id=21].content": {
+      "pl": "Pewnie laboratorium rodu Kong.",
+      "kr_sha256": "b413eb0ae1d4ad82a982e856ba3ba5f9bd67b4f26b6a29477875ca4296be253e",
+      "en_sha256": "4067ec64e01e17b8936ec9eb89fb1a10608b87a1df5c3a375171229f76e5b0b3"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ach… Widziałem tablicę. Podobno złamali Tabu czy coś i cały ród przepadł.",
+      "kr_sha256": "d263d16236a0f7fcc157af71783cd2b21925b6d2e5ca3c8e8d6b198703c57df8",
+      "en_sha256": "b28d7483e79894be2f878f80ef72bc00dd0f4f957f5f5f7ec183cab97e1bea84"
+    },
+    "dataList[id=23].content": {
+      "pl": "Sądząc po tym, co mówił pan Hong Lu… i co słychać o rodzie Kong, t-to naprawdę wszyscy chyba zginęli…",
+      "kr_sha256": "39243b4b3511a295c6d0db92615fe59c12a576fca5c5b31a7cc41e88291e2f54",
+      "en_sha256": "e45d4b7dd02295234362a7dcd6c63cb59a6791d8228806b66f4a4476fc37625a"
+    },
+    "dataList[id=24].content": {
+      "pl": "To było, zanim ród Jia urósł w taką potęgę jak dziś…",
+      "kr_sha256": "722525281e2bc9a8b72b2ed3836d538b86a1b41a2713f45952ba1719cfc6c851",
+      "en_sha256": "3e095d7522ad7393338e7d8f5eb079d98fa2e2139e615d32a35e0f91575ca5d3"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ród Kong był wtedy naprawdę wielkim rodem.",
+      "kr_sha256": "4a995b7c9a6e0331576e6e4ce25028b8666b8ba833b9847bd7a7dbe636191078",
+      "en_sha256": "1bd9ceb1abbcada938ce914e938265d6000695933fb78f8806561220050c1d5f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Bez przerwy tworzyć pigułki o przełomowych, nowatorskich właściwościach to nie lada sztuka, a im się to udawało.",
+      "kr_sha256": "7f92a2d34611db22f25e2dbea858c57e01cb121e50e904b5399615045aa73703",
+      "en_sha256": "8d9d02b6cb08c257e66a26411f31f934e75d6086e8e4ba206412702adb86574d"
+    },
+    "dataList[id=27].content": {
+      "pl": "Zasługi rodu Kong dla Miasta sięgały daleko poza Hongyuan, więc…",
+      "kr_sha256": "4d9ffa2bd7fea0b112bb150a74da4e8530a8a140139bff9d82366ff7540cc949",
+      "en_sha256": "0a053ae4346a5684f3a0277e807a6906c5dbc2f842ac799314c3ec84e779857a"
+    },
+    "dataList[id=28].content": {
+      "pl": "przepaść była tak ogromna, że inne rody mogły tylko patrzeć na nich z podziwem, zadzierając głowy.",
+      "kr_sha256": "114a537634650bcd7baec34a433e0048688ae947875b31508347b6a5480e18a0",
+      "en_sha256": "ab04825e50670014c1b93b7b7067327f6cf3ab12727cc40d5be9085a34630d77"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tak, słyszałem, że prowadzili wiele rozmaitych badań.",
+      "kr_sha256": "d0e6870857912af7fb6b25a1c98d0dd24ca1d53c13f8c37103e7656987f3ce29",
+      "en_sha256": "40646318855d064c42785322a826ab4d7e665b4b5c928c0ef554e330e0a44409"
+    },
+    "dataList[id=2].content": {
+      "pl": "Właśnie, świetnie się składa. Czy odpadający są tu straceni na miejscu?",
+      "kr_sha256": "644ca4d986319e12f7121c6f8d1cfd87f413bcc2aff5c236369325bf59fa9150",
+      "en_sha256": "a37dcf872dcc7e0b2cae53cd5690f6ace041b29985e85ecd744880da93ee3b10"
+    },
+    "dataList[id=30].content": {
+      "pl": "Choć skończyło się to, cóż, niedobrze.",
+      "kr_sha256": "849b784a6061d6881759de9628795eff84f07fb440c58a95fc0b30b03082b4c6",
+      "en_sha256": "d96585991415cc35a680971c5e9baa8d2393d2b84267dd660b1055458476f70f"
+    },
+    "dataList[id=31].content": {
+      "pl": "Czyli nie zostało nic, co by mówiło, jakie eksperymenty tu prowadzili?",
+      "kr_sha256": "e9badad479d34fea9aa5f3b0288f8e74448ce0b664c278cf5191f78fd8c11bc3",
+      "en_sha256": "a1170656c3863324bb4e30d543c4779eb3276842b789d95e7d652a10d034a564"
+    },
+    "dataList[id=32].content": {
+      "pl": "Właśnie. Wszystkie materiały na ten temat w Mieście przepadły. Jeśli coś zawierało informacje o eksperymentach, Szpony nie zostawiłyby z tego nawet okruszka.",
+      "kr_sha256": "8c4da4b419c1aee4e3d9596a35173a073377848b830c270894f5e9cf2ac13b17",
+      "en_sha256": "2bd9335c50a99cbaa39aa5b437bccb7f64fde8bf9865c3c7151e710dc9a04628"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Może w pogoni za nowością chciwość wzięła nad nimi górę. Czyż to nie rzecz pośród badaczy powszednia?",
+      "kr_sha256": "734e8acc5a526984c2e36e663dee5601ff98aaaa42b11b85c8a121718a9bbbc7",
+      "en_sha256": "0d043f672f23cb6a646db5c053e6c02f973f2b7da25b676924a353dac756dc55"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ludzie z poważanych rodów Hongyuan przez długi czas nawet głowy nie odwracali w stronę tego budynku. Mówili, że to bluźniercze.",
+      "kr_sha256": "ce4d95420ea14687d65042d4787bbb8e7bf336f7d0aeacc929d0af9e53d7338a",
+      "en_sha256": "5201191ab51e3e8d53889058f97f6b7e0718a2af3a680a786c28ecd46bf44784"
+    },
+    "dataList[id=35].content": {
+      "pl": "Byłem wtedy mały… więc znam to tylko z opowieści dorosłych.",
+      "kr_sha256": "5b0e2f5232c7f96b791de7b53aa9ab4799d00cf337655228951f6f86361ac75e",
+      "en_sha256": "164f50444848b205be4261735222319395d290d44f4cffc59b6c657f3f72a31d"
+    },
+    "dataList[id=36].content": {
+      "pl": "Panie Hong Lu… pamiętasz ów czas?",
+      "kr_sha256": "cef4658b57872ff85513b7536530ae3060b5efb87503dbed0d6c520eba7e0b2f",
+      "en_sha256": "74f709a3d26f3d31845d32cc27165f46d9bc50eecbacf22f8bb0b982e5c858fa"
+    },
+    "dataList[id=37].content": {
+      "pl": "Miałem wtedy niewiele ponad dziesięć lat, więc nie pamiętam wyraźnie, ale…",
+      "kr_sha256": "be9d75c50859890031633540b9952304280be8d58726a0e6425104974d30bc34",
+      "en_sha256": "816eaae4b54b676425cb8ed0344a5630a8354300f632f91373e3d254a14e707e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Tak, pamiętam, tak się składa.",
+      "kr_sha256": "c188fe5a5a2d82d340db39a99b7b4bedfdea05f94c82cdc5d16242723cebb492",
+      "en_sha256": "7b47f7c79f69631f38fe17ee79cb2965f06a15e35e73395e75755689f479cc28"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Dzień, w którym chciwość stała się tak ciężka, że nie dało się jej udźwignąć, i nad rodem Kong runęło niebo, a pod nim zapadła się ziemia.",
+      "kr_sha256": "46a14a0af54329ca08c25a006a7afab9d68c299c6ad9fca970d750eb07686c5f",
+      "en_sha256": "a16433c606ba83b45d6ec5ee3f206033b680570343aaa562f280bb2cb1dd1806"
+    },
+    "dataList[id=3].content": {
+      "pl": "T… takiej zasady nie było…",
+      "kr_sha256": "e88a8a0cce555ec61d8f3982a7fe8645a32c84c93201bf3cf681689fd1f4503a",
+      "en_sha256": "162ed6bc9cc0e3d7883b8244900bf071fcdbde55d35e86c31afaee5b74e1d4ee"
+    },
+    "dataList[id=40].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ale przecież i my kiedyś znikniemy jak kartka papieru.",
+      "kr_sha256": "c55d7225cbbbb379d8b10f6a8baf213098b79b4c0ee5ac1a117a0794ad908da8",
+      "en_sha256": "38ad758430b66d46ce08b830ca4a45f5183cd5f1607db641a03a8978979a2859"
+    },
+    "dataList[id=42].content": {
+      "pl": "Więc… chyba ważne jest, żeby się opróżniać, by niczego nie było za wiele.",
+      "kr_sha256": "3078b85898cc2d5f737a5f0e065666e5f2057eedc511246f2da3fd2c711e87a7",
+      "en_sha256": "97543fe87b96fcaf4fa45f8f2d661f1cb1fb9258792bd7b1c94b4fee090431a6"
+    },
+    "dataList[id=43].content": {
+      "pl": "Hong Lu mówił o dniu, w którym w jednej chwili zgasło życie niezliczonych ludzi, zupełnie spokojnie.",
+      "kr_sha256": "f6f63d2fbb0375690664cab55c03b1103392ac3884d13b5447048478368d45bc",
+      "en_sha256": "4f912749316817780fd2e6ea5a44c91719522b0a54cb5b481a4db7170eab8c3f"
+    },
+    "dataList[id=44].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=45].content": {
+      "pl": "Także dziś… dla bezgranicznego… dobrobytu rodu Kong… i Hongyuan… wszystkim… przybyłym… dziękujemy.",
+      "kr_sha256": "058150eb49efc168a79794b43b50d8a01c61996599f77883b0b3c1eaace39d2b",
+      "en_sha256": "827fec0aa8ae1bb229314e6003ea382a74d71c1f675b490a6668ff9820ba91bf"
+    },
+    "dataList[id=46].content": {
+      "pl": "To… pewnie głos nagrany, zanim ród Kong wytępiono.",
+      "kr_sha256": "cdcf8a0df5529aafe97828abf5bcfd20bc5284a8e7027a8661ea867321d94a10",
+      "en_sha256": "debce2cadc2b1be36d0617ae49753b8ac1c4595d789b305ce334a6ee371ad8f6"
+    },
+    "dataList[id=47].content": {
+      "pl": "Jak zawsze… niech i ten eksperyment… się powiedzie… by wszyscy w Hongyuan… mogli zbliżyć się… do wiecznego… życia…",
+      "kr_sha256": "92350d30a5e6c4e06de138aba6021c929ae219deed8e792cdd1aa252c2e27ebe",
+      "en_sha256": "473a82de6196265d176a58cd171fb79ae7813b13337fd8fe10214c5b432338e3"
+    },
+    "dataList[id=48].content": {
+      "pl": "Na pewno… nam się…",
+      "kr_sha256": "e8c64c01aa03f35fd878173f34eaf981fb1084fa25229b55ddc55185b728d6ed",
+      "en_sha256": "05bde7f801238832abe12c6b4956e1d6a3a515ae115d06c61aa4baf0f2d40166"
+    },
+    "dataList[id=49].content": {
+      "pl": "Na pewno nam się uda, dlatego prosimy wszystkich uczestników eksperymentu o dołożenie wszelkich starań.",
+      "kr_sha256": "e17dfa6d7de831883e19ffa7063de41425f32161375545609ec86789f2a9e51c",
+      "en_sha256": "3108a1e88fb23c27e91a1895040db2d67a1304a2586e7369d1b5b2384ebb57ee"
+    },
+    "dataList[id=4].content": {
+      "pl": "Proszę państwa, kilku kandydatów doczekało się wreszcie gorącego spotkania.",
+      "kr_sha256": "3e631b1de1136b81e178a2684d7ddaa0c0e5198eafb8ae9fb75af3a1e4a30ee2",
+      "en_sha256": "05f2fa3b738b3970b862c0ccc3cff3336b76b951a78c69543e639bc4db976605"
+    },
+    "dataList[id=50].content": {
+      "pl": "Rozumiesz? Poprzednia pigułka nie działała jak należy, bo pomylono kolejność łączenia.",
+      "kr_sha256": "c272c7266e61c38b36612cfc39605bc6bff00bad05523e2b93a3f5b9e9a938e9",
+      "en_sha256": "ffffa9255757906437f4a2f9c72c1a82c31ab4c02f2552a3b2a986817e97ea7d"
+    },
+    "dataList[id=51].content": {
+      "pl": "Weźmy krokosz, który ma naturę ognia, i rdestowiec wielokwiatowy, który ma naturę wody: z natury się zwalczają, więc zmieszane bez namysłu wywołają reakcję odpychania. Co w takim razie czyni ród Kong?",
+      "kr_sha256": "2f3b708a20eadf3073940ebf094575ff3d818ae98db2b2fb1aeecb59b9813124",
+      "en_sha256": "6d6fcf74dcb955e842635c8f8a0df082edde220b2579286dd261d067b101f865"
+    },
+    "dataList[id=52].content": {
+      "pl": "Hm. Jeśli dodać pośrodku złoto albo białą piwonię, w których jest moc metalu, moce składników zaczną się nawzajem wspierać i połączenie stanie się możliwe.",
+      "kr_sha256": "eeb96002c0cf862d87215f7e2632a1787c7b7b91bd00e467f42f117aba0c68a6",
+      "en_sha256": "5a60861302aaf52eb8de00f72f6fee5e39af33294676e218572168621e9cf596"
+    },
+    "dataList[id=53].content": {
+      "pl": "Owszem. To podstawowa metoda łączenia pigułek. Lecz w istocie… składniki, których używamy, nie podlegają jedynie pięciu przemianom i ośmiu trygramom. Choćby zgadzało się pięć przemian, składniki o naturze cyklu sześćdziesięciu par mają w rzeczywistości inne działanie.",
+      "kr_sha256": "6d6f3e28f7ae6a1c626a4c708e18282ba8a061d3fd20be56962ba0f67c902d7c",
+      "en_sha256": "e5e79a261c0cef4ea416f308c0fdc7eb88ffc9ff2c294617a08aa5177dd6faf2"
+    },
+    "dataList[id=54].content": {
+      "pl": "A że zasady yin i yang zmieniają się wraz z czasem i miejscem, nawet przy tej samej recepturze godzina, minuta i sekunda, w której pigułkę sporządzono, wpływają na jej właściwości i jakość.",
+      "kr_sha256": "c82783ef3ece276d6a7c67de06db1666781eb7af0e951a8476ca6b26f5675495",
+      "en_sha256": "327c841149394fb6f2d6359c31e8ee58f1fcc7960621a7da9493f7bad7018785"
+    },
+    "dataList[id=55].content": {
+      "pl": "Czyli dlatego… choć ściśle trzymaliśmy się dawnych receptur naszego rodu, pigułki wychodziły nam o różnym działaniu.",
+      "kr_sha256": "6694ab18c7a154a19359d5df845b131047116c2a9f7b98c9a68eb9701be91d23",
+      "en_sha256": "894deb26a8e9fbd63da6676107fe6902b5dd7107a9c5345781762e82f8061209"
+    },
+    "dataList[id=56].content": {
+      "pl": "Zmienia się to także zależnie od tego, gdzie przechowuje się gotową pigułkę i kiedy wyjmuje się ją z cienia.",
+      "kr_sha256": "60dd3947f6ecede1660a09272ac1106105c7a0d85a3ec7877f347b7e25a9e2ee",
+      "en_sha256": "efdce65032493c8cfa11cfedcc68f25319e5078f9fea53df0fe5819776f9e982"
+    },
+    "dataList[id=57].content": {
+      "pl": "Kto chce być prawdziwym mistrzem pigułek, zawsze musi przenikać harmonię i niezgodę między składnikami… Zapamiętajcie to.",
+      "kr_sha256": "68f06bc31b6b21f65494fce79d15d8abcb5f43f78e7509fdbb63cd31ed55e721",
+      "en_sha256": "a30ea782b25ee98765467c83252bec81a36437e2c1e464f8820f6979653e6f52"
+    },
+    "dataList[id=58].content": {
+      "pl": "Jak zawsze w sprawach pigułek twoja biegłość nie ma sobie równych.",
+      "kr_sha256": "fc10641afd549e6b912cb8c859f1066d0fb020cd3ef0713f1c030aca89630476",
+      "en_sha256": "167a904b4be4b2059636963bf12b9fb95a2bdcb885b862b031941fc3c08964ce"
+    },
+    "dataList[id=59].content": {
+      "pl": "Krzepi mnie to. Nikt prócz ciebie nie wpadłby na to, by tak spróbować połączyć składniki.",
+      "kr_sha256": "d04e6641f6f60cbad7b7efe930f337f26ba7419fa91f440ee045b159162247e3",
+      "en_sha256": "165a081f54430a6089ace75703907c28f8f33e8c714c5ab581d5fe404173d1d1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Sednem tej rundy jest zebranie w wyznaczonym czasie jak największej liczby monet.",
+      "kr_sha256": "b5d6196d41b38b9f8aeb74ba46f73141088ab6b8ece7044e1aad3e5b20a114c6",
+      "en_sha256": "370a930211f2c8393b541257a9e4be90ef3a4e1112289860a4c5819b7302d8bc"
+    },
+    "dataList[id=60].content": {
+      "pl": "Od miesięcy nie mogliśmy znaleźć sposobu na skutki uboczne, a pani rozwiązała to tak prosto… To my powinniśmy się wstydzić.",
+      "kr_sha256": "2328ca0f1a6fa158ac53f045d96061ae204c778c551e57c3995772ca531a961e",
+      "en_sha256": "de910aeee4853927e1b75a1ad24bf8537a2846c7f702be1f8a4f593b016dc614"
+    },
+    "dataList[id=61].content": {
+      "pl": "…To tylko zwrot za waszą szeroką i głęboką wielkoduszność.",
+      "kr_sha256": "9d005984d7acaafa4155e65b01487caca042fa7b7587cecf304f2435c69a850e",
+      "en_sha256": "2807d2db4f53e1dc45c23c053f2629aaba8f3530a930f30ec5ba26606246794c"
+    },
+    "dataList[id=62].content": {
+      "pl": "To zasługa zdolności i zręczności czcigodnej Jia Mu.",
+      "kr_sha256": "bd9621cf2b225fa2905b7a489ed13c0ea982382d365cb244bfd876df28155f4c",
+      "en_sha256": "aed798ce245d93d396d5a2f596b5480a67fac24223804f86622e4b4e8a1e14ec"
+    },
+    "dataList[id=63].content": {
+      "pl": "Uważam, że wielu ludzi powinno długo podziwiać to, że doszła pani tak wysoko wyłącznie dzięki umiejętnościom i przenikliwości.",
+      "kr_sha256": "02c7936e2c4a85966751335b2e508c0c950f374e81dbcff86f40e96e00b46ab5",
+      "en_sha256": "3aa169cd01f2c09fefd8631a8c8543312950373f0dba47ee7f71e01d24dc09d8"
+    },
+    "dataList[id=64].content": {
+      "pl": "Czyż wtedy dzięki pani wszyscy nie będą żyć z nadzieją?",
+      "kr_sha256": "7edc9dc6fc7e8e8b4118d71da0c2e29abc7a60160a941175f5520d92c2e2a8d8",
+      "en_sha256": "539db1f23d80f5de5c2ef54d3811f5f09023f6dfd20b31ce12e82f58b4000f79"
+    },
+    "dataList[id=65].content": {
+      "pl": "…Słusznie mówisz.",
+      "kr_sha256": "6f504ac0cff3f6406c9f0ee99e7c8da6343239714ab2d2b64e7f57427738acce",
+      "en_sha256": "d92d43b1b4fe4431055404f7a8a2f3cd89433292fb3f9857351cf49f83e9147e"
+    },
+    "dataList[id=66].content": {
+      "pl": "Któż bowiem mógłby sobie wyobrazić, że ktoś z podupadłego rodu Shi, bez porządnego klanu, obejmie godność głowy rodu?",
+      "kr_sha256": "2f9df7a4f5f6321757f174e16169f15644074c214133cf262e8eda7490b230d0",
+      "en_sha256": "82d528dd67f156606c792ea18272c90e6874b71109169b3143b95e70def07e70"
+    },
+    "dataList[id=67].content": {
+      "pl": "Ach…! Nie to miałam na myśli. Jeśli moje słowa panią uraziły…",
+      "kr_sha256": "312af5710032e5023f2a1ebc376abe436c576d472ee2c63d8fe6c7f583680e71",
+      "en_sha256": "2355971081b3d09fb5c49525f0e39f668b67bcc8207f3116d57a36e0e386477b"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ależ nie, rzekłaś szczerą prawdę.",
+      "kr_sha256": "8e794e488b86e4ecda9ed41f4125bdfc0b49bcfd9ef0b7fe53db2c579e1ced0e",
+      "en_sha256": "b2905742b6023ea097cdc1ccdf4f6ab362632e826809034a3d6fc55c8745f81c"
+    },
+    "dataList[id=69].content": {
+      "pl": "Wiem lepiej niż ktokolwiek, że zawdzięczam to wielkoduszności rodu Kong. Gdybyście tylko chcieli, z łatwością odsunęlibyście mnie, nim zasiadłam na miejscu głowy rodu.",
+      "kr_sha256": "7935fc8b1cf19dbaa8e4a7be09841ca5b74872e1170f0490ee36ce4495ce42dd",
+      "en_sha256": "bc76bf9dbf3b348b4591bb8cdf96f7a22336c74788d1122df7edede448fb92cc"
+    },
+    "dataList[id=6].content": {
+      "pl": "Współpraca i werbowanie sojuszników to piękna rzecz, ale kiedy rozmowa się nie klei, siła okaże się świetną odpowiedzią.",
+      "kr_sha256": "96ab37cd9cbf4b979096f98d3373bfa27b13888c3d5e6cc744ba8e8a453ed28d",
+      "en_sha256": "5b1faf3a9830831a02ec5168d2d30557ce541e52be41c1d7fcfe6d3653fa3b35"
+    },
+    "dataList[id=70].content": {
+      "pl": "Gdybyście pragnęli jeszcze umocnić pozycję Kongów, nic nie stało wam na przeszkodzie.",
+      "kr_sha256": "e16998926f1e879f5ce1ea86fc30b1400a0f5a12c858662b802d812d8c5ffe98",
+      "en_sha256": "a6f10aedbae5e438b9c294503b5f52239bc87238635e055e30b7c534ff5a211f"
+    },
+    "dataList[id=71].content": {
+      "pl": "Przeciwnie, nieoczekiwany wynik wojny o schedę rodu wzbudził nasz podziw.",
+      "kr_sha256": "9bd2b768562106a32a3d3963503c9d8a0f2d827b9d721c6a3c321540de707ff7",
+      "en_sha256": "59409b53df2ba46d2ae0ea7142a0f5ddd3541004214e537881daa068d9aa7a10"
+    },
+    "dataList[id=72].content": {
+      "pl": "W warunkach, które z pewnością nie były sprawiedliwe, mądrą strategią wywalczyła pani pierwsze miejsce.",
+      "kr_sha256": "95d8a798f54403a5be927e2e6aa458a98a5faa1adf6373f5afd4bb6dba6041c1",
+      "en_sha256": "4be901b280d0c323d7c25d8c00700a4c749b36130c5b9103aa396d56fb1f190d"
+    },
+    "dataList[id=73].content": {
+      "pl": "A do tego i tym razem wsparła nas pani słowem i czynem, za co jesteśmy głęboko wdzięczni.",
+      "kr_sha256": "89a6ef07e2c23c0f54f0b6ecaa9fe8ba3f599d3a04726a65538930c3d54fa95d",
+      "en_sha256": "448cd6535af764d7f74c5b99f9d48ee692858b1b78042cd13f834c8338bc58ee"
+    },
+    "dataList[id=74].content": {
+      "pl": "Ach, dajcie spokój, to ja się cieszę, że mogę się podzielić tą skromną umiejętnością.",
+      "kr_sha256": "8a1eddf025123c179961abedbc5709c3795d0128d4f9c2e803ec6fa99ba95c6a",
+      "en_sha256": "8db41a15c69fdb9053a6eff1071b88b56845e99247f6cda1d9ac89fdf49dccaa"
+    },
+    "dataList[id=75].content": {
+      "pl": "Czyż wszyscy tutaj nie pragniemy jednako nieprzemijającego dobrobytu Hongyuan?",
+      "kr_sha256": "22ed038c58f81ce275b8fc9eab193121c9370a2c1ad04c785476a668c2215af0",
+      "en_sha256": "69b4e3c51df84e9f1992156c3db3f2c7fce322929fd034736c82250948d19e18"
+    },
+    "dataList[id=76].content": {
+      "pl": "…Babciu, czy znowu robi babcia nową pigułkę?",
+      "kr_sha256": "b1a5ea517e6e9a4386d0a5d3719aebc5ecbff74504a7fb5ff59fe28e523b3afd",
+      "en_sha256": "64135c908228bbea95c1afb6a7b74ec9cd077fb502ca0b0a557e9dbce1b6fc51"
+    },
+    "dataList[id=77].content": {
+      "pl": "Tak, mój mały Baoyu.",
+      "kr_sha256": "bac20f3a79d86056101a0b11c6be20e5e3729d4eb769ae87ca65ce045079c306",
+      "en_sha256": "647f3a3d6de64bee0d3f65ee1fc21859663ea7e3b56bff4db0bba644a363c184"
+    },
+    "dataList[id=78].content": {
+      "pl": "Trzeba bowiem spłacić karmę, którą się otrzymało.",
+      "kr_sha256": "9ef2b5fae9d6b4d9819ab4205ed50ed8f15476eadd0157b493c26cd1b5351b55",
+      "en_sha256": "fcc834ea6440fb3c43530bc2d2d7e8d2268cb3c25b98ca67b3ee9f82971e49d4"
+    },
+    "dataList[id=79].content": {
+      "pl": "Czy ja… zawsze muszę tu przychodzić? Z babcią?",
+      "kr_sha256": "d6258f62806caae602431cd4d4435ac86d1c51f4eb720f848d7413ebb6d58a05",
+      "en_sha256": "41c55376697d5f9aa2720a2f92502218d5711f38cce406816f04c0a0e2966eff"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale spokojnie! Kandydatom, którzy stracą wszystkie monety, w opuszczeniu areny pomogą cienie Hongyuan, ukryte w każdym zakątku budynku.",
+      "kr_sha256": "c416d65ff9abed80334591abbd7551cd2cd771e4fc67230ea59f3254d1f7179a",
+      "en_sha256": "1e06778762fe0259e483ea97f77c630c376b1d1ae46ef36edcec1592bcfe6e16"
+    },
+    "dataList[id=80].content": {
+      "pl": "Tak, albowiem ten widok… nie będzie pełny, jeśli ty nie będziesz na niego patrzył.",
+      "kr_sha256": "c7dac623ccb2b7a6004e8e273561e1baf8a361bbc3abbaf7bd67d7cf51fd3b65",
+      "en_sha256": "b6a789ab6d5f1c6158b3808e0045be9ee586ba69bee7641068b1daaefb7460bb"
+    },
+    "dataList[id=81].content": {
+      "pl": "Panie Hong Lu, czyżbyś bywał tu… regularnie?",
+      "kr_sha256": "a94c1192b1b9f3ae2e4922b5a53c17c469e2c76010d7002a7c428f6818600ea2",
+      "en_sha256": "a7a15867e2eda473d57cdd97365934d137dba4766cbdcbd63dc781c235574b24"
+    },
+    "dataList[id=82].content": {
+      "pl": "…Tak. Babcia brała mnie za rękę i przyprowadzała tu, żebym się bawił.",
+      "kr_sha256": "56b76d732707065d89cb5baba4751d6651e90c03fe288ba8eef048ee7ea49c2f",
+      "en_sha256": "31c63b350b228f2a16c8ec31cc5a61d85c945ae09ac425d911926ab169ceb18d"
+    },
+    "dataList[id=83].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=84].content": {
+      "pl": "A, kiedy wy na chwilę odpłynęliście, ja znowu sobie pomyślałem.",
+      "kr_sha256": "5af3ba13a9067b41bb18378756686161f982fc4f6b1199e4bd29818b9aff9fef",
+      "en_sha256": "9dcaee5d7e04a59e9d58b6f4bd1ef24d5d470975f3b9cd686950a218f2320fd6"
+    },
+    "dataList[id=85].content": {
+      "pl": "I przyszedł mi do głowy dość ciekawy pomysł.",
+      "kr_sha256": "abffbe545422ecb928152a53676970d4c46e9fdf9de9ed29b342a590e0236cee",
+      "en_sha256": "b0c6f7f1b58212386f1e88d0f662fff48d770aaad197d8a8d6857bf71b1640d9"
+    },
+    "dataList[id=86].content": {
+      "pl": "Skoro sedno drugiej rundy polega na tym, że kolejność ustala się po upływie czasu…",
+      "kr_sha256": "3a3f03f65a4bb915da63f3b2c6887492b197990d8ce37fddf31cf896982660e0",
+      "en_sha256": "88ece006684acec19143fcf8f9ddcaa1c5be2cb54671157e1a64d917f49bed93"
+    },
+    "dataList[id=87].content": {
+      "pl": "na pewno niektórzy kandydaci myślą tak:",
+      "kr_sha256": "d8649d54b3cb3b79b7836f31b97101000d36d7e7dc0f5f2b039e2c6e41b9002b",
+      "en_sha256": "3aa34ac148cc5cc2171b5f2cf291d601e925b0206e16928a23a62ea9d74d5e15"
+    },
+    "dataList[id=88].content": {
+      "pl": "jeśli zbiorę umiarkowaną liczbę monet, a potem zaszyję się w jednym miejscu i będę siedzieć cicho… to może zajmę całkiem wysokie miejsce.",
+      "kr_sha256": "760ff9208bc42739544307d3012955bdb5571dae6286e596685248e33961896d",
+      "en_sha256": "00fb9f81312c674ed445a5770682be226a579d5abfdf9648acd2cdf4d91b1b8e"
+    },
+    "dataList[id=89].content": {
+      "pl": "Wiele w tym niewiadomych… ale dla kandydatów niepewnych swojej siły w walce to skuteczna strategia.",
+      "kr_sha256": "7cca28b750b79a6cb94bd37f8bc97836574c79ef0f83c7e7c1a89f547f03fe4a",
+      "en_sha256": "79ac24d6b6dc64213dce2820764536499c8e4e2139280a59f3c686ae562d5099"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach, i odradzam stawianie oporu. Słyszałam, że to osoby, które szybciej działają, niż mówią.",
+      "kr_sha256": "177c9d6031b8334898368b4b01c8d12e103093667777c5654310583a0e1b2387",
+      "en_sha256": "56364ada67114d6d311d8fea71c212723d81a494a13a67f0876b3d86f1a3b01f"
+    },
+    "dataList[id=90].content": {
+      "pl": "No właśnie.",
+      "kr_sha256": "db4d833ff2496c3836c18281f3b8299fccef01960ee1d2a3d6f92f5e30a3c03b",
+      "en_sha256": "f8745aeeb34dfb4c40614faa8d555801d4714199f4041e4eca72702d2dfaeb49"
+    },
+    "dataList[id=91].content": {
+      "pl": "Tyle że skoro zadali sobie trud, żeby zwołać widzów, i nawet prowadzą transmisję, a byliby tylko tacy kandydaci, to czy dla patrzących nie byłoby to strasznie nudne?",
+      "kr_sha256": "66df1d302561cb1dde9b6104599960f1ed696234eb4786b02a276192c48ecc51",
+      "en_sha256": "41f432033d297671a037a5fdf96b030dffeff3fdbeae57e271e5a3c24df3069f"
+    },
+    "dataList[id=92].content": {
+      "pl": "Na pewno…",
+      "kr_sha256": "53f5f9f974a35b01387c4b06dc8ca14f9242726365c79c55af6a1f9852a1aaf0",
+      "en_sha256": "0b49f7d067994e4d4c0714775dce98a7534a14409ba103495b543d0f9ba66667"
+    },
+    "dataList[id=93].content": {
+      "pl": "W chwili, gdy wyszliśmy z laboratorium na inny korytarz, wydało mi się, że poczułem lekkie drżenie.",
+      "kr_sha256": "09920db567228a970c5fff7deb32b1143d8139484affd2b33369b611dab17df5",
+      "en_sha256": "5f4f5d0ea66a2e40d8f835bbe254841a20ae33cbdb5a05bdce4620a3e893fcf5"
+    },
+    "dataList[id=94].content": {
+      "pl": "Ten cały Wang Zhao chyba też je wyczuł, bo urwał w pół zdania i patrzy gdzieś w bok.",
+      "kr_sha256": "fdb4fd72197f2fbc4e8820df051e06cd0659b8cdef910bc98206f9d95ad3b9e2",
+      "en_sha256": "f36d6a16efc14c16df3617f81c75a6b38bfd6f1c1685f643cdf72b6293de2cd1"
+    },
+    "dataList[id=95].content": {
+      "pl": "Ej. Nie słyszycie czegoś?",
+      "kr_sha256": "9607c312786633bafccfdfc5441ad23149b5e7baed2d347cf86a391ead5cb50c",
+      "en_sha256": "8f7fd252d9097482d741215fa0667e7d048505673c39bff6c23ab0205b2af426"
+    },
+    "dataList[id=96].content": {
+      "pl": "No… to na tym kończymy wspólną drogę.",
+      "kr_sha256": "37e8c514356da2361ee7f29c71230e19fc041d2062ca5071ffa442e8d2c1efa5",
+      "en_sha256": "2f688152fd4d07bff622bd57cae6172f6fcc547955ea320e52f127eaec5dcf15"
+    },
+    "dataList[id=97].content": {
+      "pl": "Choć krótka, była to miła rozmowa, Jia Baoyu.",
+      "kr_sha256": "1ba42e636097194a5c268af34ff7487b52a4ef62c7aebad50e2da4f602246b66",
+      "en_sha256": "3cc2d8f7566e4be76bbacb24e8537579a08b238fb5941f65a5a4c8fe347ff172"
+    },
+    "dataList[id=98].content": {
+      "pl": "Ale… chyba to nie ty powinieneś mieć tu najwięcej monet.",
+      "kr_sha256": "60b884a028abd3d10fc18f311b843257834885e6a8027470453f32c3f7e8f8ee",
+      "en_sha256": "5b90e5c067bf42e4f8a54ea807ff3b43aacf0e8e123b07fedca75d394104e5e0"
+    },
+    "dataList[id=99].content": {
+      "pl": "<Co ty…>",
+      "kr_sha256": "9bb26fecd48bdf5d37350efc9acc8cf010f22275bbbe7992c056b09abd344c53",
+      "en_sha256": "757695630d95907d58435a22a7b739e39b5f98c49be6fbc721121a3a59465097"
+    },
+    "dataList[id=9].content": {
+      "pl": "Najwyraźniej rozstawili tu Heishou.",
+      "kr_sha256": "a33656a1d1c8cfae53b0f039c50bbc8905863aa09841122058be18ff9060cef6",
+      "en_sha256": "165f172b555160f070a534b18263048ff6422518fc9fcd27b1301b7ec8a364fa"
+    }
+  }
+}

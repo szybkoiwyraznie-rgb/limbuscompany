@@ -1,9 +1,274 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Oddechy pełne odrazy, ciała kulące się, byle nie dotknąć, uciekające spojrzenia i sączące się półgłosem obelgi.",
+      "kr_sha256": "dc00fc99897c2f68f7f35823c79282ba5ad1ae8a2801f9ba57021c190770b244",
+      "en_sha256": "65270dadab7d3e87885dc45f2bd6603de74ba164e0108576ec282dd88bb5c4ae"
+    },
+    "dataList[id=10].content": {
+      "pl": "Widać to, co zwyczajne, nigdy do mnie nie pasowało.",
+      "kr_sha256": "a46d19a72490cd1622138fb7d8b95add6a597d088e033ba08c80cbb0548681db",
+      "en_sha256": "a1fa9a1b6eb613c23fcf42ef7b21a1520b45b64c2fa39edf2e23c954771544e0"
+    },
+    "dataList[id=11].content": {
+      "pl": "Uwiłem więc sobie gniazdo na nowo.",
+      "kr_sha256": "0023d2376202350bfa98766cfebc7e19bd99dcad15e2f7219a5a68af2c014d2d",
+      "en_sha256": "3cbe00ef4be8d0b6531e6d2cdd75fe91607711dc6604e44da49af6be73fb587c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak przystało na miano Nowego Koła Dziewięciu, zebrali się tam nowi druhowie… niezwyczajni, w sam raz do mych świeżo odkrytych upodobań.",
+      "kr_sha256": "ae7f78ab6e388d0d6dd333a51497efa0ed30dfd4b7f278a5f87ac04af80a57ad",
+      "en_sha256": "238bf87861dd63299b6bcb5a4a9e0124e9eddb155488597be7070b4835f48b79"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jest wśród nich i druh z ciepłych czasów. Jemu również tamto miejsce musiało się wydać duszne.",
+      "kr_sha256": "54d9a71e12f89f353abfe8e18bd305333aaf3ac5fb0eb24994ba7f344ee5e38a",
+      "en_sha256": "b04e31f563b0fb80af6e1723ac6279afe519bb02eb93f28606e182341cb4589d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Może dlatego miał tak radosną minę, gdy techniki, w które usiłowałem tchnąć całą swą wartość, wybuchły w tym nowym gnieździe.",
+      "kr_sha256": "1f10502a696d8d459d79d1fa3051fa9aeb731cb481918b2917b8624ec9a6399b",
+      "en_sha256": "71c50eef24f681aa0de22ecd16eeabd556eac90ee87cbb136b558fe88733a0b6"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Od jak dawna prowadzę swoje badania?",
+      "kr_sha256": "3c1db0230d92e5780b04b6705ad0175a7c0a365b64a14cf19245a3b17510f4c5",
+      "en_sha256": "58f341a26b5fd2a17957ea34444b130715a285d4ef0e1da87c6e70c0b5d3ea1f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ostatnio pamięć mi się mąci; w głowie, zda się, zalega mętna mgła.",
+      "kr_sha256": "bbff9c1fe43c9fc6d4b6e0e2a66e48abd1fff8556b9fc7de265c9f7322c6bfcd",
+      "en_sha256": "232c750dc81391352707a2132f1a652d5c02e5c672af97f9d908f6526d89a5b3"
+    },
+    "dataList[id=17].content": {
+      "pl": "Nawet to, o czym przed chwilą myślałem… nawet to.",
+      "kr_sha256": "1faffc8200143af9ace5710cb0defdf27113668be17b8532400bd752ad81fc99",
+      "en_sha256": "e99c4f7e7ec63ac20c318887e3fe40de1a581287693b80cff26023779099b2b4"
+    },
+    "dataList[id=18].content": {
+      "pl": "Od dnia, w którym dostałem ten ekwipunek E.G.O, minęło już kilka miesięcy.",
+      "kr_sha256": "dab402deb1c3ac9ee5fbf9cf7924fe4fa155bf3f627ae70388ea6ad16a2cc167",
+      "en_sha256": "7d645c4d25fd208474f86a06fa46dca31621c3979fdc8e725ed26fd751a6a4ff"
+    },
+    "dataList[id=19].content": {
+      "pl": "Chciałem mieć udział w jego ekstrakcji, a potem w strojeniu… lecz dyrektorka Hermann nie dała mi tej sposobności.",
+      "kr_sha256": "9f6a137d5f3cebfc0ab5cbdc3b65e0bdd6d70ca064ba05119c584a848067e6de",
+      "en_sha256": "24c53cfe152f8b2c201ff8a6521b407da083a592f4e619e65db3c803d5aa29e3"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przywykłem już do nich, nawet mnie nie drażnią.",
+      "kr_sha256": "27012cc25b05083c6d7aa6c33ea65707dfcd2f8a6a7eb1f239d2ffee57bd3001",
+      "en_sha256": "a7cae3dbb83c9f9e173502b0c913ad54dbd5b95dcc853523cf332e3aab498a79"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jakże to było? Jak to się stało, że badaczowi odebrano powołanie do badań, a do rąk włożono ciężką lufę?",
+      "kr_sha256": "f3a8022cf5d9ace43908990423295d8af6af5f33454dd512379ab2cc980c4dfd",
+      "en_sha256": "d0ecc3f5f3c345d0e982efbb03da5413b7e4557137236982c275890df64e89dd"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Ach, i tego nie pamiętam dobrze.",
+      "kr_sha256": "99b77449d621c2ad1a4ef5dbf24bd6f34b03743849e91f598ca5e3bbc51caac1",
+      "en_sha256": "93bcc7aa54229f1cc3e5e6cd95a9aae904bf4f2e0e9f0187c18615a486c203b0"
+    },
+    "dataList[id=22].content": {
+      "pl": "Może tak objawia się Korozja. Od pewnej chwili nie czuję nic szczególnego, chyba że strzelam i coś przebijam. Czasem unoszę wiszący na szyi medalion, chcę go otworzyć, lecz…",
+      "kr_sha256": "41b2320c41766d1aa1e39d4dd2b5a1d26cdfdf22eb9ec183c89d4e2e3200dff1",
+      "en_sha256": "df5d6798e16e1347c93041a1c4ce5d01bc7d48f677576f2d05ca5a440b46103c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Moja kula przebija druha.",
+      "kr_sha256": "e0207f7b97cba52ca616ad4f093ddbbc295132d43479191341b71abf9f0fa882",
+      "en_sha256": "11cbc38fca9ee9a9e6cef26e398ba07bd977db0ee0e23cd794cd223bc1991c06"
+    },
+    "dataList[id=24].content": {
+      "pl": "Może to druh, któremu oddałem kawał serca, a może tylko ktoś mijany na korytarzu w tym samym budynku albo przydzielony mi do jakiejś misji towarzysz broni bez znanego przydziału i imienia.",
+      "kr_sha256": "b0994a3b488e383156875c6197f687b66af8551db1110b8bf1fedc767ecdf59f",
+      "en_sha256": "a3a713dbfa73de5ddcc24d94a2bbe98b900742bc3cb068e3b2c9b8bbaa3a3698"
+    },
+    "dataList[id=25].content": {
+      "pl": "W moim sercu nie różnią się jednak głębią.",
+      "kr_sha256": "317180215528ed20e8841b06293260b4618970dc89b22cda3bdea43165c180a2",
+      "en_sha256": "65ad1e081f5c72dcf08f45543a1c39e202c65e60d1595113fe26a62262eb86e3"
+    },
+    "dataList[id=26].content": {
+      "pl": "Pod mianem druha nikt nie stoi wyżej ani niżej…",
+      "kr_sha256": "762c3010f2b263d4fc14c6423e74a4df1ea508ae79b229fa9d2b9ec3314f5bd9",
+      "en_sha256": "44c2739e4a81b958fe7552848ec79c9a7cec39528584e04610a660991a8f7519"
+    },
+    "dataList[id=27].content": {
+      "pl": "Każdy jest jedynie tarczą, od której moje kule rozprysną się na wszystkie strony.",
+      "kr_sha256": "e9abb8f729c19a616b7003db46661a96b25957370cde45f2ff1fb533c8645f79",
+      "en_sha256": "e16b7bd073e983d2e44b41e235eda79a6ec36901e14659cb007cd36870887a26"
+    },
+    "dataList[id=28].content": {
+      "pl": "Nie znaczy to, że nie czuję zupełnie nic, kiedy ich przebijam.",
+      "kr_sha256": "941a9dd694e244f7aea3d5604c0282cb5ec1aeff969aa8ee34030c867b72ffe2",
+      "en_sha256": "66e45f840e80f46637aaf85dd31458a844ac046787cd52c738944690a3696efb"
+    },
+    "dataList[id=29].content": {
+      "pl": "Często czuję w piersi ściskający, pulsujący ból.",
+      "kr_sha256": "d9b5624fd330b13405df8cad681eaf3e551470d6bce9d29957c6d4eddc07707a",
+      "en_sha256": "9ae894e9f00cb139ba7356896162dce60fa723eb03756fd1c876663cec8fb837"
+    },
+    "dataList[id=2].content": {
+      "pl": "Przeciwnie, postanawiam wziąć od nich jeszcze trochę.",
+      "kr_sha256": "84c335d0923fc45d27ded9af33be1d3f99d39b030da27faf439315036a902caf",
+      "en_sha256": "ec5623890281504850e4fe0fe7f20bafb5c386a428b7b8b1e548a3e4fda1900d"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ach, tu różnica wysokości jest wyraźna, zda się.",
+      "kr_sha256": "42ad648b506a04b86cc72234d7d5822575e747ff13a5e6cc51271f09c08653e2",
+      "en_sha256": "164f7ef0cb4b73f441c664c5e95a54742ec19c7932aec0a09c80089516efaff7"
+    },
+    "dataList[id=31].content": {
+      "pl": "Gdy odwracają się z twarzą zbrukaną zdradą, jakby nie wiedzieli, że tak się to skończy - boli dotkliwiej.",
+      "kr_sha256": "ea2113d7103edbb43319c26c3c2c3a4b5b26bb5b64f4d50bd3818152dfb7a59a",
+      "en_sha256": "b33da12692cb34cd76fd2c4d2d1f1a87d18bfe41b1f31122fe9f8228723f5dcc"
+    },
+    "dataList[id=32].content": {
+      "pl": "Gdy spokojnie występują przede mną albo, przeczuwając rychłą śmierć, drżą w lęku i trwodze, lecz nie uciekają, jakby to od początku było ich zadaniem - przechodzi mnie prąd.",
+      "kr_sha256": "b035b2bf6d7676a3de5f2e66e08622bc6807b7ca9f92ba8327826199ed9e6a36",
+      "en_sha256": "8c0db7e55f397987998181e360cef8fc6731ad183b20bfce9f3d7a920bfc198c"
+    },
+    "dataList[id=33].content": {
+      "pl": "A gdy przeciwnie, umykają z podkulonym ogonem albo klękają przede mną i błagają - najpierw przenika mnie dreszcz… a potem serce ściska się do bólu.",
+      "kr_sha256": "9bce4ca1f1ba12095501960ff82f40fd23320e86739b55d8be97606e9c715a10",
+      "en_sha256": "a5800b739b4fd17929e97750ee689a1346bbb485159a0e4b269255697f13cbc2"
+    },
+    "dataList[id=34].content": {
+      "pl": "Dlatego czuję się tym bardziej żywy.",
+      "kr_sha256": "585de9f04d3375c4223f27e046a623f2f403e0b2f456100970067bcb94b48dbe",
+      "en_sha256": "82e9d875e4cc1f1cc68f1d2437734cd9cc1bbdb494735f895a1c8da1a3d58889"
+    },
+    "dataList[id=35].content": {
+      "pl": "W moim jednostajnym życiu ta chwila jest jak woda życia.",
+      "kr_sha256": "66a9777fefae9c6bfee7bbafc9b3521d1e383aa042fa1c43ef01b719657f2583",
+      "en_sha256": "44ff1b694863b5c268842f6286cb9b8668c4089cfe8e826a05958d0550e9974a"
+    },
+    "dataList[id=36].content": {
+      "pl": "Czy to, co przyjmuję, to smutek? Czy może… radość, jak ten kącik ust, który drga wbrew mojej woli?",
+      "kr_sha256": "d2a72e22b720dc1e11507fbb67aa5470404702a49de4baf9f8599ac7f9fed459",
+      "en_sha256": "abeeaff1c998ec5a52282bb9a7a929dc53b9e4ab29cd6d9746b37caadba598a5"
+    },
+    "dataList[id=37].content": {
+      "pl": "Może w końcu postradam zmysły.",
+      "kr_sha256": "ff86fb2a02afd450929b8bed6776c5dd26be0cdb86f62ea515b941e46c0e3d3d",
+      "en_sha256": "39eaadf3b6980182276995d0b521d1916a3e2a3994ca86927ea19acfc3903b93"
+    },
+    "dataList[id=38].content": {
+      "pl": "Spisywanie wrażeń z badań i wspomnień o technice było niegdyś moją mocną stroną, a teraz nawet uczucia jednej chwili zabarwiają się niepewnością.",
+      "kr_sha256": "902e86fc967bc6368b775dc67e725ce2dfd7ee5010279260032cf8baf0dba397",
+      "en_sha256": "e47e654443a4e56b90e0ce777f96b42fc472183e51d86bf92874c9ac2d603743"
+    },
+    "dataList[id=39].content": {
+      "pl": "W sercu zamęt.",
+      "kr_sha256": "264d93f9d39c680d2cf2859869fdc49c12e0eb5ac626dd1a7531a6098e011724",
+      "en_sha256": "0ee1c4d6b62465a037dbdb376b412d522110ce3667beee4bd8666d0e792a1c23"
+    },
+    "dataList[id=3].content": {
+      "pl": "Gdy przybieram tę samą skrzywioną twarz i odpłacam lodowatym spojrzeniem, mijają mnie z miną podobną do mojej, jakby myśleli: ‘Czegóż innego się po nich spodziewać’.",
+      "kr_sha256": "5db0f7e4e39f7aed0542234bb6e992fa3f6030d635fd7345c82b14562d2cd64a",
+      "en_sha256": "6d0c876d8d0155d0cfd774237205e4375e85a12484b56d0d1a04213df4b78b99"
+    },
+    "dataList[id=40].content": {
+      "pl": "W takich chwilach…",
+      "kr_sha256": "8eb535e7724c9f7db1604791b884ff6e7180af112d8ec30bc7650ee2e4bb8ab2",
+      "en_sha256": "5136d291abc9239c7e1c936d6730a350a4e9ef872dfab39924399c52862ed25a"
+    },
+    "dataList[id=41].content": {
+      "pl": "…oddaję strzał.",
+      "kr_sha256": "2d1a5cc49045e87ed0035a6b796b871d11ef5d1e06a120e9e9c13aa3df477a1f",
+      "en_sha256": "fd52447dc62c90f30f2320d329a1f2338953fa0fbd1c076bec16e1cbc71d7ffc"
+    },
+    "dataList[id=42].content": {
+      "pl": "Rozlega się chlupnięcie i moja tarcza rozpryskuje czerwoną farbę.",
+      "kr_sha256": "a616a3da2687525f155da131743211ab7dee802537e813ed3efe8f7114b1e20e",
+      "en_sha256": "ee206fe7b106a2f710cc974e045ba7c57d5c1e606f32f47514b6555dcda4c557"
+    },
+    "dataList[id=43].content": {
+      "pl": "Farba się rozlewa, kreśli na oślep krwawe figury, a z nich wystrzeliwują w górę lecące kule.",
+      "kr_sha256": "a467a931c5e5a0df01c3e5878d7e042281f1d2b56f2df61e349325062e323466",
+      "en_sha256": "c95cfc043885924e075f41800e0054c5481d58f1aeb6e0a3409a998ffc18220b"
+    },
+    "dataList[id=44].content": {
+      "pl": "Dopiero teraz serce, co chwiało się na boki, wznosi się w górę, tylko w górę.",
+      "kr_sha256": "5279e7a04a9071ca9644c6fdf3988665dbb62729edf0262ba057be70c6be1e74",
+      "en_sha256": "b103bcfbf36082be7634b83c9b83edafccac2731667307828ebc35aaccb3e465"
+    },
+    "dataList[id=45].content": {
+      "pl": "Czuję, jak drżą. Mój instynkt zniszczenia znów roztrzaskuje druha, a dalej rozłupuje nawet wrogów!",
+      "kr_sha256": "8c76cc9b3e82074a149133c4081823f621f9c5ad48d5f6f62fc112bf80384dbb",
+      "en_sha256": "69bf5eea8178bba6e241cb21eb13e1b6b20271c8311dfdb501e4e47d4401596a"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ach, chwytam zamek cuchnący metalem, odciągam go i znów wpycham nabój.",
+      "kr_sha256": "b895e8fb414ee532e9aca54dada00a2274e8c99587c6670b5b2335ecd88ec974",
+      "en_sha256": "88a864d5d6b1332647a084c0f2fa8517c50c94956d85266dada76c915d41c4bd"
+    },
+    "dataList[id=47].content": {
+      "pl": "Strzelam, strzelać będę!",
+      "kr_sha256": "66c847a77868807fe8354c2dc6c94a54bd04fe8c263457c0289faa144e1737e7",
+      "en_sha256": "47d1343848e9334e8e271972eb03a0aad29afd7fc4366d0e480c9b00e13508c5"
+    },
+    "dataList[id=48].content": {
+      "pl": "Patrząc na kule spadające ulewą, poczuję rozkosz.",
+      "kr_sha256": "a3271276d9a2e849401f494340aabc45134b1344850c07e3a3b96b78d0ed062e",
+      "en_sha256": "0a351d8a3af3df0f8a2fae12ca78ea32583bd87ff6d00c2974dc5a24236e1e6b"
+    },
+    "dataList[id=49].content": {
+      "pl": "Patrząc na plamy krwi druhów osiadające na moich łachmanach, roześmieję się na głos.",
+      "kr_sha256": "ff4b013b3fbc0235221b0b77c5b024644fb6ae4f1f66a37e35c798fef20de4f3",
+      "en_sha256": "bcab40ed23490c77f85f309a0dddd3134ed6cd43d5198dd4c26c528d63705637"
+    },
     "dataList[id=4].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=50].content": {
+      "pl": "Tym sposobem.",
+      "kr_sha256": "0c1bf3d9d73156eca391ce563ff4e8b1511569c7cb862e964affbe40a94a30c9",
+      "en_sha256": "01071d56fa7c6ebfd03b495ee369bb8bdbdfd443f8af4727cc055742c6677db1"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ci, którzy pamiętają miłość, znikną z tego miejsca.",
+      "kr_sha256": "d572e36abc07100a3222d7579a49885e851e338f50c7db22ad33209bca3b9692",
+      "en_sha256": "8aefaef9ee0f643ef3803c52b8464f4421dd68d23e96da9c407868a6289af36a"
+    },
+    "dataList[id=52].content": {
+      "pl": "I ja…",
+      "kr_sha256": "c2cd49528fe3024cb42f6a002255fa7ed1da447ff8c249e290ca8c3b4d48373f",
+      "en_sha256": "cc5a4af8c3a163e64807e26c3025673d40c8ec0ad6deeefe0548b10ce1fc5dc1"
+    },
+    "dataList[id=53].content": {
+      "pl": "tak skończę.",
+      "kr_sha256": "fa2b4631357cc3b3b24eff283b25cdd2810e5e00ee8f5a7acefe7d771c03c24d",
+      "en_sha256": "70f758ea9b7a31d05090bbfa798825e319b34d5e01667ddad632574b3880373a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czuję, jak na mojej twarzy osiada cierpki uśmiech.",
+      "kr_sha256": "466b5b860c34e6d5550ee69b5238435812f3e786b707f8f80288fb96c0dbaa1b",
+      "en_sha256": "ad1ec45b461511787c6ae700def35271892f073d19f8b8c2c565dc42c72c7fe5"
+    },
+    "dataList[id=6].content": {
+      "pl": "Idę pod prąd, w głąb.",
+      "kr_sha256": "d44062daa5b4f25e9acf4d1f19df1ceeb8f0b9cf07a420e3f0d14e1b7c35381d",
+      "en_sha256": "f6a6691344c41839ddac333d8ebc3a82fd42bc7a93bd1912de3e45505f843c44"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie do pracowni Koła Dziewięciu, gdzie przez szyby sączyło się niegdyś ciepłe światło słońca i osiadał zapach starych rzeczy.",
+      "kr_sha256": "bcbae621ff6867c6a45caed49b3ff51724d121c0c659644528611950368fcb73",
+      "en_sha256": "55fd09bd123f5ac30c76817b16133ebfd470ac3cdc741592187829469eaf8119"
+    },
+    "dataList[id=8].content": {
+      "pl": "Do ciasnego Gniazda pod skrzydłami pewnego Skrzydła, w którym rozsiadł się zimny zmierzch.",
+      "kr_sha256": "a6875f9302160a4fe5b90bcfd8cb36987cc28168cfd9d000b201dbfd78ce87e9",
+      "en_sha256": "00c26190185d9bba9bab625abd5ce147562b71bc6231e4419a5ed7afd7ae3c10"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jeśli mam wskazać, co w tym najzabawniejsze: słowa takie jak ‘ciepło’ czy ‘słońce’ nigdy nie budziły we mnie miłych uczuć, a ‘zimno’ i ‘mrok’ nie brzmiały dla mnie źle.",
+      "kr_sha256": "bd80665ac1ac7c01cb1a79d64b3aa7869ec6370610784194d3b67d88ad0ebb83",
+      "en_sha256": "88b4ebfabde3d3a6f6cbc83e9b0e64fc6ae8a55d0c7fdf68b2c082c9be785f63"
     }
   }
 }

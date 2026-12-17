@@ -396,277 +396,277 @@ Nie zapomniała też o swoim sposobie na podniesienie morale.
 
 ## P10211 — LCE E.G.O:: Gwiazda Płomiennego Kwiatu
 
-**Faust** (*Zespół Badawczy LCE*): …….
-A hallway within the LCE.
-The child who's been analyzing the amassed data suddenly senses two sets of eyes intensely focused on her back. This was unusual.
-She briefly turned around and realized that the source of the intense gazing was their new junior researcher, who'd joined just yesterday.
-What could possibly be the reason for this staring, she wondered. Especially when he was already with another senior researcher.
-She could not imagine why, until the pair began talking.
-**Nowy badacz** (*Zespół Badawczy LCE*): Huh, I thought all E.G.O gear worn by the LCE looked ridiculous, but...
-**Nowy badacz:** ... the one she's wearing looks pretty clean. It almost looks workshop-made.
-**Yi Sang** (*Zespół Badawczy LCE*): Perhaps you found the E.G.O gears of the LCE odd, for unlike the gears of Lobotomy Corporation, various inhuman features such as tails or scales may sprout on their users.
-**Yi Sang:** Yet... hold not so much envy in your heart for her gear, for many failed to find it within themselves to don it.
-**Nowy badacz:** Whaat! But that E.G.O gear looks so cool!
-**Yi Sang:** ... For it may go... 'boom'.
-**Yi Sang:** Shall it be during battle, or during study, one cannot say. Perhaps it may erupt... even now.
-**Nowy badacz:** W-wait, then...
-The child, unable to bear this any longer, paused and turned around.
-**Faust:** Please refrain from sharing rumors of ambiguous sources to new hires, Yi Sang.
-**Nowy badacz:** ... C'mon, were you trying to prank me again?
-**Faust:** I had wondered for what cause you could possibly have for bringing someone else along... But it does not seem to have been for any productive purpose.
-**Yi Sang:** Ha ha...
-**Faust:** Well. He did not lie, to be precise. It is indeed true that this E.G.O gear is prone to reactions of explosive nature.
-**Faust:** Yet, the safety trials have already been completed regarding such risks. There is no reason to fear.
-**Nowy badacz:** Ugh, I don't know. I don't think I'd ever feel safe if I had to wear that.
-**Nowy badacz:** Isn't it too risky?
-**Faust:** ... Most subjects of study here at LCE are fraught with risks of unknown natures. One cannot hope to accomplish anything should they flee before high-risk research projects.
-**Faust:** Researchers must endeavor to be able to explain the fundamentals of their operations, and thus face what dangers may lie ahead to establish conclusions.
-**Faust:** You would do well to remember that, if your aim is to accomplish anything here at the LCE through research.
-**Nowy badacz:** ... That's true. Whatever you guys are dealing with here at the LCE, the Abnormalities, the Distortions are... I simply haven't seen or heard of anything like them anywhere else.
-**Nowy badacz:** I... I'll remember that.
-**Yi Sang:** Be not so harsh on him, for it has been but two days since his onboarding.
-**Faust:** Yi Sang, perhaps you should adjust your attunement level with that E.G.O.
-**Yi Sang:** Ahm. It may be that, in the process of welcoming a promising junior researcher, I have allowed my mischievousness to get out of hand.
-**Faust:** Yes. Well. Then I will excuse myself.
-She must have had nothing more to say.
-Because she whipped around and began walking away, as though her business here was concluded. But the researcher stopped her in her steps.
-**Yi Sang:** Ah. Are you... bound for the Peccatula Laboratory, by any chance?
-**Faust:** Yes. I am to participate in a combat capacity test.
-**Yi Sang:** Then will you, perhaps, bring my junior with you for a field trip? He is yet to be assigned a task, and I find him ill prepared to join me for an Abnormality management work.
-**Faust:** Very well.
-It's unusual for researchers of most companies to be involved in any degree of combat...
-This seemed to have piqued the junior researcher's interest.
-**Nowy badacz:** Woah... combat tests?
-**Faust:** Yes. It guarantees results, should it succeed. Repression Work efficiency. Abnormality or Distortion containment breach suppression efficiency. Not to mention the various additional data that can be procured from engaging them in combat.
-But the junior researcher didn't have much time to ask his questions, as they arrived at the laboratory within minutes.
-The child walked into the laboratory alone as the junior researcher watched through the glass window.
-The Peccatula in there surrounded the child as though they were drawn by something.
-**Nowy badacz:** Y-you're gonna be okay, right?
-**Faust:** No variables of any risk have been observed.
-**Faust:** Raising attunement level. Resonating.
-The child soared toward the ceiling, making some distance between herself and the gathering Peccatula.
-This must've been made possible thanks to her assimilation rate—also known here as attunement rate.
-Normally, this wouldn't have been possible even with a high attunement rate, but the LCE E.G.O were different.
-**Nowy badacz:** Woah, wait. Winged E.G.Os can fly? I thought they were just for show?!
-**Faust:** Not necessarily. Most Winged E.G.O gears do not have flight capabilities.
-**Faust:** Indeed, it is true that, as long as high attunement level can be maintained, it can utilize the source Abnormality's idiosyncrasies with greater flexibility compared to Lobotomy Corporation E.G.O.
-By gaining a deep understanding of the Abnormality, and by maintaining, even for a brief moment, empathy for it...
-... she was able to temporarily raise her attunement level by her own volition.
-Perhaps, in a way, it is closer to the usage of actual E.G.O rather than E.G.O gears of Lobotomy Corporation.
-**Nowy badacz:** I see. So I should try my best to raise my attunement levels.
-**Faust:** Maybe so, but over-investment is discouraged.
-**Faust:** Deeper studies and obsession may cause the wearer to be consumed by the E.G.O.
-**Faust:** Like so.
-The child's moves began to grow increasingly flashy as she burns the Peccatula away one by one.
-Spreading embers everywhere... just like the Abnormality, Ardor Blossom Moth.
-That's when a sudden crackling noise echoed through the laboratory.
-It wasn't anything special, considering that the entire chamber was practically on fire...
-... but the junior researcher couldn't help but flinch out of fear, given what the senior researcher from earlier had told him.
-**Nowy badacz:** A-are you about to blow?
-**Faust:** Were I to raise the attunement level further, yes. I would explode.
-**Faust:** But I don't intend to, of course. There is still much that must be studied.
-Just as that bizarre heat began to coalesce around her, the child closed her eyes as though she was emptying her thoughts. And...
-... the flames were extinguished. The burning wings, the fire that had traced the path of her weapon... all gone.
-Just as the experiment was over, the researcher ran up to the child, mesmerized.
-**Nowy badacz:** That was awesome. Crazy how you could so freely control your attunement to the E.G.O just like that.
-**Nowy badacz:** Think I can be a researcher like you, Ms. Faust?
-**Faust:** It is inadvisable to do so, however. Though it may appear as though the attunement levels were freely controlled...
-**Faust:** ... not even Faust may be free from the effects of corrosion.
-It was indeed the child's natural disposition to welcome risks in pursuit of knowledge.
-However, this child here is more extreme than others, given that she is affected by the E.G.O.
-That is why this child does not wish...
-... for this junior researcher to walk the same path as she does.
-**Faust:** Always exercise utmost caution when raising attunement levels. Especially when you are in the source Abnormality's immediate presence.
-Watching the researcher nod vigorously, the child began cleaning up the testing chamber.
-So she failed to notice a look of ominous passion in the researcher's eyes.
-E.G.O. And attunement to the Abnormality.
-Failing to see the misfortune that the burning embers of his passion will one day spark.
+**Faust** (*Zespół badawczy LCE*): …
+Korytarz LCE, jak co dzień.
+Faust, pochłonięta analizą danych, czuje na plecach czyjś wzrok, czego zwykle nie bywa.
+Odwraca na chwilę głowę: właścicielem spojrzenia jest nowy badacz, który zapewne przyszedł do pracy wczoraj.
+Czemuż nowicjusz, który chodzi wszędzie z doświadczonym badaczem Yi Sangiem, wpatruje się w nią z takim błyskiem w oku?
+Faust nie potrafiła tego w żaden sposób przewidzieć, ale z dalszej rozmowy poznała powód.
+**Nowy badacz** (*Zespół badawczy LCE*): Myślałem, że wszystkie E.G.O w LCE wyglądają dziwacznie…
+**Nowy badacz:** a to, które ma na sobie ta pani, jest takie schludne. Jak sprzęt z Warsztatu.
+**Yi Sang** (*Zespół badawczy LCE*): W przeciwieństwie do E.G.O z Lobotomy wyrastają z nich rzeczy, których człowiek nie posiada, jak ogon czy łuski, więc rozumiem, że mogło ci się to wydać dziwne.
+**Yi Sang:** Lecz… nie zazdrość jej zanadto. Tego E.G.O… nikt nie chciał nosić.
+**Nowy badacz:** Co takiego?! Choć jest takie wspaniałe?
+**Yi Sang:** …Ponieważ wybucha. Bum.
+**Yi Sang:** Nie wiadomo, czy stanie się to w walce, czy w trakcie badań… Kto wie, może nawet teraz.
+**Nowy badacz:** T-to znaczy…
+W końcu Faust nie wytrzymała, odłożyła pióro i odwróciła głowę.
+**Faust:** Proszę nie rozpowszechniać wśród nowych badaczy straszliwych opowieści niewiadomego pochodzenia, panie Yi Sangu.
+**Nowy badacz:** …Znowu pan robił sobie żarty?
+**Faust:** Słyszałam, że wyjątkowo oprowadza pan kogoś po dziale, ale to towarzystwo nie wnosi chyba nic wartościowego, jak widzę.
+**Yi Sang:** Ha, ha…
+**Faust:** Cóż. To nie jest całkiem nieprawda. Prawdopodobieństwo, że to E.G.O wybuchnie, istnieje, to niezbity fakt.
+**Faust:** Tyle że weryfikacja bezpieczeństwa w zakresie wybuchu została zakończona… więc nie ma powodu do obaw.
+**Nowy badacz:** Uuu, ja i tak chyba bym tego nie włożył.
+**Nowy badacz:** Czy to nie jest zbyt niebezpieczne?
+**Faust:** …Większość tego, co bada się w LCE, pełna jest nieznanych zagrożeń. Kto ucieka, gdy dostaje wysoce niebezpieczny temat badawczy, ten niczego nie osiągnie.
+**Faust:** Rzucić się w badania, wyjaśnić zasady działania, stawić czoło zagrożeniu i wyprowadzić wyniki.
+**Faust:** Jeśli chce pan osiągać rezultaty badań tutaj, w LCE… dobrze byłoby to zapamiętać.
+**Nowy badacz:** …Rzeczywiście, Anomalie, Zniekształcenia i E.G.O, którymi zajmuje się LCE, to nieznany obszar, o jakim w innych firmach nikt nawet nie słyszał.
+**Nowy badacz:** Zapamiętam… pani słowa.
+**Yi Sang:** Proszę nie być dla niego zbyt surową. Pracuje tu ledwie od dwóch dni…
+**Faust:** Panu, panie Yi Sangu, radziłabym lepiej pilnować dostrojenia z E.G.O.
+**Yi Sang:** Khm. Trafił mi się wyjątkowo miły sercu młodszy kolega, więc chyba jestem nieco bardziej skory do figli.
+**Faust:** Tak. Cóż. W takim razie ja już…
+Czyżby uznała, że powiedziała wszystko, co miała do powiedzenia?
+Gdy odchodziła bez cienia żalu, zatrzymał ją badacz.
+**Yi Sang:** Ach, czy pani przypadkiem… idzie do laboratorium Peccatula?
+**Faust:** Mam zaplanowany test bojowy.
+**Yi Sang:** Zatem czy nie zechciałaby pani zabrać mego młodszego kolegi, niech przy okazji coś zobaczy? Na razie nie ma przydzielonych zadań, a za mną, gdy idę do prac przy Anomaliach, iść przecież nie może.
+**Faust:** Dobrze.
+Gdy mowa o pracy badawczej w zwykłej firmie, to zwykle daleko jej do walki.
+Może dlatego nowicjusza tak to zaciekawiło, że zaczął zadawać Faust pytania.
+**Nowy badacz:** Och… Czyli testów bojowych też jest sporo.
+**Faust:** Większa skuteczność pracy Represji, większa skuteczność tłumienia przy ucieczce Anomalii i Zniekształceń, a do tego rozmaite dodatkowe dane, które można zdobyć w walce. To eksperymenty z gwarantowanym wynikiem.
+Nie minęło kilka minut od chwili, gdy nowy badacz zaczął zasypywać ją pytaniami, a Faust dotarła już przed laboratorium.
+Nowy badacz patrzył przez okno, przez które widać było całe wnętrze, a Faust weszła do laboratorium sama.
+Peccatula rzuciły się na nią ze wszystkich stron, jakby coś je przyciągało.
+**Nowy badacz:** C-czy na pewno nic pani nie będzie?
+**Faust:** Nie widać zmiennych, które mogłyby stanowić problem. Zatem…
+**Faust:** Wzrost dostrojenia. Rezonuję.
+Zostawiając za sobą Peccatula, które pędziły na nią jak urzeczone, Faust w mgnieniu oka wzbiła się pod sufit.
+Stopień zespolenia z E.G.O. To, co tutaj nazywa się dostrojeniem, musiało właśnie wzrosnąć.
+Zwykle samo wysokie dostrojenie nie wystarcza, by coś takiego naśladować… ale LCE jest trochę inne.
+**Nowy badacz:** E.G.O ze skrzydłami potrafi też latać? A nie jest tylko ozdobą?!
+**Faust:** Nie zawsze. Skrzydeł, które nie latają, jest zapewne o wiele więcej.
+**Faust:** Niemniej faktem jest, że w porównaniu z E.G.O Lobotomy Corporation, przy wysokim dostrojeniu można swobodniej korzystać z pierwotnych cech Anomalii.
+Rozumiejąc Anomalię i na chwilę przyjmując postawę, w której ją współodczuwa…
+Faust dobrowolnie, choć tylko na pewien czas, podniosła dostrojenie.
+W pewnym sensie to sposób użycia bliższy… samej istocie E.G.O niż w E.G.O Lobotomy Corporation.
+**Nowy badacz:** Muszę się postarać, żeby też umieć podnosić dostrojenie.
+**Faust:** Pomysł niezły, ale nie polecam zbytniego zapału.
+**Faust:** Im bardziej się bada i im głębiej się w tym zatapia… tym bardziej E.G.O z wolna zawłaszcza noszącego.
+**Faust:** O, w ten sposób.
+Ruchy Faust, która jedno po drugim spopielała Peccatula, stają się coraz bardziej wystawne.
+Trzepocząc jak Anomalia… jak Ćma Szkarłatnego Płomienia, rozsiewała wokół iskry.
+W tej samej chwili laboratorium wypełnił suchy trzask.
+Przy wnętrzu pełnym ognia nie był to żaden szczególny dźwięk, ale…
+przez straszną opowieść, którą wcześniej uraczył go inny badacz, nowy badacz musiał się wzdrygnąć.
+**Nowy badacz:** C-czyżby miało wybuchnąć?
+**Faust:** Gdyby tu jeszcze podnieść dostrojenie do maksimum, owszem.
+**Faust:** Oczywiście nie mam takiego zamiaru. Zostało jeszcze wiele do udowodnienia.
+W chwili, gdy dziwny żar zaczął się skupiać w jej ciele, Faust zamknęła na moment oczy, jakby opróżniała myśli…
+i zaraz zgasły i płonące skrzydła, i ogień na broni.
+Badacz, który przyglądał się temu jak urzeczony, ledwie eksperyment się skończył, podbiegł do Faust.
+**Nowy badacz:** Niesamowite. Że też można tak dowolnie sterować dostrojeniem do E.G.O.
+**Nowy badacz:** Czy ja też kiedyś mógłbym zostać takim badaczem jak pani Faust?
+**Faust:** To nie jest dobry pomysł. Może się wydawać, że steruję tym, jak chcę, ale…
+**Faust:** nawet Faust nie zdołała uniknąć skutków korozji.
+Podejmowanie ryzyka i drążenie wiedzy nie różnią się od jej prawdziwej natury, ale…
+Faust tutaj, pod wpływem E.G.O, posuwa się w tym wyjątkowo daleko.
+Dlatego nie chce.
+By nowicjusz stał się takim badaczem jak ona.
+**Faust:** Przy podnoszeniu dostrojenia zawsze warto zachować ostrożność. Zwłaszcza przy Anomalii.
+Patrząc na badacza, który raz po raz kiwał głową, Faust zaczęła porządkować wnętrze laboratorium.
+A że odwróciła się do niego plecami, nie dostrzegła złowróżbnego zapału badacza.
+E.G.O. I dostrojenie do Anomalii.
+Nie wiedząc nawet, że kiedyś właśnie to stanie się iskrą, która sprowadzi nieszczęście.
 
 ## P10212 — Wataha Heishou - Przodownik Gałęzi Mao
 
-**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): I understand your point.
-**Faust:** Is the management Faust's insinuation that my unrestrained stubbornness is due to the fact that I am a simple-minded, uneducated swordswoman? Is that what you are implying?
-**Faust:** It is not? Hm.
-**Faust:** The intent behind that expression I observed exists still, though embellished by flowery language it has been.
-**Faust:** Whichever is the case, the Gesellschaft's justification for that request, that I must reconsider my decision after further observation of its intelligence, is understood.
-**Faust:** But I refuse nevertheless.
-**Faust:** I have about two justifications for this decision...
-**Faust:** First: Gesellschaft provides a distractingly overabundant amount of information. Most of them are unnecessary as well, as learning my lord's teachings takes up a great majority of my days.
-**Faust:** Moreover, there is a dearth of righteousness in the intelligence provided by Faust; an overwhelming majority of them are far too... utilitarian. Overreliance on such information will set me on the wrong path, as it has happened to the other Fausts... And such a thing should not be allowed to pass.
-**Faust:** Second: it does not matter what information you share with me. The judgment will not change.
-**Faust:** Faust 'knows it all', isn't that correct? Then you must also know the reason behind my behavior is...
-**Faust:** ... Hm. Or is that not exactly true?
-**Faust:** 'Faust only knows everything that Faust knows, but does not know what Faust does not know'? The same could be said of any random passerby in the streets of Hongyuan.
-**Faust:** ... It seems that the responsibility to illuminate you falls to me, a student of an excellent teacher.
-**Faust:** It happened one night, under the brilliant moonlike artificial light.
-**Faust:** Back then, I was confident in my blade; I was of the belief that, as long as I had a sword, I could endure any kind of hardship.
-**Faust:** Which is why I did not feel the need or the will to access the Gesellschaft, nor for learning.
-**Faust:** That is when I first encountered my lord.
-**???:** Whoops! It's kinda hard for us to chat when you're swinging your sword so violently like that~
-**Faust:** You jest. It is plain to me that you are not having any difficulties with matching my strikes.
-**???:** Ha ha... I'm not kidding. Whew, you're really giving me no time to speak.
-**Faust:** If you do not jest, then... I best silence myself for now.
-**???:** Um~ But I've got this burning question I wanna ask you, so that won't do.
-**Faust:** Haah... do ask.
-**???:** What do you 'like', Miss Faust?
-**Faust:** Not exactly an apt subject for discussion between enemies locked in battle.
-**Faust:** Or... perhaps this is but an attempt to buy time.
-**???:** Ha ha... what reason would I have to do something like that?
-**???:** I've already taken your lord's life, you see.
-**Faust:** …….
-**???:** You're an Adept of the Mao branch. You've been visiting Yihongyuan every night to decapitate my precious subordinates' lives...
-**???:** ... but the more I thought about it, the more did I realize that I know so little about you as a person.
-**???:** Well, except for this little detail.
-**???:** Given that you're still living as a beast... Ah, it seems that the Pinky caucus is still waiting for the right conditions and time to convene, Miss Faust.
-**???:** Or... should I call you the *Tianjiu Star*?
+**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): Zrozumiałam.
+**Faust:** Czy Faust z kierownictwa chce przez to powiedzieć, że jestem niepiśmienną siepaczką, która nie potrafi zmienić zdania?
+**Faust:** Nie? Hm.
+**Faust:** Kwiecista oprawa nie sprawi, że zniknie właściwy sens słów, które odczytałam.
+**Faust:** Tak czy inaczej, rozumiem, dlaczego Gesellschaft uważa, że powinnam przejrzeć dodatkowe informacje i rozważyć sprawę ponownie.
+**Faust:** Ale odmawiam.
+**Faust:** Powody są mniej więcej dwa…
+**Faust:** Po pierwsze, Gesellschaft dostarcza informacji w nadmiarze. Mnie, która wciąż z trudem pojmuje nauki mojego pana, niewiele by przyniosły pożytku.
+**Faust:** A przede wszystkim w wiedzy “Faust” nie ma prawości, jest tylko korzyść. Gdybym wciąż się na niej opierała, zbłądziłabym jak inne Faust… a do tego dopuścić nie można.
+**Faust:** Po drugie, jakichkolwiek informacji by mi nie dano, nie mam powodu zmieniać osądu.
+**Faust:** Mówiono, że “Faust” wie wszystko. Zatem i to, czemu tak postępuję…
+**Faust:** Hm. Czyżby tego akurat nie wiedziała?
+**Faust:** Wiedzieć wszystko, co się wie, a nie wiedzieć tego, czego się nie wie. To samo powiedziałby pierwszy lepszy przechodzień złapany na ulicy Hongyuan.
+**Faust:** …Wygląda na to, że to ja, uczennica znakomitego nauczyciela, muszę naprowadzić na odpowiedź.
+**Faust:** Była to pewna noc. Lampy jaśniały olśniewająco jak księżyc.
+**Faust:** Szczerze mówiąc, wtedy byłam pewna, że z jednym mieczem w ręku przebrnę przez każdą przeciwność.
+**Faust:** Toteż nie miałam szczególnej ochoty zbliżać się do Gesellschaft ani się czegokolwiek uczyć.
+**Faust:** I wtedy spotkałam mojego pana.
+**???:** Ojej! Kiedy ktoś tak zajadle wywija mieczem, ciężko się rozmawia~
+**Faust:** Jak na kogoś, kto tak swobodnie paruje, żartuje pan zbyt wiele.
+**???:** Ha, ha… To nie żart, naprawdę trudno mi znaleźć chwilę na słowo.
+**Faust:** Skoro to nie żart… lepiej przy okazji zamilknąć.
+**???:** Hmm~ To byłoby kłopotliwe, bo bardzo chcę o coś zapytać.
+**Faust:** Haa… Proszę mówić.
+**???:** Co pani lubi, pani Faust?
+**Faust:** Nie jest to temat rozmowy z kimś napotkanym na polu bitwy.
+**Faust:** Chyba że chce pan zyskać na czasie.
+**???:** Ha, ha… A po cóż miałbym zyskiwać na czasie?
+**???:** Przecież pani pan i tak już zginął z mojej ręki.
+**Faust:** …
+**???:** Im dłużej myślę o pani, przodowniczce Mao, która co noc przychodzi do Yihongyuan i zabiera głowy moich cennych podwładnych…
+**???:** …tym bardziej wydaje mi się, że nic o pani nie wiem.
+**???:** A nie, jedno jednak wiem.
+**???:** Skoro wciąż żyje pani jak bestia… widać na rozmowy z Małym Palcem wciąż nie ma ani warunków, ani pory, pani Faust.
+**???:** A może powinienem mówić: Gwiazdo Dociekań Niebios?
 **Faust:** …!
-**???:** Oh? Your blade stopped. Did you not expect me to ask you that?
-**???:** If you want to move on from this subject, can you please answer my question from earlier?
-**???:** What do you 'like', Miss Faust?
-**Faust:** ... Blades. The more intimidating and mighty, the better.
-**???:** Wowzers~ That's *so* like you~
-**???:** But... that wasn't what I was asking. It was more like... a question out of frustration, you know? Miss Faust, you focus only on what you're good at, you never seek out knowledge outside your expertise, you never try to learn new things...
-**???:** Learning could bring you to new paths, unparalleled paths that no one could even dream of following.
-**Faust:** It is doubtful that there is that much value in the act of learning and questioning.
-**???:** Of course there is.
-**Faust:** Unlearned as I may be, my path has never been limited by it.
-**???:** Heh heh... Nothing stops you, does it? You certainly live up to your nickname.
-**Faust:** …….
-**???:** But unrestrained as you may be, there are paths you do not want to tread.
-**???:** Come work under me, Miss Faust.
-**???:** I can teach you so, so many things.
-**???:** A righteous cause. A battlefield. The means to utilize your qualities.
-**Faust:** What... is it that you wish to do here in Hongyuan?
-**???:** Hongyuan, as it is now, is but a pale imitation—the Hierarch is unlike a Hierarch should be, and families are unlike how families should be...
-**???:** So I intend to make everything right.
-**???:** What Hongyuan needs is...
-**Faust:** …….
-**Faust:** I decided to follow my lord upon hearing his reply.
-**Faust:** ... No. Stop it with your inquiries. How many times must I explain that I am already aware of that?
-**Faust:** I am already aware of my lord's questionable behavior. I am also aware of the fact that my lord has prepared an ambitious plan for the Family Hierarch Evaluation. I know all these things.
-**Faust:** I know that he has wielded the favor gained as the precious jade of Daguanyuan, the gem of the Jia family, like a weapon to one by one obtain everything he has ever pursued.
-**Faust:** I know that he has seduced the daughter of the Xue family, for whom there is no place in his heart, to draw many, many of her family's secrets.
-**Faust:** I know that his care for me is but a care for a tool that gives him access to the knowledge of the Gesellschaft.
-**Faust:** I do not need to hear this from Faust. I know them.
-**Faust:** He commits ruthless violence under the great cause of "rectification of names(正名)".
-**Faust:** Even still... I cannot abandon my lord.
-**Faust:** A false virtue it may have been, it has changed me still.
-**Faust:** In this City, where even false charity is a rarity, there is much to be learned from my lord.
-**???:** Miss Faust, can I talk to you for a minute?
-**Faust:** ... Yes.
-**???:** I just had a little chat with this guy, and he told me that there's an unrighteous person who's bringing something great yet undeserving and excessive to Hongyuan.
-**???:** People can bring about so much disturbance by trying to wield something that's beyond their capacities, right?
-**???:** So, can you please go meet that person and give them a little warning? With good decorum and appropriate propriety, of course.
-**Faust:** ... The way of conquest is a way still; the mimicry of righteous cause is a form of righteousness still.
-**???:** Huh?
-**Faust:** It's nothing. Your word is my command, my lord.
-**???:** Well, don't let me distract you from whatever you were doing. I've got other stuff to do, anyway.
-**???:** Oh, and don't forget say hello to the other Fausts for me~
-**Faust:** …….
-**Faust:** He leaves without even waiting for my reply.
-**Faust:** Intentionless(無意) and needless(無必).
-**Faust:** It is becoming of a noble one not to let assumptions bog her down, even if there may truly be venom in my lord's heart.
-**Faust:** I will... not relay his greeting to the Fausts. That must be what Faust wants as well.
-**Faust:** Ending the report.
+**???:** Miecz się zatrzymał. Zaskoczyłem panią?
+**???:** Jeśli ten temat pani nie odpowiada, wolałbym, żeby odpowiedziała pani na moje pierwsze pytanie.
+**???:** Co pani lubi, pani Faust?
+**Faust:** …Miecz. Najlepiej taki, który wygląda na mocny.
+**???:** Och~ Upodobanie w sam raz dla pani~
+**???:** Ale… nie o to pytałem. Zapytałem, bo nie mogę patrzeć, jak oddaje się pani tylko temu, w czym jest dobra, i nie chce się niczego nauczyć.
+**???:** Gdyby tylko pani się uczyła, mogłaby pani pójść drogą, na której nikt by pani nie dogonił.
+**Faust:** Czy uczenie się i pytanie są tyle warte?
+**???:** Ależ oczywiście.
+**Faust:** Nigdy się nie uczyłam, a jednak na drodze, którą chciałam iść, nic mnie nie zatrzymało.
+**???:** Hi, hi… Widać była pani równie nie do zatrzymania jak pani przydomek.
+**Faust:** …
+**???:** Tylko że kłopot, gdy bez wahania idzie się także drogą, którą iść nie należy.
+**???:** Proszę przejść na moją służbę, pani Faust.
+**???:** Mogę panią wiele nauczyć.
+**???:** Prawego uzasadnienia, miejsca, w którym trzeba walczyć, i tego, jak wykorzystać to, co się ma.
+**Faust:** Czego pan… chce dokonać w Hongyuan?
+**???:** W Hongyuan, gdzie głowa rodu nie jest godna miana głowy rodu, a rody nie są godne miana rodów…
+**???:** …zamierzam wszystko naprostować.
+**???:** Najbardziej Hongyuan potrzeba…
+**Faust:** …
+**Faust:** Gdy usłyszałam odpowiedź, postanowiłam pójść za moim panem.
+**Faust:** …Dość, dość pytań. Ile razy mam tłumaczyć, że nie chodzi o to, że nie wiem?
+**Faust:** Dobrze wiem o podejrzanych postępkach mojego pana. I o tym, że na próbę na głowę rodu szykuje wielki plan.
+**Faust:** Cenny nefryt Daguanyuan, klejnot rodu Jia. Wiem, że miłością, którą zagarnął dla siebie, wymachuje jak władzą i jedną po drugiej zdobywa rzeczy, których pragnie.
+**Faust:** Że uwiódł córkę rodu Xue, choć nic do niej nie czuje, i wyciągnął z niej mnóstwo tajemnic.
+**Faust:** Że opiekuje się mną, by mieć sposób na wyciąganie informacji z Gesellschaft.
+**Faust:** Nie trzeba, by “Faust” mi to mówiła. Wiem.
+**Faust:** Pod sztandarem naprostowania imion raz po raz postępuje okrutnie.
+**Faust:** Ale… nie mogę go porzucić.
+**Faust:** Bo nawet jeśli to była obłuda, dzięki niej mogłam się zmienić.
+**Faust:** W tym Mieście, gdzie rzadko kto daje choćby na pokaz, mojemu panu można się przyglądać i uczyć się od niego bez końca.
+**???:** Pani Faust. Czy mogłaby pani na chwilę podejść?
+**Faust:** …Tak.
+**???:** Przed chwilą rozmawiałem z tym panem. Mówi, że ktoś nieprawy jedzie do Hongyuan z rzeczą, na którą nie zasługuje.
+**???:** A rzecz nie na miarę naczynia zawsze wywołuje zamęt, prawda?
+**???:** Dlatego chciałbym, żeby pani pojechała i go ostrzegła. W sposób prawy.
+**Faust:** …I droga przemocy jest drogą, i udawana słuszna sprawa jest prawością.
+**???:** Hm?
+**Faust:** Nic takiego. Zaraz wyruszam. Proszę mi to powierzyć.
+**???:** Może pani dokończyć to, co pani robiła. Ja też mam coś do zrobienia, więc proszę się mną nie przejmować.
+**???:** I proszę pozdrowić ode mnie inne Faust~
+**Faust:** …
+**Faust:** Odszedł, nie czekając na odpowiedź.
+**Faust:** Nie zakładać z góry. Nie upierać się.
+**Faust:** Nawet jeśli naprawdę ma w sercu truciznę, szlachetny człowiek nie snuje domysłów.
+**Faust:** Pozdrowień… nie przekażę. “Faust” też by tego chciała.
+**Faust:** Na tym kończę zapis.
 
 ## P10213 — Wschodnia Sekcja 3 Stowarzyszenia Shi
 
-**Dziennikarka** (*???*): Thank you so much for making time for this interview. I—
-**Faust** (*Wschodnia Sekcja 3 Stowarzyszenia Shi*): Do not worry. It is a shame that it had to happen under such inclement weather.
-**Dziennikarka:** No, no. It's alright. I nearly froze my ass off during my dispatch up north, and I gotta tell you, that was way, way worse than some drizzle.
-The interviewer quips lightly before taking a seat.
-The place was dark, smelled of mold, and was coated in a thick layer of dust, but as far as the interviewer's pre-investigation could tell, the child often rented places like these—she was in no position to complain.
-**Faust:** It is more efficient to stand by in a small, low-profile building such as this when multiple contracts are lined up. Especially for operations beyond a reasonable distance from the headquarters.
-**Dziennikarka:** Oh, then is the target near this—
-**Faust:** ... As far as Faust remembers, this interview was to exclude any details regarding our contracts.
-**Dziennikarka:** Ah, right. Apologies...
-The child knew that the interviewer didn't really have any ulterior motives in asking that question. So, she did not press the matter beyond a brief warning reminder, and left to check her shelves.
-**Faust:** Would you like a cup of hōji tea?
-**Dziennikarka:** Of course! I'd appreciate that, thank you.
-**Dziennikarka:** You've brought tea with you to this temporary hideout?
-**Faust:** Indeed. There is no better medicine to still one's heart than a warm cup of tea. An archer must always calibrate their emotions and avoid letting it distract their aim.
-**Dziennikarka:** Oh...!
-The interviewer pulled out her notepad and flipped through its pages.
-"Interview goals: learn more about the unique weaponry used by the Shi Association's eastern branch!"
-The interviewer realized that this was her chance. She continued as she accepted the warm cup of tea.
-**Dziennikarka:** That reminds me—the eastern branch of the Shi Association is unique in that it has chosen archery as its primary approach, right?
-**Faust:** Taking into account the various Fixer Offices and other Associations, it can hardly be said that we are the only Fixers who employ archery... however, if you are asking regarding the Shi Association branches, then yes.
-The City was teeming with all kinds of demands and business opportunities to meet them, but the business with the most demand has to be "assassinations."
-And the motivations for it were quite diverse, too. Straightforward revenge, manipulation to come out on top of a deal, removal of a rival Syndicate's leadership...
-As the purpose of assassinations was to pursue a much cleaner approach to getting things done that does not draw too much attention to the contractor, only a few individuals were capable enough to carry out the tasks to satisfaction.
-So, many people seek out the Shi Association and its associate Offices...
-**Dziennikarka:** As far as I'm aware, the Shi association has always been rather short on manpower—which makes me wonder, why does your branch primarily use bows, which are notoriously difficult to use?
-**Dziennikarka:** From what I hear, the southern branch is still trying to rebuild from the devastating blow it suffered...
-It's true. While the Shi Association has always had more than enough contracts, they never had enough Fixers under their employment to carry them out.
-**Faust:** You ask many questions.
-After that curt reply, the child walked up toward the wide-open terrace of the building.
-The rain had grown into a torrential downpour.
-**Faust:** I am aware of what occurred in the southern branch. That many of them were turned into books by the Library, and that the entire branch is at the risk of falling apart for... internal reasons that cannot be made public record.
+**Dziennikarka** (*???*): Dziękuję. Że zgodziła się pani na ten wywiad…
+**Faust** (*Wschodnia Sekcja 3 Stowarzyszenia Shi*): Proszę się nie przejmować. To ja przepraszam, że przy moim napiętym grafiku musiałam panią wezwać w taką słotę.
+**Dziennikarka:** Ależ skąd… Jak mnie wysłali na Północ, to codziennie myślałam, że zamarznę na śmierć. To tutaj to mżawka.
+Dziennikarka zażartowała swobodnie i usiadła.
+Było tu duszno i stęchle, w powietrzu wisiał kurz, a światło było zgaszone, ale według wstępnego rozeznania Faust zawsze wynajmowała takie miejsca, więc dziennikarka nie bardzo miała prawo narzekać.
+**Faust:** Kiedy zleceń jest kilka naraz, często korzystniej jest czekać w takim małym budynku. Siedziba jest za daleko.
+**Dziennikarka:** Och, to znaczy, że gdzieś w pobliżu…
+**Faust:** …Faust pamięta, że umawiałyśmy się, iż szczegółów zleceń w wywiadzie nie będzie.
+**Dziennikarka:** Ach, przepraszam…
+Faust wiedziała, że dziennikarka nie miała w tym żadnych ukrytych zamiarów. Poprzestała więc na krótkim ostrzeżeniu i zaczęła grzebać w małej półce, aż zastukało.
+**Faust:** Do picia może być hōjicha?
+**Dziennikarka:** Tak! Chętnie, dziękuję.
+**Dziennikarka:** To tylko tymczasowe lokum, a herbata się znalazła?
+**Faust:** Nic tak nie uspokaja serca jak ciepła herbata. Kto bierze do ręki łuk, musi zawsze pilnować, by serce nie wzbierało.
+**Dziennikarka:** Ach…!
+Dziennikarka ukradkiem wyjęła notes i przewróciła kilka kartek.
+‘Główny temat dzisiejszego wywiadu: dowiedzieć się czegoś o broni, którą ma tylko Wschodni oddział Stowarzyszenia Shi, i o sposobie walki!’
+Teraz albo nigdy, pomyślała dziennikarka i, odbierając herbatę, ciągnęła dalej.
+**Dziennikarka:** Skoro o tym mowa, łuk to przecież znak rozpoznawczy właśnie Wschodniego oddziału Stowarzyszenia Shi?
+**Faust:** Biorąc pod uwagę liczne biura Fikserów i inne Stowarzyszenia, trudno mówić o wyjątkowości… Ale tak, w obrębie Stowarzyszenia Shi jesteśmy jedyni.
+W Mieście kipi od najrozmaitszych potrzeb… ale największy popyt jest bez wątpienia na ‘skrytobójstwo’.
+Od zleceń na zwykłą zemstę… po zlecenia, które mają przypieczętować interes albo zgładzić wierchuszkę wrogiej organizacji.
+To czystsze niż robienie hałasu i pozwala zleceniodawcy umyć ręce, a więc ludzi, którzy potrafią doprowadzić rzecz do końca bez jednego błędu, jest naprawdę niewielu.
+Dlatego wielu zwraca się do Stowarzyszenia Shi i jego biur partnerskich…
+**Dziennikarka:** Stowarzyszenie Shi słynie przecież z ciągłego braku ludzi… Czemu w takim razie używacie łuku, który tak trudno opanować?
+**Dziennikarka:** Podobno Południowy oddział, który kiedyś poniósł druzgocące straty, do dziś nie może się odbudować…
+Prawda jest taka, że przy zalewie zleceń Fikserów brakuje rozpaczliwie.
+**Faust:** Sporo pani pyta.
+Odpowiedziała krótko i podeszła do tarasu, którego okno było otwarte na oścież.
+Na zewnątrz lało bezlitośnie, jeszcze mocniej niż na początku.
+**Faust:** Wiem, co się stało na Południu. Że wielu zamieniła w księgi Biblioteka i że cały oddział rozpadał się od środka z powodów, których nie da się opisać w artykule.
 **Dziennikarka:** …
-**Faust:** Let us explore a different subject.
-**Faust:** What thoughts come to mind when you hear the... rain?
-**Dziennikarka:** Hm? Rain?
-The interviewer put down her teacup and stood next to the child.
-**Dziennikarka:** Well, it's... loud. I can't hear a thing over the downpour, even though we're right next to a busy market street.
-**Faust:** That would normally be the case.
-**Faust:** But focus. Does it not sound as though the din of this downpour is consolidating into a single thread?
-**Dziennikarka:** Uh... a single... thread?
-**Faust:** While it may sound as though the patterns in which raindrops fall are completely random, one can find the rules that connect them. Connect and tie those rules with one another, and eventually... they consolidate into one sound.
-**Dziennikarka:** Um...
-**Faust:** Once that sound has been isolated, the other sounds come alive—pattering footsteps as people hurriedly flee from the rain, rustling of unfurling umbrellas, irate drunkards picking a fight...
-The interviewer wasn't sure what the child was talking about, but it was clear that the child's eyes had narrowed into a cold, focused glare.
-Then…
-... she eventually picked up that the child had drawn the long bow's string, testing the weapon's elasticity.
+**Faust:** Pozwolę sobie zmienić temat.
+**Faust:** Co pani myśli, kiedy słyszy… ten szum deszczu?
+**Dziennikarka:** Słucham? Deszczu?
+Dziennikarka odstawiła na chwilę filiżankę i stanęła obok Faust.
+**Dziennikarka:** Jest… dość głośno. Tutejsze uliczki to sama handlowa ulica, powinno być gwarno, a poza deszczem nic nie słychać.
+**Faust:** Tak jest zazwyczaj.
+**Faust:** Proszę skupić się nieco bardziej. Czy nie wydaje się pani, że szum deszczu zlewa się w jedno?
+**Dziennikarka:** Słucham…? W jedno…?
+**Faust:** Wydaje się, że krople spadają byle jak, ale strugi deszczu zawsze mają swoje prawidła. Wystarczy łączyć te o tych samych prawidłach, a wtedy… w końcu zlewają się w jeden dźwięk.
+**Dziennikarka:** Eee…
+**Faust:** A wtedy zostaje tylko tupot kogoś, kto biegnie w pośpiechu przed deszczem, szelest rozkładanego parasola, pijak, który na kogoś wrzeszczy…
+Dziennikarka nie rozumiała nawet połowy z tego, co mówi Faust, ale widziała wyraźnie, że jej spojrzenie stało się nagle chłodne.
+I jeszcze…
+że zanim się zorientowała, Faust już mocno naciągała cięciwę ogromnego łuku.
 **Dziennikarka:** …!
-**Faust:** Full draw.
-There was a faint whistle of an arrow, but it went buried and unnoticed in the downpour.
-If anything did change, it was that the downpour had grown even louder.
-And that the arrow had left the child's hand.
-**Faust:** Contract fulfilled.
-**Dziennikarka:** Wait, did... did that just kill somebody?
-**Faust:** Indeed. The target designated by this contract is dead.
-**Dziennikarka:** But, uh... I don't see anything or anyone out there. Oops, my tea—
-The interviewer leans outside the window and into the rain, searching for the supposed target, but nothing comes into her view.
-**Faust:** In the extremely narrow, liminal space between buildings...
-**Faust:** ... was the target, kneeling and hiding with bated breath.
-**Dziennikarka:** And you... found this person in the rain, and... hit them?
-The child paid no mind to the flabbergasted interviewer and sipped on her cup of tea, which had cooled and become rather tepid.
-**Faust:** Indeed, the bow must be a rather difficult weapon to use.
-**Faust:** Just as it is difficult to walk a long distance without spilling the contents of a full teacup...
-**Faust:** So, this tool and occupation does not make for a particularly popular career path. In fact, most hardly even consider this line of work.
-**Faust:** And Shi Association seeks to exploit that very gap in imagination.
+**Faust:** Pełny naciąg.
+Przez moment wydawało się, że słychać cichy świst, ale na zewnątrz nic się nie zmieniło.
+Ulewa szumiała coraz gwałtowniej, a gwaru wcale nie przybyło.
+Zmieniło się tylko to, że w dłoni, w której Faust trzymała strzałę, nic już nie zostało.
+**Faust:** Jedno zlecenie wykonane.
+**Dziennikarka:** To znaczy, że przed chwilą… ktoś zginął?
+**Faust:** Tak. Cel zlecenia z całą pewnością przestał oddychać.
+**Dziennikarka:** Ale… eee, ja nic nie widzę? Ojej, herbata…
+Dziennikarka wychyla się daleko na zewnątrz, moknąc w ulewie, rozgląda się na wszystkie strony, ale niczego nie dostrzega.
+**Faust:** Między budynkiem a budynkiem… bardzo wąska szczelina.
+**Faust:** Tam, wstrzymując oddech, klęczał cel.
+**Dziennikarka:** Znalazła go pani… i trafiła?
+Nie zważając na osłupiałą dziennikarkę, która się do niej odwróciła, Faust podniosła do ust lekko wystygłą filiżankę.
+**Faust:** Łuk jest bez wątpienia trudną bronią.
+**Faust:** Tak jak trudno przejść daleko z pełną filiżanką, nie roniąc ani kropli…
+**Faust:** Dlatego ludzie nie wybierają takiej drogi z własnej woli. Najczęściej w ogóle nie biorą jej pod uwagę.
+**Faust:** I właśnie w tę lukę w wyobraźni wchodzi Stowarzyszenie Shi.
 **Dziennikarka:** …
-The interviewer admires the child from behind, her eyes full of awe.
-The child's quiver was filled with numerous arrows, which, given the rumors of how lower-ranking Fixers were issued fewer arrows, implied that the child must be a Fixer recognized as an expert even among those in the Association.
-**Faust:** Yes, it is difficult to use. However, once mastered, this will make every contract a success.
-**Faust:** The Shi Association does not have many Fixers, because...
-**Faust:** ... only those who master the difficult techniques can remain here.
-The interviewer's hand moved hurriedly over her notepad.
-**Dziennikarka:** Amazing...! Impressively done with just a single arrow.
-**Dziennikarka:** Oh, that reminds me—I once heard there was this legendary archer who only ever carries a single arrow for their contracts!
-**Faust:** ... Faust is also quite interested in learning the truthfulness of that story.
-The child's words would make for rather nice quotes, yes, but... what filled the interviewer's notepad was the vivid depiction of the child's remarkable feat of dexterity and precision that cleared the contract in one fell swoop.
-**Dziennikarka:** Whew... wow. I never thought I'd get to witness something this awesome with my own two eyes. This'll make for an excellent article.
-**Faust:** Detailed descriptions are fine. However, please note that recording of exact locations, times, and behaviors is—
-**Dziennikarka:** Oh, of course! Of course, I wouldn't dare write them down.
-**Faust:** ... Very well.
-**Faust:** With these bows, Fixers at the Shi Association's eastern branch train their hearts to maintain the perfect balance, and employ that tranquility out in the field.
-**Faust:** Those who cannot find and maintain that balance are bound to be easily swayed by emotions, which is what may lead one to commit a singular mistake that will cost them their life.
-**Faust:** Avoiding that is the purpose of our training.
-**Dziennikarka:** Mmhm, mmhm. Yes...
-**Faust:** Also, it must be said that Shi Association Fixers enjoy a higher rate on average than Fixers of other specializations.
-**Dziennikarka:** ... Come again?
-**Faust:** Please write a good article to promote our recruitment rates.
-**Dziennikarka:** U-uh, where are you going?
-**Faust:** To retrieve the arrow and confirm the target's status.
-**Faust:** The cost of bowblade arrows is non-negligible.
-... With that, the child left the interviewer in the abandoned building.
-**Dziennikarka:** ... Wait, this whole thing was for a recruitment promotion fluff piece?!
-The interviewer grumbled upon realizing why she had been called here to begin with, but all that annoyance evaporated when she looked down at her notepad.
-The child used her for a fluff piece, yes... but what she saw today was certainly valuable.
-**Dziennikarka:** Well, I guess that's the admission fee, then.
-She smiles wryly as she chugs the rest of her tea,
-already formulating what the first hook for the article would be.
+Dziennikarka wciąż wpatrywała się w plecy Faust z nabożnym podziwem.
+W kołczanie tkwiło wiele strzał. Krążyły słuchy, że Fikserzy niższych stopni dostają ich niewiele, więc ta osoba musiała być znakomitą Fikserką, docenianą nawet w Stowarzyszeniu.
+**Faust:** Trudno go opanować, ale kto go opanuje, ten wykona każde zlecenie.
+**Faust:** Właśnie dlatego Stowarzyszenie Shi ma tak mało Fikserów.
+**Faust:** Bo zostać w nim mogą tylko ci, którzy opanują trudną sztukę.
+Ręka dziennikarki zaczęła śmigać po kartce.
+**Dziennikarka:** Fiu…! Że też jedną strzałą można tak efektownie obezwładnić.
+**Dziennikarka:** Swoją drogą, słyszałam plotki, że jest ktoś legendarny, kto chodzi na zlecenia z jedną jedyną strzałą!
+**Faust:** …Faust także chętnie by się dowiedziała, ile w tej historii prawdy.
+To, co Faust mówiła wcześniej, też świetnie nadawało się do zapisania, owszem… ale dziennikarce chodziło przede wszystkim o to, by co do joty opisać niemal cyrkowy popis wykonania zlecenia, który rozegrał się przed chwilą na jej oczach.
+**Dziennikarka:** Ech… Nie do wiary. Że też trafi mi się taki świetny materiał na artykuł prosto przed nosem…
+**Faust:** Szczegółowy opis mi nie przeszkadza, natomiast podawanie miejsca, czasu, ruchów…
+**Dziennikarka:** Ach, oczywiście, wiem! Że to tabu, tyle to ja wiem.
+**Faust:** …Dobrze.
+**Faust:** Wschodni oddział Stowarzyszenia Shi ćwiczy za pomocą łuku równowagę ducha i wykorzystuje ją w praktyce.
+**Faust:** Kto nie umie utrzymać równowagi, ten ulega emocjom. A wtedy w każdej chwili może popełnić błąd i zginąć.
+**Faust:** Chodzi o to, by do tego nie doszło.
+**Dziennikarka:** Mhm, mhm, tak…
+**Faust:** Poza tym płacą nam nieco więcej niż innym Fikserom.
+**Dziennikarka:** …Słucham?
+**Faust:** Proszę napisać dobry artykuł, żeby zgłosiło się do nas jak najwięcej chętnych.
+**Dziennikarka:** E-e, dokąd pani idzie?
+**Faust:** Po strzałę. Przy okazji trzeba też porządnie sprawdzić stan celu.
+**Faust:** Ceny strzał do łukomiecza nie da się lekceważyć.
+…Tylko tyle Faust rzuciła od niechcenia i, w ogóle nie przejmując się tą, która została w środku, wyszła z budynku.
+**Dziennikarka:** …Od początku chodziło jej o reklamę?!
+Dziennikarka, która z opóźnieniem zrozumiała, po co ją wezwano, burknęła z pretensją, ale zaraz westchnęła ciężko i spojrzała w notes.
+Dała się wykorzystać… ale prawdą było, że zobaczyła coś naprawdę cennego.
+**Dziennikarka:** Trzeba to uznać za opłatę za bilet, i tyle…
+Uśmiechając się krzywo, dziennikarka wychyliła resztę herbaty jednym haustem.
+I już układała w głowie pierwsze zdanie artykułu.
 
 ## P10214 — Prozelita Wskaziciela: [Karteczka]
 

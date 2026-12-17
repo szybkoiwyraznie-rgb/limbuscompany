@@ -151,6 +151,13 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 - **Dom Towarowy Sisyphe**
 - **Samobójczy Automat**
 
+### Hasła — zestaw 15
+
+- **Le Kaki**
+- **Le Néant**
+- **Le Noir**
+- **Le Rouge**
+
 ## Cechy regionów
 
 ### Zapiski #1 - 984.12.11
@@ -1405,7 +1412,7 @@ Z tego, co usłyszałem od Grzeszników w Tożsamościach, Klan jest w jakimś k
 
 - Podobno to organizacja, którą Pięć Palców stworzyło we wspólnym celu. Wszystkie Palce, jakie dotąd spotkałem, wyglądały, jakby w ogóle nie potrafiły się ze sobą dogadać… więc trochę mnie zaskoczyło, że czasem jednak współpracują. Czy istnieje coś jeszcze, co Palce stworzyły razem?
 
-- Składał się z pięciu Piastunów oddelegowanych z każdego z Palców i pięciorga Uczniów wybranych na zastępstwo po odejściu Ryōshū.
+- Składał się z pięciu Ojców oddelegowanych z każdego z Palców i pięciorga Uczniów wybranych na zastępstwo po odejściu Ryōshū.
 
 - Najlepszy zabójca, miecz, który przetnie wszystko… tak to ładnie opakowywali, ale w rzeczywistości była to grupa, która miała wychować osobę predysponowaną do Arayashiki i zrobić z niej coś w rodzaju spalarki pojęć, przecinającej wszystko. Tą osobą okazała się Ryōshū, Grzesznica nr 4… i rzeczywiście im się to udało.
 

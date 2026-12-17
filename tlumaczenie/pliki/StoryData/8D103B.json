@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nastrój zrobił się nie wiedzieć czemu ponury, szliśmy więc w milczeniu korytarzem, który znalazł Hong Lu.",
+      "kr_sha256": "af437048c1829e4abe58cd1909945985d39dc51979ca3b279bfc2b37ea456933",
+      "en_sha256": "c4917b6e735a75215d018e154e50ccb17cb9fad91f16e5d35c588c71f96b9d9b"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak wiesz, stracić Heishou to… gorsze niż stracić rękę albo nogę.",
+      "kr_sha256": "06326680170b61c6c414e0b2c612d20ff8f1c1cddc182ca82bb2838bf1923fab",
+      "en_sha256": "c1957d1f766f7f618bc17abd1d72e42463d597524f8382f3cf8dea56a88f23aa"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jeśli plotka jest prawdziwa, to musi się teraz nieźle męczyć.",
+      "kr_sha256": "0f0e823066d5df6d695ee1f8a3e1056a192daf0c4ac303bd4dd7740fe3c43c30",
+      "en_sha256": "a5925dafb0793407c6a2eff70365c82a3f130ba4677755cb1cb7697f89d9cdd4"
+    },
+    "dataList[id=12].content": {
+      "pl": "Pani Jia Xichun… ciekawe, czy daje sobie radę…",
+      "kr_sha256": "34cc42572917050e46898a0b2b6ff2964dc01a2c5989bf88ee45c069c2aa1f6b",
+      "en_sha256": "2a1342a3c0db2259bab277070594ce15d794e7d62f93a4c484506a80d52b9977"
+    },
+    "dataList[id=13].content": {
+      "pl": "Na pewno da sobie radę, jak zawsze. To dzielna dziewczyna.",
+      "kr_sha256": "0a2a860dfe81c843fd11223ae9a696807e3129eb7e945c320bbff1b9f06446cf",
+      "en_sha256": "072ab081a41701fe162d9c0e24b6d954e05258f3550c4e47d08f1b8d3aadbc02"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Jakoś tak wyszło, że to Hong Lu pocieszał Sinclaira.",
+      "kr_sha256": "d23bbd82295133e26809d7cbe981c6f2f8838c23fb302695fc0d80da569ffd45",
+      "en_sha256": "81b8c6d15e2cfd0eb35f233add27924e93d878c8654ded8cf51258bd70003b7f"
+    },
+    "dataList[id=15].content": {
+      "pl": "Rozmawiając w ten sposób, zapuściliśmy się nieco dalej w budynek…",
+      "kr_sha256": "04445159f51792716e9c70411a2d6ef54f51ba984325caac414f32bef07023b1",
+      "en_sha256": "61aff98a7b05708729798a7733ebb83ec32f0100dfcc07e38910c09c6b99a785"
+    },
+    "dataList[id=16].content": {
+      "pl": "i ujrzeliśmy zamknięte drzwi.",
+      "kr_sha256": "741818b24d45018d792e4c4788b6b8e7615c8324d7e4eefee18f18f1c9e098ef",
+      "en_sha256": "a5c2138a4404efb7a5705aa1e5175e9ab445f03162008c5948d510efe8a43f64"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Wejdźmy.",
+      "kr_sha256": "022d19787724b9f75bab88e12c6c381d5186f113f4987d9357213d0907f3dd30",
+      "en_sha256": "c5eb7d5372d61338baf3892913cee47f799e4b42e2fce2f12e2658f75419d632"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ciszę przerwał Wang Zhao, zadając pytanie.",
+      "kr_sha256": "0501dd69ce5aa4ff50b16b042cbfbcf5bb916f59aef08e72c621dca4eccd9c1e",
+      "en_sha256": "0ad4f4629df36b3906b4705b4810d4a3065ef1300c2347bec9b418008b1eeb61"
+    },
+    "dataList[id=2].content": {
+      "pl": "A właśnie, czy ta plotka to prawda?",
+      "kr_sha256": "d34c596d6fcbb38ab8456b1489c928b0f3cbd34c1f7bcef72e382baa816ff40c",
+      "en_sha256": "08360c79671965a4c5f7add18e76161b175fb7fb418d993288aedfe1c6b2ff2a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jaką plotkę masz na myśli?",
+      "kr_sha256": "87b4de65cdb8c0990fb14f9f8bdb8d50cfdc0d969a2b68c071d49f35a145888f",
+      "en_sha256": "e8ac35d3018b96a45780d821678c54b823624d5638dc9c74b0ae5cf8a3a6932a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Że Jia Xichun straciła swoich Heishou.",
+      "kr_sha256": "1f85781261311f34a78df76075b3da8f03270b827a85d3c93921d4f767f66df4",
+      "en_sha256": "2e29f80d301a528dce5179be52991920d9777430bd39abdcc2675953233d295a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kto wie? Może za cenną informację dorzucę wam jeszcze monetę.",
+      "kr_sha256": "bfe3af42d09c0620230759946c618ad4f2fffd959bdc5f10a496214217b3ed5a",
+      "en_sha256": "40574967930db894c76c800f658a7391230080114d28a1c431aa3f8cc8877519"
+    },
+    "dataList[id=6].content": {
+      "pl": "Spytał Wang Zhao, pokazując monety, które wisiały mu u pasa.",
+      "kr_sha256": "129d7395d2ad1fea22186d8751ca84ded3e089703a671d76349e2197d813910f",
+      "en_sha256": "c70600d39e88f27fae62271ac01fd7d53052d9ff2a3bfd844c44024b0cc0ff3e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Niestety, odkąd przybyliśmy do Hongyuan, nie utrzymuję kontaktu z Xichun.",
+      "kr_sha256": "9a2ad89bcb71682b293249ad7b78077619cdcc1ece38de54cc8d55e6c4920d0f",
+      "en_sha256": "67a282fa5f9ed0b44155281baa9170c2a9d1012c2a7716e45f27b125f0a1f3cb"
+    },
+    "dataList[id=8].content": {
+      "pl": "Więc szczegółów nie znam.",
+      "kr_sha256": "9ba385a3b23fca2d91c986d8d590961244bfc57527b76f27003d076e490db2c2",
+      "en_sha256": "9ad9ee1f0f556aa43be00a5e42e91896bf56f1e213f53de508b72a2b84720e6e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tak… No cóż, czas pokaże.",
+      "kr_sha256": "b687d05bfa494a2718274fb1d36b07c19ed64e15d7461ac96bbb9d38639ae0f6",
+      "en_sha256": "d11065603ab6dd8688d54b4bb0da73c197568293ff2f03a6a98ea853e84ecfa3"
+    }
+  }
+}

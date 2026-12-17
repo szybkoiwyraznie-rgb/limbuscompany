@@ -77,12 +77,6 @@
       "kr_sha256": "e3eaf0cab71542131e7364968759ab6fb3340822f241ece1d01338e22850db23",
       "en_sha256": "ffa3b916e6d1fd85441cdbda1a669bab483ea164f6d37ae968bf89c30cf740c8"
     },
-    "dataList[id=9102603].desc": {
-      "pl": "Po Przełamaniu aktywuje następujące efekty:\n- w tej turze nie otrzymuje obrażeń HP\n- usuwa wszystkie własne usuwalne negatywne efekty\n- kończy turę\n\nNa początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [StudySignSinclair] (raz na walkę)\n- każda później użyta Umiejętność ma Niezniszczalne Monety",
-      "kr_sha256": "36b754468601a2bbec3e092efc664a1d445d7f8e03a6d58892f74f92999f16b0",
-      "en_sha256": "d03dda0802a4a89ece9da72da7f1d08bd0b54abf3964bf5a8e68c0877521bc13",
-      "origin": "ai"
-    },
     "dataList[id=9102603].name": {
       "pl": "Gdy wsłucham się w siebie…",
       "kr_sha256": "395d59c659cc73dbf3b120a2beba19202347e75cf5628e9ce5f74775065d09eb",

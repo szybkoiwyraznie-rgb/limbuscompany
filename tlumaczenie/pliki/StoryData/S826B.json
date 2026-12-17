@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Stało się, jak mówiła Rodion.",
+      "kr_sha256": "6c742ddadb8f8628a619a9ba1db56f80f26bdde5645d56be916f32d1feb96273",
+      "en_sha256": "2454f37650ac62550b78cfeac986ebcb14ae13a650121199db1a3888b2d62879"
+    },
+    "dataList[id=10].content": {
+      "pl": "…To miejsce jest cholernie wielkie, trzeba przyznać.",
+      "kr_sha256": "a11598c5dc9174e7c211d48560b3dea718112108a08a363b88f5f9758f799c25",
+      "en_sha256": "815921055e2a6c55e27bd44c5bf65102416c04ce8e17f1440e25bf4b7e091bd3"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jeśli grzecznie wskażecie drogę i się wyniesiecie, nie będę was ścigał.",
+      "kr_sha256": "7baaf01aa57ad7d25b02e86b9fdff810fd4fefffc7ac5d4fbc3c6d52600f3619",
+      "en_sha256": "919ff4a58c5aa79d05401a8d534ed411c00e9ea088c5a8038eea4c1c6cf310b3"
+    },
+    "dataList[id=12].content": {
+      "pl": "Porzućcie ten niedorzeczny pomysł, żeby ktoś bez żadnego prawa został głową rodu.",
+      "kr_sha256": "d51ce3c7c090b74f204f974b2f8aeb955f8b92851a1379c4be066d294d4ae1f6",
+      "en_sha256": "298d5c18af0b043f8b7050c7f76f8e7ed93b1e48c108ca704a8988c7f7c879f9"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tę groźbę… już dziś słyszeliśmy.",
+      "kr_sha256": "e2838a224392a281eab0bc310dc467181e730a26510196b9b545b60f6ae995a8",
+      "en_sha256": "1f9c8bd0ab08be8a28b066d387e452225c0c0d6ff4e5e3f7d27c27e7a1bf926b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Trochę się już przejadła.",
+      "kr_sha256": "64e54e179cf6c1d55e730512a9fc517128149c857f116a8b80916f448960848c",
+      "en_sha256": "9a55a01130a90f34873d69260ee58c3d2de5ac919881b134b369148c4b14f102"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Niedługo potem natknęliśmy się na kolejną frakcję.",
+      "kr_sha256": "bda69e640429e2266b17d4feecfb89b93336c8b9599d905752e2e7176ed0752f",
+      "en_sha256": "337fa81e5d45810aa78a366c87a023712457c16790e08d72e464ea0207cc427e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Stać. Za kim idziecie?",
+      "kr_sha256": "45889e4f0f6f53b8ae3c152cbc360bd489d9fd8d889231c900f9c5a3b82d3bca",
+      "en_sha256": "9c4f83553883532527a785a9aff551be2fbf3ab7cef0f441abd32cf4ffb2117f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Czemu kręcicie się w takim miejscu?",
+      "kr_sha256": "2fcb066405844a3f486fa62b7f7cebe7a4ef6bd95f0f12e1b6951f0d51c4b8d8",
+      "en_sha256": "e67458f612ae601c9954877de0178c3fd47b0237d2b8ca62af443c3b98e59501"
+    },
+    "dataList[id=4].content": {
+      "pl": "Bo mamy dokąd iść.",
+      "kr_sha256": "7c2a8ca3e50284c00dae0d968d5787cd7acdfacd5cd4e7f5aea598aa905920ff",
+      "en_sha256": "cb8dde4ccb67c03f678e97b5f95b01bf23b0cc023eb8dd264ef7c404e4fb5cfd"
+    },
+    "dataList[id=5].content": {
+      "pl": "A wy czemu się tu kręcicie?",
+      "kr_sha256": "4d1400f87b949de69029e38af6f38b37cf3d24181cf20123347b1f07d935e75d",
+      "en_sha256": "e67458f612ae601c9954877de0178c3fd47b0237d2b8ca62af443c3b98e59501"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Jesteście z frakcji Jia Qiu.",
+      "kr_sha256": "c4276ef00e22192545b495be0aee91a0405146c7bc9b1c31ab67159c157ecc75",
+      "en_sha256": "326130bf5fd4f5feb9ef3333b05157b0daf20356505c74b8027596c55f8a8ede"
+    },
+    "dataList[id=7].content": {
+      "pl": "Chcecie dostać się tam, gdzie przebywają Niebiańscy Starsi? Żeby szybciej przypieczętować objęcie godności głowy rodu…",
+      "kr_sha256": "fd38194b5c0f41daf84f14731d3bd107b8013e4e33197ed995ef9623541b919f",
+      "en_sha256": "3619523d40120fbdc355db6ae774bf67b1d8046579df829cb2e098b9cb3a3f42"
+    },
+    "dataList[id=8].content": {
+      "pl": "Udajesz, że zagradzasz nam drogę, a tylko sondujesz. Myślałeś, że się nie połapię? Żółtodziób…",
+      "kr_sha256": "15a921ec257cb3fb12d56fd0f34ee7ca6c6edda3fbc92916cd47ce68c03fd832",
+      "en_sha256": "a2bd6b607bbb350562f6cca0cf918c557f9e4d82d58a23602a2240fce81da334"
+    },
+    "dataList[id=9].content": {
+      "pl": "Sami nie możecie znaleźć tamtego miejsca i tylko kręcicie się w kółko.",
+      "kr_sha256": "ebfa4bb5c6a51318e826874969010d73b686276819bc703a15654d8c4ee5d2c2",
+      "en_sha256": "fcc2b1a7f9b2e371c1a69544f52a6564b4fe9024381338b10671c876c7872419"
+    }
+  }
+}

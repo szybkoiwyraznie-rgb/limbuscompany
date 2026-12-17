@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "dataList[#10].content": {
+      "pl": "Ra… ratunku…",
+      "kr_sha256": "334cfb7a2f16be468ac8346bd05c4a2f96fa845bffc56bf0fbdf8dc9ab8dc445",
+      "en_sha256": "9cf2588fbc4b1f24c6af11862d9dd06a0e9b043d2358e510b02352c1812cf81b"
+    },
+    "dataList[id=0].content": {
+      "pl": "Ten pochód, ciągnący się bez końca…",
+      "kr_sha256": "d899d02f6eb59c9311b2404be3f965fca660808fd2b258ff92281b664d0ebc81",
+      "en_sha256": "c94c971448dad1e5cc1c92d3ce17b3446390192dea05f05a350f882a0733bc9e"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Co jest dalej?",
+      "kr_sha256": "d7dea902a7ec76ef1688fb42092b3cdc8c0d88f92744278ae413db04f204fcd9",
+      "en_sha256": "fc3da74bb2b06aeeead764acf04be24e7ccc6612591ae1cc76e440567af6bf30"
+    },
+    "dataList[id=11].content": {
+      "pl": "Aha! Nowi goście! Dziś mamy mnóstwo gości~",
+      "kr_sha256": "fa425efdaa45da00ed8addfe7379209cf56c8c829a7c95f6297561d1db375e65",
+      "en_sha256": "be725b95330b30ed3ef7cf05b3efe13d9eb4fdd5aea10774b874a40c090bb608"
+    },
+    "dataList[id=12].content": {
+      "pl": "Dalej, rzecz jasna, jest gwiazda parady, piękna pani Dulcynea.",
+      "kr_sha256": "b0847435488f801d4a0b029b455d7c5f10329db0446794fa35688c4d634d6d77",
+      "en_sha256": "2d94464be59ba7d97f0fe5bf3d135d17ff53cc66dcc8c05a9385e59597b9bc41"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ach, a nie widzieli państwo przypadkiem innych Fikserów?",
+      "kr_sha256": "65f4772c02b5da4e914a846d508e977f886d0644bf5a324098c093eb8289165d",
+      "en_sha256": "5590d20d60b97eb85456cffafd3ed11b03baa0119761c0d10a1f92d7bb23f021"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Bracie, nawet tutaj zadajesz pytania nie w porę?",
+      "kr_sha256": "8b7b2c80c8c250f0b72cd0b9ec9edd6f469262628d1b6116741da8581c984077",
+      "en_sha256": "7dd928475c009683c8676000696f9543034320cb69d441d45b692a4efa9142fb"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jedno z dwojga. Albo zostali Bukłakami i są tutaj~",
+      "kr_sha256": "77faa70f7347848cb645e586a54ec22e828e2dd1c455b5ec97345058fc40450e",
+      "en_sha256": "d6e0a87a1f6842bdf56caea2ea0469d792ef40829e60b5e49794bf066eb5c47c"
+    },
+    "dataList[id=16].content": {
+      "pl": "Albo pozabijali Bukłaki i doszli aż na przód!",
+      "kr_sha256": "2e4be216caf27f75549ee39028ddb498d7fe15a8aae5fda6374fe5563aeb2521",
+      "en_sha256": "d052422b8938e249070a1625259d59ce23afc95331afe0088a06476859cb2837"
+    },
+    "dataList[id=17].content": {
+      "pl": "Hm. To trzeba iść dalej.",
+      "kr_sha256": "6d5ccdffaf637cbb6daced58783e9d21d872bd3ac7b93d84ef1c459096382abc",
+      "en_sha256": "d714ae3c170a25e3e26ce93f27ee69a419e48a4944d39decf166c150db54f44d"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nie, wy zostajecie tutaj.",
+      "kr_sha256": "c142864d5c4c2d782ea25f158fba4fa159e20b2311998b2e6643ebdd2ce0c338",
+      "en_sha256": "86c72d43b1b370e0827d67153dd1a8b1132f386f8d4e1bc495b8a7d085761613"
+    },
+    "dataList[id=19].content": {
+      "pl": "Chodźcie, zatańczmy razem!",
+      "kr_sha256": "14477bef3763e60a53b95fd9920ad5e425445115bac5199a6dfb8e3829bdcc7c",
+      "en_sha256": "2fab98fcbce1e6296ed4c203883803459d86d16391f08e394d4b9e45a64c45e9"
+    },
+    "dataList[id=1].content": {
+      "pl": "…z daleka mógłby uchodzić za radosną paradę w czasie święta.",
+      "kr_sha256": "fb70cfbadfbf9aca7760472b8ad3891d3b63faa93fe917a854d5a2008c23d553",
+      "en_sha256": "2f4101135f4cc60f228cc10669e4c7a8506c5bbcd24b44969b404bef9826666b"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ludzie maszerujący rzędami, śpiew, który nie milknie.",
+      "kr_sha256": "fb4f27f64b6ce7ea8b74247ce84c952ec3b19f695dd5a23f5e95ea870e9f40ee",
+      "en_sha256": "d95b936f868b18744d6fe71f97f90db9fc6bbec20f5984b4d4767690fd7eaa09"
+    },
+    "dataList[id=3].content": {
+      "pl": "Muzyka niosła się echem tak pełnym nadziei…",
+      "kr_sha256": "c67817e073b3876c92751a95faebda743a9f7ebb54a13d4d425456b2ae25400d",
+      "en_sha256": "e99480e63a01a2825a58019760f5453219ad53f62bdcd7bd0748697f272657fb"
+    },
+    "dataList[id=4].content": {
+      "pl": "…że aż przyszło mi do głowy, czy nie byłoby wesoło wejść w ten Karnawał i iść z nimi krok w krok.",
+      "kr_sha256": "976bab6b4fe3798bd54e1476dea13c7b19ad83fde0bc077b84c385b51e21da31",
+      "en_sha256": "3e6566f9a01b5e2773dfcb94dc226c0a1fe78794b3d13c7f144460784369c067"
+    },
+    "dataList[id=5].content": {
+      "pl": "Gdyby nie kryły się w nim zataczające się szeregi Bukłaków i zawodzących gości.",
+      "kr_sha256": "552ed9dc6a00598ed709fbf7e97ac2e5d90b19675e75db9f055c98d410d92cf1",
+      "en_sha256": "421a0ec21ba233daf2be1b3e85df7f63c31490e3d12118d0602416e336bc2020"
+    },
+    "dataList[id=6].content": {
+      "pl": "♬Chodźmy razem, szczęsna chwila♬",
+      "kr_sha256": "ff699c2343803e43047564e934b57e0f31ce1be99bca2ac3d5d0e46b471762bc",
+      "en_sha256": "4701d459f1ffca174576615c89de50f9bc46fe302ed43ccb6b6704188f2f9a7c"
+    },
+    "dataList[id=7].content": {
+      "pl": "♬W rytm wesołych bębnów♬",
+      "kr_sha256": "81b45cc9118395646ca21a0b2c9c29f6c0660fdd01b8257e3b398b1b1717fe56",
+      "en_sha256": "900e15557337d1c2ab351a81ebd4f6e0ea75850cca626b44f7a75085ab5443a2"
+    },
+    "dataList[id=8].content": {
+      "pl": "♬Ani trosk, ani zmartwień♬",
+      "kr_sha256": "d14d52805f4e00c0365b1f5c742d996d485085166b4ee239ec612b142145dbd3",
+      "en_sha256": "178a1f47d497c40010148fe1388ed9a628d9f602f0b70bf66e1661ee101f8424"
+    },
+    "dataList[id=9].content": {
+      "pl": "♬Wspaniały Karnawał La Mancha (La Mancha!)♬",
+      "kr_sha256": "6e3d81d3fb52c82e859a67a55a284502de62d3061e48eaf831f6f8620d9cf1ea",
+      "en_sha256": "1a3f3efe0ebf5fcafb8e63a6c1bd65e419c49f92d19c91607c84e1cc2c8c0ecf"
+    }
+  }
+}

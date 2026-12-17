@@ -1,0 +1,189 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No, nic wielkiego. To teraz wy dwie, właźcie!",
+      "kr_sha256": "1992aa86bb4e93c6adbaecfb55a95604be724e9d7e7299e3f1864eb047204007",
+      "en_sha256": "adf472b0adcbc46ad2dbe2455a95e153040f7431ba69c58622a4080a8fbaff9a"
+    },
+    "dataList[id=10].content": {
+      "pl": "M-mnie masz na myśli? To… eee… to trochę kłopotliwe…",
+      "kr_sha256": "12782319a0c65e7d78a103441e92eff2551921b40ad1d78e2abda92ae225abc8",
+      "en_sha256": "58b71fb9f0f46a80d9c2677c676f64295b983e935f6732f93f685e9e449c7486"
+    },
+    "dataList[id=11].content": {
+      "pl": "Chce zmiany składu. Można?",
+      "kr_sha256": "1c59cd43c2f8b0003cfd1bd759f21f0f7248508ebf0bbd6f4cbb7d07ff4d127c",
+      "en_sha256": "2b2bc190d41c530ae3919314f627d1bbe437b91cc7dc8bdf7cd4b139071b79b8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Oczywiście, że nie.",
+      "kr_sha256": "abd8deeaf47010abe76a617c4f0cb3a22ce17e507fbfded32ce48b47082bbe6c",
+      "en_sha256": "a03739fa4952c2cd33d52098da05e2f668b5584af4ca7f0ef1f97d9d999ea5bb"
+    },
+    "dataList[id=13].content": {
+      "pl": "Słyszałaś? Po prostu właź.",
+      "kr_sha256": "84fecf9ce1dc263f6d4eb4372c2c8ebd8629fa52b52b289473376df14d403f03",
+      "en_sha256": "5a7ef2bff074c5dec9d0217c0c81c7d05a5d9c777111dbf4153733ef508df34b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tsk.",
+      "kr_sha256": "e239dd12e4963ead03e94d202c8901fa45538b14f1da0da1e08a0a6da4ce8482",
+      "en_sha256": "111cc2aec37134fad269eb16d114896e6a7d585f221e6e5c07a236d738e337a8"
+    },
+    "dataList[id=15].content": {
+      "pl": "No, to prawda, że nie ostrzę już harpuna tak jak dawniej… I sama nie zaprzeczę, że uszło ze mnie trochę jadu.",
+      "kr_sha256": "1fc0e65b5a7b56ccdfb670036e7a9e8f5f77d48c83122c1e618900a0c13c62c8",
+      "en_sha256": "1655e76724cef7e9cde713248421ec972c8c7113945483d8772cb9b64867598f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ale skoro płyniemy na jednym statku, nie zamierzam być kulą u nogi. Jestem gotowa naostrzyć ostrze, ile trzeba, kiedy tylko będzie trzeba.",
+      "kr_sha256": "00339cfa9cdd4162f575e9b0386a8415cd181771d69bfa0010c1d61565da5169",
+      "en_sha256": "9940405d75713dddef7ecc92926e8e88c45166c9ce9077433bbfb04d2fa93817"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Hmf.",
+      "kr_sha256": "df7fbe7bf5a2e8daa7b9198aa7b7646724cf189a072e043fe17dad63e913df2f",
+      "en_sha256": "a89fee2042340f11731835fc3ae494d9dd069c076b471245901889e3e6a9c1bf"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Jak się w walce zbłaźnisz, natychmiastowa zmiana składu.",
+      "kr_sha256": "f0bd00c7a497828bd89b2b7007a204cf4e70ea9d9107174c1b051b9019ab9f0b",
+      "en_sha256": "dd317acff7455bc07b913f6d5253dd5560d25f6a5f2af11e16d2d12b41569f6a"
+    },
+    "dataList[id=19].content": {
+      "pl": "No przecież mówię, że zmian składu nie ma!",
+      "kr_sha256": "828e3dcdb445a070b31bb1920b8f681836d56592e89a5c055cb410c8b69ca4c8",
+      "en_sha256": "adab09acfb4d1d0e2fee418a25a03ba293cac91dc50c5492c37db4e9c86b3c64"
+    },
+    "dataList[id=1].content": {
+      "pl": "Z Ryōshū? Eee… to liczę na ciebie.",
+      "kr_sha256": "bfc1e87c0d384f1a3bba88822c8614d60651d46f78bd556bd5c6080173f12860",
+      "en_sha256": "282a9cd30ad43d0c30c0fdeb46261456d6fa8b7d2318981bd52fb800b2b68552"
+    },
+    "dataList[id=20].content": {
+      "pl": "Kolej na Peccatula Pychy.",
+      "kr_sha256": "480efec77265cda7348b78d39992cf42e8eea9895b44f22c64dec638ed893c46",
+      "en_sha256": "6d0d16513f0635d42b3807d6d5a1829819c3f255771fb83a2c6b155c7be911cb"
+    },
+    "dataList[id=21].content": {
+      "pl": "Hohenheim, jakby zgiełk Grzeszników w ogóle do niego nie docierał, beznamiętnie wyrecytował kolejny punkt.",
+      "kr_sha256": "78a69bb40177c5405560b6dd23c5eac1f07ac565ac3e6c6e9cefa4084e10b38f",
+      "en_sha256": "058ec4b2c47e536c8de0c292927b6ceb44502ee0897a96941f262dee6b5ec129"
+    },
+    "dataList[id=22].content": {
+      "pl": "Koło jest symbolem techniki, a zarazem samym kierunkiem, w którym człowiek pragnął zmierzać. W swej pysze goni za doskonałym okręgiem, jakiego nie zdołała stworzyć nawet natura, i toczy się bez końca.",
+      "kr_sha256": "f108916e7ccc1bad621d3761da4458b17ecb35fe8f43d54f4e6cdcf188b53450",
+      "en_sha256": "7e455f5837cbc99ca372463d432dafc931480bba6aea59d640bdd2a271b47c93"
+    },
+    "dataList[id=23].content": {
+      "pl": "Nie bacząc, czy wyrywa przy tym ciało, czy depcze trawę.",
+      "kr_sha256": "7c132d796e6f396774f76faa2e08495ca5f48be16a2dd41dec8d411b446e87fa",
+      "en_sha256": "ec8ec5a467eecef18bed47714f2c15f7acaad982a6a0745d857a66534702e2c9"
+    },
+    "dataList[id=24].content": {
+      "pl": "Czy to… nie jest raczej pewność siebie niż pycha? Przecież jak się nie idzie naprzód, to niczego się nie osiągnie.",
+      "kr_sha256": "b7837cf9577be678ab12332ac3c598c979828e34b94f203b1d997c7654e37601",
+      "en_sha256": "4bdd795b7dac9dd4c060211d32d0e04397ad2690f99d678f82a1b8759b06faf0"
+    },
+    "dataList[id=25].content": {
+      "pl": "Pycha to w końcu także nadmierna pewność siebie. Zwłaszcza ci, którzy wysforowali się na czoło albo nigdy nie zaznali porażki, łatwo popadają w pychę.",
+      "kr_sha256": "f330753f812ddac34c6d8d23a8b6da6cedd90a98ed0ed9268118f72395e83423",
+      "en_sha256": "2d0703360e8b919b094221ac7716ad11b343f6c923f3fe89d1fd450232a223d0"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ha. Jak pan, panie Hohenheim?",
+      "kr_sha256": "03cf127cabaae8a999373ec839df6dcc799102120bd29ddac0322535a67e8718",
+      "en_sha256": "817de11c274bd9134618f428c0fe405cb6f0322a4c8b99a9d2f81b8294f43af7"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Cóż, i taki punkt widzenia jest możliwy. Następna jest Żądza.",
+      "kr_sha256": "56124ed25d17fa9529f71c6db76cd6c7ba63632c43a7a02b46d298aab1a05222",
+      "en_sha256": "09beb9d2e2f55bed9aba5b4c28d901c516420600beecd4d7c562d72cb2bc5865"
+    },
+    "dataList[id=28].content": {
+      "pl": "<Gładko przeszedł dalej…>",
+      "kr_sha256": "829c69bfaa5ba0503245f1b537a412edc0e9bd94476ea8393c6f8045b450d880",
+      "en_sha256": "3239b5e0edced16a3d61c3b786f8e8ca0c2196544dc2200c3a7e80ae5cde6e26"
+    },
+    "dataList[id=29].content": {
+      "pl": "Żądza oznacza tu nie tyle swój pierwotny sens, ile… tak, raczej popęd rozrodczy: pragnienie, by rozprzestrzenić to, co nas stanowi.",
+      "kr_sha256": "65f6f4a53a72d7f873bf9d140d4ed91a7f08bee4487dab7552f5e81c5cb38db0",
+      "en_sha256": "322bb1c1308b7bb7c93d84287da99b7bf42c2d2f6ec46065ebe6219795dccff5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Z.S.",
+      "kr_sha256": "6ee34ec9475043a41fc3b62aa7302834e30baa62f6c5387349c8b87aaba7d1bc",
+      "en_sha256": "65e231f310050cf1fddbce2820f22daabcd94546f91103872f609661954508d0"
+    },
+    "dataList[id=30].content": {
+      "pl": "Rzecz jasna, pojęcie to na tym się nie kończy. Samo słowo może podsuwać interpretację zamkniętą w cielesności, jednak…",
+      "kr_sha256": "dcce4036996b425fc41487bbb09255151123c528dd70edb0d4db58521ab1a931",
+      "en_sha256": "dca3ab72af93d9357eae533bba4364ceddee6c2628b882b67db24274bf1f061e"
+    },
+    "dataList[id=31].content": {
+      "pl": "Chęć dzielenia się swoją wiedzą, pragnienie, by przekazać innym swoje myśli, by wielu uznało coś, co nasze. To także chciałby pan nazwać żądzą, zda się.",
+      "kr_sha256": "12f332b1bc49550bd42f20d53138fe61d5628e9769311f803a6ea573e738020c",
+      "en_sha256": "c3349d5e54cb000873035e1e1231470efa1fd629e7846bd59b1c381bd5571568"
+    },
+    "dataList[id=32].content": {
+      "pl": "Nieźle. Rozmowa z intelektualistą zawsze płynie bez zgrzytów.",
+      "kr_sha256": "786b24ab75bfa85b8ac0d478857c4ac4d56261f36177503a3a80e64947f836f9",
+      "en_sha256": "15103524e861a7c57ef34bcd8561218d0d0b3a8c06e55fc6064ecfd8a2671576"
+    },
+    "dataList[id=33].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=34].content": {
+      "pl": "Heathcliff, przyznaj szczerze, nic nie zrozumiałeś, co?",
+      "kr_sha256": "782b9ccdf2bdaefc7075d0fc9ddb18b6c58897cf8e085d4f49bd2bf9aa3899d2",
+      "en_sha256": "0fce019b8b0656b2e6e1c05424b95aa478d8f4e4e370722924dcab42255dc25b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Nie trzeba nawet pytać.",
+      "kr_sha256": "dff4a6b3759ac66c4605d9f27c45609ca3f764159631149c31eee4a4463a99a9",
+      "en_sha256": "ad69a61a0bfd3d812a880e4b17d6cbfb15edca9e9c39b220717254eeac9fbccf"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Po prostu cicho właźcie.",
+      "kr_sha256": "5d70b52514a027f4107b5493d2c571b85fa4c8b551bfba30caa55d8e68f338ad",
+      "en_sha256": "ca921d788e88e80a001302de3eb95bc4736be6c9d7d515a21836837075ebb19d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Słucham?",
+      "kr_sha256": "e90774397330b356f02b6151396edc31d5a7be718de0c4a01f9a2248aa98da3f",
+      "en_sha256": "a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d"
+    },
+    "dataList[id=4].content": {
+      "pl": "Z-zmiana składu… Mówi, że chce zmiany składu…",
+      "kr_sha256": "7f39d1296e7d8cdbebf0a424a0e1eeea6d835aa0b5b53de7518fc6bbf5918378",
+      "en_sha256": "9a79e91e9a9e7fe1fcd03e3036edfec85468253c73dc5f11ac7450bb8bae9f9b"
+    },
+    "dataList[id=5].content": {
+      "pl": "No nie, a tobie co znowu, Ryōshū?",
+      "kr_sha256": "dc32c85ea9fdef3c020c922f26508df9f04baf5b2d73ee8d84ba396a64b08908",
+      "en_sha256": "a054ab01001d716e945f0e37a94b47995b5e05fa606d586489851159189cdbf5"
+    },
+    "dataList[id=6].content": {
+      "pl": "Hmf. Twój stępiony harpun mnie nie interesuje.",
+      "kr_sha256": "1a5673ef581152a8f6202f4022731455e8e00dc4599a8ec25bc6ece6b3ec2a4a",
+      "en_sha256": "7499e3ee86d28a4d03824d569bca53f94530b6485acc6c4e2226dba6a643017e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Takim harpunem nawet tamtego cherlaka porządnie byś nie przebiła.",
+      "kr_sha256": "4dfa650b35240eeadad4804ab2a9b0416c9c86fc0eefac62f24ca814e37ae8e5",
+      "en_sha256": "82ba28ba42abed725462f87a08ac4913892eacc8a26fcb17c8181bbb39d07ef2"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Hohenheima… to chyba dałoby się przebić bez trudu.>",
+      "kr_sha256": "ea7b78ca128d8c7829c27c877caedd8fc0ae023e40b41517d9d3cef284572340",
+      "en_sha256": "4eaf236b1344da0d0e2bd4a05e905017d480303b26ee1b7f416f7a0ae9f2c18f"
+    },
+    "dataList[id=9].content": {
+      "pl": "Hm. Już wolałabym jeszcze raz popatrzeć, jak walczy ta Krwiopijca.",
+      "kr_sha256": "c34204de34cfc3fdf8ff566a155ccceeaecf675e3d747bc503275226aa696205",
+      "en_sha256": "341fbff7e27707439b7ae32185c4d506f49f922f0368891f53f3d393df129967"
+    }
+  }
+}

@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Canto VIII · część 1 (`a1c8p1`)
 
-### Etap 8-1 · Powrót do Domu
+### Etap 8-1 · Powrót do domu
 
 - **Fala 1:** Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45); Zwinny zamachowiec z zasadzki ×1 (poz. 45) (wsparcie); Zwinny zamachowiec z zasadzki ×1 (poz. 45) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 45) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 45) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 45) (wsparcie)
 
@@ -110,13 +110,13 @@ jeżeli celem jest Hong Lu, dodatkowo zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzros
 - **Nie tak miało być** — po przegranej w Starciu traci 5 SP
 w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
-### Etap 8-3 · Zakłócenie
+### Etap 8-3 · Przeszkoda
 
 - **Fala 1:** Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zwinny zamachowiec z zasadzki, Zwinny zamachowiec w pościgu.*
 
-### Etap 8-4 · Zakłócenie 2
+### Etap 8-4 · Przeszkoda 2
 
 - **Fala 1:** Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec w pościgu ×1 (poz. 47); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec z zasadzki ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie); Zwinny zamachowiec w pościgu ×1 (poz. 47) (wsparcie)
 
@@ -172,7 +172,7 @@ przy trafieniu wroga Umiejętnością powyższa liczba się resetuje
 - **Podstawy przede wszystkim** — Koniec tury: jeżeli ta jednostka otrzymała trafienia od 4 lub więcej Umiejętności ataku, nakłada 1 [Wzrost Obrażeń] w następnej turze wszystkim wrogom, którzy ją zaatakowali, za każdą turę otrzymywania trafień
 jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa liczba się resetuje
 
-### Etap 8-9 · Plac Ćwiczeń
+### Etap 8-9 · Plac ćwiczeń
 
 - **Fala 1:** Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie); Kolczasty drewniany manekin ×1 (poz. 48) (wsparcie)
 
@@ -522,7 +522,7 @@ przy otrzymaniu trafienia podczas fazy walki: po wygranej w Starciu +20% obraże
 - **Wyostrzający się cel** — przy 70%+ HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, zyskuje 1 [Spadek Mocy Ataku] w następnej turze
 poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 
-### Etap 8-16 · Nocny Atak
+### Etap 8-16 · Nocna napaść
 
 - **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52); Rosły napastnik z tasakiem ×1 (poz. 52); Zwinny napastnik z tasakiem ×1 (poz. 52); Rosły napastnik z tasakiem ×1 (poz. 52); Rosły napastnik z tasakiem ×1 (poz. 52); Skryty napastnik z tasakiem ×1 (poz. 52) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 52) (wsparcie); Rosły napastnik z tasakiem ×1 (poz. 52) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 52) (wsparcie); Rosły napastnik z tasakiem ×1 (poz. 52) (wsparcie); Rosły napastnik z tasakiem ×1 (poz. 52) (wsparcie)
 
@@ -589,7 +589,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 - nakłada w następnej turze o 1 więcej Siły [Krwawienie] i Licznika [Krwawienie]
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 8-17 · Nocny Atak 2
+### Etap 8-17 · Nocna napaść 2
 
 - **Fala 1:** Rosły napastnik z tasakiem (wariant 2) ×1 (poz. 53); Rosły napastnik z tasakiem (wariant 2) ×1 (poz. 53); Rosły napastnik z tasakiem (wariant 2) ×1 (poz. 53); Nocny Wędrowiec Pijanej Dłoni ×1 (poz. 53)
 
@@ -819,7 +819,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 ## Część: Canto VIII · część 2 (`a1c8p2`)
 
-### Etap 8-20 · Druga Runda Oceny Głowy Rodu
+### Etap 8-20 · Druga runda próby na głowę rodu
 
 **Loch — walki i wydarzenia**
 
@@ -1123,7 +1123,7 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 - **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
 - **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozerwanie] celu (maks. 10%)
 
-**Spotkanie 4 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
+**Spotkanie 4 · Walka** (piętro 1, sektor 0) — *Komnata Potępionych*
 
 - **Fala 1:** Przebity Nieudany Twór ×3 (poz. 48)
 
@@ -1177,7 +1177,7 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od następnej tury zyskuje 10 [Spadek Poziomu Obrony]
 
-**Spotkanie 5 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
+**Spotkanie 5 · Walka** (piętro 1, sektor 0) — *Komnata Potępionych*
 
 - **Fala 1:** Przebity Nieudany Twór ×1 (poz. 48); Przebity Nieudany Twór ×1 (poz. 48); Splątany Nieudany Twór ×1 (poz. 48); Splątany Nieudany Twór ×1 (poz. 48)
 
@@ -2079,7 +2079,7 @@ Z każdą chwilą jego kwiat nabiera życia.
 Hazard jest niebezpieczny.  
 Zostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.
 
-**Spotkanie 8 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
+**Spotkanie 8 · Walka** (piętro 1, sektor 0) — *Komnata Potępionych*
 
 - **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50)
 
@@ -2137,7 +2137,7 @@ Zostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.
 
 po pierwszym przejściu w Przełamanie albo po spadnięciu efektu przywracania do minimum zyskuje 3 [Wrażliwość] na każdym Początku tury
 
-**Spotkanie 9 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
+**Spotkanie 9 · Walka** (piętro 1, sektor 0) — *Komnata Potępionych*
 
 - **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50); Przebity Nieudany Twór ×1 (poz. 50) (wsparcie); Rozkwitły Nieudany Twór ×1 (poz. 50) (wsparcie); Rozkwitły Nieudany Twór ×1 (poz. 50) (wsparcie); Splątany Nieudany Twór ×1 (poz. 50) (wsparcie); Splątany Nieudany Twór ×1 (poz. 50) (wsparcie)
 
@@ -4638,31 +4638,31 @@ na koniec tury, przy 2+ [Ładunek], zyskuje 1 [Wzrost Mocy Starcia] w następnej
 
 ## Część: Canto VIII · część 3 (`a1c8p3`)
 
-### Etap 8-24 · Postępek Złodzieja
+### Etap 8-24 · Złodziejski postępek
 
 - **Fala 1:** Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Wprawny najemnik Rodu Shi ×1 (poz. 53); Wprawny najemnik Rodu Shi ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zwinny najemnik Rodu Shi (wariant 2), Wprawny najemnik Rodu Shi.*
 
-### Etap 8-25 · Wola Zmiany
+### Etap 8-25 · Wola zmiany
 
 - **Fala 1:** Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53); Wprawny najemnik Rodu Shi ×1 (poz. 53); Wprawny najemnik Rodu Shi ×1 (poz. 53); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Zwinny najemnik Rodu Shi (wariant 2) ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie); Wprawny najemnik Rodu Shi ×1 (poz. 53) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zwinny najemnik Rodu Shi (wariant 2), Wprawny najemnik Rodu Shi.*
 
-### Etap 8-26 · Niedorzeczny Pomysł
+### Etap 8-26 · Niedorzeczny pomysł
 
 - **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53); Zwinny napastnik z tasakiem ×1 (poz. 53); Zwinny napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem.*
 
-### Etap 8-27 · Drugie Pole Bitwy
+### Etap 8-27 · Drugie pole bitwy
 
 - **Fala 1:** Skryty napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53); Zwinny napastnik z tasakiem ×1 (poz. 53); Zwinny napastnik z tasakiem ×1 (poz. 53); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Skryty napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie); Zwinny napastnik z tasakiem ×1 (poz. 53) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Skryty napastnik z tasakiem, Zwinny napastnik z tasakiem.*
 
-### Etap 8-28 · Ci, Którzy Nie Osądzają
+### Etap 8-28 · Ci, którzy nie osądzają
 
 - **Fala 1:** Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie)
 
@@ -4760,7 +4760,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następnej turze nakłada 2 [Drżenie] przy trafieniu Umiejętnością po wygranej w Starciu (2 razy na turę)
 - **Złamana reguła** — jeżeli został pokonany co najmniej 1 sojusznik, zyskuje 1 [Wzrost Mocy Starcia] od następnej tury
 
-### Etap 8-29 · Ci, Którzy Nie Osądzają 2
+### Etap 8-29 · Ci, którzy nie osądzają 2
 
 - **Fala 1:** Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Wyprostowany Soldato Kciuka ×1 (poz. 54); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Surowy Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie); Wyprostowany Soldato Kciuka ×1 (poz. 54) (wsparcie)
 
@@ -4949,7 +4949,7 @@ na koniec tury dostarcza [Dziki Pocisk Tygrysiego Znaku] Lei Heng.
 
 jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Znaku] Lei Heng, a Lei Heng zyska 1 [Wrażliwość] i 1 [Spadek Mocy Starcia] w następnej turze
 
-### Etap 8-32 · Wieczna Młodość i Nieśmiertelność
+### Etap 8-32 · Nieśmiertelność i wieczna młodość
 
 - **Fala 1:** E.G.O N Corp.::Pogarda, Bojaźń Jia Huan ×1 (poz. 70); E.G.O N Corp.::Złowieszcza Kula Gubo ×1 (poz. 58); Szybkie E.G.O N Corp.::Lepkość ×1 (poz. 50); Zwinne E.G.O N Corp.::Lepkość ×1 (poz. 50); Zwinne E.G.O N Corp.::Lepkość ×1 (poz. 50)
 
@@ -5229,7 +5229,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 - **Korozja E.G.O - N Corp.** — po dołączeniu do tej walki zyskuje 1 [Korozja E.G.O - N Corp.] z każdym upływającym końcem tury
 - na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [Korozja E.G.O - N Corp.]
 
-### Etap 8-33 · Radość, Gniew, Smutek i Uciecha
+### Etap 8-33 · Radość, gniew, smutek i uciecha
 
 - **Fala 1:** Jia Mu ×1 (poz. 55); Mętny Heishou z Lektyki Trupów ×1 (poz. 55) (wsparcie); Baoyu, Drogocenny Jadeit ×1 (poz. 55) (wsparcie); Niebiański Starszy ×1 (poz. 55) (wsparcie); Ziemski Starszy ×1 (poz. 55) (wsparcie); Mózgowy Starszy ×1 (poz. 55) (wsparcie)
 

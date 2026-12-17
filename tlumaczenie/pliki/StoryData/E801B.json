@@ -1,0 +1,859 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Lodowate, ciężkie powietrze.",
+      "kr_sha256": "bfc0e276aaa335fc2b0d49364f04fb8f653d2fb71304925d7f862ed579efbbaa",
+      "en_sha256": "f38956422cadea236f65a63a69ce7b88feb0d3d41473b847c070419b7d978af4"
+    },
+    "dataList[id=100].content": {
+      "pl": "Ej, co… co ty robisz?! Odbiło ci?",
+      "kr_sha256": "5f7d1b171af7197de04caeeeccba87db9d98fc4aac890b223c126476b9c02f37",
+      "en_sha256": "a22c81d62d56b92cd01e9065759c529db59777c7f5b388acc8e443a9db832f37"
+    },
+    "dataList[id=101].content": {
+      "pl": "Sinclair stał wyprostowany, sam jeden, skupiając na sobie zdumione spojrzenia wszystkich.",
+      "kr_sha256": "de7f7af38009c03d20ed0f8388927f1a3035cb748904b3dcaa86318d851e0246",
+      "en_sha256": "c2c4ddc328c58854811c639ab65e87df49e9eb459ede5cd0c1ae4703a2f42eb6"
+    },
+    "dataList[id=102].content": {
+      "pl": "…Hę?",
+      "kr_sha256": "b2d7e54421c8dc6b6daa0b7bcb15ea157dee1a671b1e2a6941f91ec1d5028e53",
+      "en_sha256": "a86bcd896a1faf563e5a0e21b12f181a2d3139343b4f0b25996f75231a2f7b24"
+    },
+    "dataList[id=103].content": {
+      "pl": "Don Quixote… jedynie spoglądała z dołu na dumnie stojącego Sinclaira i pocierała nos.",
+      "kr_sha256": "90b09d49fb6d9f6e73ce38528473e92268f4a5afe2d49b0a69f04a5b33c918d2",
+      "en_sha256": "99e91d61aa11c803964e7e3417f452f23dfbb0bfd43055bd9d55395021340fd5"
+    },
+    "dataList[id=104].content": {
+      "pl": "Młody Sinclairze… azaliż stałeś się kimś, kto w moim zastępstwie wykrzykuje bez ogródek o sprawiedliwości, nie zważając na nic wokół…",
+      "kr_sha256": "dd0fc2d0752c4e545f3fd6afded91d39cc4a73a1c65d9ff1e8aef2ac9b785135",
+      "en_sha256": "852854741e1046ac1898c8e63b225bd07d433d16a9c628f4feb145edb7e0b1f8"
+    },
+    "dataList[id=105].content": {
+      "pl": "Moje trudy… nie poszły na marne…",
+      "kr_sha256": "bc9611b2d5a2996b7ee493850f45c948a09a9f9ccc953bef68b4941d6065eb81",
+      "en_sha256": "12620b0364f5a64ad38684518a91078a1eaf460b9ffa61202cd7f55b74fad170"
+    },
+    "dataList[id=106].content": {
+      "pl": "Dla… dlaczego to zrobiłeś? Udzieliło ci się coś od Don Quixote albo Heathcliffa?",
+      "kr_sha256": "c4f8ac38cb99dd579579388a7eb9a660dbef67e4874d521fd6eebefbdfa944ce",
+      "en_sha256": "72913802217b2b9ccfe9f050ced01909b79f63b9b6ffb1ba5875839b512807d4"
+    },
+    "dataList[id=107].content": {
+      "pl": "…Nie, nie, nie!",
+      "kr_sha256": "606e8182fc05d25e1362988ab956b5c843b8c156bdb4ac3a55988c6853d573ab",
+      "en_sha256": "ecc63e5e221e36867ed6be091a807b6acdb582f6748e8f28e8237d1577dee6d2"
+    },
+    "dataList[id=108].content": {
+      "pl": "Czemu pani nic nie powiedziała, pani Don Quixote… Mieliśmy krzyknąć razem…",
+      "kr_sha256": "6ded88175e9dd9346e1ec6c920ef4a90865e74a1649a6736a4d19031b8c29f5a",
+      "en_sha256": "cb28d0c1f469c9a582b9bb5855437a33ee2ec4a6db9d048f4230953c1558b8ef"
+    },
+    "dataList[id=109].content": {
+      "pl": "Hm? Czyż nie chodziło ci o to, by złożyć formalną skargę u mości Szkarłatnego Spojrzenia i w LCC?",
+      "kr_sha256": "4d4956477ae067f33c385d3b97ff86b257e4420999a9fe88ac92e485449e25e6",
+      "en_sha256": "891a1d135bf568f4329cb169d2901b15b71aed277b371c34a94a5b4da74d5651"
+    },
+    "dataList[id=10].content": {
+      "pl": "I tak gładko mówi o “naszej H Corp.”.",
+      "kr_sha256": "69e630a41d3f56488028b20012709b5834699a2421e0cbf0991f29d62a083b6b",
+      "en_sha256": "b19cab22ed52cbb1a3a8193ce01769a96e046c9566d5ea37c342634d23b94eb1"
+    },
+    "dataList[id=110].content": {
+      "pl": "Sukcesja takiego przywódcy to sprawa zawiła… Wszak samym podnoszeniem głosu nic się nie wskóra, nieprawdaż?",
+      "kr_sha256": "a8660b2c2b0609594855927a8e06b4a7817359d1b125ab13c2790a3a6b514e7a",
+      "en_sha256": "e8aaa73e70a811b01104fc097b7a2ec9737b4e070b1bcbc9c73b44fbab99185b"
+    },
+    "dataList[id=111].content": {
+      "pl": "Czemu akurat teraz mówi pani do rzeczy…!",
+      "kr_sha256": "f6b7929c50a0a877f8a25c76e5ee1683cc03c913b0a5097c269881a87006a46e",
+      "en_sha256": "769db3a3cdbc9038b16224abdda3d29be58666842826e3120288630e79e19700"
+    },
+    "dataList[id=112].content": {
+      "pl": "Ty… zwykle tylko się pocisz i trzęsiesz, a tu nagle wyskakujesz?",
+      "kr_sha256": "9ab919acadbabfd3f6b7caab22563dac3c0142a4e2a381d9837f68cf9c42288a",
+      "en_sha256": "7eeb23998d19af97e09c68a90d4385beae6c287c87263e521a5667047b11fa83"
+    },
+    "dataList[id=113].content": {
+      "pl": "B… bo…",
+      "kr_sha256": "217907b4e6b6f3a6194a548eb43030632c659752ad035c89f2b4e7b883cf659a",
+      "en_sha256": "558f097f441450cb5f393d8c22742451f10f0d38e7dde3ced238e227b9acd9b5"
+    },
+    "dataList[id=114].content": {
+      "pl": "Chyba pomyślałem… że teraz tak się robi w Limbus Company…",
+      "kr_sha256": "684af2bf8a5ff2dac64c60b059990972472b861ae23802a346926efc528e2dca",
+      "en_sha256": "7c7f77d58f24f4993df8a56c077a77b8eb68d4d76a76d574dec412507f6ada06"
+    },
+    "dataList[id=115].content": {
+      "pl": "…Wśród gości Xichun… doszło do niespodziewanego zamieszania.",
+      "kr_sha256": "93adbca4959cc343500eac0f9049a8b077d2a0f8b17d289960eda15dd4680688",
+      "en_sha256": "9229e795b5b6fd61a5b8c27ef963dbfb4ae39feab6b2d314753082c29f5ed9f1"
+    },
+    "dataList[id=116].content": {
+      "pl": "Jeśli to był… przypadkowy wybryk, a sprzeciw zostanie teraz wycofany, możemy uznać, że nic nie słyszeliśmy.",
+      "kr_sha256": "d520336dd8072a24fc5964cd5a497f485226b0abe006b6ae38c5e52192178adc",
+      "en_sha256": "2292e7b6021054fd370988576195b811f6a3df2ebdd8c661cbbbcbcad4c72659"
+    },
+    "dataList[id=117].content": {
+      "pl": "Ee… hm… bo…",
+      "kr_sha256": "f3d1c78c8c23a59d26de10363715f6f8905438311aee310e6c371e47682880fb",
+      "en_sha256": "c8dfcb04471fda3fbb7f4137cf730863b62e78efbeaa74b79283d1a7e4cdb158"
+    },
+    "dataList[id=118].content": {
+      "pl": "Oczy Sinclaira drżały bezlitośnie, jak u kogoś, kto stoi przed wyborem życia.",
+      "kr_sha256": "3450a8ee642ab1010f8d34b301edb4d189c80ef74fa9bd825183ad5554d0e736",
+      "en_sha256": "f5691b485d065ae4b55a92b7b95db2cc6368b050272afb697bd28b12d82f0fe3"
+    },
+    "dataList[id=119].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Skoro na fotelu zasiadła oficjalna głowa rodu, Jia Xichun… takie słowa w ustach tej kobiety są czystym absurdem.",
+      "kr_sha256": "34ed7a298c36d25171920cc63e1406eb5b426dd4b776f5e5def54f9eb143bcd6",
+      "en_sha256": "4d67f99e71de1d95e72f32774a0a584d8dd764d9bed0f4637200c45f542b6771"
+    },
+    "dataList[id=120].content": {
+      "pl": "A jeśli nie… oznacza to, że darzy pan ją zaufaniem.",
+      "kr_sha256": "dc0ad3f4b9253bff818db4b4e9367bef63846bc9f79f2ea9ed48c9c6a575e7a5",
+      "en_sha256": "37a7b08adb80114a38ae8738d6bef47fd7e2eb81228a96ac99e6d6218d83d7a4"
+    },
+    "dataList[id=121].content": {
+      "pl": "Proszę więc powiedzieć tu, przy wszystkich. Kiedy i jak Xichun udowodni, że potrafi należycie pełnić rolę głowy rodu.",
+      "kr_sha256": "01b723a5e094abe37053a3bbdf8a041f0997b567b5d88d3030533106aeda8916",
+      "en_sha256": "8690796e3ca6511d9a199f97a5b9a84dc283564597a3917e457c73efae8a1bf0"
+    },
+    "dataList[id=122].content": {
+      "pl": "J… ja…",
+      "kr_sha256": "fc18bb7a586655a193402661aa295ba2ce83c11228b665b5238ccc499e427c4d",
+      "en_sha256": "3c7fe8a1d6411606d4b24bc20895f1c10f389d62f8d21aa3b5ff66c762b09e45"
+    },
+    "dataList[id=123].content": {
+      "pl": "Głos Sinclaira zaczął stopniowo zamierać.",
+      "kr_sha256": "798256952ce44771ad4691d96eaf40042bcd0205791c86bb06de040dbda522ff",
+      "en_sha256": "be515c72ea03f3dfb4cce72efc990bcdcc90882d63cd6e7ff496b8ed80ece63d"
+    },
+    "dataList[id=124].content": {
+      "pl": "Oczywiście, że nie potrafi.",
+      "kr_sha256": "ba46816b5ebb813ca4c452258a5cf6740dc2095437580721955665e5e6d6fe78",
+      "en_sha256": "f37e0698fdc89a2e9dd254dfee3c2da0f7579f1efe1470fd3286a42826484df9"
+    },
+    "dataList[id=125].content": {
+      "pl": "Wszyscy tu obecni widzieli to wyraźnie.",
+      "kr_sha256": "db149a3719f6b763a7f7212b5d3fddc87814dba6134f6b7a6aac02a3b3610381",
+      "en_sha256": "922575b56e3a5a8212c28aabab3884ede313683e2eb3ca0159e349071684dd90"
+    },
+    "dataList[id=126].content": {
+      "pl": "Podczas próby na głowę rodu dostałaś od Jia Baoyu monety, które zostawił Jia Qiu, w ramach jałmużny…",
+      "kr_sha256": "495a45bac4b609ac76eb82244e9ac237ffcff9f02f48a1128f29bd651d8cae69",
+      "en_sha256": "927f42cde426498129177731f5de33da55363c74f59393ec70bc843ece19319f"
+    },
+    "dataList[id=127].content": {
+      "pl": "<J-jałmużny…>",
+      "kr_sha256": "81aff532e77e817049a45ba3948aeb54f888cae29c544f78d03e8c4ab9c02d47",
+      "en_sha256": "47631215a46b2fa11bf8422c81868b8622bcf3e6c5b6ff7e1252ff71e3ca67b8"
+    },
+    "dataList[id=128].content": {
+      "pl": "A przy sukcesji ci z tej nowej firmy i Jia Qiu wnieśli cię na stolec głowy rodu na barana, prawda?",
+      "kr_sha256": "ff12a8fdaaaf9e457b2772f8c777528d815822d1dd29964b1abfadffb582013d",
+      "en_sha256": "e5d1c8cc02c7ec52110b5a1ee64a130dfd24155170f35854b75dd88357fa6adf"
+    },
+    "dataList[id=129].content": {
+      "pl": "Czy w tym wszystkim było cokolwiek, czego dokonałaś wyłącznie własnymi siłami?",
+      "kr_sha256": "9f6991db8560a18debde610a058280ad759e7ae0dd3441ba6427f78fba96f031",
+      "en_sha256": "7ed4aba7010cfe4a6fd61db7d77a63bd53b0019d267a2cb652482ccdd9c157c4"
+    },
+    "dataList[id=12].content": {
+      "pl": "Pod pretekstem wspierania głowy rodu chce przejąć kontrolę nad całym posiedzeniem…",
+      "kr_sha256": "84648bf7c1ff2221eaaae88da244ad212c6e740f38fa210d57519b7a9373a187",
+      "en_sha256": "66dc502ff848a241bd128c84fa1d6c720fb7177bfb3e66cd35b21585954fbbaf"
+    },
+    "dataList[id=130].content": {
+      "pl": "Na próbie na głowę rodu i przy sukcesji nie pokazała przecież tylko tego… Zabawnie wygląda ktoś, kto mieli ozorem i nie zna wstydu ani przed niebem, ani przed ziemią.",
+      "kr_sha256": "519ac39bd66f8a4c7285d338504b24c25e5ae90824fc8687bb1f51e0076b9d96",
+      "en_sha256": "6f085cf4f3a2646c0391e8ecc31645ee9a33b558cb002269f8ff44e1910a2bec"
+    },
+    "dataList[id=131].content": {
+      "pl": "Przed Jia Yuanchun, która ciskała w Jia Xichun najjadowitsze słowa, rozległy się nagle miarowe kroki.",
+      "kr_sha256": "bc50f579a354e0a8e78da7f1e33a9c5fdda1519246ce9e417aabc17ed0bcbb90",
+      "en_sha256": "b27dfd07682baa0a0358d0dc390e0b334010ac5ed4c27e70d1ce1f445ed9c330"
+    },
+    "dataList[id=132].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=133].content": {
+      "pl": "Ale niech będzie.",
+      "kr_sha256": "b34a4e95e81ab4e98ee5ff8f61c19091d85510e8c269f550610520057cd1b4fd",
+      "en_sha256": "e4afc4761a274694dabdc21266a4ead2e2370cf88de231a91b344d28f0d5155d"
+    },
+    "dataList[id=134].content": {
+      "pl": "Głowa rodu w swej wielkoduszności po prostu dowiedzie swoich umiejętności.",
+      "kr_sha256": "4c4b366ed5d4e005b6c3aab8f16c9dac6f7001462c5e6b5793ba37e5e5c673f9",
+      "en_sha256": "0e71523fe8c81db6d057ddf1aa8f4abbd87a41c0abcaca093cc11fb6da76d20a"
+    },
+    "dataList[id=135].content": {
+      "pl": "Nie miejsce tu dla obcych… ale mów, czym niby ma tego dowieść.",
+      "kr_sha256": "3d58bbc156c3d819466d4d6607b524c901a06913da7bac77c63c8f5285c29ff4",
+      "en_sha256": "88ff2963b6f48f53e7d4879bf626a33bcb4e7ac9df7a8cf57bd3eb4a6b45a18b"
+    },
+    "dataList[id=136].content": {
+      "pl": "Hm? Dziwne słowa. Obca osoba mówiła tu bez przerwy, sądziłam więc, że obcym wolno zabierać głos.",
+      "kr_sha256": "0eccb820ce12277ebbe977e6d46124f0763445c3953c4dff6b1e63ca76624669",
+      "en_sha256": "7f29620dfeb5cc9b5bd1c75439e7b91f5a12804fbe7c25ab7f8ef8b59829e6d8"
+    },
+    "dataList[id=137].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=138].content": {
+      "pl": "Czyż sama nie powiedziałaś, że głosowanie nad uchwałą odbędzie się za miesiąc?",
+      "kr_sha256": "bdccd82d53bc0c7fa27b57f5e4b9d028eb534ec30b19cb649d0f01e15445674c",
+      "en_sha256": "dc3084b54231871bb1f49ca2b23cf244f08a0fb78db562f91063fbefdaaf5fba"
+    },
+    "dataList[id=139].content": {
+      "pl": "Przez ten miesiąc głowa rodu może przecież na nowo zdobyć zaufanie każdego z rodów.",
+      "kr_sha256": "a9570058862b63517ed9b2992399dadc2a0bf19fabc4296cdc46352e58f97e42",
+      "en_sha256": "fba3d8d9f28ac5a5836c644524ab4d34ab8f864caedd715c4241563d6e315ca2"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jak wszyscy wiemy… Jia Mu, która ustąpiła już ze stanowiska, w wielu sprawach decydujących o przyszłości H Corp. ściśle się ze mną naradzała.",
+      "kr_sha256": "c76c1bf938ac13ab816c47122f0c228c9b1f8f3cda46b794a5b16060736374a3",
+      "en_sha256": "ce3723200cda5ed7ddc6fe1679fe86edfb35223d15812dd958c9a8872c60a0eb"
+    },
+    "dataList[id=140].content": {
+      "pl": "Słucham…?",
+      "kr_sha256": "90bb27e95daa6641575c36668bfb81fb4b6e0890e248b742216506fd9699a2be",
+      "en_sha256": "b4db0248ef3159d9f0ce915b8fd97a992e37ae0cf2da574e770621c1caf0d489"
+    },
+    "dataList[id=141].content": {
+      "pl": "Jak widzę, sporo jest tych, którzy nie potrafią uznać wyniku wojny o schedę rodu… Niech zmierzą się frakcja z frakcją, a rozstrzygnie się to bez zbędnych słów.",
+      "kr_sha256": "19d8e0c30c7ccce26e0a3238384956bd47413fab361cd447c8459696457f83af",
+      "en_sha256": "6b151e130db8e42f960a5a7c43150956999d90b3b028342909da96723b70bd69"
+    },
+    "dataList[id=142].content": {
+      "pl": "…Dobrze. W takim razie trzeba wyrównać siły tych frakcji.",
+      "kr_sha256": "243692f5fed0e3d7bcd0a1c30a29ae10c279759aa02af5ea199dffb462c7fa67",
+      "en_sha256": "fc6c723c7c091d71ec74782fe42b0309ae6fa2d893568ecf358c4f6c2ce1331c"
+    },
+    "dataList[id=143].content": {
+      "pl": "Wyłączmy Heishou i Indygową Gwardię Jia.",
+      "kr_sha256": "d2942eab79186f322b0fe07a1e4167ae8552df21b31851de283009c21b6604a4",
+      "en_sha256": "79e1004536d32a5046780c910a9cd9558475a622283a3285dc89cff82fa2be97"
+    },
+    "dataList[id=144].content": {
+      "pl": "…Zdjąć rydwan i armatę, i co zostanie na planszy… Skoro tak, lepszy już będzie sparing w sztukach pióra i miecza.",
+      "kr_sha256": "472a4c494d38afa0361a92da40a37800cbb3bd28020ee4da199f687447c67fb7",
+      "en_sha256": "d45e1330e7ed185d3db0b22db12ad231778fd406eb8552dfc99132fcd3de6733"
+    },
+    "dataList[id=145].content": {
+      "pl": "…Ha, nie brak ci tupetu. Naprawdę wierzysz, że Jia Xichun ma aż takie umiejętności?",
+      "kr_sha256": "a7fc14ba4122ea0f25372cb3239be6773be769aa95892b7077f8c0bc16e67a67",
+      "en_sha256": "e86d87740cf646aa8111619cb4264030e4e9c2119a7c0eaa5fa3bdd42c33f252"
+    },
+    "dataList[id=146].content": {
+      "pl": "Jeśli sparingi pójdą źle… wotum nieufności przejdzie bez dyskusji. A uprawnienia głowy rodu przejdą rzecz jasna w całości na nasz zarząd.",
+      "kr_sha256": "bcfce155a0f93c7c3e78914ecba8ed9ec645cffb7b2db7169ce0029c0b3ce986",
+      "en_sha256": "544b36785a50813b1f52b30805044b590a9343c2a6be193f4e63dbe3a28ad96e"
+    },
+    "dataList[id=147].content": {
+      "pl": "Przeciwników do sparingów wybierzcie wedle własnego uznania.",
+      "kr_sha256": "902c1ad7acacf00331ebef9a2ff02baec44fbac9ca93b89dde74a0fba45118b7",
+      "en_sha256": "04fdb98505c6aacf364929aa022406da473877db91d3f4da7def1e96b2cacf01"
+    },
+    "dataList[id=148].content": {
+      "pl": "…Jak na kogoś, kto mówi tak górnolotnie, wasi zaufani ludzie chyba nie podzielają tego zdania…",
+      "kr_sha256": "c3b380583ace59384c5dd495f9735f36b77202e05d1edffee57c4b9e04c8ab2e",
+      "en_sha256": "9ab7ab7ef71675f9a56c42ac75bd6c540e4da0a0ff6b2e530d7c59da1adb577b"
+    },
+    "dataList[id=149].content": {
+      "pl": "Wśród osłupiałych i zbitych z tropu Grzeszników Hong Lu odezwał się dość rześko, ale z nutą stanowczości.",
+      "kr_sha256": "52d8edad8606b7f9ba6c2c8fe91b950dd2f8b5e3f9dc4336b0e8b1cb8f9af6ce",
+      "en_sha256": "949c11c5b5af9b7675482cb699c0e870dac59633e6fdad3b71a3d8c3893c66a6"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nawet wtedy, gdy wyszłam za mąż i wyjechałam do Q Corp.… Jia Mu w listach podejmowała ze mną najważniejsze decyzje.",
+      "kr_sha256": "0a222f145ac9590fe5c24e67157e143ed86f60bb8e21822d901bd5384dd87bb7",
+      "en_sha256": "057b32162c29da5b97e0a8831760e5f8a2e1c56c748e1ade04aef01ae5097079"
+    },
+    "dataList[id=150].content": {
+      "pl": "Nie, siostro Yuanchun.",
+      "kr_sha256": "b4c3afbd0087a0a2a87cde821fe2b1ad6ff2c95cde30ff68d43a5d06ad677657",
+      "en_sha256": "1027125e6f670a08d72f333127a8ba2ff5168cced7a9df7d70acdd541c3d1a7d"
+    },
+    "dataList[id=151].content": {
+      "pl": "My myślimy tak samo~",
+      "kr_sha256": "fd413d153c4c811c2390e936fa4b76195b3dbfbb36276c44943d356695c064bb",
+      "en_sha256": "00eb77d1626e28e7212ce3329500fe2bf7f295002d3239379f12c1775d786cc3"
+    },
+    "dataList[id=152].content": {
+      "pl": "Hong Lu mówi, patrząc Jia Yuanchun prosto w oczy.",
+      "kr_sha256": "12358d8246ba55fcb9a8682c6e46a872f1954ca46c8189a5780231946f9fd83e",
+      "en_sha256": "2268baf2f0f3e642783a75999c7aec64e2ff609ed5b680948124a21803e7c919"
+    },
+    "dataList[id=153].content": {
+      "pl": "Może… Hong Lu jest zły.",
+      "kr_sha256": "2ce8ae62bb47abf3713f53ec053c9c768314ebdb60bc7dbd8f857a8a9e58287c",
+      "en_sha256": "420dbc04afaa68b3e488b373ce73da3f00f2e38d08570741715d3cb003473f2e"
+    },
+    "dataList[id=154].content": {
+      "pl": "…Zuchwały smarkacz, jak śmie tak na mnie patrzeć…",
+      "kr_sha256": "4e677f40bef195f8fe2757c58f7638ae2023dd9ad9c9be2aea3428e3816ddddb",
+      "en_sha256": "49884dd9a134187b0cb478d4acd606539857e0bc77db13a3f2b4ed77cf701b9d"
+    },
+    "dataList[id=155].content": {
+      "pl": "Spróbujcie zatem.",
+      "kr_sha256": "248c38cfa1f282d8b87282920aa33fcf16ab87d49b13157701c203a3fe0d305f",
+      "en_sha256": "94dbec4b0a7aaf3c7c3bad20be7b3f9a60070957e55f4c24719bdcfdd7b857a4"
+    },
+    "dataList[id=156].content": {
+      "pl": "Jeżeli za miesiąc nie udowodnicie, że jest materiałem na głowę rodu… wynik wotum nieufności będzie oczywisty.",
+      "kr_sha256": "52544b327475b634699636b4d274e6e4995fc443049a94e7d06f11b57a51734c",
+      "en_sha256": "9f40fda38cf6be942d5b284e5811b6a7aa73a87caec0f6fa78ada0392053610c"
+    },
+    "dataList[id=157].content": {
+      "pl": "Ale gdy odwrócić te słowa…",
+      "kr_sha256": "512a08d174366257184bf069f7b5de4c3ac5c54503d76b28cfd335e21b0201a3",
+      "en_sha256": "e3418582a6600a6abcc6239c85205b81ca2d82ff15405af0de6f1d533cfce868"
+    },
+    "dataList[id=158].content": {
+      "pl": "Wierzę, że po dowiedzeniu swego nikt nie ośmieli się już sprzeciwiać niezależnej władzy głowy rodu ani jej odrzucać.",
+      "kr_sha256": "a390b304747704fe99252de01f81990489ef437c79e63b50eaff10fb100eac8b",
+      "en_sha256": "fd890741e1d13af46fdb0a8c25c17ca5bdf2d3824c3f4790649b19c84521ee5b"
+    },
+    "dataList[id=159].content": {
+      "pl": "A gdyby doszło do czegoś tak niestosownego… czymże taka osoba różniłaby się od zdrajców, których właśnie przesłuchują?",
+      "kr_sha256": "7404095b9ed0cbc441731aa2d13eeb41e6a379e8c324e0f4c3e2bdb709400d0a",
+      "en_sha256": "1723fd01217239757e6a1107798d09e972d09274041c3b4e26aab360fa1c6cd8"
+    },
+    "dataList[id=15].content": {
+      "pl": "Brzmiało to podejrzanie, ale domagać się teraz dowodów, unosząc się gniewem, po prostu nie wypadało.",
+      "kr_sha256": "6bffadb44bedd65975981534160aad3c6102eac7c50817287285f132a5d62903",
+      "en_sha256": "e9223f5d686784811fbb4e5f0c46c76ea526404f49e5d81e4187e436d247c3f4"
+    },
+    "dataList[id=160].content": {
+      "pl": "No, wracajmy.",
+      "kr_sha256": "57f67a377e7d2df5104f9493dbc8c47e44d0dd1e5bc20d1906757100c7b3e47f",
+      "en_sha256": "4b2829196655725cec312000f16cb2885507813beca20e697b3b57802235ab86"
+    },
+    "dataList[id=161].content": {
+      "pl": "Ee… tego… ja…",
+      "kr_sha256": "872af9ef260a228395ee2ef5a597ed4c110044ca1c42da3d06b3dd0f87e1edbe",
+      "en_sha256": "375280b9e18737da87afddaa30dbf27d107e0a82d244c1c54f45854b766f57e4"
+    },
+    "dataList[id=162].content": {
+      "pl": "Zigong, zwrócona ku nam, z tym swoim co zwykle nieodgadnionym uśmiechem, powoli wyprowadziła nas na zewnątrz.",
+      "kr_sha256": "8318d5b4ecaf2ac85c0724c37163c70e607ec600d61d9e955e621ba26f8bbcb9",
+      "en_sha256": "ccaa2761b6fbb29402cf421759171adcc29eca34270cf4a3a054080791c83b4f"
+    },
+    "dataList[id=163].content": {
+      "pl": "Nazywamy to sparingami, ale każdy z nich będzie próbą, która ma dowieść twego majestatu jako głowy rodu.",
+      "kr_sha256": "3719c2788d87c4c7dc70b6a391200ccee3eb9a204dabef242ad2ebcdc848e0c3",
+      "en_sha256": "3a4006dcc284738d6920196743beff4a26c52c08761569d0c236fd6042389d50"
+    },
+    "dataList[id=164].content": {
+      "pl": "Jak człowiek może stać się lepszy w miesiąc? Pod okiem porządnego mistrza trzeba się uczyć dziesięć miesięcy bez przerwy, żeby w ogóle czegoś nowego się nauczyć.",
+      "kr_sha256": "1d1471beaa64d68f2bc3a7daabb1d102070be37a0b3a36c91c941bfc7dc3e695",
+      "en_sha256": "c07e99e13855a2be7fedf02348bef3fd4a78abb0d170fcf9c40d00be49ba5ee1"
+    },
+    "dataList[id=165].content": {
+      "pl": "Samo znalezienie go to wieki. A żeby zgodnie z procedurą wprowadzić go do Daguanyuan, trzeba pełnych dwóch miesięcy. Zrezygnuj póki czas i przekaż część uprawnień głowy rodu zarządowi…",
+      "kr_sha256": "fff626cd514c42c130733ed2e808af422948458829ac5ff61583958af8d6bbcd",
+      "en_sha256": "22d174f55ddfec77b3326ae6d62480ba8d00e76e350fd7eacdda51f627d3092d"
+    },
+    "dataList[id=166].content": {
+      "pl": "…Pani, choć obca, myśli doprawdy krótko.",
+      "kr_sha256": "f139ed2907d087d76ddfd8c0adaa9f3e70a0a1c0f5e2092628dd512fd2bdc3ff",
+      "en_sha256": "a4775e5f7f1a2b59e66ecc7ec743b131511f7c574183666d1d8bd30b9d322e8a"
+    },
+    "dataList[id=167].content": {
+      "pl": "Mój pan mawiał, że gdy idzie się we troje, jeden z towarzyszy na pewno będzie twoim nauczycielem.",
+      "kr_sha256": "f0aecff66349a996875971aef771f6a35e54a66405c162993009660f06443d9f",
+      "en_sha256": "8a0f5c9edee4b536f8333ff141968ed73d10c8f3296cf746e5dc8a01904e161f"
+    },
+    "dataList[id=168].content": {
+      "pl": "Czyż nauczyciele, którzy nauczą Jia Xichun czegoś nowego, nie stoją tuż przed nią?",
+      "kr_sha256": "95aa7cfab674a814903880d1cecf03fdc2bcc6bd51d7203d2fa86747751e0e28",
+      "en_sha256": "1cb8d6314ae7ed91a49dbaefc45d1a9e70e9cd27095e6173dd386f53d697a0df"
+    },
+    "dataList[id=169].content": {
+      "pl": "Aż trzynaścioro.",
+      "kr_sha256": "ecefc96a71ee84c30c63c4e3ff322af5457e617f1b55d9dd582790cff986c90d",
+      "en_sha256": "8d2216acdecb618b4d1bf52277f28b2448ea2487a1c79c4004a1ae6f35188059"
+    },
+    "dataList[id=16].content": {
+      "pl": "Dlatego ja, spadkobierczyni woli Jia Mu… uczestniczę również w tym posiedzeniu zwyczajnym, na którym rozstrzygają się najważniejsze sprawy H Corp.",
+      "kr_sha256": "98756ae27a9ee2d393911c51a9ded1722efd49c2c79eca7368bc1a9cd1249dfa",
+      "en_sha256": "73b9dd7e51aed0f0b16387a372e854b686cdd88716ce8628739549ac751b5213"
+    },
+    "dataList[id=170].content": {
+      "pl": "Zigong wskazała oniemiałych Grzeszników i tą odpowiedzią zakończyła posiedzenie.",
+      "kr_sha256": "c525247840b0418172e2e2af67ecca3859033249e91b0c25d29a3e30bdf54e3f",
+      "en_sha256": "422ab02145da7bb569f627c1c458b47c22fb2db22c26a8fb7d348cd3447c9845"
+    },
+    "dataList[id=17].content": {
+      "pl": "Zabrzmiało to tak górnolotnie, jakby to ona była tu główną bohaterką.",
+      "kr_sha256": "7e6a3cc193ade0a934627f6ddbfa3bd7b9ae5d324cb669320948d37ee06ebda5",
+      "en_sha256": "545796353267d0be73032137bc47582e5960bc4e94ef6227b673e485b69863ec"
+    },
+    "dataList[id=18].content": {
+      "pl": "Doskonale pani pasuje to miejsce, pani Yuanchun.",
+      "kr_sha256": "b5713be882c4f11aacf4475742fe5543f239164092c84cc68df85984b68b1f41",
+      "en_sha256": "366699382b9ec07921fbde1aa4d4371d881994bc6c7b3e583581307f5cb601b7"
+    },
+    "dataList[id=19].content": {
+      "pl": "Pani, osoba tak zajęta, a nie szczędzi trudu dla dobra mieszkańców Hongyuan…",
+      "kr_sha256": "f027c5cb2688a44633dafb0a8e14e1c6ac29fced26c4c720595aa390a6e7afe5",
+      "en_sha256": "e66a7f7a94df2b78fdd15b1e28816115e12dac1821d2999152ffde987ca84506"
+    },
+    "dataList[id=1].content": {
+      "pl": "Uczestnicy bez słowa.",
+      "kr_sha256": "9c96d30a9880f1aff423711883e2dbf8acaa00de108aa7d6dae39bce44939ea4",
+      "en_sha256": "2c3272bdaca66e4f4f4465cc24f434b5181171a749b7e218ee62e13069e048b4"
+    },
+    "dataList[id=20].content": {
+      "pl": "Pani zasługi są doprawdy nieocenione, pani Yuanchun.",
+      "kr_sha256": "4fefa7cde643690a07f6448acc8d62124f3f798434b57bd329086ed78602f253",
+      "en_sha256": "902aea7027eb9d324872ff3fa61759285187d27c0027f848fab32ca1983beaff"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ach, moi rodzice również… choć nie mogą tu dziś być, zawsze wychwalali pani talenty…",
+      "kr_sha256": "4df47f287f008b7fc14e9c66c32d89d65aa9f26c686148c150a31832d4ab1346",
+      "en_sha256": "73efdc1d4741276b025532bddc490521f4fd8100e1aabf2c7248339214922802"
+    },
+    "dataList[id=22].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=23].content": {
+      "pl": "Kolejni uczestnicy odpowiadają długo i służalczo.",
+      "kr_sha256": "d60a24ee599472513ef2f8ada2856e4bd9d0e55242275c7954982bf038b679ad",
+      "en_sha256": "e997e676cab13e355ec7485f268822249b919a7ba9c65352e8deae10a27c485f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Kilka głów rodów było właśnie przesłuchiwanych pod zarzutem zmowy z siłami z zewnątrz, więc może dlatego",
+      "kr_sha256": "585ec625d2a7b3c673ded0955a0e5e659663085a7f086837fc204f24be230eab",
+      "en_sha256": "0733b22d638ad5d12537556ea75434bc32b430f9eca3ce239fcadfb3fc13ae32"
+    },
+    "dataList[id=25].content": {
+      "pl": "ich puste miejsca zajęło pokolenie dzieci, z którymi zetknęliśmy się podczas wojny o schedę rodu.",
+      "kr_sha256": "75dc53ef8cf6b9cecea53436c9f562196d7622daf0c0de24fbefed8ed771b9c0",
+      "en_sha256": "0eed545cac748971c10d57e4eb6b744d71b5df048d768f2218ddc5e010464c75"
+    },
+    "dataList[id=26].content": {
+      "pl": "A zatem…",
+      "kr_sha256": "e08222d3b66b6b3ebe0b3bc095ce3f1a1df16e8ad61ae58e00292f301b5bcb75",
+      "en_sha256": "ca906d980d15ae09c29ebaa9eacfa9e42e2df29a25ca6d6714d542ba72163b58"
+    },
+    "dataList[id=27].content": {
+      "pl": "Powitajmy, szanowni państwo, Jia Xichun, nową głowę rodu Hongyuan.",
+      "kr_sha256": "4d77dd0c59674d1e85bb89e2d1cc1c1f4238eb368adbb39c967b5863cc244c1e",
+      "en_sha256": "eb024614925f53c787460ef32836835840c6d478ac44a7f909a14b78ebd63008"
+    },
+    "dataList[id=28].content": {
+      "pl": "Dz… dzień dobry, ja jestem…",
+      "kr_sha256": "aed035b993f8ef540ffcd46a0964cb4247835abb3fdaa5d5872a66afa4296d82",
+      "en_sha256": "c0bb440f702421e58d3745f1e85fdd2473cedf4675601dbeb4d8b3c8d5f4599b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Przejdźmy do rzeczy.",
+      "kr_sha256": "07d3528793c0f7cded5360d1973ec164105f430f1a38ebf00a1d385fa1e5d233",
+      "en_sha256": "e6bdee17144aee79a886e634d1134151850ecab59b2a83dcf6ae68bf3955321c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jia Yuanchun z zimnym uśmiechem.",
+      "kr_sha256": "98bf42cba3a8cbcb7907ff33ac29edbc329f964ff3ca07cdaadb271344dc7cd3",
+      "en_sha256": "e24eee2e983d9569a720f68d9d3f65f04ebd79e32178b1ffe6af6d94ae0df98e"
+    },
+    "dataList[id=30].content": {
+      "pl": "Od dawna niestrudzenie pracujemy na rzecz nieustającego rozwoju i pomyślności H Corp.",
+      "kr_sha256": "9df72e202dbecbd07287aeabf51f00ab6f2d0e68bd0871437ca93c54d4513ca3",
+      "en_sha256": "c47fb3c8be10c5d6ee3b6f2973cddfca897fdc4f6c0c52383e2d38adb3ce4a88"
+    },
+    "dataList[id=31].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=32].content": {
+      "pl": "Twarz Xichun, której przerwano w pół powitania, tężeje.",
+      "kr_sha256": "7b43af6c1cc79e7d976a297bb55c77936e9185da05e7781dbf569ee4ff058c56",
+      "en_sha256": "b8ebe62f7cd2dbe1b97c1a045a3197ca7f77b07413d8f4e3b6a5d9ef2e53d120"
+    },
+    "dataList[id=33].content": {
+      "pl": "Na dzisiejszym posiedzeniu niezwłocznie zakończymy dyskusję nad kluczowymi politykami, o których mowa od dawna, takimi jak licytacja rozproszonych praw z wkładu czy kwartalna abolicja, a następnie…",
+      "kr_sha256": "18c68be50d4531ce7cd03bfb9149a7bf38c280f1cdad76b925b02afcdf58a417",
+      "en_sha256": "7da79049d81ea1a7e9c771a0c2281150de09ca17d526665eb69993d7ddcd1b74"
+    },
+    "dataList[id=34].content": {
+      "pl": "Z-zaraz… siostro Yuanchun.",
+      "kr_sha256": "b83989759e4c8af8d4f78e258b566dec797188a0b534e201b40162dd1f587525",
+      "en_sha256": "a0bbbef35a9387a128ae83fd889b7a4433383ba51266b78d29171f17e87bc806"
+    },
+    "dataList[id=35].content": {
+      "pl": "Licytacja rozproszonych praw z wkładu to… publiczna licytacja metrażu, który został w przeddzień Dnia Przebudowy… kwartalna abolicja… to polityka, dzięki której osoby o wysokich dochodach i niektóre rody dostają duży metraż bez względu na wcześniejsze wyniki…",
+      "kr_sha256": "e220825dce768b733380d1109617d65aece1ae7c939b33570e9d0643b1bf1722",
+      "en_sha256": "0cae448c96fb1c2d2e086d7487a7d04d873bf93a7f92655676d535c24a9d38f4"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jia Xichun mówi dalej, lekko się jąkając ze zdenerwowania.",
+      "kr_sha256": "573d00fdb62da85cb6fb12b5eb953572dd55b451a5313e6f605464b38d78d00e",
+      "en_sha256": "760463d90c4d7a4cd34fb1665ad684dcec4cb8c3bd82d92f8371e539b2c66a0e"
+    },
+    "dataList[id=37].content": {
+      "pl": "Jeśli te polityki wejdą w życie od razu, to na pewno mocno uderzą w gospodarkę H Corp.",
+      "kr_sha256": "c7fecc11fdc9b49b610be1e2dadd4d6f228a9635dce087a7587483250f90fb01",
+      "en_sha256": "d677036caf6321490249c384fa1fbb89735914509b209d9848b771d6f1018897"
+    },
+    "dataList[id=38].content": {
+      "pl": "Co gorsza, wszystkie układano pod korzyści kilku rodów i wysokich urzędników H Corp….",
+      "kr_sha256": "f86ad3fa68ec7b3ac43e270553ae659848df69718047c7697b1473d20c3c93bc",
+      "en_sha256": "222353a8059fd02136bb09ad62c84de812dcbf606b923e6bafc532cd159ec0a5"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ekhm… ekhm… Dość osobliwie to brzmi, czcigodna głowo rodu. Czyż nie należy tego raczej nazwać należnym uznaniem dla tych, którzy wnoszą wkład w społeczeństwo?",
+      "kr_sha256": "5264dd2be8ed1a620cf6ec4edf5c0b45dbfc12e38ab54a49152ded71ea9308a8",
+      "en_sha256": "f09fa457a825636506a7f0dc9d5b33e5047da129148a17408b0dd8c919e8fec1"
+    },
+    "dataList[id=3].content": {
+      "pl": "A pośrodku Xichun, która nie potrafi wydobyć z siebie ani słowa.",
+      "kr_sha256": "53c8e749edb8a635357929387d49c1490bdb31b49cdf4873cc9fd459da4a0e01",
+      "en_sha256": "f2b6b479817c9c0e187b3b507350cc9cb0a060b114a6d733616e9603cb513af9"
+    },
+    "dataList[id=40].content": {
+      "pl": "Poza tym, Xichun. Nie wiem, czy zdajesz sobie z tego sprawę, ale od dnia sukcesji nowej głowy rodu wartość naszego Hongyuan spada z minuty na minutę.",
+      "kr_sha256": "f338e000558a117637b3820735f75852ee7c5b5b793bfe990cf9e9d39825c902",
+      "en_sha256": "7e91a9a43bb88eb2607387df6b9d3aad788f5b945b07e8c64bc18f125e66ca0c"
+    },
+    "dataList[id=41].content": {
+      "pl": "Śmiało można powiedzieć, że to wyraz nieufności i niepokoju wielu osób, którym Hongyuan leży na sercu, wobec nowo mianowanej głowy rodu.",
+      "kr_sha256": "3ce739cbff29c5259454477d191c87025f424040f65da866f4d875597bdd232f",
+      "en_sha256": "9c447bff842fb3036576b6dce9669d2146828376334652ed87d31399f622ee68"
+    },
+    "dataList[id=42].content": {
+      "pl": "Dlatego… najpilniejsze jest teraz podźwignąć walącą się pozycję i wartość H Corp. i przywrócić Hongyuan dawną pomyślność.",
+      "kr_sha256": "c291256ef5f371c975b8da7459bf9e46771cd939685418a9f466e69dd3a12111",
+      "en_sha256": "e59d87847a650095040cf245b1db9deb293ec46b6cb8a357101164cabe381248"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ale to przecież moje… zadanie głowy rodu, prawda? Czemu ty, siostro…",
+      "kr_sha256": "735c2cd45551af6b21f59bbf2593f4bb128a32107457ae82eba25d5adfe8326c",
+      "en_sha256": "256d9d82996dac91ee67d70dc6601936ca7bd4d4b02648fe009047262bd76ad6"
+    },
+    "dataList[id=44].content": {
+      "pl": "Statut Hongyuan stanowi wyraźnie, że jeżeli H Corp. znajdzie się w stanie wyjątkowym, to na posiedzeniu głos zarządu, w tym czterech wielkich rodów, również ma moc wiążącą.",
+      "kr_sha256": "c30221731780577b57ca7c237d005ff8b6ec2f82c126fd9bede9020ccc09e2da",
+      "en_sha256": "51969a43a40e70f9cd365c7a8623a29de393215bb26473ca684b77a7929de069"
+    },
+    "dataList[id=45].content": {
+      "pl": "A nasz zarząd… uznał, że obecna sytuacja jest właśnie stanem wyjątkowym dla H Corp.",
+      "kr_sha256": "a4c00fdb1bdf262af5a868b01c72ae495db374c6e9273bd5509ca36afa56943b",
+      "en_sha256": "9b1e1f0128a3c26452e447b14a3260ff09c53854fa2734b392abb13912e8a470"
+    },
+    "dataList[id=46].content": {
+      "pl": "Stan wyjątkowy…? Przecież objęłam stanowisko głowy rodu zgodnie z prawowitą procedurą Hongyuan!",
+      "kr_sha256": "da964a35c1114fae4dfd305b1b5d294c3d5746d5068fe8bf4e63a8e0f586ee0f",
+      "en_sha256": "33d7e1ada77aafb262dfbb4e5636fd4e9d32008beed2a6127268bc662a72dc36"
+    },
+    "dataList[id=47].content": {
+      "pl": "Wartość, którą budowaliśmy przez długie lata, wali się pod naporem plotek i oszczerstw. Jeśli to nie stan wyjątkowy, to co?",
+      "kr_sha256": "e52d0e45025defe1af90eb5e51ca41017a3e2899245a0e2b4e1b3cd61dab5fb7",
+      "en_sha256": "a45618752c4d4c14247b642a976f33223374c8122e828be1f9e94569997285aa"
+    },
+    "dataList[id=48].content": {
+      "pl": "Dzieje się to zaraz po zmianie głowy rodu. Kto by nie zwątpił w jej kwalifikacje?",
+      "kr_sha256": "eb836009d421baf54cc67ec9178b7559869e8417ee55ed4e4bb47d47094ac151",
+      "en_sha256": "686f13e1722f149008a4da562bd3936a5c44dbc4d51b71b6d8694aca8a76934e"
+    },
+    "dataList[id=49].content": {
+      "pl": "…Bez żadnych konkretnych danych czy dowodów Jia Yuanchun w mgnieniu oka zrobiła z Xichun główną winowajczynię spadku wartości H Corp.",
+      "kr_sha256": "f975b879255598f0745daee00b4fd9b010bb408046b791b9684c8807c0d5f5bc",
+      "en_sha256": "d891162305a1200cc5456ebf2dd1416ae03592d32344155f0f26fd8afb2cd4cb"
+    },
+    "dataList[id=4].content": {
+      "pl": "Zatem, szanowni państwo…",
+      "kr_sha256": "0d087e4aa5eead022d30b0cb913f8d24c668b94031192a2e71edc55ebc64ce4b",
+      "en_sha256": "e87593cc39a5dac93c9683a889fac9c82615d32f8b3d903ecd3d09446bde9f48"
+    },
+    "dataList[id=50].content": {
+      "pl": "To, że Xichun, gdy tylko została głową rodu, szybkim działaniem odparła obce siły, które podeszły aż pod próg Hongyuan.",
+      "kr_sha256": "13991c325280341ea314b6be07a3ac180c4d30e76e3e936816832cb0d8c80e78",
+      "en_sha256": "88a317fbe71c3c2dac83d1809241783b1609cf1731075f3d52027ebb5e134ee8"
+    },
+    "dataList[id=51].content": {
+      "pl": "I to, że błyskawicznie opanowała zamęt w Daguanyuan i zdusiła iskrę wojny.",
+      "kr_sha256": "5f63007f8fe33ed9a8c0e1daf23f2f24d8871ee1b6372abc76ddf4faa40ab921",
+      "en_sha256": "248dc082090035b963ab8e7cf5185f0f2abb2702d7bd578d71ad1bba272e9a59"
+    },
+    "dataList[id=52].content": {
+      "pl": "Robiła to niezgrabnie, owszem, ale jak na świeżo mianowaną głowę rodu pokazała wszystko, na co ją stać, a mimo to…",
+      "kr_sha256": "5d2a354705631da767e1c06363e423265d7003dfa264ddc9276561dd23144d68",
+      "en_sha256": "73d183e5f49c54b7d4b16b13cd54e66a5b202dedc6b0f3d469960fea13f85042"
+    },
+    "dataList[id=53].content": {
+      "pl": "Hmmm…",
+      "kr_sha256": "8169db713eb952d2ad1706eb72a5c4fc4445500d6bd9465c3d7d1a4bdfc8bf42",
+      "en_sha256": "426501aeec6495bc354f125e8af42c3e3d30d08128a50624ee1394da256a64da"
+    },
+    "dataList[id=54].content": {
+      "pl": "Choć musieli to widzieć, członkowie zarządu Hongyuan, którzy zasiadali tu jako przedstawiciele rodów, odwrócili się od Xichun.",
+      "kr_sha256": "78cc11423c33487d3db674c2189350aa585579c7296fc6f3c21995acb3576216",
+      "en_sha256": "13834ea976c2ecb1697fb8b5efc9760affcccd7d10df7051c9be903b924b1fb5"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Uważasz więc, że jesteś osobą godną tego stanowiska, Xichun?",
+      "kr_sha256": "8cd2bb90634119c0e2edbdabfd2a070b9fcf843bf19f45f97db32d6d7c4af229",
+      "en_sha256": "aaaefd5a6f41b77cc4c9b0aefd6db0aec760bcc358dc75f5bac5b8c4d1d09460"
+    },
+    "dataList[id=56].content": {
+      "pl": "Zatem odpowiedz.",
+      "kr_sha256": "1fc584abc30904bd7dce798d3fee4852b1ca62dcf489c18f807c1195d6994cdc",
+      "en_sha256": "f069a6d52d0d96c4092f4f1d4f0e3a62ae0a6eadecda5764b0986250238fedfa"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jakie były kwartalne zyski netto z przedsięwzięć Hongyuan związanych z Osobliwością w ciągu ostatnich trzydziestu lat, jaka jest prognoza zadłużenia na przyszły rok… oraz ile receptur pigułek zarejestrowano w ostatnich pięciu latach.",
+      "kr_sha256": "a94f7987185a76c19bbae48ed4a1b24989bf4dc5bae21340f5289796fffb4e14",
+      "en_sha256": "652560eb1d0b7670393626d4d1e0346bdc5f5757130da3eff73fd2d479f8efff"
+    },
+    "dataList[id=58].content": {
+      "pl": "…T-tego…",
+      "kr_sha256": "20612e0ba7c266472af991d86c3bdeff65b55c9e0492de4acd322baff1b0d9bf",
+      "en_sha256": "5f7448e5f3f487820d13a91992659cdd976b6f9f931174f5736486e0320b467b"
+    },
+    "dataList[id=59].content": {
+      "pl": "…To dokumenty, których głowa rodu nie otrzymała przed posiedzeniem. Jak państwu wiadomo, zamęt po sukcesji jeszcze nie ucichł, samo odnalezienie właściwych materiałów zajmuje dni…",
+      "kr_sha256": "ba8ac20d13ed09e3a65810567dd29c3e7e71b8318b449c0e0e0b433aa3475622",
+      "en_sha256": "1804d43c394dc36ef7068fdded4baece01bda1be519d4197ea07a9a6be0fff2b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jia Yuanchun, siedząca tuż obok fotela głowy rodu, na którym zasiadła Xichun… z naturalną swobodą przejmuje prowadzenie.",
+      "kr_sha256": "1d402fd12b4fd056686813cb30cfe9cbf3e1f0f0df6c601ced519c85847cb56f",
+      "en_sha256": "02fb288940f8982bd9e987135b5a89c8b0ebfdd54303e246067350117585d6e1"
+    },
+    "dataList[id=60].content": {
+      "pl": "Dziwne. Wszystkie głowy rodu Hongyuan, jakie dotąd widziałam i słyszałam, bez wahania podawały takie dzieje i liczby…",
+      "kr_sha256": "6a22d19e37ab0cd0c50fb53d7593de95a2aaf9c03024c7e489998cf79ed3c7b9",
+      "en_sha256": "7c08d2f6bd8a14d9569145b7cbab1824ec8d1c3377eec23547b25cb1f78e31ee"
+    },
+    "dataList[id=61].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=62].content": {
+      "pl": "Jia Yuanchun najwyraźniej też o tym wiedziała.",
+      "kr_sha256": "b477b46e3b7422c3429c95efff492639ad0224d5ca26738190f907701bba2315",
+      "en_sha256": "bff1bbdb6cdc1eeac6e3b407b27e216fed029584fb6de1689d815c049047acd5"
+    },
+    "dataList[id=63].content": {
+      "pl": "Wiedziała, że dotychczasowe głowy rodu otrzymywały ogrom informacji od Nieśmiertelnego Robaka… albo czegoś mu równego.",
+      "kr_sha256": "7d74dc7729cb20db4ea82d881c44fdfe5d8b33fa5b707a5f23b1c0ee8ac637d6",
+      "en_sha256": "3afa201390a046a33baf89ec957c5da12d3f7c5542b8fdd25cdfd02d754fda82"
+    },
+    "dataList[id=64].content": {
+      "pl": "Atakować Xichun, pierwszą głowę rodu bez Robaka, dobierając tylko to, czego ona nie może wiedzieć…",
+      "kr_sha256": "4c09618bcc8d0188c5edc30687df049489e74170fa70fba11cb63d8917c55763",
+      "en_sha256": "73852ae30b9839dedc2023339e6b46a735485ffb301c2dae5692f45efe1d0aea"
+    },
+    "dataList[id=65].content": {
+      "pl": "Godność Jia Mu jest wysoka i wymaga powagi. Jak powierzyć rządy komuś, kto nie ma nawet podstawowego przygotowania?",
+      "kr_sha256": "07e165d1ea2b35f05e6be3d77e3f6e5a2dd2650e769a3141f637e7b965ad4dec",
+      "en_sha256": "21d3f8105403179620720e0bf08af7ed498c7630802a0957c5c1af6005bf4d73"
+    },
+    "dataList[id=66].content": {
+      "pl": "Jeśli tak dalej pójdzie… nie pozostanie nam nic innego, jak skorzystać z wotum nieufności.",
+      "kr_sha256": "3c6ef68106f4033f1d46cb90f46775d5e86961be232bac8bafe160379e87d291",
+      "en_sha256": "569033812ea07361b224d20bbbe19b73160e2652fab67df3ca9a21216eed263f"
+    },
+    "dataList[id=67].content": {
+      "pl": "<Wotum nieufności?>",
+      "kr_sha256": "25cf65666376919d5e449efe58a21ba31a037890390dc7f8369e18664e5f4d1a",
+      "en_sha256": "b1d7b5779283a136244a072e309c01813cef979ce42b277d1596f5e3e30b5669"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Prawo osób zaangażowanych w politykę do uchwalenia odwołania przywódcy.",
+      "kr_sha256": "a7e95dd52fdcebf8b0220a7784b6e62424571cd4b723125374b7985582b0337a",
+      "en_sha256": "dafe360ba52fc102aac84029813fe1a635c20b416881761d08092995b894256a"
+    },
+    "dataList[id=69].content": {
+      "pl": "…Jak się zdaje, chodzi im o to, żeby pożreć stanowisko Xichun.",
+      "kr_sha256": "7ce75010563f0f8168f6b01cbe27a4318c79297db4130a34cd08a31ca5f0ef7a",
+      "en_sha256": "cd76e80b7a4ee6a05e9651851fe236ae70c481f063b5b75701579e11c563d5a2"
+    },
+    "dataList[id=6].content": {
+      "pl": "Głowy rodów, które zaszczyciły dzisiejsze posiedzenie zwyczajne… szanowni pełnomocnicy… członkowie rodów, a także…",
+      "kr_sha256": "c4d9fc68c2246445a52952c844eefc1ef47b033c7fe16bfbac11f021855c0e79",
+      "en_sha256": "4290d0f15fc3162ccbbfbe6419f5fd61b171fdc133978476853eca212a97f468"
+    },
+    "dataList[id=70].content": {
+      "pl": "…Wyszło dokładnie tak, jak chciała Jia Yuanchun. Nieudolna głowa rodu, chwiejna władza. Całkowity brak zaufania zarządu H Corp.",
+      "kr_sha256": "f1670d4013c0aa1ab405d76a125d48ecf2ee676e3846b02334a86e9085889581",
+      "en_sha256": "9a05af9d62f0d86a295ad5ccb9450f98f0247c71c8e175e674544e1d2631b66c"
+    },
+    "dataList[id=71].content": {
+      "pl": "Niby nic z tego nie łapię… ale widzę, że i ją, i nas mają w dupie.",
+      "kr_sha256": "8918e051a0047bc2e14b161f8d9fa3051996fb1bca184528b884cf2a2d0d486f",
+      "en_sha256": "ad6793e488794c22f00d7d7f641af36d6e6b09b2047402f09905692625672d46"
+    },
+    "dataList[id=72].content": {
+      "pl": "Takie gnoje, co tylko liczby przerzucają i wszystko kalkulują, wywalają cię za płot, jak tylko przestaniesz im być potrzebny… tsk.",
+      "kr_sha256": "136f871ed235be91d98664319f5c3d260a00b360e0b15504d58c61195f406baa",
+      "en_sha256": "1f195491937f503582ab37da631fb57d166b1f4048380c2e724c4d605c67c04b"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Wszyscy czujemy to samo, więc przestań wreszcie machać nogą i posiedź spokojnie. Musisz tak wszystkim pokazywać, że jesteś wściekły…?",
+      "kr_sha256": "0312a0f41cc14f6fbd10da911c4784aa2e0dc854bb33ce45738b1c024378b548",
+      "en_sha256": "efe67c5cd82b8b5b00d12b5556f6efa2cf08c727b318235b7524fef568455b32"
+    },
+    "dataList[id=74].content": {
+      "pl": "Właśnie tak się powstrzymuję…",
+      "kr_sha256": "be6116ba323099f633a552c01178df3370cc7deb89cded946d1125102648bcac",
+      "en_sha256": "0164266b609cc409bb18ba062588e58e1e0bcae1decf7f6ade224bae6982babb"
+    },
+    "dataList[id=75].content": {
+      "pl": "W H Corp. ogłoszenie wotum nieufności jednomyślnie przez zarząd częściowo ogranicza uprawnienia głowy rodu. Może zostać głową rodu tylko z nazwy.",
+      "kr_sha256": "2b3a5ddb6a3c2a2b5ce34290a81d111c15be94ad9c4e762a508e006f08d54381",
+      "en_sha256": "73f9ab44dc75481f32fc5ea6f2af9d805d374171ac25be3f871d6ae11d462f23"
+    },
+    "dataList[id=76].content": {
+      "pl": "Czyli mówią okrężną drogą, że jak im się nie spodoba, to ją wyrzucą…",
+      "kr_sha256": "4f84c85ea6d4128e95bd487c0fecfbd3c4f9e8c13b92b6e60e7ff52d4c6961ad",
+      "en_sha256": "6bcddd2f838c313469fd084723162b93e7c6e42c962727fe609c9a67505a25b0"
+    },
+    "dataList[id=77].content": {
+      "pl": "Przystępujemy do uchwały.",
+      "kr_sha256": "5024660feb579e922da1f96ea3cc55578407e01a7cbdca11c9678ebbfa060a90",
+      "en_sha256": "03294e9247954234a79020fdd738ba171ea0bce78af5b6361e09ab79a6ac98ad"
+    },
+    "dataList[id=78].content": {
+      "pl": "Czy ktoś zgłasza sprzeciw wobec wniosku o wotum nieufności dla głowy rodu Jia Xichun?",
+      "kr_sha256": "184bde6b04e2fd8a9b1dc15d1ac8faf088f5d6446b8ace1835a10daf337b0e81",
+      "en_sha256": "f4497d3bea53856943ac1cabb2e9a33758d4ebf9fe337df4cd495e6b627862ee"
+    },
+    "dataList[id=79].content": {
+      "pl": "Z-zaraz, proszę zaczekać. Wotum nieufności tak po prostu…",
+      "kr_sha256": "3fd8b4d03bb2ed1419c4e37dae59e0ffb4986eff88bf531f8d3e590200b6b0cb",
+      "en_sha256": "2034b72d9b92bad1e38b21225d149b09005ef4fa5f934fbf107aee102ede1778"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jia Yuanchun skinęła lekko głową w stronę naszej zakłopotanej gromadki.",
+      "kr_sha256": "098bb1a3f717c142e9f553249b7c3ddedd45abff32e9ab8d1bf9fa0220d33392",
+      "en_sha256": "6cc32285dc51abcb0d9ac6f403cafd7b329886ad680b85d6b0cf328632b55e45"
+    },
+    "dataList[id=80].content": {
+      "pl": "…Ród Shi nie zgłasza sprzeciwu.",
+      "kr_sha256": "77a773128ec53896fe4fc72d6a4c873def755b751ff17a343f02c069247b5b06",
+      "en_sha256": "593d7c8466bf5a0e0564eea7b4064709c88dde12d36dc43021ab22855f2e1201"
+    },
+    "dataList[id=81].content": {
+      "pl": "…Przyjmijmy, że ród Wang też nie zgłasza.",
+      "kr_sha256": "31de3e87c48c7dc036589dbd03eded777f073c04ba67ec068d1f37f876d05212",
+      "en_sha256": "af2fd0c15e5c4b68802ec273cb207eb74dbb0bb714fdacc64bab97c1a6873bc6"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ród Xue również.",
+      "kr_sha256": "360a0b525d18e19c0ae38b3035d9fcb0242c635665245e45ed26f7d42f5b5ed3",
+      "en_sha256": "e6b01ea4c0dfa59911395b06eec9270e844f54f5a13fcf057f0b50d9995cbb35"
+    },
+    "dataList[id=83].content": {
+      "pl": "Nawet jeśli dawne głowy rodów aresztowano, czy coś się zmieniło? Twarze tylko odmłodniały, a powtarzają te same dawne racje.",
+      "kr_sha256": "07257eaad64f4c82cbfc8433115bbc89f16e9806c18f26e6ccf005a0c0af92f4",
+      "en_sha256": "6c8910e366cab612fec241c9ca73a8fd8933a84e28e1a477760f4ea1c01051c6"
+    },
+    "dataList[id=84].content": {
+      "pl": "Nowe głowy rodów, tak samo niechętne do współpracy jak dawniej. Sala obrad, w której każdy patrzy tylko na Jia Yuanchun.",
+      "kr_sha256": "7779f1ac63255840ede07638d77bf823e961307ac71d6f85311ba3cfd4245f7f",
+      "en_sha256": "fec37775b6e60a0383141a153d28301b39ce5854a1b6281f7e61cfa0e72ae144"
+    },
+    "dataList[id=85].content": {
+      "pl": "Nic nowego.",
+      "kr_sha256": "5bb016bb05030d227a5c5b3711799ea5c2d0fb19c24c17d9e4e2590eb788380a",
+      "en_sha256": "e9f629567cfcbdfb82cc29ff44943d1fd9bf069f6ab9e2627e4754aefd963a68"
+    },
+    "dataList[id=86].content": {
+      "pl": "I, jak łatwo się domyślić… nie tylko Heathcliff nie mógł opanować gniewu.",
+      "kr_sha256": "21b0a5374ff6c5cd3a53f9bacd8d656be445331a20b8459e2a07490f6f0c9c7d",
+      "en_sha256": "a22a9a42ec40984d9ac8ea1cd5097ec15efa09d12f0de4d1ad7c22800cee70c1"
+    },
+    "dataList[id=87].content": {
+      "pl": "…Zbyt to dojmujące, by jeno siedzieć i patrzeć.",
+      "kr_sha256": "8077451ed479a7510d4f3414e5c66d74600e90a9e0ae343b148c66b2d6c22128",
+      "en_sha256": "036750830e796ba720af7274b7cb27aa788554a87e81a5ee5f411b87f8519f80"
+    },
+    "dataList[id=88].content": {
+      "pl": "Pani Don Quixote też tak uważa, prawda? Pani Xichun jest tu, na miejscu, a oni nawet jej porządnie nie wysłuchali…",
+      "kr_sha256": "e74c445febf32b049984c9f8a8651203eb47308f3d25a57ffdc3eafa1699f8d6",
+      "en_sha256": "1bb78f643f219a8b0fd6e5c75976abac03f602e929a4153578359e74474738ec"
+    },
+    "dataList[id=89].content": {
+      "pl": "…Hm, nie możemy tego tak zostawić, nieprawdaż?",
+      "kr_sha256": "9cf47906440a9798dac2f102b7f40a9f0dbc01a8e1d010eadabd7131dc23372f",
+      "en_sha256": "fce51ee0f7b2354a82568a5098a387d445d786c9d89e3bda96875fe0497d4c35"
+    },
+    "dataList[id=8].content": {
+      "pl": "…goście Xichun, których pobyt w naszej… H Corp. przeciąga się bez widoków na koniec.",
+      "kr_sha256": "fe3b4bca998816374fc6f6f91ab2da6c8c5ed5b603cf81f221b1496a665d3100",
+      "en_sha256": "86bb2a2b6043fbc51c618e1f21b4ddb7806ac4bafaf0efdbd2a3b08a429effc1"
+    },
+    "dataList[id=90].content": {
+      "pl": "Czyli… myślimy z panią tak samo.",
+      "kr_sha256": "bce280f08be6e89aaebf47795dc465a5b1be41e749837c9d70483b73e9165329",
+      "en_sha256": "b26fa0b847587a4bbc8a331346b4a7d5156c3cb6190691e0e38e1195cbdbbe60"
+    },
+    "dataList[id=91].content": {
+      "pl": "J-ja też nie mogę ciągle się wahać i nie zabierać głosu… Tym razem razem z panią zdobędę się na odwagę…",
+      "kr_sha256": "46b532f61628acab60cef48bfa2d83a4d544feec6a07b3f90a2e03b594fd30c6",
+      "en_sha256": "2049bbbb2fa4a4f943466cdde15ea9a1465cace8b5948897ea6c99b4c6291e48"
+    },
+    "dataList[id=92].content": {
+      "pl": "Zrobimy to razem… dobrze?",
+      "kr_sha256": "50f827be1f1e82b7bd53a7439c412986e8832fb2b35be6a463106e7e5e541e01",
+      "en_sha256": "8b49f6465d5f2570be74c3f611becb11c39d1fa1d240bd4e1de5b496ec1a7774"
+    },
+    "dataList[id=93].content": {
+      "pl": "Zgoda… niechaj tak będzie!",
+      "kr_sha256": "43532754eb3392786b5e12405cad1a6c2c12f4c459e687b764428794d6065813",
+      "en_sha256": "b21ac1facef6c11d1991021f73469bf89f50c8d7e97444ce4edc4c8a45201233"
+    },
+    "dataList[id=94].content": {
+      "pl": "To… na trzy… razem.",
+      "kr_sha256": "b228ce1e0bc2f086cb59b6c4ae0bb91bb6a454dac5f4b018ab1cfee788f1aa27",
+      "en_sha256": "1640b29de291ef324a7fc083cbfc185dcd06a66ae28713b2d7a5dc72eddfff26"
+    },
+    "dataList[id=95].content": {
+      "pl": "Jeśli nie ma więcej sprzeciwów…",
+      "kr_sha256": "b4b52d7bebbcef8fe276d36636f9baa3ecf353f7a268bec5a8067c689d7adbe0",
+      "en_sha256": "7dd2980c45e06ce57e77f7a1cc0b11fce460d5f39f911f738cccb339acc766b8"
+    },
+    "dataList[id=96].content": {
+      "pl": "Raz… dwa…",
+      "kr_sha256": "6f1d003be66da1b9c1f2e08d03d83a87b0a4724ef36bba950ca638309a1bdab2",
+      "en_sha256": "ff9a464fbda6fd347b7a22e0aa6c431e0cbaaf88849e124e158753a362dd7794"
+    },
+    "dataList[id=97].content": {
+      "pl": "za miesiąc głosowanie nad uchwałą…",
+      "kr_sha256": "56f3cb3db848a85d0e608c60279b3b0ecc3efa745bb9f8c857f478322f186896",
+      "en_sha256": "3faa4cee0920f666e9776a12d84db8cd5f4b1c0d3f22e9ad16a20713ed9d9725"
+    },
+    "dataList[id=98].content": {
+      "pl": "Trzy…!",
+      "kr_sha256": "6dd32183b37b4abf3d4003d50542af43f465124ba825c4da3b65aab63237164c",
+      "en_sha256": "467ff7e930cd8667c0975f4e32070bff1be9cee5c5e30a55fc44460d7612fb73"
+    },
+    "dataList[id=99].content": {
+      "pl": "Ja… s-sprze… SPRZECIW!!!",
+      "kr_sha256": "137c34ee250912b9a4e1a8c76cbd82d6d91ae62873cddcf3a546ddb85f463fd3",
+      "en_sha256": "824ee85fe867e275b1ee31b769f71d65aa4261fc68fe4224669111708f653498"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Jak się dobrze zastanowić, ona też przyjechała z Q Corp. Gość gościowi tak dogryza?",
+      "kr_sha256": "aad0ccf7c18a0dd7c510267b36168e1972b303942acbe50279da2dc1c48c62dc",
+      "en_sha256": "ae9c6f63c9c9b360ddfda051a2b367d1fcde7d1d938331efd289b043f5148fbb"
+    }
+  }
+}

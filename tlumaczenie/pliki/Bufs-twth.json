@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=IndexPrescriptEnemy_2].desc": {
-      "pl": "Ty lub sojusznik oszołomiasz albo zabijasz losowego Grzesznika.\n\n- Na początku tury, przy 6–8 Łaskach Nakazu\n- Maksymalna Łaska Nakazu osiągalna tym Nakazem: 9",
+      "pl": "Ty lub sojusznik przełamujesz albo zabijasz losowego Grzesznika.\n\n- Na początku tury, przy 6–8 Łaskach Nakazu\n- Maksymalna Łaska Nakazu osiągalna tym Nakazem: 9",
       "kr_sha256": "560226219321123393dba230c04c4ff302c623fd760205dd5fa9ab1da05030bb",
       "en_sha256": "9db37a161a482f8b4b9a4ae3e326afd8838bf54a703f15d94334b2971b5ade30",
       "origin": "ai"

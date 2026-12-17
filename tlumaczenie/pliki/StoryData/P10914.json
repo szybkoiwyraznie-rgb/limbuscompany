@@ -1,9 +1,774 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Teraz tylko gwiazdka na czubek choinki i…",
+      "kr_sha256": "c9044620d7bf91cc3aba08409cc1c8bfb5721e948b70517cbb254e780e7bea7b",
+      "en_sha256": "ef6852bde63282a96a8e9e1e0bd3f860d1f97b63363efb29d219fac3cd035369"
+    },
+    "dataList[id=100].content": {
+      "pl": "Dzwoneczków i kolęd też nie zabrakło.",
+      "kr_sha256": "af5424a00fd288ec186d993df6f08322b819de2bde2c8e44ac1928b762b5ea9e",
+      "en_sha256": "688ce9a999ace5d3f9bb4e46b96de200c17c42ebe3aee23e585d6bd9028063dc"
+    },
+    "dataList[id=101].content": {
+      "pl": "Prezent… dostaliśmy od Komendanta.",
+      "kr_sha256": "a42b1e1e4072b161b19e392dc901b38127be0fa174338275edeb6e1c1ffcbbbb",
+      "en_sha256": "64c37a3eb3433ba201fb79b8a047ee9271ed4199045806ceecdc73a83439f4fd"
+    },
+    "dataList[id=102].content": {
+      "pl": "No. Niech będzie. Taki prezent to też prezent.",
+      "kr_sha256": "6b5ebe07ea3c045e7cc8ce787b55a3b10ef8e9f0df1204763cb390d31fb6b9a8",
+      "en_sha256": "b9906d3342c2b6d866adc4add70765701ec13d57e770b563295f90e490e94434"
+    },
+    "dataList[id=103].content": {
+      "pl": "Ha, ha… Święta. Są Święta.",
+      "kr_sha256": "a54c909afb3d6a1199798811976aa098cf7bc3f723336ad10b843d12f4177935",
+      "en_sha256": "0fe25e92229adb1d88ab570a7a9a5380f66ae0f1b56fcb9fd4a9e44747637555"
+    },
+    "dataList[id=104].content": {
+      "pl": "Brakuje tylko gwiazdki na choinkę.",
+      "kr_sha256": "a06bb1a0e5c6c63a2eab8b98658803ea557d7c0066ae993d9c20b936a14a7a34",
+      "en_sha256": "329e5d8c863287cabcd45897980f9eed0ea4c0cf42b4ebb262fafe336fd47cb0"
+    },
+    "dataList[id=105].content": {
+      "pl": "Ach… no tak. Gwiazdka… hm… hmm…",
+      "kr_sha256": "7665107689700cf973a9d0226ac0a5da5d58e213fe2ac095ad258c98852da6f1",
+      "en_sha256": "a9245874199ad42388f8bc5968371d093eac78e6650510b630936c1e5586728b"
+    },
+    "dataList[id=106].content": {
+      "pl": "Ach! Zbieram fale mózgowe w nerwowym porożu… i proszę bardzo~",
+      "kr_sha256": "0796b162e057d7d1b407595678f0e592796508f0f7444d6a29945d979ca9fa01",
+      "en_sha256": "c320d5fa502aa29f81816cf3adc9dc0e2b28f02211ce0be485bc78b2bdb0522e"
+    },
+    "dataList[id=107].content": {
+      "pl": "Mamy i gwiazdkę~",
+      "kr_sha256": "b438d29b228935352c53344b7a7439f351789c3d3f52ec921c06f1c2dfdde571",
+      "en_sha256": "8a5f3b0414e6d8c0fa886347f30e05819afbbb0359fd67f7ac10560ffed239cd"
+    },
+    "dataList[id=108].content": {
+      "pl": "Weź, nie wygłupiaj się, to niebezpieczne… Hę?",
+      "kr_sha256": "2d19e4ba46a03161e98c00034caaedfe7ebea05b4e5bd19586674007243e52d8",
+      "en_sha256": "488dc87a6ebe5e359dd077c19decd45fa02b7406e1b2ed2bcf1f2ba31a491341"
+    },
+    "dataList[id=109].content": {
+      "pl": "Może przez świąteczną euforię, a może dlatego, że ta pułapka była tak przebiegła.",
+      "kr_sha256": "bfdd69e65ed69595083fdee529c86bb9cf26a8a27cd34575bb50de44fca24ef8",
+      "en_sha256": "a856ff589bacc6469c913a3bb49af6bfd2c01b066e126820f4b2eda35d6f93cd"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ale miało być tylko małe przyjęcie wieczorem, nie? Po co tego aż tyle…",
+      "kr_sha256": "fa5b43da9580e389cdd4991af40c2839697e3696f36c00a92b0d9b754ee1168c",
+      "en_sha256": "99eae3a7f44b2565249fe423bf554b53b73e1cce7d8cb27b9bd9225bee1d05a6"
+    },
+    "dataList[id=110].content": {
+      "pl": "Isia miała rację: w Mieście nie ma łatwej roboty za duże pieniądze.",
+      "kr_sha256": "09fb23fa5add83ea636dafc03e98aa9ff8a30a1204377c4d935e8564bb2d7285",
+      "en_sha256": "36b0f90433a28a227f7864616cad19b6e6599ed23a72fd359d8d5114e8dbd70a"
+    },
+    "dataList[id=111].content": {
+      "pl": "Trzeba było od razu się zorientować, że coś tu nie gra.",
+      "kr_sha256": "01b371879a91f39297af9efce0124c9d65ce1fecc4ef8f85a4aeeed420929ea2",
+      "en_sha256": "8456f56f89ed88a2f18e8b2dd11f8b754017af5ffcfec071845b52cbf139c4eb"
+    },
+    "dataList[id=112].content": {
+      "pl": "Chwila, tych żołnierzy jest za dużo.",
+      "kr_sha256": "8fb2d7903eb393f37382bb3c6610e6057143cad28aabdc5bd82540e03e26b08c",
+      "en_sha256": "30a208539de0b702604176d8c3a1359bc29b72d75098274434b33759766fa717"
+    },
+    "dataList[id=113].content": {
+      "pl": "Uzbrojonych było chyba dziesięć razy więcej, niż nam przekazano, do tego zabezpieczenia, jakich nigdy nie widziałam.",
+      "kr_sha256": "2de2e44216226a108e006bfe0cb9b3b0a86f52ed13d34117fd159d1c1ca4fc10",
+      "en_sha256": "64d7a254d6b446f606dd94112b81aa79a6970a15b23597e83d04de595d8df95a"
+    },
+    "dataList[id=114].content": {
+      "pl": "Wkrótce skondensowane fale, nie rozróżniając swoich i obcych, zaczęły na oślep szarpać wnętrze laboratorium.",
+      "kr_sha256": "f28a8fc1c398e40de73243e7be3620b154ba324df73e1b84d2aa675c38247ddf",
+      "en_sha256": "ff41da6357c2dde2e08576c9badb12d6b140f84d8d44d3804a264d5f78bbfa77"
+    },
+    "dataList[id=115].content": {
+      "pl": "…Co to ma być?",
+      "kr_sha256": "d96b6e7ce4fe9303ca85b1a5c5b4307542da5d95a68a5d1fc89a84f8e8e3b707",
+      "en_sha256": "97efa3bd43f507c335a0763801e17a421bcad0d54d2a5d29270125b66f2c295d"
+    },
+    "dataList[id=116].content": {
+      "pl": "Przecież chociaż ten jeden dzień w Święta… można przeżyć szczęśliwie.",
+      "kr_sha256": "af3a55b58d6619b1c970184e16efb7e1f6bf40f0d8d0d442f6ce8498f7f768c6",
+      "en_sha256": "499f8e6f12296ba6ce5e2acde639acc3d7ba9ff87b83ee7b9bf03589a9e108c5"
+    },
+    "dataList[id=117].content": {
+      "pl": "Okropnie splątane kolędy i krzyki kłują w uszy.",
+      "kr_sha256": "ef1228f848d43d76b4bedea32f10fec67113a7772d31c0aed9cf7facf69c3242",
+      "en_sha256": "4a24e3ee2a1f36d6814ca90ea13c31b299bd7689008870c2261cca5535c85b4a"
+    },
+    "dataList[id=118].content": {
+      "pl": "Czerwone i zielone lampki migają bez przerwy.",
+      "kr_sha256": "32a6575a1afd06f816152c27adf15f4e802c5c5767b576540c28ae84c10f781a",
+      "en_sha256": "d5571ee44773e4674402750865d52369972622052b17093c7876a089985242bc"
+    },
+    "dataList[id=119].content": {
+      "pl": "Dookoła nie słychać już dzwoneczków.",
+      "kr_sha256": "5130b6b2cf16a98305f60058c934583238ad17101689710a366f705c1a9215d3",
+      "en_sha256": "9995bc38ad97ade6eaee18786a5d07423f680d362b141e00d5157d2195625d3e"
+    },
+    "dataList[id=11].content": {
+      "pl": "Przecież są Święta~",
+      "kr_sha256": "deba310f2e469cfbdf0ecc192b6209d626bc000add74f24cb7c66dd12623f508",
+      "en_sha256": "9b5346f41ae545f4bf393163d937c688811dc1f375a24317a569ed55dc9a010b"
+    },
+    "dataList[id=120].content": {
+      "pl": "Zostało tylko migające światło i… nadciągający…",
+      "kr_sha256": "7abe565ca8c03c1b7c5589a73ceccd27d24b09c351b909fdff56c1b33b4ad63f",
+      "en_sha256": "05d765e203497d6d7e983596dea8b48c86b658b0c02e01992c4b18bf0a1e7b5b"
+    },
+    "dataList[id=121].content": {
+      "pl": "Aaach… zejdź… czemu ta cholerna ozdoba nie chce się zerwać… Boli, mówię, że boli!",
+      "kr_sha256": "6be7f78aa041f777f22f57a4e343ce297ddd35b068bc311a79a5659b22263c76",
+      "en_sha256": "3dd9857ede94dff2c096772a4f0ac2939a6ba6a8ba129458ba3decbc465caf56"
+    },
+    "dataList[id=122].content": {
+      "pl": "Kkhhh… złaź…",
+      "kr_sha256": "b0c983c6f71a24d63d8e3095d31ee53b4f421be83f01a568d7071900b1e0babc",
+      "en_sha256": "0c3b8128cf5ccb4bf3e4322701271ce015d59fe97063a72b8c22486a20ef947a"
+    },
+    "dataList[id=123].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=124].content": {
+      "pl": "…Ach.",
+      "kr_sha256": "69a52d6452685e9d4a2590df9b0cd4f074465a5a8e6e347d0b4bc10652bfd80a",
+      "en_sha256": "8b271aeb94dcb67efe4d0035b6c198d802131868a587e888e52dfe3db8036372"
+    },
+    "dataList[id=125].content": {
+      "pl": "Kiedy znów oprzytomniałam, zobaczyłam tylko Ishmael, która już na wpół oszalała.",
+      "kr_sha256": "6c7f036bdcd90c8dfe70b885d0da1e51d937c1f4f371907d0eaec08006f23d93",
+      "en_sha256": "93383686adacf4cd09d137a51858f6b96771b102eb92a224f842cca71ca0d62a"
+    },
+    "dataList[id=126].content": {
+      "pl": "A reszta Reniferów?",
+      "kr_sha256": "10833d63ff694feb4b26840f887f17fd408a4919548af554e3a4a2899cb2ff96",
+      "en_sha256": "7a82e2272e473b2d3eeffea719ee178feaa43bf1ead9f653faf49575340c7a6c"
+    },
+    "dataList[id=127].content": {
+      "pl": "Ha, ha… Czemu pytasz o to mnie?",
+      "kr_sha256": "08914fcfbd572b902e739d378523bf6f6a5ecbc0f6a4381aa0e881f7ef1012ac",
+      "en_sha256": "20437089f6205212958d8c5c3be38b295fc2a6cf05542b9b59ee7a0219a33a13"
+    },
+    "dataList[id=128].content": {
+      "pl": "Wiadomo, khe… wszyscy… zdechli. I jeszcze zadanie… nie… nieudane, khhh…",
+      "kr_sha256": "b6527db94289de514c036d673d50318670f8fafb86b31a8ba264e1447fed955c",
+      "en_sha256": "17367fa53fcf64c8af2091f6299cfba55d5d2b7ec5ccaa4a2914b6bd4bb8ae50"
+    },
+    "dataList[id=129].content": {
+      "pl": "Wewnętrzne dane zabrały biura Fikserów, które przyszły po nas.",
+      "kr_sha256": "04cf33835e517c6902fb6c90bb966a63851d5307d4215b33d83c807a2a462ec1",
+      "en_sha256": "f0bc486e57bb3d6fffe10d3b157a0ae95cc3656dea7fb48ae0fbd67b863858fa"
+    },
+    "dataList[id=12].content": {
+      "pl": "Indyk już siedzi w przyspieszającym piekarniku od T Corp., a świątecznych świeczek porozstawiałam całe mnóstwo.",
+      "kr_sha256": "473d5e3d8d2910be593bcb4a921f06f4937cf37adea92da7a6c54a93c3eee2ec",
+      "en_sha256": "46eb4797b2ed6405268a71512071c5b8ea01cd8c70dae08f9cd518b69c757459"
+    },
+    "dataList[id=130].content": {
+      "pl": "Stępione słowa znów stają się ostre.",
+      "kr_sha256": "b9e2290b5258ca891afb83d38dffcf618cbc6fa873aa613e43d79d95ea56cfbb",
+      "en_sha256": "c75c90828426ad23c7685b9fb197affba26cd9b1e67e30588a4cbda37b761a04"
+    },
+    "dataList[id=131].content": {
+      "pl": "Witał mnie tylko makabryczny widok po rzezi.",
+      "kr_sha256": "2f8acfc889fb6ec3688c2a18f2054d42701be65ad336bf729cbcd5d6d7030a72",
+      "en_sha256": "1f722b13a66dfff0174bf70d6d4c1bcf9d176850ee50fcea87b848a9c5eae0d8"
+    },
+    "dataList[id=132].content": {
+      "pl": "Nie trzeba nawet patrzeć na zegarek: Święta pewnie już się skończyły.",
+      "kr_sha256": "a988c27fe355163fefbb162bf0e14c4e283af0870b8d46143b74d837973964fb",
+      "en_sha256": "6b24ce423719327c7aac5dd3060763df71fbd8a8ca780f124614f98882052201"
+    },
+    "dataList[id=133].content": {
+      "pl": "Wtedy między kolędami usłyszałam znajomy trzask krótkofalówki.",
+      "kr_sha256": "0bb93c92f0dd071b65b96ce3454b0ee5a25ec6882ab1883cb3da1588381e6f9c",
+      "en_sha256": "a3760f0d1e68f6e0018b69ddfd5ba0b4a802c863717fc74e6e62d2d6219a03e0"
+    },
+    "dataList[id=134].content": {
+      "pl": "Komendant?",
+      "kr_sha256": "4c60f1ef32623b8f1e7b3086a9932b65d8890d666467f0292ab741d85b2b433c",
+      "en_sha256": "0f7750257b1059d7b9b31d9410051bda241c59166842236bbc7e8bddbba2e37d"
+    },
+    "dataList[id=135].content": {
+      "pl": "Wreszcie mam łączność.",
+      "kr_sha256": "8d28d10de8e75d128ed007db0ac130ec6599f368eafde51c2a32c8b51f880111",
+      "en_sha256": "c467cd167cf20ee25484bf4b2d53ed208234fdefeb8435ffefc0a29fe2a4ce67"
+    },
+    "dataList[id=136].content": {
+      "pl": "Co z zadaniem?",
+      "kr_sha256": "913c359dbe8f4370c471b4b4a9d5baa642f5f0265d97c8f2a90f576587a4af83",
+      "en_sha256": "f8f18cff81470fc3e07dea3df2bf4bb6ba43487792fe566ac03c02529969ecca"
+    },
+    "dataList[id=137].content": {
+      "pl": "N-nie udało się. Wbrew temu, co pan mówił, było ich za dużo…",
+      "kr_sha256": "913b03c780e33ab39519fc9dbda8c566884c680bcc15cc76c28cab1aa53473cf",
+      "en_sha256": "03ee3f4db6fc00cfe295e7f3ad23cbdb6c395571003084e1f0cba4968984189e"
+    },
+    "dataList[id=138].content": {
+      "pl": "…A więc nie zdołaliście rozpakować prezentu.",
+      "kr_sha256": "67a37b95f200970b9fa7bead9046a89a96779380437a8710029141090615183f",
+      "en_sha256": "be45d2b587a882d0e2c360835fb99265d591a94b1a727b55e888510294178a83"
+    },
+    "dataList[id=139].content": {
+      "pl": "Zaraz zjawią się u was Kruki.",
+      "kr_sha256": "108fd26bded4965eb8afed4fd0f1714a60c35bc84981636fc1a607292f64aee4",
+      "en_sha256": "08ac221529d09507ac1c40797daa86c1874c046337d86a4f0e13a4b37207a859"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ostre słowa, którymi zwykle dźgamy się nawzajem, tępieją.",
+      "kr_sha256": "bb145d15ae2fc955f3d474ecbca65361e9cfba368e9aaf6db23f643a420f1536",
+      "en_sha256": "e1b982b25b94522a1d0dcc81f9cdb3920cb9d2f65975cf2a8b65b7c16218fce8"
+    },
+    "dataList[id=140].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=141].content": {
+      "pl": "Za jedno nieudane zadanie… chcecie nas wszystkich zutylizować?",
+      "kr_sha256": "3891040e11544f303c405b2993f1012c6561a03a64dadbd6e9ef2c8ce90026a3",
+      "en_sha256": "c9d7f16d030c1d6e7bc0a99a7720d540aa644e9659adbada38bc14dd15ca91c4"
+    },
+    "dataList[id=142].content": {
+      "pl": "…Tak. Obecny Zespół Reniferów 4. Stada nie jest już potrzebny R Corp.",
+      "kr_sha256": "7ef1ecc3edbd614dab8916674b111d2f817f3d6deaa2cf3703a4b4eb711566db",
+      "en_sha256": "d2ce46fe6c4fbbaa345d310949f21382cfc5e384338da5e60f8669396deb4918"
+    },
+    "dataList[id=143].content": {
+      "pl": "Taki rozkaz wydał Naczelny Komendant. Nic się już nie zmieni.",
+      "kr_sha256": "2cfa6a78d3ceaec3197f5645a2a1a87755ee8db4dfcc0154f6731a63b09829ea",
+      "en_sha256": "f8bb14a770fd421cba918ad4468e244c3e8f268b2e168690b8f728fa98dc107a"
+    },
+    "dataList[id=144].content": {
+      "pl": "Na koniec: chcesz coś powiedzieć?",
+      "kr_sha256": "8cbbcc4378bb00cee5f84bc11b46cb8bbe4df0145a17dbb56390195187a130fb",
+      "en_sha256": "1535610616dedbd461cee81497099b5c8950576b6bec4bcf58ae5aea5ed6bffa"
+    },
+    "dataList[id=145].content": {
+      "pl": "Chciałabym powiedzieć wiele.",
+      "kr_sha256": "fa5f1484d5c56b07d9df16c7d044e652a8bb50f62c7dbcd7b3b021a2907ad43f",
+      "en_sha256": "f3420c00369f5a3a1d7a81924a25078709fb7cc0c1def37411cc8d0077ecf92a"
+    },
+    "dataList[id=146].content": {
+      "pl": "Jestem tak wściekła, że miałabym ochotę od razu sypać przekleństwami, i chciałabym wykrzyczeć, jakie to niesprawiedliwe, że akurat my.",
+      "kr_sha256": "1f244678f0387a10e48523bf3422a1d985c27b14c3252943f7b2da2baff86719",
+      "en_sha256": "eab548ec5cf49377a06e614859b4302ad47393e361403a74ee8dc86c1632ae47"
+    },
+    "dataList[id=147].content": {
+      "pl": "A jednak… to, co naprawdę chcę powiedzieć, jest czymś innym.",
+      "kr_sha256": "6c40ca52e3a50c3c8781afdba72890a2a15f5e6a456b579ae5695e4349b384d7",
+      "en_sha256": "014eeb7e3e78770f0d833204562e15aee2e89389644c563bf780c4153b6584ea"
+    },
+    "dataList[id=148].content": {
+      "pl": "I czuję, że jak tego nie powiem, nie wytrzymam.",
+      "kr_sha256": "c67c9951e5bbe88a33d5a6156bb7a624bf001a884010c20dd2c7d16121e41772",
+      "en_sha256": "1fcf747a3acf13b7a87b9ce777fd7b23628c87a8ce8f62a790c132143b42853a"
+    },
+    "dataList[id=149].content": {
+      "pl": "Wsypałam do ust wszystkie tabletki od bólu głowy, które oszczędzałam, żeby móc wypić wino, i powiedziałam to, czego nie zdążyłam.",
+      "kr_sha256": "4699a9f2de3bf0cc081d3b10e57c9016a222ccfa50b55498714d87613df1983d",
+      "en_sha256": "a323bd15e2c765f8e0d8c96b399c00d55ac551fea1ba0b92aa1f964ce1e14a43"
+    },
+    "dataList[id=14].content": {
+      "pl": "Niezwykły i wyjątkowy czas, w którym choć nieporadnie otulamy się czymś tak obcym jak spokój ducha.",
+      "kr_sha256": "efcda38ce2eeb8883ee3a91362bb6346b52c9e7273ee487351da8368623114af",
+      "en_sha256": "28998af9a0b153cdba747da29e97801840b259fdc62c4bdbc9ab05da7885dbd7"
+    },
+    "dataList[id=150].content": {
+      "pl": "Wesołych Świąt.",
+      "kr_sha256": "f6169bc962ab8ce630585070c0997e6be0aaee56c07d580c1a50df712ce6b911",
+      "en_sha256": "f84d3f2c41c285b3d6087add111e214159a9cae04b9f7edd0e1a13f8eefcd94c"
+    },
     "dataList[id=151].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=152].content": {
+      "pl": "…Dziękuję za służbę, Rodion.",
+      "kr_sha256": "4d275dceab047a42a0b98ccc0f00e63f335f0ef53746437872676e16acebbe00",
+      "en_sha256": "78d0f2cabdc4b7a7a2c11d3710c33ff40b624718ddd4ef5ed2329616915f9c8f"
+    },
+    "dataList[id=153].content": {
+      "pl": "Wesołych Świąt.",
+      "kr_sha256": "f6169bc962ab8ce630585070c0997e6be0aaee56c07d580c1a50df712ce6b911",
+      "en_sha256": "f84d3f2c41c285b3d6087add111e214159a9cae04b9f7edd0e1a13f8eefcd94c"
+    },
+    "dataList[id=15].content": {
+      "pl": "Pomyślałam, że jak nie teraz, to nigdy, więc zaproponowałam świąteczne przyjęcie…",
+      "kr_sha256": "f2e913e787427188d83f43e98f5ac069fddfb1dc2a29c248eaa19b01f4f86320",
+      "en_sha256": "512224f342f0366a5dec8463526820a78a681ab349bfe9324eae09f64047001d"
+    },
+    "dataList[id=16].content": {
+      "pl": "i za zgodą Komendanta mogliśmy przystroić kwatery na świąteczną modłę.",
+      "kr_sha256": "e3ca022b90035cf7aae58b8c91cfe37952d79ad83bf605f086360b4f484c9311",
+      "en_sha256": "9a6f7c98a7648e725abe812a1d60467a4fb48534149acddf232ee9b96efd8039"
+    },
+    "dataList[id=17].content": {
+      "pl": "Przecież to całkiem skromne przyjęcie, prawda?",
+      "kr_sha256": "c2952eca53e87e56fd3eb89bc6c541157fe1f4e5d4c774fe60a58a1ba582bd15",
+      "en_sha256": "8ee4658e6d4b57b5c6100cc3f2df6224c7c5f25776b909a0ec0abb99d31be0c4"
+    },
+    "dataList[id=18].content": {
+      "pl": "Skromne to ono jest dla ciebie, Hong Lu.",
+      "kr_sha256": "53a0803e1ac77790fbc608cd66aab7694c3c9e70765ed2dd5416d238329fdbb8",
+      "en_sha256": "d072095527e1cb8851ea11b68e30d701efdd038754cf6cdfbe40605ed2763147"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ha, ha… Hong Lu, ty nigdy nie urządzałeś przyjęcia na Święta?",
+      "kr_sha256": "dfa3aedafc4f82255b29e29f9310f370b48386677cc46cf5df6dec8cb4c59fec",
+      "en_sha256": "2dbe17169f7e4e6c7b447326600037aa7b41c32d954a0605934248f29e5ef053"
+    },
+    "dataList[id=1].content": {
+      "pl": "gotowe.",
+      "kr_sha256": "ff4ccba57e0ba794e2294a2d7afe4e733c247c1f2d3e73139cb239ae5d4e60ba",
+      "en_sha256": "f2c6425a602b0927689e64baaa5d8bd07e01fc040fcbedf421a2aeeabac49181"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jeśli chodzi o takie serdeczne przyjęcie jak to, to nigdy.",
+      "kr_sha256": "47645c7585e4beea33a52d76e7f636bae2cc07bdee8c634e97d632d6ea1cf59a",
+      "en_sha256": "c7677519977d1e3bc669266756f13362123109644aa4cc6215d3bf04afe32b71"
+    },
+    "dataList[id=21].content": {
+      "pl": "Serio?! A ty, Isiu?",
+      "kr_sha256": "bdf4e710e6957e1c8fb75df40829dac8b22fa9b39c6ab0aaa0ff0d0661ebf185",
+      "en_sha256": "519989609585202f0811e72fb60fc928270dd0697909431863cb26932d62fffd"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Widziałam wielu takich, co robią wokół tego dużo hałasu. Choć to nie w moim guście.",
+      "kr_sha256": "6ed3fa665977c3b9d6301017cd0322169cdc2688795fa5f04342e1e70c097922",
+      "en_sha256": "c26281593684cc493198e2b6b4531e84527d7292e2902e80a000da0045d5e6b9"
+    },
+    "dataList[id=23].content": {
+      "pl": "Aaa~ serio? Ha, ha, ha!",
+      "kr_sha256": "07ebb271cfc1797ddb64e14f7ce3784d59780fd5030a34b0eae89fae8ef5ef62",
+      "en_sha256": "3e3313de14f0d082ba23d7bed86782e8d17d86906a194ac916aab4203cd2ec6b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Cz-czemu się nagle tak śmiejesz?",
+      "kr_sha256": "190018d3a893e4c89cb6599b24e91b36a2e9f1623c911589bda3813b62ccafa2",
+      "en_sha256": "3554e025d4179752982ddbf58dc4db94c6e89d8bd3df7f44eb37a0b50fbfd952"
+    },
+    "dataList[id=25].content": {
+      "pl": "A jak to było u ciebie, Rodion…",
+      "kr_sha256": "96b3d56e0ccb12039c14e5e13586e397614bda932d4c6dd5ebfda4de2137fa33",
+      "en_sha256": "064d5cbfb059ec21f365fb15da14fd0ae64d818fb697f28b9cfb7907a49efce3"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ach. Przepraszam, przepraszam.",
+      "kr_sha256": "0a99ca55cd2b206c23b7f274432f3d4cec84a9bfbe4085ab3290dd7d78843aea",
+      "en_sha256": "821cd2dcc98eab9fa072939d13d7696a6d4c73a6cbdd0001cdab70d73930f889"
+    },
+    "dataList[id=27].content": {
+      "pl": "Prawdę mówiąc, ja kiedyś byłam taka sama jak ty, Isiu.",
+      "kr_sha256": "cba4c3eac98418b9541fda514d4628253a4f80dda72e3bb21bb7fb5a4befc914",
+      "en_sha256": "5c86da0220a7b6417431d90f7bafe63c123f7f89c3fa965c54dd8a2feb1498c5"
+    },
+    "dataList[id=28].content": {
+      "pl": "Myślałam: co to za Święta, żeby tyle o nie robić szumu…",
+      "kr_sha256": "0a536f7eda86bdd6ecc6ca8cbb44506c2351a6027196c18bf7ca1d98e7c27e68",
+      "en_sha256": "ab337f0ba1514c229132d4e9a8b3e4bce407109032e365c707fa1b61d8119f00"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Ty, Rodion?",
+      "kr_sha256": "fcf48d4752901f55e47964f1d7fc99a5a23890302dd25fb779e5f2a496e270c2",
+      "en_sha256": "16f2c8a9b952e4f8875ecd431e63796fd0134e5957c59e1e3fa5d6b14e4600ef"
+    },
+    "dataList[id=2].content": {
+      "pl": "Od paru dni… nie, prawdę mówiąc, od paru tygodni nie było porządnego zlecenia.",
+      "kr_sha256": "e1d5eaba0a3db67aeee6a7492213f97b9e78e4fc7929d2f13aa527b9f69dd0a1",
+      "en_sha256": "d1752ab785caa2b53c73411d72dffc59c22f9739223d092996e42642ad4ff26c"
+    },
+    "dataList[id=30].content": {
+      "pl": "Mhm. W Zaułkach, gdzie mieszkałam, Święta wcale nie były takie ciepłe.",
+      "kr_sha256": "dbd9f86df90adb07fef45e5afd20c4625ed6ba3ec4ccc19aeba7b1914a36adca",
+      "en_sha256": "058d329b82aa3db2bf5c03081f114214b254c9c83f88316c546445537f8a757f"
+    },
+    "dataList[id=31].content": {
+      "pl": "W tamtym zaułku zamiast słodkiego zapachu wina unosił się smród taniej gorzały…",
+      "kr_sha256": "70154448133cf6608ec41f3ead10b39c470fbd31fb02240a756ce876066d86e0",
+      "en_sha256": "982213abf92b0c8a28722febcb2bab0e4e855f8b18d893eec5a6502447663c02"
+    },
+    "dataList[id=32].content": {
+      "pl": "i nie było ani jednej zwyczajnej choinki.",
+      "kr_sha256": "7c7bce243d6d9b83b606b695b9403d04752d239004403dc58e8272c8067c9baf",
+      "en_sha256": "853c25034e23b2391eb55d170ac189d722ab6f717ca30e651c1464c50d83e9a1"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nie, może i jakaś się znalazła.",
+      "kr_sha256": "08fd920e578c45953a728c0f0597f6e7ca231810321f225318b9f24640fe8163",
+      "en_sha256": "a91308cf5ed1371c0bb0dba051ef9822b014ac36d7b914997bfc1e71ed6d7135"
+    },
+    "dataList[id=34].content": {
+      "pl": "Tylko że mój wzrok, zawężony przez chłód i głód, nie dostrzegał nawet jej jaskrawych kolorów…",
+      "kr_sha256": "87f8596b4bfaa6d06ce31726b28e272db6b1be82d29da8a6cd63161d3072965b",
+      "en_sha256": "a867d6cfdf29f60d253b5fdf2bc0dcc05bfb66bbdc96b8c614684e0747166862"
+    },
+    "dataList[id=35].content": {
+      "pl": "albo biedni mieszkańcy Zaułków ją gdzieś opchnęli.",
+      "kr_sha256": "a5779bf39c36094e46fa26a33799b63eaac2f8b0a8a33e50aa0aee25d9db336f",
+      "en_sha256": "8f4aced3372ece6ea004c51c33e55fa655aebfb28037b1e102adfca65bcbc0aa"
+    },
+    "dataList[id=36].content": {
+      "pl": "Oho? To czemu tak się przykładasz do tego świątecznego przyjęcia, Rodion?",
+      "kr_sha256": "2e488b5ffb6aec5c532d4f8ef2a0354530e5954c1ffc7e45e4b114eb53252e85",
+      "en_sha256": "482cb8e495b17658a8eca565376784efae5debef81495e02f87a39bc3c64bece"
+    },
+    "dataList[id=37].content": {
+      "pl": "Wygląda na to, że nie masz z nimi dobrych wspomnień.",
+      "kr_sha256": "ed7126bc6621a126bd12a7ddf2c2c7d220af50dd0c138ed2b90d51880d7d5766",
+      "en_sha256": "706174975ebafeb7ffa2bbf6431f82f8a8860a55c26f65c5846df980e4efb227"
+    },
+    "dataList[id=38].content": {
+      "pl": "Bo ja wiem. Po prostu… bo to dobry dzień?",
+      "kr_sha256": "0cc42d3371a95bee70f63e1a376ae7be7cb13aa4453f4817001a810e7440c1fb",
+      "en_sha256": "798ec256cfdbe4685a8fcb681e87e482e919c117fb3f77c2bcb9fd56dc9e8044"
+    },
+    "dataList[id=39].content": {
+      "pl": "A mimo to zapamiętałam Święta jako szczęśliwy dzień…",
+      "kr_sha256": "a88691af1674d0e496022c99a6a17706f3c76f2ea960f5e7a0cf445ec1ed246f",
+      "en_sha256": "5f0307ca4772cc4d2d3cf92d0d21332d45701a0dd9eb1afb603277b49e88bbab"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wojna zastępcza w H Corp. rozeszła się po kościach…",
+      "kr_sha256": "4ea220b08838178576e1578d5b2d1e642b279f9eccc612cd3983caaab0ac6c1d",
+      "en_sha256": "3636008e7f8deb1fdf0e7b0ad41cd5da030bf12c278b393b19c078a5a3a453e2"
+    },
+    "dataList[id=40].content": {
+      "pl": "pewnie przez to ciepło, które czułam nawet zza szyby.",
+      "kr_sha256": "bb9ea7851bb1d2a6c383507f77f5c30bf557b1235ae664b913603407d2afd04e",
+      "en_sha256": "bf8a0e9cda304b56b80f1bbc61506620a390ba767a3f251c34747015aa009f1e"
+    },
+    "dataList[id=41].content": {
+      "pl": "Mała gwiazdka, co błyszczała i migotała, i parujący, ciepły pieczony indyk.",
+      "kr_sha256": "a1b9402ae66052633a8ded52098e1464a90a09ec97fd645df9c064f939ff0e2e",
+      "en_sha256": "10bb2c546b16448f5f7c921cdd53eb1a70ccfab90b774a5b95b929bab24b553f"
+    },
+    "dataList[id=42].content": {
+      "pl": "Dzieciak skaczący z radości nad prezentem i cudza rodzina, uśmiechnięta z zadowoleniem.",
+      "kr_sha256": "628252b67bd0da6548e5e846b6350b982f73f4da2586ab9157436451fc5e90ea",
+      "en_sha256": "107a05574b434204106c710eb25cb21853a0bb8d8f9663b1c956415487af2a5b"
+    },
+    "dataList[id=43].content": {
+      "pl": "Zazdrościłam i złościłam się, ale…",
+      "kr_sha256": "28fd22acfa1066d3860a263c4c57367ad8eb0dbcb9668b2671c062b2e4cb4814",
+      "en_sha256": "446ffdc3ec7aa56a51f343850396ef417fa5c163ba5181474ad9783d33a41f7b"
+    },
+    "dataList[id=44].content": {
+      "pl": "jeszcze mocniej wdzierało mi się do serca pragnienie,",
+      "kr_sha256": "9f7440b320dc187221cfd6f58df17a698f39a3a57ab58e002b3915c117c20db4",
+      "en_sha256": "ef4135d60e9a9acb5f889a2791aba7df721e45fb7145a71caeb1ba8847a09e32"
+    },
+    "dataList[id=45].content": {
+      "pl": "żeby wejść w ten szczęśliwy obrazek i przeżyć ciepłą zimę.",
+      "kr_sha256": "66344f8bc95ad95b62271becbe6cb7978b38607b00b5edcf2a35cab399b9e63f",
+      "en_sha256": "8ee31f7d35b5c600225a5ebeb484e606de78c381dd0a721a74ec5eab32b28599"
+    },
+    "dataList[id=46].content": {
+      "pl": "Coś byle jaki ten powód.",
+      "kr_sha256": "d92ac78efe21f9e301706751e134beb58aae05f6c7162d7b31edd60583914b52",
+      "en_sha256": "a8f07bd1e74bb42798a36c2893232c602c13fc062254d5a503e6f675457d88b1"
+    },
+    "dataList[id=47].content": {
+      "pl": "Święta już takie są~",
+      "kr_sha256": "58b21918d4cc767c1d45d2345b9fdc2a4b6692a15909a9a0f6260e440c316794",
+      "en_sha256": "167b7a81b646eccef84ecf68734aba878e03aa04bd71159fed538d5d7ee7a82f"
+    },
+    "dataList[id=48].content": {
+      "pl": "Bierzesz jakiś zwyczajny dzień, który minąłby bez echa, wytykasz go palcem, jak ci się podoba… i robisz z niego coś wyjątkowego, nie?",
+      "kr_sha256": "fe240c83e449c0a1d621bd1fcc6dab04084c9e82f5fa5cc0643d1cf18fa8f89e",
+      "en_sha256": "6afb03b198a2b2bdae5c34211fac29c7a96f70857857e46fac28944f473e5094"
+    },
+    "dataList[id=49].content": {
+      "pl": "Więc.",
+      "kr_sha256": "0a4e7e71278ff4ce60cdd11210167b94137ef0571c7f8943139ace896e5e8cd1",
+      "en_sha256": "ba57c0f7e9d84ba29454d369a3c0d14d9fcd979713f9291445434919cc44aee8"
+    },
+    "dataList[id=4].content": {
+      "pl": "a tych kilku umów, które jeszcze zostały, podobno nie udało się przedłużyć.",
+      "kr_sha256": "57e389837e9d973992b215e6970ebd7068eb9f0e21b8a547ead2ccff0844e2cb",
+      "en_sha256": "1b97424db564f810e04f7f50c5e9260048d29ed6602ac2b4595bf74c147205ac"
+    },
+    "dataList[id=50].content": {
+      "pl": "Więc chciałam to zrobić.",
+      "kr_sha256": "93b1e81f26613ee3280b2471d2ed254da5160417c3491d79975f5ddc85500930",
+      "en_sha256": "99294206495f6bd1c5435fbd4a699b4d5e6597d4a2f3be670ffc58755b365ad1"
+    },
+    "dataList[id=51].content": {
+      "pl": "Jak znów zacznie się harówka, będziemy na co dzień żyć z nerwicą i bezsennością.",
+      "kr_sha256": "16f465b79d0c5aacbdba7ee4c53308f4a9a1f15ca91cec1d3134430130109a5f",
+      "en_sha256": "bcd482a7eec7c0da7cb88412e73c2c16b12c94a356a33797f692db9047fe803c"
+    },
+    "dataList[id=52].content": {
+      "pl": "Jak nie teraz, to kiedy poczujemy trochę klimatu?",
+      "kr_sha256": "db7bb3df32cfbbd81baa6de6651d03f830deeeca37b6d1fc6c403e11d9fdf42d",
+      "en_sha256": "aebaf33f706c33440b1d2471a3d17e1645a9ff1802141fd282085b6629c49c8c"
+    },
+    "dataList[id=53].content": {
+      "pl": "Hę…?",
+      "kr_sha256": "9ea23b31f4a3bc63a592e5c49dce2cdc61858b8f842a57ac4cc3dd93cb58f0b0",
+      "en_sha256": "9176f8a3d9eef25fd99d603ca1ee2be389d84cfdd2220633c064f82a25b7d0b3"
+    },
+    "dataList[id=54].content": {
+      "pl": "…Przystroiliście to kilka razy bogaciej, niż sobie wyobrażałem.",
+      "kr_sha256": "ff2b199ce566538f6be825f18ce651561ee3032ac8d0118b734be63ca0195481",
+      "en_sha256": "4f109dfec77049259e1c24e513868c8ae7e439699a0d10bd638536e20980ea09"
+    },
+    "dataList[id=55].content": {
+      "pl": "Komendant? Mówił pan, że jest zajęty, a tu co…?",
+      "kr_sha256": "37b8140b856806f416edaf43223efb887494e94bd40310f67e1636b3cbc1e659",
+      "en_sha256": "482d2bc9127da87a34190655da12a8d695baa75149a510a0a648debd902f5beb"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ach. Może chce pan spędzić Święta z nami?",
+      "kr_sha256": "9de8f436764954c4aacd3a3ebf441d96700de1451b738df73b7a7d537bc650b9",
+      "en_sha256": "673efd8b3586d0cbe29466b2076143799c4258e087c1657203697937c8c4b9d3"
+    },
+    "dataList[id=57].content": {
+      "pl": "…",
+      "kr_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Przykro mi, że psuję nastrój, ale mamy pilną robotę.",
+      "kr_sha256": "94877866202b3747a9c151cbaa276d67325feb75e48c0c935aa6364da2ed221d",
+      "en_sha256": "5a582ab13dae08d7ca926da0ad6d45b7edd729a9cc2bb9fed87dd8f1286a8d37"
+    },
+    "dataList[id=59].content": {
+      "pl": "Co, co?! Przecież mówił pan, że na razie nie będzie roboty?!",
+      "kr_sha256": "49b22aef63cc6eb4a295d93ef124a57498ab0202e2aa5294bd4ac8cfd01fc29f",
+      "en_sha256": "20e4c665e93ce732f3d4eca87062f960cd83deb4d06a2bc3c5be6ac6f3110b9c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Dlatego Zespół Reniferów od dość dawna nie musiał ruszać na front.",
+      "kr_sha256": "6c7e7cb3be42ce12756d9897827e60e3aea03cf90c3ca8977b70301f2ad0f499",
+      "en_sha256": "332906df2c8c056d208242750e5a8952d7d6198bfe397897439257e75b5aec14"
+    },
+    "dataList[id=60].content": {
+      "pl": "Myślałem tak, bo wygasły umowy z innymi Skrzydłami…",
+      "kr_sha256": "1ffb5d7381526f6d8f3a521403994d148cecb41b67acb1763e3aad6b2497c5ad",
+      "en_sha256": "ecd55ab392624b77103b0dd27ba01bd121cf08f535fd5bddb2ed498e5357ed7b"
+    },
+    "dataList[id=61].content": {
+      "pl": "Tym razem chodzi o… pewne laboratorium w Zaułkach R Corp. Trzeba wybić strzegące go siły i badaczy, a potem zabrać wewnętrzne dane.",
+      "kr_sha256": "b0ce2b4838bfc37615a5c68f163050fcb243138b537676e7790bc79b400bb531",
+      "en_sha256": "3a4f45a111166bf64eb6265073ed9d3694248d2dc77b7e060b48949428a1dd02"
+    },
+    "dataList[id=62].content": {
+      "pl": "Kłopot w tym… że wkrótce Stowarzyszenia Fikserów zarejestrują je jako zlecenie klasy Koszmaru Miasta.",
+      "kr_sha256": "242cb8af7b735489cbc82697e83d3010f26e7d03e235b1bbd321de0345865b07",
+      "en_sha256": "c5cd2d2b91029b922c547936797d1fcd91e8b414eadf02bc55fff6a525fed154"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ojej…",
+      "kr_sha256": "633c8deaa8ef98f458debbb85b098172ea21b7ab02020b55c43790c65961c640",
+      "en_sha256": "06291b224a144910230c82e405033b9c44430e653d65e3e83990a7a1576c2cdd"
+    },
+    "dataList[id=64].content": {
+      "pl": "Uznano je za Koszmar Miasta z powodu ogromnej nagrody…",
+      "kr_sha256": "efc331308201ccd55193731d812be042222771101eec7aa3148b8f14e7be31fe",
+      "en_sha256": "c1d3db8a502b2496be39e4d181f2c09efe45922d01b2bd62fb646dc2dd162956"
+    },
+    "dataList[id=65].content": {
+      "pl": "ale w praktyce to zlecenie tak łatwe, że poradziłoby sobie z nim biuro Fikserów 5. stopnia.",
+      "kr_sha256": "df8c47fd10d0d0e6f89d05aa2b9d34540f912dc860fc3d09ac0f7d2b57e5131f",
+      "en_sha256": "f735d4f9d45606f98d7225aa72b904b603628d061ce44fcb9d16036631153d9b"
+    },
+    "dataList[id=66].content": {
+      "pl": "Łatwe zlecenie, a płacą dużo… W Mieście są takie zlecenia?",
+      "kr_sha256": "9ceaf4762b2065e906234e203443570e020ad6feb11caf34879527eda140d899",
+      "en_sha256": "a8e57a3bc357924b36a231d9be4166787a921d04358b64957a5d141eb0c11450"
+    },
+    "dataList[id=67].content": {
+      "pl": "Ech… No to kiedy mamy ruszać?",
+      "kr_sha256": "80be35a011ef78f0c4a641998f27493e0cd84d862bf66f887f64d18b29f864ab",
+      "en_sha256": "a679afcb21a1b1e3aece606a4f372cf2439567af59366a0546b0db0025539f1e"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Natychmiast.",
+      "kr_sha256": "7db379ba71ca297e571f303bb068a0d815efe323d813a7f0393901f9b7e82bba",
+      "en_sha256": "b1042d701cc7fcb9e58be60e7c1dd8b98801e2080cfdc575aedfba2ca171dd45"
+    },
+    "dataList[id=69].content": {
+      "pl": "C-co?",
+      "kr_sha256": "a6786a1cf7919c539259b606bbe56c948dc27dbbcffc1b2417d5f98640096e3f",
+      "en_sha256": "15ba6dc1f51a809b1c004772ddffb4346a84d11c0256ca44db200238a1f1ab80"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ból, który daje wyrastające poroże, migrena po przetwarzaniu fal mózgowych i nerwica.",
+      "kr_sha256": "c22ecc3c5dfb7590869835ff40bfe8851276acf298c503fb68544c89a5f279ca",
+      "en_sha256": "cc1b2e8f2c706eeaa1dba276d03b0bdbaca8452655d3d414326490b9af16be5a"
+    },
+    "dataList[id=70].content": {
+      "pl": "Stowarzyszenie Seven zacznie sprzedawać informacje o tym zleceniu za piętnaście, nie, za czternaście minut.",
+      "kr_sha256": "6ea96e5d9a1d4bd843cd2a3b89de652599c2402a40a16c955900fd1ac9a767bc",
+      "en_sha256": "b80a76e25cf6ce11f27c5ae3995ae1b91e8ace9e06a61f90edfaca1bcd477994"
+    },
+    "dataList[id=71].content": {
+      "pl": "Łatwe, a do tego dobrze płatne… Ludzie zlecą się w mgnieniu oka.",
+      "kr_sha256": "f2cf571d1f7a41c434d2be522e654b8d7639e3407940c3823472d831f3a86a4d",
+      "en_sha256": "e5ff756bbda338bfffed3c5f96cba2c5bdc13a9e620174de9d215c0fad6b11f5"
+    },
+    "dataList[id=72].content": {
+      "pl": "To niedaleko, ale lepiej się pospieszyć.",
+      "kr_sha256": "5d0fc846de83e3b7fa0432094539a70b27ed0f4daca1a181962486466b35aeb7",
+      "en_sha256": "c8490c2a4ec0cc536543be96b92190d0eb109015da16b7bd12cf3c9eecfb2d45"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ch-chwileczkę. Ale czemu akurat my? Jest tyle innych, wspaniałych Stad.",
+      "kr_sha256": "06e312fdf79f6798aa855de322e64ffc412065a0408d01aa37b82c48176336f6",
+      "en_sha256": "1c500e3ab9a929e84147ec3f27b6c23d913fbf558c369126f6324498688c808d"
+    },
+    "dataList[id=74].content": {
+      "pl": "…Uznajcie to za prezent pod choinkę.",
+      "kr_sha256": "1a7dcd63f9a99d9e2e65dd913c8a4011bd4ab68499419e16f832e25a068e3790",
+      "en_sha256": "a8c823d53b4e84ba98f7eca97d7374ba721c78196037067c194f0daf4d57cb20"
+    },
+    "dataList[id=75].content": {
+      "pl": "T-tak po prostu mamy iść? Naprawdę?",
+      "kr_sha256": "2bb4790e02a414bf8c958f9f3ffaaa7a2319971e45b2e7b3c9e1c1b3d66f08d0",
+      "en_sha256": "d9711c1dd5c495e6d7445cb0f51395f6e0ea619788a7d0e8dff1c81d48350487"
+    },
+    "dataList[id=76].content": {
+      "pl": "To nie żart?!",
+      "kr_sha256": "2fddb6930a4f9758552c77af3f31ba0a8e9a398e46e0f2d121468f4e6e266208",
+      "en_sha256": "7d0b9d8fc2d5ba532c6360f351829f4423066b2db4576aef33e19b901a8626ae"
+    },
+    "dataList[id=77].content": {
+      "pl": "A co z indykiem w piekarniku?",
+      "kr_sha256": "29c6f4f9df75176b86ca115113d601e6adf188bc2e319ba02c3823f36af9cb5a",
+      "en_sha256": "64f6f30253c442c23fd4bc003bc441c4fbca8fbbf46f2b957de46e74976cd2ff"
+    },
+    "dataList[id=78].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=79].content": {
+      "pl": "A, ha, ha…",
+      "kr_sha256": "a988d280b8729dcd7f19683ed9e9277649ddad89cc65cbc684dbd992a84341b0",
+      "en_sha256": "6e2a247153bfb8ddb0a2020890a2e8d5bef1dd4a9b9aa88c006420e67089102a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tak jak rana boli mniej, kiedy pokryje się zrogowaciałą skórą… wszystkie te bóle, które nas zżerały… choć trochę słabły.",
+      "kr_sha256": "3c722400608b387e33a482d874fad70bdc5fc87716afe32c98c7ccdd2c33a439",
+      "en_sha256": "13fd1a703f8efe442247dc59f8ad7cb5856a9d6ded462e1fc88bf7eb8c30fc3c"
+    },
+    "dataList[id=80].content": {
+      "pl": "Myślałam, skąd ta kolęda, a to przez fale mózgowe włączyła się taśma z melodyjką…",
+      "kr_sha256": "9aa171a2aceaf831342631466dcda3f690c02361902cab8c34ccbadbc3d084b6",
+      "en_sha256": "e3a1429337c189dc040a9624ea2d53d132446d133ee569ead79bea3df424fba1"
+    },
+    "dataList[id=81].content": {
+      "pl": "Czerwone mrug… zielone mrug… Haa.",
+      "kr_sha256": "8cc8aa023f8785f38e64c7482570ac41b53aa5d42e92b391e7517e7aec68c0cc",
+      "en_sha256": "6e8c08f648ff7c673b7895fc9caf0dc7c32ead1fbcf7e3e3208733118f012f61"
+    },
+    "dataList[id=82].content": {
+      "pl": "Jedynym szczęściem w nieszczęściu było…",
+      "kr_sha256": "aea835a95ef72ee8d593b29397dfa772e0276e8386b411338f73d5416a84aca0",
+      "en_sha256": "00d53a50d69dffc2340d2a237894e6d9eb5e8b34dd54fd9d166629d1dfeb738d"
+    },
+    "dataList[id=83].content": {
+      "pl": "to, że zlecenie, które przyniósł Komendant, było jak na taką nagrodę łatwe, aż za łatwe.",
+      "kr_sha256": "631c30ddb5c1cb7435089ce53432ad6bb0fe2b4de4430056799bbf1d0ed8f50c",
+      "en_sha256": "7281a4d49e7d10c90abf5bf3eb79f4523e36680f03709dcc7eb0dd43b42eb8df"
+    },
+    "dataList[id=84].content": {
+      "pl": "Tak łatwe, że najwięcej kłopotu sprawiały mi w nim… nierozplątane świąteczne lampki.",
+      "kr_sha256": "372d549b2b0fdfb14fac434e0485fb24e9e0976d218babd8821c219c55fc0f79",
+      "en_sha256": "47566136fba5b8fb142cf8e7d22f15465bf1105857191cb6cbc52bffd647e869"
+    },
+    "dataList[id=85].content": {
+      "pl": "Iii… splątały się i nie chcą zejść!",
+      "kr_sha256": "acd28cc203819baf9260e864319afb05f2dbb4586beaa404cea7eed8b4c21f5e",
+      "en_sha256": "3bad4c3207806fc35bcd7c215acfb948dbcdbe78b89a8829115c919747aef8d2"
+    },
+    "dataList[id=86].content": {
+      "pl": "He, he. Migają od energii jak choinka, całkiem ładnie to wygląda.",
+      "kr_sha256": "d24c508d246618c44a5c6a1bb8fde0c8fab9232f66c0c909b98bb718874e28f0",
+      "en_sha256": "c0dcc6df33425ee50245cd9d89f7d4e6c841b28e681a0cdaca6e3c43e3185221"
+    },
+    "dataList[id=87].content": {
+      "pl": "…A kiedy ty to powiesiłaś na lasce?",
+      "kr_sha256": "5ed84476eb3ff7c930e076ce0515c9715e8f1f2de98d68ddc848585db4572b2c",
+      "en_sha256": "f4b528dd074e78d962a1ea4aa1800116d1b52f4353ed65339b7874743d591aa5"
+    },
+    "dataList[id=88].content": {
+      "pl": "Ja też mam taki dzwoneczek… Ty też nie zdążyłaś go odczepić, Isiu.",
+      "kr_sha256": "5dd4b9f5f3d425a518ae68129d5c8bd11237c382b9f5a15da81275ec3ed6090f",
+      "en_sha256": "01fc0218e4e2332abdcf047ea7a3fa2e8f01b718f439f1fe67c8360c15661cca"
+    },
+    "dataList[id=89].content": {
+      "pl": "Nic się nie udało tak, jak trzeba,",
+      "kr_sha256": "64781db2ff3bba65c7e4bccf3db491563028a166a75cb4ce4e00465f05b9a08a",
+      "en_sha256": "46ab08795270853b9613d6c8736bb269312a8bd01dca5725a41f9b345a67bac1"
+    },
+    "dataList[id=8].content": {
+      "pl": "A jak tam kominek, Isiu? Idzie?",
+      "kr_sha256": "577b60d36132731f725b8d38d5069cadb7683524b87af3ce4b061ae7336bc77e",
+      "en_sha256": "c5ebce12de027f1d1db7214961bd9b7051d8945c2018020759ef1ca765d79b5f"
+    },
+    "dataList[id=90].content": {
+      "pl": "a do tego ciepłego obrazka, który nosiłam w sercu, jest stąd daleko, baaardzo daleko… ale to jednak Święta.",
+      "kr_sha256": "0f35b709214f038d6e4a79fb42dccd4f5256e17e33f58cd17932062c300a8110",
+      "en_sha256": "1c581f7e349a59f327059928755e559068a693b095d18c5aa9aa2a460d5dc02f"
+    },
+    "dataList[id=91].content": {
+      "pl": "Ech.",
+      "kr_sha256": "09e646f5e0795e6b28af0711863801a226718c2ab0720282493b360ffc0fd0be",
+      "en_sha256": "76d829f91a9f7c781153af999425894c05589e9caf05660e2feee02c5fc8b6fb"
+    },
+    "dataList[id=92].content": {
+      "pl": "Ale co tam… jakiś klimat jest.",
+      "kr_sha256": "0e70e17d939fd461a97a9f18c65897c809bfccb84743180710200375de53e87e",
+      "en_sha256": "787d41a73c3548791176b83ded5bee33dc5c6babd41c29617c0d9f3ade997d80"
+    },
+    "dataList[id=93].content": {
+      "pl": "Tym razem na polu bitwy było wyjątkowo cicho.",
+      "kr_sha256": "aec2a3140a9b9dba0105002c471fc2cef04b30ca55b677760d8d1dbb9d02251f",
+      "en_sha256": "74dd1256ae11aad8a83e229b2f74355a5fe1d76dfc582ffb0e567d674b5243e1"
+    },
+    "dataList[id=94].content": {
+      "pl": "Zlecenie było łatwe, więc nie słychać było pełnych bólu jęków i krzyków Reniferów…",
+      "kr_sha256": "1ed1ee4a5e3bc7567b591d256c3da1b07254afeb09db4d0e39bc5638523d7a2a",
+      "en_sha256": "a463a72091476bca8d1f84d5c8bb14370869c70ecef36fe891189a76fefa12ce"
+    },
+    "dataList[id=95].content": {
+      "pl": "tylko od czasu do czasu między kolędą a dzwoneczkami przebijało się przedśmiertne rzężenie badaczy.",
+      "kr_sha256": "124ed1df3a1e3721522a1be744aa8ea91aedc4f449e7bb9259943e5c41890e01",
+      "en_sha256": "3fa4c969ae1df7ef6c3e7ebb87447bbd67fdb9a01444c7854818cb65a5f08e55"
+    },
+    "dataList[id=96].content": {
+      "pl": "No. Wyjątkowy dzień to się zrobił.",
+      "kr_sha256": "ad2f3b6ff2004fcee9dbb42d5b68c818d485f77f08786712d6509130be18103a",
+      "en_sha256": "14c0fff36b24f9f34c2d744060a1610cf2fe1eac91a58b1a17292273db55afe2"
+    },
+    "dataList[id=97].content": {
+      "pl": "Wyjątkowy… ha, ha, no właśnie. Kto jeszcze ma takie Święta?",
+      "kr_sha256": "13ba5bd3a1d76ae781a82fe5aced4dc46ad8dcaafdd4a1722e46f32697b1f381",
+      "en_sha256": "62debd7560769237295065a0a343cf0d9fd752f66c4f89009c2b44f74417ab01"
+    },
+    "dataList[id=98].content": {
+      "pl": "Są kolorowe ozdoby.",
+      "kr_sha256": "fec773e2c5f3b5190341250236917dee2ee5adcf620f194ae30698087557343a",
+      "en_sha256": "fe084d80e1ce6d7cc60fea8c4cabf5de52454c4ce2891aa04d978ada60e0d150"
+    },
+    "dataList[id=99].content": {
+      "pl": "Jest choinka.",
+      "kr_sha256": "17e8d68dbd178f7e5c1a1b1d6ee9d20cb74005206c97470b5cd8833029f613a6",
+      "en_sha256": "d7e56b451ccdf096c951b96e33c94ddbbb1406eb7fa7211fecbda53dc5a3703f"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jeszcze go nawet nie tknęłam.",
+      "kr_sha256": "0de450236b55e722b0e1dca3e3223c9429bcc53ed4765b45baa84bedf1048985",
+      "en_sha256": "f32b89b4672e0af7cc8e7846c0a2a28fc7ac068ab36f1fac8530653314f9d894"
     }
   }
 }

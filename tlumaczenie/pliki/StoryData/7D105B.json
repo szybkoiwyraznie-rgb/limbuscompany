@@ -1,0 +1,59 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "T… takie pyszności istnieją na świecie…",
+      "kr_sha256": "46aed071f14912b889c70faa335a31821cd4a0b68166d1a58bfc73d8019e304e",
+      "en_sha256": "83322c6fec9491449aa58dd131aaec55f8cb6e6bf7d0cb1b4f0e63606e2dd3dd"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak. To był początek.",
+      "kr_sha256": "de963f6bb8aab11615f262171301dc6787ac8fbf5c26102fc7a40c0508312e50",
+      "en_sha256": "1d435c40be2a1a4f3f75a3b1665f520bb32cde33a2173a2270761f1882f77cb0"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jak my dotąd żyliśmy? Jak mogliśmy przez cały ten czas o tym wszystkim zapomnieć?",
+      "kr_sha256": "220f2f8e8ffc0edd8aa7fca4dcb110db14728c31e56c69716cf81ca1b97668e8",
+      "en_sha256": "8a6db6f6a0d8c4f632182c877d625c433e3a098a5bcb36aedc0b8d0e3ad11ac2"
+    },
+    "dataList[id=2].content": {
+      "pl": "Cholera, od kiedy ci Krwiopijcy za nami leźli…",
+      "kr_sha256": "f72de2d964181bde67b7c1e9172185b7ede85dab41ff55e23f9718a4ef8b0936",
+      "en_sha256": "86c16f9275cfdfd0aa7de99ae9233430c11537ae82c955a0558d905ad48cc693"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wygląda na to, że zawładnęła nimi Anomalia.",
+      "kr_sha256": "9d30bb0912d046ab9aed32011ebb4051232bbf8656da3ef0182eb6cedebf2092",
+      "en_sha256": "136b2fd57c9a5acb7bfac3855e7c2a8d4919d767acd789f4a6117e50aaf1fa0e"
+    },
+    "dataList[id=4].content": {
+      "pl": "T-ta krew, którą przelaliście… piliśmy ją i szliśmy za wami…",
+      "kr_sha256": "c936411a8b524940e4626e0af0b64296d51bcb3bd828b9b20a9a280c4f76ef87",
+      "en_sha256": "bce4f6e9ecc8c29d567ad2935f77ba0ab975138049098fefdead9c175acf0d35"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ach… jak tęsknię…",
+      "kr_sha256": "8f88f93d3f1da70414304a0149f96412dd06072a69af871a6949f01c2f0f0fa6",
+      "en_sha256": "4eb592a8ee6134a07bf9974ebf646ceab0539770afcc419e9b435ceb59fe0110"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kiedy w La Manchalandzie zdarzył się pierwszy wypadek…",
+      "kr_sha256": "aeeac8dd636df9cc720f7984c2336d606560a3bbd45847f7f8b028f25746910f",
+      "en_sha256": "f56a2ac879589f8b1e5be06fbf93d667b84f9e03c9228099be39c101460ce8a1"
+    },
+    "dataList[id=7].content": {
+      "pl": "…krew, która pociekła z jednego pasażera…",
+      "kr_sha256": "1ea15fd5f98ccdc85038c7489fb89d7f3124c5758e99a181fe01de3d69302c11",
+      "en_sha256": "0241ed207505d4f98ee329c34685e1cc2b431b9437c7576103ca4a884658ac1d"
+    },
+    "dataList[id=8].content": {
+      "pl": "…piliśmy ją, czołgając się po ziemi…",
+      "kr_sha256": "236948b81a018958cdb5a74d03e8587e5bcfb78fb580e054e166a0c4ccfa82a2",
+      "en_sha256": "0922b90d491182ed56b39a748fa7cdf7d6a665f85679f2675f02275d46ba5cf0"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ach… cóż to była za radość…",
+      "kr_sha256": "59ce43cca00de149b21e7e96fdc0caec913d4119f7baa01f6318399c5258140e",
+      "en_sha256": "8ec13ad443c3008975509ccc0ae0b1074f5c8d3315fd06433201baf4dbd0bd73"
+    }
+  }
+}

@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_103005002].content": {
-      "pl": "Podnieś {0} Tożsamości (poza bazowymi Skazańcami) do Stopnia Synchronizacji {1}",
+      "pl": "Podnieś {0} Tożsamości (poza bazowymi Grzesznikami) do Stopnia Synchronizacji {1}",
       "kr_sha256": "135ce8f19cfa8af12e43ac2557d5f2a2da61c009d61ef68573595caee54d17d3",
       "en_sha256": "2ac48384ab930d3ab1fd26c118136e088d985160929933326b10bcba1498d137",
       "origin": "ai"

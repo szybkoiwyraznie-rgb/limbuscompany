@@ -26,15 +26,15 @@ Wersja językowa: pl. Kolejność: `indeks_fabuly.json`.
 |  20 | Opowiadanie: Znajomy alarm                          |     1 |     163 | [20_opowiadanie_a_familiar_siren_PL.md](20_opowiadanie_a_familiar_siren_PL.md)                         |
 |  21 | Intervallo IV: Morderstwo w Warp Expressie          |    15 |    1294 | [21_intervallo_iv_murder_on_the_warp_express_PL.md](21_intervallo_iv_murder_on_the_warp_express_PL.md) |
 |  22 | Opowiadanie: 4. Noc Walpurgii                       |     2 |     155 | [22_opowiadanie_the_4th_walpurgis_night_PL.md](22_opowiadanie_the_4th_walpurgis_night_PL.md)           |
-|  23 | Canto VII: Przebudzona                              |    66 |    3804 | [23_canto_vii_the_dream_ending_PL.md](23_canto_vii_the_dream_ending_PL.md)                             |
+|  23 | Canto VII: Przebudzona                              |    66 |    3812 | [23_canto_vii_the_dream_ending_PL.md](23_canto_vii_the_dream_ending_PL.md)                             |
 |  24 | Opowiadanie: Piąta Noc Walpurgii                    |     2 |     160 | [24_opowiadanie_the_5th_walpurgis_night_PL.md](24_opowiadanie_the_5th_walpurgis_night_PL.md)           |
-|  25 | Intervallo V: Okresowe badania LCB                  |    23 |    1333 | [25_intervallo_v_lcb_regular_check_up_PL.md](25_intervallo_v_lcb_regular_check_up_PL.md)               |
-|  26 | Intervallo V: Nocne zamiatanie                      |    19 |    1393 | [26_intervallo_v_nocturnal_sweeping_PL.md](26_intervallo_v_nocturnal_sweeping_PL.md)                   |
-|  27 | Canto VIII: Skazany na patrzenie                    |    68 |    5602 | [27_canto_viii_the_surrendered_witnessing_PL.md](27_canto_viii_the_surrendered_witnessing_PL.md)       |
+|  25 | Intervallo V: Okresowe badania LCB                  |    23 |    1338 | [25_intervallo_v_lcb_regular_check_up_PL.md](25_intervallo_v_lcb_regular_check_up_PL.md)               |
+|  26 | Intervallo V: Nocne zamiatanie                      |    19 |    1399 | [26_intervallo_v_nocturnal_sweeping_PL.md](26_intervallo_v_nocturnal_sweeping_PL.md)                   |
+|  27 | Canto VIII: Skazany na patrzenie                    |    68 |    5609 | [27_canto_viii_the_surrendered_witnessing_PL.md](27_canto_viii_the_surrendered_witnessing_PL.md)       |
 |  28 | Opowiadanie: Szósta Noc Walpurgii                   |     3 |     206 | [28_opowiadanie_the_6th_walpurgis_night_PL.md](28_opowiadanie_the_6th_walpurgis_night_PL.md)           |
-|  29 | Intervallo VI: Wiosenne szlify                      |    47 |    2051 | [29_intervallo_vi_spring_cultivation_PL.md](29_intervallo_vi_spring_cultivation_PL.md)                 |
-|  30 | 8.5-EX: Pielgrzymka dobrej woli                     |    19 |    2152 | [30_8_5_ex_pilgrimage_of_compassion_PL.md](30_8_5_ex_pilgrimage_of_compassion_PL.md)                   |
-|  31 | Canto IX: Nierozerwana                              |    60 |    4792 | [31_canto_ix_the_unsevering_PL.md](31_canto_ix_the_unsevering_PL.md)                                   |
+|  29 | Intervallo VI: Wiosenne szlify                      |    47 |    2054 | [29_intervallo_vi_spring_cultivation_PL.md](29_intervallo_vi_spring_cultivation_PL.md)                 |
+|  30 | 8.5-EX: Pielgrzymka dobrej woli                     |    19 |    2164 | [30_8_5_ex_pilgrimage_of_compassion_PL.md](30_8_5_ex_pilgrimage_of_compassion_PL.md)                   |
+|  31 | Canto IX: Nierozerwana                              |    60 |    4793 | [31_canto_ix_the_unsevering_PL.md](31_canto_ix_the_unsevering_PL.md)                                   |
 |  32 | Opowiadanie: 8. Noc Walpurgii                       |     2 |     201 | [32_opowiadanie_the_8th_walpurgis_night_PL.md](32_opowiadanie_the_8th_walpurgis_night_PL.md)           |
 |  33 | Intervallo VII: Splatanie nici                      |    17 |    2076 | [33_intervallo_vii_twining_threads_PL.md](33_intervallo_vii_twining_threads_PL.md)                     |
 |  34 | Intervallo VII: Pamięć doświadczeń                  |    18 |    1812 | [34_intervallo_vii_mnestic_experience_PL.md](34_intervallo_vii_mnestic_experience_PL.md)               |

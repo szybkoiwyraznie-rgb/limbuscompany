@@ -1,0 +1,24 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ja…",
+      "kr_sha256": "9a12b830c2e7b71fae9e96f902689bd6a3c133128e36f8b9c867f88a50a2a7cd",
+      "en_sha256": "13045d7143038064beb98f3c502e61b4cf643800d412cb97e5a78a4e5707da05"
+    },
+    "dataList[id=1].content": {
+      "pl": "Muszę… być matką… dla wszystkich… pragnienie… Rodziny…",
+      "kr_sha256": "4033473d2dedce995f82cd9a99810b0c636fbedba5cc1053cb87796cf630e230",
+      "en_sha256": "4d89d8659470f995db4db7a96f766e7cd0d46f96869699b2437a44c527f84837"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie. Tutaj nie musi pani być niczyją matką…",
+      "kr_sha256": "1271f212e7c5d9b67a342402ffebf02fb128d16535dd6ca627baca72e93d9bef",
+      "en_sha256": "ede068dc9cbc2b524f4b2c6d2ac22fc04d8022a1fb9bd86e324d82f3177b23ae"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jest tu pani tylko Grzesznikiem.",
+      "kr_sha256": "5eabc9df288eca8b3d85c99a89e65b4a28c6567484e103f3146c7de7d788b999",
+      "en_sha256": "87abab66c1c6310e6073ebb7c5f3d15036670936645e836f5319945207409ef3"
+    }
+  }
+}

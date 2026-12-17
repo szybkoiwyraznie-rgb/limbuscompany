@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-20`
 
-### Etap 1 · Nieznane Morze
+### Etap 1 · Nieznane morze
 
 - **Fala 1:** Ślizgacz z Dna Morza ×7 (poz. 50); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
@@ -77,7 +77,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 - **Groza Głębin** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
 
-### Etap 5 · Mała Fala
+### Etap 5 · Mała fala
 
 - **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×2 (poz. 50); Żniwiarz z Zatoki ×1 (poz. 57); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
@@ -131,7 +131,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 - jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie nerwów]
 - **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie nerwów] są podwojone
 
-### Etap 6 · Inkwizytor
+### Etap 6 · Sędzia
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
@@ -291,7 +291,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +3 |      3 |    3 |
 
-### Etap 7 · Obracający się Zegar
+### Etap 7 · Obracający się zegar
 
 - **Fala 1:** Zwinny wyznawca Głębin ×3 (poz. 50); Wytrwały wyznawca Głębin ×3 (poz. 50); Fabius ×1 (poz. 50)
 
@@ -465,7 +465,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 8 · Porozumienie Trójstronne
+### Etap 8 · Trójstronne porozumienie
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie)
 
@@ -516,19 +516,19 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
 
-### Etap 9 · Operacja Odbicia Latarni
+### Etap 9 · Operacja odbicia latarni
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin.*
 
-### Etap 10 · Wzburzone Fale
+### Etap 10 · Wzburzone fale
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-### Etap 11 · Rycerz z Baśni
+### Etap 11 · Rycerz z baśni
 
 - **Fala 1:** Ostatni Rycerz ×1 (poz. 85)
 
@@ -627,7 +627,7 @@ Samotności nie udało się podzielić.*
 
 *Sukces:* Ciepło Grzesznika, który staje u ich boku, dodaje otuchy wszystkim Grzesznikom.
 
-W tej samej chwili uniesiona przez Irene latarnia rozbłyska i oświetla rycerza.  
+W tej samej chwili uniesiona przez Irene lampa rozbłyska i oświetla rycerza.  
 Płomień Iberii wskazuje drogę naprzód.
 
 *Bo w odróżnieniu od niego nie jesteśmy sami.  
@@ -1303,7 +1303,7 @@ Po tych słowach sędzia szybko odprowadził nas w bezpieczne miejsce.
 
 “…Ach, jeszcze jedna prośba.”
 
-“Zaniesiesz tę latarnię do Inkwizycji?”
+“Zaniesiesz tę lampę do Inkwizycji?”
 
 “Przekaż im, że pewien sędzia rozwiewał mgłę, przedzierał się przez trudy… i oddał swój los ojczyźnie.”
 
@@ -1311,7 +1311,7 @@ Jasna, ciepła latarnia.
 
 Iberyjscy sędziowie chyba właśnie po to stawiają czoła morzu, by ten płomień nie zgasł.
 
-Wzięliśmy małą, lecz ciężką latarnię i ruszyliśmy dalej.
+Wzięliśmy małą, lecz ciężką lampę i ruszyliśmy dalej.
 
 *Porażka:* “Nie znam tej twarzy.”
 
@@ -1564,7 +1564,7 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 ## Część: Część `91-21`
 
-### Etap 1 · Nieznane Morze
+### Etap 1 · Nieznane morze
 
 - **Fala 1:** Ślizgacz z Dna Morza ×7 (poz. 50); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
@@ -1576,7 +1576,7 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-### Etap 5 · Mała Fala
+### Etap 5 · Mała fala
 
 - **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×2 (poz. 50); Żniwiarz z Zatoki (wariant 3) ×1 (poz. 57); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
@@ -1630,13 +1630,13 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 - jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie nerwów]
 - **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie nerwów] są podwojone
 
-### Etap 6 · Inkwizytor
+### Etap 6 · Sędzia
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-### Etap 7 · Obracający się Zegar
+### Etap 7 · Obracający się zegar
 
 - **Fala 1:** Zwinny wyznawca Głębin ×3 (poz. 50); Wytrwały wyznawca Głębin ×3 (poz. 50); Fabius (wariant 3) ×1 (poz. 50)
 
@@ -1706,7 +1706,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 8 · Porozumienie Trójstronne
+### Etap 8 · Trójstronne porozumienie
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie)
 
@@ -1757,19 +1757,19 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          4 |         +3 |      2 |    1 |
 
-### Etap 9 · Operacja Odbicia Latarni
+### Etap 9 · Operacja odbicia latarni
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin.*
 
-### Etap 10 · Wzburzone Fale
+### Etap 10 · Wzburzone fale
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin, Miotacz z Głębin.*
 
-### Etap 11 · Rycerz z Baśni
+### Etap 11 · Rycerz z baśni
 
 - **Fala 1:** Ostatni Rycerz (wariant 2) ×1 (poz. 90)
 
@@ -1868,7 +1868,7 @@ Samotności nie udało się podzielić.*
 
 *Sukces:* Ciepło Grzesznika, który staje u ich boku, dodaje otuchy wszystkim Grzesznikom.
 
-W tej samej chwili uniesiona przez Irene latarnia rozbłyska i oświetla rycerza.  
+W tej samej chwili uniesiona przez Irene lampa rozbłyska i oświetla rycerza.  
 Płomień Iberii wskazuje drogę naprzód.
 
 *Bo w odróżnieniu od niego nie jesteśmy sami.  
@@ -2544,7 +2544,7 @@ Po tych słowach sędzia szybko odprowadził nas w bezpieczne miejsce.
 
 “…Ach, jeszcze jedna prośba.”
 
-“Zaniesiesz tę latarnię do Inkwizycji?”
+“Zaniesiesz tę lampę do Inkwizycji?”
 
 “Przekaż im, że pewien sędzia rozwiewał mgłę, przedzierał się przez trudy… i oddał swój los ojczyźnie.”
 
@@ -2552,7 +2552,7 @@ Jasna, ciepła latarnia.
 
 Iberyjscy sędziowie chyba właśnie po to stawiają czoła morzu, by ten płomień nie zgasł.
 
-Wzięliśmy małą, lecz ciężką latarnię i ruszyliśmy dalej.
+Wzięliśmy małą, lecz ciężką lampę i ruszyliśmy dalej.
 
 *Porażka:* “Nie znam tej twarzy.”
 

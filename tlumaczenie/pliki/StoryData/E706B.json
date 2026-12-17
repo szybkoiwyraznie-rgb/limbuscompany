@@ -1,0 +1,329 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Eee… pierwszy punkt to…",
+      "kr_sha256": "e515986651a42f047e1f3de009738e5f035d40d6c54fe450ceff8678c8eafe1a",
+      "en_sha256": "017e2ac82a2bf50fca7badce51766afbba3fcb8cf1b23933b10ad27594e2cdb9"
+    },
+    "dataList[id=10].content": {
+      "pl": "Czy to nie jest coś jak… zabijanie ludzi bez powodu?",
+      "kr_sha256": "3d6552576e3cf299da68f9462069edf34c7a71ad7766e835844b9aca8ac2e77a",
+      "en_sha256": "9b0e70d2b62c1adb4859706eef64d9b9da361d104b70422ed58866783187d072"
+    },
+    "dataList[id=11].content": {
+      "pl": "Skoro są w izolacji, to przecież nikomu nie szkodzą…",
+      "kr_sha256": "964e5f7b0987e2bc0bd9e0f81e70d33520000de7f4fd144e603b518b0ea4343a",
+      "en_sha256": "365015ef2bb31805b25c0d49b92100d3b3cf86891c4a15250a6b62f62c827f0e"
+    },
+    "dataList[id=12].content": {
+      "pl": "A temu co nagle tak serce zmiękło? Ej, przecież nawybijaliśmy takich tyle, że nie da się zliczyć!",
+      "kr_sha256": "3662ab6034ce9866e6d7be792550d8d547ca61e35918cfb439a8fac74b63dd2b",
+      "en_sha256": "6a0d2015d954dc77bdaba1ae9ffe3f99ca11a375c43b7c4d29291d5218ceb387"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ale wtedy była misja i nie mieliśmy wyboru, a poza tym…",
+      "kr_sha256": "790038e91a32636dce4c948ccebb779e04de6f0d5be9bcab4f6dd5b47838242e",
+      "en_sha256": "f66d5a3d583f12a7767b58ae52160d1bd79167dedadd225735d2c3768509f684"
+    },
+    "dataList[id=14].content": {
+      "pl": "Uważasz, że zabijanie, by przeżyć, to co innego niż odbieranie życia dla samego zabijania?",
+      "kr_sha256": "730c96fe7d54f24358356e1df9bfc1053389c2ef97ac8649c608000dfb26a36a",
+      "en_sha256": "3f5a4d887f71723f897d66e5c559d8e39fa55a3211ad3f74fd40631554e432ad"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "f6d7ce3b9d88cdc6f9dc336ac821aea94886282176aeb5b17de11461d4ca684e",
+      "en_sha256": "0bb769fc86d698971ccad8b171e162d3c938b3c329f6098a40823cb41af2917a"
+    },
+    "dataList[id=16].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=17].content": {
+      "pl": "Rozumiem. Ludzka pamięć jest najwyraźniej z natury ograniczona. Poza nielicznymi wyjątkami ludzie z łatwością zapominają nawet to, co działo się wczoraj.",
+      "kr_sha256": "cccd860a657949ed4475b4d766b0cecf9f15e0b890197944b27f10de1c871f5b",
+      "en_sha256": "e339db364aa32525b9193549f1ed9f04db02d6cf7d6bd4488cbba1155dbefff0"
+    },
+    "dataList[id=18].content": {
+      "pl": "Dante, jak myślisz, kim są ci, których prowadzisz?",
+      "kr_sha256": "d651fb6555aa840b9caaeab4a751f74b4d958e392cbf8363215d5a0914e6430b",
+      "en_sha256": "5449d7cfbcfcbb00bd6b674446b84dae4db528b763308a68501af22859a4d496"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ponieważ porozumienie między nami jest utrudnione, dam ci odpowiedzi do wyboru. Pierwsza: rodzina. Druga: przyjaciele. Trzecia: koledzy.",
+      "kr_sha256": "594567bfd81046de5cda0ae9aaf6f5d69459343fc2622a2915a21402b59561a2",
+      "en_sha256": "e58960dd51b45410ad313a9ee9ce2db8ce188a3c35426d49b256eed86d8ca7fd"
+    },
+    "dataList[id=1].content": {
+      "pl": "W którymś momencie Heathcliff zaczął czytać z kartek, szeleszcząc nimi.",
+      "kr_sha256": "9002e9dfcd8fd1e8adcfaf7c8129ba47cfcfd1a9790b5ab271a5f4a761272e70",
+      "en_sha256": "d72d3288d6763e351ba17df22ccab0ccdbbe37af82152383a59d6e1d26b7a012"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Hm… chyba najbliżej im do… kolegów?>",
+      "kr_sha256": "ad6a55d7a70a3f71ce57998308b677dfe3beb963c56bc3976ee24a7af960f5c7",
+      "en_sha256": "3402611105985aa1de3a71f47a15fb00a02ab5b92780b1a888c5a85d31523c36"
+    },
+    "dataList[id=21].content": {
+      "pl": "Pan Dante mówi, że trzecia, koledzy~",
+      "kr_sha256": "e9019badba816bfab46d646372677941a1b356e3aa7490a9bb27fbd0f42bf152",
+      "en_sha256": "cf1bfd5dee94b66f77e389a6669263485b62de75379020477262be7ba8d66587"
+    },
+    "dataList[id=22].content": {
+      "pl": "Hong Lu chyba usłyszał, o czym mówimy, bo przykleił się do szyby izolatki i pokazywał trzy palce.",
+      "kr_sha256": "8353d1e4adc29f2c0750e873895c8d8a0457f8c35e2864729dada8a9347db0b3",
+      "en_sha256": "a6be4edb86fceb3e331c701487dccc28e60cd7f65731b3a8c35a500ad3754916"
+    },
+    "dataList[id=23].content": {
+      "pl": "Źle. To było pytanie, na które prawidłowej odpowiedzi nie było wśród podanych.",
+      "kr_sha256": "cc59e969d18eeb2ac2bb353fd66a6527e0a92ac386fc16e6153192ff233675f0",
+      "en_sha256": "7d817bbe9caa23112431e8d4710b72d760297762dc04fd38cc5d7ce82e61a445"
+    },
+    "dataList[id=24].content": {
+      "pl": "Właściwa odpowiedź brzmi: ani jedno, ani drugie, ani trzecie. ‘Więźniowie’.",
+      "kr_sha256": "0495fd9fafff650c2b76bf2838492376ac5854cfe0b30d91a6bc3ab0cce5838c",
+      "en_sha256": "d4c7c54a1b465a5a2e0a834de3ba47c7e19b4bcdf8d74a4ad20cb66d21f8e32a"
+    },
+    "dataList[id=25].content": {
+      "pl": "Wiem o tym…",
+      "kr_sha256": "36d83807c925b872f005b83e6edeaac265b9826790b28c838f0ee86a63d1e05c",
+      "en_sha256": "9c6f8b5a00e8dfb71361cfd408c07c415977bc12faa72785bfa750412d2f9b26"
+    },
+    "dataList[id=26].content": {
+      "pl": "Wiedzieć to jedno, a przyjąć to do wiadomości to drugie.",
+      "kr_sha256": "f056b4e65840c034d0158321a5804a0399f560c8acf899af19fe12d4b7090910",
+      "en_sha256": "cb55749562bc16d2288bf5739499e2c066f42add2b064af2c4cbf83a355d5a04"
+    },
+    "dataList[id=27].content": {
+      "pl": "Gdy tylko człowiekowi zaczyna się wieść i zyskuje odrobinę swobody, zapomina, gdzie jest jego miejsce. Ktoś musi mu od czasu do czasu o tym przypomnieć.",
+      "kr_sha256": "a5eb2e68ea8c168cbf006cfdd306cda530c6e7d87e5dd8a6f8637d5968ab4620",
+      "en_sha256": "a562928ef894a47fb2c4788e74ce8a0e069a36026698a8faee7da40f3ea24c4e"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ci, których uwięziono w Limbus Company, wciąż są skuci łańcuchami i kajdanami. Tym samym nie mają też prawa odmowy.",
+      "kr_sha256": "255e5b10d1d69074d97758cc6923ee89b69ac1062f0152cb6861f5083dd2974d",
+      "en_sha256": "1d9ade67ea36fe5b1a07af1a486a744e7b2394970ee013232eca8fc7350e8a20"
+    },
+    "dataList[id=29].content": {
+      "pl": "A może lepiej pomyśleć o tym tak: to zwyczajne przedłużenie misji. Może to być jakąś pociechą.",
+      "kr_sha256": "056405f681e942406522ef8ca1470eddc5877f76fbf05a515a5bf863d08c18de",
+      "en_sha256": "d61500efb519b382d7d3565a64e9405a0f6c455db28d086669826b5bca9e4b30"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Niecodzienny widok.",
+      "kr_sha256": "09c2149343612e7519560ad3447b8618f0b96afe0860347fde46f8b5b16571dd",
+      "en_sha256": "be80c4a7a051c5a977e03034b7879a7d9aae548d4450e2f0cdbfd786d0f71e45"
+    },
+    "dataList[id=30].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=31].content": {
+      "pl": "<Owszem, są więźniami, ale żeby tak…>",
+      "kr_sha256": "eb5b53e2f35d7351191471ff3a6045d2666acd8629d198b3211f288ba953d51e",
+      "en_sha256": "02d7eff201bbbc8bbbc4330d9931a8616ef81ba5de50e5e7d6307dd91cf7b3d5"
+    },
+    "dataList[id=32].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nie musisz tłumaczyć. Po atmosferze mniej więcej się domyślam.",
+      "kr_sha256": "9156ce0bcbe2672314c3ce29aa73660468ae4ef1a9067e7501bb558e6b429dad",
+      "en_sha256": "1d161900267239cf5eb4734f00e94d2154bffe43183cee2f37a11ab1d4eb65cd"
+    },
+    "dataList[id=34].content": {
+      "pl": "Dante, ty również nie zawarłeś umowy z tym miejscem bez żadnych warunków, czyż nie?",
+      "kr_sha256": "7b60bf04556348c36ba31382ff50997e7cd1d6b895550b974d7563320092384b",
+      "en_sha256": "6dcdd18a3d531a1c9f02b0e42420a70fc600e375aadd83c4d91086a47deee98c"
+    },
+    "dataList[id=35].content": {
+      "pl": "Twoja pamięć, głowa, przeszłość.",
+      "kr_sha256": "b082f9b1c87e303a7c16b4759c55728e6d2a44da1d83fb1d41138d0c8c44d0ca",
+      "en_sha256": "40ade236b4ac95f3a8dbfd5cfd2e145ad957643817178d853a95ebef0cafefce"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wiele chciałbyś odnaleźć. Pewnie także dlatego znosisz to stanowisko Kierownika.",
+      "kr_sha256": "96a187f99e74b8c6eade88b3b1c36520a374d2fd8af1562ff77cc5430d19aa95",
+      "en_sha256": "54c3c8f60ccd2f4c046a540af7f16b88f6b148de77a39b486e33c5690af69e89"
+    },
+    "dataList[id=37].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=38].content": {
+      "pl": "Podsumowując: nikt z obecnych tu nie ma prawa narzekać ani okazywać sprzeciwu.",
+      "kr_sha256": "eace7a3dd28290b0a6508f4a5b9b2b96fd1e33a0875b8aa400c6555a9cf117d5",
+      "en_sha256": "862140a65db74f5b1d033a8929d42034a9b48e39a2a66edcfe7c54cfc30e5f07"
+    },
+    "dataList[id=39].content": {
+      "pl": "<Faust, czy on…>",
+      "kr_sha256": "bd1c6364257e1a0c183f293f5a9043130847a7cbb223d54283560e18a30567ed",
+      "en_sha256": "14dc3cb3c3bb842bc65084fb31b54c6d5630ecac1240805ee79db3077235a6ab"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ty, i ty! No. Właźcie.",
+      "kr_sha256": "5a3e3b1dc7091ac50f93239974f57a0e375592fc91e547ec88fa03b2dd48c1d4",
+      "en_sha256": "1399db54f2c33bded16c3189678ce1bac0fe611ee1bcafb7457307a0935680df"
+    },
+    "dataList[id=40].content": {
+      "pl": "Tak. To jego zwykłe usposobienie.",
+      "kr_sha256": "08d63efad90b6fbc301f9aff020877d2b13f871b4c741b69fe05c3ab7a24e419",
+      "en_sha256": "85003f3c583f20a38df9041864efa04c4cfccac2277f8a39959f6a6fee14b205"
+    },
+    "dataList[id=41].content": {
+      "pl": "Wie pan, nie mnie to mówić, ale pewnie ma pan wokół siebie sporo ludzi, którzy pana nie znoszą?",
+      "kr_sha256": "e6f969b088f1388ef760f00c3fa3a4e6b15bc341d0d4cc51b513070c72c76ec8",
+      "en_sha256": "fe94548597bebf841231eb43f62cc96b94badf4deb9106feb24d88fb9b9f507c"
+    },
+    "dataList[id=42].content": {
+      "pl": "Im ktoś wybitniejszy, tym więcej wokół niego wrogów. To co, zaczynamy test? Zaległości jest niemało.",
+      "kr_sha256": "44c8815aa978e5b779fa8935d1e98fc7c063fde7834e93506a9f7c84e84b0d91",
+      "en_sha256": "5014fec4f8890c294eea6314d4374b8ba472a745f0b4eaa5417191e509a4ca76"
+    },
+    "dataList[id=43].content": {
+      "pl": "W czasie walki pozostali Grzesznicy mogą obejrzeć na tej szybie prezentację o Peccatula.",
+      "kr_sha256": "4fe227008f2a9634c13a61439f964a6e98e284c0400a06a990fca59f023be6fa",
+      "en_sha256": "f5da12f78b2d4e9684440972b08a42702d57764e27f7946f28a62a569ff7c953"
+    },
+    "dataList[id=44].content": {
+      "pl": "Przygotowałem ją z myślą o średnim poziomie wiedzy, toteż ci, którym wyda się nudna albo trudna, mogą uznać, że ich poziom jest poniżej średniej.",
+      "kr_sha256": "97810e4c190a444d323bed0249d8c2ca83ec168edb8ffe993fc1a2ca1e725ec0",
+      "en_sha256": "8608d2d8b7931ed3522e2c6d9f99cf793c6f52533bfc34f3085a2181977eb141"
+    },
+    "dataList[id=45].content": {
+      "pl": "Wcaaale nie jest trudne? Wszystko rozumiem?",
+      "kr_sha256": "82b86f15502defc081b5eab38c7067dc4d6ff0b1481ec133c3a0a8f0fca8566d",
+      "en_sha256": "afa6efe17229e53908bbad944178f16e00c6467d1b38b092be1276b10b4de095"
+    },
+    "dataList[id=46].content": {
+      "pl": "Jeszcze się nawet nie zaczęło.",
+      "kr_sha256": "116404f6f55030fd462868fa27bd1cc358da83bb21bcb09ef6d14899f2b8f8d5",
+      "en_sha256": "4ab7fcbcbf509d97ac91be4ffbdfc68f83059cbc26c1c822a15e5965ac02a3b2"
+    },
+    "dataList[id=47].content": {
+      "pl": "Jak wiecie, Peccatula dzielą się na siedem rodzajów, a wy zaobserwowaliście dotąd najwyżej 3. stadium. <size=80%>Jak dotąd…</size>",
+      "kr_sha256": "ea0a817230ce5a92188d828341d366c1cf69b17b6e8845f16beb2558b0a30eaf",
+      "en_sha256": "c50a72314d69aef92bf569bc3f0b7a025e6e6f7974abad97754976279beb2e63"
+    },
+    "dataList[id=48].content": {
+      "pl": "Czemuż dodałeś na końcu, ledwo dosłyszalnie, to ‘jak dotąd’?",
+      "kr_sha256": "6d267c8df922d6b4d52761428d67fc76b8c16c55b6a11f0a957f73d84cdd83cf",
+      "en_sha256": "faf04bfe17cdc2b76b5dfa569cb3d96f834f06561eec43e95aa7249ed50c3e70"
+    },
+    "dataList[id=49].content": {
+      "pl": "Niezła uwaga. My, badacze, mamy zwyczaj niczego nie wykluczać.",
+      "kr_sha256": "0f094f1f6ea7329df1022734f2e7ceabee77465beba9a9858c79bd84d0e3b419",
+      "en_sha256": "a08c47f2bff1f5f82828bbbe9b32875ed97659811862b5355d36bc9e4b1fe79b"
+    },
+    "dataList[id=4].content": {
+      "pl": "Pomocnik Heathcliff wskazał Hong Lu i Sinclaira.",
+      "kr_sha256": "81037f94a712f50fff595320de89f97f10307c779a3fba0015a43ea62a268951",
+      "en_sha256": "6a6090e6919b050f0ebcbef39a3296a7f3b777e8f042a2353ce3037e7fbc01c5"
+    },
+    "dataList[id=50].content": {
+      "pl": "Krótko mówiąc, jeszcze tego nie zaobserwowano, ale może się trafić coś powyżej 3. stadium.",
+      "kr_sha256": "3e146049af8b31cb2b40103f260cfa1f7b2536bf35a631c65e983b759947c9f9",
+      "en_sha256": "eb58e0265419021d7ac9bfb2f99a49532432e02ab7d65821e5fa144cdf4c5486"
+    },
+    "dataList[id=51].content": {
+      "pl": "Tego również nie przesądzamy.",
+      "kr_sha256": "3847b972f457a6510f9ba086bdb0e9a8791e05a6a3d0b1d386110300f7d21a56",
+      "en_sha256": "7245a37e838e9172f67a58f88f22d7be2da8e82dcb792b36d5c1ce0c7e84fe71"
+    },
+    "dataList[id=52].content": {
+      "pl": "…W każdym razie: pierwsze Peccatula to czerwone Peccatula Gniewu.",
+      "kr_sha256": "f16582cfba3b469641d091f80d6273c61f0c3bbb9538a4fb806f89357d21f362",
+      "en_sha256": "d88618e1bcff3ee2c96c706cd2c17228f9543c044848ab33e577da04f13cf51c"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ogień, raz rozpalony, dąży do tego, by palić, dopóki nie zabraknie czego palić.",
+      "kr_sha256": "f9f13fd17ac1ca02ab114d3fcdc7ae58f5cff1baa9a38b1ea514c88dc7353791",
+      "en_sha256": "39e94760fecc6bf14efe234bbca6a03442f6bcb3fb04007a5eba323e7e5419d6"
+    },
+    "dataList[id=54].content": {
+      "pl": "Czyli ‘zapalczywość’. W dosłownym sensie.",
+      "kr_sha256": "8b683d8417eb9557f565e9870020028dc7bb9fa1e2b4cc27fcd1cbf9540f0d77",
+      "en_sha256": "d6b7ebfacb8b65b25fb79623d3631ac9e9dd5a93a9bf2c478d7ecb9f3ec12e31"
+    },
+    "dataList[id=55].content": {
+      "pl": "Skoro o tym mowa, ty też czasem okazywałeś podobne uczucia, Sinclair, prawda? Krzyczałeś wtedy tak, że ledwo panowałeś nad własnym ciałem.",
+      "kr_sha256": "9ce0b28525636da287889e0dc03fb28112de215283e2bea55cf450cca1ca6bd9",
+      "en_sha256": "9bc90b9d71f6e8e2a8215bc1e322fbef674fae72ae44cd5ac901f27797680475"
+    },
+    "dataList[id=56].content": {
+      "pl": "…Hm.",
+      "kr_sha256": "b5b89112c81759fac65af960b3e347d9a7f449c6f1250c37291f666dda8da4ff",
+      "en_sha256": "a2ab334cb7ce244e95cc5fe89e9d3d629e7f1636f2f8b27a4304fcf42de87f87"
+    },
+    "dataList[id=57].content": {
+      "pl": "Za to pana, panie Hong Lu… chyba nigdy nie widziałem zagniewanego.",
+      "kr_sha256": "75db280cc1000ccc05db5d0a0a8e1780db119403d64ab606376c33b4af94d819",
+      "en_sha256": "0e01752ab2fc0aba1a5b570bfedec2f376b9a07b1b91018881d40bced7e1b7fe"
+    },
+    "dataList[id=58].content": {
+      "pl": "Aha…",
+      "kr_sha256": "55ee1ecfcff56e40bc099ce1288e0cd5c89f0b5f1c5243a0824a783c183acf81",
+      "en_sha256": "f88f84e6b067dd19d24fdb203fa35d4c24af31fad08629da4786c488d5605079"
+    },
+    "dataList[id=59].content": {
+      "pl": "Gdy człowiek pojmie, że coś nie ma sensu, iskra nie ma od czego się zająć.",
+      "kr_sha256": "96ed3ba99cdd1c3cd8dffd39291f50573031c51a027af98c0b8a34eb61ec01be",
+      "en_sha256": "e04d6a715b32518e420f8fc88bd98b05a929244eb92a1537a8d646bb78d93d49"
+    },
+    "dataList[id=5].content": {
+      "pl": "Halo, halo. Dobrze mnie słychać?",
+      "kr_sha256": "4a5bf399a7266d77275a4c7d81905a3ef504a6e675073d026687868339f09315",
+      "en_sha256": "8fe29da41c30ed69927027a26161497e1d8590bcb526e51934d3a82a965cc201"
+    },
+    "dataList[id=60].content": {
+      "pl": "A… więc… tak to jest…!",
+      "kr_sha256": "8905685da5662902ca4fd9e569525c9bbc07d525431f0a7f5b21685128373148",
+      "en_sha256": "8b4074bd00e0b42415c2d4ce0bc61af240129230ca58ceed24c9327661312535"
+    },
+    "dataList[id=61].content": {
+      "pl": "Choćby pan Heathcliff i pani Outis nie wiem jak mnie gnębili…",
+      "kr_sha256": "287f50b4e3e3a87d094ef4439d00a2fc5ced852b75e66f240a1d2e6cd2007086",
+      "en_sha256": "224739e5ddb46861c532e229ad49d658577e62ceb5d28d2c60f22ef83996f1fd"
+    },
+    "dataList[id=62].content": {
+      "pl": "…okazywanie gniewu… nie ma żadnego sensu… Chociaż kiedy musiałem ukradkiem nadepnąć panu Heathcliffowi na stopę, trochę się ucieszyłem…",
+      "kr_sha256": "39142866df3891db668520c8a78a132591d8134e1fe2283f16192dc9c176421e",
+      "en_sha256": "8463fd49594f370d37f17277289a4b37b91be7483ce3c14ba5c19a7f4b080d56"
+    },
+    "dataList[id=63].content": {
+      "pl": "<Co… coś ty zrozumiał…>",
+      "kr_sha256": "063442752c21246b5f477ded1f0668a1ef96b22fcc2afcdba1a2077f3c63bdc1",
+      "en_sha256": "067e61a309c92ad1e8c63c8fdcbaee821aef6b9eb0a5db67691b1fd155e9aff3"
+    },
+    "dataList[id=64].content": {
+      "pl": "Tak, właśnie o to chodzi.",
+      "kr_sha256": "84ff6172ab639b4bf8c2f8e3e8a086afa7f22898dd884565c1d074f44e44fcde",
+      "en_sha256": "0f2fdc0e948ad6be7e4caa0fd839eee727b2b908ca16a770f863fea8a096cb50"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jak wiecie, Peccatula to osobniki, którym nie udało się nawet ulec Zniekształceniu.",
+      "kr_sha256": "7b3e38afdc52262a2f80704d4251a3d606c81b0f34dc5a263715a361e53cd420",
+      "en_sha256": "9a188b257fefe00c47e2f94429524e02eca8e5c40979084af3e9b1078ba0ac2f"
+    },
+    "dataList[id=7].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Chyba znowu będziemy walczyć z Peccatula.",
+      "kr_sha256": "dbdf141c5f3d7272ab47dc77e59a30e7caf1b70fdee78f97c3a505705bbe7994",
+      "en_sha256": "f4fcd041c5afc4aa5477b356c9275c5fa93492d16a57a72cc3cb042a4a3737d4"
+    },
+    "dataList[id=9].content": {
+      "pl": "A, coś mnie od początku gryzie.",
+      "kr_sha256": "88e195dd4628e7b8e16bbf6890a6a94f44a09bcac9ae5169d7a50ec92b38ed96",
+      "en_sha256": "63dac51429baaea5ae90cbde01e198eddb206fabbd4397be9cf385df57021d55"
+    }
+  }
+}

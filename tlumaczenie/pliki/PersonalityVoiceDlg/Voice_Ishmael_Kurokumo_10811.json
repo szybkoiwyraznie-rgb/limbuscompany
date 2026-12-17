@@ -8,124 +8,237 @@
     "dataList[id=battle_break_10811_1].dlg": {
       "pl": "Ugh…",
       "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
-      "en_sha256": "47018c07a29d6b658259a3e555c1d653359142941cb8b7fc8335341523f60b99",
-      "origin": "ai"
+      "en_sha256": "47018c07a29d6b658259a3e555c1d653359142941cb8b7fc8335341523f60b99"
     },
     "dataList[id=battle_clear_10811_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
+    "dataList[id=battle_clear_10811_1].dlg": {
+      "pl": "Chodźmy. Heathcliff, uprzątnij te śmieci i wracaj. Trzeba zameldować na górze, więc pozbieraj przynajmniej te trzy łby, co się tam walają.",
+      "kr_sha256": "fffd228391cc301d4b2d10dcea9a25b9245c88f4f1d9e11be4f1ecf1864f0cc8",
+      "en_sha256": "35574f4f1ce7f654194de26dcfba47c11c057559187a5d76d3c344372d005ab9"
+    },
     "dataList[id=battle_clear_ex_10811_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10811_1].dlg": {
+      "pl": "Nudy… Wasz szef nie żyje, więc teraz będziecie harować pod naszym Syndykatem. …Za rodzinę nikt was nie będzie uważał, więc znajcie swoje miejsce.",
+      "kr_sha256": "bfc1019183c18696b99d6530466567dca9da70c825bd784268b948e64956b21a",
+      "en_sha256": "5622bab848d18f47505972dda34a8600177f609d305264ad5ea4f46801127e61"
     },
     "dataList[id=battle_dead_10811_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
+    "dataList[id=battle_dead_10811_1].dlg": {
+      "pl": "…Khe. Trzydziesta czwarta… dotarła tylko… tutaj?",
+      "kr_sha256": "09a0161abcd229231869062daf008828d933dcd11542a9fd22700d4880e8c6b0",
+      "en_sha256": "4571531f1c2a9cc70d648b4e99b2e757d459275492729eeba680d2995a069ade"
+    },
     "dataList[id=battle_defeat_10811_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10811_1].dlg": {
+      "pl": "…Kto pierwszy wszczął tę bezsensowną bójkę?\nPrzecież. Mówiłam. Żeby nie rozrabiać na mieście…",
+      "kr_sha256": "8f31686939dffafbfca1a53bbd6a3c4c5bed3c22fbabf26744a4ba6829fe962b",
+      "en_sha256": "d5e047017e302bb775ee64de9538bc9833576bedf8ff559fa6a79466c2ea0430"
+    },
     "dataList[id=battle_endcommand_10811_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "053b948fd924fe757327e81085b33c9f07fb8cbdc9dd3929b759e8d75248ec53",
-      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
-      "origin": "ai"
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10811_1].dlg": {
+      "pl": "Idę.",
+      "kr_sha256": "d421f4ab3a9699b4d07deb0345df7b74d6aafa0bb64ee6a44fc4860fac23e4f9",
+      "en_sha256": "0223b7a33361bd038fc314b8e602d6ace15009535921cb2214f44f146a67e0a2"
     },
     "dataList[id=battle_enemy_break_10811_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10811_1].dlg": {
+      "pl": "Ojej, nawet nie zauważyłeś, że cię cięłam?",
+      "kr_sha256": "94f7172703e6fd4aab1beb2decbe914623968c19cc5a52a57205a7c96fdf85c4",
+      "en_sha256": "7727997b0824186f5184a317f7fd6685063ea81ddd27b41419f58eb8aec7ce6b"
+    },
     "dataList[id=battle_kill_10811_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10811_1].dlg": {
+      "pl": "Z takimi umiejętnościami krzyżujesz ze mną miecz…?",
+      "kr_sha256": "1763662a28737132306e5d2b9126252fe19f0cb7cd484579f1a84bedd1b226b1",
+      "en_sha256": "9980680e7728137fb2b47af782689ce7d42e7ac699ccda3cee424825a6d94307"
     },
     "dataList[id=battle_select_10811_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10811_1].dlg": {
+      "pl": "Masz jeszcze coś do powiedzenia?",
+      "kr_sha256": "dcfbf9825d5c156ebdb26ab3c0525ce3523ed18337bd6365bd8a7767f76e9b9f",
+      "en_sha256": "7d56648ec04fe64e683b63926238f9a8d2a73fd496944149b6b706b15342f30f"
+    },
     "dataList[id=battleentry_10811_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10811_1].dlg": {
+      "pl": "Doskonale.",
+      "kr_sha256": "4962e395df0ea75dfe0f70fcab75344b821c275b08a8d9268fd23957746e810e",
+      "en_sha256": "b4791ba04377a68f74584b96595ca1a904790bd2eb67e0337fadbec0d35a4f76"
     },
     "dataList[id=choice_fail_n_10811_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10811_1].dlg": {
+      "pl": "…Sprzątanie trzeba było zlecić chłopakom.",
+      "kr_sha256": "24900187aec83c93bfdae99885d6938122e23a903e4ba6bbd0d6b993025212a8",
+      "en_sha256": "86db0ab1c61fc0fc1762032cea85f425ab328d8ff18b5afc5a6b69187f589217"
+    },
     "dataList[id=choice_success_p_10811_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10811_2].dlg": {
+      "pl": "Ha. Nie ma komu tego zlecić…",
+      "kr_sha256": "0389e2be83c985aac3e4eb6a2d5dff1c8309cabfc7c7a6f10a6daba344e94cfa",
+      "en_sha256": "15a08e75fc5885f4b3e2fe2389a2b543141308dd3582f9063b33bec43646dadb"
     },
     "dataList[id=formation_10811_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10811_1].dlg": {
+      "pl": "To ja mam się ruszyć?",
+      "kr_sha256": "1f278bbbb404ac29161927ed23f9a0d3ee48b4fe434dce3dd4cf6984f7a2f02d",
+      "en_sha256": "441b0edfcac013d42f1db0ca723028b1f3ffe3711c12d55027bf53e958406412"
+    },
     "dataList[id=gacksung_10811_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10811_1].dlg": {
+      "pl": "Trzydziesta czwarta wicedowódczyni Klanu Kurokumo, Ishmael. …Przyjmuję twoje wyzwanie na rozstrzygający pojedynek.",
+      "kr_sha256": "13bdd74d1aca2249a6e71f92c53d7cdcc6df2856c25086828b439e5bdc562c2a",
+      "en_sha256": "902e7b2f5f97e1cde85c9c227f86ba4494cb9419a213283750ea4794953dd2a3"
     },
     "dataList[id=get_10811_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10811_1].dlg": {
+      "pl": "Jeśli ma pan sprawę, proszę przyjść później.\nNie chcę, żeby ktoś mi przeszkadzał, kiedy czyszczę ostrze.",
+      "kr_sha256": "dac6d3001761c908c76fc13e86b5aada745e1a7d1cbdcd1d7a38017a1466b07a",
+      "en_sha256": "976354708c6e78264042f4d625797fe9deca3923fdd1cfc9f191161b4b4eea3b"
+    },
     "dataList[id=lobby_morning_10811_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10811_1].dlg": {
+      "pl": "Dzień dobry. Dziś jest narada Syndykatów, a do tego zaplanowano oddanie daniny Kciukowi, więc przedpołudnie zapowiada się pracowicie…\nHa, może dlatego, że zajęłam to stanowisko w pośpiechu, ale kiedy jeszcze sama muszę układać grafik, głowa mi pęka…",
+      "kr_sha256": "2ada3d4fb1057bb1772b0847ccaa06cc63c40f6cb89a4d6ce32535c26ef6c3cf",
+      "en_sha256": "03f663e554d4854d56420c80df15732d87cc65799aa8d07a5de6b4acf46645bb"
     },
     "dataList[id=lobby_night_10811_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10811_1].dlg": {
+      "pl": "Nie łaź tu po nocy, jak nie masz nic do roboty, tylko szybko do… Ach, przepraszam. Myślałam, że to któryś z moich ludzi.\nI tak jest urwanie głowy, a jak się taki upije i narozrabia na mieście, mam tylko kłopot…",
+      "kr_sha256": "2e2e37ec22cce94f281a1ab7d1bdf72c8a40e0f21a7b49e13806edf029789ff9",
+      "en_sha256": "91fe4f6a652b8d28bb58cd38ea21d38b86221301402f8fd2c6c2cd721eaf5633"
+    },
     "dataList[id=lobby_noon_10811_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10811_1].dlg": {
+      "pl": "Ach… Poprzednia wicedowódczyni dość chętnie jadała obiady z podwładnymi. Ja mam trochę inne zdanie, więc tego nie robię.\nPrzepychanie się z dołem też potrafi zmęczyć…",
+      "kr_sha256": "6da2c627c3f802ec02c741323eb37d3bac3a0f06f0338de5b2da8228ef00fc47",
+      "en_sha256": "6ad96397989bd53f984f4c1790076a30eb8d142ac9788ea05e4a78f5fbd92ee3"
     },
     "dataList[id=neglect_10811_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10811_1].dlg": {
+      "pl": "Nie działaj mi na nerwy. Jeśli masz coś do powiedzenia, to szybko.",
+      "kr_sha256": "4d14270523967854bc404d531803d88f8bcbe989338d1e7165ce8024d413ee67",
+      "en_sha256": "46e3091d96242e3de325fe2b1009faa199198653de30e4a212e1b5cb7edbca4c"
+    },
     "dataList[id=smalltalk_10811_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10811_1].dlg": {
+      "pl": "Kokuuntō… Prawdę mówiąc, nie sądziłam, że dostanę go tak wcześnie. Odkąd przyszła wieść, że poprzednią wicedowódczynię wciągnęło nagle jakieś miejsce zwane Biblioteką… już nie wróciła.\nCóż, długi wakat na stanowisku wicedowódcy nikomu nie wychodzi na dobre, więc może nic dziwnego, że dowódcy się spieszyło.",
+      "kr_sha256": "4348c3cdfb56a8b7a9574e3102367f78c3c7aebb981cf902871767e36b12c077",
+      "en_sha256": "eb1b13648716da8c37fe6745f9cc0ece5f3d660fd5417ffd75a1404ef2f72f85"
     },
     "dataList[id=smalltalk_10811_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10811_2].dlg": {
+      "pl": "Dowódca… Teraz ma protezę zamiast uciętego nadgarstka, no i swoje lata, ale kiedyś był niesamowitym człowiekiem, jednym z ‘Dziesięciu Ostrzy Wschodu’.\nJest bardzo wesoły, ale kiedy podchodzi do czegoś na poważnie… samo patrzenie na niego mrozi całe ciało…",
+      "kr_sha256": "1515357d89ed3bc1ca92ec5df09b4f68918e1ffd6f9a7875d8d3e8f2c201fe0b",
+      "en_sha256": "4d152164622554f19177f2051e27b0875b97fc907313e802a8da65f74de0af08"
+    },
     "dataList[id=smalltalk_10811_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10811_3].dlg": {
+      "pl": "Haaa… Aż mnie nosi. Jak nie ma grubszej sprawy, to i okazji, żeby wyjść i pomachać mieczem, jest niewiele. Do tego trzeba uważać, czy dół się dobrze sprawuje.\n…Kiedyś było lepiej, kiedy ucinałam ozory pyskaczom…",
+      "kr_sha256": "995a53b1c4ea965acda2bcb42a032b724d7436efc339efe8df67ae5864575590",
+      "en_sha256": "d671d5d4e3986ce566e792b904b946f588cb7a7e0cfa593a6f91d388036e4f8c"
     },
     "dataList[id=smalltalk_10811_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10811_4].dlg": {
+      "pl": "Mam nadzieję, że nie ściągnęliście mnie tu tylko po to, żebym rozprawiła się z takimi płotkami. To nie jest zaczepka na ulicy. Jeśli Syndykaty z narażeniem życia wołają o ‘rozstrzygający pojedynek’…\nto chyba oczywiste, że muszę zobaczyć gębę waszego szefa?",
+      "kr_sha256": "b2379971dc2a343088ba62d6f0c4150e2f835da094e7fbaed14bc10a350cc8ea",
+      "en_sha256": "5573490c27b4c7b3efa111e3c78beea962a6e702c3cac8c77968939ef4c8db12"
+    },
     "dataList[id=smalltalk_10811_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10811_5].dlg": {
+      "pl": "Takie są reguły Zaułków. Tutaj spraw nie załatwia się ozorem. …Jak tak pomyślę, to bezczelność. Zabiorę też jedną twoją rękę.\n…Ach, znowu przejęłam sposób mówienia poprzedniej wicedowódczyni.",
+      "kr_sha256": "649f15f66dc2c910492ba3f53b6feb3d38406cd736abdf9d934a219c3ed41b1e",
+      "en_sha256": "92eb42def07ea9ca778cd7974e2b7ddd0a88958d9b12a1c6706f548486d47432"
     }
   }
 }

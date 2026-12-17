@@ -1,0 +1,254 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czemu się nie poddajecie?",
+      "kr_sha256": "1cffda8b5204c8dbcefe74925c24883945ecc2b7bf4c4bb8ec6f3c85c97ddf6a",
+      "en_sha256": "caf82b8749b42cbffb0083b39abb95382f97e3e870d8699043118b31e48245cf"
+    },
+    "dataList[id=10].content": {
+      "pl": "Co za bzdury…",
+      "kr_sha256": "47301676750346a2df835f30f434f4b8c3cdd2a2a10b6607eb49cb96577d20c7",
+      "en_sha256": "5bddaddaf50ab398feb6d11331f88b44e9ea0528146705f3c523b5323bd75438"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie chcę już nigdy odchodzić, zostawiając druha za sobą.",
+      "kr_sha256": "ed8b73eb248c03beab355e5de49bc6dbe524d572b6666bd90d1c086ac63febab",
+      "en_sha256": "5946ba89a104cc267657984e0a7e5aaaf3b0348cd3b2e81a085512b8ae25cf3f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Bez Donki w autobusie będzie smętnie i tyle.",
+      "kr_sha256": "8257ca09894f2f87e4fd6939f8103e8b404b78909928127f4b33d30146034631",
+      "en_sha256": "70139816f663f4bc7075576a2693599fa6b3b392cdcebc7eabb9f0253bf6d976"
+    },
+    "dataList[id=13].content": {
+      "pl": "Grzesznicy jeden po drugim zaczynają dorzucać swoje powody.",
+      "kr_sha256": "74a8201dfa259e0b6a8c2331d3442e4a57ab25bcdc7c72010a527cf8868f77e9",
+      "en_sha256": "25881610db21c0aa78797cb1b355452f5e4f67e7db0f4e7b4763bfc26c1b5f00"
+    },
+    "dataList[id=14].content": {
+      "pl": "Choć widzieli, kim jest Sancho.",
+      "kr_sha256": "b6ae65bca4f204fea59091e61ff2667373643a5a8b1ee1fda4f87fba6dd864f6",
+      "en_sha256": "a2e17c281af77636378b9e079748d78acf07313b1cab4f7686201d9139457b84"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jeszcze… tylu opowieści o przygodach nie słyszeliśmy.",
+      "kr_sha256": "03b48a81af77b423581773c9f8c6ae0aa1d7b652c44c213e4f54889cb5c61d97",
+      "en_sha256": "7d4230a7a54837347800daf6c94db17dc7fc7437b1b235c4f3c97f46d3d5770e"
+    },
+    "dataList[id=16].content": {
+      "pl": "Musi nam pani opowiedzieć więcej. Tyle historii urwała pani w połowie w autobusie.",
+      "kr_sha256": "9d7506e731d663bcfa2b41dca827eaa8c19c8cf21761a34360463d57e4947f93",
+      "en_sha256": "7b74cb45f6a8b2acb58aeb1c7adaed9f08b5003a7fb75ef6438b540ffea9f833"
+    },
+    "dataList[id=17].content": {
+      "pl": "Bez cienia strachu podejmują opowieść.",
+      "kr_sha256": "04aec2649e927614c7d202800aa2655ca3cee86fe0b99355a120064db4600776",
+      "en_sha256": "b7059a2a17df36ab42421cc464e6b1a902518e19d3cb0b38541236ea61fe8ca8"
+    },
+    "dataList[id=18].content": {
+      "pl": "Kha! Cóż za emocje!!! Czyż to nie jest właśnie przygoda!",
+      "kr_sha256": "4174009d98bca9fb9637833705b6df00c7a6e4cabe38535113e83fa4f6f499d0",
+      "en_sha256": "d5e0dad214e8ad1997b2582f12ff90b9a14191fba450749447ddde0e7f631889"
+    },
+    "dataList[id=19].content": {
+      "pl": "Cóż tu rozważać! Prawdziwy bohater nie ugnie się przed żadną przeciwnością!",
+      "kr_sha256": "efa45158a009aaf9f79bc2525cb42f18450823f62b1c62eac3d1850712fb44e0",
+      "en_sha256": "6537bfaf9e134f111de73d41ce88bb8d1e898313f4808ad29f6b3c30b9cd7e80"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przecież to wy kazaliście mi się opamiętać.",
+      "kr_sha256": "6eed2a25e5f0f9ec0937cf48c28cb2d9bc0c1fa135d4677e7adaab4441e32463",
+      "en_sha256": "ac1423e343da126555f837091dc7b60a38cee15862761688b266ca5c5df71bbc"
+    },
+    "dataList[id=20].content": {
+      "pl": "Przestańcie… Żeby dla dobra wszystkich ktoś musiał żyć w niewoli, oglądając tylko rozpacz…",
+      "kr_sha256": "86a6ad0363def4bcf2f04fbbcdd04adcfd928c55c776c6fdba35e9c8c1ace5b7",
+      "en_sha256": "27bb8e5b3043ed7bb1cd5de5b08beaf445cfd8c6d6a07a794d675e605f76965f"
+    },
+    "dataList[id=21].content": {
+      "pl": "Złe plemię trzeba wyplenić za jednym zamachem, by sprawiedliwość mogła stanąć prosto!",
+      "kr_sha256": "8fb05f71f2112a13e6e2f42e95886ecdeaff365aefdcbb0eabbb680eaa6e72f9",
+      "en_sha256": "4cb83ae7d5fb833c66a1d629ea24030ee212805eb656a532c5154f67077713d1"
+    },
+    "dataList[id=22].content": {
+      "pl": "Negocjować ze złoczyńcą… jakże to…!",
+      "kr_sha256": "5e03d47ec528e9964223df4c2fd17b6695a98e3ae9523b6b9045ef4b0b032ac6",
+      "en_sha256": "e818af28b067b0054c5fc33a692bd38cf3694c6d08572bbd4e23104ed76f6029"
+    },
+    "dataList[id=23].content": {
+      "pl": "Zatem naprzód!",
+      "kr_sha256": "4943dc8463b78fb4b11d76b12729564ee41cc37b0dea05bae6e7b0c9897f99b3",
+      "en_sha256": "2427e598b271e722e926cb585caeaa8cdd4fab4dc4a146a8a09e2bddacd3aaa0"
+    },
+    "dataList[id=24].content": {
+      "pl": "Kiedy słyszałem te twoje bojowe okrzyki, Don Quixote… sam nie wiem kiedy, przybywało mi sił.",
+      "kr_sha256": "f85dbbe30841f44512aa72421d913bbcddd12f1aab42c772039326d522991a67",
+      "en_sha256": "9b10dfa967862611897a250958e7acde27dde7509a3f7fe60b5ffcad0603f9f5"
+    },
+    "dataList[id=25].content": {
+      "pl": "Mnie tam raczej odbierały siły… ale, no, parę było zabawnych.",
+      "kr_sha256": "64cfbd284305f874973a1b2883fdc880f12593dc7754c6cda599892c12c7ff36",
+      "en_sha256": "c2778e05cea6f60b6cb5d208730f7ea6e4c2991944b22035df146a539e567a51"
+    },
+    "dataList[id=26].content": {
+      "pl": "Co prawda czasem pchałaś się na oślep i wszystko się plątało…",
+      "kr_sha256": "80da2f5e782a6d2cd813baee6b14c9dfb40a51cc8eb0dc82517fe6c15cbdc4f2",
+      "en_sha256": "158ee1aa501a0824831fc44b2ad6c38d7166c27babba3a537c392c96d043e59c"
+    },
+    "dataList[id=27].content": {
+      "pl": "…ale to i tak lepsze niż ciągłe zmienianie zdania.",
+      "kr_sha256": "abeb59dc9d9fd66f903368970790dcf93df73d15634b4b8a130cf25723624043",
+      "en_sha256": "3acb705320a17ff53f58a80402a43907b185130d112be43d7f48dcc50c6021d3"
+    },
+    "dataList[id=28].content": {
+      "pl": "C.Z.S. to coś, co raczej lubię.",
+      "kr_sha256": "cf50868ded583479e52ddb09a3f5865eb6d9e714efd55ef547122af648104cc2",
+      "en_sha256": "68c9d688f61df5f64e80d9315fea69ef5c9ecb0cd3ef7927e777234e9ca05404"
+    },
+    "dataList[id=29].content": {
+      "pl": "Właśnie. Czyny zamiast słów… Zawsze pierwsza wychodziła pani naprzód, kiedy sytuacja była niejasna.",
+      "kr_sha256": "bada13960050bdf2a4d4c2eebc38b9e023493224a2cff4540d9728603c3f5a4b",
+      "en_sha256": "226c7fdb6e6cd67858bece793c33328db43a2ccfc94dd01627e704916b32eddd"
+    },
+    "dataList[id=2].content": {
+      "pl": "Czemu ciągniecie tę beznadziejną walkę?",
+      "kr_sha256": "0e5969455d29aef8b736eaebcd23faebcff197eb2ba8695b6991a84c71738927",
+      "en_sha256": "0f6aa3750407b4bc9cab9dd71be0b7c95d25d6a57258a4456121cdf30d920bf7"
+    },
+    "dataList[id=30].content": {
+      "pl": "Więc tym razem my…",
+      "kr_sha256": "11b5af9f87245cf9a30e1cde9592f860b579797a6b33239073a11c0b17f2f799",
+      "en_sha256": "131466725201f1a6ea74770d1ff464dd35cc4ecd0fcc09ee4cb489a097481919"
+    },
+    "dataList[id=31].content": {
+      "pl": "…żeby przygoda pani Don Quixote jeszcze się nie skończyła…",
+      "kr_sha256": "89ab9f50a87d5e9396144351ea6c7e30c6a08bc2dcfc1cb97af1151718a6abef",
+      "en_sha256": "be984077b90749ca9daabc136b63240d3777fab816a15bd3cada9352201eca51"
+    },
+    "dataList[id=32].content": {
+      "pl": "…żeby opowieść trwała dalej… czy nie powinniśmy wyjść naprzód?",
+      "kr_sha256": "cf1b5f510a377cf67593cfe3b53583a297e7211accb8263f4994a91f7c9aa26c",
+      "en_sha256": "0e010fda25172254a2c0aad44488d7608eae09049bdff4bd5b50851ef082e516"
+    },
+    "dataList[id=33].content": {
+      "pl": "Problemem wydaje się to, jak.",
+      "kr_sha256": "8da5033d0295df281d5ec51cd173ed8de05f9831501ec678d4f5479d1df1f745",
+      "en_sha256": "f8a96597613a0c98603b0f414bf8102808b977f189cd5a6febd0a71632dfe16a"
+    },
+    "dataList[id=34].content": {
+      "pl": "Co, chcesz ją sprać, aż się opamięta, jak wtedy?",
+      "kr_sha256": "7319ebe006c373cf211d152d927e3d4c7f732f5e7deaafee0899eaed44d5c0e1",
+      "en_sha256": "442f41195b8ede1102d445252ab90b08bef78af6870c2d1fe049dcee56b131de"
+    },
+    "dataList[id=35].content": {
+      "pl": "Nie.",
+      "kr_sha256": "d2dd73140b46bac5a41e48ecf8a55f84cc31ac6613cd410b7fcb568443e7fb14",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ja wolałbym, żeby pani Don Quixote się nie opamiętała.",
+      "kr_sha256": "3b9a9d6f1e6691bcd114680cd7ab4c1c807bff3e203af66bd2fa83953b7ab0d3",
+      "en_sha256": "a3cfad10c6f14a6beaa992d946733b86565a4f308090d69c3f57ee1364a97f6e"
+    },
+    "dataList[id=37].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "7e52df5307a7416d6f2f874a8d983a3d0351ac5b6c826a10e8c6e6d1f62cfa35"
+    },
+    "dataList[id=38].content": {
+      "pl": "Kierowniku… nie wiemy, ilu ludzi zabiła w przeszłości ta istota.",
+      "kr_sha256": "eb6f16175f04983ccbe1a7daaaa9a458418443fa87fe8567e279af51f21fb80e",
+      "en_sha256": "3c3e7efde2ec293376652d143a08f8bf88b11b0e1f9a130134cb53fc5246485b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Mimo to… Kierownik uważa, że to w porządku?",
+      "kr_sha256": "4d3754fd7433b003fc62b07e2701f5aae121015ea399380f8455105d51c45a04",
+      "en_sha256": "b5a03977144701a51218d8337dcadc73ef9c7e9807c543ea29b4a879710927a3"
+    },
+    "dataList[id=3].content": {
+      "pl": "Opamiętajcie się. Nie jestem… tą, którą znaliście.",
+      "kr_sha256": "a6daf8f51564bc22047cba36ad4241250eedc1c80750c12e4fb63251d8e0fb0b",
+      "en_sha256": "a92bad54ab5af7b2a916c49eff0d1c23310cc052b3c04707bdada3745512ac4a"
+    },
+    "dataList[id=40].content": {
+      "pl": "<Tak.>",
+      "kr_sha256": "6336c382959d4b02fafc413e8227b39d1bb3d7dc08051a4c2dc4790f50e3a0ef",
+      "en_sha256": "75d270c5c3f8ff6ca678d0eed4c6462b339c33eb79b031f210024afb36f69360"
+    },
+    "dataList[id=41].content": {
+      "pl": "<Kiedy przyjdzie czas, by się opamiętała… to ja zdecyduję.>",
+      "kr_sha256": "e9044125194e24d6fa2e8b90f831802f60221be6166532975abe6132b252568d",
+      "en_sha256": "d6e459a162d3efd97f1c035c7632b346dba36b5835364a2421e479c1115cdda1"
+    },
+    "dataList[id=42].content": {
+      "pl": "Bez względu na to… jaką przeszłość mają Grzesznicy?",
+      "kr_sha256": "fd9ee5c97fcdb320da52180598787ceb9e5bb7635b089eac70afc1a8eb28b9fb",
+      "en_sha256": "05eb5d057a5c47abc888faaa39c6ccbf7ab3a2a7b2b9a092ae1ca92d1510286a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Nawet jeśli zabili setki, tysiące, dziesiątki tysięcy niewinnych ludzi… Kierownik ich przygarnie?",
+      "kr_sha256": "882e7bb5358d3d0651376738c404316e3f646db439ad9ad9bf793e8522a56a00",
+      "en_sha256": "92cf07ad54c5e5ff9300b12bbfb3469992974050bd502e0cccba5629aa9bb6ab"
+    },
+    "dataList[id=44].content": {
+      "pl": "Spokojnie przyglądałem się Outis.",
+      "kr_sha256": "7ea923f80e38718661937460145e8d335979779bbc99b73ee6e959a0795cb809",
+      "en_sha256": "630871af2e5d326f6c2746307a3887d7d75eb47d299b866f05aeb54aa3dbfd78"
+    },
+    "dataList[id=45].content": {
+      "pl": "Mówiła nie tylko o Don Quixote, ale…",
+      "kr_sha256": "fcf5675ce8c447c345cb62f95ea60021c63058d2819fc71c159d28678ea6580c",
+      "en_sha256": "5d21bf0f0d154e5febf628a4c273b06f0e220716830524c9bfaede49f898a758"
+    },
+    "dataList[id=46].content": {
+      "pl": "<Tak.>",
+      "kr_sha256": "1e66dd2b6e0f6b7634aa10f15ca0d49baa2963096729269345bf0bec27fdd099",
+      "en_sha256": "75d270c5c3f8ff6ca678d0eed4c6462b339c33eb79b031f210024afb36f69360"
+    },
+    "dataList[id=47].content": {
+      "pl": "<Jeśli tylko zdołają iść naprzód, zamierzam to zrobić.>",
+      "kr_sha256": "121d3dd6ad864f30bda95dd416fc2d25f8be540d82b21ceda64b86dcd9ea548c",
+      "en_sha256": "75db135f9ee46ecb7c54171661dd46b4a5fae8c4c29194ad046133e9f19cf96a"
+    },
+    "dataList[id=48].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=49].content": {
+      "pl": "Zapamiętam to, co Kierownik teraz odpowiedział.",
+      "kr_sha256": "6658576376a6e06a490d0fb57e58f04a6762cbcbd35592c609bdd5337bc1036f",
+      "en_sha256": "160d0a95abf21a7bae9ff8274b94b68e24b680b3e58ebd014c42b0b4486f3a54"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jakby wskazówki zegara pokryła rdza, nie mogłem wydobyć z siebie słowa.",
+      "kr_sha256": "625dedef977ca76603f8029622f8c3a89d1611d9d513bb02b1af3b0b87853f06",
+      "en_sha256": "bc80cf37ae5b54b59e2e25c5778b0334295d02fc19732440184a5b77863ca453"
+    },
+    "dataList[id=5].content": {
+      "pl": "Co robić w takiej chwili?",
+      "kr_sha256": "bc201d9bfee341b82c3816a136d875a30235cd47ba4896a4ed46182ba845fdaa",
+      "en_sha256": "00eeea79a031c9a27a035249640921458205679b2fc049169dbe946541fa317c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Przyszedłem tu za nią, by jej marzenie trwało dalej, ale nie miałem ani marzenia, którym mógłbym się pochwalić, ani wspomnień, którymi mógłbym się podzielić.",
+      "kr_sha256": "0d2f7b255c3fdb13da64f15e64b1b06387340c046f575b9aa44ce9944c373965",
+      "en_sha256": "127aa6b10603c366ccd9dc7aae36bc19e520192c3db21fd24373fb4362963685"
+    },
+    "dataList[id=7].content": {
+      "pl": "Kiedy tak myślałem…",
+      "kr_sha256": "7a6c7f7d8ed9d58028db6035999e2046484223ca3ea254fd9da2dae0caad1444",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Napytałaś nam biedy to tu, to tam… ale to twoje gadanie o sprawiedliwości i lojalności całkiem mi się podobało, mała. No i przywiązałem się…",
+      "kr_sha256": "c91ae64b430cce202a5233d6f0d0bd59a37da48aceeb7a25ae8460bac73c0b9e",
+      "en_sha256": "405c40a36bb02ad965061dbf58585fe977b77c15d64ad5671ee63f51578918ca"
+    },
+    "dataList[id=9].content": {
+      "pl": "A teraz robisz tę paskudną minę i mówisz, że wracasz? Myślisz, że będziemy na to spokojnie patrzeć?",
+      "kr_sha256": "0e42e88c8739da355c00bf2ad5b52395eef49e7a6341819dfa9d015c55271b27",
+      "en_sha256": "f6f63561af4fc4b32513b17f1d8fb024423fcb5ba73056b5cb8ce2b1d1a09433"
+    }
+  }
+}

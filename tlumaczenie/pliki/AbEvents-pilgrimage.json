@@ -31,7 +31,7 @@
       "en_sha256": "a093aee78fbe7ebc5b8897b5ee3d0de188c5c02ec4eeb344cdda027f39af1756"
     },
     "dataList[id=12880201].successDesc[#0]": {
-      "pl": "Ciepło Grzesznika {0}, który staje u ich boku, dodaje otuchy wszystkim Grzesznikom.\n\nW tej samej chwili uniesiona przez Irene latarnia rozbłyska i oświetla rycerza.\nPłomień Iberii wskazuje drogę naprzód.\n\n<i>Bo w odróżnieniu od niego nie jesteśmy sami.\nNie musieliśmy w pojedynkę znosić lodowatej samotności.</i>",
+      "pl": "Ciepło Grzesznika {0}, który staje u ich boku, dodaje otuchy wszystkim Grzesznikom.\n\nW tej samej chwili uniesiona przez Irene lampa rozbłyska i oświetla rycerza.\nPłomień Iberii wskazuje drogę naprzód.\n\n<i>Bo w odróżnieniu od niego nie jesteśmy sami.\nNie musieliśmy w pojedynkę znosić lodowatej samotności.</i>",
       "kr_sha256": "c3dffae3571e82ea63c23246b3d49bb8ccd3b13c73d2e0aa7813aabc97992c41",
       "en_sha256": "0883f567d0a2d54a9b86c53f1b5737fc0baf88297f51189a9871a5d830452bf6"
     },
@@ -176,7 +176,7 @@
       "en_sha256": "11dd3e30f7ebb447b967f76c300fbe9bc5a39f68b7039cfb8bbe995e7cf4701c"
     },
     "dataList[id=97107801].successDesc[#0]": {
-      "pl": "“Aha… Sędzia wyprowadzała was w bezpieczne miejsce.”\n\n“Widzę, że niedawno zostałaś sędzią. Wytrwaj jeszcze trochę.”\n\n“…Ach, jeszcze jedna prośba.”\n\n“Zaniesiesz tę latarnię do Inkwizycji?”\n\n“Przekaż im, że pewien sędzia rozwiewał mgłę, przedzierał się przez trudy… i oddał swój los ojczyźnie.”\n\nJasna, ciepła latarnia.\n\nIberyjscy sędziowie chyba właśnie po to stawiają czoła morzu, by ten płomień nie zgasł.\n\nWzięliśmy małą, lecz ciężką latarnię i ruszyliśmy dalej.",
+      "pl": "“Aha… Sędzia wyprowadzała was w bezpieczne miejsce.”\n\n“Widzę, że niedawno zostałaś sędzią. Wytrwaj jeszcze trochę.”\n\n“…Ach, jeszcze jedna prośba.”\n\n“Zaniesiesz tę lampę do Inkwizycji?”\n\n“Przekaż im, że pewien sędzia rozwiewał mgłę, przedzierał się przez trudy… i oddał swój los ojczyźnie.”\n\nJasna, ciepła latarnia.\n\nIberyjscy sędziowie chyba właśnie po to stawiają czoła morzu, by ten płomień nie zgasł.\n\nWzięliśmy małą, lecz ciężką lampę i ruszyliśmy dalej.",
       "kr_sha256": "4abd670bbf3df60439668d6acdb73cb9af3c05b977555a7b37f8b674713126d5",
       "en_sha256": "27190137aa64f6138b1270626e2e9a9ee89c7a821d9867631c8b3d81f4f06d89"
     }

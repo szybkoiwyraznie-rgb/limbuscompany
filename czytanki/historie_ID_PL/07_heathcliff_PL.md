@@ -413,373 +413,373 @@ Z tego wszystkiego w pamięci zostało mi już tylko… jedno zdanie, które kto
 
 ## P10711 — Fikser Biura Kropka
 
-That one's got a way with words, I'll give 'em that.
-Sweet talkin' miserable blokes while wearin' those bizarre gears in their head...
-How could anyone be convinced to willingly turn themselves into some meat-gear monster?
-Meat Gears, Thought Gears, loads of wankers with gears shoved into their heads, all just to become... smarter or something, is it?
-What a load of shite... I mean, I just can't believe how anyone could think that their lot in life is to be a piece of gear in someone else's noggin.
-Eh... I don't suppose it's any of my business. Let's get back to work.
-What was it that Hong Lu said? That it's a rare, lucrative opportunity? Yeah, this'll be good for us.
-... Ah, this rifle.
-I thought bossman was some madman when he decided to purchase these firearms.
-I didn't even have a steady income then, and we were 'scouted' to the team like stray animals gettin' taken in by some charity Office after getting exploited to hell by other no-name Offices left and right.
-Not that I don't deserve to be here. I was always confident in my abilities.
-But still, that suggestion that we should use those expensive guns all of a sudden was so out of the blue that I couldn't help but think It was some shady shite.
-I thought 'oh, this must be one of them scams where they buy me this expensive but broken gun and ask me to pay for its repairs and whatnot.' When I was just gettin' ready to smash the Office to bits, trying to get a single straight word outta the bossman...
-... he showed me an entire box, the size of my head, filled to the brim with ammunition.
-Didn't think the truth would be so simple, that the bossman's just a loaded man. Well, I suppose he did threaten us with no pay if we ever pointlessly wasted our bullets. A month of no pay for every shot missed, was it?
-And I thought, thinkin' logically here, that it'd be smarter to get me a sniper rifle so there's less chance of me wasting bullets.
-So that's how this gun became my partner through thick and thin.
-I'm still quite fond of flippin' out, smashing everything to bits with no concern for what comes next, but... I think this fits me just as well. Maybe.
-I guess there's a satisfyin' side to this, especially when I'm about to blast sods like 'em I'd rather not talk to.
-**Hong Lu** (*Biuro Kropka*): ... Ready, Heathcliff?
-**Heathcliff** (*Biuro Kropka*): ... Ready.
-**Hong Lu:** Once the worshippers are in sight, make sure your gun is loaded and wait for my signal.
-**Heathcliff:** Looks like I'll be hurtin' our wallets a tad more than usual today. Is that right with you?
-**Hong Lu:** Ohh~ Breaking out the Atelier Logic High Velocity Pulverization round, are we?
-**Heathcliff:** Yeah. Those gears in their heads... regular rounds'll just bounce right off 'em. Better to grind 'em down and pulverise 'em.
-**Hong Lu:** Hmm... that's true.
-**Hong Lu:** I'll be deducting your pay if you ever use more than a single round against the same enemy, though~
-**Heathcliff:** Shut it, mate. You'd be grumblin' all the same even if I were using the cheapest ammunition on the market.
-**Hong Lu:** You know how expensive these bullets are~ Atelier Logic Ammunition is pretty expensive, even for me.
-**Heathcliff:** Haah... understood.
-Push the tactical sight forward, and the chamber reveals itself below.
-I remove the topmost bullet from there and carefully replace it with a silver-plated, beautifully engraved bullet.
-**Heathcliff:** ... Special round loaded. Ready to fire.
-*Beep, beep.*
-I hear two bleeps of the comms opening and closing instead of a worded reply.
-That's the code for "roger that". He must be in their earshot. That's very close.
-Then... I should get ready.
-*Beeeeeep—*
-The magnetic rail makes a funny noise as it begins to charge.
-**Heathcliff:** Goin' for the bullseye...
-Gunpowder detonates, adding even more power to the bullet blasting forth from the barrel. I feel the recoil ram my shoulder backward.
-**Heathcliff:** Haah...
-A sniper rifle that uses two different propellants in tandem? Now that's somethin' you don't see every day, even in most Workshops.
-Of course, S-class Workshops can probably produce all kinds of fantastical items that'll easily trump somethin' like this, but... I'm sure I can count the number of S-class Workshops with my one hand. Doubt there's more than three, tops.
-And their stuff's gotta be exceedingly expensive too, even for the bossman.
-So, excluding those outliers, this gun's gotta be the best—
-**Heathcliff:** W-what the hell?
-**Hong Lu:** Heathcliff? You missed...?
-**Heathcliff:** No, what in the...? They've got to have some kinda foresight or something, dodgin' my bullet like that!
-**Hong Lu:** Well, I guess there are surprises around every corner in the City~
-It's beyond me how this bloke can remain so bloody calm and flippant even in situations like these.
-**Heathcliff:** Aw, fuck this. Relocating! This nest's compromised!
-**Hong Lu:** Gotcha~ Looks like we'll have to do 'the thing'!
-**Heathcliff:** ... I'll leave it to you, Hong Lu!
-**Hong Lu:** Okay, I've got this~
-Bossman covers me whenever I'm on the move.
-And whenever they've got 'im cornered, I identify the weak links and blast 'em with my sniper rifle.
-We've done this together more than a dozen times; there's no muckin' up our teamwork.
-... Well, unless the enemy is clearly out of our league.
-But I can see that carefree grin of his all the way from here. ... Looks like we're going to be okay.
-**Hong Lu:** Oh, by the way! I'm deducting your pay for this month because you failed to kill them with a single shot, just like I promised!
-... Saying stupid shite like that when they've got an advantage over us... he really is a piece of work.
+Ale się rozgadał, naprawdę.
+Dyndają mu z łba jakieś dziwaczne tryby, a ten jeszcze kogoś pociesza.
+Nie przyszłoby mi do głowy, że są ludzie, którzy w takie coś uwierzą i sami dadzą się przerobić na kawałki mięsa w kole zębatym.
+Mięsne Tryby, Tryby Myśli… Wbijesz sobie taki tryb w mózg, zakręcisz i niby zmądrzejesz?
+Brednie… Nie, nawet jeśli to prawda, nie mieści mi się w głowie, że ktoś może uznać, że jego prawdziwe miejsce to tkwić wbitym w cudzy łeb.
+Nie… dość. Skupmy się na robocie.
+Jak mówił ten cały Hong Lu, to będzie zarobek, jaki nie trafia się co dzień.
+…Ta spluwa.
+Kiedy na początku biuro oznajmiło, że ją kupi, pomyślałem, że im odbiło.
+Wtedy nie miałem jeszcze porządnego zarobku, a do zespołu ściągnęli mnie jak bezpańskie zwierzę, które ktoś przygarnął, kiedy co najwyżej obijałem się po innych nędznych biurach, gdzie nikt mnie porządnie nie traktował, i w końcu mnie wywalili.
+No, w swoje umiejętności nie wątpiłem… więc to, że mnie ściągnęli, jeszcze dawało się zrozumieć.
+Ale żeby tak nagle kazać mi strzelać z takiej drogiej spluwy? Siłą rzeczy człowiek zaczyna podejrzewać, że coś w tym śmierdzi.
+Aha, pewnie to taki szwindel: podsuną mi zepsutą spluwę, a potem zwalą na mnie, że ją rozwaliłem, i każą bulić… Więc już miałem rozwalić biuro na kawałki, kiedy…
+szef pokazał mi pudło wielkie jak łeb, wypchane po brzegi amunicją…
+Kto by pomyślał, że szef po prostu ma kupę forsy… No, postraszył, że za każdą zmarnowaną kulę nie dostaniemy miesięcznej pensji.
+Skoro tak, to zamiast walić jak leci, lepszy będzie karabin snajperski, z którego strzela się po jednej kuli… tak sobie pomyślałem.
+I z tą spluwą przeszedłem już razem i dobre, i złe.
+Ochota, żeby zwyczajnie wszystko rozwalić, mi nie przeszła… ale, no, z czasem i to zaczęło mi jakoś pasować.
+Jak trzeba załatwić takich gości… z którymi samo gadanie podniosłoby mi ciśnienie, to w sumie też nie jest źle, więc można powiedzieć, że jestem zadowolony.
+**Hong Lu** (*Biuro Kropka*): …Heathcliff, gotowy?
+**Heathcliff** (*Biuro Kropka*): …No.
+**Hong Lu:** Dobrze. Kiedy będziesz miał wyznawców na widoku… załaduj i czekaj na mój sygnał.
+**Heathcliff:** Dzisiaj chyba wezmę coś droższego… Może być?
+**Hong Lu:** Ach~ Mówisz o szybkim pocisku miażdżącym z Logic Atelier?
+**Heathcliff:** No. Jak widzę, co oni mają wbite w łby, to jak kula trafi w tryb, tylko ją zmarnuję. Nie przebije przecież. Lepiej taki, co zmiele i rozwali to w drobny mak.
+**Hong Lu:** Hmm… Masz rację.
+**Hong Lu:** Tylko jak zużyjesz więcej niż jeden na głowę, obcinam pensję~
+**Heathcliff:** Przymknij się… Nawet jakbym strzelał najtańszymi kulami, gadałbyś to samo.
+**Hong Lu:** Bo te pociski są strasznie drogie~ Za te z Logic Atelier nawet ja nie płacę ot tak.
+**Heathcliff:** Haa... Dobra.
+Kiedy pchnę celownik do przodu, widać ukrytą pod nim komorę na amunicję.
+Wyjmuję z niej najwyższą… kulę, która miała zaraz pójść w ruch, a na jej miejsce wsuwam jedną, okutą srebrem… zdobioną pięknym grawerunkiem.
+**Heathcliff:** …Zmiana amunicji zakończona. Gotów do strzału.
+Pip. Pip.
+Zamiast odpowiedzi dwa razy słychać, jak łącze się otwiera i zamyka.
+Skoro zamiast słowa “zrozumiałem” odpowiedział tym szyfrem, to pewnie jest już tak blisko wrogów, że jakby głos się wymknął, toby go nakryli.
+To znaczy… zaraz.
+Piii-
+Szyna magnetyczna wydaje dziwny, przeciągły jęk,
+**Heathcliff:** Mierzę w jeden punkt…
+a huk prochu wspomagającego ciąg i odrzut w całości przechodzą mi na bark.
+**Heathcliff:** Fuu…
+Karabin snajperski, co jedzie na dwóch napędach naraz? Na takie coś nie wpadłaby większość Warsztatów.
+Jasne… Warsztaty klasy S może robią jeszcze lepsze cuda, ale to takie legendarne bronie, że w Mieście chyba nie ma nawet trzech takich Warsztatów…
+i ceny mają takie kosmiczne, że nawet nasz szef macha na nie ręką.
+Więc jak pominąć tamte, to ta spluwa jest chyba najlepsza…
+**Heathcliff:** C-co jest…?
+**Hong Lu:** Heathcliff? Właśnie chybiłeś…?
+**Heathcliff:** Nie, to niemożliwe… Jak on przewidział kulę i zrobił unik?!
+**Hong Lu:** W Mieście jest przecież tyle dziwnych rzeczy~
+Jak ten cały szef może się szczerzyć nawet w takiej sytuacji, naprawdę tego nie kapuję!
+**Heathcliff:** A niech to, zmieniam stanowisko. Namierzyli mnie!
+**Hong Lu:** Dobrze~ To robimy to, co zawsze?
+**Heathcliff:** …Liczę na ciebie, Hong Lu!
+**Hong Lu:** Zostaw to mnie~
+Kiedy zmieniam stanowisko, szef wychodzi naprzód i trzyma wroga w szachu.
+A kiedy szef zostaje zepchnięty do obrony, to ja strzelam w odsłonięte miejsce.
+Zgrywaliśmy się tak przy zleceniach już nie raz, więc o pomyłce nie ma mowy.
+…Chyba że wróg to ktoś spoza wszelkiej skali, wtedy nic się nie poradzi.
+Nawet z daleka widać, jak walczy, szczerząc się głupkowato, więc, no… jakoś to będzie.
+**Hong Lu:** Ach, i jeszcze jedno: nie trafiłeś za pierwszym razem, więc w tym miesiącu obcinam ci pensję, dobrze?
+…Skoro wygaduje takie rzeczy, choć to my jesteśmy na straconej pozycji, to znaczy, że na swój sposób to też niezły bydlak.
 
 ## P10712 — Wakashu Klanu Kurokumo
 
-**Heathcliff** (*Klan Kurokumo*): ... What a mess.
-When one thinks of an assembly, their brain might conjure the image of a forum for discussion, a place to hash out each other's differences with words...
-... but that is a rare sight in this City.
-There's no need to look very far for an example. This child is sitting in one.
-**Członek Mafii Nekomata** (*Mafia Nekomata*): Let's get one thing straight. It's the Teppu Family's fuckups that caused the local merchants to jump ship. Yes, or no?
-**Członek Rodziny Tepuu** (*Rodzina Tepuu*): Fundamentally speaking, the Kurokumo Clan has the responsibility to pay a greater share of the tribute we send. They're raking it in with their 'protection' business, aren't they?
-**Członek Gangu Węzłów** (*Gang Węzłów*): The Knots does not wish to be a part of this argument.
-My fault. Your fault. You should pay more. No, you should.
-People sitting in a room hazy with cigarette stench, barking impractical, meaningless boasts at each other.
-The child looks at them with open exasperation.
-**Outis** (*Klan Kurokumo*): I am in agreement, but we are currently here in an official capacity—don't be so rash in your speech.
-**Heathcliff:** I doubt those sods can hear us over that bloody racket.
-**Outis:** ... How did it come to this?
-**Heathcliff:** If you're so mad about it, go tell 'em yourself.
-**Outis:** Have you forgotten? An overwhelming majority of the Syndicates that have gathered here are the Thumb's subsidiaries.
-**Outis:** I am but a Wakashu; I am in no place to talk, unless someone were to bestow me with the appropriate authority.
-**Outis:** It seems that even Captain Ishmael... is unwilling to join the cacophony.
-The Kurokumo Clan, the Syndicate the child was a part of, was not exactly in a great position among those present.
-The Patriarch had, after an unfortunate incident, excused himself for a moment. And the former Captain, who entered the Library, was never heard from again.
-The only one with any degree of authority left was the newly—and hastily—appointed Captain.
-Though she was technically the acting head of the Syndicate, an authority given by the Patriarch... it was inevitable that the other Syndicates would look down on them.
-**Heathcliff:** Well, I'm sure the lass can handle this.
-**Outis:** ... Your faith in the Captain seems to have grown since the last time we met.
-**Outis:** You seemed to be bickering endlessly with her at the last assembly...
-**Heathcliff:** Can't say I'm on good terms with her, even now. But goin' out for drinks together helps mend some things, build rapport, and what have you.
-**Heathcliff:** It's a bit of solidarity, innit? We've both wandered for a while before joining the Syndicate. We both have right bad bastards to get back at... see the picture?
-**Outis:** But I suppose that's no longer true, now that she outranks you.
-**Heathcliff:** Couldn't you have been a tad nicer about that jab...? Tsk.
-**Heathcliff:** Oh, well. She does deserve to be up there.
-**Heathcliff:** I don't know what I'm doin' anymore. I remember making a promise with myself that I'd go back there as a successful man, a man of quality, but now... I'm not so sure. What was I doin' all this for, anyway? Why even go back?
-**Heathcliff:** Someone once told me that... only people with a clearly defined goal get to the top. Like the lass.
-**Outis:** Seems like a sensible sort, this 'someone' of yours.
-**Heathcliff:** Yeah, bossman Matteo. Used to rely on him back at T Corp.
-**Heathcliff:** Oh. The assembly's breaking, I think?
-**Członek Mafii Nekomata:** Looks like we're just going in circles. Let's reconvene tomorrow.
-**Członek Rodziny Tepuu:** ... Agreed. We'll never come to an agreement at this rate.
-**Ishmael** (*Wicedowódca Klanu Kurokumo*): Seconded.
+**Heathcliff** (*Klan Kurokumo*): …Burdel na kółkach.
+Rozmowy to z założenia okazja, by wymienić poglądy i coś wspólnie rozwiązać, ale…
+niestety w tym Mieście rzetelnych rozmów prawie się nie spotyka.
+Daleko szukać nie trzeba: takie właśnie są rozmowy, którym przygląda się Heathcliff.
+**Członek Frakcji Nekomata** (*Frakcja Nekomata*): Powiedzmy sobie szczerze, czy problemem nie jest to, że okoliczni kupcy uciekli przez partactwo Klanu Teppu?
+**Członek Klanu Teppu** (*Klan Teppu*): Na razie to Klan Kurokumo, który zebrał najwięcej haraczu, powinien wziąć na siebie większą część daniny…
+**Członek Frakcji Węzła** (*Frakcja Węzła*): Frakcja Węzła się z tego wyłącza.
+Ten zawinił. Tamten ma dopłacić.
+Ludzie, którzy kopcą papierosy i drą się wyłącznie o rzeczy, które w niczym nie pomagają.
+Heathcliff patrzy na nich z miną kogoś, komu to już bokiem wychodzi.
+**Outis** (*Klan Kurokumo*): Podzielam twoje zdanie, ale to oficjalne spotkanie, więc trzymaj język za zębami.
+**Heathcliff:** I tak żrą się między sobą, nawet nas nie słyszą.
+**Outis:** …Nie mam pojęcia, jak mogło do tego dojść.
+**Heathcliff:** Jak cię tak skręca, to idź i coś powiedz.
+**Outis:** Zapomniałeś, że większość zebranych tu organizacji podlega Kciukowi?
+**Outis:** Dopóki ktoś nie przekaże mi władzy, ja, zwykła wakashu, nie mam tu nic do gadania.
+**Outis:** Wicedowódczyni Ishmael też… nie wygląda, żeby na razie zamierzała się wtrącać.
+Pozycja Klanu Kurokumo, do którego należy Heathcliff, nie jest na tych rozmowach szczególnie mocna.
+Dowódca przez niefortunny wypadek na jakiś czas opuścił stanowisko, a poprzednia wicedowódczyni po wejściu do Biblioteki przepadła bez wieści.
+Została tylko nowa wicedowódczyni, która w pośpiechu zajęła wolne miejsce.
+Choćby i przejęła władzę dowódcy… inne organizacje mogą uznać, że łatwo nią pomiatać.
+**Heathcliff:** Ech. Pewnie ma jakiś plan.
+**Outis:** …Nie było mnie trochę, a tobie przybyło zaufania do wicedowódczyni.
+**Outis:** Na ostatnich rozmowach wyglądaliście na mocno skłóconych.
+**Heathcliff:** Teraz też nie jest jakoś różowo. Ciągle się kłócimy, czasem wypijemy po kielichu, i tak jakoś doszło do tego, że przynajmniej ją rozumiem.
+**Heathcliff:** Też trafiła do Syndykatu, jak się tu i tam szwendała… też ma gnojów, na których musi się zemścić… No, czuję, że jesteśmy z jednej gliny.
+**Outis:** Ale to też już chyba koniec. Jedno z was poszło wysoko w górę.
+**Heathcliff:** Ale z ciebie pyskata… tsk.
+**Heathcliff:** Ech. Ale i tak myślę, że w górę poszedł ten, kto miał pójść.
+**Heathcliff:** Bo ja już nie wiem. Kiedyś twardo sobie postanowiłem: dojdę do czegoś i wrócę, niech wszyscy widzą… A teraz nie wiem. Po co tak bardzo chciałem tam wracać.
+**Heathcliff:** Ktoś mi kiedyś powiedział… że w górę idą ludzie, którzy mają jasny cel. Tacy jak ona.
+**Outis:** Nie wiem, kto to był, ale całkiem rozsądnie gadał.
+**Heathcliff:** Jest taki jeden, szef Matthew. Trochę mi pomógł, jak byłem w T Corp.
+**Heathcliff:** O, rozmowy się chyba skończyły?
+**Członek Frakcji Nekomata:** Najwyraźniej trudno będzie dojść do porozumienia. Dokończymy naradę jutro.
+**Członek Klanu Teppu:** …Zgoda. Tak to się nigdy nie skończy.
+**Ishmael** (*Wicedowódca Klanu Kurokumo*): Dobrze, niech tak będzie.
 **Ishmael:** Heathcliff.
-**Heathcliff:** Huh? Whassit? Whisperin' all of a sudden...
-**Ishmael:** Make sure that the boys and girls stay on high alert tonight. Something's brewing.
-**Heathcliff:** ... You serious, lass?
-**Heathcliff:** They've got to be a screw loose in the head to attack the Kurokumo Clan on our own turf.
-**Ishmael:** ... I got this feeling from the conversation that they're trying to hone in on one of our 'businesses'. Besides, they asked me where we were staying. Multiple times.
-**Heathcliff:** Huh. These crazy bastards. Fine, let 'em try. I'll tear their heads from their—
-**Ishmael:** It's just a suspicion at the moment. Don't get too worked up yet. Anyways... I'm trusting you with this, okay?
-Some time passes, and dark clouds shroud the moon in shadow.
-The child's suspicions had been true...
-A few suspicious figures quietly stepped into the child's bedroom.
-They loomed over him for a moment before unsheathing their blades...
-... and stabbed, aiming straight for the child's un-tattooed neck.
-**Heathcliff:** ... Huh.
-**Heathcliff:** She weren't kidding.
-But the blade could not break his skin.
-Black tattoos, drawn over various parts of his body, quickly crowded around his neck like tufts of cloud...
-... and the sword, clashing with the tattoo, slid off harmlessly.
-**Heathcliff:** This ain't the first time, but... blimey, so that wasn't the end of it, yeah?
-**Napastnik** (*???*): What the hell? What is that—
-**Heathcliff:** Kurokumo Clan tattoos, lads. Your little knives won't work.
-**Heathcliff:** Or do you not have these where you're from?
-The child's own blade flashed in the dark and struck the assassin' in the neck, felling him to the ground.
-As soon as their death was confirmed, the child leaped from his bed and joined the others in the streets.
-There...
-**Outis:** Weren't you the one who warned us to stay alert? How come you're the last to join us?
-**Heathcliff:** Was luring 'em in there, I don't want to hear your nagging about— nevermind. Anyways...
-**Heathcliff:** ... just how many of 'em are there?
-**Outis:** ... More than we expected. More Syndicates were in on this alliance than we'd thought.
-Various Syndicates had gathered in the streets to challenge the Kurokumo Clan.
-**Heathcliff:** Underestimating the Kurokumo Clan, eh? Bastards...!
-**Outis:** The Captain'll be here soon.
-**Outis:** We just have to... hold out until she...
-**Heathcliff:** Nope.
-**Heathcliff:** Holding out ain't like the Captain... we'll fight our way through them.
-**Heathcliff:** I bet they're planning to go for the 'Showdown' with her, anyway.
-The Showdown.
-Syndicates of the eastern region often employed this tradition when making important decisions.
-Of course, losing or refusing did not result in consequences of any 'official' capacity...
-... in the eastern part of the City, where Showdowns have become a part of the culture. In a way, defeat often meant that the morale of the allies would be severely dampened.
-And... as morale was quite an important element in battles with high headcounts...
-**Heathcliff:** Looks like we're gonna have to pave the way for her to accept their boss's challenge!
-... the child rushed forward, blade in hand.
-Weaker attacks glanced off his enhancement tattoos,
-as he focused on furiously cutting down the endless swarm of enemies.
-But his powerful charge eventually came to a grinding halt.
-The enemy Syndicate's boss had blocked his path.
-**Heathcliff:** Gah!
-The child fought to the best of his abilities, but after having cut through countless enemies, he was exhausted.
-One. Two. Three.
-The child's form began to break with each clash...
-... and when even the enhancement tattoos couldn't block their onslaught, the child fell to his knees.
-**Heathcliff:** Shite...
-**Heathcliff:** I... I'm almost there...
-And that's when...
-**Ishmael:** Why didn't you wait? Just look at you. You're a mess.
-... light footsteps approached from behind him.
-**Heathcliff:** ... Oi, Captain.
-**Heathcliff:** There was a shitload of 'em... Heh, I did quite alright considering the odds, didn't I?
-**Ishmael:** Oh, are we past giving a shit about respect, now? This is hardly the time to be facetious.
-**Heathcliff:** Yeah, whatever you say... If I zipped up and acted all serious, you would've scolded me for tryin' too hard to look cool.
-**Ishmael:** True.
-**Heathcliff:** ... Just the same ol' lass, ain't ya.
-His vision began to grow faint like gathering clouds under a clear sky, but her voice was coming through clear.
-**Ishmael:** My name is Ishmael, thirty-fourth Captain of the Kurokumo Clan.
-She'd never lost a fight she began with that line.
-The child grinned with relief even as he felt his consciousness leave.
+**Heathcliff:** Hę? Co jest? Czemu szepczesz…
+**Ishmael:** Przygotuj się, żeby nasi chłopcy nie rozleźli się w nocy. Coś mi się wydaje, że nie obejdzie się bez hałasu.
+**Heathcliff:** …Serio?
+**Heathcliff:** Musieliby być do reszty pomyleni, żeby napadać na Klan Kurokumo na naszym terenie.
+**Ishmael:** …Mam wrażenie, że parę organizacji ostrzy sobie zęby na nasze interesy. Podejrzane jest też to, jak natrętnie wypytywali o naszą kwaterę.
+**Heathcliff:** Ha. Popaprańcy. Jak ich dorwę, wszystkim łby…
+**Ishmael:** Na razie to tylko podejrzenie, więc nie gorączkuj się za bardzo. W każdym razie… tę sprawę zostawiam tobie.
+Czas mija. Nastaje czarna noc, niebo szczelnie zasnute chmurami.
+Czy podejrzenie Ishmael się sprawdziło…?
+Kilka podejrzanych typów cichym krokiem zakradło się do sypialni Heathcliffa.
+Przyjrzeli mu się przez chwilę, wyciągnęli zza pazuchy noże…
+i z całej siły dźgnęli w szyję, tam, gdzie nie było tatuażu.
+**Heathcliff:** …Ha.
+**Heathcliff:** Serio przyleźli?
+Ale nóż nie przebił szyi Heathcliffa.
+Czarne tatuaże rozsiane po całym jego ciele w okamgnieniu zebrały się na szyi niczym chmura…
+a nóż odbił się od nich z brzękiem.
+**Heathcliff:** Chłopców pilnuję tak czy owak za każdym razem, ale jakoś tak… czułem, że na tym się nie skończy.
+**Napastnik** (*???*): Co jest, w informacjach nic o tym nie było…
+**Heathcliff:** W tatuaże naszego Klanu Kurokumo taki nożyk nie wejdzie.
+**Heathcliff:** Chyba że wasze tatuaże nawet się nie ruszają, co?
+Heathcliff znienacka dobył miecza i kontratakował, a skonsternowany napastnik bezradnie nadstawił szyję.
+Ściąwszy napastnika, Heathcliff od razu wybiegł na ulicę razem z resztą Syndykatu.
+A tam…
+**Outis:** Sam kazałeś nam czekać w gotowości, a wychodzisz ostatni.
+**Heathcliff:** Bo robiłem za przynętę, a ty mi tu… A, nieważne. Mniejsza z tym…
+**Heathcliff:** Ilu tu jest tych gnojów?
+**Outis:** …Sprzymierzonych organizacji jest więcej, niż sądziłam.
+Mnóstwo organizacji wyległo na ulice, by dobrać się do Klanu Kurokumo.
+**Heathcliff:** Za kogo oni mają nasz Klan Kurokumo…!
+**Outis:** Wicedowódczyni zaraz tu będzie.
+**Outis:** Do tego czasu… jeśli się tu utrzymamy…
+**Heathcliff:** Nie.
+**Heathcliff:** Bronienie się to nie w stylu wicedowódczyni… Trzeba się przebić.
+**Heathcliff:** I tak będzie chciała załatwić wszystko za jednym zamachem, ‘rozstrzygającym pojedynkiem’.
+Rozstrzygający pojedynek.
+Pojedynek jeden na jednego, do którego wiele organizacji ze Wschodu często się ucieka, kiedy rozstrzyga ważne i mniej ważne sprawy.
+Rzecz jasna porażka czy odmowa nie pociągają za sobą żadnych ‘oficjalnych’ konsekwencji, ale…
+na Wschodzie, gdzie rozstrzygający pojedynek wrósł w obyczaj, taki wybór musi mocno podkopać morale własnych ludzi.
+A w walce, w której bierze udział wielu ludzi, morale to bardzo ważny czynnik.
+**Heathcliff:** Więc trzeba się przebić aż do miejsca, gdzie stoi ich herszt!
+Heathcliff ścisnął miecz i rzucił się naprzód.
+Drobne ciosy przepuszczał, ufając tatuażom wzmacniającym,
+i parł naprzód, bez ustanku tnąc wrogów.
+Ale ten zawzięty marsz nie trwał długo.
+Bo drogę zastąpił mu ktoś, kto wyglądał na herszta napastników.
+**Heathcliff:** Kh!
+Heathcliff walczył ze wszystkich sił, ale wycieńczonemu do cna nie było łatwo wyciąć w pień tylu wrogów.
+Raz, dwa, trzy.
+Z każdym kolejnym cięciem jego postawa powoli się rozsypywała…
+a kiedy przybywało ran, przed którymi nie osłoniły go nawet tatuaże wzmacniające, w końcu padł.
+**Heathcliff:** Ha…
+**Heathcliff:** Prawie się przebiłem…
+I wtedy.
+**Ishmael:** Trzeba było raczej poczekać. Żałosny widok.
+Z tyłu zbliżył się odgłos lekkich kroków.
+**Heathcliff:** …Wicedowódczyni.
+**Heathcliff:** Za dużo ich było… Heh. Nieźle się spisałem, co?
+**Ishmael:** No proszę, już mi wchodzisz na głowę, jak ci się podoba. A sytuacja nie wygląda mi na odpowiednią do żartów.
+**Heathcliff:** Weź nie rozśmieszaj… Jakbym tu teraz zgrywał powagę, to byś mi nagadała… że obciach.
+**Ishmael:** W sumie racja.
+**Heathcliff:** …Nic się nie zmieniasz.
+Pole widzenia pociemniało, jakby zasnuło je chmurami, ale głos, który dociera do uszu Heathcliffa, jest wciąż wyraźny.
+**Ishmael:** Trzydziesta czwarta wicedowódczyni Klanu Kurokumo, Ishmael.
+Jego wicedowódczyni, która zaczęła od tych słów, ani razu nie przegrała.
+Dlatego Heathcliff nawet w chwili upadku uniósł kąciki ust z ulgą.
 
 ## P10713 — Agent porządkowy 4. poziomu W Corp. - CCA
 
-**Komunikat** (*W Corp.*): Confirming: Railway status Unobstructed.
-**Komunikat:** 5 minutes left until train arrival is announced at the platform.
-**Komunikat:** Agents on site, please complete the Cleanup ASAP.
-**Komunikat:** Your attention, please. 5 minutes left until...
-**Heathcliff** (*Agent porządkowy W Corp.*): Whew…
-In the last car of a WARP Train, a few Cleanup Agents stood facing an unknown Fixer who was armed to the teeth with Workshop-made gears.
-An azure-sheened blade, glowing with energy, emerged from the child's elbow and pierced through the Fixer's heart.
-The child let out a pale breath of relief as he deactivated his overcharged gauntlet.
-**Heathcliff:** That's the gear she's been usin', innit? Looks Workshop-made... Don't these cost a fortune, like?
-The child shot an irritated glance at the floor, where a glove made of high-grade material lay.
-A "hand," severed at the wrist, would have been a more appropriate term than a "glove"...
-Not that it mattered—the child was more interested in the piece of equipment that clearly was not standard issue, even at first sight.
-**Hong Lu** (*Agent porządkowy W Corp.*): I can tell from the serial number that it's one of Kōri Workshop's top-tier products.
-**Heathcliff:** Kōri Workshop? Not sure what that is, but you're sayin' it's fancy stuff, yeah? Now I see why she was so bloody strong. What grade was she again?
-**Hong Lu:** Let's see... the ID card in her wallet says... Grade 4.
-**Heathcliff:** Chuffin' hell! That fuckin' hand there's a Grade 4?
-10 seconds in name, but millennia in actuality, was enough time to turn every passenger aboard the train into rampaging maniacs.
-Madness, however... comes in different forms.
-Some passengers long for death, flaying themselves and painting the walls with their own flesh and blood...
-... while others continue to fight back without a moment's respite even after they have completely fallen into insanity.
-**Heathcliff:** Blimey, what's that Grade 4 been up to all this time...
-**Heathcliff:** ... to be givin' me this much grief even with the CCA on? First time I've been pushed like this.
-**Hong Lu:** Didn't you say the same thing the last time a train was Canceled?
-**Heathcliff:** Oi! That was when I had to nip out and give the Class 5 lads a hand! How's that the same, huh?!
-**Hong Lu:** Haha. I suppose today wasn't exactly a walk in the park for you. You had to clean up on your own, after all.
-**Hong Lu:** ... Huh?
-**Heathcliff:** ...? Whassat? Somethin' unusual about her?
-**Hong Lu:** Whoa, she's accumulated so many penalty points! Probably enough to demote her from her original Fixer Grade...
-**Heathcliff:** ... Nothin' unusual, then. Just another bloody stowaway.
-**Heathcliff:** Penalty points, check. Contract papers, check... She was a Grade 2 Fixer just a few days back. By heck, no wonder the lass was such a handful!
-Back in W Corp.'s heyday, the term "stowaway" referred to freeloaders who would either get on the WARP train without tickets or occupy first class seats using economy class tickets.
-Today, however, the meaning of the word has somewhat changed.
-People used to travel on the WARP Train only three or four times a year at most—a luxury easily afforded by wealthy citizens who preferred the first class seats.
-But when passengers began to go missing and one accident followed another, demand took a dive...
-... until people avoided first class seats like the plague in spite of W Corp.'s promotion and encouragement.
-**Heathcliff:** These rich 'uns are all so tight... would it kill 'em to just buy a first class ticket?
-**Hong Lu:** I don't think the price difference between Economy and First Class really matters, but the bad rumors are not helping.
-**Heathcliff:** *What* doesn't matter...? Y'know what, never mind.
-**Heathcliff:** Now that I think about it... Them first class seats—one bad word and the business is done for. Not all that surprisin', innit?
-**Hong Lu:** Don't you think people might start taking them again in time?
-**Heathcliff:** Ah, yeah. Our proud slogan. Just 10 seconds to anywhere.
-**Heathcliff:** People used to pay daft money just for a trip that'd be over in a blink...
-**Heathcliff:** All so they could brag on about it over a pint.
-**Heathcliff:** But now, First Class is more like a risky investment—who'd shell out for a ride when you can't even count on gettin' out in one piece?
-**Hong Lu:** It'd be more convenient if combat professionals were placed in a special compartment just like Color Fixers... I wonder if the higher-ups have ever considered it.
-**Heathcliff:** Reckon they'd have done it if it'd ever crossed their minds.
-... The price of first class seats is calculated to yield only the bare minimum profit—substituting for the passengers' emotions and time.
-After the fall of Lobotomy Corporation, W Corp. is desperate to cover their losses.
-To sustain the operation of its trains and make the time payments owed to T Corp., they seek ever more extreme emotions to harvest.
-That's why they would rather risk the lives of their Cleanup Agents than lower the price of first class seats or place the passengers in another special compartment.
-**Heathcliff:** Did you see them Index Proxies that turned up the other day? All of 'em were dead set on sittin' in Economy to do their bloody Prescripts.
-**Heathcliff:** Then the day before that, a Thumb Capo fancied a seat just behind First Class since his superior was sat up there.
-**Hong Lu:** Oh, do you mean those corpses with the jaws smashed into bits?
-**Hong Lu:** Haha. Now that was far from boring. I actually liked it.
-**Heathcliff:** What'd you know about it? You weren't even called in for support since you're only Level 2.
-**Heathcliff:** ... Forget it. I'm off—good luck puttin' 'em back together.
-**Heathcliff:** Can't exactly help out collectin' the pieces wearin' this armour.
-**Hong Lu:** Clocking out early today?
-**Heathcliff:** Aye. Been a while since I clocked out on time, that.
-**Heathcliff:** Catch ya later.
-**Komunikat:** Confirming: Cleanup Agent consents to return the Congestion Cleaning Armor.
-**Komunikat:** Armor disengagement in progress.
-**Heathcliff:** Oi, be gentle with it!
-**Heathcliff:** ... I oughta get my shoulders swapped for prosthesis. Don't get why this fancy armour's so bloody heavy.
-Congestion Cleaning Armors, better known as CCAs, are astronomically expensive units of equipment, authorized only for Level 4 Cleanup Agents or above whom demonstrate the highest job performance.
-There was a time when CCAs played a larger role in external conflicts such as power struggles between Wings and hunting down Syndicates in the Backstreets...
-But recently, they are more often used to contain the passengers of WARP Trains.
-**Heathcliff:** *yawn* Today, I'm gonna drop by the pub on the way back and...
-**Komunikat:** Congestion detected in Car 3 of Train PW-24.
-**Heathcliff:** ... and grab a pint...
-"Congestion," or "Congested," is one of the five levels of danger warnings issued by W Corp. to its Cleanup Agents.
-The WARP Train is deemed "Unobstructed" when it's running without any issues. If passenger suppression becomes necessary along with the usual Cleanup, the status changes to "Delayed."
-And then... there's "Congested," which means that rare types of enemies have emerged or passenger resistance has become severe, prompting the dispatch of multiple Level 3 and Level 4 Agents—or a Level 4 outfitted with the CCA.
-Level 5 Agents can clear up Congestions in no time, but...
-**Komunikat:** Confirming: No Level 5 Cleanup Agents are present at the platform.
-They're usually tied up handling "Canceled" trains—a Grade 1 Fixer-level threat—and "Derailed" cases, which represent something far more dangerous.
-**Heathcliff:** .......
-**Komunikat:** Congestion Cleaning Armor deployment authorized for Level 4 Agent on site.
-**Heathcliff:** ... Hold on a sec—me?
-Hearing the announcement, the child gave a quick look of disbelief at the list of Cleanup Agents available at the platform...
-... and realized that he was the only one available for sortie.
-That sweet, sweet dream of heading home on time fizzled out with the blaring sound of the warning alarm.
-**Komunikat:** Attention, all Agents. Railway Congestion detected. Railway Congestion detected.
-**Komunikat:** Attention, all Agents.
-**Komunikat:** Nearest Level 4 Agent, please board the next train immediately and commence Cleanup operations.
-**Komunikat:** 125 seconds until next arrival.
-**Heathcliff:** .......
-**Hong Lu:** Huh? You haven't checked out yet? You know, I'm thinking about trying out the new menu at HamHamPangPang for din—
-**Heathcliff:** ... Go.
-**Hong Lu:** What?
-**Heathcliff:** Quit takin' the piss out of me and just go.
-Unfortunately for the child, looks like it's overtime again for him today.
+**Komunikat** (*W Corp.*): Potwierdzenie stanu toru: płynny ruch.
+**Komunikat:** Za 5 minut na peronie zostanie ogłoszony przyjazd pociągu.
+**Komunikat:** Agenci porządkowi w pociągu proszeni są o niezwłoczne zakończenie sprzątania.
+**Komunikat:** Powtarzam komunikat. Za 5 minut…
+**Heathcliff** (*Agent porządkowy W Corp.*): Fuu…
+Ostatni wagon pociągu Warp. Stał w nim nieznany Fikser, wystrojony od stóp do głów w sprzęt z Warsztatu, a kilku agentów porządkowych mu się przyglądało.
+Chwilę po tym, jak błękitne ostrze, które wyrosło z łokcia, przebiło Fiksera prosto w serce,
+Heathcliff rozładował przeciążoną rękawicę i z ulgą wypuścił obłoczek białego oddechu.
+**Heathcliff:** To to, nie? Tego używał. Wygląda na rękawicę z Warsztatu… Droga?
+Na podłodze, w którą wbił poirytowane spojrzenie, poniewierała się rękawica z wytwornego materiału.
+Choć może lepiej byłoby powiedzieć, że poniewierał się tam nadgarstek, a nie rękawica…
+Bo Heathcliffa obchodziła właśnie ta rękawica, która już na pierwszy rzut oka nie była byle czym.
+**Hong Lu** (*Agent porządkowy W Corp.*): Sądząc po numerze seryjnym, to rękawica z Warsztatu Kōri, i to z samej najwyższej półki.
+**Heathcliff:** Warsztat Kōri? Nie wiem, co to, ale znaczy, że z najwyższej półki, tak? No to jasne, czemu był taki cholernie silny. Jaki ten gnój miał stopień?
+**Hong Lu:** Zobaczmy… Według legitymacji w portfelu… 4. stopnia.
+**Heathcliff:** Co?! Ta łapa to czwarty stopień?
+Tysiące lat ukryte pod nazwą dziesięciu sekund wystarczą, by każdy pasażer pociągu postradał zmysły.
+Ale… nie każdy szaleniec szaleje tak samo.
+Jedni pragną śmierci i rozsmarowują po ścianach własną krew i mięso…
+a inni, choć opętani obłędem, ani na chwilę nie przestają wymachiwać bronią.
+**Heathcliff:** Co on, do cholery, robił przez cały ten czas, że Fikser 4. stopnia…
+**Heathcliff:** Pierwszy raz widzę gnoja, z którym tak ciężko nawet w CCA.
+**Hong Lu:** Nie mówiłeś tego samego ostatnio, kiedy kurs miał status ‘Odwołanie’?
+**Heathcliff:** Ej. Wtedy tylko na chwilę poszedłem pomóc tym z 5. poziomu. To niby to samo?
+**Hong Lu:** He, he. Dzisiaj, fakt, sporo się namęczyłeś, sprzątając w pojedynkę.
+**Hong Lu:** …Oho?
+**Heathcliff:** …? Co jest? Jakiś szczególny typ, czy…
+**Hong Lu:** Ojej~ Ale rejestr punktów karnych! Przy tylu punktach musieli mu obniżyć stopień Fiksera…
+**Heathcliff:** …Szczególny typ, akurat. Zwykły gapowicz.
+**Heathcliff:** Punkty karne swoją drogą, a według zlecenia jeszcze parę dni temu był Fikserem 2. stopnia? Ech… nic dziwnego, że tak dał w kość.
+W czasach świetności W Corp. gapowiczami nazywano cwaniaków, którzy jechali drugą klasą bez biletu albo z biletem na drugą klasę próbowali po cichu wkręcić się do pierwszej.
+Dziś to słowo znaczy jednak coś trochę innego.
+Pociągiem Warp jeździło się najwyżej trzy, cztery razy w roku, więc kiedyś większość ludzi z pieniędzmi wybierała luksusową pierwszą klasę.
+Ale… kiedy zaczęły się sypać wypadki, a pasażerowie pierwszej klasy znikać, chętnych stopniowo ubywało…
+i dziś wielu ludzi nie chce jechać pierwszą klasą, choćby W Corp. nie wiem jak namawiało.
+**Heathcliff:** Tyle forsy, a skąpią jak dusigrosze… Co by im się stało, gdyby pojechali pierwszą klasą?
+**Hong Lu:** Ceny drugiej i pierwszej klasy są wprawdzie podobne, ale ostatnio krążą o niej naprawdę złe plotki.
+**Heathcliff:** Podobne…? E, nieważne.
+**Heathcliff:** Jak się zastanowić, pierwsza klasa to był interes, który wystarczy raz zszargać, i po nim. Nic dziwnego.
+**Hong Lu:** Ale z czasem chyba znowu wszyscy zaczną nią jeździć?
+**Heathcliff:** Hasło tej firmy brzmi przecież: pociąg, który dowiezie cię w 10 sekund.
+**Heathcliff:** Płacili kilka razy więcej za podróż, która kończy się w mgnieniu oka…
+**Heathcliff:** żeby mieć się czym chwalić przy piwie: ‘A ja to jechałem pierwszą klasą~’.
+**Heathcliff:** Kto teraz dopłaci za tę złowróżbną pierwszą klasę, skoro nawet bezpieczeństwa nikt nie gwarantuje?
+**Hong Lu:** Skoro Barwnych Fikserów sadza się w osobnych wagonach, dobrze by było tak samo urządzić weteranów obeznanych z walką… Centrala chyba nie ma takiego zamiaru?
+**Heathcliff:** Gdyby miała, dawno by to zrobiła.
+…Cena pierwszej klasy to minimalny zysk, jaki W Corp. bierze w zamian za emocje i czas pasażerów.
+Po upadku Lobotomy Corporation, gdy trzeba w pośpiechu łatać bieżące straty…
+W Corp. rozpaczliwie potrzebuje coraz gwałtowniejszych i liczniejszych emocji na własny użytek oraz ogromnych ilości czasu, które musi płacić T Corp., z którą łączy je umowa.
+Dlatego choćby ofiar wśród agentów porządkowych przybywało, nie ma mowy o obniżce cen pierwszej klasy ani o osobnych wagonach.
+**Heathcliff:** Widziałeś tych Pełnomocników, co przyszli parę dni temu? Że niby Nakaz Wskaziciela, i całą bandą pchali się do drugiej klasy.
+**Heathcliff:** A dzień wcześniej był ten Capo Kciuka, który się uparł, że skoro jego przełożony jedzie pierwszą klasą, to on wsiądzie do wagonu zaraz za nim.
+**Hong Lu:** Aaa~ Chodzi ci o tych szanownych nieboszczyków ze szczękami roztrzaskanymi w drobny mak.
+**Hong Lu:** He, he. Mnie tam się podobało, przynajmniej nie było nudno.
+**Heathcliff:** Jesteś na 2. poziomie, nawet cię wtedy do wsparcia nie wzięli…
+**Heathcliff:** …Szkoda gadać. Ja się zwijam, a ty miłego sprzątania.
+**Heathcliff:** Sam widzisz, w takim czymś na grzbiecie nie pomogę ci zbierać kawałków.
+**Hong Lu:** Dzisiaj wcześniej fajrant?
+**Heathcliff:** No. Pierwszy raz od dawna wyjdę równo o czasie.
+**Heathcliff:** To ja lecę.
+**Komunikat:** Potwierdzono zgodę agenta porządkowego na zwrot Congestion Cleaning Armor.
+**Komunikat:** Trwa zdejmowanie pancerza.
+**Heathcliff:** Ej. Delikatniej.
+**Heathcliff:** …Chyba trzeba będzie wymienić barki na protezy. Czemu ten drogi sprzęt jest taki ciężki?
+Congestion Cleaning Armor, zwany najczęściej CCA, to specjalny sprzęt tak potwornie drogi, że wolno go nosić tylko agentom porządkowym od 4. poziomu wzwyż, i to wyłącznie tym z najlepszymi wynikami.
+Dawniej częściej służył na zewnątrz, w przepychankach między Skrzydłami albo przy rozbijaniu wielkich Syndykatów w Zaułkach…
+ale ostatnio coraz częściej używa się go do obezwładniania pasażerów w pociągach Warp.
+**Heathcliff:** Uaaach… Ale dziś po drodze zajrzę do pubu i…
+**Komunikat:** W wagonie nr 3 pociągu PW-24 stwierdzono ‘Tłok’.
+**Heathcliff:** Chociaż piwko… jedno…
+‘Tłok’ to jeden z pięciu stopni zagrożenia, które W Corp. ogłasza agentom porządkowym.
+‘Płynny ruch’ oznacza zwykłą sytuację w pociągu. ‘Opóźnienie’: poza sprzątaniem trzeba obezwładnić pasażerów.
+I… ‘Tłok’: na pasażerów rzadkiego typu albo stawiających zaciekły opór potrzeba wielu agentów 3. i 4. poziomu. Albo jednego agenta 4. poziomu w CCA.
+Oczywiście agent 5. poziomu… uporałby się z takim ‘Tłokiem’ w mig, ale…
+**Komunikat:** Obecnie na peronie nie ma agenta porządkowego 5. poziomu.
+Agenci 5. poziomu mają zwykle pełne ręce roboty przy pociągach ze statusem ‘Odwołanie’ albo ‘Wykolejenie’, czyli zagrożeniem na miarę Fiksera 1. stopnia albo jeszcze większym.
+**Heathcliff:** …
+**Komunikat:** Agent porządkowy 4. poziomu otrzymuje zezwolenie na założenie ‘Congestion Cleaning Armor’.
+**Heathcliff:** …Chyba nie chodzi o mnie?
+Po tym komunikacie Heathcliff z niedowierzaniem przejrzał listę agentów porządkowych na peronie…
+i szybko zrozumiał, że jedynym, który może teraz wyruszyć, jest on sam.
+Słodki sen o fajrancie uleciał razem z wyciem alarmu.
+**Komunikat:** Uwaga, agenci porządkowi. Tłok na torze. Tłok na torze.
+**Komunikat:** Powtarzam.
+**Komunikat:** Najbliższy agent porządkowy 4. poziomu proszony jest o natychmiastowe wejście do następnego pociągu i rozładowanie tłoku na torze.
+**Komunikat:** Do wjazdu następnego pociągu: 125 sekund.
+**Heathcliff:** …
+**Hong Lu:** Oho? Jeszcze nie fajrant? Ja dziś wieczorem idę do HamHamPangPang, bo wyszło nowe menu…
+**Heathcliff:** …Idź.
+**Hong Lu:** Słucham?
+**Heathcliff:** Nie zaczepiaj mnie, tylko idź.
+Niestety, Heathcliff i dziś… chyba nie wyjdzie z pracy o czasie.
 
 ## P10714 — Wataha Heishou - Przodownik Gałęzi You
 
-... I'm burning up with rage. And I'm not even on a battlefield.
-Why aren't they fighting back? A good fight would've given me a chance to let off some of this pent-up steam.
-That bloody coney won't put up a fight! I've drilled a hole in his gut, but the bloke's busy scamperin' away.
-**Heathcliff** (*Wataha Heishou - Przodownik Gałęzi You*): Sneaky little shites slinkin' through the night. Think you've got the guts to take us on?
+…Nie jestem nawet w środku bitwy, a krew uderza mi do łba i nie chce opaść.
+Gdyby chociaż oddali, nie dusiłbym się tak w środku.
+Cholerny zając ma dziurę w bebechach, a zamiast się bić, tylko zwiewa.
+**Heathcliff** (*Wataha Heishou - Przodownik Gałęzi You*): Umiecie się tylko skradać stadkiem po nocy, a tu nagle tacy odważni…
 **???** (*Wataha Heishou - Przodownik Gałęzi Mao*): …
-We gave all kinds of excuses to pass on that other mission because we were promised a fight against the best of the best that the Jialan Guards had to offer...
-... and wouldn't you know it, the bloody coneys came and nicked it right under our noses. Slipped in at night, did they? Got 'em to surrender by grabbin' hostages, did they?
-And they were so proud of that accomplishment that they felt the need to walk up to me and rub it in... The gall!
-*sigh* Bollocks. If I knew this was going to happen, I would've joined the hunt for that Psychoment user or whatever they're called!
-**Heathcliff:** Oi! Did you think me an easy target or something 'coz that weird Mao Adept lass beat me *once*? Is that what this is about?
-**Heathcliff:** You don't bloody steal a fight away from us! You just don't!
-**???:** ... Taking a You Bolus must've turned you into a birdbrained fool.
-**???:** It's hardly been 3 weeks since the lord commanded us not to waste Heishou lives on pointless squabbles.
-**Heathcliff:** Yeah, tell that to our Xianren. The geezer said we should behave as roosters do.
-**Heathcliff:** That he'd put in a good word to our lord, that we should take the mission.
-**???:** ... Wasn't it supposed to be a joint mission with the Mao branch anyway? I'm having a hard time understanding what you're so vexed about.
-**Heathcliff:** I'm "vexed" about you havin' all the fun and leavin' us twiddlin' our thumbs! You bastards didn't leave even a single morsel for us to feed on!
-**???:** ... Unbelievable. This branch is full of crybabies all the way up to an Adept like yourself. This is why no one wants to work with you roosters.
-**???:** Give it some thought, why don't you? That maybe, just maybe, it's your branch's fault that you don't ever get called to these missions.
-Clearly, a sword through the gut wasn't enough to shut him up.
-Maybe tearing that cheeky noggin' off his torso'll finally do the job.
-As I narrow my eyes at the footwork of the bloke who was looking for a chance to book it, I sense someone approaching from behind me.
-They're moving stealthily—a hare, it's got to be...
-**Heathcliff:** Whassit? You wanna go a round, that it?
-They're surrounding me. Hah... tryin' to take me down by pilin' on me all at once, that it?
-Why, I like that. It's been too long since I was allowed to have a fight all to myself—
-**Królik** (*Wataha Heishou - Gałąź Mao*): I know what you're thinking, but this isn't what it looks like.
-**Królik:** ... I'm just here to deliver a message from our lord.
-**Heathcliff:** From the lord? Tsk... got me all excited, thinkin' I was about to get jumped.
-There ain't as many of them as the rats, but there's enough coneys to be called a swarm... it would've been a fun fight.
-**Heathcliff:** What's with that bundle of bamboo sticks?
-**Królik:** The lord has decreed that... the roosters are to stand down and put an end to their troublemaking. That he shall bestow an additional mission for your branch.
-I snatch the finely-dried, elegant bamboo scroll out of his hands.
-Unlike that previous Family Hierarch or whatever her name was, who used us as some sodden bodyguards and never let us fight, my current lord...
-Well, let's just say he knows how to party. I've faith he's about to get us a nice battlefield where we can finally—
-... Wait, what's this?
-**Heathcliff:** Clear out the remnants of the Jialan Guards...?
-**Heathcliff:** ... Oi, you sure you've come to the right address? Any Jialan Guards worth fighting either surrendered or were executed already!
-**Heathcliff:** The lord gave us, the gamefowls, an errand to take out the stragglers? Really now? We're talkin' about the same lord here, yeah?
-**Królik:** He also added that you were free to refuse this mission. Should you refuse, the mission would fall to... us, the Mao branch.
+Obiecali, że wystawią nam na piach areny elitę Indygowej Gwardii Jia, więc wymigiwałem się, jak tylko się dało, żeby zostać…
+a zające nocą wzięły zakładników i zakończyły negocjacje bez jednej kropli krwi na łapach.
+I jeszcze przyszły mi się tym chwalić… No naprawdę, ręce opadają.
+Ha… szlag. Gdybym wiedział, poszedłbym z tymi, co łapali tego mistyka czy jak mu tam!
+**Heathcliff:** Ej, myślicie, że skoro raz dostałem baty od tej dziwacznej przodowniczki Mao, to możecie mną pomiatać?
+**Heathcliff:** Nie mieliście co ukraść, to ukradliście nam bitkę?
+**???:** …Po pigułce You najwyraźniej i w głowie masz kurzy móżdżek.
+**???:** Nie minęły nawet trzy tygodnie, odkąd nasz pan rozkazał, by nie marnować Heishou na błahostki.
+**Heathcliff:** Wszystko obgadałem z tym starym dziadem, Niebiańskim Starszym. Powiedział, że kogut ma się zachowywać jak kogut.
+**Heathcliff:** I że sam ładnie wytłumaczy to naszemu panu, a my mamy brać zadanie.
+**???:** …Przecież od początku to było zadanie wspólne z Mao. Nie rozumiem, w czym problem.
+**Heathcliff:** Tylko wy macie się bawić? Trzeba było zostawić coś do dziobania i dla nas!
+**???:** …Skoro nawet przodownik tak się upiera, nic dziwnego, że nikt nie chce brać zadań razem z kogutami bojowymi.
+**???:** Nigdy nie przyszło wam do głowy, że sami sobie wywracacie arenę?
+Słysząc to wredne gadanie, wiem już na pewno: dziura w brzuchu to za mało.
+Może jak łeb potoczy się po piachu, to następnym razem zamkną gęby…
+Wbijam wzrok w stopy tego, który chce zwiać, i wtedy czuję za plecami czyjąś obecność.
+Ciche kroki, bez śladu obecności… na pewno zając…
+**Heathcliff:** Co jest? Chcesz się bić?
+Kilka innych zajęcy podchodzi, jakby chciały mnie otoczyć. Ha… Okrążyć mnie i rzucić się naraz, tak?
+No dobra… dawno się nie wyszalałem w pojedynkę, to teraz się nacieszę…
+**Zając** (*Wataha Heishou - Gałąź Mao*): Wiem, co pan sobie myśli, ale to nie to.
+**Zając:** …Nasz pan przysłał wiadomość.
+**Heathcliff:** Nasz pan? Tsk… A już myślałem, że to zasadzka…
+Może nie tylu, co szczurów, ale jest ich cholernie dużo… Bitka byłaby niezła.
+**Heathcliff:** Co to za kawałki bambusa?
+**Zając:** Nasz pan… powiedział, że przekaże kogutom bojowym jedno zadanie, więc mają już nie robić zamieszania.
+Wyrywam mu z rąk elegancko wysuszoną bambusową tabliczkę.
+Nie to co poprzednia pani, ta głowa rodu czy jak jej tam, która zamiast na arenę cały dzień ciągała koguty bojowe ze sobą za straż przyboczną…
+obecny pan wie, co to zabawa. Tym razem też pewnie pośle nas w jakieś porządne…
+…A jednak nie?
+**Heathcliff:** Wytępić niedobitki Indygowej Gwardii Jia…
+**Heathcliff:** …Ej, nie pomyliłeś czasem tabliczek? Ci z nich, z którymi warto się bić, dawno dali się przekabacić albo poszli pod topór!
+**Heathcliff:** Nasz pan kazał nam, kogutom bojowym, bić się z tymi plewami? Nasz pan?
+**Zając:** Powiedział, że wolno odmówić. Wtedy… zadanie weźmiemy my, Mao.
 **Heathcliff:** …
-Usually... Defying the leash-holder's command isn't the kind of luxury we have.
-We have to do what we're told, even if that command sends us to our doom.
-But he's giving *us* a choice...?
-Ugh... what the fuck does this mean? Is he going to leave us hangin' for days on end with nothing to do but sleepin' the days away if we refuse to take this one?
-**???:** And that's the whole message. Refuse the mission if it's not to your liking.
-**???:** Like I said, we can take on the mission if—
-**Heathcliff:** ... Mate, I never said I didn't want the mission, did I? Run along, now. You take this fight away from us too, and I'll personally tear your body in half. Vertically.
-Can't always expect a top-notch feed, I suppose.
-I don't expect it to be any good, but... at least we're getting to stretch our muscles for once.
-They'll be happy to hear that I've nabbed us a mission at least, those bird-brains back at the coop. I'm sure they're already beating the living daylights out of each other.
+Prawdę mówiąc… nie mamy wyboru, czy słuchać rozkazów pana, który trzyma cugle.
+Nawet gdyby kazał nam leźć na pewną śmierć, musimy iść.
+A że daje nam wybór…
+Psiakrew… nic z tego nie rozumiem. Jak odmówię, to co, znowu przez parę dni będziemy się kiwać w półśnie?
+**???:** Tak to wygląda. Jeśli ci nie w smak, daj sobie spokój.
+**???:** Zadanie weźmiemy my…
+**Heathcliff:** …Ej. Kiedy powiedziałem, że nie chcę? Spadaj. Jak mi zabierzesz i tę bitkę… rozpłatam cię wzdłuż.
+Nie zawsze można jeść tylko smaczne ziarno.
+Porządnej bitki z tego nie będzie… ale zawsze lepiej rozruszać kości.
+Te kurze móżdżki… pewnie znowu leją się między sobą, ale ucieszą się, jak zobaczą, że przyniosłem zadanie.
 **???** (*Zniekształcenie*): !^#&*!%*!
-**Heathcliff:** Hah... ha ha ha...!!
-**Heathcliff:** I knew there was somethin' special about my lord when his cocky face didn't piss me off...
-**Heathcliff:** Just how... does he... keep giving us these... excellent fights?
-As expected, the stragglers of the Jialan Guards were a wet blanket, the whole lot of them—we had no trouble mowing 'em down like paper.
-... Until one of them decided to pull a bizarre trick and immediately turned the tide of battle against us.
-It was one of the armored blokes. The instant he saw us, he collapsed to his knees like some loon havin' a breakdown, and... started multiplying.
-Wasn't there a Taboo about that? Somethin' about an anti-repli... Clone ban, something... Whatever it is, I'm quite certain that breaks a Taboo.
-Hah. The point is, he's multiplied to the point where the entire alleyway is swarming with... his clones.
-**Heathcliff:** My feather-headed lads dispatched to faraway missions are gonna stroll in proper jealous, they are!
-**Heathcliff:** This is exactly what I wanted... Just how many of you are there? A hundred? A thousand? Or... ten thousand?
+**Heathcliff:** Ha… ha, ha, ha…!!
+**Heathcliff:** Już kiedy pierwszy raz zobaczyłem jego wredną gębę, dziwiłem się, że jakoś mnie nie wkurza…
+**Heathcliff:** Jak on… to robi… że każda arena, którą wybiera… jest w sam raz?
+Niedobitki Indygowej Gwardii Jia… zgodnie z przewidywaniami okazały się nic niewarte.
+Ale… przez dziwaczną sztuczkę jednego z nich bitwa, która szła w jedną stronę, zmieniła oblicze.
+Gość w zbroi, ledwie nas zobaczył, osunął się na ziemię, jakby mu odbiło… i zaczął się dzielić bez końca.
+Jak to się nazywało… w każdym razie klonowanie… mówili chyba, że Tabu tego zabrania…
+Ha. Grunt, że tych podzielonych jest tylu… że zaułek nie tylko się zapchał, ale aż się przelewa.
+**Heathcliff:** Te kurze móżdżki, co poszły na wyjazdowe zadania, jak wrócą, to ich skręci z zazdrości.
+**Heathcliff:** Bomba… Ilu was tu jest? Stu? Tysiąc? A może… dziesięć tysięcy?
 **???:** !^#&*?
-**Heathcliff:** Yes... Yesss...! Now this is what I'm talking about! This is what I stayed in Daguanyuan for! Totally worth missing out on a Night in the Backstreets!
-**Heathcliff:** Come get me, you shites! I've got a *lot* of fight I need to catch up on! What do you know about bein' an Adept and havin' to let the chicks take my battle?
-**Heathcliff:** Bloodtalons...! Conflagrate...!
-I cut them, burn them, and stab them...
-I thrash my wings and wield the bloodflame blade until my shoulders dislocate.
+**Heathcliff:** No… psia… Odpuściłem Noc w Zaułkach i zostałem w Daguanyuan, to tyle ziarna mi się chyba należy!
+**Heathcliff:** Że niby jestem przodownikiem, to musiałem ustępować kurzym móżdżkom niżej… Myślałem, że zdechnę, gnoje!
+**Heathcliff:** Krwawe szpony…! Pożoga…!
+Tnę, palę, dźgam.
+Machając skrzydłami, aż wyskoczą mi barki, wywijam Ostrzem Krwawego Płomienia.
 …
-I think I'm getting a bit thirsty...
-But I've got more than enough gas left in me. As long as I can wield the bloodflame blade... a rooster like me ain't ever gettin' exhausted in bloody battles like these.
+Chyba trochę chce mi się pić…
+Sił mi nie brakuje. Byle tylko dobrze władać Ostrzem Krwawego Płomienia… kogut bojowy nigdy nie opadnie z sił tam, gdzie bryzga krew.
 …
-How many more have I got to go through?
-Oh, a shiteload!
-*splatter*
-There's no end to the fight.
-Dawn broke a while ago, but the monstrous inundation of clones is still covering every surface of the alleyway, crashing into me like waves to the point where I can't even see the world beyond it.
-*splatter*
-I love this.
-Hah... hahahaha...! Haha...?
-The fire wreathing my bloodflame blade shrank. Must've run out of oil.
-... The Xianren geezer said somethin' about how the roosters' bloodflame blade's a borrowed and modified form of technique that some other folks use...
-Somethin' about how they can use their own blood to spark bloodflame without oil...?
-*splatter*
-**Heathcliff:** Huh... ain't that funny. So this modified technique we're using is the downgrade?
-**Sinclair** (*Wataha Heishou - Gałąź You*): ... Adept, what the hell are you talking about?
-**Heathcliff:** Huh? Uh... yeah, don't worry about it. Where'd the rest of that bloke go? There were a lot more of him here moments ago.
-**Sinclair:** That multiplying monster? You killed all of him, Adept.
-**Heathcliff:** I what...?
-**Sinclair:** Okay, I guess not. Then do you remember how you started attacking us out of battle fever?
-I look around and see a few roosters on the ground, half beaten to death.
-**Heathcliff:** W-well, lads, I did warn you about waltzin' into my space when we're fighting, didn't I?
-**Sinclair:** You're the one who ran up to us and started a fight, Adept...
-**Heathcliff:** Shut it. We're taking them to the apothecary. I'll grab two of 'em, so you grab the rest.
-**Sinclair:** Yessir...
-**Heathcliff:** Gotta put those medical Boluses to good use, yeah? Hell, we rarely ever get to use 'em 'coz we're either dead or unscathed after a mission. No middle ground with you lot, I tell you.
+Ilu jeszcze zostało?
+Przecież jeszcze cała masa!
+Chlust!
+Bitka nie ma końca.
+Chyba już dawno świta, a podzielone ścierwa wciąż się wylewają, tak że nie widać, co jest za zaułkiem.
+Chlust, łup!
+Świetna zabawa.
+Ha… ha, ha, ha…! Ha…?
+Płomień Ostrza Krwawego Płomienia zmalał. Chyba skończył się olej.
+…Ten stary dziad, Niebiański Starszy, mówił, że Ostrze Krwawego Płomienia kogutów… to technika przejęta od jakichś gości i przerobiona pod Heishou…
+Że oni nawet bez oleju… potrafią rozpalić krwawy płomień własną krwią…
+Chlust!
+**Heathcliff:** Eee… to znaczy, że to nie przeróbka, tylko… osłabienie?
+**Sinclair** (*Wataha Heishou - Gałąź You*): …Przodowniku. Co pan za bzdury gada?
+**Heathcliff:** Hę? A… nic, takie tam. Ale gdzie się podziały te gnoje? Przecież zostało ich jeszcze mnóstwo…
+**Sinclair:** Tego potwora, co się dzielił bez końca, zabił pan, Przodowniku. Całego.
+**Heathcliff:** Co…?
+**Sinclair:** A pamięta pan, jak przez kilka minut, nie mogąc opanować uniesienia, atakował pan nas?
+Widzę kilka kogutów, ledwie żywych.
+**Heathcliff:** No… a kto im kazał się kręcić obok, jak się biję?
+**Sinclair:** To pan przybiegł aż do nas, żeby się bić, Przodow…
+**Heathcliff:** Cisza. Biorę dwóch, a ty zabierz resztę i przyjdźcie do apteki.
+**Sinclair:** Tak jest…
+**Heathcliff:** Nikt nie wracał poharatany tak w sam raz, więc w aptece zalegały same pigułki. No to dobrze się składa… chyba.
 
 ## P10715 — Starszy Brat Środkowego Palca
 
-**???:** .......
+**???:** …
 **Heathcliff** (*Starszy Brat Środkowego Palca*): Thought you could get away that easy, eh?
 **Heathcliff:** I bring the suffering that was promised to you when you cast me into the world of the *bristly*!
 Bringing punishment to the thief who stole the child's hair salon coupons was a long and arduous journey.
@@ -808,7 +808,7 @@ These were the hallmarks of a "badass" and "cool" entrance befitting a Big Broth
 **Meursault:** Searching for sections relevant to "narking."
 **Heathcliff:** No, forget it. I think I can forgive that minor slight as long as he returns a little something.
 **Heathcliff:** That hair coupon you nicked from me... Hand it over.
-**???:** .......
+**???:** …
 **Heathcliff:** Get your noggin ready, 'cuz this ain't just about the coupon anymore.
 **Heathcliff:** It's about the shame of having to show myself under the sun day after day with a hairdo that has slid so far into the world of the bristly... It's about the desperation of wanting to hide under a cap, yet having to parade around my humiliation... because wearing a cap would've sapped even more vitality from my hair!
 **Heathcliff:** ... All of that has coalesced into this simmering wrath as I journeyed to the east... And I haven't even begun my Pilgrimage of Loyalty to earn the right to become a Great Brother!
@@ -907,7 +907,7 @@ Not even the sudden surge of tears welling at the corners of my eyes. Nothing.
 Nothing but silence. All that noise in my head, gone. It's so quiet up there that even my heartbeat feels sedate.
 **Yoshihide** (*Dom Pająków*): ... Hah.
 **Yoshihide:** Yeah, well... Not a bad hell... to throw yourselves into.
-**Yoshihide:** .......
+**Yoshihide:** …
 Like an ungrateful hound, I sank my fangs into the jugular of the woman who raised me.
 But... this didn't feel like something I'd come to regret down the line.
 As to why that might be...
@@ -918,7 +918,7 @@ Master spent most days hurling profanities at the other Nursefathers, and they w
 Whenever their look of contempt fell on her (and fall harshly they did), she would snap at me instead, picking apart my behaviour to find the tiniest fault and slapping me across the face.
 I used to believe it was a punishment for my lack of "propriety," but...
 ... Well, it's become rather obvious now that she just needed a punchbag to vent her frustrations on.
-**Rodion:** .......
+**Rodion:** …
 Though the Nursefathers were far from fond of each other, there was one exception.
 The Nursefather of the Pinky.
 They were all careful around her, that woman whose face was always shrouded under a veil.
@@ -998,7 +998,7 @@ As though it had always been her plan to take on the House all by herself.
 **Yoshihide:** And the monsters I hate just as much.
 **Yoshihide:** Because without severing all of those threads that bind me...
 **Yoshihide:** ... I can never truly be free from there.
-**Heathcliff:** .......
+**Heathcliff:** …
 **Yoshihide:** ... Why don't you run away yourself?
 **Yoshihide:** It's obvious they're treating you like an animal. I can see it on you. That's how bad it is.
 **Heathcliff:** That's...
@@ -1049,7 +1049,7 @@ A sad end to someone who has lost the most precious thing in the world to her. A
 This place has a way of driving people completely mad.
 Suddenly, a terrible omen strikes through me—if I dally here any longer, it will mean my ruin. I hurriedly scan around me for what remains of the House.
 After all, the Backstreets makes for a cold home for the poor, no matter what terrible violence I have suffered here.
-**Heathcliff:** .......
+**Heathcliff:** …
 **Heathcliff:** ... I ain't sure which of these'll fetch me a nice coin.
 **Heathcliff:** Guess I'll pocket them shiny bits, and those expensive bottles of liq—
 My heart sinks the moment I catch a glimpse of her liquor bar.
@@ -1061,7 +1061,7 @@ I shoved everything that seemed even remotely expensive into my pack.
 I took Master's swords. Her eye, too.
 I don't know if I'll pawn them off or use them myself, but...
 ... they're questions for another day. Today, I make a decision for myself.
-**Heathcliff:** .......
+**Heathcliff:** …
 Yoshihide continues to cut away at nothing and everything all at once.
 And there lies a cold, lifeless corpse at my feet...
 I'll probably find more dead bodies not so far from here.
@@ -1093,10 +1093,10 @@ Still, whatever they were squeaking into his ear, I had a feeling this was turni
 **Dubois:** I don't know what counts as saying "the right thing" around here, or what doesn't. I was just answering honestly, that's all.
 **Dubois:** Actually... you know what? This is pretty frustrating for me, too. What'd I do to deserve this kinda grilling, when I haven't even had the chance to bring up my request? I *just* got here! Back in the Backstreets—
 **Dubois:** "Back—" Hang on, what did I do there again? "Backstreets"... uh... Whatever, that's not important! The point is, I've sold things before, and I can say pretty confidently that your sales attitude is way out of line.
-**Heathcliff:** .......
+**Heathcliff:** …
 The man went still and studied me for a while. Then, slowly, he settled his chin into his hand.
 **Heathcliff:** ... Well, ain't that a bleedin' novelty. You really are talkin' sense.
-**Dubois:** .......
+**Dubois:** …
 **Heathcliff:** It's usually the gits who call themselves "designers" that take the bloody biscuit. Come traipsin' down here, chuck a design at me, and tell me to get on with it.
 **Heathcliff:** So I do. Whatever's on that bit of paper, that's what they get.
 **Heathcliff:** Send it back upstairs, job done. A f-few seasons go by... and what comes back down? A note.
@@ -1155,7 +1155,7 @@ All that was left was to talk it through with him and place the order...
 And I'd be another step closer to the "runway."
 **Dubois:** Wait, there's another thing.
 **Dubois:** We wouldn't want top-grain, would we? I mean, that's like erasing every trace of the life the hide lived. Calling it "leather" seems a bit...
-**Heathcliff:** .......
+**Heathcliff:** …
 **Dubois:** Um... did I say something wrong?
 **Heathcliff:** NOT THIS BLOODY LARK AGAIN!!!!!!
 ... Okay. Talking him around might take a little longer than I'd hoped.
@@ -1183,4 +1183,4 @@ And I'd be another step closer to the "runway."
 | 10714 | P10714 | PL |
 | 10715 | P10715 | PL |
 | 10716 | P10716 | PL |
-| 10717 | P10717 | EN (fallback) |
+| 10717 | P10717 | PL |

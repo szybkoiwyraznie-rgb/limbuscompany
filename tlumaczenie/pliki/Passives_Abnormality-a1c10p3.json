@@ -63,12 +63,6 @@
       "en_sha256": "c708c9b2b05f11e31ac488feaf47cccaef8d70224fa913c63f19a97247867494",
       "origin": "ai"
     },
-    "dataList[id=148504].desc": {
-      "pl": "zyskuje 1 Siły [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce\n\nPoczątek tury: jeżeli Siła [ChargeNoir] tej jednostki jest niższa niż 3, a Liczniki [ChargeNoir] niższe niż 10, zyskuje 5 Licznika [ChargeNoir]\n\nefekt [ChargeNoir] „Koniec tury: traci 1 Licznika” się nie uruchamia",
-      "kr_sha256": "e3e4d4a02f342c5748f65f45f84bc80e28e26b8334c2b575f9fc28da4406e986",
-      "en_sha256": "94e0536c9e15fc8b88666a4cd4b26a565e0f24a427584c75b294b2af3cfbb15a",
-      "origin": "ai"
-    },
     "dataList[id=148504].flavor": {
       "pl": "W Systemie Sisyphe ta konserwacja jest konserwowana w sposób doskonały.",
       "kr_sha256": "ea5dcfc5ea7c14964ee74d194316ee5d7de3a9d58f8a055b97c533a89c0f5074",
@@ -295,7 +289,7 @@
     "dataList[id=148704].desc": {
       "pl": "zyskuje 1 Siły [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce\n\nPoczątek tury: jeżeli Siła [ChargeNoir] tej jednostki jest niższa niż 10, a Liczniki [ChargeNoir] niższe niż 10, zyskuje 5 Licznika [ChargeNoir]\n\nefekt [ChargeNoir] „Koniec tury: traci 1 Licznika” się nie uruchamia\n\nprzy 5+/10+ Siły [ChargeNoir] maks. wartość Liczników [ChargeNoir] +5/+10",
       "kr_sha256": "bb14262027c7a22531a315ae4272d364088a0d35b7faf402856115d329f2b091",
-      "en_sha256": "53bae3f8f4935359526bab327e09d004b3eafd569a4be1ce9a08cca30f9d4eee",
+      "en_sha256": "a91de05632edd2e8838ed0999c795a7ef105cbe392801f50687108dbaae79c34",
       "origin": "ai"
     },
     "dataList[id=148704].flavor": {

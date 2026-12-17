@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Poszło gładko…>",
+      "kr_sha256": "5ff29d679cb62dc3222d6cb644c63fa8e1b21ea91ea765edc23a8539e56f017b",
+      "en_sha256": "d9202997dbc9173ad6577a461cebdfae3860b124176462c06fb4454f4c1ebb92"
+    },
+    "dataList[id=10].content": {
+      "pl": "Choćby spojrzeć na to od podstaw, niczego by to nie zmieniło.",
+      "kr_sha256": "a3f64fd7b4691cb90ddc67ac2815fb44004e5c8aad2dee572ddee9cec72314f7",
+      "en_sha256": "9e1fa44a019362d18415471f3f041e9daf4ec229d445345119f16ac21026b03a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Bo tak jak powiedziała Ishmael, wszystko to… zaczęło się od beztroskiego przeciągania się Gregora.",
+      "kr_sha256": "432b8d30099558769d7a157807a7ffecf96a72c43cc045e409efbe1bd4553f8d",
+      "en_sha256": "7a395e9c727df8ee5eb17846bd6948885101b057573fc633ba7a1ba4d799847d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Kierownik jak zawsze niezawodny. Pańskie umiejętności dowódcze rosną z dnia na dzień. Aż przypominają mi się czasy mojej czynnej służby.",
+      "kr_sha256": "269078fb2a9a0159290928f4ba309f33ae4d193b8e9cfff8e01691475c45d9c4",
+      "en_sha256": "897c04b812ed97acfaed9f00ea342e5fe5a1dbdde0fad842d9bbd1db84acfbcb"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Aha. Dzięki.>",
+      "kr_sha256": "5da686d2d667a317bac09d4ec8b5be1dfa9cb3ee382a6d6c0618c6080d31e0a7",
+      "en_sha256": "b85431c1765f1ea280795dc15d4c8b32aded25886340f1f122e671323b4c96db"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ufff, nie ma tu nic do przegryzienia? Po tej całej walce umieram z głodu.",
+      "kr_sha256": "d3ffeb6b063eec978f4700a485b17857840900463449ff19fcdc4d5ffd4eb790",
+      "en_sha256": "82904ee9d400c387ecbd717cac1b9f041208fce618bc1eea63d70e1e4a53b5be"
+    },
+    "dataList[id=4].content": {
+      "pl": "Podczas testów pozostajecie na czczo.",
+      "kr_sha256": "32ed65f58025d8ea138bc3e24fc4c3061b21f920cd2ce9334c31e2bea15a07b8",
+      "en_sha256": "842cdbab47fc72d2ce705a3c8efd29ead5f122f143d414b29d7eebdbda25007a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Następny test…",
+      "kr_sha256": "3f054e83e0a160f938c14c3727a2a443608df5960daf08103039d5bded878b24",
+      "en_sha256": "c30c4c88b4b84405310d3e7b1db6d44098c7526d17723b9a3295dc5c9716f0e9"
+    },
+    "dataList[id=6].content": {
+      "pl": "Gdybym wiedział, że tak będzie, wolałbym dać się raz wymasować Meursaultowi. Kto w ogóle wpadł na taki pomysł?",
+      "kr_sha256": "7d188426e9a8a82e87c2fbdcbee3345aed3be4b7d1a76710564e6f6ec8778dcc",
+      "en_sha256": "f802414bb50d2cf6876f9b723191bb96afc13b4bfd13e320eeeabe7450bf84aa"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Jakby się nad tym zastanowić, to skutek twojej prośby o urlop, Gregor. Choć pewnie i tak by nas to czekało.",
+      "kr_sha256": "5b80430a409f720c8da25d08c71117803c5d7cc86ab5391709831847c6f2a57d",
+      "en_sha256": "1ba6a8db63bb1e1d704cfd5a44d446ffeff665e51608caf1d2a5bf712fd40725"
+    },
+    "dataList[id=8].content": {
+      "pl": "Oj, no weź… Spójrzmy na to bardziej od podstaw.",
+      "kr_sha256": "a141e5102221b65275fe4f5dd6f3506401ba7904ca9c6390436fb39630e7c6fa",
+      "en_sha256": "5e107f7140e342b9c7e09a57ebb4c4d7d38061b2ebf0b37991710ed1da5d725a"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    }
+  }
+}

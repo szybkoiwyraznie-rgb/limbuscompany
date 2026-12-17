@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Glup… glup…",
+      "kr_sha256": "c2c49e948266f7f590094c7fd7e33fe11971702cc5b868b8ec5de8c60cc1c38c",
+      "en_sha256": "5d415d0844c7b517e0790e3036385769bc0ca2d82768a3484f055721c47e7405"
+    },
+    "dataList[id=10].content": {
+      "pl": "Haa… Ale jak człek żyje tak długo, to i tak mu ludzie jakieś miano przyczepią.",
+      "kr_sha256": "f7647da24c07f8d9347cf6c43075e3650a6ba2ac8526920b2bb6ea5686afcbae",
+      "en_sha256": "c7ea65991493dd8b48f76b19e7b824d5ef93d4ac3d4c7b1991cebbd362fe9fc4"
+    },
+    "dataList[id=11].content": {
+      "pl": "Z flaszką w dłoni się zjawia, w nocnym mroku przepada - a świat zwie go Nocnym Wędrowcem Pijanej Dłoni!",
+      "kr_sha256": "873d9290b890f06c77c77aec22f35242bad53c60b1f60eaa9c2fb7d74019562f",
+      "en_sha256": "72dcf5ea8407d388a16089a964450d7916724f640ecc1baea9a2d4c6868a56c0"
+    },
+    "dataList[id=1].content": {
+      "pl": "Uch, haa… Co jest, jeszcze nie skończyliście?",
+      "kr_sha256": "3ff6904f559d4a72ff6f59149abb765413ac1b803364bbdca6770fd84a680e7d",
+      "en_sha256": "78f3853ceeca2d14aecdeb94663bd853ec1b69957dd7a9c3c64c708ffafcf484"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tak jak ten cały Shi Yihua… ci tutaj nie doceniają nas bardziej, niż myślałam.",
+      "kr_sha256": "d93f0f475e72c909952a8a7c46ab59c951a895b0322ec6ab85de73a49aca404b",
+      "en_sha256": "69e06e1245c9727527b91d345a333138172322967e586c9c217c356a80188bdd"
+    },
+    "dataList[id=3].content": {
+      "pl": "Sądziliście, że obalicie nas taką garstką?",
+      "kr_sha256": "fc4fd11fca79be461be89761e6e540429596f534d92f6ecbc48dafc759e70ced",
+      "en_sha256": "83a694c143d6e303e69fb164b7d771b1f62c89f3df2090dee8688c5653bc2131"
+    },
+    "dataList[id=4].content": {
+      "pl": "Aj… nie drzyj się tak, łeb mnie boli.",
+      "kr_sha256": "0833d173ae9c4e48d90d758f3fbdd5982ee2576029b2c25749c187bd4b96ea34",
+      "en_sha256": "553f5e27bc15ccdb3521ea721373e6feb5af6a3fd74484cda6e0176b9cc6f0fe"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jak nas porównujesz z tym narwańcem od Shi, to aż się serce kraje~",
+      "kr_sha256": "8560d74dfddc51f499a430c518e8b8149d736add8feb9bce4afbd3217b6ffa5e",
+      "en_sha256": "c8bc7db358e36679660aaf8fa8d93a0f8352a9c6dcf2764a72ce9dee71ee1c5f"
+    },
+    "dataList[id=6].content": {
+      "pl": "…! Proszę uważać, Outis. Ten człowiek bije na głowę swoich towarzyszy.",
+      "kr_sha256": "f3042eaded4ceb9074e88fbd66d6399e80471ed1c76f6fa45e85fbd673765c4b",
+      "en_sha256": "bec1cf3e7a15ac8f3971cfb7c892adb82af4c6d0dc3738e5c6fe9c182344828d"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Czyli ma powód, żeby sobie folgować w pojedynkę.",
+      "kr_sha256": "9f4982b273182e2218274c106b1f1e2e9524d94ab40d9573ddfda147aeb36a50",
+      "en_sha256": "3f21a7bc2d1d65081d343e7999d68d93d77408237c7a8f7f5c32a662b45ea2f6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Podaj przynależność i nazwisko.",
+      "kr_sha256": "7fdaf788b78333a5ebd4be72ed527afe42b707b07fbec517cf78d2ad1fc73ae8",
+      "en_sha256": "837a0b2e9e3e63bca4306949592df84b0e8cefc6015f7e47ad381ec2ca526c1a"
+    },
+    "dataList[id=9].content": {
+      "pl": "A kto w tym fachu takie rzeczy recytuje? He, he. Nie mam ni nazwiska, ni przynależności!",
+      "kr_sha256": "1f1ec010eac29fa0e71d6f1445e8669bc269dd9d390473fe34a75597ee9a4b8d",
+      "en_sha256": "c67db1ef0a963c066751e37db7317cb08ca7588ab76314ed7a9725b3437063b8"
+    }
+  }
+}

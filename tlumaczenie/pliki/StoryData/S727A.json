@@ -1,0 +1,169 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "A zwycięzcą okazał się…",
+      "kr_sha256": "eb3251240b4392c1c4f1edf52dc090219c5e7feabbbd3f08c72aad1cbace2f5c",
+      "en_sha256": "88c455cb1ba1542de631c23d20f2c5268b0ebd276012abf0acdef24df96d4c01"
+    },
+    "dataList[id=10].content": {
+      "pl": "“Jeśli będziemy walczyć dalej… niezliczeni widzowie, ciekawi wyniku, nie zmrużą oka, nieprawdaż? Żal ich byłoby.”",
+      "kr_sha256": "008e193d23ae39464cbd5023ac53eb5457d741f3c10af1f1a03def7ce1f18a1e",
+      "en_sha256": "45c3861aaa2aac115b2f305e28432059d0df6c1aa82abf1c8460a43970ad9c36"
+    },
+    "dataList[id=11].content": {
+      "pl": "“Czyż nie tak, Rosynancie?”",
+      "kr_sha256": "77134daad492647a469f0712cdfa9548ce7efb2e2e9f1689fe389267d24012a8",
+      "en_sha256": "b18f426596826b2a7fa77aa2724c382a4703056f01fb9d39e7ef3b60476fa5f9"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Hmm…",
+      "kr_sha256": "88bdfb04c87e3912337349127bb6d538806ae47ff5250de89176401c45425fce",
+      "en_sha256": "42f408d7c3f9dd3502cbecd99e57d0a9177e697d09977ab1e59ee24ca4a6e621"
+    },
+    "dataList[id=13].content": {
+      "pl": "Rosynant odpowiedział:",
+      "kr_sha256": "f1343754e81e96b39130a305e2eed4ec94f9bbdf3378b0353e8cf416e19b9952",
+      "en_sha256": "12cc4a898c1b5bb664ee4919f2948e8fdb6a097fc23202877cad03de1a99f3df"
+    },
+    "dataList[id=14].content": {
+      "pl": "“Ma… macie rację, wasza miłość?”",
+      "kr_sha256": "d58bb6e2470a364a5462411f6e4d7d6aada305a1176c1ce8f814d23f0a50a144",
+      "en_sha256": "e7bb76c8fc3ab0e0f19c34c11744f651a08d4c165b8bb39eacae7bd2560277b7"
+    },
+    "dataList[id=15].content": {
+      "pl": "Albo…",
+      "kr_sha256": "c939d936a49a9bca2966974594c343eb2369599f48f3517609f56878f27aebbe",
+      "en_sha256": "938e17367e07a6c53dcc1a4bc270d0f4b70d5ba9b29824c79e060b65b45dd92b"
+    },
+    "dataList[id=16].content": {
+      "pl": "“Brak odpowiedzi. To tylko para butów…”",
+      "kr_sha256": "91343fb52c6e0e63ed49fb7e186b6fb92a500ad74cce59c091fb76ef462bb83f",
+      "en_sha256": "540a1cdb8750de7b25020bb77894009997fef340f3675c1cc8785d22e01943e7"
+    },
+    "dataList[id=17].content": {
+      "pl": "A może… powiedział to.",
+      "kr_sha256": "ec9460913ae2c24b460146c01a8a55a2d3b00379ad1669a05acd29c6a9e1b7e4",
+      "en_sha256": "f99bb3cf0d1e5ae2a7b8067f973bafbf68c1bdcb784d0d42b23fbabdda441801"
+    },
+    "dataList[id=18].content": {
+      "pl": "“Właściwie…”",
+      "kr_sha256": "4f970cbb39812da8ca28cd01fd32d6d0f10cb0920e48b7d147bae1f2897ec82c",
+      "en_sha256": "a6c3ce4256910b9a7522ffdc50cd3f3dc31e6328939a702dc2815d04df1afb87"
+    },
+    "dataList[id=19].content": {
+      "pl": "“…już się zastanawiałem, kiedy skończy się ta głupia bitwa.”",
+      "kr_sha256": "1680fd44d78bd45f052e417609208157ba9adfdac39f54f3b14393064e5895f9",
+      "en_sha256": "c1ea9d97dcba4ac83f03a9deb685a3a639fb84b232fd01515a57126228327af1"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "cfa2e6b92b5d31c782f1460a8e84987f0b691365c78abb833a3df136983ca942",
+      "en_sha256": "d30fb8e0aab87e094c3f16a72f856185f459b62aa786dac63adaae27c82c31c4"
+    },
+    "dataList[id=20].content": {
+      "pl": "“Dawno przygotowałem przekąski, może zjecie je razem albo co.”",
+      "kr_sha256": "306203af4a4ea06ff015f37655bf93514d5c34e33438ead5ce6f6f4b2ddb40fd",
+      "en_sha256": "5a313f9ae51298c7055d3838a43ca48622eb22f46caddb3dae36e4e6e7669af1"
+    },
+    "dataList[id=21].content": {
+      "pl": "I tak długi bój dobiegł końca.",
+      "kr_sha256": "283461e0c7b500402da0b2ad2c7b5f9d6801af2c2eefa522aa66a3694e7cad43",
+      "en_sha256": "b0edf3e8f55a227c7fd0d812dae68faecdf24cfd45e25f13aaa113b9ea92f6c0"
+    },
+    "dataList[id=22].content": {
+      "pl": "Czy zatem nikt w nim nie zwyciężył? Czy naprawdę skończyło się remisem?",
+      "kr_sha256": "1c7a118b947f7a738003e3e25b61bbab49a51c57f6f94da1b9ba3a60edc8d455",
+      "en_sha256": "e2871b60a535a5c28bf8990eca9e3cb5177840cec87cf671f0b0e665c935f986"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ów bój…",
+      "kr_sha256": "4a2b94ed03223c5d5ec312476c657234072ef00426f6ac8d23a9f0201b5b3eb5",
+      "en_sha256": "e18611115636a8a9f0cc4a30c89d3f06c384799097c2cacd51ced219e3ae25aa"
+    },
+    "dataList[id=24].content": {
+      "pl": "…był remisem, rzeczą w mych przygodach niebywałą. Chwilowym rozejmem.",
+      "kr_sha256": "74d656b08526458b3d7a4f607a9166fc93f538e68fe03002ec2aa818c07a39bc",
+      "en_sha256": "c7fb2ffec29b8f79bf1e4857bbc72b3b43c46bf923c41060c962862dd5dd460a"
+    },
+    "dataList[id=25].content": {
+      "pl": "Wszelako, ściśle rzecz biorąc, zwyciężyłam ja! Przy ostatnim starciu mój miecz, to jest moja kopia, przeważała!",
+      "kr_sha256": "3a1686a66cdd6c6540a348e434822cab33bd303f3bb3e4bd5bbaf17f1fb92ef8",
+      "en_sha256": "c52127d99d623c1e30acb3b95a7661407eb0e1e3dde2b03b15e2cf3b02c5f00b"
+    },
+    "dataList[id=26].content": {
+      "pl": "Uff… Mimo to, wspaniałomyślna jak zawsze, ochoczo zaproponowałam rozejm.",
+      "kr_sha256": "a0894aa75506cd058d817a5fb8f8132acc531c9e921166f98e8a2bf92daa6ea4",
+      "en_sha256": "08a50d07c91dd99d1f29971ca9b8b012c83dcfd03c7eab228fbdad9274e7805c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Rozumiem.",
+      "kr_sha256": "d94411fd22770df86822bd2819f65ca0c73071b5c09a381c5852a1ae58ca03d6",
+      "en_sha256": "d2ee57cc97f5fa0aaf2ff2bf4c9b30b5f12cc90542ff72073ee63b0ff6706082"
+    },
+    "dataList[id=28].content": {
+      "pl": "I co stało się z tą dwójką po zawarciu rozejmu bez terminu?",
+      "kr_sha256": "f57d37388669c047a364c87290480aaf714f73b1c162967f03355ea4ee5dd016",
+      "en_sha256": "70c0614b94882c80e7d0e3ccefca0693b66427afe01e7b4f49a09b461485a673"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zostaliśmy… przyjaciółmi.",
+      "kr_sha256": "6a307b102049f231c02897376e0f26e3a8e5030b2ee37ec4714c7d71398fa149",
+      "en_sha256": "c3b95b8c74b693ad5b53c2691d5274bdf83b9dfd25e8f611129a7f9003fdb265"
+    },
+    "dataList[id=2].content": {
+      "pl": "Kto?",
+      "kr_sha256": "3a433d7c5cb8e2760637919ecffaa5b6dd8ae49fdb7d0772ef2a0814c95c5d06",
+      "en_sha256": "c93d4e7abde060a889c855afe6bea292a96132cb5c8a3f801f4a6a2fa4be756a"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hm, przyjaźń zrodzona w pojedynku. Historia tyleż oklepana, co rzadka.",
+      "kr_sha256": "1cfda01659ce1a8ee94135d3a44763c06224219d0117fde8da1583b6ca840fd0",
+      "en_sha256": "0f2ac0cbde7786093ff9970a64f7af60b25a2beeae84ce79ef30d69bdd0724e8"
+    },
+    "dataList[id=31].content": {
+      "pl": "Czy w takim razie spełniło się pani pragnienie, tak jak przysiągł rycerz?",
+      "kr_sha256": "5524c324edd2aac843d6be66e699e57a2fb8306f96522b57022aad68aed25206",
+      "en_sha256": "380090524089985005fcb74e015f3b3e1c27dd1f7398b04bb5deeb5928d6ed77"
+    },
+    "dataList[id=32].content": {
+      "pl": "Chy… chyba tak, choć…",
+      "kr_sha256": "58b7ce26bd8a6c843c2030aaf8cf62ff00a2aeaa0b4515f89e55bf3e2b65554f",
+      "en_sha256": "227393a2b50dfa38e40436115049e853b518e95e7e191fca415570c10fdd337d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wynik był…",
+      "kr_sha256": "d12686156a11a3cf1136e500f19f4d4e44fc4be10ef02d6bd57ed73a71574ef0",
+      "en_sha256": "6dac2e9778b981d476ff45b48483c1045a64748dee849a3b68d34d96e3abc0b0"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie było ani zwycięzcy, ani pokonanego.",
+      "kr_sha256": "8cc5eac26528ca50da358592b52a955a182ee98f64097d32fe055b2a1417c431",
+      "en_sha256": "e7306efee29d92ad62a1a1cac9b859cbfb5c76ddf96d9ae59eec953cf9d5c714"
+    },
+    "dataList[id=5].content": {
+      "pl": "Albowiem… był to remis. Rzecz niebywała.",
+      "kr_sha256": "6f0d15b6f90aa39639325e0ce2da0b439b03c8a1233b3294929234bdf370ecc0",
+      "en_sha256": "02d7de87590018b5d2cffa4cd217212a680356813ff360d864d91eca858eb5f3"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czy więc pojedynek rozpoczął się na nowo?",
+      "kr_sha256": "850d4d544928ce2b1ebe6a8337562dcefdc87970938a0ba827d5ac8c83401f8e",
+      "en_sha256": "699cfa6c0130d95187d7b5ef4c8cc1205f8a07070b120ba46c5f31ad774c8d0e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie, byłam bowiem wielkoduszną poszukiwaczką przygód, która zna miłosierdzie.",
+      "kr_sha256": "7ce5d392a7dbe3af1bc55f0ef7478f347aba7f134e1cf61709bee1b1810ef609",
+      "en_sha256": "f7e898f024950463cb1045cec325314b11a61b137c8e0a3b636d5962367a5329"
+    },
+    "dataList[id=8].content": {
+      "pl": "Przeto rzekłam rycerzowi tak:",
+      "kr_sha256": "49a49b6f0b8dcb4d1e3716af1787a342f5b158951cc477970b9fb37c022ba16c",
+      "en_sha256": "ee3b568377459ec371b53c68e6c04517e05b241ea61ca42d76bee312047a2015"
+    },
+    "dataList[id=9].content": {
+      "pl": "“Trzy dni i trzy noce bijemy się bez wytchnienia, wszyscy jesteśmy zmęczeni. Może odpoczniemy chwilę?”",
+      "kr_sha256": "807906b48c6379b3cf938164ce52071e9d18659b4f5d1433a6331b941185f14d",
+      "en_sha256": "e3b740aa07d53bc15b9c8552f9784adbe309bb64f3f4fc143735385ee004752c"
+    }
+  }
+}

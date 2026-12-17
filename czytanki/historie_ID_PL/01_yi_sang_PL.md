@@ -353,270 +353,270 @@ W milczeniu i z powagą.
 
 ## P10111 — LCE E.G.O:: Latarnia
 
-**Badacz** (*Zespół Badawczy LCE*): Oh...
-The researcher ran after the giggling blue fairy, only to realize that he had walked into an unfamiliar place.
-He whips around, realizing his mistake... only to see that the door locked behind him.
-**Yi Sang** (*Zespół Badawczy LCE*): Oh no... the door has locked behind you, hasn't it?
-**Yi Sang:** It seems that you have found yourself mired in my tricks again.
-The child let out a light chuckle before gloating at the researcher who was lured in by his E.G.O gear.
-**Badacz:** Boss. Yi Sang. For the seventeenth time...
-**Badacz:** ... can you please stop using your E.G.O gear for pranks like this? I swear, I keep getting scared that I just walked into an actual Abnormality's den.
-**Yi Sang:** ... My apologies. The report must be compiled by the end of day today, yet I am availed but two hands of mine to complete it.
-**Badacz:** Yeah, and guess how many hands I've got. Two.
-**Yi Sang:** And I must ask for your understanding, for the longer an E.G.O gear remains equipped, the greater the synchronization of the user and the source Abnormality.
-**Yi Sang:** For, in addition, these gears are made to transform and change with the fluctuations in the level of attunement betwixt the wearer and the source.
-**Yi Sang:** I have not the nature of deception; it is but the manifestation of the gear's effects...
-**Badacz:** Well, then take it off from time to time, will you?!
-**Yi Sang:** Yet how shall I, as a proper researcher...?
-This department of Limbus Company focuses on the study of Abnormalities and Distortions, coupled with managing Enkephalin extractions.
-They are called the LCE.
-Perhaps it is inevitable that an occupation dedicated to the study of what are essentially monsters would invite a sundry of oddball personalities, but it was particularly pronounced for this department.
-**Badacz:** Oh yeah? If you gotta slowly lose yourself to be a 'proper researcher', then what does that make me?
-**Yi Sang:** W-well, that is not what I had intended to convey...
-To get straight to the point—this child was one of those 'oddballs'.
-Fully geared-up in his E.G.O gear all day, clocking into work even on his off days... truly, an incomprehensible individual.
-**Yi Sang:** It is merely by need that it must remain on me at all times, for this research report concerns this fellow. Besides, it may be put to use for one such purpose as well, and...
-**Badacz:** ... Man. I should put in a transfer request to a different zone.
-**Badacz:** I swear, you better watch your back once I get my own E.G.O gear.
-**Yi Sang:** ... Very well. Perhaps it shall be understood, my perspective—in no time.
-**Badacz:** Aw, shush. Just tell me what I gotta do.
-If he despised the child's overbearing trickery so much, he could've simply turned around and left... but he did not.
-... Well, perhaps it was that he simply could not.
-**Yi Sang:** I must ask you to review the files from AFQ155564 to 30000, and rearrange them in order...
-**Badacz:** ... Are you sure that's doable in a day?
-**Yi Sang:** ... Anything can be made possible should we put our minds to it.
-**Badacz:** It's! Literally! On all physical levels! Impossible!
-The researcher finally exploded at the child.
-**Badacz:** I mean, what the hell were you thinking, making a locking mechanism like that?! What could possibly be the purpose of a door that locks from the inside, but can't be reopened until a certain amount of work is complete?
-**Yi Sang:** Mm. For reasons ascribable to our human births, the time may come in which we are faced with an ostensibly insurmountable wall, thus breaking our wills.
-**Yi Sang:** Yet, were one to be surrounded by walls, given no choice but to crawl oneself out of—
-**Badacz:** Yeah, okay! Great! Just don't drag other people into your problems!
-**Badacz:** I probably have some other responsibilities I should be working on today, so...
-**Yi Sang:** Mm... No.
-**Yi Sang:** You did not have any other responsibilities.
-**Badacz:** ... What?
-Tap.
-For a moment, it was as though the office was hit by a blackout...
-... then an ominous red light began to flash.
-**Komunikat** (*Limbus Company*): [WARNING. ABNORMALITY CONTAINMENT BREACH. CODE RED. AREA: OFFICE WING LANE C...]
-**Badacz:** Huh...? This has to be...
-The trumpet. The audio warning that a degree of damage, such as Abnormality containment breach, has occurred at the facility.
-The LCE Department, the group that has absorbed much of Lobotomy Corporation... has maintained this practice.
-It doesn't sound exactly the same, however.
-**Badacz:** Is this... the first Trumpet?
-The researcher looked around nervously, taken by surprise.
-But the child began gravely, as though he had been expecting this to happen.
-**Yi Sang:** You were also an excellent researcher, indeed; even on the days you weren't on duty, you would come into the office, diligently composing Abnormality experiment reports.
-**Yi Sang:** It must have been quite exciting for you, as an opportunity to wear the E.G.O gear prototype of this Abnormality was yours.
-A corner of the child's E.G.O gear began to pulse and twist, growing into the form of a massive mallet.
-He stood before the confused researcher with a vague expression that could've been either sorrow or determination.
-**Badacz:** What... are you even talking about? Actually, forget that.
-**Badacz:** There's been an Abnormality containment breach! W-we're stuck in here thanks to your stupid locking mechanism!
-**Yi Sang:** My locking mechanism opens under one of the following two conditions.
-**Yi Sang:** One, when my work is complete. Two... when an anomaly within the office has been dealt with.
-**Yi Sang:** The latter must be fulfilled now, it seems.
+**Badacz** (*Zespół badawczy LCE*): Ach…
+Wydawało mu się, że gdzieś fruwa błękitna wróżka, zanosząc się chichotem, więc poszedł za nią, a tu nagle wokół zupełnie inne miejsce.
+Kiedy badacz zorientował się, że coś jest nie tak, drzwi gabinetu za jego plecami już zamknęły się z cichym szczękiem.
+**Yi Sang** (*Zespół badawczy LCE*): Ojej… zamknęło się.
+**Yi Sang:** Znowu dałeś się nabrać.
+Yi Sang zachichotał cicho i zwrócił się do badacza, którego zwabił za sobą swój sprzęt E.G.O.
+**Badacz:** To już siedemnasty raz… panie Yi Sangu.
+**Badacz:** Niech pan przestanie wreszcie używać sprzętu E.G.O do takich numerów… Za każdym razem robi mi się słabo na myśl, że gdyby to była prawdziwa Anomalia, zjadłaby mnie żywcem.
+**Yi Sang:** …Wybacz. Raport muszę uporządkować najpóźniej dziś, a tak się nieszczęśliwie składa, że rąk mam tylko dwie.
+**Badacz:** Ja też mam tylko dwie…
+**Yi Sang:** Wiesz zresztą równie dobrze jak ja, że kto długo nosi sprzęt E.G.O, ten z wolna upodabnia się do natury jego Anomalii.
+**Yi Sang:** A ten sprzęt zaprojektowano przecież tak, by zmieniał się proporcjonalnie do dostrojenia…
+**Yi Sang:** Nie leży więc w mej naturze zwodzić ludzi, ulegam jedynie wpływowi tego sprzętu…
+**Badacz:** To niech go pan na co dzień zdejmuje!
+**Yi Sang:** Jakżeż badacz miałby…
+Dział Limbus Company, który bada Anomalie i Zniekształcenia, a zarazem odpowiada za pozyskiwanie Enkefaliny.
+LCE.
+Może to i oczywiste, że ludzie, którzy zawodowo badają coś niewiele różniącego się od potworów, to przeważnie dziwacy, ale w tym dziale było ich wyjątkowo dużo.
+**Badacz:** Jeśli prawdziwy badacz to tylko taki, który bada, zżerając sam siebie, to ja chyba odpadam, co?
+**Yi Sang:** N-nie to miałem na myśli.
+Nie ma co owijać w bawełnę: Yi Sang też był jednym z tych dziwaków.
+Przychodził do firmy nawet w dni wolne, sam wkładał sprzęt E.G.O i prowadził badania… Dziwak nad dziwakami.
+**Yi Sang:** Skoro przedmiotem badań w najbliższym głównym raporcie jest ten oto przyjaciel, nie mam wyboru… A poza tym czasem da się go spożytkować i w ten sposób…
+**Badacz:** …No pięknie. Chyba poproszę o przeniesienie na inny odcinek.
+**Badacz:** Tylko niech pan wie, że jak dostanę swój sprzęt E.G.O, oddam panu pięknym za nadobne.
+**Yi Sang:** …Śmiało. Niebawem i ty pojmiesz, co ja… czuję.
+**Badacz:** Dobra, dobra, niech pan lepiej powie, co mam robić.
+…Skoro samowola Yi Sanga tak mu nie odpowiadała, mógł po prostu odwrócić się i wyjść, ale badacz tego nie zrobił.
+Ściśle biorąc, nie mógł tego zrobić, ale…
+**Yi Sang:** Wystarczy uporządkować od AFQ15564 do 30000, lecz…
+**Badacz:** Na pewno da się to skończyć w jeden dzień?
+**Yi Sang:** …Czyż jest coś, czego nie można dokonać, jeśli się tylko chce?
+**Badacz:** Fizycznie! Się! Nie da!
+Badacz, który długo tłumił złość, w końcu wybuchnął i krzyknął na Yi Sanga.
+**Badacz:** I w ogóle! Po co pan zrobił taki zamek?! Po co komu drzwi, które zamykają się od środka i nie otwierają, dopóki nie skończy się roboty?
+**Yi Sang:** Hm. Skoro przyszliśmy na świat jako ludzie, zdarza się, że stajemy przed wysokim murem i serce się w nas łamie.
+**Yi Sang:** Lecz jeśli od początku nie ma ucieczki, tym mocniej trzeba się zebrać w sobie i…
+**Badacz:** Jak już pan musi się tak zapędzać w kozi róg, to sam! Bez innych!
+**Badacz:** Ja też mam dziś pewnie swoją robotę, więc…
+**Yi Sang:** Hm… nie.
+**Yi Sang:** Ty nie miałeś żadnej roboty.
+**Badacz:** …Słucham?
+Stuk.
+W tej chwili w gabinecie jakby nagle zgasło światło…
+i znienacka wszystko zalała czerwona poświata.
+**Komunikat** (*Limbus Company*): [Uwaga. Ucieczka Anomalii, kod czerwony. Skrzydło biurowe, pas C…]
+**Badacz:** Co…? Ten dźwięk to…
+Sygnał ostrzegawczy rozlegający się, gdy w placówce dochodzi do szkód, na przykład do ucieczki Anomalii. Trumpet.
+Dział LCE, który przejął wiele z Lobotomy Corporation… także i tu stosuje podobny system.
+Choć dźwięk jest chyba trochę inny.
+**Badacz:** Czy to… First Trumpet?
+Badacz, wyraźnie zbity z tropu, rozejrzał się dookoła z niepokojem.
+Ale Yi Sang, jakby zdarzyło się tylko to, co zdarzyć się musiało, bez cienia poruszenia, ciężko otworzył usta.
+**Yi Sang:** I ty byłeś wybornym badaczem, przychodziłeś więc nawet w dni wolne i pilnie pisałeś raporty z eksperymentów na Anomaliach.
+**Yi Sang:** Ponieważ pozwolono ci nosić prototyp sprzętu E.G.O tej Anomalii, musiałeś być bardzo… podekscytowany.
+Jedna część sprzętu E.G.O Yi Sanga zaczęła się wić i rozrastać, aż w końcu przybrała kształt czegoś w rodzaju olbrzymiego młota.
+A potem, z miną nieokreśloną, smutną, a może pełną determinacji… Yi Sang zastąpił drogę zdezorientowanemu badaczowi.
+**Badacz:** O czym… pan mówi? Nie, ważniejsze…
+**Badacz:** Przecież uciekła Anomalia?! Przez ten pana zamek n-nie możemy się nawet stawić na wezwanie alarmowe!
+**Yi Sang:** Mój zamek otwiera się w dwóch sytuacjach.
+**Yi Sang:** Pierwsza: gdy praca zostanie ukończona… Druga: gdy w gabinecie ustąpi zjawisko anomalne.
+**Yi Sang:** Teraz zachodzi ta druga.
 **Badacz** (*???*): …
-**Yi Sang:** It has been a fortnight since the expungement of your records.
-**Yi Sang:** In the process of raising the attunement levels for the report, your resonance with the gear was broken... and you were devoured, having become a 'lure' yourself.
-**Yi Sang:** Thereafter, you were a part of the Abnormality itself, forced to amble hither and thither within the interiors of this department.
-**Badacz:** ... I was?
-The child nodded gravely.
-His dour expression was hardly a surprise.
-The child had been fond of him; he was one of the very few junior researchers that he had been training to become a full-fledged researcher.
-**Yi Sang:** You had never been one to establish a high level of resonance with that gear... what had lured him so, I wonder, to insist that he be the one to test it?
-**Yi Sang:** ... So I am bereft of choices but to use every hour of my existence to understand this E.G.O and the Abnormality.
-**Yi Sang:** It is about time that you are heretofore laid to rest, wouldn't you agree?
-**???:** ... Oh.
-The hammer was swung, and the Abnormality shrouded within leapt out of his skin like a geyser.
-The child continues to swing the hammer, again, and again.
-To complete this tragic Abnormality suppression, so commonplace in all companies that deal with Abnormalities.
+**Yi Sang:** Mija już pół miesiąca, odkąd twoje dane wymazano z akt.
+**Yi Sang:** Kiedy dla potrzeb raportu podnosiłeś dostrojenie… twój rezonans ze sprzętem się załamał, aż w końcu zostałeś pochłonięty i sam stałeś się ‘przynętą’.
+**Yi Sang:** Od tamtej pory jako cząstka Anomalii błąkasz się po wnętrzu działu.
+**Badacz:** …Ja?
+Yi Sang ciężko skinął głową.
+Trudno się dziwić.
+Był to bowiem młodszy kolega, który wyjątkowo przypadł Yi Sangowi do serca i którego Yi Sang wychowywał na badacza.
+**Yi Sang:** Od początku nie byłeś zbyt dobrze zestrojony z tym sprzętem… Cóż cię tak poruszyło, że niczym dziecko domagałeś się, by ci go wydano?
+**Yi Sang:** …Toteż nie pozostaje mi nic innego, jak każdą wolną chwilę poświęcić na zgłębienie tego E.G.O i tej Anomalii.
+**Yi Sang:** Czyż nie pora, byś wreszcie mógł spocząć w spokoju?
+**???:** …Ach.
+Młot spadł, a ze środka wystrzeliła zbiegła Anomalia, jakby wytrysnęła spod ziemi.
+Yi Sang bez słowa bierze zamach raz za razem, raz za razem.
+By dokończyć tłumienie Anomalii, tak żałosne, jak to tylko możliwe, i aż nazbyt powszednie w firmach, które mają do czynienia z Anomaliami.
 
 ## P10112 — Południowa Sekcja 3 Stowarzyszenia Liu
 
 Hm…
-A stroll in the City streets is a rare affair indeed.
-This walk, the sun shining on my shoulders, conveys an unfamiliar sensation; days upon days I have spent in the archives, poring over volumes of books—the last time I saw any semblance of proper sunlight was on the day of my move up to Section 3, when my personal belongings were to be transferred to the new quarters.
-If it were not for my colleagues pushing me outside in hopes of allowing me to bathe in the breeze and the sun, today would not have been a day of any significance.
-Yet, well... this is quite pleasant, now that I am here.
-The details of the surrounding hectic bustle fade into the background, becoming nothing more than white noise for me to focus entirely on text, enhancing my focus.
-And, hm... how delightful it is, the flavor that infused this tea... Perhaps I will make a note of it to the Association to place them within our building.
-The sky, though its tall and crisp blue but a reminder that it is all but a facsimile and a lie, brings a gentle and pleasant breeziness to my heart.
-Much there have been to be gained from this excursion, given that it was a coercion that which pushed me to venture.
-Perhaps this may be an opportunity to grow amiable to the unfamiliar; a learning experience this may become.
-... Yet it may be a while afore I become eased into the activity of chattering and skittering about with one's colleagues.
-I am not an unsocial creature by nature, yet I have remained skulking in the archives as long as I have been a member of the Association.
-Like... a fool.
-I believed ascension to higher stations achievable only by delving deep into volumes upon volumes of manuals and training my body.
-... Yet I remained in Section 4 for a long while, denied from the much-wanted mobility of status.
-My operation was formed on the incorrect proposition that the flame may grow by merely improving the firewood, failing to realize that flame cannot grow on its own.
-On second thought, perhaps this is why the knifehand(手刀) techniques were taught in Section 4 of the South, to assist one in understanding this truth.
-I initially failed to understand the bizarre notion that my hands were to be used like blades;
-Yet, once my mind was freed from this limiting obstinacy, once it accepted that flame burns greater not in isolation but in collection, I could rise to Section 3.
-... Now, I wield a flaming sword.
-Tongues of fire, wreathing the blade, licks and burns the air; in contact, it burns our foes with utter ease.
-I know that the technology that enables this is a culmination of the works of countless Workshops that shaped today's Liu weaponry.
-Liu's flame. Its spark handily lit by all, yet catches fire only for those who understand it.
-This is the truth for all of Liu's standard equipment; flame-wreathed weaponry of the Liu are known for their ease of use, yet to wield them to their fullest extent, a deeper understanding is necessary.
-It can be traced back to the gloves of Section 6, and as the arsenal grows, so does the appreciation for the 'togetherness'; then, those who reach Section 1 would find their understanding complete. Such must be the philosophy behind such an approach.
-Those who stand alone with the flaming sword are soon left with naught to burn, their spark and embers darkened;
-Yet those who stand together, though they may wield blades of wood, may become a great bonfire that bursts with sparks of their fellows.
-This is why I have requested to be dispatched eastward.
-Though the martial forms, traditions, and the disparity between Sections may differ by region...
-... should I find where and how the cores of Liu's philosophy, camaraderie and warmth, have settled...
-... and should I learn how one converses and grows their understanding of their fellows... I should find myself moving forward.
-And, in that process...
-... I will learn how one might grow closer to the fellows of my Section, those who have pushed me to live this day.
+Dawno już nie wychodziłem na miasto.
+Kiedyś dzień w dzień tylko wyciągałem księgi z czytelni i czytałem, a odkąd awansowałem do Sekcji 3, prawie nie widywałem słońca, nie licząc dnia, w którym przenosiłem się do nowego pokoju.
+Gdyby koledzy nie wypchnęli mnie za drzwi, żebym nie siedział wiecznie w czterech ścianach i zaczerpnął powietrza, i dzisiejszy dzień niczym by się nie różnił.
+Ale cóż… kiedy już tu jestem, nie ma w tym nic złego.
+Gwar dokoła, który miał być jedynie hałasem, gdy skupiam się na druku, staje się czymś w rodzaju białego szumu i wręcz pomaga mi się skupić.
+Hm… Ta herbata też jest całkiem smaczna. Może by zaproponować, żeby Stowarzyszenie zaopatrzyło się w nią na co dzień?
+Niebo jest sztuczną dekoracją, więc razi przenikliwym błękitem, lecz choć to błękit wytworzony, zda się, że i tak odświeża mi serce.
+Jak na wyjście z przymusu, to chyba całkiem niezły zysk.
+Skoro już postanowiłem oswoić się z tym, co obce, spróbuję i to poznawać, krok po kroku.
+…Choć do zwyczaju łażenia gromadą z kolegami i przepychanek w tłoku chyba jeszcze trochę mi zejdzie.
+Nie żebym z natury tak bardzo nie znosił towarzystwa, ale odkąd po raz pierwszy przestąpiłem próg Stowarzyszenia, cały czas siedziałem zamknięty w czytelni.
+Jak głupiec… doprawdy.
+Sądziłem bowiem, że sam jeden, ćwicząc ciało i zaczytując się w wszelakich księgach, dojdę wysoko.
+…A jednak długo nie mogłem awansować z Sekcji 4.
+Nie pojąłem najprostszej z prawd, że ogień sam się nie rozpali, i próbowałem jedynie podmieniać drwa na coraz lepsze, więc w gruncie rzeczy nic dziwnego.
+Jak teraz o tym myślę, może i nauka cięcia dłonią w Południowej Sekcji 4 miała właśnie pomóc w takim przebudzeniu.
+Z początku nie rozumiałem tego dziwacznego polecenia, by używać dłoni jak miecza…
+lecz do Sekcji 3 awansowałem dopiero wtedy, gdy pojąłem, że płomień jakoś się rozgorzeje, jeśli tylko nie zamknę się w jednej myśli.
+…Teraz walczę mieczem owiniętym ogniem.
+Na ostrzu tańczą płomienie, które z łatwością spopielają wrogów.
+Wiem też, że to technika, którą utkały ślady licznych Warsztatów, przez jakie przeszło Stowarzyszenie Liu, zanim stało się tym, czym jest dziś.
+Ogień Liu: dostępny dla wszystkich, a jednak nie każdy umie go rozniecić.
+Taki jest cały regulaminowy sprzęt Liu. Ten oręż spowity płomieniem każdy może z łatwością nosić, ale żeby wydobyć z niego prawdziwą moc, trzeba przebudzenia.
+Zaczynając od rękawic Sekcji 6, dokłada się kolejno otrzymywany oręż, aż komplet zostaje ukończony w Sekcji 1. Tym chciano zapewne podkreślić, jak ważna jest ‘wspólnota’.
+Kto jest sam, choćby nie wiem jak swobodnie władał mieczem, w którejś chwili straci żar i znajdzie się w niebezpieczeństwie.
+Ale razem, nawet z drewnianym mieczem, pożyczając żaru od towarzyszy, roznieci się płomień większy i silniejszy.
+Z podobnego powodu złożyłem wniosek o oddelegowanie na wschód.
+Niechaj formy walki i obyczaje, a także różnice między sekcjami zmieniają się zależnie od regionu…
+jeśli zdołam zobaczyć, gdzie wsiąkła najważniejsza zasada Liu, zgoda i ciepło…
+jeśli zdołam zobaczyć, jak tam ludzie rozmawiają z innymi i jak się nawzajem rozumieją… zdołam pójść dalej.
+A przy okazji…
+może znajdę sposób, by zbliżyć się do kolegów z mojej sekcji, którzy i dziś wypchnęli mnie za drzwi.
 
 ## P10113 — N Corp. E.G.O:: Złowieszcza Kula
 
-Breaths of loathing, gestures shrinking, eyes avoidant, yet lips loose and leaking shrouded slights...
-All but sights and sensations too familiar to irk my heart.
-Indeed, I claim what is theirs instead, in spite of it all.
-I assume a frown as they do, my gaze an icy glower; they pay me this expression in kind, as though it was something to be expected.
+Oddechy pełne odrazy, ciała kulące się, byle nie dotknąć, uciekające spojrzenia i sączące się półgłosem obelgi.
+Przywykłem już do nich, nawet mnie nie drażnią.
+Przeciwnie, postanawiam wziąć od nich jeszcze trochę.
+Gdy przybieram tę samą skrzywioną twarz i odpłacam lodowatym spojrzeniem, mijają mnie z miną podobną do mojej, jakby myśleli: ‘Czegóż innego się po nich spodziewać’.
 **Yi Sang** (*Nowe Koło Dziewięciu N Corp.*): …
-I sense my expression drawing a wry grin.
-Against the current of people I walk, and enter.
-Not the laboratory of the League of Nine, no—there is no warm, gentle sunlight penetrating through the glass windows, no wistful smell of old places here.
-What I enter is a cramped nest under the umbra of a certain Wing, its cold branches dead and dusk-settled.
-Something about it strikes me as funny. That for me, words such as 'warm' or 'sunlight' were not associated with positive notions; that for me, words such as 'cold' and 'dark' did not register as negative.
-It must mean that I was not made for the normal.
-Thus, I moved and nestled into a new place.
-The New League of Nine was a place where people who were not made for the normal, like myself, gathered. A place for those who align better with my newly awakened predilections.
-Among them is a fellow whom I had known since the warmer times. Another one who must have felt the same suffocation as I did then.
-Perhaps that is why the fellow's expression beamed with such glee when technologies I had toiled to truly hold my worth burst forth from this new nest.
-... How long has it been? Since my research began?
-My memories have grown hazy as of late; searching through them is like wading through a misty bog.
-Even memories of the recent past... even memories of my own thoughts from mere moments ago are... so faint.
-It has already been months since I was given this E.G.O gear.
-Much did I wish to partake in the extraction and adjustment of this gear, but... Director Hermann gave me no such opportunities.
-How has it come to be? That research was reaved from a researcher, placed in his hands a ponderous gun barrel.
-... Ah. I can hardly recall that as well; another memory lost to the fog.
-Perhaps this is a manifestation of Corrosion. I no longer feel any special emotion, unless I am shooting and piercing through... things. From time to time, I recall the pendant hanging from my neck, and raise it to open it wide, but—
-My bullet punches through my dear fellow.
-Perhaps he was a cherished fellow of mine, to whom I had once bared the fathoms of my heart. Perhaps he was just another comrade in warfare, a nameless, titleless face I had once passed by in the same building.
-Yet, their depths, cherished or unfamiliar, remain uniformly even in my heart.
-They are fellows of mine, all—no better, no worse, merely fellows...
-... thus, are naught but targets to splatter my bullets in a hundred directions.
-This is not to say that I feel nothing when I shoot through them.
-I feel the tightening pang, an ache by my chest.
-Ah, therein lies the vicissitudes, clear and defined.
-It stings, when they turn around with the expression of the betrayed, of the unexpected.
-It electrifies when they coolly walk up to me, or when they stand their ground as if this was meant to be their role, despite the fear of the imminent death that will soon swallow them whole.
-It first tingles before crushing my heart when they desperately flee, or when they fall to their knees before me and plead.
-In face of it all, I feel... alive.
-In this life of mine, a uniform line, those moments are nectar.
-Is it sadness, this feeling creeping into me? Or... is it joy, as demonstrated by the twisting, rising ends of my lips that creep sans intent?
-Perhaps madness is finally tightening its hold on me.
-To put in writing these impressions of research and reminiscence upon technology was once where my talent lay. Yet now, even these fleeting, momentary emotions are so clouded.
-My heart wavers, confused.
-In times such as these, I...
-... fire a shot.
-Splosh, is the sound, and red is the fresh paint of my target.
-The red spreads, blood madly geometricizes, and bullets come flying from within.
-The directionality of the heart is now sky-bound, no longer wavering left nor right.
-I sense their frisson, the shivers. My destructive nature ruins and breaks another fellow of mine, ere pouncing upon my foes!
-Ahh, I grasp the bolt handle, its stench violent and metallic; I eject, then thrust another round into its chamber.
-*Fire, I shall fire!*
-I shall feel bliss as I watch the downpour of bullets.
-I shall guffaw as I watch the bloodstains splatter and dot my rags.
-Thus.
-Those with memories of love shall be gone from here.
-And so too...
-... shall I.
+Czuję, jak na mojej twarzy osiada cierpki uśmiech.
+Idę pod prąd, w głąb.
+Nie do pracowni Koła Dziewięciu, gdzie przez szyby sączyło się niegdyś ciepłe światło słońca i osiadał zapach starych rzeczy.
+Do ciasnego Gniazda pod skrzydłami pewnego Skrzydła, w którym rozsiadł się zimny zmierzch.
+Jeśli mam wskazać, co w tym najzabawniejsze: słowa takie jak ‘ciepło’ czy ‘słońce’ nigdy nie budziły we mnie miłych uczuć, a ‘zimno’ i ‘mrok’ nie brzmiały dla mnie źle.
+Widać to, co zwyczajne, nigdy do mnie nie pasowało.
+Uwiłem więc sobie gniazdo na nowo.
+Jak przystało na miano Nowego Koła Dziewięciu, zebrali się tam nowi druhowie… niezwyczajni, w sam raz do mych świeżo odkrytych upodobań.
+Jest wśród nich i druh z ciepłych czasów. Jemu również tamto miejsce musiało się wydać duszne.
+Może dlatego miał tak radosną minę, gdy techniki, w które usiłowałem tchnąć całą swą wartość, wybuchły w tym nowym gnieździe.
+…Od jak dawna prowadzę swoje badania?
+Ostatnio pamięć mi się mąci; w głowie, zda się, zalega mętna mgła.
+Nawet to, o czym przed chwilą myślałem… nawet to.
+Od dnia, w którym dostałem ten ekwipunek E.G.O, minęło już kilka miesięcy.
+Chciałem mieć udział w jego ekstrakcji, a potem w strojeniu… lecz dyrektorka Hermann nie dała mi tej sposobności.
+Jakże to było? Jak to się stało, że badaczowi odebrano powołanie do badań, a do rąk włożono ciężką lufę?
+…Ach, i tego nie pamiętam dobrze.
+Może tak objawia się Korozja. Od pewnej chwili nie czuję nic szczególnego, chyba że strzelam i coś przebijam. Czasem unoszę wiszący na szyi medalion, chcę go otworzyć, lecz…
+Moja kula przebija druha.
+Może to druh, któremu oddałem kawał serca, a może tylko ktoś mijany na korytarzu w tym samym budynku albo przydzielony mi do jakiejś misji towarzysz broni bez znanego przydziału i imienia.
+W moim sercu nie różnią się jednak głębią.
+Pod mianem druha nikt nie stoi wyżej ani niżej…
+Każdy jest jedynie tarczą, od której moje kule rozprysną się na wszystkie strony.
+Nie znaczy to, że nie czuję zupełnie nic, kiedy ich przebijam.
+Często czuję w piersi ściskający, pulsujący ból.
+Ach, tu różnica wysokości jest wyraźna, zda się.
+Gdy odwracają się z twarzą zbrukaną zdradą, jakby nie wiedzieli, że tak się to skończy - boli dotkliwiej.
+Gdy spokojnie występują przede mną albo, przeczuwając rychłą śmierć, drżą w lęku i trwodze, lecz nie uciekają, jakby to od początku było ich zadaniem - przechodzi mnie prąd.
+A gdy przeciwnie, umykają z podkulonym ogonem albo klękają przede mną i błagają - najpierw przenika mnie dreszcz… a potem serce ściska się do bólu.
+Dlatego czuję się tym bardziej żywy.
+W moim jednostajnym życiu ta chwila jest jak woda życia.
+Czy to, co przyjmuję, to smutek? Czy może… radość, jak ten kącik ust, który drga wbrew mojej woli?
+Może w końcu postradam zmysły.
+Spisywanie wrażeń z badań i wspomnień o technice było niegdyś moją mocną stroną, a teraz nawet uczucia jednej chwili zabarwiają się niepewnością.
+W sercu zamęt.
+W takich chwilach…
+…oddaję strzał.
+Rozlega się chlupnięcie i moja tarcza rozpryskuje czerwoną farbę.
+Farba się rozlewa, kreśli na oślep krwawe figury, a z nich wystrzeliwują w górę lecące kule.
+Dopiero teraz serce, co chwiało się na boki, wznosi się w górę, tylko w górę.
+Czuję, jak drżą. Mój instynkt zniszczenia znów roztrzaskuje druha, a dalej rozłupuje nawet wrogów!
+Ach, chwytam zamek cuchnący metalem, odciągam go i znów wpycham nabój.
+Strzelam, strzelać będę!
+Patrząc na kule spadające ulewą, poczuję rozkosz.
+Patrząc na plamy krwi druhów osiadające na moich łachmanach, roześmieję się na głos.
+Tym sposobem.
+Ci, którzy pamiętają miłość, znikną z tego miejsca.
+I ja…
+tak skończę.
 
 ## P10114 — Wataha Heishou - Przodownik Gałęzi Wu
 
-Are you at peace?
-I ask in this aimless letter without a recipient, for you've sailed off on a journey to where my words may never reach.
-Perhaps your heart is finally at ease, as you had always wished to travel to new lands beyond Daguanyuan.
-... I have not fared well in your absence.
-With your passing on, my liberator from the leash of a Heishou, it seemed that I had become an outsider to Daguanyuan overnight.
-My freedom was already paid for to return me to whence I came; I was an outsider to the Jia family to let me stay in Nuanxiangwu as I had done...
-Making me a man who, with his half-freedom, was doomed to wander lost in Hongyuan.
-The soma that was leashed for the better half of his life finds the concept of freedom itself alien.
-The marks left by the leash that had once held me itch, thus I brush and scratch through my memories.
-Perhaps I have ruminated overlong in the forword.
-I took up the brush today to reminisce upon the memories I share with the young Miss; let us endeavor in that effort.
-At the incipience, there was... a vast field.
-Upon which I galloped.
-I remember not since when I had begun my galloping.
-But where my earliest recollection begins, I was already a quadruped horse, leashed by a master, steered by his saddle to somewhere.
-Such is the fate of most Heishou.
-Once all is said and done, the memory that remains burned into our psyche isn't what drove us to become a Heishou; it is the very first memory of our transfiguration.
-The sensation remains painfully vivid even now, crackling and boiling like my biped legs did, dripping with viscosity as my entrails began to drop, only to be caught by flesh and leather that was mine yet alien. Once it was all said and done, I had become a quadruped.
-Yet, no memory of mine thereafter remains nearly as vivid—instead, they are consistent and colorless.
-A life led by the reins...
-... eventually, to the vanguard of the cavalry.
-I fail to recall exactly what excellence of mine it was that boosted me to the front of all others.
-Perhaps the answer lies in the sentiment that one of my past leash-bearers had once shared.
-That, the darkness of my armor, the shadows cast on my impassive countenance...
-... "Kindled the least amount of guilt" in him.
-"Why would I," he said, "feel any guilt, when you are but a stormlike, mindless disaster that strikes indiscriminately?"
-The sentiment was most shameful to be saddled with, yet shame was a foreign feeling then.
-But I do not hold it in much contempt, as it was exactly what had led you to select me.
-Indeed, it was about then that you, young Miss, first held my leash.
-You were certainly an odd one, even with the benefit of hindsight.
-How odd it was, that you would use the cavalry not to break your foes, but to defend yourself from them?
-In a few days under your service, I came to conclude that my lord is too feeble to grow her clan.
-After a few more days under your service, I came to conclude that you had no other Heishou to choose from for your tasks.
-Thus, I assumed that the leash should be changing hands to another's in no time.
-Or so I had thought.
-In about two or three months, my thoughts changed once again—nay, it found clarity.
-I came to conclude that what she had sought wasn't a tool to exploit and cast aside when their usefulness was spent... she was looking for a companion in her adventuring path.
-That single understanding unlocked many others.
-That to bring along an army of hundreds on an adventure is to bring a great burden, and that to abandon them is to be foolish.
-That you found value in what was made yours.
-Perhaps it was then, when I had first begun to address her as my young Miss.
-For many nights, to this day, I pondered; why did young Miss choose me?
-As to free a Heishou—an Adept at that—and make him her companion exacts a terribly monumental price.
-There must have been more to it than simply relinquishing her hold over the steeds.
-I searched through the memories of our exchanges, inscribing them, delving into the chasm of memories with the items upon which those recollections left marks.
-Allow me to... share a supposition of my own in that regard.
-I recall a memory of a certain day in which you, with your usual attitude, bemoaned a sense of aimlessness as to why you toiled to become the Family Hierarch, even as you prepared for the Evaluation.
-As that was the bearing with which young Miss oft carried yourself, my reply was just as quotidian.
-"When was it, young Miss, that you found most joy in Hongyuan?"
-And your reply was... I believe, it was "Huh, what kind of joy is there to be found in Hongyuan, anyhow?"
-Thus, I replied... "perhaps, you could strive to become the Family Hierarch so that one day, joy may indeed be found in Hongyuan..."
-... In truth, I knew not the meaning behind that dialogue with you. Not until this rumination has found its end today.
-Your reply was the same as always—"stop saying dumb things". And that was the end of that.
-However, upon hearing his tale, I believe I gained an inkling of understanding.
-Indeed, him.
-Your... killer.
-As I wandered aimlessly lost in the alleyways of Hongyuan, he emerged from its shadows to address me.
-He explained thusly: that he found the stable of steeds incomplete without its vanguard, that he had been wandering in search of the Adept.
-And to that, I replied: it had already been too long since I was last leashed as a Heishou, and that there surely would be other Adepts who were better fit for his vision.
-But he shook his head...
-... and claimed that, in all the histories of the east and the west, there was but one Adept fit to ride at the vanguard of his cavalry: the same one who once served his little sister.
-Unable to quash my curiosity, I asked.
-While I could accept his decision to liberate my young Miss from the machinations of the wraiths lurking underneath Daguanyuan, hardly could I within myself to forgive one who has swung his fell crescent to end her life...
-Thus, why is it that he would seek me out, to goad me into none other than his leash, when I could well have been whetting the blade of vengeance against him?
-To that, he replied thusly:
-Those who seek to bring prosperity, to have the lowly streets bloom with laughter of happy bairns and humble merchant stalls to hum with lively hubbub, must keep the most excellent steed.
-... I recalled that you once spent much time conversing him, at some time in the past; his purpose seemed little different from yours, young Miss.
-The only delineation... being the hesitation, or the lack thereof, before bloodshed.
-... Do the ends justify the means?
-A banal question, yet it is so difficult to answer when confronted with it.
-That man's bloodied bandages told me of the future...
-... the kind of bloodshed he would usher into the world of darkness to bring about the Hongyuan he sought to realize.
-But I decided to correct my thinking.
-If all other means are lost...
-... then the ends, at the very least, must hold true.
-Today, young Miss, I did not ingest the suppression Bolus you had gifted me.
-The characteristics of a Heishou shall then return to me anon... for a body logged with Heishou Boluses are forever changed.
-I wear the mask again. Indeed, the same mask that I had once buried deep for safekeeping and sealing.
-The mask you had made me, young Miss, out from the shards of the exoskeleton that grew whenever I took the equine form.
-And when the time comes, I will bite down upon the gag, and allow others to lead me by my reins once again.
-... I know not how faint this... memory of mine shall be again.
-But I shall remember you, my young Miss, by writing, revising, then reading this letter without destination.
-All to finish the dream you had sparked.
-Now, let me trot on, let me break into a gallop.
-If my path is not to your liking, I will always welcome your usual, scathing reproach.
-For I would gladly hear your voice again.
-Yet, you needn't be impatient.
-My gait is swifter than any in Hongyuan...
-... so I don't suppose it will be long ere I embark on a journey to find you.
+Czy panienka zażywa spokoju?
+Skoro wyruszyła w długą podróż, dokąd nie sięgają pozdrowienia, pytam choć w tym liście, który nigdy nie dotrze.
+Panienka przez całe życie pragnęła porzucić Daguanyuan i ruszyć na przygodę w nowe strony, więc może teraz jej serce zaznało ukojenia.
+…Mnie nie wiodło się najlepiej.
+Odkąd odeszła panienka, która wyciągnęła mnie z szeregów Heishou, moje miejsce w Daguanyuan zawisło, zda się, w próżni.
+Odesłać mnie tam, skąd przyszedłem? Moja wolność była już spłacona co do grosza. Zostawić w Nuanxiangwu? Nie należałem przecież do rodziny Jia…
+Tak oto, jako wolny człowiek, lecz nie całkiem, zacząłem się błąkać po Hongyuan.
+Ciało, które ponad pół życia przeżyło na uwięzi, z wolnością czuje się, zda się, nad wyraz nieswojo.
+…Ślady po postronku jakby wciąż swędziały, skoro bez potrzeby rozdrapuję wspomnienia.
+Wstęp, widzę, wyszedł przydługi.
+Ująłem dziś pędzel, by przywołać wspomnienia o panience, przejdę więc do tej opowieści.
+Rozległa… równina.
+Zda się, że biegłem.
+Nie pamiętam dokładnie, kiedy ten bieg się zaczął.
+W pewnej chwili byłem już koniem pędzącym na czterech nogach i tętniłem kopytami ku jakiemuś celowi, dla sprawy pana, który trzymał lejce zwane cuglami.
+Tak bywa z większością Heishou.
+Mocniej niż to, co skłoniło nas do wstąpienia, pamiętamy chwilę, gdy ciało przemienia się po raz pierwszy.
+Wrażenie, że obie nogi topnieją i się rozpadają. Mięso i skóra, jakby nie moje, które oplatają i chwytają trzewia, gotowe wyciec przez szczelinę… I ja, dopełniony na czterech nogach.
+Gdy raz wypełni się to pierwsze wspomnienie, reszta jest dość jednostajna.
+Idzie się tylko tam, dokąd prowadzą lejce…
+Aż pewnego dnia okazało się, że biegnę na czele wszystkich koni.
+Choćbym nie wiem jak długo rozmyślał, nie przypomnę sobie, w czym byłem lepszy od innych.
+Zda się, że niegdyś jeden z niezliczonych panów, którzy trzymali moje cugle, rzekł tak:
+Że spośród wszystkich koni ja jestem najczarniejszy… najciemniejszy i nie zdradzam żadnych uczuć.
+Że do czegokolwiek byłbym puszczony, by staranować i zniszczyć, gryzie go wtedy najmniej sumienie.
+Rzekł podobno: “Czyż trzeba się wyrzucać czegoś, co jedynie przeszło jak klęska żywiołowa?”
+Ocena dość wstydliwa… ale wtedy nie znałem jeszcze wstydu.
+A z drugiej strony… właśnie dzięki temu wybrała mnie moja panienka, więc nie myślę o tym źle.
+Tak, to właśnie wtedy panienka ujęła moje cugle.
+Nawet dziś myślę, że była osobliwą osobą.
+Konia, którym się przełamuje szyki, używać do odpierania cudzych ataków?
+Po kilku dniach nabrałem przekonania: moja pani jest zbyt słaba, by powiększyć swój klan.
+A po kilku następnych przyszła i druga myśl: moja pani nie ma takiej pozycji, by mogła sobie wybierać Heishou.
+Te cugle też niedługo przejdą w czyjeś ręce.
+Tak sobie myślałem.
+Po dwóch, trzech miesiącach myśl znów się odmieniła. Nie, raczej powinienem rzec, że się wyklarowała i oczyściła.
+Że ta osoba nie szukała przedmiotu, którego łatwo się używa i lekko porzuca, lecz towarzysza na drogę, którą sama zmierza… na szlak swojej przygody.
+Wtedy cała reszta stała się jasna.
+Że brać na przygodę kilkusetosobowe wojsko to tylko ciężar, a łatwo porzucać towarzyszy, z którymi się wędrowało, to głupota.
+Że postanowiła cenić to, co zdobyła.
+Bodaj właśnie wtedy zacząłem nazywać swoją panią panienką.
+Czemu panienka wybrała wtedy właśnie mnie? Głowiłem się nad tym aż do dziś.
+Albowiem kto raz został Heishou… a cóż dopiero Przodownik, tego wydobyć i uczynić swym zaufanym można tylko wielkim kosztem.
+Nie skończyło się zapewne na tym, że popuściła cugli innym koniom…
+Przywołałem więc w pamięci nasze dawne rozmowy. Spisywałem je, a czego nie pamiętałem, przypominałem sobie z przedmiotów, na których zostały ślady tamtych chwil.
+Pozwolę sobie… coś tu wskazać.
+Była taka chwila, gdy panienka, która miała ruszyć do wojny o schedę rodu, utyskiwała, że wciąż nie wie, czemu właściwie miałaby zostać głową rodu.
+Panienka zwykła mówić tonem utyskiwania nawet o drobiazgach, więc i ja odpowiedziałem leniwie, bez większego namysłu.
+Kiedy panienka zaznaje w Hongyuan najwięcej radości?
+Odpowiedź brzmiała… hm. Bodaj: “A jest tu w ogóle coś radosnego?”
+Rzekłem więc… że w takim razie, by w Hongyuan było coś radosnego, może lepiej zostać głową rodu…
+…Prawdę mówiąc, dopóki nie skończyłem dziś tych rozważań, nie wiedziałem, jaki sens miała ta wymiana zdań.
+Panienka jak zwykle kazała mi przestać pleść bzdury. A ja po prostu zamilkłem.
+Ale… gdy stanąłem z nim twarzą w twarz i wysłuchałem go, chyba coś zrozumiałem.
+Tak, z nim.
+Z tym, który zabił… panienkę.
+Gdy włóczyłem się bez celu po zaułkach Hongyuan, wyszedł do mnie z ciemności.
+Rzekł podobno, że wśród przodowników rączych koni brakuje mu jednego, którego szuka.
+Odparłem, że dawno już porzuciłem Heishou i że znajdzie się inny Przodownik.
+On jednak pokręcił głową.
+Rzekł, że o ile wie, od wieków i wszędzie jedynym Przodownikiem, który mógłby stanąć na czele jego koni, jest ten koń, który służył jego młodszej siostrze.
+Nie mogłem powstrzymać ciekawości, więc zapytałem.
+Biorę pod uwagę, że wyzwolił pan panienkę, która omamiona przez dziwy spod Daguanyuan omal nie stała się marionetką. Lecz tego, że uniósł pan półksiężycowe ostrze i przywiódł do śmierci moją panią, wybaczyć nie mogę…
+Jakiż więc ma pan zamiar, przychodząc do mnie, który powinienem stać się ostrzem zemsty, i każąc mi znów przyjąć wędzidło?
+Na to on odpowiedział…
+Że aby w dolnych dzielnicach zagościł śmiech dzieci i gwar kupieckich straganów, trzeba mieć za swego konia najlepszego z najlepszych.
+…Bodaj mówił, że niegdyś często z nią rozmawiał i chadzali razem. W istocie, jego cel niewiele różnił się od zamysłu panienki.
+Różnica tylko w tym, czy w chwili, gdy trzeba przelać krew, waha się, czy nie.
+…Czy dobry wynik usprawiedliwia każdą drogę?
+I ja nie potrafię łatwo na to odpowiedzieć.
+Wystarczyło spojrzeć na jego zakrwawione bandaże.
+Jaka krwawa zawierucha musi przejść, i przejdzie, przez świat ciemności, by zbudować takie Hongyuan.
+Ja jednak postanowiłem myśleć tak:
+skoro droga i tak już się zepsuła…
+to niechże przynajmniej wynik będzie dobry.
+Dziś nie zażyłem pigułki tłumiącej od panienki.
+Natura Heishou będzie teraz wracać po trochu… Ciała, które raz zanurzono w pigułce Heishou, nie da się już nigdy przywrócić do dawnego stanu.
+Wydobyłem też maskę, którą schowałem głęboko.
+Tę maskę, którą zrobiła dla mnie panienka… z odłamków pancerza, który mi narastał, ilekroć przybierałem postać konia.
+A gdy przyjdzie czas, znów wezmę wędzidło w zęby i oddam lejce.
+Nie wiem… jak bardzo znów wyblakną moje wspomnienia.
+Lecz będę ten nigdy niewysłany list pisał na nowo, poprawiał i odczytywał… by pamiętać panienkę.
+Tylko tak będę mógł dalej snuć marzenie, którego panienka nie zdążyła spełnić.
+Cóż, teraz znów ruszę naprzód na czterech nogach.
+A jeśli coś będzie panience nie w smak, niechaj jak zawsze zbeszta mnie burkliwie.
+Chętnie tego wysłucham.
+Zapewne nie będzie to zbyt późno.
+Mój krok jest bowiem szybszy niż czyjkolwiek w Hongyuan…
+więc i droga na spotkanie z panienką nie będzie zbyt daleka.
 
-## P10115 — Dom Pająków: Piastun ze Wskaziciela
+## P10115 — Dom Pająków: Ojciec Wskaziciela
 
 **@!($&$2w!** (*???*): ... Biosignal identified. Begin recording.
 …
@@ -625,7 +625,7 @@ My gait is swifter than any in Hongyuan...
 **Yi Sang:** Dense overgrowth by the general jaw area. Haggard man. ... This one will do.
 **Yi Sang:** Be not perplexed by the unfamiliarity of your surroundings; muted response is much more favored over a thrashing scream. Will you well embrace my entreaties?
 **Przywiązany do krzesła:** ...!!!
-**Yi Sang:** ... Oh.
+**Yi Sang:** …Ach.
 **Przywiązany do krzesła:** Hnnnngh!!!
 **Yi Sang:** Excuse me. It seemed that a thrashing scream was more appropriate.
 **Przywiązany do krzesła:** You got a few... screws loose upstairs or something?
@@ -633,7 +633,7 @@ My gait is swifter than any in Hongyuan...
 **Yi Sang:** You have known such fickleness, as this demonstration must have reminded you.
 **Yi Sang:** It is simply what it is... these Prescripts.
 **Yi Sang:** Concepts that are hardly the sort that answers demands for understanding... if its truth even lies in the realm of fathomability.
-**Przywiązany do krzesła:** Oh...
+**Przywiązany do krzesła:** Ach…
 **Przywiązany do krzesła:** Right, I see what's going on here...
 **Przywiązany do krzesła:** So, that wasn't how I was supposed to resolve the "Weave the gliding thread" Prescript.
 **Przywiązany do krzesła:** I always knew this day would come, but...
@@ -942,7 +942,7 @@ Only then did I finally realize...
 | 10111 | P10111 | PL |
 | 10112 | P10112 | PL |
 | 10113 | P10113 | PL |
-| 10114 | P10114 | EN (fallback) |
+| 10114 | P10114 | PL |
 | 10115 | P10115 | PL |
 | 10116 | P10116 | EN (fallback) |
 | 10117 | P10117 | PL |

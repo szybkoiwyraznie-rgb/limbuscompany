@@ -1,0 +1,409 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Gdy głęboka uraza, trzeba ją zmyć~",
+      "kr_sha256": "5334d494e88a8d982b39f1b51585229d899b3a4b515d067230bf13b0000266fe",
+      "en_sha256": "65d11028571c3225cb3c31e8e67a00f40beb662827cd419e8eaeee9be44149c9"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jest taka piosenka?",
+      "kr_sha256": "c0fe74a8102185f5add08cb2e52c96eeef036b8cd5bdf59eb1a113ab37f438b5",
+      "en_sha256": "1fb9d5ae6e986ded25d1b7b3ef81ae300745752f911b4558304617ba3168831b"
+    },
+    "dataList[id=11].content": {
+      "pl": "Pan też słyszy ją pierwszy raz, panie Hong Lu?",
+      "kr_sha256": "0a9de614c066a444d5976d19c48a938d0cbc845ab2ddaf8e7dd633eff56ce6e2",
+      "en_sha256": "e4cda524785a97fb0f835c37cda6827042d89206b3acf7e667a2144be3a0d34d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Chuchany paniczyk pewnie pierwszy raz jest w Zaułkach. To i takiej piosenki nigdy nie słyszał.",
+      "kr_sha256": "4c3c14822cb1a1808a668d0998b83dabf71b580b1635814373da3b2097fc3b4e",
+      "en_sha256": "0aa436473391ed20051c1870982fc575b630309d29c740e8366c499f95b39d53"
+    },
+    "dataList[id=13].content": {
+      "pl": "Hm~ W Zaułkach nie jestem pierwszy raz… ale Heathcliff nie całkiem się myli.",
+      "kr_sha256": "91e0178f4c66cc239ab53d0d9a3e8b59abab0917d7012c1143ee1a194f3beb0b",
+      "en_sha256": "1232ddc237bcd6a88821fd3038a7a6f977f0c98ec48af45c30a301d3b5b39330"
+    },
+    "dataList[id=14].content": {
+      "pl": "Większość czasu spędzałem w swoim pokoju.",
+      "kr_sha256": "6e9f7eed7b1e5e827e797c2e9867b815f5e920ecaf75055d8e467771d1b608c8",
+      "en_sha256": "09af9250a7de36207ef24dc1dd909ed1e52e62d6cd4bf9f7a80c1092d7cfdbe8"
+    },
+    "dataList[id=15].content": {
+      "pl": "A to przecież dlatego, że panicz jest aż tak drogocenny.",
+      "kr_sha256": "4f27669b331f1395ee38c342c9d0056bd04da63abb932ef1dfe77a17613c4175",
+      "en_sha256": "fe7b365d919f5f6bc71dd8091050c9f820a08b092fb953e242f00cc1d51ff0b4"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak jak najdroższy, najjaśniejszy nefryt chowa się w najgłębszej komnacie domu, dokąd nikt nie sięga!",
+      "kr_sha256": "16d9e89579cbe836fc2d382a9791bc55bc6a5544e67f6f6ef4d265ccb4f9ca52",
+      "en_sha256": "a8e8129f79b5971f31c988d8d5a9fb11829b26d3c5b551444a29b5ab1b7e6e19"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ja jestem aż taka…?",
+      "kr_sha256": "b654dc1ca66eb3260b6e10281c23a6dceb70905ae55e9af16357815671bcc124",
+      "en_sha256": "453ad95e7ea9a568208bd404390513990b48ff4a1370f5472e30438ed89bfc89"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Ostatnimi czasy mniej.",
+      "kr_sha256": "9c0ba4adffd9109f46e5cf515a20323e5a27b118842596b7b73c0fbb5cd2e819",
+      "en_sha256": "b78f1318672392a51fd48cd99cb55edc32b376ee5a0a86a3d8cfcb11541c066b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Gdy przyjdzie ten z daleka, przez spalone drzwi gwiazda spadnie~",
+      "kr_sha256": "dd192b99b11c6b510d7b3c6b85ecc86855a8dd33b47b5d62ee57cca78928591d",
+      "en_sha256": "262f8e073ac4af02c2d85b95b88705b024d26294c99b03ea8e4d4aab529eada4"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "b477ef3ef15bb12edc1dfdb4ed4eb115b57307fb0e4b7cd1d413f882c6a67aa5"
+    },
+    "dataList[id=21].content": {
+      "pl": "Właśnie, przecież mówili, że ten człowiek też pracował dla rodu Jia…",
+      "kr_sha256": "35b4b14853a8ce29b8ebfbae9fdbff57ecc8d6222f027d06624a83ce27744612",
+      "en_sha256": "cf9091f73ddc95fa592644a3470eb5f5a22954df8f296108415d1ca602d94ba8"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Hong Lu, znasz go może?>",
+      "kr_sha256": "81a9643e489a1f1b6f8873d7cb4cddff79b3ad6fe67d9b07dea96c666adfbf36",
+      "en_sha256": "ebb1e8d30d6ba47221c8faeffed9c474f3f89ce8e1608287cadd5fc18b2fda05"
+    },
+    "dataList[id=23].content": {
+      "pl": "Słucham? Eee…",
+      "kr_sha256": "22cf46003106d261ee1692f202e00d041f2b33853a61abb8ec9c4ecccecf9e1e",
+      "en_sha256": "4aefb3403dd5d32b4711d3ba253dafe76eaca9d32d967fa2ad86bf2bcc3b79ff"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Paniczu? Czemuż tak przygląda się panicz mej twarzy…",
+      "kr_sha256": "aa3c464d10483458ca45aebdb516132426d2fb91f675658a8a0da4f98fefcaa5",
+      "en_sha256": "094f1c68f3ccf1c212a79a514e4dfcdf16d75a07580dd97b2e818614a2588638"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "085283be600618d2027f86568948c0664f7063b79f1d7cffbcaedfdedca6a9b5"
+    },
+    "dataList[id=26].content": {
+      "pl": "Hong Lu, jakby coś nagle przyszło mu do głowy, urwał w pół słowa i zerknął na mnie.",
+      "kr_sha256": "4a63aed874c653e876b0a726de5b14a7711feb41da2e370afc284f7017fe36e7",
+      "en_sha256": "f50860269212031a33112684a9532b43a4720cf7ddf716681b856755f21df2de"
+    },
+    "dataList[id=27].content": {
+      "pl": "A potem…",
+      "kr_sha256": "3be00bc28e594aa5ad2e650fdc406af6aef887c37850378b16de44ea38c52c29",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=28].content": {
+      "pl": "Nic takiego. Mamy dalej iść tędy?",
+      "kr_sha256": "2df4eba375b78656272cdb7df4f8d08af0c45a2b8483ad51c68503966112e0b0",
+      "en_sha256": "35a075b99af79f1bc053675a0aa027c7aeed8bcd9115767b884cee050b2b683b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tak jest. Uniżony sługa zna tę okolicę jak własną kieszeń, proszę się nie martwić.",
+      "kr_sha256": "157664c45fc6ff7c1e5687d4e46c2e9cd6f8cd87b49fc79e71fdba4e38d1a678",
+      "en_sha256": "455d0dc82fc554bc0c6bd8c48907c42362c1ab92f68b4b715592bfe5bd9042fe"
+    },
+    "dataList[id=2].content": {
+      "pl": "C-czy na pewno idziemy w dobrą stronę? Od jakiegoś czasu słychać też jakąś dziwną piosenkę…",
+      "kr_sha256": "e4f24d58299ae1c1bf067956f65a61c855483bea48042a752850b98d483f956e",
+      "en_sha256": "9fe2f32cc1611778fc62eecdbbf6ae849819723f16de632fd87dd1108a119a9d"
+    },
+    "dataList[id=30].content": {
+      "pl": "Lekko zmieniając temat, pokręcił do mnie głową.",
+      "kr_sha256": "d37a015d83828d3c6c9cd00737ffece0c844e2356ce193074adc5eece825254f",
+      "en_sha256": "5c0f24869b73b50f3643dade8d128df277d2ec2988646b6daae411dd01396b2f"
+    },
+    "dataList[id=31].content": {
+      "pl": "Wyglądało to tak… jakby nie chciał dzielić się z tamtym tym, co wiemy.",
+      "kr_sha256": "f30363dd7feed16b5404f19270204c74262492a9686ffd683d1c18898a9c656e",
+      "en_sha256": "7add1e07a06f9d5d90f6c84f32b5188add9d87c939e980d826ac54fb660292b7"
+    },
+    "dataList[id=32].content": {
+      "pl": "<…Jest w nim coś podejrzanego?>",
+      "kr_sha256": "44ef883d76192c25b443d1cf8008db0511cf2fe0a2cf6618bbce2fc348bd7d9e",
+      "en_sha256": "0789b7463911dd12409f511667d74d585a76d46320de397ec06e3ff86b712676"
+    },
+    "dataList[id=33].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=34].content": {
+      "pl": "…Ostrożność nie zaszkodzi. Jest współpracownikiem, ale tymczasowym.",
+      "kr_sha256": "d0b0b86296c8e24232b0f2d6caf3ff291d6a1fbdaf4e5d30f0963c4ccd48e24d",
+      "en_sha256": "e1e82128e64a437f65a744352afb306f90ca736c98fb9e87bd5257c8d538c4c4"
+    },
+    "dataList[id=35].content": {
+      "pl": "Sądząc po tym, jak mówi ten cały Pilot, podejrzliwość jest jak najbardziej wskazana.",
+      "kr_sha256": "44ce41e8978620e8ba74aeaccb14cff8d02ff0909ae558b0f0cc8790877b613d",
+      "en_sha256": "343da218d56e2a3bc1b1ad1a5c870089117afb6e3407cba074601883528b3a62"
+    },
+    "dataList[id=36].content": {
+      "pl": "Podczas gdy Hong Lu przytakiwał rozmaitym opowieściom przewodnika, Faust i Outis niepostrzeżenie zbliżyły się do mnie.",
+      "kr_sha256": "66c21e9d99debfba268fc5ca7c8c357551199fc7a2a2f68b6ddb3ac1927fb663",
+      "en_sha256": "bfd9bb32a443a9d93387fc4c2b7db2b72c5aacbd34137d78550753efcade5763"
+    },
+    "dataList[id=37].content": {
+      "pl": "Zresztą, kiedy pomyśleć o wszystkim, co dotąd przeszliśmy…",
+      "kr_sha256": "715d838c0bb5d0550b64c696eb1b5414a429788f1212a1198ccd1a9b2f40d4d9",
+      "en_sha256": "332367b83250ce1984a565c288e1327d05c048cee17ababc1f69537f87adf3b7"
+    },
+    "dataList[id=38].content": {
+      "pl": "…nie każdemu współpracownikowi można ufać.",
+      "kr_sha256": "8d553ad468a79c086048d0055fd29092c609410f62802ae8b8e80a72ea9d00c6",
+      "en_sha256": "b6f9146793c28f0b2e476630421d03c0149e28e16641148993f0f1b5d7caa503"
+    },
+    "dataList[id=39].content": {
+      "pl": "Przez tę nieufność dopiero kiedy odsunąłem się nieco od przewodnika, mogłem zadać Faust nurtujące mnie pytanie.",
+      "kr_sha256": "d7b094fc975be64057ff61a58b39de7d602215c5641e6733d3de7faef490de5f",
+      "en_sha256": "2c1590366e2bf71a92117d22a288e532594282aa42c00f322737f91be99eeadd"
+    },
+    "dataList[id=3].content": {
+      "pl": "Na głównych ulicach roi się od tych, co czyhają na panicza, toteż zwykłą drogą iść się nie godzi.",
+      "kr_sha256": "9d5275b5da7ee43d5375c7523d835cca0552fea9758d7af58c2fd5a9f1214a72",
+      "en_sha256": "e9afd9e4ff09ca26dc789404bd0e6ca3babc91be9b0aceb64394ee5586243b96"
+    },
+    "dataList[id=40].content": {
+      "pl": "<A właśnie, o co chodziło Vergiliusowi, kiedy kazał ci wyjaśnić? Mówił, że pomaga w robocie…>",
+      "kr_sha256": "3628a3ca98d5708e0fca8c6fd8d573b408f3424524f7e9c847ce6e443b1c06b3",
+      "en_sha256": "195036fd11058d3158e0aac4c0328d458c9c3c6d9968c6fc9b2b2e5c526b3508"
+    },
+    "dataList[id=41].content": {
+      "pl": "…To dalsze konsekwencje tego, co zaszło w Wuthering Heights.",
+      "kr_sha256": "465254b9b77fee7ee3f919b93078afe1693ffbc60e4deea90836bd404361c1ad",
+      "en_sha256": "e0fc71073d1fd6fc4f0fa56894df81c007d957e9126d53c6f34b70c39d6fea26"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Aha.",
+      "kr_sha256": "2eb3f98e9ee2933c13e56c24fb94dd4aaa464417c9c1257b514bd21d0e8ebc5a",
+      "en_sha256": "cef3928f35425675a780289885db86bb0d44bb09eed95edff272fcd6f1c28bc3"
+    },
+    "dataList[id=43].content": {
+      "pl": "Naruszył istotny punkt umowy z firmą, więc można powiedzieć, że teraz ponosi za to odpowiedzialność.",
+      "kr_sha256": "5f38dc87b1ed7a692872581ade2cad880923b5d13cdb77471c946f37a17e4bcb",
+      "en_sha256": "0c06537acf1778fc812f8ca142f931e8f487ebb61e74c780cc279198d8652d27"
+    },
+    "dataList[id=44].content": {
+      "pl": "…Wracam myślami do tamtych wydarzeń, które wydają się już tak odległe.",
+      "kr_sha256": "64d6262455c525e025b840a2c1974ffe5013e8b02ffe883bac8084ac50d66c0d",
+      "en_sha256": "2f6ffcf27bc85749e45afe62dfabff3d7d9967b7161de281a7f5cc8ae76dc2be"
+    },
+    "dataList[id=45].content": {
+      "pl": "<Trochę mi go szkoda… Pomógł nam w najniebezpieczniejszym momencie.>",
+      "kr_sha256": "f159ea34f1f799d0d220131c1cec48e94ba5d3b6f2bc164699d5c4c01dad5bca",
+      "en_sha256": "0b44387885c8433af5704c1bfbdf323139b9c3254b4f957464fd325238be9a3a"
+    },
+    "dataList[id=46].content": {
+      "pl": "Co?! Przez tamto go teraz ciągają?!",
+      "kr_sha256": "0decc3047d2a32670f2ad1ce5dd2d9cf9f7df56cbc519558c138cb5d1f864286",
+      "en_sha256": "31948288afef0c1c8756f4ec071e01c756666dfb858c6e1941834bad3e413b07"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Czy szanownym gościom coś się stało?",
+      "kr_sha256": "22b65cb3006e0eff8be183af45638501ef4ff1a5e4fbb6053f682b481c77f349",
+      "en_sha256": "7996d1bcbdf83e7e426f8cbb56a9c38d378ecc96f43f2cb91c201b7946424ce5"
+    },
+    "dataList[id=48].content": {
+      "pl": "A, a ha, ha! Nic takiego! Prawda, Ryōshū?",
+      "kr_sha256": "ebc53c33c9f6c04f02690264d50a5a17851ac017c757fe92db1042034292efeb",
+      "en_sha256": "e41a15df679c70dd476bd24b3c6d63d5d06de8bc4c3a2aad9772c39ef8716007"
+    },
+    "dataList[id=49].content": {
+      "pl": "Khh!",
+      "kr_sha256": "efdb97d175990c27d498104e45137ab57d15bc3a8ea735b328a9b8cf2f50711e",
+      "en_sha256": "95d1d08f7c6dcf69d6af7533c781edc3a49afe530280f5a326338ac8eccfaed8"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tak jak mówił, w tym dość ciemnym miejscu napaści się już nie powtórzyły.",
+      "kr_sha256": "65e456a82047a594ee08003bca39cf366d1d30e32cb96706245332d82e3bbd77",
+      "en_sha256": "daa79e4561c050a21b1bb993856387f774537e7fdcf48c6c2fd2e64c60d9a39b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ś.G. Niedorobiony jeden.",
+      "kr_sha256": "59ff3250a9c9953b2b3ab0bb193f60606468cd8532abf3a115de45dc785ddf96",
+      "en_sha256": "3d38957664526a8065c5ab9e387c00d519ce2b215c3c8438b92c5c1628d9906a"
+    },
+    "dataList[id=51].content": {
+      "pl": "Meursault, nasz Heath chyba trochę się zmęczył, przejmiesz go?",
+      "kr_sha256": "1af6c063acdaa8d55feb5dec4f7355af98ac40030ed4474026ce9e44ddd031bb",
+      "en_sha256": "796682c71aeb6a1f85ae056b3d8a20496914a10a095844ae15d0ada3ca1e0960"
+    },
+    "dataList[id=52].content": {
+      "pl": "Nie ma problemu.",
+      "kr_sha256": "5615f882e91e93e7b66ac67d9f67a3b43c1d858a024c0fbb233b98182431b1a9",
+      "en_sha256": "a3f8483fe0f1c4c5507e942715a9db5110597f2c7d2a2a0e03cc81bdde670594"
+    },
+    "dataList[id=53].content": {
+      "pl": "W mgnieniu oka rękojeść miecza Ryōshū dźgnęła Heathcliffa w brzuch, a Meursault od razu zarzucił sobie zachwianego Heathcliffa na plecy.",
+      "kr_sha256": "93bc8c18d0f480f370354d9cac0b472a0a89a7fc796915aef01fb87068504731",
+      "en_sha256": "fc22793f8e53d00d29153358892e3fd0293b9eaab204282b8be6d0d67c48a92a"
+    },
+    "dataList[id=54].content": {
+      "pl": "<Rodion…?>",
+      "kr_sha256": "f5c264706854f8cc328a9e3f24aa84f8e30f9c0adea302a5620fc4920a9e548c",
+      "en_sha256": "db6d73ace4f5241d8e9eeb975134b6746381b47a9999e0980ad8503e64318cef"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ja tam~ nie znoszę ludzi bez wyczucia, którzy podnoszą głos, kiedy się rozmawia o sekretach~",
+      "kr_sha256": "5647601931a5dabee1f16b58bd0d1109b4b6bae19bee9567e3bd0fe6327b2023",
+      "en_sha256": "1e2fa6fc6ac10b505dd00cb297d27825ef0e6f21cc3e6003fc04b7bad048845c"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ty też, Dante, prawda?",
+      "kr_sha256": "74291816e53081cb78d8c8fbe3f7f544e2aa44b156474ef5152fc17794550bca",
+      "en_sha256": "f0ebca64a2248e3c8bfbdd2d450760485ba774c89eb782d2c6895be53a1529aa"
+    },
+    "dataList[id=57].content": {
+      "pl": "<N-no tak…>",
+      "kr_sha256": "7d82724a068eb5f936309986f2f8cfef7df1563bef98aba3a0194750cdf828da",
+      "en_sha256": "bfbfe051e78dc7486f5855da9045ad68b6483b5ea85aebbc2bad198a2918c1e2"
+    },
+    "dataList[id=58].content": {
+      "pl": "Atmosfera była taka, że chyba nie wolno było się nie zgodzić, więc szybko pokiwałem głową.",
+      "kr_sha256": "5fd8f0be7a32588c36b0e305b499e316d8887620e7f2c4fb2e358bc1de83402e",
+      "en_sha256": "2ba2bd3d99d1be06bf5d665d618bfe0e0a00b4efb9046757712d0815397a6d01"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nawet gdybym się nie zgodził, Rodion pewnie nie zrobiłaby mi tego samego, ale…",
+      "kr_sha256": "907c21a694e0685a12fa9b970683d4e3834d3242698d9ba61b93e469036ca2c3",
+      "en_sha256": "c1503fc27d9e5201397f7e2a33c0daa209e288062079098e73ab6c92dcd23ece"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pustki trochę niepokoją, ale w obecnej sytuacji to może nawet lepiej.",
+      "kr_sha256": "24e360dd3f2ae345ce12996b15df52f7bd6cdd12989bfe997520647b8aee8ca1",
+      "en_sha256": "61723483ccee8713def2ffeadd79b68e0ac6f03eb9c5388a341d048b3a035c0a"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Tym razem Rodion i Ryōshū postąpiły słusznie. Osoba postronna nie może słyszeć poufnych spraw firmy.",
+      "kr_sha256": "3f905f3177b116bb3de7a8e04508943caf8b6050a556571c49c0d58af8a3ea31",
+      "en_sha256": "37061b644e940e8cf8b92a46794dd02040ea37849f67872ae0d7f0171e69f4db"
+    },
+    "dataList[id=61].content": {
+      "pl": "Jak tak pomyśleć, kiedyś w autobusie też długo leżał nieprzytomny, bo zadał pytanie bez podniesienia ręki. Jakoś mu wyczucia nie przybywa.",
+      "kr_sha256": "19676ae7197e8e9b99712609d4890e8398673f83d25261be212ec8eb61cb5773",
+      "en_sha256": "fd9fb5da87098823c0950e79f68a75448accfcf65cca47ba48df23a3ecd15d86"
+    },
+    "dataList[id=62].content": {
+      "pl": "Hm. Obyło się bez rozlewu krwi, więc uważam to za niezłą politykę bezpieczeństwa.",
+      "kr_sha256": "ba05f0b54468f7f559f90eabb12b0e41ebaba6d50183bd4d4357115bd366bb9e",
+      "en_sha256": "c9667b55d237a1af8422a53dbf9b31c40ce707aaf375afab11c7b7d08b92b34b"
+    },
+    "dataList[id=63].content": {
+      "pl": "Hi, hi, dobrze się spisałam, nie?",
+      "kr_sha256": "c943d4bfcf6793c681d76253bfa895bec9a5ee15dcf98b9e041b9759fb4b3412",
+      "en_sha256": "0dded2b0bac9421b5235849d0f41ea75994b70cbb8766ab4ac6d7764ae5cedc5"
+    },
+    "dataList[id=64].content": {
+      "pl": "…Mogłem tylko ubolewać nad tym, jak nisko upadło traktowanie Heathcliffa.",
+      "kr_sha256": "3363126483df4a6269606ce4e94ddc54dca9355aecbecf75dfce6b0446ac9e76",
+      "en_sha256": "2bbfdd9f43291116ec5bc3d6ce7dc032c1e4fd2189f8ee3db3272d6a1d7dc1e2"
+    },
+    "dataList[id=65].content": {
+      "pl": "Jeśli nic się nie stało, to dobrze, lecz…",
+      "kr_sha256": "5a189cde7d1b76d91353a40af60ed9c9d5fb8ea2abd142f01e3fee24b15e8592",
+      "en_sha256": "bda5c44da55ed229378daeec56f35ac0378c2300dd468b8457aa48f597887bdb"
+    },
+    "dataList[id=66].content": {
+      "pl": "…z całym szacunkiem, obawiam się, że zaraz coś się stanie.",
+      "kr_sha256": "402de5b7175ef433e08ae2877f046afde88e5a8d4a4a8b55806ff80debbf5f84",
+      "en_sha256": "999bf1a50afb9bf11a14a2f34af938d7859dbf3b73b9a6155b01b06aa953e773"
+    },
+    "dataList[id=67].content": {
+      "pl": "Na słowa przewodnika rozejrzałem się wokół i zobaczyłem, że drogę zagradza nam banda, która nie wiadomo kiedy wyrosła z narzędziami w rękach.",
+      "kr_sha256": "670dc2b4f64a39f70e1d29ab6e5809d90af26001a3e7119f613cebefbac208e3",
+      "en_sha256": "3233729db2e9d8ba01a45e4fc00c36faf8c38e3ca13522a66cf39f3ccd1b19e9"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ej, a nie mówiłeś, że jak pójdziemy tędy, to nie będzie napaści?",
+      "kr_sha256": "2d017de2808886a123bb88108c85bc69e50ecd9171840a795f1cc3e4e275c859",
+      "en_sha256": "fb44ff7665a8d188b155fb52b4ddf9584d682a51d42e6a88e3c23ef53bd87fc2"
+    },
+    "dataList[id=69].content": {
+      "pl": "Sądzę, że całkiem wielu napaści uniknęliśmy. A że kilku bystrzejszych wpadło na nasz trop… to rzecz godna ubolewania, lecz nic się nie poradzi.",
+      "kr_sha256": "e3f42f5435e3601b6e60964ae04c86589c018239e3b17e944571e510abb9eb7e",
+      "en_sha256": "1595272e85ee190070918e44bfe40d6ee8130e5900bf71e3ee79af29d29c64aa"
+    },
+    "dataList[id=6].content": {
+      "pl": "A to… to piosenka, która od kilku miesięcy krąży po Zaułkach.",
+      "kr_sha256": "100bfad84df2e2d781180ed9f8e704a287de41e110cdbeb5fe8b57d7f53c3706",
+      "en_sha256": "14c75396cdb73d7c9ec9c723a600e2257355227fa25d0bb48e8484bbcee65b5a"
+    },
+    "dataList[id=70].content": {
+      "pl": "Cholera. Czy nie po to szukaliśmy twojej współpracy, żeby właśnie temu zapobiec?",
+      "kr_sha256": "224ff34869ed52cd08b3118fa6d3c233b519b132358936bf861df5380c6ef1c2",
+      "en_sha256": "90d0663de7386b2e7d78e1460c416f2e48ff817f78ecc52fa671a8351ab97034"
+    },
+    "dataList[id=71].content": {
+      "pl": "Uff… Kto zawinił, rozliczymy później. Na razie… chyba trzeba położyć wszystkich, co do jednego.",
+      "kr_sha256": "b6e34c80755afe024ec035c7cf641bd42b1c5e4f88ee63d9c6fc1f749dbc9b06",
+      "en_sha256": "f449a2381510c9c32712f20a0a9b865b0652e8ba1846d5524207f2d60576c6a5"
+    },
+    "dataList[id=72].content": {
+      "pl": "Hm. Nie możemy pozwolić, by rozgłosili, że tu jesteśmy.",
+      "kr_sha256": "adabe1dd74d8cfe26cc04abc45ce779d785e8d8561ecb60ec91b01c3dbc09df5",
+      "en_sha256": "6603fdc5deebb63c8920c58d7ca4537ed2e58b112d67e404cce5d3bb2b16d6eb"
+    },
+    "dataList[id=73].content": {
+      "pl": "Właśnie. Ale wiesz co, panie Qingtao? Dokąd tak chyłkiem się wymykasz?",
+      "kr_sha256": "29e214001870a1742f70be0489453b618da3be2a8e002ed5bf5aa6ca97ce8dc4",
+      "en_sha256": "182bf142fca38e99878095e70d9090aeb03b0699071a9030396c9768ee510114"
+    },
+    "dataList[id=74].content": {
+      "pl": "Uniżony sługa nie ma za grosz talentu do walki, toteż na chwilę się usunie. Ale przecież panicz i szanowni goście są tak silni…",
+      "kr_sha256": "b2598588d98f74bb759857825e73ccd62e16c95c26fb3540a8c05557b13aa584",
+      "en_sha256": "6c9741dbe11b8a329e325750378fa3a0e426443237e66a8d235e1b65285fc091"
+    },
+    "dataList[id=75].content": {
+      "pl": "Qingtao nie wiadomo kiedy wycofał się jeszcze dalej niż ja.",
+      "kr_sha256": "d429870d1bcb0ffd94444a81a717bffd18187c71085dfb89755c1a6d373a98bb",
+      "en_sha256": "6c971aca97b9f11f756f5e6651283fcc103106c3377392b855c4dc4bfa854640"
+    },
+    "dataList[id=76].content": {
+      "pl": "<…Faust, nie masz żadnych informacji o tych ludziach?>",
+      "kr_sha256": "b28b54d16a69778e982a9a367aca44ae3797dc61663ee8ecaa7a26ddf917d90d",
+      "en_sha256": "bef178a0f43932c609a5c9cecc14e815ca92ed59c1dad4451c4b47f50f38443a"
+    },
+    "dataList[id=77].content": {
+      "pl": "Nie mam. Ale i bez pytania Gesellschaft chyba wiem, że nie ma co liczyć na negocjacje.",
+      "kr_sha256": "e0c69d6034f67d1b40946a73f8145b0e8b53b962d5cb47b556651e570b5463ba",
+      "en_sha256": "b26e4d775ea6b48f57fab701195bbc34934074ea87593e76dec451c24d7e564d"
+    },
+    "dataList[id=78].content": {
+      "pl": "…Nadchodzą.",
+      "kr_sha256": "4a4154aa7ac6d8625893d5d3a9de8c19fa63f7869c02a920a3c4c44f7d5364d4",
+      "en_sha256": "e965b9496d18a9272a88e671e7d612f1b692c16b2023e0c5c95c3f83a2d326d8"
+    },
+    "dataList[id=79].content": {
+      "pl": "<Meursault… obudź Heathcliffa i postaw go na ziemi.>",
+      "kr_sha256": "862e3554677ee785d88c75f82879b6f37aece2d65569dfc109fe33891dbf178e",
+      "en_sha256": "74fe52096233faef93eb19552ca35b028b4d46155fcfd966479b539b3b188a26"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jak na znaną piosenkę, tekst ma trochę… złowieszczy.",
+      "kr_sha256": "9de17e124951ec8fac37e7a47541e0942c37df52ce9fa7e1c06bfd85e7150253",
+      "en_sha256": "17ca0b51064cdd853c18111b18365fc490296d5a5aa49fe7007869ff32eb7d18"
+    },
+    "dataList[id=80].content": {
+      "pl": "Rozumiem.",
+      "kr_sha256": "31ed163142377e5da9a129edb7c078710db5f96062f71485607a1f8aa0b9d91b",
+      "en_sha256": "a3f8483fe0f1c4c5507e942715a9db5110597f2c7d2a2a0e03cc81bdde670594"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pewnego dnia ludzie zaczęli ją śpiewać, jeden po drugim… O wytępionym rodzie Kong, który…",
+      "kr_sha256": "d713d03bdf7b3b00c75d677dbd30fc19460bcc28684c213af5845466e6458d9f",
+      "en_sha256": "25659622de4d03b5dede19967d4f13aecf38c01029bce429979dbbfabd80eb38"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ekhm. Nie miejsce tu, by o tym mówić. Przy sposobności opowiem.",
+      "kr_sha256": "825818bdd5dc27133e76e186b2f0b1f1c464b17056ca7648a00d8baad1020ec3",
+      "en_sha256": "7e82a077da666c022d81f7f6ba99f53917e521e7d7e24c031e51e82c4aa04030"
+    }
+  }
+}

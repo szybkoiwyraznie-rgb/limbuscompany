@@ -41,7 +41,7 @@
       "en_sha256": "c274f6854f2e042d2f9e3912409f9ff368ee8f5a975e1583d87a08d86b3b4ac8"
     },
     "dataList[id=announcer_cheer_30_1].dlg": {
-      "pl": "- Nawet najlepszy żołnierz jest bezużyteczny, jeśli nie postawi się go na właściwym miejscu. Najpierw przyjrzyjmy się polu bitwy.\n- Układ sił już odczytałem. Reszta… to robota dla miecza.",
+      "pl": "- Nawet najlepszy żołnierz jest bezużyteczny, jeśli nie postawi się go na właściwym miejscu. Najpierw przyjrzyjmy się polu bitwy.\n- Układ sił już odczytałam. Reszta… to robota dla miecza.",
       "kr_sha256": "de37d6c2aaab64b132eb50419a0e0be1b63c3e507507a123a96041a2511dba05",
       "en_sha256": "d5ffff5c94e060750bc7cd85a2078f7db5366340ba555281198c50f70a46345b"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "0865c30a26de269ca4ab31feaf96dff66f38718534865514cfce0106ffbd2791"
     },
     "dataList[id=announcer_enemy_adv_30_1].dlg": {
-      "pl": "- Ja… przegrałem w kalkulacji?\n- W rozległym Hongyuan są tysiące talentów. Obrona przed fortelami jest tak samo liczna.\n- …Czemu musisz mówić słuszne rzeczy tak złośliwie?\n- I kto to mówi.",
+      "pl": "- Ja… przegrałam w kalkulacji?\n- W rozległym Hongyuan są tysiące talentów. Obrona przed fortelami jest tak samo liczna.\n- …Czemu musisz mówić słuszne rzeczy tak złośliwie?\n- I kto to mówi.",
       "kr_sha256": "b13b0671842301022946b4e8e7e36a3cf158dbeb217af0d5205da87eb12d5e94",
       "en_sha256": "eece7799f4a338430728422c5430bc1ddddda061fe6cc7a17ff2c3989f73f626"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "dea91b97bfbd1673116134f2e5d903422117b46a17d575eaabcfffb59cdb3f67"
     },
     "dataList[id=announcer_enemy_specialskill_30_1].dlg": {
-      "pl": "- Groźna postawa, lecz zamiar widać jak na dłoni. Lichy fortel.\n- Nie lekceważ go, Zigongu.",
+      "pl": "- Groźna postawa, lecz zamiar widać jak na dłoni. Lichy fortel.\n- Nie lekceważ go, Zigong.",
       "kr_sha256": "5ea0ef3175618f41c08c61a366acb576b701eca00b7d908146b041a6d15c5c5e",
       "en_sha256": "36aa368cbce22a23411f0cd7d3e5f3a74cbdef4468870009c6065fc14e671b8b"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "4bc78b2fb6e9b87199691d67d07ddbdd0c0ee21a655d405148f1e99c433f737d"
     },
     "dataList[id=announcer_round_givebigdmg_30_1].dlg": {
-      "pl": "- Zdobyty rydwan i armata naraz. Ruchy lepsze, niż się spodziewałem.",
+      "pl": "- Zdobyty rydwan i armata naraz. Ruchy lepsze, niż się spodziewałam.",
       "kr_sha256": "eb75f081d84a2e2f35957514ab438252d48d31255192e64c8d362bb11d200ce4",
       "en_sha256": "26e699007400e2f37a6462ca8f7da87fd34c0c3705085eaebd1f495dac0eee09"
     },

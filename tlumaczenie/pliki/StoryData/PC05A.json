@@ -1,0 +1,349 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pozostałe osobniki wróciły do morza. Czy wszyscy są cali?",
+      "kr_sha256": "0269820d8bc728e3e515f14b9081c1a9746ba682b563b28424d80d144c2c0ab9",
+      "en_sha256": "24a926318fa47c38c94a75b1dae8cc81065a98e30bd7fdb1297e4f04b4c6563c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Nie wydawało się… raczej nie.",
+      "kr_sha256": "a0c4937d7b936e287c0d8de554ec42bd054b36e0c2079735b3e5419e234ec278",
+      "en_sha256": "4b7d08f4eb0bf32e92a72e26eb11ba132cc03a022108a56763ae9e5c889e380b"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mniej więcej od połowy walki zachowywały się tak, jakby wiedziały, że to Kierownik wydaje nam rozkazy.",
+      "kr_sha256": "08f26232bcd70c24e0c2107cce0e1ede51e659ec02dd82711c5599c122134a7b",
+      "en_sha256": "6da6ebf24fb5daca1d435d50692ec0f65b110b68a30b0c0fbaebe02071c15dcb"
+    },
+    "dataList[id=12].content": {
+      "pl": "I ja to wyczułem. Ich ruchy stawały się płynniejsze, jak gdyby… uczyły się naszego postępowania.",
+      "kr_sha256": "ecd503832d3e2fec2201ef986dc678ec5482997b8c1707a04a501f1e73e24202",
+      "en_sha256": "f674da081b4c79acf08a5273cf4a328dadcf523964e9e40cb7610b78ea99dbc9"
+    },
+    "dataList[id=13].content": {
+      "pl": "Dlaczego Kościół Głębin… czci takie potwory?",
+      "kr_sha256": "1f94f18f132f72b38f320001b099b637470b3a9165c0e51565c8cbfbf665e837",
+      "en_sha256": "dca138c8b5594803728e4bbe55021c18dbbc590ebfeca45085120a5ec13ebaa6"
+    },
+    "dataList[id=14].content": {
+      "pl": "E, to chyba jasne. Wszystkim im odbiło, nie?",
+      "kr_sha256": "858ae8e0e5b1351cfee4468401b4f1a791798cecac8b40c0e7b1daec0c532c91",
+      "en_sha256": "19faf3a931f32afc31c67e762b52a12562262b147a2aaa0c2697c70adb3b88e8"
+    },
+    "dataList[id=15].content": {
+      "pl": "Powodów pewnie jest wiele, ale…",
+      "kr_sha256": "6af7200aa5e401d197d8c8af5ee536d7802357d2774b3526fefadb727d41a914",
+      "en_sha256": "45503d89361612c6c7e724d35dfc168d34127af761df01924f85435f5fbe088d"
+    },
+    "dataList[id=16].content": {
+      "pl": "Podobno Seaborny mają… nieskończony potencjał, taki, że słowo “ogromny” to za mało.",
+      "kr_sha256": "e678a7e5d859c6e772d952b59ef2d47398518d0ccf49b9cde35186d5557ff45c",
+      "en_sha256": "ac991a46131574646379f666282decadfffa2f9be9a018b4b481346a5cd46d7a"
+    },
+    "dataList[id=17].content": {
+      "pl": "To stworzenia, które bez przerwy ewoluują i się przystosowują. Za każdym razem, gdy trafiają na nowe środowisko albo nowy czynnik… przekształcają pod niego siebie i inne Seaborny.",
+      "kr_sha256": "f9abb26761e405c1efae53fdcae9424e8a3811082b8cfe9f2dcf2c558317be53",
+      "en_sha256": "9c884d3d0117dd0b5ffeebc8561fa6cca76327bb7975164fe772189978cbc7a1"
+    },
+    "dataList[id=18].content": {
+      "pl": "Może… to ich tak zachwyca?",
+      "kr_sha256": "bf8a92e44e48d5a29c9d912478732f18765e2d9f80783dd05807aad7ba893893",
+      "en_sha256": "41c40c4ec3ef4b4209f59e47e1b369d9242d52704756462dae413752ef1ee123"
+    },
+    "dataList[id=19].content": {
+      "pl": "Badacz mógłby snadnie żywić podobny podziw. Wszelako gdy przeradza się on w kult… szczerze rzekłszy, nie uważam tego za pożądane.",
+      "kr_sha256": "ab83506c757b9c400be397b92f58ef6c154e59c082a3f9d2a70607c2e81a5357",
+      "en_sha256": "58ab299bf567ba56e65e15bbc20c11f0509ec4344a601e4b1ca9c8c74eb4cb03"
+    },
+    "dataList[id=1].content": {
+      "pl": "Było jak poprzednio.",
+      "kr_sha256": "1f9a47f781c168a842cd1962aa43fd772f3ad1e1ac3a4c54b7370883f23fe624",
+      "en_sha256": "362e4fe68d2dc04a2459aab529f53591b9b757b5e7158c9885959d5dabd87cfb"
+    },
+    "dataList[id=20].content": {
+      "pl": "Mnie są nieprzyjemne. Im dłużej na nie patrzę, tym bardziej przypominają mi wieloryby…",
+      "kr_sha256": "89ac59182aaff11ca989e3e519555c46363abd90841a9bf8a59623367fca3326",
+      "en_sha256": "4a17d8dbb3052b9f84c257ddc8962bfd30e295c5bbe2aa2b30c86f32d6020786"
+    },
+    "dataList[id=21].content": {
+      "pl": "Hmm~ To jak nauczą się języka, będzie można z nimi pogadać?",
+      "kr_sha256": "5e5263bfbd44baa024b86d039b962c99d2cc88445290269e72a4dbe6c8ac505e",
+      "en_sha256": "7e3ea207569d7d20bf116f5a1b40d641ab83338a2bc838c61c786af8a0d84892"
+    },
+    "dataList[id=22].content": {
+      "pl": "<C-co takiego?>",
+      "kr_sha256": "13ae244bfc3a1383f8defc931fcf0b76daa5cab5e443131ea0964792976e231b",
+      "en_sha256": "85e5cfdb750398f534e9dd83a2b9fe7a2b0ec5f64d092ef276031087c91f0783"
+    },
+    "dataList[id=23].content": {
+      "pl": "Z tego, co państwo mówią, to strasznie mądre stworzenia.",
+      "kr_sha256": "8213fe767e8c91cb1619ac50a86f3b225728522e19a2e512467179680a19604e",
+      "en_sha256": "555a7ffeb4bc3946576cc9f87065d6c99006622a978a94572536dd838b42679f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Na słowa Hong Lu Mayors na chwilę zrobiła okrągłe oczy i zakryła usta, jakby zaskoczona.",
+      "kr_sha256": "d4d0f436d47c81929321823c3f2c5e790719bfa93f3915bb4839d73b3fadf903",
+      "en_sha256": "e99fb97269f6310b03fb5eb7d0e17db928051c9073379255e0265584ec311388"
+    },
+    "dataList[id=25].content": {
+      "pl": "Faktycznie… pomysł był zdumiewający.",
+      "kr_sha256": "3de126ad2aa176675a4fe1b01278f73aea60870886201758265246ce2985f718",
+      "en_sha256": "4f141fe1f03005cdf4ba2748631186b6811d528e50900ba65d68336436c935bd"
+    },
+    "dataList[id=26].content": {
+      "pl": "Słyszałam… że był jeden Seaborn, który nauczył się mówić.",
+      "kr_sha256": "8a290fe119bc6a7221ff8dfcb02803c0a0fb7455ad776cf5093bcdb3223dbef4",
+      "en_sha256": "8acdaffd4040d8eec4a1b65e43b9f8092c3c0223d16c60fce26dec53a03a193a"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jeśli coś, co nie jest człowiekiem, mówi ludzkim językiem, to niezależnie od tego, czy ma rozum, powody mogą być tylko dwa.",
+      "kr_sha256": "7cb314bf94fee93846a401d5e2a6fadc1cbac71a52006230d8b76767ba372c78",
+      "en_sha256": "dd9af005e729b8ed4efb1d4c15f3871cb4f76461faa1c2c0f77e9961c2adef7d"
+    },
+    "dataList[id=28].content": {
+      "pl": "Jeden: by porozumieć się z ludźmi. Drugi… by ludzi zwieść.",
+      "kr_sha256": "63c3637d3a581e7a6f2a3168f8c9c3e6e5b1685d27d6cc3d1c44dc296135402b",
+      "en_sha256": "3e8a6cd2aa511921bf6ea3b913fc26704d98c996e6b1f3788f4a1d2d5d767431"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zwykle chodzi o ten drugi.",
+      "kr_sha256": "e1635ac7194de35c9dead3e5dd347733a5cb28b9d13c3fad533027f75e4654ec",
+      "en_sha256": "f0ce33a77efaf5cc084c5f1337e87791b125cb1153811cd99dc8bfc972d72f8c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Sea Terrory znikały w morzu, zanim walka na dobre dobiegła końca.",
+      "kr_sha256": "3bbc3d850aed002d5ebef089cafb3299b6ef2b028d81095a0b20dcc3980c4b26",
+      "en_sha256": "5697d6373e1bd1fb768bde55cd621d22576eee29abb2e7d878d39300df3b5d81"
+    },
+    "dataList[id=30].content": {
+      "pl": "<A Zniekształcenia? Niektóre od początku znają język, prawda?>",
+      "kr_sha256": "77482534c01c7ccc4d3e21a8ae5f0ed63658282fb6a048cbc7dca7a63dd94cbf",
+      "en_sha256": "89345cd04e11814a651ead7d66b640f82bb1240020e4cbd0ae4d82828933c89a"
+    },
+    "dataList[id=31].content": {
+      "pl": "Zniekształcenie to zjawisko przemiany ‘człowieka’, obserwowane po wydarzeniach Białych Nocy i Ciemnych Dni.",
+      "kr_sha256": "0ec8f512048d9a45915135f79ac95380984a22c83e601ab68d0d73bff0e41cfe",
+      "en_sha256": "a03fea0327ed70bedc9b7a3d558289e82625a01188a4979d770dd196e3b7ef8c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ten przykład nie pasuje do założenia pani Outis.",
+      "kr_sha256": "6f0f380e0d0febe692594ce371f79bcf693300ad9c88af112e737e25fcb1dc67",
+      "en_sha256": "11b03adb8e5782f426cfe2e9815b87510071356c56754b7ba1a41a906e702869"
+    },
+    "dataList[id=33].content": {
+      "pl": "Białe Noce… Ciemne Dni…",
+      "kr_sha256": "1eb80274b7abe8f548de3a1cc496eec708d1712e6a9747ff81fcb03c788d2c53",
+      "en_sha256": "8f2ed8e852af68f11bc4468657fe8990b1ac7d56aa5ede03194e8468e3027502"
+    },
+    "dataList[id=34].content": {
+      "pl": "Szepnęła cicho, ale staliśmy tuż obok i wyraźnie usłyszeliśmy w jej głosie nutę radości.",
+      "kr_sha256": "e70d22dbcfebde53ef7571ebeb7c132efc858d8eaa253be34bde6d76c62bc1ea",
+      "en_sha256": "bd9c20de62015324f1924582641b69798fb2a0a71e9d7eb650be383a31b1b6cf"
+    },
+    "dataList[id=35].content": {
+      "pl": "W Mieście naprawdę wystrzeliło w górę światło i…",
+      "kr_sha256": "7a26b1b1522da39aa5c6104f438bdac35efdfc900b7e5d2be4918c6d73ea4985",
+      "en_sha256": "827e7455ab60704ea81f5ad38c4e92f5d9a185384241d7c17cac4ce6304321fa"
+    },
+    "dataList[id=36].content": {
+      "pl": "…A skądże panna Mayors o tym wie?",
+      "kr_sha256": "281a8c40a59259b1719e1ce60e0dbca541fa1002777b3da31ead42e3c8046b8f",
+      "en_sha256": "e2025ff95d2461506caa8404b2af75c203fd7d0efd2120d61de5b26ef1ef2d2d"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ach… to…",
+      "kr_sha256": "c69a90f6d58c7687820cfbe5220adf3fd1ec5b9316a2d02dcedcf6a5b7a19925",
+      "en_sha256": "9bf7e75aaf571c4d79463e7171cd06dbd18af84225170f80e918270c21602c07"
+    },
+    "dataList[id=38].content": {
+      "pl": "To chyba jasne. Ta mała gadała cały dzień, to i do tego doszła.",
+      "kr_sha256": "89cb761fac524b21ceadc04a8c8c9ce13bfd1b15aad719036a3c22d8d899eb8d",
+      "en_sha256": "2f8bf98cdeafde19650cc71ecfe843bd15490d4ebef8fe781f8f26337ec6dca4"
+    },
+    "dataList[id=39].content": {
+      "pl": "Fakt… do białego rana nawijała o wszystkim bez przerwy.",
+      "kr_sha256": "c704b4a327d2a0ae0f9154edccec98bac811695c2d881035d63e3a9dfbe9dbd0",
+      "en_sha256": "92e149f5c3c66de7fa669101203a478ba1ca11fd3df515559c55ed435fafb9ed"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wycofywały się zbyt karnie jak na zwykłą ucieczkę…",
+      "kr_sha256": "c0d9938958c9b8557697467a9042461f1e4954c48de4a29b3d3d56d0e5fa5e9e",
+      "en_sha256": "379b3d9e6bf078a806bd256aa64f8437f73a6fb821b27de121e0ffe68653bed1"
+    },
+    "dataList[id=40].content": {
+      "pl": "Hę? Aż tak daleko waćpannie Mayors nie opo…",
+      "kr_sha256": "97be80bcb750adadbcd0c660b93ebab3e5fa990404fa0bea94e0e342f640bf45",
+      "en_sha256": "1ffe8e2fc19f20008fa81fa73cf129608bc61bfa06047db1ce0088b314dc04b0"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ty! Chyba nie wypaplałaś jeszcze tajemnic firmy?",
+      "kr_sha256": "478f36881cfc599250f80e24c3034c7d629d77e008facb436a9eeda36f116fde",
+      "en_sha256": "e0b42d16dc64d678ef4270a866f5c56d9fb22416694c3dfb12562721734739e0"
+    },
+    "dataList[id=42].content": {
+      "pl": "A-ależ skąd! Jakżebym śmiała!",
+      "kr_sha256": "0a23be2616669b17d8d51c0cb1cffe27662330cf24e6294a5f1ea1fef8ad6cad",
+      "en_sha256": "326d9cd20d6c34c27dbb9ab4362d7e50cfcb1c19d8792a4cea807a612d2d7ed9"
+    },
+    "dataList[id=43].content": {
+      "pl": "Kiedy Don Quixote zbierała burę, Amiya, która wpatrywała się w morze, jakby wypatrywała Sea Terrorów, odwróciła się ku nam.",
+      "kr_sha256": "5e9010453ff87d96dd5371b19d130e9b43ce51f963ca81ba173e8779a809ca5b",
+      "en_sha256": "5c7227b8b680c8b8b0057ae066312cf1f33574faf5fa264667cb81d0ccf6d3b2"
+    },
+    "dataList[id=44].content": {
+      "pl": "A Seaborny… do której grupy należą?",
+      "kr_sha256": "ecb0a9229716d8721d83f4c661fb2b049975686e73c387b1cf69d5eb8fbe815e",
+      "en_sha256": "3f834869740a117e4fca50bd33984ce7654b0857fcd507ba0fbc8494357dc1e7"
+    },
+    "dataList[id=45].content": {
+      "pl": "Seaborny mają bardzo nikłe poczucie jaźni, więc chyba do żadnej.",
+      "kr_sha256": "879b2aae3c6db6b4fa536a6bcecaf36da4683ab9fef8054fdc291ea5e7789d96",
+      "en_sha256": "7987b8f289cf40aa03dc0522e0af05835d1887ac0f9dcb755e8eddaeea800f62"
+    },
+    "dataList[id=46].content": {
+      "pl": "Najpewniej… nauczyły się ludzkiego języka z samego instynktu, bo coś im podpowiadało, że to może pomóc przetrwać.",
+      "kr_sha256": "0e3f250d25809fe2a1a5456089667c0fab62e7c055897fb5d6f26e530c51794a",
+      "en_sha256": "c4cfa4011e25e5794ed0e82da9cd3be75b2e6dbc5f48d6bd8022ee4fc6fa0586"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Panna Mayors wielce dobrze zna się na Seabornach.",
+      "kr_sha256": "79f5e5d4ca8594167c5421a8542634e37923a4668d45719f9094be731c3e0a20",
+      "en_sha256": "f665072a58f1e6fb35d0e4d871166e9036107b09bf63c752a47125b210d53157"
+    },
+    "dataList[id=48].content": {
+      "pl": "Nie wygląda mi to na wiedzę zdobytą ze strachu o przetrwanie… Czy i panna Mayors czyni z Seabornów przedmiot wiary?",
+      "kr_sha256": "88dc12056bd72db686c83d63b10bcab158888d91b95a88aacffea1b3094501f8",
+      "en_sha256": "78fd7f3cf70819503ce4ab78bd0a65a507de72c425a6d4aab28f4ed509c54f99"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ja nie czczę Seabornów.",
+      "kr_sha256": "80c59a44a6d22d57ee3b1bbbb47b64167a6305421a3e281f6866a0c6db403cda",
+      "en_sha256": "c3968027f02a3d147015696353bf349e71c156d1b960ab73380d659e7c145009"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wyglądało to raczej na zaplanowany odwrót, przygotowanie do następnego razu.",
+      "kr_sha256": "dc7ba8652db98d7b3d7f7417cad6c5df1d0eefc68b81de01808351ba7bc15e05",
+      "en_sha256": "dab813aea9cea1c5414a9b9681fc596a114ed51ac725caab6c14d5a4b75a819b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Seaborny… mają tylko pragnienie przetrwania. Nie potrafią niczego pragnąć ani o niczym marzyć.",
+      "kr_sha256": "1f03c58999349def47ba97163e26a062431ffa63fe391f50fdd5ef0f4803f919",
+      "en_sha256": "e927186819a60b7131ac4214b93b4aa3a7af73d2c8369c5843e92a8a625b65d1"
+    },
+    "dataList[id=51].content": {
+      "pl": "Czyli… gdyby jednak umiały… to pani Mayors by tych potworów…",
+      "kr_sha256": "40df1b43272be73bfbe3eeb4b1383fd9e0d0bf9ec9138cce61ffac0eb819a77b",
+      "en_sha256": "7e34c677aa8699e1eb73bb59d86d7ad74437997071cdb159a75b940d70c93de3"
+    },
+    "dataList[id=52].content": {
+      "pl": "Kto wie.",
+      "kr_sha256": "3ab7c11fff60e780f9eca4b69300f9e070f2470e767c9c06d87ae9c8e27c6ac3",
+      "en_sha256": "2884a3ddbbdbe10ec00240befabed9a58f3a6d7fe0ec4a7c6563a1efb706979b"
+    },
+    "dataList[id=53].content": {
+      "pl": "…Doprawdy?",
+      "kr_sha256": "2f0fa55ab710a806658d3e685c5009745d40e1d2e6b8f448eb707616347b3637",
+      "en_sha256": "f9fedd1290ce6775ab2b1bed1a890a175acf088832efeb116a4d026f6f72dab0"
+    },
+    "dataList[id=54].content": {
+      "pl": "Skończone.",
+      "kr_sha256": "be21f5eb9e734310439ff9319834372a3a37669ea599b5d3d56591f9cf886a0d",
+      "en_sha256": "b391b22542221ddcd4d5209b5103c58c193c20f6b5a946b91418ace18828a170"
+    },
+    "dataList[id=55].content": {
+      "pl": "W trakcie rozmowy Faust, która ukończyła naprawę, zeszła na dół, uporządkowawszy narzędzia i materiały pożyczone z wioski.",
+      "kr_sha256": "22f3e33021b176114ba1b7868c2788d17fa197effabd578062a574072fc1eefc",
+      "en_sha256": "01ea1ba27a4c6d7413c85e9bf3692e3cc76fcba07be2706bd8e546ec8525ef22"
+    },
+    "dataList[id=56].content": {
+      "pl": "<Naprawa skończona, tak?>",
+      "kr_sha256": "61717de92f9e8039a181778023c450e1787dd4b01d58cf09dce1b8eab2ff37b1",
+      "en_sha256": "4ed9dc51564cfd213f6c9b100946987991b4740671e8941b7849abe475a92eda"
+    },
+    "dataList[id=57].content": {
+      "pl": "Tak. Statek może wypłynąć choćby zaraz.",
+      "kr_sha256": "97c8001175a4b82fce6dba2bcb361a04f7730b971b3a5efdacf9d75a4f9c7978",
+      "en_sha256": "984033391f7968bb0c5da65b0e8f11f9194c5b97f61e7207a4481e40b65b0229"
+    },
+    "dataList[id=58].content": {
+      "pl": "Czy ustalono godzinę wyjścia w morze? Chciałabym wypłynąć możliwie jak najszybciej…",
+      "kr_sha256": "d05524c0a42ca5f2c77b0fa6114d21cc19479c5e301a50c912173481e7e0511a",
+      "en_sha256": "a73ee5e027762915dab485c80e49c87ab1b54b8a29c8f46d42761a235ee7a95c"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nic konkretnego nie ustaliliśmy, ale… jeśli się pospieszymy, możemy ruszyć choćby dziś wieczorem.",
+      "kr_sha256": "6f0a0c5a19b515a4afb3e706c26df2d7bd466394eff2b5c25fb879bf3e598ee8",
+      "en_sha256": "18bd60d7ea95331647401dcb9790920f049f7ccc429aab62e37bb23a841c1e8b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nam nic nie jest… ale statek? Co ze statkiem, Fau?",
+      "kr_sha256": "3a40b3a0c04e9ef125f64f63bad343042774683f41a6300f79086ded0ba5552b",
+      "en_sha256": "0687b71e6856254216aee1dae4f1d6ab2fa26e848d312851794c821c4f12bce2"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tak szybko?",
+      "kr_sha256": "bd1a2969e945b13d12464c1073b9a0ccc50190782b8e2987cc3c0620a5d5c373",
+      "en_sha256": "6bfd72460ef34d5dc99bcec0fef403fd338d66e8c397d112afc9c6a4b088cf99"
+    },
+    "dataList[id=61].content": {
+      "pl": "Pewnie widzieliście… nie mamy za wiele rzeczy, które można by nazwać bagażem… ha, ha…",
+      "kr_sha256": "fa2fe428e2f64a729b5fb1f5c964ac8c57e430527591596de964134da9372c5e",
+      "en_sha256": "07443b3f8d625a06d46ee493a2618c169ae220b4ff47c0a2d184c9a57428f602"
+    },
+    "dataList[id=62].content": {
+      "pl": "A właściwie dokąd chcecie płynąć?",
+      "kr_sha256": "33cb73a576277b418f9d0166294e212f3ca7d1c2fdce99165b633adcff440b22",
+      "en_sha256": "a7983f28b77191dba09cfd84bcec1c973661a302f96b869b644aa02821151652"
+    },
+    "dataList[id=63].content": {
+      "pl": "<Musimy dotrzeć do czegoś, co się nazywa… wrota międzywymiarowe…>",
+      "kr_sha256": "466568cea8ca52909d4a84af5b0dcdfc46747e97e3c5fbaecae0a8660c5d4696",
+      "en_sha256": "77dba8b8cf799828ca8a1ce9a8895be3def010593d1e003fdcb70fa6a08bb12a"
+    },
+    "dataList[id=64].content": {
+      "pl": "Nocą widziałam z brzegu światło, które sączy się z wrót międzywymiarowych.",
+      "kr_sha256": "ffb3064718dc79881b28bb20dcb74ac6234d9c2c3ad680155160bcfe86e1e9bb",
+      "en_sha256": "3e50b912f77c6460e55df7d3f44f7ae387f1a3cb65a1a38b91c4c1e519bb8a64"
+    },
+    "dataList[id=65].content": {
+      "pl": "Czasem go nie widać, ale skoro przebija się przez mgłę, choćby słabo… wystarczy odpłynąć kawałek od brzegu, żeby bez trudu ustalić, skąd pada.",
+      "kr_sha256": "e48d361982eabe3d2cef84b72903605de129145faf5f338e8ef28612a11ee3ed",
+      "en_sha256": "cbc3dd85608f143c97c6335c851d89e2280d83dd43a28c6dae268669bce005c7"
+    },
+    "dataList[id=66].content": {
+      "pl": "Czyli… możemy wrócić jeszcze dziś?",
+      "kr_sha256": "8b72cf6c9f0043b6d92c9aab8502294cfc0f4655d6540f72420b23da881dd6dc",
+      "en_sha256": "44efc610e2c2f868e48f4ee80792a9d2c9d5f0311e573e2c181e2fc7dd281567"
+    },
+    "dataList[id=67].content": {
+      "pl": "Najpierw trzeba powiadomić wioskę.",
+      "kr_sha256": "fc19c7df8e35d71b7f1c84c1fcc2d32598433cd436b9cf4304f3cefa35b4c568",
+      "en_sha256": "c38a861d6a391da42b8dd931bb45333f392595c82e7ae809ec37346712ccf21c"
+    },
+    "dataList[id=68].content": {
+      "pl": "<Tak, wracajmy do wioski…>",
+      "kr_sha256": "c4398075a17fa5defdd0f4cefceebd73234a4f6acbb3293ea7dd9f1149470e90",
+      "en_sha256": "d68807c6cec73222a1c9c4ae7424904588be4c462f0f2f1b22c62487dfc0e924"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kadłub odniósł drobne uszkodzenia, ale… nie przeszkodzą w żegludze.",
+      "kr_sha256": "a2e9b681e5a0a3cea1d14075109a681cc56d18d5ae46dd060954519ca1d09a3a",
+      "en_sha256": "38851ed4b36045faf5a7845ddb9053e7a591c126181f1867f732a1a9c9e04c2e"
+    },
+    "dataList[id=7].content": {
+      "pl": "<Uff…>",
+      "kr_sha256": "254843e8631328c029b2fa7c1ab2f31d39535a55413380d79520ed2774dbbce6",
+      "en_sha256": "5df8cf07765648a3896f476578dc83db910e421cf9595eab07f13e5be2f7debe"
+    },
+    "dataList[id=8].content": {
+      "pl": "Tylko że… m-może mi się wydawało, ale…",
+      "kr_sha256": "5d0e3a83d6b04c03d03599bf65af81ef2071989d0d4eebe68f47c52774df50a0",
+      "en_sha256": "b36fe191831ee66ea4290fd939a5299e9f581ace6ad8d1f36dc8e9c5809f7c88"
+    },
+    "dataList[id=9].content": {
+      "pl": "Te potwory… pod koniec na pewno celowały w Kierownika…",
+      "kr_sha256": "a53953dc64393d1defc0b9766ff2737c2403107ac27a4082f4bf5cb6343b8686",
+      "en_sha256": "3fe2f3c2514d7c3829988041f62540bcbd2d6e6d6909618836c2a59214a17e04"
+    }
+  }
+}

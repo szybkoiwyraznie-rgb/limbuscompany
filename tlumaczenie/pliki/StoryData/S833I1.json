@@ -1,0 +1,149 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tyle blasku…",
+      "kr_sha256": "4e0d715b02cc33c4d9237d8ef6f579bf5f4cdcfe4710ebf0d6d049d77346651c",
+      "en_sha256": "a19e42d72cf82a6365191e32a11af6bfa8b69e573ac3cb5c3af416a91f73c44b"
+    },
+    "dataList[id=10].content": {
+      "pl": "Czyż Hongyuan wzniosłoby się tak wysoko, gdyby nie czcigodni Niebiańscy Starsi?",
+      "kr_sha256": "f09b7503e208ab8e874c2b5e4d227ccdb2253bc94d0d528d78b72cb50e988e0b",
+      "en_sha256": "71539622a474b862d60dbc289de2a90803e1ac399c7391447da3aafa4abbe15a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Inne miasta dawno by nas pożarły i rozebrały na części.",
+      "kr_sha256": "d16235fe0e541dba1dfd53743e0c4a0356426f792d966dfaa6d395c96fc22e27",
+      "en_sha256": "0348d8b4349ee1b9e55448e2e0cce13c2f20c975c7e1321e757faa540a73e83e"
+    },
+    "dataList[id=12].content": {
+      "pl": "Panie Hong Lu, mimo wszystko…",
+      "kr_sha256": "e85c00f22e7f4b97079239d40a65071191334fe3c66d53989e1c569c5077fbe7",
+      "en_sha256": "8ee88deac76e5e2812d459d2d376392fd4179595b426532c5be265792c9a0a3a"
+    },
+    "dataList[id=13].content": {
+      "pl": "nawet jeśli nie wszystkie widoki były kolorowe…",
+      "kr_sha256": "0bab88fb0c063c3de05c6374dab21f6c4f8ec44824b589b278da1bc6cd66d431",
+      "en_sha256": "8d157d1365cdb2ad43e9efe45331aacc1156af27f34afbced6cfee3e8126ba0e"
+    },
+    "dataList[id=14].content": {
+      "pl": "to, co pan czuł…",
+      "kr_sha256": "0c63e07f4eeda882ce96895a15198b2b88e4685b15b9e31f972bc7e4315ac71f",
+      "en_sha256": "7506325be54feb65ee593b4df9edfc8566341612110ecdceb1fadc866e46ca17"
+    },
+    "dataList[id=15].content": {
+      "pl": "no… przecież musiało tam być jakieś serce.",
+      "kr_sha256": "536a2dad13745526321eabca42f2e9012436bded0bd364025433c95663756b9b",
+      "en_sha256": "b9038fa2963a6fcdc640a4f5db567129eeee04e2eaef1282daf23be35f8db37c"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak sądzisz?",
+      "kr_sha256": "88f2494382d953cb5b9020b22834ee34c9fdcd08006cf52c5edc0a94c8056131",
+      "en_sha256": "ce641432f030c14906659e3a61fb6476b57701620422d29644038390282549ef"
+    },
+    "dataList[id=17].content": {
+      "pl": "Zgubiłem je bardzo dawno temu.",
+      "kr_sha256": "b7edf41a754512efe511365955b04ba4e472b9c35b8bc88500df3eda089560e1",
+      "en_sha256": "3bf2e4dfb5f5f8673215ac315bb4b69917298607056d41dbbd4157f8a98444ee"
+    },
+    "dataList[id=18].content": {
+      "pl": "To miejsce jest tak ogromne, że nawet szukać czegoś to beznadzieja.",
+      "kr_sha256": "9ea0a4a8ed187d5ca013b44edf0817c19240cd88e436a19715f1773bc29bc477",
+      "en_sha256": "0c22e7f2d7348e55f9c7f3584ca203f0312be99b40f58dae6fe483e7946829fa"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Nie.>",
+      "kr_sha256": "b9b2d12513dea33172c5f1fa754a52d90f3f4c71bdf335dd43a616c5b198b8da",
+      "en_sha256": "d4e99ea83bacdc238f95bf3fa04a4e3f54dddfcea623374ac717ff3856368415"
+    },
+    "dataList[id=1].content": {
+      "pl": "tyle barw…",
+      "kr_sha256": "93d89097b596eee35f2fe25d76c67ad000b2d8b26ff6d394025ddccc76137bb5",
+      "en_sha256": "c3c31140e0a56e40c10429a1f190b6f23d869f9243eb58c43daa737ae7949085"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Jeśli zechcesz szukać, na pewno znajdziesz.>",
+      "kr_sha256": "00c7f0e361a64664a5249fefe035bd43a4ef2b44f4df2df9a005aa6ae54c8f9f",
+      "en_sha256": "69385a0c4eeff84f201b3f2df7e1166eb64aec02fc78c403f258c47650377223"
+    },
+    "dataList[id=21].content": {
+      "pl": "<O ile tylko się zdecydujesz.>",
+      "kr_sha256": "3c640e5f3b3c27fccb1b391c126e87c49d6a9069d8d65bfc31d65b6c3226b114",
+      "en_sha256": "0ff6a452adf85f592d48e1e524c951ec2ae23338a98f720b1cd55d45499aa571"
+    },
+    "dataList[id=22].content": {
+      "pl": "Mój mały Baoyu. Czemuż wciąż nadstawiasz ucha na takie puste słowa?",
+      "kr_sha256": "e89fe75b490af016b6aaf4585e169cad0c94982df2275c58cf8bba48c0f7a927",
+      "en_sha256": "d32ea7fc0205c3025909b18ef3b147ea5d23e31306896c509167b42728333709"
+    },
+    "dataList[id=23].content": {
+      "pl": "Cóż twoje serce mogłoby zdziałać… wobec wielkiej woli Hongyuan…",
+      "kr_sha256": "b18e0fc14918bb90bacd4c06c73ef329734026b878ebf47e84e817742dee22c4",
+      "en_sha256": "3b99833ce5e45e34ec12a0efecaded5de25b661b2a2791722bd7a17bc097ea52"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ach… Niebiański Starszy… czy i Niebiański Starszy w moim sercu tak uważa…",
+      "kr_sha256": "4fdda5b1e2794f8d181def45230b9f17a2773ce7be644340447ea30b1043d0d9",
+      "en_sha256": "5c3d43c96de97f488f82ceea303e9e8645fec8aaff6da8248f4dfdf90f7b6875"
+    },
+    "dataList[id=25].content": {
+      "pl": "Niebiański Starszy to dostrzega! Moje życie, które składałam w ofierze Hongyuan…!",
+      "kr_sha256": "8611bd52919975e0c204e4a861fadb731ba903d6979be1091079543d1d56382d",
+      "en_sha256": "3d77d551606ec81a58281d9c70aec074312f3c0232e0470d35d6a855ef58b5d9"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ha, ha, ha, ha! Przemawia Niebiański Starszy w moim sercu!",
+      "kr_sha256": "8292790edb93c48d98857f9fec1c67627c10a25f96d8948896dbb6537e441f9b",
+      "en_sha256": "481ba4f169b539c414efdbb4d24f7a463f3835c78d456c181aacbd9a8e3366ce"
+    },
+    "dataList[id=28].content": {
+      "pl": "Że ja, wierna wielkiej woli Daguanyuan, wzniosę się wyżej…! Szlachetniej…!",
+      "kr_sha256": "32e5f3f009ab574d5a5ab2d6d039f8c40a8e56eb7500d76df3c9b496cd99ec66",
+      "en_sha256": "8ce25ff8d42ce912fe175442e6f2afaeb2f0a7cc7421bb34088110b2e1dd8171"
+    },
+    "dataList[id=29].content": {
+      "pl": "…i odrodzę się jako istota wieczna i nieśmiertelna!",
+      "kr_sha256": "b20d68ebffc294543868c9b2b3b8e5b96c1263cce681335d5d5698fefda45478",
+      "en_sha256": "f4ad581243cdd11879395591d9f0f25e698dc0678157806f627ab3e25045eb0a"
+    },
+    "dataList[id=2].content": {
+      "pl": "tyle uczuć widziałem.",
+      "kr_sha256": "f57e63601979f8d5f6ddca0c83bfc8bdde58e5102e5313410dd478b4f3f182d4",
+      "en_sha256": "1366617b897cb7410ed6f02acc0434d779ffbd8ef91f9c0e21c464960d789126"
+    },
+    "dataList[id=3].content": {
+      "pl": "Musiałem patrzeć na wszystko, więc mój wzrok nie zatrzymywał się już na niczym.",
+      "kr_sha256": "347e90a36e6a4044f7f1c85b8e6bcc2328dfd06167071afe3b002b34b5e3f4bc",
+      "en_sha256": "7fc7df1bbe9ce8c0bef1228dcdf8aaf6d42f43935f98afb2cf62e897981c5e31"
+    },
+    "dataList[id=4].content": {
+      "pl": "Dlatego świat, na który patrzę, to tylko bezsensowny, krzykliwy pejzaż barw w przypadkowym nieładzie.",
+      "kr_sha256": "296b7cffe6a7e4bb1f69fd8111c2972418579faf39f24f60a8c4a06dc6b79edc",
+      "en_sha256": "a5d5dddd50bb87ecee8c4f58e0b20e8c9357f6a55063a3b5fbe167d88682fa50"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czasem jednak się zastanawiałem…",
+      "kr_sha256": "914c171070c26169156cdfdcebf43a1e542d43c806ff34799298deab6771bae7",
+      "en_sha256": "4f4908f7246c3d91965cdd0fd3f878825f8e3de70b21366c65243767ea0c9328"
+    },
+    "dataList[id=6].content": {
+      "pl": "jak wygląda świat, na który patrzą inni.",
+      "kr_sha256": "fc79a78d1a892d0adf2840e14208304667a8c8b4bc2af14f3e1b58fcd7c96ac8",
+      "en_sha256": "32ed93606fcafd60c7625edbd582b73f122e1886224b2e52e0c2b230596f335e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Co takiego widzą ich oczy, że wśród tylu barw cieszą się i smucą z powodu małych, błahych rzeczy.",
+      "kr_sha256": "c4442a434276409151bc3f38b0c6a8bbeaaef82a2ef656a8d069fe2e07355c61",
+      "en_sha256": "24c800a641983a8a8cc30eb6c8f7dcdd47bda17d23e698d3c42be0b5ebea951c"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie trzeba się przyglądać, jak żyją jętki o krótkim żywocie.",
+      "kr_sha256": "9a2e1d32a604c240c274c1bd07b29bd170c1950befe23f18654e499126df57cb",
+      "en_sha256": "0387976998480b084d18aead35d99139927ae59601119440eeea7449c77a3c72"
+    },
+    "dataList[id=9].content": {
+      "pl": "Pędzą tylko za tym, co mają przed oczami, przyszłości nie widzą, więc nie dokonują niczego wielkiego i kończą swój krótki żywot.",
+      "kr_sha256": "720939df0693ec24a9bb70c36792ab9c79d4d0f12291cda761991fa27c58c4cb",
+      "en_sha256": "af65b70ae3c490d0e45c59253bbe830269333fc8b994320b661f716aecffe8a3"
+    }
+  }
+}

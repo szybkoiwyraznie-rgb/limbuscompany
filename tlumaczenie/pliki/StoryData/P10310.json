@@ -5,30 +5,1000 @@
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=100].content": {
+      "pl": "Instynkt krzyczy, by donieść o tym Ojcu, ale…",
+      "kr_sha256": "8401ea03c294ec8ba7f543afefe5320fbb14d9b216fc2320ee60aa833fae1337",
+      "en_sha256": "e85b175d969753b5449e8124c41d65eb832e44c93e80f384b6c83fa26ea2b9d2"
+    },
     "dataList[id=101].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=102].content": {
+      "pl": "widok konfesjonału, w którym szaleństwo nikogo by już nie zdziwiło, wwierca się we mnie udręką.",
+      "kr_sha256": "cae3bc1a3aed9a32bad13afcc6d41b0e7c2162fce280cc1b4e9ec1535a502534",
+      "en_sha256": "a9d6f96b8e40ba1c7412549b766f23d99708575e7c48a7744d0701a8afaf8339"
+    },
+    "dataList[id=103].content": {
+      "pl": "Gdy Proboszcz oszaleje, niepokój Rodziny będzie musiał dźwigać inny Krwiopijca.",
+      "kr_sha256": "f4f0ea84f2e379d6234b301c58e91103989842c54d9a7a104a2122d4b73768f1",
+      "en_sha256": "0199da8e4efe17a89f34fafe025923a735a576a725820bce8c44a744dff37c5a"
+    },
+    "dataList[id=104].content": {
+      "pl": "A i on wkrótce oszaleje.",
+      "kr_sha256": "1a0bc13b8dd5a6ccfcd4d8b00ebe473ff3db57042cf384a9b4a91b1668a482af",
+      "en_sha256": "d14a8c3fb126b6b5d10a4f744ab26778d3fdcdeb1777ccee8b8f2cedbe34b364"
+    },
+    "dataList[id=105].content": {
+      "pl": "I tak, jedno po drugim… gdy Rodzina straci rozum…",
+      "kr_sha256": "404cb220705d65b985ef228ad82b6dbf1dfd67099c5709c97cc4bc750d7a08eb",
+      "en_sha256": "d80298a104c1a5ac3bd3e8c5ece0a2932a3034f89d0939aeaa1ce18635ec8b0c"
+    },
+    "dataList[id=106].content": {
+      "pl": "czy znów będę musiała własnymi rękami grzebać ich i rozłupywać im głowy?",
+      "kr_sha256": "995ae393c641c9d925d37754b032f7b682b378b41adff1c55da6d0f91352edc6",
+      "en_sha256": "9d8f135ec1e3bd0032401fc682b2ee5b685b41e532f2a2876ab2f04f75ea833a"
+    },
+    "dataList[id=107].content": {
+      "pl": "Czy Ojciec… naprawdę pragnął tak okrutnej przyszłości?",
+      "kr_sha256": "c905bdcfc7bb3825a1fda845a92b2effb5ba98da75abdd0267f1d36671960812",
+      "en_sha256": "b708e12fb8cc1fd264d35ecc309164f5286d512c53e9b66ccf88f1826351f7d5"
+    },
+    "dataList[id=108].content": {
+      "pl": "Nie, to niemożliwe.",
+      "kr_sha256": "e90292945e51e5cc16fd5b729b0009612bc350f07f97965ebf854fe7f2b83b47",
+      "en_sha256": "94b8ec274e0a71c79aff9cc59d2e7ccdc587b69c57960c775e063241418e9d0f"
+    },
+    "dataList[id=109].content": {
+      "pl": "Ojciec się zmienił. Dał się omotać gadaniu tego przebiegłego rycerza i się zmienił.",
+      "kr_sha256": "488d6fffaa73bae3c2a0cdda2982ebcf769c7d5cecade228920097dc54df14e8",
+      "en_sha256": "6e443961df38bc5fe57c9d884c1b4c913f6e40a171173c1ddd6b7e1376c37699"
+    },
+    "dataList[id=10].content": {
+      "pl": "o czym Ojciec myśli?",
+      "kr_sha256": "c558864ebb37e92862a97252cdd1b9f130695b8629df9de55280d5f543e29b8f",
+      "en_sha256": "553cd52cb24b7dc978d9261d7c3528450203d53f203c8cbb662433149f07a0c4"
+    },
+    "dataList[id=110].content": {
+      "pl": "Rodzina, która tłumiła pragnienie i dzieliła z nim marzenie, już się rozsypała,",
+      "kr_sha256": "6963d482ffb8994704b5f11968f72ed9d87a8c4b9849a274a69dc78119316628",
+      "en_sha256": "d80ed863e51df53ef0f184b83654beee74fad200b74877bee4bb343e8e0b4664"
+    },
+    "dataList[id=111].content": {
+      "pl": "a on beztrosko oznajmia, że wyrusza na przygodę. Jego nieodpowiedzialność, jego głos - oto dowód.",
+      "kr_sha256": "ea9fa7467215cb545bb8a377ae4eb9afaba47afd879ed36a0f01f214214ab9bc",
+      "en_sha256": "feea8ef8f3155a288d682151142bd1ff121ded0ed885decd0145b0295dd6a8d2"
+    },
+    "dataList[id=112].content": {
+      "pl": "To wyrodność. Rzecz zakazana.",
+      "kr_sha256": "9de76e01c9ba75c5e72eacecfae74e853e52e2866098f16c602b414eb3ead3a4",
+      "en_sha256": "c363bf45add31803b41b3f9f153170653700c3d1497d1df9bc604a38ed7c19b8"
+    },
+    "dataList[id=113].content": {
+      "pl": "Ale… muszę z nią porozmawiać.",
+      "kr_sha256": "ff3295586f30c2f57ffd5fd3e8252436b0efe161fb1720d0cb5f8875e9980403",
+      "en_sha256": "7e52193f5eb1383de5cfb6092ac044ab89a476e35c1f0110fcec3ad05ae8442c"
+    },
+    "dataList[id=114].content": {
+      "pl": "Pani Rodion prowadzi właśnie ostatnią dzisiejszą paradę.",
+      "kr_sha256": "b33402f04c3b60df2b8beacad2e28fe01d6fea16ea1c213788f7838b49ade638",
+      "en_sha256": "b428e60d3bc4d929e2b938d69a1da8d7a2155fde462991dff4dae4573e80078d"
+    },
+    "dataList[id=115].content": {
+      "pl": "Wiem, dokąd iść, by uciszyć ten zamęt.",
+      "kr_sha256": "4810d4446e04401a46349ce49646d096a90dd4ef3de6e3e69da28d097479ca18",
+      "en_sha256": "a58fad368a8b9c2f22b8ac689a85e2e9235a6ad0c0557d9588d90d9702ee39c1"
+    },
+    "dataList[id=116].content": {
+      "pl": "Do Strefy Parady, gdzie jest moja jedyna siostra.",
+      "kr_sha256": "68f9e6f9bf92e959ca52de85f674893c9599aae46045bc27f076bca846d6d215",
+      "en_sha256": "0c85231cdcb285d53b72f74241b8cd762c8f11c674591f2d844648bd9633048e"
+    },
+    "dataList[id=117].content": {
+      "pl": "Te oczy… Już wszystko wiesz.",
+      "kr_sha256": "60427b89e8ad0573eb984efa118030eb924565e029634d98c34c83d1e9099dbb",
+      "en_sha256": "b59a896caf6ea697c5eb41fe059ecd58f41e812353b25a485a3373af9ddddee2"
+    },
+    "dataList[id=118].content": {
+      "pl": "A powiedział ci… pewnie Proboszcz.",
+      "kr_sha256": "3da4fcd1ba3b69faf167420a6931fca5408d37f5abde2d6fb4f977a77afc666a",
+      "en_sha256": "a9c7cecad4c6512c4e04086f2c908fe9168550ea0aebf07f00deccf2062d15a5"
+    },
+    "dataList[id=119].content": {
+      "pl": "Wspaniała parada.",
+      "kr_sha256": "258556fffdb4b1a9b560fb07d7d0f477ab20191a688def2f9d7d8fae527d0acd",
+      "en_sha256": "229ac6356e42a55356ed5cb9ec77c125ea3000ab8901840b86e713e03fc1b432"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czas obudzić się ze snu, Ojcze.",
+      "kr_sha256": "727facd9c1ca5e4e2e33ff918c6bd8bc279f58ec27275e7916d11af1be79eb69",
+      "en_sha256": "acfae199426c3070b5a1238e8e21074d4f9447352585b452c3059212974a6ae5"
+    },
+    "dataList[id=120].content": {
+      "pl": "W dole mnóstwo ludzi śmieje się i klaszcze.",
+      "kr_sha256": "cdd27fef9afd4c839c16d9622d206f8dc6200ec31a751661e3718d4e0098cafb",
+      "en_sha256": "b566ca5f3ce98cbe4222abe89fb19ea288fad42d5d86f57a4bb0ace09696caa8"
+    },
+    "dataList[id=121].content": {
+      "pl": "W ich oczach nie ma już strachu przed nami.",
+      "kr_sha256": "29feb33cd956dfb6f2af3d4f2d796ed6ef7d51103702a9737ded0304a5555a27",
+      "en_sha256": "e23a6855ac1ddb558196003d26e38a176865d5d1b87685134c210f528e4fa5f8"
+    },
+    "dataList[id=122].content": {
+      "pl": "Została chyba tylko naiwna życzliwość.",
+      "kr_sha256": "def4ae02b7e04054f3f1f63a2cbc0e11a8fab5b1faf0c7b5a8cb9bd60fd6e9b4",
+      "en_sha256": "a32d7cf6866530bed020c0dce1aea162cfdf7bc0e5a7b82d3baf2f339df5f359"
+    },
+    "dataList[id=123].content": {
+      "pl": "Nawet łowcy, którzy kiedyś pragnęli zabić choć jednego z nas więcej, dziś przymykają oczy i zostawiają nas w spokoju.",
+      "kr_sha256": "65dea296fbceb08a1df1a6e23b9ec92acab790d7ee7d67b5669769fb7fdde755",
+      "en_sha256": "ef9d08ad968ae2279acc7b4b4b15e1fcf216a02311cd45503966d5f0c26ac8ed"
+    },
+    "dataList[id=124].content": {
+      "pl": "Wydawało się, że jeśli tylko my się poświęcimy, ten szczęśliwy obraz będzie trwał wiecznie.",
+      "kr_sha256": "4375a94c425483d4bfed0ade1dd305163ac6a6a010903fd5a13b2cd2081c244b",
+      "en_sha256": "2098f18f4afbcccbb6fbc7498565177d1682400f507ca26425bad03433600137"
+    },
+    "dataList[id=125].content": {
+      "pl": "Tak, to szczęście, które się spełni, jeśli tylko my się poświęcimy.",
+      "kr_sha256": "b256e06888ade0482f5891a1a509bdd8ebc8d16bc044db64516a7c96b99aaf35",
+      "en_sha256": "563ad3b4e229baa3200112f86418627133564f4212d75e8a7fa4438b1ae1d94a"
+    },
+    "dataList[id=126].content": {
+      "pl": "Dziecinne marzenie Ojca… zyskuje uznanie.",
+      "kr_sha256": "c74557ce708912fef309eafc1a1db2d20e21dd30c16a5d7d2cf853c84b57cb8f",
+      "en_sha256": "c3f6cf631434c62505515f480eeef6ed02a4649d8ee25d5a733b7a5fd57a8635"
+    },
+    "dataList[id=127].content": {
+      "pl": "To marzenie, które dla nas jest tylko koszmarem.",
+      "kr_sha256": "7f692fbcb131b19b12d9b156a1db00a7e2f506c406d58526a7ebc20ebdd67537",
+      "en_sha256": "7e0df21fbfcacd3dae1aadb21cf6baf8827b9958ae7afef258728a78da2bebfe"
     },
     "dataList[id=128].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=129].content": {
+      "pl": "Haa… No tak, sama sobie jestem winna, że miałam nadzieję. Ty zawsze, gdy tylko Ojciec coś powie…",
+      "kr_sha256": "bc276cf3a3f1f88337c08fe106f18e4a61741bf3775f169d2b51c6d38828ece7",
+      "en_sha256": "0c0fa54efd2c9c3e5639d8f71fb363c382c82ab38446d5b95aee8306c84313b4"
+    },
+    "dataList[id=12].content": {
+      "pl": "Na te słowa Ojciec nie odpowiedział nic.",
+      "kr_sha256": "558b559c6a26b6f96c0a0efe0e25dc6d8b37036ab5b6c569bc55e6daeecd9cf6",
+      "en_sha256": "5982c1cfd411ef067d2afbdbe21a89003c3fbfb22efd4d240a823b545cfa44f0"
+    },
+    "dataList[id=130].content": {
+      "pl": "Rób, co chcesz.",
+      "kr_sha256": "ea7e7b11520a13099efa4dffbcdd03ad4106a6c4302164fc77c128ef01b4e07f",
+      "en_sha256": "4ad0faf80bcfc472f9147ed4a7db8c18bd5137d3f1ad47da37d7387496a87ff8"
+    },
+    "dataList[id=131].content": {
+      "pl": "Jaki sens ma szczęście beze mnie, bez nas?",
+      "kr_sha256": "f4c71e4f6e836f489b053d8928512eef1a5d9d448b624e0764e4558e9632cabc",
+      "en_sha256": "5951d8ce1551778a821ba4fbfb36573f966ecb94c4f924c43f41e6238d3b159e"
+    },
+    "dataList[id=132].content": {
+      "pl": "Chyba już znam odpowiedź.",
+      "kr_sha256": "4e37f15fd898206684736302db1887445a68b1cb5d7c03be7f7d33006f924508",
+      "en_sha256": "9463c13046be7a2e8f0afc24f4c5e1f833ff3a909133cf758dfda1e7fedfef1c"
+    },
+    "dataList[id=133].content": {
+      "pl": "Szczęście z ideału Ojca nic dla nas nie znaczy.",
+      "kr_sha256": "1a65ae64bc0275a8b1f387d692b4476f104347a1708effa35475314ee99850ec",
+      "en_sha256": "ae551752c563fe399cac1dd504ad9e5792cb9e2dade6f5e0647380ea92ec64ef"
+    },
+    "dataList[id=134].content": {
+      "pl": "Cóż to za chwała, podziwiać ludzkie szczęście ze stosu trupów oszalałej Rodziny?",
+      "kr_sha256": "f79926080e588807fe7b4d03676a3de1254806748ef90a8a05b09870f75ed946",
+      "en_sha256": "496c391b585d17943fbfecdaa627ca7545760995808ab56e9cb1ee124f5bdfdb"
+    },
+    "dataList[id=135].content": {
+      "pl": "Co?",
+      "kr_sha256": "ad515411f8355b6183c96154ec9514f8daa2a114beedbd128930008eb202d731",
+      "en_sha256": "a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d"
+    },
+    "dataList[id=136].content": {
+      "pl": "Przeprowadź ten plan.",
+      "kr_sha256": "8fc6da78505d8d65334eb9a3d1df8abc967c13a5580088d897c221b1ab7b2709",
+      "en_sha256": "1c7d666b78bcefc73d049df76b0e76f1751fb6b213871b5f7e4728ec9bf5d7cd"
+    },
+    "dataList[id=137].content": {
+      "pl": "Gdy padły te słowa, pełne przekonania, w zgasłych ze zmęczenia oczach siostry zapalił się dziwny blask.",
+      "kr_sha256": "7a087c112ecbd407f8e7b8393f4041ddc05dcd79dce4a6b6d5de2665b0a6a7a2",
+      "en_sha256": "f9abb06412ee4b78a5cc3eca00b795d2f145911b9502043c21e99601422e2542"
+    },
+    "dataList[id=138].content": {
+      "pl": "…Przecież to wyrodność. Myślałam, że raczej każesz mi przestać.",
+      "kr_sha256": "7d502c79bdcd8f3d22d74777cd86fa4afc55d33c55cb3e3d97fef0ce49f8e97a",
+      "en_sha256": "d760b4f6d97aa530df410acc60f54a501958dbcfeae4812cc3c6058ecaa9ce41"
+    },
+    "dataList[id=139].content": {
+      "pl": "To Ojciec pierwszy nas porzucił.",
+      "kr_sha256": "b0ec4f69f0b42c62e6214c42bf79d32bdf7fde53ee4650b4c2b86af57558c92e",
+      "en_sha256": "7f8c1604c6f9b20cdc4fc98e29ffa0c61210ed6e86dedc1814bf2f093be3220e"
+    },
+    "dataList[id=13].content": {
+      "pl": "Czy zamilkł z gniewu na nas?",
+      "kr_sha256": "ee9f20a1eb581c7c1c4521f0f1cc9c98b4d66b7de68b6949ae66ebc66022d6ee",
+      "en_sha256": "fc67ea2788983b0910245caa84d029d5b87ec868009cb75968eb1f724b2db820"
+    },
+    "dataList[id=140].content": {
+      "pl": "A ten plan…",
+      "kr_sha256": "b07457c32a39cf8ea42d53f541080231e146cb99f2fb420120e8c44b374b590c",
+      "en_sha256": "7885e91c36a69f1d226935a4902c5c7df677a8490e48e3be7958b4cdf0d0b3ee"
+    },
+    "dataList[id=141].content": {
+      "pl": "…wymyśliłaś ty, która opiekowałaś się Rodziną, kiedy Ojciec pogrążał się w urojeniach.",
+      "kr_sha256": "f43e9984fe1c93bb0e1eee846b5035b1a55ec6ba05a1fa0e51fe10fadd1e6452",
+      "en_sha256": "c768f2879cb2a4df860a665005dcb26e06ef8b5eb97c9d3aadf66d311d7f5fac"
+    },
     "dataList[id=142].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=143].content": {
+      "pl": "Na razie zarządzanie Rodziną biorę na siebie, a ty skup się na planie.",
+      "kr_sha256": "01f84566c56745b770e54ff2127e76c96aa6fc2704e27d0cdf1df47a21116bef",
+      "en_sha256": "a7ed29dd0de585d66695b2b29049cb8fa7c83ba0a84d706c21d31ffb0113b17c"
+    },
+    "dataList[id=144].content": {
+      "pl": "Myślałam, że wciąż… nic cię nie obchodzi, cokolwiek dzieje się przed twoimi oczami.",
+      "kr_sha256": "b34fd31818e6ab48df71feb13afc97ab925b2b462356be9272a0eafb61a746a4",
+      "en_sha256": "b216d2e0a3ba0914deebaa75b8dbd00145e01b5d454e13fde771f1700830803a"
+    },
+    "dataList[id=145].content": {
+      "pl": "Tym razem… nawet mi się podobasz.",
+      "kr_sha256": "730651d529ad6ca4464d19bded2901a7cc09ca4f7b22cda6cbce327debefa68b",
+      "en_sha256": "1c84205c85a24da92a72d2e1b2677047464e4b88281acd7499ff9229bd6254ac"
+    },
+    "dataList[id=146].content": {
+      "pl": "O plan zapytaj Balwierza. Szczegóły to jej robota.",
+      "kr_sha256": "a5624b8b964f5fdfa833a680a191282925ec0aca201617a4c0228fa361dabaa0",
+      "en_sha256": "d612ffbc7d7dfbe83c5ac1b87da570265b050df94041a36869d3b8bd72ae9757"
+    },
+    "dataList[id=147].content": {
+      "pl": "Nie, lepiej pójdę z tobą. Rozmowa we dwie… nie, tobie też tak będzie łatwiej, prawda?",
+      "kr_sha256": "457e4e193821d69e2129941a00949f1e6a5f698fb712b3a39214dd24e8406737",
+      "en_sha256": "e982fe0cff51e875e010d554a22174fd3fa91488e214908e034a919a64726d36"
+    },
+    "dataList[id=148].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "bf95067d41a3bf9bcfa7375816ef3b0b91fb0bb46cf8696e23866f0e96b33e71",
+      "en_sha256": "4a623ff1e6d49d6d225c6e949b95091a833d1c1b1935501e9267909f04dd2132"
+    },
+    "dataList[id=149].content": {
+      "pl": "Sancho też przystępuje do planu.",
+      "kr_sha256": "dddc3b6081696288b6a3643bb3e5427055fed0c2378614cf88b223c83d75180e",
+      "en_sha256": "41656853997be11ccf93d8dc174366bf22bf03e381318462bed5a933b231f677"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nie, nie o to chodziło.",
+      "kr_sha256": "27be5fb7e3e0f2247eefb0bf4f08b9a3d6a417268a31036a7a3fc5097a798092",
+      "en_sha256": "d04781eadbe78d2127f7c091e6b8dc6f0840c95042c041571e2e71576e9d0cd4"
+    },
+    "dataList[id=150].content": {
+      "pl": "Pani Sancho… również?",
+      "kr_sha256": "948352a4cb0edb833f3234b5dd999e61ae87624a58d84de5d27f7428403563cd",
+      "en_sha256": "323cfbb738987efdbd90024506c1a495e710601f9f8420f97c6338d6ad572784"
+    },
+    "dataList[id=151].content": {
+      "pl": "Hm. Doskonale. Dzięki temu plan będzie jeszcze lepiej dopracowany.",
+      "kr_sha256": "ebe98e64720467a7d103589468bcbabac08b0a4950090ee62875c7fb323d639b",
+      "en_sha256": "acd9e01e87dad5d0f4a654a947b9144a52ce34c61f6bb0d11fd98d143cfea9b9"
+    },
+    "dataList[id=152].content": {
+      "pl": "Nie przewidziałam, że pani poprze plan…",
+      "kr_sha256": "14d94bb5ac3557ef704cc53fee30afaba91ed736cb38e0fcc9c3e641ec4238dc",
+      "en_sha256": "e47cffc265101925f980c60c3c27a89c49829c325855e48158d5c866aef7bca7"
+    },
+    "dataList[id=153].content": {
+      "pl": "Udaje, że nic jej do nas… ale chyba w rzeczywistości dość uważnie przyglądała się Rodzinie.",
+      "kr_sha256": "5c3976cbc805782db2fae4aeb21db8eb7d49422636a91b5cc9a057aa77b3655d",
+      "en_sha256": "401117896815dc1b7ee41b2085c40deba0ecf01a311a0e4ce1af3a88e0c749fb"
+    },
+    "dataList[id=154].content": {
+      "pl": "Doskonałą suknią, którą uszyłam, też się pani nie zainteresowała, ale możliwe, że w rzeczywistości przyglądała się jej pani uważnie.",
+      "kr_sha256": "e9aa6c7b36466b54aa9b04c6a72cbb810c35539abe6a7b653dae6dea3bf1a34c",
+      "en_sha256": "13ea92e5cf9c3c6f02f34f2c188efea95a7170403c68544545dbaf7ff3af6af0"
+    },
+    "dataList[id=155].content": {
+      "pl": "To…",
+      "kr_sha256": "cef635a32c13a24926971986165c309301257093846a9ec26397a80680611bf9",
+      "en_sha256": "0d443759dcde4f018974b282d2279e257a49305baef41148fbd497e514b9f5b1"
+    },
+    "dataList[id=156].content": {
+      "pl": "…Żart. Milczała pani, odkąd tu weszła, więc tak tylko rzuciłam. Proszę się nie przejmować.",
+      "kr_sha256": "25b72118eb2d8866000cedad3a1d25bc5e9a488082a477ce68f7dbc4d9bd0b49",
+      "en_sha256": "771d191ffe64dd2fee6598e6fa844a0e0db0a1c1344b88be1d1f99a8ed4f020f"
+    },
+    "dataList[id=157].content": {
+      "pl": "Twoją suknię… przymierzę innym razem. Najpierw posłucham szczegółów tego planu.",
+      "kr_sha256": "2df589abab20922483cb269c296e336a26df12cb294df05c8b0c0be7e1f8190b",
+      "en_sha256": "342fcd747e08d4f524c77444878a63be8dc229f7b0cff6db694a04a6ae428ae5"
     },
     "dataList[id=158].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=159].content": {
+      "pl": "Włożymy Ojcu na głowę hełm Mambryna.",
+      "kr_sha256": "ebaa405750d281ea9fd32c318ca16c4a542641464d748910561da42ae9739c11",
+      "en_sha256": "9b01ae225c75a109bf1a765165fd7e207e5c6cc2dc30fc41983e477c57b269d4"
+    },
+    "dataList[id=15].content": {
+      "pl": "Po prostu… jakby uważał, że nie ma prawa wydusić choćby słowa na swoją obronę,",
+      "kr_sha256": "69a6c4f1069e3ecda33d1aadb2d8d9113149a8d4ea79eb70d6775a74f92e3007",
+      "en_sha256": "764c14bdfc9e6cd1b7e705fec9ac6c8cd0d64811da41bd1826ae453c67df66bb"
+    },
+    "dataList[id=160].content": {
+      "pl": "Wiem o nim od tego handlarzyny reliktami, który ciągle naciągał Ojca.",
+      "kr_sha256": "4213cea30be306004f833466b4af82e2159868a72aa618e534a2f4a887581dd3",
+      "en_sha256": "d16595423a5db54fda058c5a85082818702b678b8f114d585828d2bdc8d1326c"
+    },
+    "dataList[id=161].content": {
+      "pl": "To Relikt, przez który patrzący widzi w noszącym hełm kogoś równego sobie.",
+      "kr_sha256": "a9a1b9ddd4329724a2290ecfe11a8f794e3e3434fc7432ae8aad6be393892a83",
+      "en_sha256": "a4347f41fa483338fc6f0b66c0bfc907839e3c9ae637eb7654a9742e7966e8c5"
+    },
+    "dataList[id=162].content": {
+      "pl": "Widzi równego sobie… Czyli może zatrzeć tę… rzecz zakazaną, że nie wolno skrzywdzić wyższego krewniaka… tę odrazę?",
+      "kr_sha256": "f79d02330d71233448e22067351aad333a729e2737bd12d585b7c551f677b8ac",
+      "en_sha256": "a8e41c0137d5597077e0f5cf26bc1a663d59150116397942776865e72f3b2874"
+    },
+    "dataList[id=163].content": {
+      "pl": "Właśnie tak. Ja widziałabym w noszącym hełm Krwiopijcę Trzeciego krewniaka, a pani Sancho i pani Rodion - Drugiego krewniaka.",
+      "kr_sha256": "41ffef141941bafca663f1596d294528a8f21f9905ca69a12743bbc1d6cc7858",
+      "en_sha256": "184aa4eb32cd42f6fd9325793847877a776ed0fffbf5c210531262d679f5e0a9"
+    },
+    "dataList[id=164].content": {
+      "pl": "Na ludzi działa to podobno podobnie. Król widzi w noszącym hełm króla, a rycerz - rycerza.",
+      "kr_sha256": "40abbeacbf4c340f9d0beb111c8195bf3da849d6f32fe31f0f0d2ab43ef84e1e",
+      "en_sha256": "e8f7a10c951d00d04c7bb57f241b9b0ff36f31966af15c195942a7ebbc69ce46"
+    },
+    "dataList[id=165].content": {
+      "pl": "Plan był staranniejszy, niż sądziłam, ale nie bez skazy.",
+      "kr_sha256": "8d28187b2daee45c1ad59d2f637878864cb79c0b57c6dc73c2ef260eeda31b92",
+      "en_sha256": "cfeef6c9c083c34a6dc8d47a6c1253027d52626c408ef7329b0b73b227ef0719"
+    },
+    "dataList[id=166].content": {
+      "pl": "Choć Ojciec stworzył Rosynanta, jego moc wciąż będzie ogromna.",
+      "kr_sha256": "a093566f415c9015439eb078d5d69d8a7807f45eb85db513c2c4b0fb9c20efd2",
+      "en_sha256": "f1ae1c1650506f7847a7453b4851f44fa7422202ea6e3dd68f5ca8b553585908"
+    },
+    "dataList[id=167].content": {
+      "pl": "A nawet w masce - skoro wiadomo, że to Ojciec - część Rodziny się zawaha.",
+      "kr_sha256": "2a41e4517dec0e935b6b4c70877c40be56069c9f39a5c338b5321113c315a2d6",
+      "en_sha256": "6e52da8cb3ae242040d40386fddd5a3d98c9e79ca3fac84f0c309ef20d8feb00"
+    },
+    "dataList[id=168].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=169].content": {
+      "pl": "Tak. To najlepsze, co mamy.",
+      "kr_sha256": "65acf673afce6981f16c96ecb59b82c219dd4f5b378ec1f7bc12efbb47d28034",
+      "en_sha256": "8c9b2df22834f607c006a3b5fbba22da06ad5b3de7a036e12936a64c71ed35df"
+    },
+    "dataList[id=16].content": {
+      "pl": "przybity kołkiem zwiesił głowę jak skazaniec.",
+      "kr_sha256": "4c2e586c09f73850735d27e4f354098da76f950b578aa1773535c50eda1a5c1b",
+      "en_sha256": "48f17488fe46bcabf1aa0da2c9084f1da75a5e28e1b2173347f7547d795d8525"
+    },
+    "dataList[id=170].content": {
+      "pl": "Jeśli chcemy zsiąść z koszmaru, który nigdy się nie zatrzyma…",
+      "kr_sha256": "f67744b7d7a45e09c65cfc0d4564aaae4b3dd5e3977e5564b0399cd59f4a5297",
+      "en_sha256": "e6aaa9c699c47ba4a0fc3d17ab053463e2eb9a8dbf51fcfc3dde15258a7a1bf0"
+    },
+    "dataList[id=171].content": {
+      "pl": "jedyny sposób to zrzucić z siodła snu Ojca, który galopuje na samym przedzie.",
+      "kr_sha256": "332cc4b57d62243bc5351fac96ee5344341199c3409a3047e6d1136818208543",
+      "en_sha256": "42fd9bf2b0311634b4a3c822b11c9f5cfcc3c6a8f0bd71e2a8e761f517798e19"
+    },
+    "dataList[id=172].content": {
+      "pl": "…Dlatego i my porzuciliśmy Ojca.",
+      "kr_sha256": "8f824287e4a4afcf0e6454722a28bf58e4d3c8bebc853c34f612b227752a4fd5",
+      "en_sha256": "ca64e98db60f2a04738bbd68205ee26ec5ae9b5af4b60ff4198777863aafe16d"
+    },
+    "dataList[id=173].content": {
+      "pl": "Bo cała Rodzina, na widoku i z dala od oczu, cierpiała, dławiąc się instynktem.",
+      "kr_sha256": "d1fc774a1db0bf5e2bb4025a66a044e571479bd5d10f80356d01be25d0f982af",
+      "en_sha256": "aff38c085b03383a10f09995fb5817849d46de14977cbaf375bea4320789f65c"
+    },
+    "dataList[id=174].content": {
+      "pl": "Jak Ojciec odrzucił nasze szczęście, tak my odrzucimy jego ideał.",
+      "kr_sha256": "2d962442087f17e70aa2d80c4419b38ca45fdbac946c2783a6e4b5af900b8f23",
+      "en_sha256": "cddeafab317cb1f3141582accc251fe4e8c9d686d7d6bca58e344dabafa8efe9"
+    },
+    "dataList[id=175].content": {
+      "pl": "Będziemy łaknąć krwi, krzywdzić ludzi!",
+      "kr_sha256": "ff202843888fdff53daecf19f9700a6236838f77b2ce5ffd2f8ebd77d51057a0",
+      "en_sha256": "1bfde697085024550d097525f514b7c4a3dcfa45a9f9749285a8f4d719854377"
+    },
+    "dataList[id=176].content": {
+      "pl": "…A tego rycerza, który Ojca zgubił, odnajdziemy i rozszarpiemy na strzępy.",
+      "kr_sha256": "b3c6d6f59ce888cff23659fe6a37830f61da160ee0911e532576bcc393036f8d",
+      "en_sha256": "47cff3abd2e88bbf22b58800d249f1b376903f12c0cdc065cf9e3983ddbe4e48"
+    },
+    "dataList[id=177].content": {
+      "pl": "Czy do końca nie umie się wyzbyć przywiązania do snu?",
+      "kr_sha256": "f1185564cda378ce6c4fd1531b20c180a213acec2acdc03b141dfd37270ae274",
+      "en_sha256": "40a5750db15c3151dba21f20c742add44a531354e9c9fa97fd123dfce158374c"
+    },
+    "dataList[id=178].content": {
+      "pl": "Czy też ma nam za złe, że zniszczyliśmy współistnienie, i chce nas ukarać?",
+      "kr_sha256": "74544c8f0348325b028d9c389670cf9bb770a3b5cddeee4e2b361d1f15e686b6",
+      "en_sha256": "9954f496feef4b3bca23c66ffaf29508956578d1e3e3b423d84ad80ee13a5466"
+    },
+    "dataList[id=179].content": {
+      "pl": "Choć zwiesił głowę z poczucia winy, że odwrócił się od Rodziny, jakby sen wcale się nie skończył,",
+      "kr_sha256": "ebdd0fc625ce32fa9e3047f540947b5929bb72250b666a64a600f03f83bcc08a",
+      "en_sha256": "4ccb0007a89a42bfe82517047f8a4e53a456c55d681e7f7f960c86908ca7940c"
+    },
+    "dataList[id=17].content": {
+      "pl": "Co nas do tego doprowadziło?",
+      "kr_sha256": "5e2b6f741ad9c645104b736d56904f2dbca378bb7c781596b6b10f6451c597b1",
+      "en_sha256": "8cf4fa7e3d89b7808a7452e24d693fd2ca26aa30824cce4b29503bda266f8b5c"
+    },
+    "dataList[id=180].content": {
+      "pl": "Ojciec wyciągnął ku nam bezwładnie zwisającą rękę.",
+      "kr_sha256": "deef9e412214a19c0ca4160b3956cfb5919be5fd5926e088dd887ed8a683e61c",
+      "en_sha256": "405fb190b8d80970efd74cb83611698a5ce31aea13c0e5aed926e53bb9bde2e9"
+    },
+    "dataList[id=181].content": {
+      "pl": "…",
+      "kr_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=182].content": {
+      "pl": "Ogarnął mnie niepokój.",
+      "kr_sha256": "ff979d61e84a10fb2ecc49e3f60b830b87b98302e8a0514189e242c8312043ee",
+      "en_sha256": "70185467d632943328df4536c928c0091b37aaf1bc4aa39a4d6044231bbf216f"
+    },
+    "dataList[id=183].content": {
+      "pl": "Przygotowaliśmy się najlepiej, jak się dało, ale jeśli Ojciec naprawdę zechce zabić Rodzinę…",
+      "kr_sha256": "f7c75efcd8cda2e4ded9442cef2ae90d65ce881ef4b701c0c1d74d6fa6a55c73",
+      "en_sha256": "7581ecc7ad5bb67c57f9a1c2217a3dda9e0d8409fb5e53a76d61b8ea1e5d84fd"
+    },
+    "dataList[id=184].content": {
+      "pl": "nawet za cenę życia najwyżej pociągniemy go za sobą w śmierć.",
+      "kr_sha256": "988b7fafc929ed8132f880f1ea7a9273066a4b7b0df68978264e14567e215be0",
+      "en_sha256": "e314d0f115ffe7bc1e7ec8c52fae31c88f490bd4dbbd75988c85f168ce4a19d5"
+    },
+    "dataList[id=185].content": {
+      "pl": "A jednak, czemu…",
+      "kr_sha256": "fff45a38199e173d14562103e6f9900e9e540e78340e86d0c1355a89ce14cba0",
+      "en_sha256": "dbeee311da463d62316b12442ef1e1dbc04f57ee03fee14ed81a6057c732e27a"
+    },
+    "dataList[id=186].content": {
+      "pl": "w jego lekko drżącej dłoni widać wahanie, którego nie sposób ukryć…",
+      "kr_sha256": "c997f2d3a9a488f3585fd6e1c6fca5138ac6e599d1545003727c42ee68622fc5",
+      "en_sha256": "ae811615fcc995ab6c6e3178c64c142a5702e3db7db8eee99d6a40cc23eea9ac"
+    },
+    "dataList[id=187].content": {
+      "pl": "Powstrzymałam Rodzinę, która w panice zaczęła tworzyć broń.",
+      "kr_sha256": "51431b5607ceeed4c66e6b92179c0e9c840af3753da32f4737caa863f6ce46c8",
+      "en_sha256": "e35407830a8df055768e39dd8a9e1ad9058fbccf5904d9da0795331e57a48ea7"
+    },
+    "dataList[id=188].content": {
+      "pl": "On nie chce walczyć. To…",
+      "kr_sha256": "db13aafc1f564faf43c14fbd320fc97c36499e80c13e4f496547b3f6c3d0bcf1",
+      "en_sha256": "a8e989efb48012b50c1567618b88275a2a129e560352cef2026a15628bd0436a"
+    },
+    "dataList[id=189].content": {
+      "pl": "Na gest Ojca niebo przesłania olbrzymi cień.",
+      "kr_sha256": "bb6e1702a7e72fd971c8563385599d109a5306c715276809a455abcb207482d2",
+      "en_sha256": "3731ca52834b2a1e5ad2f87953b8666d892f4c47107a58ba2673ba782cf67799"
+    },
+    "dataList[id=18].content": {
+      "pl": "Od czego to wszystko zaczęło się psuć?",
+      "kr_sha256": "fe46355ede3b4c29d634f2d948d454a531cc6f573d97dfc25fa62708a6ccd6eb",
+      "en_sha256": "c4ce064c27c511a2e863126e4b657cf3e2bbd057f145d37d47e065e074dbf4db"
+    },
+    "dataList[id=190].content": {
+      "pl": "La Manchaland powoli się zamyka.",
+      "kr_sha256": "b2967ad4e9288fa0a974e8e72c29becb33c551b7597c9bd93b87e63aa56c19e3",
+      "en_sha256": "08499aa3e88a48a824179de950b2dac70160bd77ff19cfecad0837f70867f55c"
+    },
+    "dataList[id=191].content": {
+      "pl": "C-czy Ojciec chce teraz zamknąć La Manchaland? Żebyśmy nie mogli wyjść?",
+      "kr_sha256": "6f7cb1c3fbe5a77fd42492a6f9c1cf851f12c2d667d7579550c0fd0f5cc64497",
+      "en_sha256": "653db990ae323db55b6be16d5258cb9a47de67b6396b9054a9b660a24eaae3e5"
+    },
+    "dataList[id=192].content": {
+      "pl": "Nadchodzi kara, na którą zasłużyliśmy.",
+      "kr_sha256": "f017e167e989dad89c7d60a6a2dc71e091932c9f65029d10ba61b5701a48290b",
+      "en_sha256": "62e70115cc71bda3b611c05bc87b7e2dac63f6d903c8451e0074faa7d0a64d89"
+    },
+    "dataList[id=193].content": {
+      "pl": "…Spokojnie, wszyscy. Będzie dobrze. Jakoś tak czuję.",
+      "kr_sha256": "97d50e47a585f726072508d84adabeb9e8dff2f1eb3053a96ef58ed367a96fbc",
+      "en_sha256": "039d862f16288358f07957b5e726a8aa68ff64bc085635664893477426d92c5f"
+    },
+    "dataList[id=194].content": {
+      "pl": "Patrząc na wylęknioną Rodzinę i siostrę, która posyła mi dziwne spojrzenie, wbiłam włócznię głębiej.",
+      "kr_sha256": "7f43fb50c368b4113f801e831965127345269111a34715fa44bbe4143e97d704",
+      "en_sha256": "769c7b2a6fee6be4bb332e6a551a95377ca61b42b1a107b259375bef1e8615a3"
+    },
+    "dataList[id=195].content": {
+      "pl": "To prawda, że oni - i ja - popełniliśmy grzech wyrodności.",
+      "kr_sha256": "39dbb11663574ab0c6af553a59fa119b98fd1c522b2d914d7b8d6bee0b37e6d3",
+      "en_sha256": "de1c0b7802ea53c08cb554a06897201e10b1561f12faea4d3fe4cfccb4f868f0"
+    },
+    "dataList[id=196].content": {
+      "pl": "Ale… żeby Rodzina znów cierpiała, uwięziona w La Manchalandzie…",
+      "kr_sha256": "a4c012dc07c60d4ac9fbe7c55c5073d3d436dda57d6d3d4bceeb6ec3def24d54",
+      "en_sha256": "207ca0ceb1bd5b600d557b8f230bea93e80e7ffcf63635fa64e12031841c7ce2"
+    },
+    "dataList[id=197].content": {
+      "pl": "Niech Ojciec przestanie.",
+      "kr_sha256": "8ac23cb79f7a005d1d4ea901adb45c813223a82b5ed1a24d5fb272a690d32318",
+      "en_sha256": "2e8d0cfab0b8ffe7aaa47090c7749b891814a121c45bcbb79364a43f0138f92e"
+    },
+    "dataList[id=198].content": {
+      "pl": "Jeśli Ojciec kochał nas tak, jak my kochaliśmy jego…",
+      "kr_sha256": "573b378ab16581f0c957da37e167b1a5ae3ae3eac33ac9caff3eb1aaf17044d5",
+      "en_sha256": "a667d3015d511be7b018cf2c99d65258f36c555043fb105e39772678df86222f"
+    },
+    "dataList[id=199].content": {
+      "pl": "niech, błagam, nic nie robi.",
+      "kr_sha256": "084b0486106517dd4098c4c5e93c6bea3436acddb882e93e8c47575732517872",
+      "en_sha256": "a88a557eff01c20097b771f4320b39150c6399dbe2ef6791689b2d9bc6a320f8"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nie ma nikogo, kto nie znałby odpowiedzi.",
+      "kr_sha256": "7e4aac88df1aa31b032dbdc140f8b9882316cc4d885ce9b824b9ae22104c837c",
+      "en_sha256": "c92c85e6852b7a5e53ae76b2b8ee5ed65119b51928dc680bc7ec575e939e71e6"
+    },
+    "dataList[id=1].content": {
+      "pl": "O czym Ojciec teraz myśli?",
+      "kr_sha256": "90ee595cc5bc4041c9fd03bacb601773aae07a987818c801fb22a2ea2a1a9f00",
+      "en_sha256": "ae812248206961f1133eb1b5bf396b5f768f0bbf6848481641cb13681f02f66c"
+    },
+    "dataList[id=200].content": {
+      "pl": "Bo to ostatni obowiązek, który Ojciec musi udźwignąć jako Ojciec.",
+      "kr_sha256": "9eeeabc4ce51a8e536c05319e461b30c0cb52c3bf20a20230d0570ee69dddfbe",
+      "en_sha256": "3822e3cb9394fadf49eb45cdb6c81b291deadce22364cd281627150cd7894226"
+    },
+    "dataList[id=201].content": {
+      "pl": "Zapadający cień blednie, jakby się wahał.",
+      "kr_sha256": "c21b919103b252ff438f48812f58acb5284e8b50342b1c864bded70d43aed8c6",
+      "en_sha256": "c6fd702f5e19875ec5bff6e71f2faff42f46e84f3cc683aece26413630e5dea3"
+    },
+    "dataList[id=202].content": {
+      "pl": "Jakby mówił, że jedno się nie zmieniło: że nas kochał.",
+      "kr_sha256": "2b243eda53c0625b62fa96235ce7717f703dccd6417d577ddf97e22b16d828da",
+      "en_sha256": "7b6d16616c8ffd89b9bae34bf890a860c3437809c600129c235a6ad517914efa"
+    },
+    "dataList[id=203].content": {
+      "pl": "Ręka Ojca, wyciągnięta ku nam, powoli opada.",
+      "kr_sha256": "6bc0eb4f681596e75ada2734a03d20429b98944c711cd517f91d3b04aa44a5d3",
+      "en_sha256": "01cc3bc459d27d2533f0c34ef42382f189bb8293ff5761cf2e1c6eb9612811c3"
+    },
+    "dataList[id=204].content": {
+      "pl": "Kątem oka widziałam, że Rodzina płacze.",
+      "kr_sha256": "daab8d3dc5727fbd6032bbb5eceadfca7197b63614bcc77d88c42a729f443f09",
+      "en_sha256": "a2a8b2f08249125ed1bb1ce437f0f9151168311e80e393d9b24aba5241362f1c"
+    },
+    "dataList[id=205].content": {
+      "pl": "Z ulgi, że plan się powiódł, i z lęku przed życiem bez Ojca.",
+      "kr_sha256": "966fa800402e420a7ac0b3690b7e7ae21adcd56780445a65e8bde999eb33be36",
+      "en_sha256": "d83cc7203c16e615d8f6b326b3f9396132017e3658b501229fe5a867a10f4b6c"
+    },
+    "dataList[id=206].content": {
+      "pl": "Tak. Ktoś musi ich teraz poprowadzić.",
+      "kr_sha256": "a8af7e40c5fd086be2b02d35686dade968f84355a8a0475120e7c3e4456d6604",
+      "en_sha256": "c207ce4f6c2d48901facd56a02baf415b4a19f27abc1316bf21d83055c18cf64"
+    },
+    "dataList[id=207].content": {
+      "pl": "Spada na mnie ciężki, nabrzmiały obowiązek utkany z krwi.",
+      "kr_sha256": "160e4cb3bd2d6ce8b89b8300a870b6a8d1f34438f2931acef5ec196b7a5210ae",
+      "en_sha256": "8711f14d622f31378acd199932d6214421a64c7a053b4cc7c45e21216c6b9c7b"
+    },
+    "dataList[id=208].content": {
+      "pl": "Jeśli ktoś zapyta o Ojca,",
+      "kr_sha256": "b55bd058a547ef8334f2d555f5073a761c3722d41809135ae10e2bde3a93d243",
+      "en_sha256": "3d95820837cadca34518cb27d14a7e071d3f5c661394ad8d8a53ec0e073e26ae"
+    },
+    "dataList[id=209].content": {
+      "pl": "powiedzcie, że porzucił Rodzinę, gonił za urojeniem i w końcu spadł z konia.",
+      "kr_sha256": "4cf3a539d13e31762d810c02116e9e2f6b5077c489844738be714d04c1045a06",
+      "en_sha256": "411a4625cba03930c91080245741f4af42edb3ac29f319fcdc74008c10ef0097"
+    },
+    "dataList[id=20].content": {
+      "pl": "Od dnia, gdy ktoś załomotał do bram.",
+      "kr_sha256": "bdb84583ce1c6d1ccfdfd1f67823ad8dd34160919d5fc2cf3e09462275882ad8",
+      "en_sha256": "da0676faa9d39ae17bec27b588f2d086f2f161ca7848893e8f823b8e9dfcc88e"
+    },
+    "dataList[id=210].content": {
+      "pl": "Jeśli ktoś zapyta, jak będziecie dalej żyć,",
+      "kr_sha256": "bc043b76d69dbb1e563c412e5097575542b1458af085f5334c1d337a803df680",
+      "en_sha256": "bb3c2b53206dbf75a9c0142457ad89a665e8af513ad5e04ff644ea1a9182ea19"
+    },
+    "dataList[id=211].content": {
+      "pl": "odpowiedzcie śmiało, że będziecie żyć, jak przystało Krwiopijcom.",
+      "kr_sha256": "296578a00fe5b3bddfb868b0de942dc7c37b155771d5452317aa0fb7cd6d38d2",
+      "en_sha256": "f478d47d959a27c940b6e15c27abcb2d7bf10c86fb5ce4947e520851fea07ec4"
+    },
+    "dataList[id=212].content": {
+      "pl": "A potem…",
+      "kr_sha256": "4c7188a2845565370c23b7e9a3f95daa0183a438d0d4b255680c36f9f1756849",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=213].content": {
+      "pl": "resztę odpowiedzialności, a nawet poczucie winy, wezmę na siebie,",
+      "kr_sha256": "2b36fb4f05afa68f1658f97ac151f8532bc4cba019de09d904ac87bf693eccde",
+      "en_sha256": "8ce2b83d2ed6711b13905452f80eb44236c5cba3ad01481c45618335a95f28d3"
+    },
+    "dataList[id=214].content": {
+      "pl": "a wy… odzyskacie utracone szczęście.",
+      "kr_sha256": "48faf37dbcda542693dbbaf6965c64054d2e88724967dbceba14153afb47577e",
+      "en_sha256": "7159d2383407cabc207f89efd174fabc5e15649403bb0968396bbd4da5bae7f3"
+    },
+    "dataList[id=215].content": {
+      "pl": "Pada czerwony deszcz.",
+      "kr_sha256": "1767733de268d2391999ca2dba7292909c373fc901870d321996b3a4f291e822",
+      "en_sha256": "a6ed1466209c7f8cbd8ee88284addedc66530c9880d9a6a4be01925e219457f9"
+    },
+    "dataList[id=216].content": {
+      "pl": "Ojciec przestaje oddychać, a szkarłatne krople leją się bez końca.",
+      "kr_sha256": "b58fa5070eabca00b382a7859de556e5b3dac060e6d48f68d3b3bf52dd3037a3",
+      "en_sha256": "bc4f6300f49dee76250ef61bc4a5a13778039da2a6fc88f0ee5ee4db77ea19c4"
+    },
+    "dataList[id=217].content": {
+      "pl": "…Wreszcie skończył się sen.",
+      "kr_sha256": "cb07890ed80a2c6c44205db8988a517573d45b4573fba29136d8944b8c318cdb",
+      "en_sha256": "55ff8453b65af41eef7c4b11a214846fe609a8f718b2302e31ebf365c8f09638"
+    },
+    "dataList[id=218].content": {
+      "pl": "La Manchaland się wali.",
+      "kr_sha256": "bdbed8c4aebf31d4ca0794f72c94cd38ae9c69b2a51679b684e0509c47b5ba39",
+      "en_sha256": "5ad354fcba398af7a087979e521d29526b353c3f19ad544e0cb365050444bc4e"
+    },
+    "dataList[id=219].content": {
+      "pl": "Sen nas wszystkich, Ojca i mój…",
+      "kr_sha256": "9882bfea685114731c9e5710d7338b6da58fcbc823bbd9837d5f9e60a828524a",
+      "en_sha256": "5c87cc7375cbb93a17ca3de0006c8982562f4c0a9601bde2147a7c109b6a0449"
+    },
+    "dataList[id=21].content": {
+      "pl": "Od dnia, gdy w oczach Ojca zapaliła się ciekawość.",
+      "kr_sha256": "f356b57b7bda04a8542748a4ba1827cc587bb1b680643db23bc93184b1c44dcc",
+      "en_sha256": "24873f1b574d78c8ad65fe46435b9229ed82c93538e22f449a8ffc77d2bdfaf9"
+    },
+    "dataList[id=220].content": {
+      "pl": "Wszystko, co runęło, przez całą noc spadało czerwonym deszczem, więc…",
+      "kr_sha256": "d7dfdd82b321ae6eca40f21f8873a546b13380046f5d22a03b38d1f310570c10",
+      "en_sha256": "bd064dd9345fabe5b0598e9403f0416cdc0e0d8eb0a1d4d002891bc8fb0eb03c"
+    },
+    "dataList[id=221].content": {
+      "pl": "krew wezbrała i spływała, nie zdążywszy wsiąknąć w ziemię.",
+      "kr_sha256": "2a5ddb284dfca5222ca89e3dc7d09f5944b757bd8e353658529ae35fe5139727",
+      "en_sha256": "dd571dd7d4abf075ead3ae4b81cde8ad4df2c2b8dec8f402908b6ba7f05c4864"
+    },
+    "dataList[id=22].content": {
+      "pl": "Od dnia, gdy Rodzina, patrząc, jak Ojciec zatraca się w rycerskich opowieściach o przygodach, gawędziła, że trzeba go wspierać w marzeniu.",
+      "kr_sha256": "dbb00e8c0762404695b76e69172232a99ba9ea20b237e86b7f53abc4625228ef",
+      "en_sha256": "2feef401c33788ba1b93ba8a4f239c29555d9a2ba15511ae97a96e4aa157dce9"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wszystkie te dni nawarstwiały się, aż złożyły się na tę chwilę.",
+      "kr_sha256": "5b37a97317341fd89ea177dc4bb0d530e7549bfb1a5e058478bd38df80c05ea7",
+      "en_sha256": "bc3cfc8b3c20bba5a301e0ec28d07f2ad8e40c14bff3e1666b42a08c4c3c29d6"
+    },
+    "dataList[id=24].content": {
+      "pl": "Za ten wysoki mur, który wyrósł między Ojcem a nami, odpowiada wyłącznie Ojciec.",
+      "kr_sha256": "f7007dac89f408baa440b32e3426e6130379e8a0a392320716d16caf2d663327",
+      "en_sha256": "f57485d71b896cd51f1a7432dba21fa846843b0676ed0e7a84b70983c32ee5ea"
+    },
+    "dataList[id=25].content": {
+      "pl": "To Ojciec nas porzucił.",
+      "kr_sha256": "c7ce815e83966303caf394b99f6b8fa9f43b95b1b26c2532111cabd53329536b",
+      "en_sha256": "0b5b3ec11a08bb1dfee8354874c4d7cff7f71b6924c58af70663eedef6fa6341"
+    },
+    "dataList[id=26].content": {
+      "pl": "Śmiech Ojca niesie się aż na koniec korytarza.",
+      "kr_sha256": "e6fa72392af1e101ebe5a95dcc8d219f24fcc6dc3cfca5e5bd2b3adf7b65172c",
+      "en_sha256": "38871373090390649cd1232380a69681effcaee90785bd7637969ff390b65840"
+    },
+    "dataList[id=27].content": {
+      "pl": "U boku rozbawionego Ojca było miejsce nie dla mnie, lecz dla Rycerza Białego Księżyca.",
+      "kr_sha256": "a4dbee7ab375c2387284e6a3e3616076c8ceefb6509bdf03c73fe5866b63a57d",
+      "en_sha256": "233e7ed7e7df18388050b0ed3c6f45e9a132af7a8c7a265864c03ede7d661f48"
+    },
+    "dataList[id=28].content": {
+      "pl": "A ja, patrząc na tych dwoje, wstrzymuję oddech za kolumną.",
+      "kr_sha256": "638b83f29ad7ee699a7027dd39b03a932f0709f2d4d28e885626fdfceb18db06",
+      "en_sha256": "a5dea330b8986e6a7a6041657c7ed32c756f787e7b157600c0baa1b522072e43"
+    },
+    "dataList[id=29].content": {
+      "pl": "I wspominam słowa, które Ojciec wbił mi w serce.",
+      "kr_sha256": "be9468e02feb70f6b79396cec33ec5915e70926b50674510fc8cd75a1c25a2ac",
+      "en_sha256": "e984fdcfce67719a0cc68aa783214ef28ca23ddf923e0c3d4ad70e0b8eca1a36"
+    },
+    "dataList[id=2].content": {
+      "pl": "Co ty wyprawiasz?! Wbijaj!",
+      "kr_sha256": "54d474146760894fb209c900a003f41bfeda2d51def31ba91a8b6f3da09a9f1c",
+      "en_sha256": "b3da54c3fb90900296c328df40f3cf32fec27faedf9e84c38791995fb5196396"
+    },
+    "dataList[id=30].content": {
+      "pl": "‘Nie potrzebuję już ochrony. Zajmij się La Manchalandem i Rodziną, dobrze?’",
+      "kr_sha256": "cc50ef28401c3769a50d91e765e4dc8d1b31af2293dc9c50cd30f3b79e5f8c7e",
+      "en_sha256": "039a5c583034f55300f4f3bad3c9842ad0c2a4d7bcd70ea836d1882e57dae29c"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nie było w nich ani udawania, ani kłamstwa.",
+      "kr_sha256": "f0f24b1c252ff30f289cd18717bfaf2d92385a655ef83fa39eb8fb0527521016",
+      "en_sha256": "42b54bcdbb78f75ff6698565c69c8374e9e4d067cb775d3311b57833c6db0257"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ojciec rzucił je przecież mimochodem przy śniadaniu, łagodnie i serdecznie.",
+      "kr_sha256": "5c37b2b95e3672120a2529fd4f7324b9987f7514a1a233fefc50fbb38c174cd9",
+      "en_sha256": "1f94df67595641f521eec7d060d298896d3576026d5edb2ee838bcacd58cbfb1"
+    },
+    "dataList[id=33].content": {
+      "pl": "Dlatego chciałam wierzyć.",
+      "kr_sha256": "01071438d9ec089f93be9d23d3f58c9c914ad83b4eb2a8c208dd993d82b92e37",
+      "en_sha256": "d15a287395c6d4481a146e0dffcadcb1e06c4aeb7bdd05bd3fab65cea75c6363"
+    },
+    "dataList[id=34].content": {
+      "pl": "Że Ojciec zrobił to przez wzgląd na mnie.",
+      "kr_sha256": "05d0f34a3153c71254c8ef13b01ebf5de74a31edcfc0e2980c14c182de3f7943",
+      "en_sha256": "3ec0a26bece450efdc7d8034a5cd9b0158c7095652614e2e98c62fdf21b43253"
+    },
+    "dataList[id=35].content": {
+      "pl": "Opowieść, w której Krwiopijcy nie łakną krwi,",
+      "kr_sha256": "9e951afae5db56b0c7e7a701ec2b99293711d2ca518602684ffe19a287a22352",
+      "en_sha256": "41d82f606d8ffda89af753824989f9ef38b5a144e24cc34b4178b0e19b001025"
+    },
+    "dataList[id=36].content": {
+      "pl": "miłosierny bohater pomaga innym i chroni wszystkich,",
+      "kr_sha256": "e8de840e2ea769dea2e7c3d5c5926c53d077781a7db4316743386dc3c9288309",
+      "en_sha256": "aeefb70148b83ad06d56aea2373ee099ca943941eb61bc80b01cb52100f311c7"
+    },
+    "dataList[id=37].content": {
+      "pl": "a ludzie i Krwiopijcy śmieją się razem w raju.",
+      "kr_sha256": "3251eea44b85a273f65c7cdc197547f1b9ad970ac87ffdf6b86d5d94a9239f72",
+      "en_sha256": "5eb12634d6e8a97690035847edf4e655cbaeed79f1a37f8dea76f69877def238"
+    },
+    "dataList[id=38].content": {
+      "pl": "Opowieść, która każe nosić w sercu marzenie, by odnaleźć utracone jutro…",
+      "kr_sha256": "49f16f9e8f54d182dd391724642761fd9bc0b712da90f1633e51d9c418dbd230",
+      "en_sha256": "072e801fe8472117393b97028f14fbe345af45aaa6b8e8eeeefdeb1d3ba163d5"
+    },
+    "dataList[id=39].content": {
+      "pl": "Że zrobił to przez wzgląd na mnie, bo ta niedorzeczna bajka przestała mnie zajmować.",
+      "kr_sha256": "a70a346af0bcc0b70cf1536d4fbbeb609b6443703b4cca0d4659c2b24c7b2183",
+      "en_sha256": "6f274e13e3b27f7fbbced11fd5fa059962840bad0a3301ce221c0a6578551216"
+    },
+    "dataList[id=3].content": {
+      "pl": "Uhh…",
+      "kr_sha256": "dc3eb6a000b381c6d2804d01bb47d1ac435846917fdee8f132f3867c73498942",
+      "en_sha256": "6e4a2a8f9c290536acdc50a7a41d43a64b303a8c728d11d45431714f96ad7b67"
+    },
+    "dataList[id=40].content": {
+      "pl": "Że choć dał się omotać przebiegłemu językowi rycerza, podjął tę decyzję z troski o Rodzinę.",
+      "kr_sha256": "51431112def48ac25821efc8efe72434c4eef43c11b4e4f462d9bea956b9d7ac",
+      "en_sha256": "33440cee476c230806770869e1a3d422b6e8c6002c225158eb1b5f2b5f728ce7"
+    },
+    "dataList[id=41].content": {
+      "pl": "Tak… chciałam wierzyć.",
+      "kr_sha256": "a5aabf570998547bd7293d78ca994ef1a6fc394a626b07105bca20115d05ff59",
+      "en_sha256": "37fb786e4a441c6c2155aef54740314cd58224e1f9ff40fd3910af66de464adb"
+    },
+    "dataList[id=42].content": {
+      "pl": "Lecz gdy zza kolumny patrzę, jak Ojciec gawędzi, wszystko to brzmi mi jak wymówki.",
+      "kr_sha256": "7e036a106200fc14fc12a0ab686c21ec484655102f7bee7000f97caa00bae542",
+      "en_sha256": "3b08b03df7b0091963d4ac079cb90f9630a27517c83f7bfbddeb021809ecb1aa"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ciche śmiechy, niezobowiązująca rozmowa, ich własny świat.",
+      "kr_sha256": "df47af92928daee96c66daa1f5e6485f1ca51d71ae601b301d2461a98b38427c",
+      "en_sha256": "e614f489daf01d1024539dcea622794817cd80b87ff8831146335d53e01b44a4"
+    },
+    "dataList[id=44].content": {
+      "pl": "Czy opowieści tego człowieka naprawdę aż tak Ojca bawią?",
+      "kr_sha256": "6ceb5f588616b1c257cfd686ce4f80c7a72512e2cbdf6230d4a16f9002182ada",
+      "en_sha256": "840537dbbd630abc8d1222bde6dd091515621659967389080f120cc31257eec3"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ojciec śnił nowy sen.",
+      "kr_sha256": "e4fa1d8947c783ac73b2beab82ad83a96b7e447197033e651af59bddaf5ff831",
+      "en_sha256": "bf2805bf0319ae932dc1c4640a7899ee6d15c206b3bac19c68594a0d7e27c9bf"
+    },
+    "dataList[id=46].content": {
+      "pl": "Porzuciwszy ten, którym kazał nam śnić, kiedy zbierał nas z ulicy, jedno po drugim.",
+      "kr_sha256": "8d2c8d3db379dd11e8c89385a7018f29edf05e51f71827f221054a5fe72f54bb",
+      "en_sha256": "10a11e40f2dbd00756fe56b39a79791491c34caeac2aa592e9ba8558e5b71c3d"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nie wiem, jak bardzo ten sen Ojca zachwyca…",
+      "kr_sha256": "7f3553a2c8cf3259478107ee39af7bd97975268be734a7d3721926c15fe6bb1b",
+      "en_sha256": "f62954a1174ff9c80924e925ab59c2878d55595823390d3e8c9fef6658ccee68"
+    },
+    "dataList[id=48].content": {
+      "pl": "ale przynajmniej dla mnie…",
+      "kr_sha256": "320ef673d0186c264df6a1f3e8c64c6b2e0eac415d3f4e44517cae4db544c916",
+      "en_sha256": "26970b8798284c1cb4e4ef39ef535f9a5cd918010ff681a29d69958a5b994ff7"
+    },
+    "dataList[id=49].content": {
+      "pl": "Nie, dla całej naszej Rodziny… ten sen jest najgorszym z koszmarów.",
+      "kr_sha256": "c68e81b689a216709dea74af11c39d7b7918a398fdc63e0fc2c484df40f7107c",
+      "en_sha256": "e6b502a8f0346fa4d2644e6d3c03c075ee6cbea7a5aa9144c2226e1d3c8c87e7"
+    },
+    "dataList[id=4].content": {
+      "pl": "Rodzina, która tak bardzo go kochała,",
+      "kr_sha256": "4e6ee8d2030dc7ce215252d0681bc7cb4640b506a7c6589f39b62bd765d38c10",
+      "en_sha256": "d14a7e9a759ebe926f5032f8465a0132228ed98409cbf7d51e453722c9e8418b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Jak długo jeszcze zdołamy zachować zdrowe zmysły w tym koszmarze bez końca?",
+      "kr_sha256": "495b81be2949d1dbfb8444a1599fbac3b10789fb12f9e257e90c6937fd780aab",
+      "en_sha256": "a4f3b10124d948302a50316053ad238b28cbdeefa5d39d895570fdd42f45b259"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ilekroć zamykam oczy, wraca wspomnienie z niedawnej przeszłości.",
+      "kr_sha256": "0b62ed5e16380ef0cafc99ef50f5f9c12f04bf9dc41e91015b5c05efe9f9d495",
+      "en_sha256": "caa4a7fde4cfe748bc214f2f8034dba7bcc1921692e1ca4f57165733df6e1755"
+    },
+    "dataList[id=52].content": {
+      "pl": "Krewni z Rodziny, którzy oszaleli od tłumienia instynktu.",
+      "kr_sha256": "0b63e9cd5a7b4d7f3cf29628db25ec50e377a98f357d00f10cd79a9801da17fc",
+      "en_sha256": "98de1ff7b36f0debd1a55dc7c344789791ab68687e13e98f6bb3f8175238f2d5"
+    },
+    "dataList[id=53].content": {
+      "pl": "I tamten czas, gdy Ojciec nie wybaczył im… że jak przystało Krwiopijcom chcieli zaznać szczęścia, krzywdząc ludzi.",
+      "kr_sha256": "c5b552f6e5b84032db8d7f0f4f81e8cf82dd989d340e72a1fd11069c4d769e0d",
+      "en_sha256": "cdcbbcd80047bfd20d06d63b2aed2aca34f5756d2d26a0aefc11b021e4d0ecfb"
+    },
+    "dataList[id=54].content": {
+      "pl": "W dłoni, która na rozkaz Ojca chwyciła włócznię, zostało obce uczucie.",
+      "kr_sha256": "629fb7c24fdc81442b59e8d569759bbc3676dda13c2c045e2a10197df99af9d1",
+      "en_sha256": "7e8e78b9e15c1b8865b99a68aea7a9e65f562f2a2cbbbce188b5be30d9448417"
+    },
+    "dataList[id=55].content": {
+      "pl": "Co czułam, grzebiąc w ziemi tych, którzy jeszcze żyli, rozłupując głowy własnej Rodzinie?",
+      "kr_sha256": "36055a6b80dd520839b309df3be716fe2be61e7818d79c94b02cc5619ce96a60",
+      "en_sha256": "ac8ecd8eef5eebff790483d5ee38fa4a432e860d2cea9ce902250f32e3a2324b"
+    },
+    "dataList[id=56].content": {
+      "pl": "Otworzyłam oczy, otarłam pot, którym przesiąkły dłonie,",
+      "kr_sha256": "03b16552a86cb3766cb53f2fa1eb61fa8ec3efe61d5b68ef1c90be735f3fe03d",
+      "en_sha256": "74d328b73db3c9b051920bff3b391b48f31041a95a364f5e3c602b5cdfa30b4e"
+    },
+    "dataList[id=57].content": {
+      "pl": "i spojrzałam na Strefę Proboszcza, gdzie mimo późnej pory paliło się światło.",
+      "kr_sha256": "37b46033cb3ac58316b2c6aeb556a11f4125369e154639c3e7ac8262a1d4cf49",
+      "en_sha256": "9e50d27d6aa7bab7c264ce3f87e14bce68fa8f607ae33c04d6b703adeea08e00"
+    },
+    "dataList[id=58].content": {
+      "pl": "Dziś Rodzinę trzyma przy życiu nie marzenie Ojca,",
+      "kr_sha256": "30a1ed6258c9657c23ea805e49803e3186c235dc9aecd8579c28cd65195162b6",
+      "en_sha256": "864d284ac2794787345609f48c3f63f32b3b44efd88996c22b5f3e899ff5ac31"
+    },
+    "dataList[id=59].content": {
+      "pl": "lecz słowa pociechy Proboszcza, które niczego nie obiecują.",
+      "kr_sha256": "f30daf71899a51ee79026d8c6d0fc692909921b0d6d21a889dd6a4d86151c159",
+      "en_sha256": "70d2bd57bd420a9d4baaaf155dbf3641f503d808d33948e3701dcd36f98bf3c0"
+    },
+    "dataList[id=5].content": {
+      "pl": "wbija kołek w niego, który tak bardzo kochał Rodzinę.",
+      "kr_sha256": "24f092831b7468d935ff9ac2427802ab2e51ae2462c9ca229339fa5d13ce30c5",
+      "en_sha256": "7e78a6b4b4a9dc65a95d9bf9724df5b48ed95657ed1b43162a067fba2b0672a9"
+    },
+    "dataList[id=60].content": {
+      "pl": "Korytarz wciąż odbija echem śmiech Ojca i rycerza.",
+      "kr_sha256": "8b47154becbe83abf71e18aa2566e55c0a75c12ae6256df5d33edd7408ee9ea3",
+      "en_sha256": "3f6e8a7e21f00627969ee8579981de6e357a9b156607e5241ef5574215a53424"
+    },
+    "dataList[id=61].content": {
+      "pl": "Dziś ten dźwięk jest mi bardziej niemiły niż kiedykolwiek.",
+      "kr_sha256": "90851d5363783b95b5efbc0cb1dcb7a15f42c088fc46d02955edb28639ec2b5b",
+      "en_sha256": "51c643b63f786858fc77a5fe4392f7acb4ffe12e76205578c558cdd1072923e0"
+    },
+    "dataList[id=62].content": {
+      "pl": "Jak urzeczona ruszyłam ku konfesjonałowi, który mignął mi przed oczami.",
+      "kr_sha256": "0cadec1a44014925405463079c5651d901456563911b2374c2349a08c864ffa6",
+      "en_sha256": "b7a171f28db16ea6583126e3536124a308f015342c0ec1b318bd8b5f34073d7d"
+    },
+    "dataList[id=63].content": {
+      "pl": "Jak dziś poszły rozmowy?",
+      "kr_sha256": "eeb77ded7e6259f68d493ae4a5351bac8476898e9cad7e48f308b51001c11d1a",
+      "en_sha256": "833a653f3d21cec48d57065b4778f3ecf08760b1c188f161a2c2c35d41eb97a9"
+    },
     "dataList[id=64].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=65].content": {
+      "pl": "Cóż. Jak zawsze spokojnie, wszyscy zaznają ukojenia.",
+      "kr_sha256": "a19c39365d8c585bd7f75d63e418a2d7a81427cacedb2d6f9e5c717de85b5c60",
+      "en_sha256": "ca1e00cae95efc4057a227930196f6457af7ec39cb19897f747aa444baac6295"
+    },
+    "dataList[id=66].content": {
+      "pl": "Kłamiesz. Myślałeś, że tego nie zauważę?",
+      "kr_sha256": "8b69b144c333070ee314a28252355ee19990887061b5172e1f2466b7b050bf31",
+      "en_sha256": "265ccf72807ccabef4f212587f4cbcc2a3042613b351c2fc897d122b64238cb1"
+    },
+    "dataList[id=67].content": {
+      "pl": "Krew rozbryzgana na wszystkie strony i plecy pokryte ranami.",
+      "kr_sha256": "ab57ba8eb8a646b3fff4e7f71496a524f526603f9a54760f8330a24e1e1da9bb",
+      "en_sha256": "1c51e3e460e5b76e98a006e43be23375bbc88134c23df3ce3e4472a90d09702b"
+    },
+    "dataList[id=68].content": {
+      "pl": "Bicz na biurku i dziesiątki batoników z krwi.",
+      "kr_sha256": "e364a12a4b83bd2bd5bccd1effe08a3991be8201bc026ec1509c96ecab58380c",
+      "en_sha256": "fa1f782136e676c7269cb4a5b4894e437f205542ddaa9620cae9623a92627373"
+    },
+    "dataList[id=69].content": {
+      "pl": "Wiedziałam, że Rodzina ropieje i gnije od środka, ale z Proboszczem było najgorzej.",
+      "kr_sha256": "a694c740ad8ed6fdbdf92782ad6ccc5844c79e6099ab50cc4a129e2590970ae1",
+      "en_sha256": "64f9fbeaec84fd3f88d84f23bb2828b66c016d1ccf1f16ee2cf65803f0331635"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wbijaj!!!",
+      "kr_sha256": "5bfab39de04fcfebf889373139154bbb13ddc8fdda94531cca812e5b2a432f73",
+      "en_sha256": "1b9b6df49e2db37bb4335f4a0c49ebaa261d567d8d8eb56a73728d33ee290dee"
+    },
+    "dataList[id=70].content": {
+      "pl": "Bo sam dźwigał zmartwienia i gniew Rodziny, których Ojciec nie wziął na siebie.",
+      "kr_sha256": "92ce1441f97d289787c0a2c3983f8e49942009951f69182c26e2a727b36850f2",
+      "en_sha256": "67a174efef42b3d1c88f49b62e1b01e8a6da38878239dcc629158e9214803ce8"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ropiał bardziej niż ktokolwiek.",
+      "kr_sha256": "64112f278300ed6a61ee944359f4672deaa97245c8a709586b6679b707e904a3",
+      "en_sha256": "5466609f593fef85e759c02bd0d7bcdc2f827348879c211958944326db3651dd"
+    },
+    "dataList[id=72].content": {
+      "pl": "Część rozmów odwołuję.",
+      "kr_sha256": "336f72aaad9c6a0735f8b972ab1f0e2ff92a79a4e75c47531b09bde3765893b6",
+      "en_sha256": "e204552ac9be07fd20f3dd3c33e0ff58be46b5ca29da2c124cc4b6f701ffbea9"
+    },
+    "dataList[id=73].content": {
+      "pl": "To…",
+      "kr_sha256": "cef635a32c13a24926971986165c309301257093846a9ec26397a80680611bf9",
+      "en_sha256": "6fe7d115d81a4f104e4d56d4862bc2d6ae08ab792762c237d18b97f8b62b2d95"
+    },
+    "dataList[id=74].content": {
+      "pl": "Odwołane rozmowy przejmę sama.",
+      "kr_sha256": "e6b0ed4674871688e7a3ba9b878325469250d1bfdc870cd2d9ebc12a4bdfb722",
+      "en_sha256": "b728b317ef51b84c18f80582aacc8916d32431726f00b6251ddddfbc078e8815"
+    },
+    "dataList[id=75].content": {
+      "pl": "…Pani?",
+      "kr_sha256": "cc889a0b4119e2ace5f484d3b910969ef0c6046ad387d8b119f37ac9c247a4f0",
+      "en_sha256": "6858307e7f71a93b3d575e4a712a7cfca216757be3f8c4c4369473f4f9f5f841"
+    },
+    "dataList[id=76].content": {
+      "pl": "Jeśli będziesz to wszystko dźwigał sam, załamiesz się pierwszy.",
+      "kr_sha256": "38b3979dbfb18f2f4a43136c48770622b9a22504cda10c113d25c0d0a61a6575",
+      "en_sha256": "f2eda149371f8be1aa90eb9d0433d07a75f1db06c2c14d3f2882ae717837e892"
+    },
+    "dataList[id=77].content": {
+      "pl": "Gregor patrzył na mnie z jawną nieufnością, ale…",
+      "kr_sha256": "4bb38b0d1a166328839514af6c0a8394435a98d6ba434a2062539900969e5dc0",
+      "en_sha256": "f2ba37cc44d01112d315cc8b3b994d7f3012c3d081b19afa559bc41a915dae7a"
+    },
+    "dataList[id=78].content": {
+      "pl": "Gdyby coś było niejasne albo trudne, proszę dać znać.",
+      "kr_sha256": "558b4d75cec3419be2db5883ba632eda0deed7203f15b8b670c6a4bd9e19d499",
+      "en_sha256": "9a3c07c7d0cfce4d9cc2fd7b2d86783b8e34fbcead174fe45fa28b535fd7cf80"
+    },
+    "dataList[id=79].content": {
+      "pl": "nie sprzeciwił się, gdy powiedziałam, że przejmę rozmowy.",
+      "kr_sha256": "4b1e1687d59c253485ed74eb0dd27e84324b91ee887f388343bbc81fd0ab5049",
+      "en_sha256": "3036f5c0865d15db04b42f30b7aa8a86cacf611fe9b035fd16e3e742d02f2164"
+    },
+    "dataList[id=7].content": {
+      "pl": "Aaaaaa!",
+      "kr_sha256": "c52f7ef9539aef1431e2377e1f411fe6576b2b0c9a9ce5d5011f3b130dce0dac",
+      "en_sha256": "c8c3ac87d97feaf366fbb22019d798600e7ae5e619018e41d5338b011d06b0a6"
     },
     "dataList[id=80].content": {
       "pl": "…",
@@ -40,10 +1010,105 @@
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=82].content": {
+      "pl": "Co powiedzieć, gdy zapada takie milczenie?",
+      "kr_sha256": "71b3ce5b5616e43fc9212f1f8edd11f0c2120e024245b8729558895292148427",
+      "en_sha256": "530fe00495b68ce30a8b6628a3e54d50f2cb57f07252353b2a6e1e5f57c40259"
+    },
+    "dataList[id=83].content": {
+      "pl": "Nic nie przychodziło mi do głowy, więc już miałam wyjść z pokoju, gdy Gregor rzucił coś dwuznacznego.",
+      "kr_sha256": "cd51a47caeb39053a1c94c91956e851c402ef2a3f62359910de4e4556c0e1d9d",
+      "en_sha256": "087419b3abbdd1da8e2352194b28d42229dcb3495bc5e72374305271cf966876"
+    },
+    "dataList[id=84].content": {
+      "pl": "A… właśnie.",
+      "kr_sha256": "5ce1e314b97d6da37c0a131fc3f393320b47fd5b13a8a90409c21da164d80185",
+      "en_sha256": "45a3c213a6205dad51dd205d69bb4de159d8895a920ae6fc685a1b3fea827d6f"
+    },
+    "dataList[id=85].content": {
+      "pl": "Podobno Ojciec szykuje się na przygodę.",
+      "kr_sha256": "00bf9eb986ef0e0add8dbc9944e895703f884125aad8b89356173c0f4f5e6a7c",
+      "en_sha256": "f8fc24179e68b7c42cc6f6e021aaaa79ae3fe6d1944836c02a7842e4bb86d0a5"
+    },
+    "dataList[id=86].content": {
+      "pl": "Chce wyruszyć sam. Znów ten człowiek mu nagadał.",
+      "kr_sha256": "4b7d8b88c687b58191ff8f5e3e56d97e2583d6b75ca34ba40025617a1316f2cd",
+      "en_sha256": "1f72b81ae708b972907c882ce941d7fc405eeb5396ccd91470d20816c43a4b9b"
+    },
+    "dataList[id=87].content": {
+      "pl": "Podobno wyrusza po legendarny hełm… Czyż to nie ekscytujące?",
+      "kr_sha256": "c2a3676c82b7ce98a5414bcaab63f401218a1dfba4c101fffcc9e14bcfbc3a9d",
+      "en_sha256": "c1ff09adc39ed8414efeaa0335ed06e178e7661287c9f06a0bf1cc39699988c1"
+    },
     "dataList[id=88].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=89].content": {
+      "pl": "Ty… coś wiesz? O tej przygodzie?",
+      "kr_sha256": "c9e9766889c5f19b54d8c6d73782eb1c65e86519d7238bef0f872d9aa1df2b19",
+      "en_sha256": "d92fdee585bad44a830bdeb255a97b6c198308f3d7ad770661be144b855da979"
+    },
+    "dataList[id=8].content": {
+      "pl": "…To twoja wina. To ty zgrzeszyłeś, porzucając całą naszą Rodzinę.",
+      "kr_sha256": "a62f484d28f83d6000414fe54d5e964a8a1c1d7296a2e84f46e06a5c423f10b9",
+      "en_sha256": "778a969ad0eb44eb8af9361cf40895f8ec6b796b819ca86cfc5dd108a4abe7d3"
+    },
+    "dataList[id=90].content": {
+      "pl": "Proboszcz zachowuje się, jakby coś ukrywał.",
+      "kr_sha256": "3c7deea9255cfc7ac5d6a88f6af8c2cf8e155c6f5adbddb2aac2167c32cc765b",
+      "en_sha256": "71fc995653c774722c8374f6f30961deeeea05e2d57f47f9e32ff0ba27a49929"
+    },
+    "dataList[id=91].content": {
+      "pl": "Patrząc w jego niespokojnie drżące źrenice, zapytałam tonem przesłuchania.",
+      "kr_sha256": "f6cc081cdaf0a709e8cbfd25aa3466967749aa93dc114b3b15a8f908b5fd8147",
+      "en_sha256": "fb270dcba47110ccd9a5b36b4e6782746ee6eadfca3fb6402650ee82c9b7e836"
+    },
+    "dataList[id=92].content": {
+      "pl": "Nie byliśmy sobie bliscy, ale uważałam, że na takie pytanie mogę sobie pozwolić.",
+      "kr_sha256": "e77e65275640d89ebd077334353cf35ddfa6314a61fbdef3ef1369bc0a6b1e4a",
+      "en_sha256": "0fe2518b5c75483055ed82b7b87bd1e51a4da1fd3770a31f96225660162ce587"
+    },
+    "dataList[id=93].content": {
+      "pl": "Plan?",
+      "kr_sha256": "f3ea797f83c2642af0eedf7caa01e2fe783bf1708c7db7d0e0c9875a3c2e7e70",
+      "en_sha256": "90acf678b7a0f23170451b6bfb5620cf27b92eb9e8d34b8a0c515587063d661f"
+    },
+    "dataList[id=94].content": {
+      "pl": "Chyba przygotowała go pani Rodion. Nie wiem, czy słusznie robię, mówiąc o tym pani.",
+      "kr_sha256": "545ce00958f8df8408cec8075ee6bbaf3514029e88e53d8d5f186d5dc975f70a",
+      "en_sha256": "a85661f1db615c1d6d32edcf234bdf4bd386ef1a17de21d0367078b10c6970e2"
+    },
+    "dataList[id=95].content": {
+      "pl": "Cóż… pani w obecnym stanie chyba można powiedzieć.",
+      "kr_sha256": "0b56da725bbb543def66ef7d63a366deff951fb252d60b7668a122bb702fa753",
+      "en_sha256": "12f875a5b07bebc9f345054843611e912caf3bbb72c7d958b397dd07d5d024b5"
+    },
+    "dataList[id=96].content": {
+      "pl": "Czy mogłam to sobie choćby wyobrazić?",
+      "kr_sha256": "38cf59000bb4154ac685db2a05c2a9c19ee7ccb363be75aa1ddc054d25818212",
+      "en_sha256": "10783515eae43517f5da8228880ef42df01e587f9345310d0497d4f2a4c9e23a"
+    },
+    "dataList[id=97].content": {
+      "pl": "Że o planie tak strasznej wyrodności, że każdy, komu by go wyjawić, pokręciłby głową ze zgrozą, usłyszę nie od kogo innego, jak…",
+      "kr_sha256": "d93c4462b31c56edb9d13bc41bcd6039c08130c7ba3a1fcc50ed03f49765c728",
+      "en_sha256": "4ac56de5312fa36af79274694f58c1ecb571037693fa4cbb5e71575bd6842133"
+    },
+    "dataList[id=98].content": {
+      "pl": "To decyzja dla szczęścia Rodziny.",
+      "kr_sha256": "9c38cadce7d759741e22541f713561aec3a3f5f68fab4ceb3693bfbff2926102",
+      "en_sha256": "7fd2e0c2dd28e1e5af7d75c2feca43a29a8b8f3ff77364184a14fc0cbcff9a19"
+    },
+    "dataList[id=99].content": {
+      "pl": "…od Proboszcza.",
+      "kr_sha256": "294635bdca3907086bca49fefb8189106cb61f7086ab6cb1c7735ec2ab602f02",
+      "en_sha256": "9faa25654ee47b5cd6e6520cdeffc7b7433ef1c9765076e5ee04998161264240"
+    },
+    "dataList[id=9].content": {
+      "pl": "Słuchając przekleństw splamionych nienawiścią i gniewem,",
+      "kr_sha256": "dd6189ffe2174bcf870c488305ca7f6cff4ec244585cf8535e625f62844d7e15",
+      "en_sha256": "ae812248206961f1133eb1b5bf396b5f768f0bbf6848481641cb13681f02f66c"
     }
   }
 }

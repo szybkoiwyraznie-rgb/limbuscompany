@@ -1,0 +1,409 @@
+{
+  "entries": {
+    "dataList[#72].content": {
+      "pl": "Wzrok Hohenheima powędrował w moją stronę, a w ślad za nim także Faust i pozostali Grzesznicy zaczęli się we mnie wpatrywać.",
+      "kr_sha256": "3da770f6a2233f2c9dc218b1f86985c4652c3acc9af674d1a0227e74728522af",
+      "en_sha256": "15c10db8b9bc9665d7510e23c6c3af975884dfff3597c11ddc0202fcd53c1696"
+    },
+    "dataList[id=0].content": {
+      "pl": "Po jakimś czasie…",
+      "kr_sha256": "8b895c352d3e50f1e6caf05ef1a22c52753efb9a9d0435ecc1185003cf978490",
+      "en_sha256": "613b822e63449ffa36ba255f96ce7fbec38519ae193a328badae1f40c9b67a69"
+    },
+    "dataList[id=10].content": {
+      "pl": "Im bardziej agresywna była Anomalia, im częściej uciekała i im większe wyrządzała szkody, tym więcej produkowała energii, dlatego to właśnie mierzono… Ogólna siła bojowa nie była kryterium.",
+      "kr_sha256": "f58245e99e2e892f1e390743be3269ff2e8c711917ee4693f2b3a376924bb761",
+      "en_sha256": "05f91a6bbf3831b0f488868dde40a34cc52920196f74571d4d6dc38628cdd544"
+    },
+    "dataList[id=11].content": {
+      "pl": "Stąd zdarzały się Anomalie o niskiej klasie, choć ich zabójczość gwarantowała śmierć nawet wysokiej rangi pracownikom.",
+      "kr_sha256": "4aa31d80088ea643ec612798a5711ad5beea84a0292ec8193e1f87c08ec7a6cc",
+      "en_sha256": "25118870848aa0f2f124fd2c471bbe8061461c3199a40cd7c444cc60dfb3c5c8"
+    },
+    "dataList[id=12].content": {
+      "pl": "To była przecież firma energetyczna. Nic dziwnego, że kryterium stanowiła energia.",
+      "kr_sha256": "4b58ea957941de2076e685f23d5b0d8293ab1603749691eec14a47bb70eca512",
+      "en_sha256": "a48eccfbffc93a2e116b2441a277be53a51acc8d4d6254988a9844c39eee1e1d"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tutaj jednak zarówno Anomalie, jak i Zniekształcenia trzeba tłumić walką. Dlatego kryteria klas zagrożenia dawnej L Corp. nie bardzo do tego pasują.",
+      "kr_sha256": "f95dd2526c04e34509f02b03ac3bf4bb1aff0ae7ed4574b21a3e4fe07b6337ef",
+      "en_sha256": "b2f603305b3c478b412ab08411aa24fdfd7e7f0c03d829487c9780b2a6c2ef55"
+    },
+    "dataList[id=14].content": {
+      "pl": "Hm, ktoś mi kiedyś mówił… że jak wstęp jest długi, to trzeba mieć się na baczności…",
+      "kr_sha256": "174c360e1d3e4fca93c460d974bd365603a90a205277f3a39f5fdb55fa2ee616",
+      "en_sha256": "19c4d21a5dfccb68ccfa877d451c6684be3a665a9869aa5ea0322bb94bca1d1c"
+    },
+    "dataList[id=15].content": {
+      "pl": "Toteż należy przynajmniej na nowo ustalić klasy zagrożenia i numery seryjne Zniekształceń.",
+      "kr_sha256": "c7cb6fc3801be7822437a8daa9e3d53968d59b9584519bfeb15c05a3bd2a5172",
+      "en_sha256": "0e072850e203cdc1e32d40febc21bfd351b0ecef22449c6f72fb5067ae3882ff"
+    },
+    "dataList[id=16].content": {
+      "pl": "Och, naprawdę? A kto się tym zajmie?",
+      "kr_sha256": "b60666884575ff11ca2edc69e0fc24a8297fa9dfdbb9d56d3a2fed611ba4fe83",
+      "en_sha256": "f8a4235ee227c333c89d271e71c474a63ee99359b257827ed6015c4e823511bd"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Zbija mnie z tropu, gdy ktoś zadaje tak oczywiste pytanie z tak bezbrzeżną niewinnością.",
+      "kr_sha256": "988dde028ce3f4e9c0a5f94640af773b2b4dea8a142ffe96f4df5ba361374bbc",
+      "en_sha256": "716d69cb81f308a5d66f3f56da0cf5b4df2ed2e3d23e1bccf9a246d6edb78b3b"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Pewnie my, skoro nie mamy ‘prawa odmowy’.",
+      "kr_sha256": "77cc7b0dad78d04537e0553e8084e5ac79710618178f0a8b535e1022e321fe45",
+      "en_sha256": "a05ac46f8a9f427c06f43868774a70c54464216214ef6a2aa1343b288e17238e"
+    },
+    "dataList[id=19].content": {
+      "pl": "Zaraz, zaraz~ Czy wy przypadkiem nie zrzucacie na nas roboty pod pretekstem swoich badań?",
+      "kr_sha256": "39101498822913527a1ddaa3b72f090bfb960a1a7ea36ee7429257713c8d586a",
+      "en_sha256": "27afbf67987fcdfc587fb9da203c9be94fad57063e7ae6a680b9f9ac7d340db6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Następnie musimy pomówić o numerach seryjnych.",
+      "kr_sha256": "ca5c2d423c321f8a06b6c61a2c0d095fb2dbc7e5d973dd28eb697edf1cfaaf94",
+      "en_sha256": "6387e4fbdadf99c5f9740d925c12dfa1e89089c7ab77669a2c3ffa3f1d41e58a"
+    },
+    "dataList[id=20].content": {
+      "pl": "To przywilej badaczy.",
+      "kr_sha256": "87ec9728b2eaa19120c4949f7cab5d114762910ecdd47d95b300a7d0570a549f",
+      "en_sha256": "2cb1aaa7e15d87994014f2f74a5b5dbb1573e399d494a312c64eecfa978e9103"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ej, ej. Tak gadają tylko ci, co nic nie kumają!",
+      "kr_sha256": "5c140a1e5766f3809b04e82d5effbf80fd582415f8cc10cac18c2228d510f38b",
+      "en_sha256": "e86c7aa6af1119ccba2b6de8df666b4c08716ce72b89049751b1a7a038a9e38a"
+    },
+    "dataList[id=22].content": {
+      "pl": "No bo… żeby dobrze badać Zniekształcenia, trzeba się ze Zniekształceniami rozpra…",
+      "kr_sha256": "93293c36321fed6357f3a83fe0d28092c152b8c5cbce9ac44c673444b1d1cf46",
+      "en_sha256": "f51d2c264b895f09d47b1bbc5b8d656d41e2ec16ec1ed349267d3ae7628eb627"
+    },
+    "dataList[id=23].content": {
+      "pl": "<size=80%>Odwrotnie, Pomocniku.</size>",
+      "kr_sha256": "29492d83d4c301855722c3033016444f2f81a418c161eaf5c6fa4b21318d7438",
+      "en_sha256": "246c2297e157df2360a1fb17a87b9468f8fd84bfd9cc8c2b053e5dc4d8e11e52"
+    },
+    "dataList[id=24].content": {
+      "pl": "A… żeby lepiej rozprawiać się ze Zniekształceniami, trzeba Zniekształcenia badać, no, coś w tym stylu!",
+      "kr_sha256": "fdbfd7b5fe25b01288584ddc773aefdc53583955ba8fbe3d2c09394e470218b9",
+      "en_sha256": "59302157cc1c70c8008a1859be8fad14c7f42a11998b9039a7817b2f7130c535"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ależ on cię trzyma krótko…",
+      "kr_sha256": "37883da3e1431ec2bfe727479849486c56225efa5960a8e5c473c9eceec74f96",
+      "en_sha256": "efc2fcd447710d96bf07236e369d0a77a1279108863f3770f7e5e6e0376a1aad"
+    },
+    "dataList[id=26].content": {
+      "pl": "Według wyników badań szefa Zespołu Dedukcji Terenowej LCD Zniekształcenie przebiega podobnie jak choroba i można w nim wyróżnić stadium wczesne, zaawansowane i schyłkowe.",
+      "kr_sha256": "9b9fe1e9fc6c71c2d5e1968ac5d03dcd414ac4e6eb749cf58049cdff46ed848a",
+      "en_sha256": "cfb9b8c8ccadc26b6137e211413580b17ba3217bf76b709ee652580b10c58d7e"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ostatecznie bowiem kresem zjawiska Zniekształcenia jest Anomalia.",
+      "kr_sha256": "abed950b463bbebf65051ecbb6a3b956886080dd5f8f14f76c8ef90ae6bbd523",
+      "en_sha256": "b89195b41a0390cbdd7be4e7ec18edda97f6b28392ca53b937b5c11a48fca6f6"
+    },
+    "dataList[id=28].content": {
+      "pl": "Kto staje się Anomalią, ten traci odrębność jednostki i pozostaje mu wyłącznie natura Anomalii jako całości.",
+      "kr_sha256": "62e6bc19b385634ade384781edf92b7c616a352f930aa516935616837fda8f84",
+      "en_sha256": "383d1954549eda566bb333532dc6a6b41b077dcecf6b7e8e7f6254c04cfd45b1"
+    },
+    "dataList[id=29].content": {
+      "pl": "Dlatego gdy ktoś stanie się Anomalią, nie da się przywrócić go do poprzedniego stanu. W odróżnieniu od Zniekształcenia, które jest odwracalne.",
+      "kr_sha256": "12d28add9c6e22055995f6d60903335bfd77bb17f081520889b0cf0d15e65df2",
+      "en_sha256": "b30e37e73e80a1447d9f9365effd978f4e58b36c863e5dee4226641887b8d8a9"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zniekształceniom, podobnie jak Anomaliom, zawsze przypisywano klasę zagrożenia. Dzienniki obserwacji, które sporządziliście, okazały się zresztą bardzo przydatne.",
+      "kr_sha256": "0c196d08830f7fccb24cf3cc63bbc8f4aba14811c9172cb9e8f3bb679f4e3950",
+      "en_sha256": "6a22c8f2f9e55af7bf7408b9c9d3d490d1389bf9a9ec4ed6cc22af665569e548"
+    },
+    "dataList[id=30].content": {
+      "pl": "Czyli… takie typy jak tamten Rozpruwacz Czasu, jak się ich zostawi w spokoju, też zmienią się w Anomalie?",
+      "kr_sha256": "9a7fcec7dad7176473888bc8f924427bc04fe5097798fcedf1f42d9d48663186",
+      "en_sha256": "b741ac86bdfa327147ead3dbd456b8059af9f3c2b6e54848c698a13fc2e0863a"
+    },
+    "dataList[id=31].content": {
+      "pl": "Jeśli masz na myśli osobnika HE-6-PI-20-01, to można tak powiedzieć.",
+      "kr_sha256": "a42f89500bb65ec3cb34af5a8618b8f33ab499fb022a8efbae0d61f9773def06",
+      "en_sha256": "76f852e5645adb5b61cfbfb48329bb5aac4818074e606c1358c23e2d2f4fcaf7"
+    },
+    "dataList[id=32].content": {
+      "pl": "Oczywiście to tylko przewidywanie. Tego Zniekształcenia tu nie ma, więc nie możemy potwierdzić, że stanie się Anomalią.",
+      "kr_sha256": "bd595c0bb0b2ba6d611031b2f879458a25f1aa700871ba736c7d390d62997088",
+      "en_sha256": "07f927c856c84b0c2efc4a72d16697ed99f048664152f6285043bb7d0a422703"
+    },
+    "dataList[id=33].content": {
+      "pl": "Hm. Słuszna uwaga.",
+      "kr_sha256": "6e1bf24ef3f2fe873c36ff339f9b86e0a63d2102b24d3c9b2417b48a69edf987",
+      "en_sha256": "71176c7d34e7805e81f5fd17a3b71550e2998308d85d2bcc66e56e7ce3d22e61"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hę? To Limbus Company go nie zabrało?",
+      "kr_sha256": "67159000354374ed3d84f4afe7576404c4cb5f399a55cbbc2d06248b5530df56",
+      "en_sha256": "e3ff332f28c6cee2486b113eaa050ad80e9dbb92db46988090c99c7ed450a764"
+    },
+    "dataList[id=35].content": {
+      "pl": "Chcieliśmy, ale T Corp. tak stanowczo upierała się przy swoich prawach, że nie dało się nawet porządnie negocjować. Sam byłem ciekaw koncepcji odbierania czasu, ale… cóż począć, choć szkoda.",
+      "kr_sha256": "782fd6ce38167b8274d2bd3b96327fef1d076b8aea726e7a970512fa5afe72a4",
+      "en_sha256": "64584ce21ac3e6d771b3055faa525cd320d3d06bcd43b57d7236b9718372813b"
+    },
+    "dataList[id=36].content": {
+      "pl": "Zaraz, to znaczy, że to coś zaczynające się od HE… to nowy numer seryjny?",
+      "kr_sha256": "0395c0c8af14cfab4bbde2b06e1059ea2c64b5d9fae5019d0438659fbc4fc794",
+      "en_sha256": "7192de1d5f25587ba7ed8df9490f0d75010c3919f26c6c9bb0ea3cacfc9dfaee"
+    },
+    "dataList[id=37].content": {
+      "pl": "Owszem. Pochodzenie i forma Zniekształceń są niestabilne i niepewne, a do tego trudne do obserwacji, więc pominęliśmy te informacje i wpisaliśmy w ich miejsce typ grzechu i przewidywaną skalę szkód.",
+      "kr_sha256": "ff8bbb4408350d3c932e05ac8a3f847bb92a6ce55c7f5f4618aaf5d9e0a6f9a9",
+      "en_sha256": "ecf977ae9255f07f81872eebd6fbf857316c5f2374292e3eac354b60a3256cb1"
+    },
+    "dataList[id=38].content": {
+      "pl": "Typ grzechu… PI, czyli Lenistwo.",
+      "kr_sha256": "62e5d68e22f12d2f01ba4b8cd69dd566afa99fc11f586b5b11305a6aa12d9737",
+      "en_sha256": "76a771a8e12b49613e0f1c4722765b130b4316487078c48f3da847b6859d8d57"
+    },
+    "dataList[id=39].content": {
+      "pl": "Klasyfikacja wzoruje się chyba na Peccatula.",
+      "kr_sha256": "a4d1d040bf27ca3fe2e5fdb53539cfcea73ffe18a6008c06c11444fb5569a364",
+      "en_sha256": "2a4f239be71df2e660a281bd1d0d4fde382a3429ed6e80daedd69ed5c820c9ee"
+    },
+    "dataList[id=3].content": {
+      "pl": "Choć kilku Grzeszników ma tak koszmarny charakter pisma, że moi badacze trochę się namęczyli.",
+      "kr_sha256": "1a89e0c7ba4c272821f59125306dcbc4480fc4bbac2694f3a82b67b2e6bb339a",
+      "en_sha256": "1b57251da2e18c541e91c0843c5a4df9393e36df70614282aec09f267d79014b"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ściśle rzecz biorąc, to jedna i ta sama gałąź. Zamiast mówić, że wzoruje się na Peccatula, należałoby raczej powiedzieć, że Peccatula są zarazem źródłem i produktem ubocznym Zniekształceń, więc i typ dziedziczy się po nich.",
+      "kr_sha256": "c4c3dbb6e69784127693c1fa2a24d08a39ded30f7e81723a4131e8bfd463b274",
+      "en_sha256": "f44c23c73f67600646f0c582e0d7a8d21548d296eb340931bf3153fd0107d9b3"
+    },
+    "dataList[id=41].content": {
+      "pl": "A co to przewidywana skala szkód?",
+      "kr_sha256": "309ee28edd3d765cb946cade49970535a9f97c379a1def1f8c770444a2c283e2",
+      "en_sha256": "5b4ae2975d81e701ede9250593e85fa74bdef245191baa973de69596482a011f"
+    },
+    "dataList[id=42].content": {
+      "pl": "To chyba coś jak… siła bojowa. Mówił, że klasy Anomalii ustala się według ilości wydobytej Enkefaliny, a to nie pasuje do nas, bo my musimy z nimi walczyć.",
+      "kr_sha256": "4c4624622be9d1ba70334efb0c5a1ac00dd067305183c31b24fac20885985127",
+      "en_sha256": "78fe7926980ce7edbf99bb8bddf7c4585b1d3cd1d2eba62087c71713dfef67df"
+    },
+    "dataList[id=43].content": {
+      "pl": "Przełożenie pojęcia siły bojowej na liczbę w numerze seryjnym było kłopotliwe. Przy pewnych osobliwych cechach takie skale tracą sens.",
+      "kr_sha256": "b993e97b0d9dba5bd3743c21eae6e71c448190a252b026ef853f47f8baf2fd46",
+      "en_sha256": "1ca4d42278483ac28bea582c56837e0f9426fe2b72de1485d764cea716eaddcb"
+    },
+    "dataList[id=44].content": {
+      "pl": "Dlatego obliczyliśmy i wpisaliśmy przewidywane maksymalne szkody, jakie poniesie personel Limbus Company, wdając się w walkę.",
+      "kr_sha256": "99291ba4fd3f802471cf6f142e8486235d229cb3d00db14f7cdfb2732ecae1fe",
+      "en_sha256": "20362778d30d8914ee29ca68187bde88d4e308d8da717fc3344c586a3b858464"
+    },
+    "dataList[id=45].content": {
+      "pl": "Rozpruwacz Czasu nie stanowił wielkiego zagrożenia dla Grzeszników z racji waszej szczególnej natury, ale ludziom oddelegowanym z działu LCC mógłby zadać obrażenia bliskie natychmiastowej śmierci.",
+      "kr_sha256": "75a734c1e39b640fb98d890e63e7c91ad675104d9a8ce3084ed01cb7d7b5e91b",
+      "en_sha256": "0134f796ce1ff81a3a2483ffc10d39b0a75273fd2d03a12e267a96550ffe6795"
+    },
+    "dataList[id=46].content": {
+      "pl": "Dlatego w skali od 1 do 10 przypisano mu wysoką wartość: 6. Rzecz jasna, dopóki każde Zniekształcenie ma swoją specyfikę, i ten system nie będzie doskonały. Nie zapominajcie, że to wartość wyłącznie orientacyjna.",
+      "kr_sha256": "2b97953d1d2bd85588b5b2d9bafb3d2f33d15265a0668a8df45195e223ab75fc",
+      "en_sha256": "73ef5057ddd3c10a57f1016103287a6fa857ac0bdda48e413dae442f6a5ef80d"
+    },
+    "dataList[id=47].content": {
+      "pl": "Czy dotyczy to także Anomalii, a nie tylko Zniekształceń?",
+      "kr_sha256": "c467363d4a51df2ec13d1340902df8d8b912160d0587d01ef171d177d024097c",
+      "en_sha256": "53bf6f8622a8c560018d11a483d8f84cebc6dfe5e36486fe3cc81aebf3d506af"
+    },
+    "dataList[id=48].content": {
+      "pl": "Taki jest plan. Przed numerem seryjnym będziemy podawać zarówno klasę, jak i przewidywaną skalę szkód.",
+      "kr_sha256": "f2fb0427333a738a73424a4b67ae9d00855bafefc9ab7c31db9b95f4e9473827",
+      "en_sha256": "7c5e9a54054d145ad11f946c377fc70ecdd43063f2623ed2e58fded11910925e"
+    },
+    "dataList[id=49].content": {
+      "pl": "Skoro już przy tym jesteśmy, możemy pójść obejrzeć tamto.",
+      "kr_sha256": "074d26dbbf8ce8ca0589b775d47bbb3f2193756298920aafe7f6763f0ba70499",
+      "en_sha256": "6918ee7be040221f27261c633fed1ae0f4b9b7b46c336f7b39ba4453c35d6319"
+    },
+    "dataList[id=4].content": {
+      "pl": "Raz spieraliśmy się między sobą o jedną literę przez jakieś trzy godziny.",
+      "kr_sha256": "4e3ca68ee9b6571f4f393261563f0f1ced06053e56df6aa4c1200c0a9ea9ec73",
+      "en_sha256": "d06f9722b5f0317a6aa9bd5355a7272c717476b336926313f592c2ceae01d217"
+    },
+    "dataList[id=50].content": {
+      "pl": "T-tamto…?",
+      "kr_sha256": "cf9b630bed112ec6cc5556724724506bf3e4429e3cd97792882b5c2ac40cfec1",
+      "en_sha256": "4521aa6eef8c58453070a4219dced9e88508aa094925bbe87237e01767ee29fa"
+    },
+    "dataList[id=51].content": {
+      "pl": "Chodzi o Monolith. To jedno z przedsięwzięć Limbus Company o najwyższej oczekiwanej wartości.",
+      "kr_sha256": "c423be2f4631abc9771417310c668595efe6fcef69bb36fdf2f094bd77c0135e",
+      "en_sha256": "007c08b5929eafa8b91878d03d943f3698b5e4a3285e4223adfd6179615e3aa1"
+    },
+    "dataList[id=52].content": {
+      "pl": "W tym sensie opracowanie metody transportu Monolitha oraz ujęcie w reguły zarządzania nim i procesu jego obróbki to doprawdy znakomite osiągnięcie.",
+      "kr_sha256": "de93486b648ee09a4c811e2c58c08827c996011c54f588c089667d66cb99f3da",
+      "en_sha256": "861a7e39ffc1e327c0217cd51f63ff45794776fdded47b25aba57df61accf10f"
+    },
+    "dataList[id=53].content": {
+      "pl": "To rzecz niebezpieczna. Czy aby słusznie jest jej używać…",
+      "kr_sha256": "fde94c71332b963c2ea44226be3cfb5bd054f118ad7950f34791da785d3156b9",
+      "en_sha256": "901910801e64eed83184ed52e4329909d094bb6f60912d3e708c3309837eb582"
+    },
+    "dataList[id=54].content": {
+      "pl": "Wszystko jest niebezpieczne. Nie istnieje nic, co by niebezpieczne nie było.",
+      "kr_sha256": "f2f83be5c9fa4766a762a28adf194947277c18c6c70fcb3580929291cb4027d0",
+      "en_sha256": "35835b9b1df5874b37f0b56e2c3d9e366db1d69b54695831c309fa5074e14af9"
+    },
+    "dataList[id=55].content": {
+      "pl": "O tym, co niebezpieczne, zawsze rozstrzyga miara.",
+      "kr_sha256": "624d242f7628ef8b0ef3828f02f2e29dc78414b1c28b85a3bb649c5ad4a037f0",
+      "en_sha256": "fe665fe8768e29355ab1d86cf47eb0909b1f688745b3049dbe98119771ebaf09"
+    },
+    "dataList[id=56].content": {
+      "pl": "Jak wiecie, ten Monolith to urządzenie, które wymusza Zniekształcenie.",
+      "kr_sha256": "6878bd99395e4904538fe86d22d63ebab1654c0c4e557fb7bf29c98b608cbdcb",
+      "en_sha256": "6f61f2fe207f24835c60343697abd9e6e1a0d9f6351c20791c4e94badc4a5647"
+    },
+    "dataList[id=57].content": {
+      "pl": "Monolithy, podobnie jak Złote Gałęzie, są rozsiane po całym Mieście i szerzą się… niczym choroba: od Palców i Syndykatów w Zaułkach, a dziś już po wielu firmach, dużych i małych.",
+      "kr_sha256": "e76d382132331aac11feceb8683ff66cd4affec802f79370ececd67694726788",
+      "en_sha256": "d69853e5e0f7acc2892ec4220192ff0af4db4a700f0746cea053d8eb82a42355"
+    },
+    "dataList[id=58].content": {
+      "pl": "Co więcej, podobno niektóre Skrzydła rozpatrują tę kwestię jako sprawę priorytetową.",
+      "kr_sha256": "bcb6c6bf99142ac5bedf2ae1b7e60333fef77dba26332addcaf2a01433fa2f3c",
+      "en_sha256": "a1b1b63facb6d0a904ac1d433490dee40f58d2f83e35a58bd282e5c37a1675e7"
+    },
+    "dataList[id=59].content": {
+      "pl": "Na szczęście zaczęliśmy odzyskiwać i badać Monolithy szybciej niż one, dzięki czemu dziś rozwijamy działalność aż po ich obróbkę i sprzedaż.",
+      "kr_sha256": "7f0e0e7760791bae9f63c8660ff588a1dbfcbf8b25d673066e5846c9a47d5354",
+      "en_sha256": "11de706aae70074d6bb8bafd3cb46e4bc0bfd1658a8479e7a3499fd4a1e28d8a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Heh… Nawet ten cholerny guwerner dał sobie spokój z poprawianiem.",
+      "kr_sha256": "b28d54e62c2504faed52ae0a69ee5681720a567200139c188a4a4026f2dc7ca8",
+      "en_sha256": "636726277330fc0ea206ff56f7f6432aa1e67386d79a5a1750735ffa69f4703b"
+    },
+    "dataList[id=60].content": {
+      "pl": "Gdybyśmy byli choć trochę wolniejsi, kto wie, czy nie musielibyśmy walczyć ze Skrzydłami o wpływy. Czyż to nie szczęście?",
+      "kr_sha256": "ee5ac149ce722cce94981691cdeefd08db136e1c5d7ac787b0128e1600ed315c",
+      "en_sha256": "c4dfbebf07bbb3bd0b02bab16295c2a0e7cd030d23b06202b10da8e36794a3c8"
+    },
+    "dataList[id=61].content": {
+      "pl": "Wówczas i ja, i wy moglibyśmy naprawdę musieć stanąć do walki ze Skrzydłem.",
+      "kr_sha256": "821990a42d2f64bda2fe0a232d032752a67d6b1a86ae696c02a655005a301839",
+      "en_sha256": "9c77974f4fc9dffe74c999b38361278124fafa6d8c0c6dd790bf46a7d2265944"
+    },
+    "dataList[id=62].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=63].content": {
+      "pl": "Mam pytanie. Co by było, gdyby Miasto nadało nam klasę zagrożenia?",
+      "kr_sha256": "a1b7e4d3bbe28fd20c1b66bb58a2486d09041b38e714e8a9dcfbca21f7394f5b",
+      "en_sha256": "d97379f9da282d0e4eeb941f0e4af3349ecdd59ebd20edff0f972783422e5a67"
+    },
+    "dataList[id=64].content": {
+      "pl": "Isia? Po co pytasz o takie niepokojące rzeczy?",
+      "kr_sha256": "2cd7adec205657634f8d0b1c1a2b145ced7d19a3f08c5b29da25895e43caa5f7",
+      "en_sha256": "9cb871189a19e1448adfa0d27b8b0c35192f7e18b05ce0d12e572864f70f2636"
+    },
+    "dataList[id=65].content": {
+      "pl": "No bo… przez nasze umowy może dojść do sytuacji, że narazimy się Stowarzyszeniom… I wtedy całkiem ważne jest wiedzieć, na jakim jesteśmy poziomie.",
+      "kr_sha256": "0c265c05ab35665c9a0ba514651b72fdc4a1cd6d8f9a93c24a14f122d2e02810",
+      "en_sha256": "5b1656ed6e3b65d259a654ad3313ec3ecc3164e97d7b97601b49d3a13b945e4e"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Wiedza raczej nie zaszkodzi.",
+      "kr_sha256": "26a1f08728e66cd55f68a05939584177ede90d07f6a931883ab6ab15420dc951",
+      "en_sha256": "9027c6f364b3f67cfcb741f2266b126e3d7a56f5c3500a068867ec887fe5af26"
+    },
+    "dataList[id=67].content": {
+      "pl": "W skali od Pogłoski do Gwiazdy Miasta… przypisano by wam coś między Plagą Miasta a Koszmarem Miasta.",
+      "kr_sha256": "796ac8deba6848a204716333ae61d298bb00ce372ccf3f570869537f7a0c7aeb",
+      "en_sha256": "5d10ffbab89548a255560c97363bdbe8544e31f621a1c55ccedbfe3bd2c84476"
+    },
+    "dataList[id=68].content": {
+      "pl": "G.M. nie wchodzi w grę?",
+      "kr_sha256": "a6bae4ccba016618c137d1636b0138eeb2935036c03b040fddcc150a5cb9c3c9",
+      "en_sha256": "b964a3ef658385f92ba640dc8594885b957e96f2ad9b8dd785507e2ab1b7660c"
+    },
+    "dataList[id=69].content": {
+      "pl": "Jakbyś wręcz chciała dostać klasę zagrożenia… Hmm.",
+      "kr_sha256": "dbe1a6bfe5462df7da7f608fdebcf83ca57374332d8ad3571ac966d355ab3a5d",
+      "en_sha256": "ebe5461705f62820ef5f0e27f53fba48cbc8c5342cde1c6946c0a94efb962ff2"
+    },
+    "dataList[id=6].content": {
+      "pl": "Heathcliff z dumą potarł nos i wyszczerzył zęby.",
+      "kr_sha256": "96c20638bb6ef22129f11036f48b6e012a723e26a7d2284b21878cd6fea7869a",
+      "en_sha256": "a4f224f26ce20fc683ceaa3d4c795191dc0882c407b28a55afdd2b79e49d8317"
+    },
+    "dataList[id=70].content": {
+      "pl": "To prawda, że potencjał i ryzyko związane ze wskrzeszaniem i technologią Tożsamości są duże i na pierwszy rzut oka wyglądacie dość groźnie. Ale… macie przecież wyraźny słaby punkt.",
+      "kr_sha256": "5466a282f05e1f8e3da5281eef58191d165b71ad0cbe8112b43d0520a332aeca",
+      "en_sha256": "e5d7caaa243cdc6359d81500bb22cfa719daf5c7985b7413d6574ec6cba6ea48"
+    },
+    "dataList[id=71].content": {
+      "pl": "Tak. Jeśli Kierownik zginie, wszystkie te zdolności przepadną.",
+      "kr_sha256": "dc028c46df08de9ef921e5a92268202f328ac2b9e19b5d2e5d10a3b7ca8bd017",
+      "en_sha256": "73aaf87b685cbb73f7bd24591e219400331450c17f978df6066e6d2c1b7b4e6b"
+    },
+    "dataList[id=72].content": {
+      "pl": "A nie możemy go po prostu chronić…?",
+      "kr_sha256": "1d30b37af157dcb078c44077dd57188c24aaf11c2e07d9728a34c64b58290d66",
+      "en_sha256": "f356527ed95a60628ab78f8d89522e9b3cb8246776d5efd47d9c26dc00209a2c"
+    },
+    "dataList[id=73].content": {
+      "pl": "Zdumiewa mnie, że możesz tak mówić, pamiętając wrogów, których napotkaliście.",
+      "kr_sha256": "cbe651fb495074ec1ade624b90ecece55702bd8f40ed1cdbd7bf824c874251c9",
+      "en_sha256": "9364d189b1d5d34893f2a0ac82331cb6bfa5e3e5c985c5088a1c4a488de68040"
+    },
+    "dataList[id=74].content": {
+      "pl": "Nie trzeba nawet wspominać takich osób z waszych raportów jak Fikser Siegfried czy Starszy Brat Ricardo… Gdyby Grzesznik nr 3, który stoi tuż obok was, z całych sił obrał za cel wyłącznie Kierownika… zdołalibyście go obronić?",
+      "kr_sha256": "f6e54daf74f5722981ca96e92aebb23bf63330b0c8d536b31abc91b4eaff7b73",
+      "en_sha256": "6f6958d69aa9df657b1e8329217fd1d61637b3baa5e7bcb6bc16b6ac872a60bd"
+    },
+    "dataList[id=75].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=76].content": {
+      "pl": "Skądże. Po prostu żyjecie w świecie, którego bieg sprawia, że tak się nie stanie, że Kierownik zostaje zachowany…",
+      "kr_sha256": "1c516d61b677521866873163b005c3734fc493b1280f5e787afc8f5794e7af20",
+      "en_sha256": "1513f8e451031402c7bba72b78e7344b301656bbbc6187f926ee0ab983995f72"
+    },
+    "dataList[id=77].content": {
+      "pl": "Na tym proszę poprzestać, Hohenheim. Jeśli powie pan coś więcej, Faust podda pod obrady karę dyscyplinarną dla pana.",
+      "kr_sha256": "e7d21295a2c3b1d8b1b1c763f2e285cc17531d5fdce714d5ecaaf4c4c4dcd1ca",
+      "en_sha256": "683ebe678bf22afeab95767d60d0a93b1ae05bc368174eab40c47e2ba0bc36a4"
+    },
+    "dataList[id=78].content": {
+      "pl": "Nadal ani słowa? No cóż… W każdym razie macie potencjał, by kiedyś sięgnąć Gwiazdy Miasta. Choć najlepiej by było… w ogóle nie dostać klasy zagrożenia.",
+      "kr_sha256": "efecdaca3d83b5591968e70d860d3411fcfa5d4b1788b7cffa9a964ff0dff5a7",
+      "en_sha256": "1dea6bf888457ef21d1cb23d2b45d15b7733ceee50aff80abb87f796a06cb0d7"
+    },
+    "dataList[id=79].content": {
+      "pl": "Pamiętajcie też, rzecz jasna, że wszystko to dotyczy sytuacji, w której Limbus Company was wspiera.",
+      "kr_sha256": "b1c250a52afa9a5c0b7b131f64d293a8073f842d0dd8325eec8fb908b0b45c02",
+      "en_sha256": "3fa869276dc3befb0e1d39310647c9dd9a637a0ab864f636ccf07e175d76ee70"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jak wiecie, obecny sposób nadawania numerów seryjnych ma poważną lukę.",
+      "kr_sha256": "c8394f98f6ad09543422a7b137967b7745f322829e0234c98e72224fdfcdda5c",
+      "en_sha256": "dfda7ba69759cc014ed68c4748809b273480b21a4832b29575ec09d29d601e8c"
+    },
+    "dataList[id=8].content": {
+      "pl": "Anomalie to twory dawnej L Corp., więc i system ich klasyfikacji musieliśmy przejąć od niej.",
+      "kr_sha256": "6bbfcdeffc2cbc9bb189d1acf277401a3143d5935755761adabe3e4a261d541a",
+      "en_sha256": "03254d2daf4006cd9e47bdcbc7dd816653a28331d95f39ff8bf9ceaeda2d1f4b"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jednakże w numerach seryjnych nadawanych przez dawną L Corp. klasa zagrożenia oznacza ilość produkowanej energii.",
+      "kr_sha256": "365d9ec26ecb00faa9c39b7e8155eaa0ea6015dfc9b79586b620e91f3c2bfaf1",
+      "en_sha256": "6f21cbb79986a32bfce0f8896ea9481a7337bbae319fdafc2f47df59f96599cf"
+    }
+  }
+}

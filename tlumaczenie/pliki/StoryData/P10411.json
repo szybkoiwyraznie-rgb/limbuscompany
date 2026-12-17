@@ -1,9 +1,424 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "…P. S. T.",
+      "kr_sha256": "1db2b69671245e48c9406fffd6d6f41afab3c1f3562e7ba2822c6d1e6fdf2a68",
+      "en_sha256": "3f5794ec7c441baf0097098b3b033dd9b2056f6d262339011e5347ec601beabc"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tamten Heishou spotkał ją dziś po raz pierwszy, a jednak słowa o tym, że przy zabijaniu celów szuka zabawy, zamiast trzymać się poleceń, nie wzbudziły w nim żadnego zdziwienia.",
+      "kr_sha256": "0a0c68d630a68f2bfaa5266a207284d4cfdc79c6b46456385336fe7da6e430ee",
+      "en_sha256": "d81953d1073663144538eaeaa13a24eb31e47ec7546a262817b63e5be7be8dbd"
+    },
+    "dataList[id=11].content": {
+      "pl": "Bardziej ciekawiło go chyba, że Ryōshū trzyma w jednej ręce drewnianą tabliczkę i coś na niej zapisuje.",
+      "kr_sha256": "6417d01af5203e23e38250dd327726e7e74f4cbdbdc44c5942056136a327b4e4",
+      "en_sha256": "b0f17fff49c7bc403ac9f6f3ad8c4b83c364fe21fb58fdc4294feff57e36084d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hm. Nie twoja sprawa.",
+      "kr_sha256": "c4a6eb7d5f610718eb550d714d2715f90badbe03725b05f1ec9177fdd88eb7db",
+      "en_sha256": "1d62259034df61cc0de5a1037b2f2a3fdc2146827cb8a79d8911eeec22f034df"
+    },
     "dataList[id=13].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jakby przyznając jej rację, Heishou szybko przestał się tym interesować i uważnie przyjrzał się temu, co mu rzuciła.",
+      "kr_sha256": "4358d591cf49956546d3ae26e891c6adec3e65d07ceeedc061c79e4e20dd711a",
+      "en_sha256": "69ac005634b8c6fca950c584d3619906af022baad6b83affc13bd1b1fe52eeb1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Kiedy on będzie streszczał… my możemy zajrzeć, co też Ryōshū tam zapisuje.",
+      "kr_sha256": "26c170a7968c60170883a040601c5c54624bb7ad01aab6b93827a435d6cde69f",
+      "en_sha256": "4fdf5c463eae3d27bdc30aba40d32fd55355bf4224f6c335e15cda94a24e2f13"
+    },
+    "dataList[id=16].content": {
+      "pl": "[Co za nuda. Już zabawniej jest pisać kronikę samej siebie.]",
+      "kr_sha256": "2e8317b7b6314dd55a01fe9723f4b98ea4179e92f28137697447d909503b4f7e",
+      "en_sha256": "9b919a9842b7f4cf7886ebc7cad1cf17ca4e7a61d4ad2f4c7d488ef44db92e26"
+    },
+    "dataList[id=17].content": {
+      "pl": "[Dziełem sztuki, które ktoś przeczyta, to nie zostanie, ale któregoś dnia sama mogę do tego zajrzeć i powspominać.]",
+      "kr_sha256": "398ce215dfd81c51bc5abc237929d37e94aa35237cdfb6b45e0284d4337db446",
+      "en_sha256": "52b71db5ae6e46346694531f76a68bee28782b2c341fd8ddc0dec722483408dc"
+    },
+    "dataList[id=18].content": {
+      "pl": "[Hm… Najpierw opis tła.]",
+      "kr_sha256": "c7baf1990c7de4b6d7518df8293b416a335c244388241e0c0f32427964829b47",
+      "en_sha256": "bcf67f0ae3c0c50b336c24263028d201b90e0d2e6ebee62c3e78cd7671388ee2"
+    },
+    "dataList[id=19].content": {
+      "pl": "[Wokół mnie trupy zwalone w góry. Wszędzie ślady cięć i krwi purpury.]",
+      "kr_sha256": "459e97a3c2bb42a5b7c3116e99e65e2768d4f53ae74c6082aebf6316c9a27a0d",
+      "en_sha256": "3618502b4b82c77b81e2bfcb6626bb1db43ffe28cb3c534305cdac3fd454756c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Chyba nie każesz mi… siedzieć cicho.",
+      "kr_sha256": "c7a535f60abaacb62c746e5441862937e36fec2e78a95f644a6e2813aa51bf41",
+      "en_sha256": "9bdf472ae3a6262aec5b474bc6f7171ca381cf81f369f7833f46053a5dbb117e"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hm… Rym.",
+      "kr_sha256": "e7e221f7b13b83713e21fd8c81eb15c1d3afaa97bd7ae200e439fa68de67623c",
+      "en_sha256": "367390af61a9a1922a44bbc0f38eacbad08089364547e479322303f1de7c5326"
+    },
+    "dataList[id=21].content": {
+      "pl": "Co mówiłaś?",
+      "kr_sha256": "4cd8b892573d5a1d582a8b9c561588f048386d23ffcc9c0d471dfe78ec8ae467",
+      "en_sha256": "a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nieważne.",
+      "kr_sha256": "ca980f85107875cdad982ecd953f197870e830e916820b5509509d769507ce91",
+      "en_sha256": "9cc3e24fe9d0a9d86f56f80390504afa0a9a3fbbb57ec0911fc8c11493ff9c50"
+    },
+    "dataList[id=23].content": {
+      "pl": "[Dobrze byłoby spisać to otoczenie, zanim obecne wspomnienia wyblakną.]",
+      "kr_sha256": "dba6ef0536a820fe463619fd1abff39e54ca44190315c7a83e38fc222ec80cf7",
+      "en_sha256": "1c01c52f34ca287f07930f71c580ae18cbd7c7bdb30d0ecd188d11b46eeac518"
+    },
+    "dataList[id=24].content": {
+      "pl": "[Tak. W pewnej chwili… stałam się bestią.]",
+      "kr_sha256": "911a0319ac5e8f7754b881ef42329da4d965ae0591944c1b7150386835a4c433",
+      "en_sha256": "3481ee74c6e1a13258793278ff451e13db80c77266d3af5fce19bea258de8c20"
+    },
+    "dataList[id=25].content": {
+      "pl": "[Na pewno nieraz trafiały się chwile jak lśniące dzieła sztuki, a gdzieś mi się ulotniły. Złości mnie to niepomiernie.]",
+      "kr_sha256": "74c589d2976ca9c0050cc79744948bab42cdab8f414fdbd10596aada07168876",
+      "en_sha256": "8d1ec37d6adc90515aa25630613ef3a5ec52e977b1152d500c363d69ea0430a9"
+    },
+    "dataList[id=26].content": {
+      "pl": "[…Zdaje się, że pamiętam też, jak służyłam jakiemuś panu, ale chyba nie było to takie jak teraz.]",
+      "kr_sha256": "aa5158fc7122ce6045cd398e12aa889e4d5273af8a5ebee0b57b66f84794c0ed",
+      "en_sha256": "c75c11e2519be61d45b0500ce4e5671a1532595ae65c15a6d7ad4e43674c7fde"
+    },
+    "dataList[id=27].content": {
+      "pl": "[Obecny pan też mnie nie obchodzi… Zresztą, kiedykolwiek by to było, zmienia się tylko ten, kto trzyma moje cugle.]",
+      "kr_sha256": "cde5fcd40f08f2ecbf29660560d72eb201b14a2cda107d1f819d73fedabd1cf4",
+      "en_sha256": "6be9f8209f3575fe443b021913052773431ced6db0a215024df8b221fdcb0149"
+    },
+    "dataList[id=28].content": {
+      "pl": "[Idę po prostu tam, dokąd prowadzą mnie cugle, i siekę albo odcinam to, co stoi mi na drodze.]",
+      "kr_sha256": "a1ee8763d996553a80043465244ec1c8bc0ca9ade12415c44450e54410a16f40",
+      "en_sha256": "fea710033a42d64eaad211fa80eb1cbe9d793c5a9f8faab38a37ef6ef4613a11"
+    },
+    "dataList[id=29].content": {
+      "pl": "[Dziś też tak było… i to, co napisano na tamtym strzępie bambusa, pewnie niczym się nie różni.]",
+      "kr_sha256": "d8597c806839d193e27bde99b9c835dbaccc61881879b063af91649913882528",
+      "en_sha256": "cce38175fe6a80a3b043aad4006444412668abd2826f7755bf033775a9d720b1"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zdaje się, że już mówiłem: przez te skróty się nie dogadamy.",
+      "kr_sha256": "830cbe8f7d3d497cd6a2fdbcb2726c022bf69064cd01cdc75342ce596dfd1f21",
+      "en_sha256": "b2da554cae1ef9888f23bac4c694762a9d9d05bab0634589b5f85e6d30162e60"
+    },
+    "dataList[id=30].content": {
+      "pl": "[Jedyną radością jest chyba szukanie przyjemności w ulotnym pięknie, które rozkwita w danej chwili.]",
+      "kr_sha256": "f14e8e5a521791c16d45567d2ecb9bb589f98805b8c3ff241e6b5fbe345df27e",
+      "en_sha256": "d7443a1c30018e327d36384892603f4f39f78e62270dbb841f6a9ca443db1697"
+    },
+    "dataList[id=31].content": {
+      "pl": "[Ach, właśnie. Niedawno skrzyżowałam też miecz z innym Heishou.]",
+      "kr_sha256": "4af4799db48096c789e96af3c5d05806be473d2690491638fa97f6bb1a5ba7ab",
+      "en_sha256": "f6f68e2de1b87c5b53b265c3b0c8f7bcf98608bf855cd11a153acf4dd35201ac"
+    },
+    "dataList[id=32].content": {
+      "pl": "[Poza nami, zającami, Heishou mają przecież jeszcze jedenaście gałęzi…]",
+      "kr_sha256": "297a4d8f9494c33d35a1273df7e3c981e6c7b50a1f8dad919ca19dbc5644b92c",
+      "en_sha256": "cb39afe6b47943fc86966cff21abffd39dcbe9d0090ffb28f5c90c9f17db6cf0"
+    },
+    "dataList[id=33].content": {
+      "pl": "[Może obecny pan znów pokłócił się z jakimś innym panem. Tym lepiej. Niech szaleje dalej jak rozwydrzony gówniarz.]",
+      "kr_sha256": "bb2b60bcfb3c17e1314f6bf0ab37e7155838bc4827203bc64ebc773e205c6fbf",
+      "en_sha256": "fe2aaafe5a5b75c50eaca05f60face0aa1c75748bf5bf09ad17c2fe704281dff"
+    },
+    "dataList[id=34].content": {
+      "pl": "[Wtedy będzie choć odrobinę zabawniej.]",
+      "kr_sha256": "715c73f5ff36d87a40b6cc09e6cc8a31174f47371bff89a79c69b58cb79e6ffa",
+      "en_sha256": "07db4cfcc55d3ee222b4e297f03b3b0cc8c17bba8adf7d87268f9705451d1194"
+    },
+    "dataList[id=35].content": {
+      "pl": "[A gdyby tak tym, z którym się pokłócił, okazał się mój dawny pan… Hm. Trochę wyświechtana klisza, ale przeżyć to na własnej skórze, to znowu…]",
+      "kr_sha256": "d4b1b2147e5e992970ceb11e434e51c184b47728d4826c2e0d4e1ec5f83be9a1",
+      "en_sha256": "bb437c29c6299fdb649500dc7785db086f110a1d23119ba1db12eb15a2906976"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ej.",
+      "kr_sha256": "15095601074e1a29c93db7845917f66adb164dae41d7c8d9cee695409b7d7ba6",
+      "en_sha256": "580684f8909e025d71182afbeb6c99242d62c3c6576e7e9b0b8c2ce4eaa176a1"
+    },
+    "dataList[id=37].content": {
+      "pl": "…Akurat robiło się zabawnie, a ty wszystko psujesz.",
+      "kr_sha256": "c0e201c29a94ee52688d647705d5095cf06e9edd587a43bb1ab64df8062d5f08",
+      "en_sha256": "231c6072f3c5a5dbf91ff4b386ca42ab75913408f8b218de829329e6117e9af0"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jeśli zatrzymałeś mój pędzel dla jakiejś bzdury…",
+      "kr_sha256": "d43c559f5de54e99f8059f96de6a66fce062187e49d3f9d80219d834904d1fc7",
+      "en_sha256": "40540718b61ae77c6435f8b972a299e2ca86306b6fd7d5f621a5cf1b1d19a2e6"
+    },
+    "dataList[id=39].content": {
+      "pl": "Najwyraźniej mocno się zezłościła; spojrzała na Heishou tak, jakby zaraz miała chwycić pędzel inaczej i wbić mu go w ciało, ale…",
+      "kr_sha256": "7121b0fcc2390396f69402f85b49fb50aef0a06c594c9c7ccf8e5bfef9a88b05",
+      "en_sha256": "30998ae679ff621a985e824ccd421e365067a94e0a85c637a5c16fd69844483e"
+    },
+    "dataList[id=3].content": {
+      "pl": "Haa… Przekazuję Sekretną Tabliczkę.",
+      "kr_sha256": "e3d72eaecd2188df228177f2f3710b9d6dbdbfec5e3d2e5b31522bdc98f3b9f1",
+      "en_sha256": "53f35b0249891b2ba83d901beb1fc273b69b0e5576d8d28ee71d0945f922fa68"
+    },
+    "dataList[id=40].content": {
+      "pl": "tamten tylko obojętnie odwzajemnił jej zimne spojrzenie i pomachał tabliczką.",
+      "kr_sha256": "98224874dea3c75e8d2db889157f171ad24017f7372101351e8ded03ceaf747b",
+      "en_sha256": "1679128b8e90d8236e0c1d5f247b8f20c2965bc86f406dbb4308012ba6a8dd36"
+    },
+    "dataList[id=41].content": {
+      "pl": "Po prostu czas na skoki.",
+      "kr_sha256": "ccba6e05a5a9b6450bb5f9d4266f3609c10b5b3d9bc6cb76fde016aed1e6cb1e",
+      "en_sha256": "bef6321aa635eec9dae8badb0862c0240f016c882c4df2f01057e437c76f6f6b"
+    },
+    "dataList[id=42].content": {
+      "pl": "Tsk.",
+      "kr_sha256": "f439eee4e92f845112858ee722ce3b7e9cd7ae496feaddafd638f0858fcf7cea",
+      "en_sha256": "5f0c75dc5eb114e2a877245b5ca503ae077720c96990057e4ce483f56951defc"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ryōshū może chciała zapisać także to, jak walczy.",
+      "kr_sha256": "6ae8d25dc01b65f07264cbba5fa1d8cae0062c0d1977f8a4cccff0b738091024",
+      "en_sha256": "4cb77a7deead0af432adf06faa9b55a188fc946057c080bcf167c820ca9a6ef9"
+    },
+    "dataList[id=44].content": {
+      "pl": "Bo Heishou nie potrzebują zbędnych wspomnień, które w każdej chwili mogą zwietrzeć.",
+      "kr_sha256": "0ad86e306f45be46fdf40c50f8e3aaf667e83f186ca4ea4747a257d01536ed23",
+      "en_sha256": "ff76de0e6df20f514ec3bdab5591bd8f4b36be7da77082bc783d7aca1b80425e"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ale w ferworze zadania nie da się spokojnie maczać pędzla w tuszu i pisać po tabliczce.",
+      "kr_sha256": "bc23b9a15a9f6bfe4aa2dbd700d577420c9d8e210fbf0ba70eacdae800576090",
+      "en_sha256": "8b10ff721a17cc5831c529655ea09ba15d5c26ade123917ab43867b6ec4f4a6c"
+    },
+    "dataList[id=46].content": {
+      "pl": "Heishou! Wysłali Mao, Gałąź Mao!",
+      "kr_sha256": "1cfe4fbc99edf471572be6cf49b177ff5c286ef2c52eabc8c336f01e27aad48e",
+      "en_sha256": "01f1ef37b7baa490337f05c06e70c0f456d91982c624c4951633e6b024b26edf"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Dlatego tym razem lepiej chyba popatrzeć na to na własne oczy.",
+      "kr_sha256": "206a0a91e5ccdec007ea3bc672090871dd2cc798c0b68f1d27a253b6a4973512",
+      "en_sha256": "784395d0b4a1347519c3c46ab3f9fbef787787ae385d20213c25a32ea6027225"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Oho.",
+      "kr_sha256": "26db948656edaa82244b1fb857b3da999f5eaac61eba143adddfcd6efe0da824",
+      "en_sha256": "262496442c83c97f2a7809e2fada9b901eddd29808a05e9ca6adfbc67616fc4b"
+    },
+    "dataList[id=49].content": {
+      "pl": "Oczy Ryōshū rozszerzają się, jakby zobaczyła coś osobliwego.",
+      "kr_sha256": "e06a1c9db83bde2b0db39e3d97db1b3982adf272a88296bf047c5d279d72c47e",
+      "en_sha256": "597ef79b3b73d6fcd6e5e4ff19352d2da19bed16161815bf4458c42de9d224b9"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ryōshū westchnęła ciężko, jakby gadała do ściany, i niedbale rzuciła małą drewnianą tabliczkę temu, kto stał za nią.",
+      "kr_sha256": "297210793b62059a31418ed4b7955fafe2ad4769a55601368290fd6799c66e5d",
+      "en_sha256": "58caf725d4e6f1f44bf93d56244d0ac8005aacdabb5bb76ccef5ae12c1fe50fe"
+    },
+    "dataList[id=50].content": {
+      "pl": "A zaraz potem kąciki jej ust unoszą się w szelmowskim, rozbawionym uśmiechu.",
+      "kr_sha256": "083929b2fdef951f9b8ec233292699880c0771a4e0a5104b6a67541bd975ed72",
+      "en_sha256": "2f0788b7572b534f53d479251bd71dfafee03b718e586dcbf58494e65ae18fc3"
+    },
+    "dataList[id=51].content": {
+      "pl": "Masz na sobie wytworne szaty.",
+      "kr_sha256": "18d36986ab37707ac724f224c3277fc304fb9a08211401fcea47f9e3cd11a913",
+      "en_sha256": "50adf632c8895e247f8e54e68a82f9e541650efe80400573f93e2a9a0464c028"
+    },
+    "dataList[id=52].content": {
+      "pl": "Gdzieś już je widziałam?",
+      "kr_sha256": "1af1634fbafd2dd3f9e17e0d1f1096f50fd35b3e1d973243fa49522db0a89f22",
+      "en_sha256": "7a5c2bf6bd94242d008f8899d9c0209b9099d1aaac73559e0ab81a61c7c491d6"
+    },
+    "dataList[id=53].content": {
+      "pl": "Hi, hiii!",
+      "kr_sha256": "ca35155f60f9a1b7fa9959bb0876e54daa16e585acf53045a2ee49c1817ffdf9",
+      "en_sha256": "97d5bfacb317434ab42b2cb15a4e8eae60b681b27fa38e592db7cc32578ad89e"
+    },
+    "dataList[id=54].content": {
+      "pl": "T-ty… ty jesteś…",
+      "kr_sha256": "f1cff9a6fd059d674a628f550ae93205fc847b7240776e4984f6817c3c82aa37",
+      "en_sha256": "cd8bd0fe4c7d62d6ce8facb7ad15470989690dae0ba77287896d49e33eeccc66"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ja? Jestem Ryō…",
+      "kr_sha256": "99eda7d5138bdce06ccd049063b826051d17c4d5bab71d5e9d8286712915178f",
+      "en_sha256": "3d78e8be1b588a05c75d49d1988313e1cba3c677bf784f13a2a6a8423b4a6f64"
+    },
+    "dataList[id=56].content": {
+      "pl": "Rozum ci odjęło?",
+      "kr_sha256": "d90bb2713c862bf6561bbdf469aa0c84743acbd806708726ea0cd748db11ffec",
+      "en_sha256": "d8c318b559598e3818c8fffff9b0f5bf2cc1e6f39e67b49c1dcd50ce72230948"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jesteśmy zającami.",
+      "kr_sha256": "5c9d45cc01c0605148298e50692c9cc91c1a6d143af89a05a468a707f8e05b61",
+      "en_sha256": "708a514286c59be21bd9466a50c06c5616cf52b9ac2b7b3d01a919114e2ef660"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Tsk.",
+      "kr_sha256": "7494c9e088279246c10b50af1f3a17801ea21f19bedbaa3b1ad3e3ac8941aafb",
+      "en_sha256": "c54e977a0660e628a6db8039fbdb94173ed4315c1f69739e5f9b51edf0d31b66"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nie zadajemy sobie nawzajem pytań.",
+      "kr_sha256": "98f047bdb4ba86cc7188b32604b57382c7aea39136a71ef8b35c264eb48781eb",
+      "en_sha256": "9635084a611f6258a96e9f4e5ebe5d05f155d01dc0710f3b308b64185bc6d0fc"
+    },
+    "dataList[id=5].content": {
+      "pl": "Na tabliczce, chyba z wysuszonego i wygładzonego bambusa, ktoś nabazgrał coś pędzlem.",
+      "kr_sha256": "e2bce7177e178437cdcda36d7ef18572de85b03b397ff9404a39fbf0bad76146",
+      "en_sha256": "a0ad1db46f852bffc8b3581ad65b1388146dbbb748cd7ea78e21adf1d366e928"
+    },
+    "dataList[id=60].content": {
+      "pl": "Nie wiemy nawet, gdzie które z nas mieszka.",
+      "kr_sha256": "1dc765c751312d4a80fcaae687266582848450065c3ad4be0af14871112d304f",
+      "en_sha256": "7f82d50b6b14e2630947a31f97fc8bbe652f6ccbceae6afc4ecd6f712c94fe40"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ale kiedy nadejdzie pora wyznaczona w poleceniu, zawsze zbiegamy się stadem.",
+      "kr_sha256": "52c44502fcff0ca88fa7167f3399fcdf0e30519e117f4fbdbaae3ab99a83dd3f",
+      "en_sha256": "9a6897fc5e0f84c49c56645ccd8b81f31e9422b67b967d318422e3e0ac92c15d"
+    },
+    "dataList[id=62].content": {
+      "pl": "Zbieramy się, wykonujemy polecenie i rozpierzchamy się.",
+      "kr_sha256": "2dea1eb9191d25865920fe194f92d6f1b67407eb8f2fb36ce00e64e7679e6621",
+      "en_sha256": "40ba79fd3b89800dbd9e364608b6934b1662c12c8f6e66137ca4acdbad11626e"
+    },
+    "dataList[id=63].content": {
+      "pl": "Cholera… Gdybym tylko nie stracił prawa własności do wszystkich moich Heishou…",
+      "kr_sha256": "4ffa2669a4bf3d75d74ae66fda95ac47b3e207e5874e871f892d19e4f8706cfc",
+      "en_sha256": "978ab2bf300c68cb1ad422f78977d797673c7021fc588dd2ae4d23950227c39e"
+    },
+    "dataList[id=64].content": {
+      "pl": "Że też dałem się skusić na ten dziwny zakład i postawiłem nawet Heishou… Przecież Mao powinni…!",
+      "kr_sha256": "3bf892e20f91777329bf0f07f87e6c39b42ff6e2eb5590134421d9e0dc460db2",
+      "en_sha256": "ebec5f61bdd59c69c43c4a6fa89106d271256e1c82d56d104162a8f2a77ea111"
+    },
+    "dataList[id=65].content": {
+      "pl": "…Aha.",
+      "kr_sha256": "19de9eb471273a8251bbfa2051f6b92fb0e655dc0b1ef3dcb8095782a2094e26",
+      "en_sha256": "879967e5e5c2a0d4ee64d02ea7e0b244d57fc6afe1e84ddc3dbfabe84e4abe58"
+    },
+    "dataList[id=66].content": {
+      "pl": "Ryōshū krzyknęła krótko z radości, jakby dopiero teraz zrozumiała, co ją tak bawiło.",
+      "kr_sha256": "f125d26caa8cf5860d52deb34fa08b79fe2609c44327c8e708c8ec6dfe13f7bf",
+      "en_sha256": "9ee0cb9800107ebdbca319ba870a407357bf9c8ff1ab5ae093d91dd1ebab8be0"
+    },
+    "dataList[id=67].content": {
+      "pl": "Coś mi świta we wspomnieniach… Był i taki pan, co?",
+      "kr_sha256": "fdd25d8181284ed4c76146aa54c23819b873adeb3c563f32943c41c0676adef7",
+      "en_sha256": "d8456044fd8614ff3656166cce570364ef02457c6f437d4dbb215d17afc2310b"
+    },
+    "dataList[id=68].content": {
+      "pl": "Bez ryzyka… taka klisza.",
+      "kr_sha256": "6150abb81c8bda2f111cbab480f3060114d74a27d148b8b24565b9282e7fd47f",
+      "en_sha256": "c11195a9e2aaf8c4c032d1bb2ef011dd42266c5bb826db59e64b697280b2aebf"
+    },
+    "dataList[id=69].content": {
+      "pl": "Z-zaraz! Ty… jeśli ty mnie znasz…!",
+      "kr_sha256": "17724ef408c5acf81069687fea5ca80b584cd481c5f11cf526371e2f29303faf",
+      "en_sha256": "496849ada6cd2e421c88a0fd0aaf12dfa94339766449fd6f67b94a0737d0bf57"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kolejne polecenie, jak widzę.",
+      "kr_sha256": "1b4e671d0f871de039e70cb0e15dea840cb3d849000b668fabdc33426608d7a3",
+      "en_sha256": "a39ac5940567b5597949592d948aa13955ef0ef6516ad74bbeba08b8ed3b786c"
+    },
+    "dataList[id=70].content": {
+      "pl": "Haa… Nie. Nie zna cię.",
+      "kr_sha256": "adee30e3ca43b60012e3e0fb300caec705b1c5bcaaa1631a9ec9d53b65c1db6e",
+      "en_sha256": "f5e89799a704b30987a2b04f975cbf48e504e045f084a047983dcf0b18ae7157"
+    },
+    "dataList[id=71].content": {
+      "pl": "Gdy tamten chciał uczepić się jej nogawek, towarzysz Ryōshū westchnął i zastąpił mu drogę.",
+      "kr_sha256": "10ff7500a47f393f6e7eb9b210a8dd4f37da93fe3506008e6094ce63b4214af0",
+      "en_sha256": "90449f54b0ecf1a8a0f014226dbcfaa8fe96a94bbd4c15acc498fe92b8a48bda"
+    },
+    "dataList[id=72].content": {
+      "pl": "Wiedział, że nie jest na tyle głupia, by zaprzepaścić zadanie… ale Heishou mają zasady, których muszą przestrzegać.",
+      "kr_sha256": "2bd61c9ce7dcd363b6cead36ee04fa71fe0bab05c65affbf4d3120e931c68a2f",
+      "en_sha256": "569b30636cc457dda6f895c9739702aa6993bef494a42fb514a9e9105ded5fb9"
+    },
+    "dataList[id=73].content": {
+      "pl": "Nie musimy wiedzieć ani nie wolno nam wiedzieć.",
+      "kr_sha256": "4fab3cf5ee0200a88f046a71a430072459001d620edc69e015649828ce03f717",
+      "en_sha256": "b6fabcd8a80ce56f65bb57f7a802693bed068e8af5d4b9e34351d54fda82efc8"
+    },
+    "dataList[id=74].content": {
+      "pl": "Jesteśmy czarnymi bestiami.",
+      "kr_sha256": "5e1c163d99b053def291f7a3259df481c136ff7d34b354f1deb261adeddad8d0",
+      "en_sha256": "5c460cadbbfe11806cafe965c8ca8a8ceeb27c47056e66ea9553879d387f5f8a"
+    },
+    "dataList[id=75].content": {
+      "pl": "Nie znamy twarzy tych, których trzeba zapomnieć.",
+      "kr_sha256": "4272851eb3dbb6ad64c3eaace3567fecc02b0726e856bf66f2b019652d1c93cb",
+      "en_sha256": "f9237d05a2afb890ff75cb2b701db53307c9089ba26ff00d83673f6982b11955"
+    },
+    "dataList[id=76].content": {
+      "pl": "Ach… No tak, racja. Właśnie.",
+      "kr_sha256": "4b7a4664cda41a12ac1d0966aeed5cd90f8f91f890109e9586aa3c541b0ebe8e",
+      "en_sha256": "15e6bcbd0f05b44adbb536d0f809f225000db2b92b50f3233cd681407064dbd1"
+    },
+    "dataList[id=77].content": {
+      "pl": "Ktoś jej przerwał, kiedy się świetnie bawiła, a jednak zachowuje zaskakujący spokój.",
+      "kr_sha256": "0ed7fe9f61f3f1192147ce1bfe729ae8c5150de994e8bfa8624b1255a30854cc",
+      "en_sha256": "b3ef38f3be036ba777e9df3b3d2179533fc02437013eede1b3a57e7f4b292848"
+    },
+    "dataList[id=78].content": {
+      "pl": "Wręcz… wygląda, jakby tak było nawet lepiej.",
+      "kr_sha256": "6b5bac3b107e0ca067c85513d8af325c9e4ec2834eaac6ed9351c426090c381f",
+      "en_sha256": "67411f553290c20d83387347034d906bc0605a90ebbbff41fca91a2272eb2125"
+    },
+    "dataList[id=79].content": {
+      "pl": "…Tak, to pewnie dlatego.",
+      "kr_sha256": "ef27a92a190eeab9744f85a57b06eebbe6b551191a29d1afe3d0b003630b2625",
+      "en_sha256": "d020a2ecfc873aca63b5fa9903ed9b157d8b214b9eb615c4266cea1abd29572d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Streść mi to sam. Pewnie znowu jakaś zwyczajna rzeź bez krzty zabawy.",
+      "kr_sha256": "f587024a692f21472c7d3e18f902e6398620dd5d1fcf5187412ae8ec2fdb9d11",
+      "en_sha256": "8d807ec9d9bfdf1c792a1be93b5c875d71b3f54a29b679d9e166e75b3e71dab8"
+    },
+    "dataList[id=80].content": {
+      "pl": "My tylko rozbryzgujemy krew i rozpierzchamy się.",
+      "kr_sha256": "a5f42a7adbc26a769df5f0a7ecf2509c4ac3801ccb65331f243bf7b4376ecf54",
+      "en_sha256": "eb91cc44dbd6382bcb522ee520c6ac65a0d206708751af9f6220a7de0b7c94ba"
+    },
+    "dataList[id=81].content": {
+      "pl": "Bo jej klisza dostaje właśnie kwestię, która ozdobi finał.",
+      "kr_sha256": "c9be345c98fbcf961dd07b1cfe8203e8a1a01912abf9f6dda52e7fc0becae8c9",
+      "en_sha256": "6aa84237bf61aaa7331843a36907482f4bf38aef05dc305b0c2a6374d99fd7b3"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ot… to głównie twoja wina, że zaufałeś bestii o czarnym łbie. Prawda?",
+      "kr_sha256": "bca0f199dde6562eeb107474c25b4087708ac680d0537bdfe1225b8eb1e7964e",
+      "en_sha256": "947b835c552f030d88dc72d8ff187c357741bd4f3805f68b56fd9efa591fdd7d"
+    },
+    "dataList[id=83].content": {
+      "pl": "…Dlatego śmieje się tak radośnie.",
+      "kr_sha256": "175203ac9e9523cd946dbf40f444ed9027ba4fd443393c2ff38098fe3647b6b1",
+      "en_sha256": "62abaefc2094eb19748c62b6b3f81436f135ecede9ecbde75c7cf134c5b414d8"
+    },
+    "dataList[id=8].content": {
+      "pl": "…A to co?",
+      "kr_sha256": "16831b20580a1c7164604408b21be2b743b16ebdfcbb992fdc3cbf13959ad336",
+      "en_sha256": "747151f23f578d63e8a28d763d3ef1a557dbc48e0342b24e0a236793baa627ae"
+    },
+    "dataList[id=9].content": {
+      "pl": "Może o tych jej zwyczajach od dawna krążyły plotki.",
+      "kr_sha256": "b557262b99248eb04dba767e9a9adfc39fafc8a6506c217422438af70db36218",
+      "en_sha256": "1439a5e56f628371402b6218a08c4076bb72930d1364bc46b30b094088aabd93"
     }
   }
 }

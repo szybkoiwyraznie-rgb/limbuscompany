@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kierowniku, proszę tutaj!",
+      "kr_sha256": "07c2c2a854a2017b4cf3f5b3c031d5b0c123114ef9733785aea50c63b50097ae",
+      "en_sha256": "be95588ad2a417cceb624aa863d7eb57dbe04a8d15cb43d90e8d1cefb548a45d"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Panienko Baochai.",
+      "kr_sha256": "49650865109ae9abea19c904634d87c41499fac5d41ab7180e055b23245fafa3",
+      "en_sha256": "0ac0d19996770527b0ab4358d52477179d88a95278f0f21f8e45bbd9c485a535"
+    },
+    "dataList[id=11].content": {
+      "pl": "Zostawiwszy za sobą Xue Baochai i najemników rodu Xue, którzy walczyli, odciągając Shi Yihuę…",
+      "kr_sha256": "ef6a93e3c9f279c5abe8a3b3af84b7a7ae237909174ec68a5303c3396d33485e",
+      "en_sha256": "251b18b57e3fe099075296fe17975c9adc8467d64c1aaee6fed18acfefdd1bd6"
+    },
+    "dataList[id=12].content": {
+      "pl": "zdołaliśmy w ostatniej chwili wejść za ściany.",
+      "kr_sha256": "a3a0928c99e1e5ad6c2a2491a6e7ab8a8f4a894801476f3a8e7f8c4bef2d8188",
+      "en_sha256": "06a4fba8d8bfea7fbd46ce166a3158e0aa2720596bd94255da5e94b9e04eafb0"
+    },
+    "dataList[id=1].content": {
+      "pl": "Khh…",
+      "kr_sha256": "30715a16cc355ebc1ac7452de718b27194d45b62bbf6044f394bca625635bcb1",
+      "en_sha256": "3f1e6eb116dc2f4729b5de27479662ce1ab9113ad241d6fc3bff2a5d40ec00c8"
+    },
+    "dataList[id=2].content": {
+      "pl": "Pióra zaczęły na oślep wbijać się w ściany i we wszystkich w zasięgu.",
+      "kr_sha256": "dc08de44df95c26db88c26480f63f609a228c67ac54e90bbbd0697ed877db62b",
+      "en_sha256": "ab763d8c781139f6e7342e1f085336d2c03d099b3618ad585fcec9d1c85f3754"
+    },
+    "dataList[id=3].content": {
+      "pl": "No, robi się o wiele ciekawiej. A co, jeśli w tym zamieszaniu pokój jeszcze się skurczy?",
+      "kr_sha256": "b411958add57b6833a479314b28a4f548052234f98294361f61874869a44f8f5",
+      "en_sha256": "98c5b70b5ccc8771e69e7be9852d4a7dabb5dadb3e09dacb4db07442679a3d78"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ja temu gnojowi zaraz…!",
+      "kr_sha256": "699917a270e474317ae382884eb719e28524ab9c396649ef2aef8f14ed94906e",
+      "en_sha256": "2919e0f44ce51e302a1edff1568e1ed7c3a07372e371ee768f1082b340db9d05"
+    },
+    "dataList[id=5].content": {
+      "pl": "Panienko Baochai… proszę się na razie wycofać!",
+      "kr_sha256": "2c9ff35297c265aefe60a940f0c73b4fedc6a2f82a581ab8753b1641d383a829",
+      "en_sha256": "7fe72cdc1ed77b76689e4988860bf29a04750509c0b45d70f64674b01b95baff"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie! Jak się teraz wycofam, Baoyu będzie w niebezpieczeństwie!",
+      "kr_sha256": "238c24223d60f32b81942cf9c990f1be472919d0ff21e132df8f4e40da539838",
+      "en_sha256": "e4a30a8453cf6467fa3b6d4bedce11e8e78f12ceab7e41280e517fec1f42589f"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Daiyu, Lin Daiyu!",
+      "kr_sha256": "18cfe48a3b7bfe68574bba57480b63df6a75e51f76b6907ff674dbb6b49f8a02",
+      "en_sha256": "315fe32384f4f439a99db3b0c7c334283f18aeaf1113f6b03d5d57608e2742ac"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Ty zostań przy Baoyu, dobrze?",
+      "kr_sha256": "d27c8b97bdfa42219fd46dca2288275b677b0ccc1555cb6773efb714f90d0b86",
+      "en_sha256": "491bc390486484ffdd96ac4cf487ef571b075f3efce1cc52b0100f1d15e3846d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Musisz go chronić do samego końca!",
+      "kr_sha256": "1ae0fa348d6200f6608b8e59d4082bc331b399cc80a07322f72e76f9f6d199f2",
+      "en_sha256": "c8311d5bb0dfe98f03688ec927ec473353fd6cd2af840351a28a8b9746eea95d"
+    }
+  }
+}

@@ -1,9 +1,304 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dzień 26!",
+      "kr_sha256": "1079fda5006a950421bdd6dadf4acb3280b7168015eecb8fb500a8dc352b486e",
+      "en_sha256": "6beb9c23ce3046df9ac16970051d6c99a3fd7e0898d5925e867433e9a5d2c1ff"
+    },
+    "dataList[id=10].content": {
+      "pl": "Niechaj ten zapis poświadczy, że nic takiego nie miało miejsca!",
+      "kr_sha256": "c6e6b787e565f90311508937d50d75842b03f5e3923ce436234d90cae440a794",
+      "en_sha256": "162d032da2431864f1e83e28cbda1de9ab3e26a2e276b9242a52659df075c01f"
+    },
+    "dataList[id=11].content": {
+      "pl": "Hmm, czemuż to pismo tak mi się trzęsie, hm. Trzeba wziąć głęboki oddech i dopiero pisać.",
+      "kr_sha256": "5eeb48d26a75e595f11745095418d6d5a178201a0ad46378d9d5c2f601582db3",
+      "en_sha256": "0ba92572d905a2f0a66a20fe847b2d0157eb328905b85e7042b711cd7d47ccab"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tu lepiej będzie zapisać, co od niej usłyszałam o tak zwanych Arcana!",
+      "kr_sha256": "d1145cf4291376040a3fff39fb8e5a10e581d2a134eec9a82566b2a6f4657bc1",
+      "en_sha256": "ac507af67148b635f279d4f631b6405975b2f20d7fbea8bbbf580be0b4288332"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jak słyszę, one z natury są “Magicznymi Dziewczynami”, które walczą z łotrami!",
+      "kr_sha256": "20c90d51dac876f4f8e222a95a21d8d8fd1c71f9220cd1d689a83a1456298103",
+      "en_sha256": "db4518c5dbc9d3b35f37d4fc6543daa38b951700ff5ff98307d3f2c3699efe73"
+    },
+    "dataList[id=14].content": {
+      "pl": "Od Minor po Major Arcana… Zda się, że jakaś potężna wola, która potrzebowała apostołów sprawiedliwości zdolnych stawić czoła łotrom o niezmierzonej mocy…",
+      "kr_sha256": "6b3621fc98b709b05975b9a541cbf62590fc5dd6f42f248bb5a2c26fa29ec35f",
+      "en_sha256": "063e385264cba49dce98e70a205b6c54c167590c847cf7175e4db179bd74670d"
+    },
+    "dataList[id=15].content": {
+      "pl": "…wybrała je wreszcie i uczyniła Magicznymi Dziewczynami!",
+      "kr_sha256": "a6d5e9f6c5cf460e9c61d2fd9c0c78681f7b61881e6e6f1a819462a1c68c3f30",
+      "en_sha256": "187a5acc545d1ac94188ee5a2957e0616696baca02e03367561b86d435b42708"
+    },
+    "dataList[id=16].content": {
+      "pl": "Arcana same w sobie dają magiczną moc, a tę moc może posiąść każdy, dobry czy zły… przeto Magiczną Dziewczyną zostają tylko ci, którzy nie upiją się mocą i patrzą jeno na sprawiedliwość.",
+      "kr_sha256": "305e3d35cd8394480b37ec10cef0d05d877eb83ebec43c5f4ced7dba49aa1f55",
+      "en_sha256": "65b797be633a85d213e245c60be16f2de06fed3f5c3ab11a445b61b0e38da342"
+    },
+    "dataList[id=17].content": {
+      "pl": "Rzekła, że jest wśród nich najmłodsza stażem… Zda się, że ma też kilka starszych koleżanek, ale w pewnej chwili ocknęła się i była już tutaj.",
+      "kr_sha256": "1939407fa840566cef6e2a9e3bca293ae6cf3b633434358ba12133a2e5bb10d2",
+      "en_sha256": "cd2475c3ee5c9f3940b504b428ca156ff8a57ecc9fa6c5c29aae596ec4818b20"
+    },
+    "dataList[id=18].content": {
+      "pl": "A że to właśnie ja otworzyłam wtedy drzwi i weszłam… zrazu, zdaje się, wzięła mnie za jednego z dowódców Arcana.",
+      "kr_sha256": "09756da1fc6ad7de748d131ca4ff931e37dc2912e9046fd08d9bfef068cb4464",
+      "en_sha256": "bfaa11e4217596671c24843806e81f44add4d6453c81bf8c159774f49c229f27"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ileż było w niej wrogości… Wielce się natrudziłam, nim wyjaśniłam to nieporozumienie.",
+      "kr_sha256": "27be2600c6d61abcaf66d40f9ff37390039dfd8b8fbc118db571d6ec93c05333",
+      "en_sha256": "ff89a52b31009ce3f4c870f623c09a5b4d06481fb4e3a579131cc0fe52c41098"
+    },
+    "dataList[id=1].content": {
+      "pl": "I dziś był to szczęśliwy i radosny dzień!",
+      "kr_sha256": "fbf861d6b9c8acab482f2a84dfba22f4a321411c022907382c2a03db10c0adf7",
+      "en_sha256": "b4f0b100b595f4e0193dd8bc2ccb9fd9ed1e0f42d40085044c8858a3434e78b9"
+    },
+    "dataList[id=20].content": {
+      "pl": "Magiczne Dziewczyny, Arcana… Słyszałam te słowa pierwszy raz, przeto nim pojęłam, o czym mówi, upłynęła chwila, ale…",
+      "kr_sha256": "ab2c92e30d448189c1ca082d0dd0ca1bbbe118fb0589f14b88e0c679f7948394",
+      "en_sha256": "5cdb3e367bac71b5ea39b2fe432284f46f9f06cf18ca14a7127f4df44034552c"
+    },
+    "dataList[id=21].content": {
+      "pl": "…im dłużej słuchałam, tym bardziej mi to coś przypominało!",
+      "kr_sha256": "db1c8b4005144a2ec03f7c5992d6c89b478353758fcfa8de8e66ca10bb68e586",
+      "en_sha256": "0ca2d515f4d2acb852f7f10e42ae505fe6af7517e737840e025cbc9165d5a5dc"
+    },
+    "dataList[id=22].content": {
+      "pl": "Miejskich… Fikserów!",
+      "kr_sha256": "00655914a9008bb10c3c21733fb6897f34c36baab33741213c3de5f0927d35d7",
+      "en_sha256": "997a53266dd620cbbb0227fe57fb862a99d90518f665d64c3656b5533a3b6b27"
+    },
+    "dataList[id=23].content": {
+      "pl": "Choć wstąpiwszy na służbę tutaj, w Lo-bo-to-my Kor-po-rej-szyn, musiałam porzucić wymarzony od dawna fach Fiksera…",
+      "kr_sha256": "422f8e3fd42994b0894e7a0864f2200af5b954de4579181ff4230ece0a139e58",
+      "en_sha256": "39b3fc58a2661c2a726938382a86f2320c6aeda0ec2cab3596a1fb84d3b5fcdf"
+    },
+    "dataList[id=24].content": {
+      "pl": "…gdybym mogła na nowo śnić ten sen, zostając Magiczną Dziewczyną sprawiedliwości…!",
+      "kr_sha256": "06e44ebc874aec20e00f4c924c9c29b502465bbc6853c774bedbcd7ad0d8b297",
+      "en_sha256": "0ce7ef220937e8a2a5e8d53ec557710d25274a267fec25d3acbc59d0272606cb"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach, pomyślałam, jakaż byłabym szczęśliwa…",
+      "kr_sha256": "c6a57f55e5e28539f1986be27140305ca026a85acd145a1c690cbb2a7eee6098",
+      "en_sha256": "561ea70de9b6bf6203709b991e55218998131ed91ee97a9f851e1f820f300042"
+    },
+    "dataList[id=26].content": {
+      "pl": "Natychmiast spytałam, jak można dostąpić owego “wybrania”!",
+      "kr_sha256": "26180d1ba5e25a03fa15649706df45f542f36f4c56e01b0125751ded707d6042",
+      "en_sha256": "1ed593dc7f3d681aeac1ac053cea33d24ba3490cbd5e54ccd1f70cc79527a7ae"
+    },
+    "dataList[id=27].content": {
+      "pl": "Niestety, odrzekła, że sama nie wie, czemu ją wybrano ani jak można zostać wybraną, ale…",
+      "kr_sha256": "f1ec61a307ee1e573517d45c9837894c46b54231aa332b95f417e3ef9d9a7126",
+      "en_sha256": "db2f55aaa1a0254f427361ae1adbcd151fc8af52e52a9af465e3d98ccdc98e88"
+    },
+    "dataList[id=28].content": {
+      "pl": "…kiedy ujrzałam wydobyty z niej sprzęt E.G.O, doznałam olśnienia.",
+      "kr_sha256": "15a75ab83bbacdbf7b57cb17459afceb03819b0b55fb8ea5354a8cc4a130e88d",
+      "en_sha256": "feda1731859f0efd5964b5c021b1206215d66572f88043c3e6457d8861f7b2d5"
+    },
+    "dataList[id=29].content": {
+      "pl": "Jeśli przywdzieję tę różdżkę i strój, w których zawarte są miłość i sprawiedliwość…!",
+      "kr_sha256": "9e3b2617e56af0aeab87f4f9ba82e7498c6699d0a528776b4e353c873b7c8483",
+      "en_sha256": "233ebe9bdf9bc69e4a028f0a687466c75386bcf947577b2181d7cf331e6a6d77"
+    },
+    "dataList[id=2].content": {
+      "pl": "Albowiem dziś był dzień, w którym naszej przyjaciółce, Magicznej Dziewczynie~",
+      "kr_sha256": "5ff396ddbff634eeae781b77e2aec60f8ed21a474d0d2824d02b931e61b17c1d",
+      "en_sha256": "6fa64da02687ddfd5b437e46b24782d3cebf087bff52791285320568aabb0aa6"
+    },
+    "dataList[id=30].content": {
+      "pl": "…i ja mogę zostać Magiczną Dziewczyną sprawiedliwości!",
+      "kr_sha256": "7e15887217549aecb9f3282b37bd1a037bb34e6d733f3a94496ca8bb36d1e1df",
+      "en_sha256": "db13672e30a512b3e0a79af75ee53b895cafb92cd97c7cc15cbda2eacff935f4"
+    },
+    "dataList[id=31].content": {
+      "pl": "Zrazu nie mogła w to uwierzyć. Że takimi sposobami nie da się zostać Magiczną Dziewczyną!",
+      "kr_sha256": "aed2da119a2a35fdf7589701794b8540562cd549fe6a7db627fcf8a16a645ee6",
+      "en_sha256": "5ffd879776cc1c4f2933a315d86d2b0d7046dbdac9f180ad484133632023986a"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ale… moje szczere pragnienie sprawiedliwości, mój gniew na zło!",
+      "kr_sha256": "e180354a532f53c1f0ee4adbf4d5438e32f1f031b85fef50a6fe7824b3d691ed",
+      "en_sha256": "3a2098145d9363750a029761603a6741b0f7e04eedfc85f036ede58bf98f527c"
+    },
+    "dataList[id=33].content": {
+      "pl": "A nade wszystko… gdy wyszła, by pomóc w tłumieniu zbiegłych Anomalii, i ujrzała, jak walczę!",
+      "kr_sha256": "9148c4fad9c805d6d8b3fc19bf235513ddecfcedc5ebfac9b2333e3e8133df88",
+      "en_sha256": "15549f7a12594b6485d59a6a761516e19e0af9496d92b888f223e1fc5f6cc9ba"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nawet ona pojęła… że i ja jestem wspaniałą Magiczną Dziewczyną!",
+      "kr_sha256": "e59448e895193064eb50ff76799ce52aeda91ae9d3238d05e107f44861248c0f",
+      "en_sha256": "5f0a80e017dd08d32fe7614113f074c8a6c59191129f04c10c5c14b750102512"
+    },
+    "dataList[id=35].content": {
+      "pl": "Teraz razem strzeżemy sprawiedliwości w firmie.",
+      "kr_sha256": "46e9ac41c12cefa6b554f705d92630672135fe8b6b2785ca907377700f4e256f",
+      "en_sha256": "2b29ab0d0df834c72d2a975677a62f0fdd2a3b0692425a72bc2666f135a1bb2e"
+    },
+    "dataList[id=36].content": {
+      "pl": "Choć Sephirot zarzucają nam, że zjawiamy się w złym momencie, a pracownicy, którzy stracili kogoś przez Anomalie, krzyczą na nas z żalem…",
+      "kr_sha256": "0d4f24c57adfaf6aa643eafff951231b0f25a1b36dd4e42522ddcd9aef2244a9",
+      "en_sha256": "bdd1f5efc5f025b74501dc79abcec236828368184da2b16d2203854d06d869a6"
+    },
+    "dataList[id=37].content": {
+      "pl": "…ja wiem swoje.",
+      "kr_sha256": "4daeccec326c777b9640ae870e967108a2cbb8c6e323359cd9fe03fb2cc877be",
+      "en_sha256": "d17be44eb5bed0a35403fa144c5a8cd743605f1060b22d709e69076f61e0ff34"
+    },
+    "dataList[id=38].content": {
+      "pl": "Prawdziwa Magiczna Dziewczyna to ta, która pośród takich udręk w milczeniu walczy dalej za sprawiedliwość!",
+      "kr_sha256": "579ea9c9b4ee43478bd0b3206c4dceb0bc6329de2d23ff4cb4edeee82748ee53",
+      "en_sha256": "0f0b4292f602331360c15d4add575ae05708f18b9fd4ca7c2243283b453d7533"
+    },
+    "dataList[id=39].content": {
+      "pl": "Nie są to bynajmniej rojenia rozmarzonej głowy.",
+      "kr_sha256": "25c9a00618fec096e0a9dd6aa8d11d9f79115e9e2d91b0ebf9969d95f77fd8f1",
+      "en_sha256": "57f9119a75bec3a0597c9fd2d22ccdb45a31067924180cef52e71f0652cdd7d9"
+    },
+    "dataList[id=3].content": {
+      "pl": "…opowiadałam o Fikserach z Północy, którzy wykazali się niezwykłym poczuciem sprawiedliwości!",
+      "kr_sha256": "bf6ee2dead65d7b53e606317fe1c28f3c3833b46768b08c55dd8e39488a34689",
+      "en_sha256": "bd11da9d2e17e200efe3a70b461c97edb3821a24b7008fe86dc831b56e140dcb"
+    },
+    "dataList[id=40].content": {
+      "pl": "Odkąd w istocie przeniesiono mnie do Centrali, bym opiekowała się tą Magiczną Dziewczyną, i odkąd nieustannie wykonuję wyłącznie ja pracę Przywiązania…",
+      "kr_sha256": "e180ef9f33d8723e21c92c8ba7481472b4aef3014a410678b6d9eff8a7de5532",
+      "en_sha256": "5e2bc9d4a015f80299d6d7f91684201ac29d50c89b07080bdc5a4960027b8790"
+    },
+    "dataList[id=41].content": {
+      "pl": "…doszłam nawet do stanowiska szefowej zespołu!",
+      "kr_sha256": "489fb047dca977dd91dc50a2f87f139047ea66734abe7e2424065b076768f576",
+      "en_sha256": "ef678e79b1c4526445209ff3dae043ad981b933d497d3a717afaf11d669952a7"
+    },
+    "dataList[id=42].content": {
+      "pl": "A Tiphereth rzekli, że i Mości Kierownik był rad, iż dzięki mojej opiece spadł wskaźnik ucieczek Magicznej Dzie… nie, nie, O-01-04!",
+      "kr_sha256": "47887949308ef131a02cdf6d31217ca70a8641d82833f3bd04fc58d8d28a319e",
+      "en_sha256": "d9dcefe50a01d0616a4a7546fa75fbad13d8fb154253df89340f40e4efa8ff2e"
+    },
+    "dataList[id=43].content": {
+      "pl": "Hm, hm…",
+      "kr_sha256": "65ad3ddfd28964bc696343356c65803bc9d2f5373cf699a5918eab524fc0adc2",
+      "en_sha256": "bbcd0c2b3614f37da1cde741e44d883db6a6e50912e9fb159ffeefb96e09bad4"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ojej.",
+      "kr_sha256": "7a2e03732017b761d70d96da2ef57e88af91dc4097da5640e34bf1ed121e0791",
+      "en_sha256": "f34fe6a38d10f7b4d3de5165892639085da93d5441fedb7251821577d156cd49"
+    },
+    "dataList[id=45].content": {
+      "pl": "Zaraz… Czyżby to znaczyło, że ta przyjaciółka dawniej uciekała?",
+      "kr_sha256": "19253a3548ae7f993ff113d268fea174128d270bef180fc02255360af8192a1f",
+      "en_sha256": "428d670f7de8e89ac62d8d55e0fe6e0650cd7c936b7ac391d3acae15ecc63685"
+    },
+    "dataList[id=46].content": {
+      "pl": "O ile pamiętam… od dnia, w którym po raz pierwszy umieszczono ją w izolatce w Centrali, opiekowałam się nią wyłącznie ja.",
+      "kr_sha256": "3d2f160a331f822e03b0754e6204087eb5a1cf42f48bef1af1b695695c7e3218",
+      "en_sha256": "365ba4aeebe6763496c8ea257be35e86741261371fb3fcdf8fba67011cc54bfa"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nie pamiętam… by kiedykolwiek uciekła.",
+      "kr_sha256": "baea561b88878f814c919d3f08342a60b66c904a2a8d9d7490409a5fead3c224",
+      "en_sha256": "f4b97a348b75483de7b624649930c64e37f69ceb8d523dd862610f1c39ea4991"
+    },
+    "dataList[id=48].content": {
+      "pl": "Hmm, cóż.",
+      "kr_sha256": "8d7521a88765c9eed1426eb6a7b8c25a5098ee3877ddfe69dcacb1368f97ec3e",
+      "en_sha256": "149f2acd85396726d084f9fb70425e692f164147c66c7076d1b16ee8a7a9daa7"
+    },
+    "dataList[id=49].content": {
+      "pl": "To zapewne nic takiego!",
+      "kr_sha256": "87435e713f09d88d6e48889ea38d918e9c4a8fb25d74ef5d25bd3474bc629eee",
+      "en_sha256": "0d32731306ea94b599a2399436d46153c8ddca7b95f650e52916061457ae998b"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jakież musiało być jej nudno w tej ciasnej, ponurej celi! Jej, która winna przemierzać nocne ulice, by dawać nauczkę niegodziwym łotrom…",
+      "kr_sha256": "32d22e571cb41fd1b4e3c54ead7fceda1112c22b0315668dcd911cc94d96499e",
+      "en_sha256": "3991c30a21118430b7fbd0da4e10e378f40879a5310222af24772e0b4e24128d"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ważniejsze, że już nie mogę się doczekać, co czeka mnie jutro!",
+      "kr_sha256": "3f4826a702c45102ddc7ce3b55eb633b00f7da66bc464fa726f6418d5f8a7b26",
+      "en_sha256": "0a9e25c1de7c9d2c73cfcf026a7d38d9277a94696951bc25c9d5aa0847e4a442"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie będzie spokojnie… Ano, to nie może się zdarzyć!",
+      "kr_sha256": "2c6a336af53b0841f755abcc21069e34d76ee954f8ae92f3253a6f11b55f9111",
+      "en_sha256": "2c8f471d949785073ca23630f11274b7095ac8c21ca20dbacc74338ba4023268"
+    },
+    "dataList[id=52].content": {
+      "pl": "Wtedy bowiem i ja byłabym mniej warta!",
+      "kr_sha256": "4ffc164cf4bbe49d005154a7851dc554800b29de3a20c1718654843989c789b4",
+      "en_sha256": "5bc5cc5aa467e3bdfdb484796360b47e744f42c4292b1b01551fecf851dccb92"
+    },
+    "dataList[id=53].content": {
+      "pl": "…Hmm? Czyżby?",
+      "kr_sha256": "ad016fac7f59b09e2ac8d4ee879155d229e22b22c2017524cd735d9ddda0324c",
+      "en_sha256": "e659ff822b4e9e74035ab703c93155eb6e325b70a2b1b5a413366c95167f02db"
+    },
+    "dataList[id=54].content": {
+      "pl": "Mam wrażenie, że ostatnio udzielają mi się powiedzonka tej przyjaciółki… Przecież to, że panuje pokój, nie znaczy, że przestaje się być potrzebnym.",
+      "kr_sha256": "b51d20d2fe901eec115e56e31a3912dd8c02eabe3dcc5f2d709dbd4bdd4c4d55",
+      "en_sha256": "8ae58de2df3f7db7fd8b6a553e4a0220cfd75736882af4ac8a161cede7434c19"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ekhm, trzeba się wziąć w garść! To pewnie ze zmęczenia!",
+      "kr_sha256": "9f3f5035157b895c87268367ed24fb1e329a043de18fc520dab1544b5d5c942a",
+      "en_sha256": "0e11fb0b53ce28c965cb1be5363dc1571b9ca311fc0a7bcf92cb5baafb3072f0"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ach, prawda, jutro trzeba też odwiedzić dział zwany Zespołem Socjalnym, który dziś otwarto!",
+      "kr_sha256": "a5cbdf8fdfe39797b6d152be6b0fc1a26af7d89e6cadfb248eaaa98f467632a6",
+      "en_sha256": "7aa4809f5a4722d51ead4c9101386c1cf8462a2a7bcbf1ac8277ddb223f6e30d"
+    },
+    "dataList[id=57].content": {
+      "pl": "Moja przyjaciółka mówiła dziś podczas opieki, że wyczuwa jakieś dziwne poruszenie! Kto wie… może przybyła jako Anomalia któraś ze starszych Magicznych Dziewczyn, o których mówiła, przeto trzeba się spotkać z pracownikiem, który się nią zajmuje.",
+      "kr_sha256": "bb3057f9248546ef4960b12c9d38dde976d95fca871d6ee4fcab5769300f6d4b",
+      "en_sha256": "15a5e674cfbe586b2876cd2c5f3786f6d95121801b591971e4d260b91bac318d"
+    },
+    "dataList[id=58].content": {
+      "pl": "A zatem… znów z niecierpliwością czekam na jutro!",
+      "kr_sha256": "047ac5a649234c4ad9912c57f24158e678a3cd49eac84315ad1ac2ee10762fe7",
+      "en_sha256": "1348f9909d4ff69278e2375b8885a18a9cd1c66d21b286552ee44a7352c02648"
+    },
     "dataList[id=59].content": {
       "pl": "Na tym kończę dzisiejszy dziennik!",
       "kr_sha256": "842e6f993331924314c5e294a55ee9c77d380f4b29399a643b184542b8dfbe67",
       "en_sha256": "d36cd1642c2d5f0611580e9f3fb8720a8389794e139890cbf6c3862ea1dba639"
+    },
+    "dataList[id=5].content": {
+      "pl": "Hm… Nie, nie. Mimo wszystko muszę pamiętać, czym jest w istocie: Anomalią. Jako szefowa zespołu winnam teraz także dawać przykład innym pracownikom.",
+      "kr_sha256": "3c763619ea227c8c259242312b40e01663c44d56d569f87c0f255e7478db5835",
+      "en_sha256": "079b9a44eb52201c8bafcbf5d7655c43bdbd3ba304c233531773b4aed91cf260"
+    },
+    "dataList[id=6].content": {
+      "pl": "Hm… Należałoby rzec, że wykonywałam pracę Przywiązania.",
+      "kr_sha256": "88a067448ce861370f05288e5f985b5c4831e62c462b7a67ac65ba4e1486f624",
+      "en_sha256": "3e56672a28c9f7ce4961d30dc01ca22c4bedd3030d9fa7e08a0a24175388327d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Rzecz jasna? Jam jeno przygotowywała rekwizyty po myśli Anomalii i prowadziła z nią rozmowy, by licznik Qliphoth Anomalii O-01-04 nie malał…",
+      "kr_sha256": "5dea3c83cd045d7c1ea732d25d6c5f037c0c8cad9613dded6b5a3135161b8ffa",
+      "en_sha256": "8574c59d6aa348b1d03c577e9688fd3fb2cc32cac3dec13140dc15c47b4bed1e"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nigdy w życiu~ nie czyniłam tego dla zabawy~",
+      "kr_sha256": "3d7f53af52c9cd2c882895d3f55e306f9af9e6db3efe0b81fe82a6f88def6ee8",
+      "en_sha256": "51d32cf5eda283d0c3a6c06cfd3fae57e1a9dc615aa35125277a2b09fbcadf40"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ani też nie zostawałam po godzinach, bo chciałam dostać od niej w podarunku E.G.O Gift~",
+      "kr_sha256": "b52d513188d88a2421f4c0941d963aab185c703d1f34aa30b73b316f7872665b",
+      "en_sha256": "e0d6ecef75e453fe6d3ab289bbf5253931c415d507bfb7f297ca45d7f4e5da1f"
     }
   }
 }

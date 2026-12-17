@@ -3129,3 +3129,374 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   przekładzie Tłumacza. Testy 130/130.
 - **Ograniczenie:** publikacja działa dopiero na `main` — pierwsze wydanie
   powstanie po scaleniu PR #4; na PR przebieg tylko buduje i zapisuje artefakt.
+
+## E-125 · 2026-12-12 · Audyt po pierwszym wydaniu: zwrotka `K25`
+
+- **Polecenie właściciela:** na początku sesji przeczytać dokumentację i
+  zrobić audyt poprzedniego PR — bez plików z Dysku, bez nieproszonych zmian.
+- **Sprawdzone bez zmian w repo:** wydanie `pl-build-2-c364e53f` (przebieg
+  *Wydanie* `48960635807`, *Kontrole* `48960635826` — zielone); przebudowa
+  lokalna `build_release.py --version 0-audyt` odtworzyła **oba ZIP-y bajt w
+  bajt** (SHA-256 `0597f7f7…b096` i `53a1d108…193cdf`), a
+  `rebuild_store.py --write` odtworzył `tlumaczenie/` bez różnic. Plik z Dysku
+  `LC_3_22f.md` to wydruk obecnych Czytanek (Canto III + Notatki Dantego +
+  plik ID Heathcliffa) — bez zmian; ZIP Czytanek v49 = `czytanki/` w Gicie.
+- **Audyt magazynu** (`tlumaczenie/`, 1 975 plików, 130 840 adresów):
+  0 adresów spoza `index/`, 0 pustych `PL:`, 0 znaków hangul w PL, 0
+  nieaktualnych `kr_sha256`, 0 rozjazdów znaczników warunków między KR i PL
+  (poza jednym nieszkodliwym `EndSkill` w `Skills_Ego_Personality-12`
+  2121011), 20 826 wpisów Tłumacza i 74 089 AI w plikach magazynu.
+  Wpisy AI równe EN (835) i Tłumacza równe EN (1 409) to nazwy własne i
+  tabele techniczne — nie defekty.
+- **Domknięta kwestia liczby adresów:** `index/localize/kr` ma **`195 196`**
+  niepustych, tłumaczalnych liści (po odjęciu pól technicznych
+  `NON_TRANSLATABLE_FIELDS`), a magazyn **`130 840` wpisów w `1 975`
+  plikach** (1 019 z nich leży w podkatalogach, np. `StoryData/`,
+  `PersonalityVoiceDlg/`, `BattleAnnouncerDlg/`). Różnica `64 356` to
+  **`41 093`** liści w `517` plikach, których Tłumacz jeszcze nie
+  dostarczył (m.in. 442 pliki `StoryData/` bez zwrotki) oraz **`23 266`**
+  liści bez wpisu w plikach już dostarczonych — w praktyce `title`/`teller`/
+  `place` dialogów (nagłówek mówcy jest częścią linii `[Dialog — …]`, a nie
+  osobnym wpisem) i znaczniki `표시용`/`어시스트 이름`. Wcześniejsze „76 754”
+  brało się z pominięcia plików w podkatalogach. Liczby pokrycia w wydaniu
+  (`153 234 / 195 187`) liczą się z tych samych liści — spójne.
+- **Defekty potwierdzone wobec KR/EN** (hejlistyka wskazała 141 „zgubionych”
+  tagów `[Burst]` i 58 form „Załamanie…” — po sprawdzeniu KR okazało się, że
+  tagi są zgodne z KR, a „Załamany/-a” to forma Tłumacza dla 굴절된, więc
+  **nie ruszane**): 26 adresów AI ze starą formą terminu, którego reguły
+  `K05`/`K06`/`K16`–`K18` nie objęły:
+  1. 흐트러짐 Stagger → Przełamanie — `OSZOŁOMIENIE` w `BattleUIText.break`,
+     `LimtochessUI`, `EGOgift_MirrorDungeon_7` 9231; „oszołomieni sojusznicy”
+     (EGOgift 9077); „Oszłamia”/„oszołomiasz” (Nakaz Index, `Bufs`/`BattleKeywords`
+     `IndexPrescriptStudent_2`/`IndexPrescriptEnemy_2`); „priorytet: oszołomieni
+     wrogowie” 852711. Przyczyna: wzorce `STAGGER` wymagały końcówki fleksyjnej
+     (rzeczownik i mianownik l. mn. bez końcówki nie łapały się), a `Oszłamia`
+     wchodziło tylko przez regułę EN.
+  2. 우울 Gloom → Przygnębienie — „obrażenia Posępności” w
+     `Passives_Enemy-schema` 600104/600201 (reguła `gloom` nie miała formy po
+     „obrażenia”).
+  3. 인격 Identity → Tożsamość — „Osobowości <La Manchaland>” w
+     `Bufs`/`BattleKeywords` `ParadeConcentration` (reguła `tozsamosc` nie miała
+     formy po „<…> 소속”).
+  4. 수감자 Sinner → Grzesznik — „bazowymi Skazańcami” w
+     `UI_Mission_NewReturnUserEvent` 103005002 (기본 인격 = bazowe Tożsamości).
+  5. 브랜드 매니저 Brand Manager → **Menedżer marki** — forma Tłumacza z
+     `Personalities` 10315 („Haute Couture::\nLe Noir\nMenedżer marki”, 4×),
+     a AI miało „Menedżerka Marki” (6×) i „Menedżer marki” (2×). Ujednolicone
+     do formy Tłumacza (`GachaTitle` 299, `IAPProduct-a1c10` 508/509,
+     `BattleResultHint-a1c10p2`, `NoirNailDonQuixote`, `Personality_Get_Condition`
+     10315 obie, `UI_Mission_MirrorDungeon8Event` 201003043,
+     `Skills_Abnormality-a1c10p1` 148303 `flavor`).
+  6. 죄인의 방 Chamber of the Condemned → **Komnata Potępionych** (4 adresy
+     `DungeonNode1-8` 10812/10813/10820/10821): AI miało „Komnata Skazańca”,
+     ale 죄인 w tytule etapu to „potępiony” (EN Condemned), nie 수감자
+     (Grzesznik); „Skazaniec” jest formą wycofaną (SŁOWNIK §1).
+- **Zmiana:** tabela `paczki_ai/K25_reszty_po_regulach.tsv` (reguły z zakresem
+  KR), zwrotka `zwrotki/ai/K25_reszty_po_regulach/` (12 plików, 23 elementy,
+  26 adresów) → `tools/import_zwrotki.py --ai` → `rebuild_store.py --check`
+  zgodny bajt w bajt. Reguły `STAGGER` w `tools/korekta_ai.py` uzupełnione
+  o rzeczownik (także wersaliki), mianownik l. mn. i 2./3. os. czasownika;
+  testy `tests/test_korekta_ai.py` +3 (formy rzeczownikowe, `기절`/흐트러진
+  마음 nietknięte, tabela `K25`).
+- **Wynik:** 0 wpisów AI z „OSZOŁOMIENIE/Oszołomienie/oszołomieni/Oszłamia/
+  oszołomiasz” poza świadomym `BattleKeywords.Stun` (KR 기절 = Ogłuszenie),
+  0 „obrażenia Posępności”, 0 „Osobowości” w znaczeniu Identity, 0 „Skazańc”
+  w tekstach AI, 0 „Menedżerka Marki”; Czytanki przebudowane (2 pliki: Canto
+  VIII — „Komnata Potępionych”, wydarzenia — „obrażenia Przygnębienia”).
+  Testy 133/133, `check_repository.py` OK, `rebuild_store.py --check` OK.
+- **Ograniczenie:** wpisy pozostają `origin: ai` — każdy zastąpi zwrotka
+  Tłumacza; wersji gry i pakietu nie zmieniono (wersja pozostaje
+  `27283367`), więc patch v52 dalej pasuje do builda.
+
+## E-126 · 2026-12-12 · Plik E.G.O: pasywki kart, wersja inscenizacyjna i wymiana umiejętności (pytanie właściciela o dane E.G.O)
+
+- **Pytanie właściciela:** czy dane kart E.G.O niosą fabułę / dialogi / opisy
+  nietechniczne, czy statystyki różnią się między zwykłym użyciem a
+  Przeciążeniem (Stabilne/Niestabilne), i co znaczą sekcje Czytanek
+  **Przebudzenie / Erozja / Wariant**.
+- **Odpowiedź (dane gry, bez zmian w plikach):** karta E.G.O to rekord
+  techniczny — `Egos`/`Egos-a1c9p3` mają tylko `id`, `name`, `desc`
+  (podtytuł „… 기본/전용/연출 전용 EGO 장비”, 123 rekordy, 0 innych pól), brak
+  sekcji fabularnej (w `Localize` nie ma ciągu „E.G.O 스토리”, `StoryTheaterMain`
+  to fabuła główna); jedyne teksty literackie w domenie E.G.O to pola `flavor`
+  dwóch pasywek (2021111 Faust, 2051011 Meursault). **Przeciążenie nie ma
+  własnych statystyk:** w `StaticData` nie ma ani `오버클록` (koreański termin to
+  zapożyczenie, nie 과부하), ani `overclock`; tutorial (`TutorialDesc0-4`,
+  `TutorialMainUIText`) mówi, że Przeciążenie wymusza umiejętność Erozji za
+  1,5× zasobów i PP, a Stabilne/Niestabilne różnią się tylko rozróżnianiem
+  sojuszników i ujemnymi zasobami — efekt i wartości są te same co w Erozji.
+  Różnica Przebudzenie vs Erozja jest natomiast realna (dwie umiejętności, np.
+  Yi Sang 14 → 15 mocy bazowej, 1 → 3 monety).
+- **Defekty znalezione przy tej okazji:**
+  1. **Sekcje `#### Pasywka` nie powstawały** — `build_ego.py` szukał pasywki
+     pod id karty (`Passive_Ego['20101']`), a `Passive_Ego` kluczuje pasywki
+     7-cyfrowym id (`2010111`); karta wskazuje je polem `awakeningPassiveList`.
+     W 12 plikach `czytanki/plik_EGO_PL` było **0** nagłówków „Pasywka”, choć
+     dane mają 129 pasywek dla 123 kart (7 kart ma dwie: podstawową i
+     rozszerzoną z polem `summary`). Nie powstawały też `*Wymagania: …*`.
+  2. **Etykieta „Wariant” mieszała dwie rzeczy.** Skill `…12` to `EGO_AWAKEN`,
+     ale (a) na kartach z `additionalList` (21209, 20211, 20608) jest **drugą
+     umiejętnością bojową** o własnych liczbach, (b) na pięciu kartach
+     „연출 전용” (`Egos-a1c9p3`: 201011, 203011, 205011, 206011, 211011) jest
+     **wersją inscenizacyjną** — te karty mają `awakeningSkillId` wskazujący na
+     `…12` karty bazowej, nie mają progu Erozji i nie są drugą pozycją katalogu.
+     Dokumentacja (`CZYTANKI.md`) nazywała to „sezonowymi wariantami danych”.
+- **Zmiana:** `tools/build_ego.py` — sekcja pasywki z `awakeningPassiveList`
+  (nazwa, `*Wymagania: …*` z `requireIDList` skilla Przebudzenia, `desc`,
+  `flavor` kursywą, `summary` jako `*Skrót: …*` przy dwóch pasywkach karty);
+  nowe etykiety **Wariant inscenizacyjny** i **Wymiana umiejętności** z
+  adnotacją pod tą drugą („Wersja inscenizacyjna z karty «…»…”); dobór skilli
+  karty przez `id // 100` zamiast dopasowania prefiksu (prefiks `20101` łapał
+  też skille karty `201011`); dwa wiersze w „Zakresie i zasadach odczytu”
+  (Przeciążenie = Erozja za 1,5×; co znaczą oba warianty). Testy
+  `tests/test_build_ego.py` **+4** (pasywki z listy karty, etykieta wymiany,
+  wersja inscenizacyjna pod kartą bazową, brak przecieku skilli między kartami).
+- **Wynik:** Czytanki PL przebudowane (12 plików): sekcje `Pasywka` **129**,
+  `Przebudzenie` 117, `Erozja` 105, `Wariant inscenizacyjny` 5, `Wymiana
+  umiejętności` 3, katalog 118 kart (5 kart scenicznych zostaje przy kartach
+  bazowych jako adnotacja, nie jako osobne wpisy). Testy 137/137,
+  `check_repository.py` OK.
+- **Wydanie:** Czytanki PL **v50** — `dist/LCB_Czytanki_PL_2026-12-12_v50.zip`,
+  `3 118 476` B, SHA-256 `94d5d86e…26ca`, 112 plików MD w 6 seriach (wobec v49
+  zmienia się tylko seria `plik_EGO_PL`); ZIP na Dysku w folderze kanału jako
+  `LCB_Czytanki_PL_2026-12-12_v50.zip`.
+- **Ograniczenie:** wersji gry (`27283367`) i patcha (v52) nie zmieniono —
+  zmiana dotyczy wyłącznie Czytanek.
+
+## E-127 · 2026-12-12 · Plik E.G.O: kwestie bojowe pod kartą, z przypisaniem do Grzesznika (korekta właściciela po E-126)
+
+- **Pytanie właściciela:** kwestie E.G.O mają stać **przy karcie** („że dany
+  Grzesznik mówi to i to”), a nie w jednym bloku na końcu pliku — poprzednia
+  wersja (zbiorcza sekcja `## Kwestie E.G.O`) została odrzucona.
+- **Dane:** `EGOVoiceDig/Voice_EGO_<Grzesznik>_<1..12>.json` + `Common_998.json`
+  + `Enemy_999.json`; 14 plików, 389 wierszy KR / 388 EN. Id wiersza to
+  `battle_<sytuacja>_<karta>_<wariant>` (sytuacje: `awaken` 184, `erosion` 144,
+  `upgrade` 2, `overdrive` 3, rzadkie `entry`/`sacrifice`/`order`/`ak`/`selection`).
+- **Przyczyna błędu pierwszej wersji:** parser brał liczbę **po** id karty za id
+  karty (`battle_awaken_20101_1` → 201011), więc prawie każda linia trafiała
+  poza katalog kart i spadała do sekcji zbiorczej. Id karty to stała szerokość
+  **5–6 cyfr**, a wszystko po niej (`_1`, `_1-1`, `_3-01`) to wariant kwestii —
+  jedno wyrażenie `^battle_([a-z]+?)_(\d{5,6})(?:[-_].*)?$`.
+- **Zmiana:** `tools/build_ego.py` — `self.voices[grzesznik] = [(karta, sytuacja,
+  wiersz)]`; blok `*Kwestie bojowe tej karty:*` z etykietami **Aktywacja E.G.O** /
+  **Erozja E.G.O** / **Wyzwolenie E.G.O** / **E.G.O w szale**, wstawiany pod
+  nazwą i podtytułem karty (przed Przebudzeniem); scalanie identycznego tekstu
+  pod dwoma wariantami („…_1” i „…_1-1”); karty 6-cyfrowe (`Egos-a1c9p3`)
+  dziedziczą kartę bazową, więc ich kwestia liczy się raz; wiersze
+  `Voice_EGO_Common_998` przypisane po id karty do Grzesznika-właściciela
+  (`203011` → Don Quixote) zamiast do osobnika 998; wiersze 999 bez id karty
+  (wrogowie/anomalie) w sekcji „Kwestie E.G.O bez przypisania do karty” —
+  nic nie jest gubione. Poprawka parsowania nazw tabel (`EN_EGOVoiceDig/…`) —
+  bez niej blok nie powstawał w testach. Testy `tests/test_build_ego.py` **+1**
+  (blok pod właściwą kartą, wariant nie mylony z kartą, linia karty scenicznej
+  dokładnie raz, brak sekcji zbiorczej).
+- **Wynik:** 12 plików PL — **118 bloków / 321 linii** (aktywacja 180, Erozja
+  136, szał 3, wyzwolenie 2), 0 kart bez bloku, 0 tekstów z etykietą zapasową;
+  EN buduje się identycznie. Kwestie PL pochodzą z przekładu Tłumacza
+  (`dataList[id=battle_…].dlg`); wpisów Tłumacza nie ruszano.
+- **Wydanie:** Czytanki PL **v51** (przebudowana seria `plik_EGO_PL`).
+- **Ograniczenie:** wersji gry ani patcha nie zmieniono — zmiana dotyczy
+  wyłącznie Czytanek.
+
+## E-128 · 2026-12-12 · Nazwa wydarzenia w przydziale ID/E.G.O po Tłumaczu (pytanie właściciela o „[S.E.A]”) — Czytanki v52
+
+- **Pytanie właściciela:** czy wydarzenia w nawiasie (`Season 2: Reminiscence
+  [S.E.A]`, `[Special Attendance Check Event]`) nie mają polskich nazw
+  Tłumacza (`M.O.R.Z.E.` itp.).
+- **Ustalenie:** w grze nazwy sezonów (`SeasonTitle`) są po angielsku także po
+  polsku (`REMINISCENCE`, `BON VOYAGE`…), więc `Season 2: Reminiscence` jest
+  poprawne. Ale **nazwy wydarzeń** brałem z angielskich ogłoszeń
+  (`wiedza/wydarzenia_event.json`, E-122), a Tłumacz ma je po polsku w
+  `StageChapterText` (pole `chaptertitle` rozdziałów Intervallo; wpisy własne,
+  bez `origin: ai`): `S.E.A` → **M.O.R.Z.E.**, `Miracle in District 20` →
+  **Cud w Dystrykcie 20**, `Yield My Flesh to Claim Their Bones` → **Poświęcić
+  ciało, by zmiażdżyć kości**, `Timekilling Time` → **Czas zabijania czasu**,
+  `Murder on the WARP Express` → **Morderstwo w Warp Expressie**, `LCB Regular
+  Check-Up` → **Okresowe badania LCB**, `Nocturnal Sweeping` → **Nocne
+  zamiatanie**, `Spring Cultivation` → **Wiosenne szlify**, `Twining Threads` →
+  **Splatanie nici**, `Mnestic Experience` → **Pamięć doświadczeń**; `Hell’s
+  Chicken` Tłumacz zostawia po angielsku.
+- **Decyzja właściciela (D-18):** nazwy Tłumacza; powtórki (BokGak) bez
+  wyróżnika; Special Attendance Check Event z nazwą AI „Specjalne wydarzenie
+  listy obecności” (wpis `origin: ai`; Tłumacz go jeszcze nie potwierdził).
+- **Zmiana:** `build_profiles.event_titles(texts, lang, path)` — tabela EN daje
+  powiązanie wydarzenia z rozdziałem (`StageChapterText`), język czytanki jego
+  tytuł; `season_label(..., event_labels)` podstawia etykietę; `Library`
+  (profile i E.G.O) przekazuje `lang=texts.lang`. `wiedza/wydarzenia_event.json`:
+  pole `nazwa_pl` + źródło przy wydarzeniu bez rozdziału. Test
+  `test_event_titles_follow_the_translator` (tytuł z rozdziału, powtórka = ten
+  sam tytuł, `nazwa_pl` tylko w PL).
+- **Wynik:** 46 jednostek (31 Tożsamości, 15 E.G.O) w 23 plikach PL; 0
+  pozostałych angielskich nazw wydarzeń; etykiety `Season 2: Reminiscence
+  [M.O.R.Z.E.]`, `Season 3: Bon Voyage [Poświęcić ciało, by zmiażdżyć kości]`,
+  `Season 5: Oblivion [Okresowe badania LCB]`… Wersje EN/KR bez zmian (EN
+  dostaje tytuł z tabeli EN, więc czyta się jak dotąd). Wpisy Tłumacza
+  nietknięte; testy 139/139.
+- **Wydanie:** Czytanki PL **v52** — `dist/LCB_Czytanki_PL_2026-12-12_v52.zip`,
+  112 plików MD, `3 120 608` B, SHA-256 `3391a52e…6cead`; ZIP na Dysku w
+  folderze kanału. Wersji gry (`27283367`) i patcha nie zmieniono.
+
+## E-129 · 2026-12-12 · Nazwy wydarzeń w zapisie tytułowym (uwaga właściciela) — Czytanki v53
+
+- **Uwaga właściciela:** nazwy wydarzeń mają być wielkimi literami —
+  `Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]`.
+- **Zmiana:** `build_profiles.title_case()` — wielka litera na początku każdego
+  słowa, mała na spójnikach i przyimkach PL/EN (`w`, `by`, `z`, `na`, `on`,
+  `the`, `of`, `and`…), jak na banerach Limbus Pass; zmieniana jest tylko
+  pierwsza litera wyrazu, więc wersaliki i skróty zostają. Reguła działa na
+  etykietę wydarzenia, nie na tytuł rozdziału w magazynie przebrań — wpisy
+  Tłumacza bez zmian.
+- **Wynik (PL):** `[M.O.R.Z.E.]`, `[Czas Zabijania Czasu]`, `[Poświęcić Ciało,
+  by Zmiażdżyć Kości]`, `[Morderstwo w Warp Expressie]`, `[Nocne Zamiatanie]`,
+  `[Wiosenne Szlify]`, `[Splatanie Nici]`, `[Pamięć Doświadczeń]`, `[Cud w
+  Dystrykcie 20]`, `[Okresowe Badania LCB]`, `[Specjalne Wydarzenie Listy
+  Obecności]`, `[Hell’s Chicken]`; EN bez zmian (nazwy już w tym zapisie).
+- **Testy:** `test_title_case_of_event_names` (10 przypadków: spójniki,
+  wersaliki, skróty z kropkami, myślnik w `Check-Up`); zaktualizowane asercje
+  `test_event_titles_follow_the_translator`; 140/140.
+- **Wydanie:** Czytanki PL **v53** — `dist/LCB_Czytanki_PL_2026-12-12_v53.zip`
+  (112 plików MD, `3 120 650` B, SHA-256 `78cf9183…5791`), ZIP na Dysku
+  w folderze kanału. Wersji gry i patcha bez zmian.
+
+## E-130 · 2026-12-12 · Typ karty E.G.O w plikach `ego_*` — Czytanki v54
+
+- **Uwaga właściciela:** w Czytankach `ego_*` brakuje typu danej karty
+  (ZAYIN, TETH, HE, WAW, ALEPH).
+- **Zmiana:** wiersz pod tytułem karty zaczyna się od typu — pola `egoType`
+  tabeli `StaticData` `ego`, zapisane grą (wersalikami, jak w Notatkach Dantego
+  i dialogach o klasyfikacji), obok przydziału na tej samej linii, po „·”:
+  `ZAYIN · Standard`, `WAW · Season 4: Clear All Cathy [Czas Zabijania Czasu]`.
+  Katalog E.G.O bez zmian (pytał tylko o sekcję karty — decyzja właściciela).
+- **Zakres:** 118 kart w 12 plikach `czytanki/plik_EGO_PL` — ZAYIN 22, TETH 34,
+  HE 41, WAW 20; jedna karta bez typu: `20811` „Łzy Skażonej Krwi” nie ma
+  wiersza w tabeli `ego` (lustro StaticData starsze niż karta) → `— · —`,
+  jak przydział; dane gry typu nie zawierają, więc nie zgadujemy (ALEPH w
+  grze nie ma na żadnej karcie E.G.O).
+- **Testy:** `test_card_type_sits_on_the_line_under_the_title` (typ, przydział,
+  fallback „—” dla karty spoza lustra); 141/141.
+- **Wydanie:** Czytanki PL **v54** — `dist/LCB_Czytanki_PL_2026-12-12_v54.zip`
+  (112 plików MD, `3 121 707` B, SHA-256 `76db905d…eeae1`), ZIP na Dysku
+  w folderze kanału. Wersji gry i patcha bez zmian.
+
+## E-131 · 2026-12-12 · Tagi kart E.G.O i Tożsamości w wierszu pod tytułem — Czytanki v55
+
+- **Prośba właściciela:** w plikach `ego_*` brakuje haseł kart E.G.O
+  (Płomień Czwartej Zapałki → „Spalona Dziewczynka”, Gwóźdź Klątwy →
+  „Obolały Miś”, Dożywotni Gulasz → „Bazylizupa”), a w `identity_*` tagi mają
+  stać przy sezonie, nie w tabeli.
+- **E.G.O:** tag = `abName` skillów karty — nazwa anomalii-źródła z danych gry
+  (`Skills_Ego*`), tuż po typie: `TETH · Spalona Dziewczynka · Season 1:
+  Orientation`, `TETH · Obolały Miś · Standard`. Karty podstawowe mają
+  w `abName` nazwę Grzesznika — to nie jest tag, więc linia zostaje
+  `ZAYIN · Standard`. Wynik: 106 kart z tagiem, 12 podstawowych bez.
+  Uwaga: polskie `abName` pochodzą z tłumaczenia AI (`origin: ai` w
+  `tlumaczenie/pliki/Skills_Ego*`) — do przeglądu przez Tłumacza.
+- **Identity:** tagi (`unitKeywordList` + `associationList`, E-117) przeniesione
+  do wiersza pod tytułem, po przydziale — `Standard · Limbus Company, LCB`,
+  `Standard · Fikserzy, Stowarzyszenie Seven`; usunięte z wiersza „Tagi”
+  tabeli parametrów i z kolumny „Katalogu Identity” (kolumny: Rzadkość,
+  Identity, Sezon, Grzech wyróżniony, Słowa kluczowe). 197 profili.
+- **Testy:** `test_profile` (wiersz pod tytułem z tagami, brak `| Tagi |`,
+  nagłówek katalogu bez kolumny), `test_card_type_sits_on_the_line_under_the_title`
+  (tag `Synthetic Teddy` przy typie; karta podstawowa bez tagu); 141/141.
+- **Wydanie:** Czytanki PL **v55** — `dist/LCB_Czytanki_PL_2026-12-12_v55.zip`
+  (112 plików MD, `3 120 565` B, SHA-256 `505b718b…1829`), ZIP na Dysku
+  w folderze kanału. Wersji gry i patcha bez zmian.
+
+## E-132 · 2026-12-17 · Aktualizacja gry do buildu Steam `27436545`: import `index/`, Magazyn ze zwrotek i pakiet przyrostowy dla Tłumacza
+
+- **Rodzaj dowodu:** **fakt ze źródła** (ZIP-a właściciela) + audyt na
+  żywym patchu. Wejście: `LCB_DANE_20261217_102744_b7e9a2.zip`
+  (`19 462 993` B, SHA-256 `e6d81a23…4704`), build Steam **`27436545`**
+  (patch 2026-12-17); StaticData bez zmian (OpenLethe `281f0bf9`).
+- **Walidacja i inspekcja:** `validate_collector_return.py` → `passed`,
+  0 problemów, 7427 plików (Localize 7425: `kr` 2485 / `en` 2442 / `jp` 2498);
+  `inspect_localize.py` → `local/inspekcja/LCB_DANE_20261217_102744_b7e9a2.json`
+  (2504 pliki logiczne, 999 scen `en`).
+- **Audyt (`tools/audit_update.py --old-rev HEAD --new <zip> --delta-scope items`,
+  `build/audyt_27436545.json`, `27283367` → `27436545`):** lokalizacja `kr`
+  +3 pliki (liście +241 / −12 / 14 zmienionych), `en` +3 (+241 / −7 / 21);
+  impakt: `StoryData/S633B.json` + 20 plików widoków, 261 adresów liści.
+  Zachowane tłumaczenia **130 907** (ludzkie 56 752 / AI 74 155); nieaktualne
+  (zmieniony tekst źródłowy): **1 ludzki + 13 AI**; osierocone (adresy
+  usunięte z gry): **12**.
+- **Import (`tools/import_data.py --localize <zip>`):** `index/` na buildzie
+  `27436545` — `kr` 2485 plików / 25 223 592 B, `en` 2442 / 26 135 979 B;
+  101 plików zmodyfikowanych/dodanych.
+- **Magazyn (`zwrotki/REJESTR.json` + `tools/rebuild_store.py`, wzorzec E-120):**
+  wpisy **B02** i **B05** oznaczone `starszy_pakiet: true` (B02: zmiana hanja
+  w `Skills_Assist` `40000103`; B05: 10 studyjnych statusów Sinclaira,
+  `notice_max`, `148504`, `9102603` + 12 osieroconych `limtochess_egogrowth_*`
+  i `Personalities 40401`), potem `--write` i `--check` → **bajt w bajt**
+  (exit 0). Magazyn: −16 adresów (4 nieaktualne + 12 osieroconych),
+  10 nieaktualnych podmienionych na wcześniejszy przekład zgodny ze źródłem
+  gry, 7 odświeżonych `en_sha256`; wpisy Tłumacza nietknięte (LC_PL*);
+  fabuła bez tłumaczenia (D-13, O-08). Ręczna edycja `tlumaczenie/` zabroniona.
+- **Indeks fabuły:** `tools/story_index.py` → `wiedza/indeks_fabuly.json`
+  (36 rozdziałów, 807 scen, 188 historii Identity, 11 nieprzypisanych z 1005).
+- **Pakiet przyrostowy dla Tłumacza:** `dist/pakiet_przyrostowy_27283367_do_27436545.zip`
+  (`42 099` B, SHA-256 `6789b543…606c`, zakres `items`): 1 sceny `.md`,
+  11 widoków `.md`, 33 pozycje PL wypełnione, 167 pustych, 0 nieindeksowanych
+  nowych scen; przekazany na Dysk właściciela (folder kanału).
+- **Czytanki:** przebudowane z nowych danych (`tools/build_czytanki.py` —
+  bramka `--sprawdz-czytanki` w wydaniu wykryła rozjazd), wydanie **v56** —
+  `dist/LCB_Czytanki_PL_2026-12-17_v56.zip` (112 plików MD, `3 120 703` B,
+  SHA-256 `85939c85…be77`): opis pasywy „Gdy wsłucham się w siebie…” wraca do
+  fallbacku EN (źródło zmienione w patchu, przekład nieaktualny — adres
+  `Passives_Enemy-cultivation 9102603` jest w pakiecie przyrostowym do
+  przetłumaczenia), spis META Notatek Dantego 279 → 283 i nowe hasła zestawu 15
+  (Le Kaki, Le Néant, Le Noir, Le Rouge); seria EN/KR bez zmian.
+  Paczka do gry (v52, build `27283367`) bez zmian — nowa dopiero po zwrotce
+  Tłumacza (D-13).
+- **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
+  indeksu); CI: „Kontrole repozytorium” zielone, „Wydanie” buduje się
+  (`--sprawdz-czytanki` po przebudowie).
+
+## E-133 · 2026-12-17 · Zwrotka Tłumacza LC_PL10 — Magazyn, patch v53 i Czytanki v57
+
+- **Rodzaj dowodu:** **fakt na rzeczywistej zwrotce Tłumacza** + testy
+  syntetyczne (141/141). Wejście: `LC_PL10.zip` z Dysku (10 889 758 B,
+  SHA-256 `6eab2639…cb20`; 122 pliki `PL/sceny` + `PL/widoki`).
+- **Zakres zwrotki:** w repozytorium **57 plików** — 15 nowych scen fabuły
+  (Canto VII „The Dream-Ending” b–c, opowiadanie Walpurgisnacht 5, Intervallo V
+  „LCB Regular Check-Up” i „Nocturnal Sweeping”, Canto VIII „The Surrendered
+  Witnessing” a–d, opowiadanie Walpurgisnacht 6, Intervallo VI „Spring
+  Cultivation” a–b, 8.5 Ex „Pilgrimage of Compassion” a–b, Canto IX „The
+  Unsevering” a) i 42 zmienionych (Canto VII a, historie wszystkich 12
+  Grzeszników, mówcy i miejsca, widoki Tożsamości, jednostki wsparcia,
+  wydarzenia Anomalii, komentatorzy bitwy, Notatki Dantego i teatr,
+  rozdziały/etapy/zdolności Dantego, mówcy RPG i Anomalii); 65 plików
+  identycznych ze zwrotkami LC_PL1…LC_PL9 — pominięte.
+- **Rejestr:** wpis `LC_PL10` (`"pochodzenie": "tlumacz"`, `"starszy_pakiet":
+  true` — jak LC_PL1…LC_PL9 po aktualizacji gry, WORKFLOW). Bez flagi import
+  odrzucał **40 elementów**: 28 ze zmienionym KR (głównie hanja dopisane przez
+  grę w nazwach umiejętności i pasywek Tożsamości), 11 ze zmienioną linią EN,
+  1 ze zmienionym KR sceny (E812B).
+- **Import (`rebuild_store --write`, potem `--check` bajt w bajt):** 57 plików,
+  56 794 elementy — przetłumaczonych 36 761 + 6 585 odziedziczonych powtórzeń,
+  bez przekładu 11 149, **zaktualizowanych 43 204 adresy**, 1 272 pozycje
+  słownika scen, **1 149 adresów AI zastąpionych przekładem Tłumacza**.
+  28 ostrzeżeń: 23 elementy pominięte z PL — 21 z nich to wyłącznie hanja
+  (magazyn ma tekst Tłumacza + `[漢字]`, bez straty), 2 bez pokrycia
+  w magazynie i do uzupełnienia z pakietu przyrostowego (`Skills_Assist`
+  `40000103` — zmieniona tylko kolejność hanja w źródle; scena `E812B` el. 105 —
+  gra zmieniła honorifik), 1 zmiana referencji EN (ES280A — PL przyjęty,
+  zgodny ze świeżym źródłem), 3 ruby `<ruby=…>Chachihu/Meizhelan</ruby>`
+  (hangul w znaczniku), 1 limit (tytuł Gregora 43/40 — jak w E-106).
+- **Magazyn:** +266 nowych plików (17 379 adresów — głównie nowe sceny
+  `StoryData/`), 130 zmodyfikowanych (+3 719 nowych adresów, 154 zmienionych,
+  117 ai→tlumacz). MANIFEST: przetłumaczonych **130 917 → 152 015** (+21 098),
+  Tłumacz **56 752 → 78 878** (+22 126), AI **74 165 → 73 137** (−1 028);
+  `rebuild_store --check` zgodny bajt w bajt.
+- **Paczka do gry:** `dist/LCB_PL_Polski_27436545_v53.zip` (`7 625 632` B,
+  SHA-256 `0652f5be…94fc`): 2 443 pliki JSON, **176 224 / 195 421 = 90,18%**
+  liści po polsku (Tłumacz 100 608, AI 75 616, EN 19 197; na tym buildzie
+  przed zwrotką 153 223 = +23 001), fabuła Tłumacz 68 692 / 87 976,
+  0 znaczników diagnostycznych; na Dysku w folderze kanału.
+- **Czytanki:** przebudowane, wydanie **v57** —
+  `dist/LCB_Czytanki_PL_2026-12-17_v57.zip` (112 plików MD, `3 051 672` B,
+  SHA-256 `6f8f05d9…f077`): 46 plików — fabuła od Intervallo V (m.in. 21 scen
+  Intervallo V wcześniej po angielsku), historie wszystkich 12 Grzeszników,
+  pliki ID/E.G.O, deploymenty, spis META; na Dysku w folderze kanału.
+- **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
+  indeksu), `rebuild_store.py --check` bajt w bajt.

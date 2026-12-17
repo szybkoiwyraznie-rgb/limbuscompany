@@ -6,8 +6,11 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -30,9 +33,15 @@
 ## Karty
 
 ### Kraina Złudzeń
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nawet piekielne ognie gasną w końcu, gdy je zmyć.
+- **Aktywacja E.G.O:** Zajrzyjmy do świata złudzeń.
+- **Aktywacja E.G.O:** Choćby i daremne było zmywać wszelką nietrwałość i obojętność… chętnie rzucę się w ten burzliwy świat.
 
 #### Przebudzenie: Kraina Złudzeń
 
@@ -50,7 +59,9 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 [Zatonięcie]
 Moneta 1: [Przy Trafieniu] Nakłada 5 [Zatonięcie]  
 Moneta 1: [Koniec Ataku] następnej tury skuteczność utraty SP wszystkich sojuszników -2, utrata SP przy użyciu E.G.O -2
 
-#### Wariant: Kraina Złudzeń
+#### Wariant inscenizacyjny: Kraina Złudzeń
+
+*Wersja inscenizacyjna z karty „Kraina Złudzeń” — sprzęt wyłącznie do scen, ta sama Pasywka.*
 
 | Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -61,10 +72,20 @@ Moneta 1: [Koniec Ataku] następnej tury skuteczność utraty SP wszystkich soju
 [Koniec Ataku] usuwa Oparzenie od tej jednostki i wszystkich sojuszników  
 Moneta 1: [Przy Trafieniu] nakłada 5 [Zatonięcie]
 
+#### Pasywka: Zmarszczki na wodzie
+
+Początek walki: sojusznik z najniższym SP odzyskuje SP równe najwyższemu Absolutnemu Rezonansowi tej jednostki  
+- z wyłączeniem sojuszników w Panice
+
 ### Różowe Pożądanie
-Season 1: Orientation
+TETH · Różowe Trzewiki · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ścisnę cię tylko tyle, ile trzeba.
+- **Erozja E.G.O:** Razem, stuk… stuk…
 
 #### Przebudzenie: Różowe Pożądanie
 
@@ -109,10 +130,20 @@ Moneta 1: [Przy Trafieniu] Nakłada 2 Spadki Mocy Obrony
 Moneta 1: [Przy Trafieniu] nakłada 5 zmniejszenia Poziomu Obrony  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Spętanie] następnej tury
 
+#### Pasywka: Krępujące wstążki
+
+na cel lewej Umiejętności Panelu Sterowania, na koniec ataku tej Umiejętności  
+nakłada (Absolutnego Rezonansu Żądzy / 4) zwiększenia otrzymywanych obrażeń od Żądzy następnej tury
+
 ### Rozdzieracz Wymiarów
-Standard
+HE · Zabłąkany Pasażer · Standard
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Żeby przejść do następnego świata… hop! O, tutaj!
+- **Erozja E.G.O:** Przecież wcale… nie muszę tam być… Hi, hi.
 
 #### Przebudzenie: Rozdzieracz Wymiarów
 
@@ -154,10 +185,20 @@ Atakuje cel z najwyższym aktualnym HP
 zużywa 10 Licznika [Ładunek], nakładając +2 więcej [Wrażliwość] i Szczelin Wymiarowych przy trafieniu tą Umiejętnością  
 Moneta 1: [Przy Trafieniu] nakłada 1 [Wrażliwość] i 4 Szczelin Wymiarowych
 
+#### Pasywka: Przywrócenie splątanych zjawisk
+
+przy trafieniu wroga posiadającego negatywne efekty zyskuje +1 Licznika [Ładunek] (4 razy na turę).  
+przy spadku HP do 0 zużywa wszystkie Liczniki [Ładunek], lecąc HP proporcjonalnie do zużytych Liczników (1 raz na walkę; maks. 25% HP)
+
 ### Soda
-Season 2: Reminiscence [S.E.A]
+TETH · Wellcheers · Season 2: Reminiscence [M.O.R.Z.E.]
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No i proszę~ Przemiana zakończona! Hm, pełna ładownia!
+- **Erozja E.G.O:** Mewy… ciągle słyszę krzyk mew…!
 
 #### Przebudzenie: Soda
 
@@ -201,10 +242,21 @@ Atakuje cel z najniższym HP
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 Spętania  
 Moneta 1: [Przy Trafieniu] Nakłada 5 Drżenia
 
+#### Pasywka: Krzyk mew z dalekich mórz
+
+przy pokonaniu wroga 1 sojusznik z najniższym SP odzyskuje 1 SP  
+za każde pokonanie wroga wartość leczenia rośnie o 2 (maks. 9)  
+rosnąca wartość resetuje się na początku fali
+
 ### Wrząca Korozja
-Season 3: Bon Voyage
+HE · Wędrowna Perła · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Będzie mocno szczypać~ Jak raz zatnie, to z rany już nie zejdzie.
+- **Erozja E.G.O:** Wchłonąć brud… i zrobić z niego użytek.
 
 #### Przebudzenie: Wrząca Korozja
 
@@ -253,10 +305,19 @@ Moneta 1: [Przy Trafieniu] nakłada (Rezonans Obżarstwa / 3) Licznika Rozerwani
 Moneta 1: [Przy Trafieniu] leczy HP równe 50% zadanych obrażeń  
 Moneta 1: [Przy Trafieniu] nakłada 2 Więzy następnej tury
 
+#### Pasywka: Zielony śluz
+
+przy trafieniu tej jednostki jeżeli HP niższe niż 50% Maks. HP nakłada 1 [Rozerwanie] na atakującego. (uruchamia się (Absolutny Rezonans Obżarstwa) razy na turę)
+
 ### Głuche Zawodzenie
-Standard
+TETH · Zapłakana Ropucha · Standard
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Serce wstrząśnięte smutkiem pęka… o, tak.
+- **Erozja E.G.O:** Płaczmy razem… aż ciała nam pękną.
 
 #### Przebudzenie: Głuche Zawodzenie
 
@@ -311,10 +372,19 @@ Moneta 1: [Przy Trafieniu] uruchamia [Konwersja Amplitudy] na [Drżenie - Rezona
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
+#### Pasywka: Przygnębienie
+
+przy wywołaniu [Wybuch Drżenia] na wrogu Umiejętnością tej jednostki nakłada na wroga 1 [Spadek Poziomu Ataku] i 2 [Spadek Poziomu Obrony] następnej tury. (3 razy na turę, wliczając Umiejętności E.G.O)
+
 ### Pętla
-Season 5: Oblivion
+TETH · Łowczyni Róż · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Wystarczy pobiec z prądem~ No proszę, tu się schowałeś?
+- **Erozja E.G.O:** Ha, ha! Mam cię~! Tak to się kończy, gdy ktoś nie zna swojego miejsca i ucieka.
 
 #### Przebudzenie: Pętla
 
@@ -386,10 +456,20 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Rozerwanie] celu o 2
 Moneta 3: [Przy Trafieniu] zadaje +1% obrażeń za każde [Krwawienie] celu (maks. 30%)  
 Moneta 3: [Przy Trafieniu] zadaje +1% obrażeń za każde [Rozerwanie] celu (maks. 30%)
 
+#### Pasywka: Czas łowów
+
+jeżeli [Rozerwanie] lub [Krwawienie] pokonuje wroga lub sojusznika, nakłada 2 [Pętla] na losowego wroga i zyskuje 1 [Pośpiech] następnej tury (1 raz na turę)
+
 ### Łzy Skażonej Krwi
-Season 6: Zàng Huā Yín
+WAW · Yinglong · Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Z pokorą przyjmuję winę i karę, jaką słusznie wymierzasz memu ciału.
+- **Aktywacja E.G.O:** Zadumą przesłonię czyste niebo; ofiarując to jedno ciało, wyleję na ziemię całą krew.
+- **Erozja E.G.O:** Skoro splugawione ciało nie ma nawet nieba, do którego mogłoby wstąpić… Wszystko, co zwą złem! Pozostańmy razem na wieki!
 
 #### Przebudzenie: Łzy Skażonej Krwi - Początek [汚血泣淚 - 始]
 
@@ -418,7 +498,7 @@ ta Umiejętność nie trafia wrogów
 Moneta 1: ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umiejętności  
 - te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1
 
-#### Wariant: Łzy Skażonej Krwi - Koniec [汚血泣淚 - 終]
+#### Wymiana umiejętności: Łzy Skażonej Krwi - Koniec [汚血泣淚 - 終]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -511,10 +591,27 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 Moneta 4: [Moneta Niezniszczalna]  
 Moneta 4: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 
+#### Pasywka: Płacz łzami [泣淚]
+
+jeżeli cel ginie po Umiejętności ataku lub kontrataku tej jednostki  
+- następnej tury zyskuje 2 [Pośpiech] (1 raz na turę)  
+- następnej tury nakłada na wszystkich sojuszników, wliczając tę jednostkę, 1 zwiększenia zadawanych obrażeń dla typu fizycznego i Grzechu tej Umiejętności (1 raz na turę)  
+- następnej tury nakłada 1 [Spadek Mocy Ataku] na wszystkich wrogów (1 raz na turę)  
+  
+przy śmierci tej jednostki  
+- następnej tury nakłada 1 [Wzrost Obrażeń Obżarstwa] i 1 [Wzrost Obrażeń Przebicia] na wszystkich sojuszników (1 raz na turę)  
+- następnej tury nakłada 1 [Spadek Mocy Ataku] na wszystkich wrogów (1 raz na turę)
+
 ### Wolę Być Sobą
-Collaboration - Limited
+HE · Ling · Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Mdłe światło lampy rozlało się po starannie złożonym papierze; jedna kreska wiersza została smokiem na pustym kamieniu do tuszu.
+- **Erozja E.G.O:** Jeden oddech burzy błękitny nieboskłon.
+- **Erozja E.G.O:** Zlany w jedno pogłos niech uderzy w wieczorny dzwon!
 
 #### Przebudzenie: Wolę Być Sobą
 
@@ -609,10 +706,24 @@ Moneta 3: jeżeli ta jednostka ma [Wyższy Thunderer], zadaje +(Siła [Oddech] +
 Moneta 3: [Przy Trafieniu] nakłada 2 [Zatonięcie], +2 Licznika [Zatonięcie]  
 Moneta 3: [Przy Trafieniu] zadaje obrażenia Pychy równe 25% zadanych obrażeń (maks. 25)
 
+#### Pasywka: Pisać wiersze i upijać się winem
+
+Koniec tury: spośród zasobów E.G.O zużywanych przy użyciu To Remain Oneself Hong Lu (Nieczułość, Przygnębienie, Pycha) zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu.  
+  
+zadaje +1% obrażeń za każde 1 skumulowane zużycie lub utratę [Thunderer] lub [Wyższy Thunderer] w tej walce (maks. 15%)
+
 ### Odrzucenie
-Season 8: Punctum
+ZAYIN · Mieszkaniec Metropolaris · Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem. Aaa… Aaach…!
+- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem.
+- **Aktywacja E.G.O:** Aaa…
+- **Aktywacja E.G.O:** Aaach…!
+- **Erozja E.G.O:** Nie! Nie! Nie! Nie zbliżaj się, nie wyciągaj do mnie ręki!!
 
 #### Przebudzenie: Odrzucenie
 
@@ -679,10 +790,30 @@ Moneta 2: [Moneta Niezniszczalna]
 Moneta 2: [Początek Monety] zużywa do 10 Licznika [Ładunek], po czym ta Moneta zyskuje Moc Końcową równą zużytej wartości  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Fotopobudzenie]
 
+#### Pasywka: Miasto, w którym nikt nikogo nie skrzywdzi
+
+Maks. Licznik [Ładunek] +5  
+  
+3. Umiejętność tej jednostki (poza Umiejętnościami E.G.O) zużywająca Licznik [Ładunek] lub Szczególne [Ładunek] zadaje +10% obrażeń  
+  
+Koniec tury: jeżeli ta jednostka nie była trafiona w tej turze, odzyskuje 4 SP  
+- jeżeli ta jednostka ma 2+ Podstawowe Umiejętności Ataku z Monetą Minus, zamiast tego traci 4 SP (nie obniża SP tej jednostki poniżej -40)
+
 ### Miecz Hartowany Łzami
-Walpurgisnacht - X
+HE · Rycerz Rozpaczy · Walpurgisnacht - X
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami… zna chyba żal głębszy niż wszystko inne… bo nie został nikt, z kim dzieliłby smutek…
+- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami…
+- **Aktywacja E.G.O:** zna chyba żal głębszy niż wszystko inne…
+- **Aktywacja E.G.O:** bo nie został nikt, z kim dzieliłby smutek…
+- **Aktywacja E.G.O:** Wezmę na siebie część twojego smutku…
+- **Aktywacja E.G.O:** zwiążę go wytartymi przysięgami…
+- **Aktywacja E.G.O:** niech zatonie w najgłębszym zakątku serca…
+- **Erozja E.G.O:** Niedotrzymane przysięgi… i wytarta duma… niech zakrzepną i znikną.
 
 #### Przebudzenie: Miecz Hartowany Łzami
 
@@ -824,40 +955,15 @@ Moneta 3: Zadaje +30% obrażeń przy trafieniu krytycznym
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Wrażliwość na Przebicie] w następnej turze  
 Moneta 3: [Przy Trafieniu] następnej tury zyskuje 1 [Wzrost Obrażeń Pychy] (1 raz na turę)
 
-## Kwestie E.G.O
+#### Pasywka: Z otchłani rozpaczy
 
-- **Aktywacja E.G.O:** Zajrzyjmy do świata złudzeń.
-- **Aktywacja E.G.O:** Choćby i daremne było zmywać wszelką nietrwałość i obojętność… chętnie rzucę się w ten burzliwy świat.
-- **Aktywacja E.G.O:** Ścisnę cię tylko tyle, ile trzeba.
-- **Aktywacja E.G.O:** Żeby przejść do następnego świata… hop! O, tutaj!
-- **Aktywacja E.G.O:** No i proszę~ Przemiana zakończona! Hm, pełna ładownia!
-- **Aktywacja E.G.O:** Będzie mocno szczypać~ Jak raz zatnie, to z rany już nie zejdzie.
-- **Aktywacja E.G.O:** Serce wstrząśnięte smutkiem pęka… o, tak.
-- **Aktywacja E.G.O:** Wystarczy pobiec z prądem~ No proszę, tu się schowałeś?
-- **Aktywacja E.G.O:** Z pokorą przyjmuję winę i karę, jaką słusznie wymierzasz memu ciału.
-- **Aktywacja E.G.O:** Zadumą przesłonię czyste niebo; ofiarując to jedno ciało, wyleję na ziemię całą krew.
-- **Aktywacja E.G.O:** Mdłe światło lampy rozlało się po starannie złożonym papierze; jedna kreska wiersza została smokiem na pustym kamieniu do tuszu.
-- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem. Aaa… Aaach…!
-- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem.
-- **Aktywacja E.G.O:** Aaa…
-- **Aktywacja E.G.O:** Aaa…
-- **Aktywacja E.G.O:** Aaach…!
-- **Aktywacja E.G.O:** Aaach…!
-- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami… zna chyba żal głębszy niż wszystko inne… bo nie został nikt, z kim dzieliłby smutek…
-- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami…
-- **Aktywacja E.G.O:** zna chyba żal głębszy niż wszystko inne…
-- **Aktywacja E.G.O:** bo nie został nikt, z kim dzieliłby smutek…
-- **Aktywacja E.G.O:** Wezmę na siebie część twojego smutku…
-- **Aktywacja E.G.O:** zwiążę go wytartymi przysięgami…
-- **Aktywacja E.G.O:** niech zatonie w najgłębszym zakątku serca…
-- **Korozja E.G.O:** Razem, stuk… stuk…
-- **Korozja E.G.O:** Przecież wcale… nie muszę tam być… Hi, hi.
-- **Korozja E.G.O:** Mewy… ciągle słyszę krzyk mew…!
-- **Korozja E.G.O:** Wchłonąć brud… i zrobić z niego użytek.
-- **Korozja E.G.O:** Płaczmy razem… aż ciała nam pękną.
-- **Korozja E.G.O:** Ha, ha! Mam cię~! Tak to się kończy, gdy ktoś nie zna swojego miejsca i ucieka.
-- **Korozja E.G.O:** Skoro splugawione ciało nie ma nawet nieba, do którego mogłoby wstąpić… Wszystko, co zwą złem! Pozostańmy razem na wieki!
-- **Korozja E.G.O:** Jeden oddech burzy błękitny nieboskłon.
-- **Korozja E.G.O:** Zlany w jedno pogłos niech uderzy w wieczorny dzwon!
-- **Korozja E.G.O:** Nie! Nie! Nie! Nie zbliżaj się, nie wyciągaj do mnie ręki!!
-- **Korozja E.G.O:** Niedotrzymane przysięgi… i wytarta duma… niech zakrzepną i znikną.
+Odporności tej jednostki na typy ataku wyższe niż 1,5 są korygowane do 1,5 (z wyłączeniem stanu Przełamania)  
+jeżeli ta jednostka jest Przełamana, otrzymuje -30% obrażeń (w tym wymuszone Przełamanie)  
+  
+przy 999 [Wytarta duma] użycie Umiejętności E.G.O „Miecz Hartowany Łzami” (zarówno Przebudzenia, jak i Korozji) nie zużywa zasobów E.G.O  
+  
+zyskuje [Wytarta duma] równe obrażeniom otrzymanym przez sojuszników, wliczając tę jednostkę (wliczając obrażenia Tarczy)  
+przy śmierci sojusznika zyskuje 1 [Miecz Hartowany Łzami] (1 raz na turę)  
+przy pokonaniu sojusznika posiadającego [Ochrona Rycerza] zyskuje 1 [Miecz Hartowany Łzami] (1 raz na turę)  
+  
+Poziom Ataku +1 i Poziom Obrony -1 za każdych 2 pokonanych sojuszników (maks. 5)

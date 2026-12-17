@@ -186,6 +186,50 @@ class StoryToolsTests(unittest.TestCase):
                          "Season 1: Orientation [Event]")
         self.assertEqual(label({"id": 10404, "season": 1}, titles, events), "Season 1: Orientation")
 
+    def test_event_titles_follow_the_translator(self) -> None:
+        """Nazwa wydarzenia w nawiasie = tytuł rozdziału w języku czytanki (E-128)."""
+        catalog = Path(self.tmp.name) / "events.json"
+        _write(catalog, {"wydarzenia": {
+            "Inter en": {"rozdzial": "Ch. 4.5"},            # tytuł rozdziału = nazwa z ogłoszenia
+            "Inter en BokGak": {"rozdzial": "Ch. 4.5"},
+            "Elsewhere Event": {"rozdzial": None, "nazwa_pl": "Wydarzenie spoza gry"}}})
+        with Snapshot.open(self.snap) as snapshot:
+            texts = Texts(snapshot, "en")
+            labels = build_profiles.event_titles(texts, catalog, lang="en")
+            # build PL czyta ten sam snapshot (tytuły rozdziałów), ale bierze tytuł polski;
+            # tu podstawiamy tylko wpis „nazwa_pl”, bo atrapa nie ma wersji PL rozdziałów
+            polish = build_profiles.event_titles(texts, catalog, lang="pl")
+        self.assertEqual(labels["Inter en"], "Inter En")  # zapis tytułowy (E-129)
+        self.assertEqual(labels["Inter en BokGak"], "Inter En")  # powtórka = ten sam tytuł
+        self.assertNotIn("Elsewhere Event", labels)  # bez rozdziału i bez języka PL — zostaje angielska nazwa
+        # wydarzenie bez rozdziału w grze: nazwa z magazynu, tylko w wersji PL
+        self.assertEqual(polish["Elsewhere Event"], "Wydarzenie Spoza Gry")
+        titles = {"season_title_2": "REMINISCENCE"}
+        events = {10001: "Inter en", 10002: "Unknown Event"}
+        self.assertEqual(build_profiles.season_label({"id": 10001, "season": 2, "additionalAttachment": "EVENT"},
+                                                    titles, events, labels),
+                         "Season 2: Reminiscence [Inter En]")
+        self.assertEqual(build_profiles.season_label({"id": 10002, "season": 2, "additionalAttachment": "EVENT"},
+                                                    titles, events, labels),
+                         "Season 2: Reminiscence [Unknown Event]")
+
+    def test_title_case_of_event_names(self) -> None:
+        """Zapis tytułowy: wielka litera na każdym słowie, mała na spójnikach i przyimkach (E-129)."""
+        cases = {
+            "Specjalne wydarzenie listy obecności": "Specjalne Wydarzenie Listy Obecności",
+            "Czas zabijania czasu": "Czas Zabijania Czasu",
+            "Morderstwo w Warp Expressie": "Morderstwo w Warp Expressie",
+            "Poświęcić ciało, by zmiażdżyć kości": "Poświęcić Ciało, by Zmiażdżyć Kości",
+            "Okresowe badania LCB": "Okresowe Badania LCB",     # skrót zostaje wersalikami
+            "LCB Regular Check-Up": "LCB Regular Check-Up",     # angielska nazwa bez zmian
+            "Murder on the WARP Express": "Murder on the WARP Express",
+            "Hell’s Chicken": "Hell’s Chicken",
+            "S.E.A.": "S.E.A.",                                  # skróty z kropkami nietknięte
+            "Kumo no ito · oti on akA": "Kumo No Ito · Oti on AkA",  # „on” to przyimek
+        }
+        for source, expected in cases.items():
+            self.assertEqual(build_profiles.title_case(source), expected, source)
+
     def test_event_names_cover_repository_data(self) -> None:
         """wiedza/wydarzenia_event.json ↔ StaticData: każda jednostka [Event] (poza Walpurgisnacht) ma wydarzenie."""
         index = build_profiles.ROOT / "index" / "static-data"
@@ -206,13 +250,16 @@ class StoryToolsTests(unittest.TestCase):
         self.assertIn("### 00 Synthetic Office en — Hero en", text)
         self.assertIn("| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 |", text)
         self.assertIn("Slash ×0,5 (Endured)", text)
-        # przydział w grze bezpośrednio pod tytułem profilu (E-121)
-        self.assertIn("### 00 Synthetic Office en — Hero en\nWalpurgisnacht - IV\n", text)
+        # przydział w grze i tagi bezpośrednio pod tytułem profilu (E-121, E-131)
+        self.assertIn("### 00 Synthetic Office en — Hero en\n"
+                      "Walpurgisnacht - IV · The Fingers, Synth Office, Q Corp.\n", text)
         self.assertIn("| Sezon | Walpurgisnacht - IV |", text)
-        # tagi jak w grze: unitKeywordList + associationList; SMALL (bez nazwy) pomijany (E-117)
-        self.assertIn("| Tagi | The Fingers, Synth Office, Q Corp. |", text)
+        # tagi jak w grze: unitKeywordList + associationList; SMALL (bez nazwy) pomijany (E-117);
+        # po E-131 stoją tylko pod tytułem — bez wiersza w parametrach i kolumny w katalogu
+        self.assertNotIn("| Tagi |", text)
         self.assertNotIn("Small", text)
-        self.assertIn("| Wrath | The Fingers, Synth Office, Q Corp. | Burn |", text)
+        self.assertIn("| Rzadkość | Identity | Sezon | Grzech wyróżniony | Słowa kluczowe |", text)
+        self.assertIn("| Wrath | Burn |", text)
         self.assertIn("| 1 | Wrath | Slash | 4 | +2 | 2 | +0 | 1 |", text)
         self.assertIn("| 3 | Wrath | Slash | 5 | +2 | 2 | +0 | 1 |", text)
         self.assertIn("[On Use] Inflict 1 [Burn]", text)

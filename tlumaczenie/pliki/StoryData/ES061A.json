@@ -1,0 +1,84 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Wygrałaś, to idź sobie. I nie patrz tak na mnie.",
+      "kr_sha256": "387fc565ec84edb3317fa3ab8b6f5ecc720479c4baa1ba6bf9f8fc45f5daafa3",
+      "en_sha256": "01eba679ac38ab5f1289c0dcfaee7ea751532b7db797abc40afbd673caea899b"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Masz w sobie upór i wolę, Shi Huazhen.",
+      "kr_sha256": "83c2c67309471817f198a56b2665666137bb483d5670a9d41203c07a64aeb7f4",
+      "en_sha256": "45dbbed4458d8b270222e56800eaec2eb71557c2aed3c204e5706b026702d3ff"
+    },
+    "dataList[id=12].content": {
+      "pl": "Pewnie dlatego wszyscy do końca nie uciekli i stali przy tobie.",
+      "kr_sha256": "93c60bae084ac36aad3f765ba60e02b91f23696533ab3011d6d85bb401c47e24",
+      "en_sha256": "a9f76ec10fd60a035d37959cdda73d774b38f6b3bd6c31d8c52b985e9bb2d49c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Znasz… moje imię? …Pani?",
+      "kr_sha256": "fe2ed2fcb545e9051787d22145357a628d9120301b86b0fe11a04a3257bfa1f7",
+      "en_sha256": "716e6575463965f5d4727f1d1a492e6c46ec316db915598ef61cb37910015819"
+    },
+    "dataList[id=14].content": {
+      "pl": "Znam.",
+      "kr_sha256": "47dd1707211c7354d813fcd6c66319369aef44dca3d28aedf2278035f5fb055c",
+      "en_sha256": "7837be81885c529b9713bfada41f55ee5343357f6aae1e37d6ff592068aa122b"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie chciałbyś sprawić, żeby to imię brzmiało jeszcze szlachetniej w dalszej historii Hongyuan?",
+      "kr_sha256": "29c73f63193f7d61a254cddd2469323eb6cdf466a7fadd60d5fdc60e4f019b8b",
+      "en_sha256": "9c7296651e2e690d1a6b138e18785f24a54b2a3053d49cc75f53cb7bb85fb33c"
+    },
+    "dataList[id=1].content": {
+      "pl": "W wojnie o schedę rodu straciłeś większość swojego klanu, prawda?",
+      "kr_sha256": "4e97fe1da20b907b9fabeae3dcec8e0d3165e23bec6e3f278ed4bb315c9ce81a",
+      "en_sha256": "e6255be7fe094ec0665ba8ba38cea900b776c5366a37fa0746b4ffec94d8092a"
+    },
+    "dataList[id=2].content": {
+      "pl": "No… i co z tego! Że niby jestem goły i żałosny, tak?",
+      "kr_sha256": "a44f0fadef38246edcc48c69f2b786aec0789178eaa672d0f0b3920f569a9eed",
+      "en_sha256": "774a8268d3580ca44176f67143eb4748a16d8d1a0964931b2628184cbb628e1f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak.",
+      "kr_sha256": "47dd1707211c7354d813fcd6c66319369aef44dca3d28aedf2278035f5fb055c",
+      "en_sha256": "85fec70372b092bb42d021a6d1b373081dde8bcf90feb49e0725e285043fb0ad"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ty…",
+      "kr_sha256": "bd927dd11f62b2e72d4dfd9754811befd427fd5d9dbd46efa641ff1fc53ba00a",
+      "en_sha256": "714e994ad4d9fd522ddbdc1a18eb0951afa2c92a35fc3d54189d701d9694fe16"
+    },
+    "dataList[id=5].content": {
+      "pl": "I ja też będę tak wyglądać.",
+      "kr_sha256": "76cce5a2d5ca2b50c362c4b9ad1fe63d129139a6e20866f32293322b2fd908fe",
+      "en_sha256": "6b5a4f472e12df017fd1f07f60407e45f852323f5706a97e207db8e73432f7a8"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie chcę, żeby śmierć waszych… nie, wszystkich ludzi z klanów, którzy wtedy zginęli, poszła na marne.",
+      "kr_sha256": "2e9f77e527b82cbceb4e91a23eaf0cf32a7dc9b76413f7e0a68db5e49d2f841d",
+      "en_sha256": "7c2816daf0eef7e9b4d55bd65e81454fe64ad93953cca52b5353846ecb7ac69e"
+    },
+    "dataList[id=8].content": {
+      "pl": "Jeśli ja będę wyglądać żałośnie, to wszyscy, którzy brali udział w wojnie o schedę rodu, też będą wyglądać żałośnie.",
+      "kr_sha256": "94856954da0c2d0180d3c51ce8452dee1e44f70d30153d66398ab21737343c4f",
+      "en_sha256": "9e3be91dfec462c8f6b994e454e8c1f231fd96e048dd46ffbf4d99e42defcf37"
+    },
+    "dataList[id=9].content": {
+      "pl": "Dlatego muszę wygrać. Nie uprawiając tłustej ziemi, którą zostawili mi poprzedni głowy rodu. Bo to żyzna gleba z krwi i łez Hongyuan.",
+      "kr_sha256": "310c0dd25201edd82244603fd07c73f5367da578ae1066f97c29832a3b73e899",
+      "en_sha256": "4394fb1f160c533f2a8627ffb41aab7706f40e64e5f235ebfdf8b2d243076f42"
+    }
+  }
+}

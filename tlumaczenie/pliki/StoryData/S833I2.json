@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "A jutro zagramy w to, co lubi brat Baoyu.",
+      "kr_sha256": "abe7aae6fde2969144baeb89c9f7737e52cea85f4fd2416559790d2d08290066",
+      "en_sha256": "526f41cbf007fdf0d49b4242d6ffc63a6baa8ab9099597ab7628a4d05ad21626"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ale przecież musi być chociaż jedna rzecz, którą lubisz? Pomyśl i przyjdź z odpowiedzią. Dobrze?",
+      "kr_sha256": "e5ca3a3644549537d59ee331c18568189fe1bd41960a3735b149c32a55b64de1",
+      "en_sha256": "1fcc1d4fb742662a9e5c234bc6a5b524e52c1fb2bea4fb303741659d0514c711"
+    },
+    "dataList[id=2].content": {
+      "pl": "Radość.",
+      "kr_sha256": "d7b4c3005b9aa6fa0922e5a4ac242c134bf4a6cc5e1b4e309624e56da85dc488",
+      "en_sha256": "4d805ccda62e7b1dc83f6107f3ad0eff6673dbe4594b8ee85e76bfcc6a8ffa45"
+    },
+    "dataList[id=4].content": {
+      "pl": "Zabawa ze mną nie mogła być zbyt ciekawa, a jednak Daiyu zawsze mnie wołała.",
+      "kr_sha256": "6033f425bc469e82b04d8f38cd7a310fc715a0fab31451648884deb10af18805",
+      "en_sha256": "1c3a080e8c97da2914413c25c2f9acdc91dbc2445435bdaf81ce943187753ee6"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pierwsza wyczuwała, jak się czuję, i przybiegała z zakasanymi rękawami…",
+      "kr_sha256": "62f71c3275846468f026e0ee2ea4ba7d23df9f7749b60fec4e92dd1a131c7458",
+      "en_sha256": "289d8c0790127cd01c1b4cef1fcb888f580461fb9d4dcb5781849b40fb96ac39"
+    },
+    "dataList[id=6].content": {
+      "pl": "smuciła się i złościła z mojego powodu bardziej niż ja sam…",
+      "kr_sha256": "8b88837b2b890a27fec557736be15c79b192eb916f8548ed5309fc40ae653225",
+      "en_sha256": "5ffb26dbf231af82b5b30969cbe8d0e873579aa0b9d83ed944bdd0c28c36bf1d"
+    },
+    "dataList[id=7].content": {
+      "pl": "tak że przynajmniej w tamtych chwilach łudziłem się, że nie jestem już klejnotem zamkniętym w skarbcu.",
+      "kr_sha256": "636f942e948142ac14c3155700b41b0c38d1dfc39225a82539dd25f059b4313f",
+      "en_sha256": "ba4b37a53f66e12178a1cbde8227efcc41d0e7f7e21807a2ec83f2493e06d402"
+    }
+  }
+}

@@ -1,0 +1,639 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Panicz Baoyu i dwunastu gości! Wkraczają do Tubitang!",
+      "kr_sha256": "efb2b0fb4595f8124cbd3d0de468cba548a725afb6add7700f95639ea1ea9302",
+      "en_sha256": "f6fdbc5ca205fc37adfce90a7a8c3ec18a4e5c635f0b03aec5f60df0f40f275f"
+    },
+    "dataList[id=100].content": {
+      "pl": "…Baochai z rodu Xue. Wynik próby…",
+      "kr_sha256": "8b4960841961f159a06bb62447515cf26915371dfa25e28e0c1ce77b2f3b2ed9",
+      "en_sha256": "de6bc3466f142a0d8fea810fc559349884a852930c18558398de940db59a4d9e"
+    },
+    "dataList[id=101].content": {
+      "pl": "Cień, spokojniejszy, niż się spodziewaliśmy, wysunął się zza zasłony, a my patrzyliśmy na nią i jej frakcję.",
+      "kr_sha256": "aeb8a023bc4be8c20eeb821add8cdf87e6f2a2c4fb5f4cf74e031218ed1fa385",
+      "en_sha256": "f08f207e4ff72ffbc91c0298513acc428f45d49721091dfa9fabbc4571c4d07a"
+    },
+    "dataList[id=102].content": {
+      "pl": "Baochai w tej samej chwili, w naszą stronę, a ściślej chyba w stronę Hong Lu…",
+      "kr_sha256": "686d68b4ee566e307c976cea3dcd978e1b337c7c5ac8416185ee95b394754d3d",
+      "en_sha256": "66c4759860f4f4d8036e2e6eae3d22bb8aad24cc57a54717ccca462bbb134a50"
+    },
+    "dataList[id=103].content": {
+      "pl": "Ach! Baoyu. Patrzyłeś?",
+      "kr_sha256": "84dfc9b6df296ac61cec303efdb9c1e99a3d72853c8c232ae06221da934fc627",
+      "en_sha256": "f1487f4717578f74b2fdbad76f9cf9a7413a3d27f2efa84a34b2e6e383cdd269"
+    },
+    "dataList[id=104].content": {
+      "pl": "radośnie pomachała ręką.",
+      "kr_sha256": "1d585b6f2b749c5ff71ab812d5663211ef7e6393b2fe07002cccafd9797ac8ee",
+      "en_sha256": "4c7e9e9a219a6295bb8da025630ff7e389288380156177c221afe90d97dc02b5"
+    },
+    "dataList[id=105].content": {
+      "pl": "…Zdaje.",
+      "kr_sha256": "df0fb8ea76d01ae3ca58da1a1235cc8d5c6273b60d9503252b535b8cf37b35a6",
+      "en_sha256": "dbb065cbd92869c4f2e888a85561f6ccf913e3bde260ef1ed19c4034af7a262d"
+    },
+    "dataList[id=106].content": {
+      "pl": "Płyta, na której stała, ani drgnęła.",
+      "kr_sha256": "9a03706bddf067d16a38bfce29a9886a14c7418d5e7effd41f826ec03e516fd3",
+      "en_sha256": "cc82a067d053f210379dcce69d175e897cb7b5727ca1849a65e26108fb0a83ba"
+    },
+    "dataList[id=107].content": {
+      "pl": "Mimo wszystko nie chciałem oglądać, jak twarz, z którą choć przelotnie zetknął mnie los, spada w bezdenną otchłań…",
+      "kr_sha256": "8be9c18f6c632ac455ef2abd55d999c845e39e610b789e7a3e1b21a12f6ad51a",
+      "en_sha256": "c88c57b73c09b78811a04e1d31d0e301b1947d87fd76d39acc7ccaebed2b18be"
+    },
+    "dataList[id=108].content": {
+      "pl": "Dobrze się stało.",
+      "kr_sha256": "5a997f64b8a389d0a6cae7824bd57fdbe5fd5a26e3d43d3e5785ab473fefd372",
+      "en_sha256": "698113a3fd2e7782549f4aebba03bceb55fe16090d88ef8371a4ab7e296659a6"
+    },
+    "dataList[id=109].content": {
+      "pl": "…Siedemnasty uczestnik, Xichun z rodu Jia.",
+      "kr_sha256": "1a74d769c3ae256dff9b501787021d3080140baa0ac0c34e46e1e88e9de15816",
+      "en_sha256": "0da8a0595b1268c51d8560b92f2ec1fb679082677ceeceaefee9106372500526"
+    },
+    "dataList[id=10].content": {
+      "pl": "Nawet gdybyśmy się znowu spotkali… nie bardzo mamy o czym rozmawiać.",
+      "kr_sha256": "1a079a04e916b4c8a963d29c14dff9fc93d477c5f0b6d7b138477cd41da67d16",
+      "en_sha256": "c2ae705afbdfb292ec148f4644e2db95097b4c922b113a381e2368488c0092f0"
+    },
+    "dataList[id=110].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=111].content": {
+      "pl": "…Chyba kolej pani Xichun.",
+      "kr_sha256": "4dab8e4fb93f1250e19298cffadf4698c101dadba7dce9d46f1412f8bdd77eae",
+      "en_sha256": "d7dc22f62e55c2aa791ef5bbf3e71ac14f63ceb43d0a783c1054168f5c6a1306"
+    },
+    "dataList[id=112].content": {
+      "pl": "Xichun bez żadnej asysty powoli weszła na podwyższenie.",
+      "kr_sha256": "3dc6208f5e1a6794f6fa51b0806f6f34ee47a667ab4d6e1c465a323735ba72cd",
+      "en_sha256": "6aef1d005ecfacaf06597592f18aee689be6790f5cf813265792402993beb7a4"
+    },
+    "dataList[id=113].content": {
+      "pl": "W rękach trzymała zapieczętowaną tykwę.",
+      "kr_sha256": "4d5bb03ce02f7dce49b9d9477a87edbe653ccdb90c1fe13cd8fc774d0403157e",
+      "en_sha256": "2097a83848078004ecc10c3c450f9f2685a091b5ae78595ca2057501355755d7"
+    },
+    "dataList[id=114].content": {
+      "pl": "Wreszcie ją zdobyła.",
+      "kr_sha256": "b02b8dc326e398ba1c04e13c3386b34c1ceeda2594f9238b7dee4fa86741f363",
+      "en_sha256": "a2c9cc8bb14323e8ca6b9ad73bf4c36d3328142ba510019ef863c545a8364bf9"
+    },
+    "dataList[id=115].content": {
+      "pl": "<To… ta rzeka, którą widzieliśmy wtedy we wspomnieniach Don Quixote…?>",
+      "kr_sha256": "2441d085092835ef09ba861b232f7108bf7347b1c443e4878df3e17210989fcf",
+      "en_sha256": "c9138eb855b23fa54fee1d141c02eaa88ee047b1584d33bc8d21efa24c898a0a"
+    },
+    "dataList[id=116].content": {
+      "pl": "…Niemożliwe. Lete?",
+      "kr_sha256": "8d60d328605472462c0724a2bdf0e8fb85030f4131fdcde52940d6d6684f9a88",
+      "en_sha256": "0062ccd757d881bc4164f3d78a7062b0e59ad7133aaba8f61f5a73beb2ffd4f9"
+    },
+    "dataList[id=117].content": {
+      "pl": "Prawdopodobieństwo, że rzeczywiście tam dotarła, jest znikomo małe.",
+      "kr_sha256": "f410485d77f3e44603b29dd6a468b7c30faac94b1d65b179b3034ffc6d23fd8d",
+      "en_sha256": "30e8817e5dd003982df12bf7fad241b01a22f772400a3d67f7c72653b369bf22"
+    },
+    "dataList[id=118].content": {
+      "pl": "Oczywiście nie wykluczam, że wbrew astronomicznym szansom dotarła do samej rzeki… ale nawet Faust z trudem wyobraża sobie, by ktoś o ich możliwościach w tak krótkim czasie dosięgnął źródła jednej z najgłębszych otchłani.",
+      "kr_sha256": "a4260a7a0343f9a541b371e5d734338e58643b706180ca165833b1f9e19ad092",
+      "en_sha256": "011544169ef43a9a6ed16f75bdc0633cf345f107c112793d3ba9c7c7265d325c"
+    },
+    "dataList[id=119].content": {
+      "pl": "Może jakimś sposobem zebrała część, która przesączyła się na zewnątrz albo osiadła jak rosa.",
+      "kr_sha256": "299f9c0cd75042fda3fe20b655522ba80b245f4249aa03f566c7544ab04d828e",
+      "en_sha256": "236fa6531b48477889b89a625bebfab4bea398fdd9c17af7460bc35b471e7692"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jeśli los zechce, nadarzy się okazja do rozmowy.",
+      "kr_sha256": "d54f6649c22c7f69d0dfbfbf58c40d68df0196e1d55dc25542942bc0846ddda7",
+      "en_sha256": "2906341e4231749c8a650e3f3c4719e0bd9e6a3eb08e6e297284b44118940522"
+    },
+    "dataList[id=120].content": {
+      "pl": "Hmm. Ależ te wody jedynie usypiają głęboko wspomnienia i je wymazują… Cóż mają wspólnego z nieśmiertelnością?",
+      "kr_sha256": "e4f5e24778d49f95a2531bb27b84a98c16938e9013ec8d4fd3240bb79d8acf96",
+      "en_sha256": "dcfbf0fca9d821f11fcc6c982f77071856b6abb127e2e9eefae9b9be44996f91"
+    },
+    "dataList[id=121].content": {
+      "pl": "Tak, prawdopodobnie są ściśle związane z nieśmiertelnością umysłu, której oni pragną.",
+      "kr_sha256": "d2360d6f42b3505439aa309bc524ae2bfd4e851f0f4ce609a6bc1b109efeba94",
+      "en_sha256": "ba931f5b90d43329fdcbaa8ae291cffbbdfef9ba85d4cc494b724a9cabf16186"
+    },
+    "dataList[id=122].content": {
+      "pl": "Ponieważ wiedzą o tym nieliczni, jeśli zawartość tej tykwy jest prawdziwa, Faust również uważa, że szanse na zdanie są wysokie.",
+      "kr_sha256": "25ccec645b89d5beb00b28799be23ae627903cef3cff84cda04ee7597c8f0531",
+      "en_sha256": "9e398004679771acab6eee9d6a5908f73b7736a5d7c246b555ee660aff574f6b"
+    },
+    "dataList[id=123].content": {
+      "pl": "…Xichun z rodu Jia. Zdaje.",
+      "kr_sha256": "20846717bf6704fa471ec82edfaa8dd4a382a00e735291281ffc98485cd835d1",
+      "en_sha256": "e5b352ef89e966f9b9a426c5bc8037660fbbbd42e83553b04ab00e26a04999af"
+    },
+    "dataList[id=124].content": {
+      "pl": "Cenną rzecz zdobyłaś. Z twoim klanem nie dało się tego osiągnąć zwykłym wysiłkiem.",
+      "kr_sha256": "5a1c2db29110c47a52dd33fcf66b3799be858764b152a5d61aa68a8a5b9b6c25",
+      "en_sha256": "6f57fff58eaf86cc87fb5e495567c21354b391b590700a666732a7c819f8fb67"
+    },
+    "dataList[id=125].content": {
+      "pl": "…Dziękuję, siostro Yuanchun.",
+      "kr_sha256": "500f60b4b30869bf2d0a844f7a2df8154752e9a9ce5540325d4f206fb6ac9c26",
+      "en_sha256": "8084512d11b0f854f186a90b14209a96af39d9cf8f9fdf7fddd560b6adf2c8eb"
+    },
+    "dataList[id=126].content": {
+      "pl": "Tak jak przewidziała Faust, cała trójka sędziów wydawała się zadowolona z wody, którą przyniosła Jia Xichun.",
+      "kr_sha256": "2522fffeccb1a72f2367eef771d72e5a49523bc9a95c851eac0f33b7f9abddf3",
+      "en_sha256": "e838761f0550381f97927b9f548a86c8c21fd360010ccaf95c67f391e284b264"
+    },
+    "dataList[id=12].content": {
+      "pl": "O, chyba się zaczyna.",
+      "kr_sha256": "77a5c511c36ff9cff5b017939ffa689e178d920a5758d4fc678b5bc328f31f9c",
+      "en_sha256": "55bb971b7567c22ef1f1be2c93bf02ac788694501ef254419366bf64bed7c4c3"
+    },
+    "dataList[id=13].content": {
+      "pl": "Zasłona z wolna się rozsunęła i wyszła zza niej ta, którą widzieliśmy poprzedniego dnia przy stole.",
+      "kr_sha256": "aba8d8979b71616c295c9eae8fd2059ba9d22e90a74272cb406a5d4694b2604e",
+      "en_sha256": "b8f7a65039adb53e7012499e050b35ea0dd4b26a236cd0eafd1d45555c3a0d92"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ja, której los sprzyjał, dawno temu objęłam godność Jia Mu, lecz minęły długie lata i oto pragnę ją złożyć, by z nurtem rzek wędrować przez góry i doliny.",
+      "kr_sha256": "c17285c996b6ddae4ccb1be101e06a04eced597792f895a966587ee82c4e3558",
+      "en_sha256": "d93464af19d0b4086ad0d91aa2f1adcf4fd237bcfcc909031a2ca8eed0f2b8e1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Miejsce, które zajmowałam, opustoszeje, a ten, kto ma po temu przymioty, winien je zająć.",
+      "kr_sha256": "c7d78ec702463fd315a4097f9aff7797d3ad0697e4fb03cfe32fcf01fa7841f7",
+      "en_sha256": "f3557d98f1e6523089eb78d635c560f9c08faddb9ca3f640444f271822d8d9f3"
+    },
+    "dataList[id=16].content": {
+      "pl": "Do Daguanyuan, wspartego na filarach rodów Jia, Xue, Wang i Shi, przynosicie odpowiedź na jedno pytanie, którego nie zapomnieliśmy ani na dzień…",
+      "kr_sha256": "9334843222ab284f5dbc2d64f8c7ab764c5d5d09c0c63e5e8cf96d1417b89b56",
+      "en_sha256": "1adf1e60148874e5156e4b6fc1706c6ea9f2394fa25b8de18af41dacb30606a3"
+    },
+    "dataList[id=17].content": {
+      "pl": "i wierzę, że szukaliście jej ze wszystkich sił.",
+      "kr_sha256": "bfed0f8a2d54b4b982f7a36bce7397416ea1cae7238083a385f8787298247fb4",
+      "en_sha256": "d16fdaff9bee2b46bbbfb6ae274b7264d3f7be9c560d14eb5af20b8e2e944d4a"
+    },
+    "dataList[id=18].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=19].content": {
+      "pl": "<A ta osoba obok niej…>",
+      "kr_sha256": "0790223656c44f61535d4ac4b29ea5f34a47c8cbad920af195e3d49fa2457768",
+      "en_sha256": "3262467d74f0af1db89d1512a0f3a69dd7de59d2b78b1c9510224c489edac17f"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przy donośnym okrzyku sługi strzegącego wejścia weszliśmy tam, gdzie miała się odbyć pierwsza runda.",
+      "kr_sha256": "b8c395f5ae808f51c16a7f30c8359e86c728a5a09f284fd79bb53985b0207c07",
+      "en_sha256": "2f763b09c2927b96d3063985de17abb5c5536738dec771c01a5401b8eca54e6b"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ach, to moja najstarsza siostra, siostra Yuanchun.",
+      "kr_sha256": "95feb2a1b07ec631017ae5d5587a1566a7d771b977705cdd2450e7a499d38b89",
+      "en_sha256": "26f2990ca5985540766e86db3dda49291e555384350ef9d709a4125e7f0dd1f0"
+    },
+    "dataList[id=21].content": {
+      "pl": "Po ślubie z kimś bardzo wysoko postawionym w Q Corp. cały czas mieszkała w Q Corp., ale widać przyjechała.",
+      "kr_sha256": "4f1b2cf0674b0d4ab36ad25b5f215d1ababf7ae4eff24124c131341cbee88109",
+      "en_sha256": "ca78818b27d194eac249763638353398c6503210122dd5f8432240da3743f178"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Choć przebywam w obcym gnieździe, przybyłam na krótko, by okazać przywiązanie krwi i dopełnić synowskich powinności.",
+      "kr_sha256": "abeae853857afc9703c291e43c6552b37dd528aaa733696189021155f200c427",
+      "en_sha256": "9827233148ab2ee2b6fff7cc1d9bbf74923b67b6ec53886112619f257f2b303d"
+    },
+    "dataList[id=23].content": {
+      "pl": "Z całą starannością rozpatrzę prawdę.",
+      "kr_sha256": "219955a7ee17bfc21bd266b9e2c7bc6a08b971aa92533718ccdf03f38c881f8f",
+      "en_sha256": "82e7f51ca05fbd43a0108cca1f1a4c9a2cdd3cefc7b183a38a0d408167161586"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jedni przynieśli tę odpowiedź bez trudu, inni po tysiącu przeciwności.",
+      "kr_sha256": "b0f9abc1c0788d93648cd9799c67af47d60ac049973b68e3a03459147f739249",
+      "en_sha256": "a910beaf65e3430a40b398e2a126ecdb1d25a7de64241f9a4adc3e6e6e3a18c0"
+    },
+    "dataList[id=25].content": {
+      "pl": "Szansa w pierwszej rundzie jest jednak tylko jedna.",
+      "kr_sha256": "11a20310840f23a3a7d91be236f97fd86ae9c650509a608db80714a5d07bcacc",
+      "en_sha256": "aa99e5bae9d61e7f838679bdca1276c879c31894e84b9eaef640d2e2d7174012"
+    },
+    "dataList[id=26].content": {
+      "pl": "Wszyscy byliście wszakże dziedzicami Daguanyuan, a nawet wasza porażka posłuży jego rozkwitowi.",
+      "kr_sha256": "99c5591dbdb39fda335f63d5e940e0679ea02d6d50f191a750ce6a9c8fc6ea50",
+      "en_sha256": "89a6d3a7fe56db0c8c638328d8d5567f3bf7e9bc12b5ee30cbdae77cf5742144"
+    },
+    "dataList[id=27].content": {
+      "pl": "Wychodźcie teraz kolejno, gdy padnie wasze imię, i pokażcie drogocenną odpowiedź: jak nie starzeć się, nie umierać i żyć długo.",
+      "kr_sha256": "1c8957e2c3f9677fe7cfbcad314a9a4a438f62fb8d847d3b8d5265de639d618b",
+      "en_sha256": "dd554a6e6c37fca3abdf9406a4bdbdcb37402acb722a61f25dd58d624a6b2fae"
+    },
+    "dataList[id=28].content": {
+      "pl": "Jeśli pokazać jej nie sposób, przedstawcie dowód bez fałszu.",
+      "kr_sha256": "41f156579acfdd18c7b256484b8390de663acf71afbe8b2fd3182996e4652bfb",
+      "en_sha256": "d0d1153ba92edcb1d650ffb407c5fcc92416a9cbd78edbf64810bc07f23df456"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nie wypuśćcie i nie porzućcie. Niechaj młodość trwa wiecznie i bez kresu.",
+      "kr_sha256": "17a024c40622b6a88f9644e66a6fe82bbff1ff91ccf9464ef8988088d2009bc5",
+      "en_sha256": "76af123f36a9fedc64710940bfd7e5c9515f2d1d6c7a359ecb3cf873716283a3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Coś jak arena albo stadion… Hm. Patrzy na nas sporo oczu, Kierowniku.",
+      "kr_sha256": "6ec54f7e160c02c1a5a6971a8d96a41ee837ba5e66fc35d2ece016b39b60e13b",
+      "en_sha256": "9993c9b629f9b8afda9f27f6ef3183d29ac8e071704c9ccca2832bcd411630f8"
+    },
+    "dataList[id=30].content": {
+      "pl": "Gdy przemowa dobiegła końca, Jia Yuanchun i Jia Mu zniknęły za zasłoną na podwyższeniu.",
+      "kr_sha256": "458932ae6184e8b1549424a57645f46b3b951af7cceaa4ff4852ab023c3b1327",
+      "en_sha256": "72f75557f470cc7202dfd0d5b96192102f6c3d099a99007fbfe228dbaff30124"
+    },
+    "dataList[id=31].content": {
+      "pl": "Pierwszy uczestnik…",
+      "kr_sha256": "9a624747be5d416cc35bdf478d570020664bff5bd76ae586588e42345e1f8d3e",
+      "en_sha256": "28e00087d1da7143f6d78dcb5641b22d69b8c556ea64a764d3017b2835cd061a"
+    },
+    "dataList[id=32].content": {
+      "pl": "Najwyraźniej to ojciec Hong Lu prowadził pierwszą rundę.",
+      "kr_sha256": "bf37b984629a6648ddef083ccab44e18b2528d71cf0b5f8b374b1a8da230daf0",
+      "en_sha256": "0ab3412d5bfdea673e9abb2eb75a65d967cb3f6e22ba9252a8abcf6e400089b6"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Ren z rodu Wang.",
+      "kr_sha256": "e595e7af6ded25fc9362d2a7c08e0fc0f46593ad921e8a4eea76eab616d8d3b6",
+      "en_sha256": "0cafd56ba6df4488b21635c3b255a2ddf475cc17434b55efb9c3983481802f54"
+    },
+    "dataList[id=34].content": {
+      "pl": "Wywołany jako pierwszy Wang Ren ruszył w stronę podwyższenia.",
+      "kr_sha256": "1f1a4d7a104af3941005a958e66ead8d4f0fbbf236aa78443b44478fcd0e8aeb",
+      "en_sha256": "0002c269b0de7f399cd8e7fc5a1a102c3a92d989f97394186202fd0e7d522d81"
+    },
+    "dataList[id=35].content": {
+      "pl": "Za nim szli ludzie z jego frakcji, a wyglądało na to, że siłą wloką kogoś związanego.",
+      "kr_sha256": "57ce89eb9e5b34a7e8ed8788672d606f5b29d5163a335617eb67069c7cea1215",
+      "en_sha256": "fd6c6a81b161ec5c4d5b163d26c2a7e9df232b4237b0160ea03ebdcc051cbda8"
+    },
+    "dataList[id=36].content": {
+      "pl": "Rusz się! Głupie bydlę…",
+      "kr_sha256": "16eb6a295855fdadf9d8f6977aedcfb44128f0475ffef96927da6b78aaf995c8",
+      "en_sha256": "3d773a34dea4ac4669c8bcdccf0e54b7aac2802bce284e6b8671228110a7b25a"
+    },
+    "dataList[id=37].content": {
+      "pl": "Kogo… oni prowadzą?",
+      "kr_sha256": "8870ff52ea7da2003dae861be93ffed8f532e9af310acf714fd2d2dcb1355e2e",
+      "en_sha256": "b0df81412a40b0372cc7351330486e005f1245a65d3afcd865290f25a6496f15"
+    },
+    "dataList[id=38].content": {
+      "pl": "Sądząc po tym, jak się szarpie, ciągną go siłą…",
+      "kr_sha256": "13a4e969268afd0d06e23711a71300d4a5eabd184b3de0e367cc2373df18cd4c",
+      "en_sha256": "4cca78db7167d0ec27b25e335655faa3631c48786a7a9e480d85b4b57f096760"
+    },
+    "dataList[id=39].content": {
+      "pl": "Nieśmiertelność… co?",
+      "kr_sha256": "d7170d8d413c7bc3b61f20fff298eaa375b7a38415ca214db12e7e6137a2f39e",
+      "en_sha256": "f75eda4eed097eec8b0f60c6c81d37db800bce9a9eafc70353456ee425a2eda4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Gdy podniosłem głowę, zobaczyłem ludzi stłoczonych na kolejnych piętrach widowni, a na podwyższeniu naprzeciw, w półprzejrzystej przestrzeni za zasłoną, rysowały się cienie trzech stojących obok siebie krzeseł.",
+      "kr_sha256": "4a5246413d5108bc405b61630d3ffcd0897eb209cca1af095f33ad4cc4f29c12",
+      "en_sha256": "444785dc872448b4fd529f5919f0d3e629485e96e8bb2b00b24a20b8a2e60e65"
+    },
+    "dataList[id=40].content": {
+      "pl": "Każde Skrzydło chyba marzy o tym, żeby wyjść poza ciało, z którym się urodziło. Ta nieśmiertelność Hongyuan to pewnie to samo.",
+      "kr_sha256": "2c32307e2859c9314c177d7ceb0fea853b5b97f62552e2099d647a64698672d7",
+      "en_sha256": "dd4c7b9dd2f6a90ba4af3c09859c58bbc232295e292d491e3dddf2c2cb853026"
+    },
+    "dataList[id=41].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ten człek…",
+      "kr_sha256": "bf4d6dc247b814e8a153e60b8ea9dee3b3e1eb394069c23b2f4087d56ac186b4",
+      "en_sha256": "e75790e89a4ad840761ff0d2161bcef1901886cdb8f73d17deb1fb43081a941d"
+    },
+    "dataList[id=43].content": {
+      "pl": "przyprowadził Bukłaka Krwi.",
+      "kr_sha256": "4ac78069703b5d99d37357a7c901bb308b1f90b15d8ee8ee19df12a9538236fa",
+      "en_sha256": "148816088fb57e6b72d3271d3524c3ad39e9230485d37efd1c448e103e4c70af"
+    },
+    "dataList[id=44].content": {
+      "pl": "Dopiero wtedy mogliśmy przyjrzeć się, kim jest ta miotająca się postać.",
+      "kr_sha256": "d62dccc8a77e9aa1945d75ead9ff11043dccf3daac4fb5aae9095673274ba66b",
+      "en_sha256": "77a9eff3032c0ed1edcb0094fe554580b4416376abefd6e10a0d55bd82f28164"
+    },
+    "dataList[id=45].content": {
+      "pl": "Nieobecne czerwone oczy, ślina ciekąca spod kagańca, bezsensowne charczenie.",
+      "kr_sha256": "99f93efef95ef5e6932b39e96c9cbe31f11a0eef134d06468553392eec5c68ae",
+      "en_sha256": "8313a9f2deada66a6a475f28d83e614cd64526801d192efae2b4ff932ecd3bb7"
+    },
+    "dataList[id=46].content": {
+      "pl": "To Bukłak Krwi, pozbawiony resztek rozumu.",
+      "kr_sha256": "f81c9ae7c20ded5a3889f189aa3eedfd18b3638aace95072fedd0f7cf3775a10",
+      "en_sha256": "912bfc74a40ffc378da8027358b1363a7375060be5afa0f514f2d089f096b974"
+    },
+    "dataList[id=47].content": {
+      "pl": "Krwiopijca… może być odpowiedzią na pytanie o nieśmiertelność?",
+      "kr_sha256": "4dd3895a21b13dbb09cce667b2084ad3b3374c218295cbd13f812f678c5309db",
+      "en_sha256": "cb29178b9c939b5ff9bf8e56ec44d294f0e34a7e58aebf220ccf9119ac7f67f6"
+    },
+    "dataList[id=48].content": {
+      "pl": "W oczach zwykłych ludzi może się wydawać bliski “wiecznej młodości”, ale…",
+      "kr_sha256": "fe90f2eaf616dede1909f779b5a8dbe0e3cfa971746aae5d310952c6834e5547",
+      "en_sha256": "0416868ec23be5f9de1364a54cb06bd3588c1b76510cf2a6343251c646a5dc2f"
+    },
+    "dataList[id=49].content": {
+      "pl": "jak już wiemy, Krwiopijcy, którzy nie piją krwi, również starzeją się i słabną.",
+      "kr_sha256": "ed682500fed5ee154d44450af9ead3b41d7b0a6080c35915efb6109e01f09bec",
+      "en_sha256": "441752569ad1cffbd3c46dadc82ee50ce91b719444e89f613478ecc375b940d8"
+    },
+    "dataList[id=4].content": {
+      "pl": "My zaś… zgodnie ze wskazówkami stanęliśmy z innymi uczestnikami na okrągłym placu pośrodku.",
+      "kr_sha256": "a69f08fd757f4e5d1ee9d15d6b281d42b02330a1b0b3b0a5fb7bbef782da3ca5",
+      "en_sha256": "c29babf241a389909ab817cb63e9ef80c537208e85b50534fa0e886b7e71a2ad"
+    },
+    "dataList[id=50].content": {
+      "pl": "Przypuszczam, że daleko mu do odpowiedzi, której oni szukają.",
+      "kr_sha256": "d37af198dd22cfe823d2c1955180a6404950b16a6038f65066866a330fb0eb67",
+      "en_sha256": "36cac828dc1a691d79706ee8af95d763410962ec347336a296d87b1051467ee7"
+    },
+    "dataList[id=51].content": {
+      "pl": "Po chwili związanego Bukłaka Krwi zawleczono na podwyższenie, za zasłonę.",
+      "kr_sha256": "37a5030579b8679fe5dc9da1427c4a9a487d5360a6fbb5a46da010720dc28456",
+      "en_sha256": "5303715a4902e4482fbb4b50738ab891e567cc3d71acee93d1951dff1425bd4f"
+    },
+    "dataList[id=52].content": {
+      "pl": "To jest ten… Krwiopijca, o którym się tylko słyszało?",
+      "kr_sha256": "9731cf4ad2e435dfa267cc91326630521f18299cd45b4b20fed4a5b25656fc77",
+      "en_sha256": "f25ee4c1a16051dcef5de593520b6779bc21de71dd76814dbfb01a9e8574e98d"
+    },
+    "dataList[id=53].content": {
+      "pl": "Czy to wystarczy? Niewielu coś o nich wie, ale… dla tych, którzy oceniają, to musi być wyświechtany temat.",
+      "kr_sha256": "e7f03f112a4b7efead35b7223956690af6644d42c308336d31efe6fefa3ffba7",
+      "en_sha256": "6ee2b7dd3788d1dd09624699f3378e1400998894febb5030e92ec23ebe94a3ee"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ten z rodu Wang musiał być naprawdę zdesperowany, co?",
+      "kr_sha256": "207fa63ef6ece043b4cc119e4f96649f0ecbf26b9a59515c614a5fe5603b0bfe",
+      "en_sha256": "9f7ae7c5101149854d72f525d97bdaa06ec16b7f04e9262169e14fb9dbe4d2d2"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ten to albo leń, albo przygłup, ano.",
+      "kr_sha256": "5b50dc91abb84d308e28f5d70ff03a20b0f94dfccbf2d1ae501c15b4a84302da",
+      "en_sha256": "7a5e93c9efa2c44b62e184bd553503dc7e3ee5506ba3cc880daf4ee5d1b15dd8"
+    },
+    "dataList[id=56].content": {
+      "pl": "Hm. Więcej osób, niż sądziłem, wie o Krwiopijcach.",
+      "kr_sha256": "d0d64bdda57d172c0e43e7713f1edb2e30f7a4d87034e37bfa7b2e234721a7c2",
+      "en_sha256": "3f6f9f8ebd3e664051f6268addcf864800006c6914152d42d4bbac1f08dfd517"
+    },
+    "dataList[id=57].content": {
+      "pl": "Krwiopijcy są wszak rozsiani po wszystkich Gniazdach… Nic dziwnego, że ci, co wiedzieć powinni, wiedzą.",
+      "kr_sha256": "1704edc5e7f9c5dc3630b67698471d6a1d3d657df73e2498517417f63e8daa18",
+      "en_sha256": "43c9ac19e44f8606cd1eb89aeed307a74fc000f16f5f4badfe0aea7fadd158bb"
+    },
+    "dataList[id=58].content": {
+      "pl": "Po niespełna minucie Wang Ren i jego frakcja wyszli zza zasłony.",
+      "kr_sha256": "4bd03d4e60774080d03237169c1cd651535aa8821b6ebf2051ebac4c7ec8b19f",
+      "en_sha256": "9788af92775947449824bff4c5635e889fce061011bad18bc8e15473750d5c85"
+    },
+    "dataList[id=59].content": {
+      "pl": "Kandydat do godności głowy rodu, Wang Ren. Stań na miejscu i czekaj na wynik.",
+      "kr_sha256": "224a7a329b1853551f310b70ce95368944edb50e9def04119a162f6b80f61873",
+      "en_sha256": "fc82b20d1c1ff0f083b3934de95d3284f317cde646bb0b5741f79576b6a8b2c2"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Próba odbywa się za tą zasłoną?>",
+      "kr_sha256": "c550a4c9d9802e45fb16feb9560fab1372855173edbc0111645babd8ca97e4bf",
+      "en_sha256": "736ba08478ec2f657d32c545d62c90b3cbf57b8a76539d688b0f2c4232d5317e"
+    },
+    "dataList[id=60].content": {
+      "pl": "Weszli na okrągłą płytę za podwyższeniem.",
+      "kr_sha256": "08f975002fd9cc98ff66020297b7be03fb3aa38bf37fb0c3a1f9c8950abb97bd",
+      "en_sha256": "bc9e48fc48727a12bb8da2072083fde152d2ed04ee65eafbfd3897a8a6b74d9e"
+    },
+    "dataList[id=61].content": {
+      "pl": "…Wang Ren, wynik pierwszej rundy próby na głowę rodu.",
+      "kr_sha256": "3e2d4546504355452dc91b7e79afff1950a3dda6076f15439e331ac7ff67817b",
+      "en_sha256": "77e209dd3710c51e1517c20f2b564e9564e13574e7da5ce7d2bdd8252f78b41e"
+    },
+    "dataList[id=62].content": {
+      "pl": "Eliminacja.",
+      "kr_sha256": "c00c97a39c13e6c1545706ac610eb22c6fb46b1079f7e74bf0bc5e595e5d041e",
+      "en_sha256": "0e4ed8d0068aca7f94e1cb50a2fc53b99a30b1cdc0a6acf5bd959698fa99096a"
+    },
+    "dataList[id=63].content": {
+      "pl": "N-nie…",
+      "kr_sha256": "a33920ddde695e3cf61490d822bdee90a43abda2a59c36ef33a2e50c66f86e80",
+      "en_sha256": "d9c753d5eabdc1a0ba2d66f9ed3b94ac0aa7a982b7f42eeb1846d6f050aa05de"
+    },
+    "dataList[id=64].content": {
+      "pl": "Krew… Gdyby tylko mieli nieskończenie dużo krwi, byliby wieczni… Czcigodna Jia Mu…!",
+      "kr_sha256": "c0c1fc7741cb48ee1c34db1795d3b77c2920cf99a7e6293b8bc7143e5ef0584d",
+      "en_sha256": "4f07f5d731b203362dbe1130194d72833feb4f89b6bf0eee2cf4fc6285dd45ee"
+    },
+    "dataList[id=65].content": {
+      "pl": "Nie.",
+      "kr_sha256": "f05525bb2385ed4397718fde4e64cfb5e0cd4a6ecaaf74e5f1f5f23fdf63599f",
+      "en_sha256": "7ffa80ac8aa59d59fcfeabda9c873f5e01be713a007bb3002b3aadf2f6a370f3"
+    },
+    "dataList[id=66].content": {
+      "pl": "Nie będą wieczni.",
+      "kr_sha256": "d37e0d3f2f2c07b91c086d275a90061a574bfe315d319fac8cdf29d8721a054b",
+      "en_sha256": "54cac16b19dac8909b68c412bd6caea830c0a9049602bfaf9123e2308f25af3a"
+    },
+    "dataList[id=67].content": {
+      "pl": "Czym jest prawdziwa nieśmiertelność, której łakną sędziowie, i ja nie wiem, lecz…",
+      "kr_sha256": "40447b0e691a613964acee527c28439e978b1e1b6bc884c0dccfa9712ab20a26",
+      "en_sha256": "8d7688d3dd30105fb30b516f178ecdb0f7a3b210f3a50ff511a0a3674e170f42"
+    },
+    "dataList[id=68].content": {
+      "pl": "Krwiopijca, poddany krwi i cierpiący przez wieczność, nie może być jej drogą.",
+      "kr_sha256": "bfabbc02bd630fcf1aa89ffa2f29be38e9ab560a9867923bf4fbcdfe75f39ee6",
+      "en_sha256": "aa70fb450765d1cf9c22ae96e6ec25beb54241ba8067653494086e316a811a78"
+    },
+    "dataList[id=69].content": {
+      "pl": "C-co… Ale ci przeklęci Łowcy mówili, że wspomnienia zostają…!",
+      "kr_sha256": "e70b7eae184f6236bdbe2124b8de56da1b8e81f0375ebba283fd8d6e65dfd8d9",
+      "en_sha256": "2ce918060a858566a11d13b75454bd70254544f0799131a64e8ca8d4791716fa"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=70].content": {
+      "pl": "…Wszelkie pragnienia i uczucia wykrzywią się i zwrócą ku krwi.",
+      "kr_sha256": "5db9c222f4e6470dac714116de3764c1b7bdf58b24f462791659bdb5f6a422cd",
+      "en_sha256": "2ec3652653a66fb85d90c800f9701ddadde8a8102fc38ad7d01e19fc64d9e4c4"
+    },
+    "dataList[id=71].content": {
+      "pl": "Komuś, komu zostało tylko bezkresne nieszczęście, może i wszystko jedno, ale tym, którzy mają tyle, czego nie chcą wypuścić z rąk, kazać zostać Krwiopijcami…",
+      "kr_sha256": "5e597e4ea20f6b2f54ec5bf65ff045f60470c66035b250c91a460b65adf20c7a",
+      "en_sha256": "81e682f86c527bf4998d53328b9eaca471dc13b414aca49b3133c47684c3fab9"
+    },
+    "dataList[id=72].content": {
+      "pl": "to nie dar nieśmiertelności, lecz skuć im umysł kajdanami i popędzać, by stali się niewolnikami krwi.",
+      "kr_sha256": "02fd5bc297c50f0935370a301552acca009522b43d8c287926df0c68fa23f7ef",
+      "en_sha256": "e05df357b497f953f3bc29ead4e06b5d6b971fd2e609f75cae5c0aeecbee2ca9"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Członek frakcji Baoyu dał znakomitą odpowiedź. Nic więcej nie trzeba dodawać.",
+      "kr_sha256": "f1c9a7ab1587008a7591c6d3bbb450b11c50a0006d381f0e03aff937ea49b7c0",
+      "en_sha256": "5853858b89c283da0ea31534152292d6cec09314c39bcdf86dbbca733964e34e"
+    },
+    "dataList[id=74].content": {
+      "pl": "Tym bardziej że nie przyprowadziłeś nawet prawdziwego Krwiopijcy wysokiego rodu, lecz Bukłaka Krwi; i staranności zabrakło.",
+      "kr_sha256": "c594fd40b1f3e3fe97a768b14c87d296925bd2bbf58347e5cfc4880da6b22fd9",
+      "en_sha256": "870853479f8fc737e5b714516dfc14e17bfbe4fe363cd1e2ab7d810adf91b042"
+    },
+    "dataList[id=75].content": {
+      "pl": "…Renie z rodu Wang. Raczono osobiście wyjawić ci powód, choć wyeliminowanemu się to nie należy; przyjmij to jako ostatnią łaskę swojego życia.",
+      "kr_sha256": "96d1698b1a248490cf49fe01b9236a32dc46c78c55f95395be4b25480c3a8625",
+      "en_sha256": "62a8a9cb5c14200ff952958fb07b56d8f4a927e4c694c7745671eecb6a87f8ea"
+    },
+    "dataList[id=76].content": {
+      "pl": "Aaaa!",
+      "kr_sha256": "d45e053e78d66169fd6a75fa5855be8499920cafd49de9fdb0b9e348f5e26fda",
+      "en_sha256": "645133b4f8de9641f56d87ccb28fcb02f29f00ae709170db7efaa2724b6a49f6"
+    },
+    "dataList[id=77].content": {
+      "pl": "Krzyk Wanga i dzikie wycie Bukłaka Krwi znikają, spadając w czeluść pod rozwartą na oścież płytą.",
+      "kr_sha256": "7a6d1038cff2a42ce31a91655eeb10c27fe6e2f9c9937bbc2d18d07b4563dba3",
+      "en_sha256": "dd9ff262081a1a53e77deea6fb119c46190e9a692c88dd69eb0d1a22fa1502cb"
+    },
+    "dataList[id=78].content": {
+      "pl": "<…Czyli tak się pozbywają tych, co odpadli.>",
+      "kr_sha256": "11da1baab25e5ada1365e3f84ca22991ec9b91cfd1dd17a78c532858f8497bc1",
+      "en_sha256": "1da4670b7cc832900d4e2eec867268b65486eb9909a4b0172cdc16c48131ecf5"
+    },
+    "dataList[id=79].content": {
+      "pl": "To tylko… taki teatralny efekt, nie? Nawet jak tam spadną, to ich potem wypuszczą na górę, nie?",
+      "kr_sha256": "81856ab050328384b9a676fc485a8cd04303441e52298aedb6a57111273b7675",
+      "en_sha256": "e2c40284a24673167b6422087e4d7dcff96dbe97eeb99b23b3d9b1ef6c02f2c1"
+    },
+    "dataList[id=7].content": {
+      "pl": "Daiyu?",
+      "kr_sha256": "ff246e87c616f9fccf8efb2057b78c4faaf374c8d885540e079b7b4b33e9de47",
+      "en_sha256": "f9686f0da809dc217b8a27f1fe78df6e47247e691f599b612d3e8e80f5b88ff0"
+    },
+    "dataList[id=80].content": {
+      "pl": "Gdzie tam. Nie czujesz, jak z dołu bije odór stęchłego cierpienia?",
+      "kr_sha256": "be4bc006ad33a11064efec2610ff0b436119855c1ffb345320635d924ae147f1",
+      "en_sha256": "c02e16e8a82b31da3c190b30cda7195c7a8bf901ea9e009e7e6930ab1b3d3378"
+    },
+    "dataList[id=81].content": {
+      "pl": "Ha, ha, ta Ryōshū… coraz bardziej mrożące krew w żyłach te jej żarty.",
+      "kr_sha256": "bc1040f818a785684e8a875320c5a23e19fd1e3e53ac2b240eabff37eebd52a8",
+      "en_sha256": "f33112a2af4f8e83b1f77ccdb7d694d6e069dd375b9c14038c542fe178267dd4"
+    },
+    "dataList[id=82].content": {
+      "pl": "Dokąd prowadzi ten otwór pod płytą? Sądząc po odgłosie upadku, sięga dość głęboko.",
+      "kr_sha256": "97487d3fdeb21bf4ed04f11278b10a0d9faf782431071438b506379ff44c7bc1",
+      "en_sha256": "285325818e10c97eb8c4cdc3860dac2cad0e0d87ba0b774c36a85f14dac98075"
+    },
+    "dataList[id=83].content": {
+      "pl": "Pewnie… do miejsca, gdzie trzyma się dawne sekrety rodu. Ach, oczywiście nie żadne skarby. Gdyby zwykły człowiek próbował coś o nich wywiedzieć, to chyba przyszliby po niego Heishou?",
+      "kr_sha256": "c77ce553840e07a57841cfbd5529fcaedc6f1bda10fb50a62f875f8e2eff01cc",
+      "en_sha256": "05d75f3b99b9d9f96c6ec20d7909fa2918bc8bb1a5862436e11db620a582bbdb"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Przygotowali się na całego.",
+      "kr_sha256": "0e135ae80416a8130f32b16e99935d90d7b6d8c337e53b05cd398369dd23ae0e",
+      "en_sha256": "7271bd1e259799a7876bc7ef01472176199c76128d119d67e82fa192b4987330"
+    },
+    "dataList[id=85].content": {
+      "pl": "No, a na to przygotowanie na całego możemy się nadziać i my…",
+      "kr_sha256": "ae679df1fc8a8a1e1bbdba7e00bc968eac8d55fc93bb67312a07441e2a1940c9",
+      "en_sha256": "abf059044f0b893df35aef2100471b207110a9a8f30ab39b793a638c22c2377e"
+    },
+    "dataList[id=86].content": {
+      "pl": "Nim szok zdążył minąć, padło następne imię.",
+      "kr_sha256": "b7ceb5df2a0a75887aed303e4583544f849da7670f965519c8c85d5cc16274ee",
+      "en_sha256": "4b4f0b2927c6131f6c9ead91abb15797fb4c76d385cbd4f79da70f4cd4c55f02"
+    },
+    "dataList[id=87].content": {
+      "pl": "Drugi uczestnik, z rodu Xue…",
+      "kr_sha256": "5556b51e3192a254303c19784114ba628f27859e78923c46aea0724a5001a621",
+      "en_sha256": "cee3a2b1d2f99e516989b776c4c9fb2e16b6486be0d3bf2f62b0ed58d7c5c255"
+    },
+    "dataList[id=88].content": {
+      "pl": "Potem kolejno padały imiona i kilka razy powtórzyła się eliminacja.",
+      "kr_sha256": "6b839f6f9df32951f536d556d1283ef157cc825a90021f9813e6f3c742be7f2b",
+      "en_sha256": "2b81f18ecacb7905c0b68c188dfc87a2e8a8e61a0af05bbecb3a221ec04fbea5"
+    },
+    "dataList[id=89].content": {
+      "pl": "Słowa zza zasłony do nas nie docierały, a poza Bukłakiem Krwi nie dało się nawet dojrzeć, kto co przyniósł, więc…",
+      "kr_sha256": "8076ba32d1077fcad78c47f2ec90e7adcd3d8d547b5f503099e1fdd3b43482cb",
+      "en_sha256": "a27f48d107bdca23605a5c1897d7d3d317d299a8caec7f15046bcbd7d1ab5a89"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Hm? Zobaczyłeś kogoś znajomego?>",
+      "kr_sha256": "e9afdcdee19249132db47d37b23f7afec16edfef167bbda9e6271a19d38e2a7f",
+      "en_sha256": "7179636c47070e62120c5615e264cfa4f6e899a350834c1807cb9dba119a59c5"
+    },
+    "dataList[id=90].content": {
+      "pl": "mogliśmy jedynie patrzeć na rozpaczliwe gesty cieni rzucanych na zasłonę.",
+      "kr_sha256": "6daa78f36644e7809a63cc3ebe08f597b5a8e5daaee6cc1128005f545c772389",
+      "en_sha256": "dde580c582b4d990b293da297031c44f2bb90ad2eeba4a1cfcffcb6ee07fa3b4"
+    },
+    "dataList[id=91].content": {
+      "pl": "Znowu…",
+      "kr_sha256": "8a01cdb1c81ba9f399469fecd60052c1a35e946e5bb9fc1f24bf54fc1431d222",
+      "en_sha256": "aacbe556c3af87dc303ebb86167ac2a8a6be224cc8b85fe0dce27e213f5a33ea"
+    },
+    "dataList[id=92].content": {
+      "pl": "N. N. Znaczy: nużące i nudne.",
+      "kr_sha256": "2d03ad05e88b577bd2b14762536b57d62dced9c08be4c6d76316a64a79975003",
+      "en_sha256": "5b525513f063b6fe8b2b0297fa77929b8e4bb1cf704d665e287fe69f85329f12"
+    },
+    "dataList[id=93].content": {
+      "pl": "Szok, jaki poczuliśmy przy pierwszym otwarciu płyty, z każdym powtórzeniem tępiał.",
+      "kr_sha256": "a9c145cf910cfa30bb9b8ed86446f2a2dd490cefe723806672a244c0be742e66",
+      "en_sha256": "c1b8caa077d8fccb319633bdb702d97f3cd4a22d7de8fd8696fd697464f56cb3"
+    },
+    "dataList[id=94].content": {
+      "pl": "Czy tu w ogóle ktoś zdaje?",
+      "kr_sha256": "4ab17a324b62485a535587388c8d2f0351ada87a61acd93df4d69e42eebaab7e",
+      "en_sha256": "76a42858f0672522dff0fe4bb90f4144e7c4a36ff0ba7670e5a2b0fcd9d936ca"
+    },
+    "dataList[id=95].content": {
+      "pl": "Ósmy uczestnik, Baochai z rodu Xue.",
+      "kr_sha256": "b700d096c187182e56a7a6c82eb646b8b6534f1d55927c9a9fd5319e7e35c26a",
+      "en_sha256": "c61ff25c6bd151bbe5f1ba67205ff46254d992b72ceba4ea2ea5a7737fe186ab"
+    },
+    "dataList[id=96].content": {
+      "pl": "Ojej, to ktoś znajomy~",
+      "kr_sha256": "ade3a86358580ebe90400e38fd4861904eb61c540c8e874833de35fc68313363",
+      "en_sha256": "dec92654996e4c1dc9e0a0ff11469f91278e86b85003c0b26f91c32566a3caca"
+    },
+    "dataList[id=97].content": {
+      "pl": "Ściśle biorąc, była naszą rywalką, ale wczorajsze krótkie spotkanie najwyraźniej wypadło nieźle, bo niektórzy Grzesznicy wyglądali, jakby jej kibicowali.",
+      "kr_sha256": "971223187e2d6c97ddde989a2f9c184fa30275a4475a708b69d3131973540be7",
+      "en_sha256": "a82e9cbe273887472e15448c32bc904d109fb8b1ce2ca310b5450c7fb7e5d5f7"
+    },
+    "dataList[id=98].content": {
+      "pl": "Nie było dobrze widać, co przyniosła Xue Baochai, ale…",
+      "kr_sha256": "4bfd4a4304d29012056b06a385d3ab337c88ea1c7b0d4559542b1d7a5f6a48c9",
+      "en_sha256": "8e58642825ee5b2a155899f06d04b8a3812d8515626a948e4036d1a073142cba"
+    },
+    "dataList[id=99].content": {
+      "pl": "i ona zniknęła za zasłoną, ściskając coś w dłoniach.",
+      "kr_sha256": "9ae70c8bf438c07f7ed1027bbdc8dccdeeacd261069a0fd27557ce9dc3a9674f",
+      "en_sha256": "a4c51a231da08ae3fb887e83fb4f3e3170ed7ef2d4bd33fabb09ed081520175b"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nie. Nic takiego, panie Dante.",
+      "kr_sha256": "5e578e70f31b7f4ceddb358a260f4823fb1156c86d17e293b27420123b7efa6f",
+      "en_sha256": "b9e0164df866c74819bd4b28af11023bc7e43830a74e960f3d77936923dc2fea"
+    }
+  }
+}

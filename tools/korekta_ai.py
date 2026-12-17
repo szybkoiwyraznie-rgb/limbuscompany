@@ -100,7 +100,17 @@ def stem_swap(old_stem: str, new_stem: str, endings: str) -> list[tuple[str, Cal
 
 
 STAGGER = (
-    stem_swap("oszołomieni", "przełamani", "e|a|u|em|ami|ach|om")
+    # rzeczownik 흐트러짐 (nagłówek stanu, etykiety UI) — bez końcówki fleksyjnej, także wersaliki
+    [(r"(?<![\w])OSZOŁOMIENIE(?![\w])", "PRZEŁAMANIE"),
+     (r"(?<![\w])Oszołomienie(?![\w])", "Przełamanie"),
+     (r"(?<![\w])oszołomienie(?![\w])", "przełamanie"),
+     (r"(?<![\w])oszołomienia(?![\w])", "przełamania"),
+     # mianownik l. mn. bez końcówki fleksyjnej („흐트러짐 상태인 아군”)
+     (r"(?<![\w])([Oo])szołomieni(?![\w])", lambda m: ("P" if m.group(1).isupper() else "p") + "rzełamani")]
+    # 3. os. i 2. os. (흐트러뜨리거나 처치한다 = „przełamuje lub zabija”, „przełamujesz”)
+    + [(r"(?<![\w])([Oo])szłamia(?![\w])", lambda m: ("P" if m.group(1).isupper() else "p") + "rzełamuje"),
+       (r"(?<![\w])([Oo])szołomiasz(?![\w])", lambda m: ("P" if m.group(1).isupper() else "p") + "rzełamujesz")]
+    + stem_swap("oszołomieni", "przełamani", "e|a|u|em|ami|ach|om")
     + stem_swap("oszołamiani", "przełamani", "e|a|u|em|ami|ach|om")
     + stem_swap("oszołamieni", "przełamani", "e|a|u|em|ami|ach|om")
     + stem_swap("ogłuszeni", "przełamani", "e|a|u|em|ami|ach|om|")

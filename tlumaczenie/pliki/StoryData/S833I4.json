@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Chodź, mój mały Baoyu, czas złożyć Starszym wyrazy uszanowania.",
+      "kr_sha256": "571698cd56742feafb0303f119e105a41cefd086b37ba54c76f04fff332ab9a1",
+      "en_sha256": "da9bcd696b036a9a879b405c0f3f3e6b3d01b8ee38c30328485f30d55ae391c0"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Chciałbym, żeby Xiren znów była taka jak dawniej.",
+      "kr_sha256": "96d0e8536b1cc192542f9f1d14705739579b8dc38d3e3634780a61901df71c7a",
+      "en_sha256": "4e07bae686f5d9b8450645596fea0d46df306f8eba48f6daa7b90da06e4508d7"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ale wiem, że to niemożliwe. Dlatego się uśmiechałem.",
+      "kr_sha256": "4dea7032e92483380df772e127fd6d23e1e0c98a24d6eec25d2a8855da9387db",
+      "en_sha256": "46dee97e4783a319c4cce6e64548b7452ade1c91de18be61715e137ca42cd4ba"
+    },
+    "dataList[id=1].content": {
+      "pl": "Smutek.",
+      "kr_sha256": "0946198be74d8519eb31237d739ff7787b8593bff4958b4b836b88fd3d32e52d",
+      "en_sha256": "59d450a88d498de86ed1aa19bc8e4299395bbd0c4c92537b530b562da270b4dc"
+    },
+    "dataList[id=3].content": {
+      "pl": "Starsi zawsze byli dla mnie mili, ale ja tak naprawdę chciałem bawić się z Daiyu.",
+      "kr_sha256": "dd614eff322740b3d1205a1d301f2736aa31879f28eb96639364a39dff0174b6",
+      "en_sha256": "4bc98d5929173bb5db814fdbbd4ae978cf4364f7c882aa5c2376403b84b2f46e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Z czasem przestałem się ich bać. Mimo to…",
+      "kr_sha256": "1f165aa6e72815f007fe6a74ff49249458efaa8e817370281264cc868da6aeb5",
+      "en_sha256": "4fc418a4bae38a0bc5c5b23e20dcf21955ec39cdc09c5fe6d666b3d91f9a70f0"
+    },
+    "dataList[id=5].content": {
+      "pl": "zawsze mówią tak, jakby wiedzieli o mnie wszystko.",
+      "kr_sha256": "f46e9ae01e2c256197fc1654a1569b7b8f19574698609a3aff6cbf4aa6de3d20",
+      "en_sha256": "a8016ac60133dbeb4aeed962ebfa5e5dffee21a38dc094aea658d48de439e41a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Mam służyć za szybę świątyni Tiekan i rozrywkę, dzięki której Starsi mogą znieść nudę swojego bezkresnego żywota.",
+      "kr_sha256": "19f898d5eda32b93e7e10a63f9a81fe0adc4faa776acee30664ba55f68b9e474",
+      "en_sha256": "d2843342c189eeb971eb52e12afdf77e03e3d4f1a38e7086d3eab278de60c803"
+    },
+    "dataList[id=7].content": {
+      "pl": "Dlatego nie potrzebuję wielu słów. Wystarczy, że zbiorę w oczach jak najwięcej ciekawych rzeczy i będę się po prostu uśmiechał.",
+      "kr_sha256": "93b2d868c3215e6339e0fb6e85ee360d9039d29a0b9f38bd879a2dba7fc57c9c",
+      "en_sha256": "024b75c95f6125fb0cf9d46cacc21aafdae4750b98bebbc38169257daf596a35"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nic się na to nie poradzi, paniczu.",
+      "kr_sha256": "dded50552e74dd50df8abc02eda5a0050a07566aa242736dd219cbc5c60eb58b",
+      "en_sha256": "ad1f08dbbad7de53b2c8cc25013dd41e1fb005e51b8d918e07dc905f0c0cbd85"
+    },
+    "dataList[id=9].content": {
+      "pl": "Po prostu najmądrzej będzie tylko patrzeć.",
+      "kr_sha256": "35290668ed63b7f4038fae43374c3cdfe22447f993f2950b6faa0382731d3849",
+      "en_sha256": "bc7622fd06e0829f88d2711cb32e1303b9f7937f832149df4180b25a2b57549c"
+    }
+  }
+}

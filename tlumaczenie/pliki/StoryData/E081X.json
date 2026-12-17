@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ach… tsk, jak by to ująć… Trudny z niej przeciwnik.",
+      "kr_sha256": "d795cf31221a0d8924b26fc26580bc7e0aee07c1af3a2dff92478e9410280878",
+      "en_sha256": "676b591c77ee1a0c343b94915a2e806e305841caadc7baf68a17faaae71ca5cc"
+    },
+    "dataList[id=1].content": {
+      "pl": "Te ataki, jakby strzelała mieczami, tak trudno… odeprzeć. Lecą z bardzo daleka, a same miecze są tak cienkie, że kiedy stoję naprzeciw, nawet nie widzę, gdzie wiszą w powietrzu… Uaa!",
+      "kr_sha256": "22efe88add8e4f0e1b81f62c6b3f4717687d41c90880e3f1fb817581bf36f820",
+      "en_sha256": "3005016f5c33f184086215b3385cd2c26a720b2842096e33ff30ad4569639386"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jakby dla potwierdzenia słów Sinclaira, lśniąca błękitem Anomalia znów wystrzeliła w nas z daleka cienkie rapiery.",
+      "kr_sha256": "0aa35ab620dcdfb04552213b1031d661e9d83bd6beeaeb6e0e53de1b205719d6",
+      "en_sha256": "d71cc2f2ee03b761de9f668d780a0724d9762b1b10e8029cb0314f211965004a"
+    },
+    "dataList[id=3].content": {
+      "pl": "I w tej właśnie chwili…",
+      "kr_sha256": "8153df75cd7bd86f261e48f57136f683b869370ea8cb91a471d87200fa03ebcb",
+      "en_sha256": "49c2fa740a84a09dfaec6ecc0433c2264a2f6f60406ed085187e86ab999825f7"
+    },
+    "dataList[id=4].content": {
+      "pl": "Hop!",
+      "kr_sha256": "aa7fde42791237954e3ad89cf65979aaab819f09c6c9cebf41690eced48ed13f",
+      "en_sha256": "819dd7a00d6e78c39b4ba9716ecb9a23aa24cd1ce7d1bed6b080601660b9214a"
+    },
+    "dataList[id=5].content": {
+      "pl": "…przed Sinclairem zebrało się coś jak różowa poświata, a zaraz potem coś z niej wyskoczyło i odbiło lecące miecze.",
+      "kr_sha256": "6d48c1bfce42801c243f9379b9299499e5fbb815fbe9d6a58ede53e516d7e9ff",
+      "en_sha256": "dd02ed8bdd2e77162960a1c399d7bc6633fea040ee02e59319f19eacf9cb9758"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ha… Ta znowu, ledwo zawył drugi alarm, a ona już wyskakuje…",
+      "kr_sha256": "0330c43269d0a1c153deae0f1e5cb416a4f92d18fd3d04d1fa032fc8e0e8e3ba",
+      "en_sha256": "eaf99e31b044a3c95b9f53fa0eacd4d2d4e2b2febfa20fdd243f37074188e5c8"
+    },
+    "dataList[id=7].content": {
+      "pl": "Hę…? Pani jest…?",
+      "kr_sha256": "c4efbf5eb7b75b0744e93402743c90dd5c0026dbfe87b8c5032323abeeaf7c34",
+      "en_sha256": "a397974754d4bba2771323f8d51bb76039d2070e607c2010cbc546bc3587497d"
+    },
+    "dataList[id=8].content": {
+      "pl": "Przepraszam za spóźnienie.",
+      "kr_sha256": "7bc694140bcc0ed48ae9468089cfecb2f0828dcd87d4cdbbd129b6663f3f5254",
+      "en_sha256": "9ae3d3d735e932376c159a186baf7db4a25e3ab741c34b75eb4f8e02a463fdc1"
+    },
+    "dataList[id=9].content": {
+      "pl": "Oto nadchodzi Magiczna Dziewczyna!",
+      "kr_sha256": "2a13b0cb359ac421d4f2c4f1863ac862372f8a9c91acab2ca0c103cba7af0f0f",
+      "en_sha256": "a23a7405ba0beefb155e06066d378b596682c66ee24753d34916382693bc2539"
+    }
+  }
+}

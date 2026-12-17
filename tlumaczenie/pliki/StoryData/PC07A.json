@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<C-chwila? Jak pójdą w tamtą stronę…>",
+      "kr_sha256": "7076f0f2946e37e33838cf23b32a0994323de2d1304ab67524bf7652a13d28d2",
+      "en_sha256": "0d58072555bc4f73a5d5cf19ec3c4bb59fbabeee94b14b966907f7ffe4e88d88"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak wielki okręt… a wyszedł w morze tak szybko.",
+      "kr_sha256": "b5a9918c2786674196613824737a1a0010963bf6936c921fdecfc605fa090635",
+      "en_sha256": "d631957ade01f84bbe87db6e0e95ff0d8b8e11094766a408cba3fbbf7eebd1f7"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ten wygląd… ta nazwa… To na pewno statek zbudowany w złotym wieku Iberii!",
+      "kr_sha256": "b08f6aad735c558b213cffd94c329e8299f642e3a7530179a077f1be42adecfe",
+      "en_sha256": "b6883d49d74117331e47643f2ccb2577cb38cb81db826c72b4762073e53e67ea"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ale… jak mamy go gonić…",
+      "kr_sha256": "d9af446453d775fe851a09beea9f4e5a3a4f623f3a908f438e80707740bd2287",
+      "en_sha256": "4d369f45352685a1563034a5f0820ca3b92c6da77d243fd0c7a618ed30be37d5"
+    },
+    "dataList[id=13].content": {
+      "pl": "Może zbudujemy tratwę?",
+      "kr_sha256": "db925c941d0cbc2f97da5ab8997fcd75ce631848e98c0b2f432a1c867df4bf8d",
+      "en_sha256": "b8582226eec1f5e8d1630c36ed0a0e5f202c118d0f193be7adc8ff5e1b88ccda"
+    },
+    "dataList[id=14].content": {
+      "pl": "No weź…",
+      "kr_sha256": "119494b25282512944916b54dbe372986786d04deb82665dd3944e1d5e67f445",
+      "en_sha256": "9a104018b2f790717e8790b87a72300eb394f1507f72244916e640af90c07435"
+    },
+    "dataList[id=15].content": {
+      "pl": "Morze roi się od Sea Terrorów. Daleko nie odpłyniecie, zatoniecie.",
+      "kr_sha256": "c7940372b87b85c94029eca3a4f989e11bc3df795b800e5bedc96baa2b208fde",
+      "en_sha256": "999477d9f7c0708622fad78d6434c30dd5fa721ab5faa8e5528db7f358247027"
+    },
+    "dataList[id=16].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Amiya, coś zauważyłaś? Od dłuższej chwili patrzysz w tamtą…>",
+      "kr_sha256": "cf4dfccb64f26be233537df38190362d9f79ca82b22ca2407d5ecead1e4c790c",
+      "en_sha256": "cf8e0ddbb94217b684fade84a17b6e29ed32d9dd374c724e7876e66de9741c76"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Ach.>",
+      "kr_sha256": "9a18acd4f8a8f3c9b48e2fe8f0c785c97cd021266defe10564497b5ded12ac68",
+      "en_sha256": "453306c977558259598384481c30c693cd3c89fbec1996e6449edbdbc87e566f"
+    },
+    "dataList[id=19].content": {
+      "pl": "Wkrótce statek Masas zniknął we mgle.",
+      "kr_sha256": "361da63416efd05dae1fff6ef7ec9a8b251a74a54e582e5de8aa3d40cf6aae77",
+      "en_sha256": "e5d83c49356d6c6301e7bb1e2a521362f24b937b1656b89ad14e5b21b9dcbb32"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Tam nie ma dokąd uciec. Zamierza wejść do morza?",
+      "kr_sha256": "ccb2aee2d99c764708893fa3b0c95d166a197797b8ca7c5bb2fb9cce812a0cf9",
+      "en_sha256": "c17381a0e418ea5e5b34f14590d8e89cc9f34664fc66c374b4f16e21e47f473e"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jakby od dawna szykowali się do takiego odejścia, miejsce, które nazywano wioską, było puste i czyste, jakby nikt nigdy w nim nie mieszkał.",
+      "kr_sha256": "f56ac2203a6992a8d1e265be1b2712d8b5acfd5b9aafbcee92de5abb525ed6a2",
+      "en_sha256": "c396b51e9c8b2fb02b77cf18d496d9cc52ef6b4eb775774ef5c3ab12c359b0b4"
+    },
+    "dataList[id=21].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=22].content": {
+      "pl": "Została tylko Mayors.",
+      "kr_sha256": "3919e5b840ec7034099d6e5eaaaa801569557fa8a804a9f0f8d649e34c4051b1",
+      "en_sha256": "1441f747fcd6c32abb833b88e59c18faa3b02ab086bd2a75106aa2bcdfafbf38"
+    },
+    "dataList[id=2].content": {
+      "pl": "Chcą odpłynąć tamtym statkiem, Masas. Tam… stoi statek.",
+      "kr_sha256": "c78d0596c2f60a896af1e8838fafdef8bfd75db818af0948620366fe892a70fe",
+      "en_sha256": "3d3c1252e2d367ff5f7adfc421d86ae0e8ef6d6b6485f9e675d51cb2f5f7b77e"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ale nawet im nie powiedzieliśmy, że naprawa skończona, więc skąd…",
+      "kr_sha256": "7e1ec172f78d3a0091ba6e150b371ce93b2402c5901b3e580fcb8e72d402ecef",
+      "en_sha256": "885dc68b161ac1d8309fc3168fc6562fc8063fafac712d5363c5b2987ac86706"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tsk. To chyba jasne. Cała banda trzyma się razem, to pewnie kogoś za nami posłali. Albo wiedzieli, jak zwodować statek nawet zepsuty.",
+      "kr_sha256": "0da04751a19c79303cda5dc5a232766befa5cf19b8b4b3469d72e2fb929e1085",
+      "en_sha256": "62ce91de8e0cd2e6df163d6b727920f53ce7bbd4c9b67e8957532aa8e4b289c7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Statek… Masas?",
+      "kr_sha256": "9fd03664c2b6b3147ff79ae759451319e1316858cb6096d5fe8055ce506dbc1a",
+      "en_sha256": "60f836928ceedb96fa7b9484c909d70b797a07e605dd565cdb46eddde17ebab8"
+    },
+    "dataList[id=6].content": {
+      "pl": "Rebelión de las Masas. Statek zwany w skrócie Masas stoi zacumowany w tamtej stronie.",
+      "kr_sha256": "f83aabc2e785868c8ca00a72f2492b4f072a815d9d0adac385ce0fcccad54e2a",
+      "en_sha256": "df7ca4393214a587dec2ffd99be6fd385f3a4c3f74828f5e846ede1fa4f21314"
+    },
+    "dataList[id=7].content": {
+      "pl": "Chwila… nie mów, że…!",
+      "kr_sha256": "90cf1bebe13a7c4cdc01e15404335560e46574c3dfdec36589fb6c5f883d3e00",
+      "en_sha256": "b41e1828c9e86e70f9d2deb15575a8f43efadd78d019cadea79c7fa78911c120"
+    },
+    "dataList[id=8].content": {
+      "pl": "Irene, która walczyła z resztą ukrytych wyznawców Kościoła Głębin, rzuciła się w pogoń…",
+      "kr_sha256": "223810a2c5472d8cc1e9ee8396552de6f3cf456d49eba2d0d6b2899e75c1ad2a",
+      "en_sha256": "f7dc7b2443ed92fa71d0fe000bd0a298b50318432c067934640d3cfed4c59e9c"
+    },
+    "dataList[id=9].content": {
+      "pl": "ale Sołtys Fabius i mieszkańcy wioski, osłonięci Sea Terrorami, odpływali już naprawionym statkiem coraz dalej.",
+      "kr_sha256": "454f3f5d57a056317581d72daca0140d42b035112e0793380c0cb4a574be7850",
+      "en_sha256": "ab86a4368c71037c110cfa97b2425e143d215aaddb8fa90c6a6f864c3f05959a"
+    }
+  }
+}

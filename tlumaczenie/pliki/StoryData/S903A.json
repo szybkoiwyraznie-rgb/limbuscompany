@@ -1,0 +1,434 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ech… Za to, co się stało… muszę przeprosić, Kierowniku Dante…",
+      "kr_sha256": "5741255b6ca175e7af82bb1e80aa94ab9c6d617dd9a9d88464043fe70dd24bb6",
+      "en_sha256": "99cc0f0ad48d94b4d1a392722905a126b3b35538cc85ff8e44550961f294e9c6"
+    },
+    "dataList[id=10].content": {
+      "pl": "Rana coraz bardziej się otwiera. Kiedy będzie po wszystkim, natychmiast idź się opatrzyć.",
+      "kr_sha256": "3433d3a222e1df47fe6514308f6f428025182537003c8ec1df79f700a43b5eba",
+      "en_sha256": "39138bee3b59e30d66004c3b2caeb8f75053e350a6996291f0240331d33bbf23"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Dobrze.",
+      "kr_sha256": "f6d7ce3b9d88cdc6f9dc336ac821aea94886282176aeb5b17de11461d4ca684e",
+      "en_sha256": "5108bd251bbbb8bbd500bed6317e0ec5ff4616a673edc9857db02464cc7a3c0d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Vergilius spojrzał prosto na Ojca Kciuka.",
+      "kr_sha256": "c43b64383b46d41fb73cbc9283278f9cc6baa73b38da766446dbaa63afa79a7c",
+      "en_sha256": "31889dadf896eaa000242f7ba2fa92cffe141c57a1d3ae0621018d61d93f7c39"
+    },
+    "dataList[id=13].content": {
+      "pl": "Kciuk… Palec, który na pokaz wysuwa honor, a bez podłych sztuczek nie umie porządnie wykonać żadnego zadania.",
+      "kr_sha256": "3700d1c551947b22407fb03c9f0cb55d3fe20f3044d4b75d3bbd778b212065e0",
+      "en_sha256": "0d2cf502460eb43d990e792879f8e7617153534eb9d87fd604b57ed6b7759acc"
+    },
+    "dataList[id=14].content": {
+      "pl": "To, że zjawiliście się dokładnie wtedy, gdy przyszła wiadomość o ataku na laboratorium siedziby głównej…",
+      "kr_sha256": "7fbdfb48624b63db44a8f358dbfbadd3b8687acdbdd279d09fb5b7cdbe983ba1",
+      "en_sha256": "d146a7d617446ac392c76e66cb6973fedfa8b17db8f0c8299ec8db991cac2227"
+    },
+    "dataList[id=15].content": {
+      "pl": "chcecie mnie za wszelką cenę uwiązać, choćby tak oklepanym sposobem jak zakładnik.",
+      "kr_sha256": "4c582f468a97d7f8b32e63942bc9dfadd091bdf36d306c3df45df75a1735e5eb",
+      "en_sha256": "5419a3be6069bebd3b2e8bac5ec1639c80a05fb79061b7dc634b268887805f90"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ha, ha! Ta reakcja… Jednak dobrze trafiłam.",
+      "kr_sha256": "2d6dd6742ca1c4c7a9733ad7d83b71c0e10f5e208de0d00d263b38c1f3805e2a",
+      "en_sha256": "2646310ac43fa596ec58ab5731c51b500c684d3f7151eb4b6f7e3e9523bc969d"
+    },
+    "dataList[id=17].content": {
+      "pl": "Oto twoje ciastko.",
+      "kr_sha256": "9bd30e5e2e18daf7fba10562fea14e602678481cc9b76a2b89c75412df8dae30",
+      "en_sha256": "221a9049b86c32be0b2ac12f9a556d58e54253840bfd46e4e94aa0ef9648c142"
+    },
+    "dataList[id=18].content": {
+      "pl": "Pamiętasz, Losie? Co ci powiedziałam tamtego dnia, kiedy żarłaś bez krzty ogłady, umazana kremem dookoła gęby?",
+      "kr_sha256": "f979a5eef3d8d907ecf110a653418094959434d104aa9bb09357788855db7d10",
+      "en_sha256": "04238c8b76fc0fe6c7f5607b0c5f019ac2c6c2ff56e31c35a7305a1fa560dbf8"
+    },
+    "dataList[id=19].content": {
+      "pl": "Jak będziesz się do mnie szczerzyć z taką brudną gębą… to zachce mi się wbić to ciastko w podłogę…",
+      "kr_sha256": "7a6d808e78939d962438925bf1bf98bfa4b7226c385b1b8f8cc41d22b8241da8",
+      "en_sha256": "500dddf484eb2c48d51481558fab07848151e493f58a3da69e985afde2f290db"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Vergilius…>",
+      "kr_sha256": "cb99ddfa7614acefe07cb1820403f8a8f6d118f586373d9d69a8e7b888c0c1cf",
+      "en_sha256": "bba28c6129d5c63cb51325ebe3bc57c2589eb7107ed932119f60f48b1b542bd8"
+    },
+    "dataList[id=20].content": {
+      "pl": "Choćby ciastko było nie wiem jak słodkie i pyszne, nie pokazuj przy mnie, jak bardzo masz na nie chrapkę.",
+      "kr_sha256": "3ac0f5e8c0b42962fabaaee10f1e3fb6426f51dd9bf86f9b9675f02ca71ee815",
+      "en_sha256": "a8434d8901c3487eec031973e153de63a68d0cf85a16c77039fc3284d63b9bc6"
+    },
+    "dataList[id=21].content": {
+      "pl": "Mówiłam, przecież ci mówiłam, Losie.",
+      "kr_sha256": "c0de15917dee4363f756f82e3e241fca0896b98c936b44bff6e033ea90a3999f",
+      "en_sha256": "8c672103a0ac8f79e2145636e80cb2d4bebf82d5b1c630136a6bf3e29dbe1227"
+    },
+    "dataList[id=22].content": {
+      "pl": "Jak już masz coś zmalować,",
+      "kr_sha256": "b4b1d14914efcfe52484a187d826605b2a1ae7324a09d87d9ff9c3f9d2868385",
+      "en_sha256": "f0f2df6140cebcd51023922f16a9ed369067745fd07d37c1b525a56340fad8bd"
+    },
+    "dataList[id=23].content": {
+      "pl": "to tak, żebym się nie skapnęła.",
+      "kr_sha256": "30cea271dba282319c1687765d4ad6324dd2f5e0882344a6122afd99b2b2b047",
+      "en_sha256": "f013336f94c69acfe0a1fb34ebee3dfaa5c4b6b4136280183f8bcbbb278690f5"
+    },
+    "dataList[id=24].content": {
+      "pl": "I najpierw naucz się panować nad miną.",
+      "kr_sha256": "38415f53ff4a3c62633f7552dadf240fca451fe47464fb354b18101e574b17f5",
+      "en_sha256": "2a80295ef1d067a645232a74383163e8167b80749b145380a549ca235dcaeeac"
+    },
+    "dataList[id=25].content": {
+      "pl": "Fuu… fuu… Przestań pieprzyć i gadaj wprost.",
+      "kr_sha256": "0ddd8d18ef9efc16cd0f67fb8abf12b023d69ec3ce091b211f98a7cf4660d40d",
+      "en_sha256": "29a8e7e7aea07bb6c35f73f3891acc48f4f8c2331c99053a102e9002ea3e88a8"
+    },
+    "dataList[id=26].content": {
+      "pl": "Gadaj, czemu ^#&@!.",
+      "kr_sha256": "14c631cc648f4ec3b9b627fdae7c8358fb3babc833b1293d191f11f219c06fa2",
+      "en_sha256": "4c23b41d587b2313017fc7064e00452c07ce45e902793eb21e8d250af27592d2"
+    },
+    "dataList[id=27].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ha. Nie, nie, nie. Nic nie mów. Siedź sobie dalej z zamkniętą gębą, proszę bardzo.",
+      "kr_sha256": "c7f4752c57e9549bff3c22bcd07bad32cebba7e40338fe47a2af1597ca39d222",
+      "en_sha256": "ddf13e75c83df03bfb2d3d2d9fee6a737674a766738aef11329bb2e55b291a38"
+    },
+    "dataList[id=29].content": {
+      "pl": "Twoje @@#*… sama znajdę to #@$%… i $%*#.",
+      "kr_sha256": "11b11306833a358e7cea5546217320b7901484b2e0ba581678d7514c43ec2fe5",
+      "en_sha256": "a0bb60ca70b99f9d20228ed19488ac71275516de5e9d5fd2360b4080604df88e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zatrzymały mnie sprawy osobiste i niezałatwione porachunki z przeszłości… Powrót zajął mi więcej czasu, niż sądziłem.",
+      "kr_sha256": "617145c01d69dec7817147db126025f0f9be5353c9b5fc429f0ef798e047bb29",
+      "en_sha256": "36953857422890ee572219e00bd5e007e34856741e36c305ad9aabce57ab3aee"
+    },
+    "dataList[id=30].content": {
+      "pl": "Myślisz, że z tym okiem nie zatrzymam jednego ciebie?",
+      "kr_sha256": "3de90eb9b9d177a82fd8a231fb7393a558c4c506249f2b681e5122c563d9aefc",
+      "en_sha256": "06117037d17398f3e8b48b16bffb6416a506db95bd8e93f2bf56220c01d0576a"
+    },
+    "dataList[id=31].content": {
+      "pl": "Kto wie, Valencino. Nie wiem, jak bardzo ufasz temu oku…",
+      "kr_sha256": "35384b236da2cf14035aaeb42ee4dfaaba8ea65f861234f55a23a51050a996ca",
+      "en_sha256": "db62698dc5e418549e89418479f8d567ffcef162fa28529445bc2568a1c15e81"
+    },
+    "dataList[id=32].content": {
+      "pl": "ale tym Reliktem, z którego została połowa, nie zmarnujesz mi wiele czasu.",
+      "kr_sha256": "a891d8113465ac87e09a6474f2cb68ccea29e33f1b965196c8cf36e11539e020",
+      "en_sha256": "58b9322c36de7630d6921046441a323c432caf779497efe58ef6394cdb7e0a6d"
+    },
+    "dataList[id=33].content": {
+      "pl": "W którymś momencie z zasłoniętego oka napastniczki zaczęła płynąć krew…",
+      "kr_sha256": "3f4895b0d024580802b2bd3bb02a965e8c31256f6462d2611240bf2dd713d9b1",
+      "en_sha256": "25585021ba2d365ccd482143dc2a249c6a175f2de47479e18724dccfb2d698df"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ach… to?",
+      "kr_sha256": "0475769fc8674c30eb5113056ca518c88aca8f82606b4c9fafee8ceb1fc62262",
+      "en_sha256": "ae36aa93b4f7a357be37d02b29d02cc06201dbdeb8b114a58149bffd04439bed"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ale ona tylko uśmiechnęła się szeroko, jakby w ogóle się tym nie przejmowała.",
+      "kr_sha256": "f6fa39e42db7854f950abf4da23504be604e7b4ba89f2dcd93a70b7c0ef6d480",
+      "en_sha256": "896b1a324b130925539c22e5e23bf868e1e5db649568ee5db62ea5c1b6304917"
+    },
+    "dataList[id=36].content": {
+      "pl": "No, zaczęło rwać, jak tylko zbliżyłam się do Losu.",
+      "kr_sha256": "6ecea49943e3fd7af0c627224059c58aaafc57234e86678c6a00f0927bfae6d7",
+      "en_sha256": "930c6b0cc76ffa4288b1b3f405d269c94814edb51aff3b3960039b8627c6b910"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ale zaraz przejdzie. Los zaraz stąd odejdzie.",
+      "kr_sha256": "0f7e51ffb701cf31dcae72a462346505e00b0f42dd0b2d86796c08891ce9ec72",
+      "en_sha256": "b25e2c5e2e15a3c162d07a026ec8873d46797fb936ef27aea8e84d0a36a2a607"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ty… nie przyszłaś mnie zabić.",
+      "kr_sha256": "ab789a87f55cd1cb7cf07f7f6d5823bbe39ef27735e567fe15fb87dad0db0705",
+      "en_sha256": "8c5661b9e743c865b3fa51fc1ea1a48d15463c00060ab5c5304785e715da057f"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Ha, ale ta gówniara. Od początku bezczelnie mi tyka…",
+      "kr_sha256": "c4fc5299050e3b6932a7c22956b3f41e7891f9582d4fbbe13fc0d157207cb12a",
+      "en_sha256": "787918c38786dd7b44cf9f1eb8519f37a9d65815b8df315a422839684a40b713"
+    },
+    "dataList[id=3].content": {
+      "pl": "Werg, jesteś ranny…",
+      "kr_sha256": "591efc1a286b507c4161ebc8a21d6d3a833d56f0198fba6d35f3779d4d98d2cb",
+      "en_sha256": "c5d3ab334d912e2d672765a974dab0522463124dcfc999d5688ca7a127993dfd"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ojciec Kciuka najwyraźniej z trudem powstrzymywała chęć, by od razu spoliczkować Ryōshū…",
+      "kr_sha256": "74e223444304146d2d10aa9ed6b9d55e794ba624f0d956419dcf161ae6942cc0",
+      "en_sha256": "9039ef60a3284448238ea0bbf93e96e03193e6363d1ff26e0fa2248a3d28e614"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Fuu.",
+      "kr_sha256": "b76c63b2fd7a4bfae2d91106a959e6df5ab717357ba918e4ae79a4b16bfc9967",
+      "en_sha256": "4b7a37f4fd6f5ffa0c6221b64f5bdf1cef01bc31941e31f51c5f92526623f30f"
+    },
+    "dataList[id=42].content": {
+      "pl": "ale po kilku głębokich oddechach chyba nieco się uspokoiła i mówiła dalej.",
+      "kr_sha256": "5283ba0b9975c9452f6151f451b3ec0cf468a93516112199908204f7dc63ba99",
+      "en_sha256": "e42066377388fa61ffcc881d9b6593b6de3bc9a5eed5e44d5080abdbdcddc941"
+    },
+    "dataList[id=43].content": {
+      "pl": "Skoro wiesz, to spadaj stąd, jak tylko otworzą się Tylne Drzwi.",
+      "kr_sha256": "8cf760c9310ad984f4e378670f181837820fb22a8fe7f03324a3cb6324f13a94",
+      "en_sha256": "efe24443501d72141ead91bf6cec27ffd08134bb5ac7107515973f51b60fa0f2"
+    },
+    "dataList[id=44].content": {
+      "pl": "Czekają na ciebie pozostali Ojcowie. Tam masz się zachowywać grzecznie.",
+      "kr_sha256": "1ca43de24c77690353c2fb45a5b34a3ff11f093843518af7f762e0a79e815777",
+      "en_sha256": "953cd016739942cd1be4e1d9570507028be7a85bc5516e3ef02f0ecfc15b1f77"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ach. Masz w głowie taki groch z kapustą, że pewnie trudno ci wszystko od razu przypomnieć, więc może przez ten czas przygotujesz sobie, co powiesz pozostałym Ojcom?",
+      "kr_sha256": "cf888cffc380ee40284beccf962ee32acca1ba184bc90e2a14ec1dd4abf4519e",
+      "en_sha256": "9ef0c7db4e372e56f04ba7e8795ab0bb7ad7631791c919da9f8c14c8abcebf39"
+    },
+    "dataList[id=46].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=47].content": {
+      "pl": "Chwileczkę. Jeśli i tak zamierza nas pani puścić, to najpierw niech pani odda Charon…",
+      "kr_sha256": "1eaed841260eafd2eb5dbb5e18164c29a9f6416d5a8f60a8b02cc77c14edfe68",
+      "en_sha256": "ec3ac8e4a2603c3472b8d74f58d5f1a696f2b365d7e4388c91ba8903cca2b47c"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Stul pysk.",
+      "kr_sha256": "d65069fa87f575bf89cd44e2fc78bf788efc0878b8ee5175ffd50939910221b1",
+      "en_sha256": "4d38f48c94e989daa5f0fee8f26cbb78ef5f66f269680421c430cfa8bfd3302c"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ojciec Kciuka powiedziała to złowrogim tonem.",
+      "kr_sha256": "e835d3534d14f5713ea9ee1dc8d95f8f65db7eeff892f439f364ef350f429184",
+      "en_sha256": "f681d04a0b82b4af66788502f965dd23bd19c83221f396923b522906064086b5"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tych ran nie zadali mi oni, więc oszczędź sobie niepotrzebnych zmartwień.",
+      "kr_sha256": "52d5d03b24ab93f4660d7ea883ed9c6ec1f8fb31cf9269be505db9f2d9d1fdfd",
+      "en_sha256": "433ea993f4c080cca9b3345fcc8d0361bdcbaaeb5adfde79da5ad998adf49dcf"
+    },
+    "dataList[id=50].content": {
+      "pl": "Najbardziej. Na świecie. Nienawidzę. Jak się wtrąca. Byle kto. Bez manier.",
+      "kr_sha256": "a0f98cf6b44180fb9e451682b725f4bb9cf691651a85577de44b99b809082c49",
+      "en_sha256": "6b44400c680dffc1be8f757ea665b4494a821092e1a62893e421f57b2ea231e7"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Losie, to twoi przyjaciele?",
+      "kr_sha256": "160e14bece03a8934240efb4693fd05dc84b8f4c38bd5097305880145afbb995",
+      "en_sha256": "e176d9e785d3b17afbab2015219936aa6a9a8625f7b297c6530ceb029aea8ef5"
+    },
+    "dataList[id=52].content": {
+      "pl": "Owszem.",
+      "kr_sha256": "7d15fe173b16ae4627dcb0bf402665360940a23148e58d0b9dc0bdc3478b86fb",
+      "en_sha256": "85fec70372b092bb42d021a6d1b373081dde8bcf90feb49e0725e285043fb0ad"
+    },
+    "dataList[id=53].content": {
+      "pl": "Tak? No to mogę puścić wszystkich.",
+      "kr_sha256": "ec894851ecac54e7e5bdf198aa0d7ac59b6af0881f103041dc9a6970a76d47ad",
+      "en_sha256": "c93f867d0e80a2d717832e57ed0ecb9b7c1e6f54375e7249a35ef2761a93e483"
+    },
+    "dataList[id=54].content": {
+      "pl": "Skoro ofiary same chcą przylecieć… nie ma po co ich zatrzymywać.",
+      "kr_sha256": "a2fc9cc108b216fee92e1faee5c121c1664d165145e3debb418e9871c35cdb05",
+      "en_sha256": "37231209927ba79c848c13e0deb8f877560d5e3e6caf2c1c8b1da126be883d55"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ojciec Kciuka, nie spuszczając oczu z Vergiliusa, powoli odsunęła się od drzwi i zrobiła nam przejście.",
+      "kr_sha256": "960223991ad530e10c2339e8a94835d64d831bc9188795f58234798a78b185f7",
+      "en_sha256": "7d5821a04b614bc086d072aae3b724769c7e2238d119d3487466205b41601bb7"
+    },
+    "dataList[id=56].content": {
+      "pl": "<Drzwi do siedziby głównej jeszcze się nie otworzyły. Jakoś… najpierw odbijemy Charon, a potem…>",
+      "kr_sha256": "f73ae3e9890eaeef847aaf7bac57ddd9a817d061ad1f6e86d95480a27614d4a3",
+      "en_sha256": "deeeea18c28ac1ffd270a67549cf60acb102e5748b6440d14b675f0f228d69f0"
+    },
+    "dataList[id=57].content": {
+      "pl": "Proszę się nie wahać, Dante. Właśnie tamtędy… musi pan poprowadzić Grzeszników.",
+      "kr_sha256": "9632e651a710b6ed711f1fb4552fe34b5f664a06f074a8d3e8f60396d4addb33",
+      "en_sha256": "41e044acee4f8b9b9bdef3352754540aa6eb7142f6b4e4fd667ebc8e5233613e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Jakby czytał mi w myślach, Vergilius mówił dalej chłodnym tonem.",
+      "kr_sha256": "428feae1affbb9dd2ddc2ce05853a84009c0650ed578d6af02137b9efe1caa91",
+      "en_sha256": "d63e2fb38d73ccf7b95ea6ca649e7e2076397c179ba519f5db43afea70d26692"
+    },
+    "dataList[id=59].content": {
+      "pl": "Przeciwnie, przejście przez Tylne Drzwi, tak jak ona chce, będzie najlepsze dla Charon.",
+      "kr_sha256": "21b476fe33365ef1e53f65a0f1c17325e49d44a0fcefbdb63d4d90998f8270f2",
+      "en_sha256": "06c16440f1f286edbea6046cbeb0c37d5708eb83806a19724e8e502920e8fc27"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tak się złożyło… że zanim się z nimi starłem, wplątałem się w kłopotliwą sprawę.",
+      "kr_sha256": "4d77fabe6abf5d3dba7ffa3a9113e9b82ee714969146c145537b36c09d6d0fbc",
+      "en_sha256": "532aa30bb8c50c371384f5766a587a2a865a1d9534337517abf86703355512b4"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ta sytuacja ma uwiązać wyłącznie mnie, a tamta ma ściągnąć tam pana i Grzesznicę nr 4.",
+      "kr_sha256": "6ea6186c8c87a90b629c4e0a3d4ddc5846746bc23cf42315eb2ef1f3f5e31f6c",
+      "en_sha256": "f7f86098a710efc1d81b02342d463e1f891e7a5b3ba4e2c58af63af77f4f937c"
+    },
+    "dataList[id=61].content": {
+      "pl": "Właśnie. Jakby w rozsnutą pajęczynę wpadła czerwień…",
+      "kr_sha256": "ff77a1c35b720d2704e19f6cdac2b39a000e40be679a79b13f9a62c7a6206e9a",
+      "en_sha256": "1a87859a6bf94b6bb7aae62efb648dbefdde781b8f32cbefb4bf2c6b8e37fe7e"
+    },
+    "dataList[id=62].content": {
+      "pl": "i porwała całą tę starannie utkaną sieć, byłby kłopot.",
+      "kr_sha256": "1dee626ff66319a7d39b83b8f3e982b1df5d6b074eb8469e8888f72e0c4c6dbb",
+      "en_sha256": "bd614880933dd746edcf9ce2844a6ce77fdc21fc99c3c4f56b7ceecc77ef48a6"
+    },
+    "dataList[id=63].content": {
+      "pl": "Otwieranie portalu do siedziby głównej… prawie zakończone…",
+      "kr_sha256": "d777c2bd2736731f72b6b6f0fc5445070e0a39a1b0a9e58effb47765400514cb",
+      "en_sha256": "8b70978df08b594a793ff77c9dc3fd176b6dcd22f4695b28bda7289a924829e8"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ale… co to ma… Wszystkie zabezpieczenia połączeń z siedzibą główną są przełamane…",
+      "kr_sha256": "5f1a083cbf38cad36955e607d06d75b446d582bf83c0a17a257fb60eb4b05cdb",
+      "en_sha256": "0dfff41b8a760a0bb1ae18ad9426581eb5fafcf5745e692b49457e1704a5a3ef"
+    },
+    "dataList[id=65].content": {
+      "pl": "Zatem wdarli się… przez Tylne Drzwi, których zabezpieczenia runęły…",
+      "kr_sha256": "5c318a466ce9c802e6b4597059d73874255ca0c210101027cf2a0fcf12ab389b",
+      "en_sha256": "562a73ba80314247ecb45d40a891a5f855eebf02ec1a728dd2a3287039507c14"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Portal… połączony z laboratorium siedziby głównej.",
+      "kr_sha256": "69a1de6f4bb995140ba1dc834f4b58d18d8d42fcf7f3af7479366a5fe134df53",
+      "en_sha256": "11bc931ccfd557cfdfb07d22db109547ac92032946f3a12228c142f0cef8d79f"
+    },
+    "dataList[id=67].content": {
+      "pl": "Idziesz z nami?",
+      "kr_sha256": "f1630f25bc4e7667ff1ccdd526c1a3fa46aec06938b1e055ef40b5486d410266",
+      "en_sha256": "703d7ced698449d219cb49e536df246b6a6c072b8b14cafc447572704cb8a516"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Jeśli Faust pójdzie, tylko ja będę umiała obsługiwać regulator Tylnych Drzwi.",
+      "kr_sha256": "28831d2472e34c516b903e72b697fe710d8fe27051e8318bc9575e99f031cc2f",
+      "en_sha256": "3b3383e62849fed0569715a5e0aefdf6b65a5f840391d00c4d5afe107dff515d"
+    },
+    "dataList[id=69].content": {
+      "pl": "Zostanę… dopóki pan Vergilius nie odbije Charon.",
+      "kr_sha256": "eb89c293991ff065569b2ad890d8415e85e9d9d1cf5405a9499137c1227bcd61",
+      "en_sha256": "c475032ff119b0e0c01aeb16508a10b32426a1c927992817ee3d3332351f8306"
+    },
+    "dataList[id=6].content": {
+      "pl": "Przepraszam, Szkarłatne Spojrzenie. Powinnam była… chronić ją do końca…",
+      "kr_sha256": "13f429a6536711aff76dec2ae41214fffbef92cc017fbbcfac15a873d13005b4",
+      "en_sha256": "98c7cd86a43442accc0d63852a2c1dde24ca6c3e3710b2012f0ab56fb02ea96a"
+    },
+    "dataList[id=70].content": {
+      "pl": "To idziemy pierwsi.",
+      "kr_sha256": "17d57aaae5dad892e0de67d4d953ab994b7bd962d3c36cb2ab2e5ed72a543064",
+      "en_sha256": "4843ef268db52c9afb6dfc8045b620db923035f19a7810ae5fa5d69cecb1a952"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ryōshū jak zawsze nie powiedziała wiele.",
+      "kr_sha256": "358c8fd7bcd2910adfc5ae0c4088b8977f7077e6a03f08f6f27250215842d43d",
+      "en_sha256": "d9f8ede46fcb14c7846aae9ae2c9b2735b5dcbf6f6256787b7091c8d5e273146"
+    },
+    "dataList[id=72].content": {
+      "pl": "Bez choćby najzwyklejszego słowa pożegnania…",
+      "kr_sha256": "69568f3b762754518a0417a524361337be84bd6088364e1860e6dc75d41228b6",
+      "en_sha256": "67ddb8dcb0a61a2aa8376f2c6be3ed7ca81c0d370a8d4943a6417068a192423c"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ryōshū odchodzi w ciemność, na drugi koniec Korytarza.",
+      "kr_sha256": "f4a7a428579cd57b2440b67ab757ae6b68f4a8698437b0e557df2c3b2bec5f21",
+      "en_sha256": "6d4af77f1e301676b042ddbaff6e12c748e189646e021d2f952180929bcefb34"
+    },
+    "dataList[id=74].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=75].content": {
+      "pl": "Więc to ja skinąłem Saude głową, za nią.",
+      "kr_sha256": "389b851555642d0d456948febf8b8e6dbb9f055033a01cd1d89e28f54959d43c",
+      "en_sha256": "16004f902b2e3fbbcb28d0b98243b5175228408cecf41aa29b9c8295aacc06a8"
+    },
+    "dataList[id=76].content": {
+      "pl": "Dante.",
+      "kr_sha256": "ec32b42873da9ddf29081348147112119bae1cf32b8ca2a8a12f0bb497b17ac9",
+      "en_sha256": "07ca28a6406c422a07c7dc76b404adc1ccbe91f0e5ce4f24e84198d3865133f3"
+    },
+    "dataList[id=77].content": {
+      "pl": "Nić Grzesznicy nr 4 jest napięta.",
+      "kr_sha256": "6566470ab8654d60b14817f29811ebd647344d2918fee436c2e918bddde8c423",
+      "en_sha256": "d835890c00df6f379d4204af4c7999ea732a717309ed92b5a636448d4877d545"
+    },
+    "dataList[id=78].content": {
+      "pl": "W każdej chwili może się zerwać… a zarazem jest ostrzejsza niż jakiekolwiek ostrze i może przeciąć wszystko, czego dotknie. Proszę o tym pamiętać.",
+      "kr_sha256": "7448cd9b237f0476b0867937bc53dcfcadef471d87f45c7972e1784c5dee1b66",
+      "en_sha256": "e545b7f2e1cf1e21936dd17d1348c3a05010c84b959ff35f160d76a92bb898e5"
+    },
+    "dataList[id=79].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=7].content": {
+      "pl": "Saude drżącym głosem przepraszała Vergiliusa.",
+      "kr_sha256": "a2068fc78a3ad021f364aadb96ddeb85a70f53bc4f06daede8975304658445f1",
+      "en_sha256": "a1d2182560e112e757f27cc1a0c2f68b130fe3f11dd50f81883b6ff4fb691790"
+    },
+    "dataList[id=80].content": {
+      "pl": "Jaką nić Vergilius miał na myśli?",
+      "kr_sha256": "de4e209a9216d3af96f6f23c857cc2abf355180eba0cc43b9b980ff491891eea",
+      "en_sha256": "8310788886e1ff0f4fe99a4daf8ab7625e8031f60521d7c2d11de79287ba2ffc"
+    },
+    "dataList[id=81].content": {
+      "pl": "Co może się zerwać i co może przeciąć… jeszcze tego nie wiem, ale…",
+      "kr_sha256": "7e9500e38d117b38abba51e61e36a31dd13afc04c8f61470acf10b727be80495",
+      "en_sha256": "795f025b7e2d57ca3f13dbc9c7faf1747cfba230fc4a55235f7d5201ff7e54c9"
+    },
+    "dataList[id=82].content": {
+      "pl": "<Nie zerwie się. Przecież łączą nas łańcuchy.>",
+      "kr_sha256": "763743595df37de47947598deda8f7311947a9907459570cb205d88391cf577e",
+      "en_sha256": "941ea21417a49a26e02d37c99858d6e6395f84073136dd9eb7181b8dde9eae6d"
+    },
+    "dataList[id=83].content": {
+      "pl": "Powiedziałem to, bezwiednie pocierając miejsce, z którego kiedyś wystrzeliły ku Grzesznikom łańcuchy.",
+      "kr_sha256": "d0bb5f6d18f8652b665e1c8040c08e667a8bf9d80235eaae1261b14603642ec4",
+      "en_sha256": "f6e50a76d89d3eb67eb2969e71b5b071dac8762ff846c8d612d8ac41d2cf44ad"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Chodźmy, Dante.",
+      "kr_sha256": "88cf8d3f554f1e4bb5523b6410ef4cb4e02dd6a8e3de5a954277efb58c404158",
+      "en_sha256": "a6e87e33621555f8bdd1135874f58951ddf8c5b5378c50d3401c5da358e3e819"
+    },
+    "dataList[id=85].content": {
+      "pl": "Zostawiając za sobą znaczące słowa Vergiliusa, weszliśmy w Tylne Drzwi prowadzące do laboratorium siedziby głównej.",
+      "kr_sha256": "fdc9288782d7b7cd297fa02cb3e91f1a2a20871443f5848e10a71bb1ef924d62",
+      "en_sha256": "d840930a33b5ca6e703fe73527b741f4fe54b363b2b7f737168d9fe6f13f0df5"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie. To się stało, bo nie zdołałem go zatrzymać.",
+      "kr_sha256": "e3cea818e51cf8b760eafe0824e8aa741bef7c6dcaa5d5c73274e351d9681170",
+      "en_sha256": "7509d327b7dd2d46011e996efafce75faf5e7d943e2fac422e0e57cec8d28360"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Akurat ręka.",
+      "kr_sha256": "d4cdf52ba3d960498e32e29b9b02773d54a0c66812e8653408881ae5958e0c21",
+      "en_sha256": "3288c1a0e57e15e5076bd600e15bfdbafa0bca180a4f3181c20fb12f78a6b1a8"
+    }
+  }
+}

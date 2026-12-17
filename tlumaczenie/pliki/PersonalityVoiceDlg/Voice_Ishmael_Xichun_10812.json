@@ -5,121 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10812_1].dlg": {
+      "pl": "Kh! Co to za sztuczki…",
+      "kr_sha256": "69994ef8c17875c26dd1ab230a0ec8b9192c80573302c30f644cf3f67036471a",
+      "en_sha256": "17ecff087c946e1ed202997c161ce0904dc675e928b75daa7c7e3d3ccdfddf77"
+    },
     "dataList[id=battle_clear_10812_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10812_1].dlg": {
+      "pl": "Gdybym miała się cieszyć z tak marnego zwycięstwa, w ogóle nie stawałabym do próby na głowę rodu.\nNo… skoro już tak wyszło, niech pan pomoże jeszcze trochę. Jeśli zostanę głową rodu, odpłacę wielokrotnie.",
+      "kr_sha256": "2f1eafd0461bd7033d9cd6da41262204c57d2ac07f08a7024e073e830ff04a8b",
+      "en_sha256": "79645257addcd6686078931a80b306c52cd9a80e2a93d80e7eb40638aed4fd5d"
     },
     "dataList[id=battle_clear_ex_10812_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10812_1].dlg": {
+      "pl": "Ha, nie sądziłam, że pójdzie tak łatwo… Trzeba rozdać klanowi trochę srebra. W taki szczęśliwy dzień można trochę poluzować sakiewkę.",
+      "kr_sha256": "20fc0be038c16cd8878aa23c7460b3c9094ac389d694647e3f4ff22589c6e228",
+      "en_sha256": "866f6c4ebb9215f03723e1cc38d7c1907938c16abf063436df5be19c7320ce1b"
+    },
     "dataList[id=battle_dead_10812_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10812_1].dlg": {
+      "pl": "Ta wiosna… taka krótka…",
+      "kr_sha256": "3d67be133509739afc16fc07b2b37cb9584226f945a534ddb5964d77dcc1f172",
+      "en_sha256": "db22979e191c3ea039feb3cfdac4ac587f7417ea773401ee18dac4c96d0bfa9c"
     },
     "dataList[id=battle_defeat_10812_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10812_1].dlg": {
+      "pl": "…Pokonani, nie kiwnąwszy palcem…? Mój… klan…? …Uff… to, ach… nic. To pewnie… dlatego, że źle… się przygotowałam.",
+      "kr_sha256": "389c432438933e574fceb93e19f5860eaeefb22cd3664b7a89f7d39d2a4a7ef7",
+      "en_sha256": "678d09101c5bcba427875ff6c3688df5341870626dc7a8dd76636d954bac4079"
+    },
     "dataList[id=battle_endcommand_10812_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "053b948fd924fe757327e81085b33c9f07fb8cbdc9dd3929b759e8d75248ec53",
-      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
-      "origin": "ai"
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10812_1].dlg": {
+      "pl": "Bez przeciągania, sprzątnijmy wszystkich.",
+      "kr_sha256": "d5852512fdb75b3628b2b1a319f1d369a81fb74e28cc7bbb2e3206b1872b9be5",
+      "en_sha256": "4a9e0a8c4474082df53935dd92ff33daf169bae1fdd17e04cd6213777ab0bd11"
     },
     "dataList[id=battle_enemy_break_10812_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10812_1].dlg": {
+      "pl": "Hmf. Ale niedbale!",
+      "kr_sha256": "d135e4f73840279dee9757a25e480b0f74d9b2fb57fc90aa21c711dbc7f576e6",
+      "en_sha256": "9e585436333548d568221f30d8664a2f818930eb0fdca901a45f2b7f277dcd42"
+    },
     "dataList[id=battle_kill_10812_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10812_1].dlg": {
+      "pl": "Niezła próba.",
+      "kr_sha256": "fbaabbf3bc151913749b17ed6edf836d0401a0749eae274ef7c0bc681caab9dc",
+      "en_sha256": "e69223c15f0d0c781e76269bbf29b0f724a41dced782685a6a29b991a94d4043"
     },
     "dataList[id=battle_select_10812_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10812_1].dlg": {
+      "pl": "Dziękuję za zbędne zainteresowanie. Wolę ciszę.",
+      "kr_sha256": "e4ebc6ba1022da5077c5dbc805e921208748aee1f26720a2d21d3638bba3b28b",
+      "en_sha256": "d7c4e0b0662b0d8fd6e59686a51ba6d52c6d07b9cfd5f82808ac8fccc19f737c"
+    },
     "dataList[id=battleentry_10812_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10812_1].dlg": {
+      "pl": "Uff… wystarczy zrobić wszystko tak, jak przygotowałam…",
+      "kr_sha256": "f873d1ce25e4d8fe5187b913ee4aabfeba35f930f1a741f2d83e447912c2b6b1",
+      "en_sha256": "d28404b4de7ce728474e62464681780351dc18eaf3c921dd3a549b2eada86e26"
     },
     "dataList[id=choice_fail_n_10812_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10812_1].dlg": {
+      "pl": "…Chwileczkę. Spróbuję jeszcze raz. No, mówię przecież, jeszcze tylko raz?",
+      "kr_sha256": "97a4c2fb356c8079f357e92d1312f726317b85e49be208889950393f3ec22d10",
+      "en_sha256": "1c2c7be4fc489729bfce60722c4611f9e7f2d70ab5de77ce0f90824c69cfcbaf"
+    },
     "dataList[id=choice_success_p_10812_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10812_2].dlg": {
+      "pl": "Coś takiego to łatwiej niż wyjąć coś z kieszeni.",
+      "kr_sha256": "c9188a59651245189c4dd5232fb69847d54722f6641562f1a6594f7e5122d1db",
+      "en_sha256": "c2c3624420f55bea9a1af7451b428fc28b5a631511467bdec5568564a5f2c908"
     },
     "dataList[id=formation_10812_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10812_1].dlg": {
+      "pl": "Hm. Ma pan oko. Tak zdolne osoby jak ja to tutaj rzadkość.",
+      "kr_sha256": "c16e10fdf7afc72b3538c4d25ff80e1b8908c49746e4e70d7e71ce82bb630cd8",
+      "en_sha256": "1215ea37e874ffc0fd48bc26a79ede8bca209180737c4a5bb35e435012a2a761"
+    },
     "dataList[id=gacksung_10812_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10812_1].dlg": {
+      "pl": "Na ucztę nikt nie raczył przyjść… a do Nuanxiangwu zbiegliście się, żeby spróbować ściąć mi głowę.",
+      "kr_sha256": "bf2c18ef049c1532631dcce2714b3c8d964c92dd00bd14c36d8283e7944f2275",
+      "en_sha256": "37bd6e98f58697efc0e88c7264ada4d392fd4dd7ac597148187c18e592a3c754"
     },
     "dataList[id=get_10812_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10812_1].dlg": {
+      "pl": "Mówią, że żaden kwiat nie przetrwa jesieni, a w Hongyuan, nie wiedzieć czemu, nic się nie zmieniło. Ach, chociaż ulice chyba są już nie te same.",
+      "kr_sha256": "0649f10a096e2948f260410b1439892882feeeba0295f044d63e703ed8e84edd",
+      "en_sha256": "62ae95cadf38919534974b28b93a46fa46b840dff97fd7d2f197d262e0e46e60"
+    },
     "dataList[id=lobby_morning_10812_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10812_1].dlg": {
+      "pl": "Noc była dość niespokojna, a pan wychodzi cały w świetle dnia… Widać miał pan szczęście.\nAle lepiej uważać. To, że nastał dzień, nie znaczy, że zniknęły zasadzki na pańskie życie.",
+      "kr_sha256": "5ddb5020d5912e5c178661b7adf2a648e001092a1d0fa1db7905b7867ef0822c",
+      "en_sha256": "df8a0509257589913fe2dad3ccc03b56bca309d1f6d8a089d78f926e3e315bff"
     },
     "dataList[id=lobby_night_10812_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10812_1].dlg": {
+      "pl": "Haa… Ciemno choć oko wykol, więc od dziś o spokojnym śnie można zapomnieć. Ciekawe, ilu będzie nocnych nieproszonych gości.",
+      "kr_sha256": "7e609dd475e24686499453be1d9e5469752eaef9b6a34e607858f88f58e67de8",
+      "en_sha256": "ab77f985341ee3418e879d1d55d5b5c1e07d3b9c821b8590c447e47543dc76f9"
+    },
     "dataList[id=lobby_noon_10812_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10812_1].dlg": {
+      "pl": "Kiedy spichrze są pełne, ludzie znają obyczaje, więc na jedzeniu nie trzeba oszczędzać. Duch i kondycja klanu są dużo ważniejsze niż takie grosze.",
+      "kr_sha256": "b3dded7d02b61f2af649bb4622ec42a767c25f13ca3fca3ef5ef20c6a22327ee",
+      "en_sha256": "a0bddcf8b5b91f7cc0a8c09c8fc408f3efc02eccf3b1ac83dc727d5619f578ed"
     },
     "dataList[id=neglect_10812_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10812_1].dlg": {
+      "pl": "…Jak ma pan coś do powiedzenia, proszę mówić. Zamiast tak stać i milczeć.",
+      "kr_sha256": "9833a006befd9bcbe72dddeda16c2092a551bf348650803deb604153c5a2de81",
+      "en_sha256": "be15965328e028ad339f1ff2781281e9c5fc034957c74e621af8c52759c1d419"
+    },
     "dataList[id=smalltalk_10812_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10812_1].dlg": {
+      "pl": "Kandydatka na głowę rodu Hongyuan, Ishmael z rodu Jia. Wróciłam do Hongyuan ze śladem. Co… że coś tu jest nie tak…?\n…A co ma być nie tak? Od urodzenia żyję w rodzie Jia, więc to chyba oczywiste, że jestem z Jia.",
+      "kr_sha256": "cbe9ae6ff918cd8b39ff216d22bc0065efd117fe553701e85875d89b26095bc5",
+      "en_sha256": "58807693a28ac69477b2f6e5f2c70569c5f14cc3ed8895baf44cf1abc5ee7913"
     },
     "dataList[id=smalltalk_10812_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10812_2].dlg": {
+      "pl": "Byle jakim wynikiem trudno zwrócić na siebie uwagę, ale wody Lete na pewno zainteresują nawet czcigodną Jia Mu.\nBo kandydatka, która przyniosła cokolwiek z rzeki w tamtej głębi, jest na pewno tylko jedna: ja.",
+      "kr_sha256": "af1a56e74cb1c6180e4115940e1ee3f10b5a418d9e78e476c823c571be50b66e",
+      "en_sha256": "cb8f5b8198c5829cc85135ecc0d6a4a5d1ca32712d7a4431e835c9b6129dd06f"
+    },
     "dataList[id=smalltalk_10812_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10812_3].dlg": {
+      "pl": "Czemu chcę zostać głową rodu? No przecież… hm. Nigdy się… nad tym nie zastanawiałam. Bo starszyzna tego chciała, odkąd byłam mała? Bo urodziłam się w rodzie Jia?\nChciałabym znaleźć, zanim próba się skończy. Własny powód, niezależny od rodu, dla którego chcę zostać głową rodu.",
+      "kr_sha256": "5495a1e0d58960ac020eaca9ce737c19286cc269397d3242b3676d1391a6e410",
+      "en_sha256": "4c99651d2e25400143ba4903e7fcc48f521d1817c0da40d5f0124ac16f7656c7"
     },
     "dataList[id=smalltalk_10812_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10812_4].dlg": {
+      "pl": "Skoro z Zaułków dochodzi podejrzane śpiewanie… on wkrótce wróci.\nMam nadzieję, że te złowróżbne kroki nie skierują się w tę stronę… ale skoro jestem kandydatką, prędzej czy później musimy się zderzyć.",
+      "kr_sha256": "53519d3212ed12e8d687fd1aff887a5cce5d82c9e71458d5d17784795d04b507",
+      "en_sha256": "eae2c81806a4cd4e087e133a8c19ae88e47261e259814575a22cf1e5584a2d7f"
+    },
     "dataList[id=smalltalk_10812_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10812_5].dlg": {
+      "pl": "W próbie na głowę rodu Heishou to bardzo mocna karta… ale nie mam porządnych pleców. Cugle Heishou trzymałam tylko dwa razy.\nRaz puściłam je, żeby uwolnić ■■, a drugi raz… uff… straciłam je głupio przez jakiegoś smarkacza z innego rodu.",
+      "kr_sha256": "ab8714ae64f4ff7609ce17b4382a77d8076e0cd7731e87a7322c29eea20748eb",
+      "en_sha256": "2f3973021b4de7d2f8cc22920ff0289bd5b7ddc1777475b92f441810fc91daa0"
     }
   }
 }

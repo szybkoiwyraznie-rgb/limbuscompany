@@ -1,0 +1,159 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Wiecie, co to za sztuczka?",
+      "kr_sha256": "9d7a3ce332e3586d3ec0f4eba9cc85de0c043dcf52d21da6903b4b1c6a23f984",
+      "en_sha256": "3cf882941d59dd8175c2ce4360e8e1d5629f99fc4547c1e436577782c738d23e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Lecz pani, pragnąc za wszelką cenę ocalić prawdziwą przyjaźń…",
+      "kr_sha256": "ad18ad4783007006eb4eb348f43800f678bf76484c3365991d477f46bcabed3b",
+      "en_sha256": "a791c9e69079bcb3316379e5fc30504f990acbc99aeb6a577b96c89587719a46"
+    },
+    "dataList[id=11].content": {
+      "pl": "…na tych, którzy chcieli was poróżnić, uniosła pani sprawiedliwą kopię! I zadała cios.",
+      "kr_sha256": "d071c59948019d1f7100b526891fb9968a84d62233b95ec3b9fc1a37c8248d59",
+      "en_sha256": "7aa1949d4799d1e85e480afac25ffdf1c1a1b50d21e01814d73e1329d315eee5"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "Zadała pani cios.",
+      "kr_sha256": "b019a76425505521bdf5dfc210c1986d19ea0283690fd1ffe40015d7483f0a17",
+      "en_sha256": "d6eb5c5c6de45b10880bea4954b7d7f4115eb8800f52f08ac19ea1ef4292893c"
+    },
+    "dataList[id=14].content": {
+      "pl": "Y… kh…",
+      "kr_sha256": "e1ccc42508b994323e306ceb59139c8c0a9209e12959bbf841f1f04fbc08c537",
+      "en_sha256": "9fc3567ff930972b9d9176ce7324199fb4fa76ac8281a6a0d4c70dce97755973"
+    },
+    "dataList[id=15].content": {
+      "pl": "…!",
+      "kr_sha256": "cda14ba6ce84d8e03ff8b3e42cd993621f9b04304030d9b93ad63888346f4885",
+      "en_sha256": "0a4772169678ad49c12e468a3ef04e517fc80a678f9e2541fe6b59e516f8399c"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Nie, nie daj się mu!>",
+      "kr_sha256": "7046079348e4c76e699ee925823bff0bdda881b7bf31a9fab3599907935ffc9a",
+      "en_sha256": "da501ac20cc039b3eae757fc2bfa658afb9e9b5c9b1d06efb56293870b17fd2a"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ty… łotrze…",
+      "kr_sha256": "e8e4ecd43231c902cec21e1baf3f7ce9a0fbbd3bfd67c3379389ade73676eec1",
+      "en_sha256": "10fc61839ee2ffe6d6e4a7b291937d5acc535f0cf8f61bfbea2d6aff9153ff6c"
+    },
+    "dataList[id=18].content": {
+      "pl": "Znowu śmiesz używać plugawych sztuczek…!",
+      "kr_sha256": "52794d8391272e7e0c91daed3c79e3e9d445b75cfc80901c89a24176e7c5db33",
+      "en_sha256": "91013d5b356c6d8e33c948258f4aff02d7e2127b114d79e393cfb5b9b83669f5"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ojej.",
+      "kr_sha256": "624dabc50a16c655d05f4ffb360a258494803602eb28173d466f23811ccfe599",
+      "en_sha256": "c3b0958e366074f9592783cc39801a0cf54cfe374d492a4748c8f7e8f6c85668"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie mogę się ruszyć…",
+      "kr_sha256": "1187eddc68edd421a2a76e0f19f69750c9cfa1e5c63b2e992d06f91decbf4ce8",
+      "en_sha256": "08a6de2c83739a90494ac578219d63ff106eb6a8b2c358168b7b2c0aa8c97646"
+    },
+    "dataList[id=20].content": {
+      "pl": "Opowieść nam się urwała.",
+      "kr_sha256": "edad19a5fe3452030e977f127bea97b7850c275acbbdc67729b1b36fffbe814c",
+      "en_sha256": "1ed32197018150a45ac1691cec5c44835da1495e0ed3ddcf5c8aa0e5b28e889f"
+    },
+    "dataList[id=21].content": {
+      "pl": "Biedne istoty.",
+      "kr_sha256": "2bf570bd0348afeeb427909b0ac9ff07125b46a7aaf787785bff304119246747",
+      "en_sha256": "da53360dac3bbc29528c2754eaa0522a5cc3a67ef37664bdd56dbfa67b9f1055"
+    },
+    "dataList[id=22].content": {
+      "pl": "Proboszcz starał się otoczyć je wszystkie troskliwą opieką, ale mu się nie udało.",
+      "kr_sha256": "af5a5b675da70ac54f42052ce1933b65dad75f962ec1bdf8e82145b887387abe",
+      "en_sha256": "5c58ae1bf097ea56531139782b10d75bf52e427f31aecb1ae8a7c864749c30a2"
+    },
+    "dataList[id=23].content": {
+      "pl": "A ten, kto stworzył to miejsce, nawet się nimi porządnie nie zajął.",
+      "kr_sha256": "9fd1e463a5281449a95aed9472e1893db057bbc1ea53d031b8ec2aef5dad90dc",
+      "en_sha256": "5242ec88255b9c63ab0438bc40d2bdc195ffbc22ec9379851b630f3c4e873838"
+    },
+    "dataList[id=24].content": {
+      "pl": "Słyszą państwo? Tam dziś znów parada w pełni.",
+      "kr_sha256": "3952dcc640b6891d77047b7e7ac46a7632999808c86b4967fb668c244abaef83",
+      "en_sha256": "a451ed512bb5cfcf638c11a5555e2dfee27427708069288acba627b711943d18"
+    },
+    "dataList[id=25].content": {
+      "pl": "Parady w Karnawale La Manchalandu nie wolno przegapić. To punkt obowiązkowy.",
+      "kr_sha256": "d2a41704b2b8e8088b7003724097c4971c67d11c24769685d814d59a4ec96fc0",
+      "en_sha256": "d005259600d3f1595372f2ea8d00e9ebf8c447355fa17039c1d5ad2caf1c42fb"
+    },
+    "dataList[id=26].content": {
+      "pl": "Toteż następną opowieść odłożymy na później.",
+      "kr_sha256": "152de434c689fb366dc0e0f854108dd818150f8d38272684a7ad67b99f9cf252",
+      "en_sha256": "fdc38af74bc669ca0ca5093b5e4913f8f8133a4d2147f06ce315a3727c04d11c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Sansón rzucił te znaczące słowa i lekko machnął laską w stronę ludzi Xichun.",
+      "kr_sha256": "675e86c7aaf8ea1a2187e0324f4fedbcaf0c95bd035f27dd67ab1db335aade01",
+      "en_sha256": "97ed7638addf264bb971227221a78eb690d784de6d4a01df170ec370a4772e62"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Zachwiali się, a po chwili większość z nich padła nieprzytomna.",
+      "kr_sha256": "79f8da45578290d7490799db0088886f5ddf18ca77362bd1e01d35470970eb21",
+      "en_sha256": "c49930fc3be011e49889577233863b96595fd52a9edab118638eba670b32abb7"
+    },
+    "dataList[id=29].content": {
+      "pl": "Grzesznicy zamarli na ten widok, a Sansón i tym razem zniknął w mgnieniu oka…",
+      "kr_sha256": "46cbc5af4d92f7dde4b5a7d30c0830830b167651ef9ba0dea783b6975183ec3a",
+      "en_sha256": "8ce141632b67dd37ace478885f52a6716ed6c13166a1ba368d3ce8b8282d92eb"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gdybyśmy wiedzieli, to czy stalibyśmy tu jak słupy?",
+      "kr_sha256": "17c17800c8f6b5c8549a1c55cc58dae847acde6f9468957bd49877282baca65b",
+      "en_sha256": "4a659fc155853b4335eecb981cd5b08071182deda9833fb79621657cf28d1bdc"
+    },
+    "dataList[id=30].content": {
+      "pl": "Miejsce po nim zaczęły wypełniać ukryte dotąd Bukłaki i Krwiopijcy.",
+      "kr_sha256": "26a07554a5873004a6298560debe136117061176dacfcc94b852bf57efcdb953",
+      "en_sha256": "e4f66b6e4d737928782649518a3a5ce55755a0f25b17423c43cf71c890ef12ee"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mnie jednak się zdaje, że znaleźli się i tacy, którzy tej przyjaźni zazdrościli.",
+      "kr_sha256": "149db7db13d832ceb5d7d089f2276f17fff6422ed8e5f4da78413df14bc79595",
+      "en_sha256": "ef78e802f00b9531f187f2a1feb16511a65f8576d6dafd450951b4ec5425ff91"
+    },
+    "dataList[id=4].content": {
+      "pl": "Serdeczna przyjaźń poszukiwaczki przygód i rycerza musi budzić zawiść.",
+      "kr_sha256": "00c66661de1eef238089d3a9155f9b2026e81bf2cc317692c6f545b7c81662db",
+      "en_sha256": "f32a913d3d0c13e7027877165026aeebda2a95a6158bfd0d86794c4fb840487c"
+    },
+    "dataList[id=5].content": {
+      "pl": "T… tak właśnie było.",
+      "kr_sha256": "e831a43642525910a1069fc31f19136bc25026359d26b7d1765b12e826f1320f",
+      "en_sha256": "fb9e3cb594caa75f95f11fb75f14c300501ebc490df3c3e8bce2d8148596014e"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wielu wokół nam tej przyjaźni zazdrościło.",
+      "kr_sha256": "6a57a592c9608350bd634f5dbd8005e89f96126e57316412af022c912ed9ecff",
+      "en_sha256": "298f92d9db953d959c446a2c8126a8c6f70621bd3a7d2c7e802b93c98ddadc78"
+    },
+    "dataList[id=7].content": {
+      "pl": "Panienko Xichun, proszę uważać.",
+      "kr_sha256": "958f1e8f37cef6f7016e362912ca5ebf43c60196ddda8780ae80d6cf87295dbd",
+      "en_sha256": "9f4f9dce993e16f1f779750c95968536bb82a9084243cd5ebf6bcdec2c56f21f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Oprzytomnijcie. Nie dajcie się zwieść jego słowom, tylko…",
+      "kr_sha256": "6e5438c370b492a0367d50bbdfddb51c02e1297b9718e3f74080ce4258011911",
+      "en_sha256": "7028f948a80df2d66eff64c8703816a0692dbcd39760c0900f2e9e3996ff4172"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tak, właśnie tak mówili.",
+      "kr_sha256": "c5cf7e26c4ce768aa9d43c8161d369138f5400b9e678f17e23dbe929d1024943",
+      "en_sha256": "72cb5b0dfdeb0cc2ae5ef22b095c68c86f212655e16e3b9b5668a46c3dd81dd0"
+    }
+  }
+}

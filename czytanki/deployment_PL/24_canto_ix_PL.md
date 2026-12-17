@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Canto IX · część 1 (`a1c9p1`)
 
-### Etap 9-2 · Pajęczyny
+### Etap 9-2 · Pajęcza nić
 
 - **Fala 1:** Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55) (wsparcie); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55) (wsparcie); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55) (wsparcie); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55) (wsparcie); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 55) (wsparcie)
 
@@ -156,7 +156,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 - **Dzieło Ojca Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-### Etap 9-5 · Piekło na Ziemi
+### Etap 9-5 · Istne piekło
 
 - **Fala 1:** Peccatulum Pigritiae ×1 (poz. 55); Peccatulum Irae ×1 (poz. 55); Peccatulum Morositatis? ×1 (poz. 55); Peccatulum Gulae? ×1 (poz. 55); Peccatulum Superbiae? ×1 (poz. 55); Peccatulum Gulae ×1 (poz. 55) (wsparcie); Peccatulum Pigritiae ×1 (poz. 55) (wsparcie); Peccatulum Superbiae ×1 (poz. 55) (wsparcie); Peccatulum Pigritiae? ×1 (poz. 55) (wsparcie); Peccatulum Irae? ×1 (poz. 55) (wsparcie); Peccatulum Luxuriae? ×1 (poz. 55) (wsparcie)
 
@@ -618,7 +618,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |         10 |        +10 |      1 |    1 |
 
-### Etap 9-6 · Piekło na Ziemi 2
+### Etap 9-6 · Istne piekło 2
 
 - **Fala 1:** Peccatulum Pigritiae ×1 (poz. 55); Peccatulum Superbiae ×1 (poz. 55); Peccatulum Morositatis? ×1 (poz. 55); Peccatulum Luxuriae? ×1 (poz. 55); Peccatulum Gulae? ×1 (poz. 55); Peccatulum Irae? ×1 (poz. 55); Peccatulum Irae ×1 (poz. 55) (wsparcie); Peccatulum Luxuriae ×1 (poz. 55) (wsparcie); Peccatulum Gulae? ×1 (poz. 55) (wsparcie); Peccatulum Superbiae? ×1 (poz. 55) (wsparcie); Peccatulum Pigritiae? ×1 (poz. 55) (wsparcie); Peccatulum Morositatis? ×1 (poz. 55) (wsparcie)
 
@@ -663,7 +663,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
-### Etap 9-8 · Ułuda
+### Etap 9-8 · Omamienie
 
 - **Fala 1:** Wróżkowa Latarnia ×1 (poz. 56)
 
@@ -1323,7 +1323,7 @@ przy 4 [Zuchwałość...!] używa potężnej Umiejętności nakładającej silne
 jeżeli ta jednostka nie ma Korzeni, nie zyskuje i nie zużywa [Zuchwałość...!]
 gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
-### Etap 9-14 · Różowe Pożądanie
+### Etap 9-14 · Różowe pożądanie
 
 - **Fala 1:** Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 56); Automanekin korporystów Serdecznego Palca - badacz ×1 (poz. 56); Automanekin korporystów Serdecznego Palca - badacz ×1 (poz. 56); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 56); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 56) (wsparcie); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 56) (wsparcie); Automanekin korporystów Serdecznego Palca - badacz ×1 (poz. 56) (wsparcie); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 56) (wsparcie)
 
@@ -1402,19 +1402,19 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 - **Dzieło Ojca Serdecznego Palca** — jeżeli główny cel ma 3+ typy negatywnych efektów, Moc Końcowa +1
 
-### Etap 9-15 · Szkarłatna Sztuka
+### Etap 9-15 · Szkarłatna sztuka
 
 - **Fala 1:** Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 56); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 56); Automanekin korporystów Serdecznego Palca - badacz ×1 (poz. 56); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 56); Automanekin korporystów Serdecznego Palca - badacz ×1 (poz. 56) (wsparcie); Automanekin korporystów Serdecznego Palca - badacz ×1 (poz. 56) (wsparcie); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 56) (wsparcie); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 56) (wsparcie); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 56) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie, Automanekin korporystów Serdecznego Palca - badacz, Automanekin korporystów Serdecznego Palca - wojownik.*
 
-### Etap 9-17 · Ojcowie-Piastuni
+### Etap 9-17 · Ojcowie
 
 - **Fala 1:** Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 57); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 57); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 57); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 57); Automanekin korporystów Serdecznego Palca - badacz ×1 (poz. 57) (wsparcie); Automanekin korporystów Serdecznego Palca - wojownik ×1 (poz. 57) (wsparcie); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 57) (wsparcie); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 57) (wsparcie); Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie ×1 (poz. 57) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Automanekin korporystów Serdecznego Palca - Korozja Różowe Pożądanie, Automanekin korporystów Serdecznego Palca - badacz, Automanekin korporystów Serdecznego Palca - wojownik.*
 
-### Etap 9-18 · Papierosy i Ojciec-Piastun
+### Etap 9-18 · Papierosy i Ojciec
 
 - **Fala 1:** Uczeń Małego Palca - Ren ×1 (poz. 65); Uczennica Serdecznego Palca - Albina ×1 (poz. 65) (wsparcie)
 
@@ -2070,7 +2070,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +6 |      1 |    1 |
 
-### Etap 9-22 · Nowi Pracownicy 2
+### Etap 9-22 · Nowi pracownicy 2
 
 - **Fala 1:** Peccatulum Luxuriae ×1 (poz. 56); Peccatulum Superbiae ×1 (poz. 56); Peccatulum Pigritiae? ×1 (poz. 56); Peccatulum Gulae? ×1 (poz. 56); Peccatulum Irae ×1 (poz. 56) (wsparcie); Peccatulum Pigritiae ×1 (poz. 56) (wsparcie); Peccatulum Superbiae? ×1 (poz. 56) (wsparcie); Peccatulum Luxuriae? ×1 (poz. 56) (wsparcie)
 
@@ -2464,7 +2464,7 @@ przy HP równym 20% lub mniej, [Ekstremalny Nacisk] osiąga maksimum
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 9-33 · Jedna Wyraźna Nić
+### Etap 9-33 · Jedna wyraźna nić
 
 - **Fala 1:** Ojciec Małego Palca - Shiomi Yoru ×1 (poz. 77)
 
@@ -3473,7 +3473,7 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 ## Część: Canto IX · część 3 (`a1c9p3`)
 
-### Etap 9-37 · Serdeczny
+### Etap 9-37 · Serdeczny Palec
 
 - **Fala 1:** Automanekin korporystów Serdecznego Palca - badacz (wariant 2) ×1 (poz. 57); Automanekin korporystów Serdecznego Palca - wojownik (wariant 3) ×1 (poz. 57); Uczennica Serdecznego Palca - Albina (wariant 2) ×1 (poz. 65); Teatr Ciał ×1 (poz. 40) (wsparcie); Uczennica Serdecznego Palca - Albina (wariant 3) ×1 (poz. 65) (wsparcie); Ojciec Serdecznego Palca - Callisto ×1 (poz. 83) (wsparcie)
 
@@ -3897,7 +3897,7 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 9-38 · Środkowy
+### Etap 9-38 · Środkowy Palec
 
 - **Fala 1:** Ojciec Środkowego Palca - Matthias ×1 (poz. 85); Uczeń Środkowego Palca - Kira ×1 (poz. 65)
 
@@ -4231,7 +4231,7 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 30.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 9-42 · Bilet
+### Etap 9-42 · Los
 
 - **Fala 1:** Uczeń Kciuka - Lucio (wariant 2) ×1 (poz. 65); Ojciec Kciuka - Valencina ×1 (poz. 77) (wsparcie)
 
@@ -4786,7 +4786,7 @@ na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza]
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 9-45 · Któregoś Dnia Znienacka
+### Etap 9-45 · Pewnego dnia, nagle
 
 - **Fala 1:** Karaluchowy Cesarz ×1 (poz. 90)
 
@@ -4907,7 +4907,7 @@ następnie obowiązują następujące efekty:
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 9-48 · Splot Czasu
+### Etap 9-48 · Splątanie czasu
 
 - **Fala 1:** Ojciec Małego Palca - ??? ×1 (poz. 77)
 
@@ -5251,7 +5251,7 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 9-50 · Pajęczyny
+### Etap 9-50 · Pajęcza nić
 
 - **Fala 1:** Ojciec Wskaziciela - Rien ×1 (poz. 85)
 

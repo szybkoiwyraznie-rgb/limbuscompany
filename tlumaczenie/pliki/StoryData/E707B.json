@@ -1,0 +1,74 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Następni… wy troje! Właźcie!",
+      "kr_sha256": "53a55b0d42141fc150a3051b969d8835553b3b3c4a14369457c33ae9a573683c",
+      "en_sha256": "173b5937a37cf836cd84996299a6c769b071d6e0122c0773bf56bbb1858b8802"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Z tym leniwym jeszcze się zgodzę, ale ‘nieudolnego’ muszę odwołać.",
+      "kr_sha256": "47cb8eaa4b8336cf4c2d935a93021c0653c47a44edbf8b932c45dda113872097",
+      "en_sha256": "7658185c5a2fadc1be37d7ad9720ca2000dfeec4430790db8588e8111529a4c3"
+    },
+    "dataList[id=11].content": {
+      "pl": "Patrzcie, ludzie. Jeszcze nie wyszedłem z wprawy.",
+      "kr_sha256": "3b8a7dc65872a898df5447600c1434cf180d17417d6121d298de01e395faa56a",
+      "en_sha256": "2dfe6707a9653dde4d91356cbcbf6472af44ed434adfbbdd099aebd1c855fcc3"
+    },
+    "dataList[id=12].content": {
+      "pl": "Samotne wychodzenie przed szereg jest niebezp… Ale już poszedł.",
+      "kr_sha256": "1c7fbfead02d9f9efd7173d096de9eecf4d0b93608924eb6bf2ebc7a836f9727",
+      "en_sha256": "7f0c0883e4183e6d946699c26eb1c6630fab8a1e29d30e95d67ad162238cfe55"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Walka będzie trudniejsza, niż sądziłam. Pomóżmy mu.",
+      "kr_sha256": "d668e552f2788af25bc000594efc58b4a17f62bcd65100ba5fa221966eacba29",
+      "en_sha256": "88bc564f912ac08e0fa4649aeb9c565c2c1e49f5c4a1d0ec9c7ef42c81e09a9d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie musisz się za każdym razem drzeć, wszystko słychać…",
+      "kr_sha256": "f6ea88b43372ba3a0662cf58e87d421eb5503b43e0bb05a12ab1e00d567d840b",
+      "en_sha256": "2288a5e3256e648446746cd5f359455d4a14339f017fb541edfc982b4d225522"
+    },
+    "dataList[id=2].content": {
+      "pl": "Następne Peccatula to Lenistwo.",
+      "kr_sha256": "3f3610c02b16a0eb337029e92cd293963bcfede17aac303681a48f536f3f0384",
+      "en_sha256": "93d91085961bf777a0f0d1ff4f8123f40886483c460d82a69660a059f19b3c4a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kamień jest twardy, ale nic poza tym. Po prostu leży, bez żadnego kierunku. Nazywam to bezwładnością.",
+      "kr_sha256": "88c7377bb12176481b350229da7f860ff8fb0c47e12857a2d1a5ed9a9647f7aa",
+      "en_sha256": "dfe89bf0d8185939b915a122d6f9687e6e6b89f2eaccce8f5cd3365a3cce5f49"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie ruszy się z miejsca, dopóki ktoś go nie potoczy. Cóż może być bardziej leniwego?",
+      "kr_sha256": "8f839b440ee295facd3b9ea6e12a81312708dd71f1ea0fed8e86ec038bfce1e7",
+      "en_sha256": "0d99ef5880d246adeb64e698f599095b01df52adacf69852ff7f55791633ce36"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=6].content": {
+      "pl": "Życie regularne i powtarzalne jest wydajne.",
+      "kr_sha256": "e7874df8f988987f9ed9a19d71394a730be84d23406fab39209b380261102075",
+      "en_sha256": "bd15887704a233bdf7a6b84f13c6361a6f7f106eb1ecac69da5a8a8e2781aaa6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ngh… Między tą dwójką czuję się nagle bezgranicznie leniwy i nieudolny.",
+      "kr_sha256": "e84351ee0511f7471c64f78c5ee9660f28ad6439ce1034bc04a389fa21d44ef4",
+      "en_sha256": "1e5608d5ac381cd9e27315d809cbc2c4ffb77148e09202925864221e3adfc546"
+    },
+    "dataList[id=8].content": {
+      "pl": "Porównywanie się z Faust nie jest właściwe. Nie tylko pan, Gregor, ale i większość mieszkańców Miasta wypada przy Faust nieudolnie.",
+      "kr_sha256": "faaaffbc3f7c36af66b21df039b552c3fffa7d292e68ca24298a81694c3e5f96",
+      "en_sha256": "82d891af18a937d1c64961c8592337c95685d0f9f51a9ecefc4a1113e5e65941"
+    },
+    "dataList[id=9].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "7355c015a1317966a57c2eb6ca0760890c7c6ec1dea744dfe95cd792b18c97e0"
+    }
+  }
+}

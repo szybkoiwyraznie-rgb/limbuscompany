@@ -6,8 +6,11 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -28,9 +31,13 @@
 ## Karty
 
 ### Gałąź Drzewa Poznania
-Standard
+ZAYIN · Standard
 
 *Podstawowy Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Gdybym mógł odciąć to własnymi rękami…
 
 #### Przebudzenie: Gałąź Drzewa Poznania
 
@@ -50,10 +57,19 @@ Moneta 1: [Trafienie Rewersem] odzyskuje 10 SP
 Moneta 1: [Trafienie Awersem] traci 10 SP. następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
 Moneta 1: [Trafienie Rewersem] zyskuje 10 SP. następnej tury zyskuje 1 [Ochrona]
 
+#### Pasywka: Niestabilność
+
+przy trafieniu Monetą inną stroną niż poprzednia Moneta tej samej Umiejętności, traci 5 SP i w tej turze zyskuje 1 [Wzrost Obrażeń] (maks. 3 razy na turę)
+
 ### Nadchodzący Dzień
-Season 1: Orientation
+TETH · Kalendarz Zagłady · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zmiażdżę cię…
+- **Erozja E.G.O:** I ty stań się żywą ofiarą.
 
 #### Przebudzenie: Nadchodzący Dzień
 
@@ -97,10 +113,19 @@ przy HP celu niższym niż 25%, +50% obrażeń
 Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 10 [Krwawienie]  
 Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
 
+#### Pasywka: Żywa ofiara
+
+po pokonaniu wroga Umiejętnością Ataku lub Kontry, zyskuje 5 zasobów E.G.O odpowiadających Grzechowi tej Umiejętności.
+
 ### Dożywotni Gulasz
-Season 1: Orientation [Hell's Chicken]
+TETH · Bazylizupa · Season 1: Orientation [Hell’s Chicken]
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Oto o-ostateczny…! Uch, uaaa…
+- **Erozja E.G.O:** Uff… trawienie… zakończone…
 
 #### Przebudzenie: Dożywotni Gulasz
 
@@ -180,10 +205,35 @@ Moneta 1: [Przy Trafieniu] [Oparzenie] 2 Oparzenia
 Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Oparzenie]  
 Moneta 1: [Trafienie bez Pęknięcia] jeżeli zużyto zasób E.G.O przez efekt tej Umiejętności, zadaje obrażenia Żądzy równe 50% końcowych obrażeń tej Monety
 
+#### Pasywka: Wytrysk gulaszu
+
+przy trafieniu Reszką, jeżeli celem jest wróg, nakłada 1 Oparzenia
+
+#### Pasywka: Wytrysk gulaszu (wersja rozszerzona)
+
+*Skrót: przy trafieniu Reszką nakłada [Oparzenie] na cel. odzyskuje lub traci SP; albo zadaje więcej obrażeń*
+
+przy trafieniu Reszką, jeżeli celem jest wróg, nakłada 1 [Oparzenie]  
+  
+przy użyciu Podstawowych Umiejętności Ataku nakładających Siłę lub Licznik [Oparzenie] na wrogów,  
+  
+- dla Umiejętności z Monetą Plus:  
+· przy SP niższym niż 40 odzyskuje 4 SP  
+· przy SP 40 lub wyższym zadaje +10% obrażeń  
+  
+- dla Umiejętności z Monetą Minus:  
+· przy SP wyższym niż -25 traci 4 SP (ten efekt nie obniża SP tej jednostki poniżej -40)  
+· przy SP -25 lub niższym zadaje +10% obrażeń
+
 ### Latarnia
-Standard
+HE · Wróżkowa Latarnia · Standard
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zetnę pana… razem z drzewami.
+- **Erozja E.G.O:** Wchodząc do lasu… trzeba było uważać!
 
 #### Przebudzenie: Latarnia
 
@@ -227,10 +277,19 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 3
 Moneta 1: [Przy Trafieniu] nakłada 5 [Spadek Poziomu Obrony]  
 Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
 
+#### Pasywka: Wróżkowa przynęta
+
+po pokonaniu wroga atakującego tę jednostkę jako cel główny, na początku walki leczy HP o (3 + (Rezonans Absolutny Obżarstwa))% Maks. HP
+
 ### 9:2
-Season 3: Bon Voyage
+HE · Prorok ze Skóry · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Tu jest też zapisana twoja słabość… O, tutaj!
+- **Erozja E.G.O:** Zguba, zagłada, zguba…! @#()*!%&#@&(!*)
 
 #### Przebudzenie: 9:2
 
@@ -277,10 +336,20 @@ Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 6 Oparzenia
 Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
 Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 2 Kruchości Żądzy
 
+#### Pasywka: Proroctwo zguby
+
+przy trafieniu Orłem Umiejętnością Żądzy, zadaje 4 obrażeń SP sobie i celowi.  
+(nie działa wobec celów będących jednostkami bez SP)  
+po pokonaniu wroga Umiejętnością Żądzy, zyskuje 5 zasobów E.G.O Żądzy
+
 ### Głuche Zawodzenie
-Standard
+ZAYIN · Zapłakana Ropucha · Standard
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Gdybym mógł zebrać cały smutek i wszystkie łzy, i wypłakać je za nich…
 
 #### Przebudzenie: Głuche Zawodzenie
 
@@ -338,10 +407,20 @@ Moneta 1: - jeżeli ta jednostka ma już [Pękająca Bańka], zmienia wartość 
 Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"  
 Moneta 1: - przy Rezonansie Przygnębienia 4+ dodatkowo nakłada na siebie Tarczę równą 10% Maks. HP tej jednostki
 
+#### Pasywka: Film łzowy
+
+na początku tury, gdy na tej jednostce działa Tarcza, zyskuje 1 [Ochrona]  
+gdy na tej jednostce działa [Pękająca Bańka], dodatkowo zyskuje 1 [Ochrona]
+
 ### Gwóźdź Klątwy
-Season 5: Oblivion
+TETH · Obolały Miś · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Niech pan też da się przebić. I poczuje, jak to jest, gdy ktoś rzuca na pana klątwę…
+- **Erozja E.G.O:** Rozdarłem! To teraz trzeba zszyć! Hi, hi… Chodź tu!
 
 #### Przebudzenie: Gwóźdź Klątwy
 
@@ -405,10 +484,20 @@ Moneta 2: [Przy Trafieniu] przy Rezonansie Zazdrości 4+ (wliczając tę Umieję
 Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spętanie] (1 raz na turę)  
 Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spadek Poziomu Obrony] (1 raz na turę)
 
+#### Pasywka: Przywarta skóra
+
+Początek walki: jeżeli ta jednostka ma nałożony negatywny efekt, zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Mocy Obrony]  
+- zyskuje 1 [Ochrona] za każde 3 negatywnych efektów na sobie (maks. 2)
+
 ### Łzy Skażonej Krwi
-Season 6: Zàng Huā Yín
+WAW · Yinglong · Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Choć do nieba już nie wstąpię… żeby pana objąć - w dół, bez końca.
+- **Erozja E.G.O:** Za pańskie grzechy… ta ziemia nie wymierzy kary. Proszę zamknąć oczy i przyjąć karę, jaką nakazało niebo.
 
 #### Przebudzenie: Łzy Skażonej Krwi [汚血泣淚]
 
@@ -491,10 +580,25 @@ Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
+#### Pasywka: Płacz łzami [泣淚]
+
+- na koniec tury, jeżeli ta jednostka miała negatywny efekt albo straciła HP lub SP, odzyskuje 5 SP.  
+- jeżeli ta jednostka lub sojusznik został pokonany, następnej tury nakłada 1 [Wrażliwość] na wszystkich wrogów (maks. 1 raz na turę)
+
 ### Harmony
-Walpurgisnacht - VIII
+HE · Śpiewająca Maszyna · Walpurgisnacht - VIII
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Proszę chwilę wytrzymać, choć boli…! Zapewniam, nic nie tworzy tak wspaniałej muzyki jak człowiek… nic!
+- **Aktywacja E.G.O:** Proszę chwilę wytrzymać, choć boli…!
+- **Aktywacja E.G.O:** Zapewniam, nic nie tworzy tak wspaniałej muzyki jak człowiek… nic!
+- **Erozja E.G.O:** Bliżej, jeszcze trochę… Ha, ha, tak! Akord nonowy z tego krzyku! Najwspanialsza… harmonia.
+- **Erozja E.G.O:** Bliżej, jeszcze trochę…
+- **Erozja E.G.O:** Ha, ha, tak! Akord nonowy z tego krzyku!
+- **Erozja E.G.O:** Najwspanialsza… harmonia.
 
 #### Przebudzenie: Harmony
 
@@ -619,26 +723,11 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)
 
-## Kwestie E.G.O
+#### Pasywka: To… był naprawdę rytm
 
-- **Aktywacja E.G.O:** Gdybym mógł odciąć to własnymi rękami…
-- **Aktywacja E.G.O:** Zmiażdżę cię…
-- **Aktywacja E.G.O:** Oto o-ostateczny…! Uch, uaaa…
-- **Aktywacja E.G.O:** Zetnę pana… razem z drzewami.
-- **Aktywacja E.G.O:** Tu jest też zapisana twoja słabość… O, tutaj!
-- **Aktywacja E.G.O:** Gdybym mógł zebrać cały smutek i wszystkie łzy, i wypłakać je za nich…
-- **Aktywacja E.G.O:** Niech pan też da się przebić. I poczuje, jak to jest, gdy ktoś rzuca na pana klątwę…
-- **Aktywacja E.G.O:** Choć do nieba już nie wstąpię… żeby pana objąć - w dół, bez końca.
-- **Aktywacja E.G.O:** Proszę chwilę wytrzymać, choć boli…! Zapewniam, nic nie tworzy tak wspaniałej muzyki jak człowiek… nic!
-- **Aktywacja E.G.O:** Proszę chwilę wytrzymać, choć boli…!
-- **Aktywacja E.G.O:** Zapewniam, nic nie tworzy tak wspaniałej muzyki jak człowiek… nic!
-- **Korozja E.G.O:** I ty stań się żywą ofiarą.
-- **Korozja E.G.O:** Uff… trawienie… zakończone…
-- **Korozja E.G.O:** Wchodząc do lasu… trzeba było uważać!
-- **Korozja E.G.O:** Zguba, zagłada, zguba…! @#()*!%&#@&(!*)
-- **Korozja E.G.O:** Rozdarłem! To teraz trzeba zszyć! Hi, hi… Chodź tu!
-- **Korozja E.G.O:** Za pańskie grzechy… ta ziemia nie wymierzy kary. Proszę zamknąć oczy i przyjąć karę, jaką nakazało niebo.
-- **Korozja E.G.O:** Bliżej, jeszcze trochę… Ha, ha, tak! Akord nonowy z tego krzyku! Najwspanialsza… harmonia.
-- **Korozja E.G.O:** Bliżej, jeszcze trochę…
-- **Korozja E.G.O:** Ha, ha, tak! Akord nonowy z tego krzyku!
-- **Korozja E.G.O:** Najwspanialsza… harmonia.
+na początku tury zyskuje 2 [Rytm]  
+  
+po pokonaniu celu ta jednostka odzyskuje 5% HP i 5 SP (1 raz na turę)  
+- jeżeli cel został pokonany Umiejętnością E.G.O „Harmony”, ten efekt leczy podwójną ilość  
+  
+na koniec tury, jeżeli ta jednostka straciła SP w tej turze, odzyskuje (4 + suma Siły [Oparzenie] i [Krwawienie] wszystkich wrogów / 10) SP (maks. 10, zaokrąglone w dół)

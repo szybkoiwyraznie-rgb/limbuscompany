@@ -4,6 +4,166 @@
       "pl": "Hm…",
       "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
       "en_sha256": "08c98305c29c08718861a85c328e63913f352678099bafa876f8b532b3f3d0b1"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Choć do zwyczaju łażenia gromadą z kolegami i przepychanek w tłoku chyba jeszcze trochę mi zejdzie.",
+      "kr_sha256": "7f35fd89cb1f5ff06559b1f865bf5b16dff4cfac030b633b6c5fb0a3eae8c058",
+      "en_sha256": "a45bd939f664d4b456edb708be435f11a2d86739873755f62f16c404de2db17a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie żebym z natury tak bardzo nie znosił towarzystwa, ale odkąd po raz pierwszy przestąpiłem próg Stowarzyszenia, cały czas siedziałem zamknięty w czytelni.",
+      "kr_sha256": "2919e97a240438763e132e47b4bec4dce8bf66d899970964bf9fff73a2fdeffd",
+      "en_sha256": "f7b0e4d78f7fa1036843f3c8d579c2cb77abe4a485d3ab73b929544ec017946e"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak głupiec… doprawdy.",
+      "kr_sha256": "6b49cfc1a52d3d7059dcaa30dfb91e0a6bbe0c68dce25a65f8d819df42194c22",
+      "en_sha256": "8ea2af43342bd6ce7629b7494bf9ce80da99419d932a5c5526fa0bd306543325"
+    },
+    "dataList[id=13].content": {
+      "pl": "Sądziłem bowiem, że sam jeden, ćwicząc ciało i zaczytując się w wszelakich księgach, dojdę wysoko.",
+      "kr_sha256": "f75f5cf6265730fc2259894a5d0fca58d33ae9da4be5fc4974e4821ecd18cc5b",
+      "en_sha256": "82d93c87c4ef53346d967b535a18fe6016550312e5cdc6460ce45f2a53c1538d"
+    },
+    "dataList[id=14].content": {
+      "pl": "…A jednak długo nie mogłem awansować z Sekcji 4.",
+      "kr_sha256": "c3536962196ed2fabae0e8146bc80e35ea24801c0843bc330ccd2094b6c32757",
+      "en_sha256": "64fbe40bb161be260310e56669b2d370470cc5ab837ad1699aaf68ea5b6a5300"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie pojąłem najprostszej z prawd, że ogień sam się nie rozpali, i próbowałem jedynie podmieniać drwa na coraz lepsze, więc w gruncie rzeczy nic dziwnego.",
+      "kr_sha256": "f189a2753cb46609249e80b216e5a74972531b2846d5585346695384eba280e7",
+      "en_sha256": "ce9e5dd4b46db6714c91dfc7b033617d2e6a33a104afaaec6ea0b561118718cc"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jak teraz o tym myślę, może i nauka cięcia dłonią w Południowej Sekcji 4 miała właśnie pomóc w takim przebudzeniu.",
+      "kr_sha256": "779c59883acaf83b0b6e5f9151a8ed54d2fd823abd054c051d1462f1d13087c3",
+      "en_sha256": "6ff74f2a8b6c04fde45657cf7adbfc3388f92313c0f30db1f67e3501cea52e7f"
+    },
+    "dataList[id=17].content": {
+      "pl": "Z początku nie rozumiałem tego dziwacznego polecenia, by używać dłoni jak miecza…",
+      "kr_sha256": "a59e100cce85b0d7bbd9bf6ee9049917cb71fef2aeb538b0768422c28a9c32da",
+      "en_sha256": "c6cad888960af097c8112345a460a3c65c6c206fb97446b81755a738caca8837"
+    },
+    "dataList[id=18].content": {
+      "pl": "lecz do Sekcji 3 awansowałem dopiero wtedy, gdy pojąłem, że płomień jakoś się rozgorzeje, jeśli tylko nie zamknę się w jednej myśli.",
+      "kr_sha256": "ee798d05c90d638aba0ba334f3a493fb89e8905449601b34a337444ec6c2c64f",
+      "en_sha256": "7ced3d4447dfbba8921817070957c56f750682c037fd12885fc9dae93847e25d"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Teraz walczę mieczem owiniętym ogniem.",
+      "kr_sha256": "026ed70feacedc8dab6ff79382fdd4dd0bdeff2a6f71974bce4d03f289c3f76c",
+      "en_sha256": "2d6a988f299dd74962ee5f7a75585b7c518efc5268233d8d2a4944aab39441a8"
+    },
+    "dataList[id=1].content": {
+      "pl": "Dawno już nie wychodziłem na miasto.",
+      "kr_sha256": "4bd14c4ec66879bee19de5d9dea573b365f0db6a005db62d30edd4305a07543b",
+      "en_sha256": "cb1336fc9aa332518274c7fbaf29a9f0c6d4cfc6eb912cb32d3e3aa025b21416"
+    },
+    "dataList[id=20].content": {
+      "pl": "Na ostrzu tańczą płomienie, które z łatwością spopielają wrogów.",
+      "kr_sha256": "bd48ad2492fb39a007f57e80d930ee9d96c4c8a4bedf27018d2b4f439f322733",
+      "en_sha256": "5ec136ee50003939164eddfebcb54dc53b355d4ce06b5380b6e60bb897ed59c9"
+    },
+    "dataList[id=21].content": {
+      "pl": "Wiem też, że to technika, którą utkały ślady licznych Warsztatów, przez jakie przeszło Stowarzyszenie Liu, zanim stało się tym, czym jest dziś.",
+      "kr_sha256": "aa5e67c0c4e331f71cfc0f168b23196530e591948ea952de79a0e129e0af3a67",
+      "en_sha256": "ae422b76b97f2d0c3298cea6c98d1c6c61628f958d24e746e15c297a71c48281"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ogień Liu: dostępny dla wszystkich, a jednak nie każdy umie go rozniecić.",
+      "kr_sha256": "4f21c4089aecf09242acb69f68ac20f2ba379fe2e6df9ebe97056db3daa145ce",
+      "en_sha256": "4b649fd4321dcbc3e99d289c9d652cd3ad0fd80a7f3229fb991921f4c8b48c80"
+    },
+    "dataList[id=23].content": {
+      "pl": "Taki jest cały regulaminowy sprzęt Liu. Ten oręż spowity płomieniem każdy może z łatwością nosić, ale żeby wydobyć z niego prawdziwą moc, trzeba przebudzenia.",
+      "kr_sha256": "65f1a866b2937f6575636c51ed7ae77f3cd17f5a52f3f266b7c65fdca602546d",
+      "en_sha256": "81156149a0f8fc1fbc691c7e28461185456b977e6a7a82bdc1fdf61548cb1bb1"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zaczynając od rękawic Sekcji 6, dokłada się kolejno otrzymywany oręż, aż komplet zostaje ukończony w Sekcji 1. Tym chciano zapewne podkreślić, jak ważna jest ‘wspólnota’.",
+      "kr_sha256": "d19f0784ce14d7f572a7307046eb3d4325dfcf47ec963bb860afa1adafdb03f7",
+      "en_sha256": "753d87b753d0c29c5192e9fe993db066f9deff6f6a4d4975e132c7c6045bb5ac"
+    },
+    "dataList[id=25].content": {
+      "pl": "Kto jest sam, choćby nie wiem jak swobodnie władał mieczem, w którejś chwili straci żar i znajdzie się w niebezpieczeństwie.",
+      "kr_sha256": "4819a5691b0b4b47eb505d48f37dded5d5894ef243a4386e44cbc0d8e51e7ec3",
+      "en_sha256": "dd02070910bc851390e9c28e48955dde7b85711dcdd8e380c8860205247d576b"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ale razem, nawet z drewnianym mieczem, pożyczając żaru od towarzyszy, roznieci się płomień większy i silniejszy.",
+      "kr_sha256": "87dc347def5175c3ea6d2481defb668a7c74713c1d5df2bd820bb27d5d97b2c4",
+      "en_sha256": "453f0a3b2368d0b3c9463d97ffdd7223565a2562c8576783dcc1711ff19d03bd"
+    },
+    "dataList[id=27].content": {
+      "pl": "Z podobnego powodu złożyłem wniosek o oddelegowanie na wschód.",
+      "kr_sha256": "de09265eef00e09414c132f018f1e139588a68a58986cabfc8c23c123475b152",
+      "en_sha256": "4fe86cf970e8ccdf9a53acbecb23af747ba0ce411e6664892d457837aa790817"
+    },
+    "dataList[id=28].content": {
+      "pl": "Niechaj formy walki i obyczaje, a także różnice między sekcjami zmieniają się zależnie od regionu…",
+      "kr_sha256": "39db0a8cf1f4f1808c80f29711b458da85bee9e0fad1fd8f2873dad6f872b281",
+      "en_sha256": "ac2d05ffe4bd973b1c12f381ac968abd35caec6749467843a0dc5365fed2c185"
+    },
+    "dataList[id=29].content": {
+      "pl": "jeśli zdołam zobaczyć, gdzie wsiąkła najważniejsza zasada Liu, zgoda i ciepło…",
+      "kr_sha256": "c30fee2cedad140aa3918d52177d8da0dcd315ed6138b40dc70c78be53a6f07e",
+      "en_sha256": "d83b8b14e5641a2bd7f4146b99c3765eed1ab614798fb4f7e45fa784222e6972"
+    },
+    "dataList[id=2].content": {
+      "pl": "Kiedyś dzień w dzień tylko wyciągałem księgi z czytelni i czytałem, a odkąd awansowałem do Sekcji 3, prawie nie widywałem słońca, nie licząc dnia, w którym przenosiłem się do nowego pokoju.",
+      "kr_sha256": "603e8ca478e89f381ea4882236bd8d004bf63c1ffedbf1b68d0f8ee12c54b2f2",
+      "en_sha256": "681a65a12fd0d4a7de00faed34c5bc5cab48424a7bb64d2048f59dbf42c5c93b"
+    },
+    "dataList[id=30].content": {
+      "pl": "jeśli zdołam zobaczyć, jak tam ludzie rozmawiają z innymi i jak się nawzajem rozumieją… zdołam pójść dalej.",
+      "kr_sha256": "7cd9c1f40b60a5db27083df93c641e1dc7b4f385faba836f0c88549f938ae198",
+      "en_sha256": "1832cbbf2bd9f782773da3b54516f50b516f83bad4fc2a1246303e4f20968a08"
+    },
+    "dataList[id=31].content": {
+      "pl": "A przy okazji…",
+      "kr_sha256": "c4755c7f4c59b674eecfeee888af96191c0b8bb3ee42ecb81c31fe59248663c6",
+      "en_sha256": "a46f659db0e37b269e8e580f734e647e7aae690b23482908133bff4216b1865f"
+    },
+    "dataList[id=32].content": {
+      "pl": "może znajdę sposób, by zbliżyć się do kolegów z mojej sekcji, którzy i dziś wypchnęli mnie za drzwi.",
+      "kr_sha256": "be80b6a0a93055bebb1d8d94d86e70cb0b11cda118c5c0f2024d5ca94ec2ff4a",
+      "en_sha256": "c5af4b94f6bca24fa3777c5e986b7e2b37c022ee8f9253743233310278dd58aa"
+    },
+    "dataList[id=3].content": {
+      "pl": "Gdyby koledzy nie wypchnęli mnie za drzwi, żebym nie siedział wiecznie w czterech ścianach i zaczerpnął powietrza, i dzisiejszy dzień niczym by się nie różnił.",
+      "kr_sha256": "4d3eda7548c2bb18ff135b2bce21e004854df657cefe894b38cbcd7fb91d0a78",
+      "en_sha256": "3fc7d4bfed2d63733d1ec82015455a321221f08dc023926d63891237613482ce"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ale cóż… kiedy już tu jestem, nie ma w tym nic złego.",
+      "kr_sha256": "139ad57b894e4f20e564b4c1ba0f80d358580da8e5033e74a67d30ecd3e7e087",
+      "en_sha256": "8e7784b613087566cf7e90801c0045e6fa83073ce3ca09387298940630dfdff1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Gwar dokoła, który miał być jedynie hałasem, gdy skupiam się na druku, staje się czymś w rodzaju białego szumu i wręcz pomaga mi się skupić.",
+      "kr_sha256": "c8ad4ea3a4e67fde97d78ad3b5680d9ed3425d740894607ddb0b34261ae41238",
+      "en_sha256": "76d83dd17d1c88831b0271d197bbe292aeaf119b275c60cae1f89647cbca9b04"
+    },
+    "dataList[id=6].content": {
+      "pl": "Hm… Ta herbata też jest całkiem smaczna. Może by zaproponować, żeby Stowarzyszenie zaopatrzyło się w nią na co dzień?",
+      "kr_sha256": "afd829a22045d3bd82ba788b3347211b62398a7f7f543af82987bc0c4b00b33a",
+      "en_sha256": "94f5ccb0fad410e0a47c6d78450a56848f01000204663019e12ee5ff871a6569"
+    },
+    "dataList[id=7].content": {
+      "pl": "Niebo jest sztuczną dekoracją, więc razi przenikliwym błękitem, lecz choć to błękit wytworzony, zda się, że i tak odświeża mi serce.",
+      "kr_sha256": "b11c0821b584faac7d1e7f9636eacd89e8f748e15baee1cc2a59b49195195833",
+      "en_sha256": "622f500aab6e31287d42ac51ebb32bcfd7363d1d1eec3bbc6837e23203f441fa"
+    },
+    "dataList[id=8].content": {
+      "pl": "Jak na wyjście z przymusu, to chyba całkiem niezły zysk.",
+      "kr_sha256": "374c800277f3b1dffa58220c4c45d9d8a148f0732ddb7194f2f46d1e89876831",
+      "en_sha256": "ad51446c4518c4bb0d052695d2711613c94bbd49325d1f0c43c5eda773d8549e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Skoro już postanowiłem oswoić się z tym, co obce, spróbuję i to poznawać, krok po kroku.",
+      "kr_sha256": "fb3b5f62647feded073b34339d8a71d08ba91411b3c33b20009c264dfb4dd8d5",
+      "en_sha256": "3c3c52ce42332f676357fdf5a3c3479480ba5091e1d7bfeac60d9d3ddc4466bc"
     }
   }
 }

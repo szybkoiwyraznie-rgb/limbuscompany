@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -18,33 +18,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               | Sezon                                      | Grzech wyróżniony | Tagi                                    | Słowa kluczowe         |
-| -------: | -------------------------------------- | ------------------------------------------ | ----------------- | --------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                          | Standard                                   | Lenistwo          | Limbus Company, LCB                     | Drżenie                |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu | Standard                                   | Żądza             | Fikserzy, Stowarzyszenie Liu            | Oparzenie              |
-|      000 | Agent porządkowy 2. poziomu W Corp.    | Standard                                   | Zazdrość          | W Corp.                                 | Ładunek, Rozerwanie    |
-|      000 | Wielki Młot N Corp.                    | Season 1: Orientation                      | Gniew             | N Corp., Fanatyk N Corp.                | Krwawienie             |
-|       00 | Fikser Warsztatu Różany Klucz          | Season 2: Reminiscence                     | Przygnębienie     | Fikserzy, Warsztat Różany Klucz         | Drżenie, Ładunek       |
-|      000 | Zespół Nosorożców 4. Stada R Corp.     | Standard                                   | Zazdrość          | R Corp.                                 | Ładunek, Krwawienie    |
-|       00 | Młodszy Brat Środkowego Palca          | Season 3: Bon Voyage                       | Zazdrość          | Palce, Środkowy Palec                   | Krwawienie             |
-|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Yield My Flesh to    | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
-|          |                                        |   Claim Their Bones]                       |                   |                                         |                        |
-|       00 | Szef Dead Rabbits                      | Season 4: Clear All Cathy                  | Obżar.            | Syndykat, Dead Rabbits                  | Rozerwanie             |
-|      000 | Dyrektor Południowej Sekcji 4          | Standard                                   | Obżar.            | Fikserzy, Stowarzyszenie Dieci          | Zatonięcie             |
-|          |   Stowarzyszenia Dieci                 |                                            |                   |                                         |                        |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq | Season 5: Oblivion                         | Pycha             | Fikserzy, Stowarzyszenie Cinq           | Rozerwanie, Oddech     |
-|      000 | Capo IIII Wschodniego Kciuka           | Season 6: Zàng Huā Yín                     | Lenistwo          | Palce, Capo IIII, Kciuk                 | Oparzenie, Drżenie     |
-|      000 | Książę La Manchalandu                  | Season 6: Zàng Huā Yín [Murder on the WARP | Gniew             | Krwiopijca, Trzeci krewniak, La         | Krwawienie, Rozerwanie |
-|          |                                        |   Express BokGak]                          |                   |   Manchaland                            |                        |
-|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]  | Walpurgisnacht - VIII                      | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O,  | Oparzenie, Krwawienie  |
-|          |                                        |                                            |                   |   L Corp.                               |                        |
-|      000 | Student fowizmu Serdecznego Palca      | Season 7: Kumo no ito · oti on akA         | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła | Krwawienie, Zatonięcie |
-|          |                                        |   [Twining Threads]                        |                   |   Fowizmu                               |                        |
+| Rzadkość | Identity                                           | Sezon                                                      | Grzech wyróżniony | Słowa kluczowe         |
+| -------: | -------------------------------------------------- | ---------------------------------------------------------- | ----------------- | ---------------------- |
+|        0 | Grzesznik LCB                                      | Standard                                                   | Lenistwo          | Drżenie                |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu             | Standard                                                   | Żądza             | Oparzenie              |
+|      000 | Agent porządkowy 2. poziomu W Corp.                | Standard                                                   | Zazdrość          | Ładunek, Rozerwanie    |
+|      000 | Wielki Młot N Corp.                                | Season 1: Orientation                                      | Gniew             | Krwawienie             |
+|       00 | Fikser Warsztatu Różany Klucz                      | Season 2: Reminiscence                                     | Przygnębienie     | Drżenie, Ładunek       |
+|      000 | Zespół Nosorożców 4. Stada R Corp.                 | Standard                                                   | Zazdrość          | Ładunek, Krwawienie    |
+|       00 | Młodszy Brat Środkowego Palca                      | Season 3: Bon Voyage                                       | Zazdrość          | Krwawienie             |
+|      000 | Przywódca Rodu Ostrza                              | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] | Pycha             | Oddech                 |
+|       00 | Szef Dead Rabbits                                  | Season 4: Clear All Cathy                                  | Obżar.            | Rozerwanie             |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci | Standard                                                   | Obżar.            | Zatonięcie             |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq             | Season 5: Oblivion                                         | Pycha             | Rozerwanie, Oddech     |
+|      000 | Capo IIII Wschodniego Kciuka                       | Season 6: Zàng Huā Yín                                     | Lenistwo          | Oparzenie, Drżenie     |
+|      000 | Książę La Manchalandu                              | Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]       | Gniew             | Krwawienie, Rozerwanie |
+|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]              | Walpurgisnacht - VIII                                      | Żądza             | Oparzenie, Krwawienie  |
+|      000 | Student fowizmu Serdecznego Palca                  | Season 7: Kumo no ito · oti on akA [Splatanie Nici]        | Przygnębienie     | Krwawienie, Zatonięcie |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Meursault
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -56,7 +51,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -147,7 +141,7 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 - **Porażka:** Proszę ponownie przemyśleć strategię.
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Meursault
-Standard
+Standard · Fikserzy, Stowarzyszenie Liu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -159,7 +153,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -260,7 +253,7 @@ Przy trafieniu nakłada 1 Oparzenia na losowego wroga. (maks. 4 razy)
 - **Porażka:** Nic się nie stało. Problem został zidentyfikowany.
 
 ### 000 Agent porządkowy 2. poziomu W Corp. — Meursault
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -272,7 +265,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -388,7 +380,7 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładunku. (do 6 razy, liczone niezal
 - **Porażka:** To jedynie etap przyzwyczajania się.
 
 ### 000 Wielki Młot N Corp. — Meursault
-Season 1: Orientation
+Season 1: Orientation · N Corp., Fanatyk N Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -400,7 +392,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230309                                                              |
 
@@ -504,7 +495,7 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 - **Porażka:** Wszystko… to wina mojej słabości…
 
 ### 00 Fikser Warsztatu Różany Klucz — Meursault
-Season 2: Reminiscence
+Season 2: Reminiscence · Fikserzy, Warsztat Różany Klucz
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -516,7 +507,6 @@ Season 2: Reminiscence
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Warsztat Różany Klucz                                       |
 | Słowa kluczowe            | Drżenie, Ładunek                                                      |
 | Data aktualizacji         | 20230601                                                              |
 
@@ -628,7 +618,7 @@ Gdy wydobywa się z Przełamania, odzyskuje 5% Maks. HP.
 - **Porażka:** Sprawy… się skomplikowały.
 
 ### 000 Zespół Nosorożców 4. Stada R Corp. — Meursault
-Standard
+Standard · R Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -640,7 +630,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Krwawienie                                                   |
 | Data aktualizacji         | 20230713                                                              |
 
@@ -766,7 +755,7 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładunku zyskuje Maks. Szybk
 - **Porażka:** Za mało… doświadczenia bojowego… Odeślą mnie z powrotem do Wylęgarni…
 
 ### 00 Młodszy Brat Środkowego Palca — Meursault
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Palce, Środkowy Palec
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -778,7 +767,6 @@ Season 3: Bon Voyage
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20231123                                                              |
 
@@ -898,19 +886,18 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 - **Porażka:** Nic się nie stało. Ich zbrodnie zapisano w księdze… Środkowy Palec pamięta. Rodzina z pewnością wkroczy.
 
 ### 000 Przywódca Rodu Ostrza — Meursault
-Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
+Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, Ród Ostrza
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]            |
+| Sezon                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]            |
 | HP                        | 82 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 80% / 20%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20240222                                                              |
 
@@ -1132,7 +1119,7 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 - **Porażka:** Był przegrywający ruch. I tak na ciele przybywa mi kolejna blizna po ostrzu.
 
 ### 00 Szef Dead Rabbits — Meursault
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Syndykat, Dead Rabbits
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1144,7 +1131,6 @@ Season 4: Clear All Cathy
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Syndykat, Dead Rabbits                                                |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20240328                                                              |
 
@@ -1263,7 +1249,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozerwanie], nakła
 - **Porażka:** Nie można tylko zarabiać czasu. Czasem się go traci. …W porządku. Byle nie stracić całego czasu z zegarka.
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci — Meursault
-Standard
+Standard · Fikserzy, Stowarzyszenie Dieci
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1275,7 +1261,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Dieci                                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240711                                                              |
 
@@ -1398,7 +1383,7 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 - **Porażka:** Porażka, lecz i z niej można zdobyć wiedzę. Pozostaje tylko zwyciężyć w oparciu o nią.
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Cinq — Meursault
-Season 5: Oblivion
+Season 5: Oblivion · Fikserzy, Stowarzyszenie Cinq
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1410,7 +1395,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20241010                                                              |
 
@@ -1543,33 +1527,33 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Today's interview ends here. Please refer any further questions to the Cinq Association West's Public Relations Department.
-- **Poranne powitanie:** Good morning. This time of day is normally reserved for the Association’s morning workout sessions. As an interview may require a significant amount of time and undivided attention, I would like to request we table it until after the exercise has been completed.
-- **Popołudniowe powitanie:** Will you not join them for lunch? At the three-hour-and-fourteen-minute mark of our discussion regarding our curriculum, everyone else has left the interview for lunch, so...
-- **Wieczorne powitanie:** I do not broadcast at nighttime. Though a non-significant portion of my current viewership has requested such scheduling, it is difficult to yet determine what benefits could be gained from broadcasting one's private life.
-- **Rozmowa 1:** You must be referring to live broadcasts of my duels. Their purpose has less to do with self-promotion, and more to do with allowing an anonymous group of evaluators to analyze my techniques and form. The cold, uncaring gaze of the anonymous masses is beneficial to gaining an objective perspective of oneself.
-- **Rozmowa 2:** Every Cinq, regardless of its branch, is the same in its core. Defeat your foe via a duel and either bring them to their knees or execute them. Such is its simplicity.
-- **Rozmowa 3:** The undeniable truth is that a significant portion of contracts are issued due to publicity garnered via live broadcasts, and that they offer a degree of convenience. It has also been said that the southern branch often patrols the Backstreets to uncover new prospective clients. ... Mm. Such a method appears to be quite inefficient.
-- **Rozmowa po synchronizacji 1:** It is no surprise that my movements cannot easily be tracked by the naked eye. That was the precise purpose of the training, after all. Revisiting previous broadcasts is recommended for those who wish to pause the feed in order to closely analyze the form.
-- **Rozmowa po synchronizacji 2:** The Öufi Association has notarized this activity, and the opponent's agreement is in place. Will this duel be to the death, or merely determine the better swordsman? It will commence once the reply is given. You may have as much time as you wish to think this over.
-- **Bezczynność:** ... Ah, this may be a good time to continue the interview. Shall we continue from page one-hundred-ten of the Cinq dueling manual?
-- **Synchronizacja:** A moment, please. You will now observe a demonstration of a duel; the interview may resume afterward.
-- **Wybór do składu:** A contract, then.
-- **Wejście na etap:** This will be broadcast as always.
-- **Wybór w walce:** Currently focused.
+- **Pozyskanie Tożsamości:** Na dziś kończę udzielanie wywiadów. Szczegóły w dziale promocji zachodniego Stowarzyszenia Cinq.
+- **Poranne powitanie:** Dzień dobry. Ta pora jest zarezerwowana na poranny trening Stowarzyszenia… Szczegółowy wywiad wymaga dużo czasu, zatem w miarę możliwości po treningu.
+- **Popołudniowe powitanie:** Czy pomija pan obiad? Gdy rozmowa o programie szkolenia trwała trzy godziny i czternaście minut, wszyscy pozostali wyszli, podając jako powód posiłek…
+- **Wieczorne powitanie:** W nocy nie prowadzę transmisji. Wielu widzów o to prosi, lecz na razie trudno ustalić, jaką korzyść przyniosłaby transmisja prywatnego życia.
+- **Rozmowa 1:** Chodzi panu o transmisje pojedynków na żywo? Ich celem jest nie autopromocja, lecz poddanie technik szermierczych i postawy stosowanych w pojedynku ocenie wielu anonimowych osób. Chłodne spojrzenie anonimów sprzyja obiektywizacji.
+- **Rozmowa 2:** Choćby to było Stowarzyszenie zachodnie, Cinq w swej istocie jest takie samo. Pokonać przeciwnika w pojedynku: rzucić go na kolana albo zlikwidować. Nic więcej.
+- **Rozmowa 3:** Nie sposób zaprzeczyć, że zlecenia pozyskane dzięki transmisjom stanowią znaczny odsetek i są wygodne. Według słyszanych informacji na południu w poszukiwaniu zleceniodawców patroluje się Zaułki. …Hm, to z pewnością nieefektywne.
+- **Rozmowa po synchronizacji 1:** To naturalne, że ruch jest trudny do uchwycenia wzrokiem. Trenuję właśnie po to, by tak było. Zalecam obejrzenie zapisu transmisji: można zatrzymywać obraz i analizować postawę.
+- **Rozmowa po synchronizacji 2:** Poświadczenie Stowarzyszenia Öufi potwierdzone. Zgoda przeciwnika potwierdzona. Walczymy na śmierć czy pojedynek rozstrzyga tylko o zwycięstwie? Po ostatniej odpowiedzi natychmiast unoszę miecz. Proszę się dobrze zastanowić.
+- **Bezczynność:** …Ach, teraz mam czas. Kontynuujmy wywiad. Zaczynaliśmy od strony 110 podręcznika pojedynków Cinq?
+- **Synchronizacja:** Chwileczkę. Teraz zademonstruję pojedynek. Wywiad potem.
+- **Wybór do składu:** Zlecenie.
+- **Wejście na etap:** Jak zwykle włączam transmisję.
+- **Wybór w walce:** Koncentruję się.
 - **Rozpoczęcie ataku:** Attaque.
-- **Przełamanie wroga:** Again. This duel is not over.
+- **Przełamanie wroga:** Jeszcze raz. Pojedynek się nie skończył.
 - **Przełamanie:** Hm. Rompre.
-- **Pokonanie wroga:** A good match.
-- **Własna śmierć:** So that... wasn't enough... Perhaps this defeat could be... reviewed... in a video...
-- **Udana próba:** This is how to handle one such situation, viewers.
-- **Nieudana próba:** Is there anyone among my viewers who knows the answer...?
-- **Zwycięstwo:** There was nothing out of the ordinary in terms of today's schedule. A momentary crisis followed by a conclusive victory. It is unfortunate that the anonymous masses will not have much material to chew on.
-- **Zwycięstwo EX CLEAR:** An overwhelming victory. I believe that my skills with the blade have grown much since my previous attempt. This will surely result in increased viewership.
-- **Porażka:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
+- **Pokonanie wroga:** Dobry pojedynek.
+- **Własna śmierć:** Za mało… Gdybym obejrzał… tę porażkę na nagraniu… byłaby nauka…
+- **Udana próba:** W taki sposób należy to rozwiązać, drodzy widzowie.
+- **Nieudana próba:** Czy wśród widzów jest ktoś, kto zna rozwiązanie…
+- **Zwycięstwo:** Zwykły dzień pracy. Chwilowe zagrożenie, ostateczne zwycięstwo. Szkoda tylko dla anonimowych widzów, że było mniej do oglądania.
+- **Zwycięstwo EX CLEAR:** Przewaga miażdżąca. Sądzę, że użyłem techniki o stopień doskonalszej od mojej dotychczasowej szermierki. Liczba widzów znacznie wzrośnie.
+- **Porażka:** Takiej porażki nie zakładałem. Ponieważ jednak przyczynę porażki można przeanalizować na zapisanym nagraniu, nie jest to zły plon.
 
 ### 000 Capo IIII Wschodniego Kciuka — Meursault
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Palce, Capo IIII, Kciuk
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1581,7 +1565,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65%                                                                   |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Palce, Capo IIII, Kciuk                                               |
 | Słowa kluczowe            | Oparzenie, Drżenie                                                    |
 | Data aktualizacji         | 20250619                                                              |
 
@@ -1821,45 +1804,44 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Think it over three times, hard, before talking to me. I have ripped out enough tongues today.
-- **Poranne powitanie:** Commence morning reports, starting from whoever is ready. And as I have said many times in the past, the state of being 'ready' entails various steps and procedures: purpose, method, process, outcome... and, most importantly, the all-encompassing adherence to manners. Those who are not 'ready' based on this criterion will be deemed unworthy of life.
-- **Popołudniowe powitanie:** It's noon, and the trash is still here... I remember insisting that these must be cleaned up, as I expect to welcome an important client here. ... Hm, no one left for the clean-up either, I see. I suppose intimidation factors can also be significant elements in these consultations.
-- **Wieczorne powitanie:** Do you not think that it is quite unmannerly to visit me so late into the night? Even if your station grants you the right to look me right in the eyes... ... I see. Then the manners would dictate that you deserve to be welcomed here at this hour. I apologize for my discourtesy.
-- **Rozmowa 1:** A contract from the Shi family was expected, but a visitation from someone of such distinguished rank... was not. I could deduce by the fact that this individual requested a private meeting that it would be one with an esteemed position, but... hm. I certainly did not expect you.
-- **Rozmowa 2:** Red wine with two freshly pulled teeth makes for a good pairing, a *mariage* with this particular circumstance. Almost like a work of art. ... Hm. It seems that my recent visit to the House of Spiders has affected my speech. To use words like 'art'... is not befitting the Capo of the Thumb.
-- **Rozmowa 3:** The value of a single Tigermark Round is equivalent to the value of three of these premium cigars. Slashing at my foe by consuming every ammunition in its chambers is like losing an entire humidor's worth of cigars, yet... ... sometimes, a good fight is worth more than a bundle of cigars. I would be remiss to let this chance pass in favor of frugality.
-- **Rozmowa po synchronizacji 1:** ... I see that you are worth the cost of my ammunition. Prepare to face my unmitigated might. This 'excitement'... what a rare sensation.
-- **Rozmowa po synchronizacji 2:** One mustn't embark on a tiger hunt without preparing to be mauled by its teeth. I presume that you feel ready, then? I am Meursault. Capo of the Thumb, one of the Ten Blades of the East. I will now meet you in battle with all my might.
-- **Bezczynność:** It was an astute decision on your end to not address me directly. Find a superior of yours who is inferior to my station to relay your message.
-- **Synchronizacja:** The fact that the name of Tiantui Star's blade must remain hidden is a shame, indeed... but here, that want is fulfilled by another—that I may roar like a winged tiger. This sates me.
-- **Wybór do składu:** You best hope that this task is worthy of my presence.
-- **Wejście na etap:** Off to hunt, then? Oh, good... I'm burning up.
-- **Wybór w walce:** ... The concept of manners must be alien to you.
-- **Rozpoczęcie ataku:** Are you ready?
-- **Przełamanie wroga:** Is this really your best?
-- **Przełamanie:** Keh... Why, that's quite good.
-- **Pokonanie wroga:** Standing around as you did is what cost you your head.
-- **Własna śmierć:** Puff... motherfucker...
-- **Udana próba:** This better have been a contract. I may have to remove both of your arms if it was an insolent request.
-- **Nieudana próba:** ... I will not be taking your life. As a compensation for failing this mission.
-- **Zwycięstwo:** Disappointing. Is this really your best? Give me the name and the location of your superior. I must claim their head to make this worth the effort.
-- **Zwycięstwo EX CLEAR:** There are not many things in this world that excite me. However... this is one of those rare cases. I enjoyed this dance. Keep any bullet casings I missed—consider them a tip.
-- **Porażka:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
+- **Pozyskanie Tożsamości:** Zalecam trzy razy przemyśleć, zanim się do mnie odezwiesz. Na dziś mam dość wyrywania języków.
+- **Poranne powitanie:** Poranne meldunki zaczyna ten, kto jest gotów. Jak zawsze mówiłem, ‘gotowość’ obejmuje szereg procedur. Cel i sposób, przebieg i wynik… oraz etykieta, która ogarnia wszystko. Kto jej nie ma, ten, uznam, nie musi mieć także życia.
+- **Popołudniowe powitanie:** Jest południe, a tego wciąż nie sprzątnięto? Mówiłem przecież, że mam ważną rozmowę z klientem i trzeba to załatwić. …Hm, ci od czarnej roboty też umarli? Trudno. W rozmowach liczy się również odpowiednia aura.
+- **Wieczorne powitanie:** Nie uważasz, że szukanie mnie w środku nocy to nietakt? Nawet jeśli twoja pozycja pozwala patrzeć mi w oczy… Rozumiem. Pana wypada przyjąć nawet o tak późnej porze. Przepraszam za uchybienie.
+- **Rozmowa 1:** Wiedziałem, że przyjdzie zlecenie od rodu Shi, ale nie przypuszczałem, że stanę twarzą w twarz z kimś tak wysoko postawionym. Słyszałem, że chce rozmawiać w cztery oczy, więc domyślałem się, że to ktoś z pozycją… Hm, ale żeby przyszedł pan.
+- **Rozmowa 2:** Czerwone wino z dwoma zębami to dobre mariage z tą chwilą. Można by rzec, bliskie dzieła sztuki. …Hm. Od wizyty w Domu Pająków zrobiłem się gadatliwy. Mówię słowa w rodzaju ‘sztuka’. Trzeba mówić stosownie do stanowiska… Capo Kciuka, ot co.
+- **Rozmowa 3:** Jeden nabój Tygrysiego Znaku jest wart tyle, co trzy takie cygara najwyższej klasy. Kiedy tnę, zużywając wszystkie naraz, czuję, jakbym puszczał z dymem cały humidor… Ale czasem trafia się przeciwnik cenniejszy niż tuzin cygar, a wtedy oszczędzanie byłoby bardziej bezwartościowe.
+- **Rozmowa po synchronizacji 1:** …Nie szkoda na ciebie nabojów. Nie będę się oszczędzał. Rzadka rzecz… czuję, że trochę mnie to nosi.
+- **Rozmowa po synchronizacji 2:** Chciałeś upolować tygrysa? To musiałeś liczyć się z tym, że cię zagryzie. Ja, Meursault. Capo Kciuka, jedno z Dziesięciu Ostrzy Wschodu. Stanę do walki z całych sił.
+- **Bezczynność:** Tak, nawet jeśli masz coś do powiedzenia, mądrze zrobiłeś, nie odzywając się do mnie bezpośrednio. Przekaż przez kogoś wyższego od ciebie, ale niższego ode mnie.
+- **Synchronizacja:** Szkoda trochę, że muszę ukrywać nazwę ostrza Gwiazdy Odwrotu Niebios… ale mogę pokazać ryk tygrysa, któremu jakby wyrosły skrzydła, więc tyle mi wystarczy.
+- **Wybór do składu:** Oby to było miejsce na moją miarę.
+- **Wejście na etap:** Zwierzyna? Aż mi się… krew gotuje.
+- **Wybór w walce:** …Ty nie znasz hierarchii.
+- **Rozpoczęcie ataku:** Przyjmiesz to?
+- **Przełamanie wroga:** Tylko na tyle cię stać?
+- **Przełamanie:** Khh… trochę zabawnie.
+- **Pokonanie wroga:** Jak się tak stoi, głowa musi spaść.
+- **Własna śmierć:** Fuu… psia… mać…
+- **Udana próba:** Oby to było zlecenie. Gdyby to była prośba, wyrwę ci obie ręce.
+- **Nieudana próba:** …W ramach kosztów nieudanego zlecenia nie tknę twojego życia.
+- **Zwycięstwo:** Zero werwy. Tylko tyle byli warci? Podaj nazwisko i miejsce pobytu twojego przełożonego. Jeśli nie przyniosę i jego głowy, rachunek się nie zepnie.
+- **Zwycięstwo EX CLEAR:** Niewiele rzeczy mnie nosi… ale tym razem trafił się ten cenny przypadek. Dobrze się bawiłem. Niezebrane łuski… to napiwek.
+- **Porażka:** Zapytam wprost… czy jest jakiś sposób, żebym ocalił życie? Albo podaj równowartą sumę. …Jeśli nie, to ha. Muszę oddać głowę.
 
 ### 000 Książę La Manchalandu — Meursault
-Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]
+Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie] · Krwiopijca, Trzeci krewniak, La Manchaland
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]            |
+| Sezon                     | Season 6: Zàng Huā Yín [Morderstwo w Warp Expressie]                  |
 | HP                        | 88 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Tagi                      | Krwiopijca, Trzeci krewniak, La Manchaland                            |
 | Słowa kluczowe            | Krwawienie, Rozerwanie                                                |
 | Data aktualizacji         | 20251030                                                              |
 
@@ -2109,33 +2091,33 @@ W tej turze [Krwawa uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** A defeated kingdom has no place for a Prince... Thus, he must rise to the occasion and crown himself its monarch.
-- **Poranne powitanie:** Dedicating your mornings to be in the King's audience is, indeed, a most commendable demonstration of fealty. I shall trust in your continued support in this effort to build our new Family.
-- **Popołudniowe powitanie:** Noon... passengers bound for P Corp. will be boarding soon. And when they do, this sanguine pressure, the responsibility to rebuild the Family will doubtless become unbearable. The responsibility bestowed upon me... as the new Third Kindred.
-- **Wieczorne powitanie:** Night does not descend upon this kingdom. But... I know by instinct that now is the hour of the Parade. The corners of my lips are... twitching... I have to... smile.
-- **Rozmowa 1:** Maman... has expressed that the Parade has no end... All I have to do is... complete my role within this continuing procession.
-- **Rozmowa 2:** Bridle your hunger for the first month; create no more than a single Bloodbag a day, and let the humans fight amongst themselves. Only those who rise above the rest shall be permitted to join our Family.
-- **Rozmowa 3:** Enough. Create too many of us, and we risk the discovery of our furtive kingdom; thus, return and slumber. Sleep, until eons pass and the next procession is prepared...
-- **Rozmowa po synchronizacji 1:** Kneel before me and display propriety. Do not lower your head, for I wish to remember the countenance of those in my service.
-- **Rozmowa po synchronizacji 2:** Raise your heads high, march forth with gusto, and make the crowd smile. Let this procession demonstrate the elation of the joyful existence that awaits the kingdom's new subjects.
-- **Bezczynność:** There are no meaningful differences between the role I was given at birth, and the role that was bestowed upon me as a Bloodfiend of the procession. I am only what is expected of me.
-- **Synchronizacja:** The Parade commences. Open the palace gates and let the soldiers take the vanguard in this procession. This is the endlessly, eternally blessed Carnival... So, do enjoy yourselves.
-- **Wybór do składu:** Time to open the gates, is it?
-- **Wejście na etap:** Witness the King's march.
-- **Wybór w walce:** Are you enjoying the banquet?
-- **Rozpoczęcie ataku:** The Parade and its Finale.
-- **Przełamanie wroga:** That's it. Kneel.
-- **Przełamanie:** ... Hah. Blood... more blood...!
-- **Pokonanie wroga:** You... are too feeble to join the Family.
-- **Własna śmierć:** Thus, in the end... our royal Family too, marches to ruin...
-- **Udana próba:** With this, another obstacle to the Parade is removed.
-- **Nieudana próba:** I've had my fill of failures, but... this too shall I endure.
-- **Zwycięstwo:** That was an acceptable march for a dress rehearsal. Heed me, O Family of mine and its royal subjects—prepare the new Parade, for what comes next shall be even greater.
-- **Zwycięstwo EX CLEAR:** Do not cease this procession, not until we rise beyond this narrow kingdom, not until we return to that land of our ruin. Behold, as they gaze upon us in awe...
-- **Porażka:** ... Was that not enough blood...?! Nngh... Return to the shadows... we need only begin anew. It's... all the same, anyway.
+- **Pozyskanie Tożsamości:** W pokonanym królestwie nie ma miejsca dla księcia. …Teraz trzeba samemu zostać królem i poprowadzić kraj.
+- **Poranne powitanie:** Że co rano stawiasz się na audiencję nawet w tym ciasnym pałacu, to wierność godna pochwały. Liczę na twoją dalszą współpracę przy budowie nowej Rodziny.
+- **Popołudniowe powitanie:** Południe… pora, gdy wsiadają pasażerowie pociągu do P Corp. Gdy przybędą… poczuję nieodparty nacisk krwi. Obowiązek odbudowy Rodziny, nałożony na mnie, odkąd zostałem Trzecim krewniakiem.
+- **Wieczorne powitanie:** Do tego królestwa noc nie przychodzi. …Ale instynktownie wiem, że to ta godzina, gdy odbywała się parada. Kąciki ust drgają… muszę… się uśmiechać.
+- **Rozmowa 1:** Matka mówiła, że parada się nie skończy… Muszę tylko z powodzeniem wypełnić swoją rolę w tym marszu, który jeszcze trwa.
+- **Rozmowa 2:** Przez pierwszy miesiąc jedzcie powoli. Nie róbcie więcej niż jednego Bukłaka Krwi dziennie. Niech się zmęczą i w końcu pobiją między sobą. Najlepsi z nich zostaną naszą nową Rodziną.
+- **Rozmowa 3:** Dość. Tyle wystarczy. Jeśli zrobi się ich za dużo, królestwo w końcu zostanie odkryte. Wracajcie do królestwa i zapadnijcie w sen. Aż minie wieczność i przygotuje się następny marsz…
+- **Rozmowa po synchronizacji 1:** Uklęknij i okaż należny szacunek. Nie musisz chylić głowy. Chcę zapamiętać twarze tych, którzy mi służą.
+- **Rozmowa po synchronizacji 2:** Głowy do góry, maszerujcie raźno. Zamieńcie miny widzów w uśmiechy. Niech marsz pokaże, jak radośnie jest żyć razem z królestwem.
+- **Bezczynność:** Rola nadana mi przy narodzinach i rola w marszu, którą otrzymałem jako Krwiopijca, niczym się nie różnią. Ja tylko spełniam oczekiwania.
+- **Synchronizacja:** Parada się zaczyna. Otwórzcie bramy pałacu i ruszajcie z wojskiem na czele. Wieczny karnawał błogosławieństwa… bawcie się dobrze.
+- **Wybór do składu:** Czas otworzyć bramy.
+- **Wejście na etap:** Oto marsz króla.
+- **Wybór w walce:** Smakuje ci posiłek?
+- **Rozpoczęcie ataku:** Parada i finał.
+- **Przełamanie wroga:** Tak. Zniż wzrok.
+- **Przełamanie:** …Hu. Krwi… więcej…!
+- **Pokonanie wroga:** Ty… jesteś za słaby, by zostać Rodziną.
+- **Własna śmierć:** W końcu… i nasza Rodzina idzie ku zagładzie…
+- **Udana próba:** Teraz łatwiej będzie urządzić paradę.
+- **Nieudana próba:** Nie chcę więcej smakować porażki… ale i to zniosę.
+- **Zwycięstwo:** Jak na próbę generalną, marsz nie był zły. Rodzino moja i poddani, szykujcie następną paradę. Następna będzie jeszcze wspanialsza.
+- **Zwycięstwo EX CLEAR:** Nie zatrzymujcie marszu. Póki nie wyjdziemy poza to ciasne królestwo i nie wrócimy do tamtej zgładzonej ziemi. Patrzcie. Jak oni podziwiają nas z dołu…
+- **Porażka:** …Za mało krwi…! Khh… Ukryjcie się… Wystarczy zacząć znowu, od początku. I tak… wszystko jedno.
 
 ### 000 Lobotomy E.G.O:: Hornet [Modyfikacja] — Meursault
-Walpurgisnacht - VIII
+Walpurgisnacht - VIII · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2147,7 +2129,6 @@ Walpurgisnacht - VIII
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Oparzenie, Krwawienie                                                 |
 | Data aktualizacji         | 20260305                                                              |
 
@@ -2389,19 +2370,18 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 - **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 Student fowizmu Serdecznego Palca — Meursault
-Season 7: Kumo no ito · oti on akA [Twining Threads]
+Season 7: Kumo no ito · oti on akA [Splatanie Nici] · Palce, Student, Serdeczny Palec, Szkoła Fowizmu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads]                  |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Splatanie Nici]                   |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                       |
 | Słowa kluczowe            | Krwawienie, Zatonięcie                                                |
 | Data aktualizacji         | 20260416                                                              |
 

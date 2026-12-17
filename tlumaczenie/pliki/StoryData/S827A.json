@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Podaj imię tego, kto wami rozkazuje.",
+      "kr_sha256": "e665bc26ca978a4b09434bd3dcded12f584664af3049257b64ac5f243e4f24dd",
+      "en_sha256": "295bf2b2c6e71eeb870e1b53bc6c51bb05fe1fa41f4d469402fd9b97a3a88129"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Imię, dla którego ktoś bez namysłu odbiera sobie życie…",
+      "kr_sha256": "dd01a4e162e52f92cc2533d3928739750027fd4db28858f8947a2131a87edccb",
+      "en_sha256": "461301371a2cca810bb1c3a14a632115c69dab74343990b1ca11502ad322ce50"
+    },
+    "dataList[id=12].content": {
+      "pl": "To musi być ktoś o ogromnym znaczeniu.",
+      "kr_sha256": "28805cf18f1c49a2a6678eea7877b78ec0ccb04bd7d6935d5106919af540a8fd",
+      "en_sha256": "61b4847e7e94ba0bc81c15e2fd293fb25b7e8a58179e4e84d5f759edd9496011"
+    },
+    "dataList[id=13].content": {
+      "pl": "Albo… mógł mieć w sobie Robaka, który manipuluje psychiką i każe nosicielowi się zabić, kiedy wycieknie coś, co nie może wyjść na jaw.",
+      "kr_sha256": "d8a40678f035547ccddfee8c5c869f526780fac290d9c57cc360403d3de66bfa",
+      "en_sha256": "bac33edc874297550772f57f7d343d2f409103f09b40424066331d35309e9e21"
+    },
+    "dataList[id=14].content": {
+      "pl": "Widząc w oczach Hong Lu niezwykłą powagę, ruszyliśmy dalej.",
+      "kr_sha256": "cbc570006db350442caac047c29ac8e166ecfb39e3554be6d3817051bcb36f07",
+      "en_sha256": "121a5bdd2028bbe7471a82d24146ed39e694a1f2284df71d462923fed177b722"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ty i ty… macie spojrzenie ludzi, którzy znają pole bitwy.",
+      "kr_sha256": "883a0e6240e62a50097102ad4c850a583619f6c1cfc54542874ed16c9cfb5e01",
+      "en_sha256": "0aeaeb97a64d5aa45d56a8454ed5e32f8fe83cc5cab9707398a67aed0c1306c3"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Nie ma czego się wypierać.",
+      "kr_sha256": "a6fcc1182102306cfa1438b57e99ac975eed1bb7b44f93fad08f85e703099707",
+      "en_sha256": "7b239d45b86c77d1c5c4678275a34548152f3aded5752264ede6d6bfadcaf1ec"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nadal to po mnie widać…?",
+      "kr_sha256": "87e4fc205a06b5b07d2e54effee0517159cb4957d57f0243e9d8a4d0c77cced8",
+      "en_sha256": "eeabc0344e9f8fb64d4bd01cb7b067630b78f3300263cbae7f21b5061bfd1ed9"
+    },
+    "dataList[id=5].content": {
+      "pl": "A że pamiętam pole bitwy, znam się też na innych rzeczach.",
+      "kr_sha256": "4944d1667d1f94660e2e79fcc1fa3d1ee37a8daac0b706d00eb989736f295cdd",
+      "en_sha256": "60615f3297a843fa7762078ad735da86d72ff24aa14f2b1f47a88f0181407195"
+    },
+    "dataList[id=6].content": {
+      "pl": "Na przykład na setkach sposobów, by rozwiązać język takiej ciurze jak ty.",
+      "kr_sha256": "4ebf7c190b8a356434af1f35ade1d35d310faa85288cf465e9e98962288247c7",
+      "en_sha256": "0fa3306712abe498fd52f1084d64535793aa2c846a6ce9767da1004dc065fed0"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Szkoda.",
+      "kr_sha256": "9c91dafa28333cab7fe11e60252599afb2af2d5418c8f24eefdf361fca65ee97",
+      "en_sha256": "ab9f6246d5efaccd7ee06a550d4bd206c6093cdd7af30237eac388121e5dae74"
+    },
+    "dataList[id=8].content": {
+      "pl": "Skoro tak, zostaje mi tylko jeden sposób, by trzymać język za zębami.",
+      "kr_sha256": "01a26b8fb75ac8faa9b0acc8dda2f5ec48f91bbcf44214c2955376f5923e6f3f",
+      "en_sha256": "269a4d0a55cca3d7810a7735af9a88264a17e6cc6032f674f17eb4eb7631fd06"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ten, który wyglądał na dowódcę żołnierzy, bez wahania wbił sobie broń w pierś.",
+      "kr_sha256": "8cd55fe2fffac2dd87620b488969045509967c2f9e92fb0c8448f3f8b6c30b11",
+      "en_sha256": "706c0d745ebd197af3dacb3c3c8f49b5bbad5ee9d1d7cd0d7157fcc4479df502"
+    }
+  }
+}

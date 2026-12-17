@@ -1,0 +1,464 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Potwierdzenie stanu toru: płynny ruch.",
+      "kr_sha256": "8ead226f7854171171c1838024a795e64a5208d12efe1c4c53572a98cf118a4e",
+      "en_sha256": "d037de2370a6663ce120040c1e6f137c5f15d22e439622558caa8336ce882916"
+    },
+    "dataList[id=10].content": {
+      "pl": "Choć może lepiej byłoby powiedzieć, że poniewierał się tam nadgarstek, a nie rękawica…",
+      "kr_sha256": "1807b2122616f5ceeae49f4e95d1728aa2498a4d9d2695f7a67090229216eb20",
+      "en_sha256": "b817359ff94264b81fd2e8a6b500a904482c476e299273a5c7dcbff3d1365406"
+    },
+    "dataList[id=11].content": {
+      "pl": "Bo Heathcliffa obchodziła właśnie ta rękawica, która już na pierwszy rzut oka nie była byle czym.",
+      "kr_sha256": "803ac7a898648c15c9287e8656de00b04c961c1fe35c87e3f4a159888ba4acf8",
+      "en_sha256": "459173698fce23c9b0300fc3be80ee40a2ff0f9b9fcbe01879471253755768b6"
+    },
+    "dataList[id=12].content": {
+      "pl": "Sądząc po numerze seryjnym, to rękawica z Warsztatu Kōri, i to z samej najwyższej półki.",
+      "kr_sha256": "7809c4dbdd2e1ec8e9144484dcd54dec606a6be926e3fd31e58416da860732e1",
+      "en_sha256": "6346ec2e3c23fd07055789c8b429c64e2b42d2b0ff4584a16575fd246b989e3e"
+    },
+    "dataList[id=13].content": {
+      "pl": "Warsztat Kōri? Nie wiem, co to, ale znaczy, że z najwyższej półki, tak? No to jasne, czemu był taki cholernie silny. Jaki ten gnój miał stopień?",
+      "kr_sha256": "518f8306e7b27dfca28977e6441eae52b3115495aed0dd59b2d3e1fe6e4e7799",
+      "en_sha256": "d3df4dfa2fbac926f2587e60b4e2b22bd7e05c1e536d1022a2bcf9693856f9ec"
+    },
+    "dataList[id=14].content": {
+      "pl": "Zobaczmy… Według legitymacji w portfelu… 4. stopnia.",
+      "kr_sha256": "95fbe8c81b2736220e8528d74745e43f061f5be71928f4c04717b5ca04dee633",
+      "en_sha256": "58dfb2c8e253d5836e79fe90382778e4a6af1483c3ae0b9449cb760c69414b36"
+    },
+    "dataList[id=15].content": {
+      "pl": "Co?! Ta łapa to czwarty stopień?",
+      "kr_sha256": "d292c4a5e8a9645e31a03dc51df9560e29f00ab5ffd71e2dd4fd78ffe5917030",
+      "en_sha256": "205b2779c7035a4d6f1b2bdb894fbc14ebac4cdcb99d4c7baf050ea2b343ef66"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tysiące lat ukryte pod nazwą dziesięciu sekund wystarczą, by każdy pasażer pociągu postradał zmysły.",
+      "kr_sha256": "e648e41bbaa3a79f94813f44b37812b1b57ad033e2e09ee2e15be5331f2ecf3c",
+      "en_sha256": "8d93cc01db9a75a0c17e512b8f45ed2274324d19caa22d34752edc877c4ce61c"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ale… nie każdy szaleniec szaleje tak samo.",
+      "kr_sha256": "f6d3549f7badf2fb5fb9ebf6f7d82ea2fb2f63985b71ed5aeccbc0ebbdfdfaea",
+      "en_sha256": "49ad745607746dd87395f1e0e4158c2f10a3bb6fe1f780301a0476fc6dd466c2"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jedni pragną śmierci i rozsmarowują po ścianach własną krew i mięso…",
+      "kr_sha256": "f8500f3bedd4a47afeb355d328ed5dcb8e86cf4d73b7fc42eb0b4655b7e4bb8e",
+      "en_sha256": "22746e30b20ffa625955822982deb629784313b96d39308dd254996d154fa588"
+    },
+    "dataList[id=19].content": {
+      "pl": "a inni, choć opętani obłędem, ani na chwilę nie przestają wymachiwać bronią.",
+      "kr_sha256": "ba74e659f8b4262bb1af37c5582c967cc04e24696bfe9c75839b401a5e320ab6",
+      "en_sha256": "91af351ec3cb8172b1dfc127e21ec9f11df560d6ff8a01a1cc25c04b7027f482"
+    },
+    "dataList[id=1].content": {
+      "pl": "Za 5 minut na peronie zostanie ogłoszony przyjazd pociągu.",
+      "kr_sha256": "b8bb046a0f07895bf08c95080c27f63fdd2c6b4fefb6376d9f27c92edf553ab2",
+      "en_sha256": "68ae9c8f64d952d73e32bb21d8f3404242e9a603c3afdcffe8c550f620bdd4a4"
+    },
+    "dataList[id=20].content": {
+      "pl": "Co on, do cholery, robił przez cały ten czas, że Fikser 4. stopnia…",
+      "kr_sha256": "6bbfc638b4e192d94a45c3e18295d70f8dc3b0b88d8361b94b9a68bd02fba43b",
+      "en_sha256": "97d5bbc8757e1b1b9123c21f31a1a04e350a781fb864be4a489b84049e8ef563"
+    },
+    "dataList[id=21].content": {
+      "pl": "Pierwszy raz widzę gnoja, z którym tak ciężko nawet w CCA.",
+      "kr_sha256": "a3c6d1ff65a1b52789d5c7824ab3d29a99e6f3471667fe16d11be412ff3448d2",
+      "en_sha256": "586d6a72858ad64f09aa0ddda49a7b70fda268061628c2467194298a746293e3"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nie mówiłeś tego samego ostatnio, kiedy kurs miał status ‘Odwołanie’?",
+      "kr_sha256": "6b748811ad1b491a54073dbfa9db8e8be91a97d14a974904ff959fc47b71a3f2",
+      "en_sha256": "23d7dd2290e1d882469a4afbd682f5d96d197850d3e65e52fc8efcf7a312b1dd"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ej. Wtedy tylko na chwilę poszedłem pomóc tym z 5. poziomu. To niby to samo?",
+      "kr_sha256": "68e4aa0dcb34d5089409d5b4e1b9351962dbf79772c52ea2eeb80cdce3bf0461",
+      "en_sha256": "890aa8c589198d30a0ceab237afb60b93fe944bb96b94ce7a0e752a0a7c6b293"
+    },
+    "dataList[id=24].content": {
+      "pl": "He, he. Dzisiaj, fakt, sporo się namęczyłeś, sprzątając w pojedynkę.",
+      "kr_sha256": "2aa3fb50cf97a3392d196db5eb7c92696a20ae368d18443677e3589e41f4d1fd",
+      "en_sha256": "4a208d3c8821103fd2d28abb6b6142e7c34103b3139cd3d92abd7642cec52602"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Oho?",
+      "kr_sha256": "41bf6ced972ac804d8f2c48e20641037bfe68cc3026c85a78c7cdaf975e04189",
+      "en_sha256": "eb0691f8a199ab18c3be17dc91f20f4a9026ad5c2a3c04b37edaf1b2d3c8b902"
+    },
+    "dataList[id=26].content": {
+      "pl": "…? Co jest? Jakiś szczególny typ, czy…",
+      "kr_sha256": "b5c2df77427c625bf4bea163cea0cb947ea2caa7f697dce31f41e221ed41c798",
+      "en_sha256": "49c39042514ce569a88373057396163fde7c091a75667dac2d450ae2db4dc713"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ojej~ Ale rejestr punktów karnych! Przy tylu punktach musieli mu obniżyć stopień Fiksera…",
+      "kr_sha256": "1640db579fc93102b63cdf0cf3b3de90e8447821ca8632d91ee62efbdd3da314",
+      "en_sha256": "bff7d137f6e520835bf38b7c1bd58c12dc0c302318cbe50e22ea618bb8e78efc"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Szczególny typ, akurat. Zwykły gapowicz.",
+      "kr_sha256": "6d4db8794b9e2a3f37551a2404748bfdf4cd071b2f2a7a113a45a9fd2b4e70e1",
+      "en_sha256": "6d29bc13ca9faa09add4a3ea95a7d901d1f3212211ebd1fb12771d19da455e6e"
+    },
+    "dataList[id=29].content": {
+      "pl": "Punkty karne swoją drogą, a według zlecenia jeszcze parę dni temu był Fikserem 2. stopnia? Ech… nic dziwnego, że tak dał w kość.",
+      "kr_sha256": "02a6ce6dcb67dccfb9ddcb3aac57578a2497022868b8a07ac6dc53cf7821ea06",
+      "en_sha256": "d56d27fa03f8bba7ef7b1775f02bcdd1729adbea6287a389b9d66e878e7e36c5"
+    },
+    "dataList[id=2].content": {
+      "pl": "Agenci porządkowi w pociągu proszeni są o niezwłoczne zakończenie sprzątania.",
+      "kr_sha256": "990fc491577d51fecd294b16220e3d4cb4058927140dd7500f976db3981a1146",
+      "en_sha256": "ff95c93c48cdbec4314c2ab5414e822ce6b02e5aa4f597d78126cedefde24148"
+    },
+    "dataList[id=30].content": {
+      "pl": "W czasach świetności W Corp. gapowiczami nazywano cwaniaków, którzy jechali drugą klasą bez biletu albo z biletem na drugą klasę próbowali po cichu wkręcić się do pierwszej.",
+      "kr_sha256": "2fc0ec767f5f799bf8c857ae7eb7bcd5ccb3f9fb26100d68c7a47f73e898b194",
+      "en_sha256": "784762d4aee6f82a080184a0f23b99db482cad8ebc03c5d8a401d73a793d0e36"
+    },
+    "dataList[id=31].content": {
+      "pl": "Dziś to słowo znaczy jednak coś trochę innego.",
+      "kr_sha256": "ecac2f454de708f69ca16916c4421cbdd65b8f1cb906de3e8fc8767c4a81efcf",
+      "en_sha256": "f581e4a57c0eb0c8a9944332f21586b9751d7104e445951d8210bec4ce5557a6"
+    },
+    "dataList[id=32].content": {
+      "pl": "Pociągiem Warp jeździło się najwyżej trzy, cztery razy w roku, więc kiedyś większość ludzi z pieniędzmi wybierała luksusową pierwszą klasę.",
+      "kr_sha256": "32e9523bea11255e1f069568d0c8998aefcb9b563f6722040de277bb8900581b",
+      "en_sha256": "eda765dcaf1dc77188f404a121725290704714a2ec729cb296c76654bffb98f6"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ale… kiedy zaczęły się sypać wypadki, a pasażerowie pierwszej klasy znikać, chętnych stopniowo ubywało…",
+      "kr_sha256": "651d95028f302a02fb388b2a85e923054c3cd5ac6ae3b43a30e948ff11cff415",
+      "en_sha256": "f94a494d0f3a02cce7a1bf3dbec10fd3cfd2917932e793a1c8f769cc355233de"
+    },
+    "dataList[id=34].content": {
+      "pl": "i dziś wielu ludzi nie chce jechać pierwszą klasą, choćby W Corp. nie wiem jak namawiało.",
+      "kr_sha256": "7eff2c9365a19a8ac18b3ca377671b7b4170e36410bc0f9c396b9e25f2531752",
+      "en_sha256": "8a9ed8e7a29aaffffd461ccf51a72133d3a537c164161ab0c2cb4b402f0c4ced"
+    },
+    "dataList[id=35].content": {
+      "pl": "Tyle forsy, a skąpią jak dusigrosze… Co by im się stało, gdyby pojechali pierwszą klasą?",
+      "kr_sha256": "2faeec39045bf3ba6f611bee59842051b6b044d1ec3631ea5245f2338002c41b",
+      "en_sha256": "b5cbe60e3bc317832e497a892fad4f139a2bcdb2f55d0968f20b1fd1fe8dafcd"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ceny drugiej i pierwszej klasy są wprawdzie podobne, ale ostatnio krążą o niej naprawdę złe plotki.",
+      "kr_sha256": "679c978d9bb9f230e3ea039fba19f5e47d50c5def94c76b768c41f29ffbbdd48",
+      "en_sha256": "6a05138f264fc8c3996652faabfce59a74a30209a296a2904339667a1f7508b8"
+    },
+    "dataList[id=37].content": {
+      "pl": "Podobne…? E, nieważne.",
+      "kr_sha256": "7daf4e1464dae216d7497845bfee23a2e4ec8707e03076c1e3484d535f6e0478",
+      "en_sha256": "b279c49f8607f30de25fd0e0aefb73a5fba5db53c96937ae28ebc04c408e8c19"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jak się zastanowić, pierwsza klasa to był interes, który wystarczy raz zszargać, i po nim. Nic dziwnego.",
+      "kr_sha256": "8ae87a78ad44294e66c3927da202a603b4079d8a43fca07481f6af7c659a7c10",
+      "en_sha256": "a61af1e74638712c2f84e9f8e529e0fbb50d5802509c871d8b17e315d5284964"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ale z czasem chyba znowu wszyscy zaczną nią jeździć?",
+      "kr_sha256": "19b5b0de8a0de052b4752677d54d99b164687b78914d22d0dc78bf38ab66665c",
+      "en_sha256": "aba5265dd1480afec4ee0c9ae5a1a2da1646ad1bae0ae6a7a84ce65e00c33399"
+    },
+    "dataList[id=3].content": {
+      "pl": "Powtarzam komunikat. Za 5 minut…",
+      "kr_sha256": "defb942dd5dfb7aaf313d926d8d9d30199a8e9fc7107135b37b02896497fee86",
+      "en_sha256": "e83977ae14ddfcee61a1ba2a2949cd43e3bbc79bf04d290860e718dc402f0393"
+    },
+    "dataList[id=40].content": {
+      "pl": "Hasło tej firmy brzmi przecież: pociąg, który dowiezie cię w 10 sekund.",
+      "kr_sha256": "aa72daec4748e6629dfafb775f3606becdc7e80d99c31e7851e4abbcc64c1eab",
+      "en_sha256": "14729e24a6233effe1ccfc96a1211251b6b57e5bf79dd9ccbde2f93e4de673c9"
+    },
+    "dataList[id=41].content": {
+      "pl": "Płacili kilka razy więcej za podróż, która kończy się w mgnieniu oka…",
+      "kr_sha256": "64ff04ab301cc84fa0f11a6bde4fb4caa92c88a2da2eb7048f8bbd92284cb83b",
+      "en_sha256": "77856504f818b9504155c7dd73abb784513ab4cd38b0ff33e8fc7e024ea56c96"
+    },
+    "dataList[id=42].content": {
+      "pl": "żeby mieć się czym chwalić przy piwie: ‘A ja to jechałem pierwszą klasą~’.",
+      "kr_sha256": "e62893da7804aa5cc9bfed97a093caeea5f81cb393b49b92357bc69d86a4f1be",
+      "en_sha256": "f1120ff40cbea746fa8bf217ad658eab866c5d38f9e7620864da01e396d69ebd"
+    },
+    "dataList[id=43].content": {
+      "pl": "Kto teraz dopłaci za tę złowróżbną pierwszą klasę, skoro nawet bezpieczeństwa nikt nie gwarantuje?",
+      "kr_sha256": "649df33c5754cf0fad520319c9ae365f04414218a8fc195d1d8a5d8f8a46a9b6",
+      "en_sha256": "eed67a852c218e06f553a8ab9920fa6e1e81c1379e2b19926b8192d059a09d56"
+    },
+    "dataList[id=44].content": {
+      "pl": "Skoro Barwnych Fikserów sadza się w osobnych wagonach, dobrze by było tak samo urządzić weteranów obeznanych z walką… Centrala chyba nie ma takiego zamiaru?",
+      "kr_sha256": "bd4ac41a286c4dc1beb53c874ab1005ba843b4ed24e8b55000a34f93750e3355",
+      "en_sha256": "b04815f95d07506af8e5ab07e00f969d8111d8ef2ce2553b4d72ba56f9f92b4b"
+    },
+    "dataList[id=45].content": {
+      "pl": "Gdyby miała, dawno by to zrobiła.",
+      "kr_sha256": "eff550f56a22719daaf591cea939da599e833ec7217419c36b7de70606472706",
+      "en_sha256": "91415b5b4f88b17e31d3e5af009a959f8a2446ff3d478b85ea356d8909cac50c"
+    },
+    "dataList[id=46].content": {
+      "pl": "…Cena pierwszej klasy to minimalny zysk, jaki W Corp. bierze w zamian za emocje i czas pasażerów.",
+      "kr_sha256": "c8c41ca609d7af7197630b1ea047ea47fed3b3ae76218d471bd03ec3a555227f",
+      "en_sha256": "f980469d48a2dfbc1c0f6fd448e11485fa5ab490aec19b9b1c363546e38c388b"
+    },
+    "dataList[id=47].content": {
+      "pl": "Po upadku Lobotomy Corporation, gdy trzeba w pośpiechu łatać bieżące straty…",
+      "kr_sha256": "0225a31ac33c89081df70e73b70c8a619e3a65dc0537218a390f3536451cb3cc",
+      "en_sha256": "5429c9626af4fb87447e87ceb4569b3950763e0fe0cf24dada21940f6e16dca8"
+    },
+    "dataList[id=48].content": {
+      "pl": "W Corp. rozpaczliwie potrzebuje coraz gwałtowniejszych i liczniejszych emocji na własny użytek oraz ogromnych ilości czasu, które musi płacić T Corp., z którą łączy je umowa.",
+      "kr_sha256": "99842b4b062534a0580ace8c3dc57e9ebacc3ed1519eeea34c84c03a3f354d4b",
+      "en_sha256": "26b064a49a64e0fd9cd930d76385ead5ce1b1dc4fa95e7464c5550a8ab22b7dd"
+    },
+    "dataList[id=49].content": {
+      "pl": "Dlatego choćby ofiar wśród agentów porządkowych przybywało, nie ma mowy o obniżce cen pierwszej klasy ani o osobnych wagonach.",
+      "kr_sha256": "9edd461ec600601c1ec73c8063c86c909153babbad1803e145356e131295fae1",
+      "en_sha256": "c00da4d49e092f45b9a2d37ec80a7b817e6bd33e6b60d2772779cb6457d28b65"
+    },
+    "dataList[id=4].content": {
+      "pl": "Fuu…",
+      "kr_sha256": "56d7494563ddd2bac8ad16e16d0c4d95b188b9440b057d82536ec48a28b3a06c",
+      "en_sha256": "cedea6888a3373c1ff7fcc6a6f728cdc975ebd426d958e8628b8f5af10be8b47"
+    },
+    "dataList[id=50].content": {
+      "pl": "Widziałeś tych Pełnomocników, co przyszli parę dni temu? Że niby Nakaz Wskaziciela, i całą bandą pchali się do drugiej klasy.",
+      "kr_sha256": "4e9e5ffff2c5e0890dc80a155bb52d52d4ae56c034a68f14106f6e07ca400c51",
+      "en_sha256": "bc17228babf20f71fdcd64562cb416f62f69528d553b2131722198319ef7fdc6"
+    },
+    "dataList[id=51].content": {
+      "pl": "A dzień wcześniej był ten Capo Kciuka, który się uparł, że skoro jego przełożony jedzie pierwszą klasą, to on wsiądzie do wagonu zaraz za nim.",
+      "kr_sha256": "9ab6c34c0dd4d264bc30c75d4e499796718c3b57e25602832a5b3543c0584f98",
+      "en_sha256": "ae432d4fcbba17fc741e6994a4f068ad731af3c2a6e9509532068f4a961ea43d"
+    },
+    "dataList[id=52].content": {
+      "pl": "Aaa~ Chodzi ci o tych szanownych nieboszczyków ze szczękami roztrzaskanymi w drobny mak.",
+      "kr_sha256": "b593b6bf1a6f2f8205706f8788ed46e4f10e0941f5671daacb783fe1c1caf6cb",
+      "en_sha256": "9241df1726c45166b582db3846273018bc79c81e582d2d92a1934adc240f01ea"
+    },
+    "dataList[id=53].content": {
+      "pl": "He, he. Mnie tam się podobało, przynajmniej nie było nudno.",
+      "kr_sha256": "4d5630c5900b17562992e969b056f3e788895733b51d7b8fe1b911e854d6318c",
+      "en_sha256": "456e5831cd4f932870857cb7adca73d99233088364a68cdf22054b8e654b8b74"
+    },
+    "dataList[id=54].content": {
+      "pl": "Jesteś na 2. poziomie, nawet cię wtedy do wsparcia nie wzięli…",
+      "kr_sha256": "2fe1d50b0a97b88b3fc4851d33b3ee100a6b189f2d3e9254047fe7c2fe08a96a",
+      "en_sha256": "6be3d28371698d40f78c911a813545c47d625a8c61fa14bd62f200ae1c7025dd"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Szkoda gadać. Ja się zwijam, a ty miłego sprzątania.",
+      "kr_sha256": "3170a4ff581062887b2cc9c23b79cc327d5b23de79fee9b418e8843a8f9911b1",
+      "en_sha256": "1ea541094e45c73cd41c430c3878c36d24ae97b9f1ab4d4d68ac2c72d8c1af13"
+    },
+    "dataList[id=56].content": {
+      "pl": "Sam widzisz, w takim czymś na grzbiecie nie pomogę ci zbierać kawałków.",
+      "kr_sha256": "9174adc674d76db0d2d994d56851db102078203a373e1eea674f715d13e3a8ae",
+      "en_sha256": "b1aaafa629f6236aef3a5e348660be773c4510a2d378942f3e1c74e34a74102a"
+    },
+    "dataList[id=57].content": {
+      "pl": "Dzisiaj wcześniej fajrant?",
+      "kr_sha256": "2d5adf3e0709a78d3a3a59324b1e3971c05424a5dfb484f99a1e053300606495",
+      "en_sha256": "b564840ed472153385cb6918f3a7dcd8fec48e1bce8d9cfbf69ea3764f36cc78"
+    },
+    "dataList[id=58].content": {
+      "pl": "No. Pierwszy raz od dawna wyjdę równo o czasie.",
+      "kr_sha256": "b13b7dc37adf42f12bfc4c2937e70454586ea635f8b7b4c8f07b25f8296d015d",
+      "en_sha256": "666d9bd371e0bed3897bd801b03c387803b9520ab711e588f0423f4cd0c6f09d"
+    },
+    "dataList[id=59].content": {
+      "pl": "To ja lecę.",
+      "kr_sha256": "510fae59f79f62653e1de8a6a02cc2c4be8ce7ef668c564bc64daac20935b513",
+      "en_sha256": "193e6b69ad2cbccb38a44018ab02cccbe3e42bb63f4f027d39f0e357a6cd60a5"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ostatni wagon pociągu Warp. Stał w nim nieznany Fikser, wystrojony od stóp do głów w sprzęt z Warsztatu, a kilku agentów porządkowych mu się przyglądało.",
+      "kr_sha256": "0d0cfec2ad46a014616b574827c89c31fc0bdf1d32ef152e2dc96d1ee131b057",
+      "en_sha256": "fa1cb125a7d120e0015df2f947679fa3faf2914e1b2e8813aa6e0b23d1ee3092"
+    },
+    "dataList[id=60].content": {
+      "pl": "Potwierdzono zgodę agenta porządkowego na zwrot Congestion Cleaning Armor.",
+      "kr_sha256": "3a7f1c7af3e32a41546392c62c651c940d4a95c71a42324b881b56eb15085609",
+      "en_sha256": "54fac7a1c3c7e8cb33c4c3d0da001e0455cd0e13e35378880151e2c7bf85bb69"
+    },
+    "dataList[id=61].content": {
+      "pl": "Trwa zdejmowanie pancerza.",
+      "kr_sha256": "bfb097dc5449f5ef20d7ffec48b08470a8faaa88840836c37b49bce8520ce7a1",
+      "en_sha256": "e0eef20d45540a9ec1ed5da45df4361973bcbed57335d0962810cb9cfb9602b2"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ej. Delikatniej.",
+      "kr_sha256": "6e02620d2e30082fb775b1d253ff7bc5f4366e1a9da2d7026cebc75d64d8e82d",
+      "en_sha256": "891546e57070392f4990d7352b89be68ddba656fc261ae23a15233be8c7fb89e"
+    },
+    "dataList[id=63].content": {
+      "pl": "…Chyba trzeba będzie wymienić barki na protezy. Czemu ten drogi sprzęt jest taki ciężki?",
+      "kr_sha256": "8144521960a82cdaacad3d0adce711809fa5d443276bdb38ed887ca184631178",
+      "en_sha256": "fabf959fd77aeb8b8136ad56912f265db79bd7cae24c0c7495f99ce64fd9bcd5"
+    },
+    "dataList[id=64].content": {
+      "pl": "Congestion Cleaning Armor, zwany najczęściej CCA, to specjalny sprzęt tak potwornie drogi, że wolno go nosić tylko agentom porządkowym od 4. poziomu wzwyż, i to wyłącznie tym z najlepszymi wynikami.",
+      "kr_sha256": "7bf6b5d93196b7f321798de445c3eea813b48a8b2a11ceeb8d4b221d5cf34ebb",
+      "en_sha256": "2ccdebcb96c17b80042bfc7fd44b5f3419e2317deb9e9000d025400213c39543"
+    },
+    "dataList[id=65].content": {
+      "pl": "Dawniej częściej służył na zewnątrz, w przepychankach między Skrzydłami albo przy rozbijaniu wielkich Syndykatów w Zaułkach…",
+      "kr_sha256": "e8f064b50d88a307efba5acae22437e36fa1c6a1eff30ffaa38389961a58a0f3",
+      "en_sha256": "bcd62c398c7652b8a8ba3c76ed7efe701572f2b7591641f7bbc52700b75422a7"
+    },
+    "dataList[id=66].content": {
+      "pl": "ale ostatnio coraz częściej używa się go do obezwładniania pasażerów w pociągach Warp.",
+      "kr_sha256": "d509718bc44cdcab5c0ed9985dc331c97ce71ee737a1ae172ee1c2340beeeb33",
+      "en_sha256": "437cf1b8a002922266d7ce4074879204842f623456423c807b613b188c49a04e"
+    },
+    "dataList[id=67].content": {
+      "pl": "Uaaach… Ale dziś po drodze zajrzę do pubu i…",
+      "kr_sha256": "97e40c4d71732069dd859ead4f07f16f094bca91481c26cf688d199f67a5bca5",
+      "en_sha256": "4901eba4d5e02b0eb96f1333efd0d78f6cb49891880e73368607df0eea3807f6"
+    },
+    "dataList[id=68].content": {
+      "pl": "W wagonie nr 3 pociągu PW-24 stwierdzono ‘Tłok’.",
+      "kr_sha256": "81cfdb1c8047e1a33ad63c40c50a1085600bafb5e4550078b71aaf79e4bfb729",
+      "en_sha256": "30faa7b8d90bb3b8d107235a41a74fa40a2a0216214bf25bf681afc2ef792a55"
+    },
+    "dataList[id=69].content": {
+      "pl": "Chociaż piwko… jedno…",
+      "kr_sha256": "3ff9063db9298a611d9023dcfd194e526cd192dc8001ce74cdc760e0c1b635b0",
+      "en_sha256": "1e72f044ba443bd255a3192c52065e593854e4a6647ad7f1c55a84c103416298"
+    },
+    "dataList[id=6].content": {
+      "pl": "Chwilę po tym, jak błękitne ostrze, które wyrosło z łokcia, przebiło Fiksera prosto w serce,",
+      "kr_sha256": "0381535149782b5de789825a3baa63c5cf158eccb39560d8074132509a9c014b",
+      "en_sha256": "b6f963f28c4106e4ad958438363d7a696c1618da797efe431d9ece58223eb306"
+    },
+    "dataList[id=70].content": {
+      "pl": "‘Tłok’ to jeden z pięciu stopni zagrożenia, które W Corp. ogłasza agentom porządkowym.",
+      "kr_sha256": "a1b89fcb5e620dc3786c7efd506ae2c7f767bb0c0a576fa49a54c4c54b11dbd5",
+      "en_sha256": "10ae67c25765d95a97aaa0fb4719167097362420ceb62d1aa44293a52b56350d"
+    },
+    "dataList[id=71].content": {
+      "pl": "‘Płynny ruch’ oznacza zwykłą sytuację w pociągu. ‘Opóźnienie’: poza sprzątaniem trzeba obezwładnić pasażerów.",
+      "kr_sha256": "a8a085a47f4e25351b17cc7025e9d47dbdc306cbf039fa26a7307bae0044d17e",
+      "en_sha256": "93cc93120166c0b284bfbd517fb7c1bc8041800d02671bc39ca5ae9aa2e854d6"
+    },
+    "dataList[id=72].content": {
+      "pl": "I… ‘Tłok’: na pasażerów rzadkiego typu albo stawiających zaciekły opór potrzeba wielu agentów 3. i 4. poziomu. Albo jednego agenta 4. poziomu w CCA.",
+      "kr_sha256": "5f4f238137b70ce187f23d832bbe68127dad593cb8bf43022d392dfe31d66bf3",
+      "en_sha256": "7bfb469056623807ff335b0b1d24d40ae8d306dbff7e2af375f790dbb18c0565"
+    },
+    "dataList[id=73].content": {
+      "pl": "Oczywiście agent 5. poziomu… uporałby się z takim ‘Tłokiem’ w mig, ale…",
+      "kr_sha256": "30848422646ce00c9639b1b2e40a95ce783ec21ccdefeaaedc475eb69895d823",
+      "en_sha256": "cf9a2eaaa762444c7762f61ab79c2a3162621fcde58d8aa7dc632fbdce2b8aa0"
+    },
+    "dataList[id=74].content": {
+      "pl": "Obecnie na peronie nie ma agenta porządkowego 5. poziomu.",
+      "kr_sha256": "aaa025ebd11e1ab7a186f95ddc8c448612dc319fb3d56fa64d3415b966213618",
+      "en_sha256": "7568f53a81b5d8d9e93484ead4374cbea5514a398e2ab7437b84fcdecfc15f87"
+    },
+    "dataList[id=75].content": {
+      "pl": "Agenci 5. poziomu mają zwykle pełne ręce roboty przy pociągach ze statusem ‘Odwołanie’ albo ‘Wykolejenie’, czyli zagrożeniem na miarę Fiksera 1. stopnia albo jeszcze większym.",
+      "kr_sha256": "3ecc569dcd119735374326375c67218baf22cd43dfe37d579eeb9231bb3281ed",
+      "en_sha256": "60cc6f40a7da674ef9a688e091aadde9e94795d8689363d05b0aa6aab368d10f"
+    },
+    "dataList[id=76].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=77].content": {
+      "pl": "Agent porządkowy 4. poziomu otrzymuje zezwolenie na założenie ‘Congestion Cleaning Armor’.",
+      "kr_sha256": "bc5c6771ddd0ef784615545a771342e8c6566f56e0853d878c8ea759be66bad1",
+      "en_sha256": "26d22cc491066ff4c64b173b158e04cd8816e86e4acf50524410eda0e905e38f"
+    },
+    "dataList[id=78].content": {
+      "pl": "…Chyba nie chodzi o mnie?",
+      "kr_sha256": "e664868a4ea73250d93b6dc53bae1ac965eef22e5d1169cda686e4726b4bfe90",
+      "en_sha256": "a5850e4fb86fbb227b7dd766f2af6d44e84d04c2a6d18f797942a6a253be91d0"
+    },
+    "dataList[id=79].content": {
+      "pl": "Po tym komunikacie Heathcliff z niedowierzaniem przejrzał listę agentów porządkowych na peronie…",
+      "kr_sha256": "8d92d6c5236e04475fc24cbbe4121200559f6319a966370f72c4c69a52875ffa",
+      "en_sha256": "f6e330a08d195c786e5c27b96e64144e6b9545da8f3f3e05d6dcf973b547b332"
+    },
+    "dataList[id=7].content": {
+      "pl": "Heathcliff rozładował przeciążoną rękawicę i z ulgą wypuścił obłoczek białego oddechu.",
+      "kr_sha256": "d8770235aceefd8588dbfcacd020dbb0232ae17cfeaed8400aaa96ecf61d6e73",
+      "en_sha256": "fb9afa9243d4d39df03bd42dc4bb7091a7a86745a1f9f120b06c2fc362ec4474"
+    },
+    "dataList[id=80].content": {
+      "pl": "i szybko zrozumiał, że jedynym, który może teraz wyruszyć, jest on sam.",
+      "kr_sha256": "ecc573918e8d13018cee7a5bd4e54733f6623a32c60eea404ca7ff5d7b68f419",
+      "en_sha256": "d8f4389863c09d757bf77a48a98352e4b186faa06e0d7ac27e13e2f669328284"
+    },
+    "dataList[id=81].content": {
+      "pl": "Słodki sen o fajrancie uleciał razem z wyciem alarmu.",
+      "kr_sha256": "3f6ad5722ba21cd3057376ea7cb44a2b55153169ae76a5d9ddbaa1db1a4d1794",
+      "en_sha256": "4fa2fe4c5c1b1fb081acad143fcb650c29f3b97e2356f4900ddbb750822bbf46"
+    },
+    "dataList[id=82].content": {
+      "pl": "Uwaga, agenci porządkowi. Tłok na torze. Tłok na torze.",
+      "kr_sha256": "ba84d4724937cbc58cca504ea5e234080c96d1add937754a2c09eb1544dea782",
+      "en_sha256": "59de4b1ff45dc1dba357c38e316187aa5f9331a93a9592d2e14fbb5d4565e0ac"
+    },
+    "dataList[id=83].content": {
+      "pl": "Powtarzam.",
+      "kr_sha256": "fadc07f6ba8aa8a0ff2021b5b9002b72fa072fc10681e4617392c0f741cb92d8",
+      "en_sha256": "94cadb65abb5959d4864464c70be38081997d4904840a52057bb24ce6a5369ab"
+    },
+    "dataList[id=84].content": {
+      "pl": "Najbliższy agent porządkowy 4. poziomu proszony jest o natychmiastowe wejście do następnego pociągu i rozładowanie tłoku na torze.",
+      "kr_sha256": "762c328197736bbd2ea2f9dea02e0cc87e3b2904b762d8d9fc777f659f7ea353",
+      "en_sha256": "0c1d31dd6d5d5ca1c9149116d30a53d94cd862729cdc6468d5a09830076e3cee"
+    },
+    "dataList[id=85].content": {
+      "pl": "Do wjazdu następnego pociągu: 125 sekund.",
+      "kr_sha256": "e6f3f8ee7fde8948c2851160a279d4b9672c010366589a01406c6d7e3964d601",
+      "en_sha256": "a3273f931fe39c857998fbd9625f64829318047d9ba305dba1f6c49df30237cc"
+    },
+    "dataList[id=86].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=87].content": {
+      "pl": "Oho? Jeszcze nie fajrant? Ja dziś wieczorem idę do HamHamPangPang, bo wyszło nowe menu…",
+      "kr_sha256": "3da5057da935aad4ea1dfd849bc0d93c58f5fd7d63044466f86a37938de3a043",
+      "en_sha256": "11af8482f1e30dfaa3da81e637eacfe1774b39dd24989bbd7e2b28f8eba56f7b"
+    },
+    "dataList[id=88].content": {
+      "pl": "…Idź.",
+      "kr_sha256": "0e740d117517cce577a151a555b7d0ea40cb2798757e531cd2603fcc76086780",
+      "en_sha256": "7c5ef918aa9eaaa7c3c6f8d66baffdc2e643edf54fc93727faa8343a0758a6c6"
+    },
+    "dataList[id=89].content": {
+      "pl": "Słucham?",
+      "kr_sha256": "e90774397330b356f02b6151396edc31d5a7be718de0c4a01f9a2248aa98da3f",
+      "en_sha256": "a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d"
+    },
+    "dataList[id=8].content": {
+      "pl": "To to, nie? Tego używał. Wygląda na rękawicę z Warsztatu… Droga?",
+      "kr_sha256": "f6a88b230111f26ec767cccf74bacce6b28142eb1595567f6ab5a77cc21d39d2",
+      "en_sha256": "84f3fe945f399020e37f26d38bf5d6792757dc059ecda7210713f6f42919818f"
+    },
+    "dataList[id=90].content": {
+      "pl": "Nie zaczepiaj mnie, tylko idź.",
+      "kr_sha256": "82ecee303ae0f442523a81d7875417de97bd68bb88f599371a4049a51ccba2a2",
+      "en_sha256": "4ae6472f6e9d3c8875531d4205e0260925f9aeb8bd5665b5eed689534f8eef64"
+    },
+    "dataList[id=91].content": {
+      "pl": "Niestety, Heathcliff i dziś… chyba nie wyjdzie z pracy o czasie.",
+      "kr_sha256": "4e645e58a260668c8777faf20eead0aff0779e5473f04db223c65d92778023ec",
+      "en_sha256": "5ef7b94dd2827fe1675c759ff4a6e26a820ff0986746a819d3d1b67dc843fd5e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Na podłodze, w którą wbił poirytowane spojrzenie, poniewierała się rękawica z wytwornego materiału.",
+      "kr_sha256": "27ec883092e404514c207deae4d4b4b39204ab5538bc9f89266a26af29c80094",
+      "en_sha256": "56159c442ae3d3faae6855e4f10ab7b3ea53d932e0d02ec9a1f0c4026646afe8"
+    }
+  }
+}

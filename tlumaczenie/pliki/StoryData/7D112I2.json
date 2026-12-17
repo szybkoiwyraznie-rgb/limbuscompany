@@ -1,0 +1,304 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tak. Ojciec nigdy nie uciekał. Tylko na chwilę się potknął.",
+      "kr_sha256": "671c15b439d6f3a725bbebb5b0dff7553bee3722bfe3203468227d306e68b4b0",
+      "en_sha256": "82dda3fc53df30f9a1a4778bc1d83903283b063c524ea59eb9187f258e7bcc9f"
+    },
+    "dataList[id=10].content": {
+      "pl": "Dlatego chcę spłonąć, jakby mnie nigdy nie było.",
+      "kr_sha256": "470f8fa2d59d16c80c8e1d5a8f1b3ca6a17eb631d4f61bf377baa5ed1f981e7d",
+      "en_sha256": "8ddb79bd690e22109a306bcb0dba8a398b16e38b494db364f3dcf9c7be86a8f3"
+    },
+    "dataList[id=11].content": {
+      "pl": "W takim razie ja…",
+      "kr_sha256": "f173c9dfde460fe1b752e28b2699dd41f724f996b0a2144ca685c0b2f7561678",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=12].content": {
+      "pl": "sprawię, że nie będziesz już chciała umrzeć.",
+      "kr_sha256": "0f5bd3b0871a6f1c410c415b624e7aed71b7c2e7f1d3ac6cb09d3017eab0ec32",
+      "en_sha256": "663c1a9cb3df7b267e8b780122505c881793cd5e8f77f42c0e3d7303ec8eb4f3"
+    },
+    "dataList[id=13].content": {
+      "pl": "Dam ci rodzinę, która będzie z tobą na zawsze. Chodź za mną.",
+      "kr_sha256": "1813e72da3f2c0260c5575c99b29b038626d9cce398a48c420ba361ccde0b832",
+      "en_sha256": "1dc29c48044f62b376e80d68af548c78743ff1ed461545867c60cf6bb48900a8"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nazywam się Quixote.",
+      "kr_sha256": "7db6e4b4d20eaa50215db9c467fe87cc070d45ab4964d7fa5a06b8db35505574",
+      "en_sha256": "6a0725476ff7952cc76182d0f702b137a81c2f842db76d1be6105dfe27e83e87"
+    },
+    "dataList[id=15].content": {
+      "pl": "A z tytułem na znak szlachectwa: Don Quixote.",
+      "kr_sha256": "d715f09b628988492c424c190c119ac3bccfbcfb7edef2c0b7c9c07bbd16a25f",
+      "en_sha256": "fb69b3dea014f69e2d77455f13eeed90778f6103a78cb9dacfa9278b64117b57"
+    },
+    "dataList[id=16].content": {
+      "pl": "A także…",
+      "kr_sha256": "4be4e46181dcb1eedae385fc73b7160e444e822ef4a4ef16df3994763a6789cc",
+      "en_sha256": "426e6e7e8d8b4c576dc24eebb16e8a57b74069f3eead54cff32f11f8a6d3f196"
+    },
+    "dataList[id=17].content": {
+      "pl": "…sprawił, że moje serce znów zaczęło bić…",
+      "kr_sha256": "ca843739e5a802d73d04e259ea7c2e536dd75af3a2e631cc94b8ae06870f2f28",
+      "en_sha256": "c9c0fc66683a25bcc1350e45e38e7996ed00ca1bae33b9c42cac96e0ab95aa45"
+    },
+    "dataList[id=18].content": {
+      "pl": "Sancho, oto początek przygody.",
+      "kr_sha256": "96f74f22db25314790836fcc75a7ad00e7cd76294c26ba1f3a8a10a0236e1a53",
+      "en_sha256": "4ffc62baf7db3ffe5693ea82d1fdbd02da97caed10706ad6588ec74a165b6a1c"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nikt! Żaden Krwiopijca nam nie pomoże, musimy radzić sobie sami.",
+      "kr_sha256": "15e61e3c58a9b20200d08a89dda4c274c2a2b8a07e1ad4e8e6d3f700eca9dc87",
+      "en_sha256": "5ecca9c2c707cdafd721c10b4296e7180c9bd6666882e590af6ce47da0645d15"
+    },
+    "dataList[id=1].content": {
+      "pl": "Choć był skazany na życie z chorobą…",
+      "kr_sha256": "5d9a2ad7781eb71f7033d9c4f04c2217d77a11c920dfa0360cafa873f26e79c7",
+      "en_sha256": "31ecac883f407ca464e0e21acd9be0147bca7ba5f11b502e5bfe14a6c2de31e6"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wiem.",
+      "kr_sha256": "bd76ce97f59443e1936cb5b401ec464e649f302e2f0917b32a23b31caa3d8455",
+      "en_sha256": "45b3c6001b6b95569b2e2ca0584b2d5e169321859dc5f75c93acf53f1400cac1"
+    },
+    "dataList[id=21].content": {
+      "pl": "Spotkamy wielu rycerzy. Pewnie ktoś wyzwie mnie na pojedynek. Wtedy będziesz osłaniać mi plecy, zrozumiano? Trzeba atakować z sercem, które nie zna strachu.",
+      "kr_sha256": "dab744daad65aee95f17da9365a5ff119bb67fe80547b9af8bbb5f1bb8bb5933",
+      "en_sha256": "ac037a2e9f8082c017d4ee6ead8bf4d4c705973e3f9dca30c602443e6203d13c"
+    },
+    "dataList[id=22].content": {
+      "pl": "I jeszcze jedno: od tej chwili musimy się też wyrzec tego, że jesteśmy Krwiopijcami.",
+      "kr_sha256": "0d97c9db910eed832974953fba7356d417d2b5ec25900bbc1d8d72db6c53a6a6",
+      "en_sha256": "0e7421eb6f1fc8e6ceb0dcacd5237af1203488519c466599f60976ae13be79e3"
+    },
+    "dataList[id=23].content": {
+      "pl": "To znaczy, mamy udawać ludzi.",
+      "kr_sha256": "810ae464c583231b246989e0417073c9ed35a3d9a850b43d84fb75000c7a35a6",
+      "en_sha256": "658e50122119abe2f172c6a12f077993f69fafce029b470cb9ee611166f8bd39"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Wiem. Właśnie dlatego Ojciec zmienił swojego Rosynanta w konia, choć wyszło to dość nieporadnie.",
+      "kr_sha256": "5d1847996589730f2e68b1e79c60d5b7ed1799b6044bf9a99e0fa8eea9e59340",
+      "en_sha256": "67d651d2e5a3b65ddba7c16dea173330c4e49ecc0c54c63bce1a5ed48d6e9dbe"
+    },
+    "dataList[id=25].content": {
+      "pl": "A przecież kiedyś powiewał taką wspaniałą grzywą z krwi…",
+      "kr_sha256": "c59c368db619fc2e88698628ed33bb55c743a8d996f35875d958a3dc6b47e357",
+      "en_sha256": "867a4613edcd011a817fdd470cb60455f2ea4191e2741f154d0b189f96a2c629"
+    },
+    "dataList[id=26].content": {
+      "pl": "Pfrrr…",
+      "kr_sha256": "3664873cfeb279ef61d5e41156a8f73b0da478042d01f16e104269dcdfac3ebb",
+      "en_sha256": "472487bc41955caa0b2a003c419260f8cac814080549e825c74cd93f4a338a09"
+    },
+    "dataList[id=27].content": {
+      "pl": "Widzisz? Rosynantowi tak się nie podoba jego nowy wygląd, że aż wzdycha…",
+      "kr_sha256": "4dc58ed4ec52dccd38b423cefa4e079d2ce17292d2d8a5a979b5734b4768e730",
+      "en_sha256": "5ef36eb857238ea7e2d09d6099f69200021a74ef05e3aab49599857ace2293ad"
+    },
+    "dataList[id=28].content": {
+      "pl": "A czy Ojciec w ogóle wie, gdzie jest ta gospoda?",
+      "kr_sha256": "eca25748cfcc1b563feabcd746e5b71ae2c34abcd1d2803479bd1367850252e8",
+      "en_sha256": "c6febee247b62fc9d319b44c404758f5e783cac6422d3bd3bf50ca1606648b22"
+    },
+    "dataList[id=29].content": {
+      "pl": "Czyż to nie ty masz się tego dowiedzieć?",
+      "kr_sha256": "299b18a956e329284fe11fcd2686ac39a2960ab02a903eaa21083823fcea9e02",
+      "en_sha256": "56bdd96a5aa5cea2d4353ef45ae6b3ae60136190241105ebb4e4a74991bed9bc"
+    },
+    "dataList[id=2].content": {
+      "pl": "…nawet w dławiącym pragnieniu myślał o miłości…",
+      "kr_sha256": "6597b555e685255f67cd5e54de0987ad990911b48a1bc7f87f8873373948f983",
+      "en_sha256": "837b94e1b81f97e72c702e6b08e6362c3fb55f4098afd6b517718f91e0f4317e"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ojciec i ja siedzieliśmy zamknięci w zamku tak samo długo, skąd niby mam wiedzieć?",
+      "kr_sha256": "149cf8fe2693befef60333c2e22da1895b691033c8789ec7c2c07733e2062a96",
+      "en_sha256": "aa3a7516bf1412da9ad852bdd042c2101d5bf2d6249fc4575863b43f10de83be"
+    },
+    "dataList[id=31].content": {
+      "pl": "Doprawdy… Nie widziałem jeszcze Dziecka, które odzywałoby się tak bezczelnie do wyższego krewniaka.",
+      "kr_sha256": "382563c2299e1a93362119b610915fb7fef492b0f3c7479e81cf4c0ac36e2ee6",
+      "en_sha256": "c64f56e77b2ba332f8f525a1066051f64fff66a1e6d9379c06cc78b52514253c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Czy nie kazał mi Ojciec myśleć jak człowiek? Przecież to przygoda.",
+      "kr_sha256": "06c434a7890ba5bc43cfccc361473b6b7c6ceda1a4f8da1852cb32765480138c",
+      "en_sha256": "5748242885aa3d96bae785920072f0efc26ed3b15f36b26f0e0bb1c8a199904b"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ale, Sancho, słyszałem, co mówili ci przechodnie: podobno przy tamtej jaskini grasuje niedźwiedź ludojad.",
+      "kr_sha256": "4cd9e369e0513ff43ac614ad02923b23975603753e048884cbbadecc65ce615b",
+      "en_sha256": "133127bf00b86add23af8c4fdb4b7177e324cdde8f3712cfa852fdee6e4ad187"
+    },
+    "dataList[id=34].content": {
+      "pl": "Niedźwiedź?",
+      "kr_sha256": "56fe09e875ac9469304ccfd32af90e3b819a4f06fc28a7c904830b995ffa1866",
+      "en_sha256": "54f46caf88ca92a8d9277fcba041aa0e72d56d6b25b317013339695badcaedd2"
+    },
+    "dataList[id=35].content": {
+      "pl": "Coś takiego? Jakbym tylko chciała… to szczerze, w trzy sekundy…",
+      "kr_sha256": "ed88f53b37c1602acc5ae4aff4e9fda086add981aa8c902d729c7a4166460968",
+      "en_sha256": "c9f171df90a8d629bfae5176e958246e6c7ddd29111fdda074d20b00650e0f12"
+    },
+    "dataList[id=36].content": {
+      "pl": "Zamiast kończyć tak nudno, czyż nie lepiej walczyć, jak przystało na Fiksera, hm? Jak w tych książkach, wiesz.",
+      "kr_sha256": "28d11c4d6cc3fedf58302a5e5a417ab2a56e7fc4142c0b0b7b964dc0ff517f44",
+      "en_sha256": "5b44d926f132d5571f2372ad80696881f4dc6b5f06c1a942d9a65ffd84ea11ee"
+    },
+    "dataList[id=37].content": {
+      "pl": "Zaiste, tamte przygody były… nieporadne i lekkomyślne, lecz…",
+      "kr_sha256": "cc29166eb1fcc3ba460b1d509e1d55d59f38aedfa9a8d890f2363c5e1ac89fce",
+      "en_sha256": "f836716cea5c3e6303714654be42802d6e7463544bcab865b9d466b2510a14cd"
+    },
+    "dataList[id=38].content": {
+      "pl": "Spróbujemy też niedźwiedziego mięsa.",
+      "kr_sha256": "e6ee84f1ef46dd353e436872b1813161df31fc9bfd6b040fa5f0ad53ee712de7",
+      "en_sha256": "dbbf6e5b73745588305d293cfef3d5aad16591f1f7b1545366abd3dd9e45bb1b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Wyobrażasz sobie, jak się skrzywi Dulcynea, kiedy jej o tym opowiemy?",
+      "kr_sha256": "00d22dd0d740b4bef6616240fb1ac43679b577d4eff4d0f3d0eefa524cfd0d44",
+      "en_sha256": "8670228be93cf853a09dd2ccb878db0b9b3b8d56c54236fe7128dd604de7c6cc"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dlatego ocalił mnie, gdy umierałam… i chciał dzielić się miłością…",
+      "kr_sha256": "edda775e22f4cbc45cf904e037716c908bc589c4b9cc35942a839eb54168c830",
+      "en_sha256": "5d7961496fcdce65ec38551bcfcb030a551589983c1f3b2119f15e2eac99605b"
+    },
+    "dataList[id=40].content": {
+      "pl": "To nie będzie grymas, tylko pogarda.",
+      "kr_sha256": "9078a217833b8e64fa9c4285f6bf98566d1428f709d72951932c31d07b5adc26",
+      "en_sha256": "35f05db01807ed506a591b9098dcc71f9276caf3b2d0d5d16110df1e6554f20d"
+    },
+    "dataList[id=41].content": {
+      "pl": "To były dni, w których serce biło mi mocniej niż kiedykolwiek…",
+      "kr_sha256": "8d8ab439efb720701a016a9a89f821c370a4ec0c2b5cdda36a98656b4cb448f3",
+      "en_sha256": "90b1326728bab648abe8f0b7b5aed85cd166efb9687b1cb1ead3ae861724c2a0"
+    },
+    "dataList[id=42].content": {
+      "pl": "Choćby noc nadciągała w pośpiechu,",
+      "kr_sha256": "2aaa576bab24118021f18ce2550e593b07a03b3a1d3cd60cab079f2a6dc75fff",
+      "en_sha256": "da1a44fd1a7a906b32a623d530439511e8341c83713408375c80750795dcfd84"
+    },
+    "dataList[id=43].content": {
+      "pl": "przetnę ten mrok i ruszę naprzód,",
+      "kr_sha256": "110a7734a32f0ddbe8bf99faee8afdda45a7102f112a06fb77226e5c99cc7d3c",
+      "en_sha256": "3e50e51ff547d33b355c3d394e422e426006c04e47edfb831fac638dec561532"
+    },
+    "dataList[id=44].content": {
+      "pl": "z błogosławieństwem i łaskawym przyzwoleniem rodziny, jakiej drugiej nie ma na świecie,",
+      "kr_sha256": "cd0e1e988509c81acfad642d211eaac58dfeeb8548db1b6c52288d467a4c98e7",
+      "en_sha256": "40b6b185d38df8e99b3ff78ad306571df37acc4aa73b205a7a1eeee364d09df4"
+    },
+    "dataList[id=45].content": {
+      "pl": "wszelkie niebezpieczeństwa przemogę",
+      "kr_sha256": "9942ab90eefb2ce78e0d2878b278497e903cb09d729b6434307ce0bd5731e955",
+      "en_sha256": "f0166b9fa72dc773c9c8226a04ba8bf08ee422aab87593b85610726b57b82969"
+    },
+    "dataList[id=46].content": {
+      "pl": "i szczęścia dosięgnę;",
+      "kr_sha256": "5231a71aa157c0055aa9e0f74f8169ad32b35e4dbbfd41a85300743fa8fef45e",
+      "en_sha256": "df1a9ab996e0eaec3ec7c65e98ecb59d19ab86ab494fa306c5ae443b4b31827e"
+    },
+    "dataList[id=47].content": {
+      "pl": "przeto nie masz wątpliwości,",
+      "kr_sha256": "33239b50b6dca943585aea6cea275baad596f8c8ca570ce53cbeef4a106aa5ec",
+      "en_sha256": "45aa4075f14de236cd4e2d7c59986134c8340ec2d276142c31936f12f8588a07"
+    },
+    "dataList[id=48].content": {
+      "pl": "że i dziś czeka mnie przygoda nad przygodami.",
+      "kr_sha256": "5cb9815b625344d458c0b5bc6fc18aa57ab02a4a3a01b3d4e49cadd9530c0b54",
+      "en_sha256": "0b6b2478727e70430638e380f3f521a3cadc1fe70312ad4d2bd589f2ce179122"
+    },
+    "dataList[id=49].content": {
+      "pl": "I… że to także nasza przygoda.",
+      "kr_sha256": "895fc03da858688be58316a3a7af3968678f3cf5dd1c5f5600da20d04c7ad646",
+      "en_sha256": "8f84ac666a2a61d0e616ec5c814826f4a20c4231bbbf46e7a6edf3d8521e80a8"
+    },
+    "dataList[id=4].content": {
+      "pl": "Czemu chciałaś umrzeć?",
+      "kr_sha256": "8d82a24013b7e68c6707905a30716a4b15da08df614980dae3e2d8697502b804",
+      "en_sha256": "42f03758b69df7908bf01bb382c02ba7d7a6bb9c56b033f62879f397d7174c37"
+    },
+    "dataList[id=50].content": {
+      "pl": "Pamiętacie, prawda? Fikser ma mieć czyste myśli, szczerą mowę i wielkoduszne czyny.",
+      "kr_sha256": "f0051ff68d7b6df10f9c920478ed6c16d6e7c06fa7c9ed66b434096207db7b0b",
+      "en_sha256": "a5fb0ea74b7910a05831d1ab20c40208e5056824c79b25f5737b8809604fba02"
+    },
+    "dataList[id=51].content": {
+      "pl": "W przygodzie odwagę, w trudach wytrwałość.",
+      "kr_sha256": "82f3c8a955e4e29cca5e3314ce8058e5ed06f8682219afb890ac9552ee26e376",
+      "en_sha256": "a54c53776d15243cc6a19c1ece53ae444039226b4a24631dfba811953f356cca"
+    },
+    "dataList[id=52].content": {
+      "pl": "Dla potrzebujących miłosierdzie.",
+      "kr_sha256": "83f79066fbabddd4bed21e4c2b8dfdc917dbb61daeea8e6abd4d55ad6e9513ee",
+      "en_sha256": "601a2ab3847bd8be47ed71e2992c57015f2c8738588803e195ffeebb9d994b3e"
+    },
+    "dataList[id=53].content": {
+      "pl": "A na koniec…",
+      "kr_sha256": "16692d1a5f7aa953230a528c781c1039f164f3ea7c4aaf71710c2844141954e0",
+      "en_sha256": "859bf14f31ce98fd273f6ceaec86af6a25ed6da3b9ad34176ee662ad3934e26a"
+    },
+    "dataList[id=54].content": {
+      "pl": "Choćby za cenę życia, gonić za marzeniem.",
+      "kr_sha256": "eccf32fb6471c340a9f9c2b1f3f54245c7c68ec8ad6905fab7b14d3c0d5026f3",
+      "en_sha256": "ae118144b75e7663042ab5c5bc07671f219c434274df729bb19abe89dbe6cbcf"
+    },
+    "dataList[id=55].content": {
+      "pl": "A potem wrócić tutaj i opowiedzieć sobie nawzajem wszystko, do ostatka.",
+      "kr_sha256": "216b034a43868a112cd0f4370332295b1b0c9893c03fde3c10c1d0e255bad1e6",
+      "en_sha256": "8c9241b3f9565a15fa9a68db7a379ae9d8e5951ee317745b4d06ce19349c8f2c"
+    },
+    "dataList[id=56].content": {
+      "pl": "O drodze, którą każde z nas przeszło.",
+      "kr_sha256": "747197c8eb377984e4e10d141515b62da79e662a4312d2164e07e5da664bb67c",
+      "en_sha256": "03f36264369d83399d30348632560c91b2df6da3e81dfbeedcd38c05cee54cc4"
+    },
+    "dataList[id=57].content": {
+      "pl": "Choćby mówiono, że postradałam rozum…",
+      "kr_sha256": "5df87830e2f68c2b5092a315b5995339a28b58ad29345a909b3ebae7d4c42e52",
+      "en_sha256": "f58312d670b768b6d4c9b660ffc0b2d509ed56ef71073fc6060ec6aac41c4f1d"
+    },
+    "dataList[id=58].content": {
+      "pl": "Choćbym siedziała na koniu, który kręci się w miejscu… chcę pędzić dalej…",
+      "kr_sha256": "f36d4254cac68c760f1f4ce70dcb29163c5305b6ef3143ab5021bdafe8c70f42",
+      "en_sha256": "6bcd560c2200c335b59842178adff5b3805edcfb21180e7956d5e2268e3eab4a"
+    },
+    "dataList[id=59].content": {
+      "pl": "…Nawet wbrew tej nieuleczalnej chorobie i Ojcu, z którym łączy cię krew?",
+      "kr_sha256": "34622b2e74e4a99a8916ecbd19aecd2dda591c2b255a2fe36cef2bc5368dad82",
+      "en_sha256": "b043481afc7bdb61cb63b310fe6851808e368e318b2530035c2fd9a6c6fd2835"
+    },
+    "dataList[id=5].content": {
+      "pl": "Bo chciałam uwolnić się od bólu.",
+      "kr_sha256": "38d26c56683da7f2dbc75716610b9ee4653a78a57626e131af674b2e1014524b",
+      "en_sha256": "fbb64c70a028c2149a9a69918002cd55eed5bb0e8b11ff7f0b5032cfd99b1f78"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dziwne. Większość ludzi, żeby uwolnić się od bólu, krzywdzi innych.",
+      "kr_sha256": "adca7ace5b459023e1990889ce7a3e1b1b7b8ad76d290186b721048f2a6c3a93",
+      "en_sha256": "0ce41bdf76b2b5702ffa92086c74e1f60596d38fc2aebc6a719c6f40e1a5a25e"
+    },
+    "dataList[id=7].content": {
+      "pl": "To niczego nie rozwiąże. Mój ból… bierze się z niekończącego się zimna.",
+      "kr_sha256": "795ffb02cb384c0fa2908456d884776c870cd04d25bfc0bd4f7337eb35c13d7c",
+      "en_sha256": "6abebd5ebf273077ac0305233bdda7ae2ab845fa94fa896e102b55f4c39a99f7"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie miałaś rodziny ani rodzeństwa?",
+      "kr_sha256": "7f3fc0fa40f88c3358bf0a979dd844c38f2e1915e73db3c367778e1d02251865",
+      "en_sha256": "6d0fd953f380858708c16072a7c81e1851b6023f51fd62fcbcb658d2eb45d240"
+    },
+    "dataList[id=9].content": {
+      "pl": "Od urodzenia byłam sama. Zawsze było mi zimno i samotnie…",
+      "kr_sha256": "8bac1bfceb0d166d05ef6b9058be4a7987eeada16554b849767eb3dd29f7f689",
+      "en_sha256": "bda728a9ca74588ce69c172e113ddd89f2d2b530577d2c4c266272eba4b83793"
+    }
+  }
+}

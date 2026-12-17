@@ -5443,7 +5443,7 @@
       "origin": "ai"
     },
     "dataList[id=NoirNailDonQuixote].desc": {
-      "pl": "- Maks.: 30\n- Przy Wybuchu Drżenia z powodu efektu Umiejętności otrzymuje 1 obrażeń Lenistwa za każdą wartość (maks. 10, raz na Umiejętność)\n- Na koniec tury, przy 4 lub więcej wartości, zyskuje w następnej turze 1 Spętania\n- Na początku tury znika, jeśli na polu nie ma Haute Couture::Menedżerka Marki Le Noir Don Quixote",
+      "pl": "- Maks.: 30\n- Przy Wybuchu Drżenia z powodu efektu Umiejętności otrzymuje 1 obrażeń Lenistwa za każdą wartość (maks. 10, raz na Umiejętność)\n- Na koniec tury, przy 4 lub więcej wartości, zyskuje w następnej turze 1 Spętania\n- Na początku tury znika, jeśli na polu nie ma Haute Couture::Menedżer marki Le Noir Don Quixote",
       "kr_sha256": "f8949e13782566935094a54851a4d47d1c0f3b9099e96013b8a17ad5386aa9d9",
       "en_sha256": "e955d08e55a2d689f51b2d4bad38327a853eecad4de5002b7f375555873ed10b",
       "origin": "ai"
@@ -5659,7 +5659,7 @@
       "origin": "ai"
     },
     "dataList[id=ParadeConcentration].summary": {
-      "pl": "Osobowości <La Manchaland> otrzymują mniej obrażeń",
+      "pl": "Tożsamości <La Manchaland> otrzymują mniej obrażeń",
       "kr_sha256": "68bb8362d320343a34649ff411ef8db3099eb0c78388fe568bbb0659f5c12bf6",
       "en_sha256": "8f0f6859ec62b3fd0dcab7d9f479ee65e9fc86a24f6f1f06135d8f5cdb2b4f3a",
       "origin": "ai"

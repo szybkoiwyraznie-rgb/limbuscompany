@@ -1,9 +1,434 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czasem mam sen.",
+      "kr_sha256": "478ce2ad50c18e092d7b01b4c70d808c7b88187ef4434060d17707f5bca6e3ad",
+      "en_sha256": "cc18bb0f491a97f9db1209df4eb1ac9233527c0da827b7ab7fbc58cb0457cd31"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wreszcie… mogę spalić całą tę przeklętą ziemię.",
+      "kr_sha256": "b90850563310bc8a321d09c9511891b33dd869b8b249683eb2f17c078e90863c",
+      "en_sha256": "a3f760384a0f8feabe4fec78c1ede7d206108172a22e6aaaa61284f00ab37135"
+    },
+    "dataList[id=11].content": {
+      "pl": "Siostrzyczko… odpocznij teraz w spokoju. Ten porządny budynek, o którym tak marzyłaś… postawię ci go.",
+      "kr_sha256": "ffc3072785f7c2ebf999855d70afe53194f249e417f879a4dc7fc413426ab9b8",
+      "en_sha256": "e5e0f7cf040e91ff2c33bfeba88cc75f401a8c786abd30c6975256eb145a0754"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ale w tym śnie członkowie mojej Rodziny nigdy nie przeżywają.",
+      "kr_sha256": "d7a2a22000274fda83f2b0f44b566795855bae78df8d8a07023a229c108334c3",
+      "en_sha256": "cb7d8bf38afd40f19f2f45c6f146c646e63163e8aacf91cb128a598e56aac26b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tak jak nie przeżyli poza snem.",
+      "kr_sha256": "a7f600944e0a30b7923466226e40e28bd767349de69930230331f3597f2e561d",
+      "en_sha256": "960e978d808f88acf67e4b5586849da9b863db359e08575d590c69c5219f236a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Sto trzydzieści jeden wypraw obławy.",
+      "kr_sha256": "654e75f210f629040663912a67ec2e983f7ec9a6a6882183a809d6eb1009cb5c",
+      "en_sha256": "78a7383283b797eb9b9c31bd96d9c0aa63490aa362c9edf9016cdf5aed037261"
+    },
+    "dataList[id=15].content": {
+      "pl": "Siedemdziesiąt dziewięć podpaleń i dwadzieścia dwa ataki wodą, trzy ostrzały z katapult i siedemnaście strzałów snajperskich i zamachów. I dziesięć otwartych bitew.",
+      "kr_sha256": "640ca64f022a734e24f1f731b02269838dafb2047bfe9575d6d468c0d181d76a",
+      "en_sha256": "c5ae7f5f62fcc598516d7943be45cfdbf45ce44955c128536fc9453c631aa02e"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zginęło sześciuset siedemdziesięciu jeden członków Rodziny, spłonęło trzy tysiące czterysta czterdzieści cztery Bukłaki Krwi.",
+      "kr_sha256": "2d1eb8706c93278ef5aad4f7c267cb7880584f582a4443207a03c08ebd184a66",
+      "en_sha256": "ba7a4fc86b00cbb260328dff188d8dce410de21ed46dad4473e7bbcc1842f89b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ponieważ pamiętam wszystko w całości, mój sen wyświetla wyraźnie, na jak różne sposoby umierali i jak gwałtownymi słowami wydawali ostatnie krzyki.",
+      "kr_sha256": "f4e025ed805b6321643fa68c7b2871934b456e8009bad1636bef7f4b5c8b1038",
+      "en_sha256": "bcca99a75df92840b07ab13390045a6afbf433e0cd8d9986fc38f4e039fbcd77"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ja tylko patrzę na to z samego czoła parady.",
+      "kr_sha256": "087d46d604bdc7625af2a9c1a160926041f5637d59354c2a628740752a7db93a",
+      "en_sha256": "50fe09c906b27b3ee4d1aa0d3d27a19390b4d33f35fc7876f78d072fa070ec01"
+    },
+    "dataList[id=19].content": {
+      "pl": "Widok z czoła marszu, który po raz pierwszy stanął, przypominał miejsce szału, ale…",
+      "kr_sha256": "f43dfe1a00c7c0f23eb6e36df2d6a8af128c341be6673cee2ca7f367ca57cf7f",
+      "en_sha256": "507f61ddf6025cea9e449e4288d7a56b4a90dd3bc20a367c7eb72187cc54a046"
+    },
+    "dataList[id=1].content": {
+      "pl": "Płonący konfesjonał.",
+      "kr_sha256": "6b7867f40b75719141d5c1450e35f62f11a4ceec386884af550324e76905e0fe",
+      "en_sha256": "a746d6040a7da2334ce4a74a3b1f46a9f6ffdd65d484a962acaae8dbeb8ba022"
+    },
+    "dataList[id=20].content": {
+      "pl": "nie wydaje mi się zbyt odmienny od ludzi, którzy wiwatowali na widok parady.",
+      "kr_sha256": "8e9c04ec7d8d2dc71a889100147ac016526fac743f47904489ac5e8d99e26124",
+      "en_sha256": "ec231880d8efd954dd68cfd2f4e72cfddf32858ae8c99f9c3f155a6a3a0b5c93"
+    },
+    "dataList[id=21].content": {
+      "pl": "Dlatego nadal stoję bez ruchu i obserwuję ten widok.",
+      "kr_sha256": "59ce2d312c8dc0f62eca50e3d080513159a07301d21ae6a48e0351f95a6a4637",
+      "en_sha256": "3bad2f27182a5dd05ee851620f98a05d9911e8594efd8733f700032b4fc9dcfc"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Meursault, oprzytomnij.",
+      "kr_sha256": "37ee3b05e98db4b361a3c37745dec7ad65f999b0085b165dcc2869f00add70e0",
+      "en_sha256": "a0cfd90e25127a4d2eaea99bca3a71d0fc82113023be513726ffbc001061e476"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Koniec snu.",
+      "kr_sha256": "d26e37c14dd9cdcad79ab74748d9b290365dece26b704bdec8eba1f82072edd5",
+      "en_sha256": "e3986e85b3729558a8bc264faa4d2c68f817d1f6f1152a2e62baaa790e6b2d72"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zostawiając kilka minut zapasu, Matka zawsze chwyta mnie za ramiona i mówi.",
+      "kr_sha256": "31cdbdc001f4a4bfc07905acbb69f3bcde08e51457bba553a0baf05c08b1cad1",
+      "en_sha256": "c68a18045954d29f0a50a5cd53041361ae79b5b2c3d31722e420ee7eb72765b6"
+    },
     "dataList[id=25].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie odpowiadam.",
+      "kr_sha256": "f06d26e2d7949517c53765a0b89d257aea0518c6c48fef697e0d9e7b0d92920c",
+      "en_sha256": "9d71231a7799b136f0344fd056cd3782804e6c2f24acacebef415e503490ccce"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ponieważ w marszu nie ma Meursaulta. Taka jest ustalona reguła, więc ją wykonuję.",
+      "kr_sha256": "17a2a576e2b39c0351237b21c027f477da6948b6961dadd2be047c0a2b90b0b8",
+      "en_sha256": "8621606c8043c97f00eeab399f72486c13de4990888c99e97752ad377aa23b0b"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Haa. Choć to moje Dziecko, za każdym razem naprawdę nie umiem go zrozumieć.",
+      "kr_sha256": "5dfdf53b24868720b32f2a17cbea58aaf03b151f93dedbdbafa083597631ddb5",
+      "en_sha256": "d2e7206211e7030831099fb3ce64e310057272dbdd584da3c8824854161b4307"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Mój książę.",
+      "kr_sha256": "dd7bd051c210092e51141fce378d57cc6de44ce5b609291b090986e8503922a4",
+      "en_sha256": "3a88c8dbc6a58da52535469773bb7b45934ea931ea776d4bad197d99f6074887"
+    },
+    "dataList[id=2].content": {
+      "pl": "Okrutnie ćwiartowani członkowie Rodziny i walące się karuzele.",
+      "kr_sha256": "f6183d7da372feb8c42c74fc33ccce295752017ade337e6aa1e5853b222e7bfb",
+      "en_sha256": "e0392afb407fe672fbe81327637461e9307ab9823aa471a900858d7221a90651"
+    },
+    "dataList[id=30].content": {
+      "pl": "Czy księżniczka ma mi coś do powiedzenia?",
+      "kr_sha256": "b7a4ad1e97a2b8e177b6c58de70228a0cb49f2996d4fd3f7cdbcd6134ba833a4",
+      "en_sha256": "ae421bcd238aaec4a180ba086bad5065ae0773448226295247780b9675f3b8f9"
+    },
+    "dataList[id=31].content": {
+      "pl": "Jak widzisz, najazd tych, którzy zazdrościli królestwu… sprowadził je na drogę zagłady.",
+      "kr_sha256": "b91ce4da4bac75ab3f726e554ecb68cf393ec189585614b8022de2a46c7839cf",
+      "en_sha256": "9e8443bfc65b013db16e9ad8aa765326debcfddf99442d83ae898a6c0f45aad3"
+    },
+    "dataList[id=32].content": {
+      "pl": "Losy królestwa spoczywają teraz wyłącznie w twoich rękach, pierwszy książę, przeto…",
+      "kr_sha256": "756dc98ea0e7cb6ee2d6cb6616bd40b606bb7c982470c9499c83e48ec32791a1",
+      "en_sha256": "2aadea5af98563520e7626f7a33bd142fd2c4e7947d269a0c11c72f078a3b001"
+    },
+    "dataList[id=33].content": {
+      "pl": "Czyżby księżniczka namawiała mnie do ucieczki?",
+      "kr_sha256": "57accc9178a38a790e5af910606f75b525651cf89ba867cbeb460960426ddd41",
+      "en_sha256": "04d3054512c25310430497e5d4e30990517193aa02f8cd4079cd03ffad8f9897"
+    },
+    "dataList[id=34].content": {
+      "pl": "Cóż innego miałabym rzec?",
+      "kr_sha256": "97ab97a97f83acc3d53c8d3945a07b1e4f54275ba1a0c15f0e71ccb83c1faf38",
+      "en_sha256": "6e1e4952fab689ffc43509d0e42abde99b3f5bb227df52f13e0aab6f4f26e786"
+    },
+    "dataList[id=35].content": {
+      "pl": "Książę kraju powinien stawić czoła wrogom królestwa i walczyć do końca…",
+      "kr_sha256": "d3986c570f5e95655e4eebe47fd5cc1899f0769be781ee9cfec12962812c6435",
+      "en_sha256": "5cba5f09d46bf3198a4f31508b20d974be984bb829a811883f104d543f78ebea"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Tak. Skoro masz taką regułę, to tutaj nie drgniesz, cokolwiek kto powie.",
+      "kr_sha256": "aabf60b54dc74e503bd49b5f4b9c6e8b04700ad3a4458d51c40117789485ae43",
+      "en_sha256": "489947ea15aa2130aa96e67f17b41ad5905df676bdba7ca927eb295688edbdc1"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ujmę to inaczej, mój książę.",
+      "kr_sha256": "0f75cdc801d8c10bb091fad33ba24bb464179aa84074bf6d7ab93141a1a44019",
+      "en_sha256": "165754dee2dc70bb5cb91e6f5f93b34d809ff66f4e99002e1655f20e7f5534cc"
+    },
+    "dataList[id=38].content": {
+      "pl": "Wierzę, że dobrze znasz regułę, iż ten marsz… nie może ustać.",
+      "kr_sha256": "6fa476da71865b34f4cc8fc08d8476bbaddbff57156b936432401006c8f81505",
+      "en_sha256": "206755e78078ea1059fec091d668c892134745d0349cbe84ec647e14115f660b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Bo to wieczny karnawał błogosławieństwa.",
+      "kr_sha256": "95d55ed095cf8025b042b7efd12e63679f1b01637c3f19549ba76c81d129c727",
+      "en_sha256": "11b6edfe662b1e192dac41a8318dc7803846c1ea887f5d86bddaa0b466cea2b3"
+    },
+    "dataList[id=3].content": {
+      "pl": "Po prostu… zdychajcie! Plugawe potwory…",
+      "kr_sha256": "9e4cb53c33ea04cdabf044f7159bb484caa4017b7e013f79b042ddf0252f09ee",
+      "en_sha256": "4a3dbbd32c48afa606fb8335dec8a928942a904cc6fc04bb00d07a4a90a84849"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ty, książę, jesteś na samym czele kolumny… Jeśli ty staniesz, ten pochód także utraci wieczność.",
+      "kr_sha256": "22d54d1d60893b2dbaa0a55a1daca957e7961c67aabb6648ed7fc8bf812477da",
+      "en_sha256": "51d74868b7233dc553d89bcab20bf90b08f0a7cfc6e3f55c0f0e30238705fa39"
+    },
+    "dataList[id=41].content": {
+      "pl": "Idź więc dalej… ponad to królestwo, aż dotrzesz do królestwa, które sam spiszesz od nowa.",
+      "kr_sha256": "3d8255d2adc7ca7340929ad3e63c40c3fcc3bf54131c6338ea7ac9aecb87b926",
+      "en_sha256": "b3b2c042790170c74fab6194731f038f29c07081afee0ec03f888aa73b7a7a64"
+    },
+    "dataList[id=42].content": {
+      "pl": "…To znaczy.",
+      "kr_sha256": "b77023bc8d62604b290c6fa7abe2671432f6f53255ade60349a32000a7ef2e01",
+      "en_sha256": "6df74d55961804f0ea96d6cc730bf74cdce9d2319efa06a60c8b5a2c0159dbdf"
+    },
+    "dataList[id=43].content": {
+      "pl": "To znaczy, że masz zostać królem.",
+      "kr_sha256": "75f5dd63fcb81a97c1fca42f90ad15c82b8020a80ea0d371c88d0f7a42264ca3",
+      "en_sha256": "81e053f9f26ffe16eca546affb158b092050858139e1cf3945ac3365c7ccbd0d"
+    },
+    "dataList[id=44].content": {
+      "pl": "…Skoro taka jest wola księżniczki, najmądrzejszej i najpiękniejszej w królestwie.",
+      "kr_sha256": "10a276531255b5fad9aca8bcea9b63f371447ff0db09594a416d450797751ebb",
+      "en_sha256": "94ca535cf4fa5dfce41323cc1592a1e045ec15eab1d54f44d1442e2cec74a01c"
+    },
+    "dataList[id=45].content": {
+      "pl": "Była to nowa reguła, którą mi nadano.",
+      "kr_sha256": "73bcaa3bc3f748ce2b2baf9c39b1696b17901962676b7bd30b0cdf6cb9f74550",
+      "en_sha256": "2d8bed84d27faf5787af42822ced58c28b714ff927c97ef0e135354d2a6415e4"
+    },
+    "dataList[id=46].content": {
+      "pl": "W tej prośbie nie było nic nierozsądnego, więc po prostu ją wykonuję.",
+      "kr_sha256": "2c5a9299833e0ddc6300528f3bca97a4e1c345523b0a47d1c8c159281103b5b5",
+      "en_sha256": "5dac7c261611b25b99962e833d6fe60f65d0e036bb8b7611479088b8b874ce20"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Przeżyj.",
+      "kr_sha256": "e8cada2c2568cb542871cca6c1cb396472fbc40f0bd58d02038e634bec8e61aa",
+      "en_sha256": "5510e00afff9f375e1dd93ad9dee87db1c5ddb6b19d6be7fbe8c845cdea638c5"
+    },
+    "dataList[id=48].content": {
+      "pl": "Kiedy czuję za plecami ostatni szept Matki, a wyryty we krwi porządek Krwiopijców w pewnej chwili uciska mnie mocniej, jakby wzniósł się o jeden stopień…",
+      "kr_sha256": "bd47879e3e6d39987828fa338917027fabb6449247da0028d1c915279ff7b790",
+      "en_sha256": "f1da4c3db5976380ce92f55b640d6d52aa2639617157bb7421b99c3b4897884d"
+    },
+    "dataList[id=49].content": {
+      "pl": "Trzeci krewniaku… Już…",
+      "kr_sha256": "5e37a03ca060fe2b9eb15e258438fe564053ab372b60c94e42fb3ac7454515d8",
+      "en_sha256": "491cca747a2d830c899b68ad9e274f769b3c491d253dfcc8e6ab0ebb315be1d7"
+    },
+    "dataList[id=4].content": {
+      "pl": "No, patrzcie… Woda, której tak się boicie! I co teraz? Żeby ugasić ten ogień, potrzebna wam przecież woda… Ha!",
+      "kr_sha256": "a7d3fe3066816f476892c8c1ae1fa15825918608e2a4692a0a351d784604d790",
+      "en_sha256": "2faa4fd052624180550596eff022eaa88c68be7992de6e78e8129e6ea0673e0f"
+    },
+    "dataList[id=50].content": {
+      "pl": "…Hm.",
+      "kr_sha256": "b5b89112c81759fac65af960b3e347d9a7f449c6f1250c37291f666dda8da4ff",
+      "en_sha256": "15629bffe719d71654e5edd29ff80b14205833f85bfd953a1ee2bebadda14f80"
+    },
+    "dataList[id=51].content": {
+      "pl": "wreszcie budzę się ze snu.",
+      "kr_sha256": "e71f7e125b527a58a72bd977d0ae103d27130e3579290d08c2bb2e93a246ae1d",
+      "en_sha256": "b8aa3f02b00a549ba48410338e3f46836b7626f993a4bcc0a4e89a48cb83bf59"
+    },
+    "dataList[id=52].content": {
+      "pl": "Jakie postępy.",
+      "kr_sha256": "68c46eef726ff48731332612e91c79e7bc86554538f90ad27127112609b469af",
+      "en_sha256": "30074dc1a6a3db5e3ed33623995ec43bb7ff56a9b78be39df4693fc17a0044b2"
+    },
+    "dataList[id=53].content": {
+      "pl": "Zgodnie z rozkazem marsz doszedł do połowy drugiej klasy.",
+      "kr_sha256": "9a2c3ad723cdd2b84f3d0fe5260fb7811903224c7a08ac2a6c103c7a6c93f2c7",
+      "en_sha256": "34c0106da60435ee7087161e053602dc509e058260816f1c81706116dc96c17e"
+    },
+    "dataList[id=54].content": {
+      "pl": "Wkrótce będzie koniec pochodu… nadszedł czas, by Najjaśniejszy Pan stanął na jego tyłach.",
+      "kr_sha256": "6e24ed3d95d289fc421db0007459af2b65c997aad95b538559386198076c68cc",
+      "en_sha256": "6a35bcfd1c3100b0da002e1914b5d0abc853a6c6488ee491a01771bafd46fb1d"
+    },
+    "dataList[id=55].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
+    },
+    "dataList[id=56].content": {
+      "pl": "Zgodnie z rozkazem Matki porzuciłem La Manchaland, uciekłem i postanowiłem stworzyć własne królestwo.",
+      "kr_sha256": "1873e21a04e7fb007b0361a243cf8a80ada89bdea537022d1884b4213b6997f8",
+      "en_sha256": "d695149d886c62b3b1f660cfeef5c8a7d98712062b907dd2ad32d5f4a1dcb111"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ilu przybyło Bukłaków Krwi?",
+      "kr_sha256": "8c74db3792a36710f4f7de307722be42008b6d5920d706999e30104900940f44",
+      "en_sha256": "d71ea32710e4ad2c3fde2fe587060dceee69d7bf76611b53f1ac80b8377cd1de"
+    },
+    "dataList[id=58].content": {
+      "pl": "Dziś łącznie sześciu. Przekazałem, zgodnie z poleceniem, by nie robić więcej.",
+      "kr_sha256": "db96489b765b1f99ad7a174d1516cb43ef8ca454f96f91e3aa27336c6cd226b2",
+      "en_sha256": "f2250668f5083766b298282e623494bd2acaa93b37d336192e7dc19b75a05ef7"
+    },
+    "dataList[id=59].content": {
+      "pl": "Poza tym… nadszedł czas na stworzenie nowego krewniaka, więc wybrałem kilku pasażerów, którzy mogą być kandydatami.",
+      "kr_sha256": "898e870dda0f2fb9daadecbbba137a71dd188551e08895fef8d8cdf5abccf281",
+      "en_sha256": "1e3ee669a457276b50a14dae9c5b3e0985e6d603881e085663bc2379efdf4ee1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Najeźdźcy, którzy stoją na tratowanej ziemi, wrzeszczą na całe gardło.",
+      "kr_sha256": "eaca2d78a31d5c278b121a78263319a1daa4ff1a2d51f4e21e6a8aac7d79ee88",
+      "en_sha256": "db1eb7cf84aa1f968c69843c1eb01f02fbdd0a0714cdd0746c429314c81b8504"
+    },
+    "dataList[id=60].content": {
+      "pl": "Dobrze. Doceniam twój trud.",
+      "kr_sha256": "698cde9b024c905fcb5bb8498ef1e72f5fc7a17ba6fb966bfa99bf6bb25a9fe9",
+      "en_sha256": "39fa10d141d9505e3869f7a30f727ce227708ff8aa374ce922749ca0949626fb"
+    },
+    "dataList[id=61].content": {
+      "pl": "…Wszystko dla pomyślności królestwa i Rodziny.",
+      "kr_sha256": "36acda18b4355dff64b01fbbf39a4b60380f452e1d8e3c65180697b5d3f5e908",
+      "en_sha256": "b3e3d4e3d67eb9e991b938af53872356281fff1563cd0986a9c3467a256e0526"
+    },
+    "dataList[id=62].content": {
+      "pl": "To dość wygodne, gdy reguły i instynkt są zgodne.",
+      "kr_sha256": "4257882507daf6d9990fcb638ab2274ccbfe7b982b2b45c20ae4401c522e3e79",
+      "en_sha256": "768f3cc0672fae99f059b9dfaee3409b6732db98796691b33fc30241093f6e0d"
+    },
+    "dataList[id=63].content": {
+      "pl": "W chwili, gdy Matka przestała istnieć, instynktownie poczułem, że wzrosła moja pozycja w hierarchii.",
+      "kr_sha256": "3f767f9e216dbdc38e5c7eadb8510ecee0a546cdbe6569f57b98b4adf06b1050",
+      "en_sha256": "b748500acea7153fdc99901f7b58cd9eafece7148bbad34af1e31c421f8a67ce"
+    },
+    "dataList[id=64].content": {
+      "pl": "Do tego nikt nie stał się jeszcze moim Dzieckiem, więc napadła mnie presja, że nie wolno mi zawieść w odrodzeniu Rodziny.",
+      "kr_sha256": "2428dd25d7b58cece1b104c0f20abc812b981342f4f66d06ac4c94de79b13931",
+      "en_sha256": "93816e033f1edbaf7a425b39d4804e6a021b2e3b74a94c01bf5345789bf3989d"
+    },
+    "dataList[id=65].content": {
+      "pl": "Potrzebne było miejsce, gdzie z pewnością da się powiększać Rodzinę… a zarazem tak bezpieczne przed obcymi siłami, by tropiciele nie mogli go łatwo wykryć.",
+      "kr_sha256": "602e76b39e250fcceaabe999e692c9a17177aa0847c0ac6d106c20caa14575f5",
+      "en_sha256": "a905efb2d929f219e3d3e2fe6a7306036cf7b82393625a37d9fde12bfb85b402"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Ukrycie się w pociągu Warp, by wyrwać się spod P Corp., było najbardziej racjonalnym wyborem.",
+      "kr_sha256": "c20b44374deb56933218b5f7b24dd50cdc281d519cb39f0c8eb8cf2d94958423",
+      "en_sha256": "344ea5c1add4203b197e5065759b018f773cd8c91a6e5cb6216ebfefc4d8a3ea"
+    },
+    "dataList[id=67].content": {
+      "pl": "Bo miejsca tak doskonale dopasowanego do celu nie było nigdy przedtem i nie będzie nigdy potem.",
+      "kr_sha256": "97a68c4d32808046d3a0d834ea9dd39f8f83c18f6edba3c477034f9ba1738f31",
+      "en_sha256": "f86ba8d914557efd7d9d1f23a618fa41fd94b91ebe7cc1161be60a2b112d01d1"
+    },
+    "dataList[id=68].content": {
+      "pl": "Litości, litości… Hiii!",
+      "kr_sha256": "9f08561a1058fbc9e555955ef3f7c810f0c40de10e47243c71ab019611a2483f",
+      "en_sha256": "30c94cb906b10fc5e502d1cfa8bc332183194f5e7e7585191a3bb128e035216b"
+    },
+    "dataList[id=69].content": {
+      "pl": "Kiedy idę tam, dokąd prowadzi giermek, zastaję przerażonego pasażera.",
+      "kr_sha256": "609f14e2800cb96cd596875db98eefa81fefd5430befb07136ce1816a69db3cf",
+      "en_sha256": "c957be860549e5bca7feca17c0d164c2e1133beaaf6be91841b0cdc9cfbf1fca"
+    },
+    "dataList[id=6].content": {
+      "pl": "My też, my też… chcieliśmy żyć…!",
+      "kr_sha256": "ddb34925d1dca07889cfb552781b54fde7441d4411474856c3e172210de975ce",
+      "en_sha256": "31372677d1f840241df652d91e167fea9ebb80a313868566e071daab72fa9263"
+    },
+    "dataList[id=70].content": {
+      "pl": "A jednak w pociągu, który musiał długo stać w bezruchu, wciąż zachował zmysły i nadal łaknie życia… To materiał wysokiej wartości na członka Rodziny.",
+      "kr_sha256": "70eb91199319f2eb633bb363e00a5edda282b8588bc7fe1348124d6042885843",
+      "en_sha256": "49080563af56ed161a6fc685933fed34ac51d1e29abc83904ec8d7a6df5f79bb"
+    },
+    "dataList[id=71].content": {
+      "pl": "Nie musisz się bać.",
+      "kr_sha256": "51892e006619da35885df6df728ffac87371742d5472d600ffba9cccf06e1e06",
+      "en_sha256": "6e712e716ce5ecbe42db635210932e1c8b36e85a05f8b4135be4e0ff21b0fe61"
+    },
+    "dataList[id=72].content": {
+      "pl": "Ja także byłem kiedyś człowiekiem.",
+      "kr_sha256": "9ca8a8a3b092793be5be8076b51521e7d2736f39b1ae1544d21da95b5002bfab",
+      "en_sha256": "222f74c56dc24b0c222713b9a5a7df85e9abbdebc7cb7c481a1b8e0c748b0669"
+    },
+    "dataList[id=73].content": {
+      "pl": "Hm. Według granicy, którą wyznacza Miasto, czy wciąż jestem człowiekiem? W takim razie przy podziale na czas przed nabyciem właściwości Krwiopijcy i po nim.",
+      "kr_sha256": "807bf424feb313084de0772c46d844cc2bd18940bd18e6070c7bdb74e12b9c28",
+      "en_sha256": "84280bb6c96461cb71709dcf2bc60e3bfa42a54896d162b801d5a8c085d51239"
+    },
+    "dataList[id=74].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=75].content": {
+      "pl": "Dla mnie… czas, gdy byłem człowiekiem, i czas, gdy byłem księciem…",
+      "kr_sha256": "c7d69b357379e6e675724bb1b752cbc589fcf14a35c0eeff329218b6cc5c8444",
+      "en_sha256": "a7b3fca39e51ac7a63e3ce8a8e82af4cc17967c1ffc0b286a41475334e27fbc5"
+    },
+    "dataList[id=76].content": {
+      "pl": "nie różniły się niczym.",
+      "kr_sha256": "6f25ad7c7731b6f8d7f9ab7350c0f069004769255609d53534f1076ccaad52a3",
+      "en_sha256": "94e1b4352d4cf9a2e8ad5efdcff896f1f160f7ecad4cd5a5197408929f565f86"
+    },
+    "dataList[id=77].content": {
+      "pl": "Toteż i ty… taki się staniesz.",
+      "kr_sha256": "89f17d63c5814962e298bca28a564c98d71b2953770b4d7c5f52a57873629167",
+      "en_sha256": "8c264d584ff8595b2eb1bbd27ab8153ddb358e347301b983c3a1c3ea2514a48b"
+    },
+    "dataList[id=78].content": {
+      "pl": "Z-zaraz… co to ma znaczyć, przecież to bez sensu!!!",
+      "kr_sha256": "e568a627303b5d4743c7bcb2d07ebadbfa7279c5297e85b35c05233d5a236309",
+      "en_sha256": "9f15b6f41d5dce1929a9081ca660aec75d91966edab3ffa5367ae64e7ced6b6d"
+    },
+    "dataList[id=79].content": {
+      "pl": "Nie czekam na jego odpowiedź i po prostu wgryzam mu się w szyję.",
+      "kr_sha256": "06251b6fbc19031d79add91f3f4157c30a21898dd1b82bc6986a5d461ade4bd1",
+      "en_sha256": "bc9105e1c8e0f50809c8432a2dc377c1a404a7b780c97062a2b5cb2495468a4d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wiecie w ogóle, co znosiliśmy, kiedy wy chichotaliście, spacerując po La Manchalandzie…?",
+      "kr_sha256": "30282b3a25ce59fccf7e5321337a6f77baae039d8c3f2b98f268c33294b65875",
+      "en_sha256": "6f215a24ade1e3036d27e99316a75845af55f798a2c39fef044916cc54df3d30"
+    },
+    "dataList[id=80].content": {
+      "pl": "Czuję, jak ciepła, płynąca krew… rozchodzi się po całym moim ciele.",
+      "kr_sha256": "222fd7c537390438c669f5738e522baa00065cc38b18931620b12dc5e0d42503",
+      "en_sha256": "3ed73090a44a30e490d99989fb9b358c9c4b64d1e72b2649963ccf3e47b98c0b"
+    },
+    "dataList[id=81].content": {
+      "pl": "Ktoś może powie, że należy słuchać, co mówią poddani królestwa, ale to nie byłoby efektywne.",
+      "kr_sha256": "4a8657cc1ec464f6a301b5dd5928802eb8fac9208fab8034c165fa109ea0e934",
+      "en_sha256": "41b9359a1cf3ca4d91955f6936e8c95e825bff45ab7af0bfb0d6b9d546ba4a8e"
+    },
+    "dataList[id=82].content": {
+      "pl": "Reguły, które mi nadano, są tylko dwie.",
+      "kr_sha256": "c34bc9106c65e9891d9b30e02e094dfe58cdd7a854399d25b2d521000dad9da9",
+      "en_sha256": "7623a49c94c363d2bd48f226c93767c8ae1c7bb6b72d44a06e49336af0ff6c29"
+    },
+    "dataList[id=83].content": {
+      "pl": "Nie zatrzymuj marszu.",
+      "kr_sha256": "5cb01eeb1ba3b901822e882209551ab2bf273f798781920c6f200e3691a03d4c",
+      "en_sha256": "ff59d7006ceef3372b839d3b35dc27558fa50cc51cc18da686ab701991078ad4"
+    },
+    "dataList[id=84].content": {
+      "pl": "Stwórz swoje królestwo.",
+      "kr_sha256": "3455f3a7dda0a47a33cec05fc4c7e4fd1a103aa71e113737712507e1490af7b6",
+      "en_sha256": "c07e28a1368d4579498953bf02d391c66674b882d27ff18f4c9a3ad2f92c1bfe"
+    },
+    "dataList[id=85].content": {
+      "pl": "…Tylko tyle.",
+      "kr_sha256": "9fdee190008c0cad5a5dd6b09fd91ee28036e9d40c20eb4504cd573337c5f0b2",
+      "en_sha256": "972743e0e2429dc766cfbdb1a5f530d22f0be2630add6d1da63ae7fc92cc0cb0"
+    },
+    "dataList[id=8].content": {
+      "pl": "Członkowie Rodziny drżącymi ze strachu głosami wyrzekają na swój los.",
+      "kr_sha256": "3b5e94b8fb75c3972e2c9fd5c5694822516b70be3c03ff2b160ca220de2aeb83",
+      "en_sha256": "153750789614167b66e534f9c5c6274da1f703c25b23a4bf8437020565480dd2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ktoś inny rozpaczliwie błaga o litość.",
+      "kr_sha256": "8c35176222f236debb49d9720a18b4d3abf3997e3ba4ed160f9521dfab48f52e",
+      "en_sha256": "62e8048f9e0ab367434dffec704e3ef0dafa2340a21c4ea67adcb39b316d61a2"
     }
   }
 }

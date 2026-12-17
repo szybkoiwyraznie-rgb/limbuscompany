@@ -84,6 +84,81 @@ def season_titles(texts: Texts) -> dict[str, str]:
 EVENTS_FILE = ROOT / "wiedza" / "wydarzenia_event.json"
 
 
+# Words kept lowercase inside a title (Polish and English function words), like on the
+# game's Limbus Pass banners: ``Murder on the WARP Express``, ``Poświęcić Ciało, by …``.
+TITLE_MINOR = {
+    "a", "aby", "and", "an", "as", "at", "by", "but", "dla", "do", "for", "from", "i",
+    "in", "into", "ku", "na", "nad", "o", "od", "of", "on", "onto", "or", "oraz", "per",
+    "po", "pod", "przez", "przy", "the", "to", "u", "via", "w", "we", "with", "z", "za", "ze",
+}
+
+
+def title_case(text: str) -> str:
+    """Zapis tytułowy nazwy: każde słowo z wielkiej litery, spójniki i przyimki małą (E-129).
+
+    Only the first letter of a word changes; the rest stays as written, so caps inside
+    a name survive (``LCB``, ``WARP``) and dotted abbreviations are untouched (``S.E.A.``).
+    """
+    def word(token: str) -> str:
+        head = token.lstrip("„(“\"'")
+        tail = token[len(head):]
+        if not head:
+            return token
+        parts = re.split(r"([-–—/])", head)  # ``Check-Up``, ``Miracle/District``
+        parts = [part if part in "-–—/" else (part[:1].upper() + part[1:] if part else part) for part in parts]
+        return "".join(parts) + tail if token else token
+
+    tokens = text.split(" ")
+    out = []
+    for index, token in enumerate(tokens):
+        bare = re.sub(r"[^\w]+", "", token).lower()
+        if index and bare in TITLE_MINOR:
+            # keep the punctuation, lower the word itself
+            out.append(re.sub(r"(\w)(.*)", lambda m: m.group(1).lower() + m.group(2), token, count=1))
+        else:
+            out.append(word(token))
+    return " ".join(out)
+
+
+def event_titles(texts: Texts, path: Path = EVENTS_FILE, lang: str | None = None) -> dict[str, str]:
+    """Event name (as in ``wiedza/wydarzenia_event.json``) → its title in the reading language.
+
+    The event names in the repository table are the English chapter titles of
+    ``StageChapterText`` (E-122) — the same events have the Translator's own titles in
+    the Polish package (``S.E.A`` → ``M.O.R.Z.E.``, ``Timekilling Time`` → ``Czas
+    zabijania czasu``). The English table gives the chapter id, the reading language
+    gives the title, so the event bracket follows the Translator (E-128). A title
+    missing from the reading language stays English, like the rest of the fallback.
+    ``BokGak`` (a rerun) shares the chapter of the original, so both editions read
+    the same — like the chapter list of the game. An event without a chapter (a login
+    event) may carry ``nazwa_pl`` in the table, used for the Polish build.
+    """
+    catalog = event_catalog(path)
+    if not catalog:
+        return {}
+    lang = lang or texts.lang
+    source = Texts(texts.snapshot, "en") if "en" in texts.snapshot.files else texts
+    fold = lambda value: re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", value or "").lower())
+    chapters = {fold(one_line(to_markdown(row.get("chaptertitle")))): str(row.get("id"))
+                for row in source.by_id("StageChapterText").values() if row.get("chaptertitle")}
+    local = {str(row.get("id")): one_line(to_markdown(row.get("chaptertitle")))
+             for row in texts.by_id("StageChapterText").values() if row.get("chaptertitle")}
+    labels = {}
+    for name, entry in catalog.items():
+        chapter = chapters.get(fold(re.sub(r"\s*BokGak$", "", name)))
+        if chapter and local.get(chapter):
+            labels[name] = title_case(local[chapter])
+        elif entry.get("nazwa_pl") and lang == "pl":
+            labels[name] = title_case(entry["nazwa_pl"])
+    return labels
+
+
+def event_catalog(path: Path = EVENTS_FILE) -> dict[str, dict]:
+    if not path.is_file():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8")).get("wydarzenia") or {}
+
+
 def event_names(kind: str, path: Path = EVENTS_FILE) -> dict[int, str]:
     """Event of each ``[Event]`` Identity (``kind="identity"``) or E.G.O (``"ego"``), E-122.
 
@@ -96,12 +171,14 @@ def event_names(kind: str, path: Path = EVENTS_FILE) -> dict[int, str]:
     return {int(k): v for k, v in (data.get(kind) or {}).items()}
 
 
-def season_label(row: dict, titles: dict[str, str], events: dict[int, str] | None = None) -> str:
+def season_label(row: dict, titles: dict[str, str], events: dict[int, str] | None = None,
+                 event_labels: dict[str, str] | None = None) -> str:
     """In-game assignment of an Identity/E.G.O (E-121), e.g. ``Season 3: Bon Voyage [Event]``.
 
     ``season`` 0 = Standard (also when the field is missing: the client reads it as 0),
     1–899 = Season N (``additionalAttachment: EVENT`` → ``[<event name>]`` from ``events``,
-    ``[Event]`` when the event is not known — E-122), 8000 = collaboration,
+    ``[Event]`` when the event is not known — E-122; the name is replaced by the chapter
+    title of the reading language — E-128), 8000 = collaboration,
     9101–9199 = Walpurgisnacht N (Roman numeral). Names come from ``SeasonTitle``; titles written
     in capitals are shown in title case, as on the game's Limbus Pass banners.
     """
@@ -121,7 +198,8 @@ def season_label(row: dict, titles: dict[str, str], events: dict[int, str] | Non
     label = f"Season {value}: {name}" if name else f"Season {value}"
     if row.get("additionalAttachment") != "EVENT":
         return label
-    return f"{label} [{(events or {}).get(row.get('id'), 'Event')}]"
+    name = (events or {}).get(row.get("id"), "Event")
+    return f"{label} [{(event_labels or {}).get(name) or name}]"
 
 
 def resist_name(value: float, names: dict[str, str] | None = None) -> str:
@@ -172,6 +250,7 @@ class Library:
         self.resists = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("ResistText").items()}
         self.season_titles = season_titles(texts)
         self.events = event_names("identity")
+        self.event_labels = event_titles(texts, lang=texts.lang)
         # przynależność: kod ``associationList`` → nazwa z ``UnitKeyword_<KOD>`` (E-101)
         self.associations = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("UnitKeyword").items()}
         self.voices: dict[int, list[dict]] = {}
@@ -186,7 +265,7 @@ class Library:
         return to_markdown(text, self.texts.keywords)
 
     def season(self, row: dict) -> str:
-        return season_label(row, self.season_titles, self.events)
+        return season_label(row, self.season_titles, self.events, self.event_labels)
 
     def sin(self, key: object) -> str:
         return self.sins.get(str(key), str(key).title() if key else "—")
@@ -272,7 +351,11 @@ class Library:
     def profile(self, pid: int, out: list[str]) -> None:
         row = self.personalities[pid]
         title, name = self.identity_name(pid)
-        out += [f"### {RANK.get(row.get('rank'), '?')} {title} — {name}", self.season(row), ""]
+        # wiersz pod tytułem: przydział w grze + tagi Tożsamości (E-131)
+        season = self.season(row)
+        tags = self.tags(row)
+        out += [f"### {RANK.get(row.get('rank'), '?')} {title} — {name}",
+                season if tags == "—" else f"{season} · {tags}", ""]
         # Pole `desc` w Personalities to tylko licznik („Druga Tożsamość Ryōshū”);
         # pomijane na prośbę Właściciela (E-115).
         hp = row.get("hp", {}) or {}
@@ -289,7 +372,6 @@ class Library:
             ("Odporności", resist or "—"),
             ("Progi Przełamania (HP)", stagger or "—"),
             ("Grzech wyróżniony", self.sin(row.get("uniqueAttribute"))),
-            ("Tagi", self.tags(row)),
             ("Słowa kluczowe", ", ".join(self.texts.keywords.get(k, k) for k in row.get("skillKeywordList", []))
              or "—"),
             ("Data aktualizacji", str(row.get("updatedDate", "—"))),
@@ -330,9 +412,11 @@ class Library:
                "coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.",
                "- **Poziom ataku/obrony** to korekta względem poziomu postaci.",
                "- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, "
-               "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.",
+               "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` "
+               "— a po „·” tagi Tożsamości (E-131).",
                "- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); "
-               "warunki niektórych umiejętności i pasywek odwołują się do nich.",
+               "warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, "
+               "po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.",
                f"- **Odporności**: mnożnik obrażeń danego typu (×2 = {resist_name(2.0, self.resists)}, "
                f"×0,5 = {resist_name(0.5, self.resists)}).",
                "- Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.", ""]
@@ -340,13 +424,15 @@ class Library:
         if intro.get("description"):
             out += ["## Akta więźnia", "", "\n".join("> " + l if l.strip() else ">"
                                                      for l in to_markdown(intro["description"]).splitlines()), ""]
-        out += ["## Katalog Identity", "", "| Rzadkość | Identity | Sezon | Grzech wyróżniony | Tagi | Słowa kluczowe |",
-                "|---:|---|---|---|---|---|"]
+        # kolumna „Tagi” usunięta z katalogu: tagi stoją w wierszu pod tytułem
+        # profilu, po przydziale (E-131)
+        out += ["## Katalog Identity", "", "| Rzadkość | Identity | Sezon | Grzech wyróżniony | Słowa kluczowe |",
+                "|---:|---|---|---|---|"]
         for pid in ids:
             row = self.personalities[pid]
             title, _ = self.identity_name(pid)
             out.append(f"| {RANK.get(row.get('rank'), '?')} | {title} | {self.season(row)} | "
-                       f"{self.sin(row.get('uniqueAttribute'))} | {self.tags(row)} | "
+                       f"{self.sin(row.get('uniqueAttribute'))} | "
                        f"{', '.join(self.texts.keywords.get(k, k) for k in row.get('skillKeywordList', [])) or '—'} |")
         out += ["", "## Profile", ""]
         for pid in ids:

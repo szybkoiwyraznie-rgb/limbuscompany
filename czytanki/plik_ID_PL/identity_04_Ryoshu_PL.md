@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,31 +24,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                                        | Grzech wyróżniony | Tagi                                           | Słowa kluczowe                |
-| -------: | ---------------------------------------- | -------------------------------------------- | ----------------- | ---------------------------------------------- | ----------------------------- |
-|        0 | Grzesznik LCB                            | Standard                                     | Obżar.            | Limbus Company, LCB                            | Oddech                        |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                                     | Lenistwo          | Fikserzy, Stowarzyszenie Seven                 | Rozerwanie                    |
-|      000 | Wakashu Klanu Kurokumo                   | Standard                                     | Obżar.            | Syndykat, Klan Kurokumo                        | Krwawienie                    |
-|      000 | Szef kuchni R.P.M.                       | Season 1: Orientation [Hell's Chicken]       | Żądza             | Syndykat, Zaułki, R.P.M.                       | Krwawienie                    |
-|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                                     | Pycha             | W Corp.                                        | Ładunek                       |
-|       00 | Zastępca kierownika LCCB                 | Season 3: Bon Voyage                         | Żądza             | Limbus Company, LCC                            | Oddech, Drżenie, Rozerwanie   |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   | Standard                                     | Obżar.            | Fikserzy, Stowarzyszenie Liu                   | Oparzenie                     |
-|      000 | Chief Butler Rodu Edgarów                | Season 4: Clear All Cathy                    | Pycha             | Fikserzy, Ród Edgarów                          | Oddech                        |
-|       00 | Jurodiwy z Dystryktu 20                  | Season 4: Clear All Cathy [Timekilling Time] | Żądza             | Syndykat, Jurodiwi                             | Drżenie                       |
-|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | Walpurgisnacht - IV                          | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp. | Ładunek, Krwawienie           |
-|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocturnal Sweeping]      | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H  | Rozerwanie                    |
-|          |                                          |                                              |                   |   Corp.                                        |                               |
-|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          | Season 6: Zàng Huā Yín                       | Zazdrość          | Sprzęt E.G.O, N Corp.                          | Krwawienie, Drżenie           |
-|      000 | Wędrowny szermierz z Hongyuan            | Season 6: Zàng Huā Yín                       | Przygnębienie     | H Corp.                                        | Oddech, Rozerwanie            |
-|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | Walpurgisnacht - VIII                        | Lenistwo          | Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp. | Zatonięcie, Drżenie           |
-|      000 | Ostrze Domu Pająków                      | Season 7: Kumo no ito · oti on akA           | Obżar.            | Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom | Oparzenie, Krwawienie, Oddech |
-|          |                                          |                                              |                   |   Pająków                                      |                               |
-|      000 | Haute Couture:: Dział obuwia Le Noir     | Season 8: Punctum                            | Lenistwo          | Le Noir, Sisyphe                               | Ładunek, Drżenie              |
+| Rzadkość | Identity                                 | Sezon                                            | Grzech wyróżniony | Słowa kluczowe                |
+| -------: | ---------------------------------------- | ------------------------------------------------ | ----------------- | ----------------------------- |
+|        0 | Grzesznik LCB                            | Standard                                         | Obżar.            | Oddech                        |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                                         | Lenistwo          | Rozerwanie                    |
+|      000 | Wakashu Klanu Kurokumo                   | Standard                                         | Obżar.            | Krwawienie                    |
+|      000 | Szef kuchni R.P.M.                       | Season 1: Orientation [Hell’s Chicken]           | Żądza             | Krwawienie                    |
+|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                                         | Pycha             | Ładunek                       |
+|       00 | Zastępca kierownika LCCB                 | Season 3: Bon Voyage                             | Żądza             | Oddech, Drżenie, Rozerwanie   |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   | Standard                                         | Obżar.            | Oparzenie                     |
+|      000 | Chief Butler Rodu Edgarów                | Season 4: Clear All Cathy                        | Pycha             | Oddech                        |
+|       00 | Jurodiwy z Dystryktu 20                  | Season 4: Clear All Cathy [Czas Zabijania Czasu] | Żądza             | Drżenie                       |
+|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | Walpurgisnacht - IV                              | Przygnębienie     | Ładunek, Krwawienie           |
+|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocne Zamiatanie]            | Żądza             | Rozerwanie                    |
+|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          | Season 6: Zàng Huā Yín                           | Zazdrość          | Krwawienie, Drżenie           |
+|      000 | Wędrowny szermierz z Hongyuan            | Season 6: Zàng Huā Yín                           | Przygnębienie     | Oddech, Rozerwanie            |
+|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | Walpurgisnacht - VIII                            | Lenistwo          | Zatonięcie, Drżenie           |
+|      000 | Ostrze Domu Pająków                      | Season 7: Kumo no ito · oti on akA               | Obżar.            | Oparzenie, Krwawienie, Oddech |
+|      000 | Haute Couture:: Dział obuwia Le Noir     | Season 8: Punctum                                | Lenistwo          | Ładunek, Drżenie              |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Ryōshū
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -60,7 +58,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -146,7 +143,7 @@ Zadaje i otrzymuje +25% obrażeń.
 - **Porażka:** S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie.
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Seven — Ryōshū
-Standard
+Standard · Fikserzy, Stowarzyszenie Seven
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -158,7 +155,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -246,7 +242,7 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 - **Porażka:** To dzieło… chyba było nieudane.
 
 ### 000 Wakashu Klanu Kurokumo — Ryōshū
-Standard
+Standard · Syndykat, Klan Kurokumo
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -258,7 +254,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -357,19 +352,18 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 - **Porażka:** Sama skończyłabym to już dawno.
 
 ### 000 Szef kuchni R.P.M. — Ryōshū
-Season 1: Orientation [Hell's Chicken]
+Season 1: Orientation [Hell’s Chicken] · Syndykat, Zaułki, R.P.M.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 1: Orientation [Hell's Chicken]                                |
+| Sezon                     | Season 1: Orientation [Hell’s Chicken]                                |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Zaułki, R.P.M.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230420                                                              |
 
@@ -470,7 +464,7 @@ Gdy wróg ginie, 1 Sojusznik z najmniejszym HP odzyskuje 15 HP. (1 raz na turę.
 - **Porażka:** Tch… Nic to. Składniki zawsze można znaleźć.
 
 ### 000 Agent porządkowy 3. poziomu W Corp. — Ryōshū
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -482,7 +476,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek                                                               |
 | Data aktualizacji         | 20230824                                                              |
 
@@ -616,7 +609,7 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładun
 - **Porażka:** Okropne. …Chwila, jak mnie zdegradują, to częściej trafię w teren?
 
 ### 00 Zastępca kierownika LCCB — Ryōshū
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Limbus Company, LCC
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -628,7 +621,6 @@ Season 3: Bon Voyage
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Limbus Company, LCC                                                   |
 | Słowa kluczowe            | Oddech, Drżenie, Rozerwanie                                           |
 | Data aktualizacji         | 20231116                                                              |
 
@@ -765,7 +757,7 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 - **Porażka:** Akcja nieudana. Wszyscy wykitowali i nic z tego nie wyszło. Tsk, to wspaniałe LCCA jakoś to załatwi.
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Liu — Ryōshū
-Standard
+Standard · Fikserzy, Stowarzyszenie Liu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -777,7 +769,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20240307                                                              |
 
@@ -902,7 +893,7 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Oparzenie], nakład
 - **Porażka:** Przegrałam…? N. D. W. Przegrać z takimi miękkimi klockami. Moja metoda treningu jest zła…?
 
 ### 000 Chief Butler Rodu Edgarów — Ryōshū
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Fikserzy, Ród Edgarów
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -914,7 +905,6 @@ Season 4: Clear All Cathy
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Fikserzy, Ród Edgarów                                                 |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20240418                                                              |
 
@@ -1052,19 +1042,18 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 - **Porażka:** Polowanie się nie udało… Wiele trzeba poprawić. Haa, Butlerzy to jedno, ale… ten nasz jaśniepanek wymaga gruntownego przeszkolenia.
 
 ### 00 Jurodiwy z Dystryktu 20 — Ryōshū
-Season 4: Clear All Cathy [Timekilling Time]
+Season 4: Clear All Cathy [Czas Zabijania Czasu] · Syndykat, Jurodiwi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 4: Clear All Cathy [Timekilling Time]                          |
+| Sezon                     | Season 4: Clear All Cathy [Czas Zabijania Czasu]                      |
 | HP                        | 71 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Jurodiwi                                                    |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240613                                                              |
 
@@ -1183,7 +1172,7 @@ Sojusznik przydzielony na 1. pozycji zyskuje o 1 więcej Licznika [Drżenie] z e
 - **Porażka:** Tym razem DAN.TE. nie wyszła? DANina TErroru… Mniejsza z tym. Póki się dycha, czas zawsze da się zarobić.
 
 ### 000 Lobotomy E.G.O:: Czerwone Oczy i Skrucha — Ryōshū
-Walpurgisnacht - IV
+Walpurgisnacht - IV · Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1195,7 +1184,6 @@ Walpurgisnacht - IV
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Ładunek, Krwawienie                                                   |
 | Data aktualizacji         | 20240905                                                              |
 
@@ -1410,19 +1398,18 @@ Na początku walki:
 - **Porażka:** Zaraz będzie słychać słodki alarm trąbek i wrzaski. Ten wielce szanowny gnojek Kierownik znów będzie się miotał, żeby to ogarnąć. Niezłe będzie przedstawienie… hm.
 
 ### 000 Wataha Heishou - Gałąź Mao — Ryōshū
-Season 5: Oblivion [Nocturnal Sweeping]
+Season 5: Oblivion [Nocne Zamiatanie] · Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [Nocturnal Sweeping]                               |
+| Sezon                     | Season 5: Oblivion [Nocne Zamiatanie]                                 |
 | HP                        | 69 (+2,34 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20250320                                                              |
 
@@ -1547,33 +1534,33 @@ Na koniec tury 1 Sojusznik z najwyższą Szybkością zyskuje w następnej turze
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** I still have some time... to finish smoking this L.C.
-- **Poranne powitanie:** Look at those idiots busily prancing about... time to sleep. ... Didn't you know? Hares are nocturnal.
-- **Popołudniowe powitanie:** Last chance today to smoke a cig. Won't get the time later. It's best to keep the night air crisp, unless we're looking to summon the beasts really drenched in shadows.
-- **Wieczorne powitanie:** The moon waxes. Time to hop into another bloodbath... heh, how exciting. I wonder what wonderful streaks of blood I'll get to admire today.
-- **Rozmowa 1:** Only dense idiots compare us to the Rabbits of R Corp. We share the same roots but have grazed on different grass.
-- **Rozmowa 2:** ... Neither Mao nor Heishou can represent who I am; you will address me as Ryōshū, lord.
-- **Rozmowa 3:** The hares are dullards who know nothing about art, but I do like how they don't waste their breath on irrelevant details. Besides, no one chews me out as long as I follow orders.
-- **Rozmowa po synchronizacji 1:** The glyphs on this weapon aren't there just for show. They're first-rate Q Corp. seals. But it could never measure up to my sword. ... Nothing can.
-- **Rozmowa po synchronizacji 2:** A beast that shared a meal yesterday is leashed and gagged by a political foe today; the lord to whom I pledged my loyalty today becomes prey to be mauled tomorrow. But it's just another day for us.
-- **Bezczynność:** As the old saying goes, don't trust the beasts that are black of fur. Remember that, lord.
-- **Synchronizacja:** How does it feel, as the teeth of a beast you once trusted sink deep into your neck? Explain it slowly, and in detail. I won't rush.
-- **Wybór do składu:** You're late. But your wish is my command.
-- **Wejście na etap:** Time to hop.
-- **Wybór w walce:** Any more prey I should take care of?
-- **Rozpoczęcie ataku:** Mao branch of the Heishou Pack, ready to hop.
-- **Przełamanie wroga:** Hah. Don't die just yet.
-- **Przełamanie:** Tch, wait...
-- **Pokonanie wroga:** Hmph, worthless. Die.
-- **Własna śmierć:** Ah... dammit. That... was... fun.
-- **Udana próba:** Just killing time.
-- **Nieudana próba:** You're wasting the Heishou Pack's time on *this*?
-- **Zwycięstwo:** What a disappointing hunt. Spilled too much blood for this to be beautiful—we took too long... tsk.
-- **Zwycięstwo EX CLEAR:** Nice... Just look at how vibrant this place has become. Hope the next prey gives a good show, too.
-- **Porażka:** The hunter becomes the hunted... I don't hate a good paradox, but it is... unpleasant.
+- **Pozyskanie Tożsamości:** Wyznaczona pora jeszcze nie nadeszła… Tego L. P. mogę chyba spokojnie dopalić do końca.
+- **Poranne powitanie:** Matoły się krzątają, czyli pora na słodki sen. …Nie wiedziałeś? Zające z natury żyją nocą.
+- **Popołudniowe powitanie:** Jak nie zapalę o tej porze, potem nie będzie kiedy. Nocne powietrze lepiej mieć czyste, chyba że chce się zwabić bestie porządnie przesiąknięte cieniem.
+- **Wieczorne powitanie:** Księżyc się przechylił. Pora na skoki… Hm, nie mogę się doczekać. Ciekawe, jaka krwawa jatka będzie dziś.
+- **Rozmowa 1:** Z Królikami z R Corp. porównują nas tylko przygłuche prostaki. Korzenie może i mamy wspólne, ale już trawę skubiemy zupełnie inną.
+- **Rozmowa 2:** …Ani Mao, ani Heishou nie mogą być słowem, które mnie oznacza. Mów do mnie Ryōshū, panie.
+- **Rozmowa 3:** Nudne te zające, nie znają się na sztuce, ale podoba mi się, jak skracają rozmowę i nie mielą językiem po próżnicy. Byle trzymać się rozkazów, nikt się nie wtrąca w to, co robię.
+- **Rozmowa po synchronizacji 1:** Znaki wyryte na tej broni to nie zwykła ozdoba. To przednia robota z klątwą wiążącą Q Corp. …Ale do mojego miecza i tak się nie umywa. Z tym mieczem… nic się nie równa.
+- **Rozmowa po synchronizacji 2:** To nic niezwykłego. Bestia, która do wczoraj jadła z nami z jednej miski, dziś dostaje cugle od politycznego wroga, a pan, któremu do dziś byłam wierna, jutro staje się zwierzyną do rozszarpania.
+- **Bezczynność:** Panie. Od wieków mówi się, by nie ufać bestii o czarnym łbie. Zapamiętaj to.
+- **Synchronizacja:** Jak to jest, kiedy bestia, której ufałeś, przegryza ci gardło? Opowiadaj powoli. Nie będę poganiać.
+- **Wybór do składu:** Dopiero teraz wołasz? Rozkaz.
+- **Wejście na etap:** Pora na skoki.
+- **Wybór w walce:** Jest jeszcze jakaś zwierzyna do załatwienia?
+- **Rozpoczęcie ataku:** Heishou z Mao, gotowi do skoku.
+- **Przełamanie wroga:** Ha. Jeszcze nie umieraj.
+- **Przełamanie:** Tsk, poczekaj chwilę…
+- **Pokonanie wroga:** Hm, nic niewarte. Giń.
+- **Własna śmierć:** Ach… cholera. A tak… się świetnie bawiłam.
+- **Udana próba:** Na zabicie nudy wystarczy.
+- **Nieudana próba:** Na takie bzdury marnujesz czas Heishou?
+- **Zwycięstwo:** Marne polowanie. Przez to, że się niepotrzebnie wlekło, wszystko spłynęło krwią i nie zostało nic z piękna… Tsk.
+- **Zwycięstwo EX CLEAR:** Dobrze… Wyszło tętniące życiem, piękne miejsce. Oby następna zwierzyna też tak wyglądała.
+- **Porażka:** Sama upolowana… Nie mam nic przeciw paradoksom, ale nie jest to zbyt… przyjemne.
 
 ### 000 N Corp. E.G.O:: Pogarda, Bojaźń — Ryōshū
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Sprzęt E.G.O, N Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1585,7 +1572,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Sprzęt E.G.O, N Corp.                                                 |
 | Słowa kluczowe            | Krwawienie, Drżenie                                                   |
 | Data aktualizacji         | 20250911                                                              |
 
@@ -1867,33 +1853,33 @@ Gdy 1 Sojusznik przydzielony najwcześniej zostaje trafiona przez wroga, nakład
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Why don't you just die standing up? The freshness of your hideous gaze is... decaying by the second.
-- **Poranne powitanie:** Just the right amount of dust in the morning... perfect. Hm... those self-proclaimed "researchers" better not kick any more up with their fussing... I hope.
-- **Popołudniowe powitanie:** Sometimes, I think about the sun. The sun's light that gazes down upon all that is beneath its radiance with contempt. It's... discomforting.
-- **Wieczorne powitanie:** The "Hammers" of this Wing get so busy around this time of day. Off to one of their pointless evening exaltations, I suppose? And so soon after the mess the "Inquisitors" started...
-- **Rozmowa 1:** I.D.C. Don't involve me in that foolish rivalry between Nails and Hammers. I only care about what I get to cut with my sword; the rest of you can scram.
-- **Rozmowa 2:** Ah... Yi Sang. He's my only source of entertainment among the trifles. There's a certain tragic beauty to how someone can harbor so, so much anguish... before turning around and putting a bullet in his comrade's back. I suppose I'll help him out if I get the chance. He's got my permission to shoot me.
-- **Rozmowa 3:** Superpositioned Identities...? Interesting concept. I suppose those crawling sacks of flour dough in the company basement were the failed attempts, then. I thought it was an adequate endeavor toward creating abstract art, but... perhaps they're shooting higher. Maybe that'll get me to stick with this company for a little while.
-- **Rozmowa po synchronizacji 1:** The One Who Grips... Hah. So the thought process behind that name must be something like... how superiority comes naturally to the one who grips the hammer to sink in the nails? Not a terrible pun. Though, from my elevated perspective... they're all rotting cultists, Hammer or Nail.
-- **Rozmowa po synchronizacji 2:** Watch how the blackened spout from the squalid. This isn't just any entrails or blood... it's art, "The Contempt", created from our shared brush.
-- **Bezczynność:** If you're going to give this only a tepid gaze, I'd much rather you not make eye contact in the first place. But once you've looked... don't look away.
-- **Synchronizacja:** You squalid thing. Without my touch, that abominable form is unable to change, unable to be hidden. So... scatter.
-- **Wybór do składu:** Eyes. On. Me.
-- **Wejście na etap:** Don't go blind on me now.
-- **Wybór w walce:** Do you realize who you're talking to?
-- **Rozpoczęcie ataku:** There's no escaping the 'spiral'.
-- **Przełamanie wroga:** That gaze... how contemptuous.
-- **Przełamanie:** Ngh.
-- **Pokonanie wroga:** Did you think you could escape?
-- **Własna śmierć:** Hah... even the gaze that once embraced me... contemns me... How electrifying.
-- **Udana próba:** How incompetent... tsk.
-- **Nieudana próba:** That contemptuous gaze drawn toward me... I don't hate it.
-- **Zwycięstwo:** Now, that annoying director doesn't have any excuse to gripe to me about how I don't work. I couldn't care less about what the heads of N Corp. are after—just let me slice and dice along with him.
-- **Zwycięstwo EX CLEAR:** Be awed. Or be awestruck. This is the difference between the ordinary and the extraordinary. ... Hah. I shouldn't find satisfaction from being a part of a mere Wing. ... But I'll endure a little longer, to see what those experiments end up becoming.
-- **Porażka:** Pathetic... Didn't think I'd ever turn tail like a disgusting coward. I can... almost feel the irritating gaze coming from behind me. Tsk, dammit...
+- **Pozyskanie Tożsamości:** Lepiej umrzyj na stojąco. Świeżość tego twojego szpetnego spojrzenia… spada z każdą chwilą.
+- **Poranne powitanie:** Duszny świt… Stężenie kurzu w sam raz. Hm… Oby tylko te niedorobione indywidua, co się mienią badaczami, nie zagęściły go jeszcze tym swoim odprawianiem czarów.
+- **Popołudniowe powitanie:** Czasem tak sobie myślę. Słońce, które praży z samego czubka nieba. Że jego światło gardzi wszystkim, co pod nim. Paskudne… uczucie.
+- **Wieczorne powitanie:** Te tak zwane Młoty tego Skrzydła zawsze o tej porze mają urwanie głowy. Znowu poleźli na jakieś bezużyteczne wieczorne uwielbienie? A ledwie co ci jacyś Inkwizytorzy narobili bałaganu…
+- **Rozmowa 1:** N.I. Czemu mam się wtrącać w te wasze podziały na gwoździe i młoty? Obchodzi mnie tylko, co tnę swoim mieczem. Reszta won.
+- **Rozmowa 2:** Ach… Yi Sang. Jedyna rozrywka wśród tych płotek. Sam jeden ściska w objęciach wszelkie możliwe udręki, a w końcu pakuje kulę w plecy towarzysza. W tym jest piękno tragedii. Jak będzie okazja, trochę mu pomogę. Ech, niech strzela i do mnie.
+- **Rozmowa 3:** Tożsamości nakładane warstwami…? Ciekawa próba. Czyli to, co pełzało w podziemiach firmy jak ciasto, to nieudane egzemplarze. Myślałam, że to niezła sztuka abstrakcyjna, a oni szykują coś wybitniejszego… Warto będzie jeszcze trochę posiedzieć w tej firmie.
+- **Rozmowa po synchronizacji 1:** Dzierżąca… Ha, kto dzierży młot i wbija gwoździe, ten wyższy… Tak wykoncypowali ten tytuł? Jak na grę słów… niezła. Z mojej wysokości… i gwoździe, i młoty wyglądają tak samo: jak przegniłe sługusy.
+- **Rozmowa po synchronizacji 2:** Patrz, jak z plugawych tworów tryska czarniawa struga. To nie po prostu flaki i krew… to dzieło, które jego pędzel i mój wykreśliły razem. Wzgarda.
+- **Bezczynność:** Jeśli masz rzucić tylko marne spojrzenie, lepiej w ogóle tu nie zerkaj. A jeśli już raz spojrzałeś, to nie odwracaj wzroku.
+- **Synchronizacja:** Plugastwo. Bez mojej ręki nie umiesz ani zmienić, ani ukryć tej obrzydliwej gęby. Lepiej… rozprysnij się.
+- **Wybór do składu:** Spojrzenia. Na mnie.
+- **Wejście na etap:** Uważaj, żeby nie oślepnąć.
+- **Wybór w walce:** Wiesz, do kogo mówisz?
+- **Rozpoczęcie ataku:** Ze spirali nie ma ucieczki.
+- **Przełamanie wroga:** To spojrzenie… godne pogardy.
+- **Przełamanie:** Kh.
+- **Pokonanie wroga:** Myślałeś, że uciekniesz?
+- **Własna śmierć:** Hah… nawet spojrzenie… które mnie otulało… gardzi mną… Dreszczyk.
+- **Udana próba:** Nawet takiej rzeczy nie umieją… Tsk.
+- **Nieudana próba:** Nie mam nic przeciwko temu. Pogardliwemu spojrzeniu na mnie.
+- **Zwycięstwo:** Teraz ta nudna dyrektorka nie wytknie mi, że się obijam. Nie obchodzi mnie, za czym gonią szychy z N Corp. Byle tylko móc z nim ciąć i przeszywać.
+- **Zwycięstwo EX CLEAR:** Czujcie bojaźń. Albo przecierajcie oczy. Taka jest przepaść między zwyczajnym a niezwyczajnym. …Ha. Nie jestem kimś, kto spocznie na laurach w byle Skrzydle. Ale chcę jeszcze zobaczyć wyniki tych eksperymentów, więc może trochę wytrzymam.
+- **Porażka:** Żałosne… Że też przyjdzie mi tak szpetnie uciekać. Jakby do pleców przylepiało mi się… irytujące spojrzenie. Tsk. Cholera…
 
 ### 000 Wędrowny szermierz z Hongyuan — Ryōshū
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · H Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1905,7 +1891,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 30%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | H Corp.                                                               |
 | Słowa kluczowe            | Oddech, Rozerwanie                                                    |
 | Data aktualizacji         | 20251204                                                              |
 
@@ -2049,33 +2034,33 @@ Na początku walki 1 Sojusznik przydzielony najwcześniej zyskuje 1 Tarczy za ka
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** What else remains for me to cut down when I have already failed the one I was meant to protect? Do *you* know? ... Right, I didn't think so.
-- **Poranne powitanie:** B.O.D.Y... But One Day a Year. A single day is all that it takes for things to fall and scatter—be it the glory of bygone days, or the prospective candidacy of Family Hierarch. That's why mornings work best when they don't linger. Holding my gaze on what I know will be a fleeting nothingness... it turns my stomach.
-- **Popołudniowe powitanie:** I'll live with a sword in hand, fighting in the service of others... to the last of my days. And every time that false light of Hongyuan's sky ceiling flickers on and off... I'll be reminded of that guard duty I failed.
-- **Wieczorne powitanie:** Who will I be working for tonight? The coin doesn't matter. ... Best if it's some fool thirsting for ambition enough to brush Daguanyuan's walls. Sharing a target makes things simpler.
-- **Rozmowa 1:** Songs praising the new Family Hierarch are already making rounds in Hongyuan's market squares. Laughable... If only they were there to see how violently my lord's throat was torn open.
-- **Rozmowa 2:** Even a drifting blade knows to repay a favor. That... I don't forget. Unlike the rest... of my memories.
-- **Rozmowa 3:** Candidates of the Shi and Wang Families... Pawns with no real reach to get me closer to the Hierarch. If I want to dig further... the Xue Family is the door to knock on.
-- **Rozmowa po synchronizacji 1:** Restructuring Day... My fool of a lord used to say he wanted to reform it. For someone from Daguanyuan, he was... radical. Progressive. This newly-ascended idiot doesn't seem to share that outlook at all... Makes me wonder what the lord I laid in the ground would make of this farce.
-- **Rozmowa po synchronizacji 2:** So they thought throwing numbers would do me in... Rats this time, huh? Hah... bring it on. Good to know my name makes those cowards hiding behind the Heishou rattle.
-- **Bezczynność:** I buried the flower that had wilted... But once I'm dead, there will be no one left... to bury me.
-- **Synchronizacja:** I drift aimlessly with no lord to serve, yet still they insist on standing in my way... Hah. No doubt Daguanyuan knows it's the body in the grave that guides the tip of my spear.
-- **Wybór do składu:** Walk with me for a while. Where are you headed?
-- **Wejście na etap:** Our paths align. I'll lend you a hand.
-- **Wybór w walce:** Straying from my back isn't a smart choice.
-- **Rozpoczęcie ataku:** Gladly.
-- **Przełamanie wroga:** Storm them without mercy...
-- **Przełamanie:** …Ha.
-- **Pokonanie wroga:** Scatter, never again to be found.
-- **Własna śmierć:** My only regret... is that I die without avenging... that foolish lord of mine.
-- **Udana próba:** Only doing what I was paid for.
-- **Nieudana próba:** ... Don't make me do anything that doesn't involve using a spear.
-- **Zwycięstwo:** You don't look pleased... I know. It's not an outcome worth praising. ... I won't take your coin. In return, stand with me when the day comes—the day I cut off that usurper's head in Daguanyuan.
-- **Zwycięstwo EX CLEAR:** Keep me in your employ. I might look like a crackpot among Hongyuan's many blades, but soon you'll see I'm leagues above even the Heishou. And by the time you realize that... the objective will have been accomplished—yours and mine.
-- **Porażka:** Looks like... my spear's lost its bite. Makes sense I failed him that day too... Hah. Be seeing you soon, my foolish lord.
+- **Pozyskanie Tożsamości:** Nie obroniłam tego, kogo miałam bronić. Co mam teraz ciąć? Wiesz może? …Tak myślałam. Nie liczyłam na wiele.
+- **Poranne powitanie:** J. R. …Jednego ranka, jednego ranka wszystko się rozsypuje. I świetlana przeszłość, i obiecujący kandydat na głowę rodu. Więc im szybciej minie ranek, tym lepiej. Patrzeć na coś, o czym wiem, że marnie przeminie… mdli mnie.
+- **Popołudniowe powitanie:** Pewnie do końca swoich dni… będę trzymać miecz dla innych, aż zginę. Za każdym razem, gdy to fałszywe światło pod sufitem Hongyuan gaśnie i zapala się na nowo… wspominając ochronę, którą zawaliłam.
+- **Wieczorne powitanie:** Dla kogo dziś w nocy przyjdzie mi pracować? Zapłata się nie liczy. …Byle to był ktoś tak spragniony władzy, że sięgnie aż do Daguanyuan. Łatwiej, gdy patrzy się w tę samą stronę.
+- **Rozmowa 1:** Pieśni na cześć nowej głowy rodu już krążą po targowiskach Hongyuan. Śmiechu warte… Tak spokojnie wyglądała? Bo ja wiem… Kiedy podrzynała gardło mojemu panu, wyglądała dość drapieżnie.
+- **Rozmowa 2:** Nawet wędrowny szermierz zna wdzięczność. I… o niej nie zapomina. W przeciwieństwie… do innych wspomnień.
+- **Rozmowa 3:** Kandydaci rodu Shi i rodu Wang… Przez tych pionków do głowy rodu się nie dobiorę. Żeby kopać głębiej… trzeba chyba zapukać do drzwi rodu Xue.
+- **Rozmowa po synchronizacji 1:** Dzień Przebudowy… Mój głupi pan mówił chyba, że jak zostanie głową rodu, chciałby go zmienić. Jak na kogoś z Daguanyuan… był awangardowy. Postępowy. Ta, co teraz siadła na stołku, chyba tak nie myśli… Ciekawe, co sądzi o tym ten, którego pochowałam, tam pod ziemią.
+- **Rozmowa po synchronizacji 2:** Myśleli, że jak będzie ich więcej, to mnie załatwią… Wypuścili Zi. Ha… Chętnie się z nimi zmierzę. Skoro ci, co używają Heishou, poznali moje imię, to dobry znak.
+- **Bezczynność:** Pochowałam kwiat, który przekwitł… ale kiedy ja umrę, nie będzie nikogo… kto mnie pochowa.
+- **Synchronizacja:** Chodzę bez celu, nie mając komu służyć, a tylu chce mnie zatrzymać… Hm. Widać w Daguanyuan też wiedzą, że to umarły kieruje grotem mojej włóczni.
+- **Wybór do składu:** Przejdziesz się ze mną kawałek? Dokąd zmierzasz?
+- **Wejście na etap:** Skoro mamy wspólną drogę, pomogę.
+- **Wybór w walce:** Wychodzenie zza moich pleców to niezbyt mądry wybór.
+- **Rozpoczęcie ataku:** Z przyjemnością.
+- **Przełamanie wroga:** Natrę bez litości…
+- **Przełamanie:** …Haa.
+- **Pokonanie wroga:** Rozprysną się i przepadną.
+- **Własna śmierć:** Żałuję tylko… że umieram, nie pomściwszy… mojego głupiego pana.
+- **Udana próba:** Zrobiłam tyle, ile mi zapłacono.
+- **Nieudana próba:** …Dawaj mi tylko robotę z włócznią.
+- **Zwycięstwo:** Nie wyglądasz na zadowolonego… Wiem. Wynik nie jest zbyt dobry. …Pieniędzy nie wezmę. W zamian pomóż mi, kiedy nadejdzie ten dzień. Dzień, w którym zetnę łeb tamtej z Daguanyuan.
+- **Zwycięstwo EX CLEAR:** Zatrudniaj mnie dalej. Pośród wielu błędnych rycerzy Hongyuan mogę wydawać się dziwaczką. Ale potem przekonasz się, że jestem lepsza nawet od Heishou. A wtedy… nasze cele, twój i mój, będą już osiągnięte.
+- **Porażka:** Widać… moja włócznia się stępiła. To dlatego wtedy też nie zdołałam go obronić… Ha. Niedługo się zobaczymy, mój głupi panie.
 
 ### 000 Lobotomy E.G.O:: Ulotna Woń i Samotność — Ryōshū
-Walpurgisnacht - VIII
+Walpurgisnacht - VIII · Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2087,7 +2072,6 @@ Walpurgisnacht - VIII
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp.                        |
 | Słowa kluczowe            | Zatonięcie, Drżenie                                                   |
 | Data aktualizacji         | 20260305                                                              |
 
@@ -2296,7 +2280,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga Umiejętnością nakład
 - **Porażka:** Heh. So this is the day I finally get to see that Dusk Ordeal... with my own eyes. ... This unpleasant feeling... It's starting again. Time is being rewound once more...
 
 ### 000 Ostrze Domu Pająków — Ryōshū
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom Pająków
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2308,7 +2292,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom Pająków                |
 | Słowa kluczowe            | Oparzenie, Krwawienie, Oddech                                         |
 | Data aktualizacji         | 20260514                                                              |
 
@@ -2700,7 +2683,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej użyje podstawowej Umiejętności, zy
 - **Porażka:** It's... not... over yet. Soon... soon, I'll become the bottomless well *just* like you wished in your deepest desires—the abyss where everything and anything can be ground beyond the veil of oblivion. And when I do, you'll be the first in line to be cast into me, all of you in the House of Spiders... Yes, you, the rejects of your own homes... Your own families want nothing more than to forget about you... Haha... Hahaha...
 
 ### 000 Haute Couture:: Dział obuwia Le Noir — Ryōshū
-Season 8: Punctum
+Season 8: Punctum · Le Noir, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2712,7 +2695,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20260917                                                              |
 

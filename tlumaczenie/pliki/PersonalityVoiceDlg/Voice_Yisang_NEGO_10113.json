@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10113_1].dlg": {
+      "pl": "…Ojej.",
+      "kr_sha256": "1ffafe2e3e0b73b1a4fe351e5a9370c76c6dbb440cf4adf21119128b44070a06",
+      "en_sha256": "cef3928f35425675a780289885db86bb0d44bb09eed95edff272fcd6f1c28bc3"
+    },
     "dataList[id=battle_clear_10113_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10113_1].dlg": {
+      "pl": "Hm, to wystarczy. Zamierzony cel zdaje się osiągnięty. W drodze powrotnej nie będzie tłoku, wygodnie będzie. Nie sądzi pan?",
+      "kr_sha256": "e0a20ba3189d53f60b6c12afbd7cef057dec61d3b35e939e7ee582b8ad4f9cf8",
+      "en_sha256": "ab847d763187df0a075ac6e7340cf83deb00596932b4c080c0266d3eb9e9aa50"
     },
     "dataList[id=battle_clear_ex_10113_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10113_1].dlg": {
+      "pl": "W ustach czuję słony smak… Ach, to krew towarzysza, który się rozprysnął. Hm… a więc taki ma smak.",
+      "kr_sha256": "e0530f20080f77317004cb13e103bdf3e24a8b7664e28467370dfd2c499e1595",
+      "en_sha256": "5a0fbbb31a0d4a9ee73c5c389b2fe721e543a041d4d2af87fff8e194cb9c61b7"
+    },
     "dataList[id=battle_dead_10113_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10113_1].dlg": {
+      "pl": "Serce, które pragnęło śmierci… nareszcie znalazło nóż?",
+      "kr_sha256": "4a609e0929409d091e992a86788abffbf5ed0fe9d70d09b28f8436adb1107c2f",
+      "en_sha256": "c31ce7fdb015954ec91088270ec36da39f5cb7cf96807aff58101facfc5fae68"
     },
     "dataList[id=battle_defeat_10113_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10113_1].dlg": {
+      "pl": "Tsk… Trzeba szybko uciekać. Hm, w sam raz przybyli ci, którzy osłonią odwrót. Proszę, za mną!",
+      "kr_sha256": "d91c3b6df7e3420226a9a40d431d3269f879496df5bada7a53664bfc0d3a81f9",
+      "en_sha256": "b760243ce675b6ce2d132fef2b71d8f59397e5bd7f5738318931a3cda286665c"
+    },
     "dataList[id=battle_endcommand_10113_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10113_1].dlg": {
+      "pl": "Przeszyć i rozproszyć.",
+      "kr_sha256": "7bb68c53a5c1a674888b22ebd95b6beb072578eca4cc06a9296cc35d72cdc652",
+      "en_sha256": "fc9f2c538d113144dc5f80954c93287bc06eed2b7b656787321bc297fcc71402"
     },
     "dataList[id=battle_enemy_break_10113_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10113_1].dlg": {
+      "pl": "Niech będzie z ciebie sito-",
+      "kr_sha256": "462288fe181f37256f2570caa1ea4ba3c50d719e946715c54694865779b42cc3",
+      "en_sha256": "fedd5009670f4142e1973682df6423d846471872f35e178922d3eff3bbee0452"
+    },
     "dataList[id=battle_kill_10113_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10113_1].dlg": {
+      "pl": "Zapadasz wreszcie w głęboki sen?",
+      "kr_sha256": "99e107b6c28c1bca350d37c4aed3426b7307965166a1b89fd28157789236f778",
+      "en_sha256": "cb054c3a6fba7c8222b4a39a49a10c2f143a63d59735e5e9109e7895af31c5eb"
     },
     "dataList[id=battle_select_10113_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10113_1].dlg": {
+      "pl": "He, he… Hm, proszę zapomnieć o tym śmiechu. Cóż za sprawa?",
+      "kr_sha256": "79200e4706914b238204e5d8ba87e656d3250e549a3ff4c97a20d6f1f106dd2f",
+      "en_sha256": "6f0ea3727c5c76e796eb7755adb9b702b76123c7861746791b282295b0fd4aaa"
+    },
     "dataList[id=battleentry_10113_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10113_1].dlg": {
+      "pl": "Przejdzie ich dreszcz.",
+      "kr_sha256": "3b940c1ad6a578d9c6c50d01367a2bf0b0b32d55255119c41a0bdf7ab58ebf5e",
+      "en_sha256": "db01cc368c4009497ae8f71a48857a9266feffe95a7ef70793f26574d5c0d6c7"
     },
     "dataList[id=choice_fail_n_10113_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10113_1].dlg": {
+      "pl": "…Ściśle biorąc, to nie moja dziedzina.",
+      "kr_sha256": "69a06acf6da7c723fa995880ac120d0d2b52f8b9ca840d0cc8b73444cf8f9616",
+      "en_sha256": "e8ea22aac64850c4177465720bd8856433272b5bcbaa8583c991434f63a1c49a"
+    },
     "dataList[id=choice_success_p_10113_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10113_2].dlg": {
+      "pl": "Proszę spojrzeć, czyż nie poszło tak, jak zaplanowałem?",
+      "kr_sha256": "44a6a243217d9df5545806517ea4f55889a935fff58bc4904d2f9af1c3f44952",
+      "en_sha256": "85057690266cd4db5c0b06245e2e246c5a3c7d5b36caf632d28d2340a0aead8c"
     },
     "dataList[id=formation_10113_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10113_1].dlg": {
+      "pl": "Mam zajęcie.",
+      "kr_sha256": "274b4897ecfd27a844563e7bd62d547c92742c390afcfd7d45293ac4cbe01236",
+      "en_sha256": "7add39aa4a5161bc86ee0431977c9e4fc42e00fc6388b40334727d84fdaca6be"
+    },
     "dataList[id=gacksung_10113_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10113_1].dlg": {
+      "pl": "Wyruszamy na misję? Ilu towarzyszy idzie z nami?\nHm, pytam, bo muszę policzyć kule.",
+      "kr_sha256": "2d3f33c005ba424a82d73c363b1cff84fb42940f3f2033f51b755f9449443aff",
+      "en_sha256": "f1ba32aefd806c50875300f55557577179d65a0075f5162b3ea627298bf09f36"
     },
     "dataList[id=get_10113_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10113_1].dlg": {
+      "pl": "Wytykają palcami łachmany zbroczone krwią druhów? Głupcy. Najwyższą tragedię na tej ziemi tylko ja jeden mogę odczuć do głębi.",
+      "kr_sha256": "4b3312643d7b7d77cd2e03784e74ead7edadf0619dcec2c40f376ccfaecb8481",
+      "en_sha256": "5bb7cd43672bd9e6453bf872af87ebf13d237f00533867212086ed3663be7760"
+    },
     "dataList[id=lobby_morning_10113_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10113_1].dlg": {
+      "pl": "Światło wschodzącego słońca nieco mnie kłuje. Wolę księżyc. Odbite, przygaszone światło pasuje do mnie. Czyż nie licuje ze mną, który strzela, przeszywając towarzyszy?",
+      "kr_sha256": "baf54b8c3e59be0111fe174f2d079d47e4c4ceaffa3a275c419fa55be4322f91",
+      "en_sha256": "580530459e2f398d6fec5a474c3f0326d0918c1ef5fe8322541c4c2c27474a4c"
     },
     "dataList[id=lobby_night_10113_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10113_1].dlg": {
+      "pl": "…Przyłapano mnie? Proszę udać, że pan nic nie widział. Pani dyrektor nie pozwala mi badać E.G.O, więc pod osłoną nocy chciałem choć przejrzeć materiały.",
+      "kr_sha256": "40c5d00abd807d82d55baa235c4ef0d70b37f0905500ee386cea27188701c06b",
+      "en_sha256": "11e299939b53fa499293d42705ceb1bcdbe5c7d4cf24ddfdb292fe6d34268e6b"
+    },
     "dataList[id=lobby_noon_10113_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10113_1].dlg": {
+      "pl": "Obiadów nie jadam. Opuszczenie jednego niewiele mi szkodzi, a przylgnęła do mnie lepka woń krwi, dość odrażająca.",
+      "kr_sha256": "26c013b135ed5cc2e3fa46c08cf64fd41570800b26a25babd14074679665ce2d",
+      "en_sha256": "341d15305fcc1c9fedb363c616f854564198af853f95b2487466d8783525770b"
     },
     "dataList[id=neglect_10113_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10113_1].dlg": {
+      "pl": "Wyjmuję medalion, lecz za nic nie chcę go otworzyć. Druh mi mówił. Za późno, za późno…",
+      "kr_sha256": "201f2035852cfcf14746413ae3e95c69209181db0ad2c428c5bf51cdfcc64532",
+      "en_sha256": "dfef33ad0ad6e532a29d2b99fa5728c70ce079492f4cc74926d70156c429e8dc"
+    },
     "dataList[id=smalltalk_10113_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10113_1].dlg": {
+      "pl": "Haa… Pyta pan o dawne bóle? Nie chciałem ich wspominać, więc pamięć się rozpierzchła. Hm, wszyscy moi druhowie prócz jednego odwrócili się… a ja z N Corp., które docenia technikę zdolną pomieścić moją wartość, wyniosłem to Nowe Koło Dziewięciu.\n…Coś tu jest nie tak?",
+      "kr_sha256": "909cf03e5fb9b9d80fefdf33f03db732b3dbabe98a6ae61ba50d7a836d968d6c",
+      "en_sha256": "891eee49beff3bb56d08ba998d649c49b9ec37bed9805ba28ccfeb83b94125cf"
     },
     "dataList[id=smalltalk_10113_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10113_2].dlg": {
+      "pl": "To E.G.O po prostu nadała mi pani dyrektor. Wyboru nie miałem. Czy pan sądzi, że z ochotą przyjąłem strzelanie przez ciała towarzyszy?\n…Tak to wyglądało? W takim razie to… Korozja, zapewne.",
+      "kr_sha256": "1277150e34595e5880c166ad63df8fba84712e6353c6f9030e375405eddd0cdc",
+      "en_sha256": "490133e6ebdbbc9173fc39835db8b12c23a7a6d3889cd5cfe5bfbe4fac900fa2"
+    },
     "dataList[id=smalltalk_10113_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10113_3].dlg": {
+      "pl": "Nie ma co żałować umierających. …Kiedy znajdziemy, i tak …\nMój druh i ja trudzimy się dla tego, więc wkrótce i towarzysze, których przeszyłem…",
+      "kr_sha256": "92ec09e559456e55e6dcf76881980d0d997e8e7787a23867fbb484287186f0ef",
+      "en_sha256": "4bb2ddbd69830536cd63147bfca768ac46cd73d99c013ca8e09bd9b1e612b25e"
     },
     "dataList[id=smalltalk_10113_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10113_4].dlg": {
+      "pl": "Czarne odłamki krwi rozpękną się z brzękiem. Kula, co przeszyła, rozdzieli się na wiele i wgryzie we wszystkich. Tak ofiara towarzyszy nabrała wartości, nie… dziś już nie pamiętam nawet, czy od początku byli towarzyszami!",
+      "kr_sha256": "f3271dadc93e856d12025d47cf3ac868d6f32364668bcc622f3deda0f55a8b17",
+      "en_sha256": "fdead2255ac3f095824bf2420f3b1d58e0dce051fca8adf55f9804a1b68f8826"
+    },
     "dataList[id=smalltalk_10113_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10113_5].dlg": {
+      "pl": "Ta broń czy te łachmany… szepczą do mnie bez ustanku. Nie celuj we wrogów, celuj w tych, którzy pamiętają miłość. Zniszcz to, strzelaj, strze…\n…Na czym to ja skończyłem?",
+      "kr_sha256": "245c092f0a1dccd5f223c789e2285133b3a349f07c0ba771d4be8700f0193ad6",
+      "en_sha256": "78f1fac7d55aec0b37ab356761d19e6b16ae5f3166e39deae93849786d68ddd9"
     }
   }
 }

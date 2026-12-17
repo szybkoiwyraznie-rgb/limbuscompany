@@ -1,0 +1,259 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Cicho tu, co?",
+      "kr_sha256": "db970c8f2aba9688783efb4e677e772a2ebf1efa8627dfc01433f796e8faa551",
+      "en_sha256": "958629330d9a2d783d5b596da758b5dd598c89a832a9f3841a6c22a8d0de2560"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ani mnie, ani swojego Ojca, ani rodziny. Ani tej naszej opowieści…",
+      "kr_sha256": "1fe21029aa4f6b1376cd59d13062ea938aa39fcea253d95569ee1a81ef7b6888",
+      "en_sha256": "5c5193a37ecb12264f0b3f42f139a9d14981a6a29eefdadefabb55a564de7194"
+    },
+    "dataList[id=11].content": {
+      "pl": "Wiem.",
+      "kr_sha256": "4167bd50bea30dc931bd2a3cac3a7f3498d488493e0a3a582aff497aac71c39e",
+      "en_sha256": "45b3c6001b6b95569b2e2ca0584b2d5e169321859dc5f75c93acf53f1400cac1"
+    },
+    "dataList[id=12].content": {
+      "pl": "Potem… zaprowadzę cię tam, gdzie zamieszkasz.",
+      "kr_sha256": "05011fa7efd4bf0af02a47c231640f475239f7a784c5af547aedccfb61449376",
+      "en_sha256": "334f0981701f5d5c1b8a7a3178bf785e174a35dffa28f677d2e80e63ab6d2833"
+    },
+    "dataList[id=13].content": {
+      "pl": "Niedaleko stąd wypatrzyłam opuszczoną latarnię morską. Nikt tam nie zajrzy.",
+      "kr_sha256": "fcf3ae1f9152e8de5b68a0b9581d6de3421105a2ebb0d3da2d2b31366c5be194",
+      "en_sha256": "e936c5ce1d2ce8b8365bd22fb51864dd777cd2b5d13fd792fb7f2b3e313a0ed0"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Dobrze.",
+      "kr_sha256": "bf95067d41a3bf9bcfa7375816ef3b0b91fb0bb46cf8696e23866f0e96b33e71",
+      "en_sha256": "118272bcc047f87ef5fd410c01b9d32dde3873a8199a7bf7697797ce90b42f30"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tylko tyle?",
+      "kr_sha256": "deda7ef754cd1bcb976ff67b5d7426ad587653d43183bf4b5ee90d189295e6b9",
+      "en_sha256": "cd5f5b70139eae7709dbc30b922eabe8e0e84449af88d06f137e16dc4ae9db39"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jak zamierzasz… dalej żyć?",
+      "kr_sha256": "d4fb16c037c9f37d61fc3037bb0ea183d4301fdcc424a8a8fecd3bb84f4cf4a2",
+      "en_sha256": "80ef8033424ce3fb3823fb9fc59cd34b4b6a83da0f3fef93e6e7a493a27ad729"
+    },
+    "dataList[id=17].content": {
+      "pl": "Kto wie.",
+      "kr_sha256": "9cec0c55c78dce9e793399d05cc9af2b633649eb302c02982ea7f62085900f36",
+      "en_sha256": "810d7c3ca6aa6411102588f8636833035138a35f32f5e7b2df96d2ab2dc4d660"
+    },
+    "dataList[id=18].content": {
+      "pl": "Czy to ma jakieś znaczenie dla mnie, skoro straciłam wszystko i wszystko zapomnę?",
+      "kr_sha256": "942ddfba1cebf234a5bc569d4f84a62ca790f7ec5802ca152e6b2752aa60ea10",
+      "en_sha256": "3101d044640486f4b6025c450d869df766acfba424bcdd0d14a8dc7a5eb2419e"
+    },
+    "dataList[id=19].content": {
+      "pl": "Lepiej zadaj to pytanie mnie, kiedy już zasnę.",
+      "kr_sha256": "5ff45fe7a4851bb86bd19e14121ec8ca9f45bd8d7f73ae26e3c6ab83eba2a8c7",
+      "en_sha256": "b45813f175f78ae7acdfe3e16c4c3fcdb72312f520aaec4861ba25e90927d989"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ale wcale nie jest tu tak spokojnie. Nawet teraz nas obserwują.",
+      "kr_sha256": "0c26aca1f1009f50c78cc9326da67d4644b67aa3032d31e17f62e5aae471d9a2",
+      "en_sha256": "052057b97dc9560ea9d1f17fc320808f0195041a2bb889bf48155c88ddb0ab16"
+    },
+    "dataList[id=20].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=21].content": {
+      "pl": "Kiedy napiję się z rzeki…",
+      "kr_sha256": "b5780cf39d843a0e99e79d1e0ab6b25869694c5777d0b2f8e0414a728b8c6ef9",
+      "en_sha256": "40bb43f4069f1b14120ab0ab3822c738df5571b848b4a706a72e001c7824975c"
+    },
+    "dataList[id=22].content": {
+      "pl": "…odejdź.",
+      "kr_sha256": "a9d39c7d00c825fe4ab7a59067410f1631d8bdd131c04289637526f77a34b705",
+      "en_sha256": "baa00d6b4326f9e09f67a46cea90536367ed67fa828bd735dfe3f60fff9b108b"
+    },
+    "dataList[id=23].content": {
+      "pl": "Dziękuję, Bari.",
+      "kr_sha256": "8f6156bcf962209301d258b96da5aa47f74b7de043b934aa0a6f65382920f8d0",
+      "en_sha256": "01cc3ac54a98d7afce2275dedb6ec414d46bb9952c666fd9063f211ffdd46295"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ale rzeka pozwoliła tylko na chwilę zapomnieć o instynkcie Krwiopijcy. Nie wymazała go na zawsze.",
+      "kr_sha256": "1472ea9636c9fdb9179632d73d17f0d4582d891323621cbf65733757c11ab950",
+      "en_sha256": "b7d512348440d246f24a575b105f77c5bf4d07ce4af10fb5ad8f969e3ff163fc"
+    },
+    "dataList[id=25].content": {
+      "pl": "Bo… nie ma sposobu, by na zawsze pozbyć się własnej natury.",
+      "kr_sha256": "196b486e8fddff4cbafe72f4db6af0f612a722efc191bbefc652060a9fc0b63e",
+      "en_sha256": "5b416d1cbcf3c70b04864dc4220185d36d0765cf912bcbd98a7a5ed1bc1699fe"
+    },
+    "dataList[id=26].content": {
+      "pl": "Dzięki Rosynantowi Ojca… mogłam ukryć wszystko, co czyni mnie Krwiopijcą, ale…",
+      "kr_sha256": "0415b064536a3614688cd40afc4705ca1925b4773aab3016f21a250ce5e895f3",
+      "en_sha256": "cc8a4bde0e912d6fc7fa1343bf0a90236bb3fb6c1e12f79617e47f89d6cc5cea"
+    },
+    "dataList[id=27].content": {
+      "pl": "…śniłam tylko niedorzeczny sen.",
+      "kr_sha256": "771398bd6739e3303548b116d30cf06c83b572816a444dba3eb602e53c602fa5",
+      "en_sha256": "68e6ea8888e55df50470c14610f19a0d8087d17bb94269c2fe4e714acd3aa16c"
+    },
+    "dataList[id=28].content": {
+      "pl": "Teraz się obudziłam. Bosa.",
+      "kr_sha256": "69eea863a79b18979c3f5421f78c791838801cb466622b0dfd002071eed6ec9e",
+      "en_sha256": "b518530e5cab5deb29165c230c1ec40d69775c57e9631a58fe4dd904beba11d1"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tak, i w ten sposób… La Manchaland…",
+      "kr_sha256": "0860d3e32436f674675970723fa3cbf96d7324dd7054510eb7e5c51d5e7e3add",
+      "en_sha256": "954c19c2e921d9d7bac586a5cb1e4676aba6fe68cbfdd20364db04a435186748"
+    },
+    "dataList[id=2].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=30].content": {
+      "pl": "…znów… otworzył bramy…",
+      "kr_sha256": "32ca2123b56e440e0cf6ceceff295e8acb05be672c445283647f0ba6cc302d86",
+      "en_sha256": "165329a756f7f6aa0cb645cb839d30ae62f6e7a07f30f0abd519789e62737a8f"
+    },
+    "dataList[id=33].content": {
+      "pl": "Co się tu wydarzyło?",
+      "kr_sha256": "1acb858927058aecd2896ec7c148716ea336af944b625c29094bfeb01246b9e6",
+      "en_sha256": "4161bec1ff4100ae4cb58db686aeecba55f4842d77a0470ecea117fbd907886b"
+    },
+    "dataList[id=34].content": {
+      "pl": "Historia stara jak świat.",
+      "kr_sha256": "54378faf78f7d15a9b3b10babed257968f217cde2059b8bb5768332dbf51c033",
+      "en_sha256": "da3a46f9b0e267ced0c6ad8cbacd505ddb8b8bedd10de4d08ac42c5de995aac1"
+    },
+    "dataList[id=35].content": {
+      "pl": "Oni nie wybaczyli mnie… a ja nie umiałem wybaczyć im.",
+      "kr_sha256": "0a0820826bfbc3213ee1774ff053758a1ad924fda36b8e5422a4e36d08a8a52e",
+      "en_sha256": "a49d3910b0de6dc2671e44294712a63a99f75b157e62f1b58dcbe2ec572e6f60"
+    },
+    "dataList[id=36].content": {
+      "pl": "Niech Ojciec otworzy bramy…",
+      "kr_sha256": "a7ed77a37f031f6c7929e37264ac465c792c44fd3516dac621658d3416291c93",
+      "en_sha256": "191111d0fce1204f95f9b8ce4414d815b07bb4744504cba7416592d1bb7a1c23"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ojcze… Don Quixote… błagam! Niech Ojciec się nad nami zlituje! Wybacz nam!",
+      "kr_sha256": "600cbeddc5f025509f144bf8fe481ed03f78bf40312f31c9b0f1daf703687fbc",
+      "en_sha256": "d332d8584ddc472a000ee118ecb0af801845df35348c88ba8098242d0a56d52e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Wciąż… nie podzielacie… mojej woli…",
+      "kr_sha256": "46c3573529e537678c873e572205de4fd998fc49be24898182674222b939fac1",
+      "en_sha256": "bbc8663c4d43ba1bf409ef267cd6a9798ce02a4b23c8f00de9a7d896ec8260b3"
+    },
+    "dataList[id=39].content": {
+      "pl": "Wciąż… nie rozumiecie… że La Manchalandu… nie wolno… znów otworzyć…",
+      "kr_sha256": "8fe4892264ce70b09fdb1dd6aea2cec1ad9ada0e6c2b91ac1bf45899aa47987b",
+      "en_sha256": "886c08825d9a27d1e25425958b84da440e6b63ec3c55ba4a5b043d3eafaee9df"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wojna ludzi z Krwiopijcami to pewnie nie koniec.",
+      "kr_sha256": "ccaefe0d1ba7c45e91abf6fc4331c93dffce3ee12e4372da03f71550940d1984",
+      "en_sha256": "d26ef150bc1063bb50314b3fe4850f4cb137ee25b0cafab29732bb9cdd1e8e0a"
+    },
+    "dataList[id=40].content": {
+      "pl": "W… w takim razie… n… nie ma wyjścia…",
+      "kr_sha256": "077451b060326d969ff2b2a564c6eb9ea278b6872393eed7964a23eb066e4462",
+      "en_sha256": "64b276a79eb86f2de4abd3f783631a4264ed833d291a7a42ab106348e3f42f2f"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ja… ja… chcę być szczęśliwa…",
+      "kr_sha256": "80b829e405b34bb4eaca386657a322f0dcff6db810a5ecaea054db0b37bf3c28",
+      "en_sha256": "4b2429b34914529f9f138410258fccab6238df0aed258ce2a7589090de869314"
+    },
+    "dataList[id=42].content": {
+      "pl": "Teraz… twoja kolej, Proboszczu.",
+      "kr_sha256": "de725315fac015755bc86635121c53244a19be95506bbb06f50506ea0285b297",
+      "en_sha256": "85cdb069d8778ad5acf8f289be68f4db8bd5a46ee786b7265bc9158cd507e2ae"
+    },
+    "dataList[id=43].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ojcze… nigdy nam tego nie wybaczaj…",
+      "kr_sha256": "532a518dc37f0cfce39163bad022962cecfa1a942b48c7f7785f96d6c69126ba",
+      "en_sha256": "ea35b86c474a4aadc3c48d480115c0fc05d276ac18c0263a9bf7e6518c011bb9"
+    },
+    "dataList[id=45].content": {
+      "pl": "I błagam… błagam…",
+      "kr_sha256": "556a5955ea4c3f39f680da944ebb8ab0f758765ebeb9f438b8acb70727fae172",
+      "en_sha256": "7beec9354af729cf6c48306205c797d19f6b3b674190d2d240345c1992a097dd"
+    },
+    "dataList[id=46].content": {
+      "pl": "No już… wbijaj!!!!",
+      "kr_sha256": "888d52a4ed933436289923d27e81b739abb56e3c0f229cac63582e48dd20f0d1",
+      "en_sha256": "bb877dee226a8f4757a64194e683bda0b775712e565857f85431c9bf0433e8a5"
+    },
+    "dataList[id=47].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=48].content": {
+      "pl": "A… a…",
+      "kr_sha256": "edbfdbb3b1f23d75b5107cc9134803839311f2067a4dd00dadfe5fb2efbb6dbc",
+      "en_sha256": "7720aad9aa4132d4dd715bb631c4b57d0f3f1adfb7f63a1c01255615b9e9a218"
+    },
+    "dataList[id=49].content": {
+      "pl": "Wybacz… wybacz nam…",
+      "kr_sha256": "7276aa16261af4e6d829aa518527eac50a14acb8ddc8cdc0a0fb979c432ee190",
+      "en_sha256": "44af8ca61c153edc2dfdd970fef4cf7a1453f54debe58b249e115f50c02500e6"
+    },
+    "dataList[id=4].content": {
+      "pl": "Widzę to. Niedługo czeka nas też wojna z tamtymi mgławicami za Peryferiami.",
+      "kr_sha256": "b0e7c726539c7db8384ead9469269a24e69eb581bf13c827c5230c1dbc6a725d",
+      "en_sha256": "6f47a2bbaaf01049c017d4eb6d8817c47e1d6f1895706a5308dcaa99bfd766a4"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nie, ratunku…",
+      "kr_sha256": "adb5963d44dd3c2a339380a9e74ef85556d759b0aad9bee5575a926c640601a2",
+      "en_sha256": "53c8e7a08197ced03e75345d597e7d805351fcfa1db3599e9a0a7e1d2ea1ec63"
+    },
+    "dataList[id=51].content": {
+      "pl": "A jeśli nie…",
+      "kr_sha256": "281457f472ac256bec0e88a8d30dc9b46f39d1cf6fe1be67c102c353ec42c1a1",
+      "en_sha256": "fde8c3995bc1daec2d8a3f848bc33a2c493a45b7a32eadcc125f31d2886e0ac5"
+    },
+    "dataList[id=52].content": {
+      "pl": "…skoro my cierpimy… to i ty…!",
+      "kr_sha256": "7c911bb0796eb32f70c1d9dbe6fee4589c9659e347364986792bbd84bb0c6549",
+      "en_sha256": "3530dd32337d83b19481b98566652059f304f42a9cf89d6f0f71313d55b66746"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ludzie nigdy nie mają dość. Wojna przychodzi sama, jak prawo natury.",
+      "kr_sha256": "25c9dafc3bf82ff4780fbf72eaad09e0a5fd307395bac209acf94bcf070ae961",
+      "en_sha256": "a6c8f677d28a92831a7eed5f1ba963bae657d3b0bce4cfd5416221520e100435"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Co ja tu plotę komuś, kto zaraz straci pamięć.",
+      "kr_sha256": "32fc382b4cb1de7ba612655dcfdc623641a0f8ee0b543737a5e71e8b092ad35c",
+      "en_sha256": "3608d7ceed174b5caf9c7e98721db7c2e95d717c72b3eccc302363e228d40f04"
+    },
+    "dataList[id=7].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Powiem to jeszcze raz.",
+      "kr_sha256": "5791a5bbff2865096238c684aae183dbfe274c41f7e2ae4b6b2d087b1dc7cabc",
+      "en_sha256": "303e311da03903c4c9d73f15ef584ed8dab0422628cda8d776e960bb49cd3dec"
+    },
+    "dataList[id=9].content": {
+      "pl": "Kiedy napijesz się z rzeki, niczego nie będziesz pamiętać.",
+      "kr_sha256": "ca7a02a7ba45b4c51434f19ef4c9bb5fdc9984bf8964f595faced71ca4c9e51f",
+      "en_sha256": "42073e7939bb162cd00b29c0c03de0a4855a8c7d70c1615250d0a833a2436d44"
+    }
+  }
+}

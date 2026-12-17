@@ -6,8 +6,11 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = typ karty (klasa zagrożenia E.G.O: `ZAYIN`, `TETH`, `HE`, `WAW`, `ALEPH`, zapis grą), jej tag — źródło (nazwa anomalii z `abName`; karty podstawowe bez tagu) i przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -29,9 +32,13 @@
 ## Karty
 
 ### To, co Rzucone
-Standard
+ZAYIN · Standard
 
 *Podstawowe E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nie mogłam wszystkiego cofnąć…
 
 #### Przebudzenie: To, co Rzucone
 
@@ -51,10 +58,19 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 Krwawienia
 Moneta 1: [Przy Trafieniu] następnej tury zyskuje +2 wydajności odzysku SP  
 Moneta 1: [Przy Trafieniu] następnej tury zyskuje -2 wydajności utraty SP
 
+#### Pasywka: Zerwanie
+
++1 [Wydajność Leczenia Poczytalności], -1 [Wydajność Spadku Poczytalności]
+
 ### Płomień Czwartej Zapałki
-Season 1: Orientation
+HE · Spopielona Dziewczynka · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Gdyby gorący płomień mógł roztopić serce…
+- **Erozja E.G.O:** Na węgiel… na węgiel…
 
 #### Przebudzenie: Płomień Czwartej Zapałki
 
@@ -103,10 +119,27 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] [Oparzenie] 10 Oparzenia  
 Moneta 1: [Przy Trafieniu] następnej tury nakłada 3 [Wrażliwość na Gniew]
 
+#### Pasywka: Iskra płomienia
+
+po pokonaniu wroga z [Oparzenie] odzyskuje HP równe (Rezonansowi Absolutnemu Gniewu)% Maks. HP
+
+#### Pasywka: Iskra płomienia (wersja rozszerzona)
+
+*Skrót: nakłada [Wrażliwość na Gniew] odzyskuje HP po spełnieniu warunków*
+
+na początku Walki jeżeli został aktywowany Rezonans Absolutny Gniewu, przy wygranej Walce nakłada 1 [Wrażliwość na Gniew] na główny cel (1 raz na turę)  
+  
+po pokonaniu wroga z [Oparzenie] odzyskuje HP równe (Rezonansowi Gniewu)% Maks. HP (maks. 12%)
+
 ### Lodowa Goleń
-Season 1: Orientation
+TETH · Baba Jaga · Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** W końcu nie można ciągle marznąć.
+- **Erozja E.G.O:** Jak zamarzniesz… to już nic nie boli.
 
 #### Przebudzenie: Lodowa Goleń
 
@@ -155,10 +188,20 @@ Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 Moneta 1: [Przy Trafieniu] nakłada 10 [Zatonięcie]  
 [Przy Trafieniu] nakłada +8 Licznika [Zatonięcie]
 
+#### Pasywka: Chłód
+
+przy trafieniu wroga, na którego nałożono 5+ [Zatonięcie], następnej tury nakłada 1 [Spętanie] i 1 [Spadek Mocy Ataku]  
+(3 razy na wroga)
+
 ### Wrząca Korozja
-Season 3: Bon Voyage
+TETH · Wędrowna Perła · Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Mocno się klei… nie ma szans, żebyś uniknął!
+- **Erozja E.G.O:** Hmm… Fe, niedobre. Szkoda nawet robić z tego perłę!
 
 #### Przebudzenie: Wrząca Korozja
 
@@ -206,10 +249,19 @@ Moneta 1: [Przy Trafieniu] odzyskuje HP równe 30% zadanych obrażeń
 Moneta 1: [Przy Trafieniu] nakłada 5 zmniejszenia Poziomu Obrony  
 Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 
+#### Pasywka: Lepki brud
+
+przy trafieniu Monetą na Wierzch Umiejętnością Przebicia nakłada 1 [Spętanie] (maks. 2 razy na turę)
+
 ### Egzekucja
-Standard
+HE · Skryba Niebiańskiego Egzekutora · Standard
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zgodnie z zapisem… egzekucja zostanie wykonana.
+- **Erozja E.G.O:** Tak, jak On zapisał, wszystko zostanie wykonane.
 
 #### Przebudzenie: Egzekucja
 
@@ -255,10 +307,19 @@ Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 Moneta 1: [Przy Trafieniu] zadaje celowi 20 obrażeń SP  
 Moneta 1: [Przy Trafieniu] jeżeli cel jest Przełamany lub pokonany, odzyskuje 7 SP
 
+#### Pasywka: Wyrok z niebios
+
+za każdym Przełamaniem wroga sojusznik z najniższym aktualnym procentem HP odzyskuje HP równe 4% Maks. HP tego sojusznika (1 raz na turę)
+
 ### Krwawe Pożądanie
-Walpurgisnacht - III
+WAW · Czerwone Buty · Walpurgisnacht - III
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Tylko ja mogę tańczyć ten piękny taniec… więc gdy utnę ci kostki…!
+- **Erozja E.G.O:** Ahaha! Naostrzyć to… dla jeszcze bardziej upojnej czerwieni krwi…!
 
 #### Przebudzenie: Krwawe Pożądanie
 
@@ -321,10 +382,19 @@ Moneta 1: [Przy Trafieniu] nakłada (4 + Rezonans Żądzy) [Krwawienie]
 (maks. 6 [Krwawienie] proporcjonalnie do Rezonansu)  
 Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Krwawienie]
 
+#### Pasywka: Obsesja
+
+skrajna lewa Umiejętność tej jednostki na Pulpicie nakłada 2 razy większą Siłę [Krwawienie] (1 raz na turę)
+
 ### Gwóźdź Klątwy
-Season 5: Oblivion
+HE · Obolały Miś · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No, Teddy~ Powtarzaj za mną! Ta-dam!
+- **Erozja E.G.O:** No, Rodia. Teraz sama zadasz ból. Hu, hu, ta-dam!
 
 #### Przebudzenie: Gwóźdź Klątwy
 
@@ -385,10 +455,22 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 Moneta 2: [Przy Trafieniu] nakłada 3 [Klątwa]  
 Moneta 2: [Trafienie Rewersem] nakłada 3 [Gwóźdź]
 
+#### Pasywka: Żelazny kołek w sercu
+
+przy nakładaniu [Krwawienie] lub Szczególnego Krwawienia na wroga Podstawową Umiejętnością Ataku, nakłada 1 [Spadek Poziomu Obrony] (1 raz na turę)  
+- jeżeli cel ma [Krwawienie] lub Szczególne Krwawienie, dodatkowo nakłada 2 [Krwawienie] (1 raz na turę)  
+  
+jeżeli sojusznik, wliczając tę jednostkę, otrzymał bezpośrednie obrażenia HP od wroga, nakłada 1 [Klątwa] na tego wroga (2 razy na turę)
+
 ### Wyznaczony Sąd
-Season 5: Oblivion
+WAW · Płonąca Księżna · Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Powiesić ich i spalić. Aż nie zostanie choćby okruch kości.
+- **Erozja E.G.O:** Ty? A może… ty? Ciekawe, kto spłonie z większą klasą?
 
 #### Przebudzenie: Wyznaczony Sąd
 
@@ -450,10 +532,20 @@ Moneta 2: [Moneta Niezniszczalna]
 Moneta 2: zadaje +2% obrażeń głównemu celowi za każde 1 Siły [Oparzenie] głównego celu (maks. 100%)  
 Moneta 2: [Przy Zabiciu] nakłada 1 [Wzrost Mocy Gniewu] i 1 [Wzrost Obrażeń Gniewu] na (1 + najwyższy Rezonans) sojuszników z najniższym aktualnym procentem HP (maks. 6 sojuszników, 1 raz na Umiejętność)
 
+#### Pasywka: Ognista zabawa
+
+po pokonaniu celu posiadającego 10+ Licznika [Oparzenie] rozdziela Licznik [Oparzenie] celu między wszystkich wrogów i odzyskuje 8 SP (w walkach skupionych rozdziela między wszystkie Części; maks. 3 na cel, uruchamia się 2 razy na turę)  
+- przy maksymalnym SP zamiast tego odzyskuje 5 SP dla 1 sojusznika z najniższym SP
+
 ### W Łunę Zachodu
-Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak]
+ZAYIN · Wędrowiec Zmierzchu · Season 7: Kumo no ito · oti on akA [Nocne Zamiatanie]
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Wiem, ciężko było tu dotrzeć, co? Odpocznij chwilkę. Sam widok cię rozgrzeje.
+- **Erozja E.G.O:** Wyglądasz na zabieganego… Mówię, odpocznij chwilę, no? Patrz, te maluchy tak się rwą, żeby iść z tobą, że aż nie mogą usiedzieć.
 
 #### Przebudzenie: W Łunę Zachodu
 
@@ -535,10 +627,21 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
 Moneta 2: [Koniec Ataku Tej Monety] następnej tury nakłada 1 [Wrażliwość na Żądzę] trafionemu celowi (1 raz na turę)
 
+#### Pasywka: Czym ćma różni się od motyla
+
+jeżeli skrajna lewa Podstawowa Umiejętność Ataku tej jednostki na Pulpicie jest Umiejętnością Gniewu lub Żądzy, na koniec ataku zadaje 1 losowemu wrogowi 30% obrażeń zadanych głównemu celowi tą Umiejętnością jako obrażenia odpowiadającego Grzechu (maks. 30 obrażeń; w walkach skupionych per Część)  
+  
+jeżeli tym efektem zadała maksymalne możliwe obrażenia, następnej tury zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Grzechu, a powyższy efekt nie może się uruchomić przez 2 tury
+
 ### Lustrzany Dotyk
-Season 8: Punctum
+TETH · Błądzące Serce · Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zbiorę wszystkie serca, które od ciebie odeszły i zabłądziły, przytulę je… i zabiorę w moją pustą ułudę.
+- **Erozja E.G.O:** Muszę złapać… chwycić w dłonie… cokolwiek, zanim zupełnie opustoszeję!
 
 #### Przebudzenie: Lustrzany Dotyk
 
@@ -638,24 +741,11 @@ Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]
 Moneta 3: [Przy Trafieniu] nakłada 3 [Spadek Poziomu Ataku]  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
-## Kwestie E.G.O
+#### Pasywka: Rozszczepiony dotyk
 
-- **Aktywacja E.G.O:** Nie mogłam wszystkiego cofnąć…
-- **Aktywacja E.G.O:** Gdyby gorący płomień mógł roztopić serce…
-- **Aktywacja E.G.O:** W końcu nie można ciągle marznąć.
-- **Aktywacja E.G.O:** Mocno się klei… nie ma szans, żebyś uniknął!
-- **Aktywacja E.G.O:** Zgodnie z zapisem… egzekucja zostanie wykonana.
-- **Aktywacja E.G.O:** Tylko ja mogę tańczyć ten piękny taniec… więc gdy utnę ci kostki…!
-- **Aktywacja E.G.O:** No, Teddy~ Powtarzaj za mną! Ta-dam!
-- **Aktywacja E.G.O:** Powiesić ich i spalić. Aż nie zostanie choćby okruch kości.
-- **Aktywacja E.G.O:** Wiem, ciężko było tu dotrzeć, co? Odpocznij chwilkę. Sam widok cię rozgrzeje.
-- **Aktywacja E.G.O:** Zbiorę wszystkie serca, które od ciebie odeszły i zabłądziły, przytulę je… i zabiorę w moją pustą ułudę.
-- **Korozja E.G.O:** Na węgiel… na węgiel…
-- **Korozja E.G.O:** Jak zamarzniesz… to już nic nie boli.
-- **Korozja E.G.O:** Hmm… Fe, niedobre. Szkoda nawet robić z tego perłę!
-- **Korozja E.G.O:** Tak, jak On zapisał, wszystko zostanie wykonane.
-- **Korozja E.G.O:** Ahaha! Naostrzyć to… dla jeszcze bardziej upojnej czerwieni krwi…!
-- **Korozja E.G.O:** No, Rodia. Teraz sama zadasz ból. Hu, hu, ta-dam!
-- **Korozja E.G.O:** Ty? A może… ty? Ciekawe, kto spłonie z większą klasą?
-- **Korozja E.G.O:** Wyglądasz na zabieganego… Mówię, odpocznij chwilę, no? Patrz, te maluchy tak się rwą, żeby iść z tobą, że aż nie mogą usiedzieć.
-- **Korozja E.G.O:** Muszę złapać… chwycić w dłonie… cokolwiek, zanim zupełnie opustoszeję!
+gdy ta jednostka zyskuje Siłę lub Licznik [Oddech], zyskuje +1 Licznika [Oddech] (2 razy na turę)  
+  
+jeżeli ta jednostka jest [Tożsamość Oddechu] lub [Tożsamość Drżenia], Podstawowe Umiejętności z bazową Wagą Ataku 1 lub typu [Ostrzał Bez Celowania] zadają +10% obrażeń  
+  
+na koniec ataku jeżeli cel jest Przełamany lub pokonany, następnej tury rozdziela 1/3 Siły [Drżenie] celu między innych losowych wrogów (zaokrąglone w górę; w walkach skupionych per Część)  
+- nie kumuluje się z efektami Prezentu E.G.O „Lustrzana Dotykowa Synestezja”

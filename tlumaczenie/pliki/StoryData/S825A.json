@@ -1,0 +1,249 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kimkolwiek jest ten, któremu służysz…",
+      "kr_sha256": "34043aee2ff4cc0843d4060a61b9342536abf1239d05f720e215893a96166eb8",
+      "en_sha256": "03abf196dd21f9053d952819dec32a0aae1c0d2a5b62710fbe43a8f3391a7f8e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Phi, samo zebranie wojska to nic trudnego.",
+      "kr_sha256": "c1495dc0c411cc64e852f2d155b7a4babfd0d31b065cbe660aa2d97dca29f4cd",
+      "en_sha256": "997548019043ece38a6e74d8690022d2f7a91cfe1f926de723690a0dfe79b5f1"
+    },
+    "dataList[id=11].content": {
+      "pl": "Prawdziwe przymioty przywódcy widać dopiero po tym, jak tym wojskiem dowodzi!",
+      "kr_sha256": "a91ae90e86969b9c00310a1936914118d7675a7c0d40b70240d13e9b725fa4b0",
+      "en_sha256": "5603bb98cef702f1dd2420213db8509ec81227d9788614396e70ec443fb8fb38"
+    },
+    "dataList[id=12].content": {
+      "pl": "Rozumiem.",
+      "kr_sha256": "82d66d1a00ed68e70f726dcfe88c7d0cfd5e76185e42030f6aa3efc718ce77d7",
+      "en_sha256": "420c703b11610f7b7a8e910dc406505b7bda360bb628955d4625a5a8d7c3005c"
+    },
+    "dataList[id=13].content": {
+      "pl": "To doświadczenie wielu wojen dało ci taką pewność, Outis.",
+      "kr_sha256": "641c83a4a45a33be82d7a2b8feacef426dac7d279ec0b291907ad0d60938362f",
+      "en_sha256": "4827ef19553e20875ac16c96c55231d49121de51474794acc5f063ae03b852de"
+    },
+    "dataList[id=14].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=15].content": {
+      "pl": "Bo ja przeżyłem życie bardzo dalekie od wojny.",
+      "kr_sha256": "e72eead7b05794826a5be62b451ff78bcd66444bf6cc812642ec240d82a63435",
+      "en_sha256": "a4a7de4cc83d334abcd6894a10d865a115ee46b1d93bd82db7878a07d8541c6d"
+    },
+    "dataList[id=16].content": {
+      "pl": "Choć może w Zaułkach toczyły się już wojny, duże i małe, o których nawet nie wiedziałem.",
+      "kr_sha256": "df90b96c50fe46bf14a96b6a520f26e7a14798a9be9bf265563ca626ea5e063a",
+      "en_sha256": "a4c3c8e9c968e4aaaf9acc826bd665d52cbb31327d1c748459074bc91812733f"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ktoś, kto tylko patrzył, nie ma nic do powiedzenia.",
+      "kr_sha256": "aa4dd32ffc24889252d865ad24a755b309576f018212bc6293217b541aa22519",
+      "en_sha256": "9595421d236f786817ed8f0f9e8fc1b0d841a79bec5d293a28db427739a8a988"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nie wiem nawet, co w takiej chwili wypada mówić.",
+      "kr_sha256": "e6f8d814e01f89e653a0511a59f893df4d9bae1ab6e0d5193d878abf40c3a15e",
+      "en_sha256": "724bb2984f473b546a0aff511630e24298e7e10eb54de9b51a5bc27a1465d526"
+    },
+    "dataList[id=19].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=1].content": {
+      "pl": "po poziomie jego sług widać, że nigdy nie zasiądzie na miejscu głowy rodu.",
+      "kr_sha256": "7661806820129fbf6fb4d24ee041fbad42694f09e04aaf04f5559d489aca7843",
+      "en_sha256": "d29582c5fc547e3e700b1eecf60474e6a837a18bf304419505fc3c1ce8a71318"
+    },
+    "dataList[id=20].content": {
+      "pl": "O dziwo, Outis, po której spodziewałem się wielkiego puszenia, milczała.",
+      "kr_sha256": "846c44c82e144e89c3e8250642fb47f3657c52469c925a9f69fe5a2319fb5950",
+      "en_sha256": "a6da739addaefc1c4364bdfa7e48cc772bbf91148dfc4561ecd88f35801e7c15"
+    },
+    "dataList[id=21].content": {
+      "pl": "Co w tym trudnego? Jak coś jest do dupy, to się mówi, że jest do dupy.",
+      "kr_sha256": "f361e7300bff0bdda5ee1bae28ae81ae9cbf77e3f5e7563f58b7c5bbfa5f333a",
+      "en_sha256": "a879e628c26ba474e01c5894b08453e00eed7920a0d3a17dce1a86ca97bc08ac"
+    },
+    "dataList[id=22].content": {
+      "pl": "Jak ten tu.",
+      "kr_sha256": "9ce29a0676cb61c4b0c0e66d9f41d52407970600a3a9425678596ced52970f18",
+      "en_sha256": "2c4c52b7dd1909bb11c55d4a74a32bfa0c2e77a2550074f19c71e77b33ccd7bc"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Ja?",
+      "kr_sha256": "d13102f392558727d1a475bc084f1f46b5ccfd8bdcb351cac5e68ce1e31731a0",
+      "en_sha256": "6211b9887fbaa5e75cc026d801481f4113374299ac3638a6ed659fcbbe2cb05d"
+    },
+    "dataList[id=24].content": {
+      "pl": "Sinclair jeszcze długo potem dopytywał, czy Heathcliff naprawdę wskazał na niego.",
+      "kr_sha256": "5997d5e54d67b51422e5e44e616a32614636d2dcd1716d18455f5f7b7e1b04dc",
+      "en_sha256": "ff6af2197ac3c38a4e6b3b9b86c8afcf2d73d2498a54c702d072464e2df2f4cf"
+    },
+    "dataList[id=25].content": {
+      "pl": "Prawie zawsze chodziłem tym korytarzem sam…",
+      "kr_sha256": "583fb65a89de4412112aef408602541869ad79cca8b099f851f0e84da0248b0d",
+      "en_sha256": "91d9e4583dcba7c608672d284747fdba418c4a05b2f0460aa9ddcefd0c0fe961"
+    },
+    "dataList[id=26].content": {
+      "pl": "więc pierwszy raz idzie ze mną tylu ludzi.",
+      "kr_sha256": "c954c285ba3de104acef6cc0b0b40cbf45cc1dd3923e92251051672b0c8fed04",
+      "en_sha256": "2f06ab8fb0489e5b0b68bde6fbecd51fece1fbda577e94861841d585d4366fde"
+    },
+    "dataList[id=27].content": {
+      "pl": "Czemu? Nie zabierałeś ze sobą służby?",
+      "kr_sha256": "aa7942d2c746d0d2c902c473381d381337c317636dff7dcdef7a41b10645ce11",
+      "en_sha256": "bc5d33d0a607e484531d945dc7a64497154318de40378916434b0356ac53b3ae"
+    },
+    "dataList[id=28].content": {
+      "pl": "Kiedy byłem mały, bałem się chodzić sam, więc czasem kogoś zabierałem, ale…",
+      "kr_sha256": "3313e0d47c4de55131b0ba848d69add5631d11919433727dd9a63324764f5bda",
+      "en_sha256": "b5c1c014bdcee1ab8ba250288b7a0b67dce367bf9ab406f7f8fd6914e646365e"
+    },
+    "dataList[id=29].content": {
+      "pl": "z wiekiem coś zacząłem rozumieć.",
+      "kr_sha256": "8262f56b98b8d487be51086a60797c0953fd46a7f1c8f3d00c90df812ae2bad8",
+      "en_sha256": "6ddabd953bd4a2e22ae7cac59d785e1f8338f45eb902f582c5382f10ac4d4445"
+    },
+    "dataList[id=2].content": {
+      "pl": "Działacie nikczemnie, bez uczciwej sprawy, nic dziwnego, że i morale macie takie marne!",
+      "kr_sha256": "456246a56f579fd4c2ef72905e8582524766953de3484186543ccfcb014198f3",
+      "en_sha256": "a026ad1a9bafe2198dcf26fe2ed4c19a5ea6416c53a0d0e04622ef8172728659"
+    },
+    "dataList[id=30].content": {
+      "pl": "Tutaj najspokojniej na sercu jest wtedy, kiedy idzie się zupełnie samemu.",
+      "kr_sha256": "5ca6419743ffaf1fa3d2fda779defed3a3d0ff5d2c34f40017ac778463efd6a7",
+      "en_sha256": "a0388159b059a3657e681f1a54f51944f6758f2d617dc0a203568b92c3c98a9c"
+    },
+    "dataList[id=31].content": {
+      "pl": "<…Dlaczego?>",
+      "kr_sha256": "8627d595ce9c5c5cba76f9a983421be272eb9214e8dffbac8cb0144253c00627",
+      "en_sha256": "fce76c5e35da76e94535bf29f64cc917fb673ba7d3544e16a5ce288dab1a8495"
+    },
+    "dataList[id=32].content": {
+      "pl": "Przez chwilę wyobraziłem sobie Hong Lu, który z posępną miną przemierza to miejsce samotnie.",
+      "kr_sha256": "512f6a1a182e642c645eda9fbf27dce667161e1639ff55285a351d9dbf01777d",
+      "en_sha256": "f9cc4068607967ee88d9e0341c00a0125a726e6682bbf27627f421debcb37c7e"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Nie był to miły widok.",
+      "kr_sha256": "0289189134745296c3153bb6f065b5870e9b1b383bccc7e6a43dfbee31572dcb",
+      "en_sha256": "a51c1319c4eec81b3cfce8e62c41959ff4a1df038d858c073d0824c8deebec34"
+    },
+    "dataList[id=34].content": {
+      "pl": "Świątynia Tiekan, widzicie…",
+      "kr_sha256": "3a5c3aeb4e6ef79f2fc63b9630608149e1b654a2fdc4037c2c201ac39a0e8580",
+      "en_sha256": "0822294d2c92aed90766039ab54585520b80577d342e09a2069f75492b242962"
+    },
+    "dataList[id=35].content": {
+      "pl": "tylko ja mogłem tam swobodnie wchodzić i wychodzić. Podobno głowa rodu też może tam wejść, ale…",
+      "kr_sha256": "d4500de487483270ce229a8eff5f5e8924e576578ee371cbfae3f1af00b22d18",
+      "en_sha256": "3da78de1aea40ca11fa930d0da8a3c966fb081403b7d8b96dea3ea6fadf59b7a"
+    },
+    "dataList[id=36].content": {
+      "pl": "nawet babcia wchodziła tylko wtedy, kiedy ją wezwano.",
+      "kr_sha256": "5240c4b83b3a93335227525f067bfe017be8e0d6c4f08125d2aed6cb3f9ad803",
+      "en_sha256": "ba4fe99624bdd52962e6ef9b0c0e0bada226c9930e556f61fae876455cc6e409"
+    },
+    "dataList[id=37].content": {
+      "pl": "T-tak to wygląda? Myślałem, że pan Jia Qiu mówi tak tylko obrazowo…",
+      "kr_sha256": "2c201039989f120c25d4c684b12fb644e44e694d2972c2f5c7ecbb0937d2a3d8",
+      "en_sha256": "471630a83d8487f1bc12cbc1f70febd2d7a6b04681e2392dceecc6ff63824bb2"
+    },
+    "dataList[id=38].content": {
+      "pl": "Tylko… czemu wszyscy mówią na nich ‘Niebiańscy Starsi’? To naprawdę jacyś nieśmiertelni mędrcy czy jak im tam?",
+      "kr_sha256": "85ffdff7a7c5289554547fc935f1e0c01349b8b8dd7a27582f9192ef9e36e1c6",
+      "en_sha256": "2357aaf956ac90bfa93f9f1c708a8ea4ccab24864c0c53663e5dbf2f257ca08d"
+    },
+    "dataList[id=39].content": {
+      "pl": "Tak. To ci, którzy po długim czasie wyrzeczeń poznali wreszcie sposób na wieczne życie bez starości i wznieśli się do grona Niebiańskich Starszych.",
+      "kr_sha256": "1fa0929943ffea3a657f6fb1e3ba04f9533535b3e1216a2387ca9b04c768a099",
+      "en_sha256": "f96733fd62d41f09d58cba95fa675230434e1addcb72390487b7fe117678b267"
+    },
+    "dataList[id=3].content": {
+      "pl": "A wy niby jakim prawem bronicie miejsca głowy rodu?",
+      "kr_sha256": "bb21f1c11a99d94d3e1e02a2d93ca699a565e29120fe57fd52791484f67693f1",
+      "en_sha256": "38d6fb0e63236c67b85742eb3238a40571ca97b134a5734a63e3befc83f273a8"
+    },
+    "dataList[id=40].content": {
+      "pl": "To naprawdę… możliwe? Przecież mówiłeś, że prawdziwej nieśmiertelności nie znaleźli?",
+      "kr_sha256": "23c6e0769690018d6da854dce9b32512e700ccd47e72b61883213f626ec50db0",
+      "en_sha256": "6208767edd58869a453180973f7f59ec6d37df6ef19629ede0b8aaefd646ed09"
+    },
+    "dataList[id=41].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ej, czemu znowu zamilkłeś? Człowiek się denerwuje… Co tam się w tej dziurze zaszyło?",
+      "kr_sha256": "2b6ed277c42865ce22043e356f723701926bfdec2032e5007c8181b9f4a6f67c",
+      "en_sha256": "3ceca35036fbdb85b19ac085bcf60f3d541c22651e33215d5063bf2686c3f2c5"
+    },
+    "dataList[id=43].content": {
+      "pl": "Mimo wszystko… tu jest spokojniej i ciszej niż na zewnątrz. I chyba… ładnie pachnie.",
+      "kr_sha256": "efb5e0f50042b20d7078eb54155793f31008492112da02fe8b376cf54f6e363f",
+      "en_sha256": "09329d1d4acb0e3258ff17c207750438f795ea54860527f6b97abfca3e33f27d"
+    },
+    "dataList[id=44].content": {
+      "pl": "Aż trudno uwierzyć, że tam, na zewnątrz, frakcje lada chwila skoczą sobie do gardeł…",
+      "kr_sha256": "d880045fb406126b3757cc528e42b46708c0358ed5918706afc61a73b3b9e87a",
+      "en_sha256": "0dbb879785dc655f22439739650e2d4cb3686f25a2959a423fabf5b054bad941"
+    },
+    "dataList[id=45].content": {
+      "pl": "To akurat dobrze.",
+      "kr_sha256": "f2ad2dcb49918cda2e9365b6a8b8dec9aa4111f4ed82c6e6a4ec992666643559",
+      "en_sha256": "50a66ea14d557a76edd766f02e71fceee55f7eb209fa59525b79830ae3d1ddc8"
+    },
+    "dataList[id=46].content": {
+      "pl": "Nawet w Daguanyuan mało kto dobrze zna drogę do świątyni Tiekan.",
+      "kr_sha256": "70e2944c2141fa9173fa16739491e760f649e71864abf3b18a929ac765a7cf8a",
+      "en_sha256": "9c907b580e5140afb1afa43e639416f298b6a4a0c475d47a1eddab9f5166f2be"
+    },
+    "dataList[id=47].content": {
+      "pl": "Przynajmniej… nie musimy się chyba tak bardzo bać, że wpadniemy na obce frakcje, które wdarły się do Daguanyuan?",
+      "kr_sha256": "df8d0745d0a6ec281701a3d6b0a443e08860784f86cc1641d2a80bc65222a1e9",
+      "en_sha256": "63e17b979da3f8d0176b6f0cc5e1b9915685894ed65fbf080bae5d7e0aad18b8"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Mówiłam, nie wywołuj wilka z lasu.",
+      "kr_sha256": "e51a342bbf0d4ca9bf92835b75b9d80bd4b87b12d917111d18419ed1d6e88859",
+      "en_sha256": "6d13af659a02c9b399a2c8849a91890fb710bf3cb33e4cf9eeb00ed1f948b90d"
+    },
+    "dataList[id=4].content": {
+      "pl": "Cóż to za wielkie prawo macie, że…",
+      "kr_sha256": "1dacb07e5e6a777ca95f9b56d7bfd5da12b60f87a6508caa3f0a44f10eafa19c",
+      "en_sha256": "903bddda967847efebf0afa8a864474906efabc44ea2edf7de93e7a334d1cdad"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ej, przynajmniej my…",
+      "kr_sha256": "279d2d0be397ad96f3d89b7ab71e5d2702945a28f0f938f84e1417cd9dfefb41",
+      "en_sha256": "59817743296a9f50fda8043948a475d77de634a27199e7f7b1ed3a6476da09de"
+    },
+    "dataList[id=6].content": {
+      "pl": "chcemy coś tutaj zmienić.",
+      "kr_sha256": "5148d59394ddd867eee18a1b6d832ddd5758c44e21f9c0d1a988e2d3198cbe2b",
+      "en_sha256": "8dcda532db87bcaafebce3a14c02f8db33946048ec75bf3d2bfe1361bd239988"
+    },
+    "dataList[id=7].content": {
+      "pl": "To chyba stokroć lepsze niż gnoje, które słyszą ten przeklęty dzwon i kombinują tylko, jak by tu dobudować więcej pokoi?",
+      "kr_sha256": "81adb1bc9e9340ff3000a8e32c358ade78e6d04af2a7a2f797661a35940d5c16",
+      "en_sha256": "ea9068aa8787a6f727f1debd9b188a9351aecbf0460a6df66e9874cc37e38a35"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=9].content": {
+      "pl": "Outis, Heathcliff, wy zawsze mówicie z taką stanowczością.",
+      "kr_sha256": "ff718f32ec8a5d500e87386539a6a5ae60595fd7f39355f4c7e927a30c61b22c",
+      "en_sha256": "512fb6ac57bba0a7141a949ec531069d9f0b99db922799d40fc14655aa679ece"
+    }
+  }
+}

@@ -7,8 +7,8 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -23,33 +23,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                      | Sezon                                  | Grzech wyróżniony | Tagi                                      | Słowa kluczowe         |
-| -------: | --------------------------------------------- | -------------------------------------- | ----------------- | ----------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                                 | Standard                               | Pycha             | Limbus Company, LCB                       | Zatonięcie, Rozerwanie |
-|       00 | Wakashu Klanu Kurokumo                        | Standard                               | Żądza             | Syndykat, Klan Kurokumo                   | Krwawienie             |
-|      000 | Szef gangu Tingtang                           | Season 1: Orientation                  | Zazdrość          | Syndykat, Zaułki, Gang Tingtang           | Krwawienie             |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        | Standard                               | Przygnębienie     | Fikserzy, Stowarzyszenie Liu              | Oparzenie              |
-|      000 | Pracownik ekscyzji 3. klasy K Corp.           | Season 2: Reminiscence                 | Obżar.            | K Corp.                                   | Rozerwanie             |
-|       00 | Agent porządkowy 2. poziomu W Corp.           | Standard                               | Pycha             | W Corp.                                   | Rozerwanie, Ładunek    |
-|       00 | Fikser Biura Hak                              | Walpurgisnacht - I                     | Żądza             | Fikserzy, Zaułki, Biuro Hak               | Krwawienie             |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      | Standard                               | Lenistwo          | Fikserzy, Stowarzyszenie Dieci            | Zatonięcie             |
-|      000 | Jurodiwy z Dystryktu 20                       | Season 4: Clear All Cathy [Timekilling | Przygnębienie     | Syndykat, Jurodiwi                        | Drżenie                |
-|          |                                               |   Time]                                |                   |                                           |                        |
-|       00 | Fikser Biura Łowców Kłów                      | Season 5: Oblivion                     | Obżar.            | Fikserzy, Biuro Łowców Kłów               | Rozerwanie             |
-|      000 | Szef Biura Kropka                             | Walpurgisnacht - V                     | Lenistwo          | Fikserzy, Biuro Kropka                    | Oddech                 |
-|      000 | Zespół Reniferów 4. Stada R Corp.             | Standard                               | Obżar.            | R Corp.                                   | Ładunek, Zatonięcie    |
-|      000 | Władca Hongyuan                               | Season 6: Zàng Huā Yín                 | Przygnębienie     | H Corp., Ród Jia                          | Rozerwanie, Oddech     |
-|      000 | Dom Pająków: Piastun z Serdecznego Palca      | Season 7: Kumo no ito · oti on akA     | Pycha             | Mechaniczny Amalgamat, Palce, Maestro,    | Krwawienie, Ładunek    |
-|          |                                               |                                        |                   |   Korporyzm, Serdeczny Palec, Dom Pająków |                        |
-|      000 | Łowca zbiegów S Corp.                         | Season 7: Kumo no ito · oti on akA     | Obżar.            | Fikserzy, S Corp.                         | Krwawienie, Oddech     |
-|          |                                               |   [Mnestic Experience]                 |                   |                                           |                        |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        | Standard                               | Przygnębienie     | Fikserzy, Stowarzyszenie Cinq             | Oddech, Oparzenie      |
-|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro | Season 8: Punctum                      | Przygnębienie     | Le Noir, Sisyphe                          | Ładunek, Drżenie       |
+| Rzadkość | Identity                                      | Sezon                                                   | Grzech wyróżniony | Słowa kluczowe         |
+| -------: | --------------------------------------------- | ------------------------------------------------------- | ----------------- | ---------------------- |
+|        0 | Grzesznik LCB                                 | Standard                                                | Pycha             | Zatonięcie, Rozerwanie |
+|       00 | Wakashu Klanu Kurokumo                        | Standard                                                | Żądza             | Krwawienie             |
+|      000 | Szef gangu Tingtang                           | Season 1: Orientation                                   | Zazdrość          | Krwawienie             |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        | Standard                                                | Przygnębienie     | Oparzenie              |
+|      000 | Pracownik ekscyzji 3. klasy K Corp.           | Season 2: Reminiscence                                  | Obżar.            | Rozerwanie             |
+|       00 | Agent porządkowy 2. poziomu W Corp.           | Standard                                                | Pycha             | Rozerwanie, Ładunek    |
+|       00 | Fikser Biura Hak                              | Walpurgisnacht - I                                      | Żądza             | Krwawienie             |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      | Standard                                                | Lenistwo          | Zatonięcie             |
+|      000 | Jurodiwy z Dystryktu 20                       | Season 4: Clear All Cathy [Czas Zabijania Czasu]        | Przygnębienie     | Drżenie                |
+|       00 | Fikser Biura Łowców Kłów                      | Season 5: Oblivion                                      | Obżar.            | Rozerwanie             |
+|      000 | Szef Biura Kropka                             | Walpurgisnacht - V                                      | Lenistwo          | Oddech                 |
+|      000 | Zespół Reniferów 4. Stada R Corp.             | Standard                                                | Obżar.            | Ładunek, Zatonięcie    |
+|      000 | Władca Hongyuan                               | Season 6: Zàng Huā Yín                                  | Przygnębienie     | Rozerwanie, Oddech     |
+|      000 | Dom Pająków: Ojciec Serdecznego Palca         | Season 7: Kumo no ito · oti on akA                      | Pycha             | Krwawienie, Ładunek    |
+|      000 | Łowca zbiegów S Corp.                         | Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń] | Obżar.            | Krwawienie, Oddech     |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        | Standard                                                | Przygnębienie     | Oddech, Oparzenie      |
+|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro | Season 8: Punctum                                       | Przygnębienie     | Ładunek, Drżenie       |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Hong Lu
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -61,7 +58,6 @@ Standard
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Zatonięcie, Rozerwanie                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -154,7 +150,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 - **Porażka:** Tak bywa, prawda? Głowa do góry~
 
 ### 00 Wakashu Klanu Kurokumo — Hong Lu
-Standard
+Standard · Syndykat, Klan Kurokumo
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -166,7 +162,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -261,7 +256,7 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 - **Porażka:** Ostrze chyba trochę się stępiło~
 
 ### 000 Szef gangu Tingtang — Hong Lu
-Season 1: Orientation
+Season 1: Orientation · Syndykat, Zaułki, Gang Tingtang
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -273,7 +268,6 @@ Season 1: Orientation
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Tagi                      | Syndykat, Zaułki, Gang Tingtang                                       |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -377,7 +371,7 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 - **Porażka:** To… niemożliwe~?
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Liu — Hong Lu
-Standard
+Standard · Fikserzy, Stowarzyszenie Liu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -389,7 +383,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230406                                                              |
 
@@ -484,7 +477,7 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 - **Porażka:** No, chodźmy na herbatę. Czasem tak bywa, prawda?
 
 ### 000 Pracownik ekscyzji 3. klasy K Corp. — Hong Lu
-Season 2: Reminiscence
+Season 2: Reminiscence · K Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -496,7 +489,6 @@ Season 2: Reminiscence
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | K Corp.                                                               |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230629                                                              |
 
@@ -605,7 +597,7 @@ Na początku walki daje 2 Ampułki K Corp. 1 Sojusznikowi z najniższym procente
 - **Porażka:** Ojej… Chyba jednak trzeba było wezwać posiłki.
 
 ### 00 Agent porządkowy 2. poziomu W Corp. — Hong Lu
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -617,7 +609,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Rozerwanie, Ładunek                                                   |
 | Data aktualizacji         | 20230824                                                              |
 
@@ -734,7 +725,7 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 - **Porażka:** Tym razem pasażerowie trochę za bardzo szaleli…
 
 ### 00 Fikser Biura Hak — Hong Lu
-Walpurgisnacht - I
+Walpurgisnacht - I · Fikserzy, Zaułki, Biuro Hak
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -746,7 +737,6 @@ Walpurgisnacht - I
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Tagi                      | Fikserzy, Zaułki, Biuro Hak                                           |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20231026                                                              |
 
@@ -860,7 +850,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 - **Porażka:** Co…? Fikserowi wręcz trudniej zabijać ludzi…? Oszukali mnie…
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Hong Lu
-Standard
+Standard · Fikserzy, Stowarzyszenie Dieci
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -872,7 +862,6 @@ Standard
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Stowarzyszenie Dieci                                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240125                                                              |
 
@@ -988,19 +977,18 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na 
 - **Porażka:** Może trzeba się było uczyć wszystkiego po trochu… Chyba nie powinienem tak bardzo zatapiać się w jednym temacie.
 
 ### 000 Jurodiwy z Dystryktu 20 — Hong Lu
-Season 4: Clear All Cathy [Timekilling Time]
+Season 4: Clear All Cathy [Czas Zabijania Czasu] · Syndykat, Jurodiwi
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 4: Clear All Cathy [Timekilling Time]                          |
+| Sezon                     | Season 4: Clear All Cathy [Czas Zabijania Czasu]                      |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Syndykat, Jurodiwi                                                    |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240613                                                              |
 
@@ -1123,7 +1111,7 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Drżenia] efektami
 - **Porażka:** No cóż… Nic się nie stało. Jurodiwi lepiej znają porażki niż zwycięstwa. Za to, by odnieść wielkie zwycięstwo, próbujemy uparcie, raz za razem!
 
 ### 00 Fikser Biura Łowców Kłów — Hong Lu
-Season 5: Oblivion
+Season 5: Oblivion · Fikserzy, Biuro Łowców Kłów
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1135,7 +1123,6 @@ Season 5: Oblivion
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, Biuro Łowców Kłów                                           |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20241017                                                              |
 
@@ -1234,33 +1221,33 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozerwanie], nakłada
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Bloodfiends are not only vile, they're also very persistent. So~ we should make sure we have everything ready to take them on, right?
-- **Poranne powitanie:** Hm? Is it sunrise already? Seems like the hunt is coming to a close.
-- **Popołudniowe powitanie:** Yaaawn... I think I'll try to sleep a little. All the Bloodfiends have crawled into their holes, hiding. I don't need to worry much about ambushes at this hour.
-- **Wieczorne powitanie:** Watch yourself at night. When people aren't looking... That's when Bloodfiends crawl out of their dens in search of our blood.
-- **Rozmowa 1:** Not all Bloodfiend Hunters know each other well. But did you know that we can immediately tell whenever we're out on a job? There's that... unique flavor of leaden wrath and hatred that is found only in Bloodfiend Hunters.
-- **Rozmowa 2:** I decided to send the Bloodfiend we captured last time to my home. The elders back home will love it! I'm sure they'll have many things to ask that Bloodfiend, given the long lifespans of its kind.
-- **Rozmowa 3:** Bloodfiends are like wild animals. Sometimes they'll approach you in a friendly manner, sometimes they'll even do something kind. But... ... assume they're full when they're like that. A hungry Bloodfiend will never be that kind toward humans.
-- **Rozmowa po synchronizacji 1:** Bloodfiends snatch people away from their own families and contort their brains to turn them into one of their own. Will your real family no longer be your own after you get turned? What even is a real family, I wonder?
-- **Rozmowa po synchronizacji 2:** Some people consider Bloodfiends humans. Otherwise, why won't the Head go after them, right? Well, that's their criteria. In our eyes, Bloodfiends aren't humans. They are just vermin we have to exterminate.
-- **Bezczynność:** Would you like a cup of water?
-- **Synchronizacja:** Ha ha... How does it feel, getting hunted down by your prey?
-- **Wybór do składu:** Are Bloodfiends... making a fuss again?
-- **Wejście na etap:** Don't bother coming along if you don't have what it takes. You'll only step on my foot~
-- **Wybór w walce:** I should wipe that blood off my weapon.
-- **Rozpoczęcie ataku:** Let's hunt.
-- **Przełamanie wroga:** Does it hurt?
-- **Przełamanie:** Agh...
-- **Pokonanie wroga:** Hahaha!
-- **Własna śmierć:** I'll take... one more of you with me...
-- **Udana próba:** This'll be helpful for the hunt!
-- **Nieudana próba:** Oops... my bad.
-- **Zwycięstwo:** A few of them gave us the slip, but we won in the end. They must be cowering in fear by now.
-- **Zwycięstwo EX CLEAR:** I think this area's been cleansed of Bloodfiends. Then... shall we head to our next hunting ground?
-- **Porażka:** Ha ha... we lost, huh? For all that big talk I did... it's a bit embarrassing. But next time, I'll...
+- **Pozyskanie Tożsamości:** Szanowni Krwiopijcy są podli i uparci. Więc~ trzeba się porządnie przygotować, prawda?
+- **Poranne powitanie:** Ojej? Już wzeszło słońce. Polowanie zaraz się skończy.
+- **Popołudniowe powitanie:** Uaaa… Muszę się choć trochę przespać. O tej porze Krwiopijcy się chowają, więc o zasadzkę można się mniej martwić.
+- **Wieczorne powitanie:** Nocą proszę bardzo uważać. Kiedy nikt nie patrzy… ukrywający się Krwiopijcy wypełzają jeden po drugim, łaknąc krwi.
+- **Rozmowa 1:** Nawet łowcy Krwiopijców nie znają się zbyt dobrze nawzajem. Ale kiedy się spotkamy, od razu się rozpoznajemy, wie pan? Czuć ten lepki gniew i nienawiść… typowe dla łowców Krwiopijców.
+- **Rozmowa 2:** Krwiopijcę, którego ostatnio złapaliśmy żywcem, postanowiłem odesłać do domu. Starszyzna będzie zachwycona! Na pewno ciekawią ich Krwiopijcy, którzy tak długo żyją.
+- **Rozmowa 3:** Krwiopijcy są jak dzikie zwierzęta. Czasem podejdą bliżej, czasem nawet zrobią coś dobrego, ale… to wszystko dlatego, że są najedzeni. Głodny Krwiopijca nigdy nie będzie dla człowieka miły.
+- **Rozmowa po synchronizacji 1:** Krwiopijcy samowolnie odbierają innym rodzinę… grzebią im w mózgach i robią z nich własną Rodzinę. Czy kto zostanie Krwiopijcą, przestaje należeć do dawnej rodziny? Czym właściwie jest prawdziwa rodzina?
+- **Rozmowa po synchronizacji 2:** Niektórzy uważają, że Krwiopijcy to też ludzie. Bo gdyby nie byli ludźmi, Głowa dawno by się nimi zajęła… Nie wiem, jakie ma kryteria, ale my uważamy, że Krwiopijcy nie są ludźmi. To tylko zwierzyna do wytępienia.
+- **Bezczynność:** Napije się pan wody?
+- **Synchronizacja:** Ha, ha… Jak to jest być upolowanym przez kogoś, kogo uważało się za zdobycz?
+- **Wybór do składu:** Szanowni Krwiopijcy… znowu szaleją?
+- **Wejście na etap:** Kto nie ma umiejętności, niech za mną nie idzie. Tylko będzie przeszkadzał~
+- **Wybór w walce:** Muszę wytrzeć krew z broni.
+- **Rozpoczęcie ataku:** Zaczynamy polowanie.
+- **Przełamanie wroga:** Boli?
+- **Przełamanie:** Ugh…
+- **Pokonanie wroga:** Ha, ha, ha!
+- **Własna śmierć:** Choć jednego… jeszcze zabrać ze sobą…
+- **Udana próba:** To się przyda na polowaniu, prawda?
+- **Nieudana próba:** Ojej… Przepraszam.
+- **Zwycięstwo:** Kilku nam umknęło, ale wygraliśmy, więc nie szkodzi. Zbiegli Krwiopijcy pewnie trzęsą się teraz ze strachu, prawda?
+- **Zwycięstwo EX CLEAR:** W tej okolicy chyba nie został już żaden Krwiopijca. To co… ruszamy na następne łowisko?
+- **Porażka:** Ha, ha… Tak się chełpiłem… a przegrałem sromotnie. Ale następnym razem na pewno…
 
 ### 000 Szef Biura Kropka — Hong Lu
-Walpurgisnacht - V
+Walpurgisnacht - V · Fikserzy, Biuro Kropka
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1272,7 +1259,6 @@ Walpurgisnacht - V
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Tagi                      | Fikserzy, Biuro Kropka                                                |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20250109                                                              |
 
@@ -1531,33 +1517,33 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Hold your fire, now. We'll chase them down as soon as we get a clear shot.
-- **Poranne powitanie:** Good morning, let's clean some guns~ Make sure they're in tip-top shape! We don't want them to jam in the middle of a fight, right?
-- **Popołudniowe powitanie:** Want to go practice shooting after lunch? Bullets sure are expensive, but it can't be more expensive than your life, right? Seriously, though. Do you actually feel like these are that pricey? Huh... that's funny. I was actually pretty surprised because they were much cheaper than I thought they'd be.
-- **Wieczorne powitanie:** It's getting dark outside... Looks like the speech is about to start~ We'll leave the leader to Heathcliff and focus on handling the worshipers who'll likely rush us after the deed is done. You remember the plan, right?
-- **Rozmowa 1:** Atelier Logic is acceptable, but I wouldn't compare them to the S-class Workshops. I once saw an S-class firearm my big brother somehow managed to get his hands on, and it was much better than the ones we're using in our Office.
-- **Rozmowa 2:** The real selling point of our Office is that we can quickly mow down weaker enemies who can't react fast enough to bullets. Oh, what about enemies who can react to bullets? We'll run, of course~
-- **Rozmowa 3:** I don't think the Head wants people to die anticlimactically. But what *is *an anticlimactic death anyway? We can put all kinds of meaningful labels on deaths, but it's still death at the end of the day.
-- **Rozmowa po synchronizacji 1:** Ha ha, were you feeling safe back there because bullets can't penetrate steel? I have some bad news for you... shattering steel does not break the Head's Taboo~
-- **Rozmowa po synchronizacji 2:** I know it's tragic, but there are some covers where you shouldn't just jump out like that. Having your gear destroyed while trying to adjust your position is just... unfortunate, isn't it?
-- **Bezczynność:** Hm? We're out of both cash and ammunition? Ha ha... Looks like I'm going to have to give my family a call~
-- **Synchronizacja:** Three shots to the chest, and... doesn't look like I'll even need to shoot them in the head for good measure.
-- **Wybór do składu:** It's been a while since I was under someone else's command.
-- **Wejście na etap:** Cover me, please~
-- **Wybór w walce:** Nervous? Take a deep, deep breath—it'll help.
-- **Rozpoczęcie ataku:** Target in sight. One O'clock.
-- **Przełamanie wroga:** You don't really know what you're doing, do you~?
+- **Pozyskanie Tożsamości:** No dobrze, wstrzymać ogień. Jak tylko z przodu się przejaśni… ruszymy za nimi w pościg.
+- **Poranne powitanie:** Skoro już pan wstał, najpierw trzeba wyczyścić broń~ Jak się jej nie czyści codziennie, to jeszcze się zatnie w trakcie strzelania, prawda?
+- **Popołudniowe powitanie:** Może po obiedzie poćwiczymy strzelanie? Pociski są drogie, ale chyba nie droższe niż życie? Eee, naprawdę wydają się panu aż tak drogie? Ojej… ciekawe. Ja byłem zaskoczony, że są o wiele tańsze, niż myślałem.
+- **Wieczorne powitanie:** Ściemnia się, więc niedługo zacznie się przemowa~ Przywódcę zostawiamy Heathcliffowi… a my mamy tylko zatrzymać wyznawców, którzy potem się na nas rzucą. Nie zapomniał pan chyba?
+- **Rozmowa 1:** Logic Atelier to też niezły Warsztat, ale do Warsztatów klasy S mu daleko. Widziałem kiedyś broń z Warsztatu klasy S, którą z trudem zdobył najstarszy brat… Była nieporównanie lepsza od tej, której używamy.
+- **Rozmowa 2:** Atutem naszego biura jest to, że błyskawicznie zmiatamy przeciętniaków, którzy nie nadążają za prędkością pocisku. A co, jeśli trafimy na mocarzy, którzy nadążają? No jak to, trzeba uciekać~
+- **Rozmowa 3:** Głowa raczej nie chce, żeby ludzie ginęli byle jak. Ale czym właściwie jest byle jaka śmierć? Można przypisywać śmierci mnóstwo znaczeń, a i tak w końcu się umiera.
+- **Rozmowa po synchronizacji 1:** Ha, ha. Myśleliście, że jesteście bezpieczni, bo pocisk nie przebije stali? Przykro mi to mówić… ale rozbicie stali pociskiem wcale nie narusza Tabu Głowy~
+- **Rozmowa po synchronizacji 2:** Nawet w nieszczęściu są takie miejsca, z których nie wolno się wyrywać. Jak ktoś zmienia pozycję i dostaje tak w koło zębate… szkoda, prawda?
+- **Bezczynność:** Hm? Pieniędzy nie ma, a amunicja znowu się skończyła? Ha, ha… Muszę zadzwonić do rodu~
+- **Synchronizacja:** Trzy strzały w pierś. A w głowę… chyba nie ma nawet potrzeby.
+- **Wybór do składu:** Dawno nie byłem pod czyimś dowództwem.
+- **Wejście na etap:** Proszę mnie osłaniać~
+- **Wybór w walce:** Denerwuje się pan? W takiej chwili pomaga głęboki oddech.
+- **Rozpoczęcie ataku:** Cel namierzony, godzina pierwsza.
+- **Przełamanie wroga:** Niezgrabnie się ruszasz~
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** Next target.
-- **Własna śmierć:** Looks like I was the one who was made light of…
-- **Udana próba:** Everything can be made manageable with a plan.
-- **Nieudana próba:** Hmm~ That didn't work out. What now?
-- **Zwycięstwo:** That sure was a rightful victory. Is everyone alright?
-- **Zwycięstwo EX CLEAR:** Contract fee plus safeguard fee minus bullet costs... Wow~ looks like I won't have to make up for the losses with my own funds this time!
-- **Porażka:** Abort contract. Everyone, fall back! What's that in your hand? Oh. Like I said, we can always buy new guns. Just discard it, it'll only slow you down.
+- **Pokonanie wroga:** Następny cel.
+- **Własna śmierć:** To ja… kogoś zlekceważyłem…
+- **Udana próba:** Kiedy ma się plan, nawet takie rzeczy nie są trudne.
+- **Nieudana próba:** Hm~ Nie wyszło. Co teraz będzie?
+- **Zwycięstwo:** Zasłużone zwycięstwo. Nikomu nic się nie stało?
+- **Zwycięstwo EX CLEAR:** Zapłata za zlecenie plus dodatek za ochronę… minus koszt pocisków… Ojej~ Dzisiaj nie muszę pokrywać strat z własnej kieszeni!
+- **Porażka:** Przerywamy zlecenie. Wszyscy się wycofać! …Co tam pan ściska? Hm. Mówiłem przecież, że broń można kupić nową. Przeszkadza w ucieczce, proszę ją szybko wyrzucić.
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Hong Lu
-Standard
+Standard · R Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1569,7 +1555,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Zatonięcie                                                   |
 | Data aktualizacji         | 20250430                                                              |
 
@@ -1712,33 +1697,33 @@ Gdy 1 Sojusznik z najwyższym [Ładunek] użyje podstawowej Umiejętności ataku
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Haah... They're sending in the Reindeer team first? Hello, please tell Rabbits and Rhinos to hurry up, or there won't be any grass left to graze on.
-- **Poranne powitanie:** Sleep doesn't help at all. This pounding headache just won't go away no matter how many pills I pop... It'll keep messing with my head until I die.
-- **Popołudniowe powitanie:** It's a good idea to get a nice meal when we can~ Once these extermination operations begin, we won't be given any time to eat. And even after I die... I'll just wake up inside the Hatchery. And the only sustenance in there is people.
-- **Wieczorne powitanie:** Extermination doesn't end when night falls. It'll take killing every human in the area... for this staff's light to go out.
-- **Rozmowa 1:** Apparently I don't get that big of a boost from getting put through the Hatchery. Most of my clones are so... ready to accept their deaths. I wonder what differentiates me from the rest of me. It's a meaningless question, but I'd like to know the answer anyway.
-- **Rozmowa 2:** There isn't much strength difference between Packs except for the 1st Pack~ We just have different roles to fulfill. We're probably better than both the 2nd and the 3rd Pack when it comes to locking down an extermination zone and killing everything in the area. Probably.
-- **Rozmowa 3:** The difference between us and Wing employees and Association Fixers is... probably the attitudes we have toward our respective jobs. They're bound by something, like a sense of belonging or, more simply, individual interests, but we'll do anything as long as we get paid a sufficient amount for the task. Yeah, we'll do literally *anything*.
-- **Rozmowa po synchronizacji 1:** I didn't think there'd be anything difficult in life as long as I accepted the way the world flowed. But here, even acceptance makes the antlers take root and grow from my head, pulling away at the nerves. And it makes everything so... unbearable...
-- **Rozmowa po synchronizacji 2:** I told you time and again that it's not a good idea to stick too close to the Reindeer when on a mission. Is that simple idea so hard to understand...? Haah. What are you, a headless chicken? Quit getting in my way.
-- **Bezczynność:** Ha ha. Do I get to rest now? ... Thank you.
-- **Synchronizacja:** Don't be anxious... don't be... I have to empty my thoughts to endure this— Agh! Get lost!
-- **Wybór do składu:** Hong Lu #120. Ready to deploy.
-- **Wejście na etap:** Reindeer here. Entering extermination zone.
-- **Wybór w walce:** Can you please be quie— Nngh! Why the hell did you wait until now to call me up?!
-- **Rozpoczęcie ataku:** Focusing Antlers... Brainwave Charge.
-- **Przełamanie wroga:** Please... shut up...
-- **Przełamanie:** *Hehheh... Hehaha... Heeheeeheee...*
-- **Pokonanie wroga:** ... Much better.
-- **Własna śmierć:** Haha... I'll seeya later. The Pack... it'll come back in a stampede in no time.
-- **Udana próba:** Good enough for you? Then... let's hurry up with the contract.
-- **Nieudana próba:** Gah... Can't you relay a proper command for once?
-- **Zwycięstwo:** Some of the herd was lost, but... hey, at least we won't be getting culled~ Shall we return to greet the new Reindeer, Commander?
-- **Zwycięstwo EX CLEAR:** Ha ha... ha ha... ha... Whew. That was close. I was worried they'd cull me for insanity regardless of the mission's success.
-- **Porażka:** Huh? No headache...? And... am I back at the Hatchery...? Looks like 'I' failed the mission, huh?
+- **Pozyskanie Tożsamości:** Ha… Tym razem Renifery idą na pierwszy ogień? Przekaże pan Królikom i Nosorożcom, że jak się nie pospieszą, nie zostanie im trawy do skubania?
+- **Poranne powitanie:** Sen nic nie pomaga. Ten pulsujący ból głowy… choćbym brał leki jeden za drugim, będzie mi grzebał w głowie aż do śmierci.
+- **Popołudniowe powitanie:** Lepiej jadać regularnie~ Kiedy zacznie się operacja eksterminacji, na jedzenie nie będzie czasu. A jak już umrę i się ocknę… to w Wylęgarni, a tam do jedzenia są tylko ludzie.
+- **Wieczorne powitanie:** Noc nie kończy eksterminacji. Dopóki nie zostanie zastrzelony każdy człowiek w tej strefie… światło tej laski nie zgaśnie.
+- **Rozmowa 1:** Podobno… selekcja daje u mnie marne wyniki. Większość moich klonów… potulnie przyjmuje śmierć. Czym się od nich różnię? To bezsensowna ciekawość, ale chciałbym kiedyś się tego dowiedzieć.
+- **Rozmowa 2:** Poza 1. Stadem siła poszczególnych Stad jest prawie taka sama~ Różnią się tylko rolami. Dlatego… w zleceniach, w których trzeba odciąć strefę i wytępić wszystko, co w niej jest, ani 2. Stado, ani 3. Stado… nie będą skuteczniejsze od nas. Chyba?
+- **Rozmowa 3:** Tym, co odróżnia nas od pracowników Skrzydeł czy Fikserów ze Stowarzyszeń, jest chyba nastawienie. Ich wiąże poczucie przynależności albo własne interesy… a my, jeśli tylko dostaniemy dość pieniędzy, zrobimy wszystko. Tak, naprawdę wszystko.
+- **Rozmowa po synchronizacji 1:** Myślałem, że jeśli po prostu przyjmuje się wszystko, jak płynie, nic na świecie nie jest trudne. A tutaj samo przyjmowanie sprawia, że poroże, które przebija się przez głowę, wgryza się w nerwy. Coraz bardziej, aż nie da się niczego znieść…
+- **Rozmowa po synchronizacji 2:** Przecież mówiłem panu wiele razy, że na polu bitwy nie radzę plątać się przy nas, Reniferach. To po co pan podchodzi tak blisko i… ha. Plącze się pod nogami, jakby rozum postradał?
+- **Bezczynność:** Ha, ha. Mogę odpocząć? …Dziękuję.
+- **Synchronizacja:** Nie wolno się denerwować… żeby wytrzymać, trzeba opróżnić myśli… Khh! Wynocha!
+- **Wybór do składu:** Hong Lu numer 120. Jestem gotowy.
+- **Wejście na etap:** Tu Renifer. Weszliśmy do strefy eksterminacji.
+- **Wybór w walce:** Trochę ciszej… Ugh! Mówiłem, że jak masz coś do powiedzenia, to przed walką!
+- **Rozpoczęcie ataku:** Poroże skupiające… ładunek fal mózgowych.
+- **Przełamanie wroga:** Proszę… ciszej…
+- **Przełamanie:** Hy, hy… Hyha… Hi, hi…
+- **Pokonanie wroga:** …Od razu lepiej.
+- **Własna śmierć:** Ha, ha… Do zobaczenia. Stado… i tak znów tu nadciągnie.
+- **Udana próba:** Tak wystarczy? To… lepiej szybko kończmy zlecenie.
+- **Nieudana próba:** Khh… Mógłby pan raz wydać porządny rozkaz.
+- **Zwycięstwo:** Kilka Reniferów zginęło, ale… przynajmniej uniknęliśmy wybicia~ Wracamy powitać nowe Renifery, Komendancie?
+- **Zwycięstwo EX CLEAR:** Ha, ha… ha, ha… ha… Uff. Mało brakowało. Myślałem, że nawet po wykonaniu zadania mnie zutylizują, bo oszalałem.
+- **Porażka:** O? W głowie jasno, a skoro obudziłem się w Wylęgarni… to ‘ja’ chyba zawaliłem zadanie?
 
 ### 000 Władca Hongyuan — Hong Lu
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · H Corp., Ród Jia
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1750,7 +1735,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | H Corp., Ród Jia                                                      |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250814                                                              |
 
@@ -1987,47 +1971,46 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** So this is what Daguanyuan looks like from the zenith of Hongyuan, huh? Fuhu, then I suppose... ... I have need of this pretense no longer.
-- **Poranne powitanie:** It was too long. Every morning, I'd go greet my grandmother, pay my respects to those desiccated elders with a false, insouciant smile and... hah. Entertain them. But no more.
-- **Popołudniowe powitanie:** All that has ever brought me happiness and joy... I buried them beyond the veil of oblivion, beside the horrid memories of that day. Why exhume it now, when I will find only a hollow grave there—an empty chasm, like my rotting, festering left eye socket?
-- **Wieczorne powitanie:** Have I not commanded that you do not disturb me at night, when this lingering pain haunts my eye? Leave. Hongyuan has already seen too much death for me to execute you for this failing. The bodies I felled could form a mountain to reach the iron sky.
-- **Rozmowa 1:** The seat of Daguanyuan's Hierarch, beholden to the cretins they revered as elders, is no more. I will wrest the banners of the four great houses that once manipulated Hongyuan to their whims and cast them in the dirt. Henceforth... I shall be the sole, absolute lord of Hongyuan.
-- **Rozmowa 2:** You're that curious about these bandages...? Heh, okay. They weren't always this red, you know? These used to be just bandages. But... this hollow where the eye used to be never stops weeping this black, putrid blood, and try as I might... I could never stanch it. So they're always... drenched in this shade of red.
-- **Rozmowa 3:** Ah... with you in my hands, the twelve branches of the Heishou are now mine. Why did you resist, hm? You've cost me the precious Heishou... I shall visit the Heishou-Xianren tomorrow myself. I can't seem to have any real 'dialogue' with you Adepts.
-- **Rozmowa po synchronizacji 1:** On the day ruin came to the Kong Family, I plucked this abominable jade out of my eye, tainting this once jade-hued cloth red. The hollow where the precious jade of the Jia family once lay wept bloody tears like... crimson dewdrops(紅露 - Hóng Lù). Thus, Hong Lu it is.
-- **Rozmowa po synchronizacji 2:** The four great houses are no more—you are now nothing more than insignificant nobodies, to disappear amongst the teeming masses, for the Lord of Hongyuan rules alone. Thus, choose now: fall, swathed in the banners of your families, or prosper, beneath Hongyuan's will.
-- **Bezczynność:** ... Did you expect shadows to hide you from my sight? Hmmh... I grow tired of this.
-- **Synchronizacja:** Adepts of each Branch shall heed me: your Lord finds this present circumstance... utterly vexing. Educate them. Teach them what conclusion awaits those who dare wield the blade of rebellion to recalcitrate against their Lord.
-- **Wybór do składu:** The Lord of Hongyuan marches to war.
-- **Wejście na etap:** Heed my command, twelve beasts(十二獸)—assemble.
-- **Wybór w walce:** I rule with blood.
-- **Rozpoczęcie ataku:** Unleash the beasts.
-- **Przełamanie wroga:** To let oneself be shaken by this siltcurrent...
-- **Przełamanie:** ... Such insolence.
-- **Pokonanie wroga:** Never shall the green within you wake.
-- **Własna śmierć:** Reflecting back on the road that’s led me here, this is… but another path that I must take…
-- **Udana próba:** I will not pretend ignorance before understanding.
-- **Nieudana próba:** Pretense of understanding may not have been a wise decision.
-- **Zwycięstwo:** Withdraw now, Heishou of mine. The infestation from Daguanyuan shall reign no more. I hold you in odium, you hateful vermin whose sole pursuit in life is to cling to it; die, and become manure for Hongyuan's growth.
-- **Zwycięstwo EX CLEAR:** Yet another line is drawn: the stroke opens a path anew, blood as its ink... but with time, Hongyuan shall learn how I, Hong Lu, have reshaped this land's destiny.
-- **Porażka:** When has the first attempt ever perfected anything? Never, not once since I departed Daguanyuan. I need only bleed and struggle until it is over. ... I have more than enough venom to see it through, after all.
+- **Pozyskanie Tożsamości:** Więc tak wygląda Daguanyuan z najwyższego miejsca w Hongyuan? Hm, hm. A teraz… dość już pozorów.
+- **Poranne powitanie:** To trwało zdecydowanie za długo. Co rano składać babci wyrazy szacunku, uśmiechać się słodko do wyschniętych starców i zabawiać ich… Ha. Zabawiać. Więcej tego nie będzie.
+- **Popołudniowe powitanie:** Wszystko, co mnie cieszyło i co sprawiało mi radość, zakopałem, żeby zapomnieć o tym, co widziałem tamtego dnia. Jeśli teraz to odkopię, nic tam nie zostało, tylko pustka. Jak mój zgniły, ropiejący lewy oczodół, z którego uszło światło.
+- **Wieczorne powitanie:** Rozkazałem chyba, by nocą, kiedy łupie mnie w oku, nie działać mi na nerwy. …Wynoś się. Gdybym ścinał za każdy taki błąd… góra trupów w Hongyuan i tak już sięga sufitu z nawiązką.
+- **Rozmowa 1:** W Daguanyuan nie ma już głowy rodu, którą niańczą tak zwani Starsi. Tablice czterech wielkich rodów, które trzęsły Hongyuan, też spadną na ziemię. Od teraz… jestem jedynym Władcą, który rządzi Hongyuan.
+- **Rozmowa 2:** Aż tak… ciekawi pana ten bandaż? Hm. Wie pan, wcale nie był od początku taki czerwony. Nosiłem zwykły bandaż. Tylko że… z oczodołu ciągle sączy się czarna, cuchnąca, plugawa krew. Nie ustaje i nie da się jej zatamować. Dlatego zawsze jest… czerwony.
+- **Rozmowa 3:** No proszę… z wami mam już wszystkie dwanaście Gałęzi Heishou. Lepiej było od początku nie stawiać oporu i słuchać. Na próżno tylko ubyło Heishou… Jutro sam pójdę do Niebiańskich Starszych Heishou. Z wami, tak zwanymi Przodownikami, naprawdę nie da się ‘porozmawiać’.
+- **Rozmowa po synchronizacji 1:** Tamtego dnia, gdy ginął ród Kong, własną ręką wydłubałem ten obmierzły nefryt, a nefrytowa tkanina zabarwiła się na czerwono. Tam, skąd wyjęto nefryt rodu Jia, płynęły tylko bez końca czerwone łzy. …Czerwona rosa. Dlatego Hong Lu.
+- **Rozmowa po synchronizacji 2:** W Hongyuan nie ma już czterech wielkich rodów takich jak dawniej. Jesteście jedynie cząstką niezliczonego tłumu, a kto nie jest Władcą, ten nie stanie ponad nikim. Wybierajcie. Upaść pod imieniem swego rodu. Czy rozkwitnąć pod wolą Hongyuan.
+- **Bezczynność:** …Myślałeś, że jak schowasz się w cieniu, to cię nie zauważę? Ech… Mam już tego dość.
+- **Synchronizacja:** Słuchajcie, Przodownicy wszystkich Gałęzi. Wasz pan nie może teraz znieść… tej przykrości. Nauczcie ich. Jaki koniec czeka tych, którzy podnoszą miecz buntu na Władcę.
+- **Wybór do składu:** Władca rusza.
+- **Wejście na etap:** Dwanaście Bestii, które słyszycie mój rozkaz: zbiórka.
+- **Wybór w walce:** Rządzę krwią.
+- **Rozpoczęcie ataku:** Zdejmę bestiom wędzidła.
+- **Przełamanie wroga:** Tak niewielki mętny nurt, a ty już się dławisz…
+- **Przełamanie:** …Co za zuchwałość.
+- **Pokonanie wroga:** W tobie już nic się nie zazieleni.
+- **Własna śmierć:** Kiedy pomyślę o drodze, którą przeszedłem… to też… droga, którą muszę przejść… pewnie.
+- **Udana próba:** Nie mogę udawać, że nie wiem tego, co wiem.
+- **Nieudana próba:** Nie trzeba było udawać, że wiem to, czego nie wiem?
+- **Zwycięstwo:** Heishou, cofnąć siły. Na tym koniec ze szkodnikami Daguanyuan. Obmierzłe stworzenia, co pełzają w drżeniu, by ocalić skórę. Niech staną się… nawozem dla Hongyuan.
+- **Zwycięstwo EX CLEAR:** Znów kreska, znów kawałek drogi. Drogi zbroczonej krwią, ale… z czasem Hongyuan wreszcie zrozumie, co zmienił ten oto Hong Lu.
+- **Porażka:** Od dawna nic nie udawało się za pierwszym razem. Zawsze, odkąd opuściłem Daguanyuan. Więc trzeba krwawić i bić się, aż się uda. Zawziętości mam aż nadto.
 
-### 000 Dom Pająków: Piastun z Serdecznego Palca — Hong Lu
-Season 7: Kumo no ito · oti on akA
+### 000 Dom Pająków: Ojciec Serdecznego Palca — Hong Lu
+Season 7: Kumo no ito · oti on akA · Mechaniczny Amalgamat, Palce, Maestro, Korporyzm, Serdeczny Palec, Dom Pająków
 
-| Parametr                  | Wartość bazowa                                                                 |
-| ------------------------- | ------------------------------------------------------------------------------ |
-| Rzadkość                  | 000                                                                            |
-| Sezon                     | Season 7: Kumo no ito · oti on akA                                             |
-| HP                        | 66 (+3,03 za poziom)                                                           |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                          |
-| Poziom obrony             | poziom +2                                                                      |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza)          |
-| Progi Przełamania (HP)    | 50%                                                                            |
-| Grzech wyróżniony         | Pycha                                                                          |
-| Tagi                      | Mechaniczny Amalgamat, Palce, Maestro, Korporyzm, Serdeczny Palec, Dom Pająków |
-| Słowa kluczowe            | Krwawienie, Ładunek                                                            |
-| Data aktualizacji         | 20260402                                                                       |
+| Parametr                  | Wartość bazowa                                                        |
+| ------------------------- | --------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                   |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
+| HP                        | 66 (+3,03 za poziom)                                                  |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                 |
+| Poziom obrony             | poziom +2                                                             |
+| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
+| Progi Przełamania (HP)    | 50%                                                                   |
+| Grzech wyróżniony         | Pycha                                                                 |
+| Słowa kluczowe            | Krwawienie, Ładunek                                                   |
+| Data aktualizacji         | 20260402                                                              |
 
 #### Umiejętność 1 (×3): Rozbiór
 
@@ -2439,19 +2422,18 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 - **Porażka:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
 
 ### 000 Łowca zbiegów S Corp. — Hong Lu
-Season 7: Kumo no ito · oti on akA [Mnestic Experience]
+Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń] · Fikserzy, S Corp.
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Mnestic Experience]               |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]               |
 | HP                        | 84 (+2,9 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Tagi                      | Fikserzy, S Corp.                                                     |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20260611                                                              |
 
@@ -2637,7 +2619,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 - **Porażka:** Oh, my... There they go, scattering like beans again. Hmm... We can't afford to waste too much time in a District controlled by another Wing. Shall we withdraw before the venture turns sour? As for the Nobis who have escaped here... Well, other Ch'unokkuns should come hunting for them if they're slaves worth their rope.
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Hong Lu
-Standard
+Standard · Fikserzy, Stowarzyszenie Cinq
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2649,7 +2631,6 @@ Standard
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech, Oparzenie                                                     |
 | Data aktualizacji         | 20260820                                                              |
 
@@ -2855,7 +2836,7 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Opa
 - **Porażka:** I'm sorry. I hadn't imagined the request could fail... Yes, of course. I'll cover the failure compensation in full. It's just that... I simply can't understand what a person of such skill is doing in a place like this... Oh, I... never mind what I said!
 
 ### 000 Haute Couture:: Radiowęzeł Le Noir, 3. piętro — Hong Lu
-Season 8: Punctum
+Season 8: Punctum · Le Noir, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2867,7 +2848,6 @@ Season 8: Punctum
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 45%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20261029                                                              |
 

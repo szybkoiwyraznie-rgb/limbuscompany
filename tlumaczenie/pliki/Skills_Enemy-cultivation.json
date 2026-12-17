@@ -288,7 +288,7 @@
     "dataList[id=9102302].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Monet +1 za każde 8 (suma [Breath] jednostki i [Burst] celu) (maks. 3)\n[BeforeAttack] jeżeli jednostka ma [SnakeStance], Waga Ataku +2\n- staje się Umiejętnością [WideAreaRampage].\n- przy atakowaniu tego samego celu, jeżeli cel ma 1 lub mniej Licznika [Burst], Licznik [Burst] rośnie o 1 i zużywa 1 [BurstPoison]\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1",
       "kr_sha256": "c55f52f0355b36bb535a78e9ea6e5fd5656ec32700d6c18662cffd80ad40e90e",
-      "en_sha256": "8e216e8f8ff09292bd9a113dbe1a84405b3048af2209e46964d1af82a03bbc74",
+      "en_sha256": "dc950b5c038a8259396983827aba0ea8c1e4aa58df70251ed23174906540e445",
       "origin": "ai"
     },
     "dataList[id=9102302].levelList[level=1].name": {
@@ -305,7 +305,7 @@
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
       "pl": "[OnSucceedAttack] jeżeli jednostka ma [SnakeStance], zużywa 5 [BurstPoison]",
       "kr_sha256": "b4fd1b001be24eb7e2b22f5fc32b8e33b7982edabe289ce6ea3cea3a9a87e967",
-      "en_sha256": "d39b9d5f497bf123116e01f6086a59dee131a70e9849cf7da6c3b9af53d85a6a",
+      "en_sha256": "46c584efd5034ce318f886c3405c6b94e8baadcd595b8bd4d98f2b8981adeaf7",
       "origin": "ai"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#2].desc": {

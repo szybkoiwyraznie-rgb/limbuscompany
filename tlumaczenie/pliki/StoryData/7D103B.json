@@ -1,0 +1,164 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Don Quixote…>",
+      "kr_sha256": "ca9f52d23589f61254437995dc506532151dd2653d5ea4513c12891840ba5485",
+      "en_sha256": "f90b8efe6db080f40ab7323110a626490d123e6fe2bce1c767802fb1d0c9004b"
+    },
+    "dataList[id=10].content": {
+      "pl": "Smakuje… jak kredki.",
+      "kr_sha256": "b015977b3707c710484cc694538c45b601c73e0c23f99bc8400da35ac1ec892b",
+      "en_sha256": "1f525f82d616efae2fcdb4bdbab0d1f30225914b6c7a3e29e7dc7d48087018f9"
+    },
+    "dataList[id=11].content": {
+      "pl": "Kto by tu jeszcze grymasił na smak, pani Dulcyneo!",
+      "kr_sha256": "623c0251ecb09661e5aea7bcb62dc1547137f4ded061e21f8d520b401674e073",
+      "en_sha256": "784fb09fcf8ddca6c0eb5224f01d7cce44086bbb0a5a77f1a54063e7def7eb46"
+    },
+    "dataList[id=12].content": {
+      "pl": "Więcej smaku już się z tego wydobyć nie da!",
+      "kr_sha256": "ed2c143267ba2952d284a3d93f7dfff056dd187d959738af55efb0907013e4c8",
+      "en_sha256": "16c9bbfd6abfab57b53e4c30aa112a83db511179616ac0b9af2aa9ead65ac015"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wystarczy odrobina krwi, którą ludzie oddadzą dobrowolnie, a batoniki z krwi da się produkować masowo i bez końca.",
+      "kr_sha256": "bdbe4b55449b1fbf0410d18e428947ccc0aed5408bbf3432c8b38750fb595b49",
+      "en_sha256": "c80c5e8e9693a149149df67eaca99091a68f98c692e9da0843021f4a8b40e9fb"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Och. Wspaniałe.",
+      "kr_sha256": "53832cb88dab9d22e0e4c0773ab4d809d24dc605a7092cf28aabf9438c3f8349",
+      "en_sha256": "3696256302940bb84b0442acc150672ae9a78ac5c972a861fe99b824634d31b1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Zamierzam stale wydawać je naszej rodzinie w La Manchalandzie.",
+      "kr_sha256": "56c729f3209ea0c0655346157e78fdbd461394cd35b98ee581d436b4e237541d",
+      "en_sha256": "6510098480b3f4e2258383120e4a41b59168daa1df8f76d658e26615410de2ba"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zapamiętajcie wszyscy: jeśli La Manchaland będzie dobrze prosperował, staniemy się dumą wszystkich Krwiopijców.",
+      "kr_sha256": "40e5f956368af795f98b6272fed8743da4b0d2e57aca2eb43552ab8a01a466b0",
+      "en_sha256": "1e59f33007d21d8aed3b35d820f0acae375826beaf65ea189eac02e18a202c60"
+    },
+    "dataList[id=17].content": {
+      "pl": "Bo udowodnimy, że można żyć z ludźmi bez rzezi… bez krwi.",
+      "kr_sha256": "c3a4ac66f24285401217d788f0ff7aa6d3743081788d37a41db2a1851e1e1ccc",
+      "en_sha256": "f208764993d525b2325f7d4f7c70e152d2ddd0bdae9d83048a4cf9f33a7c132e"
+    },
+    "dataList[id=18].content": {
+      "pl": "I zapewniam was, goście zaraz zaczną walić drzwiami i oknami.",
+      "kr_sha256": "1d20fc71b7aa7527da407d7f0a1ee21863515fb828cabd06370c6991e52fdf60",
+      "en_sha256": "e63996dcfb16c741eb1234eab8dc72450f55237ab2555f6a8ea0cfea1841efd8"
+    },
+    "dataList[id=19].content": {
+      "pl": "Skąd Ojciec ma taką pewność?",
+      "kr_sha256": "0a7af5aeb14b592db198002fb65baea2b4fab0aa8aba9af23640e31edf7087dc",
+      "en_sha256": "1ec6649e1e956757ca5f739e32326317a597fe89c6f531902c55eaa053ddbec9"
+    },
+    "dataList[id=1].content": {
+      "pl": "To imię było moim ocaleniem.",
+      "kr_sha256": "00ed3bf8cdc7bc7761145ea93b70f317e7c269fe43fbaa9b1774d5f7c19953d3",
+      "en_sha256": "3825564972e091d995aeb664869f1ff6325b0eb95af39bd80a8cce344c6219c8"
+    },
+    "dataList[id=20].content": {
+      "pl": "Bo świat na zewnątrz był równie nudny jak ten, w którym sam żyłem.",
+      "kr_sha256": "939e498bd574f4278e4133b0237c8bdb7367320aeab94335ca977bc82ecaaeac",
+      "en_sha256": "080c13f6f881815cd4b42c71fccfb28ae24ca4694b770c59528fd25a266f36c7"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ludzie też gdzieś w głębi serca…",
+      "kr_sha256": "055f2ff15eb512c74f671b7df73b85f31c9379273cd236359883fd4ba3ea07a1",
+      "en_sha256": "1ec551ef1aa932be18530b61672d74200df9c1a75b68fad768b76981bbfb556d"
+    },
+    "dataList[id=22].content": {
+      "pl": "…na pewno rozpaczliwie czekają na coś, co ich rozweseli.",
+      "kr_sha256": "b882f465e92815d823ae337402e6e977c26e529800f334e837c2b7e1557130c6",
+      "en_sha256": "7afaffff3c9806888c4fe947b28981af2c273b0fd97562a51260a10b35aa66f2"
+    },
+    "dataList[id=23].content": {
+      "pl": "Przemyślałem więc sprawę dalej i chyba najlepiej będzie, jeśli na koniec parady wystąpię ja.",
+      "kr_sha256": "d19abd4f326c7cbf878e14eb5dc00470d524f43b1e8a58cd8c0538b122be5b27",
+      "en_sha256": "61fd55d65099aefdf51562e6ea2efb2a29702b7d2feb617057e696fff68e191f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Wtedy ludzie będą wiwatować i klaskać jeszcze głośniej, nie sądzicie?",
+      "kr_sha256": "b6393c8c119e2d844a5d6d2e2f314fe51412074c15df25b2fb4277cf905b896f",
+      "en_sha256": "fe0716232b8d49d7602c0bae16469d9a04ed0a90ba96a9e516908c817e823c91"
+    },
+    "dataList[id=25].content": {
+      "pl": "Oczywiście! Uszyję Ojcu strój, w którym będzie wyglądał wspanialej niż ktokolwiek!",
+      "kr_sha256": "2a4c0f9326e5d1503d5dabb8a0a807cb9b0e04dfeb7968b4b1797094b939493d",
+      "en_sha256": "1d1d81e642838f352574b1faddff2b70544ef03a83773b7cb05927df85606690"
+    },
+    "dataList[id=26].content": {
+      "pl": "Najbardziej lubiana i tak będę ja.",
+      "kr_sha256": "ed6238f8a4d68a58ffbb25bbb90074ffe2fa08a26439ad39e422fbefa5cad124",
+      "en_sha256": "b817937b99a0d0fc5c7ef46e50b8e7d5071b1d778c772e24d422ff130f204f7d"
+    },
+    "dataList[id=27].content": {
+      "pl": "W urodzie nikt mi przecież nie dorówna.",
+      "kr_sha256": "149aefe676666a8ac7d887b123a307fe0ab8a61fee6d4b48929fd30a6ee5d6b5",
+      "en_sha256": "1b2883462a4329ff1b5a030aa2d997fc9050c1ec75496cff1ab627c1b9a3e254"
+    },
+    "dataList[id=28].content": {
+      "pl": "Któż by śmiał przeczyć, że ty, lśniąca jak złoto, jesteś piękna. A jednak, Dulcyneo…",
+      "kr_sha256": "ce770c8b2e34425a49a3e0e1ff9467e4bf52bb7c02f97aee1f7cdfdd528a968a",
+      "en_sha256": "e926ec6a3478aed8f4da3cbd6ff5535a808ed9310c741802e2e8aded6a117f42"
+    },
+    "dataList[id=29].content": {
+      "pl": "Jeśli mają być same bzdury, to ja już pójdę.",
+      "kr_sha256": "4089f6a88d13a2e46d203620ff7e2ee1b446f6ea97ad8600b0c07908b5413b32",
+      "en_sha256": "87b68ad87179863e0738052ca782e3398413d5672de2f5f70ce067224ffbe6f3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Byliśmy istotami, które własny ród odrzucił, a ludzie uważali za ohydne.",
+      "kr_sha256": "bfb2e2994a3e805101f5fa75d1a169c1ce9cccf27a52af5f29bb5bfe99ecedf3",
+      "en_sha256": "f86c4894c246c7a72085fe683e7b7558c5354f08a7126fd3b4d68c58b72ddbd0"
+    },
+    "dataList[id=30].content": {
+      "pl": "Tak, stało się, jak mówił…",
+      "kr_sha256": "3f8d1e1ab1720405714cec463a00f73b573910605c35246ce1da463107c1d038",
+      "en_sha256": "385cb5f97149c5483694affcf67d5c4ba1064e84fa7b25ad9dbdf39c416d2472"
+    },
+    "dataList[id=31].content": {
+      "pl": "…La Manchaland zaroił się od ludzi.",
+      "kr_sha256": "823d8330c0448daea4b239ef7e361ea9e42139d21805b5808b7f0e6b5234e1ca",
+      "en_sha256": "3266fa534736218c3a8754285da262ded37669ed2d3294fca3cdbaafc9a4ecfc"
+    },
+    "dataList[id=3].content": {
+      "pl": "Przyznaję. Kiedy budowaliśmy La Manchaland, wszyscy się uśmiechali.",
+      "kr_sha256": "5a721764192a33b848f2fbd955768c5342ad262745b861e54e03ea99f5506b63",
+      "en_sha256": "0f586f4d29e8cde601f4ff7857d85fe5dff784f05625dbd2976d55789dccfa8d"
+    },
+    "dataList[id=4].content": {
+      "pl": "Bo myśleliśmy, że może zdołamy przeżyć na odrobinie krwi i batonikach z krwi.",
+      "kr_sha256": "92d1e83bbc6f9e5b98e7d5128698b9a7696e7aa4d187588ec96f4357436598e4",
+      "en_sha256": "310f8b0dd6b289b1558f44bf664f33a9ca7702bab04375ac730a4f9ec0087c63"
+    },
+    "dataList[id=5].content": {
+      "pl": "Spójrzcie wszyscy! Mamy prototyp ‘tego’, nad czym latami pracowaliśmy z naszą Balwierz.",
+      "kr_sha256": "92bcbeaee336701fdb280dabf7f0c9c5abb1f49525d7fe146daa5aaba96bfcd2",
+      "en_sha256": "0d2cf0f8a16e64a1259231890f23b95f2069d6d45936907a44451b20995d5976"
+    },
+    "dataList[id=6].content": {
+      "pl": "Co to jest? Cegła?",
+      "kr_sha256": "1d4a5982b4c8732194e3dc46073ed5e2709ea2b7c6de2b99c795b3fec0d19842",
+      "en_sha256": "fbd2a5057da0c0863b3cdf17f8d7a0c92f4b9113ecf86a488233634a6457bef7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Krew w skrzepie.",
+      "kr_sha256": "b3571c2d5e0f0feb962193c8d14630be31f4150914c5113fff99531d59516def",
+      "en_sha256": "a225a996e5a9b96e2252e7f713e4807417db7af2f92b863ec4a1c0e7bade03b8"
+    },
+    "dataList[id=8].content": {
+      "pl": "Są w niej wszystkie składniki odżywcze, których potrzebujemy do życia.",
+      "kr_sha256": "a85b06f0ed2fd4a54d56c1e6242cf3f889aa426a474f9570ce9f0dee95f8f73c",
+      "en_sha256": "1556da072c978841327f29cc253112e2545d8320e52521baeeacaa6fcdda8b98"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    }
+  }
+}

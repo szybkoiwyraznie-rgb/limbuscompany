@@ -2454,7 +2454,7 @@
       "origin": "ai"
     },
     "dataList[id=1101504].levelList[level=1].name": {
-      "pl": "Obrona",
+      "pl": "Obrona [Strzeż]",
       "kr_sha256": "9659373e714b40b15406e94a83334095ed5394bf6e1f8e72a81b023c5ee65bbb",
       "en_sha256": "582b0e9a952d65e1328c3d31c6d26b5c1689983e96dc52fdbacb6065a21d8865"
     },
@@ -2471,7 +2471,7 @@
       "origin": "ai"
     },
     "dataList[id=1101504].levelList[level=4].name": {
-      "pl": "Obrona",
+      "pl": "Obrona [Strzeż]",
       "kr_sha256": "9659373e714b40b15406e94a83334095ed5394bf6e1f8e72a81b023c5ee65bbb",
       "en_sha256": "582b0e9a952d65e1328c3d31c6d26b5c1689983e96dc52fdbacb6065a21d8865"
     },

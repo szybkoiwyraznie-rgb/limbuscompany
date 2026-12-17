@@ -1,19 +1,449 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Stuk, stuk.",
+      "kr_sha256": "7fda13b439b838509d72b520a72ce260b770ce0d80548512346e4841c9f46ff6",
+      "en_sha256": "36da662f0b20d5b29f01eb8e98e5d334dd2b4652e8ec0df36099d099340232ce"
+    },
+    "dataList[id=10].content": {
+      "pl": "Na pewno wszystko w porządku? Słyszałem, że ostatnio często siedzi pani po godzinach…",
+      "kr_sha256": "e1fdb12b54ea68a1f271dfac5f9ea967ff3dbd3f660a0009d78f719080c32386",
+      "en_sha256": "6732a6963ec0bc51f901e867538f0573ee43edfbfe1aacfe3216ced08d9aef30"
+    },
+    "dataList[id=11].content": {
+      "pl": "Aż tak zmęczona wyglądam… No tak, ostatnio Kierownik przydziela mi masę izolatek, tu i tam.",
+      "kr_sha256": "5f47445fa4c8741206c05f282438139f3f97f8c19389428bbb508ed41aacf4ed",
+      "en_sha256": "8edbd2d9788fc977d3640d31c287a11568b28a673f24e9b79208f8678b5ccd9d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ojej… Może lepiej porozmawiać z panem Chesedem? To bez sensu, żeby akurat pracownik Zespołu Socjalnego najbardziej odstawał pod względem socjalnym.",
+      "kr_sha256": "a980fa43485299d881928babf76ea73e083480189ec7431c59732e458778caa4",
+      "en_sha256": "53033b3722f2510133fdeedc6ab85d82270ab935624d652b1d10ec2005329296"
+    },
+    "dataList[id=13].content": {
+      "pl": "Sephirah to przecież nie ktoś ponad Kierownikiem. To on decyduje o tym, przy której Anomalii pracujemy.",
+      "kr_sha256": "a9bfaaa5ffbc3d8e12cf96908f4f469ac7a44277fc41ddf5385cb97c366382d2",
+      "en_sha256": "f7b59feed246b3aeaefdd2a01bd5fa37986a848a25f3dd5d72673b1d76514f56"
+    },
+    "dataList[id=14].content": {
+      "pl": "No… niby tak.",
+      "kr_sha256": "58f9eff6ede10a76c181f6de7bbf0f177c117a6715d301da4d2085cdba5d6c51",
+      "en_sha256": "37fcbff6ccb60921237f70a9b32858733869d9fc5c062dabb94889ffa28ec387"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ja za to miałem kłopot, bo cały czas dostawałem tę samą Anomalię… W środku przeważnie cisza i płacz, więc tylko ja do niej gadam.",
+      "kr_sha256": "26045b0541dcab25f256a164c38a7ca05039509b51a90bcc2ca2283176205530",
+      "en_sha256": "c18ce4edd4daba2e0ac902591ffd2141d1a30ee4aa15edcca09ae796dac75754"
+    },
     "dataList[id=16].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=17].content": {
+      "pl": "A jak już czasem coś powie, to same mętne bajdy… Jak to było, że niby kiedyś była ry…",
+      "kr_sha256": "1672806a3b03c4e6cb4c4dccf65d08770d5cff179103fc693d1c4444bcb4d53b",
+      "en_sha256": "cf363514da954aa6e83a89ca5805481b82606eb06fdc87c088e1b92be4ac0208"
+    },
+    "dataList[id=18].content": {
+      "pl": "Rycerką.",
+      "kr_sha256": "89fcf8c15e3bc206671a95f1f416067b68e1991945dcc20e8add06a461410dd1",
+      "en_sha256": "7befa15640d773df229c5995d86795dc545ba04a61fffd6ae471cfb41ee5b1ea"
+    },
+    "dataList[id=19].content": {
+      "pl": "O, właśnie!",
+      "kr_sha256": "f04ce14102bfeaf1be46166daa1cd2f78f2e9bb741645b701b1e3398b2aba276",
+      "en_sha256": "891900532e233e96dd17f3edd7884b19bc6b42184d1f776c20329c7fa89cdced"
+    },
+    "dataList[id=1].content": {
+      "pl": "Już same jej kroki ociekają przygnębieniem.",
+      "kr_sha256": "0252fe5803ab99fc197cae92d6637dbd440a7b3de601e58ccea264684e594e59",
+      "en_sha256": "f89abdd070a99a10c34fc26fcebd591a7595b549a861541276d180d8533b5ab2"
+    },
+    "dataList[id=20].content": {
+      "pl": "Teraz też idziesz do… O-01-73?",
+      "kr_sha256": "7120661c70844e47365646ed3f501359193eb0276fab9fa27e4580f863060420",
+      "en_sha256": "02d48fc203adac34d0731c65e913ecad9f241d5eb8c97bd19265f5ab70cd4ccd"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nie… Odkąd ta Anomalia coś mi dała, Kierownik w ogóle nie przydziela mi już pracy przy niej.",
+      "kr_sha256": "5a3084bbfa9d2d5b5c7f2f5b07df5b1815f802ec734a5b476982bc0fe3bc7e4b",
+      "en_sha256": "d7a90e5f0d45c61c74c12a79a37a2e91a0a0e6055d9fa16eb3e71221b5f2e3ec"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ostatnio byłem naprawdę wykończony… Więc to nawet dobrze, ale trochę się martwię, czy mnie przypadkiem nie odsuwają od roboty.",
+      "kr_sha256": "0dbc227ca5d7050cbe53af945686dfeec607f80480d1d96c4b46e0be9da9a7c9",
+      "en_sha256": "90e36381a9e4c8710d805d65bdedde0a50fefaacfcff13b25e866a7cef97dce3"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Ha, ha. To może zamienisz się ze mną grafikiem?",
+      "kr_sha256": "7c4c251421f9f33ce6cec73c1a5cb529fc63b413244d5c0a5fed877df818600f",
+      "en_sha256": "99cd4989cad02ecafba223fc933da92f7a6b54ed779a3f7ed72b4fac6c11b635"
+    },
+    "dataList[id=24].content": {
+      "pl": "E tam, pani Rodion to as naszego zespołu, dlatego daje pani radę z takim morderczym grafikiem. Ja jestem za słaby…",
+      "kr_sha256": "712d4536a2d3763b18242740dafbc01c12e0c4f9813d22d717eb123c05538c48",
+      "en_sha256": "fcb73a94f344ba044c9ef08d3cd542472516fffdd87160e833e1277e6e531de1"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach, przepraszam. Chętnie bym jeszcze pogadał, ale naprawdę muszę już lecieć…",
+      "kr_sha256": "5461ad25c75ad86c682b3ff6f714de806a610b57e25aa6dd18e29ccda7a95453",
+      "en_sha256": "950622b04a67b63193d73c0b52fdff63fb31e00a13aba461709b14109354718f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Dobra… Leć.",
+      "kr_sha256": "41f9e9888ff5b455dd4fe6f81b00f5359a0ca9971eeee4fa5238f5409d857e41",
+      "en_sha256": "769be2b64b9f6a78948b1bded682a9bcca393d535b97046aa506f8235da9f1a8"
+    },
+    "dataList[id=27].content": {
+      "pl": "Powodzenia~",
+      "kr_sha256": "9e146a49b23c9a526c420dcafebfec9ee242bb3ed80a71f2e38ea0812d67203f",
+      "en_sha256": "4d6c26e6143a8e53110e1d36de565349641ffa53e1c891c23c4b58c7a1d546a3"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Rodion odprowadza pustym wzrokiem pracownika, który powoli się od niej oddala.",
+      "kr_sha256": "3e3066c404498f343278b17e78a7154fa71a377568cf35cfa9152f2ef90fa4c3",
+      "en_sha256": "8068efc5203ec8f2bf5132bca9879edb29987b7c0589b895b27b2f11974bc13a"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nie patrzy na niego.",
+      "kr_sha256": "124cf080392f69d45f9dfa6000de2058900d6d777f49937d57dd315059eeb24c",
+      "en_sha256": "bfdfc3f434d70cdae7a6f1d442f327ea01b66f02b510388071133d327224ab89"
+    },
+    "dataList[id=2].content": {
+      "pl": "Z każdym kolejnym krokiem w korytarze Zespołu Socjalnego zdają się wsiąkać natrętne myśli i niezadowolenie.",
+      "kr_sha256": "38d7f91065676447a44c14f822f1e9c15853df14b0ab21ac352f552e43db3dfd",
+      "en_sha256": "67483fd308177154b38da964e192e88171493316f125a04417d98b283adf0fbc"
+    },
+    "dataList[id=30].content": {
+      "pl": "Patrzy na to, co unosi się nad jego głową…",
+      "kr_sha256": "ce05a93506cf6a0640c7f4b7024888641caac444682ba63c294c6ff1fe5f8162",
+      "en_sha256": "02577b31e29d754747c90d1e026fcf5013b53e12f2d6785374fe4deb51faa42b"
+    },
+    "dataList[id=31].content": {
+      "pl": "…na znak podarowany przez pewną Anomalię.",
+      "kr_sha256": "ab8340357ab441a06abf566581cf64d0888b249c1d642d7ced87996e47e7d88d",
+      "en_sha256": "dcde0896d10d31d27681b145f32fb7c438bad60e61b003730e909fc0fd863686"
+    },
+    "dataList[id=32].content": {
+      "pl": "To błogosławieństwo.",
+      "kr_sha256": "b181e5bf4aea3fc945ebb0f1a094fe481ffff098e9f591a2bc1d723ddb65ab6d",
+      "en_sha256": "9ce870bd473a46352748b6fd6ec9180868688d330de980d6eae5495768a6d113"
+    },
+    "dataList[id=33].content": {
+      "pl": "Błogosławieństwo, którego dumna rycerka udziela osobiście, kiedy postanowi kogoś chronić.",
+      "kr_sha256": "974a47f4a14b1da7ecb394b1d66d160a5f6bc67e94a2e6cc1620468df1c6ecb9",
+      "en_sha256": "0d988fd00ea97a834fdd56f6511451bad0d9e5fdf6a0ff41b0dca85a5c3d6bbe"
+    },
+    "dataList[id=34].content": {
+      "pl": "Skutecznie chroni pracownika, gdy przyjdzie mu walczyć z Anomaliami albo stanąć do Próby, ale…",
+      "kr_sha256": "75bbe1d61c9a7abde55ad4f748613ccad9f6f22bff1fbf91f3801d8660d1b239",
+      "en_sha256": "c936b8df712590b32c3fe8b1598e9bbdaa196f35857ca8114609da46249b6ad2"
+    },
+    "dataList[id=35].content": {
+      "pl": "…dla niej nie ma to najmniejszego znaczenia.",
+      "kr_sha256": "ebe0cbe65b051d59b7ea8ea19a0fa151e66f6d75354849cf191ed4010b535f99",
+      "en_sha256": "60f0a1596f1b578a9df3d93dd153848eb085c4742532edcc82ebb964998ff520"
+    },
+    "dataList[id=36].content": {
+      "pl": "W głowie kłębią się tylko myśli o tym, że to nie ją ‘wybrano’, i zawiść: czym ten odchodzący pracownik jest od niej lepszy?",
+      "kr_sha256": "b5bcd4cd7a7dd877f02a158c335d4ec57a066ad161d542e4bad67702afdc3eb2",
+      "en_sha256": "d43e1297a301c9acdab4cf6358928d64b5fcc2f25ba67669e5aa3911a13a31e3"
+    },
+    "dataList[id=37].content": {
+      "pl": "Może tylko świdrować go wzrokiem.",
+      "kr_sha256": "4da529749b81e163e4695f01c1b51bd1fde9da15da5cb7ceaa338d2958ea6bc6",
+      "en_sha256": "6df8ac9fa885df788822394d2703bbfdaa5f0066753323bf20525be717cd12e3"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Rodion przeniesiono do Zespołu Socjalnego z innego zespołu, kiedy ten dopiero co go otwarto.",
+      "kr_sha256": "fae94937999cfab209c2ace21535a487f2a27000a7ce7992873ff99c7774e82e",
+      "en_sha256": "c5d4b7da41e2eac3e277de66ddf88f64ffbc3fd45fc2ee0db448b8c2bdc020bb"
+    },
+    "dataList[id=39].content": {
+      "pl": "Powód, dla którego Kierownik tak zrobił, był oczywisty.",
+      "kr_sha256": "c11440ee3f192ec5c19764a8b9497fd47153fbf6e5ae169ee24f871c51996ed8",
+      "en_sha256": "ad1aeb39ad718f4e9aa96aefa0ad8ae7e6486a0ec5bbf19f8b26b0f9557ffc5a"
     },
     "dataList[id=3].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=40].content": {
+      "pl": "Pojawiła się nowa Anomalia klasy WAW… Rycerz Rozpaczy.",
+      "kr_sha256": "cce068ccc0dfd3d1cacfa772b4edc10a5ab2203dd8473d89f095a3029140acb4",
+      "en_sha256": "41348a0c609853a25b6031e35f3a15fcb74e58ecc6c25b875c4128678305d40d"
+    },
+    "dataList[id=41].content": {
+      "pl": "Do opieki nad O-01-73 trzeba było sprowadzić pracownika, który coś potrafi.",
+      "kr_sha256": "0251e4a30f332f3ee43fc661a8d481e5c511d727ec0583a38fb190fb3facff81",
+      "en_sha256": "0ac6e0935ba47bc69cd006a9582203cf19aa8ced22e3a3dace42367f178fd4f3"
+    },
+    "dataList[id=42].content": {
+      "pl": "A ona jest całkiem niezła. Pracuje tu od dawna, a już samo to, że do tej pory przeżyła, dowodzi, ile jest warta.",
+      "kr_sha256": "7ac7da96b5dcb8cd7ec20bb263c811165e57eafa64f7bc81fcd482e6fa969736",
+      "en_sha256": "4859120109e957667b05b842988abad1fad8dbaac9c81ec07c4bdc8340067c45"
+    },
+    "dataList[id=43].content": {
+      "pl": "I tak Rodion jako pierwsza zaczęła się opiekować O-01-73.",
+      "kr_sha256": "5cb0d0462e03d41f0d94428602d3e34ed1889ba2b41f21e0eb95094fb2193f6d",
+      "en_sha256": "3ca8e2a1082686b4102828c220f78ce0fb8f64f02fc7de137522df0c89b5da28"
+    },
+    "dataList[id=44].content": {
+      "pl": "Dobre było to… że sprzęt E.G.O tej Anomalii był całkiem niezły, a sama Anomalia była dla niej dość łatwa w obsłudze.",
+      "kr_sha256": "16b17c1d82368b42332a6046451c7db31cf63e13a086324e1e838f0c1488fc18",
+      "en_sha256": "3b44c24568127e791c76bfcb746e2b7750a84c7289d1d136b5f1b6667c5c9cd3"
+    },
+    "dataList[id=45].content": {
+      "pl": "Złe było to… że łatwa była dlatego, że małomównej, człekokształtnej O-01-73 mogła zwierzyć się ze wszystkiego.",
+      "kr_sha256": "ae7e669b306443ebd9615911c04fa16980b9f37a989876e7466e22243cc5bbc9",
+      "en_sha256": "4ed0a61e750160e7cd7acea0830dd180f232ec7afcdc0aa300ebfb6f06903bec"
+    },
+    "dataList[id=46].content": {
+      "pl": "I dlatego poczuła do Anomalii pokrewieństwo i bliskość… niestety.",
+      "kr_sha256": "60af91367cc4240125fd31559690e3e1dbebb47d5ddac6d8e7478ef5295d3a6a",
+      "en_sha256": "5d74c89a4305bfe2082a74674cac2af778654a46b56511139b6aedae636f65fd"
+    },
+    "dataList[id=47].content": {
+      "pl": "Co musiała czuć, kiedy od kogoś, kogo uważała za bliskiego, nie dostała błogosławieństwa, symbolu tej zażyłości, i zobaczyła je u kogoś innego?",
+      "kr_sha256": "ea042edda99c6a80b8940c170d53a7d714823261d3728ec26c7a66c805e0378a",
+      "en_sha256": "0e5efcdf542b8a2e8ff5df97b4a294d2a279247f80a6caf16e478e3023cd5c5f"
+    },
+    "dataList[id=48].content": {
+      "pl": "Może po prostu za długo chodziła w sprzęcie E.G.O i przeżarło ją to przenikliwie zimne przygnębienie.",
+      "kr_sha256": "a9822f63de4b1a8d227f89fa0efa6213d2fcad9f3f53c8ac1e2ea45404412364",
+      "en_sha256": "0e5ab172255ae33cd5c9e4854ed31a62c143af80785e0b98a1339a324dfeb18b"
+    },
+    "dataList[id=49].content": {
+      "pl": "Wolałoby się, żeby tak było.",
+      "kr_sha256": "00e63c9a6826999b659c8a24df2bd5d98d246adbdfe13748625f1b6c30f723de",
+      "en_sha256": "806a9cacaf9ddefa6b3687d4429943967579f411be9693b27310719e18739838"
+    },
+    "dataList[id=4].content": {
+      "pl": "To uczucie wwierca się jeszcze głębiej, kiedy mija izolatkę, do której tyle razy chodziła.",
+      "kr_sha256": "b8175b315c4b5f6511e52b328aeed127032a84f92c4aac8b3c92e0bcd71d2fd7",
+      "en_sha256": "8ceb7da524226888639e6c5f5c881de7e237f347c58be68b832651ee7295cd51"
+    },
+    "dataList[id=50].content": {
+      "pl": "Bo wtedy od początku nie musiałaby czuć, że ta Anomalia ją zdradziła.",
+      "kr_sha256": "63f397829e11df24728bddbf944aebd5635aafb99aa38813dbed7ebbcab7a112",
+      "en_sha256": "4baf6028b791daab1c7b58bb686c80a9d52d3fe46ce5a0b090e8b2610a430c31"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Prawdę mówiąc, decyzja Kierownika była przejrzysta.",
+      "kr_sha256": "3ade84448346a11244cf36f8a55ff309798469fad99ae636b6685c5c832248a9",
+      "en_sha256": "c159c3d0ec5eaf2d22b6748f303338823cc97379de912b276a64fb5b83f379da"
+    },
+    "dataList[id=52].content": {
+      "pl": "Lepiej dać błogosławieństwo pracownikowi, który jeszcze niewiele umie, żeby dłużej przeżył, niż marnować je na kogoś tak dobrego jak ona.",
+      "kr_sha256": "dfc3f4e27fad9ab63b37aef2142219ab792adedf6d54d8e2d8bf62012c1e20fe",
+      "en_sha256": "f0c65cb2c967f23fbf013a0e090a3400b97ab4f7d908e7cf8aec9c9ef717eaf7"
+    },
+    "dataList[id=53].content": {
+      "pl": "Dlatego celowo zmieniał jej przydziały, żeby błogosławieństwa nie dostała.",
+      "kr_sha256": "d144744241dee9b0fc53cc6dfb0c89c04a19abadc40cd6c6ba04b757b0665ec3",
+      "en_sha256": "e77def28acfc242e610cca49bbe10fc32690238427d293daf39650efb62e3405"
+    },
+    "dataList[id=54].content": {
+      "pl": "Kierownik przecież wie. Jeszcze zanim umieści Anomalię w izolatce, wie wszystko o tym, co ona da.",
+      "kr_sha256": "329bee55b71ec4c7c8c88cc5fa3cef73789d080aef49c2c5de0640ba2c97965a",
+      "en_sha256": "cc42afe714be07032f27c6e0fbe8e7f0e33a70ee2728b46102fb529a355bd95c"
+    },
+    "dataList[id=55].content": {
+      "pl": "…No, to nieistotne, więc lećmy dalej.",
+      "kr_sha256": "e91c5882aeeb176c34d0b886508c96c48d14563de59d954fff5d2f60b72b7916",
+      "en_sha256": "a9faee51c98842d6637ab2c30d0d330c6b53e9635cdb6eb8764ae8a18a2e1c94"
+    },
+    "dataList[id=56].content": {
+      "pl": "Istotne jest to, że Kierownik nie ma jak przekazać jej tego, co myśli.",
+      "kr_sha256": "1af2eb2332752f791760d154d0abb8d2152e990e5ba8e9ebb1e6b33633ecb9aa",
+      "en_sha256": "26cae7c4add18fdbdac91ac57a2dfc96a54afc06423a77d49efee545f4c2019f"
+    },
+    "dataList[id=57].content": {
+      "pl": "Pracownik, któremu brakowało umiejętności, po paru dniach i tak skończył zimnym trupem w tej bezlitosnej firmie…",
+      "kr_sha256": "8f7dad67a20e4b815729973e4a7eea9e63640c5cf45abf74c5fa46ffed95b940",
+      "en_sha256": "cacd5fb021411f2579e484cc304775ced6732ef9ba629a704a072b3bd5eeee11"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Dawno się nie widziałyśmy.",
+      "kr_sha256": "909b54350e9707bf3ebe652db188f301eac85f4755c3fc83817072484caca612",
+      "en_sha256": "ba02816a8aea7e8f908943e79c36d224595b15d790a07d0a639a4fbe0a9efd9f"
+    },
+    "dataList[id=59].content": {
+      "pl": "Anomalia, której podeptano nawet nędzną dumę z tego, że chce kogoś chronić, uciekła, i spotkała pracownicę o lodowatym spojrzeniu… nie, swoją dawną przyjaciółkę.",
+      "kr_sha256": "c6aa19a0159c37255f7ef25bf5eb922d8ce69691617f33d69aa9281abf54ddc1",
+      "en_sha256": "da459329fcd7dc52e2989570cb85a5b46274eb7b5fdd7073b36df51f39e8c30b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jakby pytało: “Czemu nie wybrałaś mnie?”… To serce pełne żalu.",
+      "kr_sha256": "56bb6eb00469c51ff16c2147625e401e5bf98e66457e739ace6e5668d62b995d",
+      "en_sha256": "795a8ea492d0804bb7ddc71d6996d1b2439262c156244798857ca03a29ab72c9"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tak cię pokręciło, że nawet nie odpowiesz.",
+      "kr_sha256": "e845bbe644899553d2732fdf8e0028d280e96ee890d1f628ebbb79e4555ffcb0",
+      "en_sha256": "663427ac52ac66b8e4b75deafc8e890f715548c48ae3e858cac1bfc071a882d7"
+    },
+    "dataList[id=61].content": {
+      "pl": "Pewnie znowu się zadręczasz, że kogoś nie obroniłaś. Bo ty już taka jesteś.",
+      "kr_sha256": "d1977ef666c013a47d0afc44af7385309827470aefc9176118c5eb51635a6b07",
+      "en_sha256": "64dca42feeb96a3e4ee1a61fe7e680f730076e41702ff81a772123b4b2284bbf"
+    },
+    "dataList[id=62].content": {
+      "pl": "…Skoro tak, to trzeba było wybrać mnie.",
+      "kr_sha256": "f5f3a8540792188c0cb49219a5d5e56cb3b8654019689acd274cc6db6dc9c218",
+      "en_sha256": "3b0aa15ca8245b9578dbc7900d1ab3bc38cb7936a95d7eda2c37811eb2dc83ae"
+    },
+    "dataList[id=63].content": {
+      "pl": "Nie zginęłabym tak głupio jak tamten dzieciak.",
+      "kr_sha256": "1ed88e2f17f5cec8526003b3f4503e44fb7787e4ebf906a6a6ecfff51c9ef349",
+      "en_sha256": "6e0e269abea47a01c02e5fabff2bfc2523ec380884965ad15f670503b9d4ae5c"
+    },
+    "dataList[id=64].content": {
+      "pl": "Czy to odpowiedź, czy gniew, który podsyciły te słowa… szlochający krzyk rozdarł przestrzeń.",
+      "kr_sha256": "5ece052898e2fcea44eeb37346fd27ef335f8ceb3bb72a22b29a404a1d2481c2",
+      "en_sha256": "79e21e3f57f123b24166380aa559d64079925b1db5d556bb55612b7f306f803c"
+    },
+    "dataList[id=65].content": {
+      "pl": "A zaraz potem wokół Anomalii zebrały się latające rapiery.",
+      "kr_sha256": "999f92be4caf1ef75e7996056c65680c15db556f09eff81a46564cc92658d12c",
+      "en_sha256": "63cba2ac29d955aab73b7e6776ea99b06bc47e9caaa437ad0cf91039fb731708"
+    },
+    "dataList[id=66].content": {
+      "pl": "Chcesz we mnie wystrzelić mieczami, które wykułaś?",
+      "kr_sha256": "c83124d879aaf3c2854b1873531b1601669db354546ad6386081cc54b6f2bd59",
+      "en_sha256": "bcbf5341256db53404ac642c03ec945617bacf7176175d5d4fe86c726e8de92a"
+    },
+    "dataList[id=67].content": {
+      "pl": "…Dobra.",
+      "kr_sha256": "d70c8f952c43d521fdba4dcba401dcdb25e6925ecfe64352d16d9c58108eb86a",
+      "en_sha256": "247376dd4ea6466948c6d59e8f007d608000f739e8ff48f4cc8266333ed84861"
+    },
+    "dataList[id=68].content": {
+      "pl": "Rodion też, jakby wiedziała, że tak będzie, unosi miecz.",
+      "kr_sha256": "daf4d367afb9901ffac3504b9c9675353b2020e339d9b088361515af23695371",
+      "en_sha256": "58425ec8724248a07baf675d7f3e02de8f8776f7a8c134e1168880c38844c4ac"
+    },
+    "dataList[id=69].content": {
+      "pl": "Miecz dokładnie taki sam jak te, które unoszą się w powietrzu.",
+      "kr_sha256": "37be70f13430928b8fd95ad44d2c0bc443d95aea0cabf9a5b9953af6e2895470",
+      "en_sha256": "e232e481188434bc7ebde91896054e9fd1066677f570597428f3100251337f68"
+    },
+    "dataList[id=6].content": {
+      "pl": "O, pani Rodion. Ciężki dzień, co?",
+      "kr_sha256": "120c9a25221a6f591dcb9322b0d01ad874a6908d0fdb8840455426b953b5b16f",
+      "en_sha256": "929352409df83c1acf0b831dc8b054bdb151d80f78d3cdca6a28a7503ef93373"
+    },
+    "dataList[id=70].content": {
+      "pl": "Wciąż… to, że mnie nie wybrałaś, boleśnie kłuje mnie w serce.",
+      "kr_sha256": "43a7fe4db921a70a5b12452680e43011f0f0b39726071f6f1dd1cdf130225642",
+      "en_sha256": "b9fba033efe5d0889f93c239bd217383654080945b66aed2bb5bad0cfc129eb0"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ale pomyślałam, że nie mogę tak w nieskończoność.",
+      "kr_sha256": "4bf868208c7eeab8b4946826cb574269b6fbb2637e9df58c7e338d1b571ec78f",
+      "en_sha256": "da50e5186dbe5c2ef2c3ecd54f966d4c34ddf8eddc80be6445b84e0c5610bbdd"
+    },
+    "dataList[id=72].content": {
+      "pl": "Mam masę roboty… i mnóstwo pracowników do pilnowania. Nagle przybyło całe stado świeżych, zupełnie zielonych żółtodziobów.",
+      "kr_sha256": "3e3d1c8c3f36cb0fb184edbcfb49d20a770cdef50355fa4076040f4a9ff73d2c",
+      "en_sha256": "e233ace1021ebca232b1df11e9114894a8daacd62a534224575921b0a498b217"
+    },
+    "dataList[id=73].content": {
+      "pl": "Na Górnej Warstwie podobno jest jeszcze gorzej. Pani Malkuth chyba w końcu nie wytrzymuje zmęczenia pracą, bo mówią, że ostatnio robi się coraz dziwniejsza.",
+      "kr_sha256": "71cbb508798e2e40e5407ed98ae8a2038b1a1f35dfae417fdc702400a86088b0",
+      "en_sha256": "c7f57b21aaaebbb7c0e0085324eb96534237374754ad9c7b8ce9a9c6eb2657ad"
+    },
+    "dataList[id=74].content": {
+      "pl": "Więc muszę iść tam na górę z pomocą.",
+      "kr_sha256": "8f4822ed205db8c0f1fdb30df0c1dfb094fccb6d44fc12196c20769cb22873aa",
+      "en_sha256": "2b4894a505c8e3d3178d7bee06d591f9bdd19f7fafee3d6a0accf8574893a151"
+    },
+    "dataList[id=75].content": {
+      "pl": "Dlatego nie mam czasu, żeby się z tobą długo szarpać.",
+      "kr_sha256": "2ab81bf7e35b46619d11a49e82ac32658e457509c5fdd46a2f5de4ccefcc2a12",
+      "en_sha256": "0b91a705f4f4c04d1b1e16743d8de320aafa3b3533c7f29f23d611ad858a68e6"
+    },
+    "dataList[id=76].content": {
+      "pl": "Rodion, jakby podjęła decyzję, mocno przygryza wargę i mierzy mieczem.",
+      "kr_sha256": "aa441ffc4b262dcf1f6a6093d259016c97ab062fbb16b653522faa243d615ce5",
+      "en_sha256": "cd2b4b02d06b6b47f26fa4160a8f8b9cd573018767f110fc10597b61d0ef7278"
+    },
+    "dataList[id=77].content": {
+      "pl": "Nie zostało mi już nawet trochę dumy, ale na barkach przybyło ciężkiej odpowiedzialności.",
+      "kr_sha256": "5be1e166feb4433683ea8550e23eab47c7167758bba42b4f2ac134ff02b60a47",
+      "en_sha256": "d0907d1d3097e6b4ecf91120a4bfd458046a142ae21a22c693d10d6c90d59b3d"
+    },
+    "dataList[id=78].content": {
+      "pl": "Więc… chociaż z nią chcę sobie dobrze radzić.",
+      "kr_sha256": "2f59a27c79a381dcf578f1bcc9b124f2b91c562cb04fd9ceb2c1ee0f74c3c53c",
+      "en_sha256": "573ee856d619cfc62087db5f2edaafa9f5939d8e797843aa9ecd49ec96956317"
+    },
+    "dataList[id=79].content": {
+      "pl": "Wracajmy już, O-01-73.",
+      "kr_sha256": "e662a1b0f8fd931471ee265b56ba0c67bcc9a441804e1402613ce3ec633950e3",
+      "en_sha256": "cc5b76659f5e8650ed5a64a8d6a579aeeb3f1792ee2948fbc815c44c38e5ba8e"
+    },
     "dataList[id=7].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=80].content": {
+      "pl": "…Rodion pewnie i tym razem stłumi Anomalię i przeżyje.",
+      "kr_sha256": "ff28ea3f370c30ebbaba462b05a1cf7efa766b1bb197c011f3a216754be78595",
+      "en_sha256": "d329fcba860a3e06e4cacca3940d0377047775b7eb6f5b1cebfba035e0890d5c"
+    },
+    "dataList[id=81].content": {
+      "pl": "Ale dalej będzie ją dręczyć przygnębienie, które ją zżera.",
+      "kr_sha256": "25a996a7d87e1e28af31ebc763ee878bc3e9a4d898febbeb18060c914ba2cbbd",
+      "en_sha256": "3136b34f91ebb6063af1ca4a49c62dd0af884679b93aa934de3e72141207df86"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ponieważ dostraja się do sprzętu E.G.O mocniej niż inni, może być silniejsza, ale też głębiej ją przeżera…",
+      "kr_sha256": "8132e59a6909007395ae099b12f0efe0beb40fc3f698eb6e13079a5acc21faa7",
+      "en_sha256": "fcdb3e3c2ca754a56ac459940df73f4b430e29dc8499b8a711ffdd0efa4ce256"
+    },
+    "dataList[id=83].content": {
+      "pl": "Im więcej czasu minie, tym głośniej głos tej Anomalii będzie rozbrzmiewał w jej głowie i ją męczył.",
+      "kr_sha256": "0ed8557e0db422d2aac81ebac47a1999e0cc3c41db05adb17d44706419a04f66",
+      "en_sha256": "e5cb746569b18a1246980a01cf1a5f1134874aaa11faa335c6ec7a6668ae8390"
+    },
+    "dataList[id=84].content": {
+      "pl": "Ale mimo to. Mimo wszystko.",
+      "kr_sha256": "748608bf9fc688182551b8fc5af227464994dfe4e41e0fb683a99488ae7ba80c",
+      "en_sha256": "9ace958c6c9f9c464517706856c62c4d91ca6e6c180504a1499ca7019cd2234a"
+    },
+    "dataList[id=85].content": {
+      "pl": "Rodion będzie zaciekle pracować i walczyć, żeby wywiązać się z powierzonej jej odpowiedzialności.",
+      "kr_sha256": "6473c86d0fad1c6dd4fe10f9c7de184fd34629e56b63a2320e586245af24d54b",
+      "en_sha256": "65b179c626640f53fd77aec3187538429a1deaa26d85a05efba6e78f1dfac7e2"
+    },
+    "dataList[id=86].content": {
+      "pl": "Bo myśli, że tylko tak… może kiedyś zostanie wybrana.",
+      "kr_sha256": "417558209dc473fe6677dce348ce680742327ebd52472bc07ede016c75c0e299",
+      "en_sha256": "7219caac45ce729616c29aec91c761bd84a9b43b03dac8454899fb3b8ac12c9e"
+    },
+    "dataList[id=87].content": {
+      "pl": "…Pasuje, nie?",
+      "kr_sha256": "f79f650b8002efc9bc54bb863832ab554e01a3abba0db2726878d9190d91fe07",
+      "en_sha256": "2b41d98158ab6e17abaea4cdb3a11a81b84923f8603e686f701b150fe8c66598"
+    },
+    "dataList[id=88].content": {
+      "pl": "Te jej myśli, pokręcone akurat na miarę tej zimnej jak lód firmy.",
+      "kr_sha256": "3a723ae97f07fe320641b3acf26a6f2269113aca7d5341d0e86357c93ecfa2d2",
+      "en_sha256": "e288cd71bd3cf86f014467a19ae0508e3a29b80614deec34d0cdad1c9c032a7b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pani Rodion?",
+      "kr_sha256": "0d0385294312b327bde63653074ce6d269d7d53f577361f6ccb92509f8b1ba87",
+      "en_sha256": "debac24bba79c6dc47107bd6063a18a2c7976d4af0222bf0bf72b01cf016958a"
+    },
+    "dataList[id=9].content": {
+      "pl": "Hę? A! Eee, cześć. Przepraszam, zamyśliłam się… Ha, ha.",
+      "kr_sha256": "78e373d79b1f8d90879f2e9b5918a790db973233472f592e7dd5b9a3a798c632",
+      "en_sha256": "ae4e78922ff0a4c9352c8ad83c154aaef17d7a4c0f602124310eec8972e1cb70"
     }
   }
 }

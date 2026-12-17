@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-14`
 
-### Etap 1 · Zbieranie Danych
+### Etap 1 · Zbieranie danych
 
 - **Fala 1:** Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47); Peccatulum Invidiae ×1 (poz. 47)
 
@@ -291,13 +291,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
-### Etap 5 · Asystentka
+### Etap 5 · Pomocnik
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
-### Etap 6 · Bezcelowy Gniew
+### Etap 6 · Bezsensowny gniew
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50)
 - **Fala 2:** Peccatulum Irae? ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50)
@@ -354,7 +354,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          6 |         +4 |      1 |    1 |
 
-### Etap 7 · Bezładne Lenistwo
+### Etap 7 · Lenistwo bez kierunku
 
 - **Fala 1:** Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae ×1 (poz. 50)
 - **Fala 2:** Peccatulum Pigritiae? ×1 (poz. 50); Peccatulum Pigritiae? ×1 (poz. 50); Peccatulum Pigritiae? ×1 (poz. 50)
@@ -500,7 +500,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-### Etap 8 · Dobrowolne Zatonięcie
+### Etap 8 · Na dno z własnej woli
 
 - **Fala 1:** Peccatulum Gulae ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50); Peccatulum Morositatis ×1 (poz. 50)
 - **Fala 2:** Peccatulum Gulae? ×1 (poz. 50); Peccatulum Gulae? ×1 (poz. 50); Peccatulum Morositatis? ×1 (poz. 50); Peccatulum Morositatis? ×1 (poz. 50)
@@ -660,7 +660,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          3 |        +12 |      1 |    1 |
 
-### Etap 9 · Stępiony Harpun
+### Etap 9 · Stępiony harpun
 
 - **Fala 1:** Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Luxuriae ×1 (poz. 50)
 - **Fala 2:** Peccatulum Luxuriae? ×1 (poz. 50); Peccatulum Luxuriae? ×1 (poz. 50); Peccatulum Superbiae? ×1 (poz. 50)
@@ -769,7 +769,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          6 |         +7 |      1 |    1 |
 
-### Etap 10 · Ukłucie
+### Etap 10 · Kłuje i szczypie
 
 - **Fala 1:** Peccatulum Invidiae? ×1 (poz. 50); Peccatulum Invidiae? ×1 (poz. 50)
 - **Fala 2:** Peccatulum Invidiae? ×1 (poz. 50); Peccatulum Invidiae? ×1 (poz. 50)
@@ -809,7 +809,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 - **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
 
-### Etap 11 · Cena Ciekawości
+### Etap 11 · Cena ciekawości
 
 - **Fala 1:** Sancho ×1 (poz. 85)
 
@@ -1812,7 +1812,7 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 ## Część: Część `91-24`
 
-### Etap 1 · Zbieranie Danych
+### Etap 1 · Zbieranie danych
 
 - **Fala 1:** Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60); Peccatulum Invidiae ×1 (poz. 60)
 
@@ -1826,13 +1826,13 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae, Peccatulum Morositatis, Peccatulum Superbiae, Peccatulum Luxuriae.*
 
-### Etap 5 · Asystentka
+### Etap 5 · Pomocnik
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
-### Etap 6 · Bezcelowy Gniew
+### Etap 6 · Bezsensowny gniew
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60)
 - **Fala 2:** Peccatulum Irae? ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60)
@@ -1840,7 +1840,7 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Irae??.*
 
-### Etap 7 · Bezładne Lenistwo
+### Etap 7 · Lenistwo bez kierunku
 
 - **Fala 1:** Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae ×1 (poz. 60)
 - **Fala 2:** Peccatulum Pigritiae? ×1 (poz. 60); Peccatulum Pigritiae? ×1 (poz. 60); Peccatulum Pigritiae? ×1 (poz. 60)
@@ -1848,7 +1848,7 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Pigritiae?, Peccatulum Pigritiae??.*
 
-### Etap 8 · Dobrowolne Zatonięcie
+### Etap 8 · Na dno z własnej woli
 
 - **Fala 1:** Peccatulum Gulae ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60); Peccatulum Morositatis ×1 (poz. 60); Peccatulum Morositatis ×1 (poz. 60); Peccatulum Morositatis ×1 (poz. 60)
 - **Fala 2:** Peccatulum Gulae? ×1 (poz. 60); Peccatulum Gulae? ×1 (poz. 60); Peccatulum Morositatis? ×1 (poz. 60); Peccatulum Morositatis? ×1 (poz. 60)
@@ -1856,21 +1856,21 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Gulae, Peccatulum Morositatis, Peccatulum Gulae?, Peccatulum Morositatis?, Peccatulum Morositatis??.*
 
-### Etap 9 · Stępiony Harpun
+### Etap 9 · Stępiony harpun
 
 - **Fala 1:** Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Luxuriae ×1 (poz. 60)
 - **Fala 2:** Peccatulum Luxuriae? ×1 (poz. 60); Peccatulum Luxuriae? ×1 (poz. 60); Peccatulum Superbiae? ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Superbiae, Peccatulum Luxuriae, Peccatulum Luxuriae?, Peccatulum Superbiae?.*
 
-### Etap 10 · Ukłucie
+### Etap 10 · Kłuje i szczypie
 
 - **Fala 1:** Peccatulum Invidiae? ×1 (poz. 60); Peccatulum Invidiae? ×1 (poz. 60)
 - **Fala 2:** Peccatulum Invidiae? ×1 (poz. 60); Peccatulum Invidiae? ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Invidiae?.*
 
-### Etap 11 · Cena Ciekawości
+### Etap 11 · Cena ciekawości
 
 - **Fala 1:** Sancho (wariant 2) ×1 (poz. 85)
 

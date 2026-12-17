@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Stanęliśmy przed laboratorium Hohenheima.",
+      "kr_sha256": "a03a2ade02e60423b687e935ee40d9d15002b0dc6dbfeb9ac8e371683a2ebef1",
+      "en_sha256": "e16d938fdfb549a6e3c3b2c5bdc30e6603f34f3543456e4bf78357f8e0d71af8"
+    },
+    "dataList[id=10].content": {
+      "pl": "Swoich badaczy też wybrałeś tylko spośród ludzi z Zaułków, co? Sami mi wcześniej mówili.",
+      "kr_sha256": "3ae724ef8af4efbf8de69bfb976002b064ba785042f2a5311c9a8dd5c700cd38",
+      "en_sha256": "09c892b0695ed060d14c842ec948a56c8fad15d9666fa5108186cd90396c4ffd"
+    },
+    "dataList[id=11].content": {
+      "pl": "Mówili, że okrągły rok jesteś nie do zniesienia, ale dzięki tobie… prowadzą badania z wiarą, że na świecie znajdzie się jeszcze coś wartościowego.",
+      "kr_sha256": "f933f2c9357380e9d66f6e165ce07dc2c01f422e3cc5278ad88ec5b881dbc6c7",
+      "en_sha256": "005e45f34f5227b829f883b53ab04f9866a87194abe1be8d6cd9bb7876b4028a"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=1].content": {
+      "pl": "To może być moje ostatnie polecenie.",
+      "kr_sha256": "fa2fd74486f4494e66edf0db2d800ebbedf4b64c7e8bc9af0a63b6cde7a4e82d",
+      "en_sha256": "5c6d81e56d8b43c6f7bd58916fedf5c871b0ced5b32b264be83c1f4cf97bdc8e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Stłumcie mnie i wróćcie bezpiecznie tam, skąd przyszliście. Albo poniesiecie porażkę, zamkniecie mnie w izolatce i zobaczycie, co będzie dalej. Jedno i drugie mi odpowiada.",
+      "kr_sha256": "c16cc1841c1c09bc357f479be492bda2828edeb979f0550a0832ee3f3a719eed",
+      "en_sha256": "2c71c176e4f28f37fef068bcf719d33cbbc9c1afd57531f6e80b615732259390"
+    },
+    "dataList[id=3].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wtedy Heathcliff śmiało wystąpił naprzód.",
+      "kr_sha256": "6c1fb723e56fe1b4b1af4b20b11b17d98f240743527876dcc816ff06bfce8b56",
+      "en_sha256": "92af3408bf7865354e9a656fa97e0fac618327055b1c23d28c098a8454e868fa"
+    },
+    "dataList[id=5].content": {
+      "pl": "Hohenheim, ty…",
+      "kr_sha256": "b25650d0f1f0359aaa864f3368c448eed9203b41d7e7c884cde4c70a539a63c6",
+      "en_sha256": "e692f0fa2171c27b44cd2b26e285a6feeb8f3d8ca0958083e3636b155c229822"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wciąż wierzysz w możliwości?",
+      "kr_sha256": "9bbde4712b29d7ae33bddb56587154dab5031267f4e92a8fb4136cc8535bb7a3",
+      "en_sha256": "a50e4e85bcac540e52409c80f38271ef2fd5031de13c1386c15b069d0d544dfd"
+    },
+    "dataList[id=7].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ja wierzę.",
+      "kr_sha256": "2fb91135a83e89afdab8b810856ec512046bd371cc4166e03aedbaf4fcda18b7",
+      "en_sha256": "7837be81885c529b9713bfada41f55ee5343357f6aae1e37d6ff592068aa122b"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tą wiarą żyję.",
+      "kr_sha256": "5d6dbab0fb0186eb581b0008bb9b13e312ce5a65d36959e01a78413814d3a7ea",
+      "en_sha256": "395d07f67104275f2ac983762caf47597a073b8517da164987da84d5c9cbba4b"
+    }
+  }
+}

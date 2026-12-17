@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=600104].desc": {
-      "pl": "stosuje efekt [PanicChangeLock]\nPoczytalność nie spada poniżej -15\nprzy -15 Poczytalności zamiast tracić Poczytalność od [Sinking] otrzymuje obrażenia Posępności\n\ngdy Część Firmowego Rąbka Rękawa Le Rouge[TabExplain] użyje Umiejętności ataku, przywraca 5 SP",
+      "pl": "stosuje efekt [PanicChangeLock]\nPoczytalność nie spada poniżej -15\nprzy -15 Poczytalności zamiast tracić Poczytalność od [Sinking] otrzymuje obrażenia Przygnębienia\n\ngdy Część Firmowego Rąbka Rękawa Le Rouge[TabExplain] użyje Umiejętności ataku, przywraca 5 SP",
       "kr_sha256": "f9ed2c165408ad152c7b0b10e51f04c5dca8b0e73dac152ecc662f8f10bfdaeb",
       "en_sha256": "5d57931bf9ebeb4b8a43997d72eb0ecb47e2797d803fac3421f426757aba3959",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=600201].desc": {
-      "pl": "stosuje efekt [PanicChangeLock]\nPoczytalność nie spada poniżej -15\nprzy -15 Poczytalności zamiast tracić Poczytalność od [Sinking] otrzymuje obrażenia Posępności\n\nw tej walce stosuje następujące efekty na Mine, Patriarchę Trzeciej Rodziny Klanu Kurokumo:\n- <color=#ff6000><mark=#ff000040><b><u>w Starciu przeciwko Umiejętnościom E.G.O atrybutu Cięcia, Moc Starcia -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +(150 / liczba monet)% obrażeń od Umiejętności E.G.O atrybutu Cięcia</u></b></mark></color>",
+      "pl": "stosuje efekt [PanicChangeLock]\nPoczytalność nie spada poniżej -15\nprzy -15 Poczytalności zamiast tracić Poczytalność od [Sinking] otrzymuje obrażenia Przygnębienia\n\nw tej walce stosuje następujące efekty na Mine, Patriarchę Trzeciej Rodziny Klanu Kurokumo:\n- <color=#ff6000><mark=#ff000040><b><u>w Starciu przeciwko Umiejętnościom E.G.O atrybutu Cięcia, Moc Starcia -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +(150 / liczba monet)% obrażeń od Umiejętności E.G.O atrybutu Cięcia</u></b></mark></color>",
       "kr_sha256": "215708d8fef3e17cb51e073cf3084d44cdd687942cd6c0c03002c1e558444102",
       "en_sha256": "baecec223d21b94b2c00194bd4f79a5eb72e635e4a47af1258b02f19afd19603",
       "origin": "ai"

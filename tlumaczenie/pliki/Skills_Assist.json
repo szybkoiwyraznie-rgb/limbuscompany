@@ -850,11 +850,6 @@
       "en_sha256": "c448eb26c72f8f6a05aa314cfd9981b9a1172e5aaca28f7f6e8b43f7e546337a",
       "origin": "ai"
     },
-    "dataList[id=40000103].levelList[level=5].name": {
-      "pl": "Szkarłatna wiosna: forma 5 - Kwiat",
-      "kr_sha256": "80b623ce7bad3a9bef53ec877f13489429ad9b3c6a160d1a375090e401313663",
-      "en_sha256": "8fd8f7905b53cba9d59de28bd06330b37fa8387a60918e752a96b262a64f48ce"
-    },
     "dataList[id=40000104].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] zyskuje 1 [Breath] w następnej turze. (maks. 3 razy na Umiejętność)",
       "kr_sha256": "7fa7e5c6b031dc687dd30208fa3dd618c1f6528fea964d3901b75012b945f945",

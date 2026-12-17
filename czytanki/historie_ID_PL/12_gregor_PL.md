@@ -365,390 +365,390 @@ nie pozostaje nic innego, jak rozpocząć polowanie na wilka.
 
 ## P11210 — Proboszcz La Manchalandu
 
-**Outis** (*Balwierz La Manchalandu*): Resorting to whipping yourself again? You certainly are impatient.
-**Gregor** (*Proboszcz La Manchalandu*): Huh. Haven't I asked you to knock first?
-**Outis:** Hmph, have you given a thought about the pl—
-**Gregor:** I also recall asking you to not bring up that subject before me again.
-**Outis:** ... Still unwilling to participate in the plan?
-**Gregor:** I refuse... to consult... you on your 'plan'...
-**Outis:** Isn't it clear to you that Father no longer cares about us?!
-**Gregor:** Your plan... it's... it's filial impiety. You... you mustn't...
-The child's eyes begin to tremble uncontrollably from the instinctive revulsion and fear at the thought of it.
-The unbreakable bond formed from the blood.
-Most Bloodfiends cannot defy, let alone break, that bond.
-But within the child's heart was an even more severe desire growing...
-... and upon noticing it, the child with the scissors did not waste a moment to capitalize on it.
-**Outis:** No. We must.
-**Outis:** How many more years do you think our Family has?! Five years? Ten?
-**Outis:** Even less! Another year like this, and we'll all go insane. You know this better than anyone! Day after day, you sit here and listen to their desperation!
-**Gregor:** We can... come up with ideas for better rides, attractions. Something to draw more people in here, something to get them to willingly pay more blood packs for...
-**Outis:** That is irrelevant!
-She raised her voice, frustrated at the child's obstinacy. She slammed her scissors on the marble floor and the confessional echoed with the discomforting noise of metal.
-**Outis:** Haah... has La Manchaland *ever* been short of guests? It's always teeming with guests paying hundreds upon hundreds of blood packs, but it's not enough! It's just not enough for everyone in the Family!
-**Outis:** This stagnant, unmoving blood... will never be enough to sate us all! Never! No matter how much we drink!
-**Gregor:** But it was you who helped Father create hemobars, wasn't it? To address that exact problem?
-**Gregor:** Hemobars, created by combining and compressing the blood of animals with that of humans.
-**Outis:** A necessary evil, that's all it was... To have enough to feed our Family... hemobars were our only option.
-**Gregor:** Yeah. It was... flavorless, but unlike blood packs that quickly lost their freshness, hemobars were a great invention that could feed the whole Family.
-**Outis:** Sure. It alleviated the hunger and the thirst... for a moment.
-**Outis:** But did any of us feel even a glimpse of happiness during the entire time we filled ourselves with it?
-**Outis:** This is nothing more than a slow, slow death. I believe we have only months before the Family loses control over their craving for the blood of our guests anyway.
-**Gregor:** ... If I could give them my blood instead, I would have...
-**Outis:** A meaningless ideation.
-The scissors-wielding child stared uninterestedly at the stream of blood pouring from the child's back.
-She would not have been able to hold herself back had it been human blood, but...
-**Outis:** ... The blood of our Kindred is lesser than the blood of animals. It's just... meaningless, diseased blood that does nothing to fill our desires.
-**Gregor:** …….
-**Outis:** Come to your senses, Priest. It was always... an impossible dream.
-**Outis:** The only way for us Bloodfiends to be happy is to drink the blood directly from human flesh.
-The Father of these children is aware of that truth.
-But the Father, who sought the dream of coexistence, could not permit them to directly covet human blood.
-There was one incontestable reason he forbade the Family their happiness.
-Anyone who's had their blood drained directly by a Bloodfiend... is bound to eventually turn into a Bloodbag, no matter how long it takes.
-And that would mean the end of coexistence; and that is why this became an unforgivable sin in the eyes of the Father.
-**Gregor:** Are you not afraid of Father's fury, Outis?
-**Outis:** I am. Deathly so— which is why we are coming up with a strategy. Besides, it's not like we seek his death. Just until our Father comes to his senses...
-**Gregor:** ... How will you even get him to don the helm?
-Perhaps her words, clarifying that they weren't seeking the Father's death... came to this child as an exoneration.
-And for the first time, the child's interest was piqued.
-**Outis:** Now, are we ready to have a conversation?
-**Outis:** Do you recall how our Father created Rocinante prior to his departure?
-**Gregor:** ... I do.
-**Outis:** He used up a significant amount of his own blood to create Rocinante... and after such a long time on the road, he must still be deeply fatigued. And that will be our opening to place the helm over his head.
-**Outis:** As for the second step of our plan... I'll let you in on it as soon as you agree to be a part of it.
-Even after the gaudily dressed child left, this child cannot help but shudder from the crushing guilt.
-He continued to whip himself, again and again...
-**Gregor:** For the Family... no, for our Father in blood...
-... but this profane thought refused to leave his mind, no matter how much he whipped himself.
-Every strike of the whip, every scar that formed on his skin, only reminded him of the possibilities this thought granted.
-The child put down the whip and utters an unthinkable sentence.
-**Gregor:** Even if he would smite us down with his great vengeance... if this'll get him to see this suffering...
-The child's heart, which had slowly begun to sway after countless consultations with the Family...
-... crumbled completely in the face of the justification that this was, after all, for the Father.
-The day of rebellion was here, the child now a part of this plan. Father was to return home after the long days of the adventure.
-Countless Hunters surrounded the now-bloodsoaked child.
-He'd been in this situation countless times in the past. But... after years spent in La Manchaland, all of this felt so new to him.
-Maybe they really could have coexisted even with the Hunters. If a day like today did not come to pass.
-**Gregor:** You did not pay La Manchaland a visit once, ever since the Bloodfiend War was over. I see that you've managed to suppress your hatred of our kind.
-**Gregor:** Why was that, I wonder. Were you merely curious? Or was there something else?
-**Gregor:** ... I guess the answer doesn't matter anymore.
-**Łowca Krwiopijców** (*Biuro Łowców Kłów*): There was a doubt in my heart, even as we ran toward this stench of blood, this screaming.
-**Łowca Krwiopijców:** I wondered if La Manchaland had become under siege by a different Family that were envious of your success.
-**Gregor:** A foolish thought. ... A thought that Father would have been overjoyed to hear.
-**Łowca Krwiopijców:** I admit. We were foolish to hope.
-**Łowca Krwiopijców:** The ranks of Bloodfiend Hunters will only grow like wild grass on the fields. And when this day becomes history, they'll all learn a lesson from our folly.
-**Łowca Krwiopijców:** That you Bloodfiends... are evil by nature. That you can never change what you are.
-**Gregor:** …….
-With that, neither the child nor the Hunters said a word.
-They both knew that further communication was meaningless.
-There is only a singular thought in the child's head as he watches the Hunters expire.
-It's not about his sin. It's not about the upcoming punishment.
-It's joy.
-It was the child's only thought, his only emotion as he took in the Hunters' blood drenching his body.
+**Outis** (*Balwierz La Manchalandu*): …Nie wytrzymałeś i znowu chwyciłeś za bicz.
+**Gregor** (*Proboszcz La Manchalandu*): Ha. Chyba prosiłem, żebyś przed wejściem przynajmniej zapukała.
+**Outis:** Hmf… Co do planu…
+**Gregor:** I chyba mówiłem też, żebyś nie przychodziła, jeśli masz zamiar o tym mówić.
+**Outis:** …Wciąż nie zamierzasz się przyłączyć?
+**Gregor:** Na tę twoją rozmowę… nie mam ochoty…
+**Outis:** Przecież mówiłam, że Ojciec już w ogóle nie zwraca na nas uwagi!
+**Gregor:** Twój plan… to wyrodność. Nie wolno…
+Źrenice Gregora drżą, nieostre, w splocie gwałtownej odrazy i strachu.
+Bezwzględne uczucie, które spaja krew.
+Większość Krwiopijców nie zdołałaby mu się przeciwstawić.
+Ale w sercu Gregora niepostrzeżenie rosło pragnienie jeszcze silniejsze…
+a ta z nożycami w dłoni wyczuła to i stanowczo odpowiedziała na jego niepokój.
+**Outis:** Nie, to trzeba zrobić.
+**Outis:** Jak myślisz, ile jeszcze lat wytrzyma Rodzina?! Pięć? Dziesięć?
+**Outis:** Bzdura! Jasne jak słońce, że nie wytrzyma nawet roku. Ty, który z nimi rozmawiasz, wiesz to lepiej niż ktokolwiek, nieprawdaż?
+**Gregor:** Gdyby… wymyślić ciekawsze, bardziej pomysłowe atrakcje i zwiększyć dostawy worków z krwią…
+**Outis:** Nie o to chodzi!
+Wściekły na jego upór głos i zgrzyt ostrza nożyc uderzającego w marmurową posadzkę odbiły się echem w konfesjonale.
+**Outis:** Uff… Czy od otwarcia w La Manchalandzie był choć raz pusto? Ludzie płacą setkami worków z krwią, a i tak to o wiele za mało dla wszystkich krewniaków!
+**Outis:** Ta krew, która nie płynie, tylko stoi… choćby ją pić i pić, i pić! …to za mało!
+**Gregor:** Czy nie po to pomogłaś Ojcu stworzyć batoniki z krwi, żeby temu zaradzić?
+**Gregor:** Te batoniki, w których krew zmieszana dla objętości z krwią zwierząt jest maksymalnie zagęszczona.
+**Outis:** To było tylko zło konieczne… Jeśli krwią od gości mieliśmy wykarmić całą Rodzinę, batoniki były jedynym sposobem.
+**Gregor:** Może nie są smaczne… ale w odróżnieniu od worków z krwią, które stoją i tracą świeżość… to wielki wynalazek, który mógł nasycić głód całej Rodziny.
+**Outis:** Tak, na chwilę uśmierzały głód i pragnienie.
+**Outis:** Ale czy choć jeden członek Rodziny czuł się szczęśliwy, kiedy je jadł?!
+**Outis:** W końcu to tylko powolne umieranie. Za parę miesięcy Rodzina nie wytrzyma i zacznie łaknąć krwi gości.
+**Gregor:** …Wolałbym już oddać im własną krew…
+**Outis:** Bezsensowne mrzonki.
+Ta z nożycami chłodnym wzrokiem patrzyła na krew spływającą mu po plecach.
+Gdyby przed jej oczami spływała ludzka krew, straciłaby rozum, ale…
+**Outis:** Krew pobratymców jest gorsza niż zwierzęca. To tylko chora krew, która nie zaspokoi żadnego pragnienia.
+**Gregor:** …
+**Outis:** Opamiętaj się, Proboszczu. To od początku… był niemożliwy sen.
+**Outis:** W ostateczności my, Krwiopijcy, to plemię, które zazna szczęścia tylko wtedy, gdy samo pije ludzką krew…
+Ich Ojciec dobrze o tym wie.
+A jednak Ojciec, pragnący współistnienia, nie mógł pozwolić, by Krwiopijcy sami łaknęli ludzkiej krwi.
+Powód, dla którego posunął się aż do zakazania szczęścia Rodzinie, był w gruncie rzeczy prosty.
+Człowiek, któremu Krwiopijca sam wyssał krew, wcześniej czy później, ale bez wyjątku, staje się Bukłakiem Krwi.
+Oznaczałoby to koniec współistnienia, a tego Ojciec nigdy by nie wybaczył.
+**Gregor:** Nie boisz się gniewu Ojca, Outis?
+**Outis:** Boję się… Dlatego ułożyłam plan. Zresztą nie chodzi o to, żeby zabić Ojca, prawda? Tylko o to, żeby choć do czasu, aż Ojciec się opamięta…
+**Gregor:** …A jak w ogóle zamierzasz mu włożyć ten hełm?
+Może słowa, że nie chodzi o skrzywdzenie Ojca, zabrzmiały dla niego jak rozgrzeszenie.
+Gregor po raz pierwszy okazał zainteresowanie planem.
+**Outis:** Nareszcie można z tobą porozmawiać.
+**Outis:** Pamiętasz Rosynanta, którego Ojciec stworzył przed wyruszeniem na przygodę?
+**Gregor:** …Tak.
+**Outis:** Ojciec zużył mnóstwo krwi na stworzenie Rosynanta… więc zmęczenie podróżą wciąż będzie mu ciążyć. Jeśli wykorzystamy tę chwilę… zdołamy mu przynajmniej włożyć hełm.
+**Outis:** A dalszy plan… zdradzę ci, kiedy zmienisz zdanie.
+Ta w strojnej sukni odeszła, ale Gregor wciąż dygocze, nie mogąc się uporać z poczuciem winy.
+W końcu znowu chwycił bicz i raz po raz smagał się po ciele, ale…
+**Gregor:** Dla Rodziny, nie… dla Ojca…
+bluźniercza myśl, która raz podniosła głowę, nie ustępowała mimo nieustającego bólu.
+Przeciwnie, niezapomniana, stawała się coraz wyraźniejsza, jak rany, które coraz głębiej żłobiły mu ciało.
+W końcu Gregor przestał się biczować i wypowiedział słowa, których dawniej nie potrafiłby sobie nawet wyobrazić.
+**Gregor:** Nawet jeśli spotka nas kara, byle tylko Ojciec zrozumiał nasze cierpienie…
+Tak oto serce Gregora, które rozmowy z Rodziną z wolna odwodziły od Ojca, po spotkaniu z Balwierzem…
+runęło, gdy już sam przed sobą usprawiedliwił, że i Ojcu wyjdzie to w przyszłości na dobre.
+Gregor przyłączył się do planu Rodziny i po długim czasie przygody nadszedł dzień buntu.
+Przesiąknięty krwią Gregor stał otoczony przez niezliczonych łowców.
+Dawniej znał takie sytuacje dobrze… ale dziś, po latach w La Manchalandzie, wydają mu się obce.
+Gdyby nie nadszedł dzień taki jak dziś, może naprawdę zdołałby żyć, nie wchodząc w drogę nawet łowcom.
+**Gregor:** Po Wojnie Krwiopijców tłumiliście nienawiść i nie przychodziliście do naszego La Manchalandu.
+**Gregor:** Nie wiem, czy tylko obserwowaliście, czy mieliście w tym jakiś inny cel…
+**Gregor:** …ale dziś ta historia i tak dobiega końca.
+**Łowca Krwiopijców** (*Biuro Łowców Kłów*): Nawet idąc za tą wonią krwi i krzykami, miałem wątpliwości.
+**Łowca Krwiopijców:** Myślałem, że może to Krwiopijcy z innego rodu napadli na La Manchaland, zazdroszcząc mu rozkwitu.
+**Gregor:** Głupia myśl. Ale… gdyby Ojciec ją usłyszał, ucieszyłby się.
+**Łowca Krwiopijców:** …Przyznaję, to była głupia myśl.
+**Łowca Krwiopijców:** Przekażemy to wszystkim łowcom, którzy wyrosną po nas jak trawa na polach.
+**Łowca Krwiopijców:** Że wy, Krwiopijcy… jesteście złym plemieniem, które nigdy się nie zmieni.
+**Gregor:** …
+Po tych słowach między Gregorem a łowcami zapadła cisza.
+Pewnie dlatego, że obie strony pojęły, że dalsza rozmowa niczego już nie przyniesie.
+Patrząc na śmierć łowców, Gregor myśli tylko o jednym.
+Ani o grzechu, który popełnił, ani o karze, jaka go czeka.
+O radości.
+Upojony krwią łowców, Gregor miał w sobie tylko tę jedną myśl, to jedno uczucie.
 
 ## P11211 — Ocalały z Biura Ognista Pięść
 
-**Gregor** (*Biuro Ognista Pięść*): They're all from the Firefist Office! I recognize their outfits, they're from our Office!
-**Siostra** (*???*): …….
-**Gregor:** Man, I knew you'd be fine even in all that mess, big sis. How come you never gave me a call?
-**Siostra:** La... Manchaland... let's...
-**Fikser z obławy** (*???*): Hey, wake up! In what world is that your Office's outfit?!
-**Gregor:** What... what are you talking about? Look, her outfit... it's ours. She's from our Firefist Office.
-**Siostra:** ... all dream free here... We hope...
-**Fikser z obławy:** What's gotten into you, man?! Get away from that Bloodbag! You're gonna get yourself killed!
-**Gregor:** Let go! There-there she is! My big sis! She's right there!
-**Siostra** (*Bukłak Krwi*): ... you stay away from here!!!
+**Gregor** (*Biuro Ognista Pięść*): Biuro Ognista Pięść! To strój naszego Biura Ognista Pięść!
+**Szefowa** (*???*): …
+**Gregor:** No proszę… Wiedziałem, że tak będzie. Szefowo. Skoro żyjesz, mogłaś chociaż dać znać.
+**Szefowa:** Do krainy… marzeń i…
+**Fikser z obławy** (*???*): Opamiętaj się, człowieku! Gdzie ty tu widzisz strój waszego biura?!
+**Gregor:** O czym… ty gadasz? Przecież to. Strój naszego Biura Ognista Pięść.
+**Szefowa:** nadziei… do La Manchalandu…
+**Fikser z obławy:** Mówię, żebyś nie podchodził! To Bukłak Krwi! Jeszcze sam zginiesz!
+**Gregor:** Puszczaj! Tam. Tam jest szefowa!
+**Szefowa** (*Bukłak Krwi*): Nie podchodź!!!
 **Gregor:** …!
-**Pracownik P Corp.** (*P Corp.*): You good? You zoned out for a sec there.
-**Gregor:** ... I'm good. Just felt faint for a moment. Anyways...
-**Gregor:** So... they're not open today either, huh?
-I've been waiting for so long for them to open, yet it still remains closed.
-**Pracownik P Corp.:** Nope. They've locked themselves up completely with the nonstop raining and all that.
-Yeah... the reason was simple. It's the constant rain.
-But I don't have anywhere to go back to, even if that were the case.
-There's the Firefist Office, but all that's waiting for me there is a tiny room with barely any space for furniture, let alone people... and piles of late rent notices.
-**Gregor:** I'd... like to go in there.
-**Pracownik P Corp.:** Okay, just stay away from the command tent.
-**Pracownik P Corp.:** ... Going in to recover your friends' things?
-**Gregor:** No, but... actually, yeah. I better do that.
-The empty lot was vast, but it wasn't hard to see where the entrance was.
-Unlike blood, oil that leaked out of a ruptured fuel tank doesn't get washed away so easily in the rain.
-I followed the glistening, oily rainbow to find a broken fuel tank and an abandoned gas mask.
-A fortnight ago...
-Big sis gathered everyone in the Office and opened the window wide in front of them.
-**Siostra** (*Biuro Ognista Pięść*): Alright, boys. Listen up. Look out the window.
-Through the window, we saw the skyscrapers of P Corp. shining in their pale, hazy lights.
-**Siostra:** We take care of this contract, we'll nab the contribution fee, and we'll literally and figuratively move up in the world to a high-rise office like the ones over there.
-**Siostra:** Once we get paid, the first order of business'll be to move. And we'll change our gears to something with better fuel efficiency.
-**Gregor:** Big sis, sorry to say, but this all sounds like you're just chasing some pipe dream. A third-rate Office like ours won't even be able to lay a finger on that contribution fee. We'd be lucky if we don't end up becoming meat shields for others, you know?
-**Siostra:** Dammit, it's not that kinda contract! We won't even have to kill a single Bloodfiend or whatever they're called.
-**Fikser Biura Ognista Pięść** (*Biuro Ognista Pięść*): R-right. They told us that all we have to do is to survive and collect enough intel to make a fifteen-minute testimony...
-**Gregor:** Mmh... I dunno, fellas. Something feels real off about this whole deal...
-**Siostra:** Listen. This open contract's been posted by none other than a Wing. Plenty of fancy Association Fixers'll be there too, so it's legit. All we gotta do is not die, am I right?!
-**Siostra:** Oh! Another thing. Why don't we go pick up some of those missing persons flyers from the station? Just think about how much we could make by saving just one of them, huh?
-Everything about this was questionable.
-The La Manchaland's an Urban Nightmare. Why'd they even approve some third-rate Office like ours to take part?
-I saw that some prestigious Offices in P Corp. territory were participating in the eradication efforts too, so how come they still need more people?
-But when I saw how her eyes twinkled with hope, I could not bring myself to voice those suspicions.
-**Siostra:** We're not staying in this hole forever. We gotta move up in the world, move up from taking these low-rate contracts, right?
-I also wanted to get out of this hole.
-I didn't want to rain on their parade, on the hope that was spreading like wildfire among us.
-Everyone wanted to move on from the life of living like insects in this half-basement Office, away from the cold, clammy walls, away from the rooms that never saw even a ray of sunlight.
-So, with that smallest speck of optimism found at the bottom of the barrel...
-... we took on the contract, as a weak-willed escape from our present lots in life.
-**Pracownik P Corp.:** I told you already, they don't open on rainy days...
-**Pracownik P Corp.:** You already collected your friends' things earlier, so...
-Day after day, I found myself returning to the empty lot.
-I had no way of knowing whether it was habit, guilt, or obsession that guided my feet here.
-**Gregor:** ... I know. I gotta go back. I just don't know where to.
-I could still hear the reverberations of the song, through the heavy rain, through the downpour that swallowed up even the City's clamor.
-La Manchaland devoured everything—our dream, our hope for the future... I had nowhere else to return to but here.
-**Krwiopijca** (*La Manchaland*): Why... why do you have to go this far...?
-**Krwiopijca:** I shared everything I know the last time! So what are you doing back in here?!
-**Gregor:** Haah...
-**Gregor:** Where else would I go?
-**Gregor:** Back to that cold, clammy room shoved halfway into the dirt? Where there's no one left to greet me?
-I used every little bit of my own savings, as worthless as it all were.
-First, I used it to purchase as much fuel as I could—more than enough to last a month.
-Then, with the remaining funds, I bought every scrap of information I could find and afford about La Manchaland.
-**Gregor:** Let's see... it was the sixth expedition, I think. That's when a Bloodfiend Hunter explained to me just how important blood is to your kind... that it might as well be what all of you live for.
-**Gregor:** And man, what a relief it was to know that your kind actually cares about something so deeply. Especially when it's something I can burn right before your eyes.
-**Krwiopijca:** N-no...! Stop! Leave... leave some blood, please! Just a drop!
-The flame burns everything. The structures, the bodies, and that damned outfit they forced onto her.
-And the blood they so desired, too.
-It melts, it congeals, and in the end—nothing remains. Every time I give them this show, the Bloodfiends all react with a predictable manner.
-Denial comes first. Then they get angry, only to be reduced to a sobbing, begging mess at the end.
-I let out a hollow laughter. They reminded me of myself on the day I saw her get turned into a Bloodbag.
-**Krwiopijca:** Please, I'll do anything! I-I can think of more... Ah! Area 2! I can tell you how to get through Area 2...!
-**Gregor:** That's... actually pretty intriguing. Why didn't you lead with that?
-I flick off the ignition switch and listen as the Bloodfiend begins to explain.
-It told me what I'll find in Area 2, where the Bloodfiends are hiding, and what their Overseer is like.
-Last time, I left as soon as I got the necessary intel because I was cutting it close to the park closing hours.
-Perhaps that's why there was a slight look of hope and anticipation in the Bloodfiend's eyes after sharing that deluge of information.
-That I won't go any further than this.
-**Gregor:** ... I'm sure that intel will fetch me a fair price. I don't think they've ever mentioned those details in the briefing.
-**Krwiopijca:** Then please— Aaaaargh!!!
-I hosed the Bloodfiend down with a burst of flame as it tried to stumble to its feet.
-It writhes on the floor, screaming, staring up at me in terrified confusion.
-**Gregor:** See, here's something I learned about revenge.
-**Gregor:** I'm not doing it to get better.
-**Gregor:** I just want you to hurt like hell.
-The flames died down only after it scattered its agonized screeching to the wind.
-The closing hours must be getting close. One by one, the other Fixers turn around to leave La Manchaland.
-I quietly follow them outside.
-I've burned so much, but there's plenty of kindling left in this amusement park.
-It'll take more than one visit to reduce them all to ashes. I'll keep coming back for more.
-If not today, tomorrow. If not tomorrow, the very next day.
-**Gregor:** I'll pack more fuel next time.
-**Gregor:** That wretched dressing room... that phony 'confessional', that ridiculous procession...
-**Gregor:** I'm gonna burn it all down. ... I have to.
+**Pracownik P Corp.** (*P Corp.*): Wszystko w porządku? Nagle stanął pan jak wryty i nie odpowiadał.
+**Gregor:** …W porządku. Tylko na chwilę zakręciło mi się w głowie. Ważniejsze…
+**Gregor:** Dzisiaj też… nie otwierają?
+Wesołe miasteczko, na które tak rozpaczliwie czekałem, nie otworzyło bram.
+**Pracownik P Corp.:** Ostatnio pada bez przerwy, może dlatego w ogóle nie otwierają.
+Powód był prosty. Deszcz nie przestawał padać.
+Nie mam też dokąd zawrócić.
+W Biurze Ognista Pięść zostały mi tylko pokój, ciasny, choć pusty, i listy ponaglające do zapłaty czynszu.
+**Gregor:** Chciałbym… na chwilę wejść.
+**Pracownik P Corp.:** Byle nie do namiotu operacyjnego.
+**Pracownik P Corp.:** …Chce pan odszukać rzeczy po zmarłych?
+**Gregor:** Nie o to chodzi, ale… Nie, w sumie lepiej je odszukać.
+Plac był rozległy, ale nietrudno było rozpoznać, gdzie było otwarte wejście.
+Bo w przeciwieństwie do krwi olej, który wyciekł z kanistra, niełatwo się zmywa.
+Na końcu tęczowej smugi wyraźnie widać było rozbity kanister i porzuconą samotnie maskę przeciwgazową.
+Pół miesiąca temu.
+Szefowa zwołała wszystkich z biura i otworzyła okno na oścież.
+**Szefowa** (*Biuro Ognista Pięść*): No, popatrzcie.
+Za oknem rozlewało się mętne światło wysokich, wysokich budynków P Corp.
+**Szefowa:** Jak tylko dobrze załatwimy to zlecenie, dostaniemy premię i też zamieszkamy w takim porządnym budynku, mówię wam!
+**Szefowa:** Jak dostaniemy premię, najpierw się przeprowadzimy. A potem wymienimy sprzęt na taki, co mniej pali.
+**Gregor:** Ojej, ale marzenia. Takie podrzędne biuro Fikserów jak my ma zgarnąć premię? Dobrze będzie, jak po drodze nie zrobią z nas żywych tarcz.
+**Szefowa:** Ech. Mówię przecież, że to nie takie zlecenie! Nawet nie musimy likwidować tych całych Krwiopijców czy jak im tam!
+**Fikser z Biura Ognista Pięść** (*Biuro Ognista Pięść*): T-tak jest. Słyszałem, że wystarczy wejść do środka i przeżyć. Zdobyć tylko informacje na zeznania, równo piętnaście minut…
+**Gregor:** Sss. Coś mi się to nie podoba…
+**Szefowa:** To przecież zlecenie otwarte od Skrzydła. Podobno bierze w nim udział mnóstwo Fikserów ze Stowarzyszeń, więc co ci się tu nie podoba?!
+**Szefowa:** A! Właśnie mi przyszło do głowy: może przy okazji zerwiemy parę ulotek o ratowaniu ocalałych? Na stacji całe mnóstwo wisi. Wyobraź sobie, ile kasy będzie, jak uratujemy choćby jednego!
+W głowie kłębiły mi się bez ustanku wątpliwości.
+Po co przy obławie na La Manchaland, uznany za Koszmar Miasta, takie biuro z peryferii jak nasze.
+Widziałem, że biorą w niej udział niektóre biura, które zdobyły sobie w P Corp. niezłą sławę, czemu więc jeszcze go nie zlikwidowano.
+Ale patrząc w błyszczące oczy szefowej, nie potrafiłem wypowiedzieć tych wątpliwości na głos.
+**Szefowa:** Musimy się stąd wyrwać. Nie możemy wiecznie mieszkać w takiej norze i brać byle jakich zleceń.
+Bo ja też chciałem się stąd wyrwać.
+Nie chciałem wylewać kubła zimnej wody na nadzieję, która rozprzestrzeniała się jak ogień.
+Wszyscy chcieliśmy uciec od tego posępnego życia, wilgotnego jak suterena, w którym nie było nawet dnia ze słońcem.
+Przyjęliśmy zlecenie z resztki optymizmu, która jeszcze tliła się nam w sercach…
+a zarazem była to nasza słaba ucieczka, bo chcieliśmy się oddalić od tego, w jakim położeniu byliśmy.
+**Pracownik P Corp.:** Mówiłem przecież, że w deszczowe dni nie otwierają…
+**Pracownik P Corp.:** Rzeczy po zmarłych też już pan ostatnio wszystkie zabrał.
+Także później przychodziłem na plac codziennie.
+Sam nie potrafiłem powiedzieć, czy to przyzwyczajenie, poczucie winy, czy zwykła obsesja.
+**Gregor:** …Muszę wracać, ale nie wiem, dokąd mam iść.
+Choć gęste strugi deszczu zagłuszały zgiełk Miasta, w uszach wciąż krążyło mi echo muzyki.
+Wyśnione marzenia i przyszłość, w którą wierzyliśmy, zostawiłem w La Manchalandzie, a wracać mogłem koniec końców tylko tutaj.
+**Krwiopijca** (*La Manchaland*): Cze-czemu posuwasz się aż tak daleko…
+**Krwiopijca:** Informacje, o które pytałeś, wyśpiewałem ci ostatnio wszystkie, jakie były i jakich nie było! To czemu znowu tu przylazłeś?!
+**Gregor:** Uff…
+**Gregor:** Nie mam dokąd wracać, tylko tutaj.
+**Gregor:** Wszyscy moi ludzie nie żyją, nie mogę się przecież zaszyć w tej zimnej suterenie.
+Wydałem wszystkie grosze, które odłożyłem.
+Najpierw kupiłem tyle paliwa, żeby spokojnie wystarczyło na miesiąc,
+a potem kupiłem informacje o La Manchalandzie od tych, którzy zbierali się na odprawach P Corp.
+**Gregor:** To było chyba przy szóstej obławie. Dowiedziałem się, kiedy gadałem z Łowcą Krwiopijców. Że dla was krew to… całe życie.
+**Gregor:** Pomyślałem: co za szczęście. Przecież mogę to spalić. Nie wiesz, jaka to ulga, że jest życie, które mogę wam rozwalić na waszych oczach.
+**Krwiopijca:** N-nie… Nie rób tego! Krew… zostaw choć trochę krwi! Choćby jedną kroplę!
+Gwałtowne płomienie zaczęły trawić wszystko. Budynki, trupy i ten odrażający strój, który nosiła szefowa.
+I krew, której tak łaknęli.
+Krwiopijcy, widząc krew, która topi się, przywiera i w końcu paruje, reagowali za każdym razem tak samo.
+Najpierw zaprzeczali, potem wpadali w gniew, aż w końcu błagali mnie, żebym przestał.
+Wyglądali niewiele inaczej niż ja tamtego dnia, kiedy zobaczyłem, że szefowa stała się Bukłakiem Krwi, więc wyrwał mi się pusty śmiech.
+**Krwiopijca:** Proszę. Z-zrobię wszystko! Co jeszcze zostało… A! Strefa 2! Choćby sposób, jak przejść przez Strefę 2…
+**Gregor:** To… całkiem kusząca propozycja. Trzeba było tak od razu.
+Kiedy wyłączyłem zapłon, Krwiopijca pospiesznie wszystko wyśpiewał.
+Co jest w Strefie 2, gdzie ukrywają się Krwiopijcy, jaki Krwiopijca jest tam zarządcą.
+Może dlatego, że poprzednim razem zbliżała się pora zamknięcia, więc tylko wysłuchałem informacji i się wycofałem.
+W oczach Krwiopijcy, który przez dłuższą chwilę wyrzucał z siebie informacje, aż mu tchu zabrakło, czaiło się oczekiwanie.
+Oczekiwanie, że na tym poprzestanę.
+**Gregor:** …No. Da się to sprzedać za niezłą cenę. Na odprawach nikt o tym nie mówił.
+**Krwiopijca:** To znaczy… Aaaaaach!!
+Krwiopijca podniósł się, chwiejąc się na nogach, a ja znów bluznąłem na niego ogniem.
+Wrzeszcząc i tarzając się po ziemi, Krwiopijca patrzył na mnie z dołu z wyrazem kompletnego niezrozumienia.
+**Gregor:** Bo widzisz. Taka już jest zemsta.
+**Gregor:** Nie robię tego, żeby mnie się dobrze wiodło.
+**Gregor:** Chcę tylko, żeby wasze życie było piekłem.
+Gdy płomienie przygasły, a spłonął nawet krzyk…
+widać zbliżała się pora zamknięcia, bo Fikserzy, którzy byli w środku, jeden po drugim opuszczali La Manchaland.
+Ja też po cichu zawróciłem za nimi.
+Choć spaliłem tak wiele, to wesołe miasteczko wciąż jest pełne rzeczy, które trzeba spalić.
+W jedną wizytę nie dało się spalić wszystkiego.
+Jeśli nie dziś, to jutro. Jeśli nie jutro, to choćby pojutrze.
+**Gregor:** Następnym razem muszę wziąć więcej paliwa.
+**Gregor:** I tę przeklętą pracownię krawiecką, i ten odrażający konfesjonał, i tę idiotyczną procesję.
+**Gregor:** Wszystko… trzeba spalić.
 
 ## P11212 — Wataha Heishou - Gałąź Si
 
-**Gregor** (*Wataha Heishou - Gałąź Si*): Man.
-**Gregor:** I guess it was all just a lie. What was it again? This procedure's gonna replace my arm with an actual snake? Very funny.
-**Gregor:** This is why I never listen to the guys who made it out first.
-The child impassively inspects his mutated arm, growing pensive.
-Was it because this seventh procedure did not result in the changes he was expecting?
-His arm became more flexible, and the venom coursing through his veins had become even more deadly, but...
-... it wasn't all that impressive to the child, whose emotions had been dulled and eroded by the Heishou Bolus.
-**Zaprawiony Wąż** (*Wataha Heishou - Gałąź Si*): Will you excuse us? The Heishou-Xianren has bestowed us a Bolus.
-The child, who was still investigating his changed arm, looked up curiously at the other Heishou entering to use the Bolus.
-It was odd; new Boluses already? It hadn't been long since they received the last batch.
-Not to mention how they were accompanied by a small crowd that was soon to be converted into snakes.
-**Gregor:** Wha? Is it already time to marinate the newcomers?
-It didn't take long for the child to realize what was going on.
-**Gregor:** I guess we lost quite a few snakes last time following our last lord's half-baked orders.
-Rumors of the next Family Hierarch Evaluation had begun to circulate in Hongyuan.
-The prominent candidates used their Heishou Pack more strategically, but...
-... certain lords who happened to get ahold of the leash by sheer luck used the Heishou too haphazardly.
-**Gregor:** If he really wanted to take on an army, he should've taken those cockfighting roosters' leash.
-**Gregor:** Haah... What was he thinking, throwing a bunch of snakes at a full-frontal assault? No wonder we suffered so many losses.
-A Heishou cannot defy their lord's orders.
-Even foolish orders like the one from the last lord, who ordered the assassination-and-ambush-specializing snakes to attack in the open.
-Of course, since it is extremely difficult to gain control of any branch of the Heishou, most of them try to use them carefully...
-But like all things, there are always exceptions.
-**Gregor:** Oh man... C'mon, fellas.
-**Gregor:** Why the long face? You're all getting bestowed with those precious Boluses today, aren't you?
-Some snakes began to grow visibly uncomfortable upon hearing the child's conversation with the other snake...
-So the child stopped, thought for a moment, then attempted to alleviate some of the palpable tension.
-**Gregor:** Well, at least lemme give you a few pointers. Let's see... hm.
-**Gregor:** I've got no idea if this applies to all Heishou Boluses, but... you do *not* want to drink the Si Bolus solution, okay?
-**Gregor:** One time, there was this guy who grew a bit impatient with the process, so he decided to chug the Si Bolus solution, and... Well, let's just say that he wasn't much use to us anymore. The mutations were too severe.
-**Młode Węże** (*Wataha Heishou - Gałąź Si*): …….
-**Gregor:** Just relax and soak it in, huh? You barely have to do anything. It's not like they're sawing your arms off.
-**Gregor:** Oh, and remember to take it slow at first, okay? It takes some time getting used to how squiggly your arm can get. I swear, getting them tangled up was a real mess.
-**Młode Węże:** …….
-They were certainly... helpful, but also rather cold. The silence in the room grew even more awkward.
-The child scratched his hair for a bit, before slowly turning to the other snake to change the subject.
-**Gregor:** So... weren't you supposed to be on a different mission from our lord today?
-**Zaprawiony Wąż:** ... A different snake is on standby, having volunteered to take on the assignment instead. With our lord's approval, of course.
-**Gregor:** Mm. I've got a feeling I know who that snake might be.
-**Gregor:** I'll head over there too, just in case. If she's infiltrating the infamous Jia family... it won't hurt to have an extra snake to back her up.
-**Gregor:** ... I had a feeling this would happen.
-**Gregor:** It's always these newborn snakes. Takes 'em a while to realize their place.
-The child read the mission written on the bamboo scroll before letting out an exasperated chuckle.
-The mission was to find a small hermitage called Pine (Song) Hermitage and decapitate everyone on the list.
-However, the child knew that the 'exception' clause written in small letters at the bottom of the instructions was the most important part of the mission.
-**Gregor:** Should you encounter a target not on the list, crush their head.
-He saw a fellow snake hesitating before a young boy, a candidate. The boy was tearing up.
-The child watched in silence. But when he noticed the other snake's eye focus on the boy's neck, he moved his arm without hesitation.
-The arm slithered across the ground like a snake before coming to a quiet stop behind the candidate.
-**Gregor:** Let's see... was it a downward cut from this angle?
-**Gregor:** Hm, no. Stab to the right.
-The polearm in the child's hand suddenly leaped forth, a swift strike...
-... and penetrated the young candidate's skull as precisely and easily as stabbing through an inert apple.
-The strike was quick and silent. There was no room for emotional judgment in his motion.
-The child casually saunters up to the other snake, who stood frozen, her eyes trembling with shock. He chats her up.
-**Gregor:** Whoops, just realized that you pretty much had the situation handled.
-**Rodion** (*Wataha Heishou - Gałąź Si*): ……
-**Gregor:** I didn't just jump the gun, did I? My bad if I did.
-The child understands how his fellow snake feels.
-He's been a beast of the Heishou for a long, long time... he knew exactly what this newcomer wanted.
-It was simply that he could not empathize at all with what she felt. He also had to wrap up the mission before it went awry.
-Then, he let the incident slip away like a snake, pretending to be ignorant about what she was about to do...
-... and told the other snake to return home, that he'll take care of the report.
-The child wasn't exactly looking out for her.
-He... simply found it unnecessary to point it out.
-**Gregor:** She might've hesitated, because she's still only on her first procedure...
-**Gregor:** Hm. Well, then going through another procedure'll take care of that problem.
-**Gregor:** Hup...
-The child's ruthless, unfeeling words betray the casual cadence with which he muttered them.
-But his expression is utterly neutral, his gait unaffected.
-Perhaps the reason this child was able to survive all those missions, to the point where he was receiving his seventh procedure...
-... was because he stuck to being nothing more than a tool in the hands of others.
+**Gregor** (*Wataha Heishou - Gałąź Si*): No proszę.
+**Gregor:** Mówili, że po tym zabiegu ręka zmieni się w węża… a to wszystko bujda była.
+**Gregor:** Właśnie dlatego nie można wierzyć jegomościom, którzy odeszli przede mną.
+Gregor przyglądał się swojej ręce obojętnym wzrokiem, zginał zmienione ramię to w tę, to w tamtą stronę i pogrążył się w myślach.
+Może dlatego, że był to już siódmy zabieg, a zmiana nie była taka, jakiej się spodziewał?
+Ręka zrobiła się trochę giętsza, a jad płynący we krwi groźniejszy…
+…ale Gregora, któremu pigułki Heishou stępiły uczucia, takie zmiany specjalnie nie poruszały.
+**Zaprawiony wąż** (*Wataha Heishou - Gałąź Si*): Wybacz na chwilę. Niebiański Starszy Heishou zesłał pigułki.
+Gregor, wciąż oglądając rękę, ze zdziwieniem spojrzał na innych Heishou, którzy weszli zażyć pigułki.
+Bo od ostatniej dostawy pigułek nie minęło wiele czasu, a już przyszła kolejna.
+Do tego przyszło z nimi mnóstwo takich, którzy wyglądali na przyszłe węże…
+**Gregor:** Co jest? Już pora zamarynować nowicjuszy?
+Po krótkim namyśle Gregor bez trudu odgadł przyczynę.
+**Gregor:** W sumie, jak próbowaliśmy spełnić widzimisię poprzedniego pana, zginęło sporo węży.
+Po całym Hongyuan krążyły szepty, że wkrótce zacznie się próba na głowę rodu.
+Co mocniejsi kandydaci używali Heishou, każdy według własnej strategii i rozgrywki…
+…ale paru panów, którzy w zamieszaniu przypadkiem dorwali cugle, zrobiło z Heishou bałagan.
+**Gregor:** Jak chciał się bić w otwartym polu z oddziałem zbrojnych, to trzeba było zdobyć cugle tych bojowych kogutów…
+**Gregor:** Uff… jak każesz wężom taplać się w zwykłej bijatyce w błocie, to jak mają przeżyć?
+Heishou nie może odmówić rozkazowi swojego pana.
+Choćby ten poprzedni: kazał wężom, wyspecjalizowanym w zasadzkach i skrytobójstwie, wykonać zadanie ponad siły.
+Oczywiście dorwać cugle Heishou to nie byle wyczyn… więc niedorzeczne rozkazy nie zdarzają się często.
+Ale od każdej reguły są wyjątki.
+**Gregor:** Ech… co jest, co znowu?
+**Gregor:** Taki piękny dzień, dostajecie pigułki w darze, a wy co za miny?
+Kilka węży, które pojęły, co kryje się w tej wymianie zdań, stężało na twarzach…
+…a Gregor, jakby chciał choć trochę rozładować atmosferę, zastanowił się i odezwał.
+**Gregor:** To może dam wam parę rad… Hm.
+**Gregor:** Nie wiem jak z innymi pigułkami Heishou, ale wody z rozpuszczoną pigułką Si za nic nie pijcie.
+**Gregor:** Był kiedyś taki jeden, chciał, żeby szybciej weszło w krew, to wypił… i tak go zmieniło, że już się do niczego nie nadawał.
+**Nowe węże** (*Wataha Heishou - Gałąź Si*): …
+**Gregor:** Po prostu się w tym porządnie wymoczcie. Wygodnie jak nic. Nie trzeba niczego odrywać ani przyszywać.
+**Gregor:** Aha. Tylko uważajcie, bo na początku ciężko się przyzwyczaić. Potem to różnie, ale jak po pierwszym zabiegu ręka się zaplącze, to jest z tym niezła udręka.
+**Nowe węże:** …
+Rady były przydatne, ale brzmiały jakoś chłodno i wszyscy zamilkli.
+Gregor podrapał się po głowie i ukradkiem zagadnął węża, który siedział obok, o coś innego.
+**Gregor:** Ej, a nasz pan nie zlecił ci dziś przypadkiem jakiejś roboty?
+**Zaprawiony wąż:** …Jedna żmija zgłosiła się, że to zrobi, i czeka w gotowości. Pan się zgodził.
+**Gregor:** Hm. Chyba mniej więcej wiem, która to żmija.
+**Gregor:** Na wszelki wypadek też pójdę. Ród Jia może i podupadł, ale pazury ma; może chować w zanadrzu jakiś atut na jednego węża.
+**Gregor:** …Tak myślałem.
+**Gregor:** Zawsze te świeżo przyjęte węże nie znają swojego miejsca.
+Gregor uważnie przeczytał rozkaz zapisany na bambusowej tabliczce i parsknął z niedowierzaniem.
+Zadanie: udać się do małej pustelni zwanej Sosnową i ściąć wszystkich z listy.
+Ale zdaniem Gregora najważniejsza była klauzula wyjątku dopisana drobnym pismem na dole.
+**Gregor:** Jeśli trafi się ktoś, kogo portretu nie ma, rozwalić mu łeb.
+Chlipiący mały kandydat i wahająca się przed nim żmija.
+Gregor przez chwilę się temu przyglądał, a gdy wzrok żmii w końcu skierował się na szyję kandydata, wyciągnął rękę.
+Ręka spłynęła po podłodze, pełznąc jak wąż, i bezszelestnie zaszła kandydata od tyłu.
+**Gregor:** Pod tym kątem… ciąłem w dół?
+**Gregor:** Nie, chyba w prawo.
+W mgnieniu oka włócznia Gregora mignęła tak szybko, że wzrok nie nadążał.
+I jak gdyby rozłupywała jabłko, przebiła dokładnie głowę małego kandydata.
+Suchy, cichy cios, bez cienia uczucia.
+Do żmii, która w szoku drżała źrenicami, Gregor odezwał się bezczelnie, jakby nic się nie stało.
+**Gregor:** Ojej. Już prawie po wszystkim, jak widzę.
+**Rodion** (*Wataha Heishou - Gałąź Si*): …
+**Gregor:** Chyba ci się nie wpraszałem na gotowe, co? Jeśli tak, to przepraszam.
+Nie żeby Gregor nie rozumiał, co czuje żmija.
+Po tylu latach w Heishou poznanie, czego chce nowicjusz, było dla niego dziecinnie proste.
+Tyle że nie mógł ani trochę podzielać tego uczucia, więc załatwił sprawę, zanim coś poszło nie tak.
+Potem… prześlizgnął się nad tym, co widział, jak wąż przez płot…
+…i odesłał żmiję wykonującą zadanie, mówiąc, że sam złoży meldunek.
+Nie zrobił tego z troski o nią.
+Po prostu… nie miał powodu tego wytykać.
+**Gregor:** Może dlatego, że miała dopiero jeden zabieg…
+**Gregor:** Hm. No, po następnym zabiegu się przyzwyczai.
+**Gregor:** Hop…
+Mimo próżniaczego tonu na końcu języka Gregora gęsto osiadał chłód.
+A jednak minę miał zupełnie suchą, a krok spokojny jak nigdy.
+Może Gregor przetrwał siedem zabiegów właśnie dlatego…
+…że wiernie trzymał się roli narzędzia.
 
 ## P11213 — Capitano Nocnych Szydeł
 
-**Gregor** (*Capitano Nocnych Szydeł*): The Boss... at the Thumb summit? ... Huh.
-**Gregor:** Got it... Thanks for the warning.
-**Gregor:** I'll carry your name to the grave even if we end up getting Purged.
-Resting his gaze on the skyscrapers outside the window, the child lit his cigar.
-**Gregor:** *puff* I told him to watch his mouth since the Thumb Sottocapo would be attending the summit.
-**Gregor:** And yet, he's finally done it... and it couldn't have been a more spectacular fail, too.
-Syndicates that swarm into a Collapsed Wing all have similar interests:
-Lay claim to at least one of the many alleyways of the Backstreets, and keep a tight grip on it until they can sell it to a new L Corp. that will one day rise as a Wing.
-**Gregor:** The Thumb's probably set its sights on these parts if Famiglia Laterano and the Kurokumo Clan are pulling back.
-**Gregor:** The Sette Famiglie ain't getting pushed out, though... which can only mean that the leading member Syndicates still get to keep their cuts.
-**Gregor:** Subsidiaries like us are the ones breaking backs... *exhale* only for the Thumb to swoop in and stake its ground.
-**Gregor:** As for our hot-blooded Boss... Guess he just couldn't help asking *why* we gotta pull out empty-handed.
-The Night Awls, which the child is a member of, was one of the Syndicates vying to claim their slice of the pie in the absence of the Collapsed L Corp.—all with the Thumb's permission, of course.
-However, they were forced to take their hands off the whole business simply at the whim of the Capo dei Capi, the "Padrino" of the Thumb.
-Perhaps he thought it too unfair,
-but the leader of the Night Awls couldn't hold his temper in check and asked the one question he should never have dared to ask.
-**Gregor:** *puff* What difference did he hope to make by second-guessing the Padrino's intentions?
-**Gregor:** A bit of careless talk... and we're suddenly painted red for the Purge.
-**Gregor:** Hard to believe the same unease I felt back when we were the Enforcers of the Purge... is happening for real.
-**Gregor:** Anyone outside?
-**Poważny podwładny** (*Nocne Szydła*): Yes, Capitano?
-**Gregor:** Send up the remaining crew to my office.
-**Gregor:** And... make sure to let them know what I'm about to say. Don't leave out a single word.
-The child gathered up what was remaining of the crew at headquarters...
-But not the ones outside. He couldn't let the Thumb find out that the Night Awls had been forewarned.
-No sense in dying for the ones who're already doomed, he told himself.
-**Gregor:** Is everyone here?
-**Gregor:** You all must've heard about what happened... at the Thumb Summit.
-**Poważny podwładny:** We all knew the Boss had a habit of jumping the gun... But none of us even had an inkling it'd turn out like this.
-**Zdesperowany podwładny** (*Nocne Szydła*): ... Can't wrap my head around it. To think he had the audacity to question the Capo dei Capi's intentions...
-**Zdesperowany podwładny:** Is it our turn to get Purged now?
-**Poważny podwładny:** After everything we did to Purge the other Syndicates... How could it possibly turn on us?
-It wasn't surprising at all that the rank and file started to blame their dead Boss.
-**Poważny podwładny:** ... Why couldn't *you* be our Boss, Capitano?
-**Gregor:** No use thinking about shoulda coulda wouldas.
-**Gregor:** We can't deny it was that young streak of his that helped us expand this far.
-**Gregor:** Me... I liked being out in the field, getting a little action. The Boss might've been impatient as hell... but damn if he didn't know how to keep us in business.
-**Gregor:** *puff* For now, we gotta think of ways to stay alive. You can spit on the Boss's grave later once we've saved our own necks.
-**Poważny podwładny:** ... How about we cut through L Corp.'s Nest and get to the other side of the Backstreets before the heat catches on?
-Fortunately enough, it was raining in District 12.
-The Nest of L. Corp, shrouded in a thick blanket of fog following its Collapse... was a perfect place to move without drawing eyes.
-**Gregor:** ... Any thoughts on where to go from there?
-**Poważny podwładny:** How about... V Corp.?
-**Poważny podwładny:** I heard some kind of monster tore through their Nest and left it looking like a butcher's floor... The whole place is a real mess.
-**Poważny podwładny:** By now, though... there should be *somewhere* we can stay holed up if we can get there.
-**Gregor:** Not a bad idea...
-**Gregor:** But the question is, how do we even get there?
-**Gregor:** L Corp.'s Nest and Backstreets... have long turned into a hellhole where all kinds of pests come crawling in.
-**Gregor:** Thumb subsidiaries like us, R Corp., and even Liu Association are all stirring the place up like vultures on a carcass.
-**Poważny podwładny:** One wrong move... and we'd be dead before we even manage to get away.
-**Poważny podwładny:** I say we lay low till sundown. We could use the Night in the Backstreets as cover to get out.
-**Gregor:** Wings may Collapse... but don't forget that Nests are still out of reach for Sweepers.
-**Gregor:** Getting out of L Corp.'s Nest is one thing; getting away from waves of Sweepers when we're dead on our feet is another.
-**Poważny podwładny:** .......
-**Poważny podwładny:** So there's really no way out...
-With everyone at their wits' end, a stifling silence fell upon the room...
-But the child remembered that they still had a way out.
-His instincts kept screaming that this might be jumping out of the frying pan into the fire,
-however, the fact was that the Night Awls simply had no other choice.
-The child's decision was already swaying toward the only exit available.
-**Gregor:** ... We go to the Library.
-**Poważny podwładny:** You managed to get an Invitation?
-**Gregor:** No. It was already on my desk when I heard what happened to the Boss...
-**Gregor:** ... as if we were being summoned there.
-**Poważny podwładny:** .......
-Though the child's knowledge was by no means necessary for the collection of the One True Book...
-I still hoped that the Library had a bookshelf to house the child's desperation for survival.
-Because that's why I'd had that Invitation given to him.
-**Poważny podwładny:** ... If that's our Capitano's order... We follow.
-**Gregor:** *inhale* Drop the formalities. We're on the same boat—we don't have the time to mind the Thumb's rules between us at this point.
-**Gregor:** Just speak up if you have any suggestions. We need all the ideas we can get if we want to increase the odds of our survival.
-**Poważny podwładny:** Going to the Library... is way too risky.
-**Poważny podwładny:** Word is, even Grade 1-Fixer Offices are backing out of any contracts that have to do with the Library. Imagine those money hounds actually eating penalty fees just to stay away.
-**Zdesperowany podwładny:** Not just the Fixer Offices. Even the Fingers are calling it a graveyard—there were Index Proselytes who went missing there not long ago...
-**Gregor:** ... The Index, huh.
-**Gregor:** Of course, the Index. Now that I think about it, they went to the Library too.
-**Gregor:** And if there's any truth to that rumor... we might be able to gather valuable intel on the Index in the Library.
-**Gregor:** The Book of the Index. That would be bargain enough for the Thumb to overlook our Boss's insolence.
-**Poważny podwładny:** Are you sure about this?
-**Gregor:** There's not much time left before we're Purged to the last man. Those of you who're thinking of backing out, now's the time.
-**Gregor:** I... I'm going to put my name on the Invitation.
-**Zdesperowany podwładny:** ... It's been an honor, Capitano.
-**Grzeczny podwładny** (*Nocne Szydła*): Hope we meet again someday, Capitano. I hope you'll survive no matter what.
-Some of the crew bowed deeply to the child and left the office.
-**Poważny podwładny:** ... I trust in your judgement.
-**Agresywny podwładny** (*Nocne Szydła*): Rumors always get blown up. The Library, eh? I'm pretty confident we can bring it down.
-The majority, on the other hand, stayed and waited for the child to sign the Invitation.
-**Gregor:** ... Let's set off.
-**Gregor:** I'd thought the rumors were exaggerated...
-**Gregor:** Guess there's a reason they call it *the* Library. Never imagined it'd be this massive.
-**???** (*Dyrektor Biblioteki*): Greetings, dear guests.
-**???:** May you find your book in this place.
-**Gregor:** *puff* Figured nothing really fazes you past a certain age.
-**Gregor:** To think that a Fixer in the uniform of Shi Association's South Section would show off Kurokumo's sword technique...
-**Gregor:** ... and is that R Corp.'s combat style this time? Color me surprised.
-With calm and calculated footwork, the child slid past the gleaming arc of an Assistant Librarian's orange blade.
-A sudden thrust attack immediately followed, but the child sidestepped it and pressed into his opponent's outstretched arms.
-**Asystent bibliotekarza** (*Piętro Historii*): Hrrk...!
-**Gregor:** Not a single opening to strike...
-However, the child's pointed peg leg, which sparked as it raked across the floor, was blocked before it could pierce through the opponent's neck.
-**Poważny podwładny:** Are you alright, Capitano?!
-**Gregor:** Not in the slightest.
-**Gregor:** Thought we at least had some fighting chance when we took down that Index Proselyte wielding Liu Association's flames...
-**Gregor:** *exhale* How many of us are still standing?
-**Poważny podwładny:** ... Half of our men are dead.
-**Poważny podwładny:** These Librarians... the rumors have got nothing on these monsters.
-**Poważny podwładny:** Shouldn't we just call it quits and cut our losses?
-**Gregor:** .......
-**Gregor:** These bastards... are no monsters.
-**Gregor:** They're humans, just like us. Humans who are afraid of getting killed.
-**Gregor:** They must have a gap or two we can exploit.
-For an instant, a surge of emotion cracked the child's mask of composure before he impaled the Librarian, killing them.
-Perhaps it was the sight of their unflinching leader fighting that inspired them,
-because the rest of the crew charged into battle once more, the firm grip on the hilt of their stilettos a testament to their renewed morale.
-**Agresywny podwładny:** Those freaks... How'd they get so much power...?
-**Krzyczący podwładny** (*Nocne Szydła*): Why did we have to take the fall...? Gyaargh!
-Predictably though, whatever hope they managed to muster came to a rather grisly end.
-Every time the curtains closed...
-... some of them would be squashed flat by a giant teddy bear, gnawed and torn apart by frenzied fairies, and roasted alive in giant pyres.
-**Gregor:** .......
-In the end, the last man left standing was the child.
-**Wyznaczony Bibliotekarz** (*Piętro Historii*): Yeah, it's going smooth! It's too soon to be rejoicing, though.
-**Gregor:** Too soon, huh... Yeah. It's too soon to give up.
-**Gregor:** I didn't come all this way... just to snuff it... *puff* like a damn dog.
-The outcome wouldn't change no matter how hard the child fought against the odds,
-but that shouldn't suggest that the child's struggles were meaningless.
-Because the emotion fueled by his determination... must have become ample sustenance for the Library.
-Now... let the child press on. May his resolve never waver, even as the end draws near.
-Let us watch him together through the window.
+**Gregor** (*Capitano Nocnych Szydeł*): Na szczycie Kciuka… szef… Ha.
+**Gregor:** Dobrze… dzięki, że dałeś znać.
+**Gregor:** Nawet jeśli nas wyczyszczą, twojego nazwiska nie wezmę w usta, więc się nie martw.
+Patrząc na strzeliste budynki za oknem, Gregor zapalił cygaro.
+**Gregor:** Fuu… Tyle razy mówiłem, żeby uważał na słowa, bo na szczycie Kciuka będzie też Underboss.
+**Gregor:** No i jednak narozrabiał. I to na całego.
+Syndykaty z Zaułków, które zlatują się do upadłego Skrzydła, mają przeważnie podobny cel.
+Zająć choćby jeden zaułek L Corp. i sprzedać go za odszkodowanie nowemu L Corp., które kiedyś tam powstanie.
+**Gregor:** Skoro Famiglia Laterano i Klan Kurokumo się wycofują, to Kciuk zrobił się zachłanny.
+**Gregor:** A siedem wielkich Famiglie zostawia w spokoju… czyli o wierchuszkę Syndykatów jak zwykle się zadba, tak?
+**Gregor:** Harowały podległe organizacje… fuu… a teren i tak zgarnia Kciuk.
+**Gregor:** Znając charakter szefa… musiał być ciekaw. Czemu mamy wracać z pustymi rękami.
+Organizacja, do której należał Gregor, Nocne Szydła, za przyzwoleniem Kciuka też włączyła się w walkę o wpływy w L Corp., ale…
+przez to, że Ojciec Chrzestny zmienił zdanie, musiała umyć ręce od L Corp.
+Może poczucie krzywdy okazało się zbyt wielkie?
+Szef Gregora… na spotkaniu nie zdołał opanować emocji i wypowiedział pytanie, którego nie wolno było zadać.
+**Gregor:** Fuu… I co by się zmieniło, gdyby poznał zamysły Ojca Chrzestnego…
+**Gregor:** Przez jedno nierozważne słowo… Nocnym Szydłom grozi czystka.
+**Gregor:** Coś, co sobie tylko wyobrażałem, kiedy byłem czyścicielem w Famiglii… dzieje się naprawdę.
+**Gregor:** Jest tam kto?
+**Stateczny zbir** (*Nocne Szydła*): Wzywał pan, Capitano?
+**Gregor:** Powiedz wszystkim naszym, którzy zostali w budynku, żeby przyszli do mojego gabinetu.
+**Gregor:** I… przekaż co do słowa to, co ci teraz powiem.
+Gregor zebrał wszystkich ludzi, którzy zostali w budynku, ale…
+żeby Kciuk się nie zorientował, że już wiedzą, co się święci, nie wezwał ani jednego z tych, którzy byli na zewnątrz.
+Powtarzając sobie, że kto ma przeżyć, ten musi przeżyć.
+**Gregor:** Wszyscy są?
+**Gregor:** Co się stało na szczycie Kciuka… pewnie już wiecie.
+**Stateczny zbir:** Szef… zawsze był lekkomyślny w słowach i czynach, ale… nie sądziłem, że tak to się skończy.
+**Zdesperowany zbir** (*Nocne Szydła*): …Nie do wiary. Pytać o zamysły Ojca Chrzestnego…
+**Zdesperowany zbir:** Czy teraz czeka nas czystka?
+**Stateczny zbir:** Że my, którzy polowaliśmy na Syndykaty… sami staniemy się celem. Nie mogę w to uwierzyć.
+Nic dziwnego, że wśród ludzi zaczęły jedno po drugim padać słowa żalu.
+**Stateczny zbir:** …Gdyby to pan, Capitano, był szefem.
+**Gregor:** Dajmy spokój bezsensownemu gdybaniu.
+**Gregor:** Nie da się zaprzeczyć, że organizacja urosła dzięki młodzieńczemu zapałowi szefa.
+**Gregor:** Ja… zawsze wolałem robotę w terenie. Szef był może i lekkomyślny… ale do załatwiania interesów miał wrodzony talent.
+**Gregor:** Fuu… Trzeba wymyślić, jak przeżyć. Na nieżyjącego już szefa zdążycie napluć później.
+**Stateczny zbir:** …A gdyby uciec przez Gniazdo L Corp. do Zaułków po drugiej stronie?
+Akurat w Dystrykcie 12 pada deszcz.
+Gniazdo L Corp., spowite od upadku gęstą mgłą… to dobre miejsce, żeby się ukryć.
+**Gregor:** …Masz już pomysł, dokąd potem?
+**Stateczny zbir:** Może… V Corp.?
+**Stateczny zbir:** Słyszałem, że odkąd jakiś dziwny potwór wymordował mieszkańców Gniazda… cały czas panuje tam chaos.
+**Stateczny zbir:** Teraz… znalazłoby się chyba miejsce, żeby się przyczaić?
+**Gregor:** Cel… niezły.
+**Gregor:** Ale… drogi ucieczki nie będzie.
+**Gregor:** Gniazdo i Zaułki L Corp.… już dawno zamieniły się w przeklętą krainę, w której roi się od wszelkiego robactwa.
+**Gregor:** Takie podległe Kciukowi organizacje jak my, Wskaziciel, R Corp., do tego Stowarzyszenie Liu… wszyscy grzebią w L Corp.
+**Stateczny zbir:** Jeden fałszywy ruch… i zginiemy, zanim się wydostaniemy.
+**Stateczny zbir:** W takim razie może przyczaić się gdzieś i uciec w Noc w Zaułkach?
+**Gregor:** Nawet jak Skrzydło upada… Zamiatacze nie przekraczają granicy Gniazda.
+**Gregor:** Prędzej… fala Zamiataczy pochłonie nas, zmęczonych ucieczką z Gniazda.
+**Stateczny zbir:** …
+**Stateczny zbir:** Nie ma… wyjścia.
+Kiedy wszyscy nie potrafili ukryć bezradności,
+Gregor przypomniał sobie o drodze ucieczki, o której jeszcze nikomu nie powiedział.
+Rozum pewnie bez przerwy go ostrzegał, że iść tam to niebezpieczne.
+Ale… teraz, gdy nie było innego wyboru,
+jego serce mogło zwrócić się tylko ku tej jednej drodze ucieczki, która przyszła mu do głowy.
+**Gregor:** …Idziemy do Biblioteki.
+**Stateczny zbir:** Zdobył pan Zaproszenie?
+**Gregor:** Nie. Kiedy usłyszałem o szefie, spojrzałem na biurko, a ono już tam leżało.
+**Gregor:** Jakby nas wzywało.
+**Stateczny zbir:** …
+Do jedynej doskonałej Księgi wiedza Gregora wcale nie była niezbędna, ale…
+pragnę, żeby Biblioteka zawarła w sobie także jego rozpaczliwą wolę życia.
+Dlatego dostał ode mnie Zaproszenie.
+**Stateczny zbir:** …Pójdziemy za panem. Jeśli taki jest rozkaz Capitano.
+**Gregor:** Fuu… daj spokój. Jedziemy na tym samym wózku, nie ma czasu przejmować się regulaminem Kciuka.
+**Gregor:** Mówcie śmiało, co myślicie. Tak mamy większe szanse przeżyć.
+**Stateczny zbir:** …Biblioteka to zbyt duże ryzyko.
+**Stateczny zbir:** Podobno nawet biura Fikserów 1. stopnia rezygnują ze wszystkich zleceń związanych z Biblioteką. Ci szaleńcy od pieniędzy… płacąc przy tym ogromne kary umowne.
+**Zdesperowany zbir:** Nie tylko biura tak panikują. Nawet wśród Palców nazywają ją grobowcem. Wystarczy spojrzeć na Prozelitów Wskaziciela, którzy niedawno przepadli…
+**Gregor:** …Wskaziciel, powiadasz.
+**Gregor:** No tak, Wskaziciel. Oni też weszli do Biblioteki.
+**Gregor:** Jeśli plotki są prawdziwe… w Bibliotece można zdobyć informacje o Wskazicielu.
+**Gregor:** Księga Wskaziciela. Za coś takiego Kciuk… pewnie okaże wyrozumiałość dla zuchwalstwa szefa.
+**Stateczny zbir:** Mówi pan poważnie?
+**Gregor:** Do czystki zostało niewiele czasu. Kto nie chce iść ze mną, niech ucieka choćby teraz.
+**Gregor:** Ja… podpiszę Zaproszenie.
+**Zdesperowany zbir:** …Dziękuję za wszystko, Capitano.
+**Uprzejmy zbir** (*Nocne Szydła*): Mam nadzieję, że kiedyś znów się spotkamy. Niech pan koniecznie przeżyje.
+Kilku ludzi skłoniło się Gregorowi nisko i wyszło z gabinetu, ale…
+**Stateczny zbir:** …Ja ufam osądowi Capitano.
+**Porywczy zbir** (*Nocne Szydła*): Plotki zawsze rosną w opowieściach. Bibliotekę… da się zdobyć.
+większość została na miejscu i czeka, aż Gregor podpisze.
+**Gregor:** …Ruszamy.
+**Gregor:** Myślałem, że plotki są przesadzone…
+**Gregor:** To dlatego nazywają ją Biblioteką. Ogromna jest.
+**???** (*Dyrektorka Biblioteki*): Witajcie, drodzy goście.
+**???:** Oby każdy z was znalazł tu swoją księgę.
+**Gregor:** Fuu… Jednak warto żyć długo. Człowiek się wszystkiego naogląda.
+**Gregor:** Fikser w mundurze Południowego oddziału Stowarzyszenia Shi posługuje się szermierką Klanu Kurokumo…
+**Gregor:** a teraz jeszcze, ni mniej, ni więcej, technika R Corp.
+Gregor spokojnie odbijał jedną po drugiej pomarańczowe smugi, które kreśliło skopiowane ostrze bibliotekarza.
+Uchylił się nawet przed niespodziewanym pchnięciem i w mgnieniu oka wdarł się bibliotekarzowi pod gardę.
+**Bibliotekarz pomocniczy** (*Piętro Historii*): Ugh!
+**Gregor:** …Bez jednej luki.
+Ale… szydło Gregora, które sypiąc iskrami przeorało podłogę, w końcu zostało zablokowane, nie przebiwszy bibliotekarzowi gardła.
+**Stateczny zbir:** Capitano. Wszystko w porządku?
+**Gregor:** Ani trochę.
+**Gregor:** Kiedy pokonaliśmy tego Prozelitę Wskaziciela, który władał płomieniami Liu… widziałem jakąś nadzieję…
+**Gregor:** Fuu… ilu nas zostało?
+**Stateczny zbir:** …Zginęła połowa ludzi, których wzięliśmy.
+**Stateczny zbir:** Bibliotekarze… to jeszcze gorsze potwory, niż mówią plotki.
+**Stateczny zbir:** Czy dalsza walka ma sens?
+**Gregor:** …
+**Gregor:** Oni… nie są żadnymi potworami.
+**Gregor:** To ludzie, którzy tak jak my boją się śmierci.
+**Gregor:** Na pewno mają słaby punkt.
+Gregor, w przypływie gwałtownych emocji, jednym ciosem przebił jednemu z bibliotekarzy czuły punkt.
+Czyżby w zaciekle walczącym Gregorze zobaczyli choć cień nadziei?
+Jego ludzie, jakby zbierali się w sobie, mocno ścisnęli sztylety i rzucili się do ataku.
+**Porywczy zbir:** Szaleńcy… skąd mają taką siłę…
+**Wrzeszczący zbir** (*Nocne Szydła*): Czemu akurat my musimy… Aaaaaaa!!
+Oczywiście koniec tej nadziei był żałosny.
+Za każdym razem, gdy opadała kurtyna…
+miażdżyły ich łapy olbrzymiego pluszowego misia, rozszarpywały wróżki, płonęli w ogromnych płomieniach.
+**Gregor:** …
+W końcu przeżył tylko Gregor.
+**Bibliotekarz Piętra** (*Piętro Historii*): Dobrze, idzie świetnie! Jeszcze trochę skupienia.
+**Gregor:** Skupienia… no tak, trzeba się skupić.
+**Gregor:** Przecież nie przyszedłem tu… fuu… żeby zdechnąć jak pies…
+Choćby Gregor szarpał się z całych sił, wynik się nie zmieni, ale…
+nie znaczy to, że jego opór jest bez sensu.
+Emocje, które wzbudziła jego zawziętość… musiały być dla Biblioteki obfitą strawą.
+Dlatego… niech walczy jeszcze zacieklej. Niech się nie poddaje do samego końca.
+Popatrzmy razem zza szyby.
 
 ## P11214 — Lobotomy E.G.O:: Lamp
 
@@ -823,8 +823,8 @@ Don't worry. Everyone will be safe as long as I'm here.
 **Gregor:** Hm. I regret that I did not, out of some prophetic insanity, decide to wear this E.G.O Gear 27 hours ago. Because I would have had a perfectly logical retort to that statement had I done so.
 I see a perilous child. Let's protect them.
 **Gregor:** That's no child—that's an adult. Adults must learn to look after themselves; overprotectiveness is—
-**Badacz** (*Zespół Badawczy LCE*): Boss!
-**Gregor:** …….
+**Badacz** (*Zespół badawczy LCE*): Boss!
+**Gregor:** …
 **Gregor:** Sorry about that.
 **Badacz:** Are you sure this is a good idea?
 **Gregor:** Why, isn't it plain enough?
@@ -844,13 +844,13 @@ I swing the invisible hammer and block T-02-21-07's approach from one side and f
 ## P11215 — LCE E.G.O:: AEDD
 
 **Gregor** (*Główny badacz Zespołu Badawczego LCE*): So, you've yet to handle any Abnormality management work.
-**Nowy badacz** (*Zespół Badawczy LCE*): No, sir! I haven't been... assigned anything yet. That's what, uh, Researcher...
-**Yi Sang** (*Zespół Badawczy LCE*): Yi Sang.
+**Nowy badacz** (*Zespół badawczy LCE*): No, sir! I haven't been... assigned anything yet. That's what, uh, Researcher...
+**Yi Sang** (*Zespół badawczy LCE*): Yi Sang.
 **Nowy badacz:** Ah, yes. That's what Researcher Yi Sang told me the other day.
 **Gregor:** Hmm... I see. Here, take this.
 **Nowy badacz:** Uh...
 **Gregor:** Call it a tradition of sorts. In our team, the individual who has made the most... yes, "aggressive" projection of the day's expected yield buys coffee for everyone in the team.
-**Faust** (*Zespół Badawczy LCE*): Amending in the spirit of accuracy, it is the individual who has made the most "far-fetched" projection of the day's expected yield.
+**Faust** (*Zespół badawczy LCE*): Amending in the spirit of accuracy, it is the individual who has made the most "far-fetched" projection of the day's expected yield.
 **Gregor:** I'd rather not argue over semantics when we're effectively saying the same thing.
 **Faust:** I sense an ulterior motive on your part to obscure the overwhelming margin of error in your calculations.
 **Gregor:** ... Take the cup already. My hand's starting to burn.
@@ -952,7 +952,7 @@ The kind of prosaic, peaceful life where I get to sit in a cool, air-conditioned
 **Faust:** Brewing ssanghwa-cha can't possibly be so important a task that you would spend the time every morning to carefully analyze your superior's mood and choose which toppings would suit his palate.
 **Sinclair:** W-well... Still, I think I'm pretty good at it, so...
 Could he have imagined the kind of sedate life where I get to enjoy a hearty chuckle every now and then, watching the shenanigans unfold as my pupils passive-aggressively throw jabs at one another about what are, ultimately, frivolities?
-**Gregor:** .......
+**Gregor:** …
 No, how could he?
 After all, how could he lose himself daydreaming when even a split second of distraction would mean certain death?
 **Sinclair:** Oh yeah, you just got back from that contract, didn't you? The Urban Legend-class request...

@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-19`
 
-### Etap 6 · Operacja Ratowania Głowy Rodu
+### Etap 6 · Akcja ratowania głowy rodu
 
 - **Fala 1:** Wataha Heishou - Gałąź Si : Cios Zasłony ×3 (poz. 60); Wataha Heishou - Gałąź Si : Cios Cienia ×2 (poz. 60); Wataha Heishou - Gałąź Si : Cios Zasłony ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Zasłony ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Cienia ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Cienia ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Głębi ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Głębi ×1 (poz. 60) (wsparcie)
 
@@ -159,13 +159,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Śmiertelny wężowy jad** — jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde [Wężowe Ramię] jednostki (maks. 15%)
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 7 · Operacja Ratowania Głowy Rodu 2
+### Etap 7 · Akcja ratowania głowy rodu 2
 
 - **Fala 1:** Wataha Heishou - Gałąź Si : Cios Zasłony ×2 (poz. 60); Wataha Heishou - Gałąź Si : Cios Cienia ×3 (poz. 60); Wataha Heishou - Gałąź Si : Cios Głębi ×1 (poz. 60); Wataha Heishou - Gałąź Si : Cios Zasłony ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Zasłony ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Cienia ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Cienia ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Głębi ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Głębi ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wataha Heishou - Gałąź Si : Cios Zasłony, Wataha Heishou - Gałąź Si : Cios Cienia, Wataha Heishou - Gałąź Si : Cios Głębi.*
 
-### Etap 8 · Adeptka
+### Etap 8 · Przodownik
 
 - **Fala 1:** Wei ×1 (poz. 75)
 
@@ -351,13 +351,13 @@ Szybkość w następnej turze jest ustalona na 10
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 10 · Operacja Ratowania Głowy Rodu 3
+### Etap 10 · Akcja ratowania głowy rodu 3
 
 - **Fala 1:** Wataha Heishou - Gałąź Si : Cios Zasłony ×2 (poz. 60); Wataha Heishou - Gałąź Si : Cios Cienia ×2 (poz. 60); Wataha Heishou - Gałąź Si : Cios Głębi ×2 (poz. 60); Wataha Heishou - Gałąź Si : Cios Zasłony ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Zasłony ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Cienia ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Cienia ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Głębi ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Głębi ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wataha Heishou - Gałąź Si : Cios Zasłony, Wataha Heishou - Gałąź Si : Cios Cienia, Wataha Heishou - Gałąź Si : Cios Głębi.*
 
-### Etap 11 · Gdy Uczeń Przerasta Mistrza
+### Etap 11 · Uczeń przerósł mistrza
 
 - **Fala 1:** Prawdziwy Nocny Wędrowiec Pijanej Dłoni ×1 (poz. 70); Wataha Heishou - Gałąź Si : Cios Zasłony (wariant 2) ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Zasłony (wariant 2) ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Cienia (wariant 2) ×1 (poz. 60) (wsparcie); Wataha Heishou - Gałąź Si : Cios Głębi (wariant 2) ×1 (poz. 60) (wsparcie)
 
