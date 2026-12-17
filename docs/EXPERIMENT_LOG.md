@@ -3402,3 +3402,42 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki PL **v55** — `dist/LCB_Czytanki_PL_2026-12-12_v55.zip`
   (112 plików MD, `3 120 565` B, SHA-256 `505b718b…1829`), ZIP na Dysku
   w folderze kanału. Wersji gry i patcha bez zmian.
+
+## E-132 · 2026-12-17 · Aktualizacja gry do buildu Steam `27436545`: import `index/`, Magazyn ze zwrotek i pakiet przyrostowy dla Tłumacza
+
+- **Rodzaj dowodu:** **fakt ze źródła** (ZIP-a właściciela) + audyt na
+  żywym patchu. Wejście: `LCB_DANE_20261217_102744_b7e9a2.zip`
+  (`19 462 993` B, SHA-256 `e6d81a23…4704`), build Steam **`27436545`**
+  (patch 2026-12-17); StaticData bez zmian (OpenLethe `281f0bf9`).
+- **Walidacja i inspekcja:** `validate_collector_return.py` → `passed`,
+  0 problemów, 7427 plików (Localize 7425: `kr` 2485 / `en` 2442 / `jp` 2498);
+  `inspect_localize.py` → `local/inspekcja/LCB_DANE_20261217_102744_b7e9a2.json`
+  (2504 pliki logiczne, 999 scen `en`).
+- **Audyt (`tools/audit_update.py --old-rev HEAD --new <zip> --delta-scope items`,
+  `build/audyt_27436545.json`, `27283367` → `27436545`):** lokalizacja `kr`
+  +3 pliki (liście +241 / −12 / 14 zmienionych), `en` +3 (+241 / −7 / 21);
+  impakt: `StoryData/S633B.json` + 20 plików widoków, 261 adresów liści.
+  Zachowane tłumaczenia **130 907** (ludzkie 56 752 / AI 74 155); nieaktualne
+  (zmieniony tekst źródłowy): **1 ludzki + 13 AI**; osierocone (adresy
+  usunięte z gry): **12**.
+- **Import (`tools/import_data.py --localize <zip>`):** `index/` na buildzie
+  `27436545` — `kr` 2485 plików / 25 223 592 B, `en` 2442 / 26 135 979 B;
+  101 plików zmodyfikowanych/dodanych.
+- **Magazyn (`zwrotki/REJESTR.json` + `tools/rebuild_store.py`, wzorzec E-120):**
+  wpisy **B02** i **B05** oznaczone `starszy_pakiet: true` (B02: zmiana hanja
+  w `Skills_Assist` `40000103`; B05: 10 studyjnych statusów Sinclaira,
+  `notice_max`, `148504`, `9102603` + 12 osieroconych `limtochess_egogrowth_*`
+  i `Personalities 40401`), potem `--write` i `--check` → **bajt w bajt**
+  (exit 0). Magazyn: −16 adresów (4 nieaktualne + 12 osieroconych),
+  10 nieaktualnych podmienionych na wcześniejszy przekład zgodny ze źródłem
+  gry, 7 odświeżonych `en_sha256`; wpisy Tłumacza nietknięte (LC_PL*);
+  fabuła bez tłumaczenia (D-13, O-08). Ręczna edycja `tlumaczenie/` zabroniona.
+- **Indeks fabuły:** `tools/story_index.py` → `wiedza/indeks_fabuly.json`
+  (36 rozdziałów, 807 scen, 188 historii Identity, 11 nieprzypisanych z 1005).
+- **Pakiet przyrostowy dla Tłumacza:** `dist/pakiet_przyrostowy_27283367_do_27436545.zip`
+  (`42 099` B, SHA-256 `6789b543…606c`, zakres `items`): 1 sceny `.md`,
+  11 widoków `.md`, 33 pozycje PL wypełnione, 167 pustych, 0 nieindeksowanych
+  nowych scen; przekazany na Dysk właściciela (folder kanału).
+- **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
+  indeksu). Czytanki (v55) i paczka do gry (v52, build `27283367`) bez zmian —
+  nowa paczka do gry dopiero po zwrotce Tłumacza z pakietu przyrostowego.

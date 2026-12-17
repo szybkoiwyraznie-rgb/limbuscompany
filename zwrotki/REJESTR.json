@@ -167,7 +167,8 @@
    "sciezki": [
     "zwrotki/ai/B02_przeciwnicy_umiejetnosci"
    ],
-   "opis": "Uzupełnienie (E-092): 1199 adresów AI, które fala 4 zostawiła 1:1 po angielsku — nazwy i opisy przeciwników (Enemies*) oraz nazwy, abName i opisy umiejętności (Skills*), plus te same pary KR+EN w innych plikach; tabela paczki_ai/B02_przeciwnicy_umiejetnosci.tsv (706 par KR+EN; nazwy obce z oryginału 1:1), tools/korekta_ai.py mapa."
+   "opis": "Uzupełnienie (E-092): 1199 adresów AI, które fala 4 zostawiła 1:1 po angielsku — nazwy i opisy przeciwników (Enemies*) oraz nazwy, abName i opisy umiejętności (Skills*), plus te same pary KR+EN w innych plikach; tabela paczki_ai/B02_przeciwnicy_umiejetnosci.tsv (706 par KR+EN; nazwy obce z oryginału 1:1), tools/korekta_ai.py mapa.",
+   "starszy_pakiet": true
   },
   {
    "id": "K06",
@@ -344,7 +345,8 @@
    "sciezki": [
     "zwrotki/ai/B05_aktualizacja_27283367"
    ],
-   "opis": "Aktualizacja gry do buildu Steam 27283367 (E-120): przekład AI (z KR, wg kanonu Tłumacza i SŁOWNIKA) nowych i zmienionych tekstów spoza StoryData — powtórka wydarzenia Wiosenne szlify (*-cultivation-re, EGOgift_cultivation-BokGak, samouczki), ProjectGSSpeech (Xichun i Sinclair), Lustro 8 (Skills_Abnormality_Mirror8*), Tożsamości Meursault „Wataha Heishou - Przodownik Gałęzi Si” (10516) i Sinclair „Nocny Wędrowiec Pijanej Dłoni” (11018) z umiejętnościami, pasywkami, E.G.O i słowami kluczowymi, LimtochessUI, StoryTheaterDanteNote(Detail)_14, Announcer_Nightdrift_61, przekreślone cechy UnitKeyword. 61 wpisów Tłumacza, którym gra dopisała tylko hanja, dostaje jego brzmienie + [漢字]; pozycje z identycznym KR — brzmienie z magazynu (Tłumacz przed AI). Eksport tools/export_zwrotka_ai.py --tryb puste zawężony do adresów zmienionych w 27283367 (bez StoryData i PersonalityVoiceDlg — O-08). Robocze przekłady: paczki_ai/B05_robocze/. Wpisy origin: ai; Tłumacz dostaje te same pozycje w pakiecie przyrostowym."
+   "opis": "Aktualizacja gry do buildu Steam 27283367 (E-120): przekład AI (z KR, wg kanonu Tłumacza i SŁOWNIKA) nowych i zmienionych tekstów spoza StoryData — powtórka wydarzenia Wiosenne szlify (*-cultivation-re, EGOgift_cultivation-BokGak, samouczki), ProjectGSSpeech (Xichun i Sinclair), Lustro 8 (Skills_Abnormality_Mirror8*), Tożsamości Meursault „Wataha Heishou - Przodownik Gałęzi Si” (10516) i Sinclair „Nocny Wędrowiec Pijanej Dłoni” (11018) z umiejętnościami, pasywkami, E.G.O i słowami kluczowymi, LimtochessUI, StoryTheaterDanteNote(Detail)_14, Announcer_Nightdrift_61, przekreślone cechy UnitKeyword. 61 wpisów Tłumacza, którym gra dopisała tylko hanja, dostaje jego brzmienie + [漢字]; pozycje z identycznym KR — brzmienie z magazynu (Tłumacz przed AI). Eksport tools/export_zwrotka_ai.py --tryb puste zawężony do adresów zmienionych w 27283367 (bez StoryData i PersonalityVoiceDlg — O-08). Robocze przekłady: paczki_ai/B05_robocze/. Wpisy origin: ai; Tłumacz dostaje te same pozycje w pakiecie przyrostowym.",
+   "starszy_pakiet": true
   },
   {
    "id": "K24",

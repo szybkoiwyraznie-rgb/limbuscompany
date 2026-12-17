@@ -61,7 +61,7 @@ tabeli.
 | Zestaw zbieracza | `tools/build_collector_kit.py` (+ `collector/`) | gotowe, testy Linux + Windows CI |
 | Kontrola ZIP-a od właściciela | `tools/validate_collector_return.py` | gotowe, testy syntetyczne |
 | Rozpoznanie korpusu | `tools/inspect_localize.py` (czyta `tools/localize.py`) | gotowe, testy syntetyczne |
-| Teksty gry → `index/` | `tools/import_data.py` | gotowe; Localize = build Steam `26917622` (zbieracz), StaticData = OpenLethe `281f0bf9` (ten sam build, E-086) ([INDEX_FORMAT.md](INDEX_FORMAT.md)) |
+| Teksty gry → `index/` | `tools/import_data.py` | gotowe; Localize = build Steam `27436545` (zbieracz, E-132), StaticData = OpenLethe `281f0bf9` (E-086) ([INDEX_FORMAT.md](INDEX_FORMAT.md)) |
 | Audyt różnic buildów | `tools/audit_update.py` | gotowe, sprawdzone na żywej aktualizacji `26652290` → `26917622` (`--old-rev`, `--delta-scope {files,items}`, pakiet przyrostowy E-013) |
 | Indeks fabuły (kolejność scen z danych gry) | `tools/story_index.py` (+ `tools/static_data.py`) → `wiedza/indeks_fabuly.json` | gotowe, testy syntetyczne; uruchamiane po nowym rozdziale lub historii Identity |
 | Pakiet dla Tłumacza | `tools/build_package.py` (+ `tools/package_views.py`) | gotowe (`sceny.zip` + `widoki.zip` = 100% tekstów gry; `--wypelnij-pl` wpisuje przekład Tłumacza z pominięciem AI, `--tylko-ai` buduje pakiet weryfikacyjny — [PAKIET_TLUMACZA.md](PAKIET_TLUMACZA.md)) |

@@ -4149,36 +4149,6 @@
       "en_sha256": "30b6e39c858794d4b784d9a83c49809792c9dcfdd4bdaa22dbe36c2079fa25f6",
       "origin": "ai"
     },
-    "dataList[id=40401].desc": {
-      "pl": "Nagroda za 80. poziom Przepustki Konstrukcji Schematów Beta",
-      "kr_sha256": "572ef3896adc4b3f698a3a0eb7da8585dd9088811b0ffad9a481648daa8370c8",
-      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "origin": "ai"
-    },
-    "dataList[id=40401].name": {
-      "pl": "Ryōshū",
-      "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "origin": "ai"
-    },
-    "dataList[id=40401].skinItemDesc": {
-      "pl": "Nagroda za 80. poziom Przepustki Konstrukcji Schematów Beta",
-      "kr_sha256": "572ef3896adc4b3f698a3a0eb7da8585dd9088811b0ffad9a481648daa8370c8",
-      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "origin": "ai"
-    },
-    "dataList[id=40401].skinItemTitle": {
-      "pl": "[Fasadowe] Gardź i czcij",
-      "kr_sha256": "bfe90cbbd44f4094433266253da44fd3bb41988a4f09eb3cffdf249e7615d692",
-      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "origin": "ai"
-    },
-    "dataList[id=40401].title": {
-      "pl": "Gardź i czcij",
-      "kr_sha256": "fc47f1a17804bf88d3ac4cb601a250bd56d9297622fe2902699e9ac7353c3f18",
-      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "origin": "ai"
-    },
     "dataList[id=40501].desc": {
       "pl": "Reflectrial][lairtcelfeR - nagroda limitowana Mnestic Experience",
       "kr_sha256": "4648737e132b1d79e93aaa851290255fd2b99f1aff744cce161872420e10a4ae",

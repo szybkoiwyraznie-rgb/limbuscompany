@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-12-12** (E-125, E-126).
+Stan na **2026-12-17** (E-132).
 
 ## Gdzie jesteśmy
 
@@ -16,6 +16,19 @@ Stan na **2026-12-12** (E-125, E-126).
   liści po polsku (z tego przekład Tłumacza `74 160` = `37,99%`), fallback EN
   dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
+- **E-132 (2026-12-17): aktualizacja gry do buildu `27436545`** — ZIP-a
+  właściciela zwalidowany (0 problemów) i zaimportowany do `index/`
+  (`kr` 2485 plików, `en` 2442; StaticData bez zmian); audyt `27283367` →
+  `27436545`: 261 adresów liści w 20 plikach widoków i `StoryData/S633B`,
+  zachowane 130 907 tłumaczeń (56 752 ludzkie / 74 155 AI), 14 nieaktualnych
+  (zmieniony tekst źródłowy) + 12 osieroconych. Magazyn odtworzony z rejestru
+  po oznaczeniu wpisów **B02** i **B05** jako `starszy_pakiet` (E-120):
+  −16 adresów, 10 podmienionych na wcześniejszy przekład zgodny ze źródłem,
+  `rebuild_store --check` bajt w bajt; indeks fabuły przebudowany. Pakiet
+  przyrostowy dla Tłumacza `pakiet_przyrostowy_27283367_do_27436545.zip`
+  (`42 099` B, SHA-256 `6789b543…606c`) na Dysku w folderze kanału. Testy
+  141/141; Czytanki v55 i paczka do gry v52 bez zmian — nowa paczka do gry
+  dopiero po zwrotce Tłumacza (D-13).
 - **Plik E.G.O (E-126):** 12 plików `czytanki/plik_EGO_PL` — karty z sekcjami
   `Przebudzenie` / `Erozja` / `Wariant inscenizacyjny` / `Wymiana umiejętności`
   i **pasywkami** z `awakeningPassiveList` (129 sekcji; wcześniej brak —
@@ -283,16 +296,18 @@ Stan na **2026-12-12** (E-125, E-126).
   Canto V) — zakończone. Fabuła (`StoryData/`) ma 0 wpisów AI; fabuła
   jest wyłącznie dla Tłumacza (od LC_PL9 przełożona do Canto VII a).
 - **Dane gry (`index/`):** Localize `kr`/`en` z paczki zbieracza (build
-  `27283367`, `2 482`/`2 439` plików, E-120); StaticData z OpenLethe
+  `27436545`, `2 485`/`2 442` plików, E-132); StaticData z OpenLethe
   `281f0bf9` (2026-11-27, build `26917622` — nowszego commitu lustra nie ma;
-  nowe Tożsamości z `27283367` nie mają więc jeszcze profili w plikach ID);
+  nowe Tożsamości z buildów po `26917622` nie mają więc jeszcze profili
+  w plikach ID);
   od E-121 także tabela `ego` (przydział sezonowy kart E.G.O).
 - **Pakiety dla Tłumacza na Dysku:** bazowy `plik_dla_tlumacza_v2.zip`
   (`26652290`, E-008) i przyrostowy
   `pakiet_przyrostowy_26652290_do_26917622.zip` (E-013) i
   `pakiet_przyrostowy_26917622_do_27030324.zip` (E-111) i
-  `pakiet_przyrostowy_27030324_do_27283367.zip` (E-120).
-- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 130/130 testów,
+  `pakiet_przyrostowy_27030324_do_27283367.zip` (E-120) i
+  `pakiet_przyrostowy_27283367_do_27436545.zip` (E-132).
+- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 141/141 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem), wydania `release.yml` (D-17). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
@@ -309,7 +324,7 @@ Stan na **2026-12-12** (E-125, E-126).
      na mapie — E-100; wszystkie walki lochów ze zwykłymi
      przeciwnikami i ich karty, wydarzenia Anomalii jako sama narracja — E-099;
      tutoriale lochu 1-11 w „Tekstach z misji” — E-095);
-   - przekazać Tłumaczowi pakiety przyrostowe `26917622 → 27030324` i `27030324 → 27283367`;
+   - przekazać Tłumaczowi pakiety przyrostowe `26917622 → 27030324`, `27030324 → 27283367` i `27283367 → 27436545` (E-132);
    - przekazywać kolejne zwrotki Tłumacza (`LC_PL8`…);
    - gdy zechce — zdecydować `O-08` (kwestie Tożsamości po Canto V).
 2. **Agenci:** po każdej zwrotce Tłumacza: `zwrotki/tlumacz/LC_PLn/` → wpis w

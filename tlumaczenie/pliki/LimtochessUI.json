@@ -693,7 +693,7 @@
     "dataList[id=limtochess_confirm_ego_swap_choice_desc].content": {
       "pl": "Wymienić E.G.O Grzesznika {0}?\n· Wymień: {1} „{2}” · „{3}” → Okruchy Uniw. E.G.O: {4}\n· Weź Okruchy: {1} „{3}” · „{2}” → Okruchy Uniw. E.G.O: {4}",
       "kr_sha256": "526c132837b9698050c41a7af5a3615e3f9da9e4b0b5c44eac00faad5e8c6cd1",
-      "en_sha256": "4107e33669ed647ac3870689b12e46a7ff478c85c9a52e53762ed7e773d776fd",
+      "en_sha256": "3651d97bb687f7b2ae8472c4e83cfb1589569bc8bc0c230e3e0f044b1a985d3d",
       "origin": "ai"
     },
     "dataList[id=limtochess_confirm_ego_swap_desc].content": {
@@ -1860,12 +1860,6 @@
       "en_sha256": "68706879873c17f59c60172346cd38ef8308871e1110ece3048d4df023ebed6a",
       "origin": "ai"
     },
-    "dataList[id=limtochess_egogrowth_back].content": {
-      "pl": "Do wyboru Grzesznika",
-      "kr_sha256": "9ccdadfb7cf541aa90bf612346971ad6a4f347b205714325e5874aea450841cb",
-      "en_sha256": "0cea33d950cdc826d228c07313c4d27240283d3ec55a03d2865a0cb11a9c4494",
-      "origin": "ai"
-    },
     "dataList[id=limtochess_egogrowth_cancel].content": {
       "pl": "Anuluj",
       "kr_sha256": "be876433993ab7ba221512b5703b32060626f390aa50d7ed464a847a34539a6c",
@@ -1884,34 +1878,10 @@
       "en_sha256": "892753b1175aec6d7dee187b40ba2a2808719ba4f071e2a0f53f4da482d37899",
       "origin": "ai"
     },
-    "dataList[id=limtochess_egogrowth_current_deck].content": {
-      "pl": "Sprawdź obecny skład",
-      "kr_sha256": "72d637f1eaf8a55edd3cd937679db995f2073146b2de2d7d66caa77e715bf34b",
-      "en_sha256": "3b9a2b9c0cdb57afd2f69c0e8215bdf7ba071874286c4fb2a266e5c20d951d35",
-      "origin": "ai"
-    },
-    "dataList[id=limtochess_egogrowth_desc].content": {
-      "pl": "Wybierz wyposażone E.G.O i podnieś jego Stopień Interpretacji Anomalii za Okruchy Uniwersalne E.G.O. Podniesiony stopień obowiązuje tylko w tej Konstrukcji.",
-      "kr_sha256": "91794f2b4a08d24e09888e56b368521db34382aacd04d90221621b9019e67394",
-      "en_sha256": "b3493ecdbdde0552197fca56e50d428b137741e27ad20835289a25ebb10ce394",
-      "origin": "ai"
-    },
     "dataList[id=limtochess_egogrowth_desc_sinner].content": {
       "pl": "Wybierz Grzesznika do Interpretacji Anomalii E.G.O.",
       "kr_sha256": "4218212a05e1c7683580abcde9e64367d8fbe6e3074d9c0c10e379c679e18b20",
       "en_sha256": "cc806b63390d57c20fb4da70886ce7f55a2969cccb3c144bc3f41e53effd4284",
-      "origin": "ai"
-    },
-    "dataList[id=limtochess_egogrowth_desc_stored].content": {
-      "pl": "Wybierz wyposażone lub schowane E.G.O i podnieś jego Stopień Interpretacji Anomalii za Okruchy Uniwersalne E.G.O. Schowane E.G.O zostanie wyposażone na podniesionym stopniu po werbunku tego Grzesznika. Podniesiony stopień obowiązuje tylko w tej Konstrukcji.",
-      "kr_sha256": "79886f50d08588efe782c45df74b425cc05b0cf458f45eff5769e284018600d8",
-      "en_sha256": "16a55b53d6b5a5543fbfba91e2d0cfbcf18144128ab7050033e73dda6e786206",
-      "origin": "ai"
-    },
-    "dataList[id=limtochess_egogrowth_notice_max].content": {
-      "pl": "To już najwyższy stopień.",
-      "kr_sha256": "c0d1a07dad704ef7b0e778bc1607921f6039d8a760929d8f0aeb5e6d319e9864",
-      "en_sha256": "5ccd0d5d11a8214b56af313a8da2737d457aa8b4c42cd1713dec64c48aae2c24",
       "origin": "ai"
     },
     "dataList[id=limtochess_egogrowth_notice_short].content": {
@@ -1926,28 +1896,10 @@
       "en_sha256": "eebdd24a77d9ad32222660c07777163bf5f6732df2b172351f3f8d5783e4f529",
       "origin": "ai"
     },
-    "dataList[id=limtochess_egogrowth_sinner_head].content": {
-      "pl": "Interpretacja Anomalii E.G.O: {0}.",
-      "kr_sha256": "507ac61161cffe29a58c5be7f61978ed3fd1125224a7233ad184877662d317f4",
-      "en_sha256": "5a34a01b88ef905eb328ad96d48c568d52a00692599591023ec0a8a8159dcbd7",
-      "origin": "ai"
-    },
     "dataList[id=limtochess_egogrowth_slot_change].content": {
       "pl": "Interpretacja Anomalii {0} ▶ {1}",
       "kr_sha256": "0726183597192569611a9c954fa4bbfa67d3eab3c4ac15e9fedd8aea1eea3809",
       "en_sha256": "e5789501234dc314c54559943ad525e2a4d6ef986d095d9517e214a381482813",
-      "origin": "ai"
-    },
-    "dataList[id=limtochess_egogrowth_slot_cost].content": {
-      "pl": "Potrzeba Okruchów Uniwersalnych E.G.O: {0}",
-      "kr_sha256": "c8b4c032943feef88665b0dd70d0b3f01e855bd9516ba1971945743d79c76900",
-      "en_sha256": "d75b28e8b4503a7239c819355b731023fe20638ca281eae4c4cad683f5c75546",
-      "origin": "ai"
-    },
-    "dataList[id=limtochess_egogrowth_slot_cost_short].content": {
-      "pl": "Potrzeba Okruchów Uniwersalnych E.G.O: {0} (za mało)",
-      "kr_sha256": "bcd7bc9c920381cd22e404ae67e3ab4234611368074dd361202b2d2bfdf0cb5c",
-      "en_sha256": "e3a37794b06f646b57cb3f2328f12c76e4eebba58a4bfb61c010587ce0575463",
       "origin": "ai"
     },
     "dataList[id=limtochess_egogrowth_slot_max].content": {

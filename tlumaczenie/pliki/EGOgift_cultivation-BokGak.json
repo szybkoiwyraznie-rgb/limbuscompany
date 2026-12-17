@@ -147,7 +147,7 @@
     "dataList[id=9312].desc": {
       "pl": "Gdy Tożsamość z Umiejętnością ataku nakładającą lub zyskującą Siłę [Breath] lub Licznik [Breath] trafi krytycznie, w następnej turze zyskuje 1 [CriticalDamageUp] (raz na turę na Tożsamość)\n- Jeżeli Umiejętność nakłada Siłę lub Licznik [Burst], zamiast tego zyskuje 2\n\n[Efekt tylko dla <noparse>Nocnego Wędrowca Pijanej Dłoni</noparse> Sinclaira]\nPrzy pierwszym pojawieniu się w etapie zyskuje 1 [DrunkAwakeningAlly] (raz na walkę)\n\nPrzy co najmniej 4 [SipOfAlcoholAlly] otrzymywane obrażenia -20%\n\nPodstawowe Umiejętności ataku użyte na wroga z co najmniej 15 Siły [Burst] zyskują Moc Końcową +(8/liczba Monet) (min. 1, zaokrąglone w dół)",
       "kr_sha256": "361274c20893322089c6f41ead0aeeba277ba0db1c684ca1de2e57a862bc7e65",
-      "en_sha256": "bf706261cd1417da3bb1cf71a4b6948c7185e884127427d6f71d3dd6c23ab595",
+      "en_sha256": "3144391c9a6cab8463e584eb566bf79f11b9483408f7189fb39777f6b80c7f37",
       "origin": "ai"
     },
     "dataList[id=9312].name": {

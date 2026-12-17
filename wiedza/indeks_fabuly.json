@@ -2,7 +2,7 @@
  "format": "lcb-indeks-fabuly-v1",
  "zrodla": {
   "static_data": "lustro LEAGUE-OF-NINE/OpenLethe, commit 281f0bf93e35b6f5f164d39081d21b97928c262a (2026-11-27, „update resources”; Localize/en tego commitu = build Steam 26917622 bajt w bajt); repozytorium bez pliku licencji",
-  "localize": "zbieracz LCB_DANE_20261210_112353_a5f8c2.zip (build Steam 27283367, SHA-256 4e48c0e1885aab6ee2bf0d6076a7bf9ff9a8c61397b55969164770b93e7dc28c)"
+  "localize": "zbieracz LCB_DANE_20261217_102744_b7e9a2.zip (build Steam 27436545, SHA-256 e6d81a238e654bfed48dcafb01e895f2fbc843fa117b6ceab359ae14d3aa4704)"
  },
  "liczby": {
   "pliki_storydata": 1005,
