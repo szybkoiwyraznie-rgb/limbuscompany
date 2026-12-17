@@ -81,7 +81,7 @@ tabeli.
 | **Wydanie w GitHub Releases** (paczka + Czytanki + pokrycie + notatki) | `tools/build_release.py` (`--version <nr>-<sha8> --out release [--poprzedni <rev>] [--sprawdz-czytanki]`) + `.github/workflows/release.yml` | gotowe (E-124, D-17): każde scalenie do `main` i ręczne uruchomienie w Actions publikuje wydanie `pl-build-<nr>-<sha8>`; PR do `main` tylko buduje; notatki z [release/NOTATKI_WYDANIA.md](release/NOTATKI_WYDANIA.md) |
 | Czytanki fabularne | `tools/build_reading.py` (+ `tools/lcb_text.py`) → `czytanki/fabula_*` | gotowe, układ zaakceptowany i zamrożony (O-04, [CZYTANKI.md](CZYTANKI.md)) |
 | Plik ID (profile Identity) | `tools/build_profiles.py` → `czytanki/plik_ID_*` | gotowe, układ zamrożony |
-| Plik E.G.O | `tools/build_ego.py` → `czytanki/plik_EGO_PL` | gotowe, układ zamrożony |
+| Plik E.G.O | `tools/build_ego.py` → `czytanki/plik_EGO_PL` | gotowe, układ zamrożony; kwestie bojowe tylko przypisane do karty (D-20) |
 | Plik META (+ seria deploymentów) | `tools/build_meta.py` → `czytanki/plik_META_PL` | gotowe, układ zamrożony (E-020) |
 | Historie Grzeszników (ID Stories) | `tools/build_idstories.py` → `czytanki/historie_ID_PL` | gotowe, układ zamrożony (E-037) |
 | Deploymenty (przeciwnicy etapów) | `tools/build_deployments.py` → `czytanki/deployment_PL` | gotowe, układ zamrożony (E-021) |

@@ -153,8 +153,10 @@ TETH · Spalona Dziewczynka · Season 1: Orientation         ← typ (E-130) + t
 opis pasywki
 *<flavor>*                                               ← pole `flavor` (są 2 w całej grze)
 #### Pasywka: <nazwa> (wersja rozszerzona)                ← druga pasywka karty; `summary` jako *Skrót:*
-## Kwestie E.G.O bez przypisania do karty   ← tylko wiersze 999 (wrogowie) bez id karty
 ```
+
+Kwestie bez przypisania do karty (wiersz `EGOVoiceDig` bez id karty) **nie
+mają w pliku osobnej sekcji — nie ma ich w Czytankach wcale** (D-20, E-135).
 
 Wiersz „Zakres i zasady odczytu” mówi też, że **Przeciążenie E.G.O** (Stabilne /
 Niestabilne) nie ma własnych statystyk — gra uruchamia wtedy umiejętność Erozji za
@@ -191,16 +193,22 @@ ma zawsze 5–6 cyfr (`20101`, `201011`). Wiersze powtarzające ten sam tekst po
 wariantami są scalane. Karty spoza gry (sceniczne, `Egos-a1c9p3`) dziedziczą id karty
 bazowej, więc ich kwestia stoi pod kartą bazową i liczy się raz. Tabela
 `Voice_EGO_Common_998` to linie wspólne z przerywnikami — należą do Grzesznika
-z id karty (`203011` → Don Quixote), więc trafiają pod jego kartę, a nie do osobnej
-sekcji. Wiersze `Voice_EGO_Enemy_999` bez id karty (wrogowie, anomalie) lądują
-w sekcji „Kwestie E.G.O bez przypisania do karty”. Razem: 118 kart z kwestiami,
-321 linii w 12 plikach PL/EN (6 wierszy źródła ma puste `dlg`).
+z id karty (`203011` → Don Quixote), więc trafiają pod jego kartę. Wiersze
+`Voice_EGO_Enemy_999` i `Voice_EGO_Common_998` **bez id karty** nie mają
+przypisania, więc nie ma ich w Czytankach wcale (właściciel, D-20, E-135): z 389
+wierszy `EGOVoiceDig` pokazywanych jest 321 w 118 kartach, 12 powtórzeń
+(„…_1” / „…_1-1”) jest scalanych, a 56 wierszy bez przypisania (53 bez id karty,
+w tym linie wrogów i `battle_special_*`, + 3 z kartą spoza gry) jest pomijanych;
+6 wierszy źródła ma puste `dlg`.
 
 **Pasywki** (`awakeningPassiveList`): `Passive_Ego` kluczuje je **7-cyfrowym id
 pasywki** (`2010111`), nie id karty (`20101`) — dlatego karta musi wskazać je
-swoją listą. Pasywkę ma 122 z 123 kart (129 sekcji): 115 kart po jednej, 7 po dwie
-(podstawowa + rozszerzona z polem `summary`, tytuł z dopiskiem „(wersja
-rozszerzona)”). Karta `201011` (Yi Sang, sceniczna) dzieli pasywkę z kartą bazową.
+swoją listą. W danych pasywkę ma 122 z 123 kart (129 sekcji: 115 kart po jednej,
+7 po dwie — podstawowa + rozszerzona z polem `summary`, tytuł z dopiskiem
+„(wersja rozszerzona)”); w plikach wychodzi **124 nagłówki `#### Pasywka:` dla
+118 kart katalogu** (110 kart po jednej, 7 po dwie, 1 karta bez pasywki), bo 5
+kart scenicznych (`201011` Yi Sang i pozostałe) dzieli pasywkę z kartą bazową
+i nie jest osobnymi pozycjami (E-126, E-135).
 
 ## Wersja PL (fallback EN)
 
