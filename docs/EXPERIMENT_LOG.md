@@ -3500,3 +3500,59 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   pliki ID/E.G.O, deploymenty, spis META; na Dysku w folderze kanału.
 - **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
   indeksu), `rebuild_store.py --check` bajt w bajt.
+
+## E-134 · 2026-12-17 · Audyt po scaleniu PR #5 (E-125…E-133) — odtworzenie wydania i ustalenia
+
+- **Rodzaj dowodu:** audyt na czystym klonie gałęzi z `main` = `d5a7506`
+  (squash PR #5: baza `c364e53f`, głowa `a9a2ceb8`, 15 commitów, 668 plików,
+  `+416 346 / −33 197`). Bez plików z Dysku i bez zmian w danych.
+- **Odtworzenie (fakt, liczby z tego przebiegu):** `check_repository.py` OK
+  (11 125 wpisów indeksu), `run_tests.py` **141/141**, `rebuild_store.py
+  --check` **bajt w bajt** (43 zwrotki; `LC_PL10` 57 plików / 43 204 adresy /
+  28 ostrzeżeń, `K25` 12 plików / 26 adresów). `build_lang.py` →
+  `7 625 632` B, SHA-256 `0652f5be…94fc`, 2 443 pliki JSON,
+  **`176 224 / 195 421` = `90,18%`** (Tłumacz 100 608 / AI 75 616),
+  0 znaczników — **identyczne z patchem v53 i z assetem wydania**
+  `pl-build-17-d5a75060`. `build_czytanki.py --jezyki pl` → **0 różnic**
+  wobec Gita; ZIP `3 051 672` B, SHA-256 `6f8f05d9…f077` — **identyczny
+  z Czytankami v57**. Magazyn: 2 241 plików, 78 878 Tłumacz + 73 137 AI =
+  152 015, 0 pustych `PL:`, zgodny z `MANIFEST.json` (`steam_buildid`
+  27436545). Wniosek: to, co publikuje `release.yml`, odtwarza się z
+  repozytorium co do bajtu.
+- **Ustalenia (nic nie zmieniono — czekają na polecenie właściciela):**
+  1. **`tools/build_ego.py`: sekcja „Kwestie E.G.O bez przypisania do karty”
+     nie powstaje.** `voice_extra` jest kluczowane numerami tabel (998/999),
+     a `extra_voice_section()` woła się tylko dla Grzeszników 1–12, więc
+     w 12 plikach `czytanki/plik_EGO_PL` jest **0** takich nagłówków, choć
+     opisuje ją [CZYTANKI.md](CZYTANKI.md) i E-127 („nic nie jest gubione”).
+     Z 389 wierszy KR `EGOVoiceDig` nie trafia do Czytanek **56**: 53 bez id
+     karty (`Common_998` 4, `Enemy_999` 47, `Voice_EGO_Ishmael_8`
+     `battle_special_1/2`) + 3 z kartą spoza Gry (`battle_entry_10001_*`);
+     pozostałe 333 wiersze to 321 linii po scaleniu 12 powtórzeń
+     („…_1” / „…_1-1”). Dotyczy wyłącznie Czytanek — paczka `Lang/` bez zmian.
+  2. **`tools/build_profiles.py: title_case()` psuje token z wiodącym
+     cudzysłowem/nawiasem.** `tail = token[len(head):]` liczy końcówkę
+     z długości słowa po `lstrip`, więc `„Nocne` → `Nocnee`, `(Special` →
+     `Speciall`, `"Hell's` → `Hell'ss` (znak ginie, ostatnia litera się
+     dubluje). W obecnych danych **żaden** tytuł rozdziału (`kr` i `en`) nie
+     zaczyna się takim znakiem, więc objaw jest utajony; test
+     `test_title_case_of_event_names` pokrywa tylko zwykłe tytuły.
+  3. **Dokumentacja nieaktualna wobec E-132/E-133:** `README.md` („Stan”:
+     v52, `78,51%`, Czytanki v49 — a jest v53, `90,18%`, v57);
+     `STATUS.md` „Magazyn przekładów” (`1 975` plików / `56 753` Tłumacza /
+     `74 180` AI / `808`+`232` mówców, lista zwrotek bez `LC_PL10`) —
+     sprzeczny z nagłówkiem tego samego pliku i z `MANIFEST.json`
+     (2 241 / 78 878 / 73 137 / 1 272+111); `STATUS.md` o wydaniach
+     („Pierwsze wydanie powstanie po scaleniu PR #4”) — wydania
+     `pl-build-2-c364e53f` i `pl-build-17-d5a75060` (Latest) już są.
+  4. **Drobne, do dopisania przy okazji:** `STATUS.md` „129 sekcji” pasywek
+     to liczba z danych (123 karty `Egos` + `Egos-a1c9p3`), a w plikach PL
+     wychodzi 124 nagłówki `#### Pasywka:` dla 118 kart katalogu (5 kart
+     scenicznych zwiniętych pod karty bazowe) — dwie liczby z różnych
+     poziomów; E-125 „0 hangul” — w magazynie jest 5 wpisów z hangul
+     w tokenach (2 `//효과연출…` z komentarzy KR, 3 `<ruby=천퇴성>` /
+     `<ruby=천구성>`), czyli 0 w samej treści przekładu; E-132 „130 907”
+     i E-133 „130 917” to dwa różne momenty (po imporcie vs przed zwrotką
+     `LC_PL10`, po odtworzeniu 10 przekładów) — brak zdania, które je wiąże.
+- **Ograniczenia:** brak testu w grze (patch v53 czeka na właściciela),
+  brak danych spoza `index/`; audyt nie sięgał na Dysk.
